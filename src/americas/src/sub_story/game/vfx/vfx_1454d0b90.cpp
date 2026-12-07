@@ -67,14 +67,14 @@ void sub_1454d0b90(struct s_1454d0b90_0 *a1, struct s_1454d0b90_1 *a2, void *a3,
         *(uint64_u *)(v7 - 16) = v6;
         *(uint64_u *)(v7 - 24) = v5;
         *(uint32_u *)(v7 - 32) = v1;
-        sub_144f59490(a1, a2, a3, a4, __unset(stack_28), __unset(stack_30), __unset(stack_38), __unset(stack_40));
-        sub_140ef4340(a1->f0x0_64, a1->f0x8_32, v5, v2);
-        sub_140ef42f0(a1->f0x0_64, a1->f0x8_32, v2);
-        ((struct class_14667c180 *)((struct class_14667c180 *)local_e8))->ctor_5(a1->f0x0_64, a1->f0x8_32);
+        sub_144f59490(a1, a2, ((uint64_t)(a3)), a4, __unset(stack_28), __unset(stack_30), __unset(stack_38), __unset(stack_40));
+        sub_140ef4340(((struct s_1400ebd90_0 *)(a1->f0x0_64)), a1->f0x8_32, ((void *)(v5)), v2);
+        sub_140ef42f0(((struct s_1400ebd90_0 *)(a1->f0x0_64)), a1->f0x8_32, v2);
+        ((struct class_14667c180 *)((struct class_14667c180 *)local_e8))->ctor_5(((struct s_1400ebd90_0 *)(a1->f0x0_64)), a1->f0x8_32);
         *(uint32_u *)&local_e8[40] = *(uint32_u *)&local_e8[40] + 1;
-        memset(*(uint64_u *)&local_e8[48], 0, v3);
-        ((struct class_14667c190 *)((struct class_14667c190 *)local_b0))->ctor_2(a1->f0x0_64, a1->f0xd0_32);
-        ((struct class_14667c190 *)((struct class_14667c190 *)local_78))->ctor(a1->f0x0_64, a1->f0xd0_32);
+        memset(((void *)(*(uint64_u *)&local_e8[48])), 0, v3);
+        ((struct class_14667c190 *)((struct class_14667c190 *)local_b0))->ctor_2(((struct s_1400ebd90_0 *)(a1->f0x0_64)), a1->f0xd0_32);
+        ((struct class_14667c190 *)((struct class_14667c190 *)local_78))->ctor(((struct s_1400ebd90_0 *)(a1->f0x0_64)), a1->f0xd0_32);
         *(uint32_u *)&local_b0[40] = *(uint32_u *)&local_b0[40] + 1;
         *(uint32_u *)&local_78[40] = *(uint32_u *)&local_78[40] + 1;
         if (v2 != 0) {
@@ -85,19 +85,19 @@ void sub_1454d0b90(struct s_1454d0b90_0 *a1, struct s_1454d0b90_1 *a2, void *a3,
             v12 = 0;
             do {
                 v13 = v12 << 2;
-                *(uint16_u *)(v10 + v13 + 46) = v11;
-                v14 = v9 + v13;
-                *(uint16_u *)(v14 + 46) = v11;
+                *(uint16_u *)(((char *)(v10)) + v13 + 46) = v11;
+                v14 = ((char *)(v9)) + v13;
+                *(uint16_u *)(((char *)(v14)) + 46) = v11;
                 v11 = v11 + 1;
                 v15 = *(uint128_t *)(v5 + v12);
                 *(uint128_t *)v14 = v_shuffle32x4(v15, *(uint128_u *)v14, 0, 1, 2, 7);
-                v16 = v14 + 16;
+                v16 = ((char *)(v14)) + 16;
                 *(uint128_t *)v16 = v_shuffle32x4(*(uint128_t *)(v6 + v12), *(uint128_u *)v16, 0, 1, 2, 7);
                 v17 = *(uint128_t *)(v7 + v12);
-                *(uint32_u *)(v14 + 40) = (uint32_t)(v17 >> 64);
-                *(uint64_u *)(v14 + 32) = v17;
+                *(uint32_u *)(((char *)(v14)) + 40) = (uint32_t)(v17 >> 64);
+                *(uint64_u *)(((char *)(v14)) + 32) = v17;
                 *(uint128_t *)v8 = v_fmin_x86_32x4(v15, *(uint128_u *)v8);
-                v18 = v8 + 16;
+                v18 = ((char *)(v8)) + 16;
                 *(uint128_t *)v18 = v_fmax_x86_32x4(v15, *(uint128_u *)v18);
                 v12 = v12 + 16;
             } while (v2 != v11);

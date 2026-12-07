@@ -29,7 +29,7 @@ int32_t sub_14445bcb0(struct s_14445bcb0_0 *a1, struct s_14445bcb0_1 *a2, void *
     uint128_t local_d8;
     uint128_t local_c8;
 
-    sub_145487a00((void *)a1 + 1184,   &v1);
+    ((void (*)(FD_ANYARGS))sub_145487a00)((void *)a1 + 1184,   &v1);
     a1->f0x4c0_64 = 0;
     v2 = a2 == NULL;
     if (v2) {

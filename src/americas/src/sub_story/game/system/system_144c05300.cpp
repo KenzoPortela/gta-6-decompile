@@ -15,9 +15,9 @@ int32_t sub_144c05300(void *a1)
 
     if ((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(0, *(uint128_u *)a1)) & 7) != 0) {
         local_278 = *(uint128_t *)a1;
-        sub_14246bf40(local_260, 0, &local_278);
-        sub_144c04f20(local_21c, 0);
-        v1 = (uint32_t)sub_140365c60(local_260, 0);
+        sub_14246bf40(((struct class_1466e56c0 *)(local_260)), 0, &local_278);
+        sub_144c04f20(((struct s_1400feec0_32 *)(local_21c)), 0);
+        v1 = (uint32_t)((int32_t (*)(FD_ANYARGS))sub_140365c60)(local_260, 0);
         ((struct class_1466e56b8 *)((struct class_1466e56b8 *)local_260))->dtor();
     } else {
         v1 = 0;

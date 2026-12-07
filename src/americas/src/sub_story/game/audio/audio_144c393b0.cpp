@@ -15,13 +15,13 @@ int32_t class_146717a40::vf15()
     uint8_t local_28[8];
     uint64_t local_20;
 
-    v1 = (void *)this + 152;
-    sub_1403805c0(v1, local_28);
+    v1 = ((char *)((void *)this)) + 152;
+    sub_1403805c0(((struct s_1403805c0_0 *)(v1)), local_28);
     if (*(uint32_u *)local_28 == 0) {
         return 5;
     }
-    sub_145227d00(v1, local_28);
-    v2 = *(ptr_u *)local_28;
+    sub_145227d00(((struct s_1403805c0_0 *)(v1)), local_28);
+    v2 = ((struct s_140095400_0 *)(*(ptr_u *)local_28));
     if (v2 == NULL) {
         return 1;
     }

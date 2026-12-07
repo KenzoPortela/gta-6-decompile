@@ -20,7 +20,7 @@ uint64_t sub_145384e50(void *a1, struct s_145384e50_1 *a2)
             return sub_1406e5a30((void *)v1 + 1600, a1);
         }
     }
-    v3 = sub_1406e5e10(a2,   &v4);
+    v3 = ((float (*)(FD_ANYARGS))sub_1406e5e10)(a2,   &v4);
     v5 = *(uint128_t *)((void *)a2 + 112);
     v6 = v_sitof32x4(v_ashr32x4(v_shuffle16x8(v5, v5, 4, 12, 5, 13, 6, 14, 7, 15), 16));
     v7 = v_fmuladd32x4(v_shuffle64x2(v6, v6, 1, 3), 0x4200000042000000, v5);

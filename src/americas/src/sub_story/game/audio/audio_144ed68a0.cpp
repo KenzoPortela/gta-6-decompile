@@ -59,7 +59,7 @@ void class_1465f9120::vf21(struct s_14068c2c0_33 *a2, uint8_t a3, struct s_144ed
     uint32_t v2;
     int16_t v3;
 
-    v1 = sub_144ed7230(a2, a4);
+    v1 = ((uint64_t)(sub_144ed7230(a2, a4)));
     v2 = (uint32_t)v1 - this->f0x18_32;
     this->f0xf3_32 = a4->f0x16_32;
     this->f0x38_64 = a4->f0xe_64;
@@ -118,7 +118,7 @@ void class_1465f9120::vf21(struct s_14068c2c0_33 *a2, uint8_t a3, struct s_144ed
     this->f0x5c_f32 = (float)(int32_t)(int16_t)a4->f0xed_16 * 0.01f;
     this->f0xf0_8 = a4->f0xef_8;
     this->f0xf1_8 = a4->f0xf1_8;
-    this->sub_144ed6f10(a4);
+    this->sub_144ed6f10(((struct s_144ed6f10_1 *)(a4)));
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();
     }
@@ -156,7 +156,7 @@ void class_1465f9120::sub_144ed6e00(uint64_t a2, uint32_t a3)
     if (v1 != (uint64_t)class_1465f9120__vf9) {
         v2 = ((fn_t)v1)(this, a2, 0, 0);
     } else {
-        v2 = class_1465f9120__vf9(this, (uint32_t)a2, 0, 0);
+        v2 = ((uint64_t)(class_1465f9120__vf9(this, (uint32_t)a2, 0, 0)));
     }
     if (v2 == 0) {
         return;
@@ -171,7 +171,7 @@ void class_1465f9120::sub_144ed6e00(uint64_t a2, uint32_t a3)
         v6 = (void *)sub_144d9c140(8, ((uint64_t)v7 << 3) + ((uint64_t)v7 << 4));
         v8 = this->f0xc_32;
         if (v8 != 0) {
-            memcpy(v6, this->f0x10_64, ((uint64_t)v8 << 3) + ((uint64_t)v8 << 4));
+            memcpy(v6, ((void *)(this->f0x10_64)), ((uint64_t)v8 << 3) + ((uint64_t)v8 << 4));
         }
         v9 = this->f0x10_64;
         if (v9 != 0) {
@@ -183,10 +183,10 @@ void class_1465f9120::sub_144ed6e00(uint64_t a2, uint32_t a3)
         v5 = a3;
     }
     this->f0xc_32 = v4 + 1;
-    v10 = v6 + (uint64_t)(uint32_t)v4 * 24;
+    v10 = ((char *)(v6)) + (uint64_t)(uint32_t)v4 * 24;
     *(uint32_u *)v10 = v5;
-    *(uint64_u *)(v10 + 8) = v2;
-    *(uint8_t *)(v10 + 16) = 0;
+    *(uint64_u *)(((char *)(v10)) + 8) = v2;
+    *(uint8_t *)(((char *)(v10)) + 16) = 0;
     return;
 }
 

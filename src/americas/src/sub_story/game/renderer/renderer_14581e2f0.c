@@ -223,7 +223,7 @@ int8_t sub_14581e5c0(struct class_1463bf710 *a1, struct s_14581e5c0_1 *a2, uint8
                     v17 = atomic_add32((uint64_t)&v16->f0x30_32, 0xffffffff);
                     if (v17 == 1) {
                         sub_144e3f350(v16);
-                        sub_144d9c130(v16, 64);
+                        ((void (*)(FD_ANYARGS))sub_144d9c130)(v16, 64);
                     }
                 }
             }
@@ -256,7 +256,7 @@ L_b15:
         sub_1453c60b0((void *)v2 + 1160, (void *)a1 + 696);
         v2->f0x4a0_64 = a1->f0x2d0_64;
     }
-    sub_14581e9d0(a1,   &v21);
+    ((int32_t (*)(FD_ANYARGS))sub_14581e9d0)(a1,   &v21);
     v2->f0x4f4_32 = v21;
     v2->f0x4f8_32 = a1->f0x430_32;
     if (v11) {

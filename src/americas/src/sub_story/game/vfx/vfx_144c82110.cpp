@@ -29,7 +29,7 @@ uint64_t class_14670e970::vf40(uint64_t a2, uint32_t a3)
         *(ptr_u *)&local_28[8] = (void *)sub_144c82190;
         *(ptr_u *)&local_28[16] = (void *)sub_1408d04c0;
         *(ptr_u *)&local_28[24] = (void *)sub_140004380;
-        sub_1453588a0(this->f0x48_64, local_40);
+        sub_1453588a0(((struct class_1463cda20 *)(this->f0x48_64)), local_40);
         v3 = sub_140242550(local_28);
     }
     return v3;

@@ -19,7 +19,7 @@ void sub_1456eb6f0(struct s_1456eb6f0_0 *a1, void *a2, float a3)
         return;
     }
     if ((uint8_t)sub_144ec11b0(a1->f0x12f8_32, 64) == 0) {
-        sub_144f7ac60(a2, 64); return;
+        ((void (*)(FD_ANYARGS))sub_144f7ac60)(a2, 64); return;
     }
     v1 = (struct s_1456eb6f0_32 *)a1->f0x12d8_64;
     if (v1 == NULL) {

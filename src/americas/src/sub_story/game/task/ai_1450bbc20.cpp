@@ -19,7 +19,7 @@ int32_t class_1466d2250::vf7(uint64_t a2, uint64_t a3, uint64_t a4, uint64_t a5)
     if ((uint8_t)v1 != 0) {
         v2 = (struct s_1450bbc20_32 *)a5;
         sub_144f8f9e0(v2, 11);
-        v3 = *(uint128_u *)((void *)this + 84);
+        v3 = *(uint128_u *)(((char *)((void *)this)) + 84);
         v4 = this->f0x50_32;
         local_68 = v3;
         sub_1450bbcf0(v4, &local_68, local_58);

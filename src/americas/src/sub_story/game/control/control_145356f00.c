@@ -85,7 +85,7 @@ uint64_t sub_145356f00(void *a1, struct s_145356f00_1 *a2, struct s_145356f00_2 
             local_d8 = v25;
             if ((uint8_t)sub_1435a2740(&local_d8, &local_e8) == 0) goto L_b19;
         }
-        v1 = sub_1453572d0(  &v32);
+        v1 = ((uint64_t (*)(FD_ANYARGS))sub_1453572d0)(  &v32);
         v33 = f32_unordered(as_f32((uint32_t)v32), 0.0f);
         if (f32_lessgreater(as_f32((uint32_t)v32), 0.0f) || v33) {
             *(uint32_u *)v14 = 0;

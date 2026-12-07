@@ -18,5 +18,5 @@ struct s_1448e6b50_16 *sub_1448e6b50(struct class_1463d2470 *a1)
     if (v3 == NULL) {
         return v2;
     }
-    return sub_140543930((void *)a1 + 376, v3);
+    return ((struct s_1400cf4b0_33 * (*)(FD_ANYARGS))sub_140543930)((void *)a1 + 376, v3);
 }

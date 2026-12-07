@@ -26,7 +26,7 @@ uint64_t class_1465d1ca0::vf8(uint64_t a2, void *a3)
     v1 = (struct s_144308040_32 *)sub_144e6ea40(v1->f0x9c_32);
     if (v1 != NULL) {
         v2 = (struct s_14027f120_0 *)sub_144e6e9f0(v1);
-        v3 = (struct s_144308040_33 *)sub_144308120(this->f0x30_64);
+        v3 = (struct s_144308040_33 *)sub_144308120(((void *)(this->f0x30_64)));
         v4 = v3->f0x10_32;
         local_2c = 0;
         v1 = (struct s_144308040_32 *)sub_14027f120(v2, v4, &local_2c);

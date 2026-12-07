@@ -14,12 +14,12 @@ void *class_1466cda00::vf2()
     if (v1 == NULL) {
         return v1;
     }
-    return sub_145809a90(v1 + 2448);
+    return ((void *)(sub_145809a90(((struct class_1466cd9d0 *)(((char *)(v1)) + 2448)))));
 }
 
 int32_t sub_145809a90(struct s_145809a90_0 *a1)
 {
-    sub_140e8d500(a1);
+    sub_140e8d500(((struct s_14012eab0_0 *)(a1)));
     a1->f0x24_32 = 0xffff;
     a1->f0x28_8 = 0;
     a1->f0x38_64 = 0;

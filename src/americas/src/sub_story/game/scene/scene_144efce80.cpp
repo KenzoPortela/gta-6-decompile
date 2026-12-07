@@ -16,7 +16,7 @@ uint64_t class_1465a0890::vf71(void *a2, struct class_14659e760 *a3, uint64_t x1
     }
     v1 = (struct s_144efce80_34 *)a3->f0x8_64;
     if ((v1->f0x1e_8 & 4) == 0) {
-        return sub_140087040(this, a2, a3);
+        return sub_140087040(((struct class_146558760 *)(this)), a2, a3);
     }
     if (this->f0x28_8 == 1) {
         this->f0x29_8 = 1;

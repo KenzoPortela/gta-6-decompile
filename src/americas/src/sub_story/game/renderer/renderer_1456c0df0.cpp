@@ -6,5 +6,5 @@
 
 uint64_t class_146544f20::vf21()
 {
-    return sub_1405d3bb0(this->f0x40_64, this->f0x30_32);
+    return ((uint64_t)(sub_1405d3bb0(((struct s_1400016d0_33 *)(this->f0x40_64)), this->f0x30_32)));
 }

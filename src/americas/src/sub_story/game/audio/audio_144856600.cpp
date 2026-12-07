@@ -12,5 +12,5 @@ void class_1461de790::vf2(struct s_14484cfa0_0 *a2, uint64_t a3, uint64_t a4, ui
         return;
     }
     this->f0x120_64 = (uint64_t)a2;
-    ((struct class_146682670 *)((struct class_146682670 *)this))->vf2(a2, 0, a4, a5, a6); return;
+    ((struct class_146682670 *)((struct class_146682670 *)this))->vf2(((struct s_1417b5360_1 *)(a2)), 0, a4, a5, a6); return;
 }

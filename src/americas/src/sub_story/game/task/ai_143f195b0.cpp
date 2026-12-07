@@ -18,8 +18,8 @@ uint64_t sub_143f195b0(struct s_143f195b0_0 *a1, uint64_t a2, struct s_143f195b0
         v3 = (void *)a1->f0x10_64;
         v4 = ((uint64_t)v2 << 4) + (uint64_t)v3;
         do {
-            v1 = ((fn_t)*(uint64_u *)(v3 + 8))(*(uint64_u *)v3, a3);
-            v3 = v3 + 16;
+            v1 = ((fn_t)*(uint64_u *)(((char *)(v3)) + 8))(*(uint64_u *)v3, a3);
+            v3 = ((char *)(v3)) + 16;
         } while ((uint64_t)v3 != v4);
     }
     return v1;

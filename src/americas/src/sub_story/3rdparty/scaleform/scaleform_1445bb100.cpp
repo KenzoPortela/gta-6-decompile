@@ -15,7 +15,7 @@ uint64_t class_146637080::vf96(struct s_1445b3ce0_1 *a2)
     if (v1 == 0) {
         return v1;
     }
-    v2 = (void *)this + ((uint64_t)v1 << 2);
+    v2 = ((char *)((void *)this)) + ((uint64_t)v1 << 2);
     v3 = (void *)VCALL(v2, 2)(v2);
     return VCALL(v3, 14)(v3, a2);
 }

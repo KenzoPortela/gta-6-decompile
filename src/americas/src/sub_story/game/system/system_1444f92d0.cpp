@@ -33,8 +33,8 @@ int32_t sub_1444f92d0(struct s_1444f9330_0 *a1, uint32_t a2)
     *(v256_u *)&local_e8[64] = v256(0, 0, 0, 0);
     *(v256_u *)&local_e8[32] = v256(0, 0, 0, 0);
     *(v256_u *)local_e8 = v256(0, 0, 0, 0);
-    sub_1444f9330(a1, local_e8);
-    return sub_14238f610(local_e8, a2);
+    sub_1444f9330(a1, ((struct s_1403873b0_32 *)(local_e8)));
+    return sub_14238f610(((struct s_140045f20_0 *)(local_e8)), a2);
 }
 
 void sub_1444f9330(struct s_1444f9330_0 *a1, struct s_1444f9330_1 *a2)
@@ -43,7 +43,7 @@ void sub_1444f9330(struct s_1444f9330_0 *a1, struct s_1444f9330_1 *a2)
     uint32_t v2, v3, v5, v6;
     uint64_t v4;
 
-    v1 = (void *)a2 + 16;
+    v1 = ((char *)((void *)a2)) + 16;
     a2->f0xd0_32 = 0;
     a2->f0x0_64 = (uint64_t)v1;
     a2->f0x8_64 = 0;
@@ -57,10 +57,10 @@ void sub_1444f9330(struct s_1444f9330_0 *a1, struct s_1444f9330_1 *a2)
     v3 = 0;
     v4 = 0;
     do {
-        v5 = *(uint32_u *)((void *)a1 + a1->f0x10_32 * v3 + 40);
+        v5 = *(uint32_u *)(((char *)((void *)a1)) + a1->f0x10_32 * v3 + 40);
         if (v5 != 0) {
             a2->f0xd0_32 = v4 + 1;
-            *(uint32_u *)((void *)a2 + ((int64_t)(int32_t)v4 << 2) + 16) = v5;
+            *(uint32_u *)(((char *)((void *)a2)) + ((int64_t)(int32_t)v4 << 2) + 16) = v5;
             v4 = (int32_t)a2->f0xd0_32;
             a2->f0x0_64 = (uint64_t)v1;
             a2->f0x8_64 = v4;
@@ -99,10 +99,10 @@ int32_t sub_1444f93b0(struct s_1444f9330_0 *a1, uint32_t a2, uint8_t a3)
     *(v256_u *)&local_128[64] = v256(0, 0, 0, 0);
     *(v256_u *)&local_128[32] = v256(0, 0, 0, 0);
     *(v256_u *)local_128 = v256(0, 0, 0, 0);
-    sub_1444f9330(a1, local_128);
-    v1 = *(ptr_u *)&g_149e24970;
+    sub_1444f9330(a1, ((struct s_1403873b0_32 *)(local_128)));
+    v1 = ((struct s_141cf4ad0_0 *)(*(ptr_u *)&g_149e24970));
     sub_14193d060(local_168);
-    v2 = VCALL(&v1->f0x18_64, 2)((void *)v1 + 24, local_168);
+    v2 = VCALL(&v1->f0x18_64, 2)(((char *)((void *)v1)) + 24, local_168);
     v3 = *(uint64_u *)&local_128[8];
     local_178 = 0;
     v4 = (uint8_t)v2 == 0 ? NULL : v1;
@@ -112,8 +112,8 @@ int32_t sub_1444f93b0(struct s_1444f9330_0 *a1, uint32_t a2, uint8_t a3)
             *(v256_u *)&v5->f0x8_32 = v256(0, 0, 0, 0);
             v5->f0x8_32 = 1;
             v5->f0x28_64 = 0;
-            *(uint128_u *)((void *)v5 + 16) = 0;
-            v5->vt = (void *)&g_146625220;
+            *(uint128_u *)(((char *)((void *)v5)) + 16) = 0;
+            v5->vt = ((struct class_146625220_vtbl *)((void *)&g_146625220));
             v5->f0x30_64 = (uint64_t)&g_146625250;
             v5->f0x38_32 = a2;
             v6 = (struct class_146625380 *)sub_144f97130(32);
@@ -132,15 +132,15 @@ int32_t sub_1444f93b0(struct s_1444f9330_0 *a1, uint32_t a2, uint8_t a3)
                 ((struct class_146209118 *)((struct class_146209118 *)v6))->ctor_14();
                 v6->f0x18_8 = a3;
                 v5->f0x28_64 = (uint64_t)v6;
-                v6->vt = (void *)&g_146625380;
+                v6->vt = ((struct class_146625380_vtbl *)((void *)&g_146625380));
                 v6->f0x10_64 = (uint64_t)&g_1461af0a8;
             }
         }
         *(ptr_u *)local_168 = v5;
-        sub_141cf4ad0(v4, &local_178, v4->f0x4c8_64, local_168);
+        sub_141cf4ad0(v4, &local_178, ((struct s_141cf4ad0_2 *)(v4->f0x4c8_64)), local_168);
         v8 = (uint64_t)&local_178;
     } else {
-        sub_141541560(v4->f0x4a8_32, &local_16c, *(uint64_u *)local_128, v3);
+        sub_141541560(v4->f0x4a8_32, &local_16c, ((void *)(*(uint64_u *)local_128)), v3);
         v9 = local_16c;
         if (v9 == 0) {
             return 0;
@@ -156,7 +156,7 @@ int32_t sub_1444f93b0(struct s_1444f9330_0 *a1, uint32_t a2, uint8_t a3)
         local_170 = 0;
         *(ptr_u *)&local_168[24] = v4;
         *(ptr_u *)&local_148[24] = (void *)sub_140004380;
-        sub_141a2c290(v4, v9, local_148);
+        sub_141a2c290(((struct class_1461aae90 *)(v4)), v9, ((struct s_140007b80_0 *)(local_148)));
         v8 = (uint64_t)&local_170;
     }
     return *(uint32_u *)v8;

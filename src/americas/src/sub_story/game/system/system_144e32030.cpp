@@ -19,6 +19,6 @@ uint64_t class_14655e3d0::vf8(struct s_140034e90_1 *a2, struct s_140328060_0 *a3
 
 uint64_t class_14668c330::vf8(struct s_140034e90_1 *a2, struct s_140328060_0 *a3)
 {
-    sub_144e32150(this, a3);
-    return sub_144e32090((void *)this + 32, a3, a2, 0);
+    sub_144e32150(((struct class_14655e3d0 *)(this)), a3);
+    return sub_144e32090(((struct s_1405668f0_0 *)(((char *)((void *)this)) + 32)), a3, a2, 0);
 }

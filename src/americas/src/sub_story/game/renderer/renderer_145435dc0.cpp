@@ -21,13 +21,13 @@ void class_1461d2350::vf5()
         this->f0x48_64 = 0;
         this->sub_145435e90(); return;
     }
-    v1 = (void *)this + 16;
+    v1 = ((struct s_1400682f0_33 *)(((char *)((void *)this)) + 16));
     v2 = 0;
     do {
-        v3 = *(ptr_u *)&g_14758fc30;
+        v3 = ((struct s_140001440_34 *)(*(ptr_u *)&g_14758fc30));
         v4 = *(uint16_u *)(v1->f0x8_64 + ((uint64_t)v2 << 3) + 4);
         v5 = ~*(uint32_u *)(v3->f0x28_64 + ((uint64_t)v4 << 2)) & v3->f0x30_32;
-        sub_145435e40(v5 != 0 ? 0 : v4 * v3->f0x8_32 + v3->f0x0_64, (uint8_t)v5);
+        ((void (*)(FD_ANYARGS))sub_145435e40)(v5 != 0 ? 0 : v4 * v3->f0x8_32 + v3->f0x0_64, (uint8_t)v5);
         v6 = v2 + 1;
         if (v6 < v1->f0x10_16) {
             v2 = v6;
@@ -49,7 +49,7 @@ void sub_145435e40(struct s_145435e40_0 *a1)
     if (v1 != NULL) {
         v2 = ((uint32_t)a1->f0x1e_16 & 0xffffffbd) | 0x40;
         a1->f0x1e_16 = v2;
-        sub_140260530(v1, v2);
+        ((void (*)(FD_ANYARGS))sub_140260530)(v1, v2);
         v3 = (struct s_145435e40_32 *)a1->f0x0_64;
         VCALL(v3, 30)(v3);
     }
@@ -87,17 +87,17 @@ void class_1461d2350::sub_145435e90()
     __chkstk();
     v3 = (uint64_t)&local_28 - v2;
     if (v1 != 0) {
-        v4 = *(ptr_u *)&g_14758fc30;
+        v4 = ((struct s_140002320_36 *)(*(ptr_u *)&g_14758fc30));
         v5 = (void *)v4->f0x28_64;
         v6 = v4->f0x30_32;
         v7 = v4->f0x0_64;
         v8 = v4->f0x8_32;
-        v9 = (void *)this + 16;
+        v9 = ((struct s_1400682f0_33 *)(((char *)((void *)this)) + 16));
         v10 = 0;
         v11 = 0;
         for (;;) {
             v12 = *(uint16_u *)(v9->f0x8_64 + ((uint64_t)v10 << 3) + 4);
-            if ((~*(uint32_u *)(v5 + ((uint64_t)v12 << 2)) & v6) == 0) {
+            if ((~*(uint32_u *)(((char *)(v5)) + ((uint64_t)v12 << 2)) & v6) == 0) {
                 v13 = v12 * v8 + v7;
             } else {
                 v13 = 0;
@@ -120,7 +120,7 @@ void class_1461d2350::sub_145435e90()
         if (v11 != -1) {
             v16 = v15 << 3;
             do {
-                sub_145435f90(this, v3);
+                sub_145435f90(((struct class_146629d10 *)(this)), ((void *)(v3)));
                 v3 = v3 + 8;
                 v16 = v16 - 8;
             } while (v16 != 0);

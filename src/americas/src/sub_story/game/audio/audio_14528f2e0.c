@@ -178,7 +178,7 @@ void sub_14528f2e0(uint32_t a1, uint32_t a2, uint128_t a3)
                     v43 = (void *)(v42 + 20);
                     *(uint32_u *)(v42 + 16) = v41;
                     *(uint32_u *)v43 = 0x80000000;
-                    sub_1450c0820(v43, local_60, (uint8_t)v41);
+                    ((void * (*)(FD_ANYARGS))sub_1450c0820)(v43, local_60, (uint8_t)v41);
                     break;
                 }
                 v34 = 0;

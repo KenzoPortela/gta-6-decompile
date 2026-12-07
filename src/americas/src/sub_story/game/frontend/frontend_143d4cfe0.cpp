@@ -33,14 +33,14 @@ int32_t sub_143d4cfe0(struct s_143d4cfe0_0 *a1)
             return (v1 >> 11) & 1;
         }
         v8 = (__clobbered_r8 & 0xffffffffffffff00) | 1;
-        v9 = *(ptr_u *)&g_14ab7f658;
+        v9 = ((struct class_1462b03e0 *)(*(ptr_u *)&g_14ab7f658));
     } else {
         if (!(v5 > 1.0f)) {
             a1->f0x520_f32 = v7;
             return (v1 >> 11) & 1;
         }
         v8 = 0;
-        v9 = *(ptr_u *)&g_14ab7f658;
+        v9 = ((struct class_1462b03e0 *)(*(ptr_u *)&g_14ab7f658));
     }
     ((struct class_146250130 *)((struct class_146250130 *)&local_f8))->ctor(v2, v8);
     v9->vt->vf1(v9, &local_f8, 0);

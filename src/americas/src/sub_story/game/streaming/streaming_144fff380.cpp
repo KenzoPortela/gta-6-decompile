@@ -17,5 +17,5 @@ int32_t sub_144fff390(struct class_1466d1980 *a1, struct s_144fff390_1 *a2, uint
 
     sub_144eb9210(a1, a2, local_88);
     v1 = (struct s_144fff390_32 *)a2->f0x8_64;
-    return sub_144eb8bb0(a1, a2->f0x0_64, v1->f0x88_64, v1->f0x98_64, a3, local_88);
+    return sub_144eb8bb0(a1, a2->f0x0_64, ((struct s_140264220_34 *)(v1->f0x88_64)), ((struct s_14052fd70_32 *)(v1->f0x98_64)), a3, ((uint64_t)(local_88)));
 }

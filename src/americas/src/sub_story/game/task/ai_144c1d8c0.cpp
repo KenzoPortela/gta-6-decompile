@@ -32,7 +32,7 @@ void sub_144c1d8c0(uint32_t a1, uint8_t a2, float a3, uint8_t a4, uint32_t a5)
                 *(uint8_t *)&local_58[19] = v2;
                 *(uint8_t *)&local_58[17] = 0;
                 ((struct class_1463dbfa8 *)(local_58))->sub_143243190(v1);
-                sub_143243d40(*(uint64_u *)*(uint64_u *)&g_14aae3818 + 0x27940, local_58);
+                sub_143243d40(((struct s_143243d40_0 *)(*(uint64_u *)*(uint64_u *)&g_14aae3818 + 0x27940)), ((struct class_1466fdec8 *)(local_58)));
                 ((struct class_1463dbfa8 *)((struct class_1463dbfa8 *)local_58))->dtor();
             }
         }

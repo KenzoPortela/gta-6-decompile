@@ -12,6 +12,6 @@ int32_t class_1465a2ac0::vf6()
     uint128_t local_18;
 
     v1 = ((struct class_1465a28e0 *)((struct class_1465a28e0 *)this))->vf6();
-    local_18 = *(uint128_t *)((void *)this + 32);
+    local_18 = *(uint128_t *)(((char *)((void *)this)) + 32);
     return sub_1452f4b00(&local_18, (uint32_t)v1);
 }

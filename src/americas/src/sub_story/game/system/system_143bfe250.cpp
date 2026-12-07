@@ -22,7 +22,7 @@ void sub_143bfe250(struct s_143bfe250_0 *a1, uint32_t a2)
     } else {
         v4 = 0;
         for (;;) {
-            if (!sub_overflow_s8(0, *(uint8_t *)(v2 + (uint64_t)(v4 >> 4) * 272 + (v4 & 0xf)))) break;
+            if (!sub_overflow_s8(0, *(uint8_t *)(((char *)(v2)) + (uint64_t)(v4 >> 4) * 272 + (v4 & 0xf)))) break;
             v5 = v4 + 1;
             if (v3 == v5) {
                 v4 = v3;
@@ -39,7 +39,7 @@ void sub_143bfe250(struct s_143bfe250_0 *a1, uint32_t a2)
     v8 = v6 + 16;
     v9 = v7 + 16;
     do {
-        v10 = *(ptr_u *)(v2 + v9 + 8);
+        v10 = ((struct s_143bfe250_32 *)(*(ptr_u *)(((char *)(v2)) + v9 + 8)));
         if (v10 != NULL) {
             v11 = (struct s_143bfe250_33 *)v10->f0x8_64;
             if (v11 != NULL) {
@@ -58,7 +58,7 @@ void sub_143bfe250(struct s_143bfe250_0 *a1, uint32_t a2)
             v14 = v13 == v3;
             if (v13 >= v3) {
                 if (v14) break;
-            } else if (!sub_overflow_s8(0, *(uint8_t *)(v2 + (uint64_t)(v13 >> 4) * 272 + (v13 & 0xf)))) goto continue_b20;
+            } else if (!sub_overflow_s8(0, *(uint8_t *)(((char *)(v2)) + (uint64_t)(v13 >> 4) * 272 + (v13 & 0xf)))) goto continue_b20;
             v13 = v13 + 1;
         }
         v13 = v3;

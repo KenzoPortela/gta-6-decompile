@@ -28,7 +28,7 @@ void sub_144055d90(uint64_t a1, struct s_144055d90_1 *a2)
         v6 = *(ptr_u *)(a2->f0x8_64 + v3);
         if (v6 != NULL) {
             sub_1439cdfe0(v6);
-            sub_144d9c130(v6, 80);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v6, 80);
             v5 = a2->f0x10_16;
         }
         v4 = v4 + 1;

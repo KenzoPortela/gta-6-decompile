@@ -13,7 +13,7 @@ uint64_t sub_1452a43f0(struct s_1452a4460_0 *a1, struct s_1452a43f0_1 *a2, uint1
     uint64_t local_30;
 
     if ((a2->f0x21_8 & 1) != 0) {
-        v1 = sub_1452a4460(a1, a2, a3, a4,   &xmm0);
+        v1 = ((int32_t (*)(FD_ANYARGS))sub_1452a4460)(a1, a2, a3, a4,   &xmm0);
         if ((uint8_t)v1 != 0) {
             return v1;
         }

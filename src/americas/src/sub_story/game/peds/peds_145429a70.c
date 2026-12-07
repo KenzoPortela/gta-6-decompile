@@ -25,13 +25,13 @@ uint64_t sub_145429a70(struct s_145429a70_0 *a1)
     v2 = (struct s_144d9c190_0 *)a1->f0x38_64;
     if (v2 != NULL) {
         sub_144d9c180(v2);
-        sub_144d9c130(v2, 24);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v2, 24);
         a1->f0x38_64 = 0;
     }
     v3 = (struct s_140003c80_0 *)a1->f0x40_64;
     if (v3 != NULL) {
         sub_140003c00(v3);
-        sub_144d9c130(v3, 24);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v3, 24);
         a1->f0x40_64 = 0;
     }
     sub_1409980c0((void *)a1 + 208);

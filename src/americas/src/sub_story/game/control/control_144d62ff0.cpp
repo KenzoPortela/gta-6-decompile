@@ -11,7 +11,7 @@ void class_14673d150::vf11(uint32_t a2, struct s_144d62ff0_2 *a3)
     uint32_t v1, v2;
     struct s_144d62ff0_32 *v3;
 
-    ((struct class_146740a10 *)((struct class_146740a10 *)this))->vf11(a2, a3);
+    ((struct class_146740a10 *)((struct class_146740a10 *)this))->vf11(a2, ((struct s_140aa0d40_1 *)(a3)));
     if (a2 < 4) {
         return;
     }

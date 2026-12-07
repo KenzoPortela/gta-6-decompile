@@ -7,5 +7,5 @@
 
 int8_t class_14659ea00::vf4(struct s_14405edf0_32 *a2)
 {
-    return sub_14405ffe0((void *)this + 40, a2);
+    return sub_14405ffe0(((struct s_14074c9e0_0 *)(((char *)((void *)this)) + 40)), a2);
 }

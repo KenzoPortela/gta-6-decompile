@@ -22,7 +22,7 @@ uint64_t class_1463d74d0::vf8()
     if (v1 != (uint64_t)class_1463d7670__vf9) {
         return ((fn_t)v1)(this, class_1463d7670__vf9);
     }
-    return class_1463d7670__vf9((struct class_1463d7670 *)this, class_1463d7670__vf9);
+    return ((uint64_t (*)(FD_ANYARGS))class_1463d7670__vf9)((struct class_1463d7670 *)this, class_1463d7670__vf9);
 }
 
 uint64_t class_1463d7670__vf9(struct class_1463d7670 *self)
@@ -37,7 +37,7 @@ uint64_t class_1463d7670__vf9(struct class_1463d7670 *self)
         v3 = ((uint64_t)v1 << 3) - 8;
         v4 = 0;
         for (;;) {
-            v5 = sub_14535e630(*(uint64_u *)(v2 + v4));
+            v5 = sub_14535e630(((void *)(*(uint64_u *)(((char *)(v2)) + v4))));
             if ((uint8_t)v5 == 0) {
                 return v5;
             }

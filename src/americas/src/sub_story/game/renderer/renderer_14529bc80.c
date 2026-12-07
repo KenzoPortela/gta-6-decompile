@@ -52,7 +52,7 @@ int8_t sub_14529bd20(uint32_t a1, uint32_t a2, void *a3, void *a4, uint64_t a5)
             v4 = atomic_cas32((uint64_t)&v2->f0x20_32, (uint32_t)v3, (uint32_t)(v3 + 1));
             v5 = (uint32_t)v3 == v4;
             if ((uint32_t)v3 == v4) {
-                v6 = sub_140005d90(v2, a2, 0,   &v7);
+                v6 = ((void * (*)(FD_ANYARGS))sub_140005d90)(v2, a2, 0,   &v7);
                 v8 = v6 == 0;
                 if (!v8) {
                     v7 = *(uint128_t *)(v6 + 32);

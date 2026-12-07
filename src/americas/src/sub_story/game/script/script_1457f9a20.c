@@ -55,7 +55,7 @@ void sub_1457f9ac0(int32_t a1)
         v1 = a1 < 10 ? a1 : 10;
         v2 = ~(v1 >> 31) & v1;
         *(uint32_u *)&g_149ce48bc = v2;
-        sub_145c51580(v2,   &v3);
+        ((uint128_t (*)(FD_ANYARGS))sub_145c51580)(v2,   &v3);
         *(uint32_u *)&g_149ce48c0 = v3;
     }
     return;

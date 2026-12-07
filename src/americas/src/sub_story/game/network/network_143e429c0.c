@@ -181,7 +181,7 @@ int32_t sub_143e42c80(void *a1, uint32_t a2, uint32_t a3)
             if (v12 == NULL) break;
             v13 = v12 + v2->f0x8_32 * (uint32_t)v5;
             if (v2->f0x18_64 != 0) {
-                sub_14004c030(v2, v13, 1);
+                ((uint64_t (*)(FD_ANYARGS))sub_14004c030)(v2, v13, 1);
             }
             *(v256_u *)v13 = v256(0, 0, 0, 0);
             v14 = v13 + 38;

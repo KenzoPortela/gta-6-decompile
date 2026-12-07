@@ -28,11 +28,11 @@ uint64_t class_1466d2b80::vf3()
     v5 = v2;
     do {
         v6 = (void *)(this->f0x30_64 + v3);
-        v7 = *(ptr_u *)(v6 - 8);
+        v7 = ((struct s_140001440_32 *)(*(ptr_u *)(((char *)(v6)) - 8)));
         if (v7 == NULL) goto continue_b5;
         v8 = sub_14526f780(v7->f0x9c_32);
         if (v8 != 0) {
-            v9 = (struct s_141508910_0 *)sub_145451dc0(v8);
+            v9 = (struct s_141508910_0 *)sub_145451dc0(((void *)(v8)));
             sub_141508900(v9, this->f0x40_32, 3, v6, 0);
             v5 = this->f0x38_16;
         }

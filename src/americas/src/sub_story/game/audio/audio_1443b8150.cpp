@@ -7,9 +7,9 @@
 
 struct class_1465f5600 *class_1465f5600::deleting_dtor(uint32_t a2)
 {
-    sub_140c7a950(this);
+    sub_140c7a950(((struct class_1461fcc50 *)(this)));
     if (a2 != 0) {
-        sub_144d9c130(this, 248);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 248);
     }
     return this;
 }

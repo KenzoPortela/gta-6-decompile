@@ -73,10 +73,10 @@ uint64_t class_14647f600__vf31(struct class_14647f600 *self)
 
     v1 = (uint64_t)self->vt->vf32__purecall;
     if (v1 == (uint64_t)class_14647f600__vf32) {
-        return class_14647f600__vf32(self, class_14647f600__vf32);
+        return ((uint64_t (*)(FD_ANYARGS))class_14647f600__vf32)(self, class_14647f600__vf32);
     }
     if (v1 == (uint64_t)sub_1452502a0) {
-        return sub_1452502a0(self, sub_1452502a0);
+        return ((uint64_t (*)(FD_ANYARGS))sub_1452502a0)(self, sub_1452502a0);
     }
     return ((fn_t)v1)(self, sub_1452502a0);
 }

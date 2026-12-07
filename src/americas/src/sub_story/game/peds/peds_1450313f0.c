@@ -405,7 +405,7 @@ __regs_t sub_145031770(struct s_145031770_0 *a1, uint8_t a2)
         } else if ((v91 & 2) != 0) {
             *(uint128_t *)local_118 = xmm11;
             *(uint128_t *)&local_118[16] = xmm8;
-            sub_145032800((void *)v90 + 768, (uint8_t)rbp, local_118,   &rax);
+            ((void (*)(FD_ANYARGS))sub_145032800)((void *)v90 + 768, (uint8_t)rbp, local_118,   &rax);
         } else {
             *(uint128_t *)local_118 = xmm11;
             v92 = (void *)v90->f0x0_64;
@@ -433,7 +433,7 @@ __regs_t sub_145031770(struct s_145031770_0 *a1, uint8_t a2)
         } else if ((v95 & 2) != 0) {
             *(uint128_t *)local_118 = xmm9;
             *(uint128_t *)&local_118[16] = xmm7;
-            sub_145032800((void *)v94 + 768, (uint8_t)(uint64_t)rdi, local_118,   &rax);
+            ((void (*)(FD_ANYARGS))sub_145032800)((void *)v94 + 768, (uint8_t)(uint64_t)rdi, local_118,   &rax);
         } else {
             *(uint128_t *)local_118 = xmm9;
             v96 = (void *)v94->f0x0_64;
@@ -456,7 +456,7 @@ __regs_t sub_145031770(struct s_145031770_0 *a1, uint8_t a2)
     if (a2 != 0) {
         v98 = (struct s_145033590_0 *)a1->f0x0_64;
         if (v98 != NULL) {
-            sub_145033590(v98,   &rax);
+            ((void (*)(FD_ANYARGS))sub_145033590)(v98,   &rax);
         }
     }
     return __regs(  (uint64_t)rax,   v12);
@@ -819,7 +819,7 @@ void sub_145032890(struct s_145032890_0 *a1, uint8_t a2)
         }
         v15 = (struct s_145032890_33 *)a1->f0x8_64;
         if ((v15->f0x26e_8 & 2) != 0) {
-            sub_1451eedb0((void *)v15 + 768,   &v15);
+            ((void * (*)(FD_ANYARGS))sub_1451eedb0)((void *)v15 + 768,   &v15);
         }
     L_b14:
         v17 = *(v256_u *)local_88;
@@ -829,7 +829,7 @@ void sub_145032890(struct s_145032890_0 *a1, uint8_t a2)
         v19 = (void *)a1 + 16;
         *(v256_u *)v19 = v17;
         if (a2 != 0) {
-            sub_14017b6e0(a1->f0x8_64, a1->f0x0_64, v19, 0, local_8c,   &v15);
+            ((void (*)(FD_ANYARGS))sub_14017b6e0)(a1->f0x8_64, a1->f0x0_64, v19, 0, local_8c,   &v15);
         }
         v20 = a1->f0x91_8;
     } else {

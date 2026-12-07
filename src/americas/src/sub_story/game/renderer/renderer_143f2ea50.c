@@ -398,7 +398,7 @@ int32_t sub_143f2edb0(struct s_143f2edb0_0 *a1, struct s_143f2edb0_1 *a2, uint32
             v53 = 0;
             do {
                 v54 = *(uint16_u *)(local_7b8 + (v52 << 1) + 104);
-                sub_145227280(a1->f0x18_64, *(uint32_u *)(*(uint64_u *)(*(uint64_u *)&local_7b8[56] + 32) + ((uint32_t)v54 << 5) + 4), *(uint64_u *)&local_7b8[72], (uint32_t)v1,   &v55);
+                ((__regs_t (*)(FD_ANYARGS))sub_145227280)(a1->f0x18_64, *(uint32_u *)(*(uint64_u *)(*(uint64_u *)&local_7b8[56] + 32) + ((uint32_t)v54 << 5) + 4), *(uint64_u *)&local_7b8[72], (uint32_t)v1,   &v55);
                 if ((uint8_t)v55 != 0) {
                     v56 = (uint64_t)local_7b8 + ((uint64_t)v53 << 2);
                     *(uint16_u *)(v56 + 368) = *(uint16_u *)(a1->f0x3928_64 + ((uint64_t)v54 << 1));

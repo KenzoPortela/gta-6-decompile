@@ -28,7 +28,7 @@ int32_t sub_145430dc0(uint32_t a1, uint32_t a2, uint32_t a3, uint32_t a4)
         if (v3->f0x30_8 == 4) {
             v5 = (struct s_145430dc0_33 *)sub_144f515e0(v3);
             if (((uint32_t)28 >> (v5->f0x30_32 & 0x1f)) & 1) {
-                if ((uint8_t)sub_144f666d0(v5->f0x9c_32, 28)   != 0) {
+                if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_144f666d0)(v5->f0x9c_32, 28)   != 0) {
                     return v1;
                 }
             }

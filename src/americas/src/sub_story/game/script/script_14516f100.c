@@ -19,7 +19,7 @@ uint128_t sub_14516f100(struct class_14655f2f0 *a1, float a2, uint128_t a3, uint
         if (v3 != (uint64_t)class_14655f2f0__vf4) {
             v4 = ((fn_t)v3)(a1, class_14655f2f0__vf4);
         } else {
-            v4 = class_14655f2f0__vf4(a1, 208);
+            v4 = ((float (*)(FD_ANYARGS))class_14655f2f0__vf4)(a1, 208);
         }
         v5 = as_f32((uint32_t)a3) - a2;
         v6 = insert128(a3, as_u32(v5), 0, 32);

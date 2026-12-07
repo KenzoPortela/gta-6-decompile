@@ -24,7 +24,7 @@ int8_t class_146625de0::vf8()
 void sub_14451dd50(void *a1, int32_t a2)
 {
     if (a2 <= 27) {
-        *(uint8_t *)(a1 + (uint32_t)a2 + 9346) = 0;
+        *(uint8_t *)(((char *)(a1)) + (uint32_t)a2 + 9346) = 0;
     }
     return;
 }
@@ -32,7 +32,7 @@ void sub_14451dd50(void *a1, int32_t a2)
 void sub_14451dd60(void *a1, int32_t a2)
 {
     if (a2 <= 27) {
-        *(uint8_t *)(a1 + (uint32_t)a2 + 9346) = 1;
+        *(uint8_t *)(((char *)(a1)) + (uint32_t)a2 + 9346) = 1;
     }
     return;
 }

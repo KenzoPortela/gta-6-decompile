@@ -17,11 +17,11 @@ uint64_t class_146713610::vf3(uint64_t a2, uint8_t a3)
     if (v1 != 0) {
         v2 = (struct s_144c5ed10_32 *)((rax & 0xffffffffffffff00) | v1);
     } else {
-        v2 = (struct s_144c5ed10_32 *)sub_144c549e0(this);
+        v2 = (struct s_144c5ed10_32 *)sub_144c549e0(((struct class_1463cd890 *)(this)));
         if (v2 != NULL) {
             v2 = (struct s_144c5ed10_32 *)sub_144f664d0(v2->f0x9c_32);
             if (v2 != NULL) {
-                v2 = (struct s_144c5ed10_32 *)sub_142966ee0(v2);
+                v2 = (struct s_144c5ed10_32 *)sub_142966ee0(((struct s_14005d3e0_39 *)(v2)));
             }
         }
     }

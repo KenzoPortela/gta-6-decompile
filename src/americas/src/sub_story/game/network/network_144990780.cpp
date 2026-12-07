@@ -19,7 +19,7 @@ void class_146542a80::vf3(struct s_140210fd0_1 *a2, struct s_140741e30_0 *a3)
     uint64_t local_30;
     uint64_t local_28;
 
-    v1 = (struct s_144990780_32 *)sub_144ecff10(a2->f0x8_64);
+    v1 = (struct s_144990780_32 *)sub_144ecff10(((struct s_140051d40_34 *)(a2->f0x8_64)));
     if (v1 != NULL) {
         v2 = (struct s_144990780_33 *)sub_144d9f7c0(v1->f0x9c_32);
         if (v2 != NULL) {
@@ -28,8 +28,8 @@ void class_146542a80::vf3(struct s_140210fd0_1 *a2, struct s_140741e30_0 *a3)
                 local_28 = 0;
                 local_30 = 0;
                 local_38 = 0;
-                sub_14534af80(v3, this->f0x28_32, 0, &local_28, &local_30, &local_38);
-                sub_140741e30(a3, local_28, local_30);
+                sub_14534af80(v3, this->f0x28_32, 0, &local_28, ((uint64_t)(&local_30)), ((uint64_t)(&local_38)));
+                sub_140741e30(a3, ((struct s_14006aff0_33 *)(local_28)), ((struct s_140001550_33 *)(local_30)));
             }
         }
     }

@@ -26,7 +26,7 @@ void class_1466cfc30::vf15()
     if ((uint8_t)sub_140b2f3d0(v2) == 0) {
         if ((uint8_t)sub_140638e80(v2) == 0) {
             if (sub_144dd7510(v2) != 0) {
-                sub_140b80960((void *)this + 592, v1, 0); return;
+                sub_140b80960(((struct s_14043a010_0 *)(((char *)((void *)this)) + 592)), v1, 0); return;
             }
         }
     }

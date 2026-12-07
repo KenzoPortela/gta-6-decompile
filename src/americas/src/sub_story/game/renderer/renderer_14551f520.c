@@ -129,7 +129,7 @@ void sub_14551f520(struct class_1465cf8b0 *a1)
                 if (v20 == NULL) goto continue_b20;
                 do {
                     v21 = (struct s_14551f520_37 *)v20->f0x10_64;
-                    sub_144d9c130(v20, 24);
+                    ((void (*)(FD_ANYARGS))sub_144d9c130)(v20, 24);
                     v20 = v21;
                 } while (v20 != NULL);
                 v19 = a1->f0x38_32;
@@ -199,7 +199,7 @@ void sub_14551f520(struct class_1465cf8b0 *a1)
                         }
                     }
                     *(uint64_u *)v34 = v35->f0x10_64;
-                    sub_144d9c130(v35, 24);
+                    ((void (*)(FD_ANYARGS))sub_144d9c130)(v35, 24);
                     a1->f0x40_32 = a1->f0x40_32 - 1;
                 }
             }
@@ -320,7 +320,7 @@ L_b34:
             if (v74 == NULL) goto continue_b42;
             do {
                 v75 = (struct s_14551f520_41 *)v74->f0x10_64;
-                sub_144d9c130(v74, 24);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v74, 24);
                 v74 = v75;
             } while (v74 != NULL);
             v73 = a1->f0x50_32;

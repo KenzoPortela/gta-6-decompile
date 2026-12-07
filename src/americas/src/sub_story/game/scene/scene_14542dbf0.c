@@ -65,7 +65,7 @@ uint64_t sub_14542dbf0(struct s_14542dbf0_0 *a1)
     }
     v14 = (struct s_14542dbf0_34 *)sub_144e23bb0(v5);
     if (v14 == NULL) {
-        sub_140962f70((void *)a1 + 136, v1,   &v15);
+        ((uint64_t (*)(FD_ANYARGS))sub_140962f70)((void *)a1 + 136, v1,   &v15);
         return v15;
     }
     if ((uint8_t)sub_140962f60((__clobbered_rcx & 0xffffffffffff0000) | 4) != 0) {
@@ -79,6 +79,6 @@ uint64_t sub_14542dbf0(struct s_14542dbf0_0 *a1)
             }
         }
     }
-    sub_140962f70((void *)a1 + 136, v1,   &v15);
+    ((uint64_t (*)(FD_ANYARGS))sub_140962f70)((void *)a1 + 136, v1,   &v15);
     return v15;
 }

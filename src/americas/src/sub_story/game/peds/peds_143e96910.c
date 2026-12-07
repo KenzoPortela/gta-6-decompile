@@ -257,7 +257,7 @@ L_b58:
             }
         }
         *(uint64_u *)v58 = v59->f0x8_64;
-        sub_144d9c130(v59, 16);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v59, 16);
         *(uint32_u *)&g_1498f7868 = *(uint32_u *)&g_1498f7868 - 1;
     continue_b79:
         v46 = v46 + 1;

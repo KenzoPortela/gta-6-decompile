@@ -48,7 +48,7 @@ L_b1:
     v7 = (uint32_t)v6;
     if ((uint64_t)v4 == (v7 << 5) + (uint64_t)v1) {
         if ((uint32_t)v6 == a1->f0x38_32) {
-            sub_145877110((void *)a1 + 56, ((uint32_t)v6 > 1 ? (uint32_t)v6 >> 1 : 1) + (uint32_t)v6, __noarg);
+            ((void (*)(FD_ANYARGS))sub_145877110)((void *)a1 + 56, ((uint32_t)v6 > 1 ? (uint32_t)v6 >> 1 : 1) + (uint32_t)v6, __noarg);
             v6 = a1->f0x3c_32;
             v7 = v6;
             v1 = (void *)a1->f0x40_64;

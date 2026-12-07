@@ -21,7 +21,7 @@ uint64_t sub_143b7d470(struct s_143b7d470_0 *a1)
 
     if (a1 != NULL) {
         v1 = (struct s_1450caf90_0 *)sub_143b7ac60(a1->f0x9c_32);
-        v2 = *(ptr_u *)&g_14ab56668;
+        v2 = ((struct class_146628a10 *)(*(ptr_u *)&g_14ab56668));
         v3 = v2->f0x20_64;
         for (;;) {
             if ((uint32_t)v3 == 0x1fffe) break;
@@ -35,7 +35,7 @@ uint64_t sub_143b7d470(struct s_143b7d470_0 *a1)
                 *(uint32_u *)v9 = *(uint32_u *)v9 | v2->f0x30_32;
                 v10 = (void *)v2->f0x0_64;
                 if (v10 == NULL) break;
-                v11 = v10 + v2->f0x8_32 * (uint32_t)v3;
+                v11 = ((char *)(v10)) + v2->f0x8_32 * (uint32_t)v3;
                 if (v2->f0x18_64 != 0) {
                     sub_14004c030(v2, v11);
                 }

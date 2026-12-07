@@ -565,7 +565,7 @@ uint64_t sub_14450fd00(uint8_t a1, uint128_t a2)
         if (v1 != NULL) {
             v2 = *(ptr_u *)((void *)v1 + 4296);
             if (v2 != NULL) {
-                return sub_14352e800(v2, a2);
+                return ((uint64_t (*)(FD_ANYARGS))sub_14352e800)(v2, a2);
             }
         }
     }
@@ -803,7 +803,7 @@ uint64_t sub_1445101d0(uint8_t a1, uint32_t a2, uint32_t a3)
         if (v1 != NULL) {
             v2 = *(ptr_u *)((void *)v1 + 4312);
             if (v2 != NULL) {
-                return sub_14067b3e0(v2, ((uint64_t)(a2 + *(uint32_u *)&g_14abbef40) << 32) | a3);
+                return ((uint64_t (*)(FD_ANYARGS))sub_14067b3e0)(v2, ((uint64_t)(a2 + *(uint32_u *)&g_14abbef40) << 32) | a3);
             }
         }
     }
@@ -947,7 +947,7 @@ void sub_1445103c0(struct s_141248370_0 *a1, uint32_t a2, uint32_t a3)
     if (v9 != NULL) {
         v10 = (struct s_14286fde0_0 *)sub_145a0de80(v9->f0x70_64, v9->f0x78_64, 9);
         if (v10 != NULL) {
-            sub_14286fde0(v10, (uint8_t)a2, 9);
+            ((void (*)(FD_ANYARGS))sub_14286fde0)(v10, (uint8_t)a2, 9);
             v11 = a2;
             sub_1433322d0(2, (uint8_t)v11);
             sub_1444fb890(3, v11, a3); return;
@@ -1057,7 +1057,7 @@ int8_t sub_1445105a0(uint8_t a1, struct s_1445105a0_1 *a2, void *a3, uint128_t a
     v14 = (uint128_t)as_u32(v12) ^ u128(0x8000000080000000, 0x8000000080000000);
     v15 = ~insert128(v14, (uint32_t)-(int32_t)(f32_max_x86(as_f32((uint32_t)v14), v12) <= 1e-6f), 0, 32) & (uint128_t)as_u32(f32_max_x86(v12, 15.0f));
     sub_145b77270((void *)v11 + 0x46a0);
-    v16 = (struct s_144a11b40_0 *)sub_1408a3b20(v9->f0x78_64, 551, 98);
+    v16 = (struct s_144a11b40_0 *)((uint64_t (*)(FD_ANYARGS))sub_1408a3b20)(v9->f0x78_64, 551, 98);
     v17 = *(uint128_t *)a3;
     if ((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(v17, 0)) & 7) == 0) {
         v17 = v_shuffle32x4(v17, 0x41200000, 0, 1, 4, 3);
@@ -1983,7 +1983,7 @@ uint64_t sub_144511c00(uint8_t a1, uint128_t a2)
         if (v1 != NULL) {
             v2 = *(ptr_u *)((void *)v1 + 4296);
             if (v2 != NULL) {
-                return sub_14352e810(v2, a2);
+                return ((uint64_t (*)(FD_ANYARGS))sub_14352e810)(v2, a2);
             }
         }
     }

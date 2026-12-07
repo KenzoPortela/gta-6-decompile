@@ -20,7 +20,7 @@ int32_t class_14661fe10::vf4(struct s_14004dc20_0 *a2)
     if (v2 == NULL) {
         v3 = v2;
     } else {
-        v3 = (struct s_14511f670_33 *)sub_14511f6d0(v2->f0x4400_32, v2->f0x4408_64, this->f0x10_32);
+        v3 = (struct s_14511f670_33 *)sub_14511f6d0(v2->f0x4400_32, ((void *)(v2->f0x4408_64)), this->f0x10_32);
     }
     return ((uint64_t)v2 & 0xffffffffffffff00) | ((v2 != NULL) & (uint8_t)(uint64_t)v3);
 }
@@ -49,21 +49,21 @@ int8_t sub_14511f6e0(uint64_t a1, void *a2, uint32_t a3)
         v7 = v5 >> 7;
         for (;;) {
             v8 = v7 & v2;
-            v9 = a2 + (uint64_t)v8 * 144;
+            v9 = ((char *)(a2)) + (uint64_t)v8 * 144;
             v10 = *(uint128_t *)v9;
             v11 = movemask8x16(v_eq8x16(v10, v_shuffle8x16(v6, v6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
             if (v11 != 0) {
                 v12 = (uint16_t)v11;
                 for (;;) {
                     v13 = ctz32(v12);
-                    if (*(uint32_u *)(v9 + ((uint64_t)v13 << 3) + 16) == a3) {
+                    if (*(uint32_u *)(((char *)(v9)) + ((uint64_t)v13 << 3) + 16) == a3) {
                         v14 = v13 | (v8 << 4);
                         if (v14 == -1) {
                             v1 = (uint32_t)a1 << 4;
                             v15 = (uint64_t)(v1 >> 4) * 144 + ((uint64_t)(v1 & 0xf) << 3);
                             if (v15 != (uint64_t)((uint32_t)a1 << 4) * 9) {
                                 v16 = v15 + 16;
-                                v17 = *(uint16_u *)(a2 + v16 + 4) != 0;
+                                v17 = *(uint16_u *)(((char *)(a2)) + v16 + 4) != 0;
                             } else {
                                 v17 = 0;
                             }
@@ -75,7 +75,7 @@ int8_t sub_14511f6e0(uint64_t a1, void *a2, uint32_t a3)
                             v15 = (uint64_t)(v1 >> 4) * 144 + ((uint64_t)(v1 & 0xf) << 3);
                             if (v15 != (uint64_t)((uint32_t)a1 << 4) * 9) {
                                 v16 = v15 + 16;
-                                v17 = *(uint16_u *)(a2 + v16 + 4) != 0;
+                                v17 = *(uint16_u *)(((char *)(a2)) + v16 + 4) != 0;
                             } else {
                                 v17 = 0;
                             }
@@ -83,11 +83,11 @@ int8_t sub_14511f6e0(uint64_t a1, void *a2, uint32_t a3)
                         }
                         v1 = v14;
                         do {
-                            if (sub_overflow_s8(0, *(uint8_t *)(a2 + (uint64_t)(v1 >> 4) * 144 + (v1 & 0xf)))) goto continue_14511f7c9;
+                            if (sub_overflow_s8(0, *(uint8_t *)(((char *)(a2)) + (uint64_t)(v1 >> 4) * 144 + (v1 & 0xf)))) goto continue_14511f7c9;
                             v15 = (uint64_t)(v1 >> 4) * 144 + ((uint64_t)(v1 & 0xf) << 3);
                             if (v15 != (uint64_t)((uint32_t)a1 << 4) * 9) {
                                 v16 = v15 + 16;
-                                v17 = *(uint16_u *)(a2 + v16 + 4) != 0;
+                                v17 = *(uint16_u *)(((char *)(a2)) + v16 + 4) != 0;
                             } else {
                                 v17 = 0;
                             }
@@ -100,7 +100,7 @@ int8_t sub_14511f6e0(uint64_t a1, void *a2, uint32_t a3)
                         v15 = (uint64_t)(v1 >> 4) * 144 + ((uint64_t)(v1 & 0xf) << 3);
                         if (v15 != (uint64_t)((uint32_t)a1 << 4) * 9) {
                             v16 = v15 + 16;
-                            v17 = *(uint16_u *)(a2 + v16 + 4) != 0;
+                            v17 = *(uint16_u *)(((char *)(a2)) + v16 + 4) != 0;
                         } else {
                             v17 = 0;
                         }
@@ -121,7 +121,7 @@ int8_t sub_14511f6e0(uint64_t a1, void *a2, uint32_t a3)
     v15 = (uint64_t)(v1 >> 4) * 144 + ((uint64_t)(v1 & 0xf) << 3);
     if (v15 != (uint64_t)((uint32_t)a1 << 4) * 9) {
         v16 = v15 + 16;
-        v17 = *(uint16_u *)(a2 + v16 + 4) != 0;
+        v17 = *(uint16_u *)(((char *)(a2)) + v16 + 4) != 0;
     } else {
         v17 = 0;
     }

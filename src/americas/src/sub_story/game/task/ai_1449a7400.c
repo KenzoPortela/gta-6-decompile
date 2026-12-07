@@ -78,7 +78,7 @@ void sub_1449a7400(struct class_1466bf8f0 *a1, struct s_1449a7400_1 *a2, void *a
         if ((uint8_t)sub_141807620(v12) == 0) goto continue_b23;
         v13 = *(uint32_u *)(v12 + 156);
         if ((uint8_t)sub_144e24610(v13, 44) != 0) goto continue_b23;
-        v14 = (struct s_1449a7400_38 *)sub_144e24640(v13, 44);
+        v14 = (struct s_1449a7400_38 *)((void * (*)(FD_ANYARGS))sub_144e24640)(v13, 44);
         if (v14 == NULL) goto continue_b23;
         local_128 = *(uint128_t *)(v12 + 112);
         sub_144dc3790(&local_128, &local_108);

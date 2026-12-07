@@ -16,7 +16,7 @@ int32_t sub_145710f70(struct s_145710f70_0 *a1, struct s_145710f70_1 *a2)
     v2 = (struct s_144d88970_0 *)a1->f0x8_64;
     if (((uint64_t)v1 | (uint64_t)v2) != 0) {
         v3 = v1 != NULL ? v1 : v2;
-        sub_144d88970(((uint8_t)(uint64_t)v3 & 1) == 0 ? (uint64_t)v3 : (uint64_t)v3 - 1, a2, a1->f0x18_64,   &v1);
+        ((void (*)(FD_ANYARGS))sub_144d88970)(((uint8_t)(uint64_t)v3 & 1) == 0 ? (uint64_t)v3 : (uint64_t)v3 - 1, a2, a1->f0x18_64,   &v1);
     }
     return ((uint64_t)v1 & 0xffffffffffffff00) | 1;
 }

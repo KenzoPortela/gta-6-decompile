@@ -25,7 +25,7 @@ void *sub_14559dad0(struct s_14559dad0_0 *a1)
     v6 = v2 > v5 ? (uint32_t)v2 : v5;
     a1->f0x8_16 = v6;
     v7 = (uint64_t)v6 << 3;
-    v8 = sub_144f97130(v7 + 8, (uint8_t)v2);
+    v8 = ((uint64_t (*)(FD_ANYARGS))sub_144f97130)(v7 + 8, (uint8_t)v2);
     if (v8 == 0) {
         v9 = NULL;
     } else {

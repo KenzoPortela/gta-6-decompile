@@ -1831,7 +1831,7 @@ void sub_1451b7220(struct s_1451b7220_0 *a1, uint64_t a2, uint64_t a3)
                 v9 = v8->f0x8_32;
             }
             *(uint32_u *)&g_14a04ec00 = v9;
-            sub_1455db934(&g_14a04ec04,   &xmm0);
+            ((uint64_t (*)(FD_ANYARGS))sub_1455db934)(&g_14a04ec04,   &xmm0);
             r9 = __clobbered_r9;
             r10 = __clobbered_r10;
         }
@@ -1851,7 +1851,7 @@ void sub_1451b7220(struct s_1451b7220_0 *a1, uint64_t a2, uint64_t a3)
         *(uint64_u *)&local_e4[20] = 0;
     } else {
         v12 = v10->f0x60_64;
-        v13 = sub_1402ecc90(v12, v10->f0x68_32,   &xmm0);
+        v13 = ((uint64_t (*)(FD_ANYARGS))sub_1402ecc90)(v12, v10->f0x68_32,   &xmm0);
         *(uint64_u *)&local_e4[20] = v13;
         if (v13 == 0) {
             *(uint64_u *)&local_e4[20] = sub_1402ed0e0(v12);
@@ -1915,7 +1915,7 @@ L_b10:
                     v27 = *(uint32_u *)v26;
                     v17 = (uint32_t)-(int32_t)((v27 & 0x16) == 0);
                     if (*(uint64_u *)&local_e4[12] != 0) {
-                        sub_1451b7bf0(*(uint64_u *)&local_e4[12], insert128(xmm0, *(uint16_u *)(v25 + 36), 0, 16), *(uint8_t *)(v25 + 43), a1->f0x38_8,   &v28);
+                        ((uint128_t (*)(FD_ANYARGS))sub_1451b7bf0)(*(uint64_u *)&local_e4[12], insert128(xmm0, *(uint16_u *)(v25 + 36), 0, 16), *(uint8_t *)(v25 + 43), a1->f0x38_8,   &v28);
                         v29 = *(uint32_u *)v26;
                         r9 = __clobbered_r9;
                         r10 = __clobbered_r10;
@@ -2013,7 +2013,7 @@ L_b10:
                                 }
                             }
                             if (*(uint64_u *)&local_e4[12] != 0) {
-                                sub_1451b7bf0(*(uint64_u *)&local_e4[12], insert128(v46, *(uint16_u *)(v52 + 36), 0, 16), *(uint8_t *)(v52 + 43), __noarg,   &v53);
+                                ((uint128_t (*)(FD_ANYARGS))sub_1451b7bf0)(*(uint64_u *)&local_e4[12], insert128(v46, *(uint16_u *)(v52 + 36), 0, 16), *(uint8_t *)(v52 + 43), __noarg,   &v53);
                                 *(uint64_u *)&local_c4[4] = *(uint64_u *)&g_14a9e88c0;
                                 r9 = __clobbered_r9;
                                 r10 = __clobbered_r10;

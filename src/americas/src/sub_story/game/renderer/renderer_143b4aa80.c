@@ -231,7 +231,7 @@ int8_t sub_143b4af20(struct s_143b4af20_0 *a1)
     *(uint32_u *)&local_28[14] = 0;
     *(uint16_u *)&local_28[18] = 0;
     *(uint32_u *)&local_28[20] = 0x3fffff;
-    sub_14076ac80(local_28, a1, (uint8_t)v1);
+    ((void (*)(FD_ANYARGS))sub_14076ac80)(local_28, a1, (uint8_t)v1);
     sub_140004b40(&g_149254a40);
     v4 = (uint8_t)sub_14184a330(*(uint64_u *)&g_14ab56e30, local_28);
     if (v4 == 0) {

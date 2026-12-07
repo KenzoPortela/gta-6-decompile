@@ -22,6 +22,6 @@ void sub_1450467f0(struct s_1450467f0_0 *a1, struct class_146334668 *a2)
         return;
     }
     v3 = (void *)(v1 & 0xfffffffffffffff0);
-    v4 = sub_144e258f0(v3);
-    ((struct class_146334668 *)(a2))->sub_145046880(sub_1450468d0(v2, v3), v4, a1); return;
+    v4 = sub_144e258f0(((struct s_1400016d0_33 *)(v3)));
+    ((struct class_146334668 *)(a2))->sub_145046880(((struct s_140252ef0_32 *)(sub_1450468d0(v2, ((struct s_1400016d0_33 *)(v3))))), v4, ((struct s_1450468b0_0 *)(a1))); return;
 }

@@ -22,12 +22,12 @@ int8_t class_14660bdb0::vf4(struct s_14001a900_33 *a2)
         }
         v2 = v3;
     }
-    v4 = *(ptr_u *)&g_14a9e9058;
+    v4 = ((struct s_140948260_0 *)(*(ptr_u *)&g_14a9e9058));
     v5 = v4->f0x80_32;
     if (v5 == 0) {
         return 0 & 1;
     }
-    v6 = *(ptr_u *)(v4->f0x78_64 + ((uint64_t)(v2 % v5) << 3));
+    v6 = ((struct s_144416a30_33 *)(*(ptr_u *)(v4->f0x78_64 + ((uint64_t)(v2 % v5) << 3))));
     if (v6 == NULL) {
         return 0 & 1;
     }

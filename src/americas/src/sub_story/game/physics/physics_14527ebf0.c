@@ -77,7 +77,7 @@ struct s_14527ebf0_0 *sub_14527ebf0(struct s_14527ebf0_0 *a1, struct s_14527ebf0
         if ((void *)v2 == v8 || !v14) {
             v13 = 0;
         } else {
-            v15 = sub_14082f680(v2, v8, 0);
+            v15 = ((int32_t (*)(FD_ANYARGS))sub_14082f680)(v2, v8, 0);
             v13 = (uint8_t)v15 ^ 1;
             a4 = (uint32_t)a4;
         }

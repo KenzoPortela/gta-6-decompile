@@ -13,5 +13,5 @@ uint64_t sub_1445d2530(struct s_1445d2530_0 *a1, uint32_t a2)
     v1 = (struct s_1445d2530_32 *)a1->f0xe0_64;
     v2 = (uint32_t)v1->f0x143_8 << 24;
     v1->f0x140_32 = (a2 & 0xffffff) | v2;
-    return sub_140eb5080(a1, (uint8_t)a2, (uint8_t)v2);
+    return ((uint64_t (*)(FD_ANYARGS))sub_140eb5080)(a1, (uint8_t)a2, (uint8_t)v2);
 }

@@ -38,7 +38,7 @@ struct class_1465b9070 *class_1465b9070::deleting_dtor(uint32_t a2)
     if (a2 == 0) {
         return this;
     }
-    v1 = *(ptr_u *)&g_149e38458;
+    v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_149e38458));
     v2 = ((uint64_t)this - v1->f0x0_64) / v1->f0x8_32;
     v3 = (*(uint32_u *)(v1->f0x28_64 + ((uint64_t)v2 << 2)) & 0xfffe0000) | v2;
     v4 = v3 < 0xfffe0000 ? v3 + 0x20000 : (v2 & 0x1ffff) | 0x20000;
@@ -124,17 +124,17 @@ void sub_144232310(struct class_1465b9070 *a1, uint32_t a2)
     if ((uint8_t)sub_1441654f0(v4, a2) == 0) {
         return;
     }
-    v5 = (struct s_144232310_36 *)sub_1441656b0(v4->f0x278_64, v4->f0x280_32, v4->f0x2a0_64);
+    v5 = (struct s_144232310_36 *)sub_1441656b0(((void *)(v4->f0x278_64)), v4->f0x280_32, v4->f0x2a0_64);
     v6 = v4->f0x2ac_8;
     if ((v6 & 4) != 0) {
-        v7 = sub_14520d610();
+        v7 = ((uint64_t)(sub_14520d610()));
         v8 = *(uint32_u *)&g_14a958364;
         if (v7 == 0 || v5 == NULL || (v6 & 8) == 0) {
             sub_141b43d40(v8, 1);
         } else {
-            v9 = (void *)v5 + ((v5->f0x29c_8 & 2) == 0 ? (uint64_t)32 : 208);
-            v10 = *(float_u *)(v9 + 24);
-            v11 = *(uint128_t *)(v9 + 16);
+            v9 = ((char *)((void *)v5)) + ((v5->f0x29c_8 & 2) == 0 ? (uint64_t)32 : 208);
+            v10 = *(float_u *)(((char *)(v9)) + 24);
+            v11 = *(uint128_t *)(((char *)(v9)) + 16);
             if (!(v10 > -1.0f)) {
                 v12 = 0xbfc90fdb;
             } else if (!(1.0f > v10)) {
@@ -142,7 +142,7 @@ void sub_144232310(struct class_1465b9070 *a1, uint32_t a2)
             } else {
                 v12 = asinf(v10);
             }
-            v13 = *(uint32_u *)(v9 + 32);
+            v13 = *(uint32_u *)(((char *)(v9)) + 32);
             v14 = *(uint32_u *)v9;
             v15 = *(uint64_u *)atan2f;
             v16 = ((fn_t)v15)(v11 ^ u128(0x8000000080000000, 0x8000000080000000), v_shuffle32x4(v11, v11, 1, 1, 3, 3));
@@ -178,8 +178,8 @@ void class_1465b9070::deleting_dtor_2()
     bool v13;
     struct s_1452e2b10_0 *v14;
 
-    this->vt = (void *)&g_1465b9070;
-    sub_141484dd0(this);
+    this->vt = ((struct class_1465b9070_vtbl *)((void *)&g_1465b9070));
+    sub_141484dd0(((struct s_140007f80_0 *)(this)));
     v1 = this->f0x20_32;
     v2 = (void *)this->f0x28_64;
     v3 = v1 << 4;
@@ -188,7 +188,7 @@ void class_1465b9070::deleting_dtor_2()
     } else {
         v4 = 0;
         for (;;) {
-            if (!sub_overflow_s8(0, *(uint8_t *)(v2 + (uint64_t)(v4 >> 4) * 400 + (v4 & 0xf)))) break;
+            if (!sub_overflow_s8(0, *(uint8_t *)(((char *)(v2)) + (uint64_t)(v4 >> 4) * 400 + (v4 & 0xf)))) break;
             v5 = v4 + 1;
             if (v3 == v5) {
                 v4 = v3;
@@ -201,11 +201,11 @@ void class_1465b9070::deleting_dtor_2()
     v7 = (uint64_t)(v4 >> 4) * 400 + (v4 & 0xf) * 24;
     if (v7 != v6) {
         v8 = v6 + 16;
-        v9 = v2 + 8;
+        v9 = ((char *)(v2)) + 8;
         v10 = v7 + 16;
         do {
-            v11 = v9 + v10;
-            sub_140e4dd30(sub_1454a7930(), v11, 5);
+            v11 = ((char *)(v9)) + v10;
+            sub_140e4dd30(sub_1454a7930(), ((struct s_14030c430_0 *)(v11)), 5);
             if (v4 == v3) {
                 v12 = v3;
                 goto continue_b16;
@@ -215,7 +215,7 @@ void class_1465b9070::deleting_dtor_2()
                 v13 = v12 == v3;
                 if (v12 >= v3) {
                     if (v13) break;
-                } else if (!sub_overflow_s8(0, *(uint8_t *)(v2 + (uint64_t)(v12 >> 4) * 400 + (v12 & 0xf)))) goto continue_b16;
+                } else if (!sub_overflow_s8(0, *(uint8_t *)(((char *)(v2)) + (uint64_t)(v12 >> 4) * 400 + (v12 & 0xf)))) goto continue_b16;
                 v12 = v12 + 1;
             }
             v12 = v3;
@@ -229,7 +229,7 @@ void class_1465b9070::deleting_dtor_2()
         sub_1452e2b10(v14, this->f0x50_16);
     }
     this->f0x58_64 = 0;
-    sub_140005570((void *)this + 32);
+    sub_140005570(((struct s_140005570_0 *)(((char *)((void *)this)) + 32)));
     v15 = this->f0x28_64;
     if (v15 != 0) {
         sub_144d9c130(v15);

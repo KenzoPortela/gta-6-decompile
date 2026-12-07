@@ -88,7 +88,7 @@ int32_t sub_1452efa50(struct s_1452efa50_0 *a1, struct s_1452efa50_1 *a2, uint8_
         }
         v21 = sub_144dd09e0(v20, 7);
         v22 = v2->f0x9c_32;
-        v18 = sub_144eb3550(v22, 7);
+        v18 = ((void * (*)(FD_ANYARGS))sub_144eb3550)(v22, 7);
         if ((uint8_t)v21 != 0) {
             return 0;
         }

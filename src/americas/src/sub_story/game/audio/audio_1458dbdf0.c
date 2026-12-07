@@ -22,7 +22,7 @@ void sub_1458dbdf0(struct class_1465c0100 *a1, struct s_141164b30_0 *a2)
     a1->f0x11c_32 = (uint32_t)sub_141164b30(a2, 1.0f);
     a1->f0x118_32 = 0;
     a1->f0x120_64 = 0;
-    sub_144ed0ab0(1,   &v2);
+    ((__regs_t (*)(FD_ANYARGS))sub_144ed0ab0)(1,   &v2);
     a1->f0x140_32 = v2;
     a1->f0x14f_16 = 1;
     a1->f0x13c_32 = 0;

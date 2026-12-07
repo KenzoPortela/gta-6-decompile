@@ -204,7 +204,7 @@ void sub_145522210(void)
             v3 = v19;
         } else {
             sub_1415acfd0(v8);
-            sub_144d9c130(v8, 96);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v8, 96);
             v3 = v19;
         }
     continue_b23:

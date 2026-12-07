@@ -9,7 +9,7 @@ struct class_1465ec940 *sub_144396d80(struct class_1465ec940 *a1, uint32_t a2)
 {
     ((struct class_1465ec940 *)(a1))->dtor();
     if (a2 != 0) {
-        sub_144d9c130(a1, 224);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(a1, 224);
     }
     return a1;
 }

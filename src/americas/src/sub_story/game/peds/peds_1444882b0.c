@@ -112,6 +112,6 @@ void sub_1444882b0(uint32_t a1, uint32_t a2, float a3, void *a4, uint32_t a5, ui
     *(uint64_u *)v32 = *(uint64_u *)local_58;
     v33 = *(uint32_u *)&local_58[8];
     *(uint32_u *)(v32 + 8) = v33;
-    sub_145b34640(a1, (uint8_t)v33);
+    ((void (*)(FD_ANYARGS))sub_145b34640)(a1, (uint8_t)v33);
     return;
 }

@@ -29,7 +29,7 @@ void sub_145873730(struct s_145873730_0 *a1, void *a2)
         return;
     }
     if (((uint32_t)28 >> (*(uint32_u *)(v1 + 48) & 0x1f)) & 1 && a1->f0x60_8 == 0 && a1->f0x30_64 == (uint64_t)a2) {
-        sub_141a6fd30(a2, (void *)a1 + 32, 28);
+        ((uint64_t (*)(FD_ANYARGS))sub_141a6fd30)(a2, (void *)a1 + 32, 28);
         v2 = (void *)sub_144e688c0(*(uint32_u *)(v1 + 156));
         if (v2 != NULL) {
             VCALL(v2, 35)(v2, 255); return;

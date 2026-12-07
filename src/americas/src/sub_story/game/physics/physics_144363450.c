@@ -51,10 +51,10 @@ void sub_144363450(struct s_144363450_0 *a1, uint32_t a2, uint32_t a3)
         v11 = *(uint32_u *)&local_40[12];
         *(uint32_u *)((uint64_t)(v11 >> 4) * 80 + *(uint64_u *)local_40 + ((uint64_t)(v11 & 0xf) << 2) + 16) = local_48;
     }
-    sub_14011f4e0(v2,   &v12);
+    ((void (*)(FD_ANYARGS))sub_14011f4e0)(v2,   &v12);
     v13 = (void *)(v9 + 28);
     if (as_f32((uint32_t)v12) > *(float_u *)v13) {
-        sub_14011f4e0(v2,   &v14);
+        ((void (*)(FD_ANYARGS))sub_14011f4e0)(v2,   &v14);
         *(uint32_u *)v13 = v14;
     }
     *(uint32_u *)v10 = local_48;

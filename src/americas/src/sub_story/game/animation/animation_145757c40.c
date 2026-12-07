@@ -14,7 +14,7 @@ void sub_145757c40(struct s_145757c40_0 *a1, struct class_1462f97e8 *a2)
     v1 = a1->f0x4_32;
     if (v1 == a1->f0x0_32) {
         v2 = v1 >> 1;
-        sub_1413d3370(a1, (v1 > 1 ? v2 : 1) + v1, (uint8_t)v2);
+        ((void (*)(FD_ANYARGS))sub_1413d3370)(a1, (v1 > 1 ? v2 : 1) + v1, (uint8_t)v2);
     }
     v3 = (void *)a1->f0x10_64;
     v4 = a1->f0xc_32;

@@ -41,12 +41,12 @@ int8_t sub_145023970(struct s_145023970_0 *a1, void *a2, void *a3, struct s_1450
             v7 = (struct s_145023970_32 *)sub_145165400();
             v8 = (void *)(v7->f0x8_64 + *(uint16_u *)((void *)a1 + (v4 << 1) + 112) * v7->f0x14_32);
             if (*(uint16_u *)(v8 + 150) != 0) {
-                sub_145023d20(v8, &local_88, 0, a4, a2,   &v7);
+                ((void (*)(FD_ANYARGS))sub_145023d20)(v8, &local_88, 0, a4, a2,   &v7);
                 v9 = v8 + 32;
                 *(uint128_t *)v9 = v_shuffle32x4(local_88, *(uint128_u *)v9, 0, 1, 2, 7);
             }
             if (*(uint16_u *)(v8 + 158) != 0) {
-                sub_145023d20(v8, &local_98, 1, v5, local_b0,   &v7);
+                ((void (*)(FD_ANYARGS))sub_145023d20)(v8, &local_98, 1, v5, local_b0,   &v7);
                 v10 = v8 + 48;
                 *(uint128_t *)v10 = v_shuffle32x4(local_98, *(uint128_u *)v10, 0, 1, 2, 7);
             }
@@ -133,7 +133,7 @@ int8_t sub_145023c00(struct s_145023c00_0 *a1, void *a2, void *a3)
 
     sub_145023c50(a1, 0, a2);
     sub_145023c50(a1, 1, a3);
-    v1 = sub_145023c90(a1, 1);
+    v1 = ((int8_t (*)(FD_ANYARGS))sub_145023c90)(a1, 1);
     a1->f0x6c_32 = 0;
     a1->f0x7c_32 = 0;
     return v1;

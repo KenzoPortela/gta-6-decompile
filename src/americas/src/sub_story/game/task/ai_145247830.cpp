@@ -21,7 +21,7 @@ int8_t class_146610cd0::vf4(struct s_14004dc20_0 *a2)
         if (v2 != NULL) {
             v3 = *(uint32_u *)&g_14abbef40;
             local_1c = 0;
-            v4 = sub_1452478a0(v2->f0x67b8_32, v2->f0x67c0_64, this->f0x14_32, &local_1c);
+            v4 = sub_1452478a0(v2->f0x67b8_32, ((void *)(v2->f0x67c0_64)), this->f0x14_32, &local_1c);
             return (local_1c == v3) & (uint8_t)v4;
         }
     }
@@ -43,20 +43,20 @@ int8_t sub_1452478a0(uint32_t a1, void *a2, uint32_t a3, void *a4)
     v3 = a3 >> 7;
     for (;;) {
         v4 = v3 & v1;
-        v5 = a2 + (uint64_t)v4 * 272;
+        v5 = ((char *)(a2)) + (uint64_t)v4 * 272;
         v6 = *(uint128_t *)v5;
         v7 = movemask8x16(v_eq8x16(v6, v_shuffle8x16(v2, v2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
         if (v7 != 0) {
-            v8 = v5 + 16;
+            v8 = ((char *)(v5)) + 16;
             v9 = (uint16_t)v7;
             do {
                 v10 = ctz32(v9);
-                if (*(uint32_u *)(v8 + (v10 << 4)) != a3) goto continue_1452478f7;
+                if (*(uint32_u *)(((char *)(v8)) + (v10 << 4)) != a3) goto continue_1452478f7;
                 v11 = (v4 << 4) | v10;
                 if (v11 == -1) {
                     return 0;
                 }
-                v12 = *(ptr_u *)(a2 + (uint64_t)(v11 >> 4) * 272 + ((v10 & 0xf) << 4) + 24);
+                v12 = ((struct s_1452478a0_32 *)(*(ptr_u *)(((char *)(a2)) + (uint64_t)(v11 >> 4) * 272 + ((v10 & 0xf) << 4) + 24)));
                 if (v12 == NULL || (v12->f0x1a_8 == 0 && v12->f0x18_16 == 0)) {
                     return 0;
                 }

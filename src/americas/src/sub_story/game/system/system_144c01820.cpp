@@ -17,7 +17,7 @@ int32_t sub_144c01820(uint64_t a1)
     if ((uint8_t)sub_144da3550(*(uint64_u *)&local_20[8]) == 0) {
         v1 = 0;
     } else {
-        v1 = sub_1431603c0(local_20);
+        v1 = sub_1431603c0(((struct class_1463cdd30 *)(local_20)));
     }
     return v1;
 }
@@ -29,7 +29,7 @@ int8_t sub_144c01860(struct s_144c01860_0 *a1)
     uint64_t local_10;
 
     v1 = *(uint64_u *)&g_14abce178;
-    v2 = *(ptr_u *)a1->f0x0_64;
+    v2 = ((struct s_140001830_35 *)(*(ptr_u *)a1->f0x0_64));
     local_10 = (uint64_t)v2;
     if (((v1 + 0x1fffff >= (uint64_t)v2) & (v1 <= (uint64_t)v2)) == 1) {
         v3 = *(uint64_u *)&g_14abce1e8;

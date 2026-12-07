@@ -33,7 +33,7 @@ uint64_t class_1465d38f0__vf1(uint64_t a1, struct s_14004dc20_0 *a2)
                 v4 = (struct s_144311bd0_34 *)sub_144ecfea0(v3);
                 v5 = v4->f0x10_32;
                 local_28 = *(uint128_t *)v4;
-                sub_144edcc50(&local_28, v5, 1,   &v6);
+                ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_28, v5, 1,   &v6);
                 return sub_142da4a30(v1, v6);
             }
             v1 = (struct s_144311bd0_32 *)v3;

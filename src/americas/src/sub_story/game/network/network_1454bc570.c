@@ -69,7 +69,7 @@ void sub_1454bc570(struct s_1454bc570_0 *a1, void *a2)
     v7 = (uint64_t)v1 + 112;
     local_118 = *(uint128_t *)v7;
     sub_144dc3790(&local_118, local_108);
-    sub_144e75ec0(local_108, 0,   &v8);
+    ((uint64_t (*)(FD_ANYARGS))sub_144e75ec0)(local_108, 0,   &v8);
     v9 = local_138;
     v10 = *(float_u *)&g_1492e1a68;
     v11 = v_shuffle32x4(v_fmul32x4(v9, v9), 0, 0, 1, 2, 7);
@@ -160,7 +160,7 @@ void sub_1454bc570(struct s_1454bc570_0 *a1, void *a2)
             v46 = v_fmuladd32x4(v_shuffle64x2(v45, v45, 1, 3), 0x4200000042000000, v44);
             v47 = a1->f0x180_64 + (v33 << 1);
             *(uint128_t *)v47 = v46;
-            sub_1454bc970(*(uint32_u *)v2,   &v48);
+            ((void (*)(FD_ANYARGS))sub_1454bc970)(*(uint32_u *)v2,   &v48);
             *(uint32_u *)(v47 + 32) = v48;
             *(uint8_t *)(v47 + 44) = *(uint8_t *)(v35 + 20) & 1;
             v49 = *(float_u *)(v35 + 12);

@@ -17,7 +17,7 @@ struct class_1466ff250 *class_14668da50::vf3()
         v1->f0x14_8 = 0;
         v1->f0x18_64 = (uint64_t)this;
         v1->f0x20_64 = 0;
-        v1->vt = (void *)&g_1466ff250;
+        v1->vt = ((struct class_1466ff250_vtbl *)((void *)&g_1466ff250));
         v1->f0x28_64 = 0x1ffff;
         v1->f0x30_8 = 0;
         v1->f0x34_32 = 0x1ffff;

@@ -12,8 +12,8 @@ int32_t class_14664df50::vf4(struct s_14004dc20_0 *a2)
     uint64_t v1, v2;
     uint32_t v3;
 
-    v1 = sub_14520d610();
-    v2 = sub_144e6ea00(a2, 0);
+    v1 = ((uint64_t)(sub_14520d610()));
+    v2 = ((uint64_t)(sub_144e6ea00(a2, 0)));
     if (((v2 != v1) | (v2 == 0)) != 0) {
         v3 = 0;
     } else {

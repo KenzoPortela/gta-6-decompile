@@ -45,7 +45,7 @@ void sub_145376570(void *a1, void *a2, uint64_t a3)
             if (v2 == (uint64_t)v3) break;
         }
     }
-    sub_1406c1410(*(uint8_t *)(a1 + 1416),   &v5);
+    ((void (*)(FD_ANYARGS))sub_1406c1410)(*(uint8_t *)(a1 + 1416),   &v5);
     v6 = (struct s_140434eb0_0 *)sub_1451dc340(*(uint64_u *)(a1 + 8));
     if (v6 == NULL) {
         v7 = a1 + 164;

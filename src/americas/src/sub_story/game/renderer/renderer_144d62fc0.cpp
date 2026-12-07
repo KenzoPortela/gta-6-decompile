@@ -9,6 +9,6 @@
 void *class_146741b60::vf27(void *a2)
 {
     ((struct class_14673d360 *)((struct class_14673d360 *)this))->vf27(a2);
-    sub_145490090(*(uint64_u *)a2 + 112, (void *)this + 112);
+    sub_145490090(((struct s_14041fc70_0 *)(*(uint64_u *)a2 + 112)), ((struct s_140d5fa90_0 *)(((char *)((void *)this)) + 112)));
     return a2;
 }

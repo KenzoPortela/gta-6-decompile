@@ -191,7 +191,7 @@ L_b22:
                 return v28;
             }
             v33 = (struct s_140c96c20_1 *)a2->f0x38_64;
-            v34 = (struct s_140c96c20_0 *)sub_1450da530(v5->f0x9c_32, 127);
+            v34 = (struct s_140c96c20_0 *)((void * (*)(FD_ANYARGS))sub_1450da530)(v5->f0x9c_32, 127);
             if (v33 != NULL && v34 != NULL) {
                 if ((uint8_t)sub_140c96c20(v34, v33) != 0) {
                     return 0;

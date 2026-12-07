@@ -93,7 +93,7 @@ L_b5:
     return;
 L_145077359:
     sub_145078970(&local_78, v3, 0, 0xffffffff);
-    sub_1401b8af0(&local_78, a2, v1, 255);
+    ((void (*)(FD_ANYARGS))sub_1401b8af0)(&local_78, a2, v1, 255);
     return;
 }
 

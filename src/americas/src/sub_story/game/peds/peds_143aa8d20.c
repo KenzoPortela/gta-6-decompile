@@ -122,14 +122,14 @@ void sub_143aa8d20(struct s_143aa8d20_0 *a1, struct s_143aa8d20_1 *a2, struct s_
                     sub_1452444e0(local_e8, &local_108);
                     v25 = *(uint32_u *)&local_e8[16];
                     local_118 = *(uint128_t *)local_e8;
-                    sub_144edcc50(&local_118, v25, 1,   &v26);
+                    ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_118, v25, 1,   &v26);
                     *(uint32_u *)&local_c8[16] = 0;
                     *(uint128_t *)local_c8 = 0;
                     local_128 = v24;
                     sub_1452444e0(local_c8, &local_128);
                     v27 = *(uint32_u *)&local_c8[16];
                     local_138 = *(uint128_t *)local_c8;
-                    sub_144edcc50(&local_138, v27, 1,   &v28);
+                    ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_138, v27, 1,   &v28);
                     v29 = as_f32((uint32_t)v28) - as_f32((uint32_t)v26);
                     v30 = as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= v29), 0x40490fdb, u128(0xc0490fdbc0490fdb, 0xc0490fdbc0490fdb)));
                     v31 = fmodf(v30 + v29, 6.2831855f);

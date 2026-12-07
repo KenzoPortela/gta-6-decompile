@@ -135,7 +135,7 @@ __regs_t sub_1452fed30(struct s_1452fed30_0 *a1, uint64_t a2, struct s_1452fed30
             local_90 = v16;
             v17 = 2;
             v18 = 0x3f800000;
-            sub_140552a80(a1, a2, v17, v18, __unset(stack_28), __unset(stack_30),   &xmm0,   &a3);
+            ((void (*)(FD_ANYARGS))sub_140552a80)(a1, a2, v17, v18, __unset(stack_28), __unset(stack_30),   &xmm0,   &a3);
             return __regs(  (uint64_t)a3,   xmm0);
         }
     }
@@ -170,7 +170,7 @@ __regs_t sub_1452fed30(struct s_1452fed30_0 *a1, uint64_t a2, struct s_1452fed30
             if ((*(uint8_t *)(v27 + 8) & 0x20) == 0) {
                 v28 = v20 + ((int64_t)v25 << 2);
                 v18 = insert128(v18, as_u32(as_f32((uint32_t)v18) + *(float_u *)v28), 0, 32);
-                sub_14003a6f0(*(uint64_u *)&local_80[8], v26,   &v29);
+                ((uint64_t (*)(FD_ANYARGS))sub_14003a6f0)(*(uint64_u *)&local_80[8], v26,   &v29);
                 *(uint32_u *)v28 = v29;
                 v25 = v25 + 1;
             }
@@ -187,6 +187,6 @@ __regs_t sub_1452fed30(struct s_1452fed30_0 *a1, uint64_t a2, struct s_1452fed30
     a1 = *(ptr_u *)&local_80[24];
     a2 = *(uint64_u *)&local_80[16];
     v17 = *(uint32_u *)&local_80[36];
-    sub_140552a80(a1, a2, v17, v18, __unset(stack_28), __unset(stack_30),   &xmm0,   &a3);
+    ((void (*)(FD_ANYARGS))sub_140552a80)(a1, a2, v17, v18, __unset(stack_28), __unset(stack_30),   &xmm0,   &a3);
     return __regs(  (uint64_t)a3,   xmm0);
 }

@@ -17,7 +17,7 @@ int32_t sub_144c00a70(uint64_t a1, uint32_t a2)
     if ((uint8_t)sub_144da3550(*(uint64_u *)&local_28[8]) == 0) {
         v1 = 0;
     } else {
-        sub_14315e860(local_28, &local_2c, a2);
+        sub_14315e860(((struct s_140014c20_0 *)(local_28)), &local_2c, a2);
         v1 = local_2c;
     }
     return v1;

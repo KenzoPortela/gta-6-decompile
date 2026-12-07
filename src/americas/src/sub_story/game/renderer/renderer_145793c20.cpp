@@ -11,10 +11,10 @@ void sub_145793c20(struct class_14666a240 *a1)
 {
     uint32_t local_14;
 
-    sub_144ecf9d0(a1);
+    sub_144ecf9d0(((struct class_1463ca1c0 *)(a1)));
     if ((uint8_t)sub_145793c70(a1) != 0) {
         local_14 = 1;
-        sub_141643590(a1, &local_14, __noarg, __noarg);
+        sub_141643590(((struct class_1463fa7c0 *)(a1)), &local_14, __noarg, __noarg);
         ((struct class_14666a240 *)(a1))->vf132(local_14);
     }
     sub_144ecf9b0(); return;
@@ -22,5 +22,5 @@ void sub_145793c20(struct class_14666a240 *a1)
 
 int32_t sub_145793c70(struct class_14666a240 *a1)
 {
-    return sub_141288e10((void *)a1 + 608, a1->f0x10_64, 0x6f6d59f7);
+    return sub_141288e10(((struct class_146657060 *)(((char *)((void *)a1)) + 608)), ((struct s_1400016d0_33 *)(a1->f0x10_64)), 0x6f6d59f7);
 }

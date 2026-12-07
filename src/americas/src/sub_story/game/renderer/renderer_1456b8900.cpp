@@ -34,7 +34,7 @@ void sub_1456b8930(struct class_146404bd0 *a1, struct s_1403f1b10_1 *a2)
 void class_14640a7d0::sub_1456b8940()
 {
     this->f0x50_32 = this->f0x50_32 + 1;
-    sub_140c47c80((void *)this + 24); return;
+    sub_140c47c80(((struct s_1403fb050_0 *)(((char *)((void *)this)) + 24))); return;
 }
 
 int8_t sub_1456b8950(uint8_t a1)
@@ -44,7 +44,7 @@ int8_t sub_1456b8950(uint8_t a1)
 
 void sub_1456b8960(struct class_146404bd0 *a1)
 {
-    sub_144ecf9d0(a1);
+    sub_144ecf9d0(((struct class_1463ca1c0 *)(a1)));
     a1->f0xa30_8 = a1->f0xa30_8 | 0x20;
     sub_144ecf9b0(); return;
 }
@@ -93,7 +93,7 @@ void sub_1456b89f0(struct class_146404bd0 *a1)
     a1->f0xa28_64 = v2;
     v3 = (int32_t)(a1->f0xd0_32 << 7) >> 25;
     if (v3 != 21 && (v3 > 42 || !(((uint64_t)0x40000880000 >> ((uint64_t)v3 & 0x3f)) & 1))) {
-        sub_1404071a0(a1, a1->f0x10_64);
+        sub_1404071a0(a1, ((void *)(a1->f0x10_64)));
         v2 = a1->f0xa28_64;
     }
     a1->f0xa28_64 = v2 & 0xffffffefffffffff;

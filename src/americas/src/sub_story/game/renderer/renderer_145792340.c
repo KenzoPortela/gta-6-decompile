@@ -130,7 +130,7 @@ void sub_145792340(void *a1, struct s_145792340_1 *a2, uint8_t a3)
                         v41 = v41 * 0.5f;
                         goto L_b38;
                     }
-                    sub_140ec9e50(v31, 0,   &v42);
+                    ((uint64_t (*)(FD_ANYARGS))sub_140ec9e50)(v31, 0,   &v42);
                     v41 = f32_max_x86(as_f32((uint32_t)v42) * 2.5f, v41);
                     if (a3 == 5) {
                         v41 = v41 * 0.5f;

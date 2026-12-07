@@ -7,12 +7,12 @@
 struct class_146385068 *class_146385068::ctor()
 {
     ((struct class_146385038 *)((struct class_146385038 *)this))->ctor();
-    this->vt = (void *)&g_146385068;
-    *(uint64_u *)((void *)this + 40) = 0x41f0000040c00000;
-    *(uint64_u *)((void *)this + 48) = 0x40a0000000000000;
+    this->vt = ((struct class_146385068_vtbl *)((void *)&g_146385068));
+    *(uint64_u *)(((char *)((void *)this)) + 40) = 0x41f0000040c00000;
+    *(uint64_u *)(((char *)((void *)this)) + 48) = 0x40a0000000000000;
     this->f0x38_64 = 0x41f0000042480000;
     this->f0x40_64 = 0x23dcccccd;
-    *(uint64_u *)((void *)this + 72) = 0x41f0000041a00000;
-    *(uint64_u *)((void *)this + 80) = 0x42f0000043340000;
+    *(uint64_u *)(((char *)((void *)this)) + 72) = 0x41f0000041a00000;
+    *(uint64_u *)(((char *)((void *)this)) + 80) = 0x42f0000043340000;
     return this;
 }

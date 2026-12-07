@@ -180,7 +180,7 @@ void sub_145438a90(struct s_145438a90_0 *a1, struct s_145438a90_1 *a2, void *a3)
                     if (v9->f0x30_8 == 2) {
                         if ((uint8_t)sub_140ed2ad0(a1, 10) == 0) {
                             v20 = a1->f0x30_8;
-                            v21 = (struct s_1407e3090_0 *)sub_1453df200(v20, 10);
+                            v21 = (struct s_1407e3090_0 *)((void * (*)(FD_ANYARGS))sub_1453df200)(v20, 10);
                             if (v21 != NULL) {
                                 v22 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)v20 << 3));
                                 v23 = (uint32_t)(((uint64_t)a1 - v22->f0x0_64) / v22->f0x8_32) & 0x1ffff;

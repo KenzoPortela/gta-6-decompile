@@ -12,7 +12,7 @@ int32_t class_1466422a0::vf4()
     uint32_t v2;
     struct s_144613a80_33 *v4;
 
-    v1 = *(uint8_t *)(sub_145073c10() + 3058);
+    v1 = *(uint8_t *)(((char *)(sub_145073c10())) + 3058);
     v2 = this->f0x10_32;
     if ((int32_t)v2 < 1) {
         v3 = 0;

@@ -16,9 +16,9 @@ struct class_14667fdc0 *class_14667fdc0::ctor_2(struct s_144821d60_1 *a2)
     uint64_t v1, v2;
 
     ((struct class_14667fd30 *)((struct class_14667fd30 *)this))->ctor(1);
-    this->vt = (void *)&g_14667fdc0;
+    this->vt = ((struct class_14667fdc0_vtbl *)((void *)&g_14667fdc0));
     v1 = a2->f0x8_64;
-    sub_144fc2180(14, (int8_t)a2->f0x17_8 < 0 ? (uint64_t)&a2->f0x8_64 : (v1 != 0 ? v1 : (uint64_t)&g_14678d1bb),   &v2);
+    ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(14, (int8_t)a2->f0x17_8 < 0 ? (uint64_t)&a2->f0x8_64 : (v1 != 0 ? v1 : (uint64_t)&g_14678d1bb),   &v2);
     this->f0x18_32 = v2;
     this->f0x1c_8 = 0;
     if (a2->f0x18_8 == 1) {

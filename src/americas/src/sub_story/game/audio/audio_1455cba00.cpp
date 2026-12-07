@@ -13,7 +13,7 @@ void class_1465f4440::sub_1455cba00(void *a2, uint64_t a3, uint64_t a4)
     uint32_t v6;
 
     v1 = (void *)(uint64_t)this->vt;
-    v2 = *(uint64_u *)(v1 + 56);
+    v2 = *(uint64_u *)(((char *)(v1)) + 56);
     if (v2 != (uint64_t)class_1465f4440__vf7) {
         v3 = ((fn_t)v2)(this);
         v1 = (void *)(uint64_t)this->vt;
@@ -22,7 +22,7 @@ void class_1465f4440::sub_1455cba00(void *a2, uint64_t a3, uint64_t a4)
     } else {
         v3 = *(uint64_u *)(this->f0x160_64 + 64);
     }
-    v4 = *(uint64_u *)(v1 + 40);
+    v4 = *(uint64_u *)(((char *)(v1)) + 40);
     v5 = (uint8_t)a4 + 24;
     v6 = (a4 & 0xffffffffffffff00) | v5;
     if (v4 != (uint64_t)class_1465f4440__vf5) {

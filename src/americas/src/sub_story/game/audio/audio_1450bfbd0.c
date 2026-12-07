@@ -12,7 +12,7 @@ void sub_1450bfbd0(struct s_1450bfbd0_0 *a1, uint64_t a2)
     if (v1 != (uint64_t)sub_1450bfbf0) {
         ((fn_t)v1)(v2, a2, sub_1450bfbf0); return;
     }
-    sub_1450bfbf0(v2, a2, sub_1450bfbf0); return;
+    ((void (*)(FD_ANYARGS))sub_1450bfbf0)(v2, a2, sub_1450bfbf0); return;
 }
 
 void sub_1450bfbf0(struct s_1450bfbf0_0 *a1, uint64_t a2)

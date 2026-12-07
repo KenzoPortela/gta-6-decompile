@@ -35,7 +35,7 @@ void sub_144c20020(struct s_1402a6520_1 *a1, struct s_144c20020_1 *a2, uint128_t
     *(uint64_u *)&local_50[16] = a4;
     *(uint64_u *)&local_50[24] = 0x903600000010;
     *(uint16_u *)&local_50[32] = 1;
-    v4 = (struct s_144c20020_32 *)sub_1426720a0(local_50);
+    v4 = (struct s_144c20020_32 *)sub_1426720a0(((struct s_1426720a0_0 *)(local_50)));
     if (v4 == NULL) {
         return;
     }

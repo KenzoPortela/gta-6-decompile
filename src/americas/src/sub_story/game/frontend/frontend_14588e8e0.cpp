@@ -10,22 +10,22 @@
 struct class_1465add40 *class_1465add40::ctor(struct s_140f31930_1 *a2)
 {
     ((struct class_1465adee0 *)((struct class_1465adee0 *)this))->ctor(a2);
-    this->vt = (void *)&g_1465add40;
+    this->vt = ((struct class_1465add40_vtbl *)((void *)&g_1465add40));
     this->f0x270_64 = (uint64_t)a2;
-    *(uint128_u *)((void *)this + 632) = 0;
+    *(uint128_u *)(((char *)((void *)this)) + 632) = 0;
     this->f0x288_32 = 0;
-    *(uint128_u *)((void *)this + 655) = 0;
-    *(uint128_u *)((void *)this + 668) = 0;
+    *(uint128_u *)(((char *)((void *)this)) + 655) = 0;
+    *(uint128_u *)(((char *)((void *)this)) + 668) = 0;
     this->f0x2ac_8 = this->f0x2ac_8 & 0xe0;
     this->f0x2b0_64 = 0;
     this->f0x2b8_64 = 0xffffffff0001ffff;
-    *(uint64_u *)((void *)this + 704) = 0x3f800000;
-    *(uint64_u *)((void *)this + 712) = 0;
-    *(uint64_u *)((void *)this + 720) = 0x3f80000000000000;
-    *(uint64_u *)((void *)this + 728) = 0;
-    *(uint64_u *)((void *)this + 736) = 0;
-    *(uint64_u *)((void *)this + 744) = 0x3f800000;
-    *(uint128_t *)((void *)this + 752) = 0;
+    *(uint64_u *)(((char *)((void *)this)) + 704) = 0x3f800000;
+    *(uint64_u *)(((char *)((void *)this)) + 712) = 0;
+    *(uint64_u *)(((char *)((void *)this)) + 720) = 0x3f80000000000000;
+    *(uint64_u *)(((char *)((void *)this)) + 728) = 0;
+    *(uint64_u *)(((char *)((void *)this)) + 736) = 0;
+    *(uint64_u *)(((char *)((void *)this)) + 744) = 0x3f800000;
+    *(uint128_t *)(((char *)((void *)this)) + 752) = 0;
     this->f0x300_64 = 0;
     this->f0x308_64 = 0x3ffffffff;
     this->f0x310_32 = 0;

@@ -59,7 +59,7 @@ void sub_14451eae0(struct s_14451eae0_0 *a1)
         sub_14259ed20((void *)v2 + 32);
         sub_14259ed20((void *)v2 + 16);
         sub_14259ed20(v2);
-        sub_144d9c130(v2, 72);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v2, 72);
         a1->f0xf0_64 = 0;
     }
     a1->f0x90_64 = 0;

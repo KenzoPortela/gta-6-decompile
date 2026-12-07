@@ -76,7 +76,7 @@ void sub_143b0ca90(struct s_143b0ca90_0 *a1, void *a2)
                 goto L_b5;
             }
         }
-        sub_140b162f0(sub_144fa1860(v9->f0x9c_32), 25,   &v10);
+        ((void * (*)(FD_ANYARGS))sub_140b162f0)(sub_144fa1860(v9->f0x9c_32), 25,   &v10);
         v1 = a1->f0x8_64;
     }
 L_b5:
@@ -287,7 +287,7 @@ void sub_143b0d010(struct s_143b0d010_0 *a1, void *a2, uint128_t a3)
             v47 = *(float_u *)(v46->f0x10_64 + 120);
         }
     }
-    sub_144dd13d0(v3->f0x8_64,   &v48);
+    ((struct s_144dd13d0_16 * (*)(FD_ANYARGS))sub_144dd13d0)(v3->f0x8_64,   &v48);
     v49 = (uint32_t)v48;
     v50 = v_shuffle32x4(v49, v49, 0, 0, 0, 0);
     v51 = rcpps(v50);

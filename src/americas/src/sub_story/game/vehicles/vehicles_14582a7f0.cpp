@@ -23,8 +23,8 @@ uint64_t sub_14582a7f0(struct s_14582a7f0_0 *a1, uint64_t a2, struct s_14582a7f0
         v3 = (void *)a1->f0x10_64;
         v4 = ((uint64_t)v2 << 4) + (uint64_t)v3;
         do {
-            v1 = ((fn_t)*(uint64_u *)(v3 + 8))(*(uint64_u *)v3, a3);
-            v3 = v3 + 16;
+            v1 = ((fn_t)*(uint64_u *)(((char *)(v3)) + 8))(*(uint64_u *)v3, a3);
+            v3 = ((char *)(v3)) + 16;
         } while ((uint64_t)v3 != v4);
     }
     return v1;
@@ -32,7 +32,7 @@ uint64_t sub_14582a7f0(struct s_14582a7f0_0 *a1, uint64_t a2, struct s_14582a7f0
 
 void sub_14582a840(struct s_14582a840_0 *a1, uint64_t a2)
 {
-    sub_14582a880(a1->f0x4_32, a1->f0x8_64, a2); return;
+    sub_14582a880(a1->f0x4_32, ((struct s_14582a880_1 *)(a1->f0x8_64)), a2); return;
 }
 
 uint64_t class_1465435d0::vf1()
@@ -53,7 +53,7 @@ void sub_14582a880(int32_t a1, struct s_14582a880_1 *a2, uint64_t a3)
         if (v1 != NULL) {
             v2 = (struct s_144e98dd0_0 *)v1->f0x10_64;
             if (v2 != NULL) {
-                v3 = *(ptr_u *)&g_1499ab050;
+                v3 = ((struct s_14001b020_1 *)(*(ptr_u *)&g_1499ab050));
                 v4 = (a3 - v3->f0x0_64) / v3->f0x8_32;
                 sub_144e98dd0(v2, v4, 1); return;
             }

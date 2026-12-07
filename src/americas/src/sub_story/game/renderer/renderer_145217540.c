@@ -53,7 +53,7 @@ void sub_145217540(void)
     }
     *(uint64_u *)&g_1485666e0 = 0;
     *(uint32_u *)&g_1485666d8 = 0;
-    sub_144fc2180(0, "Recipe",   &v8);
+    ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, "Recipe",   &v8);
     v9 = *(ptr_u *)&g_1485681f8;
     if (v9 == NULL) {
         return;
@@ -81,7 +81,7 @@ void sub_145217540(void)
         v14 = *(uint32_u *)&g_1485666dc;
         if (v14 == *(uint32_u *)&g_1485666d8) {
             v15 = v14 >> 1;
-            sub_1456b5410((v14 > 1 ? v15 : 1) + v14, (uint8_t)v15);
+            ((void (*)(FD_ANYARGS))sub_1456b5410)((v14 > 1 ? v15 : 1) + v14, (uint8_t)v15);
             v16 = *(uint32_u *)&g_1485666dc;
         } else {
             v16 = v14;

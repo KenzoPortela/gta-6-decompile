@@ -16,7 +16,7 @@ void class_1466845e0::vf53(struct s_14023f840_40 *a2, uint32_t a3)
             v1 = sub_145228e90(a2->f0x497_8);
             v2 = this->f0x118_32;
             if (((v2 == 0) | ((uint32_t)v1 <= v2)) == 0) {
-                sub_140249260(this, 0xffffff, 1);
+                sub_140249260(((struct s_140049600_0 *)(this)), 0xffffff, 1);
                 this->f0x118_32 = 0;
                 this->f0x111_8 = 0;
             }

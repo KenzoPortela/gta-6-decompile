@@ -78,7 +78,7 @@ void sub_143d4bdd0(struct s_143d4bdd0_0 *a1)
     }
     v5 = a1->f0x0_64 + 8;
     v6 = *(uint64_u *)v5;
-    if (sub_144e98af0(v6, 28)   == 0) {
+    if (((uint64_t (*)(FD_ANYARGS))sub_144e98af0)(v6, 28)   == 0) {
         return;
     }
     if (v3->f0x38_64 == 0) {

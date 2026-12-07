@@ -180,7 +180,7 @@ void sub_1451614e0(struct s_1451614e0_0 *a1, float a2, void *a3)
                             if (*(uint32_u *)(g_14909a448 + ((uint64_t)v50 << 2)) != 0) goto continue_b31;
                             local_140 = (uint64_t)v39;
                             local_148 = (uint64_t)v43;
-                            sub_140053b00(v50, 144);
+                            ((void (*)(FD_ANYARGS))sub_140053b00)(v50, 144);
                             v43 = (struct s_1451614e0_36 *)local_148;
                             v51 = v43->f0xc_32;
                             if (v48 == v51) {

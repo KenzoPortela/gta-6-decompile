@@ -1122,7 +1122,7 @@ uint64_t sub_144d73de0(uint64_t a1, struct s_144d73de0_1 *a2, struct s_144d73de0
 
 uint64_t sub_144d73ed0(uint64_t a1, uint64_t a2, struct s_144d73ed0_2 *a3)
 {
-    return sub_144d744d0(*(uint64_u *)(*(uint64_u *)(a3->f0x10_64 + 64) + 768));
+    return ((uint64_t (*)(FD_ANYARGS))sub_144d744d0)(*(uint64_u *)(*(uint64_u *)(a3->f0x10_64 + 64) + 768));
 }
 
 uint64_t sub_144d73ef0(uint64_t a1, struct s_144d73ef0_1 *a2, struct s_144d73ef0_2 *a3, struct s_144d73ef0_3 *a4)

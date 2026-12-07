@@ -30,7 +30,7 @@ int8_t class_14660c410::vf4(struct s_14004dc20_0 *a2)
     if (v3 != NULL) {
         *(uint64_u *)local_20 = 0;
         *(uint64_u *)&local_20[16] = 0;
-        v4 = sub_1403092b0(v3->f0xe0_64, local_20);
+        v4 = sub_1403092b0(((struct class_146401c40 *)(v3->f0xe0_64)), ((struct s_1403092b0_1 *)(local_20)));
         if ((uint8_t)v4 != 0) {
             v5 = this->f0x14_8 != 3;
             if (*(uint8_t *)(local_48 + v5 + 56) != 0) {

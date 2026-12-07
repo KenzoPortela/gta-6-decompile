@@ -51,7 +51,7 @@ int8_t sub_144c251b0(struct s_144c251b0_0 *a1, struct s_144c251b0_1 *a2, struct 
             v10 = v12;
             v11 = a2->f0x5c_32;
         }
-        sub_1424436c0(&local_3c, v10, v9->f0x38_32, v11, v5,   &v3);
+        ((void (*)(FD_ANYARGS))sub_1424436c0)(&local_3c, v10, v9->f0x38_32, v11, v5,   &v3);
         v13 = local_3c;
         *(uint32_u *)v1 = v13;
         v8 = v13;

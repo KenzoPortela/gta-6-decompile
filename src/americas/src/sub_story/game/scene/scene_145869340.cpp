@@ -18,10 +18,10 @@ void class_146682f50::vf4()
         v3 = (uint64_t)v2 << 2;
         v4 = 0;
         do {
-            v5 = *(uint32_u *)(v1 + v4);
+            v5 = *(uint32_u *)(((char *)(v1)) + v4);
             v6 = (uint64_t)v5 & 0x1ffff;
             if (v6 == 0x1ffff) goto continue_b8;
-            v7 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v5 >> 17) & 0x1f) << 3));
+            v7 = ((struct s_140002320_36 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v5 >> 17) & 0x1f) << 3))));
             if (v7 == NULL) goto continue_b8;
             v8 = *(uint32_u *)(v7->f0x28_64 + (v6 << 2));
             if (((v8 >> 17) & 0x3ff) != v5 >> 22) goto continue_b8;
@@ -38,7 +38,7 @@ void class_146682f50::vf4()
     }
     this->f0x14_32 = 0;
     if (v1 != NULL) {
-        sub_144d9c130(v1);
+        sub_144d9c130(((uint64_t)(v1)));
     }
     this->f0x18_64 = 0;
     this->f0x10_32 = 0;

@@ -23,7 +23,7 @@ int32_t class_1465e3740::vf9()
             break;
         }
         v4 = v3 + 1;
-        if (*(uint8_t *)(*(uint64_u *)((void *)this + (v3 << 3) + 128) + 62) == 1) break;
+        if (*(uint8_t *)(*(uint64_u *)(((char *)((void *)this)) + (v3 << 3) + 128) + 62) == 1) break;
         v3 = v4;
     }
     return v4 >= v1;

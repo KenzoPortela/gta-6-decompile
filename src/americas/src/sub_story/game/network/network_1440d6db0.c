@@ -121,7 +121,7 @@ void sub_1440d6db0(uint32_t a1)
                     *(uint32_u *)v29 = v37;
                     v13->f0x1c_32 = 0;
                     if (!v36) {
-                        sub_144d9c130(v35, 0);
+                        ((void (*)(FD_ANYARGS))sub_144d9c130)(v35, 0);
                     }
                 } else {
                     *(uint32_u *)v32 = v34;
@@ -191,7 +191,7 @@ void sub_1440d6db0(uint32_t a1)
                 *(uint32_u *)v48 = v58;
                 *(uint32_u *)v52 = 0;
                 if (!v57) {
-                    sub_144d9c130(v56, 0);
+                    ((void (*)(FD_ANYARGS))sub_144d9c130)(v56, 0);
                 }
             } else {
                 *(uint32_u *)v51 = v55;

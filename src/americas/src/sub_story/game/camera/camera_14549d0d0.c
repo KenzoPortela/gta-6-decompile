@@ -110,7 +110,7 @@ void sub_14549d0d0(uint32_t a1, uint64_t a2, struct s_14549d0d0_2 *a3, struct s_
             if ((uint8_t)(v27 != 0x3fffff ? (uint32_t)((v26 == v27) & (v26 != 0x3fffff)) : (uint32_t)(v26 == 0x3fffff)) == 1) {
                 v25->f0x88_16 = *(uint16_u *)(a2 + 136);
             }
-            sub_140c32260(local_8e8, local_900, v6, 0x3fffff);
+            ((void (*)(FD_ANYARGS))sub_140c32260)(local_8e8, local_900, v6, 0x3fffff);
             if (*(uint8_t *)&local_900[16] == 1) {
                 v28 = *(uint32_u *)&local_900[12];
                 v29 = ((v28 & 0xf) << 4) + ((uint64_t)(v28 >> 4) * 272 + *(uint64_u *)local_900);

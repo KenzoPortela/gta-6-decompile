@@ -54,7 +54,7 @@ uint64_t sub_1453ceaa0(uint32_t a1, uint128_t a2)
                 for (;;) {
                     v21 = *(ptr_u *)(v16 + (v19 << 3));
                     if (v21 != NULL) {
-                        sub_1407ab840(v21, a2, 0);
+                        ((void (*)(FD_ANYARGS))sub_1407ab840)(v21, a2, 0);
                         v20 = *(uint32_u *)v17;
                     }
                     v19 = v19 + 1;

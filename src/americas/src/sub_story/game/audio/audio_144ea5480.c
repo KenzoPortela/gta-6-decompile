@@ -24,5 +24,5 @@ uint64_t sub_144ea54a0(void *a1)
         v2 = sub_1452e4460(*(uint64_u *)(*(uint64_u *)&g_149e39e10 + 72), v1) + 28;
         v3 = atomic_add16(v2, 0xffff);
     }
-    return sub_144ea54e0(a1);
+    return ((uint64_t (*)(FD_ANYARGS))sub_144ea54e0)(a1);
 }

@@ -21,7 +21,7 @@ int8_t class_146358ae0::vf4(struct s_14004dc20_0 *a2)
         return 0;
     }
     sub_140133280(local_12, 1, 1);
-    v2 = sub_1400888c0(v1->f0xf48_32, v1->f0xf50_64, this->f0x14_32);
+    v2 = ((uint64_t)(sub_1400888c0(v1->f0xf48_32, ((void *)(v1->f0xf50_64)), this->f0x14_32)));
     if (v2 != 0) {
         v3 = *(uint64_u *)v2;
         sub_140133500(*(uint8_t *)local_12, *(uint8_t *)&local_12[1]);

@@ -42,7 +42,7 @@ void sub_14546b180(void)
             v6 = *(ptr_u *)&g_1499fc910;
             sub_1455060a0(v6, v5);
         } else {
-            sub_140ad9180(v5,   &v7,   &v8);
+            ((void (*)(FD_ANYARGS))sub_140ad9180)(v5,   &v7,   &v8);
             sub_140ad7960(v5);
             v6 = *(ptr_u *)&g_1499fc910;
             v9 = ((uint64_t)v5 - v6->f0x0_64) / v6->f0x8_32;

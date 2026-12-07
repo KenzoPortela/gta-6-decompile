@@ -30,7 +30,7 @@ void sub_144055a30(struct s_144055a30_0 *a1)
         if (v6 != NULL) {
             sub_14501e9e0(v6 + 48);
             sub_144fefc30(v6 + 40);
-            sub_144d9c130(v6, 72);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v6, 72);
             v5 = a1->f0x10_16;
         }
         v4 = v4 + 1;

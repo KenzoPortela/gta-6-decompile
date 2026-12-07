@@ -8,6 +8,6 @@ int32_t class_1465fb670::vf43()
 {
     uint32_t v1;
 
-    v1 = *(int8_t *)(sub_144dd9bc0(*(uint32_u *)(this->f0xb0_64 + 156)) + 32);
+    v1 = *(int8_t *)(((char *)(sub_144dd9bc0(*(uint32_u *)(this->f0xb0_64 + 156)))) + 32);
     return v1;
 }

@@ -14,14 +14,14 @@ struct s_1401ebae0_34 *class_1461adc00::dtor()
     uint64_t v3, v4;
     struct s_144fd9d80_16 *v6;
 
-    this->vt = (void *)&g_1461adc00;
+    this->vt = ((struct class_1461adc00_vtbl *)((void *)&g_1461adc00));
     v1 = (void *)this->f0x8_64;
     v2 = this->f0x10_16;
     if (v2 != 0) {
         v3 = (uint32_t)v2 << 3;
         v4 = 0;
         do {
-            v5 = *(ptr_u *)(v1 + v4);
+            v5 = *(ptr_u *)(((char *)(v1)) + v4);
             if (v5 != NULL) {
                 VCALL(v5, 0)(v5, 1);
             }

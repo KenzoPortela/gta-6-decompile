@@ -14,7 +14,7 @@ uint64_t class_146634ce0::vf20(struct s_140725550_2 *a2)
     uint32_t v13;
     uint8_t local_38[16];
 
-    sub_140d081c0(this, local_38);
+    sub_140d081c0(((struct class_14663d2d0 *)(this)), local_38);
     v1 = a2->f0x0_f32;
     v2 = 1;
     v3 = *(float_u *)local_38;

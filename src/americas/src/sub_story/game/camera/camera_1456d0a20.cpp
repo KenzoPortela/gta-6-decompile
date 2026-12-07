@@ -8,7 +8,7 @@
 
 uint64_t class_14631ebf0::vf3()
 {
-    sub_141bd72c0((void *)this + 56);
+    sub_141bd72c0(((struct s_1412da940_0 *)(((char *)((void *)this)) + 56)));
     return ((struct class_14631eb30 *)((struct class_14631eb30 *)this))->vf3();
 }
 

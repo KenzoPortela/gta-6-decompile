@@ -19,7 +19,7 @@ struct class_1466c1e70 *class_1466c42c0::vf4()
     struct class_1466c1e70 *v10;
     uint8_t v11;
 
-    v1 = *(ptr_u *)&g_14ab56668;
+    v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_14ab56668));
     v2 = v1->f0x20_64;
     for (;;) {
         if ((uint32_t)v2 == 0x1fffe) break;
@@ -33,19 +33,19 @@ struct class_1466c1e70 *class_1466c42c0::vf4()
             *(uint32_u *)v8 = *(uint32_u *)v8 | v1->f0x30_32;
             v9 = (void *)v1->f0x0_64;
             if (v9 == NULL) break;
-            v10 = v9 + v1->f0x8_32 * (uint32_t)v2;
+            v10 = ((struct class_1466c1e70 *)(((char *)(v9)) + v1->f0x8_32 * (uint32_t)v2));
             if (v1->f0x18_64 != 0) {
                 sub_14004c030(v1, v10);
             }
             v11 = this->f0x284_8;
-            ((struct class_1466c1e70 *)(v10))->ctor((void *)this + 616);
-            v10->vt = (void *)&g_1466c42c0;
-            *(uint8_t *)((void *)v10 + 644) = v11;
-            *(uint32_u *)((void *)v10 + 640) = 0x3e4ccccd;
-            *(uint32_u *)((void *)v10 + 468) = 0;
-            v12 = (void *)v10 + 600;
+            ((struct class_1466c1e70 *)(v10))->ctor(((struct s_1419087c0_1 *)(((char *)((void *)this)) + 616)));
+            v10->vt = ((struct class_1466c1e70_vtbl *)((void *)&g_1466c42c0));
+            *(uint8_t *)(((char *)((void *)v10)) + 644) = v11;
+            *(uint32_u *)(((char *)((void *)v10)) + 640) = 0x3e4ccccd;
+            *(uint32_u *)(((char *)((void *)v10)) + 468) = 0;
+            v12 = ((char *)((void *)v10)) + 600;
             *(uint8_t *)v12 = *(uint8_t *)v12 | 0x84;
-            v13 = (void *)v10 + 208;
+            v13 = ((char *)((void *)v10)) + 208;
             *(uint32_u *)v13 = (*(uint32_u *)v13 & 0xfffff800) | 0x22c;
             if ((*(uint8_t *)&g_14a955055 & 0x10) == 0) {
                 v14 = atomic_or64((uint64_t)&g_14a955050, 0x100000000000);
@@ -53,7 +53,7 @@ struct class_1466c1e70 *class_1466c42c0::vf4()
             if ((*(uint64_u *)&g_14a9550d0 & 0x100000000000) == 0) {
                 v15 = atomic_or64((uint64_t)&g_14a9550d0, 0x100000000000);
             }
-            v16 = (void *)v10 + 197;
+            v16 = ((char *)((void *)v10)) + 197;
             *(uint8_t *)v16 = *(uint8_t *)v16 | 1;
             return v10;
         }

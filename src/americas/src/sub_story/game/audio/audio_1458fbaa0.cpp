@@ -9,7 +9,7 @@ int32_t class_1465f4800::sub_1458fbaa0(void *a2)
 
     v1 = this->f0x12d0_32;
     this->f0x12d0_32 = v1 + 1;
-    *(ptr_u *)((void *)this + ((int64_t)v1 << 3) + 4672) = a2;
+    *(ptr_u *)(((char *)((void *)this)) + ((int64_t)v1 << 3) + 4672) = a2;
     this->f0x1558_8 = 1;
     return v1;
 }

@@ -22,7 +22,7 @@ void class_146687ad0::vf53(struct s_14023f840_40 *a2, uint32_t a3)
     v3 = this->f0x110_32;
     if (((v3 == 0) | ((uint32_t)v2 <= v3)) == 0) {
         if (this->f0x10a_8 == 0) {
-            sub_145228090(this, ((uint64_t)v3 & 0xffffffffffffff00) | v1->f0x38_8, 1);
+            sub_145228090(((struct s_140049600_0 *)(this)), ((uint64_t)v3 & 0xffffffffffffff00) | v1->f0x38_8, 1);
         }
         this->f0x110_32 = 0;
         this->f0x10b_8 = 0;

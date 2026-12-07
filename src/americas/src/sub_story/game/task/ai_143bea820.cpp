@@ -28,18 +28,18 @@ void *class_146340380::vf3(void *a2, struct s_140490ae0_38 *a3)
     v3 = (uint32_t)v1 << 5;
     v4 = 0;
     for (;;) {
-        if (*(uint64_u *)((void *)v2 + v4 + 8) == 0) goto continue_143bea866;
-        v5 = (void *)a3 + 8;
+        if (*(uint64_u *)(((char *)((void *)v2)) + v4 + 8) == 0) goto continue_143bea866;
+        v5 = ((char *)((void *)a3)) + 8;
         *(uint32_u *)&local_278[40] = 64;
         v6 = 0;
         v7 = 0;
         v8 = 0.0f;
         do {
             if (v6 != 64) {
-                v9 = (void *)v2 + v7;
-                v10 = *(ptr_u *)(v9 + 8);
+                v9 = ((char *)((void *)v2)) + v7;
+                v10 = ((struct class_146600350 *)(*(ptr_u *)(((char *)(v9)) + 8)));
                 if (v10 != NULL) {
-                    if ((uint8_t)sub_14519fae0(v10, v5) == 0) goto continue_b17;
+                    if ((uint8_t)sub_14519fae0(v10, ((struct s_1400704c0_1 *)(v5))) == 0) goto continue_b17;
                 }
                 *(ptr_u *)(local_278 + ((uint64_t)v6 << 3) + 48) = v9;
                 v6 = v6 + 1;
@@ -65,7 +65,7 @@ void *class_146340380::vf3(void *a2, struct s_140490ae0_38 *a3)
         v15 = 0;
         v16 = v8 * 1.1920929e-7f * (float)(int32_t)((uint32_t)v13 & 0x7fffff);
         for (;;) {
-            v17 = *(ptr_u *)(local_278 + v15 + 48);
+            v17 = ((struct s_143bea820_32 *)(*(ptr_u *)(local_278 + v15 + 48)));
             v18 = v16 - v17->f0x0_f32;
             v16 = v18;
             if (0.0f >= v18) break;
@@ -89,7 +89,7 @@ void *class_146340380::vf3(void *a2, struct s_140490ae0_38 *a3)
             v22 = 0;
             v23 = 0;
             for (;;) {
-                v24 = as_f32((uint32_t)v22) + *(float_u *)((void *)v2 + v23);
+                v24 = as_f32((uint32_t)v22) + *(float_u *)(((char *)((void *)v2)) + v23);
                 v23 = v23 + 32;
                 if (v3 != v23) {
                     v22 = insert128(v22, as_u32(v24), 0, 32);
@@ -114,7 +114,7 @@ void *class_146340380::vf3(void *a2, struct s_140490ae0_38 *a3)
                     *(uint32_u *)a2 = 0;
                     return a2;
                 }
-                v2 = (void *)v2 + 32;
+                v2 = ((struct s_143bea820_32 *)(((char *)((void *)v2)) + 32));
                 v3 = v3 - 32;
             }
             v19 = (void *)v2->f0x10_64;

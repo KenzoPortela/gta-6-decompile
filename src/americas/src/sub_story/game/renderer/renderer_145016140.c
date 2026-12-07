@@ -18,7 +18,7 @@ int8_t sub_145016140(uint64_t a1, struct s_145016140_1 *a2)
         *(uint64_u *)local_10 = 0;
         *(uint32_u *)&local_10[8] = 0;
         v3 = (v2 >> 11) ^ v2;
-        v4 = sub_14014c950(v3 * 0x8001, a2->f0xc_32, local_10, (uint8_t)v3);
+        v4 = ((int32_t (*)(FD_ANYARGS))sub_14014c950)(v3 * 0x8001, a2->f0xc_32, local_10, (uint8_t)v3);
         v1 = (uint32_t)v4 != 0;
     }
     return v1;

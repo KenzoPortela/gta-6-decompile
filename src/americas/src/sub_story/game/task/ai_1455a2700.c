@@ -32,7 +32,7 @@ int8_t sub_1455a2700(struct s_1455a2700_0 *a1)
     }
     *(uint32_u *)local_40 = 0;
     *(uint64_u *)&local_40[8] = 0;
-    sub_1453b7790(local_40,   &rax);
+    ((uint64_t (*)(FD_ANYARGS))sub_1453b7790)(local_40,   &rax);
     v1 = a1->f0x12c_32;
     v2 = 1;
     if (v1 != 0x1ffff) {
@@ -80,7 +80,7 @@ int8_t sub_1455a2700(struct s_1455a2700_0 *a1)
         }
     }
     while (*(uint32_u *)local_40 != 0) {
-        sub_1453b77c0(local_40,   &rax);
+        ((uint64_t (*)(FD_ANYARGS))sub_1453b77c0)(local_40,   &rax);
     }
     if (v2 == 0) {
         return 0;

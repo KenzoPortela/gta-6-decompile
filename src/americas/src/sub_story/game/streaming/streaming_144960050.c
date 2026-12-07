@@ -31,7 +31,7 @@ void *sub_144960080(struct s_144960080_0 *a1)
             v1 = local_10;
         }
     }
-    sub_144960050(v1 + 8,   &v5);
+    ((void (*)(FD_ANYARGS))sub_144960050)(v1 + 8,   &v5);
     *(uint64_u *)a1->f0x8_64 = 0;
     v6 = (void *)a1->f0x8_64;
     *(uint32_u *)v6 = v5;

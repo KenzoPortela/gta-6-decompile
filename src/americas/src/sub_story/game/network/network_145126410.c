@@ -1053,7 +1053,7 @@ void sub_145127bd0(struct s_145127bd0_0 *a1, struct s_145127bd0_1 *a2, struct s_
         sub_1451280a0((void *)a3 + 5264, local_c8, a2, 2, 0);
     }
     v28 = v_fcmp_olt32x4(u128(0x3727c5ac3727c5ac, 0x3727c5ac3727c5ac), v25) & v_fmul32x4(v_fmuladd32x4(v_fmuladd32x4(v_fmul32x4(v_fmul32x4(v26, v26), v25), u128(0xbf000000bf000000, 0xbf000000bf000000), u128(0x3f0000003f000000, 0x3f0000003f000000)), v26, v26), v22);
-    sub_145128080(a3, local_c8, a1->f0x14c_32, 1,   &v29);
+    ((uint64_t (*)(FD_ANYARGS))sub_145128080)(a3, local_c8, a1->f0x14c_32, 1,   &v29);
     if ((uint8_t)v27 == 0) {
         v30 = as_f32((uint32_t)v29);
     } else {
@@ -1088,7 +1088,7 @@ uint64_t sub_145128080(struct s_145128080_0 *a1, struct s_145128600_1 *a2, uint1
 {
     uint64_t v1;
 
-    sub_145128600(a1, a2, a1->f0x28d8_64, a3, a4,   &v1);
+    ((float (*)(FD_ANYARGS))sub_145128600)(a1, a2, a1->f0x28d8_64, a3, a4,   &v1);
     return v1;
 }
 
@@ -1310,7 +1310,7 @@ void sub_1451284e0(struct s_143623ac0_2 *a1, uint32_t a2, struct s_1451284e0_2 *
     if (v2->f0x30_32 == 4096) {
         v3 = (struct s_143623ac0_1 *)sub_1403cca60(a2);
         if (v3 != NULL) {
-            sub_143623a00(a3, v3, a1, &local_78,   &v4);
+            ((void (*)(FD_ANYARGS))sub_143623a00)(a3, v3, a1, &local_78,   &v4);
             if ((uint8_t)v4 == 0) {
                 v5 = *(uint128_t *)((void *)a1 + 48);
                 *(uint128_t *)local_48 = 0;
@@ -1383,7 +1383,7 @@ float sub_145128600(struct s_145128600_0 *a1, struct s_145128600_1 *a2, uint64_t
             if (!(v16 >= 0.0f)) {
                 v17 = *(uint32_u *)v9;
                 if ((uint8_t)sub_1402652e0(v17) != 0) {
-                    sub_140265630(v17,   &v18);
+                    ((void (*)(FD_ANYARGS))sub_140265630)(v17,   &v18);
                     if (as_f32((uint32_t)v18) > 1.0f || 0.0f > as_f32((uint32_t)v18)) {
                         if (f32_lessgreater(as_f32((uint32_t)v18), 0.0f) || f32_unordered(as_f32((uint32_t)v18), 0.0f)) {
                             v19 = as_f32((uint32_t)~(int32_t)-(int32_t)(as_f32((uint32_t)v18) < 0.0f) & as_u32(f32_min_x86(1.0f, as_f32((uint32_t)v18))));

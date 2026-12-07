@@ -7,7 +7,7 @@
 
 int8_t class_146661740::vf8()
 {
-    return sub_144f65fe0((void *)this + 208);
+    return sub_144f65fe0(((struct s_14013ca70_0 *)(((char *)((void *)this)) + 208)));
 }
 
 int8_t sub_144f65fe0(struct s_1450ea2a0_0 *a1)

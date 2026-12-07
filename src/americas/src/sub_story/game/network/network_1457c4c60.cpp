@@ -15,7 +15,7 @@ int8_t class_1463ccc10::vf3(void *a2, uint128_t a3)
     uint32_t local_130;
     uint8_t local_12c[132];
 
-    v1 = *(uint128_u *)((void *)this + 104);
+    v1 = *(uint128_u *)(((char *)((void *)this)) + 104);
     v2 = *(uint128_t *)a2;
     v3 = v_fsub32x4(v2, v1);
     v4 = v_fmul32x4(v3, v3);
@@ -27,7 +27,7 @@ int8_t class_1463ccc10::vf3(void *a2, uint128_t a3)
     } else {
         v9 = this->f0x74_f32;
         v10 = this->f0x70_32;
-        if ((uint8_t)sub_1457c50d0(v2, v_shuffle32x4(v2, v2, 1, 1, 3, 3), a3, v1, (uint32_t)(v1 >> 32), v7, local_12c, &local_134, &local_130, &local_138) == 0) {
+        if ((uint8_t)sub_1457c50d0(v2, v_shuffle32x4(v2, v2, 1, 1, 3, 3), a3, v1, (uint32_t)(v1 >> 32), v7, ((uint64_t)(local_12c)), ((uint64_t)(&local_134)), ((uint64_t)(&local_130)), ((uint64_t)(&local_138))) == 0) {
             v8 = 0;
         } else {
             local_13c = a3;

@@ -15,9 +15,9 @@ void sub_143be2770(struct s_143be2770_0 *a1)
 
     v1 = (void *)a1->f0x0_64;
     v2 = a1->f0x40_32;
-    local_128 = *(uint128_t *)((void *)a1 + 48);
-    local_138 = *(uint128_t *)((void *)a1 + 32);
-    ((struct class_14623cdb0 *)((struct class_14623cdb0 *)local_118))->ctor(a1->f0x8_64, a1->f0x10_64, &local_138, &local_128, v2);
+    local_128 = *(uint128_t *)(((char *)((void *)a1)) + 48);
+    local_138 = *(uint128_t *)(((char *)((void *)a1)) + 32);
+    ((struct class_14623cdb0 *)((struct class_14623cdb0 *)local_118))->ctor(((struct s_1400016d0_33 *)(a1->f0x8_64)), ((struct s_1400016d0_33 *)(a1->f0x10_64)), &local_138, ((uint64_t)(&local_128)), v2);
     VCALL(v1, 1)(v1, local_118, 0);
     ((struct class_146209880 *)((struct class_146209880 *)local_118))->dtor();
     return;

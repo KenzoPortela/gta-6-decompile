@@ -38,7 +38,7 @@ void *sub_144e326d0(struct s_144e326d0_0 *a1)
     }
     v8 = (struct s_144e326d0_34 *)v3->f0x50_64;
     v9 = (struct s_144e326d0_35 *)v8->f0x8_64;
-    sub_144e32770(v8->f0x0_64, v9->f0x0_64, v9->f0x30_32, v1->f0x8_64,   &v10);
+    ((void (*)(FD_ANYARGS))sub_144e32770)(v8->f0x0_64, v9->f0x0_64, v9->f0x30_32, v1->f0x8_64,   &v10);
     *(uint64_u *)a1->f0x8_64 = 0;
     v11 = (void *)a1->f0x8_64;
     *(uint32_u *)v11 = v10;

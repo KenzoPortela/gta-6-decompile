@@ -25,7 +25,7 @@ int8_t class_146608510::vf4(struct s_14004dc20_0 *a2)
             if (v1 != NULL) {
                 v3 = (struct s_1401d89d0_1 *)v1->f0x0_64;
                 if (v3 != NULL) {
-                    v1 = (struct s_14441e050_32 *)sub_1401d89d0((void *)v1 + 128, v3);
+                    v1 = (struct s_14441e050_32 *)sub_1401d89d0(((struct s_1401eb240_34 *)(((char *)((void *)v1)) + 128)), v3);
                     if (v1 != NULL) {
                         return sub_144333210(v1);
                     }

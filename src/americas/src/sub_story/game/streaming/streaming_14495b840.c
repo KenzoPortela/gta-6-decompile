@@ -32,7 +32,7 @@ int8_t sub_14495b850(struct s_14495b850_0 *a1)
             v1 = (struct s_14495b850_32 *)a1->f0x0_64;
         }
     }
-    v6 = sub_14495b840(*(uint64_u *)(v3->f0x10_64 + 40), v1->f0x8_32, v1->f0x10_32);
+    v6 = ((uint64_t (*)(FD_ANYARGS))sub_14495b840)(*(uint64_u *)(v3->f0x10_64 + 40), v1->f0x8_32, v1->f0x10_32);
     *(uint64_u *)a1->f0x8_64 = (uint8_t)v6;
     return v6;
 }

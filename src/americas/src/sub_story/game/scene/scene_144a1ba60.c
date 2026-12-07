@@ -506,14 +506,14 @@ int8_t sub_144a1c950(struct s_144a1c950_0 *a1, void *a2)
             v11 = 0;
             do {
                 if (*(uint32_u *)(v9 + v11 + 64) == v5) {
-                    sub_143ed1b90(v1, v6,   &v6);
+                    ((void (*)(FD_ANYARGS))sub_143ed1b90)(v1, v6,   &v6);
                     break;
                 }
                 v11 = v11 + 80;
             } while (v10 != v11);
         }
     } else if (v4->f0x28_8 == 1) {
-        sub_143ed1b90(v1, v6,   &v6);
+        ((void (*)(FD_ANYARGS))sub_143ed1b90)(v1, v6,   &v6);
     }
     v12 = VCALL(v1, 4)(v1);
     v13 = *(ptr_u *)(a1->f0x0_64 + 64);

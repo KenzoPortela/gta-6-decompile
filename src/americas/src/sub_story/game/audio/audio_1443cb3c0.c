@@ -58,7 +58,7 @@ void sub_1443cb3c0(struct class_1465f7340 *a1, uint64_t a2)
         if (v14 == 0) {
             v15 = v9;
         } else {
-            sub_144d9c130(v14, 80);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v14, 80);
             v15 = *(uint32_u *)v8;
         }
         v16 = v15 - 1;

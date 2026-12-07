@@ -56,7 +56,7 @@ int8_t sub_1450de4f0(struct s_1450de4f0_0 *a1, struct s_1450de4f0_1 *a2, struct 
             v12 = (((uint32_t)v11 >> 2) * 0x5817) >> 21;
             v13 = (void *)((uint64_t)(v12 * 0xfffffe8c + v11) * 44 + *(uint64_u *)(*(uint64_u *)(v10->f0x98_64 + 16) + (v12 << 4)));
             *(uint8_t *)local_141 = 0;
-            sub_144e9fbf0(a1->f0x8_64, v13, local_141, (uint8_t)v11);
+            ((void * (*)(FD_ANYARGS))sub_144e9fbf0)(a1->f0x8_64, v13, local_141, (uint8_t)v11);
             if (*(uint8_t *)local_141 == 0 && (*(uint8_t *)(v13 + 25) & 2) == 0) {
                 v14 = v3->f0x100_32;
                 v15 = (*(uint8_t *)(v13 + 8) >> 3) & 1;

@@ -11,7 +11,7 @@ int8_t class_1463b57f0::vf37()
 {
     struct s_145752a00_32 *v1, *v2;
 
-    v1 = (struct s_145752a00_32 *)sub_14134cfa0(this, 0);
+    v1 = (struct s_145752a00_32 *)sub_14134cfa0(((struct class_1463b5c60 *)(this)), 0);
     if (v1 != NULL) {
         v2 = (struct s_145752a00_32 *)sub_14177cea0(this);
         if (v2 == NULL) {

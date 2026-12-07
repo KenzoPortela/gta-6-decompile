@@ -23,14 +23,14 @@ uint64_t class_1465c49e0::vf1(struct s_14004dc20_0 *a2)
     if (v1 == NULL) {
         return (uint64_t)v1;
     }
-    if ((*(uint8_t *)((void *)v1 + 368) & 0x40) == 0) {
-        v2 = sub_140da9700(v1, 0);
+    if ((*(uint8_t *)(((char *)((void *)v1)) + 368) & 0x40) == 0) {
+        v2 = sub_140da9700(((struct s_14002fc40_0 *)(v1)), 0);
         if ((uint8_t)v2 == 0) {
             v1 = (struct s_14432ef50_32 *)v2;
         } else {
-            v3 = sub_144f14c70(*(uint32_u *)((void *)v1 + 20), 1);
+            v3 = sub_144f14c70(*(uint32_u *)(((char *)((void *)v1)) + 20), 1);
             if ((uint8_t)v3 == 0) {
-                return sub_141262550(v1, this->f0x10_8, 0);
+                return sub_141262550(((struct s_14002fc40_0 *)(v1)), this->f0x10_8, 0);
             }
             v1 = (struct s_14432ef50_32 *)v3;
         }

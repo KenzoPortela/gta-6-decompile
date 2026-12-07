@@ -16,7 +16,7 @@ int8_t sub_145588f00(struct s_144e258f0_0 *a1)
     if (v1 != NULL) {
         v2 = (v1->f0x1b9_8 & 0x10) | (v1->f0x1bb_8 & 0x20);
         v3 = v2 != 0;
-        v4 = sub_144e34620(v1->f0x170_64, v2);
+        v4 = ((int8_t (*)(FD_ANYARGS))sub_144e34620)(v1->f0x170_64, v2);
         v5 = (uint8_t)v4 & v3;
     } else {
         v5 = 0;

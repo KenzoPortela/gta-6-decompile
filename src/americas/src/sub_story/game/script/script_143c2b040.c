@@ -98,7 +98,7 @@ void sub_143c2b200(struct s_143c2b200_0 *a1, uint32_t a2, void *a3, uint32_t a4,
                     v10 = v_fmuladd32x4(v_shuffle32x4(v9, v9, 0, 0, 0, 0), *(uint128_u *)((void *)a1 + 96), v_fmuladd32x4(v_shuffle32x4(v8, v8, 0, 0, 0, 0), *(uint128_u *)((void *)a1 + 80), v_fmul32x4(v_shuffle32x4(v7, v7, 0, 0, 0, 0), *(uint128_u *)((void *)a1 + 64))));
                     v5 = v_fmul32x4(v10, v5);
                 } else if (a2 <= 1) {
-                    sub_144dd13d0(v4->f0x8_64,   &v11);
+                    ((struct s_144dd13d0_16 * (*)(FD_ANYARGS))sub_144dd13d0)(v4->f0x8_64,   &v11);
                     v12 = (uint32_t)v11;
                     v13 = v_shuffle32x4(v12, v12, 0, 0, 0, 0);
                     v5 = v_fmul32x4(v13, v5);

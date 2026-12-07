@@ -23,19 +23,19 @@ float sub_144366c50(struct s_144366c50_0 *a1, struct class_1466998a0 *a2, uint64
     uint64_t local_c8;
 
     a2->vt->vf19(a2, &local_d8, 1);
-    sub_141af81c0(a2, &local_e8);
+    sub_141af81c0(((struct class_146699020 *)(a2)), &local_e8);
     v1 = v_fsub32x4(local_d8, local_e8);
-    v2 = *(uint8_t *)(sub_144f62e80(*(uint64_u *)(a2->f0x3b30_64 + 8)) + 144);
+    v2 = *(uint8_t *)(sub_144f62e80(((struct class_146696f80 *)(*(uint64_u *)(a2->f0x3b30_64 + 8)))) + 144);
     ((struct class_146698b00 *)((struct class_146698b00 *)&local_c8))->ctor_2(a2, v2, 0);
     local_c8 = (uint64_t)&g_14669b0e0;
-    sub_144e48af0(&local_c8, &local_f8);
+    sub_144e48af0(((struct s_14212dc80_1 *)(&local_c8)), &local_f8);
     v3 = local_f8;
     v4 = v_shuffle32x4(v_fmul32x4(v1, v1), 0, 0, 1, 2, 7);
     v5 = v_fadd32x4(v_shuffle32x4(v4, v4, 0, 2, 4, 6), v_shuffle32x4(v4, v4, 1, 3, 5, 7));
     v6 = v_fadd32x4(v_shuffle32x4(v5, v5, 0, 2, 4, 6), v_shuffle32x4(v5, v5, 1, 3, 5, 7));
     v7 = rsqrtps(v6);
     v8 = rcpps(v3);
-    sub_1415d4170(a2, &local_108);
+    sub_1415d4170(((struct class_146699020 *)(a2)), &local_108);
     v9 = local_108;
     v10 = v_shuffle32x4(v_fmul32x4(v9, v9), 0, 0, 1, 2, 7);
     v11 = v_shuffle32x4(v_fmul32x4(v1, v9), 0, 0, 1, 2, 7);

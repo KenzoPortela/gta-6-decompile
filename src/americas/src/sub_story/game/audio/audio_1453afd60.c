@@ -221,7 +221,7 @@ void sub_1453afd60(struct s_1453afd60_0 *a1, void *a2)
                 v80 = *(uint32_u *)(v24 + 180);
                 local_268 = v76;
                 local_258 = v2;
-                sub_1453b0680(v80, v79, &local_258, &local_268, v75,   &v81);
+                ((float (*)(FD_ANYARGS))sub_1453b0680)(v80, v79, &local_258, &local_268, v75,   &v81);
                 if (!(v77->f0x18_f32 >= 0.0f) || as_f32((uint32_t)v81) > v77->f0x1c_f32) break;
             continue_b21:
                 if (v73 == 31) {

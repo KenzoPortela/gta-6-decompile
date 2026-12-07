@@ -30,7 +30,7 @@ void sub_1458e4d40(struct s_1458e4d40_0 *a1, struct s_1458e4d40_1 *a2)
     v3 = v2 - 6;
     if (v3 > 4) {
         v4 = v1->f0xd0_f32;
-        v5 = sub_1410ced30(v2, v1->f0xd4_32,   &v6);
+        v5 = ((uint64_t (*)(FD_ANYARGS))sub_1410ced30)(v2, v1->f0xd4_32,   &v6);
         v7 = insert128(v6, as_u32(as_f32((uint32_t)v6) * v4), 0, 32);
     } else {
         v7 = v1->f0xd8_32;

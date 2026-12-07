@@ -31,7 +31,7 @@ void sub_145728630(struct s_140fe28b0_0 *a1)
             *(uint16_u *)local_1c = v1->f0x2cfc_16;
             *(uint8_t *)&local_1c[2] = v3;
             *(uint8_t *)&local_1c[3] = 0;
-            sub_141acac90((void *)v1 + 704, local_1c, v3);
+            ((uint64_t (*)(FD_ANYARGS))sub_141acac90)((void *)v1 + 704, local_1c, v3);
         }
     }
     return;

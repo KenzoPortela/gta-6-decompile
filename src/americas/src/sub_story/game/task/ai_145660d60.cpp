@@ -7,10 +7,10 @@
 
 struct xbox__services__Function_void_void__Callable_T18f2d616 *xbox__services__Function_void_void__Callable_T18f2d616::vf0(uint8_t a2)
 {
-    sub_1456607a0(__noarg, this->f0x8_64);
-    sub_145613720(this->f0x8_64, 0);
+    sub_1456607a0(__noarg, ((struct s_14565e9c0_35 *)(this->f0x8_64)));
+    ((uint64_t (*)(FD_ANYARGS))sub_145613720)(this->f0x8_64, 0);
     if ((a2 & 1) != 0) {
-        sub_144d9c130(this, 24);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 24);
     }
     return this;
 }

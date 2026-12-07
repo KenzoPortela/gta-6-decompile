@@ -62,7 +62,7 @@ void sub_145375040(void *a1, uint32_t a2, float a3)
             if (((v13 < v16) & (v15 == NULL)) != 1) {
                 if (0.0f > v14) {
                     sub_144d9c180(v7);
-                    sub_144d9c130(v7, 24);
+                    ((void (*)(FD_ANYARGS))sub_144d9c130)(v7, 24);
                     v17 = *(uint32_u *)v2;
                     if (v17 != 0) {
                         v18 = v6->f0x0_32;
@@ -113,7 +113,7 @@ void sub_145375040(void *a1, uint32_t a2, float a3)
             }
             v5 = v25 - 1;
             sub_144d9c180(v7);
-            sub_144d9c130(v7, 24);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v7, 24);
             v26 = *(uint32_u *)v2;
             if (v26 == 0) {
                 v6 = v15;
@@ -143,7 +143,7 @@ void sub_145375040(void *a1, uint32_t a2, float a3)
             }
         L_b21:
             *(uint64_u *)v19 = *(uint64_u *)(v20 + 16);
-            sub_144d9c130(v20, 24);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v20, 24);
             v29 = v1 + 16;
             *(uint32_u *)v29 = *(uint32_u *)v29 - 1;
             v6 = v15;

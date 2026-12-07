@@ -37,7 +37,7 @@ int32_t class_1465d07e0::vf4(struct s_14004dc20_0 *a2)
             v7 = this->f0x2b_8;
             v8 = this->f0x2a_8;
             v9 = this->f0x28_16;
-            v10 = v4 + ((uint64_t)v5 << 2);
+            v10 = ((char *)(v4)) + ((uint64_t)v5 << 2);
             do {
                 v11 = (uint8_t)sub_143c8c150(v2, *(uint32_u *)v4);
                 if (v7 == 0) {
@@ -48,9 +48,9 @@ int32_t class_1465d07e0::vf4(struct s_14004dc20_0 *a2)
                     } else if (v9 != (uint16_t)v11) {
                         return 0;
                     }
-                    v4 = v4 + 4;
+                    v4 = ((char *)(v4)) + 4;
                 } else {
-                    v4 = v4 + 4;
+                    v4 = ((char *)(v4)) + 4;
                     if (v8 == 0) {
                         if (v9 <= (uint16_t)v11) {
                             return v6;
@@ -69,7 +69,7 @@ int32_t class_1465d07e0::vf4(struct s_14004dc20_0 *a2)
             rdi = 0;
             v14 = 0;
             do {
-                v15 = v14 + (uint8_t)sub_143c8c150(v2, *(uint32_u *)(v4 + rdi));
+                v15 = v14 + (uint8_t)sub_143c8c150(v2, *(uint32_u *)(((char *)(v4)) + rdi));
                 rdi = rdi + 4;
                 v14 = v15;
             } while (v13 != rdi);

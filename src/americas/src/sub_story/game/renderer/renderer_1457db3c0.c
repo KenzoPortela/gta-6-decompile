@@ -44,7 +44,7 @@ void sub_1457db3c0(void *a1, struct s_1457db3c0_1 *a2, void *a3, struct s_1457db
         return;
     }
     local_a8 = 0;
-    sub_1440de9f0(*(uint64_u *)a1,   &v2);
+    ((void (*)(FD_ANYARGS))sub_1440de9f0)(*(uint64_u *)a1,   &v2);
     v3 = *(ptr_u *)a1;
     v4 = f32_min_x86(as_f32((uint32_t)v2), 3.0f);
     v5 = (struct s_1457db3c0_33 *)sub_144dd7540(v3->f0x9c_32);

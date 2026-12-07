@@ -16,13 +16,13 @@ int8_t class_1465b00f0::vf4(uint8_t a2)
     struct s_144198010_32 *v4;
     uint32_t v6, v7;
 
-    if ((uint8_t)sub_144195590(this) == 0 || this->f0x52_8 != 0) {
+    if ((uint8_t)sub_144195590(((struct class_1465afa30 *)(this))) == 0 || this->f0x52_8 != 0) {
         return 0;
     }
     if (a2 == 0) {
         v1 = __clobbered_rcx;
     } else {
-        v2 = sub_144e74830();
+        v2 = ((uint64_t)(sub_144e74830()));
         v3 = *(uint8_t *)(v2 + 793);
         if ((((v3 & 8) == 0) & (((v3 & 0x42) != 0) | *(uint8_t *)(v2 + 792))) != 1) {
             return 0;

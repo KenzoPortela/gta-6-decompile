@@ -12,7 +12,7 @@ int8_t sub_143cdbf40(void *a1)
     uint128_t local_18;
 
     local_18 = *(uint128_u *)a1;
-    sub_1404da950(&local_1c, &local_18);
+    sub_1404da950(&local_1c, ((struct s_1410c9460_3 *)(&local_18)));
     v1 = local_1c;
     if (v1 == 0) {
         return 1;

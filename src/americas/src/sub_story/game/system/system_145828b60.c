@@ -46,9 +46,9 @@ int32_t sub_145828b60(struct s_145828b60_0 *a1, uint32_t a2, uint8_t a3)
         sub_141abf010(a1, v2, sub_140081740(a1, local_30) + 304, a3);
     }
     sub_140004b40(&g_147c332a0);
-    sub_141abe600(sub_141abe5e0(a1, 0), 0);
-    sub_141abe600(sub_141abe5e0(a1, 1), 1);
-    sub_141abe600(sub_141abe5e0(a1, 2), 2);
+    ((void (*)(FD_ANYARGS))sub_141abe600)(sub_141abe5e0(a1, 0), 0);
+    ((void (*)(FD_ANYARGS))sub_141abe600)(sub_141abe5e0(a1, 1), 1);
+    ((void (*)(FD_ANYARGS))sub_141abe600)(sub_141abe5e0(a1, 2), 2);
     sub_144d9dab0(&g_147c332a0);
     sub_145828eb0(a1, 0, a2);
     v3 = (__clobbered_rdx & 0xffffffffffffff00) | 1;

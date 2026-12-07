@@ -85,7 +85,7 @@ struct s_1457211b0_16 *sub_1457211b0(struct s_1457211b0_0 *a1)
     v45 = (uint32_t)v_truncsats32to16x4(v_ftosi_rtz32x4(v44));
     v46 = (void *)a1 + 704;
     *(uint128_t *)v46 = v_shuffle32x4(v_shuffle32x4(v42, v_fmuladd32x4(v_fneg32x4(v44), u128(0x4200000042000000, 0x4200000042000000), v43), 4, 5, 2, 3), v_add16x8(v_shuffle32x4(v45, v45, 0, 0, 0, 0), v38), 0, 1, 2, 7);
-    sub_1404a8d90((void *)a1 + 568,   &v47);
+    ((void (*)(FD_ANYARGS))sub_1404a8d90)((void *)a1 + 568,   &v47);
     v48 = (uint32_t)v47;
     v49 = *(uint128_t *)v46;
     local_d8 = v_shuffle32x4(v48, v48, 0, 0, 0, 0);

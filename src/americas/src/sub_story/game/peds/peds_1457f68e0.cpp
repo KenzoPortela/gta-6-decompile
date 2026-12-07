@@ -20,5 +20,5 @@ void class_14637af90::vf3(uint32_t a2)
     }
     this->f0x10_32 = this->f0x18_32;
     this->f0xc_32 = 0;
-    sub_14158eb00((void *)this + 32); return;
+    sub_14158eb00(((struct s_1400f9e50_32 *)(((char *)((void *)this)) + 32))); return;
 }

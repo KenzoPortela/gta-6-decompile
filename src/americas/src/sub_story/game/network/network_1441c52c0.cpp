@@ -24,10 +24,10 @@ struct class_1465b4d40 *class_1465b5000::vf4(struct s_140143bb0_42 *a2)
         v1->f0x18_8 = this->f0xc_8;
         v4 = this->f0xd_8;
         v1->f0x19_8 = v4;
-        v1->vt = (void *)&g_1465b4d40;
+        v1->vt = ((struct class_1465b4d40_vtbl *)((void *)&g_1465b4d40));
         v1->f0x20_32 = 0;
         v1->f0x28_32 = 0;
-        v1->f0x24_32 = (uint32_t)sub_14074ab10(this->f0x1c_32, v4);
+        v1->f0x24_32 = (uint32_t)((int32_t (*)(FD_ANYARGS))sub_14074ab10)(this->f0x1c_32, v4);
     }
     return v1;
 }

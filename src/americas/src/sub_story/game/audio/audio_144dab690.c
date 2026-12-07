@@ -401,11 +401,11 @@ void sub_144dabd20(struct s_144dabd20_0 *a1)
     }
     switch ((uint64_t)v4) {
     case 0: case 2: case 6:
-        sub_144dabe00(a1, 0); return;
+        ((int8_t (*)(FD_ANYARGS))sub_144dabe00)(a1, 0); return;
     case 1:
         break;
     case 3: case 4: case 7:
-        sub_143e42980(a1, 0); return;
+        ((void (*)(FD_ANYARGS))sub_143e42980)(a1, 0); return;
     case 5:
         __trap("bp");
     default:
@@ -518,7 +518,7 @@ void sub_144dabf60(struct s_144dabf60_0 *a1)
     }
     v2 = (a1->f0xe_8 >> 1) & 7;
     v3 = (uint8_t)v1 >= v2 ? (uint32_t)v2 : (uint32_t)(uint8_t)v1;
-    sub_1400e9cb0(v2);
+    ((void (*)(FD_ANYARGS))sub_1400e9cb0)(v2);
     v4 = a1->f0x8_32;
     *(uint16_u *)&local_b8[100] = 0;
     v5 = v4 & 0x3ffff;

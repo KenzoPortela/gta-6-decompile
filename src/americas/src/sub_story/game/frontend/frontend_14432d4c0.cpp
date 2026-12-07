@@ -39,14 +39,14 @@ int8_t class_1465c4dc0::vf4(struct s_14002dec0_36 *a2)
         v6 = (uint64_t)v4 << 3;
         v7 = 0;
         do {
-            v8 = *(ptr_u *)(v5 + v7);
+            v8 = ((struct s_1400535c0_34 *)(*(ptr_u *)(((char *)(v5)) + v7)));
             if (v8 == NULL) goto continue_b8;
             if (((uint8_t (*)(FD_ANYARGS))VCALL(v8, 0))(v8, 0x741eeb28)   == 0) goto continue_b8;
-            v9 = (struct s_14432d4c0_36 *)sub_14432bb00(v8, v2);
+            v9 = (struct s_14432d4c0_36 *)sub_14432bb00(((struct s_140019090_34 *)(v8)), ((struct s_140214ba0_0 *)(v2)));
             if (v9 == NULL) {
                 return 0;
             }
-            v10 = sub_14432d580(v9->f0x10_32, v9->f0x18_64, this->f0x10_32);
+            v10 = sub_14432d580(v9->f0x10_32, ((void *)(v9->f0x18_64)), this->f0x10_32);
             return (uint8_t)v10 ^ this->f0x14_8;
         continue_b8:
             v7 = v7 + 8;
@@ -59,7 +59,7 @@ int8_t class_1465c4dc0::vf4(struct s_14002dec0_36 *a2)
 
 struct class_14659e650 *class_1465c4dc0__vf10(void)
 {
-    return *(ptr_u *)&g_146cbce20;
+    return ((struct class_14659e650 *)(*(ptr_u *)&g_146cbce20));
 }
 
 int32_t sub_14432d580(uint32_t a1, void *a2, uint32_t a3)
@@ -76,20 +76,20 @@ int32_t sub_14432d580(uint32_t a1, void *a2, uint32_t a3)
     v3 = a3 >> 7;
     for (;;) {
         v4 = v3 & v1;
-        v5 = a2 + (uint64_t)v4 * 208;
+        v5 = ((char *)(a2)) + (uint64_t)v4 * 208;
         v6 = *(uint128_t *)v5;
         v7 = movemask8x16(v_eq8x16(v6, v_shuffle8x16(v2, v2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
         if (v7 != 0) {
-            v8 = v5 + 16;
+            v8 = ((char *)(v5)) + 16;
             v9 = (uint16_t)v7;
             do {
                 v10 = ctz32(v9);
-                if (*(uint32_u *)(v8 + (uint64_t)v10 * 12) != a3) goto continue_14432d5d8;
+                if (*(uint32_u *)(((char *)(v8)) + (uint64_t)v10 * 12) != a3) goto continue_14432d5d8;
                 v11 = (v4 << 4) | v10;
                 if (v11 == -1) {
                     return 0;
                 }
-                return (uint32_t)*(uint8_t *)(a2 + (uint64_t)(v11 >> 4) * 208 + (uint64_t)(v10 & 0xf) * 12 + 24);
+                return (uint32_t)*(uint8_t *)(((char *)(a2)) + (uint64_t)(v11 >> 4) * 208 + (uint64_t)(v10 & 0xf) * 12 + 24);
             continue_14432d5d8:
                 v12 = (v9 - 1) & v9;
                 v9 = v12;

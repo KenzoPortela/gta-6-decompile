@@ -47,7 +47,7 @@ struct class_1465b4f20 *class_1465b5140::vf4(uint64_t a2, struct s_140143bb0_42 
         v1->f0x28_64 = 0x100000001;
         v1->f0x38_64 = 0xf000ff;
         v1->f0x40_16 = 256;
-        v1->vt = (void *)&g_1465b4f20;
+        v1->vt = ((struct class_1465b4f20_vtbl *)((void *)&g_1465b4f20));
         v1->f0x48_64 = 0;
         ((struct class_1465b4cb0 *)(v1))->sub_141405720(1);
         sub_14199bf00(v1);
@@ -61,17 +61,17 @@ void sub_14575af60(struct s_14575af60_0 *a1, uint32_t a2)
     uint32_t v2;
 
     if (a2 < 2) {
-        v1 = (void *)a1 + 16;
+        v1 = ((char *)((void *)a1)) + 16;
     } else {
         v1 = (void *)sub_144d9c140(4, (uint64_t)a2 << 3);
     }
     v2 = a1->f0x4_32;
     if (v2 != 0) {
-        memcpy(v1, a1->f0x8_64, (uint64_t)v2 << 3);
+        memcpy(v1, ((void *)(a1->f0x8_64)), (uint64_t)v2 << 3);
     }
     v3 = (void *)a1->f0x8_64;
     if (((v3 == NULL) | ((uint64_t)a1 + 16 == (uint64_t)v3)) == 0) {
-        sub_144d9c130(v3);
+        sub_144d9c130(((uint64_t)(v3)));
     }
     a1->f0x8_64 = (uint64_t)v1;
     a1->f0x0_32 = a2;
@@ -127,13 +127,13 @@ void sub_14575afe0(struct s_14575afe0_0 *a1, uint64_t a2)
         do {
             if (v13 != NULL) {
                 *(uint64_u *)v13 = 0xf000ff;
-                *(uint64_u *)(v13 + 8) = 0xf000ff;
-                *(uint32_u *)(v13 + 16) = 0xf000ff;
-                *(uint128_u *)(v13 + 20) = 0;
-                *(uint32_u *)(v13 + 36) = 0;
-                *(uint32_u *)(v13 + 40) = 0;
+                *(uint64_u *)(((char *)(v13)) + 8) = 0xf000ff;
+                *(uint32_u *)(((char *)(v13)) + 16) = 0xf000ff;
+                *(uint128_u *)(((char *)(v13)) + 20) = 0;
+                *(uint32_u *)(((char *)(v13)) + 36) = 0;
+                *(uint32_u *)(((char *)(v13)) + 40) = 0;
             }
-            v13 = v13 + 48;
+            v13 = ((char *)(v13)) + 48;
             v14 = v14 - 48;
         } while (v14 != 0);
     }

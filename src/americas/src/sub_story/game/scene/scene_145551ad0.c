@@ -17,7 +17,7 @@ void sub_145551ad0(struct s_145551ad0_0 *a1, uint32_t a2)
         if (v3 <= (int32_t)a1->f0x24_32) {
             v4 = (uint32_t)1 << ((uint8_t)a2 & 0x1f);
             v5 = atomic_or32(v1, v4);
-            sub_144e98dd0(a1, a2, 0, v4); return;
+            ((void (*)(FD_ANYARGS))sub_144e98dd0)(a1, a2, 0, v4); return;
         }
         v6 = atomic_add32((uint64_t)&a1->f0x20_32, 0xffffffff);
     }

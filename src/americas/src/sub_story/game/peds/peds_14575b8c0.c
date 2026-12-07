@@ -93,7 +93,7 @@ void sub_14575b8c0(struct s_14575b8c0_0 *a1, struct s_14575b8c0_1 *a2, struct s_
     if ((v7->f0xfc_8 & 0x10) == 0) {
         v28 = *(uint128_t *)((void *)a2 + 96);
         v29 = as_f32(a5) * a3->f0x0_f32 * v6->f0x8_f32;
-        sub_140577660(v2->f0x8_64, local_c8);
+        ((uint64_t (*)(FD_ANYARGS))sub_140577660)(v2->f0x8_64, local_c8);
         v30 = (uint128_t)as_u32(v29 * *(float_u *)&local_c8[8]);
         local_b8 = v_fmul32x4(v_shuffle32x4(v30, v30, 0, 0, 0, 0), v28);
         sub_1402c95e0(v2, &local_b8);

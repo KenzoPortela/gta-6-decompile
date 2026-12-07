@@ -8,5 +8,5 @@
 uint64_t sub_1444f14a0(void)
 {
     sub_144ec8b40();
-    return sub_1422de100(sub_14178a960());
+    return ((uint64_t (*)(FD_ANYARGS))sub_1422de100)(sub_14178a960());
 }

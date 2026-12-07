@@ -260,7 +260,7 @@ int8_t sub_14526dcd0(uint32_t a1, struct s_14526dcd0_1 *a2)
             if (v4 != NULL) {
                 v5 = v2 * v1->f0x8_32;
                 *(uint128_t *)local_18 = 0;
-                class_1462e68f0__vf68((struct class_1462e68f0 *)((uint64_t)v4 + v5), local_18,   &rax);
+                ((uint64_t (*)(FD_ANYARGS))class_1462e68f0__vf68)((struct class_1462e68f0 *)((uint64_t)v4 + v5), local_18,   &rax);
                 if (*(float_u *)&local_18[12] > 0.3f) {
                     return 1;
                 }

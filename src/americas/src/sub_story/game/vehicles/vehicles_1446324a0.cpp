@@ -5,6 +5,7 @@
 #include "americas/src/sub_story/game/scene/scene_140989c90.h"
 #include "americas/src/sub_story/game/renderer/renderer_1413e0600.h"
 #include "americas/src/sub_story/game/task/ai_1414f5320.h"
+uint64_t std__Xbad_function_call(FD_ANYARGS);
 
 void class_14665a420::vf2(void *a2)
 {
@@ -15,7 +16,7 @@ void class_14665a420::vf2(void *a2)
     void *v6;
     uint64_t local_28;
 
-    v1 = *(ptr_u *)a2;
+    v1 = ((struct class_146651560 *)(*(ptr_u *)a2));
     if (v1 == NULL) {
         return;
     }
@@ -26,7 +27,7 @@ void class_14665a420::vf2(void *a2)
             if (v3 - 2 >= v1->f0x68_32) {
                 v4 = 0;
             } else {
-                v4 = *(uint64_u *)((void *)v1 + (v3 << 3) + 16);
+                v4 = *(uint64_u *)(((char *)((void *)v1)) + (v3 << 3) + 16);
             }
             v5 = (struct s_1446324a0_33 *)this->f0x8_64;
             local_28 = v4;

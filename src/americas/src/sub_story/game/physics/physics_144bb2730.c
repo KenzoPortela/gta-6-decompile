@@ -124,7 +124,7 @@ void sub_144bb2730(void *a1, void *a2, uint32_t a3)
             if (v30 != 0) {
                 v26 = (struct s_144bb2730_47 *)(((uint64_t)v29 & 0xffffffffffffff00) | v30);
             } else {
-                sub_1455db994(  &v26);
+                ((void (*)(FD_ANYARGS))sub_1455db994)(  &v26);
             }
         } else {
             v27 = *(uint64_u *)&local_168[96];
@@ -134,7 +134,7 @@ void sub_144bb2730(void *a1, void *a2, uint32_t a3)
         if (*(uint16_u *)v28 == 0) {
             v31 = *(ptr_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3));
             if (v31->f0x8_8 == 0) {
-                sub_1455db994(  &v31);
+                ((void (*)(FD_ANYARGS))sub_1455db994)(  &v31);
             }
             v32 = *(uint16_u *)v27;
             *(uint64_u *)local_e0 = 0;

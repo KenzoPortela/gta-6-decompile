@@ -13,12 +13,12 @@ uint64_t class_1465463b0::vf1(uint32_t a2)
     if (v1 >= a2) {
         v2 = v1;
     } else {
-        v3 = (void *)this + 56;
+        v3 = ((char *)((void *)this)) + 56;
         v4 = (uint64_t)a2 << 5;
         v2 = (uint64_t)v1 << 5;
         do {
-            v5 = v3 + v2;
-            *(uint128_u *)(v5 + 13) = 0;
+            v5 = ((char *)(v3)) + v2;
+            *(uint128_u *)(((char *)(v5)) + 13) = 0;
             *(uint128_u *)v5 = 0;
             v2 = v2 + 32;
         } while (v4 != v2);

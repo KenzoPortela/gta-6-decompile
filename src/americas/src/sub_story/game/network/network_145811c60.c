@@ -25,7 +25,7 @@ void sub_145811c60(struct s_145811c60_0 *a1)
     v8 = *(uint8_t *)&g_149e2f514;
     *(uint64_u *)&g_14ab7ef38 = v7;
     v9 = *(float_u *)(g_149e2f508 + (v8 << 2));
-    v10 = sub_141a531c0(a1->f0x9c_32, 208);
+    v10 = ((int32_t (*)(FD_ANYARGS))sub_141a531c0)(a1->f0x9c_32, 208);
     if (v3 > v6 && (int32_t)v10 > 0) {
         sub_145811de0(a1, 1); return;
     }

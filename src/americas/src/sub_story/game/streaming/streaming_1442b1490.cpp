@@ -52,7 +52,7 @@ int8_t class_1465d04e0::vf4(struct s_14002dec0_36 *a2)
     local_50 = (uint64_t)this;
     ((struct class_1465d04e0_vtbl *)v8)->vf11(this, &local_44, a2);
     v9 = local_44;
-    v10 = (uint32_t)sub_143653a80(v5->f0x8_64, v9);
+    v10 = (uint32_t)sub_143653a80(((struct s_140527560_0 *)(v5->f0x8_64)), v9);
     v11 = (struct s_1442b1490_34 *)v3->f0x20_64;
     v12 = v9;
     do {
@@ -63,12 +63,12 @@ int8_t class_1465d04e0::vf4(struct s_14002dec0_36 *a2)
         local_5c = v12;
         v16 = 0;
         do {
-            v17 = *(ptr_u *)(v14 + v16);
+            v17 = ((struct s_142d62b80_1 *)(*(ptr_u *)(((char *)(v14)) + v16)));
             if (v17 == NULL) goto continue_b13;
             if (((uint8_t (*)(FD_ANYARGS))VCALL(v17, 0))(v17, 0xb29ebe07)   == 0) goto continue_b13;
             if ((uint8_t)v10 == 0) {
                 v18 = *(uint32_u *)(local_50 + 16);
-                v19 = sub_143653a80(v5->f0x8_64, v18);
+                v19 = sub_143653a80(((struct s_140527560_0 *)(v5->f0x8_64)), v18);
                 v20 = *(uint64_u *)local_58;
                 if ((uint8_t)v19 == 0 || v20 == v18) {
                     return 0;

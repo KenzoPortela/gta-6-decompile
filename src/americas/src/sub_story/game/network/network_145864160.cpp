@@ -16,7 +16,7 @@ void sub_145864160(struct class_14666e750 *a1)
     struct s_1450caf90_0 *v1;
     struct class_14666b350 *v2;
 
-    sub_144ecf9d0(a1);
+    sub_144ecf9d0(((struct class_1463ca1c0 *)(a1)));
     v1 = (struct s_1450caf90_0 *)sub_144dd7510(*(uint32_u *)(a1->f0x10_64 + 156));
     if (v1 == NULL) {
         sub_144ecf9b0(); return;
@@ -25,6 +25,6 @@ void sub_145864160(struct class_14666e750 *a1)
     if (v2 != NULL) {
         ((struct class_14666b350 *)(v2))->ctor(v1, 0, 0);
     }
-    sub_14020d670(a1, v2, 0);
+    sub_14020d670(((struct class_1463ca1c0 *)(a1)), ((struct class_1463ca1c0 *)(v2)), 0);
     sub_144ecf9b0(); return;
 }

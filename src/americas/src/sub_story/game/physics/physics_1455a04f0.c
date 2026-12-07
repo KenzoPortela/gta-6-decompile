@@ -44,7 +44,7 @@ __regs_t sub_1455a04f0(struct class_14667eb80 *a1, uint32_t a2, uint128_t a3, ui
     v7 = (struct s_144debd30_0 *)local_60;
     rax = (struct s_1455a04f0_33 *)sub_144debd70(v7);
     if ((uint8_t)(uint64_t)rax != 0) {
-        sub_144debd30(v7,   &v8);
+        ((int8_t (*)(FD_ANYARGS))sub_144debd30)(v7,   &v8);
         v9 = *(ptr_u *)(a1->f0x60_64 + ((uint64_t)a2 << 4));
         v10 = as_f32(((uint32_t (*)(FD_ANYARGS))VCALL(v9, 4))(v9, v6, v5, v3));
         v11 = insert128(a3, as_u32(as_f32((uint32_t)a3) / v10), 0, 32);

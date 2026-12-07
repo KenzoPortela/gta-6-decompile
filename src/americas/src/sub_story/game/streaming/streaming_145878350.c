@@ -31,7 +31,7 @@ void sub_145878390(void *a1, struct s_145878390_1 *a2)
         v2 = v1;
     } else {
         v3 = v1 >> 1;
-        sub_145878440((v1 > 1 ? v3 : 1) + v1, (uint8_t)v3);
+        ((void (*)(FD_ANYARGS))sub_145878440)((v1 > 1 ? v3 : 1) + v1, (uint8_t)v3);
         v2 = *(uint32_u *)&g_14abb9adc;
     }
     v4 = *(ptr_u *)&g_14abb9ae0;

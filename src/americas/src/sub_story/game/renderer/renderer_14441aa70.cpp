@@ -24,7 +24,7 @@ int8_t class_146609c50::vf4(struct s_14004dc20_0 *a2)
     if (!(((uint32_t)28 >> (v1->f0x30_32 & 0x1f)) & 1)) {
         return 0;
     }
-    v2 = (struct s_14441aa70_33 *)sub_1450da490(v1->f0x9c_32, 28);
+    v2 = (struct s_14441aa70_33 *)((void * (*)(FD_ANYARGS))sub_1450da490)(v1->f0x9c_32, 28);
     if (v2 != NULL) {
         v3 = this->f0x14_32;
         if (v3 == 0) {

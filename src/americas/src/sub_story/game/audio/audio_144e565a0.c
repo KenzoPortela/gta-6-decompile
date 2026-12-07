@@ -135,7 +135,7 @@ void sub_144e565a0(uint64_t a1, uint32_t a2)
                     v20->f0x20_64 = v20->f0x20_64 | 0x10000000000;
                 }
                 if ((uint8_t)v15 == 0) {
-                    sub_1455db994(  &v15);
+                    ((void (*)(FD_ANYARGS))sub_1455db994)(  &v15);
                 }
                 v22 = *(uint8_t *)v4;
                 v23 = v22;

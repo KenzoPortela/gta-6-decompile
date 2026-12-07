@@ -127,7 +127,7 @@ uint64_t sub_14446e420(uint32_t a1, uint8_t a2)
                                     v55 = v54 + 16;
                                     *(uint32_u *)v55 = v45->f0x0_32;
                                     v56 = v54 + 24;
-                                    sub_1454bfed0(local_6c, *(uint32_u *)v56, __noarg);
+                                    ((struct s_1454bfed0_16 * (*)(FD_ANYARGS))sub_1454bfed0)(local_6c, *(uint32_u *)v56, __noarg);
                                     v57 = *(uint32_u *)local_6c;
                                     if (v57 != 0) {
                                         v58 = (struct s_14446e420_34 *)sub_144f61f30(v57);

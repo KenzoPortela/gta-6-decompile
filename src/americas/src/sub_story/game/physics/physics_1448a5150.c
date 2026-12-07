@@ -44,7 +44,7 @@ void sub_1448a5150(struct s_1448a5150_0 *a1)
                 if (v7 != 0) {
                     sub_144d9c130(v7);
                 }
-                sub_144d9c130(v6, 24);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v6, 24);
             }
         }
         a1->f0x20_64 = (uint64_t)v1;

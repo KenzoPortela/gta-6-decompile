@@ -46,7 +46,7 @@ void sub_1445556e0(struct s_1445556e0_0 *a1)
     v6 = a1->f0x8_8;
     if (v6 == 1) {
         if (v4 == 0) {
-            v7 = (struct s_1445556e0_34 *)sub_144eb37f0(sub_144eb3780(v3->f0x9c_32, 4)   + 64);
+            v7 = (struct s_1445556e0_34 *)sub_144eb37f0(((uint64_t (*)(FD_ANYARGS))sub_144eb3780)(v3->f0x9c_32, 4)   + 64);
             if (v7 == NULL) {
                 v8 = 0;
             } else {

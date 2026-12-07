@@ -32,7 +32,7 @@ int32_t class_146619ff0::vf4(struct s_14004dc20_0 *a2)
     }
     v4 = (void *)v3->f0x20_64;
     v5 = v3->f0x28_16;
-    v6 = v4 + ((uint64_t)v5 << 2);
+    v6 = ((char *)(v4)) + ((uint64_t)v5 << 2);
     if (v5 == 0) {
         return (uint32_t)(v4 != v6);
     }
@@ -42,7 +42,7 @@ int32_t class_146619ff0::vf4(struct s_14004dc20_0 *a2)
         if (*(uint32_u *)v4 == v7) {
             return (uint32_t)(v4 != v6);
         }
-        v4 = v4 + 4;
+        v4 = ((char *)(v4)) + 4;
         v8 = v8 - 4;
     } while (v8 != 0);
     v4 = v6;

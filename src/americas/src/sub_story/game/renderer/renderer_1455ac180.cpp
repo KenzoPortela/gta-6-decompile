@@ -9,7 +9,7 @@ int8_t class_1461d96f0::vf27()
     uint8_t v2;
 
     if (this->f0x3e8_64 == 0) {
-        v1 = movemask32x4(v_fcmp_oeq32x4(0, *(uint128_u *)((void *)this + 1008)));
+        v1 = movemask32x4(v_fcmp_oeq32x4(0, *(uint128_u *)(((char *)((void *)this)) + 1008)));
         if ((~(uint8_t)v1 & 7) == 0) {
             v2 = 0;
         } else {

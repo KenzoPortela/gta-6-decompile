@@ -48,7 +48,7 @@ int8_t sub_145103d60(struct s_145103d60_0 *a1, struct s_145103d60_1 *a2)
     if (v8 != (uint64_t)class_1462e68f0__vf66) {
         v9 = ((fn_t)v8)(a1, &local_48);
     } else {
-        class_1462e68f0__vf66((struct class_1462e68f0 *)a1,   &v9);
+        ((struct s_144f2b490_16 * (*)(FD_ANYARGS))class_1462e68f0__vf66)((struct class_1462e68f0 *)a1,   &v9);
     }
     if (!(as_f32((uint32_t)v9) > 0.2f)) {
         if ((a1->f0xb4_32 & 0x3e) == 18) {

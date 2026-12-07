@@ -30,12 +30,12 @@ void sub_144a7ca30(struct s_144a7ca30_0 *a1, uint64_t a2)
         sub_144e3f360(a1);
     }
     ((struct class_14667a8a0 *)((struct class_14667a8a0 *)local_60))->ctor(a2);
-    sub_144db8f30(local_60, v1);
+    sub_144db8f30(((struct class_14667a880 *)(local_60)), v1);
     sub_14521d420(a1, v1, 0, 0, 1);
     v3 = atomic_add32((uint64_t)&v1->f0x20_32, 0xffffffff);
     if (v3 == 1) {
-        sub_14521d280(v1);
-        sub_144d9c130(v1, 72);
+        sub_14521d280(((struct s_140b0ad20_0 *)(v1)));
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 72);
     }
     return;
 }

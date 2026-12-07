@@ -32,7 +32,7 @@ int8_t class_14661f090::vf4(struct s_14004dc20_0 *a2)
     if (v4 == 0) {
         v5 = v3;
     } else {
-        if ((uint8_t)sub_140066b50(sub_144e6e9f0(v4), 0xf95c0205) != 0) {
+        if ((uint8_t)sub_140066b50(((struct s_14004d4a0_0 *)(sub_144e6e9f0(((void *)(v4))))), 0xf95c0205) != 0) {
             return 0;
         }
         v5 = v1->f0x9c_32;

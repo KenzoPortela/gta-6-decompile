@@ -33,8 +33,8 @@ uint64_t sub_1444f8fa0(struct s_1444f8fa0_0 *a1, uint64_t a2)
         *(v256_u *)&v5->f0x8_32 = v256(0, 0, 0, 0);
         v5->f0x8_32 = 1;
         v5->f0x28_64 = 0;
-        *(uint128_u *)((void *)v5 + 16) = 0;
-        v5->vt = (void *)&g_146625220;
+        *(uint128_u *)(((char *)((void *)v5)) + 16) = 0;
+        v5->vt = ((struct class_146625220_vtbl *)((void *)&g_146625220));
         v5->f0x30_64 = (uint64_t)&g_146625250;
         v5->f0x38_32 = v4;
         v6 = (struct class_1466253e0 *)sub_144f97130(32);
@@ -53,7 +53,7 @@ uint64_t sub_1444f8fa0(struct s_1444f8fa0_0 *a1, uint64_t a2)
             ((struct class_146209118 *)((struct class_146209118 *)v6))->ctor_14();
             v6->f0x18_32 = v3;
             v5->f0x28_64 = (uint64_t)v6;
-            v6->vt = (void *)&g_1466253e0;
+            v6->vt = ((struct class_1466253e0_vtbl *)((void *)&g_1466253e0));
             v6->f0x10_64 = (uint64_t)&g_1461af0a8;
         }
     }

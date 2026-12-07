@@ -15,9 +15,9 @@ uint64_t class_1465f51a0::vf16()
             break;
         }
         v3 = v1 - 1;
-        v4 = (void *)this + v1;
-        if (*(uint8_t *)(v4 + 167) > *(uint8_t *)(v4 + 175)) {
-            v2 = *(uint64_u *)((void *)this + (v3 << 3) + 104);
+        v4 = ((char *)((void *)this)) + v1;
+        if (*(uint8_t *)(((char *)(v4)) + 167) > *(uint8_t *)(((char *)(v4)) + 175)) {
+            v2 = *(uint64_u *)(((char *)((void *)this)) + (v3 << 3) + 104);
             break;
         }
         v1 = v3;

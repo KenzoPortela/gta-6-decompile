@@ -50,7 +50,7 @@ int32_t sub_1450b1ff0(struct class_1463c2af0 *a1, uint32_t a2)
         v11 = (int32_t)(v9 << 21) >> 21;
         v12 = v11 - 269;
         if ((v12 > 63 || !(((uint64_t)0xc0000000480571f9 >> ((uint64_t)v12 & 0x3f)) & 1)) && v11 != 45 && v11 != 162) {
-            sub_1450b2180(sub_144da10f0(v4->f0x9c_32) + 848, v11, (uint32_t)((int32_t)(v9 << 18) >> 29), (uint32_t)((int32_t)(v9 << 14) >> 28), v10);
+            sub_1450b2180(((void *)(sub_144da10f0(v4->f0x9c_32) + 848)), v11, (uint32_t)((int32_t)(v9 << 18) >> 29), (uint32_t)((int32_t)(v9 << 14) >> 28), v10);
         }
     }
     v13 = (uint64_t)a1->vt->vf87;
@@ -90,25 +90,25 @@ void sub_1450b2180(void *a1, uint32_t a2, uint32_t a3, uint32_t a4, uint32_t a5)
     void *v5, *v6;
 
     v1 = a5;
-    v2 = *(uint32_u *)(a1 + 104);
+    v2 = *(uint32_u *)(((char *)(a1)) + 104);
     if (v2 < 1) {
         return;
     }
     v3 = (a4 << 8) | ((a3 << 12) | (a2 << 16));
     v4 = (int64_t)v2 << 2;
-    v5 = a1 + v4;
+    v5 = ((char *)(a1)) + v4;
     v6 = a1;
     while ((*(uint32_u *)v6 ^ v3) >= 256) {
         if (v4 == 4) {
             return;
         }
-        v6 = v6 + 4;
+        v6 = ((char *)(v6)) + 4;
         v4 = v4 - 4;
     }
     if (v6 != v5) {
         v7 = (uint64_t)v6 - (uint64_t)a1;
         if ((uint32_t)(~v7 >> 2) != 0) {
-            *(uint8_t *)(a1 + (v7 & 0x3fffffffc)) = v1;
+            *(uint8_t *)(((char *)(a1)) + (v7 & 0x3fffffffc)) = v1;
         }
     }
     return;

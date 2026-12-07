@@ -24,7 +24,7 @@ uint64_t sub_143dca5f0(uint32_t a1, uint64_t a2, uint64_t a3)
     v2 = v1 == 1;
     v3 = v2 ? 1 : (uint64_t)v1;
     if (v1 != 1) {
-        sub_1402675a0(&g_146dd5b58, 1, __noarg, 133, 0x2ac1ef23, 3, v3);
+        ((uint64_t (*)(FD_ANYARGS))sub_1402675a0)(&g_146dd5b58, 1, __noarg, 133, 0x2ac1ef23, 3, v3);
     }
     return 0;
 }

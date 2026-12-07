@@ -51,10 +51,10 @@ struct s_144c92b30_16 *class_1466fe980::vf44(uint64_t a2)
     v1 = sub_14544ed30(8, 16);
     v2 = sub_14544ed30((uint32_t)v1, 32);
     this->f0x80_32 = this->f0x80_32 | (uint32_t)v2;
-    sub_140c92be0(this, 1);
+    sub_140c92be0(((struct class_146707380 *)(this)), 1);
     v3 = (struct s_144c92b30_16 *)this->f0x98_64;
     if (v3 == NULL) {
-        return sub_140249fd0(this, 1);
+        return ((struct s_144c92b30_16 *)(sub_140249fd0(((struct class_146707380 *)(this)), 1)));
     }
     VCALL(v3, 5)(v3, a2);
     v4 = (struct s_144c92b30_16 *)this->f0x98_64;
@@ -67,7 +67,7 @@ uint64_t class_1466fe980::sub_144c92ba0()
     uint64_t v1;
     void *v2;
 
-    v1 = sub_143c43eb0((void *)this + 80);
+    v1 = sub_143c43eb0(((struct s_1403805c0_0 *)(((char *)((void *)this)) + 80)));
     v2 = (void *)this->f0x98_64;
     if (((v1 == 0) | (v2 == NULL)) != 0) {
         return v1;

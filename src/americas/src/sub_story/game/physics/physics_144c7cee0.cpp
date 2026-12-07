@@ -28,12 +28,12 @@ void class_1467027b0::vf42(struct s_140b37f20_1 *a2, uint32_t a3)
         return;
     }
     v2 = a2->f0x474_f32 * a2->f0x470_f32;
-    v3 = (void *)this + 80;
-    if ((uint8_t)sub_14503fa60(v3, 30) == 0) {
+    v3 = ((char *)((void *)this)) + 80;
+    if ((uint8_t)sub_14503fa60(((struct s_1403805c0_0 *)(v3)), 30) == 0) {
         this->f0x98_8 = 0;
         return;
     }
-    sub_145100600(v3, &local_40);
+    sub_145100600(((struct s_1403805c0_0 *)(v3)), &local_40);
     v4 = (struct s_144c7cee0_32 *)local_40;
     if (v4 == NULL) {
         this->f0x98_8 = 0;

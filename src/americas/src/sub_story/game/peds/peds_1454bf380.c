@@ -92,7 +92,7 @@ int32_t sub_1454bf380(struct s_1454bf380_0 *a1, struct s_1454bf380_1 *a2, uint32
             if ((uint8_t)sub_144f14c70(v22->f0x14_32, 1) != 0) {
                 return 0;
             }
-            if ((uint8_t)sub_14526a040(v22->f0x8_64, 1)   != 0) {
+            if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_14526a040)(v22->f0x8_64, 1)   != 0) {
                 return 0;
             }
         }

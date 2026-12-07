@@ -93,7 +93,7 @@ void sub_1456c7270(struct s_1456c7270_0 *a1, struct s_1456c7270_1 *a2)
     float v3;
     uint32_t v4;
 
-    sub_1456c7380(a1->f0x8_64, a2, 0,   &v1);
+    ((__regs_t (*)(FD_ANYARGS))sub_1456c7380)(a1->f0x8_64, a2, 0,   &v1);
     v2 = (struct s_1456c7270_32 *)a1->f0x10_64;
     v3 = v2->f0x286c_f32;
     if (v3 > as_f32((uint32_t)v1)) {
@@ -146,7 +146,7 @@ __regs_t sub_1456c7380(struct s_1456c74a0_1 *a1, struct s_1456c7380_1 *a2, uint8
         if (v1 == NULL) {
             v4 = 0.0f;
         } else {
-            sub_144e40a00(v1, &local_48,   &v1);
+            ((void (*)(FD_ANYARGS))sub_144e40a00)(v1, &local_48,   &v1);
             v5 = local_48;
             v6 = v_shuffle32x4(v_fmul32x4(v5, v5), 0, 0, 1, 2, 7);
             v7 = v_fadd32x4(v_shuffle32x4(v6, v6, 0, 2, 4, 6), v_shuffle32x4(v6, v6, 1, 3, 5, 7));

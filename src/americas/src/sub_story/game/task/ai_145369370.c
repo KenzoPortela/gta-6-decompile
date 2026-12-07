@@ -113,7 +113,7 @@ void sub_145369400(struct s_145369400_0 *a1)
             *(uint64_u *)&local_298[44] = 0x3f800000ffffffff;
             v15 = (uint8_t)(v8 ? (uint32_t)19 : 7) | (v13 & 0xe0);
             *(uint8_t *)&local_298[52] = v15;
-            sub_140691ce0(local_298, v15);
+            ((void (*)(FD_ANYARGS))sub_140691ce0)(local_298, v15);
         continue_b6:
             v3 = *(ptr_u *)&local_250[8];
             v2 = v2 + 8;

@@ -116,7 +116,7 @@ int32_t sub_1443c2100(struct s_1443c2100_0 *a1, struct s_1443c2100_1 *a2)
     v11 = (uint32_t)v9 != 0;
     if (v10 != NULL) {
         if ((uint8_t)sub_1451cc4f0(v10, v11) == 0) {
-            sub_1451cc510(v10, v11,   &v12);
+            ((void (*)(FD_ANYARGS))sub_1451cc510)(v10, v11,   &v12);
             if (!(as_f32((uint32_t)v12) > 0.0f)) goto L_b7;
         }
         if ((uint8_t)sub_14340cae0(v10, v11) != 0) {
@@ -369,7 +369,7 @@ L_b77:
     v101 = (struct s_1443c2100_57 *)sub_144f124c0(v100->f0x30_64, 0);
     v102 = ((v100->f0x214_32 << 6) & 0x40) | ((int16_t)v101->f0x308_16 > -1 ? 0x20001d4 : *(uint32_u *)local_248);
     v103 = a2->f0x14_8 == 0 ? v102 : v102 | 0x80000;
-    sub_140a19030(local_1b8, (uint8_t)v102);
+    ((struct s_140a19030_0 * (*)(FD_ANYARGS))sub_140a19030)(local_1b8, (uint8_t)v102);
     if (local_251 == 0) {
         v104 = v103;
     } else {

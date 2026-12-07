@@ -92,7 +92,7 @@ int8_t sub_145416280(struct s_145416280_0 *a1, uint64_t a2, uint64_t a3, uint16_
         v18 = v17;
     } else {
         v19 = v17 >> 1;
-        sub_14484ed90((v17 > 1 ? v19 : 1) + v17, (uint8_t)v19);
+        ((void (*)(FD_ANYARGS))sub_14484ed90)((v17 > 1 ? v19 : 1) + v17, (uint8_t)v19);
         v18 = *(uint32_u *)&g_149e541a4;
     }
     v20 = *(ptr_u *)&g_149e541a8;

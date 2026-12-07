@@ -21,7 +21,7 @@ void class_14663d940::vf17()
     v2 = (struct s_141723f80_0 *)this->f0x8_64;
     if (((uint64_t)v1 | (uint64_t)v2) != 0) {
         v3 = v1 != NULL ? v1 : v2;
-        sub_141723f80(((uint8_t)(uint64_t)v3 & 1) == 0 ? (uint64_t)v3 : (uint64_t)v3 - 1, 0); return;
+        sub_141723f80(((struct s_1402bf8d0_44 *)(((uint8_t)(uint64_t)v3 & 1) == 0 ? (uint64_t)v3 : (uint64_t)v3 - 1)), 0); return;
     }
     return;
 }

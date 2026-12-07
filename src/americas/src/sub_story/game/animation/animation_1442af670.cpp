@@ -33,7 +33,7 @@ int32_t class_1465d0b40::vf5()
         v5 = (uint64_t)v3 << 3;
         v6 = 0;
         for (;;) {
-            v7 = *(ptr_u *)(v4 + v6);
+            v7 = ((struct s_1402169a0_33 *)(*(ptr_u *)(((char *)(v4)) + v6)));
             if (v7 != NULL) {
                 if (((uint8_t (*)(FD_ANYARGS))VCALL(v7, 0))(v7, 0x24e7293a)   != 0) break;
             }
@@ -53,14 +53,14 @@ int32_t class_1465d0b40::vf5()
             v12 = (uint64_t)v10 << 3;
             v13 = 0;
             do {
-                v14 = *(ptr_u *)(v11 + v13);
+                v14 = ((struct s_141a74ec0_0 *)(*(ptr_u *)(((char *)(v11)) + v13)));
                 if (v14 == NULL) goto continue_b15;
                 if (((uint8_t (*)(FD_ANYARGS))VCALL(v14, 0))(v14, 0xb29ebe07)   == 0) goto continue_b15;
                 if (v7 == NULL) {
                     return 0;
                 }
                 v15 = (struct s_1442af670_36 *)this->f0x8_64;
-                v16 = (struct s_1442af670_37 *)sub_141a74e70(v15->f0x14_32, v15->f0x18_64, v7->f0x20_64);
+                v16 = (struct s_1442af670_37 *)sub_141a74e70(v15->f0x14_32, ((void *)(v15->f0x18_64)), ((struct s_1400704c0_1 *)(v7->f0x20_64)));
                 if (v16 == NULL) {
                     return 0;
                 }
@@ -68,14 +68,14 @@ int32_t class_1465d0b40::vf5()
                 if (v17 != 0 && (int32_t)(*(uint32_u *)&g_14a943768 - v17) < (int32_t)v16->f0x40_32) {
                     return 0;
                 }
-                if ((uint8_t)sub_1420bcd00(this->f0x10_64, v16, v7) != 0) {
+                if ((uint8_t)sub_1420bcd00(((struct s_1420bcd00_0 *)(this->f0x10_64)), v16, v7) != 0) {
                     v14->f0x28_f32 = v14->f0x28_f32 + v16->f0x1c_f32;
                     if (v16->f0x24_32 != 0) {
                         v18 = *(uint32_u *)&g_14a943768;
                         v14->f0x2c_32 = v18 + (v18 == 0);
                     }
                 }
-                v19 = sub_1420bcdd0(this->f0x10_64, v16, v7);
+                v19 = sub_1420bcdd0(((struct s_1420bcd00_0 *)(this->f0x10_64)), v16, v7);
                 v20 = v14->f0x28_f32;
                 if ((uint8_t)v19 == 0) {
                     v21 = v20;
@@ -101,7 +101,7 @@ int32_t class_1465d0b40::vf5()
                         v14->f0x34_32 = v25 + (v25 == 0);
                     }
                 }
-                sub_141a74ec0(v14, v16->f0x14_32, (void *)v16 + 24);
+                sub_141a74ec0(v14, v16->f0x14_32, ((char *)((void *)v16)) + 24);
                 return 0;
             continue_b15:
                 v13 = v13 + 8;

@@ -5,7 +5,7 @@
 
 uint64_t class_14655d0b0::vf3(void *a2)
 {
-    return this->sub_1456e0da0(a2);
+    return ((uint64_t)(this->sub_1456e0da0(a2)));
 }
 
 struct class_14655d0b0 *class_14655d0b0::sub_1456e0da0(void *a2)
@@ -15,9 +15,9 @@ struct class_14655d0b0 *class_14655d0b0::sub_1456e0da0(void *a2)
 
     v1 = VCALL(a2, 2)(a2);
     if ((uint32_t)v1 == ((uint32_t (*)(FD_ANYARGS))this->vt->vf2)(this)) {
-        v2 = *(v256_u *)(a2 + 8);
-        *(v256_u *)((void *)this + 25) = *(v256_u *)(a2 + 25);
-        *(v256_u *)((void *)this + 8) = v2;
+        v2 = *(v256_u *)(((char *)(a2)) + 8);
+        *(v256_u *)(((char *)((void *)this)) + 25) = *(v256_u *)(((char *)(a2)) + 25);
+        *(v256_u *)(((char *)((void *)this)) + 8) = v2;
     }
     return this;
 }

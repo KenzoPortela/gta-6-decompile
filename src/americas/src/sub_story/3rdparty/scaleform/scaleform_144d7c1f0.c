@@ -366,9 +366,9 @@ __regs_t sub_144d7ca50(struct s_144d7ca50_0 *a1, double a2, double a3, uint128_t
                 v17 = insert128(a4, as_u32(v16), 0, 32);
                 v18 = f32_min_x86((float)as_f64((uint64_t)v5) * 0.5f, v9 * 0.5f);
                 v19 = v13 - v18;
-                v20 = sub_145389d90(insert128((uint128_t)as_u64(v1), as_u32(v19), 0, 32), 255);
+                v20 = ((float (*)(FD_ANYARGS))sub_145389d90)(insert128((uint128_t)as_u64(v1), as_u32(v19), 0, 32), 255);
                 local_e8 = v20;
-                local_cc = (uint32_t)sub_145389d90(v12, 255);
+                local_cc = (uint32_t)((float (*)(FD_ANYARGS))sub_145389d90)(v12, 255);
                 sub_140eab220(v10, 0xfffffffffffff, v20);
                 v21 = (struct s_140eaacf0_0 *)a1->f0x40_64;
                 v22 = v18 * 0.70710677f;
@@ -424,12 +424,12 @@ __regs_t sub_144d7ca50(struct s_144d7ca50_0 *a1, double a2, double a3, uint128_t
     }
     v51 = *(ptr_u *)(a1->f0x28_64 + 152);
     sub_1417f52e0(local_c8, 1508, *(uint64_u *)(v51->f0x10_64 + 536));
-    sub_1445daf30(v51, local_c8,   &v52,   &v53);
+    ((uint64_t (*)(FD_ANYARGS))sub_1445daf30)(v51, local_c8,   &v52,   &v53);
     v54 = *(ptr_u *)&local_c8[8];
     v55 = v54->f0x18_32;
     v54->f0x18_32 = v55 - 1;
     if (v55 == 1) {
-        sub_140d0a190(v54, __noarg,   &v53,   &v52);
+        ((struct s_140d0a190_0 * (*)(FD_ANYARGS))sub_140d0a190)(v54, __noarg,   &v53,   &v52);
     }
     return __regs(  v52,   v53);
 }
@@ -726,7 +726,7 @@ void sub_144d7d3f0(struct s_144d7d3f0_0 *a1, struct s_144d7d3f0_1 *a2)
             v11 = (struct s_145af4db0_0 *)v8->f0x40_64;
             v12 = (struct s_144d7e020_0 *)v8->f0x48_64;
             local_1d9 = v9;
-            sub_140d3d9e0(v9);
+            ((void (*)(FD_ANYARGS))sub_140d3d9e0)(v9);
             v6 = (struct s_141126d90_0 *)local_1b8;
             sub_144d7df90(a1, v11, v12, local_1d9, v10);
             v4 = 1;
@@ -1197,7 +1197,7 @@ uint64_t sub_144d7e080(struct s_144d7e080_0 *a1, void *a2, double a3, uint128_t 
     sub_140eae1d0(v32, __noarg, v33, v23, (uint32_t)v33);
     sub_140eae1d0(a1->f0x40_64, __noarg, v33, (uint32_t)v18, (uint32_t)v30);
     sub_140eae1d0(a1->f0x40_64, __noarg, v31, v13, (uint32_t)v12);
-    return sub_141483430(a1->f0x48_64);
+    return ((uint64_t (*)(FD_ANYARGS))sub_141483430)(a1->f0x48_64);
 }
 
 uint64_t sub_144d7e390(struct s_144d7e390_0 *a1, void *a2, uint128_t a3, uint128_t a4)
@@ -1255,5 +1255,5 @@ uint64_t sub_144d7e390(struct s_144d7e390_0 *a1, void *a2, uint128_t a3, uint128
     sub_140eae1d0(v26, __noarg, v27, (uint32_t)v16, (uint32_t)v27);
     sub_140eae1d0(a1->f0x40_64, __noarg, v27, (uint32_t)v11, (uint32_t)v24);
     sub_140eae1d0(a1->f0x40_64, __noarg, v25, v7, (uint32_t)v6);
-    return sub_141483430(a1->f0x48_64);
+    return ((uint64_t (*)(FD_ANYARGS))sub_141483430)(a1->f0x48_64);
 }

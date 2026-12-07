@@ -59,7 +59,7 @@ void sub_145297ba0(struct s_145297ba0_0 *a1, struct s_145297ba0_1 *a2, struct s_
         }
         v10 = *(uint64_u *)*(uint64_u *)&local_61[25] == 0 ? 0 : (uint32_t)(uint8_t)rsi;
         if (v8 == 0) {
-            sub_1455db994(0);
+            ((void (*)(FD_ANYARGS))sub_1455db994)(0);
         }
         v11 = (uint8_t)v10 ^ v5;
         v12 = (v11 & 0x80) ^ ((v11 & 0x40) ^ ((v11 & 0x20) ^ (v11 & 0x10)) ^ ((v11 & 8) ^ (v11 & 4) ^ ((v11 & 2) ^ (((uint8_t)v10 & 0xfe) | (v5 & 1)))));

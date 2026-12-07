@@ -21,14 +21,14 @@ void class_1466d2b80::vf4()
     v2 = (void *)(this->f0x30_64 + 8);
     v3 = (uint32_t)v1 << 4;
     do {
-        v4 = *(ptr_u *)(v2 - 8);
+        v4 = ((struct s_140001440_32 *)(*(ptr_u *)(((char *)(v2)) - 8)));
         if (v4 == NULL) goto continue_b5;
         v5 = sub_14526f780(v4->f0x9c_32);
         if (v5 != 0) {
-            sub_141702310(sub_145451dc0(v5), v2);
+            sub_141702310(((struct s_140876f40_0 *)(sub_145451dc0(((void *)(v5))))), v2);
         }
     continue_b5:
-        v2 = v2 + 16;
+        v2 = ((char *)(v2)) + 16;
         v3 = v3 - 16;
     } while (v3 != 0);
     return;

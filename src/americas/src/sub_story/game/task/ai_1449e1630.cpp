@@ -17,7 +17,7 @@ uint64_t class_1466a9750::vf94()
 
     v1 = this->f0x26c_32;
     if (v1 != 0x1ffff) {
-        v2 = *(ptr_u *)&g_14a9ec8f0;
+        v2 = ((struct s_140001440_34 *)(*(ptr_u *)&g_14a9ec8f0));
         v3 = v1 & 0x1ffff;
         v4 = *(uint32_u *)(v2->f0x28_64 + ((uint64_t)v3 << 2));
         if ((v1 ^ v4) <= 0x1ffff) {
@@ -25,7 +25,7 @@ uint64_t class_1466a9750::vf94()
             if ((v4 & v5) == v5) {
                 v6 = (void *)v2->f0x0_64;
                 if (v6 != NULL) {
-                    v7 = *(uint32_u *)*(uint64_u *)(v6 + v3 * v2->f0x8_32 + 80);
+                    v7 = *(uint32_u *)*(uint64_u *)(((char *)(v6)) + v3 * v2->f0x8_32 + 80);
                     if (this->f0x2b8_32 != v7) {
                         this->f0x2b8_32 = v7;
                     }

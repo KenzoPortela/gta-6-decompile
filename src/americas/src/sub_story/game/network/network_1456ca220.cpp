@@ -17,15 +17,15 @@ void sub_1456ca220(struct class_1466d7820 *a1, struct s_1456ca220_1 *a2)
     int32_t v4;
     void *v5;
 
-    sub_144ecf9d0(a1);
+    sub_144ecf9d0(((struct class_1463ca1c0 *)(a1)));
     v1 = (struct s_1456ca220_32 *)sub_144dd79f0(a2->f0x9c_32);
     v2 = (struct s_1456ca220_33 *)v1->f0x11e8_64;
     if (v2 != NULL) {
         v2->f0x120_64 = 0;
         v2->f0x150_8 = 0;
-        *(v256_u *)((void *)v2 + 304) = v256(0, 0, 0, 0);
+        *(v256_u *)(((char *)((void *)v2)) + 304) = v256(0, 0, 0, 0);
         v2->f0x154_32 = *(uint32_u *)&g_14abbef40;
-        ((struct class_1465f5630 *)((struct class_1465f5630 *)a1))->vf137((void *)v2 + 0x28a0);
+        ((struct class_1465f5630 *)((struct class_1465f5630 *)a1))->vf137(((struct s_1409027d0_1 *)(((char *)((void *)v2)) + 0x28a0)));
     }
     v3 = (struct s_1456ca220_34 *)v1->f0x13b0_64;
     if (v3 == NULL) {

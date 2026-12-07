@@ -15,7 +15,7 @@ int8_t class_146618f10::vf4()
     struct s_140b1ee10_0 *v2;
     uint64_t v3;
 
-    v1 = *(ptr_u *)&g_14ab56e38;
+    v1 = ((struct s_140001440_32 *)(*(ptr_u *)&g_14ab56e38));
     if (v1 != NULL) {
         v2 = (struct s_140b1ee10_0 *)sub_1450ab0d0(v1->f0x9c_32);
         if (v2 != NULL) {

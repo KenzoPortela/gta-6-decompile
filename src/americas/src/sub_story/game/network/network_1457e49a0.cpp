@@ -6,6 +6,6 @@
 uint128_t class_1461b5c70::vf17()
 {
     this->f0xf8_64 = 0;
-    *(uint128_u *)((void *)this + 232) = 0;
+    *(uint128_u *)(((char *)((void *)this)) + 232) = 0;
     return 0;
 }

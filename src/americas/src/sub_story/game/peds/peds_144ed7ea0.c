@@ -142,7 +142,7 @@ void sub_144ed80b0(void *a1, struct s_144ed80b0_1 *a2, uint32_t a3)
         if (v10 >= (uint32_t)sub_144ed8290()) {
             __trap("bp");
         }
-        v13 = (struct s_144ed80b0_33 *)sub_144da24a0(&g_147c21ac8, a3, 208);
+        v13 = (struct s_144ed80b0_33 *)((void * (*)(FD_ANYARGS))sub_144da24a0)(&g_147c21ac8, a3, 208);
         v14 = sub_144ed8260(v7) + ((uint64_t)v10 << 4);
         v15 = (void *)(v14 + 8);
         *(uint32_u *)v15 = 0x3fffff;

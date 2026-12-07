@@ -20,7 +20,7 @@ void class_146716120::vf40(uint64_t a2, uint32_t a3)
     if (a3 != 0) {
         return;
     }
-    v1 = (struct s_144c3f300_32 *)sub_143c43ee0((void *)this + 80);
+    v1 = (struct s_144c3f300_32 *)sub_143c43ee0(((struct s_1403805c0_0 *)(((char *)((void *)this)) + 80)));
     if (v1 == NULL) {
         return;
     }

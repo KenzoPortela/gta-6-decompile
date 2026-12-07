@@ -90,7 +90,7 @@ void sub_143b0efc0(void)
     if (v11 != 0) {
         sub_144d9c130(v11);
     }
-    sub_144d9c130(v9, 32);
+    ((void (*)(FD_ANYARGS))sub_144d9c130)(v9, 32);
     *(uint64_u *)&g_1492516a8 = 0;
     return;
 }

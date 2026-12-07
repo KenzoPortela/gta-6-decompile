@@ -13,5 +13,5 @@ uint64_t class_1461d96f0::vf28()
     if (v1 == NULL) {
         return 0;
     }
-    return sub_144dd9ba0(v1->f0x9c_32);
+    return ((uint64_t)(sub_144dd9ba0(v1->f0x9c_32)));
 }

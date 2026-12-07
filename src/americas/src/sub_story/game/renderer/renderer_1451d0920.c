@@ -77,7 +77,7 @@ uint64_t sub_1451d0a60(void *a1, uint32_t a2, uint32_t a3)
         *(uint32_u *)a1 = 0xfffffff;
         return   a2;
     }
-    return sub_144d9edb0(v1->f0x8_32, a1, a2);
+    return ((uint64_t (*)(FD_ANYARGS))sub_144d9edb0)(v1->f0x8_32, a1, a2);
 }
 
 int32_t sub_1451d0aa0(uint32_t a1)

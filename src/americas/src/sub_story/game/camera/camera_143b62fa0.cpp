@@ -29,17 +29,17 @@ uint64_t class_14652cfe0::vf5()
     do {
         v5 = (void *)v1->f0x0_64;
         v8 = v6 << 3;
-        v9 = *(ptr_u *)(v5 + v8);
+        v9 = ((struct s_143b62fa0_33 *)(*(ptr_u *)(((char *)(v5)) + v8)));
         if (v9 == NULL) goto continue_b5;
         do {
             v10 = (struct s_143b62fa0_33 *)v9->f0xe0_64;
-            sub_144d9c130(v9, 232);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v9, 232);
             v7 = v7 - 1;
             v9 = v10;
         } while (v9 != NULL);
         v5 = (void *)v1->f0x0_64;
     continue_b5:
-        *(uint64_u *)(v5 + v8) = 0;
+        *(uint64_u *)(((char *)(v5)) + v8) = 0;
         v6 = v6 + 1;
     } while (v6 < v2 && v7 != 0);
     v1->f0x10_32 = 0;

@@ -16,7 +16,7 @@ uint64_t sub_143eebea0(struct s_143eebea0_0 *a1, void *a2, uint32_t a3)
     uint16_t local_38;
     uint8_t local_28[16];
 
-    sub_144fc2180(0, a2,   &v1);
+    ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, a2,   &v1);
     v2 = *(uint64_u *)&g_1498fa7d0;
     v3 = *(uint64_u *)&g_1498fa7d8;
     if (v2 == 0) {

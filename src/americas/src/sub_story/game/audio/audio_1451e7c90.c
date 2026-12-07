@@ -113,7 +113,7 @@ int32_t sub_1451e7c90(struct s_1451e7c90_0 *a1, struct s_1451e7c90_1 *a2)
                             v14 = v14 + 1;
                         }
                     L_b16:
-                        sub_144fd0d70(v2->f0x58_32, v2->f0x84_8, &local_ac, 255);
+                        ((uint64_t (*)(FD_ANYARGS))sub_144fd0d70)(v2->f0x58_32, v2->f0x84_8, &local_ac, 255);
                         if (v6) goto L_b39;
                         goto L_b17;
                     continue_1451e7d61:

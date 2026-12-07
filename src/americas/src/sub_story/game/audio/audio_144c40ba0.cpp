@@ -7,5 +7,5 @@
 uint64_t class_146715c70::vf44()
 {
     this->f0x80_8 = this->f0x80_8 | 8;
-    return sub_140a21bd0((void *)this + 152);
+    return sub_140a21bd0(((char *)((void *)this)) + 152);
 }

@@ -10,7 +10,7 @@ void sub_144f20ec0(void *a1, struct s_144f20ec0_1 *a2, uint32_t a3, struct class
     uint16_t v1, v2;
     uint32_t v3, v4;
 
-    v1 = *(uint16_u *)(a1 + ((uint64_t)a3 << 1) + 40);
+    v1 = *(uint16_u *)(((char *)(a1)) + ((uint64_t)a3 << 1) + 40);
     v2 = v1 < (uint16_t)((struct class_14651ccc0 *)(a4))->vf126() ? (uint32_t)v1 : 0xfffe;
     a2->f0x4_16 = (uint16_t)sub_1401c0010(a4, v2);
     a2->f0x6_16 = 0xffff;

@@ -9,7 +9,7 @@ int8_t sub_1451e9e00(uint16_t a1, uint32_t a2, uint32_t a3)
     uint128_t v1;
     bool v2;
 
-    sub_1451e9ee0(a2, a3,   &v1);
+    ((void (*)(FD_ANYARGS))sub_1451e9ee0)(a2, a3,   &v1);
     v2 = as_f32((uint32_t)v1) > as_f32((uint32_t)sub_1451e9e50(a1, 0.0f, 1.0f, 0x14492f36));
     return v2;
 }

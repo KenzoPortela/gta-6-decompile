@@ -95,7 +95,7 @@ int8_t sub_144a105f0(struct class_1466b34f0 *a1, struct s_144a105f0_1 *a2)
         } else {
             v5 = (uint32_t)sub_140603590(v3 + 128, 11);
             v4 = v5 == 0;
-            if (sub_144f855e0(v2, 11)   == 0) {
+            if (((void * (*)(FD_ANYARGS))sub_144f855e0)(v2, 11)   == 0) {
                 if (v5 != 0) goto L_b8;
                 goto L_b12;
             }
@@ -157,7 +157,7 @@ int32_t sub_144a10740(struct class_1466b34f0 *a1, struct s_144a10740_1 *a2)
         } else {
             v5 = (uint32_t)sub_140603590(v3 + 128, 11);
             v4 = v5 == 0;
-            if (sub_144f855e0(v1, 11)   == 0) {
+            if (((void * (*)(FD_ANYARGS))sub_144f855e0)(v1, 11)   == 0) {
                 if (v5 != 0) goto L_b8;
                 goto L_b12;
             }

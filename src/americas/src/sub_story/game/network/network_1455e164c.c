@@ -12,7 +12,7 @@ uint64_t sub_1455e164c(void)
 
     local_18 = 0xfffffffffffffffe;
     shadow_1 = 0;
-    v1 = sub_1455de048(&g_145f41190, &g_145f411a0);
+    v1 = ((int32_t (*)(FD_ANYARGS))sub_1455de048)(&g_145f41190, &g_145f411a0);
     if ((int32_t)v1 >= 0) {
         sub_1456a2070();
         v1 = sub_1456a2070();

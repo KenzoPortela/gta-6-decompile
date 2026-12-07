@@ -204,7 +204,7 @@ void sub_145413420(void)
     }
     *(uint64_u *)local_c8 = 0;
     *(uint32_u *)&local_c8[8] = 0;
-    sub_141dc8f20(local_c8, v3,   &v56);
+    ((void (*)(FD_ANYARGS))sub_141dc8f20)(local_c8, v3,   &v56);
     if (*(uint16_u *)&g_148fe66c0 != 0) {
         v57 = v_eq32x4(xmm7, xmm7);
         *(v256_u *)&local_c8[16] = v256(0x8000000000000000, 0x8000000000000000, 0x8000000000000000, 0x8000000000000000);

@@ -35,10 +35,10 @@ void sub_145507bc0(struct s_145507bc0_0 *a1, struct s_145507bc0_1 *a2)
             return;
         }
         if (((uint32_t)0x778f >> ((uint32_t)v1 & 0x1f)) & 1) {
-            __chkstk(143);
+            ((void (*)(FD_ANYARGS))__chkstk)(143);
             *(ptr_u *)&local_88[8] = local_3f08;
             *(uint64_u *)local_88 = 1000;
-            __chkstk(143);
+            ((void (*)(FD_ANYARGS))__chkstk)(143);
             *(ptr_u *)&local_78[8] = local_fa88;
             *(uint64_u *)local_78 = 3000;
             VCALL(a2, 19)(a2, local_88, local_78, 8);

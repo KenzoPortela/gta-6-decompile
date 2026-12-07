@@ -1294,9 +1294,9 @@ void sub_143d0f240(struct s_143d0f240_0 *a1, void *a2, struct s_143d0f240_2 *a3,
         v21 = f32_unordered(v2, 0.0f);
         if (!f32_lessgreater(v2, 0.0f) && !v21) {
             if (as_f32((uint32_t)v20) > 0.0f) {
-                sub_14033c480(*(uint64_u *)(local_c0 + 8),   &v22);
+                ((void (*)(FD_ANYARGS))sub_14033c480)(*(uint64_u *)(local_c0 + 8),   &v22);
                 if (((uint32_t)28 >> (a3->f0x30_32 & 0x1f)) & 1) {
-                    sub_14033c480(*(uint64_u *)(sub_1450bb780(a3->f0x9c_32) + 8),   &v23);
+                    ((void (*)(FD_ANYARGS))sub_14033c480)(*(uint64_u *)(sub_1450bb780(a3->f0x9c_32) + 8),   &v23);
                     v22 = insert128(v23, as_u32(as_f32((uint32_t)v23) + as_f32((uint32_t)v22)), 0, 32);
                 }
                 v2 = as_f32((uint32_t)v_select32x4(insert128(v22, (uint32_t)-(int32_t)(as_f32((uint32_t)v22) != 0.0f), 0, 32), insert128(v20, as_u32(as_f32((uint32_t)v20) / as_f32((uint32_t)v22)), 0, 32), (uint128_t)as_u32(v2)));
@@ -1325,7 +1325,7 @@ void sub_143d0f240(struct s_143d0f240_0 *a1, void *a2, struct s_143d0f240_2 *a3,
         v39 = rsqrtps(v38);
         v40 = (uint32_t)v_fcmp_ole32x4(u128(0x80000000800000, 0x80000000800000), v38) & (uint32_t)v_fmul32x4(v_fmul32x4(v38, 0x3dcccccd), v_fmuladd32x4(v_fmuladd32x4(v_fmul32x4(v_fmul32x4(v39, v39), v38), u128(0xbf000000bf000000, 0xbf000000bf000000), u128(0x3f0000003f000000, 0x3f0000003f000000)), v39, v39));
         local_b8 = v_fmul32x4(v_fmul32x4(v34, v29), v_shuffle32x4(v40, v40, 0, 0, 0, 0));
-        sub_1438341d0(a1, &local_b8, v24, v25,   &v27);
+        ((void * (*)(FD_ANYARGS))sub_1438341d0)(a1, &local_b8, v24, v25,   &v27);
     }
     if ((v11 | *(uint8_t *)local_dc) != 0) {
         return;
@@ -1954,7 +1954,7 @@ void sub_143d10190(struct s_143d10190_0 *a1)
     v23 = (void *)(v3 + 56);
     sub_1451986d0(*(uint64_u *)v23, &local_270[8]);
     *(uint8_t *)&local_270[36] = 1;
-    sub_144dd13d0(*(uint64_u *)(sub_1450bb780(*(uint32_u *)(v3 + 156)) + 8),   &v24);
+    ((struct s_144dd13d0_16 * (*)(FD_ANYARGS))sub_144dd13d0)(*(uint64_u *)(sub_1450bb780(*(uint32_u *)(v3 + 156)) + 8),   &v24);
     v25 = (void *)(*(uint64_u *)&g_14a95dee0 + 0x20ba0);
     *(float_u *)&local_270[40] = f32_fma(as_f32((uint32_t)v24), 50.0f, 10.0f);
     sub_141236280(v25, local_1c8, local_278);

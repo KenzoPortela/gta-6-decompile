@@ -25,7 +25,7 @@ void sub_144395660(struct s_144395660_0 *a1)
     v1 = *(ptr_u *)&g_149ab13a0;
     if (v1 != NULL) {
         sub_14591efb0(v1);
-        sub_144d9c130(v1, 56);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 56);
     }
     *(uint64_u *)&g_149ab13a0 = 0;
     sub_145c12440(a1);

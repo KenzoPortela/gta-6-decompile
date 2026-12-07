@@ -52,7 +52,7 @@ uint64_t sub_145317fc0(struct s_145317fc0_0 *a1, uint8_t a2)
         v11 = 0;
         v12 = 0.0f;
         do {
-            v13 = sub_1405d5510(v5, (uint32_t)v7, *(uint32_u *)(local_68 + v11 + 40),   &v14);
+            v13 = ((uint64_t (*)(FD_ANYARGS))sub_1405d5510)(v5, (uint32_t)v7, *(uint32_u *)(local_68 + v11 + 40),   &v14);
             v12 = as_f32((uint32_t)v14) + v12;
             v11 = v11 + 4;
         } while (v10 != v11);

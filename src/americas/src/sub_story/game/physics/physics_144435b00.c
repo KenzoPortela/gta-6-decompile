@@ -5,7 +5,7 @@
 
 void sub_144435b00(struct s_144435b00_0 *a1, uint32_t a2, uint32_t a3)
 {
-    sub_144435b40(((a2 & 0xffff) << 2) + a1->f0x8_64, (uint8_t)a2);
+    ((void (*)(FD_ANYARGS))sub_144435b40)(((a2 & 0xffff) << 2) + a1->f0x8_64, (uint8_t)a2);
     sub_144435b40(((a3 & 0xffff) << 2) + a1->f0x8_64); return;
 }
 

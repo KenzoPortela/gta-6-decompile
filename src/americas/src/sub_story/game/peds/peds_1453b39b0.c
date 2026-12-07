@@ -25,7 +25,7 @@ void sub_1453b39b0(uint32_t a1, void *a2, struct s_1453b39b0_2 *a3)
         v4 = a3->f0x4_32;
         if (v4 == a3->f0x0_32) {
             v5 = v4 >> 1;
-            sub_142d028b0(a3, (v4 > 1 ? v5 : 1) + v4, (uint8_t)v5);
+            ((void (*)(FD_ANYARGS))sub_142d028b0)(a3, (v4 > 1 ? v5 : 1) + v4, (uint8_t)v5);
             v6 = a3->f0x4_32;
         } else {
             v6 = v4;

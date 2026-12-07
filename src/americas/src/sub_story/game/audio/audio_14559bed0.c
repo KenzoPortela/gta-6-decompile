@@ -54,7 +54,7 @@ uint64_t sub_14559bed0(struct s_14559bed0_0 *a1)
     v1 = *(ptr_u *)(a1->f0x8_64 + 64);
     v2 = (struct s_14559bed0_34 *)sub_144dd9c70(VCALL(v1, 44)(v1), 0x1324c9da);
     v3 = f32_max_x86(a1->f0xaa4_f32, a1->f0xa78_f32);
-    sub_145350910((void *)a1 + 2408, a1->f0xa94_32, *(uint32_u *)&g_14abbef40,   &v4);
+    ((int8_t (*)(FD_ANYARGS))sub_145350910)((void *)a1 + 2408, a1->f0xa94_32, *(uint32_u *)&g_14abbef40,   &v4);
     v5 = (struct s_14559bed0_32 *)a1->f0x8_64;
     v6 = (struct s_14559bed0_37 *)a1->f0xa40_64;
     v7 = *(float_u *)(*(uint64_u *)(v5->f0x48_64 + 16) + 16) * a1->f0xabc_f32;
@@ -403,7 +403,7 @@ uint64_t sub_14559bed0(struct s_14559bed0_0 *a1)
             *(uint8_t *)&local_de[28] = *(uint8_t *)&local_de[28] | 2;
             v123 = as_f32((as_u32(v122) & 0x7fffff) | 0x3f800000);
             *(uint32_u *)&local_458[332] = v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= v122 + -1e-5f), insert128(__clobbered_xmm4, as_u32(f32_fma(v123, f32_fma(v123, -0.34484765f, 2.024681f), (float)(int32_t)((as_u32(v122) >> 23) - 127) + -1.6749035f) * 6.0206003f), 0, 32), u128(0xc2c80000c2c80000, 0xc2c80000c2c80000));
-            sub_1451e3e90(0x9f20b1b1, (*(uint8_t *)(*(uint64_u *)(a1->f0x8_64 + 64) + 1664) & 0x10) >> 4, as_u32(v123),   &v124);
+            ((void (*)(FD_ANYARGS))sub_1451e3e90)(0x9f20b1b1, (*(uint8_t *)(*(uint64_u *)(a1->f0x8_64 + 64) + 1664) & 0x10) >> 4, as_u32(v123),   &v124);
             *(uint32_u *)&local_de[18] = v124;
             sub_1404a72c0(a1->f0x8_64, *(uint64_u *)(a1->f0xa40_64 + 76), 0, local_458, 1);
             sub_144de1380(local_de);

@@ -272,7 +272,7 @@ void sub_14573df70(struct s_14573df70_0 *a1, struct s_145d10860_1 *a2)
     if ((v1->f0x20_8 & 1) != 0) {
         return;
     }
-    if ((uint8_t)sub_1406e5f20(v1, 0, 0, 0)   == 0) {
+    if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_1406e5f20)(v1, 0, 0, 0)   == 0) {
         v2 = (struct s_14573df70_33 *)a1->f0x438_64;
         if (v2 == NULL) {
             return;

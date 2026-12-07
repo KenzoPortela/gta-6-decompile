@@ -15,12 +15,12 @@ struct class_14656a440 *class_14656a440__vf0(struct class_14656a440 *self, uint3
 
     ((struct class_146590410 *)((struct class_146590410 *)self))->ctor();
     if (a2 != 0) {
-        v1 = *(ptr_u *)&g_14abcc310;
+        v1 = ((struct class_14663bde0 *)(*(ptr_u *)&g_14abcc310));
         v2 = (uint64_t)v1->vt->vf12__purecall;
         if (v2 != (uint64_t)class_14663bde0__vf12) {
             ((fn_t)v2)(v1, self);
         } else {
-            class_14663bde0__vf12((struct class_14663bde0 *)__noarg, self);
+            class_14663bde0__vf12(((uint64_t)((struct class_14663bde0 *)__noarg)), ((uint64_t)(self)));
         }
     }
     return self;
@@ -32,7 +32,7 @@ void class_146590410::ctor()
     struct class_146197d60 *v2;
     void *v3;
 
-    this->vt = (void *)&g_14656a440;
+    this->vt = ((struct class_146590410_vtbl *)((void *)&g_14656a440));
     v1 = (struct class_146197d60 *)this->f0x20_64;
     if (v1 != NULL) {
         sub_14529c130(v1);
@@ -41,7 +41,7 @@ void class_146590410::ctor()
     if (v2 != NULL) {
         sub_14529c130(v2);
     }
-    this->vt = (void *)&g_146590410;
+    this->vt = ((struct class_146590410_vtbl *)((void *)&g_146590410));
     v3 = (void *)this->f0x8_64;
     if (v3 != NULL) {
         VCALL(v3, 2)(v3); return;

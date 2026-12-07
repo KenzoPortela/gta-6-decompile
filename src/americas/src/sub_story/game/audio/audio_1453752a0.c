@@ -85,14 +85,14 @@ struct s_1453753d0_1 *class_1462f7170__vf33(struct class_1462f7170 *self, struct
             class_1462e68f0__vf33((struct class_1462e68f0 *)self, a2, &local_28);
             return a2;
         }
-        v2 = (struct s_1453753d0_34 *)sub_144e63d10(self->f0x9c_32, 200);
+        v2 = (struct s_1453753d0_34 *)((uint64_t (*)(FD_ANYARGS))sub_144e63d10)(self->f0x9c_32, 200);
         if (v2 == NULL) {
             a2->f0x0_64 = 0xffffffff00000000;
             return a2;
         }
         v3 = (struct s_1453753d0_33 *)v2->f0x860_64;
     } else {
-        v4 = (struct s_1453753d0_32 *)sub_1450f21c0(self->f0x9c_32, 218);
+        v4 = (struct s_1453753d0_32 *)((void * (*)(FD_ANYARGS))sub_1450f21c0)(self->f0x9c_32, 218);
         if (v4 == NULL) {
             a2->f0x0_64 = 0xffffffff00000000;
             return a2;

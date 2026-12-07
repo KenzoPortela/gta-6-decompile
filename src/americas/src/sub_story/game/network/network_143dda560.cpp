@@ -18,10 +18,10 @@ int32_t class_14654d3c0::vf1()
     uint8_t local_36[15];
     uint8_t local_27[23];
 
-    v1 = (void *)this + 80;
+    v1 = ((char *)((void *)this)) + 80;
     sub_1455dd264();
-    sub_145b1c9c0((void *)this + 8, __noarg, *(uint32_u *)v1);
-    v2 = (void *)this + 46;
+    sub_145b1c9c0(((char *)((void *)this)) + 8, __noarg, *(uint32_u *)v1);
+    v2 = ((char *)((void *)this)) + 46;
     *(uint64_u *)&local_27[15] = 0;
     sub_1455deaf4(32);
     this->f0x4e_8 = 1;

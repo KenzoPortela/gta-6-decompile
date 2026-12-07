@@ -458,7 +458,7 @@ void sub_1451cae60(void)
     sub_140307d40();
     *(uint32_u *)&g_14895e23c = 1 - *(uint32_u *)&g_14895e23c;
     *(uint32_u *)(g_1489096a4 + (uint64_t)(uint32_t)sub_14525e8c0() * 0x1f008) = 0;
-    *(uint32_u *)(g_1489476b4 + (uint64_t)(uint32_t)sub_14525e8c0(160)   * 0x7c08) = 0;
+    *(uint32_u *)(g_1489476b4 + (uint64_t)(uint32_t)((int32_t (*)(FD_ANYARGS))sub_14525e8c0)(160)   * 0x7c08) = 0;
     if (v47 != 0) {
         v124 = (uint64_t)v47 * 272;
         v125 = 0;

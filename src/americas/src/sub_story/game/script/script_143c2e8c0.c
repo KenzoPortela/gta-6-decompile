@@ -108,7 +108,7 @@ void sub_143c2e8c0(void *a1, struct s_143c2e8c0_1 *a2, uint32_t a3, uint8_t a4, 
     }
 L_b19:
     local_68 = v4;
-    sub_145efb3e0(&local_68, v1,   &v23);
+    ((__regs_t (*)(FD_ANYARGS))sub_145efb3e0)(&local_68, v1,   &v23);
     *(uint128_t *)a1 = v23;
     return;
 }

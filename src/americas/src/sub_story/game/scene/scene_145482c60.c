@@ -299,7 +299,7 @@ L_b45:
             if (v58 == NULL) goto continue_b48;
             for (;;) {
                 v59 = (struct s_145482c60_38 *)v58->f0x18_64;
-                sub_144d9c130(v58, 32);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v58, 32);
                 if (v59 == NULL) break;
                 v58 = v59;
             }

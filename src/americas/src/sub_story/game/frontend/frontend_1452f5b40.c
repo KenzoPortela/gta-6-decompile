@@ -30,7 +30,7 @@ void sub_1452f5b80(struct s_1452f5b80_0 *a1)
     if ((a1->f0x48_8 & 1) == 0) {
         return;
     }
-    sub_14053e9c0(a1, &local_14,   &v1);
+    ((uint128_t (*)(FD_ANYARGS))sub_14053e9c0)(a1, &local_14,   &v1);
     a1->f0x140_32 = v1;
     if (0.0f > as_f32((uint32_t)v1)) {
         return;

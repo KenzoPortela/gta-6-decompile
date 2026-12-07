@@ -10,8 +10,8 @@ struct class_146559560 *class_146559560::vf3()
 
     v1 = (struct class_146559560 *)sub_144f97130(48);
     if (v1 != NULL) {
-        v1->vt = (void *)&g_146559560;
-        *(v256_u *)((void *)v1 + 8) = *(v256_u *)((void *)this + 8);
+        v1->vt = ((struct class_146559560_vtbl *)((void *)&g_146559560));
+        *(v256_u *)(((char *)((void *)v1)) + 8) = *(v256_u *)(((char *)((void *)this)) + 8);
         v1->f0x28_32 = this->f0x28_32;
     }
     return v1;

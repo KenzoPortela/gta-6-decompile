@@ -123,7 +123,7 @@ void sub_144fda1a0(struct s_144fda1a0_0 *a1, struct s_144fda1a0_1 *a2, struct cl
     v87 = (uint32_t)v86;
     local_b8 = v86;
     v88 = v_fmul32x4(v_fmin_x86_32x4(v_fmin_x86_32x4(v_shuffle32x4(v87, v87, 0, 0, 0, 0), v_shuffle32x4(v86, v86, 1, 1, 5, 5)), v_shuffle32x4(v86, v86, 2, 2, 6, 6)), u128(0x3e0000003e000000, 0x3e0000003e000000));
-    sub_144fda6a0(a3, &local_b8, (uint32_t)v17);
+    ((void (*)(FD_ANYARGS))sub_144fda6a0)(a3, &local_b8, (uint32_t)v17);
     if (v_fcmp_ole32x4(0, v88) == 0) {
         a3->f0x2c_32 = 0x3d23d70a;
     } else {

@@ -51,7 +51,7 @@ void sub_143ae6090(void *a1)
     if (v9 == NULL) {
         v9 = (struct s_14015dfe0_0 *)sub_143ae6170(v6);
     } else {
-        sub_14015dfe0(v9, (__clobbered_rdx & 0xffffffffffffff00) | 1);
+        ((void (*)(FD_ANYARGS))sub_14015dfe0)(v9, (__clobbered_rdx & 0xffffffffffffff00) | 1);
     }
     sub_143bfc440(v9);
     v10 = *(uint32_u *)(v8->f0x50_64 + 156);

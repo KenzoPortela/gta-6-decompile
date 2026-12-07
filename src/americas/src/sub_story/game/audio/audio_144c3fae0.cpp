@@ -12,9 +12,9 @@ uint64_t class_146715f90::vf44()
     v1 = this->f0x80_32;
     this->f0x80_32 = v1 | 8;
     v2 = (void *)this->f0x8_64;
-    if (*(uint8_t *)(v2 + 80) == 0 && *(uint8_t *)(v2 + 92) == 0) {
-        if (*(uint8_t *)(v2 + 112) != 1) {
-            return sub_140c92be0(this, 1);
+    if (*(uint8_t *)(((char *)(v2)) + 80) == 0 && *(uint8_t *)(((char *)(v2)) + 92) == 0) {
+        if (*(uint8_t *)(((char *)(v2)) + 112) != 1) {
+            return sub_140c92be0(((struct class_146707380 *)(this)), 1);
         }
     }
     v3 = v1 | 0x28;

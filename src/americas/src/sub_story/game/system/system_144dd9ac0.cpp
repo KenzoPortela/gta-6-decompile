@@ -20,10 +20,10 @@ struct s_141b351d0_1 *class_1461d8dd0::vf12()
         if (v1 != (uint64_t)class_1461d9dc0__vf6) {
             v2 = (struct s_144dd9ac0_16 *)((fn_t)v1)(this, class_1461d9dc0__vf6);
         } else {
-            v2 = (struct s_144dd9ac0_16 *)class_1461d9dc0__vf6((struct class_1461d9dc0 *)this, 16);
+            v2 = (struct s_144dd9ac0_16 *)((void * (*)(FD_ANYARGS))class_1461d9dc0__vf6)((struct class_1461d9dc0 *)this, 16);
         }
     } else {
-        v2 = (struct s_144dd9ac0_16 *)class_1461d96f0__vf6((struct class_1461d96f0 *)this, 48);
+        v2 = (struct s_144dd9ac0_16 *)((uint64_t (*)(FD_ANYARGS))class_1461d96f0__vf6)((struct class_1461d96f0 *)this, 48);
     }
     return v2;
 }

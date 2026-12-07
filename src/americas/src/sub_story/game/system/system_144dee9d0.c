@@ -231,7 +231,7 @@ void sub_144dee9d0(struct s_144dee9d0_0 *a1, struct s_144dee9d0_1 *a2, float a3)
                 v46 = (void *)a2->f0x0_64;
                 v47 = a2->f0x8_32;
                 local_118 = v45;
-                sub_144def8b0(*(uint64_u *)&local_1f8[40], &local_118, v46, v47,   &v48);
+                ((void (*)(FD_ANYARGS))sub_144def8b0)(*(uint64_u *)&local_1f8[40], &local_118, v46, v47,   &v48);
                 if (!f32_lessgreater(as_f32((uint32_t)v48), 0.0f) && !f32_unordered(as_f32((uint32_t)v48), 0.0f)) {
                     v16 = (struct s_144dee9d0_37 *)__clobbered_r8;
                     r9 = __clobbered_r9;
@@ -339,7 +339,7 @@ void sub_144dee9d0(struct s_144dee9d0_0 *a1, struct s_144dee9d0_1 *a2, float a3)
     v82 = *(ptr_u *)&local_1a8[120];
     v83 = v78;
     v84 = v81 + ((uint64_t)(v78 < 30 ? v78 : 30) << 2);
-    sub_14001a530(v81, v84, v81 + (v83 << 2), v82,   &v85,   &v86);
+    ((void (*)(FD_ANYARGS))sub_14001a530)(v81, v84, v81 + (v83 << 2), v82,   &v85,   &v86);
     v87 = concat256_128(v85, v86);
     v88 = v_eq32x8(v87, v87);
     *(v256_u *)&local_1a8[88] = v88;

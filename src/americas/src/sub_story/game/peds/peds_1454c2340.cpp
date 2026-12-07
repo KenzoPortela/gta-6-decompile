@@ -29,7 +29,7 @@ void sub_1454c2340(void)
     v2 = *(ptr_u *)&g_149e40c58;
     v3 = 0;
     for (;;) {
-        v4 = *(ptr_u *)(v2 + (v3 << 3));
+        v4 = ((struct s_1454c2340_32 *)(*(ptr_u *)(((char *)(v2)) + (v3 << 3))));
         if (v4 != NULL) {
             v5 = v1;
             break;
@@ -58,10 +58,10 @@ void sub_1454c2340(void)
                 *(v256_u *)&local_130[152] = v256(0, 0, 0, 0);
                 *(v256_u *)&local_130[184] = v256(0, 0, 0, 0);
                 *(v256_u *)&local_130[226] = v256(0, 0, 0, 0);
-                ((struct class_1465ba800 *)((struct class_1465ba800 *)local_130))->vf6(&local_138);
-                if ((uint8_t)sub_14519fae0(v8, local_130) != 0) {
-                    sub_142e860c0(v6->f0xd8_64, 16);
-                    sub_142e855e0(v6, 1);
+                ((struct class_1465ba800 *)((struct class_1465ba800 *)local_130))->vf6(((uint64_t)(&local_138)));
+                if ((uint8_t)sub_14519fae0(v8, ((struct s_1400704c0_1 *)(local_130))) != 0) {
+                    sub_142e860c0(((struct s_141fe4440_1 *)(v6->f0xd8_64)), 16);
+                    sub_142e855e0(((struct class_14638e0a0 *)(v6)), 1);
                 }
                 v5 = *(uint32_u *)&g_149e40c60;
             }
@@ -73,7 +73,7 @@ void sub_1454c2340(void)
         v10 = *(ptr_u *)&g_149e40c58;
         v11 = (int64_t)v9 + 1;
         for (;;) {
-            v4 = *(ptr_u *)(v10 + (v11 << 3) - 8);
+            v4 = ((struct s_1454c2340_32 *)(*(ptr_u *)(((char *)(v10)) + (v11 << 3) - 8)));
             if (((v4 == NULL) & (v11 < v5)) != 0) {
                 v11 = v11 + 1;
             } else {

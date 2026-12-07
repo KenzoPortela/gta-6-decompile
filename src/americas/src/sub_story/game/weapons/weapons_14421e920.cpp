@@ -13,16 +13,16 @@ struct class_1465b7b90 *class_1465b7b90::vf3(uint32_t a2)
 
     v1 = (struct s_1450cb0e0_0 *)this->f0x38_64;
     if (v1 != NULL) {
-        sub_1450cb0e0(v1, (void *)this + 56);
+        sub_1450cb0e0(v1, ((char *)((void *)this)) + 56);
     }
     this->f0x38_64 = 0;
     v2 = (struct s_1450cb0e0_0 *)this->f0x30_64;
     if (v2 != NULL) {
-        sub_1450cb0e0(v2, (void *)this + 48);
+        sub_1450cb0e0(v2, ((char *)((void *)this)) + 48);
     }
     this->f0x30_64 = 0;
     if (a2 != 0) {
-        sub_144d9c130(this, 96);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 96);
     }
     return this;
 }

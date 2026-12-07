@@ -31,7 +31,7 @@ uint64_t sub_14496fc00(void *a1)
     uint128_t local_28;
     uint128_t local_18;
 
-    v1 = *(ptr_u *)a1;
+    v1 = ((struct s_14496fc00_32 *)(*(ptr_u *)a1));
     v2 = *(uint64_u *)&g_14abce178;
     v3 = (struct s_14496fc00_33 *)v1->f0x0_64;
     local_30 = (uint64_t)v3;
@@ -40,11 +40,11 @@ uint64_t sub_14496fc00(void *a1)
         v5 = (uint64_t)&local_30 - v4;
         if (((v5 > 0xffffff) | ((uint64_t)&local_30 < v4)) == 0) {
             *(uint8_t *)(*(uint64_u *)&g_14abce1f8 + (v5 >> 9)) = 1;
-            v1 = *(ptr_u *)a1;
+            v1 = ((struct s_14496fc00_32 *)(*(ptr_u *)a1));
             v3 = (struct s_14496fc00_33 *)local_30;
         }
     }
-    local_18 = *(uint128_u *)((void *)v1 + 32);
-    local_28 = *(uint128_u *)((void *)v1 + 16);
+    local_18 = *(uint128_u *)(((char *)((void *)v1)) + 32);
+    local_28 = *(uint128_u *)(((char *)((void *)v1)) + 16);
     return sub_14496fbb0(v3->f0x10_64, (uint8_t)v1->f0x8_32, &local_28, &local_18);
 }

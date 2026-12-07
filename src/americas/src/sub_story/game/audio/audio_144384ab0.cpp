@@ -13,7 +13,7 @@ uint128_t class_1465e96e0::vf32(void *a2, void *a3)
     uint8_t local_98[48];
 
     v1 = *(uint128_t *)a2;
-    sub_144e46ba0(this->f0x20_64, local_98);
+    sub_144e46ba0(((struct s_140026890_0 *)(this->f0x20_64)), local_98);
     v2 = *(uint128_t *)local_98;
     v3 = *(uint128_t *)&local_98[16];
     v4 = *(uint128_t *)&local_98[32];

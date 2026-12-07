@@ -29,18 +29,18 @@ void class_1466230b0::vf1(uint64_t a2, uint16_t a3, uint64_t a4)
     v8 = v6 >> 7;
     for (;;) {
         v9 = v8 & v2;
-        v10 = v4 + (uint64_t)v9 * 400;
+        v10 = ((char *)(v4)) + (uint64_t)v9 * 400;
         v11 = *(uint128_t *)v10;
         v12 = movemask8x16(v_eq8x16(v11, v_shuffle8x16(v7, v7, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
         if (v12 != 0) {
             v13 = (uint16_t)v12;
             for (;;) {
                 v14 = ctz32(v13);
-                if (*(uint16_u *)(v10 + (uint64_t)v14 * 24 + 16) == a3) {
+                if (*(uint16_u *)(((char *)(v10)) + (uint64_t)v14 * 24 + 16) == a3) {
                     if ((v14 | (v9 << 4)) == -1) {
                         return;
                     }
-                    sub_14110b420((void *)this + 8, local_50, &local_52);
+                    sub_14110b420(((struct s_140003fc0_0 *)(((char *)((void *)this)) + 8)), ((struct s_1400155c0_1 *)(local_50)), &local_52);
                     v15 = *(uint32_u *)&local_50[12];
                     if (*(uint8_t *)&local_50[16] != 0) {
                         v16 = *(ptr_u *)local_50;
@@ -65,7 +65,7 @@ void class_1466230b0::vf1(uint64_t a2, uint16_t a3, uint64_t a4)
                     } else {
                         v26 = 0;
                         for (;;) {
-                            if (!sub_overflow_s8(0, *(uint8_t *)(v24 + (uint64_t)(v26 >> 4) * 272 + (v26 & 0xf)))) break;
+                            if (!sub_overflow_s8(0, *(uint8_t *)(((char *)(v24)) + (uint64_t)(v26 >> 4) * 272 + (v26 & 0xf)))) break;
                             v27 = v26 + 1;
                             if (v25 == v27) {
                                 v26 = v25;
@@ -79,7 +79,7 @@ void class_1466230b0::vf1(uint64_t a2, uint16_t a3, uint64_t a4)
                     if (v29 == (uint64_t)(v22 & 0xfffffff) * 272) {
                         return;
                     }
-                    v30 = v24 + (v29 + 16);
+                    v30 = ((struct s_140001140_32 *)(((char *)(v24)) + (v29 + 16)));
                     for (;;) {
                         v31 = (void *)v30->f0x8_64;
                         if (v31 != NULL) {
@@ -95,7 +95,7 @@ void class_1466230b0::vf1(uint64_t a2, uint16_t a3, uint64_t a4)
                                         v32 = v25;
                                         break;
                                     }
-                                } else if (!sub_overflow_s8(0, *(uint8_t *)(v24 + (uint64_t)(v32 >> 4) * 272 + (v32 & 0xf)))) break;
+                                } else if (!sub_overflow_s8(0, *(uint8_t *)(((char *)(v24)) + (uint64_t)(v32 >> 4) * 272 + (v32 & 0xf)))) break;
                                 v32 = v32 + 1;
                             }
                         }

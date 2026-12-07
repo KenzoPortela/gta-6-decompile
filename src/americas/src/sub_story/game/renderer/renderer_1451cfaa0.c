@@ -238,7 +238,7 @@ break_b27:
         v45 = v43 + 16;
         *(uint64_u *)v45 = 0xffffffff00000000;
         *(uint16_u *)(v43 + 24) = 257;
-        v46 = (struct s_1451cfaa0_39 *)sub_141551060((uint8_t)v42);
+        v46 = (struct s_1451cfaa0_39 *)((void * (*)(FD_ANYARGS))sub_141551060)((uint8_t)v42);
         if (v46 != NULL) {
             v46->f0x0_64 = 0xffffffffffffffff;
             if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {

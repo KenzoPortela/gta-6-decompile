@@ -419,7 +419,7 @@ L_b8:
             v90 = 0;
         } else {
             local_88 = v1;
-            sub_144e43a30(v4, local_e8, &local_88, __noarg);
+            ((uint64_t (*)(FD_ANYARGS))sub_144e43a30)(v4, local_e8, &local_88, __noarg);
             v48 = local_c8;
             v90 = *(uint128_t *)local_e8;
         }

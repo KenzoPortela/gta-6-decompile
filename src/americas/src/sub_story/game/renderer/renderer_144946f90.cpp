@@ -23,12 +23,12 @@ struct class_146698220 *class_1466a2270::vf2()
 
 struct class_14659e650 *class_1466a2270__vf3(void)
 {
-    return *(ptr_u *)&g_146db64c0;
+    return ((struct class_14659e650 *)(*(ptr_u *)&g_146db64c0));
 }
 
 struct class_146698220 *class_146698220::ctor(uint8_t a2)
 {
-    this->vt = (void *)&g_146698220;
+    this->vt = ((struct class_146698220_vtbl *)((void *)&g_146698220));
     this->f0x8_64 = 0;
     this->f0x10_8 = a2;
     return this;
@@ -38,7 +38,7 @@ struct class_146698220 *class_146698220::deleting_dtor(uint32_t a2)
 {
     this->dtor();
     if (a2 != 0) {
-        sub_144d9c130(this, 24);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 24);
     }
     return this;
 }
@@ -66,13 +66,13 @@ void class_146698220::dtor()
     struct s_144947080_32 *v1;
     uint32_t v2;
 
-    this->vt = (void *)&g_146698220;
+    this->vt = ((struct class_146698220_vtbl *)((void *)&g_146698220));
     v1 = (struct s_144947080_32 *)this->f0x8_64;
     if (v1 != NULL) {
         v2 = atomic_add32((uint64_t)&v1->f0x30_32, 0xffffffff);
         if (v2 == 1) {
             sub_144e3f350(v1);
-            sub_144d9c130(v1, 64); return;
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 64); return;
         }
     }
     return;

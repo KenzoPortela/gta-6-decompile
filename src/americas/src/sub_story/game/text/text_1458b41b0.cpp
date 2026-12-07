@@ -16,7 +16,7 @@ uint64_t class_146196a10::vf8(uint64_t a2)
     uint8_t local_68[40];
     uint8_t local_40[8];
 
-    ((struct class_146196cb0 *)((struct class_146196cb0 *)this))->vf8(a2);
+    ((struct class_146196cb0 *)((struct class_146196cb0 *)this))->vf8(((void *)(a2)));
     this->vt->vf26__purecall(this, a2);
     *(uint64_u *)local_40 = 4;
     this->vt->vf27__purecall(this, a2, local_40);
@@ -29,12 +29,12 @@ uint64_t class_146196a10::vf8(uint64_t a2)
     v4 = ~(uint8_t)((uint32_t)1 << (v2 & 0x1f));
     v5 = 0;
     do {
-        v6 = *(ptr_u *)(local_68 + v5 + 48);
+        v6 = ((struct s_14194c230_32 *)(*(ptr_u *)(local_68 + v5 + 48)));
         if (v6 != NULL) {
-            v7 = (void *)v6 + ((uint64_t)v2 << 2);
-            *(uint32_u *)(v7 + 20) = 0x3f800000;
-            *(uint32_u *)(v7 + 40) = 0x3f800000;
-            *(uint32_u *)(v7 + 60) = 0x3f800000;
+            v7 = ((char *)((void *)v6)) + ((uint64_t)v2 << 2);
+            *(uint32_u *)(((char *)(v7)) + 20) = 0x3f800000;
+            *(uint32_u *)(((char *)(v7)) + 40) = 0x3f800000;
+            *(uint32_u *)(((char *)(v7)) + 60) = 0x3f800000;
             *(uint32_u *)v7 = 0;
             v6->f0x65_8 = v6->f0x65_8 & v4;
             v6->f0x60_32 = v6->f0x60_32 + 1;
@@ -46,7 +46,7 @@ uint64_t class_146196a10::vf8(uint64_t a2)
 
 uint64_t sub_1458b4260(uint64_t a1, struct s_141831030_0 *a2)
 {
-    return sub_141831030(a2);
+    return ((uint64_t)(sub_141831030(a2)));
 }
 
 void class_146196cb0::vf8(void *a2)

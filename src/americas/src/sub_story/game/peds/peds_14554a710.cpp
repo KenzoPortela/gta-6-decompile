@@ -20,10 +20,10 @@ void class_1465a3d30::sub_14554a710()
         v2 = (void *)this->f0x580_64;
         v3 = NULL;
         for (;;) {
-            v4 = *(ptr_u *)(v2 + ((uint64_t)v3 << 3));
+            v4 = ((struct s_14554a710_34 *)(*(ptr_u *)(((char *)(v2)) + ((uint64_t)v3 << 3))));
             if (v4 != NULL) {
                 for (;;) {
-                    sub_14592e4a0(this, (void *)v4 + 8);
+                    sub_14592e4a0(this, ((struct s_14592e4a0_1 *)(((char *)((void *)v4)) + 8)));
                     v5 = this->f0x588_32;
                     v4 = (struct s_14554a710_34 *)v4->f0x18_64;
                     if (v4 == NULL) {
@@ -32,7 +32,7 @@ void class_1465a3d30::sub_14554a710()
                             v7 = (void *)this->f0x580_64;
                             v8 = (int64_t)v6 + 1;
                             for (;;) {
-                                v4 = *(ptr_u *)(v7 + (v8 << 3) - 8);
+                                v4 = ((struct s_14554a710_34 *)(*(ptr_u *)(((char *)(v7)) + (v8 << 3) - 8)));
                                 if (v4 != NULL) break;
                                 if ((int64_t)v8 < v5) {
                                     v8 = v8 + 1;
@@ -49,7 +49,7 @@ void class_1465a3d30::sub_14554a710()
                     }
                 }
             }
-            v3 = v3 + 1;
+            v3 = ((char *)(v3)) + 1;
             if ((uint32_t)v1 == (uint64_t)v3) {
                 v9 = v1;
                 break;
@@ -66,17 +66,17 @@ break_b1:
         do {
             v13 = (void *)this->f0x580_64;
             v14 = v11 << 3;
-            v15 = *(ptr_u *)(v13 + v14);
+            v15 = ((struct s_14554a710_32 *)(*(ptr_u *)(((char *)(v13)) + v14)));
             if (v15 == NULL) goto continue_b6;
             do {
                 v16 = (struct s_14554a710_32 *)v15->f0x18_64;
-                sub_144d9c130(v15, 32);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v15, 32);
                 v12 = v12 - 1;
                 v15 = v16;
             } while (v15 != NULL);
             v13 = (void *)this->f0x580_64;
         continue_b6:
-            *(uint64_u *)(v13 + v14) = 0;
+            *(uint64_u *)(((char *)(v13)) + v14) = 0;
             v11 = v11 + 1;
         } while (v11 < v9 && v12 != 0);
     }
@@ -92,17 +92,17 @@ break_b1:
     do {
         v21 = (void *)this->f0x598_64;
         v22 = v19 << 3;
-        v23 = *(ptr_u *)(v21 + v22);
+        v23 = ((struct s_14554a710_33 *)(*(ptr_u *)(((char *)(v21)) + v22)));
         if (v23 == NULL) goto continue_b13;
         do {
             v24 = (struct s_14554a710_33 *)v23->f0x8_64;
-            sub_144d9c130(v23, 16);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v23, 16);
             v20 = v20 - 1;
             v23 = v24;
         } while (v23 != NULL);
         v21 = (void *)this->f0x598_64;
     continue_b13:
-        *(uint64_u *)(v21 + v22) = 0;
+        *(uint64_u *)(((char *)(v21)) + v22) = 0;
         v19 = v19 + 1;
     } while (v19 < v17 && v20 != 0);
     this->f0x5a8_32 = 0;

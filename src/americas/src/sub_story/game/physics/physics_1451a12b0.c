@@ -504,7 +504,7 @@ void sub_1451a12b0(struct s_1451a12b0_0 *a1, struct s_1451a12b0_1 *a2, void *a3,
                                                 v126 = v_fmuladd32x4(u128(0x3f0000003f000000, 0x3f0000003f000000), v_fadd32x4(v125, v124), v_fneg32x4(*(uint128_u *)&local_afc[4]));
                                                 local_948 = v_fmul32x4(v_fsub32x4(v125, v124), u128(0x3f0000003f000000, 0x3f0000003f000000));
                                                 local_938 = v126;
-                                                sub_1402df690(local_728, &local_938, &local_948,   &v127);
+                                                ((void (*)(FD_ANYARGS))sub_1402df690)(local_728, &local_938, &local_948,   &v127);
                                                 if ((uint8_t)v127 == 0) {
                                                     v61 = (uint64_t)local_728;
                                                 } else {

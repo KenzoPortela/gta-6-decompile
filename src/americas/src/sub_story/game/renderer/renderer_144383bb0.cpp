@@ -19,7 +19,7 @@ void class_1465eaa80::vf21()
         v3 = (uint64_t)v1 << 3;
         v4 = 0;
         do {
-            v5 = *(ptr_u *)(v2 + v4);
+            v5 = *(ptr_u *)(((char *)(v2)) + v4);
             VCALL(v5, 21)(v5);
             v4 = v4 + 8;
         } while (v3 != v4);
@@ -31,7 +31,7 @@ L_b5:
         v8 = (uint64_t)v6 << 3;
         v9 = 0;
         do {
-            v10 = *(ptr_u *)(v7 + v9);
+            v10 = *(ptr_u *)(((char *)(v7)) + v9);
             VCALL(v10, 21)(v10);
             v9 = v9 + 8;
         } while (v8 != v9);

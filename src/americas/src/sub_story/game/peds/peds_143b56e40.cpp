@@ -23,11 +23,11 @@ int32_t class_14652d440::vf4(struct s_1400095e0_32 *a2)
     v6 = ((uint64_t)v1 << 3) + ((uint64_t)v1 << 4);
     v7 = 0;
     do {
-        v8 = v3 + v7;
+        v8 = ((char *)(v3)) + v7;
         v9 = *(uint32_u *)v8;
         if (v9 == 0) goto continue_143b56e8b;
         v10 = sub_143b56eb0(v4, v5, v9);
-        *(uint64_u *)(v8 + 16) = v10;
+        *(uint64_u *)(((char *)(v8)) + 16) = v10;
         if (v10 == 0) {
             v2 = 0;
             break;

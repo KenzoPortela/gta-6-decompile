@@ -12,7 +12,7 @@ uint64_t sub_14521d490(struct class_14655f2f0 *a1, void *a2, uint128_t a3)
     uint32_t local_40;
     uint8_t local_30[24];
 
-    ((struct class_14655f650 *)((struct class_14655f650 *)local_30))->ctor(a2, 1);
+    ((struct class_14655f650 *)((struct class_14655f650 *)local_30))->ctor(((uint64_t)(a2)), 1);
     v1 = (uint64_t)a1->vt->vf6__purecall;
     if (v1 != (uint64_t)class_14655f2f0__vf6) {
         local_40 = 0;
@@ -26,7 +26,7 @@ uint64_t sub_14521d490(struct class_14655f2f0 *a1, void *a2, uint128_t a3)
 
 struct class_14655f650 *class_14655f650::ctor(uint64_t a2, uint8_t a3)
 {
-    this->vt = (void *)&g_14655f650;
+    this->vt = ((struct class_14655f650_vtbl *)((void *)&g_14655f650));
     this->f0x8_64 = a2;
     this->f0x10_8 = a3;
     return this;

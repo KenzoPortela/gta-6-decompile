@@ -227,7 +227,7 @@ L_b13:
         a1->f0x18c_32 = 0;
         return;
     }
-    sub_144ed0ab0(0,   &v13);
+    ((__regs_t (*)(FD_ANYARGS))sub_144ed0ab0)(0,   &v13);
     v14 = *(ptr_u *)&g_14abbf348;
     v15 = v14->f0x10_16;
     *(uint64_u *)&local_118[40] = v13;

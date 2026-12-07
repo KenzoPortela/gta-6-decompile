@@ -18,11 +18,11 @@ void class_14670f200::vf37()
     uint128_t v6;
     uint64_t local_20;
 
-    v1 = (void *)this + 80;
-    if ((uint8_t)sub_14503fa60(v1, 9) == 0) {
+    v1 = ((char *)((void *)this)) + 80;
+    if ((uint8_t)sub_14503fa60(((struct s_1403805c0_0 *)(v1)), 9) == 0) {
         return;
     }
-    sub_145100600(v1, &local_20);
+    sub_145100600(((struct s_1403805c0_0 *)(v1)), &local_20);
     v2 = (struct s_144c7e090_32 *)local_20;
     if (v2 == NULL) {
         return;

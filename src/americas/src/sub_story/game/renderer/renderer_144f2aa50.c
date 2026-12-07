@@ -69,7 +69,7 @@ void sub_144f2aaa0(uint64_t a1, struct s_144f2aaa0_1 *a2)
     if (a1 != (uint64_t)sub_144f2ab60) {
         ((fn_t)a1)(v2, v1); return;
     }
-    sub_144f2ab60(v2, v1, 96); return;
+    ((int32_t (*)(FD_ANYARGS))sub_144f2ab60)(v2, v1, 96); return;
 }
 
 void sub_144f2aad0(void *a1, struct s_144f2aad0_1 *a2)
@@ -159,7 +159,7 @@ int32_t sub_144f2ab60(void *a1, uint32_t a2)
             v18 = v12 + 24;
             v19 = *(uint64_u *)v18;
             if ((v19 & 0x1e00000000) == 0x600000000) {
-                if ((uint8_t)sub_144f2b550(v14, (*(uint64_u *)&g_1498e6410 & v17) != 0, *(uint32_u *)&g_1468b9d64, 0)   != 0) {
+                if ((uint8_t)((int32_t (*)(FD_ANYARGS))sub_144f2b550)(v14, (*(uint64_u *)&g_1498e6410 & v17) != 0, *(uint32_u *)&g_1468b9d64, 0)   != 0) {
                     v16 = *(uint64_u *)v15;
                     goto L_b38;
                 }
@@ -194,7 +194,7 @@ int32_t sub_144f2ab60(void *a1, uint32_t a2)
             if (v21 != (uint64_t)class_1462e68f0__vf71) {
                 ((fn_t)v21)(v14, local_c8, 0x100000000);
             } else {
-                class_1462e68f0__vf71((struct class_1462e68f0 *)v14, local_c8, 0x100000000);
+                ((void * (*)(FD_ANYARGS))class_1462e68f0__vf71)((struct class_1462e68f0 *)v14, local_c8, 0x100000000);
             }
             if ((v14->f0x94_8 & 1) == 0) {
                 v22 = v4;
@@ -243,7 +243,7 @@ int32_t sub_144f2ab60(void *a1, uint32_t a2)
         if (v33 != 0) {
             if ((v31 & 0x400000000000) != 0) {
                 if (!v32) {
-                    v34 = (struct s_144f2ab60_35 *)sub_1425e64f0(v14->f0x9c_32, 0);
+                    v34 = (struct s_144f2ab60_35 *)((void * (*)(FD_ANYARGS))sub_1425e64f0)(v14->f0x9c_32, 0);
                     if (v34 == NULL) {
                         v11 = __clobbered_r9;
                     } else {
@@ -446,7 +446,7 @@ int8_t sub_144f2b390(void *a1, struct s_144f2b390_1 *a2, uint8_t a3)
             v5 = v2;
         }
     } else {
-        class_1462e68f0__vf66((struct class_1462e68f0 *)a2,   &v6);
+        ((struct s_144f2b490_16 * (*)(FD_ANYARGS))class_1462e68f0__vf66)((struct class_1462e68f0 *)a2,   &v6);
         v5 = v2;
         v4 = as_f32((uint32_t)v6);
     }

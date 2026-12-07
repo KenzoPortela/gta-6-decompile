@@ -20,7 +20,7 @@ void *class_14652b680::vf5(struct s_140003fc0_0 *a2)
         v3 = (void *)sub_144d9c140(4, (uint64_t)v4 << 2);
         v5 = a2->f0x4_32;
         if (v5 != 0) {
-            memcpy(v3, a2->f0x8_64, (uint64_t)v5 << 2);
+            memcpy(v3, ((void *)(a2->f0x8_64)), (uint64_t)v5 << 2);
         }
         v6 = a2->f0x8_64;
         if (v6 != 0) {
@@ -31,6 +31,6 @@ void *class_14652b680::vf5(struct s_140003fc0_0 *a2)
         v2 = a2->f0x4_32;
     }
     a2->f0x4_32 = v2 + 1;
-    *(uint32_u *)(v3 + ((uint64_t)(uint32_t)v2 << 2)) = this->f0x8_32;
+    *(uint32_u *)(((char *)(v3)) + ((uint64_t)(uint32_t)v2 << 2)) = this->f0x8_32;
     return v3;
 }

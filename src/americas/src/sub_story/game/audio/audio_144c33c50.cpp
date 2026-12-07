@@ -24,7 +24,7 @@ int32_t class_14670a380::vf15()
         v3 = v2;
     } else {
         v4 = v1->f0x44_32;
-        v5 = *(ptr_u *)&g_14ab7ee48;
+        v5 = ((struct s_140575e70_0 *)(*(ptr_u *)&g_14ab7ee48));
         v6 = *(uint32_u *)(*(uint64_u *)&g_14abcc548 + ((uint64_t)(v4 % *(uint32_u *)&g_14abcc550) << 2));
         if (v6 == -1) {
             v7 = 0x3fffff;
@@ -32,16 +32,16 @@ int32_t class_14670a380::vf15()
             v8 = *(ptr_u *)&g_14abcc538;
             v9 = v6;
             for (;;) {
-                v10 = v8 + (uint64_t)v9 * 12;
+                v10 = ((char *)(v8)) + (uint64_t)v9 * 12;
                 if (*(uint32_u *)v10 == v4) break;
-                v11 = *(uint32_u *)(v10 + 8);
+                v11 = *(uint32_u *)(((char *)(v10)) + 8);
                 if (v11 == -1) {
                     v7 = 0x3fffff;
                     goto L_b8;
                 }
                 v9 = v11;
             }
-            v12 = *(uint32_u *)(v10 + 4);
+            v12 = *(uint32_u *)(((char *)(v10)) + 4);
             if (v12 == -1) {
                 v7 = 0x3fffff;
             } else {
@@ -59,7 +59,7 @@ int32_t class_14670a380::vf15()
         return 0;
     }
     v13 = v1->f0x48_32;
-    v14 = *(ptr_u *)&g_14ab7ee48;
+    v14 = ((struct s_140575e70_0 *)(*(ptr_u *)&g_14ab7ee48));
     v15 = *(uint32_u *)(*(uint64_u *)&g_14abcc548 + ((uint64_t)(v13 % *(uint32_u *)&g_14abcc550) << 2));
     if (v15 == -1) {
         v16 = 0x3fffff;
@@ -67,16 +67,16 @@ int32_t class_14670a380::vf15()
         v17 = *(ptr_u *)&g_14abcc538;
         v18 = v15;
         for (;;) {
-            v19 = v17 + (uint64_t)v18 * 12;
+            v19 = ((char *)(v17)) + (uint64_t)v18 * 12;
             if (*(uint32_u *)v19 == v13) break;
-            v20 = *(uint32_u *)(v19 + 8);
+            v20 = *(uint32_u *)(((char *)(v19)) + 8);
             if (v20 == -1) {
                 v16 = 0x3fffff;
                 goto L_b18;
             }
             v18 = v20;
         }
-        v21 = *(uint32_u *)(v19 + 4);
+        v21 = *(uint32_u *)(((char *)(v19)) + 4);
         if (v21 == -1) {
             v16 = 0x3fffff;
         } else {

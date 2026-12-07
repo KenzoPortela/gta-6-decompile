@@ -5,5 +5,5 @@
 
 void *class_14650f7a0::class_146544090__vf5_off1()
 {
-    return (void *)this + 240;
+    return ((char *)((void *)this)) + 240;
 }

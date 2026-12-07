@@ -150,8 +150,8 @@ uint64_t sub_144dec4f0(struct s_144dec4f0_0 *a1, uint64_t a2, uint128_t a3, uint
     v14 = v2 == 1 ? 0 : v3;
     v15 = v_select32x4(insert128(v13, (uint32_t)-(int32_t)(as_f32((uint32_t)v13) == as_f32((uint32_t)v12)), 0, 32), u128(0x3f8000003f800000, 0x3f8000003f800000), insert128(a3, as_u32((as_f32((uint32_t)a3) - as_f32((uint32_t)v13)) / (as_f32((uint32_t)v12) - as_f32((uint32_t)v13))), 0, 32));
     if (*(uint8_t *)(v14 + 5) != 0) {
-        sub_1401b4bc0(a1, v10,   &v16);
-        sub_1401b4bc0(a1, v11,   &v17);
+        ((float (*)(FD_ANYARGS))sub_1401b4bc0)(a1, v10,   &v16);
+        ((float (*)(FD_ANYARGS))sub_1401b4bc0)(a1, v11,   &v17);
     } else {
         v18 = *(uint32_u *)(g_1465a2880 + ((uint64_t)*(uint8_t *)(v14 + 4) << 3));
         v19 = (((uint32_t)(((uint64_t)v4 << 2) + 0x100000007) + v18) & -v18) + v14;

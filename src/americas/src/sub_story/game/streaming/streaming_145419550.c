@@ -32,7 +32,7 @@ void sub_145419550(struct s_145419550_0 *a1)
         v6 = (struct s_145419550_33 *)sub_144edcb10(v2);
         v7 = v6->f0x10_32;
         local_88 = *(uint128_t *)v6;
-        sub_144edcc50(&local_88, v7, 1,   &v8);
+        ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_88, v7, 1,   &v8);
         v5 = as_f32((uint32_t)v8);
     }
     v9 = as_f32((uint32_t)v4) - v5;

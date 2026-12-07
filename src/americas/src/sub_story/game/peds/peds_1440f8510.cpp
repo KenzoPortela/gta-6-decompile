@@ -6,5 +6,5 @@
 
 uint64_t class_1465a7590::vf1()
 {
-    return sub_1459df970(this);
+    return sub_1459df970(((struct s_1459df970_0 *)(this)));
 }

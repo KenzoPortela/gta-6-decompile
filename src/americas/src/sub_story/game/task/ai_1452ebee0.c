@@ -51,7 +51,7 @@ int32_t sub_1452ebee0(struct s_1452ebee0_0 *a1, uint64_t a2)
     if (v2 == a1->f0xc0_32) {
         v9 = v2 >> 1;
         v10 = (v2 > 1 ? v9 : 1) + v2;
-        v1 = (void *)sub_144d9c140(4, ((uint64_t)v10 << 2) + ((uint64_t)v10 << 3), (uint8_t)v9);
+        v1 = (void *)((uint64_t (*)(FD_ANYARGS))sub_144d9c140)(4, ((uint64_t)v10 << 2) + ((uint64_t)v10 << 3), (uint8_t)v9);
         v11 = a1->f0xc4_32;
         if (v11 != 0) {
             memcpy(v1, a1->f0xc8_64, ((uint64_t)v11 << 2) + ((uint64_t)v11 << 3));

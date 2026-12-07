@@ -17,13 +17,13 @@ void sub_14458c620(struct s_14458c620_0 *a1, struct s_140285890_1 *a2)
     uint32_t local_24;
 
     v1 = (struct s_14458c620_32 *)sub_14515ba70(a1, 1024);
-    v2 = *(ptr_u *)&g_14abcc310;
+    v2 = ((struct class_14663bde0 *)(*(ptr_u *)&g_14abcc310));
     local_24 = 74;
     v3 = (struct class_146632480 *)v2->vt->vf14__purecall(v2, a1, 208, &local_24);
     ((struct class_146632480 *)(v3))->ctor(a2);
     v4 = (struct class_146632480 *)v1->f0x98_64;
     if (v4 != NULL) {
-        sub_14503e5c0(v4);
+        sub_14503e5c0(((struct class_146568df0 *)(v4)));
     }
     v1->f0x98_64 = (uint64_t)v3;
     if (a1->f0x38_64 == 0) {

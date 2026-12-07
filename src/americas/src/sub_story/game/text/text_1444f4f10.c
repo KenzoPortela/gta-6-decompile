@@ -28,7 +28,7 @@ int32_t sub_1444f4f10(struct s_1444f4f10_0 *a1)
     if (v2 == 0 || (uint32_t)v3 == 0) {
         v4 = 0xffffffff;
     } else {
-        v5 = (struct s_1444f4f10_33 *)sub_144f3ea40(*(uint64_u *)(sub_144da10f0(v1, 142)   + 1616), 45);
+        v5 = (struct s_1444f4f10_33 *)sub_144f3ea40(*(uint64_u *)(((uint64_t (*)(FD_ANYARGS))sub_144da10f0)(v1, 142)   + 1616), 45);
         if (v5 == NULL) {
             v4 = 0xffffffff;
         } else {

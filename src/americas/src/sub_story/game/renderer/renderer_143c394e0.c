@@ -21,6 +21,6 @@ void sub_143c394e0(void *a1, float a2, float a3, float a4, uint8_t a5)
     *(uint64_u *)&local_68[68] = 0x3f8000003f800000;
     *(uint8_t *)&local_68[84] = 0;
     *(uint8_t *)&local_68[85] = v1;
-    sub_14337ee40(local_68, __noarg);
+    ((void (*)(FD_ANYARGS))sub_14337ee40)(local_68, __noarg);
     return;
 }

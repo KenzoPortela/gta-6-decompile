@@ -76,7 +76,7 @@ uint64_t sub_14540caf0(struct s_14540caf0_0 *a1, void *a2, struct s_1451a8cd0_1 
     }
     v2 = (struct s_14540caf0_32 *)sub_144dd7660(*(uint32_u *)(v3->f0x20_64 + v3->f0x1c_32 * v4 + 64), 11);
     if ((uint8_t)(uint64_t)v2 == 0) {
-        v5 = sub_1451a8c50(*(uint64_u *)&g_1492e32c8, a3, a4,   &v2);
+        v5 = ((uint128_t (*)(FD_ANYARGS))sub_1451a8c50)(*(uint64_u *)&g_1492e32c8, a3, a4,   &v2);
         v6 = f32_unordered(as_f32((uint32_t)v5), 0.0f);
         if (f32_lessgreater(as_f32((uint32_t)v5), 0.0f) || v6) {
             v2 = (struct s_14540caf0_32 *)((*(uint64_u *)a2 & 0xffffffffffffff00) | *(uint64_u *)(*(uint64_u *)&g_14a9b33c0 + 440));

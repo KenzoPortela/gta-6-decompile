@@ -40,9 +40,9 @@ int32_t class_146615950::vf4(struct s_14004dc20_0 *a2)
     if ((v5->f0x18_8 & 1) == 0) {
         return v2;
     }
-    v6 = sub_145311f50(v3);
+    v6 = ((uint64_t)(sub_145311f50(v3)));
     if (v6 != 0) {
-        v7 = (struct s_1457639a0_0 *)sub_145311e70(v6);
+        v7 = (struct s_1457639a0_0 *)sub_145311e70(((void *)(v6)));
         if ((uint8_t)sub_145311e60(v7) != 0) {
             if ((uint8_t)sub_1457639a0(v7, v5) != 0) {
                 return v2;

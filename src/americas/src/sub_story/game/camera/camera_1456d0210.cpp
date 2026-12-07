@@ -23,5 +23,5 @@ uint64_t sub_1456d0220(struct s_1456d0220_0 *a1)
         }
         a1->f0x100_64 = (uint64_t)v1;
     }
-    return sub_14194f5f0(v1);
+    return ((uint64_t)(sub_14194f5f0(v1)));
 }

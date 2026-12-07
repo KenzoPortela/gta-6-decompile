@@ -61,18 +61,18 @@ int32_t class_14661aa10::vf4(struct s_14004dc20_0 *a2)
     if (((v6 == NULL) | (v5 == NULL)) != 0) {
         return 0;
     }
-    v7 = sub_1450dbe50(v1->f0x9c_32);
-    v8 = sub_1450dbe50(v2->f0x9c_32);
+    v7 = ((uint64_t)(sub_1450dbe50(v1->f0x9c_32)));
+    v8 = ((uint64_t)(sub_1450dbe50(v2->f0x9c_32)));
     if (v7 == 0) {
         v9 = 1.0f;
     } else {
-        v10 = (struct s_1443f4600_36 *)sub_144df8430(v7);
+        v10 = (struct s_1443f4600_36 *)sub_144df8430(((void *)(v7)));
         v9 = v10->f0x40_f32 / v10->f0x38_f32;
     }
     if (v8 == 0) {
         v11 = 1.0f;
     } else {
-        v12 = (struct s_1443f4600_37 *)sub_144df8430(v8);
+        v12 = (struct s_1443f4600_37 *)sub_144df8430(((void *)(v8)));
         v11 = v12->f0x40_f32 / v12->f0x38_f32;
     }
     v13 = (struct s_1443f4600_38 *)v5->f0x8_64;

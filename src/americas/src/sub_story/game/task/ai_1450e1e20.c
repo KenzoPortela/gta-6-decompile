@@ -137,7 +137,7 @@ __regs_t sub_1450e1ff0(struct s_144f38960_0 *a1)
         for (;;) {
             v6 = *(ptr_u *)(v2 + v4);
             if (v6 != NULL) {
-                v7 = sub_1450e2050(v6,   &xmm0);
+                v7 = ((int32_t (*)(FD_ANYARGS))sub_1450e2050)(v6,   &xmm0);
                 v5 = (v5 & 0xffffffffffffff00) | ((uint8_t)v5 & (uint8_t)v7);
             }
             v4 = v4 + 8;

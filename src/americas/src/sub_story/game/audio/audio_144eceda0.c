@@ -306,7 +306,7 @@ void sub_144ecf260(struct s_144ecf260_0 *a1, uint32_t a2, uint16_t a3)
     v23 = v21 + 1;
     *(uint32_u *)v20 = v21 + (uint64_t)-(v23 >= v22 ? v22 : 0) + 1;
     *(uint32_u *)v4 = *(uint32_u *)v4 + 1;
-    sub_144d9dab0(v2, (uint8_t)v23); return;
+    ((void * (*)(FD_ANYARGS))sub_144d9dab0)(v2, (uint8_t)v23); return;
 }
 
 void sub_144ecf3a0(struct s_144ecf3a0_0 *a1, uint16_t a2)

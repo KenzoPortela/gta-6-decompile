@@ -20,7 +20,7 @@ uint64_t sub_14587a9f0(struct s_14587a9f0_0 *a1, struct s_14587a9f0_1 *a2)
             a1->f0xfc_32 = v2 + 1;
             v3 = (void *)a1 + ((uint64_t)v2 << 4) + 256;
             sub_141b7ea20(v3);
-            return sub_141b7ea00(v3, a2->f0x9c_32);
+            return ((uint64_t (*)(FD_ANYARGS))sub_141b7ea00)(v3, a2->f0x9c_32);
         }
         v1 = v2;
     }

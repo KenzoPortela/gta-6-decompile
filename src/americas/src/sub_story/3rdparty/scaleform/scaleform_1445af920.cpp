@@ -14,9 +14,9 @@ uint64_t class_146637590::vf8(struct s_1445af920_1 *a2)
     uint64_t v4;
     uint8_t local_30[28];
 
-    *(ptr_u *)local_30 = (void *)this + 9;
+    *(ptr_u *)local_30 = ((char *)((void *)this)) + 9;
     *(uint64_u *)&local_30[8] = 0xffffffffffffffff;
-    *(uint128_t *)((void *)a2 + 112) = 0;
+    *(uint128_t *)(((char *)((void *)a2)) + 112) = 0;
     a2->f0x80_32 = 0;
     v1 = a2->f0x62_16;
     a2->f0x62_16 = v1 | 2;
@@ -28,10 +28,10 @@ uint64_t class_146637590::vf8(struct s_1445af920_1 *a2)
     *(uint64_u *)&local_30[16] = 4;
     a2->f0x4c_32 = v3;
     a2->f0x62_16 = v1 | 7;
-    v4 = sub_1402bcbd0(local_30, (void *)a2 + 32, (uint8_t)v2);
+    v4 = ((int32_t (*)(FD_ANYARGS))sub_1402bcbd0)(local_30, ((char *)((void *)a2)) + 32, (uint8_t)v2);
     if (this->f0x8_8 == 1) {
         a2->f0x62_8 = a2->f0x62_8 | 8;
-        sub_1445af9e0(local_30, a2,   &v4);
+        ((void (*)(FD_ANYARGS))sub_1445af9e0)(local_30, a2,   &v4);
     }
     return v4;
 }

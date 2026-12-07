@@ -179,7 +179,7 @@ uint64_t sub_1454357e0(void *a1, uint64_t a2, struct s_1454357e0_2 *a3)
     local_58 = 0;
     *(uint8_t *)&local_70[11] = v35;
     *(uint8_t *)&local_70[9] = v34;
-    v36 = sub_14098d540(a1, 1, &local_58, local_70);
+    v36 = ((uint64_t (*)(FD_ANYARGS))sub_14098d540)(a1, 1, &local_58, local_70);
     if (v30) {
         v37 = *(uint16_u *)v31;
         *(uint16_u *)v31 = v37 - 1;

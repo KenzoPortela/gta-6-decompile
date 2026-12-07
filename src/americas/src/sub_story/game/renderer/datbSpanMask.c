@@ -20,7 +20,7 @@ uint64_t sub_1444897a0(uint64_t a1, struct s_1444897a0_1 *a2)
     switch ((uint64_t)v1) {
     case 0:
         a2->f0x8_64 = (uint64_t)"datbSpanMask";
-        sub_144f66800(10, "datbSpanMask",   &v3);
+        ((uint64_t (*)(FD_ANYARGS))sub_144f66800)(10, "datbSpanMask",   &v3);
         a2->f0x10_64 = v3;
         v2 = (void *)memset((void *)a2 + 24, 0, 384);
         a2->f0x198_8 = 4;

@@ -19,7 +19,7 @@ int32_t class_14660b450::vf4(struct s_14004dc20_0 *a2)
     uint8_t local_28[16];
 
     v1 = (struct s_141029680_1 *)sub_144e6ea00(a2, this->f0x10_32);
-    v2 = sub_144e6ea00(a2, this->f0x14_32);
+    v2 = ((uint64_t)(sub_144e6ea00(a2, this->f0x14_32)));
     if (v1 == NULL || v2 == 0) {
         v3 = 0;
     } else {

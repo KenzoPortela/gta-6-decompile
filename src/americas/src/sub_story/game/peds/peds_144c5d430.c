@@ -41,7 +41,7 @@ struct class_1467137d0 *sub_144c5d430(uint64_t a1)
         v4 = v3->f0x8_8;
         v1->vt = (void *)&g_1467137d0;
         if (v4 == 0) {
-            sub_1455db994(0);
+            ((void (*)(FD_ANYARGS))sub_1455db994)(0);
         }
     } else {
         v1->f0x48_32 = 0;

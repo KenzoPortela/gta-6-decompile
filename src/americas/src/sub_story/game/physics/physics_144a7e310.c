@@ -24,7 +24,7 @@ uint64_t sub_144a7e310(struct s_144a7e310_0 *a1)
     *(uint32_u *)local_48 = v2;
     *(uint128_u *)&local_48[4] = *(uint128_u *)((void *)v1 + 4);
     *(uint64_u *)&local_48[20] = v1->f0x14_64;
-    v3 = sub_144abe050(local_48, (uint8_t)v2);
+    v3 = ((int32_t (*)(FD_ANYARGS))sub_144abe050)(local_48, (uint8_t)v2);
     *(uint64_u *)a1->f0x8_64 = (uint32_t)v3;
     return sub_144d9dab0(&g_14aad44e0);
 }

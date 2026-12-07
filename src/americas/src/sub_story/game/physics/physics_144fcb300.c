@@ -215,7 +215,7 @@ void sub_144fcb300(void)
                                                                         *(uint128_t *)v80 = v_shuffle32x4(v23, v79, 0, 1, 2, 4);
                                                                         *(uint128_t *)(v80 + 16) = v_shuffle32x4(v15, v79, 0, 1, 2, 5);
                                                                         *(uint128_t *)(v80 + 32) = v_shuffle32x4(v24, v79, 0, 1, 2, 6);
-                                                                        sub_144fcba90(*(uint64_u *)(*(uint64_u *)v72 + 56), v81);
+                                                                        ((void (*)(FD_ANYARGS))sub_144fcba90)(*(uint64_u *)(*(uint64_u *)v72 + 56), v81);
                                                                     }
                                                                 }
                                                             }

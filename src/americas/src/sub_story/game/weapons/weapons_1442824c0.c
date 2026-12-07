@@ -6,5 +6,5 @@
 
 uint64_t sub_1442824c0(struct s_1442824e0_0 *a1, uint32_t a2)
 {
-    return sub_1442824e0(a1, (float)(int64_t)(uint64_t)a2 * 0.001f);
+    return ((uint64_t (*)(FD_ANYARGS))sub_1442824e0)(a1, (float)(int64_t)(uint64_t)a2 * 0.001f);
 }

@@ -123,7 +123,7 @@ void sub_1449d3b70(struct class_1466a8e70 *a1, struct s_1449d3b70_1 *a2)
     }
     if ((v1->f0xd0_32 & 0x7ff) == 465) {
         v10 = (struct s_1449d3b70_34 *)sub_140177fa0(a1->f0x1f0_32);
-        sub_141a7fb80(a1, a2, &local_da,   &v11);
+        ((void (*)(FD_ANYARGS))sub_141a7fb80)(a1, a2, &local_da,   &v11);
         v12 = f32_min_x86(a1->f0x1d4_f32, as_f32((uint32_t)v11));
         if ((a1->f0x90e_8 & 4) != 0 || (a1->f0x8fc_8 & 1) != 0) {
             v13 = (uint128_t)as_u32(v12);
@@ -176,7 +176,7 @@ void sub_1449d3b70(struct class_1466a8e70 *a1, struct s_1449d3b70_1 *a2)
                 } else {
                     v23 = as_f32((uint32_t)sub_142e302d0(sub_14198efc0(a1->f0x1f0_32))) * 1.5f;
                 }
-                sub_1451b1120(a2, 0.0, 1.0f, 0.0,   &v24);
+                ((uint64_t (*)(FD_ANYARGS))sub_1451b1120)(a2, 0.0, 1.0f, 0.0,   &v24);
                 v25 = f32_max_x86(as_f32((uint32_t)v24), v23);
                 v1->f0x2dc_f32 = v25;
                 v26 = v25 * 0.5f;
@@ -190,7 +190,7 @@ void sub_1449d3b70(struct class_1466a8e70 *a1, struct s_1449d3b70_1 *a2)
         v1->f0x2d8_32 = (((uint32_t)v27 & 0x1f) << 17) | v29 | ((*(uint32_u *)(v28->f0x28_64 + ((uint64_t)v29 << 2)) << 5) & 0xffc00000);
         local_b8 = *(uint128_t *)v16;
         sub_144dc3790(&local_b8, local_c8);
-        sub_140ec32a0(v10,   &v30);
+        ((uint128_t (*)(FD_ANYARGS))sub_140ec32a0)(v10,   &v30);
         VCALL(a2, 138)(a2, &local_d8, 0);
         v31 = a1->f0x90e_16;
         if ((v31 >> 10) & 1 || (v31 >> 11) & 1) {

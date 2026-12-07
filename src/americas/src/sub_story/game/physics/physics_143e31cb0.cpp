@@ -17,7 +17,7 @@ struct class_14655ba40 *class_14655ba40::vf3()
     if (v1 == NULL) {
         return v1;
     }
-    v1->vt = (void *)&g_14655ba40;
+    v1->vt = ((struct class_14655ba40_vtbl *)((void *)&g_14655ba40));
     *(uint128_u *)&v1->f0x8_32 = 0;
     v2 = this->f0xc_32;
     if (v2 == 0) {
@@ -47,7 +47,7 @@ struct class_14655ba40 *class_14655ba40::vf3()
     v14 = 0;
     do {
         *(uint64_u *)(v13 + v14) = 0x8080808080808080;
-        *(uint64_u *)((void *)(v13 + v14) + 8) = 0x8080808080808080;
+        *(uint64_u *)(((char *)((void *)(v13 + v14))) + 8) = 0x8080808080808080;
         v14 = v14 + 144;
     } while (v12 != v14);
     v15 = this->f0xc_32;
@@ -61,7 +61,7 @@ struct class_14655ba40 *class_14655ba40::vf3()
     do {
         v18 = 0;
         do {
-            if (sub_overflow_s8(0, *(uint8_t *)(v16 + v18))) goto continue_b15;
+            if (sub_overflow_s8(0, *(uint8_t *)(((char *)(v16)) + v18))) goto continue_b15;
             v19 = (uint64_t)v16 + (v18 << 3) + 16;
             v20 = *(uint32_u *)v19;
             v21 = v1->f0x8_32 - 1;
@@ -71,20 +71,20 @@ struct class_14655ba40 *class_14655ba40::vf3()
             v25 = (void *)v1->f0x10_64;
             v26 = (v24 >> 7) & v21;
             for (;;) {
-                v27 = v25 + v26 * 144;
+                v27 = ((char *)(v25)) + v26 * 144;
                 v28 = *(uint128_t *)v27;
                 v29 = movemask8x16(v_select8x16(v28, v_neg8x16(v28), v28) & v_ne8x16(v28, 0));
                 if (v29 != 0) break;
                 v26 = ((uint32_t)v26 + 1) & v21;
             }
             v30 = ctz32(v29);
-            *(uint8_t *)(v27 + v30) = (uint8_t)v24 & 0x7f;
-            *(uint64_u *)(v27 + (v30 << 3) + 16) = *(uint64_u *)v19;
+            *(uint8_t *)(((char *)(v27)) + v30) = (uint8_t)v24 & 0x7f;
+            *(uint64_u *)(((char *)(v27)) + (v30 << 3) + 16) = *(uint64_u *)v19;
             v17 = v17 - 1;
         continue_b15:
             v18 = v18 + 1;
         } while (v18 != 16);
-        v16 = v16 + 144;
+        v16 = ((char *)(v16)) + 144;
     } while (v17 != 0);
     v3 = this->f0xc_32;
     v1->f0xc_32 = v3;

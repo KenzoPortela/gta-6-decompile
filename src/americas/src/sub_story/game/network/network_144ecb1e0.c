@@ -24,12 +24,12 @@ void sub_144ecb1e0(void *a1, struct s_144ecb1e0_1 *a2)
     v2 = *(ptr_u *)(*(uint64_u *)(sub_144e3bfa0(*(uint64_u *)a1 + 344) + 8) + (v1 << 3));
     v3 = (uint64_t)v2->vt->vf19;
     if (v3 == (uint64_t)class_1465b86b0__vf19) {
-        class_1465b86b0__vf19(v2, 64); return;
+        ((void (*)(FD_ANYARGS))class_1465b86b0__vf19)(v2, 64); return;
     }
     if (v3 != (uint64_t)class_1465b8750__vf19) {
         ((fn_t)v3)(v2, class_1465b8750__vf19); return;
     }
-    class_1465b8750__vf19((struct class_1465b8750 *)v2, 96); return;
+    ((void (*)(FD_ANYARGS))class_1465b8750__vf19)((struct class_1465b8750 *)v2, 96); return;
 }
 
 void class_1465b86b0__vf19(struct class_1465b86b0 *self)

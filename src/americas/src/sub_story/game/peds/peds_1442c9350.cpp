@@ -32,7 +32,7 @@ uint64_t class_1465cd720::vf1(struct s_14002dec0_36 *a2)
                 v6 = (uint64_t)v4 << 3;
                 v7 = 0;
                 do {
-                    v8 = *(ptr_u *)(v5 + v7);
+                    v8 = ((struct s_1442c0f30_35 *)(*(ptr_u *)(((char *)(v5)) + v7)));
                     if (v8 != NULL) {
                         v1 = (struct s_1442c9350_32 *)VCALL(v8, 0)(v8, 0x29432610);
                         if ((uint8_t)(uint64_t)v1 != 0) {
@@ -54,7 +54,7 @@ uint64_t class_1465cd720::vf1(struct s_14002dec0_36 *a2)
     if (v1 == NULL) {
         return (uint64_t)v1;
     }
-    v10 = *(ptr_u *)((void *)v1 + 32);
+    v10 = ((struct s_1442c9350_37 *)(*(ptr_u *)(((char *)((void *)v1)) + 32)));
     do {
         v11 = v10->f0xc_32;
         if (v11 == 0) goto continue_b17;
@@ -62,7 +62,7 @@ uint64_t class_1465cd720::vf1(struct s_14002dec0_36 *a2)
         v13 = (uint64_t)v11 << 3;
         v14 = 0;
         do {
-            v8 = *(ptr_u *)(v12 + v14);
+            v8 = ((struct s_1442c0f30_35 *)(*(ptr_u *)(((char *)(v12)) + v14)));
             if (v8 != NULL) {
                 v1 = (struct s_1442c9350_32 *)VCALL(v8, 0)(v8, 0x29432610);
                 if ((uint8_t)(uint64_t)v1 != 0) {

@@ -27,7 +27,7 @@ void sub_143e4ec80(struct s_143e4ec80_0 *a1)
         ((fn_t)v3->f0x68_64)(v3, local_18);
         v4 = local_20;
         if (v4 != 0) {
-            sub_144d9c130(v4, 1);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v4, 1);
         }
     }
     return;

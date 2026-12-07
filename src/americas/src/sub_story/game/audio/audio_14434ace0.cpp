@@ -16,8 +16,8 @@ struct class_1465e82e0 *class_1465e82e0::vf3()
     }
     v1->f0x8_8 = this->f0x8_8;
     v1->f0x18_32 = this->f0x18_32;
-    *(uint128_t *)((void *)v1 + 32) = *(uint128_t *)((void *)this + 32);
-    *(uint128_t *)((void *)v1 + 48) = *(uint128_t *)((void *)this + 48);
+    *(uint128_t *)(((char *)((void *)v1)) + 32) = *(uint128_t *)(((char *)((void *)this)) + 32);
+    *(uint128_t *)(((char *)((void *)v1)) + 48) = *(uint128_t *)(((char *)((void *)this)) + 48);
     v2 = (void *)this->f0x10_64;
     if (v2 == NULL) {
         v3 = 0;

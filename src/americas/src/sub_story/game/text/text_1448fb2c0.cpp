@@ -13,11 +13,11 @@ void class_146698380::vf17(uint32_t a2, struct s_1418a2810_1 *a3)
     }
     switch ((uint64_t)a2) {
     case 0:
-        sub_141b4c0c0(this, a3->f0x0_32, a3->f0x8_64, &g_14676e940); return;
+        ((uint64_t (*)(FD_ANYARGS))sub_141b4c0c0)(this, a3->f0x0_32, a3->f0x8_64, &g_14676e940); return;
     case 1:
-        sub_145e83f20(this, a3->f0x0_32, a3->f0x8_64, &g_14676e940); return;
+        ((uint64_t (*)(FD_ANYARGS))sub_145e83f20)(this, a3->f0x0_32, a3->f0x8_64, &g_14676e940); return;
     case 2:
-        sub_141b2dfb0(this, a3->f0x0_32, a3->f0x8_64, &g_14676e940); return;
+        ((void (*)(FD_ANYARGS))sub_141b2dfb0)(this, a3->f0x0_32, a3->f0x8_64, &g_14676e940); return;
     case 3:
         sub_1418a2810(this, a3); return;
     default:

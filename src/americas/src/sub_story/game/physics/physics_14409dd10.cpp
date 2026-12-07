@@ -12,7 +12,7 @@ uint64_t class_1465a3530::vf4(struct s_140014650_34 *a2)
     uint32_t v2, v3;
     void *v12, *v13;
 
-    if ((uint8_t)((struct class_1465a28e0 *)((struct class_1465a28e0 *)this))->vf4(a2) == 0) {
+    if ((uint8_t)((struct class_1465a28e0 *)((struct class_1465a28e0 *)this))->vf4(((struct s_1400f5270_32 *)(a2))) == 0) {
         v1 = 0;
         return (v1 & 0xffffffffffffff00) | ((uint8_t)v1 & 1);
     }
@@ -42,7 +42,7 @@ uint64_t class_1465a3530::vf4(struct s_140014650_34 *a2)
     do {
         v12 = (void *)(v8 + v10);
         v13 = (void *)(v7 + v10);
-        if ((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(*(uint128_t *)(v12 - 16), *(uint128_u *)(v13 - 16))) & 7) != 0) {
+        if ((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(*(uint128_t *)(((char *)(v12)) - 16), *(uint128_u *)(((char *)(v13)) - 16))) & 7) != 0) {
             return (v1 & 0xffffffffffffff00) | ((uint8_t)v1 & 1);
         }
         v1 = (v1 & 0xffffffffffffff00) | (uint8_t)(v11 >= v4);

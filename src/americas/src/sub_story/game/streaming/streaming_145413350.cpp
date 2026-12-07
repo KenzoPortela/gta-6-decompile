@@ -19,7 +19,7 @@ int32_t class_14646d6d0::vf50(uint64_t a2)
     if ((this->f0x33c_8 & 0x40) == 0) {
         if ((uint32_t)a2 == 86 || (uint32_t)a2 == 18) {
             rsi = (uint32_t)a2;
-            v1 = sub_1450e52e0(*(uint64_u *)(*(uint64_u *)&g_149c3b740 + 1312), (uint32_t)a2);
+            v1 = sub_1450e52e0(((void *)(*(uint64_u *)(*(uint64_u *)&g_149c3b740 + 1312))), (uint32_t)a2);
             if (((uint8_t)~(((uint32_t)this->f0x14_16 & 0x7fff) >> ((uint8_t)v1 & 0x1f)) & 7) == 0) {
                 return 0;
             }

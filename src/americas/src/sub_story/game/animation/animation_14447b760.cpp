@@ -37,14 +37,14 @@ void sub_14447b760(void *a1, uint64_t a2, uint64_t a3, uint64_t a4, uint64_t a5,
     if (v2 == 0) {
         v4 = 0;
     } else {
-        v4 = sub_14133bbd0(local_58);
+        v4 = ((uint64_t)(sub_14133bbd0(((struct s_1404372d0_0 *)(local_58)))));
         a2 = (uint32_t)a2;
         a3 = (uint32_t)a3;
         a4 = (uint32_t)a4;
     }
-    sub_1417ac7d0(local_58, a2, a3, a4, v4);
-    v5 = sub_14055a9a0(local_58);
-    v6 = *(ptr_u *)&g_14ab56668;
+    sub_1417ac7d0(((struct s_14007c4d0_32 *)(local_58)), a2, a3, a4, v4);
+    v5 = ((uint64_t)(sub_14055a9a0(((struct s_14055a920_0 *)(local_58)))));
+    v6 = ((struct class_146628a10 *)(*(ptr_u *)&g_14ab56668));
     v7 = v6->f0x20_64;
     if (v5 == 0) {
         for (;;) {
@@ -68,7 +68,7 @@ void sub_14447b760(void *a1, uint64_t a2, uint64_t a3, uint64_t a4, uint64_t a5,
         if (v14 == NULL) {
             __trap("bp");
         }
-        v15 = v14 + v6->f0x8_32 * (uint32_t)v7;
+        v15 = ((struct class_146408130 *)(((char *)(v14)) + v6->f0x8_32 * (uint32_t)v7));
         if (v6->f0x18_64 != 0) {
             sub_14004c030(v6, v15);
         }
@@ -96,14 +96,14 @@ void sub_14447b760(void *a1, uint64_t a2, uint64_t a3, uint64_t a4, uint64_t a5,
         if (v23 == NULL) {
             __trap("bp");
         }
-        v15 = v23 + v6->f0x8_32 * (uint32_t)v7;
+        v15 = ((struct class_146408130 *)(((char *)(v23)) + v6->f0x8_32 * (uint32_t)v7));
         if (v6->f0x18_64 != 0) {
             sub_14004c030(v6, v15);
         }
-        sub_141a2a7c0(local_38, sub_14055a9a0(local_58));
-        ((struct class_146408130 *)(v15))->ctor_2(local_38, v16);
+        sub_141a2a7c0(((struct s_14055a920_0 *)(local_38)), ((struct class_14637e0e0 *)(sub_14055a9a0(((struct s_14055a920_0 *)(local_58))))));
+        ((struct class_146408130 *)(v15))->ctor_2(((struct s_1400f8e20_33 *)(local_38)), v16);
     }
     local_48 = *(uint128_u *)a1;
-    sub_141a5f680(&local_48, v15, 166, 0.0, 0, 0, 0, 0, 0);
+    sub_141a5f680(((struct s_141322e40_0 *)(&local_48)), ((struct s_1400016d0_33 *)(v15)), 166, 0.0, 0, 0, 0, 0, 0);
     return;
 }

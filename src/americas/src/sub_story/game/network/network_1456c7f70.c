@@ -60,7 +60,7 @@ uint128_t sub_1456c7f70(struct s_1456c7f70_0 *a1, struct s_1456c7f70_1 *a2)
                     v17 = (struct s_1456c7f70_35 *)sub_144ecfea0(a1->f0x38_64);
                     v18 = v17->f0x10_32;
                     local_b8 = *(uint128_t *)v17;
-                    sub_144edcc50(&local_b8, v18, 1,   &v19);
+                    ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_b8, v18, 1,   &v19);
                     v20 = v16 + as_f32((uint32_t)v19);
                     v21 = as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= v20), 0x40490fdb, u128(0xc0490fdbc0490fdb, 0xc0490fdbc0490fdb)));
                     v22 = fmodf(v21 + v20, 6.2831855f);

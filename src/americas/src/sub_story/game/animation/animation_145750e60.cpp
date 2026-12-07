@@ -31,7 +31,7 @@ uint64_t class_146364bb0::vf19(struct s_14004dc20_0 *a2)
         return (uint64_t)v4;
     }
     ((struct class_1463b7370 *)((struct class_1463b7370 *)local_1a8))->ctor();
-    sub_145750f80(local_1a8, this->f0x18_32, v2, v3, v4, v1);
+    sub_145750f80(((struct class_1463b7340 *)(local_1a8)), this->f0x18_32, v2, v3, ((uint64_t)(v4)), ((uint64_t)(v1)));
     *(uint8_t *)&local_1a8[348] = (uint64_t)(this->f0x1c_8 == 0) * 5 + 1;
     if (this->f0x1d_8 == 0) {
         sub_1412668b0(*(uint64_u *)&local_1a8[336], &local_1ac);

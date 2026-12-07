@@ -13,7 +13,7 @@ struct s_140087e90_16 *class_14668bea0::vf5(struct s_14005c400_0 *a2)
     uint128_t local_50;
     uint8_t local_38[28];
 
-    sub_144efdc80((void *)this + 64, local_38, 1.0f);
+    sub_144efdc80(((struct s_140311890_0 *)(((char *)((void *)this)) + 64)), ((struct s_1408661b0_32 *)(local_38)), 1.0f);
     v1 = *(uint32_u *)&local_38[24];
     v2 = *(uint64_u *)&local_38[16];
     local_50 = *(uint128_u *)local_38;

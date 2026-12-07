@@ -12,8 +12,8 @@ uint64_t class_1466598d0::vf3(void *a2)
     v1 = *(ptr_u *)a2;
     local_40 = 0;
     local_30 = 0;
-    VTCALL(v1, 27)(a2, (void *)this + 336, 8, 0, 255);
+    VTCALL(v1, 27)(a2, ((char *)((void *)this)) + 336, 8, 0, 255);
     v2 = *(ptr_u *)a2;
     local_40 = 0;
-    return VTCALL(v2, 54)(a2, (void *)this + 320, 32768.0f, 26, 0x3a83126f);
+    return VTCALL(v2, 54)(a2, ((char *)((void *)this)) + 320, 32768.0f, 26, 0x3a83126f);
 }

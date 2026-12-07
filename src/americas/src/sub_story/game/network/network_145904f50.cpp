@@ -30,7 +30,7 @@ uint64_t class_1465d93b0::vf1(struct s_145904f50_1 *a2)
 struct class_1465d0de0 *class_1465d0de0::ctor(void *a2, struct class_1465d93b0 *a3)
 {
     ((struct class_14647ba30 *)((struct class_14647ba30 *)this))->ctor(a3, a2);
-    this->vt = (void *)&g_1465d0de0;
+    this->vt = ((struct class_1465d0de0_vtbl *)((void *)&g_1465d0de0));
     this->f0x18_32 = 0;
     return this;
 }

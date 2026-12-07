@@ -265,7 +265,7 @@ void *sub_1444331d0(uint32_t a1, struct s_1444331d0_1 *a2)
                     *(uint64_u *)local_a8 = v20;
                     v17 = v20 >> 32;
                     if (f32_lessgreater(as_f32((uint32_t)(v20 >> 32)), 0.0f) || f32_unordered(as_f32((uint32_t)(v20 >> 32)), 0.0f)) {
-                        sub_144433140(v16->f0x0_64, local_a8,   &v17);
+                        ((void (*)(FD_ANYARGS))sub_144433140)(v16->f0x0_64, local_a8,   &v17);
                         v21 = *(float_u *)&local_a8[4];
                     } else {
                         v21 = as_f32((uint32_t)(v20 >> 32));
@@ -1853,7 +1853,7 @@ break_b299:
     } else {
         v279 = (uint64_t)v277 << 1;
         v280 = (v279 + 15) & 0xfffffffffffffff0;
-        __chkstk(0);
+        ((void (*)(FD_ANYARGS))__chkstk)(0);
         v278 = v36 - v280;
         v36 = v278;
     }

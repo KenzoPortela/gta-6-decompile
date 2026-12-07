@@ -21,14 +21,14 @@ void sub_145204e70(void *a1, void *a2, struct s_145204e70_2 *a3, uint64_t a4, ui
             if (v3 != (uint64_t)sub_14034c1a0) {
                 v4 = ((fn_t)v3)(v1, sub_14034c1a0);
             } else {
-                v4 = sub_14034c1a0(v1, 160);
+                v4 = ((int8_t (*)(FD_ANYARGS))sub_14034c1a0)(v1, 160);
             }
             if ((uint8_t)v4 == 0) {
                 return;
             }
             a4 = (uint32_t)a4;
         } else {
-            if ((uint8_t)sub_14034c150(v1, 80)   == 0) {
+            if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_14034c150)(v1, 80)   == 0) {
                 return;
             }
             a4 = (uint32_t)a4;

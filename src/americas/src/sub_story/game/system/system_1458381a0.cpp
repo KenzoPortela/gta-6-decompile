@@ -9,5 +9,5 @@
 int8_t class_146699e40::vf57(struct class_146696f80 *a2, struct s_140034e90_1 *a3, uint32_t a4)
 {
     ((struct class_146696f80 *)(this))->sub_144f62a80(a2, a3, a4);
-    return this->sub_144f62b10(a2->f0x10_64, a3);
+    return this->sub_144f62b10(((void *)(a2->f0x10_64)), a3);
 }

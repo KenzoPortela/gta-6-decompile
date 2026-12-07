@@ -14,7 +14,7 @@ uint64_t class_146648340::vf14()
     uint128_t v13;
 
     v1 = (struct s_14423f530_32 *)this->f0x48_64;
-    v2 = (struct s_14423f530_33 *)sub_140309e30(this);
+    v2 = (struct s_14423f530_33 *)sub_140309e30(((struct s_140007f80_0 *)(this)));
     if (v2 == NULL) {
         return (uint64_t)v2;
     }
@@ -44,5 +44,5 @@ uint64_t class_146648340::vf14()
     } else {
         v13 = v_select32x4((uint128_t)(uint32_t)-(int32_t)(v8 <= v6), (uint128_t)as_u32(v9), (uint128_t)as_u32(v10));
     }
-    return sub_144a24b90(v2, v13);
+    return sub_144a24b90(((struct s_144a24b90_0 *)(v2)), v13);
 }

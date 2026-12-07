@@ -85,7 +85,7 @@ int8_t class_1466025d0::vf4(struct s_14004dc20_0 *a2)
         if (v10 == NULL) {
             return 0;
         }
-        v9 = sub_144f81f90(v10->f0x128_32);
+        v9 = ((uint64_t)(sub_144f81f90(v10->f0x128_32)));
         if (v9 == 0) {
             return 0;
         }

@@ -74,7 +74,7 @@ void sub_1454f1380(struct s_1454f1380_0 *a1, struct s_1454f1380_1 *a2, uint32_t 
                 do {
                     v24 = v22 + (v23 << 3);
                     *(uint8_t *)(v24 - 4) = ((uint32_t)*(uint16_u *)v19 >> ((uint32_t)v23 & 0x1f)) & 1;
-                    sub_14107ff30(v14->f0x230_64, *(uint64_u *)(v14->f0x2f8_64 + 8), *(uint32_u *)(v13 + (v23 << 2) + 408),   &v25);
+                    ((uint64_t (*)(FD_ANYARGS))sub_14107ff30)(v14->f0x230_64, *(uint64_u *)(v14->f0x2f8_64 + 8), *(uint32_u *)(v13 + (v23 << 2) + 408),   &v25);
                     *(uint32_u *)v24 = v25;
                     v23 = v23 + 1;
                 } while (v23 < *(int32_u *)v20);

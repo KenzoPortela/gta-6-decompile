@@ -103,7 +103,7 @@ int32_t sub_145304ac0(struct s_145304ac0_0 *a1)
                 v5 = sub_145304ac0(v2);
             }
         } else {
-            v5 = class_1464801c0__vf36((struct class_1464801c0 *)v2, 64);
+            v5 = ((int32_t (*)(FD_ANYARGS))class_1464801c0__vf36)((struct class_1464801c0 *)v2, 64);
         }
         v3 = (v3 & 0xffffffffffffff00) | ((uint8_t)v1 | (uint8_t)v5);
     }

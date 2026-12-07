@@ -415,7 +415,7 @@ void sub_1452967d0(struct s_1452967d0_0 *a1, struct s_1452967d0_1 *a2, uint8_t a
                                         a1 = (struct s_1452967d0_0 *)local_720;
                                         *(uint32_u *)&local_5b8[4] = v64;
                                     }
-                                    *(uint64_u *)&local_700[32] = (sub_14046e350(local_5b0 + *(uint64_u *)&local_700[16], v36) & 0xffffffffffffff00) | 1;
+                                    *(uint64_u *)&local_700[32] = (((uint64_t)(sub_14046e350(local_5b0 + *(uint64_u *)&local_700[16], v36))) & 0xffffffffffffff00) | 1;
                                 }
                             }
                         L_b51:

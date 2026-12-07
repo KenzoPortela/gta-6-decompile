@@ -496,7 +496,7 @@ int32_t sub_1458ae820(void)
     *(uint64_u *)&g_149a9c8c0 = 0x200000003;
     *(uint64_u *)&g_149a9c8d0 = 0xfe0a3a140a2a6752;
     *(uint32_u *)&g_149a9c8e0 = v26;
-    atexit(sub_144284830, (uint8_t)v26);
+    ((int32_t (*)(FD_ANYARGS))atexit)(sub_144284830, (uint8_t)v26);
     v27 = *(uint64_u *)&g_149aaefb8;
     v28 = *(uint32_u *)&g_149aaefb0 - 1;
     v29 = v28 & 0xcce2d7b6;
@@ -563,7 +563,7 @@ int32_t sub_1458ae820(void)
     *(uint64_u *)&g_149a9c940 = 0x200000003;
     *(uint64_u *)&g_149a9c950 = 0xcce2d7b60a2a6752;
     *(uint32_u *)&g_149a9c960 = v49;
-    atexit(sub_144284900, (uint8_t)v49);
+    ((int32_t (*)(FD_ANYARGS))atexit)(sub_144284900, (uint8_t)v49);
     v50 = *(uint64_u *)&g_149aaefb8;
     v51 = *(uint32_u *)&g_149aaefb0 - 1;
     v52 = v51 & 0xdce577bb;
@@ -630,7 +630,7 @@ int32_t sub_1458ae820(void)
     *(uint64_u *)&g_149a9c9c0 = 0x200000003;
     *(uint64_u *)&g_149a9c9d0 = 0xdce577bb0a2a6752;
     *(uint32_u *)&g_149a9c9e0 = v71;
-    atexit(sub_1442849d0, (uint8_t)v71);
+    ((int32_t (*)(FD_ANYARGS))atexit)(sub_1442849d0, (uint8_t)v71);
     v72 = *(uint64_u *)&g_149aaefb8;
     v73 = *(uint32_u *)&g_149aaefb0 - 1;
     v74 = v73 & 0xfe0a3a14;
@@ -742,7 +742,7 @@ int32_t sub_1458ae820(void)
     *(uint64_u *)&g_149a9ca90 = 0x200000003;
     *(uint64_u *)&g_149a9caa0 = 0xfe0a3a140a2a6752;
     *(uint32_u *)&g_149a9cab0 = v108;
-    atexit(sub_144284aa0, (uint8_t)v108);
+    ((int32_t (*)(FD_ANYARGS))atexit)(sub_144284aa0, (uint8_t)v108);
     v109 = *(uint64_u *)&g_149aaefb8;
     v110 = *(uint32_u *)&g_149aaefb0 - 1;
     v111 = v110 & 0xcce2d7b6;
@@ -855,7 +855,7 @@ int32_t sub_1458ae820(void)
     *(uint64_u *)&g_149a9cb60 = 0x200000003;
     *(uint64_u *)&g_149a9cb70 = 0xcce2d7b60a2a6752;
     *(uint32_u *)&g_149a9cb80 = v146;
-    atexit(sub_144284c00, (uint8_t)v146);
+    ((int32_t (*)(FD_ANYARGS))atexit)(sub_144284c00, (uint8_t)v146);
     v147 = *(uint64_u *)&g_149aaefb8;
     v148 = *(uint32_u *)&g_149aaefb0 - 1;
     v149 = v148 & 0xdce577bb;
@@ -968,7 +968,7 @@ int32_t sub_1458ae820(void)
     *(uint64_u *)&g_149a9cc30 = 0x200000003;
     *(uint64_u *)&g_149a9cc40 = 0xdce577bb0a2a6752;
     *(uint32_u *)&g_149a9cc50 = v181;
-    atexit(sub_144284d60, (uint8_t)v181);
+    ((int32_t (*)(FD_ANYARGS))atexit)(sub_144284d60, (uint8_t)v181);
     v182 = *(uint64_u *)&g_149aaefb8;
     v183 = *(uint32_u *)&g_149aaefb0 - 1;
     v184 = v183 & 0xfe0a3a14;
@@ -1103,7 +1103,7 @@ int32_t sub_1458ae820(void)
     *(uint64_u *)&g_149a9cd28 = 0x200000003;
     *(uint64_u *)&g_149a9cd38 = 0xfe0a3a140a2a6752;
     *(uint32_u *)&g_149a9cd48 = v225;
-    atexit(sub_144284ec0, (uint8_t)v225);
+    ((int32_t (*)(FD_ANYARGS))atexit)(sub_144284ec0, (uint8_t)v225);
     v226 = *(uint64_u *)&g_149aaefb8;
     v227 = *(uint32_u *)&g_149aaefb0 - 1;
     v228 = v227 & 0xcce2d7b6;
@@ -1238,7 +1238,7 @@ int32_t sub_1458ae820(void)
     *(uint64_u *)&g_149a9ce18 = 0x200000003;
     *(uint64_u *)&g_149a9ce28 = 0xcce2d7b60a2a6752;
     *(uint32_u *)&g_149a9ce38 = v270;
-    atexit(sub_144285060, (uint8_t)v270);
+    ((int32_t (*)(FD_ANYARGS))atexit)(sub_144285060, (uint8_t)v270);
     v271 = *(uint64_u *)&g_149aaefb8;
     v272 = *(uint32_u *)&g_149aaefb0 - 1;
     v273 = v272 & 0xdce577bb;
@@ -1374,7 +1374,7 @@ int32_t sub_1458ae820(void)
     *(uint64_u *)&g_149a9cf08 = 0x200000003;
     *(uint64_u *)&g_149a9cf18 = 0xdce577bb0a2a6752;
     *(uint32_u *)&g_149a9cf28 = v313;
-    atexit(sub_144285200, (uint8_t)v313);
+    ((int32_t (*)(FD_ANYARGS))atexit)(sub_144285200, (uint8_t)v313);
     v314 = *(uint64_u *)&g_149aaefb8;
     v315 = *(uint32_u *)&g_149aaefb0 - 1;
     v316 = v315 & 0xfe0a3a14;
@@ -1531,7 +1531,7 @@ int32_t sub_1458ae820(void)
     *(uint64_u *)&g_149a9d020 = 0x200000003;
     *(uint64_u *)&g_149a9d030 = 0xfe0a3a140a2a6752;
     *(uint32_u *)&g_149a9d040 = v367;
-    atexit(sub_1442853a0, (uint8_t)v367);
+    ((int32_t (*)(FD_ANYARGS))atexit)(sub_1442853a0, (uint8_t)v367);
     v368 = *(uint64_u *)&g_149aaefb8;
     v369 = *(uint32_u *)&g_149aaefb0 - 1;
     v370 = v369 & 0xcce2d7b6;
@@ -1688,7 +1688,7 @@ int32_t sub_1458ae820(void)
     *(uint64_u *)&g_149a9d140 = 0x200000003;
     *(uint64_u *)&g_149a9d150 = 0xcce2d7b60a2a6752;
     *(uint32_u *)&g_149a9d160 = v421;
-    atexit(sub_144285580, (uint8_t)v421);
+    ((int32_t (*)(FD_ANYARGS))atexit)(sub_144285580, (uint8_t)v421);
     v422 = *(uint64_u *)&g_149aaefb8;
     v423 = *(uint32_u *)&g_149aaefb0 - 1;
     v424 = v423 & 0xdce577bb;
@@ -1846,7 +1846,7 @@ int32_t sub_1458ae820(void)
     *(uint64_u *)&g_149a9d260 = 0x200000003;
     *(uint64_u *)&g_149a9d270 = 0xdce577bb0a2a6752;
     *(uint32_u *)&g_149a9d280 = v471;
-    atexit(sub_144285760, (uint8_t)v471);
+    ((int32_t (*)(FD_ANYARGS))atexit)(sub_144285760, (uint8_t)v471);
     v472 = *(uint64_u *)&g_149aaefb8;
     v473 = *(uint32_u *)&g_149aaefb0 - 1;
     v474 = v473 & 0xfe0a3a14;
@@ -1890,7 +1890,7 @@ int32_t sub_1458ae820(void)
     *(uint64_u *)&g_149a9d2b8 = 0x200000003;
     *(uint64_u *)&g_149a9d2c8 = 0xfe0a3a14da937299;
     *(uint32_u *)&g_149a9d2d8 = v487;
-    atexit(sub_144285940, (uint8_t)v487);
+    ((int32_t (*)(FD_ANYARGS))atexit)(sub_144285940, (uint8_t)v487);
     v488 = *(uint64_u *)&g_149aaefb8;
     v489 = *(uint32_u *)&g_149aaefb0 - 1;
     v490 = v489 & 0xcce2d7b6;
@@ -1934,7 +1934,7 @@ int32_t sub_1458ae820(void)
     *(uint64_u *)&g_149a9d308 = 0x200000003;
     *(uint64_u *)&g_149a9d318 = 0xcce2d7b6da937299;
     *(uint32_u *)&g_149a9d328 = v503;
-    atexit(sub_1442859d0, (uint8_t)v503);
+    ((int32_t (*)(FD_ANYARGS))atexit)(sub_1442859d0, (uint8_t)v503);
     v504 = *(uint64_u *)&g_149aaefb8;
     v505 = *(uint32_u *)&g_149aaefb0 - 1;
     v506 = v505 & 0xdce577bb;
@@ -1977,7 +1977,7 @@ int32_t sub_1458ae820(void)
     *(uint64_u *)&g_149a9d358 = 0x200000003;
     *(uint64_u *)&g_149a9d368 = 0xdce577bbda937299;
     *(uint32_u *)&g_149a9d378 = v518;
-    atexit(sub_144285a60, (uint8_t)v518);
+    ((int32_t (*)(FD_ANYARGS))atexit)(sub_144285a60, (uint8_t)v518);
     *(ptr_u *)&g_149a9d388 = (void *)&g_149a9d390;
     *(uint64_u *)&g_149a9d380 = 0x200000003;
     *(uint64_u *)&g_149a9d390 = 0xfe0a3a14a7c5a73f;

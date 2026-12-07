@@ -12,6 +12,6 @@ void sub_1443522e0(uint64_t a1, void *a2)
         return;
     }
     *(v256_u *)a2 = v256(0, 0, 0, 0);
-    v1 = a2 + 32;
+    v1 = ((char *)(a2)) + 32;
     ((struct class_1465e5ab0 *)((struct class_1465e5ab0 *)v1))->ctor(); return;
 }

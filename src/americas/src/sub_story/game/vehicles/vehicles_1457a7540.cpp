@@ -12,11 +12,11 @@ void class_1463d5d60::dtor()
 {
     struct class_1463d3790 *v1;
 
-    this->vt = (void *)&g_1463d5d60;
+    this->vt = ((struct class_1463d5d60_vtbl *)((void *)&g_1463d5d60));
     v1 = (struct class_1463d3790 *)this->f0x210_64;
     if (v1 != NULL) {
         sub_1431c2cd0(v1);
-        sub_144d9c130(v1, 128);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 128);
     }
     ((struct class_1463d3790 *)((struct class_1463d3790 *)((uint64_t)this + 464)))->dtor();
     ((struct class_1463d5cd0 *)((struct class_1463d5cd0 *)this))->dtor(); return;

@@ -39,7 +39,7 @@ int32_t sub_1448dca30(void)
                 if (v6 != NULL) {
                     sub_144d9c130(v6);
                 }
-                sub_144d9c130(v4, 32);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v4, 32);
                 v4 = v5;
             } while (v4 != NULL);
             v3 = *(uint32_u *)&g_149feda08;

@@ -49,7 +49,7 @@ void sub_1456db8a0(struct s_1456db8a0_0 *a1)
     *(uint8_t *)&local_4e[28] = *(uint8_t *)&local_4e[28] | 0x80;
     *(float_u *)&local_398[284] = (float)(int32_t)v5->f0x60_32 * 0.01f;
     *(uint16_u *)&local_398[576] = v5->f0x64_16;
-    sub_1451e3e90(0x97d0ac6, (*(uint8_t *)(*(uint64_u *)(a1->f0x10_64 + 64) + 1664) & 0x10) >> 4,   &v6);
+    ((void (*)(FD_ANYARGS))sub_1451e3e90)(0x97d0ac6, (*(uint8_t *)(*(uint64_u *)(a1->f0x10_64 + 64) + 1664) & 0x10) >> 4,   &v6);
     *(uint32_u *)&local_4e[18] = v6;
     v7 = v5->f0x68_32;
     if (v7 > -1) {

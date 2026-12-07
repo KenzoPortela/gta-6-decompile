@@ -19,7 +19,7 @@ void sub_1458ab5e0(struct s_1419df900_0 *a1, struct s_144fa06b0_0 *a2, uint32_t 
     uint8_t local_48[24];
 
     local_98 = 0;
-    sub_1419df900(a1, 7, 0, -1.0f, &local_98, local_48,   &v1);
+    ((__regs_t (*)(FD_ANYARGS))sub_1419df900)(a1, 7, 0, -1.0f, &local_98, local_48,   &v1);
     if ((uint8_t)v1 != 0) {
         sub_144fa06a0(a2, local_58);
         local_68 = local_98;
@@ -28,7 +28,7 @@ void sub_1458ab5e0(struct s_1419df900_0 *a1, struct s_144fa06b0_0 *a2, uint32_t 
         v2 = 0;
     }
     if ((((uint8_t)a3 ^ 1) | v2) == 0) {
-        sub_1419df900(a1, 6, 0, -1.0f, &local_98, local_48,   &v3);
+        ((__regs_t (*)(FD_ANYARGS))sub_1419df900)(a1, 6, 0, -1.0f, &local_98, local_48,   &v3);
         if ((uint8_t)v3 != 0) {
             sub_144fa06a0(a2, local_78);
             local_88 = local_98;

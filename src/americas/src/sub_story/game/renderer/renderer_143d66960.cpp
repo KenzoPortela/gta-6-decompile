@@ -21,22 +21,22 @@ uint64_t class_146546430::vf1(uint32_t a2)
         } else {
             v3 = a2;
             v4 = (v3 << 5) + (v3 << 6);
-            v5 = (void *)this + v4 + 56;
+            v5 = ((char *)((void *)this)) + v4 + 56;
             v6 = ((uint64_t)v1 << 5) + ((uint64_t)v1 << 6) - v4;
             do {
                 v2 = (struct class_1462f9ce8 *)VCALL(v5, 0)(v5, 0);
-                v5 = v5 + 96;
+                v5 = ((char *)(v5)) + 96;
                 v6 = v6 - 96;
             } while (v6 != 0);
         }
     } else {
         v7 = a2;
         v8 = ((uint64_t)v1 << 5) + ((uint64_t)v1 << 6);
-        v9 = (void *)this + v8 + 56;
+        v9 = ((struct class_1462f9ce8 *)(((char *)((void *)this)) + v8 + 56));
         v10 = (v7 << 5) + (v7 << 6) - v8;
         do {
             v2 = (struct class_1462f9ce8 *)((struct class_1462f9ce8 *)(v9))->ctor_7();
-            v9 = (void *)v9 + 96;
+            v9 = ((struct class_1462f9ce8 *)(((char *)((void *)v9)) + 96));
             v10 = v10 - 96;
         } while (v10 != 0);
     }
@@ -54,11 +54,11 @@ uint64_t sub_143d669f0(struct s_143d669f0_0 *a1)
     if (v1 == 0) {
         v2 = v1;
     } else {
-        v3 = (void *)a1 + 56;
+        v3 = ((char *)((void *)a1)) + 56;
         v4 = ((uint64_t)v1 << 5) + ((uint64_t)v1 << 6);
         do {
             v2 = VCALL(v3, 0)(v3, 0);
-            v3 = v3 + 96;
+            v3 = ((char *)(v3)) + 96;
             v4 = v4 - 96;
         } while (v4 != 0);
     }
@@ -69,11 +69,11 @@ uint64_t sub_143d669f0(struct s_143d669f0_0 *a1)
 struct class_1462f9ce8 *class_1462f9ce8::ctor_7()
 {
     this->f0x28_32 = 0;
-    *(v256_u *)((void *)this + 8) = v256(0, 0, 0, 0);
-    this->vt = (void *)&g_1462f9ce8;
-    *(uint128_u *)((void *)this + 48) = 0;
+    *(v256_u *)(((char *)((void *)this)) + 8) = v256(0, 0, 0, 0);
+    this->vt = ((struct class_1462f9ce8_vtbl *)((void *)&g_1462f9ce8));
+    *(uint128_u *)(((char *)((void *)this)) + 48) = 0;
     this->f0x40_32 = 0x1ffff;
-    *(uint128_u *)((void *)this + 68) = 0;
+    *(uint128_u *)(((char *)((void *)this)) + 68) = 0;
     this->f0x54_64 = 0xffffffff00000000;
     return this;
 }

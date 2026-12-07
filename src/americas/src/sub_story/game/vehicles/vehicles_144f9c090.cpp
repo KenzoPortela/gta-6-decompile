@@ -34,7 +34,7 @@ void class_146488470::vf7(struct s_140003910_0 *a2, struct s_140003910_0 *a3)
         v4 = (uint32_t)v2 << 3;
         v5 = 0;
         do {
-            v6 = *(ptr_u *)(v3 + v5);
+            v6 = ((struct class_1466a69c0 *)(*(ptr_u *)(((char *)(v3)) + v5)));
             v7 = (uint64_t)v6->vt->vf1;
             if (v7 != (uint64_t)class_1466a69c0__vf1) {
                 v8 = (struct s_144f9c190_0 *)((fn_t)v7)(v6);
@@ -53,7 +53,7 @@ void class_146488470::vf7(struct s_140003910_0 *a2, struct s_140003910_0 *a3)
     v11 = (uint32_t)v9 << 3;
     v12 = 0;
     do {
-        v13 = *(ptr_u *)(v10 + v12);
+        v13 = ((struct s_140189130_33 *)(*(ptr_u *)(((char *)(v10)) + v12)));
         v14 = (struct s_144f9c090_34 *)sub_144fddde0(v13->f0x40_32, v13->f0x44_32);
         if (v14 != NULL) {
             v15 = (struct s_144f9c190_0 *)sub_144fdddd0(v14->f0x14_32, v14->f0x18_32);

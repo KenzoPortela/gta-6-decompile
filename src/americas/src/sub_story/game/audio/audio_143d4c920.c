@@ -60,7 +60,7 @@ int8_t sub_143d4c920(void *a1, uint32_t a2)
     L_b12:
         *(uint32_u *)&local_140[4] = 0;
         if ((void *)local_130 != v7 && v7 != NULL) {
-            sub_144d9c130(v7,   &v9);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v7,   &v9);
         }
         if ((uint8_t)rbp == 0) {
             return 1;

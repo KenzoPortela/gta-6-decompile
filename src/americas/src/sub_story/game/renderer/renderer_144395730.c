@@ -283,7 +283,7 @@ struct s_144395c20_0 *sub_144395bd0(void)
 {
     struct s_144395c20_0 *v1;
 
-    v1 = (struct s_144395c20_0 *)sub_144d9c160(104, 8);
+    v1 = (struct s_144395c20_0 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(104, 8);
     if (v1 != NULL) {
         sub_144395c20(v1);
     }
@@ -307,7 +307,7 @@ struct s_144395c20_0 *sub_144395c20(struct s_144395c20_0 *a1)
 {
     uint64_t v1;
 
-    sub_144fc2180(0, "INVALID_LAYOUT",   &v1);
+    ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, "INVALID_LAYOUT",   &v1);
     a1->f0x0_32 = v1;
     a1->f0x64_32 = 0;
     *(v256_u *)((void *)a1 + 4) = v256(0, 0, 0, 0);

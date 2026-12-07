@@ -29,7 +29,7 @@ int8_t sub_144e524a0(struct s_144e524a0_0 *a1, uint64_t a2, uint64_t a3, uint32_
     if (v3 != (uint64_t)class_1462e68f0__vf32) {
         v4 = (struct s_144e524a0_33 *)((fn_t)v3)(v2, class_1462e68f0__vf32);
     } else {
-        v4 = (struct s_144e524a0_33 *)sub_144e258f0(v2, 32);
+        v4 = (struct s_144e524a0_33 *)((uint64_t (*)(FD_ANYARGS))sub_144e258f0)(v2, 32);
     }
     if (v4 == NULL) {
         v5 = 0;

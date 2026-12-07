@@ -28,7 +28,7 @@ void sub_14583ebc0(void)
 
 void sub_14583ec10(struct s_14583ec30_0 *a1, void *a2)
 {
-    sub_14583ec20(a1, a2); return;
+    sub_14583ec20(a1, ((uint64_t)(a2))); return;
 }
 
 void sub_14583ec20(struct s_14583ec30_0 *a1, uint64_t a2)
@@ -44,6 +44,6 @@ void sub_14583ec30(struct s_14583ec30_0 *a1, uint64_t a2)
 
 struct class_1463d0ee0 *class_1463d0ee0::ctor()
 {
-    this->vt = (void *)&g_1463d0ee0;
+    this->vt = ((struct class_1463d0ee0_vtbl *)((void *)&g_1463d0ee0));
     return this;
 }

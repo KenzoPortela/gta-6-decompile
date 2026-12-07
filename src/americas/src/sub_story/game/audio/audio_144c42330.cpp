@@ -6,5 +6,5 @@
 
 void class_146715580::vf12()
 {
-    sub_140629c60((void *)this + 40); return;
+    sub_140629c60(((struct s_140188290_0 *)(((char *)((void *)this)) + 40))); return;
 }

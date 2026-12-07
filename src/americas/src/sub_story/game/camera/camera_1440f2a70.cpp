@@ -48,7 +48,7 @@ struct class_1465a74a0 *class_1465a74a0::vf0(uint32_t a2)
     if (a2 == 0) {
         return this;
     }
-    v5 = *(ptr_u *)&g_1499aaa10;
+    v5 = ((struct class_146628a10 *)(*(ptr_u *)&g_1499aaa10));
     v6 = ((uint64_t)this - v5->f0x0_64) / v5->f0x8_32;
     v7 = (*(uint32_u *)(v5->f0x28_64 + ((uint64_t)v6 << 2)) & 0xfffe0000) | v6;
     v8 = v7 < 0xfffe0000 ? v7 + 0x20000 : (v6 & 0x1ffff) | 0x20000;

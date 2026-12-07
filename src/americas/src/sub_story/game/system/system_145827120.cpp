@@ -13,7 +13,7 @@ struct class_146721f70 *class_146721f70::deleting_dtor(uint32_t a2)
 
     sub_145827170(this);
     if (a2 != 0) {
-        v1 = *(ptr_u *)&g_14abbd498;
+        v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_14abbd498));
         sub_1455060a0(v1, this);
         if (v1->f0x18_64 != 0) {
             sub_140189080(v1, this);

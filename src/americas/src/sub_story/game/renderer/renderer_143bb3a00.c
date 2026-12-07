@@ -216,7 +216,7 @@ L_b53:
     v22 = *(uint32_u *)&g_14a9b3f50;
     v23 = sub_14501bc80(sub_14501bc50(local_60), v22);
     sub_14501bda0(a2->f0x308_64, a2->f0x2a45_8, &local_68, a2->f0x2b54_16, a2->f0x2b56_8);
-    v24 = sub_14501bc80(sub_14501bc50(local_68), v22,   &v25);
+    v24 = ((uint128_t (*)(FD_ANYARGS))sub_14501bc80)(sub_14501bc50(local_68), v22,   &v25);
     if (f32_sqrt(f32_fma(as_f32((uint32_t)v24), as_f32((uint32_t)v24), as_f32((uint32_t)v23) * as_f32((uint32_t)v23))) > 0.1f) {
         return 1;
     }

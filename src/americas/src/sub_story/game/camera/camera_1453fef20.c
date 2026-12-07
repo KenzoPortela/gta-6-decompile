@@ -59,10 +59,10 @@ int8_t class_14667f380__vf5(struct class_14667f380 *self, struct s_1453fefb0_1 *
     v1 = self->f0x18_16;
     v2 = (void *)self->f0x10_64;
     v3 = (void *)a2->f0x8_64;
-    sub_14512ae40(v2, v1, v3, 0,   &v4);
+    ((uint64_t (*)(FD_ANYARGS))sub_14512ae40)(v2, v1, v3, 0,   &v4);
     v5 = self->f0x94_f32;
     v6 = v_select32x4(insert128(v4, (uint32_t)-(int32_t)(as_f32((uint32_t)v4) < v5), 0, 32), (uint128_t)as_u32(v5), (uint128_t)as_u32(f32_min_x86(self->f0x98_f32, as_f32((uint32_t)v4))));
-    sub_14512ae40(v2, v1, v3, 1,   &v7);
+    ((uint64_t (*)(FD_ANYARGS))sub_14512ae40)(v2, v1, v3, 1,   &v7);
     v8 = self->f0x9c_f32;
     sub_14086d0b0((void *)self + 64, self->f0x30_64, v6, v_select32x4(insert128(v7, (uint32_t)-(int32_t)(as_f32((uint32_t)v7) < v8), 0, 32), (uint128_t)as_u32(v8), (uint128_t)as_u32(f32_min_x86(self->f0xa0_f32, as_f32((uint32_t)v7)))), a3->f0x0_64);
     v9 = a3->f0x8_32;

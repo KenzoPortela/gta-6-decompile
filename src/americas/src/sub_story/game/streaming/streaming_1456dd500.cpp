@@ -10,7 +10,7 @@ struct class_1462fd890 *class_1462fd890::vf0(uint32_t a2)
 {
     this->sub_1456dd530();
     if (a2 != 0) {
-        sub_144d9c130(this, 96);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 96);
     }
     return this;
 }
@@ -24,7 +24,7 @@ void class_1462fd890::sub_1456dd530()
 
     v1 = this->f0xc_16;
     if (v1 != 0xffff) {
-        sub_1456dd5f0(*(uint64_u *)&g_1498d4b30, v1);
+        sub_1456dd5f0(((struct s_1456dd5f0_0 *)(*(uint64_u *)&g_1498d4b30)), v1);
         this->f0xc_16 = 0xffff;
     }
     v2 = (void *)this->f0x10_64;
@@ -39,7 +39,7 @@ void class_1462fd890::sub_1456dd530()
             v6 = (uint64_t)v4 << 3;
             v7 = 0;
             for (;;) {
-                v8 = *(uint64_u *)(v5 + v7);
+                v8 = *(uint64_u *)(((char *)(v5)) + v7);
                 if (v8 != -1) {
                     v9 = (void *)this->f0x10_64;
                     VCALL(v9, 18)(v9, v8);
@@ -57,7 +57,7 @@ void class_1462fd890::sub_1456dd530()
     }
     this->f0x48_32 = 0;
     this->f0x50_64 = 0;
-    sub_1403c9020((void *)this + 56); return;
+    sub_1403c9020(((struct s_140008d40_0 *)(((char *)((void *)this)) + 56))); return;
 }
 
 void sub_1456dd5f0(struct s_1456dd5f0_0 *a1, uint16_t a2)

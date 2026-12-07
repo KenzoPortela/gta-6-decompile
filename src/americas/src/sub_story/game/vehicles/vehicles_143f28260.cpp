@@ -43,7 +43,7 @@ uint64_t sub_143f28260(void *a1, uint64_t a2, uint32_t a3, struct class_14650f24
         }
     }
     if (a4 == NULL) {
-        v6 = *(ptr_u *)&g_149974928;
+        v6 = ((struct class_146628a10 *)(*(ptr_u *)&g_149974928));
         v7 = v6->f0x20_64;
         for (;;) {
             if ((uint32_t)v7 == 0x1fffe) break;
@@ -57,7 +57,7 @@ uint64_t sub_143f28260(void *a1, uint64_t a2, uint32_t a3, struct class_14650f24
                 *(uint32_u *)v13 = *(uint32_u *)v13 | v6->f0x30_32;
                 v14 = (void *)v6->f0x0_64;
                 if (v14 == NULL) break;
-                a4 = v14 + v6->f0x8_32 * (uint32_t)v7;
+                a4 = ((struct class_14650f240 *)(((char *)(v14)) + v6->f0x8_32 * (uint32_t)v7));
                 if (v6->f0x18_64 != 0) {
                     sub_14004c030(v6, a4);
                 }
@@ -69,7 +69,7 @@ uint64_t sub_143f28260(void *a1, uint64_t a2, uint32_t a3, struct class_14650f24
         __trap("bp");
     }
 L_b14:
-    v15 = *(ptr_u *)&g_149974928;
+    v15 = ((struct s_14001b020_1 *)(*(ptr_u *)&g_149974928));
     v16 = ((uint64_t)a4 - v15->f0x0_64) / v15->f0x8_32;
     v17 = *(uint8_t *)(g_14abbf3f0 + v1);
     if (v17 != 255) {

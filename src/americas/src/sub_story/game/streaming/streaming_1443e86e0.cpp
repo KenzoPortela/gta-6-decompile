@@ -20,7 +20,7 @@ int32_t class_14661f930::sub_1443e86e0(uint32_t a2, struct s_1401eb240_34 *a3)
         if (v2 != NULL) {
             v3 = (struct s_1443e8780_1 *)v2->f0x28_64;
             if (v3 != NULL) {
-                return sub_1443e8780(this, v3);
+                return sub_1443e8780(((struct class_14661f7b0 *)(this)), v3);
             }
         }
     }

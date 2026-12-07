@@ -12,7 +12,7 @@ struct s_1443138b0_16 *class_1465c5f90::vf1(struct s_14004dc20_0 *a2)
     float v2;
     uint32_t v3, v4;
 
-    v1 = (struct s_1443138b0_16 *)sub_144313760(sub_144e6ea00(a2, 0));
+    v1 = (struct s_1443138b0_16 *)sub_144313760(((struct s_1400016d0_33 *)(sub_144e6ea00(a2, 0))));
     if (v1 == NULL) {
         return v1;
     }

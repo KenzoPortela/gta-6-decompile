@@ -7,5 +7,5 @@
 
 int8_t class_14641bf50::vf1()
 {
-    return sub_141609740(sub_144dd79f0(*(uint32_u *)(this->f0x18_64 + 156)));
+    return sub_141609740(((struct s_1402af490_44 *)(sub_144dd79f0(*(uint32_u *)(this->f0x18_64 + 156)))));
 }

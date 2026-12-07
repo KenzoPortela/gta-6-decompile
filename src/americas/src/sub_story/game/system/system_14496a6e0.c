@@ -34,7 +34,7 @@ int32_t sub_14496a6e0(struct s_14496a6e0_0 *a1, uint32_t a2)
         if ((uint8_t)v4 != 0) {
             return v5;
         }
-        sub_14505ef20(local_78, &local_58, 0);
+        ((void (*)(FD_ANYARGS))sub_14505ef20)(local_78, &local_58, 0);
         *(uint128_t *)local_78 = local_58;
         v1 = *(ptr_u *)local_78;
     } while (v1 != NULL);

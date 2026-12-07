@@ -20,7 +20,7 @@ void class_1466a23f0::vf2(uint64_t a2, uint64_t a3, struct s_140004ce0_1 *a4)
     }
     v2 = this->f0x10_32;
     v3 = (void *)a4->f0x0_64;
-    v4 = *(ptr_u *)(v3 + ((uint64_t)(v2 % v1) << 3));
+    v4 = ((struct s_144945c20_32 *)(*(ptr_u *)(((char *)(v3)) + ((uint64_t)(v2 % v1) << 3))));
     if (v4 == NULL) {
         v5 = v1;
         v6 = 0;
@@ -46,8 +46,8 @@ void class_1466a23f0::vf2(uint64_t a2, uint64_t a3, struct s_140004ce0_1 *a4)
         v3 = (void *)a4->f0x0_64;
     }
     v8 = this->f0x8_32;
-    v9 = *(ptr_u *)(v3 + ((uint64_t)(v8 % v5) << 3));
-    for (; v9 != NULL; v9 = v9->f0x10_64) {
+    v9 = ((struct s_144945c20_33 *)(*(ptr_u *)(((char *)(v3)) + ((uint64_t)(v8 % v5) << 3))));
+    for (; v9 != NULL; v9 = ((struct s_144945c20_33 *)(v9->f0x10_64))) {
         if (v8 == v9->f0x0_32) {
             v10 = (void *)v9->f0x8_64;
             local_48 = v6;

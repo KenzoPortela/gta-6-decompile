@@ -76,7 +76,7 @@ uint64_t sub_1451048f0(struct s_1451048f0_0 *a1, struct s_1451048f0_1 *a2, uint3
                 a1->f0x4_32 = v18;
                 v19 = (void *)a1 + (uint64_t)v17 * 12;
                 v20 = v19 + 8;
-                sub_144de7c00(v20, (uint8_t)v18);
+                ((struct s_144de7c00_0 * (*)(FD_ANYARGS))sub_144de7c00)(v20, (uint8_t)v18);
                 v21 = a2->f0x30_8;
                 v22 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)v21 << 3));
                 v23 = (uint32_t)(((uint64_t)a2 - v22->f0x0_64) / v22->f0x8_32) & 0x1ffff;

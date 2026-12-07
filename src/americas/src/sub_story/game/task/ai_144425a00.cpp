@@ -16,7 +16,7 @@ int32_t class_146604730::vf4()
 
     v1 = this->f0x10_32;
     v2 = this->f0x14_32;
-    sub_140004b40(&g_149dc5490);
+    sub_140004b40(((struct s_140004b40_0 *)(&g_149dc5490)));
     v3 = *(uint32_u *)&g_14abbef40;
     v4 = 12;
     v5 = 0;
@@ -41,6 +41,6 @@ int32_t class_146604730::vf4()
         v4 = v4 + 24;
     } while (v4 != 1548);
     v9 = (v5 & 0xffffffffffffff00) | ((uint8_t)v5 & (v2 > v6));
-    sub_144d9dab0(&g_149dc5490, 224, 1);
+    ((void * (*)(FD_ANYARGS))sub_144d9dab0)(&g_149dc5490, 224, 1);
     return v9;
 }

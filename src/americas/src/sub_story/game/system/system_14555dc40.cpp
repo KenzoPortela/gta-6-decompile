@@ -14,7 +14,7 @@ float class_1461d96f0::vf44()
     struct s_14555dc40_32 *v4;
 
     v1 = this->f0x54c_f32 + this->f0x484_f32;
-    if ((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(0, *(uint128_u *)((void *)this + 1008))) & 7) != 0) {
+    if ((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(0, *(uint128_u *)(((char *)((void *)this)) + 1008))) & 7) != 0) {
         v2 = as_u32(v1 + this->f0x400_f32);
     } else {
         v3 = (void *)this->vf28();

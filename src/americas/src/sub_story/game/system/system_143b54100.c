@@ -390,7 +390,7 @@ struct s_143b54770_16 *sub_143b54770(void)
 {
     struct s_143b54770_16 *v1;
 
-    v1 = (struct s_143b54770_16 *)sub_144d9c160(48, 8);
+    v1 = (struct s_143b54770_16 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(48, 8);
     if (v1 != NULL) {
         v1->f0x28_64 = 0;
         v1->f0x20_32 = 0;
@@ -494,7 +494,7 @@ struct s_143b548f0_16 *sub_143b548f0(void)
 {
     struct s_143b548f0_16 *v1;
 
-    v1 = (struct s_143b548f0_16 *)sub_144d9c160(40, 8);
+    v1 = (struct s_143b548f0_16 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(40, 8);
     if (v1 != NULL) {
         *(v256_u *)v1 = v256(0, 0, 0, 0);
         v1->f0x20_32 = 100;

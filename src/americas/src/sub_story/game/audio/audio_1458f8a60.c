@@ -402,7 +402,7 @@ void sub_1458f91d0(struct s_1458f91d0_0 *a1)
         return;
     }
     v11 = (void *)(v10 + v8 * 80);
-    sub_1459d35f0(v11, 0xefcd993d,   &v12);
+    ((struct s_1459d35f0_16 * (*)(FD_ANYARGS))sub_1459d35f0)(v11, 0xefcd993d,   &v12);
     if (f32_lessgreater(as_f32((uint32_t)v12), 0.0f) || f32_unordered(as_f32((uint32_t)v12), 0.0f)) {
         v2 = 3.4028235e38f;
         a1->f0x1b8_32 = as_u32(v2);

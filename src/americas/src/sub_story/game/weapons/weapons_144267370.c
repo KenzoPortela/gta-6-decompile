@@ -135,7 +135,7 @@ void sub_144267370(struct class_1465bf760 *a1, struct s_144267370_1 *a2)
                         v59 = as_f32((uint32_t)*(uint128_t *)local_188);
                         if (v61 != NULL) {
                             if (((uint32_t)28 >> (v61->f0x30_32 & 0x1f)) & 1) {
-                                v62 = (struct s_144fe4920_0 *)sub_1450bb780(v61->f0x9c_32, 28);
+                                v62 = (struct s_144fe4920_0 *)((uint64_t (*)(FD_ANYARGS))sub_1450bb780)(v61->f0x9c_32, 28);
                                 if (v62 != NULL) {
                                     sub_144fe4920(v62, &local_d8);
                                     v63 = local_d8;
@@ -160,7 +160,7 @@ void sub_144267370(struct class_1465bf760 *a1, struct s_144267370_1 *a2)
                         a1->f0x234_32 = v_select32x4((uint128_t)(uint32_t)-(int32_t)(v67 <= 3.1415927f), v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= 3.1415927f + v67), (uint128_t)as_u32(v67), v71), v71);
                         a1->f0x23c_32 = f32_to_i64_trunc((1.0f - a1->f0x230_f32) * (float)(int64_t)(uint64_t)*(uint32_u *)(*(uint64_u *)(a1->f0x48_64 + 144) + 32));
                     }
-                    sub_1419e4b80(1,   &v72);
+                    ((void (*)(FD_ANYARGS))sub_1419e4b80)(1,   &v72);
                     v73 = (uint32_t)v72 + a1->f0x23c_32;
                     a1->f0x23c_32 = v73;
                     v74 = *(ptr_u *)(a1->f0x48_64 + 144);
@@ -181,7 +181,7 @@ void sub_144267370(struct class_1465bf760 *a1, struct s_144267370_1 *a2)
             a1->f0x234_32 = v_select32x4((uint128_t)(uint32_t)-(int32_t)(v76 <= 3.1415927f), v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= 3.1415927f + v76), (uint128_t)as_u32(v76), v80), v80);
             a1->f0x23c_32 = f32_to_i64_trunc((float)(int64_t)(uint64_t)*(uint32_u *)(*(uint64_u *)(a1->f0x48_64 + 144) + 40) * a1->f0x230_f32);
         }
-        sub_1419e4b80(1,   &v81);
+        ((void (*)(FD_ANYARGS))sub_1419e4b80)(1,   &v81);
         v82 = (uint32_t)v81 + a1->f0x23c_32;
         a1->f0x23c_32 = v82;
         v83 = *(ptr_u *)(a1->f0x48_64 + 144);

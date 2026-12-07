@@ -35,7 +35,7 @@ uint64_t sub_144fd1ab0(void *a1)
 
     v1 = *(uint64_u *)a1;
     if (v1 == (uint64_t)sub_144fd1ad0) {
-        return sub_144fd1ad0(208);
+        return ((uint64_t (*)(FD_ANYARGS))sub_144fd1ad0)(208);
     }
     return ((fn_t)v1)(sub_144fd1ad0);
 }
@@ -45,7 +45,7 @@ uint64_t sub_144fd1ad0(void)
     sub_144fd1af0(1);
     sub_14011f740();
     sub_144fd1b20();
-    return sub_144fd1af0(0);
+    return ((uint64_t (*)(FD_ANYARGS))sub_144fd1af0)(0);
 }
 
 void sub_144fd1af0(uint8_t a1)

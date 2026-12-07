@@ -14,9 +14,9 @@ uint64_t class_146197250::vf31(uint8_t a2)
     if (v1 != NULL && this->f0x4a_8 == 2) {
         v1 = (struct s_1458cb870_32 *)sub_144d9f7c0(v1->f0x9c_32);
         if (v1 != NULL) {
-            *(uint8_t *)((void *)v1 + 5744) = a2;
+            *(uint8_t *)(((char *)((void *)v1)) + 5744) = a2;
             if (a2 == 0) {
-                *(uint32_u *)((void *)v1 + 5748) = 0;
+                *(uint32_u *)(((char *)((void *)v1)) + 5748) = 0;
             }
         }
     }

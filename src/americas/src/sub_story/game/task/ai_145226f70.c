@@ -23,7 +23,7 @@ uint64_t sub_145226f80(uint32_t a1, struct s_1451f89f0_0 *a2)
     v1 = sub_144da28f0(a1);
     v2 = (uint8_t)v1 ^ 1;
     if (((a2 == NULL) | v2) == 0) {
-        sub_140be3690(  &v3);
+        ((void (*)(FD_ANYARGS))sub_140be3690)(  &v3);
         v4 = as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= as_f32((uint32_t)v3)), 0x40490fdb, u128(0xc0490fdbc0490fdb, 0xc0490fdbc0490fdb)));
         v5 = fmodf(v4 + as_f32((uint32_t)v3), 6.2831855f);
         v6 = as_f32((uint32_t)v5) - v4;

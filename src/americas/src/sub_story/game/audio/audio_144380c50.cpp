@@ -20,8 +20,8 @@ void *sub_144380c50(void *a1, uint32_t a2, uint32_t a3, void *a4)
     if (v1 != NULL) {
         ((struct class_1465e7aa0 *)(v1))->ctor();
     }
-    sub_144380a00(a1, v1, 5, a3, &local_38);
-    v2 = *(ptr_u *)a1;
+    sub_144380a00(a1, ((struct s_1401a3360_32 *)(v1)), 5, a3, ((uint64_t)(&local_38)));
+    v2 = ((struct s_14003aff0_32 *)(*(ptr_u *)a1));
     sub_14434a0e0(&local_3c, a2);
     v2->f0x20_32 = local_3c;
     return a1;

@@ -47,7 +47,7 @@ void sub_14580db80(void *a1, struct s_14580db80_1 *a2, struct s_14580db80_2 *a3,
         if ((~v9 & 7) != 0) {
             return;
         }
-        sub_14580ddd0(a3->f0x38_32, v5->f0x8_32, a4->f0x0_32, a4->f0x4_32, local_98,   &v10);
+        ((void (*)(FD_ANYARGS))sub_14580ddd0)(a3->f0x38_32, v5->f0x8_32, a4->f0x0_32, a4->f0x4_32, local_98,   &v10);
         if ((uint8_t)v10 == 0) {
             *(uint128_t *)((void *)a2 + 16) = *(uint128_t *)v5;
         } else {

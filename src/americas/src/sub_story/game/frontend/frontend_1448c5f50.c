@@ -11,7 +11,7 @@ struct s_1448c5f50_16 *sub_1448c5f50(void)
 {
     struct s_1448c5f50_16 *v1;
 
-    v1 = (struct s_1448c5f50_16 *)sub_144d9c160(24, 8);
+    v1 = (struct s_1448c5f50_16 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(24, 8);
     if (v1 == NULL) {
         return v1;
     }

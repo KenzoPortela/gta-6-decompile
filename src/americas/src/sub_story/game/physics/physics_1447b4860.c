@@ -20,7 +20,7 @@ int32_t sub_1447b4860(void)
             do {
                 v5 = (struct s_1447b4860_32 *)v4->f0x18_64;
                 sub_1403c9020((void *)v4 + 8);
-                sub_144d9c130(v4, 32);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v4, 32);
                 v4 = v5;
             } while (v4 != NULL);
             v3 = *(uint32_u *)&g_149e4eea8;

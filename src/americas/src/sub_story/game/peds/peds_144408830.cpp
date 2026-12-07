@@ -22,7 +22,7 @@ int32_t class_146611e70::vf4(struct s_14004dc20_0 *a2)
     if (v1 != NULL) {
         v3 = (struct s_144408830_33 *)sub_144d9f7c0(v1->f0x9c_32);
         if (v3 != NULL) {
-            v4 = (struct s_144408830_34 *)sub_145070b10(v3->f0x1d70_64, v3->f0x1d78_16);
+            v4 = (struct s_144408830_34 *)sub_145070b10(((void *)(v3->f0x1d70_64)), v3->f0x1d78_16);
             v2 = (rbx & 0xffffffffffffff00) | ((v4->f0x30_8 ^ 1) | (v4->f0x2c_32 != 2));
         }
     }

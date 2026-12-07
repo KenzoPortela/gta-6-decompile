@@ -50,7 +50,7 @@ struct s_141c86590_16 *sub_143f58110(uint32_t a1, uint8_t a2, uint8_t a3, uint32
             if (v9 != 0) {
                 ((fn_t)v9)(((uint64_t)v8 + 15) & 0xfffffffffffffff0);
             }
-            sub_144d9c130(v8, 104);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v8, 104);
         }
         v10 = (struct s_143f58110_34 *)sub_144f97130(104);
         if (v10 != NULL) {

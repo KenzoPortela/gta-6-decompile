@@ -23,7 +23,7 @@ void sub_1457f9b00(struct s_1457f9b00_0 *a1, uint32_t a2, void *a3)
     do {
         sub_145373ee0(local_68, a3, (uint32_t)v2);
         v4 = a1->f0x0_32;
-        sub_144fc2180(0, local_68,   &v5);
+        ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, local_68,   &v5);
         if ((uint8_t)sub_1454aaa40(v1, (uint32_t)v5, v4, 0) == 0) break;
         v6 = (void *)a1->f0x10_64;
         if (v6 == NULL) goto continue_1457f9b86;

@@ -16,7 +16,7 @@ uint64_t class_146534af0::vf5(struct s_1404d4da0_38 *a2, struct s_143b9a9b0_2 *a
     if ((v2 & 0x40) == 0) {
         v3 = v2;
     } else {
-        v1 = (struct s_143b9a9b0_32 *)sub_142b83170(&local_14, a2->f0x18_64, v1->f0x58_32);
+        v1 = (struct s_143b9a9b0_32 *)sub_142b83170(&local_14, ((struct s_1400016d0_33 *)(a2->f0x18_64)), v1->f0x58_32);
         if (local_14 != 0xa7c6fe59) {
             return (uint64_t)v1;
         }

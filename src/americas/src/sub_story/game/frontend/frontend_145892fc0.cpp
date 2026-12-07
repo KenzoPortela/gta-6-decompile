@@ -14,7 +14,7 @@
 uint64_t sub_145892fc0(struct class_1461b4dc0 *a1)
 {
     sub_145892ff0(a1);
-    return ((struct class_1461b4dc0 *)(a1))->vf14();
+    return (__tailcall_value(uint64_t, (((struct class_1461b4dc0 *)(a1))->vf14())));
 }
 
 void class_1461b4dc0::vf14()
@@ -42,11 +42,11 @@ void sub_145893030(struct class_1461b4dc0 *a1, struct class_146209ce0 *a2)
     struct s_145893030_32 *v2;
     struct s_141a328a0_0 *v3;
 
-    v1 = (struct class_146209ce0 *)sub_14530dc70(a1->f0x30_64);
+    v1 = (struct class_146209ce0 *)sub_14530dc70(((struct s_140669d40_32 *)(a1->f0x30_64)));
     v2 = (struct s_145893030_32 *)((struct class_146209ce0 *)(v1))->vf113();
     if ((uint8_t)sub_14530d6f0(v2) != 0) {
-        sub_140b844a0(v1, 0);
-        sub_1405915e0(v2->f0x8_64, 0);
+        sub_140b844a0(((struct s_14050c330_0 *)(v1)), 0);
+        sub_1405915e0(((struct s_14052fd70_32 *)(v2->f0x8_64)), 0);
     }
     v3 = (struct s_141a328a0_0 *)((struct class_146209ce0 *)(a2))->vf113();
     if ((uint8_t)sub_14530d6f0(v3) == 0) {

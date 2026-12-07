@@ -210,7 +210,7 @@ void sub_145271690(uint64_t a1)
         } while (v20 != v22);
         v4 = (uint32_t)v2;
     }
-    sub_1452718b0(*(uint64_u *)&g_14764e6a0, v4, 184, 192);
+    ((void (*)(FD_ANYARGS))sub_1452718b0)(*(uint64_u *)&g_14764e6a0, v4, 184, 192);
     if (*(uint32_u *)&g_14764e690 != 0) {
         v29 = atomic_add32((uint64_t)&g_14764e690, 0x80000000);
         if (v29 != 0) {

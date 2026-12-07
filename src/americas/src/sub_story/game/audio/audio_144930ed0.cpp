@@ -14,7 +14,7 @@ struct s_144930ed0_16 *class_146697800::vf3()
     v2 = v1->f0x6a0_64;
     this->f0x1028_64 = ((uint64_t)(uint32_t)v2 << 32) | (uint32_t)(v2 >> 32);
     this->f0x1034_32 = v1->f0x6a8_32;
-    *(uint128_t *)((void *)this + 3840) = 0;
+    *(uint128_t *)(((char *)((void *)this)) + 3840) = 0;
     this->f0x1010_64 = 0;
     this->f0x61_8 = 5;
     this->f0x62_8 = this->f0x62_8 & 0xfd;

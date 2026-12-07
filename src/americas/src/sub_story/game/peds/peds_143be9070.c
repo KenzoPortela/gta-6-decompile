@@ -206,8 +206,8 @@ int32_t sub_143be9280(struct s_143be9280_0 *a1, void *a2, struct s_1400d0320_1 *
     v16 = (void *)sub_144febb80(local_8b8);
     local_de8 = v14;
     local_dd8 = v15;
-    sub_1451ae4b0(v16, &local_dd8, &local_de8, 0);
-    sub_1400d0320(local_8b8, a1->f0x8_64 & 0xfffffffffffffff0, 0, 0);
+    ((void (*)(FD_ANYARGS))sub_1451ae4b0)(v16, &local_dd8, &local_de8, 0);
+    ((void (*)(FD_ANYARGS))sub_1400d0320)(local_8b8, a1->f0x8_64 & 0xfffffffffffffff0, 0, 0);
     sub_1400d0320(local_8b8, a3, 0);
     *(uint64_u *)&local_890[1096] = 0x4000004;
     *(uint64_u *)local_da8 = 0;

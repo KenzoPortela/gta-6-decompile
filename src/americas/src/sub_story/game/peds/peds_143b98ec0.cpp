@@ -19,7 +19,7 @@ int8_t class_146534f10::vf2(struct s_140567160_44 *a2)
         v5 = 0;
     } else {
         v6 = (void *)this->f0x10_64;
-        v5 = *(uint8_t *)(v6 + (uint32_t)v4);
+        v5 = *(uint8_t *)(((char *)(v6)) + (uint32_t)v4);
     }
     return v5;
 }

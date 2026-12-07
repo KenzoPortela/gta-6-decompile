@@ -19,6 +19,6 @@ struct class_1465ca5b0 *class_1465ca5b0::ctor(struct class_1465ca730 *a2)
 {
     this->f0x8_64 = (uint64_t)a2;
     this->f0x10_8 = 0;
-    this->vt = (void *)&g_1465ca5b0;
+    this->vt = ((struct class_1465ca5b0_vtbl *)((void *)&g_1465ca5b0));
     return this;
 }

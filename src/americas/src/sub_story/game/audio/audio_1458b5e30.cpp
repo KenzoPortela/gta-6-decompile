@@ -27,13 +27,13 @@ uint64_t class_1465ccda0::vf1(void *a2)
 struct class_1465ccdf0 *class_1465ccdf0::ctor(struct class_1465ccda0 *a2, void *a3)
 {
     ((struct class_14647da00 *)((struct class_14647da00 *)this))->ctor(a2, a3);
-    this->vt = (void *)&g_1465ccdf0;
+    this->vt = ((struct class_1465ccdf0_vtbl *)((void *)&g_1465ccdf0));
     this->f0x18_64 = (uint64_t)&g_146477e28;
-    *(uint128_u *)((void *)this + 48) = 0;
-    *(uint128_u *)((void *)this + 60) = 0;
+    *(uint128_u *)(((char *)((void *)this)) + 48) = 0;
+    *(uint128_u *)(((char *)((void *)this)) + 60) = 0;
     this->f0x4c_8 = this->f0x4c_8 & 0xfc;
-    sub_14528eee0((void *)this + 80);
-    sub_1408e4be0((void *)this + 104);
-    sub_1408e4be0((void *)this + 128);
+    sub_14528eee0(((struct s_1401bd0b0_0 *)(((char *)((void *)this)) + 80)));
+    sub_1408e4be0(((struct class_1465b4690 *)(((char *)((void *)this)) + 104)));
+    sub_1408e4be0(((struct class_1465b4690 *)(((char *)((void *)this)) + 128)));
     return this;
 }

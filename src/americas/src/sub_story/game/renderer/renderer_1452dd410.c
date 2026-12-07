@@ -22,7 +22,7 @@ int32_t sub_1452dd410(struct s_1452dd410_0 *a1, void *a2)
         v5 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)v4 << 3));
         v6 = (uint32_t)(((uint64_t)a1 - v5->f0x0_64) / v5->f0x8_32) & 0x1ffff;
         v7 = (((uint32_t)v4 & 0x1f) << 17) | v6 | ((*(uint32_u *)(v5->f0x28_64 + ((uint64_t)v6 << 2)) << 5) & 0xffc00000);
-        *(uint32_u *)a2 = (uint16_t)sub_1404f4be0(v7, 0);
+        *(uint32_u *)a2 = (uint16_t)((int16_t (*)(FD_ANYARGS))sub_1404f4be0)(v7, 0);
         v2 = v3->f0x360_32;
     }
     return ((v2 << 4) & 0x1ffff0) | ((uint32_t)a1->f0x30_8 & 0xf);

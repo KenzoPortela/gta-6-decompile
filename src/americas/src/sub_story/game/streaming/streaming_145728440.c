@@ -48,7 +48,7 @@ int32_t sub_145728440(struct class_1461d81c0 *a1, uint32_t a2, uint128_t a3)
         v2 = VCALL(v4, 6)(v4);
     }
     sub_14544b920(&local_3d8, 0xd90a1131, v2, 1);
-    v5 = sub_1409a4b60(sub_140007d70(a1->f0x40_64, 49), local_3e8);
+    v5 = sub_1409a4b60(((uint64_t (*)(FD_ANYARGS))sub_140007d70)(a1->f0x40_64, 49), local_3e8);
     v6 = sub_140fdbd80(sub_140007d70(a1->f0x40_64));
     if ((*(uint8_t *)&local_3e8[12] & 1) != 0) {
         v7 = 0;

@@ -16,10 +16,10 @@ struct class_14665e680 *class_14665e680::ctor(struct s_140001550_33 *a2)
     uint32_t local_14;
 
     ((struct class_1463fa7c0 *)((struct class_1463fa7c0 *)this))->ctor();
-    this->vt = (void *)&g_14665e680;
-    *(uint128_u *)((void *)this + 256) = 0;
+    this->vt = ((struct class_14665e680_vtbl *)((void *)&g_14665e680));
+    *(uint128_u *)(((char *)((void *)this)) + 256) = 0;
     this->f0x110_8 = 0;
-    *(uint128_u *)((void *)this + 280) = 0;
+    *(uint128_u *)(((char *)((void *)this)) + 280) = 0;
     this->f0x128_32 = 0;
     sub_140019da0(a2->f0x4_32, &local_14);
     v1 = local_14;

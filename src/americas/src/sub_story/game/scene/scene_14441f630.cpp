@@ -28,7 +28,7 @@ uint64_t class_146607970::vf4(struct s_14004dc20_0 *a2)
         v2 = 0;
         return (v2 & 0xffffffffffffff00) | ((uint8_t)v2 & 1);
     }
-    sub_141083180(v3->f0x8_64, local_18, (void *)v3 + 5264, v3->f0x1318_32,   &v4);
+    ((void (*)(FD_ANYARGS))sub_141083180)(v3->f0x8_64, local_18, ((char *)((void *)v3)) + 5264, v3->f0x1318_32,   &v4);
     v5 = *(float_u *)&local_18[4];
     v6 = this->f0x1d_8;
     if (this->f0x1c_8 == 1) {

@@ -42,7 +42,7 @@ void sub_14575a260(uint32_t a1, uint32_t a2, uint32_t a3, uint32_t a4)
     v1 = (struct s_14575a260_32 *)sub_141adcc20("TAA2", 0);
     *(ptr_u *)&g_147b993c8 = v1;
     *(uint8_t *)&g_147b993d0 = (uint8_t)sub_144f28cd0(v1->f0xc80_64, v1->f0xcf8_16, 0x688111f6);
-    *(uint16_u *)&g_147b993d2 = (uint16_t)sub_1408e8930(0x64032223, 0, 246);
+    *(uint16_u *)&g_147b993d2 = (uint16_t)((int32_t (*)(FD_ANYARGS))sub_1408e8930)(0x64032223, 0, 246);
     v2 = sub_1408e8930(0x1fca0405, 0);
     v3 = (__clobbered_rdx & 0xffffffffffffff00) | 1;
     *(uint16_u *)&g_147b993d4 = v2;

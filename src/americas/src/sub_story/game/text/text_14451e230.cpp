@@ -12,5 +12,5 @@ void class_146625e30::vf4()
     if (v1 == NULL) {
         return;
     }
-    sub_1401272f0(v1 + 16, 0); return;
+    ((uint64_t (*)(FD_ANYARGS))sub_1401272f0)(((char *)(v1)) + 16, 0); return;
 }

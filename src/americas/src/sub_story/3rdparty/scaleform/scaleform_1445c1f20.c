@@ -75,7 +75,7 @@ uint64_t sub_1445c1ff0(struct s_1445d63b0_0 *a1, uint64_t a2)
 
     v1 = (uint8_t)a2 | 0x30;
     v2 = (uint8_t)a2 < 10 ? (uint32_t)v1 : (uint32_t)(uint8_t)(a2 + 55);
-    return sub_1445d63b0(a1, v2, v1);
+    return ((void * (*)(FD_ANYARGS))sub_1445d63b0)(a1, v2, v1);
 }
 
 void sub_1445c2010(uint64_t a1, int64_t a2, struct s_1445d63b0_0 *a3)

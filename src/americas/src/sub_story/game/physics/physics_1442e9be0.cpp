@@ -31,10 +31,10 @@ int8_t class_1465caf50::vf4(struct s_14002dec0_36 *a2)
                 v6 = (uint64_t)v4 << 3;
                 v7 = 0;
                 do {
-                    v8 = *(ptr_u *)(v5 + v7);
+                    v8 = *(ptr_u *)(((char *)(v5)) + v7);
                     if (v8 != NULL) {
                         if (((uint8_t (*)(FD_ANYARGS))VCALL(v8, 0))(v8, 0x29432610)   != 0) {
-                            v9 = sub_142bf4660(v8 + 32);
+                            v9 = sub_142bf4660(((struct s_140e77940_0 *)(((char *)(v8)) + 32)));
                             return (uint8_t)v9 == this->f0x10_8;
                         }
                     }
@@ -59,10 +59,10 @@ int8_t class_1465caf50::vf4(struct s_14002dec0_36 *a2)
             v14 = (uint64_t)v12 << 3;
             v15 = 0;
             do {
-                v8 = *(ptr_u *)(v13 + v15);
+                v8 = *(ptr_u *)(((char *)(v13)) + v15);
                 if (v8 != NULL) {
                     if (((uint8_t (*)(FD_ANYARGS))VCALL(v8, 0))(v8, 0x29432610)   != 0) {
-                        v9 = sub_142bf4660(v8 + 32);
+                        v9 = sub_142bf4660(((struct s_140e77940_0 *)(((char *)(v8)) + 32)));
                         return (uint8_t)v9 == this->f0x10_8;
                     }
                 }

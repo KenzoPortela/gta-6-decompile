@@ -8,7 +8,7 @@
 
 struct s_1400feec0_32 *class_146675ab0::vf3(struct s_1400feec0_32 *a2, struct s_1402b8c50_32 *a3, uint64_t a4)
 {
-    sub_14478acb0(this->f0x2c_32, this->f0x30_64, a2, a3, a4);
+    sub_14478acb0(this->f0x2c_32, ((struct s_1405b6780_0 *)(this->f0x30_64)), a2, a3, a4);
     return a2;
 }
 
@@ -36,7 +36,7 @@ void sub_14478acb0(uint32_t a1, struct s_14478acb0_1 *a2, struct s_14478acb0_2 *
         if (v5 == 20) {
             return;
         }
-        a2 = (void *)a2 + 20;
+        a2 = ((struct s_1405b6780_0 *)(((char *)((void *)a2)) + 20));
         v5 = v5 - 20;
     }
     a3->f0x0_8 = a2->f0x10_8;

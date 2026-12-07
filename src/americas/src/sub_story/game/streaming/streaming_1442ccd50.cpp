@@ -15,5 +15,5 @@ int8_t class_1465cd060::vf9(struct s_1401a3360_32 *a2, uint64_t a3, struct s_140
     if (v1 > 2) {
         return v1;
     }
-    return sub_1402b5680(a2, *(uint32_u *)((void *)this + ((uint64_t)v1 << 2) + 8));
+    return sub_1402b5680(a2, *(uint32_u *)(((char *)((void *)this)) + ((uint64_t)v1 << 2) + 8));
 }

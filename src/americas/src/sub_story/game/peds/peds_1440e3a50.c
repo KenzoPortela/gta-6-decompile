@@ -17,7 +17,7 @@ int8_t sub_1440e3a50(struct s_1440e3a50_0 *a1, float a2)
     rax = (struct s_1440e3a50_32 *)sub_1454f3a40(a1->f0x9c_32);
     if (rax != NULL && (int8_t)rax->f0x24_8 <= -1) {
         v1 = rax->f0x4_f32 - a2;
-        sub_1420c6500(a1,   &rax,   &v2);
+        ((void (*)(FD_ANYARGS))sub_1420c6500)(a1,   &rax,   &v2);
         if (v1 > as_f32((uint32_t)v2) + 0.7f) {
             return 0;
         }

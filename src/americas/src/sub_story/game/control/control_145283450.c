@@ -14,7 +14,7 @@ void sub_145283450(struct s_145283450_0 *a1, void *a2, uint64_t a3)
     if ((a1->f0x11_8 & 1) != 0) {
         v1 = a1->f0x0_64;
         if (v1 != 0) {
-            sub_144d9c130(v1,   &rax);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v1,   &rax);
         }
         a1->f0x0_64 = 0;
         a3 = (uint32_t)a3;

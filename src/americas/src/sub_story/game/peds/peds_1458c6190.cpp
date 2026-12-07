@@ -45,9 +45,9 @@ uint64_t class_14621a440__vf86(uint64_t a1, struct s_1458c6190_1 *a2)
             }
         }
         local_dc = 0;
-        local_d8 = *(uint128_t *)((void *)a2 + 112);
+        local_d8 = *(uint128_t *)(((char *)((void *)a2)) + 112);
         sub_144dc3790(&local_d8, local_c8);
-        v4 = sub_145362640(local_c8, &local_dc);
+        v4 = sub_145362640(((struct s_1400044d0_16 *)(local_c8)), &local_dc);
         v5 = ((uint8_t)v4 ^ 1) | !(as_f32(local_dc) > 0.75f);
         if ((uint8_t)sub_141bdf940(a2) != 0 || v5 == 0) {
             if ((v5 & (uint8_t)sub_1458c63c0(a2)) != 0) {
@@ -85,18 +85,18 @@ uint64_t class_14621a440__vf86(uint64_t a1, struct s_1458c6190_1 *a2)
                         if (v11 == 0) goto L_1458c6384;
                         goto L_1458c6368;
                     }
-                } else if (*(uint32_u *)(sub_1453a7e30(v7, 0) + 96) == 4) {
+                } else if (*(uint32_u *)(((char *)(sub_1453a7e30(v7, 0))) + 96) == 4) {
                     return 268;
                 }
-                if (*(int32_u *)(sub_1453a7e30(v7, 0) + 96) > 2) {
+                if (*(int32_u *)(((char *)(sub_1453a7e30(v7, 0))) + 96) > 2) {
                     return 267;
                 }
             L_1458c6368:
-                if (*(int32_u *)(sub_1453a7e30(v7, 0) + 96) > 0) {
+                if (*(int32_u *)(((char *)(sub_1453a7e30(v7, 0))) + 96) > 0) {
                     return 264;
                 }
             L_1458c6384:
-                if (*(int32_u *)(sub_1453a7e30(v7, 0) + 108) > 0) {
+                if (*(int32_u *)(((char *)(sub_1453a7e30(v7, 0))) + 108) > 0) {
                     v2 = 265;
                 } else {
                     v2 = (uint64_t)((v7->f0xa8_8 & 0x20) == 0) * 3 + 266;
@@ -146,7 +146,7 @@ int32_t sub_1458c63f0(uint32_t a1)
     if ((int32_t)v3->f0x6c_32 > 0 || (v1->f0xa8_8 & 0x20) != 0) {
         return rdi;
     }
-    if (*(int32_u *)(sub_1453a7e30(v1, 0) + 108) > 2) {
+    if (*(int32_u *)(((char *)(sub_1453a7e30(v1, 0))) + 108) > 2) {
         return rdi;
     }
     rdi = 0;

@@ -19,7 +19,7 @@ int32_t class_1465a34e0::vf6()
         v5 = v4 << 6;
         do {
             v1 = sub_14408cf80(v3, (uint32_t)v1);
-            v3 = v3 + 64;
+            v3 = ((char *)(v3)) + 64;
             v5 = v5 - 64;
         } while (v5 != 0);
     }

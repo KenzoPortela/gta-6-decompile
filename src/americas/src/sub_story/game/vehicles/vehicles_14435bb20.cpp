@@ -18,7 +18,7 @@ struct class_1465ead20 *class_1465ead20::vf3()
     if (v1 == NULL) {
         return v1;
     }
-    v1->vt = (void *)&g_1465ead20;
+    v1->vt = ((struct class_1465ead20_vtbl *)((void *)&g_1465ead20));
     v1->f0x8_64 = 0;
     v1->f0x10_32 = 0;
     v2 = this->f0x10_16;
@@ -45,13 +45,13 @@ struct class_1465ead20 *class_1465ead20::vf3()
     } while (v3 != v6);
     v1->f0x8_64 = v4;
     v8 = (void *)this->f0x8_64;
-    v9 = v8 + (uint64_t)v2 * 24;
+    v9 = ((char *)(v8)) + (uint64_t)v2 * 24;
     v10 = 0;
     do {
-        v11 = v8 + v10;
+        v11 = ((char *)(v8)) + v10;
         v12 = (void *)(v4 + v10);
         *(uint64_u *)v12 = *(uint64_u *)v11;
-        *(uint128_u *)(v12 + 8) = *(uint128_u *)(v11 + 8);
+        *(uint128_u *)(((char *)(v12)) + 8) = *(uint128_u *)(((char *)(v11)) + 8);
         v10 = v10 + 24;
     } while ((uint64_t)v11 + 24 != (uint64_t)v9);
     return v1;

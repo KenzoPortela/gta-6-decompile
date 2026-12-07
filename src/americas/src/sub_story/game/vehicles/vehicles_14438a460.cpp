@@ -24,7 +24,7 @@ int8_t class_1465ea340::vf28(void *a2, struct s_1400f5270_32 *a3)
 
     local_d8 = 0;
     v1 = *(uint32_u *)sub_144e46d50(a3);
-    sub_1452a16c0(this, local_78, v1);
+    sub_1452a16c0(((struct class_1465e71e0 *)(this)), local_78, v1);
     v2 = *(uint128_t *)&local_78[16];
     v3 = *(uint128_t *)local_78;
     v4 = *(uint128_t *)&local_78[32];
@@ -34,11 +34,11 @@ int8_t class_1465ea340::vf28(void *a2, struct s_1400f5270_32 *a3)
     v8 = (uint32_t)v5;
     v9 = v_fmuladd32x4(v_shuffle32x4(v_shuffle32x4(v3, v4, 2, 6, 3, 7), v_shuffle32x4(v2, 0, 2, 6, 3, 7), 0, 4, 1, 5), v_shuffle32x4(v5, v5, 2, 2, 6, 6), v_fmuladd32x4(v_shuffle32x4(v6, v7, 2, 6, 3, 7), v_shuffle32x4(v5, v5, 1, 1, 5, 5), v_fmul32x4(v_shuffle32x4(v6, v7, 0, 4, 1, 5), v_shuffle32x4(v8, v8, 0, 0, 0, 0))));
     local_a8 = v9;
-    if ((uint8_t)sub_144375b10(&local_d8, this->f0x30_64, &local_a8) == 0) {
+    if ((uint8_t)sub_144375b10(((struct s_140001550_33 *)(&local_d8)), ((struct s_140025f40_1 *)(this->f0x30_64)), &local_a8) == 0) {
         local_b8 = v9;
-        sub_144375c00(local_98, &local_d8, this->f0x30_64, &local_b8);
+        sub_144375c00(local_98, ((struct s_140001550_33 *)(&local_d8)), this->f0x30_64, &local_b8);
     }
-    v10 = sub_144375970(local_c8, this->f0x30_64, &local_d8);
+    v10 = sub_144375970(local_c8, ((void *)(this->f0x30_64)), &local_d8);
     sub_144e469e0(a3, local_c8);
     return v10;
 }

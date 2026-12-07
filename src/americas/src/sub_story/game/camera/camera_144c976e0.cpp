@@ -11,7 +11,7 @@ uint64_t class_14670bff0::vf37()
     struct s_144c976e0_32 *v2;
     uint64_t local_10;
 
-    v1 = sub_145227d00((void *)this + 80, &local_10);
+    v1 = sub_145227d00(((struct s_1403805c0_0 *)(((char *)((void *)this)) + 80)), &local_10);
     v2 = (struct s_144c976e0_32 *)local_10;
     if (v2 != NULL) {
         v1 = VCALL(v2, 18)(v2);

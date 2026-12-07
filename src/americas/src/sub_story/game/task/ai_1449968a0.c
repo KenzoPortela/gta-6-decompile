@@ -57,7 +57,7 @@ void sub_1449968a0(struct class_1466a6a90 *a1, struct s_1449968a0_1 *a2)
             *(uint32_u *)local_98 = v6;
             *(uint32_u *)&local_98[4] = 5000;
             *(uint8_t *)&local_98[8] = 0;
-            v7 = (struct s_1449968a0_33 *)sub_140379cb0(local_98, 0, (uint8_t)v6);
+            v7 = (struct s_1449968a0_33 *)((void * (*)(FD_ANYARGS))sub_140379cb0)(local_98, 0, (uint8_t)v6);
             if (((v7 == NULL) | (uint8_t)sub_141157e30(v4, v7)) == 0) {
                 VCALL(v7, 0)(v7, 1);
             }

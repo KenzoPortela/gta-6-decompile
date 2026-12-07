@@ -17,7 +17,7 @@ void sub_144ee9ae0(struct s_144ee9ae0_0 *a1, void *a2, uint32_t a3, uint8_t a4, 
     a1->f0x8_32 = a3;
     v2 = v1 == 0;
     a1->f0xc_32 = a3 / (v1 + v2);
-    sub_144ee9b80(a1, __noarg);
+    ((uint64_t (*)(FD_ANYARGS))sub_144ee9b80)(a1, __noarg);
     if (a1->f0x30_32 < v1) {
         sub_1456a3d00((void *)a1 + 48, v1);
     } else if (v2) {

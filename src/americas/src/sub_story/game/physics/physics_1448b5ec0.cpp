@@ -33,7 +33,7 @@ struct s_1448afe00_1 *class_1466783e0::vf5(struct s_14005c400_0 *a2)
     if (v1 == NULL) {
         return v1;
     }
-    return sub_1448afe00(a2, v1, (void *)this + 80);
+    return ((struct s_1448afe00_1 *)(sub_1448afe00(a2, v1, ((char *)((void *)this)) + 80)));
 }
 
 void class_1466783e0::vf13()
@@ -54,7 +54,7 @@ void class_1466783e0::vf13()
     v2 = (struct s_1448b5f10_32 *)this->f0x38_64;
     v3 = (struct s_1448b5f10_33 *)v2->f0x98_64;
     v4 = (struct s_1448b5f10_34 *)v3->f0x80_64;
-    v5 = *(uint64_u *)(sub_144e29fc0(v4) + 24);
+    v5 = *(uint64_u *)(((char *)(sub_144e29fc0(v4))) + 24);
     v6 = (struct s_1447adaf0_3 *)class_146354540__vf1((struct class_146354540 *)v2);
     v7 = (struct s_144e2ac90_0 *)v3->f0xa8_64;
     if (v4 == NULL) {
@@ -64,7 +64,7 @@ void class_1466783e0::vf13()
     }
     *(uint64_u *)local_40 = v8;
     *(ptr_u *)&local_40[8] = v7;
-    sub_1447adaf0(v7, (void *)this + 80, v1, v6, v5, this->f0x48_64, local_40);
+    sub_1447adaf0(v7, ((char *)((void *)this)) + 80, v1, v6, v5, this->f0x48_64, ((uint64_t)(local_40)));
     return;
 }
 
@@ -88,7 +88,7 @@ struct s_1448b5fb0_1 *sub_1448b5fb0(struct s_1448b5fb0_0 *a1, struct s_1448b5fb0
         }
     }
     a1->f0x40_64 = (uint64_t)a2;
-    return VCALL(a1, 13)(a1, a2);
+    return ((struct s_140202200_35 *)(VCALL(a1, 13)(a1, a2)));
 }
 
 struct s_1448b6010_1 *sub_1448b6010(struct s_1448b6010_0 *a1, struct s_1448b6010_1 *a2)
@@ -111,7 +111,7 @@ struct s_1448b6010_1 *sub_1448b6010(struct s_1448b6010_0 *a1, struct s_1448b6010
         }
     }
     a1->f0x48_64 = (uint64_t)a2;
-    return VCALL(a1, 13)(a1, a2);
+    return ((struct s_140004ce0_1 *)(VCALL(a1, 13)(a1, a2)));
 }
 
 void class_1466783e0::ctor_2()
@@ -120,9 +120,9 @@ void class_1466783e0::ctor_2()
     uint32_t v2, v4;
     struct s_1448b6070_33 *v3;
 
-    this->vt = (void *)&g_1466783e0;
+    this->vt = ((struct class_1466783e0_vtbl *)((void *)&g_1466783e0));
     this->vf1();
-    sub_144e2aa90((void *)this + 80);
+    sub_144e2aa90(((char *)((void *)this)) + 80);
     v1 = (struct s_1448b6070_32 *)this->f0x48_64;
     if (v1 != NULL) {
         v2 = atomic_add32((uint64_t)&v1->f0x8_32, 0xffffffff);

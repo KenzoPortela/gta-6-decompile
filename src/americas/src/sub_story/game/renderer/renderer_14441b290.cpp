@@ -28,14 +28,14 @@ int8_t class_1466098f0::vf4(struct s_14004dc20_0 *a2)
     v2 = this->f0x14_32;
     v3 = v1->f0x9c_32;
     if (v2 < 1) {
-        v4 = (struct s_14441b290_34 *)sub_1450da490(v3, 28);
+        v4 = (struct s_14441b290_34 *)((void * (*)(FD_ANYARGS))sub_1450da490)(v3, 28);
         if (v4 != NULL) {
             if (v4->f0xcb8_8 != 1) {
                 return 1;
             }
         }
     } else {
-        v5 = (struct s_14441b290_33 *)sub_140c39410(v3, 28);
+        v5 = (struct s_14441b290_33 *)((uint64_t (*)(FD_ANYARGS))sub_140c39410)(v3, 28);
         if (v5 != NULL) {
             v6 = 1;
             if ((int32_t)v5->f0x200_32 >= v2) {

@@ -62,7 +62,7 @@ L_b3:
         if (v13 != NULL) {
             sub_144f7b6b0(v13, 1);
         }
-        sub_144f7b570(a1, 0,   &v14);
+        ((int8_t (*)(FD_ANYARGS))sub_144f7b570)(a1, 0,   &v14);
         sub_144f97680(a1, v14); return;
     }
     return;

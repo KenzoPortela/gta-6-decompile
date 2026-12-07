@@ -18,7 +18,7 @@ uint64_t sub_145265e20(struct s_145265e20_0 *a1, uint64_t a2)
     if (v1 != (uint64_t)sub_145265e40) {
         return ((fn_t)v1)(v2, a2, sub_145265e40);
     }
-    return sub_145265e40(v2, a2, sub_145265e40);
+    return ((uint64_t)(((__regs_t (*)(FD_ANYARGS))sub_145265e40)(v2, a2, sub_145265e40)).reg[0]);
 }
 
 __regs_t sub_145265e40(struct s_145265e40_0 *a1, uint64_t a2)
@@ -34,11 +34,11 @@ __regs_t sub_145265e40(struct s_145265e40_0 *a1, uint64_t a2)
     if ((uint64_t)v2 != a2) {
         return __regs(  (uint64_t)v2,   xmm0);
     }
-    v2 = (struct s_145265e40_32 *)sub_145265ed0(v1,   &xmm0);
+    v2 = (struct s_145265e40_32 *)((void * (*)(FD_ANYARGS))sub_145265ed0)(v1,   &xmm0);
     if (v2 != NULL) {
         v3 = sub_145265ec0(v2->f0x70_8);
         if ((uint8_t)v3 != 0) {
-            sub_144f280c0(v2,   &v2,   &xmm0);
+            ((void (*)(FD_ANYARGS))sub_144f280c0)(v2,   &v2,   &xmm0);
         } else {
             v2 = (struct s_145265e40_32 *)v3;
         }

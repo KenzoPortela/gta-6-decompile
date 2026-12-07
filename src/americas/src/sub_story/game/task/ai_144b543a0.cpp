@@ -16,21 +16,21 @@ struct class_1466d96a0 *class_1466d96a0::ctor(struct s_1400016d0_33 *a2, uint8_t
     uint64_t v1, v2;
 
     ((struct class_1463fa7c0 *)((struct class_1463fa7c0 *)this))->ctor();
-    this->vt = (void *)&g_1466d96a0;
+    this->vt = ((struct class_1466d96a0_vtbl *)((void *)&g_1466d96a0));
     this->f0x100_64 = 0xffffffff00000000;
     this->f0x108_32 = 0xbf800000;
     this->f0x110_64 = (uint64_t)a2;
     if (a2 != NULL) {
-        sub_1450caf90(a2, (void *)this + 272);
+        sub_1450caf90(a2, ((char *)((void *)this)) + 272);
     }
-    *(uint128_t *)((void *)this + 288) = 0;
+    *(uint128_t *)(((char *)((void *)this)) + 288) = 0;
     this->f0x12d_64 = 0;
     this->f0x138_64 = 0x3f00000000000000;
     this->f0x140_64 = 0;
-    *(uint128_t *)((void *)this + 336) = 0;
+    *(uint128_t *)(((char *)((void *)this)) + 336) = 0;
     this->f0x160_32 = 0;
     this->f0x190_16 = 0;
-    *(v256_u *)((void *)this + 368) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)this)) + 368) = v256(0, 0, 0, 0);
     this->f0x192_8 = 1;
     this->f0x193_8 = a3;
     ((struct class_1461bf888 *)((struct class_1461bf888 *)((uint64_t)this + 440)))->ctor_5();

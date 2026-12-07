@@ -9,6 +9,6 @@ double sub_1445d1440(struct s_140eacef0_0 *a1)
 {
     uint128_t v1;
 
-    sub_140eacef0(a1,   &v1);
+    ((void (*)(FD_ANYARGS))sub_140eacef0)(a1,   &v1);
     return (double)(as_f32((uint32_t)v1) * 0.05f);
 }

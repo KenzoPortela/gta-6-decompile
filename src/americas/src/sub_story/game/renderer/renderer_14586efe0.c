@@ -14,7 +14,7 @@ uint64_t sub_14586efe0(void)
     v2 = sub_14586f030(1);
     v3 = sub_14175c750(0);
     v4 = (uint8_t)v3 | ((uint32_t)(uint8_t)sub_14175c750(1) << 8);
-    return sub_14586f070((uint16_t)((uint8_t)v1 | ((uint32_t)(uint8_t)v2 << 8)), v4);
+    return ((uint64_t (*)(FD_ANYARGS))sub_14586f070)((uint16_t)((uint8_t)v1 | ((uint32_t)(uint8_t)v2 << 8)), v4);
 }
 
 int8_t sub_14586f030(uint8_t a1)

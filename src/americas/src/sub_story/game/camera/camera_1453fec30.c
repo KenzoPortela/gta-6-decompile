@@ -27,7 +27,7 @@ uint64_t sub_1453fec30(struct s_1453fec30_0 *a1, uint8_t a2, uint8_t a3, uint8_t
     if ((v3 | a4) != 0) {
         v4 = v3 ? (uint64_t)0x20000c0 : 128;
     } else {
-        v4 = (uint64_t)((uint32_t)((uint8_t)sub_143be2290(v2, a1, v1, 0x20000c0)   ^ 1) << 6) + 64;
+        v4 = (uint64_t)((uint32_t)((uint8_t)((int8_t (*)(FD_ANYARGS))sub_143be2290)(v2, a1, v1, 0x20000c0)   ^ 1) << 6) + 64;
     }
     return v4;
 }

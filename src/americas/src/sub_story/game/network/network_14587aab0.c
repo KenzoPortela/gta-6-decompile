@@ -20,7 +20,7 @@ void sub_14587aab0(struct class_1463b0070 *a1)
 {
     uint128_t v1;
 
-    sub_141b7ea50(a1,   &v1);
+    ((void (*)(FD_ANYARGS))sub_141b7ea50)(a1,   &v1);
     sub_14587ab00(a1, sub_1412eab00(a1, 1, 1), v1, 1.0f, 0);
     return;
 }

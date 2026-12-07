@@ -29,7 +29,7 @@ int8_t class_146603d70::vf4(struct s_14004dc20_0 *a2)
     if (v3 == -1) {
         v5 = v4->f0x10_32;
         if (v5 >= 0) {
-            if (*(uint64_u *)((void *)v4 + ((int64_t)v5 << 3) + 32) != 0) {
+            if (*(uint64_u *)(((char *)((void *)v4)) + ((int64_t)v5 << 3) + 32) != 0) {
                 return 1;
             }
         }

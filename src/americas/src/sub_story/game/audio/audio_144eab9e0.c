@@ -166,7 +166,7 @@ void sub_144eab9e0(struct s_144eab9e0_0 *a1, struct s_144eab9e0_1 *a2)
             v31 = *(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5232;
             *(ptr_u *)v31 = v30;
         } else {
-            sub_1455db994(128);
+            ((void (*)(FD_ANYARGS))sub_1455db994)(128);
             v32 = (void *)*(uint64_t __seg_gs *)0x58;
             v33 = *(uint8_t *)(*(uint64_u *)(v32 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8);
             v31 = *(uint64_u *)v32 + 5232;

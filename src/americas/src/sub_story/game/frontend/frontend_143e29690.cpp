@@ -11,12 +11,12 @@ struct class_146559860 *class_146559860::vf3()
 
     v1 = (struct class_146559860 *)sub_144f97130(104);
     if (v1 != NULL) {
-        v1->vt = (void *)&g_146559860;
-        v2 = *(v256_u *)((void *)this + 40);
-        v3 = *(v256_u *)((void *)this + 72);
-        *(v256_u *)((void *)v1 + 8) = *(v256_u *)((void *)this + 8);
-        *(v256_u *)((void *)v1 + 40) = v2;
-        *(v256_u *)((void *)v1 + 72) = v3;
+        v1->vt = ((struct class_146559860_vtbl *)((void *)&g_146559860));
+        v2 = *(v256_u *)(((char *)((void *)this)) + 40);
+        v3 = *(v256_u *)(((char *)((void *)this)) + 72);
+        *(v256_u *)(((char *)((void *)v1)) + 8) = *(v256_u *)(((char *)((void *)this)) + 8);
+        *(v256_u *)(((char *)((void *)v1)) + 40) = v2;
+        *(v256_u *)(((char *)((void *)v1)) + 72) = v3;
     }
     return v1;
 }

@@ -109,7 +109,7 @@ int8_t sub_143c2ece0(struct s_143c2ece0_0 *a1, uint32_t a2, void *a3, uint64_t a
         v10 = v9->f0x8_32;
         v11 = (uint32_t)(((uint64_t)v3 - v9->f0x0_64) / v10) & 0x1ffff;
         v12 = (((uint32_t)v8 & 0x1f) << 17) | v11 | ((*(uint32_u *)(v9->f0x28_64 + ((uint64_t)v11 << 2)) << 5) & 0xffc00000);
-        sub_1404f9e40(v4, v12, v12, v10, v5);
+        ((uint64_t (*)(FD_ANYARGS))sub_1404f9e40)(v4, v12, v12, v10, v5);
     }
     if ((uint8_t)sub_14019bff0(v7, a2) == 0) {
         return 0;

@@ -13,7 +13,7 @@ int32_t sub_14580cc10(struct s_14580cc10_0 *a1)
     uint64_t local_10;
 
     v1 = *(uint64_u *)&g_14abce178;
-    v2 = *(ptr_u *)a1->f0x0_64;
+    v2 = ((struct s_14580cc10_32 *)(*(ptr_u *)a1->f0x0_64));
     local_10 = (uint64_t)v2;
     if (v1 <= (uint64_t)v2 && v1 + 0x1fffff >= (uint64_t)v2) {
         v3 = *(uint64_u *)&g_14abce1e8;

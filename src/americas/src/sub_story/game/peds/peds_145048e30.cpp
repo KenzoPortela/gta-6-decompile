@@ -13,7 +13,7 @@ int32_t class_146696f80::vf52(uint32_t a2)
     struct s_145048e30_32 *v4;
     uint32_t local_24;
 
-    if ((uint32_t)sub_144e05fa0(this->f0x8_64) == a2) {
+    if ((uint32_t)sub_144e05fa0(((struct class_146699e40 *)(this->f0x8_64))) == a2) {
         v1 = 25;
     } else {
         v2 = (uint64_t)this->vt->vf26;
@@ -22,11 +22,11 @@ int32_t class_146696f80::vf52(uint32_t a2)
         } else {
             v3 = this->f0x3b30_64;
         }
-        v4 = *(ptr_u *)v3;
+        v4 = ((struct s_145048e30_32 *)(*(ptr_u *)v3));
         this->vf32(&local_24, a2);
-        v5 = sub_140193b50(v4->f0x88_64, v4->f0x90_32, local_24);
+        v5 = sub_140193b50(((void *)(v4->f0x88_64)), v4->f0x90_32, local_24);
         if ((int32_t)v5 >= 0) {
-            return sub_145048ed0(v4->f0x40_64, (uint32_t)v5);
+            return sub_145048ed0(((void *)(v4->f0x40_64)), (uint32_t)v5);
         }
         v1 = 26;
     }
@@ -35,5 +35,5 @@ int32_t class_146696f80::vf52(uint32_t a2)
 
 int32_t sub_145048ed0(void *a1, uint32_t a2)
 {
-    return *(uint32_u *)(a1 + ((uint64_t)a2 << 3));
+    return *(uint32_u *)(((char *)(a1)) + ((uint64_t)a2 << 3));
 }

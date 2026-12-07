@@ -28,8 +28,8 @@ uint64_t class_146386070::vf1(struct s_140080cb0_32 *a2)
         v5 = (uint64_t)(uint32_t)v3 * 0x5cdcfaa7 + (v3 >> 32);
         *(uint64_u *)&g_146df5b88 = v5;
         *(float_u *)&local_158[212] = f32_fma((float)(int32_t)((uint32_t)v5 & 0x7fff), v4, v2);
-        v1 = (struct s_1457ca460_32 *)sub_14130ca10((uint8_t)v5);
-        ((struct class_1466aadb0 *)((struct class_1466aadb0 *)v1))->ctor(local_158, 32, -1.0f, 0xbf800000);
+        v1 = (struct s_1457ca460_32 *)((void * (*)(FD_ANYARGS))sub_14130ca10)((uint8_t)v5);
+        ((struct class_1466aadb0 *)((struct class_1466aadb0 *)v1))->ctor(((struct s_140fdecc0_1 *)(local_158)), 32, -1.0f, 0xbf800000);
         v6 = v1->f0x140_32;
         if ((v6 >> 17) & 1) {
             v7 = v6 & 0xfffdffff;

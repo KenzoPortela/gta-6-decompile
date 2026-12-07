@@ -66,7 +66,7 @@ struct s_1416f5ee0_0 *sub_1457d3560(struct s_1457d3560_0 *a1)
     v1 = a1->f0x4_32;
     if (v1 == a1->f0x0_32) {
         v2 = v1 >> 1;
-        sub_14223fdb0(a1, (v1 > 1 ? v2 : 1) + v1, v2);
+        ((void (*)(FD_ANYARGS))sub_14223fdb0)(a1, (v1 > 1 ? v2 : 1) + v1, v2);
         v3 = a1->f0x4_32;
     } else {
         v3 = v1;
@@ -115,7 +115,7 @@ void sub_1457d35c0(struct s_1457d35c0_0 *a1)
             v9 = v7;
         } else {
             v10 = v7 >> 1;
-            sub_14222f020(v8, (v7 > 1 ? v10 : 1) + v7, (uint8_t)v10);
+            ((void (*)(FD_ANYARGS))sub_14222f020)(v8, (v7 > 1 ? v10 : 1) + v7, (uint8_t)v10);
             v9 = *(uint32_u *)v6;
         }
         v11 = *(ptr_u *)(v3 + 32);

@@ -29,7 +29,7 @@ void sub_1455bab10(struct s_1455bab10_0 *a1, float a2)
         v1 = (struct s_1431f7500_0 *)a1->f0xa0_64;
         if (v1 != NULL) {
             sub_1431f7500(v1);
-            sub_144d9c130(v1, 200);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 200);
         }
         a1->f0xa0_64 = 0;
         a1->f0xb0_32 = 3;

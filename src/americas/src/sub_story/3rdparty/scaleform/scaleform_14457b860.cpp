@@ -49,7 +49,7 @@ int32_t class_146633520::vf7(void *a2, struct s_14457b860_2 *a3)
             *(uint32_u *)v18 = *(uint32_u *)v18 + 1;
             v19 = (uint64_t)v17 + ((v16 >> 6) & 0x3fc) + 1024;
             *(uint32_u *)v19 = *(uint32_u *)v19 + 1;
-            v20 = v17 + ((uint64_t)((v16 >> 16) & 0xff) << 2);
+            v20 = ((char *)(v17)) + ((uint64_t)((v16 >> 16) & 0xff) << 2);
             *(uint32_u *)v20 = *(uint32_u *)v20 + 1;
             v21 = (uint64_t)v17 + ((uint64_t)(v16 >> 24) << 2) + 3072;
             *(uint32_u *)v21 = *(uint32_u *)v21 + 1;

@@ -36,7 +36,7 @@ void sub_144055950(struct s_144055950_0 *a1)
             sub_1403c9020((void *)v6 + 32);
             sub_1403c9020((void *)v6 + 16);
             sub_1403c9020(v6);
-            sub_144d9c130(v6, 48);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v6, 48);
             v5 = a1->f0x10_16;
         }
         v4 = v4 + 1;

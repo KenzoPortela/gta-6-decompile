@@ -27,7 +27,7 @@ void sub_144043e50(struct s_144043e50_0 *a1)
         v5 = *(ptr_u *)(v2 + v4);
         if (v5 != NULL) {
             sub_14402b210(v5);
-            sub_144d9c130(v5, 24);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v5, 24);
         }
         v4 = v4 + 8;
         if (v3 == v4) break;

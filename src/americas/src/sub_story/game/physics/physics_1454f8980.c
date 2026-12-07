@@ -27,45 +27,45 @@ void sub_1454f8980(struct s_141130960_0 *a1, uint8_t a2, uint8_t a3)
     }
     switch ((uint64_t)v1) {
     case 0:
-        sub_141131b40(a1, 88); return;
+        ((uint64_t (*)(FD_ANYARGS))sub_141131b40)(a1, 88); return;
     case 1:
-        sub_141131b10(a1, 88); return;
+        ((void (*)(FD_ANYARGS))sub_141131b10)(a1, 88); return;
     case 2:
-        sub_1448a0f80(a1, 88); return;
+        ((float (*)(FD_ANYARGS))sub_1448a0f80)(a1, 88); return;
     case 3:
-        sub_141131b40(a1, 88); return;
+        ((uint64_t (*)(FD_ANYARGS))sub_141131b40)(a1, 88); return;
     case 4:
-        sub_141130940(a1, 88); return;
+        ((void (*)(FD_ANYARGS))sub_141130940)(a1, 88); return;
     case 5:
-        sub_141130980(a1, 88); return;
+        ((void (*)(FD_ANYARGS))sub_141130980)(a1, 88); return;
     case 6:
-        sub_14489da60(a1, 88); return;
+        ((float (*)(FD_ANYARGS))sub_14489da60)(a1, 88); return;
     case 7:
-        sub_14489e050(a1, 88); return;
+        ((float (*)(FD_ANYARGS))sub_14489e050)(a1, 88); return;
     case 8:
-        sub_141130930(a1, 88);
+        ((void (*)(FD_ANYARGS))sub_141130930)(a1, 88);
         break;
     case 9:
-        sub_14489d150(a1, 88);
+        ((void (*)(FD_ANYARGS))sub_14489d150)(a1, 88);
         break;
     case 10:
-        sub_1448a0de0(a1, 88); return;
+        ((float (*)(FD_ANYARGS))sub_1448a0de0)(a1, 88); return;
     case 11:
-        sub_144897230(a1, 88); return;
+        ((float (*)(FD_ANYARGS))sub_144897230)(a1, 88); return;
     case 12:
-        sub_1411313c0(a1, 88);
+        ((void (*)(FD_ANYARGS))sub_1411313c0)(a1, 88);
         break;
     case 13: case 14: case 16:
         break;
     case 15:
-        sub_14489f1d0(a1, 88); return;
+        ((void (*)(FD_ANYARGS))sub_14489f1d0)(a1, 88); return;
     case 17:
         sub_141131890(a1, a3); return;
     case 18:
-        sub_141131f20(a1, 88);
+        ((void (*)(FD_ANYARGS))sub_141131f20)(a1, 88);
         break;
     case 19:
-        sub_141131010(a1, 88);
+        ((void (*)(FD_ANYARGS))sub_141131010)(a1, 88);
         break;
     case 20:
         sub_141130960(a1, a3); return;

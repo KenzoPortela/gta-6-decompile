@@ -14,7 +14,7 @@ uint64_t class_14652f4a0::vf6()
     uint32_t v2, v4;
     struct s_143b7aab0_33 *v3;
 
-    v1 = (void *)sub_145311e80(this->vt->vf5(this));
+    v1 = (void *)sub_145311e80(((struct s_1401013c0_1 *)(this->vt->vf5(this))));
     if ((uint8_t)(uint64_t)v1 == 0) {
         return (uint64_t)v1;
     }

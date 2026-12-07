@@ -10,5 +10,5 @@
 void sub_144c0f940(uint32_t a1)
 {
     *(uint64_u *)&g_14aad3d10 = sub_141ade3c0();
-    sub_144864d50(*(uint64_u *)((a1 < 32 ? (uint64_t)a1 * 96 + (uint64_t)g_14aa53888 : (uint64_t)&g_14aa4d490) + 40), __noarg); return;
+    ((void (*)(FD_ANYARGS))sub_144864d50)(*(uint64_u *)((a1 < 32 ? (uint64_t)a1 * 96 + (uint64_t)g_14aa53888 : (uint64_t)&g_14aa4d490) + 40), __noarg); return;
 }

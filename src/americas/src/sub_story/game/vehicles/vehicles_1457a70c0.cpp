@@ -11,14 +11,14 @@ void class_146690d00::dtor()
     void *v1;
     uint64_t v2;
 
-    this->vt = (void *)&g_146690d00;
-    v1 = (void *)this->f0x38_64;
+    this->vt = ((struct class_146690d00_vtbl *)((void *)&g_146690d00));
+    v1 = (void *)(*(uint64_u *)((char *)(this) + 0x38));
     if (v1 != NULL) {
         VCALL(v1, 0)(v1, 1);
     }
     v2 = this->f0x40_64;
     if (v2 != 0) {
-        sub_144d9c130(v2, 8);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v2, 8);
     }
     ((struct class_14671b360 *)((struct class_14671b360 *)this))->dtor(); return;
 }

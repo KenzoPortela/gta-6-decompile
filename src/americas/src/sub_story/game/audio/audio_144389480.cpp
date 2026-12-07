@@ -18,7 +18,7 @@ uint64_t class_1465ea0d0::vf29(void *a2, void *a3)
     local_58 = *(uint128_t *)a2;
     sub_144e46d60(&local_48, &local_58);
     local_68 = local_48;
-    v2 = sub_144385f40(this, &local_38, &local_68, v1);
+    v2 = sub_144385f40(((struct s_144385a70_0 *)(this)), &local_38, &local_68, v1);
     *(uint128_t *)a3 = local_38;
     return v2;
 }

@@ -41,7 +41,7 @@ void sub_145438300(void)
             v10 = *(uint32_u *)&g_14a021134;
             if (v10 == *(uint32_u *)&g_14a021130) {
                 v11 = v10 >> 1;
-                sub_142e20500((v10 > 1 ? v11 : 1) + v10, (uint8_t)v11);
+                ((void (*)(FD_ANYARGS))sub_142e20500)((v10 > 1 ? v11 : 1) + v10, (uint8_t)v11);
                 v12 = *(uint32_u *)&g_14a021134;
             } else {
                 v12 = v10;

@@ -10,8 +10,8 @@ int8_t class_146216120::vf109(struct s_1400016d0_33 *a2, struct s_141187ca0_2 *a
 {
     uint64_t v1;
 
-    sub_141187ca0(this, a2, a3);
-    v1 = sub_1458dcd60(this->f0x10_32, this->f0xb0_64);
+    sub_141187ca0(((struct class_146209880 *)(this)), a2, a3);
+    v1 = sub_1458dcd60(this->f0x10_32, ((struct s_1458dcd60_1 *)(this->f0xb0_64)));
     if ((uint8_t)v1 != 0) {
         a3->f0xbe_8 = 1;
     }

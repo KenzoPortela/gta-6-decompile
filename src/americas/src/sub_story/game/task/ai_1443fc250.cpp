@@ -19,14 +19,14 @@ uint64_t class_1466179d0::vf4(void *a2)
     }
     v1 = this->f0x18_32;
     if (v1 != 0) {
-        v2 = sub_140a0f4b0(v1);
+        v2 = ((uint64_t)(sub_140a0f4b0(v1)));
         if (v2 == 0) {
             return (v2 & 0xffffffffffffff00) | this->f0x1c_8;
         }
         local_130 = v2;
         memcpy(local_128, a2, 264);
-        ((struct class_1465ba800 *)((struct class_1465ba800 *)local_128))->vf6(&local_130);
-        v3 = sub_14519fae0(this->f0x10_64, local_128);
+        ((struct class_1465ba800 *)((struct class_1465ba800 *)local_128))->vf6(((uint64_t)(&local_130)));
+        v3 = sub_14519fae0(((struct class_146600350 *)(this->f0x10_64)), ((struct s_1400704c0_1 *)(local_128)));
         return v3;
     }
     return 0;

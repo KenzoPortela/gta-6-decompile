@@ -160,7 +160,7 @@ int8_t sub_1449b87d0(uint32_t a1)
     if (v1 == NULL) {
         v2 = __clobbered_rcx;
     } else {
-        sub_144dd13d0(v1->f0x8_64,   &v3);
+        ((struct s_144dd13d0_16 * (*)(FD_ANYARGS))sub_144dd13d0)(v1->f0x8_64,   &v3);
         v2 = as_f32((uint32_t)v3) > 6000.0f;
     }
     return (v1 != NULL) & v2;

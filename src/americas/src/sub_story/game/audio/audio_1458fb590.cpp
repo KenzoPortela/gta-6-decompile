@@ -34,8 +34,8 @@ int8_t class_1463d8f90::vf7()
         v2 = 0;
         v3 = (rbx & 0xffffffffffffff00) | 1;
         do {
-            v4 = *(ptr_u *)&g_14ab5d090;
-            v3 = (v3 & 0xffffffffffffff00) | ((uint8_t)v3 & (uint8_t)sub_140b17100(v4->f0x4_32, v4->f0x8_64, *(uint32_u *)(this->f0x70_64 + (v2 << 2))));
+            v4 = ((struct s_1400095e0_32 *)(*(ptr_u *)&g_14ab5d090));
+            v3 = (v3 & 0xffffffffffffff00) | ((uint8_t)v3 & (uint8_t)sub_140b17100(v4->f0x4_32, ((void *)(v4->f0x8_64)), *(uint32_u *)(this->f0x70_64 + (v2 << 2))));
             v2 = v2 + 1;
         } while (v1 != v2);
         v5 = v3;
@@ -56,9 +56,9 @@ int8_t class_1463d8f90::vf7()
         v12 = *(ptr_u *)&g_14ab3ce78;
         v13 = v11;
         while (v13 != -1) {
-            v14 = v12 + (uint64_t)v13 * 12;
+            v14 = ((char *)(v12)) + (uint64_t)v13 * 12;
             if (*(uint32_u *)v14 != v10) goto continue_1458fb662;
-            v15 = *(uint32_u *)(v14 + 4);
+            v15 = *(uint32_u *)(((char *)(v14)) + 4);
             if (v15 == -1) break;
             v16 = v15 & 0x3fffff;
             if (v16 == 0x3fffff) break;
@@ -82,7 +82,7 @@ int8_t class_1463d8f90::vf7()
             v9 = (v9 & 0xffffffffffffff00) | ((uint8_t)v5 & (uint8_t)v19);
             break;
         continue_1458fb662:
-            v21 = *(uint32_u *)(v14 + 8);
+            v21 = *(uint32_u *)(((char *)(v14)) + 8);
             v13 = v21;
         }
         v7 = v7 + 1;

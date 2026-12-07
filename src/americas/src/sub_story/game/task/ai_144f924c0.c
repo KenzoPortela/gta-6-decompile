@@ -1142,7 +1142,7 @@ float sub_144f93ca0(float a1, void *a2)
 
     v1 = a1 * *(float_u *)*(uint64_u *)&g_14926abd0 * *(float_u *)&g_14926aba8;
     v2 = f32_min_x86(v1, (float)(int64_t)(uint64_t)(uint32_t)sub_144f93cf0(a2));
-    sub_144f93e60(  &v3);
+    ((void (*)(FD_ANYARGS))sub_144f93e60)(  &v3);
     return v2 * as_f32((uint32_t)v3);
 }
 
@@ -1259,7 +1259,7 @@ void sub_144f93f00(struct class_1462e68f0 *a1, void *a2, void *a3, void *a4)
     float v5, v6, v7;
     uint128_t local_48;
 
-    class_1462e68f0__vf67(a1, a2,   &v1);
+    ((uint64_t (*)(FD_ANYARGS))class_1462e68f0__vf67)(a1, a2,   &v1);
     sub_144f2b0e0(&local_48);
     v2 = v_fsub32x4(local_48, *(uint128_u *)a2);
     v3 = v_shuffle32x4(v_fmul32x4(v2, v2), 0, 0, 1, 2, 7);

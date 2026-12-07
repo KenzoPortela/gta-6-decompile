@@ -238,7 +238,7 @@ void sub_145203400(struct s_145203400_0 *a1)
                     v49 = (v48->f0xbb0_8 & 4) >> 2;
                 }
                 *(uint8_t *)(v42 + 62) = v49;
-                v50 = sub_144ebbed0(*(uint64_u *)v37, 0);
+                v50 = ((int8_t (*)(FD_ANYARGS))sub_144ebbed0)(*(uint64_u *)v37, 0);
                 *(uint8_t *)(v42 + 63) = v50;
                 if (v29) {
                     v51 = 0;

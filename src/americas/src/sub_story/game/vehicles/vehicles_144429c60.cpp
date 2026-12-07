@@ -30,7 +30,7 @@ int8_t class_146602330::vf4(struct s_14004dc20_0 *a2)
     }
     v4 = 0;
     for (;;) {
-        v5 = *(uint32_u *)((void *)v2 + (v4 << 2) + 848);
+        v5 = *(uint32_u *)(((char *)((void *)v2)) + (v4 << 2) + 848);
         if ((v5 & 0xffff0000) == 0x8e0000) {
             v6 = v5;
             break;

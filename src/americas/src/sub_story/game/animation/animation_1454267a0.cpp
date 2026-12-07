@@ -20,13 +20,13 @@ uint64_t class_14618c640::vf3(uint32_t a2)
         v2 = (struct s_1454267a0_33 *)v1->f0x8_64;
         if (v2 == NULL) break;
         do {
-            v1 = *(ptr_u *)(v2->f0x0_64 + 8);
+            v1 = ((struct s_142225e70_0 *)(*(ptr_u *)(v2->f0x0_64 + 8)));
             if ((void *)v1 != class_14618dec0__vf1) {
                 if ((void *)v1 != class_14618ded0__vf1) {
                     v1 = (struct s_1454267a0_32 *)((fn_t)v1)(v2);
                 } else {
                     v3 = (struct s_1454267a0_34 *)v2->f0x18_64;
-                    for (; v3 != NULL; v3 = v3->f0x10_64) {
+                    for (; v3 != NULL; v3 = ((struct s_1454267a0_34 *)(v3->f0x10_64))) {
                         v4 = *(uint64_u *)(v3->f0x0_64 + 8);
                         if (v4 != (uint64_t)class_14618dec0__vf1) {
                             v1 = (struct s_1454267a0_32 *)((fn_t)v4)(v3);

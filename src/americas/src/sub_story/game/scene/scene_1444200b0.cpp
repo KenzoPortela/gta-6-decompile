@@ -29,7 +29,7 @@ int32_t class_146607250::vf4(struct s_14004dc20_0 *a2)
         return 0;
     }
     sub_1404c8390(v1, local_6c, &local_70);
-    sub_1407bc500(v1,   &v2);
+    ((void (*)(FD_ANYARGS))sub_1407bc500)(v1,   &v2);
     v3 = as_f32(local_70);
     v4 = (struct s_1444200b0_33 *)sub_140c63a70(v1);
     if (v4 == NULL) {
@@ -41,7 +41,7 @@ int32_t class_146607250::vf4(struct s_14004dc20_0 *a2)
     v7 = as_f32((uint32_t)sub_142b84d70(v6, (uint32_t)v5));
     if (v7 >= 0.0f) {
         v8 = f32_max_x86(v3 - as_f32((uint32_t)v2), 0.0f);
-        sub_141fc7c80(v1->f0x9c_32, v6, this->f0x18_32,   &v9);
+        ((void (*)(FD_ANYARGS))sub_141fc7c80)(v1->f0x9c_32, v6, this->f0x18_32,   &v9);
         v10 = this->f0x1c_32;
         v11 = f32_max_x86(f32_fma(v7, v8, -as_f32((uint32_t)v9)), 0.0f);
         v12 = this->f0x20_f32;

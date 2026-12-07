@@ -16,7 +16,7 @@ void sub_1448daf10(void)
         v2 = atomic_add32((uint64_t)&v1->f0x20_32, 0xffffffff);
         if (v2 == 1) {
             sub_14521d280(v1);
-            sub_144d9c130(v1, 72); return;
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 72); return;
         }
     }
     return;

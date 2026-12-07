@@ -29,12 +29,12 @@ int32_t sub_14447e8d0(void *a1, void *a2)
     *(uint32_u *)&local_78[80] = 0;
     *(uint128_t *)local_78 = *(uint128_t *)a1;
     *(uint128_t *)&local_78[16] = *(uint128_t *)a2;
-    sub_1419a1e20(&local_b8, local_78);
+    sub_1419a1e20(&local_b8, ((struct s_1419a1f00_1 *)(local_78)));
     v2 = local_b8;
     if (v2 == 0x1ffff) {
         return 0xffffffff;
     }
-    v3 = *(ptr_u *)&g_149df7ab0;
+    v3 = ((struct s_140001440_34 *)(*(ptr_u *)&g_149df7ab0));
     v4 = v2 & 0x1ffff;
     v5 = *(uint32_u *)(v3->f0x28_64 + ((uint64_t)v4 << 2));
     if ((v5 ^ v2) > 0x1ffff) {

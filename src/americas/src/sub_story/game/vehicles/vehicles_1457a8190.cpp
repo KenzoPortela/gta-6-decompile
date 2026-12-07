@@ -9,15 +9,15 @@
 
 struct class_14671dfa8 *class_14671dfa8::deleting_dtor(uint32_t a2)
 {
-    this->vt = (void *)&g_14671dfa8;
+    this->vt = ((struct class_14671dfa8_vtbl *)((void *)&g_14671dfa8));
     this->f0x38_64 = (uint64_t)&g_14671def8;
-    sub_1416ab650((void *)this + 64);
+    sub_1416ab650(((struct s_140003fc0_0 *)(((char *)((void *)this)) + 64)));
     this->f0x20_64 = (uint64_t)&g_14671def8;
-    sub_1416ab650((void *)this + 40);
+    sub_1416ab650(((struct s_140003fc0_0 *)(((char *)((void *)this)) + 40)));
     this->f0x8_64 = (uint64_t)&g_14671def8;
-    sub_1416ab650((void *)this + 16);
+    sub_1416ab650(((struct s_140003fc0_0 *)(((char *)((void *)this)) + 16)));
     if (a2 != 0) {
-        sub_144d9c130(this, 80);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 80);
     }
     return this;
 }

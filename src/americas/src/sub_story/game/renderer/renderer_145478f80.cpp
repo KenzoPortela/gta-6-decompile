@@ -10,7 +10,7 @@ void sub_145478f80(struct s_145478f80_0 *a1, uint16_t a2)
     uint64_t v1, v2, v3;
     uint8_t local_38[24];
 
-    ((struct class_1465a1bc0 *)((struct class_1465a1bc0 *)local_38))->ctor_4(a1->f0x0_64, a1->f0x68_32);
+    ((struct class_1465a1bc0 *)((struct class_1465a1bc0 *)local_38))->ctor_4(((struct s_1400ebd90_0 *)(a1->f0x0_64)), a1->f0x68_32);
     if (a2 != 0) {
         v1 = (uint32_t)a2 << 4;
         v2 = 0;

@@ -22,7 +22,7 @@ uint64_t sub_1455d5700(void *a1, struct s_1455d5700_1 *a2)
     v3 = a2->f0x4_32;
     if (v3 == a2->f0x0_32) {
         v4 = v3 >> 1;
-        sub_1455350b0(a2, (v3 > 1 ? v4 : 1) + v3, (uint8_t)v4);
+        ((void (*)(FD_ANYARGS))sub_1455350b0)(a2, (v3 > 1 ? v4 : 1) + v3, (uint8_t)v4);
         v5 = a2->f0x4_32;
     } else {
         v5 = v3;

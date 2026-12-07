@@ -13,7 +13,7 @@ uint64_t sub_145638a90(struct s_145638a90_0 *a1, void *a2, struct s_145638a90_2 
     do {
         if ((void *)a3 == a1) goto continue_b6;
         if (a3->f0x18_64 >= 16) {
-            sub_145613720(a3->f0x0_64, 0);
+            ((uint64_t (*)(FD_ANYARGS))sub_145613720)(a3->f0x0_64, 0);
         }
         a3->f0x10_64 = 0;
         a3->f0x18_64 = 15;

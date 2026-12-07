@@ -20,7 +20,7 @@ int32_t sub_14451a380(struct s_14451a380_0 *a1)
         v3 = (struct s_14451a380_32 *)sub_140350170(local_10);
         if (v3 != NULL) {
             if (((uint32_t)28 >> (v3->f0x30_32 & 0x1f)) & 1) {
-                return sub_144e25fa0(v3, 28);
+                return ((int32_t (*)(FD_ANYARGS))sub_144e25fa0)(v3, 28);
             }
         }
     }

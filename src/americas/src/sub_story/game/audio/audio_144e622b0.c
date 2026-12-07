@@ -138,10 +138,10 @@ void sub_144e624d0(struct s_144e624d0_0 *a1, float a2)
         if (v2 != (uint64_t)class_14655f2f0__vf4) {
             v3 = ((fn_t)v2)(v1, class_14655f2f0__vf4);
         } else {
-            v3 = class_14655f2f0__vf4((struct class_14655f2f0 *)v1, 208);
+            v3 = ((float (*)(FD_ANYARGS))class_14655f2f0__vf4)((struct class_14655f2f0 *)v1, 208);
         }
     } else {
-        v3 = class_14655f280__vf4(v1, 16);
+        v3 = ((float (*)(FD_ANYARGS))class_14655f280__vf4)(v1, 16);
     }
     sub_144e62550((void *)a1 + 64, as_f32((uint32_t)v3) * a2, 1); return;
 }

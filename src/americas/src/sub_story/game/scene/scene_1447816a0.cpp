@@ -55,7 +55,7 @@ void class_146678fb0::vf2(struct s_140014c20_0 *a2)
     } else {
         switch ((uint64_t)v2) {
         case 0: case 4:
-            sub_144ea36a0(this); return;
+            sub_144ea36a0(((struct class_146675d60 *)(this))); return;
         case 1:
             this->f0x28_8 = this->f0x28_8 | 4;
             break;

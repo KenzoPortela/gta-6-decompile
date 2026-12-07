@@ -151,7 +151,7 @@ void sub_143e571f0(void)
     v14 = *(uint8_t *)&g_149df735c;
     *(uint8_t *)&local_21c[20] = v13;
     *(uint8_t *)&local_248[43] = v14;
-    v15 = (void *)sub_144e76200(v14);
+    v15 = (void *)((void * (*)(FD_ANYARGS))sub_144e76200)(v14);
     v16 = VCALL(v15, 5)(v15);
     if ((uint8_t)sub_142a20df0(0xe04e86d5) != 0) {
         v17 = (uint8_t)sub_142a20df0(0x95d37e3d);
@@ -304,7 +304,7 @@ L_b40:
             v56 = __clobbered_rax;
         } else {
             sub_144daa2b0(&g_1498d7858);
-            sub_1455db934(&g_1498d7860,   &v56);
+            ((uint64_t (*)(FD_ANYARGS))sub_1455db934)(&g_1498d7860,   &v56);
         }
     } else {
         v56 = (uint32_t)v55;

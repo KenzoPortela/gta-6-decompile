@@ -17,12 +17,12 @@ struct class_1466982c0 *class_1466a23b0__vf1(void)
 
 struct class_14659e650 *class_1466a23b0__vf2(void)
 {
-    return *(ptr_u *)&g_146db6a50;
+    return ((struct class_14659e650 *)(*(ptr_u *)&g_146db6a50));
 }
 
 struct class_1466982c0 *class_1466982c0::ctor()
 {
-    this->vt = (void *)&g_1466982c0;
+    this->vt = ((struct class_1466982c0_vtbl *)((void *)&g_1466982c0));
     this->f0x8_32 = 0;
     return this;
 }

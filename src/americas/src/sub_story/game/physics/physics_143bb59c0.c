@@ -15,8 +15,8 @@ void sub_143bb59c0(struct s_143bb59c0_0 *a1)
 
     v1 = sub_145049640(a1->f0x9c_32) + 16;
     *(uint64_u *)v1 = *(uint64_u *)v1 & 0xd7ffe3ff7f7fffff;
-    sub_14062de50(a1,   &v2);
-    sub_142b829c0(a1,   &v3);
+    ((void * (*)(FD_ANYARGS))sub_14062de50)(a1,   &v2);
+    ((void (*)(FD_ANYARGS))sub_142b829c0)(a1,   &v3);
     if (as_f32((uint32_t)v3) > as_f32((uint32_t)v2)) {
         sub_14191d9b0(a1, v3, 0);
     }

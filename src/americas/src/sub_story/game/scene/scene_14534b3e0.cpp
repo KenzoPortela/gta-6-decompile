@@ -16,7 +16,7 @@ void *class_146197250::vf23()
         v2 = this->f0x4a_8 - 1;
         if (v2 <= 3) {
             v3 = v1 & 0x1ffff;
-            v4 = *(ptr_u *)*(uint64_u *)(g_14619b3c0 + ((uint64_t)v2 << 3));
+            v4 = ((struct s_140002320_36 *)(*(ptr_u *)*(uint64_u *)(g_14619b3c0 + ((uint64_t)v2 << 3))));
             return (void *)((~*(uint32_u *)(v4->f0x28_64 + ((uint64_t)v3 << 2)) & v4->f0x30_32) == 0 ? v3 * v4->f0x8_32 + v4->f0x0_64 : 0);
         }
     }

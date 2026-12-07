@@ -10,9 +10,9 @@ void class_1466976a0::dtor()
 {
     uint64_t v1;
 
-    this->vt = (void *)&g_1466976a0;
+    this->vt = ((struct class_1466976a0_vtbl *)((void *)&g_1466976a0));
     this->vf4();
-    this->vt = (void *)&g_14669b2e0;
+    this->vt = ((struct class_1466976a0_vtbl *)((void *)&g_14669b2e0));
     if (this->f0x1a_16 != 0) {
         v1 = this->f0x10_64;
         if (v1 != 0) {

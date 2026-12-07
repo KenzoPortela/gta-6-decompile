@@ -16,7 +16,7 @@ void sub_144045ea0(struct s_144045ea0_0 *a1)
     if (v1 == NULL) {
         v2 = 0;
     } else {
-        sub_140592410(v1, a1->f0x2c_32,   &v3);
+        ((__regs_t (*)(FD_ANYARGS))sub_140592410)(v1, a1->f0x2c_32,   &v3);
         v2 = insert128(v3, as_u32(as_f32((uint32_t)v3) * 100.0f), 0, 32);
     }
     sub_1423247b0(a1->f0x10_64, v2); return;

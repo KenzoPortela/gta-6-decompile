@@ -22,14 +22,14 @@ int32_t sub_144aaa4c0(struct s_144aaa4c0_0 *a1)
     *(uint64_u *)local_48 = v1;
     *(uint64_u *)&local_48[8] = v2;
     if (v1 != 0) {
-        v3 = (struct s_144aaa4c0_32 *)sub_140d35050(local_48);
+        v3 = (struct s_144aaa4c0_32 *)sub_140d35050(((struct s_1404372d0_0 *)(local_48)));
         if (v3 == NULL) {
             return 0xffffffff;
         }
         v4 = (struct s_140758fc0_0 *)sub_144e681d0(v3->f0x9c_32);
         if (v4 != NULL) {
             ((struct class_1463e2020 *)((struct class_1463e2020 *)local_48))->ctor_61();
-            if ((uint8_t)sub_140758fc0(v4, local_48) != 0) {
+            if ((uint8_t)sub_140758fc0(v4, ((struct s_1400fcfb0_32 *)(local_48))) != 0) {
                 return 1;
             }
         }

@@ -24,14 +24,14 @@ float sub_1456dda80(void *a1, void *a2)
     sub_1452444e0(local_88, &local_98);
     v3 = *(uint32_u *)&local_88[16];
     local_a8 = *(uint128_t *)local_88;
-    sub_144edcc50(&local_a8, v3, 1,   &v4);
+    ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_a8, v3, 1,   &v4);
     *(uint32_u *)&local_88[16] = 0;
     *(uint128_t *)local_88 = 0;
     local_b8 = v2;
     sub_1452444e0(local_88, &local_b8);
     v5 = *(uint32_u *)&local_88[16];
     local_c8 = *(uint128_t *)local_88;
-    sub_144edcc50(&local_c8, v5, 1,   &v6);
+    ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_c8, v5, 1,   &v6);
     v7 = sub_1456ddd30(v4);
     v8 = sub_1456ddd30(v6);
     if ((as_f32((uint32_t)v7) > 0.0f) ^ !(as_f32((uint32_t)v8) > 0.0f)) {

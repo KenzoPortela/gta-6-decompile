@@ -78,8 +78,8 @@ void sub_145488dd0(void)
             v2 = 0;
         }
     }
-    sub_140bb58e0(9,   &v18);
-    sub_1450c3c60(&g_14a9f3cb8, v2,   &v19);
+    ((uint64_t (*)(FD_ANYARGS))sub_140bb58e0)(9,   &v18);
+    ((int8_t (*)(FD_ANYARGS))sub_1450c3c60)(&g_14a9f3cb8, v2,   &v19);
     v20 = f32_max_x86(as_f32((uint32_t)v19), as_f32((uint32_t)v18));
     sub_145213d30(0x802c46e4, insert128(v19, as_u32(v20), 0, 32), 0);
     *(float_u *)&g_14a9f499c = v20;

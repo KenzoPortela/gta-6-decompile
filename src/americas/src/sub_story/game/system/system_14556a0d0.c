@@ -28,7 +28,7 @@ void *sub_14556a0d0(uint64_t a1)
         if (v5 == NULL) break;
         v6 = v5->f0x10_32;
         if ((uint8_t)sub_144def740(v6, 64) == 0) break;
-        if ((uint8_t)sub_144ecebe0(v4, 64)   == 0) goto continue_b10;
+        if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_144ecebe0)(v4, 64)   == 0) goto continue_b10;
         if ((uint8_t)sub_144def740(v6, 8) == 0) {
             v2 = (v1->f0xe8_8 & 2) == 0 ? (uint64_t)v1 : v2;
         }

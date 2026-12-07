@@ -80,7 +80,7 @@ void sub_145509970(struct s_145509970_0 *a1)
                 return;
             }
             sub_1412a95f0(a1, 4);
-            sub_1404a7a60(v8, 4);
+            ((uint64_t (*)(FD_ANYARGS))sub_1404a7a60)(v8, 4);
             return;
         }
         if (v1 != 2) {

@@ -133,7 +133,7 @@ void sub_144d9fcb0(uint32_t a1, uint64_t a2, void *a3, uint32_t a4, uint64_t a5,
         local_90 = 0;
         local_88 = *(uint128_t *)(v37 + (v39 << 2));
         sub_144da0100(&local_88, &local_8c, &local_90);
-        sub_144d9ff60(local_8c,   &v40);
+        ((void (*)(FD_ANYARGS))sub_144d9ff60)(local_8c,   &v40);
         if (!(as_f32((uint32_t)v40) + 99.0f >= 0.0f)) {
             v41 = v27 * 0.0f;
         } else {
@@ -201,7 +201,7 @@ uint128_t sub_144da0030(struct s_144da0030_0 *a1, uint128_t a2)
     case 1:
         return sub_144da0460(a1, a2);
     case 2:
-        return sub_14259f830(a1, a2);
+        return ((uint128_t (*)(FD_ANYARGS))sub_14259f830)(a1, a2);
     case 3:
         v3 = 0;
         break;
@@ -222,7 +222,7 @@ uint128_t sub_144da0030(struct s_144da0030_0 *a1, uint128_t a2)
     case 11:
         return sub_14259f9c0(a1->f0x0_32, a1->f0x4_32, a2);
     case 12:
-        return sub_14259fa00(a2, 240);
+        return ((uint128_t (*)(FD_ANYARGS))sub_14259fa00)(a2, 240);
     case 13:
         return sub_14259fae0(a1->f0x0_32, a1->f0x4_32, a2);
     default:

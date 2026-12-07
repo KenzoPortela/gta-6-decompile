@@ -14,21 +14,21 @@ struct class_1465b59a0 *class_1465b59a0::deleting_dtor(uint32_t a2)
 {
     void *v1;
 
-    this->vt = (void *)&g_1465b59a0;
+    this->vt = ((struct class_1465b59a0_vtbl *)((void *)&g_1465b59a0));
     if (this->f0x30_8 != 2) {
-        sub_143d9ee00(this);
-        sub_1441d2190(this);
-        v1 = (void *)this + 8;
-        sub_140004b40(v1);
+        sub_143d9ee00(((struct s_143d9ee00_0 *)(this)));
+        sub_1441d2190(((struct s_143d9ee00_0 *)(this)));
+        v1 = ((char *)((void *)this)) + 8;
+        sub_140004b40(((struct s_140004b40_0 *)(v1)));
         this->f0x28_64 = 0;
         this->f0x30_8 = 2;
-        sub_144d9dab0(v1);
+        sub_144d9dab0(((struct s_140004b40_0 *)(v1)));
     }
-    sub_1422081c0((void *)this + 88);
-    sub_1422081c0((void *)this + 56);
-    this->vt = (void *)&g_1461ae0e0;
+    sub_1422081c0(((struct s_140268ef0_0 *)(((char *)((void *)this)) + 88)));
+    sub_1422081c0(((struct s_140268ef0_0 *)(((char *)((void *)this)) + 56)));
+    this->vt = ((struct class_1465b59a0_vtbl *)((void *)&g_1461ae0e0));
     if (a2 != 0) {
-        sub_144d9c130(this, 120);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 120);
     }
     return this;
 }

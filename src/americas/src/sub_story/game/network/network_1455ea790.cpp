@@ -5,6 +5,7 @@
 #include "americas/src/sub_story/game/peds/peds_14042de80.h"
 #include "americas/src/sub_story/game/system/system_1455ea160.h"
 #include "americas/src/sub_story/game/network/network_1456136d0.h"
+uint64_t std__basic_streambuf_char_struct_std_char_traits_char__Pninc(FD_ANYARGS);
 
 int32_t std__basic_stringbuf_Tb77902bc::vf3(uint32_t a2)
 {

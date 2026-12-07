@@ -43,7 +43,7 @@ void sub_144e50fe0(struct s_144e50fe0_0 *a1)
                     v11 = v11 - 88;
                 } while (v11 != 0);
             continue_b4:
-                sub_144d9c130(v7, 208);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v7, 208);
                 v4 = v4 - 1;
                 v7 = v8;
             } while (v7 != NULL);

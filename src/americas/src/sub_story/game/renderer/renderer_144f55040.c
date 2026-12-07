@@ -12,7 +12,7 @@ void sub_144f55040(struct s_144f55040_0 *a1, struct s_144f55040_1 *a2, uint32_t 
     if (a2->f0x3a_8 == 2) {
         return;
     }
-    sub_144f550c0(a2->f0x40_64, a3, (void *)a1 + 0x12210,   &v1);
+    ((void (*)(FD_ANYARGS))sub_144f550c0)(a2->f0x40_64, a3, (void *)a1 + 0x12210,   &v1);
     v2 = (void *)a1->f0x127c8_64;
     if (v2 == NULL) {
         sub_140188430((void *)a1 + 0x12780);

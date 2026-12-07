@@ -13,10 +13,10 @@ uint64_t class_1461c9fd0::vf8()
 {
     uint64_t v1;
 
-    v1 = sub_14169da90(this->f0x18_32);
+    v1 = ((uint64_t)(sub_14169da90(this->f0x18_32)));
     if (v1 != 0) {
         sub_144ec8b40();
-        v1 = sub_14583e690(sub_14583e680(), v1);
+        v1 = sub_14583e690(((struct s_14056fec0_46 *)(sub_14583e680())), ((void *)(v1)));
         this->f0x28_8 = v1;
     }
     return v1;
@@ -36,10 +36,10 @@ int8_t sub_14583e690(struct s_14583e690_0 *a1, void *a2)
 
     v1 = *(uint32_u *)a2;
     local_24 = v1;
-    v2 = sub_140504440(a1->f0x30_64, a1->f0x38_32, v1);
+    v2 = ((uint64_t)(sub_140504440(((void *)(a1->f0x30_64)), a1->f0x38_32, v1)));
     if (v2 == 0) {
         local_20 = (uint64_t)a2;
-        sub_14133add0((void *)a1 + 48, &local_24, &local_20);
+        sub_14133add0(((struct s_140bf5280_0 *)(((char *)((void *)a1)) + 48)), &local_24, &local_20);
     }
     return v2 == 0;
 }

@@ -69,7 +69,7 @@ void sub_14581c980(struct class_1461bf888 *a1, struct s_14581c980_1 *a2, struct 
             }
         }
         local_8d8 = *(uint128_t *)a3;
-        ((struct class_1466e1680 *)((struct class_1466e1680 *)&local_8c8))->ctor(local_8e8, &local_8d8);
+        ((struct class_1466e1680 *)((struct class_1466e1680 *)&local_8c8))->ctor(((struct s_140007b80_0 *)(local_8e8)), &local_8d8);
         v4 = a3->f0x40_32;
         if (((uint8_t)v4 & 1) != 0) {
             *(uint8_t *)&local_858[652] = 0;
@@ -82,19 +82,19 @@ void sub_14581c980(struct class_1461bf888 *a1, struct s_14581c980_1 *a2, struct 
             *(uint32_u *)&local_858[644] = v5;
         }
         v6 = (v4 >> 19) & 1;
-        sub_140402630(local_858, 14, v6);
-        sub_140402630(local_858, 13, v6);
-        ((struct class_14641c458 *)((struct class_14641c458 *)local_3a0))->ctor(&local_8c8);
-        sub_140f20540(v1, local_430, local_3a0);
-        sub_140f20b70(a1, local_430);
+        sub_140402630(((struct s_1401bd0b0_0 *)(local_858)), 14, v6);
+        sub_140402630(((struct s_1401bd0b0_0 *)(local_858)), 13, v6);
+        ((struct class_14641c458 *)((struct class_14641c458 *)local_3a0))->ctor(((struct s_1403f7a80_1 *)(&local_8c8)));
+        sub_140f20540(v1, ((struct class_1461bf888 *)(local_430)), ((struct class_14641c458 *)(local_3a0)));
+        sub_140f20b70(a1, ((struct class_1461bf888 *)(local_430)));
         v3 = (struct s_14047f650_0 *)sub_145418c10(v1, a1);
         ((struct class_14641c458 *)((struct class_14641c458 *)local_3a0))->dtor();
         local_8c8 = (uint64_t)&g_1466e1680;
         v7 = *(uint16_u *)&local_510[18];
         if (v7 != 0) {
-            sub_140155e40(*(uint64_u *)&local_510[8], v7);
+            sub_140155e40(((void *)(*(uint64_u *)&local_510[8])), v7);
         }
-        v8 = *(ptr_u *)local_510;
+        v8 = ((struct s_1400016d0_33 *)(*(ptr_u *)local_510));
         if (v8 != NULL) {
             sub_1450cb0e0(v8, local_510);
         }
@@ -110,7 +110,7 @@ void sub_14581c980(struct class_1461bf888 *a1, struct s_14581c980_1 *a2, struct 
                 v11 = (uint8_t)sub_144e72530(a2->f0x9c_32) != 0 ? (uint32_t)0xa21bd53b : 0x86075b97;
                 sub_1405c23b0(v10, v11);
                 if ((uint8_t)sub_144e52850(a2->f0x9c_32) != 0) {
-                    sub_141aa1ce0((void *)v10 + 112, 1);
+                    sub_141aa1ce0(((struct s_1401bd0b0_0 *)(((char *)((void *)v10)) + 112)), 1);
                 }
                 v10->f0x3d0_64 = ((v10->f0x3d0_64 & 0xffefffdffffffffb) + ((uint64_t)((a3->f0x40_32 >> 20) & 1) << 2)) | 0x10002000000000;
                 v10->f0x398_64 = a3->f0x48_64;
@@ -119,7 +119,7 @@ void sub_14581c980(struct class_1461bf888 *a1, struct s_14581c980_1 *a2, struct 
                 if (((uint8_t)v12 & 4) != 0) {
                     v13 = v12;
                 } else {
-                    sub_14040bf10(v10, a3->f0x10_32);
+                    sub_14040bf10(((struct s_14040bf10_0 *)(v10)), a3->f0x10_32);
                     v10->f0x2fc_8 = 1;
                     v13 = a3->f0x40_32;
                 }
@@ -127,12 +127,12 @@ void sub_14581c980(struct class_1461bf888 *a1, struct s_14581c980_1 *a2, struct 
                     v10->f0x2fd_8 = 0;
                 }
                 if (v13 < 0) {
-                    sub_1435382f0((void *)v10 + 112, 1);
+                    sub_1435382f0(((struct s_1401bd0b0_0 *)(((char *)((void *)v10)) + 112)), 1);
                 }
                 if (a3->f0x68_16 != 0) {
                     v14 = 0;
                     for (;;) {
-                        sub_145d59dd0(v10, *(uint64_u *)(a3->f0x60_64 + (v14 << 3)));
+                        sub_145d59dd0(v10, ((struct s_1400016d0_33 *)(*(uint64_u *)(a3->f0x60_64 + (v14 << 3)))));
                         v14 = v14 + 1;
                         if (v14 >= a3->f0x68_16) break;
                     }
@@ -157,32 +157,32 @@ void sub_14581c980(struct class_1461bf888 *a1, struct s_14581c980_1 *a2, struct 
                 v10->f0x388_32 = (v18 >> 2) & 0x4000;
                 v10->f0x3d8_32 = ((a3->f0x40_32 >> 9) & 0x100) | (v19 & 0xfffffeff);
                 if ((a3->f0x42_8 & 0x40) != 0) {
-                    v21 = (void *)v10 + 112;
-                    sub_1405c22a0(v21, 4);
-                    sub_1404026b0(v21, 4);
-                    sub_1405c26a0(v21, (void *)v10 + 148, 0.0f);
-                    sub_1405c26a0(v21, (void *)v10 + 196, 0.0f);
-                    sub_1435382c0(v21, 0, 0.0);
-                    sub_1435382c0(v21, 1, 0.0);
-                    sub_1435382c0(v21, 2, 0.0);
-                    sub_1435382c0(v21, 3, 0.0);
-                    sub_1435382c0(v21, 4, 0.0);
+                    v21 = ((char *)((void *)v10)) + 112;
+                    sub_1405c22a0(((struct s_1401bd0b0_0 *)(v21)), 4);
+                    sub_1404026b0(((struct s_1401bd0b0_0 *)(v21)), 4);
+                    sub_1405c26a0(((struct s_1401bd0b0_0 *)(v21)), ((char *)((void *)v10)) + 148, 0.0f);
+                    sub_1405c26a0(((struct s_1401bd0b0_0 *)(v21)), ((char *)((void *)v10)) + 196, 0.0f);
+                    sub_1435382c0(((struct s_1401bd0b0_0 *)(v21)), 0, 0.0);
+                    sub_1435382c0(((struct s_1401bd0b0_0 *)(v21)), 1, 0.0);
+                    sub_1435382c0(((struct s_1401bd0b0_0 *)(v21)), 2, 0.0);
+                    sub_1435382c0(((struct s_1401bd0b0_0 *)(v21)), 3, 0.0);
+                    sub_1435382c0(((struct s_1401bd0b0_0 *)(v21)), 4, 0.0);
                 }
             }
         }
     }
     v22 = (struct s_1450cb0e0_0 *)a3->f0x70_64;
     if (v22 != NULL) {
-        sub_1450cb0e0(v22, (void *)a3 + 112);
+        sub_1450cb0e0(v22, ((char *)((void *)a3)) + 112);
     }
     a3->f0x70_64 = 0;
     v23 = a3->f0x6a_16;
     if (v23 != 0) {
-        sub_140155e40(a3->f0x60_64, v23);
+        sub_140155e40(((void *)(a3->f0x60_64)), v23);
     }
     v24 = (struct s_1450cb0e0_0 *)a3->f0x58_64;
     if (v24 != NULL) {
-        sub_1450cb0e0(v24, (void *)a3 + 88);
+        sub_1450cb0e0(v24, ((char *)((void *)a3)) + 88);
     }
     a3->f0x58_64 = 0;
     return;

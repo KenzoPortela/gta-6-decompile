@@ -12,9 +12,9 @@ void sub_1456aacf0(struct s_144dec6e0_0 *a1, struct s_1456aacf0_1 *a2)
 {
     uint128_t v1, v2;
 
-    sub_1456aad20(a1,   &v1);
+    ((void (*)(FD_ANYARGS))sub_1456aad20)(a1,   &v1);
     a2->f0xc_32 = v1;
-    sub_1456aad70(a1,   &v2);
+    ((void (*)(FD_ANYARGS))sub_1456aad70)(a1,   &v2);
     a2->f0x8_32 = v2;
     return;
 }

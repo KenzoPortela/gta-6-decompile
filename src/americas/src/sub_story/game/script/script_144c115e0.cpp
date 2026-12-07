@@ -24,7 +24,7 @@ int8_t class_1466fdb10::vf1(uint64_t a2, uint64_t a3, void *a4, uint64_t a5, uin
         return 0;
     }
     v5 = (void *)this->f0x58_64;
-    if (((uint8_t (*)(FD_ANYARGS))VCALL(v5, 1))(v5, a2, a4, (void *)this + 64)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v5, 1))(v5, a2, a4, ((char *)((void *)this)) + 64)   == 0) {
         return 0;
     }
     if (((v1 == 0) | (a4 == NULL)) != 0) {
@@ -32,7 +32,7 @@ int8_t class_1466fdb10::vf1(uint64_t a2, uint64_t a3, void *a4, uint64_t a5, uin
     } else {
         v6 = v1 < 16 ? v1 : 16;
         this->f0x30_64 = v6;
-        memcpy((void *)this + 32, a4, v6,   &v1);
+        ((void * (*)(FD_ANYARGS))memcpy)(((char *)((void *)this)) + 32, a4, v6,   &v1);
     }
     this->f0x10_64 = a2;
     return 1;

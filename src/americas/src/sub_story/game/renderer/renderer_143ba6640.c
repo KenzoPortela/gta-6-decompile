@@ -9,7 +9,7 @@ __regs_t sub_143ba6640(void *a1)
     struct s_14057cff0_0 *rax;
 
     if (*(uint64_u *)a1 == 0) {
-        rax = (struct s_14057cff0_0 *)sub_14057e080(  &xmm0);
+        rax = (struct s_14057cff0_0 *)((void * (*)(FD_ANYARGS))sub_14057e080)(  &xmm0);
         *(ptr_u *)a1 = rax;
         if (rax != NULL) {
             return __tailcall(sub_14057cff0(rax));

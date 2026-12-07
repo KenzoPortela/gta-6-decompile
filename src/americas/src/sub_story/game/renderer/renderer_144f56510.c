@@ -18,7 +18,7 @@ int8_t sub_144f56510(struct s_144f56510_0 *a1)
         return 0;
     }
     if (((uint32_t)v1 & 0x4000004) == 0) {
-        sub_144f565d0(a1->f0x6d8_32,   &v2);
+        ((void (*)(FD_ANYARGS))sub_144f565d0)(a1->f0x6d8_32,   &v2);
         if (as_f32((uint32_t)v2) >= 1.0f) {
             a1->f0x10_64 = v1 | 0x800000;
         }

@@ -21,7 +21,7 @@ int8_t sub_143e5eb50(uint64_t a1, uint64_t a2)
     v1->f0x838_32 = 0;
     v1->f0x83c_16 = 4101;
     v1->f0x838_16 = 1;
-    sub_143e6d8c0(0, (a2 & 0xffffffffffff0000) | 4101, __noarg);
+    ((void (*)(FD_ANYARGS))sub_143e6d8c0)(0, (a2 & 0xffffffffffff0000) | 4101, __noarg);
     sub_1400b0620(*(uint64_u *)&g_149975a40, 2, 0, 0);
     return 1;
 }

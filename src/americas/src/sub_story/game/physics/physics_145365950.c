@@ -65,9 +65,9 @@ void sub_145365950(struct s_145365950_0 *a1, struct s_145365950_1 *a2, struct s_
             if ((v10 == 0xfffe || v10 < v8) && (v11 == 0xfffe || v11 < v7)) {
                 sub_145365b70(a3, v10, local_88);
                 sub_145365b70(a4, v11, local_c8);
-                sub_1406894d0(v1, local_88, local_c8, a3->f0x88_64, a4->f0x88_64,   &v2);
+                ((void (*)(FD_ANYARGS))sub_1406894d0)(v1, local_88, local_c8, a3->f0x88_64, a4->f0x88_64,   &v2);
             } else {
-                sub_1453c71d0(v1,   &v2);
+                ((uint64_t (*)(FD_ANYARGS))sub_1453c71d0)(v1,   &v2);
             }
             v5 = (struct s_145365950_32 *)v1->f0x20_64;
             if (v1->f0x8b_8 != 0) {

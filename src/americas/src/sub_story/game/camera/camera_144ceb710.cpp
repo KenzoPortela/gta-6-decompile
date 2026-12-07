@@ -14,7 +14,7 @@ int8_t class_146727850::sub_144ceb710(uint32_t a2)
     struct s_144ceb710_34 *v5;
 
     if (a2 == 2) {
-        v1 = sub_142153000(*(uint64_u *)(this->f0x30_64 + 40));
+        v1 = sub_142153000(((struct s_140015390_0 *)(*(uint64_u *)(this->f0x30_64 + 40))));
         v2 = this->f0xa9e_8;
         v3 = (uint8_t)v1 == 0 ? (uint32_t)(v2 & 0x10) : 16;
         v4 = (v2 & 0xef) | (uint8_t)v3;

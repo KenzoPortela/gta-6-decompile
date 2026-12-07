@@ -21,7 +21,7 @@ struct class_1465bb3d0 *class_146648080::vf1()
 struct class_1465bb3d0 *class_1465bb3d0::ctor(struct class_146648080 *a2)
 {
     ((struct class_1465bffb0 *)((struct class_1465bffb0 *)this))->ctor(a2);
-    this->vt = (void *)&g_1465bb3d0;
+    this->vt = ((struct class_1465bb3d0_vtbl *)((void *)&g_1465bb3d0));
     ((struct class_146641410 *)((struct class_146641410 *)((uint64_t)this + 96)))->ctor();
     this->f0x80_64 = 0;
     return this;

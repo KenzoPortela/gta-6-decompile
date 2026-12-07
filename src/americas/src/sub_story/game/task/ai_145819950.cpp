@@ -16,7 +16,7 @@ struct class_14636a2d0 *sub_145819950(void *a1)
     *(ptr_u *)local_20 = (void *)&g_146370ff0;
     *(uint32_u *)&local_20[8] = *(uint32_u *)a1;
     v1 = (struct class_14636a2d0 *)((struct class_146370ff0 *)((struct class_146370ff0 *)local_20))->vf1();
-    sub_141a7bd20(a1, v1);
+    sub_141a7bd20(((struct s_141a7bd20_0 *)(a1)), v1);
     return v1;
 }
 

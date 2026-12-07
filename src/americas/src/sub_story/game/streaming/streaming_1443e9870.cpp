@@ -24,7 +24,7 @@ int32_t class_14661f4b0::vf4()
         local_31 = 0;
         local_30 = (uint64_t)&local_31;
         *(ptr_u *)&local_28[24] = (void *)sub_140004380;
-        sub_14120bbd0(local_28,   &v2);
+        ((void (*)(FD_ANYARGS))sub_14120bbd0)(local_28,   &v2);
         return (v2 & 0xffffffffffffff00) | local_31;
     }
     return sub_142b21ce0(v1);

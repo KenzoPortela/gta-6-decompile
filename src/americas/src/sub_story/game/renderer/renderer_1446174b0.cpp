@@ -11,12 +11,12 @@ int32_t class_1466417d0::vf1()
     uint128_t local_28;
 
     v1 = this->f0x30_32;
-    local_28 = *(uint128_t *)((void *)this + 64);
+    local_28 = *(uint128_t *)(((char *)((void *)this)) + 64);
     if ((uint8_t)sub_140ea71e0(&local_28) == 0) {
         v2 = (uint64_t)&local_28;
         v3 = 0;
     } else {
-        v3 = sub_140ea71b0(this);
+        v3 = sub_140ea71b0(((struct class_1466412a0 *)(this)));
         v2 = __clobbered_rcx;
     }
     return (v2 & 0xffffffffffffff00) | ((v1 != -1) & (uint8_t)v3);

@@ -23,15 +23,15 @@ void sub_1449039b0(struct class_146697fb0 *a1, void *a2, struct s_1449039b0_2 *a
     uint8_t local_b0[12];
     uint8_t local_a0[24];
 
-    *(uint128_t *)a2 = *(uint128_t *)((void *)a1 + 256);
+    *(uint128_t *)a2 = *(uint128_t *)(((char *)((void *)a1)) + 256);
     v1 = (void *)a3->f0x3b50_64;
     v2 = a1->f0x150_8;
     if ((v2 & 4) != 0) {
         ((struct class_1462feb60 *)((struct class_1462feb60 *)local_a0))->ctor(a3);
-        sub_14505efe0(local_a0, local_b0, 0);
-        v3 = *(ptr_u *)local_b0;
+        sub_14505efe0(((struct class_14669edf0 *)(local_a0)), ((struct s_144dfbe50_1 *)(local_b0)), 0);
+        v3 = ((struct s_14001bfc0_32 *)(*(ptr_u *)local_b0));
         v4 = *(uint32_u *)&local_b0[8];
-        if (v4 == (uint32_t)sub_144e05fa0(v3->f0x8_64)) {
+        if (v4 == (uint32_t)sub_144e05fa0(((struct class_146699e40 *)(v3->f0x8_64)))) {
             v5 = 0;
         } else {
             v6 = VCALL(v3, 30)(v3, v4);

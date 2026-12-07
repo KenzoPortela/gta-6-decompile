@@ -31,11 +31,11 @@ uint64_t class_146604550::vf4(struct s_14004dc20_0 *a2)
                 v6 = this->f0x18_32;
                 v7 = 0;
             } else {
-                sub_145224aa0(local_58, v5);
+                sub_145224aa0(((struct s_1400ff690_0 *)(local_58)), v5);
                 v6 = this->f0x18_32;
                 v7 = (uint64_t)local_58;
             }
-            v4 = sub_145158630(v3, v6, v7);
+            v4 = sub_145158630(v3, v6, ((void *)(v7)));
         }
         v2 = (uint32_t)(v_fcmp_ole32x4((uint128_t)this->f0x1c_32, v4) & v_fcmp_ole32x4(v4, (uint128_t)this->f0x20_32));
     }

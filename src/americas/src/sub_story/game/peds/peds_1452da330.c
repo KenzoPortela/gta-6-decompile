@@ -32,7 +32,7 @@ int32_t sub_1452da330(struct s_1452da330_0 *a1, uint32_t a2)
                     if (v7 != (uint64_t)sub_1452da430) {
                         v8 = ((fn_t)v7)(v5, v6, sub_1452da430);
                     } else {
-                        v8 = sub_1452da430(v5, v6, 48);
+                        v8 = ((int32_t (*)(FD_ANYARGS))sub_1452da430)(v5, v6, 48);
                     }
                     v9 = v8;
                     v10 = v1 - v9;

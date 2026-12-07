@@ -35,7 +35,7 @@ struct class_14666e750 *class_14666e750::vf4()
     } else {
         v4 = (struct s_1452dfc40_1 *)VCALL(v3, 4)(v3);
     }
-    v5 = *(ptr_u *)&g_14ab56668;
+    v5 = ((struct class_146628a10 *)(*(ptr_u *)&g_14ab56668));
     v6 = v5->f0x20_64;
     for (;;) {
         if ((uint32_t)v6 == 0x1fffe) break;
@@ -49,18 +49,18 @@ struct class_14666e750 *class_14666e750::vf4()
             *(uint32_u *)v12 = *(uint32_u *)v12 | v5->f0x30_32;
             v13 = (void *)v5->f0x0_64;
             if (v13 == NULL) break;
-            v14 = v13 + v5->f0x8_32 * (uint32_t)v6;
+            v14 = ((struct class_14666e750 *)(((char *)(v13)) + v5->f0x8_32 * (uint32_t)v6));
             if (v5->f0x18_64 != 0) {
                 sub_14004c030(v5, v14);
             }
             ((struct class_14666e750 *)(v14))->ctor(v2);
             v15 = this->f0x170_8;
-            v16 = (void *)v14 + 368;
+            v16 = ((char *)((void *)v14)) + 368;
             if (v15 != *(uint8_t *)v16) {
                 *(uint8_t *)v16 = v15;
             }
-            sub_1452dfc40((void *)v14 + 304, v4);
-            *(uint8_t *)((void *)v14 + 388) = this->f0x184_8;
+            sub_1452dfc40(((char *)((void *)v14)) + 304, v4);
+            *(uint8_t *)(((char *)((void *)v14)) + 388) = this->f0x184_8;
             return v14;
         }
         v6 = v10 ? v6 : v9;

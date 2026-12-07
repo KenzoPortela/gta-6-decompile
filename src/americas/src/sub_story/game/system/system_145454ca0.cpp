@@ -23,13 +23,13 @@ void sub_145454ca0(struct s_145454ca0_0 *a1, struct s_145454ca0_1 *a2)
         v1 = a2->f0xc_16;
         a1->f0xc_16 = (a1->f0xc_32 & 0xfffff000) | ((uint32_t)v1 & 0xfff);
         a1->f0x8_32 = a2->f0x8_32;
-        sub_144fafef0(a2->f0x28_64, (uint8_t)v1);
+        ((void (*)(FD_ANYARGS))sub_144fafef0)(a2->f0x28_64, (uint8_t)v1);
         v2 = *(uint64_u *)a2->f0x0_64;
         if (v2 != (uint64_t)class_1461ecdb0__deleting_dtor) {
             ((fn_t)v2)(a2, 1); return;
         }
         ((struct class_1461e0340 *)((struct class_1461e0340 *)a2))->dtor();
-        sub_144d9c130(a2, 80); return;
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(a2, 80); return;
     }
     v3 = a1->f0x20_64;
     if (v3 != 0) {

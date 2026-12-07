@@ -54,21 +54,21 @@ void sub_144f59280(struct s_144f59280_0 *a1, struct s_144f59280_1 *a2, void *a3,
         *(uint64_u *)(v7 - 16) = v6;
         *(uint64_u *)(v7 - 24) = v5;
         *(uint32_u *)(v7 - 32) = v2;
-        sub_144f59490(a1, a2, a3, a4, __unset(stack_28), __unset(stack_30), __unset(stack_38), __unset(stack_40));
-        ((struct class_14667c190 *)((struct class_14667c190 *)local_70))->ctor(a1->f0x0_64, a1->f0xd0_32);
+        sub_144f59490(a1, a2, ((uint64_t)(a3)), a4, __unset(stack_28), __unset(stack_30), __unset(stack_38), __unset(stack_40));
+        ((struct class_14667c190 *)((struct class_14667c190 *)local_70))->ctor(((struct s_1400ebd90_0 *)(a1->f0x0_64)), a1->f0xd0_32);
         *(uint32_u *)&local_70[40] = *(uint32_u *)&local_70[40] + 1;
         if (v1 != 0) {
             v8 = *(ptr_u *)&local_70[48];
             v9 = 0;
             do {
                 v10 = v5 + v9;
-                v11 = v8 + (v9 << 2);
+                v11 = ((char *)(v8)) + (v9 << 2);
                 *(uint128_t *)v11 = v_shuffle32x4(*(uint128_t *)v10, *(uint128_u *)v11, 0, 1, 2, 7);
-                v12 = v11 + 16;
+                v12 = ((char *)(v11)) + 16;
                 *(uint128_t *)v12 = v_shuffle32x4(*(uint128_t *)(v6 + v9), *(uint128_u *)v12, 0, 1, 2, 7);
                 v13 = *(uint128_t *)(v7 + v9);
-                *(uint32_u *)(v11 + 40) = (uint32_t)(v13 >> 64);
-                *(uint64_u *)(v11 + 32) = v13;
+                *(uint32_u *)(((char *)(v11)) + 40) = (uint32_t)(v13 >> 64);
+                *(uint64_u *)(((char *)(v11)) + 32) = v13;
                 *(uint128_t *)(a1->f0x68_64 + v9) = *(uint128_t *)v10;
                 v9 = v9 + 16;
             } while (v3 != v9);

@@ -24,14 +24,14 @@ int8_t class_1465bad40::vf17(void *a2)
     uint128_t local_68;
 
     *(uint64_u *)a2 = 0x3f800000;
-    *(uint64_u *)(a2 + 8) = 0;
-    v1 = a2 + 16;
+    *(uint64_u *)(((char *)(a2)) + 8) = 0;
+    v1 = ((char *)(a2)) + 16;
     *(uint64_u *)v1 = 0x3f80000000000000;
-    *(uint64_u *)(v1 + 8) = 0;
-    v2 = a2 + 32;
+    *(uint64_u *)(((char *)(v1)) + 8) = 0;
+    v2 = ((char *)(a2)) + 32;
     *(uint64_u *)v2 = 0;
-    *(uint64_u *)(v2 + 8) = 0x3f800000;
-    v3 = a2 + 48;
+    *(uint64_u *)(((char *)(v2)) + 8) = 0x3f800000;
+    v3 = ((char *)(a2)) + 48;
     *(uint128_t *)v3 = 0;
     v4 = (struct s_144267000_32 *)sub_144ea4d00();
     v5 = (struct s_140970080_1 *)v4->f0xc8_64;

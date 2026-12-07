@@ -57,7 +57,7 @@ void sub_1454f3c60(struct s_1454f3c60_0 *a1, uint64_t a2)
         v12 = (uint64_t)v10 * 272;
         do {
             if (v11->f0x40_64 == *(uint64_u *)(a1->f0x8_64 + 24) + v2) {
-                sub_140892300(v11, 0x89bdd2b5,   &v13);
+                ((uint128_t (*)(FD_ANYARGS))sub_140892300)(v11, 0x89bdd2b5,   &v13);
                 a2 = (uint32_t)v13;
             }
             v11 = (void *)v11 + 272;

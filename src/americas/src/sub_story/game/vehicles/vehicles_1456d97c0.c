@@ -19,7 +19,7 @@ __regs_t sub_1456d97c0(struct s_1456d97c0_0 *a1)
         v1 = 4;
         return __tailcall(sub_141d26d70(a1, v1));
     }
-    v2 = sub_1407e4aa0(a1,   &v3);
+    v2 = ((int32_t (*)(FD_ANYARGS))sub_1407e4aa0)(a1,   &v3);
     if ((uint8_t)v2 != 0) {
         return __regs(  v2,   v3);
     }

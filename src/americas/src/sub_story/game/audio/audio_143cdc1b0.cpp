@@ -15,12 +15,12 @@ int8_t sub_143cdc1b0(void *a1)
     uint128_t local_18;
 
     local_18 = *(uint128_u *)a1;
-    sub_1404da950(&local_1c, &local_18,   &v1);
+    ((void (*)(FD_ANYARGS))sub_1404da950)(&local_1c, &local_18,   &v1);
     v2 = local_1c;
     if (v2 == 0) {
         v3 = (v1 & 0xffffffffffffff00) | 1;
     } else {
-        v4 = *(ptr_u *)&g_1499aa6b8;
+        v4 = ((struct s_14292eff0_0 *)(*(ptr_u *)&g_1499aa6b8));
         local_20 = 0;
         v3 = ((struct class_146301050 *)(v4))->sub_14292eff0(v2, &local_20);
     }

@@ -33,7 +33,7 @@ int32_t sub_143d57c90(struct s_143d57c90_0 *a1, uint32_t a2, void *a3, uint128_t
         return sub_14382f180(v5 + v4 * 1344, a1->f0x8_64 & 0xfffffffffffffff0, a3, a4, a5, a6, a7);
     }
     if (v1 >= v3) {
-        sub_143d57d90(a1, a2,   &v7);
+        ((void (*)(FD_ANYARGS))sub_143d57d90)(a1, a2,   &v7);
         v8 = (v7 & 0xffffffffffffff00) | 1;
     } else {
         v8 = 0;

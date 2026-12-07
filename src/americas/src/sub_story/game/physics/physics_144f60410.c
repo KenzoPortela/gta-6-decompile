@@ -145,7 +145,7 @@ void sub_144f60410(struct s_144f60410_0 *a1, struct s_144f60410_1 *a2, struct s_
             }
             v30 = v6;
         } else {
-            sub_1400c6830(a1, a2,   &v35);
+            ((void (*)(FD_ANYARGS))sub_1400c6830)(a1, a2,   &v35);
             v30 = v6;
             v36 = (uint8_t)v20 | ((uint8_t)v35 ^ 1);
             v20 = (v20 & 0xffffffffffffff00) | v36;

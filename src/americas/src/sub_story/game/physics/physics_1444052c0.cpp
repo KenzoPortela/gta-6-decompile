@@ -37,20 +37,20 @@ int8_t class_146613610::vf4(struct s_14004dc20_0 *a2)
         v9 = v6 >> 7;
         for (;;) {
             v10 = v9 & v7;
-            v11 = (void *)v3 + (uint64_t)v10 * 1552;
+            v11 = ((char *)((void *)v3)) + (uint64_t)v10 * 1552;
             v12 = *(uint128_t *)v11;
             v13 = movemask8x16(v_eq8x16(v12, v_shuffle8x16(v8, v8, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
             if (v13 != 0) {
-                v14 = v11 + 16;
+                v14 = ((char *)(v11)) + 16;
                 v15 = (uint16_t)v13;
                 do {
                     v16 = ctz32(v15);
-                    if (*(uint32_u *)(v14 + v16 * 96) != v6) goto continue_144405362;
+                    if (*(uint32_u *)(((char *)(v14)) + v16 * 96) != v6) goto continue_144405362;
                     v17 = (v10 << 4) | v16;
                     if (v17 == -1) {
                         return (v4 | (uint8_t)(uint64_t)v3) & 1;
                     }
-                    v18 = *(uint32_u *)((void *)v3 + (uint64_t)(v17 >> 4) * 1552 + (v16 & 0xf) * 96 + 68);
+                    v18 = *(uint32_u *)(((char *)((void *)v3)) + (uint64_t)(v17 >> 4) * 1552 + (v16 & 0xf) * 96 + 68);
                     if (v18 == 0) {
                         v3 = (struct s_1444052c0_33 *)(uint64_t)v18;
                         return (v4 | (uint8_t)(uint64_t)v3) & 1;

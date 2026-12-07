@@ -49,7 +49,7 @@ int32_t sub_14520f250(struct s_14520f250_0 *a1, uint64_t a2)
     v28 = v_fadd32x4(v24, v26);
     v29 = v_fadd32x4(v_shuffle32x4(v_shuffle32x4(v_fsub32x4(v25, v22), v27, 0, 4, 1, 5), v_shuffle32x4(v2, v27, 2, 1, 5, 7), 2, 1, 4, 6), *(uint128_u *)a1);
     v30 = v_shuffle32x4(v_shuffle32x4(v_fsub32x4(v26, v24), v28, 0, 4, 1, 5), v_shuffle32x4(v3, v28, 2, 1, 5, 7), 2, 1, 4, 6) & u128(0x7fffffff7fffffff, 0x7fffffff7fffffff);
-    sub_14520f550(a1,   &v31);
+    ((void (*)(FD_ANYARGS))sub_14520f550)(a1,   &v31);
     v32 = v18 * as_f32((uint32_t)v31);
     v33 = a1->f0xf6d_8;
     v34 = v_select32x4(insert128(0x3a83126f, (uint32_t)-(int32_t)(0.001f < as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v5, v5, 0, 2, 4, 6), v_shuffle32x4(v5, v5, 1, 3, 5, 7)))), 0, 32), u128(0x40c0000040c00000, 0x40c0000040c00000), u128(0x4040000040400000, 0x4040000040400000));

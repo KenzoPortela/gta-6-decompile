@@ -19,6 +19,6 @@ void *class_1465cd5a0::vf1(void *a2, struct s_14002dec0_36 *a3)
         v2 = *(uint32_u *)(local_18 + 88);
         v1 = v2 != 0 ? ((uint64_t)(v2 != 1) << 2) + 12 : 8;
     }
-    *(uint32_u *)a2 = *(uint32_u *)((void *)this + v1);
+    *(uint32_u *)a2 = *(uint32_u *)(((char *)((void *)this)) + v1);
     return a2;
 }

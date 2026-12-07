@@ -16,16 +16,16 @@ struct class_1465a7470 *class_1465a7470::vf0(uint32_t a2)
     bool v10;
 
     this->f0x184_64 = 22;
-    sub_140b882c0((void *)this + 232);
-    sub_140b882c0((void *)this + 184);
-    sub_140b882c0((void *)this + 136);
-    sub_140dc6ee0((void *)this + 128);
-    sub_140dc6ee0((void *)this + 120);
-    sub_140dc6ee0((void *)this + 112);
+    sub_140b882c0(((struct s_1403b3ee0_32 *)(((char *)((void *)this)) + 232)));
+    sub_140b882c0(((struct s_1403b3ee0_32 *)(((char *)((void *)this)) + 184)));
+    sub_140b882c0(((struct s_1403b3ee0_32 *)(((char *)((void *)this)) + 136)));
+    sub_140dc6ee0(((struct s_1401013c0_1 *)(((char *)((void *)this)) + 128)));
+    sub_140dc6ee0(((struct s_1401013c0_1 *)(((char *)((void *)this)) + 120)));
+    sub_140dc6ee0(((struct s_1401013c0_1 *)(((char *)((void *)this)) + 112)));
     if (a2 == 0) {
         return this;
     }
-    v1 = *(ptr_u *)&g_1499aa908;
+    v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_1499aa908));
     v2 = ((uint64_t)this - v1->f0x0_64) / v1->f0x8_32;
     v3 = (*(uint32_u *)(v1->f0x28_64 + ((uint64_t)v2 << 2)) & 0xfffe0000) | v2;
     v4 = v3 < 0xfffe0000 ? v3 + 0x20000 : (v2 & 0x1ffff) | 0x20000;

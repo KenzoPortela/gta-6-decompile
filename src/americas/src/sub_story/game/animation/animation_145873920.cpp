@@ -9,8 +9,8 @@
 
 struct class_14671d270 *class_14671d270::ctor()
 {
-    this->vt = (void *)&g_14671d270;
-    *(v256_u *)((void *)this + 8) = v256(0, 0, 0, 0);
+    this->vt = ((struct class_14671d270_vtbl *)((void *)&g_14671d270));
+    *(v256_u *)(((char *)((void *)this)) + 8) = v256(0, 0, 0, 0);
     this->f0x28_64 = (uint64_t)&g_146720420;
     this->f0x30_32 = 0;
     this->f0x38_32 = 1;

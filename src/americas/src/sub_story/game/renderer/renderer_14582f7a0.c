@@ -45,7 +45,7 @@ void sub_14582f830(void *a1, struct s_141adcfb0_0 *a2)
 
 uint64_t sub_14582f890(uint64_t a1, uint64_t a2)
 {
-    return sub_144d9c160(a2 << 1, a1);
+    return ((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(a2 << 1, a1);
 }
 
 struct s_141add440_0 *sub_14582f8a0(uint32_t a1, uint32_t a2, void *a3)

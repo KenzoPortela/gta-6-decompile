@@ -9,7 +9,7 @@ uint64_t sub_143aa56c0(struct s_143aa56c0_0 *a1)
     uint64_t v1;
     uint128_t v2, v3, v4, v5, v6;
 
-    sub_140be3870(a1,   &v1);
+    ((void (*)(FD_ANYARGS))sub_140be3870)(a1,   &v1);
     a1->f0x8_32 = 0;
     v2 = *(uint128_t *)a1;
     v3 = v_shuffle32x4(v_fmul32x4(v2, v2), 0, 0, 1, 2, 7);

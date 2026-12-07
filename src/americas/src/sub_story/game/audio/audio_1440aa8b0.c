@@ -779,9 +779,9 @@ uint64_t sub_1440ab700(struct s_1440ab700_0 *a1, struct s_1440aa8b0_1 *a2)
         return sub_1440aa910(a1, a2);
     }
     if (((uint32_t)0x48100e >> ((uint32_t)v1 & 0x1f)) & 1) {
-        return sub_1440aa8b0(a1, a2, 14);
+        return ((int8_t (*)(FD_ANYARGS))sub_1440aa8b0)(a1, a2, 14);
     }
-    return sub_1440aa910(a1, a2, 14);
+    return ((uint64_t (*)(FD_ANYARGS))sub_1440aa910)(a1, a2, 14);
 }
 
 struct s_1440ab730_0 *sub_1440ab730(struct s_1440ab730_0 *a1, uint32_t a2, uint8_t a3)

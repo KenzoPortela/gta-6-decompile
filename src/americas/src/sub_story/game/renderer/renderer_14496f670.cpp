@@ -46,7 +46,7 @@ int8_t sub_14496f6d0(struct s_14496f6d0_0 *a1)
     }
     v6 = v1->f0x20_32;
     v7 = v1->f0x28_32;
-    local_18 = *(uint128_u *)((void *)v1 + 16);
+    local_18 = *(uint128_u *)(((char *)((void *)v1)) + 16);
     v8 = sub_14496f670(v3->f0x10_64, (uint8_t)v1->f0x8_32, &local_18, v6, v7);
     *(uint64_u *)a1->f0x8_64 = (uint8_t)v8;
     return v8;

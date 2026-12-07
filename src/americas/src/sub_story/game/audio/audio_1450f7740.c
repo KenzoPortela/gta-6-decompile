@@ -592,7 +592,7 @@ int32_t sub_1450f7740(struct s_1450f7740_0 *a1, uint32_t a2)
             v2 = 0;
         } else {
             v96 = v95->f0xa0_32;
-            if ((uint8_t)sub_144d9d7a0((uint16_t)v96, v96 >> 16, 44)   == 0) {
+            if ((uint8_t)((int32_t (*)(FD_ANYARGS))sub_144d9d7a0)((uint16_t)v96, v96 >> 16, 44)   == 0) {
                 v2 = 0;
             } else {
                 v97 = (struct s_1450f7740_37 *)sub_144ee64a0((uint32_t)(int16_t)v96);

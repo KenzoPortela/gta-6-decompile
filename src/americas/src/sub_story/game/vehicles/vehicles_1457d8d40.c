@@ -29,7 +29,7 @@ void sub_1457d8d40(struct class_1466dcaa0 *a1)
 
     sub_1418dda50(a1);
     if ((uint8_t)sub_1406618e0(a1->f0x778_32, 14) != 0) {
-        sub_144b664f0(a1, 14);
+        ((void (*)(FD_ANYARGS))sub_144b664f0)(a1, 14);
     }
     sub_1418ddb70(a1);
     v1 = (struct class_1463cbb20 *)a1->f0x9a0_64;

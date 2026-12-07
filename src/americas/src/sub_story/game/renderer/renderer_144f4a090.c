@@ -178,8 +178,8 @@ int8_t sub_144f4a2f0(struct s_144f4a2f0_0 *a1, struct s_144f4a2f0_1 *a2, struct 
             }
             if (((v22 == -1) | (v21 == v22)) == 0) {
                 if (v21 != -1) {
-                    sub_144f4a750(v16, insert128(xmm0, as_u32((float)v22), 0, 32), 1,   &v23);
-                    sub_144f4a750(v16, insert128(__clobbered_xmm2, as_u32((float)v21), 0, 32), 1,   &v24);
+                    ((uint64_t (*)(FD_ANYARGS))sub_144f4a750)(v16, insert128(xmm0, as_u32((float)v22), 0, 32), 1,   &v23);
+                    ((uint64_t (*)(FD_ANYARGS))sub_144f4a750)(v16, insert128(__clobbered_xmm2, as_u32((float)v21), 0, 32), 1,   &v24);
                     v25 = v_shuffle32x4(v24, v23, 0, 4, 2, 3);
                     v26 = v_fmax_x86_32x4(v25 ^ u128(0x8000000080000000, 0x8000000080000000), v25);
                     v21 = !(as_f32((uint32_t)v_shuffle32x4(v26, v26, 1, 1, 3, 3)) >= as_f32((uint32_t)v26)) ? v22 : v21;
@@ -199,7 +199,7 @@ int8_t sub_144f4a2f0(struct s_144f4a2f0_0 *a1, struct s_144f4a2f0_1 *a2, struct 
                 v29 = insert128(xmm2, as_u32((float)v27), 0, 32);
                 v28 = 0.0f;
             }
-            sub_144f4a750(v16, v29, 1,   &v30,   &v31);
+            ((uint64_t (*)(FD_ANYARGS))sub_144f4a750)(v16, v29, 1,   &v30,   &v31);
             v32 = as_f32((uint32_t)v31) + v28;
             *(float_u *)a4 = v32;
             if (a3->f0xc9_8 == 255) {
@@ -226,7 +226,7 @@ int8_t sub_144f4a2f0(struct s_144f4a2f0_0 *a1, struct s_144f4a2f0_1 *a2, struct 
                 v38 = v_shuffle32x4(v_fmul32x4(v37, v37), 0, 0, 1, 2, 7);
                 v39 = v_fadd32x4(v_shuffle32x4(v38, v38, 0, 2, 4, 6), v_shuffle32x4(v38, v38, 1, 3, 5, 7));
                 if (!(as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v39, v39, 0, 2, 4, 6), v_shuffle32x4(v39, v39, 1, 3, 5, 7))) > 56.25f)) {
-                    sub_144f4a750(v16, insert128(__clobbered_xmm2, as_u32((float)*(int32_u *)local_88 + as_f32(local_8c)), 0, 32), 1,   &v40);
+                    ((uint64_t (*)(FD_ANYARGS))sub_144f4a750)(v16, insert128(__clobbered_xmm2, as_u32((float)*(int32_u *)local_88 + as_f32(local_8c)), 0, 32), 1,   &v40);
                     v41 = as_f32((uint32_t)v40) - *(float_u *)(sub_144f4a770(a3) + 140);
                     *(float_u *)a4 = v41;
                     v42 = (struct s_144f4a2f0_36 *)sub_144f4a770(a3);

@@ -20,7 +20,7 @@ void sub_145239920(struct s_145239920_0 *a1, float a2)
         } else {
             v3 = 10;
         }
-        sub_145239970(v3,   &v4);
+        ((void (*)(FD_ANYARGS))sub_145239970)(v3,   &v4);
         v1 = as_f32((uint32_t)v4);
     }
     a1->f0x10_f32 = v1;

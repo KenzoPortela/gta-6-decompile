@@ -94,7 +94,7 @@ uint64_t sub_14532f2d0(struct s_14532f2d0_0 *a1, uint16_t a2)
         v22 = (uint32_t)v20 == -1 ? v21 : ((int32_t)v20 <= v12->f0x48_16 ? v21 : ((int32_t)v20 < v12->f0x4e_16 ? 0 : v21));
         v23 = (struct s_1405ecc30_0 *)sub_140575280(*(uint32_u *)((a1->f0x8_64 & 0xfffffffffffffff0) + 156));
         if (v23 != NULL) {
-            v24 = (int32_t)sub_1405ecc30(v23, (uint32_t)v6, 0)   > -1 ? 0 : v22;
+            v24 = (int32_t)((int32_t (*)(FD_ANYARGS))sub_1405ecc30)(v23, (uint32_t)v6, 0)   > -1 ? 0 : v22;
         } else {
             v24 = v22;
         }

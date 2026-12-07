@@ -10,7 +10,7 @@
 int32_t sub_1451180f0(uint32_t a1)
 {
     if (a1 > 3) {
-        sub_1402675a0(&g_146c69b08, 1, __noarg, 429, 0x1691f68d, 2, a1);
+        ((uint64_t (*)(FD_ANYARGS))sub_1402675a0)(&g_146c69b08, 1, __noarg, 429, 0x1691f68d, 2, a1);
         return 0;
     }
     return sub_145118150(g_149848c70 + (uint64_t)a1 * 5080);

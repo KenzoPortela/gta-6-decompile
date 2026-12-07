@@ -26,12 +26,12 @@ uint64_t class_146633790::vf7(uint64_t a2, struct s_140724e30_0 *a3, void *a4)
     uint8_t local_98[32];
     uint8_t local_78[32];
 
-    v1 = *(ptr_u *)a4;
+    v1 = ((struct s_140724e30_0 *)(*(ptr_u *)a4));
     *(uint64_u *)&local_11c[12] = a2;
     *(ptr_u *)&local_11c[4] = a4;
     *(ptr_u *)&local_108[8] = a3;
-    sub_1413367a0(a3, 0, local_78);
-    sub_1413367a0(v1, 0, local_98);
+    sub_1413367a0(a3, 0, ((struct s_1413367a0_2 *)(local_78)));
+    sub_1413367a0(v1, 0, ((struct s_1413367a0_2 *)(local_98)));
     v2 = (struct s_14457e540_33 *)this->f0x8_64;
     VCALL(v2, 5)(v2, local_108);
     v3 = (struct s_14457e540_34 *)v1->f0x10_64;

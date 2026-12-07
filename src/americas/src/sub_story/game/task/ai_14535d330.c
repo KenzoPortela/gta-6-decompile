@@ -105,7 +105,7 @@ void sub_14535d330(struct s_14535d330_0 *a1, struct s_144f7b3a0_0 *a2, struct s_
                     sub_144f7ad70(v19->f0x8_32, v19->f0xc_8, local_4e8, (void *)v19 + 64);
                     sub_144f7ad70(v19->f0x8_32, v19->f0xc_8, &local_448, (void *)v19 + 48);
                     v24 = v_fsub32x4(*(uint128_t *)local_4e8, local_448);
-                    sub_144f7ab60(v21, &local_458,   &v25);
+                    ((void (*)(FD_ANYARGS))sub_144f7ab60)(v21, &local_458,   &v25);
                     v26 = v_shuffle32x4(v_fmul32x4(v24, local_458), 0, 0, 1, 2, 7);
                     v27 = v_fadd32x4(v_shuffle32x4(v26, v26, 0, 2, 4, 6), v_shuffle32x4(v26, v26, 1, 3, 5, 7));
                     v28 = v_fadd32x4(v_shuffle32x4(v27, v27, 0, 2, 4, 6), v_shuffle32x4(v27, v27, 1, 3, 5, 7));

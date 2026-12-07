@@ -295,12 +295,12 @@ void sub_14535ee20(struct s_14535ee20_0 *a1, uint32_t a2)
         }
         v9 = v2 * 1296;
         if (*(uint64_u *)&g_149e4ec18 == 0) {
-            v10 = (void *)sub_144d9c160(v9, 16);
+            v10 = (void *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(v9, 16);
             v11 = 2;
         } else {
             v12 = sub_1401379f0(v9 + 16);
             if (v12 == 0) {
-                v10 = (void *)sub_144d9c160(v9, 16);
+                v10 = (void *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(v9, 16);
                 v11 = 2;
             } else {
                 v13 = (void *)(v12 + ((uint64_t)(((uint8_t)v12 & 8) == 0) << 3));

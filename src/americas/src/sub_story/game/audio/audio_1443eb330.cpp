@@ -19,20 +19,20 @@ int8_t class_14661e7f0::vf4(struct s_14004dc20_0 *a2)
     struct s_1443eb330_32 *v5;
     struct s_1443eb330_33 *v6;
 
-    v1 = sub_144e6ea00(a2, this->f0x10_32);
+    v1 = ((uint64_t)(sub_144e6ea00(a2, this->f0x10_32)));
     if (v1 == 0 || v1 != *(uint64_u *)&g_14ab56e38) {
         return 0;
     }
     if (this->f0x18_32 == 0) {
         return 0;
     }
-    v2 = sub_144e6ea20(a2, this->f0x14_32);
-    v3 = *(ptr_u *)&g_14a9b3e18;
+    v2 = ((uint64_t)(sub_144e6ea20(a2, this->f0x14_32)));
+    v3 = ((struct s_140040480_0 *)(*(ptr_u *)&g_14a9b3e18));
     v4 = this->f0x18_32;
     if (v2 == 0) {
         v5 = (struct s_1443eb330_32 *)sub_140040480(v3, v4);
     } else {
-        v5 = (struct s_1443eb330_32 *)sub_140d23170(v3, v4, v2);
+        v5 = (struct s_1443eb330_32 *)sub_140d23170(v3, v4, ((void *)(v2)));
     }
     if (v5 == NULL) {
         return 0;

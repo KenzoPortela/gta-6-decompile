@@ -207,7 +207,7 @@ int8_t sub_14515c5a0(struct s_14515c5a0_0 *a1, struct s_14515c5a0_1 *a2, float a
                 *(uint32_u *)&local_a8[44] = 0;
                 *(uint16_u *)&local_a8[33] = 1;
                 *(uint32_u *)&local_a8[40] = v1->f0x1684_32 + 1;
-                sub_144dc76b0(v1, *(uint128_u *)((void *)a1 + 0x2fd0) ^ u128(0x8000000080000000, 0x8000000080000000), __noarg, __noarg,   &v7);
+                ((uint64_t (*)(FD_ANYARGS))sub_144dc76b0)(v1, *(uint128_u *)((void *)a1 + 0x2fd0) ^ u128(0x8000000080000000, 0x8000000080000000), __noarg, __noarg,   &v7);
                 *(uint32_u *)&local_a8[36] = f32_to_i32_trunc(as_f32((uint32_t)v7));
                 v8 = sub_1451bb950(v1, local_a8);
                 if ((uint8_t)v8 != 0) {

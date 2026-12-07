@@ -6,5 +6,5 @@
 
 uint64_t class_146673230__deleting_dtor_thunk(void *a1, uint32_t a2)
 {
-    return ((struct class_146673230 *)((struct class_146673230 *)((uint64_t)a1 - 264)))->deleting_dtor(a2);
+    return ((uint64_t)(((struct class_146673230 *)((struct class_146673230 *)((uint64_t)a1 - 264)))->deleting_dtor(a2)));
 }

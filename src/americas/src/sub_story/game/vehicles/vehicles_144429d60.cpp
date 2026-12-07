@@ -19,7 +19,7 @@ int8_t class_1466022d0::vf4(struct s_14004dc20_0 *a2)
     if (v1 != NULL) {
         v2 = (struct s_144429d60_33 *)sub_144f3aef0(v1->f0x9c_32);
         if (v2 != NULL) {
-            v3 = sub_141ad1580(v2->f0xa50_64);
+            v3 = sub_141ad1580(((struct s_1401fc5c0_39 *)(v2->f0xa50_64)));
             return this->f0x14_32 == (uint32_t)v3;
         }
     }

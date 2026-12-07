@@ -28,7 +28,7 @@ int32_t class_1465f9fd0::vf11(uint64_t a2, struct s_140140740_2 *a3, struct s_14
     v2 = this->f0xfc_16;
     v3 = (void *)this->f0x18_64;
     local_44 = 0;
-    v4 = v3 + (v2 & 0x1ff);
+    v4 = ((char *)(v3)) + (v2 & 0x1ff);
     v5 = this->vt->vf9(this, *(uint32_u *)v4, 0, &local_44);
     this->f0x198_64 = v5;
     if (v5 == 0) {
@@ -42,8 +42,8 @@ int32_t class_1465f9fd0::vf11(uint64_t a2, struct s_140140740_2 *a3, struct s_14
         v10 = (((v6 & 0x3000000000000) == 0x1000000000000) << 5) | (this->f0x1b2_8 & 0xc0) | (((v6 & 0xc0000000000) == 0x40000000000) << 4) | (((v6 & 0x300000000000) == 0x100000000000) << 2) | ((v9 == 0x10000000000) << 3) | (v8 == 1) | (((uint8_t)(((uint8_t)(v6 >> 38) & 3) - 1) < 2) << 1);
         v11 = ((uint64_t)0x1000000000000 & 0xffffffffffffff00) | v10;
         this->f0x1b2_8 = v10;
-        this->f0x1a8_32 = *(uint8_t *)(v4 + 4);
-        if (v7 < *(uint8_t *)(v4 + 5)) {
+        this->f0x1a8_32 = *(uint8_t *)(((char *)(v4)) + 4);
+        if (v7 < *(uint8_t *)(((char *)(v4)) + 5)) {
             return 9;
         }
         if (((v8 == 2) & (v9 != 0x10000000000)) == 1) {
@@ -61,14 +61,14 @@ int32_t class_1465f9fd0::vf11(uint64_t a2, struct s_140140740_2 *a3, struct s_14
             return 0;
         }
         sub_140b29190(this, __noarg, v11, __noarg);
-        sub_1411daa00(this,   &v15,   &v16);
+        ((void (*)(FD_ANYARGS))sub_1411daa00)(this,   &v15,   &v16);
         v17 = concat256_128(v15, v16);
         v18 = v_eq32x8(v17, v17);
-        v19 = xor256(v_eq16x16(v18, *(v256_u *)((void *)this + 180)), v18);
+        v19 = xor256(v_eq16x16(v18, *(v256_u *)(((char *)((void *)this)) + 180)), v18);
         v20 = movemask8x16(((uint128_t)v_truncsats16to8x8(extract128_256(v19, 128)) << 64) | v_truncsats16to8x8(trunc128_256(v19)));
         v21 = v20 - 1;
         if ((uint16_t)(v20 ^ v21) > (uint16_t)v21 && (this->f0x1b2_8 & 8) == 0) {
-            sub_145006230(this);
+            sub_145006230(((struct class_1465f9850 *)(this)));
         }
         v1 = 0;
     }

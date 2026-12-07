@@ -8,12 +8,12 @@
 
 uint64_t class_1462f30b0::vf7()
 {
-    return sub_1456fb4f0((void *)this + 48);
+    return sub_1456fb4f0(((struct s_142a560c0_0 *)(((char *)((void *)this)) + 48)));
 }
 
 void class_1462f30b0::vf8()
 {
-    sub_1456fb4c0((void *)this + 48); return;
+    sub_1456fb4c0(((struct s_142a560c0_0 *)(((char *)((void *)this)) + 48))); return;
 }
 
 void sub_1456fb4b0(struct s_1456fb4b0_0 *a1, void *a2)
@@ -38,7 +38,7 @@ void sub_1456fb4c0(struct s_1456fb4c0_0 *a1)
 
 uint64_t sub_1456fb4e0(void *a1)
 {
-    return sub_140cacb50(a1 + 88);
+    return sub_140cacb50(((struct s_140cacb50_0 *)(((char *)(a1)) + 88)));
 }
 
 uint64_t sub_1456fb4f0(struct s_1456fb4f0_0 *a1)

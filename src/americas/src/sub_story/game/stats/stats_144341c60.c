@@ -29,13 +29,13 @@ void sub_144341c60(uint32_t a1, uint32_t a2, uint32_t a3, void *a4)
         sub_1443417b0(v1);
         v2 = *(uint64_u *)&g_14aa553a0;
         if (v2 != 0) {
-            sub_144d9c130(v2, 72);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v2, 72);
         }
         *(uint64_u *)&g_14aa553a0 = 0;
     }
     v3 = *(uint64_u *)&g_14aa55398;
     if (v3 != 0) {
-        sub_144d9c130(v3, 64);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v3, 64);
     }
     *(uint64_u *)&g_14aa55398 = 0;
     v4 = sub_142f6a010(a1);

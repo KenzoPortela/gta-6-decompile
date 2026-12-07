@@ -25,20 +25,20 @@ struct s_144351f00_0 *sub_144351f00(struct s_144351f00_0 *a1, struct s_144351f00
         if (v4 == 0) {
             __trap("bp");
         }
-        v5 = v2 + 32;
+        v5 = ((char *)(v2)) + 32;
         a1->f0x0_32 = v1;
         v6 = 0;
         do {
             v7 = (void *)(v4 + v6);
             if (v7 != NULL) {
                 *(ptr_u *)v7 = (void *)&g_1465e5a20;
-                v8 = v5 + v6;
-                *(uint128_u *)(v7 + 8) = *(uint128_u *)(v8 - 24);
-                *(uint32_u *)(v7 + 24) = *(uint32_u *)(v8 - 8);
+                v8 = ((char *)(v5)) + v6;
+                *(uint128_u *)(((char *)(v7)) + 8) = *(uint128_u *)(((char *)(v8)) - 24);
+                *(uint32_u *)(((char *)(v7)) + 24) = *(uint32_u *)(((char *)(v8)) - 8);
                 *(ptr_u *)v7 = (void *)&g_1465e5a50;
                 v9 = *(uint128_u *)v8;
-                *(uint128_u *)(v7 + 44) = *(uint128_u *)(v8 + 12);
-                *(uint128_u *)(v7 + 32) = v9;
+                *(uint128_u *)(((char *)(v7)) + 44) = *(uint128_u *)(((char *)(v8)) + 12);
+                *(uint128_u *)(((char *)(v7)) + 32) = v9;
             }
             v6 = v6 + 64;
         } while (v3 != v6);
@@ -57,19 +57,19 @@ struct s_144351f00_0 *sub_144351f00(struct s_144351f00_0 *a1, struct s_144351f00
     if (v13 == 0) {
         __trap("bp");
     }
-    v14 = v11 + 40;
+    v14 = ((char *)(v11)) + 40;
     a1->f0x10_32 = v10;
     v15 = 0;
     do {
         v16 = (void *)(v13 + v15);
         if (v16 != NULL) {
             *(ptr_u *)v16 = (void *)&g_1465e5a20;
-            v17 = v14 + v15;
-            *(uint128_u *)(v16 + 8) = *(uint128_u *)(v17 - 32);
-            *(uint32_u *)(v16 + 24) = *(uint32_u *)(v17 - 16);
-            *(uint32_u *)(v16 + 32) = *(uint32_u *)(v17 - 8);
+            v17 = ((char *)(v14)) + v15;
+            *(uint128_u *)(((char *)(v16)) + 8) = *(uint128_u *)(((char *)(v17)) - 32);
+            *(uint32_u *)(((char *)(v16)) + 24) = *(uint32_u *)(((char *)(v17)) - 16);
+            *(uint32_u *)(((char *)(v16)) + 32) = *(uint32_u *)(((char *)(v17)) - 8);
             *(ptr_u *)v16 = (void *)&g_1465e5ae0;
-            *(uint64_u *)(v16 + 40) = *(uint64_u *)v17;
+            *(uint64_u *)(((char *)(v16)) + 40) = *(uint64_u *)v17;
         }
         v15 = v15 + 48;
     } while (v12 != v15);

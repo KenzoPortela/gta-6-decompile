@@ -23,12 +23,12 @@ void sub_145829080(struct s_145829080_0 *a1, uint128_t a2)
     if (v1 == NULL) {
         return;
     }
-    sub_1458292e0(a1, v1, 0);
+    ((void (*)(FD_ANYARGS))sub_1458292e0)(a1, v1, 0);
     v2 = (struct s_144ea5b80_0 *)a1->f0x10_64;
     if (v2 != NULL) {
         sub_144ea5b80(v2, v1); return;
     }
-    sub_144d9c130(v1, 32); return;
+    ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 32); return;
 }
 
 void sub_1458290e0(struct s_14186ab20_0 *a1, struct s_1458290e0_1 *a2)

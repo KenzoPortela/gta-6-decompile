@@ -16,10 +16,10 @@ uint64_t class_146319b90__vf6(uint64_t a1, uint64_t a2, void *a3)
     } else {
         *(uint128_t *)v1 = 0;
         ((struct class_14630eb10 *)((struct class_14630eb10 *)v1))->ctor();
-        v1->vt = (void *)&g_146319c40;
+        v1->vt = ((struct class_146319c40_vtbl *)((void *)&g_146319c40));
         v2 = (uint64_t)&g_146319c40;
     }
-    v3 = *(ptr_u *)a3;
+    v3 = ((struct class_146319c40 *)(*(ptr_u *)a3));
     if (v3 != NULL) {
         v2 = v3->vt->vf4(v3, 1);
     }

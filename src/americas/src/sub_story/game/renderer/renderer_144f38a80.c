@@ -35,7 +35,7 @@ void sub_144f38a80(uint8_t a1)
             v5 = (v3 << 3) + (uint64_t)g_149e46298;
             v6 = *(uint64_u *)*(uint64_u *)v5;
             if (v6 != 0) {
-                sub_144d9c130(v6, 24);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v6, 24);
                 *(uint64_u *)*(uint64_u *)v5 = 0;
                 v4 = *(uint32_u *)&g_149e46294;
             }

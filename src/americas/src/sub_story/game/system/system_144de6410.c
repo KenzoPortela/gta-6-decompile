@@ -702,7 +702,7 @@ uint64_t sub_144de7550(uint32_t a1, struct s_144de7550_1 *a2, uint32_t a3, uint1
     *(v256_u *)local_58 = *(v256_u *)((void *)a2 + 40);
     *(uint64_u *)&local_58[32] = a2->f0x48_64;
     v2 = (int16_t)sub_144de75c0(a1, a3 == 119);
-    sub_144de7060(v2, a4, local_58, v1,   &v3);
+    ((void (*)(FD_ANYARGS))sub_144de7060)(v2, a4, local_58, v1,   &v3);
     return v3;
 }
 
@@ -745,7 +745,7 @@ uint64_t sub_144de7660(void *a1, void *a2, void *a3, uint32_t a4, uint32_t a5, u
     *(v256_u *)local_58 = v_fmul32x8(*(v256_u *)(a1 + 0xd350), *(v256_u *)a2);
     *(uint128_t *)&local_58[32] = v_fmul32x4(*(uint128_t *)(a1 + 0xd370), *(uint128_u *)a3);
     v3 = (int16_t)sub_144de76f0(a1 + 9376, 1, a4 == 119);
-    sub_144de7060(v3, v1, local_58, v2,   &v4);
+    ((void (*)(FD_ANYARGS))sub_144de7060)(v3, v1, local_58, v2,   &v4);
     return v4;
 }
 

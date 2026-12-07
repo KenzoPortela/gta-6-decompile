@@ -29,7 +29,7 @@ int32_t class_1466cad90__vf0_off256(struct s_144a4d500_0 *a1, struct s_144a4d500
             ((struct class_14647d5e0 *)(v5))->ctor();
         }
         a2->f0x28_64 = (uint64_t)v5;
-        sub_144a4d5b0((uint8_t)a1->f0x124_32, a1->f0x138_64, &local_1c);
+        sub_144a4d5b0((uint8_t)a1->f0x124_32, ((struct s_140e18df0_33 *)(a1->f0x138_64)), &local_1c);
         v6 = local_1c;
         v5->f0xc_32 = v6;
         v4 = v6;

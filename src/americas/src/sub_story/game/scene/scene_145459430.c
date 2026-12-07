@@ -46,7 +46,7 @@ void sub_145459430(void)
     uint128_t v34;
 
     sub_144fab4b0(1);
-    sub_145459750(1);
+    ((uint64_t (*)(FD_ANYARGS))sub_145459750)(1);
     *(uint32_u *)&g_14957f19c = 0;
     v1 = *(uint32_u *)&g_14957f18c;
     if (v1 != 0) {

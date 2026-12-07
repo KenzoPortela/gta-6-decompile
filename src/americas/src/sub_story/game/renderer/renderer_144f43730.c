@@ -13,5 +13,5 @@ uint64_t sub_144f43730(uint32_t a1, void *a2)
         *(uint32_u *)a2 = 0xfffffff;
         return   v1;
     }
-    return sub_144d9edb0(*(uint32_u *)(*(uint64_u *)(*(uint64_u *)&g_14abcd210 + ((uint64_t)*(uint32_u *)&g_14ab5d128 << 3)) + 8), a2, a1);
+    return ((uint64_t (*)(FD_ANYARGS))sub_144d9edb0)(*(uint32_u *)(*(uint64_u *)(*(uint64_u *)&g_14abcd210 + ((uint64_t)*(uint32_u *)&g_14ab5d128 << 3)) + 8), a2, a1);
 }

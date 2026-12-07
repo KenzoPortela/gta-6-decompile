@@ -8,7 +8,7 @@
 
 uint64_t sub_143b92750(void *a1, uint32_t a2)
 {
-    return ((struct class_14652df90 *)((struct class_14652df90 *)((uint64_t)a1 - 16)))->deleting_dtor(a2);
+    return ((uint64_t)(((struct class_14652df90 *)((struct class_14652df90 *)((uint64_t)a1 - 16)))->deleting_dtor(a2)));
 }
 
 uint64_t class_14652f188::vf1()
@@ -61,11 +61,11 @@ uint64_t class_14652f188::vf1()
     if (v1 == 0) {
         v2 = 0;
     } else {
-        v3 = (void *)this + 112;
+        v3 = ((char *)((void *)this)) + 112;
         v4 = (uint64_t)v1 * 464;
         do {
             VCALL(v3, 0)(v3, 0);
-            v3 = v3 + 464;
+            v3 = ((char *)(v3)) + 464;
             v4 = v4 - 464;
         } while (v4 != 0);
         v2 = *(uint32_u *)&local_1ef8[7472];
@@ -86,15 +86,15 @@ uint64_t class_14652f188::vf1()
     if (v6 != this->f0x1e50_32) {
         this->f0x1e50_32 = v6;
     }
-    v7 = (void *)this + 7792;
+    v7 = ((char *)((void *)this)) + 7792;
     if ((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(*(uint128_t *)v7, *(uint128_u *)&local_1ef8[7680])) & 7) != 0) {
         *(uint128_t *)v7 = *(uint128_t *)&local_1ef8[7680];
     }
-    v8 = (void *)this + 7824;
+    v8 = ((char *)((void *)this)) + 7824;
     if ((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(*(uint128_t *)v8, *(uint128_u *)&local_1ef8[7712])) & 7) != 0) {
         *(uint128_t *)v8 = *(uint128_t *)&local_1ef8[7712];
     }
-    v9 = (void *)this + 7856;
+    v9 = ((char *)((void *)this)) + 7856;
     if ((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(*(uint128_t *)v9, *(uint128_u *)&local_1ef8[7744])) & 7) != 0) {
         *(uint128_t *)v9 = *(uint128_t *)&local_1ef8[7744];
     }
@@ -143,15 +143,15 @@ struct class_14652f188 *class_14652f188::deleting_dtor(uint64_t a2)
     void *v2;
     uint64_t v3, v4;
 
-    this->vt = (void *)&g_14652f188;
+    this->vt = ((struct class_14652f188_vtbl *)((void *)&g_14652f188));
     this->f0x30_64 = (uint64_t)&g_14652f1c0;
     v1 = this->f0x64_32;
     if (v1 != 0) {
-        v2 = (void *)this + 112;
+        v2 = ((char *)((void *)this)) + 112;
         v3 = (uint64_t)v1 * 464;
         for (;;) {
             VCALL(v2, 0)(v2, 0);
-            v2 = v2 + 464;
+            v2 = ((char *)(v2)) + 464;
             a2 = (uint32_t)a2;
             v4 = v3 - 464;
             if (v3 == 464) break;
@@ -160,7 +160,7 @@ struct class_14652f188 *class_14652f188::deleting_dtor(uint64_t a2)
     }
     this->f0x60_64 = 16;
     if ((uint32_t)a2 != 0) {
-        sub_144d9c130(this, 64);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 64);
     }
     return this;
 }
@@ -169,7 +169,7 @@ struct class_14652df90 *class_14652df90::deleting_dtor(uint32_t a2)
 {
     this->dtor();
     if (a2 != 0) {
-        sub_144d9c130(this, 112);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 112);
     }
     return this;
 }

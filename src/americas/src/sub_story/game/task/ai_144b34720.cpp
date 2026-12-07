@@ -18,7 +18,7 @@ void *class_1466d7820::vf142(void *a2, uint64_t x1)
         if (v2 != NULL) {
             v3 = (void *)v2->f0x11e8_64;
             if (v3 != NULL) {
-                *(uint128_t *)a2 = *(uint128_t *)(v3 + 0x27a0);
+                *(uint128_t *)a2 = *(uint128_t *)(((char *)(v3)) + 0x27a0);
                 return a2;
             }
         }

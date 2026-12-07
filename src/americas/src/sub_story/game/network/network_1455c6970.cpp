@@ -5,5 +5,5 @@
 
 void *class_146546bd0::vf16()
 {
-    return (void *)this + 2104;
+    return ((char *)((void *)this)) + 2104;
 }

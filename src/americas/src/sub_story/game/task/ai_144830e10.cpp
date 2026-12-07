@@ -6,5 +6,5 @@
 
 uint64_t class_146680850::vf3()
 {
-    return sub_140c152a0(this->f0x38_64, this->f0xe0_64);
+    return ((uint64_t (*)(FD_ANYARGS))sub_140c152a0)(this->f0x38_64, this->f0xe0_64);
 }

@@ -22,10 +22,10 @@ void *class_14674acb0::vf5(void *a2, uint64_t a3, struct s_14041fc70_0 *a4)
 
     v1 = this->f0x60_32;
     if ((((int64_t)a3 > -1) & (v1 <= a3)) != 0) {
-        v2 = *(ptr_u *)(this->f0x28_64 + 152);
-        sub_1417f52e0(local_38, 1125, *(uint64_u *)(v2->f0x10_64 + 536));
+        v2 = ((struct s_1402bc1e0_32 *)(*(ptr_u *)(this->f0x28_64 + 152)));
+        sub_1417f52e0(((struct s_1400262f0_0 *)(local_38)), 1125, ((struct class_146634c98 *)(*(uint64_u *)(v2->f0x10_64 + 536))));
         sub_1417f52d0(v2, local_38);
-        v3 = *(ptr_u *)&local_38[8];
+        v3 = ((struct s_1402bd670_32 *)(*(ptr_u *)&local_38[8]));
         v4 = v3->f0x18_32;
         v3->f0x18_32 = v4 - 1;
         if (v4 == 1) {

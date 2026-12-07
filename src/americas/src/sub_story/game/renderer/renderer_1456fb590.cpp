@@ -20,6 +20,6 @@ void class_14659e650::sub_1456fb590(void *a2)
     *(ptr_u *)&local_20[8] = (void *)sub_14230d820;
     *(ptr_u *)&local_20[16] = (void *)sub_1401167b0;
     *(ptr_u *)&local_20[24] = (void *)sub_140004380;
-    sub_141c47850(this, a2, local_20);
+    sub_141c47850(this, ((uint64_t)(a2)), ((struct s_140007b80_0 *)(local_20)));
     return;
 }

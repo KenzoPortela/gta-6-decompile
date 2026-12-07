@@ -200,7 +200,7 @@ void sub_1451dbe80(struct s_1451dbe80_0 *a1, uint64_t a2, uint64_t a3)
                 if (v14 != NULL) {
                     v20 = (struct s_1451dbe80_40 *)local_40;
                     v21 = v20->f0x28_64;
-                    sub_144fc2180(0, (int8_t)v20->f0x37_8 < 0 ? (uint64_t)&v20->f0x28_64 : (v21 != 0 ? v21 : (uint64_t)&g_14678d1bb),   &v22);
+                    ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, (int8_t)v20->f0x37_8 < 0 ? (uint64_t)&v20->f0x28_64 : (v21 != 0 ? v21 : (uint64_t)&g_14678d1bb),   &v22);
                     sub_140322260(v14, (uint32_t)v22);
                 }
             }

@@ -10,12 +10,12 @@ int8_t class_1463936d8::vf0(struct s_14005bce0_47 *a2, uint32_t a3, uint32_t a4)
     uint8_t v4;
 
     v1 = a2->f0x50_64;
-    v2 = sub_1454126e0(v1, a3);
+    v2 = ((uint64_t)(sub_1454126e0(((void *)(v1)), a3)));
     v3 = this->f0x10_64;
     if ((*(uint64_u *)v2 & v3) != 0) {
         v4 = 1;
     } else {
-        v5 = sub_1454126e0(v1, a4);
+        v5 = ((uint64_t)(sub_1454126e0(((void *)(v1)), a4)));
         v4 = (*(uint64_u *)v5 & v3) == 0;
     }
     return v4;

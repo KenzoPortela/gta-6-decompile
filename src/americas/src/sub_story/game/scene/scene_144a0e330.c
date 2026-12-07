@@ -89,5 +89,5 @@ struct s_144a0e4c0_0 *sub_144a0e4c0(struct s_144a0e4c0_0 *a1, uint64_t a2, uint6
     if (((v1 == NULL) | (a1->f0x68_32 == 0)) != 0 || (v1->f0xd0_32 & 0x7ff) != 466) {
         return a1;
     }
-    return sub_1449c6ef0(v1, 0x40000, (a3 & 0xffffffffffffff00) | ((a1->f0x25c_8 & 2) >> 1));
+    return ((uint64_t (*)(FD_ANYARGS))sub_1449c6ef0)(v1, 0x40000, (a3 & 0xffffffffffffff00) | ((a1->f0x25c_8 & 2) >> 1));
 }

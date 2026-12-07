@@ -18,7 +18,7 @@ uint64_t class_1465ff750::vf4()
         v2 = 0;
         return (v2 & 0xffffffffffffff00) | ((uint8_t)v2 & 1);
     }
-    v3 = sub_142b0da50(v1, this->f0x14_32,   &v4);
+    v3 = ((int32_t (*)(FD_ANYARGS))sub_142b0da50)(v1, this->f0x14_32,   &v4);
     if (this->f0x20_8 == 1) {
         v2 = (v3 & 0xffffffffffffff00) | (uint8_t)((uint32_t)v3 != 0);
         return (v2 & 0xffffffffffffff00) | ((uint8_t)v2 & 1);

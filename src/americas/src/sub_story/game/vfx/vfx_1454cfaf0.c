@@ -66,7 +66,7 @@ void sub_1454cfaf0(struct s_1454cfaf0_0 *a1, uint64_t a2)
     if ((uint8_t)sub_140eed590(v7, 0) == 0) {
         return;
     }
-    v8 = sub_140eed630(v7, 0);
+    v8 = ((void * (*)(FD_ANYARGS))sub_140eed630)(v7, 0);
     *(uint64_u *)&local_118[24] = v8;
     if (v8 == 0) {
         return;

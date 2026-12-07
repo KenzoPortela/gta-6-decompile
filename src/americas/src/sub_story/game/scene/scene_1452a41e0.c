@@ -24,5 +24,5 @@ void sub_1452a41e0(struct s_1452a41e0_0 *a1, struct s_1452a41e0_1 *a2)
     *(uint128_t *)((void *)v1 + 32) = v_fmul32x4(v_fadd32x4(v2, v3), u128(0x3f0000003f000000, 0x3f0000003f000000));
     *(uint128_t *)((void *)v1 + 48) = v_fmul32x4(v_fmuladd32x4(v_fneg32x4(v_fmuladd32x4(v4, v6, u128(0xbf800000bf800000, 0xbf800000bf800000))), v6, v6), u128(0x477ffe00477ffe00, 0x477ffe00477ffe00));
     *(uint128_t *)((void *)v1 + 64) = v_fmul32x4(v_fmuladd32x4(v_fmuladd32x4(v_fneg32x4(v5), u128(0x477ffe00477ffe00, 0x477ffe00477ffe00), u128(0x3f8000003f800000, 0x3f8000003f800000)), v5, v5), v4);
-    sub_14048de20(a1->f0xa0_64, a2->f0x0_64, (uint8_t)a2->f0x8_32); return;
+    ((void (*)(FD_ANYARGS))sub_14048de20)(a1->f0xa0_64, a2->f0x0_64, (uint8_t)a2->f0x8_32); return;
 }

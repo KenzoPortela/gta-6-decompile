@@ -140,7 +140,7 @@ void sub_1451c1c70(struct class_1466be710 *a1, struct s_1451c1c70_1 *a2, void *a
                 if ((uint8_t)v20 == 0) {
                     v21 = *(uint8_t *)(a1->f0x270_64 + 678);
                     if ((v21 & 4) == 0 && (v21 & 1) == 0) {
-                        sub_1402f7a20(a1, a2, v17,   &v22);
+                        ((void (*)(FD_ANYARGS))sub_1402f7a20)(a1, a2, v17,   &v22);
                         *(float_u *)a3 = f32_min_x86(*(float_u *)a3, as_f32((uint32_t)v22));
                         goto L_b11;
                     }
@@ -195,7 +195,7 @@ L_b11:
                 if (v34 != NULL) {
                     if (((uint8_t (*)(FD_ANYARGS))VCALL(v34, 28))(v34)   != 0) {
                         if ((uint64_t)v31 == sub_144f3a220(v33->f0xe80_32)) {
-                            sub_142e3cef0(v34 + 1200,   &v35);
+                            ((__regs_t (*)(FD_ANYARGS))sub_142e3cef0)(v34 + 1200,   &v35);
                             if (f32_lessgreater(as_f32((uint32_t)v35), -1.0f) || f32_unordered(as_f32((uint32_t)v35), -1.0f)) {
                                 v36 = as_f32((uint32_t)v35) - v2;
                                 if (!(1e-6f >= f32_max_x86(as_f32((uint32_t)(insert128(v35, as_u32(v36), 0, 32) ^ u128(0x8000000080000000, 0x8000000080000000))), v36))) {
@@ -231,7 +231,7 @@ L_b11:
                                 if (v46 == v48) goto L_b17;
                                 v47 = v47 + 160;
                             }
-                            sub_1402f7a20(a1, a2, v48,   &v49);
+                            ((void (*)(FD_ANYARGS))sub_1402f7a20)(a1, a2, v48,   &v49);
                             if (!(0.0f >= as_f32((uint32_t)v49))) {
                                 v50 = f32_min_x86(*(float_u *)a3, as_f32((uint32_t)v49));
                                 *(float_u *)a3 = v50;
@@ -273,7 +273,7 @@ L_b18:
         v57 = *(float_u *)a3;
     }
     if (v57 > 1e-6f) {
-        sub_1402f4d00(a2,   &v58);
+        ((__regs_t (*)(FD_ANYARGS))sub_1402f4d00)(a2,   &v58);
         *(float_u *)a3 = f32_min_x86(*(float_u *)a3, as_f32((uint32_t)v58));
     }
     v59 = *(ptr_u *)&g_14ab56e38;

@@ -54,7 +54,7 @@ uint64_t sub_1442c9710(struct s_1442c9710_0 *a1)
         if (v9 >= 0) {
             *(uint32_u *)&local_a8[16] = v9;
         }
-        v2 = sub_140adf130(v1, local_a8, 0);
+        v2 = ((uint64_t (*)(FD_ANYARGS))sub_140adf130)(v1, local_a8, 0);
     }
     return v2;
 }

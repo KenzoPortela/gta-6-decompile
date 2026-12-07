@@ -34,12 +34,12 @@ int8_t class_1466045b0::vf4(struct s_14004dc20_0 *a2)
         v5 = this->f0x1c_32;
         v6 = 0;
     } else {
-        sub_145224aa0(local_68, v3);
+        sub_145224aa0(((struct s_1400ff690_0 *)(local_68)), v3);
         v4 = as_f32((uint32_t)sub_145158630(v2, this->f0x18_32, local_68));
         v5 = this->f0x1c_32;
         v6 = (uint64_t)local_68;
     }
-    v7 = sub_145158630(v2, v5, v6);
+    v7 = sub_145158630(v2, v5, ((void *)(v6)));
     if (v4 > as_f32((uint32_t)v7)) {
         return 1;
     }

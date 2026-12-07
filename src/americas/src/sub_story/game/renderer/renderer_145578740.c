@@ -34,7 +34,7 @@ void sub_145578740(void)
     if (((uint32_t)99 >> (v3 & 0x1f)) & 1) {
         v5 = ((uint64_t)v3 << 2) + (uint64_t)g_1463fa5d0;
         v6 = *(uint32_u *)v5;
-    } else if (((v2 != 3) | (uint8_t)sub_144f5de40(99)) == 0) {
+    } else if (((v2 != 3) | (uint8_t)((int8_t (*)(FD_ANYARGS))sub_144f5de40)(99)) == 0) {
         if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
             sub_1455db994();
             v7 = (void *)*(uint64_t __seg_gs *)0x58;

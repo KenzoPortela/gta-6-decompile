@@ -20,9 +20,9 @@ uint64_t sub_143c93c20(struct s_143c93c20_0 *a1, uint32_t a2)
 
     v1 = a1->f0x1550_32;
     local_38 = *(uint128_t *)((void *)a1 + 5440);
-    sub_144edcc50(&local_38, v1, 1,   &v2);
+    ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_38, v1, 1,   &v2);
     v3 = (struct s_144e2d5a0_0 *)sub_144edcaf0(a1);
-    sub_141083180(a1->f0x8_64, local_40, v3, v2,   &v4);
+    ((void (*)(FD_ANYARGS))sub_141083180)(a1->f0x8_64, local_40, v3, v2,   &v4);
     v5 = *(float_u *)local_40;
     v6 = *(float_u *)&local_40[4];
     if (!(f32_max_x86(as_f32(as_u32(v5) ^ 0x80000000), v5) > 0.01f)) {

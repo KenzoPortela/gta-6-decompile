@@ -45,7 +45,7 @@ uint64_t sub_1453b1570(struct s_1453b1570_0 *a1, struct s_1453b1570_1 *a2)
     v8 = a2->f0xc4_32;
     if (v8 == a2->f0xc0_32) {
         v9 = v8 >> 1;
-        sub_142aea220((void *)a2 + 192, (v8 > 1 ? v9 : 1) + v8, (uint8_t)v9);
+        ((void (*)(FD_ANYARGS))sub_142aea220)((void *)a2 + 192, (v8 > 1 ? v9 : 1) + v8, (uint8_t)v9);
         v10 = a2->f0xc4_32;
     } else {
         v10 = v8;

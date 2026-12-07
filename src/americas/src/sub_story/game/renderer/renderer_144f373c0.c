@@ -155,7 +155,7 @@ int32_t sub_144f37580(struct s_144f37580_0 *a1, struct s_144f37580_1 *a2)
             v5 = *(uint32_u *)&local_88[16];
             *(ptr_u *)local_98 = local_88;
             *(uint32_u *)&local_98[8] = v5;
-            sub_144f37b70(local_98,   &rax);
+            ((void (*)(FD_ANYARGS))sub_144f37b70)(local_98,   &rax);
             v6 = *(uint32_u *)&local_98[8];
             v7 = *(uint32_u *)&local_b0[8];
             if (v7 != v6) {
@@ -168,7 +168,7 @@ int32_t sub_144f37580(struct s_144f37580_0 *a1, struct s_144f37580_1 *a2)
                         v2 = *(uint64_u *)local_a0 == v8->f0x8_64 ? 1 : (uint32_t)(uint8_t)v2;
                     }
                     *(uint32_u *)&local_b0[8] = v9 + 1;
-                    sub_144f37b70(local_b0,   &rax);
+                    ((void (*)(FD_ANYARGS))sub_144f37b70)(local_b0,   &rax);
                     v11 = *(uint32_u *)&local_b0[8];
                     if (v11 == v6) {
                         r15 = (uint64_t)local_a0;
@@ -194,7 +194,7 @@ int32_t sub_144f37580(struct s_144f37580_0 *a1, struct s_144f37580_1 *a2)
             v12 = *(uint32_u *)&local_88[16];
             *(ptr_u *)local_98 = local_88;
             *(uint32_u *)&local_98[8] = v12;
-            sub_144f37b70(local_98,   &rax);
+            ((void (*)(FD_ANYARGS))sub_144f37b70)(local_98,   &rax);
             v13 = *(uint32_u *)&local_98[8];
             v14 = *(uint32_u *)&local_b0[8];
             if (v14 == v13) {
@@ -213,7 +213,7 @@ int32_t sub_144f37580(struct s_144f37580_0 *a1, struct s_144f37580_1 *a2)
                     }
                 continue_b44:
                     *(uint32_u *)&local_b0[8] = v15 + 1;
-                    sub_144f37b70(local_b0,   &rax);
+                    ((void (*)(FD_ANYARGS))sub_144f37b70)(local_b0,   &rax);
                     v19 = *(uint32_u *)&local_b0[8];
                     v15 = v19;
                 } while (v15 != v13);
@@ -229,7 +229,7 @@ int32_t sub_144f37580(struct s_144f37580_0 *a1, struct s_144f37580_1 *a2)
         v20 = *(uint32_u *)&local_88[16];
         *(ptr_u *)local_98 = local_88;
         *(uint32_u *)&local_98[8] = v20;
-        sub_144f37b70(local_98,   &rax);
+        ((void (*)(FD_ANYARGS))sub_144f37b70)(local_98,   &rax);
         v21 = *(uint32_u *)&local_98[8];
         v22 = *(uint32_u *)&local_b0[8];
         if (v22 != v21) {
@@ -249,7 +249,7 @@ int32_t sub_144f37580(struct s_144f37580_0 *a1, struct s_144f37580_1 *a2)
                     v2 = *(uint32_u *)local_a0 == v28 ? 1 : (uint32_t)(uint8_t)v2;
                 }
                 *(uint32_u *)&local_b0[8] = v23 + 1;
-                sub_144f37b70(local_b0,   &rax);
+                ((void (*)(FD_ANYARGS))sub_144f37b70)(local_b0,   &rax);
                 v29 = *(uint32_u *)&local_b0[8];
                 if (v29 == v21) {
                     r15 = (uint64_t)local_a0;

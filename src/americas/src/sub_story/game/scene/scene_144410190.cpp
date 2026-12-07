@@ -26,7 +26,7 @@ int8_t class_14660e510::vf4(struct s_14004dc20_0 *a2)
         return 0;
     }
     v3 = v2->f0x28_16;
-    v4 = *(ptr_u *)&g_14abb6918;
+    v4 = ((struct s_140001440_34 *)(*(ptr_u *)&g_14abb6918));
     v5 = 0;
     v6 = 16;
     do {
@@ -39,9 +39,9 @@ int8_t class_14660e510::vf4(struct s_14004dc20_0 *a2)
         if ((v9 & 0x7fe0000) != (v7 & 0xfffe0000)) goto continue_14441024d;
         v10 = (void *)v4->f0x0_64;
         if (v10 == NULL) goto continue_14441024d;
-        v11 = v10 + v8 * v4->f0x8_32;
+        v11 = ((char *)(v10)) + v8 * v4->f0x8_32;
         if (v11 == v1) goto continue_14441024d;
-        v12 = sub_144dd7540(*(uint32_u *)(v11 + 156));
+        v12 = sub_144dd7540(*(uint32_u *)(((char *)(v11)) + 156));
         if (v12 != 0) {
             return 1;
         }

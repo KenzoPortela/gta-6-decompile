@@ -21,7 +21,7 @@ uint64_t class_1466c8430::vf4()
     v3 = 0;
     do {
         v4 = this->f0x48_64;
-        v5 = *(ptr_u *)(v4 + v3 + 16);
+        v5 = ((struct class_1466c83b0 *)(*(ptr_u *)(v4 + v3 + 16)));
         if (v5 != NULL) {
             v4 = sub_144a1db40(v5);
         }

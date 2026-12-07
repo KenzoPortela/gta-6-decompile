@@ -35,7 +35,7 @@ void sub_1456a6680(void *a1, void *a2)
     ((struct class_146681240 *)((struct class_146681240 *)local_50))->ctor();
     ((struct class_146681240 *)(local_50))->sub_14002b5a0();
     local_68 = *(uint128_t *)a2;
-    sub_1456a66d0(local_38, a1, local_50, &local_68);
+    sub_1456a66d0(local_38, a1, ((struct s_140025f40_1 *)(local_50)), &local_68);
     return;
 }
 
@@ -45,7 +45,7 @@ uint64_t sub_1456a66d0(void *a1, void *a2, struct s_140025f40_1 *a3, void *a4)
     uint128_t local_18;
 
     local_18 = *(uint128_t *)a4;
-    sub_1456a66f0(a1, a2, a3, &local_18,   &v1);
+    ((void (*)(FD_ANYARGS))sub_1456a66f0)(a1, a2, a3, &local_18,   &v1);
     return v1;
 }
 
@@ -55,9 +55,9 @@ void sub_1456a66f0(void *a1, void *a2, struct s_140025f40_1 *a3, void *a4)
     uint128_t local_28;
 
     local_28 = *(uint128_t *)a4;
-    sub_140025f40(a1, a3, &local_28);
+    sub_140025f40(a1, a3, ((struct s_140025f40_2 *)(&local_28)));
     local_38 = *(uint128_t *)a1;
-    sub_14002b5c0(a2, a3, &local_38);
+    sub_14002b5c0(a2, a3, ((struct s_14002b5c0_2 *)(&local_38)));
     return;
 }
 
@@ -92,7 +92,7 @@ void sub_1456a67b0(void *a1, void *a2, void *a3, void *a4)
 
     local_28 = *(uint128_t *)a4;
     sub_144e23010(a1, a3, &local_28);
-    v1 = *(uint128_t *)(a3 + 16);
+    v1 = *(uint128_t *)(((char *)(a3)) + 16);
     local_48 = *(uint128_t *)a1;
     local_38 = v1;
     sub_14001b840(a2, &local_38, &local_48);

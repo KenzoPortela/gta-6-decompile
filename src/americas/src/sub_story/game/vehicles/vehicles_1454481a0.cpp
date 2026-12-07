@@ -5,7 +5,7 @@
 
 void *class_1462061c0::vf71(void *a2, uint64_t x1)
 {
-    *(uint128_t *)a2 = *(uint128_t *)((void *)this + 240);
-    *(uint128_t *)(a2 + 16) = *(uint128_t *)((void *)this + 256);
+    *(uint128_t *)a2 = *(uint128_t *)(((char *)((void *)this)) + 240);
+    *(uint128_t *)(((char *)(a2)) + 16) = *(uint128_t *)(((char *)((void *)this)) + 256);
     return a2;
 }

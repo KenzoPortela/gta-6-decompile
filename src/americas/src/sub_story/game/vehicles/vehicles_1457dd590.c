@@ -38,7 +38,7 @@ int32_t class_146369840__vf2(uint64_t a1, void *a2)
         return 0;
     }
     local_288 = *(uint128_t *)((void *)v1 + 112);
-    sub_144dc3790(&local_288, local_228, 4);
+    ((uint128_t (*)(FD_ANYARGS))sub_144dc3790)(&local_288, local_228, 4);
     *(v256_u *)local_248 = v256(0, 0, 0, 0);
     *(uint64_u *)&local_228[16] = 0x142480000;
     *(uint8_t *)&local_228[24] = 0;

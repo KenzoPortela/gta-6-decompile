@@ -37,7 +37,7 @@ uint64_t class_14661d5f0::vf4(struct s_14004dc20_0 *a2)
     }
     v5 = v4->f0x149c_32;
     if (v5 > 4) {
-        v6 = (uint8_t)sub_140a422f0(sub_144e2d5a0((void *)v4 + 5264, v4->f0x8_64 & 0xfffffffffffffff0, local_14, 0, 0)) < 2;
+        v6 = (uint8_t)sub_140a422f0(sub_144e2d5a0(((struct s_140341340_1 *)(((char *)((void *)v4)) + 5264)), ((struct s_1400016d0_33 *)(v4->f0x8_64 & 0xfffffffffffffff0)), local_14, 0, 0)) < 2;
     } else {
         v6 = lshr8(3, (uint8_t)v5 & 0x1f);
     }

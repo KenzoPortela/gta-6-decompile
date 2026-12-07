@@ -18,7 +18,7 @@ void sub_144219000(struct s_144219000_0 *a1)
         do {
             v5 = *(uint64_u *)(v2 + v4);
             if (v5 != 0) {
-                sub_144d9c130(v5, 24);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v5, 24);
             }
             v4 = v4 + 8;
         } while (v3 != v4);
@@ -31,7 +31,7 @@ void sub_144219000(struct s_144219000_0 *a1)
         do {
             v10 = *(uint64_u *)(v7 + v9);
             if (v10 != 0) {
-                sub_144d9c130(v10, 24);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v10, 24);
             }
             v9 = v9 + 8;
         } while (v8 != v9);
@@ -44,7 +44,7 @@ void sub_144219000(struct s_144219000_0 *a1)
         do {
             v15 = *(uint64_u *)(v12 + v14);
             if (v15 != 0) {
-                sub_144d9c130(v15, 24);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v15, 24);
             }
             v14 = v14 + 8;
         } while (v13 != v14);
@@ -57,7 +57,7 @@ void sub_144219000(struct s_144219000_0 *a1)
         do {
             v20 = *(uint64_u *)(v17 + v19);
             if (v20 != 0) {
-                sub_144d9c130(v20, 24);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v20, 24);
             }
             v19 = v19 + 8;
         } while (v18 != v19);
@@ -70,7 +70,7 @@ void sub_144219000(struct s_144219000_0 *a1)
         do {
             v25 = *(uint64_u *)(v22 + v24);
             if (v25 != 0) {
-                sub_144d9c130(v25, 24);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v25, 24);
             }
             v24 = v24 + 8;
         } while (v23 != v24);
@@ -83,7 +83,7 @@ void sub_144219000(struct s_144219000_0 *a1)
         do {
             v30 = *(uint64_u *)(v27 + v29);
             if (v30 != 0) {
-                sub_144d9c130(v30, 24);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v30, 24);
             }
             v29 = v29 + 8;
         } while (v28 != v29);
@@ -96,7 +96,7 @@ void sub_144219000(struct s_144219000_0 *a1)
         do {
             v35 = *(uint64_u *)(v31 + v34);
             if (v35 != 0) {
-                sub_144d9c130(v35, 24);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v35, 24);
             }
             v34 = v34 + 8;
         } while (v33 != v34);
@@ -167,7 +167,7 @@ void sub_144219260(void)
     v1 = *(ptr_u *)&g_149a626f8;
     if (v1 != NULL) {
         sub_144219000(v1);
-        sub_144d9c130(v1, 136);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 136);
         *(uint64_u *)&g_149a626f8 = 0;
     }
     return;

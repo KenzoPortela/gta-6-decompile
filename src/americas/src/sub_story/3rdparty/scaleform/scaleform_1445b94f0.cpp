@@ -6,5 +6,5 @@
 
 uint64_t sub_1445b94f0(void *a1)
 {
-    return ((struct class_14663d940 *)((struct class_14663d940 *)((uint64_t)a1 - 56)))->vf0();
+    return ((uint64_t)(((struct class_14663d940 *)((struct class_14663d940 *)((uint64_t)a1 - 56)))->vf0()));
 }

@@ -12,7 +12,7 @@ struct s_140004220_32 *class_146544f20::vf24()
     v1 = (struct s_1456c0e60_16 *)this->f0x38_64;
     v2 = v1->f0x10_f32;
     if (!(v2 >= 0.0f)) {
-        return this->vt->vf23__purecall(this, v2);
+        return ((struct s_140004220_32 *)(this->vt->vf23__purecall(this, v2)));
     }
     return v1;
 }

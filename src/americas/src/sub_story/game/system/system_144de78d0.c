@@ -50,7 +50,7 @@ void sub_144de78d0(struct s_144de78d0_0 *a1)
     }
     v6 = 0;
     do {
-        sub_144de7c00(local_1338 + v6 + 48, 1);
+        ((struct s_144de7c00_0 * (*)(FD_ANYARGS))sub_144de7c00)(local_1338 + v6 + 48, 1);
         v6 = v6 + 12;
     } while (v6 != 4800);
     v7 = a1->f0x4_32;

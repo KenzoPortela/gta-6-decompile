@@ -108,7 +108,7 @@ void sub_144e95360(struct s_144e95360_0 *a1, void *a2, uint8_t a3)
     }
     v17 = (void *)sub_14005a070(*(uint64_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5032), a1->f0x20_64);
     if (v17 != NULL) {
-        sub_140cfe950(v17, a1->f0x20_64, a1->f0x28_64);
+        ((uint64_t (*)(FD_ANYARGS))sub_140cfe950)(v17, a1->f0x20_64, a1->f0x28_64);
         v10->f0x18_64 = a1->f0x20_64;
         v10->f0x20_64 = a1->f0x28_64;
         v18 = (struct s_144e95360_33 *)a1->f0x0_64;

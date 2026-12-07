@@ -179,7 +179,7 @@ L_b4:
         *(uint32_u *)v3 = v11;
         v33 = *(uint64_u *)(g_14abc3c20 + ((uint64_t)v11 << 3));
         if (v32->f0x8_8 == 0) {
-            sub_1455db994(128);
+            ((void (*)(FD_ANYARGS))sub_1455db994)(128);
         }
     } else {
         *(uint32_u *)v3 = v11;

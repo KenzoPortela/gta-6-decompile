@@ -341,7 +341,7 @@ void sub_145422850(struct s_145422850_0 *a1, void *a2, uint64_t a3)
                                 v81 = v85;
                             } while (v85 < 3);
                         }
-                        sub_14093a580(v47,   &v86);
+                        ((void (*)(FD_ANYARGS))sub_14093a580)(v47,   &v86);
                         if ((void *)v48 == v79 && (v70 & 0x100) != 0) {
                             if ((uint8_t)sub_144ef6d30(v47, 1) == 0) {
                                 v87 = sub_144ef6d30(v47, 2);

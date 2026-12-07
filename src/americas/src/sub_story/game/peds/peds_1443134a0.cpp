@@ -28,7 +28,7 @@ void class_1465c5fd0::vf1(struct s_14004dc20_0 *a2)
     if (v2 == NULL) {
         return;
     }
-    if ((uint8_t)sub_144fde3f0((void *)v2 + 3008) == 0) {
+    if ((uint8_t)sub_144fde3f0(((char *)((void *)v2)) + 3008) == 0) {
         return;
     }
     if (this->f0x12_8 != 1) {

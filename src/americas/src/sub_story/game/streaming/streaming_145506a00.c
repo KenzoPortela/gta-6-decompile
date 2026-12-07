@@ -101,7 +101,7 @@ L_b21:
                 v18->f0x30_32 = 0;
                 v18->f0x38_64 = 0;
                 sub_1401bd0a0((void *)v18 + 24);
-                sub_144d9c130(v18, 72);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v18, 72);
                 v18 = v20;
             } while (v18 != NULL);
             v9 = a1->f0x20_32;

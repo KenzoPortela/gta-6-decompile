@@ -121,7 +121,7 @@ void sub_1454616d0(void)
             if (((v20->f0x0_64 == 0) | ((v21 >> 15) & 1)) != 0) {
                 sub_140a971c0(v20);
                 sub_140438830(v20);
-                sub_144d9c130(v20, 160);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v20, 160);
                 v22 = v19->f0x0_32;
                 v23 = local_a0;
                 v24 = *(uint64_u *)local_98;

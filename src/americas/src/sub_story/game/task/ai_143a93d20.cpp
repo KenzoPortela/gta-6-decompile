@@ -7,8 +7,8 @@ int8_t class_146528510::vf2(void *a2)
 {
     uint128_t v1, v2, v3, v4, v5, v6, v7;
 
-    v1 = *(uint128_t *)((void *)this + 16);
-    v2 = *(uint128_t *)((void *)this + 32);
+    v1 = *(uint128_t *)(((char *)((void *)this)) + 16);
+    v2 = *(uint128_t *)(((char *)((void *)this)) + 32);
     v3 = *(uint128_t *)a2;
     v4 = v_fmul32x4(v3, v3);
     v5 = v_fmax_x86_32x4(0, v_fmuladd32x4(u128(0x3f0000003f000000, 0x3f0000003f000000), v_fsub32x4(v1, v2), v_fmuladd32x4(u128(0xbf000000bf000000, 0xbf000000bf000000), v_fadd32x4(v2, v1), v3) & u128(0x7fffffff7fffffff, 0x7fffffff7fffffff)));

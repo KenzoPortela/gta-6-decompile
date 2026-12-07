@@ -17,25 +17,25 @@ struct class_146562900 *class_146562900::vf0(uint64_t a2)
     v1 = (void *)this->f0x18_64;
     v2 = this->f0x14_32;
     if (v2 != 0) {
-        v3 = v1 + 16;
+        v3 = ((char *)(v1)) + 16;
         v4 = ((uint64_t)v2 << 3) + ((uint64_t)v2 << 6);
         v5 = 0;
         do {
-            v6 = v1 + v5;
-            *(uint32_u *)(v6 + 44) = 0;
-            v7 = v6 + 48;
+            v6 = ((char *)(v1)) + v5;
+            *(uint32_u *)(((char *)(v6)) + 44) = 0;
+            v7 = ((char *)(v6)) + 48;
             v8 = *(uint64_u *)v7;
             if (v8 != 0) {
                 sub_144d9c130(v8);
                 a2 = (uint32_t)a2;
             }
-            *(uint32_u *)(v6 + 40) = 0;
+            *(uint32_u *)(((char *)(v6)) + 40) = 0;
             *(uint64_u *)v7 = 0;
-            *(uint32_u *)(v6 + 4) = 0;
-            v9 = v6 + 8;
+            *(uint32_u *)(((char *)(v6)) + 4) = 0;
+            v9 = ((char *)(v6)) + 8;
             v10 = *(ptr_u *)v9;
             if ((uint64_t)v3 + v5 != (uint64_t)v10 && v10 != NULL) {
-                sub_144d9c130(v10);
+                sub_144d9c130(((uint64_t)(v10)));
                 a2 = (uint32_t)a2;
             }
             *(uint32_u *)v6 = 3;
@@ -46,7 +46,7 @@ struct class_146562900 *class_146562900::vf0(uint64_t a2)
     }
     this->f0x14_32 = 0;
     if (v1 != NULL) {
-        sub_144d9c130(v1);
+        sub_144d9c130(((uint64_t)(v1)));
         a2 = (uint32_t)a2;
     }
     this->f0x10_32 = 0;
@@ -54,7 +54,7 @@ struct class_146562900 *class_146562900::vf0(uint64_t a2)
     if ((uint32_t)a2 == 0) {
         return this;
     }
-    v11 = *(ptr_u *)&g_1499aafc0;
+    v11 = ((struct class_146628a10 *)(*(ptr_u *)&g_1499aafc0));
     v12 = ((uint64_t)this - v11->f0x0_64) / v11->f0x8_32;
     v13 = (*(uint32_u *)(v11->f0x28_64 + ((uint64_t)v12 << 2)) & 0xfffe0000) | v12;
     v14 = v13 < 0xfffe0000 ? v13 + 0x20000 : (v12 & 0x1ffff) | 0x20000;

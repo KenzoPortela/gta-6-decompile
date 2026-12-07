@@ -250,7 +250,7 @@ L_b50:
         }
         *(uint16_u *)&local_60[16] = v3;
         if (*(uint64_u *)local_48 != 0) {
-            sub_1405e9f40(local_48,   &v37);
+            ((void (*)(FD_ANYARGS))sub_1405e9f40)(local_48,   &v37);
         }
         return 1;
     }

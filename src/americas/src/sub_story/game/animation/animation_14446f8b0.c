@@ -43,7 +43,7 @@ void sub_14446f8b0(uint32_t a1, uint32_t a2)
     v5 = v2->f0x11b8_64;
     local_a0 = v4;
     *(uint64_u *)&local_98[24] = v5;
-    v6 = (struct s_14446f8b0_35 *)sub_140aedd90(sub_14546c500((uint8_t)v4));
+    v6 = (struct s_14446f8b0_35 *)sub_140aedd90(((void * (*)(FD_ANYARGS))sub_14546c500)((uint8_t)v4));
     v7 = v6->f0x4_32;
     if (*(uint8_t *)(*(uint64_u *)(v1 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();

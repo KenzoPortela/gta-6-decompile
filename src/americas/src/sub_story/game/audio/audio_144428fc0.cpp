@@ -41,5 +41,5 @@ int32_t class_146602b10::vf4(struct s_14004dc20_0 *a2)
     } else {
         v5 = (struct s_14182f350_0 *)v3->f0x28_64;
     }
-    return sub_14182f350(v5, *(uint64_u *)&g_14ab56e38);
+    return sub_14182f350(v5, ((void *)(*(uint64_u *)&g_14ab56e38)));
 }

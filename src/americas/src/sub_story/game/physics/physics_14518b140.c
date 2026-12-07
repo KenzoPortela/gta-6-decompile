@@ -41,7 +41,7 @@ uint64_t sub_14518b140(struct s_14518b140_0 *a1, struct s_14518b140_1 *a2, uint8
     }
     if ((v1 & 8) != 0) {
         a2->f0x62_8 = a2->f0x62_8 | 8;
-        sub_1402bc5b0(local_48, a2,   &v3);
+        ((void (*)(FD_ANYARGS))sub_1402bc5b0)(local_48, a2,   &v3);
     }
     if ((v1 & 0x10) != 0) {
         a2->f0x62_8 = a2->f0x62_8 | 0x10;

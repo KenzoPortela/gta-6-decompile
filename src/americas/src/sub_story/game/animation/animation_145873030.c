@@ -19,7 +19,7 @@ int32_t sub_145873030(struct s_145873030_0 *a1, uint64_t a2)
         v3 = v2;
     } else {
         v4 = v2 >> 1;
-        sub_1456f42f0((void *)a1 + 24, (v2 > 1 ? v4 : 1) + v2, (uint8_t)v4);
+        ((void (*)(FD_ANYARGS))sub_1456f42f0)((void *)a1 + 24, (v2 > 1 ? v4 : 1) + v2, (uint8_t)v4);
         v3 = a1->f0x1c_32;
     }
     v5 = (void *)a1->f0x20_64;

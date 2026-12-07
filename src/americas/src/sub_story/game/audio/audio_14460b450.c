@@ -22,7 +22,7 @@ int32_t class_14664d290__vf4(void)
     } else {
         v2 = *(ptr_u *)&g_14a9b3e18;
         v3 = sub_14014c9a0(v2->f0xe94_32, v2->f0xe98_64, 0xcaff4c59);
-        v4 = (struct s_14460b450_33 *)sub_140040480(v2, 0xcaff4c59, 0xcaff4c59);
+        v4 = (struct s_14460b450_33 *)((void * (*)(FD_ANYARGS))sub_140040480)(v2, 0xcaff4c59, 0xcaff4c59);
         if (v4 == NULL) {
             v5 = 0;
         } else {

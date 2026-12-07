@@ -32,7 +32,7 @@ int32_t class_1465cae30::vf4(struct s_14004dc20_0 *a2)
         } else {
             v5 = (uint64_t)(v4 > 0.0f) | 0x10;
         }
-        v3 = *(uint8_t *)((void *)this + v5);
+        v3 = *(uint8_t *)(((char *)((void *)this)) + v5);
     }
     return v3;
 }

@@ -23,7 +23,7 @@ void class_14667b510::vf2()
         v3 = this->f0x100_8;
         sub_141746d70(v2);
         if ((v3 & 8) == 0) {
-            sub_144d9c130(v2, 72);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v2, 72);
         }
     }
     this->f0xf8_64 = 0;

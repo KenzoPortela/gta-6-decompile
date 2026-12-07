@@ -17,16 +17,16 @@ int8_t class_146617e30::vf11(struct s_1443face0_1 *a2, void *a3)
         v2 = v1->f0x8_64;
         if (v2 != 0) {
             local_9 = 0;
-            v3 = sub_1405d1730(this, v2, a2, a3, &local_9);
+            v3 = sub_1405d1730(((struct s_14003aff0_32 *)(this)), ((void *)(v2)), a2, a3, ((uint64_t)(&local_9)));
             if ((uint8_t)v3 == 0) {
                 v4 = (__clobbered_rdx & 0xffffffffffffff00) | 1;
-                v5 = sub_1405d1710(this->f0x10_64, v4);
+                v5 = sub_1405d1710(((void *)(this->f0x10_64)), v4);
                 return (uint8_t)v5 & 1;
             }
             return (uint8_t)((v3 & 0xffffffffffffff00) | local_9) & 1;
         }
     }
     v4 = 0;
-    v5 = sub_1405d1710(this->f0x10_64, v4);
+    v5 = sub_1405d1710(((void *)(this->f0x10_64)), v4);
     return (uint8_t)v5 & 1;
 }

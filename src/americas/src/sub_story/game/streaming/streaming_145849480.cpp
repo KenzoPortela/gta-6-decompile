@@ -12,13 +12,13 @@ struct class_1462f7cc0 *class_1462f7cc0::deleting_dtor(uint32_t a2)
 {
     void *v1;
 
-    v1 = (void *)this + 16;
-    this->vt = (void *)&g_1462f7cc0;
-    sub_1458494d0((void *)this + 32);
-    sub_1458495f0(v1);
+    v1 = ((char *)((void *)this)) + 16;
+    this->vt = ((struct class_1462f7cc0_vtbl *)((void *)&g_1462f7cc0));
+    sub_1458494d0(((struct s_1458494d0_0 *)(((char *)((void *)this)) + 32)));
+    sub_1458495f0(((struct s_140003fc0_0 *)(v1)));
     ((struct class_146727710 *)((struct class_146727710 *)this))->dtor();
     if (a2 != 0) {
-        sub_144d9c130(this, 48);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 48);
     }
     return this;
 }

@@ -7,7 +7,7 @@ int8_t class_1466e1998::vf1()
     uint128_t v1, v2, v3, v5;
     uint32_t v4;
 
-    v1 = *(uint128_t *)((void *)this + 96);
+    v1 = *(uint128_t *)(((char *)((void *)this)) + 96);
     v2 = v_sitof32x4(v_ashr32x4(v_shuffle16x8(v1, v1, 4, 12, 5, 13, 6, 14, 7, 15), 16));
     v3 = v_fmuladd32x4(v_shuffle64x2(v2, v2, 1, 3), 0x4200000042000000, v1);
     if ((~(uint8_t)movemask32x4(v_fcmp_olt32x4(v3 & u128(0x7fffffff7fffffff, 0x7fffffff7fffffff), u128(0x7f8000007f800000, 0x7f8000007f800000))) & 7) == 0) {

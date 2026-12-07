@@ -27,7 +27,7 @@ int8_t class_146622170::vf4()
     v5 = ((uint64_t)v2 << 2) - 4;
     v6 = 0;
     for (;;) {
-        v7 = v4 == *(uint32_u *)(v3 + v6);
+        v7 = v4 == *(uint32_u *)(((char *)(v3)) + v6);
         v1 = (struct s_1443e4530_32 *)(((uint64_t)v1 & 0xffffffffffffff00) | (uint8_t)v7);
         if (v7) {
             return (uint64_t)v1;

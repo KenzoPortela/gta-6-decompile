@@ -24,7 +24,7 @@ uint64_t class_1465d0cc0::vf6()
         v5 = (uint64_t)v3 << 3;
         v6 = 0;
         do {
-            v7 = *(ptr_u *)(v4 + v6);
+            v7 = ((struct s_1442ae990_34 *)(*(ptr_u *)(((char *)(v4)) + v6)));
             if (v7 == NULL) goto continue_b8;
             v1 = (struct s_1442ae990_32 *)VCALL(v7, 0)(v7, 0xb29ebe07);
             if ((uint8_t)(uint64_t)v1 != 0) {

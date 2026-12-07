@@ -36,5 +36,5 @@ uint64_t sub_144964e80(void *a1)
             v3 = (struct s_144964e80_33 *)local_8;
         }
     }
-    return sub_144964e50(v3->f0x10_64, v1->f0x8_32);
+    return ((uint64_t (*)(FD_ANYARGS))sub_144964e50)(v3->f0x10_64, v1->f0x8_32);
 }

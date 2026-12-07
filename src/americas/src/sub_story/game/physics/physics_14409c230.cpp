@@ -13,7 +13,7 @@ int8_t class_1465a37b0::vf4(struct s_140014650_34 *a2, uint64_t a3, uint128_t a4
     uint128_t v8, v9, v10, v15, v16;
     void *v13, *v14;
 
-    if ((uint8_t)((struct class_1465a28e0 *)((struct class_1465a28e0 *)this))->vf4(a2) == 0) {
+    if ((uint8_t)((struct class_1465a28e0 *)((struct class_1465a28e0 *)this))->vf4(((struct s_1400f5270_32 *)(a2))) == 0) {
         return 0;
     }
     v1 = this->f0x1c_32;
@@ -52,8 +52,8 @@ int8_t class_1465a37b0::vf4(struct s_140014650_34 *a2, uint64_t a3, uint128_t a4
         v12 = v12 + 1;
         if (((uint8_t)((v_eq32x4(v15, v16) ^ v_eq32x4(v10, v10)) >> 96) & 1) != 0) break;
         if (((uint8_t)movemask32x4(v_fcmp_oeq32x4(v16, v15)) & 7) != 7) break;
-        v13 = v13 + 16;
-        v14 = v14 + 16;
+        v13 = ((char *)(v13)) + 16;
+        v14 = ((char *)(v14)) + 16;
     }
     return v12 >= v3;
 }

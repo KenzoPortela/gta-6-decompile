@@ -234,9 +234,9 @@ int8_t sub_144debb00(struct s_144debb00_0 *a1, uint128_t a2, struct s_144debb00_
     }
     v2 = sub_144debca0(a1);
     v3 = sub_144debcd0(a1);
-    sub_144debdd0(a1,   &v4);
-    sub_144debd00(a1,   &v5);
-    sub_144debda0(a1,   &v6,   &v7);
+    ((void (*)(FD_ANYARGS))sub_144debdd0)(a1,   &v4);
+    ((void (*)(FD_ANYARGS))sub_144debd00)(a1,   &v5);
+    ((int8_t (*)(FD_ANYARGS))sub_144debda0)(a1,   &v6,   &v7);
     if (as_f32((uint32_t)a2) > 1.0f || 0.0f > as_f32((uint32_t)a2)) {
         v8 = 0.0f;
     } else {
@@ -278,7 +278,7 @@ int8_t sub_144debb00(struct s_144debb00_0 *a1, uint128_t a2, struct s_144debb00_
     v6 = sub_144debc60(a1);
     v13 = v6;
     while (v13 != 0) {
-        sub_144debe10(a1, a2,   &v6,   &v14);
+        ((int8_t (*)(FD_ANYARGS))sub_144debe10)(a1, a2,   &v6,   &v14);
         if (as_f32((uint32_t)v14) > v1) {
             return 0;
         }

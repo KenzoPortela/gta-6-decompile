@@ -45,7 +45,7 @@ void *sub_14415cfe0(void)
 {
     void *v1;
 
-    v1 = (void *)sub_144d9c160(512, 64);
+    v1 = (void *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(512, 64);
     if (v1 == NULL) {
         return v1;
     }
@@ -57,7 +57,7 @@ void sub_14415d020(uint64_t a1)
     if (a1 == 0) {
         return;
     }
-    sub_144d9c130(a1, 0); return;
+    ((void (*)(FD_ANYARGS))sub_144d9c130)(a1, 0); return;
 }
 
 void *sub_14415d030(struct s_14415d030_0 *a1, uint64_t a2, uint32_t a3)

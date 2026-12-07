@@ -24,7 +24,7 @@ uint64_t class_1466060b0::vf4(struct s_14002dec0_36 *a2)
     float v7;
     uint32_t local_2c;
 
-    v1 = (struct s_144421f40_32 *)sub_144e6ea00(a2, this->f0x10_32);
+    v1 = (struct s_144421f40_32 *)sub_144e6ea00(((struct s_14004dc20_0 *)(a2)), this->f0x10_32);
     if (v1 == NULL) {
         v2 = 0;
         return (v2 & 0xffffffffffffff00) | ((uint8_t)v2 & 1);

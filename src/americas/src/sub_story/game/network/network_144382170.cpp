@@ -31,7 +31,7 @@ void *sub_144382170(void *a1, uint32_t a2, uint32_t a3, uint32_t a4, uint64_t a5
         local_60 = (uint64_t)&local_48;
         local_58 = (uint64_t)&local_38;
     }
-    sub_144381f20(a1, v2, a2, a3, local_68, local_60, local_58);
+    sub_144381f20(a1, ((struct class_1465e8310 *)(v2)), a2, a3, local_68, local_60, local_58);
     *(uint32_u *)(*(uint64_u *)a1 + 80) = a4;
     return a1;
 }

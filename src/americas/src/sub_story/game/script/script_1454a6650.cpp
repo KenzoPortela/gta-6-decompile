@@ -45,7 +45,7 @@ uint64_t class_14651e490::vf15()
         do {
             if (*(uint64_u *)v5 == 0) goto continue_b7;
             *(uint64_u *)v5 = 0;
-            v8 = *(ptr_u *)(v5 + 8);
+            v8 = *(ptr_u *)(((char *)(v5)) + 8);
             if (v8 != NULL) {
                 VCALL(v8, 2)(v8);
                 v7 = self->f0x904_32;
@@ -54,14 +54,14 @@ uint64_t class_14651e490::vf15()
             self->f0x904_32 = v9;
             v7 = v9;
         continue_b7:
-            v5 = v5 + 16;
+            v5 = ((char *)(v5)) + 16;
         } while (v7 != 0);
         v5 = (void *)self->f0x908_64;
     }
     if (v5 != NULL) {
-        sub_144d9c130(v5);
+        sub_144d9c130(((uint64_t)(v5)));
     }
     self->f0x900_32 = 0;
     self->f0x908_64 = 0;
-    return ((struct class_14651fa80 *)((struct class_14651fa80 *)&self->f0x878_64))->ctor(v1 & 0xfffffffffffffff0);
+    return ((uint64_t)(((struct class_14651fa80 *)((struct class_14651fa80 *)&self->f0x878_64))->ctor(((struct s_14000a690_32 *)(v1 & 0xfffffffffffffff0)))));
 }

@@ -12,7 +12,7 @@ uint64_t sub_145253eb0(struct s_145253eb0_0 *a1)
 
     v1 = a1->f0x30_32;
     if (((uint32_t)28 >> (v1 & 0x1f)) & 1) {
-        return sub_145253ed0(a1, 28);
+        return ((uint64_t (*)(FD_ANYARGS))sub_145253ed0)(a1, 28);
     }
     return v1;
 }

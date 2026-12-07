@@ -18,19 +18,19 @@ uint64_t class_14654fde0::vf20()
     } else {
         sub_144f67760(this, 0);
     }
-    sub_140004b40(&g_1498c1950);
+    sub_140004b40(((struct s_140004b40_0 *)(&g_1498c1950)));
     v2 = *(uint32_u *)&g_1498c1944;
     v3 = *(ptr_u *)&g_1498c1948;
     v4 = v2 + 1;
     *(uint32_u *)&g_1498c1944 = v4;
-    *(ptr_u *)(v3 + ((uint64_t)v2 << 3)) = this;
-    return sub_144d9dab0(&g_1498c1950, (uint8_t)v4);
+    *(ptr_u *)(((char *)(v3)) + ((uint64_t)v2 << 3)) = this;
+    return ((uint64_t)(((void * (*)(FD_ANYARGS))sub_144d9dab0)(&g_1498c1950, (uint8_t)v4)));
 }
 
 uint64_t sub_144f67760(struct class_14654fde0 *a1, uint64_t a2)
 {
     a1->f0x8_64 = a2;
-    return sub_144f67770(a1);
+    return sub_144f67770(((struct class_14654fd20 *)(a1)));
 }
 
 uint64_t sub_144f67770(struct class_14654fd20 *a1)

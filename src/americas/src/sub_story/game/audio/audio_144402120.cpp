@@ -18,7 +18,7 @@ int8_t class_146614ff0::vf4(struct s_14004dc20_0 *a2)
     if (v1 == NULL) {
         return 0;
     }
-    sub_141a9cb10(v1->f0x9c_32,   &v2);
+    ((void (*)(FD_ANYARGS))sub_141a9cb10)(v1->f0x9c_32,   &v2);
     v3 = this->f0x14_32;
     if (v3 == 2) {
         v4 = !(as_f32((uint32_t)v2) > this->f0x18_f32);

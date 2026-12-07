@@ -120,7 +120,7 @@ L_b21:
             v13 = 0x3ab2b5b9;
             sub_14132acb0(a1, &g_1475a18a8, v13); return;
         }
-        if ((uint8_t)sub_140b8ef00(v23->f0x149c_32, v23->f0x14a0_32, 185)   != 0) {
+        if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_140b8ef00)(v23->f0x149c_32, v23->f0x14a0_32, 185)   != 0) {
             v13 = 0xaf6bb009;
             sub_14132acb0(a1, &g_1475a18a8, v13); return;
         }

@@ -19,7 +19,7 @@ __regs_t sub_14587d640(struct s_144781ee0_0 *a1, struct s_14587d640_1 *a2, uint3
     if (v2 == NULL) {
         v3 = a3;
     } else {
-        v3 = sub_1408b8a30(a1, a3, v1, &local_c,   &xmm0);
+        v3 = ((int8_t (*)(FD_ANYARGS))sub_1408b8a30)(a1, a3, v1, &local_c,   &xmm0);
         if ((uint8_t)v3 != 0) {
             return __tailcall(sub_141b84020(v2, local_c));
         }

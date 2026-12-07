@@ -286,7 +286,7 @@ int32_t sub_144e76e00(struct s_144e76e00_0 *a1)
     if (v2 != (uint64_t)sub_144e76e90) {
         v5 = ((fn_t)v2)(v3, v4, sub_144e76e90);
     } else {
-        v5 = sub_144e76e90(v3, v4, 144);
+        v5 = ((void * (*)(FD_ANYARGS))sub_144e76e90)(v3, v4, 144);
     }
     if (v5 == 0) {
         v6 = 0;

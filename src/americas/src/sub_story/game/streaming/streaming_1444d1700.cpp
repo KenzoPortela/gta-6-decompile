@@ -17,6 +17,6 @@ int8_t sub_1444d1700(uint32_t a1)
     *(uint8_t *)&local_28[20] = 0;
     *(ptr_u *)local_28 = (void *)&g_146687a30;
     sub_144ec8b40();
-    sub_14583f040(sub_141883db0(), local_28);
+    sub_14583f040(((struct s_14131c200_0 *)(sub_141883db0())), ((struct s_14131c280_1 *)(local_28)));
     return *(uint8_t *)&local_28[20];
 }

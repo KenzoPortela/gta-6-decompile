@@ -210,7 +210,7 @@ void sub_1451d5e40(struct s_1451d5e40_0 *a1, struct s_1451d5e40_1 *a2, uint128_t
         v8 = v2->f0x58_64 != 0;
     }
     v10 = sub_1451d67c0(a1, v8, v4, v3);
-    sub_1451d64b0(a1, v7, v2,   &v11);
+    ((uint128_t (*)(FD_ANYARGS))sub_1451d64b0)(a1, v7, v2,   &v11);
     a2->f0x90_32 = v11;
     sub_1451d6360(a1->f0x1170_64, v6, a1->f0xb2c_32, (void *)a2 + 52, a2);
     v12 = a1->f0x1190_64;

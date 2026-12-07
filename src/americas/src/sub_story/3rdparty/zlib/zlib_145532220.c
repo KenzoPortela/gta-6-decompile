@@ -670,7 +670,7 @@ __regs_t sub_145532220(struct s_145532220_0 *a1)
             v1->f0x58_64 = (uint64_t)v90;
             v91 = *(uint64_u *)&local_58[8];
             v1->f0x68_32 = 7;
-            v92 = sub_145533f20(0, v85, 19, (void *)v1 + 128, v91, (void *)v1 + 776,   &xmm0);
+            v92 = ((int32_t (*)(FD_ANYARGS))sub_145533f20)(0, v85, 19, (void *)v1 + 128, v91, (void *)v1 + 776,   &xmm0);
             if ((uint32_t)v92 != 0) {
                 local_6c = v92;
                 v93 = (uint64_t)"invalid code lengths set";
@@ -880,11 +880,11 @@ __regs_t sub_145532220(struct s_145532220_0 *a1)
             v1->f0x58_64 = (uint64_t)v129;
             v132 = *(uint64_u *)&local_58[8];
             v1->f0x68_32 = 9;
-            v133 = sub_145533f20(1, r8, v130, (void *)v1 + 128, v132, v131,   &xmm0);
+            v133 = ((int32_t (*)(FD_ANYARGS))sub_145533f20)(1, r8, v130, (void *)v1 + 128, v132, v131,   &xmm0);
             if ((uint32_t)v133 == 0) {
                 v1->f0x60_64 = v1->f0x80_64;
                 v1->f0x6c_32 = 6;
-                v134 = sub_145533f20(2, r8 + ((uint64_t)v1->f0x74_32 << 1), v1->f0x78_32, (void *)v1 + 128, *(uint64_u *)&local_58[16], v131,   &xmm0);
+                v134 = ((int32_t (*)(FD_ANYARGS))sub_145533f20)(2, r8 + ((uint64_t)v1->f0x74_32 << 1), v1->f0x78_32, (void *)v1 + 128, *(uint64_u *)&local_58[16], v131,   &xmm0);
                 local_6c = 0;
                 if ((uint32_t)v134 == 0) {
                     v9 = local_78;
@@ -1763,7 +1763,7 @@ L_b154:
         if ((uint32_t)v7 > 23) goto L_b157;
         if ((uint32_t)rbp == (uint32_t)v9) goto L_b157;
     }
-    v280 = sub_14184eac0(v279, (uint32_t)rbp,   &xmm0);
+    v280 = ((int32_t (*)(FD_ANYARGS))sub_14184eac0)(v279, (uint32_t)rbp,   &xmm0);
     if ((uint32_t)v280 != 0) {
         v1->f0x0_32 = 28;
         return __regs(  0xfffffffc,   xmm0);

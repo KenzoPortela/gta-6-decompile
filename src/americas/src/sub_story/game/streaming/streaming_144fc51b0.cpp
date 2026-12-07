@@ -20,11 +20,11 @@ int32_t class_146607550::vf4(struct s_14004dc20_0 *a2)
     if (v1 == NULL) {
         return 0;
     }
-    v2 = sub_144d9f7c0(v1->f0x9c_32);
+    v2 = ((uint64_t)(sub_144d9f7c0(v1->f0x9c_32)));
     if (v2 == 0) {
         return 0;
     }
-    sub_140117ee0(v2 + 8144, &local_14);
+    sub_140117ee0(((struct s_140117ee0_0 *)(v2 + 8144)), &local_14);
     v3 = this->f0x18_16;
     if (v3 == 0) {
         return 0;
@@ -32,7 +32,7 @@ int32_t class_146607550::vf4(struct s_14004dc20_0 *a2)
     v4 = (void *)this->f0x10_64;
     v5 = local_14;
     v6 = 0;
-    while (v5 != *(uint32_u *)(v4 + (v6 << 2))) {
+    while (v5 != *(uint32_u *)(((char *)(v4)) + (v6 << 2))) {
         v6 = v6 + 1;
         if (v3 == v6) {
             return 0;

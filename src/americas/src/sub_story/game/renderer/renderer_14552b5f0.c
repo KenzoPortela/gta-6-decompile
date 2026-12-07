@@ -36,7 +36,7 @@ void sub_14552b5f0(struct s_14552b5f0_0 *a1)
     v1 = *(uint32_u *)&g_147bd7974;
     if (v1 == *(uint32_u *)&g_147bd7970) {
         v2 = v1 >> 1;
-        sub_1457b7de0((v1 > 1 ? v2 : 1) + v1, (uint8_t)v2);
+        ((void (*)(FD_ANYARGS))sub_1457b7de0)((v1 > 1 ? v2 : 1) + v1, (uint8_t)v2);
         v3 = *(uint32_u *)&g_147bd7974;
     } else {
         v3 = v1;

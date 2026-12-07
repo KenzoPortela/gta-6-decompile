@@ -16,6 +16,6 @@ uint64_t sub_143e90510(struct s_143e90510_0 *a1)
     }
     sub_140004b40(&g_14aad44e0);
     v1 = (struct s_143e90510_32 *)a1->f0x0_64;
-    sub_143e96530(v1->f0x0_8, v1->f0x8_32 != 0, __noarg);
+    ((void (*)(FD_ANYARGS))sub_143e96530)(v1->f0x0_8, v1->f0x8_32 != 0, __noarg);
     return sub_144d9dab0(&g_14aad44e0);
 }

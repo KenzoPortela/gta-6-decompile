@@ -18,11 +18,11 @@ int8_t class_146637080::vf94(uint64_t a2, uint32_t a3, uint32_t a4)
     if (v1 == 0) {
         return 1;
     }
-    v2 = (void *)this + ((uint64_t)v1 << 2);
+    v2 = ((char *)((void *)this)) + ((uint64_t)v1 << 2);
     v3 = (void *)VCALL(v2, 1)(v2);
     if (((uint8_t (*)(FD_ANYARGS))VCALL(v3, 12))(v3)   != 0) {
-        v4 = *(ptr_u *)(this->f0x20_64 + 16);
-        v5 = *(uint8_t *)((void *)v4 + ((uint32_t)((uint64_t)*(uint8_t *)((void *)v4 + a3 + 0x52a4) * 3) << 5) + 0x4cf0);
+        v4 = ((struct s_140b604b0_33 *)(*(ptr_u *)(this->f0x20_64 + 16)));
+        v5 = *(uint8_t *)(((char *)((void *)v4)) + ((uint32_t)((uint64_t)*(uint8_t *)(((char *)((void *)v4)) + a3 + 0x52a4) * 3) << 5) + 0x4cf0);
         if (v5 == 1 && (v4->f0x52d0_32 & 0x30000000) != 0x10000000) {
             *(uint32_u *)local_24 = 0x4000;
             *(uint8_t *)&local_24[16] = 0;

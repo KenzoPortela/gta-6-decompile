@@ -29,13 +29,13 @@ uint64_t sub_144da7570(struct s_144da7570_0 *a1, void *a2, struct s_144da75c0_2 
 
     v1 = *(uint64_u *)(a1->f0x0_64 + 24);
     if (v1 == (uint64_t)sub_144da75c0) {
-        return sub_144da75c0(a1, a2, a3, 192);
+        return ((uint64_t (*)(FD_ANYARGS))sub_144da75c0)(a1, a2, a3, 192);
     }
     if (v1 == (uint64_t)sub_144da79f0) {
-        return sub_144da79f0(a1, a2, a3, sub_144da79f0);
+        return ((int32_t (*)(FD_ANYARGS))sub_144da79f0)(a1, a2, a3, sub_144da79f0);
     }
     if (v1 == (uint64_t)class_14659fa50__vf3) {
-        return class_14659fa50__vf3((struct class_14659fa50 *)a1, a2, a3, class_14659fa50__vf3);
+        return ((uint64_t (*)(FD_ANYARGS))class_14659fa50__vf3)((struct class_14659fa50 *)a1, a2, a3, class_14659fa50__vf3);
     }
     return ((fn_t)v1)(a1, a2, a3, class_14659fa50__vf3);
 }
@@ -400,7 +400,7 @@ int32_t sub_144da79f0(struct s_144da79f0_0 *a1, void *a2, struct s_144da79f0_2 *
             sub_144da7d30(a1->f0x30_64, "%d", v22);
             goto L_144da7b07;
         case 6:
-            v23 = sub_144ed9290(*(uint8_t *)(v15 + 29), 88);
+            v23 = ((int8_t (*)(FD_ANYARGS))sub_144ed9290)(*(uint8_t *)(v15 + 29), 88);
             v24 = *(uint32_u *)a2;
             v25 = (struct s_144da79f0_35 *)a1->f0x30_64;
             if ((uint32_t)v23 == 1) {

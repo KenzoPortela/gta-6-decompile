@@ -11,14 +11,14 @@
 
 struct class_14668c240 *class_14668c240::vf0(uint32_t a2)
 {
-    this->vt = (void *)&g_14668c040;
-    sub_145835e10((void *)this + 504);
-    sub_145835e10((void *)this + 456);
-    sub_145835e10((void *)this + 408);
-    sub_145835e10((void *)this + 360);
-    sub_145835ef0((void *)this + 152);
-    sub_145835e10((void *)this + 128);
-    sub_145835e60((void *)this + 48);
+    this->vt = ((struct class_14668c240_vtbl *)((void *)&g_14668c040));
+    sub_145835e10(((struct s_140003fc0_0 *)(((char *)((void *)this)) + 504)));
+    sub_145835e10(((struct s_140003fc0_0 *)(((char *)((void *)this)) + 456)));
+    sub_145835e10(((struct s_140003fc0_0 *)(((char *)((void *)this)) + 408)));
+    sub_145835e10(((struct s_140003fc0_0 *)(((char *)((void *)this)) + 360)));
+    sub_145835ef0(((struct s_140003fc0_0 *)(((char *)((void *)this)) + 152)));
+    sub_145835e10(((struct s_140003fc0_0 *)(((char *)((void *)this)) + 128)));
+    sub_145835e60(((struct s_140003fc0_0 *)(((char *)((void *)this)) + 48)));
     ((struct class_14668b200 *)((struct class_14668b200 *)this))->dtor();
     if (a2 != 0) {
         sub_144f5d9a0(this);
@@ -55,7 +55,7 @@ void sub_145835e60(struct s_145835e60_0 *a1)
         v3 = (uint64_t)v2 << 3;
         v4 = 0;
         do {
-            v5 = *(ptr_u *)(v1 + v4);
+            v5 = ((struct s_1400c3e00_32 *)(*(ptr_u *)(((char *)(v1)) + v4)));
             if (v5 == NULL) goto continue_b4;
             v6 = atomic_add32((uint64_t)&v5->f0x18_32, 0xffffffff);
             if (v6 == 1) {
@@ -90,7 +90,7 @@ void sub_145835ef0(struct s_145835ef0_0 *a1)
         v3 = ((uint64_t)v2 << 3) + ((uint64_t)v2 << 4);
         v4 = 0;
         do {
-            v5 = *(ptr_u *)(v1 + v4);
+            v5 = ((struct s_1400c3e00_32 *)(*(ptr_u *)(((char *)(v1)) + v4)));
             if (v5 == NULL) goto continue_b4;
             v6 = atomic_add32((uint64_t)&v5->f0x18_32, 0xffffffff);
             if (v6 == 1) {

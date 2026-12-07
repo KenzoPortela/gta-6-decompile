@@ -37,9 +37,9 @@ void sub_145835b60(struct class_1466bde30 *a1)
             v4 = v_fmul32x4(v_fsub32x4(local_48, local_58), local_68);
             v5 = (((uint32_t)a1->f0x255_8 & 1) << 12) | 0x30;
             v6 = (struct s_145835b60_33 *)sub_14130ca10();
-            ((struct class_1466bc780 *)((struct class_1466bc780 *)v6))->ctor((void *)a1 + 256, 0.0, v5, 0);
+            ((struct class_1466bc780 *)((struct class_1466bc780 *)v6))->ctor(((struct s_140fdecc0_1 *)(((char *)((void *)a1)) + 256)), 0.0, v5, 0);
             v6->f0x260_32 = v_fadd32x4(v_shuffle32x4(v4, v4, 0, 2, 4, 6), v_shuffle32x4(v4, v4, 1, 3, 5, 7));
-            sub_14020d670(a1, v6, 0);
+            sub_14020d670(((struct class_1463ca1c0 *)(a1)), ((struct class_1463ca1c0 *)(v6)), 0);
         }
     }
     sub_145835c70(*(uint32_u *)(a1->f0x10_64 + 156));

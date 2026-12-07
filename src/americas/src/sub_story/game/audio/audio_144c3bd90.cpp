@@ -23,12 +23,12 @@
 
 void sub_144c3bd90(void *a1)
 {
-    sub_144c3bf20(*(uint64_u *)a1); return;
+    sub_144c3bf20(((struct s_140fa9dd0_42 *)(*(uint64_u *)a1))); return;
 }
 
 void sub_144c3bda0(void *a1, uint64_t a2, struct s_144c3bdb0_1 *a3)
 {
-    sub_144c3bdb0(*(uint64_u *)a1, a3); return;
+    sub_144c3bdb0(((struct s_144c3bdb0_0 *)(*(uint64_u *)a1)), a3); return;
 }
 
 void sub_144c3bdb0(struct s_144c3bdb0_0 *a1, struct s_144c3bdb0_1 *a2)
@@ -47,8 +47,8 @@ void sub_144c3bdb0(struct s_144c3bdb0_0 *a1, struct s_144c3bdb0_1 *a2)
         sub_14509c0b0(a2, *(uint32_u *)&g_14ab45df0, 0, 0);
         v1 = (struct s_144c3bdb0_32 *)sub_144e29d40(a2->f0x9c_32);
         if (v1 != NULL) {
-            sub_14128acf0(v1, 1);
-            local_68 = *(uint128_t *)((void *)a2 + 112);
+            sub_14128acf0(((struct class_1462064c0 *)(v1)), 1);
+            local_68 = *(uint128_t *)(((char *)((void *)a2)) + 112);
             sub_144dc3790(&local_68, local_58);
             VCALL(v1, 2)(v1, local_58);
         }
@@ -58,14 +58,14 @@ void sub_144c3bdb0(struct s_144c3bdb0_0 *a1, struct s_144c3bdb0_1 *a2)
     *(ptr_u *)&local_40[16] = (void *)sub_1401167b0;
     local_78 = (uint64_t)a2;
     *(ptr_u *)&local_40[24] = (void *)sub_140004380;
-    sub_1453588a0(a1->f0x48_64, local_70);
+    sub_1453588a0(((struct class_1463cda20 *)(a1->f0x48_64)), local_70);
     sub_140242550(local_40);
     a1->f0xa0_64 = (uint64_t)a2;
     sub_1401de7d0(a2);
     a1->f0x9c_32 = 0xffffffff;
     a1->f0x98_8 = 2;
     if (a1->f0xa8_64 == 0) {
-        sub_1453588a0(a1->f0x48_64, &local_78);
+        sub_1453588a0(((struct class_1463cda20 *)(a1->f0x48_64)), &local_78);
         v2 = sub_140341f90(*(uint32_u *)(local_78 + 120), 0);
         v3 = (struct s_144c3bdb0_34 *)a2->f0x20_64;
         if (v3 == NULL) {
@@ -73,7 +73,7 @@ void sub_144c3bdb0(struct s_144c3bdb0_0 *a1, struct s_144c3bdb0_1 *a2)
         } else {
             v4 = v3->f0x60_64;
         }
-        sub_140c528f0((void *)a1 + 168, v4, (uint16_t)v2, 1);
+        sub_140c528f0(((struct s_140324ed0_0 *)(((char *)((void *)a1)) + 168)), v4, (uint16_t)v2, 1);
     }
     return;
 }

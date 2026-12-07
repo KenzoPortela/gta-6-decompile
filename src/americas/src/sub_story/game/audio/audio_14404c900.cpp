@@ -24,8 +24,8 @@ void class_1462e68f0::sub_14404c900()
     struct s_1420aa9f0_0 *v25;
     uint8_t local_20[8];
 
-    if ((uint8_t)sub_144e8f2f0(this, &g_14999b340) == 0) {
-        if ((uint8_t)sub_144e8f2f0(this, &g_14999b360) == 0) {
+    if ((uint8_t)sub_144e8f2f0(((struct s_1400016d0_33 *)(this)), ((struct s_140001830_35 *)(&g_14999b340))) == 0) {
+        if ((uint8_t)sub_144e8f2f0(((struct s_1400016d0_33 *)(this)), ((struct s_140001830_35 *)(&g_14999b360))) == 0) {
             return;
         }
         if (((uint8_t (*)(FD_ANYARGS))this->vt->vf10)(this)   == 0) {
@@ -44,14 +44,14 @@ void class_1462e68f0::sub_14404c900()
             v6 = (uint32_t)v1 >> 7;
             for (;;) {
                 v7 = v6 & v4;
-                v8 = v3 + (uint64_t)v7 * 144;
+                v8 = ((char *)(v3)) + (uint64_t)v7 * 144;
                 v9 = *(uint128_t *)v8;
                 v10 = movemask8x16(v_eq8x16(v9, v_shuffle8x16(v5, v5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
                 if (v10 != 0) {
                     v11 = (uint16_t)v10;
                     do {
                         v12 = ctz32(v11);
-                        if (*(uint64_u *)(v8 + ((uint64_t)v12 << 3) + 16) == v1) {
+                        if (*(uint64_u *)(((char *)(v8)) + ((uint64_t)v12 << 3) + 16) == v1) {
                             if ((v12 | (v7 << 4)) != -1) goto break_b1;
                             return;
                         }
@@ -69,8 +69,8 @@ void class_1462e68f0::sub_14404c900()
             if (*(uint32_u *)local_20 == 0) {
                 return;
             }
-            v14 = sub_144ee58e0(this->f0xd0_16);
-            v15 = *(ptr_u *)&g_149e576c8;
+            v14 = ((uint64_t)(sub_144ee58e0(this->f0xd0_16)));
+            v15 = ((struct s_1400019e0_34 *)(*(ptr_u *)&g_149e576c8));
             v16 = v15->f0x8_32;
             v17 = (v14 - v15->f0x0_64) / v16;
             v18 = *(uint32_u *)(v15->f0x28_64 + ((uint64_t)v17 << 2)) & 0x7f000000;
@@ -84,11 +84,11 @@ void class_1462e68f0::sub_14404c900()
                 v23 = ror32(v18 | v17, 24);
                 v21 = v19;
                 v24 = (uint64_t)v20 << 3;
-                while (*(uint32_u *)v21 != v23 || *(uint32_u *)(v21 + 4) != v22) {
+                while (*(uint32_u *)v21 != v23 || *(uint32_u *)(((char *)(v21)) + 4) != v22) {
                     if (v24 == 8) {
                         return;
                     }
-                    v21 = v21 + 8;
+                    v21 = ((char *)(v21)) + 8;
                     v24 = v24 - 8;
                 }
             }
@@ -102,6 +102,6 @@ break_b1:
     if (v25 == NULL) {
         return;
     }
-    sub_1420aa9f0(v25, this);
+    sub_1420aa9f0(v25, ((struct s_1400016d0_33 *)(this)));
     return;
 }

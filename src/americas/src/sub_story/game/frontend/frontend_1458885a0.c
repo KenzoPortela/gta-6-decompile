@@ -11,7 +11,7 @@ __regs_t sub_1458885a0(struct s_1458885a0_0 *a1, void *a2)
     uint128_t v1;
     uint64_t v2;
 
-    sub_145888610((void *)a1 + 7136,   &v1,   &v2);
+    ((void (*)(FD_ANYARGS))sub_145888610)((void *)a1 + 7136,   &v1,   &v2);
     if (a2 != NULL) {
         v2 = a1->f0x8_64 & 0xfffffffffffffff0;
         if (v2 != (uint64_t)a2) {

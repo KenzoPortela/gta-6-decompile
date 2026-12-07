@@ -48,7 +48,7 @@ uint64_t sub_143f13510(struct s_143f13510_0 *a1, uint32_t a2, struct s_143f13510
             do {
                 v9 = (struct s_143f13510_32 *)v8->f0x30_64;
                 sub_142da1a30((void *)v8 + 8);
-                sub_144d9c130(v8, 56);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v8, 56);
                 v8 = v9;
             } while (v8 != NULL);
             v7 = a3->f0x18_32;

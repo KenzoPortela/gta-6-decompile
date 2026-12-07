@@ -12,7 +12,7 @@ uint128_t sub_1458300f0(struct class_14653ad30 *a1)
     uint64_t v2, v5;
     float v3, v4, v6;
 
-    sub_140b162f0(sub_144fa1860(*(uint32_u *)(a1->f0x10_64 + 156)), 56,   &v1);
+    ((void * (*)(FD_ANYARGS))sub_140b162f0)(sub_144fa1860(*(uint32_u *)(a1->f0x10_64 + 156)), 56,   &v1);
     if (0.0f > as_f32((uint32_t)v1)) {
         v2 = *(uint64_u *)&g_146df5b88;
         v3 = a1->f0x1bc_f32;

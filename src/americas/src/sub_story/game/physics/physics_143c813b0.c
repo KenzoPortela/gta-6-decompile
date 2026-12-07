@@ -30,7 +30,7 @@ void sub_143c813b0(struct s_143c813b0_0 *a1, void *a2)
             v4 = atomic_add32((uint64_t)&v3->f0x30_32, 0xffffffff);
             if (v4 == 1) {
                 sub_144e3f350(v3);
-                sub_144d9c130(v3, 64); return;
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v3, 64); return;
             }
         }
     }

@@ -42,7 +42,7 @@ void sub_1456d6520(struct s_1456d6520_0 *a1, struct s_1456d6520_1 *a2)
     v1 = (struct s_14077b430_0 *)a1->f0x2148_64;
     if (v1 != NULL) {
         sub_143aa5b00(v1);
-        sub_144d9c130(v1, 32);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 32);
         a1->f0x2148_64 = 0;
     }
     v2 = (struct s_1456d6520_32 *)sub_144e59150(a2->f0x9c_32);

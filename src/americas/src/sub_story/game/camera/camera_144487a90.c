@@ -37,7 +37,7 @@ uint64_t sub_144487a90(uint32_t a1, struct s_144487a90_1 *a2, uint32_t a3, void 
             local_61 = 0;
             *(uint8_t *)&local_60[24] = a3;
             *(ptr_u *)&local_40[24] = (void *)sub_140004380;
-            sub_14120bbd0(local_40,   &v4);
+            ((void (*)(FD_ANYARGS))sub_14120bbd0)(local_40,   &v4);
             return (v4 & 0xffffffffffffff00) | local_61;
         }
         return sub_142b23220(a1, v3, a3, a4);

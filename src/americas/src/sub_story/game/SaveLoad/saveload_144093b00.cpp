@@ -11,11 +11,11 @@ struct class_1465a39c0 *sub_144093b00(void)
 {
     struct class_1465a39c0 *v1;
 
-    v1 = (struct class_1465a39c0 *)sub_144d9c160(40, 8);
+    v1 = (struct class_1465a39c0 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(40, 8);
     if (v1 != NULL) {
-        v1->vt = (void *)&g_1465a3800;
-        sub_1401bd1f0((void *)v1 + 8, 0, 0);
-        v1->vt = (void *)&g_1465a39c0;
+        v1->vt = ((struct class_1465a39c0_vtbl *)((void *)&g_1465a3800));
+        sub_1401bd1f0(((struct s_140008d40_0 *)(((char *)((void *)v1)) + 8)), 0, 0);
+        v1->vt = ((struct class_1465a39c0_vtbl *)((void *)&g_1465a39c0));
         v1->f0x20_64 = 1;
         v1->f0x18_64 = 0;
     }
@@ -25,9 +25,9 @@ struct class_1465a39c0 *sub_144093b00(void)
 void sub_144093b60(uint64_t a1, struct class_1465a39c0 *a2)
 {
     if (a2 != NULL) {
-        a2->vt = (void *)&g_1465a3800;
-        sub_1401bd1f0((void *)a2 + 8, 0, 0);
-        a2->vt = (void *)&g_1465a39c0;
+        a2->vt = ((struct class_1465a39c0_vtbl *)((void *)&g_1465a3800));
+        sub_1401bd1f0(((struct s_140008d40_0 *)(((char *)((void *)a2)) + 8)), 0, 0);
+        a2->vt = ((struct class_1465a39c0_vtbl *)((void *)&g_1465a39c0));
         a2->f0x20_64 = 1;
         a2->f0x18_64 = 0;
     }
@@ -39,25 +39,25 @@ struct class_1465a39c0 *class_1465a39c0::deleting_dtor(uint32_t a2)
     uint64_t v1, v3;
     void *v2, *v4;
 
-    this->vt = (void *)&g_1465a39c0;
+    this->vt = ((struct class_1465a39c0_vtbl *)((void *)&g_1465a39c0));
     this->f0x1c_32 = 0;
     v1 = this->f0x20_64;
-    v2 = (void *)this + 32 + v1;
+    v2 = ((char *)((void *)this)) + 32 + v1;
     if (((v2 == NULL) | (v1 == 1)) == 0) {
-        sub_144d9c130(v2);
+        sub_144d9c130(((uint64_t)(v2)));
     }
-    sub_140194af0((void *)this + 32);
+    sub_140194af0(((char *)((void *)this)) + 32);
     this->f0x18_32 = 0;
     v3 = this->f0x20_64;
-    v4 = (void *)this + 32 + v3;
+    v4 = ((char *)((void *)this)) + 32 + v3;
     if (((v4 == NULL) | (v3 == 1)) == 0) {
-        sub_144d9c130(v4);
+        sub_144d9c130(((uint64_t)(v4)));
     }
-    sub_140194af0((void *)this + 32);
-    this->vt = (void *)&g_1465a3800;
-    sub_1403c9020((void *)this + 8);
+    sub_140194af0(((char *)((void *)this)) + 32);
+    this->vt = ((struct class_1465a39c0_vtbl *)((void *)&g_1465a3800));
+    sub_1403c9020(((struct s_140008d40_0 *)(((char *)((void *)this)) + 8)));
     if (a2 != 0) {
-        sub_144d9c130(this, 40);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 40);
     }
     return this;
 }

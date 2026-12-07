@@ -8,11 +8,11 @@
 
 struct class_1465e2450 *class_1465e2450::ctor(uint8_t a2)
 {
-    this->vt = (void *)&g_1465e2450;
-    sub_140553550((void *)this + 16);
-    sub_140553550((void *)this + 128);
+    this->vt = ((struct class_1465e2450_vtbl *)((void *)&g_1465e2450));
+    sub_140553550(((char *)((void *)this)) + 16);
+    sub_140553550(((char *)((void *)this)) + 128);
     if (a2 != 0) {
-        sub_1457f6d10(this);
+        sub_1457f6d10(((struct class_14662f2f0 *)(this)));
     }
     return this;
 }

@@ -8,8 +8,8 @@
 
 void class_14668bf60::vf5(struct s_1400668b0_0 *a2)
 {
-    if ((uint8_t)sub_144ead040(this->f0xe0_64) != 0) {
-        sub_1400668b0(a2, this->f0x104_32, (void *)this + 64); return;
+    if ((uint8_t)sub_144ead040(((struct s_140072420_39 *)(this->f0xe0_64))) != 0) {
+        sub_1400668b0(a2, this->f0x104_32, ((char *)((void *)this)) + 64); return;
     }
     return;
 }
@@ -23,7 +23,7 @@ int8_t sub_144ead040(struct s_144ead070_0 *a1)
     if (a1 == NULL) {
         v1 = 0;
     } else {
-        v2 = sub_144ead070(a1, local_1, sub_1448b4020);
+        v2 = sub_144ead070(a1, ((uint64_t)(local_1)), ((fn_t)(sub_1448b4020)));
         v1 = v2 != 0;
     }
     return v1;

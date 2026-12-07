@@ -37,13 +37,13 @@ int32_t class_1463720d0::sub_144eae320(struct s_144eae320_1 *a2)
         v7 = (void *)(v5 != NULL ? (uint64_t)v5 + v2 : a2->f0x8_64 + v3);
         v8 = *(uint64_u *)(*(uint64_u *)v7 + 16);
         if (v8 == (uint64_t)class_146661740__vf2) {
-            sub_144eae690(v7 + 208);
-            if ((*(uint64_u *)(v7 + 264) | *(uint64_u *)(v7 + 272)) == 0) goto continue_b3;
+            sub_144eae690(((struct s_14013ca70_0 *)(((char *)(v7)) + 208)));
+            if ((*(uint64_u *)(((char *)(v7)) + 264) | *(uint64_u *)(((char *)(v7)) + 272)) == 0) goto continue_b3;
         } else if (v8 != (uint64_t)class_146661690__vf2) {
             if (((uint8_t (*)(FD_ANYARGS))((fn_t)v8))(v7)   == 0) goto continue_b3;
-        } else if ((*(uint8_t *)(v7 + 84) & 1) == 0) goto continue_b3;
+        } else if ((*(uint8_t *)(((char *)(v7)) + 84) & 1) == 0) goto continue_b3;
         v9 = this->f0x8_64;
-        local_68 = *(uint64_u *)(v7 + 64);
+        local_68 = *(uint64_u *)(((char *)(v7)) + 64);
         local_58 = v9;
         v4 = v4 + (uint8_t)sub_144eae420(&local_58, &local_68);
     continue_b3:

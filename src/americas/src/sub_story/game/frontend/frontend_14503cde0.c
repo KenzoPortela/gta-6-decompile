@@ -340,7 +340,7 @@ int32_t sub_14503ced0(struct s_14503ced0_0 *a1, void *a2, struct s_14503ced0_2 *
             if (v57 != (uint64_t)class_146630f80__vf1) {
                 ((fn_t)v57)(a3, a1, 0);
             } else {
-                class_146630f80__vf1((struct class_146630f80 *)a3, a1, 0);
+                ((void (*)(FD_ANYARGS))class_146630f80__vf1)((struct class_146630f80 *)a3, a1, 0);
             }
         }
     }

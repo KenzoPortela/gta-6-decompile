@@ -41,7 +41,7 @@ int32_t sub_144f47800(struct s_144f47800_0 *a1, uint32_t a2)
                     v16 = v14;
                 } else {
                     v17 = v14 >> 1;
-                    sub_1452febe0(v15, (v14 > 1 ? v17 : 1) + v14, (uint8_t)v17);
+                    ((void (*)(FD_ANYARGS))sub_1452febe0)(v15, (v14 > 1 ? v17 : 1) + v14, (uint8_t)v17);
                     v16 = *(uint32_u *)v13;
                 }
                 v18 = *(ptr_u *)(v8 + 48);

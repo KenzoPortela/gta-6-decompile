@@ -104,7 +104,7 @@ uint64_t sub_1455165c0(void)
         v1 = (void *)&g_149e51908 + v2;
         v2 = v2 + 24;
     }
-    v25 = sub_1450da030(*(uint32_u *)&g_14aa48904, *(uint32_u *)&g_14aa48908,   &v26);
+    v25 = ((uint128_t (*)(FD_ANYARGS))sub_1450da030)(*(uint32_u *)&g_14aa48904, *(uint32_u *)&g_14aa48908,   &v26);
     if (0.0f >= as_f32((uint32_t)v25)) {
         v27 = 0;
         for (;;) {

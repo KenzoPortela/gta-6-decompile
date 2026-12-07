@@ -15,7 +15,7 @@ uint64_t sub_14502b2e0(void)
     if (v2 != (uint64_t)class_14654cf30__vf8) {
         return ((fn_t)v2)(v1, class_14654cf30__vf8);
     }
-    return class_14654cf30__vf8((struct class_14654cf30 *)v1, 16);
+    return ((struct class_14654d200 * (*)(FD_ANYARGS))class_14654cf30__vf8)((struct class_14654cf30 *)v1, 16);
 }
 
 struct class_14654d200 *class_14654cf30__vf8(struct class_14654cf30 *self)

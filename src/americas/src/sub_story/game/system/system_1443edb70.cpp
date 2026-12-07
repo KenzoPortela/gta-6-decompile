@@ -37,7 +37,7 @@ int32_t class_14661d2f0::vf4(struct s_14004dc20_0 *a2)
     v8 = 0;
     v9 = v3;
     for (;;) {
-        v10 = (uint32_t)v4 == *(uint32_u *)(v6 + (v8 << 2));
+        v10 = (uint32_t)v4 == *(uint32_u *)(((char *)(v6)) + (v8 << 2));
         v9 = (v9 & 0xffffffffffffff00) | (uint8_t)v10;
         if (v10) {
             return v9;

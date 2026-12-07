@@ -103,13 +103,13 @@ void sub_1440460f0(void)
     v1 = *(ptr_u *)&g_14abc3c20;
     if (v1 != NULL) {
         sub_144046300(v1);
-        sub_144d9c130(v1, 16);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 16);
     }
     *(uint64_u *)&g_14abc3c20 = 0;
     v2 = *(ptr_u *)&g_14abc3c38;
     if (v2 != NULL) {
         CloseHandle(v2->f0x78_64);
-        sub_144d9c130(v2, 168);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v2, 168);
     }
     *(uint64_u *)&g_14abc3c38 = 0;
     *(uint32_u *)&g_14abc3c50 = 3;
@@ -117,13 +117,13 @@ void sub_1440460f0(void)
     v3 = *(ptr_u *)&g_14abc3c28;
     if (v3 != NULL) {
         sub_144046300(v3);
-        sub_144d9c130(v3, 16);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v3, 16);
     }
     *(uint64_u *)&g_14abc3c28 = 0;
     v4 = *(ptr_u *)&g_14abc3c40;
     if (v4 != NULL) {
         CloseHandle(v4->f0x78_64);
-        sub_144d9c130(v4, 168);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v4, 168);
     }
     *(uint64_u *)&g_14abc3c40 = 0;
     *(uint32_u *)&g_14abc3c54 = 3;
@@ -131,13 +131,13 @@ void sub_1440460f0(void)
     v5 = *(ptr_u *)&g_14abc3c30;
     if (v5 != NULL) {
         sub_144046300(v5);
-        sub_144d9c130(v5, 16);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v5, 16);
     }
     *(uint64_u *)&g_14abc3c30 = 0;
     v6 = *(ptr_u *)&g_14abc3c48;
     if (v6 != NULL) {
         CloseHandle(v6->f0x78_64);
-        sub_144d9c130(v6, 168);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v6, 168);
     }
     *(uint64_u *)&g_14abc3c48 = 0;
     *(uint32_u *)&g_14abc3c58 = 3;

@@ -63,7 +63,7 @@ int8_t sub_1447b4280(struct s_1447b4280_0 *a1, struct s_144f64640_0 *a2, void *a
             v12 = atomic_cas32((uint64_t)&a1->f0x50_32, 0, 0xffffffff);
         } while (-v12 != 0);
     }
-    sub_1407d3ba0((void *)a1 + 80, 255);
+    ((void (*)(FD_ANYARGS))sub_1407d3ba0)((void *)a1 + 80, 255);
     v13 = atomic_add32((uint64_t)&a1->f0x50_32, 1);
     a1->f0xa8_64 = 0;
 L_b12:
@@ -176,7 +176,7 @@ int8_t sub_1447b44e0(struct s_1447b44e0_0 *a1, struct s_1447b44e0_1 *a2, void *a
             v12 = atomic_cas32((uint64_t)&a1->f0x50_32, 0, 0xffffffff);
         } while (-v12 != 0);
     }
-    sub_1407d3ba0((void *)a1 + 80, 255);
+    ((void (*)(FD_ANYARGS))sub_1407d3ba0)((void *)a1 + 80, 255);
     v13 = atomic_add32((uint64_t)&a1->f0x50_32, 1);
     a1->f0xa8_64 = 0;
 L_b12:

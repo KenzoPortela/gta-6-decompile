@@ -34,20 +34,20 @@ int8_t class_1466135b0::vf4(struct s_14004dc20_0 *a2)
     if (v3 == NULL) {
         return 0;
     }
-    if (this->f0x18_8 == 1 && *(uint8_t *)(v3 + 624) != 1) {
+    if (this->f0x18_8 == 1 && *(uint8_t *)(((char *)(v3)) + 624) != 1) {
         return 0;
     }
     *(uint64_u *)local_68 = 0;
     *(v256_u *)&local_68[16] = v256(0, 0, 0, 0);
-    v4 = sub_140e5da90(v3 + 32, local_68);
+    v4 = sub_140e5da90(((struct s_1405293b0_0 *)(((char *)(v3)) + 32)), ((struct s_140005030_32 *)(local_68)));
     if ((uint8_t)v4 == 0) {
-        if (*(uint8_t *)(v3 + 688) != 1) {
+        if (*(uint8_t *)(((char *)(v3)) + 688) != 1) {
             return 0;
         }
         v5 = this->f0x14_f32;
         if (v5 != -1.0f) {
-            v6 = *(uint128_t *)(v3 + 416);
-            local_88 = *(uint128_t *)((void *)v1 + 112);
+            v6 = *(uint128_t *)(((char *)(v3)) + 416);
+            local_88 = *(uint128_t *)(((char *)((void *)v1)) + 112);
             sub_144dc3790(&local_88, &local_78);
             v7 = v_fsub32x4(local_78, v6);
             v8 = v_shuffle32x4(v_fmul32x4(v7, v7), 0, 0, 1, 2, 7);

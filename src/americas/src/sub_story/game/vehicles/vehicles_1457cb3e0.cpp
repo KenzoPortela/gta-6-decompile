@@ -39,9 +39,9 @@ int8_t class_146358720::vf4(struct s_14004dc20_0 *a2)
         if (v6 == NULL) {
             v2 = v6;
         } else {
-            v7 = (struct s_1457cb3e0_33 *)sub_1418b15e0(v6->f0x7d0_32, v6->f0x7d8_64, v5);
+            v7 = (struct s_1457cb3e0_33 *)sub_1418b15e0(v6->f0x7d0_32, ((void *)(v6->f0x7d8_64)), v5);
             if (v7 != NULL) {
-                v2 = (struct s_1457cb3e0_33 *)sub_1457cb480(v2->f0x8_64, v2->f0x50_64, v7);
+                v2 = (struct s_1457cb3e0_33 *)sub_1457cb480(v2->f0x8_64, ((struct s_14184e430_0 *)(v2->f0x50_64)), ((struct class_1463b7340 *)(v7)));
                 v3 = 1;
                 return (uint8_t)(uint64_t)v2 & v3;
             }

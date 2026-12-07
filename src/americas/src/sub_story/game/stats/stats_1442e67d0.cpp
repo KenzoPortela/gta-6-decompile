@@ -17,7 +17,7 @@ uint64_t class_1465cc080::vf4(struct s_1442e67d0_1 *a2)
 
     v1 = (struct s_1442e67d0_32 *)a2->f0x68_64;
     if (v1 == NULL) {
-        v2 = (struct s_1442e67d0_33 *)sub_1404f17e0(a2);
+        v2 = (struct s_1442e67d0_33 *)sub_1404f17e0(((struct s_14002dec0_36 *)(a2)));
         if (v2 == NULL) {
             v3 = 0;
             return (v3 & 0xffffffffffffff00) | ((uint8_t)v3 & 1);

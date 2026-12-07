@@ -9,7 +9,7 @@
 struct class_1465a31e8 *class_1465a31e8::ctor_2(uint8_t a2)
 {
     ((struct class_146209118 *)((struct class_146209118 *)this))->ctor_14();
-    this->vt = (void *)&g_1465a31e8;
+    this->vt = ((struct class_1465a31e8_vtbl *)((void *)&g_1465a31e8));
     this->f0x18_64 = 1;
     this->f0x10_64 = 0;
     this->f0x20_64 = 0;

@@ -12,7 +12,7 @@ int32_t class_14652f4a0::vf14()
 
     this->f0x10_32 = 0;
     this->f0x14_8 = 0;
-    sub_145118560((void *)this + 32);
+    sub_145118560(((struct s_1401013c0_1 *)(((char *)((void *)this)) + 32)));
     this->f0x60_32 = *(uint32_u *)&g_1492981b8;
     this->f0x64_64 = *(uint64_u *)&g_1492981bc;
     v1 = *(uint32_u *)&g_1492981c4;

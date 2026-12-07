@@ -12,7 +12,7 @@ uint64_t class_14651ccc0__vf92(struct class_14651ccc0 *self)
 
     v1 = (uint64_t)self->vt->vf91;
     if (v1 == (uint64_t)class_146535930__vf91) {
-        return class_146535930__vf91((struct class_146535930 *)self, 32);
+        return ((void * (*)(FD_ANYARGS))class_146535930__vf91)((struct class_146535930 *)self, 32);
     }
     if (v1 != (uint64_t)sub_14503f490) {
         return ((fn_t)v1)(self, sub_14503f490);

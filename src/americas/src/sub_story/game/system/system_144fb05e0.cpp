@@ -15,16 +15,16 @@ void class_1465a20b8::dtor()
     struct class_1465a28b0 *v9;
     uint32_t v13, v15, v16;
 
-    this->vt = (void *)&g_1465a20b8;
+    this->vt = ((struct class_1465a20b8_vtbl *)((void *)&g_1465a20b8));
     v1 = (void *)this->f0x28_64;
     if (v1 != NULL) {
-        v2 = v1 - 16;
+        v2 = ((char *)(v1)) - 16;
         v3 = *(uint64_u *)v2;
         if (v3 != 0) {
-            v4 = v1 - 80;
+            v4 = ((char *)(v1)) - 80;
             v5 = (v3 << 4) + (v3 << 6);
             do {
-                sub_144fb0710(v4 + v5);
+                sub_144fb0710(((struct s_1440a5e70_0 *)(((char *)(v4)) + v5)));
                 v5 = v5 - 80;
             } while (v5 != 0);
         }
@@ -65,13 +65,13 @@ void class_1465a20b8::dtor()
             this->f0x1c_32 = v16;
             v15 = v16;
         }
-        v14 = v14 + 8;
+        v14 = ((char *)(v14)) + 8;
     }
     if (v12 != NULL) {
-        sub_144d9c130(v12);
+        sub_144d9c130(((uint64_t)(v12)));
     }
     this->f0x18_32 = 0;
     this->f0x20_64 = 0;
-    this->vt = (void *)&g_146209118;
-    sub_144faf870(this); return;
+    this->vt = ((struct class_1465a20b8_vtbl *)((void *)&g_146209118));
+    sub_144faf870(((struct class_146209118 *)(this))); return;
 }

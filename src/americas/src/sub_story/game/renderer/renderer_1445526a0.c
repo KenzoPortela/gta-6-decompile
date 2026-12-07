@@ -169,7 +169,7 @@ int32_t sub_144552960(struct s_144552960_0 *a1, struct s_144552960_1 *a2, uint32
         v13 = v6 + 52;
         *(uint16_u *)v13 = *(uint16_u *)v13 | 0x7ff;
         *(uint8_t *)v10 = v12;
-        sub_1419c9400(v7, v11, v12);
+        ((void (*)(FD_ANYARGS))sub_1419c9400)(v7, v11, v12);
         *(uint8_t *)(v6 + 92) = 0;
         *(uint64_u *)(v6 + 32) = a4;
         *(uint32_u *)(v6 + 56) = *(uint32_u *)v3;

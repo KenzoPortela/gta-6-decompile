@@ -85,7 +85,7 @@ int32_t sub_144ffef50(struct s_144fff2b0_0 *a1, struct s_144ffef50_1 *a2)
                 }
             }
         }
-        class_1462e68f0__vf67((struct class_1462e68f0 *)a2, local_38,   &v10);
+        ((uint64_t (*)(FD_ANYARGS))class_1462e68f0__vf67)((struct class_1462e68f0 *)a2, local_38,   &v10);
         v11 = (uint32_t)v10;
         local_28 = v_shuffle32x4(v11, v11, 0, 0, 0, 0);
         v12 = sub_144fff150(local_38, &local_28);

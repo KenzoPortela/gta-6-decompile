@@ -59,18 +59,18 @@ void sub_1442aed30(struct class_1465d0c60 *a1)
         v6 = (uint64_t)v4 << 3;
         v7 = 0;
         do {
-            v8 = *(ptr_u *)(v5 + v7);
+            v8 = ((struct s_14020e2e0_33 *)(*(ptr_u *)(((char *)(v5)) + v7)));
             if (v8 == NULL) goto continue_b7;
             if (((uint8_t (*)(FD_ANYARGS))VCALL(v8, 0))(v8, 0x24e7293a)   == 0) goto continue_b7;
-            v9 = (struct s_1442aed30_36 *)sub_144e6ea00(v8->f0x20_64, v2->f0x10_32);
+            v9 = (struct s_1442aed30_36 *)sub_144e6ea00(((struct s_14004dc20_0 *)(v8->f0x20_64)), v2->f0x10_32);
             if (v9 == NULL) {
                 return;
             }
-            v10 = sub_144edb7b0(v9->f0x9c_32);
+            v10 = ((uint64_t)(sub_144edb7b0(v9->f0x9c_32)));
             if (v10 == 0) {
                 return;
             }
-            sub_141b60820(v10 + 7024, (uint32_t)v2->f0x1d_8 ^ 1);
+            sub_141b60820(((struct s_14081c390_0 *)(v10 + 7024)), (uint32_t)v2->f0x1d_8 ^ 1);
             a1->f0x18_64 = 0xffffffff;
             return;
         continue_b7:

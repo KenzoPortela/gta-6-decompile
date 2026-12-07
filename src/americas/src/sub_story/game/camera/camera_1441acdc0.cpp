@@ -21,7 +21,7 @@ int8_t class_1465b26a0::vf13(uint32_t a2)
     v3 = ((uint64_t)v1 << 3) - 8;
     v4 = 0;
     for (;;) {
-        v5 = *(uint32_u *)(v2 + v4) == a2;
+        v5 = *(uint32_u *)(((char *)(v2)) + v4) == a2;
         if (v5) break;
         if (v3 != v4) {
             v4 = v4 + 8;

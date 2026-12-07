@@ -21,7 +21,7 @@ void *class_1465cd100::vf1(void *a2, struct s_14002dec0_36 *a3)
     struct s_1442cc6c0_35 *v10;
     struct s_1442cc6c0_34 *v11;
 
-    if (sub_144e6ea00(a3, 0) == 0) {
+    if (sub_144e6ea00(((struct s_14004dc20_0 *)(a3)), 0) == 0) {
         v1 = 0;
         *(uint32_u *)a2 = v1;
         return a2;
@@ -48,7 +48,7 @@ void *class_1465cd100::vf1(void *a2, struct s_14002dec0_36 *a3)
                 v8 = (uint64_t)v6 << 3;
                 v9 = 0;
                 do {
-                    v10 = *(ptr_u *)(v7 + v9);
+                    v10 = ((struct s_1442cc6c0_35 *)(*(ptr_u *)(((char *)(v7)) + v9)));
                     if (v10 != NULL) {
                         if (((uint8_t (*)(FD_ANYARGS))VCALL(v10, 0))(v10, 0x29432610)   != 0) goto break_b20;
                     }
@@ -71,7 +71,7 @@ void *class_1465cd100::vf1(void *a2, struct s_14002dec0_36 *a3)
                 v14 = (uint64_t)v12 << 3;
                 v15 = 0;
                 do {
-                    v10 = *(ptr_u *)(v13 + v15);
+                    v10 = ((struct s_1442cc6c0_35 *)(*(ptr_u *)(((char *)(v13)) + v15)));
                     if (v10 != NULL) {
                         if (((uint8_t (*)(FD_ANYARGS))VCALL(v10, 0))(v10, 0x29432610)   != 0) goto break_b20;
                     }
@@ -94,8 +94,8 @@ break_b20:
             *(uint32_u *)a2 = v1;
             return a2;
         }
-        v17 = sub_142bf4760((void *)v10 + 32);
-        v1 = *(uint32_u *)((void *)this + ((uint64_t)((int32_t)(v16 + ((uint8_t)v17 ^ 1)) > (int32_t)this->f0x10_32) << 2) + 8);
+        v17 = sub_142bf4760(((struct s_140e77940_0 *)(((char *)((void *)v10)) + 32)));
+        v1 = *(uint32_u *)(((char *)((void *)this)) + ((uint64_t)((int32_t)(v16 + ((uint8_t)v17 ^ 1)) > (int32_t)this->f0x10_32) << 2) + 8);
         *(uint32_u *)a2 = v1;
         return a2;
     }

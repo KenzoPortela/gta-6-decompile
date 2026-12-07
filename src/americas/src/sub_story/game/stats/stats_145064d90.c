@@ -21,7 +21,7 @@ void *sub_145064d90(struct s_145064d90_0 *a1)
         v4 = 100.0f * a1->f0x20_f32;
         sub_1401a0930(&local_450, a1->f0xa0_32);
         sub_145064e60(local_448, "%llu_%llu_%u_%u_%u", a1->f0x110_64, local_450, (uint32_t)f32_to_i64_trunc(v4), (uint32_t)f32_to_i64_trunc(v3), (uint32_t)f32_to_i64_trunc(v2));
-        sub_144fc2180(0, local_448,   &v1);
+        ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, local_448,   &v1);
     }
     return v1;
 }

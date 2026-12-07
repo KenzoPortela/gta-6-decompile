@@ -38,7 +38,7 @@ uint64_t sub_1450df6c0(struct s_1450df6c0_0 *a1, uint8_t a2)
     v12 = *(uint32_u *)v11;
     if ((v12 == v10 || v12 < 2) && v12 == v10) {
         v13 = v12 >> 1;
-        sub_1457fab00(v8, (v12 > 1 ? v13 : 1) + v12, (uint8_t)v13);
+        ((void (*)(FD_ANYARGS))sub_1457fab00)(v8, (v12 > 1 ? v13 : 1) + v12, (uint8_t)v13);
         v14 = *(uint32_u *)v11;
     } else {
         v14 = v12;

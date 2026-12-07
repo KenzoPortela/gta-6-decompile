@@ -10,7 +10,7 @@ struct s_144352d10_0 *sub_144352c50(void)
 {
     struct s_144352d10_0 *v1;
 
-    v1 = (struct s_144352d10_0 *)sub_144d9c160(32, 8);
+    v1 = (struct s_144352d10_0 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(32, 8);
     if (v1 != NULL) {
         sub_144352d10(v1);
     }
@@ -52,7 +52,7 @@ void sub_144352ca0(struct s_144352ca0_0 *a1)
         v5 = *(ptr_u *)(a1->f0x10_64 + v4 + 8);
         if (v5 != NULL) {
             sub_144352b40(v5);
-            sub_144d9c130(v5, 56);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v5, 56);
         }
         v4 = v4 + 16;
     } while (v3 != v4);

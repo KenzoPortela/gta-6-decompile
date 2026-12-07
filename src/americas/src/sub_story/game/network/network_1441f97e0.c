@@ -73,7 +73,7 @@ void sub_1441f9800(struct s_1441f9800_0 *a1, void *a2, int32_t a3, uint32_t a4)
                         }
                     }
                     *(uint64_u *)v10 = v11->f0x8_64;
-                    sub_144d9c130(v11, 16);
+                    ((void (*)(FD_ANYARGS))sub_144d9c130)(v11, 16);
                     a1->f0x60_32 = a1->f0x60_32 - 1;
                     v2 = (void *)a1->f0x70_64;
                 }

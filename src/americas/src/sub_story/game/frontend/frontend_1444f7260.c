@@ -24,7 +24,7 @@ void sub_1444f7260(struct s_1444f7260_0 *a1)
     if (v2 != NULL && (v2->f0x11_8 & 8) != 0) {
         v3 = (struct s_140481d80_0 *)sub_144eb7510(*(uint64_u *)(sub_144da10f0(v1) + 1616), 342);
         if (v3 != NULL) {
-            sub_140481d80(v3, 0, 0, local_c);
+            ((int32_t (*)(FD_ANYARGS))sub_140481d80)(v3, 0, 0, local_c);
         }
     }
     return;

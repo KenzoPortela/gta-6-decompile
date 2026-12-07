@@ -30,7 +30,7 @@ int8_t class_146606a10::vf4(struct s_14004dc20_0 *a2)
         v6 = (uint64_t)v3 - 1;
         v7 = 0;
         for (;;) {
-            v8 = *(uint64_u *)(v5 + (v7 << 3)) == v4;
+            v8 = *(uint64_u *)(((char *)(v5)) + (v7 << 3)) == v4;
             v2 = (struct s_145598310_33 *)(((uint64_t)v2 & 0xffffffffffffff00) | (uint8_t)v8);
             if (v8) {
                 return (uint64_t)v2;

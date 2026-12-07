@@ -46,7 +46,7 @@ void sub_144edc710(struct s_144edc710_0 *a1, struct s_144edc710_1 *a2)
     a1->f0x24_32 = a2->f0x14a0_32;
     a1->f0x28_32 = (uint32_t)sub_144e2d5a0(sub_144edcaf0(a2), v1, &local_58, 0, 0);
     v2 = v1 + 156;
-    sub_144edcf90(*(uint32_u *)v2, a2->f0x149c_32,   &v3);
+    ((void (*)(FD_ANYARGS))sub_144edcf90)(*(uint32_u *)v2, a2->f0x149c_32,   &v3);
     a1->f0x2c_32 = v3;
     v4 = sub_144e71070(*(uint32_u *)v2);
     v5 = (struct s_144edc710_32 *)sub_144edcb10(a2);
@@ -59,7 +59,7 @@ void sub_144edc710(struct s_144edc710_0 *a1, struct s_144edc710_1 *a2)
     v6 = (struct s_144edc710_33 *)sub_144edcb20(a2);
     v7 = v6->f0x10_32;
     local_48 = *(uint128_t *)v6;
-    sub_144edcc50(&local_48, v7, 1,   &v8);
+    ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_48, v7, 1,   &v8);
     a1->f0x54_32 = v8;
     a1->f0x58_32 = a2->f0x1634_32;
     a1->f0x5c_32 = a2->f0x1638_32;
@@ -75,11 +75,11 @@ void sub_144edc710(struct s_144edc710_0 *a1, struct s_144edc710_1 *a2)
     v14 = (void *)a2->f0x1f30_64;
     if (((v14 == NULL) | (a2->f0x1e68_64 == 0)) == 0) {
         a1->f0x64_8 = v13 | 0x40;
-        v15 = sub_144f3a1d0(*(uint32_u *)v2, 1);
+        v15 = ((void * (*)(FD_ANYARGS))sub_144f3a1d0)(*(uint32_u *)v2, 1);
         if (v15 == 0) {
             v16 = 1;
         } else {
-            sub_144edcff0(v15 + 5136, 0,   &v17);
+            ((int32_t (*)(FD_ANYARGS))sub_144edcff0)(v15 + 5136, 0,   &v17);
             v16 = (uint32_t)v17 == 0;
         }
         v18 = v16;

@@ -37,7 +37,7 @@ int32_t sub_145827760(struct class_1465f7140 *a1)
         v4 = (uint64_t)a1 + (v2 << 3) + 32;
         v5 = *(uint64_u *)v4;
         if (v5 != 0) {
-            sub_144d9c130(v5, 48);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v5, 48);
             *(uint64_u *)v4 = 0;
             v3 = a1->f0xa0_32;
         }
@@ -63,7 +63,7 @@ int32_t sub_1458277b0(struct class_1465f7140 *a1)
         v4 = (uint64_t)a1 + (v2 << 3) + 168;
         v5 = *(uint64_u *)v4;
         if (v5 != 0) {
-            sub_144d9c130(v5, 48);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v5, 48);
             *(uint64_u *)v4 = 0;
             v3 = a1->f0x128_32;
         }

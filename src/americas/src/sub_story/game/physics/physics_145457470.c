@@ -61,7 +61,7 @@ void sub_145457470(void *a1, uint64_t a2, uint64_t a3, uint128_t a4)
     }
     v6 = sub_1453808f0(0);
     if ((*(uint32_u *)&g_14918851c & (uint32_t)v6) != 0) {
-        v7 = (struct s_145457470_34 *)sub_1402ec830(0);
+        v7 = (struct s_145457470_34 *)((void * (*)(FD_ANYARGS))sub_1402ec830)(0);
         if (v7 != NULL) {
             v8 = v7->f0x9c_32;
             v9 = (struct s_145457470_35 *)sub_144e63d10(v8);

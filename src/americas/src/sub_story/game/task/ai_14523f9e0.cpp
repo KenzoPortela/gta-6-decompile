@@ -8,7 +8,7 @@
 
 uint64_t class_14667a2e0::dtor()
 {
-    this->vt = (void *)&g_14667a2e0;
+    this->vt = ((struct class_14667a2e0_vtbl *)((void *)&g_14667a2e0));
     this->vf1();
-    return sub_1403c9020((void *)this + 24);
+    return sub_1403c9020(((struct s_140008d40_0 *)(((char *)((void *)this)) + 24)));
 }

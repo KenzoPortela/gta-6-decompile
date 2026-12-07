@@ -12,10 +12,10 @@ uint64_t class_1465346f0::vf4(struct s_1404d4da0_38 *a2)
 
     v1 = this->f0x8_32;
     if (v1 == 1) {
-        return sub_1418d8b00(a2->f0x18_64);
+        return sub_1418d8b00(((struct s_1400016d0_33 *)(a2->f0x18_64)));
     }
     if (v1 != 0) {
         return v1;
     }
-    return sub_14062de50(a2->f0x18_64);
+    return ((uint64_t)(sub_14062de50(((struct s_1400016d0_33 *)(a2->f0x18_64)))));
 }

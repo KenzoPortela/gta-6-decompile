@@ -40,7 +40,7 @@ void sub_144f88620(struct s_144f88620_0 *a1, void *a2)
     if (v4 != (uint64_t)class_146188120__vf2) {
         ((fn_t)v4)(v1, a2); return;
     }
-    class_146188120__vf2((struct class_146188120 *)v1, a2, 192); return;
+    ((void (*)(FD_ANYARGS))class_146188120__vf2)((struct class_146188120 *)v1, a2, 192); return;
 }
 
 void class_146188120__vf2(struct class_146188120 *self, void *a2)

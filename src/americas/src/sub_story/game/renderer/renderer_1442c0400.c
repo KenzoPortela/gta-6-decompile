@@ -44,5 +44,5 @@ uint64_t sub_1442c0400(struct s_1442c0400_0 *a1)
         *(uint64_u *)&local_98[96] = 24;
         *(uint32_u *)&local_98[16] = (int16_t)a1->f0x10_16;
     }
-    return sub_140adf130(a1->f0x0_64, local_98, 0);
+    return ((uint64_t (*)(FD_ANYARGS))sub_140adf130)(a1->f0x0_64, local_98, 0);
 }

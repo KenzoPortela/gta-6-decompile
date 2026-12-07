@@ -26,8 +26,8 @@ int8_t class_14661e1f0::vf4(struct s_14004dc20_0 *a2)
     v3 = (struct s_1443ec090_34 *)v2->f0x10c0_64;
     if (v3 != NULL) {
         v4 = (void *)v3->f0x10_64;
-        if (v4 != NULL && *(uint8_t *)(v4 + 404) == 1) {
-            return *(uint8_t *)(v4 + 405);
+        if (v4 != NULL && *(uint8_t *)(((char *)(v4)) + 404) == 1) {
+            return *(uint8_t *)(((char *)(v4)) + 405);
         }
     }
     return 0;

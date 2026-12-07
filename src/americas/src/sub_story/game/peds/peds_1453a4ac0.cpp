@@ -16,14 +16,14 @@ void class_146632400::vf15(uint32_t a2, void *a3, uint64_t a4, uint32_t a5)
         v4 = ((uint64_t)v1 << 1) + ((uint64_t)v1 << 2);
         v5 = 0;
         do {
-            v6 = *(uint64_u *)(v3 + ((uint64_t)((uint32_t)a4 >> 4) << 3)) + (uint64_t)((uint32_t)a4 & 0xf) * 24;
+            v6 = *(uint64_u *)(((char *)(v3)) + ((uint64_t)((uint32_t)a4 >> 4) << 3)) + (uint64_t)((uint32_t)a4 & 0xf) * 24;
             v7 = *(uint32_u *)v6;
-            v8 = a3 + v5;
-            *(uint16_u *)v8 = *(uint16_u *)(*(uint64_u *)(v2 + ((uint64_t)(v7 >> 4) << 3)) + (uint64_t)(v7 & 0xf) * 20 + 8);
+            v8 = ((char *)(a3)) + v5;
+            *(uint16_u *)v8 = *(uint16_u *)(*(uint64_u *)(((char *)(v2)) + ((uint64_t)(v7 >> 4) << 3)) + (uint64_t)(v7 & 0xf) * 20 + 8);
             v9 = *(uint32_u *)(v6 + 4);
-            *(uint16_u *)(v8 + 2) = *(uint16_u *)(*(uint64_u *)(v2 + ((uint64_t)(v9 >> 4) << 3)) + (uint64_t)(v9 & 0xf) * 20 + 8);
+            *(uint16_u *)(((char *)(v8)) + 2) = *(uint16_u *)(*(uint64_u *)(((char *)(v2)) + ((uint64_t)(v9 >> 4) << 3)) + (uint64_t)(v9 & 0xf) * 20 + 8);
             v10 = *(uint32_u *)(v6 + 8);
-            *(uint16_u *)(v8 + 4) = *(uint16_u *)(*(uint64_u *)(v2 + ((uint64_t)(v10 >> 4) << 3)) + (uint64_t)(v10 & 0xf) * 20 + 8);
+            *(uint16_u *)(((char *)(v8)) + 4) = *(uint16_u *)(*(uint64_u *)(((char *)(v2)) + ((uint64_t)(v10 >> 4) << 3)) + (uint64_t)(v10 & 0xf) * 20 + 8);
             v5 = v5 + 6;
             a4 = (uint32_t)a4 + 1;
         } while (v4 != v5);

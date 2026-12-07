@@ -27,6 +27,6 @@ int32_t class_14653f3f0::vf3()
         }
         v2 = 36;
     }
-    this->f0x28_f32 = *(float_u *)((void *)this + v2) + 1e-6f;
+    this->f0x28_f32 = *(float_u *)(((char *)((void *)this)) + v2) + 1e-6f;
     return v2;
 }

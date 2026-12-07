@@ -6,5 +6,5 @@
 
 uint64_t class_14654bfa0::vf22(void *a2)
 {
-    return sub_141a4f610(a2, (void *)this + 0x2778, 128);
+    return ((uint64_t)(sub_141a4f610(a2, ((char *)((void *)this)) + 0x2778, 128)));
 }

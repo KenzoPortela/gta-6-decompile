@@ -36,10 +36,10 @@ int32_t class_14661ccf0::vf4(struct s_14004dc20_0 *a2)
             if (!(v4 > 0.0f)) {
                 return 1;
             }
-            v5 = *(ptr_u *)&g_14a9ec5b0;
+            v5 = ((struct s_1401b0df0_33 *)(*(ptr_u *)&g_14a9ec5b0));
             v6 = (uint128_t)as_u32(v4 * v4);
             local_28 = v_shuffle32x4(v6, v6, 0, 0, 0, 0);
-            if ((int32_t)sub_144ef66d0(v5->f0x18_64, v1, 6, 0, &local_28, 0) > 0) {
+            if ((int32_t)sub_144ef66d0(((struct s_14057d2e0_33 *)(v5->f0x18_64)), v1, 6, 0, ((uint64_t)(&local_28)), 0) > 0) {
                 return 1;
             }
         }

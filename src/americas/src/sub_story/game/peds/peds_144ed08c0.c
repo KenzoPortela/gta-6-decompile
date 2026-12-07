@@ -22,7 +22,7 @@ void sub_144ed08c0(struct s_144ed08c0_0 *a1, uint32_t a2, uint32_t a3)
         }
     }
     v3 = v1 & (uint8_t)a2;
-    sub_144ed0ab0(*(uint32_u *)(a1->f0x18_64 + 88),   &v4);
+    ((__regs_t (*)(FD_ANYARGS))sub_144ed0ab0)(*(uint32_u *)(a1->f0x18_64 + 88),   &v4);
     if (v3 == 1) {
         if ((a1->f0xb8_8 & 0x10) != 0) {
             a1->f0xa4_32 = v4;

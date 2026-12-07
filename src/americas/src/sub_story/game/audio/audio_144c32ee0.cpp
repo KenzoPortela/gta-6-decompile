@@ -20,7 +20,7 @@ uint64_t class_146718720::vf42(uint64_t a2, uint32_t a3)
         } else {
             v1 = (struct s_144c32ee0_32 *)sub_144e40400(this->f0xa4_32);
             if (v1 != NULL) {
-                return sub_140397460(v1);
+                return sub_140397460(((struct s_140070be0_32 *)(v1)));
             }
         }
     }

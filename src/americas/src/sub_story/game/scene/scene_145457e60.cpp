@@ -20,7 +20,7 @@ void class_1463df010::vf4(uint64_t a2)
     v3 = (uint64_t)v1 << 3;
     v4 = 0;
     do {
-        v5 = *(ptr_u *)(v2 + v4);
+        v5 = ((struct class_1463e2240 *)(*(ptr_u *)(((char *)(v2)) + v4)));
         if (v5 == NULL) goto continue_b8;
         v6 = (uint64_t)v5->vt->vf4;
         if (v6 == (uint64_t)sub_140a79160) {

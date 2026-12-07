@@ -100,7 +100,7 @@ int8_t sub_144486010(void *a1, struct s_144486010_1 *a2, void *a3, void *a4)
     a2->f0x10_32 = 0x42480000;
     *(uint128_t *)a2 = *(uint128_t *)a1;
     sub_1403fc0d0(a2, 0);
-    if ((uint8_t)sub_14014cec0(a2, 0)   != 0) {
+    if ((uint8_t)((int32_t (*)(FD_ANYARGS))sub_14014cec0)(a2, 0)   != 0) {
         *(uint32_u *)a3 = a2->f0x38_32;
         v1 = a2->f0x3c_32;
         *(uint32_u *)a4 = v1;

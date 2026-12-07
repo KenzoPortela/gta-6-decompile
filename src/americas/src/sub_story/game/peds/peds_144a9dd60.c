@@ -39,7 +39,7 @@ void sub_144a9dd60(struct s_144a9dd60_0 *a1, uint32_t a2, uint8_t a3, uint8_t a4
     if (!(((uint32_t)0x707f >> ((uint32_t)v5 & 0x1f)) & 1)) {
         return;
     }
-    v6 = (struct s_144a9dd60_33 *)sub_144f1bf10(v4->f0x9c_32, 127);
+    v6 = (struct s_144a9dd60_33 *)((void * (*)(FD_ANYARGS))sub_144f1bf10)(v4->f0x9c_32, 127);
     if (v6 == NULL) {
         return;
     }

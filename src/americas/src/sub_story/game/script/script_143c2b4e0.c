@@ -63,7 +63,7 @@ int32_t sub_143c2b4e0(struct s_143c2b4e0_0 *a1, uint128_t a2)
                 } else {
                     v13 = (uint32_t)sub_144edf270(v12);
                     if (v13 >= 1) {
-                        sub_14067cee0(v5, 0, 0,   &v14);
+                        ((void (*)(FD_ANYARGS))sub_14067cee0)(v5, 0, 0,   &v14);
                         if (!(as_f32((uint32_t)v14) > 0.0f)) {
                             v15 = 0;
                             return (uint64_t)v15;

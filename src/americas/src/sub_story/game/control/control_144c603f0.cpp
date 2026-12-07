@@ -19,6 +19,6 @@ struct s_140200cf0_0 *class_146706a60::vf42()
     }
     v2 = (struct s_144c603f0_32 *)this->f0x8_64;
     v3 = v2->f0x40_32;
-    v4 = sub_1406b07b0(v2->f0x3c_32, this->f0x48_64);
-    return sub_14398fa30(v1, v2->f0x38_32, (uint32_t)v4, v3);
+    v4 = sub_1406b07b0(v2->f0x3c_32, ((struct class_1463cda20 *)(this->f0x48_64)));
+    return ((struct s_140200cf0_0 *)(sub_14398fa30(v1, v2->f0x38_32, (uint32_t)v4, v3)));
 }

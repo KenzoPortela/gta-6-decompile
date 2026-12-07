@@ -23,15 +23,15 @@ uint64_t class_1465c7150::vf4(struct s_1400016d0_33 *a2)
     if (v1 == NULL) {
         return (uint64_t)v1;
     }
-    sub_1451ce040(v1->f0x8_64,   &v2);
+    ((void (*)(FD_ANYARGS))sub_1451ce040)(v1->f0x8_64,   &v2);
     v3 = sub_144e6ea40(a2->f0x9c_32);
     if (v3 != 0) {
-        v4 = (struct s_14027f120_0 *)sub_144e6e9f0(v3);
+        v4 = (struct s_14027f120_0 *)sub_144e6e9f0(((void *)(v3)));
         local_2c = 0;
         if ((uint8_t)sub_14027f120(v4, 0x33ada83c9, &local_2c) != 0) {
             v2 = local_2c;
         }
     }
-    v1 = (struct s_14433d1f0_32 *)sub_1451db8e0(this, 0xaf65ca97, v2, a2, 0);
+    v1 = (struct s_14433d1f0_32 *)sub_1451db8e0(((struct class_1465c7450 *)(this)), 0xaf65ca97, v2, a2, 0);
     return (uint64_t)v1;
 }

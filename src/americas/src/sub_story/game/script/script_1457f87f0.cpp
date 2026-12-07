@@ -11,7 +11,7 @@ double class_146635500::vf23()
     uint8_t local_58[72];
 
     local_78 = 0;
-    sub_14538eaf0(local_58);
-    sub_14059d210(this, &local_78);
+    sub_14538eaf0(((struct s_140185980_3 *)(local_58)));
+    sub_14059d210(((struct class_14663d2d0 *)(this)), ((struct s_14059d210_1 *)(&local_78)));
     return (double)(int32_t)local_78 * 0.05;
 }

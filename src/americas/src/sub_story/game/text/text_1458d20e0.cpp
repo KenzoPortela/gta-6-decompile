@@ -8,6 +8,6 @@ int8_t class_146342a00::vf151()
 {
     uint64_t v1;
 
-    v1 = sub_14110a0a0(this->f0x10_64);
+    v1 = sub_14110a0a0(((struct s_1400016d0_33 *)(this->f0x10_64)));
     return ~(uint8_t)v1 & ((this->f0x1e3_8 & 0x40) == 0);
 }

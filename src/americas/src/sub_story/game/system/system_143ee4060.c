@@ -168,7 +168,7 @@ void sub_143ee4320(struct s_143ee4320_0 *a1, uint64_t a2)
         v2 = atomic_add32((uint64_t)&v1->f0x30_32, 0xffffffff);
         if (v2 == 1) {
             sub_144e3f350(v1);
-            sub_144d9c130(v1, 64);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 64);
         }
         a1->f0x10_8 = 0;
     }
@@ -243,7 +243,7 @@ void *sub_143ee4490(struct s_143ee4490_0 *a1)
     }
     v6 = (struct s_143ee4490_34 *)v3->f0x10_64;
     v7 = (struct s_143ee4490_35 *)v6->f0x8_64;
-    sub_143ee4140(v6->f0x0_64, v7->f0x0_64, v7->f0x30_32, v1->f0x8_64,   &v8);
+    ((void (*)(FD_ANYARGS))sub_143ee4140)(v6->f0x0_64, v7->f0x0_64, v7->f0x30_32, v1->f0x8_64,   &v8);
     *(uint64_u *)a1->f0x8_64 = 0;
     v9 = (void *)a1->f0x8_64;
     *(uint32_u *)v9 = v8;

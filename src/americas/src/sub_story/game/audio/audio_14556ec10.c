@@ -30,7 +30,7 @@ int32_t sub_14556ec10(void *a1, uint32_t a2, uint64_t a3, uint32_t a4, uint64_t 
                 v8 = atomic_cas32(v6, 0, 0xffffffff);
             } while (-v8 != 0);
         }
-        v9 = sub_144dab470(v4, a2, (uint32_t)v3, 255);
+        v9 = ((void * (*)(FD_ANYARGS))sub_144dab470)(v4, a2, (uint32_t)v3, 255);
         v1 = (struct s_14556ec10_32 *)((__clobbered_rcx & 0xffffffffffffff00) | (uint8_t)(v9 != 0));
         if (v9 != 0) {
             *(uint128_t *)v9 = v5;

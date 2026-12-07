@@ -37,7 +37,7 @@ void sub_144fd3a60(struct s_144fd3a60_0 *a1, float a2, uint64_t a3, uint128_t a4
     if (0.0f > v1) {
         v2 = ((uint32_t)a1->f0x16d_8 + 1) % a1->f0x11c_32;
         a1->f0x16d_8 = v2;
-        sub_140126b20(a1, v2, __noarg, a4,   &v3);
+        ((void (*)(FD_ANYARGS))sub_140126b20)(a1, v2, __noarg, a4,   &v3);
         a1->f0x164_32 = v3;
     }
     if (a1->f0x16c_8 == 0) {

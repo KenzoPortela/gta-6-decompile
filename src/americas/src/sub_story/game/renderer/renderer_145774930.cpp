@@ -13,7 +13,7 @@ int8_t class_1465a5700::vf2()
     struct s_145774930_33 *v2;
     struct s_145774930_34 *v3;
 
-    v1 = *(ptr_u *)&g_1499aa1a0;
+    v1 = ((struct s_14003bf10_33 *)(*(ptr_u *)&g_1499aa1a0));
     if (v1 != NULL && v1->f0xc_32 != v1->f0x10_32) {
         v2 = (struct s_145774930_33 *)this->f0x8_64;
         if (v2 != NULL) {

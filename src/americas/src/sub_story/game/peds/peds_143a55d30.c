@@ -55,7 +55,7 @@ uint128_t sub_143a55d30(struct s_143a55d30_0 *a1)
         return 0;
     }
     if (v2 == 2) {
-        sub_141a03790(v1, a1->f0x6b8_64,   &v3);
+        ((__regs_t (*)(FD_ANYARGS))sub_141a03790)(v1, a1->f0x6b8_64,   &v3);
         v4 = (struct s_143a55d30_32 *)a1->f0x7d8_64;
         if (v4 != NULL) {
             v5 = (struct s_143a55d30_33 *)sub_141bb7df0(v4->f0x780_64, v4->f0x7c8_32);

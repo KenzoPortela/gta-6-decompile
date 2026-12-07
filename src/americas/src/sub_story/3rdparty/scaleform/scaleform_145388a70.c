@@ -136,18 +136,18 @@ __regs_t sub_145388b50(struct s_145388b50_0 *a1, struct s_145388b50_1 *a2)
         if (v8 <= 4) {
             switch ((uint64_t)v8) {
             case 0:
-                sub_142639ee0(28);
+                ((void (*)(FD_ANYARGS))sub_142639ee0)(28);
                 break;
             case 1:
-                sub_142639f20(28);
+                ((void (*)(FD_ANYARGS))sub_142639f20)(28);
                 break;
             case 2:
                 break;
             case 3:
-                sub_142639f60(28);
+                ((void (*)(FD_ANYARGS))sub_142639f60)(28);
                 break;
             case 4:
-                sub_142639fa0(28);
+                ((void (*)(FD_ANYARGS))sub_142639fa0)(28);
                 break;
             default:
                 __unreachable();
@@ -160,16 +160,16 @@ __regs_t sub_145388b50(struct s_145388b50_0 *a1, struct s_145388b50_1 *a2)
             v11 = *(int32_u *)(g_14675510c + (v10 << 2)) + (uint64_t)g_14675510c;
             switch (v10) {
             case 0:
-                sub_142639de0(12);
+                ((void (*)(FD_ANYARGS))sub_142639de0)(12);
                 break;
             case 1:
-                sub_142639e20(12);
+                ((void (*)(FD_ANYARGS))sub_142639e20)(12);
                 break;
             case 2:
-                sub_142639e60(12);
+                ((void (*)(FD_ANYARGS))sub_142639e60)(12);
                 break;
             case 3:
-                sub_142639ea0(12);
+                ((void (*)(FD_ANYARGS))sub_142639ea0)(12);
                 break;
             default:
                 __indirect_jump(__undef64(),   v11,   g_14675510c,   a1,   v6,   a2,   v3);
@@ -178,7 +178,7 @@ __regs_t sub_145388b50(struct s_145388b50_0 *a1, struct s_145388b50_1 *a2)
             sub_1456d2310();
         }
     }
-    v2 = sub_145451dd0(v3, a2->f0x8_64 & 0xfffffffffffffff0,   &xmm0);
+    v2 = ((uint32_t (*)(FD_ANYARGS))sub_145451dd0)(v3, a2->f0x8_64 & 0xfffffffffffffff0,   &xmm0);
     *(uint8_t *)&g_146aaaeb6 = v2;
     return __regs(  v2,   xmm0);
 }

@@ -448,7 +448,7 @@ void sub_14478c350(void *a1, uint16_t a2, float a3)
 {
     uint128_t v1;
 
-    sub_14478c3b0(a1, a2,   &v1);
+    ((__regs_t (*)(FD_ANYARGS))sub_14478c3b0)(a1, a2,   &v1);
     if (!(as_f32((uint32_t)v1) > 1e-6f)) {
         return;
     }
@@ -568,14 +568,14 @@ float sub_14478c580(uint8_t a1, uint8_t a2, void *a3, uint64_t a4, uint64_t a5, 
     __chkstk();
     v6 = v5 - v4;
     sub_14478c6c0(v6, (void *)v1 + 8, v5);
-    sub_14478c7d0(v6, (uint16_t)v3,   &v7);
+    ((__regs_t (*)(FD_ANYARGS))sub_14478c7d0)(v6, (uint16_t)v3,   &v7);
     v8 = f32_sqrt(as_f32((uint32_t)v7));
     if (v8 > 1e-6f) {
         sub_14478c4b0(v6, (uint16_t)v3, 1.0f / v8);
     }
     sub_14478c8d0(v6, (uint16_t)v3, v1->f0x20_64);
     v9 = v1->f0x0_f32;
-    sub_14478c7d0(v6, (uint16_t)v3,   &v10);
+    ((__regs_t (*)(FD_ANYARGS))sub_14478c7d0)(v6, (uint16_t)v3,   &v10);
     return as_f32((uint32_t)v10) * v9;
 }
 

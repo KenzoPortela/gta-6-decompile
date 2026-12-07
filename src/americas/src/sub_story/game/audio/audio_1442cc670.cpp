@@ -15,7 +15,7 @@ void class_1465cd150::vf9(struct s_1401a3360_32 *a2, uint64_t a3, struct s_140e7
 
     if (a2->f0xc_32 != 2) {
         v1 = sub_142bf2420(a4);
-        v2 = *(uint32_u *)((void *)this + ((uint64_t)(uint8_t)sub_140e789b0((uint32_t)v1) << 2) + 8);
+        v2 = *(uint32_u *)(((char *)((void *)this)) + ((uint64_t)(uint8_t)sub_140e789b0((uint32_t)v1) << 2) + 8);
         sub_1402b5680(a2, v2); return;
     }
     return;

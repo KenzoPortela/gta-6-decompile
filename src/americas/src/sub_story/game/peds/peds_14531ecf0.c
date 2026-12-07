@@ -102,6 +102,6 @@ L_b5:
     if (v14 != (uint64_t)sub_1405d9ff0) {
         __indirect_jump(v14,   v14,   a1,   sub_1405d9ff0,   a3,   a4,   r10,   r11);
     }
-    sub_1405d9ff0(a1, a2, a3, a4, v1,   &v15,   &v16);
+    ((void (*)(FD_ANYARGS))sub_1405d9ff0)(a1, a2, a3, a4, v1,   &v15,   &v16);
     return __regs(  v16,   v15);
 }

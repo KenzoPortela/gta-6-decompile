@@ -12,9 +12,9 @@ struct class_14669dd20 *class_1466a20d0::vf1()
 
     v1 = (struct class_14669dd20 *)sub_144f97130(32);
     if (v1 != NULL) {
-        v2 = *(uint128_t *)((void *)this + 16);
-        v1->vt = (void *)&g_14669dd20;
-        *(uint128_t *)((void *)v1 + 16) = v2;
+        v2 = *(uint128_t *)(((char *)((void *)this)) + 16);
+        v1->vt = ((struct class_14669dd20_vtbl *)((void *)&g_14669dd20));
+        *(uint128_t *)(((char *)((void *)v1)) + 16) = v2;
     }
     return v1;
 }

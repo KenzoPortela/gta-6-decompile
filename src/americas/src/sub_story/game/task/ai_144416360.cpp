@@ -18,9 +18,9 @@ uint64_t class_14660c170::vf4(struct s_14004dc20_0 *a2)
     uint128_t local_88;
     uint128_t local_78;
 
-    v1 = sub_144e6ea00(a2, this->f0x10_32);
-    v2 = sub_144e6ea00(a2, this->f0x14_32);
-    v3 = sub_144e6ea00(a2, this->f0x18_32);
+    v1 = ((uint64_t)(sub_144e6ea00(a2, this->f0x10_32)));
+    v2 = ((uint64_t)(sub_144e6ea00(a2, this->f0x14_32)));
+    v3 = ((uint64_t)(sub_144e6ea00(a2, this->f0x18_32)));
     if (((v3 == 0) | ((v2 == 0) | (v1 == 0))) == 0) {
         v4 = this->f0x1c_f32;
         v5 = this->f0x20_f32;

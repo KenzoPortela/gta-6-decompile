@@ -18,20 +18,20 @@ uint64_t class_146708370::vf40(uint64_t a2, uint32_t a3)
     if (((a2 != 0) & v1) != 1) {
         return (rax & 0xffffffffffffff00) | v1;
     }
-    v2 = (struct s_144c44c40_32 *)sub_140381890((void *)this + 80);
+    v2 = (struct s_144c44c40_32 *)sub_140381890(((struct s_1403805c0_0 *)(((char *)((void *)this)) + 80)));
     if (v2 == NULL) {
         return (uint64_t)v2;
     }
     v2 = (struct s_144c44c40_32 *)sub_1400f85a0(v2->f0x9c_32);
     if (v2 != NULL) {
-        v3 = *(uint32_u *)((void *)v2 + 36);
+        v3 = *(uint32_u *)(((char *)((void *)v2)) + 36);
         if (v3 != 0) {
-            v2 = *(ptr_u *)((void *)v2 + 40);
+            v2 = ((struct s_140001440_32 *)(*(ptr_u *)(((char *)((void *)v2)) + 40)));
             v4 = (uint64_t)v3 << 3;
             v5 = 0;
             do {
                 v6 = v5 + 8;
-                v7 = *(uint64_u *)((void *)v2 + v5) + 112;
+                v7 = *(uint64_u *)(((char *)((void *)v2)) + v5) + 112;
                 *(uint32_u *)v7 = *(uint32_u *)v7 | 0x1000;
                 v5 = v6;
             } while (v4 != v5);

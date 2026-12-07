@@ -133,7 +133,7 @@ int8_t sub_144a0fea0(struct class_1466b34f0 *a1, struct s_144a0fea0_1 *a2)
                             v24 = as_f32((uint32_t)v22);
                         } else {
                             class_1461f7650__vf142((struct class_1461f7650 *)a2, local_698, 0);
-                            sub_144e40a00(v23, local_6a8, 0);
+                            ((void (*)(FD_ANYARGS))sub_144e40a00)(v23, local_6a8, 0);
                             v27 = f32_fma(*(float_u *)&local_6a8[4], *(float_u *)&local_698[4], *(float_u *)local_6a8 * *(float_u *)local_698);
                             v28 = *(float_u *)local_568 * 0.8f;
                             if (v28 >= 1e-6f) {

@@ -75,7 +75,7 @@ void sub_14522b4e0(void *a1, struct s_14522b4e0_1 *a2)
                             v29 = a2->f0x0_64;
                             v30 = (struct s_14522b6e0_1 *)a2->f0x28_64;
                             if (v29 == (uint64_t)sub_14522b6e0) {
-                                v31 = sub_14522b6e0(v25, v30, 224);
+                                v31 = ((int8_t (*)(FD_ANYARGS))sub_14522b6e0)(v25, v30, 224);
                             } else {
                                 v31 = ((fn_t)v29)(v25, v30, sub_14522b6e0);
                             }
@@ -207,7 +207,7 @@ int8_t sub_14522b6e0(struct s_14522b6e0_0 *a1, struct s_14522b6e0_1 *a2)
                 } else {
                     v23 = *(uint128_t *)v21;
                     local_e8 = v23;
-                    sub_14522b9d0(local_110, v12, &local_e8, &local_c8, 0, 0,   &v1);
+                    ((int32_t (*)(FD_ANYARGS))sub_14522b9d0)(local_110, v12, &local_e8, &local_c8, 0, 0,   &v1);
                     v24 = v_fsub32x4(local_c8, v23);
                     v25 = v_fmul32x4(v24, v24);
                     v26 = as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v25, v25, 0, 2, 4, 6), v_shuffle32x4(v25, v25, 1, 3, 5, 7)));

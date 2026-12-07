@@ -457,7 +457,7 @@ L_b17:
         if (!(v89 >= 0.0f)) {
             local_108 = 0;
             local_f8 = 0;
-            sub_1453b0680(4, *(uint32_u *)&local_218[224], &local_f8, &local_108, *(uint32_u *)&local_218[220],   &v120);
+            ((float (*)(FD_ANYARGS))sub_1453b0680)(4, *(uint32_u *)&local_218[224], &local_f8, &local_108, *(uint32_u *)&local_218[220],   &v120);
             v119 = v119 + as_f32((uint32_t)v120);
         }
         v84->f0xc_f32 = f32_max_x86(v119, v107);

@@ -27,7 +27,7 @@ void sub_145534bf0(void *a1, void *a2)
                 v7 = (uint32_t)1 << (v6 & 0x1f);
                 v8 = a2 + ((uint64_t)((uint32_t)v6 >> 5) << 2);
                 *(uint32_u *)v8 = *(uint32_u *)v8 | v7;
-                sub_141869ba0(a1, v2, (uint8_t)v7);
+                ((void (*)(FD_ANYARGS))sub_141869ba0)(a1, v2, (uint8_t)v7);
                 v4 = *(uint32_u *)a1;
                 continue;
             }

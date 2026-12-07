@@ -12,7 +12,7 @@ void class_1465ec970::dtor()
     struct s_144397010_32 *v1;
     uint64_t v2, v3, v4;
 
-    this->vt = (void *)&g_1465ec970;
+    this->vt = ((struct class_1465ec970_vtbl *)((void *)&g_1465ec970));
     v1 = (struct s_144397010_32 *)this->f0x150_64;
     if (v1 != NULL) {
         v1->f0x14_32 = 0;
@@ -27,7 +27,7 @@ void class_1465ec970::dtor()
         if (v3 != 0) {
             sub_144d9c130(v3);
         }
-        sub_144d9c130(v1, 40);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 40);
     }
     this->f0x144_32 = 0;
     v4 = this->f0x148_64;

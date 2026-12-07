@@ -31,7 +31,7 @@ uint64_t sub_1453182b0(struct s_1453182b0_0 *a1, uint32_t a2)
     if (v1 != (uint64_t)class_1462e68f0__vf32) {
         v2 = (struct s_144e25a70_0 *)((fn_t)v1)(a1, class_1462e68f0__vf32);
     } else {
-        v2 = (struct s_144e25a70_0 *)sub_144e258f0(a1, 32);
+        v2 = (struct s_144e25a70_0 *)((uint64_t (*)(FD_ANYARGS))sub_144e258f0)(a1, 32);
     }
     if (v2 == NULL) {
         return 0;

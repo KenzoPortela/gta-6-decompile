@@ -189,7 +189,7 @@ void sub_145547730(struct s_141bf1960_0 *a1, struct s_141bf1960_3 *a2, struct s_
     v3 = *(uint32_u *)local_e4;
     *(ptr_u *)&local_e4[12] = a1;
     v4 = (struct s_145547730_32 *)sub_141bf1960(a1, (uint32_t)v2, v3, a2);
-    sub_141bf17a0(a3,   &v5);
+    ((void (*)(FD_ANYARGS))sub_141bf17a0)(a3,   &v5);
     v6 = sub_141bf1910(a3);
     *(ptr_u *)&local_c0[32] = a3;
     v7 = (struct s_145547730_33 *)sub_141bf1870(a3);

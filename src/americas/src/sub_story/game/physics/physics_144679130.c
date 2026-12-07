@@ -100,7 +100,7 @@ void sub_144679130(struct class_14665a4f0 *a1)
                 }
             }
         }
-        v8 = sub_144ebbed0(v5, 0);
+        v8 = ((int8_t (*)(FD_ANYARGS))sub_144ebbed0)(v5, 0);
         v9 = v5->f0x9c_32;
         v10 = v_fsub32x4(local_a8, local_b8);
         v11 = (struct s_144679130_35 *)sub_145311f50(v9);

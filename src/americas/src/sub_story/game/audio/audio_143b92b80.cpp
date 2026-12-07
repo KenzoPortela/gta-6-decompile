@@ -21,12 +21,12 @@ int8_t class_14652df90::vf10(void *a2, struct s_14003d350_38 *a3)
     if (a3 == NULL || a3->f0x30_8 != 3) {
         return 0;
     }
-    v1 = (struct s_143b92b80_32 *)sub_141a07f60(this, a3);
+    v1 = (struct s_143b92b80_32 *)sub_141a07f60(((struct s_1405e53a0_0 *)(this)), a3);
     if (v1 == NULL) {
         return 0;
     }
     v2 = v1->f0x90_32;
-    v3 = (struct s_143b92b80_33 *)sub_14142e670(this, v1->f0x1b8_32);
+    v3 = (struct s_143b92b80_33 *)sub_14142e670(((struct s_1405e53a0_0 *)(this)), v1->f0x1b8_32);
     if (v2 < v3->f0x8_16) {
         v4 = (uint64_t)v2 * 240 + v3->f0x0_64;
         if (v4 == (uint64_t)a2) {

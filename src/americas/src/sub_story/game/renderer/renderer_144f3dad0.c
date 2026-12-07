@@ -31,7 +31,7 @@ uint64_t sub_144f3db00(uint32_t a1, uint16_t a2)
         v4 = ((uint64_t)(uint16_t)a1 << 1) + (uint64_t)g_149e4a210;
         v5 = atomic_add16(v4, 0xffff);
         if (v5 == 1) {
-            return sub_1400b2470(v3, (uint16_t)a1, 16);
+            return ((void * (*)(FD_ANYARGS))sub_1400b2470)(v3, (uint16_t)a1, 16);
         }
     }
     return a1;

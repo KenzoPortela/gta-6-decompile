@@ -95,7 +95,7 @@ void sub_14587b160(struct s_14587b160_0 *a1)
 
     v1 = a1->f0x48_64;
     if (v1 != 0) {
-        sub_144d9c130(v1, 12);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 12);
     }
     sub_14587b190(a1->f0x28_64); return;
 }
@@ -105,5 +105,5 @@ void sub_14587b190(uint64_t a1)
     if (a1 == 0) {
         return;
     }
-    sub_144d9c130(a1, 12); return;
+    ((void (*)(FD_ANYARGS))sub_144d9c130)(a1, 12); return;
 }

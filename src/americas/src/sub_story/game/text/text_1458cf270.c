@@ -33,7 +33,7 @@ void sub_1458cf2a0(struct s_1458cf320_1 *a1)
     v1 = *(uint32_u *)&g_14916585c;
     if (v1 == *(uint32_u *)&g_149165858) {
         v2 = v1 >> 1;
-        sub_1458cf570((v1 > 1 ? v2 : 1) + v1, (uint8_t)v2);
+        ((void (*)(FD_ANYARGS))sub_1458cf570)((v1 > 1 ? v2 : 1) + v1, (uint8_t)v2);
         v3 = *(uint32_u *)&g_14916585c;
     } else {
         v3 = v1;

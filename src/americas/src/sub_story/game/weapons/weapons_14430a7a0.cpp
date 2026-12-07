@@ -28,7 +28,7 @@ uint64_t class_1465c8120::vf10(struct s_1434b95b0_2 *a2)
         return (uint64_t)v1;
     }
     v3 = (struct s_14430a7a0_32 *)this->f0x10_64;
-    v4 = sub_144db7a60(v3);
+    v4 = ((uint64_t)(sub_144db7a60(v3)));
     v5 = v4 == 0;
     v1 = (struct s_14430a7a0_36 *)((v4 & 0xffffffffffffff00) | v5);
     if (((v3 == NULL) | v5) != 0) {
@@ -42,7 +42,7 @@ uint64_t class_1465c8120::vf10(struct s_1434b95b0_2 *a2)
             v9 = (uint64_t)v7 << 3;
             v10 = 0;
             do {
-                v11 = *(ptr_u *)(v8 + v10);
+                v11 = ((struct s_1402d7080_32 *)(*(ptr_u *)(((char *)(v8)) + v10)));
                 if (v11 == NULL) goto continue_b8;
                 v1 = (struct s_14430a7a0_36 *)VCALL(v11, 0)(v11, 0x1da56761);
                 if ((uint8_t)(uint64_t)v1 == 0) goto continue_b8;
@@ -51,7 +51,7 @@ uint64_t class_1465c8120::vf10(struct s_1434b95b0_2 *a2)
                 if ((uint64_t)v1 == 0x1ffff) {
                     return (uint64_t)v1;
                 }
-                v13 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v12 >> 17) & 0x1f) << 3));
+                v13 = ((struct s_140001440_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v12 >> 17) & 0x1f) << 3))));
                 if (v13 == NULL) {
                     return (uint64_t)v1;
                 }
@@ -68,11 +68,11 @@ uint64_t class_1465c8120::vf10(struct s_1434b95b0_2 *a2)
                     return (uint64_t)v1;
                 }
                 v1 = (struct s_14430a7a0_36 *)(uint64_t)((uint32_t)(uint64_t)v1 * v13->f0x8_32);
-                v17 = v16 + (uint64_t)v1;
-                if (*(uint8_t *)(v17 + 48) != 2) {
+                v17 = ((char *)(v16)) + (uint64_t)v1;
+                if (*(uint8_t *)(((char *)(v17)) + 48) != 2) {
                     return (uint64_t)v1;
                 }
-                v1 = (struct s_14430a7a0_36 *)sub_145504340(*(uint32_u *)(v17 + 156));
+                v1 = (struct s_14430a7a0_36 *)sub_145504340(*(uint32_u *)(((char *)(v17)) + 156));
                 if (v1 == NULL) {
                     return (uint64_t)v1;
                 }

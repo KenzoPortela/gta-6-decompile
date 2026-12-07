@@ -9,14 +9,14 @@ struct class_1461f8760 *class_1461f8760::deleting_dtor(uint32_t a2)
 {
     this->dtor();
     if (a2 != 0) {
-        sub_144d9c130(this, 144);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 144);
     }
     return this;
 }
 
 void class_1461f8760::dtor()
 {
-    this->vt = (void *)&g_1461f8760;
+    this->vt = ((struct class_1461f8760_vtbl *)((void *)&g_1461f8760));
     sub_1457f3830(this);
     ((struct class_1461f8320 *)((struct class_1461f8320 *)this))->ctor(); return;
 }

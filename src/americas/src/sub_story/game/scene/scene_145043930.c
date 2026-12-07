@@ -293,7 +293,7 @@ uint64_t sub_145043e10(void)
     if (v2 != (uint64_t)class_1461ffe40__vf23) {
         return ((fn_t)v2)(v1, class_1461ffe40__vf23);
     }
-    return class_1461ffe40__vf23(v1, 48);
+    return ((void * (*)(FD_ANYARGS))class_1461ffe40__vf23)(v1, 48);
 }
 
 void sub_145043e60(struct s_145043e60_0 *a1)
@@ -387,7 +387,7 @@ void sub_145043f90(void)
     if (v4 != (uint64_t)class_1461ffe40__vf23) {
         v5 = (struct s_145043f90_36 *)((fn_t)v4)(v2, class_1461ffe40__vf23);
     } else {
-        v5 = (struct s_145043f90_36 *)class_1461ffe40__vf23(v2, 48);
+        v5 = (struct s_145043f90_36 *)((void * (*)(FD_ANYARGS))class_1461ffe40__vf23)(v2, 48);
     }
     v6 = *(uint16_u *)&g_147c84448;
     if (v5 == NULL) {

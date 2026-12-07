@@ -44,7 +44,7 @@ void sub_143c938d0(struct s_143c938d0_0 *a1, void *a2)
     if (*(uint16_u *)(v7 + 8) == (uint16_t)(v4 >> 16)) {
         v8 = *(ptr_u *)v7;
         if (v8 != NULL) {
-            sub_145275830(v8, v4,   &v3);
+            ((void (*)(FD_ANYARGS))sub_145275830)(v8, v4,   &v3);
             v6 = insert128(v3, as_u32(as_f32((uint32_t)v3) + v5), 0, 32);
         }
     }

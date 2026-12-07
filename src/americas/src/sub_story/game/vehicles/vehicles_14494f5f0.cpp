@@ -9,14 +9,14 @@ struct class_1466a18f0 *class_1466a18f0::deleting_dtor(uint32_t a2)
 {
     void *v1;
 
-    this->vt = (void *)&g_1466a18f0;
+    this->vt = ((struct class_1466a18f0_vtbl *)((void *)&g_1466a18f0));
     v1 = (void *)this->f0x28_64;
     if (v1 != NULL) {
         VCALL(v1, 0)(v1, 1);
     }
     this->f0x28_64 = 0;
     if (a2 != 0) {
-        sub_144d9c130(this, 56);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 56);
     }
     return this;
 }

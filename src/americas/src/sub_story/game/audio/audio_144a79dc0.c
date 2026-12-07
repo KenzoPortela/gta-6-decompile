@@ -254,15 +254,15 @@ __regs_t sub_144a7a330(void *a1, void *a2, uint32_t a3, uint32_t a4, uint32_t a5
     v10 = *(uint16_u *)(v8 + 10);
     switch ((uint64_t)v7) {
     case 0:
-        return __tailcall(sub_140135d00(a1 + (v9 << 2), a1 + (v10 << 2), 0));
+        return __tailcall(((uint128_t (*)(FD_ANYARGS))sub_140135d00)(a1 + (v9 << 2), a1 + (v10 << 2), 0));
     case 1:
-        return __tailcall(sub_140135d00(a1 + (v9 << 2), a1 + (v10 << 2), 0));
+        return __tailcall(((uint128_t (*)(FD_ANYARGS))sub_140135d00)(a1 + (v9 << 2), a1 + (v10 << 2), 0));
     case 2:
-        return __tailcall(sub_140135d00(a1 + (v9 << 2), a1 + (v10 << 2), 0));
+        return __tailcall(((uint128_t (*)(FD_ANYARGS))sub_140135d00)(a1 + (v9 << 2), a1 + (v10 << 2), 0));
     case 3:
-        return __tailcall(sub_144a7a470(a1 + (v9 << 2), a1 + (v10 << 2), 0));
+        return __tailcall(((void (*)(FD_ANYARGS))sub_144a7a470)(a1 + (v9 << 2), a1 + (v10 << 2), 0));
     case 4:
-        return __tailcall(sub_144e9ec20(a1 + (v9 << 2), a1 + (v10 << 2), 0));
+        return __tailcall(((float (*)(FD_ANYARGS))sub_144e9ec20)(a1 + (v9 << 2), a1 + (v10 << 2), 0));
     default:
         __unreachable();
     }

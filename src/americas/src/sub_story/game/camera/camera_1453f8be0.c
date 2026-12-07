@@ -24,7 +24,7 @@ uint64_t sub_1453f8be0(struct s_1453f8be0_0 *a1)
             v5 = ((uint64_t)v4 & 0xffffffffffffff00) | (uint8_t)(a1->f0x0_32 < v4);
             break;
         case 2:
-            return sub_145311e80((void *)a1 + 32, 244);
+            return ((void * (*)(FD_ANYARGS))sub_145311e80)((void *)a1 + 32, 244);
         case 3:
             v5 = (v2 & 0xffffffffffffff00) | 1;
             break;

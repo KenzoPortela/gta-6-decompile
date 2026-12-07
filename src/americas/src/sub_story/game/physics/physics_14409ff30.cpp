@@ -16,7 +16,7 @@ int8_t class_1465a3350::vf4(struct s_140014650_34 *a2)
     uint8_t v25;
     uint8_t local_60[32];
 
-    if ((uint8_t)((struct class_1465a28e0 *)((struct class_1465a28e0 *)this))->vf4(a2) == 0) {
+    if ((uint8_t)((struct class_1465a28e0 *)((struct class_1465a28e0 *)this))->vf4(((struct s_1400f5270_32 *)(a2))) == 0) {
         return 0;
     }
     v1 = this->f0x1c_32;
@@ -47,22 +47,22 @@ int8_t class_1465a3350::vf4(struct s_140014650_34 *a2)
         *(ptr_u *)local_60 = v15;
         v16 = sub_1402a6b60(v15);
         v17 = *(uint64_u *)v13;
-        v18 = v10 + v12;
+        v18 = ((char *)(v10)) + v12;
         v19 = *(uint64_u *)v18;
         v20 = (void *)((uint8_t)v16 == 0 ? (uint64_t)&g_14678d1ba : (v17 == 1 ? 0 : (uint64_t)v6 + v17));
         v21 = (void *)(v19 == 1 ? v19 : v9 + (uint64_t)v7 + v19);
         *(ptr_u *)local_60 = v21;
         v22 = sub_1402a6b60(v21);
         v23 = *(uint64_u *)v18;
-        v24 = strcmp((uint8_t)v22 == 0 ? (uint64_t)&g_14678d1ba : (v23 == 1 ? 0 : (uint64_t)v7 + v23), v20);
+        v24 = strcmp(((void *)((uint8_t)v22 == 0 ? (uint64_t)&g_14678d1ba : (v23 == 1 ? 0 : (uint64_t)v7 + v23))), v20);
         v25 = (uint32_t)v24 == 0;
         if ((uint32_t)v24 != 0) {
             return v25;
         }
         if (v8 != v11) {
-            v6 = v6 + 8;
+            v6 = ((char *)(v6)) + 8;
             v11 = v11 + 1;
-            v7 = v7 + 8;
+            v7 = ((char *)(v7)) + 8;
         } else {
             break;
         }

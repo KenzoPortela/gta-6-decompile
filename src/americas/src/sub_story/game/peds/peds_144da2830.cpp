@@ -11,5 +11,5 @@ uint64_t class_14651c9a0::vf5(struct s_140313280_33 *a2)
     if ((a2->f0xdb_8 & 4) != 0) {
         sub_144da7510(0);
     }
-    return sub_144da2850();
+    return ((uint64_t)(sub_144da2850()));
 }

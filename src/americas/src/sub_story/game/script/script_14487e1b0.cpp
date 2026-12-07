@@ -9,5 +9,5 @@
 
 int32_t class_1466890a0::vf13(struct s_1400016d0_33 *a2, struct class_1466857a0 *a3, uint32_t a4)
 {
-    return sub_14487d9d0(this, *(uint32_u *)(this->f0x8_64 + 56), a2, a3, a4);
+    return sub_14487d9d0(((struct class_146689020 *)(this)), *(uint32_u *)(this->f0x8_64 + 56), a2, a3, a4);
 }

@@ -14,7 +14,7 @@ int8_t class_14661fcf0::vf11(struct s_1403504e0_0 *a2)
     *(uint32_u *)&local_38[32] = 0;
     *(uint64_u *)&local_38[8] = 0xe4df46d500000000;
     *(uint8_t *)&local_38[16] = 0;
-    if ((uint8_t)sub_1403504e0(a2, v1, local_38) == 0) {
+    if ((uint8_t)sub_1403504e0(a2, v1, ((uint64_t)(local_38))) == 0) {
         v2 = 0;
     } else {
         v2 = *(uint32_u *)&local_38[32];

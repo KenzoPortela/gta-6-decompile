@@ -20,7 +20,7 @@ struct class_14666aed0 *class_14666aed0::vf4()
     struct s_1446bd840_33 *v14;
     struct s_141bd6660_1 *v17;
 
-    v1 = *(ptr_u *)&g_14ab56668;
+    v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_14ab56668));
     v2 = v1->f0x20_64;
     for (;;) {
         if ((uint32_t)v2 == 0x1fffe) break;
@@ -34,7 +34,7 @@ struct class_14666aed0 *class_14666aed0::vf4()
             *(uint32_u *)v8 = *(uint32_u *)v8 | v1->f0x30_32;
             v9 = (void *)v1->f0x0_64;
             if (v9 == NULL) break;
-            v10 = v9 + v1->f0x8_32 * (uint32_t)v2;
+            v10 = ((struct class_14666aed0 *)(((char *)(v9)) + v1->f0x8_32 * (uint32_t)v2));
             if (v1->f0x18_64 != 0) {
                 sub_14004c030(v1, v10);
             }
@@ -42,7 +42,7 @@ struct class_14666aed0 *class_14666aed0::vf4()
             v12 = this->f0x158_32;
             v13 = (uint64_t)v11 & 0x1ffff;
             if (v13 != 0x1ffff) {
-                v14 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v11 >> 17) & 0x1f) << 3));
+                v14 = ((struct s_140001440_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v11 >> 17) & 0x1f) << 3))));
                 if (v14 != NULL) {
                     v15 = v14->f0x30_32;
                     v16 = *(uint32_u *)(v14->f0x28_64 + (v13 << 2));

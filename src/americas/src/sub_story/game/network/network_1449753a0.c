@@ -30,7 +30,7 @@ struct s_1449753a0_16 *sub_1449753a0(struct s_1415f44f0_1 *a1)
     v4 = atomic_add32((uint64_t)&v3->f0x30_32, 0xffffffff);
     if (v4 == 1) {
         sub_144e3f350(v3);
-        sub_144d9c130(v3, 64);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v3, 64);
     }
     return v2;
 }

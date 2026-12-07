@@ -51,7 +51,7 @@ __regs_t sub_143c24bd0(void *a1, uint128_t a2, uint128_t a3)
     uint128_t local_38;
 
     local_38 = *(uint128_u *)a1;
-    v1 = (void *)sub_143c24b80(&local_38,   &v2);
+    v1 = (void *)((uint64_t (*)(FD_ANYARGS))sub_143c24b80)(&local_38,   &v2);
     if (v1 == NULL) {
         return __regs(  (uint64_t)v1,   v2);
     }

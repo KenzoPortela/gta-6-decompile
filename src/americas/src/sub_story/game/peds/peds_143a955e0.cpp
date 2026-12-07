@@ -30,12 +30,12 @@ __regs_t class_1465284c0::vf2(uint128_t a2, float a3, float a4)
         v5 = 0.0f;
     }
     rax = (void *)this->f0x18_64;
-    a2 = *(uint128_t *)(rax + ((uint64_t)(uint32_t)((uint64_t)v1 - 1) << 5) + 16);
+    a2 = *(uint128_t *)(((char *)(rax)) + ((uint64_t)(uint32_t)((uint64_t)v1 - 1) << 5) + 16);
     if (v1 == 1) {
         return __regs(  (uint64_t)rax,   a2);
     }
-    v6 = *(uint128_t *)(rax + 32);
-    v7 = *(uint128_t *)(rax + 48);
+    v6 = *(uint128_t *)(((char *)(rax)) + 32);
+    v7 = *(uint128_t *)(((char *)(rax)) + 48);
     v8 = v1 > 2 ? (uint32_t)v1 : 2;
     if (!(as_f32((uint32_t)v6) > v5)) {
         v9 = (uint64_t)(v8 << 5) - 32;
@@ -46,9 +46,9 @@ __regs_t class_1465284c0::vf2(uint128_t a2, float a3, float a4)
             if (v9 == v12) {
                 return __regs(  (uint64_t)rax,   a2);
             }
-            v13 = rax + v10;
-            v6 = *(uint128_t *)(v13 + 64);
-            v14 = *(uint128_t *)(v13 + 80);
+            v13 = ((char *)(rax)) + v10;
+            v6 = *(uint128_t *)(((char *)(v13)) + 64);
+            v14 = *(uint128_t *)(((char *)(v13)) + 80);
             if (as_f32((uint32_t)v6) > v5) {
                 v15 = v7;
                 v7 = v14;
@@ -62,7 +62,7 @@ __regs_t class_1465284c0::vf2(uint128_t a2, float a3, float a4)
         }
     }
     v11 = as_f32((uint32_t)*(uint128_t *)rax);
-    v15 = *(uint128_t *)(rax + 16);
+    v15 = *(uint128_t *)(((char *)(rax)) + 16);
     v16 = (uint128_t)as_u32(v5 - v11);
     a2 = v_fmuladd32x4(v_fmul32x4(v_shuffle32x4(v6, v6, 1, 1, 5, 5), v_shuffle32x4(v16, v16, 0, 0, 0, 0)), v_fsub32x4(v7, v15), v15);
     return __regs(  (uint64_t)rax,   a2);

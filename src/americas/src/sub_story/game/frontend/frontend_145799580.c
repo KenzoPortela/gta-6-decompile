@@ -18,7 +18,7 @@ struct class_146641dc8 *sub_145799580(struct class_146641dc8 *a1, uint64_t a2)
         }
     }
     if ((uint32_t)a2 != 0) {
-        sub_144d9c130(a1, 88);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(a1, 88);
     }
     return a1;
 }

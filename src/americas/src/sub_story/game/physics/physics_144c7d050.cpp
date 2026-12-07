@@ -26,7 +26,7 @@ void class_146702620::vf5()
     uint64_t v1;
 
     if (this->f0x8_64 == 0) {
-        v1 = sub_140264850(*(uint64_u *)&g_146dd6fd8);
+        v1 = ((uint64_t)(sub_140264850(((struct s_14005bce0_43 *)(*(uint64_u *)&g_146dd6fd8)))));
         this->vt->vf1(this, v1, 1); return;
     }
     return;
@@ -58,8 +58,8 @@ int32_t class_146702620::sub_144c7d100(uint128_t a2, void *a3, uint8_t a4)
     if (v1 == NULL) {
         return 0;
     }
-    v2 = sub_145100b40(this);
-    sub_145100b00(this,   &v3);
+    v2 = sub_145100b40(((struct class_146707380 *)(this)));
+    ((uint64_t (*)(FD_ANYARGS))sub_145100b00)(this,   &v3);
     return sub_143c46d80(v1, ~insert128(a2, (uint32_t)-(int32_t)(as_f32((uint32_t)a2) < 0.0f), 0, 32) & insert128(v2, as_u32(f32_min_x86(as_f32((uint32_t)v2) - as_f32((uint32_t)v3), as_f32((uint32_t)a2))), 0, 32), a3, a4);
 }
 

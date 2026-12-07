@@ -109,7 +109,7 @@ void sub_144854850(struct s_144854850_0 *a1, uint64_t a2, struct s_144854850_2 *
                     *(uint32_u *)(v34 + 16) = v33;
                     *(uint64_u *)v35 = 0;
                     *(uint32_u *)(v34 + 32) = 0;
-                    sub_1458b5580(v35, v31 + 8, v33);
+                    ((void (*)(FD_ANYARGS))sub_1458b5580)(v35, v31 + 8, v33);
                     v14 = v14 - 1;
                 continue_b27:
                     v16 = v16 + 1;

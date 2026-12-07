@@ -23,7 +23,7 @@ int8_t class_1466177f0::vf4(struct s_14004dc20_0 *a2)
             v4 = (uint64_t)v3;
             v5 = __clobbered_rcx;
         } else {
-            v4 = sub_1416f6750(v1, v3);
+            v4 = ((uint64_t)(sub_1416f6750(v1, v3)));
             v5 = v4;
         }
         v2 = (v3 != NULL) & v5;

@@ -13,7 +13,7 @@ struct class_14669dd20 *class_1466a20f0::vf1()
     float v7;
     uint128_t local_78;
 
-    v1 = *(uint128_t *)((void *)this + 16);
+    v1 = *(uint128_t *)(((char *)((void *)this)) + 16);
     v2 = (struct class_14669dd20 *)sub_144f97130(32);
     if (v2 != NULL) {
         v3 = v_shuffle32x4(v_fmul32x4(v1, v1), 0, 0, 1, 2, 7);
@@ -35,8 +35,8 @@ struct class_14669dd20 *class_1466a20f0::vf1()
         v19 = v_select32x4(v_eq32x4(v17, 0), v16, v18);
         v20 = v_select32x4(v_sub32x4(0, v17), v16, v18);
         local_78 = v_shuffle32x4(v_fmul32x4(v_select32x4(v_eq32x4(v12 & u128(0x200000002, 0x200000002), 0), v19, v19 ^ u128(0x8000000080000000, 0x8000000080000000)), v_fcmp_olt32x4(u128(0x3727c5ac3727c5ac, 0x3727c5ac3727c5ac), v5) & v_fmul32x4(v_fmuladd32x4(v_fmuladd32x4(v_fmul32x4(v_fmul32x4(v6, v6), v5), u128(0xbf000000bf000000, 0xbf000000bf000000), u128(0x3f0000003f000000, 0x3f0000003f000000)), v6, v6), v1)), v_select32x4(v_eq32x4(v_sub32x4(v12, v_eq32x4(v11, v11)) & u128(0x200000002, 0x200000002), 0), v20, v20 ^ u128(0x8000000080000000, 0x8000000080000000)), 0, 1, 2, 7);
-        sub_1415d0f00((void *)v2 + 16, &local_78);
-        v2->vt = (void *)&g_14669dd20;
+        sub_1415d0f00(((char *)((void *)v2)) + 16, &local_78);
+        v2->vt = ((struct class_14669dd20_vtbl *)((void *)&g_14669dd20));
     }
     return v2;
 }

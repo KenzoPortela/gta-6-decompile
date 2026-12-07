@@ -15,7 +15,7 @@ uint64_t class_14652d380::vf5(uint64_t a2)
     uint32_t v7;
     void *v9, *v10;
 
-    v1 = *(ptr_u *)&g_14926aa60;
+    v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_14926aa60));
     if (v1->f0xc_32 != v1->f0x10_32) {
         v2 = v1->f0x20_64;
         for (;;) {
@@ -30,7 +30,7 @@ uint64_t class_14652d380::vf5(uint64_t a2)
                 *(uint32_u *)v8 = *(uint32_u *)v8 | v1->f0x30_32;
                 v9 = (void *)v1->f0x0_64;
                 if (v9 == NULL) break;
-                v10 = v9 + v1->f0x8_32 * (uint32_t)v2;
+                v10 = ((char *)(v9)) + v1->f0x8_32 * (uint32_t)v2;
                 if (v1->f0x18_64 != 0) {
                     sub_14004c030(v1, v10);
                 }
@@ -46,8 +46,8 @@ uint64_t class_14652d380::vf5(uint64_t a2)
 
 struct class_14652bca0 *class_14652bca0::ctor(uint64_t a2, struct class_14652d380 *a3)
 {
-    ((struct class_14652bc30 *)((struct class_14652bc30 *)this))->ctor(a2, a3);
-    this->vt = (void *)&g_14652bca0;
+    ((struct class_14652bc30 *)((struct class_14652bc30 *)this))->ctor(a2, ((uint64_t)(a3)));
+    this->vt = ((struct class_14652bca0_vtbl *)((void *)&g_14652bca0));
     this->f0x58_64 = 0;
     return this;
 }

@@ -33,8 +33,8 @@ void class_146679310::vf2(struct s_140014c20_0 *a2)
             v8 = (v3 & 8) == 0 ? (uint32_t)((v3 >> 2) & 1) : 2;
             v9 = 72;
             do {
-                v10 = (void *)this + v9;
-                ((fn_t)*(uint64_u *)(v10 - 16))(v5, v4, *(uint32_u *)v10, *(uint64_u *)(v10 - 8), v8);
+                v10 = ((char *)((void *)this)) + v9;
+                ((fn_t)*(uint64_u *)(((char *)(v10)) - 16))(v5, v4, *(uint32_u *)v10, *(uint64_u *)(((char *)(v10)) - 8), v8);
                 v9 = v9 + 24;
             } while (v9 != 792);
         } else {
@@ -55,8 +55,8 @@ void class_146679310::vf2(struct s_140014c20_0 *a2)
             v14 = (v11 & 8) == 0 ? (uint32_t)((v11 >> 2) & 1) : 2;
             v15 = 72;
             do {
-                v16 = (void *)this + v15;
-                ((fn_t)*(uint64_u *)(v16 - 16))(v5, v12, *(uint32_u *)v16, *(uint64_u *)(v16 - 8), v14);
+                v16 = ((char *)((void *)this)) + v15;
+                ((fn_t)*(uint64_u *)(((char *)(v16)) - 16))(v5, v12, *(uint32_u *)v16, *(uint64_u *)(((char *)(v16)) - 8), v14);
                 v15 = v15 + 24;
             } while (v15 != 792);
         }
@@ -65,7 +65,7 @@ void class_146679310::vf2(struct s_140014c20_0 *a2)
     } else {
         switch ((uint64_t)v2) {
         case 0: case 4:
-            sub_144ea36a0(this); return;
+            sub_144ea36a0(((struct class_146675d60 *)(this))); return;
         case 1:
             this->f0x28_8 = this->f0x28_8 | 4;
             break;

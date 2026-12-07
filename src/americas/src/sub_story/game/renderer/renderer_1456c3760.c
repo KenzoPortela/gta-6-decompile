@@ -16,7 +16,7 @@ void sub_1456c3760(struct s_1456c3760_0 *a1)
         sub_1409a1160(v1, 0, 0);
         v2 = (void *)(a1->f0x8_64 & 0xfffffffffffffff0);
         if (v2 != NULL) {
-            sub_140433af0(v1, v2, 0); return;
+            ((void (*)(FD_ANYARGS))sub_140433af0)(v1, v2, 0); return;
         }
     }
     return;

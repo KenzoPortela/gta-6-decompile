@@ -18,7 +18,7 @@ int8_t class_146608990::vf4(struct s_14004dc20_0 *a2)
         v2 = 0;
     } else {
         v3 = sub_144311060(v1);
-        v2 = (*(uint32_u *)((void *)this + ((uint64_t)((uint32_t)v3 >> 5) << 2) + 20) >> ((uint32_t)v3 & 0x1f)) & 1;
+        v2 = (*(uint32_u *)(((char *)((void *)this)) + ((uint64_t)((uint32_t)v3 >> 5) << 2) + 20) >> ((uint32_t)v3 & 0x1f)) & 1;
     }
     return v2;
 }

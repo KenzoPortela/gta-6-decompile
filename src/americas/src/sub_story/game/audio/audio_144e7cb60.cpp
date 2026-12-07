@@ -7,7 +7,7 @@
 
 int32_t class_1465e8640__vf1(struct class_1465e8640 *self)
 {
-    sub_144e7cb80(self, 1);
+    sub_144e7cb80(((struct class_1465e87d0 *)(self)), 1);
     return ((struct class_1465e8600 *)((struct class_1465e8600 *)self))->vf1();
 }
 

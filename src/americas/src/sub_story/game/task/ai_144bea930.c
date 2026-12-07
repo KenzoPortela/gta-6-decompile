@@ -19,7 +19,7 @@ int32_t sub_144bea930(struct s_144bea930_0 *a1)
         if (v2 == NULL) {
             v1 = 0xffffffff;
         } else {
-            sub_140b162f0(v2, 66,   &v3);
+            ((void * (*)(FD_ANYARGS))sub_140b162f0)(v2, 66,   &v3);
             v1 = f32_to_i32_trunc(as_f32((uint32_t)v3) * 100.0f);
         }
     }

@@ -18,9 +18,9 @@ int8_t class_146208550::vf5(uint16_t a2)
 
     v1 = (void *)this->f0x30_64;
     v2 = (uint64_t)a2 << 3;
-    v3 = *(ptr_u *)(v1 + v2);
+    v3 = *(ptr_u *)(((char *)(v1)) + v2);
     if ((void *)v3 != &g_14aad4060) {
-        if ((((uint128_t)*(uint64_u *)(v3 + 16) ^ (uint128_t)*(uint64_u *)&g_14aad4070) | (*(uint128_u *)v3 ^ *(uint128_u *)&g_14aad4060)) != 0) {
+        if ((((uint128_t)*(uint64_u *)(((char *)(v3)) + 16) ^ (uint128_t)*(uint64_u *)&g_14aad4070) | (*(uint128_u *)v3 ^ *(uint128_u *)&g_14aad4060)) != 0) {
             v4 = v3;
             v5 = 0xffffffff;
             v6 = 0x100000000;
@@ -29,7 +29,7 @@ int8_t class_146208550::vf5(uint16_t a2)
                 v6 = v6 - 64;
                 v8 = v5 + 1;
                 if (v5 > 0) break;
-                v4 = v4 + 8;
+                v4 = ((char *)(v4)) + 8;
                 v5 = v8;
             } while (v7 == 0);
             if (v7 != 0) {
@@ -53,7 +53,7 @@ int8_t class_146208550::vf5(uint16_t a2)
                         if (v8 <= 1) {
                             while (v11 == 0) {
                                 v18 = (uint32_t)(v8 + 1);
-                                v11 = *(uint64_u *)(v3 + (v18 << 3));
+                                v11 = *(uint64_u *)(((char *)(v3)) + (v18 << 3));
                                 v17 = v11 == 0;
                                 if (v8 >= 1) {
                                     v8 = v18;
@@ -69,7 +69,7 @@ int8_t class_146208550::vf5(uint16_t a2)
                         v11 = v11 ^ ((uint64_t)1 << (v19 & 0x3f));
                     } while (v10 != -1);
                     if ((v12 & 1) != 0) {
-                        sub_14509cca0(*(uint64_u *)(this->f0x8_64 + 32));
+                        sub_14509cca0(((struct s_1412264b0_0 *)(*(uint64_u *)(this->f0x8_64 + 32))));
                         v1 = (void *)this->f0x30_64;
                     }
                 }
@@ -78,9 +78,9 @@ int8_t class_146208550::vf5(uint16_t a2)
     }
     v21 = this->f0x38_32 - 1;
     this->f0x38_16 = v21;
-    v22 = (void *)this + 16;
-    v23 = *(uint64_u *)(v1 + ((uint64_t)v21 << 3));
-    *(uint64_u *)(v1 + v2) = v23;
+    v22 = ((char *)((void *)this)) + 16;
+    v23 = *(uint64_u *)(((char *)(v1)) + ((uint64_t)v21 << 3));
+    *(uint64_u *)(((char *)(v1)) + v2) = v23;
     if ((void *)this == &g_14aad4050) {
         v24 = 0;
     } else {

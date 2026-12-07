@@ -14,7 +14,7 @@ struct class_1466470c0 *sub_144601470(void)
 {
     struct class_1466470c0 *v1;
 
-    v1 = (struct class_1466470c0 *)sub_144d9c160(32, 8);
+    v1 = (struct class_1466470c0 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(32, 8);
     if (v1 != NULL) {
         ((struct class_1466470c0 *)(v1))->ctor();
     }
@@ -32,7 +32,7 @@ void sub_1446014a0(uint64_t a1, struct class_1466470c0 *a2)
 struct class_1466470c0 *class_1466470c0::ctor()
 {
     ((struct class_146647b40 *)((struct class_146647b40 *)this))->ctor();
-    this->vt = (void *)&g_1466470c0;
+    this->vt = ((struct class_1466470c0_vtbl *)((void *)&g_1466470c0));
     this->f0x10_64 = 0;
     this->f0x18_32 = 0;
     return this;
@@ -42,7 +42,7 @@ struct class_1466470c0 *class_1466470c0::deleting_dtor(uint32_t a2)
 {
     this->dtor();
     if (a2 != 0) {
-        sub_144d9c130(this, 32);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 32);
     }
     return this;
 }
@@ -56,7 +56,7 @@ struct class_1465ba130 *class_1466470c0::vf1()
     void *v9;
     struct class_1465ba130 *v10;
 
-    v1 = *(ptr_u *)&g_149e38458;
+    v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_149e38458));
     v2 = v1->f0x20_64;
     for (;;) {
         if ((uint32_t)v2 == 0x1fffe) break;
@@ -70,7 +70,7 @@ struct class_1465ba130 *class_1466470c0::vf1()
             *(uint32_u *)v8 = *(uint32_u *)v8 | v1->f0x30_32;
             v9 = (void *)v1->f0x0_64;
             if (v9 == NULL) break;
-            v10 = v9 + v1->f0x8_32 * (uint32_t)v2;
+            v10 = ((struct class_1465ba130 *)(((char *)(v9)) + v1->f0x8_32 * (uint32_t)v2));
             if (v1->f0x18_64 != 0) {
                 sub_14004c030(v1, v10);
             }
@@ -84,14 +84,14 @@ struct class_1465ba130 *class_1466470c0::vf1()
 
 struct class_14659e650 *class_1466470c0__vf3(void)
 {
-    return *(ptr_u *)&g_146d645a0;
+    return ((struct class_14659e650 *)(*(ptr_u *)&g_146d645a0));
 }
 
 void class_1466470c0::dtor()
 {
     void *v1;
 
-    this->vt = (void *)&g_1466470c0;
+    this->vt = ((struct class_1466470c0_vtbl *)((void *)&g_1466470c0));
     v1 = (void *)this->f0x10_64;
     if (v1 == NULL) {
         return;

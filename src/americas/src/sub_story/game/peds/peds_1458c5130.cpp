@@ -10,5 +10,5 @@ uint64_t sub_1458c5130(void)
     ((struct class_146682a00 *)((struct class_146682a00 *)&g_14aa526a0))->ctor();
     ((struct class_146682a00 *)((struct class_146682a00 *)&g_14aa526e8))->ctor();
     ((struct class_146682a00 *)((struct class_146682a00 *)&g_14aa52730))->ctor();
-    return ((struct class_146682a00 *)((struct class_146682a00 *)&g_14aa52778))->ctor();
+    return ((uint64_t)(((struct class_146682a00 *)((struct class_146682a00 *)&g_14aa52778))->ctor()));
 }

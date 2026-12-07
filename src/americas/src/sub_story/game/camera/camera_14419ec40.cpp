@@ -28,14 +28,14 @@ int32_t class_1465b0f60::vf16()
     if (!(((uint32_t)28 >> (v1->f0x30_32 & 0x1f)) & 1)) {
         return 1;
     }
-    v2 = (struct s_144e40a00_0 *)sub_1450bb780(v1->f0x9c_32, 28);
+    v2 = (struct s_144e40a00_0 *)((uint64_t (*)(FD_ANYARGS))sub_1450bb780)(v1->f0x9c_32, 28);
     if (v2 == NULL) {
         v3 = 0;
     } else {
         sub_144e40a00(v2, &local_48);
         v3 = local_48;
     }
-    v4 = *(uint128_t *)((void *)v1 + 80);
+    v4 = *(uint128_t *)(((char *)((void *)v1)) + 80);
     v5 = (struct s_14419ec40_33 *)this->f0x58_64;
     v6 = v_shuffle32x4(v_fmul32x4(v4, v4), 0, 0, 1, 2, 7);
     v7 = v_fadd32x4(v_shuffle32x4(v6, v6, 0, 2, 4, 6), v_shuffle32x4(v6, v6, 1, 3, 5, 7));

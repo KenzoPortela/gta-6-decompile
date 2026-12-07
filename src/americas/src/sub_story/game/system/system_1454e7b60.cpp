@@ -24,13 +24,13 @@ void class_1466d2670::sub_1454e7b60()
         v3 = (uint64_t)((uint32_t)v1 << 3) * 3;
         v4 = 0;
         do {
-            v5 = v2 + v4;
+            v5 = ((char *)(v2)) + v4;
             *(uint8_t *)v5 = *(uint8_t *)v5 & 0xe7;
             v4 = v4 + 24;
         } while (v3 != v4);
     }
-    v6 = *(uint128_t *)((void *)this + 48);
-    local_48 = *(uint128_t *)((void *)this + 64);
+    v6 = *(uint128_t *)(((char *)((void *)this)) + 48);
+    local_48 = *(uint128_t *)(((char *)((void *)this)) + 64);
     local_38 = v6;
     sub_14102ac80(&local_38, &local_48, local_28);
     v7 = (uint32_t)this->sub_14102aca0(local_28);
@@ -46,7 +46,7 @@ void class_1466d2670::sub_1454e7b60()
     v10 = (uint64_t)((uint32_t)v8 << 3) * 3;
     v11 = 0;
     do {
-        v12 = v9 + v11;
+        v12 = ((char *)(v9)) + v11;
         v13 = *(uint64_u *)v12;
         if (((uint8_t)v13 & 8) == 0) {
             *(uint64_u *)v12 = v13 | 0x10;

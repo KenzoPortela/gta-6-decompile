@@ -32,7 +32,7 @@ uint64_t class_1466335c0::vf11(void *a2, uint64_t a3, uint64_t a4)
     *(float_u *)&local_a8[104] = v7;
     *(float_u *)&local_a8[60] = 1.0f - v8;
     *(float_u *)&local_a8[124] = v8;
-    sub_1406fe770(*(uint64_u *)a2, (uint32_t)*(uint8_t *)(this->f0x8_64 + 80) + 15, 1, 1);
-    v9 = *(ptr_u *)a2;
+    sub_1406fe770(((struct class_1466315c0 *)(*(uint64_u *)a2)), (uint32_t)*(uint8_t *)(this->f0x8_64 + 80) + 15, 1, 1);
+    v9 = ((struct class_1466315c0 *)(*(ptr_u *)a2));
     return VCALL(v9, 66)(v9, a3, a4, local_a8);
 }

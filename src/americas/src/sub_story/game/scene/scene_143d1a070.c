@@ -55,7 +55,7 @@ void *sub_143d1a070(void *a1)
             v17 = (uint64_t)local_308 + v15;
             v18 = (void *)(*(uint64_u *)(*(uint64_u *)(v17 + 128) - 32) & 0xfffffffffffffff0);
             if (((v18 == a1) | (v18 == NULL)) != 0) goto continue_b10;
-            if ((uint8_t)sub_144ebbed0(v18, 0)   == 0) {
+            if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_144ebbed0)(v18, 0)   == 0) {
                 if (sub_1452e6fb0(v18, 0, 0) == 0) goto continue_b10;
             }
             v19 = *(uint32_u *)(v18 + 156);

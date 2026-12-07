@@ -41,5 +41,5 @@ uint64_t sub_144a68ee0(uint64_t a1)
     v10 = (a1 - v3) / v4;
     *(uint32_u *)&g_14a15abb4 = v5 + 1;
     *(uint32_u *)(v6 + ((uint64_t)(uint32_t)v5 << 2)) = v10;
-    return sub_144d9dab0(&g_14a15abc0, __noarg);
+    return ((void * (*)(FD_ANYARGS))sub_144d9dab0)(&g_14a15abc0, __noarg);
 }

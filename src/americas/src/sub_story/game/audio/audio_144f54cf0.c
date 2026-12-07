@@ -35,7 +35,7 @@ int32_t sub_144f54d60(struct s_144f54d60_0 *a1, uint32_t a2)
             if (v2 == 0) {
                 rax = v2;
             } else {
-                sub_1450f6b70((void *)a1 + 40,   &rax);
+                ((void (*)(FD_ANYARGS))sub_1450f6b70)((void *)a1 + 40,   &rax);
             }
         }
     }

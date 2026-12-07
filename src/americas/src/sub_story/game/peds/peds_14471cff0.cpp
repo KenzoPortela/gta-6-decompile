@@ -13,10 +13,10 @@ struct class_14666dac0 *class_14666dac0::ctor(struct class_146519000 *a2)
     uint64_t v1, v2;
 
     ((struct class_1463fa7c0 *)((struct class_1463fa7c0 *)this))->ctor();
-    this->vt = (void *)&g_14666dac0;
+    this->vt = ((struct class_14666dac0_vtbl *)((void *)&g_14666dac0));
     this->f0x100_64 = (uint64_t)a2;
     if (a2 != NULL) {
-        sub_1450caf90(a2, (void *)this + 256);
+        sub_1450caf90(((struct s_1400016d0_33 *)(a2)), ((char *)((void *)this)) + 256);
     }
     this->f0xd0_32 = (this->f0xd0_32 & 0xfffff800) | 0x5d;
     if ((*(uint8_t *)&g_14a95501b & 0x20) == 0) {

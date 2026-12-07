@@ -16,8 +16,8 @@ void class_146674da0::vf2(uint128_t a2)
     v2 = 0;
     do {
         v3 = (void *)(this->f0x20_64 + v1);
-        if (*(uint8_t *)(v3 + 20) != 1) goto continue_b3;
-        if ((uint8_t)sub_140b0d1e0(v3, a2) != 0) {
+        if (*(uint8_t *)(((char *)(v3)) + 20) != 1) goto continue_b3;
+        if ((uint8_t)sub_140b0d1e0(((struct s_140b0d1e0_0 *)(v3)), a2) != 0) {
             *(uint8_t *)(this->f0x20_64 + v1 + 20) = 0;
         }
     continue_b3:

@@ -78,7 +78,7 @@ void sub_1442b6f90(struct s_1442b6f90_0 *a1, struct s_145392fe0_0 *a2, uint32_t 
                             v12 = sub_1401ebf30(*(uint32_u *)v10, *(uint32_u *)(v10 + 4));
                             if (v12 == 0) goto continue_1442b7080;
                             if ((uint8_t)sub_145272f60(v12 + 24, 2, 3) == 0) goto continue_1442b7080;
-                            v13 = (struct s_1442b6f90_39 *)sub_144f3a1d0(v3, 2);
+                            v13 = (struct s_1442b6f90_39 *)((void * (*)(FD_ANYARGS))sub_144f3a1d0)(v3, 2);
                             if (v13 == NULL) break;
                             v14 = v13->f0x644_32;
                             v15 = (struct s_1442b6f90_40 *)v13->f0x648_64;

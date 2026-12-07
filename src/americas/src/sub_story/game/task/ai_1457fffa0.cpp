@@ -7,7 +7,7 @@
 
 uint64_t class_146519880::vf31()
 {
-    sub_144ecf9d0(this);
-    sub_1457fffd0((void *)this + 448);
-    return sub_144ecf9b0();
+    sub_144ecf9d0(((struct class_1463ca1c0 *)(this)));
+    sub_1457fffd0(((struct s_1434269f0_2 *)(((char *)((void *)this)) + 448)));
+    return ((uint64_t)(sub_144ecf9b0()));
 }

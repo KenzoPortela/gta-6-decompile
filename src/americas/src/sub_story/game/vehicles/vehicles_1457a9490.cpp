@@ -11,8 +11,8 @@ void class_14650a610::dtor()
     void *v1;
     uint64_t v2, v3;
 
-    v1 = (void *)this + 72;
-    this->vt = (void *)&g_14650a610;
+    v1 = ((char *)((void *)this)) + 72;
+    this->vt = ((struct class_14650a610_vtbl *)((void *)&g_14650a610));
     this->f0x4c_32 = 0;
     v2 = this->f0x50_64;
     if (v2 != 0) {

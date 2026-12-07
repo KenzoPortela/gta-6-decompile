@@ -15,7 +15,7 @@ void class_1463df050::vf14()
         v3 = (uint64_t)v1 << 3;
         v4 = 0;
         do {
-            v5 = *(ptr_u *)(v2 + v4);
+            v5 = *(ptr_u *)(((char *)(v2)) + v4);
             VCALL(v5, 2)(v5);
             v4 = v4 + 8;
         } while (v3 != v4);

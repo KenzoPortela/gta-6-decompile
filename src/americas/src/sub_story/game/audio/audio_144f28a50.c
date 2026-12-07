@@ -73,9 +73,9 @@ int32_t sub_144f28ae0(struct s_144f28ae0_0 *a1)
     }
     switch ((uint64_t)v1) {
     case 0:
-        if ((uint8_t)sub_144f28bc0(a1->f0x0_64, 160)   == 0) {
+        if ((uint8_t)((int32_t (*)(FD_ANYARGS))sub_144f28bc0)(a1->f0x0_64, 160)   == 0) {
             a1 = (void *)a1 + 8;
-            return sub_144f28bc0(a1->f0x0_64, 160);
+            return ((int32_t (*)(FD_ANYARGS))sub_144f28bc0)(a1->f0x0_64, 160);
         }
         v2 = 1;
         break;
@@ -83,9 +83,9 @@ int32_t sub_144f28ae0(struct s_144f28ae0_0 *a1)
         if (*(int8_t *)(a1->f0x20_64 + 20) < 0) {
             v2 = 1;
         } else {
-            if ((uint8_t)sub_144f28bc0(a1->f0x0_64, 160)   == 0) {
+            if ((uint8_t)((int32_t (*)(FD_ANYARGS))sub_144f28bc0)(a1->f0x0_64, 160)   == 0) {
                 a1 = (void *)a1 + 8;
-                return sub_144f28bc0(a1->f0x0_64, 160);
+                return ((int32_t (*)(FD_ANYARGS))sub_144f28bc0)(a1->f0x0_64, 160);
             }
             v2 = 1;
         }
@@ -94,7 +94,7 @@ int32_t sub_144f28ae0(struct s_144f28ae0_0 *a1)
         v2 = 0;
         break;
     case 3:
-        return sub_144f28bc0(a1->f0x0_64, 160);
+        return ((int32_t (*)(FD_ANYARGS))sub_144f28bc0)(a1->f0x0_64, 160);
     case 4:
         v3 = (struct s_144f28ae0_33 *)a1->f0x0_64;
         if ((int8_t)v3->f0x14_8 < 0) {

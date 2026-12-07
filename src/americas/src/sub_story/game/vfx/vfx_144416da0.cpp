@@ -35,7 +35,7 @@ int32_t class_14660bc90::vf4(struct s_14004dc20_0 *a2)
     if (v4 == NULL) {
         return v1;
     }
-    v5 = sub_14041e590(v4, v3, 0);
+    v5 = ((float (*)(FD_ANYARGS))sub_14041e590)(v4, v3, 0);
     v6 = v5 ^ u128(0x8000000080000000, 0x8000000080000000);
     v7 = insert128(v5, (uint32_t)-(int32_t)(as_f32((uint32_t)v5) < as_f32((uint32_t)v6)), 0, 32);
     if (this->f0x22_8 == 0) {

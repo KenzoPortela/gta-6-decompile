@@ -18,7 +18,7 @@ void sub_14588a850(uint64_t a1, struct class_14652b738 *a2)
 struct class_14652b738 *class_14652b738::ctor()
 {
     ((struct class_1465298a0 *)((struct class_1465298a0 *)this))->ctor();
-    this->vt = (void *)&g_14652b738;
+    this->vt = ((struct class_14652b738_vtbl *)((void *)&g_14652b738));
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();
     }

@@ -21,11 +21,11 @@ void sub_144a0b790(struct s_144a0b790_0 *a1)
     uint64_t v7;
 
     v1 = a1->f0x9c_32;
-    sub_144fb3e40(v1,   &v2);
+    ((void (*)(FD_ANYARGS))sub_144fb3e40)(v1,   &v2);
     if (as_f32((uint32_t)v2) > 0.4f) {
         return;
     }
-    sub_14524fbf0(v1,   &v3);
+    ((void (*)(FD_ANYARGS))sub_14524fbf0)(v1,   &v3);
     if (as_f32((uint32_t)v3) > 0.2f) {
         return;
     }

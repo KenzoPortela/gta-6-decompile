@@ -54,7 +54,7 @@ int32_t sub_144a11640(uint8_t a1, struct s_144a11640_1 *a2, uint128_t a3, void *
     if ((uint8_t)sub_144e24610(v1, 44) != 0) {
         return 0;
     }
-    v2 = (struct s_144a11640_32 *)sub_144fe39f0(v1, 44);
+    v2 = (struct s_144a11640_32 *)((uint64_t (*)(FD_ANYARGS))sub_144fe39f0)(v1, 44);
     v3 = (rsi & 0xffffffffffffff00) | 1;
     if (v2 == NULL) {
         return v3;

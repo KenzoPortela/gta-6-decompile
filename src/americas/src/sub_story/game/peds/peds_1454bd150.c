@@ -44,7 +44,7 @@ void sub_1454bd150(void)
         v7 = local_a0;
         if (v7 >= 0) {
             *(float_u *)(local_c8 + ((int64_t)v7 << 2) + 48) = v3;
-            sub_1450de3c0(&g_14aac05a8, v3 * as_f32(-(int32_t)(0.0f <= v4 + 99.0f) & (uint32_t)v5), v1,   &v8);
+            ((int8_t (*)(FD_ANYARGS))sub_1450de3c0)(&g_14aac05a8, v3 * as_f32(-(int32_t)(0.0f <= v4 + 99.0f) & (uint32_t)v5), v1,   &v8);
             *(uint32_u *)&g_14aac05b8 = v8;
             *(uint32_u *)&g_14aac05bc = v7;
         }
@@ -65,7 +65,7 @@ void sub_1454bd150(void)
         v14 = local_a0;
         if (v14 >= 0) {
             *(float_u *)(local_c8 + ((int64_t)v14 << 2) + 48) = v10;
-            sub_1450de3c0(&g_14aac05c0, v10 * as_f32(-(int32_t)(0.0f <= v11 + 99.0f) & (uint32_t)v12), v1,   &v15);
+            ((int8_t (*)(FD_ANYARGS))sub_1450de3c0)(&g_14aac05c0, v10 * as_f32(-(int32_t)(0.0f <= v11 + 99.0f) & (uint32_t)v12), v1,   &v15);
             *(uint32_u *)&g_14aac05d0 = v15;
             *(uint32_u *)&g_14aac05d4 = v14;
         }

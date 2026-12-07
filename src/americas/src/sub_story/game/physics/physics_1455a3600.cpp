@@ -24,13 +24,13 @@ uint64_t class_1466cd1d0::vf12()
     if ((v1->f0x28_8 & 0x10) == 0 || v1->f0x60_8 != 0 || this->f0x170_8 != 1) {
         return (uint64_t)v1;
     }
-    sub_140ce6c50(this, local_58);
+    sub_140ce6c50(this, ((struct s_140ce6c50_1 *)(local_58)));
     local_64 = 0xbf800000;
     v2 = this->f0x140_32;
     if (v2 == 0x1ffff) {
         v3 = 0;
     } else {
-        v4 = *(ptr_u *)&g_14abb6918;
+        v4 = ((struct s_140002320_36 *)(*(ptr_u *)&g_14abb6918));
         v5 = v2 & 0x1ffff;
         v6 = *(uint32_u *)(v4->f0x28_64 + ((uint64_t)v5 << 2));
         if ((~v6 & v4->f0x30_32) != 0) {
@@ -49,11 +49,11 @@ uint64_t class_1466cd1d0::vf12()
                     v10 = v8;
                     do {
                         if (v9->f0x8_64 == v3) {
-                            v11 = sub_140ce6f90(this, v9, local_58, &local_64, local_60);
+                            v11 = sub_140ce6f90(this, v9, ((struct s_140ce6f90_2 *)(local_58)), ((uint64_t)(&local_64)), ((uint64_t)(local_60)));
                             if ((uint8_t)v11 == 0) goto L_b12;
                             return v11;
                         }
-                        v9 = (void *)v9 + 56;
+                        v9 = ((struct s_140ce6f90_1 *)(((char *)((void *)v9)) + 56));
                         v10 = v10 - 1;
                     } while (v10 != 0);
                 }
@@ -64,7 +64,7 @@ L_b12:
     v12 = this->f0x38_16;
     if (v12 == 0) {
         v13 = v12;
-        sub_140271460(v1, 0);
+        sub_140271460(((struct class_1465435f0 *)(v1)), 0);
         return v13;
     }
     v14 = 0;
@@ -72,8 +72,8 @@ L_b12:
     v13 = v12;
     do {
         v16 = (void *)(this->f0x30_64 + v14);
-        if (*(uint64_u *)(v16 + 8) == v3) goto continue_b15;
-        v17 = sub_140ce6f90(this, v16, local_58, &local_64, local_60);
+        if (*(uint64_u *)(((char *)(v16)) + 8) == v3) goto continue_b15;
+        v17 = sub_140ce6f90(this, ((struct s_140ce6f90_1 *)(v16)), ((struct s_140ce6f90_2 *)(local_58)), ((uint64_t)(&local_64)), ((uint64_t)(local_60)));
         if ((uint8_t)v17 != 0) {
             return v17;
         }
@@ -82,6 +82,6 @@ L_b12:
         v15 = v15 + 1;
         v14 = v14 + 56;
     } while (v15 < (uint16_t)v13);
-    sub_140271460(v1, 0);
+    sub_140271460(((struct class_1465435f0 *)(v1)), 0);
     return v13;
 }

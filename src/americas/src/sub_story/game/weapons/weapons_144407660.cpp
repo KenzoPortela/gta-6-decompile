@@ -26,7 +26,7 @@ int8_t class_146612590::vf4(struct s_14004dc20_0 *a2)
         return 0;
     }
     if (((uint32_t)28 >> (v3->f0x30_32 & 0x1f)) & 1) {
-        if ((uint8_t)sub_144f9f020(v3->f0x9c_32, 28)   != 0) {
+        if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_144f9f020)(v3->f0x9c_32, 28)   != 0) {
             v4 = (struct s_144407660_34 *)v3->f0x20_64;
             if (v4 != NULL) {
                 return v4->f0x60_64 == v1;

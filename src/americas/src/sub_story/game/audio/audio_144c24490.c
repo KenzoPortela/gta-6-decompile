@@ -68,11 +68,11 @@ void sub_144c24490(struct s_144c24490_0 *a1, void *a2, void *a3, uint32_t a4)
     *(ptr_u *)&local_150[96] = a3;
     *(uint16_u *)&local_150[14] = v2 | 0x400;
     v23 = sub_145100b40(a1);
-    sub_145100b00(a1,   &v24);
+    ((uint64_t (*)(FD_ANYARGS))sub_145100b00)(a1,   &v24);
     v25 = a1->f0x40_f32;
     sub_140952dd0(local_198, 0x6e33a721, ~(uint128_t)(uint32_t)-(int32_t)(v25 < 0.0f) & insert128(v23, as_u32(f32_min_x86(as_f32((uint32_t)v23) - as_f32((uint32_t)v24), v25)), 0, 32));
-    v26 = sub_145100b40(a1, 33);
-    sub_145100b00(a1,   &v27);
+    v26 = ((float (*)(FD_ANYARGS))sub_145100b40)(a1, 33);
+    ((uint64_t (*)(FD_ANYARGS))sub_145100b00)(a1,   &v27);
     *(float_u *)&local_150[20] = as_f32((uint32_t)v26) - as_f32((uint32_t)v27);
     sub_140952e10(local_198, 0);
     return;

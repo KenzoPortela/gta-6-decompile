@@ -11,5 +11,5 @@ void sub_143ba06e0(uint64_t a1, void *a2)
     if (v1 == 0) {
         return;
     }
-    sub_144d9c130(v1, 1); return;
+    ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 1); return;
 }

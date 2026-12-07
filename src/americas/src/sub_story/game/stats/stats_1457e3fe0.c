@@ -215,7 +215,7 @@ void sub_1457e4230(uint32_t a1)
             v29 = *(uint16_u *)(v27 + 16);
             *(uint16_u *)(v28 + 16) = v29;
             *(uint8_t *)(v28 + 19) = 0;
-            sub_1422316f0(v28 + 24, v27 + 24, v29, __noarg);
+            ((struct s_1422316f0_0 * (*)(FD_ANYARGS))sub_1422316f0)(v28 + 24, v27 + 24, v29, __noarg);
             v2 = v4;
             v3 = v25;
         } else {

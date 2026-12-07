@@ -7,5 +7,5 @@
 
 int8_t class_14659db10::vf3(struct s_14020bf50_33 *a2)
 {
-    return sub_145883ed0((void *)this + 8, a2);
+    return sub_145883ed0(((struct s_141af3820_0 *)(((char *)((void *)this)) + 8)), a2);
 }

@@ -22,7 +22,7 @@ uint64_t class_1465b0f60::vf7()
     if ((uint8_t)v1 != 0) {
         v3 = (struct s_14419eb60_32 *)this->f0x20_64;
         local_1c = 0;
-        v1 = sub_144176250(v3, &local_1c);
+        v1 = sub_144176250(((struct s_144176250_0 *)(v3)), &local_1c);
         if ((uint8_t)v1 != 0) {
             return v1;
         }

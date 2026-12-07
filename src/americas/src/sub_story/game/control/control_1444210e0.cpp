@@ -15,18 +15,18 @@ int8_t class_146606950::vf4(struct s_14004dc20_0 *a2)
     uint8_t v5;
     uint8_t local_20[16];
 
-    v1 = sub_144e6ea00(a2, this->f0x10_32);
+    v1 = ((uint64_t)(sub_144e6ea00(a2, this->f0x10_32)));
     if (v1 == 0) {
         v2 = 0;
     } else {
-        sub_1406fccd0(local_20, v1);
-        v3 = (struct s_1444210e0_32 *)sub_1406fccb0(local_20);
+        sub_1406fccd0(((struct s_1406fccd0_0 *)(local_20)), ((void *)(v1)));
+        v3 = (struct s_1444210e0_32 *)sub_1406fccb0(((struct s_1400f9050_37 *)(local_20)));
         if (v3 == NULL) {
             v2 = 0;
         } else {
             v2 = v3->f0x58_8;
         }
-        sub_1406fcd00(local_20);
+        sub_1406fcd00(((struct s_1406fccd0_0 *)(local_20)));
     }
     if (v2 >= (int32_t)this->f0x14_32) {
         v4 = this->f0x18_32;

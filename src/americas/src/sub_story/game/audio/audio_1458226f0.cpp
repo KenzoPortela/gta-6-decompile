@@ -43,12 +43,12 @@ int32_t class_1466fe7f0::vf15(struct s_14023cbc0_0 *a2)
     bool v31;
     uint64_t local_30;
 
-    v1 = (void *)this + 80;
-    if ((uint8_t)sub_14503fa60(v1, 2) == 0) {
+    v1 = ((char *)((void *)this)) + 80;
+    if ((uint8_t)sub_14503fa60(((struct s_1403805c0_0 *)(v1)), 2) == 0) {
         v2 = 5;
         return (uint64_t)v2;
     }
-    sub_145100600(v1, &local_30);
+    sub_145100600(((struct s_1403805c0_0 *)(v1)), &local_30);
     v3 = (struct s_1458226f0_32 *)local_30;
     if (v3 == NULL) {
         v2 = 5;
@@ -58,7 +58,7 @@ int32_t class_1466fe7f0::vf15(struct s_14023cbc0_0 *a2)
         v2 = 5;
         return (uint64_t)v2;
     }
-    v4 = (uint32_t)sub_14023f610(v3, this, 0);
+    v4 = (uint32_t)sub_14023f610(v3, ((struct s_140069d60_32 *)(this)), 0);
     if (v4 != 0) {
         v2 = v4;
     } else {
@@ -73,53 +73,53 @@ int32_t class_1466fe7f0::vf15(struct s_14023cbc0_0 *a2)
         } else {
             v7 = sub_140abf950(v6);
             v8 = (uint32_t)v7;
-            v9 = *(ptr_u *)(this->f0x8_64 + 56);
+            v9 = ((struct s_140187c20_33 *)(*(ptr_u *)(this->f0x8_64 + 56)));
             v10 = VCALL(v9, 1)(v9);
             if (v10 == *(uint64_u *)&g_146dd5da0) {
                 return sub_144c94970(this, v5, (uint8_t)v7, a2);
             }
-            v11 = *(ptr_u *)(this->f0x8_64 + 56);
+            v11 = ((struct s_140187c20_33 *)(*(ptr_u *)(this->f0x8_64 + 56)));
             v12 = VCALL(v11, 1)(v11);
             if (v12 == *(uint64_u *)&g_146dd5dc8) {
                 return sub_144c94c60(this, (uint32_t)v7, a2);
             }
-            v13 = *(ptr_u *)(this->f0x8_64 + 56);
+            v13 = ((struct s_140187c20_33 *)(*(ptr_u *)(this->f0x8_64 + 56)));
             v14 = VCALL(v13, 1)(v13);
             if (v14 == *(uint64_u *)&g_146dd5de8) {
                 return sub_144c94ec0(this, (uint8_t)v7, a2);
             }
-            v15 = *(ptr_u *)(this->f0x8_64 + 56);
+            v15 = ((struct s_140187c20_33 *)(*(ptr_u *)(this->f0x8_64 + 56)));
             v16 = VCALL(v15, 1)(v15);
             if (v16 == *(uint64_u *)&g_146dd5e08) {
                 return sub_144c95130(this, v5, (uint8_t)v7, a2);
             }
-            v17 = *(ptr_u *)(this->f0x8_64 + 56);
+            v17 = ((struct s_140187c20_33 *)(*(ptr_u *)(this->f0x8_64 + 56)));
             v18 = VCALL(v17, 1)(v17);
             if (v18 == *(uint64_u *)&g_146dd5e28) {
-                return sub_144c953f0(this, v5, (uint8_t)v7, a2);
+                return sub_144c953f0(this, ((uint64_t)(v5)), (uint8_t)v7, a2);
             }
-            v19 = *(ptr_u *)(this->f0x8_64 + 56);
+            v19 = ((struct s_140187c20_33 *)(*(ptr_u *)(this->f0x8_64 + 56)));
             v20 = VCALL(v19, 1)(v19);
             if (v20 == *(uint64_u *)&g_146dd5e48) {
                 return sub_144c95770(this, v5, v8, a2);
             }
-            v21 = *(ptr_u *)(this->f0x8_64 + 56);
+            v21 = ((struct s_140187c20_33 *)(*(ptr_u *)(this->f0x8_64 + 56)));
             v22 = VCALL(v21, 1)(v21);
-            v23 = *(ptr_u *)(this->f0x8_64 + 56);
+            v23 = ((struct s_140187c20_33 *)(*(ptr_u *)(this->f0x8_64 + 56)));
             if (v22 == *(uint64_u *)&g_146dd5e68) {
-                v24 = sub_141aa9060(this, (uint8_t)v7, v23->f0x10_64, v23->f0xc_32, 1, a2);
+                v24 = sub_141aa9060(this, (uint8_t)v7, ((void *)(v23->f0x10_64)), v23->f0xc_32, 1, ((uint64_t)(a2)));
                 return v24;
             }
             v25 = VCALL(v23, 1)(v23);
             if (v25 == *(uint64_u *)&g_146dd5e88) {
                 return sub_144c95c60(this, v5, (uint8_t)v7, a2);
             }
-            v26 = *(ptr_u *)(this->f0x8_64 + 56);
+            v26 = ((struct s_140187c20_33 *)(*(ptr_u *)(this->f0x8_64 + 56)));
             v27 = VCALL(v26, 1)(v26);
             if (v27 == *(uint64_u *)&g_146dd5ea8) {
                 return sub_144c95ff0(this, (uint8_t)v7, a2);
             }
-            v28 = *(ptr_u *)(this->f0x8_64 + 56);
+            v28 = ((struct s_140187c20_33 *)(*(ptr_u *)(this->f0x8_64 + 56)));
             v29 = VCALL(v28, 1)(v28);
             v30 = *(uint64_u *)&g_146dd5ec8;
             v31 = v29 == v30;

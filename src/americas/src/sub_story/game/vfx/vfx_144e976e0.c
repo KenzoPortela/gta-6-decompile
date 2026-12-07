@@ -22,23 +22,23 @@ uint64_t sub_144e976e0(struct s_144e976e0_0 *a1, void *a2)
         switch ((uint64_t)v1) {
         case 0:
             local_58 = *(uint128_t *)a2;
-            v2 = sub_144e97770(a1, &local_58, 88);
+            v2 = ((uint64_t (*)(FD_ANYARGS))sub_144e97770)(a1, &local_58, 88);
             break;
         case 1:
             local_38 = *(uint128_t *)a2;
-            v2 = sub_144e98100(a1, &local_38, 88);
+            v2 = ((int8_t (*)(FD_ANYARGS))sub_144e98100)(a1, &local_38, 88);
             break;
         case 2:
             local_28 = *(uint128_t *)a2;
-            v2 = sub_14005acb0(a1, &local_28, 88);
+            v2 = ((int8_t (*)(FD_ANYARGS))sub_14005acb0)(a1, &local_28, 88);
             break;
         case 3:
             local_18 = *(uint128_t *)a2;
-            v2 = sub_144869a50(a1, &local_18, 88);
+            v2 = ((int8_t (*)(FD_ANYARGS))sub_144869a50)(a1, &local_18, 88);
             break;
         case 4:
             local_48 = *(uint128_t *)a2;
-            v2 = sub_144e97870(a1, &local_48, 88);
+            v2 = ((uint64_t (*)(FD_ANYARGS))sub_144e97870)(a1, &local_48, 88);
             break;
         default:
             __unreachable();

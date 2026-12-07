@@ -29,7 +29,7 @@ uint64_t sub_143daf900(struct s_143daf900_0 *a1)
     local_8 = rbp;
     local_10 = rsi;
     *(uint64_u *)&local_28[8] = 0;
-    v1 = (uint32_t)sub_1455f0300(a1->f0x20_64);
+    v1 = (uint32_t)((int32_t (*)(FD_ANYARGS))sub_1455f0300)(a1->f0x20_64);
     if (v1 < 0) {
         local_38 = v1;
         local_40 = 5;
@@ -66,7 +66,7 @@ uint64_t sub_143daf900(struct s_143daf900_0 *a1)
             if (v15 == 0) {
                 return (uint64_t)v12;
             }
-            v12 = (void *)sub_144dac8f0(v14, v11 + 8, v15);
+            v12 = (void *)sub_144dac8f0(v14, ((char *)(v11)) + 8, v15);
             return (uint64_t)v12;
         }
         *(uint32_u *)v9 = v10;
@@ -84,7 +84,7 @@ struct class_14654f550 *class_14654f550::deleting_dtor(uint32_t a2)
 {
     ((struct class_14654d990 *)((struct class_14654d990 *)this))->dtor_2();
     if (a2 != 0) {
-        sub_144d9c130(this, 208);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 208);
     }
     return this;
 }

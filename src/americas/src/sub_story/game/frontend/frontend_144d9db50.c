@@ -70,7 +70,7 @@ void sub_144d9dbe0(void *a1)
             v5 = v4 ? v3 : v2;
             *(ptr_u *)(v4 ? (uint64_t)a1 : (uint64_t)&v2->f0x18_64) = v3;
             sub_140004390(v1);
-            sub_144d9c130(v1, 144);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 144);
             v1 = v3;
             v2 = v5;
         } else {

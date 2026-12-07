@@ -29,7 +29,7 @@ int32_t class_14667f140::vf11()
         for (;;) {
             v6 = v5 + 1;
             v7 = -v2;
-            v8 = f32_to_i32_trunc(*(float_u *)((void *)v3 + (v6 << 5) + 20));
+            v8 = f32_to_i32_trunc(*(float_u *)(((char *)((void *)v3)) + (v6 << 5) + 20));
             v9 = v7 < 0 ? v2 : (uint32_t)v7;
             local_48 = v9;
             v10 = -v8;

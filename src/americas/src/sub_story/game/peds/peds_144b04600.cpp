@@ -46,7 +46,7 @@ void sub_144b04600(struct class_1466d3810 *a1)
         }
     }
     local_68 = 0x4120000000000000;
-    sub_145430d40(local_58, v1, &local_68, 1);
+    sub_145430d40(((struct s_1400ff690_0 *)(local_58)), v1, &local_68, 1);
     v2 = (struct s_144b04600_34 *)sub_144d9f7c0(v1->f0x9c_32);
     if (v2 != NULL) {
         v3 = (void *)v2->f0x1e68_64;
@@ -55,15 +55,15 @@ void sub_144b04600(struct class_1466d3810 *a1)
             if (v4 != NULL) {
                 VCALL(v4, 8)(v4, local_88, 0, 1);
                 v5 = (uint64_t)local_88;
-                sub_145338810(local_58, v5);
+                sub_145338810(((struct s_1401013c0_1 *)(local_58)), ((void *)(v5)));
             }
         } else {
-            local_78 = *(uint128_t *)(v3 + 80);
+            local_78 = *(uint128_t *)(((char *)(v3)) + 80);
             v6 = (uint64_t)&local_78;
-            sub_145338810(local_58, v6);
+            sub_145338810(((struct s_1401013c0_1 *)(local_58)), ((void *)(v6)));
         }
     }
-    v7 = *(ptr_u *)&g_14ab56668;
+    v7 = ((struct class_146628a10 *)(*(ptr_u *)&g_14ab56668));
     v8 = v7->f0x20_64;
     for (;;) {
         if ((uint32_t)v8 == 0x1fffe) break;
@@ -77,7 +77,7 @@ void sub_144b04600(struct class_1466d3810 *a1)
             *(uint32_u *)v14 = *(uint32_u *)v14 | v7->f0x30_32;
             v15 = (void *)v7->f0x0_64;
             if (v15 == NULL) break;
-            v16 = v15 + v7->f0x8_32 * (uint32_t)v8;
+            v16 = ((char *)(v15)) + v7->f0x8_32 * (uint32_t)v8;
             if (v7->f0x18_64 != 0) {
                 sub_14004c030(v7, v16);
             }
@@ -88,8 +88,8 @@ void sub_144b04600(struct class_1466d3810 *a1)
             if (*(uint64_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5192) == 0) {
                 local_90 = 0;
             }
-            ((struct class_14666a240 *)((struct class_14666a240 *)v16))->ctor(1, 0, local_58, 0x3f800000, 0xbf800000, &local_90);
-            sub_14020d670(a1, v16, 1);
+            ((struct class_14666a240 *)((struct class_14666a240 *)v16))->ctor(1, 0, ((struct s_1404e9720_34 *)(local_58)), 0x3f800000, 0xbf800000, ((uint64_t)(&local_90)));
+            sub_14020d670(((struct class_1463ca1c0 *)(a1)), ((struct class_1463ca1c0 *)(v16)), 1);
             v17 = (struct s_144b04600_38 *)sub_144dd7540(v1->f0x9c_32);
             if (v17 == NULL) {
                 return;

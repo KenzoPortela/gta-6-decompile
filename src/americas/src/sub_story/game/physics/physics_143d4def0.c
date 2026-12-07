@@ -63,7 +63,7 @@ void *sub_143d4def0(struct s_143d4def0_0 *a1, struct s_143d4def0_1 *a2, uint32_t
                 }
             }
             *(uint64_u *)v2 = v3->f0x8_64;
-            sub_144d9c130(v3, 16);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v3, 16);
             v7 = local_88 + 40;
             *(uint32_u *)v7 = *(uint32_u *)v7 - 1;
         }

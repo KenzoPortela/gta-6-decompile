@@ -133,7 +133,7 @@ L_b19:
     *(ptr_u *)&local_dc8[8] = v11;
     *(uint8_t *)&local_dc8[88] = *(uint8_t *)&local_dc8[88] | 0x20;
     *(uint128_t *)&local_dc8[96] = *(uint128_t *)v24->f0x8_64;
-    sub_140e87920(local_dd0, __noarg, v25,   &v26);
+    ((void (*)(FD_ANYARGS))sub_140e87920)(local_dd0, __noarg, v25,   &v26);
     *(uint32_u *)&local_dc8[112] = v26;
     v27 = sub_140fef080(local_8d8, local_dc8);
     a1->f0xb8_8 = (a1->f0xb8_8 & 0xfd) | ((uint8_t)v27 << 1);

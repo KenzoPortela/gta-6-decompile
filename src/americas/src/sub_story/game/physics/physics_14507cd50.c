@@ -374,7 +374,7 @@ L_b5:
             v54 = (uint32_t)*(uint8_t *)(v5 + 65) << 4;
             v55 = *(uint128_t *)(v8 + v54);
             local_f8 = v_fmuladd32x4(v_fmul32x4(v_fmuladd32x4(v_fneg32x4(v_fmuladd32x4(v53, v52, u128(0xbf800000bf800000, 0xbf800000bf800000))), v53, v53), v51), v_fsub32x4(*(uint128_t *)(v9 + v54), v55), v55);
-            sub_14507d5e0(v5, 0, &local_f8, 112);
+            ((void (*)(FD_ANYARGS))sub_14507d5e0)(v5, 0, &local_f8, 112);
             v5 = v5 + 80;
         } while ((uint64_t)v5 != v6);
     }
@@ -558,7 +558,7 @@ L_b6:
             v56 = (uint32_t)*(uint8_t *)(v4 + 65) << 4;
             v57 = *(uint128_t *)(v6 + v56);
             *(uint128_t *)local_108 = v_fmuladd32x4(v_fmul32x4(v_fmuladd32x4(v_fneg32x4(v_fmuladd32x4(v55, v54, u128(0xbf800000bf800000, 0xbf800000bf800000))), v55, v55), v53), v_fsub32x4(*(uint128_t *)(v7 + v56), v57), v57);
-            sub_14507d5e0(v4, 0, local_108, 112);
+            ((void (*)(FD_ANYARGS))sub_14507d5e0)(v4, 0, local_108, 112);
             v4 = v4 + 80;
         } while ((uint64_t)v4 != v5);
     }

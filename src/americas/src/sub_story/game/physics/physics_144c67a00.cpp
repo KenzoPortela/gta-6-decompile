@@ -7,7 +7,7 @@ struct s_144c67a00_16 *class_146705830::vf7()
 {
     struct s_144c67a00_16 *v1;
 
-    v1 = *(ptr_u *)(this->f0x8_64 + 56);
+    v1 = ((struct s_144c67a00_16 *)(*(ptr_u *)(this->f0x8_64 + 56)));
     if (v1 == NULL) {
         return v1;
     }

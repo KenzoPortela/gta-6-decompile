@@ -40,7 +40,7 @@ L_b7:
         v7 = a1->f0xc_32;
         if (v7 == a1->f0x8_32) {
             v8 = v7 >> 1;
-            sub_14166a740((void *)a1 + 8, (v7 > 1 ? v8 : 1) + v7, (uint8_t)v8);
+            ((void * (*)(FD_ANYARGS))sub_14166a740)((void *)a1 + 8, (v7 > 1 ? v8 : 1) + v7, (uint8_t)v8);
             v9 = a1->f0xc_32;
         } else {
             v9 = v7;

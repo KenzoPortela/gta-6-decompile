@@ -7,7 +7,7 @@
 
 uint64_t class_146700d20::vf44()
 {
-    sub_140a21bd0((void *)this + 80);
+    sub_140a21bd0(((char *)((void *)this)) + 80);
     this->f0x80_8 = this->f0x80_8 | 8;
-    return sub_140c92be0(this, 1);
+    return sub_140c92be0(((struct class_146707380 *)(this)), 1);
 }

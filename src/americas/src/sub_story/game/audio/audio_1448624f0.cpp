@@ -25,7 +25,7 @@ int8_t class_1466829e0::sub_1448624f0(uint32_t a2, void *a3, uint32_t a4, uint64
     uint8_t local_28[8];
 
     sub_14199ce50(this);
-    sub_140644b10(local_28, 2);
+    sub_140644b10(((struct s_140005030_32 *)(local_28)), 2);
     v1 = *(uint64_u *)a3;
     v2 = *(uint64_u *)&g_14abce178;
     local_38 = v1;
@@ -38,7 +38,7 @@ int8_t class_1466829e0::sub_1448624f0(uint32_t a2, void *a3, uint32_t a4, uint64
         }
     }
     sub_14196f390(local_2c, v1);
-    sub_141b22760((void *)this + 16, local_2c);
+    sub_141b22760(((char *)((void *)this)) + 16, local_2c);
     sub_14131d9d0(local_2c);
     v5 = this->f0x10_32;
     if (v5 != 0) {
@@ -48,7 +48,7 @@ int8_t class_1466829e0::sub_1448624f0(uint32_t a2, void *a3, uint32_t a4, uint64
         this->f0x14_32 = a4;
     }
     v7 = v5 != 0;
-    sub_140644920(local_28);
+    sub_140644920(((struct s_140005030_32 *)(local_28)));
     return v7;
 }
 
@@ -105,7 +105,7 @@ void *sub_1448625d0(struct s_1448625d0_0 *a1, uint32_t a2, uint64_t a3, uint64_t
             v9 = (void *)sub_144d9c140(8, (uint64_t)v10 << 3);
             v11 = a1->f0x14_32;
             if (v11 != 0) {
-                memcpy(v9, a1->f0x18_64, (uint64_t)v11 << 3);
+                memcpy(v9, ((void *)(a1->f0x18_64)), (uint64_t)v11 << 3);
             }
             v12 = a1->f0x18_64;
             if (v12 != 0) {
@@ -116,7 +116,7 @@ void *sub_1448625d0(struct s_1448625d0_0 *a1, uint32_t a2, uint64_t a3, uint64_t
             v8 = a1->f0x14_32;
         }
         a1->f0x14_32 = v8 + 1;
-        *(ptr_u *)(v9 + ((uint64_t)(uint32_t)v8 << 3)) = v3;
+        *(ptr_u *)(((char *)(v9)) + ((uint64_t)(uint32_t)v8 << 3)) = v3;
         return (void *)v3;
     }
     v3->vt->vf0_deleting_dtor(v3, 1);
@@ -126,7 +126,7 @@ void *sub_1448625d0(struct s_1448625d0_0 *a1, uint32_t a2, uint64_t a3, uint64_t
 struct class_1466829f0 *class_1466829f0::ctor()
 {
     ((struct class_1466829e0 *)((struct class_1466829e0 *)this))->ctor();
-    this->vt = (void *)&g_1466829f0;
+    this->vt = ((struct class_1466829f0_vtbl *)((void *)&g_1466829f0));
     this->f0x18_32 = 9;
     return this;
 }
@@ -134,7 +134,7 @@ struct class_1466829f0 *class_1466829f0::ctor()
 struct class_1466829f0 *class_1466829f0::ctor_2()
 {
     ((struct class_1466829e0 *)((struct class_1466829e0 *)this))->ctor();
-    this->vt = (void *)&g_1466829f0;
+    this->vt = ((struct class_1466829f0_vtbl *)((void *)&g_1466829f0));
     this->f0x18_64 = 0;
     return this;
 }

@@ -46,7 +46,7 @@ void sub_14405bd50(struct s_14080e5f0_0 *a1, struct s_14405bd50_1 *a2)
             sub_1453eb490(a1, v4, sub_14013e320(v1), 1);
             break;
         case 2:
-            sub_1420ac0a0(v1,   &v6);
+            ((void (*)(FD_ANYARGS))sub_1420ac0a0)(v1,   &v6);
             sub_14080e5f0(a1, v4, v6, 1);
             break;
         case 3:

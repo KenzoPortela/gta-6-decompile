@@ -24,7 +24,7 @@ void sub_144c1d570(uint32_t a1)
                 *(ptr_u *)local_28 = (void *)&g_1463dbfa8;
                 *(uint8_t *)&local_28[16] = 1;
                 ((struct class_1463dbfa8 *)(local_28))->sub_143243190(v1);
-                sub_143242b20(*(uint64_u *)*(uint64_u *)&g_14aae3818 + 0x28108, local_28);
+                sub_143242b20(((struct class_1466fdec8 *)(*(uint64_u *)*(uint64_u *)&g_14aae3818 + 0x28108)), ((struct class_1466fdec8 *)(local_28)));
                 ((struct class_1463dbfa8 *)((struct class_1463dbfa8 *)local_28))->dtor();
             }
         }

@@ -20,7 +20,7 @@ uint64_t sub_143c23ee0(uint32_t a1)
         *(uint32_u *)&g_146c24490 = v3 | *(uint32_u *)(g_146536cb4 + v2);
     }
     if (((uint8_t)v1 & 0x20) != 0) {
-        return sub_143c23f30();
+        return ((uint64_t (*)(FD_ANYARGS))sub_143c23f30)();
     }
     rax = v1;
     return   rax;

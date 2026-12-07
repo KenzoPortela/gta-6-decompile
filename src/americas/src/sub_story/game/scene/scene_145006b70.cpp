@@ -25,7 +25,7 @@ int32_t class_1463720d0::vf11(uint64_t a2, uint64_t a3, void *a4)
     if (v3 == NULL) {
         return v2;
     }
-    v4 = *(ptr_u *)v3;
+    v4 = ((struct s_145006b70_34 *)(*(ptr_u *)v3));
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();
     }

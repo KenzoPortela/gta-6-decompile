@@ -230,13 +230,13 @@ void sub_143e43250(void)
                 v17 = *(ptr_u *)&g_1498cc208;
                 if (v17 != NULL) {
                     sub_1421b9400(v17);
-                    sub_144d9c130(v17, 56);
+                    ((void (*)(FD_ANYARGS))sub_144d9c130)(v17, 56);
                 }
                 v18 = *(ptr_u *)&g_1498cc210;
                 *(uint64_u *)&g_1498cc208 = 0;
                 if (v18 != NULL) {
                     sub_1421b9400(v18);
-                    sub_144d9c130(v18, 56);
+                    ((void (*)(FD_ANYARGS))sub_144d9c130)(v18, 56);
                 }
                 *(uint64_u *)&g_1498cc210 = 0;
                 return;
@@ -473,7 +473,7 @@ void sub_143e435a0(void)
     v51 = *(ptr_u *)&g_1498d26a0;
     if (v51 != NULL) {
         sub_1421b9400(v51);
-        sub_144d9c130(v51, 56);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v51, 56);
     }
     *(uint64_u *)&g_1498d26a0 = 0;
     sub_143e32830();
@@ -1202,7 +1202,7 @@ uint64_t sub_143e44630(struct s_143e44630_0 *a1)
     v9 = v2 + 1;
     a1->f0x4_32 = v9;
     *(uint32_u *)((void *)a1 + ((uint64_t)(uint32_t)v2 << 2) + 8) = v1;
-    return sub_143e453f0(v9);
+    return ((uint64_t (*)(FD_ANYARGS))sub_143e453f0)(v9);
 }
 
 void sub_143e446e0(void)
@@ -1578,7 +1578,7 @@ int32_t sub_143e44d50(void *a1, uint64_t a2, uint32_t a3, uint32_t a4, uint32_t 
                         v35 = v34 < v30 ? (uint32_t)v34 : (uint32_t)(uint8_t)v12;
                         v36 = v34 >= *(uint8_t *)local_78 ? v31 : (uint32_t)v34;
                         if (v35 != v36) {
-                            v37 = sub_143e42ff0(v33, v35, 255);
+                            v37 = ((uint64_t (*)(FD_ANYARGS))sub_143e42ff0)(v33, v35, 255);
                             v38 = v7 + v37;
                             v39 = v24 - v37;
                             v40 = local_58 + (local_60 << 3);

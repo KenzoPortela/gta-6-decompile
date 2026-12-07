@@ -13,7 +13,7 @@ void *class_1465ea8b0::vf29(void *a2, void *a3)
     uint128_t local_48;
     uint128_t local_38;
 
-    v1 = sub_144e46d50(a2);
+    v1 = ((uint64_t)(sub_144e46d50(a2)));
     this->vt->vf19(this, &local_38, *(uint32_u *)v1);
     local_58 = *(uint128_t *)a2;
     v2 = (void *)sub_144e46d60(&local_48, &local_58);

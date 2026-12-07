@@ -17,7 +17,7 @@ int32_t class_146637d70::vf2(struct class_146632c30 *a2, uint64_t a3, uint64_t a
     v1 = a5;
     v2 = a7;
     v3 = a6;
-    v4 = (void *)(*(uint64_u *)(*(uint64_u *)(sub_140eb50a0(this) + 32) + 16) + 16);
+    v4 = (void *)(*(uint64_u *)(*(uint64_u *)(((char *)(sub_140eb50a0(this))) + 32) + 16) + 16);
     v5 = (struct s_1445b3630_35 *)VCALL(v4, 3)(v4, 1);
     if (v5 == NULL) {
         v6 = 0;

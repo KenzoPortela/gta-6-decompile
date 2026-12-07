@@ -20,7 +20,7 @@ void class_1465b0e00::vf4(uint8_t a2)
         this->f0x68_8 = 0;
         return;
     }
-    v1 = *(ptr_u *)(sub_145073c10() + 568);
+    v1 = *(ptr_u *)(((char *)(sub_145073c10())) + 568);
     if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 1))(v1, 0x1f13c983)   != 0) {
         v2 = this->f0x64_32;
         if (v2 > 0) {

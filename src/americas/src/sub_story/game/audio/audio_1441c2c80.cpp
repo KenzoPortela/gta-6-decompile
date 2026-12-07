@@ -22,7 +22,7 @@ uint64_t class_1465b4ec0::vf5(struct s_1402432d0_32 *a2)
         v2 = 0;
         v5 = 0;
         do {
-            v2 = insert128(v2, as_u32(f32_max_x86(as_f32((uint32_t)v2), *(float_u *)(v3 + v5 + 4))), 0, 32);
+            v2 = insert128(v2, as_u32(f32_max_x86(as_f32((uint32_t)v2), *(float_u *)(((char *)(v3)) + v5 + 4))), 0, 32);
             v5 = v5 + 12;
         } while (v4 != v5);
     }

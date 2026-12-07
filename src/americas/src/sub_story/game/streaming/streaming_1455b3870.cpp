@@ -22,7 +22,7 @@ void sub_1455b3870(struct s_1455b3870_0 *a1)
     v4 = (uint64_t)v1 << 2;
     v5 = 0;
     do {
-        v6 = *(uint32_u *)(v3 + v5);
+        v6 = *(uint32_u *)(((char *)(v3)) + v5);
         if (*(uint16_u *)((int64_t)(int32_t)v2->f0x1d8_32 * 96 + v2->f0x0_64 + ((int64_t)v6 << 1) + 48) != 0xffff) {
             sub_14006e9f0(v2, (uint32_t)v6);
         }

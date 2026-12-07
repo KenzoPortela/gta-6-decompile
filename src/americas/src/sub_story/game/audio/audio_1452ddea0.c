@@ -390,7 +390,7 @@ L_b41:
                     v118 = 1.0f;
                 } else {
                     v119 = v96->f0x8c_f32;
-                    sub_144db5de0(&g_14aa333f8, v102,   &v120);
+                    ((void (*)(FD_ANYARGS))sub_144db5de0)(&g_14aa333f8, v102,   &v120);
                     v121 = f32_min_x86(v119 / as_f32((uint32_t)v112), 1.0f);
                     v116 = f32_fma(1.0f - v121, as_f32((uint32_t)v100) - as_f32((uint32_t)v99), as_f32((uint32_t)v99));
                     v117 = f32_fma(v121, as_f32((uint32_t)v98) - v115, v115);

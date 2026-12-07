@@ -16,12 +16,12 @@ uint64_t class_1465e7d20::vf2(struct s_1400525e0_35 *a2)
     ((struct class_1465e7c60 *)((struct class_1465e7c60 *)this))->vf2(a2);
     sub_14434d560(a2, this->f0x10_32);
     sub_14434d5b0(a2, this->f0x14_32);
-    return sub_14434d600(a2, this->f0x18_32);
+    return ((uint64_t)(sub_14434d600(a2, this->f0x18_32)));
 }
 
 struct class_14659e650 *class_1465e94c0__vf3(void)
 {
-    return *(ptr_u *)&g_146ce3058;
+    return ((struct class_14659e650 *)(*(ptr_u *)&g_146ce3058));
 }
 
 void sub_14434d560(struct s_1440ab850_0 *a1, uint128_t a2)

@@ -39,7 +39,7 @@ int32_t sub_145588330(struct s_145588330_0 *a1)
     } else {
         v11 = v4 & 0x280000;
         if (v10->f0x156_8 == 1) {
-            sub_144ee9db0(v10->f0x20_64,   &v12);
+            ((__regs_t (*)(FD_ANYARGS))sub_144ee9db0)(v10->f0x20_64,   &v12);
             v13 = as_f32((uint32_t)v12) != 1.0f;
         } else {
             v13 = 0;

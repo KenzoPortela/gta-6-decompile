@@ -30,9 +30,9 @@ int32_t class_1464f9bf0::vf4(struct s_14004dc20_0 *a2)
     if (v1 == NULL) {
         return 0;
     }
-    v4 = sub_144db6340(v1->f0x9c_32);
+    v4 = ((uint64_t)(sub_144db6340(v1->f0x9c_32)));
     if (v4 == 0) {
         return 0;
     }
-    return sub_1401a2a90(v4 + 1664, this->f0x14_32);
+    return sub_1401a2a90(((void *)(v4 + 1664)), this->f0x14_32);
 }

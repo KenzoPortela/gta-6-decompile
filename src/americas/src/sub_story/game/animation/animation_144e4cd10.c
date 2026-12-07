@@ -477,7 +477,7 @@ void sub_144e4d300(struct s_144e4d300_0 *a1)
         a1->f0x20_64 = v29 != 0 ? (uint64_t)v28 : 0;
         v30 = -(int32_t)(v29 == 0);
         a1->f0x28_32 = v30;
-        sub_144e4d210(a1, (uint8_t)v30);
+        ((void (*)(FD_ANYARGS))sub_144e4d210)(a1, (uint8_t)v30);
     }
     v31 = (int32_t)a1->f0x28_32;
     v32 = (struct s_144e4d300_32 *)a1->f0x20_64;

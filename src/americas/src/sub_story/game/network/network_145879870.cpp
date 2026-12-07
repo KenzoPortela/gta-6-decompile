@@ -19,11 +19,11 @@ uint64_t sub_145879880(void)
 {
     struct class_14659e650 *v1;
 
-    v1 = *(ptr_u *)&g_146b3aff0;
+    v1 = ((struct class_14659e650 *)(*(ptr_u *)&g_146b3aff0));
     if (v1 == NULL) {
-        v1 = (struct class_14659e650 *)sub_140c884b0(&g_146b3aff0, sub_14067edf0);
-        ((struct class_14659e650 *)(v1))->sub_1403aa8f0(sub_143506db0, sub_143506df0, sub_140c10490);
-        sub_141293be0(&g_146b3afcd, 0x69959b7f, 240, sub_140c10490);
+        v1 = (struct class_14659e650 *)sub_140c884b0(((struct s_140c884b0_0 *)(&g_146b3aff0)), ((uint64_t)(sub_14067edf0)));
+        ((struct class_14659e650 *)(v1))->sub_1403aa8f0(((uint64_t)(sub_143506db0)), ((uint64_t)(sub_143506df0)), ((uint64_t)(sub_140c10490)));
+        ((void (*)(FD_ANYARGS))sub_141293be0)(&g_146b3afcd, 0x69959b7f, 240, sub_140c10490);
     }
     return (uint64_t)v1;
 }

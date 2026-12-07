@@ -20,11 +20,11 @@ uint64_t class_1465d1350::vf1(struct s_14004dc20_0 *a2)
     if (v1 != NULL) {
         v2 = this->f0x18_32;
         if (this->f0x20_8 != 1) {
-            *(uint32_u *)((void *)v1 + 1552) = *(uint32_u *)((void *)v1 + 1552) & ~v2;
-            *(uint32_u *)((void *)v1 + 1556) = *(uint32_u *)((void *)v1 + 1556) & ~this->f0x1c_32;
+            *(uint32_u *)(((char *)((void *)v1)) + 1552) = *(uint32_u *)(((char *)((void *)v1)) + 1552) & ~v2;
+            *(uint32_u *)(((char *)((void *)v1)) + 1556) = *(uint32_u *)(((char *)((void *)v1)) + 1556) & ~this->f0x1c_32;
         } else {
-            *(uint32_u *)((void *)v1 + 1552) = *(uint32_u *)((void *)v1 + 1552) | v2;
-            *(uint32_u *)((void *)v1 + 1556) = *(uint32_u *)((void *)v1 + 1556) | this->f0x1c_32;
+            *(uint32_u *)(((char *)((void *)v1)) + 1552) = *(uint32_u *)(((char *)((void *)v1)) + 1552) | v2;
+            *(uint32_u *)(((char *)((void *)v1)) + 1556) = *(uint32_u *)(((char *)((void *)v1)) + 1556) | this->f0x1c_32;
         }
     }
     return (uint64_t)v1;

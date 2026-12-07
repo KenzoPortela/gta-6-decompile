@@ -23,7 +23,7 @@ void sub_144ed3720(struct s_144ed3720_0 *a1)
         prefetch_nta(v2->f0x30_64);
         prefetch_nta(v2->f0x38_64);
         sub_144ed3780(v2);
-        sub_144d9c130(v2, 104);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v2, 104);
     }
     return;
 }

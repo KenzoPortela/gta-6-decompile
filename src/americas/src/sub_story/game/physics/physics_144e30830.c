@@ -52,7 +52,7 @@ void sub_144e30830(struct s_144e31090_0 *a1)
         v2 = *(uint8_t *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 4756);
     }
     if (*(uint32_u *)(g_148fcf880 + ((uint64_t)(v2 + (uint32_t)*(uint8_t *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 4368)) << 2)) != 0) {
-        sub_144e308e0(a1, 0, 128); return;
+        ((int8_t (*)(FD_ANYARGS))sub_144e308e0)(a1, 0, 128); return;
     }
     return;
 }

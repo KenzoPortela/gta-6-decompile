@@ -293,7 +293,7 @@ void sub_144daae10(uint32_t a1, uint8_t a2, void *a3, void *a4)
     if (*(uint32_u *)(a3 + 12) != 0) {
         if (*(uint32_u *)(g_148fc3178 + ((uint64_t)a2 << 2)) > a1) {
             v1 = a1 & 0x1f;
-            sub_144daae70(sub_144daafc0(*(uint32_u *)(a3 + ((uint64_t)(a1 >> 5) << 2)), 40), &local_28, v1);
+            sub_144daae70(((void * (*)(FD_ANYARGS))sub_144daafc0)(*(uint32_u *)(a3 + ((uint64_t)(a1 >> 5) << 2)), 40), &local_28, v1);
             *(uint128_t *)a4 = local_28;
         }
     }
@@ -345,7 +345,7 @@ void sub_144daaf60(uint32_t a1, uint8_t a2, void *a3, void *a4)
     if (*(uint32_u *)(a3 + 12) != 0) {
         if (*(uint32_u *)(g_148fc3178 + ((uint64_t)a2 << 2)) > a1) {
             v1 = a1 & 0x1f;
-            v2 = (void *)sub_144daafc0(*(uint32_u *)(a3 + ((uint64_t)(a1 >> 5) << 2)), 40);
+            v2 = (void *)((void * (*)(FD_ANYARGS))sub_144daafc0)(*(uint32_u *)(a3 + ((uint64_t)(a1 >> 5) << 2)), 40);
             local_28 = *(uint128_t *)a4;
             sub_144daafe0(v2, v1, &local_28);
         }
@@ -476,7 +476,7 @@ void sub_144dab240(uint32_t a1, uint8_t a2, void *a3, void *a4)
     if (*(uint32_u *)(a3 + 12) != 0) {
         if (*(uint32_u *)(g_148fc3178 + ((uint64_t)a2 << 2)) > a1) {
             v1 = a1 & 0x1f;
-            v2 = (void *)sub_144daafc0(*(uint32_u *)(a3 + ((uint64_t)(a1 >> 5) << 2)), 40);
+            v2 = (void *)((void * (*)(FD_ANYARGS))sub_144daafc0)(*(uint32_u *)(a3 + ((uint64_t)(a1 >> 5) << 2)), 40);
             local_28 = *(uint128_t *)a4;
             sub_144dab2a0(v2, v1, &local_28);
         }
@@ -513,7 +513,7 @@ void sub_144dab320(uint32_t a1, uint8_t a2, void *a3, void *a4)
     if (*(uint32_u *)(a3 + 12) != 0) {
         if (*(uint32_u *)(g_148fc3178 + ((uint64_t)a2 << 2)) > a1) {
             v1 = a1 & 0x1f;
-            sub_144dab380(sub_144daafc0(*(uint32_u *)(a3 + ((uint64_t)(a1 >> 5) << 2)), 40), &local_28, v1);
+            sub_144dab380(((void * (*)(FD_ANYARGS))sub_144daafc0)(*(uint32_u *)(a3 + ((uint64_t)(a1 >> 5) << 2)), 40), &local_28, v1);
             *(uint128_t *)a4 = local_28;
         }
     }

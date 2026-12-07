@@ -219,7 +219,7 @@ void sub_144e93230(struct s_144e93230_0 *a1)
         v45 = v_shuffle32x4(v_shuffle32x4(v44, v41, 0, 1, 4, 3), v44, 0, 1, 2, 4);
         v46 = v_fmul32x4(u128(0x3f0000003f000000, 0x3f0000003f000000), v_fadd32x4(v45, v43));
         v47 = v_shuffle64x2(v46, v46, 1, 2);
-        sub_144e5ffc0(  &v48);
+        ((void (*)(FD_ANYARGS))sub_144e5ffc0)(  &v48);
         v49 = as_f32((uint32_t)v47) - as_f32((uint32_t)v48);
         v50 = as_f32(as_u32(v49) ^ 0x80000000);
         if (v50 > v49) {

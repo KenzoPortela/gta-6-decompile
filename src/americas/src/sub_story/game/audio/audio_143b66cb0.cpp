@@ -15,7 +15,7 @@ struct class_14652b9b0 *class_14652b9b0::ctor_2(uint64_t a2, struct s_140d72a80_
 
     v1 = sub_14504c7d0(a2);
     ((struct class_14652b870 *)((struct class_14652b870 *)this))->ctor_3(a3, 11, (uint32_t)v1);
-    this->vt = (void *)&g_14652b9b0;
+    this->vt = ((struct class_14652b9b0_vtbl *)((void *)&g_14652b9b0));
     this->f0xa0_64 = (uint64_t)a3;
     this->f0xa8_64 = a2;
     sub_143b57280(a3);

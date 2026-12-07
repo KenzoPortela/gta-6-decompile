@@ -132,7 +132,7 @@ struct s_143d57ef0_0 *class_146545980__vf0_off1(struct s_143d57ef0_0 *a1, uint32
     if (a2 == 0) {
         return a1;
     }
-    v17 = *(ptr_u *)&g_1499ab338;
+    v17 = ((struct class_146628a10 *)(*(ptr_u *)&g_1499ab338));
     v18 = ((uint64_t)a1 - v17->f0x0_64) / v17->f0x8_32;
     v19 = (*(uint32_u *)(v17->f0x28_64 + ((uint64_t)v18 << 2)) & 0xfffe0000) | v18;
     v20 = v19 < 0xfffe0000 ? v19 + 0x20000 : (v18 & 0x1ffff) | 0x20000;

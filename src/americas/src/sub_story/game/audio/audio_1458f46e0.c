@@ -101,7 +101,7 @@ void sub_1458f4890(struct s_1458f4890_0 *a1, void *a2)
         v2 = v1;
     }
     a1->f0x8_16 = v2 + 1;
-    sub_1458f4b70((uint64_t)(uint16_t)v2 * 216 + a1->f0x0_64, a2, __noarg); return;
+    ((void * (*)(FD_ANYARGS))sub_1458f4b70)((uint64_t)(uint16_t)v2 * 216 + a1->f0x0_64, a2, __noarg); return;
 }
 
 void sub_1458f48f0(uint64_t a1, uint16_t a2)

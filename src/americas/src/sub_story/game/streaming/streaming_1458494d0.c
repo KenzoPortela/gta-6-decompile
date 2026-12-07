@@ -44,17 +44,17 @@ void sub_145849530(struct s_145849530_0 *a1)
     v2 = (struct s_141b1d8f0_0 *)a1->f0x8_64;
     if (v2 != NULL) {
         sub_141b1d8f0(v2);
-        sub_144d9c130(v2, 16);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v2, 16);
     }
     v3 = (struct s_141b1d8f0_0 *)a1->f0x10_64;
     if (v3 != NULL) {
         sub_141b1d8f0(v3);
-        sub_144d9c130(v3, 16);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v3, 16);
     }
     v4 = (struct s_141b1d8f0_0 *)a1->f0x18_64;
     if (v4 == NULL) {
         return;
     }
     sub_141b1d8f0(v4);
-    sub_144d9c130(v4, 16); return;
+    ((void (*)(FD_ANYARGS))sub_144d9c130)(v4, 16); return;
 }

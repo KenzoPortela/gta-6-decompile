@@ -10,13 +10,13 @@ struct class_1467496a0 *class_1467496a0::vf2(uint32_t a2)
 {
     struct class_14663bde0 *v1;
 
-    this->vt = (void *)&g_1467496a0;
-    sub_1456bf830((void *)this + 96);
-    sub_1456bf830((void *)this + 88);
-    sub_1456bf830((void *)this + 80);
+    this->vt = ((struct class_1467496a0_vtbl *)((void *)&g_1467496a0));
+    sub_1456bf830(((char *)((void *)this)) + 96);
+    sub_1456bf830(((char *)((void *)this)) + 88);
+    sub_1456bf830(((char *)((void *)this)) + 80);
     ((struct class_14663e7d0 *)((struct class_14663e7d0 *)this))->ctor_2();
     if (a2 != 0) {
-        v1 = *(ptr_u *)&g_14abcc310;
+        v1 = ((struct class_14663bde0 *)(*(ptr_u *)&g_14abcc310));
         v1->vt->vf12__purecall(v1, this);
     }
     return this;

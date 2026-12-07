@@ -22,7 +22,7 @@ void sub_1444f1440(void)
     sub_140b83fc0(v1, &local_1c);
     if (local_1c != 0x9099abe4) {
         sub_141b16200(v1, 0x9099abe4);
-        sub_1422e0100(v2, 228); return;
+        ((void (*)(FD_ANYARGS))sub_1422e0100)(v2, 228); return;
     }
     return;
 }

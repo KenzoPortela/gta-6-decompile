@@ -358,7 +358,7 @@ struct s_145202de0_0 *sub_145202de0(struct s_145202de0_0 *a1, struct s_145202de0
         v13 = v9 + 1;
         v14 = v8 == v10 ? 0 : v13;
         if (v12 == a1->f0xa_16) {
-            sub_145ec2d70(a1, (uint64_t)v12 + 16, v12, 0);
+            ((void (*)(FD_ANYARGS))sub_145ec2d70)(a1, (uint64_t)v12 + 16, v12, 0);
             v15 = a1->f0x8_16;
         } else {
             v15 = v12;

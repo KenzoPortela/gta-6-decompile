@@ -28,7 +28,7 @@ __regs_t sub_1452f56b0(void *a1, struct s_1452f56b0_1 *a2)
     uint128_t v2;
     uint32_t v3;
 
-    v1 = (struct s_1452f56b0_32 *)sub_1452f57a0(a2->f0x104_32,   &v2);
+    v1 = (struct s_1452f56b0_32 *)((void * (*)(FD_ANYARGS))sub_1452f57a0)(a2->f0x104_32,   &v2);
     if (v1 == NULL) {
         return __regs(  (uint64_t)v1,   v2);
     }
@@ -40,7 +40,7 @@ __regs_t sub_1452f56b0(void *a1, struct s_1452f56b0_1 *a2)
     if (v3 == 400 || v3 == 1600) {
         sub_14053c720(a2);
         sub_14053c8f0(a2);
-        return __tailcall(sub_14053cb30(a2, v1, __noarg, __noarg));
+        return __tailcall(((void (*)(FD_ANYARGS))sub_14053cb30)(a2, v1, __noarg, __noarg));
     }
     sub_1452f5790(a2);
     return __tailcall(sub_1452f5780(a2));

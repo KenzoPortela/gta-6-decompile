@@ -12,10 +12,10 @@ void sub_1452ffde0(struct class_14640af60 *a1)
     uint64_t v4, v11, v13;
     bool v18;
 
-    if (*(uint8_t *)(((struct class_14640af60 *)(a1))->vf6() + 136) == 0) {
+    if (*(uint8_t *)(((char *)(((struct class_14640af60 *)(a1))->vf6())) + 136) == 0) {
         return;
     }
-    v1 = *(ptr_u *)(((struct class_14640af60 *)(a1))->vf6() + 16);
+    v1 = ((struct s_1400262f0_0 *)(*(ptr_u *)(((char *)(((struct class_14640af60 *)(a1))->vf6())) + 16)));
     v2 = v1->f0x0_32;
     v3 = (void *)v1->f0x8_64;
     if (v2 == 0) {
@@ -28,15 +28,15 @@ void sub_1452ffde0(struct class_14640af60 *a1)
             if (v2 == v4) {
                 return;
             }
-            v5 = v5 + 32;
+            v5 = ((char *)(v5)) + 32;
         }
     }
     if ((uint32_t)v4 != v2) {
         for (;;) {
-            v6 = v3 + ((uint64_t)(uint32_t)v4 << 5);
-            v7 = v6 + 16;
+            v6 = ((char *)(v3)) + ((uint64_t)(uint32_t)v4 << 5);
+            v7 = ((char *)(v6)) + 16;
             v8 = *(uint32_u *)v7;
-            v9 = v6 + 24;
+            v9 = ((char *)(v6)) + 24;
             v10 = *(ptr_u *)v9;
             if (v8 == 0) {
                 v11 = 0;
@@ -46,13 +46,13 @@ void sub_1452ffde0(struct class_14640af60 *a1)
                 while (*(uint32_u *)v12 == 0) {
                     v11 = v11 + 1;
                     if (v8 == v11) goto L_b8;
-                    v12 = v12 + 16;
+                    v12 = ((char *)(v12)) + 16;
                 }
             }
             if ((uint32_t)v11 != v8) {
                 v13 = (uint32_t)v11;
                 do {
-                    v14 = *(ptr_u *)(v10 + (v13 << 4) + 8);
+                    v14 = *(ptr_u *)(((char *)(v10)) + (v13 << 4) + 8);
                     VCALL(v14, 8)(v14);
                     if ((uint32_t)v11 == v8) {
                         v13 = v8;
@@ -73,7 +73,7 @@ void sub_1452ffde0(struct class_14640af60 *a1)
                         } else {
                             v15 = v17;
                             v13 = v15;
-                            if (*(uint32_u *)(v10 + (v13 << 4)) != 0) break;
+                            if (*(uint32_u *)(((char *)(v10)) + (v13 << 4)) != 0) break;
                         }
                         v16 = v15;
                     }
@@ -90,7 +90,7 @@ void sub_1452ffde0(struct class_14640af60 *a1)
                     }
                     v4 = v19;
                 } else {
-                    if (*(uint32_u *)(v3 + ((uint64_t)v19 << 5)) != 0) {
+                    if (*(uint32_u *)(((char *)(v3)) + ((uint64_t)v19 << 5)) != 0) {
                         v4 = v19;
                         break;
                     }

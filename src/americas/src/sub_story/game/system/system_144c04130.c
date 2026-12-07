@@ -10,7 +10,7 @@ __regs_t sub_144c04130(void)
     uint64_t v1, v3;
     uint128_t v2;
 
-    v1 = sub_141977150(0,   &v2);
+    v1 = ((int32_t (*)(FD_ANYARGS))sub_141977150)(0,   &v2);
     v3 = sub_141977120((uint32_t)v1);
     if (v3 == 0) {
         return __regs(  v3,   v2);

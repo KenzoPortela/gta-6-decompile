@@ -27,9 +27,9 @@ void class_146400e18::sub_14439d360()
     uint8_t local_68[64];
 
     this->sub_145f0b1d0();
-    v1 = *(ptr_u *)&g_14abcd238;
+    v1 = ((struct s_1400095e0_32 *)(*(ptr_u *)&g_14abcd238));
     *(ptr_u *)&g_149ab12a8 = this;
-    sub_1401bd1f0(local_68, 0, 0);
+    sub_1401bd1f0(((struct s_140008d40_0 *)(local_68)), 0, 0);
     *(uint64_u *)&local_68[29] = 0;
     *(uint64_u *)&local_68[24] = 0;
     *(uint32_u *)&local_68[37] = 1;
@@ -46,19 +46,19 @@ void class_146400e18::sub_14439d360()
     for (;;) {
         v4 = v2 - 1;
         if (v2 == 1) {
-            v5 = (void *)v1 + 96;
+            v5 = ((struct s_140061300_0 *)(((char *)((void *)v1)) + 96));
             break;
         }
         v6 = (void *)v1->f0x8_64;
         v7 = v3 + 192;
-        if (*(uint32_u *)(v6 + v3 + 336) == 81) {
-            v5 = v6 + v7;
+        if (*(uint32_u *)(((char *)(v6)) + v3 + 336) == 81) {
+            v5 = ((struct s_140061300_0 *)(((char *)(v6)) + v7));
             break;
         }
         v2 = v4;
         v3 = v7;
     }
-    sub_1403c9020(local_68);
+    sub_1403c9020(((struct s_140008d40_0 *)(local_68)));
     if (v5->f0x94_32 == -1) {
         return;
     }
@@ -69,7 +69,7 @@ void class_146400e18::sub_14439d360()
         v11 = this->f0xc4_32;
         if (v11 == this->f0xc0_32) {
             v12 = v11 >> 1;
-            sub_145e12b20((void *)this + 192, (v11 > 1 ? v12 : 1) + v11, (uint8_t)v12);
+            ((void (*)(FD_ANYARGS))sub_145e12b20)(((char *)((void *)this)) + 192, (v11 > 1 ? v12 : 1) + v11, (uint8_t)v12);
             v13 = this->f0xc4_32;
             v10 = (uint32_t)v10;
         } else {
@@ -77,13 +77,13 @@ void class_146400e18::sub_14439d360()
         }
         v14 = (void *)this->f0xc8_64;
         this->f0xc4_32 = v13 + 1;
-        v15 = v14 + (uint64_t)(uint32_t)v13 * 24;
+        v15 = ((char *)(v14)) + (uint64_t)(uint32_t)v13 * 24;
         *(uint32_u *)v15 = 0;
-        *(uint32_u *)(v15 + 4) = v8;
-        *(uint32_u *)(v15 + 8) = 0;
-        *(uint32_u *)(v15 + 12) = v9;
-        *(uint32_u *)(v15 + 16) = v10;
-        *(uint8_t *)(v15 + 20) = 0;
+        *(uint32_u *)(((char *)(v15)) + 4) = v8;
+        *(uint32_u *)(((char *)(v15)) + 8) = 0;
+        *(uint32_u *)(((char *)(v15)) + 12) = v9;
+        *(uint32_u *)(((char *)(v15)) + 16) = v10;
+        *(uint8_t *)(((char *)(v15)) + 20) = 0;
     }
     return;
 }

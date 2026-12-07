@@ -75,7 +75,7 @@ void sub_1455946d0(void *a1)
         v8 = (void *)v9 + 16;
     }
     *(uint64_u *)v8 = v10->f0x10_64;
-    sub_144d9c130(v10, 24);
+    ((void (*)(FD_ANYARGS))sub_144d9c130)(v10, 24);
     *(uint32_u *)&g_149ab7d50 = *(uint32_u *)&g_149ab7d50 - 1;
     return;
 }

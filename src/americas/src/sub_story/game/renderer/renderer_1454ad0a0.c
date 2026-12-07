@@ -256,7 +256,7 @@ L_b10:
             if (v26 != (uint64_t)class_1462e68f0__vf66) {
                 v27 = as_f32(((uint32_t (*)(FD_ANYARGS))((fn_t)v26))(a2, v8, v14));
             } else {
-                class_1462e68f0__vf66((struct class_1462e68f0 *)a2,   &v28);
+                ((struct s_144f2b490_16 * (*)(FD_ANYARGS))class_1462e68f0__vf66)((struct class_1462e68f0 *)a2,   &v28);
                 v27 = as_f32((uint32_t)v28);
             }
             v29 = 4.0f * v27;

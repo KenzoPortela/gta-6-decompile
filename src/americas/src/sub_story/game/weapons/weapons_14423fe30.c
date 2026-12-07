@@ -51,7 +51,7 @@ uint64_t sub_14423fe90(void)
         if (v1 != NULL) {
             v2 = sub_142c66750(v1);
             if ((uint8_t)v2 != 0) {
-                return sub_142c66660(v1, 0, 1, 1);
+                return ((uint64_t (*)(FD_ANYARGS))sub_142c66660)(v1, 0, 1, 1);
             }
             v1 = (struct s_14031fd00_0 *)v2;
         }

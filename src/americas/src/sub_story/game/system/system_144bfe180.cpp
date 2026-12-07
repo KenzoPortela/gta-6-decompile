@@ -16,7 +16,7 @@ int8_t sub_144bfe180(uint64_t a1, uint64_t a2)
     v1 = sub_144da3550(*(uint64_u *)&local_28[8]);
     if (a2 != 0) {
         if ((uint8_t)v1 != 0) {
-            v2 = sub_143163cb0(local_28, a2);
+            v2 = sub_143163cb0(((struct class_1463cdd30 *)(local_28)), a2);
             if ((uint8_t)v2 != 0) {
                 return 1;
             }

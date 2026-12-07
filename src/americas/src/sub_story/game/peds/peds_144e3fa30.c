@@ -25,6 +25,6 @@ int8_t sub_144e3fa60(struct s_144e3fa80_0 *a1)
 {
     uint128_t v1;
 
-    sub_144e3fa80(a1,   &v1);
+    ((struct s_144e3fa80_16 * (*)(FD_ANYARGS))sub_144e3fa80)(a1,   &v1);
     return 0.0f >= as_f32((uint32_t)v1);
 }

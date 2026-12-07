@@ -22,21 +22,21 @@ int8_t class_1466222f0::vf4()
     v6 = (uint32_t)v2 >> 7;
     for (;;) {
         v7 = v6 & v4;
-        v8 = v3 + (uint64_t)v7 * 272;
+        v8 = ((char *)(v3)) + (uint64_t)v7 * 272;
         v9 = *(uint128_t *)v8;
         v10 = movemask8x16(v_eq8x16(v9, v_shuffle8x16(v5, v5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
         if (v10 != 0) {
-            v11 = v8 + 16;
+            v11 = ((char *)(v8)) + 16;
             v12 = (uint16_t)v10;
             for (;;) {
                 v13 = ctz32(v12);
-                if (*(uint64_u *)(v11 + (v13 << 4)) == v2) {
+                if (*(uint64_u *)(((char *)(v11)) + (v13 << 4)) == v2) {
                     v14 = (v7 << 4) | v13;
                     if (v14 == -1) {
                         return 0;
                     }
-                    v15 = v3 + (uint64_t)(v14 >> 4) * 272;
-                    return *(uint64_u *)(v15 + ((v13 & 0xf) << 4) + 24) != 0;
+                    v15 = ((char *)(v3)) + (uint64_t)(v14 >> 4) * 272;
+                    return *(uint64_u *)(((char *)(v15)) + ((v13 & 0xf) << 4) + 24) != 0;
                 }
                 v16 = (v12 - 1) & v12;
                 if (v16 == 0) break;

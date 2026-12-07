@@ -7,7 +7,7 @@
 int32_t class_1465a06b0::vf9(void *a2)
 {
     if (this->f0x530_8 == 0) {
-        sub_144ff9400(this, "S</sws>", a2);
+        sub_144ff9400(this, ((void *)("S</sws>")), a2);
     }
     this->f0x494_32 = 0;
     this->f0x530_32 = 0;

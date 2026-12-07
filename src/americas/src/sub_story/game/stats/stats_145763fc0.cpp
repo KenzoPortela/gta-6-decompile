@@ -9,8 +9,8 @@
 
 struct class_14654bdc0 *class_14654bdc0::ctor(uint64_t a2, void *a3, uint32_t a4)
 {
-    ((struct class_146547300 *)((struct class_146547300 *)this))->ctor(a2, 0, a3, a4);
-    this->vt = (void *)&g_14654bdc0;
+    ((struct class_146547300 *)((struct class_146547300 *)this))->ctor(a2, 0, ((uint64_t)(a3)), a4);
+    this->vt = ((struct class_14654bdc0_vtbl *)((void *)&g_14654bdc0));
     this->f0x2138_64 = (uint64_t)"pH";
     ((struct class_14654bd40 *)((struct class_14654bd40 *)((uint64_t)this + 8512)))->ctor();
     this->f0x2768_32 = 0xffffffff;

@@ -12,7 +12,7 @@ int8_t class_146606cb0::vf4()
     void *v2;
     uint64_t v3, v4;
 
-    v1 = *(ptr_u *)&g_149dc62b8;
+    v1 = ((struct class_1463a0480 *)(*(ptr_u *)&g_149dc62b8));
     if (v1 != NULL) {
         v2 = (void *)sub_141228130(v1, this->f0x10_32);
         if (v2 != NULL) {

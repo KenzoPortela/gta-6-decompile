@@ -465,7 +465,7 @@ int32_t sub_144dea280(struct s_144dea280_0 *a1, void *a2, void *a3, int32_t a4, 
         if ((v54 & 0x10) != 0) {
             v55 = *(ptr_u *)&local_1198[64];
             local_10a8 = u128(0xbf8000003a83126f, 0xbf800000bf800000);
-            sub_144deb200(v55, v52, v53, &local_10a8,   &v56);
+            ((__regs_t (*)(FD_ANYARGS))sub_144deb200)(v55, v52, v53, &local_10a8,   &v56);
             v57 = v53;
             v58 = (uint32_t)v56;
         } else {
@@ -479,12 +479,12 @@ int32_t sub_144dea280(struct s_144dea280_0 *a1, void *a2, void *a3, int32_t a4, 
         } else {
             v59 = *(ptr_u *)&local_1198[64];
             local_10b8 = u128(0xbf8000003a83126f, 0xbf800000bf800000);
-            sub_144dea8e0(v57, v58, v59, &local_10b8,   &v60);
+            ((__regs_t (*)(FD_ANYARGS))sub_144dea8e0)(v57, v58, v59, &local_10b8,   &v60);
             v58 = (uint32_t)v60;
         }
         if ((v54 & 2) != 0) {
             local_10c8 = u128(0x4301000000000000, 0x4292000043010000);
-            sub_144deab20(v59, v58, v57, &local_10c8,   &v61);
+            ((__regs_t (*)(FD_ANYARGS))sub_144deab20)(v59, v58, v57, &local_10c8,   &v61);
             v58 = (uint32_t)v61;
             v62 = (uint64_t)v57;
             v57 = v59;
@@ -492,7 +492,7 @@ int32_t sub_144dea280(struct s_144dea280_0 *a1, void *a2, void *a3, int32_t a4, 
         }
         if ((v54 & 4) != 0) {
             local_10d8 = u128(0xbf8000003a83126f, 0xbf800000bf800000);
-            sub_144dead60(v59, v58, v57, &local_10d8,   &v63);
+            ((__regs_t (*)(FD_ANYARGS))sub_144dead60)(v59, v58, v57, &local_10d8,   &v63);
             v58 = (uint32_t)v63;
             v64 = (uint64_t)v57;
             v57 = v59;
@@ -500,7 +500,7 @@ int32_t sub_144dea280(struct s_144dea280_0 *a1, void *a2, void *a3, int32_t a4, 
         }
         if ((v54 & 8) != 0) {
             local_10e8 = u128(0x4301000000000000, 0x4292000043010000);
-            sub_144deafb0(v59, v58, v57, &local_10e8,   &v65);
+            ((__regs_t (*)(FD_ANYARGS))sub_144deafb0)(v59, v58, v57, &local_10e8,   &v65);
             v58 = (uint32_t)v65;
             v59 = v57;
         }

@@ -9,7 +9,7 @@ struct class_14671d270 *class_14671d270__vf0_off1(struct class_14671d270 *a1, ui
 {
     ((struct class_14671d270 *)(a1))->dtor();
     if (a2 != 0) {
-        sub_144d9c130(a1, 64);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(a1, 64);
     }
     return a1;
 }

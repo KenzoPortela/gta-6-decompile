@@ -66,7 +66,7 @@ void sub_1456c6a80(struct s_1456c6a80_0 *a1, uint32_t a2)
             v24 = *(uint32_u *)v12;
             v25 = v20 + v23 * 80;
             *(uint32_u *)(v25 + 16) = v24;
-            sub_145072400(v25 + 32, v12 + 16, (uint8_t)v24);
+            ((struct s_145072400_0 * (*)(FD_ANYARGS))sub_145072400)(v25 + 32, v12 + 16, (uint8_t)v24);
             *(uint8_t *)v11 = 128;
         continue_b12:
             v10 = v10 + 1;

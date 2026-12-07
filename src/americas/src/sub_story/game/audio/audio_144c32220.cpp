@@ -18,7 +18,7 @@ uint64_t class_146718d60::vf45()
     void *v10;
     uint8_t local_18[9];
 
-    v1 = (struct s_141a9b770_0 *)sub_141a9b770(local_18, &g_14ab54e58, 1);
+    v1 = (struct s_141a9b770_0 *)sub_141a9b770(((struct s_140337170_32 *)(local_18)), ((struct s_14005a140_33 *)(&g_14ab54e58)), 1);
     v2 = *(uint32_u *)&g_14ab54e80;
     if (v2 == 0) {
         v3 = NULL;
@@ -45,11 +45,11 @@ uint64_t class_146718d60::vf45()
             v3 = NULL;
         } else {
             v1 = (struct s_141a9b770_0 *)((uint64_t)v1 << 4);
-            v3 = *(ptr_u *)((void *)v1 + v7 + 8);
+            v3 = ((struct s_14007f130_32 *)(*(ptr_u *)(((char *)((void *)v1)) + v7 + 8)));
         }
     }
     if (*(uint8_t *)&local_18[8] == 1) {
-        v1 = (struct s_141a9b770_0 *)sub_1402c59f0(*(uint64_u *)local_18);
+        v1 = (struct s_141a9b770_0 *)sub_1402c59f0(((struct s_140007c20_0 *)(*(uint64_u *)local_18)));
     }
     if (v3 != NULL) {
         v3->f0x58_8 = v3->f0x58_8 | 0x40;

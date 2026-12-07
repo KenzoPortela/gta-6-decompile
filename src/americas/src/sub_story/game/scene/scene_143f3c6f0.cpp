@@ -10,16 +10,16 @@ void class_1465608c0::dtor()
     uint32_t v2;
     uint64_t v3, v4, v7, v8;
 
-    this->vt = (void *)&g_1465608c0;
+    this->vt = ((struct class_1465608c0_vtbl *)((void *)&g_1465608c0));
     v1 = (void *)this->f0x28_64;
     v2 = this->f0x24_32;
     if (v2 != 0) {
         v3 = (uint64_t)v2 << 4;
         v4 = 0;
         do {
-            v5 = v1 + v4;
-            *(uint32_u *)(v5 + 4) = 0;
-            v6 = v5 + 8;
+            v5 = ((char *)(v1)) + v4;
+            *(uint32_u *)(((char *)(v5)) + 4) = 0;
+            v6 = ((char *)(v5)) + 8;
             v7 = *(uint64_u *)v6;
             if (v7 != 0) {
                 sub_144d9c130(v7);
@@ -32,7 +32,7 @@ void class_1465608c0::dtor()
     }
     this->f0x24_32 = 0;
     if (v1 != NULL) {
-        sub_144d9c130(v1);
+        sub_144d9c130(((uint64_t)(v1)));
     }
     this->f0x20_32 = 0;
     this->f0x28_64 = 0;

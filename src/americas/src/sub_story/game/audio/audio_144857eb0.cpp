@@ -20,25 +20,25 @@ int8_t class_1461de490::vf14(void *a2)
     if (v1->f0x25_8 == 0) {
         return 0;
     }
-    v2 = a2 + 37;
-    v3 = a2 + 38;
+    v2 = ((char *)(a2)) + 37;
+    v3 = ((struct s_1400601e0_33 *)(((char *)(a2)) + 38));
     v4 = ((uint64_t)this & 0xffffffffffffff00) | *(uint8_t *)v2;
     v5 = 0;
     do {
         if ((uint8_t)v4 == 0) {
             v4 = 0;
         } else {
-            v6 = (void *)v1 + v5 * 13 + 38;
+            v6 = ((char *)((void *)v1)) + v5 * 13 + 38;
             v7 = v3;
             v8 = 0;
             do {
-                v9 = sub_144857f50(v6, v7);
+                v9 = sub_144857f50(((struct s_1400601e0_33 *)(v6)), v7);
                 if ((uint8_t)v9 != 0) {
                     return 1;
                 }
                 v4 = *(uint8_t *)v2;
                 v8 = v8 + 1;
-                v7 = (void *)v7 + 13;
+                v7 = ((struct s_1400601e0_33 *)(((char *)((void *)v7)) + 13));
             } while (v8 < v4);
             v1 = (struct s_144857eb0_32 *)this->f0x168_64;
         }

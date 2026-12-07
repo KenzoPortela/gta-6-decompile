@@ -10,12 +10,12 @@
 
 struct class_1466d0b10 *class_1466d0b10::deleting_dtor(uint32_t a2)
 {
-    this->vt = (void *)&g_1466d0b10;
-    sub_144fb0750(this->f0x58_64);
-    this->vt = (void *)&g_146209118;
-    sub_144faf870(this);
+    this->vt = ((struct class_1466d0b10_vtbl *)((void *)&g_1466d0b10));
+    sub_144fb0750(((void *)(this->f0x58_64)));
+    this->vt = ((struct class_1466d0b10_vtbl *)((void *)&g_146209118));
+    sub_144faf870(((struct class_146209118 *)(this)));
     if (a2 != 0) {
-        sub_1400bc0e0(this);
+        sub_1400bc0e0(((uint64_t)(this)));
     }
     return this;
 }

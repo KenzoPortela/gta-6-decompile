@@ -39,7 +39,7 @@ uint64_t sub_143e01ad0(uint64_t a1, void *a2)
     if (*(uint8_t *)v3 == 0) {
         v4 = 1;
     } else {
-        atoi(v3,   &v5);
+        ((uint64_t (*)(FD_ANYARGS))atoi)(v3,   &v5);
         v4 = (int32_t)v5;
     }
     sub_1400b8000(local_138, "%%.*I64%c", v2);

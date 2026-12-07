@@ -12,7 +12,7 @@ void class_1466cdac0::vf26(struct s_14033a450_0 *a2)
     uint8_t local_98[128];
 
     v1 = this->f0x20_f32;
-    v2 = *(uint128_t *)((void *)this + 16);
+    v2 = *(uint128_t *)(((char *)((void *)this)) + 16);
     v3 = this->f0x18_f32;
     v4 = (uint128_t)as_u32(v1 * 0.70710677f);
     v5 = v_shuffle32x4(v4, v4, 0, 0, 0, 0);

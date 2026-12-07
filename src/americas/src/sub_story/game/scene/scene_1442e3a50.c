@@ -90,7 +90,7 @@ float sub_1442e3a50(struct class_1465cc450 *a1, struct s_1442e3a50_1 *a2)
     if (v13 > -0.5f) {
         return 3.4028235e38f;
     }
-    sub_140d613d0(a2,   &v14);
+    ((struct s_140d613d0_16 * (*)(FD_ANYARGS))sub_140d613d0)(a2,   &v14);
     v15 = f32_fma(as_f32(as_u32(v13) & 0x7fffffff), v11->f0x18_f32, as_f32((uint32_t)v14) + 1.0f);
     local_d8 = *(uint128_t *)((void *)a2 + 112);
     sub_144dc3790(&local_d8, local_118);
@@ -117,7 +117,7 @@ float sub_1442e3a50(struct class_1465cc450 *a1, struct s_1442e3a50_1 *a2)
     v22 = local_128;
     local_12c = 0xff7fffff;
     local_c8 = v22;
-    sub_140e789c0(a2, &local_c8, &local_12c, (__clobbered_r9 & 0xffffffffffffff00) | 1, 0, 1,   &v23);
+    ((uint64_t (*)(FD_ANYARGS))sub_140e789c0)(a2, &local_c8, &local_12c, (__clobbered_r9 & 0xffffffffffffff00) | 1, 0, 1,   &v23);
     if (!(as_f32((uint32_t)v23) > 0.0f)) {
         return 3.4028235e38f;
     }

@@ -566,7 +566,7 @@ void sub_144ec9430(uint64_t a1)
                             if (v12 != 1) {
                                 v6 = 1;
                             } else {
-                                v14 = sub_145551a40(176);
+                                v14 = ((int32_t (*)(FD_ANYARGS))sub_145551a40)(176);
                                 v15 = v_shuffle32x4(v_fmul32x4(*(uint128_u *)(g_14a94bc90 + (int64_t)(int32_t)v14 * 1840) ^ u128(0x8000000080000000, 0x8000000080000000), *(uint128_u *)(v2 + 80)), 0, 0, 1, 2, 7);
                                 v16 = v_fadd32x4(v_shuffle32x4(v15, v15, 0, 2, 4, 6), v_shuffle32x4(v15, v15, 1, 3, 5, 7));
                                 v6 = as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v16, v16, 0, 2, 4, 6), v_shuffle32x4(v16, v16, 1, 3, 5, 7))) > 0.707f;

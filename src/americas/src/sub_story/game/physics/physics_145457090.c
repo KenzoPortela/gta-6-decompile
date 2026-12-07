@@ -47,15 +47,15 @@ L_1454570df:
     v4 = sub_1453808f0(0);
     sub_140a744f0(*(uint64_u *)&g_1491884f8);
     v5 = sub_1453808f0(0);
-    sub_14022ef60(0,   &v6);
+    ((void (*)(FD_ANYARGS))sub_14022ef60)(0,   &v6);
     v7 = (uint32_t)v6;
     *(uint128_t *)&g_14877def0 = v_shuffle32x4(v7, v7, 0, 0, 0, 0);
     sub_140a74480(0);
-    sub_14022ef60(1,   &v8);
+    ((void (*)(FD_ANYARGS))sub_14022ef60)(1,   &v8);
     v9 = (uint32_t)v8;
     *(uint128_t *)&g_14877df00 = v_shuffle32x4(v9, v9, 0, 0, 0, 0);
     sub_140a74480(1);
-    sub_14022ef60(2,   &v10);
+    ((void (*)(FD_ANYARGS))sub_14022ef60)(2,   &v10);
     v11 = (uint32_t)v10;
     *(uint128_t *)&g_14877df10 = v_shuffle32x4(v11, v11, 0, 0, 0, 0);
     sub_140a74480(2);

@@ -478,7 +478,7 @@ int32_t sub_143a79e30(struct s_143a79e30_0 *a1, void *a2)
                         v67 = (uint64_t)v57 - *(uint64_u *)(v64->f0x10_64 + ((uint32_t)v65 << 4));
                         v68 = (uint32_t)(v67 >> 2) * 0xba2e8ba3 + *(uint32_u *)(v64->f0x18_64 + ((uint64_t)v65 << 2));
                         v69 = *(uint32_u *)(v61->f0xe0_64 + 24);
-                        if ((uint8_t)sub_1454e8bd0((void *)v62 + 446, (uint8_t)v57->f0x8_32, v57->f0x18_32, v67 >> 2)   == 0) {
+                        if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_1454e8bd0)((void *)v62 + 446, (uint8_t)v57->f0x8_32, v57->f0x18_32, v67 >> 2)   == 0) {
                             v50 = *(ptr_u *)&local_688[96];
                         } else {
                             sub_144e9fea0(v61, v57, local_528);
@@ -612,7 +612,7 @@ int32_t sub_143a79e30(struct s_143a79e30_0 *a1, void *a2)
                                                     *(uint64_u *)&local_688[104] = v124;
                                                     v134 = v133->f0x4_32;
                                                     local_398 = v131;
-                                                    v135 = as_f32((uint32_t)sub_145548be0(*(uint64_u *)&local_688[88], v134, &local_398, 255));
+                                                    v135 = as_f32((uint32_t)((float (*)(FD_ANYARGS))sub_145548be0)(*(uint64_u *)&local_688[88], v134, &local_398, 255));
                                                     v95 = v95;
                                                     v66 = v66;
                                                     v69 = v69;
@@ -754,7 +754,7 @@ int32_t sub_143a79e30(struct s_143a79e30_0 *a1, void *a2)
                     v166 = (struct s_143a79e30_53 *)v61->f0x98_64;
                     v167 = v57->f0x24_8;
                     v168 = (uint64_t)v57 - *(uint64_u *)(v166->f0x10_64 + ((uint32_t)v167 << 4));
-                    sub_1450deea0(v61, (uint32_t)(v168 >> 2) * 0xba2e8ba3 + *(uint32_u *)(v166->f0x18_64 + ((uint64_t)v167 << 2)), local_528, v168 >> 2);
+                    ((int32_t (*)(FD_ANYARGS))sub_1450deea0)(v61, (uint32_t)(v168 >> 2) * 0xba2e8ba3 + *(uint32_u *)(v166->f0x18_64 + ((uint64_t)v167 << 2)), local_528, v168 >> 2);
                     v169 = v55 * v55;
                     if (v62->f0x170_f32 > v169) {
                         v62->f0x170_f32 = v169;

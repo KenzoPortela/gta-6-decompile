@@ -516,7 +516,7 @@ int32_t sub_144f9ccb0(struct s_144f9ccb0_0 *a1, struct s_144f9ccb0_1 *a2, void *
         if (v4 != (uint64_t)sub_144f9d4d0) {
             ((fn_t)v4)(local_1d8, sub_144f9d4d0);
         } else {
-            sub_144f9d4d0(local_1d8, 208);
+            ((uint128_t (*)(FD_ANYARGS))sub_144f9d4d0)(local_1d8, 208);
         }
         v18 = *(v256_t *)&g_146181040;
         v19 = concat256_128(__clobbered_ymm13h, xmm13);

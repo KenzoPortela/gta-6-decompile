@@ -41,7 +41,7 @@ int8_t sub_145307670(struct s_145307670_0 *a1, uint32_t a2)
         }
         v10 = v11;
     }
-    sub_144f16940(v8 + 4, &local_24, 255);
+    ((uint64_t (*)(FD_ANYARGS))sub_144f16940)(v8 + 4, &local_24, 255);
     if ((~local_24 & 0xfffffff) == 0) {
         return 0;
     }

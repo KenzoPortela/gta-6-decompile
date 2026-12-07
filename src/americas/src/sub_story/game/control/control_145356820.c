@@ -331,6 +331,6 @@ L_b13:
         a1->f0x18_64 = (uint64_t)v9;
         return 1;
     }
-    sub_1406559a0(a2, v22, local_48,   &v9);
+    ((void (*)(FD_ANYARGS))sub_1406559a0)(a2, v22, local_48,   &v9);
     return 1;
 }

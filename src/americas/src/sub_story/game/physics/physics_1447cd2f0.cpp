@@ -10,7 +10,7 @@ uint64_t class_14667b360::vf27(uint64_t a2, uint64_t a3)
     void *v2;
     uint64_t v3, v4;
 
-    v1 = *(ptr_u *)&g_14a9b33c0;
+    v1 = ((struct class_14651c7e0 *)(*(ptr_u *)&g_14a9b33c0));
     v2 = *(ptr_u *)(this->f0x70_64 + ((uint64_t)(uint16_t)a3 << 3));
     if (v2 == NULL) {
         return v1->vt->vf10__purecall(v1, a2, a3);

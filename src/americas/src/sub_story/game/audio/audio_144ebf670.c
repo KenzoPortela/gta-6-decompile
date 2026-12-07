@@ -41,7 +41,7 @@ uint128_t sub_144ebf670(struct s_144ebf670_0 *a1)
         if (v5 == NULL) {
             return 0;
         }
-        sub_144ec0fc0(sub_144f124c0(v5, 0),   &v6);
+        ((int8_t (*)(FD_ANYARGS))sub_144ec0fc0)(sub_144f124c0(v5, 0),   &v6);
         v7 = sub_14006bbf0(sub_14506c3d0(v1));
         v8 = as_f32((uint32_t)v6) + as_f32((uint32_t)v6);
         v9 = insert128(v6, as_u32(v8), 0, 32);

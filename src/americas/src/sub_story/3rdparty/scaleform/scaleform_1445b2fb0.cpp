@@ -17,7 +17,7 @@ void *class_146637640::vf64(void *a2, void *a3)
     VCALL(v1, 8)(v1, &local_28, 0.0);
     v2 = *(uint128_t *)a3;
     v3 = local_28;
-    local_48 = *(uint128_t *)(a3 + 16);
+    local_48 = *(uint128_t *)(((char *)(a3)) + 16);
     local_38 = v2;
     local_58 = v3;
     sub_145183200(&local_38, &local_48, a2, &local_58);

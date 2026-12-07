@@ -49,11 +49,11 @@ void sub_1456b0a70(void)
     *(ptr_u *)&g_14a9d60a0 = (void *)&g_1462eaec0;
     *(uint64_u *)&g_14a9d60c8 = 0;
     *(uint128_u *)&g_14a9d60e8 = 0;
-    sub_1451acce0(&g_14a9d60f8);
+    sub_1451acce0(((struct s_14012ea30_0 *)(&g_14a9d60f8)));
     *(uint32_u *)&g_14a9d6118 = 0;
     *(uint16_u *)&g_14a9d611c = 1;
     *(uint128_t *)&g_14a9d6120 = 0;
-    sub_1451acce0(&g_14a9d6130);
+    sub_1451acce0(((struct s_14012ea30_0 *)(&g_14a9d6130)));
     *(uint32_u *)&g_14a9d6150 = 0;
     *(uint16_u *)&g_14a9d6154 = 1;
     *(v256_u *)&g_14a9d6160 = v256(0, 0, 0, 0);
@@ -77,7 +77,7 @@ void sub_1456b0a70(void)
 
 void sub_1456b0b70(void)
 {
-    sub_144fc2180(0, "Eye Presets");
+    sub_144fc2180(0, ((void *)("Eye Presets")));
     ((struct class_1462eae00 *)((struct class_1462eae00 *)&g_14a9d7b18))->ctor();
     *(ptr_u *)&g_14a9d7b18 = (void *)&g_1462eade0;
     *(uint64_u *)&g_14a9d7b68 = 0;
@@ -95,10 +95,10 @@ void sub_1456b0b70(void)
 
 void sub_1456b0c00(void)
 {
-    sub_144fc2180(0, "Skin Tones");
+    sub_144fc2180(0, ((void *)("Skin Tones")));
     ((struct class_1462eae00 *)((struct class_1462eae00 *)&g_14a9d6180))->ctor();
     *(ptr_u *)&g_14a9d6180 = (void *)&g_1462eb130;
-    sub_1456b0ca0(&g_14a9d61a8);
+    sub_1456b0ca0(((struct s_140238170_38 *)(&g_14a9d61a8)));
     *(uint8_t *)&g_14a9d620f = 0;
     *(uint32_u *)&g_14a9d61d8 = 0;
     *(uint128_u *)&g_14a9d61c8 = 0;
@@ -106,8 +106,8 @@ void sub_1456b0c00(void)
     *(uint64_u *)&g_14a9d61ec = 0;
     *(uint128_u *)&g_14a9d61f7 = 0;
     *(uint64_u *)&g_14a9d6204 = 0;
-    sub_145810790(&g_14a9d6210);
-    sub_141922a40(&g_14a9d62d0);
+    sub_145810790(((struct s_145810790_0 *)(&g_14a9d6210)));
+    sub_141922a40(((struct s_141922410_0 *)(&g_14a9d62d0)));
     *(uint64_u *)&g_14a9d6328 = 0;
     return;
 }
@@ -123,7 +123,7 @@ struct s_1456b0ca0_0 *sub_1456b0ca0(struct s_1456b0ca0_0 *a1)
 
 void sub_1456b0cc0(void)
 {
-    sub_144fc2180(0, "Hair Bedding");
+    sub_144fc2180(0, ((void *)("Hair Bedding")));
     ((struct class_1462eae00 *)((struct class_1462eae00 *)&g_14a9d7660))->ctor();
     *(ptr_u *)&g_14a9d7660 = (void *)&g_1462eb110;
     *(uint64_u *)&g_14a9d7688 = 0;
@@ -164,7 +164,7 @@ void sub_1456b0cc0(void)
     *(uint64_u *)&g_14a9d79d8 = 0;
     *(uint32_u *)&g_14a9d79e0 = 0;
     *(uint8_t *)&g_14a9d79d0 = 1;
-    sub_141500f50(&g_14a9d79e8);
+    sub_141500f50(((struct s_141500f50_0 *)(&g_14a9d79e8)));
     *(uint64_u *)&g_14a9d7af0 = 127;
     *(uint64_u *)&g_14a9d7ae8 = 0xffffffff00000000;
     *(uint32_u *)&g_14a9d7af8 = 0;
@@ -176,7 +176,7 @@ void sub_1456b0cc0(void)
 
 void sub_1456b0e50(void)
 {
-    sub_141500f50(&g_14a9d7790);
+    sub_141500f50(((struct s_141500f50_0 *)(&g_14a9d7790)));
     *(uint32_u *)&g_14a9d7890 = 0;
     *(uint32_u *)&g_14a9d7898 = 0;
     *(uint64_u *)&g_14a9d78a0 = 0;
@@ -199,7 +199,7 @@ void sub_1456b0e50(void)
 
 void sub_1456b0ef0(void)
 {
-    sub_144fc2180(0, "Skin Layer Presets");
+    sub_144fc2180(0, ((void *)("Skin Layer Presets")));
     ((struct class_1462eae00 *)((struct class_1462eae00 *)&g_14a9d6340))->ctor();
     *(ptr_u *)&g_14a9d6340 = (void *)&g_1462eb0f0;
     *(uint8_t *)&g_14a9d6397 = 0;
@@ -207,14 +207,14 @@ void sub_1456b0ef0(void)
     *(uint32_u *)&g_14a9d6378 = 0;
     *(uint128_u *)&g_14a9d637f = 0;
     *(uint64_u *)&g_14a9d638c = 0;
-    sub_1402e3010(&g_14a9d6398);
-    sub_1402e3040(&g_14a9d6590);
+    sub_1402e3010(((struct s_1402e3010_0 *)(&g_14a9d6398)));
+    sub_1402e3040(((struct s_1402e3040_0 *)(&g_14a9d6590)));
     *(uint64_u *)&g_14a9d74d8 = 0;
     *(uint32_u *)&g_14a9d74e0 = 0;
     *(uint8_t *)&g_14a9d74d0 = 1;
     *(uint128_u *)&g_14a9d7508 = 0;
     *(uint64_u *)&g_14a9d7518 = 0xffffffff00000000;
-    sub_1415835a0(&g_14a9d74d0);
+    sub_1415835a0(((struct s_1415835a0_0 *)(&g_14a9d74d0)));
     *(uint64_u *)&g_14a9d7528 = 0;
     *(uint32_u *)&g_14a9d7530 = 0;
     *(uint64_u *)&g_14a9d7538 = 0;

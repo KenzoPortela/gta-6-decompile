@@ -7,7 +7,7 @@ void class_14634dea0::dtor()
 {
     void *v1;
 
-    this->vt = (void *)&g_14634dea0;
+    this->vt = ((struct class_14634dea0_vtbl *)((void *)&g_14634dea0));
     v1 = (void *)this->f0x20_64;
     if (v1 != NULL) {
         VCALL(v1, 0)(v1, 1);

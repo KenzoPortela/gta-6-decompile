@@ -110,7 +110,7 @@ void sub_1455202e0(struct s_1455202e0_0 *a1)
                                                 sub_140ec32a0(v12);
                                             } else {
                                                 local_b0 = v26->f0x0_64;
-                                                sub_140ec32a0(v12,   &v31);
+                                                ((uint128_t (*)(FD_ANYARGS))sub_140ec32a0)(v12,   &v31);
                                                 v32 = (void *)local_b0;
                                                 if (v32 != NULL) {
                                                     v33 = *(uint128_u *)(v32 + (uint64_t)v28 * 52);

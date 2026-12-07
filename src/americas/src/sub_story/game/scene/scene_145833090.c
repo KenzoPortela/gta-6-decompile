@@ -399,7 +399,7 @@ uint64_t sub_145833620(struct class_1463c9130 *a1, struct s_143093480_0 *a2)
     v1 = (struct s_145833620_33 *)sub_1430b8850(a1);
     if (v1 != NULL) {
         if ((v1->f0x8_8 & 1) != 0) {
-            sub_143093480(a2, v2, v1, 1, 0,   &v1);
+            ((void (*)(FD_ANYARGS))sub_143093480)(a2, v2, v1, 1, 0,   &v1);
             v5 = 4;
             if ((uint8_t)(uint64_t)v1 == 0) {
                 a1->f0x504_8 = a1->f0x504_8 | v5;

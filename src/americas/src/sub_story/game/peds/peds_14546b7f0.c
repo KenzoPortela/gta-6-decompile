@@ -23,7 +23,7 @@ void sub_14546b7f0(struct s_14546b7f0_0 *a1, float a2)
         if (1e-6f > f32_max_x86(as_f32(as_u32(v5) ^ 0x80000000), v5)) goto continue_b2;
         v6 = ~(uint128_t)(uint32_t)-(int32_t)(v5 < a2) & (uint128_t)as_u32(v5 - a2);
         v3->f0x0_32 = v6;
-        sub_140592410(v3->f0xa_8 != 0 ? (uint64_t)v2 : (uint64_t)v1, v6,   &v7);
+        ((__regs_t (*)(FD_ANYARGS))sub_140592410)(v3->f0xa_8 != 0 ? (uint64_t)v2 : (uint64_t)v1, v6,   &v7);
         if (v3->f0xa_8 != 0) {
             v7 = insert128(0x3f800000, as_u32(1.0f - as_f32((uint32_t)v7)), 0, 32);
         }

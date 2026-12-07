@@ -13,5 +13,5 @@ uint64_t class_146709ed0::vf44()
     if (*(uint8_t *)(this->f0x8_64 + 64) == 1) {
         this->f0x80_32 = v1 | 0x28;
     }
-    return sub_140c92be0(this, 1);
+    return sub_140c92be0(((struct class_146707380 *)(this)), 1);
 }

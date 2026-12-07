@@ -51,11 +51,11 @@ float class_14646d6d0::vf49(struct s_1407be330_33 *a2, struct s_14001b8c0_0 *a3)
     if (v8 != (uint64_t)class_14646d6d0__vf48) {
         v9 = ((uint32_t (*)(FD_ANYARGS))((fn_t)v8))(this, v2, class_14646d6d0__vf48);
     } else {
-        v9 = (uint32_t)class_14646d6d0__vf48(this, 224);
+        v9 = (uint32_t)((float (*)(FD_ANYARGS))class_14646d6d0__vf48)(this, 224);
     }
     *(uint128_t *)a2 = v_fmul32x4(v_shuffle32x4((uint128_t)v9, (uint128_t)v9, 0, 0, 0, 0), *(uint128_u *)a2);
     *(uint64_u *)a3 = 0xbf800000bf800000;
-    *(uint64_u *)((void *)a3 + 8) = 0xbf800000bf800000;
+    *(uint64_u *)(((char *)((void *)a3)) + 8) = 0xbf800000bf800000;
     if (v3 == 1) {
         v10 = 20.0f;
     } else {

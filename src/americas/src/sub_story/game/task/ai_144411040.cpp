@@ -12,7 +12,7 @@ int8_t class_14660df10::vf4(struct s_140096f50_37 *a2)
 
     v1 = (void *)a2->f0x98_64;
     if (v1 != NULL) {
-        v2 = (void *)sub_14055a9a0(v1 + 8);
+        v2 = (void *)sub_14055a9a0(((struct s_14055a920_0 *)(((char *)(v1)) + 8)));
         if (v2 != NULL) {
             if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 0))(v2, 11)   != 0) {
                 v3 = VCALL(v2, 34)(v2);

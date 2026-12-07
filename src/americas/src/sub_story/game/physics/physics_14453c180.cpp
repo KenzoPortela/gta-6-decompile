@@ -6,6 +6,6 @@
 uint128_t class_14662deb0::vf1()
 {
     this->f0x98_64 = 0;
-    *(uint128_u *)((void *)this + 136) = 0;
+    *(uint128_u *)(((char *)((void *)this)) + 136) = 0;
     return 0;
 }

@@ -11,10 +11,10 @@ float sub_1456ea510(uint32_t a1)
     float v2, v4;
 
     if ((uint8_t)sub_144e238f0(a1) == 0) {
-        sub_1424a6e40(a1,   &v1);
+        ((void (*)(FD_ANYARGS))sub_1424a6e40)(a1,   &v1);
         v2 = as_f32((uint32_t)v1);
     } else {
-        sub_1456ea560(a1,   &v3);
+        ((void (*)(FD_ANYARGS))sub_1456ea560)(a1,   &v3);
         v2 = as_f32((uint32_t)v3);
     }
     v4 = *(float_u *)&g_14a943d44;

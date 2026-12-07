@@ -91,7 +91,7 @@ void sub_1457c17b0(struct s_1457c17b0_0 *a1, uint32_t a2, uint32_t a3)
     if (!((v4 >> (a3 & 0x1f)) & 1)) {
         v5 = (struct s_1457c17b0_32 *)a1->f0x28_64;
         v6 = v2 + ((uint64_t)a3 << 2) + 408;
-        sub_14107ff30(v5->f0x230_64, *(uint64_u *)(v5->f0x2f8_64 + 8), *(uint32_u *)v6,   &v7);
+        ((uint64_t (*)(FD_ANYARGS))sub_14107ff30)(v5->f0x230_64, *(uint64_u *)(v5->f0x2f8_64 + 8), *(uint32_u *)v6,   &v7);
         v8 = (struct s_1457c17b0_32 *)a1->f0x28_64;
         v9 = f32_max_x86(as_f32((uint32_t)v7) + -3.4028235e38f, 0.0f);
         sub_140fb3210(v8->f0x230_64, *(uint64_u *)(v8->f0x2f8_64 + 8), *(uint32_u *)v6, insert128(v7, as_u32(v9), 0, 32));

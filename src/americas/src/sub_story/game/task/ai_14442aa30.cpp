@@ -68,7 +68,7 @@ int32_t class_1466018b0::vf4(struct s_14004dc20_0 *a2)
             v7 = ((uint64_t)v10 & 0xffffffffffffff00) | (uint8_t)((uint32_t)sub_144dc06c0(v10) > v13);
         }
     }
-    v14 = sub_1450e52e0(v3 + 16, 208);
+    v14 = sub_1450e52e0(((void *)(v3 + 16)), 208);
     if ((uint32_t)v14 == 0) {
         v15 = 1;
     } else {

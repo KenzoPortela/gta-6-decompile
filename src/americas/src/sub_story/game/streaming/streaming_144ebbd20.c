@@ -52,7 +52,7 @@ void sub_144ebbd20(struct s_144ebbd20_0 *a1)
         if (v12 != (uint64_t)class_1462e68f0__vf67) {
             v13 = ((fn_t)v12)(v3, local_38);
         } else {
-            class_1462e68f0__vf67((struct class_1462e68f0 *)v3, local_38,   &v13);
+            ((uint64_t (*)(FD_ANYARGS))class_1462e68f0__vf67)((struct class_1462e68f0 *)v3, local_38,   &v13);
         }
         v14 = *(uint32_u *)local_38;
         local_28 = *(uint64_u *)&local_38[4];

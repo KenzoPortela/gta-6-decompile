@@ -37,15 +37,15 @@ int32_t class_146613670::vf4(struct s_14004dc20_0 *a2)
     v8 = v4 >> 7;
     for (;;) {
         v9 = v8 & v6;
-        v10 = v5 + (uint64_t)v9 * 1552;
+        v10 = ((char *)(v5)) + (uint64_t)v9 * 1552;
         v11 = *(uint128_t *)v10;
         v12 = movemask8x16(v_eq8x16(v11, v_shuffle8x16(v7, v7, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
         if (v12 != 0) {
-            v13 = v10 + 16;
+            v13 = ((char *)(v10)) + 16;
             v14 = (uint16_t)v12;
             do {
                 v15 = ctz32(v14);
-                if (*(uint32_u *)(v13 + v15 * 96) != v4) goto continue_14440517c;
+                if (*(uint32_u *)(((char *)(v13)) + v15 * 96) != v4) goto continue_14440517c;
                 v16 = (v9 << 4) | v15;
                 if (v16 == -1) {
                     return 0;
@@ -60,7 +60,7 @@ int32_t class_146613670::vf4(struct s_14004dc20_0 *a2)
                 v21 = *(uint32_u *)&g_14abbef40 - (uint32_t)f32_to_i64_trunc(this->f0x18_f32 * 1000.0f);
                 v22 = 0;
                 for (;;) {
-                    v23 = sub_144e3f230(*(uint32_u *)(v19 + v22), v21);
+                    v23 = sub_144e3f230(*(uint32_u *)(((char *)(v19)) + v22), v21);
                     if ((uint8_t)v23 != 0) {
                         return v23;
                     }

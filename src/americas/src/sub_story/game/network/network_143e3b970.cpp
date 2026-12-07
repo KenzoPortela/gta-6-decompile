@@ -8,6 +8,8 @@
 #include "americas/src/sub_story/game/animation/animation_141c47940.h"
 #include "americas/src/sub_story/game/frontend/frontend_14239abd0.h"
 #include "americas/src/sub_story/game/network/network_144d9a260.h"
+uint64_t g_146c5845c(FD_ANYARGS);
+uint64_t g_146c5846c(FD_ANYARGS);
 
 uint64_t sub_143e3b970(uint64_t a1, uint32_t a2)
 {
@@ -42,7 +44,7 @@ struct class_1465560e8 *sub_143e3ba10(void)
 {
     struct class_1465560e8 *v1;
 
-    v1 = (struct class_1465560e8 *)sub_144d9c160(32, 8);
+    v1 = (struct class_1465560e8 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(32, 8);
     if (v1 != NULL) {
         ((struct class_1465560e8 *)(v1))->ctor();
     }

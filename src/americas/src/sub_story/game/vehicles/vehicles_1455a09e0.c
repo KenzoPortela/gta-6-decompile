@@ -39,7 +39,7 @@ void sub_1455a09e0(void)
         v7 = exp2f(v5 * 0.1660964f);
         v8 = exp2f(v6 * 0.1660964f);
         if ((v4 & 6) == 4) {
-            sub_1448480d0(  &v9);
+            ((void (*)(FD_ANYARGS))sub_1448480d0)(  &v9);
         } else {
             v9 = 0x3f800000;
         }

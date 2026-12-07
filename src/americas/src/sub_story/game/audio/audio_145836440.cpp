@@ -39,11 +39,11 @@ void sub_145836440(struct class_1461e06a0 *a1, uint8_t a2)
     a1->f0x12300_32 = v1;
     *(v256_u *)local_38 = v256(0, 0, 0, 0);
     *(uint64_u *)&local_38[29] = 0;
-    sub_140b69420((void *)a1 + 0x12698, 0x20000, 1, 3, local_38, 1, 1);
+    sub_140b69420(((struct class_1461e0350 *)(((char *)((void *)a1)) + 0x12698)), 0x20000, 1, 3, ((uint64_t)(local_38)), 1, 1);
     a1->f0x8_32 = 0xffffffff;
     a1->f0x126e1_8 = a2 ^ 1;
     a1->f0x1275c_32 = (uint32_t)sub_141760ed0();
-    sub_145836520((void *)a1 + 0x12210);
+    sub_145836520(((char *)((void *)a1)) + 0x12210);
     return;
 }
 
@@ -55,9 +55,9 @@ void sub_145836520(void *a1)
 
     v1 = concat256_128(ymm0h, xmm0);
     v2 = v_eq32x8(v1, v1);
-    *(v256_u *)(a1 + 96) = v2;
-    *(v256_u *)(a1 + 64) = v2;
-    *(v256_u *)(a1 + 32) = v2;
+    *(v256_u *)(((char *)(a1)) + 96) = v2;
+    *(v256_u *)(((char *)(a1)) + 64) = v2;
+    *(v256_u *)(((char *)(a1)) + 32) = v2;
     *(v256_u *)a1 = v2;
     return;
 }
@@ -66,10 +66,10 @@ void class_1461e0480::sub_145836540(uint8_t a2)
 {
     this->f0xc_8 = 0;
     this->f0x12295_8 = a2;
-    sub_1458365b0((void *)this + 0x121b0, *(uint32_u *)&g_14a943964);
+    sub_1458365b0(((struct s_1424751f0_0 *)(((char *)((void *)this)) + 0x121b0)), *(uint32_u *)&g_14a943964);
     this->f0x12290_32 = 0;
     this->f0x12208_32 = 0;
-    *(uint128_u *)((void *)this + 0x121f8) = 0;
+    *(uint128_u *)(((char *)((void *)this)) + 0x121f8) = 0;
     this->f0x12290_8 = (uint8_t)sub_1458365a0(a2);
     this->f0x12294_8 = 0;
     return;

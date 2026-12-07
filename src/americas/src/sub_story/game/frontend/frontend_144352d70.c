@@ -7,7 +7,7 @@ struct s_144352e40_0 *sub_144352d70(void)
 {
     struct s_144352e40_0 *v1;
 
-    v1 = (struct s_144352e40_0 *)sub_144d9c160(56, 8);
+    v1 = (struct s_144352e40_0 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(56, 8);
     if (v1 != NULL) {
         sub_144352e40(v1);
     }
@@ -39,7 +39,7 @@ void sub_144352dc0(struct s_144352dc0_0 *a1)
         do {
             v4 = *(uint64_u *)(a1->f0x10_64 + v3 + 8);
             if (v4 != 0) {
-                sub_144d9c130(v4, 16);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v4, 16);
             }
             v3 = v3 + 16;
         } while (v2 != v3);

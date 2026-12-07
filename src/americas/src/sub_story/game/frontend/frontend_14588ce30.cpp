@@ -32,7 +32,7 @@ uint64_t class_14651a0e0::vf65(uint64_t a2)
         }
         return VCALL(v3, 65)(v3);
     }
-    v4 = *(ptr_u *)&g_14a02ceb0;
+    v4 = ((struct s_140001440_34 *)(*(ptr_u *)&g_14a02ceb0));
     v5 = v2 & 0x1ffff;
     v6 = *(uint32_u *)(v4->f0x28_64 + ((uint64_t)v5 << 2));
     if ((v2 ^ v6) > 0x1ffff) {
@@ -57,7 +57,7 @@ uint64_t class_14651a0e0::vf65(uint64_t a2)
         return VCALL(v3, 65)(v3);
     }
     v8 = (void *)v4->f0x0_64;
-    if (v8 != NULL && *(uint8_t *)(v8 + v5 * v4->f0x8_32 + 98) == 1) {
+    if (v8 != NULL && *(uint8_t *)(((char *)(v8)) + v5 * v4->f0x8_32 + 98) == 1) {
         v9 = (struct s_140fd8df0_0 *)sub_1438ad170(this);
         if (v9 == NULL) goto L_14588cf04;
         return sub_140fd8df0(v9, a2);

@@ -459,7 +459,7 @@ int32_t sub_1450b4c90(void *a1, void *a2, struct s_1450b4c90_2 *a3, uint64_t a4)
     v77 = v74->f0x1f_8 & 0xfc;
     v74->f0x1f_8 = (uint8_t)(v75 << 1) | v77;
     *(uint8_t *)&local_27b0[1131] = 1;
-    v74->f0x8_64 = sub_1452b3730(v76, v77);
+    v74->f0x8_64 = ((uint64_t (*)(FD_ANYARGS))sub_1452b3730)(v76, v77);
     v78 = *(ptr_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3));
     v79 = v78->f0x8_8;
     if (v79 == 0) {

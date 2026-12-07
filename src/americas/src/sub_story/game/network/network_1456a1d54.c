@@ -19,7 +19,7 @@ int32_t sub_1456a1d54(void)
     uint8_t local_18;
 
     if ((uint8_t)sub_1455dd690(1) == 0) {
-        sub_1455e9bcc(7);
+        ((void (*)(FD_ANYARGS))sub_1455e9bcc)(7);
     } else {
         v1 = 0;
         local_18 = 0;
@@ -52,8 +52,8 @@ int32_t sub_1456a1d54(void)
                 }
             }
             sub_1455e9b14();
-            _get_narrow_winmain_command_line(  &v6);
-            rbx = (uint32_t)sub_145a91bd0(0x140000000, 0, v6);
+            ((uint64_t (*)(FD_ANYARGS))_get_narrow_winmain_command_line)(  &v6);
+            rbx = (uint32_t)((int32_t (*)(FD_ANYARGS))sub_145a91bd0)(0x140000000, 0, v6);
             if ((uint8_t)__scrt_is_managed_app() == 0) {
                 exit((uint32_t)rbx);
             }
@@ -65,7 +65,7 @@ int32_t sub_1456a1d54(void)
         }
         rbx = (rbx & 0xffffffffffffff00) | (uint8_t)v2;
     }
-    sub_1455e9bcc(7);
+    ((void (*)(FD_ANYARGS))sub_1455e9bcc)(7);
     exit((uint32_t)rbx);
 }
 

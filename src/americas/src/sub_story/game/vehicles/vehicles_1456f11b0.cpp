@@ -15,11 +15,11 @@ void class_146336820::vf8(struct s_140b56050_1 *a2)
     uint8_t local_230[16];
     uint8_t local_220[512];
 
-    v1 = *(ptr_u *)&g_149e48c28;
+    v1 = ((struct s_140252dd0_32 *)(*(ptr_u *)&g_149e48c28));
     *(ptr_u *)&local_230[8] = local_220;
     *(uint64_u *)local_230 = 64;
-    sub_140b56050(v1, a2, local_230);
-    sub_141d54d50(local_260, a2);
+    sub_140b56050(v1, a2, ((struct s_140003fc0_0 *)(local_230)));
+    sub_141d54d50(((struct s_1403dd990_0 *)(local_260)), ((struct s_141d54d50_1 *)(a2)));
     if (*(uint32_u *)&local_230[4] != 0) {
         v2 = 0;
         do {

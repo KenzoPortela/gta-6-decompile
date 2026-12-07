@@ -24,7 +24,7 @@ __regs_t sub_144534c20(struct s_144534c20_0 *a1)
     struct s_144534c90_0 *rax;
 
     if (a1 != NULL) {
-        rax = (struct s_144534c90_0 *)sub_144534c60(sub_14506c3d0(a1->f0x9c_32),   &xmm0);
+        rax = (struct s_144534c90_0 *)((uint64_t (*)(FD_ANYARGS))sub_144534c60)(sub_14506c3d0(a1->f0x9c_32),   &xmm0);
         if (rax != NULL) {
             return __tailcall(sub_144534c90(rax));
         }

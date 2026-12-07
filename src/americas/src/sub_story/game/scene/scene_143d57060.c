@@ -58,7 +58,7 @@ void sub_143d57060(struct s_143d57060_0 *a1, float a2, uint64_t a3, uint64_t a4,
     local_160 = v1;
     v3 = (struct s_143d57060_32 *)sub_144db7a10(v2);
     v4 = (struct s_143d57060_33 *)sub_144db7b80(v2);
-    sub_14033c480(v3->f0x8_64,   &v5);
+    ((void (*)(FD_ANYARGS))sub_14033c480)(v3->f0x8_64,   &v5);
     v6 = *(uint64_u *)(*(uint64_u *)&g_14abbf348 + 40) + ((uint32_t)(uint16_t)a4 << 4);
     if (*(uint16_u *)(v6 + 8) != (uint16_t)(a4 >> 16)) {
         local_168 = 0;

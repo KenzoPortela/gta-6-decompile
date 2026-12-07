@@ -145,7 +145,7 @@ void *sub_144edb2c0(struct s_144edb2c0_0 *a1, void *a2, void *a3)
     }
     v6 = v4 < 0;
     if (v1 != NULL && (v6 | v5) != 0) {
-        return sub_144edb360(a2, v1, v2, a3);
+        return ((uint64_t (*)(FD_ANYARGS))sub_144edb360)(a2, v1, v2, a3);
     }
     if (a3 != NULL) {
         *(uint64_u *)a3 = 0;

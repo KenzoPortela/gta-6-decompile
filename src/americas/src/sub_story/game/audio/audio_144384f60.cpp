@@ -15,7 +15,7 @@ uint64_t class_1465e9810::vf28(void *a2, struct s_1400f5270_32 *a3)
     uint128_t local_58;
     uint8_t local_48[32];
 
-    v1 = sub_144e46d50(a3);
+    v1 = ((uint64_t)(sub_144e46d50(a3)));
     v2 = *(uint128_t *)a2;
     v3 = sub_144e47a20(this, local_48, *(uint32_u *)v1);
     v4 = v_fsub32x4(v2, *(uint128_u *)&local_48[16]);

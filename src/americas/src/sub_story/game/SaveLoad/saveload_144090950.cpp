@@ -52,15 +52,15 @@ struct s_1402a6b50_0 *class_1465a3b20::vf1()
             memcpy(v11, v7, v13);
             v14 = (v12 << 3) + (v12 << 4);
             do {
-                v15 = v11 + v13;
+                v15 = ((char *)(v11)) + v13;
                 if (v15 != NULL) {
                     *(uint128_u *)v15 = 0;
-                    *(uint8_t *)(v15 + 16) = 0;
+                    *(uint8_t *)(((char *)(v15)) + 16) = 0;
                 }
                 v13 = v13 + 24;
             } while (v14 != v13);
             if (v7 != NULL) {
-                sub_144d9c130(v7);
+                sub_144d9c130(((uint64_t)(v7)));
             }
             *(uint32_u *)&g_149e4ff14 = v10;
             *(ptr_u *)&g_149e4ff08 = v11;
@@ -68,25 +68,25 @@ struct s_1402a6b50_0 *class_1465a3b20::vf1()
             v7 = v11;
         }
         *(uint32_u *)&g_149e4ff10 = v9 + 1;
-        v16 = v7 + (uint64_t)(uint32_t)v9 * 24;
+        v16 = ((char *)(v7)) + (uint64_t)(uint32_t)v9 * 24;
         *(ptr_u *)v16 = v2;
-        *(uint64_u *)(v16 + 8) = v8;
-        *(uint8_t *)(v16 + 16) = 1;
-        *(uint32_u *)(v16 + 17) = v1;
-        *(uint32_u *)(v16 + 20) = (uint32_t)(v1 >> 24);
-        sub_144ec6670((uint8_t)v1, (uint8_t)(uint32_t)(v1 >> 24));
+        *(uint64_u *)(((char *)(v16)) + 8) = v8;
+        *(uint8_t *)(((char *)(v16)) + 16) = 1;
+        *(uint32_u *)(((char *)(v16)) + 17) = v1;
+        *(uint32_u *)(((char *)(v16)) + 20) = (uint32_t)(v1 >> 24);
+        ((uint64_t (*)(FD_ANYARGS))sub_144ec6670)((uint8_t)v1, (uint8_t)(uint32_t)(v1 >> 24));
         *(uint64_u *)&g_149e4ff20 = *(uint64_u *)&g_149e4ff20 + v8;
     }
     sub_144090b00(v2);
     v17 = self->f0x8_64;
-    sub_144fc2180(0, (int8_t)self->f0x17_8 < 0 ? (uint64_t)&self->f0x8_64 : (v17 != 0 ? v17 : (uint64_t)&g_14678d1bb),   &v18);
+    ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, (int8_t)self->f0x17_8 < 0 ? (uint64_t)&self->f0x8_64 : (v17 != 0 ? v17 : (uint64_t)&g_14678d1bb),   &v18);
     sub_1404610e0(v2, (uint32_t)v18);
     return v2;
 }
 
 struct class_14659e650 *class_1465a3b20__vf2(void)
 {
-    return *(ptr_u *)&g_146cac270;
+    return ((struct class_14659e650 *)(*(ptr_u *)&g_146cac270));
 }
 
 void sub_144090b00(struct s_144090b10_0 *a1)

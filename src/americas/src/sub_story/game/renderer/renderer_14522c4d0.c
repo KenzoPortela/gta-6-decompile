@@ -242,7 +242,7 @@ uint64_t sub_14522cea0(float a1, uint32_t a2, uint128_t a3, struct s_14522cea0_3
     uint64_t v2;
     void *v3;
 
-    v1 = sub_14522cf00(a2, a3,   &v2);
+    v1 = ((float (*)(FD_ANYARGS))sub_14522cf00)(a2, a3,   &v2);
     v3 = (void *)a4 + 16;
     v4 = (uint128_t)as_u32(a4->f0x18_f32 - as_f32((uint32_t)v1) * a1);
     *(uint128_t *)v3 = v_shuffle32x4(*(uint128_t *)v3, v_shuffle32x4(v4, v4, 0, 0, 0, 0), 0, 1, 6, 3);

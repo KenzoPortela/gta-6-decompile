@@ -151,7 +151,7 @@ void sub_145334d40(struct s_145334d40_0 *a1, struct s_145334d40_1 *a2, float a3,
                     if (a2->f0xfa_8 != 1) {
                         v39 = 0;
                     } else {
-                        sub_140602820(a2, v36,   &v39);
+                        ((__regs_t (*)(FD_ANYARGS))sub_140602820)(a2, v36,   &v39);
                     }
                     v38 = 0.0f > a3;
                     if (0.0f > a3 && as_f32((uint32_t)v39) >= as_f32((uint32_t)v36)) {

@@ -18,18 +18,18 @@ void class_1467236a0::sub_144cd5690(uint32_t a2, struct s_140015390_0 *a3, float
 
     v1 = (struct s_140acbb80_1 *)a5;
     v2 = a6;
-    v3 = sub_145028490(this->f0x4a8_64);
+    v3 = sub_145028490(((struct s_14016dc20_32 *)(this->f0x4a8_64)));
     if (!(a4 > 0.0f)) {
         if ((uint8_t)v3 == 0) {
             return;
         }
-        sub_1453589d0((void *)this + 1192); return;
+        sub_1453589d0(((char *)((void *)this)) + 1192); return;
     }
     if ((uint8_t)v3 == 0) {
-        this->sub_140fcf090((void *)this + 1192, 1);
+        this->sub_140fcf090(((char *)((void *)this)) + 1192, 1);
     } else if (v2 == 0) {
-        sub_1450283f0((void *)this + 1192, a3, a2); return;
+        sub_1450283f0(((char *)((void *)this)) + 1192, a3, a2); return;
     }
-    sub_140acbb80((void *)this + 1192, v1);
-    sub_1450283f0((void *)this + 1192, a3, a2); return;
+    sub_140acbb80(((char *)((void *)this)) + 1192, v1);
+    sub_1450283f0(((char *)((void *)this)) + 1192, a3, a2); return;
 }

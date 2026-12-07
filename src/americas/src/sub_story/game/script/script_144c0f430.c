@@ -10,5 +10,5 @@
 uint64_t sub_144c0f430(uint32_t a1)
 {
     *(uint64_u *)&g_14aad3d00 = sub_141ade3c0();
-    return sub_14485cbf0(a1 < 16 ? ((uint64_t)a1 << 7) + (uint64_t)g_14aa52808 : (uint64_t)&g_14aa4d4f0);
+    return ((uint64_t (*)(FD_ANYARGS))sub_14485cbf0)(a1 < 16 ? ((uint64_t)a1 << 7) + (uint64_t)g_14aa52808 : (uint64_t)&g_14aa4d4f0);
 }

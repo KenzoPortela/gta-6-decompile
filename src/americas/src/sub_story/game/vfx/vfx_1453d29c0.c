@@ -66,11 +66,11 @@ void sub_1453d29c0(void)
         v17 = v15 - v8 / 48 * 48 + 47;
         v18 = v15 - v7 / 48 * 48 + 48;
         v19 = v15 - v9 / 48 * 48 + 49;
-        sub_1451d8780(4, v17, 171,   &v20);
-        sub_1451d8780(4, v18, 171,   &v21);
-        sub_1451d8780(4, v19, 171,   &v22);
-        sub_1451d8780(3, v16, 171,   &v23);
-        v24 = sub_144d9ff70(&g_14aac1730, v20, 171);
+        ((void (*)(FD_ANYARGS))sub_1451d8780)(4, v17, 171,   &v20);
+        ((void (*)(FD_ANYARGS))sub_1451d8780)(4, v18, 171,   &v21);
+        ((void (*)(FD_ANYARGS))sub_1451d8780)(4, v19, 171,   &v22);
+        ((void (*)(FD_ANYARGS))sub_1451d8780)(3, v16, 171,   &v23);
+        v24 = ((uint128_t (*)(FD_ANYARGS))sub_144d9ff70)(&g_14aac1730, v20, 171);
         v25 = sub_144d9ff70(&g_14aac1730, v21);
         v26 = as_f32((uint32_t)v24) + as_f32((uint32_t)v25);
         v27 = sub_144d9ff70(&g_14aac1730, v22);

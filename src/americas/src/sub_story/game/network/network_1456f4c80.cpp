@@ -21,7 +21,7 @@ struct class_1465b46d0 *class_1465b46d0::vf0(uint32_t a2)
 
     ((struct class_1465b46c0 *)((struct class_1465b46c0 *)this))->ctor();
     if (a2 != 0) {
-        v1 = *(ptr_u *)&g_1499ff440;
+        v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_1499ff440));
         sub_14551cc70(v1, this);
         if (v1->f0x18_64 != 0) {
             sub_140189080(v1, this);
@@ -35,7 +35,7 @@ uint128_t class_1466d3c90::vf13(void *a2, void *a3)
     struct class_1466d3c90 *self = this;
     uint128_t v1, v2, v3, v4, v5, v6, v7, v8;
 
-    *(uint128_t *)a2 = *(uint128_t *)((void *)self + 176);
+    *(uint128_t *)a2 = *(uint128_t *)(((char *)((void *)self)) + 176);
     v1 = *(uint128_t *)&self->f0xc0_32;
     v2 = self->f0xc4_32;
     v3 = self->f0xc0_32;
@@ -55,7 +55,7 @@ uint64_t sub_1456f4d50(struct s_1456f4e30_0 *a1)
     v1 = (struct class_1465b46d8 *)sub_140bafeb0();
     v1->f0x8_64 = 0x1ffff00000002;
     v1->f0x10_8 = 0;
-    v1->vt = (void *)&g_1465b46d8;
+    v1->vt = ((struct class_1465b46d8_vtbl *)((void *)&g_1465b46d8));
     v1->f0x18_16 = 0;
     if ((uint8_t)sub_1456f4e30(a1, v1) == 0) {
         v1->vt->vf0(v1, 1);
@@ -70,15 +70,15 @@ void class_1465b46c0::ctor()
     struct s_1450cb0e0_0 *v2;
     struct s_1452e2b10_0 *v3;
 
-    this->vt = (void *)&g_1465b46c0;
+    this->vt = ((struct class_1465b46c0_vtbl *)((void *)&g_1465b46c0));
     v1 = (struct s_1450cb0e0_0 *)this->f0x148_64;
     if (v1 != NULL) {
-        sub_1450cb0e0(v1, (void *)this + 328);
+        sub_1450cb0e0(v1, ((char *)((void *)this)) + 328);
     }
     this->f0x148_64 = 0;
     v2 = (struct s_1450cb0e0_0 *)this->f0x140_64;
     if (v2 != NULL) {
-        sub_1450cb0e0(v2, (void *)this + 320);
+        sub_1450cb0e0(v2, ((char *)((void *)this)) + 320);
     }
     this->f0x140_64 = 0;
     v3 = (struct s_1452e2b10_0 *)this->f0x18_64;
@@ -104,7 +104,7 @@ int8_t sub_1456f4e30(struct s_1456f4e30_0 *a1, struct class_1465b46d8 *a2)
     }
     v1 = a1->f0x28_32;
     if (v1 != 0x1ffff) {
-        v2 = *(ptr_u *)&g_14ab7f648;
+        v2 = ((struct s_140001440_34 *)(*(ptr_u *)&g_14ab7f648));
         v3 = v1 & 0x1ffff;
         v4 = *(uint32_u *)(v2->f0x28_64 + ((uint64_t)v3 << 2));
         if ((v1 ^ v4) > 0x1ffff) {
@@ -120,7 +120,7 @@ int8_t sub_1456f4e30(struct s_1456f4e30_0 *a1, struct class_1465b46d8 *a2)
     } else {
         v5 = NULL;
     }
-    sub_140bac760(a2, v5);
+    sub_140bac760(((struct s_140bac760_0 *)(a2)), v5);
     v7 = a1->f0x2c_16;
     a2->f0x18_16 = v7;
     a1->f0x20_8 = 0;

@@ -162,7 +162,7 @@ void sub_144f5dc60(void)
         v8 = 0xfffffffd;
         v9 = *(uint8_t *)(*(uint64_u *)(v10 + (v11 << 3)) + 8);
     } else {
-        v12 = sub_144f5de40(32);
+        v12 = ((int8_t (*)(FD_ANYARGS))sub_144f5de40)(32);
         v9 = *(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8);
         if ((uint8_t)v12 == 0) goto L_b5;
         v8 = 0xffffffef;

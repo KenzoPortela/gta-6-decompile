@@ -22,9 +22,9 @@ uint64_t class_1466335c0::vf7(void *a2, struct s_140724e30_0 *a3, void *a4)
     uint8_t local_98[32];
     uint8_t local_78[32];
 
-    v1 = *(ptr_u *)a4;
-    sub_1413367a0(a3, 0, local_78);
-    sub_1413367a0(v1, 0, local_98);
+    v1 = ((struct s_140724e30_0 *)(*(ptr_u *)a4));
+    sub_1413367a0(a3, 0, ((struct s_1413367a0_2 *)(local_78)));
+    sub_1413367a0(v1, 0, ((struct s_1413367a0_2 *)(local_98)));
     *(uint128_t *)local_118 = 0;
     v2 = this->vt->vf9(this, local_118, local_100);
     if ((uint8_t)v2 == 0) {

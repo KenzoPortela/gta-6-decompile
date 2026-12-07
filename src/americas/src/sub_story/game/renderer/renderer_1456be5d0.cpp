@@ -12,11 +12,11 @@ void class_146636870::ctor_2()
 {
     struct s_14503e5c0_0 *v1;
 
-    this->vt = (void *)&g_146636870;
+    this->vt = ((struct class_146636870_vtbl *)((void *)&g_146636870));
     this->f0x10_64 = (uint64_t)&g_146636a90;
     v1 = (struct s_14503e5c0_0 *)this->f0x18_64;
     if (v1 != NULL) {
-        sub_14503e5c0(v1, 144);
+        ((void (*)(FD_ANYARGS))sub_14503e5c0)(v1, 144);
     }
     ((struct class_146639ac0 *)((struct class_146639ac0 *)this))->dtor(); return;
 }

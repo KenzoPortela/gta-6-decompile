@@ -14,7 +14,7 @@ __regs_t sub_143cdce10(struct s_1452da260_0 *a1, int32_t a2, uint32_t a3)
 
     v1 = a1 == NULL;
     if (((a2 < 1) | v1) == 0) {
-        v2 = sub_1452da260(a1,   &xmm0);
+        v2 = ((void * (*)(FD_ANYARGS))sub_1452da260)(a1,   &xmm0);
         if (v2 != 0) {
             return __tailcall(sub_1427862c0(v2 + 4256, (float)a2 * 0.01f, a3));
         }

@@ -232,7 +232,7 @@ void sub_143bb7850(struct s_143bb7850_0 *a1, uint32_t a2, struct s_143bb7850_2 *
     uint64_t local_20;
 
     if (a3->f0xd8_64 == (uint64_t)a1) {
-        sub_1404b3200(&local_20, (void *)a1 + ((a2 % 53) << 5) + 32, __noarg);
+        ((void * (*)(FD_ANYARGS))sub_1404b3200)(&local_20, (void *)a1 + ((a2 % 53) << 5) + 32, __noarg);
         sub_143bb7530(local_20, a3);
         a1->f0x6dc_32 = a1->f0x6dc_32 - 1;
         sub_143bb74e0(local_20);

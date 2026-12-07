@@ -34,7 +34,7 @@ int8_t sub_1457c5af0(struct s_1457c5af0_0 *a1, void *a2)
     if (v4 == NULL) {
         v5 = 0;
     } else {
-        sub_144e40a00(v4, &local_48,   &v4);
+        ((void (*)(FD_ANYARGS))sub_144e40a00)(v4, &local_48,   &v4);
         v5 = local_48;
     }
     v6 = v_shuffle32x4(v_fmul32x4(v5, v5), 0, 0, 1, 2, 7);

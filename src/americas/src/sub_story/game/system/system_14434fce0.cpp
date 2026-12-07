@@ -26,7 +26,7 @@ uint64_t sub_14434fce0(struct s_14434fce0_0 *a1, struct s_1440ab850_0 *a2)
 
 struct class_14659e650 *class_1465e7aa0__vf3(void)
 {
-    return *(ptr_u *)&g_146ce2448;
+    return ((struct class_14659e650 *)(*(ptr_u *)&g_146ce2448));
 }
 
 uint64_t sub_14434fd20(struct s_1440ab850_0 *a1, uint32_t a2)
@@ -46,5 +46,5 @@ uint64_t sub_14434fd20(struct s_1440ab850_0 *a1, uint32_t a2)
     *(ptr_u *)&local_30[24] = (void *)sub_140004380;
     *(uint32_u *)&local_40[8] = v1;
     local_48 = v1;
-    return sub_14016cf50(a1, 0xf07764bf, &local_48, sub_144348e90, local_30, 0x53a83bf, 0x53a83bf);
+    return sub_14016cf50(a1, 0xf07764bf, ((uint64_t)(&local_48)), ((uint64_t)(sub_144348e90)), ((uint64_t)(local_30)), 0x53a83bf, 0x53a83bf);
 }

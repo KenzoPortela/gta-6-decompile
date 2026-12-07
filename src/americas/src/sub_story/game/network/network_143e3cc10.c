@@ -5,6 +5,7 @@
 #include "americas/src/sub_story/game/renderer/renderer_141408da0.h"
 #include "americas/src/sub_story/game/animation/animation_141c47940.h"
 #include "americas/src/sub_story/game/frontend/frontend_14239abd0.h"
+uint64_t g_146c58014(FD_ANYARGS);
 
 uint64_t sub_143e3cc10(uint64_t a1, uint32_t a2)
 {

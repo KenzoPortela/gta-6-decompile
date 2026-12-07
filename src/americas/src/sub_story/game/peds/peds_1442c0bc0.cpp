@@ -33,7 +33,7 @@ uint64_t class_1465cd790::vf1(struct s_14004dc20_0 *a2)
             *(uint16_u *)&local_40[8] = (v3 << 13) | v4;
             *(ptr_u *)&local_30[16] = (void *)sub_1408d04c0;
             *(ptr_u *)&local_30[24] = (void *)sub_140004380;
-            v1 = (struct s_1442c0bc0_32 *)sub_1402e5b80(4, local_30);
+            v1 = (struct s_1442c0bc0_32 *)sub_1402e5b80(4, ((struct s_140007b80_0 *)(local_30)));
         }
     }
     return (uint64_t)v1;

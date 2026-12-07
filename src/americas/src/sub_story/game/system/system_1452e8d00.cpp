@@ -13,14 +13,14 @@ uint64_t class_14652baf0::vf7()
     uint64_t v1;
 
     if (this->f0xa0_64 == 0) {
-        ((struct class_14652b870 *)(this))->sub_140752a20(sub_1452a1d80((void *)this + 16));
+        ((struct class_14652b870 *)(this))->sub_140752a20(((struct s_140d72a80_0 *)(sub_1452a1d80(((struct s_1400f4bb0_1 *)(((char *)((void *)this)) + 16))))));
         if (this->f0xa0_64 != 0) {
-            sub_144f4cd00(this);
+            sub_144f4cd00(((struct class_14652ba50 *)(this)));
         }
     }
     v1 = (uint64_t)this->vt->vf6;
     if (v1 != (uint64_t)class_14652baf0__vf6) {
         return ((fn_t)v1)(this, class_14652baf0__vf6);
     }
-    return class_14652baf0__vf6(this, 192);
+    return ((int32_t (*)(FD_ANYARGS))class_14652baf0__vf6)(this, 192);
 }

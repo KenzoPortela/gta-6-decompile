@@ -11,11 +11,11 @@ float sub_1452cb7a0(struct class_1466cb1e0 *a1)
     uint128_t v1, v3;
     uint32_t v2;
 
-    sub_1452cb800(a1,   &v1);
+    ((void (*)(FD_ANYARGS))sub_1452cb800)(a1,   &v1);
     if (sub_1452cb850(a1) == 0) {
         v2 = 0;
     } else {
-        sub_1452cb890((void *)a1 + 1792, __noarg,   &v3);
+        ((void (*)(FD_ANYARGS))sub_1452cb890)((void *)a1 + 1792, __noarg,   &v3);
         if (!(as_f32((uint32_t)v3) > 0.0f)) {
             v2 = 0;
         } else {

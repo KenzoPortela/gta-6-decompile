@@ -229,7 +229,7 @@ L_b12:
         *(ptr_u *)&local_268[24] = (void *)sub_140004380;
         v29 = (uint128_t)(uint32_t)-(int32_t)(0.0f < v28) & insert128(v27, as_u32(as_f32((uint32_t)v27) / v28), 0, 32);
         *(uint32_u *)&local_238[20] = v29;
-        v30 = sub_14506ccf0(v12, local_268,   &v31);
+        v30 = ((float (*)(FD_ANYARGS))sub_14506ccf0)(v12, local_268,   &v31);
         v32 = as_f32((uint32_t)v29) * as_f32((uint32_t)v29) * 1250.0f;
         v33 = insert128(v29, as_u32(v32), 0, 32);
         v34 = f32_round_trunc(as_f32((uint32_t)v30));

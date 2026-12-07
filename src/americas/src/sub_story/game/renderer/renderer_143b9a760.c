@@ -38,7 +38,7 @@ uint64_t class_146534bb0__vf7(uint64_t a1, struct s_143b9a760_1 *a2)
         *(uint32_u *)((void *)v3 + 0x6118) = v6;
         v7 = (*(uint8_t *)((void *)v3 + 0x611d) & 0xfe) | ((*(uint32_u *)&g_14a9b1200 & v6) != 0);
         *(uint8_t *)((void *)v3 + 0x611d) = v7;
-        return sub_143b9a7f0((void *)v3 + 0x60b0, v7);
+        return ((int32_t (*)(FD_ANYARGS))sub_143b9a7f0)((void *)v3 + 0x60b0, v7);
     }
     return (uint64_t)v3;
 }

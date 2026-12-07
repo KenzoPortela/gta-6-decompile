@@ -28,7 +28,7 @@ uint64_t class_1465d1290::vf1(struct s_14004dc20_0 *a2)
     if (v2 == 0) {
         return (uint64_t)v1;
     }
-    v3 = (void *)this + 24;
+    v3 = ((char *)((void *)this)) + 24;
     v4 = (void *)this->f0x20_64;
     v5 = (uint32_t)v2 << 2;
     do {
@@ -37,7 +37,7 @@ uint64_t class_1465d1290::vf1(struct s_14004dc20_0 *a2)
         } else {
             v6 = sub_1419aabd0(v1, v4, v3);
         }
-        v4 = v4 + 4;
+        v4 = ((char *)(v4)) + 4;
         v5 = v5 - 4;
     } while (v5 != 0);
     return v6;

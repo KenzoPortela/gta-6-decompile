@@ -29,7 +29,7 @@ uint64_t class_1466ffbe0::vf40(uint64_t a2, uint32_t a3)
                 local_10 = (uint64_t)&g_14670dcd0;
                 *(uint32_u *)local_8 = v4;
                 *(uint32_u *)&local_8[4] = v3;
-                v1 = (struct s_144c8aeb0_32 *)sub_1432137a0(local_8, &local_10);
+                v1 = (struct s_144c8aeb0_32 *)sub_1432137a0(((struct s_140196350_32 *)(local_8)), ((struct s_140741eb0_33 *)(&local_10)));
             }
         }
     }

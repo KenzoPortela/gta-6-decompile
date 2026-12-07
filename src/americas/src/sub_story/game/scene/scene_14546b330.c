@@ -75,7 +75,7 @@ void sub_14546b330(struct s_14546b330_0 *a1)
                             v19 = v17;
                         } else {
                             v20 = v17 >> 1;
-                            sub_140fdaec0(v18, (v17 > 1 ? v20 : 1) + v17, (uint8_t)v20);
+                            ((void (*)(FD_ANYARGS))sub_140fdaec0)(v18, (v17 > 1 ? v20 : 1) + v17, (uint8_t)v20);
                             v19 = *(uint32_u *)v16;
                         }
                         v21 = *(ptr_u *)(v9 + 16);
@@ -181,7 +181,7 @@ break_b5:
             if (v40 != 0) {
                 sub_144d9c130(v40);
             }
-            sub_144d9c130(v39, 40);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v39, 40);
             v39 = v41;
         } while (v39 != NULL);
     continue_b8:

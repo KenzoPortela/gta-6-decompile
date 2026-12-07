@@ -7,10 +7,10 @@
 
 void class_14655d540::dtor()
 {
-    this->vt = (void *)&g_14655d540;
-    sub_141b649d0(this);
+    this->vt = ((struct class_14655d540_vtbl *)((void *)&g_14655d540));
+    sub_141b649d0(((struct class_14655d770 *)(this)));
     sub_145869a30(this);
-    sub_1403c9020((void *)this + 664); return;
+    sub_1403c9020(((struct s_140008d40_0 *)(((char *)((void *)this)) + 664))); return;
 }
 
 void sub_145869a30(struct s_145869a30_0 *a1)

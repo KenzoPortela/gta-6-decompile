@@ -17,7 +17,7 @@ void sub_1454a7810(struct s_1454a7810_0 *a1)
     uint16_t v8, v10;
     struct s_1454a7810_33 *v9;
 
-    sub_140c6f4f0(a1);
+    sub_140c6f4f0(((struct s_140084350_40 *)(a1)));
     a1->f0x2ac_32 = 0;
     v1 = a1->f0x2b0_64;
     if (v1 != 0) {
@@ -34,7 +34,7 @@ void sub_1454a7810(struct s_1454a7810_0 *a1)
         do {
             if (*(uint64_u *)v2 == 0) goto continue_b6;
             *(uint64_u *)v2 = 0;
-            v5 = *(ptr_u *)(v2 + 8);
+            v5 = *(ptr_u *)(((char *)(v2)) + 8);
             if (v5 != NULL) {
                 VCALL(v5, 2)(v5);
                 v4 = a1->f0x27c_32;
@@ -43,12 +43,12 @@ void sub_1454a7810(struct s_1454a7810_0 *a1)
             a1->f0x27c_32 = v6;
             v4 = v6;
         continue_b6:
-            v2 = v2 + 16;
+            v2 = ((char *)(v2)) + 16;
         } while (v4 != 0);
         v2 = (void *)a1->f0x280_64;
     }
     if (v2 != NULL) {
-        sub_144d9c130(v2);
+        sub_144d9c130(((uint64_t)(v2)));
     }
     a1->f0x278_32 = 0;
     a1->f0x280_64 = 0;

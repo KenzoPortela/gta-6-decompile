@@ -12,7 +12,7 @@ void sub_1442ff410(struct s_1442ff410_0 *a1, int32_t a2)
     uint128_t v2;
     float v3;
 
-    v1 = (struct s_1442ff410_32 *)sub_140567cc0(a1,   &v2);
+    v1 = (struct s_1442ff410_32 *)((uint64_t (*)(FD_ANYARGS))sub_140567cc0)(a1,   &v2);
     if (v1 == NULL) {
         return;
     }

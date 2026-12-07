@@ -408,7 +408,7 @@ uint64_t sub_1453824f0(struct s_1453824f0_0 *a1, void *a2, struct s_145086050_2 
     case 2:
         v9 = ((uint32_t)(uint64_t)v1 >> 16) & 0x3ff;
         v10 = ((uint64_t)v1 >> 26) & 0x3ff;
-        v1 = (struct s_1453824f0_34 *)sub_1406e0920(v1, 26);
+        v1 = (struct s_1453824f0_34 *)((uint64_t (*)(FD_ANYARGS))sub_1406e0920)(v1, 26);
         if (v9 > v10) {
             return (uint64_t)v1;
         }
@@ -502,7 +502,7 @@ uint64_t sub_1453824f0(struct s_1453824f0_0 *a1, void *a2, struct s_145086050_2 
                         return v27;
                     }
                     v28 = ((uint32_t)v26 >> 3) & 0x1fff;
-                    v29 = sub_1406e0920(v26, 1);
+                    v29 = ((uint64_t (*)(FD_ANYARGS))sub_1406e0920)(v26, 1);
                     v1 = (struct s_1453824f0_34 *)(a1->f0x8_32 * (uint64_t)v28);
                     if (v1 == NULL) {
                         return (uint64_t)v1;

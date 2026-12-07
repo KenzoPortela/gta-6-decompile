@@ -34,7 +34,7 @@ struct class_14655b970 *sub_143e3d1e0(void)
 {
     struct class_14655b970 *v1;
 
-    v1 = (struct class_14655b970 *)sub_144d9c160(224, 8);
+    v1 = (struct class_14655b970 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(224, 8);
     if (v1 != NULL) {
         ((struct class_14655b970 *)(v1))->ctor();
     }

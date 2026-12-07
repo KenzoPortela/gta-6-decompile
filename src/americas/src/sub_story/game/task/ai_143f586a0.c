@@ -61,7 +61,7 @@ int32_t sub_143f58780(void)
         v5 = *(ptr_u *)v4;
         if (v5 != NULL) {
             sub_143f586a0(v5);
-            sub_144d9c130(v5, 40);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v5, 40);
             v3 = *(uint32_u *)&g_14a951464;
         }
         *(uint64_u *)v4 = 0;

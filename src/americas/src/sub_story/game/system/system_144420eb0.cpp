@@ -8,6 +8,6 @@ int8_t class_146606b30::vf4()
 {
     int32_t v1;
 
-    v1 = (uint32_t)sub_140ca3610((void *)this + 16);
+    v1 = (uint32_t)sub_140ca3610(((char *)((void *)this)) + 16);
     return (v1 <= (int16_t)this->f0x1e_16) & (v1 >= (int16_t)this->f0x1c_16);
 }

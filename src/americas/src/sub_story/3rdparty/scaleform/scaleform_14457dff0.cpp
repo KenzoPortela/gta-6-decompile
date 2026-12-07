@@ -103,7 +103,7 @@ uint64_t class_146633740::vf7(void *a2, uint64_t a3, void *a4)
     }
     v31 = this->f0x1c_32;
     v32 = this->f0x18_32;
-    v33 = *(ptr_u *)(*(uint64_u *)a4 + 16);
+    v33 = ((struct s_140005030_32 *)(*(ptr_u *)(*(uint64_u *)a4 + 16)));
     v34 = v33->f0x0_32;
     v35 = v33->f0x4_32;
     v36 = this->f0x24_32;

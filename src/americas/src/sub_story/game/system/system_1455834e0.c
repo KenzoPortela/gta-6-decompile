@@ -9,7 +9,7 @@ void sub_1455834e0(struct s_1455834e0_0 *a1, uint128_t a2)
     uint128_t v1;
     float v2, v3, v4;
 
-    v1 = sub_144f510e0(a1) & u128(0x7fffffff7fffffff, 0x7fffffff7fffffff);
+    v1 = as_u128(sub_144f510e0(a1)) & u128(0x7fffffff7fffffff, 0x7fffffff7fffffff);
     if (0.02f > as_f32((uint32_t)v1)) {
         return;
     }

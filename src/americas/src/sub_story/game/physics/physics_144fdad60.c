@@ -65,7 +65,7 @@ int8_t sub_144fdae50(struct s_144fdae50_0 *a1, struct s_144fdae50_1 *a2, struct 
     }
     v3 = sub_144fdaf50(a1);
     v4 = a1->f0x61_8 | (((a3->f0xfc_32 >> 7) & 1) | ((uint8_t)v3 | v2) | (a1->f0x34_32 != 0));
-    v5 = ((uint8_t)sub_144fdaf10(a1, __noarg)   | v4) != 0;
+    v5 = ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_144fdaf10)(a1, __noarg)   | v4) != 0;
     if (v5) {
         a1->f0x61_8 = 0;
         sub_140129c60(a1, a2);

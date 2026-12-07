@@ -389,7 +389,7 @@ int32_t class_1465a95e0__vf16(struct class_1465a95e0 *self)
         } else {
             v13 = v12->f0x10_8;
         }
-        sub_144f3d320(v7,   &v14);
+        ((uint64_t (*)(FD_ANYARGS))sub_144f3d320)(v7,   &v14);
         v15 = v13 * 20;
         if (!(*(float_u *)(g_1465a9698 + v15) > as_f32((uint32_t)v14))) {
             if (*(float_u *)(g_1465a969c + v15) > as_f32((uint32_t)v14)) {
@@ -462,7 +462,7 @@ int32_t class_1465fc210__vf16(struct class_1465fc210 *self)
         }
         return *(uint32_u *)(g_1461e0228 + ((uint64_t)v3 << 2));
     }
-    sub_144f3d320(v1,   &v7);
+    ((uint64_t (*)(FD_ANYARGS))sub_144f3d320)(v1,   &v7);
     if (as_f32((uint32_t)sub_144d9ff70(&g_1475a45c8, 1.0f)) > as_f32((uint32_t)v7)) {
         return 1;
     }

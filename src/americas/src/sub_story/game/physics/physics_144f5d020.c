@@ -55,9 +55,9 @@ uint64_t sub_144f5d020(struct s_144f5d020_0 *a1, struct s_144f5d3a0_0 *a2, uint8
                 }
                 v18 = ((uint32_t)1 << ((uint8_t)v8 & 0x1f)) & v12;
                 v19 = v11 >> 24;
-                sub_144f5d390(v17, a1->f0x200_64, v19,   &v20);
+                ((void (*)(FD_ANYARGS))sub_144f5d390)(v17, a1->f0x200_64, v19,   &v20);
                 if (v1 == 0 || v18 == 0) {
-                    sub_144f5d390(v17, a1->f0x1d0_64, v19,   &v21);
+                    ((void (*)(FD_ANYARGS))sub_144f5d390)(v17, a1->f0x1d0_64, v19,   &v21);
                     v22 = *(uint64_u *)(v13->f0x0_64 + 80);
                     if (v22 != (uint64_t)sub_144f5d020) {
                         v6 = v2;

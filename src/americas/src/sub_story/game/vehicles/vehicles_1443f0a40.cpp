@@ -22,7 +22,7 @@ int32_t class_1465fed50::vf4(struct s_14004dc20_0 *a2)
             v3 = (struct s_1443f0a40_34 *)v2->f0x10b8_64;
             if (v3 != NULL) {
                 v4 = v3->f0xe0e_8;
-                return (uint32_t)((*(uint32_u *)((void *)this + ((uint64_t)(v4 >> 5) << 2) + 20) >> (v4 & 0x1f)) & 1);
+                return (uint32_t)((*(uint32_u *)(((char *)((void *)this)) + ((uint64_t)(v4 >> 5) << 2) + 20) >> (v4 & 0x1f)) & 1);
             }
         }
     }

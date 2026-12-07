@@ -27,19 +27,19 @@ uint64_t class_1465fd2d0::vf11(struct s_14004dc20_0 *a2, void *a3)
     v1 = (struct s_1443fb060_32 *)sub_144e6ea00(a2, this->f0x28_32);
     if (v1 == NULL) {
         v2 = 0;
-        v3 = sub_1405d1710(this->f0x10_64, v2 & 1);
+        v3 = sub_1405d1710(((void *)(this->f0x10_64)), v2 & 1);
         return v3;
     }
     v4 = (struct s_1443fb060_33 *)sub_144efb210(v1->f0x9c_32);
     if (v4 == NULL) {
         v2 = 0;
-        v3 = sub_1405d1710(this->f0x10_64, v2 & 1);
+        v3 = sub_1405d1710(((void *)(this->f0x10_64)), v2 & 1);
         return v3;
     }
     v5 = v4->f0xf8_16;
     if (v5 == 0) {
         v2 = 0;
-        v3 = sub_1405d1710(this->f0x10_64, v2 & 1);
+        v3 = sub_1405d1710(((void *)(this->f0x10_64)), v2 & 1);
         return v3;
     }
     v6 = (void *)v4->f0xf0_64;
@@ -47,13 +47,13 @@ uint64_t class_1465fd2d0::vf11(struct s_14004dc20_0 *a2, void *a3)
     v8 = 0;
     v2 = 0;
     do {
-        v9 = *(ptr_u *)(v6 + v8);
+        v9 = ((struct s_1406e5f20_0 *)(*(ptr_u *)(((char *)(v6)) + v8)));
         if (this->f0x2c_8 == 1) {
             if ((uint8_t)sub_1406e5f20(v9, 0, 0) == 0) goto continue_b11;
         }
         v10 = v9->f0x10_32;
         if (v10 == 0x1ffff) goto continue_b11;
-        v11 = *(ptr_u *)&g_14abb6918;
+        v11 = ((struct s_140002320_36 *)(*(ptr_u *)&g_14abb6918));
         v12 = v10 & 0x1ffff;
         v13 = *(uint32_u *)(v11->f0x28_64 + ((uint64_t)v12 << 2));
         if ((~v13 & v11->f0x30_32) != 0) goto continue_b11;
@@ -63,13 +63,13 @@ uint64_t class_1465fd2d0::vf11(struct s_14004dc20_0 *a2, void *a3)
         local_41 = 0;
         v2 = (v2 | (v14 != 0)) & 1;
         if (v14 == 0) goto continue_b11;
-        v16 = sub_1405d1730(this, v14 + v15 * v12, a2, a3, &local_41);
+        v16 = sub_1405d1730(((struct s_14003aff0_32 *)(this)), ((void *)(v14 + v15 * v12)), a2, a3, ((uint64_t)(&local_41)));
         if ((uint8_t)v16 != 0) {
             return (v16 & 0xffffffffffffff00) | local_41;
         }
     continue_b11:
         v8 = v8 + 8;
     } while (v7 != v8);
-    v3 = sub_1405d1710(this->f0x10_64, v2 & 1);
+    v3 = sub_1405d1710(((void *)(this->f0x10_64)), v2 & 1);
     return v3;
 }

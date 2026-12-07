@@ -11,7 +11,7 @@ uint64_t class_146187ea0::vf25(void *a2)
     uint64_t v1, v3;
     struct class_1462fc060 *v2;
 
-    v1 = sub_144dd1a10(this->f0x28_64, this->f0x30_64, a2);
+    v1 = sub_144dd1a10(((void *)(this->f0x28_64)), this->f0x30_64, ((uint64_t)(a2)));
     if ((uint8_t)v1 != 0) {
         return (v1 & 0xffffffffffffff00) | 1;
     }

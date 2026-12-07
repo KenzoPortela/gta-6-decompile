@@ -405,7 +405,7 @@ uint64_t sub_1440d5660(void *a1)
     if (v1 == NULL) {
         return   (uint64_t)v1;
     }
-    return sub_143d683c0(v1->f0x88_64, v1->f0x121_8);
+    return ((uint64_t (*)(FD_ANYARGS))sub_143d683c0)(v1->f0x88_64, v1->f0x121_8);
 }
 
 struct s_14501f900_0 *sub_1440d56a0(void *a1)

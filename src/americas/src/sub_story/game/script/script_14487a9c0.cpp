@@ -15,7 +15,7 @@ uint64_t class_1466899e0::vf53(struct s_1400580f0_0 *a2)
     uint64_t local_38;
     uint8_t local_30[32];
 
-    v1 = sub_145009300(a2);
+    v1 = sub_145009300(((struct s_14023cbc0_0 *)(a2)));
     if ((uint8_t)v1 != 0 && (int8_t)a2->f0x4a_8 <= -1) {
         *(ptr_u *)local_30 = &local_38;
         *(ptr_u *)&local_30[8] = (void *)sub_14487ac70;

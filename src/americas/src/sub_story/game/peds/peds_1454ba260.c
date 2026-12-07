@@ -131,7 +131,7 @@ void sub_1454ba260(struct s_1454ba260_0 *a1)
         if ((uint64_t)v28 + 24 != (uint64_t)v30 && v30 != NULL) {
             sub_144d9c130(v30);
         }
-        sub_144d9c130(v28, 64);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v28, 64);
         a1->f0x1a20_32 = a1->f0x1a20_32 - 1;
     continue_b23:
         v5 = v7;

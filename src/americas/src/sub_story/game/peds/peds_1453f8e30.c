@@ -20,7 +20,7 @@ void sub_1453f8e30(struct class_146659830 *a1)
     if (v2 != (uint64_t)class_146659830__vf4) {
         ((fn_t)v2)(a1, u128(0xffffffff, 0xffffffff00000000), class_146659830__vf4); return;
     }
-    class_146659830__vf4(a1, 160); return;
+    ((int32_t (*)(FD_ANYARGS))class_146659830__vf4)(a1, 160); return;
 }
 
 void sub_1453f8e90(struct class_146659830 *a1)

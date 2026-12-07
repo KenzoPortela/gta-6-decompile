@@ -23,7 +23,7 @@ struct class_1465b8170 *class_1465b8170::deleting_dtor(uint32_t a2)
 {
     ((struct class_1465bd6b0 *)((struct class_1465bd6b0 *)this))->dtor();
     if (a2 != 0) {
-        sub_144d9c130(this, 56);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 56);
     }
     return this;
 }
@@ -45,7 +45,7 @@ uint64_t class_1465bd6b0::vf3(uint8_t a2)
         if (v3 == 0) {
             this->f0x26_8 = 0;
         } else {
-            v4 = (uint8_t)sub_140494be0(*(uint64_u *)&g_14a9b3e18, v3);
+            v4 = (uint8_t)sub_140494be0(((struct s_140494be0_0 *)(*(uint64_u *)&g_14a9b3e18)), v3);
             this->f0x26_8 = v4;
             if (v4 != 0) {
                 v5 = *(uint32_u *)&g_14abbef40;
@@ -87,7 +87,7 @@ uint64_t class_1465bd6b0::sub_144227870()
     if (v2 == 0) {
         return v2;
     }
-    v3 = (struct s_14004d4a0_0 *)sub_144e6e9f0(v2);
+    v3 = (struct s_14004d4a0_0 *)sub_144e6e9f0(((void *)(v2)));
     local_21 = 0;
     v4 = sub_14004d4a0(v3, 0x5f2457d9, &local_21);
     if (local_21 != 1) {
@@ -100,8 +100,8 @@ uint64_t class_1465bd6b0::sub_144227870()
     } else {
         sub_14501bda0(v6->f0x308_64, v6->f0x2a45_8, &local_20, v6->f0x2b54_16, v6->f0x2b56_8);
         v8 = *(uint32_u *)&g_14a9b3f50;
-        v9 = (struct s_144db8640_0 *)sub_14501bc50(local_20);
-        v10 = sub_14501bc80(v9, v8,   &v6);
+        v9 = (struct s_144db8640_0 *)sub_14501bc50(((struct s_140250010_38 *)(local_20)));
+        v10 = ((uint128_t (*)(FD_ANYARGS))sub_14501bc80)(v9, v8,   &v6);
         v7 = !(as_f32((uint32_t)v10) >= 0.65f);
         v5 = !(-0.65f >= as_f32((uint32_t)v10));
     }
@@ -115,15 +115,15 @@ uint64_t class_1465bd6b0::sub_144227870()
 
 void class_1465bd6b0::dtor()
 {
-    this->vt = (void *)&g_1465bd6b0;
-    sub_140e4dd30(sub_1454a7930(), (void *)this + 16, 1); return;
+    this->vt = ((struct class_1465bd6b0_vtbl *)((void *)&g_1465bd6b0));
+    sub_140e4dd30(sub_1454a7930(), ((struct s_14030c430_0 *)(((char *)((void *)this)) + 16)), 1); return;
 }
 
 struct class_1465bd6b0 *class_1465bd6b0::deleting_dtor(uint32_t a2)
 {
     this->dtor();
     if (a2 != 0) {
-        sub_144d9c130(this, 48);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 48);
     }
     return this;
 }

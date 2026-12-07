@@ -18,14 +18,14 @@ struct class_14672f960 *class_14672f960::vf2(uint32_t a2)
     struct class_14663bde0 *v6;
     struct class_14663bde0 *v7;
 
-    this->vt = (void *)&g_14672f960;
+    this->vt = ((struct class_14672f960_vtbl *)((void *)&g_14672f960));
     this->f0x40_64 = (uint64_t)&g_146730f60;
     v1 = (void *)this->f0x58_64;
     v2 = this->f0x60_64;
     if (v2 != 0) {
         v3 = (uint64_t)&g_146730f60;
         do {
-            v4 = *(ptr_u *)(v1 + (v2 << 3) - 8);
+            v4 = ((struct s_1402bd670_32 *)(*(ptr_u *)(((char *)(v1)) + (v2 << 3) - 8)));
             if (v4 == NULL) goto continue_b4;
             v5 = v4->f0x18_32;
             v4->f0x18_32 = v5 - 1;
@@ -38,11 +38,11 @@ struct class_14672f960 *class_14672f960::vf2(uint32_t a2)
         } while (v2 != 0);
         v1 = (void *)this->f0x58_64;
     }
-    v6 = *(ptr_u *)&g_14abcc310;
+    v6 = ((struct class_14663bde0 *)(*(ptr_u *)&g_14abcc310));
     v6->vt->vf12__purecall(v6, v1);
     ((struct class_14663e320 *)((struct class_14663e320 *)this))->ctor_4();
     if (a2 != 0) {
-        v7 = *(ptr_u *)&g_14abcc310;
+        v7 = ((struct class_14663bde0 *)(*(ptr_u *)&g_14abcc310));
         v7->vt->vf12__purecall(v7, this);
     }
     return this;

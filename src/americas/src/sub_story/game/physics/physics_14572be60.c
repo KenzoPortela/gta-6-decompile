@@ -14,7 +14,7 @@ int8_t sub_14572be60(uint64_t a1, uint64_t a2, uint64_t a3, uint64_t a4, uint64_
         v1 = (struct s_144ee4200_0 *)a7;
         if (v1 != NULL) {
             local_9 = 0;
-            sub_144ee4200(v1, 0x2deefadd798e6985, &local_9,   &rax);
+            ((int32_t (*)(FD_ANYARGS))sub_144ee4200)(v1, 0x2deefadd798e6985, &local_9,   &rax);
             if (local_9 != 0) {
                 return 0;
             }

@@ -15,7 +15,7 @@ struct s_140007b80_0 *class_146484ce0::vf15(struct s_140007b80_0 *a2)
     v2 = a2->f0x0_64;
     v3 = a2->f0x8_64;
     if (v2 == 0) {
-        return ((fn_t)v3)(v1);
+        return ((struct s_140007b80_0 *)(((fn_t)v3)(v1)));
     }
-    return ((fn_t)v3)(v2, v1);
+    return ((struct s_140007b80_0 *)(((fn_t)v3)(v2, v1)));
 }

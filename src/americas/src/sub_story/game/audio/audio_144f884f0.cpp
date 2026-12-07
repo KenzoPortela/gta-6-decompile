@@ -14,7 +14,7 @@ uint64_t sub_144f884f0(struct s_144f884f0_0 *a1)
     uint64_t v3, v4, v5, v6, v7, v8;
 
     v1 = a1->f0x4_32;
-    v2 = (struct class_1462fd480 *)sub_144efc9f0(*(uint64_u *)&g_1498d4b30, v1);
+    v2 = (struct class_1462fd480 *)sub_144efc9f0(((void *)(*(uint64_u *)&g_1498d4b30)), v1);
     v3 = (uint64_t)v2->vt->vf94;
     if (v3 != (uint64_t)class_1462fd480__vf94) {
         v4 = ((fn_t)v3)(v2);

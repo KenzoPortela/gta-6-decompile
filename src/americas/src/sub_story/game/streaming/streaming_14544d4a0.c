@@ -80,7 +80,7 @@ void sub_14544d4a0(void)
     *(uint64_u *)&g_1476d5bb8 = *(uint64_u *)&g_149e52030;
     *(uint64_u *)&g_1476d5bc0 = sub_144dd4320(0);
     *(uint64_u *)&g_1476d5bc8 = sub_144dd4320(1);
-    sub_140a1c530(1);
+    ((void (*)(FD_ANYARGS))sub_140a1c530)(1);
     v7 = *(uint16_u *)(*(uint64_u *)&g_14983c0e0 + 8);
     if (v7 != 0) {
         v8 = 0;

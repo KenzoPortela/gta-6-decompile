@@ -33,18 +33,18 @@ void sub_145292f40(struct s_145292f40_0 *a1, struct s_144e682e0_0 *a2, uint8_t a
     v1 = a1->f0x4e9_8;
     ((struct class_1463e2020 *)((struct class_1463e2020 *)local_78))->ctor_103();
     for (;;) {
-        if ((uint8_t)sub_144e682e0(a2, local_78) == 0) break;
-        v2 = (uint32_t)sub_145293110(*(uint64_u *)&local_78[32]);
+        if ((uint8_t)sub_144e682e0(a2, ((struct s_144e68240_1 *)(local_78))) == 0) break;
+        v2 = (uint32_t)sub_145293110(((void *)(*(uint64_u *)&local_78[32])));
         if (v2 != 3) {
             if (v2 == 1) {
                 v3 = *(ptr_u *)&local_78[32];
                 if (a3 == 0) {
                     sub_140468c00(v3, &local_7c);
-                    sub_143d45660(a1, local_7c);
+                    sub_143d45660(((struct s_143d45660_0 *)(a1)), local_7c);
                     continue;
                 }
                 sub_140468c00(v3, &local_94);
-                sub_140468d60(a1, local_94);
+                sub_140468d60(((struct s_140468d60_0 *)(a1)), local_94);
                 continue;
             }
             if (v2 != 2) {
@@ -52,11 +52,11 @@ void sub_145292f40(struct s_145292f40_0 *a1, struct s_144e682e0_0 *a2, uint8_t a
                 v4 = *(ptr_u *)&local_78[32];
                 if (a3 == 0) {
                     sub_140468c00(v4, &local_84);
-                    sub_143d456b0(a1, local_84);
+                    sub_143d456b0(((struct s_143d456b0_0 *)(a1)), local_84);
                     continue;
                 }
                 sub_140468c00(v4, &local_80);
-                sub_140468ff0(a1, local_80);
+                sub_140468ff0(((struct s_140468ff0_0 *)(a1)), local_80);
                 continue;
             }
             v5 = *(ptr_u *)&local_78[32];
@@ -77,7 +77,7 @@ void sub_145292f40(struct s_145292f40_0 *a1, struct s_144e682e0_0 *a2, uint8_t a
             }
             v7 = (uint64_t)local_90;
         }
-        sub_140468c00(v5, v7);
+        sub_140468c00(v5, ((void *)(v7)));
         sub_140468e40(a1, *(uint32_u *)v7);
     }
     a1->f0x4e9_8 = (a1->f0x4e9_8 & 0xfd) | (v1 & 2);

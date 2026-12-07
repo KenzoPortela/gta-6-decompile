@@ -123,7 +123,7 @@ void sub_1454d38d0(uint128_t a1)
             v1 = v1 + 1;
         }
         sub_145534890(local_78, "ExplosionUpdateST_%d", (uint32_t)v1);
-        sub_144fc2180(0, local_78,   &v25);
+        ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, local_78,   &v25);
         sub_140f03270(v4, a1, (uint32_t)v25);
         if (v4->f0x1128_8 == 0) {
             if ((uint8_t)sub_140005970((__clobbered_rcx & 0xffffffffffffff00) | v4->f0x1131_8) == 0) goto continue_1454d3b59;

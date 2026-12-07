@@ -5,5 +5,5 @@
 
 void *class_146636ac0::vf24(uint64_t x1)
 {
-    return (void *)this + 152;
+    return ((char *)((void *)this)) + 152;
 }

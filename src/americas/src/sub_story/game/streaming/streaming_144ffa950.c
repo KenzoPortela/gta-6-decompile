@@ -276,7 +276,7 @@ void sub_144ffa950(struct class_14633bb20 *a1, uint8_t a2)
             return;
         }
         if ((uint8_t)sub_144ffb390(v66, 0, 0xd1b42067) != 0) {
-            if ((uint8_t)sub_144ffb270(v66, 0xd1b42067, 0xd1b42067)   != 0) {
+            if ((uint8_t)((int32_t (*)(FD_ANYARGS))sub_144ffb270)(v66, 0xd1b42067, 0xd1b42067)   != 0) {
                 sub_144ffb7c0(sub_144eb0a10(v66->f0x20_32, v66->f0x28_64, 0xd1b42067, 0), 0);
             }
             sub_144ffb8f0(v66, 0xd1b42067, v76->f0x18_64);

@@ -17,7 +17,7 @@ int32_t class_14660cd10::vf4(struct s_14004dc20_0 *a2)
     v1 = (struct s_144414960_32 *)sub_144e6ea00(a2, this->f0x10_32);
     if (v1 == NULL) {
         v2 = 0;
-    } else if (sub_144ef65c0(v1->f0x20_64, v1->f0x9c_32, 0, 0, 1) == 0) {
+    } else if (sub_144ef65c0(((struct class_1463e5de0 *)(v1->f0x20_64)), v1->f0x9c_32, 0, 0, 1) == 0) {
         v2 = 0;
     } else {
         sub_142557070(&local_1c, v1);

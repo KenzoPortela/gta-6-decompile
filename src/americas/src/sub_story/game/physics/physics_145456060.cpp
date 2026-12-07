@@ -23,7 +23,7 @@ uint64_t class_14650f240::class_146543760__vf15_off1()
         do {
             if (*(uint64_u *)v2 == 0) goto continue_b5;
             *(uint64_u *)v2 = 0;
-            v5 = *(ptr_u *)(v2 + 8);
+            v5 = *(ptr_u *)(((char *)(v2)) + 8);
             if (v5 != NULL) {
                 VCALL(v5, 2)(v5);
                 v4 = self->f0x27c_32;
@@ -32,14 +32,14 @@ uint64_t class_14650f240::class_146543760__vf15_off1()
             self->f0x27c_32 = v6;
             v4 = v6;
         continue_b5:
-            v2 = v2 + 16;
+            v2 = ((char *)(v2)) + 16;
         } while (v4 != 0);
         v2 = (void *)self->f0x280_64;
     }
     if (v2 != NULL) {
-        sub_144d9c130(v2);
+        sub_144d9c130(((uint64_t)(v2)));
     }
     self->f0x278_32 = 0;
     self->f0x280_64 = 0;
-    return ((struct class_1465464c0 *)((struct class_1465464c0 *)&self->f0x1f0_64))->ctor(v1 & 0xfffffffffffffff0);
+    return ((uint64_t)(((struct class_1465464c0 *)((struct class_1465464c0 *)&self->f0x1f0_64))->ctor(((struct s_14000a690_32 *)(v1 & 0xfffffffffffffff0)))));
 }

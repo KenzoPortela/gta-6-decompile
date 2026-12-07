@@ -13,5 +13,5 @@ uint64_t class_146661ef0::vf5(uint8_t a2, struct s_140001440_32 *a3)
     if (this->f0x20_8 != 1) {
         return v1;
     }
-    return sub_1446a9350(a3, 0);
+    return ((uint64_t)(sub_1446a9350(a3, 0)));
 }

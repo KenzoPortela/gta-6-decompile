@@ -41,7 +41,7 @@ void sub_144a78030(void *a1, uint64_t a2)
         if (v4 != 0) {
             ((fn_t)v4)(((uint64_t)v3 + 15) & 0xfffffffffffffff0);
         }
-        sub_144d9c130(v3, 104);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v3, 104);
     }
     v5 = (struct s_144a78030_33 *)sub_144f97130(104);
     if (v5 != NULL) {
@@ -65,7 +65,7 @@ void sub_144a78030(void *a1, uint64_t a2)
         if (v9 != 0) {
             ((fn_t)v9)(((uint64_t)v8 + 15) & 0xfffffffffffffff0);
         }
-        sub_144d9c130(v8, 104);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v8, 104);
     }
     v10 = (struct s_144a78030_36 *)sub_144f97130(104);
     if (v10 != NULL) {

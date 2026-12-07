@@ -25,15 +25,15 @@ void class_1465b0eb0::vf11()
     VCALL(v2, 11)(v2, this->f0x30_64);
     v3 = (void *)this->f0x30_64;
     v4 = (struct s_14419e740_32 *)this->f0x20_64;
-    if (*(uint8_t *)(v3 + 48) == 2) {
-        v5 = *(uint8_t *)(v3 + 250);
+    if (*(uint8_t *)(((char *)(v3)) + 48) == 2) {
+        v5 = *(uint8_t *)(((char *)(v3)) + 250);
         if (v5 <= 6 && ((uint32_t)98 >> ((uint32_t)v5 & 0x1f)) & 1) {
             v6 = *(uint64_u *)&g_146df5b88;
             v7 = (uint64_t)(uint32_t)v6 * 0x5cdcfaa7 + (v6 >> 32);
             *(uint64_u *)&g_146df5b88 = v7;
             v8 = (uint32_t)(this->f0x58_32 + (uint64_t)f32_to_i32_trunc((float)(int32_t)((uint32_t)v7 & 0x7fff) * 6.1035156e-5f) + 1) % 3;
             this->f0x5c_32 = v8;
-            sub_144188da0(v4, v8);
+            sub_144188da0(((struct s_144188da0_0 *)(v4)), v8);
         }
     }
     VCALL(v4, 35)(v4, this->f0x44_32);
@@ -42,7 +42,7 @@ void class_1465b0eb0::vf11()
     v9 = (void *)this->f0x38_64;
     if (v9 != NULL) {
         if (((uint8_t (*)(FD_ANYARGS))VCALL(v9, 8))(v9, &local_28)   != 0) {
-            *(uint128_t *)((void *)v4 + 1184) = local_28;
+            *(uint128_t *)(((char *)((void *)v4)) + 1184) = local_28;
             v4->f0x579_8 = v4->f0x579_8 | 4;
         }
     }

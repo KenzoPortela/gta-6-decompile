@@ -178,7 +178,7 @@ void sub_1453154d0(struct s_1453154d0_0 *a1)
             *(uint128_t *)local_578 = v22;
             local_df8 = v_shuffle32x4(v34, v34, 0, 0, 0, 0);
             *(uint128_t *)&local_578[16] = v33;
-            sub_1453159b0(v35, local_578, &local_df8, 0);
+            ((void (*)(FD_ANYARGS))sub_1453159b0)(v35, local_578, &local_df8, 0);
             sub_1400d0610(local_de8, 1);
         continue_b19:
             v23 = (void *)v23 + 12;

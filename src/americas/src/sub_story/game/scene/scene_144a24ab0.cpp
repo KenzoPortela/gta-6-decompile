@@ -24,7 +24,7 @@ int8_t class_1466c8430::vf5(float a2, struct s_140738440_1 *a3)
     v3 = ((uint64_t)v1 << 3) + ((uint64_t)v1 << 4);
     v4 = 0;
     for (;;) {
-        v5 = *(ptr_u *)(v2 + v4 + 16);
+        v5 = ((struct s_1401774e0_33 *)(*(ptr_u *)(((char *)(v2)) + v4 + 16)));
         if (v5 == NULL || v5->f0x60_8 == 1) break;
         v4 = v4 + 24;
         if (v3 == v4) {
@@ -35,17 +35,17 @@ int8_t class_1466c8430::vf5(float a2, struct s_140738440_1 *a3)
     v7 = v1;
     do {
         v8 = (void *)this->f0x48_64;
-        v9 = v8 + v6;
-        v10 = *(ptr_u *)(v9 - 8);
+        v9 = ((char *)(v8)) + v6;
+        v10 = ((struct s_140168500_37 *)(*(ptr_u *)(((char *)(v9)) - 8)));
         if (v10 == NULL) goto continue_b12;
-        v11 = *(ptr_u *)v9;
+        v11 = ((struct s_143a46830_35 *)(*(ptr_u *)v9));
         if (v11 == NULL) {
             v12 = 0x3f800000;
         } else {
             if (v11->f0x60_8 != 1) goto continue_b12;
             v12 = v11->f0x58_32;
         }
-        sub_140738440(insert128(v12, as_u32(as_f32((uint32_t)v12) * a2 * v10->f0x2c_f32 * this->f0x30_f32), 0, 32), a3, *(uint32_u *)(v9 - 16),   &v8);
+        ((void (*)(FD_ANYARGS))sub_140738440)(insert128(v12, as_u32(as_f32((uint32_t)v12) * a2 * v10->f0x2c_f32 * this->f0x30_f32), 0, 32), a3, *(uint32_u *)(((char *)(v9)) - 16),   &v8);
     continue_b12:
         v6 = v6 + 24;
         v7 = v7 - 1;

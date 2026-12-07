@@ -84,7 +84,7 @@ void sub_145293400(struct s_145293400_0 *a1, uint64_t a2, void *a3, uint64_t a4)
         do {
             local_42 = 0;
             local_41 = 0;
-            sub_140469720(*(uint64_u *)(v1->f0x10_64 + (v7 << 3)), &local_42, a3, &local_41,   &v4);
+            ((void (*)(FD_ANYARGS))sub_140469720)(*(uint64_u *)(v1->f0x10_64 + (v7 << 3)), &local_42, a3, &local_41,   &v4);
             if (local_42 == 1) {
                 v8 = (uint32_t)1 << ((uint8_t)v7 & 0x1f);
                 v9 = v5 + ((uint64_t)((uint32_t)v7 >> 5) << 2);

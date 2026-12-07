@@ -323,7 +323,7 @@ int8_t sub_143d55370(struct s_143d55370_0 *a1)
     if (v2 != 1) {
         v3 = v2;
     } else {
-        sub_142e155e0(v1,   &rax);
+        ((void (*)(FD_ANYARGS))sub_142e155e0)(v1,   &rax);
         v1 = (struct s_143d55370_32 *)a1->f0x4a8_64;
         v3 = v1->f0x4f_8;
     }

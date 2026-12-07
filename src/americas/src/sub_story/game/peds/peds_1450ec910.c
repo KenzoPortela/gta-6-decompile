@@ -108,7 +108,7 @@ void sub_1450ec910(uint8_t a1)
                 v38 = (int64_t)(int32_t)v30 * 20;
                 *(uint32_u *)(g_1484be0a0 + v38) = v34;
                 *(uint32_u *)(g_1484be0a4 + v38) = v35;
-                v39 = sub_14022c3a0(v36, (uint8_t)v35);
+                v39 = ((int32_t (*)(FD_ANYARGS))sub_14022c3a0)(v36, (uint8_t)v35);
                 v40 = *(uint8_t *)(g_1484be35c + v31);
                 *(uint32_u *)(g_1484be0a8 + v38) = v39;
                 *(uint32_u *)(g_1484be0ac + v38) = v36;

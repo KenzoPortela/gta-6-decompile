@@ -21,8 +21,8 @@ uint64_t class_14638b020::vf1(void *a2, void *a3, uint64_t a4, uint64_t a5, uint
     if (v1 == 0) {
         return v1;
     }
-    v2 = (struct s_1401ff510_0 *)sub_144e6e9f0(v1);
-    v3 = sub_1401ff510(v2, self->f0x18_32,   &v1);
+    v2 = (struct s_1401ff510_0 *)sub_144e6e9f0(((void *)(v1)));
+    v3 = ((float (*)(FD_ANYARGS))sub_1401ff510)(v2, self->f0x18_32,   &v1);
     local_3c = self->f0x1c_32;
     local_40 = self->f0x20_32;
     sub_14523ae40(&local_3c, &local_40);

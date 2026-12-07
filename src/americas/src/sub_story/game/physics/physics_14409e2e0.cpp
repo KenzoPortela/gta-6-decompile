@@ -11,7 +11,7 @@ int8_t sub_14409e2e0(struct s_14409e2e0_0 *a1, struct s_14409e2e0_1 *a2)
     uint64_t v3, v4, v5, v6, v7, v8, v9;
     void *v10, *v11;
 
-    if ((uint8_t)((struct class_1465a28e0 *)((struct class_1465a28e0 *)a1))->vf4(a2) == 0) {
+    if ((uint8_t)((struct class_1465a28e0 *)((struct class_1465a28e0 *)a1))->vf4(((struct s_1400f5270_32 *)(a2))) == 0) {
         return 0;
     }
     v1 = a1->f0x1c_32;
@@ -41,8 +41,8 @@ int8_t sub_14409e2e0(struct s_14409e2e0_0 *a1, struct s_14409e2e0_1 *a2)
         }
         v9 = v9 + 1;
         if ((v_fcmp_une32x4(*(uint128_t *)v10, *(uint128_u *)v11) & u128(0x8000000080000000, 0x8000000080000000)) != 0) break;
-        v10 = v10 + 16;
-        v11 = v11 + 16;
+        v10 = ((char *)(v10)) + 16;
+        v11 = ((char *)(v11)) + 16;
     }
     return v9 >= v3;
 }

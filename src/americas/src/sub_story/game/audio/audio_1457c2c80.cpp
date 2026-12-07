@@ -32,6 +32,6 @@ void sub_1457c2c80(struct class_146522ee0 *a1)
     if (!((v6 >> 10) & 1)) {
         *(uint32_u *)&local_218[200] = v6 | 0x400;
     }
-    sub_14020d670(a1, sub_141772960(local_218), 0);
+    sub_14020d670(((struct class_1463ca1c0 *)(a1)), ((struct class_1463ca1c0 *)(sub_141772960(((struct s_1417731a0_1 *)(local_218))))), 0);
     return;
 }

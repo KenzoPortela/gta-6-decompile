@@ -27,9 +27,9 @@ uint64_t sub_14487f050(struct class_146688da0 *a1)
     }
     v2 = 0;
     do {
-        v3 = *(ptr_u *)(v1->f0x38_64 + (v2 << 3));
+        v3 = ((struct s_140014c20_0 *)(*(ptr_u *)(v1->f0x38_64 + (v2 << 3))));
         if (v3 == NULL) goto continue_b6;
-        sub_1402499a0(a1->f0x48_64, &local_20, v3->f0x8_32, 1, 0);
+        sub_1402499a0(((struct class_1463cd830 *)(a1->f0x48_64)), &local_20, v3->f0x8_32, 1, 0);
         v4 = (struct s_143153cc0_0 *)local_20;
         if (v4 != NULL) {
             sub_143153cc0(v4, a1->f0x84_32);

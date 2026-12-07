@@ -414,8 +414,8 @@ void sub_144b93b60(struct s_144b93b60_0 *a1, struct s_144b93b60_1 *a2)
     } else {
         v5 = asinf(v3);
     }
-    sub_14548ee10((void *)a1 + 96, v4, v1, 1.0f, 1,   &v6);
-    sub_14548ee10((void *)a1 + 124, v5, v1, 1.0f, 1,   &v7);
+    ((void (*)(FD_ANYARGS))sub_14548ee10)((void *)a1 + 96, v4, v1, 1.0f, 1,   &v6);
+    ((void (*)(FD_ANYARGS))sub_14548ee10)((void *)a1 + 124, v5, v1, 1.0f, 1,   &v7);
     v8 = sinf(v6);
     v9 = cosf(v6);
     v10 = sinf(v7);
@@ -517,7 +517,7 @@ void sub_144b93b60(struct s_144b93b60_0 *a1, struct s_144b93b60_1 *a2)
     *(uint64_u *)&local_e88[16] = v57;
     *(uint64_u *)&local_e88[24] = v57;
     *(uint64_u *)&local_e88[8] = a2->f0x10_64;
-    *(uint8_t *)&local_e88[47] = (uint8_t)sub_142141d10(v54, v56);
+    *(uint8_t *)&local_e88[47] = (uint8_t)((int8_t (*)(FD_ANYARGS))sub_142141d10)(v54, v56);
     *(uint8_t *)&local_e88[46] = 1;
     *(uint32_u *)&local_e88[32] = 1;
     *(ptr_u *)&local_4b8[376] = local_ef8;
@@ -587,7 +587,7 @@ void sub_144b94390(struct s_144b94390_0 *a1, uint8_t a2, void *a3)
     } else {
         v5 = *(uint32_u *)(v2 + ((uint64_t)((uint32_t)v4 & 1) << 3) + 24);
     }
-    sub_140b6a2b0((void *)a1 + 40, v1, v5, *(uint32_u *)(v2 + ((uint64_t)((uint32_t)v4 & 1) << 3) + 28), 1,   &v6);
+    ((void (*)(FD_ANYARGS))sub_140b6a2b0)((void *)a1 + 40, v1, v5, *(uint32_u *)(v2 + ((uint64_t)((uint32_t)v4 & 1) << 3) + 28), 1,   &v6);
     *(float_u *)a3 = f32_min_x86(*(float_u *)a3, as_f32((uint32_t)v6) + a1->f0xf0_f32);
     return;
 }

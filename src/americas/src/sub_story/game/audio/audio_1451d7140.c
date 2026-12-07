@@ -68,7 +68,7 @@ int32_t sub_1451d7140(struct s_1451d7140_0 *a1)
                         local_98 = (uint64_t)v3;
                         v10 = v2->f0xc_32;
                         local_8c = v10;
-                        v11 = sub_144df8950(v10, 0, 1);
+                        v11 = ((int8_t (*)(FD_ANYARGS))sub_144df8950)(v10, 0, 1);
                         v12 = v6 - v9;
                         if (((v6 > v9) & (uint8_t)v11) != 1) {
                             v13 = v6;
@@ -77,8 +77,8 @@ int32_t sub_1451d7140(struct s_1451d7140_0 *a1)
                             v15 = local_8c;
                             local_88 = (uint64_t)&v2->f0x8_32;
                             v16 = (float)(int64_t)(uint64_t)v6;
-                            v17 = as_f32((uint32_t)sub_144ec2d90(v2->f0x8_32, v15, 1)) * v14 / v16;
-                            sub_144ec2e30(local_88, v17, 1);
+                            v17 = as_f32((uint32_t)((uint128_t (*)(FD_ANYARGS))sub_144ec2d90)(v2->f0x8_32, v15, 1)) * v14 / v16;
+                            ((void (*)(FD_ANYARGS))sub_144ec2e30)(local_88, v17, 1);
                             v13 = v2->f0x14_32;
                         }
                         v3 = (void *)local_98;

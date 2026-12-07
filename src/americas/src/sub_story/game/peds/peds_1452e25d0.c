@@ -234,7 +234,7 @@ L_b20:
                     if (v40 != NULL) {
                         sub_1452e2b10(v40, v39->f0x8_16);
                     }
-                    sub_144d9c130(v39, 32);
+                    ((void (*)(FD_ANYARGS))sub_144d9c130)(v39, 32);
                     v36 = v36 - 1;
                     v39 = v41;
                 } while (v39 != NULL);

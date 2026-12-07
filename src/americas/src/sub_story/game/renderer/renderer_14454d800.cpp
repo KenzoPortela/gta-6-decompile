@@ -19,7 +19,7 @@ float class_14662a940::vf42()
     uint64_t v7;
     struct s_14454d800_34 *v8;
 
-    v1 = (struct s_14454d800_32 *)sub_140007d70(this->f0x40_64);
+    v1 = (struct s_14454d800_32 *)sub_140007d70(((struct class_1465fb480 *)(this->f0x40_64)));
     v2 = (void *)sub_144f516d0(v1->f0x9c_32);
     if (v2 == NULL) {
         return 0.0f;
@@ -35,10 +35,10 @@ float class_14662a940::vf42()
     v5 = 0;
     v6 = 0;
     do {
-        v7 = sub_1400aea10(v3->f0x2c_32, v3->f0x30_64, v5);
+        v7 = sub_1400aea10(v3->f0x2c_32, ((void *)(v3->f0x30_64)), v5);
         if (v7 != 0) {
-            v8 = (struct s_14454d800_34 *)sub_140007d70(this->f0x40_64);
-            v6 = v6 + (uint8_t)sub_145405fa0(v7, v8->f0x9c_32);
+            v8 = (struct s_14454d800_34 *)sub_140007d70(((struct class_1465fb480 *)(this->f0x40_64)));
+            v6 = v6 + (uint8_t)sub_145405fa0(((void *)(v7)), v8->f0x9c_32);
         }
         v9 = v5 + 1;
         v5 = v9;

@@ -15,12 +15,12 @@ uint64_t class_14655e498::vf1(struct s_1401ce460_34 *a2)
     uint64_t local_28;
     uint8_t local_20[24];
 
-    v1 = (void *)this + 8;
+    v1 = ((char *)((void *)this)) + 8;
     local_28 = (uint64_t)a2;
     if (a2 != NULL) {
         v2 = atomic_add16((uint64_t)&a2->f0x38_16, 1);
     }
-    v3 = sub_140ba3c10(v1, local_20, &local_28);
+    v3 = sub_140ba3c10(((struct s_140003fc0_0 *)(v1)), ((struct s_1400155c0_1 *)(local_20)), &local_28);
     v4 = (struct s_143ef3d60_32 *)local_28;
     if (v4 != NULL) {
         v5 = atomic_add16((uint64_t)&v4->f0x38_16, 0xffff);

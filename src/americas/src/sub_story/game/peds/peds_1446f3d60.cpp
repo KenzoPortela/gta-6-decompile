@@ -17,6 +17,6 @@ void sub_1446f3d60(struct class_1466699e0 *a1)
             sub_144d9c130(v1);
         }
     }
-    sub_144ea5460((void *)a1 + 1120);
+    sub_144ea5460(((struct s_1401bd0b0_0 *)(((char *)((void *)a1)) + 1120)));
     ((struct class_1463fa7c0 *)((struct class_1463fa7c0 *)a1))->dtor(); return;
 }

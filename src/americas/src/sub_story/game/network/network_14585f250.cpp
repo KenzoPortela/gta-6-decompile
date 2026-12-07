@@ -19,31 +19,31 @@ void *sub_14585f250(void *a1, struct s_14585f250_1 *a2)
     v1 = (void *)a2->f0x48_64;
     v2 = (struct class_1467288e0 *)VCALL(v1, 10)(v1, 216, 0);
     if (v2 != NULL) {
-        ((struct class_1467288e0 *)(v2))->ctor_121(a2);
+        ((struct class_1467288e0 *)(v2))->ctor_121(((struct class_14663eae8 *)(a2)));
     }
     *(ptr_u *)a1 = v2;
     v3 = (struct class_146747420 *)VCALL(v1, 10)(v1, 248, 0);
     if (v3 != NULL) {
-        ((struct class_146747420 *)(v3))->ctor(a2);
+        ((struct class_146747420 *)(v3))->ctor(((struct class_14663eae8 *)(a2)));
     }
-    sub_140bd81c0(v2, v3);
+    sub_140bd81c0(((struct class_146728ed0 *)(v2)), ((struct class_146728ed0 *)(v3)));
     v4 = (struct class_14663e7d0 *)VCALL(v1, 10)(v1, 80, 0);
     if (v4 != NULL) {
-        ((struct class_14663e7d0 *)(v4))->ctor(v2);
+        ((struct class_14663e7d0 *)(v4))->ctor(((struct class_146727db0 *)(v2)));
     }
     return a1;
 }
 
 struct class_1467288e0 *class_1467288e0::ctor_121(struct class_14663eae8 *a2)
 {
-    ((struct class_146728580 *)((struct class_146728580 *)this))->ctor_9(a2, &g_146733ce8);
-    this->vt = (void *)&g_1467288e0;
+    ((struct class_146728580 *)((struct class_146728580 *)this))->ctor_9(a2, ((struct s_140df03f0_2 *)(&g_146733ce8)));
+    this->vt = ((struct class_1467288e0_vtbl *)((void *)&g_1467288e0));
     return this;
 }
 
 struct class_146747420 *class_146747420::ctor(struct class_14663eae8 *a2)
 {
-    ((struct class_1467282b0 *)((struct class_1467282b0 *)this))->ctor(a2, &g_146733ce8);
-    this->vt = (void *)&g_146747420;
+    ((struct class_1467282b0 *)((struct class_1467282b0 *)this))->ctor(a2, ((struct s_140df08c0_2 *)(&g_146733ce8)));
+    this->vt = ((struct class_146747420_vtbl *)((void *)&g_146747420));
     return this;
 }

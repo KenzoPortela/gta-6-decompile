@@ -32,7 +32,7 @@ uint64_t class_1465b1bb0::vf11()
     v2 = 0;
     v9 = v8;
     for (;;) {
-        v10 = *(ptr_u *)(v6 + v2);
+        v10 = ((struct s_140589990_39 *)(*(ptr_u *)(((char *)(v6)) + v2)));
         v11 = v10->f0xc_32;
         v12 = v8 - v11;
         if (v8 < v11) break;
@@ -47,7 +47,7 @@ uint64_t class_1465b1bb0::vf11()
     if (v13 == 0) {
         v2 = 0;
     } else {
-        sub_144fc2180(0, "null",   &v14);
+        ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, "null",   &v14);
         v9 = v9;
         v2 = (v14 & 0xffffffffffffff00) | (uint8_t)(v13 != (uint32_t)v14);
     }

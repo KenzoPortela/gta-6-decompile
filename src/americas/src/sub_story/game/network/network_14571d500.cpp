@@ -5,6 +5,6 @@
 
 uint64_t class_1465b5218::dtor()
 {
-    this->vt = (void *)&g_1465b5218;
+    this->vt = ((struct class_1465b5218_vtbl *)((void *)&g_1465b5218));
     return (uint64_t)&g_1465b5218;
 }

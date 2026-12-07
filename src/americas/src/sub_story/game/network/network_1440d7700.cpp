@@ -15,7 +15,7 @@ struct class_1465a4340 *class_1465a4340::vf0(uint32_t a2)
     uint32_t v4, v5, v6, v8, v10;
     bool v12;
 
-    sub_144e3af50((void *)this + 72);
+    sub_144e3af50(((char *)((void *)this)) + 72);
     this->f0x3c_32 = 0;
     v1 = this->f0x40_64;
     if (v1 != 0) {
@@ -33,7 +33,7 @@ struct class_1465a4340 *class_1465a4340::vf0(uint32_t a2)
     if (a2 == 0) {
         return this;
     }
-    v3 = *(ptr_u *)&g_1499aaf18;
+    v3 = ((struct class_146628a10 *)(*(ptr_u *)&g_1499aaf18));
     v4 = ((uint64_t)this - v3->f0x0_64) / v3->f0x8_32;
     v5 = (*(uint32_u *)(v3->f0x28_64 + ((uint64_t)v4 << 2)) & 0xfffe0000) | v4;
     v6 = v5 < 0xfffe0000 ? v5 + 0x20000 : (v4 & 0x1ffff) | 0x20000;

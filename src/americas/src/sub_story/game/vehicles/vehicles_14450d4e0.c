@@ -84,7 +84,7 @@ break_b12:
         *(uint8_t *)a2 = v24;
         return v25;
     }
-    sub_1455db994(0);
+    ((void (*)(FD_ANYARGS))sub_1455db994)(0);
     v24 = 0;
     v25 = 0;
     *(uint8_t *)a2 = v24;

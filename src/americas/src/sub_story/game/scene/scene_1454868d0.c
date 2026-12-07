@@ -293,7 +293,7 @@ break_b13:
                     v85 = v70->f0x60_64;
                 }
                 local_78 = v85;
-                sub_140b99630(local_70, &local_78, 0);
+                ((void (*)(FD_ANYARGS))sub_140b99630)(local_70, &local_78, 0);
                 v86 = *(uint32_u *)&local_70[12];
                 return (void *)(((uint64_t)a2 << 7) + ((uint64_t)(v86 >> 4) * 8464 + *(uint64_u *)local_70 + (uint64_t)(v86 & 0xf) * 528) + 24);
             continue_145486af5:

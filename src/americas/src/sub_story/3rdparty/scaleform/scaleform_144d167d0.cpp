@@ -20,14 +20,14 @@ void *class_146730f60::vf4(struct s_1421557e0_2 *a2)
     if (!v2) {
         v1->f0x18_32 = v1->f0x18_32 + 1;
     }
-    sub_1458d7230((void *)this + 24, this->f0x30_64, this->f0x20_64 + 1);
+    sub_1458d7230(((struct s_141496eb0_0 *)(((char *)((void *)this)) + 24)), ((void *)(this->f0x30_64)), this->f0x20_64 + 1);
     v3 = (void *)this->f0x18_64;
     v4 = this->f0x20_64;
     if (v2) {
-        *(uint64_u *)(v3 + (v4 << 3) - 8) = 0;
+        *(uint64_u *)(((char *)(v3)) + (v4 << 3) - 8) = 0;
     } else {
         v5 = v1->f0x18_32;
-        *(ptr_u *)(v3 + (v4 << 3) - 8) = v1;
+        *(ptr_u *)(((char *)(v3)) + (v4 << 3) - 8) = v1;
         if (v5 == 0) {
             return sub_140d0a190(v1, __noarg);
         }

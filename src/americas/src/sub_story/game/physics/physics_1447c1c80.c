@@ -80,7 +80,7 @@ int32_t sub_1447c1cc0(struct s_1447c1cc0_0 *a1, struct s_1447c1cc0_1 *a2, void *
             }
             *(ptr_u *)&local_17c[12] = v9;
             local_b8 = v8;
-            sub_140f417e0(a1, &local_b8,   &v13);
+            ((void (*)(FD_ANYARGS))sub_140f417e0)(a1, &local_b8,   &v13);
             local_d8 = v8;
             v14 = sub_14543bc00(a1, &local_d8);
             if (v11 == 0) {

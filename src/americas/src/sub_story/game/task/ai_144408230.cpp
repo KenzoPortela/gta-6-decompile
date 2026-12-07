@@ -30,12 +30,12 @@ int32_t class_146611f90::vf4(struct s_14004dc20_0 *a2)
     if ((uint8_t)sub_144e238f0(v2) != 0) {
         return 0;
     }
-    v3 = sub_144d9f7c0(v2);
+    v3 = ((uint64_t)(sub_144d9f7c0(v2)));
     if (v3 == 0) {
         return 0;
     }
-    sub_1452448d0(sub_145033e90(v3), local_a8);
-    sub_1452448d0(sub_144e2c880(v3), local_b8);
+    sub_1452448d0(((struct s_140030e40_0 *)(sub_145033e90(((void *)(v3))))), local_a8);
+    sub_1452448d0(((struct s_140030e40_0 *)(sub_144e2c880(((void *)(v3))))), local_b8);
     v4 = v_fsub32x4((uint128_t)*(uint64_u *)local_a8, (uint128_t)*(uint64_u *)local_b8);
     v5 = v_fcmp_ole32x4(0, v4);
     v6 = movemask64x2(v_shuffle32x4(v5, v5, 0, 0, 5, 5));

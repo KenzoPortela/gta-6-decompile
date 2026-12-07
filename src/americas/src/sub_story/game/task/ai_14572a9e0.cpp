@@ -30,5 +30,5 @@ __regs_t sub_14572a9e0(struct class_1466a7c90 *a1)
     if (v4 != NULL) {
         ((struct class_1466c1590 *)(v4))->ctor(0);
     }
-    return __tailcall(sub_14020d670(a1, v4, 0));
+    return __tailcall(sub_14020d670(((struct class_1463ca1c0 *)(a1)), ((struct class_1463ca1c0 *)(v4)), 0));
 }

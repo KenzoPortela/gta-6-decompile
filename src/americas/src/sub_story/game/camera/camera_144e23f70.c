@@ -96,7 +96,7 @@ void sub_144e23f70(struct s_144e23f70_0 *a1)
                     }
                 }
                 if (v18->f0x18_64 != 0) {
-                    sub_140189080(v18, v10,   &v9);
+                    ((uint64_t (*)(FD_ANYARGS))sub_140189080)(v18, v10,   &v9);
                 }
             } else {
                 v28 = v11 & 0xf3ffffff;

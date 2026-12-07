@@ -547,7 +547,7 @@ int32_t sub_143d17d70(struct s_143d17d70_0 *a1, struct s_14065f580_0 *a2, struct
                 v57 = *(uint128_t *)(sub_1400e0260(v7) + 32);
             }
             local_108 = v57;
-            sub_141249360(&local_1d8, 2, (__clobbered_r8 & 0xffffffffffffff00) | 1, 5.0f, &local_108,   &v58);
+            ((void (*)(FD_ANYARGS))sub_141249360)(&local_1d8, 2, (__clobbered_r8 & 0xffffffffffffff00) | 1, 5.0f, &local_108,   &v58);
             v9 = (v58 & 0xffffffffffffff00) | a7;
         }
     } else if (a4 == 0x6c311e31) {

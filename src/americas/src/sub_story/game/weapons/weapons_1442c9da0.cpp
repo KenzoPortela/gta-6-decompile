@@ -21,16 +21,16 @@ int8_t class_1465cd690::vf4(uint64_t a2, void *a3)
     uint64_t v3;
     uint32_t local_1c;
 
-    v1 = a3 + (uint64_t)*(uint32_u *)a3 * 2520 + 16;
+    v1 = ((char *)(a3)) + (uint64_t)*(uint32_u *)a3 * 2520 + 16;
     this->vt->vf1(this, &local_1c, a2);
     v2 = local_1c;
     if (this->f0x8_8 != 1 || (v2 != 0x2751a740 && v2 != 0xce7f7450)) {
         v3 = v2;
     } else {
-        sub_1402b5680(v1, 0xce7f7450);
+        sub_1402b5680(((struct s_1401a3360_32 *)(v1)), 0xce7f7450);
         v3 = 0x2751a740;
     }
-    return sub_1402b5680(v1, v3);
+    return sub_1402b5680(((struct s_1401a3360_32 *)(v1)), v3);
 }
 
 int8_t class_1465cd690__vf5(uint64_t a1, uint32_t a2)

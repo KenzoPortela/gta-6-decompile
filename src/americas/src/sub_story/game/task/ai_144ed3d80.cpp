@@ -23,7 +23,7 @@ int8_t class_1461dcb20::sub_144ed3d80(uint32_t a2)
             break;
         }
         v4 = v3 + 1;
-        if (*(uint32_u *)((void *)this + (v3 << 3) + 4128) == a2) break;
+        if (*(uint32_u *)(((char *)((void *)this)) + (v3 << 3) + 4128) == a2) break;
         v3 = v4;
     }
     return v4 < v1;

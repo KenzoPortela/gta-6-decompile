@@ -42,12 +42,12 @@ struct s_1456f5420_16 *sub_1456f5420(struct s_1456f5420_0 *a1)
     uint64_t local_218;
     uint8_t local_1d8[387];
 
-    sub_141181e20(local_1d8);
+    sub_141181e20(((struct s_141181e20_0 *)(local_1d8)));
     *(uint64_u *)&local_1d8[64] = a1->f0x40_64;
     *(uint128_t *)local_1d8 = *(uint128_t *)a1;
-    *(uint128_t *)&local_1d8[48] = *(uint128_t *)((void *)a1 + 16);
-    *(uint128_t *)&local_1d8[160] = *(uint128_t *)((void *)a1 + 32);
-    *(uint128_t *)&local_1d8[16] = *(uint128_t *)((void *)a1 + 48);
+    *(uint128_t *)&local_1d8[48] = *(uint128_t *)(((char *)((void *)a1)) + 16);
+    *(uint128_t *)&local_1d8[160] = *(uint128_t *)(((char *)((void *)a1)) + 32);
+    *(uint128_t *)&local_1d8[16] = *(uint128_t *)(((char *)((void *)a1)) + 48);
     *(uint32_u *)&local_1d8[92] = 2;
     *(uint32_u *)&local_1d8[216] = a1->f0x70_32;
     *(uint32_u *)&local_1d8[112] = a1->f0x74_32;
@@ -74,7 +74,7 @@ struct s_1456f5420_16 *sub_1456f5420(struct s_1456f5420_0 *a1)
     }
     *(uint8_t *)&local_1d8[384] = (*(uint8_t *)&local_1d8[384] & 0xef) | v2;
     *(uint8_t *)&local_1d8[385] = *(uint8_t *)&local_1d8[385] & 0xef;
-    v4 = (struct s_1456f5420_16 *)sub_141bfa3d0(local_1d8, __noarg);
+    v4 = (struct s_1456f5420_16 *)((void * (*)(FD_ANYARGS))sub_141bfa3d0)(local_1d8, __noarg);
     if (v4 == NULL) {
         sub_141181db0(*(uint32_u *)&local_1d8[28]);
         return v4;
@@ -87,8 +87,8 @@ struct s_1456f5420_16 *sub_1456f5420(struct s_1456f5420_0 *a1)
             if ((uint8_t)sub_140bbe0c0(v7, v5) != 0) goto L_b9;
         }
         ((struct class_146263340 *)((struct class_146263340 *)local_318))->ctor(v6, v5);
-        sub_140dbdf50(local_350);
-        sub_140dbe000(local_318, local_350);
+        sub_140dbdf50(((struct s_140185da0_0 *)(local_350)));
+        sub_140dbe000(((struct class_14625c0a0 *)(local_318)), ((struct s_140057960_0 *)(local_350)));
         *(ptr_u *)local_318 = (void *)&g_1467149b0;
         v8 = (struct s_1450cb0e0_0 *)local_218;
         if (v8 != NULL) {
@@ -113,7 +113,7 @@ L_b9:
         return v4;
     }
     v11 = v4->f0xd0_32;
-    v12 = *(uint128_t *)((void *)v4 + 32);
+    v12 = *(uint128_t *)(((char *)((void *)v4)) + 32);
     v13 = v4->f0x238_64;
     sub_145108360(v9, &local_354);
     v14 = local_354;
@@ -124,7 +124,7 @@ L_b9:
         if (v16 == 0x1ffff) {
             v15 = NULL;
         } else {
-            v17 = *(ptr_u *)&g_14abbe7d0;
+            v17 = ((struct s_140001440_34 *)(*(ptr_u *)&g_14abbe7d0));
             if (v17 == NULL) {
                 v15 = NULL;
             } else {

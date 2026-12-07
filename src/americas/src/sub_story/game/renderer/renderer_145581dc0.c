@@ -371,7 +371,7 @@ void sub_145581dc0(struct s_145581dc0_0 *a1, void *a2)
         *(uint32_u *)(g_148fcb27c + (v89 + v15) * 2044) = v88;
     }
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
-        sub_1455db994(  &v90);
+        ((void (*)(FD_ANYARGS))sub_1455db994)(  &v90);
         v15 = (v90 & 0xffffffffffffff00) | *(uint8_t *)v1;
     }
     if (((uint8_t)v15 & 1) == 0) {

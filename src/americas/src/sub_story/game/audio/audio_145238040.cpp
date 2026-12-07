@@ -9,7 +9,7 @@ void class_1465004b0::dtor()
 {
     int32_t v1;
 
-    this->vt = (void *)&g_1465004b0;
+    this->vt = ((struct class_1465004b0_vtbl *)((void *)&g_1465004b0));
     v1 = this->f0x14_32;
     if (v1 < 0) {
         return;

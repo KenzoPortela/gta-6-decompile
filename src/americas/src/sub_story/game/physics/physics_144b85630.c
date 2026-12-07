@@ -35,7 +35,7 @@ int8_t sub_144b85630(void *a1, uint32_t a2, struct s_144b85630_2 *a3, float a4, 
             if (rax == NULL) {
                 v8 = 0.0f;
             } else {
-                sub_144e409c0(rax, &local_58,   &rax);
+                ((void (*)(FD_ANYARGS))sub_144e409c0)(rax, &local_58,   &rax);
                 v9 = *(uint32_u *)&g_14abbef4c;
                 v10 = v_fmuladd32x4(v_shuffle32x4(v9, v9, 0, 0, 0, 0), local_58, v1);
                 local_68 = v1;

@@ -31,7 +31,7 @@ void sub_144ad8870(struct s_144ad8870_0 *a1)
         do {
             v5 = *(uint64_u *)(a1->f0x8_64 + v2);
             if (v5 != 0) {
-                sub_144d9c130(v5, 80);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v5, 80);
                 v4 = a1->f0x10_16;
             }
             v3 = v3 + 1;

@@ -321,8 +321,8 @@ void sub_14553d710(struct s_14553d710_0 *a1)
                 v96 = *(uint32_u *)(v3 + 12);
                 *(uint128_t *)&local_e88[48] = v_shuffle32x4(v_shuffle32x4(insert128(v96, v95, 64, 64), (uint128_t)v95, 0, 2, 5, 7), v96, 0, 1, 2, 4);
                 v97 = *(uint32_u *)v3;
-                sub_14094fda0(v97,   &v98);
-                sub_14094fdc0(v97,   &v99);
+                ((struct s_14094fda0_16 * (*)(FD_ANYARGS))sub_14094fda0)(v97,   &v98);
+                ((void (*)(FD_ANYARGS))sub_14094fdc0)(v97,   &v99);
                 *(uint32_u *)&local_988[368] = 0;
                 *(uint128_u *)&local_988[376] = 0;
                 *(ptr_u *)&local_988[392] = local_7f8;

@@ -36,11 +36,11 @@ int32_t sub_143d3ff90(uint64_t a1, uint8_t a2)
                 v1 = 0;
             } else {
                 sub_144dd4860(local_38, v3, a2, 1, 0, 0, 0, 0, 0);
-                if ((uint8_t)sub_1402343e0(v4, *(uint32_u *)&local_38[4], v5, 1)   != 0) {
+                if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_1402343e0)(v4, *(uint32_u *)&local_38[4], v5, 1)   != 0) {
                     v1 = 0;
                 } else {
                     sub_144dd4860(local_38, v3, a2, 2, 0, 0, 0, 0, 0);
-                    v6 = sub_1402343e0(v4, *(uint32_u *)&local_38[4], v5, 2);
+                    v6 = ((int8_t (*)(FD_ANYARGS))sub_1402343e0)(v4, *(uint32_u *)&local_38[4], v5, 2);
                     v1 = ((uint64_t)(uint32_t)v6 & 0xffffffffffffff00) | ((uint8_t)v6 ^ 1);
                 }
             }

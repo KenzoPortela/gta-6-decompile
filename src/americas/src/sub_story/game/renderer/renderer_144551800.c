@@ -27,7 +27,7 @@ void sub_144551800(struct s_144551800_0 *a1, struct s_144551800_1 *a2, uint8_t a
                 *(uint64_u *)local_40 = v3;
                 *(uint32_u *)&local_40[8] = v4;
                 *(uint32_u *)&local_40[12] = (uint32_t)(v3 >> 32);
-                sub_1413280b0(local_40, (uint8_t)v4);
+                ((void (*)(FD_ANYARGS))sub_1413280b0)(local_40, (uint8_t)v4);
                 sub_1412b28c0(v1, a2, local_40, 0, a4, 0, 0x3f800000, 0, 0);
             }
         }

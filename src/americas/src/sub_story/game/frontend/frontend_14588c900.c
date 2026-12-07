@@ -17,7 +17,7 @@ void sub_14588c900(uint64_t a1)
             v2 = v1;
         } else {
             v3 = v1 >> 1;
-            sub_14588c9a0((v1 > 1 ? v3 : 1) + v1, (uint8_t)v3);
+            ((void (*)(FD_ANYARGS))sub_14588c9a0)((v1 > 1 ? v3 : 1) + v1, (uint8_t)v3);
             v2 = *(uint32_u *)&g_1475a4154;
         }
         v4 = *(ptr_u *)&g_1475a4158;

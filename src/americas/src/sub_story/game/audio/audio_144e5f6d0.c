@@ -266,7 +266,7 @@ void sub_144e5fe90(void *a1, void *a2, uint16_t a3)
     v6 = v_fmul32x4(v_fadd32x4(v2, v1), u128(0x3f0000003f000000, 0x3f0000003f000000));
     v7 = v_fsub32x4(v3, v6);
     v8 = v_fmul32x4(v7, v7);
-    sub_144e5ffc0(176,   &v9);
+    ((void (*)(FD_ANYARGS))sub_144e5ffc0)(176,   &v9);
     v10 = as_f32((uint32_t)v_shuffle64x2(v6, v6, 1, 2)) - as_f32((uint32_t)v9);
     v11 = as_f32(as_u32(v10) ^ 0x80000000);
     if (v11 > v10) {

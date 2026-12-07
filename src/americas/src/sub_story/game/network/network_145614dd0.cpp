@@ -23,7 +23,7 @@ struct s_145614dd0_0 *sub_145614dd0(struct s_145614dd0_0 *a1, struct s_145614dd0
     a1->f0x10_64 = a2->f0x10_64;
     a1->f0x18_64 = 0;
     a1->f0x20_64 = 0;
-    v1 = (struct s_145614dd0_32 *)sub_1456136d0(72);
+    v1 = (struct s_145614dd0_32 *)((void * (*)(FD_ANYARGS))sub_1456136d0)(72);
     if (v1 == NULL) {
         ((struct class_146623640 *)((struct class_146623640 *)local_68))->ctor_4();
         _CxxThrowException(local_68, &g_1467e1988);
@@ -55,10 +55,10 @@ struct s_145614dd0_0 *sub_145614dd0(struct s_145614dd0_0 *a1, struct s_145614dd0
         }
         if (v7->f0x19_8 != 0 || (int32_t)v3->f0x20_32 < (int32_t)v7->f0x20_32) {
             if (a1->f0x20_64 == 0x38e38e38e38e38e) {
-                sub_1422158b0(142, 0);
+                ((void (*)(FD_ANYARGS))sub_1422158b0)(142, 0);
                 __trap("bp");
             }
-            v8 = (struct s_145614dd0_34 *)sub_1456136d0(72, 0);
+            v8 = (struct s_145614dd0_34 *)((void * (*)(FD_ANYARGS))sub_1456136d0)(72, 0);
             if (v8 == NULL) {
                 ((struct class_146623640 *)((struct class_146623640 *)local_48))->ctor_4();
                 _CxxThrowException(local_48, &g_1467e1988);
@@ -72,11 +72,11 @@ struct s_145614dd0_0 *sub_145614dd0(struct s_145614dd0_0 *a1, struct s_145614dd0
             v8->f0x10_64 = (uint64_t)v4;
             v8->f0x18_16 = 0;
             *(uint128_t *)local_68 = *(uint128_u *)local_68;
-            v7 = (struct s_145614dd0_32 *)sub_1455f7d50((void *)a1 + 24, local_68, v8);
+            v7 = (struct s_145614dd0_32 *)sub_1455f7d50(((struct s_1455f7700_0 *)(((char *)((void *)a1)) + 24)), ((struct s_1455f7d50_1 *)(local_68)), v8);
         }
         if ((void *)&v7->f0x28_8 != &v3->f0x28_8) {
             if (v7->f0x40_64 >= 16) {
-                sub_145613720(v7->f0x28_64, 0);
+                ((uint64_t (*)(FD_ANYARGS))sub_145613720)(v7->f0x28_64, 0);
             }
             v7->f0x38_64 = 0;
             v7->f0x40_64 = 15;
@@ -117,7 +117,7 @@ struct s_145614dd0_0 *sub_145614dd0(struct s_145614dd0_0 *a1, struct s_145614dd0
     continue_b27:
         v2 = (struct s_145614dd0_33 *)a2->f0x18_64;
     }
-    sub_1456172b0((void *)a2 + 24, (void *)a2 + 24, v2->f0x8_64);
+    sub_1456172b0(((char *)((void *)a2)) + 24, ((char *)((void *)a2)) + 24, ((struct s_1455f6a80_32 *)(v2->f0x8_64)));
     v2->f0x8_64 = (uint64_t)v2;
     v2->f0x0_64 = (uint64_t)v2;
     v2->f0x10_64 = (uint64_t)v2;

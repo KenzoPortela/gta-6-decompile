@@ -16,7 +16,7 @@ uint64_t class_1465f51a0::vf12()
     v3 = 0;
     do {
         v4 = v2 + 1;
-        v3 = v3 + *(uint8_t *)((void *)this + v2 + 176) * *(uint64_u *)((void *)this + (v2 << 3) + 104);
+        v3 = v3 + *(uint8_t *)(((char *)((void *)this)) + v2 + 176) * *(uint64_u *)(((char *)((void *)this)) + (v2 << 3) + 104);
         v2 = v4;
     } while ((uint64_t)v1 != v2);
     return v3;

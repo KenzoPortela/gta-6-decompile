@@ -31,7 +31,7 @@ uint128_t sub_1453454b0(struct s_1453454b0_0 *a1, uint32_t a2, uint8_t a3, uint3
                     v4 = f32_max_x86(as_f32(as_u32(v3) ^ 0x80000000), v3);
                     v5 = a1->f0x10_32;
                     local_48 = *(uint128_t *)a1;
-                    sub_144edcc50(&local_48, v5, 1,   &v6);
+                    ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_48, v5, 1,   &v6);
                     v2 = insert128(v6, as_u32(as_f32((uint32_t)v6) / v4), 0, 32);
                 }
             } else {
@@ -102,7 +102,7 @@ uint128_t sub_1453454b0(struct s_1453454b0_0 *a1, uint32_t a2, uint8_t a3, uint3
                 v18 = f32_max_x86(as_f32(as_u32(v17) ^ 0x80000000), v17) * v14;
                 v19 = a1->f0x10_32;
                 local_58 = *(uint128_t *)a1;
-                sub_144edcc50(&local_58, v19, 1,   &v20);
+                ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_58, v19, 1,   &v20);
                 v21 = as_f32((uint32_t)v20) / v18;
                 v22 = insert128(v20, (uint32_t)-(int32_t)(v21 < 0.0f), 0, 32);
                 v23 = insert128(0x3f800000, as_u32(f32_min_x86(1.0f, v21)), 0, 32);

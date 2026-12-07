@@ -23,10 +23,10 @@ void sub_1440426d0(struct s_1440426d0_0 *a1)
         v2 = (struct s_1440426d0_32 *)a1->f0x8_64;
         v3 = (uint64_t)v1 << 4;
         do {
-            if ((uint8_t)sub_144d9db40(v2->f0x8_64) != 0) {
+            if ((uint8_t)sub_144d9db40(((void *)(v2->f0x8_64))) != 0) {
                 sub_140598d20(v2);
             }
-            v2 = (void *)v2 + 16;
+            v2 = ((struct s_14052fd40_0 *)(((char *)((void *)v2)) + 16));
             v3 = v3 - 16;
         } while (v3 != 0);
     }
@@ -48,7 +48,7 @@ void sub_1440426d0(struct s_1440426d0_0 *a1)
         v7 = (uint64_t)v6 << 4;
         do {
             ((struct class_1461ac380 *)((struct class_1461ac380 *)v5))->dtor();
-            v5 = (void *)v5 + 16;
+            v5 = ((struct s_14052fd40_0 *)(((char *)((void *)v5)) + 16));
             v7 = v7 - 16;
         } while (v7 != 0);
         v5 = (struct s_1440426d0_32 *)a1->f0x8_64;
@@ -56,7 +56,7 @@ void sub_1440426d0(struct s_1440426d0_0 *a1)
     a1->f0x4_32 = 0;
     sub_144fc9930(&local_20, 0);
     if (v5 != NULL) {
-        sub_144d9c130(v5);
+        sub_144d9c130(((uint64_t)(v5)));
     }
     sub_144fd9d80(local_20);
     a1->f0x8_64 = 0;

@@ -30,7 +30,7 @@ int32_t class_1465cb130::vf4(struct s_14004dc20_0 *a2)
     if ((uint8_t)sub_144ead890(v1) == 0) {
         return v3;
     }
-    if ((uint8_t)sub_143205e70(v1, (__clobbered_rdx & 0xffffffffffffff00) | 2) != 0) {
+    if ((uint8_t)sub_143205e70(((struct class_1462e6510 *)(v1)), (__clobbered_rdx & 0xffffffffffffff00) | 2) != 0) {
         return v3;
     }
     if ((uint8_t)sub_144f874e0(v1->f0x9c_32) != 0) {

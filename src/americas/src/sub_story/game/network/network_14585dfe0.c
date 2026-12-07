@@ -100,19 +100,19 @@ uint64_t sub_14585e130(struct s_14585e130_0 *a1, struct s_14585e130_1 *a2, uint1
     uint64_t local_80;
 
     v1 = sub_145100b40(a1);
-    sub_145100b00(a1,   &v2);
-    sub_141b45d00(a1, insert128(v1, as_u32(as_f32((uint32_t)v1) - as_f32((uint32_t)v2)), 0, 32),   &v3);
-    sub_141b45e70(a1,   &v4);
+    ((uint64_t (*)(FD_ANYARGS))sub_145100b00)(a1,   &v2);
+    ((int32_t (*)(FD_ANYARGS))sub_141b45d00)(a1, insert128(v1, as_u32(as_f32((uint32_t)v1) - as_f32((uint32_t)v2)), 0, 32),   &v3);
+    ((uint64_t (*)(FD_ANYARGS))sub_141b45e70)(a1,   &v4);
     if ((~a1->f0x88_32 & 0x20004) == 0) {
         v5 = as_f32((uint32_t)v4) + as_f32((uint32_t)v3);
-        sub_141b45d00(a1, 0.0,   &v6);
-        sub_141b45d00(a1, a3,   &v7);
+        ((int32_t (*)(FD_ANYARGS))sub_141b45d00)(a1, 0.0,   &v6);
+        ((int32_t (*)(FD_ANYARGS))sub_141b45d00)(a1, a3,   &v7);
         v8 = a1->f0xec_32;
         v9 = a2->f0x4b8_64;
         sub_145100c20(a1->f0x48_64, &local_88);
         if (v9 == local_88) {
             v10 = sub_145100b40(a1);
-            sub_145100b00(a1,   &v11);
+            ((uint64_t (*)(FD_ANYARGS))sub_145100b00)(a1,   &v11);
             v12 = as_f32((uint32_t)v10) - as_f32((uint32_t)v11);
             sub_145100c20(a1->f0x48_64, &local_80);
             v13 = (struct s_14585e130_32 *)local_80;
@@ -130,14 +130,14 @@ uint64_t sub_14585e130(struct s_14585e130_0 *a1, struct s_14585e130_1 *a2, uint1
         v19 = sub_143c406f0((void *)a1 + 272, v8, v7, v6, v5, (void *)a2 + 2024, v14, a2->f0x43c_32 - 6 < 4, 0);
     } else {
         v20 = sub_145100b40(a1);
-        sub_145100b00(a1,   &v21);
-        sub_141b45d00(a1, insert128(v20, as_u32(as_f32((uint32_t)v20) - as_f32((uint32_t)v21)), 0, 32),   &v22);
+        ((uint64_t (*)(FD_ANYARGS))sub_145100b00)(a1,   &v21);
+        ((int32_t (*)(FD_ANYARGS))sub_141b45d00)(a1, insert128(v20, as_u32(as_f32((uint32_t)v20) - as_f32((uint32_t)v21)), 0, 32),   &v22);
         v23 = a2->f0x43c_32;
         v24 = a2->f0x4b8_64;
         sub_145100c20(a1->f0x48_64, &local_88);
         v25 = local_88;
-        sub_141b45e70(a1,   &v26);
-        sub_141b45d00(a1, a3,   &v27);
+        ((uint64_t (*)(FD_ANYARGS))sub_141b45e70)(a1,   &v26);
+        ((int32_t (*)(FD_ANYARGS))sub_141b45d00)(a1, a3,   &v27);
         v19 = sub_141b45f30((void *)a1 + 272, v27, v22, insert128(v26, as_u32(as_f32((uint32_t)v26) + as_f32((uint32_t)v22)), 0, 32), (void *)a2 + 2024, v24 == v25, v23 - 6 < 4, 0);
     }
     return v19;

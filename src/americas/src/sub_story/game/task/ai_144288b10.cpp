@@ -9,7 +9,7 @@ struct class_1465c3880 *sub_144288b10(void)
 {
     struct class_1465c3880 *v1;
 
-    v1 = (struct class_1465c3880 *)sub_144d9c160(160, 16);
+    v1 = (struct class_1465c3880 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(160, 16);
     if (v1 != NULL) {
         ((struct class_1465c3880 *)(v1))->ctor();
     }
@@ -26,11 +26,11 @@ void sub_144288b40(uint64_t a1, struct class_1465c3880 *a2)
 
 struct class_1465c3880 *class_1465c3880::ctor()
 {
-    sub_1453d8400((void *)this + 16);
+    sub_1453d8400(((struct s_1453d8400_0 *)(((char *)((void *)this)) + 16)));
     this->f0x60_32 = 0;
-    *(uint128_u *)((void *)this + 104) = 0;
+    *(uint128_u *)(((char *)((void *)this)) + 104) = 0;
     this->f0x78_32 = 19;
-    this->vt = (void *)&g_1465c3880;
+    this->vt = ((struct class_1465c3880_vtbl *)((void *)&g_1465c3880));
     this->f0x90_64 = 0;
     this->f0x98_32 = 0;
     this->f0x80_64 = 0;

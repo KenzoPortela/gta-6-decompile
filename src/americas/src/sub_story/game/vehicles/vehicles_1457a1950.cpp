@@ -7,10 +7,10 @@
 
 struct class_14655c4f0 *class_14655c4f0::deleting_dtor(uint32_t a2)
 {
-    this->vt = (void *)&g_14655c4f0;
-    sub_1416a98b0((void *)this + 40);
+    this->vt = ((struct class_14655c4f0_vtbl *)((void *)&g_14655c4f0));
+    sub_1416a98b0(((struct s_14043ac70_0 *)(((char *)((void *)this)) + 40)));
     if (a2 != 0) {
-        sub_144d9c130(this, 64);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 64);
     }
     return this;
 }

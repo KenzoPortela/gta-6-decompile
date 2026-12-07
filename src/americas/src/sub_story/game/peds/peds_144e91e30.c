@@ -72,7 +72,7 @@ int32_t sub_144e91e30(struct s_144e91e30_0 *a1)
                             do {
                                 v15 = v14 >> 1;
                                 v16 = (void *)v13 + ((v15 + (v14 & 0xfffffffffffffffe)) << 3);
-                                v17 = (uint8_t)sub_144e92110(v16, local_70, 0);
+                                v17 = (uint8_t)((int8_t (*)(FD_ANYARGS))sub_144e92110)(v16, local_70, 0);
                                 v14 = v17 == 0 ? v15 : ~v15 + v14;
                                 v13 = (struct s_144e91e30_35 *)(v17 != 0 ? (uint64_t)v16 + 24 : (uint64_t)v13);
                             } while ((int64_t)v14 > 0);

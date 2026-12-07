@@ -152,7 +152,7 @@ void sub_1452ea300(struct s_1452ea300_0 *a1, struct s_1452ea300_1 *a2)
     local_148 = v30;
     local_168 = v28;
     local_178 = v29;
-    sub_1452ea7f0(v33, &local_138, v21, v22, &local_e8, &local_d8, &local_148, &local_158, &local_168, &local_178,   &v34);
+    ((void (*)(FD_ANYARGS))sub_1452ea7f0)(v33, &local_138, v21, v22, &local_e8, &local_d8, &local_148, &local_158, &local_168, &local_178,   &v34);
     if (!(1.0f > as_f32((uint32_t)v34))) {
         return;
     }

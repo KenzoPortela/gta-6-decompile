@@ -6,5 +6,5 @@
 
 uint64_t class_146544f20::vf28(uint128_t a2)
 {
-    return sub_1405d3ec0(this->f0x40_64, this->f0x30_32, a2);
+    return sub_1405d3ec0(((struct s_1400016d0_33 *)(this->f0x40_64)), this->f0x30_32, a2);
 }

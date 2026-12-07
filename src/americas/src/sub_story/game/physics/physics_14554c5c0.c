@@ -216,6 +216,6 @@ int32_t sub_14554c5c0(struct s_14554c5c0_0 *a1, void *a2)
     }
     v62 = (struct s_140788ba0_0 *)local_188;
     sub_140788ba0(v62);
-    sub_144d9c130(v62, 240);
+    ((void (*)(FD_ANYARGS))sub_144d9c130)(v62, 240);
     return local_180;
 }

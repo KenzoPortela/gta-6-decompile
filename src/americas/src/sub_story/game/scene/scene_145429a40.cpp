@@ -6,8 +6,8 @@
 
 uint64_t class_1463c9b40::ctor_2()
 {
-    this->vt = (void *)&g_1463c9b40;
-    return this->vf4();
+    this->vt = ((struct class_1463c9b40_vtbl *)((void *)&g_1463c9b40));
+    return (__tailcall_value(uint64_t, (this->vf4())));
 }
 
 void class_1463c9b40::vf4()

@@ -32,13 +32,13 @@ int32_t class_1467236a0::sub_144cd5760(uint32_t a2, struct s_140015390_0 *a3, ui
     v6 = a4;
     v7 = v4;
     v8 = a2;
-    v9 = (void *)this + (v6 << 3) + 1336;
-    v10 = (void *)this + (v6 << 5) + 1224;
+    v9 = ((char *)((void *)this)) + (v6 << 3) + 1336;
+    v10 = ((char *)((void *)this)) + (v6 << 5) + 1224;
     v11 = v5->f0x8_f32;
     v12 = as_f32(a6) > 0.0f;
     v13 = v12 | (uint8_t)(v_fcmp_olt32x4(0, (uint128_t)v5->f0x0_32) | v_fcmp_olt32x4(0, (uint128_t)v5->f0x4_32));
     v14 = (r12 & 0xffffffffffffff00) | v13;
-    v15 = sub_145028490(*(uint64_u *)v9);
+    v15 = sub_145028490(((struct s_14016dc20_32 *)(*(uint64_u *)v9)));
     if ((v13 & 1) == 0) {
         if ((uint8_t)v15 != 0) {
             sub_1453589d0(v9);
@@ -55,7 +55,7 @@ int32_t class_1467236a0::sub_144cd5760(uint32_t a2, struct s_140015390_0 *a3, ui
     L_b8:
         sub_1450283f0(v9, a3, v8);
     }
-    v16 = sub_145028490(*(uint64_u *)v10);
+    v16 = sub_145028490(((struct s_14016dc20_32 *)(*(uint64_u *)v10)));
     if (v12 || v11 > 0.0f) {
         if ((uint8_t)v16 == 0) {
             this->sub_140acbc80(v10, ((uint64_t)(a4 != 0) << 2) + 17);

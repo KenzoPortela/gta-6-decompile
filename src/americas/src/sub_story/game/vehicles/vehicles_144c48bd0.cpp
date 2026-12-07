@@ -14,9 +14,9 @@ int32_t class_146714230::vf14()
     if ((uint8_t)sub_14294eff0(*(uint32_u *)(this->f0x8_64 + 56)) == 0) {
         v1 = 5;
     } else {
-        sub_140004b40(&g_14ab440e0);
+        sub_140004b40(((struct s_140004b40_0 *)(&g_14ab440e0)));
         sub_14294f050(*(uint32_u *)(this->f0x8_64 + 56));
-        sub_144d9dab0(&g_14ab440e0);
+        sub_144d9dab0(((struct s_140004b40_0 *)(&g_14ab440e0)));
         v1 = 2;
     }
     return v1;

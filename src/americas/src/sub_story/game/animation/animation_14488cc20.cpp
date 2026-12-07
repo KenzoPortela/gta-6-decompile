@@ -30,11 +30,11 @@ void class_146687000::vf52(struct s_14488cc20_1 *a2, uint32_t a3)
             if ((v2 & 8) != 0) {
                 return;
             }
-            sub_140004b40(&g_14ab44108);
+            sub_140004b40(((struct s_140004b40_0 *)(&g_14ab44108)));
             sub_142910c70();
             v3 = (struct s_144d9dab0_0 *)&g_14ab44108;
         } else {
-            sub_140004b40(&g_14ab44108);
+            sub_140004b40(((struct s_140004b40_0 *)(&g_14ab44108)));
             sub_141e28bc0(13);
             v3 = (struct s_144d9dab0_0 *)&g_14ab44108;
         }

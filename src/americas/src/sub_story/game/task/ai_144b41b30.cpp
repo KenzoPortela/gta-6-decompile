@@ -34,7 +34,7 @@ int32_t class_1466d8e00::vf21()
     uint128_t local_58;
     uint128_t local_48;
 
-    sub_144ecf9d0(this);
+    sub_144ecf9d0(((struct class_1463ca1c0 *)(this)));
     v1 = (struct s_144b41b30_32 *)this->f0x10_64;
     v2 = (struct s_144b41b30_33 *)this->f0x528_64;
     if (v2 != NULL && v2->f0x8_16 == 0) {
@@ -42,7 +42,7 @@ int32_t class_1466d8e00::vf21()
         sub_144ecf9b0();
         return v3;
     }
-    v4 = sub_144e371c0(v1->f0x9c_32);
+    v4 = ((uint64_t)(sub_144e371c0(v1->f0x9c_32)));
     v5 = (int32_t)(this->f0xd0_32 << 7) >> 25;
     if (v5 <= 5 && ((uint32_t)38 >> (v5 & 0x1f)) & 1) {
         if ((*(uint8_t *)(v4 + 99) & 2) == 0 && this->f0x70e_8 == 1) {
@@ -82,7 +82,7 @@ int32_t class_1466d8e00::vf21()
     }
     if (this->f0x528_64 != 0) {
         if ((*(uint8_t *)(v4 + 99) & 2) == 0) {
-            if ((uint8_t)sub_144b4b370(this, sub_14529f3c0(v1, 0), 0) != 0) {
+            if ((uint8_t)sub_144b4b370(this, ((struct s_1400016d0_33 *)(sub_14529f3c0(v1, 0))), 0) != 0) {
                 *(uint8_t *)(v4 + 98) = 1;
                 v3 = (rbp & 0xffffffffffffff00) | 1;
                 sub_144ecf9b0();
@@ -105,7 +105,7 @@ int32_t class_1466d8e00::vf21()
             sub_144ecf9b0();
             return v3;
         }
-        local_68 = *(uint128_t *)((void *)v1 + 112);
+        local_68 = *(uint128_t *)(((char *)((void *)v1)) + 112);
         sub_144dc3790(&local_68, &local_48);
         sub_144b45260(this, &local_58, this->f0x178_32);
         v12 = v_fsub32x4(local_48, local_58);
@@ -116,8 +116,8 @@ int32_t class_1466d8e00::vf21()
             return v3;
         }
         *(uint8_t *)(v4 + 98) = 1;
-        v15 = *(uint32_u *)(sub_14529f3c0(this->f0x10_64, 0) + 156);
-        *(uint8_t *)(sub_144e371c0(v15) + 98) = 1;
+        v15 = *(uint32_u *)(((char *)(sub_14529f3c0(((struct class_1462e6510 *)(this->f0x10_64)), 0))) + 156);
+        *(uint8_t *)(((char *)(sub_144e371c0(v15))) + 98) = 1;
         sub_144ecf9b0();
         return v3;
     case 2: case 3: case 4: case 6: case 7:

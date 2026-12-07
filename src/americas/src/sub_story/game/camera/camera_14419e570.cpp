@@ -13,7 +13,7 @@ int32_t class_1465b0e00::vf5()
     uint32_t v3;
     struct s_14419e570_33 *v4;
 
-    v1 = *(ptr_u *)(sub_145073c10() + 568);
+    v1 = *(ptr_u *)(((char *)(sub_145073c10())) + 568);
     v2 = VCALL(v1, 1)(v1, 0x1f13c983);
     v3 = (rdi & 0xffffffffffffff00) | 1;
     if ((uint8_t)v2 != 0 && this->f0x6a_8 == 1) {

@@ -25,10 +25,10 @@ void sub_1458d96d0(struct s_1458d96d0_0 *a1)
     sub_1458d9800(a1->f0x9c_32);
     sub_1458d97a0(a1->f0x9c_32);
     sub_1458d9850(a1);
-    sub_1458d9740(a1->f0x9c_32,   &v1);
+    ((void (*)(FD_ANYARGS))sub_1458d9740)(a1->f0x9c_32,   &v1);
     v2 = (v1 & 0xffffffffffffff00) | a1->f0xfa_8;
     if ((uint8_t)(v2 - 5) < 2) {
-        sub_144534be0(a1,   &v3);
+        ((void (*)(FD_ANYARGS))sub_144534be0)(a1,   &v3);
         v2 = (v3 & 0xffffffffffffff00) | a1->f0xfa_8;
     }
     if ((uint8_t)v2 == 1) {

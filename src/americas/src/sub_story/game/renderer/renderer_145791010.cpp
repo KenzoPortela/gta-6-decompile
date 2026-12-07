@@ -12,6 +12,6 @@ struct class_1463ebb80 *class_1463ebb80::ctor(uint64_t a2, struct s_1400016d0_33
 
     local_18 = *(uint128_t *)a4;
     ((struct class_1463ebb10 *)((struct class_1463ebb10 *)this))->ctor(a2, a3, &local_18);
-    this->vt = (void *)&g_1463ebb80;
+    this->vt = ((struct class_1463ebb80_vtbl *)((void *)&g_1463ebb80));
     return this;
 }

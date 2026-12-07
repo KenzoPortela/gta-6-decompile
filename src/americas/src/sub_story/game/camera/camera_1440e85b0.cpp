@@ -15,13 +15,13 @@ struct class_1465a6570 *class_1465a6570::ctor(struct class_1461bf888 *a2)
     uint64_t v1, v2;
 
     ((struct class_1465f5630 *)((struct class_1465f5630 *)this))->ctor_2(a2);
-    this->vt = (void *)&g_1465a6570;
+    this->vt = ((struct class_1465a6570_vtbl *)((void *)&g_1465a6570));
     this->f0x1f8_32 = 0;
     this->f0x1fc_8 = 0;
-    *(uint128_u *)((void *)this + 456) = 0;
+    *(uint128_u *)(((char *)((void *)this)) + 456) = 0;
     this->f0x1d8_8 = 0;
     this->f0x1f0_32 = 0;
-    *(uint128_u *)((void *)this + 480) = 0;
+    *(uint128_u *)(((char *)((void *)this)) + 480) = 0;
     this->f0xd0_32 = (this->f0xd0_32 & 0xfffff800) | 0xf7;
     if (*(int8_t *)&g_14a95502e >= 0) {
         v1 = atomic_or64((uint64_t)&g_14a955028, 0x80000000000000);
@@ -42,7 +42,7 @@ struct class_1465a6570 *class_1465a6570::vf4()
     void *v9;
     struct class_1465a6570 *v10;
 
-    v1 = *(ptr_u *)&g_14ab56668;
+    v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_14ab56668));
     v2 = v1->f0x20_64;
     for (;;) {
         if ((uint32_t)v2 == 0x1fffe) break;
@@ -56,11 +56,11 @@ struct class_1465a6570 *class_1465a6570::vf4()
             *(uint32_u *)v8 = *(uint32_u *)v8 | v1->f0x30_32;
             v9 = (void *)v1->f0x0_64;
             if (v9 == NULL) break;
-            v10 = v9 + v1->f0x8_32 * (uint32_t)v2;
+            v10 = ((struct class_1465a6570 *)(((char *)(v9)) + v1->f0x8_32 * (uint32_t)v2));
             if (v1->f0x18_64 != 0) {
                 sub_14004c030(v1, v10);
             }
-            ((struct class_1465a6570 *)(v10))->ctor((void *)this + 312);
+            ((struct class_1465a6570 *)(v10))->ctor(((struct class_1461bf888 *)(((char *)((void *)this)) + 312)));
             return v10;
         }
         v2 = v6 ? v2 : v5;

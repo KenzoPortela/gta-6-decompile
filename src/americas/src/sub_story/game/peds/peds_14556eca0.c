@@ -49,7 +49,7 @@ int8_t sub_14556eca0(uint64_t a1, uint32_t a2, struct s_14556eca0_2 *a3, uint32_
                     v7 = atomic_cas32(v5, (uint32_t)v6, (uint32_t)(v6 + 1));
                     v8 = (uint32_t)v6 == v7;
                     if ((uint32_t)v6 == v7) {
-                        v9 = sub_140005d90(v4, a4, (uint32_t)v2,   &v10);
+                        v9 = ((void * (*)(FD_ANYARGS))sub_140005d90)(v4, a4, (uint32_t)v2,   &v10);
                         if (v9 != 0) {
                             v10 = *(uint128_t *)(v9 + 32);
                         }
@@ -86,7 +86,7 @@ int8_t sub_14556eca0(uint64_t a1, uint32_t a2, struct s_14556eca0_2 *a3, uint32_
                     if ((uint32_t)v17 != v18) {
                         v17 = v19 ? v17 : (uint64_t)v18;
                     } else {
-                        v9 = sub_140005d90(v15, a4, (uint32_t)v2,   &v10);
+                        v9 = ((void * (*)(FD_ANYARGS))sub_140005d90)(v15, a4, (uint32_t)v2,   &v10);
                         if (v9 != 0) {
                             v10 = *(uint128_t *)(v9 + 32);
                         }
@@ -115,7 +115,7 @@ int8_t sub_14556eca0(uint64_t a1, uint32_t a2, struct s_14556eca0_2 *a3, uint32_
                     v26 = atomic_cas32(v24, (uint32_t)v25, (uint32_t)(v25 + 1));
                     v27 = (uint32_t)v25 == v26;
                     if ((uint32_t)v25 == v26) {
-                        v28 = (struct s_14556eca0_32 *)sub_140005d90(v23, a4, (uint32_t)v2,   &v29);
+                        v28 = (struct s_14556eca0_32 *)((void * (*)(FD_ANYARGS))sub_140005d90)(v23, a4, (uint32_t)v2,   &v29);
                         v30 = v28 == NULL;
                         if (!v30) {
                             v31 = v28->f0x30_32;
@@ -166,7 +166,7 @@ L_14556ecec:
             v38 = atomic_cas32(v36, (uint32_t)v37, (uint32_t)(v37 + 1));
             v39 = (uint32_t)v37 == v38;
             if ((uint32_t)v37 == v38) {
-                v40 = sub_140005d90(v35, a4, (uint32_t)v2,   &v41);
+                v40 = ((void * (*)(FD_ANYARGS))sub_140005d90)(v35, a4, (uint32_t)v2,   &v41);
                 v42 = v40 == 0;
                 if (!v42) {
                     v41 = *(uint128_t *)(v40 + 32);

@@ -18,6 +18,6 @@ void class_14669bcd0::vf4()
         }
         this->f0x208_64 = 0;
     }
-    sub_140f9db30(this->f0x218_64);
-    sub_140f9db30(this->f0x210_64); return;
+    sub_140f9db30(((struct s_140034e90_1 *)(this->f0x218_64)));
+    sub_140f9db30(((struct s_140034e90_1 *)(this->f0x210_64))); return;
 }

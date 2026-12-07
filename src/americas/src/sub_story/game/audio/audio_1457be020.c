@@ -64,7 +64,7 @@ void sub_1457be020(struct class_1463b0070 *a1, struct s_1457be020_1 *a2)
     if ((v9 >> 39) & 1) {
         v10 = (struct s_141fd87b0_0 *)sub_1450f21c0(a2->f0x9c_32);
         if (v10 != NULL) {
-            sub_141fd87b0(v10, 1);
+            ((void (*)(FD_ANYARGS))sub_141fd87b0)(v10, 1);
             v9 = a1->f0x150_64;
         }
     }
@@ -83,5 +83,5 @@ void sub_1457be020(struct class_1463b0070 *a1, struct s_1457be020_1 *a2)
         a1->f0x150_64 = v11;
     }
     a1->f0x158_64 = a1->f0x158_64 & 0xffffbffffffffbff;
-    sub_144ecf9b0(0, 0); return;
+    ((struct s_144ecf9b0_16 * (*)(FD_ANYARGS))sub_144ecf9b0)(0, 0); return;
 }

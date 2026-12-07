@@ -72,7 +72,7 @@ int32_t sub_144fd09e0(struct s_144fd09e0_0 *a1, void *a2)
                                     v7 = 0;
                                     goto L_b30;
                                 }
-                                sub_144e9e0a0(a2, v9 + (uint64_t)(v24 >> 4) * 144 + ((uint64_t)(v21 & 0xf) << 3) + 20, 255);
+                                ((void * (*)(FD_ANYARGS))sub_144e9e0a0)(a2, v9 + (uint64_t)(v24 >> 4) * 144 + ((uint64_t)(v21 & 0xf) << 3) + 20, 255);
                                 v7 = ((uint64_t)a2 & 0xffffffffffffff00) | 1;
                                 goto L_b30;
                             }

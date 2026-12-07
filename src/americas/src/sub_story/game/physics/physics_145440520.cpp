@@ -70,7 +70,7 @@ int8_t class_146621550::vf4(struct s_14004dc20_0 *a2)
                 v4 = this->f0x14_32 == 0;
                 return v4;
             }
-            sub_1409c9560(&local_1c, v1, v11, 0);
+            sub_1409c9560(&local_1c, v1, ((struct s_1400b2bd0_32 *)(v11)), 0);
             v3 = (struct s_145440520_33 *)(uint64_t)local_1c;
         }
         v4 = (uint32_t)(uint64_t)v3 == this->f0x14_32;

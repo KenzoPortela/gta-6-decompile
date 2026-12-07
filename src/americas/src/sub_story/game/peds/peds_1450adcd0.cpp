@@ -14,12 +14,12 @@ int8_t class_146622660::sub_1450adce0()
     uint128_t v2;
     uint8_t v3;
 
-    v1 = (void *)this + 640;
+    v1 = ((char *)((void *)this)) + 640;
     *(uint128_t *)v1 = 0;
     v2 = *(uint128_t *)v1;
-    *(uint128_t *)((void *)this + 624) = v2;
-    *(uint128_t *)((void *)this + 672) = v2;
-    *(uint128_t *)((void *)this + 656) = v2;
+    *(uint128_t *)(((char *)((void *)this)) + 624) = v2;
+    *(uint128_t *)(((char *)((void *)this)) + 672) = v2;
+    *(uint128_t *)(((char *)((void *)this)) + 656) = v2;
     v3 = (this->f0x26e_8 & 0xfe) | this->f0x26d_8;
     this->f0x26e_8 = v3;
     this->f0x26d_8 = 0;

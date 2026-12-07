@@ -46,7 +46,7 @@ void sub_1452e0f10(struct s_1452e0f10_0 *a1, void *a2, void *a3, void *a4)
                         v10 = v9;
                     } else {
                         v11 = v9 >> 1;
-                        sub_140fdaec0((void *)a1 + 3584, (v9 > 1 ? v11 : 1) + v9, (uint8_t)v11);
+                        ((void (*)(FD_ANYARGS))sub_140fdaec0)((void *)a1 + 3584, (v9 > 1 ? v11 : 1) + v9, (uint8_t)v11);
                         v10 = a1->f0xe04_32;
                     }
                     v12 = (void *)a1->f0xe08_64;

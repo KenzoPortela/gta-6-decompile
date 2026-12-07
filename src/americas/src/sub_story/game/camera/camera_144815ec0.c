@@ -161,7 +161,7 @@ L_b9:
             v28 = *(uint32_u *)&local_a8[24];
             v29 = v20 - 16;
             *(uint8_t *)v29 = v13;
-            sub_14516f100(v23, v25, v27, v28 & 1, __unset(stack_28),   &v30);
+            ((uint128_t (*)(FD_ANYARGS))sub_14516f100)(v23, v25, v27, v28 & 1, __unset(stack_28),   &v30);
             sub_1455d2aa0(a1->f0x190_64, 2, 0.0f, local_a8);
             v31 = *(uint32_u *)&local_a8[4];
             if (v31 != 0) {
@@ -351,7 +351,7 @@ L_b9:
             v28 = *(uint32_u *)&local_a8[24];
             v29 = v20 - 16;
             *(uint8_t *)v29 = v13;
-            sub_14516f100(v23, v25, v27, v28 & 1, __unset(stack_28),   &v30);
+            ((uint128_t (*)(FD_ANYARGS))sub_14516f100)(v23, v25, v27, v28 & 1, __unset(stack_28),   &v30);
             sub_1455d2aa0(a1->f0x190_64, 2, 0.0f, local_a8);
             v31 = *(uint32_u *)&local_a8[4];
             if (v31 != 0) {

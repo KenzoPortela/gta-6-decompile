@@ -16,11 +16,11 @@ int32_t class_1467027b0::vf15()
     uint32_t v4;
     uint64_t local_20;
 
-    v1 = (void *)this + 80;
-    if ((uint8_t)sub_14503fa60(v1, 30) == 0) {
+    v1 = ((char *)((void *)this)) + 80;
+    if ((uint8_t)sub_14503fa60(((struct s_1403805c0_0 *)(v1)), 30) == 0) {
         return 5;
     }
-    sub_145100600(v1, &local_20);
+    sub_145100600(((struct s_1403805c0_0 *)(v1)), &local_20);
     v2 = (struct s_14488fbd0_0 *)local_20;
     if (v2 == NULL) {
         return 5;

@@ -13,8 +13,8 @@ struct class_146648280 *class_146641540::vf1()
     if (v1 != NULL) {
         v1->f0x8_64 = (uint64_t)this;
         v1->f0x10_32 = 0x3f800000;
-        v1->vt = (void *)&g_146648280;
-        sub_1410c4470((void *)v1 + 24, 0.0f, 0.0f);
+        v1->vt = ((struct class_146648280_vtbl *)((void *)&g_146648280));
+        sub_1410c4470(((struct s_140ae5f50_33 *)(((char *)((void *)v1)) + 24)), 0.0f, 0.0f);
     }
     return v1;
 }

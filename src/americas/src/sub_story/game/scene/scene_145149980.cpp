@@ -39,7 +39,7 @@ __regs_t sub_145149980(struct s_145149980_0 *a1, uint64_t a2, uint64_t a3)
             if (v3 != (uint64_t)sub_142055960) {
                 __indirect_jump(v3,   v3,   (uint8_t)a2,   a2,   a3,   r9,   r10,   r11);
             }
-            v4 = *(ptr_u *)&g_14a9ec938;
+            v4 = ((struct class_146628a10 *)(*(ptr_u *)&g_14a9ec938));
             v5 = v4->f0x20_64;
             for (;;) {
                 if ((uint32_t)v5 == 0x1fffe) {
@@ -60,15 +60,15 @@ __regs_t sub_145149980(struct s_145149980_0 *a1, uint64_t a2, uint64_t a3)
             *(uint32_u *)v11 = *(uint32_u *)v11 | v4->f0x30_32;
             v12 = (void *)v4->f0x0_64;
             if (v12 != NULL) {
-                v13 = v12 + v4->f0x8_32 * (uint32_t)v5;
+                v13 = ((char *)(v12)) + v4->f0x8_32 * (uint32_t)v5;
                 if (v4->f0x18_64 != 0) {
                     sub_14004c030(v4, v13);
                 }
-                sub_145149b10(v13, (uint8_t)a2,   &xmm0);
+                ((void (*)(FD_ANYARGS))sub_145149b10)(v13, (uint8_t)a2,   &xmm0);
                 return __regs(  (uint64_t)v13,   xmm0);
             }
         } else {
-            v14 = *(ptr_u *)&g_14abbe2e8;
+            v14 = ((struct class_146628a10 *)(*(ptr_u *)&g_14abbe2e8));
             v15 = v14->f0x20_64;
             for (;;) {
                 if ((uint32_t)v15 == 0x1fffe) {
@@ -89,7 +89,7 @@ __regs_t sub_145149980(struct s_145149980_0 *a1, uint64_t a2, uint64_t a3)
             *(uint32_u *)v21 = *(uint32_u *)v21 | v14->f0x30_32;
             v22 = (void *)v14->f0x0_64;
             if (v22 != NULL) {
-                v13 = v22 + v14->f0x8_32 * (uint32_t)v15;
+                v13 = ((char *)(v22)) + v14->f0x8_32 * (uint32_t)v15;
                 if (v14->f0x18_64 != 0) {
                     sub_14004c030(v14, v13);
                 }

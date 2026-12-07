@@ -72,7 +72,7 @@ void sub_144aad180(struct s_1402a6520_1 *a1, uint128_t a2, uint128_t a3, uint128
     v13 = 0;
     v14 = v4;
     do {
-        v15 = (struct s_144aad3a0_0 *)sub_145310cd0(*(uint64_u *)(*(uint64_u *)(local_20c8 + ((int64_t)((int32_t)(v12 - v13) % (int32_t)v4) << 3) + 96) - 1780), __noarg);
+        v15 = (struct s_144aad3a0_0 *)((void * (*)(FD_ANYARGS))sub_145310cd0)(*(uint64_u *)(*(uint64_u *)(local_20c8 + ((int64_t)((int32_t)(v12 - v13) % (int32_t)v4) << 3) + 96) - 1780), __noarg);
         if ((uint8_t)sub_144aad3a0(v15, local_2094, 260) != 0) {
             sub_1402a6520(v15, a1, 2);
         }

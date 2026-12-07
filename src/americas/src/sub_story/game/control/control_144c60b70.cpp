@@ -18,7 +18,7 @@ int8_t class_1467068d0::vf36(uint64_t a2, struct s_140001440_32 *a3)
     }
     if (this->f0x13c_8 == 0) {
         v1 = this->f0x88_64;
-        rax = (struct s_144c60b70_32 *)sub_141904330(this->f0x48_64, v1, a2, a3);
+        rax = (struct s_144c60b70_32 *)sub_141904330(((struct class_1463cda20 *)(this->f0x48_64)), v1, ((void *)(a2)), a3);
         if ((uint8_t)(uint64_t)rax == 0) {
             return 0;
         }

@@ -7,10 +7,10 @@
 
 struct class_14669b000 *class_14669b000::ctor_2(struct s_14019da30_1 *a2)
 {
-    this->vt = (void *)&g_1462feb60;
+    this->vt = ((struct class_14669b000_vtbl *)((void *)&g_1462feb60));
     this->f0x8_64 = a2->f0x8_64;
     this->f0x10_8 = a2->f0x10_8;
     this->f0x18_32 = a2->f0x18_32;
-    this->vt = (void *)&g_14669b000;
+    this->vt = ((struct class_14669b000_vtbl *)((void *)&g_14669b000));
     return this;
 }

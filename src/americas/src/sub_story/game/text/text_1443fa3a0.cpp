@@ -24,7 +24,7 @@ int8_t class_146618010::vf4(struct s_1443fa3a0_1 *a2)
     uint128_t local_48;
 
     v1 = (struct s_1443fa3a0_32 *)a2->f0x50_64;
-    v2 = sub_144e6ea00(a2, this->f0x10_32);
+    v2 = ((uint64_t)(sub_144e6ea00(((struct s_14004dc20_0 *)(a2)), this->f0x10_32)));
     if (((v2 == 0) | (v1 == NULL)) != 0) {
         return 0;
     }
@@ -44,8 +44,8 @@ int8_t class_146618010::vf4(struct s_1443fa3a0_1 *a2)
         sub_1415b3ce0(v1, &local_a8, &local_58);
         v6 = local_a8;
     } else {
-        v7 = *(uint128_t *)((void *)v1 + 192);
-        local_78 = *(uint128_t *)((void *)v1 + 208);
+        v7 = *(uint128_t *)(((char *)((void *)v1)) + 192);
+        local_78 = *(uint128_t *)(((char *)((void *)v1)) + 208);
         local_68 = v7;
         local_88 = v4;
         sub_141542e40(&local_68, &local_78, &local_a8, &local_88);

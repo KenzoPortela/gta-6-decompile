@@ -15,7 +15,7 @@ struct class_14668df80 *sub_1448d0db0(void)
 {
     struct class_14668df80 *v1;
 
-    v1 = (struct class_14668df80 *)sub_144d9c160(208, 16);
+    v1 = (struct class_14668df80 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(208, 16);
     if (v1 != NULL) {
         ((struct class_14668df80 *)(v1))->ctor();
     }
@@ -33,11 +33,11 @@ void sub_1448d0de0(uint64_t a1, struct class_14668df80 *a2)
 struct class_14668df80 *class_14668df80::ctor()
 {
     ((struct class_14671b360 *)((struct class_14671b360 *)this))->ctor();
-    this->vt = (void *)&g_14668df80;
-    sub_1448d0e60((void *)this + 64);
-    sub_1448d0e60((void *)this + 96);
-    sub_1448d0e60((void *)this + 128);
-    sub_1448d0e60((void *)this + 160);
+    this->vt = ((struct class_14668df80_vtbl *)((void *)&g_14668df80));
+    sub_1448d0e60(((struct s_1441279c0_0 *)(((char *)((void *)this)) + 64)));
+    sub_1448d0e60(((struct s_1441279c0_0 *)(((char *)((void *)this)) + 96)));
+    sub_1448d0e60(((struct s_1441279c0_0 *)(((char *)((void *)this)) + 128)));
+    sub_1448d0e60(((struct s_1441279c0_0 *)(((char *)((void *)this)) + 160)));
     this->f0xc0_16 = 256;
     this->f0xc2_8 = 4;
     this->f0xc8_64 = 0;
@@ -57,7 +57,7 @@ struct class_14671b360 *class_14671b360::class_14668df80__deleting_dtor(uint32_t
 {
     ((struct class_14668df80 *)((struct class_14668df80 *)this))->ctor_2();
     if (a2 != 0) {
-        sub_144d9c130(this, 208);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 208);
     }
     return this;
 }
@@ -79,7 +79,7 @@ uint64_t class_14668df80__vf1_off1(void)
 
 struct class_14659e650 *class_14668df80__vf2_off1(void)
 {
-    return *(ptr_u *)&g_146dd6770;
+    return ((struct class_14659e650 *)(*(ptr_u *)&g_146dd6770));
 }
 
 uint64_t class_14668df80__vf3_off1(void)
@@ -116,10 +116,10 @@ void class_14668df80::ctor_2()
 {
     uint64_t v1;
 
-    this->vt = (void *)&g_14668df80;
+    this->vt = ((struct class_14668df80_vtbl *)((void *)&g_14668df80));
     v1 = this->f0xc8_64;
     if (v1 != 0) {
-        sub_144d9c130(v1, 80);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 80);
     }
     ((struct class_14671b360 *)((struct class_14671b360 *)this))->dtor(); return;
 }

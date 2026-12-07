@@ -20,8 +20,8 @@ struct class_1465b0b70 *class_146648b70::vf2()
 
 struct class_1465b0b70 *class_1465b0b70::ctor(struct class_146648b70 *a2)
 {
-    ((struct class_1465b0ac0 *)((struct class_1465b0ac0 *)this))->ctor(a2);
-    this->vt = (void *)&g_1465b0b70;
+    ((struct class_1465b0ac0 *)((struct class_1465b0ac0 *)this))->ctor(((struct class_146640840 *)(a2)));
+    this->vt = ((struct class_1465b0b70_vtbl *)((void *)&g_1465b0b70));
     this->f0x70_64 = (uint64_t)a2;
     return this;
 }

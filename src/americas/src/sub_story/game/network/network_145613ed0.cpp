@@ -19,7 +19,7 @@ int32_t sub_145613ed0(uint64_t a1, uint64_t a2, void *a3, uint64_t a4)
     struct s_145613ed0_33 *v6;
     uint8_t local_38[32];
 
-    v1 = (struct s_145613ed0_32 *)sub_1456136d0(40, 0);
+    v1 = (struct s_145613ed0_32 *)((void * (*)(FD_ANYARGS))sub_1456136d0)(40, 0);
     if (v1 == NULL) {
         ((struct class_146623640 *)((struct class_146623640 *)local_38))->ctor_4();
         _CxxThrowException(local_38, &g_1467e1988);
@@ -39,7 +39,7 @@ int32_t sub_145613ed0(uint64_t a1, uint64_t a2, void *a3, uint64_t a4)
     v1->f0x10_64 = a4;
     v1->f0x18_64 = 0;
     v1->f0x20_64 = 0;
-    v4 = (uint32_t)sub_1455ddda8(a1, v1, 0, a2, sub_145614330);
+    v4 = (uint32_t)sub_1455ddda8(a1, v1, 0, a2, ((uint64_t)(sub_145614330)));
     if (v4 > -1) {
         v5 = 0;
     } else {

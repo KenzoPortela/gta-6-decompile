@@ -18,14 +18,14 @@ void class_146685d60::vf20(struct s_14006a390_32 *a2, void *a3)
     uint64_t v2;
     struct s_144f80570_32 *v3;
 
-    ((struct class_146687200 *)((struct class_146687200 *)this))->vf20(a2, a3);
+    ((struct class_146687200 *)((struct class_146687200 *)this))->vf20(((struct s_140095710_34 *)(a2)), a3);
     if (a2->f0x1b_8 != 1) {
         return;
     }
     v1 = this->f0x110_32;
     v2 = (uint64_t)v1 & 0x1ffff;
     if (v2 != 0x1ffff) {
-        v3 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v1 >> 17) & 0x1f) << 3));
+        v3 = ((struct s_14000b5b0_33 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v1 >> 17) & 0x1f) << 3))));
         if (v3 != NULL) {
             v4 = *(uint32_u *)(v3->f0x28_64 + (v2 << 2));
             if (((v4 >> 17) & 0x3ff) == v1 >> 22) {
@@ -66,7 +66,7 @@ void class_146687200::sub_144f80660(void *a2)
     uint32_t v2, v3, v4;
     uint8_t local_19;
 
-    v1 = *(ptr_u *)(this->f0x8_64 + 16);
+    v1 = ((struct s_1400095e0_32 *)(*(ptr_u *)(this->f0x8_64 + 16)));
     if (v1 == NULL) {
         this->f0x101_8 = this->f0x101_8 & 0xfb;
         return;
@@ -88,7 +88,7 @@ void class_146687200::sub_144f80660(void *a2)
     local_19 = 0;
     if ((uint8_t)sub_1400f0e20(v1, a2, &local_19) == 0) {
         if (local_19 != 0) {
-            sub_140ce9900(this->f0x48_64, this, 0, 1, 0, 1, 0);
+            sub_140ce9900(((struct s_14023cbc0_0 *)(this->f0x48_64)), ((struct s_14023dde0_0 *)(this)), 0, 1, 0, 1, 0);
         } else {
             v3 = this->f0x6c_32;
             if ((v3 >> 13) & 1) {

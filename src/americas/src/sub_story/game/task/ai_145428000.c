@@ -76,7 +76,7 @@ void sub_145428000(struct s_145428000_0 *a1)
         if (sub_144da31b0(v5) != 0) {
             v7 = *(ptr_u *)(v4 + 40);
             if (v7 != NULL) {
-                sub_14093fcb0(a1, (uint32_t)v3,   &v8);
+                ((__regs_t (*)(FD_ANYARGS))sub_14093fcb0)(a1, (uint32_t)v3,   &v8);
                 v9 = v4 + 64;
                 if ((uint8_t)sub_1454289d0(*(uint64_u *)v9) != 0) {
                     if ((*(uint8_t *)(v6 + 92) & 1) != 0) {

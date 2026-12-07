@@ -274,7 +274,7 @@ L_b12:
         *(uint32_u *)&local_108[24] = v39->f0x38_32;
         *(uint32_u *)&local_108[12] = v48;
         *(uint32_u *)&local_108[28] = v49;
-        v52 = sub_140623b20((uint32_t)v50, (uint32_t)v51, 255);
+        v52 = ((double (*)(FD_ANYARGS))sub_140623b20)((uint32_t)v50, (uint32_t)v51, 255);
         v53 = sub_140623b40((uint32_t)v50, v51);
         v54 = sub_140623b60(v_shuffle32x4((uint128_t)v50, (uint128_t)v50, 1, 1, 3, 3), v_shuffle32x4((uint128_t)v51, (uint128_t)v51, 1, 1, 3, 3));
         if ((v45 & 4) == 0) {

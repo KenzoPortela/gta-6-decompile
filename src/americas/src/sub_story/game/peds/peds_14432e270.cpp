@@ -16,7 +16,7 @@ struct class_1462f7170 *class_1465c4c30::vf1(struct s_14004dc20_0 *a2)
         return v1;
     }
     if (this->f0x10_8 != 1) {
-        return ((struct class_1462f7170 *)(v1))->vf41(0, 0, 4);
+        return FD_ANY(((struct class_1462f7170 *)(v1))->vf41(0, 0, 4));
     }
-    return ((struct class_1462f7170 *)(v1))->vf40(0, 0, 0);
+    return FD_ANY(((struct class_1462f7170 *)(v1))->vf40(0, 0, 0));
 }

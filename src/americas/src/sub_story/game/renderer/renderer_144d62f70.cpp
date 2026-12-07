@@ -14,5 +14,5 @@ void class_146741b60::vf11(uint32_t a2, struct s_140aa0d40_1 *a3)
     if (a2 < 4) {
         return;
     }
-    sub_145490090((void *)this + 112, (void *)a3 + 96); return;
+    sub_145490090(((struct s_14041fc70_0 *)(((char *)((void *)this)) + 112)), ((struct s_140d5fa90_0 *)(((char *)((void *)a3)) + 96))); return;
 }

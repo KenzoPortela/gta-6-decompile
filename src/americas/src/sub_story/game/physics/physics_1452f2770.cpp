@@ -14,7 +14,7 @@ uint64_t class_14633c140::vf22()
     if (v1 != (uint64_t)sub_145028510) {
         v2 = ((fn_t)v1)(this, sub_145028510);
     } else {
-        v2 = sub_145028510(this, 16);
+        v2 = ((uint64_t (*)(FD_ANYARGS))sub_145028510)(this, 16);
     }
     if (v2 != 0) {
         v3 = *(uint8_t *)(v2 + *(uint8_t *)&g_14abc3b60 + 192);

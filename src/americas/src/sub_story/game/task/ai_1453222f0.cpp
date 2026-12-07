@@ -11,11 +11,11 @@
 
 void class_1465fd810::vf1(struct s_1400535c0_34 *a2, struct class_14659e650 *a3)
 {
-    if ((uint8_t)sub_144d9f880(a3, *(uint64_u *)&g_146cee328) == 0) {
-        sub_140118360(this, a2, a3); return;
+    if ((uint8_t)sub_144d9f880(a3, ((void *)(*(uint64_u *)&g_146cee328))) == 0) {
+        sub_140118360(((struct class_146307100 *)(this)), a2, a3); return;
     }
     if (a2 == NULL) {
         return;
     }
-    sub_1405e0460((void *)this + 40, a2); return;
+    sub_1405e0460(((struct s_1405e0540_0 *)(((char *)((void *)this)) + 40)), a2); return;
 }

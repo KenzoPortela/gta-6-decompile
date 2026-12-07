@@ -29,7 +29,7 @@ void sub_14583d120(struct s_14583d120_0 *a1)
     v3 = v1->f0xf_8;
     v1->f0x10_8 = v3;
     v1->f0xf_8 = 0;
-    sub_14583d160(a1, v3); return;
+    ((void (*)(FD_ANYARGS))sub_14583d160)(a1, v3); return;
 }
 
 void sub_14583d160(struct s_14583d180_1 *a1)
@@ -84,7 +84,7 @@ L_b10:
         v9 = v8;
     } else {
         v10 = v8 >> 1;
-        sub_140fdaec0((void *)a1 + 104, (v8 > 1 ? v10 : 1) + v8, (uint8_t)v10);
+        ((void (*)(FD_ANYARGS))sub_140fdaec0)((void *)a1 + 104, (v8 > 1 ? v10 : 1) + v8, (uint8_t)v10);
         v9 = a1->f0x6c_32;
     }
     v11 = (void *)a1->f0x70_64;

@@ -47,7 +47,7 @@ void sub_1440fb2d0(struct s_1440fb2d0_0 *a1)
     if ((uint8_t)sub_1450e1330(v1, 23) == 0) {
         return;
     }
-    v2 = (struct s_1440fb2d0_33 *)sub_1450e1520(a1->f0x9c_32, 23);
+    v2 = (struct s_1440fb2d0_33 *)((void * (*)(FD_ANYARGS))sub_1450e1520)(a1->f0x9c_32, 23);
     if (v2 == NULL) {
         return;
     }

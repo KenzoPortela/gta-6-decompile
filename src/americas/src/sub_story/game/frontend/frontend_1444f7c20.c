@@ -49,7 +49,7 @@ int32_t sub_1444f7c20(struct s_1444f7c20_0 *a1, struct s_1444f7c20_1 *a2)
     if (!(v7 > 0.0f)) {
         v8 = NULL;
     } else {
-        sub_141a85900(v4,   &v9);
+        ((void (*)(FD_ANYARGS))sub_141a85900)(v4,   &v9);
         if (v7 > as_f32((uint32_t)v9)) {
             return 0;
         }
@@ -57,7 +57,7 @@ int32_t sub_1444f7c20(struct s_1444f7c20_0 *a1, struct s_1444f7c20_1 *a2)
     }
     v10 = a2->f0xc_f32;
     if (v10 > 0.0f) {
-        sub_141a85900(v4,   &v11);
+        ((void (*)(FD_ANYARGS))sub_141a85900)(v4,   &v11);
         if (as_f32((uint32_t)v11) > v10) {
             return 0;
         }

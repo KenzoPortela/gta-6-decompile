@@ -37,7 +37,7 @@ int8_t sub_14548eb50(void *a1)
         if (v8 != (uint64_t)class_1462e68f0__vf66) {
             v9 = as_f32(((uint32_t (*)(FD_ANYARGS))((fn_t)v8))(v7));
         } else {
-            class_1462e68f0__vf66((struct class_1462e68f0 *)v7,   &v10);
+            ((struct s_144f2b490_16 * (*)(FD_ANYARGS))class_1462e68f0__vf66)((struct class_1462e68f0 *)v7,   &v10);
             v9 = as_f32((uint32_t)v10);
         }
         local_f8 = *(uint128_t *)((void *)v7 + 112);

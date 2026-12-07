@@ -9,8 +9,8 @@
 struct class_1465e8530 *class_1465e8530::ctor()
 {
     ((struct class_1465e78a0 *)((struct class_1465e78a0 *)((uint64_t)this + 8)))->ctor();
-    this->vt = (void *)&g_1465e8530;
-    *(uint128_u *)((void *)this + 80) = 0;
+    this->vt = ((struct class_1465e8530_vtbl *)((void *)&g_1465e8530));
+    *(uint128_u *)(((char *)((void *)this)) + 80) = 0;
     this->f0x60_64 = 0;
     this->f0x48_64 = 0x8cc5dc4d8451f94f;
     return this;

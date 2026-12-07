@@ -15,10 +15,10 @@ uint64_t class_1465a9a80::vf31()
     uint64_t v2;
     struct s_145501700_0 *v3;
 
-    v1 = (struct s_14412b3c0_32 *)sub_144da3240(this->f0x40_64);
-    v2 = sub_1453df200(v1->f0x30_8);
+    v1 = (struct s_14412b3c0_32 *)sub_144da3240(((struct class_1465fb480 *)(this->f0x40_64)));
+    v2 = ((uint64_t)(sub_1453df200(v1->f0x30_8)));
     if (v2 != 0) {
-        v3 = *(ptr_u *)&g_149fd6820;
+        v3 = ((struct class_1461ddc20 *)(*(ptr_u *)&g_149fd6820));
         if (v3 != NULL) {
             v2 = sub_145501700(v3, v1, 0.0, 1);
         }

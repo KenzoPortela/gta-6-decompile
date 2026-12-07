@@ -48,7 +48,7 @@ int8_t class_146602810::vf4(struct s_14004dc20_0 *a2)
     }
     v4 = (struct s_1444294d0_34 *)sub_144da10f0(v1->f0x9c_32);
     if (v4 != NULL) {
-        v5 = (struct s_140cebb50_0 *)sub_144f3ea40(v4->f0x668_64, 298);
+        v5 = (struct s_140cebb50_0 *)sub_144f3ea40(((struct class_146628a10 *)(v4->f0x668_64)), 298);
         if (v5 != NULL) {
             v6 = (struct s_142b4d070_0 *)sub_141ca7430(v5, v2);
             if (v6 != NULL) {

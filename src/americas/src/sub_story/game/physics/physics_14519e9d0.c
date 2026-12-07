@@ -24,7 +24,7 @@ void sub_14519e9d0(struct s_14519e9d0_0 *a1)
             sub_14519e9d0(v1);
         }
     } else {
-        class_1464801c0__vf45((struct class_1464801c0 *)v1, 48);
+        ((int32_t (*)(FD_ANYARGS))class_1464801c0__vf45)((struct class_1464801c0 *)v1, 48);
     }
     sub_14519ea40(a1->f0xf8_64); return;
 }

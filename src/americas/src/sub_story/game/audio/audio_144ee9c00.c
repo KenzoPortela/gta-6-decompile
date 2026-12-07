@@ -60,7 +60,7 @@ int8_t sub_144ee9c20(uint64_t a1)
         }
         v7 = *(ptr_u *)(v1 + 56);
         if (v7 != NULL) {
-            sub_144ee9db0(v7->f0x20_64,   &v8);
+            ((__regs_t (*)(FD_ANYARGS))sub_144ee9db0)(v7->f0x20_64,   &v8);
             v9 = f32_unordered(as_f32((uint32_t)v8), 1.0f);
             if (f32_lessgreater(as_f32((uint32_t)v8), 1.0f) || v9) {
                 return 0;
@@ -71,7 +71,7 @@ int8_t sub_144ee9c20(uint64_t a1)
         if (v11 != NULL && (v11->f0xb79_8 & 8) != 0) {
             v12 = v11->f0x688_64;
             if (sub_1450021b0(v12) != 0) {
-                sub_144ee9db0(*(uint64_u *)(*(uint64_u *)(*(uint64_u *)(*(uint64_u *)&g_14abbf348 + 40) + ((uint32_t)(uint16_t)v12 << 4)) + 32),   &v13);
+                ((__regs_t (*)(FD_ANYARGS))sub_144ee9db0)(*(uint64_u *)(*(uint64_u *)(*(uint64_u *)(*(uint64_u *)&g_14abbf348 + 40) + ((uint32_t)(uint16_t)v12 << 4)) + 32),   &v13);
                 if (f32_lessgreater(as_f32((uint32_t)v13), 1.0f) || f32_unordered(as_f32((uint32_t)v13), 1.0f)) {
                     return 0;
                 }

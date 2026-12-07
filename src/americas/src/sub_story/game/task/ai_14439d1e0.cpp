@@ -30,15 +30,15 @@ void class_146400e18::sub_14439d1e0()
                 do {
                     v9 = *(uint32_u *)v5;
                     v10 = (void *)this->f0x10_64;
-                    v11 = *(ptr_u *)(v10 + (v9 << 3));
+                    v11 = *(ptr_u *)(((char *)(v10)) + (v9 << 3));
                     if (v11 != NULL) {
                         VCALL(v11, 0)(v11, 1);
                         v10 = (void *)this->f0x10_64;
                         v9 = *(uint32_u *)v5;
                     }
-                    v12 = v10 + (v9 << 3);
-                    v13 = v12 + 8;
-                    memmove(v12, v13, v10 + ((uint64_t)this->f0xc_32 << 3) - (uint64_t)v13);
+                    v12 = ((char *)(v10)) + (v9 << 3);
+                    v13 = ((char *)(v12)) + 8;
+                    memmove(v12, v13, ((uint64_t)(((char *)(v10)) + ((uint64_t)this->f0xc_32 << 3) - (uint64_t)v13)));
                     this->f0xc_32 = this->f0xc_32 - 1;
                     v14 = v8 - 1;
                     v8 = v14;
@@ -52,20 +52,20 @@ void class_146400e18::sub_14439d1e0()
                     v18 = (void *)(v5 + 8);
                     v19 = *(uint32_u *)v18;
                     v20 = (void *)this->f0xa0_64;
-                    v21 = *(ptr_u *)(v20 + (v19 << 3));
+                    v21 = ((struct s_1402ad380_34 *)(*(ptr_u *)(((char *)(v20)) + (v19 << 3))));
                     if (v21 == NULL) goto continue_b16;
                     v21->f0xc_32 = 0;
                     v22 = v21->f0x10_64;
                     if (v22 != 0) {
                         sub_144d9c130(v22);
                     }
-                    sub_144d9c130(v21, 24);
+                    ((void (*)(FD_ANYARGS))sub_144d9c130)(v21, 24);
                     v20 = (void *)this->f0xa0_64;
                     v19 = *(uint32_u *)v18;
                 continue_b16:
-                    v23 = v20 + (v19 << 3);
-                    v24 = v23 + 8;
-                    memmove(v23, v24, v20 + ((uint64_t)this->f0x9c_32 << 3) - (uint64_t)v24);
+                    v23 = ((char *)(v20)) + (v19 << 3);
+                    v24 = ((char *)(v23)) + 8;
+                    memmove(v23, v24, ((uint64_t)(((char *)(v20)) + ((uint64_t)this->f0x9c_32 << 3) - (uint64_t)v24)));
                     this->f0x9c_32 = this->f0x9c_32 - 1;
                     v25 = v17 - 1;
                     v17 = v25;
@@ -75,14 +75,14 @@ void class_146400e18::sub_14439d1e0()
             v27 = (void *)this->f0xc8_64;
             v2 = v2 + 1;
             if (v2 < v26) {
-                v28 = v27 + v2 * 24;
+                v28 = ((char *)(v27)) + v2 * 24;
                 *(uint32_u *)v28 = *(uint32_u *)v28 - *(uint32_u *)v6;
-                v29 = v28 + 8;
+                v29 = ((char *)(v28)) + 8;
                 *(uint32_u *)v29 = *(uint32_u *)v29 - *(uint32_u *)v15;
             }
-            v30 = v27 + v4;
-            v31 = v30 + 24;
-            memmove(v30, v31, v27 + v26 * 24 - (uint64_t)v31);
+            v30 = ((char *)(v27)) + v4;
+            v31 = ((char *)(v30)) + 24;
+            memmove(v30, v31, ((uint64_t)(((char *)(v27)) + v26 * 24 - (uint64_t)v31)));
             v32 = this->f0xc4_32 - 1;
             this->f0xc4_32 = v32;
             v3 = v32;

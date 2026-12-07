@@ -37,7 +37,7 @@ void sub_144ad4090(void *a1, struct class_1466d18e0 *a2, struct s_144ad4090_2 *a
         v5 = ~v4 & v3;
         v6 = v2 < 5 ? v2 : 5;
         v7 = ~(v6 >> 31) & v6;
-        v8 = sub_144e73f50(a3->f0x370_64, a3->f0x378_16, (uint8_t)v4);
+        v8 = ((int32_t (*)(FD_ANYARGS))sub_144e73f50)(a3->f0x370_64, a3->f0x378_16, (uint8_t)v4);
         v9 = v5 * 3;
         v10 = v8 + 4;
         v11 = (uint8_t)v8 == 0 ? (uint32_t)((v9 << 1) + 6) * (v7 + 1) : 24;

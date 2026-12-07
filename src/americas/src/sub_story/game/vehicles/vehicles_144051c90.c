@@ -54,7 +54,7 @@ struct s_145af7500_0 *sub_144051d60(void)
 {
     struct s_145af7500_0 *v1;
 
-    v1 = (struct s_145af7500_0 *)sub_144d9c160(296, 8);
+    v1 = (struct s_145af7500_0 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(296, 8);
     if (v1 != NULL) {
         sub_145af7500(v1);
     }

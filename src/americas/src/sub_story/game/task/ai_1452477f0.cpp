@@ -19,7 +19,7 @@ int8_t class_146516450::vf1()
         v3 = 0;
         v4 = v1;
         for (;;) {
-            v5 = *(uint16_u *)((void *)this + (v3 << 2) + 152);
+            v5 = *(uint16_u *)(((char *)((void *)this)) + (v3 << 2) + 152);
             v4 = v5 != 0xffff;
             if (v5 == 0xffff) {
                 return v4;

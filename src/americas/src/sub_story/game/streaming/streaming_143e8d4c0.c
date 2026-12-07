@@ -17,7 +17,7 @@ uint64_t sub_143e8d4c0(struct s_143e8d4c0_0 *a1)
     }
     sub_140004b40(&g_14aad44e0);
     v1 = (struct s_143e8d4c0_32 *)a1->f0x0_64;
-    v2 = sub_141a4a9d0(v1->f0x0_32, v1->f0x8_32, (uint8_t)v1->f0x10_32);
+    v2 = ((int32_t (*)(FD_ANYARGS))sub_141a4a9d0)(v1->f0x0_32, v1->f0x8_32, (uint8_t)v1->f0x10_32);
     *(uint64_u *)a1->f0x8_64 = (int32_t)v2;
     return sub_144d9dab0(&g_14aad44e0);
 }

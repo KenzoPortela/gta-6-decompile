@@ -20,11 +20,11 @@ struct class_1466b6db0 *class_1466b6db0::ctor_4(struct s_140fdecc0_1 *a2, struct
     v1 = a5;
     v2 = a6;
     ((struct class_1466c1a00 *)((struct class_1466c1a00 *)this))->ctor(a2);
-    this->vt = (void *)&g_1466b6db0;
-    sub_145419390((void *)this + 592, a3);
-    sub_14002fc10((void *)this + 672);
-    sub_144dc7960((void *)this + 704);
-    sub_14002fc10((void *)this + 800);
+    this->vt = ((struct class_1466b6db0_vtbl *)((void *)&g_1466b6db0));
+    sub_145419390(((struct s_1402b1050_0 *)(((char *)((void *)this)) + 592)), a3);
+    sub_14002fc10(((char *)((void *)this)) + 672);
+    sub_144dc7960(((struct s_140687010_33 *)(((char *)((void *)this)) + 704)));
+    sub_14002fc10(((char *)((void *)this)) + 800);
     this->f0x342_16 = 0;
     this->f0x344_32 = as_u32(a4);
     this->f0x348_32 = 0x7f7fffff;

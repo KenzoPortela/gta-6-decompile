@@ -140,8 +140,8 @@ void sub_144dd1ca0(struct s_144dd1ca0_0 *a1)
         v8 = (struct s_144dd1ca0_33 *)a1->f0x10_64;
         v9 = atomic_add32((uint64_t)&v8->f0x30_32, 0xffffffff);
         if (v9 == 1) {
-            sub_144e3f350(v8, 252);
-            sub_144d9c130(v8, 64); return;
+            ((void (*)(FD_ANYARGS))sub_144e3f350)(v8, 252);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v8, 64); return;
         }
         break;
     case 4: case 5: case 11: case 12: case 13: case 14: case 19:
@@ -153,7 +153,7 @@ void sub_144dd1ca0(struct s_144dd1ca0_0 *a1)
         }
         break;
     case 7:
-        sub_144ea36f0(a1->f0x10_64, 252); return;
+        ((void (*)(FD_ANYARGS))sub_144ea36f0)(a1->f0x10_64, 252); return;
     case 8:
         v3 = (struct s_144dd1ca0_33 *)a1->f0x10_64;
         v11 = atomic_add32((uint64_t)&v3->f0x18_32, 0xffffffff);
@@ -163,7 +163,7 @@ void sub_144dd1ca0(struct s_144dd1ca0_0 *a1)
         }
         break;
     case 9:
-        sub_144dd1d70(*(uint64_u *)(a1->f0x28_64 + 48), 252); return;
+        ((void (*)(FD_ANYARGS))sub_144dd1d70)(*(uint64_u *)(a1->f0x28_64 + 48), 252); return;
     case 18:
         break;
     default:

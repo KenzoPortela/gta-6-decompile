@@ -85,7 +85,7 @@ void sub_1454c2220(void)
                 }
             }
             *(uint64_u *)v13 = v14->f0x10_64;
-            sub_144d9c130(v14, 24);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v14, 24);
             *(uint32_u *)&g_149e40c68 = *(uint32_u *)&g_149e40c68 - 1;
             v5 = *(uint32_u *)&g_149e40c60;
         }

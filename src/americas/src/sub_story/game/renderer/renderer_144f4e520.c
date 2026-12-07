@@ -49,7 +49,7 @@ void sub_144f4e520(struct s_144f4e520_0 *a1)
         do {
             v7 = (struct s_144f4e520_32 *)sub_144ef6cc0(*(uint16_u *)((void *)a1 + ((uint64_t)v6 << 1) + 5144));
             if ((uint8_t)sub_144f4e770(v7, 0.0f) == 0 || (v7->f0x250_64 == 0 && (int32_t)a1->f0x1400_32 > 0)) {
-                sub_1409996b0(a1, v7,   &v8);
+                ((void (*)(FD_ANYARGS))sub_1409996b0)(a1, v7,   &v8);
                 v6 = v6 - 1;
             } else {
                 a1->f0x16f4_8 = a1->f0x16f4_8 | (v7->f0x294_32 != -1);
@@ -60,7 +60,7 @@ void sub_144f4e520(struct s_144f4e520_0 *a1)
                 }
                 v8 = sub_14093ba80(a1, v7);
                 if ((uint8_t)v8 == 0) {
-                    sub_1410ef380(v7,   &v8);
+                    ((void (*)(FD_ANYARGS))sub_1410ef380)(v7,   &v8);
                 }
             }
         continue_b9:

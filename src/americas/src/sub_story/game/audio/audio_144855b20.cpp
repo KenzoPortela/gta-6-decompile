@@ -27,7 +27,7 @@ void class_1461de690::vf10()
     if (v1 == NULL) {
         return;
     }
-    v2 = as_f32((uint32_t)sub_1407aebe0(this));
+    v2 = as_f32((uint32_t)sub_1407aebe0(((struct s_1407aebe0_0 *)(this))));
     if (!(1.0f > v2)) {
         this->f0xe8_32 = v1->f0x25_32;
         v3 = (this->f0xf8_8 & 0xfe) | (v1->f0x29_8 & 1);
@@ -37,7 +37,7 @@ void class_1461de690::vf10()
         this->f0xf4_32 = v1->f0x33_32;
         v4 = v1->f0x2f_32;
         v5 = (struct s_144dd3550_0 *)sub_144ddb100(0);
-        sub_144dd3330(v4, &local_24);
+        sub_144dd3330(((void *)(v4)), &local_24);
         v6 = (struct s_144855b20_33 *)sub_144dd3550(v5, local_24, 204);
         if (v6 == NULL) {
             return;

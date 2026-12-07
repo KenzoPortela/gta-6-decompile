@@ -189,7 +189,7 @@ uint64_t sub_144f979d0(struct s_144f979d0_0 *a1, float a2, uint8_t a3, uint64_t 
     sub_144f97b70(a1, local_79);
     v2 = *(uint8_t *)local_79;
     if (((v2 == 4) | ((v2 == 3) & v1)) == 1 && *(uint8_t *)(a1->f0x0_64 + 48) == 3) {
-        return sub_144eecf60(a1, 1);
+        return ((uint64_t (*)(FD_ANYARGS))sub_144eecf60)(a1, 1);
     }
     v3 = *(uint8_t *)((void *)a1 + (uint64_t)*(uint8_t *)&g_149e40e88 * 6 + 26);
     if (v3 == 30) {

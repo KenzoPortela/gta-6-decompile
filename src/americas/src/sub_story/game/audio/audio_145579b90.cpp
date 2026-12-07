@@ -16,7 +16,7 @@ void *class_14646dd30::vf47(void *a2)
     if (v3 != (uint64_t)class_14646dd30__vf48) {
         v4 = ((uint32_t (*)(FD_ANYARGS))((fn_t)v3))(this, class_14646dd30__vf48);
     } else {
-        v4 = (uint32_t)class_14646dd30__vf48(this, 128);
+        v4 = (uint32_t)((float (*)(FD_ANYARGS))class_14646dd30__vf48)(this, 128);
     }
     *(uint128_t *)a2 = v_fmul32x4(v_shuffle32x4((uint128_t)v4, (uint128_t)v4, 0, 0, 0, 0), v_shuffle32x4(v1, insert128(__clobbered_xmm1, as_u32((float)(int64_t)(uint64_t)v2), 0, 32), 0, 4, -1, -1));
     return a2;

@@ -28,7 +28,7 @@ uint64_t sub_14457e930(struct s_14457e930_0 *a1, int32_t a2, int32_t a3, uint32_
             *(uint32_u *)&local_48[20] = a3;
             *(uint32_u *)&local_48[24] = a4;
             *(uint16_u *)&local_48[28] = 0;
-            sub_14457e9c0(a1, local_48);
+            sub_14457e9c0(((struct class_146630ff0 *)(a1)), ((struct class_146633800 *)(local_48)));
             *(ptr_u *)local_48 = (void *)&g_146632fc0;
             v4 = *(ptr_u *)&local_48[8];
             if (v4 == NULL) {
@@ -61,9 +61,9 @@ void sub_14457e9c0(struct s_14457e9c0_0 *a1, struct class_146633800 *a2)
         return;
     }
     v3 = (struct s_1445658d0_0 *)a1->f0x58_64;
-    v4 = (struct class_146633800 *)sub_1445658d0(v3, 32, (void *)v3 + 112);
+    v4 = (struct class_146633800 *)sub_1445658d0(v3, 32, ((struct s_140004b40_0 *)(((char *)((void *)v3)) + 112)));
     if (v4 != NULL) {
-        v4->vt = (void *)&g_146632fc0;
+        v4->vt = ((struct class_146633800_vtbl *)((void *)&g_146632fc0));
         v5 = (void *)a2->f0x8_64;
         if (v5 == NULL) {
             v6 = 0;
@@ -72,13 +72,13 @@ void sub_14457e9c0(struct s_14457e9c0_0 *a1, struct class_146633800 *a2)
             v6 = a2->f0x8_64;
         }
         v4->f0x8_64 = v6;
-        v4->vt = (void *)&g_146633800;
+        v4->vt = ((struct class_146633800_vtbl *)((void *)&g_146633800));
         v4->f0x10_64 = a2->f0x10_64;
         v4->f0x18_32 = a2->f0x18_32;
         v4->f0x1c_16 = a2->f0x1c_16;
     }
     if ((((uint8_t (*)(FD_ANYARGS))a2->vt->vf3)(a2)   & 0x10) != 0) {
-        sub_144565970(a1->f0x58_64); return;
+        sub_144565970(((struct class_1466310c8 *)(a1->f0x58_64))); return;
     }
     return;
 }
@@ -136,7 +136,7 @@ uint64_t sub_14457eb40(struct s_14457eb40_0 *a1, int32_t a2, int32_t a3, uint32_
             *(uint32_u *)&local_48[20] = a3;
             *(uint32_u *)&local_48[24] = a4;
             *(uint16_u *)&local_48[28] = 1;
-            sub_14457e9c0(a1, local_48);
+            sub_14457e9c0(a1, ((struct class_146633800 *)(local_48)));
             *(ptr_u *)local_48 = (void *)&g_146632fc0;
             v4 = *(ptr_u *)&local_48[8];
             if (v4 == NULL) {

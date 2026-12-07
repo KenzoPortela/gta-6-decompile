@@ -23,13 +23,13 @@ uint64_t class_146340560::vf1(struct s_140490ae0_38 *a2)
     v3 = ((uint64_t)v1 << 3) + ((uint64_t)v1 << 5);
     v4 = 0;
     for (;;) {
-        if (*(uint64_u *)(v2 + v4 + 32) != 0) break;
+        if (*(uint64_u *)(((char *)(v2)) + v4 + 32) != 0) break;
         v4 = v4 + 40;
         if (v3 == v4) {
             v5 = 0.0f;
             v6 = 0;
             for (;;) {
-                v7 = v5 + *(float_u *)(v2 + v6 + 24);
+                v7 = v5 + *(float_u *)(((char *)(v2)) + v6 + 24);
                 v6 = v6 + 40;
                 if (v3 != v6) {
                     v5 = v7;
@@ -46,31 +46,31 @@ uint64_t class_146340560::vf1(struct s_140490ae0_38 *a2)
             *(uint64_u *)v8 = v10;
             v11 = v7 * 1.1920929e-7f * (float)(int32_t)((uint32_t)v10 & 0x7fffff);
             do {
-                v12 = v11 - *(float_u *)(v2 + 24);
+                v12 = v11 - *(float_u *)(((char *)(v2)) + 24);
                 v11 = v12;
                 if (0.0f >= v12) {
                     return (uint64_t)v2;
                 }
-                v2 = v2 + 40;
+                v2 = ((char *)(v2)) + 40;
                 v3 = v3 - 40;
             } while (v3 != 0);
             return 0;
         }
     }
-    v13 = (void *)a2 + 8;
+    v13 = ((char *)((void *)a2)) + 8;
     v14 = 0;
     v15 = 0;
     v16 = 0.0f;
     do {
         if (v14 != 64) {
-            v17 = v2 + v15;
-            v18 = *(ptr_u *)(v17 + 32);
+            v17 = ((char *)(v2)) + v15;
+            v18 = ((struct class_146600350 *)(*(ptr_u *)(((char *)(v17)) + 32)));
             if (v18 != NULL) {
-                if ((uint8_t)sub_14519fae0(v18, v13) == 0) goto continue_b17;
+                if ((uint8_t)sub_14519fae0(v18, ((struct s_1400704c0_1 *)(v13))) == 0) goto continue_b17;
             }
             *(ptr_u *)(local_278 + ((uint64_t)v14 << 3) + 48) = v17;
             v14 = v14 + 1;
-            v16 = v16 + *(float_u *)(v17 + 24);
+            v16 = v16 + *(float_u *)(((char *)(v17)) + 24);
         }
     continue_b17:
         v15 = v15 + 40;
@@ -88,7 +88,7 @@ uint64_t class_146340560::vf1(struct s_140490ae0_38 *a2)
         v24 = v16 * 1.1920929e-7f * (float)(int32_t)((uint32_t)v21 & 0x7fffff);
         do {
             v2 = *(ptr_u *)(local_278 + v23 + 48);
-            v25 = v24 - *(float_u *)(v2 + 24);
+            v25 = v24 - *(float_u *)(((char *)(v2)) + 24);
             v24 = v25;
             if (0.0f >= v25) {
                 return (uint64_t)v2;

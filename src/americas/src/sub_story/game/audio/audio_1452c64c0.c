@@ -289,7 +289,7 @@ void sub_1452c68b0(struct s_1452c68b0_0 *a1, struct s_1452c68b0_1 *a2)
         v9 = v5;
     } else {
         v10 = v5 >> 1;
-        sub_140fdaec0((void *)v3 + 8, (v5 > 1 ? v10 : 1) + v5, (uint8_t)v10);
+        ((void (*)(FD_ANYARGS))sub_140fdaec0)((void *)v3 + 8, (v5 > 1 ? v10 : 1) + v5, (uint8_t)v10);
         v9 = v3->f0xc_32;
         v4 = (void *)v3->f0x10_64;
     }
@@ -520,7 +520,7 @@ L_b6:
             v15 = v14;
         } else {
             v16 = v14 >> 1;
-            sub_1433e37e0((v14 > 1 ? v16 : 1) + v14, (uint8_t)v16);
+            ((void (*)(FD_ANYARGS))sub_1433e37e0)((v14 > 1 ? v16 : 1) + v14, (uint8_t)v16);
             v15 = *(uint32_u *)&g_14875c09c;
         }
         v17 = *(ptr_u *)&g_14875c0a0;

@@ -18,7 +18,7 @@ uint64_t sub_14582f9c0(void *a1)
     v2 = (void *)sub_141c55690();
     sub_140715f40(v1, v2);
     sub_14582fa00(a1);
-    return sub_140704900(sub_140643cd0());
+    return ((uint64_t (*)(FD_ANYARGS))sub_140704900)(sub_140643cd0());
 }
 
 void sub_14582fa00(uint64_t a1)

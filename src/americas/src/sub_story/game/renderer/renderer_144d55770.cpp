@@ -28,7 +28,7 @@ void class_146747f10::vf11(uint32_t a2, struct s_140aa0d40_1 *a3)
     if (a2 == 1) {
         return;
     }
-    sub_140d3f3e0((void *)a3 + 32, local_38, &local_30);
+    sub_140d3f3e0(((struct s_140aa0d40_1 *)(((char *)((void *)a3)) + 32)), local_38, &local_30);
     if (*(uint8_t *)local_38 != 1) {
         return;
     }
@@ -39,11 +39,11 @@ void class_146747f10::vf11(uint32_t a2, struct s_140aa0d40_1 *a3)
     if (a2 < 3) {
         return;
     }
-    sub_140d3f3e0((void *)a3 + 64, &local_39, local_38);
+    sub_140d3f3e0(((struct s_140aa0d40_1 *)(((char *)((void *)a3)) + 64)), &local_39, local_38);
     if (local_39 != 1) {
         return;
     }
-    sub_140d3f3e0((void *)a3 + 96, &local_39, &local_28);
+    sub_140d3f3e0(((struct s_140aa0d40_1 *)(((char *)((void *)a3)) + 96)), &local_39, &local_28);
     if (local_39 == 1) {
         v3 = *(uint64_u *)local_38;
         if ((((~v3 & 0x7ff0000000000000) == 0) & (v3 << 12 != 0)) == 0) {

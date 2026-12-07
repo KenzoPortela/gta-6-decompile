@@ -85,14 +85,14 @@ void sub_1457d0560(struct class_146417250 *a1, struct s_1457d0560_1 *a2)
     sub_1452444e0(local_88, &local_a8);
     v32 = *(uint32_u *)&local_88[16];
     local_b8 = *(uint128_t *)local_88;
-    sub_144edcc50(&local_b8, v32, 1,   &v33);
+    ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_b8, v32, 1,   &v33);
     *(uint32_u *)&local_88[16] = 0;
     *(uint128_t *)local_88 = 0;
     local_c8 = v20;
     sub_1452444e0(local_88, &local_c8);
     v34 = *(uint32_u *)&local_88[16];
     local_d8 = *(uint128_t *)local_88;
-    sub_144edcc50(&local_d8, v34, 1,   &v35);
+    ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_d8, v34, 1,   &v35);
     v36 = sub_141886930(a2->f0xd4_32, v33, v35);
     if (a1->f0x32c_32 < 2) {
         a1->f0x32c_32 = (uint32_t)(as_f32((uint32_t)v36) > 0.0f) | 2;

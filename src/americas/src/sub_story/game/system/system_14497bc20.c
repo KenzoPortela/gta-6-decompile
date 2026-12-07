@@ -89,7 +89,7 @@ int8_t sub_14497bc20(struct s_14497bc20_0 *a1, void *a2)
                     sub_14497c000(v2);
                     sub_14497c090(v2, v2->f0x50_32, (v19 << 4) + 1);
                     sub_14497c0d0(v2, *(int16_u *)(v6 + ((int64_t)*(int32_u *)(g_14674af00 + v21) << 1)) > -1, 1);
-                    sub_14497c190(v2, v16, v20,   &v18);
+                    ((void (*)(FD_ANYARGS))sub_14497c190)(v2, v16, v20,   &v18);
                     v19 = 0;
                     v16 = (void *)v2->f0x60_64;
                     v20 = 0;

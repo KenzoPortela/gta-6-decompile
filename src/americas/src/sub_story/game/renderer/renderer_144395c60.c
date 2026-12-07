@@ -63,7 +63,7 @@ void sub_144395c70(struct s_144395c70_0 *a1)
                 if (v11 != NULL) {
                     sub_144d9c130(v11);
                 }
-                sub_144d9c130(v10, 24);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v10, 24);
             }
             if (v4 == v3) {
                 v14 = v3;

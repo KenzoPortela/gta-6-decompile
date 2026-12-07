@@ -33,7 +33,7 @@ void sub_143ae6390(void *a1)
         if ((uint8_t)sub_144e9b250(v6) == 0) {
             v7 = (struct s_14015dfe0_0 *)sub_1454bc500(*(uint32_u *)(v6 + 156));
             if (v7 != NULL) {
-                sub_14015dfe0(v7, (__clobbered_rdx & 0xffffffffffffff00) | 1); return;
+                ((void (*)(FD_ANYARGS))sub_14015dfe0)(v7, (__clobbered_rdx & 0xffffffffffffff00) | 1); return;
             }
         }
     }

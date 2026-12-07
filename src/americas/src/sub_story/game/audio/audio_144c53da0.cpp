@@ -10,10 +10,10 @@
 void class_146714000::sub_144c53da0()
 {
     if (this->f0x1d8_64 != 0) {
-        sub_140004b40(&g_14ab440e0);
+        sub_140004b40(((struct s_140004b40_0 *)(&g_14ab440e0)));
         sub_145823680(this->f0x1d8_64);
         this->f0x1d8_64 = 0;
-        sub_144d9dab0(&g_14ab440e0); return;
+        sub_144d9dab0(((struct s_140004b40_0 *)(&g_14ab440e0))); return;
     }
     return;
 }

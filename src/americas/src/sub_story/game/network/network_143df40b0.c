@@ -18,7 +18,7 @@ void *sub_143df40d0(struct s_143df40d0_0 *a1)
     void *v3;
 
     v1 = (struct s_143df40d0_32 *)a1->f0x0_64;
-    sub_143df40b0(v1->f0x0_64, v1->f0x8_64, v1->f0x10_64,   &v2);
+    ((void (*)(FD_ANYARGS))sub_143df40b0)(v1->f0x0_64, v1->f0x8_64, v1->f0x10_64,   &v2);
     v3 = (void *)a1->f0x8_64;
     *(uint64_u *)v3 = v2;
     return v3;

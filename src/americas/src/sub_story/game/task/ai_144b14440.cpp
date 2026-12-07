@@ -15,14 +15,14 @@ struct class_1466d6b00 *class_1466d6b00::ctor(struct class_1461bf888 *a2)
     uint64_t v1, v2;
 
     ((struct class_1465f5630 *)((struct class_1465f5630 *)this))->ctor_2(a2);
-    this->vt = (void *)&g_1466d6b00;
-    *(uint128_u *)((void *)this + 456) = 0;
+    this->vt = ((struct class_1466d6b00_vtbl *)((void *)&g_1466d6b00));
+    *(uint128_u *)(((char *)((void *)this)) + 456) = 0;
     this->f0x1d8_8 = 0;
     this->f0x220_8 = 0;
-    *(v256_u *)((void *)this + 480) = v256(0, 0, 0, 0);
-    *(v256_u *)((void *)this + 512) = v256(0, 0, 0, 0);
-    *(uint128_u *)((void *)this + 552) = 0;
-    *(uint128_u *)((void *)this + 565) = 0;
+    *(v256_u *)(((char *)((void *)this)) + 480) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)this)) + 512) = v256(0, 0, 0, 0);
+    *(uint128_u *)(((char *)((void *)this)) + 552) = 0;
+    *(uint128_u *)(((char *)((void *)this)) + 565) = 0;
     this->f0xd0_32 = (this->f0xd0_32 & 0xfffff800) | 0xe3;
     if ((*(uint8_t *)&g_14a95502c & 8) == 0) {
         v1 = atomic_or64((uint64_t)&g_14a955028, 0x800000000);
@@ -43,7 +43,7 @@ struct class_1466d6b00 *class_1466d6b00::vf4()
     void *v9;
     struct class_1466d6b00 *v10;
 
-    v1 = *(ptr_u *)&g_14ab56668;
+    v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_14ab56668));
     v2 = v1->f0x20_64;
     for (;;) {
         if ((uint32_t)v2 == 0x1fffe) break;
@@ -57,11 +57,11 @@ struct class_1466d6b00 *class_1466d6b00::vf4()
             *(uint32_u *)v8 = *(uint32_u *)v8 | v1->f0x30_32;
             v9 = (void *)v1->f0x0_64;
             if (v9 == NULL) break;
-            v10 = v9 + v1->f0x8_32 * (uint32_t)v2;
+            v10 = ((struct class_1466d6b00 *)(((char *)(v9)) + v1->f0x8_32 * (uint32_t)v2));
             if (v1->f0x18_64 != 0) {
                 sub_14004c030(v1, v10);
             }
-            ((struct class_1466d6b00 *)(v10))->ctor((void *)this + 312);
+            ((struct class_1466d6b00 *)(v10))->ctor(((struct class_1461bf888 *)(((char *)((void *)this)) + 312)));
             return v10;
         }
         v2 = v6 ? v2 : v5;

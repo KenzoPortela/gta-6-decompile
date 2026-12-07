@@ -378,7 +378,7 @@ uint128_t sub_144e66100(struct s_144e66100_0 *a1)
     if (v1) {
         v2 = (struct class_1462e68f0 *)sub_144e66210(a1->f0xe0_64, a1->f0x120_32);
         if (v2 != NULL) {
-            sub_144e7daf0(v2, (__clobbered_rdx & 0xffffffffffffff00) | 1, a1,   &v3);
+            ((uint128_t (*)(FD_ANYARGS))sub_144e7daf0)(v2, (__clobbered_rdx & 0xffffffffffffff00) | 1, a1,   &v3);
             v4 = f32_unordered(as_f32((uint32_t)v3), 0.0f);
             if (f32_lessgreater(as_f32((uint32_t)v3), 0.0f) || v4) {
                 return v3;

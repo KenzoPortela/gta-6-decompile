@@ -16,6 +16,6 @@ uint64_t sub_143cd38f0(struct s_143cd38f0_0 *a1)
     }
     sub_140004b40(&g_14aad44e0);
     v1 = (struct s_143cd38f0_32 *)a1->f0x0_64;
-    sub_143ce15f0(v1->f0x0_32, v1->f0x8_32, v1->f0x10_32, v1->f0x18_32, v1->f0x20_32, v1->f0x28_32 != 0, v1->f0x30_32, v1->f0x38_32);
+    ((void (*)(FD_ANYARGS))sub_143ce15f0)(v1->f0x0_32, v1->f0x8_32, v1->f0x10_32, v1->f0x18_32, v1->f0x20_32, v1->f0x28_32 != 0, v1->f0x30_32, v1->f0x38_32);
     return sub_144d9dab0(&g_14aad44e0);
 }

@@ -5,5 +5,5 @@
 
 int8_t class_14668baa0::vf22(int32_t a2)
 {
-    return (*(uint8_t *)((void *)this + (int64_t)a2 * 24 + 80) & 4) >> 2;
+    return (*(uint8_t *)(((char *)((void *)this)) + (int64_t)a2 * 24 + 80) & 4) >> 2;
 }

@@ -50,11 +50,11 @@ void sub_14501e150(struct s_14501e150_0 *a1)
                 v4 = v4 - 64;
             } while (v4 != 0);
         }
-        sub_144d9c130(v1, 200);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 200);
     }
     v7 = a1->f0x8a0_64;
     if (v7 != 0) {
-        sub_144d9c130(v7, 244);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v7, 244);
     }
     v8 = (struct s_14501e150_33 *)a1->f0x240_64;
     if (v8 != NULL) {
@@ -63,7 +63,7 @@ void sub_14501e150(struct s_14501e150_0 *a1)
         if (v9 != 0) {
             sub_144d9c130(v9);
         }
-        sub_144d9c130(v8, 96);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v8, 96);
     }
     while (a1->f0x1cc_32 != a1->f0x1d0_32) {
         v10 = a1->f0x1c8_32;
@@ -151,7 +151,7 @@ void sub_14501e150(struct s_14501e150_0 *a1)
             if (v21 != NULL) {
                 sub_144d9c130(v21);
             }
-            sub_144d9c130(v19, 32);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v19, 32);
             break;
         } while (v13 <= v14);
     }
@@ -190,7 +190,7 @@ void sub_14501e150(struct s_14501e150_0 *a1)
             if (v36 != NULL) {
                 v36->f0x1608_64 = 123;
                 sub_1404b6840(v36);
-                sub_144d9c130(v36, 48);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v36, 48);
             }
             v35 = v35 + 8;
         } while (v34 != v35);
@@ -279,7 +279,7 @@ void sub_14501e150(struct s_14501e150_0 *a1)
             if (v55 != NULL) {
                 v55->f0x1608_64 = 123;
                 sub_1404b6840(v55);
-                sub_144d9c130(v55, 48);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v55, 48);
             }
             v54 = v54 + 32;
         } while (v53 != v54);
@@ -301,7 +301,7 @@ void sub_14501e150(struct s_14501e150_0 *a1)
             if (v60 != NULL) {
                 v60->f0x1608_64 = 123;
                 sub_1404b6840(v60);
-                sub_144d9c130(v60, 48);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v60, 48);
             }
             v59 = v59 + 8;
         } while (v58 != v59);

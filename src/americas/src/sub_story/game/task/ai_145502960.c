@@ -97,7 +97,7 @@ break_b9:
             if (v29 == NULL) goto continue_b15;
             do {
                 v30 = (struct s_145502960_35 *)v29->f0x8_64;
-                sub_144d9c130(v29, 16);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v29, 16);
                 v26 = v26 - 1;
                 v29 = v30;
             } while (v29 != NULL);

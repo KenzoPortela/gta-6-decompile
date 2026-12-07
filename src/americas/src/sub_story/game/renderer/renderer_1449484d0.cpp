@@ -17,8 +17,8 @@ void *class_1466a21b0::vf1(void *a2)
     } else {
         v2 = ((uint32_t (*)(FD_ANYARGS))VCALL(v1, 1))(v1);
     }
-    v3 = *(uint128_t *)((void *)this + 16);
-    local_28 = v_fmuladd32x4(v_shuffle32x4((uint128_t)v2, (uint128_t)v2, 0, 0, 0, 0), v_fsub32x4(*(uint128_t *)((void *)this + 32), v3), v3);
+    v3 = *(uint128_t *)(((char *)((void *)this)) + 16);
+    local_28 = v_fmuladd32x4(v_shuffle32x4((uint128_t)v2, (uint128_t)v2, 0, 0, 0, 0), v_fsub32x4(*(uint128_t *)(((char *)((void *)this)) + 32), v3), v3);
     sub_144946a70(a2, &local_28);
     return a2;
 }

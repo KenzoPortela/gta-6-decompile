@@ -12,12 +12,12 @@ uint64_t class_1465e2860::vf14(struct s_14435ee50_1 *a2, uint32_t a3, void *a4)
     uint64_t v1;
     uint32_t v2, v3, v4;
 
-    v1 = sub_14536c1f0(*(uint64_u *)(a2->f0x3b30_64 + 16));
+    v1 = sub_14536c1f0(((void *)(*(uint64_u *)(a2->f0x3b30_64 + 16))));
     v2 = (int32_t)(int16_t)v1 - 1;
     if ((uint16_t)v1 != 1) {
         v3 = 0;
         do {
-            sub_14435eeb0(this, v3, a3, a4,   &v1);
+            ((void (*)(FD_ANYARGS))sub_14435eeb0)(this, v3, a3, a4,   &v1);
             v4 = v3 + 1;
             v3 = v4;
         } while (v2 != v3);
@@ -64,7 +64,7 @@ void sub_14435eeb0(struct class_1465e2860 *a1, int32_t a2, uint32_t a3, void *a4
     __chkstk();
     v4 = v3 - v2;
     if (a3 == 0) {
-        sub_1452ff2d0(v4, v3, &local_38[4], 0);
+        sub_1452ff2d0(((void *)(v4)), ((void *)(v3)), &local_38[4], 0);
         v5 = 0.0f;
         v6 = a2;
     } else {
@@ -72,20 +72,20 @@ void sub_14435eeb0(struct class_1465e2860 *a1, int32_t a2, uint32_t a3, void *a4
         v7 = 0;
         do {
             v8 = v6 << 3;
-            *(uint32_u *)(v4 + (v7 << 2)) = *(uint32_u *)(*(uint64_u *)(a4 + (v7 << 3)) + v8 + 60);
+            *(uint32_u *)(v4 + (v7 << 2)) = *(uint32_u *)(*(uint64_u *)(((char *)(a4)) + (v7 << 3)) + v8 + 60);
             v7 = v7 + 1;
         } while (v1 != v7);
-        sub_1452ff2d0(v4, v3, &local_38[4], a3);
+        sub_1452ff2d0(((void *)(v4)), ((void *)(v3)), &local_38[4], a3);
         v9 = 0;
         v10 = 0.0f;
         do {
-            v5 = f32_fma(*(float_u *)(*(uint64_u *)(a4 + (v9 << 3)) + v8 + 56), *(float_u *)(v3 + (v9 << 2)), v10);
+            v5 = f32_fma(*(float_u *)(*(uint64_u *)(((char *)(a4)) + (v9 << 3)) + v8 + 56), *(float_u *)(v3 + (v9 << 2)), v10);
             v9 = v9 + 1;
             v10 = v5;
         } while (v1 != v9);
     }
-    v11 = (void *)a1 + (v6 << 3);
-    *(float_u *)(v11 + 56) = v5;
-    *(uint32_u *)(v11 + 60) = *(uint32_u *)&local_38[4];
+    v11 = ((char *)((void *)a1)) + (v6 << 3);
+    *(float_u *)(((char *)(v11)) + 56) = v5;
+    *(uint32_u *)(((char *)(v11)) + 60) = *(uint32_u *)&local_38[4];
     return;
 }

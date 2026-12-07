@@ -16,7 +16,7 @@ void sub_1450a9d60(struct s_1450a9d60_0 *a1, struct s_1401ea720_1 *a2)
     if (v1 != (uint64_t)sub_145228df0) {
         v2 = (struct s_1450a9d60_32 *)((fn_t)v1)(a1, sub_145228df0);
     } else {
-        v2 = (struct s_1450a9d60_32 *)sub_145228df0((struct class_1466cb1e0 *)a1, 240);
+        v2 = (struct s_1450a9d60_32 *)((struct class_14633ab50 * (*)(FD_ANYARGS))sub_145228df0)((struct class_1466cb1e0 *)a1, 240);
     }
     if (v2 == NULL) {
         return;

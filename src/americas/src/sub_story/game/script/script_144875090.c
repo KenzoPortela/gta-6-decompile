@@ -144,7 +144,7 @@ uint64_t sub_144875090(uint32_t a1, uint32_t a2, uint32_t a3, struct s_145e741e0
                 v34 = v33;
             } else {
                 v35 = v33 >> 1;
-                sub_145e74340((v33 > 1 ? v35 : 1) + v33, (uint8_t)v35);
+                ((void (*)(FD_ANYARGS))sub_145e74340)((v33 > 1 ? v35 : 1) + v33, (uint8_t)v35);
                 v34 = *(uint32_u *)&g_149e71c64;
             }
             v36 = *(ptr_u *)&g_149e71c68;

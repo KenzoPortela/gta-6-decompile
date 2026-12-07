@@ -12,7 +12,7 @@ int8_t class_146533510::vf4(void *a2)
     uint32_t v3;
     uint32_t local_14;
 
-    v1 = *(ptr_u *)(a2 + ((uint64_t)(this->f0xc_32 == 0) << 3) + 24);
+    v1 = ((struct s_1400016d0_33 *)(*(ptr_u *)(((char *)(a2)) + ((uint64_t)(this->f0xc_32 == 0) << 3) + 24)));
     if (v1 == NULL || v1->f0x30_8 != 3) {
         v2 = 0;
     } else {

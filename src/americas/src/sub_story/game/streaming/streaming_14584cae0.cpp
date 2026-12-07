@@ -30,7 +30,7 @@ void *sub_14584cae0(struct s_14584cae0_0 *a1)
             v3 = (struct s_14584cae0_33 *)local_10;
         }
     }
-    sub_14584cb80(v3->f0x10_64, (uint8_t)v1->f0x8_32, v1->f0x10_32,   &v6);
+    ((void (*)(FD_ANYARGS))sub_14584cb80)(v3->f0x10_64, (uint8_t)v1->f0x8_32, v1->f0x10_32,   &v6);
     *(uint64_u *)a1->f0x8_64 = 0;
     v7 = (void *)a1->f0x8_64;
     *(uint32_u *)v7 = v6;
@@ -49,9 +49,9 @@ float sub_14584cb90(uint64_t a1, uint8_t a2, uint32_t a3)
     uint8_t local_78[16];
     uint8_t local_58[32];
 
-    ((struct class_146698b00 *)((struct class_146698b00 *)local_78))->ctor_2(a1, a2, a3);
+    ((struct class_146698b00 *)((struct class_146698b00 *)local_78))->ctor_2(((void *)(a1)), a2, a3);
     *(ptr_u *)local_78 = (void *)&g_14669b070;
-    sub_144e48af0(local_78, &local_88);
+    sub_144e48af0(((struct s_14212dc80_1 *)(local_78)), &local_88);
     v1 = *(ptr_u *)&local_78[8];
     VCALL(v1, 17)(v1, local_58);
     return (*(float_u *)&local_58[28] + 1.0f) * as_f32(local_88);

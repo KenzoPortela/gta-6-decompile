@@ -106,7 +106,7 @@ uint64_t sub_144e463f0(struct s_144e463f0_0 *a1)
                     *(uint8_t *)(v32 + v31) = v30;
                     v33 = v32 + v31 * 24;
                     *(uint64_u *)(v33 + 16) = v23->f0x0_64;
-                    sub_1450c0820(v33 + 24, (void *)v23 + 8, v30);
+                    ((void * (*)(FD_ANYARGS))sub_1450c0820)(v33 + 24, (void *)v23 + 8, v30);
                     *(uint32_u *)(v33 + 36) = v23->f0x14_32;
                     *(uint64_u *)(v33 + 28) = v23->f0xc_64;
                     v17 = (void *)(a1->f0x8_64 + v16);

@@ -72,7 +72,7 @@ uint64_t class_1465b7090::vf31()
     if (v13 == NULL) {
         v4 = (struct s_144216930_33 *)sub_14526a080(*(uint32_u *)(this->f0x8_64 + 96), v9);
     } else {
-        sub_14519d310(v13->f0x14_32, v13->f0x18_64, v9,   &v4);
+        ((uint128_t (*)(FD_ANYARGS))sub_14519d310)(v13->f0x14_32, v13->f0x18_64, v9,   &v4);
     }
     return (uint64_t)v4;
 }

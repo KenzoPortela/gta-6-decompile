@@ -8,7 +8,7 @@ void *class_146698300::vf3(void *a2)
 {
     uint128_t local_18;
 
-    local_18 = *(uint128_t *)((void *)this + 16);
+    local_18 = *(uint128_t *)(((char *)((void *)this)) + 16);
     sub_144946a70(a2, &local_18);
     return a2;
 }

@@ -98,7 +98,7 @@ L_b15:
     v12 = (struct s_1454b7230_32 *)a1->f0x8_64;
     v13 = (struct s_1454b7230_36 *)sub_140ce5940(v12->f0x30_8, v12->f0x9c_32);
     if (v13 != NULL) {
-        v14 = (struct s_1454b7230_37 *)sub_144f4a770(v13,   &v15);
+        v14 = (struct s_1454b7230_37 *)((void * (*)(FD_ANYARGS))sub_144f4a770)(v13,   &v15);
         if (v14 == NULL) {
             v13 = (struct s_1454b7230_36 *)v14;
         } else {

@@ -181,14 +181,14 @@ void sub_1451e3290(struct s_1451e3290_0 *a1, uint32_t a2, struct s_1451e3290_2 *
             v36 = as_f32((uint32_t)v39);
         }
         v40 = v33 >> 4;
-        sub_14506cc20(v29->f0xa2_16, 0x8efcaaa7,   &v41);
+        ((void (*)(FD_ANYARGS))sub_14506cc20)(v29->f0xa2_16, 0x8efcaaa7,   &v41);
         v42 = v4->f0xa80_f32;
         v43 = (void *)sub_144e76200();
         v44 = *(uint64_u *)(*(uint64_u *)v43 + 40);
         if (v44 != (uint64_t)class_1465adf70__vf9) {
             v45 = ((fn_t)v44)(v43);
         } else {
-            v46 = sub_144e761d0(0);
+            v46 = ((void * (*)(FD_ANYARGS))sub_144e761d0)(0);
             v47 = *(uint8_t *)(v46 + 1014);
             if ((v47 & 1) != 0) {
                 v45 = sub_1401a19d0(v47, *(uint8_t *)(v46 + 1015));
@@ -206,7 +206,7 @@ void sub_1451e3290(struct s_1451e3290_0 *a1, uint32_t a2, struct s_1451e3290_2 *
             v50 = v42 * f32_max_x86(1.0f, v49);
             v51 = as_f32((as_u32(v50) & 0x7fffff) | 0x3f800000);
             v52 = v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= v50 + -1e-5f), insert128(__clobbered_xmm4, as_u32(f32_fma(v51, f32_fma(v51, -0.34484765f, 2.024681f), (float)(int32_t)((as_u32(v50) >> 23) - 127) + -1.6749035f) * 6.0206003f), 0, 32), u128(0xc2c80000c2c80000, 0xc2c80000c2c80000));
-            sub_1451e3e90(a3->f0x48_32, v48,   &v53);
+            ((void (*)(FD_ANYARGS))sub_1451e3e90)(a3->f0x48_32, v48,   &v53);
             v54 = 0;
             v55 = insert128(v52, as_u32(as_f32((uint32_t)v52) + (v32 + as_f32((uint32_t)v53))), 0, 32);
         } else {
@@ -364,7 +364,7 @@ void sub_1451e3290(struct s_1451e3290_0 *a1, uint32_t a2, struct s_1451e3290_2 *
                 v91 = *(uint32_u *)&g_14ab73a8c;
                 v92 = *(ptr_u *)&g_14ab73aa0;
                 sub_1450c2bf0(v90->f0xd4_16 * v91 + *(uint64_u *)(v92 + (uint64_t)v90->f0x7e_8 * 0x8ad0 + 0x8ac0), 0);
-                v93 = (struct s_1451e3290_36 *)sub_144da31b0(v87, 0);
+                v93 = (struct s_1451e3290_36 *)((uint64_t (*)(FD_ANYARGS))sub_144da31b0)(v87, 0);
                 v94 = *(float_u *)v88 * a3->f0x40_f32 * v35->f0x5c_f32;
                 v95 = as_f32((as_u32(v94) & 0x7fffff) | 0x3f800000);
                 v96 = f32_fma(v95, -0.34484765f, 2.024681f);

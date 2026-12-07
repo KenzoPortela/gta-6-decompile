@@ -23,15 +23,15 @@ uint64_t class_1465e9d10::vf29(void *a2, void *a3)
     if (v1 != (uint64_t)sub_144e0a940) {
         ((fn_t)v1)(this, local_98, local_b0);
     } else {
-        sub_144e0a940(this, local_98, local_b0);
+        sub_144e0a940(((struct class_1465e9810 *)(this)), ((struct s_140003c30_33 *)(local_98)), ((struct s_1401b3800_1 *)(local_b0)));
     }
     v2 = *(uint32_u *)sub_144e46d50(a2);
     local_68 = *(uint128_t *)a2;
     sub_144e46d60(&local_58, &local_68);
     local_78 = local_58;
-    sub_145109e20(&local_48, local_b0, &local_78);
+    sub_145109e20(&local_48, ((struct class_146681240 *)(local_b0)), &local_78);
     v3 = local_48;
-    v4 = sub_144e47a20(this, local_98, v2);
+    v4 = sub_144e47a20(((struct class_1465e9810 *)(this)), local_98, v2);
     v5 = *(uint128_t *)local_98;
     v6 = v_shuffle32x4(v5, v5, 1, 2, 4, 7);
     v7 = v_fneg32x4(v_shuffle32x4(v5, v5, 2, 0, 5, 7));
@@ -47,7 +47,7 @@ void sub_145109e20(void *a1, struct class_146681240 *a2, void *a3)
     uint128_t local_18;
 
     local_18 = *(uint128_t *)a3;
-    sub_145109e40(a1, a2, &local_18);
+    sub_145109e40(a1, a2, ((struct s_140025f40_2 *)(&local_18)));
     return;
 }
 

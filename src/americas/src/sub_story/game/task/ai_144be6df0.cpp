@@ -17,7 +17,7 @@ int32_t sub_144be6df0(struct s_144be6df0_0 *a1)
     *(uint64_u *)local_10 = v1;
     *(uint64_u *)&local_10[8] = v2;
     if (v1 != 0) {
-        v3 = (struct class_1462f7170 *)sub_14526e340(local_10);
+        v3 = (struct class_1462f7170 *)sub_14526e340(((struct s_1404372d0_0 *)(local_10)));
         if (v3 != NULL) {
             return ((struct class_1462f7170 *)(v3))->vf58();
         }

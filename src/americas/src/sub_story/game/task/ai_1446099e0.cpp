@@ -31,7 +31,7 @@ int32_t class_14664e070::vf4(struct s_14004dc20_0 *a2)
     if (v3 == NULL) {
         return 0;
     }
-    v4 = (struct s_1446099e0_34 *)sub_1452f0240(v3->f0x650_64);
+    v4 = (struct s_1446099e0_34 *)sub_1452f0240(((struct class_146628a10 *)(v3->f0x650_64)));
     if (v4 == NULL) {
         return 0;
     }

@@ -35,7 +35,7 @@ uint64_t sub_143c284a0(uint32_t a1, uint8_t a2, uint8_t a3, uint32_t a4, uint8_t
         *(uint8_t *)&local_a0[27] = v2;
         *(uint8_t *)&local_a0[42] = a2;
         *(uint8_t *)&local_a0[44] = 1;
-        v5 = sub_143a16090(local_a0);
+        v5 = sub_143a16090(((struct s_1418501e0_1 *)(local_a0)));
     } else {
         v5 = sub_143a15f00(a1, a3, a4, v2, a2);
     }

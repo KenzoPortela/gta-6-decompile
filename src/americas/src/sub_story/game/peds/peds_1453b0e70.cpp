@@ -18,17 +18,17 @@ void sub_1453b0e70(struct s_1453b0e70_0 *a1, void *a2)
     struct s_1453b0e70_32 *v5;
     uint64_t local_40;
 
-    sub_140347fd0(&local_40, (void *)a1 + 48);
+    sub_140347fd0(&local_40, ((struct s_1400716e0_0 *)(((char *)((void *)a1)) + 48)));
     v1 = a1->f0x4_32;
     if (v1 == 0) {
-        sub_1402c59f0(local_40);
+        sub_1402c59f0(((struct s_140007c20_0 *)(local_40)));
         return;
     }
     v2 = (void *)a1->f0x8_64;
     v3 = (uint64_t)v1 << 3;
     v4 = 0;
     do {
-        v5 = *(ptr_u *)(v2 + v4);
+        v5 = ((struct class_1465bca70 *)(*(ptr_u *)(((char *)(v2)) + v4)));
         v6 = *(uint64_u *)(v5->f0x0_64 + 32);
         if (v6 != (uint64_t)class_1465bcd70__vf4) {
             if (v6 != (uint64_t)class_1465bca70__vf4) {
@@ -43,7 +43,7 @@ void sub_1453b0e70(struct s_1453b0e70_0 *a1, void *a2)
         }
         v4 = v4 + 8;
     } while (v3 != v4);
-    sub_1402c59f0(local_40);
+    sub_1402c59f0(((struct s_140007c20_0 *)(local_40)));
     return;
 }
 
@@ -93,7 +93,7 @@ uint64_t class_1465bcd70::sub_1453b0fa0()
     float v7, v8, v11;
 
     v1 = this->sub_1453b1110();
-    sub_144ed0ab0(*(uint32_u *)(this->f0x8_64 + 48),   &v2,   &v3);
+    ((__regs_t (*)(FD_ANYARGS))sub_144ed0ab0)(*(uint32_u *)(this->f0x8_64 + 48),   &v2,   &v3);
     if ((uint8_t)v1 != 0) {
         this->f0x5c_32 = (uint32_t)(uint64_t)v3;
         this->f0x91_8 = 0;
@@ -111,7 +111,7 @@ uint64_t class_1465bcd70::sub_1453b0fa0()
             v5 = (struct class_146641680 *)this->f0x8_64;
             v6 = sub_145210d50(v5->f0x3c_32, insert128(v2, as_u32((float)(int64_t)(uint64_t)v4), 0, 32), 0.0, insert128(v2, as_u32((float)(int64_t)(uint64_t)v5->f0x38_32), 0, 32), 0, 0x3f800000);
             v3 = (void *)this->f0x8_64;
-            v7 = *(float_u *)(v3 + 80);
+            v7 = *(float_u *)(((char *)(v3)) + 80);
             if (!(v7 >= 1e-6f)) {
                 return (uint64_t)v3;
             }
@@ -122,7 +122,7 @@ uint64_t class_1465bcd70::sub_1453b0fa0()
             v9 = (struct class_146641680 *)this->f0x8_64;
             v10 = sub_145210d50(v9->f0x3c_32, insert128(v2, as_u32((float)(int64_t)(uint64_t)v4), 0, 32), 0.0, insert128(v2, as_u32((float)(int64_t)(uint64_t)v9->f0x34_32), 0, 32), 0, 0x3f800000);
             v3 = (void *)this->f0x8_64;
-            v11 = *(float_u *)(v3 + 64);
+            v11 = *(float_u *)(((char *)(v3)) + 64);
             if (!(as_f32((uint32_t)v10) >= v11)) {
                 return (uint64_t)v3;
             }

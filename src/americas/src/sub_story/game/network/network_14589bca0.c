@@ -16,7 +16,7 @@ int8_t sub_14589bca0(struct s_14589bca0_0 *a1, uint32_t a2)
     }
     if ((uint32_t)sub_14589bd30(a1->f0x298_32, a1->f0x2a0_64, a2) == -1) {
         local_34 = a2;
-        sub_141bad750((void *)a1 + 680, local_30, &local_34,   &v1);
+        ((void (*)(FD_ANYARGS))sub_141bad750)((void *)a1 + 680, local_30, &local_34,   &v1);
         if (*(uint8_t *)&local_30[16] == 1) {
             v2 = *(uint32_u *)&local_30[12];
             v1 = v2 & 0xf;

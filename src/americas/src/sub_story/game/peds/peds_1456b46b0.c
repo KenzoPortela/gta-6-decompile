@@ -38,7 +38,7 @@ void sub_1456b46b0(uint64_t a1)
     }
     *(uint64_u *)v2 = v3->f0xa0_64;
     sub_1456b4730((void *)v3 + 16);
-    sub_144d9c130(v3, 176);
+    ((void (*)(FD_ANYARGS))sub_144d9c130)(v3, 176);
     *(uint32_u *)&g_14aa27c98 = *(uint32_u *)&g_14aa27c98 - 1;
     return;
 }

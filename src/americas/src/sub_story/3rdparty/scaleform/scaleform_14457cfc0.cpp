@@ -16,7 +16,7 @@ uint64_t class_146633680::vf11(void *a2, uint64_t a3, uint64_t a4)
     uint8_t local_c8[64];
     uint8_t local_88[32];
 
-    sub_14538eaf0(local_e8);
+    sub_14538eaf0(((struct s_140185980_3 *)(local_e8)));
     if (((uint8_t (*)(FD_ANYARGS))this->vt->vf12)(this)   == 0) {
         v1 = (void *)this->f0x8_64;
         v2 = v_sitof32x4(v_sub32x4((uint128_t)this->f0x20_64, (uint128_t)this->f0x18_64));
@@ -49,7 +49,7 @@ uint64_t class_146633680::vf11(void *a2, uint64_t a3, uint64_t a4)
         *(uint128_u *)&local_c8[4] = 0;
         *(uint64_u *)&local_c8[20] = 0xc0000000;
         *(uint32_u *)&local_c8[28] = 0;
-        sub_14511e990(local_c8, local_88);
+        sub_14511e990(((struct s_140185980_3 *)(local_c8)), ((struct s_14455fc50_35 *)(local_88)));
         v22 = *(v256_u *)local_c8;
         v19 = trunc128_256(v22);
         v20 = extract128_256(v22, 128);

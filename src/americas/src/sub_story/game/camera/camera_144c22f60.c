@@ -54,13 +54,13 @@ int32_t sub_144c22f60(struct s_144c22f60_0 *a1, void *a2, void *a3, uint32_t a4)
             *(uint32_u *)&local_2248[108] = a4;
             *(uint8_t *)&local_2248[146] = (*(uint8_t *)&local_2248[146] & 0xfe) | a1->f0x60_8;
         }
-        sub_1415afc70(local_2280, 255, 4);
+        ((struct s_1415afc70_0 * (*)(FD_ANYARGS))sub_1415afc70)(local_2280, 255, 4);
         v3 = a1->f0x0_32;
         *(uint32_u *)local_2280 = v3;
         *(uint32_u *)&local_2280[24] = a1->f0x54_32;
         *(uint8_t *)&local_2280[17] = (a1->f0x44_8 >> 1) & 1;
         *(uint8_t *)&local_2280[18] = a1->f0x62_8;
-        v4 = (struct s_144c22f60_32 *)sub_143344310(v3, 255, 4);
+        v4 = (struct s_144c22f60_32 *)((uint64_t (*)(FD_ANYARGS))sub_143344310)(v3, 255, 4);
         if (v4 != NULL) {
             sub_14120dc00(local_20e0);
             if ((uint8_t)sub_145eb4fd0(local_2248, local_20e0, v4) == 0) {

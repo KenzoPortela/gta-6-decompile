@@ -12,7 +12,7 @@ void sub_1455e0160(void)
 
     local_18 = 0xfffffffffffffffe;
     shadow_1 = 0;
-    if ((int32_t)sub_1455de048(&g_145f41150, &g_145f41160)   >= 0) {
+    if ((int32_t)((int32_t (*)(FD_ANYARGS))sub_1455de048)(&g_145f41150, &g_145f41160)   >= 0) {
         sub_1456a2070();
         sub_1456a2070();
     }

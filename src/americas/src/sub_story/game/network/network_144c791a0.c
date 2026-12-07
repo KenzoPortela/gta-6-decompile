@@ -91,7 +91,7 @@ uint64_t sub_144c791a0(struct s_144c791a0_0 *a1)
     if (v7->f0x3c_8 != 1) {
         v10 = v8;
     } else {
-        sub_144c79700(v2, local_e8, 0xffffffff00000000);
+        ((void (*)(FD_ANYARGS))sub_144c79700)(v2, local_e8, 0xffffffff00000000);
         v11 = *(uint128_t *)local_e8;
         local_138 = v11;
         v12 = (struct s_144c791a0_34 *)a1->f0x18_64;

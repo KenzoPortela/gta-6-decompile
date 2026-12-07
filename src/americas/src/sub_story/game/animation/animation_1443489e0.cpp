@@ -11,7 +11,7 @@ uint64_t sub_1443489e0(void)
     v1 = (struct class_1465e8c30 *)sub_1407f2880(1776);
     if (v1 != NULL) {
         ((struct class_1465e8cb0 *)((struct class_1465e8cb0 *)v1))->ctor();
-        v1->vt = (void *)&g_1465e8c30;
+        v1->vt = ((struct class_1465e8c30_vtbl *)((void *)&g_1465e8c30));
     }
     return (uint64_t)v1;
 }

@@ -8,7 +8,7 @@
 
 uint64_t class_146205bb0::vf2(struct s_140001440_32 *a2)
 {
-    return sub_144621ce0(a2->f0x9c_32, this->f0x8_32);
+    return ((uint64_t)(sub_144621ce0(a2->f0x9c_32, this->f0x8_32)));
 }
 
 struct s_144621ce0_16 *sub_144621ce0(uint32_t a1, uint32_t a2)

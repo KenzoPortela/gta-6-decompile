@@ -9,6 +9,6 @@ uint64_t sub_14501bce0(struct s_14501bd10_0 *a1, uint32_t a2, uint128_t a3, uint
 {
     uint128_t v1;
 
-    sub_14501bd10(a1, a2, a4,   &v1);
+    ((uint64_t (*)(FD_ANYARGS))sub_14501bd10)(a1, a2, a4,   &v1);
     return sub_1452d29a0(v1, a3);
 }

@@ -7,5 +7,5 @@
 
 int8_t class_1465adf70::vf24(uint64_t a2)
 {
-    return sub_140e77480(sub_144e761d0(), a2);
+    return sub_140e77480(((struct class_1465ae1d0 *)(sub_144e761d0())), a2);
 }

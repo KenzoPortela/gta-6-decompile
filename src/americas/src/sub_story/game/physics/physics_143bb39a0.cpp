@@ -17,7 +17,7 @@ void sub_143bb39a0(struct s_143bb39a0_0 *a1, struct s_1426e3610_1 *a2)
         v1 = (struct class_14620a5d0 *)sub_140871a00();
         if (v1 != NULL) {
             sub_140295de0(local_38);
-            ((struct class_14620a5d0 *)(v1))->ctor(a2, local_38);
+            ((struct class_14620a5d0 *)(v1))->ctor(a2, ((struct s_140001830_35 *)(local_38)));
             sub_140871790(a1->f0x9c_32, v1);
         }
     }

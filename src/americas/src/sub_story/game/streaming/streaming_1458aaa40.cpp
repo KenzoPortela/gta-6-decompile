@@ -5,5 +5,5 @@
 
 uint64_t class_1463e5830::vf4()
 {
-    return this->sub_141bc1b20();
+    return ((uint64_t)(this->sub_141bc1b20()));
 }

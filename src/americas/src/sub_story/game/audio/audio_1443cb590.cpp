@@ -17,11 +17,11 @@ uint64_t class_1465f7400::vf3()
     if (v2 == 0) {
         v3 = v2;
     } else {
-        v4 = (void *)this + 592;
+        v4 = ((char *)((void *)this)) + 592;
         v3 = (uint64_t)((uint32_t)v2 << 4) * 5;
         v5 = 0;
         do {
-            *(v256_u *)(v4 + v5) = v256(0, 0, 0, 0);
+            *(v256_u *)(((char *)(v4)) + v5) = v256(0, 0, 0, 0);
             v5 = v5 + 80;
         } while (v3 != v5);
     }

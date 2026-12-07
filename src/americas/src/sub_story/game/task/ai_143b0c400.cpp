@@ -34,7 +34,7 @@ void sub_143b0c400(struct s_143b0c400_0 *a1)
     if (v1 != 5) {
         v2 = v1;
     } else {
-        if ((uint8_t)sub_143b0c660(a1) != 0) {
+        if ((uint8_t)sub_143b0c660(((struct s_1400df830_33 *)(a1))) != 0) {
             a1->f0x38_32 = 6;
             ((struct class_1462e6510 *)((struct class_1462e6510 *)(a1->f0x8_64 & 0xfffffffffffffff0)))->class_14633e180__vf79_off1(); return;
         }
@@ -65,10 +65,10 @@ void sub_143b0c480(struct s_143b0c480_0 *a1)
     v2 = local_8098;
     *(uint32_u *)&local_8080[32768] = 0;
     local_80c8 = v2;
-    sub_140d78c40(local_8080, 2065, &local_80c8, 4.0f);
+    sub_140d78c40(((struct s_140d63ac0_0 *)(local_8080)), 2065, &local_80c8, 4.0f);
     *(uint64_u *)&local_8080[32776] = v1;
     *(uint32_u *)&local_8080[32784] = 0;
-    v3 = (struct s_143b0c480_32 *)sub_140d78800(local_8080);
+    v3 = (struct s_143b0c480_32 *)sub_140d78800(((struct s_140d63ac0_0 *)(local_8080)));
     if (v3 == NULL) {
         v4 = 0x41800000;
         v5 = NULL;
@@ -84,7 +84,7 @@ void sub_143b0c480(struct s_143b0c480_0 *a1)
             }
             if (v7 == NULL) goto continue_b7;
             if ((uint8_t)sub_143af1e40(a1, v7) != 0) {
-                local_80b8 = *(uint128_t *)((void *)v3 + 112);
+                local_80b8 = *(uint128_t *)(((char *)((void *)v3)) + 112);
                 sub_144dc3790(&local_80b8, &local_80c8);
                 v8 = v_fsub32x4(v2, local_80c8);
                 v9 = v_shuffle32x4(v_fmul32x4(v8, v8), 0, 0, 1, 2, 7);
@@ -94,7 +94,7 @@ void sub_143b0c480(struct s_143b0c480_0 *a1)
                 v4 = insert128(v11, as_u32(f32_min_x86(as_f32((uint32_t)v11), as_f32((uint32_t)v4))), 0, 32);
             }
         continue_b7:
-            v3 = (struct s_143b0c480_32 *)sub_140d78800(local_8080);
+            v3 = (struct s_143b0c480_32 *)sub_140d78800(((struct s_140d63ac0_0 *)(local_8080)));
         } while (v3 != NULL);
     }
     sub_143b0c680(a1, v5, v4); return;
@@ -189,7 +189,7 @@ void sub_143b0c680(struct s_143b0c680_0 *a1, struct s_143b0c680_1 *a2, float a3)
 void sub_143b0c780(struct s_143b0c780_0 *a1)
 {
     if (a1->f0x38_32 != 4) {
-        sub_142451360(a1->f0x8_64 & 0xfffffffffffffff0);
+        sub_142451360(((struct s_1400016d0_33 *)(a1->f0x8_64 & 0xfffffffffffffff0)));
         a1->f0x3c_32 = *(uint32_u *)&g_14abbef40 + 1000;
         a1->f0x38_32 = 4;
     }

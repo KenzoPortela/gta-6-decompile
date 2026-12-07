@@ -22,11 +22,11 @@ uint64_t sub_1454ae990(struct s_1454ae990_0 *a1, void *a2, void *a3, float a4)
     if (*(uint16_u *)(v3 + 8) != (uint16_t)(v1 >> 16)) {
         return v2;
     }
-    v4 = *(ptr_u *)v3;
-    if (v4 == NULL || *(uint8_t *)(a2 + 342) != 1) {
+    v4 = ((struct s_14019bd50_35 *)(*(ptr_u *)v3));
+    if (v4 == NULL || *(uint8_t *)(((char *)(a2)) + 342) != 1) {
         return v2;
     }
-    if ((*(uint8_t *)(a2 + 26) & 0x20) != 0) {
+    if ((*(uint8_t *)(((char *)(a2)) + 26) & 0x20) != 0) {
         return v2;
     }
     local_30 = 0xffffffff00000000;
@@ -44,7 +44,7 @@ uint64_t sub_1454ae990(struct s_1454ae990_0 *a1, void *a2, void *a3, float a4)
         }
     }
     if (a4 >= a1->f0x80c_f32 && (a1->f0x22b_8 & 0x10) == 0) {
-        v2 = sub_140c95e00(a2, local_30);
+        v2 = sub_140c95e00(((struct s_14002cd70_0 *)(a2)), local_30);
         a1->f0x80c_f32 = a4;
     }
     return v2;

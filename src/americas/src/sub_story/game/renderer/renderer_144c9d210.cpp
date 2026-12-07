@@ -6,5 +6,5 @@
 
 void class_14670d950::vf11(uint64_t a2, void *a3)
 {
-    ((struct class_1466ff2f0 *)((struct class_1466ff2f0 *)this))->vf11(a2, a3); return;
+    ((struct class_1466ff2f0 *)((struct class_1466ff2f0 *)this))->vf11(((void *)(a2)), a3); return;
 }

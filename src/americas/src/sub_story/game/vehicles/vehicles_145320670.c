@@ -117,7 +117,7 @@ void sub_145320840(struct s_145320840_0 *a1)
             if (v5 != (uint64_t)class_14631fbe0__vf2) {
                 ((fn_t)v5)(v4, class_14631fbe0__vf2);
             } else {
-                class_14631fbe0__vf2((struct class_14631fbe0 *)v4, 48);
+                ((void (*)(FD_ANYARGS))class_14631fbe0__vf2)((struct class_14631fbe0 *)v4, 48);
             }
         }
         v3 = a1->f0x58_32;
@@ -180,7 +180,7 @@ void class_14631fbe0__vf2(struct class_14631fbe0 *self)
             if (v3 != (uint64_t)class_14631ebf0__vf10) {
                 ((fn_t)v3)(self, class_14631ebf0__vf10); return;
             }
-            class_14631ebf0__vf10((struct class_14631ebf0 *)self, 208); return;
+            ((void (*)(FD_ANYARGS))class_14631ebf0__vf10)((struct class_14631ebf0 *)self, 208); return;
         }
         if (v2 == 2) {
             v4 = sub_1451ab760(v1, self->f0x24_32);

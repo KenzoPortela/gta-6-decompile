@@ -42,9 +42,9 @@ int8_t sub_1440e4250(struct s_1440e4250_0 *a1)
     sub_144dc3790(&local_48, local_38);
     v6 = v4 - *(float_u *)&local_38[8];
     if ((v5 & 0xfffffffe) != 2) {
-        v7 = sub_14433ecf0(v1);
+        v7 = ((uint64_t (*)(FD_ANYARGS))sub_14433ecf0)(v1);
     } else {
-        sub_1415c5b80(v1,   &v7);
+        ((void (*)(FD_ANYARGS))sub_1415c5b80)(v1,   &v7);
     }
     return v6 >= as_f32((uint32_t)v7);
 }

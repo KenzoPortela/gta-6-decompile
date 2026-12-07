@@ -39,7 +39,7 @@ uint64_t sub_1454191b0(struct s_1454191b0_0 *a1, struct s_1454191b0_1 *a2)
         v9 = a2->f0x0_32;
     }
     local_2c = v9;
-    sub_140907360(&local_2c, 0.0f, 400.0f,   &v10);
+    ((void (*)(FD_ANYARGS))sub_140907360)(&local_2c, 0.0f, 400.0f,   &v10);
     v11 = ((void *)a2 == &g_14aaf3f98) | (uint8_t)v10;
     if (v11 != 1 || (void *)&a1->f0x10_32 == a2) {
         if (v11 == 0) {

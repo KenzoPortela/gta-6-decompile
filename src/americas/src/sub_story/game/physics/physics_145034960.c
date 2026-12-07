@@ -80,7 +80,7 @@ void sub_145034a50(struct s_145034a50_0 *a1)
             if (v4 != 0) {
                 sub_144d9c130(v4);
             }
-            sub_144d9c130(v3, 16);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v3, 16);
             v2 = a1->f0x9c_8;
         }
     }

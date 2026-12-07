@@ -53,7 +53,7 @@ int32_t class_146607c70::vf4(struct s_14004dc20_0 *a2)
         return 0;
     }
     sub_144fa06a0(v4, &local_68);
-    local_88 = *(uint128_t *)((void *)v1 + 112);
+    local_88 = *(uint128_t *)(((char *)((void *)v1)) + 112);
     sub_144dc3790(&local_88, &local_78);
     v5 = v_fsub32x4(local_68, local_78);
     v6 = atan2f(v5 ^ u128(0x8000000080000000, 0x8000000080000000), v_shuffle32x4(v5, v5, 1, 1, 3, 3));
@@ -61,7 +61,7 @@ int32_t class_146607c70::vf4(struct s_14004dc20_0 *a2)
     v8 = (struct s_14441ef10_34 *)sub_144ecfea0(v2);
     v9 = v8->f0x10_32;
     local_98 = *(uint128_t *)v8;
-    sub_144edcc50(&local_98, v9, 1,   &v10);
+    ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_98, v9, 1,   &v10);
     v11 = as_f32((uint32_t)v6) - as_f32((uint32_t)v10);
     v12 = as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= v11), 0x40490fdb, u128(0xc0490fdbc0490fdb, 0xc0490fdbc0490fdb)));
     v13 = fmodf(v12 + v11, 6.2831855f);

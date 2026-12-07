@@ -21,7 +21,7 @@ int32_t sub_1445518c0(uint32_t a1)
     }
     v2 = v1->f0x24_32;
     v3 = (uint32_t)(((uint64_t)v2 << 2) + 15) & 0xfffffff0;
-    __chkstk(255);
+    ((void (*)(FD_ANYARGS))__chkstk)(255);
     v4 = (uint64_t)local_8 - v3;
     if (v2 == 0) {
         return 0xffffffff;

@@ -12,7 +12,7 @@ int8_t class_1465a3620::vf4(struct s_140014650_34 *a2)
     uint64_t v3, v4, v5, v6, v7, v9, v10, v11;
     uint128_t v8, v12;
 
-    if ((uint8_t)((struct class_1465a28e0 *)((struct class_1465a28e0 *)this))->vf4(a2) == 0) {
+    if ((uint8_t)((struct class_1465a28e0 *)((struct class_1465a28e0 *)this))->vf4(((struct s_1400f5270_32 *)(a2))) == 0) {
         return 0;
     }
     v1 = this->f0x1c_32;

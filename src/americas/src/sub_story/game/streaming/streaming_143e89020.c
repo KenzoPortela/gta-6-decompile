@@ -22,7 +22,7 @@ uint64_t sub_143e89020(struct s_143e89020_0 *a1)
     v2 = v1->f0x8_32;
     *(uint32_u *)&local_20[8] = v2;
     *(uint64_u *)local_20 = v1->f0x0_64;
-    v3 = sub_143eaecf0(local_20, (uint8_t)v2);
+    v3 = ((int32_t (*)(FD_ANYARGS))sub_143eaecf0)(local_20, (uint8_t)v2);
     *(uint64_u *)a1->f0x8_64 = (uint8_t)v3;
     return sub_144d9dab0(&g_14aad44e0);
 }

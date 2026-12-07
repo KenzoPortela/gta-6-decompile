@@ -24,8 +24,8 @@ void sub_143be5190(struct s_143be5190_0 *a1, struct s_1413b7360_1 *a2, uint8_t a
     }
     v1 = a1->f0x8_64 & 0xfffffffffffffff0;
     if ((a1->f0x205_8 & 2) != 0) {
-        v2 = *(ptr_u *)&g_14ab7f658;
-        ((struct class_146246900 *)((struct class_146246900 *)&local_f8))->ctor(((uint32_t)28 >> (*(uint32_u *)(v1 + 48) & 0x1f)) & 1 ? v1 : 0, a2, 0);
+        v2 = ((struct class_1462b03e0 *)(*(ptr_u *)&g_14ab7f658));
+        ((struct class_146246900 *)((struct class_146246900 *)&local_f8))->ctor(((struct s_14003d350_38 *)(((uint32_t)28 >> (*(uint32_u *)(v1 + 48) & 0x1f)) & 1 ? v1 : 0)), a2, 0);
         v2->vt->vf1(v2, &local_f8, 0);
         ((struct class_146209880 *)((struct class_146209880 *)&local_f8))->dtor();
     }

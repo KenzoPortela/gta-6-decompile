@@ -10,7 +10,7 @@ struct class_1465c0790 *class_1465c0790::vf0(uint32_t a2)
 {
     this->sub_145861970();
     if (a2 != 0) {
-        sub_144d9c130(this, 160);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 160);
     }
     return this;
 }
@@ -22,7 +22,7 @@ void class_1465c0790::sub_145861970()
     v1 = (struct class_1466482b0 *)this->f0x78_64;
     v1->f0x10_64 = 0;
     v1->vt->vf0(v1, 1);
-    sub_1458619a0((void *)this + 16); return;
+    sub_1458619a0(((struct s_140c2e1d0_0 *)(((char *)((void *)this)) + 16))); return;
 }
 
 void sub_1458619a0(struct s_1458619a0_0 *a1)

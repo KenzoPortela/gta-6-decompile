@@ -13,12 +13,12 @@ void class_1465aaf00::vf2()
     void *v2, *v3;
     uint128_t local_28;
 
-    v1 = *(uint32_u *)(sub_140007d70(this->f0x40_64) + 156);
+    v1 = *(uint32_u *)(sub_140007d70(((struct class_1465fb480 *)(this->f0x40_64))) + 156);
     v2 = (void *)sub_144fa1020(v1);
     sub_145225c60(v2, &local_28, 7);
-    *(uint128_t *)((void *)this + 176) = local_28;
+    *(uint128_t *)(((char *)((void *)this)) + 176) = local_28;
     sub_145225c60(v2, &local_28, 6);
-    *(uint128_t *)((void *)this + 160) = local_28;
-    v3 = (void *)this + 104;
-    sub_14243dbf0(v3, sub_140007d70(this->f0x40_64)); return;
+    *(uint128_t *)(((char *)((void *)this)) + 160) = local_28;
+    v3 = ((char *)((void *)this)) + 104;
+    sub_14243dbf0(((struct s_140268300_33 *)(v3)), ((struct s_1400016d0_33 *)(sub_140007d70(((struct class_1465fb480 *)(this->f0x40_64)))))); return;
 }

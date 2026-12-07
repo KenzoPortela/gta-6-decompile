@@ -53,13 +53,13 @@ void class_1465d2650__vf3(uint64_t a1, struct s_1457d9e30_1 *a2, void *a3)
         if (v5 != NULL && *(uint64_u *)v5 != 0) {
             v8 = (struct class_146337d60 *)sub_14130ca10();
             if (v8 == NULL) {
-                v9 = a3 + 72;
+                v9 = ((char *)(a3)) + 72;
                 v8 = NULL;
             } else {
                 ((struct class_146337d60 *)(v8))->ctor();
-                v9 = a3 + 72;
+                v9 = ((char *)(a3)) + 72;
             }
-            sub_1408e2990(v9, v8);
+            sub_1408e2990(v9, ((struct s_1400016d0_33 *)(v8)));
         }
         v10 = atomic_add32((uint64_t)&v4->f0x8_32, 0xffffffff);
         if (v10 == 1) {

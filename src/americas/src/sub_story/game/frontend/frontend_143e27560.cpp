@@ -19,7 +19,7 @@ struct class_14655bc00 *class_14655bc00::vf3()
     if (v1 == NULL) {
         return v1;
     }
-    v1->vt = (void *)&g_14655bc00;
+    v1->vt = ((struct class_14655bc00_vtbl *)((void *)&g_14655bc00));
     *(uint128_u *)&v1->f0x8_32 = 0;
     v2 = this->f0xc_32;
     if (v2 == 0) {
@@ -33,14 +33,14 @@ struct class_14655bc00 *class_14655bc00::vf3()
         __trap("bp");
     }
     v1->f0x8_32 = v2;
-    v6 = v3 + 8;
+    v6 = ((struct s_1400095e0_32 *)(((char *)(v3)) + 8));
     do {
         if (v5 != NULL) {
-            *(uint32_u *)v5 = *(uint32_u *)((void *)v6 - 8);
-            sub_143e272f0(v5 + 8, v6);
+            *(uint32_u *)v5 = *(uint32_u *)(((char *)((void *)v6)) - 8);
+            sub_143e272f0(((struct s_140003fc0_0 *)(((char *)(v5)) + 8)), v6);
         }
-        v5 = v5 + 24;
-        v6 = (void *)v6 + 24;
+        v5 = ((char *)(v5)) + 24;
+        v6 = ((struct s_1400095e0_32 *)(((char *)((void *)v6)) + 24));
         v4 = v4 - 24;
     } while (v4 != 0);
     v1->f0xc_32 = v2;

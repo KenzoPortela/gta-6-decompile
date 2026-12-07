@@ -45,7 +45,7 @@ int8_t class_146619a50::vf4(struct s_14004dc20_0 *a2)
             v7 = (struct s_1443f6b40_34 *)sub_140558120(v6, 1);
         }
         if (v7 != NULL) {
-            return sub_140d8a980(v7->f0x138_64, v7->f0x140_16);
+            return sub_140d8a980(((void *)(v7->f0x138_64)), v7->f0x140_16);
         }
     }
     v8 = (struct s_1443f6b40_35 *)sub_144e6ea20(a2, this->f0x14_32);

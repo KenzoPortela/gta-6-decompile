@@ -39,7 +39,7 @@ void sub_145791c60(struct class_1463cd5f0 *a1, struct s_145791c60_1 *a2, struct 
     *(uint32_u *)&local_108[108] = 0x43480000;
     *(uint8_t *)&local_108[96] = 1;
     *(uint64_u *)&local_108[100] = 0x3f060a923e860a92;
-    sub_144eb41a0(a1->f0x408_64, local_58, 1, 1);
+    ((void * (*)(FD_ANYARGS))sub_144eb41a0)(a1->f0x408_64, local_58, 1, 1);
     *(float_u *)&local_108[112] = f32_fma(*(float_u *)&local_58[24] - *(float_u *)&local_58[8], 0.5f, 1.0f);
     v3 = (void *)a2 + 32;
     if ((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(0, *(uint128_u *)v3)) & 7) != 0) {

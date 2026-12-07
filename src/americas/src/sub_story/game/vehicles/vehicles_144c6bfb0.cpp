@@ -16,7 +16,7 @@ void class_146712660::vf42(uint64_t a2, uint32_t a3)
     if (a3 != 1) {
         return;
     }
-    v1 = (struct s_144c6bfb0_32 *)sub_14503fa30((void *)this + 80);
+    v1 = (struct s_144c6bfb0_32 *)sub_14503fa30(((struct s_1403805c0_0 *)(((char *)((void *)this)) + 80)));
     if (v1 == NULL) {
         return;
     }

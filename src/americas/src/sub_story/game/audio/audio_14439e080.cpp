@@ -144,7 +144,7 @@ uint64_t sub_14439e080(void)
     *(uint32_u *)&g_14a9b3f54 = 1;
     *(uint32_u *)&g_14a9b3f50 = 0;
     *(uint64_u *)&g_149ab1c38 = 0xf000ff;
-    *(uint64_u *)((void *)&g_149ab1c38 + 8) = 0xf000ff;
+    *(uint64_u *)(((char *)((void *)&g_149ab1c38)) + 8) = 0xf000ff;
     *(uint32_u *)&g_149ab1c48 = 0xf000ff;
     *(uint128_u *)&g_149ab1c4c = 0;
     *(uint32_u *)&g_149ab1c5c = 0;

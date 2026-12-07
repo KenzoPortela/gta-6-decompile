@@ -106,7 +106,7 @@ void sub_143d33380(struct s_143d33380_0 *a1)
     v1 = a1->f0x278_32;
     v2 = v1 != 3 ? v1 : 0;
     a1->f0x278_32 = v2;
-    v3 = (struct s_143d33380_32 *)sub_144ebbf10(*(uint32_u *)((a1->f0x8_64 & 0xfffffffffffffff0) + 156), (uint8_t)v2);
+    v3 = (struct s_143d33380_32 *)((void * (*)(FD_ANYARGS))sub_144ebbf10)(*(uint32_u *)((a1->f0x8_64 & 0xfffffffffffffff0) + 156), (uint8_t)v2);
     if (v3 != NULL) {
         if ((int32_t)v3->f0x2c4_32 >= 1) {
             v4 = 0;
@@ -144,5 +144,5 @@ void sub_143d333e0(struct s_143d333e0_0 *a1)
     a1->f0x2b8_f32 = v7;
     a1->f0x2b4_32 = 0;
     a1->f0x2bc_32 = 0xbf000000;
-    sub_14389e070(a1->f0x8_64 & 0xfffffffffffffff0, 255); return;
+    ((void (*)(FD_ANYARGS))sub_14389e070)(a1->f0x8_64 & 0xfffffffffffffff0, 255); return;
 }

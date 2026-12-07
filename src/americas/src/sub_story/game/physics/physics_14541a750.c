@@ -145,7 +145,7 @@ void sub_14541a750(struct s_14541a750_0 *a1, struct s_14541a750_1 *a2, struct s_
                     if (!(v45 > a2->f0xd40_f32)) goto L_14541a9b2;
                     v44 = (uint128_t)as_u32(v45);
                 }
-                sub_140919d40(a2, v44, v41,   &v46);
+                ((void (*)(FD_ANYARGS))sub_140919d40)(a2, v44, v41,   &v46);
                 *(uint128_t *)local_238 = v46;
             }
         L_14541a9b2:

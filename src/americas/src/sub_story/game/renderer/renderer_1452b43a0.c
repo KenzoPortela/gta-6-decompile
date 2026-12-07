@@ -2266,7 +2266,7 @@ L_b6:
                     v83 = *(uint32_u *)&local_98[20];
                     if (!v69) {
                         *(uint32_u *)local_98 = v83;
-                        sub_1404ab6d0(v47, local_80, local_98,   &v74);
+                        ((void (*)(FD_ANYARGS))sub_1404ab6d0)(v47, local_80, local_98,   &v74);
                         if (*(uint8_t *)&local_80[16] == 1) {
                             v84 = *(uint32_u *)&local_80[12];
                             v85 = *(uint32_u *)&local_98[20];

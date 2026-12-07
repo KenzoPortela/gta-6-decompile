@@ -32,8 +32,8 @@ uint64_t class_146542d90::vf1(struct s_14004dc20_0 *a2)
         return v2;
     }
     v4 = (struct s_143ced9e0_33 *)this->f0x10_64;
-    v5 = (void *)v4 + (uint64_t)v3 * 12;
-    v6 = (struct s_140264ac0_0 *)sub_144e6e9f0(v2);
+    v5 = ((char *)((void *)v4)) + (uint64_t)v3 * 12;
+    v6 = (struct s_140264ac0_0 *)sub_144e6e9f0(((void *)(v2)));
     for (;;) {
         if (v4->f0x0_32 != 1) goto continue_b9;
         v7 = (struct s_143ced9e0_34 *)sub_144dd7540(v1->f0x9c_32);
@@ -45,10 +45,10 @@ uint64_t class_146542d90::vf1(struct s_14004dc20_0 *a2)
             v1 = (struct s_143ced9e0_32 *)v9;
             break;
         }
-        v6 = (struct s_140264ac0_0 *)sub_144e6e9f0(v9);
+        v6 = (struct s_140264ac0_0 *)sub_144e6e9f0(((void *)(v9)));
     continue_b9:
-        v10 = sub_140264ac0(v6, (uint64_t)v4->f0x4_32 | 0x300000000, (void *)v4 + 8, v4->f0xa_16);
-        v4 = (void *)v4 + 12;
+        v10 = sub_140264ac0(v6, (uint64_t)v4->f0x4_32 | 0x300000000, ((char *)((void *)v4)) + 8, v4->f0xa_16);
+        v4 = ((struct s_143ced9e0_33 *)(((char *)((void *)v4)) + 12));
         if (v4 == v5) {
             v1 = (struct s_143ced9e0_32 *)v10;
             break;

@@ -35,7 +35,7 @@ void *sub_143b6a750(struct s_143b6a750_0 *a1)
             sub_145bafa20(v2, a1->f0xc_32, (void *)a1 + 84, (__clobbered_r9 & 0xffffffffffffff00) | a1->f0x8_8);
             v1 = (struct s_14104bc70_0 *)sub_1423639a0(a1);
             sub_145da07d0(v2);
-            sub_144d9c130(v2, 24);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v2, 24);
             return (void *)v1;
         }
     }

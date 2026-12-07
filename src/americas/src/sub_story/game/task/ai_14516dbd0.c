@@ -138,7 +138,7 @@ int8_t sub_14516ddd0(void *a1, uint64_t a2)
         v8 = *(uint32_u *)&g_14927fafc;
         if (v8 == *(uint32_u *)&g_14927faf8) {
             v9 = v8 >> 1;
-            sub_1456ad7b0((v8 > 1 ? v9 : 1) + v8, (uint8_t)v9);
+            ((void (*)(FD_ANYARGS))sub_1456ad7b0)((v8 > 1 ? v9 : 1) + v8, (uint8_t)v9);
             v10 = *(uint32_u *)&g_14927fafc;
         } else {
             v10 = v8;

@@ -237,7 +237,7 @@ void *sub_14540f790(struct s_14540f790_0 *a1, struct s_14540f790_1 *a2, uint8_t 
     v60 = *(uint32_u *)&g_14999f03c;
     if (v60 == *(uint32_u *)&g_14999f038) {
         v61 = v60 >> 1;
-        sub_1456dec80((v60 > 1 ? v61 : 1) + v60, (uint8_t)v61);
+        ((void (*)(FD_ANYARGS))sub_1456dec80)((v60 > 1 ? v61 : 1) + v60, (uint8_t)v61);
         v62 = *(uint32_u *)&g_14999f03c;
     } else {
         v62 = v60;

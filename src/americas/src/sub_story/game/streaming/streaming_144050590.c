@@ -16,7 +16,7 @@ void sub_144050590(struct s_144050590_0 *a1)
         do {
             v5 = *(uint64_u *)(a1->f0x8_64 + v2);
             if (v5 != 0) {
-                sub_144d9c130(v5, 20);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v5, 20);
                 v4 = a1->f0x10_16;
             }
             v3 = v3 + 1;
@@ -31,7 +31,7 @@ void sub_144050590(struct s_144050590_0 *a1)
         do {
             v10 = *(uint64_u *)(a1->f0x20_64 + v7);
             if (v10 != 0) {
-                sub_144d9c130(v10, 20);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v10, 20);
                 v9 = a1->f0x28_16;
             }
             v8 = v8 + 1;
@@ -46,7 +46,7 @@ void sub_144050590(struct s_144050590_0 *a1)
         do {
             v15 = *(uint64_u *)(a1->f0x38_64 + v12);
             if (v15 != 0) {
-                sub_144d9c130(v15, 52);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v15, 52);
                 v14 = a1->f0x40_16;
             }
             v13 = v13 + 1;

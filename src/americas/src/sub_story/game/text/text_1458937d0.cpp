@@ -9,11 +9,11 @@
 
 struct class_146195668 *class_146195668::ctor()
 {
-    this->vt = (void *)&g_146195668;
-    *(v256_u *)((void *)this + 8) = v256(0, 0, 0, 0);
+    this->vt = ((struct class_146195668_vtbl *)((void *)&g_146195668));
+    *(v256_u *)(((char *)((void *)this)) + 8) = v256(0, 0, 0, 0);
     this->f0x28_64 = 0;
-    sub_145893860((void *)this + 48);
-    *(v256_u *)((void *)this + 608) = v256(0, 0, 0, 0);
+    sub_145893860(((struct s_1456d95e0_0 *)(((char *)((void *)this)) + 48)));
+    *(v256_u *)(((char *)((void *)this)) + 608) = v256(0, 0, 0, 0);
     this->f0x288_64 = 127;
     this->f0x280_64 = 0xffffffff00000000;
     this->f0x290_32 = 0;

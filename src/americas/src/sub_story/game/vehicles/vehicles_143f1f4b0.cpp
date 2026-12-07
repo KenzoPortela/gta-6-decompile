@@ -18,8 +18,8 @@ struct s_143b0bea0_16 *sub_143f1f4b0(struct s_143f1f4b0_0 *a1, struct s_143f1f4b
         v2 = (void *)a1->f0xa0_64;
         v3 = ((uint64_t)v1 << 4) + (uint64_t)v2;
         do {
-            ((fn_t)*(uint64_u *)(v2 + 8))(*(uint64_u *)v2);
-            v2 = v2 + 16;
+            ((fn_t)*(uint64_u *)(((char *)(v2)) + 8))(*(uint64_u *)v2);
+            v2 = ((char *)(v2)) + 16;
         } while ((uint64_t)v2 != v3);
     }
     v4 = (struct s_143b0bea0_16 *)((struct class_146528df0 *)((struct class_146528df0 *)a2))->vf2();

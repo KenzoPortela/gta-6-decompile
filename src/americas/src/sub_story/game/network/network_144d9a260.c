@@ -1279,7 +1279,7 @@ void sub_144d9c130(uint64_t a1)
 
 uint64_t sub_144d9c140(uint64_t a1, uint64_t a2)
 {
-    return sub_144d9c160(a2, a1);
+    return ((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(a2, a1);
 }
 
 void sub_144d9c150(uint64_t a1)

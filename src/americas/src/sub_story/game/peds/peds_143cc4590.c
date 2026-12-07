@@ -99,8 +99,8 @@ int32_t sub_143cc4590(struct s_143cc4590_0 *a1, struct s_143cc4590_1 *a2)
     }
     if (v14 > 6) {
         v15 = 0;
-    } else if ((uint8_t)sub_1436220a0(v1, v13, 48)   == 0) {
-        sub_140d23130(&local_d8, v1, 48);
+    } else if ((uint8_t)((uint64_t (*)(FD_ANYARGS))sub_1436220a0)(v1, v13, 48)   == 0) {
+        ((uint64_t (*)(FD_ANYARGS))sub_140d23130)(&local_d8, v1, 48);
         v16 = local_d8;
         if ((uint8_t)sub_143622100(v1, v13) == 0) {
             if (v16 != 0x415999f) {

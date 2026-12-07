@@ -243,7 +243,7 @@ L_b7:
         if (v2->f0x156_8 != 2) {
             v49 = 0;
         } else {
-            sub_1400389e0(v2, local_88, __noarg);
+            ((void (*)(FD_ANYARGS))sub_1400389e0)(v2, local_88, __noarg);
             v44 = local_98;
             v49 = *(uint128_t *)local_88;
         }

@@ -24,7 +24,7 @@ void *class_1465ce960::vf1(void *a2, struct s_14002dec0_36 *a3)
     struct s_1442bc8d0_35 *v11;
     uint8_t local_44[4];
 
-    v1 = (struct s_1442bc8d0_32 *)sub_144e6ea00(a3, 0);
+    v1 = (struct s_1442bc8d0_32 *)sub_144e6ea00(((struct s_14004dc20_0 *)(a3)), 0);
     if (v1 == NULL) {
         *(uint32_u *)a2 = 0;
         return a2;
@@ -53,7 +53,7 @@ void *class_1465ce960::vf1(void *a2, struct s_14002dec0_36 *a3)
             v8 = (uint64_t)v6 << 3;
             v9 = 0;
             do {
-                v10 = *(ptr_u *)(v7 + v9);
+                v10 = ((struct s_1442bc8d0_36 *)(*(ptr_u *)(((char *)(v7)) + v9)));
                 if (v10 != NULL) {
                     if (((uint8_t (*)(FD_ANYARGS))VCALL(v10, 0))(v10, 0x29432610)   != 0) goto break_b22;
                 }
@@ -75,7 +75,7 @@ void *class_1465ce960::vf1(void *a2, struct s_14002dec0_36 *a3)
                 v14 = (uint64_t)v12 << 3;
                 v15 = 0;
                 do {
-                    v10 = *(ptr_u *)(v13 + v15);
+                    v10 = ((struct s_1442bc8d0_36 *)(*(ptr_u *)(((char *)(v13)) + v15)));
                     if (v10 != NULL) {
                         if (((uint8_t (*)(FD_ANYARGS))VCALL(v10, 0))(v10, 0x29432610)   != 0) goto break_b22;
                     }
@@ -98,14 +98,14 @@ break_b22:
         *(uint32_u *)a2 = 0;
         return a2;
     }
-    v16 = (uint32_t)sub_142bf6680((void *)v10 + 32, v1, 0);
+    v16 = (uint32_t)sub_142bf6680(((struct s_140e77940_0 *)(((char *)((void *)v10)) + 32)), v1, 0);
     if (v16 == 0x4c5dd09a) {
         if ((v10->f0x30_8 & 2) != 0) {
             v17 = 36;
         } else {
-            v17 = ((uint64_t)(uint8_t)sub_140e78810((void *)v10 + 32, v1, local_44) << 2) + 32;
+            v17 = ((uint64_t)(uint8_t)sub_140e78810(((struct s_140e77940_0 *)(((char *)((void *)v10)) + 32)), v1, local_44) << 2) + 32;
         }
-        v18 = *(uint32_u *)((void *)this + v17);
+        v18 = *(uint32_u *)(((char *)((void *)this)) + v17);
     } else if (v16 == 0xcadd9676) {
         v18 = this->f0x1c_32;
     } else {

@@ -27,7 +27,7 @@ int32_t sub_14586bca0(struct s_14586bca0_0 *a1)
     if (v1 != 0 || a1->f0x4_32 <= 1) {
         return v1;
     }
-    return sub_14586bcc0(a1);
+    return sub_14586bcc0(((struct s_140ad6180_0 *)(a1)));
 }
 
 int8_t sub_14586bcc0(struct s_14586bcc0_0 *a1)

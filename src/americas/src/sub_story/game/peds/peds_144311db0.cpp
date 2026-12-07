@@ -29,7 +29,7 @@ __regs_t class_1465d3870__vf1(uint64_t a1, struct s_144311db0_1 *a2)
         if (v1 == NULL) {
             return __regs(  (uint64_t)v1,   xmm0);
         }
-        v3 = *(ptr_u *)((void *)v1 + 32);
+        v3 = ((struct s_144311db0_37 *)(*(ptr_u *)(((char *)((void *)v1)) + 32)));
         do {
             v4 = v3->f0xc_32;
             if (v4 == 0) goto continue_b17;
@@ -37,11 +37,11 @@ __regs_t class_1465d3870__vf1(uint64_t a1, struct s_144311db0_1 *a2)
             v6 = (uint64_t)v4 << 3;
             v7 = 0;
             do {
-                v8 = *(ptr_u *)(v5 + v7);
+                v8 = ((struct s_1400535c0_34 *)(*(ptr_u *)(((char *)(v5)) + v7)));
                 if (v8 != NULL) {
                     v1 = (struct s_144311db0_32 *)VCALL(v8, 0)(v8, 0x9515e90a,   &xmm0);
                     if ((uint8_t)(uint64_t)v1 != 0) {
-                        return __tailcall(sub_144311e90(v8));
+                        return __tailcall(sub_144311e90(((struct s_144311e90_0 *)(v8))));
                     }
                 }
                 v7 = v7 + 8;
@@ -58,11 +58,11 @@ __regs_t class_1465d3870__vf1(uint64_t a1, struct s_144311db0_1 *a2)
             v12 = (uint64_t)v10 << 3;
             v13 = 0;
             do {
-                v8 = *(ptr_u *)(v11 + v13);
+                v8 = ((struct s_1400535c0_34 *)(*(ptr_u *)(((char *)(v11)) + v13)));
                 if (v8 != NULL) {
                     v1 = (struct s_144311db0_32 *)VCALL(v8, 0)(v8, 0x9515e90a,   &xmm0);
                     if ((uint8_t)(uint64_t)v1 != 0) {
-                        return __tailcall(sub_144311e90(v8));
+                        return __tailcall(sub_144311e90(((struct s_144311e90_0 *)(v8))));
                     }
                 }
                 v13 = v13 + 8;

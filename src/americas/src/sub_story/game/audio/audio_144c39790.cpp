@@ -26,11 +26,11 @@ void class_1467178b0::vf42(void *a2, uint32_t a3)
         if (a3 != 0) {
             return;
         }
-        if (*(uint8_t *)(a2 + 80) == 1) {
+        if (*(uint8_t *)(((char *)(a2)) + 80) == 1) {
             this->f0x98_8 = 0;
             sub_144c397e0(this); return;
         }
-        v1 = *(uint8_t *)(a2 + 81);
+        v1 = *(uint8_t *)(((char *)(a2)) + 81);
         this->f0x98_8 = v1;
         if (v1 == 0) {
             sub_144c397e0(this); return;
@@ -46,7 +46,7 @@ uint64_t sub_144c397e0(struct class_1467178b0 *a1)
     uint64_t v3, v4;
     void *v5, *v6;
 
-    v1 = (struct s_144c397e0_32 *)sub_140381890((void *)a1 + 80);
+    v1 = (struct s_144c397e0_32 *)sub_140381890(((struct s_1403805c0_0 *)(((char *)((void *)a1)) + 80)));
     if (v1 == NULL) {
         return (uint64_t)v1;
     }
@@ -54,17 +54,17 @@ uint64_t sub_144c397e0(struct class_1467178b0 *a1)
     if (v1 == NULL) {
         return (uint64_t)v1;
     }
-    v2 = *(uint32_u *)((void *)v1 + 20);
+    v2 = *(uint32_u *)(((char *)((void *)v1)) + 20);
     if (v2 == 0) {
         return (uint64_t)v1;
     }
-    v1 = *(ptr_u *)((void *)v1 + 24);
+    v1 = ((struct s_140001440_32 *)(*(ptr_u *)(((char *)((void *)v1)) + 24)));
     v3 = ((uint64_t)v2 << 3) + ((uint64_t)v2 << 6);
     v4 = 0;
     do {
-        v5 = (void *)v1 + v4;
-        if (*(uint32_u *)(v5 + 64) != 0) goto continue_144c3982b;
-        v6 = v5 + 68;
+        v5 = ((char *)((void *)v1)) + v4;
+        if (*(uint32_u *)(((char *)(v5)) + 64) != 0) goto continue_144c3982b;
+        v6 = ((char *)(v5)) + 68;
         if (*(uint8_t *)v6 == 1) {
             *(uint8_t *)v6 = 0;
         }
@@ -82,7 +82,7 @@ void sub_144c39840(struct class_1467178b0 *a1)
     struct s_144c39840_34 *v4;
     uint64_t v5;
 
-    v1 = (struct s_144c39840_32 *)sub_140381890((void *)a1 + 80);
+    v1 = (struct s_144c39840_32 *)sub_140381890(((struct s_1403805c0_0 *)(((char *)((void *)a1)) + 80)));
     if (v1 == NULL) {
         return;
     }
@@ -101,7 +101,7 @@ void sub_144c39840(struct class_1467178b0 *a1)
             sub_1450435b0(v4, *(uint8_t *)(a1->f0x8_64 + 56));
             v4->f0x44_8 = 1;
         }
-        v4 = (void *)v4 + 72;
+        v4 = ((struct s_144c39840_34 *)(((char *)((void *)v4)) + 72));
         v5 = v5 - 72;
     } while (v5 != 0);
     return;

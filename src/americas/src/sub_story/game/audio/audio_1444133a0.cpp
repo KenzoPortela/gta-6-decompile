@@ -68,8 +68,8 @@ int8_t class_14660d370::vf4(struct s_140001140_32 *a2)
                 *(v256_u *)&local_148[184] = v256(0, 0, 0, 0);
                 *(v256_u *)&local_148[152] = v256(0, 0, 0, 0);
                 *(v256_u *)&local_148[120] = v256(0, 0, 0, 0);
-                sub_144ed0120(local_148, 0, VCALL(v1, 10)(v1, v18));
-                v21 = (uint8_t)sub_14519fae0(this->f0x18_64, local_148);
+                sub_144ed0120(local_148, 0, ((void *)(VCALL(v1, 10)(v1, v18))));
+                v21 = (uint8_t)sub_14519fae0(((struct class_146600350 *)(this->f0x18_64)), ((struct s_1400704c0_1 *)(local_148)));
             }
             v22 = this->f0x14_32;
             v23 = v19 + v21;

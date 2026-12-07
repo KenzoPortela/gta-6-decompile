@@ -41,5 +41,5 @@ uint64_t sub_143e955c0(uint32_t a1, uint32_t a2)
     if (rax == NULL || *(uint32_u *)(rax + 0x2b58) != 1) {
         return   (uint64_t)rax;
     }
-    return sub_142f51b70(rax, a2);
+    return ((uint64_t (*)(FD_ANYARGS))sub_142f51b70)(rax, a2);
 }

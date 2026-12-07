@@ -13,7 +13,7 @@ void sub_144be3330(struct s_144be3330_0 *a1, uint128_t a2, uint8_t a3)
     if (a1 != NULL) {
         v1 = (struct s_14123a7a0_0 *)sub_140512920(a1->f0x9c_32);
         if (v1 != NULL) {
-            sub_14123a7a0(v1, (uint32_t)a3 | 0xc, a2, 0); return;
+            ((uint64_t (*)(FD_ANYARGS))sub_14123a7a0)(v1, (uint32_t)a3 | 0xc, a2, 0); return;
         }
     }
     return;

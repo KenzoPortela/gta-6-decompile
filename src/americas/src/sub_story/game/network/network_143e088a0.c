@@ -175,7 +175,7 @@ void sub_143e08af0(void)
         do {
             v8 = *(uint64_u *)(v5 + (v6 << 3));
             if (v8 != 0) {
-                sub_144d9c130(v8, 48);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v8, 48);
                 v7 = *(uint32_u *)&g_1498c4844;
                 v5 = *(ptr_u *)&g_1498c4848;
             }

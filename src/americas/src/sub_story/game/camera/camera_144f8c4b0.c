@@ -203,14 +203,14 @@ uint64_t sub_144f8c700(struct s_141ffa1f0_0 *a1, float a2)
         if (((uint8_t)v7 & 0x20) == 0) {
             v10 = 164;
             v11 = v9 * *(float_u *)(g_14a15e080 + v10);
-            v12 = sub_144f8c880(a1,   &v13);
+            v12 = ((uint64_t (*)(FD_ANYARGS))sub_144f8c880)(a1,   &v13);
             v14 = f32_fma(v11, as_f32((uint32_t)v13), 25.0f);
             return (v12 & 0xffffffffffffff00) | (uint8_t)(v14 * v14 >= a2);
         }
     }
     v10 = 292;
     v11 = v9 * *(float_u *)(g_14a15e080 + v10);
-    v12 = sub_144f8c880(a1,   &v13);
+    v12 = ((uint64_t (*)(FD_ANYARGS))sub_144f8c880)(a1,   &v13);
     v14 = f32_fma(v11, as_f32((uint32_t)v13), 25.0f);
     return (v12 & 0xffffffffffffff00) | (uint8_t)(v14 * v14 >= a2);
 }

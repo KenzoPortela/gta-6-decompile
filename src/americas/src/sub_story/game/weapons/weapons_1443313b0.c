@@ -92,7 +92,7 @@ struct s_1443313b0_0 *class_1465c4470__vf0_off1(struct s_1443313b0_0 *a1, uint32
     a1->f0x10_32 = 0;
     a1->f0x18_64 = 0;
     if (a2 != 0) {
-        sub_144d9c130(a1, 32);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(a1, 32);
     }
     return a1;
 }

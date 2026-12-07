@@ -36,7 +36,7 @@ uint128_t sub_144aac040(struct s_144aac040_0 *a1, uint32_t a2)
     if (!(((uint32_t)0x707f >> ((uint32_t)v4 & 0x1f)) & 1)) {
         return 0;
     }
-    v5 = (struct s_144aac040_33 *)sub_144f1bf10(v3->f0x9c_32, 127);
+    v5 = (struct s_144aac040_33 *)((void * (*)(FD_ANYARGS))sub_144f1bf10)(v3->f0x9c_32, 127);
     if (v5 != NULL) {
         v6 = (struct s_144aac040_34 *)sub_1451f88f0(v5->f0x24_32, v5->f0x30_64, a2);
         if (v6 == NULL) {

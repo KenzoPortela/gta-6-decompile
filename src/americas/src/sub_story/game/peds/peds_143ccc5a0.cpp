@@ -48,19 +48,19 @@ uint64_t class_146563cf0::vf5(void *a2, uint32_t a3)
     v8 = *(float_u *)a2;
     v9 = v6 - (uint64_t)v5;
     for (;;) {
-        v10 = *(ptr_u *)v7;
+        v10 = ((struct s_140003c30_33 *)(*(ptr_u *)v7));
         v11 = v10->f0x10_8;
         if (v11 == 0) {
             v12 = 20;
-            v13 = *(float_u *)((void *)v10 + v12);
+            v13 = *(float_u *)(((char *)((void *)v10)) + v12);
         } else if (v11 == 1) {
             v14 = 44;
-            v13 = *(float_u *)((void *)v10 + v14);
+            v13 = *(float_u *)(((char *)((void *)v10)) + v14);
         } else if (v11 != 3) {
             v13 = v8;
         } else {
             v15 = 20;
-            v13 = *(float_u *)((void *)v10 + v15);
+            v13 = *(float_u *)(((char *)((void *)v10)) + v15);
         }
         v16 = v13 * *(float_u *)&g_14ab3cbb8;
         v17 = as_u32(v16);
@@ -70,7 +70,7 @@ uint64_t class_146563cf0::vf5(void *a2, uint32_t a3)
         }
         v1 = (struct s_143ccc5a0_32 *)(v9 - 1);
         if (v9 != 1) {
-            v7 = v7 + 80;
+            v7 = ((char *)(v7)) + 80;
             v9 = (uint64_t)v1;
         } else {
             break;

@@ -27,10 +27,10 @@ void sub_144acdf40(void *a1, void *a2, float a3)
         if (f32_sqrt(as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v10, v10, 0, 2, 4, 6), v_shuffle32x4(v10, v10, 1, 3, 5, 7)))) > a3) goto continue_144acdfd4;
         v11 = v_shuffle32x4(v8, v8, 1, 1, 3, 3);
         *(uint64_u *)&g_146df5b88 = v5;
-        sub_144f46f40(v8, v11, __noarg, v4,   &v12);
-        sub_1419afef0(v8, v11, v12, 0, 0,   &v13);
+        ((void (*)(FD_ANYARGS))sub_144f46f40)(v8, v11, __noarg, v4,   &v12);
+        ((void (*)(FD_ANYARGS))sub_1419afef0)(v8, v11, v12, 0, 0,   &v13);
         if (1e-6f > f32_max_x86(as_f32((uint32_t)v13 ^ 0x80000000), as_f32((uint32_t)v13))) {
-            sub_144de4b40(v8, v11, __noarg, __noarg,   &v13);
+            ((void (*)(FD_ANYARGS))sub_144de4b40)(v8, v11, __noarg, __noarg,   &v13);
         }
         v14 = v_shuffle32x4(v_shuffle32x4(v8, v8, 0, 1, 6, 4), v13, 0, 1, 4, 3);
         *(uint128_t *)a1 = v14;

@@ -12,5 +12,5 @@ int32_t class_1465a2a20::vf4(struct s_1400f5270_32 *a2)
     if ((uint8_t)((struct class_1465a28e0 *)((struct class_1465a28e0 *)this))->vf4(a2) == 0) {
         return 0;
     }
-    return sub_14221cc00((void *)this + 24, (void *)a2 + 24);
+    return sub_14221cc00(((struct s_140008d40_0 *)(((char *)((void *)this)) + 24)), ((struct s_140008d40_0 *)(((char *)((void *)a2)) + 24)));
 }

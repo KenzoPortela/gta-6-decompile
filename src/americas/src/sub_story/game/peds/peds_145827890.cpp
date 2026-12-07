@@ -24,5 +24,5 @@ uint64_t class_146333ee0::vf31()
             sub_1412f1610(v2, 0x3631d67a);
         }
     }
-    return sub_140c30d20(this);
+    return sub_140c30d20(((struct class_14632f570 *)(this)));
 }

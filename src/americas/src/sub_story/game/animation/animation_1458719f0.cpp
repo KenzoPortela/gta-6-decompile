@@ -26,9 +26,9 @@ struct class_1461acbb0 *class_1461acbb0::ctor(uint32_t a2, uint64_t a3, uint8_t 
     uint64_t local_20;
 
     ((struct class_1461acb70 *)((struct class_1461acb70 *)this))->ctor(a2);
-    this->vt = (void *)&g_1461acbb0;
+    this->vt = ((struct class_1461acbb0_vtbl *)((void *)&g_1461acbb0));
     local_20 = a3;
-    sub_144dac8f0((void *)this + 16, &local_20, 64);
+    sub_144dac8f0(((char *)((void *)this)) + 16, &local_20, 64);
     this->f0x50_8 = a4;
     return this;
 }

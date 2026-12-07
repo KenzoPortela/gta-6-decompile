@@ -24,12 +24,12 @@ uint64_t class_146611db0::vf4(struct s_14004dc20_0 *a2)
         v2 = 0;
         return (v2 & 0xffffffffffffff00) | ((uint8_t)v2 & 1);
     }
-    v3 = sub_144d9f7c0(v1->f0x9c_32);
+    v3 = ((uint64_t)(sub_144d9f7c0(v1->f0x9c_32)));
     if (v3 == 0) {
         v2 = 0;
         return (v2 & 0xffffffffffffff00) | ((uint8_t)v2 & 1);
     }
-    sub_144fb81a0(sub_145033e90(v3), &local_28, 1);
+    sub_144fb81a0(((struct s_140030e40_0 *)(sub_145033e90(((void *)(v3))))), &local_28, 1);
     sub_14320b100(v1, local_38, &local_48);
     v4 = v_shuffle32x4(v_fmul32x4(local_28, local_48), 0, 0, 1, 2, 7);
     v5 = v_fadd32x4(v_shuffle32x4(v4, v4, 0, 2, 4, 6), v_shuffle32x4(v4, v4, 1, 3, 5, 7));

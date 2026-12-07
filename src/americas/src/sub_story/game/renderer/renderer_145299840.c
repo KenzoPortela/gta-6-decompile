@@ -55,7 +55,7 @@ int32_t sub_145299840(void *a1, float a2, void *a3, uint8_t a4)
                     v12 = class_1461f7650__vf144((struct class_1461f7650 *)v10, 1);
                 }
             } else {
-                v12 = class_146511430__vf144((struct class_146511430 *)v10, 0);
+                v12 = ((int32_t (*)(FD_ANYARGS))class_146511430__vf144)((struct class_146511430 *)v10, 0);
             }
             if ((uint8_t)v12 == 0) goto continue_b12;
             if (a4 != 0) {

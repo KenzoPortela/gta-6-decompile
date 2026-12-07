@@ -18,6 +18,6 @@ void sub_14570ffa0(struct s_14570ffe0_0 *a1, int32_t a2)
     *(uint16_u *)local_4 = v2;
     *(uint8_t *)&local_4[2] = v3;
     *(uint8_t *)&local_4[3] = 0;
-    sub_14570ffe0(a1, local_4, 208, (uint8_t)v2);
+    ((void (*)(FD_ANYARGS))sub_14570ffe0)(a1, local_4, 208, (uint8_t)v2);
     return;
 }

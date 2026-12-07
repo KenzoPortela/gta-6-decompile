@@ -44,7 +44,7 @@ void sub_144f23980(struct s_144f23980_0 *a1)
         sub_144f23ad0(); return;
     }
     sub_144fab4b0(1);
-    sub_144f23ad0(1);
+    ((void (*)(FD_ANYARGS))sub_144f23ad0)(1);
     sub_144da28d0(1); return;
 }
 

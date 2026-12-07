@@ -20,7 +20,7 @@ struct class_1466a8e70 *class_1466a8e70::ctor(struct s_140fdecc0_1 *a2, float a3
     uint64_t v1, v2;
 
     ((struct class_1466c1a00 *)((struct class_1466c1a00 *)this))->ctor(a2);
-    this->vt = (void *)&g_1466a8e70;
+    this->vt = ((struct class_1466a8e70_vtbl *)((void *)&g_1466a8e70));
     this->f0x250_64 = 0;
     this->f0x284_32 = 0xffffffff;
     this->f0x2a4_32 = 0xffffffff;
@@ -54,16 +54,16 @@ struct class_1466a8e70 *class_1466a8e70::ctor(struct s_140fdecc0_1 *a2, float a3
     this->f0x624_32 = 0xffffffff;
     this->f0x638_32 = 0;
     this->f0x630_64 = 0;
-    sub_1458b4190((void *)this + 592);
-    sub_141a54de0((void *)this + 1600);
+    sub_1458b4190(((struct s_141880730_0 *)(((char *)((void *)this)) + 592)));
+    sub_141a54de0(((struct s_1406492d0_0 *)(((char *)((void *)this)) + 1600)));
     ((struct class_146385340 *)((struct class_146385340 *)((uint64_t)this + 1952)))->ctor();
     this->f0x820_64 = 0;
-    sub_140cf22d0((void *)this + 2088);
+    sub_140cf22d0(((struct s_1403fb050_0 *)(((char *)((void *)this)) + 2088)));
     this->f0x8a0_64 = 0;
-    *(v256_u *)((void *)this + 2160) = v256(0, 0, 0, 0);
-    *(v256_u *)((void *)this + 2128) = v256(0, 0, 0, 0);
-    *(v256_u *)((void *)this + 2172) = v256(0, 0, 0, 0);
-    *(v256_u *)((void *)this + 2220) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)this)) + 2160) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)this)) + 2128) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)this)) + 2172) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)this)) + 2220) = v256(0, 0, 0, 0);
     this->f0x8cc_64 = 0;
     this->f0x8d4_32 = as_u32(a3);
     this->f0x8d8_32 = as_u32(a3);
@@ -85,7 +85,7 @@ struct class_1466a8e70 *class_1466a8e70::ctor(struct s_140fdecc0_1 *a2, float a3
     this->f0x918_64 = 0x2100000000;
     this->f0x910_32 = 0;
     this->f0x914_8 = 0;
-    *(uint128_t *)((void *)this + 2336) = 0;
+    *(uint128_t *)(((char *)((void *)this)) + 2336) = 0;
     this->f0xd0_32 = (this->f0xd0_32 & 0xfffff800) | 0x1f1;
     if ((*(uint8_t *)&g_14a95504e & 2) == 0) {
         v1 = atomic_or64((uint64_t)&g_14a955048, 0x2000000000000);

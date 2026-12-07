@@ -20,17 +20,17 @@ __regs_t sub_14526ac10(struct s_14526ac10_0 *a1)
     switch (v1) {
     case 0:
         if (a1->f0x28_64 != 0) {
-            return __tailcall(sub_14526ac60((void *)a1 + 40, 132));
+            return __tailcall(((int32_t (*)(FD_ANYARGS))sub_14526ac60)((void *)a1 + 40, 132));
         }
         break;
     case 1:
         if (a1->f0x28_64 != 0) {
-            return __tailcall(sub_14526aca0((void *)a1 + 40, 132));
+            return __tailcall(((int32_t (*)(FD_ANYARGS))sub_14526aca0)((void *)a1 + 40, 132));
         }
         break;
     case 2:
         if (a1->f0x28_64 != 0) {
-            return __tailcall(sub_140434bc0((void *)a1 + 40, 132));
+            return __tailcall(((int32_t (*)(FD_ANYARGS))sub_140434bc0)((void *)a1 + 40, 132));
         }
         break;
     case 3:

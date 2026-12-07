@@ -10,7 +10,7 @@ uint128_t sub_144fd3af0(struct s_144fd3af0_0 *a1, uint8_t a2)
     uint128_t v1, v2;
 
     v1 = sub_144fd3bc0(a1->f0x14_32, *(float_u *)(g_14a15df20 + ((uint64_t)a2 << 2)) * *(float_u *)&g_14a02e340);
-    v2 = sub_144fd3b80(a1, 48);
+    v2 = ((float (*)(FD_ANYARGS))sub_144fd3b80)(a1, 48);
     if (as_f32((uint32_t)v2) > 0.0f) {
         if (!(0.0f >= as_f32((uint32_t)v1))) {
             return insert128(v2, as_u32(as_f32((uint32_t)v2) / as_f32((uint32_t)v1)), 0, 32);

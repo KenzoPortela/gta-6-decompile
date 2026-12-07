@@ -21,7 +21,7 @@ int32_t sub_143c2aca0(struct s_143c2aca0_0 *a1)
     if (v1 == 0) {
         v3 = 0;
     } else {
-        v4 = (struct s_143c2aca0_32 *)sub_140350170(local_40);
+        v4 = (struct s_143c2aca0_32 *)sub_140350170(((struct s_1404372d0_0 *)(local_40)));
         if (v4 == NULL || v4->f0x20_64 == 0) {
             v3 = 0;
         } else {

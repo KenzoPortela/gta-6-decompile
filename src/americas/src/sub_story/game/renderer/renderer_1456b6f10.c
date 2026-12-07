@@ -65,7 +65,7 @@ uint64_t sub_1456b6fb0(void *a1, struct s_144d9e2f0_0 *a2, struct class_1465e85b
     uint32_t local_34;
     uint8_t local_30[20];
 
-    sub_14039d000(local_30, a2, a3,   &v1);
+    ((void (*)(FD_ANYARGS))sub_14039d000)(local_30, a2, a3,   &v1);
     v2 = *(uint8_t *)local_30;
     *(uint8_t *)a1 = v2;
     if ((v2 & 1) == 0) {

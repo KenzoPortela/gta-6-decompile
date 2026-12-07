@@ -126,7 +126,7 @@ L_b16:
     }
     v24 = *(ptr_u *)a3;
     if (v24 == NULL || v24->f0xc_32 < v14) {
-        sub_1414a2360(a3, sub_140aeb590(v14, v14, v11),   &v15);
+        ((uint64_t (*)(FD_ANYARGS))sub_1414a2360)(a3, sub_140aeb590(v14, v14, v11),   &v15);
         v24 = *(ptr_u *)a3;
         if (v24 == NULL) {
             return 0;

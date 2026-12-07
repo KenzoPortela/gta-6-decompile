@@ -17,8 +17,8 @@ uint64_t class_1466d1ac0::vf13(struct s_144ecc180_2 *a2, struct s_144ecc120_2 *a
         v3 = (struct s_144ecc180_3 *)a3->f0x0_64;
         v4 = (int64_t)v1 * 176;
         do {
-            sub_144ecc180(this->f0x8_8, this->f0x9_8, a2, v3,   &v2);
-            v3 = (void *)v3 + 176;
+            ((float (*)(FD_ANYARGS))sub_144ecc180)(this->f0x8_8, this->f0x9_8, a2, v3,   &v2);
+            v3 = ((struct s_144ecc180_3 *)(((char *)((void *)v3)) + 176));
             v4 = v4 - 176;
         } while (v4 != 0);
     }
@@ -50,7 +50,7 @@ float sub_144ecc180(uint64_t a1, uint8_t a2, struct s_144ecc180_2 *a3, struct s_
     local_50 = as_u32(v5);
     if ((int8_t)a4->f0x8a_8 < 0) {
         local_4c = 0;
-        sub_144ecc2d0(a2, a4, &local_50, &local_4c,   &rax);
+        ((void (*)(FD_ANYARGS))sub_144ecc2d0)(a2, a4, &local_50, &local_4c,   &rax);
         v2 = as_f32(local_4c);
         a1 = __clobbered_rcx;
         v8 = local_50;

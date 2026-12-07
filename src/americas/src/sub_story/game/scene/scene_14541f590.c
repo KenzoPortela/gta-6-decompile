@@ -445,7 +445,7 @@ void sub_14541f590(void *a1, int32_t a2, struct s_140934490_0 *a3)
                                 v84 = (uint64_t)(uint32_t)v83 * 0x5cdcfaa7 + (v83 >> 32);
                                 *(uint64_u *)&g_14ab7ef38 = v84;
                                 *(uint32_u *)(v48 + 312) = (uint32_t)f32_to_i64_trunc(f32_fma((float)(int32_t)((uint32_t)v84 & 0x7fffff), (v81 - v82) * 1.1920929e-7f, v82)) + v80;
-                                v85 = (struct s_1404a78e0_0 *)sub_144da31b0(v48, (uint8_t)v80);
+                                v85 = (struct s_1404a78e0_0 *)((uint64_t (*)(FD_ANYARGS))sub_144da31b0)(v48, (uint8_t)v80);
                                 sub_1404a78e0(v85, 0, 0, 0);
                             }
                             sub_144de1380(local_10e);
@@ -535,10 +535,10 @@ void sub_14541f590(void *a1, int32_t a2, struct s_140934490_0 *a3)
             v113 = (void *)sub_144da31b0(v48);
             v114 = *(ptr_u *)v113;
             VTCALL(v114, 3)(v113, 0x5bb4e58e, v114);
-            sub_1450c4da0(v48 + 192, v54,   &v115);
+            ((int8_t (*)(FD_ANYARGS))sub_1450c4da0)(v48 + 192, v54,   &v115);
             v116 = (void *)sub_144da31b0(v48);
             VCALL(v116, 3)(v116, 0x7bc3b5eb);
-            sub_1450c4da0(v48 + 176, v53,   &v117);
+            ((int8_t (*)(FD_ANYARGS))sub_1450c4da0)(v48 + 176, v53,   &v117);
             v118 = (void *)sub_144da31b0(v48);
             VCALL(v118, 3)(v118, 0xa40e2533);
             if (!v55) {

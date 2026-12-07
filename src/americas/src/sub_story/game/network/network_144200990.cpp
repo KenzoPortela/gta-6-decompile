@@ -22,7 +22,7 @@ int32_t class_1465c0a50::vf6()
             v3 = v1 == v2;
             if (v1 == v2) {
                 v4 = sub_1409f0ec0(self->f0xc_32);
-                sub_140323580((void *)self + 32);
+                sub_140323580(((struct s_14002cd70_36 *)(((char *)((void *)self)) + 32)));
                 return v4;
             }
             v1 = v3 ? (uint64_t)v1 : (uint64_t)v2;
@@ -57,7 +57,7 @@ int32_t class_1465c0a50::vf6()
             do {
                 local_40 = v14;
                 for (; v14 <= 4294967295; v14 = local_40) {
-                    if ((uint8_t)sub_140006180((void *)self + 40, 1, &local_40) != 0) goto L_b17;
+                    if ((uint8_t)sub_140006180(((char *)((void *)self)) + 40, 1, &local_40) != 0) goto L_b17;
                 }
                 v15 = atomic_cas64((uint64_t)&self->f0x28_64, (uint64_t)v14, (uint64_t)(v14 + -4294967296));
                 v16 = v14 == v15;

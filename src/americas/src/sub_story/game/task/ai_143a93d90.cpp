@@ -9,6 +9,6 @@ uint64_t class_146528510::vf3(void *a2)
     uint32_t v2;
 
     v1 = *(uint128_t *)a2;
-    v2 = movemask32x4(v_fcmp_ole32x4(v1, *(uint128_u *)((void *)this + 32)) & v_fcmp_ole32x4(*(uint128_t *)((void *)this + 16), v1));
+    v2 = movemask32x4(v_fcmp_ole32x4(v1, *(uint128_u *)(((char *)((void *)this)) + 32)) & v_fcmp_ole32x4(*(uint128_t *)(((char *)((void *)this)) + 16), v1));
     return ((uint64_t)v2 & 0xffffffffffffff00) | (uint8_t)((~(uint8_t)v2 & 7) == 0);
 }

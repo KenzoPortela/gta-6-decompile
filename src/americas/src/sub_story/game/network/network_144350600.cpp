@@ -12,9 +12,9 @@ struct class_1465e91a0 *class_1465e91a0::vf1()
     v1 = (struct class_1465e91a0 *)sub_144f97130(48);
     *(uint128_t *)&v1->f0x10_32 = 0;
     ((struct class_1465e7900 *)((struct class_1465e7900 *)v1))->ctor();
-    v1->vt = (void *)&g_1465e91a0;
+    v1->vt = ((struct class_1465e91a0_vtbl *)((void *)&g_1465e91a0));
     v1->f0x8_64 = this->f0x8_64;
     v1->f0x10_32 = this->f0x10_32;
-    *(uint128_t *)((void *)v1 + 32) = *(uint128_t *)((void *)this + 32);
+    *(uint128_t *)(((char *)((void *)v1)) + 32) = *(uint128_t *)(((char *)((void *)this)) + 32);
     return v1;
 }

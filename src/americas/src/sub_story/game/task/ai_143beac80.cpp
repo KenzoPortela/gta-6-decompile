@@ -22,12 +22,12 @@ void *class_146340410::vf3(void *a2, struct s_14003ef50_32 *a3)
     v4 = v2 >> 5;
     v5 = (struct s_143beac80_32 *)this->f0x10_64;
     v6 = (uint64_t)v1 << 5;
-    while ((*(uint32_u *)((void *)v5 + (v4 << 2) + 8) & v3) == 0) {
+    while ((*(uint32_u *)(((char *)((void *)v5)) + (v4 << 2) + 8) & v3) == 0) {
         if (v6 == 32) {
             *(uint32_u *)a2 = 0;
             return a2;
         }
-        v5 = (void *)v5 + 32;
+        v5 = ((struct s_14055d480_35 *)(((char *)((void *)v5)) + 32));
         v6 = v6 - 32;
     }
     v7 = (void *)v5->f0x10_64;

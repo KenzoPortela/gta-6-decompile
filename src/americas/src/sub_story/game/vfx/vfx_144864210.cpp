@@ -30,7 +30,7 @@ void class_1466833b0::vf12(struct s_1400016d0_33 *a2)
         return;
     }
     v3 = v1->f0x3c_32;
-    v4 = sub_144dd3550(sub_144ddb100(0), v3, 289);
+    v4 = ((uint64_t)(sub_144dd3550(((struct s_140258b20_0 *)(sub_144ddb100(0))), v3, 289)));
     if (v4 != 0) {
         if (this->f0x10_32 == -1) {
             v5 = 0xffffffff;
@@ -40,8 +40,8 @@ void class_1466833b0::vf12(struct s_1400016d0_33 *a2)
             this->f0x10_32 = v7;
             v5 = v7;
         }
-        sub_140177370(local_30, v4, v5, 8);
-        sub_145abfcc0(v2, local_30, 0, 8);
+        sub_140177370(((struct s_140177370_0 *)(local_30)), v4, v5, 8);
+        ((void (*)(FD_ANYARGS))sub_145abfcc0)(v2, local_30, 0, 8);
     }
     return;
 }

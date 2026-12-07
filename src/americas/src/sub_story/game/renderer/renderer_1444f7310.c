@@ -75,6 +75,6 @@ int8_t sub_1444f73b0(struct s_1444f73b0_0 *a1, void *a2, struct s_141f7d080_0 *a
     }
     sub_141121d40(*(uint64_u *)v1, v3);
     sub_141f7d080(a3);
-    sub_141f7d0d0(a3,   &v4);
+    ((void (*)(FD_ANYARGS))sub_141f7d0d0)(a3,   &v4);
     return 1;
 }

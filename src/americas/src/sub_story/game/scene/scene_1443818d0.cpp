@@ -20,7 +20,7 @@ void *sub_1443818d0(void *a1, uint32_t a2, uint32_t a3, uint32_t a4, uint64_t a5
         ((struct class_1465e8100 *)(v1))->ctor();
         local_48 = 0;
     }
-    sub_144381860(a1, v1, a2, a3, local_48, &local_38);
+    sub_144381860(a1, v1, a2, a3, local_48, ((uint64_t)(&local_38)));
     *(uint32_u *)(*(uint64_u *)a1 + 48) = a4;
     return a1;
 }

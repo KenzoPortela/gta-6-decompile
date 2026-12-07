@@ -10,5 +10,5 @@ int32_t sub_145763a00(struct class_14662e7b0 *a1)
     if ((uint8_t)sub_1453b65a0(sub_140007d70(a1->f0x40_64), 39) == 0) {
         return 0;
     }
-    return sub_1453b65a0(sub_140007d70(a1->f0x40_64, 39), 15);
+    return sub_1453b65a0(((uint64_t (*)(FD_ANYARGS))sub_140007d70)(a1->f0x40_64, 39), 15);
 }

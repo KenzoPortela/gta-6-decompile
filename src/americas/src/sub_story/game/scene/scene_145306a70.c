@@ -114,7 +114,7 @@ void sub_145306bf0(struct s_145306bf0_0 *a1, struct s_145306bf0_1 *a2)
                     if (v12 != (uint64_t)sub_145f35ac0) {
                         v11 = ((fn_t)v12)(v13, v7, v9);
                     } else {
-                        sub_145306d30(v13->f0x8_64, v7, v13->f0x10_64, sub_145f35ac0);
+                        ((void (*)(FD_ANYARGS))sub_145306d30)(v13->f0x8_64, v7, v13->f0x10_64, sub_145f35ac0);
                         v11 = 0;
                     }
                 }
@@ -129,7 +129,7 @@ void sub_145306bf0(struct s_145306bf0_0 *a1, struct s_145306bf0_1 *a2)
             v14 = a2->f0x20_64;
             v15 = (struct s_145306bf0_32 *)a2->f0x30_64;
             if (v14 == (uint64_t)sub_145f35b20) {
-                v16 = sub_145306d00(v15->f0x8_64, 32);
+                v16 = ((int8_t (*)(FD_ANYARGS))sub_145306d00)(v15->f0x8_64, 32);
                 goto continue_b12;
             }
         }

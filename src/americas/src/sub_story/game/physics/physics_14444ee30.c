@@ -262,7 +262,7 @@ void sub_14444f1a0(struct s_14444f1a0_0 *a1)
             v7 = 0;
         } else {
             v8 = (((uint64_t)v6 << 3) + 15) & 0xfffffffffffffff0;
-            __chkstk(0);
+            ((void (*)(FD_ANYARGS))__chkstk)(0);
             v7 = (uint64_t)local_7d8 - v8;
         }
         *(uint32_u *)&local_7d0[4] = 0;
@@ -320,7 +320,7 @@ void sub_14444f1a0(struct s_14444f1a0_0 *a1)
                 v28 = 0;
             } else {
                 v29 = (((uint64_t)v27 << 3) + 15) & 0xfffffffffffffff0;
-                __chkstk(0);
+                ((void (*)(FD_ANYARGS))__chkstk)(0);
                 v28 = (uint64_t)local_7d8 - v29;
             }
             *(uint32_u *)&local_48[4] = 0;

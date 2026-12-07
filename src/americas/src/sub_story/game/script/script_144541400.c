@@ -77,7 +77,7 @@ void sub_144541400(struct class_14662d250 *a1)
                 v9 = 1.0f / *(float_u *)(g_149e2ef50 + ((uint64_t)*(uint8_t *)&g_149e2ef5c << 2));
                 sub_144ef0d70((void *)a1 + 4960, v9, v9);
             }
-            sub_145123bd0((void *)a1 + 4960, 0.0, *(uint32_u *)&g_14abbef40,   &v8);
+            ((int8_t (*)(FD_ANYARGS))sub_145123bd0)((void *)a1 + 4960, 0.0, *(uint32_u *)&g_14abbef40,   &v8);
             a1->f0x1440_32 = v8;
             return;
         }

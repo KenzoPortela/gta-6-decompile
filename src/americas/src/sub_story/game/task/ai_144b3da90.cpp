@@ -22,7 +22,7 @@ struct class_1466d85a0 *class_1466d85a0::vf4()
     struct s_144b3da90_33 *v16;
     uint128_t local_28;
 
-    v1 = *(ptr_u *)&g_14ab56668;
+    v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_14ab56668));
     v2 = v1->f0x20_64;
     for (;;) {
         if ((uint32_t)v2 == 0x1fffe) break;
@@ -36,11 +36,11 @@ struct class_1466d85a0 *class_1466d85a0::vf4()
             *(uint32_u *)v8 = *(uint32_u *)v8 | v1->f0x30_32;
             v9 = (void *)v1->f0x0_64;
             if (v9 == NULL) break;
-            v10 = v9 + v1->f0x8_32 * (uint32_t)v2;
+            v10 = ((struct class_1466d85a0 *)(((char *)(v9)) + v1->f0x8_32 * (uint32_t)v2));
             if (v1->f0x18_64 != 0) {
                 sub_14004c030(v1, v10);
             }
-            local_28 = *(uint128_t *)((void *)this + 368);
+            local_28 = *(uint128_t *)(((char *)((void *)this)) + 368);
             v11 = this->f0x194_32;
             v12 = this->f0x158_32;
             v13 = this->f0x190_32;
@@ -48,7 +48,7 @@ struct class_1466d85a0 *class_1466d85a0::vf4()
             if (v14 == 0x1ffff) {
                 v15 = NULL;
             } else {
-                v16 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v12 >> 17) & 0x1f) << 3));
+                v16 = ((struct s_140001440_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v12 >> 17) & 0x1f) << 3))));
                 if (v16 == NULL) {
                     v15 = NULL;
                 } else {
@@ -57,8 +57,8 @@ struct class_1466d85a0 *class_1466d85a0::vf4()
                     v15 = (struct s_144b3d890_2 *)((((v12 >> 22) ^ ((v18 >> 17) & 0x3ff)) | ((v18 & v17) ^ v17)) == 0 ? v16->f0x8_32 * (uint32_t)v14 + v16->f0x0_64 : 0);
                 }
             }
-            ((struct class_1466d85a0 *)(v10))->ctor(this->f0x138_64, v15, v11, v13, &local_28);
-            *(uint64_u *)((void *)v10 + 352) = this->f0x160_64;
+            ((struct class_1466d85a0 *)(v10))->ctor(((void *)(this->f0x138_64)), v15, v11, v13, ((uint64_t)(&local_28)));
+            *(uint64_u *)(((char *)((void *)v10)) + 352) = this->f0x160_64;
             return v10;
         }
         v2 = v6 ? v2 : v5;

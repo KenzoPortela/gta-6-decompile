@@ -53,7 +53,7 @@ uint64_t sub_1452d6e70(struct class_146628eb0 *a1)
     if (v4 != (uint64_t)sub_144e6da50) {
         v5 = (struct s_144dd9c90_0 *)((fn_t)v4)(a1);
     } else {
-        v5 = (void *)a1 + 432;
+        v5 = ((struct class_146629d10 *)(((char *)((void *)a1)) + 432));
     }
     v6 = (struct s_1452d6e70_34 *)sub_144dd9c70(v5, 0x975ac445);
     if (v6 != NULL) {
@@ -107,15 +107,15 @@ void sub_1452d6f80(struct class_146628eb0 *a1)
 
     v1 = (struct s_1452d6f80_32 *)a1->f0xb0_64;
     if ((uint8_t)sub_1453b65a0(v1, 16) != 0 && (v1->f0xb4_32 & 0x3e) == 20) {
-        if (sub_144eb3750(v1->f0x9c_32, 16)   != 0) {
+        if (((uint64_t (*)(FD_ANYARGS))sub_144eb3750)(v1->f0x9c_32, 16)   != 0) {
             v2 = sub_144ec3460(v1, 15);
             v1 = (struct s_1452d6f80_32 *)a1->f0xb0_64;
             v3 = (uint8_t)sub_1453b65a0(v1, 22);
             if ((((uint32_t)v2 == 0) | v3) != 0 || *(uint32_u *)&g_14abbef40 - (uint32_t)v2 >= 0x2711) {
                 v4 = v1->f0x9c_32;
-                v5 = (struct s_1452d6f80_33 *)sub_144e24670(v4, 22);
+                v5 = (struct s_1452d6f80_33 *)((uint64_t (*)(FD_ANYARGS))sub_144e24670)(v4, 22);
                 if (v5 != NULL && v5->f0x2fa8_f32 >= 0.3f && 0.7f >= v5->f0x2fa0_f32) {
-                    v6 = (struct s_1452d6f80_34 *)sub_1450572a0(v4, 22);
+                    v6 = (struct s_1452d6f80_34 *)((void * (*)(FD_ANYARGS))sub_1450572a0)(v4, 22);
                     if (v6 != NULL && (v6->f0x10_32 & 0xc) == 4) {
                         v7 = (struct s_1452d6f80_35 *)v6->f0xf0_64;
                         if (v7 == NULL) {
@@ -125,11 +125,11 @@ void sub_1452d6f80(struct class_146628eb0 *a1)
                             v8 = 9.549296f * v7->f0x74_f32;
                             v9 = 9.549296f * v7->f0x34_f32;
                         }
-                        v10 = (struct s_144ec2da0_0 *)sub_144ec2d10(v4, 22);
+                        v10 = (struct s_144ec2da0_0 *)((void * (*)(FD_ANYARGS))sub_144ec2d10)(v4, 22);
                         if (v10 == NULL) {
                             v11 = 1;
                         } else {
-                            v11 = as_f32((uint32_t)sub_144ec2d60(v10, 22)) == 0.0f;
+                            v11 = as_f32((uint32_t)((uint128_t (*)(FD_ANYARGS))sub_144ec2d60)(v10, 22)) == 0.0f;
                             v1 = (struct s_1452d6f80_32 *)a1->f0xb0_64;
                         }
                         v12 = 0.01f > a1->f0x5dc_f32;

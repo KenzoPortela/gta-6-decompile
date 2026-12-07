@@ -18,7 +18,7 @@ struct class_146673230 *sub_14467ab10(void *a1)
     uint16_t v12;
     uint8_t local_20[9];
 
-    v1 = *(ptr_u *)&g_14ab56668;
+    v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_14ab56668));
     *(ptr_u *)local_20 = (void *)&g_146674730;
     *(uint8_t *)&local_20[8] = 1;
     v2 = v1->f0x20_64;
@@ -34,12 +34,12 @@ struct class_146673230 *sub_14467ab10(void *a1)
             *(uint32_u *)v8 = *(uint32_u *)v8 | v1->f0x30_32;
             v9 = (void *)v1->f0x0_64;
             if (v9 == NULL) break;
-            v10 = v9 + v1->f0x8_32 * (uint32_t)v2;
+            v10 = ((struct class_146673230 *)(((char *)(v9)) + v1->f0x8_32 * (uint32_t)v2));
             if (v1->f0x18_64 != 0) {
                 sub_14004c030(v1, v10);
             }
-            ((struct class_146673230 *)(v10))->ctor(a1, local_20);
-            v11 = (void *)v10 + 352;
+            ((struct class_146673230 *)(v10))->ctor(a1, ((struct s_145bf6240_1 *)(local_20)));
+            v11 = ((char *)((void *)v10)) + 352;
             v12 = *(uint16_u *)v11;
             if ((~(uint32_t)v12 & 0x406) != 0) {
                 *(uint16_u *)v11 = v12 | 0x406;

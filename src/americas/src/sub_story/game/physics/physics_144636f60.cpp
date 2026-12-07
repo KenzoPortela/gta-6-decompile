@@ -25,12 +25,12 @@ uint64_t class_146660100::vf12()
     if (v3 == NULL) {
         return (uint64_t)v3;
     }
-    v4 = (struct s_144636f60_34 *)sub_140a111f0(v3->f0x14c_32, v3->f0x150_64, 0xd691ed3a);
+    v4 = (struct s_144636f60_34 *)sub_140a111f0(v3->f0x14c_32, ((void *)(v3->f0x150_64)), 0xd691ed3a);
     if (v4 == NULL) {
         v3 = (struct s_144636f60_33 *)v4;
     } else {
         v5 = (struct s_144636f60_35 *)sub_144eda700(v2);
-        if (v5 == NULL || (*(uint8_t *)((void *)v5 + (int64_t)(int32_t)v5->f0xfaa0_32 * 1744 + 0xfaff) & 2) == 0) {
+        if (v5 == NULL || (*(uint8_t *)(((char *)((void *)v5)) + (int64_t)(int32_t)v5->f0xfaa0_32 * 1744 + 0xfaff) & 2) == 0) {
             v3 = (struct s_144636f60_33 *)v5;
         } else {
             sub_1412f1610(v3, 0xd691ed3a);

@@ -23,7 +23,7 @@ struct class_1465f6d88 *class_1465f6d88::ctor(struct class_1465f6d88 *a2, uint64
     struct s_144f96310_34 *v26;
     struct s_144f96570_0 *v27;
 
-    this->vt = (void *)&g_1465f6d88;
+    this->vt = ((struct class_1465f6d88_vtbl *)((void *)&g_1465f6d88));
     this->f0x8_64 = a2->f0x8_64;
     this->f0x10_64 = 0;
     this->f0x18_32 = 0;
@@ -39,8 +39,8 @@ struct class_1465f6d88 *class_1465f6d88::ctor(struct class_1465f6d88 *a2, uint64
         do {
             v5 = (void *)(v3 + v4);
             if (v5 != NULL) {
-                *(uint64_u *)(v5 + 8) = 0;
-                *(uint32_u *)(v5 + 16) = 0;
+                *(uint64_u *)(((char *)(v5)) + 8) = 0;
+                *(uint32_u *)(((char *)(v5)) + 16) = 0;
             }
             v4 = v4 + 24;
         } while (v2 != v4);
@@ -51,10 +51,10 @@ struct class_1465f6d88 *class_1465f6d88::ctor(struct class_1465f6d88 *a2, uint64
             v8 = (struct s_1443c6fa0_0 *)(v3 + 8);
             v9 = (uint64_t)((uint32_t)v6 << 3) * 3;
             for (;;) {
-                *(uint32_u *)((void *)v8 - 8) = *(uint32_u *)((void *)v7 - 8);
+                *(uint32_u *)(((char *)((void *)v8)) - 8) = *(uint32_u *)(((char *)((void *)v7)) - 8);
                 sub_1443c6fa0(v8, v7);
-                v8 = (void *)v8 + 24;
-                v7 = (void *)v7 + 24;
+                v8 = ((struct s_140123730_33 *)(((char *)((void *)v8)) + 24));
+                v7 = ((struct s_140040120_33 *)(((char *)((void *)v7)) + 24));
                 v10 = v9 - 24;
                 if (v9 == 24) break;
                 v9 = v10;
@@ -71,11 +71,11 @@ struct class_1465f6d88 *class_1465f6d88::ctor(struct class_1465f6d88 *a2, uint64
             v15 = (uint64_t)v12 << 3;
             memcpy(v14, v13, v15);
             if (v12 != v11) {
-                v16 = v14 + v15;
+                v16 = ((char *)(v14)) + v15;
                 v17 = ((uint64_t)v11 << 3) - v15;
                 for (;;) {
                     sub_1451e4410(v16);
-                    v16 = v16 + 8;
+                    v16 = ((char *)(v16)) + 8;
                     v18 = v17 - 8;
                     if (v17 == 8) break;
                     v17 = v18;
@@ -83,18 +83,18 @@ struct class_1465f6d88 *class_1465f6d88::ctor(struct class_1465f6d88 *a2, uint64
             }
         } else {
             v19 = (uint64_t)v12 << 3;
-            v20 = v14 + v19;
+            v20 = ((char *)(v14)) + v19;
             v21 = ((uint64_t)v11 << 3) - v19;
             do {
                 if (v20 != NULL) {
                     sub_1451e4410(v20);
                 }
-                v20 = v20 + 8;
+                v20 = ((char *)(v20)) + 8;
                 v21 = v21 - 8;
             } while (v21 != 0);
         }
         if (v13 != NULL) {
-            sub_144d9c130(v13);
+            sub_144d9c130(((uint64_t)(v13)));
         }
         this->f0x1a_16 = v11;
         this->f0x10_64 = (uint64_t)v14;
@@ -111,7 +111,7 @@ struct class_1465f6d88 *class_1465f6d88::ctor(struct class_1465f6d88 *a2, uint64
     do {
         v26 = (struct s_144f96310_34 *)sub_144f97130(64);
         if (v26 == NULL) goto continue_b16;
-        v27 = *(ptr_u *)(a2->f0x10_64 + (v24 << 3));
+        v27 = ((struct s_140325270_32 *)(*(ptr_u *)(a2->f0x10_64 + (v24 << 3))));
         v26->f0x30_64 = 0;
         if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
             sub_1455db994();

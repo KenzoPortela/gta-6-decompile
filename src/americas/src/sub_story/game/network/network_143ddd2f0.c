@@ -34,7 +34,7 @@ void *sub_143ddd2f0(struct s_143ddd2f0_0 *a1)
     v2 = (struct s_143ddd2f0_32 *)sub_144da10f0(v1);
     v3 = (struct s_143ddd2f0_33 *)sub_140a88ac0(v1, 0);
     if (v3 == NULL) {
-        v3 = (struct s_143ddd2f0_33 *)sub_144dd7510(v1, 0);
+        v3 = (struct s_143ddd2f0_33 *)((uint64_t (*)(FD_ANYARGS))sub_144dd7510)(v1, 0);
     }
     v4 = (struct s_144f3ea40_0 *)v2->f0x650_64;
     v5 = (struct s_143ddd2f0_34 *)sub_144f3ea40(v4, 3);

@@ -23,7 +23,7 @@ int8_t class_14660c950::vf4(struct s_14004dc20_0 *a2)
         v2 = v1->f0x9c_32;
         v3 = (struct s_145597ff0_33 *)sub_144da10f0(v2);
         if (v3 != NULL) {
-            v4 = (void *)sub_144f3ea40(v3->f0x660_64, 68);
+            v4 = (void *)sub_144f3ea40(((struct class_146628a10 *)(v3->f0x660_64)), 68);
             if (v4 != NULL) {
                 v5 = VCALL(v4, 151)(v4);
                 v6 = 1;
@@ -37,7 +37,7 @@ int8_t class_14660c950::vf4(struct s_14004dc20_0 *a2)
             v7 = __clobbered_rcx;
             return v6 & v7;
         }
-        v5 = sub_140066b50(sub_144e6e9f0(v8), 0x3cdd19c7c);
+        v5 = sub_140066b50(((struct s_14004d4a0_0 *)(sub_144e6e9f0(((void *)(v8))))), 0x3cdd19c7c);
         v6 = 1;
         v7 = v5;
         return v6 & v7;

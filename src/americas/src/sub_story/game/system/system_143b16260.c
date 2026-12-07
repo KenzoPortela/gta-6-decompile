@@ -233,7 +233,7 @@ int32_t sub_143b16260(struct s_143b16260_0 *a1)
                 a1->f0x2030_32 = v49;
             }
             sub_145118d60(local_88);
-            sub_145118d30(a1->f0x8_64, local_88,   &v50);
+            ((void (*)(FD_ANYARGS))sub_145118d30)(a1->f0x8_64, local_88,   &v50);
             sub_1451ecc00(v48, a1->f0x202c_32, v50, *(uint32_u *)((a1->f0x8_64 & 0xfffffffffffffff0) + 200), 0, 1, 0, 0);
             v2 = ((uint64_t)v48 & 0xffffffffffffff00) | 1;
         }

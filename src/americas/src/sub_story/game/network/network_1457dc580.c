@@ -193,7 +193,7 @@ void sub_1457dc800(struct s_1457dc800_0 *a1, uint32_t a2)
             v25 = *(uint32_u *)v12;
             v26 = v20 + v23 * 24;
             *(uint32_u *)(v26 + 16) = v25;
-            sub_142b30fb0(v26 + 24, v24, (uint8_t)v25);
+            ((struct s_142b30fb0_0 * (*)(FD_ANYARGS))sub_142b30fb0)(v26 + 24, v24, (uint8_t)v25);
             *(uint8_t *)v11 = 128;
             sub_145553680(v24);
             v27 = v12 + 16;

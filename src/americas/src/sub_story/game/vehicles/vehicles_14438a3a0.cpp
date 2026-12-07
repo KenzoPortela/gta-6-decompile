@@ -18,7 +18,7 @@ uint64_t class_1465ea470::vf28(void *a2, struct s_1400f5270_32 *a3)
     uint8_t local_78[64];
 
     v1 = *(uint32_u *)sub_144e46d50(a3);
-    v2 = sub_1452a16c0(this, local_78, v1);
+    v2 = sub_1452a16c0(((struct class_1465e71e0 *)(this)), local_78, v1);
     v3 = *(uint128_t *)local_78;
     v4 = *(uint128_t *)&local_78[32];
     v5 = *(uint128_t *)&local_78[16];

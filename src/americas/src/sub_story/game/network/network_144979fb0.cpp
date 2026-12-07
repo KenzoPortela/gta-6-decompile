@@ -15,7 +15,7 @@ int8_t class_14669adb0::vf27()
 
     v1 = (struct s_144979fb0_32 *)this->f0x8_64;
     v2 = this->f0x2c_32;
-    v3 = sub_1450128a0(*(uint64_u *)v1->f0x3b30_64, v2 + 4);
+    v3 = sub_1450128a0(((struct s_14019c3e0_33 *)(*(uint64_u *)v1->f0x3b30_64)), v2 + 4);
     ((struct class_146698b00 *)((struct class_146698b00 *)local_38))->ctor_2(v1, (uint8_t)v3, v2);
     return *(uint8_t *)&local_38[16];
 }

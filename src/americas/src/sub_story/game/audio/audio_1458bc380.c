@@ -33,7 +33,7 @@ int8_t sub_1458bc3b0(struct s_1458bc3b0_0 *a1, struct s_1458bc3b0_1 *a2)
     a1->f0xb8_32 = a2->f0x4_32;
     a1->f0xd6_8 = a2->f0x28_8;
     a1->f0xb0_32 = a2->f0x8_32;
-    sub_144fc2180(0, *(uint64_u *)(g_1461fedf0 + ((int64_t)v2 << 3)),   &v3);
+    ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, *(uint64_u *)(g_1461fedf0 + ((int64_t)v2 << 3)),   &v3);
     a1->f0xa8_32 = v3;
     v4 = a2->f0x1c_64;
     a1->f0xc0_64 = ((uint64_t)(uint32_t)v4 << 32) | (uint32_t)(v4 >> 32);

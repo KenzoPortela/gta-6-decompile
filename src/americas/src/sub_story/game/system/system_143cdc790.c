@@ -16,17 +16,17 @@ void sub_143cdc790(uint32_t a1, uint32_t a2)
     }
     switch ((uint64_t)a2) {
     case 0:
-        sub_143cdc7f0(a1, 1, 60); return;
+        ((void (*)(FD_ANYARGS))sub_143cdc7f0)(a1, 1, 60); return;
     case 1:
-        sub_143cdc770(a1, 1, 60); return;
+        ((void (*)(FD_ANYARGS))sub_143cdc770)(a1, 1, 60); return;
     case 2:
-        sub_143cdc810(a1, 1, 60); return;
+        ((void (*)(FD_ANYARGS))sub_143cdc810)(a1, 1, 60); return;
     case 3:
-        sub_143cdc8b0(a1, 1, 60); return;
+        ((void (*)(FD_ANYARGS))sub_143cdc8b0)(a1, 1, 60); return;
     case 4:
-        sub_142f69f50(a1, 1, 60); return;
+        ((uint64_t (*)(FD_ANYARGS))sub_142f69f50)(a1, 1, 60); return;
     case 5:
-        sub_142f69f50(a1, 2, 60); return;
+        ((uint64_t (*)(FD_ANYARGS))sub_142f69f50)(a1, 2, 60); return;
     default:
         __unreachable();
     }

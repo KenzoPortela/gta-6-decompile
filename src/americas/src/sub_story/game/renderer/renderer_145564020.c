@@ -30,7 +30,7 @@ void sub_145564020(struct s_145564020_0 *a1)
     v2 = *(ptr_u *)&g_14a9ec948;
     v3 = (uint32_t)(((uint64_t)a1 - v2->f0x0_64) / v2->f0x8_32) & 0x1ffff;
     v4 = *(uint32_u *)(v2->f0x28_64 + ((uint64_t)v3 << 2)) & 0xfffe0000;
-    sub_140004b40(&g_147676650, __noarg);
+    ((void * (*)(FD_ANYARGS))sub_140004b40)(&g_147676650, __noarg);
     v5 = *(uint32_u *)&g_1476766f4;
     if (v5 == 0) {
         sub_144d9dab0(&g_147676650); return;

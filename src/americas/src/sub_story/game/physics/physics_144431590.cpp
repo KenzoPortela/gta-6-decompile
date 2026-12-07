@@ -6,7 +6,7 @@
 struct class_146622c10 *class_146622c10::vf0(uint32_t a2)
 {
     if (a2 != 0) {
-        sub_144d9c130(this, 192);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 192);
     }
     return this;
 }

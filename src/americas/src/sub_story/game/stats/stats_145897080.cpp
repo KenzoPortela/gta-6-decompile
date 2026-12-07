@@ -13,7 +13,7 @@ struct class_146625d90 *class_146625d90::ctor_2()
     uint32_t local_18;
     uint32_t local_14;
 
-    this->vt = (void *)&g_146625d90;
+    this->vt = ((struct class_146625d90_vtbl *)((void *)&g_146625d90));
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();
     }
@@ -38,7 +38,7 @@ struct class_146625d90 *class_146625d90::ctor_2()
     if (v2 == 0) {
         local_18 = 0;
     }
-    sub_141ba6220((void *)this + 16, &local_18, &local_14);
+    sub_141ba6220(((struct s_1403d4aa0_0 *)(((char *)((void *)this)) + 16)), &local_18, &local_14);
     this->f0x88_8 = 0;
     this->f0x8c_32 = 0x1ffff;
     return this;

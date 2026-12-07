@@ -18,15 +18,15 @@ int32_t sub_1440ead10(void)
 {
     uint32_t v1, v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12;
 
-    sub_143ebb330(&g_1499aa1b0, 0x5fab0c15);
+    sub_143ebb330(((struct s_141cd3350_0 *)(&g_1499aa1b0)), 0x5fab0c15);
     atexit(sub_1440eb070);
-    sub_143ebb330(&g_1499aa258, 0x1e3e86b5);
+    sub_143ebb330(((struct s_141cd3350_0 *)(&g_1499aa258)), 0x1e3e86b5);
     atexit(sub_1440eb080);
-    sub_143ebb330(&g_1499aa300, 0xfaed44a8);
+    sub_143ebb330(((struct s_141cd3350_0 *)(&g_1499aa300)), 0xfaed44a8);
     atexit(sub_1440eb090);
-    sub_143ebb330(&g_1499aa3a8, 0x9b193a80);
+    sub_143ebb330(((struct s_141cd3350_0 *)(&g_1499aa3a8)), 0x9b193a80);
     atexit(sub_1440eb0a0);
-    sub_143ebb330(&g_1499aa450, 0xa053bda2);
+    sub_143ebb330(((struct s_141cd3350_0 *)(&g_1499aa450)), 0xa053bda2);
     atexit(sub_1440eb0b0);
     ((struct class_14630bae0 *)((struct class_14630bae0 *)&g_1499aa4f8))->ctor(0x5be18e4c);
     *(ptr_u *)&g_1499aa4f8 = (void *)&g_1466fdff0;

@@ -16,16 +16,16 @@ struct class_146662910 *class_146662910::vf0(uint32_t a2)
     uint64_t v4, v8, v10;
     bool v11;
 
-    this->vt = (void *)&g_146662910;
+    this->vt = ((struct class_146662910_vtbl *)((void *)&g_146662910));
     v1 = (struct s_1450cb0e0_0 *)this->f0x20_64;
     if (v1 != NULL) {
-        sub_1450cb0e0(v1, (void *)this + 32);
+        sub_1450cb0e0(v1, ((char *)((void *)this)) + 32);
     }
     this->f0x20_64 = 0;
     if (a2 == 0) {
         return this;
     }
-    v2 = *(ptr_u *)&g_149e40588;
+    v2 = ((struct class_146628a10 *)(*(ptr_u *)&g_149e40588));
     v3 = ((uint64_t)this - v2->f0x0_64) / v2->f0x8_32;
     v4 = v2->f0x20_64;
     v5 = ((*(uint32_u *)(v2->f0x28_64 + ((uint64_t)v3 << 2)) & 0x7f000000) | v3) + 0x1000000;

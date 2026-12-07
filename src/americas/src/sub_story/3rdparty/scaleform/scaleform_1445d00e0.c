@@ -192,7 +192,7 @@ void sub_1445d0180(void *a1, struct s_1445d0180_1 *a2, uint64_t a3, uint64_t a4)
                     v40 = ((uint8_t)v24->f0x6_16 & 0x40) == 0 ? v39 : -v39;
                     v10 = v23 + (float)v40;
                     v23 = v10;
-                    sub_140286fe0(local_178, (uint8_t)v40);
+                    ((void (*)(FD_ANYARGS))sub_140286fe0)(local_178, (uint8_t)v40);
                     v24 = *(ptr_u *)local_178;
                 } while (v24 != NULL && (uint64_t)v24 < *(uint64_u *)&local_178[8]);
                 v21 = *(ptr_u *)&local_178[136];

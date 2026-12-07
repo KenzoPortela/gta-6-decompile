@@ -46,7 +46,7 @@ int8_t sub_1453f0e70(struct s_1453f0e70_0 *a1, struct s_1453f1020_1 *a2, struct 
         if (v7 > 0.0f) {
             v8 = (struct s_1453f0e70_35 *)v2->f0x98_64;
             v9 = (uint64_t)a3 - *(uint64_u *)(v8->f0x10_64 + ((uint32_t)(uint8_t)v6 << 4));
-            sub_1450deea0(v2, (uint32_t)(v9 >> 2) * 0xba2e8ba3 + *(uint32_u *)(v8->f0x18_64 + ((uint64_t)(uint8_t)v6 << 2)), &local_58, v9 >> 2);
+            ((int32_t (*)(FD_ANYARGS))sub_1450deea0)(v2, (uint32_t)(v9 >> 2) * 0xba2e8ba3 + *(uint32_u *)(v8->f0x18_64 + ((uint64_t)(uint8_t)v6 << 2)), &local_58, v9 >> 2);
             v10 = v_fsub32x4(*(uint128_t *)((void *)v3 + 288), local_58);
             v11 = v_shuffle32x4(v_fmul32x4(v10, v10), 0, 0, 1, 2, 7);
             v12 = v_fadd32x4(v_shuffle32x4(v11, v11, 0, 2, 4, 6), v_shuffle32x4(v11, v11, 1, 3, 5, 7));

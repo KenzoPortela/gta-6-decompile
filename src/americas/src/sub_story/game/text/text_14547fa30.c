@@ -57,7 +57,7 @@ int32_t sub_14547fa30(void *a1, void *a2, uint64_t a3, void *a4, uint64_t a5, ui
                     *(v256_u *)local_e8 = v15;
                     sub_144e9e0a0(local_98, v11);
                     *(uint128_u *)&local_98[8] = *(uint128_u *)(v11 + 8);
-                    sub_140323580(&g_147bb4860,   &v17);
+                    ((void (*)(FD_ANYARGS))sub_140323580)(&g_147bb4860,   &v17);
                     if (((uint8_t)v12 & 1) == 0) {
                         v18 = 0;
                         sub_144e3af50(local_98);

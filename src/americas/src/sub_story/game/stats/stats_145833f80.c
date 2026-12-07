@@ -22,7 +22,7 @@ void sub_145833f80(struct s_145833f80_0 *a1, struct s_145833fe0_1 *a2)
         v2 = v1;
     }
     a1->f0x8_16 = v2 + 1;
-    sub_145833fe0(((uint32_t)(uint16_t)v2 << 4) + a1->f0x0_64, a2, __noarg); return;
+    ((struct s_145833fe0_0 * (*)(FD_ANYARGS))sub_145833fe0)(((uint32_t)(uint16_t)v2 << 4) + a1->f0x0_64, a2, __noarg); return;
 }
 
 struct s_145833fe0_0 *sub_145833fe0(struct s_145833fe0_0 *a1, struct s_145833fe0_1 *a2)

@@ -15,10 +15,10 @@ uint64_t sub_1450ea580(struct s_1450ea580_0 *a1, void *a2, struct s_144da75c0_2 
 
     v1 = *(uint64_u *)(a1->f0x0_64 + 24);
     if (v1 == (uint64_t)sub_144da75c0) {
-        return sub_144da75c0(a1, a2, a3, 192);
+        return ((uint64_t (*)(FD_ANYARGS))sub_144da75c0)(a1, a2, a3, 192);
     }
     if (v1 == (uint64_t)class_146600110__vf3) {
-        return class_146600110__vf3((struct class_146600110 *)a1, a2, a3, class_146600110__vf3);
+        return ((int32_t (*)(FD_ANYARGS))class_146600110__vf3)((struct class_146600110 *)a1, a2, a3, class_146600110__vf3);
     }
     if (v1 == (uint64_t)sub_144ecb0f0) {
         return sub_144ecb0f0(a1);

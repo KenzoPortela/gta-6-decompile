@@ -39,7 +39,7 @@ void sub_145747c60(struct class_14640f810 *a1)
     if (v3 != NULL) {
         v4 = a1->f0x290_32;
         local_88 = *(uint128_t *)((void *)a1 + 640);
-        sub_144edcc50(&local_88, v4, 1,   &v5);
+        ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_88, v4, 1,   &v5);
         local_98 = *(uint128_t *)((void *)v3 + 112);
         sub_144dc3790(&local_98, local_58);
         sub_14125e460(a1, local_58, v5);

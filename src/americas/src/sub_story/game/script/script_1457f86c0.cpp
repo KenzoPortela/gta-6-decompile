@@ -15,5 +15,5 @@ void *class_14639b880::vf11()
     if (v2 == NULL) {
         return v2;
     }
-    return VCALL(v2, 11)(v2);
+    return ((void *)(VCALL(v2, 11)(v2)));
 }

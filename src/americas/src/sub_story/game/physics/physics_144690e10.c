@@ -47,7 +47,7 @@ int8_t sub_144690e10(struct s_144690e10_0 *a1)
     if (v6 != NULL) {
         v7 = v6->f0x4_32;
         if (v7 != 0) {
-            sub_14522cf70(v3,   &v8);
+            ((uint64_t (*)(FD_ANYARGS))sub_14522cf70)(v3,   &v8);
             v9 = (void *)v6->f0x8_64;
             return *(float_u *)(v9 + ((uint64_t)(v7 - 1) << 4) + 8) >= as_f32((uint32_t)v8) * v1->f0x10_f32;
         }

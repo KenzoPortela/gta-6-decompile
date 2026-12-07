@@ -1065,7 +1065,7 @@ L_14543d38f:
                                     v395 = *(uint32_u *)&local_bb8[4];
                                     *(ptr_u *)local_12d8 = &local_bb8[16];
                                     *(uint32_u *)&local_12d8[8] = v395;
-                                    sub_14543ab80(v393 + 768, local_12d8, v394, v395);
+                                    ((void (*)(FD_ANYARGS))sub_14543ab80)(v393 + 768, local_12d8, v394, v395);
                                 }
                                 v285 = *(uint64_u *)&local_1448[64];
                                 v68 = *(ptr_u *)&local_1448[80];

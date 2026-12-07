@@ -11,7 +11,7 @@ int32_t class_146537e10::vf94()
     bool v4;
     uint8_t local_20[16];
 
-    sub_140e76d90(this, local_20);
+    sub_140e76d90(((struct class_1466d7820 *)(this)), ((struct s_14055a920_0 *)(local_20)));
     v1 = *(float_u *)local_20;
     v2 = *(uint32_u *)&local_20[12];
     v3 = this->f0x128_f32;

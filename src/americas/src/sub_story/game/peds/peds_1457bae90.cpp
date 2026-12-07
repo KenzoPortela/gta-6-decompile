@@ -54,11 +54,11 @@ uint64_t class_146343860::vf7()
     }
     v5 = (struct s_1457bae90_33 *)v5->f0xb8_64;
     if (v5 != NULL) {
-        v5 = *(ptr_u *)((void *)v5 + 32);
+        v5 = ((struct s_1457bae90_33 *)(*(ptr_u *)(((char *)((void *)v5)) + 32)));
         if (v5 == NULL) {
             v9 = NULL;
         } else {
-            v9 = *(ptr_u *)((void *)v5 + 40);
+            v9 = ((struct s_1400b2bd0_32 *)(*(ptr_u *)(((char *)((void *)v5)) + 40)));
         }
     } else {
         v9 = NULL;
@@ -71,23 +71,23 @@ uint64_t class_146343860::vf7()
         return (uint64_t)v5;
     }
     v5 = (struct s_1457bae90_33 *)sub_1403744e0(v5);
-    v10 = *(uint16_u *)((void *)v5 + 8);
+    v10 = *(uint16_u *)(((char *)((void *)v5)) + 8);
     this->f0xd0_8 = (this->f0xd0_8 & 0xef) | ((v10 != 0) << 4);
     this->f0xb8_64 = 0;
     if (v10 == 0) {
         return (uint64_t)v5;
     }
-    v11 = *(uint16_u *)((void *)v5 + 8);
+    v11 = *(uint16_u *)(((char *)((void *)v5)) + 8);
     if (v11 == 0) {
         return (uint64_t)v5;
     }
-    v12 = *(ptr_u *)v5;
+    v12 = ((struct s_140005030_32 *)(*(ptr_u *)v5));
     v5 = (struct s_1457bae90_33 *)sub_1401ebf30(v12->f0x0_32, v12->f0x4_32);
     if (v5 == NULL) {
         v13 = 0.0f;
         v14 = 0.0f;
     } else {
-        v15 = v_fmul32x4((uint128_t)*(uint64_u *)((void *)v5 + 16), u128(0x3c8efa353c8efa35, 0x3c8efa353c8efa35));
+        v15 = v_fmul32x4((uint128_t)*(uint64_u *)(((char *)((void *)v5)) + 16), u128(0x3c8efa353c8efa35, 0x3c8efa353c8efa35));
         this->f0xb8_64 = v15;
         v13 = as_f32((uint32_t)v15);
         v14 = as_f32((uint32_t)v_shuffle32x4(v15, v15, 1, 1, 3, 3));
@@ -98,15 +98,15 @@ uint64_t class_146343860::vf7()
     v16 = (uint64_t)v11 - 1;
     v17 = 0;
     do {
-        v18 = (void *)v12 + (v17 << 3);
-        v5 = (struct s_1457bae90_33 *)sub_1401ebf30(*(uint32_u *)(v18 + 8), *(uint32_u *)(v18 + 12));
+        v18 = ((char *)((void *)v12)) + (v17 << 3);
+        v5 = (struct s_1457bae90_33 *)sub_1401ebf30(*(uint32_u *)(((char *)(v18)) + 8), *(uint32_u *)(((char *)(v18)) + 12));
         if (v5 != NULL) {
-            v19 = 0.017453292f * *(float_u *)((void *)v5 + 16);
+            v19 = 0.017453292f * *(float_u *)(((char *)((void *)v5)) + 16);
             if (v13 > v19) {
                 this->f0xb8_f32 = v19;
                 v13 = v19;
             }
-            v20 = 0.017453292f * *(float_u *)((void *)v5 + 20);
+            v20 = 0.017453292f * *(float_u *)(((char *)((void *)v5)) + 20);
             v21 = as_u32(v20);
             if (v20 > v14) {
                 this->f0xbc_f32 = v20;

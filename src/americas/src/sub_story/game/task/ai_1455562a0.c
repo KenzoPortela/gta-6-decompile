@@ -240,7 +240,7 @@ struct s_1455562a0_16 *sub_1455562a0(void)
             }
         }
         v99 = atomic_cas8((uint64_t)v60, 1, 2);
-        sub_1402564f0(__noarg,   &v52);
+        ((void (*)(FD_ANYARGS))sub_1402564f0)(__noarg,   &v52);
     continue_b25:
         v59 = v59 + 1552;
     } while (v59 != 0xc200);
@@ -376,7 +376,7 @@ struct s_1455562a0_16 *sub_1455562a0(void)
             }
         }
         v141 = atomic_cas8((uint64_t)v103, 1, 2);
-        sub_1402564f0(__noarg,   &v52);
+        ((void (*)(FD_ANYARGS))sub_1402564f0)(__noarg,   &v52);
     continue_b28:
         v101 = v101 + 0x6f10;
     } while (v101 != 0x1bc400);

@@ -20,19 +20,19 @@ int8_t class_1465cb780::vf4(struct s_1442e88c0_1 *a2)
     uint32_t v6, v7, v8;
 
     v1 = (struct s_1442e88c0_32 *)a2->f0x90_64;
-    v2 = (struct s_1442e88c0_33 *)sub_1413f9830(v1);
+    v2 = (struct s_1442e88c0_33 *)sub_1413f9830(((struct s_140a7bac0_0 *)(v1)));
     if (v2 != NULL) {
-        v3 = sub_1412a94d0(v2->f0x2c4_32, this->f0x10_32, this->f0x14_32, this->f0x18_8);
+        v3 = ((uint64_t)(sub_1412a94d0(v2->f0x2c4_32, this->f0x10_32, this->f0x14_32, this->f0x18_8)));
         v4 = 1;
         return v4 & (uint8_t)(uint64_t)(uint32_t)v3;
     }
-    if (sub_140db7a60(v1) != 0) {
+    if (sub_140db7a60(((struct s_140a7bac0_0 *)(v1))) != 0) {
         return 0 & (uint8_t)(uint64_t)v1;
     }
-    if (sub_1415b8f20(v1) != 0) {
+    if (sub_1415b8f20(((struct s_140a7bac0_0 *)(v1))) != 0) {
         return 0 & (uint8_t)(uint64_t)v1;
     }
-    v1 = (struct s_1442e88c0_32 *)sub_1404f17e0(a2);
+    v1 = (struct s_1442e88c0_32 *)sub_1404f17e0(((struct s_14002dec0_36 *)(a2)));
     if (v1 == NULL) {
         v1 = (struct s_1442e88c0_32 *)__clobbered_rcx;
         return 0 & (uint8_t)(uint64_t)v1;
@@ -54,7 +54,7 @@ int8_t class_1465cb780::vf4(struct s_1442e88c0_1 *a2)
         }
     }
     if (v2 != NULL) {
-        v3 = sub_1412a94d0(v2->f0x2c4_32, this->f0x10_32, this->f0x14_32, this->f0x18_8);
+        v3 = ((uint64_t)(sub_1412a94d0(v2->f0x2c4_32, this->f0x10_32, this->f0x14_32, this->f0x18_8)));
         v4 = 1;
         return v4 & (uint8_t)(uint64_t)(uint32_t)v3;
     }

@@ -24,7 +24,7 @@ uint64_t sub_143cca9c0(struct s_143cca9c0_0 *a1, uint64_t a2)
         v3 = (struct s_143cca9c0_33 *)a1->f0x8_64;
         v4 = (struct s_143cca9c0_34 *)sub_1450f21c0(v3->f0x9c_32);
         if (v4 != NULL) {
-            v2 = sub_144ead4e0(v4->f0x8_64, v4->f0x28_64);
+            v2 = sub_144ead4e0(v4->f0x8_64, ((void *)(v4->f0x28_64)));
             if ((uint8_t)v2 != 0) {
                 return v2;
             }

@@ -22,7 +22,7 @@ int8_t class_1463a1580::vf4(struct s_140151410_33 *a2)
     if (v1 == NULL) {
         return 0;
     }
-    v2 = *(ptr_u *)v1;
+    v2 = ((struct s_1455b8ca0_32 *)(*(ptr_u *)v1));
     if (v2 == NULL) {
         return 0;
     }
@@ -31,7 +31,7 @@ int8_t class_1463a1580::vf4(struct s_140151410_33 *a2)
     if (v4 != 0) {
         v5 = (void *)v2->f0x128_64;
         if (v5 != NULL) {
-            v6 = *(ptr_u *)v5;
+            v6 = ((struct s_1455b8ca0_34 *)(*(ptr_u *)v5));
             if (v6 != NULL) {
                 v7 = (struct s_1455b8ca0_35 *)v6->f0x20_64;
                 if (v7 == NULL) {
@@ -96,14 +96,14 @@ int8_t class_1463a1580::vf4(struct s_140151410_33 *a2)
     v22 = v3 >> 7;
     for (;;) {
         v23 = v22 & v20;
-        v24 = v19 + (uint64_t)v23 * 80;
+        v24 = ((char *)(v19)) + (uint64_t)v23 * 80;
         v25 = *(uint128_t *)v24;
         v26 = movemask8x16(v_eq8x16(v25, v_shuffle8x16(v21, v21, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
         if (v26 != 0) {
             v27 = (uint16_t)v26;
             for (;;) {
                 v28 = ctz32(v27);
-                if (*(uint32_u *)(v24 + ((uint64_t)v28 << 2) + 16) == v3) {
+                if (*(uint32_u *)(((char *)(v24)) + ((uint64_t)v28 << 2) + 16) == v3) {
                     return (v28 | (v23 << 4)) != -1;
                 }
                 v29 = (v27 - 1) & v27;

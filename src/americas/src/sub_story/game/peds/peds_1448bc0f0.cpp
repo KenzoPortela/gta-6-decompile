@@ -10,11 +10,11 @@ struct class_146694530 *sub_1448bc0f0(void)
 {
     struct class_146694530 *v1;
 
-    v1 = (struct class_146694530 *)sub_144d9c160(112, 8);
+    v1 = (struct class_146694530 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(112, 8);
     if (v1 != NULL) {
         ((struct class_14671b360 *)((struct class_14671b360 *)v1))->ctor();
-        v1->vt = (void *)&g_146694530;
-        sub_14598a6d0((void *)v1 + 56);
+        v1->vt = ((struct class_146694530_vtbl *)((void *)&g_146694530));
+        sub_14598a6d0(((struct s_14005bce0_43 *)(((char *)((void *)v1)) + 56)));
     }
     return v1;
 }
@@ -23,8 +23,8 @@ void sub_1448bc140(uint64_t a1, struct class_146694530 *a2)
 {
     if (a2 != NULL) {
         ((struct class_14671b360 *)((struct class_14671b360 *)a2))->ctor();
-        a2->vt = (void *)&g_146694530;
-        sub_14598a6d0((void *)a2 + 56); return;
+        a2->vt = ((struct class_146694530_vtbl *)((void *)&g_146694530));
+        sub_14598a6d0(((struct s_14005bce0_43 *)(((char *)((void *)a2)) + 56))); return;
     }
     return;
 }

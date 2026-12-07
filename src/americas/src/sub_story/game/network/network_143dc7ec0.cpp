@@ -18,7 +18,7 @@ uint64_t class_146547000::sub_143dc7ec0()
         }
         v1 = this->vt->vf2__purecall(this);
         if ((uint8_t)v1 == 0) {
-            sub_1402675a0(&g_146c31ac0, 4, __noarg, 114, 0x3fcd269d, 0);
+            sub_1402675a0(((uint64_t)(&g_146c31ac0)), 4, __noarg, 114, 0x3fcd269d, 0);
             this->f0x14_32 = 0xffffffff;
             this->f0x10_32 = 2;
             this->f0x18_32 = 4;
@@ -54,7 +54,7 @@ uint64_t class_146547000::sub_143dc7f60()
             this->f0x18_32 = v4;
             return v3;
         }
-        sub_1457d1ec0(&g_146c31ac0, 5, 134, 0x4dadeb75);
+        sub_1457d1ec0(((struct s_1400554e0_0 *)(&g_146c31ac0)), 5, 134, 0x4dadeb75);
         v2 = (struct class_146547000 *)__clobbered_rcx;
     }
     v3 = sub_1457c2690(((uint64_t)v2 & 0xffffffffffffff00) | this->f0xc_8);

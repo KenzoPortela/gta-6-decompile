@@ -20,5 +20,5 @@ uint64_t class_14671cf50::vf1(uint64_t a2, uint8_t a3)
     *(ptr_u *)&local_20[8] = (void *)sub_143c471e0;
     *(ptr_u *)&local_20[16] = (void *)sub_1408d04c0;
     *(ptr_u *)&local_20[24] = (void *)sub_140004380;
-    return sub_1402e5b80(4, local_20);
+    return ((uint64_t)(sub_1402e5b80(4, ((struct s_140007b80_0 *)(local_20)))));
 }

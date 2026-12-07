@@ -12,7 +12,7 @@ uint64_t class_14669a6e0::vf42(uint32_t a2)
     uint8_t v7;
     uint32_t v8;
 
-    v1 = sub_144e05fa0(this->f0x8_64);
+    v1 = sub_144e05fa0(((struct class_146699e40 *)(this->f0x8_64)));
     v2 = (void *)this->f0x10_64;
     v3 = VCALL(v2, 22)(v2);
     v4 = this->f0x8_64;

@@ -21,7 +21,7 @@ uint64_t class_14638aeb0::vf2(struct s_140007b80_0 *a2)
         v2 = (struct s_14433d690_32 *)this->f0x38_64;
         v3 = (uint32_t)v1 << 4;
         v4 = 0;
-        while (*(uint32_u *)((void *)v2 + v4) != 0) {
+        while (*(uint32_u *)(((char *)((void *)v2)) + v4) != 0) {
             v4 = v4 + 16;
             if (v3 == v4) {
                 return v1;
@@ -37,7 +37,7 @@ uint64_t class_14638aeb0::vf2(struct s_140007b80_0 *a2)
         v7 = v2;
         do {
             v8 = v6 >> 1;
-            v9 = (void *)v7 + (v8 << 4);
+            v9 = ((char *)((void *)v7)) + (v8 << 4);
             v10 = *(uint32_u *)v9;
             v6 = v10 > -1 ? v8 : ~v8 + v6;
             v7 = (struct s_14433d690_32 *)(v10 < 0 ? (uint64_t)v9 + 16 : (uint64_t)v7);
@@ -49,8 +49,8 @@ uint64_t class_14638aeb0::vf2(struct s_140007b80_0 *a2)
     }
     do {
         v11 = v5 >> 1;
-        v12 = (void *)v2 + (v11 << 4);
-        v13 = v12 + 16;
+        v12 = ((char *)((void *)v2)) + (v11 << 4);
+        v13 = ((struct s_140057970_32 *)(((char *)(v12)) + 16));
         v14 = *(uint32_u *)v12;
         v5 = v14 > -1 ? v11 : ~v11 + v5;
         v2 = v14 < 0 ? v13 : v2;

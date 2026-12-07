@@ -12,7 +12,7 @@ int8_t class_146645320::vf4()
     if (sub_145073c10() == 0) {
         v1 = 0;
     } else {
-        v2 = *(uint32_u *)(sub_145073c10() + 648);
+        v2 = *(uint32_u *)(((char *)(sub_145073c10())) + 648);
         v1 = v2 == this->f0x10_32;
     }
     return v1;

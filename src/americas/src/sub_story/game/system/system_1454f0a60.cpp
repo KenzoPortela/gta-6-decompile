@@ -27,7 +27,7 @@ int32_t class_1466211f0::vf4(struct s_1400b6b50_32 *a2)
     uint8_t local_2a;
     uint8_t local_29;
 
-    v1 = (struct s_1454f0a60_32 *)sub_144e6ea00(a2, this->f0x10_32);
+    v1 = (struct s_1454f0a60_32 *)sub_144e6ea00(((struct s_14004dc20_0 *)(a2)), this->f0x10_32);
     if (v1 == NULL) {
         return 0;
     }
@@ -46,7 +46,7 @@ int32_t class_1466211f0::vf4(struct s_1400b6b50_32 *a2)
     if ((v4 >> 30) & 1) {
         return v5;
     }
-    v6 = (struct s_1454f0a60_34 *)sub_1450e1340(a2->f0xa0_64);
+    v6 = (struct s_1454f0a60_34 *)sub_1450e1340(((void *)(a2->f0xa0_64)));
     if (v6 == NULL) {
         return v5;
     }

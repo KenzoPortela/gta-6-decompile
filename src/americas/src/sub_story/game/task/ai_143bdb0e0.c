@@ -139,7 +139,7 @@ void sub_143bdb0e0(uint32_t a1, void *a2, uint128_t a3, void *a4, uint32_t a5, u
     v29->f0x1f_8 = v29->f0x1f_8 & 0xdf;
     *(uint32_u *)&local_488[368] = 1;
     *(uint64_u *)&local_900[1096] = 8256;
-    sub_140ea2430(local_928, v1, 0, 0);
+    ((void (*)(FD_ANYARGS))sub_140ea2430)(local_928, v1, 0, 0);
     sub_1401f2520(local_928, v2);
     v30 = (void *)sub_144febb80(local_928);
     local_ef8 = 0;

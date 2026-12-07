@@ -653,7 +653,7 @@ int8_t sub_144e2aff0(struct s_144e2aff0_0 *a1, void *a2, uint32_t a3)
             if ((a1->f0x1198_8 & 0x40) == 0) {
                 r15 = (struct s_144e2aff0_32 *)a1->f0x1180_64;
                 v3 = r15->f0x64_f32 - r15->f0x3c_f32;
-                sub_1451941d0(r15,   &v4);
+                ((void (*)(FD_ANYARGS))sub_1451941d0)(r15,   &v4);
                 v5 = *(float_u *)(r15->f0x8_64 + 148);
                 if (v5 > 0.0f) {
                     v5 = 0.0f;

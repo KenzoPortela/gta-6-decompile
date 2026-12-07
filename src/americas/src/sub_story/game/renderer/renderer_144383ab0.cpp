@@ -15,7 +15,7 @@ uint64_t class_1465eaa80::vf16()
         v3 = (uint64_t)v1 << 3;
         v4 = 0;
         do {
-            v5 = *(ptr_u *)(v2 + v4);
+            v5 = *(ptr_u *)(((char *)(v2)) + v4);
             if (((uint8_t (*)(FD_ANYARGS))VCALL(v5, 16))(v5)   == 0) {
                 return 0;
             }
@@ -30,7 +30,7 @@ uint64_t class_1465eaa80::vf16()
     v8 = ((uint64_t)v6 << 3) - 8;
     v9 = 0;
     for (;;) {
-        v10 = *(ptr_u *)(v7 + v9);
+        v10 = *(ptr_u *)(((char *)(v7)) + v9);
         v11 = VCALL(v10, 16)(v10);
         if ((uint8_t)v11 == 0) {
             return v11;

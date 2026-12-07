@@ -25,7 +25,7 @@ void sub_1443b26c0(void)
                     sub_144d9c130(v6);
                 }
             continue_b6:
-                sub_144d9c130(v4, 168);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v4, 168);
                 v4 = v5;
             } while (v4 != NULL);
             v3 = *(uint32_u *)&g_14aa31a18;

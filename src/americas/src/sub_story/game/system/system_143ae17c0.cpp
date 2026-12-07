@@ -8,28 +8,28 @@ void *class_146529070::vf1(float a2)
     uint64_t v1;
 
     if (0.0f >= a2) {
-        return (void *)this + 8;
+        return ((char *)((void *)this)) + 8;
     }
     if (30.0f >= a2) {
-        return (void *)this + 12;
+        return ((char *)((void *)this)) + 12;
     }
     if (60.0f >= a2) {
-        return (void *)this + 16;
+        return ((char *)((void *)this)) + 16;
     }
     if (90.0f >= a2) {
-        return (void *)this + 20;
+        return ((char *)((void *)this)) + 20;
     }
     if (120.0f >= a2) {
-        return (void *)this + 24;
+        return ((char *)((void *)this)) + 24;
     }
     if (150.0f >= a2) {
-        return (void *)this + 28;
+        return ((char *)((void *)this)) + 28;
     }
     if (180.0f >= a2) {
-        return (void *)this + 32;
+        return ((char *)((void *)this)) + 32;
     }
     if (210.0f >= a2) {
-        return (void *)this + 36;
+        return ((char *)((void *)this)) + 36;
     }
     if (240.0f >= a2) {
         v1 = 40;
@@ -40,5 +40,5 @@ void *class_146529070::vf1(float a2)
     } else {
         v1 = ((uint64_t)!(330.0f >= a2) << 2) + 52;
     }
-    return (void *)this + v1;
+    return ((char *)((void *)this)) + v1;
 }

@@ -22,13 +22,13 @@
 uint64_t class_1465e9140::vf1(struct s_1400525e0_35 *a2)
 {
     ((struct class_1465eaa20 *)(this))->sub_14159c010(a2);
-    sub_144349340((void *)this + 72, a2);
-    return sub_144349370((void *)this + 88, a2);
+    sub_144349340(((struct class_1465e8500 *)(((char *)((void *)this)) + 72)), a2);
+    return sub_144349370(((struct class_1465e8510 *)(((char *)((void *)this)) + 88)), a2);
 }
 
 struct class_14659e650 *class_1465e9140__vf2(void)
 {
-    return *(ptr_u *)&g_146ce5610;
+    return ((struct class_14659e650 *)(*(ptr_u *)&g_146ce5610));
 }
 
 void sub_144349340(struct s_144349340_0 *a1, struct s_1440ab850_0 *a2)
@@ -41,7 +41,7 @@ uint64_t sub_144349370(struct s_144349370_0 *a1, struct s_1440ab850_0 *a2)
 {
     sub_1443493b0(a2, a1->f0x8_32);
     sub_144349420(a2, a1->f0xc_32);
-    return sub_144349470(a2, a1->f0x10_32);
+    return ((uint64_t)(sub_144349470(a2, a1->f0x10_32)));
 }
 
 void sub_1443493b0(struct s_1440ab850_0 *a1, uint32_t a2)
@@ -57,7 +57,7 @@ void sub_1443493b0(struct s_1440ab850_0 *a1, uint32_t a2)
     *(uint32_u *)&local_30[8] = a2;
     local_34 = a2;
     *(ptr_u *)&local_20[24] = (void *)sub_140004380;
-    sub_14016cf50(a1, 0x7be63c11, &local_34, sub_144348e90, local_20, 0x2e69f8c5, 0x2e69f8c5);
+    sub_14016cf50(a1, 0x7be63c11, ((uint64_t)(&local_34)), ((uint64_t)(sub_144348e90)), ((uint64_t)(local_20)), 0x2e69f8c5, 0x2e69f8c5);
     return;
 }
 
@@ -103,7 +103,7 @@ void sub_1443494e0(struct s_1440ab850_0 *a1, uint32_t a2)
     *(uint32_u *)&local_30[8] = a2;
     local_34 = a2;
     *(ptr_u *)&local_20[24] = (void *)sub_140004380;
-    sub_14016cf50(a1, 0xf8384c6f, &local_34, sub_144348e90, local_20, 0x2e69f8c5, 0x2e69f8c5);
+    sub_14016cf50(a1, 0xf8384c6f, ((uint64_t)(&local_34)), ((uint64_t)(sub_144348e90)), ((uint64_t)(local_20)), 0x2e69f8c5, 0x2e69f8c5);
     return;
 }
 
@@ -120,6 +120,6 @@ void sub_144349550(struct s_1440ab850_0 *a1, uint32_t a2)
     *(uint32_u *)&local_30[8] = a2;
     local_34 = a2;
     *(ptr_u *)&local_20[24] = (void *)sub_140004380;
-    sub_14016cf50(a1, 0x4450194f, &local_34, sub_144348e90, local_20, 0x2e69f8c5, 0x2e69f8c5);
+    sub_14016cf50(a1, 0x4450194f, ((uint64_t)(&local_34)), ((uint64_t)(sub_144348e90)), ((uint64_t)(local_20)), 0x2e69f8c5, 0x2e69f8c5);
     return;
 }

@@ -712,7 +712,7 @@ L_b41:
                 if (v103 == NULL) {
                     v104 = 1.0f;
                 } else {
-                    sub_144dd13d0(v103->f0x8_64,   &v105);
+                    ((struct s_144dd13d0_16 * (*)(FD_ANYARGS))sub_144dd13d0)(v103->f0x8_64,   &v105);
                     v104 = as_f32((uint32_t)v105) * 0.0004f;
                 }
                 v106 = *(uint128_t *)((void *)v3 + 96);

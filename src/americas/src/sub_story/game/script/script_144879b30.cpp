@@ -19,7 +19,7 @@ int8_t class_146689e20::vf63(void *a2, uint8_t a3, void *a4)
 
     v1 = *(uint128_t *)a2;
     if (a3 != 0) {
-        sub_1450fcbe0(this->f0x48_64, local_c8);
+        sub_1450fcbe0(((void *)(this->f0x48_64)), local_c8);
         v2 = *(uint128_t *)local_c8;
         v3 = *(uint32_u *)&local_c8[12];
         v4 = v_shuffle32x4(v3, v3, 0, 0, 0, 0);
@@ -52,7 +52,7 @@ int8_t class_146689e20::vf63(void *a2, uint8_t a3, void *a4)
     v26 = (uint64_t)v24 << 4;
     v27 = 0;
     do {
-        sub_140240750(this->f0x48_64, local_c8, *(uint32_u *)(v25 + v27 + 8), 1, 0);
+        sub_140240750(((struct class_1463cd830 *)(this->f0x48_64)), local_c8, *(uint32_u *)(((char *)(v25)) + v27 + 8), 1, 0);
         v28 = *(ptr_u *)local_c8;
         if (v28 == NULL) goto continue_b7;
         if (((uint32_t (*)(FD_ANYARGS))VCALL(v28, 6))(v28)   != 28) goto continue_b7;

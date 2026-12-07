@@ -15,8 +15,8 @@
 struct class_1465a3000 *class_1465a3000::ctor_3(struct class_1465a3000 *a2)
 {
     ((struct class_146209118 *)((struct class_146209118 *)this))->ctor_14();
-    *(uint128_u *)((void *)this + 16) = 0;
-    this->vt = (void *)&g_1465a3000;
+    *(uint128_u *)(((char *)((void *)this)) + 16) = 0;
+    this->vt = ((struct class_1465a3000_vtbl *)((void *)&g_1465a3000));
     this->f0x20_64 = 1;
     sub_1410e7090(this, a2);
     return this;
@@ -59,15 +59,15 @@ struct class_1465a3000 *sub_1440ae9f0(struct s_1410e7090_1 *a1)
             memcpy(v11, v7, v13);
             v14 = (v12 << 3) + (v12 << 4);
             do {
-                v15 = v11 + v13;
+                v15 = ((char *)(v11)) + v13;
                 if (v15 != NULL) {
                     *(uint128_u *)v15 = 0;
-                    *(uint8_t *)(v15 + 16) = 0;
+                    *(uint8_t *)(((char *)(v15)) + 16) = 0;
                 }
                 v13 = v13 + 24;
             } while (v14 != v13);
             if (v7 != NULL) {
-                sub_144d9c130(v7);
+                sub_144d9c130(((uint64_t)(v7)));
             }
             *(uint32_u *)&g_149e4ff14 = v10;
             *(ptr_u *)&g_149e4ff08 = v11;
@@ -75,13 +75,13 @@ struct class_1465a3000 *sub_1440ae9f0(struct s_1410e7090_1 *a1)
             v7 = v11;
         }
         *(uint32_u *)&g_149e4ff10 = v9 + 1;
-        v16 = v7 + (uint64_t)(uint32_t)v9 * 24;
+        v16 = ((char *)(v7)) + (uint64_t)(uint32_t)v9 * 24;
         *(ptr_u *)v16 = v2;
-        *(uint64_u *)(v16 + 8) = v8;
-        *(uint8_t *)(v16 + 16) = 1;
-        *(uint32_u *)(v16 + 17) = v1;
-        *(uint32_u *)(v16 + 20) = (uint32_t)(v1 >> 24);
-        sub_144ec6670((uint8_t)v1, (uint8_t)(uint32_t)(v1 >> 24));
+        *(uint64_u *)(((char *)(v16)) + 8) = v8;
+        *(uint8_t *)(((char *)(v16)) + 16) = 1;
+        *(uint32_u *)(((char *)(v16)) + 17) = v1;
+        *(uint32_u *)(((char *)(v16)) + 20) = (uint32_t)(v1 >> 24);
+        ((uint64_t (*)(FD_ANYARGS))sub_144ec6670)((uint8_t)v1, (uint8_t)(uint32_t)(v1 >> 24));
         *(uint64_u *)&g_149e4ff20 = *(uint64_u *)&g_149e4ff20 + v8;
     }
     if (v2 != NULL) {

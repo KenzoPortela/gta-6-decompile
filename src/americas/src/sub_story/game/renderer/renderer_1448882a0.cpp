@@ -40,7 +40,7 @@ void sub_1448882a0(struct s_1448882a0_0 *a1)
     if (v1 == 0x1ffff) {
         return;
     }
-    v2 = *(ptr_u *)&g_14abb6918;
+    v2 = ((struct s_140001440_34 *)(*(ptr_u *)&g_14abb6918));
     v3 = v1 & 0x1ffff;
     v4 = *(uint32_u *)(v2->f0x28_64 + ((uint64_t)v3 << 2));
     if ((~v4 & v2->f0x30_32) != 0) {
@@ -53,8 +53,8 @@ void sub_1448882a0(struct s_1448882a0_0 *a1)
     if (v5 == NULL) {
         return;
     }
-    v6 = v5 + v3 * v2->f0x8_32;
-    v7 = (struct s_1448882a0_33 *)sub_144da10f0(*(uint32_u *)(v6 + 156));
+    v6 = ((char *)(v5)) + v3 * v2->f0x8_32;
+    v7 = (struct s_1448882a0_33 *)sub_144da10f0(*(uint32_u *)(((char *)(v6)) + 156));
     if (v7 != NULL) {
         v8 = (struct s_144f3ea40_0 *)v7->f0x650_64;
         v9 = (struct s_1448882a0_34 *)sub_144eb7510(v8, 13);
@@ -68,8 +68,8 @@ void sub_1448882a0(struct s_1448882a0_0 *a1)
     v10 = rcpps(u128(0x4200000042000000, 0x4200000042000000));
     v11 = 0;
     do {
-        if (*(uint8_t *)((void *)a1 + v11 + 80) != 1) goto continue_b18;
-        v12 = *(ptr_u *)((void *)a1 + (v11 << 3) + 32);
+        if (*(uint8_t *)(((char *)((void *)a1)) + v11 + 80) != 1) goto continue_b18;
+        v12 = ((struct s_1400016d0_33 *)(*(ptr_u *)(((char *)((void *)a1)) + (v11 << 3) + 32)));
         v13 = (struct s_140e23a00_0 *)sub_144eda390(v12->f0x9c_32);
         if (v13 == NULL) {
             if (a1->f0x10_64 != 0) goto L_b20;
@@ -83,8 +83,8 @@ void sub_1448882a0(struct s_1448882a0_0 *a1)
         }
         if (a1->f0x0_8 != 1) {
             sub_141fec1c0(v12, 0, 31, __noarg);
-            v15 = *(ptr_u *)&g_14ab7f658;
-            ((struct class_14622b5f0 *)((struct class_14622b5f0 *)local_1b8))->ctor(v12, v6, 0, 0, 1);
+            v15 = ((struct class_1462b03e0 *)(*(ptr_u *)&g_14ab7f658));
+            ((struct class_14622b5f0 *)((struct class_14622b5f0 *)local_1b8))->ctor(v12, ((struct s_1400016d0_33 *)(v6)), 0, 0, 1);
             v15->vt->vf1(v15, local_1b8, 0);
             ((struct class_146209880 *)((struct class_146209880 *)local_1b8))->dtor();
             goto continue_b18;
@@ -93,9 +93,9 @@ void sub_1448882a0(struct s_1448882a0_0 *a1)
         goto continue_b18;
     L_b20:
         sub_145d27df0(v12, 0);
-        v16 = *(uint128_t *)((void *)v12 + 80);
-        v17 = *(uint128_t *)((void *)v12 + 96);
-        sub_1403839b0(a1->f0x10_64, local_1e8, 0, 0);
+        v16 = *(uint128_t *)(((char *)((void *)v12)) + 80);
+        v17 = *(uint128_t *)(((char *)((void *)v12)) + 96);
+        sub_1403839b0(((struct s_140240890_32 *)(a1->f0x10_64)), local_1e8, 0, 0);
         v18 = *(uint128_t *)local_1e8;
         v19 = *(uint32_u *)&local_1e8[12];
         v20 = v_shuffle32x4(v19, v19, 0, 0, 0, 0);

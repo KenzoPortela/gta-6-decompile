@@ -93,7 +93,7 @@ void sub_14505a3a0(struct s_14505a3a0_0 *a1)
     v9 = *(uint32_u *)v2;
     if ((uint8_t)sub_14505a9f0(v9) == 0) {
         if ((uint8_t)sub_144dd09e0(v4, 12) == 0) {
-            v10 = sub_144eb3780(v9, 12);
+            v10 = ((uint64_t (*)(FD_ANYARGS))sub_144eb3780)(v9, 12);
             if (v10 != 0) {
                 v11 = (struct s_14505a3a0_35 *)sub_14503f360(v10 + 64);
                 if (v11 != NULL) {
@@ -206,10 +206,10 @@ L_b13:
         return;
     }
     v32 = *(uint32_u *)v2;
-    v33 = (struct s_14505a3a0_36 *)sub_144eb34d0(v32, 4);
-    v34 = (struct s_14505a3a0_37 *)sub_144e24670(v32, 4);
+    v33 = (struct s_14505a3a0_36 *)((void * (*)(FD_ANYARGS))sub_144eb34d0)(v32, 4);
+    v34 = (struct s_14505a3a0_37 *)((uint64_t (*)(FD_ANYARGS))sub_144e24670)(v32, 4);
     if (v34 != NULL && (v34->f0x15_8 & 0x10) != 0) {
-        if ((uint32_t)sub_144e2a3b0(v32, 4)   == 3) {
+        if ((uint32_t)((uint64_t (*)(FD_ANYARGS))sub_144e2a3b0)(v32, 4)   == 3) {
             v26 = 4;
             v27 = (v30 & 0xffffffffffffff00) | 1;
             sub_14505a930(a1, v26, v27);

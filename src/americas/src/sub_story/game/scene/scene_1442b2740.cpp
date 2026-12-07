@@ -19,7 +19,7 @@ uint64_t class_1465d0280::vf1(struct s_14004dc20_0 *a2)
             v2 = this->f0x14_32;
             if (v2 < v1->f0x1e8_16) {
                 v1 = (struct s_1442b2740_32 *)v1->f0x1e0_64;
-                *(uint32_u *)((void *)v1 + (uint64_t)v2 * 656 + 632) = this->f0x10_32;
+                *(uint32_u *)(((char *)((void *)v1)) + (uint64_t)v2 * 656 + 632) = this->f0x10_32;
             }
         }
     }

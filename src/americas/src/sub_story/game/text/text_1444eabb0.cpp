@@ -50,7 +50,7 @@ void sub_1444eabd0(void *a1)
         *(uint64_u *)local_48 = v1;
         *(uint64_u *)&local_48[8] = (uint64_t)(v1 >> 64);
         if ((uint64_t)v1 != 0) {
-            v2 = (struct s_1444eabd0_32 *)sub_14526e340(local_48);
+            v2 = (struct s_1444eabd0_32 *)sub_14526e340(((struct s_1404372d0_0 *)(local_48)));
             if (v2 != NULL) {
                 v3 = v2->f0x9c_32;
                 v4 = (struct s_1444eabd0_33 *)sub_144da10f0(v3);
@@ -65,7 +65,7 @@ void sub_1444eabd0(void *a1)
                         if (v7 != NULL) {
                             v8 = (struct s_1444eabd0_36 *)sub_144fe39f0(v6->f0x9c_32);
                             if (v8 != NULL) {
-                                if ((uint8_t)sub_1451a56b0(v8->f0x78_64, 464) != 0) {
+                                if ((uint8_t)sub_1451a56b0(((struct class_146628a10 *)(v8->f0x78_64)), 464) != 0) {
                                     v7->f0x1d8_8 = v7->f0x1d8_8 | 0x10;
                                     return;
                                 }
@@ -76,7 +76,7 @@ void sub_1444eabd0(void *a1)
             }
         }
     }
-    v9 = *(ptr_u *)&g_14ab56668;
+    v9 = ((struct class_146628a10 *)(*(ptr_u *)&g_14ab56668));
     v10 = v9->f0x20_64;
     for (;;) {
         if ((uint32_t)v10 == 0x1fffe) break;
@@ -90,13 +90,13 @@ void sub_1444eabd0(void *a1)
             *(uint32_u *)v16 = *(uint32_u *)v16 | v9->f0x30_32;
             v17 = (void *)v9->f0x0_64;
             if (v17 == NULL) break;
-            v18 = v17 + v9->f0x8_32 * (uint32_t)v10;
+            v18 = ((char *)(v17)) + v9->f0x8_32 * (uint32_t)v10;
             if (v9->f0x18_64 != 0) {
                 sub_14004c030(v9, v18);
             }
             ((struct class_14665b220 *)((struct class_14665b220 *)v18))->ctor(-1.0f, 0);
             local_38 = *(uint128_u *)a1;
-            sub_141a5f680(&local_38, v18, 25, 0.0, 0, 0, 0, 0, 0);
+            sub_141a5f680(((struct s_141322e40_0 *)(&local_38)), ((struct s_1400016d0_33 *)(v18)), 25, 0.0, 0, 0, 0, 0, 0);
             return;
         }
         v10 = v14 ? v10 : v13;

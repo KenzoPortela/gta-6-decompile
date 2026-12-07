@@ -79,7 +79,7 @@ void sub_145312f20(void)
         v11 = *(ptr_u *)(v8 + v10);
         if (v11 != NULL) {
             sub_1405c8050(v11);
-            sub_144d9c130(v11, 176);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v11, 176);
             v6 = *(uint32_u *)&g_14999f03c;
             v8 = *(ptr_u *)&g_14999f040;
         }

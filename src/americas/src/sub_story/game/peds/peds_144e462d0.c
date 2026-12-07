@@ -39,7 +39,7 @@ int8_t sub_144e462d0(void *a1, uint32_t a2, uint64_t a3, uint32_t a4, uint64_t a
                 v8 = atomic_cas32(v6, (uint32_t)v7, (uint32_t)(v7 + 1));
                 v9 = (uint32_t)v7 == v8;
                 if ((uint32_t)v7 == v8) {
-                    v10 = sub_140005d90(v4, a2, (uint32_t)v3,   &v11);
+                    v10 = ((void * (*)(FD_ANYARGS))sub_140005d90)(v4, a2, (uint32_t)v3,   &v11);
                     v12 = v10 == 0;
                     if (!v12) {
                         v11 = *(uint128_t *)(v10 + 32);

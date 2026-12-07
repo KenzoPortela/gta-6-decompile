@@ -92,7 +92,7 @@ void sub_14556a540(void)
     do {
         v22 = *(uint64_u *)(v15 + (v19 << 4) + 8);
         if (v20 == v21) {
-            sub_145ebf320((v21 > 1 ? v21 >> 1 : 1) + v21, __noarg);
+            ((void (*)(FD_ANYARGS))sub_145ebf320)((v21 > 1 ? v21 >> 1 : 1) + v21, __noarg);
             v20 = *(uint32_u *)&g_147bba944;
             v21 = *(uint32_u *)&g_147bba940;
         }

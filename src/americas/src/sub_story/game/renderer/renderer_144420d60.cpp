@@ -10,6 +10,6 @@ int8_t class_146606bf0::vf4()
 {
     struct s_144420d60_32 *v1;
 
-    v1 = *(ptr_u *)&g_149df7ae0;
-    return sub_1402f4220(v1->f0xc_32, v1->f0x10_64, this->f0x10_32);
+    v1 = ((struct s_14004cb50_0 *)(*(ptr_u *)&g_149df7ae0));
+    return sub_1402f4220(v1->f0xc_32, ((void *)(v1->f0x10_64)), this->f0x10_32);
 }

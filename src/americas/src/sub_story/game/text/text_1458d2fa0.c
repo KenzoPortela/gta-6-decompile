@@ -47,7 +47,7 @@ void sub_1458d3080(struct s_1458d3080_0 *a1)
     a1->f0x4_32 = 0;
     v1 = a1->f0x8_64;
     if (v1 != 0) {
-        sub_144d9c130(v1,   &xmm0);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v1,   &xmm0);
     }
     a1->f0x8_64 = 0;
     a1->f0x0_32 = 0;
@@ -65,7 +65,7 @@ void sub_1458d30e0(struct s_1458d30e0_0 *a1)
     a1->f0x4_32 = 0;
     v1 = a1->f0x8_64;
     if (v1 != 0) {
-        sub_144d9c130(v1,   &xmm0);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v1,   &xmm0);
     }
     a1->f0x8_64 = 0;
     a1->f0x0_32 = 0;
@@ -83,7 +83,7 @@ void sub_1458d3140(struct s_1458d3140_0 *a1)
     a1->f0x4_32 = 0;
     v1 = a1->f0x8_64;
     if (v1 != 0) {
-        sub_144d9c130(v1,   &xmm0);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v1,   &xmm0);
     }
     a1->f0x8_64 = 0;
     a1->f0x0_32 = 0;
@@ -101,7 +101,7 @@ void sub_1458d31a0(struct s_1458d31a0_0 *a1)
     a1->f0x4_32 = 0;
     v1 = a1->f0x8_64;
     if (v1 != 0) {
-        sub_144d9c130(v1,   &xmm0);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v1,   &xmm0);
     }
     a1->f0x8_64 = 0;
     a1->f0x0_32 = 0;
@@ -119,7 +119,7 @@ void sub_1458d3200(struct s_1458d3200_0 *a1)
     a1->f0x4_32 = 0;
     v1 = a1->f0x8_64;
     if (v1 != 0) {
-        sub_144d9c130(v1,   &xmm0);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v1,   &xmm0);
     }
     a1->f0x8_64 = 0;
     a1->f0x0_32 = 0;
@@ -137,7 +137,7 @@ void sub_1458d3260(struct s_1458d3260_0 *a1)
     a1->f0x4_32 = 0;
     v1 = a1->f0x8_64;
     if (v1 != 0) {
-        sub_144d9c130(v1,   &xmm0);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v1,   &xmm0);
     }
     a1->f0x8_64 = 0;
     a1->f0x0_32 = 0;
@@ -155,7 +155,7 @@ void sub_1458d32c0(struct s_1458d32c0_0 *a1)
     a1->f0x4_32 = 0;
     v1 = a1->f0x8_64;
     if (v1 != 0) {
-        sub_144d9c130(v1,   &xmm0);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v1,   &xmm0);
     }
     a1->f0x8_64 = 0;
     a1->f0x0_32 = 0;
@@ -173,7 +173,7 @@ void sub_1458d3320(struct s_1458d3320_0 *a1)
     a1->f0x4_32 = 0;
     v1 = a1->f0x8_64;
     if (v1 != 0) {
-        sub_144d9c130(v1,   &xmm0);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v1,   &xmm0);
     }
     a1->f0x8_64 = 0;
     a1->f0x0_32 = 0;

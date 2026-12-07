@@ -12,7 +12,7 @@ struct class_14668da90 *sub_1448d2790(void)
 {
     struct class_14668da90 *v1;
 
-    v1 = (struct class_14668da90 *)sub_144d9c160(72, 8);
+    v1 = (struct class_14668da90 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(72, 8);
     if (v1 != NULL) {
         ((struct class_14668da90 *)(v1))->ctor();
     }
@@ -32,7 +32,7 @@ struct class_14668da90 *class_14668da90::ctor()
     struct class_14668da90 *self = this;
     uint64_t v1, v2;
 
-    self->vt = (void *)&g_14668da90;
+    self->vt = ((struct class_14668da90_vtbl *)((void *)&g_14668da90));
     ((struct class_1463cf060 *)((struct class_1463cf060 *)&self->f0x8_64))->ctor();
     self->f0x8_64 = (uint64_t)&g_146693180;
     self->f0x10_32 = 0;
@@ -60,9 +60,9 @@ struct class_14668da90 *class_14668da90::ctor()
 
 struct class_14668da90 *class_14668da90::deleting_dtor(uint32_t a2)
 {
-    this->vt = (void *)&g_14668da90;
+    this->vt = ((struct class_14668da90_vtbl *)((void *)&g_14668da90));
     if (a2 != 0) {
-        sub_144d9c130(this, 72);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 72);
     }
     return this;
 }

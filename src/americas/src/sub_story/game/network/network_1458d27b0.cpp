@@ -14,7 +14,7 @@ struct class_146727bf0 *class_146727bf0::vf2(uint32_t a2)
 
     this->ctor_2();
     if (a2 != 0) {
-        v1 = *(ptr_u *)&g_14abcc310;
+        v1 = ((struct class_14663bde0 *)(*(ptr_u *)&g_14abcc310));
         v1->vt->vf12__purecall(v1, this);
     }
     return this;
@@ -24,7 +24,7 @@ void class_146727bf0::ctor_2()
 {
     struct s_1458d27e0_32 *v1;
 
-    this->vt = (void *)&g_146727bf0;
+    this->vt = ((struct class_146727bf0_vtbl *)((void *)&g_146727bf0));
     v1 = (struct s_1458d27e0_32 *)this->f0xf8_64;
     v1->f0x18_64 = 0;
     sub_14503e5c0(v1);

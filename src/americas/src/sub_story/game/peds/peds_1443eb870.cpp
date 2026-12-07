@@ -50,7 +50,7 @@ int8_t class_14661e5b0::vf4(struct s_14004dc20_0 *a2)
     v9 = (void *)(sub_144eb3780(v8->f0x9c_32) + 64);
     v10 = 0;
     do {
-        v11 = sub_144db6390(v9, v10);
+        v11 = ((uint64_t)(sub_144db6390(v9, v10)));
         if (((v11 == (uint64_t)v1) | (v11 == 0)) != 0) goto continue_b12;
         v12 = (void *)sub_144f3aef0(v1->f0x9c_32);
         if (v12 == NULL) goto continue_b12;

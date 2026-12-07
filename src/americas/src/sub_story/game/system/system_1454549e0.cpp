@@ -36,7 +36,7 @@ void sub_1454549e0(uint64_t a1, uint8_t a2)
         return;
     }
     local_b8 = a1 & 0xfffffffffffffff0;
-    v1 = (struct s_1454549e0_32 *)sub_145454c70(local_b8);
+    v1 = (struct s_1454549e0_32 *)sub_145454c70(((struct s_1400016d0_33 *)(local_b8)));
     if (v1 == NULL) {
         return;
     }
@@ -55,7 +55,7 @@ void sub_1454549e0(uint64_t a1, uint8_t a2)
         return;
     }
     if (class_1462e6510__vf21(v3) == 0) {
-        sub_140ae0b10(local_b8, 0);
+        sub_140ae0b10(((struct s_1400016d0_33 *)(local_b8)), 0);
     }
     v4 = (struct s_1454549e0_34 *)((struct class_1462e6510 *)((struct class_1462e6510 *)local_b8))->vf20();
     if (v4 == NULL) {
@@ -75,16 +75,16 @@ void sub_1454549e0(uint64_t a1, uint8_t a2)
         sub_144e35140(v2, (uint32_t)v6, local_a8);
         v8 = (void *)v4->f0x0_64;
         v9 = (int64_t)(int32_t)local_b0 << 1;
-        v10 = *(uint16_u *)(v8 + (int64_t)(int32_t)v4->f0x1d8_32 * 96 + v9 + 48);
+        v10 = *(uint16_u *)(((char *)(v8)) + (int64_t)(int32_t)v4->f0x1d8_32 * 96 + v9 + 48);
         if (v10 != -1) {
             v11 = *(v256_u *)local_a8;
-            v12 = v8 + (int64_t)v10 * 48;
-            *(v256_u *)(v12 + 16) = *(v256_u *)&local_a8[16];
+            v12 = ((char *)(v8)) + (int64_t)v10 * 48;
+            *(v256_u *)(((char *)(v12)) + 16) = *(v256_u *)&local_a8[16];
             *(v256_u *)v12 = v11;
         }
         v13 = v2->f0x1d8_32;
         v14 = (void *)v2->f0x0_64;
-        v15 = *(uint16_u *)(v14 + (int64_t)v13 * 96 + (v6 << 1) + 48);
+        v15 = *(uint16_u *)(((char *)(v14)) + (int64_t)v13 * 96 + (v6 << 1) + 48);
         if (v15 == -1) {
             sub_144da5ae0(v2, local_78, (uint32_t)v6);
         } else {
@@ -98,7 +98,7 @@ void sub_1454549e0(uint64_t a1, uint8_t a2)
         *(v256_u *)local_a8 = v18;
         v19 = v4->f0x1d8_32;
         v20 = (void *)v4->f0x0_64;
-        v21 = *(uint16_u *)(v20 + (int64_t)v19 * 96 + v9 + 48);
+        v21 = *(uint16_u *)(((char *)(v20)) + (int64_t)v19 * 96 + v9 + 48);
         if (v21 != -1) {
             v22 = *(v256_u *)local_a8;
             v23 = (int64_t)v21 * 48 + ((uint64_t)v20 + (uint64_t)(uint32_t)v19 * 48);

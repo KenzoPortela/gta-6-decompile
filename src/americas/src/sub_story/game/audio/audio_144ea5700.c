@@ -43,7 +43,7 @@ uint128_t sub_144ea5700(struct s_144ea5700_0 *a1)
             v9 = v_sitof32x4(v_ashr32x4(v_shuffle16x8(v8, v8, 4, 12, 5, 13, 6, 14, 7, 15), 16));
             local_48 = v_fmuladd32x4(v_shuffle64x2(v9, v9, 1, 3), 0x4200000042000000, v8);
         }
-        sub_144ea5840(&local_48, v5, v6 & 1,   &v10);
+        ((void (*)(FD_ANYARGS))sub_144ea5840)(&local_48, v5, v6 & 1,   &v10);
         v11 = (as_f32((uint32_t)v10) - v3) * v4;
         v1 = ~insert128(v10, (uint32_t)-(int32_t)(v11 < 0.0f), 0, 32) & insert128(0x3f800000, as_u32(f32_min_x86(1.0f, v11)), 0, 32);
     }

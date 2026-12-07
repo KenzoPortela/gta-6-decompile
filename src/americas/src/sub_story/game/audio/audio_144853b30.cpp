@@ -19,6 +19,6 @@ uint64_t class_1461de590::vf10()
     if (v1 != 16) {
         return v1;
     }
-    v2 = sub_1407aebe0(this);
+    v2 = sub_1407aebe0(((struct s_1407aebe0_0 *)(this)));
     return sub_144853910(this, v2);
 }

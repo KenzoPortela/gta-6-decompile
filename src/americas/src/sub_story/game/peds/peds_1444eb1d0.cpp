@@ -25,7 +25,7 @@ void sub_1444eb1d0(void *a1)
 
     v1 = *(uint128_u *)a1;
     if (v1 == 0) {
-        v2 = *(ptr_u *)&g_14ab56668;
+        v2 = ((struct class_146628a10 *)(*(ptr_u *)&g_14ab56668));
         v3 = v2->f0x20_64;
         for (;;) {
             if ((uint32_t)v3 == 0x1fffe) break;
@@ -39,7 +39,7 @@ void sub_1444eb1d0(void *a1)
                 *(uint32_u *)v9 = *(uint32_u *)v9 | v2->f0x30_32;
                 v10 = (void *)v2->f0x0_64;
                 if (v10 == NULL) break;
-                v11 = v10 + v2->f0x8_32 * (uint32_t)v3;
+                v11 = ((struct class_1466d57e0 *)(((char *)(v10)) + v2->f0x8_32 * (uint32_t)v3));
                 if (v2->f0x18_64 != 0) {
                     sub_14004c030(v2, v11);
                 }
@@ -57,10 +57,10 @@ void sub_1444eb1d0(void *a1)
     if ((uint64_t)v1 == 0) {
         return;
     }
-    if (sub_14526e340(local_48) == 0) {
+    if (sub_14526e340(((struct s_1404372d0_0 *)(local_48))) == 0) {
         return;
     }
-    v14 = *(ptr_u *)&g_14ab56668;
+    v14 = ((struct class_146628a10 *)(*(ptr_u *)&g_14ab56668));
     v15 = v14->f0x20_64;
     for (;;) {
         if ((uint32_t)v15 == 0x1fffe) break;
@@ -74,7 +74,7 @@ void sub_1444eb1d0(void *a1)
             *(uint32_u *)v21 = *(uint32_u *)v21 | v14->f0x30_32;
             v22 = (void *)v14->f0x0_64;
             if (v22 == NULL) break;
-            v11 = v22 + v14->f0x8_32 * (uint32_t)v15;
+            v11 = ((struct class_1466d57e0 *)(((char *)(v22)) + v14->f0x8_32 * (uint32_t)v15));
             if (v14->f0x18_64 != 0) {
                 sub_14004c030(v14, v11);
             }
@@ -88,6 +88,6 @@ void sub_1444eb1d0(void *a1)
     __trap("bp");
 L_b19:
     *(uint128_t *)v13 = v12;
-    sub_141a5f680(v13, v11, 19, 0.0, 0, 0, 0, 0, 0);
+    sub_141a5f680(((struct s_141322e40_0 *)(v13)), ((struct s_1400016d0_33 *)(v11)), 19, 0.0, 0, 0, 0, 0, 0);
     return;
 }

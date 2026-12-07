@@ -38,17 +38,17 @@ void class_146535450::vf35(struct s_14575e120_1 *a2, uint64_t a3, uint64_t a4)
         if (v5 == NULL) {
             return;
         }
-        sub_14575e1b0(v5->f0x10_64, (int64_t)(int16_t)a3 * 112 + *(uint64_u *)(a2->f0x1a8_64 + 32));
+        ((void (*)(FD_ANYARGS))sub_14575e1b0)(v5->f0x10_64, (int64_t)(int16_t)a3 * 112 + *(uint64_u *)(a2->f0x1a8_64 + 32));
         v4 = *(uint8_t *)v2;
     }
     if (v4 != 2) {
         return;
     }
-    v6 = *(ptr_u *)(v1 + 40);
+    v6 = ((struct s_1418f7480_0 *)(*(ptr_u *)(v1 + 40)));
     if (v6 == NULL) {
         return;
     }
-    sub_1435c4480(v6->f0x854_32, v6->f0x858_64, a2->f0x1a8_64);
+    ((void (*)(FD_ANYARGS))sub_1435c4480)(v6->f0x854_32, v6->f0x858_64, a2->f0x1a8_64);
     return;
 }
 

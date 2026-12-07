@@ -11,7 +11,7 @@ void class_146646640::dtor()
     uint16_t v5, v7, v9, v11;
     uint64_t v6, v10, v13, v14;
 
-    this->vt = (void *)&g_146646640;
+    this->vt = ((struct class_146646640_vtbl *)((void *)&g_146646640));
     v1 = (void *)this->f0x60_64;
     if (v1 != NULL) {
         VCALL(v1, 0)(v1, 1);
@@ -68,7 +68,7 @@ void class_146646640::dtor()
             sub_144d9c130(v14);
         }
     }
-    sub_1457a9180(this->f0x48_64);
-    sub_1457a9180(this->f0x38_64);
-    sub_1457a9180(this->f0x28_64); return;
+    sub_1457a9180(((void *)(this->f0x48_64)));
+    sub_1457a9180(((void *)(this->f0x38_64)));
+    sub_1457a9180(((void *)(this->f0x28_64))); return;
 }

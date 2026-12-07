@@ -19,7 +19,7 @@ int8_t class_146605c90::vf4(struct s_14002dec0_36 *a2)
     uint8_t v3;
     struct s_140ed0370_0 *v5;
 
-    v1 = (struct s_144422970_32 *)sub_144e6ea00(a2, this->f0x10_32);
+    v1 = (struct s_144422970_32 *)sub_144e6ea00(((struct s_14004dc20_0 *)(a2)), this->f0x10_32);
     if (v1 != NULL) {
         v2 = (struct s_144422970_33 *)sub_144ef6110(v1->f0x9c_32);
         if (v2 == NULL) {

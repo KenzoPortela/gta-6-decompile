@@ -13,7 +13,7 @@ float sub_143c8d840(void *a1)
     if ((uint32_t)v1 == 0) {
         v2 = 0x4cbebc20;
     } else {
-        v2 = as_u32((float)(int64_t)(uint64_t)(uint32_t)sub_144dc06c0((uint32_t)v1, 81)   * 0.001f);
+        v2 = as_u32((float)(int64_t)(uint64_t)(uint32_t)((int32_t (*)(FD_ANYARGS))sub_144dc06c0)((uint32_t)v1, 81)   * 0.001f);
     }
     return as_f32(v2);
 }

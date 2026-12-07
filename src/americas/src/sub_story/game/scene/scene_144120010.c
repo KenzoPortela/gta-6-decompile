@@ -27,7 +27,7 @@ void sub_144120010(struct s_144120010_0 *a1)
         if (v2 != NULL) {
             v3 = (struct s_144120010_33 *)sub_145350ce0(v2, 0);
             if (v3 != NULL) {
-                sub_1452b3070(local_3c8, 0);
+                ((struct s_1452b3070_0 * (*)(FD_ANYARGS))sub_1452b3070)(local_3c8, 0);
                 *(uint8_t *)&local_4e[22] = 0;
                 *(uint64_u *)&local_3c8[680] = sub_145020220(v1->f0x30_8, v1->f0x9c_32);
                 *(uint32_u *)&local_3c8[676] = 0x6a7c1695;

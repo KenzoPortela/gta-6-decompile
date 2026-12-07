@@ -384,12 +384,12 @@ void sub_145117a90(struct s_145117a90_0 *a1, struct s_14241c690_0 *a2, void *a3,
                         if (v22 == 0) {
                             v23 = v22;
                         } else {
-                            memcpy(v20, *(uint64_u *)(a8 + 8), ((uint64_t)v22 << 4) + ((uint64_t)v22 << 5),   &v23);
+                            ((uint64_t (*)(FD_ANYARGS))memcpy)(v20, *(uint64_u *)(a8 + 8), ((uint64_t)v22 << 4) + ((uint64_t)v22 << 5),   &v23);
                             v16 = (struct s_145117a90_32 *)a8;
                         }
                         v24 = v16->f0x8_64;
                         if (v24 != 0) {
-                            sub_144d9c130(v24,   &v23);
+                            ((void (*)(FD_ANYARGS))sub_144d9c130)(v24,   &v23);
                             v16 = (struct s_145117a90_32 *)a8;
                         }
                         v16->f0x8_64 = (uint64_t)v20;

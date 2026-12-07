@@ -186,7 +186,7 @@ void sub_1454ee580(void)
             do {
                 v69 = *(ptr_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3));
                 if (v69->f0x8_8 == 0) {
-                    sub_1455db994(  &v69);
+                    ((void (*)(FD_ANYARGS))sub_1455db994)(  &v69);
                     rbx = v68;
                 }
                 v70 = *(v256_u *)v67;

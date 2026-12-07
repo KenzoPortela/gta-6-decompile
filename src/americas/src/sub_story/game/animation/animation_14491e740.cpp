@@ -18,7 +18,7 @@ int32_t class_14669c860::vf1()
     *(uint32_u *)local_34 = 3;
     *(uint8_t *)&local_28[28] = 0;
     *(uint64_u *)&local_34[4] = 0x3f40000000000000;
-    v1 = sub_1418cdd00(this, local_34, local_28, 0);
-    sub_140864100(this, 0xcaae51c8);
+    v1 = sub_1418cdd00(((struct s_14036ec40_0 *)(this)), ((struct s_140214c90_1 *)(local_34)), ((struct s_140077fc0_33 *)(local_28)), 0);
+    sub_140864100(((struct class_1462f1ef0 *)(this)), 0xcaae51c8);
     return v1;
 }

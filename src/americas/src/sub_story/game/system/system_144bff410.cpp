@@ -21,7 +21,7 @@ uint64_t sub_144bff410(uint64_t a1, struct s_144bff410_1 *a2, void *a3, uint32_t
     ((struct class_1463cdd30 *)((struct class_1463cdd30 *)local_c0))->ctor(a1);
     v1 = sub_144da3550(*(uint64_u *)&local_c0[8]);
     if ((uint8_t)v1 != 0) {
-        sub_1406dd980(local_c0, local_98);
+        sub_1406dd980(((struct class_14670d520 *)(local_c0)), ((struct s_140006c10_32 *)(local_98)));
         v2 = *(uint128_t *)local_98;
         v3 = *(uint32_u *)&local_98[12];
         v4 = v_shuffle32x4(v3, v3, 0, 0, 0, 0);
@@ -62,7 +62,7 @@ uint64_t sub_144bff410(uint64_t a1, struct s_144bff410_1 *a2, void *a3, uint32_t
         v37 = (uint32_t)v34;
         v38 = (uint32_t)v_fcmp_olt32x4(0, v24);
         local_a8 = v_select32x4(v_shuffle32x4(v38, v38, 0, 0, 0, 0), v_fmul32x4(v_shuffle32x4(v34, v34, 3, 3, 7, 7), v_shuffle32x4(v33, v25, 0, 1, 2, 7)), v_select32x4(v_fcmp_olt32x4(v31, v28) & v_fcmp_olt32x4(v27, v28), v_fmul32x4(v_shuffle32x4(v34, v34, 2, 2, 6, 6), v_shuffle32x4(v35, v25, 0, 1, 6, 3)), v_select32x4(v_fcmp_olt32x4(v31, v27), v_fmul32x4(v_shuffle32x4(v34, v34, 1, 1, 5, 5), v_shuffle32x4(v_shuffle64x2(v36, v36, 1, 2), v25, 0, 5, 2, 3)), v_fmul32x4(v_shuffle32x4(v_shuffle32x4(v32, v35, 0, 2, 4, 6), v25, 4, 1, 2, 3), v_shuffle32x4(v37, v37, 0, 0, 0, 0)))));
-        v1 = sub_145efb3e0(&local_a8, a4,   &v39);
+        v1 = ((uint64_t)(((__regs_t (*)(FD_ANYARGS))sub_145efb3e0)(&local_a8, a4,   &v39)).reg[0]);
         *(uint128_t *)a3 = v39;
     }
     return v1;
@@ -75,7 +75,7 @@ uint64_t sub_144bff680(void *a1)
     struct s_144bff680_33 *v3;
     uint64_t local_8;
 
-    v1 = *(ptr_u *)a1;
+    v1 = ((struct s_144bff680_32 *)(*(ptr_u *)a1));
     v2 = *(uint64_u *)&g_14abce178;
     v3 = (struct s_144bff680_33 *)v1->f0x0_64;
     local_8 = (uint64_t)v3;
@@ -84,9 +84,9 @@ uint64_t sub_144bff680(void *a1)
         v5 = (uint64_t)&local_8 - v4;
         if (((v5 > 0xffffff) | ((uint64_t)&local_8 < v4)) == 0) {
             *(uint8_t *)(*(uint64_u *)&g_14abce1f8 + (v5 >> 9)) = 1;
-            v1 = *(ptr_u *)a1;
+            v1 = ((struct s_144bff680_32 *)(*(ptr_u *)a1));
             v3 = (struct s_144bff680_33 *)local_8;
         }
     }
-    return sub_144bff410(v3->f0x10_64, v1->f0x8_64, v1->f0x10_64, v1->f0x18_32);
+    return sub_144bff410(v3->f0x10_64, ((struct s_14001b020_1 *)(v1->f0x8_64)), ((void *)(v1->f0x10_64)), v1->f0x18_32);
 }

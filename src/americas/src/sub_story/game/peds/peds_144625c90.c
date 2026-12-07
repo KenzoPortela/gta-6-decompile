@@ -74,7 +74,7 @@ int8_t sub_144625c90(struct s_144625c90_0 *a1, struct s_144625c90_1 *a2, struct 
     if (v22 == NULL) {
         v23 = 0.0f;
     } else {
-        sub_144dd13d0(v22->f0x8_64,   &v22,   &v24);
+        ((struct s_144dd13d0_16 * (*)(FD_ANYARGS))sub_144dd13d0)(v22->f0x8_64,   &v22,   &v24);
         v23 = f32_min_x86(as_f32((uint32_t)v24), a4->f0x28_f32);
     }
     v25 = a2->f0xfa_8;

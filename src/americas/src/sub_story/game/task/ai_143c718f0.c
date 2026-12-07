@@ -30,7 +30,7 @@ int8_t sub_143c718f0(void *a1, uint32_t a2, void *a3, uint32_t a4)
     v2 = (struct s_143c718f0_32 *)sub_144ecfea0(sub_144d9f7c0(a2));
     v3 = v2->f0x10_32;
     local_78 = *(uint128_t *)v2;
-    sub_144edcc50(&local_78, v3, 1,   &v4);
+    ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_78, v3, 1,   &v4);
     local_88 = v1;
     sub_144dc3790(&local_88, local_58);
     v5 = sub_1443bb710(local_58, v4, local_48);

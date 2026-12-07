@@ -75,7 +75,7 @@ void sub_1458773a0(struct s_1458773a0_0 *a1, struct s_1458773a0_1 *a2)
     a1->f0x8_16 = v2 + 1;
     v4 = v3 + (uint64_t)(uint16_t)v2 * 3128;
     *(uint128_u *)v4 = *(uint128_u *)a2;
-    sub_141b79280(v4 + 16, (void *)a2 + 16, __noarg);
+    ((struct s_141b79280_0 * (*)(FD_ANYARGS))sub_141b79280)(v4 + 16, (void *)a2 + 16, __noarg);
     *(uint64_u *)(v4 + 3112) = a2->f0xc28_64;
     *(uint8_t *)(v4 + 3120) = a2->f0xc30_8;
     return;

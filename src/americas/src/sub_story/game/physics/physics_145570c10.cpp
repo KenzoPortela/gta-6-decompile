@@ -19,7 +19,7 @@ void *class_14638d570::vf6(void *a2, void *a3)
         *(uint32_u *)&local_48[32] = 0x3f800000;
         *(uint128_t *)&local_48[48] = 0;
         local_58 = *(uint128_t *)a3;
-        sub_144e8f840(a2, &local_58, 6, local_48);
+        sub_144e8f840(a2, &local_58, 6, ((struct s_142371a90_2 *)(local_48)));
     }
     return a2;
 }

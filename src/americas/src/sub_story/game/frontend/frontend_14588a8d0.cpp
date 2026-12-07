@@ -22,12 +22,12 @@ struct class_1465bae40 *class_146647c90::vf1()
 struct class_1465bae40 *class_1465bae40::ctor(struct class_146647c90 *a2)
 {
     ((struct class_1465bf920 *)((struct class_1465bf920 *)this))->ctor(a2);
-    this->vt = (void *)&g_1465bae40;
-    *(uint128_t *)((void *)this + 96) = 0;
+    this->vt = ((struct class_1465bae40_vtbl *)((void *)&g_1465bae40));
+    *(uint128_t *)(((char *)((void *)this)) + 96) = 0;
     ((struct class_1466413e0 *)((struct class_1466413e0 *)((uint64_t)this + 112)))->ctor();
-    sub_1412fe200((void *)this + 160);
-    sub_1412fe200((void *)this + 188);
-    *(uint128_t *)((void *)this + 224) = 0;
+    sub_1412fe200(((struct s_14076ff70_0 *)(((char *)((void *)this)) + 160)));
+    sub_1412fe200(((struct s_14076ff70_0 *)(((char *)((void *)this)) + 188)));
+    *(uint128_t *)(((char *)((void *)this)) + 224) = 0;
     this->f0xf0_32 = 0x3f800000;
     return this;
 }

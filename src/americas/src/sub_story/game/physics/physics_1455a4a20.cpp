@@ -35,8 +35,8 @@ int32_t class_1466d1b60::vf7(uint64_t a2, struct s_1455a4a20_2 *a3, uint64_t a4,
     v1->f0x84_64 = this->f0x48_64;
     v6 = this->f0x50_32;
     v1->f0x8c_32 = v6;
-    v7 = *(uint128_u *)((void *)this + 100);
-    *(uint128_u *)((void *)v1 + 144) = v_shuffle32x4(v_shuffle64x2(v7, *(uint128_u *)((void *)this + 96), 0, 2), v7, 2, 0, 5, 7);
-    *(uint128_u *)((void *)v1 + 160) = insert128(*(uint128_u *)((void *)this + 88), v2->f0x170_64, 64, 64);
+    v7 = *(uint128_u *)(((char *)((void *)this)) + 100);
+    *(uint128_u *)(((char *)((void *)v1)) + 144) = v_shuffle32x4(v_shuffle64x2(v7, *(uint128_u *)(((char *)((void *)this)) + 96), 0, 2), v7, 2, 0, 5, 7);
+    *(uint128_u *)(((char *)((void *)v1)) + 160) = insert128(*(uint128_u *)(((char *)((void *)this)) + 88), v2->f0x170_64, 64, 64);
     return v6;
 }

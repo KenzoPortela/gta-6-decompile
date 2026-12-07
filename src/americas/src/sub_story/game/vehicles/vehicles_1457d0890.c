@@ -135,7 +135,7 @@ int32_t sub_1457d0a50(struct class_14640ee90 *a1)
         v5 = (struct s_1457d0a50_33 *)sub_144e2c880(v4);
         v6 = v5->f0x10_32;
         local_88 = *(uint128_t *)v5;
-        sub_144edcc50(&local_88, v6, 1,   &v7);
+        ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_88, v6, 1,   &v7);
         v8 = cosf(v7);
         v9 = v_shuffle32x4(as_u128(sinf(v7)) ^ u128(0x8000000080000000, 0x8000000080000000), v8, 0, 4, -1, -1);
         local_98 = *(uint128_t *)(a1->f0x10_64 + 112);
@@ -193,7 +193,7 @@ float sub_1457d0c20(struct class_14640ee90 *a1, struct s_1457d0c20_1 *a2)
             if (!(0.2f > as_f32((uint32_t)v12))) {
                 return 0.0f;
             }
-            sub_14188dc90(a1,   &v13);
+            ((uint128_t (*)(FD_ANYARGS))sub_14188dc90)(a1,   &v13);
             v14 = as_f32((uint32_t)(v13 ^ u128(0x8000000080000000, 0x8000000080000000)));
             v15 = f32_max_x86(v14, as_f32((uint32_t)v13));
             v16 = as_u32(v15);

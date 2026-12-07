@@ -5,10 +5,10 @@
 
 struct class_1466fdc30 *class_1466fdc30::deleting_dtor(uint32_t a2)
 {
-    this->vt = (void *)&g_1466fdc30;
-    memset((void *)this + 64, 0, 336);
+    this->vt = ((struct class_1466fdc30_vtbl *)((void *)&g_1466fdc30));
+    memset(((char *)((void *)this)) + 64, 0, 336);
     if (a2 != 0) {
-        sub_144d9c130(this, 160);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 160);
     }
     return this;
 }

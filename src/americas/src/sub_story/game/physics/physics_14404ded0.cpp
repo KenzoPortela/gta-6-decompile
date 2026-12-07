@@ -6,7 +6,7 @@
 
 struct class_14659d700 *class_14659d700::ctor_2()
 {
-    this->vt = (void *)&g_14659d700;
+    this->vt = ((struct class_14659d700_vtbl *)((void *)&g_14659d700));
     this->f0x30_64 = 0;
     this->f0x38_64 = 0x1ffff;
     this->f0x44_64 = 0xffffffff41f00000;

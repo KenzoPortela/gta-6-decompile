@@ -28,7 +28,7 @@ void sub_1443b8f70(struct class_14640d590 *a1, struct s_1443b8f70_1 *a2)
         return;
     }
     ((struct class_14641c458 *)((struct class_14641c458 *)local_380))->ctor_3();
-    v2 = *(ptr_u *)&local_380[72];
+    v2 = ((struct class_14641c4c0 *)(*(ptr_u *)&local_380[72]));
     if (v2 != NULL) {
         v2->vt->vf0(v2, 1);
         *(uint64_u *)&local_380[72] = 0;
@@ -36,7 +36,7 @@ void sub_1443b8f70(struct class_14640d590 *a1, struct s_1443b8f70_1 *a2)
     if (*(uint32_u *)&local_380[752] != 21) {
         *(uint32_u *)&local_380[752] = 21;
     }
-    v3 = *(ptr_u *)&g_14a9e8ad0;
+    v3 = ((struct class_146628a10 *)(*(ptr_u *)&g_14a9e8ad0));
     v4 = v3->f0x20_64;
     for (;;) {
         if ((uint32_t)v4 == 0xfffffe) break;
@@ -50,19 +50,19 @@ void sub_1443b8f70(struct class_14640d590 *a1, struct s_1443b8f70_1 *a2)
             *(uint32_u *)v10 = *(uint32_u *)v10 | v3->f0x30_32;
             v11 = (void *)v3->f0x0_64;
             if (v11 == NULL) break;
-            v12 = v11 + v3->f0x8_32 * (uint32_t)v4;
+            v12 = ((char *)(v11)) + v3->f0x8_32 * (uint32_t)v4;
             if (v3->f0x18_64 != 0) {
                 sub_14004c030(v3, v12);
             }
-            ((struct class_14641c4c0 *)((struct class_14641c4c0 *)v12))->ctor(a2);
+            ((struct class_14641c4c0 *)((struct class_14641c4c0 *)v12))->ctor(((struct s_140f21460_2 *)(a2)));
             *(ptr_u *)v12 = (void *)&g_1466e01f0;
-            *(uint32_u *)(v12 + 784) = a2->f0x310_32;
-            *(uint16_u *)(v12 + 788) = a2->f0x314_16;
+            *(uint32_u *)(((char *)(v12)) + 784) = a2->f0x310_32;
+            *(uint16_u *)(((char *)(v12)) + 788) = a2->f0x314_16;
             if (*(uint64_u *)&local_380[72] != (uint64_t)v12) {
                 *(ptr_u *)&local_380[72] = v12;
                 *(uint8_t *)&local_380[80] = 0;
             }
-            sub_14020d670(a1, sub_1411e4b80(v1, (void *)a1 + 312, local_380, 0), 0);
+            sub_14020d670(((struct class_1463ca1c0 *)(a1)), ((struct class_1463ca1c0 *)(sub_1411e4b80(v1, ((struct class_1461bf888 *)(((char *)((void *)a1)) + 312)), ((struct class_14641c458 *)(local_380)), 0))), 0);
             ((struct class_14641c458 *)((struct class_14641c458 *)local_380))->dtor();
             return;
         }

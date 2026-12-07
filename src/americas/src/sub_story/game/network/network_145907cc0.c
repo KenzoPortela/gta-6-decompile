@@ -138,7 +138,7 @@ int8_t sub_145907e80(struct s_145907e80_0 *a1, struct s_145907e80_1 *a2, struct 
     v10 = (struct s_145907e80_32 *)a1->f0x828_64;
     v11 = v10->f0x9c_32;
     if ((uint8_t)sub_145430e70(v11, 56) != 0) {
-        if ((uint8_t)sub_141b41080(a2->f0x328_32, 56)   != 0) {
+        if ((uint8_t)((int32_t (*)(FD_ANYARGS))sub_141b41080)(a2->f0x328_32, 56)   != 0) {
             return 0;
         }
     }
@@ -152,7 +152,7 @@ int8_t sub_145907e80(struct s_145907e80_0 *a1, struct s_145907e80_1 *a2, struct 
     if (v12 == NULL) {
         v13 = v11;
     } else {
-        sub_141c21250(v11, 1,   &v14);
+        ((void (*)(FD_ANYARGS))sub_141c21250)(v11, 1,   &v14);
         if (as_f32((uint32_t)v14) > v12->f0x1490_f32) {
             return 0;
         }

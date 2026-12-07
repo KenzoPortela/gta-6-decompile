@@ -27,17 +27,17 @@ int32_t sub_144fc5020(struct s_144fc5020_0 *a1, uint32_t a2)
         v2 = *(uint8_t *)(a1->f0x148_64 + 8);
         if (a2 != 0) {
             if ((uint8_t)sub_144fc50d0(v2, 0) != 0) {
-                sub_1421c6cc0(a1, 0);
+                ((void (*)(FD_ANYARGS))sub_1421c6cc0)(a1, 0);
             }
         } else if ((uint8_t)sub_144fc50d0(v2, 1) != 0) {
-            sub_140117c90(a1, 1);
+            ((void (*)(FD_ANYARGS))sub_140117c90)(a1, 1);
         }
         return sub_144fc50d0(*(uint8_t *)(a1->f0x148_64 + 8), a2);
     }
     v3 = (struct s_144fc5020_32 *)a1->f0x148_64;
     if (v3 != NULL) {
         sub_140cb6b10(v3);
-        sub_144d9c130(v3, 56);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v3, 56);
     }
     a1->f0x148_64 = 0;
     return 0;

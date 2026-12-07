@@ -21,7 +21,7 @@ struct class_146545030 *class_146545030::vf0(uint64_t a2)
         v2 = 0;
         v3 = v1;
         for (;;) {
-            v4 = *(ptr_u *)(this->f0x180_64 + (v2 << 3));
+            v4 = ((struct s_143d469e0_33 *)(*(ptr_u *)(this->f0x180_64 + (v2 << 3))));
             if (v4 != NULL) {
                 do {
                     v5 = v4->f0x10_64;
@@ -30,7 +30,7 @@ struct class_146545030 *class_146545030::vf0(uint64_t a2)
                     if (v5 != 0) {
                         sub_144d9c130(v5);
                     }
-                    sub_144d9c130(v4, 40);
+                    ((void (*)(FD_ANYARGS))sub_144d9c130)(v4, 40);
                     v4 = v6;
                 } while (v4 != NULL);
                 v3 = this->f0x188_32;
@@ -54,7 +54,7 @@ struct class_146545030 *class_146545030::vf0(uint64_t a2)
         v10 = (uint64_t)v9 * 88;
         do {
             VCALL(v8, 33)(v8, 0);
-            v8 = v8 + 88;
+            v8 = ((char *)(v8)) + 88;
             v10 = v10 - 88;
         } while (v10 != 0);
         v8 = (void *)this->f0x28_64;
@@ -62,7 +62,7 @@ struct class_146545030 *class_146545030::vf0(uint64_t a2)
     }
     this->f0x24_32 = 0;
     if (v8 != NULL) {
-        sub_144d9c130(v8);
+        sub_144d9c130(((uint64_t)(v8)));
         a2 = (uint32_t)a2;
     }
     this->f0x20_32 = 0;
@@ -73,7 +73,7 @@ struct class_146545030 *class_146545030::vf0(uint64_t a2)
         v13 = (uint64_t)v12 * 88;
         do {
             VCALL(v11, 33)(v11, 0);
-            v11 = v11 + 88;
+            v11 = ((char *)(v11)) + 88;
             v13 = v13 - 88;
         } while (v13 != 0);
         v11 = (void *)this->f0x18_64;
@@ -81,7 +81,7 @@ struct class_146545030 *class_146545030::vf0(uint64_t a2)
     }
     this->f0x14_32 = 0;
     if (v11 != NULL) {
-        sub_144d9c130(v11);
+        sub_144d9c130(((uint64_t)(v11)));
         a2 = (uint32_t)a2;
     }
     this->f0x10_32 = 0;
@@ -89,7 +89,7 @@ struct class_146545030 *class_146545030::vf0(uint64_t a2)
     if ((uint32_t)a2 == 0) {
         return this;
     }
-    v14 = *(ptr_u *)&g_1499ab300;
+    v14 = ((struct class_146628a10 *)(*(ptr_u *)&g_1499ab300));
     v15 = ((uint64_t)this - v14->f0x0_64) / v14->f0x8_32;
     v16 = (*(uint32_u *)(v14->f0x28_64 + ((uint64_t)v15 << 2)) & 0xfffe0000) | v15;
     v17 = v16 < 0xfffe0000 ? v16 + 0x20000 : (v15 & 0x1ffff) | 0x20000;

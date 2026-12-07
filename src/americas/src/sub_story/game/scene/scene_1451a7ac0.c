@@ -816,7 +816,7 @@ float sub_1451a8cd0(struct s_1451a8cd0_0 *a1, struct s_1451a8cd0_1 *a2, struct s
     uint128_t v2, v4, v6, v7, v8, v9, v10, v14, v15;
 
     v1 = a1->f0x3e8_f32;
-    sub_1451a8e80(  &v2);
+    ((uint64_t (*)(FD_ANYARGS))sub_1451a8e80)(  &v2);
     if (!(as_f32((uint32_t)v2) > v1) || a1->f0x3ba_8 != 1) {
         return 0.0f;
     }
@@ -836,7 +836,7 @@ float sub_1451a8cd0(struct s_1451a8cd0_0 *a1, struct s_1451a8cd0_1 *a2, struct s
     v12 = f32_max_x86(v11 * a1->f0x350_f32, 0.1f);
     v13 = a3->f0x8_f32 + -1.0f + v12;
     v14 = v_select32x4(insert128(0x3a83126f, (uint32_t)-(int32_t)(0.001f < v12), 0, 32), (uint128_t)as_u32(v13 / v12), (uint128_t)as_u32(v13));
-    sub_144de4b40(v7, v4, __noarg, v13,   &v15);
+    ((void (*)(FD_ANYARGS))sub_144de4b40)(v7, v4, __noarg, v13,   &v15);
     v16 = as_f32((uint32_t)v15) - v5;
     if (v16 > 0.0f) {
         v17 = (v16 - a1->f0x800_f32) / f32_max_x86(0.01f, a1->f0x804_f32);

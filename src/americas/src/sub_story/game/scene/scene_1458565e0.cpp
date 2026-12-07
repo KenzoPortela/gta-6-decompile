@@ -23,6 +23,6 @@ struct class_1464cc8c0 *sub_1458565e0(uint64_t a1, struct s_141a289f0_2 *a2, str
 struct class_1464cc8c0 *class_1464cc8c0::ctor(struct s_1400beae0_2 *a2, struct s_1404e9720_34 *a3)
 {
     ((struct class_1464cb930 *)((struct class_1464cb930 *)this))->ctor(0xb001e5ed, a2, a3);
-    this->vt = (void *)&g_1464cc8c0;
+    this->vt = ((struct class_1464cc8c0_vtbl *)((void *)&g_1464cc8c0));
     return this;
 }

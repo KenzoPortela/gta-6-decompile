@@ -8,8 +8,8 @@
 uint64_t class_14670c370::vf44()
 {
     if (*(uint64_u *)(this->f0x8_64 + 56) == 0) {
-        return sub_140249fd0(this, 1);
+        return sub_140249fd0(((struct class_146707380 *)(this)), 1);
     }
     this->f0x80_8 = this->f0x80_8 | 8;
-    return sub_140c92be0(this, 1);
+    return sub_140c92be0(((struct class_146707380 *)(this)), 1);
 }

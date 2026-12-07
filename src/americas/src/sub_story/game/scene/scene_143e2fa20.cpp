@@ -18,7 +18,7 @@ struct class_146559600 *class_146559600::vf3()
     if (v1 == NULL) {
         return v1;
     }
-    v1->vt = (void *)&g_146559600;
+    v1->vt = ((struct class_146559600_vtbl *)((void *)&g_146559600));
     v1->f0x8_64 = 0;
     v1->f0x10_32 = 0;
     v2 = this->f0x10_16;
@@ -35,7 +35,7 @@ struct class_146559600 *class_146559600::vf3()
         v10 = 0;
         v11 = 0;
         do {
-            v12 = v3 + v10;
+            v12 = ((char *)(v3)) + v10;
             v10 = v10 + 32;
             v13 = v_shuffle64x4(zext256_64(v11), zext256_64(v11), 0, 0, 0, 0);
             v14 = concat256_128(v_truncsats32to16x8(v_eq64x4(concat256_128(v_shuffle64x2((uint128_t)((uint64_t)v12 + 24), (uint128_t)((uint64_t)v12 + 28), 0, 2), v_shuffle64x2((uint128_t)((uint64_t)v12 + 16), (uint128_t)((uint64_t)v12 + 20), 0, 2)), v256(0, 0, 0, 0))), v_truncsats32to16x8(v_eq64x4(concat256_128(v_shuffle64x2((uint128_t)((uint64_t)v12 + 8), (uint128_t)((uint64_t)v12 + 12), 0, 2), v_shuffle64x2((uint128_t)(uint64_t)v12, (uint128_t)((uint64_t)v12 + 4), 0, 2)), v256(0, 0, 0, 0))));
@@ -52,7 +52,7 @@ struct class_146559600 *class_146559600::vf3()
         v21 = (void *)this->f0x8_64;
         v22 = 0;
         do {
-            *(uint32_u *)(v3 + v22) = *(uint32_u *)(v21 + v22);
+            *(uint32_u *)(((char *)(v3)) + v22) = *(uint32_u *)(((char *)(v21)) + v22);
             v22 = v22 + 4;
         } while (v20 != v22);
     }
@@ -77,12 +77,12 @@ struct class_146559600 *class_146559600::vf3()
         v29 = (void *)this->f0x18_64;
         v30 = 0;
         do {
-            *(uint64_u *)(v25 + v30) = *(uint64_u *)(v29 + v30);
+            *(uint64_u *)(v25 + v30) = *(uint64_u *)(((char *)(v29)) + v30);
             v30 = v30 + 8;
         } while (v28 != v30);
     }
-    v31 = *(uint128_u *)((void *)this + 40);
-    *(uint128_u *)((void *)v1 + 52) = *(uint128_u *)((void *)this + 52);
-    *(uint128_u *)((void *)v1 + 40) = v31;
+    v31 = *(uint128_u *)(((char *)((void *)this)) + 40);
+    *(uint128_u *)(((char *)((void *)v1)) + 52) = *(uint128_u *)(((char *)((void *)this)) + 52);
+    *(uint128_u *)(((char *)((void *)v1)) + 40) = v31;
     return v1;
 }

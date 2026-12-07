@@ -20,7 +20,7 @@ void sub_145821fd0(struct class_1465a8b10 *a1)
         v5 = v4 + 1;
         a1->f0xc4_32 = v5;
         *(uint16_u *)((void *)a1 + ((uint64_t)v4 << 1) + 200) = v2->f0x13a_16;
-        *(uint16_u *)(sub_145822050(*(uint64_u *)v1, (uint8_t)v5)   + 318) = 6;
+        *(uint16_u *)(((void * (*)(FD_ANYARGS))sub_145822050)(*(uint64_u *)v1, (uint8_t)v5)   + 318) = 6;
     }
     return;
 }

@@ -18,7 +18,7 @@ void sub_1443b9360(struct class_146412310 *a1, struct s_141263ce0_1 *a2)
     if (v1 != NULL) {
         ((struct class_14641c458 *)((struct class_14641c458 *)local_380))->ctor_3();
         ((struct class_14641c458 *)(local_380))->sub_141263ce0(a2);
-        sub_14020d670(a1, sub_1411e4b80(v1, (void *)a1 + 312, local_380, 0), 0);
+        sub_14020d670(((struct class_1463ca1c0 *)(a1)), ((struct class_1463ca1c0 *)(sub_1411e4b80(v1, ((struct class_1461bf888 *)(((char *)((void *)a1)) + 312)), ((struct class_14641c458 *)(local_380)), 0))), 0);
         ((struct class_14641c458 *)((struct class_14641c458 *)local_380))->dtor();
     }
     return;

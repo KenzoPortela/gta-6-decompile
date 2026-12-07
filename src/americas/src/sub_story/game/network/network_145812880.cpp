@@ -16,7 +16,7 @@ struct class_1466413e0 *sub_145812880(struct s_145812880_0 *a1)
         ((struct class_1466413e0 *)(v1))->ctor();
     }
     VCALL(a1, 3)(a1, &local_28);
-    *(uint128_t *)((void *)v1 + 32) = local_28;
+    *(uint128_t *)(((char *)((void *)v1)) + 32) = local_28;
     v1->f0x8_32 = a1->f0x8_32;
     return v1;
 }

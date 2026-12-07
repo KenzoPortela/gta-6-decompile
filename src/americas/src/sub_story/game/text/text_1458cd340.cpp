@@ -14,13 +14,13 @@ void sub_1458cd340(uint64_t a1, struct class_1463ea1e0 *a2)
 
 struct class_1463ea1e0 *class_1463ea1e0::ctor()
 {
-    this->vt = (void *)&g_1463ea1e0;
+    this->vt = ((struct class_1463ea1e0_vtbl *)((void *)&g_1463ea1e0));
     this->f0x8_32 = 0;
-    sub_1458cd3c0((void *)this + 12);
-    sub_1458cd3c0((void *)this + 112);
-    sub_1458cd3c0((void *)this + 212);
-    sub_1458cd3c0((void *)this + 312);
-    sub_1458cd3c0((void *)this + 412);
-    sub_1458cd3c0((void *)this + 512);
+    sub_1458cd3c0(((struct s_140007de0_32 *)(((char *)((void *)this)) + 12)));
+    sub_1458cd3c0(((struct s_140007de0_32 *)(((char *)((void *)this)) + 112)));
+    sub_1458cd3c0(((struct s_140007de0_32 *)(((char *)((void *)this)) + 212)));
+    sub_1458cd3c0(((struct s_140007de0_32 *)(((char *)((void *)this)) + 312)));
+    sub_1458cd3c0(((struct s_140007de0_32 *)(((char *)((void *)this)) + 412)));
+    sub_1458cd3c0(((struct s_140007de0_32 *)(((char *)((void *)this)) + 512)));
     return this;
 }

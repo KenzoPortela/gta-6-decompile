@@ -8,7 +8,7 @@ uint64_t class_146188990::vf2()
 {
     uint64_t v1;
 
-    if ((uint8_t)sub_140299090(this->f0x8_64) == 0) {
+    if ((uint8_t)sub_140299090(((void *)(this->f0x8_64))) == 0) {
         v1 = 0;
     } else {
         v1 = this->f0x10_64;

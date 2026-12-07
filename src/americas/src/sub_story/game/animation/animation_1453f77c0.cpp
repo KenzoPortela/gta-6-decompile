@@ -18,8 +18,8 @@ struct class_1461d1378 *class_1461d1378::ctor(void *a2, struct s_140040120_33 *a
 
     this->f0x8_64 = (uint64_t)a2;
     this->f0x10_64 = (uint64_t)a3;
-    this->vt = (void *)&g_1461d1378;
-    *(uint128_u *)((void *)this + 24) = 0;
+    this->vt = ((struct class_1461d1378_vtbl *)((void *)&g_1461d1378));
+    *(uint128_u *)(((char *)((void *)this)) + 24) = 0;
     this->f0x28_32 = a4;
     this->f0x2c_16 = 0;
     this->f0x30_64 = 0;
@@ -72,7 +72,7 @@ struct class_1461d1378 *class_1461d1378::ctor(void *a2, struct s_140040120_33 *a
             *(uint32_u *)(extract64_256(v13, 192) + 4) = 0xfffffff;
         }
         v8 = v8 + 8;
-        v9 = v9 + 64;
+        v9 = ((char *)(v9)) + 64;
     } while (v6 != v8);
     v20 = this->f0x3a_16;
     if (v20 != 0) {
@@ -80,7 +80,7 @@ struct class_1461d1378 *class_1461d1378::ctor(void *a2, struct s_140040120_33 *a
         v22 = (uint32_t)v20 << 3;
         for (;;) {
             sub_144fefc30(v21);
-            v21 = v21 + 8;
+            v21 = ((char *)(v21)) + 8;
             v23 = v22 - 8;
             if (v22 == 8) break;
             v22 = v23;
@@ -94,14 +94,14 @@ struct class_1461d1378 *class_1461d1378::ctor(void *a2, struct s_140040120_33 *a
         if (*(uint8_t *)(a3->f0x0_64 + v24) != 0) goto continue_b24;
         v26 = this->f0x38_16;
         if (v26 == this->f0x3a_16) {
-            sub_145eaf6a0((void *)this + 48, (uint64_t)v26 + 16, v26);
+            sub_145eaf6a0(((struct s_140145b90_0 *)(((char *)((void *)this)) + 48)), (uint64_t)v26 + 16, v26);
             v27 = this->f0x38_16;
             v2 = (void *)this->f0x30_64;
         } else {
             v27 = v26;
         }
         this->f0x38_16 = v27 + 1;
-        *(uint32_u *)(v2 + ((uint64_t)(uint16_t)v27 << 3)) = v25;
+        *(uint32_u *)(((char *)(v2)) + ((uint64_t)(uint16_t)v27 << 3)) = v25;
     continue_b24:
         v25 = v25 + 1;
         v24 = v24 + 16;

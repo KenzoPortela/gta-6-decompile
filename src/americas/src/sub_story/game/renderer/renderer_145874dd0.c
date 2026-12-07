@@ -68,7 +68,7 @@ void sub_145874dd0(void)
     v1 = (struct s_145874dd0_32 *)sub_141adcc20("water_shading", 0);
     *(ptr_u *)&g_147b9a1a8 = v1;
     *(uint8_t *)&g_147b9a1b0 = (uint8_t)sub_144f28cd0(v1->f0xc80_64, v1->f0xcf8_16, 0x529d5a88);
-    *(uint16_u *)&g_147b9a1b2 = (uint16_t)sub_1408e8930(0xadd67b41, 1, 136);
+    *(uint16_u *)&g_147b9a1b2 = (uint16_t)((int32_t (*)(FD_ANYARGS))sub_1408e8930)(0xadd67b41, 1, 136);
     *(uint16_u *)&g_147b9a1b4 = (uint16_t)sub_1408e8930(0x579b4ecc, 1);
     *(uint16_u *)&g_147b9a1b6 = (uint16_t)sub_1408e8930(0x41692268, 1);
     *(uint16_u *)&g_147b9a1b8 = (uint16_t)sub_1408e8930(0x7ab61501, 1);

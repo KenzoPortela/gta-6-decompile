@@ -117,7 +117,7 @@ void sub_1443be780(struct s_1443be780_0 *a1, struct s_1443be780_1 *a2)
         v4 = 0;
         v5 = 0;
     } else {
-        v6 = sub_144f3a1d0(a2->f0x9c_32, 120);
+        v6 = ((void * (*)(FD_ANYARGS))sub_144f3a1d0)(a2->f0x9c_32, 120);
         if (v6 == 0) {
             v4 = 0x3f666666;
             v5 = 0x3f666666;

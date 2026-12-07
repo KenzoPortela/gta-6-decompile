@@ -127,7 +127,7 @@ uint128_t sub_144fbda00(uint64_t a1, struct s_144e258f0_0 *a2, struct s_144fbda0
         v64 = f32_max_x86(as_f32((uint32_t)v63), v62);
         v65 = insert128(v63, as_u32(v64), 0, 32);
         if (1e-6f >= v64) {
-            sub_144ed97a0(insert128(v65, a3->f0x7a_16, 0, 16),   &v66);
+            ((int16_t (*)(FD_ANYARGS))sub_144ed97a0)(insert128(v65, a3->f0x7a_16, 0, 16),   &v66);
             v67 = 3.1415927f - as_f32((uint32_t)v66);
             v68 = insert128(0x40490fdb, as_u32(v67), 0, 32) ^ u128(0x8000000080000000, 0x8000000080000000);
             v69 = f32_max_x86(as_f32((uint32_t)v68), v67);
@@ -135,7 +135,7 @@ uint128_t sub_144fbda00(uint64_t a1, struct s_144e258f0_0 *a2, struct s_144fbda0
             if (1e-6f >= v69) {
                 return v3;
             }
-            sub_144ed97a0(insert128(v70, a3->f0x7c_16, 0, 16),   &v71);
+            ((int16_t (*)(FD_ANYARGS))sub_144ed97a0)(insert128(v70, a3->f0x7c_16, 0, 16),   &v71);
             v72 = as_f32((uint32_t)v71) + -3.1415927f;
             if (1e-6f >= f32_max_x86(as_f32((uint32_t)(insert128(v71, as_u32(v72), 0, 32) ^ u128(0x8000000080000000, 0x8000000080000000))), v72)) {
                 return v61;

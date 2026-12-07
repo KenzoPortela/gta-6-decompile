@@ -12,5 +12,5 @@ uint64_t sub_145591150(void *a1, void *a2, struct s_144da75c0_2 *a3)
     if (v1 != (uint64_t)sub_144da75c0) {
         return ((fn_t)v1)(a1, a2, a3, sub_144da75c0);
     }
-    return sub_144da75c0(a1, a2, a3, 192);
+    return ((uint64_t (*)(FD_ANYARGS))sub_144da75c0)(a1, a2, a3, 192);
 }

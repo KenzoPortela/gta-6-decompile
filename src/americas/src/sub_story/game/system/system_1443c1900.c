@@ -84,7 +84,7 @@ L_b1:
     if (v7 == NULL) {
         return 0x7f7fffff;
     }
-    v8 = (struct s_1443c1900_33 *)sub_1406c11e0(v7, 0);
+    v8 = (struct s_1443c1900_33 *)((uint64_t (*)(FD_ANYARGS))sub_1406c11e0)(v7, 0);
     if (v8 == NULL) {
         return 0x7f7fffff;
     }

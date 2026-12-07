@@ -205,7 +205,7 @@ float sub_1456ccdd0(struct s_1456ccdd0_0 *a1, struct s_1456ccdd0_1 *a2, struct s
     do {
         if (v80 == v89) goto continue_b17;
         v91 = v76 + v89;
-        sub_140600b40(a3, v91,   &v92);
+        ((void (*)(FD_ANYARGS))sub_140600b40)(a3, v91,   &v92);
         if ((uint32_t)v92 != 0) goto continue_b17;
         v93 = *(uint64_u *)(v91 + 32);
         v94 = v_shuffle32x4((uint128_t)as_u32(v90), (uint128_t)as_u32(v90), 0, 0, 0, 0);

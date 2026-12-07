@@ -171,7 +171,7 @@ int32_t class_146326e20__vf6(struct class_146326e20 *self, struct s_1450595d0_1 
                 return (uint32_t)v13;
             }
         } else {
-            class_1465368d0__vf13((struct class_1465368d0 *)v14, &local_68, &local_58,   &v16);
+            ((int8_t (*)(FD_ANYARGS))class_1465368d0__vf13)((struct class_1465368d0 *)v14, &local_68, &local_58,   &v16);
         }
         v17 = v_fsub32x4(local_68, local_58);
         v18 = v_fmul32x4(v17, v17);

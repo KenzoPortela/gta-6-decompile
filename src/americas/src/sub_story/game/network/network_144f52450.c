@@ -12,5 +12,5 @@ uint64_t sub_144f52450(uint32_t a1)
         return sub_144f52490(v1);
     }
     v2 = ((uint8_t)a1 & 8) == 0 ? v1 : 16;
-    return sub_144f52490(((uint8_t)a1 & 0x10) == 0 ? v2 : 2, (uint8_t)v2);
+    return ((void * (*)(FD_ANYARGS))sub_144f52490)(((uint8_t)a1 & 0x10) == 0 ? v2 : 2, (uint8_t)v2);
 }

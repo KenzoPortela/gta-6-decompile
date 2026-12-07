@@ -115,7 +115,7 @@ void sub_143c36d50(struct s_143c36d50_0 *a1, uint32_t a2, void *a3, void *a4, ui
             v20 = *(uint32_u *)&local_e8[24];
             v21 = v_fmuladd32x4(v_shuffle32x4(v20, v20, 0, 0, 0, 0), *(uint128_u *)((void *)v3 + 96), v_fmuladd32x4(v_shuffle32x4(v19, v19, 0, 0, 0, 0), *(uint128_u *)((void *)v3 + 80), v_fmul32x4(v_shuffle32x4(v18, v18, 0, 0, 0, 0), *(uint128_u *)((void *)v3 + 64))));
         } else {
-            sub_144dd13d0(v5->f0x8_64,   &v22);
+            ((struct s_144dd13d0_16 * (*)(FD_ANYARGS))sub_144dd13d0)(v5->f0x8_64,   &v22);
             v23 = (uint32_t)v22;
             v21 = v_shuffle32x4(v23, v23, 0, 0, 0, 0);
         }

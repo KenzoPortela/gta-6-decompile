@@ -15,14 +15,14 @@ int8_t class_146614bd0::vf4(struct s_14004dc20_0 *a2)
     int32_t v3;
     uint32_t v4;
 
-    v1 = sub_144e6ea00(a2, this->f0x10_32);
+    v1 = ((uint64_t)(sub_144e6ea00(a2, this->f0x10_32)));
     if (v1 == 0) {
         return 0;
     }
-    if (sub_1451ccaf0(v1) == 0) {
+    if (sub_1451ccaf0(((void *)(v1))) == 0) {
         return 0;
     }
-    v2 = *(ptr_u *)&g_14a94b7a8;
+    v2 = ((struct s_1402a36a0_32 *)(*(ptr_u *)&g_14a94b7a8));
     if (v2 != NULL) {
         v3 = v2->f0x194_32;
         if (v3 > 1) {

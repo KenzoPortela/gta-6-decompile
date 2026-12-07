@@ -15,7 +15,7 @@ uint64_t sub_1444ffba0(struct s_1444ffba0_0 *a1)
         *(uint64_u *)a1->f0x0_64 = 0x78981250a8645f75;
     }
     sub_140004b40(&g_14aad44e0);
-    sub_144516f10(*(uint32_u *)a1->f0x0_64,   &v1);
+    ((void (*)(FD_ANYARGS))sub_144516f10)(*(uint32_u *)a1->f0x0_64,   &v1);
     *(uint64_u *)a1->f0x8_64 = 0;
     *(uint32_u *)a1->f0x8_64 = v1;
     return sub_144d9dab0(&g_14aad44e0);

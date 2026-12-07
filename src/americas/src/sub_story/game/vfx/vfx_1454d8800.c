@@ -354,7 +354,7 @@ void sub_1454d8800(struct s_1454d8800_0 *a1)
                                 v114 = v105 + 8;
                                 v115 = v109 + v112 * 24;
                                 *(uint32_u *)(v115 + 16) = v113;
-                                sub_140f5e5a0(v115 + 24, v114, (uint8_t)v113);
+                                ((struct s_140f5e5a0_0 * (*)(FD_ANYARGS))sub_140f5e5a0)(v115 + 24, v114, (uint8_t)v113);
                                 *(uint8_t *)v103 = 128;
                                 sub_14019a120(v114);
                             continue_b44:
@@ -398,7 +398,7 @@ void sub_1454d8800(struct s_1454d8800_0 *a1)
                 v121 = *(uint32_u *)v38;
                 v122 = (uint64_t)(v83 >> 4) * 400 + local_a0 + (uint64_t)(v83 & 0xf) * 24;
                 *(uint32_u *)(v122 + 16) = v121;
-                sub_140438820(v122 + 24, (uint8_t)v121);
+                ((void * (*)(FD_ANYARGS))sub_140438820)(v122 + 24, (uint8_t)v121);
             } else {
                 v83 = v51;
             }

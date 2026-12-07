@@ -14,8 +14,8 @@ struct class_146705a30 *sub_144c678b0(uint64_t a1)
 
     v1 = (struct class_146705a30 *)sub_144f97130(464);
     ((struct class_146712b10 *)((struct class_146712b10 *)v1))->ctor(a1);
-    v1->vt = (void *)&g_146705a30;
-    *(uint128_u *)((void *)v1 + 344) = 0;
+    v1->vt = ((struct class_146705a30_vtbl *)((void *)&g_146705a30));
+    *(uint128_u *)(((char *)((void *)v1)) + 344) = 0;
     v1->f0x168_64 = 0;
     v1->f0x170_64 = (uint64_t)&g_146688308;
     v1->f0x178_64 = 0;

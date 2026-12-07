@@ -26,13 +26,13 @@ struct s_144391850_0 *sub_144391850(struct s_144391850_0 *a1, void *a2, struct s
 
     v1 = (struct s_144391850_32 *)sub_14074daa0(a3, 0x45f90aaf);
     v2 = *(uint32_u *)a2;
-    sub_144fc2180(0, "GoalRotationOffsetsKeyedArray",   &v3);
+    ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, "GoalRotationOffsetsKeyedArray",   &v3);
     sub_144debac0(&local_48, sub_14074daa0(a3, (uint32_t)v3));
     v4 = (struct s_144d9e2f0_0 *)sub_144f99560(local_48);
     if (v4 != NULL) {
         sub_1453c8340(local_40, "%s%d", "GoalRotationOffsetsKeyedArray", v2);
         v5 = *(uint64_u *)local_40;
-        sub_144fc2180(0, *(int8_t *)&local_40[15] < 0 ? (uint64_t)local_40 : (v5 != 0 ? v5 : (uint64_t)&g_14678d1bb),   &v6);
+        ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, *(int8_t *)&local_40[15] < 0 ? (uint64_t)local_40 : (v5 != 0 ? v5 : (uint64_t)&g_14678d1bb),   &v6);
         v7 = (struct s_144391850_32 *)sub_144d9e2f0(v4, (uint32_t)v6);
         sub_1403c9020(local_40);
     } else {

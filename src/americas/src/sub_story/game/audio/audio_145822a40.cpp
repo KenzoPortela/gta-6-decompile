@@ -16,6 +16,6 @@ int8_t sub_145822a60(struct class_1463943d0 *a1)
 {
     uint64_t v1;
 
-    v1 = sub_140129260(a1->f0x50_64);
-    return (a1->f0x178_64 != 0) & (*(uint128_u *)((void *)a1 + 360) == *(uint128_u *)v1);
+    v1 = sub_140129260(((void *)(a1->f0x50_64)));
+    return (a1->f0x178_64 != 0) & (*(uint128_u *)(((char *)((void *)a1)) + 360) == *(uint128_u *)v1);
 }

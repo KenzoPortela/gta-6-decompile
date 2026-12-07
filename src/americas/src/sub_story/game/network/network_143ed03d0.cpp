@@ -11,7 +11,7 @@ void class_14655f3e0::dtor()
     uint64_t v2, v5;
     void *v4;
 
-    this->vt = (void *)&g_14655f3e0;
+    this->vt = ((struct class_14655f3e0_vtbl *)((void *)&g_14655f3e0));
     v1 = this->f0xc_32;
     if (v1 != 0) {
         v2 = 0;

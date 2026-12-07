@@ -37,7 +37,7 @@ __regs_t sub_144f9f080(struct s_144f9f080_0 *a1, void *a2, uint128_t a3, struct 
             }
         }
     }
-    v3 = sub_144f9f1d0(a1, a4,   &v4);
+    v3 = ((int32_t (*)(FD_ANYARGS))sub_144f9f1d0)(a1, a4,   &v4);
     if ((uint8_t)v3 != 0) {
         sub_144e99350(a1, &local_58);
         v5 = v_fsub32x4(local_58, *(uint128_u *)a2);

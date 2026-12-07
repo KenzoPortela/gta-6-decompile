@@ -105,7 +105,7 @@ void sub_1456fce10(struct s_1456fce10_0 *a1)
     if (v1 != 0) {
         sub_144d9c130(v1);
     }
-    sub_144d9c130(a1, 112); return;
+    ((void (*)(FD_ANYARGS))sub_144d9c130)(a1, 112); return;
 }
 
 void *sub_1456fce50(struct s_1456fce50_0 *a1, void *a2)

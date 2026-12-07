@@ -55,25 +55,25 @@ void class_146535930::vf84(uint32_t a2, uint16_t a3, void *a4, uint64_t a5, uint
     if (v5 != NULL) {
         v6 = (struct s_1402c4ea0_0 *)v3->f0x38_64;
         if ((void *)v6 == this) {
-            v7 = sub_1402c4ea0(v6,   &v8);
+            v7 = ((uint64_t (*)(FD_ANYARGS))sub_1402c4ea0)(v6,   &v8);
             if (v7 == (uint64_t)this) {
                 v9 = (void *)v5->f0xc0_64;
                 if (v9 != NULL) {
                     v10 = insert128(v8, as_u32((float)(int32_t)((uint32_t)(uint8_t)a3 + 1) / (float)(int32_t)(uint32_t)(uint8_t)(a3 >> 8)), 0, 32);
                     __unknown("unlifted vcvtps2ph",   -1.0f,   &v11);
                     v12 = (uint32_t)(uint16_t)v11 | 0x10000;
-                    sub_14026db50(local_f8, this, v12);
-                    sub_14026e160(local_68, this, v12);
-                    v13 = (void *)this + 80;
+                    sub_14026db50(local_f8, ((struct s_14002cd70_0 *)(this)), v12);
+                    sub_14026e160(local_68, ((struct s_14002cd70_0 *)(this)), v12);
+                    v13 = ((char *)((void *)this)) + 80;
                     v14 = *(v256_u *)v13;
-                    v15 = (void *)this + 96;
+                    v15 = ((char *)((void *)this)) + 96;
                     *(v256_u *)&local_a8[16] = *(v256_u *)v15;
                     *(v256_u *)local_a8 = v14;
-                    v16 = (void *)this + 128;
+                    v16 = ((char *)((void *)this)) + 128;
                     v17 = *(uint128_t *)v16;
                     v18 = v_sitof32x4(v_ashr32x4(v_shuffle16x8(v17, v17, 4, 12, 5, 13, 6, 14, 7, 15), 16));
                     *(uint128_t *)&local_a8[48] = v_fmuladd32x4(v_shuffle64x2(v18, v18, 1, 3), 0x4200000042000000, v17);
-                    sub_144e43930(this, &local_100);
+                    sub_144e43930(((struct s_14002cd70_0 *)(this)), ((struct s_14016a100_0 *)(&local_100)));
                     v19 = (void *)this->f0x20_64;
                     if (v19 == NULL) {
                         v20 = *(v256_u *)v13;
@@ -98,10 +98,10 @@ void class_146535930::vf84(uint32_t a2, uint16_t a3, void *a4, uint64_t a5, uint
     if ((uint8_t)sub_144ed9fc0(v23) == 0) {
         sub_145134930(v1, 0, 1); return;
     }
-    if ((*(uint32_u *)(sub_1450f21c0(v23) + 1196) & 0xf) == 6) {
+    if ((*(uint32_u *)(((char *)(sub_1450f21c0(v23))) + 1196) & 0xf) == 6) {
         if ((uint8_t)sub_14501ce00(v23) != 0) {
             if ((*(uint8_t *)(sub_144dd1230(v23) + 16) & 1) != 0) {
-                sub_140270e30(v23, this, &local_104, *(uint32_u *)a4, v1);
+                sub_140270e30(v23, this, ((uint64_t)(&local_104)), *(uint32_u *)a4, ((uint64_t)(v1)));
             }
         }
     }

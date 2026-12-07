@@ -28,7 +28,7 @@ int8_t class_1466102b0::vf4(struct s_14002fbc0_0 *a2)
     } else {
         v4 = v_fmul32x4(v_sitof32x4((uint128_t)*(uint64_u *)&g_14ab5cdd4), 0x3991a2b43c888889);
         v5 = as_f32((uint32_t)v4) + (float)v2 + as_f32((uint32_t)v_shuffle32x4(v4, v4, 1, 1, 3, 3));
-        v6 = (uint32_t)*(uint16_u *)(sub_144e6ea00(a2, 0) + 248) + 123;
+        v6 = (uint32_t)*(uint16_u *)(((char *)(sub_144e6ea00(((struct s_14004dc20_0 *)(a2)), 0))) + 248) + 123;
         sub_144e523e0(&local_30, v6);
         v7 = local_30;
         v8 = f32_fma((float)(int32_t)(((uint32_t)(v7 >> 32) + (uint32_t)v7 * 0x5cfaa7) & 0x7fffff), *(float_u *)&g_149dc5cbc * -1.1920929e-7f, v5);

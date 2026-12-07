@@ -13,7 +13,7 @@ uint64_t class_1467105a0::vf42(struct s_14012e780_1 *a2, uint32_t a3)
     struct s_144c7b4d0_32 *v2;
     uint64_t local_28;
 
-    v1 = sub_145227d00((void *)this + 80, &local_28);
+    v1 = sub_145227d00(((struct s_1403805c0_0 *)(((char *)((void *)this)) + 80)), &local_28);
     v2 = (struct s_144c7b4d0_32 *)local_28;
     if (v2 == NULL) {
         return v1;
@@ -21,7 +21,7 @@ uint64_t class_1467105a0::vf42(struct s_14012e780_1 *a2, uint32_t a3)
     if (a2->f0x50_8 != 1) {
         v1 = 3;
     } else {
-        v1 = (uint64_t)(uint8_t)sub_1450fcb50(v2) * 3;
+        v1 = (uint64_t)(uint8_t)sub_1450fcb50(((struct s_14023dde0_0 *)(v2))) * 3;
     }
     if ((uint32_t)v1 == a3) {
         v1 = this->f0x8_64 + 56;

@@ -11,14 +11,14 @@ struct class_1466a1f50 *class_1466a1f50::vf2()
     v256_t v3, v4;
 
     v1 = (struct class_1466a1f50 *)sub_144f97130(112);
-    v1->vt = (void *)&g_1466a1f50;
+    v1->vt = ((struct class_1466a1f50_vtbl *)((void *)&g_1466a1f50));
     v2 = this->f0xd_64;
     v1->f0x8_64 = this->f0x8_64;
     v1->f0xd_64 = v2;
-    v3 = *(v256_u *)((void *)this + 24);
-    v4 = *(v256_u *)((void *)this + 76);
-    *(v256_u *)((void *)v1 + 56) = *(v256_u *)((void *)this + 56);
-    *(v256_u *)((void *)v1 + 24) = v3;
-    *(v256_u *)((void *)v1 + 76) = v4;
+    v3 = *(v256_u *)(((char *)((void *)this)) + 24);
+    v4 = *(v256_u *)(((char *)((void *)this)) + 76);
+    *(v256_u *)(((char *)((void *)v1)) + 56) = *(v256_u *)(((char *)((void *)this)) + 56);
+    *(v256_u *)(((char *)((void *)v1)) + 24) = v3;
+    *(v256_u *)(((char *)((void *)v1)) + 76) = v4;
     return v1;
 }

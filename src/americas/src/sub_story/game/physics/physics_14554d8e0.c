@@ -114,7 +114,7 @@ void sub_14554d8e0(struct s_14554d8e0_0 *a1)
                 v24 = v22->f0xc_32;
                 v25 = v_fsub32x4(local_68, v_shuffle32x4(v_shuffle32x4(insert128(v24, v23, 64, 64), (uint128_t)v23, 0, 2, 5, 7), v24, 0, 1, 2, 4));
                 v26 = v_fmul32x4(v25, v25);
-                sub_14094fdc0(v22->f0x0_32,   &v27);
+                ((void (*)(FD_ANYARGS))sub_14094fdc0)(v22->f0x0_32,   &v27);
                 if (as_f32((uint32_t)v27) * as_f32((uint32_t)v27) > as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v26, v26, 0, 2, 4, 6), v_shuffle32x4(v26, v26, 1, 3, 5, 7)))) {
                     return;
                 }

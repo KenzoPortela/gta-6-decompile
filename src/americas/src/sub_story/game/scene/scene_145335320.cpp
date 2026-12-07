@@ -70,6 +70,6 @@ void sub_145335320(struct s_145335320_0 *a1, uint128_t a2, float a3, float a4, u
         v20 = (uint128_t)as_u32(v19);
     }
     a1->f0x3c_32 = v20;
-    sub_145199370(a1, (void *)a1 + 48, v20, v3, a4);
+    sub_145199370(a1, ((struct s_141f7fcf0_1 *)(((char *)((void *)a1)) + 48)), v20, v3, a4);
     return;
 }

@@ -18,9 +18,9 @@ uint64_t sub_144adb020(struct s_144adb020_0 *a1)
     v1 = (uint32_t)sub_1455d99a0();
     a1->f0x60a8_32 = v1;
     if (v1 > 511) {
-        return sub_144ed1420(a1);
+        return ((uint64_t (*)(FD_ANYARGS))sub_144ed1420)(a1);
     }
-    return sub_144adb280(g_14a924d98 + (uint64_t)v1 * 3);
+    return ((uint64_t (*)(FD_ANYARGS))sub_144adb280)(g_14a924d98 + (uint64_t)v1 * 3);
 }
 
 void sub_144adb070(struct s_144adb070_0 *a1, uint32_t a2, void *a3)

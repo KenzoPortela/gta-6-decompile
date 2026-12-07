@@ -34,20 +34,20 @@ void class_1466854c0::vf7()
                 if (((uint32_t)v1->f0x80_64 & 4) == 0) goto L_b2;
             }
             if ((v1->f0xb28_8 & 4) != 0) {
-                v3 = (void *)v1 + 2848;
+                v3 = ((char *)((void *)v1)) + 2848;
                 for (;;) {
-                    v4 = *(ptr_u *)v3;
+                    v4 = ((struct s_1400535c0_34 *)(*(ptr_u *)v3));
                     if (((uint32_t (*)(FD_ANYARGS))VCALL(v4, 1))(v4, v3)   != 2) {
-                        v3 = (void *)v4 + 8;
+                        v3 = ((char *)((void *)v4)) + 8;
                     } else {
                         break;
                     }
                 }
-                sub_143167e90(v4, this);
+                sub_143167e90(((struct s_1404da860_0 *)(v4)), this);
             }
         }
     } else {
-        sub_1451fca80(this, v1);
+        sub_1451fca80(this, ((struct s_140658030_1 *)(v1)));
     }
 L_b2:
     if ((this->f0x563_8 & 0xc) == 0) {
@@ -99,7 +99,7 @@ __regs_t class_1466851e0::vf7()
             ((struct class_146685d60 *)(this))->sub_140344d10(0);
         }
     }
-    v3 = (struct s_1451fcaf0_32 *)sub_145359720(this->f0x8_64, this->f0x48_64, 17);
+    v3 = (struct s_1451fcaf0_32 *)sub_145359720(((struct s_14023e560_33 *)(this->f0x8_64)), ((struct s_14023cbc0_0 *)(this->f0x48_64)), 17);
     if ((uint8_t)(uint64_t)v3 == 0) {
         return __regs(  (uint64_t)v3,   v1);
     }
@@ -109,7 +109,7 @@ __regs_t class_1466851e0::vf7()
         if (v3 != NULL) {
             v3 = (struct s_1451fcaf0_32 *)sub_1406663a0(v3->f0x9c_32);
             if (v3 != NULL) {
-                return __tailcall(sub_1437e2560(v3));
+                return __tailcall(sub_1437e2560(((struct s_1402f1a40_36 *)(v3))));
             }
         }
     }
@@ -141,7 +141,7 @@ int8_t class_146685d60::vf7(uint64_t x1)
         this->f0x175_8 = v3;
         return v3;
     }
-    v7 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v5 >> 17) & 0x1f) << 3));
+    v7 = ((struct s_14000b5b0_33 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v5 >> 17) & 0x1f) << 3))));
     if (v7 == NULL) {
         v3 = v2 & 0xfb;
         this->f0x175_8 = v3;
@@ -164,5 +164,5 @@ struct s_1400580f0_0 *class_146687200::vf7()
     if (v1 == NULL || (int8_t)v1->f0x4a_8 >= 0) {
         return v1;
     }
-    return this->vt->vf25(this);
+    return ((struct s_1400580f0_0 *)(this->vt->vf25(this)));
 }

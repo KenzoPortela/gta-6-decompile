@@ -8,7 +8,7 @@
 
 int8_t class_146504b60::vf3(struct s_14020bf50_33 *a2)
 {
-    return sub_145883ed0((void *)this + 8, a2);
+    return sub_145883ed0(((struct s_141af3820_0 *)(((char *)((void *)this)) + 8)), a2);
 }
 
 int8_t sub_145883ed0(struct s_145883ed0_0 *a1, struct s_145883ed0_1 *a2)
@@ -35,7 +35,7 @@ int8_t sub_145883ed0(struct s_145883ed0_0 *a1, struct s_145883ed0_1 *a2)
         do {
             v8 = v7 + 1;
             v9 = v6 + 4;
-            *(uint32_u *)(v4 + ((uint64_t)(uint16_t)v7 << 2)) = *(uint32_u *)(v3 + v6);
+            *(uint32_u *)(((char *)(v4)) + ((uint64_t)(uint16_t)v7 << 2)) = *(uint32_u *)(((char *)(v3)) + v6);
             v6 = v9;
             v7 = v8;
         } while (v5 != v6);
@@ -58,7 +58,7 @@ void sub_145883f40(struct s_145883f40_0 *a1, uint32_t a2, uint32_t a3)
     }
     memcpy(v2, v1, (uint64_t)a3 << 2);
     if (v1 != NULL) {
-        sub_144d9c130(v1);
+        sub_144d9c130(((uint64_t)(v1)));
     }
     a1->f0xa_16 = a2;
     a1->f0x0_64 = (uint64_t)v2;

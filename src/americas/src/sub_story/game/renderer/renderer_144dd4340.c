@@ -69,7 +69,7 @@ void sub_144dd4340(void *a1, struct s_144dd4340_1 *a2, uint32_t a3)
         v20 = (float)(int32_t)(uint32_t)a2->f0xe_8;
         *(uint32_u *)(v3 - 4) = (uint32_t)pshufb(v_ftosi_rtz32x4(v_fmin_x86_32x4(v_fmax_x86_32x4(v_fmuladd32x4(u128(0x437f0000437f0000, 0x437f0000437f0000), v_shuffle32x4(v_fmuladd32x4(v_sitof32x4(v_zext8to32x4(v19)), v_fmul32x4(v15, u128(0x3b8080813b808081, 0x3b8080813b808081)), *(uint128_u *)(g_148981fb0 + v11)), 0x3f800000, 0, 1, 2, 4), u128(0x3f0000003f000000, 0x3f0000003f000000)), 0), u128(0x437f0000437f0000, 0x437f0000437f0000))), 0x80080400) | (v18 & 0xff000000);
         __unknown("unlifted vcvtps2ph",   v_shuffle32x4(0, insert128(0x3b808081, as_u32(0.003921569f * v20 * v14 * *(float_u *)(v4->f0x20_64 + v17)), 0, 32), 4, 1, 2, 3),   &v21);
-        v22 = sub_144dd4820(0);
+        v22 = ((int8_t (*)(FD_ANYARGS))sub_144dd4820)(0);
         v23 = (uint64_t)v5 << 1;
         v24 = *(uint16_u *)(v4->f0x50_64 + v23);
         __unknown("unlifted vcvtph2ps",   v24,   &v25);
@@ -116,7 +116,7 @@ void sub_144dd4340(void *a1, struct s_144dd4340_1 *a2, uint32_t a3)
                         v42 = v29;
                         v43 = v30;
                     } else {
-                        sub_1435a5c50(  &v44);
+                        ((void (*)(FD_ANYARGS))sub_1435a5c50)(  &v44);
                         v41 = as_f32((uint32_t)v44);
                         v42 = 0;
                         v43 = 0x40400000;

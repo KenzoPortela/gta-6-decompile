@@ -55,7 +55,7 @@ int32_t sub_144edacc0(void)
             local_a8 = *(uint128_t *)&local_88[16];
             local_98 = v11;
             v12 = sub_144edafe0(&local_98, &local_a8);
-            sub_144edae80(v9,   &v13);
+            ((void (*)(FD_ANYARGS))sub_144edae80)(v9,   &v13);
             if (f32_lessgreater(as_f32((uint32_t)v13), 3.4028235e38f) || f32_unordered(as_f32((uint32_t)v13), 3.4028235e38f)) {
                 v13 = insert128(v13, as_u32(as_f32((uint32_t)v13) * as_f32((uint32_t)v13)), 0, 32);
             }

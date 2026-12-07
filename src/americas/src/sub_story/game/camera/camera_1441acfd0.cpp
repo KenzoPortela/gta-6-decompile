@@ -17,7 +17,7 @@ int8_t class_1465b2740::vf13(uint32_t a2)
     v2 = (void *)v1->f0x28_64;
     v3 = v1->f0x24_32;
     v4 = (uint64_t)v3 << 2;
-    v5 = v2 + v4;
+    v5 = ((char *)(v2)) + v4;
     if (v3 == 0) {
         return v2 != v5;
     }
@@ -25,7 +25,7 @@ int8_t class_1465b2740::vf13(uint32_t a2)
         if (*(uint32_u *)v2 == a2) {
             return v2 != v5;
         }
-        v2 = v2 + 4;
+        v2 = ((char *)(v2)) + 4;
         v4 = v4 - 4;
     } while (v4 != 0);
     return v5 != v5;

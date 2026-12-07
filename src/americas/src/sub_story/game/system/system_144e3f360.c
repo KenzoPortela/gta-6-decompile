@@ -65,7 +65,7 @@ void sub_144e3f3b0(struct s_144e3f3b0_0 *a1, struct s_144e3f3b0_1 *a2)
         v11 = atomic_add32((uint64_t)&v10->f0x20_32, 0xffffffff);
         if (v11 == 1) {
             sub_14521d280(v10);
-            sub_144d9c130(v10, 72);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v10, 72);
         }
     }
     if (a2 != NULL) {

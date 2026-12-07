@@ -11,7 +11,7 @@ int8_t class_146682388__vf1(struct class_146682388 *self, struct s_144da1580_1 *
     if (v1 != (uint64_t)class_146682388__vf0) {
         v2 = ((fn_t)v1)(self, a2, class_146682388__vf0);
     } else {
-        v2 = class_146682388__vf0(self, a2, 128);
+        v2 = ((int32_t (*)(FD_ANYARGS))class_146682388__vf0)(self, a2, 128);
     }
     return (uint8_t)v2 ^ 1;
 }

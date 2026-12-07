@@ -35,7 +35,7 @@ int8_t class_1465cb6c0::vf4(struct s_140a7ba40_1 *a2)
         v6 = this->f0x10_32;
         v7 = this->f0x14_32;
     }
-    v8 = sub_1412a94d0(v5, v6, v7, v4);
+    v8 = ((uint64_t)(sub_1412a94d0(v5, v6, v7, v4)));
     v9 = 1;
     return v9 & (uint8_t)(uint64_t)(uint32_t)v8;
 }

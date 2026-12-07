@@ -15,7 +15,7 @@ int32_t class_1466094d0::vf4(struct s_14004dc20_0 *a2)
 
     v1 = (struct s_144337380_0 *)sub_144e6ea00(a2, this->f0x10_32);
     if (v1 != NULL) {
-        sub_144337380(v1, 0,   &v2);
+        ((float (*)(FD_ANYARGS))sub_144337380)(v1, 0,   &v2);
         if (this->f0x14_f32 * 0.017453292f > as_f32((uint32_t)v2)) {
             return 0;
         }

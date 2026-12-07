@@ -208,7 +208,7 @@ uint64_t class_1465f5050__vf6(struct class_1465f5050 *self)
             v9 = *(ptr_u *)(v3 + 8);
             v10 = *(uint32_u *)(v9 + (v7 << 3) + 4);
             v11 = sub_144da9920(v8, v9, (uint32_t)v7);
-            sub_144eeebb0(v6, (uint32_t)v11, v10,   &v2);
+            ((uint128_t (*)(FD_ANYARGS))sub_144eeebb0)(v6, (uint32_t)v11, v10,   &v2);
             v8 = *(uint32_u *)v4;
             v7 = v7 + 1;
         } while (v7 < v8);

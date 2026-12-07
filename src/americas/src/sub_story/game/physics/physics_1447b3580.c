@@ -165,7 +165,7 @@ void sub_1447b3580(struct s_1447b3580_0 *a1, struct s_1447b3580_1 *a2, void *a3,
                     v89 = atomic_cas32((uint64_t)&a1->f0x50_32, 0, 0xffffffff);
                 } while (-v89 != 0);
             }
-            sub_1407d3ba0((void *)a1 + 80, 255);
+            ((void (*)(FD_ANYARGS))sub_1407d3ba0)((void *)a1 + 80, 255);
             v90 = atomic_add32((uint64_t)&a1->f0x50_32, 1);
             a1->f0xa8_64 = 0;
             v81 = a2->f0x38_32;

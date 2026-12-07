@@ -14,7 +14,7 @@ uint64_t sub_1451e6c50(uint64_t a1, uint64_t a2)
     bool v7, v11;
     uint32_t v8;
 
-    v1 = *(ptr_u *)&g_14a9ec948;
+    v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_14a9ec948));
     v2 = v1->f0x20_64;
     for (;;) {
         if ((uint32_t)v2 == 0x1fffe) {
@@ -30,7 +30,7 @@ uint64_t sub_1451e6c50(uint64_t a1, uint64_t a2)
             v9 = v1->f0x28_64 + v4;
             *(uint32_u *)v9 = *(uint32_u *)v9 | v1->f0x30_32;
             v10 = (void *)v1->f0x0_64;
-            v3 = v10 + v1->f0x8_32 * (uint32_t)v2;
+            v3 = ((char *)(v10)) + v1->f0x8_32 * (uint32_t)v2;
             v11 = v10 == NULL;
             if (v11 || v1->f0x18_64 == 0) {
                 if (v11) break;

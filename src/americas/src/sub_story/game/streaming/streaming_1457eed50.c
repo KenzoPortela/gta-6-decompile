@@ -13,7 +13,7 @@
 void sub_1457eed50(void *a1)
 {
     sub_141b37510(118, &g_1476462c8, 3);
-    sub_1457eed80(a1, 200); return;
+    ((void (*)(FD_ANYARGS))sub_1457eed80)(a1, 200); return;
 }
 
 void sub_1457eed80(void *a1)

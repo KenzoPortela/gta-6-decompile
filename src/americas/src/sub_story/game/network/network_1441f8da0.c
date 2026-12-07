@@ -5,7 +5,7 @@
 
 uint64_t sub_1441f8da0(uint32_t a1)
 {
-    return sub_1441f8dc0(sub_14510c780(), a1);
+    return ((uint64_t (*)(FD_ANYARGS))sub_1441f8dc0)(sub_14510c780(), a1);
 }
 
 void sub_1441f8dc0(struct s_1441f8dc0_0 *a1, uint32_t a2)

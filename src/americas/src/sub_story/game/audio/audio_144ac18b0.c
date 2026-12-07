@@ -77,7 +77,7 @@ void sub_144ac18b0(void *a1, struct s_144ac18b0_1 *a2, void *a3, uint8_t a4)
                             sub_145244870(local_f8, &local_98);
                             v10 = *(uint32_u *)&local_f8[16];
                             local_b8 = *(uint128_t *)local_f8;
-                            sub_144edcc50(&local_b8, v10, 1,   &v11);
+                            ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_b8, v10, 1,   &v11);
                             v3 = as_f32((uint32_t)v11);
                             goto L_b12;
                         }
@@ -88,7 +88,7 @@ void sub_144ac18b0(void *a1, struct s_144ac18b0_1 *a2, void *a3, uint8_t a4)
                 v13 = *(uint32_u *)&local_f8[4];
                 v14 = *(uint32_u *)&local_f8[8];
                 *(uint64_u *)local_108 = v_fmuladd32x4(v_shuffle32x4(v14, v14, 0, 0, 0, 0), *(uint128_u *)((void *)a2 + 96), v_fmuladd32x4(v_shuffle32x4(v13, v13, 0, 0, 0, 0), *(uint128_u *)((void *)a2 + 80), v_fmuladd32x4(v_shuffle32x4(v12, v12, 0, 0, 0, 0), *(uint128_u *)((void *)a2 + 64), (uint128_t)*(uint64_u *)local_108)));
-                sub_1431fdcc0(v6,   &v15);
+                ((uint64_t (*)(FD_ANYARGS))sub_1431fdcc0)(v6,   &v15);
                 v16 = as_f32((uint32_t)v15) + as_f32((uint32_t)v1);
                 v17 = as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= v16), 0x40490fdb, u128(0xc0490fdbc0490fdb, 0xc0490fdbc0490fdb)));
                 v18 = fmodf(v17 + v16, 6.2831855f);

@@ -732,7 +732,7 @@ L_b13:
     v46 = (uint128_t)as_u32(as_f32(((v45 >> 9) ^ (v45 >> 25)) | 0x3f800000) + -1.0f);
     v47 = rcpps(v41);
     v48 = v_fmax_x86_32x4(u128(0x3c23d70a3c23d70a, 0x3c23d70a3c23d70a), v_fmul32x4(v_fmuladd32x4(v_fmuladd32x4(v47, v41, u128(0xbf800000bf800000, 0xbf800000bf800000)), v47, v_fneg32x4(v47)), v_fmuladd32x4(v_fneg32x4(v_shuffle32x4(v46, v46, 0, 0, 0, 0)), v_fsub32x4(v_shuffle32x4(v17, v17, 1, 1, 5, 5), v40), v_fneg32x4(v40))));
-    v49 = (struct s_144ad9dd0_38 *)sub_144e36e50(v10, (uint8_t)v44);
+    v49 = (struct s_144ad9dd0_38 *)((void * (*)(FD_ANYARGS))sub_144e36e50)(v10, (uint8_t)v44);
     v50 = (struct s_144ad9dd0_39 *)v13->f0x20_64;
     v51 = v50->f0x10_16;
     if (v51 != 0) {

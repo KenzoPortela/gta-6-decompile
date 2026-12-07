@@ -35,7 +35,7 @@ uint64_t class_1465ca000::vf1(struct s_14004dc20_0 *a2)
                 *(ptr_u *)&local_30[16] = (void *)sub_1408d04c0;
                 *(ptr_u *)&local_40[8] = v1;
                 *(ptr_u *)&local_30[24] = (void *)sub_140004380;
-                v1 = (struct s_1409f0320_0 *)sub_1402e5b80(4, local_30);
+                v1 = (struct s_1409f0320_0 *)sub_1402e5b80(4, ((struct s_140007b80_0 *)(local_30)));
             }
         }
     }

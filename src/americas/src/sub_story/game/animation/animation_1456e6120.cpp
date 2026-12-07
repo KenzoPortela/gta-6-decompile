@@ -18,7 +18,7 @@ uint64_t class_1461a9240::vf5(void *a2)
     if (v1 == NULL) {
         v2 = 0.0f;
     } else {
-        v3 = sub_140591f20(this,   &v4);
+        v3 = ((float (*)(FD_ANYARGS))sub_140591f20)(this,   &v4);
         if (1e-6f >= f32_max_x86(as_f32((uint32_t)v3 ^ 0x80000000), as_f32((uint32_t)v3))) {
             v2 = 0.0f;
             v1 = (struct s_1456e6120_32 *)v4;

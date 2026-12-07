@@ -2070,7 +2070,7 @@ void sub_144878ac0(void)
             if (v1 == v2) {
                 *(uint128_u *)&g_149e8e1a8 = *(uint128_u *)&g_149e8e198;
                 sub_140323580(&g_149e8de78);
-                sub_1409cb130(  &v4);
+                ((void (*)(FD_ANYARGS))sub_1409cb130)(  &v4);
                 v5 = sub_1409cb1a0();
                 sub_145213d30(0x71e5612f, v4, 0);
                 sub_145213d30(0xc6bd113b, v5, 0);

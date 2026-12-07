@@ -298,7 +298,7 @@ void sub_144ed9070(struct s_144ed9070_0 *a1, struct s_144ed9070_1 *a2)
     a2->f0xe8_8 = (v14 & 0xdf) | v16;
     v17 = (a2->f0xe9_8 & 0xfb) | (((a1->f0x124_32 != 0) & v15) << 2);
     a2->f0xe9_8 = v17;
-    a2->f0xe9_8 = (v17 & 0xfe) | (uint8_t)sub_144ed92b0(a1->f0x50_32, v16);
+    a2->f0xe9_8 = (v17 & 0xfe) | (uint8_t)((int8_t (*)(FD_ANYARGS))sub_144ed92b0)(a1->f0x50_32, v16);
     return;
 }
 
@@ -373,7 +373,7 @@ void sub_144ed92d0(struct s_144ed92d0_0 *a1, struct s_144ed92d0_1 *a2)
         v10 = 0;
     }
     a2->f0xeb_8 = (v9 & 0x7f) | v10;
-    sub_144ed97a0(insert128(xmm0, a1->f0x3c_16, 0, 16),   &v11);
+    ((int16_t (*)(FD_ANYARGS))sub_144ed97a0)(insert128(xmm0, a1->f0x3c_16, 0, 16),   &v11);
     if (!v3) {
         return;
     }

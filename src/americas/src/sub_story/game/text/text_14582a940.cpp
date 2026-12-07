@@ -21,8 +21,8 @@ struct class_14639d600 *class_14639d5d0::vf1()
 
 struct class_14639d600 *class_14639d600::ctor(struct class_14639d5d0 *a2)
 {
-    ((struct class_14639b670 *)((struct class_14639b670 *)this))->ctor(a2);
-    this->vt = (void *)&g_14639d600;
+    ((struct class_14639b670 *)((struct class_14639b670 *)this))->ctor(((struct class_14639af80 *)(a2)));
+    this->vt = ((struct class_14639d600_vtbl *)((void *)&g_14639d600));
     this->f0x10_32 = 0;
     this->f0x14_32 = a2->f0x10_32;
     this->f0x18_8 = 0;

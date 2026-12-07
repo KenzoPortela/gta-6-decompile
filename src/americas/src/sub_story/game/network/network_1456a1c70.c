@@ -18,14 +18,14 @@ int32_t sub_1456a1c70(void)
     v2 = (uint32_t)sub_1455e9bb0();
     *(uint32_u *)__p__commode()   = v2;
     if ((uint8_t)sub_1455dd708(1) == 0) {
-        sub_1455e9bcc(7);
+        ((void (*)(FD_ANYARGS))sub_1455e9bcc)(7);
         __trap("bp");
     }
     sub_1456a1fdc();
     atexit(sub_1456a2018);
     v3 = sub_1455e9f18();
     if ((uint32_t)_configure_narrow_argv((uint32_t)v3) != 0) {
-        sub_1455e9bcc(7);
+        ((void (*)(FD_ANYARGS))sub_1455e9bcc)(7);
         __trap("bp");
     }
     sub_1456a1f90();
@@ -44,7 +44,7 @@ int32_t sub_1456a1c70(void)
     if ((uint32_t)v5 == 0) {
         return v5;
     }
-    sub_1455e9bcc(7);
+    ((void (*)(FD_ANYARGS))sub_1455e9bcc)(7);
     __trap("bp");
 }
 

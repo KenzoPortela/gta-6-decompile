@@ -29,7 +29,7 @@ uint64_t sub_1458b29c0(struct s_1458b29c0_0 *a1)
             if ((uint32_t)v4 != 7) {
                 v1 = (struct s_1458b29c0_33 *)v5;
             } else {
-                sub_14127ff90(*(uint64_u *)((void *)v1 + 4688), *(uint32_u *)&g_14908fca8, -1.0f, -1.0f, 1, 0,   &v1);
+                ((void (*)(FD_ANYARGS))sub_14127ff90)(*(uint64_u *)((void *)v1 + 4688), *(uint32_u *)&g_14908fca8, -1.0f, -1.0f, 1, 0,   &v1);
             }
         }
     }

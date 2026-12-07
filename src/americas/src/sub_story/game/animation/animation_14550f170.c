@@ -58,7 +58,7 @@ uint64_t sub_14550f170(struct s_14550f170_0 *a1)
                 if (v14 == NULL) goto continue_b13;
                 do {
                     v15 = (struct s_14550f170_36 *)v14->f0x10_64;
-                    sub_144d9c130(v14, 24);
+                    ((void (*)(FD_ANYARGS))sub_144d9c130)(v14, 24);
                     v14 = v15;
                 } while (v14 != NULL);
                 v13 = a1->f0x20_32;

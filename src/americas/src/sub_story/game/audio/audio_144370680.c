@@ -419,7 +419,7 @@ void sub_144370df0(struct s_144370df0_0 *a1, uint32_t a2, uint32_t a3)
     *(uint32_u *)&local_90[8] = a2 > a3 ? a3 : a2;
     *(ptr_u *)&local_60[24] = (void *)sub_140004380;
     v4 = v2 + (uint64_t)v3 * 72;
-    sub_14036d0c0(*(uint32_u *)(v4 + 4), *(uint64_u *)(v4 + 8), local_60, (uint64_t)v3 * 9);
+    ((void (*)(FD_ANYARGS))sub_14036d0c0)(*(uint32_u *)(v4 + 4), *(uint64_u *)(v4 + 8), local_60, (uint64_t)v3 * 9);
     v5 = a1->f0x144_32;
     v6 = v5 - 1;
     if (v3 >= v6) {

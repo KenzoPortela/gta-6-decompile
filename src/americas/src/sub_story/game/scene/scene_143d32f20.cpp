@@ -18,13 +18,13 @@ struct class_1465447b0 *class_1465447b0::vf0(uint32_t a2)
 
     v1 = (struct s_1450cb0e0_0 *)this->f0x60_64;
     if (v1 != NULL) {
-        sub_1450cb0e0(v1, (void *)this + 96);
+        sub_1450cb0e0(v1, ((char *)((void *)this)) + 96);
     }
     this->f0x60_64 = 0;
     if (a2 == 0) {
         return this;
     }
-    v2 = *(ptr_u *)&g_1499ab2b8;
+    v2 = ((struct class_146628a10 *)(*(ptr_u *)&g_1499ab2b8));
     v3 = ((uint64_t)this - v2->f0x0_64) / v2->f0x8_32;
     v4 = (*(uint32_u *)(v2->f0x28_64 + ((uint64_t)v3 << 2)) & 0xfffe0000) | v3;
     v5 = v4 < 0xfffe0000 ? v4 + 0x20000 : (v3 & 0x1ffff) | 0x20000;

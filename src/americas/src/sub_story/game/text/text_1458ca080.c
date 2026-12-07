@@ -24,7 +24,7 @@ void sub_1458ca080(struct class_146702620 *a1, struct s_1458ca080_1 *a2, struct 
     uint128_t local_58;
 
     v1 = sub_145100b40(a1);
-    sub_145100b00(a1,   &v2);
+    ((uint64_t (*)(FD_ANYARGS))sub_145100b00)(a1,   &v2);
     v3 = a1->f0x40_f32;
     v4 = ~(uint128_t)(uint32_t)-(int32_t)(v3 < 0.0f) & insert128(v1, as_u32(f32_min_x86(as_f32((uint32_t)v1) - as_f32((uint32_t)v2), v3)), 0, 32);
     v5 = (uint8_t)sub_145467f40(a3->f0xbc_32, a3->f0xc0_64, v4, &local_5c);

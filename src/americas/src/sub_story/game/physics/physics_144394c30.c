@@ -29,7 +29,7 @@ void sub_144394c30(void *a1, struct s_144394c30_1 *a2, uint32_t a3, void *a4, ui
     v2 = a5;
     v3 = local_c8;
     if (v3 != 8) {
-        sub_144395150(a2, v3,   &v4);
+        ((uint128_t (*)(FD_ANYARGS))sub_144395150)(a2, v3,   &v4);
         v5 = *(v256_u *)a4;
         local_c4 = a3;
         *(v256_u *)&local_c0[24] = v5;

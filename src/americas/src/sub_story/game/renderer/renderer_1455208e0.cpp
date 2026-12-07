@@ -14,17 +14,17 @@ void class_1465cf8b0::ctor()
     struct s_1455208e0_32 *v4, *v5;
     struct s_1455208e0_33 *v10, *v11;
 
-    this->vt = (void *)&g_1465cf8b0;
+    this->vt = ((struct class_1465cf8b0_vtbl *)((void *)&g_1465cf8b0));
     v1 = this->f0x50_32;
     if (v1 != 0) {
         v2 = 0;
         v3 = v1;
         do {
-            v4 = *(ptr_u *)(this->f0x48_64 + (v2 << 3));
+            v4 = ((struct s_1455208e0_32 *)(*(ptr_u *)(this->f0x48_64 + (v2 << 3))));
             if (v4 == NULL) goto continue_b5;
             do {
                 v5 = (struct s_1455208e0_32 *)v4->f0x10_64;
-                sub_144d9c130(v4, 24);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v4, 24);
                 v4 = v5;
             } while (v4 != NULL);
             v3 = this->f0x50_32;
@@ -44,11 +44,11 @@ void class_1465cf8b0::ctor()
         v8 = 0;
         v9 = v7;
         do {
-            v10 = *(ptr_u *)(this->f0x30_64 + (v8 << 3));
+            v10 = ((struct s_1455208e0_33 *)(*(ptr_u *)(this->f0x30_64 + (v8 << 3))));
             if (v10 == NULL) goto continue_b13;
             do {
                 v11 = (struct s_1455208e0_33 *)v10->f0x10_64;
-                sub_144d9c130(v10, 24);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v10, 24);
                 v10 = v11;
             } while (v10 != NULL);
             v9 = this->f0x38_32;

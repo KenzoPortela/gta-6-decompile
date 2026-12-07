@@ -28,14 +28,14 @@ void sub_145872500(struct s_145872500_0 *a1, struct class_146712de0 *a2)
         if (v4 == 8) {
             return;
         }
-        v3 = v3 + 8;
+        v3 = ((char *)(v3)) + 8;
         v4 = v4 - 8;
     }
     v5 = (uint64_t)v3 - (uint64_t)v2;
     if ((uint32_t)(~v5 >> 3) != 0) {
         v6 = v1 - 1;
         a1->f0xb48_16 = v6;
-        *(uint64_u *)(v2 + ((uint32_t)v5 & 0x7fff8)) = *(uint64_u *)(v2 + ((uint64_t)v6 << 3));
+        *(uint64_u *)(((char *)(v2)) + ((uint32_t)v5 & 0x7fff8)) = *(uint64_u *)(((char *)(v2)) + ((uint64_t)v6 << 3));
     }
     return;
 }

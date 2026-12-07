@@ -24,15 +24,15 @@ void class_1461de410::vf2(struct s_144858060_1 *a2, uint64_t a3, uint32_t a4, ui
         return;
     }
     self->f0xe0_64 = (uint64_t)a2;
-    sub_144f86dc0(local_90);
-    sub_144f86dc0(local_c8);
-    sub_144dd3330(a2->f0x25_32, &local_cc);
-    sub_144f86e10(local_90, local_cc);
-    sub_144dd3330(*(uint32_u *)(self->f0xe0_64 + 41), &local_d0);
-    sub_144f86e10(local_c8, local_d0);
-    v1 = *(ptr_u *)&local_90[32];
+    sub_144f86dc0(((struct s_140004c80_0 *)(local_90)));
+    sub_144f86dc0(((struct s_140004c80_0 *)(local_c8)));
+    sub_144dd3330(((void *)(a2->f0x25_32)), &local_cc);
+    sub_144f86e10(((struct s_140004c80_0 *)(local_90)), local_cc);
+    sub_144dd3330(((void *)(*(uint32_u *)(self->f0xe0_64 + 41))), &local_d0);
+    sub_144f86e10(((struct s_140004c80_0 *)(local_c8)), local_d0);
+    v1 = ((struct s_144858060_32 *)(*(ptr_u *)&local_90[32]));
     if (v1 != NULL) {
-        v2 = *(ptr_u *)&local_c8[32];
+        v2 = ((struct s_144858060_32 *)(*(ptr_u *)&local_c8[32]));
         if (v2 != NULL) {
             if (*(uint8_t *)&local_c8[48] == 4 && *(uint8_t *)&local_90[48] == 4) {
                 if (v1->f0x10_32 == 3 && v2->f0x10_32 == 3) {
@@ -76,16 +76,16 @@ void class_1461de410::vf2(struct s_144858060_1 *a2, uint64_t a3, uint32_t a4, ui
     v20 = a5;
     if (*(uint16_u *)(self->f0xe0_64 + 5) == 0) {
         v21 = *(v256_u *)&self->f0x188_32;
-        *(v256_u *)((void *)self + 232) = *(v256_u *)&self->f0x168_32;
-        *(v256_u *)((void *)self + 264) = v21;
+        *(v256_u *)(((char *)((void *)self)) + 232) = *(v256_u *)&self->f0x168_32;
+        *(v256_u *)(((char *)((void *)self)) + 264) = v21;
     } else {
         v22 = *(v256_t *)&g_146181840;
-        *(v256_u *)((void *)self + 232) = v22;
-        *(v256_u *)((void *)self + 264) = v22;
+        *(v256_u *)(((char *)((void *)self)) + 232) = v22;
+        *(v256_u *)(((char *)((void *)self)) + 264) = v22;
     }
-    v23 = *(v256_u *)((void *)self + 232);
-    *(v256_u *)((void *)self + 328) = *(v256_u *)((void *)self + 264);
-    *(v256_u *)((void *)self + 296) = v23;
-    ((struct class_146682670 *)((struct class_146682670 *)self))->vf2(a2, a3, a4, v20, v19);
+    v23 = *(v256_u *)(((char *)((void *)self)) + 232);
+    *(v256_u *)(((char *)((void *)self)) + 328) = *(v256_u *)(((char *)((void *)self)) + 264);
+    *(v256_u *)(((char *)((void *)self)) + 296) = v23;
+    ((struct class_146682670 *)((struct class_146682670 *)self))->vf2(((struct s_1417b5360_1 *)(a2)), ((void *)(a3)), a4, v20, v19);
     return;
 }

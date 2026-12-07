@@ -34,7 +34,7 @@ void class_146718720::vf40(struct s_14084ab70_1 *a2, uint32_t a3)
     if (!(v5 > v4) || v1->f0x74_8 != 0) {
         return;
     }
-    if ((uint8_t)sub_1417b8410((void *)this + 152) == 0) {
+    if ((uint8_t)sub_1417b8410(((char *)((void *)this)) + 152) == 0) {
         return;
     }
     v6 = *(uint32_u *)&g_14ab4e7a8;

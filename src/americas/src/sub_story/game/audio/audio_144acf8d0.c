@@ -315,7 +315,7 @@ uint64_t sub_144acf8d0(void)
         if (v11 != 0) {
             v12 = (uint64_t)&g_14a92d6b0;
         } else {
-            sub_1455db994(160);
+            ((void (*)(FD_ANYARGS))sub_1455db994)(160);
             v12 = *(uint64_u *)&g_14abce390;
         }
     } else {

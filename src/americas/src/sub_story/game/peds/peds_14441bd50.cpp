@@ -18,7 +18,7 @@ uint64_t class_146609530::vf4(struct s_14004dc20_0 *a2)
     if (v1 == NULL) {
         v2 = 0;
     } else {
-        sub_144322b50(v1, 1.0f, 0, 0,   &v3);
+        ((void (*)(FD_ANYARGS))sub_144322b50)(v1, 1.0f, 0, 0,   &v3);
         v2 = (uint32_t)(v_fcmp_uge32x4(v3, (uint128_t)this->f0x14_32) & v_fcmp_uge32x4((uint128_t)this->f0x18_32, v3));
     }
     return (v2 & 0xffffffffffffff00) | ((uint8_t)v2 & 1);

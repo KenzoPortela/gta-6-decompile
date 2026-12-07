@@ -71,7 +71,7 @@ int32_t class_1466077f0::vf4(struct s_14004dc20_0 *a2)
     default:
         __unreachable();
     }
-    v6 = *(ptr_u *)((void *)v3 + v5);
+    v6 = ((struct s_140014c20_0 *)(*(ptr_u *)(((char *)((void *)v3)) + v5)));
     if (v6 == NULL) {
         return 0;
     }
@@ -85,7 +85,7 @@ int32_t class_1466077f0::vf4(struct s_14004dc20_0 *a2)
     v11 = 0;
     v2 = 0;
     for (;;) {
-        v12 = v8 == *(uint32_u *)(v9 + (v11 << 2));
+        v12 = v8 == *(uint32_u *)(((char *)(v9)) + (v11 << 2));
         v2 = (v2 & 0xffffffffffffff00) | (uint8_t)v12;
         if (v12) goto L_b17;
         if (v10 != v11) {

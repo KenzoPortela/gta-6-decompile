@@ -355,9 +355,9 @@ L_b8:
     local_64 = v6;
     v7 = (uint32_t)sub_144e3a780(v4, v5, 0);
     local_68 = v7;
-    v8 = (uint32_t)sub_144e3a820(v3, 0, 0);
+    v8 = (uint32_t)((uint64_t (*)(FD_ANYARGS))sub_144e3a820)(v3, 0, 0);
     local_6c = v8;
-    v9 = sub_144e3a820(v4, 0, 0);
+    v9 = ((uint64_t (*)(FD_ANYARGS))sub_144e3a820)(v4, 0, 0);
     local_70 = v9;
     v10 = (void *)a1->f0x1b1b0_64;
     if (v10 == NULL) {

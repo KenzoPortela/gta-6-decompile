@@ -63,7 +63,7 @@ int32_t class_1466508f0::vf14()
     if ((v10 | v12) == 0) {
         sub_14461bfc0(this);
     } else {
-        sub_14547cd30(this->f0x10_64);
+        sub_14547cd30(((struct s_1400016d0_33 *)(this->f0x10_64)));
     }
     return 0;
 }

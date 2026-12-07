@@ -11,12 +11,12 @@
 
 struct class_14655d620 *class_14655d620::deleting_dtor(uint32_t a2)
 {
-    this->vt = (void *)&g_14655d5b0;
+    this->vt = ((struct class_14655d620_vtbl *)((void *)&g_14655d5b0));
     ((struct class_14655d5b0 *)((struct class_14655d5b0 *)this))->vf12();
-    sub_1451c4230((void *)this + 800);
+    sub_1451c4230(((struct s_1408a0000_0 *)(((char *)((void *)this)) + 800)));
     ((struct class_14655d540 *)((struct class_14655d540 *)this))->dtor();
     if (a2 != 0) {
-        sub_144d9c130(this, 112);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 112);
     }
     return this;
 }

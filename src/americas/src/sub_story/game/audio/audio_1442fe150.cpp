@@ -15,7 +15,7 @@ void class_1465c8d00::vf14()
     uint32_t v2;
     struct s_143850e30_0 *v3;
 
-    v1 = (struct s_1442fe150_32 *)sub_144db7a60(this->f0x10_64);
+    v1 = (struct s_1442fe150_32 *)sub_144db7a60(((struct s_140214df0_32 *)(this->f0x10_64)));
     if (v1 != NULL) {
         v2 = v1->f0x9c_32;
         v3 = (struct s_143850e30_0 *)sub_144e58940(v2);

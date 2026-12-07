@@ -22,7 +22,7 @@ struct class_14655bb40 *class_14655bb40::vf3()
     if (v1 == NULL) {
         return v1;
     }
-    v1->vt = (void *)&g_14655bb40;
+    v1->vt = ((struct class_14655bb40_vtbl *)((void *)&g_14655bb40));
     *(uint128_u *)&v1->f0x8_32 = 0;
     v2 = this->f0xc_32;
     if (v2 == 0) {
@@ -51,7 +51,7 @@ struct class_14655bb40 *class_14655bb40::vf3()
     v13 = 0;
     do {
         *(uint64_u *)(v12 + v13) = 0x8080808080808080;
-        *(uint64_u *)((void *)(v12 + v13) + 8) = 0x8080808080808080;
+        *(uint64_u *)(((char *)((void *)(v12 + v13))) + 8) = 0x8080808080808080;
         v13 = v13 + 400;
     } while (v11 != v13);
     v14 = this->f0xc_32;
@@ -63,30 +63,30 @@ struct class_14655bb40 *class_14655bb40::vf3()
     v15 = (void *)this->f0x10_64;
     v16 = v14;
     do {
-        v17 = v15 + 16;
+        v17 = ((char *)(v15)) + 16;
         v18 = 0;
         do {
-            if (sub_overflow_s8(0, *(uint8_t *)(v15 + v18))) goto continue_b20;
+            if (sub_overflow_s8(0, *(uint8_t *)(((char *)(v15)) + v18))) goto continue_b20;
             v19 = (void *)v1->f0x10_64;
-            v20 = v17 + v18 * 24;
+            v20 = ((char *)(v17)) + v18 * 24;
             v21 = *(uint32_u *)v20;
             v22 = v1->f0x8_32 - 1;
             v23 = (v21 >> 7) & v22;
             for (;;) {
-                v24 = v19 + v23 * 400;
+                v24 = ((char *)(v19)) + v23 * 400;
                 v25 = *(uint128_t *)v24;
                 v26 = movemask8x16(v_select8x16(v25, v_neg8x16(v25), v25) & v_ne8x16(v25, 0));
                 if (v26 != 0) break;
                 v23 = ((uint32_t)v23 + 1) & v22;
             }
             v27 = ctz32(v26);
-            *(uint8_t *)(v24 + v27) = (uint8_t)v21 & 0x7f;
-            v28 = v24 + v27 * 24;
-            *(uint32_u *)(v28 + 16) = *(uint32_u *)v20;
-            *(ptr_u *)(v28 + 24) = (void *)&g_14671a010;
-            v29 = v28 + 32;
+            *(uint8_t *)(((char *)(v24)) + v27) = (uint8_t)v21 & 0x7f;
+            v28 = ((char *)(v24)) + v27 * 24;
+            *(uint32_u *)(((char *)(v28)) + 16) = *(uint32_u *)v20;
+            *(ptr_u *)(((char *)(v28)) + 24) = (void *)&g_14671a010;
+            v29 = ((char *)(v28)) + 32;
             *(uint64_u *)v29 = 0;
-            v30 = *(ptr_u *)(v20 + 16);
+            v30 = *(ptr_u *)(((char *)(v20)) + 16);
             if (v30 != NULL) {
                 v31 = (struct class_146694670 *)sub_144f97130(48);
                 if (v31 == NULL) {
@@ -102,7 +102,7 @@ struct class_14655bb40 *class_14655bb40::vf3()
         continue_b20:
             v18 = v18 + 1;
         } while (v18 != 16);
-        v15 = v15 + 400;
+        v15 = ((char *)(v15)) + 400;
     } while (v16 != 0);
     v3 = this->f0xc_32;
     v1->f0xc_32 = v3;

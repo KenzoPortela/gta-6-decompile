@@ -28,7 +28,7 @@ void sub_1458d2430(struct class_146663950 *a1)
         return;
     }
     v1 = (struct s_14167d380_0 *)a1->f0x10_64;
-    v2 = sub_1458d2550(a1, 188);
+    v2 = ((int32_t (*)(FD_ANYARGS))sub_1458d2550)(a1, 188);
     if ((uint8_t)sub_1458d2670(a1) != 0) {
         v3 = *(uint32_u *)(sub_1450fb340(a1->f0x140_32) + 156);
         v4 = (struct s_14167d380_1 *)sub_1410eabc0(v3, a1->f0x314_32, 0, 1);

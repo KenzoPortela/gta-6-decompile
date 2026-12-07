@@ -72,8 +72,8 @@ void sub_1440fb950(struct s_1440fb950_0 *a1, struct s_1440fb950_1 *a2, uint8_t a
     }
     v12 = sub_14048d2f0(a1);
     if ((uint8_t)sub_144f14c70(v4->f0x14_32, 1) != 0) {
-        if ((uint32_t)sub_1407002f0(v1, 1)   != 0) {
-            sub_1406ffbb0(v1, 1, -1.0f, -1.0f, 0,   &v13);
+        if ((uint32_t)((int32_t (*)(FD_ANYARGS))sub_1407002f0)(v1, 1)   != 0) {
+            ((int32_t (*)(FD_ANYARGS))sub_1406ffbb0)(v1, 1, -1.0f, -1.0f, 0,   &v13);
             if ((uint32_t)sub_1406ffe30(v1, 3, v13) - 1 > 1) goto L_1440fbb0f;
         }
         v14 = as_f32((uint32_t)*(uint128_t *)((void *)a1 + 3232));

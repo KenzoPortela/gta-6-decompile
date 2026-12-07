@@ -7,7 +7,7 @@ int32_t class_14667da50::vf15(uint64_t a2, void *a3)
 {
     uint32_t v1;
 
-    v1 = *(uint32_u *)(a3 + ((uint64_t)this->f0x7c_32 << 2));
+    v1 = *(uint32_u *)(((char *)(a3)) + ((uint64_t)this->f0x7c_32 << 2));
     this->f0x7c_32 = v1;
     return v1;
 }

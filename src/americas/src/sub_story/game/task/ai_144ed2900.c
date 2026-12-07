@@ -39,7 +39,7 @@ int8_t sub_144ed2960(struct s_144ed2960_0 *a1, uint64_t a2)
     if (v1 != (uint64_t)class_1465f4550__vf1) {
         v2 = ((fn_t)v1)(a1, a2, class_1465f4550__vf1);
     } else {
-        v2 = class_1465f4550__vf1((struct class_1465f4550 *)a1, (uint32_t)a2, 160);
+        v2 = ((int32_t (*)(FD_ANYARGS))class_1465f4550__vf1)((struct class_1465f4550 *)a1, (uint32_t)a2, 160);
     }
     if ((uint32_t)v2 == 1) {
         return 1;

@@ -22,7 +22,7 @@ struct s_1455eb7d0_0 *sub_1455eb7d0(struct s_1455eb7d0_0 *a1, struct s_1455eb7d0
     if (v1 > 15) {
         v2 = v1 | 0xf;
         v3 = v2 > 0x7fffffffffffffff ? 0x7fffffffffffffff : v2;
-        v4 = (void *)sub_1456136d0(v3 + 1, 0);
+        v4 = (void *)((void * (*)(FD_ANYARGS))sub_1456136d0)(v3 + 1, 0);
         if (v4 == NULL) {
             ((struct class_146623640 *)((struct class_146623640 *)local_28))->ctor_4();
             _CxxThrowException(local_28, &g_1467e1988);

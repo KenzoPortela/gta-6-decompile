@@ -51,7 +51,7 @@ uint64_t sub_144895330(void *a1, uint32_t a2, void *a3)
                             v16 = *(ptr_u *)v15;
                             if (v16 != NULL) {
                                 sub_145757840(v16);
-                                sub_144d9c130(v16, 24);
+                                ((void (*)(FD_ANYARGS))sub_144d9c130)(v16, 24);
                             }
                             sub_140644920(local_48);
                         } else {
@@ -72,7 +72,7 @@ uint64_t sub_144895330(void *a1, uint32_t a2, void *a3)
     v18 = *(ptr_u *)a3;
     if (v18 != NULL) {
         sub_145757840(v18);
-        sub_144d9c130(v18, 24);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v18, 24);
     }
     *(uint64_u *)a3 = 0;
     v1 = (struct s_144895330_32 *)sub_140644920(local_40);

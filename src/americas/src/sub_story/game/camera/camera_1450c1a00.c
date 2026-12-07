@@ -12,7 +12,7 @@ uint64_t sub_1450c1a00(void *a1, struct s_1450c1a30_1 *a2, struct s_1450c1a30_2 
 
     v1 = *(uint64_u *)(*(uint64_u *)a1 + 32);
     if (v1 == (uint64_t)sub_1450c1a30) {
-        return sub_1450c1a30(a1, a2, a3, 48);
+        return ((uint64_t (*)(FD_ANYARGS))sub_1450c1a30)(a1, a2, a3, 48);
     }
     if (v1 == (uint64_t)sub_144ecb0f0) {
         return sub_144ecb0f0(a1);

@@ -19,7 +19,7 @@ void sub_144c043e0(void)
     uint64_t v3;
     uint8_t local_260[592];
 
-    v1 = *(ptr_u *)&g_14ab56e38;
+    v1 = ((struct s_1400016d0_33 *)(*(ptr_u *)&g_14ab56e38));
     if (v1 == NULL) {
         return;
     }
@@ -27,8 +27,8 @@ void sub_144c043e0(void)
     if (v2 != NULL) {
         if ((uint8_t)sub_1451ad1b0(v2) != 0) {
             v3 = sub_1410a9b10(v1);
-            sub_14246a1a0(local_260, (uint32_t)v3, v1);
-            sub_140365c60(local_260);
+            sub_14246a1a0(((struct class_1466e56c0 *)(local_260)), (uint32_t)v3, v1);
+            sub_140365c60(((struct s_14019a870_32 *)(local_260)));
             ((struct class_1466e56b8 *)((struct class_1466e56b8 *)local_260))->dtor();
             return;
         }

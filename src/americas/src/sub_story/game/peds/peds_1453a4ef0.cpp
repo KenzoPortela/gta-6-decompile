@@ -18,7 +18,7 @@ void sub_1453a4ef0(struct s_1453a4ef0_0 *a1, struct s_1453a4f80_3 *a2, uint128_t
     v1 = f32_unordered(as_f32((uint32_t)a3), 0.0f);
     if (f32_lessgreater(as_f32((uint32_t)a3), 0.0f) || v1) {
         v2 = (struct s_1453a4ef0_32 *)a1->f0x0_64;
-        sub_1453a4f80(sub_14508c000(v2->f0x108_64, *(uint64_u *)(v2->f0x2f8_64 + 8), a1->f0x8_32), v2, (void *)a1 + 8, a2, (uint32_t)a3, (uint32_t)a4);
+        sub_1453a4f80(((struct s_1453a4f80_0 *)(sub_14508c000(((void *)(v2->f0x108_64)), ((void *)(*(uint64_u *)(v2->f0x2f8_64 + 8))), a1->f0x8_32))), v2, ((char *)((void *)a1)) + 8, a2, (uint32_t)a3, (uint32_t)a4);
     }
     return;
 }
@@ -72,7 +72,7 @@ void sub_1453a4f80(struct s_1453a4f80_0 *a1, struct s_14508abd0_1 *a2, void *a3,
     v4 = VCALL(a1, 0)(a1);
     v5 = (uint8_t)v4 ^ 1;
     v6 = (v5 << 4) + 16;
-    __chkstk((uint8_t)v4);
+    ((void (*)(FD_ANYARGS))__chkstk)((uint8_t)v4);
     v7 = (uint64_t)local_c8 - v6;
     if ((uint8_t)v4 != 0) {
         v8 = a4->f0x6d0_64;
@@ -88,8 +88,8 @@ void sub_1453a4f80(struct s_1453a4f80_0 *a1, struct s_14508abd0_1 *a2, void *a3,
     v10 = (uint64_t)v1 << 4;
     __chkstk();
     v11 = v7 - v10;
-    memcpy(v11, v2, v10);
-    sub_14072cf50(a1->f0x18_64,   &v12);
+    memcpy(((void *)(v11)), v2, v10);
+    ((__regs_t (*)(FD_ANYARGS))sub_14072cf50)(a1->f0x18_64,   &v12);
     if (v1 == 0) {
         return;
     }
@@ -98,9 +98,9 @@ void sub_1453a4f80(struct s_1453a4f80_0 *a1, struct s_14508abd0_1 *a2, void *a3,
     v15 = (uint128_t)as_u32(1.0f / (float)(int32_t)((uint32_t)(uint16_t)v13 | 1));
     v16 = 0;
     do {
-        v17 = *(float_u *)(v3 + (v16 << 2));
+        v17 = *(float_u *)(((char *)(v3)) + (v16 << 2));
         if (v17 == 0.0f) goto continue_1453a5106;
-        v18 = v2 + (v16 << 4);
+        v18 = ((char *)(v2)) + (v16 << 4);
         v19 = *(uint128_t *)v18;
         v20 = 0;
         v21 = v19;

@@ -33,7 +33,7 @@ uint64_t sub_143c38d70(struct s_143c38d70_0 *a1, uint32_t a2)
                 return (uint64_t)v3;
             }
         }
-        return sub_14121cce0(v3, a2, 1);
+        return ((uint64_t (*)(FD_ANYARGS))sub_14121cce0)(v3, a2, 1);
     }
     return (uint64_t)v1;
 }

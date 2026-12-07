@@ -29,17 +29,17 @@ int8_t class_14650b290::vf11(struct s_140086830_43 *a2)
     struct s_1457e4f00_36 *v14;
     struct s_1457e4f00_35 *v17;
 
-    v1 = (struct s_1457e4f00_32 *)sub_1419d4c80(*(uint64_u *)a2->f0x0_64, a2->f0x8_8);
+    v1 = (struct s_1457e4f00_32 *)sub_1419d4c80(((struct s_1406d3150_0 *)(*(uint64_u *)a2->f0x0_64)), a2->f0x8_8);
     if (v1 == NULL) {
         v2 = 2;
     } else {
         v3 = (void *)a2->f0x0_64;
-        v4 = *(uint32_u *)(sub_140a22d30(*(uint64_u *)v3, a2->f0x8_8) + 156);
+        v4 = *(uint32_u *)(((char *)(sub_140a22d30(((struct s_1406d3150_0 *)(*(uint64_u *)v3)), a2->f0x8_8))) + 156);
         v5 = (struct s_140b162f0_0 *)sub_144fa1860(v4);
         if (v5 == NULL) {
             v6 = 0.0f;
         } else {
-            sub_140b162f0(v5, 20,   &v7);
+            ((void * (*)(FD_ANYARGS))sub_140b162f0)(v5, 20,   &v7);
             v3 = (void *)a2->f0x0_64;
             v6 = as_f32((uint32_t)v7);
         }

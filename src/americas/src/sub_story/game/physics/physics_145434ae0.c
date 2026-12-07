@@ -22,8 +22,8 @@ void sub_145434ae0(struct s_145434ae0_0 *a1, struct s_142447560_1 *a2, uint32_t 
         if ((uint8_t)v3 != 0) {
             v6 = v3 < 8 ? v3 : 8;
             v7 = (void *)a1 + 17;
-            sub_142447560((void *)a1 + 25, (void *)a2 + (8 - v6), (v3 > 8 ? v3 : 8) - 8,   &v8);
-            sub_142447560(v7, a2, v6,   &v9);
+            ((__regs_t (*)(FD_ANYARGS))sub_142447560)((void *)a1 + 25, (void *)a2 + (8 - v6), (v3 > 8 ? v3 : 8) - 8,   &v8);
+            ((__regs_t (*)(FD_ANYARGS))sub_142447560)(v7, a2, v6,   &v9);
             v10 = a1->f0x8_64;
             v11 = (ror64(((((v9 * 0x87c37b91114253d5) >> 33) | (v9 * 0x88a129ea80000000)) * 0x4cf5ad432745937f) ^ a1->f0x0_64, 37) + v10) * 5;
             a1->f0x0_64 = v11 + 0x52dce729;

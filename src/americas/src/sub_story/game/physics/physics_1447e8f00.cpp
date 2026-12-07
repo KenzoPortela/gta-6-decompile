@@ -10,7 +10,7 @@ void class_14667d810::vf5(uint64_t a2, uint8_t a3)
     if (a3 != 0) {
         v1 = this->f0x5c_32;
         if (v1 != 0) {
-            memset(this->f0x60_64, 0, (uint64_t)v1 << 7); return;
+            memset(((void *)(this->f0x60_64)), 0, (uint64_t)v1 << 7); return;
         }
     }
     return;

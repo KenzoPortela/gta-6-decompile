@@ -25,22 +25,22 @@ int32_t class_14652d1a0::vf4(struct s_1400095e0_32 *a2)
     v6 = (uint64_t)v1 << 5;
     v7 = 0;
     for (;;) {
-        v8 = v3 + v7;
+        v8 = ((char *)(v3)) + v7;
         v9 = *(uint32_u *)v8;
         if (v9 != 0) {
             v10 = sub_143b56eb0(v4, v5, v9);
-            *(uint64_u *)(v8 + 16) = v10;
+            *(uint64_u *)(((char *)(v8)) + 16) = v10;
             if (v10 == 0) break;
         }
-        v11 = *(uint32_u *)(v8 + 4);
-        v12 = v8 + 8;
+        v11 = *(uint32_u *)(((char *)(v8)) + 4);
+        v12 = ((char *)(v8)) + 8;
         if (*(int32_u *)v12 < v11) {
             *(uint32_u *)v12 = v11;
         }
-        v13 = *(uint32_u *)(v8 + 12);
+        v13 = *(uint32_u *)(((char *)(v8)) + 12);
         if (v13 != 0) {
             v14 = sub_143b621c0(v13);
-            *(uint64_u *)(v8 + 24) = v14;
+            *(uint64_u *)(((char *)(v8)) + 24) = v14;
             if (v14 == 0) break;
         }
         v7 = v7 + 32;

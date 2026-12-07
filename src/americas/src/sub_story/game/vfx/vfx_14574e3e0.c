@@ -50,7 +50,7 @@ void sub_14574e3e0(struct s_14574e3e0_0 *a1, struct s_14574e3e0_1 *a2, struct s_
     }
     VCALL(a2, 138)(a2, &local_98, 1);
     local_88 = local_98;
-    sub_14000b050(a3, &local_88, 1,   &v15);
+    ((uint64_t (*)(FD_ANYARGS))sub_14000b050)(a3, &local_88, 1,   &v15);
     v16 = f32_fma(as_f32((uint32_t)v12), 0.033333335f, -0.33333334f);
     v17 = as_f32((uint32_t)v15) - as_f32((uint32_t)v_select32x4(insert128(0x3d088889, (uint32_t)-(int32_t)(v16 < 0.0f), 0, 32), u128(0x4000000040000000, 0x4000000040000000), insert128(0x41500000, as_u32(f32_fma(f32_min_x86(1.0f, v16), 13.0f, 2.0f)), 0, 32)));
     v18 = insert128(v15, as_u32(v17), 0, 32);

@@ -34,7 +34,7 @@ struct s_1453ab420_16 *sub_1453ab420(struct s_1453ab420_0 *a1, struct class_1461
         v5 = class_146208640__vf121((struct class_146208640 *)a1, a2);
         v4 = v5;
     }
-    v6 = (struct s_1453ab420_16 *)sub_140104070(a2, 80, 16);
+    v6 = (struct s_1453ab420_16 *)((uint64_t (*)(FD_ANYARGS))sub_140104070)(a2, 80, 16);
     if (v6 != NULL) {
         sub_1453ab520(v6, a1, a2, a3);
     }

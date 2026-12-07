@@ -44,7 +44,7 @@ uint32_t sub_144fc1290(uint64_t a1, void *a2)
     uint64_t local_60;
 
     v1 = (uint32_t)a1;
-    sub_144fc2180(a1, a2,   &v2);
+    ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(a1, a2,   &v2);
     if ((uint32_t)v2 == 0) {
         return v2;
     }

@@ -31,7 +31,7 @@ void sub_1451e2e90(struct s_1451e2e90_0 *a1)
                 v2 = v1->f0x140_32;
             }
         } else {
-            v2 = class_14667ed10__vf5((struct class_14667ed10 *)v1, v3, 80);
+            v2 = ((int32_t (*)(FD_ANYARGS))class_14667ed10__vf5)((struct class_14667ed10 *)v1, v3, 80);
         }
     }
     if ((uint32_t)v2 != a1->f0x1bc_16) {

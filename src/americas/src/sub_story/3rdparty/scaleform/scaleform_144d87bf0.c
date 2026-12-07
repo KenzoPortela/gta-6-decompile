@@ -40,7 +40,7 @@ uint64_t sub_144d87bf0(uint64_t a1, struct s_144d87bf0_1 *a2, struct s_140d3fc30
     if ((v4 & 0x1e) < 10) {
         v5 = v4;
     } else if ((v4 >> 9) & 1) {
-        sub_141a1bbd0(local_40,   &v5);
+        ((uint128_t (*)(FD_ANYARGS))sub_141a1bbd0)(local_40,   &v5);
     } else {
         v5 = sub_145282af0(local_40);
     }

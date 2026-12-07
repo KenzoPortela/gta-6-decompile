@@ -38,21 +38,21 @@ struct class_1465a7440 *class_1465a7440::vf0(uint32_t a2)
         sub_1452e2b10(v3, this->f0x118_16);
     }
     this->f0x120_64 = 0;
-    sub_141983f80((void *)this + 248);
+    sub_141983f80(((struct s_1402b1050_0 *)(((char *)((void *)this)) + 248)));
     v4 = (struct s_1450cb0e0_0 *)this->f0xe0_64;
     if (v4 != NULL) {
-        sub_1450cb0e0(v4, (void *)this + 224);
+        sub_1450cb0e0(v4, ((char *)((void *)this)) + 224);
     }
     this->f0xe0_64 = 0;
     v5 = (struct s_1450cb0e0_0 *)this->f0x50_64;
     if (v5 != NULL) {
-        sub_1450cb0e0(v5, (void *)this + 80);
+        sub_1450cb0e0(v5, ((char *)((void *)this)) + 80);
     }
     this->f0x50_64 = 0;
     if (a2 == 0) {
         return this;
     }
-    v6 = *(ptr_u *)&g_1499aa8e0;
+    v6 = ((struct class_146628a10 *)(*(ptr_u *)&g_1499aa8e0));
     v7 = ((uint64_t)this - v6->f0x0_64) / v6->f0x8_32;
     v8 = (*(uint32_u *)(v6->f0x28_64 + ((uint64_t)v7 << 2)) & 0xfffe0000) | v7;
     v9 = v8 < 0xfffe0000 ? v8 + 0x20000 : (v7 & 0x1ffff) | 0x20000;

@@ -12,7 +12,7 @@ void class_146209118::ctor_15()
     struct s_1452c9610_32 *v1;
     uint32_t v2;
 
-    this->vt = (void *)&g_1465e6120;
+    this->vt = ((struct class_146209118_vtbl *)((void *)&g_1465e6120));
     v1 = (struct s_1452c9610_32 *)this->f0x28_64;
     if (v1 != NULL) {
         v2 = atomic_add32((uint64_t)&v1->f0x10_32, 0xffffffff);
@@ -20,6 +20,6 @@ void class_146209118::ctor_15()
             VCALL(v1, 0)(v1, 1);
         }
     }
-    this->vt = (void *)&g_146209118;
+    this->vt = ((struct class_146209118_vtbl *)((void *)&g_146209118));
     sub_144faf870(this); return;
 }

@@ -51,7 +51,7 @@ void sub_144077560(void)
             if (v11 != 0) {
                 sub_144d9c130(v11);
             }
-            sub_144d9c130(v10, 16);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v10, 16);
         }
         if (v4 == v3) {
             v12 = v3;

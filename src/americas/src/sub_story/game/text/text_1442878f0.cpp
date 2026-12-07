@@ -16,7 +16,7 @@ void *class_1465c3b50::vf7(void *a2)
         return NULL;
     }
     v3 = *(uint32_u *)a2;
-    v4 = *(ptr_u *)(v1->f0x0_64 + ((uint64_t)(v3 % v2) << 3));
+    v4 = ((struct s_1442878f0_33 *)(*(ptr_u *)(v1->f0x0_64 + ((uint64_t)(v3 % v2) << 3))));
     if (v4 == NULL) {
         return NULL;
     }
@@ -26,5 +26,5 @@ void *class_1465c3b50::vf7(void *a2)
             return NULL;
         }
     }
-    return (void *)v4 + 8;
+    return ((char *)((void *)v4)) + 8;
 }

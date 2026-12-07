@@ -27,7 +27,7 @@ int8_t class_14660e990::vf4(struct s_140096f50_37 *a2)
     struct s_14440e9c0_37 *v27, *v33;
     uint8_t local_48[8];
 
-    v1 = (struct s_14440e9c0_32 *)sub_144e6ea00(a2, this->f0x10_32);
+    v1 = (struct s_14440e9c0_32 *)sub_144e6ea00(((struct s_14004dc20_0 *)(a2)), this->f0x10_32);
     if (v1 == NULL) {
         return 0;
     }
@@ -35,7 +35,7 @@ int8_t class_14660e990::vf4(struct s_140096f50_37 *a2)
     if (v2 == NULL) {
         return 0;
     }
-    v3 = *(ptr_u *)v2;
+    v3 = ((struct s_140004ce0_1 *)(*(ptr_u *)v2));
     if (v3 == NULL) {
         return 0;
     }
@@ -44,7 +44,7 @@ int8_t class_14660e990::vf4(struct s_140096f50_37 *a2)
         return 0;
     }
     v5 = this->f0x14_32;
-    v6 = (struct s_14440e9c0_35 *)sub_140504440(v3->f0x0_64, v3->f0x8_32, v5);
+    v6 = (struct s_14440e9c0_35 *)sub_140504440(((void *)(v3->f0x0_64)), v3->f0x8_32, v5);
     if (v6 != NULL) {
         if (v4->f0x20_64 != 0) {
             v7 = VCALL(v6, 40)(v6, __noarg, v5);
@@ -84,7 +84,7 @@ int8_t class_14660e990::vf4(struct s_140096f50_37 *a2)
                     v17 = (uint64_t)v15 << 3;
                     v18 = 0;
                     do {
-                        v19 = *(ptr_u *)(v16 + v18);
+                        v19 = *(ptr_u *)(((char *)(v16)) + v18);
                         if (v19 == NULL) goto continue_b21;
                         if (((uint8_t (*)(FD_ANYARGS))VCALL(v19, 1))(v19, 0x7257f711)   == 0) {
                             if (((uint8_t (*)(FD_ANYARGS))VCALL(v19, 1))(v19, 0x9bc10fde)   == 0) goto continue_b21;
@@ -117,13 +117,13 @@ int8_t class_14660e990::vf4(struct s_140096f50_37 *a2)
             }
         }
     }
-    v25 = *(ptr_u *)v2;
+    v25 = ((struct s_140004ce0_1 *)(*(ptr_u *)v2));
     v26 = this->f0x18_32;
-    v27 = (struct s_14440e9c0_37 *)sub_140504440(v25->f0x0_64, v25->f0x8_32, v26);
+    v27 = (struct s_14440e9c0_37 *)sub_140504440(((void *)(v25->f0x0_64)), v25->f0x8_32, v26);
     if (v27 == NULL) {
         return 0;
     }
-    v28 = sub_144db6340(v4->f0x9c_32);
+    v28 = ((uint64_t)(sub_144db6340(v4->f0x9c_32)));
     if (v28 == 0) {
         return 0;
     }
@@ -148,7 +148,7 @@ int8_t class_14660e990::vf4(struct s_140096f50_37 *a2)
         v36 = (uint64_t)v34 << 3;
         v37 = 0;
         do {
-            v38 = *(ptr_u *)(v35 + v37);
+            v38 = *(ptr_u *)(((char *)(v35)) + v37);
             if (v38 == NULL) goto continue_b42;
             if (((uint8_t (*)(FD_ANYARGS))VCALL(v38, 1))(v38, 0x7257f711)   != 0) {
                 VCALL(v38, 25)(v38, local_48);

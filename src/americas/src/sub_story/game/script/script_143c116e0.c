@@ -20,6 +20,6 @@ uint64_t sub_143c116e0(struct s_143c116e0_0 *a1)
     v1 = (struct s_143c116e0_32 *)a1->f0x0_64;
     v2 = v1->f0x10_32;
     local_28 = *(uint128_u *)v1;
-    sub_143c29630(&local_28, v2);
+    ((void (*)(FD_ANYARGS))sub_143c29630)(&local_28, v2);
     return sub_144d9dab0(&g_14aad44e0);
 }

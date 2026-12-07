@@ -25,12 +25,12 @@ void sub_1457f41c0(struct class_146519440 *a1)
         if (*(uint8_t *)(v2->f0x198_64 + 113) == 1) {
             sub_1411b96e0(v1, 28, 1);
             sub_140733830(*(uint32_u *)(a1->f0x10_64 + 156), 34, 1);
-            sub_14048cfc0(a1->f0x10_64, 34);
+            ((void * (*)(FD_ANYARGS))sub_14048cfc0)(a1->f0x10_64, 34);
         }
     }
     v3 = (struct s_1457f41c0_35 *)sub_14130ca10();
     ((struct class_146519cc0 *)((struct class_146519cc0 *)v3))->ctor();
     v3->f0x118_8 = 1;
-    sub_140872980((void *)v3 + 448, *(uint64_u *)(a1->f0x208_64 + 1336));
-    sub_14020d670(a1, v3, 0); return;
+    sub_140872980(((char *)((void *)v3)) + 448, ((struct s_1400016d0_33 *)(*(uint64_u *)(a1->f0x208_64 + 1336))));
+    sub_14020d670(((struct class_1463ca1c0 *)(a1)), v3, 0); return;
 }

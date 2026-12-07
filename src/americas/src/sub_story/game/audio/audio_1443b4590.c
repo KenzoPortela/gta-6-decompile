@@ -100,7 +100,7 @@ void sub_1443b4590(int32_t a1)
             v22 = a1 - v21;
             v23 = a1 < v21;
             v24 = (~(v22 >> 31) & v22) * v20 + (v23 ? a1 : v21) * (v20 + 1);
-            sub_1400739a0(g_149c377a8 + (uint64_t)(uint32_t)a1 * 12, v24, v23 + (uint32_t)v20 + v24, __noarg); return;
+            ((uint64_t (*)(FD_ANYARGS))sub_1400739a0)(g_149c377a8 + (uint64_t)(uint32_t)a1 * 12, v24, v23 + (uint32_t)v20 + v24, __noarg); return;
         }
         v25 = *(uint8_t *)&g_149c37504;
         v26 = (uint64_t)(uint32_t)a1 * 12;

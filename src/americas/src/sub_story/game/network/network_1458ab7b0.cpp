@@ -26,5 +26,5 @@ uint64_t class_1461a5900::vf7(struct s_140093020_32 *a2, struct s_1458ab7b0_2 *a
         this->f0x50_f32 = v3;
         this->f0x54_f32 = v2 * -0.5f * v6;
     }
-    return sub_1405915e0(this->f0x38_64, 0);
+    return ((uint64_t)(sub_1405915e0(((struct s_14052fd70_32 *)(this->f0x38_64)), 0)));
 }

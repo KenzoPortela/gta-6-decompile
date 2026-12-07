@@ -6,5 +6,5 @@
 
 uint64_t class_1466412c0::vf1()
 {
-    return sub_144a2a6f0((void *)this + 32);
+    return sub_144a2a6f0(((char *)((void *)this)) + 32);
 }

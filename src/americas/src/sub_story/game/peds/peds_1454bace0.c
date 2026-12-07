@@ -47,7 +47,7 @@ uint64_t sub_1454bace0(struct s_1454bace0_0 *a1, uint32_t a2, struct s_1454bace0
             if (v8 == NULL) goto continue_b9;
             do {
                 v9 = (struct s_1454bace0_32 *)v8->f0x18_64;
-                sub_144d9c130(v8, 32);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v8, 32);
                 v8 = v9;
             } while (v8 != NULL);
             v7 = a3->f0x20_32;

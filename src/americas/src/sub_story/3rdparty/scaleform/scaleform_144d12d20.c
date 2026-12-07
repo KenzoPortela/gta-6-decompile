@@ -36,7 +36,7 @@ uint64_t sub_144d12d20(struct s_144d12d20_0 *a1, uint32_t a2, void *a3)
     if ((v3 & 0x1e) < 10) {
         v5 = v3;
     } else if ((v3 >> 9) & 1) {
-        sub_141a1bbd0(local_48,   &v5);
+        ((uint128_t (*)(FD_ANYARGS))sub_141a1bbd0)(local_48,   &v5);
     } else {
         v5 = sub_145282af0(local_48);
     }

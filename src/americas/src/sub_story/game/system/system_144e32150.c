@@ -20,10 +20,10 @@ void sub_144e32150(struct s_144e32150_0 *a1, struct s_144e32150_1 *a2)
     }
     if (v1 != NULL && a1->f0x18_8 != 0) {
         sub_140993d40(v1);
-        sub_144d9c130(v1, 224);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 224);
         v2 = a1->f0x10_64;
         if (v2 != 0) {
-            sub_144d9c130(v2, 64);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v2, 64);
         }
     }
     a1->f0x8_64 = a2->f0x40_64;

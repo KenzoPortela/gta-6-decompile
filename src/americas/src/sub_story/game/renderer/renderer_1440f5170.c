@@ -46,13 +46,13 @@ void sub_1440f5170(struct s_1440f5170_0 *a1, struct s_1440f5170_1 *a2)
     }
     switch ((uint64_t)v2) {
     case 0: case 10:
-        sub_1440f54d0(a1, a2, a2->f0x131_8, 116); return;
+        ((void (*)(FD_ANYARGS))sub_1440f54d0)(a1, a2, a2->f0x131_8, 116); return;
     case 1: case 3: case 5: case 8: case 9:
         break;
     case 2: case 4: case 11:
-        sub_1440f5350(a1, a2, v1, 116); return;
+        ((void (*)(FD_ANYARGS))sub_1440f5350)(a1, a2, v1, 116); return;
     case 6:
-        sub_1440f52e0(a1, a2, (void *)a1 + 624, 116); return;
+        ((void (*)(FD_ANYARGS))sub_1440f52e0)(a1, a2, (void *)a1 + 624, 116); return;
     case 7:
         *(uint32_u *)&local_138[40] = 0;
         *(v256_u *)&local_138[8] = v256(0, 0, 0, 0);

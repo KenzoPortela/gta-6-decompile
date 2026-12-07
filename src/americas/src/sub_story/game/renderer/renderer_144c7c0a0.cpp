@@ -23,11 +23,11 @@ int32_t class_14670fdd0::vf42(struct s_14012e780_1 *a2, uint32_t a3)
     } else if (this->f0x98_8 != 1) {
         v3 = v2;
     } else {
-        v4 = (void *)this + 80;
+        v4 = ((char *)((void *)this)) + 80;
         v5 = *(uint32_u *)(this->f0x8_64 + 60) == 0;
-        sub_14503fa60(v4, 2);
-        sub_145100600(v4, &local_30);
-        v3 = sub_144887490(local_30, v5, v1, 0);
+        sub_14503fa60(((struct s_1403805c0_0 *)(v4)), 2);
+        sub_145100600(((struct s_1403805c0_0 *)(v4)), &local_30);
+        v3 = sub_144887490(((struct class_1466854c0 *)(local_30)), v5, v1, 0);
         this->f0x98_8 = 0;
     }
     return v3;

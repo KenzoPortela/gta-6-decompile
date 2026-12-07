@@ -18,7 +18,7 @@ int8_t sub_144ac6b70(struct s_144ac6b70_0 *a1, uint32_t a2)
     } else {
         v2 = VCALL(v1, 4)(v1);
     }
-    sub_1452cb800(a1,   &v3);
+    ((void (*)(FD_ANYARGS))sub_1452cb800)(a1,   &v3);
     if (5.0f > as_f32((uint32_t)v2) - as_f32((uint32_t)v3)) {
         return 1;
     }

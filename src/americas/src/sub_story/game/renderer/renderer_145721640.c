@@ -53,7 +53,7 @@ void sub_145721640(struct s_145721640_0 *a1, struct s_145721640_1 *a2, struct s_
         *(v256_u *)v11 = *(v256_u *)&local_88[36];
         *(v256_u *)v9 = v16;
         *(v256_u *)v13 = v17;
-        v18 = (struct s_1400b2470_0 *)sub_144fab510((uint8_t)v15, (uint8_t)v14);
+        v18 = (struct s_1400b2470_0 *)((struct class_1463dde30 * (*)(FD_ANYARGS))sub_144fab510)((uint8_t)v15, (uint8_t)v14);
         v19 = a1->f0x5c_16;
         if (v19 < 8964) {
             v20 = ((uint64_t)v19 << 1) + (uint64_t)g_149e4a210;
@@ -152,7 +152,7 @@ void sub_145721640(struct s_145721640_0 *a1, struct s_145721640_1 *a2, struct s_
     *(v256_u *)v49 = *(v256_u *)&local_88[36];
     *(v256_u *)v47 = v53;
     *(v256_u *)v51 = v54;
-    v55 = (struct s_1400b2470_0 *)sub_144fab510((uint8_t)v52, __noarg);
+    v55 = (struct s_1400b2470_0 *)((struct class_1463dde30 * (*)(FD_ANYARGS))sub_144fab510)((uint8_t)v52, __noarg);
     v56 = a1->f0x5c_16;
     if (v56 < 8964) {
         v57 = ((uint64_t)v56 << 1) + (uint64_t)g_149e4a210;

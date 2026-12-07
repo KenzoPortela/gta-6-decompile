@@ -267,7 +267,7 @@ int32_t sub_145129500(uint64_t a1, float a2, struct s_145129500_2 *a3, void *a4,
     }
     v30 = *(uint32_u *)&g_14a9d7bb4;
     v31 = (uint32_t)v25 != v30 ? (uint32_t)v25 : 2047;
-    if (((v14 == NULL) | ((uint8_t)sub_1451297d0((uint8_t)v30)   ^ 1)) == 0) {
+    if (((v14 == NULL) | ((uint8_t)((uint64_t (*)(FD_ANYARGS))sub_1451297d0)((uint8_t)v30)   ^ 1)) == 0) {
         v32 = v14->f0x10_32;
         v33 = v14->f0x8_32;
         v34 = v_fmuladd32x4(v23, v_shuffle32x4(v32, v32, 0, 0, 0, 0), *(uint128_u *)a4);

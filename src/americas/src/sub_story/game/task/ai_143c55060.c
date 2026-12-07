@@ -50,8 +50,8 @@ int8_t sub_143c55060(struct s_143c55060_0 *a1)
         return 0;
     }
     memcpy(local_144, v5->f0x340_64, 284);
-    sub_1452dd900(local_144, 35,   &v6);
-    v7 = sub_144f94120(v3, 35);
+    ((int32_t (*)(FD_ANYARGS))sub_1452dd900)(local_144, 35,   &v6);
+    v7 = ((uint64_t (*)(FD_ANYARGS))sub_144f94120)(v3, 35);
     v8 = local_198;
     *(uint64_u *)&local_168[16] = 0;
     *(uint32_u *)&local_168[24] = 0xffffffff;

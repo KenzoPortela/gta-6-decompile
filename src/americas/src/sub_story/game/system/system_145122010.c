@@ -86,7 +86,7 @@ void sub_145122010(struct s_145122010_0 *a1, int32_t a2, uint64_t a3, void *a4)
     v17 = 0;
     do {
         if ((a1->f0xbc_8 & 1) != 0) {
-            v18 = (uint32_t)sub_14025f510(*(uint8_t *)(*(uint64_u *)&local_ae8[32] + 236), local_aa8, 255);
+            v18 = (uint32_t)((int32_t (*)(FD_ANYARGS))sub_14025f510)(*(uint8_t *)(*(uint64_u *)&local_ae8[32] + 236), local_aa8, 255);
         } else {
             v18 = 0xffffffff;
         }

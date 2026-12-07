@@ -27,11 +27,11 @@ struct class_146666430 *class_146666430::ctor(uint64_t a2, uint8_t a3, struct s_
     v1 = (struct s_1446f3da0_33 *)a5;
     v2 = a6;
     ((struct class_1463fa7c0 *)((struct class_1463fa7c0 *)self))->ctor();
-    self->vt = (void *)&g_146666430;
-    *(uint128_u *)((void *)self + 256) = 0;
+    self->vt = ((struct class_146666430_vtbl *)((void *)&g_146666430));
+    *(uint128_u *)(((char *)((void *)self)) + 256) = 0;
     self->f0x110_8 = 0;
     ((struct class_1461bf888 *)((struct class_1461bf888 *)((uint64_t)self + 280)))->ctor_5();
-    *(uint128_u *)((void *)self + 424) = 0;
+    *(uint128_u *)(((char *)((void *)self)) + 424) = 0;
     self->f0x1b8_64 = 0;
     self->f0x1c0_64 = 0x1ffffffff;
     self->f0x1c8_32 = 0;
@@ -40,25 +40,25 @@ struct class_146666430 *class_146666430::ctor(uint64_t a2, uint8_t a3, struct s_
     if (a2 == 0) {
         v3 = 0x1ffff;
     } else {
-        v4 = *(ptr_u *)&g_14ab7f648;
+        v4 = ((struct s_1400019e0_34 *)(*(ptr_u *)&g_14ab7f648));
         v5 = (uint32_t)((a2 - v4->f0x0_64) / v4->f0x8_32) & 0x1ffff;
         v3 = (*(uint32_u *)(v4->f0x28_64 + ((uint64_t)v5 << 2)) & 0xfffe0000) | v5;
     }
     self->f0x1d0_32 = v3;
     ((struct class_1463dbfc0 *)((struct class_1463dbfc0 *)&self->f0x1d8_64))->ctor(0);
     self->f0x1d8_64 = (uint64_t)&g_146672c50;
-    *(uint128_u *)((void *)self + 504) = 0;
+    *(uint128_u *)(((char *)((void *)self)) + 504) = 0;
     self->f0x208_64 = a4->f0x0_64;
     self->f0x210_64 = a4->f0x8_64;
     self->f0x218_16 = 0;
     self->f0x21a_8 = 0;
-    *(uint128_u *)((void *)self + 544) = 0;
+    *(uint128_u *)(((char *)((void *)self)) + 544) = 0;
     self->f0x230_8 = a3;
-    *(uint128_u *)((void *)self + 568) = 0;
+    *(uint128_u *)(((char *)((void *)self)) + 568) = 0;
     self->f0x248_8 = v2;
-    *(uint128_u *)((void *)self + 592) = 0;
+    *(uint128_u *)(((char *)((void *)self)) + 592) = 0;
     self->f0x270_64 = v1->f0x10_64;
-    *(uint128_u *)((void *)self + 608) = *(uint128_u *)v1;
+    *(uint128_u *)(((char *)((void *)self)) + 608) = *(uint128_u *)v1;
     self->f0xd0_32 = (self->f0xd0_32 & 0xfffff800) | 0xa8;
     if ((*(uint8_t *)&g_14a955025 & 1) == 0) {
         v6 = atomic_or64((uint64_t)&g_14a955020, 0x10000000000);

@@ -124,7 +124,7 @@ uint64_t sub_144d622f0(uint64_t a1, struct s_144d622f0_1 *a2, struct s_144d622f0
 
 uint64_t sub_144d623a0(struct s_1445f98d0_0 *a1, void *a2, struct s_1445f98d0_2 *a3)
 {
-    return sub_1445f98d0(a1, a2, a3);
+    return ((uint64_t (*)(FD_ANYARGS))sub_1445f98d0)(a1, a2, a3);
 }
 
 void sub_144d623b0(uint64_t a1, void *a2)

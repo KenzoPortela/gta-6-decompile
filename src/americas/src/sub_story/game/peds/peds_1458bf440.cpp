@@ -12,7 +12,7 @@ void class_1465e7f00::sub_1458bf440(struct class_1465e7f00 *a2)
 
     a2->f0x8_32 = this->f0x8_32;
     a2->f0xc_32 = this->f0xc_32;
-    *(uint128_t *)((void *)a2 + 16) = *(uint128_t *)((void *)this + 16);
+    *(uint128_t *)(((char *)((void *)a2)) + 16) = *(uint128_t *)(((char *)((void *)this)) + 16);
     a2->f0x20_8 = this->f0x20_8;
     v1 = (struct class_1465e7ee8 *)this->f0x28_64;
     if (v1 != NULL) {

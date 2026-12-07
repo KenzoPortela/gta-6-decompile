@@ -7,7 +7,7 @@ uint64_t class_1463d3710::dtor()
 {
     void *v1;
 
-    this->vt = (void *)&g_1463d3710;
+    this->vt = ((struct class_1463d3710_vtbl *)((void *)&g_1463d3710));
     v1 = (void *)this->f0x10_64;
     if (v1 != NULL) {
         return VCALL(v1, 0)(v1, 1);

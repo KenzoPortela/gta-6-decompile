@@ -17,5 +17,5 @@ struct s_1411972c0_1 *sub_1458d1460(struct s_1458d1460_0 *a1)
     if (v1 == NULL) {
         return v1;
     }
-    return sub_1411972c0(a1, v1, 0);
+    return ((struct s_1400016d0_33 *)(sub_1411972c0(a1, v1, 0)));
 }

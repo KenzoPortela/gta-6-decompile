@@ -36,7 +36,7 @@ uint64_t sub_144f66800(uint32_t a1, void *a2)
     if (v1 != (uint64_t)sub_144f67220) {
         __indirect_jump(v1,   v1,   a2,   a2,   r8,   r9,   r10,   r11);
     }
-    return sub_144f67220(a2);
+    return ((uint64_t (*)(FD_ANYARGS))sub_144f67220)(a2);
 }
 
 void sub_144f66840(struct s_144f66840_0 *a1, uint16_t a2, uint8_t a3, struct s_144f66840_3 *a4, uint64_t a5)
@@ -94,7 +94,7 @@ uint64_t sub_144f668f0(struct s_144f668f0_0 *a1, uint8_t a2)
         do {
             v4 = a1->f0x0_64;
             if (((uint8_t)v4 & 7) == 0) {
-                sub_144f66800(2, (void *)a1 + 8,   &v1);
+                ((uint64_t (*)(FD_ANYARGS))sub_144f66800)(2, (void *)a1 + 8,   &v1);
                 return sub_144f66960(v1);
             }
             a1 = (struct s_144f668f0_0 *)(v4 & 0xfffffffffffffff8);

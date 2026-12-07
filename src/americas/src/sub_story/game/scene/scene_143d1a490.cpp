@@ -14,11 +14,11 @@ struct class_146543f00 *class_146543f00::vf0(uint32_t a2)
     uint64_t v5, v7, v9;
     bool v10;
 
-    sub_141227c50((void *)this + 32);
+    sub_141227c50(((struct s_1402f0ce0_36 *)(((char *)((void *)this)) + 32)));
     if (a2 == 0) {
         return this;
     }
-    v1 = *(ptr_u *)&g_1499ab2a0;
+    v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_1499ab2a0));
     v2 = ((uint64_t)this - v1->f0x0_64) / v1->f0x8_32;
     v3 = (*(uint32_u *)(v1->f0x28_64 + ((uint64_t)v2 << 2)) & 0xfffe0000) | v2;
     v4 = v3 < 0xfffe0000 ? v3 + 0x20000 : (v2 & 0x1ffff) | 0x20000;

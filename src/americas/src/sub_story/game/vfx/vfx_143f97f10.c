@@ -298,7 +298,7 @@ void sub_143f982a0(struct s_143f982a0_0 *a1, uint64_t a2, uint64_t a3)
             if (v28 != 0) {
                 v21 = (v21 & 0xffffffffffffff00) | v28;
             } else {
-                sub_144e7eea0(v27, (uint32_t)(int16_t)a1->f0x192_16, &local_42, 1,   &v24);
+                ((void (*)(FD_ANYARGS))sub_144e7eea0)(v27, (uint32_t)(int16_t)a1->f0x192_16, &local_42, 1,   &v24);
                 v21 = __clobbered_rdx;
                 a3 = __clobbered_r8;
             }

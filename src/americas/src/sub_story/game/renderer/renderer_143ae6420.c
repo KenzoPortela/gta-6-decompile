@@ -21,7 +21,7 @@ int8_t sub_143ae6420(struct s_143ae6420_0 *a1, void *a2)
     uint128_t v1;
     uint128_t local_28;
 
-    sub_140dd5d70(*(uint16_u *)(a1->f0x40_64 + 32),   &v1);
+    ((void (*)(FD_ANYARGS))sub_140dd5d70)(*(uint16_u *)(a1->f0x40_64 + 32),   &v1);
     local_28 = *(uint128_t *)a2;
     return sub_143ae66c0(a1, &local_28, v1);
 }
@@ -56,7 +56,7 @@ void sub_143ae64c0(struct s_143ae64c0_0 *a1, uint128_t a2, uint8_t a3, uint8_t a
 
     v1 = a5;
     v2 = (void *)sub_144fbe030(a1->f0x7e_8);
-    sub_14121abd0(a1->f0x40_64);
+    ((uint128_t (*)(FD_ANYARGS))sub_14121abd0)(a1->f0x40_64);
     v3 = sub_145310cd0(a1->f0x8_64);
     v4 = VCALL(v2, 18)(v2, v3, a1);
     local_58 = 0;

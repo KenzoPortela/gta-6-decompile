@@ -23,7 +23,7 @@ uint64_t class_1465f9120::vf8(uint32_t a2, uint32_t a3)
     if (this->f0xe0_16 == 0xffff) {
         v1 = this->vt->vf20(this, a2, 0);
         if (v1 != 0) {
-            v2 = (struct s_1452deef0_32 *)sub_145046be0(this);
+            v2 = (struct s_1452deef0_32 *)sub_145046be0(((struct s_1404a5170_0 *)(this)));
             if (v2 == NULL) {
                 return v1 + 4;
             }
@@ -38,12 +38,12 @@ uint64_t class_1465f9120::vf8(uint32_t a2, uint32_t a3)
             if (v4 == NULL) {
                 return v1 + 4;
             }
-            v5 = v4 + v3 * *(uint32_u *)&g_14ab73a8c;
-            if ((*(uint8_t *)(v5 + 1594) & 0x20) == 0) {
-                v6 = *(ptr_u *)(v5 + 800);
+            v5 = ((char *)(v4)) + v3 * *(uint32_u *)&g_14ab73a8c;
+            if ((*(uint8_t *)(((char *)(v5)) + 1594) & 0x20) == 0) {
+                v6 = ((struct s_142f3fa20_35 *)(*(ptr_u *)(((char *)(v5)) + 800)));
                 if (v6 != NULL) {
-                    if ((uint8_t)sub_144ebef60(v6, a2) != 0) {
-                        v7 = sub_14461b310(v6, a2);
+                    if ((uint8_t)sub_144ebef60(((struct s_140004850_16 *)(v6)), a2) != 0) {
+                        v7 = ((uint64_t)(sub_14461b310(v6, a2)));
                         return v7 != 0 ? v7 : v1 + 4;
                     }
                 }
@@ -66,13 +66,13 @@ uint64_t class_1465f9120::vf8(uint32_t a2, uint32_t a3)
     }
     v10 = 0;
     do {
-        v11 = *(uint16_u *)((void *)this + (v10 << 1) + 180);
+        v11 = *(uint16_u *)(((char *)((void *)this)) + (v10 << 1) + 180);
         if (v11 == 0xffff) goto continue_b8;
         v12 = *(ptr_u *)&g_14ab73aa0;
         if (v12 == NULL) goto continue_b8;
-        v13 = *(ptr_u *)(v12 + (uint64_t)this->f0x7e_8 * 0x8ad0 + 0x8ab8);
+        v13 = *(ptr_u *)(((char *)(v12)) + (uint64_t)this->f0x7e_8 * 0x8ad0 + 0x8ab8);
         if (v13 == NULL) goto continue_b8;
-        v14 = v13 + v11 * *(uint32_u *)&g_14ab73a88;
+        v14 = ((char *)(v13)) + v11 * *(uint32_u *)&g_14ab73a88;
         v15 = VCALL(v14, 8)(v14, a2, a3);
         if (v15 != 0) {
             return v15;

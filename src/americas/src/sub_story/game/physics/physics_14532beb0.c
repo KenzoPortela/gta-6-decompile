@@ -912,7 +912,7 @@ void sub_14532cec0(struct s_14532cec0_0 *a1, struct s_14532d650_1 *a2, struct s_
     if (*(uint8_t *)&local_d8[151] != 0) {
         a1->f0x4f4_64 = 0;
     }
-    sub_14532d4c0(  &v26,   &v27);
+    ((uint64_t (*)(FD_ANYARGS))sub_14532d4c0)(  &v26,   &v27);
     v28 = a1->f0x1f4_32;
     *(ptr_u *)&local_d8[136] = a1;
     v29 = concat256_128(v26, v27);

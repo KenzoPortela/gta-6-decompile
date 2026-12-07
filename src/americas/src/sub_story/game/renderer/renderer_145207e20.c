@@ -50,7 +50,7 @@ uint64_t sub_145207e20(struct s_145207e20_0 *a1, struct s_145207e20_1 *a2, void 
 
 void sub_145207f10(struct s_145207f10_0 *a1, struct s_145207f10_1 *a2)
 {
-    sub_14034f940((void *)a1 + 0x12300, a2->f0x50_64);
+    ((void (*)(FD_ANYARGS))sub_14034f940)((void *)a1 + 0x12300, a2->f0x50_64);
     a2->f0x40_64 = a1->f0x47160_64;
     a1->f0x47160_64 = (uint64_t)a2;
     return;

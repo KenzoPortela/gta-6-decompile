@@ -557,7 +557,7 @@ break_b45:
                                     do {
                                         v149 = v125->f0x0_64;
                                         if (((uint8_t)v149 & 7) == 0) {
-                                            sub_144f66800(2, (void *)v125 + 8,   &v128);
+                                            ((uint64_t (*)(FD_ANYARGS))sub_144f66800)(2, (void *)v125 + 8,   &v128);
                                             a1 = (struct s_1452ed970_0 *)local_148;
                                             v111 = *(uint64_u *)local_140;
                                             goto L_b152;
@@ -678,7 +678,7 @@ break_b45:
                                 do {
                                     v186 = v162->f0x0_64;
                                     if (((uint8_t)v186 & 7) == 0) {
-                                        sub_144f66800(2, (void *)v162 + 8,   &v165);
+                                        ((uint64_t (*)(FD_ANYARGS))sub_144f66800)(2, (void *)v162 + 8,   &v165);
                                         a1 = (struct s_1452ed970_0 *)local_148;
                                         v111 = *(uint64_u *)local_140;
                                         goto L_b61;
@@ -723,7 +723,7 @@ break_b45:
         v191 = *(ptr_u *)(v4 + (v190 << 3));
         while (v191 != NULL) {
             v192 = (struct s_1452ed970_47 *)v191->f0x10_64;
-            sub_144d9c130(v191, 24);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v191, 24);
             v191 = v192;
         }
         v190 = v190 + 1;

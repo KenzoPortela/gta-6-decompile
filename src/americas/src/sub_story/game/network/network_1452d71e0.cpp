@@ -46,7 +46,7 @@ int32_t sub_1452d71e0(struct s_1452d71e0_0 *a1, struct class_1466c8688 *a2, stru
     v3 = (struct s_1452d71e0_34 *)a5;
     v4 = (void *)a8;
     local_50 = (uint64_t)a1;
-    sub_144eae690(a2);
+    sub_144eae690(((struct s_14013ca70_0 *)(a2)));
     v5 = (struct s_1452d71e0_32 *)a2->f0x40_64;
     v6 = (struct s_1404e1fb0_0 *)a2->f0x38_64;
     if (((uint64_t)v5 | (uint64_t)v6) == 0) {
@@ -76,15 +76,15 @@ int32_t sub_1452d71e0(struct s_1452d71e0_0 *a1, struct class_1466c8688 *a2, stru
                 v19 = v17 >> 7;
                 for (;;) {
                     v20 = v19 & v13;
-                    v21 = v12 + (uint64_t)v20 * 272;
+                    v21 = ((char *)(v12)) + (uint64_t)v20 * 272;
                     v22 = *(uint128_t *)v21;
                     v23 = movemask8x16(v_eq8x16(v22, v_shuffle8x16(v18, v18, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
                     if (v23 != 0) {
-                        v24 = v21 + 16;
+                        v24 = ((char *)(v21)) + 16;
                         v25 = (uint16_t)v23;
                         for (;;) {
                             v26 = ctz32(v25);
-                            if (*(uint64_u *)(v24 + (v26 << 4)) == v14) {
+                            if (*(uint64_u *)(((char *)(v24)) + (v26 << 4)) == v14) {
                                 if ((v26 | (v20 << 4)) != -1) {
                                     return 4;
                                 }
@@ -105,7 +105,7 @@ int32_t sub_1452d71e0(struct s_1452d71e0_0 *a1, struct class_1466c8688 *a2, stru
             } else if ((uint8_t)sub_1452d7540(v8, v9, 13) != 0) {
                 v7 = 7;
             } else {
-                sub_144ff6a30(a2, a3);
+                sub_144ff6a30(((struct s_14013ca70_0 *)(a2)), a3);
                 v28 = v4 != NULL;
                 v29 = v28;
                 if (v28) {
@@ -122,13 +122,13 @@ int32_t sub_1452d71e0(struct s_1452d71e0_0 *a1, struct class_1466c8688 *a2, stru
                     v33 = v30 * 1196;
                     for (;;) {
                         v34 = v3->f0x0_64 + v32;
-                        v35 = *(ptr_u *)v34;
+                        v35 = ((struct class_146370990 *)(*(ptr_u *)v34));
                         a4->f0x10_64 = v34;
                         a4->f0x18_8 = 0;
                         v36 = (void *)(*(uint64_u *)v2 + v33);
                         v37 = (uint64_t)v35->vt->vf11;
                         if (v37 == (uint64_t)class_1463763a0__vf11) {
-                            v38 = class_1463763a0__vf11((struct class_1463763a0 *)v35, a4, v36, a3);
+                            v38 = class_1463763a0__vf11((struct class_1463763a0 *)v35, a4, ((struct s_140067d10_2 *)(v36)), a3);
                         } else if (v37 != (uint64_t)class_146370990__vf11) {
                             if (v37 != (uint64_t)class_146376da0__vf11) {
                                 v38 = ((fn_t)v37)(v35, a4, v36, a3);
@@ -136,11 +136,11 @@ int32_t sub_1452d71e0(struct s_1452d71e0_0 *a1, struct class_1466c8688 *a2, stru
                                 v38 = class_146376da0__vf11((struct class_146376da0 *)v35, a4, __noarg, a3);
                             }
                         } else {
-                            v38 = class_146370990__vf11(v35, a4, v36, a3);
+                            v38 = class_146370990__vf11(v35, ((struct s_140067990_1 *)(a4)), v36, a3);
                         }
                         if ((uint8_t)v38 == 0) goto continue_b19;
                         if ((v29 & 1) == 0) {
-                            sub_1451c63c0(a1->f0x17510_64, v1, a3, 1);
+                            sub_1451c63c0(((void *)(a1->f0x17510_64)), v1, a3, 1);
                         }
                         v39 = v35->vt->vf12(v35);
                         v29 = 1;
@@ -199,7 +199,7 @@ int8_t class_146376da0__vf11(struct class_146376da0 *self, struct s_1452d75a0_1 
     if (v1 == NULL) {
         v2 = 0;
     } else {
-        v3 = ((struct class_146376da0 *)(self))->sub_1452d75d0(v1 + 32, a4);
+        v3 = ((uint64_t)(((struct class_146376da0 *)(self))->sub_1452d75d0(((struct s_1400682f0_33 *)(((char *)(v1)) + 32)), a4)));
         v2 = v3 != 0;
     }
     return v2;

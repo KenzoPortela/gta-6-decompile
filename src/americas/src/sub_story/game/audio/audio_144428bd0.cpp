@@ -37,9 +37,9 @@ int8_t class_146602d50::vf4(struct s_14004dc20_0 *a2)
         return 1;
     }
     if (this->f0x18_8 == 1 && v2->f0x30_8 == 3) {
-        v5 = sub_144e58940(v2->f0x9c_32);
+        v5 = ((uint64_t)(sub_144e58940(v2->f0x9c_32)));
         if (v5 != 0) {
-            v6 = (struct s_144428bd0_35 *)sub_144ffa120(v3, v5);
+            v6 = (struct s_144428bd0_35 *)sub_144ffa120(v3, ((void *)(v5)));
             if (v6 != NULL) {
                 return (v6->f0x215_8 & 4) >> 2;
             }

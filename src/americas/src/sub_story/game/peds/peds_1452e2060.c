@@ -154,7 +154,7 @@ void sub_1452e2060(struct s_1452e2060_0 *a1, void *a2)
         }
         sub_145225c60(sub_144fa1020(*(uint32_u *)(*(uint64_u *)a2 + 156)), local_4a8, 0);
         v26 = (void *)v10 + 48;
-        sub_144fa06a0(v26, local_4b8, 0);
+        ((int32_t (*)(FD_ANYARGS))sub_144fa06a0)(v26, local_4b8, 0);
         v27 = sub_1436dca50(v24->f0x10_32, local_4b8);
         v28 = *(uint32_u *)&local_4a8[8];
         sub_144fa06a0(v26, local_4c8);

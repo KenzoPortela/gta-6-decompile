@@ -955,7 +955,7 @@ void sub_1442b9a20(struct s_1442b9a20_0 *a1, struct s_1442b9a20_1 *a2, struct s_
         if (v12 != NULL) {
             v13 = v12 + v9 * v8->f0x8_32;
             if ((uint8_t)sub_1450e1330(*(uint64_u *)(v13 + 40), 21) != 0) {
-                if ((uint8_t)sub_1412e22d0(*(uint64_u *)(v13 + 840), 21)   != 0) {
+                if ((uint8_t)((int32_t (*)(FD_ANYARGS))sub_1412e22d0)(*(uint64_u *)(v13 + 840), 21)   != 0) {
                     sub_1412f69b0(v13, 0.0, 1, 0); return;
                 }
             }

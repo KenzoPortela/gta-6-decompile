@@ -123,7 +123,7 @@ int32_t sub_145326aa0(struct s_145326aa0_0 *a1, struct s_145326aa0_1 *a2, uint32
                 v27 = sub_144f20050(*(uint32_u *)v16);
                 if (v27 != 0) {
                     v28 = *(uint128_t *)&local_a8[48];
-                    sub_14534ea50(v27 + 24, 0, 1,   &v29);
+                    ((void * (*)(FD_ANYARGS))sub_14534ea50)(v27 + 24, 0, 1,   &v29);
                     v30 = v_fsub32x4(v28, local_e8);
                     v31 = v_shuffle32x4(v_fmul32x4(v30, v30), 0, 0, 1, 2, 7);
                     v32 = v_fadd32x4(v_shuffle32x4(v31, v31, 0, 2, 4, 6), v_shuffle32x4(v31, v31, 1, 3, 5, 7));

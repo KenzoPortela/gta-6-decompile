@@ -135,7 +135,7 @@ int32_t sub_144341e10(struct s_1400d0320_1 *a1, struct s_144341e10_1 *a2, struct
     if ((uint8_t)a4 != 0) {
         v13->f0x60_8 = 1;
     }
-    sub_1400d0610(local_8d8, 0, 4, 0);
+    ((int32_t (*)(FD_ANYARGS))sub_1400d0610)(local_8d8, 0, 4, 0);
     v14 = *(uint16_u *)&local_de8[28];
     if (v14 == 0) {
         v15 = 0;

@@ -49,7 +49,7 @@ int32_t sub_145361d00(void *a1, struct s_145361d00_1 *a2)
                 v7 = 1.0f;
                 goto L_b12;
             }
-            sub_144de4b40(*(uint32_u *)local_138, *(uint32_u *)&local_138[4], __noarg, __noarg,   &v8);
+            ((void (*)(FD_ANYARGS))sub_144de4b40)(*(uint32_u *)local_138, *(uint32_u *)&local_138[4], __noarg, __noarg,   &v8);
             if (!(*(float_u *)&local_138[8] - as_f32((uint32_t)v8) > v6)) {
                 v7 = 1.0f;
                 goto L_b12;

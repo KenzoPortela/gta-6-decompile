@@ -22,9 +22,9 @@ uint64_t sub_145402560(struct s_145402560_0 *a1)
 
 void class_146187b70::dtor_7()
 {
-    this->vt = (void *)&g_146187b70;
+    this->vt = ((struct class_146187b70_vtbl *)((void *)&g_146187b70));
     if (this->f0x8_64 != 0) {
-        sub_140993770(this); return;
+        sub_140993770(((struct class_1463b6720 *)(this))); return;
     }
     return;
 }
@@ -56,7 +56,7 @@ uint64_t sub_1454025c0(struct s_1454025c0_0 *a1, struct s_1454025c0_1 *a2)
             if ((uint32_t)(v5 ? 0 : (uint64_t)v4) != 1) break;
         }
     }
-    v6 = (void *)a1 + 112;
+    v6 = ((char *)((void *)a1)) + 112;
     for (;;) {
         v7 = *(ptr_u *)v6;
         if (v7 == NULL) break;
@@ -74,13 +74,13 @@ uint64_t sub_1454025c0(struct s_1454025c0_0 *a1, struct s_1454025c0_1 *a2)
         do {
             v11 = (void *)a1->f0x58_64;
             v12 = v9;
-            v13 = v11 + v12 * 48;
-            if (*(uint32_u *)(v13 + 36) != a2->f0x10_32) goto continue_b8;
+            v13 = ((char *)(v11)) + v12 * 48;
+            if (*(uint32_u *)(((char *)(v13)) + 36) != a2->f0x10_32) goto continue_b8;
             v14 = v10 - 1;
             if (v14 != v9) {
-                v15 = v11 + (uint64_t)v14 * 48;
+                v15 = ((char *)(v11)) + (uint64_t)v14 * 48;
                 v16 = *(v256_u *)v15;
-                *(v256_u *)(v13 + 16) = *(v256_u *)(v15 + 16);
+                *(v256_u *)(((char *)(v13)) + 16) = *(v256_u *)(((char *)(v15)) + 16);
                 *(v256_u *)v13 = v16;
                 v12 = a1->f0x54_32 - 1;
             }

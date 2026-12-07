@@ -101,7 +101,7 @@ void sub_1440d78d0(struct s_1440d78d0_0 *a1)
         v5 = v5 + 8;
     } while (v5 != v6);
     if (v7 != 0) {
-        sub_144da3570(local_38, 248);
+        ((uint64_t (*)(FD_ANYARGS))sub_144da3570)(local_38, 248);
         v19 = (uint8_t)sub_144da3550(*(uint64_u *)&local_38[8]);
         *(uint64_u *)local_38 = v4;
         *(uint32_u *)&local_38[8] = v7;

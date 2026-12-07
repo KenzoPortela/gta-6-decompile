@@ -18,12 +18,12 @@ struct class_146672830 *class_146672830::vf4()
     struct class_146672830 *v15;
     uint128_t local_68;
 
-    v1 = *(uint128_t *)((void *)this + 528);
+    v1 = *(uint128_t *)(((char *)((void *)this)) + 528);
     v2 = this->f0x234_32;
     v3 = this->f0x270_32;
     v4 = this->f0x254_32;
     v5 = this->f0x15c_32;
-    v6 = *(ptr_u *)&g_14ab56668;
+    v6 = ((struct class_146628a10 *)(*(ptr_u *)&g_14ab56668));
     v7 = v6->f0x20_64;
     for (;;) {
         if ((uint32_t)v7 == 0x1fffe) break;
@@ -37,7 +37,7 @@ struct class_146672830 *class_146672830::vf4()
             *(uint32_u *)v13 = *(uint32_u *)v13 | v6->f0x30_32;
             v14 = (void *)v6->f0x0_64;
             if (v14 == NULL) break;
-            v15 = v14 + v6->f0x8_32 * (uint32_t)v7;
+            v15 = ((struct class_146672830 *)(((char *)(v14)) + v6->f0x8_32 * (uint32_t)v7));
             if (v6->f0x18_64 != 0) {
                 sub_14004c030(v6, v15);
             }

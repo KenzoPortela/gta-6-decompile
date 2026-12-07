@@ -9,7 +9,7 @@ void class_146690680::dtor()
 {
     void *v1, *v2;
 
-    this->vt = (void *)&g_146690680;
+    this->vt = ((struct class_146690680_vtbl *)((void *)&g_146690680));
     v1 = (void *)this->f0x190_64;
     if (v1 != NULL) {
         VCALL(v1, 0)(v1, 1);

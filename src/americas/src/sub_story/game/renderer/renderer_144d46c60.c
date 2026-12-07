@@ -274,7 +274,7 @@ void sub_144d46fe0(void *a1, struct s_144d46fe0_1 *a2)
     uint128_t v1;
 
     if (a2 != NULL) {
-        sub_1445c3080(a2->f0x88_64,   &v1);
+        ((uint64_t (*)(FD_ANYARGS))sub_1445c3080)(a2->f0x88_64,   &v1);
         *(double_u *)a1 = (double)as_f32((uint32_t)v1);
     }
     return;

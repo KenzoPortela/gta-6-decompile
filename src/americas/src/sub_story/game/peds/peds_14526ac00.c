@@ -7,7 +7,7 @@
 uint64_t sub_14526ac00(struct s_14526ac10_0 *a1)
 {
     if (a1 != NULL) {
-        return sub_14526ac10(a1);
+        return ((uint64_t (*)(FD_ANYARGS))sub_14526ac10)(a1);
     }
     return 0;
 }

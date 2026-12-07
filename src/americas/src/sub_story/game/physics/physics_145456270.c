@@ -255,7 +255,7 @@ void sub_1454566f0(struct s_1454566f0_0 *a1, uint8_t a2, void *a3)
         *(uint128_t *)v22 = v23;
         v61 = v_fneg32x4(v_shuffle32x4(v55, v55, 1, 2, 4, 7));
         *(uint128_t *)v54 = v_fadd32x4(v55, v_fmuladd32x4(v61, v_shuffle32x4(v18, v18, 2, 0, 5, 7), v59));
-        sub_145456c30(v57, a1, __noarg);
+        ((void (*)(FD_ANYARGS))sub_145456c30)(v57, a1, __noarg);
         v62 = *(ptr_u *)v15;
         v63 = *(uint128_t *)(v62 + 48);
         v64 = *(uint128_t *)(v62 + 224);

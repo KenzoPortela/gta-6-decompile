@@ -38,7 +38,7 @@ void sub_14534f110(struct s_14534f110_0 *a1, struct s_14534f110_1 *a2, struct s_
     v4 = a1->f0x20_f32;
     v5 = v_fmuladd32x4(v_shuffle32x4(v3, v3, 0, 0, 0, 0), *(uint128_u *)((void *)a4 + 368), v_fmuladd32x4(v_shuffle32x4(v2, v2, 0, 0, 0, 0), *(uint128_u *)((void *)a4 + 352), v_fmuladd32x4(*(uint128_t *)((void *)a4 + 336), v_shuffle32x4(v1, v1, 0, 0, 0, 0), *(uint128_u *)((void *)a4 + 384))));
     local_e8 = v5;
-    sub_1406338e0(a3, &local_e8, v4,   &v6);
+    ((void (*)(FD_ANYARGS))sub_1406338e0)(a3, &local_e8, v4,   &v6);
     if (!f32_lessgreater(as_f32((uint32_t)v6), -100000000.0f) && !f32_unordered(as_f32((uint32_t)v6), -100000000.0f)) {
         return;
     }

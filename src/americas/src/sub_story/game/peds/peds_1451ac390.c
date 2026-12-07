@@ -73,12 +73,12 @@ int8_t sub_1451ac390(struct s_1451ac390_0 *a1, struct s_1451ac390_1 *a2)
                     v17 = (struct s_1451ac390_38 *)((fn_t)v14)(v15, a2, v11);
                 } else {
                     if (v14 == (uint64_t)sub_145ebe150) {
-                        v17 = (struct s_1451ac390_38 *)sub_144dd7510(*(uint32_u *)(v15 + 156), 80);
+                        v17 = (struct s_1451ac390_38 *)((uint64_t (*)(FD_ANYARGS))sub_144dd7510)(*(uint32_u *)(v15 + 156), 80);
                         if (v17 == NULL || v17->f0xfa_8 != 1) goto continue_b41;
                         return 1;
                     }
                     if (v14 == (uint64_t)sub_145ebe180) {
-                        v18 = sub_144da10f0(*(uint32_u *)(v15 + 156), 128);
+                        v18 = ((uint64_t (*)(FD_ANYARGS))sub_144da10f0)(*(uint32_u *)(v15 + 156), 128);
                         v19 = a2->f0x34_32;
                         if (v19 == 3) {
                             if (v18 == 0) goto continue_b41;
@@ -130,12 +130,12 @@ int8_t sub_1451ac390(struct s_1451ac390_0 *a1, struct s_1451ac390_1 *a2)
                             v17 = (struct s_1451ac390_38 *)((fn_t)v36)(v34, a2);
                         } else {
                             if (v36 == (uint64_t)sub_145ebe150) {
-                                v17 = (struct s_1451ac390_38 *)sub_144dd7510(*(uint32_u *)(v34 + 156), 80);
+                                v17 = (struct s_1451ac390_38 *)((uint64_t (*)(FD_ANYARGS))sub_144dd7510)(*(uint32_u *)(v34 + 156), 80);
                                 if (v17 == NULL || v17->f0xfa_8 != 1) goto continue_b21;
                                 return 1;
                             }
                             if (v36 == (uint64_t)sub_145ebe180) {
-                                v37 = sub_144da10f0(*(uint32_u *)(v34 + 156), 128);
+                                v37 = ((uint64_t (*)(FD_ANYARGS))sub_144da10f0)(*(uint32_u *)(v34 + 156), 128);
                                 v38 = a2->f0x34_32;
                                 if (v38 == 3) {
                                     if (v37 == 0) goto continue_b21;

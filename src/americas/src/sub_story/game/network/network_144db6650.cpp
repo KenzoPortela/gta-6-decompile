@@ -16,7 +16,7 @@ int8_t class_146676980::vf2()
 
     v1 = (void *)this->f0x40_64;
     if (v1 != NULL) {
-        sub_144db6690(*(uint64_u *)(this->f0x28_64 + 16), v1 + 1712);
+        sub_144db6690(((struct s_140034d40_0 *)(*(uint64_u *)(this->f0x28_64 + 16))), ((struct s_14003bdc0_0 *)(((char *)(v1)) + 1712)));
     }
     ((struct class_146676800 *)((struct class_146676800 *)this))->vf2();
     return 1;
@@ -36,7 +36,7 @@ void sub_144db66a0(struct s_140034d40_0 *a1, struct s_144db66c0_0 *a2)
 void sub_144db66c0(struct s_144db66c0_0 *a1)
 {
     sub_144dd1b90(a1);
-    sub_140018ce0(a1->f0x8_64);
+    sub_140018ce0(((void *)(a1->f0x8_64)));
     a1->f0x28_16 = 0;
     a1->f0x8_64 = 0;
     return;

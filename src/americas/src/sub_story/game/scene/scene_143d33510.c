@@ -34,7 +34,7 @@ void sub_143d33510(uint64_t a1, uint32_t a2)
     if ((uint8_t)sub_1450c9890(v4) != 0) {
         v5 = 1;
     } else {
-        sub_14524fbf0(v4,   &v6);
+        ((void (*)(FD_ANYARGS))sub_14524fbf0)(v4,   &v6);
         if (as_f32((uint32_t)v6) >= 1.0f) {
             v5 = 1;
         } else if ((uint8_t)sub_140191410(v4) != 0) {

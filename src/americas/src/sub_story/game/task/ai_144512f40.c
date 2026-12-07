@@ -18,7 +18,7 @@ uint64_t sub_144512f40(uint8_t a1)
         if (v1 != NULL) {
             v2 = *(ptr_u *)((void *)v1 + 4296);
             if (v2 != NULL) {
-                return sub_141d14220(v2);
+                return ((uint64_t (*)(FD_ANYARGS))sub_141d14220)(v2);
             }
         }
     }

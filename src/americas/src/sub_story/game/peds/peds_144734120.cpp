@@ -19,8 +19,8 @@ struct class_14653b5d0 *sub_144734120(uint32_t a1, struct s_145224ba0_1 *a2)
     struct class_14653b5d0 *v10;
     uint8_t local_58[72];
 
-    sub_145224aa0(local_58, a2);
-    v1 = *(ptr_u *)&g_14ab56668;
+    sub_145224aa0(((struct s_1400ff690_0 *)(local_58)), a2);
+    v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_14ab56668));
     v2 = v1->f0x20_64;
     for (;;) {
         if ((uint32_t)v2 == 0x1fffe) break;
@@ -34,11 +34,11 @@ struct class_14653b5d0 *sub_144734120(uint32_t a1, struct s_145224ba0_1 *a2)
             *(uint32_u *)v8 = *(uint32_u *)v8 | v1->f0x30_32;
             v9 = (void *)v1->f0x0_64;
             if (v9 == NULL) break;
-            v10 = v9 + v1->f0x8_32 * (uint32_t)v2;
+            v10 = ((struct class_14653b5d0 *)(((char *)(v9)) + v1->f0x8_32 * (uint32_t)v2));
             if (v1->f0x18_64 != 0) {
                 sub_14004c030(v1, v10);
             }
-            ((struct class_14653b5d0 *)(v10))->ctor(local_58, a1, 0.34906584f, 0);
+            ((struct class_14653b5d0 *)(v10))->ctor(((struct s_1401013c0_1 *)(local_58)), a1, 0.34906584f, 0);
             return v10;
         }
         v2 = v6 ? v2 : v5;

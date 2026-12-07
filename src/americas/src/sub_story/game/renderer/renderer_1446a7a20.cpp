@@ -45,30 +45,30 @@ void sub_1446a7a20(struct class_146660ef0 *a1, struct s_1446a7a20_1 *a2, uint128
     }
     *(uint32_u *)&local_3f0[800] = 0;
     if ((int32_t)a2->f0x1c98_32 >= 1) {
-        v2 = (void *)a2 + 5320;
+        v2 = ((char *)((void *)a2)) + 5320;
         v3 = 0;
         do {
-            v4 = *(uint32_u *)(v2 + v3 * 40 + 16);
+            v4 = *(uint32_u *)(((char *)(v2)) + v3 * 40 + 16);
             if (v4 == 0x1ffff) goto continue_b23;
-            v5 = *(ptr_u *)&g_14abb6918;
+            v5 = ((struct s_140001440_34 *)(*(ptr_u *)&g_14abb6918));
             v6 = v4 & 0x1ffff;
             v7 = *(uint32_u *)(v5->f0x28_64 + ((uint64_t)v6 << 2));
             if ((~v7 & v5->f0x30_32) != 0) goto continue_b23;
             if ((v7 & 0x7fe0000) != (v4 & 0xfffe0000)) goto continue_b23;
             v8 = (void *)v5->f0x0_64;
             if (v8 == NULL) goto continue_b23;
-            v9 = v8 + v6 * v5->f0x8_32;
-            v10 = v9 + 156;
+            v9 = ((char *)(v8)) + v6 * v5->f0x8_32;
+            v10 = ((char *)(v9)) + 156;
             if ((uint8_t)sub_1410211a0(*(uint32_u *)v10, 22) != 0) goto continue_b23;
-            if ((uint8_t)sub_1414941d0(v9) != 0) goto continue_b23;
-            v11 = sub_145311f50(*(uint32_u *)v10);
+            if ((uint8_t)sub_1414941d0(((struct s_1400016d0_33 *)(v9))) != 0) goto continue_b23;
+            v11 = ((uint64_t)(sub_145311f50(*(uint32_u *)v10)));
             if (v11 == 0) goto continue_b23;
-            v12 = (struct s_144ff9ef0_0 *)sub_145311e70(v11);
+            v12 = (struct s_144ff9ef0_0 *)sub_145311e70(((void *)(v11)));
             if ((uint8_t)sub_145311e60(v12) == 0) goto continue_b23;
             sub_144ff9ee0(v12, &local_408, 0);
-            local_428 = *(uint128_t *)(v9 + 112);
+            local_428 = *(uint128_t *)(((char *)(v9)) + 112);
             sub_144dc3790(&local_428, &local_418);
-            v13 = *(uint128_t *)(v9 + 80);
+            v13 = *(uint128_t *)(((char *)(v9)) + 80);
             v14 = v_fsub32x4(local_408, local_418);
             v15 = v_shuffle32x4(v_fmul32x4(v14, v14), 0, 0, 1, 2, 7);
             v16 = v_fadd32x4(v_shuffle32x4(v15, v15, 0, 2, 4, 6), v_shuffle32x4(v15, v15, 1, 3, 5, 7));
@@ -181,7 +181,7 @@ void sub_1446a7a20(struct class_146660ef0 *a1, struct s_1446a7a20_1 *a2, uint128
         *(uint32_u *)(v60 + 100) = v49;
         v43 = *(uint32_u *)&local_3f0[800];
     continue_b42:
-        v61 = *(ptr_u *)(local_3f0 + ((int64_t)v43 << 4) - 16);
+        v61 = ((struct s_1400016d0_33 *)(*(ptr_u *)(local_3f0 + ((int64_t)v43 << 4) - 16)));
         *(uint32_u *)&local_3f0[800] = v43 - 1;
         sub_140d00480(v61, 22);
         v62 = v41 + 1;

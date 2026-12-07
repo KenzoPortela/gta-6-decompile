@@ -46,7 +46,7 @@ void class_146679700::vf2(struct s_140004ce0_1 *a2)
     }
     if (v2 > 16777215) {
         if (v2 == 16777216 || v2 == 16777218) {
-            sub_144ea36a0(this); return;
+            sub_144ea36a0(((struct class_146675d60 *)(this))); return;
         }
     } else {
         if (v2 != 786458 && v2 != 851994) {
@@ -54,10 +54,10 @@ void class_146679700::vf2(struct s_140004ce0_1 *a2)
         }
         v5 = 0;
         do {
-            v6 = (void *)this + v5;
-            v7 = *(uint64_u *)(v6 + 48);
+            v6 = ((char *)((void *)this)) + v5;
+            v7 = *(uint64_u *)(((char *)(v6)) + 48);
             if (v7 == (uint64_t)sub_1453a5bc0 || v7 == (uint64_t)sub_144f9e650 || v7 == (uint64_t)sub_1451cf5c0) {
-                ((fn_t)v7)(*(uint64_u *)(*(uint64_u *)a2->f0x0_64 + 40), this->f0x8_64, *(uint32_u *)(v6 + 64), *(uint64_u *)(v6 + 56));
+                ((fn_t)v7)(*(uint64_u *)(*(uint64_u *)a2->f0x0_64 + 40), this->f0x8_64, *(uint32_u *)(((char *)(v6)) + 64), *(uint64_u *)(((char *)(v6)) + 56));
             }
             v5 = v5 + 24;
         } while (v5 != 456);

@@ -80,7 +80,7 @@ void sub_14581bf90(struct class_1466a8e70 *a1, struct s_14581bf90_1 *a2, struct 
         *(v256_u *)&local_d8[80] = v256(0, 0, 0, 0);
         *(uint64_u *)&local_d8[112] = 0x100000000;
         if (v13->f0x8_8 == 0) {
-            sub_1455db994(0);
+            ((void (*)(FD_ANYARGS))sub_1455db994)(0);
         }
     } else {
         *(v256_u *)&local_d8[80] = v256(0, 0, 0, 0);

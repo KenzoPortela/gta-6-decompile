@@ -117,6 +117,6 @@ int8_t sub_1457cf610(struct s_140885620_0 *a1, uint32_t a2)
     uint128_t v1, v2;
 
     v1 = sub_140885620(a1, a2);
-    sub_140d55ce0(*(uint32_u *)&g_14a1e8470, *(uint32_u *)&g_14a1e8474,   &v2);
+    ((uint64_t (*)(FD_ANYARGS))sub_140d55ce0)(*(uint32_u *)&g_14a1e8470, *(uint32_u *)&g_14a1e8474,   &v2);
     return as_f32((uint32_t)v1) > as_f32((uint32_t)v2);
 }

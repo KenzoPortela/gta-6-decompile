@@ -157,7 +157,7 @@ L_b26:
     v21 = (uint8_t)sub_1457d1070(a1, &local_a8, &local_98, insert128(v31, as_u32(v32), 0, 32), &local_88, v39, v30, &local_108);
 L_b15:
     local_b8 = local_108;
-    sub_14188e470(a1, &local_b8,   &v40);
+    ((void (*)(FD_ANYARGS))sub_14188e470)(a1, &local_b8,   &v40);
     if (v5->f0x526_8 == 1) {
         v41 = ((uint64_t)v22 & 0xffffffffffffff00) | v5->f0x5ce_8;
     } else {

@@ -216,7 +216,7 @@ void sub_144b91250(struct s_144b91250_0 *a1, struct s_144b91250_1 *a2, uint8_t a
         v3 = v2;
     } else {
         v4 = v2 >> 1;
-        sub_143223690((void *)a1 + 24, (v2 > 1 ? v4 : 1) + v2, (uint8_t)v4);
+        ((void (*)(FD_ANYARGS))sub_143223690)((void *)a1 + 24, (v2 > 1 ? v4 : 1) + v2, (uint8_t)v4);
         v3 = a1->f0x1c_32;
     }
     v5 = (void *)a1->f0x20_64;

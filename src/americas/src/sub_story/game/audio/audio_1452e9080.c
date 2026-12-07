@@ -318,7 +318,7 @@ int32_t sub_1452e94d0(int32_t a1, struct s_1452e94d0_1 *a2, uint64_t a3)
                     v4 = (uint32_t)v4 + 1;
                 }
                 if (!v6 && (int32_t)v11 < v10) {
-                    sub_140518ef0(v7, a3,   &v11);
+                    ((void (*)(FD_ANYARGS))sub_140518ef0)(v7, a3,   &v11);
                     if (*(int32_u *)&g_14927f8b4 >= 25) {
                         return v2;
                     }

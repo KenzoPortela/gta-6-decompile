@@ -41,7 +41,7 @@ void sub_14581e0b0(struct class_1463bf710 *a1, struct s_14581e0b0_1 *a2)
     sub_141a8b6c0(a1, local_48, &local_50);
     v1 = a1->f0x424_32;
     v2 = (struct s_14581e230_1 *)local_50;
-    sub_145a0d710(a2, v2, v1, a1->f0x440_32,   &v3);
+    ((void (*)(FD_ANYARGS))sub_145a0d710)(a2, v2, v1, a1->f0x440_32,   &v3);
     v4 = (uint32_t)a1->f0x148_16 & 8;
     sub_145a0d870(a2, v1, v2, (__clobbered_r9 & 0xffffffffffffff00) | (uint8_t)(v4 == 0), (uint8_t)(v4 >> 3), (uint32_t)v3, 0);
     v5 = a1->f0x158_32;

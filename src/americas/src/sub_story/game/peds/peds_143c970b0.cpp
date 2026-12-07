@@ -21,23 +21,23 @@ void sub_143c970b0(struct s_143c970b0_0 *a1, uint32_t a2)
     }
     a1->f0x218_32 = a2;
     v1 = (struct s_143c970b0_32 *)a1->f0xd0_64;
-    memcpy(local_b8, (void *)v1 + 8, 136);
+    memcpy(local_b8, ((char *)((void *)v1)) + 8, 136);
     local_c0 = (uint64_t)&g_1465f67f8;
     v2 = v1->f0x90_64;
     *(uint64_u *)&local_b8[136] = v2;
     if (a1->f0x21c_8 == 1) {
-        ((struct class_1465f67f8 *)((struct class_1465f67f8 *)local_158))->ctor(&local_c0, (void *)a1 + 368);
+        ((struct class_1465f67f8 *)((struct class_1465f67f8 *)local_158))->ctor(((struct s_1401180c0_34 *)(&local_c0)), ((struct s_140a8fd70_0 *)(((char *)((void *)a1)) + 368)));
         memcpy(local_b8, local_150, 136);
         v2 = *(uint64_u *)&local_150[136];
         *(uint64_u *)&local_b8[136] = v2;
     }
     v3 = (struct s_140a8fd70_0 *)sub_1403fb7d0(a2);
     if (v3 != NULL) {
-        ((struct class_1465f67f8 *)((struct class_1465f67f8 *)local_158))->ctor(&local_c0, v3);
+        ((struct class_1465f67f8 *)((struct class_1465f67f8 *)local_158))->ctor(((struct s_1401180c0_34 *)(&local_c0)), v3);
         memcpy(local_b8, local_150, 136);
         v2 = *(uint64_u *)&local_150[136];
     }
-    memcpy((void *)a1 + 224, local_b8, 136);
+    memcpy(((char *)((void *)a1)) + 224, local_b8, 136);
     a1->f0x168_64 = v2;
     return;
 }

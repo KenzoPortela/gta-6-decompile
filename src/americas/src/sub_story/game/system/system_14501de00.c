@@ -146,7 +146,7 @@ uint64_t sub_14501de00(struct s_14501de00_0 *a1, uint32_t a2, struct s_14501de00
                 v10->f0x78_32 = 0;
                 v10->f0x88_64 = 0;
                 sub_1403c9020((void *)v10 + 96);
-                sub_144d9c130(v10, 240);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v10, 240);
                 v10 = v11;
             } while (v10 != NULL);
             v9 = a3->f0x40_32;

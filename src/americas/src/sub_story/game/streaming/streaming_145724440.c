@@ -17,7 +17,7 @@ int8_t sub_145724440(struct s_145724440_0 *a1, uint8_t a2)
     uint128_t local_38;
     uint128_t local_28;
 
-    if ((uint8_t)sub_144ebbed0(a1, 1)   != 0) {
+    if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_144ebbed0)(a1, 1)   != 0) {
         return 0;
     }
     v1 = a1->f0xe8_32 & 0x380000;

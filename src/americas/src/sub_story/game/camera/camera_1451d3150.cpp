@@ -29,7 +29,7 @@ int8_t class_146401850__vf10(struct class_146401850 *self)
 {
     uint128_t v1;
 
-    sub_1451d31d0(self,   &v1);
+    ((void (*)(FD_ANYARGS))sub_1451d31d0)(self,   &v1);
     return as_f32((uint32_t)v1) > 0.0f;
 }
 
@@ -37,7 +37,7 @@ void sub_1451d31d0(void *a1)
 {
     uint128_t v1;
 
-    sub_1451d3220(a1, 0,   &v1);
+    ((void (*)(FD_ANYARGS))sub_1451d3220)(a1, 0,   &v1);
     if (!(as_f32((uint32_t)v1) > 0.0f)) {
         sub_1451d3220(a1, 1);
     }
@@ -128,7 +128,7 @@ float class_146401700::sub_1451d3310()
     }
     v2 = f32_unordered(v1, 0.0f);
     if ((f32_lessgreater(v1, 0.0f) || v2) && (this->f0x30_8 != 0 || this->f0x31_8 == 1)) {
-        v1 = as_f32((uint32_t)sub_1400fac80((void *)this + 32, v1));
+        v1 = as_f32((uint32_t)sub_1400fac80(((char *)((void *)this)) + 32, v1));
     }
     return f32_max_x86(0.0f, v1);
 }

@@ -22,7 +22,7 @@ uint32_t class_1466843e0::vf43()
     } else {
         v4 = 0;
         for (;;) {
-            if (!sub_overflow_s8(0, *(uint8_t *)(v2 + (uint64_t)(v4 >> 4) * 144 + (v4 & 0xf)))) break;
+            if (!sub_overflow_s8(0, *(uint8_t *)(((char *)(v2)) + (uint64_t)(v4 >> 4) * 144 + (v4 & 0xf)))) break;
             v5 = v4 + 1;
             if (v3 == v5) {
                 v4 = v3;
@@ -41,7 +41,7 @@ uint32_t class_1466843e0::vf43()
     v10 = 0.0f;
     v11 = 100000000.0f;
     do {
-        v12 = *(float_u *)(v2 + v9 + 4);
+        v12 = *(float_u *)(((char *)(v2)) + v9 + 4);
         if (v12 >= v10) {
             this->f0x108_f32 = v12;
             v10 = v12;
@@ -59,7 +59,7 @@ uint32_t class_1466843e0::vf43()
             v14 = v13 == v3;
             if (v13 >= v3) {
                 if (v14) break;
-            } else if (!sub_overflow_s8(0, *(uint8_t *)(v2 + (uint64_t)(v13 >> 4) * 144 + (v13 & 0xf)))) goto continue_b20;
+            } else if (!sub_overflow_s8(0, *(uint8_t *)(((char *)(v2)) + (uint64_t)(v13 >> 4) * 144 + (v13 & 0xf)))) goto continue_b20;
             v13 = v13 + 1;
         }
         v13 = v3;

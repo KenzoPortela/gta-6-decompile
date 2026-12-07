@@ -1214,8 +1214,8 @@ void *sub_14501ac50(uint64_t a1, void *a2)
 {
     uint128_t v1, v2;
 
-    sub_14501aca0(0xa117e76c, 2.0f,   &v1);
-    sub_14501aca0(0xa1e6e00e, 0.0f,   &v2);
+    ((int8_t (*)(FD_ANYARGS))sub_14501aca0)(0xa117e76c, 2.0f,   &v1);
+    ((int8_t (*)(FD_ANYARGS))sub_14501aca0)(0xa1e6e00e, 0.0f,   &v2);
     *(uint128_t *)a2 = v_shuffle32x4(v_shuffle32x4(v2, v1, 0, 4, 2, 3), v2, 0, 1, 4, 4);
     return a2;
 }

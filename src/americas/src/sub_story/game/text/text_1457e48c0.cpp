@@ -8,15 +8,15 @@
 struct class_146640590 *class_146640590::ctor()
 {
     ((struct class_146640048 *)((struct class_146640048 *)this))->ctor();
-    this->vt = (void *)&g_146640590;
-    sub_14195c230((void *)this + 48);
-    sub_14195c230((void *)this + 68);
-    sub_14195c230((void *)this + 88);
+    this->vt = ((struct class_146640590_vtbl *)((void *)&g_146640590));
+    sub_14195c230(((struct s_140003340_34 *)(((char *)((void *)this)) + 48)));
+    sub_14195c230(((struct s_140003340_34 *)(((char *)((void *)this)) + 68)));
+    sub_14195c230(((struct s_140003340_34 *)(((char *)((void *)this)) + 88)));
     this->f0x6c_64 = 0x42c8000040a00000;
     this->f0x74_32 = 0x42340000;
-    sub_14195c230((void *)this + 120);
-    *(uint64_u *)((void *)this + 140) = 0x412000003d4ccccd;
-    *(uint64_u *)((void *)this + 148) = 0x42b300003d4ccccd;
+    sub_14195c230(((struct s_140003340_34 *)(((char *)((void *)this)) + 120)));
+    *(uint64_u *)(((char *)((void *)this)) + 140) = 0x412000003d4ccccd;
+    *(uint64_u *)(((char *)((void *)this)) + 148) = 0x42b300003d4ccccd;
     this->f0x9c_32 = 0x43338000;
     return this;
 }

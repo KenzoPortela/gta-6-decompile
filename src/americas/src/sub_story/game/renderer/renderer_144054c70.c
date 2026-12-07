@@ -50,7 +50,7 @@ void sub_144054c70(struct s_144054c70_0 *a1)
                     sub_144d9c130(v12);
                 }
             }
-            sub_144d9c130(v4, 160);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v4, 160);
             v3 = a1->f0x10_16;
         continue_b18:
             v2 = v2 + 1;
@@ -64,7 +64,7 @@ void sub_144054c70(struct s_144054c70_0 *a1)
         do {
             v17 = *(uint64_u *)(a1->f0x20_64 + v14);
             if (v17 != 0) {
-                sub_144d9c130(v17, 64);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v17, 64);
                 v16 = a1->f0x28_16;
             }
             v15 = v15 + 1;
@@ -80,7 +80,7 @@ void sub_144054c70(struct s_144054c70_0 *a1)
             v22 = *(ptr_u *)(a1->f0x38_64 + v19);
             if (v22 != NULL) {
                 sub_144fb0750(*(uint64_u *)v22);
-                sub_144d9c130(v22, 64);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v22, 64);
                 v21 = a1->f0x40_16;
             }
             v20 = v20 + 1;
@@ -95,7 +95,7 @@ void sub_144054c70(struct s_144054c70_0 *a1)
         do {
             v27 = *(uint64_u *)(a1->f0x50_64 + v24);
             if (v27 != 0) {
-                sub_144d9c130(v27, 96);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v27, 96);
                 v26 = a1->f0x58_16;
             }
             v25 = v25 + 1;

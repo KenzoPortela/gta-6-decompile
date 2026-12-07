@@ -22,7 +22,7 @@ uint64_t class_14633f160::vf3(void *a2)
     uint8_t local_30[32];
 
     v1 = (struct s_1400746e0_0 *)(uint64_t)((uint32_t)this->f0x8_8 ^ 1);
-    v2 = *(ptr_u *)(a2 + ((uint64_t)v1 << 3));
+    v2 = ((struct s_140006000_32 *)(*(ptr_u *)(((char *)(a2)) + ((uint64_t)v1 << 3))));
     if (v2 == NULL) {
         return (uint64_t)v1;
     }
@@ -46,7 +46,7 @@ uint64_t class_14633f160::vf3(void *a2)
                 *(ptr_u *)&local_30[24] = (void *)sub_140004380;
                 *(uint32_u *)&local_48[16] = v4;
                 *(uint16_u *)&local_48[20] = v7;
-                v1 = (struct s_1400746e0_0 *)sub_1402e5b80(4, local_30);
+                v1 = (struct s_1400746e0_0 *)sub_1402e5b80(4, ((struct s_140007b80_0 *)(local_30)));
             }
         }
     } else {

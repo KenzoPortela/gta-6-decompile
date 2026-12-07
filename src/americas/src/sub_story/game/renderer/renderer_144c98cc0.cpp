@@ -22,10 +22,10 @@ void class_1466fe340::vf42(uint64_t a2, uint32_t a3)
         return;
     }
     if (*(uint32_u *)(this->f0x8_64 + 72) != 1) {
-        v1 = (void *)this + 80;
-        if ((uint8_t)sub_14503fa60(v1, 28) != 0) {
-            sub_145100600(v1, local_48);
-            v2 = *(ptr_u *)local_48;
+        v1 = ((char *)((void *)this)) + 80;
+        if ((uint8_t)sub_14503fa60(((struct s_1403805c0_0 *)(v1)), 28) != 0) {
+            sub_145100600(((struct s_1403805c0_0 *)(v1)), local_48);
+            v2 = ((struct s_140080b90_33 *)(*(ptr_u *)local_48));
             if (v2 != NULL) {
                 *(uint32_u *)local_48 = v2->f0x128_32;
                 v3 = this->f0x8_64;

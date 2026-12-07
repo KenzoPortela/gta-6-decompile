@@ -25,7 +25,7 @@ int32_t sub_14513c630(struct s_14513c630_0 *a1)
         return 0;
     }
     v1 = sub_144f1fce0(a1->f0x4c_16, 0);
-    v2 = (void *)sub_144f1b9b0((uint16_t)v1, 0);
+    v2 = (void *)((uint64_t (*)(FD_ANYARGS))sub_144f1b9b0)((uint16_t)v1, 0);
     if (v2 == NULL) {
         return 0;
     }

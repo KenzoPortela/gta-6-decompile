@@ -50,7 +50,7 @@ int32_t sub_143e9c4f0(uint32_t a1, uint32_t a2, struct s_143e9c4f0_2 *a3)
     a3->f0xc_32 = v4;
     a3->f0x10_32 = *(uint8_t *)(v2 + 8);
     a3->f0x14_32 = a2;
-    sub_144f61f00(&local_44, (uint8_t)v4);
+    ((int32_t (*)(FD_ANYARGS))sub_144f61f00)(&local_44, (uint8_t)v4);
     v5 = (struct s_143e9c4f0_33 *)sub_144f61f30(local_44);
     local_50 = 0xe93811aa65ad5425;
     v6 = v5->f0x248_32;

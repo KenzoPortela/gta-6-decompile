@@ -23,7 +23,7 @@ void sub_143c964f0(struct s_143c964f0_0 *a1)
             VCALL(v2, 0)(v2, 1);
         }
     }
-    sub_144d9c130(v1, 8);
+    ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 8);
     a1->f0x1e50_64 = 0;
     return;
 }

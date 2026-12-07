@@ -108,7 +108,7 @@ break_b11:
     v38 = v_fadd32x4(v_shuffle32x4(v37, v37, 0, 2, 4, 6), v_shuffle32x4(v37, v37, 1, 3, 5, 7));
     v39 = f32_fma(-a3, v5->f0x68_f32, -as_f32((uint32_t)v38));
     v40 = v_select32x4(insert128(v38, (uint32_t)-(int32_t)(v39 < -0.5f), 0, 32), u128(0xbf000000bf000000, 0xbf000000bf000000), insert128(0x3f000000, as_u32(f32_min_x86(0.5f, v39)), 0, 32));
-    sub_140577660(v3->f0x8_64, local_b8);
+    ((uint64_t (*)(FD_ANYARGS))sub_140577660)(v3->f0x8_64, local_b8);
     v41 = (uint128_t)as_u32(v26 * *(float_u *)&local_b8[8] * as_f32((uint32_t)v40) * *(float_u *)&g_14abbef54);
     local_c8 = v_fmul32x4(v35, v_shuffle32x4(v41, v41, 0, 0, 0, 0));
     sub_1402c95e0(v3, &local_c8);

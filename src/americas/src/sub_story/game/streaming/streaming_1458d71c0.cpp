@@ -17,9 +17,9 @@ void class_14672f960::vf11(uint32_t a2, struct s_140d5fa90_0 *a3)
     }
     sub_140d5fa90(a3, &local_25, &local_24);
     if (local_25 != 0) {
-        sub_141bee670((void *)this + 64, &local_26, local_24);
+        sub_141bee670(((struct s_14130e080_0 *)(((char *)((void *)this)) + 64)), &local_26, local_24);
         if (a2 != 1 && local_26 != 0) {
-            this->f0x48_8 = (uint8_t)sub_140d04ef0((void *)a3 + 32);
+            this->f0x48_8 = (uint8_t)sub_140d04ef0(((struct s_140d04ef0_0 *)(((char *)((void *)a3)) + 32)));
         }
     }
     return;

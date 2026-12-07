@@ -31,7 +31,7 @@ void class_146679430::vf2(struct s_140004ce0_1 *a2)
     if (v2 > 851993) {
         if (v2 != 851994) {
             if (v2 == 16777216 || v2 == 16777218) {
-                sub_144ea36a0(this); return;
+                sub_144ea36a0(((struct class_146675d60 *)(this))); return;
             }
             return;
         }

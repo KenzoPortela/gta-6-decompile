@@ -26,6 +26,6 @@ uint128_t class_14667bc70::vf20(void *a2, void *a3)
     v16 = v_shuffle32x4(v_fmul32x4(v13, v2), 0, 0, 1, 2, 7);
     v17 = v_fadd32x4(v_shuffle32x4(v16, v16, 0, 2, 4, 6), v_shuffle32x4(v16, v16, 1, 3, 5, 7));
     *(uint128_t *)a3 = v_select32x4(v_fcmp_olt32x4(v_fadd32x4(v_shuffle32x4(v15, v15, 0, 2, 4, 6), v_shuffle32x4(v15, v15, 1, 3, 5, 7)), v_fadd32x4(v_shuffle32x4(v17, v17, 0, 2, 4, 6), v_shuffle32x4(v17, v17, 1, 3, 5, 7))), v13, v12);
-    *(uint128_t *)(a3 + 16) = 0;
+    *(uint128_t *)(((char *)(a3)) + 16) = 0;
     return 0;
 }

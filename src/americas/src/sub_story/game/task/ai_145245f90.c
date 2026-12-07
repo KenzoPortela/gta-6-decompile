@@ -164,7 +164,7 @@ void sub_145245f90(struct s_145245f90_0 *a1, struct s_145245f90_1 *a2)
             if (v39 != (uint64_t)class_1464a6520__vf162) {
                 ((fn_t)v39)(v38, class_1464a6520__vf162);
             } else {
-                class_1464a6520__vf162((struct class_1464a6520 *)v38, 208);
+                ((void (*)(FD_ANYARGS))class_1464a6520__vf162)((struct class_1464a6520 *)v38, 208);
             }
         }
         a2->f0xb9_8 = 1;

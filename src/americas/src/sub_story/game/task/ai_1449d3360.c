@@ -52,7 +52,7 @@ void sub_1449d3360(struct class_1466a8e70 *a1, struct s_1449d3360_1 *a2)
                 }
             }
             sub_141a3deb0(a1, a2, v2);
-            sub_141a7fb80(a1, a2, &local_5a,   &v5);
+            ((void (*)(FD_ANYARGS))sub_141a7fb80)(a1, a2, &local_5a,   &v5);
             sub_141a7e420(a1, f32_min_x86(a1->f0x1d4_f32, as_f32((uint32_t)v5)), local_5a);
             if (a1->f0x638_32 != 0) {
                 v6 = a1->f0x634_32;

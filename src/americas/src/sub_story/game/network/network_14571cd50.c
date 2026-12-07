@@ -34,7 +34,7 @@ int32_t sub_14571cd50(struct s_14571cd50_0 *a1, struct class_146636420 *a2, uint
         v7 = v6->f0x54_32 + v6->f0x4c_32 - (v6->f0x50_32 + a2->f0x2c0_32);
         v1->f0x4_32 = v7;
         v8 = (struct s_14571cd50_34 *)a1->f0xf8_64;
-        sub_1404333d0(v8->f0x30_64, (uint8_t)v7);
+        ((void (*)(FD_ANYARGS))sub_1404333d0)(v8->f0x30_64, (uint8_t)v7);
         if (a1->f0x100_64 != 0) {
             v9 = (void *)(a1->f0x108_64 + 48);
         } else {

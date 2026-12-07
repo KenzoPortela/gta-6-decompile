@@ -14,7 +14,7 @@ void class_146504de0::vf3(struct s_14404de70_1 *a2)
     if (v1 != 0) {
         v2 = sub_1400bf810(v1, 0, 0);
         if (v2 != 0) {
-            if (sub_144e8f430(v2 + 16, *(uint32_u *)&g_14999ee14) != 0) {
+            if (sub_144e8f430(((void *)(v2 + 16)), *(uint32_u *)&g_14999ee14) != 0) {
                 this->f0x8_8 = a2->f0x20_8;
                 this->f0x9_8 = a2->f0x24_8;
                 this->f0xa_8 = a2->f0x28_8;

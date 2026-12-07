@@ -30,7 +30,7 @@ int32_t sub_1441d5ce0(void)
             sub_144d9dab0(&g_149a36c08);
             return v1;
         }
-        sub_1402675a0(&g_146cb4780, 4, __noarg, 162, 0x970aaab7, 2, v2);
+        ((uint64_t (*)(FD_ANYARGS))sub_1402675a0)(&g_146cb4780, 4, __noarg, 162, 0x970aaab7, 2, v2);
         sub_1457d1ec0(&g_146cb4780, 1, 162, 0x7dd3e462);
         sub_144d9dab0(&g_149a36c08);
     }

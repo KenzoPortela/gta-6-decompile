@@ -19,11 +19,11 @@ struct class_1466d42c0 *class_1466d42c0::ctor(float a2, void *a3, float a4, uint
 
     v1 = (void *)a5;
     ((struct class_1463fa7c0 *)((struct class_1463fa7c0 *)this))->ctor();
-    this->vt = (void *)&g_1466d42c0;
+    this->vt = ((struct class_1466d42c0_vtbl *)((void *)&g_1466d42c0));
     this->f0x100_32 = as_u32(a2);
-    *(uint128_t *)((void *)this + 272) = *(uint128_t *)a3;
+    *(uint128_t *)(((char *)((void *)this)) + 272) = *(uint128_t *)a3;
     this->f0x120_32 = as_u32(a4);
-    *(uint128_t *)((void *)this + 304) = *(uint128_t *)v1;
+    *(uint128_t *)(((char *)((void *)this)) + 304) = *(uint128_t *)v1;
     ((struct class_1461bf888 *)((struct class_1461bf888 *)((uint64_t)this + 336)))->ctor_5();
     this->f0xd0_32 = (this->f0xd0_32 & 0xfffff800) | 0x92;
     if ((*(uint8_t *)&g_14a955022 & 4) == 0) {
@@ -47,7 +47,7 @@ struct class_1466d42c0 *class_1466d42c0::vf4()
     uint128_t local_38;
     uint128_t local_28;
 
-    v1 = *(ptr_u *)&g_14ab56668;
+    v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_14ab56668));
     v2 = v1->f0x20_64;
     for (;;) {
         if ((uint32_t)v2 == 0x1fffe) break;
@@ -61,14 +61,14 @@ struct class_1466d42c0 *class_1466d42c0::vf4()
             *(uint32_u *)v8 = *(uint32_u *)v8 | v1->f0x30_32;
             v9 = (void *)v1->f0x0_64;
             if (v9 == NULL) break;
-            v10 = v9 + v1->f0x8_32 * (uint32_t)v2;
+            v10 = ((struct class_1466d42c0 *)(((char *)(v9)) + v1->f0x8_32 * (uint32_t)v2));
             if (v1->f0x18_64 != 0) {
                 sub_14004c030(v1, v10);
             }
-            local_28 = *(uint128_t *)((void *)this + 304);
+            local_28 = *(uint128_t *)(((char *)((void *)this)) + 304);
             v11 = this->f0x120_32;
-            local_38 = *(uint128_t *)((void *)this + 272);
-            ((struct class_1466d42c0 *)(v10))->ctor(this->f0x100_32, &local_38, v11, &local_28);
+            local_38 = *(uint128_t *)(((char *)((void *)this)) + 272);
+            ((struct class_1466d42c0 *)(v10))->ctor(this->f0x100_32, &local_38, v11, ((uint64_t)(&local_28)));
             return v10;
         }
         v2 = v6 ? v2 : v5;

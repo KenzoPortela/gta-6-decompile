@@ -95,7 +95,7 @@ int32_t sub_143dc4430(struct s_143dc4430_0 *a1, uint32_t a2, void *a3, struct s_
             }
             v16 = a1->f0x110_32;
             v17 = VCALL(a1, 7)(a1);
-            sub_1402675a0(VCALL(a1, 8)(a1), 4, __noarg, 75, 0xfb501909, 51, (uint32_t)v17, v16);
+            ((uint64_t (*)(FD_ANYARGS))sub_1402675a0)(VCALL(a1, 8)(a1), 4, __noarg, 75, 0xfb501909, 51, (uint32_t)v17, v16);
             return (v11 & 0xffffffffffffff00) | ((uint8_t)v11 ^ 1);
         }
         v18 = a1->f0x110_32;

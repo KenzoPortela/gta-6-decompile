@@ -18,7 +18,7 @@ int32_t class_146630ea0::vf4(struct s_140181130_1 *a2)
         v2 = (uint8_t)sub_144562d60(v1);
         this->f0x20_8 = v2;
         if (v2 != 0) {
-            return sub_140181130(this, a2, (void *)this + 40, (void *)this + 104);
+            return sub_140181130(((struct class_146630e60 *)(this)), a2, ((struct s_140181130_2 *)(((char *)((void *)this)) + 40)), ((struct s_140181130_3 *)(((char *)((void *)this)) + 104)));
         }
     }
     this->f0x28_64 = a2->f0x0_64;

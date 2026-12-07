@@ -61,17 +61,17 @@ void class_1466ca050::dtor()
     void *v2, *v5;
     uint64_t v3, v4, v6;
 
-    this->vt = (void *)&g_1466ca050;
+    this->vt = ((struct class_1466ca050_vtbl *)((void *)&g_1466ca050));
     v1 = this->f0x30_16;
     if (v1 != 0) {
         v2 = (void *)this->f0x28_64;
         v3 = (uint32_t)v1 << 3;
         v4 = 0;
         do {
-            v5 = *(ptr_u *)(v2 + v4);
+            v5 = *(ptr_u *)(((char *)(v2)) + v4);
             if (v5 != NULL) {
-                sub_140164010(*(uint64_u *)v5);
-                sub_144d9c130(v5, 32);
+                sub_140164010(((void *)(*(uint64_u *)v5)));
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v5, 32);
             }
             v4 = v4 + 8;
         } while (v3 != v4);
@@ -89,7 +89,7 @@ struct class_1466ca050 *class_1466ca050::deleting_dtor(uint32_t a2)
 {
     this->dtor();
     if (a2 != 0) {
-        sub_144d9c130(this, 56);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 56);
     }
     return this;
 }
@@ -100,16 +100,16 @@ void class_1466c97d0::dtor()
     void *v2, *v7;
     uint64_t v3, v4, v5, v8, v9, v10, v11, v12;
 
-    this->vt = (void *)&g_1466c97d0;
+    this->vt = ((struct class_1466c97d0_vtbl *)((void *)&g_1466c97d0));
     v1 = this->f0x18_16;
     if (v1 != 0) {
         v2 = (void *)this->f0x10_64;
         v3 = (uint32_t)v1 << 3;
         v4 = 0;
         do {
-            v5 = *(uint64_u *)(v2 + v4);
+            v5 = *(uint64_u *)(((char *)(v2)) + v4);
             if (v5 != 0) {
-                sub_144d9c130(v5, 24);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v5, 24);
             }
             v4 = v4 + 8;
         } while (v3 != v4);
@@ -120,9 +120,9 @@ void class_1466c97d0::dtor()
         v8 = (uint32_t)v6 << 3;
         v9 = 0;
         do {
-            v10 = *(uint64_u *)(v7 + v9);
+            v10 = *(uint64_u *)(((char *)(v7)) + v9);
             if (v10 != 0) {
-                sub_144d9c130(v10, 16);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v10, 16);
             }
             v9 = v9 + 8;
         } while (v8 != v9);
@@ -146,7 +146,7 @@ struct class_1466c97d0 *class_1466c97d0::deleting_dtor(uint32_t a2)
 {
     this->dtor();
     if (a2 != 0) {
-        sub_144d9c130(this, 136);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 136);
     }
     return this;
 }

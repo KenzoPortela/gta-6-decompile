@@ -7,6 +7,6 @@
 
 int32_t class_1465283b0::dtor(uint64_t x1)
 {
-    this->vt = (void *)&g_1465283b0;
+    this->vt = ((struct class_1465283b0_vtbl *)((void *)&g_1465283b0));
     return this->vf2();
 }

@@ -20,7 +20,7 @@ void class_1461dee90::vf10()
     if (v1 == NULL) {
         return;
     }
-    v2 = as_f32((uint32_t)sub_1407aebe0(this));
+    v2 = as_f32((uint32_t)sub_1407aebe0(((struct s_1407aebe0_0 *)(this))));
     if (!(1.0f > v2)) {
         this->f0xe8_32 = v1->f0x25_32;
         this->f0xf4_8 = v1->f0x29_8;

@@ -196,7 +196,7 @@ int8_t sub_1454a93e0(void)
                             v47 = f32_max_x86(as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v46, v46, 0, 2, 4, 6), v_shuffle32x4(v46, v46, 1, 3, 5, 7))), 0.0f);
                             sub_144ff6c20(local_e68);
                             v8 = (struct s_1454a93e0_33 *)local_f60;
-                            sub_1451d82e0(local_e68, v27, v8, 0,   &v48);
+                            ((uint64_t (*)(FD_ANYARGS))sub_1451d82e0)(local_e68, v27, v8, 0,   &v48);
                             if (v47 > 0.3f) {
                                 *(float_u *)(v27 + 72) = v47;
                                 *(float_u *)(v27 + 76) = f32_min_x86(v47, *(float_u *)(v24 + 8) - v40);
@@ -204,7 +204,7 @@ int8_t sub_1454a93e0(void)
                                 v49 = *(ptr_u *)local_e68;
                                 v50 = *(uint32_u *)&local_e68[16];
                                 local_e98 = v37;
-                                sub_140c80e30(v49, v50, &local_e98, 0,   &v48);
+                                ((void (*)(FD_ANYARGS))sub_140c80e30)(v49, v50, &local_e98, 0,   &v48);
                             }
                             v51 = *(float_u *)(v27 + 72);
                             v10 = (struct s_1454a93e0_34 *)local_f68;

@@ -16,7 +16,7 @@ void class_14667d810::vf3()
         v2 = (void *)this->f0x8_64;
         if (v1 == 0) {
             if (v2 != NULL) {
-                sub_144d9c130(v2);
+                sub_144d9c130(((uint64_t)(v2)));
             }
             this->f0x8_64 = 0;
             this->f0x10_32 = 0;
@@ -25,7 +25,7 @@ void class_14667d810::vf3()
             v4 = (void *)sub_144d9c140(16, v3);
             memcpy(v4, v2, v3);
             if (v2 != NULL) {
-                sub_144d9c130(v2);
+                sub_144d9c130(((uint64_t)(v2)));
             }
             this->f0x12_16 = v1;
             this->f0x8_64 = (uint64_t)v4;
@@ -37,7 +37,7 @@ void class_14667d810::vf3()
         if (v5 > v6) {
             if (v6 != 0) {
                 v7 = (void *)sub_144d9c140(4, (uint64_t)v6 << 4);
-                memcpy(v7, this->f0x20_64, (uint64_t)this->f0x1c_32 << 4);
+                memcpy(v7, ((void *)(this->f0x20_64)), (uint64_t)this->f0x1c_32 << 4);
                 v8 = this->f0x20_64;
                 if (v8 != 0) {
                     sub_144d9c130(v8);
@@ -65,7 +65,7 @@ void class_14667d810::vf3()
                 this->f0x30_64 = 0;
             } else {
                 v13 = (void *)sub_144d9c140(16, (uint64_t)v11 << 6);
-                memcpy(v13, this->f0x30_64, (uint64_t)this->f0x2c_32 << 6);
+                memcpy(v13, ((void *)(this->f0x30_64)), (uint64_t)this->f0x2c_32 << 6);
                 v14 = this->f0x30_64;
                 if (v14 != 0) {
                     sub_144d9c130(v14);
@@ -87,7 +87,7 @@ void class_14667d810::vf3()
                 this->f0x40_64 = 0;
             } else {
                 v18 = (void *)sub_144d9c140(16, (uint64_t)v16 << 6);
-                memcpy(v18, this->f0x40_64, (uint64_t)this->f0x3c_32 << 6);
+                memcpy(v18, ((void *)(this->f0x40_64)), (uint64_t)this->f0x3c_32 << 6);
                 v19 = this->f0x40_64;
                 if (v19 != 0) {
                     sub_144d9c130(v19);
@@ -109,7 +109,7 @@ void class_14667d810::vf3()
                 this->f0x50_64 = 0;
             } else {
                 v23 = (void *)sub_144d9c140(16, (uint64_t)v21 << 6);
-                memcpy(v23, this->f0x50_64, (uint64_t)this->f0x4c_32 << 6);
+                memcpy(v23, ((void *)(this->f0x50_64)), (uint64_t)this->f0x4c_32 << 6);
                 v24 = this->f0x50_64;
                 if (v24 != 0) {
                     sub_144d9c130(v24);
@@ -135,7 +135,7 @@ void class_14667d810::vf3()
         this->f0x60_64 = 0;
     } else {
         v28 = (void *)sub_144d9c140(16, (uint64_t)v26 << 7);
-        memcpy(v28, this->f0x60_64, (uint64_t)this->f0x5c_32 << 7);
+        memcpy(v28, ((void *)(this->f0x60_64)), (uint64_t)this->f0x5c_32 << 7);
         v29 = this->f0x60_64;
         if (v29 != 0) {
             sub_144d9c130(v29);

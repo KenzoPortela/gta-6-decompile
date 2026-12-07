@@ -155,7 +155,7 @@ int32_t sub_144ffa510(struct s_144ffa510_0 *a1, struct s_144ffa510_1 *a2)
     if (v33 == NULL) {
         v34 = 0x40600000;
     } else {
-        sub_140b162f0(v33, 70,   &v34);
+        ((void * (*)(FD_ANYARGS))sub_140b162f0)(v33, 70,   &v34);
     }
     if (v32 > 0.9f || v31 > as_f32((uint32_t)v34)) {
         rbx = 0;

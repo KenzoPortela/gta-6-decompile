@@ -397,7 +397,7 @@ void sub_1456d7770(void)
 
     v1 = *(ptr_u *)&g_14abbeef0;
     v2 = sub_1450cef40(v1->f0x8_64, v1->f0x10_32, 0x225cd08, 1);
-    sub_144fd9dd0(&local_18, sub_144fc99c0(0, 5, 8), 8);
+    ((void * (*)(FD_ANYARGS))sub_144fd9dd0)(&local_18, ((void * (*)(FD_ANYARGS))sub_144fc99c0)(0, 5, 8), 8);
     v3 = (struct s_1456d7770_33 *)sub_144f97130(56);
     if (v3 != NULL) {
         v3->f0x20_64 = 0;
@@ -418,7 +418,7 @@ void sub_1456d77f0(void)
 
     v1 = *(ptr_u *)&g_14abbeef0;
     v2 = sub_1450cef40(v1->f0x8_64, v1->f0x10_32, 0xff757537, 1);
-    sub_144fd9dd0(&local_18, sub_144fc99c0(0, 5, 55), 55);
+    ((void * (*)(FD_ANYARGS))sub_144fd9dd0)(&local_18, ((void * (*)(FD_ANYARGS))sub_144fc99c0)(0, 5, 55), 55);
     v3 = (struct s_1456d77f0_33 *)sub_144f97130(56);
     if (v3 != NULL) {
         v3->f0x20_64 = 0;
@@ -439,7 +439,7 @@ void sub_1456d7870(void)
 
     v1 = *(ptr_u *)&g_14abbeef0;
     v2 = sub_1450cef40(v1->f0x8_64, v1->f0x10_32, 0x38a08845, 250);
-    sub_144fd9dd0(&local_18, sub_144fc99c0(0, 5, 69), 69);
+    ((void * (*)(FD_ANYARGS))sub_144fd9dd0)(&local_18, ((void * (*)(FD_ANYARGS))sub_144fc99c0)(0, 5, 69), 69);
     v3 = (struct s_1456d7870_33 *)sub_144f97130(56);
     if (v3 != NULL) {
         v3->f0x20_64 = 0;
@@ -460,7 +460,7 @@ void sub_1456d78f0(void)
 
     v1 = *(ptr_u *)&g_14abbeef0;
     v2 = sub_1450cef40(v1->f0x8_64, v1->f0x10_32, 0x1c2fae6b, 75);
-    sub_144fd9dd0(&local_18, sub_144fc99c0(0, 5, 107), 107);
+    ((void * (*)(FD_ANYARGS))sub_144fd9dd0)(&local_18, ((void * (*)(FD_ANYARGS))sub_144fc99c0)(0, 5, 107), 107);
     v3 = (struct s_1456d78f0_33 *)sub_144f97130(56);
     if (v3 != NULL) {
         v3->f0x20_64 = 0;
@@ -481,7 +481,7 @@ void sub_1456d7970(void)
 
     v1 = *(ptr_u *)&g_14abbeef0;
     v2 = sub_1450cef40(v1->f0x8_64, v1->f0x10_32, 0xa53ca289, 1);
-    sub_144fd9dd0(&local_18, sub_144fc99c0(0, 5, 137), 137);
+    ((void * (*)(FD_ANYARGS))sub_144fd9dd0)(&local_18, ((void * (*)(FD_ANYARGS))sub_144fc99c0)(0, 5, 137), 137);
     v3 = (struct s_1456d7970_33 *)sub_144f97130(56);
     if (v3 != NULL) {
         v3->f0x20_64 = 0;

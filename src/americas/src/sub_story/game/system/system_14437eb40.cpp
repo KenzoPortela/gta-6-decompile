@@ -20,7 +20,7 @@ float class_1465e6020::vf4()
     v5 = 0.0f;
     do {
         v6 = v2 + 1;
-        v7 = v5 + *(float_u *)(*(uint64_u *)(v3 + (v2 << 3)) + 16);
+        v7 = v5 + *(float_u *)(*(uint64_u *)(((char *)(v3)) + (v2 << 3)) + 16);
         v2 = v6;
         v5 = v7;
     } while (v2 < v4);

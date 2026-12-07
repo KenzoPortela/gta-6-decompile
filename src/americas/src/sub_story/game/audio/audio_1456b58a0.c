@@ -41,8 +41,8 @@ int32_t sub_1456b58a0(struct s_1456b58a0_0 *a1, struct s_144ef3e20_0 *a2)
             sub_140084d70(&local_d8, v1, v2, v3, 0);
             sub_140084520(v1, &local_d8, v3, local_c8, v2);
             v4 = (void *)a1 + 24;
-            sub_140084120(v4, v2,   &v5);
-            sub_14534ea50(v4, v2, 2,   &v6);
+            ((void (*)(FD_ANYARGS))sub_140084120)(v4, v2,   &v5);
+            ((void * (*)(FD_ANYARGS))sub_14534ea50)(v4, v2, 2,   &v6);
             v7 = sub_140d82230(a1->f0x60_32, a1->f0x88_32, v6);
             local_f8 = 0;
             local_108 = 0;

@@ -14,7 +14,7 @@ void *class_1465c2cf0::vf1(void *a2)
     uint32_t local_4c;
 
     if (this->f0x30_8 != 0) {
-        v1 = (void *)this + 24;
+        v1 = ((char *)((void *)this)) + 24;
     } else {
         v1 = (void *)this->f0x8_64;
     }
@@ -29,7 +29,7 @@ void *class_1465c2cf0::vf1(void *a2)
     v6 = 0;
     v7 = as_f32(v2);
     for (;;) {
-        v8 = *(ptr_u *)(v4 + v6);
+        v8 = ((struct s_14004cb50_0 *)(*(ptr_u *)(((char *)(v4)) + v6)));
         v9 = *(ptr_u *)(*(uint64_u *)(v8->f0x10_64 + ((uint64_t)(v8->f0xc_32 - 1) << 3)) + 8);
         if (((uint8_t (*)(FD_ANYARGS))VCALL(v9, 12))(v9)   != 0) {
             v10 = *(ptr_u *)*(uint64_u *)(v8->f0x10_64 + ((uint64_t)(v8->f0xc_32 - 1) << 3));

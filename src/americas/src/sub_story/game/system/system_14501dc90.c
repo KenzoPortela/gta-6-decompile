@@ -27,7 +27,7 @@ void sub_14501dc90(struct s_14501dc90_0 *a1)
         do {
             v5 = *(uint64_u *)(v1 + v4);
             if (v5 != 0) {
-                sub_144d9c130(v5, 80);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v5, 80);
             }
             v4 = v4 + 8;
         } while (v3 != v4);

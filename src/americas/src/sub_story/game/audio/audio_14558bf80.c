@@ -40,7 +40,7 @@ int32_t sub_14558bf80(struct s_14558bf80_0 *a1)
                 *(uint128_t *)&local_88[16] = 0;
                 *(uint64_u *)&local_88[32] = 0;
                 if (v5->f0x8_8 == 0) {
-                    sub_1455db994(0);
+                    ((void (*)(FD_ANYARGS))sub_1455db994)(0);
                 }
                 goto L_b9;
             }

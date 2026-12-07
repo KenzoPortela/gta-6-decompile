@@ -72,7 +72,7 @@ struct s_14582f2d0_0 *sub_14582f2d0(struct s_14582f2d0_0 *a1, uint32_t a2)
     a1->f0x30_64 = 0;
     a1->f0x38_64 = (uint64_t)sub_140004380;
     if (a2 != 0) {
-        sub_145791040(a1, a2, 128);
+        ((void * (*)(FD_ANYARGS))sub_145791040)(a1, a2, 128);
     }
     return a1;
 }
@@ -93,14 +93,14 @@ struct s_14582f320_0 *sub_14582f320(struct s_14582f320_0 *a1, uint32_t a2)
     a1->f0x30_64 = 0xffffffff00000000;
     a1->f0x40_32 = 0;
     a1->f0x4c_32 = 1000;
-    sub_141adc910((void *)a1 + 80, a2);
+    sub_141adc910(((struct s_141adc910_0 *)(((char *)((void *)a1)) + 80)), a2);
     a1->f0x70_64 = 20;
-    *(uint128_t *)((void *)a1 + 1408) = 0;
+    *(uint128_t *)(((char *)((void *)a1)) + 1408) = 0;
     a1->f0x598_64 = 127;
     a1->f0x590_64 = 0xffffffff00000000;
     a1->f0x5a0_32 = 0;
     a1->f0x5ac_32 = 1000;
-    sub_145778a90(sub_1413d51e0);
+    sub_145778a90(((uint64_t)(sub_1413d51e0)));
     sub_14582f4a0();
     v1 = (struct s_1414c0ba0_0 *)sub_144f97130(40);
     sub_141aa6e80(v1);
@@ -115,7 +115,7 @@ struct s_14582f320_0 *sub_14582f320(struct s_14582f320_0 *a1, uint32_t a2)
     *(uint64_u *)&local_58[8] = 0;
     sub_14582f480(a1, &local_58[8]);
     *(ptr_u *)local_58 = a1;
-    v2 = *(ptr_u *)&g_149e44ec8;
+    v2 = ((struct s_142480180_0 *)(*(ptr_u *)&g_149e44ec8));
     v2->f0x20_64 = *(uint64_u *)local_58;
     v2->f0x28_64 = *(uint64_u *)&local_58[8];
     local_40 = 0;
@@ -143,9 +143,9 @@ void *sub_14582f490(void *a1, void *a2)
 
 void sub_14582f4a0(void)
 {
-    sub_141adc890(&g_148fe0d90);
-    sub_141adc890(&g_148fe0dd0);
-    sub_141adc890(&g_148fe0e10); return;
+    sub_141adc890(((struct s_141adc890_0 *)(&g_148fe0d90)));
+    sub_141adc890(((struct s_141adc890_0 *)(&g_148fe0dd0)));
+    sub_141adc890(((struct s_141adc890_0 *)(&g_148fe0e10))); return;
 }
 
 void sub_14582f4d0(void)
@@ -177,7 +177,7 @@ void sub_14582f500(void)
 
 uint64_t sub_14582f540(void *a1)
 {
-    return sub_14582f550(a1);
+    return sub_14582f550(((uint64_t)(a1)));
 }
 
 uint64_t sub_14582f550(uint64_t a1)
@@ -189,7 +189,7 @@ uint64_t sub_14582f550(uint64_t a1)
     v2 = (void *)sub_141c55690();
     sub_140715f40(v1, v2);
     sub_14582f590(a1);
-    return sub_140704900(sub_140643cd0());
+    return ((uint64_t)(((uint64_t (*)(FD_ANYARGS))sub_140704900)(((struct s_1403667f0_0 *)(sub_140643cd0())))));
 }
 
 void sub_14582f590(uint64_t a1)
@@ -197,13 +197,13 @@ void sub_14582f590(uint64_t a1)
     uint8_t local_a8[9];
     uint8_t local_90[127];
 
-    sub_14582f5f0(local_a8);
+    sub_14582f5f0(((struct s_140107cf0_0 *)(local_a8)));
     *(uint8_t *)&local_a8[8] = *(uint8_t *)&local_a8[8] | 1;
     *(uint64_u *)local_90 = a1;
     *(uint64_u *)&local_90[8] = 0;
     *(uint32_u *)&local_90[120] = 0;
     *(uint32_u *)&local_90[123] = 0;
-    sub_141621a70(local_a8, "lightemitterconfigs", "zmt", local_90);
+    sub_141621a70(((struct s_140107cf0_0 *)(local_a8)), ((void *)("lightemitterconfigs")), ((void *)("zmt")), ((struct s_140324330_1 *)(local_90)));
     return;
 }
 
@@ -243,23 +243,23 @@ struct s_14582f690_0 *sub_14582f690(struct s_14582f690_0 *a1)
     v2 = *(uint32_u *)&g_14ab42f20;
     v3 = 0xf1d511bae7fb7140 / v2;
     if ((uint128_t)(uint64_t)v3 != v3) __trap("de");
-    v4 = *(uint32_u *)(v1 + ((uint64_t)(0xf1d511bae7fb7140 % v2) << 2));
+    v4 = *(uint32_u *)(((char *)(v1)) + ((uint64_t)(0xf1d511bae7fb7140 % v2) << 2));
     if (v4 == -1) {
         v5 = 0x3fffff;
     } else {
         v6 = *(ptr_u *)&g_14ab42f08;
         v7 = v4;
         for (;;) {
-            v8 = v6 + ((uint64_t)v7 << 4);
+            v8 = ((char *)(v6)) + ((uint64_t)v7 << 4);
             if (*(uint64_u *)v8 == 0xf1d511bae7fb7140) break;
-            v9 = *(uint32_u *)(v8 + 12);
+            v9 = *(uint32_u *)(((char *)(v8)) + 12);
             if (v9 == -1) {
                 v5 = 0x3fffff;
                 goto L_b5;
             }
             v7 = v9;
         }
-        v10 = *(uint32_u *)(v8 + 8);
+        v10 = *(uint32_u *)(((char *)(v8)) + 8);
         if (v10 == -1) {
             v5 = 0x3fffff;
         } else {

@@ -26,7 +26,7 @@ void class_14667ed10::vf14(struct s_140001140_32 *a2, struct s_1400095e0_32 *a3,
             v5 = v3->f0x8_32;
             if (v5 != -1) {
                 v6 = this->f0x120_64 + (uint64_t)v5 * 56;
-                sub_14516eff0(*(uint32_u *)(v6 + 32), *(uint32_u *)(v6 + 36), a2, a3, a4, v1, (void *)this + 96, v2, (uint8_t)v4 & 1);
+                sub_14516eff0(*(uint32_u *)(v6 + 32), *(uint32_u *)(v6 + 36), a2, a3, a4, v1, ((uint64_t)(((char *)((void *)this)) + 96)), v2, (uint8_t)v4 & 1);
                 return;
             }
         }
@@ -36,11 +36,11 @@ void class_14667ed10::vf14(struct s_140001140_32 *a2, struct s_1400095e0_32 *a3,
         return;
     }
     v8 = (uint64_t)v7 * 56;
-    v9 = (void *)this + 96;
+    v9 = ((char *)((void *)this)) + 96;
     v10 = 0;
     do {
         v11 = this->f0x120_64 + v10;
-        sub_14516eff0(*(uint32_u *)(v11 + 32), *(uint32_u *)(v11 + 36), a2, a3, a4, v1, v9, v2, this->f0x54_8 & 1);
+        sub_14516eff0(*(uint32_u *)(v11 + 32), *(uint32_u *)(v11 + 36), a2, a3, a4, v1, ((uint64_t)(v9)), v2, this->f0x54_8 & 1);
         v10 = v10 + 56;
     } while (v8 != v10);
     return;
@@ -62,7 +62,7 @@ void sub_14516eff0(uint32_t a1, uint32_t a2, struct s_14516f060_0 *a3, struct s_
     v6 = a4->f0x4_32;
     if (v6 != 0) {
         v7 = (void *)a4->f0x8_64;
-        if (*(uint16_u *)v7 >= a1 && a2 + a1 > *(uint16_u *)(v7 + ((uint64_t)(v6 - 1) << 1))) {
+        if (*(uint16_u *)v7 >= a1 && a2 + a1 > *(uint16_u *)(((char *)(v7)) + ((uint64_t)(v6 - 1) << 1))) {
             sub_14516f060(a3, v2, a4, v1, v3, v4, v5);
         }
     }
@@ -85,7 +85,7 @@ void sub_14516f060(struct s_14516f060_0 *a1, void *a2, struct s_14516f060_2 *a3,
         v5 = 0;
         do {
             v6 = v5 << 2;
-            sub_14516f100(*(uint64_u *)(*(uint64_u *)a2 + ((uint32_t)*(uint16_u *)(a3->f0x8_64 + ((int64_t)(int32_t)v5 << 1)) << 4)), *(uint32_u *)(a4->f0x8_64 + v6), *(uint32_u *)(v2->f0x8_64 + v6), v1, v3,   &v7);
+            ((uint128_t (*)(FD_ANYARGS))sub_14516f100)(*(uint64_u *)(*(uint64_u *)a2 + ((uint32_t)*(uint16_u *)(a3->f0x8_64 + ((int64_t)(int32_t)v5 << 1)) << 4)), *(uint32_u *)(a4->f0x8_64 + v6), *(uint32_u *)(v2->f0x8_64 + v6), v1, v3,   &v7);
             *(uint32_u *)(a1->f0x8_64 + v6) = v7;
             v5 = v5 + 1;
         } while (v4 != (uint32_t)v5);

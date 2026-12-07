@@ -43,13 +43,13 @@ void sub_1443416b0(uint32_t a1, uint32_t a2, uint32_t a3, uint64_t a4, uint64_t 
         sub_1443417b0(v2);
         v3 = *(uint64_u *)&g_14aa553a0;
         if (v3 != 0) {
-            sub_144d9c130(v3, 72);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v3, 72);
         }
         *(uint64_u *)&g_14aa553a0 = 0;
     }
     v4 = *(uint64_u *)&g_14aa55398;
     if (v4 != 0) {
-        sub_144d9c130(v4, 64);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v4, 64);
     }
     *(uint64_u *)&g_14aa55398 = 0;
     v5 = *(ptr_u *)&g_14aa55390;

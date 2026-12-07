@@ -204,11 +204,11 @@ int8_t sub_1452d0590(struct s_1452d0590_0 *a1, struct s_1452d0590_1 *a2)
     if ((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(v25, v26)) & 7) != 0) {
         local_58 = v26;
         local_68 = v25;
-        sub_1404d1d10(&local_68, &local_58, local_128, v12, v5, v7, local_108, a1, v4, a2,   &rax);
+        ((void (*)(FD_ANYARGS))sub_1404d1d10)(&local_68, &local_58, local_128, v12, v5, v7, local_108, a1, v4, a2,   &rax);
     } else {
         v27 = a2->f0x24_32;
         local_48 = v26;
-        sub_1452d0d00(&local_48, v27, local_128, v12, v5, v7, local_108, a1, v4, a2,   &rax);
+        ((void (*)(FD_ANYARGS))sub_1452d0d00)(&local_48, v27, local_128, v12, v5, v7, local_108, a1, v4, a2,   &rax);
     }
     return 1.0f > a2->f0x28_f32;
 }

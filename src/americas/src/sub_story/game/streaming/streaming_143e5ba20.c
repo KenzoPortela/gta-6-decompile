@@ -829,7 +829,7 @@ void sub_143e5cb50(struct s_143e5cb50_0 *a1, void *a2)
     v8 = v7 & 0x3fffff;
     if (v8 != 0x3fffff) {
         v9 = ((*(uint32_u *)&g_14a02423c & 0x3f) << 22) | v8;
-        v10 = (struct s_143e5cb50_32 *)sub_144da24a0(&g_14a024230, v9, &g_14a024230);
+        v10 = (struct s_143e5cb50_32 *)((void * (*)(FD_ANYARGS))sub_144da24a0)(&g_14a024230, v9, &g_14a024230);
         if ((v10->f0x25_8 & 0xc) == 0) {
             *(uint64_u *)local_48 = 0x7f7fffff7f7fffff;
             *(uint64_u *)&local_48[8] = 0x7f7fffff7f7fffff;

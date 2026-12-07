@@ -152,7 +152,7 @@ void sub_1454da930(void)
                                     *(uint64_u *)&local_1d8[80] = 0xc47a000040000000;
                                     *(uint32_u *)&local_1d8[88] = 0x447a0000;
                                     *(v256_u *)&local_1d8[16] = v256(0, 0, 0, 0);
-                                    sub_1408e0b50(local_1d8, __noarg, (uint8_t)v35);
+                                    ((uint64_t (*)(FD_ANYARGS))sub_1408e0b50)(local_1d8, __noarg, (uint8_t)v35);
                                     v44 = v_shuffle32x4(v_shuffle32x4(v37, insert128(v39, as_u32(v41 + 4.0f), 0, 32), 0, 4, 2, 3), v37, 0, 1, 4, 4);
                                     *(uint128_t *)&local_1d8[64] = v44;
                                     *(uint128_t *)&local_1d8[16] = v_shuffle32x4(v44, v43, -1, 4, -1, -1);

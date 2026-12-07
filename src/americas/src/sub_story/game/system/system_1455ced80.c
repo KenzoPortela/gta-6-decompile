@@ -184,7 +184,7 @@ L_b14:
                     v34 = (struct s_1455ced80_32 *)a1->f0xb0_64;
                     sub_1451fcd00(v32, v33, &local_458, v30);
                     sub_141327fb0(a1, local_458, v34, local_418, 1, 0, 0, 0);
-                    sub_144de1380(local_9e,   &v13);
+                    ((void (*)(FD_ANYARGS))sub_144de1380)(local_9e,   &v13);
                 }
             }
         }

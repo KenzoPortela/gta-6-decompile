@@ -207,7 +207,7 @@ int8_t sub_1454c7330(struct s_1454c7330_0 *a1, struct s_1454c7330_1 *a2, struct 
         v68 = v38->f0x4_32;
         if (v68 == v38->f0x0_32) {
             v69 = v68 >> 1;
-            sub_14571fe80(v38, (v68 > 1 ? v69 : 1) + v68, (uint8_t)v69);
+            ((void (*)(FD_ANYARGS))sub_14571fe80)(v38, (v68 > 1 ? v69 : 1) + v68, (uint8_t)v69);
             v38 = (struct s_1454c7330_32 *)local_128;
             v70 = v38->f0x4_32;
             v67 = (uint32_t)v67;

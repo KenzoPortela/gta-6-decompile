@@ -82,7 +82,7 @@ void sub_143a893d0(void)
         } else if (v5 == 0) goto L_b3;
         v6 = (void *)v1 - 16;
         if (*(uint32_u *)v6 == -1) {
-            v7 = sub_1402561b0(v5,   &v8,   &v9);
+            v7 = ((uint64_t (*)(FD_ANYARGS))sub_1402561b0)(v5,   &v8,   &v9);
             if ((uint32_t)v7 != 0) {
                 v10 = *(uint32_u *)v4;
                 v11 = concat256_128(v8, v9);
@@ -234,7 +234,7 @@ void sub_143a89680(void)
                     v22 = *(uint128_t *)v11;
                     local_78 = *(uint128_t *)v9;
                     local_88 = v22;
-                    sub_1406812e0(v19, &local_88, &local_78, v20, v21, 0x1ffff);
+                    ((void (*)(FD_ANYARGS))sub_1406812e0)(v19, &local_88, &local_78, v20, v21, 0x1ffff);
                     *(uint32_u *)&g_1491cb96c = *(uint32_u *)&g_1491cb96c + 1;
                     v18 = v19;
                 }

@@ -24,9 +24,9 @@ void sub_145077e40(struct s_145077e40_0 *a1, struct s_145077e40_1 *a2)
         if (v1 != 0) {
             return;
         }
-        v2 = (struct s_145077e40_32 *)sub_144e96700(&g_149fee350);
+        v2 = (struct s_145077e40_32 *)sub_144e96700(((struct s_141035750_0 *)(&g_149fee350)));
         if (v2 == NULL) {
-            v2 = (struct s_145077e40_32 *)sub_144fac3c0(sub_144fc99c0(0, 0), 16, 16);
+            v2 = (struct s_145077e40_32 *)sub_144fac3c0(((struct class_1461ecb50 *)(sub_144fc99c0(0, 0))), 16, 16);
             if (v2 != NULL) {
                 ((struct class_1465e60a0 *)((struct class_1465e60a0 *)v2))->ctor(a2->f0x0_32);
             }
@@ -34,9 +34,9 @@ void sub_145077e40(struct s_145077e40_0 *a1, struct s_145077e40_1 *a2)
             ((struct class_1465e60a0 *)((struct class_1465e60a0 *)v2))->ctor(a2->f0x0_32);
         }
     } else {
-        v2 = (struct s_145077e40_32 *)sub_144e96700(&g_149fee368);
+        v2 = (struct s_145077e40_32 *)sub_144e96700(((struct s_141035750_0 *)(&g_149fee368)));
         if (v2 == NULL) {
-            v2 = (struct s_145077e40_32 *)sub_144fac3c0(sub_144fc99c0(0, 0), 32, 16);
+            v2 = (struct s_145077e40_32 *)sub_144fac3c0(((struct class_1461ecb50 *)(sub_144fc99c0(0, 0))), 32, 16);
             if (v2 == NULL) goto L_b5;
         }
         sub_145077d90(local_24, a2->f0xc_32, a2->f0x10_32);

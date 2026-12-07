@@ -16,8 +16,8 @@ uint64_t class_1464ed1c0::sub_14442e190(struct s_1405e0540_0 *a2, struct s_14005
         v1 = VCALL(a3, 7)(a3);
         local_20 = v1;
         if (v1 != 0) {
-            sub_1405e0540(a2, a3, v1);
-            v2 = sub_144db9180(&local_20, 8, sub_1453224c0(this));
+            sub_1405e0540(a2, ((struct s_1401811e0_34 *)(a3)), v1);
+            v2 = sub_144db9180(((struct s_140008d40_0 *)(&local_20)), 8, sub_1453224c0(this));
             return v2;
         }
     }

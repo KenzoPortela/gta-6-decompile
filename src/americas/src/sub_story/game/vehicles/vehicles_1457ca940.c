@@ -27,13 +27,13 @@ void sub_1457ca940(struct s_1457ca940_0 *a1, void *a2, void *a3)
     v7 = v6 << 3;
     v8 = a2 - v1;
     if (v6 > 511) {
-        v9 = (void *)sub_1456e18f0(v7, 255);
+        v9 = (void *)((void * (*)(FD_ANYARGS))sub_1456e18f0)(v7, 255);
     } else {
         if (v6 == 0) {
             v9 = NULL;
             goto L_b6;
         }
-        v9 = (void *)sub_144f97130(v7, 255);
+        v9 = (void *)((uint64_t (*)(FD_ANYARGS))sub_144f97130)(v7, 255);
     }
     v8 = v8 + (uint64_t)v9;
     if (v9 != NULL) {

@@ -16,5 +16,5 @@ uint64_t class_1462fd480::vf101(uint32_t a2, void *a3)
     v1 = (struct s_144f60a40_32 *)this->f0x8_64;
     v2 = v1->f0x18_64;
     v3 = this->sub_144f60ab0(a2);
-    return sub_144f60a90((uint32_t)v3, v2, v1->f0x50_64);
+    return ((uint64_t)(sub_144f60a90((uint32_t)v3, v2, ((void *)(v1->f0x50_64)))));
 }

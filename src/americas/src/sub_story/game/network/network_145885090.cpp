@@ -20,7 +20,7 @@ struct class_146636828 *class_146636828::deleting_dtor(uint32_t a2)
 
     this->dtor();
     if (a2 != 0) {
-        v1 = *(ptr_u *)&g_14abcc310;
+        v1 = ((struct class_14663bde0 *)(*(ptr_u *)&g_14abcc310));
         v1->vt->vf12__purecall(v1, this);
     }
     return this;
@@ -32,25 +32,25 @@ void class_146636828::dtor()
     void *v2;
     struct s_140d07710_0 *v5;
 
-    this->vt = (void *)&g_146636828;
+    this->vt = ((struct class_146636828_vtbl *)((void *)&g_146636828));
     v1 = (struct s_1458850c0_32 *)this->f0xd8_64;
     if (v1 != NULL) {
-        sub_1404333d0(v1->f0x30_64);
+        sub_1404333d0(((struct s_1401851d0_1 *)(v1->f0x30_64)));
     }
-    v2 = (void *)this + 48;
-    sub_141b8d410(v2);
+    v2 = ((char *)((void *)this)) + 48;
+    sub_141b8d410(((struct s_140288030_1 *)(v2)));
     v3 = (struct s_1458850c0_32 *)this->f0xd8_64;
     if (v3 != NULL) {
-        sub_1404333e0((void *)v3 + 16);
+        sub_1404333e0(((struct class_14663bd90 *)(((char *)((void *)v3)) + 16)));
         v4 = (struct s_1458850c0_32 *)this->f0xd8_64;
         if (v4 != NULL) {
             sub_14503e5c0(v4);
         }
     }
-    sub_140289280((void *)this + 200);
-    sub_145885170((void *)this + 176);
-    sub_145885170((void *)this + 120);
-    sub_145885160(v2);
+    sub_140289280(((char *)((void *)this)) + 200);
+    sub_145885170(((struct s_1401ca7b0_38 *)(((char *)((void *)this)) + 176)));
+    sub_145885170(((struct s_1401ca7b0_38 *)(((char *)((void *)this)) + 120)));
+    sub_145885160(((struct s_140288030_1 *)(v2)));
     v5 = (struct s_140d07710_0 *)this->f0x18_64;
     if (v5 != NULL) {
         sub_140d07710(v5);
@@ -73,17 +73,17 @@ void sub_145885170(struct s_145885170_0 *a1)
     v1 = (void *)a1->f0x0_64;
     v2 = a1->f0x8_64;
     if (v2 == 0) {
-        v3 = *(ptr_u *)&g_14abcc310;
+        v3 = ((struct class_14663bde0 *)(*(ptr_u *)&g_14abcc310));
         v3->vt->vf12__purecall(v3, v1); return;
     }
     do {
-        v4 = *(ptr_u *)(v1 + (v2 << 3) - 8);
+        v4 = ((struct class_146568df0 *)(*(ptr_u *)(((char *)(v1)) + (v2 << 3) - 8)));
         if (v4 != NULL) {
             sub_140d07710(v4);
         }
         v2 = v2 - 1;
     } while (v2 != 0);
     v1 = (void *)a1->f0x0_64;
-    v3 = *(ptr_u *)&g_14abcc310;
+    v3 = ((struct class_14663bde0 *)(*(ptr_u *)&g_14abcc310));
     v3->vt->vf12__purecall(v3, v1); return;
 }

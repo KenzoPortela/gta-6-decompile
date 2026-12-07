@@ -21,7 +21,7 @@ void sub_145815a90(uint32_t a1, uint32_t a2)
 
 void sub_145815aa0(struct class_14666a240 *a1)
 {
-    if ((uint8_t)sub_141495390(a1) == 0) {
+    if ((uint8_t)sub_141495390(((struct class_1463fa7c0 *)(a1))) == 0) {
         return;
     }
     ((struct class_14666a240 *)(a1))->vf132(8); return;
@@ -34,9 +34,9 @@ void sub_145815ad0(struct class_14666aed0 *a1)
     struct s_141a6fca0_0 *v3;
 
     v1 = a1->f0x10_64;
-    v2 = *(uint32_u *)(sub_1450fb340(a1->f0x128_32) + 156);
+    v2 = *(uint32_u *)(((char *)(sub_1450fb340(a1->f0x128_32))) + 156);
     v3 = (struct s_141a6fca0_0 *)sub_1400f7490(v2);
-    sub_141a6fca0(v3, v1, a1->f0x158_32);
+    sub_141a6fca0(v3, ((void *)(v1)), a1->f0x158_32);
     ((struct class_14666a240 *)((struct class_14666a240 *)a1))->vf132(10); return;
 }
 

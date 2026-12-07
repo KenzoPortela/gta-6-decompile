@@ -12,7 +12,7 @@ struct class_14659e800 *class_14659e800::ctor(struct class_14659e730 *a2, struct
 {
     uint64_t v1, v2, v3, v4, v5, v6, v7, v8, v9, v10;
 
-    this->vt = (void *)&g_14659e800;
+    this->vt = ((struct class_14659e800_vtbl *)((void *)&g_14659e800));
     this->f0x8_64 = (uint64_t)a4;
     v1 = *(uint64_u *)(a2->f0x0_64 + 32);
     if (v1 != (uint64_t)sub_14004bc80) {

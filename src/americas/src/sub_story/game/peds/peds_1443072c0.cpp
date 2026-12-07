@@ -16,8 +16,8 @@ struct s_140003340_34 *class_1465d2060::vf4(struct s_1400016d0_33 *a2)
 {
     struct s_1443072c0_16 *v1;
 
-    sub_141305aa0(this, a2);
-    v1 = (struct s_1443072c0_16 *)sub_144307490(this->f0x30_64);
+    sub_141305aa0(((struct class_1465c7020 *)(this)), a2);
+    v1 = (struct s_1443072c0_16 *)sub_144307490(((void *)(this->f0x30_64)));
     this->f0x54_32 = v1->f0x10_32;
     return v1;
 }
@@ -43,7 +43,7 @@ uint64_t class_1465d2060::vf8(struct s_140001440_32 *a2, void *a3)
     if ((v2->f0x10_8 & 4) != 0) {
         v4 = sub_144ec2d60(v3);
         this->f0x4c_f32 = f32_fma(-as_f32((uint32_t)sub_144ec2f00(v3)), as_f32((uint32_t)v_select32x4(insert128(v4, (uint32_t)-(int32_t)(as_f32((uint32_t)v4) < 0.0f), 0, 32), 0xbf800000, ~insert128(v4, (uint32_t)-(int32_t)(as_f32((uint32_t)v4) == 0.0f), 0, 32) & 0x3f800000)), as_f32((uint32_t)v4));
-        v5 = (struct s_1443072f0_33 *)sub_144307490(this->f0x30_64);
+        v5 = (struct s_1443072f0_33 *)sub_144307490(((void *)(this->f0x30_64)));
         v6 = sub_1454943e0(v3);
         v7 = v_select32x4(insert128(v6, (uint32_t)-(int32_t)(as_f32((uint32_t)v6) < -1.0f), 0, 32), 0xbf800000, insert128(0x3f800000, as_u32(f32_min_x86(1.0f, as_f32((uint32_t)v6))), 0, 32));
         v8 = v_shuffle32x4((uint128_t)v5->f0x14_32, v7, 0, 4, 2, 3);

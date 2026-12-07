@@ -51,7 +51,7 @@ int32_t class_1466210d0::vf4(struct s_14004dc20_0 *a2)
         if (v5 == NULL) goto continue_b25;
         if (((uint32_t (*)(FD_ANYARGS))VCALL(v5, 13))(v5)   != 1) goto continue_b25;
         v6 = sub_140d0e1c0(v5->f0x10_32, v1);
-        v7 = *(ptr_u *)&g_14a922f80;
+        v7 = ((struct s_140049890_33 *)(*(ptr_u *)&g_14a922f80));
         if ((((uint32_t)v6 == 0) | (v7 == NULL)) != 0) goto continue_b25;
         if (v7->f0x20_8 != 1 || v7->f0x21_8 == 1) {
             v8 = v7->f0x14_32;
@@ -61,8 +61,8 @@ int32_t class_1466210d0::vf4(struct s_14004dc20_0 *a2)
             v11 = (uint64_t)v8 << 2;
             v12 = 0;
             for (;;) {
-                v13 = *(uint32_u *)(v9 + v12);
-                v14 = v10 + v13;
+                v13 = *(uint32_u *)(((char *)(v9)) + v12);
+                v14 = ((struct s_140049890_34 *)(((char *)(v10)) + v13));
                 if (*(uint32_u *)((v13 != 0 ? (uint64_t)v14 : (uint64_t)v13) + 32) == (uint32_t)v6) break;
                 v12 = v12 + 4;
                 if (v11 == v12) goto continue_b25;
@@ -76,8 +76,8 @@ int32_t class_1466210d0::vf4(struct s_14004dc20_0 *a2)
             v19 = (uint32_t)v15;
             for (;;) {
                 v20 = (uint32_t)(v18 + v19) >> 1;
-                v21 = *(uint32_u *)(v16 + ((uint64_t)v20 << 2));
-                v14 = v17 + v21;
+                v21 = *(uint32_u *)(((char *)(v16)) + ((uint64_t)v20 << 2));
+                v14 = ((struct s_140049890_34 *)(((char *)(v17)) + v21));
                 v22 = *(uint32_u *)((v21 != 0 ? (uint64_t)v14 : (uint64_t)v21) + 32);
                 if (v22 == (uint32_t)v6) break;
                 if (v22 > (uint32_t)v6) {
@@ -96,7 +96,7 @@ int32_t class_1466210d0::vf4(struct s_14004dc20_0 *a2)
         v24 = (void *)this->f0x10_64;
         v25 = 0;
         do {
-            v26 = *(uint32_u *)(v24 + (v25 << 2));
+            v26 = *(uint32_u *)(((char *)(v24)) + (v25 << 2));
             if (v26 != 0 && v14->f0x20_32 == v26) {
                 return (v4 & 0xffffffffffffff00) | 1;
             }

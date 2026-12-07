@@ -12,14 +12,14 @@ struct class_1466975b0 *class_1466975b0::deleting_dtor(uint32_t a2)
 {
     this->dtor();
     if (a2 != 0) {
-        sub_1400bc0e0(this);
+        sub_1400bc0e0(((uint64_t)(this)));
     }
     return this;
 }
 
 struct class_14659e650 *class_1466975b0__vf1(void)
 {
-    return *(ptr_u *)&g_146dbd870;
+    return ((struct class_14659e650 *)(*(ptr_u *)&g_146dbd870));
 }
 
 void class_1466975b0::dtor()
@@ -30,7 +30,7 @@ void class_1466975b0::dtor()
     uint32_t v7, v9;
     struct s_14493fbf0_32 *v10, *v11;
 
-    this->vt = (void *)&g_1466975b0;
+    this->vt = ((struct class_1466975b0_vtbl *)((void *)&g_1466975b0));
     v1 = this->f0x70_16;
     if (v1 != 0) {
         v2 = 0;
@@ -38,13 +38,13 @@ void class_1466975b0::dtor()
         do {
             v4 = (void *)this->f0x68_64;
             v5 = v2 << 3;
-            v6 = *(ptr_u *)(v4 + v5);
+            v6 = *(ptr_u *)(((char *)(v4)) + v5);
             if (v6 != NULL) {
                 VCALL(v6, 0)(v6, 1);
                 v4 = (void *)this->f0x68_64;
                 v3 = this->f0x70_16;
             }
-            *(uint64_u *)(v4 + v5) = 0;
+            *(uint64_u *)(((char *)(v4)) + v5) = 0;
             v2 = v2 + 1;
         } while (v2 < v3);
     }
@@ -53,11 +53,11 @@ void class_1466975b0::dtor()
         v8 = 0;
         v9 = v7;
         do {
-            v10 = *(ptr_u *)(this->f0x88_64 + (v8 << 3));
+            v10 = ((struct s_14493fbf0_32 *)(*(ptr_u *)(this->f0x88_64 + (v8 << 3))));
             if (v10 == NULL) goto continue_b10;
             do {
                 v11 = (struct s_14493fbf0_32 *)v10->f0x8_64;
-                sub_144d9c130(v10, 16);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v10, 16);
                 v10 = v11;
             } while (v10 != NULL);
             v9 = this->f0x90_32;
@@ -90,6 +90,6 @@ void class_1466975b0::dtor()
             sub_144d9c130(v15);
         }
     }
-    this->vt = (void *)&g_146209118;
-    sub_144faf870(this); return;
+    this->vt = ((struct class_1466975b0_vtbl *)((void *)&g_146209118));
+    sub_144faf870(((struct class_146209118 *)(this))); return;
 }

@@ -24,7 +24,7 @@ void sub_1458db690(uint32_t a1)
     struct s_1458db690_32 *v1;
 
     if (a1 == 4) {
-        v1 = (struct s_1458db690_32 *)sub_144d9c160(0x5ee8, 8);
+        v1 = (struct s_1458db690_32 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(0x5ee8, 8);
         sub_1458db740(v1);
         *(ptr_u *)&g_149fe6540 = v1;
         v1->f0x0_64 = 0;

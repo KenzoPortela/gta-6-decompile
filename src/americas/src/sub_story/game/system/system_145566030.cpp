@@ -11,7 +11,7 @@ uint64_t class_146505270::vf13(uint32_t a2)
     v1 = a2 & 0x3fffff;
     v2 = v1 != 0x3fffff ? v1 : 0xffffffff;
     if ((*(uint32_u *)(this->f0x38_64 + ((uint64_t)(v2 >> 5) << 2)) >> (v2 & 0x1f)) & 1) {
-        return sub_144e929d0(a2);
+        return ((uint64_t)(sub_144e929d0(a2)));
     }
     return 0;
 }

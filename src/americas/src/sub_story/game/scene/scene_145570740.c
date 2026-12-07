@@ -58,13 +58,13 @@ void sub_145570740(struct s_145570740_0 *a1)
             v11 = v9;
         } else {
             v12 = v9 >> 1;
-            sub_140d25920((void *)v2 + 48, (v9 > 1 ? v12 : 1) + v9, (uint8_t)v12);
+            ((void (*)(FD_ANYARGS))sub_140d25920)((void *)v2 + 48, (v9 > 1 ? v12 : 1) + v9, (uint8_t)v12);
             v11 = v2->f0x34_32;
         }
         v13 = (void *)v2->f0x38_64;
         v2->f0x34_32 = v11 + 1;
         *(uint32_u *)(v13 + ((uint64_t)(uint32_t)v11 << 2)) = v10;
-        sub_144d9dab0(v5, __noarg); return;
+        ((void * (*)(FD_ANYARGS))sub_144d9dab0)(v5, __noarg); return;
     }
     return;
 }

@@ -40,7 +40,7 @@ void sub_144be12d0(struct s_144be12d0_0 *a1, uint8_t a2)
     v5 = *(uint32_u *)v4;
     v6 = ((uint32_t)(uint8_t)~(a2 ^ (uint8_t)v5) & 1) ^ v5;
     *(uint32_u *)v4 = v6;
-    v7 = (struct s_1403e6780_0 *)sub_1403e6730(a1->f0x9c_32, (uint8_t)v6);
+    v7 = (struct s_1403e6780_0 *)((void * (*)(FD_ANYARGS))sub_1403e6730)(a1->f0x9c_32, (uint8_t)v6);
     if (v7 != NULL) {
         v8 = sub_1403e6780(v7, 0);
         if (v8 != 0) {

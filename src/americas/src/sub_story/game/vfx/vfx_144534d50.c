@@ -43,7 +43,7 @@ void sub_144534d50(struct s_144534d50_0 *a1, uint32_t a2, float a3)
         *(ptr_u *)&local_48[16] = (void *)sub_1408d04c0;
         *(uint32_u *)&local_58[12] = 0;
         *(ptr_u *)&local_48[24] = (void *)sub_140004380;
-        sub_1407e3090(v3, a1, 0xc0ecdc9a, local_48,   &v7);
+        ((void * (*)(FD_ANYARGS))sub_1407e3090)(v3, a1, 0xc0ecdc9a, local_48,   &v7);
         v1 = (v7 & 0xffffffffffffff00) | a1->f0xfa_8;
     }
     if ((uint8_t)v1 == 1) {

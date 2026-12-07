@@ -18,7 +18,7 @@ float class_146681e90::vf14(void *a2)
     uint8_t local_58[8];
     uint128_t local_48;
 
-    v1 = *(uint128_u *)((void *)this + 76);
+    v1 = *(uint128_u *)(((char *)((void *)this)) + 76);
     local_88 = *(uint64_u *)a2;
     local_78 = v1;
     sub_1451b8960(&local_78, &local_90, &local_88);

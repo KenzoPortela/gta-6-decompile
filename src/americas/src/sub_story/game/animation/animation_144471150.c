@@ -2627,7 +2627,7 @@ int32_t sub_144475c40(uint32_t a1, uint32_t a2)
     local_85 = v2->f0x11b0_8;
     local_84 = v3;
     local_80 = v4;
-    v5 = (struct s_144475c40_35 *)sub_140aedd90(sub_14546c500(__noarg, (uint8_t)v3));
+    v5 = (struct s_144475c40_35 *)sub_140aedd90(((void * (*)(FD_ANYARGS))sub_14546c500)(__noarg, (uint8_t)v3));
     v6 = v5->f0x4_32;
     if (*(uint8_t *)(*(uint64_u *)(v1 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();

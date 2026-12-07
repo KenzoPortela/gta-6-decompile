@@ -11,7 +11,7 @@ void sub_144be1420(struct s_144be1420_0 *a1, uint32_t a2)
     uint64_t v1, v2;
 
     if (a1 != NULL) {
-        sub_144fc2180(0, 0,   &v1);
+        ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, 0,   &v1);
         if ((uint32_t)v1 != a2) {
             v2 = sub_144d9f7c0(a1->f0x9c_32);
             if (v2 != 0) {

@@ -21,12 +21,12 @@ struct s_1450f7570_16 *sub_14583ed00(void *a1, struct s_14583ed00_1 *a2)
     uint8_t local_30[24];
 
     *(uint64_u *)a1 = *(uint64_u *)(a2->f0x0_64 + 8);
-    sub_1450f7620(local_30, a2->f0x0_64, a2->f0x10_64, a2->f0x8_32);
-    v1 = *(ptr_u *)a1;
+    sub_1450f7620(((struct s_1401cbc20_1 *)(local_30)), ((void *)(a2->f0x0_64)), a2->f0x10_64, a2->f0x8_32);
+    v1 = ((struct class_1461d0380 *)(*(ptr_u *)a1));
     if (v1 != NULL) {
         ((struct class_1461d0380 *)(v1))->ctor(local_30);
     }
-    sub_1450f75c0(a2->f0x0_64);
+    sub_1450f75c0(((void *)(a2->f0x0_64)));
     *(uint64_u *)a2->f0x0_64 = 0;
     return (struct s_1450f7570_16 *)sub_1450f7570(*(uint64_u *)&local_30[16]);
 }

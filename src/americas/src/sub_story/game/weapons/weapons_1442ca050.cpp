@@ -16,13 +16,13 @@ void *class_1465cd5f0::vf1(void *a2, struct s_14002dec0_36 *a3)
     v1 = (struct s_1442ca050_32 *)sub_144f96a30(a3->f0x80_64);
     if (v1 == NULL) {
         v2 = 12;
-        *(uint32_u *)a2 = *(uint32_u *)((void *)this + v2);
+        *(uint32_u *)a2 = *(uint32_u *)(((char *)((void *)this)) + v2);
         return a2;
     }
     v3 = (struct s_1442ca050_33 *)v1->f0x18_64;
     if (v3 == NULL) {
         v2 = 12;
-        *(uint32_u *)a2 = *(uint32_u *)((void *)this + v2);
+        *(uint32_u *)a2 = *(uint32_u *)(((char *)((void *)this)) + v2);
         return a2;
     }
     v4 = v3->f0x48_32;
@@ -51,6 +51,6 @@ void *class_1465cd5f0::vf1(void *a2, struct s_14002dec0_36 *a3)
     } else {
         v2 = 36;
     }
-    *(uint32_u *)a2 = *(uint32_u *)((void *)this + v2);
+    *(uint32_u *)a2 = *(uint32_u *)(((char *)((void *)this)) + v2);
     return a2;
 }

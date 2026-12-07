@@ -76,7 +76,7 @@ void sub_1453c3f50(struct s_1453c3f50_0 *a1, struct s_1453c3f50_1 *a2)
             *(uint32_u *)(v16 + ((uint64_t)(uint16_t)v15 << 3)) = v13;
             *(uint32_u *)(v16 + ((uint64_t)(uint16_t)v15 << 3) + 4) = v17;
             a2->f0x10_32 = a2->f0x10_32 + v17;
-            if ((uint8_t)sub_1404305a0(v1, __noarg)   != 0) break;
+            if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_1404305a0)(v1, __noarg)   != 0) break;
             a2->f0x14_32 = a2->f0x14_32 + v17;
             break;
         }

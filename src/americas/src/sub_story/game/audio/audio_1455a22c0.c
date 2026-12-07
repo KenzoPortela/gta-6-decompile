@@ -76,7 +76,7 @@ __regs_t sub_1455a22c0(uint32_t a1)
         return __regs(  v1,   xmm0);
     }
     local_98 = *(uint128_t *)&g_14a9f4920;
-    v1 = sub_144e97680(v3->f0x64_32, v3->f0x68_64, &local_98,   &xmm0);
+    v1 = ((uint64_t (*)(FD_ANYARGS))sub_144e97680)(v3->f0x64_32, v3->f0x68_64, &local_98,   &xmm0);
     if ((uint8_t)v1 == 0) {
         return __regs(  v1,   xmm0);
     }
@@ -85,7 +85,7 @@ __regs_t sub_1455a22c0(uint32_t a1)
         v5 = NULL;
         v6 = NULL;
     } else {
-        sub_144dd3330(v4->f0x30_32, local_c0,   &xmm0);
+        ((void (*)(FD_ANYARGS))sub_144dd3330)(v4->f0x30_32, local_c0,   &xmm0);
         v5 = (struct s_1455a22c0_33 *)v3->f0x20_64;
         if (*(uint32_u *)local_c0 + 2 > 2) {
             if (v5 == NULL) {
@@ -94,7 +94,7 @@ __regs_t sub_1455a22c0(uint32_t a1)
                 sub_144dd3330(v5->f0x30_32, &local_9c);
                 v7 = local_9c;
             }
-            v6 = (struct s_1455a22c0_34 *)sub_144dd3550(sub_144ddb100(0), v7, 48,   &xmm0);
+            v6 = (struct s_1455a22c0_34 *)((void * (*)(FD_ANYARGS))sub_144dd3550)(sub_144ddb100(0), v7, 48,   &xmm0);
             v5 = (struct s_1455a22c0_33 *)v3->f0x20_64;
             r10 = __clobbered_r10;
             r11 = __clobbered_r11;
@@ -125,7 +125,7 @@ __regs_t sub_1455a22c0(uint32_t a1)
             goto L_b28;
         case 1:
             if (v6 == NULL) goto continue_b30;
-            v1 = sub_144e66270(v6->f0x38_32,   &xmm0);
+            v1 = ((int32_t (*)(FD_ANYARGS))sub_144e66270)(v6->f0x38_32,   &xmm0);
             if ((uint32_t)v1 == 0) {
                 v9 = __clobbered_rcx;
                 v10 = __clobbered_rdx;
@@ -140,7 +140,7 @@ __regs_t sub_1455a22c0(uint32_t a1)
             goto L_b40;
         case 2:
             if (v6 == NULL) goto continue_b30;
-            v1 = sub_144e66270(v6->f0x3c_32,   &xmm0);
+            v1 = ((int32_t (*)(FD_ANYARGS))sub_144e66270)(v6->f0x3c_32,   &xmm0);
             if ((uint32_t)v1 == 0) {
                 v18 = v6->f0x40_f32;
                 v16 = !f32_lessgreater(v18, 1.0f);
@@ -171,7 +171,7 @@ __regs_t sub_1455a22c0(uint32_t a1)
                 v1 = v21;
                 goto continue_b30;
             }
-            v1 = sub_144e66270(v6->f0x14_32,   &xmm0);
+            v1 = ((int32_t (*)(FD_ANYARGS))sub_144e66270)(v6->f0x14_32,   &xmm0);
             if ((uint32_t)v1 == 0) {
                 v9 = __clobbered_rcx;
                 v10 = __clobbered_rdx;
@@ -210,7 +210,7 @@ __regs_t sub_1455a22c0(uint32_t a1)
         v18 = v13;
         goto L_b28;
     L_b33:
-        v1 = sub_144e66270(v22,   &xmm0);
+        v1 = ((int32_t (*)(FD_ANYARGS))sub_144e66270)(v22,   &xmm0);
         if ((uint32_t)v1 == 0) {
             v9 = __clobbered_rcx;
             v10 = __clobbered_rdx;
@@ -225,7 +225,7 @@ __regs_t sub_1455a22c0(uint32_t a1)
         if (v16 && !v17) goto continue_b30;
         v13 = v18;
     L_b40:
-        xmm0 = sub_1450c6c60(v3->f0x64_32, v3->f0x68_64,   &v1);
+        xmm0 = ((float (*)(FD_ANYARGS))sub_1450c6c60)(v3->f0x64_32, v3->f0x68_64,   &v1);
         if (*(uint32_u *)v11 != -1) {
             if (!(*(float_u *)(v11 - 20) > as_f32((uint32_t)xmm0))) {
                 v9 = __clobbered_rcx;

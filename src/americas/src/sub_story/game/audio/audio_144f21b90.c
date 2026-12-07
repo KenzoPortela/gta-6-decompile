@@ -170,13 +170,13 @@ void sub_144f21e60(struct class_1461a8ef0 *a1, void *a2, uint64_t a3, uint64_t a
         v4 = ((fn_t)v3)(a1);
         v2 = (void *)(uint64_t)a1->vt;
     } else {
-        v4 = sub_144f21f00(0);
+        v4 = ((int32_t (*)(FD_ANYARGS))sub_144f21f00)(0);
     }
     v5 = *(uint64_u *)(v2 + 32);
     if (v5 != (uint64_t)sub_144f21f10) {
         v6 = ((fn_t)v5)();
     } else {
-        v6 = sub_144f21f10(16);
+        v6 = ((int32_t (*)(FD_ANYARGS))sub_144f21f10)(16);
     }
     sub_144f21f20(a1, (uint32_t)v6, (uint32_t)v4, a2, a3, a4, v1);
     return;

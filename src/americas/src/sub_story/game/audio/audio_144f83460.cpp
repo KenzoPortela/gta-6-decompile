@@ -20,7 +20,7 @@ uint64_t class_1465bb960::vf5(struct class_146641410 *a2)
     if ((uint8_t)v2 == 0) {
         return 0;
     }
-    return sub_144f834f0(this, a2);
+    return sub_144f834f0(((struct class_1465bb8e0 *)(this)), a2);
 }
 
 int8_t class_146641410__vf1(struct class_146641410 *self)

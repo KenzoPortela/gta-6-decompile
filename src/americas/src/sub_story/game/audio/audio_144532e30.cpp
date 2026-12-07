@@ -23,17 +23,17 @@ uint64_t class_146629ee0::vf3()
             v2 = atomic_cas32((uint64_t)&g_149e2cfc0, v1, v1 | 0x1000000);
             v3 = v1 == v2;
             if (v1 == v2) {
-                memset((void *)this + 1576, 0, 1024);
-                sub_140f23dc0((void *)this + 0x43f0);
-                sub_140f23dc0((void *)this + 0x4408);
-                sub_140f23dc0((void *)this + 0x4420);
-                sub_140f23dc0((void *)this + 0x4438);
-                sub_140f23dc0((void *)this + 0x4450);
-                sub_140f23dc0((void *)this + 0x4468);
-                sub_140f23dc0((void *)this + 0x4480);
-                sub_140f23dc0((void *)this + 0x4498);
+                memset(((char *)((void *)this)) + 1576, 0, 1024);
+                sub_140f23dc0(((struct s_140f23cf0_0 *)(((char *)((void *)this)) + 0x43f0)));
+                sub_140f23dc0(((struct s_140f23cf0_0 *)(((char *)((void *)this)) + 0x4408)));
+                sub_140f23dc0(((struct s_140f23cf0_0 *)(((char *)((void *)this)) + 0x4420)));
+                sub_140f23dc0(((struct s_140f23cf0_0 *)(((char *)((void *)this)) + 0x4438)));
+                sub_140f23dc0(((struct s_140f23cf0_0 *)(((char *)((void *)this)) + 0x4450)));
+                sub_140f23dc0(((struct s_140f23cf0_0 *)(((char *)((void *)this)) + 0x4468)));
+                sub_140f23dc0(((struct s_140f23cf0_0 *)(((char *)((void *)this)) + 0x4480)));
+                sub_140f23dc0(((struct s_140f23cf0_0 *)(((char *)((void *)this)) + 0x4498)));
                 ((struct class_146650250 *)((struct class_146650250 *)this))->vf3();
-                return sub_140465670(&g_149e2cfc0);
+                return ((uint64_t)(sub_140465670(((struct s_14002cd70_36 *)(&g_149e2cfc0)))));
             }
             v1 = v3 ? (uint64_t)v1 : (uint64_t)v2;
         } else {

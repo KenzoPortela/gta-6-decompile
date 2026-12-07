@@ -7,7 +7,7 @@ struct s_144619f60_0 *sub_144619f20(void)
 {
     struct s_144619f60_0 *v1;
 
-    v1 = (struct s_144619f60_0 *)sub_144d9c160(48, 16);
+    v1 = (struct s_144619f60_0 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(48, 16);
     if (v1 != NULL) {
         sub_144619f60(v1);
     }

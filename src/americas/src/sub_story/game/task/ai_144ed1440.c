@@ -223,7 +223,7 @@ void sub_144ed16a0(struct s_144ed16a0_0 *a1)
             }
         } else {
             if (*(uint8_t *)(v8 + 136) == 1) {
-                sub_140397460(a1,   &v15);
+                ((uint64_t (*)(FD_ANYARGS))sub_140397460)(a1,   &v15);
             }
             v17 = 0;
         }

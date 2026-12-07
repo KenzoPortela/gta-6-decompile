@@ -32,8 +32,8 @@ void class_1466792b0::vf2(struct s_140014c20_0 *a2)
             v7 = (v2 & 8) == 0 ? (uint32_t)((v2 >> 2) & 1) : 2;
             v8 = 72;
             do {
-                v9 = (void *)this + v8;
-                ((fn_t)*(uint64_u *)(v9 - 16))(v4, v3, *(uint32_u *)v9, *(uint64_u *)(v9 - 8), v7);
+                v9 = ((char *)((void *)this)) + v8;
+                ((fn_t)*(uint64_u *)(((char *)(v9)) - 16))(v4, v3, *(uint32_u *)v9, *(uint64_u *)(((char *)(v9)) - 8), v7);
                 v8 = v8 + 24;
             } while (v8 != 744);
         } else {
@@ -43,8 +43,8 @@ void class_1466792b0::vf2(struct s_140014c20_0 *a2)
             v6 = v4->f0x18_8;
             v12 = 72;
             do {
-                v13 = (void *)this + v12;
-                ((fn_t)*(uint64_u *)(v13 - 16))(v4, v10, *(uint32_u *)v13, *(uint64_u *)(v13 - 8), v11);
+                v13 = ((char *)((void *)this)) + v12;
+                ((fn_t)*(uint64_u *)(((char *)(v13)) - 16))(v4, v10, *(uint32_u *)v13, *(uint64_u *)(((char *)(v13)) - 8), v11);
                 v12 = v12 + 24;
             } while (v12 != 744);
         }
@@ -53,7 +53,7 @@ void class_1466792b0::vf2(struct s_140014c20_0 *a2)
         if (v14 <= 4) {
             switch ((uint64_t)v14) {
             case 0: case 4:
-                sub_144ea36a0(this); return;
+                sub_144ea36a0(((struct class_146675d60 *)(this))); return;
             case 1:
                 this->f0x28_8 = this->f0x28_8 | 4;
                 return;
@@ -83,8 +83,8 @@ void class_1466792b0::vf2(struct s_140014c20_0 *a2)
         v18 = (v15 & 8) == 0 ? (uint32_t)((v15 >> 2) & 1) : 2;
         v19 = 72;
         do {
-            v20 = (void *)this + v19;
-            ((fn_t)*(uint64_u *)(v20 - 16))(v4, v16, *(uint32_u *)v20, *(uint64_u *)(v20 - 8), v18);
+            v20 = ((char *)((void *)this)) + v19;
+            ((fn_t)*(uint64_u *)(((char *)(v20)) - 16))(v4, v16, *(uint32_u *)v20, *(uint64_u *)(((char *)(v20)) - 8), v18);
             v19 = v19 + 24;
         } while (v19 != 744);
     }

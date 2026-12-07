@@ -38,7 +38,7 @@ __regs_t sub_14488e2f0(struct s_14488e2f0_0 *a1, struct class_14670b970 *a2, uin
     a1->f0x1f0_32 = a3;
     a1->f0x1fc_32 = f32_to_i64_trunc(v2);
     v4 = (struct s_145100c20_0 *)a2->f0x48_64;
-    sub_145100c20(v4, &local_20,   &v5);
+    ((uint64_t (*)(FD_ANYARGS))sub_145100c20)(v4, &local_20,   &v5);
     if (local_20 != 0) {
         sub_145100c20(v4, &local_28);
         v5 = (struct s_14488e2f0_32 *)local_28;

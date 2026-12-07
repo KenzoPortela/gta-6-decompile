@@ -311,7 +311,7 @@ void sub_144f90330(void *a1, void *a2, void *a3, uint128_t a4, uint32_t a5, uint
                         if ((uint8_t)v83 == 0) {
                             v84 = 0x3f800000;
                         } else {
-                            sub_1435a5c50(  &v84);
+                            ((void (*)(FD_ANYARGS))sub_1435a5c50)(  &v84);
                             v71 = 0x4040000000000000;
                         }
                         v85 = local_274;

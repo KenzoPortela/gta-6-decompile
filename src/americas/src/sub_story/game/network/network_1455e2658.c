@@ -13,7 +13,7 @@ int32_t sub_1455e2658(uint64_t a1, uint64_t a2)
 
     local_18 = 0xfffffffffffffffe;
     shadow_3 = 0;
-    v1 = (uint32_t)sub_1455de048(&g_145f41190, &g_145f411b0);
+    v1 = (uint32_t)((int32_t (*)(FD_ANYARGS))sub_1455de048)(&g_145f41190, &g_145f411b0);
     if (v1 < 0) {
         v2 = v1;
     } else {
@@ -32,7 +32,7 @@ int32_t sub_1455e26e8(void)
 
     local_18 = 0xfffffffffffffffe;
     shadow_2 = 0;
-    v1 = (uint32_t)sub_1455de048(&g_145f41190, &g_145f411b0);
+    v1 = (uint32_t)((int32_t (*)(FD_ANYARGS))sub_1455de048)(&g_145f41190, &g_145f411b0);
     if (v1 < 0) {
         v2 = v1;
     } else {

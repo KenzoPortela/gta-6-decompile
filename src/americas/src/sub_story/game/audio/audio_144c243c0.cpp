@@ -34,6 +34,6 @@ int8_t class_14670bb00::vf15()
         }
     }
     v8 = *(ptr_u *)&g_14ab56468;
-    *(ptr_u *)(v8 + ((uint64_t)(uint32_t)v7 << 3)) = this;
+    *(ptr_u *)(((char *)(v8)) + ((uint64_t)(uint32_t)v7 << 3)) = this;
     return this->f0x98_8 ^ 1;
 }

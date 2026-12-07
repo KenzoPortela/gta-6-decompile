@@ -125,7 +125,7 @@ void sub_144f11ef0(void)
             if (v16 != (uint64_t)class_14670fb80__vf9) {
                 ((fn_t)v16)(v7, class_14670fb80__vf9);
             } else {
-                class_14670fb80__vf9((struct class_14670fb80 *)v7, 32);
+                ((void (*)(FD_ANYARGS))class_14670fb80__vf9)((struct class_14670fb80 *)v7, 32);
             }
         } else {
             class_1463cbb20__vf9((struct class_1463cbb20 *)v7);

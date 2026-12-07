@@ -19,7 +19,7 @@ void sub_1453d0290(struct s_1453d0290_0 *a1, void *a2, void *a3, uint64_t a4, ui
 
     v1 = as_f32(a5);
     local_48 = *(uint128_t *)a2;
-    sub_144e75ec0(&local_48, 0,   &v2);
+    ((uint64_t (*)(FD_ANYARGS))sub_144e75ec0)(&local_48, 0,   &v2);
     if (v1 >= as_f32((uint32_t)v2)) {
         local_58 = *(uint128_t *)a3;
         local_68 = *(uint128_t *)a2;

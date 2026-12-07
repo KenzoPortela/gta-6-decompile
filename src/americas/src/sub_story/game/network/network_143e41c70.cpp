@@ -6,5 +6,5 @@
 
 uint64_t class_146558a20::vf1(void *a2)
 {
-    return sub_145352510(a2, (void *)this + 8, 1024);
+    return ((uint64_t)(sub_145352510(a2, ((char *)((void *)this)) + 8, 1024)));
 }

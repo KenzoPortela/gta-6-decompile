@@ -23,13 +23,13 @@ void sub_144e7d6d0(struct class_1461d96f0 *a1, struct s_1400552e0_1 *a2)
     case 0:
         sub_140055420(a1); return;
     case 1:
-        sub_140055460(a1, a2, g_14674dee8); return;
+        ((__regs_t (*)(FD_ANYARGS))sub_140055460)(a1, a2, g_14674dee8); return;
     case 2:
         break;
     case 3:
-        sub_140055a10(a1, a2, g_14674dee8); return;
+        ((__regs_t (*)(FD_ANYARGS))sub_140055a10)(a1, a2, g_14674dee8); return;
     case 4:
-        sub_1400555e0(a1, a2, g_14674dee8); return;
+        ((__regs_t (*)(FD_ANYARGS))sub_1400555e0)(a1, a2, g_14674dee8); return;
     case 5:
         sub_140055b30(a1); return;
     default:

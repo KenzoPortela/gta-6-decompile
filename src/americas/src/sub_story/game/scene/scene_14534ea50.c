@@ -18,6 +18,6 @@ void *sub_14534ea50(struct s_14534ea50_0 *a1, struct s_140080650_2 *a2, uint32_t
     local_22 = 0;
     sub_140080650(&local_22, a1->f0x30_64, a2);
     v2 = sub_144ef4340(a2);
-    sub_140080870(a1, local_22, v2, (uint32_t)v1, 0,   &v3);
+    ((uint128_t (*)(FD_ANYARGS))sub_140080870)(a1, local_22, v2, (uint32_t)v1, 0,   &v3);
     return v3;
 }

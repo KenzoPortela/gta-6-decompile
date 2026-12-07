@@ -97,7 +97,7 @@ int32_t sub_144db85e0(struct s_144db85e0_0 *a1)
 
     v1 = a1->f0xd4_32;
     if (v1 != 0) {
-        sub_144db8640((void *)a1 + 208, 0, *(uint32_u *)&g_14a9b3f50 | 8,   &v2);
+        ((uint64_t (*)(FD_ANYARGS))sub_144db8640)((void *)a1 + 208, 0, *(uint32_u *)&g_14a9b3f50 | 8,   &v2);
         v3 = as_f32((uint32_t)v2) != 0.0f;
         v4 = v1 - 1;
         for (;;) {

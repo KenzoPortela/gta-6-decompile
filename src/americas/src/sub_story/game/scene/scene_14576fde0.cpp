@@ -29,7 +29,7 @@ uint64_t class_1465e7e00::vf3(struct s_1400525e0_35 *a2)
     sub_141946ff0(a2, local_2c);
     sub_141946f80(a2, this->f0x14_32);
     sub_141947060(a2, this->f0x18_32);
-    local_28 = *(uint128_t *)((void *)this + 32);
+    local_28 = *(uint128_t *)(((char *)((void *)this)) + 32);
     return sub_14576fe80(a2, &local_28);
 }
 
@@ -43,7 +43,7 @@ uint64_t sub_14576fe80(struct s_1440ab850_0 *a1, void *a2)
         *(uint128_t *)(v1 + 16) = *(uint128_t *)a2;
     } else {
         local_28 = *(uint128_t *)a2;
-        v1 = sub_14039b040(a1, 0xc8186752, &local_28);
+        v1 = ((uint64_t)(sub_14039b040(a1, 0xc8186752, &local_28)));
     }
     return v1;
 }

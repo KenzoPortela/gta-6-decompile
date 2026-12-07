@@ -43,7 +43,7 @@ int8_t sub_1440d4630(struct s_1440d4630_0 *a1)
         v12 = v11 + (uint32_t)v7 * v8->f0x8_32;
         v7 = sub_144dd11b0(*(uint32_u *)(v12 + 156));
         if ((uint8_t)v7 == 0) {
-            sub_1440d2940(a1, v12, *(uint32_u *)(v5 + 4808), *(uint32_u *)(v5 + 4832),   &v7);
+            ((uint64_t (*)(FD_ANYARGS))sub_1440d2940)(a1, v12, *(uint32_u *)(v5 + 4808), *(uint32_u *)(v5 + 4832),   &v7);
         }
     continue_b11:
         v4 = v4 + 144;

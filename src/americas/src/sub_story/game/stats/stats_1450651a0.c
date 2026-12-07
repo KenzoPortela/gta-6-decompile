@@ -23,7 +23,7 @@ void *sub_1450651a0(struct class_146484ce0 *a1)
     if (v1 != (uint64_t)class_146484ce0__vf14) {
         v2 = ((fn_t)v1)(a1, local_28, sub_1422b2820);
     } else {
-        v2 = class_146484ce0__vf14(a1, local_28, sub_1422b2820);
+        v2 = ((void * (*)(FD_ANYARGS))class_146484ce0__vf14)(a1, local_28, sub_1422b2820);
     }
     if (v2 == 0) {
         v3 = NULL;

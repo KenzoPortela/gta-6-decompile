@@ -17,9 +17,9 @@ int32_t sub_143e3fe70(struct class_146558760 *a1, void *a2, struct s_143e3fe70_2
     uint32_t v9;
 
     v1 = (void *)a1->f0x28_64;
-    v2 = sub_143e3fdf0(a1, VCALL(v1, 1)(v1), v1);
+    v2 = sub_143e3fdf0(a1, ((struct s_144fcd060_0 *)(VCALL(v1, 1)(v1))), v1);
     v3 = (void *)a1->f0x30_64;
-    v4 = sub_143e3fdf0(a1, VCALL(v3, 1)(v3), v3);
+    v4 = sub_143e3fdf0(a1, ((struct s_144fcd060_0 *)(VCALL(v3, 1)(v3))), v3);
     v5 = *(uint64_u *)(a3->f0x8_64 + 16);
     v6 = *(uint16_u *)(v2 + v5);
     v7 = *(uint16_u *)(v4 + v5);
@@ -41,9 +41,9 @@ int32_t sub_143e3ff00(struct class_146558760 *a1, void *a2, struct s_143e3ff00_2
     int32_t v5, v7, v8, v9;
 
     v1 = (void *)a1->f0x28_64;
-    v2 = sub_143e3fdf0(a1, VCALL(v1, 1)(v1), v1);
+    v2 = sub_143e3fdf0(a1, ((struct s_144fcd060_0 *)(VCALL(v1, 1)(v1))), v1);
     v3 = (void *)a1->f0x30_64;
-    v4 = sub_143e3fdf0(a1, VCALL(v3, 1)(v3), v3);
+    v4 = sub_143e3fdf0(a1, ((struct s_144fcd060_0 *)(VCALL(v3, 1)(v3))), v3);
     v5 = *(uint32_u *)a2;
     v6 = *(uint64_u *)(a3->f0x8_64 + 16);
     v7 = *(uint32_u *)(v4 + v6);
@@ -65,9 +65,9 @@ int64_t sub_143e3ff90(struct class_146558760 *a1, void *a2, struct s_143e3ff90_2
     int64_t v5, v7, v8, v9;
 
     v1 = (void *)a1->f0x28_64;
-    v2 = sub_143e3fdf0(a1, VCALL(v1, 1)(v1), v1);
+    v2 = sub_143e3fdf0(a1, ((struct s_144fcd060_0 *)(VCALL(v1, 1)(v1))), v1);
     v3 = (void *)a1->f0x30_64;
-    v4 = sub_143e3fdf0(a1, VCALL(v3, 1)(v3), v3);
+    v4 = sub_143e3fdf0(a1, ((struct s_144fcd060_0 *)(VCALL(v3, 1)(v3))), v3);
     v5 = *(uint64_u *)a2;
     v6 = *(uint64_u *)(a3->f0x8_64 + 16);
     v7 = *(uint64_u *)(v4 + v6);
@@ -89,9 +89,9 @@ uint32_t sub_143e40020(struct class_146558760 *a1, void *a2, struct s_143e40020_
     uint32_t v5, v7, v8, v9;
 
     v1 = (void *)a1->f0x28_64;
-    v2 = sub_143e3fdf0(a1, VCALL(v1, 1)(v1), v1);
+    v2 = sub_143e3fdf0(a1, ((struct s_144fcd060_0 *)(VCALL(v1, 1)(v1))), v1);
     v3 = (void *)a1->f0x30_64;
-    v4 = sub_143e3fdf0(a1, VCALL(v3, 1)(v3), v3);
+    v4 = sub_143e3fdf0(a1, ((struct s_144fcd060_0 *)(VCALL(v3, 1)(v3))), v3);
     v5 = *(uint32_u *)a2;
     v6 = *(uint64_u *)(a3->f0x8_64 + 16);
     v7 = *(uint32_u *)(v4 + v6);
@@ -112,9 +112,9 @@ uint64_t sub_143e400b0(struct class_146558760 *a1, void *a2, struct s_143e400b0_
     uint64_t v2, v4, v5, v6, v7, v8, v9;
 
     v1 = (void *)a1->f0x28_64;
-    v2 = sub_143e3fdf0(a1, VCALL(v1, 1)(v1), v1);
+    v2 = sub_143e3fdf0(a1, ((struct s_144fcd060_0 *)(VCALL(v1, 1)(v1))), v1);
     v3 = (void *)a1->f0x30_64;
-    v4 = sub_143e3fdf0(a1, VCALL(v3, 1)(v3), v3);
+    v4 = sub_143e3fdf0(a1, ((struct s_144fcd060_0 *)(VCALL(v3, 1)(v3))), v3);
     v5 = *(uint64_u *)a2;
     v6 = *(uint64_u *)(a3->f0x8_64 + 16);
     v7 = *(uint64_u *)(v4 + v6);
@@ -136,9 +136,9 @@ uint64_t sub_143e40140(struct class_146558760 *a1, void *a2, struct s_143e40140_
     float v5, v7;
 
     v1 = (void *)a1->f0x28_64;
-    v2 = sub_143e3fdf0(a1, VCALL(v1, 1)(v1), v1);
+    v2 = sub_143e3fdf0(a1, ((struct s_144fcd060_0 *)(VCALL(v1, 1)(v1))), v1);
     v3 = (void *)a1->f0x30_64;
-    v4 = sub_143e3fdf0(a1, VCALL(v3, 1)(v3), v3);
+    v4 = sub_143e3fdf0(a1, ((struct s_144fcd060_0 *)(VCALL(v3, 1)(v3))), v3);
     v5 = *(float_u *)a2;
     v6 = *(uint64_u *)(a3->f0x8_64 + 16);
     v7 = *(float_u *)(v2 + v6);

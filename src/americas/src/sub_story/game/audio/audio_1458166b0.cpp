@@ -6,5 +6,5 @@
 uint64_t class_1465d5be0::vf1()
 {
     struct class_1465d5be0 *self = this;
-    return VCALL(&self->f0x10_64, 0)((void *)self + 16, 0);
+    return VCALL(&self->f0x10_64, 0)(((char *)((void *)self)) + 16, 0);
 }

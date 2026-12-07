@@ -18,6 +18,6 @@ void *class_14663ef38::vf1(void *a2, uint64_t a3, struct s_1445ed6f0_3 *a4)
             return a2;
         }
     }
-    sub_1445ecdc0(this->f0x10_64, a2, a4);
+    sub_1445ecdc0(((struct s_1445e9f70_0 *)(this->f0x10_64)), a2, ((struct s_140aa0d40_1 *)(a4)));
     return a2;
 }

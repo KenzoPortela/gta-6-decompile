@@ -14,12 +14,12 @@ int32_t class_1465f9ee0::vf14(uint32_t a2, void *a3)
 
     sub_144ed35e0(this);
     v1 = *(v256_u *)a3;
-    v2 = *(v256_u *)(a3 + 52);
+    v2 = *(v256_u *)(((char *)(a3)) + 52);
     v3 = (void *)(this->f0xb4_16 * *(uint32_u *)&g_14ab73a88 + *(uint64_u *)(*(uint64_u *)&g_14ab73aa0 + (uint64_t)this->f0x7e_8 * 0x8ad0 + 0x8ab8));
-    *(v256_u *)&local_78[32] = *(v256_u *)(a3 + 32);
+    *(v256_u *)&local_78[32] = *(v256_u *)(((char *)(a3)) + 32);
     *(v256_u *)local_78 = v1;
     *(v256_u *)&local_78[52] = v2;
-    return sub_144ddab50(v3, a2, local_78);
+    return sub_144ddab50(((struct class_1465f7e20 *)(v3)), a2, ((struct s_144ddab50_2 *)(local_78)));
 }
 
 void sub_144ed35e0(struct class_1465f9ee0 *a1)
@@ -45,25 +45,25 @@ void sub_144ed35e0(struct class_1465f9ee0 *a1)
     if (v4 == NULL) {
         v5 = 0;
     } else {
-        v5 = v2 * *(uint32_u *)&g_14ab73a88 + *(uint64_u *)(v4 + (uint64_t)a1->f0x7e_8 * 0x8ad0 + 0x8ab8);
+        v5 = v2 * *(uint32_u *)&g_14ab73a88 + *(uint64_u *)(((char *)(v4)) + (uint64_t)a1->f0x7e_8 * 0x8ad0 + 0x8ab8);
     }
     v6 = v3 * 0.001f;
     v7 = ((uint64_t)v1 << 3) + ((uint64_t)v1 << 4);
     v8 = 0;
     for (;;) {
         v9 = (void *)(v5 + v8);
-        v10 = v9 + 16;
+        v10 = ((char *)(v9)) + 16;
         v11 = *(float_u *)v10;
         v12 = *(float_u *)*(uint64_u *)v9;
         v13 = f32_unordered(v12, v11);
         if (f32_lessgreater(v12, v11) || v13) {
             if (!(v12 - v11 >= 0.0f)) {
-                v14 = 1.0f / (1e-6f + *(float_u *)(v9 + 12));
+                v14 = 1.0f / (1e-6f + *(float_u *)(((char *)(v9)) + 12));
                 v15 = f32_fma(-v14, v6, v11);
                 v16 = (uint128_t)as_u32(v15);
                 v17 = !(v15 > v12);
             } else {
-                v14 = 1.0f / (1e-6f + *(float_u *)(v9 + 8));
+                v14 = 1.0f / (1e-6f + *(float_u *)(((char *)(v9)) + 8));
                 v18 = f32_fma(v14, v6, v11);
                 v16 = (uint128_t)as_u32(v18);
                 v17 = !(v12 > v18);

@@ -61,7 +61,7 @@ void sub_1443b23b0(struct s_1443b23b0_0 *a1, struct s_1443b23b0_1 *a2)
     if ((int32_t)v4 >= 0) {
         v14 = (struct s_1443b23b0_32 *)a1->f0xd0_64;
         if ((int32_t)v4 < (int32_t)v14->f0x0_32) {
-            sub_141488c90(v14, a1->f0xd8_64, v4,   &v15);
+            ((double (*)(FD_ANYARGS))sub_141488c90)(v14, a1->f0xd8_64, v4,   &v15);
             if (60.0 > as_f64((uint64_t)v15) - v13->f0x18_f64) {
                 v16 = (void *)a1->f0xc8_64;
                 v17 = a1->f0x854_32;

@@ -44,7 +44,7 @@ int32_t sub_14506cdc0(struct s_14506cdc0_0 *a1, uint32_t a2, uint32_t a3, void *
         if (v1) {
             return 1;
         }
-        *(uint64_u *)a4 = sub_14506ce90(v5, 1, 255);
+        *(uint64_u *)a4 = ((void * (*)(FD_ANYARGS))sub_14506ce90)(v5, 1, 255);
         return 1;
     continue_b6:
         v5 = (void *)v5 + 72;

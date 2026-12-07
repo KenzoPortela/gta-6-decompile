@@ -26,7 +26,7 @@ int32_t sub_1458f1110(uint8_t a1, uint64_t a2)
         if (a1 != 253) {
             if (a1 != 254) {
                 if (a1 > 3) {
-                    sub_1402675a0(&g_146c31b78, 1, __noarg, 526, 0x1691f68d, 2, (int32_t)(int8_t)a1);
+                    ((uint64_t (*)(FD_ANYARGS))sub_1402675a0)(&g_146c31b78, 1, __noarg, 526, 0x1691f68d, 2, (int32_t)(int8_t)a1);
                     rdi = 0;
                     return rdi;
                 }

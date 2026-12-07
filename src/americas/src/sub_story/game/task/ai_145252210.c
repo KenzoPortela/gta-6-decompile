@@ -107,7 +107,7 @@ void sub_1452522f0(struct s_1452522f0_0 *a1, uint8_t a2)
     v3 = (void *)a1 + (v1 << 4);
     v4 = *(uint128_t *)v3;
     local_408 = v4;
-    sub_144ea5f40(&local_408,   &v5);
+    ((uint64_t (*)(FD_ANYARGS))sub_144ea5f40)(&local_408,   &v5);
     v6 = (struct s_1452522f0_32 *)a1->f0x2c0_64;
     if (f32_lessgreater(as_f32((uint32_t)v5), 3.4028235e38f) || f32_unordered(as_f32((uint32_t)v5), 3.4028235e38f)) {
         v7 = v6->f0x10_f32;

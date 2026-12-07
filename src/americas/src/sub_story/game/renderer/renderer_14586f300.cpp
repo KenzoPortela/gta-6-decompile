@@ -11,7 +11,7 @@
 
 uint64_t class_1461b4fa0::dtor()
 {
-    this->vt = (void *)&g_1461b4fa0;
+    this->vt = ((struct class_1461b4fa0_vtbl *)((void *)&g_1461b4fa0));
     this->f0x8_64 = (uint64_t)&g_1461b5050;
     this->f0x10_64 = (uint64_t)&g_1461b5060;
     this->f0x18_64 = (uint64_t)&g_1461b5070;
@@ -19,7 +19,7 @@ uint64_t class_1461b4fa0::dtor()
     this->f0x28_64 = (uint64_t)&g_1461b5090;
     sub_14586f3d0(this);
     this->f0xc8_32 = 3;
-    sub_144fb0750(this->f0xb8_64);
-    sub_14586f440((void *)this + 96);
+    sub_144fb0750(((void *)(this->f0xb8_64)));
+    sub_14586f440(((struct class_146568950 *)(((char *)((void *)this)) + 96)));
     return ((struct class_1461b4740 *)((struct class_1461b4740 *)this))->dtor();
 }

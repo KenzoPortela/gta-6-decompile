@@ -27,7 +27,7 @@ int32_t sub_143c46d80(struct s_143c46d80_0 *a1, uint128_t a2, void *a3, uint8_t 
     }
     v2 = (struct s_143c46d80_32 *)a1->f0x30_64;
     v3 = sub_145100b40(v2);
-    sub_145100b00(v2,   &v4);
+    ((uint64_t (*)(FD_ANYARGS))sub_145100b00)(v2,   &v4);
     if ((uint8_t)sub_140ac3850(v1, ~insert128(a2, (uint32_t)-(int32_t)(as_f32((uint32_t)a2) < 0.0f), 0, 32) & insert128(v3, as_u32(f32_min_x86(as_f32((uint32_t)v3) - as_f32((uint32_t)v4), as_f32((uint32_t)a2))), 0, 32), a3) == 0) {
         return 0;
     }

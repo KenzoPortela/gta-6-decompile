@@ -44,7 +44,7 @@ void *sub_14495c3c0(struct s_14495c3c0_0 *a1)
             v1 = (struct s_14495c3c0_32 *)a1->f0x0_64;
         }
     }
-    sub_14495c340(v1->f0x8_64,   &v6);
+    ((uint128_t (*)(FD_ANYARGS))sub_14495c340)(v1->f0x8_64,   &v6);
     *(uint64_u *)a1->f0x8_64 = 0;
     v7 = (void *)a1->f0x8_64;
     *(uint32_u *)v7 = v6;

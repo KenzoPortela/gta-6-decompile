@@ -37,7 +37,7 @@ uint64_t class_1465e7ce0::vf2(struct s_1400525e0_35 *a2)
     uint128_t local_28;
 
     ((struct class_1465e7c60 *)((struct class_1465e7c60 *)this))->vf2(a2);
-    local_28 = *(uint128_t *)((void *)this + 16);
+    local_28 = *(uint128_t *)(((char *)((void *)this)) + 16);
     return sub_1457e1920(a2, &local_28);
 }
 
@@ -60,7 +60,7 @@ uint64_t class_1465e8040::vf3(struct s_1400525e0_35 *a2)
     sub_141946ff0(a2, local_2c);
     sub_141946f80(a2, this->f0x14_32);
     sub_141947060(a2, this->f0x18_32);
-    local_28 = *(uint128_t *)((void *)this + 32);
+    local_28 = *(uint128_t *)(((char *)((void *)this)) + 32);
     return sub_1457e18d0(a2, &local_28);
 }
 
@@ -74,7 +74,7 @@ uint64_t sub_1457e18d0(struct s_1440ab850_0 *a1, void *a2)
         *(uint128_t *)(v1 + 16) = *(uint128_t *)a2;
     } else {
         local_28 = *(uint128_t *)a2;
-        v1 = sub_14048de80(a1, 0x98a62fe5, &local_28);
+        v1 = ((uint64_t)(sub_14048de80(a1, 0x98a62fe5, &local_28)));
     }
     return v1;
 }
@@ -89,7 +89,7 @@ uint64_t sub_1457e1920(struct s_1440ab850_0 *a1, void *a2)
         *(uint128_t *)(v1 + 16) = *(uint128_t *)a2;
     } else {
         local_28 = *(uint128_t *)a2;
-        v1 = sub_14048de80(a1, 0x1d975960, &local_28);
+        v1 = ((uint64_t)(sub_14048de80(a1, 0x1d975960, &local_28)));
     }
     return v1;
 }
@@ -133,7 +133,7 @@ uint64_t sub_1457e1a30(struct s_1440ab850_0 *a1, uint8_t a2)
     local_21 = a2;
     local_22 = a2;
     *(ptr_u *)&local_20[24] = (void *)sub_140004380;
-    return sub_14016cf50(a1, 0xac277a90, &local_22, sub_14434aa70, local_20, 0x53a83bf, 0x53a83bf);
+    return sub_14016cf50(a1, 0xac277a90, ((uint64_t)(&local_22)), ((uint64_t)(sub_14434aa70)), ((uint64_t)(local_20)), 0x53a83bf, 0x53a83bf);
 }
 
 void sub_1457e1aa0(struct s_1440ab850_0 *a1, uint32_t a2)
@@ -153,6 +153,6 @@ void sub_1457e1aa0(struct s_1440ab850_0 *a1, uint32_t a2)
     *(ptr_u *)&local_30[24] = (void *)sub_140004380;
     *(uint32_u *)&local_40[8] = v1;
     local_48 = v1;
-    sub_14016cf50(a1, 0xff0792f0, &local_48, sub_144348e90, local_30, 0x53a83bf, 0x53a83bf);
+    sub_14016cf50(a1, 0xff0792f0, ((uint64_t)(&local_48)), ((uint64_t)(sub_144348e90)), ((uint64_t)(local_30)), 0x53a83bf, 0x53a83bf);
     return;
 }

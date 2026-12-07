@@ -101,7 +101,7 @@ L_b16:
     v15 = (struct s_140f41f70_0 *)sub_1408a1820(v13);
     sub_1416fe190(v15, 14);
     sub_140f41f70(v15, a1, 0);
-    sub_1452b6580(&local_30, a1, 0);
+    ((void (*)(FD_ANYARGS))sub_1452b6580)(&local_30, a1, 0);
     v16 = local_30;
     sub_14532f100(&local_2c, v10);
     sub_141ab4ea0(*(uint32_u *)(v10->f0x20_64 + 92), local_2c, v16);

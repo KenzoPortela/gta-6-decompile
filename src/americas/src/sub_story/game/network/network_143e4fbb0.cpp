@@ -12,5 +12,5 @@ struct s_14002eb40_36 *class_14655bd90::vf2(uint64_t a2)
     if (v1 == NULL) {
         return v1;
     }
-    return ((fn_t)v1->f0x28_64)(a2, a2);
+    return ((struct s_14002eb40_36 *)(((fn_t)v1->f0x28_64)(a2, a2)));
 }

@@ -7,7 +7,7 @@ struct s_144ca4fb0_0 *sub_144ca4f10(void)
 {
     struct s_144ca4fb0_0 *v1;
 
-    v1 = (struct s_144ca4fb0_0 *)sub_144d9c160(88, 8);
+    v1 = (struct s_144ca4fb0_0 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(88, 8);
     if (v1 != NULL) {
         sub_144ca4fb0(v1);
     }
@@ -38,13 +38,13 @@ void sub_144ca4f60(struct s_144ca4f60_0 *a1)
     }
     v2 = a1->f0x48_64;
     if (v2 != 0) {
-        sub_144d9c130(v2, 20);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v2, 20);
     }
     v3 = a1->f0x50_64;
     if (v3 == 0) {
         return;
     }
-    sub_144d9c130(v3, 16); return;
+    ((void (*)(FD_ANYARGS))sub_144d9c130)(v3, 16); return;
 }
 
 struct s_144ca4fb0_0 *sub_144ca4fb0(struct s_144ca4fb0_0 *a1)

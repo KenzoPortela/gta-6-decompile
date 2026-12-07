@@ -11,10 +11,10 @@ struct class_146559580 *class_146559580::vf3()
 
     v1 = (struct class_146559580 *)sub_144f97130(40);
     if (v1 != NULL) {
-        v1->vt = (void *)&g_146559580;
-        v2 = *(uint128_u *)((void *)this + 20);
-        *(uint128_u *)((void *)v1 + 8) = *(uint128_u *)((void *)this + 8);
-        *(uint128_u *)((void *)v1 + 20) = v2;
+        v1->vt = ((struct class_146559580_vtbl *)((void *)&g_146559580));
+        v2 = *(uint128_u *)(((char *)((void *)this)) + 20);
+        *(uint128_u *)(((char *)((void *)v1)) + 8) = *(uint128_u *)(((char *)((void *)this)) + 8);
+        *(uint128_u *)(((char *)((void *)v1)) + 20) = v2;
     }
     return v1;
 }

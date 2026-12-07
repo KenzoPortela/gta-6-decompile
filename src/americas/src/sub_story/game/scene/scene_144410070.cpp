@@ -19,17 +19,17 @@ uint64_t class_14660e570::vf4(struct s_144410070_1 *a2)
     if (v1 == NULL) {
         return 0;
     }
-    v2 = (struct s_144410070_33 *)sub_144e6ea00(a2, this->f0x10_32);
+    v2 = (struct s_144410070_33 *)sub_144e6ea00(((struct s_14004dc20_0 *)(a2)), this->f0x10_32);
     if (v2 == NULL) {
         return 0;
     }
-    v3 = sub_140de5ee0(v2->f0x9c_32);
+    v3 = ((uint64_t)(sub_140de5ee0(v2->f0x9c_32)));
     if (v3 != 0) {
         v4 = (uint64_t)v1->f0x18_32 * 1392;
         v5 = (void *)(v3 + v4);
-        v6 = *(uint16_u *)(v5 + 1192);
+        v6 = *(uint16_u *)(((char *)(v5)) + 1192);
         if (v6 != 0) {
-            v7 = *(ptr_u *)(*(uint64_u *)(v5 + 1184) + ((uint64_t)((uint32_t)v6 - 1) << 3));
+            v7 = *(ptr_u *)(*(uint64_u *)(((char *)(v5)) + 1184) + ((uint64_t)((uint32_t)v6 - 1) << 3));
             if (v7 != NULL) {
                 return VCALL(v7, 26)(v7, v4);
             }

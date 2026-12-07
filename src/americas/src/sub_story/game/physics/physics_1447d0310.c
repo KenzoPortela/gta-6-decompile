@@ -58,7 +58,7 @@ int32_t sub_1447d0310(struct s_1447d0310_0 *a1, uint32_t a2, uint32_t a3)
     local_40 = rbx;
     local_58 = xmm7;
     local_68 = xmm6;
-    sub_144daa2b0(&local_78,   &v1);
+    ((void * (*)(FD_ANYARGS))sub_144daa2b0)(&local_78,   &v1);
     v2 = (struct s_1447d0310_32 *)a1->f0xf8_64;
     if (v2 == NULL) {
         v3 = (uint64_t)local_98;

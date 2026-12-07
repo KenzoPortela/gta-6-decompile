@@ -711,7 +711,7 @@ int64_t sub_14546e610(struct s_14546e610_0 *a1)
         v227 = *(ptr_u *)&local_318[576];
         if (v227 != NULL) {
             CloseHandle(v227->f0x8_64);
-            sub_144d9c130(v227, 16);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v227, 16);
         }
     }
     v228 = as_f32((uint32_t)v2) + a1->f0x819c_f32;

@@ -102,7 +102,7 @@ uint64_t sub_1440c80a0(struct s_1440c80a0_0 *a1, struct s_1440c80a0_1 *a2)
     *(uint32_u *)local_fc = v11;
     *(uint32_u *)&local_ec[16] = v16;
     v17 = a2->f0x9c_32;
-    v18 = sub_142f7be30(v17, (uint8_t)v14, __noarg);
+    v18 = ((int32_t (*)(FD_ANYARGS))sub_142f7be30)(v17, (uint8_t)v14, __noarg);
     v19 = a1->f0x12d4_32;
     if ((uint8_t)v18 == 0) {
         if (v19 != 0) {

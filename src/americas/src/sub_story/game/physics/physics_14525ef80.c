@@ -80,7 +80,7 @@ __regs_t sub_14525ef80(struct s_14525ef80_0 *a1, void *a2, struct s_14525ef80_2 
         v9 = 0;
         do {
             v10 = (uint32_t)v9;
-            v11 = (struct s_14525ef80_33 *)sub_14525f1f0(a1, a3, (uint32_t)v9,   &v12);
+            v11 = (struct s_14525ef80_33 *)((uint64_t (*)(FD_ANYARGS))sub_14525f1f0)(a1, a3, (uint32_t)v9,   &v12);
             if ((uint8_t)(uint64_t)v11 == 0) goto continue_b5;
             v13 = (uint64_t)a1 + (v9 << 1) + 24;
             v14 = *(uint16_u *)v13;
@@ -98,7 +98,7 @@ __regs_t sub_14525ef80(struct s_14525ef80_0 *a1, void *a2, struct s_14525ef80_2 
                     v15 = v16->f0x0_64;
                     if (v15 != 0) {
                         v19 = (struct s_14041de20_0 *)(v15 + v14 * v16->f0x8_32);
-                        sub_14525ef80(v19, a2, a3,   &v12,   &v11);
+                        ((__regs_t (*)(FD_ANYARGS))sub_14525ef80)(v19, a2, a3,   &v12,   &v11);
                         r9 = __clobbered_r9;
                         r10 = __clobbered_r10;
                         r11 = __clobbered_r11;
@@ -161,7 +161,7 @@ __regs_t sub_14525ef80(struct s_14525ef80_0 *a1, void *a2, struct s_14525ef80_2 
             sub_14041de20(v32, local_68, a1->f0x20_32 - 1);
             v33 = *(ptr_u *)&g_149f148f0;
             *(uint16_u *)v13 = ((uint64_t)v32 - v33->f0x0_64) / v33->f0x8_32;
-            sub_14525ef80(v32, a2, a3,   &v12,   &v11);
+            ((__regs_t (*)(FD_ANYARGS))sub_14525ef80)(v32, a2, a3,   &v12,   &v11);
             r9 = __clobbered_r9;
             r10 = __clobbered_r10;
             r11 = __clobbered_r11;
@@ -171,7 +171,7 @@ __regs_t sub_14525ef80(struct s_14525ef80_0 *a1, void *a2, struct s_14525ef80_2 
         return __regs(  (uint64_t)v11,   v12);
     }
 L_b18:
-    v11 = (struct s_14525ef80_33 *)sub_144f97130(16,   &v12);
+    v11 = (struct s_14525ef80_33 *)((uint64_t (*)(FD_ANYARGS))sub_144f97130)(16,   &v12);
     v11->f0x0_64 = (uint64_t)a2;
     v11->f0x8_64 = a1->f0x10_64;
     a1->f0x10_64 = (uint64_t)v11;

@@ -39,7 +39,7 @@ __regs_t sub_1443bf7c0(uint32_t a1, struct s_1443bf7c0_1 *a2)
         return __regs(  (uint64_t)v2,   xmm0);
     }
     v3 = (struct s_140066b50_0 *)sub_144e6e9f0(v2);
-    v4 = sub_141476bf0(v3,   &xmm0);
+    v4 = ((int32_t (*)(FD_ANYARGS))sub_141476bf0)(v3,   &xmm0);
     if ((uint8_t)v4 != 0) {
         return __regs(  v4,   xmm0);
     }
@@ -64,7 +64,7 @@ __regs_t sub_1443bf7c0(uint32_t a1, struct s_1443bf7c0_1 *a2)
     sub_140fc8c50(v5);
     sub_140437dc0(v5);
     sub_141476b70(v5);
-    v1 = sub_140066b50(v3, 0x1b64aeee9,   &xmm0);
+    v1 = ((int32_t (*)(FD_ANYARGS))sub_140066b50)(v3, 0x1b64aeee9,   &xmm0);
     if ((uint8_t)v1 != 0) {
         return __tailcall(sub_140bd3520(v5));
     }

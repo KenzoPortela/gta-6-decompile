@@ -24,6 +24,6 @@ void sub_1450d8d10(void *a1, uint32_t a2, uint8_t a3)
         ((fn_t)v5)(v4, v3);
         sub_140195f10(*(uint64_u *)a1, 0); return;
     }
-    sub_1450d8d70(v4, 112);
+    ((void (*)(FD_ANYARGS))sub_1450d8d70)(v4, 112);
     sub_140195f10(*(uint64_u *)a1, 0); return;
 }

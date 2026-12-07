@@ -164,7 +164,7 @@ int32_t sub_144f57030(struct s_144f57030_0 *a1, uint32_t a2, uint64_t a3, void *
             v26 = 0;
             v2 = (uint32_t)(v9 | v27) | 0x1ffe;
         } else {
-            sub_144d9d8a0((uint16_t)v1, local_d8,   &v28);
+            ((int32_t (*)(FD_ANYARGS))sub_144d9d8a0)((uint16_t)v1, local_d8,   &v28);
             v29 = (v28 & 0xffffffffffffff00) | (uint8_t)(*(uint32_u *)local_d8 == 0);
             if (v8 != 0) {
                 v30 = 1;

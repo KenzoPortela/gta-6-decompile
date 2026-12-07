@@ -17,7 +17,7 @@ uint64_t class_146187c20__vf25(struct class_146187c20 *self, uint64_t a2)
     if (v1 != (uint64_t)class_1461dcb80__vf24) {
         if (v1 != (uint64_t)class_1466e2290__vf24) {
             if (v1 == (uint64_t)class_1461883a0__vf24) {
-                return class_1461883a0__vf24((struct class_1461883a0 *)self, a2, 0);
+                return ((int8_t (*)(FD_ANYARGS))class_1461883a0__vf24)((struct class_1461883a0 *)self, a2, 0);
             }
             return ((fn_t)v1)(self, a2, class_1461883a0__vf24);
         }

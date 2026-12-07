@@ -36,9 +36,9 @@ void sub_144de7d20(struct s_144de7d20_0 *a1)
     case 2:
         break;
     case 3: case 4:
-        sub_140018760(a1, 224); return;
+        ((void (*)(FD_ANYARGS))sub_140018760)(a1, 224); return;
     case 5: case 7:
-        sub_143e42980(a1, 224); return;
+        ((void (*)(FD_ANYARGS))sub_143e42980)(a1, 224); return;
     default:
         __unreachable();
     }

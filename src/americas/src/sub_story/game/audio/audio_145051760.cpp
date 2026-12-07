@@ -15,7 +15,7 @@ int32_t class_146643370::vf4()
     if (v1 != NULL) {
         v2 = (void *)v1->f0x238_64;
         if (v2 != NULL) {
-            return sub_140198480(v2 + 488, this->f0x10_32, this->f0x18_32, this->f0x14_32);
+            return sub_140198480(((struct s_140072420_39 *)(((char *)(v2)) + 488)), this->f0x10_32, this->f0x18_32, this->f0x14_32);
         }
     }
     return 0;

@@ -102,7 +102,7 @@ void sub_1456c7a40(struct s_1456c7a40_0 *a1, void *a2)
         }
         v24 = 0;
     continue_b17:
-        sub_140527200(&g_1477ae3e8, v24 << 1, &g_1477ae3e8);
+        ((void (*)(FD_ANYARGS))sub_140527200)(&g_1477ae3e8, v24 << 1, &g_1477ae3e8);
     }
     return;
 }

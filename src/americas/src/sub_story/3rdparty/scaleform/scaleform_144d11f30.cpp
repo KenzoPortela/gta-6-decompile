@@ -14,9 +14,9 @@ int32_t class_146730fe0::vf2(uint32_t a2, struct s_140242ce0_33 *a3)
     v2 = a3->f0x0_32;
     if ((v2 & 0x1e) >= 10) {
         if ((v2 >> 9) & 1) {
-            sub_141a1bbd0(a3);
+            sub_141a1bbd0(((struct s_14041fc70_0 *)(a3)));
         } else {
-            sub_145282af0(a3);
+            sub_145282af0(((struct s_14041fc70_0 *)(a3)));
         }
     }
     v3 = (a3->f0x0_32 & 0xffffffe0) | 2;

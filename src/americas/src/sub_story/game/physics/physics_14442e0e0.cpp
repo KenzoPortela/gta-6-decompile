@@ -17,7 +17,7 @@ int8_t class_1465fcb70::vf6()
     v3 = (uint32_t)v1 << 3;
     v4 = 0;
     do {
-        v5 = *(ptr_u *)(v2 + v4);
+        v5 = *(ptr_u *)(((char *)(v2)) + v4);
         if (v5 == NULL) goto continue_b4;
         v6 = VCALL(v5, 6)(v5);
         if ((uint8_t)v6 != 0) {

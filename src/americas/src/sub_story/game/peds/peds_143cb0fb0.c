@@ -232,7 +232,7 @@ void sub_143cb0fb0(struct s_143cb0fb0_0 *a1)
         L_b62:
             local_88 = *(uint128_t *)(v5 + 112);
             sub_144dc3790(&local_88, local_68);
-            sub_144e75ec0(local_68, 0,   &v59);
+            ((uint64_t (*)(FD_ANYARGS))sub_144e75ec0)(local_68, 0,   &v59);
             v60 = ((uint64_t)(as_f32((uint32_t)v59) >= v58) << 2) + 1;
             sub_144e40a00(a1, &local_78);
             v61 = local_78;

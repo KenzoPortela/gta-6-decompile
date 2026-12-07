@@ -42,8 +42,8 @@ int32_t class_146683590::vf18(uint32_t a2, float a3)
         }
     }
     v12 = v2;
-    v13 = (void *)this + (v12 << 3);
-    *(uint32_u *)(v13 + 24) = a2;
-    *(float_u *)(v13 + 28) = a3;
+    v13 = ((char *)((void *)this)) + (v12 << 3);
+    *(uint32_u *)(((char *)(v13)) + 24) = a2;
+    *(float_u *)(((char *)(v13)) + 28) = a3;
     return v12;
 }

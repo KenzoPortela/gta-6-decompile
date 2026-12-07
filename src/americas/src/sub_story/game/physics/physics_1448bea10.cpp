@@ -28,7 +28,7 @@ uint64_t class_146692420__vf1(void)
 
 struct class_14659e650 *class_146692420__vf2(void)
 {
-    return *(ptr_u *)&g_146dd88a0;
+    return ((struct class_14659e650 *)(*(ptr_u *)&g_146dd88a0));
 }
 
 uint64_t class_146692420__vf3(void)
@@ -65,7 +65,7 @@ struct class_146692390 *sub_1448beb10(void)
 {
     struct class_146692390 *v1;
 
-    v1 = (struct class_146692390 *)sub_144d9c160(88, 8);
+    v1 = (struct class_146692390 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(88, 8);
     if (v1 != NULL) {
         ((struct class_146692390 *)(v1))->ctor();
     }
@@ -83,9 +83,9 @@ void sub_1448beb40(uint64_t a1, struct class_146692390 *a2)
 struct class_146692390 *class_146692390::ctor()
 {
     ((struct class_14671b360 *)((struct class_14671b360 *)this))->ctor();
-    this->vt = (void *)&g_146692390;
-    this->f0x38_64 = (uint64_t)&g_14671def8;
-    *(uint128_u *)((void *)this + 64) = 0;
+    this->vt = ((struct class_146692390_vtbl *)((void *)&g_146692390));
+    (*(uint64_u *)((char *)(this) + 0x38)) = (uint64_t)&g_14671def8;
+    *(uint128_u *)(((char *)((void *)this)) + 64) = 0;
     this->f0x50_8 = 1;
     return this;
 }
@@ -96,28 +96,28 @@ struct class_146692390 *class_146692390::deleting_dtor(uint32_t a2)
     uint32_t v2;
     uint64_t v3;
 
-    this->vt = (void *)&g_146692390;
-    this->f0x38_64 = (uint64_t)&g_14671def8;
+    this->vt = ((struct class_146692390_vtbl *)((void *)&g_146692390));
+    (*(uint64_u *)((char *)(this) + 0x38)) = (uint64_t)&g_14671def8;
     v1 = (void *)this->f0x48_64;
     v2 = this->f0x44_32;
     if (v2 != 0) {
         v3 = ((uint64_t)v2 << 3) + ((uint64_t)v2 << 4);
         do {
             VCALL(v1, 0)(v1, 0);
-            v1 = v1 + 24;
+            v1 = ((char *)(v1)) + 24;
             v3 = v3 - 24;
         } while (v3 != 0);
         v1 = (void *)this->f0x48_64;
     }
     this->f0x44_32 = 0;
     if (v1 != NULL) {
-        sub_144d9c130(v1);
+        sub_144d9c130(((uint64_t)(v1)));
     }
     this->f0x40_32 = 0;
     this->f0x48_64 = 0;
     ((struct class_14671b360 *)((struct class_14671b360 *)this))->dtor();
     if (a2 != 0) {
-        sub_144d9c130(this, 88);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 88);
     }
     return this;
 }
@@ -139,7 +139,7 @@ uint64_t class_146692390__vf1(void)
 
 struct class_14659e650 *class_146692390__vf2(void)
 {
-    return *(ptr_u *)&g_146dd8878;
+    return ((struct class_14659e650 *)(*(ptr_u *)&g_146dd8878));
 }
 
 uint64_t class_146692390__vf3(void)

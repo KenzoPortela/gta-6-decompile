@@ -13,7 +13,7 @@ struct class_1465eb060 *class_1465eb060::vf4()
     v1 = (struct class_1465eb060 *)sub_144f97130(32);
     if (v1 != NULL) {
         v1->f0x8_32 = this->f0x8_32;
-        v1->vt = (void *)&g_1465eb060;
+        v1->vt = ((struct class_1465eb060_vtbl *)((void *)&g_1465eb060));
         v2 = this->f0x16_64;
         v1->f0x10_64 = this->f0x10_64;
         v1->f0x16_64 = v2;

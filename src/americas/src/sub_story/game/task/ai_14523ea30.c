@@ -148,8 +148,8 @@ float sub_14523ede0(void *a1, uint128_t a2, uint128_t a3, uint8_t a4)
         v6 = v3 * as_f32((uint32_t)a3);
     }
     v7 = f32_fma(v2, 0.017453292f, v6);
-    sub_14523eec0(a1, a2, a3, a4,   &v8);
-    sub_14523efb0(*(uint64_u *)a1, a2, a3, a4,   &v9);
+    ((struct s_14523eec0_16 * (*)(FD_ANYARGS))sub_14523eec0)(a1, a2, a3, a4,   &v8);
+    ((uint128_t (*)(FD_ANYARGS))sub_14523efb0)(*(uint64_u *)a1, a2, a3, a4,   &v9);
     return v7 + (as_f32((uint32_t)v8) + as_f32((uint32_t)v9));
 }
 

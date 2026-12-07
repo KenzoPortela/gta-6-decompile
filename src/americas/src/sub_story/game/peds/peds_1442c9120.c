@@ -128,7 +128,7 @@ uint64_t sub_1442c9290(struct s_144ecff10_0 *a1)
             *(uint64_u *)((void *)v1 + 5264) = *(uint64_u *)&g_14aaf3f98;
             *(uint64_u *)((void *)v1 + 5272) = *(uint64_u *)&g_14aaf3fa0;
         }
-        v2 = sub_144e2d5a0(&g_14aaf3f98, *(uint64_u *)((void *)v1 + 8) & 0xfffffffffffffff0, local_c, 0, 0,   &v3);
+        v2 = ((uint128_t (*)(FD_ANYARGS))sub_144e2d5a0)(&g_14aaf3f98, *(uint64_u *)((void *)v1 + 8) & 0xfffffffffffffff0, local_c, 0, 0,   &v3);
         *(uint32_u *)((void *)v1 + 5280) = v2;
         v1 = (struct s_1442c9290_32 *)v3;
     }

@@ -8,7 +8,7 @@ struct class_14668bf60 *class_14668bf60::vf0(uint32_t a2, uint32_t a3)
 {
     this->ctor(__noarg, a3);
     if (a2 != 0) {
-        sub_140f9c800(this);
+        sub_140f9c800(((struct class_14668b560 *)(this)));
     }
     return this;
 }

@@ -25,7 +25,7 @@ int8_t sub_14554de30(struct class_146528920 *a1)
         v2 = v1->f0x9c_32;
         v3 = (struct s_14554de30_33 *)sub_14535ce60(v2);
         if (v3 == NULL || v3->f0x498_8 == 0) {
-            sub_145a67e10(v2,   &v4);
+            ((void (*)(FD_ANYARGS))sub_145a67e10)(v2,   &v4);
             *(uint64_u *)local_48 = 0x7f7fffff7f7fffff;
             *(uint64_u *)&local_48[8] = 0x7f7fffff7f7fffff;
             *(uint64_u *)&local_48[16] = 0xff7fffffff7fffff;

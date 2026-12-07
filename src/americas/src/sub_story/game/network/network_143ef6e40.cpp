@@ -12,7 +12,7 @@ struct s_143ef6e40_16 *sub_143ef6e40(void *a1)
     struct s_143ef6e40_16 *v3;
     uint64_t local_8;
 
-    v1 = *(ptr_u *)a1;
+    v1 = ((struct s_143ef6e40_32 *)(*(ptr_u *)a1));
     v2 = *(uint64_u *)&g_14abce178;
     v3 = (struct s_143ef6e40_16 *)v1->f0x0_64;
     local_8 = (uint64_t)v3;
@@ -21,7 +21,7 @@ struct s_143ef6e40_16 *sub_143ef6e40(void *a1)
         v5 = (uint64_t)&local_8 - v4;
         if (((v5 > 0xffffff) | ((uint64_t)&local_8 < v4)) == 0) {
             *(uint8_t *)(*(uint64_u *)&g_14abce1f8 + (v5 >> 9)) = 1;
-            v1 = *(ptr_u *)a1;
+            v1 = ((struct s_143ef6e40_32 *)(*(ptr_u *)a1));
             v3 = (struct s_143ef6e40_16 *)local_8;
         }
     }

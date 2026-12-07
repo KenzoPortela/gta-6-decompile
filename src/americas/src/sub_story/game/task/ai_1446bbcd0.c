@@ -105,7 +105,7 @@ void sub_1446bbcd0(struct class_1466652d0 *a1)
         v21 = (struct s_1446bbcd0_34 *)sub_144ecfea0(v19);
         v22 = v21->f0x10_32;
         local_c8 = *(uint128_t *)v21;
-        sub_144edcc50(&local_c8, v22, 1,   &v20);
+        ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_c8, v22, 1,   &v20);
     }
     *(ptr_u *)local_108 = v7;
     *(uint128_t *)&local_108[16] = v_shuffle32x4(v5, v18, 0, 1, 4, 3);

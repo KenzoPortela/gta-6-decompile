@@ -9,7 +9,7 @@ struct class_146720250 *sub_144cadb00(void)
 {
     struct class_146720250 *v1;
 
-    v1 = (struct class_146720250 *)sub_144d9c160(32, 8);
+    v1 = (struct class_146720250 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(32, 8);
     if (v1 != NULL) {
         ((struct class_146720250 *)(v1))->ctor();
     }
@@ -26,9 +26,9 @@ void sub_144cadb30(uint64_t a1, struct class_146720250 *a2)
 
 struct class_146720250 *class_146720250::ctor()
 {
-    this->vt = (void *)&g_146720250;
-    *(uint64_u *)((void *)this + 8) = 0x41f000003e4ccccd;
-    *(uint64_u *)((void *)this + 16) = 0x3f40000040a00000;
+    this->vt = ((struct class_146720250_vtbl *)((void *)&g_146720250));
+    *(uint64_u *)(((char *)((void *)this)) + 8) = 0x41f000003e4ccccd;
+    *(uint64_u *)(((char *)((void *)this)) + 16) = 0x3f40000040a00000;
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();
     }

@@ -47,11 +47,11 @@ int32_t class_1466857a0::vf55(uint32_t a2)
         if (v5 == NULL) {
             v6 = v3;
         } else {
-            sub_1454f86a0(&local_80, v1->f0x60_32, 0);
+            sub_1454f86a0(((struct s_140005030_32 *)(&local_80)), v1->f0x60_32, 0);
             sub_1437e26b0(v5, local_a0, local_80);
             v7 = *(uint32_u *)local_a0;
             if (v7 != 0) {
-                sub_1402499a0(v1, local_78, v7, 1, 0);
+                sub_1402499a0(((struct class_1463cd830 *)(v1)), local_78, v7, 1, 0);
                 v8 = *(ptr_u *)local_78;
                 if (v8 != NULL) {
                     if (((uint32_t (*)(FD_ANYARGS))VCALL(v8, 6))(v8)   == 2) {
@@ -68,11 +68,11 @@ int32_t class_1466857a0::vf55(uint32_t a2)
     if (v9 != NULL) {
         v10 = (struct s_1437e26b0_0 *)sub_144eda390(v9->f0x9c_32);
         if (v10 != NULL) {
-            sub_1454f86a0(&local_88, v1->f0x60_32, 0);
+            sub_1454f86a0(((struct s_140005030_32 *)(&local_88)), v1->f0x60_32, 0);
             sub_1437e26b0(v10, local_a0, local_88);
             v11 = *(uint32_u *)local_a0;
             if (v11 != 0) {
-                sub_1402499a0(v1, local_78, v11, 1, 0);
+                sub_1402499a0(((struct class_1463cd830 *)(v1)), local_78, v11, 1, 0);
                 v12 = *(ptr_u *)local_78;
                 if (v12 != NULL) {
                     if (((uint32_t (*)(FD_ANYARGS))VCALL(v12, 6))(v12)   == 3) {
@@ -84,7 +84,7 @@ int32_t class_1466857a0::vf55(uint32_t a2)
         }
     }
     *(uint64_u *)local_78 = 6;
-    sub_144eb44c0(v2->f0x30_8, v6, local_78);
+    sub_144eb44c0(v2->f0x30_8, v6, ((struct s_140001550_33 *)(local_78)));
     v13 = *(uint32_u *)&local_78[4];
     if (v13 == 0) {
         return ((struct class_1466851e0 *)((struct class_1466851e0 *)this))->vf55(a2);
@@ -94,11 +94,11 @@ int32_t class_1466857a0::vf55(uint32_t a2)
     for (;;) {
         v16 = (struct s_1437e26b0_0 *)sub_144eda390(*(uint32_u *)(*(uint64_u *)(local_c8 + v15 + 88) + 156));
         if (v16 != NULL) {
-            sub_1454f86a0(&local_90, v1->f0x60_32, 0);
+            sub_1454f86a0(((struct s_140005030_32 *)(&local_90)), v1->f0x60_32, 0);
             sub_1437e26b0(v16, &local_94, local_90);
             v17 = local_94;
             if (v17 != 0) {
-                sub_1402499a0(v1, local_a0, v17, 1, 0);
+                sub_1402499a0(((struct class_1463cd830 *)(v1)), local_a0, v17, 1, 0);
                 v18 = *(ptr_u *)local_a0;
                 if (v18 != NULL) {
                     VCALL(v18, 26)(v18, this, a2);

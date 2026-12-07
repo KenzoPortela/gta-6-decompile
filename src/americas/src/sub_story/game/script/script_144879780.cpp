@@ -9,6 +9,6 @@ uint64_t class_14668a040::vf49()
 {
     uint32_t local_c;
 
-    sub_1448797e0(this->f0x8_64, &local_c);
+    sub_1448797e0(((struct s_1429329b0_0 *)(this->f0x8_64)), &local_c);
     return sub_142299540(local_c, 4);
 }

@@ -11,7 +11,7 @@ void *class_14633ecc0::vf3(void *a2, struct s_14014da20_64 *a3)
     uint32_t v2;
     uint8_t local_58[53];
 
-    sub_14528ff20(local_58, a3->f0x1a4_32);
+    sub_14528ff20(((struct s_14528ff20_0 *)(local_58)), a3->f0x1a4_32);
     if (*(uint8_t *)&local_58[52] != 1 || *(uint8_t *)&local_58[32] != 1 || (*(uint8_t *)&local_58[49] & 4) == 0) {
         v1 = (void *)this->f0x8_64;
         if (v1 == NULL) {

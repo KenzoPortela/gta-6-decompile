@@ -22,7 +22,7 @@ float sub_1458886c0(struct s_14062dac0_0 *a1)
     uint128_t v1;
     float v2;
 
-    sub_14088b860(a1,   &v1);
+    ((void (*)(FD_ANYARGS))sub_14088b860)(a1,   &v1);
     v2 = as_f32((uint32_t)v1) - as_f32((uint32_t)sub_14062dac0(a1));
     return v2;
 }

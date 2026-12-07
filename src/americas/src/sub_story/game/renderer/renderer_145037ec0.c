@@ -132,7 +132,7 @@ void sub_145037f70(struct s_145037f70_0 *a1, uint64_t a2)
     v17 = (void *)a1 + 112;
     local_88 = *(uint128_t *)v17;
     sub_144dc3790(&local_88, local_68);
-    sub_144e75ec0(local_68, 0,   &v18);
+    ((uint64_t (*)(FD_ANYARGS))sub_144e75ec0)(local_68, 0,   &v18);
     v19 = v10->f0xc_f32;
     if (as_f32((uint32_t)v18) > v19 * v19) {
         return;

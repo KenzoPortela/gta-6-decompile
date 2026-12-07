@@ -9,7 +9,7 @@
 
 uint64_t class_14619c180::vf1()
 {
-    return sub_1456a7fd0((void *)this - 1152);
+    return sub_1456a7fd0(((struct s_140141730_0 *)(((char *)((void *)this)) - 1152)));
 }
 
 uint64_t sub_1456a7fd0(struct s_1456a7fd0_0 *a1)
@@ -18,5 +18,5 @@ uint64_t sub_1456a7fd0(struct s_1456a7fd0_0 *a1)
     sub_140141730(a1);
     VCALL(a1, 17)(a1);
     sub_140141810(a1);
-    return sub_140141710();
+    return ((uint64_t)(sub_140141710()));
 }

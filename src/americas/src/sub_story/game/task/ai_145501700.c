@@ -126,7 +126,7 @@ int32_t sub_145501700(struct class_1461ddc20 *a1, struct s_145501700_1 *a2, floa
             *(ptr_u *)&local_b1[81] = (void *)sub_140004380;
             v27 = (uint64_t)local_b1 & 0xfffffffffffffff0;
             if ((uint8_t)sub_1451a37d0(v23) != 0) {
-                v28 = (struct s_145501700_40 *)sub_140fdb9a0(v23, 128, 64);
+                v28 = (struct s_145501700_40 *)((void * (*)(FD_ANYARGS))sub_140fdb9a0)(v23, 128, 64);
                 v29 = atomic_add32((uint64_t)&v28->f0x10_32, 1);
                 v30 = (struct s_145501700_1 *)(v28->f0x8_64 & 0xfffffffffffffff0);
                 sub_141f71b00(a1, v30);

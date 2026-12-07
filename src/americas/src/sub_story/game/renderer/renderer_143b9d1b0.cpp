@@ -14,7 +14,7 @@ uint64_t class_146534250::vf4(void *a2)
     uint32_t v6;
     uint32_t local_c;
 
-    v1 = *(ptr_u *)(a2 + ((uint64_t)((uint32_t)this->f0x8_8 ^ 1) << 3) + 24);
+    v1 = ((struct s_1400016d0_33 *)(*(ptr_u *)(((char *)(a2)) + ((uint64_t)((uint32_t)this->f0x8_8 ^ 1) << 3) + 24)));
     if (v1 == NULL) {
         v2 = 0;
     } else {

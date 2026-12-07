@@ -30,10 +30,10 @@ int8_t class_1465b1790::vf5()
     }
     v2 = (struct s_1441a0be0_34 *)sub_144da10f0(v1->f0x9c_32);
     if (v2 != NULL) {
-        v3 = (struct class_1463445a0 *)sub_144f3ea40(v2->f0x650_64, 338);
+        v3 = (struct class_1463445a0 *)sub_144f3ea40(((struct class_146628a10 *)(v2->f0x650_64)), 338);
         if (v3 != NULL) {
             v4 = ((struct class_1463445a0 *)(v3))->vf138();
-            v5 = sub_1450aae90(v3, local_11);
+            v5 = sub_1450aae90(((struct s_1402a1a50_0 *)(v3)), local_11);
             if ((uint8_t)v5 == 0) {
                 if ((uint8_t)v4 != 0) {
                     return 1;

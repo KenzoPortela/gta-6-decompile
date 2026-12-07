@@ -17,7 +17,7 @@ uint64_t sub_144c92490(struct s_144c92490_0 *a1)
 
     v1 = (struct s_144c92490_33 *)a1->f0x8_64;
     v2 = v1->f0x30_32;
-    sub_14176b3c0(a1->f0x0_64, ((uint32_t)28 >> (v2 & 0x1f)) & 1 ? (uint64_t)v1 : 0, a1->f0x30_16, v2);
+    ((void (*)(FD_ANYARGS))sub_14176b3c0)(a1->f0x0_64, ((uint32_t)28 >> (v2 & 0x1f)) & 1 ? (uint64_t)v1 : 0, a1->f0x30_16, v2);
     v3 = (struct s_14197bee0_0 *)sub_1450bb780(*(uint32_u *)(a1->f0x0_64 + 156));
     if (v3 != NULL) {
         local_18 = *(uint128_t *)((void *)a1 + 32);

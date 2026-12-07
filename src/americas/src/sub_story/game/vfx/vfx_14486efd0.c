@@ -48,7 +48,7 @@ void sub_14486f040(struct s_14486f040_0 *a1, void *a2)
     case 0:
         sub_14486f0d0(a1, a2); return;
     case 1:
-        sub_14486f110(v1->f0x10_32, a1->f0x20_32, a2, 140); return;
+        ((void (*)(FD_ANYARGS))sub_14486f110)(v1->f0x10_32, a1->f0x20_32, a2, 140); return;
     case 2:
         sub_14486f2a0(a1, a2); return;
     case 3:

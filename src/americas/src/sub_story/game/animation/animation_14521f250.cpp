@@ -19,10 +19,10 @@ void *class_1461f7650::vf137(void *a2, uint8_t a3)
     v1 = this->f0xfa_8;
     if ((uint8_t)(((rax & 0xffffffffffffff00) | v1) - 9) < 3) {
         if ((~v1 & 0xa) == 0) {
-            local_28 = *(uint128_t *)((void *)this + 112);
+            local_28 = *(uint128_t *)(((char *)((void *)this)) + 112);
             sub_144dc3790(&local_28, a2);
         } else {
-            sub_144eb3f70(a2, this, 0);
+            sub_144eb3f70(a2, ((struct s_1400016d0_33 *)(this)), 0);
         }
     } else if ((uint8_t)(v1 - 7) < 2) {
         sub_140372f40(a2, this, a3);

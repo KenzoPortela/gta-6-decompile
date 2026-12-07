@@ -21,7 +21,7 @@ uint64_t class_146697c50::vf9(struct s_14491bc90_1 *a2)
             *(uint64_u *)&local_30[16] = 0xffffffff00000000;
             *(uint32_u *)local_3c = 3;
             *(uint64_u *)&local_3c[4] = 0x3f40000000000000;
-            v1 = sub_1418cdd00(this, local_3c, local_30, 0);
+            v1 = sub_1418cdd00(((struct s_14036ec40_0 *)(this)), ((struct s_140214c90_1 *)(local_3c)), ((struct s_140077fc0_33 *)(local_30)), 0);
             this->f0x61_8 = 1;
             this->f0x62_8 = this->f0x62_8 | 2;
         }

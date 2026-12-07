@@ -72,13 +72,13 @@ struct s_1402a6b20_0 *sub_144095f50(struct s_144095f50_0 *a1)
         *(uint8_t *)(v16 + 16) = 1;
         *(uint32_u *)(v16 + 17) = v1;
         *(uint32_u *)(v16 + 20) = (uint32_t)(v1 >> 24);
-        sub_144ec6670((uint8_t)v1, (uint8_t)(uint32_t)(v1 >> 24));
+        ((uint64_t (*)(FD_ANYARGS))sub_144ec6670)((uint8_t)v1, (uint8_t)(uint32_t)(v1 >> 24));
         *(uint64_u *)&g_149e4ff20 = *(uint64_u *)&g_149e4ff20 + v8;
     }
     *(v256_u *)v2 = v256(0, 0, 0, 0);
     sub_1402a6b20(v2);
     v17 = a1->f0x8_64;
-    sub_144fc2180(0, (int8_t)a1->f0x17_8 < 0 ? (uint64_t)&a1->f0x8_64 : (v17 != 0 ? v17 : (uint64_t)&g_14678d1bb),   &v18);
+    ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, (int8_t)a1->f0x17_8 < 0 ? (uint64_t)&a1->f0x8_64 : (v17 != 0 ? v17 : (uint64_t)&g_14678d1bb),   &v18);
     sub_1404610e0(v2, (uint32_t)v18);
     *(uint128_t *)((void *)v2 + 16) = *(uint128_t *)((void *)a1 + 32);
     return v2;

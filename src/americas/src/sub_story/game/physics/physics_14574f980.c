@@ -84,7 +84,7 @@ int32_t sub_14574f980(struct s_14574f980_0 *a1, struct s_14574f980_1 *a2, struct
                 if (v11 == NULL) {
                     v9 = 0;
                 } else {
-                    sub_140d15860((void *)v4 + 400, v11->f0x20_32,   &v12);
+                    ((int32_t (*)(FD_ANYARGS))sub_140d15860)((void *)v4 + 400, v11->f0x20_32,   &v12);
                     v9 = (uint32_t)v12;
                 }
             }

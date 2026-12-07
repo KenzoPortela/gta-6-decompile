@@ -40,7 +40,7 @@ void sub_144f38b80(struct s_144f38b80_0 *a1, uint32_t a2)
         v5 = atomic_add32((uint64_t)&a1->f0x30_32, 0xffffffff);
         if (v5 == 1) {
             sub_144e3f350(a1);
-            sub_144d9c130(a1, 64); return;
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(a1, 64); return;
         }
         break;
     case 5:

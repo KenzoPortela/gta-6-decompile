@@ -71,7 +71,7 @@ void sub_1457755c0(struct s_1457755c0_0 *a1, struct s_1457755c0_1 *a2, void *a3)
     *(v256_u *)((void *)a1 + 2544) = v15;
     *(v256_u *)((void *)a1 + 2592) = v16;
     if (a1->f0x960_8 != 1) {
-        sub_1415c5b50(a1->f0x10_64,   &v17);
+        ((void (*)(FD_ANYARGS))sub_1415c5b50)(a1->f0x10_64,   &v17);
         a1->f0x15c_32 = v17;
         v18 = a1->f0x9b0_f32;
         v19 = f32_unordered(v18, 3.4028235e38f);
@@ -130,7 +130,7 @@ void sub_1457755c0(struct s_1457755c0_0 *a1, struct s_1457755c0_1 *a2, void *a3)
     v43 = (a1->f0x4e6_8 >> 6) & 1;
     a1->f0x264_8 = v25 & v42 & (v39 > a1->f0x17c_f32);
     a1->f0x265_8 = v43;
-    v44 = (struct s_144e2d5a0_0 *)sub_144edcaf0(v40, v42);
+    v44 = (struct s_144e2d5a0_0 *)((uint64_t (*)(FD_ANYARGS))sub_144edcaf0)(v40, v42);
     v45 = 4 - (uint32_t)!(as_f32((uint32_t)sub_144e2d5a0(v44, v40->f0x8_64 & 0xfffffffffffffff0, local_58, 0, 0)) >= 2.001f);
     v46 = a2->f0x38_8 == 0 ? 0 : v45;
     if (v46 != a1->f0x200_32) {
@@ -144,9 +144,9 @@ float sub_145775a60(struct s_145775a60_0 *a1)
     uint128_t v1, v3;
     float v2;
 
-    sub_140529240(*(uint32_u *)((a1->f0x8_64 & 0xfffffffffffffff0) + 156),   &v1);
+    ((void (*)(FD_ANYARGS))sub_140529240)(*(uint32_u *)((a1->f0x8_64 & 0xfffffffffffffff0) + 156),   &v1);
     v2 = as_f32((uint32_t)v1) + 0.64f;
-    sub_1452f0250(__noarg, __noarg, 0,   &v3);
+    ((uint128_t (*)(FD_ANYARGS))sub_1452f0250)(__noarg, __noarg, 0,   &v3);
     return v2 * as_f32((uint32_t)v3);
 }
 

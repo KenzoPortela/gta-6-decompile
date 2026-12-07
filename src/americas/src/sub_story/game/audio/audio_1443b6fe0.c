@@ -328,7 +328,7 @@ void sub_1443b71b0(struct s_1443b71b0_0 *a1, struct s_1443b71b0_1 *a2, struct s_
         *(uint128_t *)local_de8 = v_shuffle32x4(v10, (uint128_t)as_u32(v9), 0, 1, 4, 3);
         local_df8 = v_shuffle32x4(v36, v36, 0, 0, 0, 0);
         *(uint128_t *)&local_de8[16] = v_fadd32x4(v16, u128(0xc2c80000, 0x0));
-        sub_1453159b0(v35, local_de8, &local_df8, 0);
+        ((void (*)(FD_ANYARGS))sub_1453159b0)(v35, local_de8, &local_df8, 0);
         v35->f0x60_8 = 1;
         sub_1400d0610(local_8d8, 1);
         *(uint64_u *)&local_2a8[48] = 128;

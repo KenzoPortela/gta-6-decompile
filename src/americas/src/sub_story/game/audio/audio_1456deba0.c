@@ -23,7 +23,7 @@ void sub_1456deba0(struct s_1456deba0_0 *a1, uint32_t a2)
         *(uint8_t *)&local_4e[28] = *(uint8_t *)&local_4e[28] | 2;
         v2 = sub_141a36130(*(uint32_u *)(a1->f0xb0_64 + 156), a2);
         *(uint32_u *)&local_3c8[768] = (uint32_t)sub_140638fe0((uint8_t)v2, 22, 0);
-        sub_1451e3e90(0x2c26da0b, (a1->f0x680_8 & 0x10) >> 4, 0,   &v3);
+        ((void (*)(FD_ANYARGS))sub_1451e3e90)(0x2c26da0b, (a1->f0x680_8 & 0x10) >> 4, 0,   &v3);
         *(uint32_u *)&local_4e[18] = v3;
         *(uint32_u *)&local_3c8[676] = 0x975ac445;
         sub_141a360f0(a1->f0xb0_64, a2, local_3c8);

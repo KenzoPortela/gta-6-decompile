@@ -515,7 +515,7 @@ void sub_14504d120(void *a1, struct s_14504d1e0_1 *a2, uint64_t a3)
     uint32_t v4, v5, v6, v7;
     uint8_t local_38[24];
 
-    sub_14504d1e0(local_38, a2,   &v1);
+    ((void (*)(FD_ANYARGS))sub_14504d1e0)(local_38, a2,   &v1);
     v2 = sub_144da2350(a3);
     v3 = sub_14504d1d0(a3);
     v4 = *(uint32_u *)&local_38[8];

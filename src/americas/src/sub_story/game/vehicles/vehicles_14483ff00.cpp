@@ -14,7 +14,7 @@ __regs_t class_146681ba0::sub_14483ff00()
     if (v1 != NULL) {
         if (*(uint32_u *)&g_149f13f40 >= v1->f0x4c_32) {
             this->sub_141036b50();
-            return __tailcall(sub_140813660(this, 2));
+            return __tailcall(sub_140813660(((struct class_1463da560 *)(this)), 2));
         }
     }
     return __regs(  (uint64_t)v1,   xmm0);

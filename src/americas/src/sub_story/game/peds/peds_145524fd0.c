@@ -78,7 +78,7 @@ void sub_145524fd0(struct s_145524fd0_0 *a1)
     v4 = v3 * 324;
     *(uint64_u *)&local_78[40] = v4;
     v5 = (v4 + 15) & 0xfffffff0;
-    __chkstk((uint8_t)v1);
+    ((void (*)(FD_ANYARGS))__chkstk)((uint8_t)v1);
     v6 = (uint64_t)local_78 - v5;
     if (!v2) {
         v7 = 0;
@@ -143,7 +143,7 @@ void sub_145524fd0(struct s_145524fd0_0 *a1)
     v25 = *(ptr_u *)&g_14a9d7ba0;
     if (v25 != NULL) {
         sub_1427cc510(v25);
-        sub_144d9c130(v25, 64);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v25, 64);
     }
     v26 = *(ptr_u *)&g_14a9d7b98;
     if (v26 != NULL) {

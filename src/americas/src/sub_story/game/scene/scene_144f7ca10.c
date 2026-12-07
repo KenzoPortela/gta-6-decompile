@@ -303,7 +303,7 @@ int8_t sub_144f7cee0(struct s_144f7cf10_0 *a1, struct s_144f7cee0_1 *a2)
         v3 = a2->f0x14_8;
         v2->f0x25_8 = v3;
         v2->f0x10_64 = (uint64_t)v1;
-        sub_144f7cf10(a1, a2, v3);
+        ((void (*)(FD_ANYARGS))sub_144f7cf10)(a1, a2, v3);
     }
     return v2 != NULL;
 }
@@ -1530,7 +1530,7 @@ void sub_144f7e7e0(struct s_144f7e7e0_0 *a1, struct s_144f7e7e0_1 *a2, struct s_
     v4 = (struct s_144f7e7e0_34 *)v3->f0x0_64;
     v5 = *(uint64_u *)(v1->f0x8_64 + 32);
     if (v5 != *(uint64_u *)(v4->f0x8_64 + 32)) {
-        sub_144f7dbe0(a1, a2,   &v5);
+        ((int8_t (*)(FD_ANYARGS))sub_144f7dbe0)(a1, a2,   &v5);
         if (a1->f0x8_32 != 0) {
             return;
         }

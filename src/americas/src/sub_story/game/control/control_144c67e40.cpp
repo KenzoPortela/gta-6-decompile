@@ -54,9 +54,9 @@ uint64_t class_146705510::sub_144c67ea0(uint8_t a2)
             do {
                 v4 = (uint32_t)1 << ((uint8_t)v3 & 0x1f);
                 v5 = (uint64_t)(v3 >> 5) << 2;
-                v6 = (void *)this + v5;
-                v7 = *(uint32_u *)(v6 + 292);
-                if ((*(uint32_u *)(v6 + 152) >> (v3 & 0x1f)) & 1) {
+                v6 = ((char *)((void *)this)) + v5;
+                v7 = *(uint32_u *)(((char *)(v6)) + 292);
+                if ((*(uint32_u *)(((char *)(v6)) + 152) >> (v3 & 0x1f)) & 1) {
                     if ((v7 & v4) == 0) {
                         v8 = v2 + v5 + 156;
                         *(uint32_u *)v8 = *(uint32_u *)v8 & ~v4;
@@ -73,10 +73,10 @@ uint64_t class_146705510::sub_144c67ea0(uint8_t a2)
             do {
                 v12 = (uint32_t)1 << ((uint8_t)v11 & 0x1f);
                 v13 = (uint64_t)(v11 >> 5) << 2;
-                v14 = (void *)this + v13;
-                v15 = v14 + 152;
+                v14 = ((char *)((void *)this)) + v13;
+                v15 = ((char *)(v14)) + 152;
                 v16 = *(uint32_u *)v15;
-                v17 = v14 + 292;
+                v17 = ((char *)(v14)) + 292;
                 v18 = *(uint32_u *)v17;
                 if ((v16 >> (v11 & 0x1f)) & 1) {
                     if ((v18 & v12) != 0) goto continue_144c67f72;
@@ -85,8 +85,8 @@ uint64_t class_146705510::sub_144c67ea0(uint8_t a2)
                         *(uint32_u *)(v2 + v13 + 156) = v19 | v12;
                     } else {
                         v20 = (void *)(v2 + v13);
-                        if ((*(uint32_u *)(v20 + 16) & v12) == 0) {
-                            v21 = *(uint32_u *)(v20 + 156);
+                        if ((*(uint32_u *)(((char *)(v20)) + 16) & v12) == 0) {
+                            v21 = *(uint32_u *)(((char *)(v20)) + 156);
                             if ((v21 & v12) == 0) {
                                 v22 = v21;
                                 *(uint32_u *)(v2 + v13 + 156) = v22 | v12;
@@ -99,7 +99,7 @@ uint64_t class_146705510::sub_144c67ea0(uint8_t a2)
                     if ((v18 & v12) == 0) goto continue_144c67f72;
                     if (v10->f0x78_8 == 1) {
                         v23 = (void *)(v2 + v13);
-                        if ((*(uint32_u *)(v23 + 16) & v12) == 0 && (*(uint32_u *)(v23 + 156) & v12) == 0) {
+                        if ((*(uint32_u *)(((char *)(v23)) + 16) & v12) == 0 && (*(uint32_u *)(((char *)(v23)) + 156) & v12) == 0) {
                             *(uint32_u *)v17 = ~v12 & v18;
                             goto continue_144c67f72;
                         }
@@ -123,12 +123,12 @@ uint64_t class_146705510::sub_144c67ea0(uint8_t a2)
             v27 = (uint32_t)1 << ((uint8_t)v25 & 0x1f);
             if ((this->f0x1b0_32 >> (v25 & 0x1f)) & 1) {
                 if ((v26 & v27) != 0) goto continue_144c680d9;
-                v28 = ~v27 & *(uint32_u *)((void *)v1 + 528);
+                v28 = ~v27 & *(uint32_u *)(((char *)((void *)v1)) + 528);
             } else {
                 if ((v26 & v27) == 0) goto continue_144c680d9;
-                v28 = v27 | *(uint32_u *)((void *)v1 + 528);
+                v28 = v27 | *(uint32_u *)(((char *)((void *)v1)) + 528);
             }
-            *(uint32_u *)((void *)v1 + 528) = v28;
+            *(uint32_u *)(((char *)((void *)v1)) + 528) = v28;
         continue_144c680d9:
             if (v25 == 15) {
                 return (uint64_t)v1;
@@ -144,18 +144,18 @@ uint64_t class_146705510::sub_144c67ea0(uint8_t a2)
         v33 = (uint32_t)1 << ((uint8_t)v30 & 0x1f);
         if ((v31 >> (v30 & 0x1f)) & 1) {
             if ((v32 & v33) != 0) goto continue_144c68089;
-            v34 = *(uint32_u *)((void *)v1 + 528);
+            v34 = *(uint32_u *)(((char *)((void *)v1)) + 528);
             if (v29->f0x78_8 != 1 || (v34 & v33) == 0) {
-                *(uint32_u *)((void *)v1 + 528) = v34 | v33;
+                *(uint32_u *)(((char *)((void *)v1)) + 528) = v34 | v33;
             } else {
                 this->f0x1b0_32 = ~v33 & v31;
             }
         } else {
             if ((v32 & v33) == 0) goto continue_144c68089;
-            v35 = *(uint32_u *)((void *)v1 + 528);
+            v35 = *(uint32_u *)(((char *)((void *)v1)) + 528);
             v36 = ~v33;
             if (v29->f0x78_8 != 1 || (v33 & v35) != 0) {
-                *(uint32_u *)((void *)v1 + 528) = v35 & v36;
+                *(uint32_u *)(((char *)((void *)v1)) + 528) = v35 & v36;
             } else {
                 this->f0x1b4_32 = v32 & v36;
             }

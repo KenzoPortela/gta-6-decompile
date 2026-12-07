@@ -314,7 +314,7 @@ int32_t class_14651c380__vf24(struct class_14651c380 *self)
         } else {
             v4 = (struct s_14526c850_32 *)self->f0x48_64;
         }
-        v5 = (uint8_t)sub_144ed25d0(v4->f0x9c_32, 216)   != 0 ? (uint32_t)8 : 2;
+        v5 = (uint8_t)((int8_t (*)(FD_ANYARGS))sub_144ed25d0)(v4->f0x9c_32, 216)   != 0 ? (uint32_t)8 : 2;
         return v5;
     case 2: case 6:
         if ((self->f0x154_8 & 1) == 0) {
@@ -327,7 +327,7 @@ int32_t class_14651c380__vf24(struct class_14651c380 *self)
         if (!(((uint32_t)28 >> (v6->f0x30_32 & 0x1f)) & 1)) {
             return (self->f0xfa_8 & 8) == 0 ? (uint32_t)128 : 512;
         }
-        v7 = sub_14526c7a0(v6, 28);
+        v7 = ((int32_t (*)(FD_ANYARGS))sub_14526c7a0)(v6, 28);
         v8 = v6->f0x9c_32;
         if ((uint8_t)v7 == 0) {
             if ((uint8_t)sub_14526c780(v8) == 0) break;

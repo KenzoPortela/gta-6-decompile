@@ -42,20 +42,20 @@ uint64_t class_14660dcd0::vf4(struct s_14004dc20_0 *a2)
         return (v2 & 0xffffffffffffff00) | ((uint8_t)v2 & 1);
     }
     v6 = v5->f0x9c_32;
-    v7 = sub_144db7a10(v6);
+    v7 = ((uint64_t)(sub_144db7a10(v6)));
     v8 = this->f0x14_32;
     v9 = (void *)(v7 + 784);
-    v10 = sub_144dd0c40(v9, 0, v8, 0);
-    v11 = sub_144dd0c40(v9, 1, v8, 0);
-    v12 = sub_144dd0c40(v9, 2, v8, 0);
-    v13 = sub_144dd0c40(v9, 3, v8, 0);
-    v14 = (struct s_1444117d0_35 *)sub_140de5ee0(v3, 3);
+    v10 = sub_144dd0c40(((struct s_144dd0c40_0 *)(v9)), 0, v8, 0);
+    v11 = sub_144dd0c40(((struct s_144dd0c40_0 *)(v9)), 1, v8, 0);
+    v12 = sub_144dd0c40(((struct s_144dd0c40_0 *)(v9)), 2, v8, 0);
+    v13 = sub_144dd0c40(((struct s_144dd0c40_0 *)(v9)), 3, v8, 0);
+    v14 = (struct s_1444117d0_35 *)((void * (*)(FD_ANYARGS))sub_140de5ee0)(v3, 3);
     if (v14 == NULL) {
         v15 = 0;
     } else {
         v15 = v14->f0x171b_8;
     }
-    v16 = sub_144eb3550(v6, 3);
+    v16 = ((uint64_t)(((void * (*)(FD_ANYARGS))sub_144eb3550)(v6, 3)));
     if (v16 != 0) {
         v17 = (void *)(v16 + 128);
         v16 = sub_144dd09e0(v17, 2);

@@ -18,9 +18,9 @@ int8_t sub_143c8d880(void *a1, uint16_t a2, struct s_143c8d880_2 *a3)
         sub_1453aaed0(&local_29, v1);
         v2 = sub_1453aaea0(a1, a2, 0, local_29);
         if ((uint32_t)v2 != 0) {
-            v3 = sub_1404c2d80(a3->f0x9c_32, 0, 0);
+            v3 = ((int32_t (*)(FD_ANYARGS))sub_1404c2d80)(a3->f0x9c_32, 0, 0);
             if ((uint32_t)v3 != 0) {
-                v4 = sub_144e3f230((uint32_t)v3, (uint32_t)v2, 0);
+                v4 = ((int8_t (*)(FD_ANYARGS))sub_144e3f230)((uint32_t)v3, (uint32_t)v2, 0);
                 if ((uint8_t)v4 == 0) {
                     return 1;
                 }

@@ -220,7 +220,7 @@ void sub_1451a6750(void)
         v41 = v37->f0x340_64;
         v42 = ((uint32_t)(v41 >> 48) & 0xff00) | (((uint32_t)(v41 >> 24) & 0xff0000) | ((uint32_t)(v41 >> 8) & 0xff000000));
         v43 = (uint32_t)v41 != v42;
-        v44 = sub_1451a73e0((uint32_t)v41 ^ v42, 0);
+        v44 = ((int32_t (*)(FD_ANYARGS))sub_1451a73e0)((uint32_t)v41 ^ v42, 0);
         if ((((uint32_t)v44 == -1) & v43) != 0) {
             r13 = (r13 & 0xffffffffffffff00) | 1;
         } else if ((v37->f0x7d_8 & 1) != 0) {

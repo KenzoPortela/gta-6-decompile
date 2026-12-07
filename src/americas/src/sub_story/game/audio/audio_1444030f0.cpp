@@ -15,7 +15,7 @@ int8_t class_146614870::vf4(struct s_14004dc20_0 *a2)
     if (sub_144e6ea00(a2, this->f0x10_32) != 0) {
         v1 = this->f0x14_32;
         if (v1 != 0) {
-            v2 = (struct s_1444030f0_32 *)sub_140040480(*(uint64_u *)&g_14a9b3e18, v1);
+            v2 = (struct s_1444030f0_32 *)sub_140040480(((struct s_140040480_0 *)(*(uint64_u *)&g_14a9b3e18)), v1);
             if (v2 != NULL) {
                 return (v2->f0x988_8 & 0x40) >> 6;
             }

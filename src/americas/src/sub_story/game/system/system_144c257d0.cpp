@@ -15,8 +15,8 @@ void class_14670b4c0::vf40()
     uint64_t local_20;
 
     local_20 = 0;
-    sub_145227d00((void *)this + 80, &local_28);
-    sub_141423bd0(local_28, &local_20);
+    sub_145227d00(((struct s_1403805c0_0 *)(((char *)((void *)this)) + 80)), &local_28);
+    sub_141423bd0(((struct s_14023f840_35 *)(local_28)), &local_20);
     v1 = (struct s_14246dce0_0 *)local_20;
     if (v1 != NULL) {
         v2 = (struct s_144c257d0_32 *)this->f0x8_64;

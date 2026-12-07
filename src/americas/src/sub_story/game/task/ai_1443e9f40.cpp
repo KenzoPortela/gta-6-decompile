@@ -29,7 +29,7 @@ int32_t class_14661f2d0::vf4(struct s_14004dc20_0 *a2)
             if (v3 != NULL) {
                 v4 = this->f0x14_32;
                 VCALL(v3, 14)(v3, &local_38);
-                v5 = *(uint128_t *)((void *)v1 + 112);
+                v5 = *(uint128_t *)(((char *)((void *)v1)) + 112);
                 local_58 = local_38;
                 local_48 = v5;
                 v6 = sub_1443e9d30(&local_48, &local_58, v4);

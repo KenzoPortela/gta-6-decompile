@@ -40,15 +40,15 @@ int32_t class_14661c690::vf4(struct s_14004dc20_0 *a2)
         if (v5 == 0) {
             return 0;
         }
-        v4 = (struct s_1443ef100_35 *)sub_1440f73b0(v3->f0xf90_64, v3->f0xf98_32, v5);
+        v4 = (struct s_1443ef100_35 *)sub_1440f73b0(((struct s_14003d350_38 *)(v3->f0xf90_64)), v3->f0xf98_32, v5);
         if (v4 == NULL) {
             return 0;
         }
     }
     if (this->f0x14_8 != 1 || v4->f0x30_8 == 3) {
         v6 = this->f0x1c_32;
-        v7 = *(uint128_t *)((void *)v1 + 112);
-        local_38 = *(uint128_t *)((void *)v4 + 112);
+        v7 = *(uint128_t *)(((char *)((void *)v1)) + 112);
+        local_38 = *(uint128_t *)(((char *)((void *)v4)) + 112);
         local_28 = v7;
         v8 = sub_1443e9d30(&local_28, &local_38, v6);
         return v8;

@@ -25,7 +25,7 @@ uint64_t sub_144c9d640(struct s_144c9d640_0 *a1)
     if (v1 != NULL) {
         v2 = (void *)v1->f0x650_64;
         VCALL(v2, 8)(v2, a1->f0x8_64, a1->f0x10_32);
-        return VCALL(&v1->f0x640_64, 5)((void *)v1 + 1600);
+        return VCALL(&v1->f0x640_64, 5)(((char *)((void *)v1)) + 1600);
     }
     v3 = (struct class_1463fa7c0 *)a1->f0x8_64;
     if (v3 == NULL) {
@@ -33,7 +33,7 @@ uint64_t sub_144c9d640(struct s_144c9d640_0 *a1)
     }
     ((struct class_14653d610 *)((struct class_14653d610 *)((uint64_t)v3 + 384)))->dtor();
     ((struct class_1463fa7c0 *)(v3))->dtor();
-    v4 = *(ptr_u *)&g_14ab56668;
+    v4 = ((struct class_146628a10 *)(*(ptr_u *)&g_14ab56668));
     v5 = ((uint64_t)v3 - v4->f0x0_64) / v4->f0x8_32;
     v6 = (*(uint32_u *)(v4->f0x28_64 + ((uint64_t)v5 << 2)) & 0xfffe0000) | v5;
     v7 = v6 < 0xfffe0000 ? v6 + 0x20000 : (v5 & 0x1ffff) | 0x20000;

@@ -44,17 +44,17 @@ uint64_t sub_1454010a0(struct s_1454010a0_0 *a1)
         v12 = v9 >> 7;
         for (;;) {
             v13 = v12 & v5;
-            v14 = v10 + (uint64_t)v13 * 144;
+            v14 = ((char *)(v10)) + (uint64_t)v13 * 144;
             v15 = *(uint128_t *)v14;
             v16 = movemask8x16(v_eq8x16(v15, v_shuffle8x16(v11, v11, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
             if (v16 != 0) {
                 v17 = (uint16_t)v16;
                 do {
                     v18 = ctz32(v17);
-                    if (*(uint32_u *)(v14 + ((uint64_t)v18 << 3) + 16) != v6) goto continue_14540114b;
+                    if (*(uint32_u *)(((char *)(v14)) + ((uint64_t)v18 << 3) + 16) != v6) goto continue_14540114b;
                     v19 = (v13 << 4) | v18;
                     if (v19 != -1) {
-                        v4 = *(ptr_u *)(v2->f0x28_64 + ((uint64_t)*(uint32_u *)(v10 + (uint64_t)(v19 >> 4) * 144 + ((uint64_t)(v18 & 0xf) << 3) + 20) << 3));
+                        v4 = ((struct s_140006c10_32 *)(*(ptr_u *)(v2->f0x28_64 + ((uint64_t)*(uint32_u *)(((char *)(v10)) + (uint64_t)(v19 >> 4) * 144 + ((uint64_t)(v18 & 0xf) << 3) + 20) << 3))));
                         goto break_b10;
                     }
                     v4 = NULL;
@@ -73,9 +73,9 @@ uint64_t sub_1454010a0(struct s_1454010a0_0 *a1)
     }
 break_b10:
     ((struct class_1463e2020 *)((struct class_1463e2020 *)local_70))->ctor_106();
-    v21 = (struct s_1454010a0_35 *)sub_144e681a0(v1, local_70);
+    v21 = (struct s_1454010a0_35 *)sub_144e681a0(v1, ((struct s_144e68240_1 *)(local_70)));
     if ((uint8_t)(uint64_t)v21 != 0) {
-        sub_14087a0e0(*(uint64_u *)&local_70[32],   &v22);
+        ((void (*)(FD_ANYARGS))sub_14087a0e0)(*(uint64_u *)&local_70[32],   &v22);
     } else {
         if (v4 == NULL) {
             return (uint64_t)v21;

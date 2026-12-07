@@ -8,5 +8,5 @@ uint64_t class_14654fca0__vf12(void)
 {
     struct class_14654fca0 *rcx;
 
-    return ((struct class_14654fca0 *)(rcx))->sub_1402190d0();
+    return ((uint64_t)(((struct class_14654fca0 *)(rcx))->sub_1402190d0()));
 }

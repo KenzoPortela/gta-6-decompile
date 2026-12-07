@@ -48,7 +48,7 @@ int32_t sub_1457cd190(uint32_t a1, struct s_1457cd190_1 *a2, float a3)
         } else {
             v3 = (struct s_1457cd190_32 *)sub_141211e30(v2 + 16, a1, 0);
             if (v3 != NULL) {
-                sub_140019da0(v3->f0x1c_32, &local_3c, 0);
+                ((void (*)(FD_ANYARGS))sub_140019da0)(v3->f0x1c_32, &local_3c, 0);
                 v1 = local_3c;
             } else {
                 v1 = 0;

@@ -189,7 +189,7 @@ void sub_144dd4bc0(struct s_144dd4bc0_0 *a1)
             if (v13 != NULL) {
                 sub_144d9c130(v13);
             }
-            sub_144d9c130(v11, 32);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v11, 32);
             break;
         } while (v5 <= v6);
     } while (a1->f0x1cc_32 != a1->f0x1d0_32);

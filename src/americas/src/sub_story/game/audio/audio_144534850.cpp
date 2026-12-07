@@ -19,7 +19,7 @@ int32_t class_1466297f0::vf72()
         v2 = this;
         v3 = this->f0x690_64;
     } else {
-        v3 = sub_144e7e0f0(sub_144ddb100(0), v1, 196);
+        v3 = ((uint64_t)(sub_144e7e0f0(((struct s_140258b20_0 *)(sub_144ddb100(0))), v1, 196)));
         this->f0x690_64 = v3;
         v2 = (struct class_1466297f0 *)__clobbered_rcx;
     }
@@ -32,7 +32,7 @@ int32_t class_1466297f0::vf72()
     if (v5 == 0) {
         v6 = 0;
     } else {
-        v6 = sub_140258b20(sub_144ddb100(0), v5, 196);
+        v6 = ((uint64_t)(sub_140258b20(((struct s_140258b20_0 *)(sub_144ddb100(0))), v5, 196)));
         v4 = __clobbered_rcx;
     }
     this->f0x690_64 = v6;

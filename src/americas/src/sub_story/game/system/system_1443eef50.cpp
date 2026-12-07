@@ -42,7 +42,7 @@ int8_t class_14661c6f0::vf4(struct s_14004dc20_0 *a2)
                 } else {
                     v6 = v5 & 0x1ffff;
                     if (v6 != 0x1ffff) {
-                        v7 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v5 >> 17) & 0x1f) << 3));
+                        v7 = ((struct s_140001440_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v5 >> 17) & 0x1f) << 3))));
                         if (v7 == NULL) {
                             v2 = 0;
                         } else {
@@ -59,7 +59,7 @@ int8_t class_14661c6f0::vf4(struct s_14004dc20_0 *a2)
                                     if (v11 == NULL) {
                                         v2 = 0;
                                     } else {
-                                        v12 = v11 + v6 * v7->f0x8_32;
+                                        v12 = ((char *)(v11)) + v6 * v7->f0x8_32;
                                         v13 = VCALL(v12, 66)(v12, v10, v9);
                                         VCALL(v12, 65)(v12, local_38);
                                         v14 = *(uint32_u *)local_38;

@@ -47,7 +47,7 @@ int32_t sub_1449a7140(struct s_1449a7140_0 *a1, struct s_1449a7140_1 *a2, void *
                 v16 = v_fadd32x4(v_shuffle32x4(v15, v15, 0, 2, 4, 6), v_shuffle32x4(v15, v15, 1, 3, 5, 7));
                 v17 = as_f32(rsqrtss((uint32_t)v16));
                 v18 = insert128(0x800000, (uint32_t)-(int32_t)(1.1754944e-38f <= as_f32((uint32_t)v16)), 0, 32) & insert128(v16, as_u32(f32_fma(f32_fma(-0.5f, v17 * v17 * as_f32((uint32_t)v16), 0.5f), v17, v17) * as_f32((uint32_t)v16)), 0, 32);
-                sub_1451afc10(a1, v_select32x4(insert128(v11, (uint32_t)-(int32_t)(v12 < -3.0f), 0, 32), insert128(v18, as_u32(as_f32((uint32_t)v18) * 0.75f), 0, 32), v18), v12, a4, 0,   &v19);
+                ((uint128_t (*)(FD_ANYARGS))sub_1451afc10)(a1, v_select32x4(insert128(v11, (uint32_t)-(int32_t)(v12 < -3.0f), 0, 32), insert128(v18, as_u32(as_f32((uint32_t)v18) * 0.75f), 0, 32), v18), v12, a4, 0,   &v19);
                 *(uint32_u *)a3 = v19;
             }
         }

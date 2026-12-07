@@ -36,7 +36,7 @@ void sub_145717cb0(struct class_146337d60 *a1, struct s_145717cb0_1 *a2)
             sub_144ecf9b0(); return;
         }
         if (v4 != NULL) {
-            if ((uint8_t)sub_142b8e940(v4, 0)   != 0) {
+            if ((uint8_t)((int32_t (*)(FD_ANYARGS))sub_142b8e940)(v4, 0)   != 0) {
                 v3 = 4;
                 sub_140ecd880(a1, v3);
                 sub_144ecf9b0(); return;

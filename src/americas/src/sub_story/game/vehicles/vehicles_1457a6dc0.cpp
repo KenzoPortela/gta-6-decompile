@@ -10,14 +10,14 @@ struct class_14632bad0 *class_14632bad0::deleting_dtor(uint64_t a2)
 {
     uint16_t v1;
 
-    this->vt = (void *)&g_14632bad0;
+    this->vt = ((struct class_14632bad0_vtbl *)((void *)&g_14632bad0));
     v1 = this->f0x1a_16;
     if (v1 != 0) {
-        sub_145ec2300(this->f0x10_64, v1);
+        sub_145ec2300(((void *)(this->f0x10_64)), v1);
         a2 = (uint32_t)a2;
     }
     if ((uint32_t)a2 != 0) {
-        sub_144d9c130(this, 40);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 40);
     }
     return this;
 }

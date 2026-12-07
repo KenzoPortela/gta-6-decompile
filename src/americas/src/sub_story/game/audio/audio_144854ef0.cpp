@@ -47,23 +47,23 @@ void class_1461ded10::vf10()
         v9 = *(ptr_u *)(this->f0xe8_64 + v8);
         v10 = (struct s_145ca9aa0_0 *)VCALL(v9, 45)(v9);
         v11 = this->f0xe8_64 + v8;
-        sub_14241e580(v10, *(uint32_u *)(v11 + 12), *(uint64_u *)(v11 + 16));
+        sub_14241e580(v10, *(uint32_u *)(v11 + 12), ((struct s_145ca9aa0_1 *)(*(uint64_u *)(v11 + 16))));
         v12 = (void *)this->f0xe8_64;
         v13 = this->f0xe4_32 - 1;
         if (v13 != v1) {
-            v14 = v12 + (uint64_t)v13 * 24;
-            v15 = v12 + v3;
+            v14 = ((char *)(v12)) + (uint64_t)v13 * 24;
+            v15 = ((char *)(v12)) + v3;
             *(uint64_u *)v15 = *(uint64_u *)v14;
-            *(uint32_u *)(v15 + 12) = 0;
-            v16 = v15 + 16;
+            *(uint32_u *)(((char *)(v15)) + 12) = 0;
+            v16 = ((char *)(v15)) + 16;
             v17 = *(uint64_u *)v16;
             if (v17 != 0) {
                 sub_144d9c130(v17);
             }
-            v18 = v15 + 8;
+            v18 = ((char *)(v15)) + 8;
             *(uint64_u *)v16 = 0;
             *(uint32_u *)v18 = 0;
-            sub_142e57880(v18, v14 + 8);
+            sub_142e57880(((struct s_140253d00_0 *)(v18)), ((struct s_140058f30_0 *)(((char *)(v14)) + 8)));
             v19 = this->f0xe4_32 - 1;
             v2 = v19;
             v12 = (void *)this->f0xe8_64;
@@ -71,14 +71,14 @@ void class_1461ded10::vf10()
             v19 = v13;
         }
         this->f0xe4_32 = v2;
-        v20 = v12 + v19 * 24;
-        *(uint32_u *)(v20 + 12) = 0;
-        v21 = v20 + 16;
+        v20 = ((char *)(v12)) + v19 * 24;
+        *(uint32_u *)(((char *)(v20)) + 12) = 0;
+        v21 = ((char *)(v20)) + 16;
         v22 = *(uint64_u *)v21;
         if (v22 != 0) {
             sub_144d9c130(v22);
         }
-        *(uint32_u *)(v20 + 8) = 0;
+        *(uint32_u *)(((char *)(v20)) + 8) = 0;
         *(uint64_u *)v21 = 0;
     } while (v1 < this->f0xe4_32);
     return;

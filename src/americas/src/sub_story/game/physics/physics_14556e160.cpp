@@ -16,24 +16,24 @@ void class_14633ba60::vf3(uint8_t a2, uint8_t a3)
             return;
         }
         v1 = this->f0x18_32;
-        v2 = (void *)this + 32;
-        if (*(uint16_u *)((void *)this + (uint64_t)v1 * 48 + 68) > 20) {
+        v2 = ((char *)((void *)this)) + 32;
+        if (*(uint16_u *)(((char *)((void *)this)) + (uint64_t)v1 * 48 + 68) > 20) {
             v3 = v1 & 1;
             v4 = v3 ^ 1;
             this->f0x18_32 = v4;
-            sub_144dd1b90(v2 + v3 * 48, (uint8_t)v4);
+            ((int32_t (*)(FD_ANYARGS))sub_144dd1b90)(((char *)(v2)) + v3 * 48, (uint8_t)v4);
             this->f0x80_8 = 0;
             v5 = this->f0x18_32;
         } else {
             v5 = v1;
         }
-        sub_145296600(v2 + v5 * 48);
-        sub_145296600(v2 + (~this->f0x18_32 & 1) * 48); return;
+        sub_145296600(((struct s_14003bdc0_0 *)(((char *)(v2)) + v5 * 48)));
+        sub_145296600(((struct s_14003bdc0_0 *)(((char *)(v2)) + (~this->f0x18_32 & 1) * 48))); return;
     }
     if (a3 == 3) {
         v6 = this->f0x18_32 & 1;
         this->f0x18_32 = v6 ^ 1;
-        sub_144dd1b90((void *)this + v6 * 48 + 32);
+        sub_144dd1b90(((struct s_14003bdc0_0 *)(((char *)((void *)this)) + v6 * 48 + 32)));
         this->f0x80_8 = 0;
     }
     return;

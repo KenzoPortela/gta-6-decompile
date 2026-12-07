@@ -24,5 +24,5 @@ uint64_t class_146311fe0::sub_14586dea0()
         }
         this->f0xf0_64 = (uint64_t)v1;
     }
-    return sub_1419db280(v1);
+    return ((uint64_t)(sub_1419db280(v1)));
 }

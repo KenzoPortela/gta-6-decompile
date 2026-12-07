@@ -51,7 +51,7 @@ uint64_t sub_145742cf0(void)
     *(uint128_u *)&g_14aaf4038 = 0;
     *(uint128_u *)&g_14aaf4050 = 0;
     *(uint8_t *)&g_14aaf4060 = 255;
-    sub_14120a4f0(&g_14aaf4008, 0, 0);
+    sub_14120a4f0(((struct s_14038f2e0_39 *)(&g_14aaf4008)), 0, 0);
     *(uint64_u *)&g_147f039e8 = 0;
     *(uint64_u *)&g_147f03a38 = 0;
     *(uint64_u *)&g_147f03a58 = 0;

@@ -40,7 +40,7 @@ void sub_144d9dce0(void *a1, uint16_t a2, uint64_t a3, uint64_t a4, uint64_t a5,
     *(uint32_u *)&local_70[48] = 0;
     v5 = v2 == 0;
     if (v5) {
-        v6 = (uint32_t)sub_144d9f3c0(v1, 1);
+        v6 = (uint32_t)((int32_t (*)(FD_ANYARGS))sub_144d9f3c0)(v1, 1);
         *(uint32_u *)local_b0 = v1;
         *(uint64_u *)&local_b0[4] = 0x168800000001;
         *(uint64_u *)&local_b0[16] = 0;

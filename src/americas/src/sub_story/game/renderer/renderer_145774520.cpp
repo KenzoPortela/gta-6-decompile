@@ -13,10 +13,10 @@ int8_t class_1461b5af0::vf26(int32_t a2, int32_t a3)
 
     this->f0xd8_f32 = (float)a2;
     this->f0xdc_f32 = (float)a3;
-    v1 = (struct s_145774520_32 *)sub_14530dc70(this->f0x30_64);
-    sub_145774580((void *)v1 + 48);
+    v1 = (struct s_145774520_32 *)sub_14530dc70(((struct s_140669d40_32 *)(this->f0x30_64)));
+    sub_145774580(((struct s_14066a1f0_0 *)(((char *)((void *)v1)) + 48)));
     v1->f0x48_64 = this->f0xd8_64;
-    *(uint128_u *)((void *)v1 + 88) = 0;
+    *(uint128_u *)(((char *)((void *)v1)) + 88) = 0;
     sub_140cdceb0(v1);
     return 1;
 }
@@ -24,10 +24,10 @@ int8_t class_1461b5af0::vf26(int32_t a2, int32_t a3)
 void sub_145774580(struct s_145774580_0 *a1)
 {
     *(uint128_u *)a1 = 0;
-    *(uint128_u *)((void *)a1 + 24) = 0;
+    *(uint128_u *)(((char *)((void *)a1)) + 24) = 0;
     a1->f0x10_64 = 0xbf800000bf800000;
-    *(uint64_u *)((void *)a1 + 40) = 0x100000001;
-    *(uint64_u *)((void *)a1 + 48) = 0;
+    *(uint64_u *)(((char *)((void *)a1)) + 40) = 0x100000001;
+    *(uint64_u *)(((char *)((void *)a1)) + 48) = 0;
     a1->f0x38_32 = 1;
     return;
 }

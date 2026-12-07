@@ -225,7 +225,7 @@ void sub_14523ff80(struct s_14523ff80_0 *a1)
         return;
     }
     v3 = (struct s_14523ff80_32 *)sub_145310cd0(a1->f0x8_64);
-    if ((uint8_t)sub_144ebbed0(v3, 0)   != 0) {
+    if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_144ebbed0)(v3, 0)   != 0) {
         return;
     }
     v4 = (struct s_140739650_0 *)sub_1450da490(v3->f0x9c_32);

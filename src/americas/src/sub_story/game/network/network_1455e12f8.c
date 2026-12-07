@@ -12,7 +12,7 @@ int8_t sub_1455e12f8(void)
 
     local_18 = 0xfffffffffffffffe;
     shadow_1 = 0;
-    if ((int32_t)sub_1455de048(&g_145f41190, &g_145f411a0)   < 0) {
+    if ((int32_t)((int32_t (*)(FD_ANYARGS))sub_1455de048)(&g_145f41190, &g_145f411a0)   < 0) {
         v1 = 0;
     } else {
         v1 = (uint8_t)sub_1456a2070();

@@ -21,7 +21,7 @@ void sub_143bfe750(void *a1, struct s_143bfe750_1 *a2)
         return;
     }
     v1 = a2->f0x9c_32;
-    if ((uint8_t)sub_144dd11b0(v1, 0)   == 0) {
+    if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_144dd11b0)(v1, 0)   == 0) {
         return;
     }
     v2 = (struct s_143bfe750_32 *)sub_144de6230(v1);
@@ -36,7 +36,7 @@ void sub_143bfe750(void *a1, struct s_143bfe750_1 *a2)
         if (v3 != 3) {
             return;
         }
-        v5 = (struct s_143bfe750_33 *)sub_144dd7540(v2->f0x9c_32, 1);
+        v5 = (struct s_143bfe750_33 *)((uint64_t (*)(FD_ANYARGS))sub_144dd7540)(v2->f0x9c_32, 1);
         if (v5 == NULL) {
             return;
         }

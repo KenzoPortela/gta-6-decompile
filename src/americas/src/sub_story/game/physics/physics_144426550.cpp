@@ -14,7 +14,7 @@ int8_t class_146604310::vf4(struct s_14004dc20_0 *a2)
     struct s_144426550_33 *v2;
     uint64_t v3, v4;
 
-    v1 = *(uint32_u *)(sub_144e6ea00(a2, this->f0x10_32) + 156);
+    v1 = *(uint32_u *)(((char *)(sub_144e6ea00(a2, this->f0x10_32))) + 156);
     v2 = (struct s_144426550_33 *)sub_14534c940(v1);
     if (v2 == NULL) {
         v3 = (__clobbered_rcx & 0xffffffffffffff00) | 255;

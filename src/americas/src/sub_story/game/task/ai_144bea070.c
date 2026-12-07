@@ -47,7 +47,7 @@ uint64_t sub_144bea070(void *a1, uint64_t a2)
             if (v8 == NULL) {
                 v9 = 18;
                 sub_1453c3690(v7, v9);
-                return sub_14415a740(*(uint64_u *)(v1->f0x28_64 + 4688), __noarg);
+                return ((uint64_t (*)(FD_ANYARGS))sub_14415a740)(*(uint64_u *)(v1->f0x28_64 + 4688), __noarg);
             }
             if (((uint8_t (*)(FD_ANYARGS))VCALL(v8, 26))(v8, a2)   == 0) {
                 v9 = 18;
@@ -71,7 +71,7 @@ uint64_t sub_144bea070(void *a1, uint64_t a2)
             v9 = v12;
         }
         sub_1453c3690(v7, v9);
-        return sub_14415a740(*(uint64_u *)(v1->f0x28_64 + 4688), __noarg);
+        return ((uint64_t (*)(FD_ANYARGS))sub_14415a740)(*(uint64_u *)(v1->f0x28_64 + 4688), __noarg);
     }
     return 0xffffffff;
 }

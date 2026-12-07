@@ -21,7 +21,7 @@ int8_t class_14664ddd0::vf4()
         return 0;
     }
     v3 = this->f0x10_32;
-    v4 = *(ptr_u *)(v1->f0x50_64 + ((uint64_t)(v3 % v2) << 3));
+    v4 = ((struct s_144609e40_33 *)(*(ptr_u *)(v1->f0x50_64 + ((uint64_t)(v3 % v2) << 3))));
     v5 = 0;
     for (;;) {
         if (v4 == NULL) {

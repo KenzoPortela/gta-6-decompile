@@ -111,7 +111,7 @@ void sub_143d55e60(struct s_143d55e60_0 *a1)
                 v18 = (a1->f0x6f4_32 & 0xfffffff9) | 2;
                 a1->f0x67d_8 = !f32_lessgreater(as_f32((uint32_t)v10), 0.0f) & !f32_unordered(as_f32((uint32_t)v10), 0.0f) & ((a1->f0x6f0_32 != 1) & (uint8_t)v17);
                 a1->f0x6f4_32 = v18;
-                sub_142067040(*(uint64_u *)(*(uint64_u *)(*(uint64_u *)&g_14a210c48 + 1088) + 120), a1, __noarg); return;
+                ((void (*)(FD_ANYARGS))sub_142067040)(*(uint64_u *)(*(uint64_u *)(*(uint64_u *)&g_14a210c48 + 1088) + 120), a1, __noarg); return;
             }
         }
     }

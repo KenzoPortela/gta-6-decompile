@@ -61,10 +61,10 @@ struct class_14671de90 *sub_144ca91a0(void)
 {
     struct class_14671de90 *v1;
 
-    v1 = (struct class_14671de90 *)sub_144d9c160(56, 8);
+    v1 = (struct class_14671de90 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(56, 8);
     if (v1 != NULL) {
         ((struct class_14671c160 *)((struct class_14671c160 *)v1))->ctor();
-        v1->vt = (void *)&g_14671de90;
+        v1->vt = ((struct class_14671de90_vtbl *)((void *)&g_14671de90));
         v1->f0x30_32 = 0;
     }
     return v1;
@@ -119,21 +119,21 @@ struct class_14671c160 *class_14671c160::deleting_dtor(uint32_t a2)
 {
     this->dtor();
     if (a2 != 0) {
-        sub_144d9c130(this, 48);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 48);
     }
     return this;
 }
 
 struct class_14659e650 *class_14671c160__vf2(void)
 {
-    return *(ptr_u *)&g_146de55f8;
+    return ((struct class_14659e650 *)(*(ptr_u *)&g_146de55f8));
 }
 
 struct class_14671c130 *sub_144ca9310(void)
 {
     struct class_14671c130 *v1;
 
-    v1 = (struct class_14671c130 *)sub_144d9c160(16, 8);
+    v1 = (struct class_14671c130 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(16, 8);
     if (v1 != NULL) {
         ((struct class_14671c130 *)(v1))->ctor();
     }
@@ -157,7 +157,7 @@ uint64_t class_14671c130__vf1(void)
 
 struct class_14659e650 *class_14671c130__vf2(void)
 {
-    return *(ptr_u *)&g_146de5458;
+    return ((struct class_14659e650 *)(*(ptr_u *)&g_146de5458));
 }
 
 uint64_t class_14671c130__vf3(void)
@@ -194,11 +194,11 @@ struct class_14671de60 *sub_144ca9440(void)
 {
     struct class_14671de60 *v1;
 
-    v1 = (struct class_14671de60 *)sub_144d9c160(32, 8);
+    v1 = (struct class_14671de60 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(32, 8);
     if (v1 != NULL) {
         ((struct class_14671c100 *)((struct class_14671c100 *)v1))->ctor();
-        v1->vt = (void *)&g_14671de60;
-        *(uint128_u *)((void *)v1 + 16) = 0;
+        v1->vt = ((struct class_14671de60_vtbl *)((void *)&g_14671de60));
+        *(uint128_u *)(((char *)((void *)v1)) + 16) = 0;
     }
     return v1;
 }

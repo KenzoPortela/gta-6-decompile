@@ -31,7 +31,7 @@ void sub_143c35470(struct s_143c35470_0 *a1)
         return;
     }
     if ((uint8_t)v4 == 3) {
-        v5 = *(uint8_t *)(sub_144e59150(v3->f0x9c_32, 28)   + 43);
+        v5 = *(uint8_t *)(((uint64_t (*)(FD_ANYARGS))sub_144e59150)(v3->f0x9c_32, 28)   + 43);
         if ((((v5 & 2) >> 1) & (v5 ^ 1)) != 0) {
             return;
         }

@@ -50,7 +50,7 @@ int32_t sub_1443b8280(struct class_1465f5630 *a1, struct s_144fa06b0_0 *a2, floa
     v6 = (struct s_1443b8280_34 *)sub_144ecfea0(v4);
     v7 = v6->f0x10_32;
     local_d8 = *(uint128_t *)v6;
-    sub_144edcc50(&local_d8, v7, 1,   &v8);
+    ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_d8, v7, 1,   &v8);
     if ((uint8_t)v5 == 0) {
         v9 = as_f32((uint32_t)v8);
     } else {
@@ -76,7 +76,7 @@ int32_t sub_1443b8280(struct class_1465f5630 *a1, struct s_144fa06b0_0 *a2, floa
     v26 = (struct s_1443b8280_35 *)sub_145033e90(v4);
     v27 = v26->f0x10_32;
     local_e8 = *(uint128_t *)v26;
-    sub_144edcc50(&local_e8, v27, (uint8_t)v5 ^ 1,   &v28);
+    ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_e8, v27, (uint8_t)v5 ^ 1,   &v28);
     *(uint32_u *)v3 = v28;
     v29 = ((uint64_t)v4 & 0xffffffffffffff00) | (uint8_t)(v19 > a3);
     if (!(v19 > a3)) {

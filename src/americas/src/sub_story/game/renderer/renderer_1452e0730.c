@@ -333,7 +333,7 @@ void sub_1452e0c20(struct s_1452e0c20_0 *a1, void *a2, struct s_1452e0c20_2 *a3)
     v17 = a1->f0xbf4_32;
     if (v17 == a1->f0xbf0_32) {
         v18 = v17 >> 1;
-        sub_142b7d340((void *)a1 + 3056, (v17 > 1 ? v18 : 1) + v17, (uint8_t)v18);
+        ((void (*)(FD_ANYARGS))sub_142b7d340)((void *)a1 + 3056, (v17 > 1 ? v18 : 1) + v17, (uint8_t)v18);
         v19 = a1->f0xbf4_32;
     } else {
         v19 = v17;

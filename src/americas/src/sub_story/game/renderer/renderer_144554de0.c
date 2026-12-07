@@ -130,7 +130,7 @@ void sub_144554de0(struct s_144554de0_0 *a1, struct s_144554de0_1 *a2, struct s_
         }
     }
     sub_14244c0c0(v15, v19, 0);
-    sub_141c74370(v15, a4, 0);
+    ((uint64_t (*)(FD_ANYARGS))sub_141c74370)(v15, a4, 0);
     sub_140302820(&local_7c, a4);
     v27 = local_7c;
     sub_14244c0b0(v15, v27);
@@ -177,7 +177,7 @@ void sub_144554de0(struct s_144554de0_0 *a1, struct s_144554de0_1 *a2, struct s_
         }
     }
     sub_14244c0c0(v28, v31, 0);
-    sub_141c74370(v28, v29, 0);
+    ((uint64_t (*)(FD_ANYARGS))sub_141c74370)(v28, v29, 0);
     v15->f0x1f0_32 = v16;
     if (a3 != NULL) {
         v39 = a3->f0x30_8;

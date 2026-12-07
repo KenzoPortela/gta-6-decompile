@@ -35,7 +35,7 @@ void sub_144c03010(struct s_144c03030_0 *a1, void *a2, int32_t a3)
     uint128_t local_18;
 
     local_18 = *(uint128_u *)a2;
-    sub_144c03030(a1, &local_18, (uint32_t)a3, 0);
+    sub_144c03030(a1, ((struct s_140007b80_0 *)(&local_18)), (uint32_t)a3, 0);
     return;
 }
 
@@ -59,7 +59,7 @@ void sub_144c03030(struct s_144c03030_0 *a1, struct s_144c03030_1 *a2, int32_t a
     if (v1 == 0) {
         v3 = NULL;
     } else {
-        v3 = (struct s_144c03030_33 *)sub_140d35050(local_70);
+        v3 = (struct s_144c03030_33 *)sub_140d35050(((struct s_1404372d0_0 *)(local_70)));
     }
     v4 = (__clobbered_rdx & 0xffffffffffffff00) | 1;
     if ((uint8_t)sub_1414a1c90(v3, 1) == 0) {
@@ -72,7 +72,7 @@ void sub_144c03030(struct s_144c03030_0 *a1, struct s_144c03030_1 *a2, int32_t a
         if ((uint8_t)sub_1451edeb0(v7->f0x8_64, v5) == 0) {
             return;
         }
-        v8 = sub_144db6390((void *)v7 + 64, v5);
+        v8 = ((uint64_t)(sub_144db6390(((char *)((void *)v7)) + 64, v5)));
         if (a1 == NULL || v8 != 0) {
             return;
         }
@@ -104,7 +104,7 @@ void sub_144c03030(struct s_144c03030_0 *a1, struct s_144c03030_1 *a2, int32_t a
             *(ptr_u *)&local_70[16] = (void *)sub_141b7b630;
             *(uint32_u *)&local_50[20] = v5;
             *(ptr_u *)&local_70[24] = (void *)sub_140004380;
-            sub_1402e5b80(4, local_70);
+            sub_1402e5b80(4, ((struct s_140007b80_0 *)(local_70)));
             return;
         }
     }
@@ -118,7 +118,7 @@ uint64_t sub_144c03250(void)
 
 void sub_144c03260(struct s_144c03260_0 *a1)
 {
-    sub_144c03280(a1->f0x0_64, a1->f0x8_64, a1->f0x10_8, a1->f0x14_32); return;
+    sub_144c03280(((struct s_1400016d0_33 *)(a1->f0x0_64)), ((struct s_1400016d0_33 *)(a1->f0x8_64)), a1->f0x10_8, a1->f0x14_32); return;
 }
 
 void sub_144c03280(struct s_144c03280_0 *a1, struct s_144c03280_1 *a2, uint8_t a3, uint32_t a4)
@@ -163,7 +163,7 @@ void sub_144c03280(struct s_144c03280_0 *a1, struct s_144c03280_1 *a2, uint8_t a
             if (v10 == (uint32_t)(int8_t)v7->f0x40_8) goto continue_b12;
             v11 = (struct s_144c03280_34 *)sub_145305110(v8, v10);
             if (v11 != NULL && (v11->f0x31_8 & 8) != 0) goto continue_b12;
-            if (sub_144db6390((void *)v7 + 64, v10) == 0) {
+            if (sub_144db6390(((char *)((void *)v7)) + 64, v10) == 0) {
                 local_48 = 0xbf800000;
                 v5 = v10;
                 v6 = 16;

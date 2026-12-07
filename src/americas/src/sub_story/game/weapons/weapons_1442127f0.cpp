@@ -12,12 +12,12 @@ uint64_t class_1465b6450::vf1()
     uint128_t local_28;
     uint128_t local_18;
 
-    if ((uint8_t)sub_140ea73f0((void *)this + 32) != 0) {
-        local_18 = *(uint128_t *)((void *)this + 48);
+    if ((uint8_t)sub_140ea73f0(((char *)((void *)this)) + 32) != 0) {
+        local_18 = *(uint128_t *)(((char *)((void *)this)) + 48);
         if ((uint8_t)sub_145118070(&local_18) != 0) {
-            local_28 = *(uint128_t *)((void *)this + 64);
+            local_28 = *(uint128_t *)(((char *)((void *)this)) + 64);
             if ((uint8_t)sub_145118070(&local_28) != 0) {
-                local_38 = *(uint128_t *)((void *)this + 96);
+                local_38 = *(uint128_t *)(((char *)((void *)this)) + 96);
                 v1 = sub_145118070(&local_38);
                 return v1;
             }

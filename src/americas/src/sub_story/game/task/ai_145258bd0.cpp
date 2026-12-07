@@ -26,7 +26,7 @@ int32_t class_14638d530::vf1()
 {
     uint64_t v1;
 
-    v1 = sub_145258bf0((void *)this + 48);
+    v1 = sub_145258bf0(((struct s_140095710_0 *)(((char *)((void *)this)) + 48)));
     this->f0xc_32 = 2;
     return v1;
 }
@@ -69,7 +69,7 @@ int32_t sub_145258bf0(struct s_145258bf0_0 *a1)
     v1 = (uint32_t)sub_145258cd0(a1);
     local_1c = v1;
     if (a1->f0x615_8 == 1) {
-        sub_140414ee0(a1, a1->f0x0_64, &local_1c);
+        sub_140414ee0(a1, ((struct s_1400d0610_32 *)(a1->f0x0_64)), &local_1c);
         v2 = local_1c;
     } else {
         v2 = v1;
@@ -88,31 +88,31 @@ int32_t sub_145258cd0(struct s_145258cd0_0 *a1)
     }
     switch ((uint64_t)v1) {
     case 0:
-        return sub_140411760(a1, 24);
+        return ((int16_t (*)(FD_ANYARGS))sub_140411760)(a1, 24);
     case 1:
-        return sub_1404135b0(a1, 24);
+        return ((int16_t (*)(FD_ANYARGS))sub_1404135b0)(a1, 24);
     case 2:
-        return sub_140413b30(a1, 24);
+        return ((int16_t (*)(FD_ANYARGS))sub_140413b30)(a1, 24);
     case 3:
-        return sub_1404122f0(a1, 24);
+        return ((int16_t (*)(FD_ANYARGS))sub_1404122f0)(a1, 24);
     case 4:
-        return sub_140411ce0(a1, 24);
+        return ((int16_t (*)(FD_ANYARGS))sub_140411ce0)(a1, 24);
     case 5:
-        return sub_140414700(a1, 24);
+        return ((int32_t (*)(FD_ANYARGS))sub_140414700)(a1, 24);
     case 6:
-        return sub_140411110(a1, 24);
+        return ((int16_t (*)(FD_ANYARGS))sub_140411110)(a1, 24);
     case 7:
-        return sub_144456850(a1, 24);
+        return ((int16_t (*)(FD_ANYARGS))sub_144456850)(a1, 24);
     case 8:
-        return sub_140414090(a1, 24);
+        return ((int16_t (*)(FD_ANYARGS))sub_140414090)(a1, 24);
     case 9:
-        return sub_144456ea0(a1, 24);
+        return ((int16_t (*)(FD_ANYARGS))sub_144456ea0)(a1, 24);
     case 10:
-        return sub_140416d30(a1, 24);
+        return ((int16_t (*)(FD_ANYARGS))sub_140416d30)(a1, 24);
     case 11:
-        return sub_1404128b0(a1, 24);
+        return ((int16_t (*)(FD_ANYARGS))sub_1404128b0)(a1, 24);
     case 12:
-        return sub_140413030(a1, 24);
+        return ((int16_t (*)(FD_ANYARGS))sub_140413030)(a1, 24);
     default:
         __unreachable();
     }
@@ -150,7 +150,7 @@ void sub_145258d40(struct s_145258d40_0 *a1)
                 v7 = v5;
             } else {
                 v8 = (void *)local_40;
-                sub_140410cc0(v8, v8 + ((uint32_t)v6 << 6), v6);
+                sub_140410cc0(v8, ((char *)(v8)) + ((uint32_t)v6 << 6), v6);
                 v7 = v4->f0x1c_16;
             }
             v9 = (uint8_t)v6 + v4->f0x1e_16;

@@ -58,7 +58,7 @@ uint64_t sub_143d97fe0(void)
     atexit(sub_143d981d0);
     v4 = 0;
     do {
-        sub_143d981e0((void *)&g_14983e708 + v4);
+        sub_143d981e0(((struct s_143d981e0_0 *)(((char *)((void *)&g_14983e708)) + v4)));
         v4 = v4 + 48;
     } while (v4 != 0x6000);
     *(uint32_u *)&g_149844708 = 0;

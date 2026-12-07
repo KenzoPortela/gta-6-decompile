@@ -75,7 +75,7 @@ L_b11:
         v10 = v11;
     }
     *(uint64_u *)v9 = v10->f0x10_64;
-    sub_144d9c130(v10, 24);
+    ((void (*)(FD_ANYARGS))sub_144d9c130)(v10, 24);
     a1->f0x30_32 = a1->f0x30_32 - 1;
     sub_14321c8a0(v1);
     VCALL(v1, 0)(v1, 1); return;

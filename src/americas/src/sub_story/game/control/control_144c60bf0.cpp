@@ -56,7 +56,7 @@ void class_1467068d0::vf40(struct s_1401b17f0_34 *a2, uint32_t a3)
             this->sub_140e9cdc0(v3);
         } else {
             if (v4 == 1) {
-                v5 = (struct s_144c60bf0_38 *)sub_145229410(this->f0xa0_64, __noarg, __noarg, __noarg);
+                v5 = (struct s_144c60bf0_38 *)sub_145229410(((struct s_140188290_32 *)(this->f0xa0_64)), __noarg, __noarg, ((void *)(__noarg)));
                 if (v5 == NULL) {
                     if ((*(uint8_t *)(this->f0x8_64 + 580) & 8) == 0) {
                         return;
@@ -77,8 +77,8 @@ void class_1467068d0::vf40(struct s_1401b17f0_34 *a2, uint32_t a3)
                 v10 = as_f32(((uint32_t (*)(FD_ANYARGS))VCALL(v5, 4))(v5));
                 if (v10 > 0.0f) {
                     if ((v9 & 4) != 0) {
-                        v11 = sub_145100b40(this);
-                        sub_145100b00(this,   &v12);
+                        v11 = sub_145100b40(((struct class_146707380 *)(this)));
+                        ((uint64_t (*)(FD_ANYARGS))sub_145100b00)(this,   &v12);
                         v13 = f32_round_ceil((as_f32((uint32_t)v11) - as_f32((uint32_t)v12)) / v10);
                     } else {
                         v13 = 1.0f;
@@ -91,7 +91,7 @@ void class_1467068d0::vf40(struct s_1401b17f0_34 *a2, uint32_t a3)
                 *(uint32_u *)local_80 = v14->f0x50_32;
                 *(uint32_u *)&local_80[4] = 0;
                 *(uint8_t *)&local_80[28] = v14->f0x246_8;
-                v15 = sub_145d9aa60(v3, v5, local_80, (__clobbered_r9 & 0xffffffffffffff00) | (*(uint8_t *)(this->f0xa0_64 + 16) ^ 1), 10);
+                v15 = sub_145d9aa60(v3, v5, ((struct s_140434eb0_2 *)(local_80)), (__clobbered_r9 & 0xffffffffffffff00) | (*(uint8_t *)(this->f0xa0_64 + 16) ^ 1), 10);
             } else {
                 if (v4 != 0) {
                     if ((*(uint8_t *)(this->f0x8_64 + 580) & 8) == 0) {
@@ -103,7 +103,7 @@ void class_1467068d0::vf40(struct s_1401b17f0_34 *a2, uint32_t a3)
                     }
                     sub_14098c210(v3, v6, 1); return;
                 }
-                v16 = (struct s_144c60bf0_36 *)sub_145229410(this->f0xa0_64, __noarg, __noarg, __noarg);
+                v16 = (struct s_144c60bf0_36 *)sub_145229410(((struct s_140188290_32 *)(this->f0xa0_64)), __noarg, __noarg, ((void *)(__noarg)));
                 if (v16 == NULL) {
                     if ((*(uint8_t *)(this->f0x8_64 + 580) & 8) == 0) {
                         return;

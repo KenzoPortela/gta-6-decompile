@@ -48,7 +48,7 @@ void sub_1458df060(struct s_1458df060_0 *a1, struct class_146282220 *a2)
     }
     v4 = (struct s_140b162f0_0 *)sub_144fa1860(v1->f0x9c_32);
     if (v4 != NULL) {
-        sub_140b162f0(v4, 77,   &v5);
+        ((void * (*)(FD_ANYARGS))sub_140b162f0)(v4, 77,   &v5);
         v6 = *(uint64_u *)&g_146df5b88;
         v7 = (uint64_t)(uint32_t)v6 * 0x5cdcfaa7 + (v6 >> 32);
         *(uint64_u *)&g_146df5b88 = v7;

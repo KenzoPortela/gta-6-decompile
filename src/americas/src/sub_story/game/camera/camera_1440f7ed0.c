@@ -37,7 +37,7 @@ void sub_1440f7ed0(struct s_1440f7ed0_0 *a1, float a2, float a3, float a4, uint8
             v8 = (struct s_1440f7ed0_33 *)sub_144ecfea0(v7);
             v9 = v8->f0x10_32;
             local_58 = *(uint128_t *)v8;
-            sub_144edcc50(&local_58, v9, 1,   &v10);
+            ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_58, v9, 1,   &v10);
             a1->f0xe50_32 = v10;
         }
     }

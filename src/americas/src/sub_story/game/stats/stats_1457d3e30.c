@@ -10,6 +10,8 @@
 #include "americas/src/sub_story/game/stats/stats_142205bd0.h"
 #include "americas/src/sub_story/game/network/network_144d9a260.h"
 #include "americas/src/sub_story/game/network/WakeAllConditionVariable.h"
+uint64_t std__basic_streambuf_char_struct_std_char_traits_char__dtor(FD_ANYARGS);
+uint64_t std__ios_base__dtor(FD_ANYARGS);
 
 int8_t sub_1457d3e30(uint32_t a1, uint32_t a2, uint128_t a3)
 {

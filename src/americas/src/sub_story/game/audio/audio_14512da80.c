@@ -289,7 +289,7 @@ L_b60:
             return __regs(  v33,   v16);
         L_b9:
             local_118 = v11;
-            sub_14512e530(a3, &local_138, &local_118, 196);
+            ((void (*)(FD_ANYARGS))sub_14512e530)(a3, &local_138, &local_118, 196);
             if (v19 == 0) {
                 sub_14512e500(a3, v13, 0.0f);
                 v15 = 6;

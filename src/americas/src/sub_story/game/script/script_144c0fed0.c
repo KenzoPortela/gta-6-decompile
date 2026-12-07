@@ -46,7 +46,7 @@ int32_t sub_144c0fed0(struct s_144c0fed0_0 *a1, uint32_t a2, uint32_t a3)
             return 0;
         }
         sub_145eb1a10(local_50, v4, local_54, 8, 0, (uint8_t)a3);
-        sub_145abfcc0(v5, local_50, 0, 8);
+        ((void (*)(FD_ANYARGS))sub_145abfcc0)(v5, local_50, 0, 8);
     } else {
         sub_140177370(local_50, v4, local_54, 8);
         sub_14246ff90(&local_38, local_50);

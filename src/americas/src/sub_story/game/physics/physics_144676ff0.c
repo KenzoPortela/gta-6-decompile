@@ -12,8 +12,8 @@ void sub_144676ff0(struct s_144676ff0_0 *a1, struct s_144676ff0_1 *a2, struct s_
 
     if ((uint8_t)sub_144e72530(a2->f0x9c_32) == 0) {
         if ((uint8_t)sub_144e72530(a3->f0x9c_32) == 0) {
-            sub_140d613d0(a2,   &v1);
-            sub_140d613d0(a3,   &v2);
+            ((struct s_140d613d0_16 * (*)(FD_ANYARGS))sub_140d613d0)(a2,   &v1);
+            ((struct s_140d613d0_16 * (*)(FD_ANYARGS))sub_140d613d0)(a3,   &v2);
             a1->f0x8_f32 = as_f32((uint32_t)v2) - as_f32((uint32_t)v1) + a1->f0x8_f32;
         }
     }

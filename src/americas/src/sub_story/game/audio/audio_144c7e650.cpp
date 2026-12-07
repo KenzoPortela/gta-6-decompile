@@ -16,7 +16,7 @@ int8_t class_146701b30::vf36(struct s_140051d40_34 *a2, uint64_t a3)
         return 0;
     }
     v1 = this->f0x88_64;
-    v2 = sub_141904330(this->f0x48_64, v1, a2, a3);
+    v2 = sub_141904330(((struct class_1463cda20 *)(this->f0x48_64)), v1, a2, ((void *)(a3)));
     if ((uint8_t)v2 != 0) {
         this->f0x88_64 = v1 | 0x2000000;
         return 1;
@@ -28,7 +28,7 @@ int8_t class_146701b30::vf36(struct s_140051d40_34 *a2, uint64_t a3)
             return 1;
         }
     } else if (a2->f0x30_8 == 4) {
-        v5 = sub_144eaa5a0(a2->f0x9c_32);
+        v5 = ((uint64_t)(sub_144eaa5a0(a2->f0x9c_32)));
         return v5 == 0;
     }
     return 0;

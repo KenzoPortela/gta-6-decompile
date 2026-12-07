@@ -25,7 +25,7 @@ int32_t sub_144481840(struct s_144481840_0 *a1, uint32_t a2, uint32_t a3, uint32
     if (v1 == 0) {
         v3 = 0;
     } else {
-        v4 = (struct s_140a11da0_0 *)sub_14526e340(local_60);
+        v4 = (struct s_140a11da0_0 *)sub_14526e340(((struct s_1404372d0_0 *)(local_60)));
         if (v4 == NULL) {
             v3 = 0;
         } else {

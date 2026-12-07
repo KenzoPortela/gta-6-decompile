@@ -27,12 +27,12 @@ int32_t class_1467236a0::sub_144cd5920(uint32_t a2, struct s_140015390_0 *a3, ui
     v4 = v3;
     v5 = a4;
     v6 = a2;
-    v7 = (void *)this + (v5 << 3) + 1352;
-    v8 = (void *)this + (v5 << 5) + 1288;
+    v7 = ((char *)((void *)this)) + (v5 << 3) + 1352;
+    v8 = ((char *)((void *)this)) + (v5 << 5) + 1288;
     v9 = v_fcmp_olt32x4(0, *(uint128_t *)a5);
     v10 = v_shuffle32x4(v9, v9, 1, 1, 3, 3) | v_shuffle32x4(v9, v9, 3, 3, 7, 7) | v9;
     v11 = v10;
-    v12 = sub_145028490(*(uint64_u *)v7);
+    v12 = sub_145028490(((struct s_14016dc20_32 *)(*(uint64_u *)v7)));
     if (((uint8_t)v10 & 1) == 0) {
         if ((uint8_t)v12 != 0) {
             sub_1453589d0(v7);
@@ -49,7 +49,7 @@ int32_t class_1467236a0::sub_144cd5920(uint32_t a2, struct s_140015390_0 *a3, ui
     L_b8:
         sub_1450283f0(v7, a3, v6);
     }
-    v13 = sub_145028490(*(uint64_u *)v8);
+    v13 = sub_145028490(((struct s_14016dc20_32 *)(*(uint64_u *)v8)));
     if (((uint8_t)(v9 >> 64) & 1) != 0) {
         if ((uint8_t)v13 == 0) {
             this->sub_140acbc80(v8, ((uint64_t)(a4 != 0) << 2) + 25);

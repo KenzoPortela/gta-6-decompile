@@ -26,10 +26,10 @@ uint64_t sub_145617520(struct s_145617520_0 *a1, struct s_145617520_1 *a2)
         v1 = (struct s_1455eb7d0_0 *)((fn_t)v3)(v2, &local_30);
     }
     if (*(uint64_u *)&local_50[24] >= 16) {
-        v1 = (struct s_1455eb7d0_0 *)sub_145613720(*(uint64_u *)local_50, 0);
+        v1 = (struct s_1455eb7d0_0 *)((uint64_t (*)(FD_ANYARGS))sub_145613720)(*(uint64_u *)local_50, 0);
     }
     if (a2->f0x20_64 >= 16) {
-        v1 = (struct s_1455eb7d0_0 *)sub_145613720(a2->f0x8_64, 0);
+        v1 = (struct s_1455eb7d0_0 *)((uint64_t (*)(FD_ANYARGS))sub_145613720)(a2->f0x8_64, 0);
     }
     a2->f0x18_64 = 0;
     a2->f0x20_64 = 15;

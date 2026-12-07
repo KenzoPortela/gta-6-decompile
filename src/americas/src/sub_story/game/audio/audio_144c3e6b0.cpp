@@ -16,11 +16,11 @@ void class_146709230::vf42(uint64_t a2, uint32_t a3)
         return;
     }
     if (this->f0x98_8 == 1) {
-        sub_145227d00((void *)this + 80, &local_18);
+        sub_145227d00(((struct s_1403805c0_0 *)(((char *)((void *)this)) + 80)), &local_18);
         v1 = (struct s_140665910_0 *)local_18;
         if (v1 != NULL) {
             sub_140665910(v1, 0, 0);
-            sub_141191450(v1, this);
+            sub_141191450(((struct s_141191450_0 *)(v1)), this);
         }
     }
     this->f0x98_8 = 0;

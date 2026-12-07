@@ -12,11 +12,11 @@ struct class_1465a3960 *sub_1440946f0(void)
 {
     struct class_1465a3960 *v1;
 
-    v1 = (struct class_1465a3960 *)sub_144d9c160(40, 8);
+    v1 = (struct class_1465a3960 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(40, 8);
     if (v1 != NULL) {
-        v1->vt = (void *)&g_1465a3800;
-        sub_1401bd1f0((void *)v1 + 8, 0, 0);
-        v1->vt = (void *)&g_1465a3960;
+        v1->vt = ((struct class_1465a3960_vtbl *)((void *)&g_1465a3800));
+        sub_1401bd1f0(((struct s_140008d40_0 *)(((char *)((void *)v1)) + 8)), 0, 0);
+        v1->vt = ((struct class_1465a3960_vtbl *)((void *)&g_1465a3960));
         v1->f0x20_64 = 1;
         v1->f0x18_64 = 0;
     }
@@ -26,9 +26,9 @@ struct class_1465a3960 *sub_1440946f0(void)
 void sub_144094750(uint64_t a1, struct class_1465a3960 *a2)
 {
     if (a2 != NULL) {
-        a2->vt = (void *)&g_1465a3800;
-        sub_1401bd1f0((void *)a2 + 8, 0, 0);
-        a2->vt = (void *)&g_1465a3960;
+        a2->vt = ((struct class_1465a3960_vtbl *)((void *)&g_1465a3800));
+        sub_1401bd1f0(((struct s_140008d40_0 *)(((char *)((void *)a2)) + 8)), 0, 0);
+        a2->vt = ((struct class_1465a3960_vtbl *)((void *)&g_1465a3960));
         a2->f0x20_64 = 1;
         a2->f0x18_64 = 0;
     }
@@ -43,13 +43,13 @@ struct class_1465a3960 *class_1465a3960::deleting_dtor(uint32_t a2)
     void *v4, *v5, *v10, *v11, *v14, *v16;
     int32_t v9;
 
-    self->vt = (void *)&g_1465a3960;
+    self->vt = ((struct class_1465a3960_vtbl *)((void *)&g_1465a3960));
     v1 = self->f0x20_64;
     v2 = self->f0x1c_32;
     v3 = v1 + (uint64_t)self + 32;
     v4 = (void *)(v1 != 1 ? v3 : 0);
     if (v2 != 0) {
-        v5 = v4 + ((uint64_t)v2 << 3);
+        v5 = ((char *)(v4)) + ((uint64_t)v2 << 3);
         do {
             v6 = *(uint64_u *)v4;
             v7 = v6 + (uint64_t)v4;
@@ -65,24 +65,24 @@ struct class_1465a3960 *class_1465a3960::deleting_dtor(uint32_t a2)
                 v12 = ((uint64_t)(uint32_t)v9 << 3) + ((uint64_t)(uint32_t)v9 << 4);
                 for (;;) {
                     if (*(uint64_u *)v11 == v7) {
-                        *(uint8_t *)(v11 + 16) = 0;
+                        *(uint8_t *)(((char *)(v11)) + 16) = 0;
                         break;
                     }
                     if (v12 == 24) break;
-                    v11 = v11 + 24;
+                    v11 = ((char *)(v11)) + 24;
                     v12 = v12 - 24;
                 }
                 if (v9 < 1) goto continue_b10;
                 v13 = v9 - 1;
-                v14 = v10 + (uint64_t)v13 * 24;
+                v14 = ((char *)(v10)) + (uint64_t)v13 * 24;
                 if (*(uint64_u *)v14 == v7) {
-                    *(uint64_u *)&g_149e4ff20 = *(uint64_u *)&g_149e4ff20 - *(uint64_u *)(v14 + 8);
+                    *(uint64_u *)&g_149e4ff20 = *(uint64_u *)&g_149e4ff20 - *(uint64_u *)(((char *)(v14)) + 8);
                     *(uint32_u *)&g_149e4ff10 = v13;
                 }
             }
         continue_b10:
             sub_140194af0(v4);
-            v4 = v4 + 8;
+            v4 = ((char *)(v4)) + 8;
         } while (v4 != v5);
         v1 = self->f0x20_64;
         v3 = v1 + (uint64_t)&self->f0x20_64;
@@ -91,18 +91,18 @@ struct class_1465a3960 *class_1465a3960::deleting_dtor(uint32_t a2)
     if (((v3 == 0) | (v1 == 1)) == 0) {
         sub_144d9c130(v3);
     }
-    sub_140194af0((void *)self + 32);
+    sub_140194af0(((char *)((void *)self)) + 32);
     self->f0x18_32 = 0;
     v15 = self->f0x20_64;
-    v16 = (void *)self + 32 + v15;
+    v16 = ((char *)((void *)self)) + 32 + v15;
     if (((v16 == NULL) | (v15 == 1)) == 0) {
-        sub_144d9c130(v16);
+        sub_144d9c130(((uint64_t)(v16)));
     }
-    sub_140194af0((void *)self + 32);
-    self->vt = (void *)&g_1465a3800;
-    sub_1403c9020((void *)self + 8);
+    sub_140194af0(((char *)((void *)self)) + 32);
+    self->vt = ((struct class_1465a3960_vtbl *)((void *)&g_1465a3800));
+    sub_1403c9020(((struct s_140008d40_0 *)(((char *)((void *)self)) + 8)));
     if (a2 != 0) {
-        sub_144d9c130(self, 40);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(self, 40);
     }
     return self;
 }

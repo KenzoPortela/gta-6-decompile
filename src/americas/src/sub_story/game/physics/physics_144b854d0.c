@@ -35,7 +35,7 @@ void sub_144b854d0(void *a1, struct class_1462e6510 *a2, struct class_14655f2f0 
     if (v1 != NULL) {
         sub_14521d3d0(v1, *(uint64_u *)(class_1462e6510__vf36(a2) + 136), 0, 0, 1);
     }
-    sub_1453de6c0(v1, class_1462e6510__vf22(a2), 0, &g_14abbebc8);
+    ((void (*)(FD_ANYARGS))sub_1453de6c0)(v1, class_1462e6510__vf22(a2), 0, &g_14abbebc8);
     a3->vt->vf4__purecall(a3);
     sub_14521d490(a3, v1, __noarg);
     v1->f0x10_64 = *(uint64_u *)(class_1462e6510__vf36(a2) + 168);
@@ -51,7 +51,7 @@ void sub_144b854d0(void *a1, struct class_1462e6510 *a2, struct class_14655f2f0 
     v3 = atomic_add32((uint64_t)&v1->f0x30_32, 0xffffffff);
     if (v3 == 1) {
         sub_144e3f350(v1);
-        sub_144d9c130(v1, 64);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 64);
     }
     sub_144e2aa90(local_3b58);
     return;

@@ -7,5 +7,5 @@
 
 uint64_t class_1466357b0::vf62(struct s_140185980_3 *a2)
 {
-    return sub_1445b2c80(this, a2);
+    return ((uint64_t)(sub_1445b2c80(((struct class_146635500 *)(this)), a2)));
 }

@@ -19,12 +19,12 @@ void class_1465b8540::vf7()
         while (*(uint64_u *)v4 == 0) {
             v3 = v3 + 1;
             if (v1 == v3) goto L_b4;
-            v4 = v4 + 16;
+            v4 = ((char *)(v4)) + 16;
         }
     }
     if ((uint32_t)v3 != v1) {
         for (;;) {
-            v5 = *(ptr_u *)(v2 + ((uint64_t)(uint32_t)v3 << 4) + 8);
+            v5 = *(ptr_u *)(((char *)(v2)) + ((uint64_t)(uint32_t)v3 << 4) + 8);
             VCALL(v5, 7)(v5);
             for (;;) {
                 v6 = (uint32_t)v3 + 1;
@@ -32,7 +32,7 @@ void class_1465b8540::vf7()
                     if (v6 == v1) goto L_b4;
                     v3 = v6;
                 } else {
-                    if (*(uint64_u *)(v2 + ((uint64_t)v6 << 4)) != 0) break;
+                    if (*(uint64_u *)(((char *)(v2)) + ((uint64_t)v6 << 4)) != 0) break;
                     v3 = v6;
                 }
             }
@@ -50,7 +50,7 @@ L_b4:
         v10 = (uint64_t)v8 << 4;
         v11 = 0;
         for (;;) {
-            v12 = *(ptr_u *)(v9 + v11 + 8);
+            v12 = *(ptr_u *)(((char *)(v9)) + v11 + 8);
             if (v12 != NULL) {
                 if (((uint32_t (*)(FD_ANYARGS))VCALL(v12, 2))(v12)   == 0) {
                     VCALL(v12, 9)(v12);

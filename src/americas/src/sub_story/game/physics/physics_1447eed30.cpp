@@ -11,5 +11,5 @@ uint64_t class_14667cb90::vf5()
     if (v1 == 0) {
         return v1;
     }
-    return memset(this->f0x28_64, 0, ((uint64_t)v1 * 12 - 12) / 12 * 12 + 12);
+    return ((uint64_t)(memset(((void *)(this->f0x28_64)), 0, ((uint64_t)v1 * 12 - 12) / 12 * 12 + 12)));
 }

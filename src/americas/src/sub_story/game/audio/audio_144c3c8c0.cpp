@@ -33,15 +33,15 @@ void class_146709d20::vf13(struct s_140382e80_32 *a2)
     } else if ((uint8_t)sub_1451005d0(this->f0x88_64) == 0) {
         v1 = 0;
     } else {
-        sub_145100c20(this->f0x48_64, &local_30);
-        v1 = sub_14315af40(*(uint64_u *)(local_30 + 24));
+        sub_145100c20(((struct class_1463cda20 *)(this->f0x48_64)), &local_30);
+        v1 = sub_14315af40(((struct s_14024a040_34 *)(*(uint64_u *)(local_30 + 24))));
     }
     v2 = this->f0x40_f32;
     if (v2 > 0.0f) {
         if ((~(uint8_t)v1 & ((this->f0x88_8 & 4) == 0)) == 0) {
             v3 = f32_to_i64_trunc(v2 * 1000.0f);
-            v4 = sub_145100b40(this);
-            sub_145100b00(this,   &v5);
+            v4 = sub_145100b40(((struct class_146707380 *)(this)));
+            ((uint64_t (*)(FD_ANYARGS))sub_145100b00)(this,   &v5);
             v6 = insert128(v4, as_u32(as_f32((uint32_t)v4) - (as_f32((uint32_t)v5) + this->f0x40_f32)), 0, 32);
             sub_144c3cd00(this, &local_38);
             sub_142299250(this->f0x9c_32, local_38, v3, v6); return;

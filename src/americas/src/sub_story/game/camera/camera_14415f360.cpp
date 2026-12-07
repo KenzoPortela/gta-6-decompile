@@ -14,7 +14,7 @@ struct s_14415f410_0 *sub_14415f360(void)
 {
     struct s_14415f410_0 *v1;
 
-    v1 = (struct s_14415f410_0 *)sub_144d9c160(160, 8);
+    v1 = (struct s_14415f410_0 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(160, 8);
     if (v1 != NULL) {
         sub_14415f410(v1);
     }
@@ -52,11 +52,11 @@ uint64_t sub_14415f3a0(uint64_t a1, struct s_14415f3a0_1 *a2)
 
 struct s_14415f410_0 *sub_14415f410(struct s_14415f410_0 *a1)
 {
-    sub_1406c3bc0(a1);
-    sub_1406c3bc0((void *)a1 + 8);
+    sub_1406c3bc0(((struct s_140037f30_1 *)(a1)));
+    sub_1406c3bc0(((struct s_140037f30_1 *)(((char *)((void *)a1)) + 8)));
     a1->f0x10_32 = 0;
-    sub_14415efb0((void *)a1 + 20);
-    sub_14415ef90((void *)a1 + 36);
+    sub_14415efb0(((char *)((void *)a1)) + 20);
+    sub_14415ef90(((struct s_140001830_35 *)(((char *)((void *)a1)) + 36)));
     ((struct class_1466409b0 *)((struct class_1466409b0 *)((uint64_t)a1 + 64)))->ctor();
     return a1;
 }

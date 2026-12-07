@@ -79,7 +79,7 @@ uint64_t sub_144806260(struct s_144806260_0 *a1, uint32_t a2, uint64_t a3, void 
     v21 = v5->f0x24_32;
     if (v21 == v5->f0x20_32) {
         v22 = v21 >> 1;
-        sub_1456ea900((void *)v5 + 32, (v21 > 1 ? v22 : 1) + v21, (uint8_t)v22);
+        ((void (*)(FD_ANYARGS))sub_1456ea900)((void *)v5 + 32, (v21 > 1 ? v22 : 1) + v21, (uint8_t)v22);
         v23 = v5->f0x24_32;
     } else {
         v23 = v21;

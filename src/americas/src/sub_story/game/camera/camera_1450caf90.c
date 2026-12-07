@@ -39,7 +39,7 @@ int32_t sub_1450caf90(struct s_1450caf90_0 *a1, void *a2)
             if (v9 == NULL) break;
             v10 = v9 + v1->f0x8_32 * (uint32_t)v2;
             if (v1->f0x18_64 != 0) {
-                sub_14004c030(v1, v10, 1);
+                ((uint64_t (*)(FD_ANYARGS))sub_14004c030)(v1, v10, 1);
             }
             sub_1450cb0c0(v10, a2, a1->f0x8_16);
             v11 = *(ptr_u *)&g_14abbf370;

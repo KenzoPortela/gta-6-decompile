@@ -99,7 +99,7 @@ int8_t sub_1454f1590(struct s_1454f1590_0 *a1)
             *(float_u *)&local_100[8] = v15;
             v16 = v4 == (uint64_t)v11;
             *(uint8_t *)&local_100[12] = v16;
-            sub_14534ea50(v7, v11, 2,   &v17);
+            ((void * (*)(FD_ANYARGS))sub_14534ea50)(v7, v11, 2,   &v17);
             if (!v16) {
                 if (v15 > as_f32((uint32_t)v17) * as_f32((uint32_t)v17)) goto continue_b6;
             }

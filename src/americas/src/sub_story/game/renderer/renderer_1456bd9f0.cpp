@@ -36,14 +36,14 @@ void sub_1456bd9f0(struct s_1456bd9f0_0 *a1, struct s_1456bd9f0_1 *a2)
         v5 = (uint64_t)v3 << 2;
         v6 = 0;
         do {
-            sub_140410be0(*(uint32_u *)(v4 + v6), 1, 3, 1, 1);
+            sub_140410be0(*(uint32_u *)(((char *)(v4)) + v6), 1, 3, 1, 1);
             v6 = v6 + 4;
         } while (v5 != v6);
         v1 = (struct s_1456bd9f0_32 *)a2->f0x10_64;
     }
-    v7 = *(ptr_u *)&g_14ab7f658;
+    v7 = ((struct class_1462b03e0 *)(*(ptr_u *)&g_14ab7f658));
     if (v7 != NULL) {
-        v8 = *(uint128_u *)((void *)v1 + 80);
+        v8 = *(uint128_u *)(((char *)((void *)v1)) + 80);
         v9 = v1->f0xc_32;
         v10 = *(uint32_u *)(a2->f0x8_64 + 20);
         ((struct class_146209880 *)((struct class_146209880 *)local_f0))->ctor();

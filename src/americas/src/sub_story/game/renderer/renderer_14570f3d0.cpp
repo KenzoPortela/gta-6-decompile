@@ -13,7 +13,7 @@ uint64_t class_146635100::vf21()
     struct s_14570f3d0_32 *v9;
     uint8_t local_38[16];
 
-    v1 = sub_140d081c0(this, local_38);
+    v1 = sub_140d081c0(((struct class_14663d2d0 *)(this)), local_38);
     v2 = *(uint64_u *)&local_38[8];
     v3 = v_fcmp_ugt32x4(v2, (uint128_t)*(uint64_u *)local_38);
     v4 = ~v_shuffle32x4(v3, v3, 0, 0, 5, 5) & v_eq32x4(v2, v2) & u128(0x8000000000000000, 0x8000000000000000);
@@ -31,7 +31,7 @@ uint64_t class_146635100::vf21()
     }
     v8 = 0;
     for (;;) {
-        v9 = *(ptr_u *)(this->f0xd8_64 + v8);
+        v9 = ((struct s_1402be610_32 *)(*(ptr_u *)(this->f0xd8_64 + v8)));
         v10 = (uint32_t)v9->f0x6a_16 & 0xfffffffe;
         v9->f0x6a_16 = ((uint32_t)(this->f0x6a_8 | v5) & 1) | v10;
         v1 = VCALL(v9, 21)(v9, v10);

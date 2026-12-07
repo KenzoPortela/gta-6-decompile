@@ -593,7 +593,7 @@ void sub_14411b9b0(uint64_t a1, void *a2, uint64_t a3, uint8_t a4, uint64_t a5, 
             return;
         }
         local_118 = *(uint128_t *)a2;
-        sub_144e75ec0(&local_118, 0,   &v119);
+        ((uint64_t (*)(FD_ANYARGS))sub_144e75ec0)(&local_118, 0,   &v119);
         if (!(2500.0f > as_f32((uint32_t)v119))) {
             return;
         }

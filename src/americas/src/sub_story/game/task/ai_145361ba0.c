@@ -40,6 +40,6 @@ void sub_145361ba0(void *a1, void *a2, void *a3, uint128_t a4, uint32_t a5, uint
     v9 = *(uint32_u *)v2;
     local_38 = *(uint128_t *)a3;
     local_48 = *(uint128_t *)a2;
-    sub_1406812e0(v5, &local_48, &local_38, a4, v3, v9);
+    ((void (*)(FD_ANYARGS))sub_1406812e0)(v5, &local_48, &local_38, a4, v3, v9);
     return;
 }

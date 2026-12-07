@@ -30,7 +30,7 @@ void class_146703af0::vf5()
     uint64_t v1;
 
     if (this->f0x8_64 == 0) {
-        v1 = sub_140264850(*(uint64_u *)&g_146dd7488);
+        v1 = ((uint64_t)(sub_140264850(((struct s_14005bce0_43 *)(*(uint64_u *)&g_146dd7488)))));
         this->vt->vf1(this, v1, 1); return;
     }
     return;
@@ -62,7 +62,7 @@ uint64_t class_146703af0::vf15()
         if ((*(uint8_t *)(this->f0x8_64 + 120) & 0x10) == 0) {
             return 0;
         }
-        v3 = (struct s_144c76410_33 *)sub_14503fa30((void *)this + 80);
+        v3 = (struct s_144c76410_33 *)sub_14503fa30(((struct s_1403805c0_0 *)(((char *)((void *)this)) + 80)));
         if (v3 == NULL) {
             v2 = 0;
         } else {

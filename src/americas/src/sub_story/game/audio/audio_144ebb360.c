@@ -320,14 +320,14 @@ uint64_t sub_144ebb8a0(struct s_144ebb720_0 *a1, struct s_144ebb8a0_1 *a2)
             if (a2->f0xc_32 == *(uint32_u *)&g_14ab5cddc) {
                 v3 = sub_144d9df50();
                 sub_144ebb6e0(a1);
-                return sub_144ebb950(v3, a1, (void *)a1 + 4, (void *)a1 + 8);
+                return ((uint64_t (*)(FD_ANYARGS))sub_144ebb950)(v3, a1, (void *)a1 + 4, (void *)a1 + 8);
             }
         }
     }
     v4 = v_fmul32x4(v_sitof32x4((uint128_t)a2->f0x8_64), 0x3495217d3991a2b4);
     v3 = sub_144ebb9a0(insert128(xmm1, as_u32((f32_fma((float)v2, 0.016666668f, (float)v1) + as_f32((uint32_t)v4) + as_f32((uint32_t)v_shuffle32x4(v4, v4, 1, 1, 3, 3))) * 0.041666668f), 0, 32), 1);
     sub_144ebb6e0(a1);
-    return sub_144ebb950(v3, a1, (void *)a1 + 4, (void *)a1 + 8);
+    return ((uint64_t (*)(FD_ANYARGS))sub_144ebb950)(v3, a1, (void *)a1 + 4, (void *)a1 + 8);
 }
 
 void sub_144ebb950(float a1, void *a2, void *a3, void *a4)

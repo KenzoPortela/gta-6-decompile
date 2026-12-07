@@ -30,11 +30,11 @@ void class_1462f7170__vf46(struct class_1462f7170 *self, struct s_1401a5f20_1 *a
     v2 = self->f0x9c_32;
     v3 = (struct s_14506e300_32 *)sub_1450f21c0(v2);
     if (v3 != NULL) {
-        if ((uint8_t)sub_144ead4e0(v3->f0x8_64, v3->f0x28_64) != 0) goto L_b7;
+        if ((uint8_t)sub_144ead4e0(v3->f0x8_64, ((void *)(v3->f0x28_64))) != 0) goto L_b7;
     }
-    v4 = sub_144d9f7c0(v2);
+    v4 = ((uint64_t)(sub_144d9f7c0(v2)));
     if (v4 != 0) {
-        sub_1452446a0(v4 + 4704, a2);
+        sub_1452446a0(((void *)(v4 + 4704)), a2);
     }
     if ((uint8_t)a4 == 0) {
         return;
@@ -56,5 +56,5 @@ L_b7:
     if (v6->f0x156_8 != 1) {
         return;
     }
-    sub_1453f82d0(self, 0, 1, (__clobbered_r9 & 0xffffffffffffff00) | 1); return;
+    sub_1453f82d0(((struct s_1400016d0_33 *)(self)), 0, 1, (__clobbered_r9 & 0xffffffffffffff00) | 1); return;
 }

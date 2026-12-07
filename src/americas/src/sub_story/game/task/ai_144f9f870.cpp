@@ -24,7 +24,7 @@ int8_t class_14659e8a0::vf2(uint64_t a2, uint64_t a3)
             v1 = this->vf5();
             if ((uint8_t)v1 != 0) break;
             v5 = *(ptr_u *)(v3->f0x0_64 + 8);
-            v1 = sub_144f9f8e0(v2->f0x8_64, *(uint8_t *)(v5 + 28), (a3 & 0xffffffffffffff00) | *(uint8_t *)(v5 + 29), v3->f0x8_64, v4);
+            v1 = sub_144f9f8e0(v2->f0x8_64, *(uint8_t *)(((char *)(v5)) + 28), (a3 & 0xffffffffffffff00) | *(uint8_t *)(((char *)(v5)) + 29), v3->f0x8_64, v4);
             v4 = v4 + 1;
             a3 = __clobbered_r8;
         } while ((uint8_t)v1 != 0);

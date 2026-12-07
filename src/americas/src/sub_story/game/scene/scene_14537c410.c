@@ -5,5 +5,5 @@
 
 void *sub_14537c410(int32_t a1)
 {
-    return (void *)(sub_14537c440() + (int64_t)a1 * 48 + 104);
+    return (void *)(((char *)(sub_14537c440())) + (int64_t)a1 * 48 + 104);
 }

@@ -19,7 +19,7 @@ int8_t sub_1458daa80(void *a1)
     v1 = *(ptr_u *)a1;
     local_68 = *(uint128_t *)((void *)v1 + 112);
     sub_144dc3790(&local_68, &local_48);
-    sub_141bef960(v1,   &v2);
+    ((struct s_141bef960_16 * (*)(FD_ANYARGS))sub_141bef960)(v1,   &v2);
     v3 = v_select32x4(insert128(v2, (uint32_t)-(int32_t)(as_f32((uint32_t)v2) < 0.0f), 0, 32), u128(0x3f4000003f400000, 0x3f4000003f400000), v2);
     v4 = sub_140ab8580(v1->f0x20_64, v1->f0x9c_32);
     v5 = insert128(v4, as_u32(f32_fma(as_f32((uint32_t)v4), 0.32f, as_f32((uint32_t)v3))), 0, 32);

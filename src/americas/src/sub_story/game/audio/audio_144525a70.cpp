@@ -23,6 +23,6 @@ void class_1466263c0::vf26()
         }
     }
     this->f0x4b8_64 = 0;
-    sub_144ddab30((void *)this + 1120);
+    sub_144ddab30(((char *)((void *)this)) + 1120);
     return;
 }

@@ -63,7 +63,7 @@ void sub_143c84180(struct s_143c84180_0 *a1, struct s_143c84180_1 *a2, void *a3,
         v12 = v_select32x4((uint128_t)(uint32_t)-(int32_t)(v9 < v11), v12, (uint128_t)as_u32(f32_min_x86(v8, v9)));
     }
     a1->f0x4_32 = 0;
-    sub_144fc2180(0, a3,   &v13);
+    ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, a3,   &v13);
     if (!(v10 > 0.0f)) {
         sub_144e4df00((void *)v2 + (uint64_t)v2->f0x10_32 * 48 + 24, (uint32_t)v13, v12);
     } else {

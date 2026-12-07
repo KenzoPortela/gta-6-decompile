@@ -21,7 +21,7 @@ void class_1462095e0::vf3(struct s_14006eb50_1 *a2, struct s_14006eb50_1 *a3)
     v3 = v1;
     v4 = 0;
     do {
-        v5 = *(ptr_u *)(this->f0x18_64 + v2);
+        v5 = ((struct s_140014c20_0 *)(*(ptr_u *)(this->f0x18_64 + v2)));
         if (v5 == NULL) goto continue_b4;
         v6 = v5->f0x8_32;
         if (v6 == -1) goto continue_b4;

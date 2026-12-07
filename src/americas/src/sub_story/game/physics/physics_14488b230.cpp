@@ -11,7 +11,7 @@ void class_146687f10::vf43(struct class_1463cd830 *a2)
 {
     ((struct class_146687cd0 *)((struct class_146687cd0 *)this))->vf43(a2);
     if (this->f0x228_8 == 0) {
-        *(uint128_t *)((void *)this + 784) = *(uint128_t *)(this->f0x8_64 + 144);
+        *(uint128_t *)(((char *)((void *)this)) + 784) = *(uint128_t *)(this->f0x8_64 + 144);
     }
     return;
 }

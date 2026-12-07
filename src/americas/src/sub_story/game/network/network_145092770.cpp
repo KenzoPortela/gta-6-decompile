@@ -16,7 +16,7 @@ uint64_t class_146675a20::vf2(struct s_140004ce0_1 *a2)
         *(uint64_u *)local_20 = 0;
         *(uint32_u *)&local_20[8] = 0x260015;
         v2 = this->f0x20_64;
-        v3 = *(ptr_u *)(v2 + 48);
+        v3 = ((struct s_145092770_33 *)(*(ptr_u *)(v2 + 48)));
         while (v3 != NULL) {
             v4 = (struct s_145092770_33 *)v3->f0x10_64;
             v2 = VCALL(v3, 2)(v3, local_20);

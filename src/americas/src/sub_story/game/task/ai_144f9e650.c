@@ -25,10 +25,10 @@ void sub_144f9e650(struct s_144f9e650_0 *a1, struct s_144f9e650_1 *a2, uint32_t 
             if (v4 != (uint64_t)class_14655f280__vf4) {
                 v5 = as_f32(((uint32_t (*)(FD_ANYARGS))((fn_t)v4))(v1, class_14655f280__vf4));
             } else {
-                v5 = as_f32((uint32_t)class_14655f280__vf4(v1, 16));
+                v5 = as_f32((uint32_t)((float (*)(FD_ANYARGS))class_14655f280__vf4)(v1, 16));
             }
         } else {
-            v5 = as_f32((uint32_t)class_14655f2f0__vf4((struct class_14655f2f0 *)v1, 208));
+            v5 = as_f32((uint32_t)((float (*)(FD_ANYARGS))class_14655f2f0__vf4)((struct class_14655f2f0 *)v1, 208));
         }
         v2 = (uint128_t)(uint32_t)-(int32_t)(0.0f < v5) & (uint128_t)as_u32(v3 / v5);
     }

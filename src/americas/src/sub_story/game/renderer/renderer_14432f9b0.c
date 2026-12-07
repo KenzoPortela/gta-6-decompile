@@ -75,9 +75,9 @@ uint64_t sub_14432f9b0(struct s_14432f9b0_0 *a1, struct s_14432f9b0_1 *a2)
 L_b13:
     v15 = sub_144debca0(v3);
     v16 = sub_144debcd0(v3);
-    sub_144debdd0(v3,   &v17);
-    sub_144debd00(v3,   &v18);
-    sub_144debda0(v3,   &v19);
+    ((void (*)(FD_ANYARGS))sub_144debdd0)(v3,   &v17);
+    ((void (*)(FD_ANYARGS))sub_144debd00)(v3,   &v18);
+    ((int8_t (*)(FD_ANYARGS))sub_144debda0)(v3,   &v19);
     if (as_f32((uint32_t)v10) > 1.0f) {
         v17 = 0;
         v1 = (struct s_14432f9b0_32 *)sub_140cd9140(v1, &local_5c, f32_to_i32_trunc(as_f32((uint32_t)v17) * (float)(int32_t)local_60), 0);

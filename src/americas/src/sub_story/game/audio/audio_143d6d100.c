@@ -34,7 +34,7 @@ int32_t sub_143d6d100(struct s_143d6d100_0 *a1)
             if (((v6 != NULL) & (uint8_t)v5) == 1) {
                 v7 = (struct s_143d6d100_34 *)v6->f0x38_64;
                 if (v7 != NULL) {
-                    sub_144ee9db0(v7->f0x20_64,   &v8);
+                    ((__regs_t (*)(FD_ANYARGS))sub_144ee9db0)(v7->f0x20_64,   &v8);
                     v9 = f32_unordered(as_f32((uint32_t)v8), 1.0f);
                     if (f32_lessgreater(as_f32((uint32_t)v8), 1.0f) || v9) {
                         return (v2 & 0xffffffffffffff00) | ((uint8_t)v2 & 1);
@@ -45,7 +45,7 @@ int32_t sub_143d6d100(struct s_143d6d100_0 *a1)
             if (v10 == NULL) goto continue_b10;
             v11 = (struct s_143d6d100_36 *)v10->f0x38_64;
             if (v11 == NULL) goto continue_b10;
-            sub_144ee9db0(v11->f0x20_64,   &v12);
+            ((__regs_t (*)(FD_ANYARGS))sub_144ee9db0)(v11->f0x20_64,   &v12);
             v13 = f32_unordered(as_f32((uint32_t)v12), 1.0f);
             if (f32_lessgreater(as_f32((uint32_t)v12), 1.0f) || v13) {
                 return (v2 & 0xffffffffffffff00) | ((uint8_t)v2 & 1);

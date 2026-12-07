@@ -95,7 +95,7 @@ void sub_1457cee50(struct s_1457cee50_0 *a1, uint64_t a2, uint64_t a3)
             if ((~v9 & (sub_14232f0d0(v10) != 0)) == 0) {
                 sub_142a28b90(v10, *(uint64_u *)local_60, 0);
             }
-            sub_142a824f0(v10, *(uint64_u *)local_60);
+            ((void (*)(FD_ANYARGS))sub_142a824f0)(v10, *(uint64_u *)local_60);
             sub_14232e4f0(a1, *(uint32_u *)(*(uint64_u *)local_60 + 308), local_64, *(uint32_u *)&local_60[28], v11, v12);
         }
         sub_14232e930(a1, 1);

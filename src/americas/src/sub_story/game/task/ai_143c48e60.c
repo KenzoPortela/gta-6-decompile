@@ -89,7 +89,7 @@ void sub_143c48e60(void)
             v4 = v4 + 400;
         } while (v3 != v4);
     }
-    sub_144d9c130(v1, 48);
+    ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 48);
     *(uint64_u *)&g_149fd6650 = 0;
     return;
 }

@@ -21,7 +21,7 @@ void sub_145726d50(struct class_1466abb60 *a1)
     v2 = (struct class_1466abff0 *)sub_14130ca10();
     if (v2 != NULL) {
         v3 = (a1->f0x2e8_8 & 8) >> 3;
-        ((struct class_1466abff0 *)(v2))->ctor(sub_144dd0bd0(a1->f0x288_32), v3);
+        ((struct class_1466abff0 *)(v2))->ctor(((struct s_14003d350_38 *)(sub_144dd0bd0(a1->f0x288_32))), v3);
     }
-    sub_14020d670(a1, v2, 0); return;
+    sub_14020d670(((struct class_1463ca1c0 *)(a1)), ((struct class_1463ca1c0 *)(v2)), 0); return;
 }

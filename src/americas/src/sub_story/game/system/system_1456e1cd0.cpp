@@ -26,18 +26,18 @@ void class_1465b8210::sub_1456e1cd0(uint32_t a2)
         return;
     }
     v6 = *(ptr_u *)v2;
-    v7 = *(uint128_t *)(v6 + 16);
-    v8 = *(uint32_u *)(v6 + 44);
+    v7 = *(uint128_t *)(((char *)(v6)) + 16);
+    v8 = *(uint32_u *)(((char *)(v6)) + 44);
     if (v5 != 1) {
-        v9 = v6 + 108;
+        v9 = ((char *)(v6)) + 108;
         v10 = (uint64_t)v5 - 1;
         for (;;) {
             v11 = *(float_u *)v9;
             if (as_f32((uint32_t)v8) > v11) {
                 v8 = (uint128_t)as_u32(v11);
-                v7 = *(uint128_t *)(v9 - 28);
+                v7 = *(uint128_t *)(((char *)(v9)) - 28);
             }
-            v9 = v9 + 64;
+            v9 = ((char *)(v9)) + 64;
             v12 = v10 - 1;
             if (v10 == 1) break;
             v10 = v12;

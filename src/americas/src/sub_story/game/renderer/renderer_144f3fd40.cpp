@@ -35,7 +35,7 @@ void sub_144f3fd80(struct class_1462e6bf0 *a1)
     if (v2->f0x10_16 != 0) {
         v3 = 0;
         do {
-            sub_1400b80d0(a1, *(uint32_u *)(v2->f0x8_64 + (v3 << 2)), (uint32_t)v3);
+            sub_1400b80d0(((struct class_1462e68f0 *)(a1)), *(uint32_u *)(v2->f0x8_64 + (v3 << 2)), (uint32_t)v3);
             v3 = v3 + 1;
         } while (v3 < v2->f0x10_16);
     }

@@ -69,12 +69,12 @@ int8_t sub_14537ee60(struct s_14537ee60_0 *a1, struct s_14537ee60_1 *a2)
     sub_144f92f10(local_40, a1);
     v15 = (struct s_14537ee60_32 *)sub_145042180(local_40);
     if (v15 == NULL) {
-        sub_1450422a0(local_40,   &v2);
+        ((void (*)(FD_ANYARGS))sub_1450422a0)(local_40,   &v2);
         return 1;
     }
     v16 = v15->f0xc_32;
     if (v16 == 0) {
-        sub_1450422a0(local_40,   &v2);
+        ((void (*)(FD_ANYARGS))sub_1450422a0)(local_40,   &v2);
         return 1;
     }
     v17 = 0;
@@ -90,6 +90,6 @@ int8_t sub_14537ee60(struct s_14537ee60_0 *a1, struct s_14537ee60_1 *a2)
         v19 = v17 + 1;
         v17 = v19;
     } while (v16 != v17);
-    sub_1450422a0(local_40,   &v2);
+    ((void (*)(FD_ANYARGS))sub_1450422a0)(local_40,   &v2);
     return 1;
 }

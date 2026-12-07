@@ -10,10 +10,10 @@ void class_1461f5e00::dtor()
 {
     uint32_t v1;
 
-    this->vt = (void *)&g_1461f5e00;
+    this->vt = ((struct class_1461f5e00_vtbl *)((void *)&g_1461f5e00));
     v1 = this->f0x8c_32;
     if (v1 != -1) {
         sub_1405270e0(v1, this);
     }
-    sub_144e510e0((void *)this + 16); return;
+    sub_144e510e0(((struct class_1463708a0 *)(((char *)((void *)this)) + 16))); return;
 }

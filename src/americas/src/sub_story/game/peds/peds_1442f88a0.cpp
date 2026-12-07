@@ -16,7 +16,7 @@ uint64_t class_1465ca0c0::vf1(struct s_14004dc20_0 *a2)
     uint8_t local_38[9];
     uint8_t local_28[32];
 
-    v1 = sub_144e6ea00(a2, 0);
+    v1 = ((uint64_t)(sub_144e6ea00(a2, 0)));
     if (v1 != 0) {
         v2 = this->f0x10_8;
         *(uint64_u *)local_38 = v1;
@@ -25,7 +25,7 @@ uint64_t class_1465ca0c0::vf1(struct s_14004dc20_0 *a2)
         *(ptr_u *)&local_28[16] = (void *)sub_1408d04c0;
         *(uint8_t *)&local_38[8] = v2;
         *(ptr_u *)&local_28[24] = (void *)sub_140004380;
-        v1 = sub_1402e5b80(4, local_28);
+        v1 = ((uint64_t)(sub_1402e5b80(4, ((struct s_140007b80_0 *)(local_28)))));
     }
     return v1;
 }

@@ -9,7 +9,7 @@ struct class_14671ec78 *sub_144cb0d90(void)
 {
     struct class_14671ec78 *v1;
 
-    v1 = (struct class_14671ec78 *)sub_144d9c160(24, 8);
+    v1 = (struct class_14671ec78 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(24, 8);
     if (v1 != NULL) {
         ((struct class_14671ec78 *)(v1))->ctor();
     }
@@ -30,7 +30,7 @@ struct class_14671ec78 *class_14671ec78::ctor()
 
     ((struct class_14671ec28 *)((struct class_14671ec28 *)this))->ctor();
     __unknown("unlifted vcvtps2ph",   0.0,   &v1);
-    this->vt = (void *)&g_14671ec78;
+    this->vt = ((struct class_14671ec78_vtbl *)((void *)&g_14671ec78));
     this->f0x10_16 = v1;
     return this;
 }

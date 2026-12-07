@@ -11,7 +11,7 @@ uint64_t sub_144ecb0c0(void *a1, void *a2, struct s_144da75c0_2 *a3)
 
     v1 = *(uint64_u *)(*(uint64_u *)a1 + 24);
     if (v1 == (uint64_t)sub_144da75c0) {
-        return sub_144da75c0(a1, a2, a3, 192);
+        return ((uint64_t (*)(FD_ANYARGS))sub_144da75c0)(a1, a2, a3, 192);
     }
     if (v1 == (uint64_t)sub_144ecb0f0) {
         return sub_144ecb0f0(a1);

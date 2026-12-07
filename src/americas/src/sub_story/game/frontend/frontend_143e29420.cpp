@@ -11,14 +11,14 @@ struct class_14655bb60 *class_14655bb60::vf3()
 
     v1 = (struct class_14655bb60 *)sub_144f97130(128);
     if (v1 != NULL) {
-        v1->vt = (void *)&g_14655bb60;
-        v2 = *(v256_u *)((void *)this + 8);
-        v3 = *(v256_u *)((void *)this + 40);
-        v4 = *(v256_u *)((void *)this + 96);
-        *(v256_u *)((void *)v1 + 72) = *(v256_u *)((void *)this + 72);
-        *(v256_u *)((void *)v1 + 8) = v2;
-        *(v256_u *)((void *)v1 + 40) = v3;
-        *(v256_u *)((void *)v1 + 96) = v4;
+        v1->vt = ((struct class_14655bb60_vtbl *)((void *)&g_14655bb60));
+        v2 = *(v256_u *)(((char *)((void *)this)) + 8);
+        v3 = *(v256_u *)(((char *)((void *)this)) + 40);
+        v4 = *(v256_u *)(((char *)((void *)this)) + 96);
+        *(v256_u *)(((char *)((void *)v1)) + 72) = *(v256_u *)(((char *)((void *)this)) + 72);
+        *(v256_u *)(((char *)((void *)v1)) + 8) = v2;
+        *(v256_u *)(((char *)((void *)v1)) + 40) = v3;
+        *(v256_u *)(((char *)((void *)v1)) + 96) = v4;
     }
     return v1;
 }

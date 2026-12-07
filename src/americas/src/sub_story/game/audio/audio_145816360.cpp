@@ -17,5 +17,5 @@ void class_146205e28::vf1(void *a2)
         v1 = 20;
         v2 = 16;
     }
-    sub_141a741f0(this, *(uint32_u *)(a2 + v2), *(uint8_t *)(a2 + v1)); return;
+    sub_141a741f0(this, *(uint32_u *)(((char *)(a2)) + v2), *(uint8_t *)(((char *)(a2)) + v1)); return;
 }

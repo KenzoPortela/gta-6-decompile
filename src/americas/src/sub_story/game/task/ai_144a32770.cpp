@@ -20,7 +20,7 @@ struct class_1466c97f0 *class_1466c97f0::vf4()
     struct class_1466c97f0 *v10;
     struct s_144a32770_33 *v20;
 
-    v1 = *(ptr_u *)&g_14ab56668;
+    v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_14ab56668));
     v2 = v1->f0x20_64;
     if (this->f0x138_64 == 0) {
         for (;;) {
@@ -44,11 +44,11 @@ struct class_1466c97f0 *class_1466c97f0::vf4()
         if (v9 == NULL) {
             __trap("bp");
         }
-        v10 = v9 + v1->f0x8_32 * (uint32_t)v2;
+        v10 = ((struct class_1466c97f0 *)(((char *)(v9)) + v1->f0x8_32 * (uint32_t)v2));
         if (v1->f0x18_64 != 0) {
             sub_14004c030(v1, v10);
         }
-        ((struct class_1466c97f0 *)(v10))->ctor(this->f0x118_64);
+        ((struct class_1466c97f0 *)(v10))->ctor(((struct s_1400016d0_33 *)(this->f0x118_64)));
     } else {
         for (;;) {
             if ((uint32_t)v2 == 0x1fffe) {
@@ -71,11 +71,11 @@ struct class_1466c97f0 *class_1466c97f0::vf4()
         if (v17 == NULL) {
             __trap("bp");
         }
-        v10 = v17 + v1->f0x8_32 * (uint32_t)v2;
+        v10 = ((struct class_1466c97f0 *)(((char *)(v17)) + v1->f0x8_32 * (uint32_t)v2));
         if (v1->f0x18_64 != 0) {
             sub_14004c030(v1, v10);
         }
-        ((struct class_1466c97f0 *)(v10))->ctor_2(this->f0x138_64, this->f0x140_32);
+        ((struct class_1466c97f0 *)(v10))->ctor_2(((struct s_1400016d0_33 *)(this->f0x138_64)), this->f0x140_32);
     }
     v10->f0x156_8 = this->f0x156_8;
     v10->f0x130_32 = this->f0x130_32;
@@ -83,16 +83,16 @@ struct class_1466c97f0 *class_1466c97f0::vf4()
     if (v18 == 0x1ffff) {
         v19 = 0x1ffff;
     } else {
-        v20 = *(ptr_u *)&g_14ab7f648;
+        v20 = ((struct s_140002320_36 *)(*(ptr_u *)&g_14ab7f648));
         v21 = v18 & 0x1ffff;
         v22 = (void *)v20->f0x28_64;
-        v23 = *(uint32_u *)(v22 + ((uint64_t)v21 << 2));
+        v23 = *(uint32_u *)(((char *)(v22)) + ((uint64_t)v21 << 2));
         if ((v18 ^ v23) > 0x1ffff || (v24 = v20->f0x30_32, (v23 & v24) != v24) || v20->f0x0_64 == 0) {
             v19 = 0x1ffff;
         } else {
             v25 = v20->f0x8_32;
             v26 = (v21 * v25 / v25) & 0x1ffff;
-            v19 = (*(uint32_u *)(v22 + ((uint64_t)v26 << 2)) & 0xfffe0000) | v26;
+            v19 = (*(uint32_u *)(((char *)(v22)) + ((uint64_t)v26 << 2)) & 0xfffe0000) | v26;
         }
     }
     v10->f0x120_32 = v19;

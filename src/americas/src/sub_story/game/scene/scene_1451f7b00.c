@@ -11,7 +11,7 @@ uint128_t sub_1451f7b00(struct s_1451f7b00_0 *a1, struct s_1451f7b00_1 *a2, void
     uint32_t v2;
 
     *(uint32_u *)a3 = a1->f0xc_32;
-    sub_1451f7cd0(a2->f0x9c_32, a1->f0x0_32, 0,   &v1);
+    ((__regs_t (*)(FD_ANYARGS))sub_1451f7cd0)(a2->f0x9c_32, a1->f0x0_32, 0,   &v1);
     v2 = a1->f0xc_32;
     if (v2 <= 4) {
         switch ((uint64_t)v2) {

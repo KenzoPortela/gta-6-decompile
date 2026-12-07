@@ -180,7 +180,7 @@ L_b10:
     } else {
         v37 = (uint32_t)*(int8_t *)(v36 + 6);
     }
-    sub_140435bf0(a3, v5, v9, v37, v35, v2, v1,   &v33);
+    ((int8_t (*)(FD_ANYARGS))sub_140435bf0)(a3, v5, v9, v37, v35, v2, v1,   &v33);
     v12 = *(ptr_u *)v1;
     v34 = v2->f0x0_64 != 0;
     return (v12 != NULL) & v34;

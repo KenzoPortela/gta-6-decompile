@@ -6,5 +6,5 @@
 
 void class_146528df0::vf1()
 {
-    sub_145218c30(this->f0x8_64 & 0xfffffffffffffff0); return;
+    sub_145218c30(((struct s_1400016d0_33 *)(this->f0x8_64 & 0xfffffffffffffff0))); return;
 }

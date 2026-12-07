@@ -79,5 +79,5 @@ uint64_t class_14633f220::vf3(void *a2)
     default:
         __unreachable();
     }
-    return sub_142f6bd70(v3, v4);
+    return ((uint64_t)(sub_142f6bd70(v3, v4)));
 }

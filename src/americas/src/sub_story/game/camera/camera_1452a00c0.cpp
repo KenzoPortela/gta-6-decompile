@@ -17,11 +17,11 @@ void class_14663e8c0::vf0(uint64_t a2, fn_t a3)
         if (*(uint64_u *)v3 != 0) {
             a3(a2, v3);
         }
-        v4 = v3 - 16;
+        v4 = ((char *)(v3)) - 16;
         if (*(uint64_u *)v4 != 0) {
             a3(a2, v4);
         }
-        v5 = v3 - 8;
+        v5 = ((char *)(v3)) - 8;
         if (*(uint64_u *)v5 != 0) {
             a3(a2, v5);
         }
@@ -29,10 +29,10 @@ void class_14663e8c0::vf0(uint64_t a2, fn_t a3)
         v1 = v1 - 1;
     }
     if (this->f0xa0_64 != 0) {
-        a3(a2, (void *)this + 160);
+        a3(a2, ((char *)((void *)this)) + 160);
     }
     if (this->f0xa8_64 != 0) {
-        a3(a2, (void *)this + 168);
+        a3(a2, ((char *)((void *)this)) + 168);
     }
     v6 = this->f0xc0_64 + 32;
     v7 = this->f0xc8_64;
@@ -46,13 +46,13 @@ void class_14663e8c0::vf0(uint64_t a2, fn_t a3)
     v12 = v9 + (v9 == 0);
     do {
         v13 = (void *)this->f0xc8_64;
-        v14 = v13 + v10;
-        v15 = *(uint32_u *)(v14 - 24) & 0x1f;
+        v14 = ((char *)(v13)) + v10;
+        v15 = *(uint32_u *)(((char *)(v14)) - 24) & 0x1f;
         if (v15 - 11 > 1) {
             if (v15 - 13 > 1 || *(uint64_u *)v14 == 0) goto continue_b20;
         } else {
-            if (*(uint64_u *)(v14 - 8) == 0) goto continue_b20;
-            v14 = v13 + (v11 << 5) + 16;
+            if (*(uint64_u *)(((char *)(v14)) - 8) == 0) goto continue_b20;
+            v14 = ((char *)(v13)) + (v11 << 5) + 16;
         }
         a3(a2, v14);
     continue_b20:

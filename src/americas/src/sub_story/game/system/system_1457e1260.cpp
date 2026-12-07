@@ -27,7 +27,7 @@ void sub_1457e1260(struct s_1457e1260_0 *a1)
         return;
     }
     v1->f0x224_8 = v1->f0x224_8 & 0xfb;
-    v2 = *(ptr_u *)&g_14ab7f658;
+    v2 = ((struct class_1462b03e0 *)(*(ptr_u *)&g_14ab7f658));
     ((struct class_14624f3e0 *)((struct class_14624f3e0 *)local_e0))->ctor(a1, 0);
     v2->vt->vf1(v2, local_e0, 0);
     ((struct class_146209880 *)((struct class_146209880 *)local_e0))->dtor();
@@ -39,7 +39,7 @@ void sub_1457e1260(struct s_1457e1260_0 *a1)
     v1->f0x3ad_8 = 0;
     v3 = (struct s_1457e1260_33 *)sub_144e258f0(a1);
     if (v3 != NULL) {
-        if ((uint8_t)sub_1450703b0(v3->f0x170_64) != 0) {
+        if ((uint8_t)sub_1450703b0(((struct s_140007c20_0 *)(v3->f0x170_64))) != 0) {
             sub_1457e1350(v3);
         }
     }

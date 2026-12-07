@@ -26,7 +26,7 @@ struct class_1462b4ca0 *class_1463246b0::vf22()
     v4 = (uint32_t)v2 << 3;
     v5 = 0;
     do {
-        v6 = *(ptr_u *)(v3 + v5);
+        v6 = *(ptr_u *)(((char *)(v3)) + v5);
         v7 = (struct s_1419b0ac0_1 *)VCALL(v6, 22)(v6);
         if (v7 != NULL) {
             sub_1419b0ac0(v1, v7);

@@ -44,7 +44,7 @@ int32_t sub_1451613f0(struct s_1451613f0_0 *a1)
         break;
     case 10:
         v4 = a1->f0x10_64 - v1->f0x4_32;
-        sub_144da26b0(*(uint64_u *)(a1->f0x18_64 + 16), &local_18, v1->f0xc_16, 200);
+        ((void (*)(FD_ANYARGS))sub_144da26b0)(*(uint64_u *)(a1->f0x18_64 + 16), &local_18, v1->f0xc_16, 200);
         v5 = (struct s_1451613f0_35 *)local_18;
         v6 = v5->f0x4_32;
         v7 = v5->f0x8_8;

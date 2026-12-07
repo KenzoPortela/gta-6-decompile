@@ -63,7 +63,7 @@ int8_t sub_145359270(void *a1, uint32_t a2)
             v20 = *(uint64_u *)(v16 + 16);
             v1 = *(ptr_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3));
             if (v1->f0x8_8 == 0) {
-                sub_1455db994(  &v1);
+                ((void (*)(FD_ANYARGS))sub_1455db994)(  &v1);
             }
         } else {
             v17 = *(uint128_u *)v16;

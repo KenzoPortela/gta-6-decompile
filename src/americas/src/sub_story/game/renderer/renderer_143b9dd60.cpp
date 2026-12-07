@@ -25,13 +25,13 @@ int8_t class_146533d80::vf4(struct s_143b9dd60_1 *a2)
     if (v1 != NULL) {
         v2 = (struct s_143b9dd60_33 *)sub_144da10f0(v1->f0x9c_32);
         if (v2 != NULL) {
-            v3 = (struct s_143b9dd60_34 *)sub_144f3ea40(v2->f0x650_64, 82);
+            v3 = (struct s_143b9dd60_34 *)sub_144f3ea40(((struct class_146628a10 *)(v2->f0x650_64)), 82);
             if (v3 != NULL) {
                 v4 = v3->f0x450_32;
                 if (v4 == 0x1ffff) {
                     v5 = 0;
                 } else {
-                    v6 = *(ptr_u *)&g_14abb6918;
+                    v6 = ((struct s_140002320_36 *)(*(ptr_u *)&g_14abb6918));
                     v7 = v4 & 0x1ffff;
                     v8 = *(uint32_u *)(v6->f0x28_64 + ((uint64_t)v7 << 2));
                     if ((~v8 & v6->f0x30_32) != 0) {

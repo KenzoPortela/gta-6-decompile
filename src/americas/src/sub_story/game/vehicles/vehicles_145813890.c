@@ -19,7 +19,7 @@ uint64_t sub_145813890(struct s_145813890_0 *a1, uint64_t a2)
     for (;;) {
         v4 = *(ptr_u *)v2;
         if (*(uint64_u *)v4 == a2) {
-            sub_144d9c130(v4, 160);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v4, 160);
             v5 = v2 + 8;
             v6 = (void *)memmove(v2, v5, ((uint64_t)a1->f0xc_32 << 3) + a1->f0x10_64 - (uint64_t)v5);
             a1->f0xc_32 = a1->f0xc_32 - 1;

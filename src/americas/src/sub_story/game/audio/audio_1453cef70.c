@@ -96,7 +96,7 @@ void sub_1453cef70(void)
         if (v27 != NULL) {
             do {
                 v28 = (struct s_1453cef70_34 *)v27->f0x3d0_64;
-                sub_144d9c130(v27, 216);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v27, 216);
                 v24 = v24 - 1;
                 v27 = v28;
             } while (v27 != NULL);

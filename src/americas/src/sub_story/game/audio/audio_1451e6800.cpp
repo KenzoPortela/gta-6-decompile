@@ -26,14 +26,14 @@ uint64_t class_1465e9e50::vf29(void *a2, void *a3)
     if (v2 != (uint64_t)sub_144e0a940) {
         ((fn_t)v2)(this, &local_b8, 0);
     } else {
-        sub_144e0a940(this, &local_b8, 0);
+        sub_144e0a940(((struct class_1465e9810 *)(this)), ((struct s_140003c30_33 *)(&local_b8)), 0);
     }
     v3 = local_b8;
     local_98 = local_c8;
     local_88 = v3;
     sub_1451e6930(&local_68, &local_88, &local_98);
     v4 = local_68;
-    v5 = sub_144e47a20(this, local_58, v1);
+    v5 = sub_144e47a20(((struct class_1465e9810 *)(this)), local_58, v1);
     v6 = *(uint128_t *)local_58;
     v7 = v_shuffle32x4(v6, v6, 1, 2, 4, 7);
     v8 = v_fneg32x4(v_shuffle32x4(v6, v6, 2, 0, 5, 7));

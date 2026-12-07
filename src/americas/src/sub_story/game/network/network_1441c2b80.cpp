@@ -22,7 +22,7 @@ uint64_t class_1465b4ec0::vf4(uint32_t a2)
         v6 = v5 - 12;
         v7 = 0;
         for (;;) {
-            v3 = (void *)v1 + v7;
+            v3 = ((struct s_14001b020_1 *)(((char *)((void *)v1)) + v7));
             if (a2 - v3->f0x8_32 > *(uint32_u *)v3) break;
             v7 = v7 + 12;
             if (v5 == v7) {
@@ -38,19 +38,19 @@ uint64_t class_1465b4ec0::vf4(uint32_t a2)
         } else {
             v10 = v7 + 12;
             do {
-                v11 = (void *)v1 + v10;
-                v12 = v11 + 8;
+                v11 = ((char *)((void *)v1)) + v10;
+                v12 = ((char *)(v11)) + 8;
                 if (a2 - *(uint32_u *)v12 <= *(uint32_u *)v11) {
                     v3->f0x8_32 = *(uint32_u *)v12;
                     v3->f0x0_64 = *(uint64_u *)v11;
-                    v3 = (void *)v3 + 12;
+                    v3 = ((struct s_14001b020_1 *)(((char *)((void *)v3)) + 12));
                 }
                 v10 = v10 + 12;
             } while (v5 != v10);
             v4 = this->f0x24_32;
         }
     }
-    v13 = (void *)v1 + (uint64_t)v2 * 12;
+    v13 = ((char *)((void *)v1)) + (uint64_t)v2 * 12;
     if (v3 == v13) {
         v8 = v4 != 0;
         v9 = (this->f0x14_32 & 0xfffffff3) + ((uint64_t)(this->f0x90_8 & v8) << 2) + ((uint64_t)(v8 & this->f0x91_8) << 3);

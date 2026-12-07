@@ -33,7 +33,7 @@ int32_t sub_14589ec30(struct s_14589ec30_0 *a1, void *a2)
     bool v8, v13;
     int32_t v9, v10;
 
-    v1 = *(ptr_u *)&g_14875e3a0;
+    v1 = ((struct s_1400019e0_34 *)(*(ptr_u *)&g_14875e3a0));
     v2 = ((uint64_t)a2 - v1->f0x0_64) / v1->f0x8_32;
     v3 = a1->f0x48_32;
     v4 = ((*(uint32_u *)(v1->f0x28_64 + ((uint64_t)(v2 & 0x7fff) << 2)) << 7) & 0xffc00000) | v2 | 0x128000;

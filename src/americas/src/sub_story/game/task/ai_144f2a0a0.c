@@ -59,13 +59,13 @@ void sub_144f2a0a0(struct class_1465a8b10 *a1)
             if (*(uint16_u *)(*(uint64_u *)(a1->f0x1060_64 + v16 + 8) + v17) != 0xffff) {
                 v18 = v15 + v6;
                 if (*(uint8_t *)v18 == 1) {
-                    sub_140096330(v13,   &v19);
+                    ((void (*)(FD_ANYARGS))sub_140096330)(v13,   &v19);
                     *(uint32_u *)(a1->f0x10e0_64 + (v6 << 2)) = v19;
                     *(uint8_t *)v18 = 0;
                 }
                 *(uint8_t *)local_6b = 1;
                 local_6c = 1;
-                sub_140096250(a1->f0xfb0_32, v11, v10, local_6b, &local_6c,   &v20);
+                ((void (*)(FD_ANYARGS))sub_140096250)(a1->f0xfb0_32, v11, v10, local_6b, &local_6c,   &v20);
                 v21 = v6 << 2;
                 *(uint32_u *)(a1->f0x1100_64 + v21) = v20;
                 v22 = as_f32((uint32_t)v20) * *(float_u *)(a1->f0x10e0_64 + v21);

@@ -22,6 +22,6 @@ void sub_1448895c0(struct s_1448895c0_0 *a1)
     *(uint8_t *)&local_30[16] = v2;
     *(uint8_t *)&local_30[15] = v1;
     *(uint8_t *)&local_30[17] = 1;
-    sub_141a899a0(a1->f0x0_64, local_30, v2);
+    ((void (*)(FD_ANYARGS))sub_141a899a0)(a1->f0x0_64, local_30, v2);
     return;
 }

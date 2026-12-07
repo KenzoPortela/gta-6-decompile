@@ -13,7 +13,7 @@ void sub_1456d5160(uint32_t a1, void *a2, void *a3, uint32_t a4)
         v1 = (uint64_t)a1 << 3;
         v2 = 0;
         do {
-            v3 = *(ptr_u *)(a2 + v2);
+            v3 = *(ptr_u *)(((char *)(a2)) + v2);
             ((struct class_1465f0ad0 *)((struct class_1465f0ad0 *)local_48))->ctor(a4);
             sub_14074ace0(v3, local_48);
             v2 = v2 + 8;

@@ -142,7 +142,7 @@ void sub_1458d5960(struct s_1458d5960_0 *a1)
     a1->f0xf4_32 = v25 + 1;
     *(uint64_u *)((void *)a1 + ((uint64_t)v25 << 3) + 248) = 0;
     a1->f0x4_32 = v19 + 1;
-    sub_1401bd1f0(v21, 0, 0, __noarg);
+    ((void (*)(FD_ANYARGS))sub_1401bd1f0)(v21, 0, 0, __noarg);
     sub_1403c9020(v21);
     v26 = a1->f0x3c_32;
     v27 = (void *)v15 + ((uint64_t)v26 << 4);

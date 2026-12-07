@@ -45,21 +45,21 @@ uint64_t class_146505a00::vf15(struct s_1457d2390_1 *a2, struct s_14378bfc0_0 *a
     if (v5 == 0) {
         return v5;
     }
-    v6 = (struct s_1457d2390_34 *)sub_140300cf0(v4->f0x18_64, v5, 0);
-    v3 = (struct s_1457d2390_32 *)sub_140a257d0(a2->f0x11_8, a2->f0x18_64, v6->f0x10_32);
-    if (v3 == NULL || (*(uint8_t *)((void *)v3 + 56) & 4) == 0) {
+    v6 = (struct s_1457d2390_34 *)sub_140300cf0(((void *)(v4->f0x18_64)), v5, 0);
+    v3 = (struct s_1457d2390_32 *)sub_140a257d0(a2->f0x11_8, ((void *)(a2->f0x18_64)), v6->f0x10_32);
+    if (v3 == NULL || (*(uint8_t *)(((char *)((void *)v3)) + 56) & 4) == 0) {
         return (uint64_t)v3;
     }
     v7 = (void *)a5;
-    v8 = *(uint128_t *)((void *)v3 + 16);
+    v8 = *(uint128_t *)(((char *)((void *)v3)) + 16);
     *(v256_u *)&local_108[16] = v256(0, 0, 0, 0);
     *(v256_u *)local_108 = v256(0, 0, 0, 0);
     if ((!((v1 >> 16) & 1) | (v7 == NULL)) == 0) {
-        v9 = *(v256_u *)(v7 + 64);
-        *(v256_u *)&local_108[16] = *(v256_u *)(v7 + 80);
+        v9 = *(v256_u *)(((char *)(v7)) + 64);
+        *(v256_u *)&local_108[16] = *(v256_u *)(((char *)(v7)) + 80);
         *(v256_u *)local_108 = v9;
     } else {
-        v10 = *(uint128_t *)((void *)v3 + 32);
+        v10 = *(uint128_t *)(((char *)((void *)v3)) + 32);
         if ((v1 >> 13) & 1) {
             v10 = v10 ^ u128(0x8000000080000000, 0x8000000080000000);
         }
@@ -86,12 +86,12 @@ uint64_t class_146505a00::vf15(struct s_1457d2390_1 *a2, struct s_14378bfc0_0 *a
         v8 = v_fmuladd32x4(v10, v_shuffle32x4(v11, v11, 0, 0, 0, 0), v8);
     }
     *(uint128_t *)&local_108[48] = v8;
-    sub_14378b350(local_c8, a4, local_108, 0);
+    sub_14378b350(((struct s_141c96c90_0 *)(local_c8)), a4, ((struct s_1405f85e0_34 *)(local_108)), 0);
     a3->f0x170_8 = a3->f0x170_8 | 2;
     v27 = *(v256_u *)&local_c8[16];
-    *(v256_u *)((void *)a3 + 288) = *(v256_u *)local_c8;
-    *(v256_u *)((void *)a3 + 304) = v27;
-    sub_144fdafd0((void *)a3 + 336, local_98);
+    *(v256_u *)(((char *)((void *)a3)) + 288) = *(v256_u *)local_c8;
+    *(v256_u *)(((char *)((void *)a3)) + 304) = v27;
+    sub_144fdafd0(((struct s_142b7ddb0_1 *)(((char *)((void *)a3)) + 336)), ((struct s_142b7ddb0_1 *)(local_98)));
     v28 = *(uint32_u *)&local_98[24];
     v29 = *(uint32_u *)&local_98[27];
     a3->f0x168_32 = v28;

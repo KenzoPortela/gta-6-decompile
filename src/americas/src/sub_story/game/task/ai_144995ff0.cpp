@@ -34,7 +34,7 @@ void sub_144995ff0(struct class_1466a6a90 *a1)
     *(uint32_u *)&local_158[96] = 0;
     *(uint8_t *)&local_158[100] = 0;
     *(uint128_t *)local_e8 = 0;
-    v1 = (void *)a1 + 384;
+    v1 = ((char *)((void *)a1)) + 384;
     *(uint128_t *)&local_e8[16] = *(uint128_t *)v1;
     *(uint128_t *)&local_e8[32] = 0;
     *(uint8_t *)&local_e8[48] = a1->f0x1a0_8;
@@ -49,16 +49,16 @@ void sub_144995ff0(struct class_1466a6a90 *a1)
     *(uint32_u *)&local_e8[128] = a1->f0x1f0_32;
     *(uint32_u *)&local_e8[132] = a1->f0x1f4_32;
     *(uint128_t *)&local_e8[144] = 0;
-    *(uint128_t *)&local_e8[160] = *(uint128_t *)((void *)a1 + 528);
+    *(uint128_t *)&local_e8[160] = *(uint128_t *)(((char *)((void *)a1)) + 528);
     *(uint128_t *)&local_e8[176] = 0;
     *(uint8_t *)&local_e8[192] = a1->f0x230_8;
     if ((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(0, *(uint128_u *)v1)) & 7) != 0) {
         local_168 = *(uint128_t *)v1;
     } else {
-        sub_1452fe1d0(a1, &local_168);
+        sub_1452fe1d0(((struct class_1463ca1c0 *)(a1)), &local_168);
     }
     sub_1451b9ca0(local_e8, &local_168);
-    v2 = *(ptr_u *)&g_14ab56668;
+    v2 = ((struct class_146628a10 *)(*(ptr_u *)&g_14ab56668));
     v3 = v2->f0x20_64;
     for (;;) {
         if ((uint32_t)v3 == 0x1fffe) break;
@@ -72,13 +72,13 @@ void sub_144995ff0(struct class_1466a6a90 *a1)
             *(uint32_u *)v9 = *(uint32_u *)v9 | v2->f0x30_32;
             v10 = (void *)v2->f0x0_64;
             if (v10 == NULL) break;
-            v11 = v10 + v2->f0x8_32 * (uint32_t)v3;
+            v11 = ((char *)(v10)) + v2->f0x8_32 * (uint32_t)v3;
             if (v2->f0x18_64 != 0) {
                 sub_14004c030(v2, v11);
             }
-            ((struct class_1466bf460 *)((struct class_1466bf460 *)v11))->ctor(local_158, sub_140177fa0(a1->f0x1f0_32), 0);
-            sub_14020d670(a1, v11, 0);
-            v12 = v11 + 724;
+            ((struct class_1466bf460 *)((struct class_1466bf460 *)v11))->ctor(((struct s_140fdecc0_1 *)(local_158)), ((struct s_14003d350_38 *)(sub_140177fa0(a1->f0x1f0_32))), 0);
+            sub_14020d670(((struct class_1463ca1c0 *)(a1)), ((struct class_1463ca1c0 *)(v11)), 0);
+            v12 = ((char *)(v11)) + 724;
             *(uint8_t *)v12 = *(uint8_t *)v12 | 8;
             a1->f0x3c7_8 = a1->f0x3c7_8 & 0xf7;
             return;

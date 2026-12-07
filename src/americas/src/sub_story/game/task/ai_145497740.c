@@ -54,7 +54,7 @@ void sub_145497740(struct class_1461dd890 *a1)
             local_90 = v11;
             if (v11 != 0) {
                 sub_142d04970(v10, local_88);
-                sub_144ea5f40(local_88,   &v12);
+                ((uint64_t (*)(FD_ANYARGS))sub_144ea5f40)(local_88,   &v12);
                 v13 = *(ptr_u *)&g_14758fc18;
                 if (v13->f0x8_f32 > as_f32((uint32_t)v12)) {
                     v14 = *(uint32_u *)(v10 + 336);

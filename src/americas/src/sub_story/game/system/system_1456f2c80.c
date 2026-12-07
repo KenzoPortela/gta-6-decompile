@@ -93,7 +93,7 @@ void sub_1456f2c80(struct s_1456f2c80_0 *a1, uint8_t a2)
     *(uint8_t *)local_50 = 0;
     sub_140264ac0(v8, 0x5d4eadf6, local_50, 0x8000);
     if ((uint8_t)sub_144eada80(v6, 4) != 0) {
-        if ((uint8_t)sub_1412443b0(a1, 4)   != 0) goto L_b11;
+        if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_1412443b0)(a1, 4)   != 0) goto L_b11;
     }
     if ((uint8_t)sub_14034d770(v6, 3) != 0) {
         if ((uint8_t)sub_1452effe0(a1->f0x9c_32, 0) != 0) {

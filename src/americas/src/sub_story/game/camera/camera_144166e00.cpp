@@ -9,9 +9,9 @@ void *class_1465adf70::vf12(uint8_t a2)
     void *v1, *v2, *v3;
 
     v1 = (void *)sub_144e761d0();
-    v2 = v1 + 1014;
+    v2 = ((char *)(v1)) + 1014;
     *(uint8_t *)v2 = *(uint8_t *)v2 | 0x20;
-    v3 = v1 + 1015;
+    v3 = ((char *)(v1)) + 1015;
     *(uint8_t *)v3 = (*(uint8_t *)v3 & 0xfe) | a2;
     return v1;
 }

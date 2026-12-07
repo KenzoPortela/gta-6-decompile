@@ -36,7 +36,7 @@ int8_t class_1466043d0::vf4(struct s_14004dc20_0 *a2)
     if (v2 == NULL) {
         return 0;
     }
-    v3 = *(ptr_u *)&g_14a922f30;
+    v3 = ((struct s_140049890_33 *)(*(ptr_u *)&g_14a922f30));
     if (v3 == NULL) {
         return 0;
     }
@@ -54,8 +54,8 @@ int8_t class_1466043d0::vf4(struct s_14004dc20_0 *a2)
         v8 = (uint64_t)v5 << 2;
         v9 = 0;
         for (;;) {
-            v10 = *(uint32_u *)(v6 + v9);
-            v11 = v7 + v10;
+            v10 = *(uint32_u *)(((char *)(v6)) + v9);
+            v11 = ((struct s_144426330_35 *)(((char *)(v7)) + v10));
             if (*(uint64_u *)((v10 != 0 ? (uint64_t)v11 : (uint64_t)v10) + 32) == v4) break;
             v9 = v9 + 4;
             if (v8 == v9) {
@@ -73,8 +73,8 @@ int8_t class_1466043d0::vf4(struct s_14004dc20_0 *a2)
         v16 = (uint32_t)v12;
         for (;;) {
             v17 = (uint32_t)(v15 + v16) >> 1;
-            v18 = *(uint32_u *)(v13 + ((uint64_t)v17 << 2));
-            v11 = v14 + v18;
+            v18 = *(uint32_u *)(((char *)(v13)) + ((uint64_t)v17 << 2));
+            v11 = ((struct s_144426330_35 *)(((char *)(v14)) + v18));
             v19 = *(uint64_u *)((v18 != 0 ? (uint64_t)v11 : (uint64_t)v18) + 32);
             if (v19 == v4) break;
             if (v19 > v4) {
@@ -90,9 +90,9 @@ int8_t class_1466043d0::vf4(struct s_14004dc20_0 *a2)
     if (v11 == NULL || v11->f0x19_8 != 1) {
         return 0;
     }
-    v20 = *(ptr_u *)&g_149df78e0;
+    v20 = ((struct s_14003e200_32 *)(*(ptr_u *)&g_149df78e0));
     sub_140019da0(*(uint32_u *)(v11->f0x10_64 + 16), &local_1c);
-    v21 = (struct s_144426330_38 *)sub_140b1ed80(v20->f0xc80_64, local_1c);
+    v21 = (struct s_144426330_38 *)sub_140b1ed80(((struct s_140b1ed80_0 *)(v20->f0xc80_64)), local_1c);
     if (v21 == NULL) {
         return 0;
     }
@@ -105,7 +105,7 @@ int8_t class_1466043d0::vf4(struct s_14004dc20_0 *a2)
     v25 = (uint64_t)v22 - 1;
     v26 = 0;
     for (;;) {
-        v27 = *(uint32_u *)(v23 + (v26 << 3)) == v24;
+        v27 = *(uint32_u *)(((char *)(v23)) + (v26 << 3)) == v24;
         v21 = (struct s_144426330_38 *)(((uint64_t)v21 & 0xffffffffffffff00) | (uint8_t)v27);
         if (v27) {
             return (uint64_t)v21;

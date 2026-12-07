@@ -32,7 +32,7 @@ int32_t sub_144dab3c0(struct s_144dab3c0_0 *a1, uint32_t a2, uint64_t a3, uint32
                 v9 = atomic_cas32(v7, 0, 0xffffffff);
             } while (-v9 != 0);
         }
-        v10 = sub_144dab470(v4, a2, (uint32_t)v3, 255);
+        v10 = ((void * (*)(FD_ANYARGS))sub_144dab470)(v4, a2, (uint32_t)v3, 255);
         v1 = (struct s_144dab3c0_32 *)((__clobbered_rcx & 0xffffffffffffff00) | (uint8_t)(v10 != 0));
         if (v10 != 0) {
             v11 = v_shuffle32x4(v6, v5, 0, 3, 4, 5);

@@ -22,7 +22,7 @@ uint128_t sub_1453074b0(struct s_1453074b0_0 *a1)
     if ((*(uint8_t *)(v3 + 54) & 6) == 0 && (*(uint8_t *)(v3 + 49) & 0x41) == 0) {
         v4 = *(uint64_u *)(v1->f0x0_64 + 48);
         if (v4 == (uint64_t)class_146544f20__vf6) {
-            return class_146544f20__vf6((struct class_146544f20 *)v1, 32);
+            return ((void (*)(FD_ANYARGS))class_146544f20__vf6)((struct class_146544f20 *)v1, 32);
         }
         return ((fn_t)v4)(v1, class_146544f20__vf6);
     }

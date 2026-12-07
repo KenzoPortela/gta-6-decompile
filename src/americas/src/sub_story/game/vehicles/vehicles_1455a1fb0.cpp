@@ -30,10 +30,10 @@ void class_1461dcb20::sub_1455a1fb0(uint32_t a2, void *a3, struct s_140a6eb60_34
     v6 = v4;
     for (;;) {
         if (v6 == 0xffff) break;
-        v7 = *(ptr_u *)(g_149e576e8 + ((uint64_t)v6 << 3));
+        v7 = ((struct s_140221bf0_33 *)(*(ptr_u *)(g_149e576e8 + ((uint64_t)v6 << 3))));
         if (v7 != NULL) {
             if ((uint8_t)this->sub_144ed3d80(v6) == 0 && (*(int32_u *)v1 > 0 || v7->f0xaf8_64 != 0) && v7->f0xbb8_32 < a2) {
-                if ((uint8_t)this->sub_1450374a0(v7, a4, v6, a3) == 0) {
+                if ((uint8_t)this->sub_1450374a0(v7, a4, v6, ((uint64_t)(a3))) == 0) {
                     *(uint32_u *)v1 = *(uint32_u *)v1 - 1;
                 }
             }

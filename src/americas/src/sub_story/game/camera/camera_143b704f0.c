@@ -93,7 +93,7 @@ void sub_143b704f0(struct s_143b704f0_0 *a1, struct s_143b704f0_1 *a2)
                         if (v32 == NULL) break;
                         v33 = v32 + v24->f0x8_32 * (uint32_t)v25;
                         if (v24->f0x18_64 != 0) {
-                            sub_14004c030(v24, v33, 1);
+                            ((uint64_t (*)(FD_ANYARGS))sub_14004c030)(v24, v33, 1);
                         }
                         sub_1450cb0c0(v33, (void *)a2 + 8, v4->f0x8_16);
                         v34 = *(ptr_u *)&g_14abbf370;

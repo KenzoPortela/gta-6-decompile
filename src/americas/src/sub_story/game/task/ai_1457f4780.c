@@ -222,7 +222,7 @@ int8_t sub_1457f4a10(struct class_146519440 *a1, struct s_1457f4a10_1 *a2)
     sub_144dc3790(&local_1d8, local_158);
     *(uint32_u *)&local_158[16] = 0x41a00000;
     sub_1403fc0d0(local_158, 0);
-    if ((uint8_t)sub_14014cec0(local_158, 0)   != 0) {
+    if ((uint8_t)((int32_t (*)(FD_ANYARGS))sub_14014cec0)(local_158, 0)   != 0) {
         a2->f0x36_8 = 0;
         v13 = *(uint32_u *)&local_158[56];
         v14 = (uint64_t)v13 & 0xffff;
@@ -279,7 +279,7 @@ int8_t sub_1457f4a10(struct class_146519440 *a1, struct s_1457f4a10_1 *a2)
         }
         v27 = *(uint32_u *)&local_158[60];
         local_240 = v27;
-        sub_141271450(v25, v27, local_238, &local_178, &local_188, &local_198,   &v22);
+        ((void (*)(FD_ANYARGS))sub_141271450)(v25, v27, local_238, &local_178, &local_188, &local_198,   &v22);
         v28 = local_188;
         v29 = local_178;
         v30 = v_fsub32x4(local_198, v28);

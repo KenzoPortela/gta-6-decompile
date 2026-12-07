@@ -17,11 +17,11 @@ void sub_1456fb510(struct s_1456fb510_0 *a1)
 
     v1 = (struct s_1456fb510_32 *)a1->f0x28_64;
     sub_1414f55e0(local_24);
-    v2 = ((uint8_t (*)(FD_ANYARGS))VCALL(&v1->f0x18_64, 2))((void *)v1 + 24, local_24)   != 0 ? (uint64_t)v1 - 8 : 0;
+    v2 = ((uint8_t (*)(FD_ANYARGS))VCALL(&v1->f0x18_64, 2))(((char *)((void *)v1)) + 24, local_24)   != 0 ? (uint64_t)v1 - 8 : 0;
     if (*(uint64_u *)(v2 + 1208) != 0 && *(uint64_u *)(v2 + 1216) != 0) {
-        v3 = *(ptr_u *)&g_146879c48;
+        v3 = ((struct class_14659e650 *)(*(ptr_u *)&g_146879c48));
         if (v3 != NULL) {
-            ((struct class_14659e650 *)(v3))->sub_1456fb590((void *)a1 + 8);
+            ((struct class_14659e650 *)(v3))->sub_1456fb590(((char *)((void *)a1)) + 8);
         }
     }
     return;

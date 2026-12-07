@@ -14,7 +14,7 @@ void sub_145613c80(void *a1, uint8_t a2, void *a3)
     uint64_t v2;
     uint8_t local_28[32];
 
-    v1 = (void *)sub_1456136d0(8, 0);
+    v1 = (void *)((void * (*)(FD_ANYARGS))sub_1456136d0)(8, 0);
     if (v1 == NULL) {
         ((struct class_146623640 *)((struct class_146623640 *)local_28))->ctor_4();
         _CxxThrowException(local_28, &g_1467e1988);
@@ -30,7 +30,7 @@ void sub_145613c80(void *a1, uint8_t a2, void *a3)
             sub_145613720();
         }
     }
-    if ((int32_t)sub_1455dda98(*(uint64_u *)a1, a2, v1, sub_145614060) > -1) {
+    if ((int32_t)sub_1455dda98(*(uint64_u *)a1, a2, v1, ((uint64_t)(sub_145614060))) > -1) {
         v4 = *(ptr_u *)a3;
         if (v4 != NULL) {
             VCALL(v4, 0)(v4, 0);

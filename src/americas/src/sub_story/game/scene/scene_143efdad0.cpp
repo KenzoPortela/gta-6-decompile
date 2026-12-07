@@ -10,7 +10,7 @@ void class_1465608e0::dtor()
     uint64_t v2, v4, v5;
     void *v3, *v6;
 
-    this->vt = (void *)&g_1465608e0;
+    this->vt = ((struct class_1465608e0_vtbl *)((void *)&g_1465608e0));
     v1 = this->f0x10_16;
     if (v1 == 0) {
         if (this->f0x12_16 != 0) {
@@ -25,7 +25,7 @@ void class_1465608e0::dtor()
     v4 = (uint32_t)v1 << 3;
     v5 = 0;
     do {
-        v6 = *(ptr_u *)(v3 + v5);
+        v6 = *(ptr_u *)(((char *)(v3)) + v5);
         if (v6 != NULL) {
             VCALL(v6, 0)(v6, 1);
         }

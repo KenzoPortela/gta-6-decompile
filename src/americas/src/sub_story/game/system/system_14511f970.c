@@ -402,7 +402,7 @@ void sub_145120150(struct s_145120150_0 *a1, void *a2, void *a3, void *a4)
             v35 = v13 + v33;
             v36 = v35 / 1365;
             a4 = *(ptr_u *)&local_a4[12];
-            v37 = (struct s_145120150_50 *)sub_1451212d0(a4, (uint64_t)(v33 - v36 * 1365 + (uint32_t)v13) * 12 + *(uint64_u *)(v34 + (v36 << 4)), v34, ((uint64_t)v35 * 0x80180181) >> 32);
+            v37 = (struct s_145120150_50 *)((void * (*)(FD_ANYARGS))sub_1451212d0)(a4, (uint64_t)(v33 - v36 * 1365 + (uint32_t)v13) * 12 + *(uint64_u *)(v34 + (v36 << 4)), v34, ((uint64_t)v35 * 0x80180181) >> 32);
             if (v37 != NULL) {
                 v37->f0x0_32 = v20;
                 v37->f0x4_32 = *(uint32_u *)local_a4;

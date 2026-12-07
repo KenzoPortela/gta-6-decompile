@@ -11,8 +11,8 @@
 struct class_1466d0b10 *class_1466d0b10::ctor(void *a2)
 {
     ((struct class_146209118 *)((struct class_146209118 *)this))->ctor_14();
-    this->vt = (void *)&g_1466d0b10;
-    sub_140673b10((void *)this + 80);
-    sub_144e774d0((void *)this + 88, *(uint64_u *)a2);
+    this->vt = ((struct class_1466d0b10_vtbl *)((void *)&g_1466d0b10));
+    sub_140673b10(((char *)((void *)this)) + 80);
+    sub_144e774d0(((char *)((void *)this)) + 88, ((void *)(*(uint64_u *)a2)));
     return this;
 }

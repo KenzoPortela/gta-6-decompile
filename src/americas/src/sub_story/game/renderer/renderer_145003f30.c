@@ -313,7 +313,7 @@ uint64_t sub_145004770(struct s_145004770_0 *a1)
         }
     }
     local_28 = a1->f0x0_64;
-    v4 = (struct s_145005bc0_16 *)sub_145005bc0(&local_28, 96);
+    v4 = (struct s_145005bc0_16 *)((struct s_145005bc0_16 * (*)(FD_ANYARGS))sub_145005bc0)(&local_28, 96);
     return (uint64_t)v4;
 }
 

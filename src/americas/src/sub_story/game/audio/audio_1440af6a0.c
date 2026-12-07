@@ -23,7 +23,7 @@ void sub_1440af6a0(struct s_1440af6a0_0 *a1, uint8_t a2, uint8_t a3)
     v2 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)v1 << 3));
     v3 = (uint32_t)(((uint64_t)a1 - v2->f0x0_64) / v2->f0x8_32) & 0x1ffff;
     *(uint32_u *)&g_1499a7f48 = (((uint32_t)v1 & 0x1f) << 17) | v3 | ((*(uint32_u *)(v2->f0x28_64 + ((uint64_t)v3 << 2)) << 5) & 0xffc00000);
-    v4 = (struct s_1440af6a0_33 *)sub_144ff0ce0(a1->f0x9c_32, 0);
+    v4 = (struct s_1440af6a0_33 *)((uint64_t (*)(FD_ANYARGS))sub_144ff0ce0)(a1->f0x9c_32, 0);
     if (a2 == 0) {
         if (v4 == NULL) {
             *(uint32_u *)&g_1499a7f48 = 0x1ffff;

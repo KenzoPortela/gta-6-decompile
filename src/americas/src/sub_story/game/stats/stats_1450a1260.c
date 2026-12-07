@@ -198,7 +198,7 @@ void sub_1450a1500(struct s_1450a1500_0 *a1, struct s_1450a1500_1 *a2)
             sub_1401e8580(a2, local_38);
             v1 = (void *)a1 + 0x6ea4;
             v2 = *(float_u *)&local_38[8];
-            sub_1452f0250(__noarg, __noarg, 0,   &v3);
+            ((uint128_t (*)(FD_ANYARGS))sub_1452f0250)(__noarg, __noarg, 0,   &v3);
             *(float_u *)v1 = as_f32((uint32_t)v3) + v2;
             a1->f0x6ea8_f32 = v2;
         }
@@ -354,7 +354,7 @@ void sub_1450a1790(struct s_1450a1790_0 *a1)
     }
     v7 = a1->f0x458_64;
     if (v7 != 0) {
-        sub_144d9c130(v7, 144);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v7, 144);
         a1->f0x458_64 = 0;
     }
     return;

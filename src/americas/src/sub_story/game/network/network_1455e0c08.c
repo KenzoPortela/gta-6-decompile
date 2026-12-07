@@ -14,7 +14,7 @@ int32_t sub_1455e0c08(void)
 
     local_18 = 0xfffffffffffffffe;
     shadow_2 = 0;
-    v1 = (uint32_t)sub_1455de048(&g_145f41170, &g_145f41180);
+    v1 = (uint32_t)((int32_t (*)(FD_ANYARGS))sub_1455de048)(&g_145f41170, &g_145f41180);
     if (v1 < 0) {
         v2 = v1;
     } else {

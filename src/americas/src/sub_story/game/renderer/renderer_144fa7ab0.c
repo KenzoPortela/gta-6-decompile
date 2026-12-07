@@ -957,7 +957,7 @@ uint64_t sub_144fa8840(struct s_144fa9380_0 *a1)
         v87->f0x20_64 = v87->f0x20_64 | 0x10000000000;
     }
     if ((uint8_t)v83 == 0) {
-        sub_1455db994(  &v83);
+        ((void (*)(FD_ANYARGS))sub_1455db994)(  &v83);
     }
     v89 = *(uint8_t *)v12;
     v90 = v89;

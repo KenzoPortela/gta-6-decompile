@@ -28,7 +28,7 @@ int32_t class_146608e70::vf4(struct s_14004dc20_0 *a2)
         } else {
             v4 = v2->f0x1c8_32;
         }
-        return sub_144334770(*(uint64_u *)sub_142da4c20(v2, 1), v4);
+        return sub_144334770(((void *)(*(uint64_u *)sub_142da4c20(v2, 1))), v4);
     }
     return 0;
 }

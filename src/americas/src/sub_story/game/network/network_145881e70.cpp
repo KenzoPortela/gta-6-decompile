@@ -21,10 +21,10 @@ void sub_145881e70(uint32_t a1, uint8_t a2, uint32_t a3, void *a4, uint32_t a5, 
     v2 = a9;
     v3 = a5;
     local_168 = ((uint128_t)a7 << 64) | a6;
-    ((struct class_14655d520 *)((struct class_14655d520 *)local_148))->ctor(a1, a2, a3, a4, v3, __unset(stack_38), __unset(stack_40), v1, v2);
-    sub_144d9dab0(&g_1498f8968);
-    sub_141b86a60(local_148);
-    sub_140004b40(&g_1498f8968);
+    ((struct class_14655d520 *)((struct class_14655d520 *)local_148))->ctor(a1, a2, a3, ((uint64_t)(a4)), v3, __unset(stack_38), __unset(stack_40), v1, v2);
+    sub_144d9dab0(((struct s_140004b40_0 *)(&g_1498f8968)));
+    sub_141b86a60(((struct class_14655d520 *)(local_148)));
+    sub_140004b40(((struct s_140004b40_0 *)(&g_1498f8968)));
     ((struct class_14655d4c0 *)((struct class_14655d4c0 *)local_148))->dtor();
     return;
 }

@@ -29,7 +29,7 @@ void sub_1440f5a20(struct s_1440f5a20_0 *a1, uint32_t a2, void *a3, void *a4)
     }
     switch ((uint64_t)v3) {
     case 0:
-        sub_1405e2e60(a1, 0, (__clobbered_r8 & 0xffffffffffffff00) | 1, 0,   &v7);
+        ((void (*)(FD_ANYARGS))sub_1405e2e60)(a1, 0, (__clobbered_r8 & 0xffffffffffffff00) | 1, 0,   &v7);
         v6 = v7;
         v5 = *(uint128_t *)a3;
         break;

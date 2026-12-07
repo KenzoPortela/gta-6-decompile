@@ -14,16 +14,16 @@ struct class_1466582e0 *class_1466582e0::ctor_2(struct s_14001b020_1 *a2)
     uint64_t v1, v2;
 
     ((struct class_146651560 *)((struct class_146651560 *)this))->ctor(a2);
-    this->vt = (void *)&g_1466582e0;
+    this->vt = ((struct class_1466582e0_vtbl *)((void *)&g_1466582e0));
     this->f0x6a8_8 = 0;
     this->f0x6ac_64 = 0;
     this->f0x6b4_32 = 0;
-    *(uint128_t *)((void *)this + 1680) = 0;
+    *(uint128_t *)(((char *)((void *)this)) + 1680) = 0;
     this->f0x6a0_8 = 0;
-    *(uint64_u *)((void *)this + 1728) = 0;
-    *(uint64_u *)((void *)this + 1736) = 0xc4d48000;
+    *(uint64_u *)(((char *)((void *)this)) + 1728) = 0;
+    *(uint64_u *)(((char *)((void *)this)) + 1736) = 0xc4d48000;
     this->f0x6d0_32 = 0;
-    sub_1451f5530((void *)this + 1760);
+    sub_1451f5530(((struct s_1404610f0_1 *)(((char *)((void *)this)) + 1760)));
     this->f0x810_32 = 0;
     this->f0x814_8 = this->f0x814_8 & 0xf8;
     this->f0xd0_32 = (this->f0xd0_32 & 0xfffff800) | 0x130;

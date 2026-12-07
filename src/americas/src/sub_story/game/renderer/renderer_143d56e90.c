@@ -23,7 +23,7 @@ int8_t sub_143d56e90(struct s_143d56e90_0 *a1, uint64_t a2, uint64_t a3)
     }
     v1 = local_1c;
     v2 = *(float_u *)(a1->f0x2c8_64 + (uint64_t)v1 * 1344 + 12);
-    sub_145056b30(a1->f0x8_64, v1,   &v3);
+    ((void (*)(FD_ANYARGS))sub_145056b30)(a1->f0x8_64, v1,   &v3);
     v4 = v2 / as_f32((uint32_t)v3);
     if (local_1d != 1) {
         return 0.1f >= v4;

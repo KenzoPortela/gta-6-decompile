@@ -21,7 +21,7 @@ void sub_14543fe90(struct class_1463e32e0 *a1, struct s_14543fe90_1 *a2)
             v3 = (void *)sub_144d9c140(1, 256);
             v4 = a2->f0x4_32;
             if (v4 != 0) {
-                memcpy(v3, a2->f0x8_64, v4);
+                memcpy(v3, ((void *)(a2->f0x8_64)), v4);
             }
             v5 = a2->f0x8_64;
             if (v5 != 0) {
@@ -34,7 +34,7 @@ void sub_14543fe90(struct class_1463e32e0 *a1, struct s_14543fe90_1 *a2)
             v2 = v6;
         }
         v7 = v2;
-        memset(v3 + v7, 0, 256 - v7);
+        memset(((char *)(v3)) + v7, 0, 256 - v7);
     L_b9:
         a2->f0x4_32 = 256;
     }
@@ -42,7 +42,7 @@ void sub_14543fe90(struct class_1463e32e0 *a1, struct s_14543fe90_1 *a2)
     v9 = (struct class_1463e3290 *)a1->f0x10_64;
     v10 = 0;
     do {
-        *(uint8_t *)(v8 + v10) = (uint8_t)((struct class_1463e3290 *)(v9))->sub_14543ff60((uint32_t)v10);
+        *(uint8_t *)(((char *)(v8)) + v10) = (uint8_t)((struct class_1463e3290 *)(v9))->sub_14543ff60((uint32_t)v10);
         v10 = v10 + 1;
     } while (v10 != 256);
     return;

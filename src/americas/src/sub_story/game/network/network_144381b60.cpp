@@ -20,8 +20,8 @@ void *sub_144381b60(void *a1, struct s_144381b60_1 *a2, uint32_t a3, uint32_t a4
     a2->f0x14_32 = a4;
     sub_14039bda0(&local_24, v1);
     a2->f0x18_32 = local_24;
-    *(uint128_t *)((void *)a2 + 32) = *(uint128_t *)v2;
-    v3 = *(ptr_u *)a1;
+    *(uint128_t *)(((char *)((void *)a2)) + 32) = *(uint128_t *)v2;
+    v3 = ((struct class_1465e7e90 *)(*(ptr_u *)a1));
     if (v3 != NULL) {
         VCALL(v3, 0)(v3, 1);
     }
@@ -44,7 +44,7 @@ void *sub_144381bd0(void *a1, uint32_t a2, uint32_t a3, uint32_t a4, uint64_t a5
         ((struct class_1465e7e90 *)(v1))->ctor();
         local_48 = 0;
     }
-    sub_144381b60(a1, v1, a2, a3, local_48, &local_38);
+    sub_144381b60(a1, v1, a2, a3, local_48, ((uint64_t)(&local_38)));
     *(uint32_u *)(*(uint64_u *)a1 + 48) = a4;
     return a1;
 }

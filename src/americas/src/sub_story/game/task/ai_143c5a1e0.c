@@ -108,9 +108,9 @@ float sub_143c5a340(struct s_143c5a340_0 *a1)
     uint128_t v1, v3;
     float v2;
 
-    sub_140529240(*(uint32_u *)((a1->f0x8_64 & 0xfffffffffffffff0) + 156),   &v1);
+    ((void (*)(FD_ANYARGS))sub_140529240)(*(uint32_u *)((a1->f0x8_64 & 0xfffffffffffffff0) + 156),   &v1);
     v2 = as_f32((uint32_t)v1) + 0.45f;
-    sub_1452f0250(__noarg, __noarg, 0,   &v3);
+    ((uint128_t (*)(FD_ANYARGS))sub_1452f0250)(__noarg, __noarg, 0,   &v3);
     return v2 * as_f32((uint32_t)v3);
 }
 

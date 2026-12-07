@@ -125,7 +125,7 @@ void sub_144ee0570(struct s_144ee0570_0 *a1, struct s_144ee0570_1 *a2, uint32_t 
         a2->f0x0_32 = (*(uint32_u *)&g_146adb3d4 << 22) | v18;
         a2->f0xc_32 = v1;
         a2->f0x18_32 = a1->f0x90_32;
-        a2->f0x8_32 = (uint32_t)sub_144ee1290(v18, v18);
+        a2->f0x8_32 = (uint32_t)((int32_t (*)(FD_ANYARGS))sub_144ee1290)(v18, v18);
         a2->f0x58_32 = *(uint32_u *)(a1->f0x8_64 + 244);
         a2->f0x54_32 = 0;
     } else if ((v12 & 0x130) != 0) {

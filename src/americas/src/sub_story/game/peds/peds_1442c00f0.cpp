@@ -35,7 +35,7 @@ uint64_t sub_1442c00f0(struct s_1442c00f0_0 *a1)
         } else {
             sub_14031ebd0(v1, 0);
             v6 = (struct s_1401e3b80_0 *)sub_1450bb780(*(uint32_u *)(a1->f0x0_64 + 156));
-            local_28 = *(uint128_t *)((void *)a1 + 16);
+            local_28 = *(uint128_t *)(((char *)((void *)a1)) + 16);
             sub_1401e3b80(v6, &local_28);
             v4 = *(uint32_u *)(a1->f0x0_64 + 156);
         }

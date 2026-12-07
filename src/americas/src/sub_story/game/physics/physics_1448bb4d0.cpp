@@ -9,7 +9,7 @@ struct class_146692a80 *sub_1448bb4d0(void)
 {
     struct class_146692a80 *v1;
 
-    v1 = (struct class_146692a80 *)sub_144d9c160(64, 8);
+    v1 = (struct class_146692a80 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(64, 8);
     if (v1 != NULL) {
         ((struct class_146692a80 *)(v1))->ctor();
     }
@@ -27,7 +27,7 @@ void sub_1448bb500(uint64_t a1, struct class_146692a80 *a2)
 struct class_146692a80 *class_146692a80::ctor()
 {
     ((struct class_14671b360 *)((struct class_14671b360 *)this))->ctor();
-    this->vt = (void *)&g_146692a80;
-    this->f0x38_32 = 0;
+    this->vt = ((struct class_146692a80_vtbl *)((void *)&g_146692a80));
+    (*(uint32_u *)((char *)(this) + 0x38)) = 0;
     return this;
 }

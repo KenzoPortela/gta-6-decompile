@@ -239,7 +239,7 @@ void sub_145283bf0(void *a1, uint64_t a2, void *a3, void *a4, uint64_t a5)
             *(uint32_u *)&g_149e4ff74 = (uint32_t)sub_14044fe60(1, 3);
             *(uint32_u *)&g_149e4ff78 = (uint32_t)sub_14044fe60(2, 3);
             *(uint32_u *)&g_149e4ff7c = (uint32_t)sub_14044fe60(3, 3);
-            sub_1455db934(&g_149e4ff80, 3);
+            ((uint64_t (*)(FD_ANYARGS))sub_1455db934)(&g_149e4ff80, 3);
         }
     }
     if ((int32_t)a2 < 1) {

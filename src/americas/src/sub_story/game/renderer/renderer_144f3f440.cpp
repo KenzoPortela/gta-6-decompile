@@ -24,7 +24,7 @@ uint64_t class_1465fdb90::vf4(struct s_1400704c0_1 *a2)
         }
         memcpy(local_120, a2, 264);
         *(uint64_u *)&local_120[120] = 0;
-        v2 = sub_144e6e530(v1, local_120);
+        v2 = sub_144e6e530(v1, ((struct s_1400704c0_1 *)(local_120)));
     }
     return v2;
 }
@@ -32,7 +32,7 @@ uint64_t class_1465fdb90::vf4(struct s_1400704c0_1 *a2)
 void class_1465fdb90::sub_144f3f4c0()
 {
     if ((uint8_t)this->sub_144f3f500() != 0) {
-        this->f0x10_64 = sub_145267140(*(uint64_u *)&g_149dc5d28, this->f0x18_32, this->f0x1c_32);
+        this->f0x10_64 = ((uint64_t)(sub_145267140(((void *)(*(uint64_u *)&g_149dc5d28)), this->f0x18_32, this->f0x1c_32)));
         this->f0x20_32 = 1;
     }
     return;

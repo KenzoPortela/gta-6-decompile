@@ -9,7 +9,7 @@ void sub_145870840(void)
     struct s_145870880_0 *v1;
     void *v2;
 
-    v1 = *(ptr_u *)&g_147efff38;
+    v1 = ((struct class_146547000 *)(*(ptr_u *)&g_147efff38));
     if (v1 == NULL) {
         v2 = NULL;
     } else {

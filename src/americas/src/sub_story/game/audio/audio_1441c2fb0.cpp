@@ -32,21 +32,21 @@ uint64_t class_1465b4e60::vf5(struct s_1402432d0_32 *a2, uint64_t a3, void *a4)
                     v3 = this->f0x9c_f32;
                     v4 = v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f < v3), (uint128_t)as_u32(v3), insert128(xmm1, as_u32((float)(int32_t)(uint32_t)*(uint8_t *)&local_48[18]), 0, 32));
                     v5 = as_f32((uint32_t)v4) * this->f0xa0_f32;
-                    sub_1443a23a0(local_48, (uint8_t)f32_to_i32_trunc(as_f32((uint32_t)v_select32x4(insert128(v4, (uint32_t)-(int32_t)(v5 < 0.0f), 0, 32), u128(0xbf000000bf000000, 0xbf000000bf000000), u128(0x3f0000003f000000, 0x3f0000003f000000))) + v5));
-                    sub_14583afa0(local_48, 2);
+                    sub_1443a23a0(((struct class_1465f0b30 *)(local_48)), (uint8_t)f32_to_i32_trunc(as_f32((uint32_t)v_select32x4(insert128(v4, (uint32_t)-(int32_t)(v5 < 0.0f), 0, 32), u128(0xbf000000bf000000, 0xbf000000bf000000), u128(0x3f0000003f000000, 0x3f0000003f000000))) + v5));
+                    sub_14583afa0(((struct class_14655d0b0 *)(local_48)), 2);
                     ((fn_t)a2->f0x50_64)(((uint64_t)a2 + 15) & 0xfffffffffffffff0, local_48, 0.0, u128(0x3f0000003f000000, 0x3f0000003f000000));
                     xmm5 = __clobbered_xmm5;
                 }
             }
             if (this->f0xa6_8 == 1) {
                 if (this->f0xa4_8 != 0 || (*(uint8_t *)a4 & 8) == 0) {
-                    ((struct class_1465f0b30 *)((struct class_1465f0b30 *)local_48))->ctor_2(this->f0x78_64);
+                    ((struct class_1465f0b30 *)((struct class_1465f0b30 *)local_48))->ctor_2(((struct s_140cde470_1 *)(this->f0x78_64)));
                     v6 = this->f0x9c_f32;
                     v7 = v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f < v6), (uint128_t)as_u32(v6), insert128(xmm5, as_u32((float)(int32_t)(uint32_t)*(uint8_t *)&local_48[18]), 0, 32));
                     v8 = as_f32((uint32_t)v7) * this->f0xa0_f32;
-                    sub_1443a23a0(local_48, (uint8_t)f32_to_i32_trunc(as_f32((uint32_t)v_select32x4(insert128(v7, (uint32_t)-(int32_t)(v8 < 0.0f), 0, 32), u128(0xbf000000bf000000, 0xbf000000bf000000), u128(0x3f0000003f000000, 0x3f0000003f000000))) + v8));
-                    sub_14583afa0(local_48, 3);
-                    v9 = (void *)a2 + 15;
+                    sub_1443a23a0(((struct class_1465f0b30 *)(local_48)), (uint8_t)f32_to_i32_trunc(as_f32((uint32_t)v_select32x4(insert128(v7, (uint32_t)-(int32_t)(v8 < 0.0f), 0, 32), u128(0xbf000000bf000000, 0xbf000000bf000000), u128(0x3f0000003f000000, 0x3f0000003f000000))) + v8));
+                    sub_14583afa0(((struct class_14655d0b0 *)(local_48)), 3);
+                    v9 = ((char *)((void *)a2)) + 15;
                     v10 = (uint64_t)local_48;
                     ((fn_t)a2->f0x50_64)((uint64_t)v9 & 0xfffffffffffffff0, v10);
                 }
@@ -60,13 +60,13 @@ uint64_t class_1465b4e60::vf5(struct s_1402432d0_32 *a2, uint64_t a3, void *a4)
         v15 = 0;
         v16 = 0;
         do {
-            v17 = v11 + v13;
-            v18 = *(uint8_t *)(v17 + 4);
+            v17 = ((char *)(v11)) + v13;
+            v18 = *(uint8_t *)(((char *)(v17)) + 4);
             r10 = (r10 & 0xffffffffffffff00) | v18;
             if (v18 > v14) {
                 v14 = r10;
-                v15 = (v15 & 0xffffffffffffff00) | *(uint8_t *)(v17 + 5);
-                v16 = *(uint8_t *)(v17 + 6);
+                v15 = (v15 & 0xffffffffffffff00) | *(uint8_t *)(((char *)(v17)) + 5);
+                v16 = *(uint8_t *)(((char *)(v17)) + 6);
             }
             v13 = v13 + 12;
         } while (v12 != v13);
@@ -78,7 +78,7 @@ uint64_t class_1465b4e60::vf5(struct s_1402432d0_32 *a2, uint64_t a3, void *a4)
         }
         if (this->f0xa6_8 == 1) {
             ((struct class_1465f0b30 *)((struct class_1465f0b30 *)local_48))->ctor(3, v14, (uint8_t)v15, v20);
-            v21 = (void *)a2 + 15;
+            v21 = ((char *)((void *)a2)) + 15;
             v22 = (uint64_t)local_48;
             ((fn_t)a2->f0x50_64)((uint64_t)v21 & 0xfffffffffffffff0, v22);
         }

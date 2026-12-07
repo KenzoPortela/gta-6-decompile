@@ -148,7 +148,7 @@ uint64_t sub_1452bbbd0(uint32_t a1, struct s_1452bbbd0_1 *a2, uint32_t a3)
     v2 = (int32_t)a3 >> 16;
     v3 = (int32_t)a1 >> 16;
     if (((v3 <= v2) & ((int16_t)a1 >= (int16_t)a3)) == 1) {
-        return sub_144f1fc60(a2);
+        return ((uint64_t (*)(FD_ANYARGS))sub_144f1fc60)(a2);
     }
     if (((v3 >= (int16_t)a3) & ((int16_t)a1 <= (int16_t)a3)) != 0 || v3 == v2) {
         if ((int16_t)(uint16_t)(a1 >> 16) <= (int16_t)(uint16_t)(a3 >> 16)) {

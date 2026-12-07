@@ -111,7 +111,7 @@ void sub_1456f2620(struct s_1456f2620_0 *a1, uint64_t a2, uint64_t a3)
     v11 = v8 == NULL;
     if (!v11) {
         if ((uint8_t)sub_144eada80(v8, 3) != 0) {
-            sub_1417ae380(v8, 3);
+            ((void (*)(FD_ANYARGS))sub_1417ae380)(v8, 3);
         } else {
             sub_1409c49d0(v8, 3, (a3 & 0xffffffffffffff00) | 1);
         }

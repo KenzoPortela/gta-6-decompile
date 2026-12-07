@@ -442,7 +442,7 @@ void sub_1450cb5f0(struct s_1450cb5f0_0 *a1, struct class_1462e6510 *a2)
             v113 = v110->f0x1f_8 & 0xfc;
             v110->f0x1f_8 = (uint8_t)(v111 << 1) | v113;
             *(uint8_t *)&local_e00[1131] = 1;
-            v110->f0x8_64 = sub_1452b3730(v112, v113);
+            v110->f0x8_64 = ((uint64_t (*)(FD_ANYARGS))sub_1452b3730)(v112, v113);
             sub_1400d0610(local_e28, 1);
             a1->f0xc8_8 = a1->f0xf0_32 - 3 < 2;
             *(uint64_u *)&local_7f8[48] = 128;

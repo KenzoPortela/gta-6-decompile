@@ -23,7 +23,7 @@ void sub_1448e5a00(struct s_1448e5a00_0 *a1, uint8_t a2, uint32_t a3)
     uint64_t local_50;
     uint8_t local_48[16];
 
-    sub_144ff5200(local_48);
+    sub_144ff5200(((struct s_140779260_0 *)(local_48)));
     v1 = a1->f0x6a8_64;
     v2 = v1 == 0 ? (uint64_t)local_48 : v1;
     v3 = *(uint8_t *)(v2 + 12);
@@ -31,15 +31,15 @@ void sub_1448e5a00(struct s_1448e5a00_0 *a1, uint8_t a2, uint32_t a3)
         QueryPerformanceCounter(&local_50);
         r12 = local_50;
     }
-    v4 = (struct s_1448e5a00_32 *)((struct class_14650f7a0 *)((struct class_14650f7a0 *)sub_144df8430((void *)a1 + 376)))->class_146544090__vf5_off1();
-    sub_14438f0a0(v4->f0x10_32, v4->f0x18_64);
-    v5 = *(ptr_u *)(a1->f0x690_64 + 2376);
+    v4 = (struct s_1448e5a00_32 *)((struct class_14650f7a0 *)((struct class_14650f7a0 *)sub_144df8430(((char *)((void *)a1)) + 376)))->class_146544090__vf5_off1();
+    sub_14438f0a0(v4->f0x10_32, ((void *)(v4->f0x18_64)));
+    v5 = ((struct class_14669ab70 *)(*(ptr_u *)(a1->f0x690_64 + 2376)));
     if (a2 == 0) {
         sub_144df0140(v5);
     } else {
         sub_14212aae0(v5, a3);
     }
-    sub_14438eef0(v4->f0x10_32, v4->f0x18_64);
+    sub_14438eef0(v4->f0x10_32, ((void *)(v4->f0x18_64)));
     if (v3 != 0) {
         QueryPerformanceCounter(&local_50);
         v6 = local_50 - r12;

@@ -90,7 +90,7 @@ int8_t sub_145317980(struct s_145317980_0 *a1, uint64_t a2, void *a3, uint64_t a
                     local_108 = v31;
                     v32 = v_fadd32x4(v30, *(uint128_u *)(v29 + 32));
                     local_118 = v32;
-                    sub_145317d90(&local_e8, &local_f8, &local_108, &local_118, &local_a8, &local_b8,   &v33);
+                    ((void (*)(FD_ANYARGS))sub_145317d90)(&local_e8, &local_f8, &local_108, &local_118, &local_a8, &local_b8,   &v33);
                     if ((uint8_t)v33 == 0) goto continue_b10;
                     v34 = v_fsub32x4(v28, v27);
                     v35 = *(uint64_u *)&local_198[120];

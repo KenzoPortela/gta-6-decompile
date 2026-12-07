@@ -155,7 +155,7 @@ void sub_14453a3c0(struct s_14453a3c0_0 *a1)
             *(uint8_t *)&local_3e[22] = 0;
             v22 = (struct s_14453a3c0_38 *)sub_140007d70(v11);
             *(uint64_u *)&local_3b8[680] = sub_145020220(v22->f0x30_8, v22->f0x9c_32);
-            sub_1451e3ee0(0xbfcb2678,   &v23);
+            ((uint64_t (*)(FD_ANYARGS))sub_1451e3ee0)(0xbfcb2678,   &v23);
             *(uint32_u *)&local_3e[18] = v23;
             a1->f0xb0_32 = v1;
             sub_1404a72c0(a1, *(uint64_u *)(*(uint64_u *)(a1->f0x48_64 + 16) + 104), 0, local_3b8, 1);

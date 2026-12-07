@@ -12,7 +12,7 @@
 struct class_1465e2e40 *class_1465e2e40::ctor(struct s_14001b020_1 *a2)
 {
     ((struct class_1465e2b80 *)((struct class_1465e2b80 *)this))->ctor_2(a2);
-    this->vt = (void *)&g_1465e2e40;
+    this->vt = ((struct class_1465e2e40_vtbl *)((void *)&g_1465e2e40));
     return this;
 }
 
@@ -32,6 +32,6 @@ uint64_t class_1465e2e40__vf17(void)
 
 void class_1465e2e40::dtor()
 {
-    this->vt = (void *)&g_1465e2e40;
+    this->vt = ((struct class_1465e2e40_vtbl *)((void *)&g_1465e2e40));
     ((struct class_1465e2b80 *)((struct class_1465e2b80 *)this))->ctor(); return;
 }

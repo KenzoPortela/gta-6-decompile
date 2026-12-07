@@ -102,7 +102,7 @@ break_b4:
                 v34 = *(uint32_u *)(v29->f0x28_64 + ((uint64_t)v30 << 2)) & v31;
                 if (v33 == a1->f0x0_32) {
                     v35 = v33 >> 1;
-                    sub_140fdaec0(a1, (v33 > 1 ? v35 : 1) + v33, (uint8_t)v35);
+                    ((void (*)(FD_ANYARGS))sub_140fdaec0)(a1, (v33 > 1 ? v35 : 1) + v33, (uint8_t)v35);
                     v36 = a1->f0x4_32;
                 } else {
                     v36 = v33;
@@ -157,7 +157,7 @@ break_b8:
                 v57 = *(uint32_u *)(v52->f0x28_64 + ((uint64_t)v53 << 2)) & v54;
                 if (v56 == a1->f0x0_32) {
                     v58 = v56 >> 1;
-                    sub_140fdaec0(a1, (v56 > 1 ? v58 : 1) + v56, (uint8_t)v58);
+                    ((void (*)(FD_ANYARGS))sub_140fdaec0)(a1, (v56 > 1 ? v58 : 1) + v56, (uint8_t)v58);
                     v59 = a1->f0x4_32;
                 } else {
                     v59 = v56;

@@ -22,7 +22,7 @@ void class_1461884e0::vf2(void *a2)
     }
     v1 = 0;
     do {
-        v2 = *(ptr_u *)((void *)this + (v1 << 3) + 40);
+        v2 = ((struct class_1462fc060 *)(*(ptr_u *)(((char *)((void *)this)) + (v1 << 3) + 40)));
         v3 = (uint64_t)v2->vt->vf25;
         if (v3 != (uint64_t)class_1462fc060__vf25) {
             v4 = ((fn_t)v3)(v2, a2);
@@ -43,7 +43,7 @@ void class_1461884e0::vf2(void *a2)
 
 void class_1462fc060__vf2(struct class_1462fc060 *self, void *a2)
 {
-    if ((uint8_t)sub_140018780(self->f0x1290_64, self->f0x1298_64, a2) == 0) {
+    if ((uint8_t)sub_140018780(self->f0x1290_64, ((void *)(self->f0x1298_64)), a2) == 0) {
         ((struct class_146187fe0 *)((struct class_146187fe0 *)self))->vf2(a2); return;
     }
     return;

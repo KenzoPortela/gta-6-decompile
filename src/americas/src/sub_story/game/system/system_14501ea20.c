@@ -49,7 +49,7 @@ void sub_14501ea20(void)
     *(uint128_u *)&g_14ab1a648 = 0;
     *(uint128_t *)&g_14ab1a670 = 0;
     *(uint32_u *)&g_14ab1a680 = 0;
-    sub_140164480(v2);
+    ((void (*)(FD_ANYARGS))sub_140164480)(v2);
     v3 = *(ptr_u *)&g_14ab1a5c0;
     if ((uint8_t)sub_144db7900(v3, &g_14ab1a688) != 0) {
         v4 = (struct s_14501ea20_33 *)v3->f0x0_64;

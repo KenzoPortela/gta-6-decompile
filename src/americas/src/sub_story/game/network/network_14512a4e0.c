@@ -89,7 +89,7 @@ void sub_14512a4e0(void)
                 v18 = 1;
                 v19 = 126;
             }
-            sub_1402675a0(v17, v18, __noarg, v19, 0x2ac1ef23, 3, v16);
+            ((uint64_t (*)(FD_ANYARGS))sub_1402675a0)(v17, v18, __noarg, v19, 0x2ac1ef23, 3, v16);
         L_b21:
             *(uint128_u *)v11 = 0;
             v25 = *(ptr_u *)v10;

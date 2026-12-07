@@ -34,7 +34,7 @@ float sub_145243df0(struct s_145243df0_0 *a1, uint32_t a2, uint128_t a3)
             __unreachable();
         }
     }
-    sub_145243e90(a1->f0x28d8_64, a2, a3,   &v3);
+    ((float (*)(FD_ANYARGS))sub_145243e90)(a1->f0x28d8_64, a2, a3,   &v3);
     return as_f32((uint32_t)v3) + v2;
 }
 
@@ -87,28 +87,28 @@ float sub_145243f60(struct s_145243f60_0 *a1, uint32_t a2, uint128_t a3)
     v1 = a2 - 1;
     if (v1 > 4) {
         v2 = 0.0f;
-        sub_145243e90(a1->f0x28d8_64, a2, a3,   &v3);
+        ((float (*)(FD_ANYARGS))sub_145243e90)(a1->f0x28d8_64, a2, a3,   &v3);
         return as_f32((uint32_t)v3) + v2;
     }
     switch ((uint64_t)v1) {
     case 0:
         if (a1->f0x1474_8 != 0) {
             v2 = a1->f0x1424_f32;
-            sub_145243e90(a1->f0x28d8_64, a2, a3,   &v3);
+            ((float (*)(FD_ANYARGS))sub_145243e90)(a1->f0x28d8_64, a2, a3,   &v3);
             return as_f32((uint32_t)v3) + v2;
         }
         break;
     case 1:
         v2 = *(float_u *)((void *)a1 + (((uint32_t)a1->f0x1474_8 ^ 1) << 4) + 5160);
-        sub_145243e90(a1->f0x28d8_64, a2, a3,   &v3);
+        ((float (*)(FD_ANYARGS))sub_145243e90)(a1->f0x28d8_64, a2, a3,   &v3);
         return as_f32((uint32_t)v3) + v2;
     case 2:
         v2 = *(float_u *)((void *)a1 + (((uint32_t)a1->f0x1474_8 ^ 1) << 4) + 5164);
-        sub_145243e90(a1->f0x28d8_64, a2, a3,   &v3);
+        ((float (*)(FD_ANYARGS))sub_145243e90)(a1->f0x28d8_64, a2, a3,   &v3);
         return as_f32((uint32_t)v3) + v2;
     case 3:
         v2 = *(float_u *)((void *)a1 + (((uint32_t)a1->f0x1474_8 ^ 1) << 4) + 5168);
-        sub_145243e90(a1->f0x28d8_64, a2, a3,   &v3);
+        ((float (*)(FD_ANYARGS))sub_145243e90)(a1->f0x28d8_64, a2, a3,   &v3);
         return as_f32((uint32_t)v3) + v2;
     case 4:
         if (a1->f0x1474_8 != 0) {
@@ -116,12 +116,12 @@ float sub_145243f60(struct s_145243f60_0 *a1, uint32_t a2, uint128_t a3)
         } else {
             v2 = 0.0f;
         }
-        sub_145243e90(a1->f0x28d8_64, a2, a3,   &v3);
+        ((float (*)(FD_ANYARGS))sub_145243e90)(a1->f0x28d8_64, a2, a3,   &v3);
         return as_f32((uint32_t)v3) + v2;
     default:
         __unreachable();
     }
     v2 = 0.0f;
-    sub_145243e90(a1->f0x28d8_64, a2, a3,   &v3);
+    ((float (*)(FD_ANYARGS))sub_145243e90)(a1->f0x28d8_64, a2, a3,   &v3);
     return as_f32((uint32_t)v3) + v2;
 }

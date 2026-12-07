@@ -32,7 +32,7 @@ void sub_144546a30(struct class_14662c150 *a1)
     *(uint8_t *)&local_4e[28] = *(uint8_t *)&local_4e[28] | 2;
     *(uint8_t *)&local_4e[22] = 0;
     local_3c8 = *(uint128_t *)((void *)a1 + 368);
-    sub_1451e3e90(0xe75ff683, (*(uint8_t *)(a1->f0x40_64 + 1664) & 0x10) >> 4,   &v2);
+    ((void (*)(FD_ANYARGS))sub_1451e3e90)(0xe75ff683, (*(uint8_t *)(a1->f0x40_64 + 1664) & 0x10) >> 4,   &v2);
     *(uint32_u *)&local_4e[18] = v2;
     v3 = (struct s_144546a30_32 *)a1->f0x40_64;
     v4 = a1->f0x64e_8;

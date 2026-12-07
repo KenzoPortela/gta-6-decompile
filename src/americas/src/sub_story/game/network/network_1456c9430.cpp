@@ -13,11 +13,11 @@ int32_t class_1461f7d50::vf9()
     bool v4, v6;
 
     v1 = this->f0x20_64;
-    v2 = *(float_u *)(sub_140682120(v1, 0) + 8);
+    v2 = *(float_u *)(((char *)(sub_140682120(((void *)(v1)), 0))) + 8);
     v3 = (rsi & 0xffffffffffffff00) | 1;
     v4 = f32_unordered(v2, 0.0f);
     if (!f32_lessgreater(v2, 0.0f) && !v4) {
-        v5 = *(float_u *)(sub_140682120(v1, 1) + 8);
+        v5 = *(float_u *)(((char *)(sub_140682120(((void *)(v1)), 1))) + 8);
         v6 = f32_unordered(v5, 0.0f);
         if (!f32_lessgreater(v5, 0.0f) && !v6) {
             v3 = 0;

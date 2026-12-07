@@ -25,5 +25,5 @@ void class_146716910::vf16(struct s_14023cbc0_0 *a2)
         }
         this->f0xa0_64 = 0;
     }
-    sub_14501e9e0((void *)this + 168); return;
+    sub_14501e9e0(((struct s_140324ed0_0 *)(((char *)((void *)this)) + 168))); return;
 }

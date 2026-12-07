@@ -92,7 +92,7 @@ int16_t sub_144e499c0(struct s_144e499c0_0 *a1, struct s_144e499c0_1 *a2, uint12
                 if (v9 >= ((v7 >> 15) & 0x7fff)) {
                     v20 = v7 + 0x20000;
                     a1->f0x14_32 = (v19 & 0x40007fff) | (v20 & 0x3fff8000);
-                    v21 = (struct s_144e499c0_32 *)sub_144dd5cf0((v20 >> 10) & 0xfffe0, 16, (uint8_t)v7);
+                    v21 = (struct s_144e499c0_32 *)((void * (*)(FD_ANYARGS))sub_144dd5cf0)((v20 >> 10) & 0xfffe0, 16, (uint8_t)v7);
                     v22 = (struct s_144e499c0_32 *)a1->f0x0_64;
                     v23 = (a1->f0x14_32 << 5) & 0xfffe0;
                     if (v23 != 128) {
@@ -218,7 +218,7 @@ L_b5:
     if (v3 >= ((v2 >> 15) & 0x7fff)) {
         v22 = v2 + 0x20000;
         a1->f0x14_32 = (v21 & 0x40007fff) | (v22 & 0x3fff8000);
-        v23 = (struct s_144e49d40_32 *)sub_144dd5cf0((v22 >> 10) & 0xfffe0, 16, (uint8_t)v2);
+        v23 = (struct s_144e49d40_32 *)((void * (*)(FD_ANYARGS))sub_144dd5cf0)((v22 >> 10) & 0xfffe0, 16, (uint8_t)v2);
         v24 = (struct s_144e49d40_32 *)a1->f0x0_64;
         v25 = (a1->f0x14_32 << 5) & 0xfffe0;
         if (v25 != 128) {

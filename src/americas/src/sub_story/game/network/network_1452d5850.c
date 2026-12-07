@@ -81,7 +81,7 @@ uint64_t sub_1452d5850(void)
                 v17 = v14 + 24;
                 v18 = *(uint64_u *)v17;
                 if (v18 != 0) {
-                    sub_144d9c130(v18, 224);
+                    ((void (*)(FD_ANYARGS))sub_144d9c130)(v18, 224);
                     *(uint64_u *)v17 = 0;
                 }
                 ((fn_t)*(uint64_u *)&local_99[65])(v11);

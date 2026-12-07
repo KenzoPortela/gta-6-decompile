@@ -25,7 +25,7 @@ int32_t class_1465cafb0::vf4(struct s_14004dc20_0 *a2)
     if (v3 == NULL) {
         v4 = 0x3f800000;
     } else {
-        sub_14522cf70(v3,   &v4);
+        ((uint64_t (*)(FD_ANYARGS))sub_14522cf70)(v3,   &v4);
     }
     v2 = (uint32_t)(v_fcmp_ole32x4((uint128_t)this->f0x10_32, v4) & v_fcmp_ole32x4(v4, (uint128_t)this->f0x14_32));
     return (v2 & 0xffffffffffffff00) | ((uint8_t)v2 & 1);

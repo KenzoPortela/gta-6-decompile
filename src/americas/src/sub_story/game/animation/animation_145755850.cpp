@@ -13,16 +13,16 @@ void sub_145755850(struct s_144efb860_0 *a1)
     struct s_145755850_33 *v1;
     uint8_t local_40[44];
 
-    v1 = *(ptr_u *)(sub_144f62e80(a1) + 48);
+    v1 = ((struct s_145755850_33 *)(*(ptr_u *)(sub_144f62e80(a1) + 48)));
     if (v1->f0xca_16 != 0) {
         ((struct class_1465e2540 *)((struct class_1465e2540 *)local_40))->ctor();
-        sub_144365580(local_40, v1->f0xc8_32);
+        sub_144365580(((struct class_1465e25e0 *)(local_40)), v1->f0xc8_32);
         sub_1443653b0(*(uint32_u *)&local_40[40], 10.0f);
         ((struct class_1465e2540 *)((struct class_1465e2540 *)local_40))->dtor();
     }
     if (v1->f0xce_16 != 0) {
         ((struct class_1465e2540 *)((struct class_1465e2540 *)local_40))->ctor();
-        sub_144365580(local_40, v1->f0xcc_32);
+        sub_144365580(((struct class_1465e25e0 *)(local_40)), v1->f0xcc_32);
         sub_1443653b0(*(uint32_u *)&local_40[40], 10.0f);
         ((struct class_1465e2540 *)((struct class_1465e2540 *)local_40))->dtor();
     }

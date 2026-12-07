@@ -102,7 +102,7 @@ void sub_143bfc640(struct s_143bfc640_0 *a1)
     *(uint128_t *)&local_110[88] = *(uint128_t *)(v1 + 80);
     *(uint8_t *)&local_110[104] = 0;
     *(uint8_t *)&local_110[36] = 1;
-    sub_144dd13d0(*(uint64_u *)(sub_1450bb780(*(uint32_u *)(v1 + 156)) + 8),   &v26);
+    ((struct s_144dd13d0_16 * (*)(FD_ANYARGS))sub_144dd13d0)(*(uint64_u *)(sub_1450bb780(*(uint32_u *)(v1 + 156)) + 8),   &v26);
     v27 = (void *)(*(uint64_u *)&g_14a95dee0 + 0x20ba0);
     *(float_u *)&local_110[40] = f32_fma(as_f32((uint32_t)v26), 10.0f, 10.0f);
     *(uint8_t *)&local_110[105] = 1;

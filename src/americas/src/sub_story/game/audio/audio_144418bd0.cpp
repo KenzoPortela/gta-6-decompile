@@ -37,7 +37,7 @@ int8_t class_14660aa90::vf4(struct s_14004dc20_0 *a2)
     v6 = (uint64_t)v4 - 1;
     v7 = 0;
     for (;;) {
-        v8 = v3 == *(uint32_u *)(v5 + (v7 << 2));
+        v8 = v3 == *(uint32_u *)(((char *)(v5)) + (v7 << 2));
         v2 = (struct s_144418bd0_33 *)(((uint64_t)v2 & 0xffffffffffffff00) | (uint8_t)v8);
         if (v8) {
             return (uint64_t)v2;

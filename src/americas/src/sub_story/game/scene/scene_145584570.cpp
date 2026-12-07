@@ -19,7 +19,7 @@ uint64_t class_14651c380::vf96()
         if (v2 != NULL) {
             v2 = (struct s_145584570_32 *)sub_1450bb780(v2->f0x9c_32);
             if (v2 != NULL) {
-                return sub_1402507b0(v2, this);
+                return sub_1402507b0(((struct s_140045f20_0 *)(v2)), ((struct class_14651ccc0 *)(this)));
             }
         }
     }

@@ -40,7 +40,7 @@ void sub_143c63920(void)
         return;
     }
     sub_143c63960(v1);
-    sub_144d9c130(v1, 136); return;
+    ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 136); return;
 }
 
 void sub_143c63960(struct s_143c63980_0 *a1)

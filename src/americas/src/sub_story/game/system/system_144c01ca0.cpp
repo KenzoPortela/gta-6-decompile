@@ -39,7 +39,7 @@ void *sub_144c01cf0(struct s_144c01cf0_0 *a1)
             v3 = (struct s_144c01cf0_33 *)local_10;
         }
     }
-    sub_144c01ca0(v3->f0x10_64, v1->f0x8_32, v1->f0x10_32, v1->f0x18_64);
+    sub_144c01ca0(v3->f0x10_64, v1->f0x8_32, v1->f0x10_32, ((void *)(v1->f0x18_64)));
     v6 = (void *)a1->f0x8_64;
     *(uint64_u *)v6 = 0;
     return v6;

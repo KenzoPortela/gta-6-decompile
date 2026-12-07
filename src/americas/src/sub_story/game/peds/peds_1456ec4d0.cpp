@@ -6,5 +6,5 @@
 
 uint64_t class_1466c2770::vf141()
 {
-    return sub_14546c910(this, (uint32_t)this->f0x298_8 ^ 3);
+    return sub_14546c910(((struct class_1463ca1c0 *)(this)), (uint32_t)this->f0x298_8 ^ 3);
 }

@@ -360,7 +360,7 @@ L_b2:
             v16 = *(ptr_u *)(v12 + v15);
             if (v16 != NULL) {
                 sub_143303480(v16);
-                sub_144d9c130(v16, 40);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v16, 40);
             }
             v15 = v15 + 8;
         } while (v14 != v15);
@@ -380,7 +380,7 @@ L_b2:
             v21 = *(ptr_u *)(v17 + v20);
             if (v21 != NULL) {
                 sub_143303550(v21);
-                sub_144d9c130(v21, 48);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v21, 48);
             }
             v20 = v20 + 8;
         } while (v19 != v20);

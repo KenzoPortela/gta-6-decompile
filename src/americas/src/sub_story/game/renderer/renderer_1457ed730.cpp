@@ -12,10 +12,10 @@ void class_1463df640::dtor()
         v22, v23, v24;
     uint16_t v13;
 
-    this->vt = (void *)&g_1463df640;
+    this->vt = ((struct class_1463df640_vtbl *)((void *)&g_1463df640));
     v1 = this->f0x308_64;
     if (v1 != 0) {
-        sub_144d9c130(v1, 12);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 12);
     }
     if (this->f0x3ea_16 != 0) {
         v2 = this->f0x3e0_64;
@@ -85,7 +85,7 @@ void class_1463df640::dtor()
     }
     v13 = this->f0x26a_16;
     if (v13 != 0) {
-        sub_1432e5c30(this->f0x260_64, v13);
+        sub_1432e5c30(((void *)(this->f0x260_64)), v13);
     }
     this->f0x24c_32 = 0;
     v14 = this->f0x250_64;
@@ -159,6 +159,6 @@ void class_1463df640::dtor()
     }
     this->f0x40_32 = 0;
     this->f0x48_64 = 0;
-    sub_144fb0750(this->f0x28_64);
-    sub_144fb0750(this->f0x8_64); return;
+    sub_144fb0750(((void *)(this->f0x28_64)));
+    sub_144fb0750(((void *)(this->f0x8_64))); return;
 }

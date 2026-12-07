@@ -74,7 +74,7 @@ void sub_14498ee40(struct s_14498ee40_0 *a1, struct s_140b74770_0 *a2, uint64_t 
         v5 = v_fadd32x4(v_shuffle32x4(v4, v4, 0, 2, 4, 6), v_shuffle32x4(v4, v4, 1, 3, 5, 7));
         v6 = rsqrtps(v5);
         local_c8 = v_fmuladd32x4(v_fmuladd32x4(v_fmuladd32x4(v_fmul32x4(v_fmul32x4(v6, v6), v5), u128(0xbf000000bf000000, 0xbf000000bf000000), u128(0x3f0000003f000000, 0x3f0000003f000000)), v6, v6), v_fadd32x4(v2, v2), *(uint128_u *)local_b8);
-        sub_140e789c0(a2, &local_c8, &local_11c, (a4 & 0xffffffffffffff00) | 1, 0, 1,   &v7);
+        ((uint64_t (*)(FD_ANYARGS))sub_140e789c0)(a2, &local_c8, &local_11c, (a4 & 0xffffffffffffff00) | 1, 0, 1,   &v7);
         sub_14096c770(local_b8, a1->f0xa8_64, a1->f0x120_32, 0, 0);
         v8 = *(uint128_t *)&local_b8[48];
         *(uint32_u *)&local_b8[16] = 1;

@@ -100,7 +100,7 @@ void sub_1453f3d10(struct s_1453f3d10_0 *a1, void *a2, void *a3)
         v34 = *(uint32_u *)(v1 + ((int64_t)(int32_t)(v32 + v31) << 2));
         v35 = v13 - (float)v17;
         v36 = (float)(int32_t)((v34 >> 16) & 0xff) * 0.003921569f;
-        if ((uint8_t)sub_14027aaa0(__noarg)   == 0) {
+        if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_14027aaa0)(__noarg)   == 0) {
             v37 = v28 * v29;
             v38 = *(uint64_u *)local_3c8;
             v39 = v30 + v38;

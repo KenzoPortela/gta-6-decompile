@@ -57,7 +57,7 @@ L_b4:
     v14 = (uint64_t)v12 << 4;
     v15 = 0;
     for (;;) {
-        v16 = *(ptr_u *)(v13 + v15 + 8);
+        v16 = *(ptr_u *)(((char *)(v13)) + v15 + 8);
         if (v16 != NULL) {
             if (((uint32_t (*)(FD_ANYARGS))VCALL(v16, 2))(v16)   == 1) {
                 VCALL(v16, 8)(v16);

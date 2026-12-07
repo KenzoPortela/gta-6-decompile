@@ -17,15 +17,15 @@ struct class_146670eb0 *class_146670eb0::ctor()
     uint64_t v1, v2;
 
     ((struct class_1463fa7c0 *)((struct class_1463fa7c0 *)this))->ctor();
-    this->vt = (void *)&g_146670eb0;
+    this->vt = ((struct class_146670eb0_vtbl *)((void *)&g_146670eb0));
     this->f0x118_32 = 0;
-    *(uint128_u *)((void *)this + 256) = 0;
+    *(uint128_u *)(((char *)((void *)this)) + 256) = 0;
     this->f0x110_8 = 0;
-    *(uint128_u *)((void *)this + 288) = 0;
+    *(uint128_u *)(((char *)((void *)this)) + 288) = 0;
     this->f0x130_8 = 0;
-    *(uint128_u *)((void *)this + 312) = 0;
+    *(uint128_u *)(((char *)((void *)this)) + 312) = 0;
     this->f0x148_32 = 0;
-    *(uint128_u *)((void *)this + 336) = 0;
+    *(uint128_u *)(((char *)((void *)this)) + 336) = 0;
     this->f0x160_32 = 0;
     ((struct class_1461bf888 *)((struct class_1461bf888 *)((uint64_t)this + 360)))->ctor_5();
     this->f0xd0_32 = (this->f0xd0_32 & 0xfffff800) | 0x4f;
@@ -48,7 +48,7 @@ struct class_146670eb0 *class_146670eb0::vf4()
     struct class_146670eb0 *v10;
     uint8_t v11;
 
-    v1 = *(ptr_u *)&g_14ab56668;
+    v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_14ab56668));
     v2 = v1->f0x20_64;
     for (;;) {
         if ((uint32_t)v2 == 0x1fffe) break;
@@ -62,23 +62,23 @@ struct class_146670eb0 *class_146670eb0::vf4()
             *(uint32_u *)v8 = *(uint32_u *)v8 | v1->f0x30_32;
             v9 = (void *)v1->f0x0_64;
             if (v9 == NULL) break;
-            v10 = v9 + v1->f0x8_32 * (uint32_t)v2;
+            v10 = ((struct class_146670eb0 *)(((char *)(v9)) + v1->f0x8_32 * (uint32_t)v2));
             if (v1->f0x18_64 != 0) {
                 sub_14004c030(v1, v10);
             }
             ((struct class_146670eb0 *)(v10))->ctor();
             v11 = this->f0x130_8;
-            v12 = (void *)v10 + 304;
+            v12 = ((char *)((void *)v10)) + 304;
             if (v11 != *(uint8_t *)v12) {
                 *(uint8_t *)v12 = v11;
             }
             v13 = this->f0x148_32;
-            v14 = (void *)v10 + 328;
+            v14 = ((char *)((void *)v10)) + 328;
             if (v13 != *(uint32_u *)v14) {
                 *(uint32_u *)v14 = v13;
             }
             v15 = this->f0x160_32;
-            v16 = (void *)v10 + 352;
+            v16 = ((char *)((void *)v10)) + 352;
             if (v15 != *(uint32_u *)v16) {
                 *(uint32_u *)v16 = v15;
             }

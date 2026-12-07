@@ -26,7 +26,7 @@ void sub_145425620(void)
         if (*(uint8_t *)v3 == (uint8_t)v2) goto continue_b3;
         *(uint8_t *)v3 = v2;
         if ((uint8_t)sub_1456e0840((uint32_t)v1) != 0) {
-            v4 = *(ptr_u *)&g_149df7870;
+            v4 = ((struct class_1462b0640 *)(*(ptr_u *)&g_149df7870));
             v5 = local_71;
             ((struct class_1466c7160 *)((struct class_1466c7160 *)local_70))->ctor((uint64_t)((uint8_t)v2));
             *(uint64_u *)&local_70[20] = 0xbf80000000000000;

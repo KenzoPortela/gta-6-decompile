@@ -232,7 +232,7 @@ uint64_t sub_144e4f7f0(void *a1, uint32_t a2, uint64_t a3, uint64_t a4, uint64_t
                         if ((uint8_t)v48 == 0) {
                             v49 = 0x3f800000;
                         } else {
-                            sub_1435a5c50(  &v49);
+                            ((void (*)(FD_ANYARGS))sub_1435a5c50)(  &v49);
                             v45 = 0x4040000000000000;
                         }
                         v50 = local_2b220;
@@ -730,8 +730,8 @@ float sub_144e50940(struct s_144e50940_0 *a1, struct s_144e50940_1 *a2, uint32_t
     }
     __unknown("unlifted vcvtph2ps",   v26,   &v27);
     local_b8 = v27;
-    sub_144e50d50(local_88, &local_b8, 0);
-    sub_144e50c60(v3, v13 * v1 * *(float_u *)(a1->f0x10_64 + v14), 0);
+    ((void (*)(FD_ANYARGS))sub_144e50d50)(local_88, &local_b8, 0);
+    ((void (*)(FD_ANYARGS))sub_144e50c60)(v3, v13 * v1 * *(float_u *)(a1->f0x10_64 + v14), 0);
     local_c8 = v25;
     sub_144e50cc0(v3, &local_c8, local_88);
     v28 = v3->f0x84_32;

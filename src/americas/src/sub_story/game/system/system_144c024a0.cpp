@@ -15,7 +15,7 @@ void sub_144c024a0(uint64_t a1, void *a2, uint32_t a3)
     if ((uint8_t)sub_144da3550(*(uint64_u *)&local_30[8]) == 0) {
         *(uint32_u *)a2 = 0;
     } else {
-        sub_14315b220(local_30, a2, a3);
+        sub_14315b220(((struct class_1463cdd30 *)(local_30)), a2, a3);
     }
     return;
 }

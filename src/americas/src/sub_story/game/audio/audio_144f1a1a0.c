@@ -231,18 +231,18 @@ L_b26:
     }
     v25 = v4 & v5;
     sub_144f1a7f0(&local_94, 0);
-    sub_144db33a0(v23, local_94,   &v26);
-    sub_144f1a840(0, v25,   &v27);
+    ((void (*)(FD_ANYARGS))sub_144db33a0)(v23, local_94,   &v26);
+    ((void (*)(FD_ANYARGS))sub_144f1a840)(0, v25,   &v27);
     v28 = as_f32((uint32_t)v27) * as_f32((uint32_t)v26);
     v29 = insert128(v27, as_u32(v28), 0, 32);
     if (v28 != 0.0f) {
         sub_144f1a7f0(&local_94, 0);
-        sub_144db33a0(v24, local_94,   &v30);
-        sub_144f1a8a0(0, v25,   &v31);
+        ((void (*)(FD_ANYARGS))sub_144db33a0)(v24, local_94,   &v30);
+        ((void (*)(FD_ANYARGS))sub_144f1a8a0)(0, v25,   &v31);
         v32 = as_f32((uint32_t)v31) * as_f32((uint32_t)v30);
         v33 = f32_min_x86(v28, as_f32((uint32_t)v_select32x4(insert128(v31, (uint32_t)-(int32_t)(v32 != 0.0f), 0, 32), insert128(v27, as_u32(v28 * *(float_u *)&g_14abbef4c / v32), 0, 32), u128(0x3f8000003f800000, 0x3f8000003f800000))) + a1->f0x2d8_f32);
         a1->f0x2d8_f32 = v33;
-        sub_144f1aa10(v33 / v28 - v28 + 1.0f, v29,   &v34);
+        ((void (*)(FD_ANYARGS))sub_144f1aa10)(v33 / v28 - v28 + 1.0f, v29,   &v34);
         v35 = f32_min_x86(as_f32((uint32_t)v34), v28);
     } else {
         a1->f0x2d8_32 = 0;
@@ -250,18 +250,18 @@ L_b26:
     }
     a1->f0x2fc_f32 = v35;
     sub_144f1a7f0(&local_94, 1);
-    sub_144db33a0(v23, local_94,   &v36);
-    sub_144f1a840(1, v25,   &v37);
+    ((void (*)(FD_ANYARGS))sub_144db33a0)(v23, local_94,   &v36);
+    ((void (*)(FD_ANYARGS))sub_144f1a840)(1, v25,   &v37);
     v38 = as_f32((uint32_t)v37) * as_f32((uint32_t)v36);
     v39 = insert128(v37, as_u32(v38), 0, 32);
     if (v38 != 0.0f) {
         sub_144f1a7f0(&local_94, 1);
-        sub_144db33a0(v24, local_94,   &v40);
-        sub_144f1a8a0(1, v25,   &v41);
+        ((void (*)(FD_ANYARGS))sub_144db33a0)(v24, local_94,   &v40);
+        ((void (*)(FD_ANYARGS))sub_144f1a8a0)(1, v25,   &v41);
         v42 = as_f32((uint32_t)v41) * as_f32((uint32_t)v40);
         v43 = f32_min_x86(v38, as_f32((uint32_t)v_select32x4(insert128(v41, (uint32_t)-(int32_t)(v42 != 0.0f), 0, 32), insert128(v37, as_u32(v38 * *(float_u *)&g_14abbef4c / v42), 0, 32), u128(0x3f8000003f800000, 0x3f8000003f800000))) + a1->f0x2dc_f32);
         a1->f0x2dc_f32 = v43;
-        sub_144f1aa10(v43 / v38 - v38 + 1.0f, v39,   &v44);
+        ((void (*)(FD_ANYARGS))sub_144f1aa10)(v43 / v38 - v38 + 1.0f, v39,   &v44);
         v45 = f32_min_x86(as_f32((uint32_t)v44), v38);
     } else {
         a1->f0x2dc_32 = 0;
@@ -272,14 +272,14 @@ L_b26:
     v47 = 0;
     do {
         sub_144f1a7f0(&local_94, (uint8_t)v46);
-        sub_144db33a0(v23, local_94,   &v48);
-        sub_144f1a840(v46, v25,   &v49);
+        ((void (*)(FD_ANYARGS))sub_144db33a0)(v23, local_94,   &v48);
+        ((void (*)(FD_ANYARGS))sub_144f1a840)(v46, v25,   &v49);
         v50 = as_f32((uint32_t)v49) * as_f32((uint32_t)v48);
         v51 = insert128(v49, as_u32(v50), 0, 32);
         if (v50 != 0.0f) {
             sub_144f1a7f0(&local_94, (uint8_t)v46);
-            sub_144db33a0(v24, local_94,   &v52);
-            sub_144f1a8a0(v46, v25,   &v53);
+            ((void (*)(FD_ANYARGS))sub_144db33a0)(v24, local_94,   &v52);
+            ((void (*)(FD_ANYARGS))sub_144f1a8a0)(v46, v25,   &v53);
             v54 = as_f32((uint32_t)v53) * as_f32((uint32_t)v52);
             if (f32_lessgreater(v54, 0.0f)) {
                 v55 = v50 * *(float_u *)&g_14abbef4c / v54;
@@ -291,7 +291,7 @@ L_b26:
             v56 = (uint64_t)a1 + (v47 << 2) + 736;
             v57 = f32_min_x86(v50, v55 + *(float_u *)v56);
             *(float_u *)v56 = v57;
-            sub_144f1a810(1.0f + (v57 / v50 - v50), v51,   &v58);
+            ((void (*)(FD_ANYARGS))sub_144f1a810)(1.0f + (v57 / v50 - v50), v51,   &v58);
             v59 = f32_min_x86(as_f32((uint32_t)v58), v50);
         } else {
             *(uint32_u *)((void *)a1 + (v47 << 2) + 736) = 0;
@@ -391,7 +391,7 @@ void *sub_144f1a9b0(void *a1, uint32_t a2)
 
 uint64_t sub_144f1a9d0(void *a1, uint32_t a2)
 {
-    return sub_144ea3f00(a1, sub_144dd3550(sub_144ddb100(5), a2, 26));
+    return ((uint64_t (*)(FD_ANYARGS))sub_144ea3f00)(a1, sub_144dd3550(sub_144ddb100(5), a2, 26));
 }
 
 void sub_144f1aa10(float a1, uint128_t a2)

@@ -15,7 +15,7 @@ void class_1465b5218::vf1()
         v2 = (void *)self->f0x10_64;
         if (v2 != NULL) {
             self->vt->vf0_deleting_dtor(self, 0);
-            sub_140093420(v2, self); return;
+            sub_140093420(v2, ((uint64_t)(self))); return;
         }
     }
     return;

@@ -23,7 +23,7 @@ uint64_t sub_1458f1c30(void *a1, uint64_t a2, uint32_t a3, struct class_14652909
         a4 = (struct class_146529090 *)sub_141c09800();
         ((struct class_146529090 *)(a4))->ctor();
     }
-    v1 = *(ptr_u *)&g_1499aafb0;
+    v1 = ((struct s_14001b020_1 *)(*(ptr_u *)&g_1499aafb0));
     *(uint16_u *)(*(uint64_u *)&g_14abbe030 + ((uint64_t)((a3 & 0x1ffff) * *(uint32_u *)&g_14abbe024 + 23) << 1)) = ((uint64_t)a4 - v1->f0x0_64) / v1->f0x8_32;
     VCALL(a1, 4)(a1, a2, a4);
     return (uint64_t)a4;
@@ -31,8 +31,8 @@ uint64_t sub_1458f1c30(void *a1, uint64_t a2, uint32_t a3, struct class_14652909
 
 struct class_146529090 *class_146529090::ctor()
 {
-    *(uint128_u *)((void *)this + 8) = 0;
-    this->vt = (void *)&g_146529090;
+    *(uint128_u *)(((char *)((void *)this)) + 8) = 0;
+    this->vt = ((struct class_146529090_vtbl *)((void *)&g_146529090));
     this->f0x20_64 = 16;
     this->f0x330_64 = 16;
     this->f0x540_64 = 16;

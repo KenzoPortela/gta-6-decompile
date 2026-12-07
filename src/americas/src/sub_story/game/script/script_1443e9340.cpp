@@ -46,7 +46,7 @@ int8_t class_1465ff3f0::vf4(struct s_14004dc20_0 *a2)
             v4 = sub_142b23220(v3, v1, 0, &local_52);
             v5 = (void *)this->f0x18_64;
             v6 = this->f0x20_16;
-            v7 = v5 + v6;
+            v7 = ((char *)(v5)) + v6;
             if (v6 == 0) {
                 return (uint8_t)v4 | (v5 != v7);
             }
@@ -56,7 +56,7 @@ int8_t class_1465ff3f0::vf4(struct s_14004dc20_0 *a2)
                 if (*(uint8_t *)v5 == v8) {
                     return (uint8_t)v4 | (v5 != v7);
                 }
-                v5 = v5 + 1;
+                v5 = ((char *)(v5)) + 1;
                 v9 = v9 - 1;
             } while (v9 != 0);
             v5 = v7;

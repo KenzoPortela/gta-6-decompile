@@ -28,12 +28,12 @@ int32_t class_1466d16a0::sub_144ecb110()
         v6 = self->f0x29728_64;
         v7 = *(uint32_u *)(v3 + 4);
         v8 = *(ptr_u *)(*(uint64_u *)(v4->f0x0_64 + 56) + ((uint64_t)(uint32_t)v7 << 3));
-        v9 = (void *)v4 + (int64_t)v7 * 12 + 8;
+        v9 = ((char *)((void *)v4)) + (int64_t)v7 * 12 + 8;
         v10 = *(uint64_u *)(*(uint64_u *)v8 + 40);
         if (v10 != (uint64_t)class_1466d1590__vf5) {
             ((fn_t)v10)(v8, v4, v9, v6, v5);
         } else {
-            class_1466d1590__vf5((struct class_1466d1590 *)__noarg, v4, v9, v6, v5);
+            class_1466d1590__vf5(((uint64_t)((struct class_1466d1590 *)__noarg)), ((struct s_144988ef0_0 *)(v4)), v9, v6, v5);
         }
     continue_b5:
         v11 = atomic_add32((uint64_t)&self->f0x29774_32, 1);

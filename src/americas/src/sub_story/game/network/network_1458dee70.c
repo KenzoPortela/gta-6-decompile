@@ -38,7 +38,7 @@ void sub_1458dee70(struct s_1458dee70_0 *a1, struct s_1458dee70_1 *a2, uint8_t a
         v2 = 1;
     } else {
         v3 = sub_1450e52e0(v1 + 16, 28);
-        v4 = sub_144dc06c0((uint32_t)v3, 28);
+        v4 = ((int32_t (*)(FD_ANYARGS))sub_144dc06c0)((uint32_t)v3, 28);
         v2 = (uint32_t)v4 > *(uint32_u *)&g_14a94b104;
     }
     v5 = a2 == NULL;

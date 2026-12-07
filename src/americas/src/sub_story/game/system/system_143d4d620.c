@@ -84,7 +84,7 @@ int32_t sub_143d4d620(struct s_143d4d620_0 *a1)
             v7 = *(ptr_u *)(v6 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3));
             v8 = *(uint16_u *)(*(uint64_u *)v6 + 5026);
             if (v7->f0x8_8 == 0) {
-                sub_1455db994(  &v7);
+                ((void (*)(FD_ANYARGS))sub_1455db994)(  &v7);
             }
         } else {
             v7 = *(ptr_u *)*(uint64_t __seg_gs *)0x58;

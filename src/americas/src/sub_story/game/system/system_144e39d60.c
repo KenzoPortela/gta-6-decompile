@@ -54,7 +54,7 @@ void *sub_144e39d60(struct s_144e39d60_0 *a1, struct s_144e39d60_1 *a2, void *a3
 
 void sub_144e39e60(struct s_144e39e60_0 *a1, struct s_144e39e60_1 *a2)
 {
-    sub_140035d60((void *)a1 + 0x12780, a2->f0x50_64);
+    ((void (*)(FD_ANYARGS))sub_140035d60)((void *)a1 + 0x12780, a2->f0x50_64);
     if (a2->f0x48_8 != 2) {
         return;
     }

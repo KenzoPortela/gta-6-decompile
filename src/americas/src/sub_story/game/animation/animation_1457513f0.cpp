@@ -17,7 +17,7 @@ uint64_t class_1463d8f90::vf3()
     if (v1 != NULL) {
         local_10 = (uint64_t)v1 + 32;
         local_14 = v1->f0x28_32;
-        v1 = (struct s_1457513f0_32 *)sub_141321100((void *)this + 24, &local_14, &local_10);
+        v1 = (struct s_1457513f0_32 *)sub_141321100(((struct s_1400fb5b0_0 *)(((char *)((void *)this)) + 24)), &local_14, &local_10);
     }
     return (uint64_t)v1;
 }

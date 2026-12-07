@@ -23,12 +23,12 @@ void sub_1440f5970(struct s_1440f5970_0 *a1, struct s_144ef3fe0_0 *a2)
         }
     }
     if (!v2) {
-        v3 = *(ptr_u *)&g_14ab7f658;
+        v3 = ((struct class_1462b03e0 *)(*(ptr_u *)&g_14ab7f658));
         ((struct class_146252040 *)((struct class_146252040 *)local_d8))->ctor(a2, *(uint32_u *)&g_14abbef40);
         v3->vt->vf1(v3, local_d8, 0);
         ((struct class_146209880 *)((struct class_146209880 *)local_d8))->dtor();
     }
-    sub_1450bc1b0((void *)a1 + 1240, a2);
-    sub_1450bc1b0((void *)a1 + 3944, a2);
+    sub_1450bc1b0(((struct s_140030be0_0 *)(((char *)((void *)a1)) + 1240)), a2);
+    sub_1450bc1b0(((struct s_140030be0_0 *)(((char *)((void *)a1)) + 3944)), a2);
     return;
 }

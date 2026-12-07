@@ -1612,7 +1612,7 @@ int8_t sub_144eb3860(struct s_144eb3860_0 *a1)
     v1 = a1->f0x30_8;
     v2 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)v1 << 3));
     v3 = (uint32_t)(((uint64_t)a1 - v2->f0x0_64) / v2->f0x8_32) & 0x1ffff;
-    return sub_144eb3970((((uint32_t)v1 & 0x1f) << 17) | v3 | ((*(uint32_u *)(v2->f0x28_64 + ((uint64_t)v3 << 2)) << 5) & 0xffc00000), 0);
+    return ((int8_t (*)(FD_ANYARGS))sub_144eb3970)((((uint32_t)v1 & 0x1f) << 17) | v3 | ((*(uint32_u *)(v2->f0x28_64 + ((uint64_t)v3 << 2)) << 5) & 0xffc00000), 0);
 }
 
 int32_t sub_144eb38b0(struct s_144eb38b0_0 *a1, void *a2)
@@ -1920,7 +1920,7 @@ void sub_144eb3f70(void *a1, struct s_144eb3f70_1 *a2, uint8_t a3)
     v2 = *(uint128_t *)((void *)a2 + 80);
     v3 = *(uint32_u *)(((uint32_t)v1 << 4) + a2->f0x20_64 + 52);
     local_48 = *(uint128_t *)((void *)a2 + 112);
-    sub_144dc3790(&local_48, &local_38, v1);
+    ((uint128_t (*)(FD_ANYARGS))sub_144dc3790)(&local_48, &local_38, v1);
     *(uint128_t *)a1 = v_fmuladd32x4(v_shuffle32x4(v3, v3, 0, 0, 0, 0), v2, local_38);
     return;
 }
@@ -2641,10 +2641,10 @@ L_b11:
                 } else {
                     v102 = (struct s_144dc76b0_0 *)v101->f0x780_64;
                 }
-                sub_144dc76b0(v102, (uint128_t)*(uint32_u *)local_7c ^ u128(0x8000000080000000, 0x8000000080000000), __noarg, __noarg,   &v103);
+                ((uint64_t (*)(FD_ANYARGS))sub_144dc76b0)(v102, (uint128_t)*(uint32_u *)local_7c ^ u128(0x8000000080000000, 0x8000000080000000), __noarg, __noarg,   &v103);
                 v104 = f32_to_i32_trunc(as_f32((uint32_t)v103));
                 if ((uint8_t)sub_144eb6bb0(v19, *(uint64_u *)&local_94[4] + ((int64_t)v104 << 3), *(uint64_u *)&local_7c[20], 0) != 0) {
-                    if ((uint8_t)sub_14006a8a0(*(uint64_u *)&local_94[4], v19, (uint32_t)v104, 0)   == 0) {
+                    if ((uint8_t)((int32_t (*)(FD_ANYARGS))sub_14006a8a0)(*(uint64_u *)&local_94[4], v19, (uint32_t)v104, 0)   == 0) {
                         if ((uint8_t)sub_14006a150(v99->f0x0_64, *(uint64_u *)&local_94[12]) != 0) {
                             return 16;
                         }

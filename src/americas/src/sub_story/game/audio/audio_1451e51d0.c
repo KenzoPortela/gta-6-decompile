@@ -608,7 +608,7 @@ uint64_t sub_1451e5cc0(struct s_144dd2e20_1 *a1, struct s_1451e5cc0_1 *a2, struc
             v3 = (rbp & 0xffffffffffffff00) | a2->f0x10_8;
             v13 = (r12 & 0xffffffffffffff00) | a3->f0x4d6_8;
             sub_144dd3330(a2->f0x18_32, &local_160);
-            sub_144dd2ec0(local_160, v13, (uint32_t)v3, local_158, v11,   &v12);
+            ((uint64_t (*)(FD_ANYARGS))sub_144dd2ec0)(local_160, v13, (uint32_t)v3, local_158, v11,   &v12);
         }
         *(uint64_u *)local_f8 = 0x3f800000;
         *(uint64_u *)&local_f8[8] = 0;

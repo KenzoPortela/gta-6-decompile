@@ -36,7 +36,7 @@ int32_t sub_143c33a70(struct s_143c33a70_0 *a1, struct s_140493a30_0 *a2, uint8_
     v2 = v_fsub32x4(*(uint128_t *)((void *)v1 + 0x2ad0), local_48);
     v3 = v_shuffle32x4(v_fmul32x4(v2, v2), 0, 0, 1, 2, 7);
     v4 = v_fadd32x4(v_shuffle32x4(v3, v3, 0, 2, 4, 6), v_shuffle32x4(v3, v3, 1, 3, 5, 7));
-    sub_140c22eb0(v1,   &v5);
+    ((uint64_t (*)(FD_ANYARGS))sub_140c22eb0)(v1,   &v5);
     if (!(as_f32((uint32_t)v5) * as_f32((uint32_t)v5) > as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v4, v4, 0, 2, 4, 6), v_shuffle32x4(v4, v4, 1, 3, 5, 7))))) {
         return 0;
     }

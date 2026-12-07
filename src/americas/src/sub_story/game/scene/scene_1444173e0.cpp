@@ -11,11 +11,11 @@ int8_t class_14660b870::vf4(struct s_14004dc20_0 *a2)
     uint64_t v1, v3;
     uint8_t v2;
 
-    v1 = sub_144e6ea00(a2, this->f0x10_32);
+    v1 = ((uint64_t)(sub_144e6ea00(a2, this->f0x10_32)));
     if (v1 == 0) {
         v2 = 0;
     } else {
-        v3 = sub_1409548d0(v1);
+        v3 = sub_1409548d0(((void *)(v1)));
         if ((uint32_t)v3 == 2) {
             v2 = 1;
         } else {

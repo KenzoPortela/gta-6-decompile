@@ -9,7 +9,7 @@
 struct class_1465a2de0 *class_1465a2de0::ctor()
 {
     ((struct class_1465a28e0 *)((struct class_1465a28e0 *)this))->ctor(19);
-    this->vt = (void *)&g_1465a2de0;
+    this->vt = ((struct class_1465a2de0_vtbl *)((void *)&g_1465a2de0));
     this->f0x18_32 = 0;
     return this;
 }
@@ -20,8 +20,8 @@ struct class_1465a2de0 *class_1465a2de0::vf0()
 
     v1 = (struct class_1465a2de0 *)sub_144097c70();
     if (v1 != NULL) {
-        ((struct class_1465a28e0 *)((struct class_1465a28e0 *)v1))->ctor_2(this);
-        v1->vt = (void *)&g_1465a2de0;
+        ((struct class_1465a28e0 *)((struct class_1465a28e0 *)v1))->ctor_2(((struct class_1465a2bb0 *)(this)));
+        v1->vt = ((struct class_1465a2de0_vtbl *)((void *)&g_1465a2de0));
         v1->f0x18_64 = this->f0x18_64;
     }
     return v1;

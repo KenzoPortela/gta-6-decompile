@@ -20,7 +20,7 @@ struct class_1465eadb0 *class_1465eadb0::vf3()
     if (v1 == NULL) {
         return v1;
     }
-    v1->vt = (void *)&g_1465eadb0;
+    v1->vt = ((struct class_1465eadb0_vtbl *)((void *)&g_1465eadb0));
     v1->f0x8_64 = 0;
     v1->f0x10_32 = 0;
     v2 = this->f0x10_16;
@@ -42,9 +42,9 @@ struct class_1465eadb0 *class_1465eadb0::vf3()
         if (*(uint64_u *)v5 == 0) {
             *(uint32_u *)v6 = 0;
         }
-        sub_140553550(v6 + 16);
+        sub_140553550(((char *)(v6)) + 16);
     continue_b9:
-        v6 = v6 + 128;
+        v6 = ((char *)(v6)) + 128;
         v7 = v7 - 128;
     } while (v7 != 0);
     v1->f0x8_64 = (uint64_t)v4;
@@ -52,16 +52,16 @@ struct class_1465eadb0 *class_1465eadb0::vf3()
     v9 = v3 + (uint64_t)v8;
     v10 = 0;
     do {
-        v11 = v8 + v10;
-        v12 = v4 + v10;
+        v11 = ((char *)(v8)) + v10;
+        v12 = ((char *)(v4)) + v10;
         *(uint32_u *)v12 = *(uint32_u *)v11;
-        v13 = *(v256_u *)(v11 + 16);
-        v14 = *(v256_u *)(v11 + 48);
-        v15 = *(v256_u *)(v11 + 96);
-        *(v256_u *)(v12 + 80) = *(v256_u *)(v11 + 80);
-        *(v256_u *)(v12 + 16) = v13;
-        *(v256_u *)(v12 + 48) = v14;
-        *(v256_u *)(v12 + 96) = v15;
+        v13 = *(v256_u *)(((char *)(v11)) + 16);
+        v14 = *(v256_u *)(((char *)(v11)) + 48);
+        v15 = *(v256_u *)(((char *)(v11)) + 96);
+        *(v256_u *)(((char *)(v12)) + 80) = *(v256_u *)(((char *)(v11)) + 80);
+        *(v256_u *)(((char *)(v12)) + 16) = v13;
+        *(v256_u *)(((char *)(v12)) + 48) = v14;
+        *(v256_u *)(((char *)(v12)) + 96) = v15;
         v10 = v10 + 128;
     } while ((uint64_t)v11 + 128 != v9);
     return v1;

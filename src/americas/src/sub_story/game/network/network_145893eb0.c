@@ -38,7 +38,7 @@ void sub_145893eb0(void)
                     v10 = *(ptr_u *)(v5 + v9);
                     if (v10 != NULL) {
                         sub_1437297a0(v10);
-                        sub_144d9c130(v10, 24);
+                        ((void (*)(FD_ANYARGS))sub_144d9c130)(v10, 24);
                     }
                     v9 = v9 + 8;
                 } while (v8 != v9);

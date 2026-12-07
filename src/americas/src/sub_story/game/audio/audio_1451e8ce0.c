@@ -22,7 +22,7 @@ int32_t sub_1451e8ce0(struct s_1451e8ce0_0 *a1)
     if (v2 != (uint64_t)sub_144e62ef0) {
         v3 = (struct s_144e25cf0_0 *)((fn_t)v2)(v1, sub_144e62ef0);
     } else {
-        v3 = (struct s_144e25cf0_0 *)sub_144e62f00(*(uint64_u *)(v1->f0x3b30_64 + 16), 240);
+        v3 = (struct s_144e25cf0_0 *)((uint64_t (*)(FD_ANYARGS))sub_144e62f00)(*(uint64_u *)(v1->f0x3b30_64 + 16), 240);
     }
     v4 = a1->f0x8_32;
     v5 = (struct s_1451e8ce0_32 *)a1->f0x0_64;

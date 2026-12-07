@@ -27,13 +27,13 @@ struct class_1465b0ac0 *class_1465b0ac0::ctor(struct class_146640840 *a2)
     uint32_t v3, v4;
     uint128_t local_28;
 
-    ((struct class_1465b08e0 *)((struct class_1465b08e0 *)this))->ctor(a2);
-    this->vt = (void *)&g_1465b0ac0;
+    ((struct class_1465b08e0 *)((struct class_1465b08e0 *)this))->ctor(((struct class_1466481a0 *)(a2)));
+    this->vt = ((struct class_1465b0ac0_vtbl *)((void *)&g_1465b0ac0));
     this->f0x50_64 = (uint64_t)a2;
-    v1 = (void *)this + 88;
+    v1 = ((char *)((void *)this)) + 88;
     *(uint128_u *)v1 = 0;
     this->f0x68_32 = 0x3f800000;
-    sub_1407674c0(&local_28, a2->f0x58_64);
+    sub_1407674c0(((struct s_1407674c0_0 *)(&local_28)), ((struct s_140481920_32 *)(a2->f0x58_64)));
     v2 = (struct s_145874d50_32 *)this->f0x60_64;
     if (v2 != NULL) {
         v3 = atomic_add32((uint64_t)&v2->f0x8_32, 0xffffffff);

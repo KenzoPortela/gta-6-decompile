@@ -52,16 +52,16 @@ void sub_1454d6430(void *a1, struct s_1454d6430_1 *a2)
             if (v2->f0x18_64 != 0) {
                 sub_14004c030(v2, v11);
             }
-            sub_1450cb0c0(v11, a1, a2->f0x8_16);
+            sub_1450cb0c0(v11, a1, (*(uint16_u *)((char *)(a2) + 0x8)));
             v12 = *(ptr_u *)&g_14abbf370;
             v13 = v12->f0x0_64;
             v14 = v12->f0x8_32;
             v15 = ((uint64_t)v11 - v13) / v14;
-            v16 = a2->f0x8_16;
+            v16 = (*(uint16_u *)((char *)(a2) + 0x8));
             if (v16 != 0xffff) {
                 *(uint16_u *)((((uint32_t)*(uint8_t *)(v12->f0x28_64 + ((uint32_t)v16 >> 3)) >> ((uint32_t)v16 & 7)) & 1 ? v13 + v14 * v16 : 0) + 8) = v15;
             }
-            a2->f0x8_16 = v15;
+            (*(uint16_u *)((char *)(a2) + 0x8)) = v15;
             sub_144d9dab0(&g_14abbf350); return;
         }
         v3 = v6 ? v3 : v5;

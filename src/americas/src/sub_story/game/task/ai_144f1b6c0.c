@@ -192,7 +192,7 @@ uint64_t sub_144f1b9b0(uint16_t a1)
     if ((uint8_t)sub_144f1ba10(v2, v1->f0x9c_32, a1, 0, 0) == 0) {
         return 0;
     }
-    return sub_144f1ba00(v2, v1->f0x10_64, a1, 0);
+    return ((void * (*)(FD_ANYARGS))sub_144f1ba00)(v2, v1->f0x10_64, a1, 0);
 }
 
 void *sub_144f1ba00(uint32_t a1, void *a2, uint16_t a3)

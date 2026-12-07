@@ -13,9 +13,9 @@ struct class_146712de0 *sub_1456c7c50(uint64_t a1, void *a2)
 {
     struct class_146712de0 *v1;
 
-    v1 = *(ptr_u *)a2;
+    v1 = ((struct class_146712de0 *)(*(ptr_u *)a2));
     ((struct class_1466feb10 *)((struct class_1466feb10 *)v1))->ctor(a1);
-    v1->vt = (void *)&g_146712de0;
+    v1->vt = ((struct class_146712de0_vtbl *)((void *)&g_146712de0));
     v1->f0x108_16 = 0;
     ((struct class_146712d60 *)((struct class_146712d60 *)&v1->f0x110_64))->ctor(a1 + 288);
     v1->f0x110_64 = (uint64_t)&g_146712d10;

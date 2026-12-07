@@ -152,7 +152,7 @@ void sub_145097b00(struct s_145097b00_0 *a1)
     }
     v1 = *(uint64_u *)(a1->f0x0_64 + 112);
     if (v1 == (uint64_t)class_1465eab90__vf14) {
-        class_1465eab90__vf14((struct class_1465eab90 *)a1, rdx, r8, class_1465eab90__vf14); return;
+        ((uint64_t (*)(FD_ANYARGS))class_1465eab90__vf14)((struct class_1465eab90 *)a1, rdx, r8, class_1465eab90__vf14); return;
     }
     ((fn_t)v1)(a1, rdx, r8, class_1465eab90__vf14); return;
 }

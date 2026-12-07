@@ -77,7 +77,7 @@ void sub_145711cf0(struct s_145711cf0_0 *a1, struct s_145711cf0_1 *a2, uint64_t 
     v5 = (void *)v1 + 112;
     local_188 = *(uint128_t *)v5;
     sub_144dc3790(&local_188, local_108);
-    sub_144e75ec0(local_108, 0,   &v6);
+    ((uint64_t (*)(FD_ANYARGS))sub_144e75ec0)(local_108, 0,   &v6);
     v7 = *(float_u *)(v4 + 32);
     if (as_f32((uint32_t)v6) > v7 * v7) {
         return;

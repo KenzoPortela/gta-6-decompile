@@ -20,7 +20,7 @@ void sub_1457c4300(struct s_1457c4300_0 *a1, uint32_t a2)
         *(uint32_u *)v3 = v4 | v1;
     }
     v5 = (struct s_14516b740_0 *)a1->f0x20_64;
-    v6 = sub_141096880(v5, a1->f0x68_32, 1);
+    v6 = ((uint64_t (*)(FD_ANYARGS))sub_141096880)(v5, a1->f0x68_32, 1);
     if (v6 != 0) {
         v7 = v6 + v2 + 480;
         v8 = *(uint32_u *)v7;

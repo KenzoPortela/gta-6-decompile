@@ -12,5 +12,5 @@ uint64_t class_1463cd450::vf2(struct s_1400016d0_33 *a2)
 
 uint64_t sub_1457c57d0(struct class_1463cd450 *a1, struct s_14038c920_1 *a2)
 {
-    return sub_14038c920(a1, a2);
+    return ((uint64_t)(sub_14038c920(((struct class_1463cd390 *)(a1)), a2)));
 }

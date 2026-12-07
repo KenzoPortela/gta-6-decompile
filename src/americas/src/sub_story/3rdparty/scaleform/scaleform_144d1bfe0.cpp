@@ -8,6 +8,6 @@
 struct class_14663e320 *class_14663e320::ctor_5(struct class_14663e220 *a2)
 {
     this->ctor(a2);
-    this->vt = (void *)&g_14663e320;
+    this->vt = ((struct class_14663e320_vtbl *)((void *)&g_14663e320));
     return this;
 }

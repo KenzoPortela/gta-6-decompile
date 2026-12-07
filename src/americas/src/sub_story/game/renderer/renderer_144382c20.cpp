@@ -10,7 +10,7 @@ uint64_t class_1465e67d0::vf7(uint64_t a2)
     uint64_t v2;
 
     v1 = (void *)this->f0x28_64;
-    v2 = sub_144e46d50((void *)this + 48);
+    v2 = ((uint64_t)(sub_144e46d50(((char *)((void *)this)) + 48)));
     VCALL(v1, 19)(v1, a2, *(uint32_u *)v2);
     return a2;
 }

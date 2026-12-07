@@ -31,15 +31,15 @@ int32_t class_146509520::vf17(struct s_145727cc0_1 *a2)
                 VCALL(v4, 9)(v4);
                 goto L_b4;
             }
-            v5 = (void *)a2 + 40;
-            v6 = (void *)a2 + 32;
+            v5 = ((char *)((void *)a2)) + 40;
+            v6 = ((char *)((void *)a2)) + 32;
             v7 = (uint32_t)v3 << 3;
             do {
-                sub_140fcc150(*(uint64_u *)((void *)a2 + v7 + 32), &local_3c);
+                sub_140fcc150(((struct class_146509520 *)(*(uint64_u *)(((char *)((void *)a2)) + v7 + 32))), &local_3c);
                 if (local_3c == 0) goto continue_145727dbb;
-                v8 = v6 + v7;
+                v8 = ((char *)(v6)) + v7;
                 v9 = a2->f0x21_8 - 1;
-                v10 = v5 + ((uint64_t)v9 << 3);
+                v10 = ((char *)(v5)) + ((uint64_t)v9 << 3);
                 if (v10 == v8) {
                     v11 = v9;
                 } else {
@@ -65,6 +65,6 @@ L_b4:
     }
     v15 = a2->f0x21_8;
     a2->f0x21_8 = v15 + 1;
-    *(ptr_u *)((void *)a2 + ((uint64_t)v15 << 3) + 40) = this;
+    *(ptr_u *)(((char *)((void *)a2)) + ((uint64_t)v15 << 3) + 40) = this;
     return 1;
 }

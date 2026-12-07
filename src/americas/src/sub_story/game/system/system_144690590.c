@@ -56,7 +56,7 @@ int32_t sub_144690590(struct s_144690590_0 *a1)
                 rbp = v11;
                 goto continue_b13;
             }
-            v12 = sub_144da10f0(v11, 3);
+            v12 = ((uint64_t (*)(FD_ANYARGS))sub_144da10f0)(v11, 3);
             rbp = ((uint64_t)v11 & 0xffffffffffffff00) | 1;
             if (v12 == 0) {
                 return rbp;
@@ -69,7 +69,7 @@ int32_t sub_144690590(struct s_144690590_0 *a1)
         } while (v5 != 3872);
     }
     v13 = sub_1451e9e50(a1->f0xf8_16, 0.0f, 1.0f, 0x8167800b);
-    sub_140b162f0(v2, 83,   &v14);
+    ((void * (*)(FD_ANYARGS))sub_140b162f0)(v2, 83,   &v14);
     rbp = (rbp & 0xffffffffffffff00) | (uint8_t)(as_f32((uint32_t)v14) > as_f32((uint32_t)v13));
     return rbp;
 }

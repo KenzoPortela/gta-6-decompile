@@ -40,7 +40,7 @@ uint64_t class_1465bc570::vf2()
         v12 = (uint64_t)v10 << 3;
         v13 = 0;
         for (;;) {
-            v14 = *(ptr_u *)(v11 + v13);
+            v14 = *(ptr_u *)(((char *)(v11)) + v13);
             v15 = VCALL(v14, 1)(v14);
             v13 = v13 + 8;
             if (v12 == v13) break;

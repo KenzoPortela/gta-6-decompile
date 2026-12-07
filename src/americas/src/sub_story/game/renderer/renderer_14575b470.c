@@ -57,7 +57,7 @@ void sub_14575b470(struct s_14575b470_0 *a1, uint8_t a2, uint128_t a3, float a4,
         v8 = f32_fma(f32_fma(-(float)(int32_t)((uint32_t)v14 & 0x7fff), v13 * 6.103702e-5f, v13), -40.0f, v8);
     }
     v15 = v8 * v11 * v7->f0x40_f32;
-    sub_140577660(v3->f0x8_64, local_78);
+    ((uint64_t (*)(FD_ANYARGS))sub_140577660)(v3->f0x8_64, local_78);
     v16 = (uint128_t)as_u32(v15 * *(float_u *)&local_78[8]);
     local_88 = v_fmul32x4(v_shuffle32x4(v16, v16, 0, 0, 0, 0), u128(0x3f800000, 0x0));
     sub_1402c95e0(v3, &local_88);

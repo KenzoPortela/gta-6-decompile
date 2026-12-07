@@ -693,7 +693,7 @@ L_b20:
     *(uint64_u *)&local_2d8[48] = v_truncsats32to16x4(v_ftosi_rtz32x4(v_shuffle32x4(v_fround_rdn32x4(v_fmax_x86_32x4(v_fmin_x86_32x4(v_fmul32x4(v_fsub32x4(v83, v84), v85), u128(0x46fffe0046fffe00, 0x46fffe0046fffe00)), u128(0xc7000000c7000000, 0xc7000000c7000000))), v86, 0, 1, 2, 4)));
     v87 = v_ftosi_rtz32x4(v_shuffle32x4(v86, v86, 1, 2, 6, 7));
     *(uint32_u *)&local_2d8[56] = v_shuffle16x8(v87, v87, 0, 2, 2, 3, 4, 5, 6, 7);
-    sub_14476b490(v67->f0x50_64, v67->f0x58_32, local_2d8,   &v88);
+    ((void (*)(FD_ANYARGS))sub_14476b490)(v67->f0x50_64, v67->f0x58_32, local_2d8,   &v88);
     return (uint8_t)((v88 & 0xffffffffffffff00) | local_369) & 1;
 }
 

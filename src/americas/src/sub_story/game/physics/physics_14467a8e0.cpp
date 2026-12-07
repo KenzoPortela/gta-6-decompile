@@ -42,7 +42,7 @@ void class_14665f830::vf95()
     if ((uint8_t)sub_140f980c0(v4, 0x57779727) != 0) {
         v5 = (struct s_1419f9140_0 *)sub_140c7ff90(v1->f0x9c_32);
         if (v5 == NULL) {
-            sub_14052a0c0(*(uint64_u *)&g_14ab56e30, v1, v1->f0xc0_16, 53, 1, 1, 1, 1, 5);
+            sub_14052a0c0(((struct class_1465a8b10 *)(*(uint64_u *)&g_14ab56e30)), v1, v1->f0xc0_16, 53, 1, 1, 1, 1, 5);
             v5 = (struct s_1419f9140_0 *)sub_140c7ff90(v1->f0x9c_32);
             if (v5 == NULL) {
                 return;

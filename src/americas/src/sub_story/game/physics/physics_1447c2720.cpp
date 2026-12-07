@@ -44,7 +44,7 @@ int8_t sub_1447c2720(struct s_1447c2720_0 *a1, void *a2, void *a3, void *a4, uin
     *(uint64_u *)&local_d8[96] = 0;
     *(uint64_u *)&local_d8[104] = 0x3f800000;
     *(uint128_t *)&local_d8[112] = v3;
-    sub_145167580(local_d8, local_1d8);
+    sub_145167580(((struct s_140299470_1 *)(local_d8)), ((struct s_144cfcb20_1 *)(local_1d8)));
     v4 = *(uint8_t *)&local_1d8[136] & 1;
     if (v4 != 0) {
         v5 = (void *)a5;

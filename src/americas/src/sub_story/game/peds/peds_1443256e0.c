@@ -38,7 +38,7 @@ int32_t class_1465d3260__vf4(uint64_t a1, struct s_1443256e0_1 *a2)
     if (v3 != NULL && (v3->f0x58_8 & 0x20) != 0) {
         return 0;
     }
-    sub_144325780(v1,   &v4);
+    ((void (*)(FD_ANYARGS))sub_144325780)(v1,   &v4);
     if (0.0f >= as_f32((uint32_t)v4)) {
         return v2;
     }
@@ -87,7 +87,7 @@ struct class_1465d3200 *sub_144325810(void)
 {
     struct class_1465d3200 *v1;
 
-    v1 = (struct class_1465d3200 *)sub_144d9c160(16, 8);
+    v1 = (struct class_1465d3200 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(16, 8);
     if (v1 != NULL) {
         v1->f0x8_32 = 0xffff0000;
         v1->f0xc_8 = 1;
@@ -138,7 +138,7 @@ struct class_1465d31a0 *sub_1443258e0(void)
 {
     struct class_1465d31a0 *v1;
 
-    v1 = (struct class_1465d31a0 *)sub_144d9c160(16, 8);
+    v1 = (struct class_1465d31a0 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(16, 8);
     if (v1 != NULL) {
         v1->f0x8_32 = 0xffff0000;
         v1->f0xc_8 = 1;
@@ -184,7 +184,7 @@ int32_t class_1465d31a0__vf4(uint64_t a1, struct s_14004dc20_0 *a2)
         if ((v2->f0x58_8 & 0x20) != 0) {
             return v4;
         }
-        sub_144325780(v1,   &v5);
+        ((void (*)(FD_ANYARGS))sub_144325780)(v1,   &v5);
         if (as_f32((uint32_t)v5) > 0.0f) {
             return v4;
         }

@@ -27,7 +27,7 @@ void sub_1457272b0(struct s_1457272b0_0 *a1, uint128_t a2)
         v3 = (struct s_1457272b0_33 *)sub_144e98ae0(v2->f0x170_64);
         if (v3 != NULL) {
             if ((uint8_t)sub_14048f6d0(v3->f0x12c_32, v3->f0x130_64, 0) != 0) {
-                sub_141f981a0(v3, v1, 0);
+                ((void (*)(FD_ANYARGS))sub_141f981a0)(v3, v1, 0);
             }
         }
     }

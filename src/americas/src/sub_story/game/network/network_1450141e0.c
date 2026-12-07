@@ -53,7 +53,7 @@ int8_t sub_1450141e0(struct s_1450141e0_0 *a1, struct s_1450141e0_1 *a2, void *a
             if (v16 < 2049) {
                 v17 = v14 >= v2;
                 a1->f0xbc28_8 = v17;
-                v18 = sub_140104070(v12, v17 ? (uint64_t)((uint32_t)(v16 + 255) & 0x1f00) : (uint64_t)(((uint32_t)v16 + 15) & 0x1ff0), 0);
+                v18 = ((uint64_t (*)(FD_ANYARGS))sub_140104070)(v12, v17 ? (uint64_t)((uint32_t)(v16 + 255) & 0x1f00) : (uint64_t)(((uint32_t)v16 + 15) & 0x1ff0), 0);
                 *(uint8_t *)a3 = *(uint8_t *)a3 | a1->f0xbc29_8;
             } else {
                 v18 = sub_145014330(v16, (__clobbered_rdx & 0xffffffffffffff00) | (uint8_t)(v14 >= v2));

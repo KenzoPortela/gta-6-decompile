@@ -50,7 +50,7 @@ void sub_14544fa40(void)
     if (v2 != 0) {
         v4 = v1;
     } else {
-        v4 = sub_144f7b6a0(0);
+        v4 = ((int8_t (*)(FD_ANYARGS))sub_144f7b6a0)(0);
         if ((uint8_t)v4 == 0) {
             v3 = *(uint8_t *)&g_14abbe2e1 << 1;
         }

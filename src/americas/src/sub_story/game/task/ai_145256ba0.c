@@ -670,7 +670,7 @@ void *sub_1452578d0(void *a1, void *a2)
         *(uint32_u *)a2 = 0x3fffff;
         return a1;
     }
-    return sub_145257e00(a2, a1);
+    return ((uint64_t (*)(FD_ANYARGS))sub_145257e00)(a2, a1);
 }
 
 void sub_1452578f0(struct s_1452578f0_0 *a1, struct s_1452578f0_1 *a2)
@@ -685,7 +685,7 @@ void sub_1452578f0(struct s_1452578f0_0 *a1, struct s_1452578f0_1 *a2)
         return;
     }
     if (a1->f0x0_32 < v1) {
-        sub_142379350(a1, v1, 0);
+        ((void (*)(FD_ANYARGS))sub_142379350)(a1, v1, 0);
         v2 = a1->f0x4_32;
     } else {
         v2 = 0;

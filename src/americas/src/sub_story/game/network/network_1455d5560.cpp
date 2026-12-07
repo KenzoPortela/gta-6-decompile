@@ -11,7 +11,7 @@ uint64_t class_1465eab60::vf2()
     struct s_1455d5560_33 *v1;
     uint64_t v2;
 
-    v1 = *(ptr_u *)(this->f0x8_64 + 24);
+    v1 = ((struct s_140834180_0 *)(*(ptr_u *)(this->f0x8_64 + 24)));
     v2 = *(uint64_u *)(v1->f0x0_64 + 120);
     if (v2 == (uint64_t)sub_144e89130) {
         return v2;

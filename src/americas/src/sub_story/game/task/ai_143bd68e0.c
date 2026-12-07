@@ -172,7 +172,7 @@ uint64_t sub_143bd6c60(struct s_143bd6c60_0 *a1, uint8_t a2, struct s_143bd6c60_
         sub_143bd0990(a1, a3);
     }
     sub_14102c8c0(a3->f0x30_64);
-    return sub_14044a690(a3->f0x18_64);
+    return ((uint64_t (*)(FD_ANYARGS))sub_14044a690)(a3->f0x18_64);
 }
 
 void sub_143bd6ce0(void *a1, struct s_143bd6ce0_1 *a2)
@@ -428,7 +428,7 @@ uint64_t sub_143bd7250(struct s_143bd7250_0 *a1, uint8_t a2, struct s_143bd7250_
         sub_143bd1250(a1, a3);
     }
     sub_14102c8c0(a3->f0x30_64);
-    return sub_14044a690(a3->f0x18_64);
+    return ((uint64_t (*)(FD_ANYARGS))sub_14044a690)(a3->f0x18_64);
 }
 
 void sub_143bd72d0(uint64_t a1, uint8_t a2, struct s_143bd72d0_2 *a3, uint64_t a4, uint64_t a5, uint64_t a6, uint64_t a7, uint64_t a8)
@@ -510,7 +510,7 @@ uint64_t sub_143bd7450(struct s_143bd7450_0 *a1, uint8_t a2, struct s_143bd7450_
         sub_143bd1740(a1, a3);
     }
     sub_14102c8c0(a3->f0x30_64);
-    return sub_14044a690(a3->f0x18_64);
+    return ((uint64_t (*)(FD_ANYARGS))sub_14044a690)(a3->f0x18_64);
 }
 
 uint64_t sub_143bd74d0(struct s_143bd74d0_0 *a1, uint8_t a2, struct s_143bd74d0_2 *a3)
@@ -528,7 +528,7 @@ uint64_t sub_143bd74d0(struct s_143bd74d0_0 *a1, uint8_t a2, struct s_143bd74d0_
         sub_143bd1a80(a1, a3);
     }
     sub_14102c8c0(a3->f0x30_64);
-    return sub_14044a690(a3->f0x18_64);
+    return ((uint64_t (*)(FD_ANYARGS))sub_14044a690)(a3->f0x18_64);
 }
 
 void sub_143bd7550(uint64_t a1, uint8_t a2, struct s_143bd7550_2 *a3, uint64_t a4, uint64_t a5, uint64_t a6, uint64_t a7, uint64_t a8)
@@ -610,7 +610,7 @@ uint64_t sub_143bd76d0(struct s_143bd76d0_0 *a1, uint8_t a2, struct s_143bd76d0_
         sub_143bd1f80(a1, a3);
     }
     sub_14102c8c0(a3->f0x30_64);
-    return sub_14044a690(a3->f0x18_64);
+    return ((uint64_t (*)(FD_ANYARGS))sub_14044a690)(a3->f0x18_64);
 }
 
 uint64_t sub_143bd7750(struct s_143bd7750_0 *a1, uint8_t a2, struct s_143bd7750_2 *a3)
@@ -628,7 +628,7 @@ uint64_t sub_143bd7750(struct s_143bd7750_0 *a1, uint8_t a2, struct s_143bd7750_
         sub_143bd22c0(a1, a3);
     }
     sub_14102c8c0(a3->f0x30_64);
-    return sub_14044a690(a3->f0x18_64);
+    return ((uint64_t (*)(FD_ANYARGS))sub_14044a690)(a3->f0x18_64);
 }
 
 void sub_143bd77d0(uint64_t a1, uint8_t a2, struct s_143bd77d0_2 *a3, uint64_t a4, uint64_t a5, uint64_t a6, uint64_t a7, uint64_t a8)
@@ -710,7 +710,7 @@ uint64_t sub_143bd7950(struct s_143bd7950_0 *a1, uint8_t a2, struct s_143bd7950_
         sub_143bd27c0(a1, a3);
     }
     sub_14102c8c0(a3->f0x30_64);
-    return sub_14044a690(a3->f0x18_64);
+    return ((uint64_t (*)(FD_ANYARGS))sub_14044a690)(a3->f0x18_64);
 }
 
 uint64_t sub_143bd79d0(struct s_143bd79d0_0 *a1, uint8_t a2, struct s_143bd79d0_2 *a3)
@@ -728,5 +728,5 @@ uint64_t sub_143bd79d0(struct s_143bd79d0_0 *a1, uint8_t a2, struct s_143bd79d0_
         sub_143bd2b00(a1, a3);
     }
     sub_14102c8c0(a3->f0x30_64);
-    return sub_14044a690(a3->f0x18_64);
+    return ((uint64_t (*)(FD_ANYARGS))sub_14044a690)(a3->f0x18_64);
 }

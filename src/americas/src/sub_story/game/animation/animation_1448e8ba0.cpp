@@ -13,5 +13,5 @@ struct s_1401a8010_41 *class_14669f470::vf3()
     if (v1->f0x91_8 != 1) {
         return v1;
     }
-    return sub_141346f70(this->f0x28_64, 0x2e26be8c, 7);
+    return ((struct s_1401a8010_41 *)(sub_141346f70(((struct s_14010ab40_32 *)(this->f0x28_64)), 0x2e26be8c, 7)));
 }

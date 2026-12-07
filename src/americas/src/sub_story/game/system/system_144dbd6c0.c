@@ -450,7 +450,7 @@ L_144dbdc00:
 uint64_t sub_144dbe170(struct s_144dbe210_0 *a1, struct s_144dbe190_0 *a2, struct s_144dbe170_2 *a3)
 {
     if ((a3->f0x10_16 & 0x1f80) != 2432) {
-        return sub_144dbe190(a2);
+        return ((uint64_t (*)(FD_ANYARGS))sub_144dbe190)(a2);
     }
     return sub_144dbe210(a1, a2, a3);
 }
@@ -1476,13 +1476,13 @@ L_b2:
         *(uint32_u *)local_164 = v128;
         v129 = (uint32_t)sub_144e3a780((uint16_t)v1, v126, 0);
         *(uint32_u *)local_148 = v129;
-        v130 = (uint32_t)sub_144e3a820(v127, 0, 0);
+        v130 = (uint32_t)((uint64_t (*)(FD_ANYARGS))sub_144e3a820)(v127, 0, 0);
         *(uint32_u *)local_150 = v130;
-        v131 = (uint32_t)sub_144e3a820((uint16_t)v1, 0, 0);
+        v131 = (uint32_t)((uint64_t (*)(FD_ANYARGS))sub_144e3a820)((uint16_t)v1, 0, 0);
         *(uint32_u *)local_70 = v131;
-        v132 = (uint32_t)sub_144dbffb0(v127, 0, 0);
+        v132 = (uint32_t)((int32_t (*)(FD_ANYARGS))sub_144dbffb0)(v127, 0, 0);
         *(uint32_u *)local_78 = v132;
-        v133 = (uint32_t)sub_144dbffb0((uint16_t)v1, 0, 0);
+        v133 = (uint32_t)((int32_t (*)(FD_ANYARGS))sub_144dbffb0)((uint16_t)v1, 0, 0);
         *(uint32_u *)local_80 = v133;
         if ((a2->f0xe_8 & 0x40) != 0) {
             v134 = a2->f0x3f_8;
@@ -1496,15 +1496,15 @@ L_b2:
                 v138 = *(uint32_u *)&local_148[12];
                 *(uint32_u *)&local_136[46] = v137;
                 *(uint32_u *)&local_148[4] = v137;
-                v139 = (uint32_t)sub_144e3a820(v138, 1, 1);
+                v139 = (uint32_t)((uint64_t (*)(FD_ANYARGS))sub_144e3a820)(v138, 1, 1);
                 *(uint32_u *)&local_136[14] = v139;
                 *(uint32_u *)&local_150[4] = v139;
-                v140 = (uint32_t)sub_144e3a820(v136, 1, 1);
+                v140 = (uint32_t)((uint64_t (*)(FD_ANYARGS))sub_144e3a820)(v136, 1, 1);
                 *(uint32_u *)&local_164[16] = v140;
                 *(uint32_u *)&local_70[4] = v140;
-                v141 = (uint32_t)sub_144dbffb0(v138, 1, 1);
+                v141 = (uint32_t)((int32_t (*)(FD_ANYARGS))sub_144dbffb0)(v138, 1, 1);
                 *(uint32_u *)&local_78[4] = v141;
-                v142 = (uint32_t)sub_144dbffb0(v136, 1, 1);
+                v142 = (uint32_t)((int32_t (*)(FD_ANYARGS))sub_144dbffb0)(v136, 1, 1);
                 *(uint32_u *)&local_80[4] = v142;
                 if (v128 != *(uint32_u *)&local_f0[88] || v129 != *(uint32_u *)&local_136[46] || v130 != *(uint32_u *)&local_136[14] || v131 != *(uint32_u *)&local_164[16]) {
                     v143 = 2;
@@ -1717,13 +1717,13 @@ L_b2:
         v13 = (uint32_t)sub_144e3a780(a4, v11, 0);
         local_e0 = v13;
         *(uint32_u *)local_b4 = v13;
-        v14 = (uint32_t)sub_144e3a820(a3, 0, 0);
+        v14 = (uint32_t)((uint64_t (*)(FD_ANYARGS))sub_144e3a820)(a3, 0, 0);
         *(uint32_u *)local_bc = v14;
-        v15 = (uint32_t)sub_144e3a820(a4, 0, 0);
+        v15 = (uint32_t)((uint64_t (*)(FD_ANYARGS))sub_144e3a820)(a4, 0, 0);
         *(uint32_u *)local_c4 = v15;
-        v16 = (uint32_t)sub_144dbffb0(a3, 0, 0);
+        v16 = (uint32_t)((int32_t (*)(FD_ANYARGS))sub_144dbffb0)(a3, 0, 0);
         *(uint32_u *)local_cc = v16;
-        v17 = (uint32_t)sub_144dbffb0(a4, 0, 0);
+        v17 = (uint32_t)((int32_t (*)(FD_ANYARGS))sub_144dbffb0)(a4, 0, 0);
         *(uint32_u *)local_d4 = v17;
         local_104 = 1;
         local_f8 = (uint64_t)a2;
@@ -1744,14 +1744,14 @@ L_b2:
             *(uint32_u *)&local_ac[4] = v22;
             v23 = (uint32_t)sub_144e3a780(a4, v11, 1);
             *(uint32_u *)&local_b4[4] = v23;
-            v24 = (uint32_t)sub_144e3a820(a3, 1, 1);
+            v24 = (uint32_t)((uint64_t (*)(FD_ANYARGS))sub_144e3a820)(a3, 1, 1);
             local_104 = v24;
             *(uint32_u *)&local_bc[4] = v24;
-            v25 = (uint32_t)sub_144e3a820(a4, 1, 1);
+            v25 = (uint32_t)((uint64_t (*)(FD_ANYARGS))sub_144e3a820)(a4, 1, 1);
             *(uint32_u *)&local_c4[4] = v25;
-            v26 = (uint32_t)sub_144dbffb0(a3, 1, 1);
+            v26 = (uint32_t)((int32_t (*)(FD_ANYARGS))sub_144dbffb0)(a3, 1, 1);
             *(uint32_u *)&local_cc[4] = v26;
-            v27 = sub_144dbffb0(a4, 1, 1);
+            v27 = ((int32_t (*)(FD_ANYARGS))sub_144dbffb0)(a4, 1, 1);
             v28 = local_dc;
             v29 = v14 ^ local_104;
             v30 = local_e4;

@@ -34,7 +34,7 @@ void sub_14471eaf0(struct class_14666e300 *a1)
         if (sub_1459fcf60(v1->f0x88_32, v3) != 0) {
             v2 = 0;
         } else {
-            sub_141772a00(v1, 0);
+            ((void (*)(FD_ANYARGS))sub_141772a00)(v1, 0);
             sub_141af30b0(v1);
             v2 = 11;
         }

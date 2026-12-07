@@ -26,5 +26,5 @@ uint64_t sub_1451da860(void *a1, uint128_t a2, uint32_t a3, uint128_t a4)
     sub_144f199d0(&local_38);
     sub_144e55d80(a2);
     sub_144f19610(a3);
-    return sub_1451da8c0(a4, 0);
+    return ((uint64_t (*)(FD_ANYARGS))sub_1451da8c0)(a4, 0);
 }

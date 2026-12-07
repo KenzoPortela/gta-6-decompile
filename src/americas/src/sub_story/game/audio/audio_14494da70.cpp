@@ -11,12 +11,12 @@ struct class_1466a1bf0 *sub_14494da70(void)
 {
     struct class_1466a1bf0 *v1;
 
-    v1 = (struct class_1466a1bf0 *)sub_144d9c160(40, 8);
+    v1 = (struct class_1466a1bf0 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(40, 8);
     if (v1 != NULL) {
         v1->f0x8_64 = 0;
         v1->f0x10_32 = 0;
         v1->f0x14_8 = 1;
-        v1->vt = (void *)&g_1466a1bf0;
+        v1->vt = ((struct class_1466a1bf0_vtbl *)((void *)&g_1466a1bf0));
         v1->f0x18_64 = 0;
         v1->f0x20_32 = 0;
     }
@@ -29,7 +29,7 @@ void sub_14494dab0(uint64_t a1, struct class_1466a1bf0 *a2)
         a2->f0x8_64 = 0;
         a2->f0x10_32 = 0;
         a2->f0x14_8 = 1;
-        a2->vt = (void *)&g_1466a1bf0;
+        a2->vt = ((struct class_1466a1bf0_vtbl *)((void *)&g_1466a1bf0));
         a2->f0x18_64 = 0;
         a2->f0x20_32 = 0;
     }
@@ -40,7 +40,7 @@ struct class_1466a1bf0 *class_1466a1bf0::deleting_dtor(uint32_t a2)
 {
     uint64_t v1;
 
-    this->vt = (void *)&g_1466a1bf0;
+    this->vt = ((struct class_1466a1bf0_vtbl *)((void *)&g_1466a1bf0));
     if (this->f0x22_16 != 0) {
         v1 = this->f0x18_64;
         if (v1 != 0) {
@@ -48,7 +48,7 @@ struct class_1466a1bf0 *class_1466a1bf0::deleting_dtor(uint32_t a2)
         }
     }
     if (a2 != 0) {
-        sub_144d9c130(this, 40);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 40);
     }
     return this;
 }
@@ -68,7 +68,7 @@ struct class_1466a1c20 *class_1466a1bf0::vf1(uint16_t a2, float a3, float a4, ui
         v3->f0x1c_32 = v1;
         v3->f0x20_32 = v2;
         v3->f0x24_32 = as_u32(a3);
-        v3->vt = (void *)&g_1466a1c20;
+        v3->vt = ((struct class_1466a1c20_vtbl *)((void *)&g_1466a1c20));
     }
     return v3;
 }
@@ -83,7 +83,7 @@ struct class_1466a1bf0 *class_1466a1bf0::vf2()
     uint128_t v19;
 
     v1 = (struct class_1466a1bf0 *)sub_144f97130(40);
-    v1->vt = (void *)&g_1466a1bf0;
+    v1->vt = ((struct class_1466a1bf0_vtbl *)((void *)&g_1466a1bf0));
     v1->f0x18_64 = 0;
     v1->f0x20_32 = 0;
     v2 = this->f0xd_64;
@@ -108,7 +108,7 @@ struct class_1466a1bf0 *class_1466a1bf0::vf2()
     v11 = 0;
     v12 = 0;
     do {
-        v13 = v4 + v11;
+        v13 = ((char *)(v4)) + v11;
         v11 = v11 + 32;
         v14 = v_shuffle64x4(zext256_64(v12), zext256_64(v12), 0, 0, 0, 0);
         v15 = concat256_128(v_truncsats32to16x8(v_eq64x4(concat256_128(v_shuffle64x2((uint128_t)((uint64_t)v13 + 24), (uint128_t)((uint64_t)v13 + 28), 0, 2), v_shuffle64x2((uint128_t)((uint64_t)v13 + 16), (uint128_t)((uint64_t)v13 + 20), 0, 2)), v256(0, 0, 0, 0))), v_truncsats32to16x8(v_eq64x4(concat256_128(v_shuffle64x2((uint128_t)((uint64_t)v13 + 8), (uint128_t)((uint64_t)v13 + 12), 0, 2), v_shuffle64x2((uint128_t)(uint64_t)v13, (uint128_t)((uint64_t)v13 + 4), 0, 2)), v256(0, 0, 0, 0))));
@@ -127,7 +127,7 @@ struct class_1466a1bf0 *class_1466a1bf0::vf2()
         v23 = (uint32_t)v21 << 2;
         v24 = 0;
         do {
-            *(uint32_u *)(v4 + v24) = *(uint32_u *)(v22 + v24);
+            *(uint32_u *)(((char *)(v4)) + v24) = *(uint32_u *)(((char *)(v22)) + v24);
             v24 = v24 + 4;
         } while (v23 != v24);
     }
@@ -136,12 +136,12 @@ struct class_1466a1bf0 *class_1466a1bf0::vf2()
 
 struct class_14659e650 *class_1466a1bf0__vf5(void)
 {
-    return *(ptr_u *)&g_146db4cb0;
+    return ((struct class_14659e650 *)(*(ptr_u *)&g_146db4cb0));
 }
 
 struct class_1466a1c20 *class_1466a1c20::deleting_dtor(uint32_t a2)
 {
-    this->vt = (void *)&g_1466a1c20;
+    this->vt = ((struct class_1466a1c20_vtbl *)((void *)&g_1466a1c20));
     if (a2 != 0) {
         sub_1404c30c0(this, 48);
     }

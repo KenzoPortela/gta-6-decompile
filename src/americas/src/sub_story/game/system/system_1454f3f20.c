@@ -36,7 +36,7 @@ int32_t sub_1454f3f20(void)
             } while (v8 != v11);
         }
         if ((uint32_t)v2 == *(uint32_u *)&g_14788fbe8) {
-            sub_14109a1c0(((uint32_t)v2 > 1 ? (uint32_t)v2 >> 1 : 1) + (uint32_t)v2, __noarg);
+            ((void (*)(FD_ANYARGS))sub_14109a1c0)(((uint32_t)v2 > 1 ? (uint32_t)v2 >> 1 : 1) + (uint32_t)v2, __noarg);
             v2 = *(uint32_u *)&g_14788fbec;
             v5 = *(ptr_u *)&g_14788fbf0;
             v7 = v2;

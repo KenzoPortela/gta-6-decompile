@@ -36,5 +36,5 @@ struct s_1404eed40_0 *sub_144556ab0(struct s_144556ab0_0 *a1)
     }
     sub_1404f08f0(v8, 1, 1);
     sub_1404f08f0(v8, 3, 1);
-    return sub_1404eed40(v8, 3.0f);
+    return ((struct class_14662f420 * (*)(FD_ANYARGS))sub_1404eed40)(v8, 3.0f);
 }

@@ -10,15 +10,15 @@ struct class_146546160 *class_146546160::deleting_dtor(uint32_t a2)
 {
     struct s_140e4da50_0 *v1;
 
-    this->vt = (void *)&g_146546160;
+    this->vt = ((struct class_146546160_vtbl *)((void *)&g_146546160));
     v1 = (struct s_140e4da50_0 *)this->f0x8_64;
     if (v1 != NULL) {
         sub_140e4da50(v1);
-        sub_144d9c130(v1, 40);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 40);
     }
     this->f0x8_64 = 0;
     if (a2 != 0) {
-        sub_144d9c130(this, 16);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 16);
     }
     return this;
 }

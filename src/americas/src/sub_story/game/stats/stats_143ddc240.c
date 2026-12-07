@@ -6,5 +6,5 @@
 
 uint64_t sub_143ddc240(void)
 {
-    return sub_14420ee90(sub_145073c10());
+    return ((uint64_t (*)(FD_ANYARGS))sub_14420ee90)(sub_145073c10());
 }

@@ -28,7 +28,7 @@ void class_146678e00::vf2(struct s_140014c20_0 *a2)
             }
             switch ((uint64_t)v4) {
             case 0: case 4:
-                sub_144ea36a0(this, 52); return;
+                ((void (*)(FD_ANYARGS))sub_144ea36a0)(this, 52); return;
             case 1:
                 this->f0x28_8 = this->f0x28_8 | 4;
                 return;

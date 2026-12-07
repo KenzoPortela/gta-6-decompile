@@ -416,8 +416,8 @@ uint64_t sub_1450ee9b0(struct s_1450ee9b0_0 *a1)
         case 2:
             v6 = (struct s_1450ee9b0_35 *)a1->f0x8_64;
             v7 = (struct s_1450ee9b0_36 *)v6->f0x20_64;
-            if (sub_144ece020(v7, 216)   != 0) {
-                v8 = (struct s_1450ee9b0_37 *)sub_144ece020(v7, 2);
+            if (((void * (*)(FD_ANYARGS))sub_144ece020)(v7, 216)   != 0) {
+                v8 = (struct s_1450ee9b0_37 *)((void * (*)(FD_ANYARGS))sub_144ece020)(v7, 2);
                 if ((uint8_t)sub_1411774d0(v8->f0x0_32, v8->f0x4_16) != 0) {
                     *(uint64_u *)local_48 = 0;
                     v9 = 2;
@@ -452,7 +452,7 @@ uint64_t sub_1450ee9b0(struct s_1450ee9b0_0 *a1)
             v15 = *(ptr_u *)(a1->f0x0_64 + 32);
             if (v15 != NULL) {
                 v16 = v15->f0x510_32;
-                v17 = ((uint32_t)sub_145439790((void *)v15 + 768, 216)   << 16) | v16;
+                v17 = ((uint32_t)((int32_t (*)(FD_ANYARGS))sub_145439790)((void *)v15 + 768, 216)   << 16) | v16;
                 *(uint32_u *)local_4c = v17;
             }
             break;
@@ -526,7 +526,7 @@ uint64_t sub_1450ee9b0(struct s_1450ee9b0_0 *a1)
             v20 = v23 ? v24 : v25;
             break;
         case 17:
-            return sub_14489cab0(236);
+            return ((int32_t (*)(FD_ANYARGS))sub_14489cab0)(236);
         case 18:
             v20 = sub_1402339a0(*(uint32_u *)local_4c);
             break;
@@ -766,7 +766,7 @@ void sub_1450eefd0(struct s_1450eefd0_0 *a1, struct s_1450eefd0_1 *a2)
             if (v7 == (uint64_t)sub_14503f490) goto L_b6;
             v6 = (struct s_1450eefd0_1 *)((fn_t)v7)(v3, class_14651ccc0__vf92);
         } else {
-            v6 = (struct s_1450eefd0_1 *)class_146535930__vf91((struct class_146535930 *)v3, 240);
+            v6 = (struct s_1450eefd0_1 *)((void * (*)(FD_ANYARGS))class_146535930__vf91)((struct class_146535930 *)v3, 240);
         }
     }
     if (v6 != NULL) {

@@ -14,7 +14,7 @@ int8_t class_14653d608::sub_143c7e7a0()
     uint8_t local_c[4];
 
     if (this->f0xf10_8 == 1) {
-        if ((uint8_t)sub_140b8fdf0((void *)this + 3856, local_c, (void *)this + 2816) == 0) {
+        if ((uint8_t)sub_140b8fdf0(((struct s_1401013c0_1 *)(((char *)((void *)this)) + 3856)), local_c, ((struct s_140005030_32 *)(((char *)((void *)this)) + 2816))) == 0) {
             return 0;
         }
         this->sub_143c7e210();
@@ -27,7 +27,7 @@ int8_t class_14653d608::sub_143c7e7a0()
     v3 = 0;
     v4 = (int64_t)v1 * 5;
     for (;;) {
-        v5 = *(uint32_u *)((void *)this + v3 + 2208);
+        v5 = *(uint32_u *)(((char *)((void *)this)) + v3 + 2208);
         v4 = v5 != 3;
         if (v5 == 3) {
             return v4;

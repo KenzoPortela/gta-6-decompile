@@ -138,19 +138,19 @@ void sub_144f3dc90(struct s_144f3dc90_0 *a1)
             v26 = v24 + 0xe6770dea00000000;
             switch ((uint64_t)v23) {
             case 0:
-                if ((uint8_t)sub_144ee4200(v18, v26, local_78, 100)   != 0) {
+                if ((uint8_t)((int32_t (*)(FD_ANYARGS))sub_144ee4200)(v18, v26, local_78, 100)   != 0) {
                     sub_140264ac0(v16, (v25 << 32) | v24, local_78, 2);
                 }
                 break;
             case 1: case 2: case 4: case 6: case 7: case 9:
                 break;
             case 3:
-                if ((uint8_t)sub_1406e9bc0(v18, v26, local_78, 100)   != 0) {
+                if ((uint8_t)((int32_t (*)(FD_ANYARGS))sub_1406e9bc0)(v18, v26, local_78, 100)   != 0) {
                     sub_1404b8950(v16, (v25 << 32) | v24, local_78, 2);
                 }
                 break;
             case 5:
-                if ((uint8_t)sub_144efd710(v18, v26, local_78, 100)   == 0) {
+                if ((uint8_t)((int32_t (*)(FD_ANYARGS))sub_144efd710)(v18, v26, local_78, 100)   == 0) {
                     v18 = *(ptr_u *)&local_78[24];
                 } else {
                     sub_14017c310(v16, (v25 << 32) | v24, local_78, 2);
@@ -159,7 +159,7 @@ void sub_144f3dc90(struct s_144f3dc90_0 *a1)
                 break;
             case 8:
                 *(uint128_t *)local_78 = 0;
-                if ((uint8_t)sub_144ee3e10(v18, v26, local_78, 100)   == 0) {
+                if ((uint8_t)((int32_t (*)(FD_ANYARGS))sub_144ee3e10)(v18, v26, local_78, 100)   == 0) {
                     v18 = *(ptr_u *)&local_78[24];
                 } else {
                     sub_1404b52b0(v16, (v25 << 32) | v24, local_78, 2);
@@ -169,7 +169,7 @@ void sub_144f3dc90(struct s_144f3dc90_0 *a1)
             case 10:
                 *(uint64_u *)local_78 = 0;
                 *(uint64_u *)&local_78[8] = 0x3f80000000000000;
-                if ((uint8_t)sub_14508e510(v18, v26, local_78, 100)   != 0) {
+                if ((uint8_t)((int32_t (*)(FD_ANYARGS))sub_14508e510)(v18, v26, local_78, 100)   != 0) {
                     sub_140341750(v16, (v25 << 32) | v24, local_78, 2);
                 }
                 break;

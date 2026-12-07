@@ -79,7 +79,7 @@ void sub_145239bd0(uint64_t a1, struct s_144f64b10_0 *a2)
         v9 = 0;
     } else {
         v10 = (uint64_t)v3 << 5;
-        __chkstk(0);
+        ((void (*)(FD_ANYARGS))__chkstk)(0);
         v9 = (uint64_t)local_138 - v10;
         if (v3 == 1) {
             v4 = 1;

@@ -41,7 +41,7 @@ void sub_143beb2c0(struct s_143beb2c0_0 *a1, struct s_143beb2c0_1 *a2)
             v6 = *(ptr_u *)(v1 + v5);
             if (v6 != NULL && v6->f0x38_64 == v3) {
                 sub_143beb4e0(a2);
-                sub_144d9c130(a2, 160); return;
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(a2, 160); return;
             }
             v5 = v5 + 8;
         } while (v4 != v5);

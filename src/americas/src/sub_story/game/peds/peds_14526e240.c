@@ -50,7 +50,7 @@ int8_t sub_14526e2d0(uint32_t a1, uint32_t a2, void *a3)
             v3 = atomic_cas32((uint64_t)&v1->f0x20_32, (uint32_t)v2, (uint32_t)(v2 + 1));
             v4 = (uint32_t)v2 == v3;
             if ((uint32_t)v2 == v3) {
-                v5 = sub_140005d90(v1, a2, 0,   &v6);
+                v5 = ((void * (*)(FD_ANYARGS))sub_140005d90)(v1, a2, 0,   &v6);
                 v7 = v5 == 0;
                 if (!v7) {
                     v6 = *(uint128_t *)(v5 + 16);

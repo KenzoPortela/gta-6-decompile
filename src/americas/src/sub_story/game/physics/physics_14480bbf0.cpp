@@ -9,7 +9,7 @@
 struct class_14667f460 *class_14667f460::ctor_3()
 {
     ((struct class_14667f1c0 *)((struct class_14667f1c0 *)this))->ctor_4(6);
-    this->vt = (void *)&g_14667f460;
+    this->vt = ((struct class_14667f460_vtbl *)((void *)&g_14667f460));
     this->f0x20_64 = 0;
     this->f0x28_32 = 0;
     this->f0x30_64 = 0;
@@ -17,6 +17,6 @@ struct class_14667f460 *class_14667f460::ctor_3()
     this->f0x40_64 = 0;
     this->f0x48_32 = 0;
     this->f0x50_32 = 0;
-    *(v256_u *)((void *)this + 84) = v256(0xff7fffff7f7fffff, 0xff7fffff7f7fffff, 0xff7fffff7f7fffff, 0xff7fffff7f7fffff);
+    *(v256_u *)(((char *)((void *)this)) + 84) = v256(0xff7fffff7f7fffff, 0xff7fffff7f7fffff, 0xff7fffff7f7fffff, 0xff7fffff7f7fffff);
     return this;
 }

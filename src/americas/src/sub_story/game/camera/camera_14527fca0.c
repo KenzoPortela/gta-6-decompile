@@ -31,7 +31,7 @@ float sub_14527fca0(struct s_14527fca0_0 *a1, uint32_t a2, float a3)
         v7 = (uint128_t)as_u32(v6);
     }
     v8 = (uint64_t)v3 + v4 + 48;
-    sub_144fb8420(*(uint32_u *)v8, insert128(v7, as_u32(as_f32((uint32_t)v7) - v3->f0x7c_f32), 0, 32), insert128(v7, as_u32(as_f32((uint32_t)v7) + v3->f0x78_f32), 0, 32),   &v9);
+    ((uint128_t (*)(FD_ANYARGS))sub_144fb8420)(*(uint32_u *)v8, insert128(v7, as_u32(as_f32((uint32_t)v7) - v3->f0x7c_f32), 0, 32), insert128(v7, as_u32(as_f32((uint32_t)v7) + v3->f0x78_f32), 0, 32),   &v9);
     v10 = *(float_u *)(v5 + 48);
     v11 = (uint64_t)a1 + v4 + 64;
     *(uint32_u *)v11 = v7;

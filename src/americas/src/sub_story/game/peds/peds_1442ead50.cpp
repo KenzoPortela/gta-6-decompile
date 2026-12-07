@@ -47,7 +47,7 @@ int32_t class_1465cad10::vf4(struct s_14002dec0_36 *a2)
                     v8 = (uint64_t)v6 << 3;
                     v9 = 0;
                     do {
-                        v4 = *(ptr_u *)(v7 + v9);
+                        v4 = ((struct s_140af9ce0_40 *)(*(ptr_u *)(((char *)(v7)) + v9)));
                         if (v4 != NULL) {
                             if (((uint8_t (*)(FD_ANYARGS))VCALL(v4, 0))(v4, 0x29432610)   != 0) goto break_b20;
                         }
@@ -70,7 +70,7 @@ int32_t class_1465cad10::vf4(struct s_14002dec0_36 *a2)
                 v13 = (uint64_t)v11 << 3;
                 v14 = 0;
                 do {
-                    v4 = *(ptr_u *)(v12 + v14);
+                    v4 = ((struct s_140af9ce0_40 *)(*(ptr_u *)(((char *)(v12)) + v14)));
                     if (v4 != NULL) {
                         if (((uint8_t (*)(FD_ANYARGS))VCALL(v4, 0))(v4, 0x29432610)   != 0) goto break_b20;
                     }
@@ -85,7 +85,7 @@ int32_t class_1465cad10::vf4(struct s_14002dec0_36 *a2)
         }
     }
 break_b20:
-    v15 = sub_144e6ea00(a2, 0);
+    v15 = ((uint64_t)(sub_144e6ea00(((struct s_14004dc20_0 *)(a2)), 0)));
     if (((v15 == 0) | (v4 == NULL)) != 0) {
         return 0;
     }
@@ -94,8 +94,8 @@ break_b20:
     }
     local_a8 = *(uint128_t *)(v15 + 112);
     sub_144dc3790(&local_a8, &local_98);
-    v16 = *(uint128_t *)((void *)v4 + 160);
-    v17 = *(uint128_t *)((void *)v4 + 176);
+    v16 = *(uint128_t *)(((char *)((void *)v4)) + 160);
+    v17 = *(uint128_t *)(((char *)((void *)v4)) + 176);
     v18 = local_98;
     local_c8 = v17;
     local_b8 = v16;

@@ -13,7 +13,7 @@ void class_1463e5cc0::dtor()
     void *v4, *v7, *v13, *v16;
     uint16_t v6, v12;
 
-    this->vt = (void *)&g_1463e5cc0;
+    this->vt = ((struct class_1463e5cc0_vtbl *)((void *)&g_1463e5cc0));
     v1 = this->f0x434_32;
     if (v1 != 0) {
         v2 = 0;
@@ -74,12 +74,12 @@ void class_1463e5cc0::dtor()
         v14 = (uint64_t)((uint32_t)v12 << 3) * 3;
         v15 = 0;
         do {
-            v16 = v13 + v15;
+            v16 = ((char *)(v13)) + v15;
             VCALL(v16, 3)(v16, 0);
             v15 = v15 + 24;
         } while (v14 != v15);
         if (v13 != NULL) {
-            sub_144d9c130(v13);
+            sub_144d9c130(((uint64_t)(v13)));
         }
     }
     if (this->f0x8a_16 != 0) {

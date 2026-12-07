@@ -22,7 +22,7 @@ void class_1467056a0::vf41(uint64_t a2, uint32_t a3)
         if (a3 != 7) {
             return;
         }
-        this->sub_144c67d20(&g_14ab73198);
+        this->sub_144c67d20(((struct s_14001b020_1 *)(&g_14ab73198)));
         v1 = (struct s_144c67d20_1 *)&g_14ab731a8;
     }
     this->sub_144c67d20(v1); return;
@@ -37,7 +37,7 @@ int16_t class_1467056a0::vf44()
     uint32_t v6, v9;
 
     this->f0x80_8 = this->f0x80_8 | 0x10;
-    sub_140c92be0(this, 0);
+    sub_140c92be0(((struct class_146707380 *)(this)), 0);
     v1 = (struct s_144c67ca0_32 *)this->f0x8_64;
     v2 = v1->f0x40_16;
     if (v2 == 0) {
@@ -47,12 +47,12 @@ int16_t class_1467056a0::vf44()
     v4 = *(ptr_u *)&g_146dd5bf0;
     v5 = 0;
     do {
-        v6 = *(uint32_u *)(v3 + (v5 << 2));
+        v6 = *(uint32_u *)(((char *)(v3)) + (v5 << 2));
         v7 = 0;
         do {
-            v8 = v4 + v7;
+            v8 = ((char *)(v4)) + v7;
             if (*(uint32_u *)v8 == v6) {
-                v9 = *(uint64_u *)(v8 + 4);
+                v9 = *(uint64_u *)(((char *)(v8)) + 4);
                 v10 = (uint64_t)this + ((uint64_t)(v9 >> 5) << 2) + 152;
                 *(uint32_u *)v10 = *(uint32_u *)v10 | ((uint32_t)1 << ((uint8_t)v9 & 0x1f));
                 break;

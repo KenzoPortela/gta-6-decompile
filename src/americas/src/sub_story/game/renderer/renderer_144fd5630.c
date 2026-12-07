@@ -27,7 +27,7 @@ void sub_144fd5630(struct s_144fd5630_0 *a1, struct s_144fd5630_1 *a2, int32_t a
     v1 = a5;
     v2 = sub_144ef4370(a2->f0x9c_32);
     if (v2 != 0) {
-        sub_144fd5720(a1, v2 + 224, a4, v1,   &v2);
+        ((void (*)(FD_ANYARGS))sub_144fd5720)(a1, v2 + 224, a4, v1,   &v2);
     }
     v3 = a1->f0x30_8;
     if (v3 == 0) {

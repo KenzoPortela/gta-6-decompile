@@ -41,7 +41,7 @@ int8_t class_14661a410::vf4(struct s_14004dc20_0 *a2)
     if (v4 == NULL) {
         return 0;
     }
-    v5 = sub_14537e320(v4->f0x154_32, v4->f0x158_64);
+    v5 = sub_14537e320(v4->f0x154_32, ((void *)(v4->f0x158_64)));
     v6 = v4->f0x160_32;
     local_41 = v5;
     if (v6 == 0) {
@@ -49,14 +49,14 @@ int8_t class_14661a410::vf4(struct s_14004dc20_0 *a2)
     }
     v7 = 0;
     do {
-        v8 = (uint32_t)sub_144da2350(v7);
-        v9 = *(uint64_u *)((void *)v4 + ((uint64_t)(v8 / 3) << 3) + 360) + (uint64_t)(v8 % 3) * 40;
-        v10 = *(ptr_u *)v9;
+        v8 = (uint32_t)sub_144da2350(((void *)(v7)));
+        v9 = *(uint64_u *)(((char *)((void *)v4)) + ((uint64_t)(v8 / 3) << 3) + 360) + (uint64_t)(v8 % 3) * 40;
+        v10 = ((struct s_140036d30_32 *)(*(ptr_u *)v9));
         if (v10 == NULL) goto continue_b15;
         v11 = *(ptr_u *)(v9 + 8);
         if (v11 == NULL) goto continue_b15;
         if (*(uint64_u *)(v9 + 24) == 0) goto continue_b15;
-        v12 = *(ptr_u *)(v9 + 32);
+        v12 = ((struct s_140014c20_0 *)(*(ptr_u *)(v9 + 32)));
         if (v12 == NULL || v12->f0x8_32 == 0) goto continue_b15;
         v13 = *(uint32_u *)v11;
         if (v3 != 0 && v3 != v13) goto continue_b15;
@@ -77,7 +77,7 @@ int8_t class_14661a410::vf4(struct s_14004dc20_0 *a2)
             v21 = (uint64_t)v19 * 184;
             v22 = 0;
             do {
-                if (v17 != *(uint32_u *)(v20 + v22)) {
+                if (v17 != *(uint32_u *)(((char *)(v20)) + v22)) {
                     return (uint64_t)v18;
                 }
                 v22 = v22 + 184;
@@ -93,7 +93,7 @@ int8_t class_14661a410::vf4(struct s_14004dc20_0 *a2)
         v26 = (uint64_t)v24 * 184 - 184;
         v27 = 0;
         for (;;) {
-            v28 = v17 != *(uint32_u *)(v25 + v27);
+            v28 = v17 != *(uint32_u *)(((char *)(v25)) + v27);
             v18 = (struct s_1443f56a0_37 *)(((uint64_t)v18 & 0xffffffffffffff00) | (uint8_t)v28);
             if (v28) {
                 return (uint64_t)v18;

@@ -5,5 +5,5 @@
 
 uint64_t sub_1445b93c0(void *a1, uint64_t a2)
 {
-    return sub_1445f09e0(a1 - 24, a2);
+    return ((uint64_t (*)(FD_ANYARGS))sub_1445f09e0)(a1 - 24, a2);
 }

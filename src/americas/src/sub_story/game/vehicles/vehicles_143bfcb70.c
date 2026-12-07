@@ -88,7 +88,7 @@ void sub_143bfcc20(struct s_143bfcc20_0 *a1, uint128_t a2, uint128_t a3, uint128
                 *(uint8_t *)&local_180[88] = 1;
                 sub_1451986d0(v5, local_180);
                 *(uint8_t *)&local_180[36] = 0;
-                sub_144dd13d0(*(uint64_u *)(sub_1450bb780(*(uint32_u *)(v4 + 156)) + 8),   &v6);
+                ((struct s_144dd13d0_16 * (*)(FD_ANYARGS))sub_144dd13d0)(*(uint64_u *)(sub_1450bb780(*(uint32_u *)(v4 + 156)) + 8),   &v6);
                 *(float_u *)&local_180[40] = f32_fma(as_f32((uint32_t)v6), 50.0f, 50.0f);
                 v7 = insert128(0x3e800000, as_u32(f32_fma(as_f32((uint32_t)a4), 0.25f, 0.01f)), 0, 32);
                 *(uint128_t *)&local_180[152] = v_shuffle32x4(v_shuffle32x4(v_shuffle32x4(v7, 0x41200000, 0, 4, 2, 3), (uint128_t)as_u32(v2 + 0.1f), 0, 1, 4, 3), v7, 0, 1, 2, 4);

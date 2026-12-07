@@ -8,6 +8,6 @@ uint64_t class_14659e800::vf4(uint64_t x1)
 {
     uint64_t v1;
 
-    v1 = sub_144e4f060(*(uint64_u *)(this->f0x8_64 + 8), this->f0x18_64, this->f0x20_32);
+    v1 = ((uint64_t)(sub_144e4f060(((void *)(*(uint64_u *)(this->f0x8_64 + 8))), this->f0x18_64, this->f0x20_32)));
     return v1 + this->f0x10_64;
 }

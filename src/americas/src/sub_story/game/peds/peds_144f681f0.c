@@ -372,7 +372,7 @@ void sub_144f687f0(struct s_140034d40_0 *a1, struct s_144f687f0_1 *a2)
         sub_144781c50(a1, a2->f0x8_32, &local_18);
         break;
     case 9:
-        sub_1447823a0(a1, a2->f0x8_32, 216); return;
+        ((void (*)(FD_ANYARGS))sub_1447823a0)(a1, a2->f0x8_32, 216); return;
     case 10:
         local_28 = *(uint128_u *)&a2->f0x10_32;
         sub_141190350(a1, a2->f0x8_32, &local_28);

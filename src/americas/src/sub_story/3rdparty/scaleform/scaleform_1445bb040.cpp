@@ -17,7 +17,7 @@ void *class_146637080::vf95(void *a2)
 
     v1 = (void *)this->vt->vf122(this);
     if (v1 == NULL) {
-        sub_14538eaf0(&local_58);
+        sub_14538eaf0(((struct s_140185980_3 *)(&local_58)));
         this->vt->vf63(this, a2, &local_58);
     } else {
         v2 = VCALL(v1, 3)(v1);

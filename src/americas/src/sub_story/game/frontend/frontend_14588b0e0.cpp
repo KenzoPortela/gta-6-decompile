@@ -24,8 +24,8 @@ int8_t sub_14588b0f0(struct class_14650b290 *a1)
     *(uint32_u *)&local_30[8] = 1;
     *(uint8_t *)&local_30[16] = 0;
     *(ptr_u *)local_30 = (void *)&g_14650b290;
-    sub_14588b160(local_30);
-    return ((struct class_14650a740 *)(local_30))->sub_14580bce0(a1);
+    sub_14588b160(((struct class_14650b290 *)(local_30)));
+    return ((struct class_14650a740 *)(local_30))->sub_14580bce0(((struct class_14650a740 *)(a1)));
 }
 
 void sub_14588b160(struct class_14650b290 *a1)
@@ -36,7 +36,7 @@ void sub_14588b160(struct class_14650b290 *a1)
 struct class_14659e650 *sub_14588b180(struct class_14650b290 *a1)
 {
     if (a1 == NULL) {
-        return *(ptr_u *)&g_146bbe038;
+        return ((struct class_14659e650 *)(*(ptr_u *)&g_146bbe038));
     }
-    return a1->vt->vf9(a1);
+    return ((struct class_14659e650 *)(a1->vt->vf9(a1)));
 }

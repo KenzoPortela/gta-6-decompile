@@ -390,7 +390,7 @@ L_b2:
         __trap("bp");
     }
     local_a8 = 0;
-    v87 = D3D12SerializeVersionedRootSignature(local_a0, *(uint64_u *)&local_a0[48], &local_a8, v6);
+    v87 = ((uint64_t (*)(FD_ANYARGS))D3D12SerializeVersionedRootSignature)(local_a0, *(uint64_u *)&local_a0[48], &local_a8, v6);
     v88 = (void *)local_a8;
     if (v88 != NULL) {
         VCALL(v88, 2)(v88);

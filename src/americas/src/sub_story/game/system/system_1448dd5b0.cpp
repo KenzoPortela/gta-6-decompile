@@ -11,5 +11,5 @@ uint64_t class_1463d2470::vf2()
     this->f0x6bc_32 = 5;
     sub_144d99290(this);
     sub_140c8ad10(this);
-    return sub_1448e6b50(this);
+    return ((uint64_t)(sub_1448e6b50(this)));
 }

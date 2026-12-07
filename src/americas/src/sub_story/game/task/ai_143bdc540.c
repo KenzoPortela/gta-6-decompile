@@ -104,7 +104,7 @@ void sub_143bdc540(void)
                     v27 = (uint32_t)(((uint64_t)v21 - v26->f0x0_64) / v26->f0x8_32) & 0x1ffff;
                     *(uint32_u *)&g_14929c120 = (((uint32_t)v22 & 0x1f) << 17) | v27 | ((*(uint32_u *)(v26->f0x28_64 + ((uint64_t)v27 << 2)) << 5) & 0xffc00000);
                     *(uint64_u *)&g_14929c124 = 0;
-                    *(uint8_t *)&g_14929c12c = (uint8_t)sub_1437f48c0(v23, 0, __noarg);
+                    *(uint8_t *)&g_14929c12c = (uint8_t)((int8_t (*)(FD_ANYARGS))sub_1437f48c0)(v23, 0, __noarg);
                     *(uint8_t *)&g_14929c12d = (v24 >> 5) & 1;
                     v28 = *(uint128_t *)(v21 + 112);
                     v29 = *(uint64_u *)(v21 + 104);

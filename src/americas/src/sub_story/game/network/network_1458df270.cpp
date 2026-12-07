@@ -40,17 +40,17 @@ struct class_1465c7250 *class_1465c7250::ctor(struct class_14638b170 *a2, struct
     float v8;
     uint32_t local_40;
 
-    *(uint128_u *)((void *)this + 8) = 0;
+    *(uint128_u *)(((char *)((void *)this)) + 8) = 0;
     this->f0x18_64 = (uint64_t)a3;
     this->f0x20_64 = (uint64_t)a2;
-    this->vt = (void *)&g_1465c7250;
+    this->vt = ((struct class_1465c7250_vtbl *)((void *)&g_1465c7250));
     this->f0x28_64 = 0;
     this->f0x30_64 = 0x41f000003f19999a;
     this->f0x38_64 = 0;
     this->f0x3e_64 = 0;
     this->f0x48_64 = 0;
     this->f0x50_16 = 0;
-    sub_1410eb400(this, 0x7e6f02d5, a2);
+    sub_1410eb400(((struct class_1465c7110 *)(this)), 0x7e6f02d5, ((uint64_t)(a2)));
     if (a3 == NULL) {
         return this;
     }
@@ -58,7 +58,7 @@ struct class_1465c7250 *class_1465c7250::ctor(struct class_14638b170 *a2, struct
     if (v1 == NULL) {
         return this;
     }
-    v2 = (struct s_1458df2b0_33 *)sub_141bf71f0(v1->f0x20_64);
+    v2 = (struct s_1458df2b0_33 *)sub_141bf71f0(((struct s_140212fd0_33 *)(v1->f0x20_64)));
     if (v2 == NULL) {
         return this;
     }
@@ -66,8 +66,8 @@ struct class_1465c7250 *class_1465c7250::ctor(struct class_14638b170 *a2, struct
     if (v3 == NULL || v3->f0x30_8 != 2) {
         return this;
     }
-    sub_144e72fd0(&local_40);
-    if ((uint8_t)sub_145123910(v3->f0x20_64, &local_40) != 0) {
+    sub_144e72fd0(((struct s_14242bfd0_0 *)(&local_40)));
+    if ((uint8_t)sub_145123910(((struct class_1463e5de0 *)(v3->f0x20_64)), ((struct s_1400095e0_35 *)(&local_40))) != 0) {
         this->f0x34_32 = local_40;
     }
     v4 = (struct s_1458df2b0_35 *)sub_144fe37f0(v3->f0x9c_32);
@@ -75,7 +75,7 @@ struct class_1465c7250 *class_1465c7250::ctor(struct class_14638b170 *a2, struct
         v5 = (void *)v4->f0x38_64;
         v6 = (uint32_t)sub_14519e820(v4->f0x30_32, v5, *(uint32_u *)(*(uint64_u *)&g_146cd95c0 + 104));
         if (v6 != -1) {
-            v7 = *(ptr_u *)(v4->f0x28_64 + ((uint64_t)*(uint32_u *)(v5 + (uint64_t)(v6 >> 4) * 144 + ((uint64_t)(v6 & 0xf) << 3) + 20) << 3));
+            v7 = ((struct s_1458df2b0_36 *)(*(ptr_u *)(v4->f0x28_64 + ((uint64_t)*(uint32_u *)(((char *)(v5)) + (uint64_t)(v6 >> 4) * 144 + ((uint64_t)(v6 & 0xf) << 3) + 20) << 3))));
             if (v7 != NULL) {
                 v8 = v7->f0x14_f32;
                 this->f0x30_f32 = f32_max_x86(as_f32((uint32_t)((uint128_t)as_u32(v8) ^ u128(0x8000000080000000, 0x8000000080000000))), v8);

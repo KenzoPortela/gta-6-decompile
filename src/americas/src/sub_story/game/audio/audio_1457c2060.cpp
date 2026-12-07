@@ -7,5 +7,5 @@
 void class_146682770::vf9()
 {
     sub_1407b1220(this);
-    sub_14179e740(this); return;
+    sub_14179e740(((struct class_146682670 *)(this))); return;
 }

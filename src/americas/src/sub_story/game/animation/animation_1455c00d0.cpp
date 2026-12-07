@@ -8,8 +8,8 @@ uint128_t class_14646fe50::vf67(void *a2)
     uint128_t v1, v2, v3, v4, v5;
     float v6, v7;
 
-    v1 = *(uint128_t *)((void *)this + 256);
-    v2 = *(uint128_t *)((void *)this + 272);
+    v1 = *(uint128_t *)(((char *)((void *)this)) + 256);
+    v2 = *(uint128_t *)(((char *)((void *)this)) + 272);
     v3 = v_fmul32x4(v_fsub32x4(v2, v1), u128(0x3f0000003f000000, 0x3f0000003f000000));
     *(uint128_t *)a2 = v_fmul32x4(v_fadd32x4(v2, v1), u128(0x3f0000003f000000, 0x3f0000003f000000));
     v4 = v_shuffle32x4(v_fmul32x4(v3, v3), 0, 0, 1, 2, 7);

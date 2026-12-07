@@ -13,10 +13,10 @@ struct class_14651ad40 *class_14651ad40::vf4()
 
     v1 = (struct s_1457d5f80_16 *)sub_14130ca10();
     if (v1 != NULL) {
-        ((struct class_14651ad40 *)((struct class_14651ad40 *)v1))->ctor((void *)this + 296, this->f0x18c_32, this->f0x270_8, this->f0x1ac_32, this->f0x288_8, (this->f0x2a9_8 & 8) >> 3);
+        ((struct class_14651ad40 *)((struct class_14651ad40 *)v1))->ctor(((struct s_14040bfb0_1 *)(((char *)((void *)this)) + 296)), this->f0x18c_32, this->f0x270_8, this->f0x1ac_32, this->f0x288_8, (this->f0x2a9_8 & 8) >> 3);
     }
-    v2 = (void *)v1 + 464;
-    v3 = (void *)this + 464;
+    v2 = ((char *)((void *)v1)) + 464;
+    v3 = ((char *)((void *)this)) + 464;
     if ((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(*(uint128_t *)v2, *(uint128_u *)v3)) & 7) != 0) {
         *(uint128_t *)v2 = *(uint128_t *)v3;
     }

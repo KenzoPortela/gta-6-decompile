@@ -24,7 +24,7 @@ __regs_t sub_144cb4c20(struct s_144dc9cb0_0 *a1, struct s_144cb4c20_1 *a2, uint3
 
     v1 = (struct s_144cb4f10_0 *)a2->f0x40_64;
     if (v1 != NULL) {
-        rax = sub_144dc9ca0(a1, a3, a5, &local_c,   &xmm0);
+        rax = ((int8_t (*)(FD_ANYARGS))sub_144dc9ca0)(a1, a3, a5, &local_c,   &xmm0);
         if ((uint8_t)rax != 0) {
             return __tailcall(sub_144cb4f10(v1, local_c));
         }
@@ -34,7 +34,7 @@ __regs_t sub_144cb4c20(struct s_144dc9cb0_0 *a1, struct s_144cb4c20_1 *a2, uint3
 
 uint64_t sub_144cb4c60(void *a1, struct s_144cb4c60_1 *a2)
 {
-    return sub_144cb4f10(a2->f0x40_64, *(uint32_u *)a1);
+    return ((uint64_t (*)(FD_ANYARGS))sub_144cb4f10)(a2->f0x40_64, *(uint32_u *)a1);
 }
 
 void sub_144cb4c70(struct s_144cb4c70_0 *a1, struct s_144cb4c70_1 *a2, uint32_t a3)

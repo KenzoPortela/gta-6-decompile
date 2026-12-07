@@ -10,8 +10,8 @@ void class_1465c0790::vf4(struct s_1407fe150_1 *a2)
     void *v1;
     uint64_t local_18;
 
-    sub_14548f140(a2->f0x1dc_32, a2->f0x1e0_64, *(uint32_u *)(this->f0x8_64 + 12), this->f0x78_64);
-    sub_141484fb0(a2->f0x1dc_32, a2->f0x1e0_64, &local_18, *(uint32_u *)(this->f0x8_64 + 12));
+    sub_14548f140(a2->f0x1dc_32, ((void *)(a2->f0x1e0_64)), *(uint32_u *)(this->f0x8_64 + 12), ((void *)(this->f0x78_64)));
+    sub_141484fb0(a2->f0x1dc_32, ((void *)(a2->f0x1e0_64)), &local_18, *(uint32_u *)(this->f0x8_64 + 12));
     v1 = (void *)local_18;
     if (v1 == NULL) {
         return;

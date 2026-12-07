@@ -71,7 +71,7 @@ int8_t sub_1440afa30(struct s_1440afa30_0 *a1)
     if ((*(uint8_t *)(a1->f0x10_64 + 356) & 4) != 0) {
         v4 = sub_1440afad0(v3);
     } else {
-        v4 = sub_1440afb10(v3);
+        v4 = ((uint64_t (*)(FD_ANYARGS))sub_1440afb10)(v3);
     }
     v5 = (struct s_1440afa30_32 *)a1->f0x10_64;
     return !(v5->f0x140_f32 >= as_f32((uint32_t)v4));

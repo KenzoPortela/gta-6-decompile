@@ -38,7 +38,7 @@ void class_1462e6510::vf47(void *a2, uint64_t a3, uint8_t a4, uint8_t a5)
     v1 = a5;
     if ((((this->f0xee_8 & 0x40) == 0) | (v1 ^ 1)) == 0) {
         a3 = (uint32_t)a3;
-        local_68 = *(uint128_t *)((void *)this + 112);
+        local_68 = *(uint128_t *)(((char *)((void *)this)) + 112);
         sub_144dc3790(&local_68, &local_58);
         v2 = v_fsub32x4(*(uint128_t *)a2, local_58);
         v3 = v_fmul32x4(v2, v2);
@@ -61,8 +61,8 @@ void class_1462e6510::vf47(void *a2, uint64_t a3, uint8_t a4, uint8_t a5)
             if (v9 != 0) {
                 v10 = 0;
                 do {
-                    if ((*(uint8_t *)((void *)v6 + (v10 << 2) + 446) & 1) != 0) {
-                        sub_144e74b90(*(uint64_u *)((void *)v6 + (v10 << 3) + 160), (__clobbered_rdx & 0xffffffffffffff00) | 16, (a3 & 0xffffffffffffff00) | 255);
+                    if ((*(uint8_t *)(((char *)((void *)v6)) + (v10 << 2) + 446) & 1) != 0) {
+                        sub_144e74b90(((void *)(*(uint64_u *)(((char *)((void *)v6)) + (v10 << 3) + 160))), (__clobbered_rdx & 0xffffffffffffff00) | 16, (a3 & 0xffffffffffffff00) | 255);
                     }
                     v10 = v10 + 1;
                 } while (v9 != v10);
@@ -74,7 +74,7 @@ void class_1462e6510::vf47(void *a2, uint64_t a3, uint8_t a4, uint8_t a5)
     v13 = v_fround_rtz32x4(v_fmul32x4(v_fmuladd32x4(v_fmuladd32x4(v_fneg32x4(v12), u128(0x4200000042000000, 0x4200000042000000), u128(0x3f8000003f800000, 0x3f8000003f800000)), v12, v12), v11));
     v14 = v_truncsats32to16x4(v_ftosi_rtz32x4(v13));
     v15 = v_shuffle32x4(v_shuffle32x4(v11, v_fmuladd32x4(v_fneg32x4(v13), u128(0x4200000042000000, 0x4200000042000000), v11), 4, 5, 2, 3), ((uint128_t)v14 << 64) | v14, 0, 1, 2, 4);
-    *(uint128_t *)((void *)this + 112) = v15;
+    *(uint128_t *)(((char *)((void *)this)) + 112) = v15;
     if ((uint8_t)a3 != 0) {
         v16 = (uint64_t)this->vt->vf52;
         if (v16 != (uint64_t)class_1462e68f0__vf52) {
@@ -111,7 +111,7 @@ void class_1462e6510::vf47(void *a2, uint64_t a3, uint8_t a4, uint8_t a5)
     } else if (((a4 ^ 1) | ((this->f0xee_8 & 0x40) == 0)) == 0) {
         v19 = (struct s_1452ae150_34 *)sub_1424e2930(this->f0x9c_32);
         if (v19->f0x11d_8 == 0) {
-            *(uint128_t *)((void *)v19 + 144) = *(uint128_t *)a2;
+            *(uint128_t *)(((char *)((void *)v19)) + 144) = *(uint128_t *)a2;
         }
     }
     return;

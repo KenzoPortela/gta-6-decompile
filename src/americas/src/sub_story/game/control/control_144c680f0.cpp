@@ -7,5 +7,5 @@
 
 uint64_t sub_144c680f0(uint64_t a1)
 {
-    return ((struct class_146705380 *)((struct class_146705380 *)sub_144f97130(160)))->ctor(a1);
+    return ((uint64_t)(((struct class_146705380 *)((struct class_146705380 *)sub_144f97130(160)))->ctor(a1)));
 }

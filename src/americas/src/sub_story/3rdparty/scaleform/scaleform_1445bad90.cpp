@@ -16,7 +16,7 @@ uint64_t class_146637080::vf70(uint64_t a2)
         if ((self->f0x6a_8 & 0x10) == 0) {
             return VCALL(v1, 70)(v1, a2);
         }
-        self = *(ptr_u *)(*(uint64_u *)(self->f0x20_64 + 16) + 88);
+        self = ((struct class_146637080 *)(*(ptr_u *)(*(uint64_u *)(self->f0x20_64 + 16) + 88)));
     }
     return (uint64_t)self;
 }

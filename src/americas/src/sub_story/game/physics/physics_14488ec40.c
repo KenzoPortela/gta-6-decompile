@@ -34,7 +34,7 @@ void sub_14488ec40(struct s_14488ec40_0 *a1)
         v6 = (struct s_140add3d0_0 *)v5->f0xa0_64;
         if (v6 != NULL) {
             sub_1454f86a0(&local_50, *(uint32_u *)(a1->f0x48_64 + 96), 0);
-            sub_142aa8360(local_48, local_50, 0);
+            ((struct s_142aa8360_0 * (*)(FD_ANYARGS))sub_142aa8360)(local_48, local_50, 0);
             sub_140add3d0(v6, local_48);
             v4 = a1->f0x134_32;
         }

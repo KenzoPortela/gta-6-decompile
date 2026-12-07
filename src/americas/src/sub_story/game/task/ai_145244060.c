@@ -69,10 +69,10 @@ float sub_145244060(struct s_145244060_0 *a1, float a2, uint128_t a3, uint64_t a
         v25 = insert128(0x3f800000, as_u32(v24 * 0.5f), 0, 32);
     }
     v26 = (uint128_t)as_u32(v23 * v10);
-    sub_145244440(a1, v13, v12, a4, v25,   &v27);
+    ((uint128_t (*)(FD_ANYARGS))sub_145244440)(a1, v13, v12, a4, v25,   &v27);
     v7->f0x8_32 = v27;
     v7->f0xc_32 = 0x3f800000;
-    sub_145244440(v26,   &v28);
+    ((uint128_t (*)(FD_ANYARGS))sub_145244440)(v26,   &v28);
     v9->f0x8_32 = v28;
     v9->f0xc_32 = 0x3f800000;
     v29 = v7->f0x0_f32;

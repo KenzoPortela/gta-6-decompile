@@ -32,7 +32,7 @@ int8_t sub_144da6e60(uint64_t a1, uint32_t a2, struct s_144da6e60_2 *a3, uint32_
             v8 = atomic_cas32(v6, (uint32_t)v7, (uint32_t)(v7 + 1));
             v9 = (uint32_t)v7 == v8;
             if ((uint32_t)v7 == v8) {
-                v10 = sub_140005d90(v5, a4, (uint32_t)v4,   &v11);
+                v10 = ((void * (*)(FD_ANYARGS))sub_140005d90)(v5, a4, (uint32_t)v4,   &v11);
                 v12 = v10 == 0;
                 if (!v12) {
                     v11 = *(uint128_t *)(v10 + 32);

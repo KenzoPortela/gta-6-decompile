@@ -47,7 +47,7 @@ void sub_1453bf040(struct s_1453bf040_0 *a1, struct s_1453bf040_1 *a2, struct s_
                 v14 = ((fn_t)v13)(a1, a3, a4);
             }
         } else {
-            class_146636e50__vf9((struct class_146636e50 *)a1, a3, a4,   &v14);
+            ((__regs_t (*)(FD_ANYARGS))class_146636e50__vf9)((struct class_146636e50 *)a1, a3, a4,   &v14);
         }
         if ((uint32_t)v14 != 1) {
             if ((uint32_t)v14 == 2) {

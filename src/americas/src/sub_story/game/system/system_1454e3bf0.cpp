@@ -27,9 +27,9 @@ uint64_t sub_1454e3bf0(uint32_t a1)
         v4 = ((uint64_t)v2 << 3) - 8;
         v5 = 0;
         for (;;) {
-            v6 = *(ptr_u *)(v3 + v5);
+            v6 = ((struct class_1463e2310 *)(*(ptr_u *)(((char *)(v3)) + v5)));
             ((struct class_1463e2020 *)((struct class_1463e2020 *)local_60))->ctor_97();
-            v7 = sub_144edd980(v6, local_60);
+            v7 = ((uint64_t)(sub_144edd980(v6, ((struct s_1400fcfb0_32 *)(local_60)))));
             if ((uint8_t)v7 != 0) {
                 return v7;
             }

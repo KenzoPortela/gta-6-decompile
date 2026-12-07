@@ -11,14 +11,14 @@ int32_t class_1462f8a10::vf3(int32_t a2, uint32_t a3)
 {
     uint32_t v1, v2;
 
-    if ((uint8_t)sub_1453df180(this->f0xf0_16, this->f0xf8_64) != 0) {
+    if ((uint8_t)sub_1453df180(this->f0xf0_16, ((void *)(this->f0xf8_64))) != 0) {
         return 0;
     }
     if ((this->f0x105_8 & 0x40) != 0) {
         if (a3 != 1) {
             v1 = 0;
         } else {
-            sub_145309ff0(this, 9);
+            sub_145309ff0(((struct s_14012eab0_0 *)(this)), 9);
             this->f0x105_8 = this->f0x105_8 & 0xbf;
             v1 = 0;
         }
@@ -169,7 +169,7 @@ void sub_1453df1a0(struct class_1462f8a10 *a1)
     if (a1->f0xb0_64 != 0) {
         v1 = 6;
     } else {
-        if ((uint8_t)sub_1407e1770(a1) == 0) {
+        if ((uint8_t)sub_1407e1770(((struct s_14012eab0_0 *)(a1))) == 0) {
             return;
         }
         if ((a1->f0x104_8 & 0x20) != 0) {
@@ -179,5 +179,5 @@ void sub_1453df1a0(struct class_1462f8a10 *a1)
             v1 = 1;
         }
     }
-    sub_145309ff0(a1, v1); return;
+    sub_145309ff0(((struct s_14012eab0_0 *)(a1)), v1); return;
 }

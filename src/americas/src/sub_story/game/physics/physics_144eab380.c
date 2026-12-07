@@ -56,7 +56,7 @@ float sub_144eab380(struct s_144eab380_0 *a1)
         }
     }
     if (*(uint8_t *)(*(uint64_u *)&g_14ab7f990 + 397) == 1) {
-        sub_144eab540(a1,   &v11);
+        ((void (*)(FD_ANYARGS))sub_144eab540)(a1,   &v11);
         if (!(as_f32((uint32_t)v11) > as_f32(v8))) {
             v8 = v11;
         }

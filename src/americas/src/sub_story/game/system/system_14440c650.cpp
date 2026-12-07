@@ -17,9 +17,9 @@ int32_t class_14660ff50::vf4()
     } else {
         *(uint64_u *)local_20 = 0;
         *(uint8_t *)&local_20[8] = 0;
-        sub_14027f860(local_20, v1);
-        v2 = (uint32_t)sub_14526ac60(local_20);
-        sub_144de8220(local_20);
+        sub_14027f860(((struct s_140018d40_0 *)(local_20)), v1);
+        v2 = (uint32_t)sub_14526ac60(((struct s_140018d40_0 *)(local_20)));
+        sub_144de8220(((struct s_140018d40_0 *)(local_20)));
     }
     return v2;
 }

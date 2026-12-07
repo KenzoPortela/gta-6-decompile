@@ -49,7 +49,7 @@ void sub_14589bde0(struct s_14589bde0_0 *a1)
     v6 = (struct s_14589bde0_34 *)a1->f0x18_64;
     v7 = a1->f0x48_8;
     local_f8 = v1;
-    sub_144e75ec0(&local_f8, 0,   &v8);
+    ((uint64_t (*)(FD_ANYARGS))sub_144e75ec0)(&local_f8, 0,   &v8);
     v9 = v3->f0x9c_32;
     v10 = sub_144e238f0(v9);
     if (*(uint8_t *)&g_14a9b0528 != 0) {
@@ -131,7 +131,7 @@ void sub_14589bde0(struct s_14589bde0_0 *a1)
             v41 = rsqrtps(v40);
             v42 = v_fmul32x4(v37, v_fmuladd32x4(v_fmuladd32x4(u128(0xbf000000bf000000, 0xbf000000bf000000), v_fmul32x4(v_fmul32x4(v41, v41), v40), u128(0x3f0000003f000000, 0x3f0000003f000000)), v41, v41));
             v43 = (uint128_t)as_u32(v27 * v5->f0x4c_f32);
-            v44 = sub_144da28f0(v3->f0x9c_32, (uint8_t)v33);
+            v44 = ((int32_t (*)(FD_ANYARGS))sub_144da28f0)(v3->f0x9c_32, (uint8_t)v33);
             local_108 = v42;
             local_118 = v_fmuladd32x4(v42, v_shuffle32x4(v43, v43, 0, 0, 0, 0), v1);
             local_128 = v1;

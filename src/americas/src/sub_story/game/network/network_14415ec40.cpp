@@ -9,7 +9,7 @@
 
 uint64_t sub_14415ec40(void)
 {
-    return sub_1403c9020(&g_1499fd468);
+    return sub_1403c9020(((struct s_140008d40_0 *)(&g_1499fd468)));
 }
 
 void sub_14415ec50(void)

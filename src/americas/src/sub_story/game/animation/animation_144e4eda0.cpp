@@ -40,7 +40,7 @@ int8_t class_14668bea0::vf2()
             this->f0x8_16 = v11;
             return 1;
         }
-        if ((uint8_t)sub_144e4ee70((void *)this + 64) != 0) {
+        if ((uint8_t)sub_144e4ee70(((struct s_140311890_0 *)(((char *)((void *)this)) + 64))) != 0) {
             v10 = (uint32_t)this->f0x8_16 & 0xfffffff7;
             v11 = v10 & 0xffef;
             this->f0x8_16 = v11;
@@ -58,7 +58,7 @@ int8_t class_14668b6e0::vf2()
 {
     uint64_t rdx;
 
-    sub_144e4eea0((void *)this + 64, rdx);
+    sub_144e4eea0(((struct s_140311890_0 *)(((char *)((void *)this)) + 64)), rdx);
     return 1;
 }
 

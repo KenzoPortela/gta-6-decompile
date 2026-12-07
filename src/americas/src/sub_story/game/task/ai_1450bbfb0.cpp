@@ -17,9 +17,9 @@ struct class_1465e8fd0 *class_1465e8fd0::ctor_3(void *a2, uint64_t a3, uint64_t 
 
     v1 = a5;
     ((struct class_146315c50 *)((struct class_146315c50 *)self))->ctor();
-    self->vt = (void *)&g_1465e8fd0;
+    self->vt = ((struct class_1465e8fd0_vtbl *)((void *)&g_1465e8fd0));
     self->f0x28_64 = 0;
-    *(uint128_t *)((void *)self + 16) = 0;
+    *(uint128_t *)(((char *)((void *)self)) + 16) = 0;
     self->f0x20_32 = 0;
     self->f0x30_32 = 0xffffffff;
     self->f0x38_16 = 0;
@@ -27,7 +27,7 @@ struct class_1465e8fd0 *class_1465e8fd0::ctor_3(void *a2, uint64_t a3, uint64_t 
     ((struct class_146315c50 *)((struct class_146315c50 *)&self->f0x40_64))->ctor();
     self->f0x40_64 = (uint64_t)&g_1465e8fd0;
     self->f0x68_64 = 0;
-    *(uint128_t *)((void *)self + 80) = 0;
+    *(uint128_t *)(((char *)((void *)self)) + 80) = 0;
     self->f0x60_32 = 0;
     self->f0x70_32 = 0xffffffff;
     self->f0x78_16 = 0;
@@ -35,7 +35,7 @@ struct class_1465e8fd0 *class_1465e8fd0::ctor_3(void *a2, uint64_t a3, uint64_t 
     ((struct class_146315c50 *)((struct class_146315c50 *)&self->f0x80_64))->ctor();
     self->f0x80_64 = (uint64_t)&g_1465e8fd0;
     self->f0xa8_64 = 0;
-    *(uint128_t *)((void *)self + 144) = 0;
+    *(uint128_t *)(((char *)((void *)self)) + 144) = 0;
     self->f0xa0_32 = 0;
     self->f0xb0_32 = 0xffffffff;
     self->f0xb8_16 = 0;
@@ -43,10 +43,10 @@ struct class_1465e8fd0 *class_1465e8fd0::ctor_3(void *a2, uint64_t a3, uint64_t 
     self->f0xd8_64 = a3;
     self->f0xe0_64 = a4;
     self->f0xe8_64 = v1;
-    sub_144dfa150(a2, (void *)self + 240);
+    sub_144dfa150(a2, ((char *)((void *)self)) + 240);
     sub_1450bc1a0(a2, &local_78);
-    *(uint128_t *)((void *)self + 256) = local_78;
-    *(v256_u *)((void *)self + 272) = v256(0, 0, 0, 0);
+    *(uint128_t *)(((char *)((void *)self)) + 256) = local_78;
+    *(v256_u *)(((char *)((void *)self)) + 272) = v256(0, 0, 0, 0);
     v2 = (struct s_1450bbfb0_32 *)sub_144df3760(a2, 0);
     v3 = *(uint64_u *)(v2->f0x0_64 + 16);
     if (v3 != (uint64_t)class_1465e6020__vf2) {
@@ -76,6 +76,6 @@ struct class_1465e8fd0 *class_1465e8fd0::ctor_3(void *a2, uint64_t a3, uint64_t 
 
 void sub_1450bc1a0(void *a1, void *a2)
 {
-    *(v256_u *)a2 = *(v256_u *)(a1 + 240);
+    *(v256_u *)a2 = *(v256_u *)(((char *)(a1)) + 240);
     return;
 }

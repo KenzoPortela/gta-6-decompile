@@ -18,7 +18,7 @@ int32_t sub_144042500(void)
     } else {
         ((struct class_1461acf90 *)((struct class_1461acf90 *)local_98))->ctor(v1);
         *(uint64_u *)&g_1474e0030 = 0;
-        v2 = sub_1423164d0(*(uint64_u *)&g_1474e0000 + 24, local_98);
+        v2 = sub_1423164d0(((struct s_140218690_34 *)(*(uint64_u *)&g_1474e0000 + 24)), ((struct class_1461acf90 *)(local_98)));
     }
     return v2;
 }

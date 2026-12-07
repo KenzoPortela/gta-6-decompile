@@ -111,7 +111,7 @@ void sub_14544b420(struct s_14544b960_0 *a1, struct s_14544b420_1 *a2, struct s_
         *(uint128_t *)&local_2c8[48] = 0;
         *(uint128_u *)&local_2c8[72] = 0;
         sub_144dd3330(a2->f0x10_32, &local_680);
-        sub_144dd3140(a1, local_680, v6, local_2c8,   &a1,   &a3,   &a2,   &v7);
+        ((uint64_t (*)(FD_ANYARGS))sub_144dd3140)(a1, local_680, v6, local_2c8,   &a1,   &a3,   &a2,   &v7);
         if (v7->f0x48_64 == 0) {
             *(uint8_t *)&local_2ee[28] = *(uint8_t *)&local_2ee[28] | 0x82;
             v2 = 0;
@@ -317,7 +317,7 @@ L_b4:
         *(uint8_t *)&local_6e[22] = 0;
     }
     sub_1452b3020(local_3e8, 0x4e488da2);
-    if (*(uint8_t *)(sub_144dd26c0(a1->f0x40_64, 162)   + 48) != 3) {
+    if (*(uint8_t *)(((void * (*)(FD_ANYARGS))sub_144dd26c0)(a1->f0x40_64, 162)   + 48) != 3) {
         v11 = 0;
     } else {
         v12 = (struct s_14544b960_35 *)sub_144dd26c0(a1->f0x40_64);
@@ -352,7 +352,7 @@ L_b4:
                                             v26 = (struct s_14544b960_45 *)sub_144dd3550(v25, local_3f0, 10);
                                             if (v26 != NULL) {
                                                 v27 = sub_14077d830(v26->f0x8_8);
-                                                sub_144fc2180(0, "PropMaterial",   &v28);
+                                                ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, "PropMaterial",   &v28);
                                                 v29 = *(uint32_u *)&local_3e8[68];
                                                 if (v29 != 0) {
                                                     v30 = (uint64_t)local_3a0;

@@ -16,7 +16,7 @@ uint32_t sub_143ceca70(struct s_143ceca70_0 *a1, uint64_t a2)
     v1 = a1->f0xc4_32;
     if (v1 == a1->f0xc0_32) {
         v2 = v1 >> 1;
-        sub_145b6c4c0((void *)a1 + 192, (v1 > 1 ? v2 : 1) + v1, (uint8_t)v2);
+        ((void (*)(FD_ANYARGS))sub_145b6c4c0)((void *)a1 + 192, (v1 > 1 ? v2 : 1) + v1, (uint8_t)v2);
         v3 = a1->f0xc4_32;
     } else {
         v3 = v1;

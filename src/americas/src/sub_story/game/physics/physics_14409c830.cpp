@@ -18,7 +18,7 @@ int32_t sub_14409c830(struct s_14409c830_0 *a1)
         v5 = v4 << 3;
         v6 = 0;
         do {
-            v1 = sub_142ba1010(*(uint64_u *)(v3 + v6), (uint32_t)v1);
+            v1 = sub_142ba1010(((void *)(*(uint64_u *)(v3 + v6))), (uint32_t)v1);
             v6 = v6 + 8;
         } while (v5 != v6);
     }

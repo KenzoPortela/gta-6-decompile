@@ -74,22 +74,22 @@ int8_t class_146617190::vf4(struct s_14004dc20_0 *a2)
     local_104 = 0;
     local_110 = v4;
     v6 = 0;
-    v7 = (void *)v3 + 5336;
+    v7 = ((char *)((void *)v3)) + 5336;
     v8 = v4;
     v9 = (uint32_t)v4;
     do {
         if (v6 >= v3->f0x1c98_32) goto continue_b23;
         v10 = *(uint32_u *)v7;
         if (v10 == 0x1ffff) goto continue_b23;
-        v11 = *(ptr_u *)&g_14abb6918;
+        v11 = ((struct s_140001440_34 *)(*(ptr_u *)&g_14abb6918));
         v12 = v10 & 0x1ffff;
         v13 = *(uint32_u *)(v11->f0x28_64 + ((uint64_t)v12 << 2));
         if ((~v13 & v11->f0x30_32) != 0) goto continue_b23;
         if ((v13 & 0x7fe0000) != (v10 & 0xfffe0000)) goto continue_b23;
         v14 = (void *)v11->f0x0_64;
         if (v14 == NULL) goto continue_b23;
-        v15 = v14 + v12 * v11->f0x8_32;
-        v16 = *(uint32_u *)(v15 + 156);
+        v15 = ((char *)(v14)) + v12 * v11->f0x8_32;
+        v16 = *(uint32_u *)(((char *)(v15)) + 156);
         v17 = (struct s_1443fdda0_36 *)sub_145311f50(v16);
         if (v17 != NULL) {
             v18 = (void *)sub_145311e70(v17);
@@ -97,13 +97,13 @@ int8_t class_146617190::vf4(struct s_14004dc20_0 *a2)
             if ((uint8_t)sub_145311e60(v18) != 0) {
                 v19 = (struct s_142648bd0_0 *)v17->f0xe0_64;
                 if (v19 != NULL) {
-                    v20 = sub_144edb7b0(v16);
+                    v20 = ((uint64_t)(sub_144edb7b0(v16)));
                     if (v20 != 0) {
-                        v21 = (struct s_1443fdda0_37 *)sub_145451d80(v20);
+                        v21 = (struct s_1443fdda0_37 *)sub_145451d80(((void *)(v20)));
                         if (v21 != NULL && (v21->f0x3d_8 & 0x40) == 0) {
-                            local_c8 = *(uint128_t *)(v15 + 112);
+                            local_c8 = *(uint128_t *)(((char *)(v15)) + 112);
                             sub_144dc3790(&local_c8, &local_d8);
-                            sub_144ff9ee0(local_f0, &local_e8, 0);
+                            sub_144ff9ee0(((struct class_1464029b0 *)(local_f0)), &local_e8, 0);
                             v22 = local_d8;
                             local_88 = local_e8;
                             local_98 = v22;
@@ -140,7 +140,7 @@ int8_t class_146617190::vf4(struct s_14004dc20_0 *a2)
         v8 = local_110;
     continue_b23:
         v6 = v6 + 1;
-        v7 = v7 + 40;
+        v7 = ((char *)(v7)) + 40;
         v9 = (uint32_t)v9 - 1;
     } while (v8 != v6);
     v36 = local_100;

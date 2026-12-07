@@ -12,5 +12,5 @@ void class_146677980::vf4()
     if (v1 == 0) {
         return;
     }
-    sub_144ec82c0(*(uint64_u *)(this->f0x28_64 + 16), v1); return;
+    sub_144ec82c0(((struct s_140034d40_0 *)(*(uint64_u *)(this->f0x28_64 + 16))), v1); return;
 }

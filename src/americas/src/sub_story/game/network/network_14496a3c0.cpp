@@ -10,7 +10,7 @@ int32_t sub_14496a3c0(struct class_146696f80 *a1, uint32_t a2)
 {
     uint8_t local_20[20];
 
-    ((struct class_146696f80 *)(a1))->vf11(local_20, a2);
+    ((struct class_146696f80 *)(a1))->vf11(((uint64_t)(local_20)), a2);
     return *(uint32_u *)&local_20[16];
 }
 
@@ -34,7 +34,7 @@ int32_t sub_14496a3e0(struct s_14496a3e0_0 *a1)
             v3 = (struct s_14496a3e0_33 *)local_10;
         }
     }
-    v6 = sub_14496a3c0(v3->f0x10_64, v1->f0x8_32);
+    v6 = sub_14496a3c0(((struct class_146696f80 *)(v3->f0x10_64)), v1->f0x8_32);
     *(uint64_u *)a1->f0x8_64 = (uint32_t)v6;
     return v6;
 }

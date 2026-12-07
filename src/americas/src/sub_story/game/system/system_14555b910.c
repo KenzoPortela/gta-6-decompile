@@ -98,6 +98,6 @@ uint64_t sub_14555b910(void *a1, uint32_t a2, struct s_14555b910_2 *a3, uint8_t 
         }
     }
     sub_144d9c180(a3);
-    sub_144d9c130(a3, 24);
+    ((void (*)(FD_ANYARGS))sub_144d9c130)(a3, 24);
     return 0;
 }

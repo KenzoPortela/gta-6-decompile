@@ -32,7 +32,7 @@ struct class_146533e80 *class_146533e80::vf0(uint32_t a2)
 {
     sub_143b9dae0(this);
     if (a2 != 0) {
-        sub_144d9c130(this, 32);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 32);
     }
     return this;
 }

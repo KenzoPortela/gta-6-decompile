@@ -18,7 +18,7 @@ struct class_146544870 *class_146544870::vf0(uint64_t a2)
     this->f0x24_32 = 0;
     v1 = (void *)this->f0x28_64;
     if ((uint64_t)this + 48 != (uint64_t)v1 && v1 != NULL) {
-        sub_144d9c130(v1);
+        sub_144d9c130(((uint64_t)(v1)));
         a2 = (uint32_t)a2;
     }
     this->f0x20_32 = 4;
@@ -26,7 +26,7 @@ struct class_146544870 *class_146544870::vf0(uint64_t a2)
     if ((uint32_t)a2 == 0) {
         return this;
     }
-    v2 = *(ptr_u *)&g_14a4b9970;
+    v2 = ((struct class_146628a10 *)(*(ptr_u *)&g_14a4b9970));
     v3 = ((uint64_t)this - v2->f0x0_64) / v2->f0x8_32;
     v4 = (*(uint32_u *)(v2->f0x28_64 + ((uint64_t)v3 << 2)) & 0xfffe0000) | v3;
     v5 = v4 < 0xfffe0000 ? v4 + 0x20000 : (v3 & 0x1ffff) | 0x20000;

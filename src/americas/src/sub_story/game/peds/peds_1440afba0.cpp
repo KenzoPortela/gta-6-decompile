@@ -29,11 +29,11 @@ void sub_1440afba0(struct s_1440afba0_0 *a1, void *a2, uint32_t a3)
     if (v1 == NULL) {
         return;
     }
-    v2 = (struct s_1440afba0_32 *)sub_144fa1860(*(uint32_u *)(v1 + 156));
+    v2 = (struct s_1440afba0_32 *)sub_144fa1860(*(uint32_u *)(((char *)(v1)) + 156));
     if (v2 != NULL) {
         v2->f0xe4c_8 = v2->f0xe4c_8 | 4;
     }
-    v3 = (struct s_142871690_1 *)sub_140548d40(v1);
+    v3 = (struct s_142871690_1 *)sub_140548d40(((struct s_1400016d0_33 *)(v1)));
     if (v3 == NULL) {
         return;
     }
@@ -41,14 +41,14 @@ void sub_1440afba0(struct s_1440afba0_0 *a1, void *a2, uint32_t a3)
     if (v4 != NULL) {
         if ((int8_t)v4->f0x164_8 < 0) goto L_b13;
         sub_145a8a9a0(v4, v1);
-        sub_145a77ad0((void *)a1 + 16);
+        sub_145a77ad0(((char *)((void *)a1)) + 16);
         v5 = (struct class_1462f97e0 *)a1->f0x10_64;
         if (v5 != NULL) {
             v5->vt->vf0_deleting_dtor(v5, 1);
         }
         a1->f0x10_64 = 0;
     }
-    v6 = (struct class_1462f97e0 *)sub_144d9c160(368, 16);
+    v6 = (struct class_1462f97e0 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(368, 16);
     if (v6 != NULL) {
         ((struct class_1462f97e0 *)(v6))->ctor();
         v7 = (struct class_1462f97e0 *)a1->f0x10_64;
@@ -69,7 +69,7 @@ void sub_1440afba0(struct s_1440afba0_0 *a1, void *a2, uint32_t a3)
         v6 = (struct class_1462f97e0 *)a1->f0x10_64;
     }
     local_48 = *(uint128_t *)a2;
-    ((struct class_1462f97e0 *)(v6))->sub_142871690(v3, &local_48, v1, 0);
+    ((struct class_1462f97e0 *)(v6))->sub_142871690(v3, &local_48, ((struct s_1400016d0_33 *)(v1)), 0);
     v9 = a1->f0x10_64 + 356;
     *(uint8_t *)v9 = *(uint8_t *)v9 | 0x80;
     v4 = (struct class_1462f97e0 *)a1->f0x10_64;
@@ -79,7 +79,7 @@ void sub_1440afba0(struct s_1440afba0_0 *a1, void *a2, uint32_t a3)
 L_b13:
     v10 = a3 + *(uint32_u *)&g_14abbef40;
     local_58 = *(uint128_t *)a2;
-    sub_1413d2c00(v4, &local_58, 0, 0.0, v10);
+    sub_1413d2c00(v4, ((uint64_t)(&local_58)), 0, 0.0, v10);
     *(uint128_t *)(a1->f0x10_64 + 256) = *(uint128_t *)a2;
     v11 = a1->f0x10_64 + 356;
     *(uint8_t *)v11 = *(uint8_t *)v11 | 0x80;

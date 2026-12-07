@@ -16,7 +16,7 @@ void *class_14672fdc0::vf8(void *a2, void *a3)
     uint8_t local_25;
     uint32_t local_24;
 
-    sub_14130dfc0(&local_25, a3 + 16, &local_24);
+    sub_14130dfc0(&local_25, ((struct s_14130dfc0_1 *)(((char *)(a3)) + 16)), &local_24);
     if (local_25 != 1) {
         ((struct class_14663e700 *)((struct class_14663e700 *)this))->vf8(a2, a3);
     } else {
@@ -27,10 +27,10 @@ void *class_14672fdc0::vf8(void *a2, void *a3)
         } else {
             if (v2 != 1) {
                 v4 = (void *)(this->f0x58_64 + ((uint64_t)v1 << 2));
-                memmove(v4, v4 + 4, (v2 + ~(uint64_t)v1) << 2);
+                memmove(v4, ((char *)(v4)) + 4, (v2 + ~(uint64_t)v1) << 2);
                 this->f0x60_64 = this->f0x60_64 - 1;
             } else {
-                sub_145f3b810((void *)this + 88, this->f0x70_64, 0);
+                sub_145f3b810(((struct s_141496eb0_0 *)(((char *)((void *)this)) + 88)), ((void *)(this->f0x70_64)), 0);
             }
             v3 = 1;
         }

@@ -183,7 +183,7 @@ void sub_143c49910(void)
                 *(uint32_u *)&local_260[8] = v35;
                 *(uint64_u *)local_270 = v36;
                 *(uint32_u *)&local_270[8] = v37;
-                sub_1455c0400(local_270, local_260, (uint8_t)v37);
+                ((void (*)(FD_ANYARGS))sub_1455c0400)(local_270, local_260, (uint8_t)v37);
                 v38 = *(uint32_u *)&local_480[4];
                 if (v38 != 0) {
                     v39 = *(uint32_u *)&g_1492d7c70;

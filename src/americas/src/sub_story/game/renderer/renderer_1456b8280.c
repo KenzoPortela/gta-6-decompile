@@ -27,7 +27,7 @@ int32_t sub_1456b8280(struct s_1456b8280_0 *a1, void *a2, struct s_1456b8280_2 *
     uint8_t local_90[10];
 
     v1 = (void *)a1 + 1184;
-    sub_145487a00(v1,   &v2);
+    ((void (*)(FD_ANYARGS))sub_145487a00)(v1,   &v2);
     a1->f0x4c0_64 = 0;
     v3 = a3 == NULL;
     if (v3) {

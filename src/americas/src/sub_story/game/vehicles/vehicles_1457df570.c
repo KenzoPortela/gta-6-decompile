@@ -217,15 +217,15 @@ L_b4:
         a1->f0x27_8 = a1->f0x27_8 + 1;
         return;
     }
-    sub_140d55ce0(v3->f0x18_32, v3->f0x1c_32,   &v21);
+    ((uint64_t (*)(FD_ANYARGS))sub_140d55ce0)(v3->f0x18_32, v3->f0x1c_32,   &v21);
     v22 = f32_max_x86(0.0f, as_f32((uint32_t)v21));
     a1->f0x3c_f32 = v22;
     if (v3->f0x2f_8 == 0) {
-        sub_140d55ce0(v3->f0x10_32, v3->f0x14_32,   &v23);
+        ((uint64_t (*)(FD_ANYARGS))sub_140d55ce0)(v3->f0x10_32, v3->f0x14_32,   &v23);
         v22 = as_f32((uint32_t)v23);
     }
     a1->f0x38_f32 = f32_max_x86(0.0f, v22);
-    sub_140d55ce0(v3->f0x20_32, v3->f0x24_32,   &v24);
+    ((uint64_t (*)(FD_ANYARGS))sub_140d55ce0)(v3->f0x20_32, v3->f0x24_32,   &v24);
     a1->f0x40_f32 = f32_max_x86(0.0f, as_f32((uint32_t)v24));
     sub_145309ff0(a1, 2);
     return;

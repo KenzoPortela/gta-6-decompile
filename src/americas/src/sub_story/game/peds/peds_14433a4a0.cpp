@@ -13,7 +13,7 @@ void sub_14433a4a0(void *a1)
     struct s_14433a4a0_32 *v1;
     struct s_1403c96c0_0 *v2;
 
-    v1 = *(ptr_u *)a1;
+    v1 = ((struct class_1462e6510 *)(*(ptr_u *)a1));
     v2 = (struct s_1403c96c0_0 *)sub_140adfb80(v1->f0x9c_32);
     if (v2 == NULL) {
         ((struct class_1462e6510 *)((struct class_1462e6510 *)v1))->class_14633e180__vf79_off1(); return;

@@ -29,7 +29,7 @@ int8_t sub_1450c9a60(struct s_1450c9a60_0 *a1, uint32_t a2, struct s_1450c9a60_2
     if (v2 != (uint64_t)class_1462e68f0__vf32) {
         v3 = (struct s_1450c9a60_33 *)((fn_t)v2)(v1, class_1462e68f0__vf32);
     } else {
-        v3 = (struct s_1450c9a60_33 *)sub_144e258f0(v1, 32);
+        v3 = (struct s_1450c9a60_33 *)((uint64_t (*)(FD_ANYARGS))sub_144e258f0)(v1, 32);
     }
     if (v3 == NULL) {
         return 0;

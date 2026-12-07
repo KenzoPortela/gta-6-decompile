@@ -9,7 +9,7 @@
 void class_14670bb00::vf16(struct class_1463cd830 *a2, uint64_t a3)
 {
     if (this->f0x98_8 == 1) {
-        sub_141423720(this, a2, (a3 & 0xffffffffffff0000) | 2, 0);
+        sub_141423720(((struct class_146707380 *)(this)), a2, (a3 & 0xffffffffffff0000) | 2, 0);
         this->f0x98_8 = 0;
     }
     return;

@@ -19,7 +19,7 @@ int32_t class_1465f8e30::vf19()
         v5 = 0;
         v2 = 0;
         do {
-            v6 = sub_144ddb170(*(uint16_u *)(v3 + v5));
+            v6 = sub_144ddb170(*(uint16_u *)(((char *)(v3)) + v5));
             v5 = v5 + 4;
             v2 = v2 + (uint8_t)v6;
         } while (v4 != v5);

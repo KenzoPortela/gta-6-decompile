@@ -25,7 +25,7 @@ struct class_1465a7c30 *class_1465a7c30::vf0(uint32_t a2)
     struct s_1440f94e0_32 *v8;
     bool v17;
 
-    sub_14173fb60((void *)this + 0x3da0);
+    sub_14173fb60(((struct s_14096a6c0_0 *)(((char *)((void *)this)) + 0x3da0)));
     v1 = (struct s_1452e2b10_0 *)this->f0x3d58_64;
     if (v1 != NULL) {
         sub_1452e2b10(v1, this->f0x3d50_16);
@@ -43,23 +43,23 @@ struct class_1465a7c30 *class_1465a7c30::vf0(uint32_t a2)
     this->f0x3d30_64 = 0;
     this->f0x3630_64 = 41;
     this->f0x3580_64 = 5;
-    sub_143819a10((void *)this + 0x2b40);
+    sub_143819a10(((struct s_143819a10_0 *)(((char *)((void *)this)) + 0x2b40)));
     this->f0x2810_64 = 10;
-    sub_144e510e0((void *)this + 0x2780);
+    sub_144e510e0(((struct class_1463708a0 *)(((char *)((void *)this)) + 0x2780)));
     this->f0x26b0_64 = 18;
-    sub_14179c940((void *)this + 9888);
+    sub_14179c940(((struct s_1404d84a0_0 *)(((char *)((void *)this)) + 9888)));
     this->f0x1b0_64 = 48;
     v4 = this->f0x1c_32;
     if (v4 != 0) {
-        v5 = (void *)this + 32;
+        v5 = ((char *)((void *)this)) + 32;
         v6 = ((uint64_t)v4 << 4) + ((uint64_t)v4 << 5);
         do {
-            v7 = *(ptr_u *)v5;
+            v7 = ((struct s_1400016d0_33 *)(*(ptr_u *)v5));
             if (v7 != NULL) {
                 sub_1450cb0e0(v7, v5);
             }
             *(uint64_u *)v5 = 0;
-            v5 = v5 + 48;
+            v5 = ((char *)(v5)) + 48;
             v6 = v6 - 48;
         } while (v6 != 0);
     }
@@ -67,7 +67,7 @@ struct class_1465a7c30 *class_1465a7c30::vf0(uint32_t a2)
     if (a2 == 0) {
         return this;
     }
-    v8 = *(ptr_u *)&g_1499aab98;
+    v8 = ((struct class_146628a10 *)(*(ptr_u *)&g_1499aab98));
     v9 = ((uint64_t)this - v8->f0x0_64) / v8->f0x8_32;
     v10 = (*(uint32_u *)(v8->f0x28_64 + ((uint64_t)v9 << 2)) & 0xfffe0000) | v9;
     v11 = v10 < 0xfffe0000 ? v10 + 0x20000 : (v9 & 0x1ffff) | 0x20000;

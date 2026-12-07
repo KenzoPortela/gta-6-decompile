@@ -44,7 +44,7 @@ int32_t sub_1458195c0(struct s_1458195c0_0 *a1, struct s_1458195c0_1 *a2, struct
             }
         }
     }
-    sub_140423410(a2->f0x9c_32, a3->f0x28_32,   &v9);
+    ((void (*)(FD_ANYARGS))sub_140423410)(a2->f0x9c_32, a3->f0x28_32,   &v9);
     v10 = a1->f0x100_32;
     if (v10 == 1) {
         if (1e-6f > as_f32((uint32_t)v9)) {

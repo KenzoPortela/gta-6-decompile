@@ -64,7 +64,7 @@ int32_t sub_145345e70(struct s_145345e70_0 *a1, struct s_145345e70_1 *a2, struct
         if (!(0.0f >= v9)) {
             v10 = v4->f0x10_32;
             local_98 = *(uint128_t *)v4;
-            sub_144edcc50(&local_98, v10, 1,   &v11);
+            ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_98, v10, 1,   &v11);
             v12 = (struct s_145345e70_35 *)a1->f0x30_64;
             v13 = (struct s_145345e70_36 *)v12->f0x6b8_64;
             if (((v13 != NULL) & ((v12->f0x6b0_64 != 0) & (v12->f0x6a8_64 != 0))) != 1 || v13->f0x30_32 != 4096) {
@@ -99,7 +99,7 @@ int32_t sub_145345e70(struct s_145345e70_0 *a1, struct s_145345e70_1 *a2, struct
             }
             v25 = v8->f0x10_32;
             local_a8 = *(uint128_t *)v8;
-            sub_144edcc50(&local_a8, v25, 1,   &v26);
+            ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_a8, v25, 1,   &v26);
             v27 = as_f32((uint32_t)v11) - as_f32((uint32_t)v26);
             v28 = as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= v27), 0x40490fdb, u128(0xc0490fdbc0490fdb, 0xc0490fdbc0490fdb)));
             v29 = fmodf(v28 + v27, 6.2831855f);

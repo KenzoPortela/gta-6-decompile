@@ -20,7 +20,7 @@ struct s_144856250_16 *sub_144856250(struct s_144856250_0 *a1)
     }
     v2 = v1->f0x25_f32;
     if (v2 >= 0.0f) {
-        v3 = as_f32((uint32_t)sub_1407aebe0(a1));
+        v3 = as_f32((uint32_t)sub_1407aebe0(((struct s_1407aebe0_0 *)(a1))));
         if (1.0f > v3 || a1->f0xec_8 == 0) {
             a1->f0xe8_f32 = v3 * v2;
             a1->f0xec_8 = v3 >= 1.0f;

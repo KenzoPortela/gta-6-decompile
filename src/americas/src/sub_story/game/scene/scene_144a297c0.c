@@ -56,7 +56,7 @@ int8_t sub_144a297c0(struct s_144a297c0_0 *a1, struct s_144a297c0_1 *a2)
     }
     a2->f0x4_32 = v7 + 1;
     *(uint32_u *)(v8 + ((uint64_t)(uint32_t)v7 << 2)) = v6;
-    v12 = (struct s_144a297c0_33 *)sub_145226dc0(a1->f0x9c_32, __noarg);
+    v12 = (struct s_144a297c0_33 *)((void * (*)(FD_ANYARGS))sub_145226dc0)(a1->f0x9c_32, __noarg);
     if (v12 == NULL) {
         return 0;
     }

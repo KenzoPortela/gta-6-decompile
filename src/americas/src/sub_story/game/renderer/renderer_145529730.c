@@ -558,7 +558,7 @@ L_b8:
     *(uint128_t *)v195 = v197;
 L_b44:
     a1->f0xc4_32 = a1->f0xc0_32;
-    sub_1450c4da0((void *)a1 + 264, a1->f0x104_f32 - a1->f0x100_f32,   &v199);
+    ((int8_t (*)(FD_ANYARGS))sub_1450c4da0)((void *)a1 + 264, a1->f0x104_f32 - a1->f0x100_f32,   &v199);
     a1->f0xc0_32 = 0;
     v200 = *(uint8_t *)&g_149e2fab4;
     v201 = *(float_u *)(g_149e2faa8 + (v200 << 2));

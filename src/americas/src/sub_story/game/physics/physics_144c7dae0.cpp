@@ -7,6 +7,6 @@
 
 uint64_t class_14670f860::vf44()
 {
-    sub_140a21bd0((void *)this + 80);
-    return sub_140c92be0(this, 1);
+    sub_140a21bd0(((char *)((void *)this)) + 80);
+    return sub_140c92be0(((struct class_146707380 *)(this)), 1);
 }

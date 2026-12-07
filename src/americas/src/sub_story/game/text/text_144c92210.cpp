@@ -9,7 +9,7 @@ struct class_1466feb10 *sub_144c92210(uint64_t a1, void *a2)
 {
     struct class_1466feb10 *v1;
 
-    v1 = *(ptr_u *)a2;
+    v1 = ((struct class_1466feb10 *)(*(ptr_u *)a2));
     ((struct class_1466feb10 *)(v1))->ctor(a1);
     v1->f0x10_8 = v1->f0x10_8 | 2;
     *(uint64_u *)a2 = *(uint64_u *)a2 + 272;

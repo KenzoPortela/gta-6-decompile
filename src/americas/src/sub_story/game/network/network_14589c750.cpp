@@ -14,16 +14,16 @@ void class_1465b91c0::vf13()
     if (v1 == NULL) {
         return;
     }
-    sub_141484fb0(v1->f0x1dc_32, v1->f0x1e0_64, &local_20, 5);
+    sub_141484fb0(v1->f0x1dc_32, ((void *)(v1->f0x1e0_64)), &local_20, 5);
     v2 = (void *)local_20;
     if (v2 != NULL) {
-        VCALL(v2, 4)(v2, (void *)this + 128);
+        VCALL(v2, 4)(v2, ((char *)((void *)this)) + 128);
     }
     if (*(uint8_t *)(this->f0x48_64 + 40) == 1) {
-        sub_141484fb0(v1->f0x1dc_32, v1->f0x1e0_64, &local_20, 39);
+        sub_141484fb0(v1->f0x1dc_32, ((void *)(v1->f0x1e0_64)), &local_20, 39);
         v3 = (void *)local_20;
         if (v3 != NULL) {
-            VCALL(v3, 4)(v3, (void *)this + 240);
+            VCALL(v3, 4)(v3, ((char *)((void *)this)) + 240);
         }
     }
     return;

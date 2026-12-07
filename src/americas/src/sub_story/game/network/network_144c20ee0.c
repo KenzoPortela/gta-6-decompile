@@ -71,7 +71,7 @@ uint64_t sub_144c20ee0(struct s_144c20ee0_0 *a1, uint64_t a2, uint64_t a3)
         *(v256_u *)&local_2338[32] = v2;
         *(uint8_t *)&local_2338[145] = *(uint8_t *)&local_2338[145] | 1;
         *(uint8_t *)&local_2338[64] = (a1->f0x5f_8 ^ 1) << 1;
-        sub_144f61e80(&local_23d0, 255, 4);
+        ((uint64_t (*)(FD_ANYARGS))sub_144f61e80)(&local_23d0, 255, 4);
         if (a1->f0x5e_8 == 1) {
             v3 = local_23d0;
             *(uint32_u *)&local_2338[96] = 5;

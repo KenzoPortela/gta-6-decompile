@@ -10,7 +10,7 @@ uint64_t class_1461b3b00::vf14()
     uint64_t v1;
 
     ((struct class_1461b44b0 *)((struct class_1461b44b0 *)this))->vf14();
-    sub_141601e30((void *)this + 352,   &v1);
+    ((uint64_t (*)(FD_ANYARGS))sub_141601e30)(((char *)((void *)this)) + 352,   &v1);
     this->f0x170_8 = 0;
     return v1;
 }

@@ -45,7 +45,7 @@ __regs_t sub_144edcc50(void *a1, uint128_t a2, uint8_t a3)
             if (f32_lessgreater(as_f32((uint32_t)a2), 0.0f) || v25) {
                 v26 = as_f32((uint32_t)v3) + as_f32((uint32_t)a2);
                 v27 = as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= v26), 0x40490fdb, u128(0xc0490fdbc0490fdb, 0xc0490fdbc0490fdb)));
-                fmodf(v27 + v26, 6.2831855f,   &v28);
+                fmodf(v27 + v26, 6.2831855f);
                 v29 = as_f32((uint32_t)v28) - v27;
                 v2 = __clobbered_rax;
                 v3 = v_select32x4(insert128(v28, (uint32_t)-(int32_t)(v29 <= -3.1415927f), 0, 32), 0x40490fdb, insert128(v28, as_u32(v29), 0, 32));

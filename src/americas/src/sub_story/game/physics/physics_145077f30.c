@@ -16,6 +16,6 @@ int32_t sub_145077f40(struct s_144da64b0_0 *a1)
 {
     uint64_t local_10;
 
-    sub_144debac0(&local_10, sub_140092680(a1, 0x37871dfe, 0x53a83bf), 191);
-    return sub_144f21480(local_10, 0, 191);
+    ((void * (*)(FD_ANYARGS))sub_144debac0)(&local_10, sub_140092680(a1, 0x37871dfe, 0x53a83bf), 191);
+    return ((int32_t (*)(FD_ANYARGS))sub_144f21480)(local_10, 0, 191);
 }

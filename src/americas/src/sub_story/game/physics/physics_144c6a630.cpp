@@ -21,11 +21,11 @@ void class_1467127f0::vf42(struct s_14023f840_40 *a2, uint32_t a3)
     if (a3 != 1) {
         return;
     }
-    v1 = (void *)this + 80;
-    if ((uint8_t)sub_14503fa60(v1, 11) == 0) {
+    v1 = ((char *)((void *)this)) + 80;
+    if ((uint8_t)sub_14503fa60(((struct s_1403805c0_0 *)(v1)), 11) == 0) {
         return;
     }
-    sub_145100600(v1, &local_28);
+    sub_145100600(((struct s_1403805c0_0 *)(v1)), &local_28);
     v2 = (struct s_144c6a630_32 *)local_28;
     if (v2 == NULL) {
         return;
@@ -35,8 +35,8 @@ void class_1467127f0::vf42(struct s_14023f840_40 *a2, uint32_t a3)
         return;
     }
     if (v3->f0x40_32 == 0 || v3->f0x44_32 == 0) {
-        sub_144f16940((void *)this + 152, &local_2c);
-        sub_144893230(v2, local_2c);
+        sub_144f16940(((char *)((void *)this)) + 152, &local_2c);
+        sub_144893230(((struct s_144893230_0 *)(v2)), local_2c);
         v2->f0x12a_8 = 1;
         v2->f0x124_32 = (uint32_t)sub_145228e90(a2->f0x497_8);
     }

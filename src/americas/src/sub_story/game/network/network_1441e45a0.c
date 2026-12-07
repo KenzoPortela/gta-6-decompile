@@ -42,6 +42,6 @@ int8_t sub_1441e45a0(void)
             return 4;
         }
     }
-    sub_1402675a0(&g_146cb48a0, 4, __noarg, 82, 0x60a04e54, 2, (uint32_t)v1);
+    ((uint64_t (*)(FD_ANYARGS))sub_1402675a0)(&g_146cb48a0, 4, __noarg, 82, 0x60a04e54, 2, (uint32_t)v1);
     return 12;
 }

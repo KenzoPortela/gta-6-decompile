@@ -35,11 +35,11 @@ void sub_1444dd820(struct s_1444dd820_0 *a1, uint64_t a2, void *a3, uint32_t a4,
     uint128_t local_78;
     uint128_t local_68;
 
-    v1 = *(ptr_u *)&g_14ab5d000;
+    v1 = ((struct s_1400262f0_0 *)(*(ptr_u *)&g_14ab5d000));
     v2 = as_f32(a6);
     v3 = a7;
     v4 = a5;
-    v5 = (struct s_1444dd820_33 *)sub_141930a50(v1->f0x0_32, v1->f0x8_64, a2);
+    v5 = (struct s_1444dd820_33 *)sub_141930a50(v1->f0x0_32, ((void *)(v1->f0x8_64)), a2);
     if (v5 == NULL) {
         return;
     }
@@ -47,7 +47,7 @@ void sub_1444dd820(struct s_1444dd820_0 *a1, uint64_t a2, void *a3, uint32_t a4,
     if ((uint16_t)v6 == 0) {
         return;
     }
-    v7 = *(ptr_u *)&g_14ab56668;
+    v7 = ((struct class_146628a10 *)(*(ptr_u *)&g_14ab56668));
     v8 = v7->f0x20_64;
     for (;;) {
         if ((uint32_t)v8 == 0x1fffe) break;
@@ -61,12 +61,12 @@ void sub_1444dd820(struct s_1444dd820_0 *a1, uint64_t a2, void *a3, uint32_t a4,
             *(uint32_u *)v14 = *(uint32_u *)v14 | v7->f0x30_32;
             v15 = (void *)v7->f0x0_64;
             if (v15 == NULL) break;
-            v16 = v15 + v7->f0x8_32 * (uint32_t)v8;
+            v16 = ((char *)(v15)) + v7->f0x8_32 * (uint32_t)v8;
             if (v7->f0x18_64 != 0) {
                 sub_14004c030(v7, v16);
             }
             local_68 = 0;
-            ((struct class_1463fc300 *)((struct class_1463fc300 *)v16))->ctor((uint32_t)v6, ((uint64_t)v3 << 40) + ((a4 >> 31 << 11) | ((uint32_t)(v4 ^ 1) << 8)) + 128, v5, &local_68, 0, 0);
+            ((struct class_1463fc300 *)((struct class_1463fc300 *)v16))->ctor((uint32_t)v6, ((uint64_t)v3 << 40) + ((a4 >> 31 << 11) | ((uint32_t)(v4 ^ 1) << 8)) + 128, v5, ((uint64_t)(&local_68)), 0, 0);
             if ((int32_t)a4 >= 1) {
                 ((struct class_1463fc300 *)((struct class_1463fc300 *)v16))->vf134((float)(int32_t)a4 * 0.001f, 1, 1);
             }
@@ -75,18 +75,18 @@ void sub_1444dd820(struct s_1444dd820_0 *a1, uint64_t a2, void *a3, uint32_t a4,
             *(uint64_u *)local_88 = v17;
             *(uint64_u *)&local_88[8] = v18;
             if (v17 != 0) {
-                sub_14526e340(local_88);
+                sub_14526e340(((struct s_1404372d0_0 *)(local_88)));
             }
-            v19 = v16 + 412;
+            v19 = ((char *)(v16)) + 412;
             *(uint8_t *)v19 = *(uint8_t *)v19 | 8;
             if (a3 != NULL && *(uint8_t *)a3 != 0) {
-                sub_144fc2180(0, a3,   &v20);
-                sub_141c87010(v16, (uint32_t)v20);
+                ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, a3,   &v20);
+                sub_141c87010(((struct s_140321750_0 *)(v16)), (uint32_t)v20);
             }
             if (v2 >= 0.0f) {
-                *(float_u *)(v16 + 2760) = v2;
+                *(float_u *)(((char *)(v16)) + 2760) = v2;
             }
-            v21 = *(ptr_u *)&g_14ab56668;
+            v21 = ((struct class_146628a10 *)(*(ptr_u *)&g_14ab56668));
             v22 = v21->f0x20_64;
             for (;;) {
                 if ((uint32_t)v22 == 0x1fffe) break;
@@ -100,13 +100,13 @@ void sub_1444dd820(struct s_1444dd820_0 *a1, uint64_t a2, void *a3, uint32_t a4,
                     *(uint32_u *)v28 = *(uint32_u *)v28 | v21->f0x30_32;
                     v29 = (void *)v21->f0x0_64;
                     if (v29 == NULL) break;
-                    v30 = v29 + v21->f0x8_32 * (uint32_t)v22;
+                    v30 = ((char *)(v29)) + v21->f0x8_32 * (uint32_t)v22;
                     if (v21->f0x18_64 != 0) {
                         sub_14004c030(v21, v30);
                     }
-                    ((struct class_1463fc780 *)((struct class_1463fc780 *)v30))->ctor(v16);
+                    ((struct class_1463fc780 *)((struct class_1463fc780 *)v30))->ctor(((struct class_1463ca1c0 *)(v16)));
                     local_78 = *(uint128_u *)a1;
-                    sub_141a5f680(&local_78, v30, 182, 0.0, 0, 0, 0, 0, 0);
+                    sub_141a5f680(((struct s_141322e40_0 *)(&local_78)), ((struct s_1400016d0_33 *)(v30)), 182, 0.0, 0, 0, 0, 0, 0);
                     return;
                 }
                 v22 = v26 ? v22 : v25;

@@ -7,7 +7,7 @@
 struct class_1463b7340 *class_1463b7340::vf0(uint32_t a2)
 {
     if (a2 != 0) {
-        sub_144d9c130(this, 128);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 128);
     }
     return this;
 }

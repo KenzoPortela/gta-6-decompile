@@ -14,7 +14,7 @@ void class_146637080::vf93(uint64_t a2, uint32_t a3)
     }
     v1 = this->f0x6d_8;
     if (v1 != 0) {
-        v2 = (void *)this + ((uint64_t)v1 << 2);
+        v2 = ((char *)((void *)this)) + ((uint64_t)v1 << 2);
         v3 = (void *)VCALL(v2, 1)(v2, a2);
         if (((uint8_t (*)(FD_ANYARGS))VCALL(v3, 12))(v3)   != 0) {
             if ((*(uint32_u *)(*(uint64_u *)(this->f0x20_64 + 16) + 0x52d0) & 0x30000000) != 0x10000000) {

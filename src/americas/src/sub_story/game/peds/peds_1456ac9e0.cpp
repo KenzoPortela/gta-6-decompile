@@ -12,15 +12,15 @@ uint64_t class_14654d520::vf1(struct s_140268fb0_1 *a2, uint8_t a3)
     void *v2, *v3, *v4;
 
     v1 = a2->f0x0_64;
-    sub_144d9dab0(&g_149a434f0);
-    v2 = (void *)this + ((uint32_t)a3 << 5);
-    if (*(uint64_u *)(v2 + 72) != 0) {
-        v3 = (void *)this + 8;
-        v4 = v2 + 56;
-        sub_140004b40(v3);
-        sub_140268ef0(v4, v1);
-        sub_144d9dab0(v3);
+    sub_144d9dab0(((struct s_140004b40_0 *)(&g_149a434f0)));
+    v2 = ((char *)((void *)this)) + ((uint32_t)a3 << 5);
+    if (*(uint64_u *)(((char *)(v2)) + 72) != 0) {
+        v3 = ((char *)((void *)this)) + 8;
+        v4 = ((char *)(v2)) + 56;
+        sub_140004b40(((struct s_140004b40_0 *)(v3)));
+        sub_140268ef0(((struct s_140268ef0_0 *)(v4)), ((void *)(v1)));
+        sub_144d9dab0(((struct s_140004b40_0 *)(v3)));
     }
-    sub_140004b40(&g_149a434f0);
+    sub_140004b40(((struct s_140004b40_0 *)(&g_149a434f0)));
     return this->vt->vf2__purecall(this, v1, a2->f0xc_8);
 }

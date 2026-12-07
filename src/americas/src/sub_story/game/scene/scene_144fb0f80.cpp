@@ -44,7 +44,7 @@ int8_t class_14659f5d0::vf64(uint64_t a2, uint64_t a3, uint64_t a4, uint64_t a5)
         a4 = __clobbered_r9;
     }
 L_b6:
-    sub_144fb1050(this, a2, __noarg, a4, v1);
+    sub_144fb1050(((struct class_14659ef10 *)(this)), a2, __noarg, a4, ((uint64_t)(v1)));
     return 1;
 }
 

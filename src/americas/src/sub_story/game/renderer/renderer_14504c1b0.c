@@ -19,7 +19,7 @@ void *sub_14504c1c0(void)
     if (v2 != (uint64_t)class_146194cc0__vf9) {
         v3 = ((fn_t)v2)(v1, class_146194cc0__vf9);
     } else {
-        v3 = class_146194cc0__vf9(v1, 16);
+        v3 = ((void * (*)(FD_ANYARGS))class_146194cc0__vf9)(v1, 16);
     }
     return (void *)(v3 + 1104);
 }

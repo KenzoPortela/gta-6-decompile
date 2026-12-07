@@ -164,7 +164,7 @@ void sub_145030dd0(struct s_145030dd0_0 *a1, struct s_145030dd0_1 *a2, struct s_
         if (v41 != (uint64_t)class_14638d570__vf4) {
             v42 = ((fn_t)v41)(a2, &local_58);
         } else {
-            class_14638d570__vf4((struct class_14638d570 *)__noarg, &local_58,   &v42);
+            ((uint64_t (*)(FD_ANYARGS))class_14638d570__vf4)((struct class_14638d570 *)__noarg, &local_58,   &v42);
         }
         v43 = a4->f0x8_32;
         v44 = a4->f0x0_64 + (v40 << 3);
@@ -198,7 +198,7 @@ uint64_t class_14638d570__vf4(uint64_t a1, void *a2)
             v1 = ((uint64_t)v3 & 0xffffffffffffff00) | v4;
         } else {
             local_18 = *(uint128_t *)a2;
-            sub_145031160(&local_18,   &v1);
+            ((float (*)(FD_ANYARGS))sub_145031160)(&local_18,   &v1);
         }
     }
     return v1;

@@ -28,7 +28,7 @@ void class_14670e1a0::vf41(uint64_t a2, uint32_t a3)
     if (!f32_lessgreater(v1, 3.4028235e38f) && !v2) {
         return;
     }
-    v3 = (struct s_144c84b20_32 *)sub_143c43ee0((void *)this + 80);
+    v3 = (struct s_144c84b20_32 *)sub_143c43ee0(((struct s_1403805c0_0 *)(((char *)((void *)this)) + 80)));
     if (v3 == NULL) {
         return;
     }
@@ -36,20 +36,20 @@ void class_14670e1a0::vf41(uint64_t a2, uint32_t a3)
     if (v4 == NULL) {
         return;
     }
-    v5 = sub_145100b40(this);
-    sub_145100b00(this,   &v6);
+    v5 = sub_145100b40(((struct class_146707380 *)(this)));
+    ((uint64_t (*)(FD_ANYARGS))sub_145100b00)(this,   &v6);
     if (!(1e-5f > as_f32((uint32_t)v5) - as_f32((uint32_t)v6))) {
-        v7 = sub_145100b40(this);
-        sub_145100b00(this,   &v8);
+        v7 = sub_145100b40(((struct class_146707380 *)(this)));
+        ((uint64_t (*)(FD_ANYARGS))sub_145100b00)(this,   &v8);
         v9 = this->f0x40_f32;
-        v10 = sub_145100b40(this);
-        sub_145100b00(this,   &v11);
+        v10 = sub_145100b40(((struct class_146707380 *)(this)));
+        ((uint64_t (*)(FD_ANYARGS))sub_145100b00)(this,   &v11);
         v12 = as_f32((uint32_t)v10) - as_f32((uint32_t)v11);
         if (v12 != 0.0f) {
             v13 = -(int32_t)(v9 < 0.0f);
             v14 = f32_min_x86(as_f32((uint32_t)v7) - as_f32((uint32_t)v8), v9);
-            v15 = sub_145100b40(this);
-            sub_145100b00(this,   &v16);
+            v15 = sub_145100b40(((struct class_146707380 *)(this)));
+            ((uint64_t (*)(FD_ANYARGS))sub_145100b00)(this,   &v16);
             v17 = as_f32(~v13 & as_u32(v14)) / (as_f32((uint32_t)v15) - as_f32((uint32_t)v16));
             v18 = as_f32((uint32_t)~(int32_t)-(int32_t)(v17 < 0.0f) & as_u32(f32_min_x86(1.0f, v17)));
         } else {
@@ -69,7 +69,7 @@ uint64_t class_14670e1a0::vf44()
 
     v1 = sub_14544ed30(8, 16);
     this->f0x80_32 = this->f0x80_32 | (uint32_t)v1;
-    return sub_140c92be0(this, 1);
+    return sub_140c92be0(((struct class_146707380 *)(this)), 1);
 }
 
 void sub_144c84cd0(struct s_143ae64c0_0 *a1, uint128_t a2)

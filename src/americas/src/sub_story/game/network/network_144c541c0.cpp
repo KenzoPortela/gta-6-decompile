@@ -71,7 +71,7 @@ void class_146705a30::sub_144c541c0()
             return;
         }
     }
-    v15 = ((fn_t)v14)((void *)v13 + 240);
+    v15 = ((fn_t)v14)(((char *)((void *)v13)) + 240);
     this->f0x168_64 = v15;
     return;
 }

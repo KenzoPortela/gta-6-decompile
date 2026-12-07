@@ -20,13 +20,13 @@ void class_1462fa700::vf1()
     v3 = (uint32_t)v1 << 3;
     v4 = 0;
     for (;;) {
-        v5 = *(ptr_u *)(v2 + v4);
+        v5 = *(ptr_u *)(((char *)(v2)) + v4);
         v6 = *(ptr_u *)v5;
         if (v6 != NULL) {
             VCALL(v6, 0)(v6, 1);
         }
-        sub_1403c9020(v5 + 24);
-        sub_144d9c130(v5, 48);
+        sub_1403c9020(((struct s_140008d40_0 *)(((char *)(v5)) + 24)));
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v5, 48);
         v4 = v4 + 8;
         if (v3 == v4) break;
     }

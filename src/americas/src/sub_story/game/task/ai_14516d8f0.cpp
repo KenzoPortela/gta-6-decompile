@@ -26,9 +26,9 @@ void class_1465f4440::sub_14516d8f0(struct s_140427a00_2 *a2, uint64_t a3, uint3
         v2 = (struct s_14516d8f0_33 *)((fn_t)v1)(this);
         a3 = (uint32_t)a3;
     } else {
-        v2 = *(ptr_u *)(this->f0x160_64 + 64);
+        v2 = ((struct s_14516d8f0_33 *)(*(ptr_u *)(this->f0x160_64 + 64)));
     }
-    if (*(uint8_t *)((void *)v2 + a4 + 288) == 0) {
+    if (*(uint8_t *)(((char *)((void *)v2)) + a4 + 288) == 0) {
         return;
     }
     v3 = (uint64_t)this->vt->vf11;
@@ -55,7 +55,7 @@ void class_1465f4440::sub_14516d8f0(struct s_140427a00_2 *a2, uint64_t a3, uint3
         v7 = *(uint32_u *)(*(uint64_u *)(this->f0x160_64 + 64) + ((uint64_t)v5 << 2)) + this->f0x168_64;
     }
     v9 = local_38;
-    v10 = (uint32_t)sub_14516db00(*(uint8_t *)((void *)v2 + v8 + 260));
+    v10 = (uint32_t)sub_14516db00(*(uint8_t *)(((char *)((void *)v2)) + v8 + 260));
     if (v10 != 14) {
         if (v10 == 1) {
             v11 = v7 + v9;

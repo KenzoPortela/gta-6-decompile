@@ -11,7 +11,7 @@ struct class_14633b830 *class_14633b830::ctor(void *a2, struct class_14633bfc0 *
     void *v1;
     uint8_t v2;
 
-    this->vt = (void *)&g_14633b830;
+    this->vt = ((struct class_14633b830_vtbl *)((void *)&g_14633b830));
     this->f0x8_64 = (uint64_t)a2;
     this->f0x10_8 = a3->f0x8_8;
     this->f0x11_8 = ((uint8_t (*)(FD_ANYARGS))VCALL(a3, 1))(a3);

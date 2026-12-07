@@ -39,7 +39,7 @@ uint64_t sub_144f7ad70(uint32_t a1, uint8_t a2, void *a3, struct s_144f7ad70_3 *
         v5 = v_sitof32x4(v_ashr32x4(v_shuffle16x8(v4, v4, 4, 12, 5, 13, 6, 14, 7, 15), 16));
         *(uint128_t *)&local_b8[48] = v_fmuladd32x4(v_shuffle64x2(v5, v5, 1, 3), 0x4200000042000000, v4);
         v6 = sub_144edb5f0(local_b8, 0.2f);
-        v7 = sub_144f7b010((uint32_t)v6, local_b8, 0,   &v2);
+        v7 = ((float (*)(FD_ANYARGS))sub_144f7b010)((uint32_t)v6, local_b8, 0,   &v2);
         v8 = (uint32_t)v7;
         v9 = a4->f0x8_32;
         v10 = (uint128_t)as_u32(as_f32((uint32_t)v7) * 0.63661975f);

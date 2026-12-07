@@ -7,5 +7,5 @@
 uint64_t class_1467132f0::vf44()
 {
     this->f0x80_8 = this->f0x80_8 | 0x20;
-    return sub_140c92be0(this, 1);
+    return sub_140c92be0(((struct class_146707380 *)(this)), 1);
 }

@@ -127,7 +127,7 @@ uint64_t sub_145307830(struct s_145307830_0 *a1)
     } else {
         v18 = a1->f0x8_32;
         *(uint32_u *)local_298 = ((uint64_t)v17 & 0xffffffffffffff00) | (uint8_t)(*(float_u *)&g_14ab46204 > 0.5f);
-        v19 = sub_140576f70(v18,   &v20);
+        v19 = ((uint64_t (*)(FD_ANYARGS))sub_140576f70)(v18,   &v20);
         *(uint32_u *)local_294 = (v19 & 0xffffffffffffff00) | (uint8_t)(as_f32((uint32_t)v20) > 60.0f);
     }
     v21 = a1->f0x34_32;

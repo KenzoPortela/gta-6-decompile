@@ -100,7 +100,7 @@ void sub_1456b8750(void *a1, uint64_t a2, uint32_t a3, uint8_t a4)
             v19 = *(ptr_u *)v10;
             if (v19 != NULL) {
                 sub_14131d9d0(v19);
-                sub_144d9c130(v19, 8);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v19, 8);
             }
             *(uint64_u *)v10 = 0;
             v20 = v10 + 8;

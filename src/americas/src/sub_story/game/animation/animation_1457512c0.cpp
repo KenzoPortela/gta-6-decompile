@@ -10,5 +10,5 @@ void class_1461a9af0::vf25(struct s_140014c20_0 *a2)
     if (this->f0x78_32 == 0 || this->f0x7c_32 == 0) {
         return;
     }
-    sub_1422ff4d0((void *)this + 120, a2->f0x8_32); return;
+    sub_1422ff4d0(((struct s_140005030_32 *)(((char *)((void *)this)) + 120)), a2->f0x8_32); return;
 }

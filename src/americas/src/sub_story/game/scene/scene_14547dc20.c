@@ -888,7 +888,7 @@ int32_t sub_14547f230(struct s_14547f230_0 *a1, void *a2, uint64_t a3, uint64_t 
 
     v1 = (void *)a1 + 624;
     local_d8 = *(uint128_t *)v1;
-    sub_140b74770(a1->f0x360_64, &local_d8, 1, (a4 & 0xffffffffffffff00) | 1, &local_111,   &v2);
+    ((int32_t (*)(FD_ANYARGS))sub_140b74770)(a1->f0x360_64, &local_d8, 1, (a4 & 0xffffffffffffff00) | 1, &local_111,   &v2);
     if (!(100000000.0f > as_f32((uint32_t)v2))) {
         v3 = 0;
     } else {

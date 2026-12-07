@@ -65,7 +65,7 @@ void sub_1443e1ef0(struct s_140947d60_1 *a1, uint64_t a2, void *a3, uint128_t a4
         }
     }
     sub_14244c0c0(v1, v3, 0);
-    sub_141c74370(v1, a2, 0);
+    ((uint64_t (*)(FD_ANYARGS))sub_141c74370)(v1, a2, 0);
     v1->f0x15c_32 = (v1->f0x15c_32 & 0xfffffffa) + 1;
     sub_142449ce0(v1, 3);
     sub_140bbf880(v1, a4, 0.0, 0.0, 0, 0x3f800000, 0);

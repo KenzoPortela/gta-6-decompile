@@ -18,8 +18,8 @@ struct class_1465a2830 *class_1465a2830::vf0()
     if (v1 == NULL) {
         return v1;
     }
-    ((struct class_1465a28e0 *)((struct class_1465a28e0 *)v1))->ctor_2(this);
-    v1->vt = (void *)&g_1465a2830;
+    ((struct class_1465a28e0 *)((struct class_1465a28e0 *)v1))->ctor_2(((struct class_1465a2bb0 *)(this)));
+    v1->vt = ((struct class_1465a2830_vtbl *)((void *)&g_1465a2830));
     v1->f0x20_64 = 1;
     v1->f0x18_64 = 0;
     v2 = this->f0x1c_32;
@@ -28,7 +28,7 @@ struct class_1465a2830 *class_1465a2830::vf0()
     }
     v3 = this->f0x20_64;
     v4 = (void *)(v3 == 1 ? 0 : v3 + (uint64_t)this + 32);
-    sub_140825f00((void *)v1 + 24, v2);
+    sub_140825f00(((struct s_140194bd0_0 *)(((char *)((void *)v1)) + 24)), v2);
     v5 = v1->f0x20_64;
     v6 = (void *)(v5 == 1 ? 0 : (uint64_t)&v1->f0x20_64 + v5);
     if (v2 != 16) {

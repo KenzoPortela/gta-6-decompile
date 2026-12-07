@@ -153,8 +153,8 @@ void sub_1455865b0(void *a1, void *a2, void *a3, uint128_t a4)
             v52 = *(ptr_u *)&g_1491884f8;
             v53 = v52->f0x52_16;
             *(uint32_u *)a3 = *(uint32_u *)(v52->f0x40_64 + ((uint64_t)(*(uint32_u *)local_1ac * v53 + local_1b0) << 2));
-            sub_14022ef60(2,   &v54);
-            sub_14022ef60(0,   &v55);
+            ((void (*)(FD_ANYARGS))sub_14022ef60)(2,   &v54);
+            ((void (*)(FD_ANYARGS))sub_14022ef60)(0,   &v55);
             v56 = v52->f0x50_16;
             v57 = 1.0f / v52->f0x10_f32;
             v58 = 1.0f / v52->f0x14_f32;

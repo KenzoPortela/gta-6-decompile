@@ -74,9 +74,9 @@ int8_t sub_145204f00(struct s_145204f00_0 *a1, uint8_t a2, uint8_t a3, uint8_t a
                 return ((uint64_t)v3 & 0xffffffffffffff00) | 1;
             }
             if (a6 != 0) {
-                v12 = sub_1446323c0(v1, 34);
+                v12 = ((int8_t (*)(FD_ANYARGS))sub_1446323c0)(v1, 34);
             } else {
-                v12 = sub_144edcb60(v1, 34);
+                v12 = ((int8_t (*)(FD_ANYARGS))sub_144edcb60)(v1, 34);
             }
             if (((v2 ^ 1) | (uint8_t)v12) != 0) {
                 if ((a3 | (uint8_t)v12) == 0) {

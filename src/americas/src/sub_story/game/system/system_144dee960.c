@@ -15,7 +15,7 @@ uint64_t sub_144dee960(void)
     if (v2 != (uint64_t)class_14654cf30__vf11) {
         return ((fn_t)v2)(v1, class_14654cf30__vf11);
     }
-    return class_14654cf30__vf11((struct class_14654cf30 *)v1, 144);
+    return ((struct class_14654d350 * (*)(FD_ANYARGS))class_14654cf30__vf11)((struct class_14654cf30 *)v1, 144);
 }
 
 struct class_14654d350 *class_14654cf30__vf11(struct class_14654cf30 *self)

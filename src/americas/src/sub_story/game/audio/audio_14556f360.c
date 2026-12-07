@@ -31,7 +31,7 @@ int8_t sub_14556f360(struct s_14556f360_0 *a1, uint64_t a2, uint64_t a3, uint32_
     if (v3 != (uint64_t)class_1462e68f0__vf32) {
         v4 = (struct s_14556f360_33 *)((fn_t)v3)(v2, class_1462e68f0__vf32);
     } else {
-        v4 = (struct s_14556f360_33 *)sub_144e258f0(v2, 32);
+        v4 = (struct s_14556f360_33 *)((uint64_t (*)(FD_ANYARGS))sub_144e258f0)(v2, 32);
     }
     if (v4 != NULL) {
         v5 = *(uint64_u *)(v4->f0x0_64 + 1376);

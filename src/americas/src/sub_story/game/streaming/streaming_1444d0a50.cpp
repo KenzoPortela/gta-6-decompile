@@ -20,7 +20,7 @@ int8_t sub_1444d0a50(uint32_t a1, uint32_t a2)
     v1 = (struct s_141b15010_0 *)sub_145f183a0();
     if (v1 != NULL) {
         ((struct class_1461a9a50 *)((struct class_1461a9a50 *)local_30))->ctor(a1, a2);
-        v2 = sub_14583f040(v1, local_30);
+        v2 = sub_14583f040(v1, ((struct s_14131c280_1 *)(local_30)));
         v3 = (uint8_t)v2 & *(uint8_t *)&local_30[20];
     } else {
         v3 = 0;

@@ -32,7 +32,7 @@ void sub_1458d6470(void *a1, void *a2)
     v1 = *(uint32_u *)&g_14a922e0c;
     if (v1 == *(uint32_u *)&g_14a922e08) {
         v2 = v1 >> 1;
-        sub_1458d64f0((v1 > 1 ? v2 : 1) + v1, (uint8_t)v2);
+        ((void (*)(FD_ANYARGS))sub_1458d64f0)((v1 > 1 ? v2 : 1) + v1, (uint8_t)v2);
     }
     v3 = *(ptr_u *)&g_14a922e18;
     v4 = *(uint32_u *)&g_14a922e14;

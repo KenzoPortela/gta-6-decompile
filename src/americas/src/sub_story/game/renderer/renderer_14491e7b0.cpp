@@ -6,5 +6,5 @@
 
 uint64_t class_14669c860::vf3()
 {
-    return sub_141346f70(this->f0x28_64, 0x531a4846, 7);
+    return sub_141346f70(((struct s_14010ab40_32 *)(this->f0x28_64)), 0x531a4846, 7);
 }

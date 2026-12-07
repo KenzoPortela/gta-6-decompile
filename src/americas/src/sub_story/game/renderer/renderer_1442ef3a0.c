@@ -84,9 +84,9 @@ break_b20:
     local_128 = *(uint128_t *)(v1 + 112);
     sub_144dc3790(&local_128, &local_118);
     local_138 = local_118;
-    sub_1442c1270(v9, &local_138, 0,   &v15);
+    ((void (*)(FD_ANYARGS))sub_1442c1270)(v9, &local_138, 0,   &v15);
     v16 = v9->f0xdc_f32;
-    sub_1442c12d0(v9->f0x38_32, v16, insert128(v15, as_u32(f32_fma(v16, 4.0f, as_f32((uint32_t)v15))), 0, 32), 0,   &v17);
+    ((float (*)(FD_ANYARGS))sub_1442c12d0)(v9->f0x38_32, v16, insert128(v15, as_u32(f32_fma(v16, 4.0f, as_f32((uint32_t)v15))), 0, 32), 0,   &v17);
     v18 = *(uint128_t *)((void *)v9 + 176);
     v19 = *(uint128_t *)((void *)v9 + 128);
     v20 = *(uint128_t *)((void *)v9 + 144);

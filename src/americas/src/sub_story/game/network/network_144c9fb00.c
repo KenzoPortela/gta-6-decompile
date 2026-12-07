@@ -90,7 +90,7 @@ void sub_144c9fb00(struct s_144c9fb00_0 *a1, struct s_144c9fb00_1 *a2, struct s_
         v10 = *(ptr_u *)(*(uint64_u *)(a1->f0x38_64 + 32) + (v9 << 3));
         if (v10 == NULL) goto continue_b28;
         if (((uint32_t (*)(FD_ANYARGS))VCALL(v10, 6))(v10)   != 66) goto continue_b28;
-        sub_145100b00(v10,   &v11);
+        ((uint64_t (*)(FD_ANYARGS))sub_145100b00)(v10,   &v11);
         v12 = f32_unordered(as_f32((uint32_t)v11), 0.0f);
         if (f32_lessgreater(as_f32((uint32_t)v11), 0.0f) || v12) goto continue_b28;
         v13 = a2->f0x4_32;
@@ -245,7 +245,7 @@ void sub_144c9fcb0(struct s_144c9fcb0_0 *a1, uint64_t a2, struct s_144c9fcb0_2 *
         *(uint128_t *)&local_1c8[48] = v36;
     }
     local_118 = v36;
-    sub_144e75ec0(&local_118, 0,   &v66);
+    ((uint64_t (*)(FD_ANYARGS))sub_144e75ec0)(&local_118, 0,   &v66);
     v67 = v5->f0xa8_f32;
     if (!(v67 * v67 >= as_f32((uint32_t)v66))) {
         if (v67 != 0.0f && v5->f0x8c_8 != 0) {
@@ -286,7 +286,7 @@ void sub_144c9fcb0(struct s_144c9fcb0_0 *a1, uint64_t a2, struct s_144c9fcb0_2 *
     v74 = v70->f0x80_f32;
     v75 = v70->f0x84_f32;
     if (v74 != v75) {
-        sub_1450cd320(  &v76);
+        ((void (*)(FD_ANYARGS))sub_1450cd320)(  &v76);
         v77 = (struct s_144c9fcb0_32 *)a1->f0x8_64;
         sub_144e90390(v69, 0xa53f2e56, sub_144e8f130(v76, v77->f0x80_32, v77->f0x84_32));
     }
@@ -456,7 +456,7 @@ void sub_144ca04d0(struct s_144ca04d0_0 *a1, uint64_t a2)
         *(uint128_t *)&local_1f8[48] = v36;
     }
     local_148 = v36;
-    sub_144e75ec0(&local_148, 0,   &v66);
+    ((uint64_t (*)(FD_ANYARGS))sub_144e75ec0)(&local_148, 0,   &v66);
     v67 = v5->f0xa8_f32;
     if (!(v67 * v67 >= as_f32((uint32_t)v66))) {
         if (v67 != 0.0f && v5->f0x8c_8 != 0) {
@@ -520,7 +520,7 @@ void sub_144ca04d0(struct s_144ca04d0_0 *a1, uint64_t a2)
     v82 = v78->f0x80_f32;
     v83 = v78->f0x84_f32;
     if (v82 != v83) {
-        sub_1450cd320(  &v84);
+        ((void (*)(FD_ANYARGS))sub_1450cd320)(  &v84);
         v85 = (struct s_144ca04d0_33 *)a1->f0x8_64;
         sub_144e90390(v76, 0xa53f2e56, sub_144e8f130(v84, v85->f0x80_32, v85->f0x84_32));
         v78 = (struct s_144ca04d0_33 *)a1->f0x8_64;

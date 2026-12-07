@@ -15,7 +15,7 @@ uint64_t sub_1452ffc50(uint32_t a1)
     if (v2 != (uint64_t)class_146309160__vf3) {
         return ((fn_t)v2)(v1, a1, class_146309160__vf3);
     }
-    return class_146309160__vf3((struct class_146309160 *)v1, a1, 128);
+    return ((uint64_t (*)(FD_ANYARGS))class_146309160__vf3)((struct class_146309160 *)v1, a1, 128);
 }
 
 uint64_t class_146309160__vf3(struct class_146309160 *self, uint32_t a2)

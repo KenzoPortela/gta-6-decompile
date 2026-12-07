@@ -35,7 +35,7 @@ int32_t class_146413570::vf169(struct s_1400016d0_33 *a2)
     v2 = a2->f0x9c_32;
     v3 = (struct s_145849750_33 *)sub_144e23bb0(v2);
     if (v3 != NULL) {
-        ((struct class_1461bf888 *)((struct class_1461bf888 *)local_108))->ctor((void *)v3 + 128);
+        ((struct class_1461bf888 *)((struct class_1461bf888 *)local_108))->ctor(((struct class_1461bf888 *)(((char *)((void *)v3)) + 128)));
         if ((uint8_t)sub_1406d3bd0(*(uint32_u *)&local_108[64], this->f0x178_32) != 0 && v3->f0x110_32 == 3) {
             v4 = v2;
             goto L_b10;
@@ -106,6 +106,6 @@ L_b10:
     }
     this->f0x42c_32 = 0;
     ((struct class_146415300 *)(this))->sub_1411e5d80(a2, 0.0);
-    sub_14546c910(this, 0);
+    sub_14546c910(((struct class_1463ca1c0 *)(this)), 0);
     return v1;
 }

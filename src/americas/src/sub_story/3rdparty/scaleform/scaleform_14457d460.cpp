@@ -9,13 +9,13 @@ struct class_1466336f0 *class_1466336f0::deleting_dtor(uint32_t a2)
 {
     void *v1;
 
-    this->vt = (void *)&g_146632fc0;
+    this->vt = ((struct class_1466336f0_vtbl *)((void *)&g_146632fc0));
     v1 = (void *)this->f0x8_64;
     if (v1 != NULL) {
         VCALL(v1, 2)(v1);
     }
     if (a2 != 0) {
-        sub_144d9c130(this, 176);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 176);
     }
     return this;
 }

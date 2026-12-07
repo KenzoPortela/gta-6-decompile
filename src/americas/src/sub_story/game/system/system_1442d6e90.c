@@ -244,7 +244,7 @@ uint64_t sub_1442d7110(struct s_1442d7110_0 *a1, void *a2)
                 v25 = v_fadd32x4(v_shuffle32x4(v24, v24, 0, 2, 4, 6), v_shuffle32x4(v24, v24, 1, 3, 5, 7));
                 v26 = rsqrtps(v25);
                 v27 = v_fcmp_olt32x4(u128(0x3727c5ac3727c5ac, 0x3727c5ac3727c5ac), v25) & v_fmul32x4(v_fmuladd32x4(v_fmuladd32x4(u128(0xbf000000bf000000, 0xbf000000bf000000), v_fmul32x4(v_fmul32x4(v26, v26), v25), u128(0x3f0000003f000000, 0x3f0000003f000000)), v26, v26), v22);
-                v28 = (struct s_140b962f0_16 *)sub_140b962f0(v2,   &v29);
+                v28 = (struct s_140b962f0_16 *)((struct s_140b962f0_16 * (*)(FD_ANYARGS))sub_140b962f0)(v2,   &v29);
                 v30 = (uint32_t)v29;
                 v31 = v_fmuladd32x4(v_fneg32x4(v27), v_shuffle32x4(v30, v30, 0, 0, 0, 0), v17);
                 local_98 = *(uint128_t *)((void *)v2 + 112);

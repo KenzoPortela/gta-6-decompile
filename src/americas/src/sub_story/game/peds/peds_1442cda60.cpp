@@ -24,7 +24,7 @@ void *sub_1442cda60(void *a1, void *a2, uint64_t a3, uint32_t a4, uint64_t a5)
         local_e8 = *(uint128_t *)a2;
         *(uint64_u *)&local_98[48] = sub_1420c0de0(&local_e8, v1);
         local_f8 = *(uint128_t *)a1;
-        sub_145406150(local_98, &local_f8);
+        sub_145406150(((struct class_1465e5b10 *)(local_98)), &local_f8);
         v2 = (uint64_t)local_c0;
         v3 = (uint64_t)local_98;
     } else {
@@ -36,8 +36,8 @@ void *sub_1442cda60(void *a1, void *a2, uint64_t a3, uint32_t a4, uint64_t a5)
         v2 = (uint64_t)local_c0;
         v3 = (uint64_t)local_98;
     }
-    sub_14021d8c0(v2, a3, v3, 1);
-    v4 = (void *)sub_14021d280(v2);
+    sub_14021d8c0(((struct s_14021d8c0_0 *)(v2)), ((void *)(a3)), ((struct class_1466e2750 *)(v3)), 1);
+    v4 = (void *)sub_14021d280(((struct s_14021d280_0 *)(v2)));
     v5 = *(ptr_u *)(v2 + 16);
     if (v5 != NULL) {
         VCALL(v5, 0)(v5, 1);

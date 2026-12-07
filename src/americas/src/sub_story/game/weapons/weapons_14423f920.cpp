@@ -14,7 +14,7 @@ uint64_t class_1465b9980::vf14()
     float v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13;
 
     v1 = (struct s_14423f920_32 *)this->f0x48_64;
-    v2 = sub_140309e30(this);
+    v2 = ((uint64_t)(sub_140309e30(((struct s_140007f80_0 *)(this)))));
     if (v2 == 0) {
         return v2;
     }
@@ -22,15 +22,15 @@ uint64_t class_1465b9980::vf14()
     if ((uint8_t)v2 == 0) {
         return v2;
     }
-    v2 = sub_1407fbdd0(this->f0x20_32, this->f0x28_64, v1->f0x48_32);
+    v2 = sub_1407fbdd0(this->f0x20_32, ((void *)(this->f0x28_64)), v1->f0x48_32);
     v3 = *(float_u *)((uint8_t)v2 != 0 ? (uint64_t)v1 + 76 : (uint64_t)v1 + 20);
     if ((this->f0x90_8 & 1) == 0) {
         v4 = *(float_u *)&g_14a958364;
         v5 = v1->f0x50_f32;
     } else {
-        v2 = sub_145073c10();
+        v2 = ((uint64_t)(sub_145073c10()));
         if (*(uint8_t *)(v2 + 3057) != 1) {
-            v2 = sub_145073c10();
+            v2 = ((uint64_t)(sub_145073c10()));
             v4 = *(float_u *)&g_14a958364;
             if (*(uint8_t *)(v2 + 3058) == 0) {
                 v5 = v1->f0x50_f32;

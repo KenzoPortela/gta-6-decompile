@@ -9,7 +9,7 @@ void class_1466a1730::dtor()
 {
     uint64_t v1, v2;
 
-    this->vt = (void *)&g_1466a1730;
+    this->vt = ((struct class_1466a1730_vtbl *)((void *)&g_1466a1730));
     this->vf1();
     if (this->f0x2a_16 != 0) {
         v1 = this->f0x20_64;

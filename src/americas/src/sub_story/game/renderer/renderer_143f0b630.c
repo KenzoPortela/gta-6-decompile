@@ -12,5 +12,5 @@ void sub_143f0b630(struct s_143f0b630_0 *a1)
     v1 = (struct s_143f0b630_32 *)a1->f0x0_64;
     v2 = a1->f0x8_16;
     *(uint16_u *)(v1->f0x3828_64 + (uint64_t)v2 * 20 + 12) = 0;
-    sub_143f0b660(v1, v2, (uint64_t)v2 * 5); return;
+    ((void (*)(FD_ANYARGS))sub_143f0b660)(v1, v2, (uint64_t)v2 * 5); return;
 }

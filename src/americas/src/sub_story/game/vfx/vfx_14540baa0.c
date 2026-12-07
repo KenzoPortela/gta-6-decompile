@@ -320,7 +320,7 @@ int32_t sub_14540bfd0(struct s_14540bfd0_0 *a1, void *a2, struct s_14540bfd0_2 *
     v21 = *(uint32_u *)local_128;
     v22 = *(uint64_u *)&local_128[16];
     local_169 = v20;
-    v23 = sub_1408b3b60(a1, a2, v3, a3->f0x0_32, a3->f0x10_64, v21, v22, v5);
+    v23 = ((uint64_t (*)(FD_ANYARGS))sub_1408b3b60)(a1, a2, v3, a3->f0x0_32, a3->f0x10_64, v21, v22, v5);
     v24 = *(ptr_u *)&local_128[16];
     v25 = *(uint32_u *)local_128;
     if (v25 != 0) {

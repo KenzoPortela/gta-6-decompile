@@ -18,7 +18,7 @@ void class_1467093c0::vf40(uint64_t a2, uint32_t a3)
     uint32_t v5;
 
     if (a3 == 0) {
-        v1 = (struct s_144c3e4f0_32 *)sub_14503fa30((void *)this + 80);
+        v1 = (struct s_144c3e4f0_32 *)sub_14503fa30(((struct s_1403805c0_0 *)(((char *)((void *)this)) + 80)));
         if (v1 != NULL) {
             v2 = (struct s_144c3e4f0_33 *)sub_140dcade0(v1->f0x9c_32);
             if (v2 != NULL) {

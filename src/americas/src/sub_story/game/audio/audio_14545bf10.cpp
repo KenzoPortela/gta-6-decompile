@@ -18,9 +18,9 @@ void class_1465c0b30::sub_14545bf10()
         return;
     }
     v2 = (void *)this->f0x10_64;
-    v3 = v2 + ((uint64_t)v1 << 3);
+    v3 = ((char *)(v2)) + ((uint64_t)v1 << 3);
     do {
-        v4 = *(ptr_u *)v2;
+        v4 = ((struct s_1400fd960_32 *)(*(ptr_u *)v2));
         v5 = 0;
         do {
             if ((v4->f0x10_32 >> (v5 & 0x1f)) & 1) {
@@ -35,7 +35,7 @@ void class_1465c0b30::sub_14545bf10()
             }
             v5 = v5 + 1;
         } while (v5 != 32);
-        v2 = v2 + 8;
+        v2 = ((char *)(v2)) + 8;
     } while (v2 != v3);
     return;
 }

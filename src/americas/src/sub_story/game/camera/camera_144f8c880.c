@@ -18,7 +18,7 @@ uint64_t sub_144f8c880(struct s_141ffa1f0_0 *a1)
     uint128_t v1;
     struct s_141ffa1f0_16 *v2;
 
-    v1 = sub_144f8c8d0(a1,   &v2);
+    v1 = ((float (*)(FD_ANYARGS))sub_144f8c8d0)(a1,   &v2);
     if (!f32_lessgreater(as_f32((uint32_t)v1), 0.0f) && !f32_unordered(as_f32((uint32_t)v1), 0.0f)) {
         sub_145288cb0();
         v2 = (struct s_141ffa1f0_16 *)sub_141ffa1f0(a1);

@@ -327,7 +327,7 @@ int8_t sub_1453be1d0(struct s_1453be1d0_0 *a1, uint8_t a2)
                         if (v25->f0x0_32 != v74->f0x0_32) goto continue_b57;
                         if (((uint32_t)v74->f0x5_8 >> (v25->f0x4_32 & 0x1f)) & 1) {
                             *(uint32_u *)local_58 = v25->f0x8_32;
-                            if ((uint8_t)sub_140772170(v74, v25->f0x0_32)   != 0) {
+                            if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_140772170)(v74, v25->f0x0_32)   != 0) {
                                 a1->f0x13ca_8 = 1;
                                 v74->f0x4_8 = v74->f0x4_8 | 4;
                             }

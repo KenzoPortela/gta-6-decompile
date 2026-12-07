@@ -13,7 +13,7 @@ __regs_t sub_144781ea0(struct s_144e62380_0 *a1, struct s_14122d3b0_0 *a2, uint3
     uint128_t v2;
     uint8_t local_9;
 
-    v1 = sub_144e62330(a1, a3, a5, &local_9,   &v2);
+    v1 = ((int8_t (*)(FD_ANYARGS))sub_144e62330)(a1, a3, a5, &local_9,   &v2);
     if ((uint8_t)v1 == 0) {
         return __regs(  v1,   v2);
     }

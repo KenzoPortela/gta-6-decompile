@@ -80,13 +80,13 @@ struct s_145831f20_0 *sub_145831e90(struct s_1450caf90_0 *a1, struct s_145831f20
         v3 = v2;
     } else {
         v4 = v2 >> 1;
-        sub_145831f90((v2 > 1 ? v4 : 1) + v2, (uint8_t)v4);
+        ((void (*)(FD_ANYARGS))sub_145831f90)((v2 > 1 ? v4 : 1) + v2, (uint8_t)v4);
         v3 = *(uint32_u *)&g_1492ab4b4;
     }
     v5 = *(ptr_u *)&g_1492ab4b8;
     *(uint32_u *)&g_1492ab4b4 = v3 + 1;
     *(ptr_u *)(v5 + ((uint64_t)(uint32_t)v3 << 3)) = v1;
-    sub_144d9dab0(&g_149090178, __noarg);
+    ((void * (*)(FD_ANYARGS))sub_144d9dab0)(&g_149090178, __noarg);
     return v1;
 }
 

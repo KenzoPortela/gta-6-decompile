@@ -93,7 +93,7 @@ break_b20:
             *(uint64_u *)((void *)v1 + 5264) = v16->f0x0_64;
             *(uint64_u *)((void *)v1 + 5272) = v16->f0x8_64;
         }
-        v17 = sub_144e2d5a0(v16, *(uint64_u *)((void *)v1 + 8) & 0xfffffffffffffff0, local_34, 0, 0,   &v18);
+        v17 = ((uint128_t (*)(FD_ANYARGS))sub_144e2d5a0)(v16, *(uint64_u *)((void *)v1 + 8) & 0xfffffffffffffff0, local_34, 0, 0,   &v18);
         *(uint32_u *)((void *)v1 + 5280) = v17;
         v1 = (struct s_1442c8f90_32 *)v18;
     }

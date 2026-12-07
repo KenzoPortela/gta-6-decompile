@@ -14,7 +14,7 @@ struct class_14652f0a0 *class_14652f290__vf1(uint64_t a1, uint32_t a2, uint64_t 
     v1 = (struct class_14652f0a0 *)sub_144f97130(272);
     if (v1 != NULL) {
         ((struct class_14652e780 *)((struct class_14652e780 *)v1))->ctor(a2, a4);
-        v1->vt = (void *)&g_14652f0a0;
+        v1->vt = ((struct class_14652f0a0_vtbl *)((void *)&g_14652f0a0));
     }
     return v1;
 }

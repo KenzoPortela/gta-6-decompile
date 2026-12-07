@@ -19,5 +19,5 @@ uint64_t class_1465e6290::vf14(uint64_t a2)
         return v3;
     }
     v4 = (struct class_1465e96e0 *)this->f0x40_64;
-    return v4->vt->vf5(v4, a2, (void *)this + 76);
+    return v4->vt->vf5(v4, a2, ((char *)((void *)this)) + 76);
 }

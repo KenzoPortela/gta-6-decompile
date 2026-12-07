@@ -163,7 +163,7 @@ uint64_t sub_14583fec0(uint32_t a1)
     sub_141b0bc20(&g_147455f50);
     sub_145840360();
     ((fn_t)*(uint64_u *)(*(uint64_u *)&g_147455f40 + 80))(&g_147455f40, 2);
-    sub_1458401a0(2,   &v4);
+    ((uint64_t (*)(FD_ANYARGS))sub_1458401a0)(2,   &v4);
     *(uint8_t *)&g_147455f48 = 1;
     return v4;
 }
@@ -219,7 +219,7 @@ uint64_t sub_1458401a0(uint32_t a1)
         v1 = 2;
     }
     sub_145840200(v1);
-    return sub_1458401f0(v1);
+    return ((uint64_t (*)(FD_ANYARGS))sub_1458401f0)(v1);
 }
 
 void sub_1458401f0(uint32_t a1)

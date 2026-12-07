@@ -24,7 +24,7 @@ uint64_t class_1463d7d90__vf12(struct class_1463d7d90 *self, uint64_t a2, uint64
     } else {
         v2 = *(ptr_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3));
         if (v2->f0x8_8 == 0) {
-            sub_1455db994(  &v2);
+            ((void (*)(FD_ANYARGS))sub_1455db994)(  &v2);
             a3 = (uint32_t)a3;
             a2 = (uint32_t)a2;
         }

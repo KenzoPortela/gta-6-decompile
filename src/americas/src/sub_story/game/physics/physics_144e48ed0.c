@@ -304,23 +304,23 @@ __regs_t sub_144e493a0(struct s_144e493a0_0 *a1, struct s_144e493a0_1 *a2)
     v3 = *(int32_u *)(g_14676d48c + ((uint64_t)v2 << 2)) + (uint64_t)g_14676d48c;
     switch ((uint64_t)v2) {
     case 0:
-        return __tailcall(sub_144e497e0(a1, a2->f0x0_64, 140));
+        return __tailcall(((void (*)(FD_ANYARGS))sub_144e497e0)(a1, a2->f0x0_64, 140));
     case 1:
-        return __tailcall(sub_144e49760(a1, a2->f0x0_64, 140));
+        return __tailcall(((void (*)(FD_ANYARGS))sub_144e49760)(a1, a2->f0x0_64, 140));
     case 2: case 3: case 4: case 7: case 8: case 9: case 10: case 11: case 12: case 14: case 16: case 18: case 19: case 20: case 21: case 22: case 23: case 24: case 25: case 26: case 27: case 28: case 29: case 30: case 31: case 34: case 35: case 36: case 37: case 39: case 40:
         break;
     case 5:
-        return __tailcall(sub_144e49690(a1->f0x12_8, a2->f0x0_64, 140));
+        return __tailcall(((void (*)(FD_ANYARGS))sub_144e49690)(a1->f0x12_8, a2->f0x0_64, 140));
     case 6:
         return __tailcall(sub_14003a6b0(a1, a2->f0x0_64, a2->f0x8_32));
     case 13:
-        return __tailcall(sub_144792160(a1, a2->f0x0_64, 140));
+        return __tailcall(((void (*)(FD_ANYARGS))sub_144792160)(a1, a2->f0x0_64, 140));
     case 15:
         return __tailcall(sub_144e49680(a2->f0x0_64));
     case 17:
-        return __tailcall(sub_14003a700(a1->f0x10c_32, a2->f0x0_64, 140));
+        return __tailcall(((void (*)(FD_ANYARGS))sub_14003a700)(a1->f0x10c_32, a2->f0x0_64, 140));
     case 32:
-        return __tailcall(sub_1447921a0(a1->f0x12_8, a2->f0x0_64, 140));
+        return __tailcall(((void (*)(FD_ANYARGS))sub_1447921a0)(a1->f0x12_8, a2->f0x0_64, 140));
     case 33:
         v4 = a2->f0x0_64;
         v3 = VCALL(a1, 7)(a1, a2, g_14676d48c,   &xmm0);
@@ -344,7 +344,7 @@ __regs_t sub_144e493a0(struct s_144e493a0_0 *a1, struct s_144e493a0_1 *a2)
         }
         break;
     case 38:
-        return __tailcall(sub_144e498a0(a1->f0x12_8, a2->f0x0_64, 140));
+        return __tailcall(((void (*)(FD_ANYARGS))sub_144e498a0)(a1->f0x12_8, a2->f0x0_64, 140));
     case 41:
         v15 = a2->f0x0_64;
         v16 = *(uint64_u *)(a1->f0x0_64 + 56);

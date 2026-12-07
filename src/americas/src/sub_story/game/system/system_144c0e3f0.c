@@ -54,7 +54,7 @@ int8_t sub_144c0e3f0(struct s_144c0e3f0_0 *a1, uint32_t a2, uint32_t a3, uint32_
             return 0;
         }
         sub_142432760(local_50, v6, local_54, 8, (uint8_t)a3, (uint8_t)a4);
-        sub_14173bd90(v5, local_50, 0, 8);
+        ((void (*)(FD_ANYARGS))sub_14173bd90)(v5, local_50, 0, 8);
     } else {
         v7 = sub_1407af4e0(*(uint64_u *)&g_14ab5cdf8, v4, 1);
         if (v7 == 0) {

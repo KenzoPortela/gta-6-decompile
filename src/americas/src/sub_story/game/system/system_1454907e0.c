@@ -154,7 +154,7 @@ L_b25:
     } else {
         v55 = a1->f0x28_32;
     }
-    sub_145376080(a1, v49, v52, v54, v55, local_144, &local_148, &local_14c, &local_150,   &v56);
+    ((void (*)(FD_ANYARGS))sub_145376080)(a1, v49, v52, v54, v55, local_144, &local_148, &local_14c, &local_150,   &v56);
     v57 = (struct s_1454907e0_32 *)local_160;
     if ((uint8_t)v56 == 0) {
         return;

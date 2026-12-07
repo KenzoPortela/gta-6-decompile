@@ -24,8 +24,8 @@ void class_14670d9f0::vf5(uint64_t a2, void *a3, uint32_t a4)
     if (!(*(float_u *)v1 >= 0.0f)) {
         return;
     }
-    v2 = a3 + 80;
-    v3 = (struct s_144c9d230_33 *)sub_14503fa30(v2);
+    v2 = ((char *)(a3)) + 80;
+    v3 = (struct s_144c9d230_33 *)sub_14503fa30(((struct s_1403805c0_0 *)(v2)));
     if (v3 == NULL) {
         return;
     }
@@ -33,7 +33,7 @@ void class_14670d9f0::vf5(uint64_t a2, void *a3, uint32_t a4)
     if (sub_144f3a1d0(v4) == 0) {
         return;
     }
-    if ((uint8_t)sub_140e07e90(v3->f0x20_64, v4) != 0) {
+    if ((uint8_t)sub_140e07e90(((struct class_1463e5de0 *)(v3->f0x20_64)), v4) != 0) {
         v5 = (struct s_144c9d230_34 *)sub_144d9f7c0(v4);
         if (v5 != NULL) {
             v6 = (struct s_144c9d230_35 *)v5->f0x1eb0_64;

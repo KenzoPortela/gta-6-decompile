@@ -35,7 +35,7 @@ uint64_t sub_1450490c0(struct s_1450490c0_0 *a1, void *a2)
         v4 = v3 & 0xffffffff00000000;
         if (v3 != 0 && v4 != 0x7fffffff00000000) {
             v5 = *(ptr_u *)&g_14a9b1b48;
-            sub_144e3ba40(v3, &local_20, 0);
+            ((void (*)(FD_ANYARGS))sub_144e3ba40)(v3, &local_20, 0);
             v6 = *(uint64_u *)(a1->f0x0_64 + 120);
             if (v6 != (uint64_t)sub_144e62ef0) {
                 v7 = (struct s_1450491f0_1 *)((fn_t)v6)(a1, &local_20, 0x7fffffff00000000);

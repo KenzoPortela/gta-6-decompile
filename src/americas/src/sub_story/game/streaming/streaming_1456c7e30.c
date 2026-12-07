@@ -67,6 +67,6 @@ void sub_1456c7e30(struct s_1456c7e30_0 *a1, struct s_1456c7e30_1 *a2, uint8_t a
     *(uint64_u *)&local_48[28] = 0xffffffff;
     *(uint8_t *)&local_48[36] = 4;
     *(uint8_t *)&local_48[37] = v4 & v5;
-    sub_140fc9b20(a1, local_48, v11);
+    ((uint64_t (*)(FD_ANYARGS))sub_140fc9b20)(a1, local_48, v11);
     return;
 }

@@ -15,12 +15,12 @@ int8_t class_14667aca0::vf2()
     uint16_t v10;
 
     v1 = (struct s_14559da00_32 *)this->f0x8_64;
-    v2 = *(ptr_u *)this->f0x30_64;
-    for (v3 = 0; v2 != NULL; v3 = (uint32_t)v3 + v2->f0x30_32, v2 = v2->f0x50_64) {
+    v2 = ((struct s_14559da00_33 *)(*(ptr_u *)this->f0x30_64));
+    for (v3 = 0; v2 != NULL; v3 = (uint32_t)v3 + v2->f0x30_32, v2 = ((struct s_14559da00_33 *)(v2->f0x50_64))) {
     }
     v4 = (void *)sub_144db97c0(v1, v3, 1);
-    v5 = *(ptr_u *)this->f0x30_64;
-    for (; v5 != NULL; v5 = v5->f0x50_64) {
+    v5 = ((struct s_14559da00_33 *)(*(ptr_u *)this->f0x30_64));
+    for (; v5 != NULL; v5 = ((struct s_14559da00_33 *)(v5->f0x50_64))) {
         v6 = v5->f0x30_32;
         if (v6 == 0) continue;
         v7 = ((uint64_t)v6 << 2) + ((uint64_t)v6 << 3);
@@ -33,9 +33,9 @@ int8_t class_14667aca0::vf2()
             v13 = *(uint64_u *)v9;
             v8 = v8 + 12;
             v1->f0x30_32 = v11 + 1;
-            v14 = v12 + (uint64_t)v11 * 12;
+            v14 = ((char *)(v12)) + (uint64_t)v11 * 12;
             *(uint64_u *)v14 = v13;
-            *(uint16_u *)(v14 + 8) = v10;
+            *(uint16_u *)(((char *)(v14)) + 8) = v10;
         } while (v7 != v8);
     }
     sub_144db9ca0(v1);

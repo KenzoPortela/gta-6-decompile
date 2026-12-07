@@ -43,7 +43,7 @@ int32_t sub_144517960(uint8_t a1, struct s_1402a6520_1 *a2)
     if ((uint8_t)sub_1452fecb0(v4->f0x48_32, 32) == 0) {
         return 0;
     }
-    v5 = (struct s_144517960_35 *)sub_144da6540(v2, 32);
+    v5 = (struct s_144517960_35 *)((void * (*)(FD_ANYARGS))sub_144da6540)(v2, 32);
     if (v5 != NULL) {
         v6 = (struct s_14014da20_0 *)v5->f0x10e8_64;
         if (v6 != NULL) {

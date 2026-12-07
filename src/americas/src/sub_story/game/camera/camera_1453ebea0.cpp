@@ -111,7 +111,7 @@ int32_t sub_1453ebfe0(struct s_140813660_0 *a1, int32_t a2, uint64_t a3, uint32_
             if (a4 != 0) {
                 return 0;
             }
-            sub_14081afb0(g_14674c108, v2);
+            sub_14081afb0(((uint64_t)(g_14674c108)), v2);
             return 1;
         case 3:
             if (a4 != 1) {
@@ -129,7 +129,7 @@ int32_t sub_1453ebfe0(struct s_140813660_0 *a1, int32_t a2, uint64_t a3, uint32_
             if (a4 != 1) {
                 return 0;
             }
-            sub_1421b6950(8);
+            ((void (*)(FD_ANYARGS))sub_1421b6950)(8);
             break;
         default:
             __unreachable();

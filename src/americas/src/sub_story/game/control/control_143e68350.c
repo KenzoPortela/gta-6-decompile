@@ -267,7 +267,7 @@ void sub_143e686e0(struct s_143e686e0_0 *a1, int32_t a2)
                                 }
                                 v12 = *(uint64_u *)(v13 + ((uint64_t)v18 << 3) + 160);
                                 if (v12 != 0) {
-                                    sub_1406f6ad0(v15, *(uint8_t *)(v12 + 152), __noarg,   &v12);
+                                    ((void (*)(FD_ANYARGS))sub_1406f6ad0)(v15, *(uint8_t *)(v12 + 152), __noarg,   &v12);
                                 }
                             }
                         }

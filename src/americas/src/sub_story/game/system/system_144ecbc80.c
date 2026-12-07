@@ -73,7 +73,7 @@ void sub_144ecbc80(uint64_t a1, uint8_t a2, struct s_144ecbc80_2 *a3)
     }
     *(uint8_t *)(g_148767745 + v5) = 1;
     if ((uint8_t)a1 != 0) {
-        sub_144ea6620(1, 69); return;
+        ((void (*)(FD_ANYARGS))sub_144ea6620)(1, 69); return;
     }
     v12 = a3->f0x0_32;
     if (v12 == 35 || v12 == 83 || v12 - 65 <= 17) {

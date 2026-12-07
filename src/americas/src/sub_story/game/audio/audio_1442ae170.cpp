@@ -23,9 +23,9 @@ uint64_t class_1465d9400::vf1(struct s_14002dec0_36 *a2)
             return (uint64_t)v1;
         }
     }
-    v1 = (struct s_1442ae170_32 *)sub_145f06670(v2->f0x20_64);
+    v1 = (struct s_1442ae170_32 *)sub_145f06670(((struct s_145f06670_0 *)(v2->f0x20_64)));
     if (v1 != NULL) {
-        *(uint32_u *)((void *)v1 + 92) = this->f0x18_32;
+        *(uint32_u *)(((char *)((void *)v1)) + 92) = this->f0x18_32;
     }
     return (uint64_t)v1;
 }

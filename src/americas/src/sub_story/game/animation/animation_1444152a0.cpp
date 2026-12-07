@@ -28,10 +28,10 @@ uint64_t class_14660c770::vf4(struct s_14004dc20_0 *a2)
     if (this->f0x1c_8 != 1) {
         v3 = NULL;
     } else {
-        v3 = (struct s_1444152a0_34 *)sub_144f3ea40(v2->f0x650_64, 354);
+        v3 = (struct s_1444152a0_34 *)sub_144f3ea40(((struct class_146628a10 *)(v2->f0x650_64)), 354);
     }
     if (v3 == NULL && this->f0x1d_8 != 0) {
-        v3 = (struct s_1444152a0_34 *)sub_144f3ea60(v2->f0x658_64, 354, 1);
+        v3 = (struct s_1444152a0_34 *)sub_144f3ea60(((void *)(v2->f0x658_64)), 354, 1);
     }
     if (v3 == NULL) {
         return 0;

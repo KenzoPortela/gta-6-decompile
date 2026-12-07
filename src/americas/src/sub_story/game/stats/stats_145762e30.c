@@ -100,10 +100,10 @@ float sub_145762f50(struct s_145762f50_0 *a1)
                 v1 = 0;
             } else {
                 v4 = sub_145100b40(v3);
-                sub_145100b00(v3,   &v5);
+                ((uint64_t (*)(FD_ANYARGS))sub_145100b00)(v3,   &v5);
                 v6 = as_f32((uint32_t)v4) - as_f32((uint32_t)v5);
-                sub_145100b00(v3,   &v7);
-                sub_145100b00(a1,   &v8);
+                ((uint64_t (*)(FD_ANYARGS))sub_145100b00)(v3,   &v7);
+                ((uint64_t (*)(FD_ANYARGS))sub_145100b00)(a1,   &v8);
                 v1 = as_u32((as_f32((uint32_t)v8) - as_f32((uint32_t)v7)) / v6);
             }
         }

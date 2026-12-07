@@ -23,7 +23,7 @@ void class_1465b8b00::dtor()
         v21, v22, v23, v24;
     struct class_146694670 *v25;
 
-    this->vt = (void *)&g_1465b8b00;
+    this->vt = ((struct class_1465b8b00_vtbl *)((void *)&g_1465b8b00));
     ((struct class_1465bd630 *)((struct class_1465bd630 *)((uint64_t)this + 3496)))->dtor();
     this->f0xd60_64 = (uint64_t)&g_1465bb960;
     this->f0xd6c_32 = 0;

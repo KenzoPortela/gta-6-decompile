@@ -14,8 +14,8 @@ struct class_1466c1590 *class_1466c1590::ctor_2(struct s_140fdecc0_1 *a2, uint32
     uint32_t v3;
 
     ((struct class_1466c1a00 *)((struct class_1466c1a00 *)this))->ctor(a2);
-    this->vt = (void *)&g_1466c1590;
-    *(uint128_t *)((void *)this + 592) = 0;
+    this->vt = ((struct class_1466c1590_vtbl *)((void *)&g_1466c1590));
+    *(uint128_t *)(((char *)((void *)this)) + 592) = 0;
     this->f0x260_32 = a3;
     this->f0x268_16 = 0;
     this->f0xd0_32 = (this->f0xd0_32 & 0xfffff800) | 0x207;

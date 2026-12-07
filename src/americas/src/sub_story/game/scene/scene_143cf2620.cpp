@@ -7,5 +7,5 @@
 
 int32_t class_146545240::vf29()
 {
-    return sub_1401bcc70(*(uint64_u *)(*(uint64_u *)(*(uint64_u *)&g_1499a9f80 + 1088) + 400), this);
+    return sub_1401bcc70(((struct class_1461fd800 *)(*(uint64_u *)(*(uint64_u *)(*(uint64_u *)&g_1499a9f80 + 1088) + 400))), this);
 }

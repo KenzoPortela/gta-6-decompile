@@ -61,7 +61,7 @@ void sub_145272990(struct s_145272990_0 *a1, uint32_t a2, void *a3)
     }
     v10 = *(uint32_u *)local_a8;
     *(uint32_u *)local_a8 = (v10 & 0x3fffff) | ((v10 - (v2 << 22)) & 0xffc00000);
-    sub_145272ae0(a1->f0x7d4_32, local_a8, __noarg, __noarg);
+    ((void (*)(FD_ANYARGS))sub_145272ae0)(a1->f0x7d4_32, local_a8, __noarg, __noarg);
     return;
 }
 

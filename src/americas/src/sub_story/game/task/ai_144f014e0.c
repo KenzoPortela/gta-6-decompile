@@ -318,7 +318,7 @@ uint64_t sub_144f018d0(struct s_144f018d0_0 *a1, uint8_t a2, struct s_144f018d0_
         case 1:
             return sub_14428b210(a1, a3);
         case 2:
-            v12 = sub_144e3bfa0(a3, 148);
+            v12 = ((void * (*)(FD_ANYARGS))sub_144e3bfa0)(a3, 148);
             v13 = v_fcmp_ole32x4(*(uint128_t *)v12, *(uint128_u *)((void *)a1 + 16));
             v14 = v_fcmp_ole32x4(*(uint128_t *)a1, *(uint128_u *)(v12 + 16));
             v15 = movemask32x4(v13 & v14);

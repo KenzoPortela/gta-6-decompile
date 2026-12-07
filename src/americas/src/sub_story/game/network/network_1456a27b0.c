@@ -8,7 +8,7 @@ void sub_1456a27b0(void *a1)
     struct s_1456a27b0_32 *v1;
     void *v2;
 
-    v1 = (struct s_1456a27b0_32 *)sub_144d9c160(336, 16);
+    v1 = (struct s_1456a27b0_32 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(336, 16);
     if (v1 != NULL) {
         v2 = (void *)v1 + 80;
         memset(v1, 0, 336);

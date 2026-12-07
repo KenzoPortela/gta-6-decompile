@@ -54,9 +54,9 @@ uint64_t sub_1454cd630(struct s_1454cd630_0 *a1, uint128_t a2)
     } else {
         v4 = (struct s_1454cd630_34 *)v2->f0x8_64;
         if (v4 == NULL) {
-            v5 = sub_1424e5ad0(v2,   &v1);
+            v5 = ((float (*)(FD_ANYARGS))sub_1424e5ad0)(v2,   &v1);
         } else {
-            v1 = (struct s_1454cd630_37 *)sub_1453816e0(v2->f0x7c_f32 * v4->f0x9c_f32,   &v5);
+            v1 = (struct s_1454cd630_37 *)((uint64_t)(((__regs_t (*)(FD_ANYARGS))sub_1453816e0)(v2->f0x7c_f32 * v4->f0x9c_f32,   &v5)).reg[0]);
         }
         v3 = as_u32(as_f32((uint32_t)v5) * 1.5f);
     }

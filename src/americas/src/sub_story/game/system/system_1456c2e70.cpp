@@ -34,7 +34,7 @@ void sub_1456c2e70(struct class_146197d60 *a1)
         }
     }
 L_b2:
-    sub_1456c2ee0(a1);
+    sub_1456c2ee0(((struct s_14047c8a0_0 *)(a1)));
     sub_144fb0380(v1);
     ((struct class_146197d60 *)(a1))->vf1(); return;
 }

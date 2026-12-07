@@ -7,7 +7,7 @@
 uint64_t class_146319b90__vf7(uint64_t a1, struct s_145822b70_0 *a2)
 {
     sub_145822b80(a2);
-    return sub_145822b70(a2);
+    return ((uint64_t (*)(FD_ANYARGS))sub_145822b70)(a2);
 }
 
 void sub_145822b70(struct s_145822b70_0 *a1)

@@ -24,7 +24,7 @@ int32_t class_1465f9940::vf14(uint32_t a2, void *a3)
         if (v3 == NULL) {
             v4 = NULL;
         } else {
-            v4 = (struct s_144ddab50_0 *)(v1 * *(uint32_u *)&g_14ab73a88 + *(uint64_u *)(v3 + v2 * 0x8ad0 + 0x8ab8));
+            v4 = (struct s_144ddab50_0 *)(v1 * *(uint32_u *)&g_14ab73a88 + *(uint64_u *)(((char *)(v3)) + v2 * 0x8ad0 + 0x8ab8));
         }
     } else {
         v4 = NULL;
@@ -35,7 +35,7 @@ int32_t class_1465f9940::vf14(uint32_t a2, void *a3)
         if (v6 == NULL) {
             v7 = NULL;
         } else {
-            v7 = (struct s_144ddab50_0 *)(v5 * *(uint32_u *)&g_14ab73a88 + *(uint64_u *)(v6 + v2 * 0x8ad0 + 0x8ab8));
+            v7 = (struct s_144ddab50_0 *)(v5 * *(uint32_u *)&g_14ab73a88 + *(uint64_u *)(((char *)(v6)) + v2 * 0x8ad0 + 0x8ab8));
         }
     } else {
         v7 = NULL;
@@ -46,8 +46,8 @@ int32_t class_1465f9940::vf14(uint32_t a2, void *a3)
             return 0;
         }
         v9 = *(v256_u *)a3;
-        v10 = *(v256_u *)(a3 + 32);
-        v11 = *(v256_u *)(a3 + 52);
+        v10 = *(v256_u *)(((char *)(a3)) + 32);
+        v11 = *(v256_u *)(((char *)(a3)) + 52);
         v12 = trunc128_256(v11);
         v13 = extract128_256(v11, 128);
         v14 = (uint64_t)local_58;
@@ -61,8 +61,8 @@ int32_t class_1465f9940::vf14(uint32_t a2, void *a3)
             return 0;
         }
         v19 = *(v256_u *)a3;
-        v20 = *(v256_u *)(a3 + 32);
-        v21 = *(v256_u *)(a3 + 52);
+        v20 = *(v256_u *)(((char *)(a3)) + 32);
+        v21 = *(v256_u *)(((char *)(a3)) + 52);
         v12 = trunc128_256(v21);
         v13 = extract128_256(v21, 128);
         v14 = (uint64_t)local_b8;
@@ -74,6 +74,6 @@ int32_t class_1465f9940::vf14(uint32_t a2, void *a3)
     *(v256_u *)(v14 + 52) = concat256_128(v13, v12);
     *(v256_u *)(v14 + 32) = concat256_128(v16, v15);
     *(v256_u *)v14 = concat256_128(v18, v17);
-    v22 = sub_144ddab50(v7, a2, v14);
+    v22 = sub_144ddab50(v7, a2, ((struct s_144ddab50_2 *)(v14)));
     return v22;
 }

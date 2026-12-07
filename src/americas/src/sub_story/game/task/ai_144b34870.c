@@ -18,5 +18,5 @@ void sub_144b34870(struct s_144b34870_0 *a1, uint32_t a2)
     a1->f0xa18_8 = 1;
     v1 = *(uint32_u *)&g_14abbef40;
     a1->f0xa10_32 = v1;
-    sub_142d6e080((void *)a1 + 1888, a2, (uint8_t)v1); return;
+    ((void (*)(FD_ANYARGS))sub_142d6e080)((void *)a1 + 1888, a2, (uint8_t)v1); return;
 }

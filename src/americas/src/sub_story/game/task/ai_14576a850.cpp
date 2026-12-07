@@ -12,7 +12,7 @@ int32_t class_14652d710::vf2(struct s_14576a850_1 *a2)
     uint64_t v2;
     uint32_t v3;
 
-    v1 = (void *)sub_14576a890(a2->f0x8_64);
+    v1 = (void *)sub_14576a890(((struct s_140001440_32 *)(a2->f0x8_64)));
     if (v1 != NULL) {
         v2 = VCALL(v1, 4)(v1);
         v3 = (__clobbered_rcx & 0xffffffffffffff00) | (uint8_t)((uint32_t)v2 != ((uint32_t (*)(FD_ANYARGS))this->vt->vf4)(this));
@@ -30,5 +30,5 @@ uint64_t sub_14576a890(struct s_14576a890_0 *a1)
         return 0;
     }
     sub_141551970(&local_c, a1->f0x9c_32);
-    return sub_141550310(local_c);
+    return ((uint64_t)(sub_141550310(local_c)));
 }

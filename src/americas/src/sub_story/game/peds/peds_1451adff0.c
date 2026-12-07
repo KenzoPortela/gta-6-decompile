@@ -251,12 +251,12 @@ void sub_1451ae580(uint8_t a1, void *a2, struct s_1451ae580_2 *a3, struct s_1451
     *(uint128_t *)a2 = v_fmul32x4(u128(0x4348000043480000, 0x4348000043480000), *(uint128_u *)a2);
     *(uint128_t *)a3 = *(uint128_t *)&g_149ed88e0;
     *(uint128_t *)a4 = v_fadd32x4(*(uint128_t *)a3, *(uint128_u *)a2);
-    sub_1451ae6a0(  &v1);
+    ((void (*)(FD_ANYARGS))sub_1451ae6a0)(  &v1);
     if ((a1 & 1) != 0) {
         if (*(uint8_t *)&g_149edb9b8 != 1) {
             v2 = *(uint128_t *)a3;
             v3 = a3->f0x8_f32;
-            sub_144f46f40(v2, a3->f0x4_32, __noarg, __noarg,   &v4);
+            ((void (*)(FD_ANYARGS))sub_144f46f40)(v2, a3->f0x4_32, __noarg, __noarg,   &v4);
             v5 = v3 - as_f32((uint32_t)v1);
             if (!(v5 > as_f32((uint32_t)v4))) {
                 return;

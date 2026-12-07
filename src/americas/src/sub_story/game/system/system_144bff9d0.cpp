@@ -13,7 +13,7 @@ void sub_144bff9d0(uint64_t a1)
 
     ((struct class_1463cdd30 *)((struct class_1463cdd30 *)local_20))->ctor(a1);
     if ((uint8_t)sub_144da3550(*(uint64_u *)&local_20[8]) != 0) {
-        sub_140e2d6a0(local_20);
+        sub_140e2d6a0(((struct class_14670d520 *)(local_20)));
     }
     return;
 }
@@ -25,7 +25,7 @@ void sub_144bffa10(void *a1)
     uint64_t local_8;
 
     v1 = *(uint64_u *)&g_14abce178;
-    v2 = *(ptr_u *)*(uint64_u *)a1;
+    v2 = ((struct s_140001830_35 *)(*(ptr_u *)*(uint64_u *)a1));
     local_8 = (uint64_t)v2;
     if (((v1 + 0x1fffff >= (uint64_t)v2) & (v1 <= (uint64_t)v2)) == 1) {
         v3 = *(uint64_u *)&g_14abce1e8;

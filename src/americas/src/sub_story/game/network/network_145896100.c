@@ -154,7 +154,7 @@ uint64_t sub_145896300(struct s_145896300_0 *a1, void *a2)
         } else {
             v3 = (struct s_14255a160_0 *)a1->f0x10_64;
             sub_1417eafd0(a1->f0x280_64, &local_18, 0xa79e42f6);
-            sub_14255a160(v3, local_18,   &v2);
+            ((__regs_t (*)(FD_ANYARGS))sub_14255a160)(v3, local_18,   &v2);
             v4 = (struct s_145896300_32 *)local_18;
             if (v4 != NULL) {
                 v5 = atomic_add32((uint64_t)&v4->f0x10_32, 0xffffffff);

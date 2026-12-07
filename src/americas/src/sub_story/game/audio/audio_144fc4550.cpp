@@ -10,7 +10,7 @@ uint128_t class_1461da120::vf18()
     uint128_t v2;
 
     v1 = this->f0x350_f64;
-    v2 = sub_144fc4590(this->f0x328_64, v1);
+    v2 = sub_144fc4590(((struct s_1400e0280_47 *)(this->f0x328_64)), v1);
     if (v1 > as_f64((uint64_t)v2)) {
         v2 = (uint128_t)as_u64(v1);
     }

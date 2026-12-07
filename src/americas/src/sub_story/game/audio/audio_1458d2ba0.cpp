@@ -14,9 +14,9 @@ void *sub_1458d2ba0(uint64_t a1, void *a2)
     struct class_1466826f0 *v3;
     uint32_t local_14;
 
-    sub_144dd3330(a1, &local_14);
+    sub_144dd3330(((void *)(a1)), &local_14);
     v1 = local_14;
-    v2 = sub_144dd3550(sub_144ddb100(6), v1, 39);
+    v2 = ((uint64_t)(sub_144dd3550(((struct s_140258b20_0 *)(sub_144ddb100(6))), v1, 39)));
     if (v2 != 0) {
         *(uint64_u *)a2 = v2;
         v3 = (struct class_1466826f0 *)sub_141a407f0();
@@ -31,7 +31,7 @@ void *sub_1458d2ba0(uint64_t a1, void *a2)
 struct class_1466826f0 *class_1466826f0::ctor()
 {
     ((struct class_146682670 *)((struct class_146682670 *)this))->ctor();
-    this->vt = (void *)&g_1466826f0;
+    this->vt = ((struct class_1466826f0_vtbl *)((void *)&g_1466826f0));
     this->f0xe0_64 = 0;
     this->f0xe8_32 = 0xffffffff;
     return this;

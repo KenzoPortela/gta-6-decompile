@@ -236,7 +236,7 @@ int8_t sub_143b0f4d0(struct s_143b0f4d0_0 *a1)
         *(uint64_u *)&local_110[16] = 0;
         v19 = (struct s_143b0f4d0_36 *)sub_140058310(local_110, v17, &local_16d, 0, 0, 0);
         if (v19 == NULL) {
-            sub_143b0f2f0(a1,   &v20);
+            ((void (*)(FD_ANYARGS))sub_143b0f2f0)(a1,   &v20);
         } else {
             sub_144e90590(v19, v9, local_16c, 0, 0);
             v21 = v7->f0x10_32;

@@ -63,7 +63,7 @@ uint64_t sub_1449939d0(struct s_1449939d0_0 *a1)
         v11 = 0;
         return sub_1417862d0(v1, v9, v11);
     }
-    v12 = sub_144eaa5a0(v9->f0x9c_32, 185);
+    v12 = ((void * (*)(FD_ANYARGS))sub_144eaa5a0)(v9->f0x9c_32, 185);
     v13 = a1->f0x1a8_32;
     if (v13 != 0x1ffff) {
         v14 = *(ptr_u *)&g_14abbe940;

@@ -29,7 +29,7 @@ void sub_143c932f0(struct s_143c932f0_0 *a1, struct s_143c932f0_1 *a2)
     v2 = (struct s_143c932f0_32 *)sub_144ecfea0(a1);
     v3 = v2->f0x10_32;
     local_b8 = *(uint128_t *)v2;
-    sub_144edcc50(&local_b8, v3, 1,   &v4);
+    ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_b8, v3, 1,   &v4);
     v5 = v_select32x4(insert128(v4, (uint32_t)-(int32_t)(as_f32((uint32_t)v4) <= 3.1415927f), 0, 32), v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= 3.1415927f + as_f32((uint32_t)v4)), v4, insert128(v4, as_u32(as_f32((uint32_t)v4) + 6.2831855f), 0, 32)), insert128(v4, as_u32(as_f32((uint32_t)v4) + -6.2831855f), 0, 32));
     local_c8 = *(uint128_t *)(v1 + 112);
     sub_144dc3790(&local_c8, local_d8);

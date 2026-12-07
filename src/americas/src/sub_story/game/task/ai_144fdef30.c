@@ -305,7 +305,7 @@ int32_t sub_144fdf470(struct s_144fdf470_0 *a1, struct s_140080650_2 *a2, struct
     uint8_t v2;
     uint128_t local_28;
 
-    sub_144fdf4b0(a1->f0x9c_32, a2, a3, a4,   &v1);
+    ((void (*)(FD_ANYARGS))sub_144fdf4b0)(a1->f0x9c_32, a2, a3, a4,   &v1);
     v2 = a3->f0xc_8;
     local_28 = *(uint128_t *)((void *)a1 + 112);
     return sub_144fdf560(&local_28, v1, v2);

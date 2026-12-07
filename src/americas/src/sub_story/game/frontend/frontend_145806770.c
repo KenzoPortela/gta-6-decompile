@@ -48,7 +48,7 @@ void sub_145806770(struct class_1465f7200 *a1, uint32_t a2)
         if (v12 == 0) {
             v13 = v8;
         } else {
-            sub_144d9c130(v12, 80);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v12, 80);
             v13 = *(uint32_u *)v7;
         }
         v14 = v13 - 1;

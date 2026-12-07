@@ -30,7 +30,7 @@ int32_t sub_143c33220(void *a1, uint32_t a2, struct s_143c33220_2 *a3)
     if ((uint32_t)v1 == 0) {
         return 0;
     }
-    if ((uint32_t)sub_144dc06d0((uint32_t)v1, *(uint32_u *)&g_14abbef40, 233)   > 499) {
+    if ((uint32_t)((int32_t (*)(FD_ANYARGS))sub_144dc06d0)((uint32_t)v1, *(uint32_u *)&g_14abbef40, 233)   > 499) {
         return 0;
     }
     sub_14271a280(a1, &local_24, 233, 1);

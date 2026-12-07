@@ -13,5 +13,5 @@ uint64_t sub_1456e0a90(struct s_1456e0a90_0 *a1)
         a1->f0x5_8 = 0;
         sub_1452d29d0(a1, 1, 1);
     }
-    return sub_1404d84a0(a1);
+    return ((uint64_t (*)(FD_ANYARGS))sub_1404d84a0)(a1);
 }

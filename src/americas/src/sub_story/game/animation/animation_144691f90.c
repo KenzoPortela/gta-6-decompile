@@ -53,5 +53,5 @@ void sub_144691f90(struct s_144691f90_0 *a1)
             return;
         }
     }
-    sub_142c76c60(v6, 255); return;
+    ((void (*)(FD_ANYARGS))sub_142c76c60)(v6, 255); return;
 }

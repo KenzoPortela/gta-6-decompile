@@ -24,7 +24,7 @@ int32_t sub_1446e78a0(struct class_146663950 *a1)
     v6 = *(uint32_u *)(v3->f0x28_64 + ((uint64_t)v4 << 2));
     v7 = v6 >> 17;
     v8 = (v6 & v5) ^ v5;
-    v9 = (struct s_1446e78a0_33 *)sub_140565290(*(uint32_u *)(((((v1 >> 22) ^ (v7 & 0x3ff)) | v8) != 0 ? 0 : v4 * v3->f0x8_32 + v3->f0x0_64) + 156), v2, (uint8_t)v8, (uint8_t)v7);
+    v9 = (struct s_1446e78a0_33 *)((uint64_t (*)(FD_ANYARGS))sub_140565290)(*(uint32_u *)(((((v1 >> 22) ^ (v7 & 0x3ff)) | v8) != 0 ? 0 : v4 * v3->f0x8_32 + v3->f0x0_64) + 156), v2, (uint8_t)v8, (uint8_t)v7);
     if (v9 == NULL) {
         return 0;
     }

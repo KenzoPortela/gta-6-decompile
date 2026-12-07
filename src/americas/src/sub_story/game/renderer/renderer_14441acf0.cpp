@@ -31,7 +31,7 @@ int8_t class_146609b30::vf4(struct s_14004dc20_0 *a2)
     v2 = this->f0x18_8;
     if (v2 != 0 || this->f0x19_8 != 0) {
         v3 = v1->f0x9c_32;
-        v4 = (struct s_14441acf0_33 *)sub_144de6230(v3, 28);
+        v4 = (struct s_14441acf0_33 *)((void * (*)(FD_ANYARGS))sub_144de6230)(v3, 28);
         if (v4 != NULL) {
             v5 = (struct s_140d234d0_0 *)sub_140d23460(v4->f0x9c_32);
             if (v5 != NULL) {

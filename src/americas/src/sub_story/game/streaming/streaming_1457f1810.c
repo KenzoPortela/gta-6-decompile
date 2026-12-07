@@ -26,7 +26,7 @@ uint64_t sub_1457f1810(void *a1, struct s_1457f1810_1 *a2)
     sub_141995140(a1 + 16, a2->f0x10_32);
     sub_141995140(a1 + 20, a2->f0x14_32);
     sub_141995140(a1 + 24, a2->f0x18_32);
-    return sub_141995140(a1 + 28, a2->f0x1c_32);
+    return ((uint64_t (*)(FD_ANYARGS))sub_141995140)(a1 + 28, a2->f0x1c_32);
 }
 
 void sub_1457f18a0(void *a1, struct s_1457f18a0_1 *a2)

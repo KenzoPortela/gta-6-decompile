@@ -223,7 +223,7 @@ uint128_t sub_143c300a0(struct s_143c300a0_0 *a1, void *a2, uint8_t a3, uint32_t
         *(uint32_u *)&local_1158[384] = 6;
         *(uint64_u *)&local_fc8[48] = 128;
         *(uint32_u *)&local_fc8[568] = 0;
-        sub_1451ae520(local_d88, 255);
+        ((struct s_1451ae520_0 * (*)(FD_ANYARGS))sub_1451ae520)(local_d88, 255);
         if (*(uint8_t *)(*(uint64_u *)local_d88 + 30) != 3) {
             memcpy(local_15f8, local_d88, 1264);
         } else {
@@ -303,9 +303,9 @@ uint128_t sub_143c300a0(struct s_143c300a0_0 *a1, void *a2, uint8_t a3, uint32_t
         v48 = (void *)sub_144febb80(local_15f8);
         local_1628 = v10;
         local_1618 = v9;
-        sub_1451ae4b0(v48, &local_1618, &local_1628, 0);
+        ((void (*)(FD_ANYARGS))sub_1451ae4b0)(v48, &local_1618, &local_1628, 0);
         *(uint32_u *)&local_1158[368] = 1;
-        sub_140ea2430(local_15f8, v4, 0, 0);
+        ((void (*)(FD_ANYARGS))sub_140ea2430)(local_15f8, v4, 0, 0);
         if ((uint8_t)sub_1400d0610(local_15f8, 0) == 0) {
             v3 = 0;
         } else {

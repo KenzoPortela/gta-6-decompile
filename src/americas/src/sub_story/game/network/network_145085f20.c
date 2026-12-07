@@ -44,7 +44,7 @@ void sub_145085f20(struct s_145085f20_0 *a1, struct s_145085f20_1 *a2)
     v9 = (uint64_t)v3 - v7->f0x8_64;
     if (v9 >= v7->f0x1c_32 * v8) {
         if (v3 != NULL) {
-            sub_144d9c130(v3, 0); return;
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v3, 0); return;
         }
     } else if (v3 != NULL) {
         v10 = v7->f0x0_64 + (uint32_t)v9 / v8;

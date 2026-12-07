@@ -27,5 +27,5 @@ void *class_1466652d0::vf33(uint64_t a2, struct s_1458d13e0_2 *a3)
     if (v2 == NULL) {
         return v2;
     }
-    return sub_1458d1460(v2 + 1232);
+    return sub_1458d1460(((struct s_1403c4850_0 *)(((char *)(v2)) + 1232)));
 }

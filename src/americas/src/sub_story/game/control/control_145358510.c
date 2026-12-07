@@ -141,7 +141,7 @@ int32_t sub_1453586c0(struct s_1453586c0_0 *a1)
             if (v7 != (uint64_t)class_1462e68f0__vf66) {
                 v8 = ((fn_t)v7)(a1, 0.0);
             } else {
-                class_1462e68f0__vf66((struct class_1462e68f0 *)a1,   &v8);
+                ((struct s_144f2b490_16 * (*)(FD_ANYARGS))class_1462e68f0__vf66)((struct class_1462e68f0 *)a1,   &v8);
             }
             if (!(0.5f >= as_f32((uint32_t)v8))) {
                 return 0;

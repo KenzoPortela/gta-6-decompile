@@ -18,10 +18,10 @@ int32_t class_14633cc60::vf4(float a2, float a3, uint32_t a4)
     this->f0x20_f32 = v2;
     this->f0xfc_f32 = v2 * this->f0x1c_f32;
     this->f0xf0_f32 = f32_max_x86(0.0f, f32_fma(a3, 0.25f, -20.0f));
-    v4 = (void *)this + v3;
-    this->f0x100_32 = *(uint32_u *)(v4 + 116);
-    this->f0x104_32 = *(uint32_u *)(v4 + 120);
-    this->f0x108_32 = *(uint32_u *)(v4 + 124);
-    this->f0x10c_32 = *(uint32_u *)(v4 + 128);
+    v4 = ((char *)((void *)this)) + v3;
+    this->f0x100_32 = *(uint32_u *)(((char *)(v4)) + 116);
+    this->f0x104_32 = *(uint32_u *)(((char *)(v4)) + 120);
+    this->f0x108_32 = *(uint32_u *)(((char *)(v4)) + 124);
+    this->f0x10c_32 = *(uint32_u *)(((char *)(v4)) + 128);
     return v3;
 }

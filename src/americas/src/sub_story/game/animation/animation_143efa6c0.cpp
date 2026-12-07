@@ -8,7 +8,7 @@
 
 uint64_t class_14655f650::vf7(struct s_140034e90_1 *a2)
 {
-    return sub_144da54f0(this->f0x8_64, a2, 0, &g_14abbebc8);
+    return sub_144da54f0(((struct s_140034e90_1 *)(this->f0x8_64)), a2, 0, ((uint64_t)(&g_14abbebc8)));
 }
 
 uint64_t class_14655f650::vf8(struct s_140034e90_1 *a2)

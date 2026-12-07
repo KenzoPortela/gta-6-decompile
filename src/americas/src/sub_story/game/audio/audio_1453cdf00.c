@@ -144,7 +144,7 @@ void sub_1453cdf00(uint64_t a1, uint64_t a2, uint64_t a3, uint32_t a4)
             v27 = *(uint32_u *)&g_1487585e4;
             if (v27 == *(uint32_u *)&g_1487585e0) {
                 v28 = v27 >> 1;
-                sub_1456d8c20((v27 > 1 ? v28 : 1) + v27, (uint8_t)v28);
+                ((void (*)(FD_ANYARGS))sub_1456d8c20)((v27 > 1 ? v28 : 1) + v27, (uint8_t)v28);
                 v29 = *(uint32_u *)&g_1487585e4;
             } else {
                 v29 = v27;

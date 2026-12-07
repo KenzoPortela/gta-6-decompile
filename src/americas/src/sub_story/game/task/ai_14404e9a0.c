@@ -59,7 +59,7 @@ void sub_14404e9a0(void)
                     sub_144d9c130(v11);
                 }
             continue_b18:
-                sub_144d9c130(v7, 192);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v7, 192);
                 v7 = v8;
             } while (v7 != NULL);
             v6 = *(uint32_u *)&g_1499a3270;

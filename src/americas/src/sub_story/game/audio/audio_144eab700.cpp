@@ -26,13 +26,13 @@ int32_t class_1466d16a0::sub_144eab700()
         if (v5 == NULL) goto continue_b5;
         v6 = *(uint32_u *)(v4 + 4);
         v7 = *(ptr_u *)(*(uint64_u *)(*(uint64_u *)v5 + 56) + ((uint64_t)(uint32_t)v6 << 3));
-        v8 = v5 + (int64_t)v6 * 12 + 8;
+        v8 = ((char *)(v5)) + (int64_t)v6 * 12 + 8;
         v9 = *(ptr_u *)v7;
-        v10 = *(uint64_u *)(v9 + 48);
+        v10 = *(uint64_u *)(((char *)(v9)) + 48);
         if (v10 != (uint64_t)class_1466d1590__vf6) {
             ((fn_t)v10)(v7, v5, v8);
         } else {
-            class_1466d1590__vf6((struct class_1466d1590 *)__noarg, v9, v8);
+            class_1466d1590__vf6(((uint64_t)((struct class_1466d1590 *)__noarg)), v9, v8);
         }
     continue_b5:
         v11 = atomic_add32((uint64_t)&self->f0x29778_32, 1);

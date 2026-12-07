@@ -206,8 +206,8 @@ void sub_1458c5f00(struct s_1458c5f00_0 *a1)
         if ((uint8_t)sub_144ddb170(v2->f0x198_16) == 0) {
             v3 = sub_1458c5f90(a1->f0x38_32, a1->f0x3c_32);
             sub_140ad8db0(sub_1451dc190(v1), 3, v3);
-            v4 = (struct s_141bdf310_0 *)sub_1451dc190(a1->f0x18_64, 3);
-            sub_141bdf310(v4, 3); return;
+            v4 = (struct s_141bdf310_0 *)((void * (*)(FD_ANYARGS))sub_1451dc190)(a1->f0x18_64, 3);
+            ((int32_t (*)(FD_ANYARGS))sub_141bdf310)(v4, 3); return;
         }
     }
     return;

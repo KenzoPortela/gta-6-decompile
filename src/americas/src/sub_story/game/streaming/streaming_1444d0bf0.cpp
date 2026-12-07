@@ -21,7 +21,7 @@ int8_t sub_1444d0bf0(uint32_t a1)
     v1 = (struct s_141b15010_0 *)sub_145f183a0();
     if (v1 != NULL) {
         ((struct class_1461a9aa0 *)((struct class_1461a9aa0 *)local_28))->ctor(a1);
-        v2 = sub_14583f040(v1, local_28);
+        v2 = sub_14583f040(v1, ((struct s_14131c280_1 *)(local_28)));
         v3 = (uint8_t)v2 & *(uint8_t *)&local_28[16];
     } else {
         v3 = 0;
@@ -36,7 +36,7 @@ int8_t sub_1444d0c30(struct s_1444d0c30_0 *a1)
     uint64_t local_10;
 
     v1 = *(uint64_u *)&g_14abce178;
-    v2 = *(ptr_u *)a1->f0x0_64;
+    v2 = ((struct s_140003340_34 *)(*(ptr_u *)a1->f0x0_64));
     local_10 = (uint64_t)v2;
     if (((v1 + 0x1fffff >= (uint64_t)v2) & (v1 <= (uint64_t)v2)) == 1) {
         v3 = *(uint64_u *)&g_14abce1e8;

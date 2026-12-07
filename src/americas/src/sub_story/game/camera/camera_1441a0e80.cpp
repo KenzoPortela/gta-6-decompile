@@ -15,7 +15,7 @@ void class_1465b1a50::vf11()
     if (v1 == NULL) {
         return;
     }
-    v2 = sub_1408309c0(v1);
+    v2 = ((uint64_t)(sub_1408309c0(v1)));
     v3 = (void *)this->f0x20_64;
     VCALL(v3, 10)(v3, v2); return;
 }

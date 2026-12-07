@@ -64,7 +64,7 @@ void sub_144c109d0(uint32_t a1, uint32_t a2, struct s_144c109d0_2 *a3)
             } else {
                 v9 = v7->f0x10_64;
                 if (v9 != 0xfb9ed3d410edb0d9) {
-                    sub_144f66800(10, "Rage.fwLocalisedStringScript",   &v10);
+                    ((uint64_t (*)(FD_ANYARGS))sub_144f66800)(10, "Rage.fwLocalisedStringScript",   &v10);
                     if (v9 != v10) goto continue_b14;
                     v11 = (struct s_144c109d0_34 *)local_60;
                     v12 = *(uint64_u *)&g_14abce178;

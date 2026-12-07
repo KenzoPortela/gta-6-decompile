@@ -22,5 +22,5 @@ void sub_144fda6a0(struct class_14667b090 *a1, void *a2)
     if (v6 != (uint64_t)class_14667b090__vf24) {
         ((fn_t)v6)(a1, v5, class_14667b090__vf24); return;
     }
-    class_14667b090__vf24(a1, 240); return;
+    ((uint128_t (*)(FD_ANYARGS))class_14667b090__vf24)(a1, 240); return;
 }

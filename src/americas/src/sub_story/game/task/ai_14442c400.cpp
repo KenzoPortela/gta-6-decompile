@@ -29,12 +29,12 @@ int8_t class_146600e30::vf4(struct s_14004dc20_0 *a2)
     if (v3 == NULL) {
         return 0;
     }
-    v4 = sub_144ffa120(v3, v2);
+    v4 = ((uint64_t)(sub_144ffa120(v3, v2)));
     if (v4 == 0) {
         return 0;
     }
     v5 = *(uint128_t *)(v4 + 400);
-    local_38 = *(uint128_t *)(v2 + 112);
+    local_38 = *(uint128_t *)(((char *)(v2)) + 112);
     sub_144dc3790(&local_38, local_48);
     if (this->f0x20_8 == 1) {
         *(uint128_t *)local_48 = v_shuffle32x4(0, *(uint128_u *)local_48, 0, 1, 6, 7);

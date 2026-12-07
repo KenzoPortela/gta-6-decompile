@@ -11,10 +11,10 @@ void *class_146732400::vf27(void *a2)
     struct s_144d3de00_33 *v1;
     struct class_1467321f0 *v2;
 
-    v1 = *(ptr_u *)(this->f0x28_64 + 208);
-    v2 = (struct class_1467321f0 *)sub_140d04ce0(v1->f0x80_32, *(uint64_u *)(v1->f0x98_64 + 72));
+    v1 = ((struct s_144d3de00_33 *)(*(ptr_u *)(this->f0x28_64 + 208)));
+    v2 = (struct class_1467321f0 *)sub_140d04ce0(v1->f0x80_32, ((void *)(*(uint64_u *)(v1->f0x98_64 + 72))));
     if (v2 != NULL) {
-        ((struct class_1467321f0 *)(v2))->ctor(v1);
+        ((struct class_1467321f0 *)(v2))->ctor(((struct class_14663e220 *)(v1)));
     }
     *(ptr_u *)a2 = v2;
     return a2;

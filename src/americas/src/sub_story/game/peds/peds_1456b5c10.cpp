@@ -17,7 +17,7 @@ void class_146704030::sub_1456b5c10(uint128_t a2)
     uint128_t v3;
     struct s_1456b5c10_34 *v4;
 
-    v1 = (struct s_1456b5c10_33 *)sub_145227ef0(this->f0x160_64);
+    v1 = (struct s_1456b5c10_33 *)sub_145227ef0(((struct class_1466cb1e0 *)(this->f0x160_64)));
     if (v1 == NULL) {
         return;
     }
@@ -26,7 +26,7 @@ void class_146704030::sub_1456b5c10(uint128_t a2)
         v1->f0x118_8 = v2;
     }
     if ((v1->f0xb2e_8 & 0x40) != 0) {
-        sub_144a3c6b0(v1, a2, sub_1403803c0(this));
+        sub_144a3c6b0(v1, a2, ((struct s_1400016d0_33 *)(sub_1403803c0(this))));
     } else {
         if (this->f0x218_8 != 1) {
             return;

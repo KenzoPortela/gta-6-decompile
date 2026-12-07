@@ -32,7 +32,7 @@ void sub_143c40bd0(void)
     if (((v2 == NULL) | ((uint64_t)v1 + 16 == (uint64_t)v2)) == 0) {
         sub_144d9c130(v2);
     }
-    sub_144d9c130(v1, 40);
+    ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 40);
     *(uint64_u *)&g_1492d7b30 = 0;
     return;
 }

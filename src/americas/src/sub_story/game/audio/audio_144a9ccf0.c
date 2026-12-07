@@ -22,7 +22,7 @@ __regs_t sub_144a9ccf0(struct s_144a9ccf0_0 *a1, int32_t a2)
     if (v1 == NULL) {
         return __regs(  (uint64_t)v1,   xmm0);
     }
-    v1 = (struct s_144a9ccf0_32 *)sub_140d35050(local_18,   &xmm0);
+    v1 = (struct s_144a9ccf0_32 *)((uint64_t (*)(FD_ANYARGS))sub_140d35050)(local_18,   &xmm0);
     if (v1 == NULL) {
         return __regs(  (uint64_t)v1,   xmm0);
     }

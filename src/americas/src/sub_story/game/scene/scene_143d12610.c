@@ -150,7 +150,7 @@ __regs_t sub_143d12880(struct s_143d12880_0 *a1, uint32_t a2)
     }
     v3 = (struct s_143d12a40_0 *)sub_1406ca280(a1);
     if (v3 != NULL) {
-        sub_143d12a40(v3, a1,   &xmm0);
+        ((void (*)(FD_ANYARGS))sub_143d12a40)(v3, a1,   &xmm0);
     }
     v1 = (struct s_143d12880_32 *)sub_144ff8f50(v2);
     if ((uint8_t)(uint64_t)v1 != 0) {

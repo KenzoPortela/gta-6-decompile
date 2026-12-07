@@ -31,7 +31,7 @@ void sub_145118b50(struct s_145118b50_0 *a1, void *a2, float a3, void *a4, uint6
         v6 = as_f32((uint32_t)-(int32_t)(1.1754944e-38f <= v4) & as_u32(f32_fma(f32_fma(v5 * v5 * v4, -0.5f, 0.5f), v5, v5) * v4));
     } else {
         sub_145118d60(local_88);
-        sub_145118d30(a1->f0x8_64, local_88,   &v7);
+        ((void (*)(FD_ANYARGS))sub_145118d30)(a1->f0x8_64, local_88,   &v7);
         v6 = as_f32((uint32_t)v7);
     }
     v8 = f32_min_x86(v6, *(float_u *)a4);

@@ -16,7 +16,7 @@ struct class_14670d780 *class_14668dab0::vf3()
         v1->f0x14_8 = 0;
         v1->f0x18_64 = (uint64_t)this;
         v1->f0x20_64 = 0;
-        v1->vt = (void *)&g_14670d780;
+        v1->vt = ((struct class_14670d780_vtbl *)((void *)&g_14670d780));
     }
     return v1;
 }

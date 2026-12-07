@@ -10,8 +10,8 @@ struct class_1465595e0 *class_1465595e0::vf3()
 
     v1 = (struct class_1465595e0 *)sub_144f97130(144);
     if (v1 != NULL) {
-        v1->vt = (void *)&g_1465595e0;
-        memcpy((void *)v1 + 8, (void *)this + 8, 136);
+        v1->vt = ((struct class_1465595e0_vtbl *)((void *)&g_1465595e0));
+        memcpy(((char *)((void *)v1)) + 8, ((char *)((void *)this)) + 8, 136);
     }
     return v1;
 }

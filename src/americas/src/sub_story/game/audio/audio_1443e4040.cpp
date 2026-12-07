@@ -18,7 +18,7 @@ int32_t class_1465ff8d0::vf4()
 
     v1 = (struct s_1443e4040_32 *)sub_144f1f810(this->f0x10_32);
     if (v1 != NULL) {
-        v2 = (struct s_1443e4040_33 *)sub_144f93d60(v1->f0x24_32, v1->f0x28_64, 30);
+        v2 = (struct s_1443e4040_33 *)sub_144f93d60(v1->f0x24_32, ((void *)(v1->f0x28_64)), 30);
         if (v2 != NULL) {
             v3 = (void *)v2->f0x48_64;
             v4 = (rsi & 0xffffffffffffff00) | 1;

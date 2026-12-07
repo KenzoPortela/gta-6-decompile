@@ -16,5 +16,5 @@ uint64_t class_14646dd30::vf4(struct s_140040ec0_34 *a2)
     if ((~v1 & 0x3fffff) != 0) {
         sub_144d9ed60(*(uint32_u *)&g_14a024238, v1);
     }
-    return class_146208480__vf4((struct class_146208480 *)__noarg, a2);
+    return class_146208480__vf4(((uint64_t)((struct class_146208480 *)__noarg)), ((struct s_144d9ecc0_1 *)(a2)));
 }

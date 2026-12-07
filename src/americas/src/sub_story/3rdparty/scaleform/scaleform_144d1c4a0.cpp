@@ -14,8 +14,8 @@ uint64_t class_146728bc0::vf26(struct s_141127f20_0 *a2)
     if (v1 != NULL) {
         VCALL(v1, 26)(v1);
     }
-    sub_141644d00(this, a2, sub_1445fbc20, 0);
-    sub_141127f20(a2, &g_146728ca0);
-    sub_141127f20(a2, &g_146728cd0);
-    return sub_141644c60(this, a2);
+    sub_141644d00(((struct class_14663e7d0 *)(this)), a2, ((uint64_t)(sub_1445fbc20)), 0);
+    sub_141127f20(a2, ((struct s_1400065c0_32 *)(&g_146728ca0)));
+    sub_141127f20(a2, ((struct s_1400065c0_32 *)(&g_146728cd0)));
+    return sub_141644c60(((struct class_14663e7d0 *)(this)), ((struct class_14663e700 *)(a2)));
 }

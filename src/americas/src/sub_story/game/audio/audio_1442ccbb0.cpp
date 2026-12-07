@@ -11,6 +11,6 @@ int8_t class_1465cd0b0::vf9(struct s_1401a3360_32 *a2, uint64_t a3, struct s_140
 {
     uint32_t v1;
 
-    v1 = *(uint32_u *)((void *)this + ((uint64_t)(uint8_t)sub_142bf7360(a4) << 2) + 8);
+    v1 = *(uint32_u *)(((char *)((void *)this)) + ((uint64_t)(uint8_t)sub_142bf7360(a4) << 2) + 8);
     return sub_1402b5680(a2, v1);
 }

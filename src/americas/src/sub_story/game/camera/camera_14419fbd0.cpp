@@ -21,7 +21,7 @@ int32_t class_1465b1380::vf5()
     if ((uint8_t)((struct class_1465b0510 *)((struct class_1465b0510 *)this))->vf5() == 0) {
         v1 = 0;
     } else {
-        v2 = *(ptr_u *)(sub_145073c10() + 2344);
+        v2 = ((struct s_140001440_32 *)(*(ptr_u *)(((char *)(sub_145073c10())) + 2344)));
         v1 = (rsi & 0xffffffffffffff00) | 1;
         if (v2 == NULL) {
             return v1;
@@ -37,7 +37,7 @@ int32_t class_1465b1380::vf5()
         v5 = (int64_t)v4 - 1;
         v6 = 0;
         for (;;) {
-            v7 = (uint32_t)*(uint16_u *)((void *)v3 + (v6 << 2) + 850) << 16;
+            v7 = (uint32_t)*(uint16_u *)(((char *)((void *)v3)) + (v6 << 2) + 850) << 16;
             v1 = (v1 & 0xffffffffffffff00) | (uint8_t)(v7 != 0x20000);
             if (v7 == 0x20000) {
                 return v1;

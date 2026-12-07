@@ -21,5 +21,5 @@ uint64_t sub_144ea5500(void *a1)
             sub_140063760(v2);
         }
     }
-    return sub_144ea54e0(a1);
+    return ((uint64_t (*)(FD_ANYARGS))sub_144ea54e0)(a1);
 }

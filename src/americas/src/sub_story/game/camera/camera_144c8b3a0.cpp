@@ -14,5 +14,5 @@ uint64_t class_1466ffa50::vf44()
     v3 = sub_14544ed30((uint32_t)v2, 8);
     v4 = sub_14544ed30((uint32_t)v3, 32);
     this->f0x80_32 = this->f0x80_32 | (uint32_t)v4;
-    return sub_140a21bd0((void *)this + 160);
+    return sub_140a21bd0(((char *)((void *)this)) + 160);
 }

@@ -19,7 +19,7 @@ uint64_t class_1465b4e60::vf4(uint32_t a2)
         v4 = v3 - 12;
         v5 = 0;
         for (;;) {
-            v6 = (void *)v1 + v5;
+            v6 = ((struct s_14001b020_1 *)(((char *)((void *)v1)) + v5));
             if (a2 - v6->f0x8_32 > *(uint32_u *)v6) break;
             v5 = v5 + 12;
             if (v3 == v5) {
@@ -36,12 +36,12 @@ uint64_t class_1465b4e60::vf4(uint32_t a2)
         } else {
             v11 = v5 + 12;
             do {
-                v12 = (void *)v1 + v11;
-                v13 = v12 + 8;
+                v12 = ((char *)((void *)v1)) + v11;
+                v13 = ((char *)(v12)) + 8;
                 if (a2 - *(uint32_u *)v13 <= *(uint32_u *)v12) {
                     v6->f0x8_32 = *(uint32_u *)v13;
                     v6->f0x0_64 = *(uint64_u *)v12;
-                    v6 = (void *)v6 + 12;
+                    v6 = ((struct s_14001b020_1 *)(((char *)((void *)v6)) + 12));
                 }
                 v11 = v11 + 12;
             } while (v3 != v11);
@@ -51,7 +51,7 @@ uint64_t class_1465b4e60::vf4(uint32_t a2)
         v6 = v1;
         v7 = 0;
     }
-    v14 = (void *)v1 + (uint64_t)v2 * 12;
+    v14 = ((char *)((void *)v1)) + (uint64_t)v2 * 12;
     if (v6 != v14) {
         memmove(v6, v14, (uint64_t)v7 * 12 + this->f0x28_64 - (uint64_t)v14);
         v15 = (uint32_t)(((uint64_t)v14 - (uint64_t)v6) >> 2) * 0x55555555 + this->f0x24_32;

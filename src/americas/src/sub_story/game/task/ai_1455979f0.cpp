@@ -42,7 +42,7 @@ int8_t class_146618af0::vf4(struct s_14004dc20_0 *a2)
         return 0;
     }
     sub_140133280(local_4a, 1, 1);
-    if (sub_144f01450((void *)v3 + 16) == 0) {
+    if (sub_144f01450(((struct s_1402112f0_0 *)(((char *)((void *)v3)) + 16))) == 0) {
         v5 = 0;
     } else {
         v5 = v3->f0x550_32;
@@ -53,9 +53,9 @@ int8_t class_146618af0::vf4(struct s_14004dc20_0 *a2)
         return 0;
     }
     v7 = (void *)this->f0x18_64;
-    v8 = (void *)v4 + 440;
-    v9 = v7 + ((uint64_t)v6 << 2);
-    v10 = (void *)v4 + 768;
+    v8 = ((char *)((void *)v4)) + 440;
+    v9 = ((char *)(v7)) + ((uint64_t)v6 << 2);
+    v10 = ((struct s_140403080_38 *)(((char *)((void *)v4)) + 768));
     do {
         v11 = *(uint32_u *)v7;
         if (v11 == 0) goto continue_b11;
@@ -64,28 +64,28 @@ int8_t class_146618af0::vf4(struct s_14004dc20_0 *a2)
         }
         if (this->f0x28_8 != 1) goto continue_b11;
         *(ptr_u *)&local_4a[2] = v10;
-        sub_140004b40(v10);
+        sub_140004b40(((struct s_140004b40_0 *)(v10)));
         v12 = v4->f0x2fc_32;
         if (v12 < 1) {
-            v10 = *(ptr_u *)&local_4a[2];
-            sub_144d9dab0(v10);
+            v10 = ((struct s_140403080_38 *)(*(ptr_u *)&local_4a[2]));
+            sub_144d9dab0(((struct s_140004b40_0 *)(v10)));
             v3 = v10;
             goto continue_b11;
         }
         v13 = 0;
         v3 = (struct s_1455979f0_33 *)(((uint64_t)v3 & 0xffffffffffffff00) | 1);
         do {
-            v14 = *(ptr_u *)(v8 + ((uint32_t)*(uint16_u *)((void *)v4 + (v13 << 1) + 732) << 4) + 8);
+            v14 = ((struct s_140003340_34 *)(*(ptr_u *)(((char *)(v8)) + ((uint32_t)*(uint16_u *)(((char *)((void *)v4)) + (v13 << 1) + 732) << 4) + 8)));
             if (v14 != NULL && v14->f0x10_32 == v11) break;
             v13 = v13 + 1;
             v3 = (struct s_1455979f0_33 *)(((uint64_t)v3 & 0xffffffffffffff00) | (uint8_t)(v13 < (uint64_t)v12));
         } while (v13 != (uint64_t)v12);
-        v10 = *(ptr_u *)&local_4a[2];
-        sub_144d9dab0(v10);
+        v10 = ((struct s_140403080_38 *)(*(ptr_u *)&local_4a[2]));
+        sub_144d9dab0(((struct s_140004b40_0 *)(v10)));
         if (((uint8_t)(uint64_t)v3 & 1) == 0) goto continue_b11;
         return 1;
     continue_b11:
-        v7 = v7 + 4;
+        v7 = ((char *)(v7)) + 4;
     } while (v7 != v9);
     return 0;
 }

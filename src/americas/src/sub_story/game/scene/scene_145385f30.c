@@ -56,7 +56,7 @@ void sub_145385f30(struct s_145385f30_0 *a1)
         } while (v4 != v5);
         *(uint64_u *)&local_1a8[32] = ~*(uint64_u *)&local_1a8[32];
         if ((((uint32_t)v6 != -1) & (v7 != -1)) != 0 && (v10 = *(uint32_u *)&g_1475311d0, (((uint8_t)v10 | (((uint8_t)~v10 & 0x28) == 0)) & 1) == 0)) {
-            if ((uint8_t)sub_1423df8e0(v6, v7, 0, 1)   == 0) {
+            if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_1423df8e0)(v6, v7, 0, 1)   == 0) {
                 v11 = a1->f0x10_64;
                 v12 = zext256_64((uint64_t)(int32_t)rol32(0xfffffffe, (uint8_t)v7 & 0x1f));
                 v13 = 0;

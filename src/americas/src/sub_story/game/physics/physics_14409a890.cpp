@@ -13,7 +13,7 @@ int32_t class_1465a2a70::vf6()
     uint64_t v1;
 
     v1 = ((struct class_1465a28e0 *)((struct class_1465a28e0 *)this))->vf6();
-    return sub_14409a8e0(this->f0x18_64, this->f0x22_16, (uint32_t)v1);
+    return sub_14409a8e0(((void *)(this->f0x18_64)), this->f0x22_16, (uint32_t)v1);
 }
 
 uint64_t class_1465a2a70__vf7(void)
@@ -23,7 +23,7 @@ uint64_t class_1465a2a70__vf7(void)
 
 struct class_14659e650 *class_1465a2a70__vf8(void)
 {
-    return *(ptr_u *)&g_146ca92b0;
+    return ((struct class_14659e650 *)(*(ptr_u *)&g_146ca92b0));
 }
 
 int32_t sub_14409a8e0(void *a1, uint16_t a2, uint32_t a3)
@@ -36,7 +36,7 @@ int32_t sub_14409a8e0(void *a1, uint16_t a2, uint32_t a3)
     if (a2 != 0) {
         v2 = 0;
         do {
-            local_24 = (*(uint32_u *)(a1 + ((uint64_t)(v2 >> 5) << 2)) >> ((uint8_t)v2 & 0x1f)) & 1;
+            local_24 = (*(uint32_u *)(((char *)(a1)) + ((uint64_t)(v2 >> 5) << 2)) >> ((uint8_t)v2 & 0x1f)) & 1;
             v1 = sub_144f2a060(&local_24, 4, (uint32_t)v1);
             v3 = v2 + 1;
             v2 = v3;

@@ -6,5 +6,5 @@
 
 uint64_t class_146741b60::vf26()
 {
-    return sub_140d64af0(this->f0x28_64);
+    return ((uint64_t)(sub_140d64af0(((struct class_14663e220 *)(this->f0x28_64)))));
 }

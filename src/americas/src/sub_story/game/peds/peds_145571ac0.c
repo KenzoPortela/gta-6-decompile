@@ -171,7 +171,7 @@ uint64_t sub_145571ac0(struct s_145571ac0_0 *a1, void *a2)
             v67 = *(uint32_u *)(v66 + 640);
             local_308 = 0;
             local_2f8 = v4;
-            sub_1453b0680(5, v67, &local_2f8, &local_308, v60,   &v68);
+            ((float (*)(FD_ANYARGS))sub_1453b0680)(5, v67, &local_2f8, &local_308, v60,   &v68);
             v69 = (void *)a1 + v65;
             v70 = v69 + 0x39b8;
             if (!(*(float_u *)v70 >= 0.0f) || as_f32((uint32_t)v68) > *(float_u *)(v69 + 0x39bc)) {

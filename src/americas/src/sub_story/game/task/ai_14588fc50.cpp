@@ -19,8 +19,8 @@ void class_146527878::sub_14588fc50(void *a2, uint16_t a3)
     v1 = (uint64_t)((uint32_t)a3 << 5) * 3;
     v2 = 0;
     for (;;) {
-        v3 = a2 + v2;
-        if ((uint8_t)sub_141b9b900(*(uint64_u *)(v3 + 32), *(uint16_u *)(v3 + 40)) != 0) break;
+        v3 = ((char *)(a2)) + v2;
+        if ((uint8_t)sub_141b9b900(((struct s_140008d40_0 *)(*(uint64_u *)(((char *)(v3)) + 32))), *(uint16_u *)(((char *)(v3)) + 40)) != 0) break;
         v2 = v2 + 96;
         if (v1 == v2) {
             return;

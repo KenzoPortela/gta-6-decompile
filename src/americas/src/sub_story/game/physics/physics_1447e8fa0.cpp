@@ -17,5 +17,5 @@ uint64_t class_14667d8a0::vf13(uint64_t a2, uint64_t a3, uint64_t a4, uint64_t a
     v6 = this->f0x30_64;
     v7 = this->vt->vf17(this);
     v8 = this->vt->vf2(this);
-    return sub_144f76fb0((uint32_t)v8, v7, a3, v2, a4, v1, a2, v3, v6, v5, v4);
+    return sub_144f76fb0((uint32_t)v8, v7, ((void *)(a3)), v2, a4, v1, a2, v3, v6, v5, v4);
 }

@@ -9,14 +9,14 @@ struct class_14655cd00 *class_14655cd00::deleting_dtor(uint64_t a2)
 {
     uint16_t v1;
 
-    this->vt = (void *)&g_14655cd00;
+    this->vt = ((struct class_14655cd00_vtbl *)((void *)&g_14655cd00));
     v1 = this->f0x22_16;
     if (v1 != 0) {
-        sub_145b76360(this->f0x18_64, v1);
+        sub_145b76360(((void *)(this->f0x18_64)), v1);
         a2 = (uint32_t)a2;
     }
     if ((uint32_t)a2 != 0) {
-        sub_144d9c130(this, 40);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 40);
     }
     return this;
 }

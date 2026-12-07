@@ -20,7 +20,7 @@ int32_t class_14660fd10::vf4(struct s_14004dc20_0 *a2)
         if (v3 == 0) {
             v2 = 0;
         } else {
-            v4 = sub_1402648b0(sub_144e6e9f0(v3), 0x20cd766);
+            v4 = sub_1402648b0(((struct s_14004d4a0_0 *)(sub_144e6e9f0(((void *)(v3))))), 0x20cd766);
             v2 = this->f0x10_32 == (uint32_t)v4;
         }
     }

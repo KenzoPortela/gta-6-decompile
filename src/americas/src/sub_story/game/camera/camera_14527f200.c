@@ -107,7 +107,7 @@ void sub_14527f380(struct s_14527f380_0 *a1, struct s_14527f380_1 *a2, struct s_
             if (!(f32_max_x86(as_f32(as_u32(v14) ^ 0x80000000), v14) > 0.6981317f)) {
                 return;
             }
-            sub_144fb8420(v4, v3 + -0.6981317f, v3 + 0.6981317f,   &v15);
+            ((uint128_t (*)(FD_ANYARGS))sub_144fb8420)(v4, v3 + -0.6981317f, v3 + 0.6981317f,   &v15);
             v16 = as_f32((uint32_t)v15) - v9;
             v17 = as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= v16), 0x40490fdb, u128(0xc0490fdbc0490fdb, 0xc0490fdbc0490fdb)));
             v18 = fmodf(v17 + v16, 6.2831855f);

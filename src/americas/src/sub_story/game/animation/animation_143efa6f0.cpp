@@ -6,7 +6,7 @@
 
 uint64_t class_14655f650::vf9()
 {
-    return sub_144ffb7c0(this->f0x8_64, 0);
+    return sub_144ffb7c0(((struct s_140034e90_1 *)(this->f0x8_64)), 0);
 }
 
 uint64_t class_14655f650::vf10()

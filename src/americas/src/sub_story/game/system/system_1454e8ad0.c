@@ -26,7 +26,7 @@ void *sub_1454e8ad0(struct s_1454e8ad0_0 *a1)
         v4 = *(ptr_u *)(a1->f0x98_64 + (v2 << 3));
         if (v4 == NULL || (v4->f0x1198_8 & 0x10) == 0) goto continue_b9;
         if (*(int32_u *)&g_14a01fe48 > *(int32_u *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 4)) {
-            sub_1455db8cc(&g_14a01fe48, &g_14a01fe48);
+            ((void (*)(FD_ANYARGS))sub_1455db8cc)(&g_14a01fe48, &g_14a01fe48);
             if (*(uint32_u *)&g_14a01fe48 == -1) {
                 sub_140d993b0(&g_14a01fe50);
                 *(ptr_u *)&g_14a01fe40 = (void *)&g_14a01fe50;

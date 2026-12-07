@@ -61,7 +61,7 @@ void sub_1458ed610(struct class_1465bdcb0 *a1)
     }
     v7 = v5 >> 4;
     v8 = ((*(uint8_t *)(v4 + 54) & 2) >> 1) & v7;
-    v9 = v8 | *(uint8_t *)(sub_140450a70(v7)   + 189);
+    v9 = v8 | *(uint8_t *)(((uint64_t (*)(FD_ANYARGS))sub_140450a70)(v7)   + 189);
     a1->f0xba_8 = v6;
     a1->f0xbb_8 = v9;
     return;

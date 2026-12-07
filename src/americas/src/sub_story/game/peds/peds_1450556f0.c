@@ -49,7 +49,7 @@ void sub_1450556f0(void *a1, uint64_t a2)
             v7 = (uint64_t)class_146194cc0__vf9;
             v4 = ((fn_t)v6)(v5, v7);
         } else {
-            v4 = class_146194cc0__vf9(v5, 16);
+            v4 = ((void * (*)(FD_ANYARGS))class_146194cc0__vf9)(v5, 16);
         }
     }
     v8 = *(uint64_u *)(*(uint64_u *)v4 + 8);
@@ -186,7 +186,7 @@ uint64_t sub_145055a10(struct s_145055a10_0 *a1, struct s_145055a10_1 *a2)
     }
     v1 = *(uint64_u *)(a1->f0x0_64 + 32);
     if (v1 == (uint64_t)class_14659e6c0__vf4) {
-        return class_14659e6c0__vf4((struct class_14659e6c0 *)a1, 64);
+        return ((int32_t (*)(FD_ANYARGS))class_14659e6c0__vf4)((struct class_14659e6c0 *)a1, 64);
     }
     return ((fn_t)v1)(a1, class_14659e6c0__vf4);
 }

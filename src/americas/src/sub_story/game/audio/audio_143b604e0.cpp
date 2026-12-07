@@ -22,17 +22,17 @@ int8_t class_14652d260::vf4(struct s_1400095e0_32 *a2)
     v5 = (uint64_t)v1 << 5;
     v6 = 0;
     do {
-        v7 = v2 + v6;
+        v7 = ((char *)(v2)) + v6;
         v8 = *(uint32_u *)v7;
         if (v8 != 0) {
             v9 = sub_143b56eb0(v3, v4, v8);
-            *(uint64_u *)(v7 + 24) = v9;
+            *(uint64_u *)(((char *)(v7)) + 24) = v9;
             if (v9 == 0) {
                 return 0;
             }
         }
-        v10 = *(uint32_u *)(v7 + 12);
-        v11 = v7 + 16;
+        v10 = *(uint32_u *)(((char *)(v7)) + 12);
+        v11 = ((char *)(v7)) + 16;
         if (*(int32_u *)v11 < v10) {
             *(uint32_u *)v11 = v10;
         }

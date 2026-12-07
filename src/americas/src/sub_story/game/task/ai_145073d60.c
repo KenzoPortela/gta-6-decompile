@@ -59,7 +59,7 @@ void sub_145073d60(struct s_145073d60_0 *a1, void *a2)
     *(uint64_u *)&local_1e8[396] = 0;
     *(uint128_t *)&local_1e8[416] = 0;
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
-        sub_1455db994(0);
+        ((void (*)(FD_ANYARGS))sub_1455db994)(0);
         v2 = *(uint64_u *)v1;
     }
     if (v2 == 0) {

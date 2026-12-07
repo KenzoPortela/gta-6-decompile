@@ -12,7 +12,7 @@ int8_t sub_144f1fc80(uint32_t a1, uint32_t a2)
     uint32_t local_1c;
 
     v1 = sub_144f1fce0(a1, 0);
-    v2 = (void *)sub_144f1b9b0((uint16_t)v1, 0);
+    v2 = (void *)((uint64_t (*)(FD_ANYARGS))sub_144f1b9b0)((uint16_t)v1, 0);
     if (v2 != NULL) {
         VCALL(v2, 2)(v2, &local_1c);
         if (local_1c != a2) {

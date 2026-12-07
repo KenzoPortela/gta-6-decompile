@@ -24,7 +24,7 @@ void sub_145796d50(struct class_146663950 *a1)
 
     v1 = a1->f0xd4_f32;
     v2 = a1->f0x4c0_64;
-    sub_145796ed0(v2,   &v3);
+    ((void (*)(FD_ANYARGS))sub_145796ed0)(v2,   &v3);
     if (v1 > as_f32((uint32_t)v3)) {
         if ((v2 >> 18) & 1) {
             a1->f0x31c_32 = a1->f0x310_32;

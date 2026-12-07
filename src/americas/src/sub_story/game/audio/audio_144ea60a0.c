@@ -128,7 +128,7 @@ L_b22:
         v43 = v38->f0x8_32;
         v44 = *(ptr_u *)(a1->f0xe0_64 + 104);
         local_28 = v_shuffle32x4(v_shuffle32x4(insert128(v43, v42, 64, 64), (uint128_t)v42, 0, 2, 5, 7), v43, 0, 1, 2, 4);
-        sub_1450c7ff0(v44, &local_38, &local_28,   &v23);
+        ((void (*)(FD_ANYARGS))sub_1450c7ff0)(v44, &local_38, &local_28,   &v23);
         *(uint128_t *)a2 = local_38;
         return 1;
     }
@@ -168,7 +168,7 @@ L_b22:
         if (v61 != 0) {
             v62 = v58 * v57->f0x8_32;
             if ((uint8_t)sub_1400637d0(*(uint32_u *)(a1->f0xe0_64 + 216)) == 0) {
-                sub_144f92060(v61 + v62, &local_38,   &v23);
+                ((void (*)(FD_ANYARGS))sub_144f92060)(v61 + v62, &local_38,   &v23);
                 *(uint128_t *)a2 = local_38;
                 return 1;
             }

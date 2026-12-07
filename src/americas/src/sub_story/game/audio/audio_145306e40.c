@@ -203,7 +203,7 @@ L_b3:
                             } else {
                                 v41 = (struct s_145306e40_39 *)v38->f0x48_64;
                             }
-                            v42 = sub_144ee9db0(v38->f0x20_64,   &v43);
+                            v42 = ((uint64_t)(((__regs_t (*)(FD_ANYARGS))sub_144ee9db0)(v38->f0x20_64,   &v43)).reg[0]);
                             v44 = f32_unordered(as_f32((uint32_t)v43), 1.0f);
                             if (f32_lessgreater(as_f32((uint32_t)v43), 1.0f) || v44) {
                                 v45 = (v42 & 0xffffffffffffff00) | 1;
@@ -318,7 +318,7 @@ int8_t sub_145307470(struct s_145307470_0 *a1)
     if ((*(uint8_t *)(a1->f0x8_64 + 24) & 3) != 0) {
         v1 = 0;
     } else if ((a1->f0x58_32 & 0x60000) == 0) {
-        sub_1453074b0(a1,   &v2);
+        ((uint128_t (*)(FD_ANYARGS))sub_1453074b0)(a1,   &v2);
         v1 = as_f32((uint32_t)v2) > 0.01f;
     } else {
         v1 = 0;

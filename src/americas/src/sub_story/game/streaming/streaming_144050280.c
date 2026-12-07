@@ -29,7 +29,7 @@ void sub_144050280(struct s_144050280_0 *a1)
         v6 = *(ptr_u *)(a1->f0x8_64 + v3);
         if (v6 != NULL) {
             sub_144050300(v6);
-            sub_144d9c130(v6, 24);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v6, 24);
             v5 = a1->f0x10_16;
         }
         v4 = v4 + 1;
@@ -72,7 +72,7 @@ void sub_144050300(struct s_144050300_0 *a1)
                 sub_144d9c130(v7);
             }
         }
-        sub_144d9c130(v6, 24);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v6, 24);
         v5 = a1->f0x10_16;
     continue_b7:
         v4 = v4 + 1;

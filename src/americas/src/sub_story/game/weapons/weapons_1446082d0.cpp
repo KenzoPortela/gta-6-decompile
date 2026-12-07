@@ -19,12 +19,12 @@ uint64_t class_1466449c0::vf4()
         v1 = 0;
         return (v1 & 0xffffffffffffff00) | ((uint8_t)v1 & 1);
     }
-    v2 = *(ptr_u *)(sub_145073c10() + 568);
+    v2 = ((struct s_140316980_32 *)(*(ptr_u *)(((char *)(sub_145073c10())) + 568)));
     if (v2 == NULL) {
         v1 = 0;
         return (v1 & 0xffffffffffffff00) | ((uint8_t)v1 & 1);
     }
-    if ((uint8_t)sub_14074eca0(sub_144fce550(), &local_28, local_39) == 0) {
+    if ((uint8_t)sub_14074eca0(((void *)(sub_144fce550())), &local_28, local_39) == 0) {
         v1 = 0;
         return (v1 & 0xffffffffffffff00) | ((uint8_t)v1 & 1);
     }

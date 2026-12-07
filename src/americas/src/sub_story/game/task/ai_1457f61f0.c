@@ -33,7 +33,7 @@ int8_t sub_1457f61f0(struct s_1457f61f0_0 *a1, void *a2)
         v7 = v_fadd32x4(v_shuffle32x4(v6, v6, 0, 2, 4, 6), v_shuffle32x4(v6, v6, 1, 3, 5, 7));
         v8 = rsqrtps(v7);
         v9 = v_fmul32x4(v8, v8);
-        sub_140b483d0(v4, &local_88, __noarg, v9,   &v10);
+        ((void (*)(FD_ANYARGS))sub_140b483d0)(v4, &local_88, __noarg, v9,   &v10);
         v11 = (uint128_t)as_u32(*(float_u *)&g_14a94bb94 + *(float_u *)&g_14a94bb90);
         v12 = v_fmuladd32x4(v_fmul32x4(v_fmuladd32x4(v_fmuladd32x4(v_fmul32x4(v9, v7), u128(0xbf000000bf000000, 0xbf000000bf000000), u128(0x3f0000003f000000, 0x3f0000003f000000)), v8, v8), v2), v_shuffle32x4(v11, v11, 0, 0, 0, 0), v3);
         *(uint128_t *)a2 = v12;

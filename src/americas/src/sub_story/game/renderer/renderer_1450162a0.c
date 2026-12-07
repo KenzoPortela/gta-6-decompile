@@ -20,7 +20,7 @@ uint64_t class_14664c390__vf4(void)
     if (v2 != (uint64_t)class_1465adf70__vf30) {
         return ((fn_t)v2)(v1);
     }
-    return sub_1450162e0(sub_144e761d0(192));
+    return sub_1450162e0(((void * (*)(FD_ANYARGS))sub_144e761d0)(192));
 }
 
 int8_t sub_1450162e0(struct s_1450162e0_0 *a1)

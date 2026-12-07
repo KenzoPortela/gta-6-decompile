@@ -15,7 +15,7 @@ int32_t class_146627bd0::vf8(void *a2)
         v2 = 0;
         v1 = 1;
         do {
-            v3 = (uint32_t)sub_140c40e40(*(uint64_u *)(this->f0x548_64 + (v2 << 3)), a2);
+            v3 = (uint32_t)sub_140c40e40(((struct class_146627d10 *)(*(uint64_u *)(this->f0x548_64 + (v2 << 3)))), a2);
             if (v3 == 1) goto continue_b5;
             if (v3 != 0) {
                 return 2;

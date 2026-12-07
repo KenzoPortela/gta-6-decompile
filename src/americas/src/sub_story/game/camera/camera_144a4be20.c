@@ -187,7 +187,7 @@ L_b27:
                                 sub_145478af0(v41, 9, *(uint32_u *)&g_14abbef40);
                                 return 0;
                             }
-                            if ((uint32_t)sub_144dc06c0((uint32_t)v42, 9)   < v36) {
+                            if ((uint32_t)((int32_t (*)(FD_ANYARGS))sub_144dc06c0)((uint32_t)v42, 9)   < v36) {
                                 return 0;
                             }
                             v34 = a1->f0x9c_32;

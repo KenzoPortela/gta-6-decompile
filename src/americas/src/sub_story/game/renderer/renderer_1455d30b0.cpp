@@ -38,19 +38,19 @@ float class_14667fcc0::vf6(struct s_140026960_0 *a2, void *a3)
             if (v10 >= v8) {
                 v4 = trunc128_256(v17);
                 v5 = extract128_256(v17, 128);
-                v2 = v2 + 32;
-                v9 = v9 + 32;
+                v2 = ((char *)(v2)) + 32;
+                v9 = ((char *)(v9)) + 32;
             } else {
-                v18 = *(v256_t *)(v2 + 32);
-                v2 = v2 + 64;
+                v18 = *(v256_t *)(((char *)(v2)) + 32);
+                v2 = ((char *)(v2)) + 64;
                 __unknown("unlifted vcvtph2ps",   extract128_256(v12, 128),   &v19,   &v20);
                 v21 = v_fsub32x8(v18, concat256_128(v19, v20));
-                v22 = v_fmuladd32x8(v_fmul32x8(v21, v21), *(v256_u *)(v9 + 32), v17);
+                v22 = v_fmuladd32x8(v_fmul32x8(v21, v21), *(v256_u *)(((char *)(v9)) + 32), v17);
                 v4 = trunc128_256(v22);
                 v5 = extract128_256(v22, 128);
-                v9 = v9 + 64;
+                v9 = ((char *)(v9)) + 64;
             }
-            v3 = v3 + 32;
+            v3 = ((char *)(v3)) + 32;
             v10 = v10 + 2;
             v11 = v11 - 1;
         } while (v11 != 0);
@@ -66,8 +66,8 @@ float class_14667fcc0::vf6(struct s_140026960_0 *a2, void *a3)
         v27 = 0;
         v28 = 0;
         do {
-            v29 = v_fsub32x8(*(v256_t *)(v2 + v26), *(v256_u *)(v3 + v26));
-            v30 = v_fmuladd32x8(v_fmul32x8(v29, v29), *(v256_u *)(v24 + v26), concat256_128(v28, v27));
+            v29 = v_fsub32x8(*(v256_t *)(((char *)(v2)) + v26), *(v256_u *)(((char *)(v3)) + v26));
+            v30 = v_fmuladd32x8(v_fmul32x8(v29, v29), *(v256_u *)(((char *)(v24)) + v26), concat256_128(v28, v27));
             v26 = v26 + 32;
             v27 = trunc128_256(v30);
             v28 = extract128_256(v30, 128);

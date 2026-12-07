@@ -1831,7 +1831,7 @@ void sub_145472d40(struct s_145472d40_0 *a1)
         v56 = *(ptr_u *)&local_2b8[576];
         if (v56 != NULL) {
             CloseHandle(v56->f0x8_64);
-            sub_144d9c130(v56, 16);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v56, 16);
         }
     }
     if (a1->f0x817a_8 == 1) {
@@ -1939,7 +1939,7 @@ void sub_145472d40(struct s_145472d40_0 *a1)
     v90 = *(ptr_u *)&local_2b8[576];
     if (v90 != NULL) {
         CloseHandle(v90->f0x8_64);
-        sub_144d9c130(v90, 16);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v90, 16);
     }
     return;
 }

@@ -59,10 +59,10 @@ __regs_t sub_144552ba0(struct s_144552ba0_0 *a1)
     if ((v12 & 2) != 0) {
         v8 = sub_144dd9c70(v13, 0xd30a036b);
     } else {
-        v8 = sub_1452cd000(v13, 0xd30a036b,   &xmm0);
+        v8 = ((void * (*)(FD_ANYARGS))sub_1452cd000)(v13, 0xd30a036b,   &xmm0);
     }
     if (v8 != 0) {
-        v14 = sub_144552ca0(v8,   &xmm0);
+        v14 = ((int8_t (*)(FD_ANYARGS))sub_144552ca0)(v8,   &xmm0);
         if ((uint8_t)v14 != 0 && *(uint8_t *)(v8 + 318) == 0) {
             return __tailcall(sub_14585f8e0(v8, 1));
         }

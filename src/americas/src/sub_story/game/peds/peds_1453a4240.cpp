@@ -19,15 +19,15 @@ int32_t class_146632400::vf4(float a2, float a3)
             v4 = (struct s_1453a36d0_0 *)this->f0x70_64;
             if (this->f0x90_64 != 0) {
                 v5 = (void *)sub_1453a36d0(v4, v3 << 4);
-                memcpy(v5, this->f0x90_64, this->f0x80_64 << 3);
+                memcpy(v5, ((void *)(this->f0x90_64)), this->f0x80_64 << 3);
                 this->f0x90_64 = (uint64_t)v5;
                 this->f0x88_64 = this->f0x88_64 << 1;
             } else {
                 this->f0x88_64 = 16;
-                this->f0x90_64 = sub_1453a36d0(v4, 128);
+                this->f0x90_64 = ((uint64_t)(sub_1453a36d0(v4, 128)));
             }
         }
-        v6 = sub_1453a36d0(this->f0x70_64, 128);
+        v6 = ((uint64_t)(sub_1453a36d0(((struct s_1453a36d0_0 *)(this->f0x70_64)), 128)));
         *(uint64_u *)(this->f0x90_64 + (v2 << 3)) = v6;
         this->f0x80_64 = this->f0x80_64 + 1;
         v1 = this->f0x78_64;

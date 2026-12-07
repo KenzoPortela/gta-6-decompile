@@ -45,11 +45,11 @@ int32_t class_1461cd700__vf1(uint64_t a1, uint64_t a2, void *a3, struct s_14583c
                 v1 = 2;
                 break;
             case 2:
-                sub_14583c2f0(v2, 192);
+                ((void (*)(FD_ANYARGS))sub_14583c2f0)(v2, 192);
                 v1 = 2;
                 break;
             case 3:
-                sub_1422dda90(v2, 192);
+                ((void (*)(FD_ANYARGS))sub_1422dda90)(v2, 192);
                 v1 = 2;
                 break;
             default:

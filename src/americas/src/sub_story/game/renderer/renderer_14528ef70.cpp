@@ -17,7 +17,7 @@ uint128_t class_1463cbeb0::vf38(float a2, uint128_t a3)
     if (v1 != (uint64_t)class_1466dfd90__vf15) {
         v2 = ((fn_t)v1)(this);
     } else {
-        class_1466dfd90__vf15((struct class_1466dfd90 *)this,   &v2);
+        ((uint64_t (*)(FD_ANYARGS))class_1466dfd90__vf15)((struct class_1466dfd90 *)this,   &v2);
     }
     v3 = (uint64_t)this->vt->vf33__purecall;
     if (v3 != (uint64_t)class_1466dfd90__vf33) {
@@ -38,5 +38,5 @@ uint64_t class_1466dfd90__vf15(struct class_1466dfd90 *self)
     if (v1 != (uint64_t)class_1466dfd90__vf11) {
         return ((fn_t)v1)(self, class_1466dfd90__vf11);
     }
-    return sub_14528f050(self, 192);
+    return ((uint128_t (*)(FD_ANYARGS))sub_14528f050)(self, 192);
 }

@@ -19,14 +19,14 @@ uint64_t class_1465bc000::vf5(struct class_1466413e0 *a2)
     if ((uint8_t)v2 == 0) {
         return 0;
     }
-    return sub_1451180a0(this);
+    return sub_1451180a0(((struct class_1465bbf80 *)(this)));
 }
 
 uint64_t class_1466413e0__vf1(struct class_1466413e0 *self)
 {
     uint128_t local_18;
 
-    local_18 = *(uint128_t *)((void *)self + 32);
+    local_18 = *(uint128_t *)(((char *)((void *)self)) + 32);
     return sub_145118070(&local_18);
 }
 

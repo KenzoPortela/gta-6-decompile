@@ -65,7 +65,7 @@ void sub_14575b1c0(struct s_14575b1c0_0 *a1, float a2, void *a3)
             v14 = as_f32((uint32_t)(insert128(v15, as_u32(f32_sqrt(f32_max_x86(as_f32((uint32_t)v15), as_f32((uint32_t)v13)))), 0, 32) ^ u128(0x8000000080000000, 0x8000000080000000)));
         }
         v16 = v14 * -10.0f;
-        sub_140577660(v2->f0x8_64, local_a8);
+        ((uint64_t (*)(FD_ANYARGS))sub_140577660)(v2->f0x8_64, local_a8);
         v17 = (uint128_t)as_u32(v16 * *(float_u *)&local_a8[8]);
         v18 = v_fmul32x4(v_shuffle32x4(v17, v17, 0, 0, 0, 0), u128(0x3f800000, 0x0));
         v19 = v_shuffle32x4(v_fmul32x4(v18, v18), 0, 0, 1, 2, 7);

@@ -409,7 +409,7 @@ float sub_144fcd880(int32_t a1, void *a2)
     if (!(v3 > v2)) {
         return 1.0f;
     }
-    sub_144fcda80((uint32_t)a1,   &v4);
+    ((void (*)(FD_ANYARGS))sub_144fcda80)((uint32_t)a1,   &v4);
     if (as_f32((uint32_t)v4) >= v3) {
         v5 = *(uint32_u *)(v1 + 8);
     } else if (as_f32((uint32_t)v4) > v2) {
@@ -466,7 +466,7 @@ float sub_144fcd9e0(int32_t a1, void *a2)
     if (!(v3 > v2)) {
         return 1.0f;
     }
-    sub_144fcda80((uint32_t)a1,   &v4);
+    ((void (*)(FD_ANYARGS))sub_144fcda80)((uint32_t)a1,   &v4);
     if (as_f32((uint32_t)v4) >= v3) {
         v5 = *(uint32_u *)(v1 + 8);
     } else if (as_f32((uint32_t)v4) > v2) {
@@ -576,7 +576,7 @@ uint64_t sub_144fcdaa0(struct s_144fcdaa0_0 *a1)
                         }
                         v14 = (void *)v10 + (uint32_t)v20 * v21->f0x8_32;
                         if (*(uint8_t *)((void *)v14 + 48) == 3) {
-                            v13 = (uint8_t)sub_144e238f0(*(uint32_u *)((void *)v14 + 156), 0);
+                            v13 = (uint8_t)((int32_t (*)(FD_ANYARGS))sub_144e238f0)(*(uint32_u *)((void *)v14 + 156), 0);
                             v15 = v14;
                             v10 = v14;
                             goto L_b11;

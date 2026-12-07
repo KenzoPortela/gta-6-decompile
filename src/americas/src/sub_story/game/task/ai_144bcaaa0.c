@@ -34,7 +34,7 @@ uint64_t sub_144bcaaa0(struct s_144bcaaa0_0 *a1)
     } else {
         v5 = (struct s_144bdd700_0 *)sub_14526e340(local_20);
     }
-    sub_144beb7d0(v5, v2,   &v6);
+    ((void (*)(FD_ANYARGS))sub_144beb7d0)(v5, v2,   &v6);
     *(uint64_u *)a1->f0x8_64 = 0;
     *(uint32_u *)a1->f0x8_64 = v6;
     return sub_144d9dab0(&g_14aad44e0);

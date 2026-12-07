@@ -52,7 +52,7 @@ void sub_145401350(struct s_145401350_0 *a1, struct s_1455ba040_0 *a2, void *a3)
         }
         v12 = *(uint64_u *)v4 == 0 ? 0 : (uint32_t)(uint8_t)rbp;
         if (v10 == 0) {
-            sub_1455db994(0);
+            ((void (*)(FD_ANYARGS))sub_1455db994)(0);
         }
         v13 = (uint8_t)v12 ^ v7;
         v14 = (v13 & 0x80) ^ ((v13 & 0x40) ^ ((v13 & 0x20) ^ (v13 & 0x10)) ^ ((v13 & 8) ^ (v13 & 4) ^ ((v13 & 2) ^ (((uint8_t)v12 & 0xfe) | (v7 & 1)))));

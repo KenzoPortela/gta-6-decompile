@@ -105,7 +105,7 @@ int32_t sub_1457c6740(struct s_141557480_0 *a1, struct s_1457c6740_1 *a2, uint32
         v1 = 0;
         return (v1 & 0xffffffffffffff00) | ((uint8_t)v1 & 1);
     }
-    sub_1453074b0(a4,   &v14);
+    ((uint128_t (*)(FD_ANYARGS))sub_1453074b0)(a4,   &v14);
     if (1e-6f > as_f32((uint32_t)(v14 & u128(0x7fffffff7fffffff, 0x7fffffff7fffffff)))) {
         v15 = *(float_u *)(a4->f0x8_64 + 8);
         if (((uint8_t)(v_fcmp_olt32x4((uint128_t)as_u32(v15), 0) | v_fcmp_olt32x4(insert128(0x3f800000, as_u32(f32_min_x86(1.0f, v15)), 0, 32), 0x3e99999a)) & 1) != 0) {

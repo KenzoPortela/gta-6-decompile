@@ -31,7 +31,7 @@ uint64_t sub_1458cbd30(struct s_1458cbd30_0 *a1, uint32_t a2)
     }
     local_28 = 0;
     if ((uint8_t)sub_141977810(v3, &local_28) != 0) {
-        sub_14245d380(local_40, &local_28,   &v4);
+        ((void (*)(FD_ANYARGS))sub_14245d380)(local_40, &local_28,   &v4);
         return (v4 & 0xffffffffffffff00) | (uint8_t)(*(uint32_u *)local_40 == 1);
     }
     v5 = (struct s_1458cbd30_32 *)sub_141be5130(v3);

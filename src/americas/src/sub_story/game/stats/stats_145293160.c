@@ -86,9 +86,9 @@ void sub_145293160(struct s_145293160_0 *a1)
                 v19 = (struct s_1435adb40_1 *)v17->f0x8_64;
                 *(uint32_u *)&local_79[1] = v18;
                 *(ptr_u *)&local_74[4] = v19;
-                sub_1404696c0(v18, v19, 0xafe8596a,   &v20);
-                sub_1404696c0(*(uint32_u *)&local_79[1], *(uint64_u *)&local_74[4], 0xc0f51a84,   &v21);
-                sub_1404696c0(*(uint32_u *)&local_79[1], *(uint64_u *)&local_74[4], 0x8b443c2a,   &v22);
+                ((uint64_t (*)(FD_ANYARGS))sub_1404696c0)(v18, v19, 0xafe8596a,   &v20);
+                ((uint64_t (*)(FD_ANYARGS))sub_1404696c0)(*(uint32_u *)&local_79[1], *(uint64_u *)&local_74[4], 0xc0f51a84,   &v21);
+                ((uint64_t (*)(FD_ANYARGS))sub_1404696c0)(*(uint32_u *)&local_79[1], *(uint64_u *)&local_74[4], 0x8b443c2a,   &v22);
                 v12 = (uint8_t)sub_1404696f0(v20, v22, 0.0, v21) == 0 ? (uint32_t)v12 : (uint32_t)(v12 | 7);
                 v23 = sub_1404696e0(v17->f0x24_32, v17->f0x28_64);
                 sub_1404699e0(local_74, (uint32_t)v23);

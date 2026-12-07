@@ -19,14 +19,14 @@ struct class_146665bd0 *class_146665bd0::ctor(struct s_1400016d0_33 *a2, uint8_t
 
     v1 = a5;
     ((struct class_1463fa7c0 *)((struct class_1463fa7c0 *)this))->ctor();
-    this->vt = (void *)&g_146665bd0;
-    *(uint128_t *)((void *)this + 256) = 0;
+    this->vt = ((struct class_146665bd0_vtbl *)((void *)&g_146665bd0));
+    *(uint128_t *)(((char *)((void *)this)) + 256) = 0;
     this->f0x110_8 = 0;
     ((struct class_14666d538 *)((struct class_14666d538 *)((uint64_t)this + 288)))->ctor(a2);
     this->f0x400_8 = a3;
     this->f0x404_32 = a4;
     this->f0x408_32 = v1;
-    *(uint128_t *)((void *)this + 1040) = 0;
+    *(uint128_t *)(((char *)((void *)this)) + 1040) = 0;
     this->f0x420_64 = 0x1ffff;
     this->f0xd0_32 = (this->f0xd0_32 & 0xfffff800) | 4;
     if ((*(uint8_t *)&g_14a955010 & 0x10) == 0) {
@@ -50,7 +50,7 @@ struct class_146665bd0 *class_146665bd0::vf4()
     struct s_14385fd80_1 *v16;
     struct s_1446eb9c0_33 *v17;
 
-    v1 = *(ptr_u *)&g_14ab56668;
+    v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_14ab56668));
     v2 = v1->f0x20_64;
     for (;;) {
         if ((uint32_t)v2 == 0x1fffe) break;
@@ -64,7 +64,7 @@ struct class_146665bd0 *class_146665bd0::vf4()
             *(uint32_u *)v8 = *(uint32_u *)v8 | v1->f0x30_32;
             v9 = (void *)v1->f0x0_64;
             if (v9 == NULL) break;
-            v10 = v9 + v1->f0x8_32 * (uint32_t)v2;
+            v10 = ((struct class_146665bd0 *)(((char *)(v9)) + v1->f0x8_32 * (uint32_t)v2));
             if (v1->f0x18_64 != 0) {
                 sub_14004c030(v1, v10);
             }
@@ -76,7 +76,7 @@ struct class_146665bd0 *class_146665bd0::vf4()
             if (v15 == 0x1ffff) {
                 v16 = NULL;
             } else {
-                v17 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v11 >> 17) & 0x1f) << 3));
+                v17 = ((struct s_140001440_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v11 >> 17) & 0x1f) << 3))));
                 if (v17 == NULL) {
                     v16 = NULL;
                 } else {

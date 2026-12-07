@@ -13,5 +13,5 @@ struct s_14423fc30_16 *sub_14423fc30(void)
     if (v1 == NULL) {
         return v1;
     }
-    return sub_1450dbea0(v1->f0x9c_32);
+    return ((struct s_140001440_32 * (*)(FD_ANYARGS))sub_1450dbea0)(v1->f0x9c_32);
 }

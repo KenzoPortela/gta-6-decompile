@@ -16,7 +16,7 @@ void class_1465bd5b0::vf5()
         v3 = (uint64_t)v1 << 3;
         v4 = 0;
         do {
-            sub_140343a50(*(uint64_u *)(v2 + v4));
+            sub_140343a50(((struct s_14004cb50_0 *)(*(uint64_u *)(((char *)(v2)) + v4))));
             v4 = v4 + 8;
         } while (v3 != v4);
     }

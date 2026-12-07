@@ -13,11 +13,11 @@ __regs_t class_1462fa930::vf1(uint32_t a2)
 
     if (a2 != 8) {
         if (a2 == 2) {
-            return __tailcall(sub_141af2a80((void *)this + 48, this->f0x8_32, this->f0x20_32));
+            return __tailcall(sub_141af2a80(((struct s_141af2a80_0 *)(((char *)((void *)this)) + 48)), this->f0x8_32, this->f0x20_32));
         }
     } else {
         sub_1458366d0(this);
-        sub_1458366e0(this,   &xmm0,   &rax);
+        ((uint64_t (*)(FD_ANYARGS))sub_1458366e0)(this,   &xmm0,   &rax);
         this->f0x18_32 = 0;
     }
     return __regs(  rax,   xmm0);

@@ -142,7 +142,7 @@ void sub_1455b1440(struct s_1455b1440_0 *a1, uint128_t a2)
                     sub_1447c22e0(v20, local_c8);
                 }
                 sub_140f40c40(local_80, local_108, local_c8, a2);
-                sub_1406a2840(local_80,   &v6);
+                ((void (*)(FD_ANYARGS))sub_1406a2840)(local_80,   &v6);
                 v8 = __clobbered_rdx;
                 a1 = *(ptr_u *)&local_80[32];
                 goto continue_b6;

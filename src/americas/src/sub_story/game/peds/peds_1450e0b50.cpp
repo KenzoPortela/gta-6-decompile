@@ -9,11 +9,11 @@ void class_146484690::dtor()
     void *v1;
     uint64_t v2;
 
-    this->vt = (void *)&g_146484690;
+    this->vt = ((struct class_146484690_vtbl *)((void *)&g_146484690));
     this->f0x2c_32 = 0;
     v1 = (void *)this->f0x30_64;
     if ((uint64_t)this + 56 != (uint64_t)v1 && v1 != NULL) {
-        sub_144d9c130(v1);
+        sub_144d9c130(((uint64_t)(v1)));
     }
     this->f0x28_32 = 1;
     this->f0x30_64 = 0;

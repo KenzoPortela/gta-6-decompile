@@ -42,7 +42,7 @@ uint64_t sub_144dd2ec0(uint32_t a1, uint32_t a2, uint64_t a3, struct s_144dd3140
     if (v3 == NULL) {
         return (uint64_t)v3;
     }
-    sub_144dd3140(v3, a1, (uint8_t)a2, a4,   &v6,   &v7,   &v8);
+    ((uint64_t (*)(FD_ANYARGS))sub_144dd3140)(v3, a1, (uint8_t)a2, a4,   &v6,   &v7,   &v8);
     v9 = v8 - 17;
     if ((uint8_t)v9 < 3) {
         v10 = *(uint128_t *)((void *)v6 + 112);

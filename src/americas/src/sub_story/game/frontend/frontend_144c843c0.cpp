@@ -29,12 +29,12 @@ int32_t class_14670e330::vf31()
     uint64_t local_40;
     uint8_t local_38[32];
 
-    v1 = (void *)this + 80;
-    v2 = sub_145101ec0(v1);
+    v1 = ((char *)((void *)this)) + 80;
+    v2 = sub_145101ec0(((struct s_1403805c0_0 *)(v1)));
     if ((uint32_t)v2 != 3) {
         return v2;
     }
-    sub_145227d00(v1, &local_40);
+    sub_145227d00(((struct s_1403805c0_0 *)(v1)), &local_40);
     v3 = (struct s_144c843c0_32 *)local_40;
     if (v3 == NULL) {
         return 4;
@@ -45,14 +45,14 @@ int32_t class_14670e330::vf31()
     v4 = (struct s_144c843c0_33 *)sub_144dd0bd0(v3->f0x110_32);
     if (v4 == NULL) {
         if (((uint8_t (*)(FD_ANYARGS))VCALL(v3, 66))(v3, 0)   == 0) {
-            if ((uint8_t)sub_144d9db40(*(uint64_u *)(v3->f0x8_64 + 64)) == 0) {
+            if ((uint8_t)sub_144d9db40(((void *)(*(uint64_u *)(v3->f0x8_64 + 64)))) == 0) {
                 return 3;
             }
         }
         if ((v3->f0x6c_32 & 0x40200) == 512) {
             v2 = 3;
         } else {
-            v2 = (uint32_t)(uint8_t)sub_144d9db40(*(uint64_u *)(v3->f0x8_64 + 64)) + 1;
+            v2 = (uint32_t)(uint8_t)sub_144d9db40(((void *)(*(uint64_u *)(v3->f0x8_64 + 64)))) + 1;
         }
     } else {
         if (v4->f0x30_8 != 4) {
@@ -67,7 +67,7 @@ int32_t class_14670e330::vf31()
             }
             v6 = v4->f0x30_8;
         }
-        v7 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)v6 << 3));
+        v7 = ((struct s_1400019e0_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)v6 << 3))));
         v8 = (uint32_t)(((uint64_t)v4 - v7->f0x0_64) / v7->f0x8_32) & 0x1ffff;
         v9 = *(uint32_u *)(v7->f0x28_64 + ((uint64_t)v8 << 2));
         *(ptr_u *)local_38 = &local_4c;
@@ -75,7 +75,7 @@ int32_t class_14670e330::vf31()
         *(ptr_u *)&local_38[16] = (void *)sub_1413b41f0;
         local_4c = (((uint32_t)v6 & 0x1f) << 17) | v8 | ((v9 << 5) & 0xffc00000);
         *(ptr_u *)&local_38[24] = (void *)sub_140004380;
-        sub_1453588a0(this->f0x48_64, local_48);
+        sub_1453588a0(((struct class_1463cda20 *)(this->f0x48_64)), local_48);
         sub_140242550(local_38);
         v2 = 2;
     }

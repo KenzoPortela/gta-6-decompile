@@ -106,7 +106,7 @@ void sub_1451d37a0(void)
                 }
             }
         }
-        sub_1450c4da0(&g_14a9f0390, v16,   &v19);
+        ((int8_t (*)(FD_ANYARGS))sub_1450c4da0)(&g_14a9f0390, v16,   &v19);
         *(uint32_u *)&g_14a9f03a0 = v19;
     }
     v20 = (struct s_1451d37a0_35 *)&g_14a9efe90;

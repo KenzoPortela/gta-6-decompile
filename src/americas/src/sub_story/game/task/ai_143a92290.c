@@ -77,7 +77,7 @@ L_b13:
             v20 = shl32(v20, (uint8_t)(v20 < 1024));
         } while ((uint32_t)(v23 ? 0 : (uint64_t)v22) == 1);
     }
-    v24 = (struct s_143a92290_33 *)sub_145ef7800(v5, 1);
+    v24 = (struct s_143a92290_33 *)((void * (*)(FD_ANYARGS))sub_145ef7800)(v5, 1);
     if (v24 != NULL) {
         v25 = v24->f0x8_64 + 120;
         *(uint32_u *)v25 = *(uint32_u *)v25 | 0x8000;

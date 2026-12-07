@@ -20,15 +20,15 @@ uint128_t class_1466beb80::vf94()
         if (v2 != NULL) {
             v3 = v2->f0x18_32;
             if (this->f0x658_32 == v3) {
-                return sub_1451b9ca0((void *)this + 1632, (void *)this + 592);
+                return sub_1451b9ca0(((char *)((void *)this)) + 1632, ((char *)((void *)this)) + 592);
             }
             this->f0x658_32 = v3;
-            return sub_1451b9ca0((void *)this + 1632, (void *)this + 592);
+            return sub_1451b9ca0(((char *)((void *)this)) + 1632, ((char *)((void *)this)) + 592);
         }
     }
     if (this->f0x658_32 == -1) {
-        return sub_1451b9ca0((void *)this + 1632, (void *)this + 592);
+        return sub_1451b9ca0(((char *)((void *)this)) + 1632, ((char *)((void *)this)) + 592);
     }
     this->f0x658_32 = 0xffffffff;
-    return sub_1451b9ca0((void *)this + 1632, (void *)this + 592);
+    return sub_1451b9ca0(((char *)((void *)this)) + 1632, ((char *)((void *)this)) + 592);
 }

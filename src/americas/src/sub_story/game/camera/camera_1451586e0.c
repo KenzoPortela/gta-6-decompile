@@ -80,7 +80,7 @@ int32_t sub_145158750(struct s_145158750_0 *a1, float a2, uint64_t a3)
                             v12 = (struct s_145158750_32 *)((v13 < 0 ? v5 : v4) + v14);
                         }
                     }
-                    sub_14003a6f0(v6, v11,   &v15);
+                    ((uint64_t (*)(FD_ANYARGS))sub_14003a6f0)(v6, v11,   &v15);
                     v7 = as_f32((uint32_t)v15) * v7;
                     a3 = (uint32_t)a3;
                 } else if (v8 == 5 && v6->f0x58_64 == 0) {

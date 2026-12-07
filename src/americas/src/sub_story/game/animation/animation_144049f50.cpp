@@ -20,15 +20,15 @@ uint64_t class_14659d800::vf3(struct s_1420a90f0_1 *a2)
         this->f0xc_32 = v2;
     }
     if (a2->f0x2c_32 != 0) {
-        v3 = (void *)this + 16;
+        v3 = ((char *)((void *)this)) + 16;
         if ((uint64_t)a2 + 40 != (uint64_t)v3) {
             this->f0x14_32 = 0;
             v4 = a2->f0x2c_32;
             if (v4 != 0) {
                 v5 = (void *)a2->f0x30_64;
                 v6 = (uint64_t)v4 << 2;
-                sub_1418d8b20(v3, v4);
-                v3 = (void *)memcpy(this->f0x18_64, v5, v6);
+                sub_1418d8b20(((struct s_1409cd730_32 *)(v3)), v4);
+                v3 = (void *)memcpy(((void *)(this->f0x18_64)), v5, v6);
                 this->f0x14_32 = v4;
             }
         }

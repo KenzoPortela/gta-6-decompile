@@ -68,7 +68,7 @@ int32_t sub_1450714c0(struct s_1450714c0_0 *a1, void *a2, void *a3)
     *(uint64_u *)&local_1f8[396] = 0;
     *(uint128_t *)&local_1f8[416] = 0;
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
-        sub_1455db994(0);
+        ((void (*)(FD_ANYARGS))sub_1455db994)(0);
         v2 = *(uint64_u *)v1;
     }
     if (v2 == 0) {

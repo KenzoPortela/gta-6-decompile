@@ -121,7 +121,7 @@ void *sub_144dd26c0(struct s_144dd26c0_0 *a1)
         return (void *)a1->f0xb0_64;
     }
     if (v1 == (uint64_t)class_1465fb960__vf39) {
-        return class_1465fb960__vf39((struct class_1465fb960 *)a1, 112);
+        return ((void * (*)(FD_ANYARGS))class_1465fb960__vf39)((struct class_1465fb960 *)a1, 112);
     }
     return ((fn_t)v1)(a1, class_1465fb960__vf39);
 }

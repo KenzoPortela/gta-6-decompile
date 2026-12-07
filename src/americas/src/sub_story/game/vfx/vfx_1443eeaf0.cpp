@@ -23,10 +23,10 @@ int32_t class_14661ca50::vf4(struct s_14004dc20_0 *a2)
     if ((this->f0x20_8 & 1) == 0) {
         v2 = NULL;
     } else {
-        v2 = *(ptr_u *)&g_14ab56e38;
+        v2 = ((struct s_140001440_32 *)(*(ptr_u *)&g_14ab56e38));
     }
     v3 = v1 != NULL ? v1 : v2;
-    v4 = sub_144e6ea20(a2, this->f0x14_32);
+    v4 = ((uint64_t)(sub_144e6ea20(a2, this->f0x14_32)));
     if (((v4 == 0) | (v3 == NULL)) != 0) {
         v5 = 0;
         return (v5 & 0xffffffffffffff00) | ((uint8_t)v5 & 1);
@@ -36,7 +36,7 @@ int32_t class_14661ca50::vf4(struct s_14004dc20_0 *a2)
         v7 = (struct s_1443eeaf0_34 *)v6->f0x10b0_64;
         if (v7 != NULL) {
             v8 = v7->f0xf5c_32;
-            if (sub_1440f7290(v7->f0x500_64, v8, f32_to_i64_trunc(this->f0x1c_f32 * 1000.0f)) == v4) {
+            if (((uint64_t)(sub_1440f7290(v7->f0x500_64, v8, f32_to_i64_trunc(this->f0x1c_f32 * 1000.0f)))) == v4) {
                 v9 = sub_1440f7340(v7->f0xf58_32, v8);
                 v5 = (uint32_t)(v_fcmp_olt32x4(0, v9) & v_fcmp_olt32x4(v9, (uint128_t)this->f0x18_32));
                 return (v5 & 0xffffffffffffff00) | ((uint8_t)v5 & 1);

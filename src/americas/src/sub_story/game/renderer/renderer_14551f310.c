@@ -56,7 +56,7 @@ void sub_14551f310(void)
             v17 = *(uint32_u *)&g_14a4a5a44;
             if (v17 == *(uint32_u *)&g_14a4a5a40) {
                 v18 = v17 >> 1;
-                sub_142e2aac0((v17 > 1 ? v18 : 1) + v17, (uint8_t)v18, &g_14a4a2a00);
+                ((void (*)(FD_ANYARGS))sub_142e2aac0)((v17 > 1 ? v18 : 1) + v17, (uint8_t)v18, &g_14a4a2a00);
                 v19 = *(uint32_u *)&g_14a4a5a44;
             } else {
                 v19 = v17;

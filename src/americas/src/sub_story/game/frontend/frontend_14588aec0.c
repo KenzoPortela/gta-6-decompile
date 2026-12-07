@@ -53,7 +53,7 @@ uint64_t sub_14588aec0(void)
     *(uint64_u *)&g_14ab45ca4 = 1000;
     *(uint64_u *)&g_14ab45cb0 = 127;
     *(uint64_u *)&g_14ab45cb8 = 127;
-    return sub_14588b080();
+    return ((uint64_t (*)(FD_ANYARGS))sub_14588b080)();
 }
 
 void sub_14588b080(void)

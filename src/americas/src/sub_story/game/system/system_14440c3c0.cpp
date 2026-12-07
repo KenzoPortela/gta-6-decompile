@@ -34,7 +34,7 @@ int32_t class_1466100d0::vf4(struct s_14004dc20_0 *a2)
             if (v4 >= 1) {
                 v5 = 0;
                 for (;;) {
-                    if ((uint32_t)*(uint16_u *)((void *)v3 + (v5 << 2) + 850) << 16 == 0xdc0000) break;
+                    if ((uint32_t)*(uint16_u *)(((char *)((void *)v3)) + (v5 << 2) + 850) << 16 == 0xdc0000) break;
                     v5 = v5 + 1;
                     if ((uint64_t)v4 == v5) goto L_b11;
                 }

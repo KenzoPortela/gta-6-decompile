@@ -43,13 +43,13 @@ void class_1467068d0::sub_144c61380(struct s_140202200_1 *a2)
     *(uint64_u *)&local_98[16] = 0x3f8000003f800000;
     *(uint32_u *)&local_98[24] = 0x3f800000;
     *(uint8_t *)&local_98[36] = 0;
-    sub_143154980(this, &local_70, 0x41cdde6d, 1);
+    sub_143154980(((struct class_1463cd890 *)(this)), &local_70, 0x41cdde6d, 1);
     v7 = (struct s_144c61380_34 *)local_70;
     if (v7 != NULL) {
         v8 = (struct s_144d9e2f0_0 *)v7->f0x98_64;
-        sub_1431a7500(v8 == NULL ? (uint64_t)v8 : (uint64_t)v8 + 56,   &v9);
-        sub_145100b00(v7,   &v10);
-        sub_145100b00(this,   &v11);
+        ((void (*)(FD_ANYARGS))sub_1431a7500)(v8 == NULL ? (uint64_t)v8 : (uint64_t)v8 + 56,   &v9);
+        ((uint64_t (*)(FD_ANYARGS))sub_145100b00)(v7,   &v10);
+        ((uint64_t (*)(FD_ANYARGS))sub_145100b00)(this,   &v11);
         v12 = this->sub_140cfe800(insert128(v10, as_u32(as_f32((uint32_t)v10) - as_f32((uint32_t)v11)), 0, 32));
         v13 = insert128(v3, (uint32_t)-(int32_t)(as_f32((uint32_t)v3) < as_f32((uint32_t)v4)), 0, 32);
         v3 = v_select32x4(v13, v4, insert128(v9, as_u32(f32_min_x86(as_f32((uint32_t)v9) + as_f32((uint32_t)v12), as_f32((uint32_t)v3))), 0, 32));
@@ -75,6 +75,6 @@ void class_1467068d0::sub_144c61380(struct s_140202200_1 *a2)
     *(uint32_u *)&local_98[20] = *(uint32_u *)(this->f0x8_64 + 92);
     *(uint8_t *)&local_98[28] = 3;
     *(uint32_u *)&local_98[32] = 0;
-    sub_145d9aa60(v2, a2, local_98, v16, 10);
+    sub_145d9aa60(v2, a2, ((struct s_140434eb0_2 *)(local_98)), v16, 10);
     return;
 }

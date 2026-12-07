@@ -188,7 +188,7 @@ int32_t sub_1453e6850(struct s_1453e6850_0 *a1, void *a2, struct s_1453e6850_2 *
         case 4: case 5: case 9: case 10:
             break;
         case 7:
-            sub_1447d13e0(local_19a8, a3, 196);
+            ((struct s_1447d13e0_0 * (*)(FD_ANYARGS))sub_1447d13e0)(local_19a8, a3, 196);
             *(ptr_u *)local_100 = (void *)&g_146622da0;
             *(ptr_u *)&local_100[8] = a1;
             *(ptr_u *)&local_100[16] = a2;

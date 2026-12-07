@@ -14,7 +14,7 @@ int8_t class_146677b00::vf2()
         if (v1 == NULL) {
             v2 = NULL;
         } else {
-            v2 = *(ptr_u *)v1;
+            v2 = ((struct s_140003a10_33 *)(*(ptr_u *)v1));
         }
         if ((uint64_t)v2 != this->f0x58_64) {
             this->vt->vf13(this);

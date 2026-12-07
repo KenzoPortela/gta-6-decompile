@@ -40,7 +40,7 @@ uint64_t sub_1457f3240(struct s_1457f3240_0 *a1, uint32_t a2)
         v4 = (uint64_t)v2 << 3;
         v6 = 0;
         do {
-            if (*(uint64_u *)(v5 + v6) == (uint64_t)v3) {
+            if (*(uint64_u *)(((char *)(v5)) + v6) == (uint64_t)v3) {
                 VCALL(v1, 0)(v1, 1, v6);
                 v4 = sub_140daaa10(a1);
                 v3 = (struct s_1450cb0e0_0 *)local_20;

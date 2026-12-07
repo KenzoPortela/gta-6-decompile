@@ -23,7 +23,7 @@ void class_1465c9c60::vf1(struct s_14002dec0_36 *a2)
     struct s_1442fd510_34 *v11;
     struct s_1442fd510_38 *v18;
 
-    v1 = (struct s_14383a540_0 *)sub_144e6ea00(a2, 0);
+    v1 = (struct s_14383a540_0 *)sub_144e6ea00(((struct s_14004dc20_0 *)(a2)), 0);
     if (v1 == NULL) {
         return;
     }
@@ -45,7 +45,7 @@ void class_1465c9c60::vf1(struct s_14002dec0_36 *a2)
                 v8 = (uint64_t)v6 << 3;
                 v9 = 0;
                 do {
-                    v10 = *(ptr_u *)(v7 + v9);
+                    v10 = ((struct s_1402d7080_32 *)(*(ptr_u *)(((char *)(v7)) + v9)));
                     if (v10 != NULL) {
                         if (((uint8_t (*)(FD_ANYARGS))VCALL(v10, 0))(v10, 0x1da56761)   != 0) goto break_b20;
                     }
@@ -66,7 +66,7 @@ void class_1465c9c60::vf1(struct s_14002dec0_36 *a2)
                 v14 = (uint64_t)v12 << 3;
                 v15 = 0;
                 do {
-                    v10 = *(ptr_u *)(v13 + v15);
+                    v10 = ((struct s_1402d7080_32 *)(*(ptr_u *)(((char *)(v13)) + v15)));
                     if (v10 != NULL) {
                         if (((uint8_t (*)(FD_ANYARGS))VCALL(v10, 0))(v10, 0x1da56761)   != 0) goto break_b20;
                     }
@@ -85,7 +85,7 @@ break_b20:
     if (v17 == 0x1ffff) {
         return;
     }
-    v18 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v16 >> 17) & 0x1f) << 3));
+    v18 = ((struct s_140001440_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v16 >> 17) & 0x1f) << 3))));
     if (v18 == NULL) {
         return;
     }
@@ -97,9 +97,9 @@ break_b20:
     if ((v19 & v20) == v20) {
         v21 = (void *)v18->f0x0_64;
         if (v21 != NULL) {
-            v22 = v21 + (uint32_t)v17 * v18->f0x8_32;
-            if (*(uint8_t *)(v22 + 48) == 2) {
-                sub_14383a540(v1, v22, this->f0x10_32); return;
+            v22 = ((char *)(v21)) + (uint32_t)v17 * v18->f0x8_32;
+            if (*(uint8_t *)(((char *)(v22)) + 48) == 2) {
+                sub_14383a540(v1, ((struct s_1400016d0_33 *)(v22)), this->f0x10_32); return;
             }
         }
     }

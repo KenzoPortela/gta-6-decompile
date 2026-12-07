@@ -71,7 +71,7 @@ void sub_1456fa910(struct class_146369b70 *a1, struct s_1456fa910_1 *a2, struct 
         v11 = sub_145009150(v9, 2, 1);
         v12 = sub_145009150(v9, 1, 1);
         if ((uint8_t)v11 != 0 || (uint8_t)v12 != 0) {
-            sub_1452a2590(local_498, 1);
+            ((struct s_1452a2590_0 * (*)(FD_ANYARGS))sub_1452a2590)(local_498, 1);
             v13 = v11;
             goto L_b14;
         }

@@ -15,5 +15,5 @@ struct class_14668bd40 *class_14668bd40::vf0(uint32_t a2)
 
 void sub_1448b5da0(struct class_14668bd40 *a1)
 {
-    sub_144ea30b0(96, a1); return;
+    sub_144ea30b0(96, ((struct class_1466768c0 *)(a1))); return;
 }

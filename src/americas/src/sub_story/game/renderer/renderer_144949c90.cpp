@@ -16,7 +16,7 @@ void *class_1466981c0::vf1(void *a2, uint64_t a3, uint32_t a4)
     } else if (a4 != 0x88ed19bc) {
         *(uint128_t *)a2 = 0;
     } else {
-        local_18 = *(uint128_t *)((void *)this + 16);
+        local_18 = *(uint128_t *)(((char *)((void *)this)) + 16);
         sub_144946a70(a2, &local_18);
     }
     return a2;

@@ -27,7 +27,7 @@ uint64_t class_1466a9750::vf4()
 
     v1 = this->f0x268_32;
     if (v1 != 0x1ffff) {
-        v2 = *(ptr_u *)&g_14a02ceb0;
+        v2 = ((struct s_140001440_34 *)(*(ptr_u *)&g_14a02ceb0));
         v3 = v1 & 0x1ffff;
         v4 = *(uint32_u *)(v2->f0x28_64 + ((uint64_t)v3 << 2));
         if ((v4 ^ v1) <= 0x1ffff) {
@@ -35,9 +35,9 @@ uint64_t class_1466a9750::vf4()
             if ((v4 & v5) == v5) {
                 v6 = (void *)v2->f0x0_64;
                 if (v6 != NULL) {
-                    v7 = v6 + v3 * v2->f0x8_32;
+                    v7 = ((struct class_1461f6560 *)(((char *)(v6)) + v3 * v2->f0x8_32));
                     v8 = sub_145e89020(v1);
-                    v9 = *(ptr_u *)&g_14ab56668;
+                    v9 = ((struct class_146628a10 *)(*(ptr_u *)&g_14ab56668));
                     v10 = v9->f0x20_64;
                     if ((uint8_t)v8 == 0) {
                         for (;;) {
@@ -61,7 +61,7 @@ uint64_t class_1466a9750::vf4()
                         if (v17 == NULL) {
                             __trap("bp");
                         }
-                        v18 = v17 + v9->f0x8_32 * (uint32_t)v10;
+                        v18 = ((struct class_1466a9750 *)(((char *)(v17)) + v9->f0x8_32 * (uint32_t)v10));
                         if (v9->f0x18_64 != 0) {
                             sub_14004c030(v9, v18);
                         }
@@ -88,7 +88,7 @@ uint64_t class_1466a9750::vf4()
                         if (v26 == NULL) {
                             __trap("bp");
                         }
-                        v18 = v26 + v9->f0x8_32 * (uint32_t)v10;
+                        v18 = ((struct class_1466a9750 *)(((char *)(v26)) + v9->f0x8_32 * (uint32_t)v10));
                         if (v9->f0x18_64 != 0) {
                             sub_14004c030(v9, v18);
                         }
@@ -101,7 +101,7 @@ uint64_t class_1466a9750::vf4()
             }
         }
     }
-    v27 = *(ptr_u *)&g_14ab56668;
+    v27 = ((struct class_146628a10 *)(*(ptr_u *)&g_14ab56668));
     v28 = v27->f0x20_64;
     for (;;) {
         if ((uint32_t)v28 == 0x1fffe) {
@@ -124,7 +124,7 @@ uint64_t class_1466a9750::vf4()
     if (v35 == NULL) {
         __trap("bp");
     }
-    v19 = v35 + v27->f0x8_32 * (uint32_t)v28;
+    v19 = ((char *)(v35)) + v27->f0x8_32 * (uint32_t)v28;
     if (v27->f0x18_64 != 0) {
         sub_14004c030(v27, v19);
     }

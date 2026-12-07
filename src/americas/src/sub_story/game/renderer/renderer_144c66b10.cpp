@@ -17,9 +17,9 @@ void class_146706290::sub_144c66b10(struct class_1463cd830 *a2)
     uint64_t local_18;
 
     this->f0xb8_8 = 0;
-    v1 = *(ptr_u *)(this->f0x8_64 + 104);
+    v1 = ((struct s_140242ce0_33 *)(*(ptr_u *)(this->f0x8_64 + 104)));
     if ((v1->f0x0_32 & 5) == 1) {
-        sub_143149260(a2, this, 0, 0);
+        sub_143149260(((struct s_14023cbc0_0 *)(a2)), this, 0, 0);
     }
     v2 = v1->f0x10_32;
     if (v2 != 0) {

@@ -203,7 +203,7 @@ L_b18:
     *(uint8_t *)&local_4268[108] = 1;
     *(uint16_u *)&local_4268[100] = 1;
     *(ptr_u *)&local_4268[64] = local_4328;
-    sub_145080420(local_4268, a2, 0,   &v60);
+    ((void (*)(FD_ANYARGS))sub_145080420)(local_4268, a2, 0,   &v60);
     v61 = *(uint8_t *)&local_4328[116];
     v62 = (v60 & 0xffffffffffffff00) | v61;
     if (v61 != 1) {

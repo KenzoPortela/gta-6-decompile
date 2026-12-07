@@ -48,7 +48,7 @@ uint64_t sub_14558d8f0(struct s_14558d8f0_0 *a1)
         }
     }
     v8 = sub_1450d6b50();
-    sub_14506f560(  &v9);
+    ((int8_t (*)(FD_ANYARGS))sub_14506f560)(  &v9);
     v2 = (uint32_t)(v_fcmp_olt32x4(0, v9) & v_fcmp_olt32x4((uint128_t)as_u32(v7), v8));
     return (v2 & 0xffffffffffffff00) | ((uint8_t)v2 & 1);
 }

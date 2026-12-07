@@ -14,10 +14,10 @@ int32_t class_1465e2ae0::vf16(struct s_145593ee0_1 *a2)
     uint64_t v7;
 
     v1 = this->f0x30_f32;
-    v2 = (uint16_t)sub_14536c1f0(*(uint64_u *)(a2->f0x3b30_64 + 16));
+    v2 = (uint16_t)sub_14536c1f0(((void *)(*(uint64_u *)(a2->f0x3b30_64 + 16))));
     v3 = (int32_t)v2 - 1;
     if (v2 != 1) {
-        v4 = (void *)this + 56;
+        v4 = ((char *)((void *)this)) + 56;
         v5 = 0;
         do {
             v6 = v5 + 1;

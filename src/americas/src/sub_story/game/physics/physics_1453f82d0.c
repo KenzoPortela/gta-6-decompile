@@ -110,7 +110,7 @@ uint64_t sub_1453f8460(struct s_1453f8460_0 *a1)
 
     local_38 = *(uint128_t *)((a1->f0x8_64 & 0xfffffffffffffff0) + 112);
     sub_144dc3790(&local_38, local_28);
-    return sub_14084df40(a1, local_28);
+    return ((uint64_t (*)(FD_ANYARGS))sub_14084df40)(a1, local_28);
 }
 
 int8_t sub_1453f84b0(struct s_1453f84b0_0 *a1, struct s_1453f84b0_1 *a2)

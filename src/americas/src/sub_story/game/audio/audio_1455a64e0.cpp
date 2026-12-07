@@ -20,10 +20,10 @@ uint64_t class_1466d1380::vf4(uint64_t a2, struct s_144f659f0_2 *a3, struct s_14
         v4 = a4->f0x78_32;
         v5 = a4->f0x68_32;
         v6 = a4->f0x74_32;
-        v7 = as_f32((uint32_t)v_fmuladd32x4(v_fmul32x4(v_shuffle32x4(v3, v3, 0, 0, 0, 0), *(uint128_u *)&a4->f0x60_32), v_shuffle32x4(v5, v5, 0, 0, 0, 0), v_fneg32x4(v_fmul32x4(v_fmul32x4(v_shuffle32x4(v6, v6, 0, 0, 0, 0), *(uint128_u *)((void *)a4 + 112)), v_shuffle32x4(v4, v4, 0, 0, 0, 0)))));
+        v7 = as_f32((uint32_t)v_fmuladd32x4(v_fmul32x4(v_shuffle32x4(v3, v3, 0, 0, 0, 0), *(uint128_u *)&a4->f0x60_32), v_shuffle32x4(v5, v5, 0, 0, 0, 0), v_fneg32x4(v_fmul32x4(v_fmul32x4(v_shuffle32x4(v6, v6, 0, 0, 0, 0), *(uint128_u *)(((char *)((void *)a4)) + 112)), v_shuffle32x4(v4, v4, 0, 0, 0, 0)))));
     } else {
         if (v2 != 1) {
-            return class_1466d1340__vf4((struct class_1466d1340 *)__noarg, __noarg, a3, __noarg, v1);
+            return ((uint64_t)(class_1466d1340__vf4(((uint64_t)((struct class_1466d1340 *)__noarg)), __noarg, a3, __noarg, ((uint64_t)(v1)))));
         }
         v8 = a4->f0x60_f32;
         v9 = a4->f0x68_f32;
@@ -35,5 +35,5 @@ uint64_t class_1466d1380::vf4(uint64_t a2, struct s_144f659f0_2 *a3, struct s_14
     v13 = v7 * 8.0f;
     v1->f0x1c_f32 = v13 * v1->f0x1c_f32;
     v1->f0x4_32 = f32_to_i64_trunc(v13 * (float)(int32_t)v1->f0x4_32);
-    return class_1466d1340__vf4((struct class_1466d1340 *)__noarg, __noarg, a3, __noarg, v1);
+    return ((uint64_t)(class_1466d1340__vf4(((uint64_t)((struct class_1466d1340 *)__noarg)), __noarg, a3, __noarg, ((uint64_t)(v1)))));
 }

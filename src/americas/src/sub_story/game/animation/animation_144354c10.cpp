@@ -27,8 +27,8 @@ int8_t class_1465eae70::vf11(struct s_141a38e10_1 *a2)
     v2 = (struct s_144354c10_33 *)a2->f0x20_64;
     v3 = (struct s_144354c10_34 *)a2->f0x40_64;
     v4 = (struct s_144354c10_35 *)sub_1412eed20(v1, v1->f0x1c_32 - 1);
-    v5 = *(uint128_t *)((void *)v2 + 272);
-    v6 = *(uint128_t *)((void *)v1 + 480);
+    v5 = *(uint128_t *)(((char *)((void *)v2)) + 272);
+    v6 = *(uint128_t *)(((char *)((void *)v1)) + 480);
     local_b8 = v_sub16x8(v5, v6);
     v7 = v_shuffle32x4(v_fsub32x4(v5, v6), local_b8, 0, 1, 2, 7);
     v8 = v_sitof32x4(v_ashr32x4(v_shuffle16x8(v7, v7, 4, 12, 5, 13, 6, 14, 7, 15), 16));
@@ -73,7 +73,7 @@ int8_t class_1465eae70::vf11(struct s_141a38e10_1 *a2)
     v35 = this->f0x8_32;
     local_98 = v16;
     local_a8 = v_shuffle32x4(v_select32x4(v_eq32x4(v_sub32x4(v26, v_eq32x4(v25, v25)) & u128(0x200000002, 0x200000002), 0), v34, v34 ^ u128(0x8000000080000000, 0x8000000080000000)), v_select32x4(v_eq32x4(v26 & u128(0x200000002, 0x200000002), 0), v33, v33 ^ u128(0x8000000080000000, 0x8000000080000000)), 0, 4, 1, 5);
-    v36 = sub_141c7f0e0(a2, (void *)v2 + 16, &local_a8, &local_98, v35, 1);
+    v36 = sub_141c7f0e0(a2, ((struct s_141683de0_0 *)(((char *)((void *)v2)) + 16)), &local_a8, &local_98, v35, 1);
     if (((uint8_t)v11 & (uint8_t)v36) == 1) {
         v3->f0x30_32 = 0xffffffff;
     }

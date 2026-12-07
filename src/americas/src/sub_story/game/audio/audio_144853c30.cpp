@@ -8,5 +8,5 @@
 uint64_t class_1461de590::vf4()
 {
     sub_144853910(this, 0.0);
-    return sub_1407b1420(this);
+    return ((uint64_t)(sub_1407b1420(((struct class_1461de490 *)(this)))));
 }

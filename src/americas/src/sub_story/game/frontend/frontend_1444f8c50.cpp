@@ -32,9 +32,9 @@ int32_t sub_1444f8c50(uint32_t a1, void *a2, float a3, uint8_t a4)
         v4 = (uint128_t)as_u32(a3);
         v2->f0x10_64 = 0x100000000;
         v2->f0x18_8 = a4;
-        v2->vt = (void *)&g_1466247c0;
-        *(uint128_t *)((void *)v2 + 32) = v3;
-        *(uint128_t *)((void *)v2 + 48) = v_shuffle32x4(v4, v4, 0, 0, 0, 0);
+        v2->vt = ((struct class_1466247c0_vtbl *)((void *)&g_1466247c0));
+        *(uint128_t *)(((char *)((void *)v2)) + 32) = v3;
+        *(uint128_t *)(((char *)((void *)v2)) + 48) = v_shuffle32x4(v4, v4, 0, 0, 0, 0);
         v2->f0x40_16 = 360;
         v2->f0x42_8 = 2;
     }
@@ -43,7 +43,7 @@ int32_t sub_1444f8c50(uint32_t a1, void *a2, float a3, uint8_t a4)
     if (v5 != NULL) {
         ((struct class_146309b20 *)((struct class_146309b20 *)local_78))->ctor_4(v5->f0x140_32);
         v6 = (uint32_t)sub_140d3b910(sub_140a54d90(), local_78);
-        sub_141aaef80(local_78);
+        sub_141aaef80(((struct class_146309b20 *)(local_78)));
     } else {
         v6 = 0;
     }

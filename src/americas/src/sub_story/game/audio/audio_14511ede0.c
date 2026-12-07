@@ -58,7 +58,7 @@ void sub_14511ee30(struct s_14511ee30_0 *a1, struct s_14511ee30_1 *a2)
             if ((a2->f0x216_8 & 1) == 0) {
                 v6 = v3;
             } else {
-                sub_14511ee30(a1, v3,   &v6);
+                ((void (*)(FD_ANYARGS))sub_14511ee30)(a1, v3,   &v6);
             }
             v7 = a2->f0x225_8;
             if (v7 == 0) {

@@ -16,14 +16,14 @@ void class_1463258e0::dtor()
     bool v12;
     struct s_1457a7ac0_32 *v13;
 
-    this->vt = (void *)&g_1463258e0;
+    this->vt = ((struct class_1463258e0_vtbl *)((void *)&g_1463258e0));
     v1 = this->f0x10_32;
     v2 = (void *)this->f0x18_64;
     v3 = v1 << 4;
     if (v3 != 0) {
         v4 = 0;
         for (;;) {
-            if (!sub_overflow_s8(0, *(uint8_t *)(v2 + (uint64_t)(v4 >> 4) * 272 + (v4 & 0xf)))) break;
+            if (!sub_overflow_s8(0, *(uint8_t *)(((char *)(v2)) + (uint64_t)(v4 >> 4) * 272 + (v4 & 0xf)))) break;
             v5 = v4 + 1;
             if (v3 == v5) {
                 v4 = v3;
@@ -40,7 +40,7 @@ void class_1463258e0::dtor()
         v8 = v6 + 16;
         v9 = v7 + 16;
         for (;;) {
-            v10 = *(ptr_u *)(v2 + v9 + 8);
+            v10 = *(ptr_u *)(((char *)(v2)) + v9 + 8);
             if (v10 != NULL) {
                 VCALL(v10, 0)(v10, 1);
             }
@@ -50,7 +50,7 @@ void class_1463258e0::dtor()
                     v12 = v11 == v3;
                     if (v11 >= v3) {
                         if (v12) break;
-                    } else if (!sub_overflow_s8(0, *(uint8_t *)(v2 + (uint64_t)(v11 >> 4) * 272 + (v11 & 0xf)))) goto L_b13;
+                    } else if (!sub_overflow_s8(0, *(uint8_t *)(((char *)(v2)) + (uint64_t)(v11 >> 4) * 272 + (v11 & 0xf)))) goto L_b13;
                     v11 = v11 + 1;
                 }
                 v11 = v3;
@@ -65,12 +65,12 @@ void class_1463258e0::dtor()
     }
     v13 = (struct s_1457a7ac0_32 *)this->f0x8_64;
     if (v13 != NULL) {
-        sub_142ad43d0((void *)v13 + 16);
-        sub_140164010(v13->f0x8_64);
-        sub_144d9c130(v13, 32);
+        sub_142ad43d0(((struct s_140003fc0_0 *)(((char *)((void *)v13)) + 16)));
+        sub_140164010(((void *)(v13->f0x8_64)));
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v13, 32);
     }
     this->f0x8_64 = 0;
-    sub_140cb9ac0((void *)this + 16);
+    sub_140cb9ac0(((struct s_140005570_0 *)(((char *)((void *)this)) + 16)));
     v14 = this->f0x18_64;
     if (v14 != 0) {
         sub_144d9c130(v14);

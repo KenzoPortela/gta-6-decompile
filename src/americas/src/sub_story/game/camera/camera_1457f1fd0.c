@@ -197,7 +197,7 @@ uint64_t sub_1457f1fd0(void *a1, struct s_1457f1fd0_1 *a2)
     sub_141995140(a1 + 728, a2->f0x2d8_32);
     sub_141995140(a1 + 732, a2->f0x2dc_32);
     sub_141995140(a1 + 736, a2->f0x2e0_32);
-    return sub_141995150(a1 + 740, a2->f0x2e4_32);
+    return ((uint64_t (*)(FD_ANYARGS))sub_141995150)(a1 + 740, a2->f0x2e4_32);
 }
 
 void sub_1457f2c50(void *a1, float a2)

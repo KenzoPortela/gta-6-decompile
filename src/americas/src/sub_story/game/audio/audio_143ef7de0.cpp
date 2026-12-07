@@ -7,7 +7,7 @@
 
 struct class_146501850 *class_146501850::ctor_8(uint32_t a2, void *a3, struct class_14633d530 *a4)
 {
-    this->vt = (void *)&g_146501850;
+    this->vt = ((struct class_146501850_vtbl *)((void *)&g_146501850));
     this->f0x8_64 = (uint64_t)a4;
     this->f0x10_32 = 0;
     this->f0x14_32 = a2;

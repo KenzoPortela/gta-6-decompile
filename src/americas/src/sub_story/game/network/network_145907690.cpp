@@ -33,14 +33,14 @@ int8_t sub_145907690(struct class_146522430 *a1, struct s_145907690_1 *a2, void 
     if (v1 == NULL) {
         return v1 != NULL;
     }
-    v2 = *(uint128_t *)((void *)v1 + 112);
+    v2 = *(uint128_t *)(((char *)((void *)v1)) + 112);
     v3 = v_sitof32x4(v_ashr32x4(v_shuffle16x8(v2, v2, 4, 12, 5, 13, 6, 14, 7, 15), 16));
     v4 = v_fmuladd32x4(v_shuffle64x2(v3, v3, 1, 3), 0x4200000042000000, v2);
-    v5 = *(v256_u *)((void *)v1 + 64);
+    v5 = *(v256_u *)(((char *)((void *)v1)) + 64);
     a2->f0x20_64 = v1->f0x60_64;
     a2->f0x28_64 = v1->f0x68_64;
     *(v256_u *)a2 = v5;
-    v6 = (void *)a2 + 48;
+    v6 = ((char *)((void *)a2)) + 48;
     *(uint128_t *)v6 = v4;
     v7 = (struct s_145907690_32 *)a1->f0x828_64;
     v8 = v7->f0x9c_32;
@@ -58,20 +58,20 @@ int8_t sub_145907690(struct class_146522430 *a1, struct s_145907690_1 *a2, void 
     if (v11 != NULL) {
         if ((v11->f0x234_8 & 0x40) != 0) {
             if (((uint8_t (*)(FD_ANYARGS))VCALL(v7, 81))(v7, v4)   != 0) {
-                sub_14006e840(VCALL(v7, 21)(v7), local_d8, 0x34c53e77);
+                sub_14006e840(((struct class_146699e40 *)(VCALL(v7, 21)(v7))), ((struct s_14002cac0_1 *)(local_d8)), 0x34c53e77);
                 if (*(uint8_t *)local_d8 != 0) {
                     v12 = *(uint32_u *)&local_d8[4];
                     if (v12 != -1) {
-                        sub_144fb4f10(class_1462e6510__vf21((struct class_1462e6510 *)a1->f0x828_64), local_d8, v12);
+                        sub_144fb4f10(((struct class_146699e40 *)(class_1462e6510__vf21((struct class_1462e6510 *)a1->f0x828_64))), local_d8, v12);
                         *(uint128_t *)v6 = *(uint128_t *)local_d8;
                     }
                 }
             }
         }
     }
-    v13 = (struct s_143a27ff0_2 *)sub_143a27fc0(a1->f0x828_64);
+    v13 = (struct s_143a27ff0_2 *)sub_143a27fc0(((struct s_1400016d0_33 *)(a1->f0x828_64)));
     if (v13 != NULL) {
-        sub_143a27ff0(a1, a2, v13, a3);
+        sub_143a27ff0(a1, a2, v13, ((uint64_t)(a3)));
     }
     return v1 != NULL;
 }

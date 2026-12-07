@@ -71,7 +71,7 @@ void sub_144f46d80(struct s_144f46d80_0 *a1)
     v11 = rsqrtps(v10);
     v12 = v_fmul32x4(v11, v11);
     v13 = v_fmuladd32x4(v_fmuladd32x4(v_fmuladd32x4(v_fmul32x4(v12, v10), u128(0xbf000000bf000000, 0xbf000000bf000000), u128(0x3f0000003f000000, 0x3f0000003f000000)), v11, v11), v_fmul32x4(v6, u128(0x4120000041200000, 0x4120000041200000)), *(uint128_u *)local_58);
-    sub_144f46f40(v13, v_shuffle32x4(v13, v13, 1, 1, 3, 3), __noarg, v12,   &v14);
+    ((void (*)(FD_ANYARGS))sub_144f46f40)(v13, v_shuffle32x4(v13, v13, 1, 1, 3, 3), __noarg, v12,   &v14);
     if (v7 - as_f32((uint32_t)v14) > 20.0f) {
         local_59 = 1;
         v4 = (void *)a1 + 64;

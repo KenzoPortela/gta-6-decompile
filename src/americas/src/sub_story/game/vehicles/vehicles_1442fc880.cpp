@@ -30,7 +30,7 @@ uint64_t class_1465c9d20::vf1(struct s_14004dc20_0 *a2)
     if (v4 == NULL) {
         return (uint64_t)v4;
     }
-    v5 = (void *)sub_144eb37f0(v4 + 64);
+    v5 = (void *)sub_144eb37f0(((char *)(v4)) + 64);
     if (v5 != v1) {
         return (uint64_t)v5;
     }
@@ -39,7 +39,7 @@ uint64_t class_1465c9d20::vf1(struct s_14004dc20_0 *a2)
         if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
             sub_1455db994();
         }
-        *(uint32_u *)((void *)v1 + 3720) = this->f0x10_32;
+        *(uint32_u *)(((char *)((void *)v1)) + 3720) = this->f0x10_32;
     }
     return (uint64_t)v1;
 }

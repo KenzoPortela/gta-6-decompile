@@ -49,7 +49,7 @@ void sub_145453710(uint64_t a1, void *a2, uint8_t a3)
         v8 = v12;
     } while (v4 != v5);
     if ((v12 & 1) != 0) {
-        sub_144e25fc0(v2, v1,   &v13);
+        ((uint64_t (*)(FD_ANYARGS))sub_144e25fc0)(v2, v1,   &v13);
         if ((uint8_t)sub_144e25e30(v2, v1) != 0) {
             v14 = as_f32((uint32_t)v7) - as_f32((uint32_t)v13);
             if (1e-6f >= f32_max_x86(as_f32((uint32_t)(insert128(v7, as_u32(v14), 0, 32) ^ u128(0x8000000080000000, 0x8000000080000000))), v14)) {

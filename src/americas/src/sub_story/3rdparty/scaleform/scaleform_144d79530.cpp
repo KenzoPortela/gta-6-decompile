@@ -13,7 +13,7 @@ struct class_146739d90 *class_146739d90::vf2(uint32_t a2)
 
     this->ctor_2();
     if (a2 != 0) {
-        v1 = *(ptr_u *)&g_14abcc310;
+        v1 = ((struct class_14663bde0 *)(*(ptr_u *)&g_14abcc310));
         v1->vt->vf12__purecall(v1, this);
     }
     return this;
@@ -21,8 +21,8 @@ struct class_146739d90 *class_146739d90::vf2(uint32_t a2)
 
 void class_146739d90::ctor_2()
 {
-    this->vt = (void *)&g_146739d90;
-    sub_14593f430((void *)this + 168);
-    sub_140ead380((void *)this + 160);
-    sub_140eaeda0(this); return;
+    this->vt = ((struct class_146739d90_vtbl *)((void *)&g_146739d90));
+    sub_14593f430(((char *)((void *)this)) + 168);
+    sub_140ead380(((char *)((void *)this)) + 160);
+    sub_140eaeda0(((struct class_146739880 *)(this))); return;
 }

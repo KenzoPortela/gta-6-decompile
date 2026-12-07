@@ -44,7 +44,7 @@ uint64_t class_1465c9a60::vf1(struct s_14004dc20_0 *a2)
         v6 = this->f0x18_32;
         v7 = (((uint32_t)((uint8_t)v5 ^ 1) << 10) + 1024) | this->f0x1c_32;
         local_28 = 0;
-        sub_144ec2e30(&local_28, v6);
+        sub_144ec2e30(((struct s_140005030_32 *)(&local_28)), v6);
         v1 = (struct s_1442fdd20_32 *)sub_145299ca0(v4, (uint64_t)this->f0x14_32 << 32, &local_28, 100, v7);
     }
     return (uint64_t)v1;

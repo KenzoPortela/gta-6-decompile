@@ -12,17 +12,17 @@ struct class_146638c00 *class_146638c00::deleting_dtor(uint32_t a2)
     struct class_14663bde0 *v4;
     struct class_14663bde0 *v5;
 
-    this->vt = (void *)&g_146638c00;
+    this->vt = ((struct class_146638c00_vtbl *)((void *)&g_146638c00));
     v1 = (void *)(this->f0x10_64 & 0xfffffffffffffffc);
-    v2 = v1 + 8;
+    v2 = ((char *)(v1)) + 8;
     v3 = atomic_add32((uint64_t)v2, 0xffffffff);
     if (v3 == 1) {
-        v4 = *(ptr_u *)&g_14abcc310;
+        v4 = ((struct class_14663bde0 *)(*(ptr_u *)&g_14abcc310));
         v4->vt->vf12__purecall(v4, v1);
     }
     ((struct class_146639ac0 *)((struct class_146639ac0 *)this))->dtor();
     if (a2 != 0) {
-        v5 = *(ptr_u *)&g_14abcc310;
+        v5 = ((struct class_14663bde0 *)(*(ptr_u *)&g_14abcc310));
         v5->vt->vf12__purecall(v5, this);
     }
     return this;

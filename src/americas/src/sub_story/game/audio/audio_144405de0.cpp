@@ -30,8 +30,8 @@ int32_t class_146613070::vf4(struct s_14004dc20_0 *a2)
         v4 = (struct s_14589a390_2 *)local_40;
         if (((v4 != NULL) & (uint8_t)v3) == 1) {
             v5 = v1->f0x9c_32;
-            local_38 = *(uint128_t *)((void *)v1 + 112);
-            v6 = sub_14589a390(&local_38, v5, v4, v2);
+            local_38 = *(uint128_t *)(((char *)((void *)v1)) + 112);
+            v6 = sub_14589a390(&local_38, v5, v4, ((struct s_140001440_32 *)(v2)));
             return v6;
         }
     }

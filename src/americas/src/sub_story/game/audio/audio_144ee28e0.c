@@ -31,7 +31,7 @@ int32_t sub_144ee28e0(uint64_t a1, uint32_t a2)
     if (v5 != (uint64_t)class_1461883a0__vf16) {
         v6 = ((fn_t)v5)(v4, class_1461883a0__vf16);
     } else {
-        v6 = class_1461883a0__vf16(v4, 96);
+        v6 = ((uint64_t (*)(FD_ANYARGS))class_1461883a0__vf16)(v4, 96);
     }
     if (v6 >= v1) {
         return v3;

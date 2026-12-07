@@ -29,7 +29,7 @@ void *sub_144967200(struct s_144967200_0 *a1)
             v2 = (struct s_144967200_32 *)local_10;
         }
     }
-    sub_1449671f0(*(uint32_u *)(v2->f0x10_64 + 40),   &v5);
+    ((void (*)(FD_ANYARGS))sub_1449671f0)(*(uint32_u *)(v2->f0x10_64 + 40),   &v5);
     *(uint64_u *)a1->f0x8_64 = 0;
     v6 = (void *)a1->f0x8_64;
     *(uint32_u *)v6 = v5;

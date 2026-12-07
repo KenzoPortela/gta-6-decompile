@@ -11,7 +11,7 @@ uint64_t class_146514960::vf18()
     uint64_t v2;
     uint16_t v3;
 
-    v1 = (struct s_145140860_32 *)sub_1451407e0((void *)this + 24);
+    v1 = (struct s_145140860_32 *)sub_1451407e0(((struct s_14046ac00_0 *)(((char *)((void *)this)) + 24)));
     if (v1 == NULL) {
         v2 = 0;
     } else {

@@ -22,7 +22,7 @@ int8_t class_14660c050::vf4(struct s_1444166b0_1 *a2)
     void *v14;
     uint32_t local_1c;
 
-    v1 = (struct s_1444166b0_32 *)sub_144e6ea00(a2, this->f0x14_32);
+    v1 = (struct s_1444166b0_32 *)sub_144e6ea00(((struct s_14004dc20_0 *)(a2)), this->f0x14_32);
     if (v1 == NULL) {
         v2 = 0;
     } else {
@@ -37,7 +37,7 @@ int8_t class_14660c050::vf4(struct s_1444166b0_1 *a2)
             } else {
                 v7 = a2->f0x70_32;
                 if (v7 == 0) {
-                    v8 = (struct s_1444166b0_33 *)sub_144e6ea00(a2, this->f0x10_32);
+                    v8 = (struct s_1444166b0_33 *)sub_144e6ea00(((struct s_14004dc20_0 *)(a2)), this->f0x10_32);
                     if (v8 == NULL) {
                         v9 = 0;
                         return (uint8_t)(uint64_t)v8 & v9;
@@ -58,7 +58,7 @@ int8_t class_14660c050::vf4(struct s_1444166b0_1 *a2)
                     v6 = v7;
                 }
             }
-            v11 = *(ptr_u *)&g_14a9e9058;
+            v11 = ((struct s_1444166b0_33 *)(*(ptr_u *)&g_14a9e9058));
             v12 = v11->f0x80_32;
             if (v12 == 0) {
                 v8 = v11;
@@ -66,7 +66,7 @@ int8_t class_14660c050::vf4(struct s_1444166b0_1 *a2)
                 return (uint8_t)(uint64_t)v8 & v9;
             }
             v8 = (struct s_1444166b0_33 *)(uint64_t)(v6 / v12);
-            v13 = *(ptr_u *)(v11->f0x78_64 + ((uint64_t)(v6 % v12) << 3));
+            v13 = ((struct s_1444166b0_34 *)(*(ptr_u *)(v11->f0x78_64 + ((uint64_t)(v6 % v12) << 3))));
             if (v13 == NULL) {
                 v9 = 0;
                 v2 = (uint8_t)(uint64_t)v8 & v9;
@@ -78,9 +78,9 @@ int8_t class_14660c050::vf4(struct s_1444166b0_1 *a2)
                         return (uint8_t)(uint64_t)v8 & v9;
                     }
                 }
-                v14 = (void *)v13 + 16;
+                v14 = ((char *)((void *)v13)) + 16;
                 sub_142cc3ee0(a2->f0x80_64);
-                v8 = (struct s_1444166b0_33 *)sub_1416f6a70(v14, v1);
+                v8 = (struct s_1444166b0_33 *)sub_1416f6a70(((struct s_14167eb70_0 *)(v14)), v1);
                 if (v8 == NULL) {
                     v9 = 0;
                     return (uint8_t)(uint64_t)v8 & v9;

@@ -96,7 +96,7 @@ uint64_t sub_144d9c460(int32_t a1, int32_t a2)
     v3 = v1 % a2;
     v4 = (v3 < a1 ? v3 : a1) + v2 * a1;
     v5 = (v3 > a1) + (uint32_t)v2 + v4;
-    v6 = sub_140015970(__noarg, __noarg, (uint8_t)a2);
+    v6 = ((uint64_t (*)(FD_ANYARGS))sub_140015970)(__noarg, __noarg, (uint8_t)a2);
     *(uint64_u *)&local_17970[16384] = 5000;
     local_1bac8 = v5;
     *(uint64_u *)&local_1b978[16384] = 512;
@@ -171,7 +171,7 @@ uint64_t sub_144d9c460(int32_t a1, int32_t a2)
                                 v29 = v18 << 2;
                                 v30 = *(uint64_u *)&g_148982168 + v12 * 312;
                                 v26 = *(ptr_u *)(*(uint64_u *)&g_148982178 + (v12 << 3));
-                                sub_140004220(v26, v16, local_1ba98, v29 + *(uint64_u *)(v30 + 16), *(uint64_u *)(v30 + 32) + v29, *(uint64_u *)(v24 + 16) + v29,   &v22);
+                                ((void (*)(FD_ANYARGS))sub_140004220)(v26, v16, local_1ba98, v29 + *(uint64_u *)(v30 + 16), *(uint64_u *)(v30 + 32) + v29, *(uint64_u *)(v24 + 16) + v29,   &v22);
                                 v27 = 0;
                                 v28 = 0;
                             }

@@ -17,7 +17,7 @@ uint64_t class_146675a50::vf2(struct s_140004ce0_1 *a2)
         return (uint64_t)v2;
     }
     if (v1 == 0x1000c || v1 == 0x110015) {
-        return ((struct class_14668b200 *)(this))->sub_1404b8700(*(uint64_u *)a2->f0x0_64);
+        return ((struct class_14668b200 *)(this))->sub_1404b8700(((struct class_146676680 *)(*(uint64_u *)a2->f0x0_64)));
     }
     return v1;
 }

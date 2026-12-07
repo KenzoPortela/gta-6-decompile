@@ -10,16 +10,16 @@
 
 struct class_14619f590 *class_14619f590::deleting_dtor(uint32_t a2)
 {
-    this->vt = (void *)&g_14619f590;
+    this->vt = ((struct class_14619f590_vtbl *)((void *)&g_14619f590));
     this->f0x8_64 = (uint64_t)&g_14619f8e8;
     this->f0x10_64 = (uint64_t)&g_14619f8f8;
     this->f0x18_64 = (uint64_t)&g_14619f908;
     this->f0x20_64 = (uint64_t)&g_14619f918;
     this->f0x28_64 = (uint64_t)&g_14619f928;
-    sub_144fb0750(this->f0x1c0_64);
+    sub_144fb0750(((void *)(this->f0x1c0_64)));
     ((struct class_146310470 *)((struct class_146310470 *)this))->dtor();
     if (a2 != 0) {
-        sub_144d9c130(this, 208);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 208);
     }
     return this;
 }

@@ -52,22 +52,22 @@ uint64_t class_1466228f0::sub_144444b60(struct s_14002cd70_0 *a2, uint32_t a3, u
         xmm7 = local_e8;
     }
     if (a2->f0x28_64 != 0) {
-        v6 = (void *)this + 176;
-        sub_140004b40(v6);
+        v6 = ((char *)((void *)this)) + 176;
+        sub_140004b40(((struct s_140004b40_0 *)(v6)));
         if (a2->f0x28_64 != 0) {
             v7 = (void *)this->f0xa0_64;
             v8 = a2->f0x13a_16;
             v9 = this->f0xa8_32 - 1;
             this->f0xa8_16 = v9;
-            v10 = *(ptr_u *)(v7 + ((uint64_t)v9 << 3));
-            *(ptr_u *)(v7 + ((uint64_t)v8 << 3)) = v10;
+            v10 = ((struct s_144105530_33 *)(*(ptr_u *)(((char *)(v7)) + ((uint64_t)v9 << 3))));
+            *(ptr_u *)(((char *)(v7)) + ((uint64_t)v8 << 3)) = v10;
             v10->f0x13a_16 = v8;
             a2->f0x13a_16 = 0xffff;
             v11 = (struct s_144444b60_33 *)a2->f0x28_64;
             a2->f0x28_64 = 0;
             if (v11 != NULL) {
                 v12 = (struct s_144444b60_34 *)this->f0xd0_64;
-                sub_140a61440(v11->f0xc0_64);
+                sub_140a61440(((struct s_14002cd70_0 *)(v11->f0xc0_64)));
                 v13 = (uint64_t)(uint16_t)(((uint32_t)(uint64_t)v11 - v12->f0x8_32) / v12->f0x14_32) << 32;
                 v14 = v12->f0x0_64;
                 for (;;) {
@@ -83,9 +83,9 @@ uint64_t class_1466228f0::sub_144444b60(struct s_14002cd70_0 *a2, uint32_t a3, u
             }
             sub_140989ea0(a2);
             local_78 = 0;
-            sub_141297be0(a2, &local_78);
+            sub_141297be0(a2, ((uint64_t)(&local_78)));
         }
-        sub_144d9dab0(v6);
+        sub_144d9dab0(((struct s_140004b40_0 *)(v6)));
     }
     if (v3) {
         return VCALL(a2, 135)(a2, a3);
@@ -127,6 +127,6 @@ uint64_t class_1466228f0::sub_144444b60(struct s_14002cd70_0 *a2, uint32_t a3, u
     }
     *(uint128_t *)v23 = xmm7;
     *(uint128_t *)v24 = xmm6;
-    sub_140398ed0(a2, v24, v23);
+    sub_140398ed0(a2, ((void *)(v24)), ((void *)(v23)));
     return VCALL(a2, 135)(a2, a3);
 }

@@ -139,7 +139,7 @@ int32_t sub_143b1e0c0(struct s_143b1e0c0_0 *a1, uint64_t a2, uint32_t a3, struct
             v2 = a2;
         }
         sub_144ed0120(local_130, 1, v2);
-        v3 = sub_144e58940(a1->f0x9c_32, 1);
+        v3 = ((void * (*)(FD_ANYARGS))sub_144e58940)(a1->f0x9c_32, 1);
         if (v3 != 0) {
             sub_144ed0120(local_130, 2, v3);
         }
@@ -250,7 +250,7 @@ int32_t sub_143b1e410(struct s_1401a8c80_0 *a1, struct s_143b1e410_1 *a2, uint8_
             }
         }
     }
-    if ((uint8_t)sub_144ebbed0(a2, 0)   == 0) {
+    if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_144ebbed0)(a2, 0)   == 0) {
         v4 = 1;
     } else {
         local_30 = 0;

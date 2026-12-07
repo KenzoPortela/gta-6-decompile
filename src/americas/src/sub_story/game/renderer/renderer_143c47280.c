@@ -388,7 +388,7 @@ L_b8:
     v7 = *(ptr_u *)&g_149fd6550;
     if (v7 != NULL) {
         sub_143c47870(v7);
-        sub_144d9c130(v7, 16);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v7, 16);
         *(uint64_u *)&g_149fd6550 = 0;
     }
     return;
@@ -426,7 +426,7 @@ void sub_143c47870(struct s_143c47870_0 *a1)
         do {
             v8 = v7->f0x8_64;
             if (v8 != 0) {
-                sub_144d9c130(v8, 64);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v8, 64);
             }
             if (v4 == v3) {
                 v9 = v3;
@@ -1053,7 +1053,7 @@ void sub_143c482f0(struct s_143c482f0_0 *a1)
                     sub_143c47340(v12);
                     if (v12->f0x30_32 == 0) {
                         sub_143c47280(v12);
-                        sub_144d9c130(v12, 64);
+                        ((void (*)(FD_ANYARGS))sub_144d9c130)(v12, 64);
                         if (v7 != v11) {
                             for (;;) {
                                 if (!sub_overflow_s8(0, *(uint8_t *)(v5 + (uint64_t)(v7 >> 4) * 272 + (v7 & 0xf)))) break;

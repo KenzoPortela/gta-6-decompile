@@ -13,7 +13,7 @@ uint64_t class_146678080::vf5(struct s_14005c400_0 *a2)
 
     v1 = (struct s_14005c400_1 *)this->f0x48_64;
     if (v1 == NULL) {
-        return sub_14108dca0(a2, xmm1);
+        return ((uint64_t)(sub_14108dca0(a2, xmm1)));
     }
-    return sub_14005c400(a2, v1, (void *)this + 64);
+    return ((uint64_t)(sub_14005c400(a2, v1, ((char *)((void *)this)) + 64)));
 }

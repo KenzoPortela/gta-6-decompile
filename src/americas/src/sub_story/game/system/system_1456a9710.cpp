@@ -27,9 +27,9 @@ uint64_t sub_1456a9710(struct s_1456a9710_0 *a1, uint64_t a2, struct s_1456a97e0
     v2 = (void *)a1->f0x130_64;
     v3 = ((uint64_t)v1 << 4) + (uint64_t)v2;
     for (;;) {
-        v4 = ((fn_t)*(uint64_u *)(v2 + 8))(*(uint64_u *)v2);
+        v4 = ((fn_t)*(uint64_u *)(((char *)(v2)) + 8))(*(uint64_u *)v2);
         if ((uint8_t)v4 != 0) break;
-        v2 = v2 + 16;
+        v2 = ((char *)(v2)) + 16;
         a2 = (uint32_t)a2;
         if ((uint64_t)v2 == v3) {
             return sub_1456a9780(a1, a2, a3);
@@ -61,7 +61,7 @@ uint64_t sub_1456a97e0(struct s_1456a97e0_0 *a1)
     if (a1 != NULL && (uint8_t)v1 == 0) {
         a1->f0x10_64 = (uint64_t)&g_146561aa0;
         ((struct class_14634d450 *)((struct class_14634d450 *)((uint64_t)a1 + 32)))->ctor();
-        v2 = *(ptr_u *)&g_1499aafe8;
+        v2 = ((struct class_146628a10 *)(*(ptr_u *)&g_1499aafe8));
         v1 = sub_1455060a0(v2, a1);
         if (v2->f0x18_64 != 0) {
             return sub_140189080(v2, a1);

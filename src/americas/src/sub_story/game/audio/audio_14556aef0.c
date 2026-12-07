@@ -24,7 +24,7 @@ void sub_14556aef0(struct s_14556aef0_0 *a1, struct s_14556aef0_1 *a2)
         local_60 = (uint64_t)a2;
         v2 = v1 >> 1;
         v3 = (v1 > 1 ? v2 : 1) + v1;
-        v4 = sub_144d9c140(8, ((uint64_t)v3 << 4) + ((uint64_t)v3 << 6), (uint8_t)v2);
+        v4 = ((uint64_t (*)(FD_ANYARGS))sub_144d9c140)(8, ((uint64_t)v3 << 4) + ((uint64_t)v3 << 6), (uint8_t)v2);
         v5 = a1->f0x4_32;
         if (v5 != 0) {
             v6 = (void *)a1->f0x8_64;

@@ -139,7 +139,7 @@ int8_t sub_1452d6740(struct s_1452d6740_0 *a1, void *a2, struct s_1452d6740_2 *a
     if (v3 == 32) {
         if (a1->f0x60_64 != 0) {
             v5 = v1 & 0x80;
-            sub_1458e4d40(a1, 0,   &v6);
+            ((void (*)(FD_ANYARGS))sub_1458e4d40)(a1, 0,   &v6);
             v7 = a1->f0xb4_8 & 0x7f;
             v8 = v5 | v7;
             a1->f0xb4_8 = v8;
@@ -197,14 +197,14 @@ int8_t sub_1452d6740(struct s_1452d6740_0 *a1, void *a2, struct s_1452d6740_2 *a
                 v19 = __clobbered_rcx;
                 goto L_b7;
             }
-            sub_1452d6a20(v20, &local_58, a3, 224,   &v4);
+            ((void (*)(FD_ANYARGS))sub_1452d6a20)(v20, &local_58, a3, 224,   &v4);
             v19 = __clobbered_rcx;
             goto L_b7;
         }
     }
     a1->f0x90_32 = a1->f0x1c_32;
     if (a1->f0x60_64 == 0 && (a1->f0x110_8 & 2) != 0) {
-        sub_145aa2b30(a1,   &v4);
+        ((void * (*)(FD_ANYARGS))sub_145aa2b30)(a1,   &v4);
         v19 = __clobbered_rcx;
     }
 L_b7:

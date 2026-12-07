@@ -40,7 +40,7 @@ void sub_145359da0(struct s_145359da0_0 *a1, struct s_145359da0_1 *a2)
     } else {
         if (v1 == a1->f0x1300_32) {
             v5 = v1 >> 1;
-            sub_14066b6e0((void *)a1 + 4864, (v1 > 1 ? v5 : 1) + v1, (uint8_t)v5);
+            ((void (*)(FD_ANYARGS))sub_14066b6e0)((void *)a1 + 4864, (v1 > 1 ? v5 : 1) + v1, (uint8_t)v5);
             v6 = a1->f0x1304_32;
         } else {
             v6 = v1;

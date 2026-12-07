@@ -134,7 +134,7 @@ int32_t sub_1449961e0(struct class_1466a6a90 *a1, struct s_1449961e0_1 *a2)
         v22 = *(ptr_u *)&g_14ab56668;
         v23 = (uint32_t)(((uint64_t)a1 - v22->f0x0_64) / v22->f0x8_32) & 0x1ffff;
         local_8c = (*(uint32_u *)(v22->f0x28_64 + ((uint64_t)v23 << 2)) & 0xfffe0000) | v23;
-        v24 = (struct s_143c6a3a0_0 *)sub_143c6ae00(&local_8c, __noarg);
+        v24 = (struct s_143c6a3a0_0 *)((void * (*)(FD_ANYARGS))sub_143c6ae00)(&local_8c, __noarg);
         if (v24 != NULL) {
             sub_143c6a3a0(v24, &local_a8, a2);
             sub_1452fe170(a1, &local_a8);

@@ -39,7 +39,7 @@ void sub_1458bb960(struct s_1458bb960_0 *a1)
             if (v6 != 0) {
                 sub_1431c70e0(v5->f0x8_64, v6);
             }
-            sub_144d9c130(v5, 24);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v5, 24);
         }
         for (;;) {
             v7 = (uint32_t)v4 + 1;

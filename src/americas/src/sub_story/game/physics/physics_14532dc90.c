@@ -40,7 +40,7 @@ uint64_t sub_14532dc90(struct s_14532dc90_0 *a1)
     uint128_t local_58;
 
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
-        sub_1455db994(  &ymm0h,   &xmm0);
+        ((void (*)(FD_ANYARGS))sub_1455db994)(  &ymm0h,   &xmm0);
     }
     if (*(uint64_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5192) == 0) {
         *(v256_u *)&local_100[136] = v256(0, 0, 0, 0);

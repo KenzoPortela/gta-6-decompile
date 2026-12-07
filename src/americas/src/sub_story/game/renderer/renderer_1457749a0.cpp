@@ -17,8 +17,8 @@ uint64_t class_1465224f0::vf1(uint64_t a2)
 {
     this->f0x10_64 = a2;
     this->f0x4e0_32 = 0;
-    sub_140bc4c50((void *)this + 32);
-    sub_140bc4c50((void *)this + 640);
+    sub_140bc4c50(((struct s_140bc4c50_0 *)(((char *)((void *)this)) + 32)));
+    sub_140bc4c50(((struct s_140bc4c50_0 *)(((char *)((void *)this)) + 640)));
     this->f0x4e4_16 = 0;
     this->f0x4e6_8 = 0;
     this->f0x4e8_32 = 0;

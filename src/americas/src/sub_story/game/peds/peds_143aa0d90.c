@@ -33,7 +33,7 @@ int8_t sub_143aa0d90(struct s_143aa0d90_0 *a1)
     if (!(((uint32_t)28 >> (v2->f0x30_32 & 0x1f)) & 1)) {
         return 0;
     }
-    v3 = (struct s_144e40a00_0 *)sub_1450bb780(v2->f0x9c_32, 28);
+    v3 = (struct s_144e40a00_0 *)((uint64_t (*)(FD_ANYARGS))sub_1450bb780)(v2->f0x9c_32, 28);
     if (v3 == NULL) {
         local_28 = 0;
     } else {
@@ -45,7 +45,7 @@ int8_t sub_143aa0d90(struct s_143aa0d90_0 *a1)
         if (v4 != NULL) {
             v4 = (struct s_143aa0d90_33 *)sub_1450bb780(v4->f0x9c_32);
             if (v4 != NULL) {
-                sub_144e40a00(v4, &local_18,   &v4);
+                ((void (*)(FD_ANYARGS))sub_144e40a00)(v4, &local_18,   &v4);
                 v5 = local_18;
                 v6 = v_fsub32x4(local_28, v5);
                 v7 = v_shuffle32x4(v_fmul32x4(v6, v6), 0, 0, 1, 2, 7);

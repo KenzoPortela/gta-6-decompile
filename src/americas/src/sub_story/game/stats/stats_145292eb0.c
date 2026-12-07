@@ -16,15 +16,15 @@ void sub_145292eb0(struct s_145292eb0_0 *a1)
     }
     switch ((uint64_t)v1) {
     case 0: case 4: case 5:
-        sub_1404685a0(a1, 52); return;
+        ((void (*)(FD_ANYARGS))sub_1404685a0)(a1, 52); return;
     case 1: case 2: case 6: case 7: case 8: case 10:
         break;
     case 3:
-        sub_140468740(a1, 52); return;
+        ((void (*)(FD_ANYARGS))sub_140468740)(a1, 52); return;
     case 9:
         sub_140468500(); return;
     case 11:
-        sub_145292ef0(a1, 52); return;
+        ((void (*)(FD_ANYARGS))sub_145292ef0)(a1, 52); return;
     case 12:
         sub_140468510(); return;
     case 13:

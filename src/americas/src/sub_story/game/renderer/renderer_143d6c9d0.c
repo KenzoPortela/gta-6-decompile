@@ -62,7 +62,7 @@ void sub_143d6c9d0(struct s_143d6c9d0_0 *a1, float a2)
     if (sub_144eb37f0(v3 + 64) == 0) {
         return;
     }
-    sub_144fe3520(v2, v1,   &v4);
+    ((uint64_t (*)(FD_ANYARGS))sub_144fe3520)(v2, v1,   &v4);
     v5 = as_f32((uint32_t)v4) * a2;
     v6 = v4 ^ u128(0x8000000080000000, 0x8000000080000000);
     v7 = v_select32x4(insert128(v4, (uint32_t)-(int32_t)(v5 < as_f32((uint32_t)v6)), 0, 32), v6, insert128(v4, as_u32(f32_min_x86(as_f32((uint32_t)v4), v5)), 0, 32));

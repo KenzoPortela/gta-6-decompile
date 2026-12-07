@@ -77,7 +77,7 @@ void sub_14558c490(struct s_14558c490_0 *a1, void *a2, int64_t a3)
                     v16 = ((fn_t)v15)(v14, v10, 1, 0, 0);
                 } else {
                     local_e8 = 0;
-                    class_14651ccc0__vf7(v14, v10, ((uint64_t)a3 & 0xffffffffffffff00) | 1, 0,   &v16);
+                    ((uint64_t (*)(FD_ANYARGS))class_14651ccc0__vf7)(v14, v10, ((uint64_t)a3 & 0xffffffffffffff00) | 1, 0,   &v16);
                 }
                 a3 = __clobbered_r8;
                 v5 = a1->f0x94_32;

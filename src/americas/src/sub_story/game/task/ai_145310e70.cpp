@@ -10,7 +10,7 @@ uint64_t class_1465f6180::ctor_2()
     void *v2, *v5, *v6, *v7;
     uint64_t v3, v4;
 
-    this->vt = (void *)&g_1465f6180;
+    this->vt = ((struct class_1465f6180_vtbl *)((void *)&g_1465f6180));
     v1 = this->f0x14_32;
     if (v1 == 0) {
         v2 = (void *)&g_1465f6180;
@@ -20,10 +20,10 @@ uint64_t class_1465f6180::ctor_2()
     v3 = (uint64_t)v1 << 6;
     v4 = 0;
     do {
-        v5 = (void *)this + v4;
-        v6 = v5 + 57;
+        v5 = ((char *)((void *)this)) + v4;
+        v6 = ((char *)(v5)) + 57;
         *(uint8_t *)v6 = *(uint8_t *)v6 & 0xed;
-        v7 = v5 + 48;
+        v7 = ((char *)(v5)) + 48;
         v2 = *(ptr_u *)v7;
         if (v2 != NULL) {
             v2 = (void *)VCALL(v2, 0)(v2, 1);

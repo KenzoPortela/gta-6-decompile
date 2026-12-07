@@ -15,7 +15,7 @@ void sub_145148d00(struct s_145148d00_0 *a1)
     }
     v1 = *(uint64_u *)(a1->f0x0_64 + 168);
     if (v1 == (uint64_t)class_1465f4800__vf21) {
-        class_1465f4800__vf21((struct class_1465f4800 *)a1, 176); return;
+        ((void (*)(FD_ANYARGS))class_1465f4800__vf21)((struct class_1465f4800 *)a1, 176); return;
     }
     ((fn_t)v1)(a1, class_1465f4800__vf21); return;
 }

@@ -53,7 +53,7 @@ void *sub_145316d80(struct s_1405d0b60_1 *a1, struct s_145316d80_1 *a2, void *a3
     v2 = (int64_t)v1 << 3;
     *(ptr_u *)&local_58[16] = a3;
     v3 = (v2 + 15) & 0xfffffffffffffff0;
-    __chkstk((uint8_t)v1);
+    ((void (*)(FD_ANYARGS))__chkstk)((uint8_t)v1);
     v4 = (uint64_t)local_58 - v3;
     *(uint64_u *)&local_58[8] = v4;
     *(uint32_u *)local_58 = v1;

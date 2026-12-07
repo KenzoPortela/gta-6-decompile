@@ -22,7 +22,7 @@ uint64_t class_146703190::vf42(uint64_t a2, uint32_t a3)
             v2 = v1;
         } else {
             v4 = (struct s_144c7a270_32 *)this->f0x8_64;
-            v2 = sub_143c46aa0(*(uint64_u *)&g_14ab6cc10, v3, f32_to_i32_trunc(v4->f0x40_f32 * 1000.0f), v4->f0x38_32);
+            v2 = sub_143c46aa0(((struct s_14000bb80_33 *)(*(uint64_u *)&g_14ab6cc10)), v3, f32_to_i32_trunc(v4->f0x40_f32 * 1000.0f), v4->f0x38_32);
             this->f0x98_32 = 0;
         }
     }

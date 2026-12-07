@@ -24,7 +24,7 @@ void sub_1454b6560(void)
     uint8_t local_a8[64];
     uint8_t local_68[64];
 
-    sub_140b16a90(&g_149162bfc);
+    sub_140b16a90(((struct s_14001b8c0_0 *)(&g_149162bfc)));
     v1 = *(uint32_u *)&g_149162be0;
     if (v1 == 0) {
         return;
@@ -36,18 +36,18 @@ void sub_1454b6560(void)
         v2->f0x74_8 = v4 & 0xfe;
         v5 = v2->f0x70_32;
         if (v5 == 0x1ffff) goto continue_b3;
-        v6 = *(ptr_u *)&g_14abbe2e8;
+        v6 = ((struct s_140001440_34 *)(*(ptr_u *)&g_14abbe2e8));
         v7 = v5 & 0x1ffff;
         v8 = *(uint32_u *)(v6->f0x28_64 + ((uint64_t)v7 << 2));
         if ((~v8 & v6->f0x30_32) != 0) goto continue_b3;
         if ((v8 & 0x7fe0000) != (v5 & 0xfffe0000)) goto continue_b3;
         v9 = (void *)v6->f0x0_64;
         if (v9 == NULL) goto continue_b3;
-        v10 = v9 + v7 * v6->f0x8_32;
+        v10 = ((char *)(v9)) + v7 * v6->f0x8_32;
         if ((v4 & 1) == 0) {
             ((struct class_1462e6510 *)((struct class_1462e6510 *)v10))->class_14633e180__vf79_off1();
-            *(v256_u *)((void *)v2 + 52) = v256(0, 0, 0, 0);
-            *(v256_u *)((void *)v2 + 32) = v256(0, 0, 0, 0);
+            *(v256_u *)(((char *)((void *)v2)) + 52) = v256(0, 0, 0, 0);
+            *(v256_u *)(((char *)((void *)v2)) + 32) = v256(0, 0, 0, 0);
             *(v256_u *)v2 = v256(0, 0, 0, 0);
             v2->f0x54_32 = 0xffffffff;
             v2->f0x58_64 = 0;
@@ -56,11 +56,11 @@ void sub_1454b6560(void)
             v2->f0x70_32 = 0x1ffff;
             v2->f0x74_8 = v2->f0x74_8 & 0xfc;
         } else {
-            sub_1439fb9f0(local_a8, v2, *(uint32_u *)&g_149162bfc, *(uint32_u *)&g_149162c00);
-            v11 = *(v256_u *)(v10 + 96);
+            sub_1439fb9f0(local_a8, ((struct s_1439fb9f0_1 *)(v2)), *(uint32_u *)&g_149162bfc, *(uint32_u *)&g_149162c00);
+            v11 = *(v256_u *)(((char *)(v10)) + 96);
             v12 = *(uint128_t *)&local_a8[48];
             v13 = *(uint128_t *)&local_a8[32];
-            *(v256_u *)local_68 = *(v256_u *)(v10 + 64);
+            *(v256_u *)local_68 = *(v256_u *)(((char *)(v10)) + 64);
             v14 = *(uint128_t *)local_a8;
             *(v256_u *)&local_68[32] = v11;
             v15 = *(uint128_t *)&local_a8[16];
@@ -74,7 +74,7 @@ void sub_1454b6560(void)
             VCALL(v10, 46)(v10, local_68, 1, 1, 0);
         }
     continue_b3:
-        v2 = (void *)v2 + 128;
+        v2 = ((struct s_1454b6560_32 *)(((char *)((void *)v2)) + 128));
         v3 = v3 - 128;
     } while (v3 != 0);
     return;

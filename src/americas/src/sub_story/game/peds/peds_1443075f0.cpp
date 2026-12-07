@@ -14,8 +14,8 @@ struct s_140003340_34 *class_1465d2010::vf4(struct s_1400016d0_33 *a2)
 {
     struct s_1443075f0_16 *v1;
 
-    sub_141305aa0(this, a2);
-    v1 = (struct s_1443075f0_16 *)sub_144307720(this->f0x30_64);
+    sub_141305aa0(((struct class_1465c7020 *)(this)), a2);
+    v1 = (struct s_1443075f0_16 *)sub_144307720(((void *)(this->f0x30_64)));
     this->f0x54_32 = v1->f0x10_32;
     return v1;
 }

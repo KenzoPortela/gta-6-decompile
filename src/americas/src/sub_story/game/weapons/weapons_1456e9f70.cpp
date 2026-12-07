@@ -34,11 +34,11 @@ void sub_1456e9f70(struct class_1463c04f0 *a1)
             local_2c = a1->f0x29c_32;
             v5 = (struct s_1456e9f70_33 *)a1->f0x2a8_64;
             v6 = VCALL(v5, 1)(v5);
-            ((struct class_1463c9130 *)(v4))->ctor(a1->f0x2a8_64, v6, &local_2c, v3);
+            ((struct class_1463c9130 *)(v4))->ctor(((struct s_1400016d0_33 *)(a1->f0x2a8_64)), ((void *)(v6)), &local_2c, v3);
         }
-        sub_14020d670(a1, v4, 0);
+        sub_14020d670(((struct class_1463ca1c0 *)(a1)), ((struct class_1463ca1c0 *)(v4)), 0);
         a1->f0x2d2_8 = a1->f0x2d2_8 | 4;
-        sub_14106b6a0((void *)a1 + 680, 0);
+        sub_14106b6a0(((char *)((void *)a1)) + 680, 0);
         a1->f0x29c_64 = 0;
     }
     return;

@@ -13,6 +13,8 @@
 #include "americas/src/sub_story/game/network/network_1456136d0.h"
 #include "americas/src/sub_story/game/network/network_145614340.h"
 #include "americas/src/sub_story/game/network/network_145614570.h"
+uint64_t std__basic_ios_char_struct_std_char_traits_char__dtor(FD_ANYARGS);
+uint64_t std__basic_iostream_char_struct_std_char_traits_char__dtor(FD_ANYARGS);
 
 void sub_1455ea1b0(struct s_1455f6360_0 *a1)
 {
@@ -34,13 +36,13 @@ void sub_1455ea1b0(struct s_1455f6360_0 *a1)
         *(uint64_u *)local_158 = 0;
         *(uint64_u *)&local_158[24] = 15;
         *(uint64_u *)&local_158[16] = 0;
-        v1 = (struct s_145614340_0 *)sub_145614340(local_138, 5, local_158);
-        sub_141b332b0((void *)v1 + 56, "XblInitialize");
-        v2 = *(ptr_u *)sub_1455eafc0(local_168);
+        v1 = (struct s_145614340_0 *)sub_145614340(((struct s_1455eaf20_0 *)(local_138)), 5, ((struct s_140a9ef80_0 *)(local_158)));
+        sub_141b332b0(((char *)((void *)v1)) + 56, ((void *)("XblInitialize")));
+        v2 = ((struct s_140095400_0 *)(*(ptr_u *)sub_1455eafc0(((struct s_1455ea1b0_32 *)(local_168)))));
         if (v2 != NULL) {
             sub_145614610(v2, v1);
         }
-        v3 = *(ptr_u *)&local_168[8];
+        v3 = ((struct s_140003fc0_36 *)(*(ptr_u *)&local_168[8]));
         if (v3 != NULL) {
             v4 = atomic_add32((uint64_t)&v3->f0x8_32, 0xffffffff);
             if (v4 == 1) {
@@ -59,7 +61,7 @@ void sub_1455ea1b0(struct s_1455f6360_0 *a1)
         std__basic_iostream_char_struct_std_char_traits_char__dtor(local_f0);
         std__basic_ios_char_struct_std_char_traits_char__dtor(local_78);
         if (*(uint64_u *)&local_138[32] >= 16) {
-            sub_145613720(*(uint64_u *)&local_138[8], 0);
+            ((uint64_t (*)(FD_ANYARGS))sub_145613720)(*(uint64_u *)&local_138[8], 0);
         }
     }
     return;

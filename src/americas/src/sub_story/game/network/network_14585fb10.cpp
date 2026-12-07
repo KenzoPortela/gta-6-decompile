@@ -39,7 +39,7 @@ int32_t class_1466857a0::vf47()
     v5 = (uint64_t)v3 << 3;
     v6 = 0;
     for (;;) {
-        v7 = *(ptr_u *)(v4 + v6);
+        v7 = ((struct s_14585fb10_32 *)(*(ptr_u *)(((char *)(v4)) + v6)));
         if (v7 == NULL) goto continue_14585fbdf;
         v8 = (struct s_14585fb10_33 *)v7->f0x8_64;
         v9 = v8->f0x10_64;

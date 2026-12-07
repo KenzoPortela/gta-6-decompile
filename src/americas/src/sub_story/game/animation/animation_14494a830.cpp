@@ -21,7 +21,7 @@ struct class_1466a1da0 *class_1466a1d70::vf1(uint16_t a2, float a3, float a4, ui
         v3->f0x1c_32 = v1;
         v3->f0x20_32 = v2;
         v3->f0x24_32 = as_u32(a3);
-        v3->vt = (void *)&g_1466a1da0;
+        v3->vt = ((struct class_1466a1da0_vtbl *)((void *)&g_1466a1da0));
     }
     return v3;
 }
@@ -32,7 +32,7 @@ struct class_1466a1d70 *class_1466a1d70::vf2()
     uint64_t v2;
 
     v1 = (struct class_1466a1d70 *)sub_144f97130(32);
-    v1->vt = (void *)&g_1466a1d70;
+    v1->vt = ((struct class_1466a1d70_vtbl *)((void *)&g_1466a1d70));
     v2 = this->f0xd_64;
     v1->f0x8_64 = this->f0x8_64;
     v1->f0xd_64 = v2;
@@ -42,7 +42,7 @@ struct class_1466a1d70 *class_1466a1d70::vf2()
 
 struct class_1466a1da0 *class_1466a1da0::deleting_dtor(uint32_t a2)
 {
-    this->vt = (void *)&g_1466a1da0;
+    this->vt = ((struct class_1466a1da0_vtbl *)((void *)&g_1466a1da0));
     if (a2 != 0) {
         sub_1404c30c0(this, 40);
     }

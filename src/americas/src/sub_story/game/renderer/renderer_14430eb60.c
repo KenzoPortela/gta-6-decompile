@@ -35,7 +35,7 @@ void sub_14430eb60(uint64_t a1, struct s_14430eb60_1 *a2, struct s_14430eb60_2 *
     local_50 = 0;
     if ((uint8_t)sub_14027f120(v3, 0x37a207061, &local_50) == 0) {
         local_54 = 0;
-        v4 = sub_140140130(v3, 0x3f5786543, &local_54,   &v5);
+        v4 = ((int32_t (*)(FD_ANYARGS))sub_140140130)(v3, 0x3f5786543, &local_54,   &v5);
         if ((uint8_t)v4 == 0) {
             v6 = 0;
         } else {

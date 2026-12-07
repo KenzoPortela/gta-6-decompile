@@ -15,7 +15,7 @@ void class_14647d050::dtor()
     void *v4;
     struct s_1436493c0_0 *v5;
 
-    this->vt = (void *)&g_14647d050;
+    this->vt = ((struct class_14647d050_vtbl *)((void *)&g_14647d050));
     v1 = this->f0x38_16;
     if (v1 != 0) {
         v2 = 0;
@@ -33,7 +33,7 @@ void class_14647d050::dtor()
     v5 = (struct s_1436493c0_0 *)this->f0x40_64;
     if (v5 != NULL) {
         sub_1436493c0(v5);
-        sub_144d9c130(v5, 88);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v5, 88);
     }
     if (this->f0x3a_16 != 0) {
         v6 = this->f0x30_64;

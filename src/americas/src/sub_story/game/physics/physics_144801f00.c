@@ -51,7 +51,7 @@ void sub_144801f00(struct s_144801f00_0 *a1, struct s_144801f00_1 *a2)
             v16 = *(ptr_u *)(v9->f0x2f8_64 + 8);
             v3 = (uint32_t)v3 + *(uint16_u *)(v10 + 8);
             local_58 = v3;
-            sub_1413acea0(v14, v16, v15, v13, v11, 0,   &v17);
+            ((void (*)(FD_ANYARGS))sub_1413acea0)(v14, v16, v15, v13, v11, 0,   &v17);
             v18 = *(uint32_u *)v13;
             v19 = *(uint32_u *)(v10 + 308);
             v20 = *(uint32_u *)(v10 + 312);

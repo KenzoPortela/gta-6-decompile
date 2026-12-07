@@ -860,7 +860,7 @@ void sub_14515ab60(struct s_14515ab60_0 *a1)
     if (v4 != (uint64_t)class_14663bde0__vf12) {
         ((fn_t)v4)(v3, a1, class_14663bde0__vf12); return;
     }
-    class_14663bde0__vf12((struct class_14663bde0 *)__noarg, a1, 176); return;
+    ((void (*)(FD_ANYARGS))class_14663bde0__vf12)((struct class_14663bde0 *)__noarg, a1, 176); return;
 }
 
 void class_14663bde0__vf12(uint64_t a1, uint64_t a2)

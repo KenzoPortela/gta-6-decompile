@@ -98,7 +98,7 @@ void sub_145449770(struct class_1465ad3a0 *a1, struct s_145449770_1 *a2, uint8_t
             v24 = v_fsub32x4(*(uint128_t *)local_f8, v4);
             v25 = v_fmul32x4(v24, v24);
             v16 = f32_max_x86(v16, as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v25, v25, 0, 2, 4, 6), v_shuffle32x4(v25, v25, 1, 3, 5, 7))));
-            sub_14541a640(v22, 0,   &v26);
+            ((struct s_14541a640_16 * (*)(FD_ANYARGS))sub_14541a640)(v22, 0,   &v26);
             v17 = f32_max_x86(v17, as_f32((uint32_t)v26));
         } else {
             v15 = 1;

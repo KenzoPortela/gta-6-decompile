@@ -6,5 +6,5 @@
 
 void class_146537530::sub_143c54a90(void *a2)
 {
-    sub_141406360((void *)this + 8, a2 + 8); return;
+    sub_141406360(((struct s_141406360_0 *)(((char *)((void *)this)) + 8)), ((struct s_141406360_1 *)(((char *)(a2)) + 8))); return;
 }

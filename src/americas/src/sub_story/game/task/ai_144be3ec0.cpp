@@ -22,7 +22,7 @@ void sub_144be3ec0(struct s_144be3ec0_0 *a1)
     if ((uint8_t)sub_144e23920(a1->f0x9c_32) == 0) {
         return;
     }
-    sub_14088b860(a1,   &v1);
+    ((void (*)(FD_ANYARGS))sub_14088b860)(a1,   &v1);
     sub_14191d9b0(a1, v1, 0);
     v2 = a1->f0x9c_32;
     if ((uint8_t)sub_144e23920(v2) != 0) {

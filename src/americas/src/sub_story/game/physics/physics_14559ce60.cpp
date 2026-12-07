@@ -17,7 +17,7 @@ int8_t class_146643020::vf4()
     float v9;
 
     v1 = (struct s_14559ce60_32 *)sub_144fd3950();
-    v2 = (struct s_14559ce60_33 *)sub_14036b6c0(v1->f0xa0_64);
+    v2 = (struct s_14559ce60_33 *)sub_14036b6c0(((void *)(v1->f0xa0_64)));
     v3 = v2->f0x4_32;
     if (v3 == 0) {
         return 0;
@@ -27,7 +27,7 @@ int8_t class_146643020::vf4()
     v6 = 0;
     v7 = 0;
     do {
-        v8 = *(ptr_u *)(v4 + v6);
+        v8 = ((struct s_14559ce60_34 *)(*(ptr_u *)(((char *)(v4)) + v6)));
         if (v8 == NULL || v8->f0x40_32 != 4) goto continue_b4;
         v9 = *(float_u *)(*(uint64_u *)(v1->f0x8_64 + 488) + v7) - this->f0x10_f32;
         if (1e-6f > f32_max_x86(as_f32((uint32_t)((uint128_t)as_u32(v9) ^ u128(0x8000000080000000, 0x8000000080000000))), v9)) {

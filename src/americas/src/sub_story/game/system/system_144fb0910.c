@@ -128,7 +128,7 @@ void sub_144fb0ad0(void *a1, uint64_t a2, struct s_144fb0ad0_2 *a3, uint8_t a4)
             __unknown("unlifted monitorx",   v1,   0,   0);
             v13 = *(uint64_u *)v1;
             if (v13 == -1) {
-                sub_142474870(0);
+                ((void (*)(FD_ANYARGS))sub_142474870)(0);
                 if (v2 == 0) {
                     v14 = 0xffffffffffffffff;
                     v15 = ((fn_t)v3)(v14, a2);
@@ -148,7 +148,7 @@ void sub_144fb0ad0(void *a1, uint64_t a2, struct s_144fb0ad0_2 *a3, uint8_t a4)
             __unknown("unlifted mwaitx",   0,   2,   v12);
             v17 = *(uint64_u *)v1;
             if (v17 == -1) {
-                sub_142474870(2);
+                ((void (*)(FD_ANYARGS))sub_142474870)(2);
                 if (v2 == 0) {
                     v18 = 0xffffffffffffffff;
                     v19 = ((fn_t)v3)(v18, a2);
@@ -201,7 +201,7 @@ void sub_144fb0ad0(void *a1, uint64_t a2, struct s_144fb0ad0_2 *a3, uint8_t a4)
         __unknown("unlifted monitorx",   v1,   0,   0);
         v29 = *(uint64_u *)v1;
         if (v29 == -1) {
-            sub_142474870(0);
+            ((void (*)(FD_ANYARGS))sub_142474870)(0);
             if (v2 == 0) {
                 v30 = 0xffffffffffffffff;
                 v31 = ((fn_t)v3)(v30, a2);
@@ -220,7 +220,7 @@ void sub_144fb0ad0(void *a1, uint64_t a2, struct s_144fb0ad0_2 *a3, uint8_t a4)
         __unknown("unlifted mwaitx",   0,   2,   v28);
         v33 = *(uint64_u *)v1;
         if (v33 == -1) {
-            sub_142474870(2);
+            ((void (*)(FD_ANYARGS))sub_142474870)(2);
             if (v2 == 0) {
                 v34 = 0xffffffffffffffff;
                 v35 = ((fn_t)v3)(v34, a2);

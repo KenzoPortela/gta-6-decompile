@@ -11,7 +11,7 @@ void class_1465c5ed0::vf1(struct s_14004dc20_0 *a2)
 {
     struct s_142da3030_0 *v1;
 
-    v1 = (struct s_142da3030_0 *)sub_144313760(sub_144e6ea00(a2, 0));
+    v1 = (struct s_142da3030_0 *)sub_144313760(((struct s_1400016d0_33 *)(sub_144e6ea00(a2, 0))));
     if (v1 == NULL) {
         return;
     }

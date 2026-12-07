@@ -19,7 +19,7 @@ void class_146703110::vf13()
     if (v1 == NULL) {
         return;
     }
-    sub_145227d00(v1 + 80, &local_10);
+    sub_145227d00(((struct s_1403805c0_0 *)(((char *)(v1)) + 80)), &local_10);
     v2 = (struct s_144c7a390_32 *)local_10;
     if (v2 != NULL) {
         if (((uint32_t (*)(FD_ANYARGS))VCALL(v2, 6))(v2)   == 2) {

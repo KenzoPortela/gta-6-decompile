@@ -25,7 +25,7 @@ uint64_t sub_1453fbe20(struct s_1453fbe20_0 *a1)
     a1->f0x130_16 = 0;
     v1 = a1->f0x90_64;
     if (v1 != 0) {
-        sub_144d9c130(v1, 132);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 132);
     }
     a1->f0x90_64 = 0;
     v2 = (struct s_1453fbe20_32 *)a1->f0x80_64;

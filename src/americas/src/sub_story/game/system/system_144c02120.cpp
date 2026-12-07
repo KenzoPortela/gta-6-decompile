@@ -53,7 +53,7 @@ int8_t sub_144c02200(struct s_144c02200_0 *a1)
             v1 = local_10;
         }
     }
-    v5 = sub_144c02120(v1 + 8);
+    v5 = sub_144c02120(((struct s_140007210_32 *)(v1 + 8)));
     *(uint64_u *)a1->f0x8_64 = (uint8_t)v5;
     return v5;
 }

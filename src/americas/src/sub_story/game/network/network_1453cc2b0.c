@@ -61,7 +61,7 @@ void sub_1453cc2b0(struct s_1453cc2b0_0 *a1, void *a2)
         }
         sub_1453cc6e0(a1, (uint32_t)v1, 1, v5);
         v6 = (struct s_1453cc2b0_32 *)a1->f0x8_64;
-        if ((uint8_t)sub_1452933e0(v6, 0, 1)   != 0) {
+        if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_1452933e0)(v6, 0, 1)   != 0) {
             sub_1407a0210(v6, &local_70, (uint32_t)v1, 3);
             sub_1453cc6e0(a1, (uint32_t)v1, 3, sub_1402e7220(*(uint32_u *)local_98, local_70));
         } else if (v6 != NULL) {
@@ -85,7 +85,7 @@ void sub_1453cc2b0(struct s_1453cc2b0_0 *a1, void *a2)
                         do {
                             v14 = v13 >> 1;
                             v15 = (void *)v12 + ((v14 + (v13 & 0xfffffffffffffffe)) << 3);
-                            v16 = (uint8_t)sub_144e92110(v15, &local_70, 0);
+                            v16 = (uint8_t)((int8_t (*)(FD_ANYARGS))sub_144e92110)(v15, &local_70, 0);
                             v13 = v16 == 0 ? v14 : ~v14 + v13;
                             v12 = (struct s_1453cc2b0_33 *)(v16 != 0 ? (uint64_t)v15 + 24 : (uint64_t)v12);
                         } while ((int64_t)v13 > 0);

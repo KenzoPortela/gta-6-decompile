@@ -9,7 +9,7 @@ struct class_1465062c0 *class_1465062c0__vf0_off1(struct class_1465062c0 *a1, ui
 {
     ((struct class_1465062c0 *)(a1))->ctor();
     if (a2 != 0) {
-        sub_144d9c130(a1, 16);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(a1, 16);
     }
     return a1;
 }

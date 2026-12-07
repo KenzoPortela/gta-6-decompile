@@ -15,13 +15,13 @@ void *sub_143ef5b80(uint64_t a1)
     uint64_t v2;
     uint64_t local_20;
 
-    sub_1402a5ca0(&local_20, &g_149fee488);
+    sub_1402a5ca0(&local_20, ((struct s_1400bd5f0_0 *)(&g_149fee488)));
     v1 = (void *)local_20;
     if (v1 == NULL) {
-        ((struct class_14655e138 *)((struct class_14655e138 *)8))->ctor(a1);
+        ((struct class_14655e138 *)((struct class_14655e138 *)8))->ctor(((void *)(a1)));
     } else {
-        v2 = sub_145171ec0(v1);
-        ((struct class_14655e138 *)((struct class_14655e138 *)((uint64_t)v1 + 8)))->ctor(a1);
+        v2 = sub_145171ec0(((uint64_t)(v1)));
+        ((struct class_14655e138 *)((struct class_14655e138 *)((uint64_t)v1 + 8)))->ctor(((void *)(a1)));
         sub_145171ef0((uint32_t)v2);
     }
     return v1;
@@ -35,7 +35,7 @@ void *sub_143ef5be0(struct s_143ef5be0_0 *a1)
     uint64_t local_10;
 
     v1 = *(uint64_u *)&g_14abce178;
-    v2 = *(ptr_u *)a1->f0x0_64;
+    v2 = ((struct s_143ef5be0_32 *)(*(ptr_u *)a1->f0x0_64));
     local_10 = (uint64_t)v2;
     if (((v1 + 0x1fffff >= (uint64_t)v2) & (v1 <= (uint64_t)v2)) == 1) {
         v3 = *(uint64_u *)&g_14abce1e8;

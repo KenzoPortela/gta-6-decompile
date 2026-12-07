@@ -961,7 +961,7 @@ int32_t sub_144d90c10(struct s_144d90c10_0 *a1, void *a2, int32_t a3)
         v20 = v17 / 2;
         *(uint32_u *)v18 = v20;
         v19->f0x0_32 = v20 + 1;
-        sub_144d90860(*(uint64_u *)(a1->f0x250_64 + 48), v5, __noarg);
+        ((void (*)(FD_ANYARGS))sub_144d90860)(*(uint64_u *)(a1->f0x250_64 + 48), v5, __noarg);
         sub_144d90860(*(uint64_u *)(a1->f0x250_64 + 48), v4);
         v2 = v2 + 1;
         v3 = v3 + 2;

@@ -40,12 +40,12 @@ void sub_1442fe8d0(struct class_1465c8b40 *a1, void *a2)
             if (v1->f0x30_8 == 3) {
                 v2 = v1->f0x9c_32;
                 if ((uint8_t)sub_144dd11b0(v2) != 0) {
-                    if (sub_144de6230(v2) == (uint64_t)a2) {
+                    if (((uint64_t)(sub_144de6230(v2))) == (uint64_t)a2) {
                         if (*(int32_u *)&g_14ab767b8 > *(int32_u *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 4)) {
                             sub_1455db8cc(&g_14ab767b8);
                             if (*(uint32_u *)&g_14ab767b8 == -1) {
                                 *(uint64_u *)&g_14ab767a0 = 0;
-                                sub_1450e1440(&g_14ab767a8, 0);
+                                sub_1450e1440(((struct s_1408f7fa0_0 *)(&g_14ab767a8)), 0);
                                 sub_1455db934(&g_14ab767b8);
                             }
                         }
@@ -58,9 +58,9 @@ void sub_1442fe8d0(struct class_1465c8b40 *a1, void *a2)
                         *(uint8_t *)&local_60[28] = 0;
                         *(uint64_u *)&local_60[16] = 0xffffffff00000000;
                         *(uint32_u *)&local_60[56] = 0;
-                        sub_1451eda70(local_60);
+                        sub_1451eda70(((struct s_1403315c0_1 *)(local_60)));
                         if ((uint8_t)sub_14506d5a0(v1->f0x9c_32) != 0) {
-                            if ((uint8_t)sub_140332520(v1, local_60) != 0) {
+                            if ((uint8_t)sub_140332520(v1, ((struct s_1403315c0_1 *)(local_60))) != 0) {
                                 v4 = (struct class_14665a300 *)sub_1446310d0(1000, 0xffffffff, -1.0f, 0);
                                 v5 = (struct class_146714550 *)sub_140871a00();
                                 if (v5 == NULL) {
@@ -68,7 +68,7 @@ void sub_1442fe8d0(struct class_1465c8b40 *a1, void *a2)
                                     v5 = NULL;
                                 } else {
                                     ((struct class_146209880 *)((struct class_146209880 *)v5))->ctor();
-                                    v5->vt = (void *)&g_146714550;
+                                    v5->vt = ((struct class_146714550_vtbl *)((void *)&g_146714550));
                                     v5->f0x10_32 = 344;
                                     v5->f0xa0_16 = 0;
                                     v5->f0xa8_64 = (uint64_t)v4;

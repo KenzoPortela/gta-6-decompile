@@ -36,6 +36,6 @@ int32_t class_14669c990::vf1()
         v9 = v12;
     }
     this->f0x9a_8 = v8;
-    sub_140864100(this, 0x44bae2e9);
+    sub_140864100(((struct class_1462f1ef0 *)(this)), 0x44bae2e9);
     return v9;
 }

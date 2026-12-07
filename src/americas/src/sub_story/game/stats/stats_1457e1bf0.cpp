@@ -23,8 +23,8 @@ uint64_t class_1463b5390::vf137()
     v4 = (uint32_t)v2 << 3;
     v5 = 0;
     do {
-        v1 = *(ptr_u *)(v3 + v5);
-        if ((*(uint8_t *)((void *)v1 + 316) & 4) != 0) {
+        v1 = ((struct s_140de5aa0_34 *)(*(ptr_u *)(((char *)(v3)) + v5)));
+        if ((*(uint8_t *)(((char *)((void *)v1)) + 316) & 4) != 0) {
             v1 = (struct s_1457e1bf0_32 *)this->vt->vf32(this, 0);
         }
         v5 = v5 + 8;

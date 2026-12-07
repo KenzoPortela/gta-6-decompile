@@ -32,7 +32,7 @@ struct class_146568950 *class_146568950::deleting_dtor(uint32_t a2)
 {
     sub_14586f440(this);
     if (a2 != 0) {
-        sub_144d9c130(this, 88);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 88);
     }
     return this;
 }
@@ -41,10 +41,10 @@ void sub_144042420(void *a1)
 {
     struct s_14586f6c0_0 *v1;
 
-    v1 = *(ptr_u *)a1;
+    v1 = ((struct s_140ea8b20_0 *)(*(ptr_u *)a1));
     if (v1 != NULL) {
         sub_14586f6c0(v1);
-        sub_144d9c130(v1, 40);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 40);
     }
     *(uint64_u *)a1 = 0;
     return;
@@ -54,7 +54,7 @@ void sub_144042460(void)
 {
     struct s_14530d870_0 *v1;
 
-    v1 = *(ptr_u *)&g_1474e0000;
+    v1 = ((struct class_146568900 *)(*(ptr_u *)&g_1474e0000));
     if (v1 == NULL) {
         return;
     }
@@ -63,7 +63,7 @@ void sub_144042460(void)
 
 void sub_144042480(struct s_144042480_0 *a1)
 {
-    sub_140aa6c30(a1->f0xc0_64, a1->f0xd0_32, 0); return;
+    sub_140aa6c30(((void *)(a1->f0xc0_64)), a1->f0xd0_32, 0); return;
 }
 
 void sub_1440424a0(struct s_1440423a0_0 *a1)
@@ -84,5 +84,5 @@ int32_t sub_1440424b0(void)
     v1 = (struct s_140ea8f70_0 *)sub_144f97130(40);
     sub_1416568b0(v1);
     *(ptr_u *)&g_1474e0030 = v1;
-    return sub_140ea8f70(v1, "init");
+    return sub_140ea8f70(v1, ((void *)("init")));
 }

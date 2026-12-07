@@ -7,7 +7,7 @@ void sub_143eaf9d0(void *a1, void *a2)
 {
     uint64_t v1;
 
-    sub_144fc2180(20, a2,   &v1);
+    ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(20, a2,   &v1);
     *(uint32_u *)a1 = v1;
     return;
 }

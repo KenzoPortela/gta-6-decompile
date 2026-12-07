@@ -37,13 +37,13 @@ int8_t class_14667b440::vf16(struct class_14667b360 *a2, struct s_1400f9050_37 *
     v19 = v_shuffle32x4(v15, v18, 0, 5, 2, 3);
     v20 = (uint8_t)movemask32x4(v_fcmp_ole32x4(v_fadd32x4(v12, u128(0xb727c5acb727c5ac, 0xb727c5acb727c5ac)), v19) & v_fcmp_ole32x4(v19, v_fadd32x4(v12, u128(0x3727c5ac3727c5ac, 0x3727c5ac3727c5ac)))) & 3;
     if (v20 != 3) {
-        v21 = v_fmul32x4(v13, *(uint128_u *)((void *)a2 + 64));
+        v21 = v_fmul32x4(v13, *(uint128_u *)(((char *)((void *)a2)) + 64));
         local_58 = v21;
         this->vt->vf4(this, v21, &local_58);
         local_68 = v17;
         local_78 = v_shuffle32x4(v18, v18, 1, 1, 5, 5);
         sub_1447cdae0(this, &local_68, &local_78);
-        local_88 = v_fmul32x4(*(uint128_t *)((void *)a2 + 80), *(uint128_u *)a3);
+        local_88 = v_fmul32x4(*(uint128_t *)(((char *)((void *)a2)) + 80), *(uint128_u *)a3);
         sub_144ee47b0(this, &local_88);
     }
     return v20 != 3;

@@ -222,8 +222,8 @@ L_b7:
     if (0.01f > v65 && v66 >= 0.01f) {
         v68 = (void *)(v5 + 8144);
         sub_140a00d80(v68, 0);
-        sub_140a00ca0(v68, 0);
-        sub_140bd3520(v68, 0);
+        ((void (*)(FD_ANYARGS))sub_140a00ca0)(v68, 0);
+        ((void (*)(FD_ANYARGS))sub_140bd3520)(v68, 0);
     }
     v63 = sub_145478290(a1);
     return (v63 & 0xffffffffffffff00) | (((uint8_t)v63 ^ 1) & v19);

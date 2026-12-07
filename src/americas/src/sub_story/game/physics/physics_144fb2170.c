@@ -85,13 +85,13 @@ uint64_t sub_144fb2290(struct s_144fb2290_0 *a1)
     case 4: case 5: case 11: case 13: case 14: case 19:
         break;
     case 7:
-        return sub_144ff22e0(a1->f0x10_64, 4);
+        return ((void (*)(FD_ANYARGS))sub_144ff22e0)(a1->f0x10_64, 4);
     case 8:
         v11 = (struct s_144fb2290_32 *)a1->f0x10_64;
         v12 = atomic_add32((uint64_t)&v11->f0x18_32, 1);
         return   (uint64_t)v11;
     case 9:
-        return sub_144e4e0f0(*(uint64_u *)(*(uint64_u *)(a1->f0x28_64 + 48) + 16), 4);
+        return ((void (*)(FD_ANYARGS))sub_144e4e0f0)(*(uint64_u *)(*(uint64_u *)(a1->f0x28_64 + 48) + 16), 4);
     case 12: case 18:
         return   (uint64_t)v2;
     default:

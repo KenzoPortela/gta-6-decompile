@@ -36,7 +36,7 @@ void class_146545240__vf10(struct class_146545240 *self)
         v1 = (void *)*(uint64_t __seg_gs *)0x58;
         v2 = *(uint64_u *)v1 + 5003;
         v3 = *(uint8_t *)v2;
-        if (*(uint8_t *)(*(uint64_u *)(v1 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+        if (*(uint8_t *)(*(uint64_u *)(((char *)(v1)) + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
             sub_1455db994();
         }
     } else {
@@ -58,10 +58,10 @@ void class_146545240__vf10(struct class_146545240 *self)
     self->f0x224_64 = (uint128_t)self->f0x224_64 & v7;
     v8 = sub_144e98ab0(v5);
     if (self->f0x261_8 != (uint8_t)(v8 != 0)) {
-        sub_141a44210(self);
+        sub_141a44210(((struct class_14653e240 *)(self)));
     }
     ((struct class_146535450 *)((struct class_146535450 *)self))->vf10();
-    v9 = *(ptr_u *)(v6 + 56);
+    v9 = ((struct s_14002d130_34 *)(*(ptr_u *)(v6 + 56)));
     if (v9 == NULL) {
         v10 = 0;
     } else {

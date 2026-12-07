@@ -14,7 +14,7 @@ uint64_t class_1465a4820::vf1(uint32_t a2)
         v2 = (void *)(uint64_t)v1;
     } else {
         v3 = (uint64_t)v1 << 5;
-        v2 = (void *)memset((void *)this + v3 + 64, 0, ((uint64_t)a2 << 5) - v3);
+        v2 = (void *)memset(((char *)((void *)this)) + v3 + 64, 0, ((uint64_t)a2 << 5) - v3);
     }
     this->f0x34_32 = a2;
     return (uint64_t)v2;

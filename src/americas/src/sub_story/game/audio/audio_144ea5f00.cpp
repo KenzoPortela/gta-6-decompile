@@ -15,7 +15,7 @@ int32_t class_1461d96f0::vf9()
         v1 = 7;
     } else {
         this->vf8(local_18);
-        sub_144ea5f40(local_18,   &v2);
+        ((uint64_t (*)(FD_ANYARGS))sub_144ea5f40)(local_18,   &v2);
         v1 = (uint32_t)!(as_f32((uint32_t)v2) >= 400.0f) + 1;
     }
     return v1;

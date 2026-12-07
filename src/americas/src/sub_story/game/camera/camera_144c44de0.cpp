@@ -20,7 +20,7 @@ int32_t class_1467081e0::vf7()
         sub_145100c00(v1, &local_28);
         v2 = (void *)local_28;
         if (((uint32_t (*)(FD_ANYARGS))VCALL(v2, 6))(v2, &local_28)   == 133) {
-            sub_145100b00(this,   &v3);
+            ((uint64_t (*)(FD_ANYARGS))sub_145100b00)(this,   &v3);
             if (1e-5f > as_f32((uint32_t)v3)) {
                 v4 = 8;
                 v5 = v4 | this->f0x90_32 | 0x40000;

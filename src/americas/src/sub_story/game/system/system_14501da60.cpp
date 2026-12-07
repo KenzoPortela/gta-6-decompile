@@ -27,7 +27,7 @@ uint64_t class_1465a7060::vf2()
     if ((this->f0x154_8 & 1) == 0) {
         return v2;
     }
-    sub_140004b40(&g_1499aa6f0);
+    sub_140004b40(((struct s_140004b40_0 *)(&g_1499aa6f0)));
     this->f0x154_8 = this->f0x154_8 & 0xfe;
     v3 = 0xffff;
     v4 = *(uint16_u *)&g_1499aa6e0;
@@ -37,8 +37,8 @@ uint64_t class_1465a7060::vf2()
         v7 = -v5;
         v8 = (void *)(v6 + 8);
         while (v7 != 0) {
-            v9 = v8 - 8;
-            if (*(uint64_u *)(v8 - 16) == v1) {
+            v9 = ((char *)(v8)) - 8;
+            if (*(uint64_u *)(((char *)(v8)) - 16) == v1) {
                 v3 = ~(((uint32_t)v6 - (uint32_t)(uint64_t)v9) >> 3) + v4;
                 break;
             }
@@ -65,5 +65,5 @@ uint64_t class_1465a7060::vf2()
         } while (v17 != v19);
     }
     *(uint16_u *)&g_1499aa6e0 = v10;
-    return sub_144d9dab0(&g_1499aa6f0);
+    return ((uint64_t)(sub_144d9dab0(((struct s_140004b40_0 *)(&g_1499aa6f0)))));
 }

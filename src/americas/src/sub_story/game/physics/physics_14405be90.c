@@ -61,7 +61,7 @@ void sub_14405be90(struct s_14080e5f0_0 *a1, struct s_14405be90_1 *a2)
             sub_1453eb490(a1, v5, sub_14405c640(v3), 1);
             break;
         case 2:
-            sub_14405c700(v3,   &v8);
+            ((void (*)(FD_ANYARGS))sub_14405c700)(v3,   &v8);
             sub_14080e5f0(a1, v5, v8, 1);
             break;
         case 3:
@@ -112,7 +112,7 @@ int16_t sub_14405c000(struct s_14405c000_0 *a1, struct s_145b3b550_1 *a2)
             v9 = *(uint64_u *)v6;
             v10 = *(ptr_u *)(v6 + 8);
             v11 = (void *)(v9 == 0 ? (uint64_t)"value" : v9);
-            v12 = (struct s_14405c000_34 *)sub_144f97130(104, 220);
+            v12 = (struct s_14405c000_34 *)((uint64_t (*)(FD_ANYARGS))sub_144f97130)(104, 220);
             if (v12 == NULL) {
                 sub_14405c3f0(0, v10);
                 __trap("bp");
@@ -137,7 +137,7 @@ int16_t sub_14405c000(struct s_14405c000_0 *a1, struct s_145b3b550_1 *a2)
             v13 = *(uint64_u *)v6;
             v14 = *(uint64_u *)(v6 + 8);
             v15 = (void *)(v13 == 0 ? (uint64_t)"value" : v13);
-            v12 = (struct s_14405c000_34 *)sub_144f97130(104, 220);
+            v12 = (struct s_14405c000_34 *)((uint64_t (*)(FD_ANYARGS))sub_144f97130)(104, 220);
             if (v12 != NULL) {
                 v12->f0x19_8 = 0;
                 *(uint128_u *)v12 = 0;
@@ -160,7 +160,7 @@ int16_t sub_14405c000(struct s_14405c000_0 *a1, struct s_145b3b550_1 *a2)
             v16 = *(uint64_u *)(v6 + 8);
             v17 = *(uint64_u *)v6;
             v18 = (void *)(v17 == 0 ? (uint64_t)"value" : v17);
-            v12 = (struct s_14405c000_34 *)sub_144f97130(104, 220);
+            v12 = (struct s_14405c000_34 *)((uint64_t (*)(FD_ANYARGS))sub_144f97130)(104, 220);
             if (v12 != NULL) {
                 v12->f0x19_8 = 0;
                 *(uint128_u *)v12 = 0;
@@ -183,7 +183,7 @@ int16_t sub_14405c000(struct s_14405c000_0 *a1, struct s_145b3b550_1 *a2)
             v19 = *(uint64_u *)v6;
             v20 = ((uint64_t)a2 & 0xffffffffffffff00) | *(uint8_t *)(v6 + 8);
             v21 = (void *)(v19 == 0 ? (uint64_t)"value" : v19);
-            v12 = (struct s_14405c000_34 *)sub_144f97130(104, 220);
+            v12 = (struct s_14405c000_34 *)((uint64_t (*)(FD_ANYARGS))sub_144f97130)(104, 220);
             if (v12 != NULL) {
                 v12->f0x19_8 = 0;
                 *(uint128_u *)v12 = 0;

@@ -130,9 +130,9 @@ __regs_t sub_14526e8b0(uint64_t a1, struct s_14526e8b0_1 *a2)
             v31 = *(uint32_u *)&local_c4[4];
             sub_14017c310(v27, 0xb2d6b956, &local_ac, 0x8000);
             if (local_bc != 0) {
-                sub_1404b8950(v27, 0x2d7f178b, &local_bc, 0x8000,   &v19,   &v32);
+                ((uint64_t (*)(FD_ANYARGS))sub_1404b8950)(v27, 0x2d7f178b, &local_bc, 0x8000,   &v19,   &v32);
             } else {
-                sub_1400b25e0(v27, 0x2d7f178b,   &v19,   &v32);
+                ((uint64_t (*)(FD_ANYARGS))sub_1400b25e0)(v27, 0x2d7f178b,   &v19,   &v32);
             }
             v33 = (void *)(v25 + 8144);
             sub_140437dc0(v33);

@@ -144,10 +144,10 @@ void sub_145599930(void *a1, uint64_t a2, void *a3)
                         if (v29 != (uint64_t)class_14651c380__vf93) {
                             v30 = (struct s_145599930_36 *)((fn_t)v29)(v5, class_14651c380__vf93);
                         } else {
-                            v30 = (struct s_145599930_36 *)class_14651c380__vf93((struct class_14651c380 *)v5, 32);
+                            v30 = (struct s_145599930_36 *)((void * (*)(FD_ANYARGS))class_14651c380__vf93)((struct class_14651c380 *)v5, 32);
                         }
                     } else {
-                        v30 = (struct s_145599930_36 *)class_146535930__vf93((struct class_146535930 *)v5, 144);
+                        v30 = (struct s_145599930_36 *)((void * (*)(FD_ANYARGS))class_146535930__vf93)((struct class_146535930 *)v5, 144);
                     }
                     if (v30 != NULL) {
                         if (*(uint64_u *)(a3 + ((uint64_t)v30->f0x10_16 << 3)) == 0) {

@@ -24,7 +24,7 @@ void *sub_145228fb0(struct s_145228fb0_0 *a1)
     if (v1 != NULL) {
         return v1;
     }
-    v2 = *(ptr_u *)&g_14ab6cae0;
+    v2 = ((struct class_146628a10 *)(*(ptr_u *)&g_14ab6cae0));
     v3 = v2->f0x20_64;
     for (;;) {
         if ((uint32_t)v3 == 0x1fffe) break;
@@ -38,7 +38,7 @@ void *sub_145228fb0(struct s_145228fb0_0 *a1)
             *(uint32_u *)v9 = *(uint32_u *)v9 | v2->f0x30_32;
             v10 = (void *)v2->f0x0_64;
             if (v10 == NULL) break;
-            v1 = v10 + v2->f0x8_32 * (uint32_t)v3;
+            v1 = ((char *)(v10)) + v2->f0x8_32 * (uint32_t)v3;
             if (v2->f0x18_64 != 0) {
                 sub_14004c030(v2, v1);
             }
@@ -59,7 +59,7 @@ void *sub_145228fb0(struct s_145228fb0_0 *a1)
                 v14 = (struct class_14633d7c0 *)sub_144f97130(24);
                 if (v14 != NULL) {
                     v14->f0x8_64 = 0x100000001;
-                    v14->vt = (void *)&g_14633d7c0;
+                    v14->vt = ((struct class_14633d7c0_vtbl *)((void *)&g_14633d7c0));
                     v14->f0x10_64 = (uint64_t)v1;
                     a1->f0xa18_64 = (uint64_t)v14;
                     return v1;

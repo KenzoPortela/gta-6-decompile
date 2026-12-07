@@ -65,7 +65,7 @@ struct class_1465ba360 *class_1465ba360::deleting_dtor(uint32_t a2)
     uint64_t v5, v7, v9;
     bool v10;
 
-    this->vt = (void *)&g_1465ba360;
+    this->vt = ((struct class_1465ba360_vtbl *)((void *)&g_1465ba360));
     ((struct class_1466415c0 *)((struct class_1466415c0 *)((uint64_t)this + 576)))->dtor();
     ((struct class_146641580 *)((struct class_146641580 *)((uint64_t)this + 496)))->dtor();
     ((struct class_146641580 *)((struct class_146641580 *)((uint64_t)this + 416)))->dtor();
@@ -81,7 +81,7 @@ struct class_1465ba360 *class_1465ba360::deleting_dtor(uint32_t a2)
     if (a2 == 0) {
         return this;
     }
-    v1 = *(ptr_u *)&g_149e38458;
+    v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_149e38458));
     v2 = ((uint64_t)this - v1->f0x0_64) / v1->f0x8_32;
     v3 = (*(uint32_u *)(v1->f0x28_64 + ((uint64_t)v2 << 2)) & 0xfffe0000) | v2;
     v4 = v3 < 0xfffe0000 ? v3 + 0x20000 : (v2 & 0x1ffff) | 0x20000;
@@ -125,7 +125,7 @@ void class_1465beff0::vf9()
     sub_144251ba0(this);
     if (this->f0x58_64 == 0) {
         this->f0x30_32 = 2;
-        sub_141484dd0(this); return;
+        sub_141484dd0(((struct s_140007f80_0 *)(this))); return;
     }
     return;
 }
@@ -153,9 +153,9 @@ void sub_144251ba0(struct class_1465beff0 *a1)
         a1->f0x30_32 = 1;
         return;
     }
-    if (*(uint8_t *)(sub_145073c10() + 3112) == 1) {
+    if (*(uint8_t *)(((char *)(sub_145073c10())) + 3112) == 1) {
         if (*(uint32_u *)(a1->f0x48_64 + 12) == 1) {
-            if (*(uint8_t *)(sub_145073c10() + 3054) != 0) {
+            if (*(uint8_t *)(((char *)(sub_145073c10())) + 3054) != 0) {
                 return;
             }
         }
@@ -170,11 +170,11 @@ void sub_144251ba0(struct class_1465beff0 *a1)
             if ((v3 & 4) != 0) {
                 v1 = (rbp & 0xffffffffffffff00) | v3;
             } else {
-                v4 = (void *)((struct class_1466c7160 *)(a1))->sub_144230730((void *)a1 + 336);
+                v4 = (void *)((struct class_1466c7160 *)(a1))->sub_144230730(((char *)((void *)a1)) + 336);
                 v5 = (struct s_144251ba0_34 *)a1->f0x58_64;
-                v6 = (void *)a1 + 128;
-                sub_140bd14b0(v5->f0x1dc_32, v5->f0x1e0_64, 88, v6, v4);
-                v7 = sub_145014060(a1->f0x58_64 + 472, 88, v6);
+                v6 = ((char *)((void *)a1)) + 128;
+                sub_140bd14b0(v5->f0x1dc_32, ((void *)(v5->f0x1e0_64)), 88, v6, ((uint64_t)(v4)));
+                v7 = sub_145014060(((struct s_1400095e0_32 *)(a1->f0x58_64 + 472)), 88, v6);
                 v8 = (a1->f0x300_8 & 0xfb) | ((uint8_t)v7 << 2);
                 a1->f0x300_8 = v8;
                 v2 = a1->f0x2fc_f32;
@@ -199,7 +199,7 @@ void sub_144251ba0(struct class_1465beff0 *a1)
     v16 = v15;
     v17 = ((int8_t)v1 < 0) | (v14 == 0);
     a1->f0x300_8 = v15;
-    v18 = (struct s_144251ba0_38 *)sub_144f96b80(__noarg);
+    v18 = (struct s_144251ba0_38 *)((void * (*)(FD_ANYARGS))sub_144f96b80)(__noarg);
     if ((v12 & 2) != 0) {
         v19 = ((int32_t)v10->f0x98_32 > -1) | (v18 == NULL);
         if (((v17 | v12) & 1) == 0) {
@@ -231,9 +231,9 @@ L_b19:
                 v16 = a1->f0x300_8;
                 goto L_b20;
             }
-            v22 = (struct s_144251ba0_40 *)sub_145162240(a1->f0x58_64 + 408);
-            v23 = sub_1442521f0(v18);
-            v24 = *(uint128_t *)((void *)v18 + 80);
+            v22 = (struct s_144251ba0_40 *)sub_145162240(((struct s_1405cb100_0 *)(a1->f0x58_64 + 408)));
+            v23 = sub_1442521f0(((struct s_1400016d0_33 *)(v18)));
+            v24 = *(uint128_t *)(((char *)((void *)v18)) + 80);
             v25 = v22->f0x14_f32;
             v26 = v22->f0x1ca4_f32;
             v27 = v_shuffle32x4(v_fmul32x4(v24, v24), 0, 0, 1, 2, 7);
@@ -261,7 +261,7 @@ L_b19:
             }
             v38 = insert128(v34, as_u32(as_f32((uint32_t)v34) + as_f32((uint32_t)sub_1452a1570(insert128(v37, as_u32(as_f32((uint32_t)v37) + as_f32((uint32_t)v23)), 0, 32)))), 0, 32);
         } else {
-            v39 = (struct s_144251ba0_39 *)sub_145162240(a1->f0x58_64 + 408);
+            v39 = (struct s_144251ba0_39 *)sub_145162240(((struct s_1405cb100_0 *)(a1->f0x58_64 + 408)));
             v40 = (struct s_144251ba0_34 *)a1->f0x58_64;
             v41 = v39->f0x1ca4_f32;
             v42 = VCALL(v40, 4)(v40);
@@ -291,9 +291,9 @@ L_b19:
 L_b20:
     v51 = ((uint8_t)v1 >> 4) & v13;
     if ((v16 & 8) != 0) {
-        sub_14422eb50(a1, (void *)a1 + 416);
+        ((uint64_t (*)(FD_ANYARGS))sub_14422eb50)(a1, ((char *)((void *)a1)) + 416);
         v52 = (struct s_144251ba0_34 *)a1->f0x58_64;
-        sub_14548f140(v52->f0x1dc_32, v52->f0x1e0_64, 75, (void *)a1 + 160);
+        sub_14548f140(v52->f0x1dc_32, ((void *)(v52->f0x1e0_64)), 75, ((char *)((void *)a1)) + 160);
         a1->f0x300_8 = a1->f0x300_8 & 0xf7;
     }
     if (v51 != 0) {
@@ -301,9 +301,9 @@ L_b20:
         *(uint16_u *)v53 = *(uint16_u *)v53 | 0x48;
     }
     sub_144252340(a1);
-    sub_14422eb50(a1, (void *)a1 + 496);
+    ((uint64_t (*)(FD_ANYARGS))sub_14422eb50)(a1, ((char *)((void *)a1)) + 496);
     v54 = (struct s_144251ba0_34 *)a1->f0x58_64;
-    sub_14548f140(v54->f0x1dc_32, v54->f0x1e0_64, 98, (void *)a1 + 256);
+    sub_14548f140(v54->f0x1dc_32, ((void *)(v54->f0x1e0_64)), 98, ((char *)((void *)a1)) + 256);
     a1->f0x30_32 = 1;
     return;
 L_b17:
@@ -323,25 +323,25 @@ void sub_1442520e0(struct class_1465beff0 *a1, uint8_t a2)
     if ((v1 & 6) == 0 || (a2 != 0 && (v1 & 1) != 0)) {
         return;
     }
-    sub_14422eb50(a1, (void *)a1 + 336);
+    ((uint64_t (*)(FD_ANYARGS))sub_14422eb50)(a1, ((char *)((void *)a1)) + 336);
     v2 = a1->f0x300_8;
     if ((v2 & 2) == 0) {
         v3 = v2;
     } else {
         v4 = (struct s_1442520e0_32 *)a1->f0x58_64;
-        sub_141484fb0(v4->f0x1dc_32, v4->f0x1e0_64, &local_18, 81);
+        sub_141484fb0(v4->f0x1dc_32, ((void *)(v4->f0x1e0_64)), &local_18, 81);
         v5 = (void *)local_18;
         if (v5 != NULL) {
-            VCALL(v5, 4)(v5, (void *)a1 + 96);
+            VCALL(v5, 4)(v5, ((char *)((void *)a1)) + 96);
         }
         v3 = a1->f0x300_8;
     }
     if ((v3 & 4) != 0) {
         v6 = (struct s_1442520e0_32 *)a1->f0x58_64;
-        sub_141484fb0(v6->f0x1dc_32, v6->f0x1e0_64, &local_18, 88);
+        sub_141484fb0(v6->f0x1dc_32, ((void *)(v6->f0x1e0_64)), &local_18, 88);
         v7 = (void *)local_18;
         if (v7 != NULL) {
-            VCALL(v7, 4)(v7, (void *)a1 + 128);
+            VCALL(v7, 4)(v7, ((char *)((void *)a1)) + 128);
         }
         v3 = a1->f0x300_8;
     }
@@ -405,9 +405,9 @@ void sub_144252340(struct class_1465beff0 *a1)
     struct s_144252340_32 *v1;
 
     if ((a1->f0x300_8 & 0x10) != 0) {
-        sub_14422eb50(a1, (void *)a1 + 576);
+        ((uint64_t (*)(FD_ANYARGS))sub_14422eb50)(a1, ((char *)((void *)a1)) + 576);
         v1 = (struct s_144252340_32 *)a1->f0x58_64;
-        sub_14548f140(v1->f0x1dc_32, v1->f0x1e0_64, 77, (void *)a1 + 192);
+        sub_14548f140(v1->f0x1dc_32, ((void *)(v1->f0x1e0_64)), 77, ((char *)((void *)a1)) + 192);
         a1->f0x300_8 = a1->f0x300_8 & 0xef;
     }
     return;
@@ -419,9 +419,9 @@ void sub_144252390(struct class_1465beff0 *a1)
     struct s_144252390_32 *v2;
 
     if ((a1->f0x300_8 & 8) == 0) {
-        v1 = (void *)((struct class_1466c7160 *)(a1))->sub_144230730((void *)a1 + 416);
+        v1 = (void *)((struct class_1466c7160 *)(a1))->sub_144230730(((char *)((void *)a1)) + 416);
         v2 = (struct s_144252390_32 *)a1->f0x58_64;
-        sub_140bd14b0(v2->f0x1dc_32, v2->f0x1e0_64, 75, (void *)a1 + 160, v1);
+        sub_140bd14b0(v2->f0x1dc_32, ((void *)(v2->f0x1e0_64)), 75, ((char *)((void *)a1)) + 160, ((uint64_t)(v1)));
         a1->f0x300_8 = a1->f0x300_8 | 8;
     }
     return;
@@ -480,7 +480,7 @@ void class_1465beff0::sub_1442523f0()
                 }
             }
         }
-        v9 = sub_145162240(this->f0x58_64 + 408) + 2672;
+        v9 = ((uint64_t)(((char *)(sub_145162240(((struct s_1405cb100_0 *)(this->f0x58_64 + 408))))) + 2672));
         this->f0x2ec_f32 = this->f0x2ec_f32 + *(float_u *)v9;
         v10 = this->f0x300_8;
         v11 = (rbx & 0xffffffffffffff00) | v10;
@@ -528,7 +528,7 @@ void class_1465beff0::sub_1442523f0()
             }
             v23 = (struct s_1442523f0_34 *)216;
         L_b21:
-            *(uint32_u *)((void *)this + (uint64_t)v23) = v20;
+            *(uint32_u *)(((char *)((void *)this)) + (uint64_t)v23) = v20;
             v11 = v16;
         }
         v28 = this->f0x301_8;
@@ -537,10 +537,10 @@ void class_1465beff0::sub_1442523f0()
                 sub_1442520e0(this, 1);
             } else if (((uint8_t)v11 & 4) != 0) {
                 v29 = (struct s_1442523f0_33 *)this->f0x58_64;
-                sub_141484fb0(v29->f0x1dc_32, v29->f0x1e0_64, local_98, 88);
+                sub_141484fb0(v29->f0x1dc_32, ((void *)(v29->f0x1e0_64)), local_98, 88);
                 v30 = *(ptr_u *)local_98;
                 if (v30 != NULL) {
-                    VCALL(v30, 4)(v30, (void *)this + 128);
+                    VCALL(v30, 4)(v30, ((char *)((void *)this)) + 128);
                 }
                 this->f0x300_8 = this->f0x300_8 & 0xfb;
             }
@@ -577,13 +577,13 @@ void class_1465beff0::sub_1442523f0()
             v42 = this->f0x301_8;
         }
         this->f0x301_8 = v42 & 0xfe;
-        if ((uint8_t)sub_145014060(this->f0x58_64 + 472, 88, (void *)this + 128) == 0) {
-            if ((uint8_t)sub_145014060(this->f0x58_64 + 472, 75, (void *)this + 160) == 0) {
-                if ((uint8_t)sub_145014060(this->f0x58_64 + 472, 77, (void *)this + 192) == 0) {
-                    if ((uint8_t)sub_145014060(this->f0x58_64 + 472, 81, (void *)this + 96) == 0) {
-                        if ((uint8_t)sub_145014060(this->f0x58_64 + 472, 98, (void *)this + 256) == 0) {
+        if ((uint8_t)sub_145014060(((struct s_1400095e0_32 *)(this->f0x58_64 + 472)), 88, ((char *)((void *)this)) + 128) == 0) {
+            if ((uint8_t)sub_145014060(((struct s_1400095e0_32 *)(this->f0x58_64 + 472)), 75, ((char *)((void *)this)) + 160) == 0) {
+                if ((uint8_t)sub_145014060(((struct s_1400095e0_32 *)(this->f0x58_64 + 472)), 77, ((char *)((void *)this)) + 192) == 0) {
+                    if ((uint8_t)sub_145014060(((struct s_1400095e0_32 *)(this->f0x58_64 + 472)), 81, ((char *)((void *)this)) + 96) == 0) {
+                        if ((uint8_t)sub_145014060(((struct s_1400095e0_32 *)(this->f0x58_64 + 472)), 98, ((char *)((void *)this)) + 256) == 0) {
                             v43 = (struct s_1442523f0_33 *)this->f0x58_64;
-                            sub_14548f140(v43->f0x1dc_32, v43->f0x1e0_64, 48, (void *)this + 288);
+                            sub_14548f140(v43->f0x1dc_32, ((void *)(v43->f0x1e0_64)), 48, ((char *)((void *)this)) + 288);
                             this->f0x2e0_64 = 0;
                             this->f0x30_32 = 2;
                         }
@@ -608,10 +608,10 @@ void sub_144252a10(struct class_1465beff0 *a1, void *a2)
     v1 = (void *)a1->f0x58_64;
     v2 = (struct s_144a24fa0_0 *)VCALL(v1, 4)(v1);
     if (v2 == NULL) {
-        v3 = sub_141144c00(a1->f0x58_64 + 408);
+        v3 = ((uint64_t)(sub_141144c00(((struct s_1405cb100_0 *)(a1->f0x58_64 + 408)))));
         v4 = *(v256_u *)(v3 + 48);
         *(v256_u *)a2 = *(v256_u *)(v3 + 16);
-        *(v256_u *)(a2 + 32) = v4;
+        *(v256_u *)(((char *)(a2)) + 32) = v4;
         return;
     }
     sub_144a24fa0(v2, a2); return;
@@ -649,8 +649,8 @@ uint64_t class_1465beff0::sub_144252a70()
         }
     }
     this->f0x300_8 = this->f0x300_8 | 1;
-    v4 = (void *)this + 496;
-    v5 = (void *)this + 576;
+    v4 = ((char *)((void *)this)) + 496;
+    v5 = ((char *)((void *)this)) + 576;
     this->f0x30_32 = 0;
     this->f0x190_32 = 0;
     this->f0x1e0_32 = 0;
@@ -664,18 +664,18 @@ uint64_t class_1465beff0::sub_144252a70()
     this->f0x2b0_32 = v2->f0x3c_32;
     this->f0x2b4_32 = v2->f0x40_32;
     this->f0x248_32 = v2->f0x10_32;
-    v6 = (void *)((struct class_1466c7160 *)(this))->sub_144230730((void *)this + 336);
-    *(uint64_u *)&local_e8[24] = ((struct class_1466c7160 *)(this))->sub_144230730(v4);
-    this->f0x2e0_64 = ((struct class_1466c7160 *)(this))->sub_144230730(v5);
+    v6 = (void *)((struct class_1466c7160 *)(this))->sub_144230730(((char *)((void *)this)) + 336);
+    *(uint64_u *)&local_e8[24] = ((uint64_u)(((struct class_1466c7160 *)(this))->sub_144230730(v4)));
+    this->f0x2e0_64 = ((uint64_t)(((struct class_1466c7160 *)(this))->sub_144230730(v5)));
     v7 = *(uint32_u *)(this->f0x48_64 + 68);
     this->f0x68_32 = v7;
     this->f0xc8_32 = v7;
     this->f0x128_32 = v7;
     this->f0x108_32 = v7;
-    v8 = sub_1442533e0(this->f0x58_64 + 408);
+    v8 = ((uint64_t)(sub_1442533e0(((struct s_1405cb100_0 *)(this->f0x58_64 + 408)))));
     v9 = (void *)(this->f0x58_64 + 408);
     local_f0 = v8;
-    v10 = (struct s_144252a70_36 *)sub_145162240(v9);
+    v10 = (struct s_144252a70_36 *)sub_145162240(((struct s_1405cb100_0 *)(v9)));
     v11 = *(uint8_t *)&g_14a9451ae;
     v12 = v11 & 1;
     v13 = (this->f0x301_8 & 0xfb) | (uint8_t)((((uint64_t)(uint32_t)((__clobbered_rcx & 0xffffffffffffff00) | v11) & 0xffffffffffffff00) | v12) << 2);
@@ -700,7 +700,7 @@ uint64_t class_1465beff0::sub_144252a70()
         if (v23 == NULL) {
             v24 = 0;
         } else {
-            v25 = *(uint128_t *)((void *)v23 + 80);
+            v25 = *(uint128_t *)(((char *)((void *)v23)) + 80);
             v26 = v_shuffle32x4(v_fmul32x4(v25, v25), 0, 0, 1, 2, 7);
             v27 = v_fadd32x4(v_shuffle32x4(v26, v26, 0, 2, 4, 6), v_shuffle32x4(v26, v26, 1, 3, 5, 7));
             v28 = v_fadd32x4(v_shuffle32x4(v27, v27, 0, 2, 4, 6), v_shuffle32x4(v27, v27, 1, 3, 5, 7));
@@ -719,7 +719,7 @@ uint64_t class_1465beff0::sub_144252a70()
         }
         v32 = 0;
     } else {
-        v33 = *(uint128_t *)((void *)v21 + 80);
+        v33 = *(uint128_t *)(((char *)((void *)v21)) + 80);
         v32 = 2;
         v34 = v_shuffle32x4(v_fmul32x4(v33, v33), 0, 0, 1, 2, 7);
         v35 = v_fadd32x4(v_shuffle32x4(v34, v34, 0, 2, 4, 6), v_shuffle32x4(v34, v34, 1, 3, 5, 7));
@@ -771,23 +771,23 @@ L_b26:
         *(uint32_u *)local_f4 = (uint32_t)((struct class_1465bbb40 *)((struct class_1465bbb40 *)(local_f0 + 96)))->vf6();
     }
 L_b29:
-    v46 = (void *)this + 96;
-    v47 = (void *)this + 192;
-    v48 = (void *)this + 288;
-    v49 = (void *)this + 256;
+    v46 = ((char *)((void *)this)) + 96;
+    v47 = ((char *)((void *)this)) + 192;
+    v48 = ((char *)((void *)this)) + 288;
+    v49 = ((char *)((void *)this)) + 256;
     if ((this->f0x301_8 & 0x12) != 0) {
         v50 = (struct s_144252a70_35 *)this->f0x58_64;
         this->f0x88_32 = *(uint32_u *)(this->f0x48_64 + 68);
-        sub_140bd14b0(v50->f0x1dc_32, v50->f0x1e0_64, 88, (void *)this + 128, v6);
+        sub_140bd14b0(v50->f0x1dc_32, ((void *)(v50->f0x1e0_64)), 88, ((char *)((void *)this)) + 128, ((uint64_t)(v6)));
     }
     v51 = (struct s_144252a70_35 *)this->f0x58_64;
-    sub_140bd14b0(v51->f0x1dc_32, v51->f0x1e0_64, 81, v46, v6);
+    sub_140bd14b0(v51->f0x1dc_32, ((void *)(v51->f0x1e0_64)), 81, v46, ((uint64_t)(v6)));
     v52 = (struct s_144252a70_35 *)this->f0x58_64;
-    sub_140bd14b0(v52->f0x1dc_32, v52->f0x1e0_64, 77, v47, this->f0x2e0_64);
+    sub_140bd14b0(v52->f0x1dc_32, ((void *)(v52->f0x1e0_64)), 77, v47, this->f0x2e0_64);
     v53 = (struct s_144252a70_35 *)this->f0x58_64;
-    sub_140bbc950(v53->f0x1dc_32, v53->f0x1e0_64, 48, v48);
+    sub_140bbc950(v53->f0x1dc_32, ((void *)(v53->f0x1e0_64)), 48, v48);
     v54 = (struct s_144252a70_35 *)this->f0x58_64;
-    sub_140bd14b0(v54->f0x1dc_32, v54->f0x1e0_64, 98, v49, *(uint64_u *)&local_e8[24]);
+    sub_140bd14b0(v54->f0x1dc_32, ((void *)(v54->f0x1e0_64)), 98, v49, *(uint64_u *)&local_e8[24]);
     v55 = this->f0x301_8;
     v56 = (this->f0x300_8 & 0xcf) | 0x10;
     this->f0x300_8 = v56;
@@ -796,7 +796,7 @@ L_b29:
         v58 = 2;
         v59 = v55;
     } else {
-        v60 = sub_145014060(this->f0x58_64 + 472, 81, v46);
+        v60 = sub_145014060(((struct s_1400095e0_32 *)(this->f0x58_64 + 472)), 81, v46);
         v57 = this->f0x300_8;
         v58 = (uint8_t)v60 << 1;
         v59 = this->f0x301_8;
@@ -807,12 +807,12 @@ L_b29:
         v62 = v61;
         v63 = 4;
     } else {
-        v64 = sub_145014060(this->f0x58_64 + 472, 88, (void *)this + 128);
+        v64 = sub_145014060(((struct s_1400095e0_32 *)(this->f0x58_64 + 472)), 88, ((char *)((void *)this)) + 128);
         v62 = this->f0x300_8;
         v63 = (uint8_t)v64 << 2;
     }
     this->f0x300_8 = (v62 & 0xfb) | v63;
-    sub_1442534f0(__noarg,   &v65);
+    ((void (*)(FD_ANYARGS))sub_1442534f0)(__noarg,   &v65);
     this->f0x118_32 = v65;
     if ((v62 & 2) == 0) {
         this->vt->vf9(this);
@@ -861,7 +861,7 @@ L_b29:
             v79 = (uint32_t)sub_1452a1570(v78);
             this->f0x98_32 = v79;
         } else {
-            v80 = *(uint128_t *)((void *)v21 + 80);
+            v80 = *(uint128_t *)(((char *)((void *)v21)) + 80);
             v81 = v_shuffle32x4(v_fmul32x4(v80, v80), 0, 0, 1, 2, 7);
             v82 = v_fadd32x4(v_shuffle32x4(v81, v81, 0, 2, 4, 6), v_shuffle32x4(v81, v81, 1, 3, 5, 7));
             v83 = v_fadd32x4(v_shuffle32x4(v82, v82, 0, 2, 4, 6), v_shuffle32x4(v82, v82, 1, 3, 5, 7));
@@ -889,10 +889,10 @@ L_b29:
                 goto L_b63;
             }
         }
-        v90 = sub_1442521f0(v21,   &v75);
+        v90 = ((float (*)(FD_ANYARGS))sub_1442521f0)(v21,   &v75);
         v91 = sub_1452a1570(v40 - (v76 + as_f32((uint32_t)sub_1452a1570(insert128(v24, as_u32(as_f32((uint32_t)v24) - as_f32((uint32_t)v90)), 0, 32)))));
         this->f0x2f8_32 = v91;
-        v92 = *(uint128_t *)((void *)v21 + 80);
+        v92 = *(uint128_t *)(((char *)((void *)v21)) + 80);
         v93 = v_shuffle32x4(v_fmul32x4(v92, v92), 0, 0, 1, 2, 7);
         v94 = v_fadd32x4(v_shuffle32x4(v93, v93, 0, 2, 4, 6), v_shuffle32x4(v93, v93, 1, 3, 5, 7));
         v95 = v_fadd32x4(v_shuffle32x4(v94, v94, 0, 2, 4, 6), v_shuffle32x4(v94, v94, 1, 3, 5, 7));
@@ -912,14 +912,14 @@ L_b29:
     L_b63:
         this->f0x98_32 = v89;
     }
-    *(uint128_t *)((void *)this + 320) = 0;
+    *(uint128_t *)(((char *)((void *)this)) + 320) = 0;
     v101 = this->f0x300_8;
     if ((v101 & 8) == 0) {
         v102 = ((uint64_t)v75 & 0xffffffffffffff00) | v101;
     } else {
-        sub_14422eb50(this, (void *)this + 416);
+        ((uint64_t (*)(FD_ANYARGS))sub_14422eb50)(this, ((char *)((void *)this)) + 416);
         v103 = (struct s_144252a70_35 *)this->f0x58_64;
-        sub_14548f140(v103->f0x1dc_32, v103->f0x1e0_64, 75, (void *)this + 160,   &v104);
+        ((void (*)(FD_ANYARGS))sub_14548f140)(v103->f0x1dc_32, v103->f0x1e0_64, 75, ((char *)((void *)this)) + 160,   &v104);
         v102 = (v104 & 0xffffffffffffff00) | (this->f0x300_8 & 0xf7);
     }
     v105 = (uint8_t)v102 & 0x7f;
@@ -929,7 +929,7 @@ L_b29:
         return (v102 & 0xffffffffffffff00) | v105;
     }
     v3 = (struct s_144252a70_34 *)this->f0x58_64;
-    *(uint16_u *)((void *)v3 + 196) = *(uint16_u *)((void *)v3 + 196) | 0x4c;
+    *(uint16_u *)(((char *)((void *)v3)) + 196) = *(uint16_u *)(((char *)((void *)v3)) + 196) | 0x4c;
     return (uint64_t)v3;
 }
 
@@ -947,7 +947,7 @@ void *sub_1442533e0(struct s_1442533e0_0 *a1)
         v4 = v1;
     } else {
         v5 = (uint64_t)v2 << 3;
-        v6 = v1 + v5;
+        v6 = ((char *)(v1)) + v5;
         for (;;) {
             v7 = *(ptr_u *)v1;
             VCALL(v7, 1)(v7, &local_2c);
@@ -956,7 +956,7 @@ void *sub_1442533e0(struct s_1442533e0_0 *a1)
                 v1 = v6;
                 break;
             }
-            v1 = v1 + 8;
+            v1 = ((char *)(v1)) + 8;
             v5 = v5 - 8;
         }
         v3 = a1->f0xc_32;
@@ -973,7 +973,7 @@ void *sub_1442533e0(struct s_1442533e0_0 *a1)
         v4 = v8;
     } else {
         v11 = (uint64_t)v9 << 3;
-        v12 = v8 + v11;
+        v12 = ((char *)(v8)) + v11;
         for (;;) {
             v13 = *(ptr_u *)v8;
             VCALL(v13, 1)(v13, &local_2c);
@@ -982,7 +982,7 @@ void *sub_1442533e0(struct s_1442533e0_0 *a1)
                 v8 = v12;
                 break;
             }
-            v8 = v8 + 8;
+            v8 = ((char *)(v8)) + 8;
             v11 = v11 - 8;
         }
         v10 = a1->f0x1c_32;
@@ -998,14 +998,14 @@ void *sub_1442533e0(struct s_1442533e0_0 *a1)
         return *(ptr_u *)v4;
     }
     v15 = (uint64_t)v14 << 3;
-    v16 = v4 + v15;
+    v16 = ((char *)(v4)) + v15;
     do {
         v17 = *(ptr_u *)v4;
         VCALL(v17, 1)(v17, &local_2c);
         if (local_2c == 0x22e09deb) {
             return *(ptr_u *)v4;
         }
-        v4 = v4 + 8;
+        v4 = ((char *)(v4)) + 8;
         v15 = v15 - 8;
     } while (v15 != 0);
     return *(ptr_u *)v16;
@@ -1018,7 +1018,7 @@ void sub_1442534f0(void)
     struct s_1442534f0_33 *v3;
     struct s_1442534f0_34 *v4;
 
-    v1 = sub_14520d610();
+    v1 = ((uint64_t)(sub_14520d610()));
     if (v1 == 0) {
         return;
     }
@@ -1042,8 +1042,8 @@ void class_1465beff0::deleting_dtor()
     bool v13;
     struct s_1452e2b10_0 *v14;
 
-    this->vt = (void *)&g_1465beff0;
-    sub_141484dd0(this);
+    this->vt = ((struct class_1465beff0_vtbl *)((void *)&g_1465beff0));
+    sub_141484dd0(((struct s_140007f80_0 *)(this)));
     v1 = this->f0x20_32;
     v2 = (void *)this->f0x28_64;
     v3 = v1 << 4;
@@ -1052,7 +1052,7 @@ void class_1465beff0::deleting_dtor()
     } else {
         v4 = 0;
         for (;;) {
-            if (!sub_overflow_s8(0, *(uint8_t *)(v2 + (uint64_t)(v4 >> 4) * 400 + (v4 & 0xf)))) break;
+            if (!sub_overflow_s8(0, *(uint8_t *)(((char *)(v2)) + (uint64_t)(v4 >> 4) * 400 + (v4 & 0xf)))) break;
             v5 = v4 + 1;
             if (v3 == v5) {
                 v4 = v3;
@@ -1065,11 +1065,11 @@ void class_1465beff0::deleting_dtor()
     v7 = (uint64_t)(v4 >> 4) * 400 + (v4 & 0xf) * 24;
     if (v7 != v6) {
         v8 = v6 + 16;
-        v9 = v2 + 8;
+        v9 = ((char *)(v2)) + 8;
         v10 = v7 + 16;
         do {
-            v11 = v9 + v10;
-            sub_140e4dd30(sub_1454a7930(), v11, 5);
+            v11 = ((char *)(v9)) + v10;
+            sub_140e4dd30(sub_1454a7930(), ((struct s_14030c430_0 *)(v11)), 5);
             if (v4 == v3) {
                 v12 = v3;
                 goto continue_b16;
@@ -1079,7 +1079,7 @@ void class_1465beff0::deleting_dtor()
                 v13 = v12 == v3;
                 if (v12 >= v3) {
                     if (v13) break;
-                } else if (!sub_overflow_s8(0, *(uint8_t *)(v2 + (uint64_t)(v12 >> 4) * 400 + (v12 & 0xf)))) goto continue_b16;
+                } else if (!sub_overflow_s8(0, *(uint8_t *)(((char *)(v2)) + (uint64_t)(v12 >> 4) * 400 + (v12 & 0xf)))) goto continue_b16;
                 v12 = v12 + 1;
             }
             v12 = v3;
@@ -1093,7 +1093,7 @@ void class_1465beff0::deleting_dtor()
         sub_1452e2b10(v14, this->f0x50_16);
     }
     this->f0x58_64 = 0;
-    sub_140005570((void *)this + 32);
+    sub_140005570(((struct s_140005570_0 *)(((char *)((void *)this)) + 32)));
     v15 = this->f0x28_64;
     if (v15 != 0) {
         sub_144d9c130(v15);
@@ -1120,7 +1120,7 @@ struct class_1465beff0 *class_1465beff0::deleting_dtor_2(uint32_t a2)
     if (a2 == 0) {
         return this;
     }
-    v1 = *(ptr_u *)&g_149e38458;
+    v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_149e38458));
     v2 = ((uint64_t)this - v1->f0x0_64) / v1->f0x8_32;
     v3 = (*(uint32_u *)(v1->f0x28_64 + ((uint64_t)v2 << 2)) & 0xfffe0000) | v2;
     v4 = v3 < 0xfffe0000 ? v3 + 0x20000 : (v2 & 0x1ffff) | 0x20000;

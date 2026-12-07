@@ -23,7 +23,7 @@ void sub_145055e20(struct s_145055e20_0 *a1, struct s_145055e20_1 *a2, struct s_
         v2 = *(uint8_t *)(v1 + 28);
         if (v2 <= 40) {
             if (((uint64_t)0x3f60000ff >> ((uint64_t)v2 & 0x3f)) & 1) {
-                v3 = (uint32_t)sub_144ed9290(*(uint8_t *)(v1 + 29), 255);
+                v3 = (uint32_t)((int8_t (*)(FD_ANYARGS))sub_144ed9290)(*(uint8_t *)(v1 + 29), 255);
                 v4 = 255;
                 v5 = (uint32_t)v3 | (v4 << 40) | 0x100000000;
                 a3->f0x0_64 = v5;
@@ -52,7 +52,7 @@ void sub_145055e20(struct s_145055e20_0 *a1, struct s_145055e20_1 *a2, struct s_
                 a3->f0x0_64 = v5;
                 return;
             case 4: case 5:
-                v7 = sub_14019b050(v1, 4);
+                v7 = ((int32_t (*)(FD_ANYARGS))sub_14019b050)(v1, 4);
                 break;
             case 6:
                 v4 = 255;
@@ -60,7 +60,7 @@ void sub_145055e20(struct s_145055e20_0 *a1, struct s_145055e20_1 *a2, struct s_
                 a3->f0x0_64 = v5;
                 return;
             case 7: case 8:
-                v7 = sub_14019aea0(v1, 4);
+                v7 = ((int32_t (*)(FD_ANYARGS))sub_14019aea0)(v1, 4);
                 break;
             default:
                 __unreachable();

@@ -14,7 +14,7 @@ struct s_1402c5990_0 *class_14651ccc0::vf125(struct s_1402c5990_0 *a2, uint64_t 
         a2->f0x0_64 = 0xffffffff00000000;
         return a2;
     }
-    sub_1451986d0(this, &local_30);
+    sub_1451986d0(((struct s_14002cd70_0 *)(this)), ((struct s_1402c5990_0 *)(&local_30)));
     if (local_30 == (uint32_t)a3) {
         a2->f0x4_16 = (uint16_t)(a3 >> 32);
         a2->f0x6_16 = 0xffff;

@@ -15,7 +15,7 @@ float sub_144c08e80(uint32_t a1)
     struct class_1461da120 *v3;
     uint128_t v4;
 
-    v1 = (struct s_145103080_0 *)sub_1409c9040(*(uint64_u *)&g_14ab5cdf8, a1);
+    v1 = (struct s_145103080_0 *)sub_1409c9040(((struct s_1409c9040_0 *)(*(uint64_u *)&g_14ab5cdf8)), a1);
     if (v1 == NULL) {
         v2 = 0;
     } else {

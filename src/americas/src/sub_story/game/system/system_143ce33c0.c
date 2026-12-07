@@ -161,6 +161,6 @@ L_b16:
         } while (v20 < *(uint32_u *)&local_c0[4]);
         *(uint32_u *)&local_c0[4] = 0;
     }
-    sub_144d9c130(v18,   &v16);
+    ((void (*)(FD_ANYARGS))sub_144d9c130)(v18,   &v16);
     return 1;
 }

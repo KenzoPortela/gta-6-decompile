@@ -25,13 +25,13 @@ void sub_1444edb50(struct s_1444edb50_0 *a1, uint128_t a2)
         if (v1 != NULL) {
             *(uint32_u *)local_c8 = a2;
             *(uint64_u *)&local_c8[8] = 0x500000000;
-            sub_1409c7a60(local_c8, a2);
+            sub_1409c7a60(((struct s_140341340_1 *)(local_c8)), a2);
             *(uint32_u *)&local_c8[4] = 0x3f000000;
             v2 = (struct s_1444edb50_32 *)sub_140a69640(v1);
             if (v2 != NULL) {
                 v2->f0x2741_8 = 0;
                 ((struct class_1461bf888 *)((struct class_1461bf888 *)local_b8))->ctor_5();
-                sub_140d498f0(v1, local_c8, local_b8);
+                sub_140d498f0(v1, ((struct s_14040bfb0_1 *)(local_c8)), ((struct class_1461bf888 *)(local_b8)));
                 v2->f0x2741_16 = 257;
             }
         }

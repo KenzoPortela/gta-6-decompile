@@ -56,7 +56,7 @@ void sub_144a285b0(struct s_144a285b0_0 *a1, void *a2, uint128_t a3, uint128_t a
                             a1->f0x24_8 = 0;
                         }
                     }
-                    sub_140b6a2b0(a1, v15, a1->f0x20_32, 1.0f, 1,   &v4);
+                    ((void (*)(FD_ANYARGS))sub_140b6a2b0)(a1, v15, a1->f0x20_32, 1.0f, 1,   &v4);
                     *(uint32_u *)a2 = v4;
                     a1->f0x1c_32 = v4;
                     return;

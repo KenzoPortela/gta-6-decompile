@@ -43,7 +43,7 @@ void sub_14467ce80(struct class_14665a4f0 *a1, struct s_14467ce80_1 *a2)
         sub_140a42280(a1, v4); return;
     }
     if ((uint8_t)sub_1453e5f20(a1, 433) == 0) {
-        if ((uint8_t)sub_140a36940(a1, 177)   != 0) {
+        if ((uint8_t)((int32_t (*)(FD_ANYARGS))sub_140a36940)(a1, 177)   != 0) {
             if ((a1->f0xd0_32 & 0x1fc0000) != 0x80000) {
                 return;
             }
@@ -59,7 +59,7 @@ void sub_14467ce80(struct class_14665a4f0 *a1, struct s_14467ce80_1 *a2)
         v4 = 8;
         sub_140a42280(a1, v4); return;
     }
-    v6 = sub_1452da260(a2, 177);
+    v6 = ((void * (*)(FD_ANYARGS))sub_1452da260)(a2, 177);
     if (v6 != 0) {
         sub_144ff9ee0(sub_145311de0(a1), &local_38, 0);
         local_58 = *(uint128_t *)((void *)a2 + 112);

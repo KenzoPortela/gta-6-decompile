@@ -43,7 +43,7 @@ void sub_1441e4840(struct s_1441e4840_0 *a1)
     local_30 = rbx;
     v1 = (void *)a1 - 320;
     *(uint64_u *)&local_48[8] = 0;
-    v2 = (uint32_t)sub_1455de7dc(a1->f0x20_64);
+    v2 = (uint32_t)((int32_t (*)(FD_ANYARGS))sub_1455de7dc)(a1->f0x20_64);
     if (v2 < 0) {
         v3 = *(uint32_u *)((void *)a1 - 48);
         v4 = VCALL(v1, 7)(v1);

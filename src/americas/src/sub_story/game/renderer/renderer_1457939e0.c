@@ -66,7 +66,7 @@ void sub_1457939e0(struct s_1457939e0_0 *a1, uint32_t a2)
             v27 = v12 + 8;
             *(uint32_u *)(v25 + 16) = v24;
             *(uint128_u *)v26 = 0;
-            sub_140c4eb90(v26, v27, v24);
+            ((void (*)(FD_ANYARGS))sub_140c4eb90)(v26, v27, v24);
             *(uint8_t *)v11 = 128;
             *(uint32_u *)(v12 + 12) = 0;
             v28 = v12 + 16;

@@ -21,7 +21,7 @@ void class_1461aaca0__vf2(struct class_1461aaca0 *self)
     v3 = atomic_cas64((uint64_t)&self->f0x8_64, v2, 0xffffffffffffffff);
     v4 = (uint64_t)self->vt->vf8;
     if (v4 == (uint64_t)class_14630f5d0__vf8) {
-        class_14630f5d0__vf8((struct class_14630f5d0 *)self, 208); return;
+        ((void (*)(FD_ANYARGS))class_14630f5d0__vf8)((struct class_14630f5d0 *)self, 208); return;
     }
     if (v4 != (uint64_t)sub_144e89130) {
         ((fn_t)v4)(self, sub_144e89130); return;

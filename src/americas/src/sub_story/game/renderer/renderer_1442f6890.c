@@ -119,7 +119,7 @@ break_b19:
         v25 = v24->f0x10_8;
     }
     v26 = sub_1442f6a60(v1, v23, v22, v25 & 1);
-    sub_1442f6b00(v1->f0x9c_32, v23,   &v27);
+    ((void (*)(FD_ANYARGS))sub_1442f6b00)(v1->f0x9c_32, v23,   &v27);
     return !(as_f32((uint32_t)v26) > as_f32((uint32_t)v27));
 }
 

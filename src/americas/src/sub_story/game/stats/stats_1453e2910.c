@@ -106,7 +106,7 @@ void sub_1453e2910(void)
             *(uint32_u *)(*(uint64_u *)&g_149a64058 + v35) = v32;
             *(uint32_u *)(*(uint64_u *)&g_149a64070 + v35) = v31;
             *(uint32_u *)(*(uint64_u *)&g_149a64088 + v35) = v34;
-            sub_1407e8cd0((void *)&g_149a640a0 + (uint64_t)*(uint32_u *)v29 * 208, (uint8_t)v30, (uint8_t)v31, (uint8_t)v32);
+            ((void (*)(FD_ANYARGS))sub_1407e8cd0)((void *)&g_149a640a0 + (uint64_t)*(uint32_u *)v29 * 208, (uint8_t)v30, (uint8_t)v31, (uint8_t)v32);
             v28 = v28 + 48;
         } while (v27 != v28);
     }

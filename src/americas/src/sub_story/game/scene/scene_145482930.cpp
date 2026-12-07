@@ -30,7 +30,7 @@ int8_t class_1465fe280::vf4(struct s_14004dc20_0 *a2)
     if (v2 == 0) {
         return 0;
     }
-    v3 = (struct s_14004d4a0_0 *)sub_144e6e9f0(v2);
+    v3 = (struct s_14004d4a0_0 *)sub_144e6e9f0(((void *)(v2)));
     v4 = this->f0x10_32;
     v5 = this->f0x24_32;
     if (v5 > 918680078) {

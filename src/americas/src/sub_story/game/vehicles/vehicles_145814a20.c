@@ -135,7 +135,7 @@ void sub_145814a20(struct s_145814a20_0 *a1, uint8_t a2)
                 v18 = (uint64_t)v15 << 4;
                 do {
                     v19 = (struct s_145814a20_33 *)v17->f0x0_64;
-                    sub_144fc2180(0, (int8_t)v17->f0xf_8 < 0 ? (uint64_t)v17 : (v19 == NULL ? (uint64_t)&g_14678d1bb : (uint64_t)v19),   &v20);
+                    ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, (int8_t)v17->f0xf_8 < 0 ? (uint64_t)v17 : (v19 == NULL ? (uint64_t)&g_14678d1bb : (uint64_t)v19),   &v20);
                     v21 = *(uint32_u *)&local_c18[4];
                     *(uint32_u *)&local_c18[4] = v21 + 1;
                     *(uint32_u *)(local_cc8 + ((uint64_t)v21 << 2) + 184) = v20;
@@ -160,7 +160,7 @@ void sub_145814a20(struct s_145814a20_0 *a1, uint8_t a2)
                         v28 = ((uint64_t)v26 << 4) + (uint64_t)v27;
                         do {
                             v29 = (struct s_145814a20_35 *)v27->f0x0_64;
-                            sub_144fc2180(0, (int8_t)v27->f0xf_8 < 0 ? (uint64_t)v27 : (v29 == NULL ? (uint64_t)&g_14678d1bb : (uint64_t)v29),   &v30);
+                            ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, (int8_t)v27->f0xf_8 < 0 ? (uint64_t)v27 : (v29 == NULL ? (uint64_t)&g_14678d1bb : (uint64_t)v29),   &v30);
                             v31 = *(uint32_u *)&local_c18[4];
                             if (v31 == 0) goto continue_b37;
                             v32 = (uint64_t)v31 << 2;

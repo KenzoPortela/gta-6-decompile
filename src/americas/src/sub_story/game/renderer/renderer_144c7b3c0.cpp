@@ -10,8 +10,8 @@ struct class_1467105a0 *sub_144c7b3c0(uint64_t a1)
     struct class_1467105a0 *v1;
 
     v1 = (struct class_1467105a0 *)sub_144f97130(152);
-    ((struct class_1463cd890 *)((struct class_1463cd890 *)v1))->ctor(a1);
-    v1->vt = (void *)&g_1467105a0;
+    ((struct class_1463cd890 *)((struct class_1463cd890 *)v1))->ctor(((void *)(a1)));
+    v1->vt = ((struct class_1467105a0_vtbl *)((void *)&g_1467105a0));
     return v1;
 }
 
@@ -19,9 +19,9 @@ struct class_1467105a0 *sub_144c7b400(uint64_t a1, void *a2)
 {
     struct class_1467105a0 *v1;
 
-    v1 = *(ptr_u *)a2;
-    ((struct class_1463cd890 *)((struct class_1463cd890 *)v1))->ctor(a1);
-    v1->vt = (void *)&g_1467105a0;
+    v1 = ((struct class_1467105a0 *)(*(ptr_u *)a2));
+    ((struct class_1463cd890 *)((struct class_1463cd890 *)v1))->ctor(((void *)(a1)));
+    v1->vt = ((struct class_1467105a0_vtbl *)((void *)&g_1467105a0));
     v1->f0x10_8 = v1->f0x10_8 | 2;
     *(uint64_u *)a2 = *(uint64_u *)a2 + 160;
     return v1;

@@ -16,7 +16,7 @@ uint64_t sub_14587bd50(struct s_14587bd50_0 *a1, struct s_14587bd50_1 *a2, uint6
 
     if (*(float_u *)(a1->f0x2c0_64 + 40) > 0.0f) {
         local_28 = *(uint128_t *)((void *)a2 + 80);
-        sub_144ea5f40(&local_28,   &v1);
+        ((uint64_t (*)(FD_ANYARGS))sub_144ea5f40)(&local_28,   &v1);
         a3 = (uint32_t)a3;
         if (f32_lessgreater(as_f32((uint32_t)v1), 3.4028235e38f) || f32_unordered(as_f32((uint32_t)v1), 3.4028235e38f)) {
             v2 = (struct s_14587bd50_32 *)a1->f0x2c0_64;

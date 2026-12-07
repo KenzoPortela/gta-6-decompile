@@ -25,7 +25,7 @@ void sub_14420b0c0(struct s_14420b0c0_0 *a1, uint64_t a2)
         v2 = v2 + 8;
         v3 = v3 - 8;
     }
-    sub_144d9c130(v4, 160);
+    ((void (*)(FD_ANYARGS))sub_144d9c130)(v4, 160);
     v5 = v2 + 8;
     memmove(v2, v5, ((uint64_t)a1->f0xc_32 << 3) + a1->f0x10_64 - (uint64_t)v5);
     a1->f0xc_32 = a1->f0xc_32 - 1;

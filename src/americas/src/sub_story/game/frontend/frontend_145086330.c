@@ -21,7 +21,7 @@ void sub_145086330(struct s_145086330_0 *a1)
     v2 = v1->f0x10_64;
     for (;;) {
         if ((~(uint32_t)v2 & 0x1ffff) == 0) {
-            v3 = (struct s_145086330_33 *)sub_144f97130(2048, 0, 0);
+            v3 = (struct s_145086330_33 *)((uint64_t (*)(FD_ANYARGS))sub_144f97130)(2048, 0, 0);
             break;
         }
         v3 = (struct s_145086330_33 *)(v1->f0x8_64 + ((uint32_t)v2 & 0x1ffff) * v1->f0x18_32);

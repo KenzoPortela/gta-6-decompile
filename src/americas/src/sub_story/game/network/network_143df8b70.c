@@ -202,7 +202,7 @@ uint64_t sub_143df8e70(struct s_143df8e70_0 *a1)
             v14 = v12->f0x98_64 + ((uint64_t)v3 << 3);
             v15 = (uint64_t)v13 + *(uint32_u *)v14;
             if ((void *)v10 == &g_14abc3fe0) {
-                v16 = (struct s_1406b19e0_16 *)sub_1406b19e0(v15, *(uint32_u *)(v14 + 4), 0, &g_14abc3fe0);
+                v16 = (struct s_1406b19e0_16 *)((struct s_1406b19e0_16 * (*)(FD_ANYARGS))sub_1406b19e0)(v15, *(uint32_u *)(v14 + 4), 0, &g_14abc3fe0);
                 return (uint64_t)v16;
             }
             v11 = (uint64_t)local_20;

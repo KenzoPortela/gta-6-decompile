@@ -27,7 +27,7 @@ void sub_144664400(struct class_14665dd90 *a1)
     v1 = (struct s_141a7b3f0_0 *)a1->f0x118_64;
     if (v1 != NULL) {
         sub_141a7b3f0(v1);
-        sub_144d9c130(v1, 144);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 144);
     }
     v2 = (struct s_14017dc60_0 *)a1->f0x1f8_64;
     if (v2 != NULL) {
@@ -44,13 +44,13 @@ void sub_144664400(struct class_14665dd90 *a1)
             VCALL(v4, 0)(v4, 1);
         }
     }
-    sub_140a2ab30((void *)a1 + 856);
+    sub_140a2ab30(((struct class_146400d50 *)(((char *)((void *)a1)) + 856)));
     v6 = (struct s_1450cb0e0_0 *)a1->f0x2c0_64;
     if (v6 != NULL) {
-        sub_1450cb0e0(v6, (void *)a1 + 704);
+        sub_1450cb0e0(v6, ((char *)((void *)a1)) + 704);
     }
     a1->f0x2c0_64 = 0;
-    sub_144e510e0((void *)a1 + 464);
-    sub_144e510e0((void *)a1 + 296);
+    sub_144e510e0(((struct class_1463708a0 *)(((char *)((void *)a1)) + 464)));
+    sub_144e510e0(((struct class_1463708a0 *)(((char *)((void *)a1)) + 296)));
     ((struct class_1463fa7c0 *)((struct class_1463fa7c0 *)a1))->dtor(); return;
 }

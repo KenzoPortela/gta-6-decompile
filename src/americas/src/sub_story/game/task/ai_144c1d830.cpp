@@ -27,7 +27,7 @@ void sub_144c1d830(uint32_t a1, uint8_t a2, uint8_t a3, uint8_t a4)
                 *(uint8_t *)&local_40[19] = a4;
                 *(uint8_t *)&local_40[17] = 0;
                 ((struct class_1463dbfa8 *)(local_40))->sub_143243190(v1);
-                sub_143243340(*(uint64_u *)*(uint64_u *)&g_14aae3818 + 0x27940, local_40);
+                sub_143243340(((struct s_143243340_0 *)(*(uint64_u *)*(uint64_u *)&g_14aae3818 + 0x27940)), ((struct class_1463dbfa8 *)(local_40)));
                 ((struct class_1463dbfa8 *)((struct class_1463dbfa8 *)local_40))->dtor();
             }
         }

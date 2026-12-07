@@ -212,7 +212,7 @@ L_b22:
                 v18 = (void *)(v17 + 5136);
                 v19 = (void *)sub_145097680(v18, 0);
                 if (v19 != NULL) {
-                    v20 = sub_1406c11e0(v19, 0);
+                    v20 = ((uint64_t (*)(FD_ANYARGS))sub_1406c11e0)(v19, 0);
                     if (v20 != 0) {
                         v16 = (struct s_14488f500_36 *)(v20 + 848);
                         goto L_b37;
@@ -222,7 +222,7 @@ L_b22:
                 if (v21 == NULL) {
                     v16 = NULL;
                 } else {
-                    v22 = sub_1406c11e0(v21, 1);
+                    v22 = ((uint64_t (*)(FD_ANYARGS))sub_1406c11e0)(v21, 1);
                     if (v22 == 0) {
                         v16 = NULL;
                     } else {

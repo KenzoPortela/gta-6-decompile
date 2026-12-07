@@ -40,17 +40,17 @@ void class_146534a30::vf5(struct s_143b9ad80_1 *a2, struct s_143b9ad80_2 *a3)
             return;
         }
         v10 = v6->f0x24_32;
-        v11 = (void *)v6 + 36;
+        v11 = ((char *)((void *)v6)) + 36;
         v7 = as_f32((uint32_t)v10);
     } else {
         v10 = v6->f0x24_32;
         if (this->f0x3c_8 != 0) {
-            v11 = (void *)v6 + 36;
+            v11 = ((char *)((void *)v6)) + 36;
         } else if (!(a2->f0x48_f32 >= this->f0x34_f32)) {
-            v11 = (void *)v6 + 36;
+            v11 = ((char *)((void *)v6)) + 36;
             v7 = as_f32((uint32_t)v10);
         } else {
-            v11 = (void *)v6 + 36;
+            v11 = ((char *)((void *)v6)) + 36;
         }
     }
     v12 = this->f0x30_f32;

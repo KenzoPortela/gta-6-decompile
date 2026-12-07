@@ -164,7 +164,7 @@ void sub_145024d80(struct s_145024d80_0 *a1)
     local_118 = *(uint128_t *)v24;
     sub_144dc3790(&local_118, local_f8);
     *(uint32_u *)&local_298[4] = 0;
-    sub_144e75ec0(local_f8, 0,   &v25);
+    ((uint64_t (*)(FD_ANYARGS))sub_144e75ec0)(local_f8, 0,   &v25);
     if (v22 != NULL) {
         sub_144e40a00(v22, local_248);
         if (-0.05f > *(float_u *)&local_248[8]) {
@@ -449,7 +449,7 @@ void sub_145024d80(struct s_145024d80_0 *a1)
     v101 = (void *)a1 + 464;
     local_148 = *(uint128_t *)v24;
     sub_144dc3790(&local_148, local_108);
-    sub_144e75ec0(local_108, 0,   &v102);
+    ((uint64_t (*)(FD_ANYARGS))sub_144e75ec0)(local_108, 0,   &v102);
     v103 = *(uint64_u *)&local_27c[4];
     v104 = *(uint64_u *)&local_1f8[72];
     *(ptr_u *)local_1f8 = v1;

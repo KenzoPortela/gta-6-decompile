@@ -19,7 +19,7 @@ void class_1463e9160::vf1(uint64_t a2, struct s_140007b80_0 *a3)
     v3 = (uint64_t)v1 << 3;
     v4 = 0;
     do {
-        v5 = *(ptr_u *)(v2 + v4);
+        v5 = *(ptr_u *)(((char *)(v2)) + v4);
         v6 = a3->f0x0_64;
         v7 = a3->f0x8_64;
         if (v6 == 0) {

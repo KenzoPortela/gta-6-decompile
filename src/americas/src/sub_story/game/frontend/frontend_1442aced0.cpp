@@ -15,7 +15,7 @@ uint64_t class_1465d13d0::vf1(struct s_14004dc20_0 *a2)
     if (v1 != NULL) {
         v1 = (struct s_1442aced0_32 *)sub_144eda700(v1->f0x9c_32);
         if (v1 != NULL) {
-            *(uint8_t *)((void *)v1 + 0x10da9) = (*(uint8_t *)((void *)v1 + 0x10da9) & 0xfd) | (this->f0x18_8 << 1);
+            *(uint8_t *)(((char *)((void *)v1)) + 0x10da9) = (*(uint8_t *)(((char *)((void *)v1)) + 0x10da9) & 0xfd) | (this->f0x18_8 << 1);
         }
     }
     return (uint64_t)v1;

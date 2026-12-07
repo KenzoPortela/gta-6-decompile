@@ -16,7 +16,7 @@ int8_t class_14660a430::vf4(struct s_14004dc20_0 *a2)
     if (v1 != NULL && v1->f0x30_8 == 4) {
         v1 = (struct s_1444199d0_32 *)sub_14523b630(v1->f0x9c_32);
         if (v1 != NULL) {
-            v1 = (struct s_1444199d0_32 *)sub_1427ac360((void *)v1 + 16);
+            v1 = (struct s_1444199d0_32 *)sub_1427ac360(((struct s_140108000_0 *)(((char *)((void *)v1)) + 16)));
             return (uint8_t)(uint64_t)v1 & 1;
         }
     }

@@ -143,7 +143,7 @@ int8_t sub_144677fb0(struct class_14665a9a0 *a1)
                     return v39;
                 }
                 local_128 = *(uint128_t *)((void *)v35 + 112);
-                sub_144dc3790(&local_128, &local_118, 0);
+                ((uint128_t (*)(FD_ANYARGS))sub_144dc3790)(&local_128, &local_118, 0);
                 v40 = v_fsub32x4(local_118, v29);
                 v41 = v_shuffle32x4(v_fmul32x4(v40, v40), 0, 0, 1, 2, 7);
                 v42 = v_fadd32x4(v_shuffle32x4(v41, v41, 0, 2, 4, 6), v_shuffle32x4(v41, v41, 1, 3, 5, 7));

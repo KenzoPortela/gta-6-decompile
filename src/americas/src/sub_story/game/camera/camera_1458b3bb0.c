@@ -51,7 +51,7 @@ void sub_1458b3c10(struct s_1458b3c10_0 *a1, struct s_1458b3c10_1 *a2, struct s_
         a4->f0x40_32 = 0x130214;
     }
     if ((uint8_t)sub_144edb730(sub_144fa1860(a1->f0x9c_32), 5) != 0) {
-        v1 = sub_144dc4490(a2->f0x9c_32, 5);
+        v1 = ((void * (*)(FD_ANYARGS))sub_144dc4490)(a2->f0x9c_32, 5);
         if (v1 != 0) {
             v2 = v1 + 0x3d38;
             sub_140bca730(v2, 1, 3, 0);

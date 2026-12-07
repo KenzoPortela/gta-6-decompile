@@ -54,7 +54,7 @@ void sub_14574abe0(struct s_14574abe0_0 *a1, void *a2)
     v1 = a1->f0x4_32;
     if (v1 == a1->f0x0_32) {
         v2 = v1 >> 1;
-        sub_14574ab80(a1, (v1 > 1 ? v2 : 1) + v1, (uint8_t)v2);
+        ((void (*)(FD_ANYARGS))sub_14574ab80)(a1, (v1 > 1 ? v2 : 1) + v1, (uint8_t)v2);
         v3 = a1->f0x4_32;
     } else {
         v3 = v1;

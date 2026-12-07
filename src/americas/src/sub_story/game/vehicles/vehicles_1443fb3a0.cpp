@@ -21,7 +21,7 @@ int8_t class_1465fd210::vf11(void *a2, void *a3)
         v3 = (struct s_1443fb3a0_33 *)v1->f0xd8_64;
         if (v3 == NULL) {
             v4 = 0;
-            v2 = sub_1405d1710(this->f0x10_64, v4 & 1);
+            v2 = sub_1405d1710(((void *)(this->f0x10_64)), v4 & 1);
             return (uint8_t)v2 & 1;
         }
         v4 = 0;
@@ -29,7 +29,7 @@ int8_t class_1465fd210::vf11(void *a2, void *a3)
             v5 = v3->f0x0_64;
             if (v5 == 0) goto continue_b5;
             local_29 = 0;
-            v6 = sub_1405d1730(this, v5, a2, a3, &local_29);
+            v6 = sub_1405d1730(((struct s_14003aff0_32 *)(this)), ((void *)(v5)), a2, a3, ((uint64_t)(&local_29)));
             if ((uint8_t)v6 != 0) {
                 return (uint8_t)((v6 & 0xffffffffffffff00) | local_29) & 1;
             }
@@ -37,7 +37,7 @@ int8_t class_1465fd210::vf11(void *a2, void *a3)
         continue_b5:
             v3 = (struct s_1443fb3a0_33 *)v3->f0x10_64;
         } while (v3 != NULL);
-        v2 = sub_1405d1710(this->f0x10_64, v4 & 1);
+        v2 = sub_1405d1710(((void *)(this->f0x10_64)), v4 & 1);
     }
     return (uint8_t)v2 & 1;
 }

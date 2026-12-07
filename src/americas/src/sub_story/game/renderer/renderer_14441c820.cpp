@@ -19,7 +19,7 @@ int8_t class_146608ff0::vf4(struct s_14004dc20_0 *a2)
         v2 = (struct s_14441c820_33 *)sub_14520f7a0(v1->f0x9c_32);
         if (v2 != NULL) {
             v3 = v2->f0x1c4_32;
-            return (*(uint32_u *)((void *)this + ((uint64_t)(v3 >> 5) << 2) + 20) >> (v3 & 0x1f)) & 1;
+            return (*(uint32_u *)(((char *)((void *)this)) + ((uint64_t)(v3 >> 5) << 2) + 20) >> (v3 & 0x1f)) & 1;
         }
     }
     return 0;

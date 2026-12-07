@@ -64,7 +64,7 @@ void sub_144edc2c0(struct class_1465a8b10 *a1)
                 *(uint8_t *)local_71 = 1;
                 local_72 = 1;
                 *(uint64_u *)&local_71[1] = v14;
-                sub_144edc500(a1->f0xfb0_32, v8, v7, local_71, &local_72,   &v18);
+                ((void (*)(FD_ANYARGS))sub_144edc500)(a1->f0xfb0_32, v8, v7, local_71, &local_72,   &v18);
                 v19 = v3 << 2;
                 *(uint32_u *)(a1->f0x10f0_64 + v19) = v18;
                 v20 = *(uint8_t *)local_71;

@@ -23,7 +23,7 @@ int8_t class_14660d430::vf4(struct s_144413000_1 *a2)
         if (v3 == NULL) {
             return 0;
         }
-        v1 = (struct s_144413000_32 *)sub_141787c50(v3->f0x10_64, v3->f0x18_16, v2);
+        v1 = (struct s_144413000_32 *)sub_141787c50(((void *)(v3->f0x10_64)), v3->f0x18_16, v2);
         if (v1 == NULL) {
             return 0;
         }

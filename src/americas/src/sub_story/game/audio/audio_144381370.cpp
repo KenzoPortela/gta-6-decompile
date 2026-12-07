@@ -11,7 +11,7 @@ void *sub_144381370(void *a1, struct class_1465e9460 *a2, struct class_1466811f0
 {
     uint128_t v1;
 
-    sub_1458690a0(a1, a2, 20);
+    sub_1458690a0(a1, ((struct class_1465e7c60 *)(a2)), 20);
     v1 = a3->f0x8_64;
     *(uint64_u *)(*(uint64_u *)a1 + 16) = v_shuffle32x4(v1, v1, 1, 0, 6, 7);
     return a1;
@@ -24,7 +24,7 @@ void *sub_1443813b0(void *a1, struct class_1466811f0 *a2)
     v1 = (struct class_1465e9460 *)sub_144f97130(24);
     if (v1 != NULL) {
         ((struct class_1465e7cc0 *)((struct class_1465e7cc0 *)v1))->ctor();
-        v1->vt = (void *)&g_1465e9460;
+        v1->vt = ((struct class_1465e9460_vtbl *)((void *)&g_1465e9460));
     }
     sub_144381370(a1, v1, a2);
     return a1;

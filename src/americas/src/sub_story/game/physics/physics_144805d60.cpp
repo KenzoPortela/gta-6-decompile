@@ -26,7 +26,7 @@ void class_14667dc00::vf3()
             this->f0x8_64 = 0;
             this->f0x10_32 = 0;
         } else {
-            sub_144806070((void *)this + 8, v1, v1);
+            sub_144806070(((struct s_140145b90_0 *)(((char *)((void *)this)) + 8)), v1, v1);
         }
     }
     v3 = this->f0x20_32;
@@ -41,7 +41,7 @@ void class_14667dc00::vf3()
                 this->f0x28_64 = 0;
             } else {
                 v6 = (void *)sub_144d9c140(16, (uint64_t)v4 << 4);
-                memcpy(v6, this->f0x28_64, (uint64_t)this->f0x24_32 << 4);
+                memcpy(v6, ((void *)(this->f0x28_64)), (uint64_t)this->f0x24_32 << 4);
                 v7 = this->f0x28_64;
                 if (v7 != 0) {
                     sub_144d9c130(v7);
@@ -63,7 +63,7 @@ void class_14667dc00::vf3()
                 this->f0x38_64 = 0;
             } else {
                 v11 = (void *)sub_144d9c140(16, (uint64_t)v9 << 4);
-                memcpy(v11, this->f0x38_64, (uint64_t)this->f0x34_32 << 4);
+                memcpy(v11, ((void *)(this->f0x38_64)), (uint64_t)this->f0x34_32 << 4);
                 v12 = this->f0x38_64;
                 if (v12 != 0) {
                     sub_144d9c130(v12);
@@ -89,7 +89,7 @@ void class_14667dc00::vf3()
         this->f0x48_64 = 0;
     } else {
         v16 = (void *)sub_144d9c140(16, (uint64_t)v14 << 4);
-        memcpy(v16, this->f0x48_64, (uint64_t)this->f0x44_32 << 4);
+        memcpy(v16, ((void *)(this->f0x48_64)), (uint64_t)this->f0x44_32 << 4);
         v17 = this->f0x48_64;
         if (v17 != 0) {
             sub_144d9c130(v17);
@@ -131,27 +131,27 @@ uint64_t class_14667dc00::vf10()
         if (v2 >= v3) {
             v7 = v3;
         } else {
-            sub_1459b0c50((void *)this + 32, v3);
+            sub_1459b0c50(((struct s_140003fc0_0 *)(((char *)((void *)this)) + 32)), v3);
             v7 = this->f0x34_32;
         }
-        v8 = (void *)this + 32;
+        v8 = ((struct s_140003fc0_0 *)(((char *)((void *)this)) + 32));
         v9 = v1;
-        v10 = (void *)this + 48;
+        v10 = ((struct s_140003fc0_0 *)(((char *)((void *)this)) + 48));
     } else if (this->f0x30_32 >= v1) {
-        v8 = (void *)this + 48;
+        v8 = ((struct s_140003fc0_0 *)(((char *)((void *)this)) + 48));
         v9 = v3;
         v7 = v1;
-        v10 = (void *)this + 32;
+        v10 = ((struct s_140003fc0_0 *)(((char *)((void *)this)) + 32));
     } else {
-        sub_1459b0c50((void *)this + 48, v1);
-        v8 = (void *)this + 48;
+        sub_1459b0c50(((struct s_140003fc0_0 *)(((char *)((void *)this)) + 48)), v1);
+        v8 = ((struct s_140003fc0_0 *)(((char *)((void *)this)) + 48));
         v9 = v3;
         v7 = this->f0x24_32;
-        v10 = (void *)this + 32;
+        v10 = ((struct s_140003fc0_0 *)(((char *)((void *)this)) + 32));
     }
     v6 = v9;
     v11 = v6 << 4;
-    memcpy(v8->f0x8_64 + v11, v11 + v10->f0x8_64, (v7 - v6) << 4);
+    memcpy(((void *)(v8->f0x8_64 + v11)), ((void *)(v11 + v10->f0x8_64)), (v7 - v6) << 4);
 L_b13:
     if ((uint32_t)v6 != 0) {
         v12 = (uint64_t)(uint32_t)v6 << 4;
@@ -176,7 +176,7 @@ int32_t class_14667db70::vf15(uint64_t a2, void *a3)
 {
     uint32_t v1;
 
-    v1 = *(uint32_u *)(a3 + ((uint64_t)this->f0x80_32 << 2));
+    v1 = *(uint32_u *)(((char *)(a3)) + ((uint64_t)this->f0x80_32 << 2));
     this->f0x80_32 = v1;
     return v1;
 }
@@ -199,19 +199,19 @@ void sub_144806070(struct s_144806070_0 *a1, uint32_t a2, uint32_t a3)
     v5 = (v4 << 1) + (v4 << 2);
     memcpy(v2, v1, v5);
     if (a3 != a2) {
-        v6 = v2 + v5;
+        v6 = ((struct s_140037f30_1 *)(((char *)(v2)) + v5));
         v7 = (v3 << 1) + (v3 << 2) - v5;
         do {
             if (v6 != NULL) {
                 v6->f0x0_32 = 0xffffffff;
                 v6->f0x4_16 = 0xffff;
             }
-            v6 = (void *)v6 + 6;
+            v6 = ((struct s_140037f30_1 *)(((char *)((void *)v6)) + 6));
             v7 = v7 - 6;
         } while (v7 != 0);
     }
     if (v1 != NULL) {
-        sub_144d9c130(v1);
+        sub_144d9c130(((uint64_t)(v1)));
     }
     a1->f0xa_16 = a2;
     a1->f0x0_64 = (uint64_t)v2;

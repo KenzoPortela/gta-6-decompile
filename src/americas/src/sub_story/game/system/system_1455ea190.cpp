@@ -6,6 +6,6 @@
 
 uint64_t class_146623640::ctor_5()
 {
-    this->vt = (void *)&g_146623640;
-    return __std_exception_destroy((void *)this + 8);
+    this->vt = ((struct class_146623640_vtbl *)((void *)&g_146623640));
+    return __std_exception_destroy(((char *)((void *)this)) + 8);
 }

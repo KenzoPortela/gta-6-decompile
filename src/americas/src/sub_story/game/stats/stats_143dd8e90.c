@@ -45,7 +45,7 @@ int8_t sub_143dd8e90(uint8_t a1, uint64_t a2, uint64_t a3, void *a4, uint64_t a5
     *(uint16_u *)v1 = a3;
     if ((uint16_t)a2 >= 2) {
         if ((uint16_t)a3 * (uint32_t)(uint16_t)a2 > 0xfffd) {
-            sub_1402675a0(&g_146c31f30, 4, __noarg, 328, 0xf14377e1, 3, a1);
+            ((uint64_t (*)(FD_ANYARGS))sub_1402675a0)(&g_146c31f30, 4, __noarg, 328, 0xf14377e1, 3, a1);
             v3 = (struct s_1457d1ec0_0 *)&g_146c31f30;
             v4 = 1;
             v5 = 328;

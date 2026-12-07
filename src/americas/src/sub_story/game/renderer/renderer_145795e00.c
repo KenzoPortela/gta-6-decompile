@@ -34,7 +34,7 @@ void sub_145795e00(struct class_1463c9130 *a1)
     if ((v3 >> 33) & 1) {
         a1->f0x4f8_64 = v3 | 0x4000000;
     } else {
-        sub_1411254c0(v1,   &v4);
+        ((void (*)(FD_ANYARGS))sub_1411254c0)(v1,   &v4);
         local_68 = *(uint128_t *)((void *)v1 + 112);
         sub_144dc3790(&local_68, &local_48);
         v5 = sub_1419a0f70(a1);

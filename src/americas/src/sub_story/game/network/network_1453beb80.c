@@ -80,7 +80,7 @@ void sub_1453beb80(struct s_1453beb80_0 *a1)
                     v13 = class_1466345d0__vf9((struct class_1466345d0 *)v2, local_398, local_3c8);
                 }
             } else {
-                class_146636e50__vf9((struct class_146636e50 *)v2, local_398, local_3c8,   &v13);
+                ((__regs_t (*)(FD_ANYARGS))class_146636e50__vf9)((struct class_146636e50 *)v2, local_398, local_3c8,   &v13);
             }
             v14 = v11 + 1;
             if ((uint32_t)v13 != 0) {

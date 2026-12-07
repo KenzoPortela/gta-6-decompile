@@ -243,7 +243,7 @@ L_b25:
         for (;;) {
             v51 = v50 % v47;
             v52 = *(uint32_u *)(local_238 + ((uint64_t)(uint32_t)(((v51 >> 31) & v47) + v51) << 2) + 88);
-            v53 = sub_144e929d0(v52, __noarg);
+            v53 = ((void * (*)(FD_ANYARGS))sub_144e929d0)(v52, __noarg);
             if (v53 == 0) goto continue_1452b1262;
             v54 = *(uint128_t *)(v53 + 48);
             v55 = *(uint128_t *)(v53 + 64);

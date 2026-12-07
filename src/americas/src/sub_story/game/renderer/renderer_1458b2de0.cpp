@@ -15,7 +15,7 @@ struct class_1466857a0 *sub_1458b2de0(uint64_t a1, void *a2)
 {
     struct class_1466857a0 *v1;
 
-    v1 = *(ptr_u *)a2;
+    v1 = ((struct class_1466857a0 *)(*(ptr_u *)a2));
     ((struct class_1466857a0 *)(v1))->ctor_2(a1);
     v1->f0x10_8 = v1->f0x10_8 | 2;
     *(uint64_u *)a2 = *(uint64_u *)a2 + 1216;
@@ -34,7 +34,7 @@ void class_1466857a0::sub_1458b2e20(void *a2)
     v1 = (struct s_1458b2e20_32 *)this->f0x8_64;
     v2 = v1->f0x84_32;
     if (this->f0x410_32 < v2) {
-        sub_1431f8b80((void *)this + 1040, v2);
+        sub_1431f8b80(((struct s_140003fc0_0 *)(((char *)((void *)this)) + 1040)), v2);
         v1 = (struct s_1458b2e20_32 *)this->f0x8_64;
         v3 = v1->f0x84_32;
     } else {
@@ -52,14 +52,14 @@ void class_1466857a0::sub_1458b2e20(void *a2)
         if (v8 != this->f0x410_32) {
             v9 = v8;
         } else {
-            sub_1431f8b80((void *)this + 1040, (v8 < 2 ? 1 : v8 >> 1) + v8);
+            sub_1431f8b80(((struct s_140003fc0_0 *)(((char *)((void *)this)) + 1040)), (v8 < 2 ? 1 : v8 >> 1) + v8);
             v9 = this->f0x414_32;
         }
         v10 = (void *)this->f0x418_64;
-        v5 = v5 + 40;
+        v5 = ((char *)(v5)) + 40;
         v11 = v6 - 40;
         this->f0x414_32 = v9 + 1;
-        *(uint64_u *)(v10 + ((uint64_t)(uint32_t)v9 << 3)) = v7;
+        *(uint64_u *)(((char *)(v10)) + ((uint64_t)(uint32_t)v9 << 3)) = v7;
         if (v6 == 40) break;
         v6 = v11;
     }
@@ -69,7 +69,7 @@ void class_1466857a0::sub_1458b2e20(void *a2)
 struct class_1466857a0 *class_1466857a0::ctor_2(uint64_t a2)
 {
     ((struct class_1466851e0 *)((struct class_1466851e0 *)this))->ctor(a2);
-    this->vt = (void *)&g_1466857a0;
+    this->vt = ((struct class_1466857a0_vtbl *)((void *)&g_1466857a0));
     this->f0x418_64 = (uint64_t)this + 1056;
     this->f0x410_64 = 2;
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
@@ -79,9 +79,9 @@ struct class_1466857a0 *class_1466857a0::ctor_2(uint64_t a2)
         this->f0x430_32 = 0;
     }
     this->f0x434_64 = 0xffffffff00000000;
-    sub_140c50080((void *)this + 1088);
+    sub_140c50080(((struct s_1409ab5e0_0 *)(((char *)((void *)this)) + 1088)));
     this->f0x460_64 = 0xbf80000000000000;
-    *(uint128_t *)((void *)this + 1104) = 0;
+    *(uint128_t *)(((char *)((void *)this)) + 1104) = 0;
     this->f0x470_64 = 4000;
     this->f0x478_32 = 0;
     this->f0x490_64 = 0x4220000041a00000;

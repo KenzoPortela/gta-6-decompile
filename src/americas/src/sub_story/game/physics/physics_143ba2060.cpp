@@ -10,7 +10,7 @@ int8_t class_146530210::vf13(void *a2, void *a3, void *a4)
         v22, v23, v26, v27, v28, v29, v30, v31, v32, v33, v34;
     uint8_t v24;
 
-    v1 = a2 + 16;
+    v1 = ((char *)(a2)) + 16;
     v2 = *(uint128_t *)v1;
     v3 = v_fmuladd32x4(u128(0x8000000080000000, 0xbf80000080000000), v_shuffle32x4(v2, v2, 2, 0, 5, 7), v_fmul32x4(v_shuffle32x4(v2, v2, 1, 2, 4, 7), 0x3f800000));
     v4 = v_shuffle32x4(v_fmul32x4(v3, v3), 0, 0, 1, 2, 7);
@@ -37,12 +37,12 @@ int8_t class_146530210::vf13(void *a2, void *a3, void *a4)
     if ((v24 & 7) != 0) {
         *(uint128_t *)a2 = v8;
         *(uint128_t *)v1 = v17;
-        *(uint128_t *)(a2 + 32) = v23;
+        *(uint128_t *)(((char *)(a2)) + 32) = v23;
         v9 = *(uint128_t *)a4;
     } else {
-        v23 = *(uint128_t *)(a2 + 32);
+        v23 = *(uint128_t *)(((char *)(a2)) + 32);
     }
-    v25 = a2 + 48;
+    v25 = ((char *)(a2)) + 48;
     v26 = *(uint128_t *)v25;
     v27 = this->f0x2c_32;
     v28 = (uint128_t)as_u32(this->f0x28_f32 - this->f0x2c_f32);

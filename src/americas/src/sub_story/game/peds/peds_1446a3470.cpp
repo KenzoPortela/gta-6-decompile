@@ -12,11 +12,11 @@ uint64_t class_146662910::vf1(uint8_t a2, struct s_1400016d0_33 *a3)
 {
     uint64_t v1;
 
-    v1 = sub_140d00420(this, a2, a3);
+    v1 = sub_140d00420(((struct class_146661070 *)(this)), a2, a3);
     if (1.0f > this->f0x8_f32) {
         v1 = sub_14526f780(a3->f0x9c_32);
         if (v1 != 0) {
-            v1 = sub_14109b1c0(sub_145451dc0(v1), 35, 0, 1000, 21);
+            v1 = sub_14109b1c0(((struct s_140876f40_0 *)(sub_145451dc0(((void *)(v1))))), 35, 0, 1000, 21);
         }
     }
     return v1;

@@ -58,7 +58,7 @@ void sub_1457e2150(struct class_146663950 *a1)
             v3 = 38;
             sub_140ecd880(a1, v3); return;
         }
-        if ((uint8_t)sub_1446d9d40(a1, 38)   != 0) {
+        if ((uint8_t)((int32_t (*)(FD_ANYARGS))sub_1446d9d40)(a1, 38)   != 0) {
             a1->f0xca_8 = a1->f0xca_8 | 2;
             v3 = 34;
         } else if ((uint8_t)sub_1446dcb60(v1, v2->f0x9c_32) == 0) {

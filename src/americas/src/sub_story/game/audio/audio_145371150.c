@@ -44,7 +44,7 @@ int32_t sub_145371150(uint8_t a1, uint16_t a2, uint64_t a3, uint64_t a4, uint64_
                 if (v8 == 0) {
                     a3 = v7;
                 } else {
-                    sub_1406ac0a0(v5->f0x18_64, v5->f0xfc_16, (uint32_t)a3,   &v9);
+                    ((void (*)(FD_ANYARGS))sub_1406ac0a0)(v5->f0x18_64, v5->f0xfc_16, (uint32_t)a3,   &v9);
                     if (f32_lessgreater(as_f32((uint32_t)v9), 0.0f) || f32_unordered(as_f32((uint32_t)v9), 0.0f)) {
                         return (uint32_t)(as_f32((uint32_t)v9) != *(float_u *)v8);
                     }

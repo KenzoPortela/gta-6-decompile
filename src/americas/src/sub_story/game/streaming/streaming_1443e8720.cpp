@@ -29,7 +29,7 @@ int8_t class_14661f930::sub_1443e8720(struct s_140001440_32 *a2)
             } else {
                 v6 = (struct s_1443e8780_1 *)v5->f0x28_64;
             }
-            v3 = (struct s_1443e8720_32 *)sub_1443e8780(this, v6);
+            v3 = (struct s_1443e8720_32 *)sub_1443e8780(((struct class_14661f7b0 *)(this)), v6);
             v4 = (uint8_t)(uint64_t)v3;
         }
         v1 = (v2 != NULL) & v4;

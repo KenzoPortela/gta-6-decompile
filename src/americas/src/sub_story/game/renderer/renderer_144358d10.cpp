@@ -9,7 +9,7 @@
 
 struct class_1465e3740 *class_1465e3740::deleting_dtor(uint32_t a2)
 {
-    this->vt = (void *)&g_1465e3740;
+    this->vt = ((struct class_1465e3740_vtbl *)((void *)&g_1465e3740));
     this->f0x3f0_64 = 256;
     this->f0xe0_64 = 16;
     ((struct class_1465e23a0 *)((struct class_1465e23a0 *)this))->dtor();

@@ -21,7 +21,7 @@ float class_1466481f0::sub_144216b70(uint32_t a2, void *a3)
     *(ptr_u *)&local_30[16] = (void *)sub_1401167b0;
     *(ptr_u *)&local_30[24] = (void *)sub_140004380;
     v1 = (struct class_146648c30 *)this->f0x8_64;
-    sub_1403567c0(a2, a3, v1->f0x8_32, v1->f0xc_32, local_30);
+    sub_1403567c0(a2, a3, v1->f0x8_32, v1->f0xc_32, ((uint64_t)(local_30)));
     v2 = local_3c;
     this->f0x10_32 = v2;
     return as_f32(v2);

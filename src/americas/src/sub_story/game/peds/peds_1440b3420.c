@@ -293,7 +293,7 @@ void sub_1440b3630(struct s_1440b3630_0 *a1, void *a2)
                             *(uint32_u *)(v53 + 44) = v71;
                             *(uint32_u *)v65 = 0;
                             if (!v70) {
-                                sub_144d9c130(v69, 0);
+                                ((void (*)(FD_ANYARGS))sub_144d9c130)(v69, 0);
                             }
                         } else {
                             *(uint32_u *)v64 = v68;

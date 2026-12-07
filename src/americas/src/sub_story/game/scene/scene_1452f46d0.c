@@ -35,19 +35,19 @@ int8_t sub_1452f46d0(struct s_1452f46d0_0 *a1, void *a2, uint64_t a3)
                 v3 = sub_14053b660(a1);
                 break;
             case 3:
-                sub_14053b630(a1, __noarg, a3,   &v3);
+                ((void (*)(FD_ANYARGS))sub_14053b630)(a1, __noarg, a3,   &v3);
                 a3 = __clobbered_r8;
                 goto continue_b4;
             case 4:
-                sub_142524ff0(a1, a2,   &v3);
+                ((void (*)(FD_ANYARGS))sub_142524ff0)(a1, a2,   &v3);
                 a3 = __clobbered_r8;
                 goto continue_b4;
             case 5:
-                sub_142525100(a1,   &v3);
+                ((void (*)(FD_ANYARGS))sub_142525100)(a1,   &v3);
                 a3 = __clobbered_r8;
                 goto continue_b4;
             case 6:
-                sub_142525160(a1,   &v3);
+                ((void (*)(FD_ANYARGS))sub_142525160)(a1,   &v3);
                 goto continue_b4;
             default:
                 __unreachable();

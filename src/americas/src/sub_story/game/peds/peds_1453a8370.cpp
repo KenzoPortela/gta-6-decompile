@@ -20,7 +20,7 @@ void sub_1453a8370(struct s_1453a8370_0 *a1, struct class_14669c1d0 *a2)
 
     VCALL(a1, 3)(a1);
     if (a2 != NULL) {
-        if ((uint8_t)sub_140731740(a2) != 0) {
+        if ((uint8_t)sub_140731740(((struct s_140731740_0 *)(a2))) != 0) {
             v1 = 0;
         } else if ((uint8_t)sub_140731740(a1) != 0) {
             v1 = 0;
@@ -31,7 +31,7 @@ void sub_1453a8370(struct s_1453a8370_0 *a1, struct class_14669c1d0 *a2)
     } else {
         v1 = 0;
     }
-    v3 = v1 + *(uint32_u *)((void *)a1 + ((uint64_t)(uint8_t)sub_140731740(a1) << 2) + 8);
+    v3 = v1 + *(uint32_u *)(((char *)((void *)a1)) + ((uint64_t)(uint8_t)sub_140731740(a1) << 2) + 8);
     v4 = __clobbered_r8;
     v5 = 0;
     v6 = 88;
@@ -64,7 +64,7 @@ void sub_1453a8370(struct s_1453a8370_0 *a1, struct class_14669c1d0 *a2)
             v13 = ((fn_t)v4)(a1, (uint32_t)v5, v4, sub_140731770);
             v4 = __clobbered_r8;
         } else {
-            v13 = sub_140731730(*(uint32_u *)(a1->f0x38_64 + v6), 160);
+            v13 = ((int32_t (*)(FD_ANYARGS))sub_140731730)(*(uint32_u *)(a1->f0x38_64 + v6), 160);
         }
     continue_b6:
         v14 = v7 + (uint32_t)v13;

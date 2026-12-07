@@ -13,7 +13,7 @@ void sub_1449954a0(void)
     uint64_t v1;
 
     *(ptr_u *)&g_14a01e4e8 = (void *)&g_1466bf8d0;
-    sub_145bf93f0(&g_14a01e540);
+    sub_145bf93f0(((struct s_140003fc0_0 *)(&g_14a01e540)));
     v1 = *(uint64_u *)&g_14a01e548;
     if (v1 != 0) {
         sub_144d9c130(v1);

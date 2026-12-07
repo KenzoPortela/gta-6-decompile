@@ -36,7 +36,7 @@ uint64_t sub_145832d20(struct s_145832d20_0 *a1, uint32_t a2)
         if (v1->f0x24_32 == v3) {
             a1->f0x2c_8 = 0;
             if ((uint8_t)sub_140005970(((uint64_t)v3 & 0xffffffffffffff00) | v1->f0x2c_8) != 0) {
-                sub_1409d2090(a1->f0x0_16,   &v4);
+                ((void * (*)(FD_ANYARGS))sub_1409d2090)(a1->f0x0_16,   &v4);
                 v5 = sub_145eb1400(a1, v1->f0x0_64);
                 a1->f0x18_f64 = as_f64((uint64_t)v4) - as_f64((uint64_t)v5) + a1->f0x18_f64;
             }

@@ -22,16 +22,16 @@ struct class_146667ae0 *class_146667ae0::ctor(struct class_1461bf888 *a2)
     struct s_144707400_32 *v3;
 
     ((struct class_1465f5630 *)((struct class_1465f5630 *)this))->ctor_2(a2);
-    this->vt = (void *)&g_146667ae0;
+    this->vt = ((struct class_146667ae0_vtbl *)((void *)&g_146667ae0));
     this->f0x1c8_64 = 0;
     this->f0x1d0_8 = 0;
     this->f0x1d4_64 = 0;
     this->f0x1dc_8 = 0;
     ((struct class_1466634f8 *)((struct class_1466634f8 *)((uint64_t)this + 480)))->ctor();
     this->f0x260_64 = 0;
-    sub_143629640((void *)this + 616, 1);
+    sub_143629640(((struct s_143629640_0 *)(((char *)((void *)this)) + 616)), 1);
     this->f0x2c0_64 = 0;
-    *(uint128_t *)((void *)this + 688) = 0;
+    *(uint128_t *)(((char *)((void *)this)) + 688) = 0;
     this->f0x2c8_32 = 0xffffffff;
     this->f0xd0_32 = (this->f0xd0_32 & 0xfffff800) | 0xf;
     if (*(int8_t *)&g_14a955011 >= 0) {
@@ -58,7 +58,7 @@ struct class_146667ae0 *class_146667ae0::deleting_dtor(uint32_t a2)
     if (a2 == 0) {
         return this;
     }
-    v1 = *(ptr_u *)&g_14ab56668;
+    v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_14ab56668));
     v2 = ((uint64_t)this - v1->f0x0_64) / v1->f0x8_32;
     v3 = (*(uint32_u *)(v1->f0x28_64 + ((uint64_t)v2 << 2)) & 0xfffe0000) | v2;
     v4 = v3 < 0xfffe0000 ? v3 + 0x20000 : (v2 & 0x1ffff) | 0x20000;
@@ -91,7 +91,7 @@ struct class_146667ae0 *class_146667ae0::vf4()
     void *v9;
     struct class_146667ae0 *v10;
 
-    v1 = *(ptr_u *)&g_14ab56668;
+    v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_14ab56668));
     v2 = v1->f0x20_64;
     for (;;) {
         if ((uint32_t)v2 == 0x1fffe) break;
@@ -105,11 +105,11 @@ struct class_146667ae0 *class_146667ae0::vf4()
             *(uint32_u *)v8 = *(uint32_u *)v8 | v1->f0x30_32;
             v9 = (void *)v1->f0x0_64;
             if (v9 == NULL) break;
-            v10 = v9 + v1->f0x8_32 * (uint32_t)v2;
+            v10 = ((struct class_146667ae0 *)(((char *)(v9)) + v1->f0x8_32 * (uint32_t)v2));
             if (v1->f0x18_64 != 0) {
                 sub_14004c030(v1, v10);
             }
-            ((struct class_146667ae0 *)(v10))->ctor((void *)this + 312);
+            ((struct class_146667ae0 *)(v10))->ctor(((struct class_1461bf888 *)(((char *)((void *)this)) + 312)));
             return v10;
         }
         v2 = v6 ? v2 : v5;

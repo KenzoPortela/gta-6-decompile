@@ -13,5 +13,5 @@ int32_t class_146534460::vf4()
     if (v1 == NULL) {
         return 0;
     }
-    return sub_140675780(v1, (void *)this + 16);
+    return sub_140675780(v1, ((char *)((void *)this)) + 16);
 }

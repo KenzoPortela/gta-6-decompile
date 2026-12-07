@@ -84,7 +84,7 @@ void sub_1454e6f10(struct class_146560330 *a1)
                     v24 = atomic_add32((uint64_t)&v23->f0x30_32, 0xffffffff);
                     if (v24 == 1) {
                         sub_144e3f350(v23);
-                        sub_144d9c130(v23, 64);
+                        ((void (*)(FD_ANYARGS))sub_144d9c130)(v23, 64);
                     }
                 continue_b20:
                     v22 = v22 + 8;

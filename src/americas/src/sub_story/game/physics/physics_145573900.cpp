@@ -24,7 +24,7 @@ struct s_14004d4a0_0 *class_146546050::vf2(struct s_1406fd100_32 *a2)
     if (v1 == 0) {
         v2 = NULL;
     } else {
-        v2 = (struct s_14027f120_0 *)sub_144e6e9f0(v1);
+        v2 = (struct s_14027f120_0 *)sub_144e6e9f0(((void *)(v1)));
     }
     v3 = a2->f0x0_32;
     v4 = (void *)a2->f0x8_64;
@@ -38,19 +38,19 @@ struct s_14004d4a0_0 *class_146546050::vf2(struct s_1406fd100_32 *a2)
             if (v3 == v5) {
                 return v2;
             }
-            v6 = v6 + 20;
+            v6 = ((char *)(v6)) + 20;
         }
     }
     if ((uint32_t)v5 == v3) {
         return v2;
     }
     for (;;) {
-        v7 = v4 + (uint64_t)(uint32_t)v5 * 20;
-        v8 = *(uint8_t *)(v7 + 16);
-        v9 = *(uint32_u *)(v7 + 4);
-        v10 = *(uint32_u *)(v7 + 8);
-        v11 = *(uint8_t *)(v7 + 18);
-        v12 = (void *)(((uint32_t)*(uint16_u *)(v7 + 14) << 2) + a2->f0x18_64);
+        v7 = ((char *)(v4)) + (uint64_t)(uint32_t)v5 * 20;
+        v8 = *(uint8_t *)(((char *)(v7)) + 16);
+        v9 = *(uint32_u *)(((char *)(v7)) + 4);
+        v10 = *(uint32_u *)(((char *)(v7)) + 8);
+        v11 = *(uint8_t *)(((char *)(v7)) + 18);
+        v12 = (void *)(((uint32_t)*(uint16_u *)(((char *)(v7)) + 14) << 2) + a2->f0x18_64);
         if (v11 == 16) {
             if (v2 == NULL) {
                 v13 = v10;
@@ -71,8 +71,8 @@ struct s_14004d4a0_0 *class_146546050::vf2(struct s_1406fd100_32 *a2)
             } else {
                 v17 = local_48;
                 *(uint32_u *)v12 = v17;
-                *(uint32_u *)(v12 + 4) = (uint32_t)(v17 >> 32);
-                *(uint32_u *)(v12 + 8) = (uint32_t)(v17 >> 64);
+                *(uint32_u *)(((char *)(v12)) + 4) = (uint32_t)(v17 >> 32);
+                *(uint32_u *)(((char *)(v12)) + 8) = (uint32_t)(v17 >> 64);
             }
         } else if (v11 == 14) {
             if (v2 == NULL) {
@@ -91,7 +91,7 @@ struct s_14004d4a0_0 *class_146546050::vf2(struct s_1406fd100_32 *a2)
                 }
                 v5 = v20;
             } else {
-                if (*(uint32_u *)(v4 + (uint64_t)v20 * 20) != 0) break;
+                if (*(uint32_u *)(((char *)(v4)) + (uint64_t)v20 * 20) != 0) break;
                 v5 = v20;
             }
         }

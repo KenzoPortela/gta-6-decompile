@@ -108,7 +108,7 @@ int8_t sub_144bb5990(void *a1, struct s_144bb5990_1 *a2, struct s_144bb5990_2 *a
     } else {
         v13 = (uint64_t)v11 << 2;
         v14 = (v13 + 15) & 0xfffffffffffffff0;
-        __chkstk(0);
+        ((void (*)(FD_ANYARGS))__chkstk)(0);
         v8 = v8 - v14;
         v12 = v8;
     }

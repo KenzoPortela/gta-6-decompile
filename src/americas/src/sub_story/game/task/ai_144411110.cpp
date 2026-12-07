@@ -25,7 +25,7 @@ int32_t class_14660deb0::vf4(struct s_144411110_1 *a2)
     struct s_144411110_38 *v21;
     bool v29;
 
-    v1 = (void *)sub_144e6ea00(a2, 0);
+    v1 = (void *)sub_144e6ea00(((struct s_14004dc20_0 *)(a2)), 0);
     if (v1 == NULL) {
         return 0;
     }
@@ -41,7 +41,7 @@ int32_t class_14660deb0::vf4(struct s_144411110_1 *a2)
     if (v4 == 0) {
         v5 = NULL;
     } else {
-        v5 = (struct s_144411110_34 *)sub_140504440(v3->f0x0_64, v3->f0x8_32, v4);
+        v5 = (struct s_144411110_34 *)sub_140504440(((void *)(v3->f0x0_64)), v3->f0x8_32, v4);
         if (v5 == NULL) {
             return 0;
         }
@@ -60,10 +60,10 @@ int32_t class_14660deb0::vf4(struct s_144411110_1 *a2)
                 v9 = (uint64_t)v8 << 3;
                 v10 = 0;
                 do {
-                    v11 = *(ptr_u *)((void *)v5 + v10);
+                    v11 = *(ptr_u *)(((char *)((void *)v5)) + v10);
                     v12 = (struct s_144411110_36 *)VCALL(v11, 7)(v11);
                     if (v12 == NULL || (v12 == v1 && this->f0x14_8 == 0)) goto continue_144411250;
-                    v13 = sub_140de5ee0(v12->f0x9c_32);
+                    v13 = ((uint64_t)(sub_140de5ee0(v12->f0x9c_32)));
                     if (v13 == 0 || *(uint32_u *)(v13 + (uint64_t)v2->f0x18_32 * 1392 + 176) != this->f0x18_32) {
                         return 0;
                     }
@@ -76,7 +76,7 @@ int32_t class_14660deb0::vf4(struct s_144411110_1 *a2)
             if (v14 == NULL) {
                 return 0;
             }
-            v15 = sub_140de5ee0(v14->f0x9c_32);
+            v15 = ((uint64_t)(sub_140de5ee0(v14->f0x9c_32)));
             if (v15 == 0) {
                 return 0;
             }
@@ -99,7 +99,7 @@ int32_t class_14660deb0::vf4(struct s_144411110_1 *a2)
     v18 = this->f0x14_8;
     v19 = this->f0x18_32;
     v20 = v17->f0x28_16;
-    v21 = *(ptr_u *)&g_14abb6918;
+    v21 = ((struct s_140001440_34 *)(*(ptr_u *)&g_14abb6918));
     v22 = 0;
     v23 = 16;
     do {
@@ -113,7 +113,7 @@ int32_t class_14660deb0::vf4(struct s_144411110_1 *a2)
         v28 = v25 * v21->f0x8_32 + (uint64_t)v27;
         v29 = v28 != (uint64_t)v1;
         if (v27 == NULL || ((v29 | v18) & 1) == 0) goto continue_144411340;
-        v30 = sub_140de5ee0(*(uint32_u *)(v28 + 156));
+        v30 = ((uint64_t)(sub_140de5ee0(*(uint32_u *)(v28 + 156))));
         if (v30 == 0 || *(uint32_u *)(v30 + (uint64_t)v2->f0x18_32 * 1392 + 176) != v19) {
             return 0;
         }

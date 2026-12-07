@@ -192,7 +192,7 @@ void sub_145375b80(struct s_145375b80_0 *a1, void *a2, struct s_145375b80_2 *a3,
     }
     v8 = local_78;
     v9 = *(uint128_t *)local_98;
-    sub_145376080((void *)a1 + 16, v9, *(uint32_u *)&local_98[4], v8, (uint32_t)(v8 >> 32), &local_7c, &local_80, &local_84, &local_88,   &v10);
+    ((void (*)(FD_ANYARGS))sub_145376080)((void *)a1 + 16, v9, *(uint32_u *)&local_98[4], v8, (uint32_t)(v8 >> 32), &local_7c, &local_80, &local_84, &local_88,   &v10);
     if ((uint8_t)v10 == 0) {
         a4->f0x72_16 = a4->f0x72_16 + 1;
         return;
@@ -305,7 +305,7 @@ void sub_145375e10(struct s_145375e10_0 *a1, void *a2, struct s_145375e10_2 *a3,
     }
     v8 = local_78;
     v9 = *(uint128_t *)local_98;
-    sub_145376080((void *)a1 + 16, v9, *(uint32_u *)&local_98[4], v8, (uint32_t)(v8 >> 32), &local_7c, &local_80, &local_84, &local_88,   &v10);
+    ((void (*)(FD_ANYARGS))sub_145376080)((void *)a1 + 16, v9, *(uint32_u *)&local_98[4], v8, (uint32_t)(v8 >> 32), &local_7c, &local_80, &local_84, &local_88,   &v10);
     if ((uint8_t)v10 != 0) {
         v11 = local_80;
         v12 = local_88;

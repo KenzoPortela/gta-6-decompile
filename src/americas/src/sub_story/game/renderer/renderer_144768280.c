@@ -254,7 +254,7 @@ void sub_144768280(uint64_t a1)
                 if (v43 != -1.0f) {
                     v44 = *(uint64_u *)(v31 + 48);
                     local_208 = *(uint128_t *)(v31 + 16);
-                    sub_1402b41b0(&local_208, v44, local_1b8,   &v13);
+                    ((void (*)(FD_ANYARGS))sub_1402b41b0)(&local_208, v44, local_1b8,   &v13);
                     if (!(v43 > *(float_u *)&local_1b8[8])) {
                         v27 = __clobbered_r8;
                     } else {

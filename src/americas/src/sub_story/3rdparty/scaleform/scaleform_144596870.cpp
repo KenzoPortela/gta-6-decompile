@@ -28,8 +28,8 @@ void sub_144596870(struct s_144596870_0 *a1, void *a2)
         v4 = v2->f0x4c_32;
     }
     v5 = (void *)v2->f0x60_64;
-    v6 = *(uint8_t *)(v5 + (uint32_t)v4);
-    v7 = *(uint8_t *)(v5 + (uint32_t)(v4 + 1));
+    v6 = *(uint8_t *)(((char *)(v5)) + (uint32_t)v4);
+    v7 = *(uint8_t *)(((char *)(v5)) + (uint32_t)(v4 + 1));
     v2->f0x4c_32 = (uint32_t)v4 + 2;
     v8 = *(ptr_u *)(a1->f0x38_64 + 56);
     v9 = (struct class_1466375f0 *)VCALL(v8, 10)(v8, 112, 0);
@@ -38,8 +38,8 @@ void sub_144596870(struct s_144596870_0 *a1, void *a2)
     if (a1->f0x3b8_32 == 0) {
         v10 = (struct s_144596870_33 *)a1->f0x38_64;
         local_2c = ((uint32_t)v7 << 8) | v6;
-        sub_1407d4e40(v10, &local_2c, v9);
+        sub_1407d4e40(((struct class_146636690 *)(v10)), &local_2c, ((struct class_146568df0 *)(v9)));
     }
-    sub_140d07710(v9);
+    sub_140d07710(((struct class_146568df0 *)(v9)));
     return;
 }

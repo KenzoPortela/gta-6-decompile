@@ -43,13 +43,13 @@ int32_t sub_145281eb0(struct class_1465f5ad0 *a1, uint64_t a2, uint64_t a3, uint
         a1->f0x174_16 = a1->f0xd8_16;
         a1->f0xd8_16 = 512;
         if (a1->f0xe0_64 != 0) {
-            sub_140004b40(&g_14abbf350);
+            sub_140004b40(((struct s_140004b40_0 *)(&g_14abbf350)));
             v3 = (struct s_1452dfd90_0 *)a1->f0xe0_64;
             if (v3 != NULL) {
-                sub_1452dfd90(v3, (void *)a1 + 224);
+                sub_1452dfd90(v3, ((char *)((void *)a1)) + 224);
             }
             a1->f0xe0_64 = 0;
-            sub_144d9dab0(&g_14abbf350);
+            sub_144d9dab0(((struct s_140004b40_0 *)(&g_14abbf350)));
             a2 = (uint32_t)a2;
             a3 = (uint32_t)a3;
         }
@@ -90,7 +90,7 @@ int32_t class_1461fcc80::vf9(uint8_t a2, uint32_t a3, uint128_t a4)
     }
     this->f0xc9_8 = this->f0xc9_8 | 2;
     this->f0xc8_8 = v3 | 0x10;
-    v4 = *(ptr_u *)*(uint64_t __seg_gs *)0x58;
+    v4 = ((struct s_1403e58c0_35 *)(*(ptr_u *)*(uint64_t __seg_gs *)0x58));
     v4->f0x12a0_32 = a4;
     v4->f0x12a4_f32 = f32_max_x86(as_f32((uint32_t)a4) * 1000.0f, 1.0f);
     if (!v2) {
@@ -100,20 +100,20 @@ int32_t class_1461fcc80::vf9(uint8_t a2, uint32_t a3, uint128_t a4)
     if (v5 < 0) {
         this->f0x14_32 = v5;
     } else {
-        v6 = *(ptr_u *)((void *)this + ((int64_t)v5 << 3) + 32);
-        v7 = (void *)this + 32;
+        v6 = ((struct class_1463ca1c0 *)(*(ptr_u *)(((char *)((void *)this)) + ((int64_t)v5 << 3) + 32)));
+        v7 = ((char *)((void *)this)) + 32;
         if (v6 == NULL) {
             sub_14529fa30(this);
             v8 = this->f0x10_32;
             this->f0x14_32 = v8;
             if (v8 < 0) goto L_b34;
-            v6 = *(ptr_u *)(v7 + ((int64_t)v8 << 3));
+            v6 = ((struct class_1463ca1c0 *)(*(ptr_u *)(((char *)(v7)) + ((int64_t)v8 << 3))));
             if (v6 == NULL) goto L_b34;
-            v9 = (void *)this + 20;
+            v9 = ((char *)((void *)this)) + 20;
             v10 = v8;
         } else {
             this->f0x14_32 = v5;
-            v9 = (void *)this + 20;
+            v9 = ((char *)((void *)this)) + 20;
             v10 = v5;
         }
         for (;;) {
@@ -136,15 +136,15 @@ int32_t class_1461fcc80::vf9(uint8_t a2, uint32_t a3, uint128_t a4)
                 if (a2 == 0) {
                     sub_14529f970(this, v6);
                     v14 = (uint64_t)(uint32_t)v10 << 3;
-                    if (*(uint64_u *)((void *)this + v14 + 32) != 0) {
-                        v15 = v7 + v14;
-                        sub_140004b40(&g_14abbf350);
-                        v16 = *(ptr_u *)v15;
+                    if (*(uint64_u *)(((char *)((void *)this)) + v14 + 32) != 0) {
+                        v15 = ((char *)(v7)) + v14;
+                        sub_140004b40(((struct s_140004b40_0 *)(&g_14abbf350)));
+                        v16 = ((struct s_1400016d0_33 *)(*(ptr_u *)v15));
                         if (v16 != NULL) {
                             sub_1452dfd90(v16, v15);
                         }
                         *(uint64_u *)v15 = 0;
-                        sub_144d9dab0(&g_14abbf350);
+                        sub_144d9dab0(((struct s_140004b40_0 *)(&g_14abbf350)));
                     }
                 }
                 if ((uint32_t)v10 == a3) {
@@ -155,7 +155,7 @@ int32_t class_1461fcc80::vf9(uint8_t a2, uint32_t a3, uint128_t a4)
                     v18 = (void *)(uint64_t)this->vt;
                     ((struct class_1461fcc80_vtbl *)v18)->vf8(this, v17, v10, v18);
                     this->f0x14_32 = a3;
-                    v6 = *(ptr_u *)((void *)this + (v10 << 3) + 32);
+                    v6 = ((struct class_1463ca1c0 *)(*(ptr_u *)(((char *)((void *)this)) + (v10 << 3) + 32)));
                     if (v6 == NULL) break;
                     if ((this->f0xc8_8 & 8) == 0) continue;
                     v19 = sub_140065eb0(v6->f0xc4_32);
@@ -163,7 +163,7 @@ int32_t class_1461fcc80::vf9(uint8_t a2, uint32_t a3, uint128_t a4)
                     if ((v13 & 8) == 0) break;
                     v20 = this->f0x10_32;
                     if (v20 < 0) break;
-                    v6 = *(ptr_u *)(v7 + ((int64_t)v20 << 3));
+                    v6 = ((struct class_1463ca1c0 *)(*(ptr_u *)(((char *)(v7)) + ((int64_t)v20 << 3))));
                     *(uint32_u *)v9 = v20;
                     if (v6 == NULL) break;
                     if ((this->f0xc8_8 & 8) == 0) {

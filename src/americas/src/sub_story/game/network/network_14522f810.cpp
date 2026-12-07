@@ -47,7 +47,7 @@ int32_t class_1467149b0::vf8()
         if (v4 == 0x1ffff) {
             return rdi;
         }
-        v5 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v3 >> 17) & 0x1f) << 3));
+        v5 = ((struct s_14000b5b0_33 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v3 >> 17) & 0x1f) << 3))));
         if (v5 == NULL) {
             return rdi;
         }
@@ -71,31 +71,31 @@ int32_t class_1467149b0::vf8()
     }
     if ((uint8_t)sub_144fc30b0(v2) != 0) {
         v9 = this->f0x10c_32;
-        sub_140004b40(&g_14ab7f9a0);
-        v10 = *(ptr_u *)&g_14a951458;
-        sub_140004b40(&g_14ab7f9a0);
+        sub_140004b40(((struct s_140004b40_0 *)(&g_14ab7f9a0)));
+        v10 = ((struct s_1406d39f0_32 *)(*(ptr_u *)&g_14a951458));
+        sub_140004b40(((struct s_140004b40_0 *)(&g_14ab7f9a0)));
         v11 = v10->f0x28c_32;
-        sub_144d9dab0(&g_14ab7f9a0);
+        sub_144d9dab0(((struct s_140004b40_0 *)(&g_14ab7f9a0)));
         if (v11 < 1) {
-            sub_144d9dab0(&g_14ab7f9a0);
+            sub_144d9dab0(((struct s_140004b40_0 *)(&g_14ab7f9a0)));
             rdi = (uint64_t)&g_14ab7f9a0;
             rdi = (rdi & 0xffffffffffffff00) | 1;
             return rdi;
         }
-        v12 = (void *)v10 + 8;
+        v12 = ((char *)((void *)v10)) + 8;
         v13 = 0;
         for (;;) {
-            v14 = *(ptr_u *)(v12 + ((uint32_t)*(uint16_u *)((void *)v10 + (v13 << 1) + 588) << 4) + 8);
+            v14 = ((struct s_14111ffd0_33 *)(*(ptr_u *)(((char *)(v12)) + ((uint32_t)*(uint16_u *)(((char *)((void *)v10)) + (v13 << 1) + 588) << 4) + 8)));
             if (v14 != NULL && (v14->f0x28_8 & 2) != 0 && v9 == v14->f0x10c_32) break;
             v13 = v13 + 1;
             if ((uint32_t)v11 == v13) {
-                sub_144d9dab0(&g_14ab7f9a0);
+                sub_144d9dab0(((struct s_140004b40_0 *)(&g_14ab7f9a0)));
                 rdi = (uint64_t)&g_14ab7f9a0;
                 rdi = (rdi & 0xffffffffffffff00) | 1;
                 return rdi;
             }
         }
-        sub_144d9dab0(&g_14ab7f9a0);
+        sub_144d9dab0(((struct s_140004b40_0 *)(&g_14ab7f9a0)));
         rdi = (uint64_t)&g_14ab7f9a0;
     }
     v15 = this->f0x124_32;
@@ -127,7 +127,7 @@ int32_t class_1467149b0::vf8()
         }
         if ((this->f0x28_8 & 0x10) == 0) {
             v21 = (void *)(uint64_t)this->vt;
-            v22 = *(uint64_u *)(v21 + 192);
+            v22 = *(uint64_u *)(((char *)(v21)) + 192);
             if (v22 == (uint64_t)sub_140004870) {
                 rdi = 0;
                 return rdi;
@@ -144,7 +144,7 @@ int32_t class_1467149b0::vf8()
                     return rdi;
                 }
             }
-            if (((uint8_t (*)(FD_ANYARGS))((fn_t)*(uint64_u *)(v21 + 200)))()   != 0) {
+            if (((uint8_t (*)(FD_ANYARGS))((fn_t)*(uint64_u *)(((char *)(v21)) + 200)))()   != 0) {
                 rdi = 0;
                 return rdi;
             }
@@ -160,11 +160,11 @@ int32_t class_1467149b0::vf8()
         }
         v24 = (void *)(uint64_t)this->vt;
         v25 = this->f0x14_f32;
-        v26 = *(uint64_u *)(v24 + 40);
+        v26 = *(uint64_u *)(((char *)(v24)) + 40);
         if (v26 != (uint64_t)sub_145ea6300) {
             v27 = ((fn_t)v26)(this);
         } else {
-            v28 = *(uint64_u *)(v24 + 32);
+            v28 = *(uint64_u *)(((char *)(v24)) + 32);
             if (v28 == (uint64_t)sub_14522fbd0) {
                 v29 = sub_14522fbd0(this);
             } else if (v28 == (uint64_t)sub_144e59bb0) {
@@ -186,11 +186,11 @@ int32_t class_1467149b0::vf8()
         }
         v30 = (void *)(uint64_t)this->vt;
         v31 = this->f0x14_f32;
-        v32 = *(uint64_u *)(v30 + 40);
+        v32 = *(uint64_u *)(((char *)(v30)) + 40);
         if (v32 != (uint64_t)sub_145ea6300) {
             v33 = ((fn_t)v32)(this);
         } else {
-            v34 = *(uint64_u *)(v30 + 32);
+            v34 = *(uint64_u *)(((char *)(v30)) + 32);
             if (v34 == (uint64_t)sub_14522fbd0) {
                 v35 = sub_14522fbd0(this);
             } else if (v34 == (uint64_t)sub_144e59bb0) {

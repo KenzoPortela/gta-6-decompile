@@ -22,7 +22,7 @@ int8_t class_146689e20::vf66()
     v4 = (uint64_t)v2 << 4;
     v5 = 0;
     do {
-        sub_140240750(this->f0x48_64, &local_38, *(uint32_u *)(v3 + v5 + 8), 1, 0,   &v1);
+        ((void (*)(FD_ANYARGS))sub_140240750)(this->f0x48_64, &local_38, *(uint32_u *)(((char *)(v3)) + v5 + 8), 1, 0,   &v1);
         v6 = (void *)local_38;
         if (v6 == NULL) goto continue_b5;
         v1 = (struct s_144879ea0_32 *)VCALL(v6, 6)(v6);

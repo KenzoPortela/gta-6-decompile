@@ -21,9 +21,9 @@ void sub_1444d2180(struct s_1444d2180_0 *a1, struct s_1444d2180_1 *a2)
         if (((a2 == NULL) | (v1 == NULL)) == 0 && (int32_t)a2->f0xc_32 >= 1) {
             *(uint64_u *)local_c8 = a2->f0x8_64;
             *(uint32_u *)&local_c8[8] = a2->f0x10_32;
-            sub_1431c7fd0(local_b8, local_c8);
+            sub_1431c7fd0(((struct s_140341340_1 *)(local_b8)), ((struct s_1403bc1c0_2 *)(local_c8)));
             ((struct class_1461bf888 *)((struct class_1461bf888 *)local_a8))->ctor_5();
-            sub_140d498f0(v1, local_b8, local_a8);
+            sub_140d498f0(v1, ((struct s_14040bfb0_1 *)(local_b8)), ((struct class_1461bf888 *)(local_a8)));
         }
     }
     return;

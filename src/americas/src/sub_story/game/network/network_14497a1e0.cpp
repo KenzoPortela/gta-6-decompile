@@ -6,5 +6,5 @@
 
 uint64_t class_14669af40::vf4()
 {
-    return sub_140bdc940(this->f0x8_64);
+    return sub_140bdc940(((void *)(this->f0x8_64)));
 }

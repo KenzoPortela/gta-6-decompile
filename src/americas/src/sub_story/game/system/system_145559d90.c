@@ -183,7 +183,7 @@ void sub_145559d90(void *a1, struct s_145559d90_1 *a2)
                 v59 = v18->f0x4_32;
                 if (v59 == v18->f0x0_32) {
                     v60 = v59 >> 1;
-                    sub_141de2780(v18, (v59 > 1 ? v60 : 1) + v59, (uint8_t)v60);
+                    ((void (*)(FD_ANYARGS))sub_141de2780)(v18, (v59 > 1 ? v60 : 1) + v59, (uint8_t)v60);
                     v61 = v18->f0x4_32;
                 } else {
                     v61 = v59;

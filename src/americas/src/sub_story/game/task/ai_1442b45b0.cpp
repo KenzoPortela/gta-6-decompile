@@ -17,13 +17,13 @@ int32_t class_1465cf850::vf4(struct s_1442b45b0_1 *a2)
     if (v1 == NULL) {
         return 0;
     }
-    v2 = sub_144e6ea00(a2, 0);
+    v2 = ((uint64_t)(sub_144e6ea00(((struct s_14004dc20_0 *)(a2)), 0)));
     if (v2 == 0) {
         return 0;
     }
-    v3 = (struct s_1442b45b0_33 *)sub_145453850(v2);
+    v3 = (struct s_1442b45b0_33 *)sub_145453850(((void *)(v2)));
     if (v3 != NULL && v3->f0x1d8_8 == 0) {
-        v4 = sub_1410c9230(v3->f0x1e0_64, v1->f0x18_32);
+        v4 = sub_1410c9230(((void *)(v3->f0x1e0_64)), v1->f0x18_32);
         return (uint32_t)((uint32_t)v4 == this->f0x14_32);
     }
     return 0;

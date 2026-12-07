@@ -17,11 +17,11 @@ void sub_1458ffe10(uint64_t a1, struct class_14638af30 *a2)
 struct class_14638af30 *class_14638af30::ctor()
 {
     ((struct class_14638ae70 *)((struct class_14638ae70 *)this))->ctor_2();
-    this->vt = (void *)&g_14638af30;
-    *(uint64_u *)((void *)this + 48) = 0xbf800000bf800000;
-    *(uint64_u *)((void *)this + 56) = 0xbf800000bf800000;
-    *(uint64_u *)((void *)this + 64) = 0x3f8000003f800000;
-    *(uint64_u *)((void *)this + 72) = 0x3f8000003f800000;
+    this->vt = ((struct class_14638af30_vtbl *)((void *)&g_14638af30));
+    *(uint64_u *)(((char *)((void *)this)) + 48) = 0xbf800000bf800000;
+    *(uint64_u *)(((char *)((void *)this)) + 56) = 0xbf800000bf800000;
+    *(uint64_u *)(((char *)((void *)this)) + 64) = 0x3f8000003f800000;
+    *(uint64_u *)(((char *)((void *)this)) + 72) = 0x3f8000003f800000;
     this->f0x58_64 = 0;
     this->f0x60_32 = 0;
     this->f0x50_8 = 1;

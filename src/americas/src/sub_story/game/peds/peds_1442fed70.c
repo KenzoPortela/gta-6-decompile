@@ -187,7 +187,7 @@ void sub_1442fed70(struct class_1465c89f0 *a1, uint8_t a2, uint128_t a3)
                                 *(uint8_t *)&local_118[9] = *(uint8_t *)&local_118[9] | 0x80;
                             } else {
                                 v44 = (struct s_1442fed70_47 *)v20->f0x228_64;
-                                v45 = (struct s_140c05810_0 *)sub_140c05930(v44->f0x0_32, 0);
+                                v45 = (struct s_140c05810_0 *)((void * (*)(FD_ANYARGS))sub_140c05930)(v44->f0x0_32, 0);
                                 if (v45 == NULL) {
                                     v46 = 0;
                                 } else {

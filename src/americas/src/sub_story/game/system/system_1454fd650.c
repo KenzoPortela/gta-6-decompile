@@ -82,7 +82,7 @@ void sub_1454fd650(void *a1, struct s_1454fd650_1 *a2, uint16_t a3)
         v14 = as_f32((uint32_t)v5);
     } else {
         v15 = v_shuffle32x4(v5, v5, 1, 1, 3, 3);
-        sub_14513c360(*(uint64_u *)&local_379[41], a3, insert128(v15, as_u32(as_f32((uint32_t)v15) - v6), 0, 32), v6 + as_f32((uint32_t)v15), local_32c, &local_330,   &v11,   &v10);
+        ((void (*)(FD_ANYARGS))sub_14513c360)(*(uint64_u *)&local_379[41], a3, insert128(v15, as_u32(as_f32((uint32_t)v15) - v6), 0, 32), v6 + as_f32((uint32_t)v15), local_32c, &local_330,   &v11,   &v10);
         v16 = *(uint128_t *)a2;
         v12 = a2->f0x44_f32;
         v13 = *(uint32_u *)local_32c;

@@ -1127,7 +1127,7 @@ int8_t sub_14531a690(struct s_14531a690_0 *a1, uint64_t a2, uint64_t a3, void *a
         } else {
             v8 = *(uint128_t *)a4;
             v9 = v4 << 6;
-            __chkstk(0);
+            ((void (*)(FD_ANYARGS))__chkstk)(0);
             v6 = (uint64_t)local_68 - v9;
             v10 = *(float_u *)(__clobbered_r10 + 4);
             if (!(v10 > 0.0f)) {

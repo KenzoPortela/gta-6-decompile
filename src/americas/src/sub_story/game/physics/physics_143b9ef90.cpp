@@ -11,7 +11,7 @@ uint64_t class_146533490::vf4(void *a2)
     uint64_t v3;
     uint32_t v4, v5;
 
-    v1 = *(ptr_u *)a2;
+    v1 = ((struct s_143b9ef90_32 *)(*(ptr_u *)a2));
     if (v1 == NULL) {
         return 0;
     }

@@ -32,7 +32,7 @@ uint64_t class_1465c9ca0::vf1(struct s_14002dec0_36 *a2)
     uint8_t local_70[24];
     uint8_t local_58[32];
 
-    v1 = (struct s_1442fd280_32 *)sub_144e6ea00(a2, 0);
+    v1 = (struct s_1442fd280_32 *)sub_144e6ea00(((struct s_14004dc20_0 *)(a2)), 0);
     if (v1 == NULL) {
         return (uint64_t)v1;
     }
@@ -54,7 +54,7 @@ uint64_t class_1465c9ca0::vf1(struct s_14002dec0_36 *a2)
                 v8 = (uint64_t)v6 << 3;
                 v9 = 0;
                 do {
-                    v10 = *(ptr_u *)(v7 + v9);
+                    v10 = ((struct s_1402d7080_32 *)(*(ptr_u *)(((char *)(v7)) + v9)));
                     if (v10 != NULL) {
                         v4 = (struct s_1442fd280_37 *)VCALL(v10, 0)(v10, 0x1da56761);
                         if ((uint8_t)(uint64_t)v4 != 0) goto break_b20;
@@ -76,7 +76,7 @@ uint64_t class_1465c9ca0::vf1(struct s_14002dec0_36 *a2)
                 v14 = (uint64_t)v12 << 3;
                 v15 = 0;
                 do {
-                    v10 = *(ptr_u *)(v13 + v15);
+                    v10 = ((struct s_1402d7080_32 *)(*(ptr_u *)(((char *)(v13)) + v15)));
                     if (v10 != NULL) {
                         v2 = (struct s_1442fd280_33 *)VCALL(v10, 0)(v10, 0x1da56761);
                         if ((uint8_t)(uint64_t)v2 != 0) goto break_b20;
@@ -96,7 +96,7 @@ break_b20:
     if (v17 == 0x1ffff) {
         return v17;
     }
-    v18 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v16 >> 17) & 0x1f) << 3));
+    v18 = ((struct s_140001440_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v16 >> 17) & 0x1f) << 3))));
     if (v18 == NULL) {
         return v17;
     }
@@ -113,8 +113,8 @@ break_b20:
         return v17;
     }
     v22 = (uint32_t)v17 * v18->f0x8_32;
-    v23 = v21 + v22;
-    if (*(uint8_t *)(v23 + 48) != 2) {
+    v23 = ((char *)(v21)) + v22;
+    if (*(uint8_t *)(((char *)(v23)) + 48) != 2) {
         v1 = (struct s_1442fd280_32 *)v22;
     } else {
         v24 = (struct s_1442fd280_40 *)sub_144dd7540(v1->f0x9c_32);
@@ -132,7 +132,7 @@ break_b20:
                 *(ptr_u *)&local_58[16] = (void *)sub_141b7b630;
                 *(ptr_u *)&local_70[16] = v23;
                 *(ptr_u *)&local_58[24] = (void *)sub_140004380;
-                v1 = (struct s_1442fd280_32 *)sub_1402e5b80(4, local_58);
+                v1 = (struct s_1442fd280_32 *)sub_1402e5b80(4, ((struct s_140007b80_0 *)(local_58)));
             }
         }
     }

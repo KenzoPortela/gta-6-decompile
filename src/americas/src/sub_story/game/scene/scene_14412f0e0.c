@@ -445,7 +445,7 @@ void sub_14412f800(struct class_1465aac30 *a1)
         v9 = as_f32(rsqrtss(as_u32(v8)));
         v10 = insert128(0x800000, (uint32_t)-(int32_t)(1.1754944e-38f <= v8), 0, 32) & insert128(0xbf000000, as_u32(f32_fma(f32_fma(v9 * v9 * v8, -0.5f, 0.5f), v9, v9) * v8), 0, 32);
     } else {
-        sub_144e638b0(v5,   &v10);
+        ((__regs_t (*)(FD_ANYARGS))sub_144e638b0)(v5,   &v10);
     }
     v11 = insert128(v10, as_u32(as_f32((uint32_t)v10) * 0.2f), 0, 32);
     v12 = *(uint128_t *)(sub_144da3240(a1->f0x40_64) + 80);
@@ -541,6 +541,6 @@ void sub_14412fc90(struct s_14412fc90_0 *a1, uint8_t a2)
     v1 = a2 ^ 1;
     a1->f0x2b2_8 = v1;
     v2 = (struct s_1452cda60_0 *)a1->f0x48_64;
-    v3 = (struct s_1452cda60_1 *)sub_1452cda10(a1->f0x40_64, v1);
+    v3 = (struct s_1452cda60_1 *)((void * (*)(FD_ANYARGS))sub_1452cda10)(a1->f0x40_64, v1);
     sub_1452cda60(v2, v3, 1, 1); return;
 }

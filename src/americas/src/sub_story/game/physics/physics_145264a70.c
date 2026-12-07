@@ -86,7 +86,7 @@ void sub_145264a70(uint64_t a1, struct s_145264a70_1 *a2)
                         }
                     }
                 } else {
-                    sub_1408762e0(a2,   &v5);
+                    ((void (*)(FD_ANYARGS))sub_1408762e0)(a2,   &v5);
                     if (a2->f0x40_64 == 0) {
                         return;
                     }

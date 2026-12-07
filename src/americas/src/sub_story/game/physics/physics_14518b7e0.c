@@ -136,7 +136,7 @@ int8_t sub_14518b820(struct s_14518b820_0 *a1, uint8_t a2)
     } else if (*(uint32_u *)(*(uint64_u *)&g_147be02c8 + (uint64_t)v29 * 20) == 0) {
         v21 = v29;
     } else {
-        sub_142b97cf0(v29,   &v21);
+        ((void (*)(FD_ANYARGS))sub_142b97cf0)(v29,   &v21);
         a1->f0x9c_32 = 0xffffffff;
     }
     return a1->f0xab_8 & 1;

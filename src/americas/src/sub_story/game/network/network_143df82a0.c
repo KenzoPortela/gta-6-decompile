@@ -9,5 +9,5 @@ uint64_t sub_143df82a0(void *a1)
     struct s_143df82a0_32 *v1;
 
     v1 = *(ptr_u *)a1;
-    return sub_1400f2130(v1->f0x0_64, v1->f0x8_64);
+    return ((uint64_t (*)(FD_ANYARGS))sub_1400f2130)(v1->f0x0_64, v1->f0x8_64);
 }

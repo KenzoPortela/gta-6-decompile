@@ -38,7 +38,7 @@ void sub_1450785a0(struct s_1450785a0_0 *a1, void *a2, struct s_1450785a0_2 *a3,
             }
         }
         sub_145078970(&local_78, v2, 0, 0xffffffff);
-        sub_1401b8af0(&local_78, a2, v3, 255);
+        ((void (*)(FD_ANYARGS))sub_1401b8af0)(&local_78, a2, v3, 255);
         return;
     }
     v4 = (uint8_t)(v2->f0x4_8 - 23) < 18 ? a4 : 0xffffffff;

@@ -14,5 +14,5 @@ void class_14654dae0::vf12()
         v1 = atomic_cas32((uint64_t)&self->f0x124_32, 1, 4);
         return;
     }
-    sub_143da14e0((void *)self + 292); return;
+    sub_143da14e0(((char *)((void *)self)) + 292); return;
 }

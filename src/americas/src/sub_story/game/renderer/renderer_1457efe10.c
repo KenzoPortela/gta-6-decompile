@@ -20,7 +20,7 @@ void sub_1457efe40(struct s_1457efe40_0 *a1)
 {
     uint64_t v1;
 
-    sub_144ed0ab0(0,   &v1);
+    ((__regs_t (*)(FD_ANYARGS))sub_144ed0ab0)(0,   &v1);
     a1->f0x198_32 = v1;
     return;
 }

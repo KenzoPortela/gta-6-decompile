@@ -17,7 +17,7 @@ int32_t class_1465cae90::vf4(struct s_14004dc20_0 *a2)
     if (v1 == NULL) {
         v2 = 0;
     } else {
-        v3 = sub_144d9f7c0(v1->f0x9c_32);
+        v3 = ((uint64_t)(sub_144d9f7c0(v1->f0x9c_32)));
         if (v3 == 0) {
             v2 = 0;
         } else {

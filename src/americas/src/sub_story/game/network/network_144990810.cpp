@@ -15,8 +15,8 @@ uint64_t class_146542c80::vf1(struct s_14004dc20_0 *a2)
     v1 = (struct s_144990810_32 *)sub_144e6ea00(a2, 0);
     if (v1 != NULL) {
         v1 = (struct s_144990810_32 *)sub_144eda820(v1->f0x9c_32);
-        if (v1 != NULL && this->f0x10_8 != (uint8_t)((*(uint32_u *)((void *)v1 + 16) >> 6) & 1)) {
-            return sub_142964af0(v1);
+        if (v1 != NULL && this->f0x10_8 != (uint8_t)((*(uint32_u *)(((char *)((void *)v1)) + 16) >> 6) & 1)) {
+            return sub_142964af0(((struct s_142964af0_0 *)(v1)));
         }
     }
     return (uint64_t)v1;

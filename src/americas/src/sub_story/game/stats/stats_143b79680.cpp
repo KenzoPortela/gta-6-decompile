@@ -10,14 +10,14 @@ void class_14652d710::dtor()
     uint64_t v1, v2;
     void *v3;
 
-    this->vt = (void *)&g_14652d710;
+    this->vt = ((struct class_14652d710_vtbl *)((void *)&g_14652d710));
     v1 = this->f0x8_64;
     if (v1 != 0) {
-        sub_144d9c130(v1, 32);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 32);
     }
     v2 = this->f0x18_64;
     if (v2 != 0) {
-        sub_144d9c130(v2, 8);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v2, 8);
     }
     v3 = (void *)this->f0x40_64;
     if (v3 == NULL) {

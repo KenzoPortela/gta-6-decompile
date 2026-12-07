@@ -22,7 +22,7 @@ struct class_14669dd20 *class_1466a2110::vf1()
 
     v1 = this->f0x20_32;
     if (v1 <= 5) {
-        v2 = *(uint128_t *)((void *)this + 16);
+        v2 = *(uint128_t *)(((char *)((void *)this)) + 16);
         switch ((uint64_t)v1) {
         case 0:
             v3 = v_fmul32x4(v2, u128(0x3bb60b603bb60b60, 0x3bb60b603bb60b60));
@@ -166,8 +166,8 @@ struct class_14669dd20 *class_1466a2110::vf1()
     v120 = (struct class_14669dd20 *)sub_144f97130(32);
     if (v120 != NULL) {
         local_58 = xmm6;
-        sub_1415d0f00((void *)v120 + 16, &local_58);
-        v120->vt = (void *)&g_14669dd20;
+        sub_1415d0f00(((char *)((void *)v120)) + 16, &local_58);
+        v120->vt = ((struct class_14669dd20_vtbl *)((void *)&g_14669dd20));
     }
     return v120;
 }

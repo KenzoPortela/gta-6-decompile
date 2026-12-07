@@ -52,7 +52,7 @@ int8_t sub_145720830(struct class_1463fba30 *a1, void *a2, void *a3)
                     v9 = v8 + v5 * v4->f0x8_32;
                     sub_144f92060(v9, &local_38);
                     *(uint128_t *)a2 = local_38;
-                    sub_14075e560(v9,   &v10);
+                    ((__regs_t (*)(FD_ANYARGS))sub_14075e560)(v9,   &v10);
                     v11 = 1;
                     *(uint32_u *)a3 = v10;
                     return v11;
@@ -97,7 +97,7 @@ void sub_145720910(struct s_145720910_0 *a1, struct s_145720910_1 *a2, void *a3,
     sub_140b9cc10(local_d8, (__clobbered_rdx & 0xffffffffffff0000) | 1, &local_118, v4, v2);
     sub_1408fd100(local_d8, &local_118);
     *(uint128_t *)a3 = local_118;
-    sub_1408fd270(local_d8,   &v5);
+    ((float (*)(FD_ANYARGS))sub_1408fd270)(local_d8,   &v5);
     *(uint32_u *)a4 = v5;
     return;
 }

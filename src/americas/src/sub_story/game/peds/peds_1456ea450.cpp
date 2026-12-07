@@ -26,15 +26,15 @@ void sub_1456ea450(struct s_1456ea450_0 *a1, uint32_t a2, struct s_1456ea450_2 *
     v2 = (struct class_1466dfb20 *)sub_141711af0();
     if (v2 != NULL) {
         ((struct class_1465c1168 *)((struct class_1465c1168 *)v2))->ctor();
-        v2->vt = (void *)&g_1466dfb20;
-        *(v256_u *)((void *)v2 + 48) = *(v256_u *)((void *)a3 + 48);
+        v2->vt = ((struct class_1466dfb20_vtbl *)((void *)&g_1466dfb20));
+        *(v256_u *)(((char *)((void *)v2)) + 48) = *(v256_u *)(((char *)((void *)a3)) + 48);
         v2->f0x50_64 = a3->f0x50_64;
         v3 = (struct s_1450caf90_0 *)a3->f0x58_64;
         v2->f0x58_64 = (uint64_t)v3;
         if (v3 != NULL) {
-            sub_1450caf90(v3, (void *)v2 + 88);
+            sub_1450caf90(v3, ((char *)((void *)v2)) + 88);
         }
-        *(uint128_t *)((void *)v2 + 96) = *(uint128_t *)((void *)a3 + 96);
+        *(uint128_t *)(((char *)((void *)v2)) + 96) = *(uint128_t *)(((char *)((void *)a3)) + 96);
     }
     if (a1->f0x48_64 != (uint64_t)v2) {
         a1->f0x48_64 = (uint64_t)v2;

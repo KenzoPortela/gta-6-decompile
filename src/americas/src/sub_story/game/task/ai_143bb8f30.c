@@ -61,10 +61,10 @@ void sub_143bb8f30(void)
                 v12 = v12 - 1792;
             } while (v12 != 0);
         }
-        sub_144d9c130(v2, 128);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v2, 128);
         v1 = *(ptr_u *)&g_149975a58;
     }
-    sub_144d9c130(v1, 16);
+    ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 16);
     *(uint64_u *)&g_149975a58 = 0;
     return;
 }

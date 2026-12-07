@@ -19,7 +19,7 @@ void sub_144a0ad50(struct s_144a0ad50_0 *a1, void *a2)
         *(uint32_u *)(v3 + 1272) = 0;
         *(ptr_u *)(v3 + 1232) = (void *)&g_1466c7008;
         *(v256_u *)v4 = v256(0, 0, 0, 0);
-        sub_1451b9ca0(v4, a2, (uint8_t)v2);
+        ((uint128_t (*)(FD_ANYARGS))sub_1451b9ca0)(v4, a2, (uint8_t)v2);
         a1->f0x2c0_8 = 1;
     }
     return;

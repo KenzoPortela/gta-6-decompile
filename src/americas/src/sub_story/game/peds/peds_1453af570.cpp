@@ -19,14 +19,14 @@ int8_t class_1466784a0::vf3()
     if (v1 == NULL) {
         return 1;
     }
-    sub_140b56a70(v1->f0x1c_32, v1->f0x20_64, local_28);
+    sub_140b56a70(v1->f0x1c_32, v1->f0x20_64, ((struct s_14001b020_1 *)(local_28)));
     v2 = *(uint32_u *)&local_28[8];
     if (v2 != 0) {
-        v3 = *(ptr_u *)local_28;
+        v3 = ((struct s_14021e4b0_1 *)(*(ptr_u *)local_28));
         v4 = ((uint64_t)v2 << 4) + ((uint64_t)v2 << 6);
         do {
             sub_1407361a0(this, v3);
-            v3 = (void *)v3 + 80;
+            v3 = ((struct s_14021e4b0_1 *)(((char *)((void *)v3)) + 80));
             v4 = v4 - 80;
         } while (v4 != 0);
     }

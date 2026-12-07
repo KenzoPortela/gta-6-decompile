@@ -12,7 +12,7 @@ int32_t class_1465cb9c0::vf4(struct s_14004dc20_0 *a2)
     uint32_t v1, v3;
     struct s_1442e8170_33 *v2;
 
-    v1 = *(uint32_u *)(sub_144e6ea00(a2, 0) + 156);
+    v1 = *(uint32_u *)(((char *)(sub_144e6ea00(a2, 0))) + 156);
     v2 = (struct s_1442e8170_33 *)sub_1454f3a40(v1);
     if (v2 == NULL) {
         v3 = 0;

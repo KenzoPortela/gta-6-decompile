@@ -176,7 +176,7 @@ int8_t sub_145589030(void)
                 *(uint32_u *)v36 = v40;
                 sub_144ff6c20(local_e30);
                 sub_1451d82e0(local_e30, v41, local_e90, 0);
-                sub_144edb2c0(local_e30, &local_e68, &local_e58, 0);
+                ((void * (*)(FD_ANYARGS))sub_144edb2c0)(local_e30, &local_e68, &local_e58, 0);
                 v43 = local_e58;
                 *(uint128_t *)(g_14929c380 + v37) = local_e58;
                 v44 = 0.5f * *(float_u *)(v41 + 72);

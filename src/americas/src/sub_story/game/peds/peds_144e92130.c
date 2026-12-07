@@ -111,7 +111,7 @@ int8_t sub_144e92310(struct s_144e92310_0 *a1, uint64_t a2, float a3, uint64_t a
     } else {
         v8 = v2 >> 1;
         v9 = (v2 > 1 ? v8 : 1) + v2;
-        v1 = (struct s_144e92310_32 *)sub_144d9c140(4, ((uint64_t)v9 << 2) + ((uint64_t)v9 << 3), (uint8_t)v8);
+        v1 = (struct s_144e92310_32 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c140)(4, ((uint64_t)v9 << 2) + ((uint64_t)v9 << 3), (uint8_t)v8);
         v10 = a1->f0x4_32;
         if (v10 != 0) {
             memcpy(v1, a1->f0x8_64, ((uint64_t)v10 << 2) + ((uint64_t)v10 << 3));

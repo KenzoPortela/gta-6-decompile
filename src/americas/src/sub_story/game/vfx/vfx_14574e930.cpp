@@ -20,8 +20,8 @@ struct class_14639b1f0 *class_14639b1c0::vf1()
 
 struct class_14639b1f0 *class_14639b1f0::ctor(struct class_14639b1c0 *a2)
 {
-    ((struct class_14639b670 *)((struct class_14639b670 *)this))->ctor(a2);
-    this->vt = (void *)&g_14639b1f0;
+    ((struct class_14639b670 *)((struct class_14639b670 *)this))->ctor(((struct class_14639af80 *)(a2)));
+    this->vt = ((struct class_14639b1f0_vtbl *)((void *)&g_14639b1f0));
     this->f0x10_64 = (uint64_t)a2;
     this->f0x18_16 = 1;
     return this;

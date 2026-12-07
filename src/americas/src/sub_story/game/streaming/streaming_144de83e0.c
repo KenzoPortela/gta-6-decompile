@@ -52,7 +52,7 @@ void sub_144de83e0(struct s_144de83e0_0 *a1, struct s_144de83e0_1 *a2)
             ((fn_t)v13)(v12);
         } else {
             v14 = v12->f0x8_64;
-            if (sub_144de8620(240)   != v14) {
+            if (((uint64_t (*)(FD_ANYARGS))sub_144de8620)(240)   != v14) {
                 v15 = (uint64_t)v12->vt->vf7;
                 if (v15 != (uint64_t)class_14630f5d0__vf7) {
                     if (v15 != (uint64_t)sub_144e89130) {
@@ -73,7 +73,7 @@ void sub_144de83e0(struct s_144de83e0_0 *a1, struct s_144de83e0_1 *a2)
         } else {
             v20 = atomic_add32((uint64_t)&v12->f0x10_32, 0xffffffff);
             if (v20 == 1) {
-                v21 = sub_144de8620(112);
+                v21 = ((uint64_t (*)(FD_ANYARGS))sub_144de8620)(112);
                 v22 = atomic_cas64((uint64_t)&v12->f0x8_64, v21, 0xffffffffffffffff);
                 v23 = (uint64_t)v12->vt->vf8;
                 if (v23 != (uint64_t)class_14630f5d0__vf8) {

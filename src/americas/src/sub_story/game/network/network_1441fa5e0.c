@@ -93,7 +93,7 @@ void *sub_1441fa5e0(void *a1, void *a2)
         } while (v5 != v9);
     }
     local_98 = *(uint128_t *)((void *)v1 + 112);
-    sub_144dc3790(&local_98, &local_128, 255);
+    ((uint128_t (*)(FD_ANYARGS))sub_144dc3790)(&local_98, &local_128, 255);
     v10 = *(uint128_t *)((void *)v3 + 0x30650);
     v11 = v_fadd32x4(local_128, *(uint128_u *)((void *)v3 + 0x35a70));
     if (*(uint8_t *)(sub_144f68150() + 119) != 0) {
@@ -107,7 +107,7 @@ void *sub_1441fa5e0(void *a1, void *a2)
     sub_1405f6b30(&local_128, &local_a8, &local_b8, 0.75f, __unset(stack_28));
     v13 = v5 < 64 ? v5 : 64;
     v14 = v13 * 48;
-    __chkstk((uint8_t)v13);
+    ((void (*)(FD_ANYARGS))__chkstk)((uint8_t)v13);
     v15 = v7 - v14;
     *(uint64_u *)local_c8 = v7;
     *(uint32_u *)&local_d8[8] = 0;

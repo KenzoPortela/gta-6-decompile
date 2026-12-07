@@ -9,7 +9,7 @@ void *sub_145613760(struct s_145613760_0 *a1)
     void *v1;
     struct s_145613760_0 *v2;
 
-    v1 = (void *)sub_1456136d0(a1->f0x10_64 + 1, 0);
+    v1 = (void *)((void * (*)(FD_ANYARGS))sub_1456136d0)(a1->f0x10_64 + 1, 0);
     if (v1 != NULL) {
         if (a1->f0x18_64 < 16) {
             v2 = a1;

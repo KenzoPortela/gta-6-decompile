@@ -11,7 +11,7 @@ int8_t class_14668b920::vf2()
     int32_t v1;
     uint16_t v2, v3;
 
-    sub_144e4eea0((void *)this + 64, rdx);
+    sub_144e4eea0(((struct s_140311890_0 *)(((char *)((void *)this)) + 64)), rdx);
     v1 = this->f0x18_32;
     v2 = this->f0x8_16;
     if ((*(uint8_t *)(*(uint64_u *)(v1 > -1 ? (uint64_t)&g_149fe5f78 : (uint64_t)&g_149fe64f0) + ((uint32_t)v1 & 0x7fffffff) + 8) & 8) != 0) {

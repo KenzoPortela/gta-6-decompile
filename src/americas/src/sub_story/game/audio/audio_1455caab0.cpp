@@ -24,7 +24,7 @@ uint64_t class_1465ba3d0::vf6(uint64_t a2)
     v4 = (uint64_t)v2 << 3;
     v5 = 0;
     do {
-        v6 = *(ptr_u *)(v3 + v5);
+        v6 = ((struct s_140521ec0_0 *)(*(ptr_u *)(((char *)(v3)) + v5)));
         v1 = *(uint64_u *)(v6->f0x0_64 + 48);
         if (v1 != (uint64_t)sub_141015ba0) {
             v1 = ((fn_t)v1)(v6);

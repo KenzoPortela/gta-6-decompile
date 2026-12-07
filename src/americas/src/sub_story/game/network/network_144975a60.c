@@ -55,7 +55,7 @@ void sub_144975a60(void *a1)
                 if (v9 != NULL) {
                     sub_144d9c130(v9);
                 }
-                sub_144d9c130(v7, 32);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v7, 32);
                 v5 = v5 - 1;
                 v7 = v8;
             } while (v7 != NULL);

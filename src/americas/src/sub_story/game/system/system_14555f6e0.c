@@ -15,7 +15,7 @@ void sub_14555f6e0(struct s_14555f6e0_0 *a1)
 
     v1 = *(uint128_t *)((void *)a1 + 4608);
     v2 = (struct s_14555f6e0_32 *)a1->f0x1180_64;
-    sub_1451941d0(v2,   &v3);
+    ((void (*)(FD_ANYARGS))sub_1451941d0)(v2,   &v3);
     v4 = (struct s_14555f6e0_33 *)v2->f0x8_64;
     v5 = sub_145194190(v4->f0x90_32, v4->f0x9c_32, v2->f0x48_32);
     v6 = (void *)v2 + 16;

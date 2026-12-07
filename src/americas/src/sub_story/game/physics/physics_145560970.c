@@ -42,7 +42,7 @@ void *sub_145560970(struct s_145560970_0 *a1, uint32_t a2)
         v6 = v5;
     } else {
         v7 = v5 >> 1;
-        sub_1456f42f0((void *)a1 + 16, (v5 > 1 ? v7 : 1) + v5, (uint8_t)v7);
+        ((void (*)(FD_ANYARGS))sub_1456f42f0)((void *)a1 + 16, (v5 > 1 ? v7 : 1) + v5, (uint8_t)v7);
         v6 = a1->f0x14_32;
     }
     v8 = (struct s_145560970_32 *)a1->f0x18_64;

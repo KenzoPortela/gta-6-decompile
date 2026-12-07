@@ -12,7 +12,7 @@ void *class_1467404c0::vf27(void *a2)
 
     ((struct class_14673d360 *)((struct class_14673d360 *)this))->vf27(a2);
     v1 = *(ptr_u *)a2;
-    sub_145490090(v1 + 96, (void *)this + 96);
-    sub_145490090(v1 + 128, (void *)this + 128);
+    sub_145490090(((struct s_14041fc70_0 *)(((char *)(v1)) + 96)), ((struct s_140d5fa90_0 *)(((char *)((void *)this)) + 96)));
+    sub_145490090(((struct s_14041fc70_0 *)(((char *)(v1)) + 128)), ((struct s_140d5fa90_0 *)(((char *)((void *)this)) + 128)));
     return a2;
 }

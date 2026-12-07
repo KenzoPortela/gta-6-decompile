@@ -9,7 +9,7 @@ void *class_146289450::vf62()
 {
     struct s_1456cdcf0_32 *v1;
 
-    v1 = (struct s_1456cdcf0_32 *)sub_145403e20(this);
+    v1 = (struct s_1456cdcf0_32 *)sub_145403e20(((struct class_14625ec90 *)(this)));
     if (v1 == NULL || v1->f0x30_8 != 3) {
         v1 = NULL;
     }

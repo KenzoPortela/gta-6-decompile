@@ -15,7 +15,7 @@ uint64_t sub_144967450(struct s_145a8b920_0 *a1, uint64_t a2, uint64_t a3, void 
 
     local_18 = *(uint128_t *)a5;
     local_28 = *(uint128_t *)a4;
-    sub_145bab840(a1, a2, a3, &local_28, &local_18,   &v1);
+    ((uint64_t (*)(FD_ANYARGS))sub_145bab840)(a1, a2, a3, &local_28, &local_18,   &v1);
     return v1;
 }
 

@@ -20,7 +20,7 @@ void *class_146689120::vf8(void *a2)
         *(uint32_u *)a2 = v2;
         return a2;
     }
-    v3 = *(ptr_u *)&g_14ab7f648;
+    v3 = ((struct s_140001440_34 *)(*(ptr_u *)&g_14ab7f648));
     v4 = v1 & 0x1ffff;
     v5 = *(uint32_u *)(v3->f0x28_64 + ((uint64_t)v4 << 2));
     if ((v1 ^ v5) > 0x1ffff) {
@@ -36,7 +36,7 @@ void *class_146689120::vf8(void *a2)
         if (v7 == NULL) {
             v2 = 0;
         } else {
-            v8 = (struct s_14487d3a0_33 *)sub_144f1b9b0(*(uint16_u *)(v7 + v4 * v3->f0x8_32 + 76));
+            v8 = (struct s_14487d3a0_33 *)sub_144f1b9b0(*(uint16_u *)(((char *)(v7)) + v4 * v3->f0x8_32 + 76));
             if (v8 == NULL) {
                 v2 = 0;
             } else {

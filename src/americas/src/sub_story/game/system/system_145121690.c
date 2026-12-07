@@ -186,7 +186,7 @@ void sub_145121980(void *a1, struct s_144db9200_0 *a2, uint32_t a3, uint8_t a4, 
             if (v17 != 0x24e6a171024e6a) {
                 v18 = (struct s_145121980_33 *)sub_144f97130(1776);
                 *(uint64_u *)((void *)v18 + 32) = v1;
-                memset((void *)v18 + 40, 0, 1736,   &v19);
+                memset((void *)v18 + 40, 0, 1736);
                 v18->f0x0_64 = (uint64_t)v11;
                 *(ptr_u *)((void *)v18 + 16) = v11;
                 *(uint16_u *)((void *)v18 + 24) = 0;
@@ -228,7 +228,7 @@ void sub_145121980(void *a1, struct s_144db9200_0 *a2, uint32_t a3, uint8_t a4, 
                 v13 = v18;
                 goto L_b23;
             }
-            sub_1422158b0(  &v25);
+            ((void (*)(FD_ANYARGS))sub_1422158b0)(  &v25);
             v26 = (struct s_145121980_33 *)__clobbered_rcx;
             v27 = (struct s_145121980_33 *)__clobbered_r8;
             v28 = (struct s_145121980_34 *)__clobbered_rdx;

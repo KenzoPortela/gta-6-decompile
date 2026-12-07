@@ -9,7 +9,7 @@
 uint64_t sub_14515da50(struct s_14515dac0_0 *a1, struct s_14515da80_0 *a2)
 {
     sub_14515dac0(a1, a2);
-    return sub_14515da80(a2, (void *)a1 + 64);
+    return ((uint64_t (*)(FD_ANYARGS))sub_14515da80)(a2, (void *)a1 + 64);
 }
 
 void sub_14515da80(struct s_14515da80_0 *a1, struct s_14515da80_1 *a2)

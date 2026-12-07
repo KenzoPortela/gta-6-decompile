@@ -227,7 +227,7 @@ break_b41:
         if (v64 == 0) {
             v65 = 0xffffffff;
         } else {
-            v65 = (uint32_t)sub_144da2350(sub_144da8e10(v64, 255), 255);
+            v65 = (uint32_t)((void * (*)(FD_ANYARGS))sub_144da2350)(((void * (*)(FD_ANYARGS))sub_144da8e10)(v64, 255), 255);
         }
     } else {
         v65 = 0xffffffff;

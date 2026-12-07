@@ -23,12 +23,12 @@ struct s_144380370_0 *sub_144380370(struct s_144380370_0 *a1, struct s_141c17100
         v1 = NULL;
     } else {
         ((struct class_1465e78a0 *)((struct class_1465e78a0 *)((uint64_t)v1 + 8)))->ctor();
-        v1->vt = (void *)&g_1465e9140;
+        v1->vt = ((struct class_1465e9140_vtbl *)((void *)&g_1465e9140));
         ((struct class_1465e8500 *)((struct class_1465e8500 *)((uint64_t)v1 + 72)))->ctor();
         ((struct class_1465e8510 *)((struct class_1465e8510 *)((uint64_t)v1 + 88)))->ctor();
         v2 = 2;
     }
-    sub_141c17100(a1, v2, v1, a2);
+    sub_141c17100(a1, v2, ((struct class_1465eaa20 *)(v1)), a2);
     v3 = (struct s_144380370_32 *)a1->f0x20_64;
     v3->f0x50_64 = a3->f0x8_64;
     v3->f0x60_64 = a4->f0x8_64;

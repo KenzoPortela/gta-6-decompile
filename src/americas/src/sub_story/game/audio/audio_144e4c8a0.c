@@ -81,7 +81,7 @@ void sub_144e4c9f0(struct s_144e4c9f0_0 *a1)
     }
     v1 = *(uint64_u *)(a1->f0x0_64 + 96);
     if (v1 == 0x144e4ca10) {
-        sub_144e4ca20(a1, 16); return;
+        ((void (*)(FD_ANYARGS))sub_144e4ca20)(a1, 16); return;
     }
     ((fn_t)v1)(a1, 0x144e4ca10); return;
 }

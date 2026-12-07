@@ -234,7 +234,7 @@ void sub_1451e9ff0(struct s_1451e9ff0_0 *a1, void *a2)
         if (a1->f0x110_64 != 0) {
             a1->f0xa8c_f32 = f32_max_x86(v76, v75);
         }
-        sub_1451ea910(v63, v2,   &v77);
+        ((void (*)(FD_ANYARGS))sub_1451ea910)(v63, v2,   &v77);
         a1->f0xa90_f32 = f32_max_x86(f32_fma(as_f32((uint32_t)~(int32_t)-(int32_t)(v53 < 0.0f) & as_u32(f32_min_x86(1.0f, v53))), f32_fma(as_f32((uint32_t)v77), 0.017453292f, -0.7853982f), 0.7853982f), v71 + 0.01f);
         a1->f0xa98_32 = 0;
         v78 = *(uint128_t *)a2;
@@ -306,7 +306,7 @@ void sub_1451ea880(struct s_1451ea880_0 *a1)
     v4 = v_shuffle32x4(v3, v3, 0, 0, 0, 0);
     *(uint128_u *)((void *)a1 + 2684) = v4;
     a1->f0xa8c_32 = v4;
-    sub_1451ea910(v2, 0, 0,   &v5);
+    ((void (*)(FD_ANYARGS))sub_1451ea910)(v2, 0, 0,   &v5);
     a1->f0xa90_f32 = as_f32((uint32_t)v5) * 0.017453292f;
     a1->f0xa94_64 = 0x3edf66f3;
     *(uint64_u *)((void *)a1 + 2720) = 0;

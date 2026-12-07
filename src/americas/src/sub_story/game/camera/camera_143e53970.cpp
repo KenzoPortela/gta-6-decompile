@@ -17,9 +17,9 @@ int32_t class_14655ce30::vf14()
     v3 = 0;
     v4 = v1;
     do {
-        v5 = *(ptr_u *)(v2 + (v3 << 3));
-        if (v5 != NULL && *(uint8_t *)(v5 + 48) == 6) {
-            v6 = v5 + 1021;
+        v5 = *(ptr_u *)(((char *)(v2)) + (v3 << 3));
+        if (v5 != NULL && *(uint8_t *)(((char *)(v5)) + 48) == 6) {
+            v6 = ((char *)(v5)) + 1021;
             *(uint8_t *)v6 = *(uint8_t *)v6 & 0xdf;
             v4 = this->f0x10_32;
         }

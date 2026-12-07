@@ -74,7 +74,7 @@ void sub_144f23ad0(void)
                 if (v13 != 0) {
                     v14 = (uint32_t)v13 - 1;
                     v12->f0x8_16 = v14;
-                    sub_144f23d20((uint8_t)v14);
+                    ((void (*)(FD_ANYARGS))sub_144f23d20)((uint8_t)v14);
                     v15 = *(uint32_u *)&g_149c3a8fc == 0;
                 } else {
                     if (v11 != NULL) {

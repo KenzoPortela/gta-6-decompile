@@ -16,7 +16,7 @@ uint64_t class_1465c4920::vf1(struct s_14004dc20_0 *a2)
     if (v1 != NULL) {
         v1 = (struct s_14432f390_32 *)sub_144d9f7c0(v1->f0x9c_32);
         if (v1 != NULL) {
-            return sub_1409e9e00((void *)v1 + 8144, this->f0x10_8);
+            return sub_1409e9e00(((struct s_140030170_0 *)(((char *)((void *)v1)) + 8144)), this->f0x10_8);
         }
     }
     return (uint64_t)v1;

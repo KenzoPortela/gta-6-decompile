@@ -52,7 +52,7 @@ struct s_144da2740_16 *sub_144da2740(void)
         *(uint32_u *)&g_149e4651c = v4;
         *(uint128_u *)v5 = 0;
         *(uint64_u *)v1 = v5;
-        sub_144d9dab0(&g_149e46720, (uint8_t)v4);
+        ((void * (*)(FD_ANYARGS))sub_144d9dab0)(&g_149e46720, (uint8_t)v4);
         v2 = *(ptr_u *)v1;
     }
     v6 = v2->f0x8_32;

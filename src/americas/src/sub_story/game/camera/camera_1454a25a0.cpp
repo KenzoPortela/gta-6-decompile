@@ -41,7 +41,7 @@ void sub_1454a25a0(void *a1, struct s_1454a25a0_1 *a2)
     v1 = (struct s_1450af310_0 *)sub_144fdf400(a2->f0x9c_32);
     v2 = 0;
     do {
-        v3 = *(ptr_u *)(a1 + v2);
+        v3 = ((struct s_140006c10_32 *)(*(ptr_u *)(((char *)(a1)) + v2)));
         if (v3 == NULL) goto continue_b2;
         v4 = (struct s_1454a25a0_33 *)sub_144ed0b20(v3->f0xc_32);
         if (v4 == NULL) goto continue_b2;
@@ -56,7 +56,7 @@ void sub_1454a25a0(void *a1, struct s_1454a25a0_1 *a2)
         if ((uint8_t)sub_1450af310(v1, 147, 0) != 0) {
             if ((uint8_t)sub_140c458e0(v5, a2) != 0) {
                 ((struct class_1462607c0 *)((struct class_1462607c0 *)&local_168))->ctor(v5, a2);
-                sub_14082e1f0(&local_168, -1.0f);
+                sub_14082e1f0(((struct class_14626cb90 *)(&local_168)), -1.0f);
                 if ((uint8_t)sub_140dc0a70(v9, a2, &local_168) != 0) {
                     sub_14082e8f0(a2, &local_168);
                 }
@@ -72,7 +72,7 @@ void sub_1454a25a0(void *a1, struct s_1454a25a0_1 *a2)
         if ((uint8_t)sub_1450af310(v1, 401, 0) == 0) goto continue_b2;
         if ((uint8_t)sub_140c457a0(v5) == 0) goto continue_b2;
         ((struct class_146260d30 *)((struct class_146260d30 *)&local_168))->ctor(v5);
-        sub_14082e1f0(&local_168, -1.0f);
+        sub_14082e1f0(((struct class_14626cb90 *)(&local_168)), -1.0f);
         if ((uint8_t)sub_140dc0a70(v9, a2, &local_168) != 0) {
             sub_14082e8f0(a2, &local_168);
         }

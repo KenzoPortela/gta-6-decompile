@@ -10,7 +10,7 @@ int8_t sub_14409c790(struct s_14409c790_0 *a1, struct s_14409c790_1 *a2)
     uint32_t v1, v2;
     uint64_t v3, v4, v5, v6, v7, v8, v9, v10, v11;
 
-    if ((uint8_t)((struct class_1465a28e0 *)((struct class_1465a28e0 *)a1))->vf4(a2) == 0) {
+    if ((uint8_t)((struct class_1465a28e0 *)((struct class_1465a28e0 *)a1))->vf4(((struct s_1400f5270_32 *)(a2))) == 0) {
         return 0;
     }
     v1 = a1->f0x1c_32;

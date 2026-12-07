@@ -52,7 +52,7 @@ int8_t sub_143dd5900(void *a1, struct s_140468000_0 *a2)
         v3 = 1;
         v4 = 233;
     }
-    sub_1402675a0(v2, v3, __noarg, v4, local_38, local_30, v1);
+    ((uint64_t (*)(FD_ANYARGS))sub_1402675a0)(v2, v3, __noarg, v4, local_38, local_30, v1);
     return 0;
 }
 

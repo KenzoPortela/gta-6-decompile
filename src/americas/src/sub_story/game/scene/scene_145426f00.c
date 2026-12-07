@@ -42,7 +42,7 @@ void sub_145426f00(uint32_t a1)
                             return;
                         }
                         v18 = (v15 & 0xf) * 48 + ((uint64_t)v4 + (uint64_t)(v17 >> 4) * 784);
-                        sub_14093e4a0(*(uint32_u *)(v18 + 44), *(uint64_u *)(v18 + 48), 255);
+                        ((void (*)(FD_ANYARGS))sub_14093e4a0)(*(uint32_u *)(v18 + 44), *(uint64_u *)(v18 + 48), 255);
                         v19 = *(uint32_u *)(v18 + 24);
                         v20 = *(ptr_u *)(v18 + 32);
                         v21 = v19 << 4;

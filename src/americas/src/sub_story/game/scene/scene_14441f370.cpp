@@ -33,7 +33,7 @@ uint64_t class_146607a30::vf4(struct s_14004dc20_0 *a2)
         return (v2 & 0xffffffffffffff00) | ((uint8_t)v2 & 1);
     }
     v4 = (struct s_144e2d5a0_0 *)sub_144edcaf0(v3);
-    v5 = sub_144e2d5a0(v4, v3->f0x8_64 & 0xfffffffffffffff0, local_14, 0, 0,   &v6);
+    v5 = ((uint128_t (*)(FD_ANYARGS))sub_144e2d5a0)(v4, v3->f0x8_64 & 0xfffffffffffffff0, local_14, 0, 0,   &v6);
     v7 = this->f0x14_f32;
     if (0.001f >= f32_max_x86(as_f32(as_u32(v7) ^ 0x80000000), v7)) {
         v8 = this->f0x18_f32;

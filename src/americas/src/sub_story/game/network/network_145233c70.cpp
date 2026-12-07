@@ -11,17 +11,17 @@
 struct class_14668b7a0 *class_14668b7a0::ctor_2(uint64_t a2, uint8_t a3, uint8_t a4)
 {
     ((struct class_14668b6e0 *)((struct class_14668b6e0 *)this))->ctor_2(a2, a3, a4);
-    this->vt = (void *)&g_14668b7a0;
-    *(uint128_u *)((void *)this + 216) = 0;
+    this->vt = ((struct class_14668b7a0_vtbl *)((void *)&g_14668b7a0));
+    *(uint128_u *)(((char *)((void *)this)) + 216) = 0;
     this->f0xe5_64 = 0;
     return this;
 }
 
 struct class_14668b6e0 *class_14668b6e0::ctor_2(uint64_t a2, uint8_t a3, uint8_t a4)
 {
-    ((struct class_14668b560 *)((struct class_14668b560 *)this))->ctor_4(a2, a3, 2);
-    this->vt = (void *)&g_14668b6e0;
-    sub_145233d00((void *)this + 64, a2, a4);
+    ((struct class_14668b560 *)((struct class_14668b560 *)this))->ctor_4(((void *)(a2)), a3, 2);
+    this->vt = ((struct class_14668b6e0_vtbl *)((void *)&g_14668b6e0));
+    sub_145233d00(((struct s_140311890_0 *)(((char *)((void *)this)) + 64)), a2, a4);
     this->f0xd0_16 = 0;
     return this;
 }

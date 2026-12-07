@@ -102,7 +102,7 @@ L_b12:
         if (v19 != NULL) {
             do {
                 v20 = (struct s_1452e12a0_33 *)v19->f0x8_64;
-                sub_144d9c130(v19, 16);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v19, 16);
                 v16 = v16 - 1;
                 v19 = v20;
             } while (v19 != NULL);
@@ -226,7 +226,7 @@ void sub_1452e14a0(void *a1, struct s_1452e14a0_1 *a2, struct s_1452e14a0_2 *a3)
                 if ((uint8_t)sub_144f9fed0(v17) != 0 && v17->f0x28_32 != 3) {
                     if ((uint8_t)sub_145074090(v17, 0) != 0) {
                         sub_1452e1b20(local_218);
-                        sub_145071950(a2, v17, local_218, 1,   &v18);
+                        ((uint64_t (*)(FD_ANYARGS))sub_145071950)(a2, v17, local_218, 1,   &v18);
                         *(uint8_t *)&local_218[364] = 1;
                         v19 = *(uint8_t *)&local_218[175];
                         if ((v19 & (uint8_t)v6) == 1) {

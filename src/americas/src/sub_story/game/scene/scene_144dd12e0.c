@@ -26,7 +26,7 @@ int8_t sub_144dd12e0(void *a1, struct s_144dd12e0_1 *a2)
             v5 = a2->f0x10_64;
             v1 = *(ptr_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3));
             if (v1->f0x8_8 == 0) {
-                sub_1455db994(  &v1);
+                ((void (*)(FD_ANYARGS))sub_1455db994)(  &v1);
             }
         } else {
             v2 = *(uint128_t *)a2;

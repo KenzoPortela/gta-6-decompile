@@ -18,12 +18,12 @@ void class_1465c5f50::vf1(struct s_14004dc20_0 *a2)
     uint8_t v1;
 
     v1 = this->f0x10_8;
-    sub_1443139f0(sub_144e6ea20(a2, 0), v1); return;
+    sub_1443139f0(((struct s_1400016d0_33 *)(sub_144e6ea20(a2, 0))), v1); return;
 }
 
 struct class_14659e650 *class_1465c5f50__vf6(void)
 {
-    return *(ptr_u *)&g_146cbec98;
+    return ((struct class_14659e650 *)(*(ptr_u *)&g_146cbec98));
 }
 
 void sub_1443139f0(struct s_1443139f0_0 *a1, uint8_t a2)
@@ -44,7 +44,7 @@ void sub_1443139f0(struct s_1443139f0_0 *a1, uint8_t a2)
     }
     v2 = (struct s_142da5bb0_0 *)sub_14520f7a0(a1->f0x9c_32);
     if (v2 != NULL) {
-        v3 = *(ptr_u *)sub_142da4c20(v2, 1);
+        v3 = ((struct s_14000cce0_37 *)(*(ptr_u *)sub_142da4c20(v2, 1)));
         if (v3 != NULL && (v3->f0xd3_8 & 0x10) != 0) {
             sub_142da5bb0(v2, 0); return;
         }

@@ -52,7 +52,7 @@ uint64_t sub_145251010(struct s_145251010_0 *a1, struct s_145251030_1 *a2, struc
     if (v1 != (uint64_t)class_14667eb80__vf45) {
         return ((fn_t)v1)(a1, a2, a3, class_14667eb80__vf45);
     }
-    return class_14667eb80__vf45((struct class_14667eb80 *)a1, a2, a3, class_14667eb80__vf45);
+    return ((uint64_t (*)(FD_ANYARGS))class_14667eb80__vf45)((struct class_14667eb80 *)a1, a2, a3, class_14667eb80__vf45);
 }
 
 uint64_t class_14667eb80__vf45(struct class_14667eb80 *self, struct s_145251030_1 *a2, struct s_145251030_2 *a3)

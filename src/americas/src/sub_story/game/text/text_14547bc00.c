@@ -94,7 +94,7 @@ void sub_14547bc00(struct s_14547bc00_0 *a1, void *a2)
             if ((v6 & 1) == 0) {
                 if (v2 == 123) {
                     if (v7 != a2) {
-                        sub_140b5db40(a1, v7, a2 - (uint64_t)v7,   &v8);
+                        ((void (*)(FD_ANYARGS))sub_140b5db40)(a1, v7, a2 - (uint64_t)v7,   &v8);
                         v2 = __clobbered_rdx;
                     }
                     a2 = a2 + 1;

@@ -5,5 +5,5 @@
 
 void class_1463ade30::vf27(void *a2)
 {
-    sub_1405e6470(*(uint64_u *)a2, (void *)this + 72); return;
+    sub_1405e6470(((struct s_140163360_0 *)(*(uint64_u *)a2)), ((char *)((void *)this)) + 72); return;
 }

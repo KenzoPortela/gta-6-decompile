@@ -10,7 +10,7 @@ struct class_146528500 *sub_143a93f90(void)
 {
     struct class_146528500 *v1;
 
-    v1 = (struct class_146528500 *)sub_144d9c160(64, 16);
+    v1 = (struct class_146528500 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(64, 16);
     if (v1 == NULL) {
         return v1;
     }
@@ -65,7 +65,7 @@ struct class_1465284f0 *sub_143a940e0(void)
 {
     struct class_1465284f0 *v1;
 
-    v1 = (struct class_1465284f0 *)sub_144d9c160(48, 16);
+    v1 = (struct class_1465284f0 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(48, 16);
     if (v1 == NULL) {
         return v1;
     }
@@ -107,7 +107,7 @@ struct class_1465284e0 *sub_143a941e0(void)
 {
     struct class_1465284e0 *v1;
 
-    v1 = (struct class_1465284e0 *)sub_144d9c160(16, 8);
+    v1 = (struct class_1465284e0 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(16, 8);
     if (v1 == NULL) {
         return v1;
     }

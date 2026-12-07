@@ -25,6 +25,6 @@ struct s_1455617e0_0 *sub_1455617e0(struct s_1455617e0_0 *a1, void *a2)
         __trap("bp");
     }
     v4 = ((uint64_t)a2 - v3->f0x18_64) / v3->f0x20_32;
-    a1->f0xc_16 = (uint16_t)sub_144db6ef0(v4, __noarg);
+    a1->f0xc_16 = (uint16_t)((int32_t (*)(FD_ANYARGS))sub_144db6ef0)(v4, __noarg);
     return a1;
 }

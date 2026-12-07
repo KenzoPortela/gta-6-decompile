@@ -19,7 +19,7 @@ struct class_14667fa28 *class_14667fa28::deleting_dtor(uint32_t a2)
     struct s_144815050_33 *v10, *v11;
     struct s_144815050_34 *v18;
 
-    this->vt = (void *)&g_14667fa28;
+    this->vt = ((struct class_14667fa28_vtbl *)((void *)&g_14667fa28));
     this->vf1();
     v1 = this->f0x7a_16;
     v2 = (void *)this->f0x70_64;
@@ -27,10 +27,10 @@ struct class_14667fa28 *class_14667fa28::deleting_dtor(uint32_t a2)
         v3 = (uint32_t)v1 << 4;
         v4 = 0;
         for (;;) {
-            v5 = v2 + v4;
-            v6 = *(ptr_u *)v5;
+            v5 = ((char *)(v2)) + v4;
+            v6 = ((struct s_14023db00_34 *)(*(ptr_u *)v5));
             if (v6 != NULL && (v6->f0x6c_8 & 4) == 0) {
-                if (*(uint8_t *)(v5 + 12) != 1) {
+                if (*(uint8_t *)(((char *)(v5)) + 12) != 1) {
                     __trap("bp");
                 }
                 VCALL(v6, 0)(v6, 1);
@@ -41,7 +41,7 @@ struct class_14667fa28 *class_14667fa28::deleting_dtor(uint32_t a2)
         }
     }
     if (v2 != NULL) {
-        sub_144d9c130(v2);
+        sub_144d9c130(((uint64_t)(v2)));
     }
     this->f0x70_64 = 0;
     this->f0x78_32 = 0;
@@ -50,11 +50,11 @@ struct class_14667fa28 *class_14667fa28::deleting_dtor(uint32_t a2)
         v8 = 0;
         v9 = v7;
         do {
-            v10 = *(ptr_u *)(this->f0x80_64 + (v8 << 3));
+            v10 = ((struct s_144815050_33 *)(*(ptr_u *)(this->f0x80_64 + (v8 << 3))));
             if (v10 == NULL) goto continue_b16;
             do {
                 v11 = (struct s_144815050_33 *)v10->f0x8_64;
-                sub_144d9c130(v10, 16);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v10, 16);
                 v10 = v11;
             } while (v10 != NULL);
             v9 = this->f0x88_32;
@@ -75,10 +75,10 @@ struct class_14667fa28 *class_14667fa28::deleting_dtor(uint32_t a2)
         v15 = (uint32_t)v13 << 4;
         v16 = 0;
         for (;;) {
-            v17 = v14 + v16;
-            v18 = *(ptr_u *)v17;
+            v17 = ((char *)(v14)) + v16;
+            v18 = ((struct s_14023db00_34 *)(*(ptr_u *)v17));
             if (v18 != NULL && (v18->f0x6c_8 & 4) == 0) {
-                if (*(uint8_t *)(v17 + 12) != 1) {
+                if (*(uint8_t *)(((char *)(v17)) + 12) != 1) {
                     __trap("bp");
                 }
                 VCALL(v18, 0)(v18, 1);
@@ -88,12 +88,12 @@ struct class_14667fa28 *class_14667fa28::deleting_dtor(uint32_t a2)
             if (v15 == v16) break;
         }
         if (v14 != NULL) {
-            sub_144d9c130(v14);
+            sub_144d9c130(((uint64_t)(v14)));
         }
     }
     ((struct class_14667fa38 *)((struct class_14667fa38 *)this))->dtor();
     if (a2 != 0) {
-        sub_1400bc0e0(this);
+        sub_1400bc0e0(((uint64_t)(this)));
     }
     return this;
 }

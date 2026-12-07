@@ -153,5 +153,5 @@ uint64_t sub_1454c1c20(void)
     v31 = (int64_t)*(int32_u *)&g_14a210d10 * 11280 + (uint64_t)g_148fe70e4;
     v32 = *(uint32_u *)v31;
     *(uint32_u *)v31 = 0;
-    return sub_144d9dab0(&g_1487ba8c8, v32);
+    return ((void * (*)(FD_ANYARGS))sub_144d9dab0)(&g_1487ba8c8, v32);
 }

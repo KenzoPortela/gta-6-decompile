@@ -18,7 +18,7 @@ struct class_1465599e0 *class_1465599e0::vf3()
     if (v1 == NULL) {
         return v1;
     }
-    v1->vt = (void *)&g_1465599e0;
+    v1->vt = ((struct class_1465599e0_vtbl *)((void *)&g_1465599e0));
     v1->f0x8_64 = 0;
     v1->f0x10_32 = 0;
     v2 = this->f0x10_16;
@@ -31,7 +31,7 @@ struct class_1465599e0 *class_1465599e0::vf3()
         do {
             v6 = (void *)(v4 + v5);
             if (v6 != NULL) {
-                sub_143e27c30(v6);
+                sub_143e27c30(((struct s_143e27c30_0 *)(v6)));
             }
             v5 = v5 + 56;
         } while (v3 != v5);
@@ -39,16 +39,16 @@ struct class_1465599e0 *class_1465599e0::vf3()
         v7 = (void *)this->f0x8_64;
         v8 = 0;
         do {
-            v9 = v7 + v8;
+            v9 = ((char *)(v7)) + v8;
             v10 = *(v256_u *)v9;
             v11 = (void *)(v4 + v8);
-            *(v256_u *)(v11 + 24) = *(v256_u *)(v9 + 24);
+            *(v256_u *)(((char *)(v11)) + 24) = *(v256_u *)(((char *)(v9)) + 24);
             *(v256_u *)v11 = v10;
             v8 = v8 + 56;
         } while (v3 != v8);
     }
-    v12 = *(v256_u *)((void *)this + 24);
-    *(v256_u *)((void *)v1 + 48) = *(v256_u *)((void *)this + 48);
-    *(v256_u *)((void *)v1 + 24) = v12;
+    v12 = *(v256_u *)(((char *)((void *)this)) + 24);
+    *(v256_u *)(((char *)((void *)v1)) + 48) = *(v256_u *)(((char *)((void *)this)) + 48);
+    *(v256_u *)(((char *)((void *)v1)) + 24) = v12;
     return v1;
 }

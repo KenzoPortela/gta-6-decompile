@@ -37,7 +37,7 @@ void sub_1457227c0(struct s_1457227c0_0 *a1, void *a2)
         v4 = (struct s_143a01940_16 *)sub_145722790((void *)a1 + 576);
     }
     if (v4 != NULL) {
-        sub_144d9c130(v4, 16);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v4, 16);
     }
     sub_144d9dab0(v1); return;
 }

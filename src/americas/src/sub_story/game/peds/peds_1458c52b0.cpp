@@ -11,7 +11,7 @@
 
 uint64_t sub_1458c52b0(void *a1, uint32_t a2)
 {
-    return ((struct class_146504e78 *)((struct class_146504e78 *)((uint64_t)a1 - 96)))->deleting_dtor(a2);
+    return ((uint64_t)(((struct class_146504e78 *)((struct class_146504e78 *)((uint64_t)a1 - 96)))->deleting_dtor(a2)));
 }
 
 struct class_146504e78 *class_146504e78::deleting_dtor(uint32_t a2)
@@ -20,7 +20,7 @@ struct class_146504e78 *class_146504e78::deleting_dtor(uint32_t a2)
 
     this->dtor();
     if (a2 != 0) {
-        v1 = *(ptr_u *)&g_148fe0fc0;
+        v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_148fe0fc0));
         sub_14553e520(v1, this);
         if (v1->f0x18_64 != 0) {
             sub_140189080(v1, this);
@@ -31,10 +31,10 @@ struct class_146504e78 *class_146504e78::deleting_dtor(uint32_t a2)
 
 void class_146504e78::dtor()
 {
-    this->vt = (void *)&g_146504e78;
+    this->vt = ((struct class_146504e78_vtbl *)((void *)&g_146504e78));
     this->f0x60_64 = (uint64_t)&g_146504e80;
     if (this->f0x68_8 == 1) {
-        sub_142760250(this->f0x8_32, 128);
+        ((void (*)(FD_ANYARGS))sub_142760250)(this->f0x8_32, 128);
     }
     ((struct class_1462e74b8 *)((struct class_1462e74b8 *)this))->dtor(); return;
 }

@@ -26,7 +26,7 @@ void sub_143c298f0(struct s_143c298f0_0 *a1)
             v4 = v3->f0x30_8;
             v5 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)v4 << 3));
             v6 = (uint32_t)(((uint64_t)v3 - v5->f0x0_64) / v5->f0x8_32) & 0x1ffff;
-            sub_1439d6ba0((((uint32_t)v4 & 0x1f) << 17) | v6 | ((*(uint32_u *)(v5->f0x28_64 + ((uint64_t)v6 << 2)) << 5) & 0xffc00000), 0); return;
+            ((void (*)(FD_ANYARGS))sub_1439d6ba0)((((uint32_t)v4 & 0x1f) << 17) | v6 | ((*(uint32_u *)(v5->f0x28_64 + ((uint64_t)v6 << 2)) << 5) & 0xffc00000), 0); return;
         }
     }
     return;

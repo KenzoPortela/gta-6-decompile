@@ -27,7 +27,7 @@ void class_14670da90::vf5(uint64_t a2, void *a3, uint32_t a4)
     if (!(as_f32(((uint32_t (*)(FD_ANYARGS))this->vt->vf4)(this)) > 0.0f)) {
         return;
     }
-    v2 = (struct s_144c9d350_33 *)sub_14503fa30(a3 + 80);
+    v2 = (struct s_144c9d350_33 *)sub_14503fa30(((struct s_1403805c0_0 *)(((char *)(a3)) + 80)));
     if (v2 == NULL) {
         return;
     }

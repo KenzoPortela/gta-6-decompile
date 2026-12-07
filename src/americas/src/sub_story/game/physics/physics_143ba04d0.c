@@ -13,7 +13,7 @@ void sub_143ba04d0(uint64_t a1, struct s_143ba04d0_1 *a2)
 
     v1 = a2->f0x30_64;
     if (v1 != 0) {
-        sub_144d9c130(v1, 1);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 1);
     }
     v2 = a2->f0x2a_16;
     if (v2 != 0) {
@@ -23,7 +23,7 @@ void sub_143ba04d0(uint64_t a1, struct s_143ba04d0_1 *a2)
         do {
             v6 = *(uint64_u *)(v3 + v5 + 8);
             if (v6 != 0) {
-                sub_144d9c130(v6, 1);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v6, 1);
             }
             v5 = v5 + 64;
         } while (v4 != v5);
@@ -41,7 +41,7 @@ void sub_143ba04d0(uint64_t a1, struct s_143ba04d0_1 *a2)
     do {
         v11 = v10->f0x20_64;
         if (v11 != 0) {
-            sub_144d9c130(v11, 1);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v11, 1);
         }
         v12 = v10->f0x1a_16;
         if (v12 == 0) goto continue_b20;
@@ -51,7 +51,7 @@ void sub_143ba04d0(uint64_t a1, struct s_143ba04d0_1 *a2)
         do {
             v16 = *(uint64_u *)(v13 + v15 + 8);
             if (v16 != 0) {
-                sub_144d9c130(v16, 1);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v16, 1);
             }
             v15 = v15 + 64;
         } while (v14 != v15);

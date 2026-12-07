@@ -277,7 +277,7 @@ void sub_144a62ab0(struct class_1466cd2f0 *a1)
     v6 = as_f32(rsqrtss(as_u32(v5)));
     v7 = insert128(0x800000, (uint32_t)-(int32_t)(1.1754944e-38f <= v5), 0, 32) & insert128(0xbf000000, as_u32(f32_fma(f32_fma(v6 * v6 * v5, -0.5f, 0.5f), v6, v6) * v5), 0, 32);
     v8 = sub_14515d8c0(a1->f0x8_64);
-    sub_1451afee0(v2, v7, 5.0f, (uint8_t)v8,   &v9);
+    ((__regs_t (*)(FD_ANYARGS))sub_1451afee0)(v2, v7, 5.0f, (uint8_t)v8,   &v9);
     local_8c = 0;
     v10 = (struct s_144a62ab0_32 *)a1->f0x8_64;
     v11 = (struct s_144eb6c10_0 *)sub_144f85630(v10->f0x9c_32);

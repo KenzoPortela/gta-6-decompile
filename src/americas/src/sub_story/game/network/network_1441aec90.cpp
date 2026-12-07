@@ -14,11 +14,11 @@ void sub_1441aec90(void *a1, uint64_t a2, struct class_1462e6510 *a3)
     uint32_t v2, v4;
     struct s_1441aec90_33 *v3;
 
-    v1 = *(ptr_u *)a1;
+    v1 = ((struct s_14000c2f0_35 *)(*(ptr_u *)a1));
     if (a3 == NULL) {
         v2 = 0x1ffff;
     } else {
-        v3 = *(ptr_u *)&g_14abbe2e8;
+        v3 = ((struct s_1400019e0_34 *)(*(ptr_u *)&g_14abbe2e8));
         v4 = (uint32_t)(((uint64_t)a3 - v3->f0x0_64) / v3->f0x8_32) & 0x1ffff;
         v2 = (*(uint32_u *)(v3->f0x28_64 + ((uint64_t)v4 << 2)) & 0xfffe0000) | v4;
     }

@@ -81,7 +81,7 @@ void *sub_14535c380(void *a1, struct s_14535c380_1 *a2)
             v3 = (struct s_14535c380_33 *)atomic_cas64((uint64_t)a1, 0, (uint64_t)v1);
             if (-(uint64_t)v3 != 0) {
                 sub_140004390(v1);
-                sub_144d9c130(v1, 144);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 144);
             }
         }
     }

@@ -133,7 +133,7 @@ L_b2:
     v9 = a2->f0x8_32;
     v10 = (void *)v2 + ((uint64_t)v5 << 5);
     v11 = v10 + 16;
-    *(uint64_u *)v11 = sub_14515bd50(v8, v9, __noarg);
+    *(uint64_u *)v11 = ((void * (*)(FD_ANYARGS))sub_14515bd50)(v8, v9, __noarg);
     *(ptr_u *)(v10 + 24) = a1;
     v12 = *(ptr_u *)(v8->f0x20_64 + 24);
     if (v12 == NULL) {

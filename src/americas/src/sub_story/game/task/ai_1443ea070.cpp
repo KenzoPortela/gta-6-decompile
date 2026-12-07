@@ -30,12 +30,12 @@ int32_t class_14661f270::vf4(struct s_14004dc20_0 *a2)
         v3 = (struct s_1443ea070_34 *)v2->f0x10c8_64;
         if (v3 != NULL) {
             if ((uint8_t)sub_14501bbd0(v3->f0xfc0_32, v3->f0x1010_8) != 0) {
-                v4 = *(uint128_t *)((void *)v3 + 5104);
+                v4 = *(uint128_t *)(((char *)((void *)v3)) + 5104);
                 v5 = this->f0x14_32;
                 v6 = rcpps(u128(0x4200000042000000, 0x4200000042000000));
                 v7 = v_fround_rtz32x4(v_fmul32x4(v_fmuladd32x4(v_fmuladd32x4(v_fneg32x4(v6), u128(0x4200000042000000, 0x4200000042000000), u128(0x3f8000003f800000, 0x3f8000003f800000)), v6, v6), v4));
                 v8 = v_truncsats32to16x4(v_ftosi_rtz32x4(v7));
-                local_28 = *(uint128_t *)((void *)v1 + 112);
+                local_28 = *(uint128_t *)(((char *)((void *)v1)) + 112);
                 local_38 = v_shuffle32x4(v_shuffle32x4(v4, v_fmuladd32x4(v_fneg32x4(v7), u128(0x4200000042000000, 0x4200000042000000), v4), 4, 5, 2, 3), ((uint128_t)v8 << 64) | v8, 0, 1, 2, 4);
                 v9 = sub_1443e9d30(&local_28, &local_38, v5);
                 return v9;

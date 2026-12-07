@@ -107,7 +107,7 @@ int32_t sub_144ed3dd0(uint64_t a1, uint64_t a2, struct s_144ed3dd0_2 *a3)
                     *(uint32_u *)(v22 + 0xbbf0) = (uint32_t)(v25 >> 32);
                     *(uint32_u *)(v22 + 0x9cb0) = (uint32_t)(v25 >> 64);
                     *(uint32_u *)(v22 + 0xdb30) = v28;
-                    sub_144ed4530(v21->f0xc_32, v21->f0x98_32,   &v29);
+                    ((uint64_t (*)(FD_ANYARGS))sub_144ed4530)(v21->f0xc_32, v21->f0x98_32,   &v29);
                     *(uint32_u *)(v22 + 0x3ef0) = v29;
                     v15 = (uint32_t)v15 + 1;
                 }

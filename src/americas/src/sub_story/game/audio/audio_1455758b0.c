@@ -401,7 +401,7 @@ L_b45:
             *(v256_u *)v96 = *(v256_u *)v97;
             *(v256_u *)(v96 + 32) = v98;
             sub_144e4b670(v96, 64);
-            v99 = (uint32_t)sub_144da2350(sub_144da8e10(v96, 64), 64);
+            v99 = (uint32_t)((void * (*)(FD_ANYARGS))sub_144da2350)(((void * (*)(FD_ANYARGS))sub_144da8e10)(v96, 64), 64);
         } else {
             v95 = 0xffffffff;
             v99 = 0xffffffff;

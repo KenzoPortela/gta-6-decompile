@@ -28,5 +28,5 @@ uint64_t sub_144966370(void *a1)
             v2 = (struct s_144966370_33 *)local_8;
         }
     }
-    return sub_144966360(*(uint32_u *)(v2->f0x10_64 + 40), __noarg);
+    return ((uint64_t (*)(FD_ANYARGS))sub_144966360)(*(uint32_u *)(v2->f0x10_64 + 40), __noarg);
 }

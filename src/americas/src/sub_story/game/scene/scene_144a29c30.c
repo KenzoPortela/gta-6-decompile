@@ -166,7 +166,7 @@ uint64_t sub_144a29f70(struct s_144a29f70_0 *a1, uint32_t a2, void *a3, void *a4
     uint128_t local_a8;
     uint128_t local_98;
 
-    sub_144a29c30(a1,   &v1);
+    ((void (*)(FD_ANYARGS))sub_144a29c30)(a1,   &v1);
     if ((uint8_t)v1 != 0) {
         if ((uint8_t)sub_144a29c60(a1) != 0) {
             v2 = a3 + 112;

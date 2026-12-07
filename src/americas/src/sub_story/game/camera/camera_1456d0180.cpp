@@ -12,5 +12,5 @@ uint64_t class_1466857a0::vf90()
     if ((v1->f0x68_8 & 0x20) != 0) {
         return ((uint64_t)this & 0xffffffffffffff00) | 1;
     }
-    return sub_145359720(v1, this->f0x48_64, 0);
+    return ((uint64_t)(sub_145359720(((struct s_14023e560_33 *)(v1)), ((struct s_14023cbc0_0 *)(this->f0x48_64)), 0)));
 }

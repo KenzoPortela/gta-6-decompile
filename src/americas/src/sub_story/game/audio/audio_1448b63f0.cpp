@@ -27,9 +27,9 @@ int8_t class_146678bd0::vf2(struct s_140006c10_32 *a2)
         v5 = (int64_t)v3 * 464;
         v6 = 0;
         for (;;) {
-            v7 = (void *)v4 + v6;
-            if (*(uint64_u *)(v7 + 128) != 0 && *(uint32_u *)(v7 + 136) != 0) {
-                if (((uint32_t)*(uint16_u *)(v7 + 448) & 0x809) != 0) break;
+            v7 = ((char *)((void *)v4)) + v6;
+            if (*(uint64_u *)(((char *)(v7)) + 128) != 0 && *(uint32_u *)(((char *)(v7)) + 136) != 0) {
+                if (((uint32_t)*(uint16_u *)(((char *)(v7)) + 448) & 0x809) != 0) break;
             }
             v6 = v6 + 464;
             if (v5 == v6) {
@@ -42,6 +42,6 @@ int8_t class_146678bd0::vf2(struct s_140006c10_32 *a2)
     if (!(this->f0x50_f32 > 0.0f)) {
         return 1;
     }
-    sub_144fded40(this->f0x40_64, this->f0xc_32);
+    sub_144fded40(((struct class_146636ac0 *)(this->f0x40_64)), this->f0xc_32);
     return 1;
 }

@@ -16,7 +16,7 @@ float class_146680850::vf4(uint128_t a2, void *a3)
     *(uint64_u *)&local_98[32] = 0;
     *(uint64_u *)&local_98[48] = 0;
     *(v256_u *)&local_98[64] = *(v256_u *)a3;
-    sub_14061ae30((void *)this + 32, a2, local_98, local_99);
+    sub_14061ae30(((struct class_14667eea0 *)(((char *)((void *)this)) + 32)), a2, local_98, local_99);
     v1 = as_f32((uint32_t)a2) + this->f0x8_f32;
     v2 = this->f0x1d8_f32;
     if ((*(uint8_t *)(this->f0x38_64 + 84) & 1) != 0) {

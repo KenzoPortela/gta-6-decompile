@@ -30,7 +30,7 @@ int32_t class_146609830::vf4(struct s_14004dc20_0 *a2)
     if (this->f0x1c_8 != 1) {
         v3 = NULL;
     } else {
-        v3 = *(ptr_u *)sub_142da4c20(v2, 1);
+        v3 = ((struct s_140040ec0_34 *)(*(ptr_u *)sub_142da4c20(v2, 1)));
     }
     if (this->f0x1d_8 == 1 && v3 == NULL) {
         v3 = (struct s_142c8b320_0 *)v2->f0x4c8_64;

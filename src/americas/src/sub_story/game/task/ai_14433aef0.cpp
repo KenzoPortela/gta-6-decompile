@@ -33,18 +33,18 @@ void sub_14433aef0(struct s_141980f20_0 *a1, uint8_t a2)
     uint32_t v13;
     void *v15, *v16;
 
-    v1 = *(ptr_u *)&g_14ab7f650;
-    v2 = sub_1400ff260(v1->f0xb8_64, v1->f0xc0_16, a2 != 0 ? (uint32_t)0xf96ca728 : 0x186396bb);
+    v1 = ((struct s_1410fa3c0_36 *)(*(ptr_u *)&g_14ab7f650));
+    v2 = ((uint64_t)(sub_1400ff260(((struct s_1400262f0_0 *)(v1->f0xb8_64)), v1->f0xc0_16, a2 != 0 ? (uint32_t)0xf96ca728 : 0x186396bb)));
     if (v2 == 0) {
-        v3 = sub_144310e90(a1);
+        v3 = ((uint64_t)(sub_144310e90(a1)));
         if (v3 == 0) {
             return;
         }
-        v4 = *(ptr_u *)v3;
+        v4 = ((struct s_1400016d0_33 *)(*(ptr_u *)v3));
         if (v4 == NULL) {
             v5 = NULL;
         } else {
-            v5 = (struct s_14433b050_0 *)sub_1401d89d0(v3 + 128, v4);
+            v5 = (struct s_14433b050_0 *)sub_1401d89d0(((struct s_1401eb240_34 *)(v3 + 128)), v4);
         }
         sub_14433b050(v5, a2); return;
     }
@@ -53,7 +53,7 @@ void sub_14433aef0(struct s_141980f20_0 *a1, uint8_t a2)
         return;
     }
     sub_14194ab90(v6, v2);
-    v7 = *(ptr_u *)&g_14ab56668;
+    v7 = ((struct class_146628a10 *)(*(ptr_u *)&g_14ab56668));
     v8 = v7->f0x20_64;
     for (;;) {
         if ((uint32_t)v8 == 0x1fffe) break;
@@ -67,12 +67,12 @@ void sub_14433aef0(struct s_141980f20_0 *a1, uint8_t a2)
             *(uint32_u *)v14 = *(uint32_u *)v14 | v7->f0x30_32;
             v15 = (void *)v7->f0x0_64;
             if (v15 == NULL) break;
-            v16 = v15 + v7->f0x8_32 * (uint32_t)v8;
+            v16 = ((char *)(v15)) + v7->f0x8_32 * (uint32_t)v8;
             if (v7->f0x18_64 != 0) {
                 sub_14004c030(v7, v16);
             }
             ((struct class_1463b0070 *)((struct class_1463b0070 *)v16))->ctor(8, v6);
-            sub_141980f20(a1, v16, 0, 405, 1, 1);
+            sub_141980f20(a1, ((struct s_14036a5e0_0 *)(v16)), 0, 405, 1, 1);
             return;
         }
         v8 = v12 ? v8 : v11;
@@ -88,7 +88,7 @@ void sub_14433b050(struct s_14433b050_0 *a1, uint8_t a2)
     if (a1 != NULL) {
         v1 = (struct s_14433b050_32 *)sub_14523f870(a1->f0x9c_32);
         if (v1 != NULL) {
-            v2 = (struct s_1425259c0_0 *)sub_145050850(v1->f0x754_32, v1->f0x758_64, 0xf8c4fcf4);
+            v2 = (struct s_1425259c0_0 *)sub_145050850(v1->f0x754_32, ((void *)(v1->f0x758_64)), 0xf8c4fcf4);
             if (v2 != NULL) {
                 sub_1425259c0(v2, a2); return;
             }

@@ -23,7 +23,7 @@ void sub_144ff4760(struct s_140139bb0_0 *a1, uint32_t a2, uint32_t a3, uint32_t 
     v5 = (uint32_t)sub_144ebe510();
     if (v5 <= 6) {
         if (((uint32_t)76 >> (v5 & 0x1f)) & 1) {
-            sub_144ff48a0(76);
+            ((void (*)(FD_ANYARGS))sub_144ff48a0)(76);
             v6 = a4;
             local_44 = a4;
             v7 = v3->f0x48_32;

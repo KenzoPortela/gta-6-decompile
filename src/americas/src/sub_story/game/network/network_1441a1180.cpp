@@ -57,7 +57,7 @@ void class_1465b1bb0::vf4(uint8_t a2)
     v8 = ((uint64_t)v6 << 3) + ((uint64_t)v6 << 4);
     v9 = 0;
     do {
-        v10 = v7 + v9;
+        v10 = ((char *)(v7)) + v9;
         v11 = *(uint32_u *)v10;
         if (v11 != 0 && v11 != 0x3adb3357) {
             v12 = (struct s_1441a1180_36 *)sub_143ddd2f0(v1);
@@ -72,7 +72,7 @@ void class_1465b1bb0::vf4(uint8_t a2)
             v15 = (void *)sub_144d9c140(8, (uint64_t)v16 << 3);
             v17 = this->f0x5c_32;
             if (v17 != 0) {
-                memcpy(v15, this->f0x60_64, (uint64_t)v17 << 3);
+                memcpy(v15, ((void *)(this->f0x60_64)), (uint64_t)v17 << 3);
             }
             v18 = this->f0x60_64;
             if (v18 != 0) {
@@ -83,8 +83,8 @@ void class_1465b1bb0::vf4(uint8_t a2)
             v14 = this->f0x5c_32;
         }
         this->f0x5c_32 = v14 + 1;
-        *(ptr_u *)(v15 + ((uint64_t)(uint32_t)v14 << 3)) = v10;
-        this->f0x68_32 = this->f0x68_32 + *(uint32_u *)(v10 + 12);
+        *(ptr_u *)(((char *)(v15)) + ((uint64_t)(uint32_t)v14 << 3)) = v10;
+        this->f0x68_32 = this->f0x68_32 + *(uint32_u *)(((char *)(v10)) + 12);
     continue_b19:
         v9 = v9 + 24;
     } while (v8 != v9);

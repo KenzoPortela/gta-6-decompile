@@ -21,7 +21,7 @@ void sub_1444dd010(void *a1, void *a2, float a3, uint32_t a4, uint8_t a5, uint8_
     uint128_t local_78;
     uint128_t local_68;
 
-    v1 = *(ptr_u *)&g_14ab56668;
+    v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_14ab56668));
     v2 = a8;
     v3 = a7;
     v4 = a6;
@@ -39,7 +39,7 @@ void sub_1444dd010(void *a1, void *a2, float a3, uint32_t a4, uint8_t a5, uint8_
             *(uint32_u *)v12 = *(uint32_u *)v12 | v1->f0x30_32;
             v13 = (void *)v1->f0x0_64;
             if (v13 == NULL) break;
-            v14 = v13 + v1->f0x8_32 * (uint32_t)v6;
+            v14 = ((char *)(v13)) + v1->f0x8_32 * (uint32_t)v6;
             if (v1->f0x18_64 != 0) {
                 sub_14004c030(v1, v14);
             }
@@ -47,20 +47,20 @@ void sub_1444dd010(void *a1, void *a2, float a3, uint32_t a4, uint8_t a5, uint8_
             local_68 = v_shuffle32x4(v15, v15, 0, 0, 0, 0);
             local_78 = *(uint128_t *)a2;
             ((struct class_1463fd1f0 *)((struct class_1463fd1f0 *)v14))->ctor(&local_78, &local_68, 1, a4, 0, v4);
-            v16 = v14 + 432;
+            v16 = ((char *)(v14)) + 432;
             if (*(uint8_t *)v16 != v5) {
                 *(uint8_t *)v16 = v5;
             }
-            v17 = v14 + 504;
+            v17 = ((char *)(v14)) + 504;
             if (*(uint8_t *)v17 != v3) {
                 *(uint8_t *)v17 = v3;
             }
-            v18 = v14 + 528;
+            v18 = ((char *)(v14)) + 528;
             if (*(uint8_t *)v18 != v2) {
                 *(uint8_t *)v18 = v2;
             }
             local_88 = *(uint128_u *)a1;
-            sub_141a5f680(&local_88, v14, 192, 0.0, 0, 0, 0, 0, 0);
+            sub_141a5f680(((struct s_141322e40_0 *)(&local_88)), ((struct s_1400016d0_33 *)(v14)), 192, 0.0, 0, 0, 0, 0, 0);
             return;
         }
         v6 = v10 ? v6 : v9;

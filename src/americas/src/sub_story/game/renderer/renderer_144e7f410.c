@@ -124,7 +124,7 @@ void sub_144e7f410(uint8_t a1)
     v5 = *(uint32_u *)(g_149930320 + (v4 << 2));
     *(uint32_u *)&g_149930334 = v5;
     v6 = (((uint64_t)v5 << 3) + 15) & 0xfffffffffffffff0;
-    __chkstk(32);
+    ((void (*)(FD_ANYARGS))__chkstk)(32);
     v7 = (uint64_t)local_68 - v6;
     local_60 = (uint64_t)g_1498fc320;
     v8 = *(ptr_u *)&g_1499304f8;
@@ -2771,7 +2771,7 @@ int32_t sub_144e80070(struct s_144e80070_0 *a1, struct s_144e80070_1 *a2)
                     *(uint32_u *)&local_8f8[20] = v692;
                     *(uint64_u *)&local_8f8[24] = 0;
                     VCALL(a1, 23)(a1, v693, local_8f8, 32);
-                    sub_144e89090(v692,   &v695);
+                    ((int32_t (*)(FD_ANYARGS))sub_144e89090)(v692,   &v695);
                     v696 = (void *)a1->f0x0_64;
                     ((fn_t)*(uint64_u *)(v696 + 352))(a1, (uint32_t)v695, 1, 1);
                     return (uint32_t)local_879;
@@ -3042,7 +3042,7 @@ int32_t sub_144e80070(struct s_144e80070_0 *a1, struct s_144e80070_1 *a2)
         v789 = v60->f0x4_32;
         VCALL(a1, 14)(a1, ((v789 >> 3) + *(uint32_u *)(local_968 + ((uint64_t)(v789 & 7) << 2) + 144)) >> 4, ((v788 >> 3) + *(uint32_u *)(local_968 + ((uint64_t)(v788 & 7) << 2) + 192)) >> 4, ((v787 >> 3) + *(uint32_u *)(local_968 + ((uint64_t)(v787 & 7) << 2) + 192)) >> 4, (v60->f0x10_32 + 3) >> 2);
         v790 = v60->f0x10_32;
-        sub_144e89090(v790,   &v695);
+        ((int32_t (*)(FD_ANYARGS))sub_144e89090)(v790,   &v695);
         v696 = (void *)a1->f0x0_64;
         ((fn_t)*(uint64_u *)(v696 + 352))(a1, (uint32_t)v695, 1, 1);
         return (uint32_t)local_879;
@@ -5008,7 +5008,7 @@ int32_t sub_144e80070(struct s_144e80070_0 *a1, struct s_144e80070_1 *a2)
                 *(uint64_u *)&local_8f8[24] = 0;
                 VCALL(a1, 23)(a1, v1475, local_8f8, 32);
                 v1476 = v1473;
-                sub_144e89090(v1476,   &v695);
+                ((int32_t (*)(FD_ANYARGS))sub_144e89090)(v1476,   &v695);
                 v696 = (void *)a1->f0x0_64;
                 ((fn_t)*(uint64_u *)(v696 + 352))(a1, (uint32_t)v695, 1, 1);
                 return (uint32_t)local_879;
@@ -5274,7 +5274,7 @@ int32_t sub_144e80070(struct s_144e80070_0 *a1, struct s_144e80070_1 *a2)
     v1564 = v832->f0x4_32;
     VCALL(a1, 14)(a1, ((v1564 >> 3) + *(uint32_u *)(local_968 + ((uint64_t)(v1564 & 7) << 2) + 144)) >> 4, ((v1563 >> 3) + *(uint32_u *)(local_968 + ((uint64_t)(v1563 & 7) << 2) + 192)) >> 4, ((v1562 >> 3) + *(uint32_u *)(local_968 + ((uint64_t)(v1562 & 7) << 2) + 192)) >> 4, (v832->f0x10_32 + 3) >> 2);
     v1565 = v832->f0x10_32;
-    sub_144e89090(v1565,   &v695);
+    ((int32_t (*)(FD_ANYARGS))sub_144e89090)(v1565,   &v695);
     v696 = (void *)a1->f0x0_64;
     ((fn_t)*(uint64_u *)(v696 + 352))(a1, (uint32_t)v695, 1, 1);
     return (uint32_t)local_879;
@@ -5340,7 +5340,7 @@ L_b561:
         v1602 = v1599->f0x4_32;
         VCALL(a1, 16)(a1, ((v1602 >> 3) + *(uint32_u *)(local_968 + ((uint64_t)(v1602 & 7) << 2) + 144)) >> 4, (uint32_t)(((uint64_t)v1599->f0x12_16 << 1) + 3) >> 2);
         v1603 = (uint32_t)v1599->f0x12_16 << 1;
-        sub_144e89090(v1603,   &v695);
+        ((int32_t (*)(FD_ANYARGS))sub_144e89090)(v1603,   &v695);
         v696 = (void *)a1->f0x0_64;
         ((fn_t)*(uint64_u *)(v696 + 352))(a1, (uint32_t)v695, 1, 1);
         return (uint32_t)local_879;
@@ -5523,7 +5523,7 @@ L_b557:
 L_b255:
     VCALL(a1, 23)(a1, *(uint16_u *)(v1657 + ((uint64_t)v1643->f0x0_8 << 1) + 0x34102), v1656, 32);
     v1681 = v1643->f0xc_32;
-    sub_144e89090(v1681,   &v695);
+    ((int32_t (*)(FD_ANYARGS))sub_144e89090)(v1681,   &v695);
     v696 = (void *)a1->f0x0_64;
     ((fn_t)*(uint64_u *)(v696 + 352))(a1, (uint32_t)v695, 1, 1);
     return (uint32_t)local_879;
@@ -5570,7 +5570,7 @@ L_b566:
     VCALL(a1, 23)(a1, v1697, local_8f8, 12);
     v1699 = (v1688 + 3) >> 2;
     v1700 = v1699;
-    sub_144e89090(v1700,   &v695);
+    ((int32_t (*)(FD_ANYARGS))sub_144e89090)(v1700,   &v695);
     v696 = (void *)a1->f0x0_64;
     ((fn_t)*(uint64_u *)(v696 + 352))(a1, (uint32_t)v695, 1, 1);
     return (uint32_t)local_879;
@@ -5599,7 +5599,7 @@ L_b570:
         *(uint32_u *)&local_8f8[28] = (uint32_t)v1709 & 7;
         VCALL(a1, 23)(a1, *(uint16_u *)(g_149930422 + ((uint64_t)v1703->f0x0_8 << 1)), local_8f8, 32);
         v1713 = (uint32_t)v1709;
-        sub_144e89090(v1713,   &v695);
+        ((int32_t (*)(FD_ANYARGS))sub_144e89090)(v1713,   &v695);
         v696 = (void *)a1->f0x0_64;
         ((fn_t)*(uint64_u *)(v696 + 352))(a1, (uint32_t)v695, 1, 1);
         return (uint32_t)local_879;
@@ -5641,9 +5641,9 @@ L_b570:
     sub_144e89470(a1, v1729, v1702, v1727, local_578, v1728, local_558);
     v1730 = *(ptr_u *)&local_968[96];
     v1731 = v1730->f0x14_32;
-    sub_144e89140(v1731, 6,   &v1732);
+    ((int32_t (*)(FD_ANYARGS))sub_144e89140)(v1731, 6,   &v1732);
     v1733 = v1730->f0x1c_32;
-    sub_144e89140(v1733, 6,   &v1734);
+    ((int32_t (*)(FD_ANYARGS))sub_144e89140)(v1733, 6,   &v1734);
     v1735 = v1730->f0x4_64;
     v1736 = v1730->f0xc_32;
     v1737 = v1730->f0x18_32;
@@ -5753,7 +5753,7 @@ L_b530:
     v1792 = v259 > v255 ? v259 : v255;
     v1793 = v1790 ? (uint32_t)((v260 == 1) & v1789) : (uint32_t)(v255 == 1);
     v1794 = v258 > v260 ? v258 : v260;
-    sub_144e89630(a1, *(uint8_t *)&g_149930409, __noarg);
+    ((void (*)(FD_ANYARGS))sub_144e89630)(a1, *(uint8_t *)&g_149930409, __noarg);
     v1795 = *(uint32_u *)&g_149930340;
     v1796 = *(uint32_u *)&g_149930350;
     v1797 = v1793 != 0;
@@ -5782,7 +5782,7 @@ L_b530:
     *(uint32_u *)&local_8f8[16] = v1794;
     *(uint32_u *)&local_8f8[20] = v1791;
     VCALL(a1, 23)(a1, v1810, local_8f8, 24);
-    sub_144e890b0(v1792,   &v695);
+    ((int32_t (*)(FD_ANYARGS))sub_144e890b0)(v1792,   &v695);
     v696 = (void *)a1->f0x0_64;
     ((fn_t)*(uint64_u *)(v696 + 352))(a1, (uint32_t)v695, 1, 1);
     return (uint32_t)local_879;
@@ -5835,7 +5835,7 @@ L_b256:
     v1830 = v1828->f0x4_32;
     VCALL(a1, 16)(a1, ((v1830 >> 3) + *(uint32_u *)(local_968 + ((uint64_t)(v1830 & 7) << 2) + 144)) >> 4, (v1828->f0xc_32 + 3) >> 2);
     v1831 = v1828->f0xc_32;
-    sub_144e89090(v1831,   &v695);
+    ((int32_t (*)(FD_ANYARGS))sub_144e89090)(v1831,   &v695);
     v696 = (void *)a1->f0x0_64;
     ((fn_t)*(uint64_u *)(v696 + 352))(a1, (uint32_t)v695, 1, 1);
     return (uint32_t)local_879;

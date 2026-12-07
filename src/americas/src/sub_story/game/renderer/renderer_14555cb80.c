@@ -37,7 +37,7 @@ void sub_14555cb80(void *a1, void *a2)
                                 v8 = (void *)v7->f0x8_64;
                                 v9 = strlen(v8);
                                 v10 = v4 + ((uint64_t)a2 - (uint64_t)v3);
-                                strncpy(v3, v8, v10,   &v2);
+                                ((uint64_t (*)(FD_ANYARGS))strncpy)(v3, v8, v10,   &v2);
                                 v4 = v10 - v9;
                                 a2 = v3 + v9;
                                 goto L_b16;

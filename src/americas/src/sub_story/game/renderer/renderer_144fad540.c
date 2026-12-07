@@ -23,7 +23,7 @@ void sub_144fad540(struct class_14667b950 *a1, float a2)
     if (v4 != (uint64_t)class_14667b950__vf24) {
         ((fn_t)v4)(a1, v2, class_14667b950__vf24); return;
     }
-    class_14667b950__vf24(a1, 144); return;
+    ((float (*)(FD_ANYARGS))class_14667b950__vf24)(a1, 144); return;
 }
 
 float class_14667b950__vf24(struct class_14667b950 *self)

@@ -10,7 +10,7 @@ struct s_1447b4d80_16 *sub_1447b4d80(void)
     struct s_1447b4d80_16 *v1;
     v256_t v2, v3, v4;
 
-    v1 = (struct s_1447b4d80_16 *)sub_144d9c160(140, 4);
+    v1 = (struct s_1447b4d80_16 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(140, 4);
     if (v1 != NULL) {
         v2 = *(v256_t *)&g_146180ce0;
         v3 = *(v256_t *)&g_146180d00;

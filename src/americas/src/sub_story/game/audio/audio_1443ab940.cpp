@@ -14,7 +14,7 @@ int8_t class_1465f49e0::vf25(struct s_140004ce0_32 *a2)
         v1 = a2->f0x4_16;
         if ((uint8_t)sub_144da4540(a2->f0x0_32, v1) != 0) {
             v2 = (uint32_t)v1 & 0x7fff;
-            sub_14007b220((void *)this + 42);
+            sub_14007b220(((struct s_140005980_1 *)(((char *)((void *)this)) + 42)));
             v3 = this->f0x7c_32;
             v4 = (uint8_t)(v3 >> 8) + v2;
             if (v4 >= 256) {
@@ -25,8 +25,8 @@ int8_t class_1465f49e0::vf25(struct s_140004ce0_32 *a2)
             return 1;
         }
     } else {
-        sub_14007b220((void *)this + 42);
-        sub_14007b220((void *)this + 46);
+        sub_14007b220(((struct s_140005980_1 *)(((char *)((void *)this)) + 42)));
+        sub_14007b220(((struct s_140005980_1 *)(((char *)((void *)this)) + 46)));
         this->f0x7e_8 = this->f0x7e_8 | 1;
     }
     return 0;

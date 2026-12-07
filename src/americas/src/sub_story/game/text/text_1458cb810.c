@@ -12,7 +12,7 @@ uint64_t sub_1458cb810(int32_t a1)
     v2 = *(uint32_u *)&g_148d7ab80;
     *(uint32_u *)&g_148d7ab80 = v1;
     *(uint8_t *)&g_1497df8b0 = (uint32_t)v1 != v2;
-    return sub_1458cb840(a1 > 0);
+    return ((uint64_t (*)(FD_ANYARGS))sub_1458cb840)(a1 > 0);
 }
 
 void sub_1458cb840(uint8_t a1)

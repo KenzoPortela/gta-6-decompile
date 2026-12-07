@@ -16,9 +16,9 @@ struct class_1463a7d40 *class_1463a7d40::ctor_2(uint32_t a2)
     self->f0x18_64 = 0;
     self->f0x20_32 = 0;
     self->f0x28_8 = 0;
-    self->vt = (void *)&g_1463a7d40;
+    self->vt = ((struct class_1463a7d40_vtbl *)((void *)&g_1463a7d40));
     self->f0x10_64 = (uint64_t)&g_1461af828;
-    *(uint128_u *)((void *)self + 48) = 0;
+    *(uint128_u *)(((char *)((void *)self)) + 48) = 0;
     self->f0x3d_64 = 0;
     self->f0x48_32 = a2;
     self->f0x4c_32 = 0;

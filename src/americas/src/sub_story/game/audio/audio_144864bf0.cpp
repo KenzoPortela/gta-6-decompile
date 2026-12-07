@@ -14,8 +14,8 @@ void class_146682e10::vf5()
     v1 = (struct s_144864bf0_32 *)this->f0x8_64;
     if (v1 != NULL) {
         v2 = (void *)(*(uint64_u *)&g_14ab73228 + 304);
-        v3 = sub_1411c66f0(v1->f0x8_64);
-        this->f0x10_32 = (uint32_t)sub_14452faa0(v2, v1->f0x3c_32, (uint32_t)v3);
+        v3 = sub_1411c66f0(((void *)(v1->f0x8_64)));
+        this->f0x10_32 = (uint32_t)sub_14452faa0(((struct s_1400fb5b0_0 *)(v2)), v1->f0x3c_32, (uint32_t)v3);
     }
     return;
 }

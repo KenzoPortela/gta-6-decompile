@@ -49,7 +49,7 @@ int32_t sub_145007630(struct s_145007630_0 *a1)
         return rsi;
     }
     if (v1->f0x156_8 == 1) {
-        sub_144ee9db0(v1->f0x20_64, 28,   &v2);
+        ((__regs_t (*)(FD_ANYARGS))sub_144ee9db0)(v1->f0x20_64, 28,   &v2);
         v3 = f32_unordered(as_f32((uint32_t)v2), 1.0f);
         if (f32_lessgreater(as_f32((uint32_t)v2), 1.0f) || v3) {
             return rsi;

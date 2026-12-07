@@ -235,7 +235,7 @@ void sub_144554b60(struct s_144554b60_0 *a1)
                 sub_1452b3070(local_3b8);
                 *(uint8_t *)&local_3e[28] = *(uint8_t *)&local_3e[28] | 0x82;
                 *(uint32_u *)&local_3b8[676] = 0x7f78c029;
-                sub_1451e3e90(0x9d74ea1c, (a1->f0x680_8 & 0x10) >> 4,   &v6);
+                ((void (*)(FD_ANYARGS))sub_1451e3e90)(0x9d74ea1c, (a1->f0x680_8 & 0x10) >> 4,   &v6);
                 *(uint32_u *)&local_3e[18] = v6;
                 v7 = (struct s_1450bc1b0_1 *)VCALL(a1, 39)(a1);
                 sub_1415156b0(a1, v5->f0x24_64, v7, local_3b8, 1, 1, 0);

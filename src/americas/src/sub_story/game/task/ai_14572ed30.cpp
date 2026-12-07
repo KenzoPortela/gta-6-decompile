@@ -29,7 +29,7 @@ void sub_14572ed80(struct s_14572ed80_0 *a1, struct class_146398d60 *a2)
     if (a2 == NULL) {
         v1 = 0x1ffff;
     } else {
-        v2 = *(ptr_u *)&g_14a02ceb8;
+        v2 = ((struct s_1400019e0_34 *)(*(ptr_u *)&g_14a02ceb8));
         v3 = (uint32_t)(((uint64_t)a2 - v2->f0x0_64) / v2->f0x8_32) & 0x1ffff;
         v1 = (*(uint32_u *)(v2->f0x28_64 + ((uint64_t)v3 << 2)) & 0xfffe0000) | v3;
     }

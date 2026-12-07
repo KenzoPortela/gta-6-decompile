@@ -9,7 +9,7 @@ uint64_t class_1465fd000::vf4()
     uint64_t v1, v2;
     uint32_t v3;
 
-    v1 = sub_142ace460(this->f0x10_32);
+    v1 = ((uint64_t)(sub_142ace460(this->f0x10_32)));
     if (v1 == 0) {
         v2 = 0;
     } else {

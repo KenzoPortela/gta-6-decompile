@@ -35,7 +35,7 @@ uint64_t sub_144792050(struct s_144792050_0 *a1, float a2)
         *(uint8_t *)&local_1368[42] = 0;
         *(uint128_u *)&local_1368[16] = 0;
         local_1391 = a1->f0xd5_8 & 1;
-        v4 = sub_140110ed0(local_1368, local_1390, &local_1391);
+        v4 = sub_140110ed0(((struct s_140005030_0 *)(local_1368)), ((struct s_140110ed0_1 *)(local_1390)), &local_1391);
         v5 = (a1->f0xd5_8 & 0xfe) | local_1391;
         a1->f0xd5_8 = v5;
         v1 = (v4 & 0xffffffffffffff00) | v5;

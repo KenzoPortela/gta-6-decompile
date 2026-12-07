@@ -15,7 +15,7 @@ int32_t class_146533dc0::vf4()
     float v4;
     uint32_t v5;
 
-    v1 = *(ptr_u *)&g_14ab56e38;
+    v1 = ((struct s_140001440_32 *)(*(ptr_u *)&g_14ab56e38));
     if (v1 == NULL) {
         return 0;
     }

@@ -7,5 +7,5 @@
 
 int32_t class_146730f60::vf3(uint32_t a2, struct s_14041fc70_0 *a3)
 {
-    return sub_140a86ad0(a3, *(uint64_u *)(this->f0x18_64 + ((uint64_t)a2 << 3)));
+    return sub_140a86ad0(a3, ((struct s_1402bd670_32 *)(*(uint64_u *)(this->f0x18_64 + ((uint64_t)a2 << 3)))));
 }

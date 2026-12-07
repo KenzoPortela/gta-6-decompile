@@ -24,7 +24,7 @@ uint64_t sub_1444cccf0(struct s_1444cccf0_0 *a1)
     v4 = v1->f0x18_64;
     *(uint32_u *)&local_28[16] = v2;
     *(uint128_t *)local_28 = *(uint128_u *)v1;
-    v5 = sub_1444d0fc0(local_28, v4, v3, v2);
+    v5 = ((uint64_t (*)(FD_ANYARGS))sub_1444d0fc0)(local_28, v4, v3, v2);
     *(uint64_u *)a1->f0x8_64 = v5;
     return sub_144d9dab0(&g_14aad44e0);
 }

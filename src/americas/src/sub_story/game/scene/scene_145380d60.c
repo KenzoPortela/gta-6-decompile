@@ -81,7 +81,7 @@ void sub_145380d60(struct s_145380d60_0 *a1, uint64_t a2, float a3, uint128_t a4
         if (v4 == NULL) {
             v3 = as_f32((uint32_t)sub_1424e5ad0(v2));
         } else {
-            sub_1453816e0(v2->f0x7c_f32 * v4->f0x9c_f32,   &v5);
+            ((__regs_t (*)(FD_ANYARGS))sub_1453816e0)(v2->f0x7c_f32 * v4->f0x9c_f32,   &v5);
             v3 = as_f32((uint32_t)v5);
         }
         a4 = __clobbered_xmm3;

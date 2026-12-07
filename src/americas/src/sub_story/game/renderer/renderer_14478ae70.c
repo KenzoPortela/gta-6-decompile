@@ -45,7 +45,7 @@ __regs_t sub_14478aee0(struct s_14478aee0_0 *a1, struct s_14478aee0_1 *a2)
 
     v1 = (struct s_14478aee0_0 *)a2->f0xd8_64;
     if (v1 != NULL) {
-        sub_144ea36f0(v1,   &xmm0,   &rax);
+        ((void (*)(FD_ANYARGS))sub_144ea36f0)(v1,   &xmm0,   &rax);
         a2->f0xd8_64 = 0;
     }
     if (a1 != NULL) {

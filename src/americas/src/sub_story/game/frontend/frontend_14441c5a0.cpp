@@ -30,5 +30,5 @@ int32_t class_146609110::vf4(struct s_14004dc20_0 *a2)
     v11 = v5 == 0 ? v10 : (uint32_t)((uint8_t)v10 | 0x20);
     v12 = v6 != 0 ? (uint32_t)(v11 | 2) : (uint32_t)(v11 & 0x7d);
     local_44 = this->f0x18_32;
-    return sub_144332030(sub_144e6ea00(a2, this->f0x10_32), v12, &local_44);
+    return sub_144332030(((struct s_1400016d0_33 *)(sub_144e6ea00(a2, this->f0x10_32))), v12, &local_44);
 }

@@ -47,7 +47,7 @@ uint64_t sub_1455fa210(struct s_1455fa210_0 *a1)
     uint64_t v15;
     struct std__Ref_count_obj_alloc3_T949cc4aa *v16;
 
-    _Mtx_destroy_in_situ((void *)a1 + 136);
+    _Mtx_destroy_in_situ(((char *)((void *)a1)) + 136);
     v1 = (struct s_1455fa210_32 *)a1->f0x80_64;
     if (v1 != NULL) {
         v2 = atomic_add32((uint64_t)&v1->f0x8_32, 0xffffffff);
@@ -99,7 +99,7 @@ uint64_t sub_1455fa210(struct s_1455fa210_0 *a1)
             }
         }
     }
-    v15 = sub_145615060((void *)a1 + 16);
+    v15 = sub_145615060(((struct s_145614dd0_0 *)(((char *)((void *)a1)) + 16)));
     v16 = (struct std__Ref_count_obj_alloc3_T949cc4aa *)a1->f0x8_64;
     if (v16 != NULL) {
         v17 = atomic_add32((uint64_t)&v16->f0xc_32, 0xffffffff);
@@ -118,13 +118,13 @@ struct s_1455fa3a0_0 *sub_1455fa3a0(struct s_1455fa3a0_0 *a1, struct s_145614dd0
     bool v6;
     uint8_t local_28[32];
 
-    v1 = (struct XblContext *)sub_1456136d0(360, 0);
+    v1 = (struct XblContext *)((void * (*)(FD_ANYARGS))sub_1456136d0)(360, 0);
     v1->f0x20_64 = 0;
     v1->f0x28_64 = 0;
     v1->f0x8_32 = 0;
     v1->f0x10_64 = 0;
     v1->f0x18_64 = 0;
-    v1->vt = (void *)&vtable_XblContext;
+    v1->vt = ((struct XblContext_vtbl *)((void *)&vtable_XblContext));
     v1->f0x30_64 = 0;
     v1->f0x38_64 = 0;
     v1->f0x40_64 = 0;
@@ -159,7 +159,7 @@ struct s_1455fa3a0_0 *sub_1455fa3a0(struct s_1455fa3a0_0 *a1, struct s_145614dd0
     v1->f0x128_64 = 0;
     v1->f0x130_64 = 0;
     v1->f0x138_64 = 0;
-    sub_145614dd0((void *)v1 + 320, a2);
+    sub_145614dd0(((struct s_145614dd0_0 *)(((char *)((void *)v1)) + 320)), a2);
     a1->f0x0_64 = 0;
     a1->f0x8_64 = 0;
     v2 = (struct std__Ref_count_resource_alloc_T4f666289 *)sub_1456136d0();
@@ -169,7 +169,7 @@ struct s_1455fa3a0_0 *sub_1455fa3a0(struct s_1455fa3a0_0 *a1, struct s_145614dd0
     }
     v2->f0x8_32 = 1;
     v2->f0xc_32 = 1;
-    v2->vt = (void *)&vtable_std__Ref_count_resource_alloc_T4f666289;
+    v2->vt = ((struct std__Ref_count_resource_alloc_T4f666289_vtbl *)((void *)&vtable_std__Ref_count_resource_alloc_T4f666289));
     v2->f0x10_64 = (uint64_t)v1;
     a1->f0x0_64 = (uint64_t)v1;
     a1->f0x8_64 = (uint64_t)v2;
@@ -234,12 +234,12 @@ void XblContext::dtor()
     struct s_1455fa5d0_32 *v50;
     struct std__Ref_count_resource_alloc_T4f666289 *v53;
 
-    this->vt = (void *)&vtable_XblContext;
+    this->vt = ((struct XblContext_vtbl *)((void *)&vtable_XblContext));
     v1 = this->f0x130_64;
     if (v1 != 0) {
         sub_145615ef0(v1);
     }
-    sub_145615060((void *)this + 320);
+    sub_145615060(((struct s_145614dd0_0 *)(((char *)((void *)this)) + 320)));
     v2 = (struct std__Ref_count_obj_alloc3_T9e75f03a *)this->f0x128_64;
     if (v2 != NULL) {
         v3 = atomic_add32((uint64_t)&v2->f0x8_32, 0xffffffff);
@@ -641,14 +641,14 @@ int32_t sub_1455fabd0(struct XblContext *a1, struct s_1455f7640_0 *a2)
     shadow_1 = (uint64_t)a2;
     *(ptr_u *)&local_3d8[24] = shadow_2;
     *(uint64_u *)&local_3d8[32] = 0;
-    v1 = (struct std__Ref_count_obj_alloc3_T4d916c0e *)sub_1456136d0(48);
+    v1 = (struct std__Ref_count_obj_alloc3_T4d916c0e *)((void * (*)(FD_ANYARGS))sub_1456136d0)(48);
     if (v1 == NULL) {
         ((struct class_146623640 *)((struct class_146623640 *)local_a0))->ctor_4();
         _CxxThrowException(local_a0, &g_1467e1988);
     }
     v1->f0x8_32 = 1;
     v1->f0xc_32 = 1;
-    v1->vt = (void *)&vtable_std__Ref_count_obj_alloc3_T4d916c0e;
+    v1->vt = ((struct std__Ref_count_obj_alloc3_T4d916c0e_vtbl *)((void *)&vtable_std__Ref_count_obj_alloc3_T4d916c0e));
     v1->f0x14_64 = 0;
     v1->f0x1c_64 = 0;
     v1->f0x24_64 = 0;
@@ -709,12 +709,12 @@ int32_t sub_1455fabd0(struct XblContext *a1, struct s_1455f7640_0 *a2)
         }
     }
     sub_1456137c0(local_4f8);
-    sub_1455f6830(local_4b8);
+    sub_1455f6830(((struct s_1455dcc30_32 *)(local_4b8)));
     v16 = *(uint64_u *)local_4b8;
     if (v16 != 0) {
-        sub_145613910(local_4f8, sub_1456138c0(local_4d0, sub_1455f6860(v16)));
+        sub_145613910(local_4f8, sub_1456138c0(local_4d0, sub_1455f6860(((struct xbox__services__GlobalState *)(v16)))));
     }
-    v17 = *(ptr_u *)&local_4b8[8];
+    v17 = ((struct std__Ref_count_resource_alloc_Tb9733200 *)(*(ptr_u *)&local_4b8[8]));
     if (v17 != NULL) {
         v18 = atomic_add32((uint64_t)&v17->f0x8_32, 0xffffffff);
         if (v18 == 1) {
@@ -725,12 +725,12 @@ int32_t sub_1455fabd0(struct XblContext *a1, struct s_1455f7640_0 *a2)
             }
         }
     }
-    v20 = (void *)a1 + 320;
+    v20 = ((char *)((void *)a1)) + 320;
     xbox__services__User__Copy(v20, &local_340);
     v21 = local_340;
     if (v21 > -1) {
-        v22 = (struct s_1456149b0_0 *)sub_1456149b0(local_3b0);
-        sub_1455fbbc0(local_4a8, shadow_3, local_338, (void *)a1 + 48, v22, local_4f0, a2);
+        v22 = (struct s_1456149b0_0 *)sub_1456149b0(((struct s_1455ea480_33 *)(local_3b0)));
+        sub_1455fbbc0(((struct s_1455fbbc0_0 *)(local_4a8)), ((uint64_t)(shadow_3)), ((struct s_145614dd0_0 *)(local_338)), ((struct s_1455fbbc0_3 *)(((char *)((void *)a1)) + 48)), ((uint64_t)(v22)), ((uint64_t)(local_4f0)), ((uint64_t)(a2)));
         a1->f0x40_64 = *(uint64_u *)local_4a8;
         v23 = (struct std__Ref_count_obj_alloc3_T949cc4aa *)a1->f0x48_64;
         a1->f0x48_64 = *(uint64_u *)&local_4a8[8];
@@ -744,7 +744,7 @@ int32_t sub_1455fabd0(struct XblContext *a1, struct s_1455f7640_0 *a2)
                 }
             }
         }
-        v26 = *(ptr_u *)&local_3b0[8];
+        v26 = ((struct std__Ref_count_obj_alloc3_T429afa66 *)(*(ptr_u *)&local_3b0[8]));
         if (v26 != NULL) {
             v27 = atomic_add32((uint64_t)&v26->f0x8_32, 0xffffffff);
             if (v27 == 1) {
@@ -755,12 +755,12 @@ int32_t sub_1455fabd0(struct XblContext *a1, struct s_1455f7640_0 *a2)
                 }
             }
         }
-        sub_145615060(local_338);
+        sub_145615060(((struct s_145614dd0_0 *)(local_338)));
         xbox__services__User__Copy(v20, &local_310);
         v29 = local_310;
         if (v29 > -1) {
-            v30 = (struct s_1456149b0_0 *)sub_1456149b0(local_3a0);
-            sub_1455fbdc0(local_498, local_4da, local_308, (void *)a1 + 48, v30);
+            v30 = (struct s_1456149b0_0 *)sub_1456149b0(((struct s_1455ea480_33 *)(local_3a0)));
+            sub_1455fbdc0(((struct s_1455fbdc0_0 *)(local_498)), ((uint64_t)(local_4da)), ((struct s_145614dd0_0 *)(local_308)), ((struct s_1455fbdc0_3 *)(((char *)((void *)a1)) + 48)), ((uint64_t)(v30)));
             a1->f0x50_64 = *(uint64_u *)local_498;
             v31 = (struct std__Ref_count_obj_alloc3_T30d0646c *)a1->f0x58_64;
             a1->f0x58_64 = *(uint64_u *)&local_498[8];
@@ -774,7 +774,7 @@ int32_t sub_1455fabd0(struct XblContext *a1, struct s_1455f7640_0 *a2)
                     }
                 }
             }
-            v34 = *(ptr_u *)&local_3a0[8];
+            v34 = ((struct std__Ref_count_obj_alloc3_T429afa66 *)(*(ptr_u *)&local_3a0[8]));
             if (v34 != NULL) {
                 v35 = atomic_add32((uint64_t)&v34->f0x8_32, 0xffffffff);
                 if (v35 == 1) {
@@ -785,11 +785,11 @@ int32_t sub_1455fabd0(struct XblContext *a1, struct s_1455f7640_0 *a2)
                     }
                 }
             }
-            sub_145615060(local_308);
+            sub_145615060(((struct s_145614dd0_0 *)(local_308)));
             xbox__services__User__Copy(v20, &local_2e0);
             v37 = local_2e0;
             if (v37 > -1) {
-                sub_1455fbf60(local_488, local_4e0, local_2d8, (void *)a1 + 48);
+                sub_1455fbf60(((struct s_1455fbf60_0 *)(local_488)), ((uint64_t)(local_4e0)), ((struct s_145614dd0_0 *)(local_2d8)), ((struct s_1455fbf60_3 *)(((char *)((void *)a1)) + 48)));
                 a1->f0x60_64 = *(uint64_u *)local_488;
                 v38 = (struct std__Ref_count_obj_alloc3_Ta29862d2 *)a1->f0x68_64;
                 a1->f0x68_64 = *(uint64_u *)&local_488[8];
@@ -803,11 +803,11 @@ int32_t sub_1455fabd0(struct XblContext *a1, struct s_1455f7640_0 *a2)
                         }
                     }
                 }
-                sub_145615060(local_2d8);
+                sub_145615060(((struct s_145614dd0_0 *)(local_2d8)));
                 xbox__services__User__Copy(v20, &local_2b0);
                 v41 = local_2b0;
                 if (v41 > -1) {
-                    sub_1455fc0d0(local_478, local_4df, local_2a8, local_4f8, (void *)a1 + 48, a2);
+                    sub_1455fc0d0(((struct s_1455fc0d0_0 *)(local_478)), ((uint64_t)(local_4df)), ((struct s_145614dd0_0 *)(local_2a8)), local_4f8, ((uint64_t)(((char *)((void *)a1)) + 48)), ((uint64_t)(a2)));
                     a1->f0x110_64 = *(uint64_u *)local_478;
                     v42 = (struct std__Ref_count_obj_alloc3_T3c17388a *)a1->f0x118_64;
                     a1->f0x118_64 = *(uint64_u *)&local_478[8];
@@ -821,11 +821,11 @@ int32_t sub_1455fabd0(struct XblContext *a1, struct s_1455f7640_0 *a2)
                             }
                         }
                     }
-                    sub_145615060(local_2a8);
+                    sub_145615060(((struct s_145614dd0_0 *)(local_2a8)));
                     xbox__services__User__Copy(v20, &local_280);
                     v45 = local_280;
                     if (v45 > -1) {
-                        sub_1455fc290(local_468, local_4de, local_278, (void *)a1 + 48, a2);
+                        sub_1455fc290(((struct s_1455fc290_0 *)(local_468)), ((uint64_t)(local_4de)), ((struct s_145614dd0_0 *)(local_278)), ((struct s_1455fc290_3 *)(((char *)((void *)a1)) + 48)), ((uint64_t)(a2)));
                         a1->f0x70_64 = *(uint64_u *)local_468;
                         v46 = (struct std__Ref_count_obj_alloc3_Ta1fab43a *)a1->f0x78_64;
                         a1->f0x78_64 = *(uint64_u *)&local_468[8];
@@ -839,11 +839,11 @@ int32_t sub_1455fabd0(struct XblContext *a1, struct s_1455f7640_0 *a2)
                                 }
                             }
                         }
-                        sub_145615060(local_278);
+                        sub_145615060(((struct s_145614dd0_0 *)(local_278)));
                         xbox__services__User__Copy(v20, &local_250);
                         v49 = local_250;
                         if (v49 > -1) {
-                            sub_1455fc430(local_458, local_4dd, local_248, (void *)a1 + 48);
+                            sub_1455fc430(((struct s_1455fc430_0 *)(local_458)), ((uint64_t)(local_4dd)), ((struct s_145614dd0_0 *)(local_248)), ((struct s_1455fc430_3 *)(((char *)((void *)a1)) + 48)));
                             a1->f0x80_64 = *(uint64_u *)local_458;
                             v50 = (struct std__Ref_count_obj_alloc3_T3094252e *)a1->f0x88_64;
                             a1->f0x88_64 = *(uint64_u *)&local_458[8];
@@ -857,12 +857,12 @@ int32_t sub_1455fabd0(struct XblContext *a1, struct s_1455f7640_0 *a2)
                                     }
                                 }
                             }
-                            sub_145615060(local_248);
+                            sub_145615060(((struct s_145614dd0_0 *)(local_248)));
                             xbox__services__User__Copy(v20, &local_220);
                             v53 = local_220;
                             if (v53 > -1) {
-                                v54 = (struct s_1456149b0_0 *)sub_1456149b0(local_390);
-                                sub_1455fc5b0(local_448, local_4dc, local_218, (void *)a1 + 48, v54, a2);
+                                v54 = (struct s_1456149b0_0 *)sub_1456149b0(((struct s_1455ea480_33 *)(local_390)));
+                                sub_1455fc5b0(((struct s_1455fc5b0_0 *)(local_448)), ((uint64_t)(local_4dc)), ((struct s_145614dd0_0 *)(local_218)), ((struct s_1455fc5b0_3 *)(((char *)((void *)a1)) + 48)), ((uint64_t)(v54)), ((uint64_t)(a2)));
                                 a1->f0x90_64 = *(uint64_u *)local_448;
                                 v55 = (struct std__Ref_count_obj_alloc3_Tbdd90d76 *)a1->f0x98_64;
                                 a1->f0x98_64 = *(uint64_u *)&local_448[8];
@@ -876,7 +876,7 @@ int32_t sub_1455fabd0(struct XblContext *a1, struct s_1455f7640_0 *a2)
                                         }
                                     }
                                 }
-                                v58 = *(ptr_u *)&local_390[8];
+                                v58 = ((struct std__Ref_count_obj_alloc3_T429afa66 *)(*(ptr_u *)&local_390[8]));
                                 if (v58 != NULL) {
                                     v59 = atomic_add32((uint64_t)&v58->f0x8_32, 0xffffffff);
                                     if (v59 == 1) {
@@ -887,11 +887,11 @@ int32_t sub_1455fabd0(struct XblContext *a1, struct s_1455f7640_0 *a2)
                                         }
                                     }
                                 }
-                                sub_145615060(local_218);
+                                sub_145615060(((struct s_145614dd0_0 *)(local_218)));
                                 xbox__services__User__Copy(v20, &local_1f0);
                                 v61 = local_1f0;
                                 if (v61 > -1) {
-                                    sub_1455fc780(local_438, local_4db, local_1e8, (void *)a1 + 48, a2);
+                                    sub_1455fc780(((struct s_1455fc780_0 *)(local_438)), ((uint64_t)(local_4db)), ((struct s_145614dd0_0 *)(local_1e8)), ((struct s_1455fc780_3 *)(((char *)((void *)a1)) + 48)), ((uint64_t)(a2)));
                                     a1->f0xb0_64 = *(uint64_u *)local_438;
                                     v62 = (struct std__Ref_count_obj_alloc3_T4eeca5be *)a1->f0xb8_64;
                                     a1->f0xb8_64 = *(uint64_u *)&local_438[8];
@@ -905,11 +905,11 @@ int32_t sub_1455fabd0(struct XblContext *a1, struct s_1455f7640_0 *a2)
                                             }
                                         }
                                     }
-                                    sub_145615060(local_1e8);
+                                    sub_145615060(((struct s_145614dd0_0 *)(local_1e8)));
                                     xbox__services__User__Copy(v20, &local_1c0);
                                     v65 = local_1c0;
                                     if (v65 > -1) {
-                                        sub_1455fc920(local_428, local_4d3, local_1b8, (void *)a1 + 48);
+                                        sub_1455fc920(((struct s_1455fc920_0 *)(local_428)), ((uint64_t)(local_4d3)), ((struct s_145614dd0_0 *)(local_1b8)), ((struct s_1455fc920_3 *)(((char *)((void *)a1)) + 48)));
                                         a1->f0xc0_64 = *(uint64_u *)local_428;
                                         v66 = (struct std__Ref_count_obj_alloc3_Tc549269a *)a1->f0xc8_64;
                                         a1->f0xc8_64 = *(uint64_u *)&local_428[8];
@@ -923,11 +923,11 @@ int32_t sub_1455fabd0(struct XblContext *a1, struct s_1455f7640_0 *a2)
                                                 }
                                             }
                                         }
-                                        sub_145615060(local_1b8);
+                                        sub_145615060(((struct s_145614dd0_0 *)(local_1b8)));
                                         xbox__services__User__Copy(v20, &local_190);
                                         v69 = local_190;
                                         if (v69 > -1) {
-                                            sub_1455fca90(local_418, local_4d9, local_188, local_4f8, (void *)a1 + 48, a2);
+                                            sub_1455fca90(((struct s_1455fca90_0 *)(local_418)), ((uint64_t)(local_4d9)), ((struct s_145614dd0_0 *)(local_188)), local_4f8, ((uint64_t)(((char *)((void *)a1)) + 48)), ((uint64_t)(a2)));
                                             a1->f0xd0_64 = *(uint64_u *)local_418;
                                             v70 = (struct std__Ref_count_obj_alloc3_Tb3e7d4b2 *)a1->f0xd8_64;
                                             a1->f0xd8_64 = *(uint64_u *)&local_418[8];
@@ -941,12 +941,12 @@ int32_t sub_1455fabd0(struct XblContext *a1, struct s_1455f7640_0 *a2)
                                                     }
                                                 }
                                             }
-                                            sub_145615060(local_188);
+                                            sub_145615060(((struct s_145614dd0_0 *)(local_188)));
                                             xbox__services__User__Copy(v20, &local_160);
                                             v73 = local_160;
                                             if (v73 > -1) {
-                                                v74 = (struct s_1456149b0_0 *)sub_1456149b0(local_380);
-                                                sub_1455fcc50(local_408, local_4d8, local_158, (void *)a1 + 48, v74);
+                                                v74 = (struct s_1456149b0_0 *)sub_1456149b0(((struct s_1455ea480_33 *)(local_380)));
+                                                sub_1455fcc50(((struct s_1455fcc50_0 *)(local_408)), ((uint64_t)(local_4d8)), ((struct s_145614dd0_0 *)(local_158)), ((struct s_1455fcc50_3 *)(((char *)((void *)a1)) + 48)), ((uint64_t)(v74)));
                                                 a1->f0xe0_64 = *(uint64_u *)local_408;
                                                 v75 = (struct std__Ref_count_obj_alloc3_Tfbd2a1c2 *)a1->f0xe8_64;
                                                 a1->f0xe8_64 = *(uint64_u *)&local_408[8];
@@ -960,7 +960,7 @@ int32_t sub_1455fabd0(struct XblContext *a1, struct s_1455f7640_0 *a2)
                                                         }
                                                     }
                                                 }
-                                                v78 = *(ptr_u *)&local_380[8];
+                                                v78 = ((struct std__Ref_count_obj_alloc3_T429afa66 *)(*(ptr_u *)&local_380[8]));
                                                 if (v78 != NULL) {
                                                     v79 = atomic_add32((uint64_t)&v78->f0x8_32, 0xffffffff);
                                                     if (v79 == 1) {
@@ -971,11 +971,11 @@ int32_t sub_1455fabd0(struct XblContext *a1, struct s_1455f7640_0 *a2)
                                                         }
                                                     }
                                                 }
-                                                sub_145615060(local_158);
+                                                sub_145615060(((struct s_145614dd0_0 *)(local_158)));
                                                 xbox__services__User__Copy(v20, &local_130);
                                                 v81 = local_130;
                                                 if (v81 > -1) {
-                                                    sub_1455fce00(local_3f8, local_4d7, local_128, (void *)a1 + 48);
+                                                    sub_1455fce00(((struct s_1455fce00_0 *)(local_3f8)), ((uint64_t)(local_4d7)), ((struct s_145614dd0_0 *)(local_128)), ((struct s_1455fce00_3 *)(((char *)((void *)a1)) + 48)));
                                                     a1->f0xa0_64 = *(uint64_u *)local_3f8;
                                                     v82 = (struct std__Ref_count_obj_alloc3_Te5e2267a *)a1->f0xa8_64;
                                                     a1->f0xa8_64 = *(uint64_u *)&local_3f8[8];
@@ -989,11 +989,11 @@ int32_t sub_1455fabd0(struct XblContext *a1, struct s_1455f7640_0 *a2)
                                                             }
                                                         }
                                                     }
-                                                    sub_145615060(local_128);
+                                                    sub_145615060(((struct s_145614dd0_0 *)(local_128)));
                                                     xbox__services__User__Copy(v20, &local_100);
                                                     v85 = local_100;
                                                     if (v85 > -1) {
-                                                        sub_1455fcf80(local_3e8, local_4d6, local_f8, (void *)a1 + 48);
+                                                        sub_1455fcf80(((struct s_1455fcf80_0 *)(local_3e8)), ((uint64_t)(local_4d6)), ((struct s_145614dd0_0 *)(local_f8)), ((struct s_1455fcf80_3 *)(((char *)((void *)a1)) + 48)));
                                                         a1->f0xf0_64 = *(uint64_u *)local_3e8;
                                                         v86 = (struct std__Ref_count_obj_alloc3_T89f15d5a *)a1->f0xf8_64;
                                                         a1->f0xf8_64 = *(uint64_u *)&local_3e8[8];
@@ -1007,11 +1007,11 @@ int32_t sub_1455fabd0(struct XblContext *a1, struct s_1455f7640_0 *a2)
                                                                 }
                                                             }
                                                         }
-                                                        sub_145615060(local_f8);
+                                                        sub_145615060(((struct s_145614dd0_0 *)(local_f8)));
                                                         xbox__services__User__Copy(v20, &local_d0);
                                                         v89 = local_d0;
                                                         if (v89 > -1) {
-                                                            sub_1455fd100(local_3d8, local_4d5, local_c8, local_4f8, (void *)a1 + 48);
+                                                            sub_1455fd100(((struct s_1455fd100_0 *)(local_3d8)), ((uint64_t)(local_4d5)), ((struct s_145614dd0_0 *)(local_c8)), local_4f8, ((uint64_t)(((char *)((void *)a1)) + 48)));
                                                             a1->f0x100_64 = *(uint64_u *)local_3d8;
                                                             v90 = (struct std__Ref_count_obj_alloc3_Tf3d774ce *)a1->f0x108_64;
                                                             a1->f0x108_64 = *(uint64_u *)&local_3d8[8];
@@ -1025,13 +1025,13 @@ int32_t sub_1455fabd0(struct XblContext *a1, struct s_1455f7640_0 *a2)
                                                                     }
                                                                 }
                                                             }
-                                                            sub_145615060(local_c8);
+                                                            sub_145615060(((struct s_145614dd0_0 *)(local_c8)));
                                                             xbox__services__User__Copy(v20, &local_370);
                                                             v93 = local_370;
                                                             if (v93 > -1) {
                                                                 *(ptr_u *)&local_4d0[8] = local_4d4;
                                                                 *(uint64_u *)&local_4d0[16] = 0;
-                                                                v94 = (struct std__Ref_count_obj_alloc3_T9e75f03a *)sub_1456136d0(112);
+                                                                v94 = (struct std__Ref_count_obj_alloc3_T9e75f03a *)((void * (*)(FD_ANYARGS))sub_1456136d0)(112);
                                                                 if (v94 == NULL) {
                                                                     ((struct class_146623640 *)((struct class_146623640 *)local_88))->ctor_4();
                                                                     _CxxThrowException(local_88, &g_1467e1988);
@@ -1039,9 +1039,9 @@ int32_t sub_1455fabd0(struct XblContext *a1, struct s_1455f7640_0 *a2)
                                                                 *(ptr_u *)&local_4d0[16] = v94;
                                                                 v94->f0x8_32 = 1;
                                                                 v94->f0xc_32 = 1;
-                                                                v94->vt = (void *)&vtable_std__Ref_count_obj_alloc3_T9e75f03a;
-                                                                v95 = (void *)v94 + 16;
-                                                                ((struct xbox__services__events__EventsService *)((struct xbox__services__events__EventsService *)v95))->ctor(local_368);
+                                                                v94->vt = ((struct std__Ref_count_obj_alloc3_T9e75f03a_vtbl *)((void *)&vtable_std__Ref_count_obj_alloc3_T9e75f03a));
+                                                                v95 = ((struct xbox__services__events__EventsService *)(((char *)((void *)v94)) + 16));
+                                                                ((struct xbox__services__events__EventsService *)((struct xbox__services__events__EventsService *)v95))->ctor(((struct s_145614dd0_0 *)(local_368)));
                                                                 if ((uint64_t)v94 != 0xfffffffffffffff0) {
                                                                     v96 = (struct std__Ref_count_obj_alloc3_T9e75f03a *)v94->f0x20_64;
                                                                     if (v96 == NULL || v96->f0x8_32 == 0) {
@@ -1082,17 +1082,17 @@ int32_t sub_1455fabd0(struct XblContext *a1, struct s_1455f7640_0 *a2)
                                                                 v106 = (struct s_1455fabd0_32 *)a1->f0x120_64;
                                                                 v107 = ((uint32_t (*)(FD_ANYARGS))VCALL(v106, 1))(v106);
                                                                 if (v107 > -1) {
-                                                                    sub_145615060(local_368);
+                                                                    sub_145615060(((struct s_145614dd0_0 *)(local_368)));
                                                                     xbox__services__User__Copy(v20, &local_70);
                                                                     v108 = local_70;
-                                                                    sub_145615060(local_68);
+                                                                    sub_145615060(((struct s_145614dd0_0 *)(local_68)));
                                                                     sub_145613940(local_4f8);
-                                                                    v109 = *(ptr_u *)&local_4f0[8];
+                                                                    v109 = ((struct std__Ref_count_resource_alloc_T4f666289 *)(*(ptr_u *)&local_4f0[8]));
                                                                     if (v108 > -1) {
                                                                         if (v109 != NULL) {
                                                                             v110 = atomic_add32((uint64_t)&v109->f0xc_32, 0xffffffff);
                                                                             if (v110 == 1) {
-                                                                                v111 = *(ptr_u *)&local_4f0[8];
+                                                                                v111 = ((struct std__Ref_count_resource_alloc_T4f666289 *)(*(ptr_u *)&local_4f0[8]));
                                                                                 v111->vt->vf1(v111);
                                                                             }
                                                                         }
@@ -1114,9 +1114,9 @@ int32_t sub_1455fabd0(struct XblContext *a1, struct s_1455f7640_0 *a2)
                                                                     v115 = *(uint64_u *)(*(uint64_u *)v114 + 8);
                                                                     v112 = v108;
                                                                 } else {
-                                                                    sub_145615060(local_368);
+                                                                    sub_145615060(((struct s_145614dd0_0 *)(local_368)));
                                                                     sub_145613940(local_4f8);
-                                                                    v116 = *(ptr_u *)&local_4f0[8];
+                                                                    v116 = ((struct std__Ref_count_resource_alloc_T4f666289 *)(*(ptr_u *)&local_4f0[8]));
                                                                     if (v116 == NULL) {
                                                                         v112 = v107;
                                                                         sub_1455f7640(a2);
@@ -1194,13 +1194,13 @@ int32_t sub_1455fabd0(struct XblContext *a1, struct s_1455f7640_0 *a2)
         v118 = (uint64_t)local_338;
         v119 = v21;
     }
-    sub_145615060(v118);
+    sub_145615060(((struct s_145614dd0_0 *)(v118)));
     sub_145613940(local_4f8);
-    v120 = *(ptr_u *)&local_4f0[8];
+    v120 = ((struct std__Ref_count_resource_alloc_T4f666289 *)(*(ptr_u *)&local_4f0[8]));
     if (v120 != NULL) {
         v121 = atomic_add32((uint64_t)&v120->f0xc_32, 0xffffffff);
         if (v121 == 1) {
-            v122 = *(ptr_u *)&local_4f0[8];
+            v122 = ((struct std__Ref_count_resource_alloc_T4f666289 *)(*(ptr_u *)&local_4f0[8]));
             v122->vt->vf1(v122);
         }
     }
@@ -1243,7 +1243,7 @@ struct XblContext *XblContext::deleting_dtor(uint8_t a2)
 {
     this->dtor();
     if ((a2 & 1) != 0) {
-        sub_144d9c130(this, 104);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 104);
     }
     return this;
 }
@@ -1269,7 +1269,7 @@ struct s_1455fbbc0_0 *sub_1455fbbc0(struct s_1455fbbc0_0 *a1, uint64_t a2, struc
 
     *(ptr_u *)&local_58[16] = local_98;
     *(uint64_u *)&local_58[24] = 0;
-    v1 = (struct std__Ref_count_obj_alloc3_T949cc4aa *)sub_1456136d0(232);
+    v1 = (struct std__Ref_count_obj_alloc3_T949cc4aa *)((void * (*)(FD_ANYARGS))sub_1456136d0)(232);
     if (v1 == NULL) {
         ((struct class_146623640 *)((struct class_146623640 *)local_38))->ctor_4();
         _CxxThrowException(local_38, &g_1467e1988);
@@ -1277,7 +1277,7 @@ struct s_1455fbbc0_0 *sub_1455fbbc0(struct s_1455fbbc0_0 *a1, uint64_t a2, struc
     *(ptr_u *)&local_58[24] = v1;
     v1->f0x8_32 = 1;
     v1->f0xc_32 = 1;
-    v1->vt = (void *)&vtable_std__Ref_count_obj_alloc3_T949cc4aa;
+    v1->vt = ((struct std__Ref_count_obj_alloc3_T949cc4aa_vtbl *)((void *)&vtable_std__Ref_count_obj_alloc3_T949cc4aa));
     *(uint128_u *)local_88 = 0;
     v2 = (struct s_1455fbbc0_32 *)a7;
     v3 = (struct s_1455fbbc0_33 *)v2->f0x8_64;
@@ -1308,7 +1308,7 @@ struct s_1455fbbc0_0 *sub_1455fbbc0(struct s_1455fbbc0_0 *a1, uint64_t a2, struc
     }
     *(uint64_u *)local_68 = a4->f0x0_64;
     *(ptr_u *)&local_68[8] = v9;
-    sub_145617740((void *)v1 + 16, a3, local_68, local_58, local_78, local_88);
+    sub_145617740(((struct s_1455fa210_0 *)(((char *)((void *)v1)) + 16)), a3, ((struct s_145617740_2 *)(local_68)), ((struct s_145617740_3 *)(local_58)), ((uint64_t)(local_78)), ((uint64_t)(local_88)));
     a1->f0x0_64 = (uint64_t)&v1->f0x10_64;
     a1->f0x8_64 = (uint64_t)v1;
     if ((uint64_t)v1 == 0xfffffffffffffff0) {
@@ -1326,7 +1326,7 @@ struct s_1455fbbc0_0 *sub_1455fbbc0(struct s_1455fbbc0_0 *a1, uint64_t a2, struc
         v16 = NULL;
     } else {
         v17 = atomic_add32((uint64_t)&v13->f0xc_32, 1);
-        v15 = (void *)v1 + 16;
+        v15 = ((struct s_1455fa210_0 *)(((char *)((void *)v1)) + 16));
         v16 = v13;
     }
     v1->f0x10_64 = (uint64_t)v15;
@@ -1366,14 +1366,14 @@ struct s_1455fbdc0_0 *sub_1455fbdc0(struct s_1455fbdc0_0 *a1, uint64_t a2, struc
 
     *(ptr_u *)&local_50[16] = local_68;
     *(uint64_u *)&local_50[24] = 0;
-    v1 = (struct std__Ref_count_obj_alloc3_T30d0646c *)sub_1456136d0(104);
+    v1 = (struct std__Ref_count_obj_alloc3_T30d0646c *)((void * (*)(FD_ANYARGS))sub_1456136d0)(104);
     if (v1 == NULL) {
         ((struct class_146623640 *)((struct class_146623640 *)local_30))->ctor_4();
         _CxxThrowException(local_30, &g_1467e1988);
     }
     v1->f0x8_32 = 1;
     v1->f0xc_32 = 1;
-    v1->vt = (void *)&vtable_std__Ref_count_obj_alloc3_T30d0646c;
+    v1->vt = ((struct std__Ref_count_obj_alloc3_T30d0646c_vtbl *)((void *)&vtable_std__Ref_count_obj_alloc3_T30d0646c));
     v2 = (struct s_1455fbdc0_32 *)a5;
     *(uint64_u *)local_60 = v2->f0x0_64;
     *(uint64_u *)&local_60[8] = v2->f0x8_64;
@@ -1386,7 +1386,7 @@ struct s_1455fbdc0_0 *sub_1455fbdc0(struct s_1455fbdc0_0 *a1, uint64_t a2, struc
     }
     *(uint64_u *)local_50 = a4->f0x0_64;
     *(ptr_u *)&local_50[8] = v3;
-    sub_14563da70((void *)v1 + 16, a3, local_50, local_60);
+    sub_14563da70(((struct s_14563d650_0 *)(((char *)((void *)v1)) + 16)), a3, ((struct s_14563da70_2 *)(local_50)), ((struct s_14563da70_3 *)(local_60)));
     a1->f0x0_64 = (uint64_t)&v1->f0x10_64;
     a1->f0x8_64 = (uint64_t)v1;
     if ((uint64_t)v1 == 0xfffffffffffffff0) {
@@ -1404,7 +1404,7 @@ struct s_1455fbdc0_0 *sub_1455fbdc0(struct s_1455fbdc0_0 *a1, uint64_t a2, struc
         v10 = NULL;
     } else {
         v11 = atomic_add32((uint64_t)&v7->f0xc_32, 1);
-        v9 = (void *)v1 + 16;
+        v9 = ((struct s_14563d650_0 *)(((char *)((void *)v1)) + 16));
         v10 = v7;
     }
     v1->f0x10_64 = (uint64_t)v9;
@@ -1442,14 +1442,14 @@ struct s_1455fbf60_0 *sub_1455fbf60(struct s_1455fbf60_0 *a1, uint64_t a2, struc
 
     *(ptr_u *)&local_50[16] = local_58;
     *(uint64_u *)&local_50[24] = 0;
-    v1 = (struct std__Ref_count_obj_alloc3_Ta29862d2 *)sub_1456136d0(88);
+    v1 = (struct std__Ref_count_obj_alloc3_Ta29862d2 *)((void * (*)(FD_ANYARGS))sub_1456136d0)(88);
     if (v1 == NULL) {
         ((struct class_146623640 *)((struct class_146623640 *)local_30))->ctor_4();
         _CxxThrowException(local_30, &g_1467e1988);
     }
     v1->f0x8_32 = 1;
     v1->f0xc_32 = 1;
-    v1->vt = (void *)&vtable_std__Ref_count_obj_alloc3_Ta29862d2;
+    v1->vt = ((struct std__Ref_count_obj_alloc3_Ta29862d2_vtbl *)((void *)&vtable_std__Ref_count_obj_alloc3_Ta29862d2));
     v2 = (struct s_1455fbf60_32 *)a4->f0x8_64;
     if (v2 != NULL) {
         v3 = atomic_add32((uint64_t)&v2->f0x8_32, 1);
@@ -1457,7 +1457,7 @@ struct s_1455fbf60_0 *sub_1455fbf60(struct s_1455fbf60_0 *a1, uint64_t a2, struc
     }
     *(uint64_u *)local_50 = a4->f0x0_64;
     *(ptr_u *)&local_50[8] = v2;
-    sub_1455f07f0((void *)v1 + 16, a3, local_50);
+    sub_1455f07f0(((struct s_1455f07f0_0 *)(((char *)((void *)v1)) + 16)), a3, ((struct s_140007b80_0 *)(local_50)));
     a1->f0x0_64 = (uint64_t)&v1->f0x10_64;
     a1->f0x8_64 = (uint64_t)v1;
     if ((uint64_t)v1 == 0xfffffffffffffff0) {
@@ -1475,7 +1475,7 @@ struct s_1455fbf60_0 *sub_1455fbf60(struct s_1455fbf60_0 *a1, uint64_t a2, struc
         v9 = NULL;
     } else {
         v10 = atomic_add32((uint64_t)&v6->f0xc_32, 1);
-        v8 = (void *)v1 + 16;
+        v8 = ((struct s_1455f07f0_0 *)(((char *)((void *)v1)) + 16));
         v9 = v6;
     }
     v1->f0x10_64 = (uint64_t)v8;
@@ -1517,14 +1517,14 @@ struct s_1455fc0d0_0 *sub_1455fc0d0(struct s_1455fc0d0_0 *a1, uint64_t a2, struc
 
     *(ptr_u *)&local_50[16] = local_68;
     *(uint64_u *)&local_50[24] = 0;
-    v1 = (struct std__Ref_count_obj_alloc3_T3c17388a *)sub_1456136d0(280);
+    v1 = (struct std__Ref_count_obj_alloc3_T3c17388a *)((void * (*)(FD_ANYARGS))sub_1456136d0)(280);
     if (v1 == NULL) {
         ((struct class_146623640 *)((struct class_146623640 *)local_30))->ctor_4();
         _CxxThrowException(local_30, &g_1467e1988);
     }
     v1->f0x8_32 = 1;
     v1->f0xc_32 = 1;
-    v1->vt = (void *)&vtable_std__Ref_count_obj_alloc3_T3c17388a;
+    v1->vt = ((struct std__Ref_count_obj_alloc3_T3c17388a_vtbl *)((void *)&vtable_std__Ref_count_obj_alloc3_T3c17388a));
     v2 = (struct s_1455fc0d0_32 *)a6;
     v3 = (struct s_1455fc0d0_33 *)v2->f0x8_64;
     if (v3 != NULL) {
@@ -1541,7 +1541,7 @@ struct s_1455fc0d0_0 *sub_1455fc0d0(struct s_1455fc0d0_0 *a1, uint64_t a2, struc
     }
     *(uint64_u *)local_50 = v5->f0x0_64;
     *(ptr_u *)&local_50[8] = v6;
-    sub_145626550((void *)v1 + 16, a3, a4, local_50, local_60);
+    sub_145626550(((struct s_145626550_0 *)(((char *)((void *)v1)) + 16)), a3, a4, ((struct s_145626550_3 *)(local_50)), ((uint64_t)(local_60)));
     a1->f0x0_64 = (uint64_t)&v1->f0x10_64;
     a1->f0x8_64 = (uint64_t)v1;
     if ((uint64_t)v1 == 0xfffffffffffffff0) {
@@ -1559,7 +1559,7 @@ struct s_1455fc0d0_0 *sub_1455fc0d0(struct s_1455fc0d0_0 *a1, uint64_t a2, struc
         v13 = NULL;
     } else {
         v14 = atomic_add32((uint64_t)&v10->f0xc_32, 1);
-        v12 = (void *)v1 + 16;
+        v12 = ((struct s_145626550_0 *)(((char *)((void *)v1)) + 16));
         v13 = v10;
     }
     v1->f0x10_64 = (uint64_t)v12;
@@ -1600,14 +1600,14 @@ struct s_1455fc290_0 *sub_1455fc290(struct s_1455fc290_0 *a1, uint64_t a2, struc
 
     *(ptr_u *)&local_50[16] = local_68;
     *(uint64_u *)&local_50[24] = 0;
-    v1 = (struct std__Ref_count_obj_alloc3_Ta1fab43a *)sub_1456136d0(200);
+    v1 = (struct std__Ref_count_obj_alloc3_Ta1fab43a *)((void * (*)(FD_ANYARGS))sub_1456136d0)(200);
     if (v1 == NULL) {
         ((struct class_146623640 *)((struct class_146623640 *)local_30))->ctor_4();
         _CxxThrowException(local_30, &g_1467e1988);
     }
     v1->f0x8_32 = 1;
     v1->f0xc_32 = 1;
-    v1->vt = (void *)&vtable_std__Ref_count_obj_alloc3_Ta1fab43a;
+    v1->vt = ((struct std__Ref_count_obj_alloc3_Ta1fab43a_vtbl *)((void *)&vtable_std__Ref_count_obj_alloc3_Ta1fab43a));
     v2 = (struct s_1455fc290_32 *)a5;
     v3 = (struct s_1455fc290_33 *)v2->f0x8_64;
     if (v3 != NULL) {
@@ -1623,7 +1623,7 @@ struct s_1455fc290_0 *sub_1455fc290(struct s_1455fc290_0 *a1, uint64_t a2, struc
     }
     *(uint64_u *)local_50 = a4->f0x0_64;
     *(ptr_u *)&local_50[8] = v5;
-    sub_14563db80((void *)v1 + 16, a3, local_50, local_60);
+    sub_14563db80(((struct s_14563db80_0 *)(((char *)((void *)v1)) + 16)), a3, ((struct s_14563db80_2 *)(local_50)), ((struct s_14563db80_3 *)(local_60)));
     a1->f0x0_64 = (uint64_t)&v1->f0x10_64;
     a1->f0x8_64 = (uint64_t)v1;
     if ((uint64_t)v1 == 0xfffffffffffffff0) {
@@ -1641,7 +1641,7 @@ struct s_1455fc290_0 *sub_1455fc290(struct s_1455fc290_0 *a1, uint64_t a2, struc
         v12 = NULL;
     } else {
         v13 = atomic_add32((uint64_t)&v9->f0xc_32, 1);
-        v11 = (void *)v1 + 16;
+        v11 = ((struct s_14563db80_0 *)(((char *)((void *)v1)) + 16));
         v12 = v9;
     }
     v1->f0x10_64 = (uint64_t)v11;
@@ -1679,7 +1679,7 @@ struct s_1455fc430_0 *sub_1455fc430(struct s_1455fc430_0 *a1, uint64_t a2, struc
 
     *(ptr_u *)&local_50[16] = local_58;
     *(uint64_u *)&local_50[24] = 0;
-    v1 = (struct std__Ref_count_obj_alloc3_T3094252e *)sub_1456136d0(88);
+    v1 = (struct std__Ref_count_obj_alloc3_T3094252e *)((void * (*)(FD_ANYARGS))sub_1456136d0)(88);
     if (v1 == NULL) {
         ((struct class_146623640 *)((struct class_146623640 *)local_30))->ctor_4();
         _CxxThrowException(local_30, &g_1467e1988);
@@ -1687,7 +1687,7 @@ struct s_1455fc430_0 *sub_1455fc430(struct s_1455fc430_0 *a1, uint64_t a2, struc
     *(ptr_u *)&local_50[24] = v1;
     v1->f0x8_32 = 1;
     v1->f0xc_32 = 1;
-    v1->vt = (void *)&vtable_std__Ref_count_obj_alloc3_T3094252e;
+    v1->vt = ((struct std__Ref_count_obj_alloc3_T3094252e_vtbl *)((void *)&vtable_std__Ref_count_obj_alloc3_T3094252e));
     *(uint128_u *)local_50 = 0;
     v2 = (struct s_1455fc430_32 *)a4->f0x8_64;
     if (v2 != NULL) {
@@ -1696,7 +1696,7 @@ struct s_1455fc430_0 *sub_1455fc430(struct s_1455fc430_0 *a1, uint64_t a2, struc
     }
     *(uint64_u *)local_50 = a4->f0x0_64;
     *(ptr_u *)&local_50[8] = v2;
-    sub_1455f07f0((void *)v1 + 16, a3, local_50);
+    sub_1455f07f0(((struct s_1455f07f0_0 *)(((char *)((void *)v1)) + 16)), a3, ((struct s_140007b80_0 *)(local_50)));
     a1->f0x0_64 = (uint64_t)&v1->f0x10_64;
     a1->f0x8_64 = (uint64_t)v1;
     if ((uint64_t)v1 == 0xfffffffffffffff0) {
@@ -1714,7 +1714,7 @@ struct s_1455fc430_0 *sub_1455fc430(struct s_1455fc430_0 *a1, uint64_t a2, struc
         v9 = NULL;
     } else {
         v10 = atomic_add32((uint64_t)&v6->f0xc_32, 1);
-        v8 = (void *)v1 + 16;
+        v8 = ((struct s_1455f07f0_0 *)(((char *)((void *)v1)) + 16));
         v9 = v6;
     }
     v1->f0x10_64 = (uint64_t)v8;
@@ -1757,14 +1757,14 @@ struct s_1455fc5b0_0 *sub_1455fc5b0(struct s_1455fc5b0_0 *a1, uint64_t a2, struc
 
     *(ptr_u *)&local_50[16] = local_78;
     *(uint64_u *)&local_50[24] = 0;
-    v1 = (struct std__Ref_count_obj_alloc3_Tbdd90d76 *)sub_1456136d0(280);
+    v1 = (struct std__Ref_count_obj_alloc3_Tbdd90d76 *)((void * (*)(FD_ANYARGS))sub_1456136d0)(280);
     if (v1 == NULL) {
         ((struct class_146623640 *)((struct class_146623640 *)local_30))->ctor_4();
         _CxxThrowException(local_30, &g_1467e1988);
     }
     v1->f0x8_32 = 1;
     v1->f0xc_32 = 1;
-    v1->vt = (void *)&vtable_std__Ref_count_obj_alloc3_Tbdd90d76;
+    v1->vt = ((struct std__Ref_count_obj_alloc3_Tbdd90d76_vtbl *)((void *)&vtable_std__Ref_count_obj_alloc3_Tbdd90d76));
     v2 = (struct s_1455fc5b0_32 *)a6;
     v3 = (struct s_1455fc5b0_33 *)v2->f0x8_64;
     if (v3 != NULL) {
@@ -1785,7 +1785,7 @@ struct s_1455fc5b0_0 *sub_1455fc5b0(struct s_1455fc5b0_0 *a1, uint64_t a2, struc
     }
     *(uint64_u *)local_50 = a4->f0x0_64;
     *(ptr_u *)&local_50[8] = v6;
-    sub_14563c330((void *)v1 + 16, a3, local_50, local_60, local_70);
+    sub_14563c330(((struct s_14563c330_0 *)(((char *)((void *)v1)) + 16)), a3, ((struct s_14563c330_2 *)(local_50)), ((struct s_14563c330_3 *)(local_60)), ((uint64_t)(local_70)));
     a1->f0x0_64 = (uint64_t)&v1->f0x10_64;
     a1->f0x8_64 = (uint64_t)v1;
     if ((uint64_t)v1 == 0xfffffffffffffff0) {
@@ -1803,7 +1803,7 @@ struct s_1455fc5b0_0 *sub_1455fc5b0(struct s_1455fc5b0_0 *a1, uint64_t a2, struc
         v13 = NULL;
     } else {
         v14 = atomic_add32((uint64_t)&v10->f0xc_32, 1);
-        v12 = (void *)v1 + 16;
+        v12 = ((struct s_14563c330_0 *)(((char *)((void *)v1)) + 16));
         v13 = v10;
     }
     v1->f0x10_64 = (uint64_t)v12;
@@ -1844,14 +1844,14 @@ struct s_1455fc780_0 *sub_1455fc780(struct s_1455fc780_0 *a1, uint64_t a2, struc
 
     *(ptr_u *)&local_50[16] = local_68;
     *(uint64_u *)&local_50[24] = 0;
-    v1 = (struct std__Ref_count_obj_alloc3_T4eeca5be *)sub_1456136d0(216);
+    v1 = (struct std__Ref_count_obj_alloc3_T4eeca5be *)((void * (*)(FD_ANYARGS))sub_1456136d0)(216);
     if (v1 == NULL) {
         ((struct class_146623640 *)((struct class_146623640 *)local_30))->ctor_4();
         _CxxThrowException(local_30, &g_1467e1988);
     }
     v1->f0x8_32 = 1;
     v1->f0xc_32 = 1;
-    v1->vt = (void *)&vtable_std__Ref_count_obj_alloc3_T4eeca5be;
+    v1->vt = ((struct std__Ref_count_obj_alloc3_T4eeca5be_vtbl *)((void *)&vtable_std__Ref_count_obj_alloc3_T4eeca5be));
     v2 = (struct s_1455fc780_32 *)a5;
     v3 = (struct s_1455fc780_33 *)v2->f0x8_64;
     if (v3 != NULL) {
@@ -1867,7 +1867,7 @@ struct s_1455fc780_0 *sub_1455fc780(struct s_1455fc780_0 *a1, uint64_t a2, struc
     }
     *(uint64_u *)local_50 = a4->f0x0_64;
     *(ptr_u *)&local_50[8] = v5;
-    sub_145622a30((void *)v1 + 16, a3, local_50, local_60);
+    sub_145622a30(((struct s_145622a30_0 *)(((char *)((void *)v1)) + 16)), a3, ((struct s_145622a30_2 *)(local_50)), ((struct s_145622a30_2 *)(local_60)));
     a1->f0x0_64 = (uint64_t)&v1->f0x10_64;
     a1->f0x8_64 = (uint64_t)v1;
     if ((uint64_t)v1 == 0xfffffffffffffff0) {
@@ -1885,7 +1885,7 @@ struct s_1455fc780_0 *sub_1455fc780(struct s_1455fc780_0 *a1, uint64_t a2, struc
         v12 = NULL;
     } else {
         v13 = atomic_add32((uint64_t)&v9->f0xc_32, 1);
-        v11 = (void *)v1 + 16;
+        v11 = ((struct s_145622a30_0 *)(((char *)((void *)v1)) + 16));
         v12 = v9;
     }
     v1->f0x10_64 = (uint64_t)v11;
@@ -1923,14 +1923,14 @@ struct s_1455fc920_0 *sub_1455fc920(struct s_1455fc920_0 *a1, uint64_t a2, struc
 
     *(ptr_u *)&local_50[16] = local_58;
     *(uint64_u *)&local_50[24] = 0;
-    v1 = (struct std__Ref_count_obj_alloc3_Tc549269a *)sub_1456136d0(120);
+    v1 = (struct std__Ref_count_obj_alloc3_Tc549269a *)((void * (*)(FD_ANYARGS))sub_1456136d0)(120);
     if (v1 == NULL) {
         ((struct class_146623640 *)((struct class_146623640 *)local_30))->ctor_4();
         _CxxThrowException(local_30, &g_1467e1988);
     }
     v1->f0x8_32 = 1;
     v1->f0xc_32 = 1;
-    v1->vt = (void *)&vtable_std__Ref_count_obj_alloc3_Tc549269a;
+    v1->vt = ((struct std__Ref_count_obj_alloc3_Tc549269a_vtbl *)((void *)&vtable_std__Ref_count_obj_alloc3_Tc549269a));
     v2 = (struct s_1455fc920_32 *)a4->f0x8_64;
     if (v2 != NULL) {
         v3 = atomic_add32((uint64_t)&v2->f0x8_32, 1);
@@ -1938,7 +1938,7 @@ struct s_1455fc920_0 *sub_1455fc920(struct s_1455fc920_0 *a1, uint64_t a2, struc
     }
     *(uint64_u *)local_50 = a4->f0x0_64;
     *(ptr_u *)&local_50[8] = v2;
-    xbox__services__user_statistics__TitleManagedStatisticsService__TitleManagedStatisticsService((void *)v1 + 16, a3, local_50);
+    xbox__services__user_statistics__TitleManagedStatisticsService__TitleManagedStatisticsService(((struct s_14563d310_0 *)(((char *)((void *)v1)) + 16)), a3, ((struct s_14563d310_2 *)(local_50)));
     a1->f0x0_64 = (uint64_t)&v1->f0x10_64;
     a1->f0x8_64 = (uint64_t)v1;
     if ((uint64_t)v1 == 0xfffffffffffffff0) {
@@ -1956,7 +1956,7 @@ struct s_1455fc920_0 *sub_1455fc920(struct s_1455fc920_0 *a1, uint64_t a2, struc
         v9 = NULL;
     } else {
         v10 = atomic_add32((uint64_t)&v6->f0xc_32, 1);
-        v8 = (void *)v1 + 16;
+        v8 = ((struct s_14563d310_0 *)(((char *)((void *)v1)) + 16));
         v9 = v6;
     }
     v1->f0x10_64 = (uint64_t)v8;
@@ -1998,14 +1998,14 @@ struct s_1455fca90_0 *sub_1455fca90(struct s_1455fca90_0 *a1, uint64_t a2, struc
 
     *(ptr_u *)&local_50[16] = local_68;
     *(uint64_u *)&local_50[24] = 0;
-    v1 = (struct std__Ref_count_obj_alloc3_Tb3e7d4b2 *)sub_1456136d0(256);
+    v1 = (struct std__Ref_count_obj_alloc3_Tb3e7d4b2 *)((void * (*)(FD_ANYARGS))sub_1456136d0)(256);
     if (v1 == NULL) {
         ((struct class_146623640 *)((struct class_146623640 *)local_30))->ctor_4();
         _CxxThrowException(local_30, &g_1467e1988);
     }
     v1->f0x8_32 = 1;
     v1->f0xc_32 = 1;
-    v1->vt = (void *)&vtable_std__Ref_count_obj_alloc3_Tb3e7d4b2;
+    v1->vt = ((struct std__Ref_count_obj_alloc3_Tb3e7d4b2_vtbl *)((void *)&vtable_std__Ref_count_obj_alloc3_Tb3e7d4b2));
     v2 = (struct s_1455fca90_32 *)a6;
     v3 = (struct s_1455fca90_33 *)v2->f0x8_64;
     if (v3 != NULL) {
@@ -2022,7 +2022,7 @@ struct s_1455fca90_0 *sub_1455fca90(struct s_1455fca90_0 *a1, uint64_t a2, struc
     }
     *(uint64_u *)local_50 = v5->f0x0_64;
     *(ptr_u *)&local_50[8] = v6;
-    sub_14563cbc0((void *)v1 + 16, a3, a4, local_50, local_60);
+    sub_14563cbc0(((struct s_14563cbc0_0 *)(((char *)((void *)v1)) + 16)), a3, a4, ((struct s_14563cbc0_3 *)(local_50)), ((uint64_t)(local_60)));
     a1->f0x0_64 = (uint64_t)&v1->f0x10_64;
     a1->f0x8_64 = (uint64_t)v1;
     if ((uint64_t)v1 == 0xfffffffffffffff0) {
@@ -2040,7 +2040,7 @@ struct s_1455fca90_0 *sub_1455fca90(struct s_1455fca90_0 *a1, uint64_t a2, struc
         v13 = NULL;
     } else {
         v14 = atomic_add32((uint64_t)&v10->f0xc_32, 1);
-        v12 = (void *)v1 + 16;
+        v12 = ((struct s_14563cbc0_0 *)(((char *)((void *)v1)) + 16));
         v13 = v10;
     }
     v1->f0x10_64 = (uint64_t)v12;
@@ -2080,7 +2080,7 @@ struct s_1455fcc50_0 *sub_1455fcc50(struct s_1455fcc50_0 *a1, uint64_t a2, struc
 
     *(ptr_u *)&local_50[16] = local_68;
     *(uint64_u *)&local_50[24] = 0;
-    v1 = (struct std__Ref_count_obj_alloc3_Tfbd2a1c2 *)sub_1456136d0(104);
+    v1 = (struct std__Ref_count_obj_alloc3_Tfbd2a1c2 *)((void * (*)(FD_ANYARGS))sub_1456136d0)(104);
     if (v1 == NULL) {
         ((struct class_146623640 *)((struct class_146623640 *)local_30))->ctor_4();
         _CxxThrowException(local_30, &g_1467e1988);
@@ -2088,7 +2088,7 @@ struct s_1455fcc50_0 *sub_1455fcc50(struct s_1455fcc50_0 *a1, uint64_t a2, struc
     *(ptr_u *)&local_50[24] = v1;
     v1->f0x8_32 = 1;
     v1->f0xc_32 = 1;
-    v1->vt = (void *)&vtable_std__Ref_count_obj_alloc3_Tfbd2a1c2;
+    v1->vt = ((struct std__Ref_count_obj_alloc3_Tfbd2a1c2_vtbl *)((void *)&vtable_std__Ref_count_obj_alloc3_Tfbd2a1c2));
     v2 = (struct s_1455fcc50_32 *)a5;
     *(uint64_u *)local_50 = v2->f0x0_64;
     *(uint64_u *)&local_50[8] = v2->f0x8_64;
@@ -2102,7 +2102,7 @@ struct s_1455fcc50_0 *sub_1455fcc50(struct s_1455fcc50_0 *a1, uint64_t a2, struc
     }
     *(uint64_u *)local_60 = a4->f0x0_64;
     *(ptr_u *)&local_60[8] = v3;
-    sub_14563d650((void *)v1 + 16, a3, local_60, local_50);
+    sub_14563d650(((struct s_14563d650_0 *)(((char *)((void *)v1)) + 16)), a3, ((struct s_14563d650_2 *)(local_60)), ((struct s_14563d650_3 *)(local_50)));
     a1->f0x0_64 = (uint64_t)&v1->f0x10_64;
     a1->f0x8_64 = (uint64_t)v1;
     if ((uint64_t)v1 == 0xfffffffffffffff0) {
@@ -2120,7 +2120,7 @@ struct s_1455fcc50_0 *sub_1455fcc50(struct s_1455fcc50_0 *a1, uint64_t a2, struc
         v10 = NULL;
     } else {
         v11 = atomic_add32((uint64_t)&v7->f0xc_32, 1);
-        v9 = (void *)v1 + 16;
+        v9 = ((struct s_14563d650_0 *)(((char *)((void *)v1)) + 16));
         v10 = v7;
     }
     v1->f0x10_64 = (uint64_t)v9;
@@ -2158,7 +2158,7 @@ struct s_1455fce00_0 *sub_1455fce00(struct s_1455fce00_0 *a1, uint64_t a2, struc
 
     *(ptr_u *)&local_50[16] = local_58;
     *(uint64_u *)&local_50[24] = 0;
-    v1 = (struct std__Ref_count_obj_alloc3_Te5e2267a *)sub_1456136d0(88);
+    v1 = (struct std__Ref_count_obj_alloc3_Te5e2267a *)((void * (*)(FD_ANYARGS))sub_1456136d0)(88);
     if (v1 == NULL) {
         ((struct class_146623640 *)((struct class_146623640 *)local_30))->ctor_4();
         _CxxThrowException(local_30, &g_1467e1988);
@@ -2166,7 +2166,7 @@ struct s_1455fce00_0 *sub_1455fce00(struct s_1455fce00_0 *a1, uint64_t a2, struc
     *(ptr_u *)&local_50[24] = v1;
     v1->f0x8_32 = 1;
     v1->f0xc_32 = 1;
-    v1->vt = (void *)&vtable_std__Ref_count_obj_alloc3_Te5e2267a;
+    v1->vt = ((struct std__Ref_count_obj_alloc3_Te5e2267a_vtbl *)((void *)&vtable_std__Ref_count_obj_alloc3_Te5e2267a));
     *(uint128_u *)local_50 = 0;
     v2 = (struct s_1455fce00_32 *)a4->f0x8_64;
     if (v2 != NULL) {
@@ -2175,7 +2175,7 @@ struct s_1455fce00_0 *sub_1455fce00(struct s_1455fce00_0 *a1, uint64_t a2, struc
     }
     *(uint64_u *)local_50 = a4->f0x0_64;
     *(ptr_u *)&local_50[8] = v2;
-    sub_14563cb10((void *)v1 + 16, a3, local_50);
+    sub_14563cb10(((struct s_1455f07f0_0 *)(((char *)((void *)v1)) + 16)), a3, ((struct s_14563cb10_2 *)(local_50)));
     a1->f0x0_64 = (uint64_t)&v1->f0x10_64;
     a1->f0x8_64 = (uint64_t)v1;
     if ((uint64_t)v1 == 0xfffffffffffffff0) {
@@ -2193,7 +2193,7 @@ struct s_1455fce00_0 *sub_1455fce00(struct s_1455fce00_0 *a1, uint64_t a2, struc
         v9 = NULL;
     } else {
         v10 = atomic_add32((uint64_t)&v6->f0xc_32, 1);
-        v8 = (void *)v1 + 16;
+        v8 = ((struct s_1455f07f0_0 *)(((char *)((void *)v1)) + 16));
         v9 = v6;
     }
     v1->f0x10_64 = (uint64_t)v8;
@@ -2231,7 +2231,7 @@ struct s_1455fcf80_0 *sub_1455fcf80(struct s_1455fcf80_0 *a1, uint64_t a2, struc
 
     *(ptr_u *)&local_50[16] = local_58;
     *(uint64_u *)&local_50[24] = 0;
-    v1 = (struct std__Ref_count_obj_alloc3_T89f15d5a *)sub_1456136d0(88);
+    v1 = (struct std__Ref_count_obj_alloc3_T89f15d5a *)((void * (*)(FD_ANYARGS))sub_1456136d0)(88);
     if (v1 == NULL) {
         ((struct class_146623640 *)((struct class_146623640 *)local_30))->ctor_4();
         _CxxThrowException(local_30, &g_1467e1988);
@@ -2239,7 +2239,7 @@ struct s_1455fcf80_0 *sub_1455fcf80(struct s_1455fcf80_0 *a1, uint64_t a2, struc
     *(ptr_u *)&local_50[24] = v1;
     v1->f0x8_32 = 1;
     v1->f0xc_32 = 1;
-    v1->vt = (void *)&vtable_std__Ref_count_obj_alloc3_T89f15d5a;
+    v1->vt = ((struct std__Ref_count_obj_alloc3_T89f15d5a_vtbl *)((void *)&vtable_std__Ref_count_obj_alloc3_T89f15d5a));
     *(uint128_u *)local_50 = 0;
     v2 = (struct s_1455fcf80_32 *)a4->f0x8_64;
     if (v2 != NULL) {
@@ -2248,7 +2248,7 @@ struct s_1455fcf80_0 *sub_1455fcf80(struct s_1455fcf80_0 *a1, uint64_t a2, struc
     }
     *(uint64_u *)local_50 = a4->f0x0_64;
     *(ptr_u *)&local_50[8] = v2;
-    sub_1455f07f0((void *)v1 + 16, a3, local_50);
+    sub_1455f07f0(((struct s_1455f07f0_0 *)(((char *)((void *)v1)) + 16)), a3, ((struct s_140007b80_0 *)(local_50)));
     a1->f0x0_64 = (uint64_t)&v1->f0x10_64;
     a1->f0x8_64 = (uint64_t)v1;
     if ((uint64_t)v1 == 0xfffffffffffffff0) {
@@ -2266,7 +2266,7 @@ struct s_1455fcf80_0 *sub_1455fcf80(struct s_1455fcf80_0 *a1, uint64_t a2, struc
         v9 = NULL;
     } else {
         v10 = atomic_add32((uint64_t)&v6->f0xc_32, 1);
-        v8 = (void *)v1 + 16;
+        v8 = ((struct s_1455f07f0_0 *)(((char *)((void *)v1)) + 16));
         v9 = v6;
     }
     v1->f0x10_64 = (uint64_t)v8;
@@ -2305,14 +2305,14 @@ struct s_1455fd100_0 *sub_1455fd100(struct s_1455fd100_0 *a1, uint64_t a2, struc
 
     *(ptr_u *)&local_50[16] = local_58;
     *(uint64_u *)&local_50[24] = 0;
-    v1 = (struct std__Ref_count_obj_alloc3_Tf3d774ce *)sub_1456136d0(256);
+    v1 = (struct std__Ref_count_obj_alloc3_Tf3d774ce *)((void * (*)(FD_ANYARGS))sub_1456136d0)(256);
     if (v1 == NULL) {
         ((struct class_146623640 *)((struct class_146623640 *)local_30))->ctor_4();
         _CxxThrowException(local_30, &g_1467e1988);
     }
     v1->f0x8_32 = 1;
     v1->f0xc_32 = 1;
-    v1->vt = (void *)&vtable_std__Ref_count_obj_alloc3_Tf3d774ce;
+    v1->vt = ((struct std__Ref_count_obj_alloc3_Tf3d774ce_vtbl *)((void *)&vtable_std__Ref_count_obj_alloc3_Tf3d774ce));
     v2 = (struct s_1455fd100_32 *)a5;
     v3 = (struct s_1455fd100_33 *)v2->f0x8_64;
     if (v3 != NULL) {
@@ -2321,7 +2321,7 @@ struct s_1455fd100_0 *sub_1455fd100(struct s_1455fd100_0 *a1, uint64_t a2, struc
     }
     *(uint64_u *)local_50 = v2->f0x0_64;
     *(ptr_u *)&local_50[8] = v3;
-    sub_14563df20((void *)v1 + 16, a3, a4, local_50);
+    sub_14563df20(((struct s_14563df20_0 *)(((char *)((void *)v1)) + 16)), a3, a4, ((struct s_14563df20_3 *)(local_50)));
     a1->f0x0_64 = (uint64_t)&v1->f0x10_64;
     a1->f0x8_64 = (uint64_t)v1;
     if ((uint64_t)v1 == 0xfffffffffffffff0) {
@@ -2339,7 +2339,7 @@ struct s_1455fd100_0 *sub_1455fd100(struct s_1455fd100_0 *a1, uint64_t a2, struc
         v10 = NULL;
     } else {
         v11 = atomic_add32((uint64_t)&v7->f0xc_32, 1);
-        v9 = (void *)v1 + 16;
+        v9 = ((struct s_14563df20_0 *)(((char *)((void *)v1)) + 16));
         v10 = v7;
     }
     v1->f0x10_64 = (uint64_t)v9;
@@ -2369,7 +2369,7 @@ void *std__Ref_count_resource_alloc_T4f666289::vf3(uint64_t a2)
     if ((uint32_t)__std_type_info_compare(a2 + 8, &g_146dff438)   != 0) {
         return NULL;
     }
-    return (void *)this + 16;
+    return ((char *)((void *)this)) + 16;
 }
 
 void sub_1455fd2b0(void)
@@ -2379,23 +2379,23 @@ void sub_1455fd2b0(void)
 
 struct std__Ref_count_obj_alloc3_T4d916c0e *std__Ref_count_obj_alloc3_T4d916c0e::deleting_dtor(uint8_t a2)
 {
-    this->vt = (void *)&vtable_std__Ref_count_obj_alloc3_T4d916c0e;
+    this->vt = ((struct std__Ref_count_obj_alloc3_T4d916c0e_vtbl *)((void *)&vtable_std__Ref_count_obj_alloc3_T4d916c0e));
     if ((a2 & 1) != 0) {
-        sub_144d9c130(this, 48);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 48);
     }
     return this;
 }
 
 uint64_t std__Ref_count_obj_alloc3_T949cc4aa::vf0()
 {
-    return sub_1455fa210((void *)this + 16);
+    return sub_1455fa210(((struct s_1455fa210_0 *)(((char *)((void *)this)) + 16)));
 }
 
 struct std__Ref_count_obj_alloc3_T949cc4aa *std__Ref_count_obj_alloc3_T949cc4aa::deleting_dtor(uint8_t a2)
 {
-    this->vt = (void *)&vtable_std__Ref_count_obj_alloc3_T949cc4aa;
+    this->vt = ((struct std__Ref_count_obj_alloc3_T949cc4aa_vtbl *)((void *)&vtable_std__Ref_count_obj_alloc3_T949cc4aa));
     if ((a2 & 1) != 0) {
-        sub_144d9c130(this, 232);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 232);
     }
     return this;
 }
@@ -2430,7 +2430,7 @@ uint64_t std__Ref_count_obj_alloc3_T30d0646c::vf0()
             }
         }
     }
-    v7 = sub_145615060((void *)this + 32);
+    v7 = sub_145615060(((struct s_145614dd0_0 *)(((char *)((void *)this)) + 32)));
     v8 = (struct std__Ref_count_obj_alloc3_T30d0646c *)this->f0x18_64;
     if (v8 != NULL) {
         v9 = atomic_add32((uint64_t)&v8->f0xc_32, 0xffffffff);
@@ -2443,9 +2443,9 @@ uint64_t std__Ref_count_obj_alloc3_T30d0646c::vf0()
 
 struct std__Ref_count_obj_alloc3_T30d0646c *std__Ref_count_obj_alloc3_T30d0646c::deleting_dtor(uint8_t a2)
 {
-    this->vt = (void *)&vtable_std__Ref_count_obj_alloc3_T30d0646c;
+    this->vt = ((struct std__Ref_count_obj_alloc3_T30d0646c_vtbl *)((void *)&vtable_std__Ref_count_obj_alloc3_T30d0646c));
     if ((a2 & 1) != 0) {
-        sub_144d9c130(this, 104);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 104);
     }
     return this;
 }
@@ -2468,7 +2468,7 @@ uint64_t std__Ref_count_obj_alloc3_Ta29862d2::vf0()
             }
         }
     }
-    v4 = sub_145615060((void *)this + 32);
+    v4 = sub_145615060(((struct s_145614dd0_0 *)(((char *)((void *)this)) + 32)));
     v5 = (struct std__Ref_count_obj_alloc3_Ta29862d2 *)this->f0x18_64;
     if (v5 != NULL) {
         v6 = atomic_add32((uint64_t)&v5->f0xc_32, 0xffffffff);
@@ -2481,37 +2481,37 @@ uint64_t std__Ref_count_obj_alloc3_Ta29862d2::vf0()
 
 struct std__Ref_count_obj_alloc3_Ta29862d2 *std__Ref_count_obj_alloc3_Ta29862d2::deleting_dtor(uint8_t a2)
 {
-    this->vt = (void *)&vtable_std__Ref_count_obj_alloc3_Ta29862d2;
+    this->vt = ((struct std__Ref_count_obj_alloc3_Ta29862d2_vtbl *)((void *)&vtable_std__Ref_count_obj_alloc3_Ta29862d2));
     if ((a2 & 1) != 0) {
-        sub_144d9c130(this, 88);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 88);
     }
     return this;
 }
 
 uint64_t std__Ref_count_obj_alloc3_T3c17388a::vf0()
 {
-    return sub_145626930((void *)this + 16);
+    return sub_145626930(((struct s_145626550_0 *)(((char *)((void *)this)) + 16)));
 }
 
 struct std__Ref_count_obj_alloc3_T3c17388a *std__Ref_count_obj_alloc3_T3c17388a::deleting_dtor(uint8_t a2)
 {
-    this->vt = (void *)&vtable_std__Ref_count_obj_alloc3_T3c17388a;
+    this->vt = ((struct std__Ref_count_obj_alloc3_T3c17388a_vtbl *)((void *)&vtable_std__Ref_count_obj_alloc3_T3c17388a));
     if ((a2 & 1) != 0) {
-        sub_144d9c130(this, 24);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 24);
     }
     return this;
 }
 
 uint64_t std__Ref_count_obj_alloc3_Ta1fab43a::vf0()
 {
-    return sub_14563dca0((void *)this + 16);
+    return sub_14563dca0(((struct s_14563db80_0 *)(((char *)((void *)this)) + 16)));
 }
 
 struct std__Ref_count_obj_alloc3_Ta1fab43a *std__Ref_count_obj_alloc3_Ta1fab43a::deleting_dtor(uint8_t a2)
 {
-    this->vt = (void *)&vtable_std__Ref_count_obj_alloc3_Ta1fab43a;
+    this->vt = ((struct std__Ref_count_obj_alloc3_Ta1fab43a_vtbl *)((void *)&vtable_std__Ref_count_obj_alloc3_Ta1fab43a));
     if ((a2 & 1) != 0) {
-        sub_144d9c130(this, 200);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 200);
     }
     return this;
 }
@@ -2534,7 +2534,7 @@ uint64_t std__Ref_count_obj_alloc3_T3094252e::vf0()
             }
         }
     }
-    v4 = sub_145615060((void *)this + 32);
+    v4 = sub_145615060(((struct s_145614dd0_0 *)(((char *)((void *)this)) + 32)));
     v5 = (struct std__Ref_count_obj_alloc3_T3094252e *)this->f0x18_64;
     if (v5 != NULL) {
         v6 = atomic_add32((uint64_t)&v5->f0xc_32, 0xffffffff);
@@ -2547,37 +2547,37 @@ uint64_t std__Ref_count_obj_alloc3_T3094252e::vf0()
 
 struct std__Ref_count_obj_alloc3_T3094252e *std__Ref_count_obj_alloc3_T3094252e::deleting_dtor(uint8_t a2)
 {
-    this->vt = (void *)&vtable_std__Ref_count_obj_alloc3_T3094252e;
+    this->vt = ((struct std__Ref_count_obj_alloc3_T3094252e_vtbl *)((void *)&vtable_std__Ref_count_obj_alloc3_T3094252e));
     if ((a2 & 1) != 0) {
-        sub_144d9c130(this, 88);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 88);
     }
     return this;
 }
 
 uint64_t std__Ref_count_obj_alloc3_Tbdd90d76::vf0()
 {
-    return sub_14563c5d0((void *)this + 16);
+    return sub_14563c5d0(((struct s_14563c330_0 *)(((char *)((void *)this)) + 16)));
 }
 
 struct std__Ref_count_obj_alloc3_Tbdd90d76 *std__Ref_count_obj_alloc3_Tbdd90d76::deleting_dtor(uint8_t a2)
 {
-    this->vt = (void *)&vtable_std__Ref_count_obj_alloc3_Tbdd90d76;
+    this->vt = ((struct std__Ref_count_obj_alloc3_Tbdd90d76_vtbl *)((void *)&vtable_std__Ref_count_obj_alloc3_Tbdd90d76));
     if ((a2 & 1) != 0) {
-        sub_144d9c130(this, 24);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 24);
     }
     return this;
 }
 
 uint64_t std__Ref_count_obj_alloc3_T4eeca5be::vf0()
 {
-    return sub_145622b60((void *)this + 16);
+    return sub_145622b60(((struct s_145622a30_0 *)(((char *)((void *)this)) + 16)));
 }
 
 struct std__Ref_count_obj_alloc3_T4eeca5be *std__Ref_count_obj_alloc3_T4eeca5be::deleting_dtor(uint8_t a2)
 {
-    this->vt = (void *)&vtable_std__Ref_count_obj_alloc3_T4eeca5be;
+    this->vt = ((struct std__Ref_count_obj_alloc3_T4eeca5be_vtbl *)((void *)&vtable_std__Ref_count_obj_alloc3_T4eeca5be));
     if ((a2 & 1) != 0) {
-        sub_144d9c130(this, 216);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 216);
     }
     return this;
 }
@@ -2590,7 +2590,7 @@ uint64_t std__Ref_count_obj_alloc3_Tc549269a::vf0()
     struct std__Ref_count_obj_alloc3_Tc549269a *v5;
 
     if (this->f0x70_64 >= 16) {
-        sub_145613720(this->f0x58_64, 0);
+        ((uint64_t (*)(FD_ANYARGS))sub_145613720)(this->f0x58_64, 0);
     }
     this->f0x68_64 = 0;
     this->f0x70_64 = 15;
@@ -2606,7 +2606,7 @@ uint64_t std__Ref_count_obj_alloc3_Tc549269a::vf0()
             }
         }
     }
-    v4 = sub_145615060((void *)this + 32);
+    v4 = sub_145615060(((struct s_145614dd0_0 *)(((char *)((void *)this)) + 32)));
     v5 = (struct std__Ref_count_obj_alloc3_Tc549269a *)this->f0x18_64;
     if (v5 != NULL) {
         v6 = atomic_add32((uint64_t)&v5->f0xc_32, 0xffffffff);
@@ -2619,23 +2619,23 @@ uint64_t std__Ref_count_obj_alloc3_Tc549269a::vf0()
 
 struct std__Ref_count_obj_alloc3_Tc549269a *std__Ref_count_obj_alloc3_Tc549269a::deleting_dtor(uint8_t a2)
 {
-    this->vt = (void *)&vtable_std__Ref_count_obj_alloc3_Tc549269a;
+    this->vt = ((struct std__Ref_count_obj_alloc3_Tc549269a_vtbl *)((void *)&vtable_std__Ref_count_obj_alloc3_Tc549269a));
     if ((a2 & 1) != 0) {
-        sub_144d9c130(this, 120);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 120);
     }
     return this;
 }
 
 uint64_t std__Ref_count_obj_alloc3_Tb3e7d4b2::vf0()
 {
-    return sub_14563ce00((void *)this + 16);
+    return sub_14563ce00(((struct s_14563cbc0_0 *)(((char *)((void *)this)) + 16)));
 }
 
 struct std__Ref_count_obj_alloc3_Tb3e7d4b2 *std__Ref_count_obj_alloc3_Tb3e7d4b2::deleting_dtor(uint8_t a2)
 {
-    this->vt = (void *)&vtable_std__Ref_count_obj_alloc3_Tb3e7d4b2;
+    this->vt = ((struct std__Ref_count_obj_alloc3_Tb3e7d4b2_vtbl *)((void *)&vtable_std__Ref_count_obj_alloc3_Tb3e7d4b2));
     if ((a2 & 1) != 0) {
-        sub_144d9c130(this, 0);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 0);
     }
     return this;
 }
@@ -2670,7 +2670,7 @@ uint64_t std__Ref_count_obj_alloc3_Tfbd2a1c2::vf0()
             }
         }
     }
-    v7 = sub_145615060((void *)this + 32);
+    v7 = sub_145615060(((struct s_145614dd0_0 *)(((char *)((void *)this)) + 32)));
     v8 = (struct std__Ref_count_obj_alloc3_Tfbd2a1c2 *)this->f0x18_64;
     if (v8 != NULL) {
         v9 = atomic_add32((uint64_t)&v8->f0xc_32, 0xffffffff);
@@ -2683,9 +2683,9 @@ uint64_t std__Ref_count_obj_alloc3_Tfbd2a1c2::vf0()
 
 struct std__Ref_count_obj_alloc3_Tfbd2a1c2 *std__Ref_count_obj_alloc3_Tfbd2a1c2::deleting_dtor(uint8_t a2)
 {
-    this->vt = (void *)&vtable_std__Ref_count_obj_alloc3_Tfbd2a1c2;
+    this->vt = ((struct std__Ref_count_obj_alloc3_Tfbd2a1c2_vtbl *)((void *)&vtable_std__Ref_count_obj_alloc3_Tfbd2a1c2));
     if ((a2 & 1) != 0) {
-        sub_144d9c130(this, 104);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 104);
     }
     return this;
 }
@@ -2708,7 +2708,7 @@ uint64_t std__Ref_count_obj_alloc3_Te5e2267a::vf0()
             }
         }
     }
-    v4 = sub_145615060((void *)this + 32);
+    v4 = sub_145615060(((struct s_145614dd0_0 *)(((char *)((void *)this)) + 32)));
     v5 = (struct std__Ref_count_obj_alloc3_Te5e2267a *)this->f0x18_64;
     if (v5 != NULL) {
         v6 = atomic_add32((uint64_t)&v5->f0xc_32, 0xffffffff);
@@ -2721,9 +2721,9 @@ uint64_t std__Ref_count_obj_alloc3_Te5e2267a::vf0()
 
 struct std__Ref_count_obj_alloc3_Te5e2267a *std__Ref_count_obj_alloc3_Te5e2267a::deleting_dtor(uint8_t a2)
 {
-    this->vt = (void *)&vtable_std__Ref_count_obj_alloc3_Te5e2267a;
+    this->vt = ((struct std__Ref_count_obj_alloc3_Te5e2267a_vtbl *)((void *)&vtable_std__Ref_count_obj_alloc3_Te5e2267a));
     if ((a2 & 1) != 0) {
-        sub_144d9c130(this, 88);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 88);
     }
     return this;
 }
@@ -2746,7 +2746,7 @@ uint64_t std__Ref_count_obj_alloc3_T89f15d5a::vf0()
             }
         }
     }
-    v4 = sub_145615060((void *)this + 32);
+    v4 = sub_145615060(((struct s_145614dd0_0 *)(((char *)((void *)this)) + 32)));
     v5 = (struct std__Ref_count_obj_alloc3_T89f15d5a *)this->f0x18_64;
     if (v5 != NULL) {
         v6 = atomic_add32((uint64_t)&v5->f0xc_32, 0xffffffff);
@@ -2759,23 +2759,23 @@ uint64_t std__Ref_count_obj_alloc3_T89f15d5a::vf0()
 
 struct std__Ref_count_obj_alloc3_T89f15d5a *std__Ref_count_obj_alloc3_T89f15d5a::deleting_dtor(uint8_t a2)
 {
-    this->vt = (void *)&vtable_std__Ref_count_obj_alloc3_T89f15d5a;
+    this->vt = ((struct std__Ref_count_obj_alloc3_T89f15d5a_vtbl *)((void *)&vtable_std__Ref_count_obj_alloc3_T89f15d5a));
     if ((a2 & 1) != 0) {
-        sub_144d9c130(this, 88);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 88);
     }
     return this;
 }
 
 uint64_t std__Ref_count_obj_alloc3_Tf3d774ce::vf0()
 {
-    return sub_14563e0e0((void *)this + 16);
+    return sub_14563e0e0(((struct s_14563df20_0 *)(((char *)((void *)this)) + 16)));
 }
 
 struct std__Ref_count_obj_alloc3_Tf3d774ce *std__Ref_count_obj_alloc3_Tf3d774ce::deleting_dtor(uint8_t a2)
 {
-    this->vt = (void *)&vtable_std__Ref_count_obj_alloc3_Tf3d774ce;
+    this->vt = ((struct std__Ref_count_obj_alloc3_Tf3d774ce_vtbl *)((void *)&vtable_std__Ref_count_obj_alloc3_Tf3d774ce));
     if ((a2 & 1) != 0) {
-        sub_144d9c130(this, 0);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 0);
     }
     return this;
 }
@@ -2783,14 +2783,14 @@ struct std__Ref_count_obj_alloc3_Tf3d774ce *std__Ref_count_obj_alloc3_Tf3d774ce:
 uint64_t std__Ref_count_obj_alloc3_T9e75f03a::vf0()
 {
     struct std__Ref_count_obj_alloc3_T9e75f03a *self = this;
-    return VCALL(&self->f0x10_64, 2)((void *)self + 16, 0);
+    return VCALL(&self->f0x10_64, 2)(((char *)((void *)self)) + 16, 0);
 }
 
 struct std__Ref_count_obj_alloc3_T9e75f03a *std__Ref_count_obj_alloc3_T9e75f03a::deleting_dtor(uint8_t a2)
 {
-    this->vt = (void *)&vtable_std__Ref_count_obj_alloc3_T9e75f03a;
+    this->vt = ((struct std__Ref_count_obj_alloc3_T9e75f03a_vtbl *)((void *)&vtable_std__Ref_count_obj_alloc3_T9e75f03a));
     if ((a2 & 1) != 0) {
-        sub_144d9c130(this, 112);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 112);
     }
     return this;
 }

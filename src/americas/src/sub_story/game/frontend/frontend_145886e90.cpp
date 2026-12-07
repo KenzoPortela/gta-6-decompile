@@ -19,10 +19,10 @@ int8_t class_146199d60::sub_145886ea0()
     struct s_1422fd830_0 *v3;
     uint32_t local_24;
 
-    v1 = *(uint128_u *)((void *)this + 28);
+    v1 = *(uint128_u *)(((char *)((void *)this)) + 28);
     v2 = movemask32x4(v_eq32x4(v1, 0));
     if (v2 == 0) {
-        v3 = *(ptr_u *)&g_149e24db8;
+        v3 = ((struct s_141b714b0_0 *)(*(ptr_u *)&g_149e24db8));
         sub_14047e790(v3, &local_24, (uint32_t)v1);
         this->f0x8_32 = local_24;
         sub_14047e790(v3, &local_24, this->f0x20_32);

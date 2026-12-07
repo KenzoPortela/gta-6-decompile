@@ -209,7 +209,7 @@ void sub_144c217d0(uint64_t a1, void *a2, uint32_t a3, uint32_t a4, uint8_t a5, 
                 if (!(-200.0f >= v37)) {
                     v38 = (uint128_t)as_u32(v37);
                 } else {
-                    v38 = sub_140fdba70(v36->f0x0_32, v36->f0x4_32, 5);
+                    v38 = ((float (*)(FD_ANYARGS))sub_140fdba70)(v36->f0x0_32, v36->f0x4_32, 5);
                 }
                 v39 = *(uint128_t *)v36;
                 *(ptr_u *)local_78 = local_1cc;

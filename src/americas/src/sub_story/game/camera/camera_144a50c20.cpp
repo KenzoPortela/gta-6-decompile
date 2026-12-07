@@ -25,7 +25,7 @@ void class_1466cbc60::vf33(uint64_t a2, struct s_144a50c20_2 *a3)
         return;
     }
     v2 = v1->f0xa70_64;
-    sub_140073530(local_20, v2, v2 >> 32);
+    sub_140073530(((struct class_14670d520 *)(local_20)), v2, v2 >> 32);
     if ((v1->f0xb30_8 & 4) == 0) {
         return;
     }
@@ -33,7 +33,7 @@ void class_1466cbc60::vf33(uint64_t a2, struct s_144a50c20_2 *a3)
     v4 = f32_unordered(v3, 0.0f);
     if (!f32_lessgreater(v3, 0.0f) && !v4) {
         if ((uint8_t)sub_144da3550(*(uint64_u *)&local_20[8]) != 0) {
-            if ((uint8_t)sub_14315d4d0(local_20) != 0) {
+            if ((uint8_t)sub_14315d4d0(((struct s_140014c20_0 *)(local_20))) != 0) {
                 this->f0x3d8_32 = 0;
             }
         }

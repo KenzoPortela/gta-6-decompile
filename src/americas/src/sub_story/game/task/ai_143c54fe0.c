@@ -20,7 +20,7 @@ int8_t sub_143c54fe0(struct s_143c54fe0_0 *a1)
         v3 = 1;
     } else {
         memcpy(local_12c, a1->f0x340_64, 284);
-        sub_1452dd900(local_12c, 35,   &v4);
+        ((int32_t (*)(FD_ANYARGS))sub_1452dd900)(local_12c, 35,   &v4);
         v3 = as_f32(a1->f0x27c_32 & 0x7fffffff) > as_f32((uint32_t)v4) + as_f32((uint32_t)v4);
     }
     return v3;

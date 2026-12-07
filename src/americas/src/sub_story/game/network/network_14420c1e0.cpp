@@ -5,5 +5,5 @@
 
 void *class_1465b5f10::vf6()
 {
-    return (void *)this + 0x2e10;
+    return ((char *)((void *)this)) + 0x2e10;
 }

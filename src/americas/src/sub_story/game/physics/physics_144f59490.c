@@ -208,7 +208,7 @@ void sub_144f59490(struct s_144f59490_0 *a1, struct s_144f59490_1 *a2, uint64_t 
         *(uint64_u *)(v58 - 24) = v58;
         *(uint32_u *)(v58 - 16) = v59;
         if (v54 != 1) {
-            memset(v58, 0, v54,   &v62);
+            memset(v58, 0, v54);
         } else {
             *(uint8_t *)v58 = 0;
         }

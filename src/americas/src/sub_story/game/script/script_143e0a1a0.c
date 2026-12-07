@@ -221,7 +221,7 @@ int32_t sub_143e0a5b0(void *a1, uint32_t a2)
         *(uint32_u *)&g_1498c4854 = v2 + 1;
         v5 = v3 + ((uint64_t)(uint32_t)v2 << 3);
         *(uint64_u *)v5 = 0;
-        sub_144fd9d80(local_20, __noarg);
+        ((struct s_144fd9d80_16 * (*)(FD_ANYARGS))sub_144fd9d80)(local_20, __noarg);
     } else {
         v5 = (void *)(((uint64_t)(a2 & 0x3fffffff) << 3) + *(uint64_u *)&g_1498c4858);
         v4 = a2;

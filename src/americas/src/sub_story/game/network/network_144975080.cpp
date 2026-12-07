@@ -14,7 +14,7 @@ uint64_t sub_144975080(uint64_t a1, uint8_t a2, uint32_t a3, float a4, uint8_t a
     uint64_t local_48;
 
     v1 = a5;
-    ((struct class_146698b00 *)((struct class_146698b00 *)&local_48))->ctor_2(a1, a2, a3);
+    ((struct class_146698b00 *)((struct class_146698b00 *)&local_48))->ctor_2(((void *)(a1)), a2, a3);
     v2 = (uint128_t)as_u32(a4);
     local_48 = (uint64_t)&g_14669b070;
     local_58 = v_shuffle32x4(v2, v2, 0, 0, 0, 0);

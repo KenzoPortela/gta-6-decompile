@@ -58,7 +58,7 @@ void sub_1456a5900(struct class_146401e50 *a1, struct s_1456a5900_1 *a2, struct 
         v11 = 0;
         v12 = v2 == 0;
     } else {
-        sub_1451ce040(v10->f0x8_64,   &v11);
+        ((void (*)(FD_ANYARGS))sub_1451ce040)(v10->f0x8_64,   &v11);
         v12 = v2 == 0;
         if (v2 == 0 && as_f32((uint32_t)v11) > 0.0f) {
             v12 = 1;

@@ -35,7 +35,7 @@ struct class_1465b9b10 *class_1465b9b10::deleting_dtor(uint32_t a2)
     uint64_t v7, v9, v11;
     bool v12;
 
-    this->vt = (void *)&g_1465b9b10;
+    this->vt = ((struct class_1465b9b10_vtbl *)((void *)&g_1465b9b10));
     ((struct class_1466412a0 *)((struct class_1466412a0 *)((uint64_t)this + 432)))->dtor();
     ((struct class_146641680 *)((struct class_146641680 *)((uint64_t)this + 288)))->dtor();
     ((struct class_146641580 *)((struct class_146641580 *)((uint64_t)this + 208)))->dtor();
@@ -55,7 +55,7 @@ struct class_1465b9b10 *class_1465b9b10::deleting_dtor(uint32_t a2)
     if (a2 == 0) {
         return this;
     }
-    v3 = *(ptr_u *)&g_149e38458;
+    v3 = ((struct class_146628a10 *)(*(ptr_u *)&g_149e38458));
     v4 = ((uint64_t)this - v3->f0x0_64) / v3->f0x8_32;
     v5 = (*(uint32_u *)(v3->f0x28_64 + ((uint64_t)v4 << 2)) & 0xfffe0000) | v4;
     v6 = v5 < 0xfffe0000 ? v5 + 0x20000 : (v4 & 0x1ffff) | 0x20000;
@@ -105,7 +105,7 @@ int32_t sub_144243c40(struct class_1465be730 *a1, struct s_144243c40_1 *a2)
             v3 = (struct s_144243c40_32 *)sub_144edc640(a2->f0x9c_32);
             if (v3 != NULL && (v3->f0x14_8 & 4) != 0) {
                 v4 = *(float_u *)(a1->f0x48_64 + ((uint64_t)(a2->f0x30_8 == 2) << 2) + 32);
-                sub_145360260(v3, 0, 0,   &v5);
+                ((void (*)(FD_ANYARGS))sub_145360260)(v3, 0, 0,   &v5);
                 v2 = (rsi & 0xffffffffffffff00) | (uint8_t)(as_f32((uint32_t)v5) >= v4);
             }
         }
@@ -124,7 +124,7 @@ int8_t sub_144243cc0(struct s_144243cc0_0 *a1, void *a2, float a3)
     uint128_t local_48;
 
     v1 = *(uint128_t *)a2;
-    v2 = (void *)a1 + 32;
+    v2 = ((char *)((void *)a1)) + 32;
     v3 = (a1->f0x29c_8 & 2) == 0 ? (uint64_t)v2 : (uint64_t)a1 + 208;
     v4 = a3 * 0.008726646f * *(float_u *)(v3 + 80);
     v5 = *(uint128_t *)(v3 + 48);
@@ -153,8 +153,8 @@ void class_1465be730::deleting_dtor()
     bool v13;
     struct s_1452e2b10_0 *v14;
 
-    this->vt = (void *)&g_1465be730;
-    sub_141484dd0(this);
+    this->vt = ((struct class_1465be730_vtbl *)((void *)&g_1465be730));
+    sub_141484dd0(((struct s_140007f80_0 *)(this)));
     v1 = this->f0x20_32;
     v2 = (void *)this->f0x28_64;
     v3 = v1 << 4;
@@ -163,7 +163,7 @@ void class_1465be730::deleting_dtor()
     } else {
         v4 = 0;
         for (;;) {
-            if (!sub_overflow_s8(0, *(uint8_t *)(v2 + (uint64_t)(v4 >> 4) * 400 + (v4 & 0xf)))) break;
+            if (!sub_overflow_s8(0, *(uint8_t *)(((char *)(v2)) + (uint64_t)(v4 >> 4) * 400 + (v4 & 0xf)))) break;
             v5 = v4 + 1;
             if (v3 == v5) {
                 v4 = v3;
@@ -176,11 +176,11 @@ void class_1465be730::deleting_dtor()
     v7 = (uint64_t)(v4 >> 4) * 400 + (v4 & 0xf) * 24;
     if (v7 != v6) {
         v8 = v6 + 16;
-        v9 = v2 + 8;
+        v9 = ((char *)(v2)) + 8;
         v10 = v7 + 16;
         do {
-            v11 = v9 + v10;
-            sub_140e4dd30(sub_1454a7930(), v11, 5);
+            v11 = ((char *)(v9)) + v10;
+            sub_140e4dd30(sub_1454a7930(), ((struct s_14030c430_0 *)(v11)), 5);
             if (v4 == v3) {
                 v12 = v3;
                 goto continue_b16;
@@ -190,7 +190,7 @@ void class_1465be730::deleting_dtor()
                 v13 = v12 == v3;
                 if (v12 >= v3) {
                     if (v13) break;
-                } else if (!sub_overflow_s8(0, *(uint8_t *)(v2 + (uint64_t)(v12 >> 4) * 400 + (v12 & 0xf)))) goto continue_b16;
+                } else if (!sub_overflow_s8(0, *(uint8_t *)(((char *)(v2)) + (uint64_t)(v12 >> 4) * 400 + (v12 & 0xf)))) goto continue_b16;
                 v12 = v12 + 1;
             }
             v12 = v3;
@@ -204,7 +204,7 @@ void class_1465be730::deleting_dtor()
         sub_1452e2b10(v14, this->f0x50_16);
     }
     this->f0x58_64 = 0;
-    sub_140005570((void *)this + 32);
+    sub_140005570(((struct s_140005570_0 *)(((char *)((void *)this)) + 32)));
     v15 = this->f0x28_64;
     if (v15 != 0) {
         sub_144d9c130(v15);
@@ -231,7 +231,7 @@ struct class_1465be730 *class_1465be730::deleting_dtor_2(uint32_t a2)
     if (a2 == 0) {
         return this;
     }
-    v1 = *(ptr_u *)&g_149e38458;
+    v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_149e38458));
     v2 = ((uint64_t)this - v1->f0x0_64) / v1->f0x8_32;
     v3 = (*(uint32_u *)(v1->f0x28_64 + ((uint64_t)v2 << 2)) & 0xfffe0000) | v2;
     v4 = v3 < 0xfffe0000 ? v3 + 0x20000 : (v2 & 0x1ffff) | 0x20000;

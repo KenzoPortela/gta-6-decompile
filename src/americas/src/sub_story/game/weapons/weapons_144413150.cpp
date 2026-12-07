@@ -50,8 +50,8 @@ uint64_t class_14660d3d0::vf4(struct s_140001140_32 *a2)
                 *(v256_u *)&local_148[184] = v256(0, 0, 0, 0);
                 *(v256_u *)&local_148[152] = v256(0, 0, 0, 0);
                 *(v256_u *)&local_148[120] = v256(0, 0, 0, 0);
-                sub_144ed0120(local_148, 0, VCALL(v1, 10)(v1, v7));
-                v8 = (uint8_t)sub_14519fae0(this->f0x18_64, local_148);
+                sub_144ed0120(local_148, 0, ((void *)(VCALL(v1, 10)(v1, v7))));
+                v8 = (uint8_t)sub_14519fae0(((struct class_146600350 *)(this->f0x18_64)), ((struct s_1400704c0_1 *)(local_148)));
             }
             v5 = v5 + v8;
             if (v6 == v7) {

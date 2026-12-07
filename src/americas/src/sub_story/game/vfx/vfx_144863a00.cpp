@@ -6,6 +6,6 @@
 uint128_t class_146683590::vf4()
 {
     this->f0x14_32 = 0x1ffff;
-    *(v256_u *)((void *)this + 24) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)this)) + 24) = v256(0, 0, 0, 0);
     return 0;
 }

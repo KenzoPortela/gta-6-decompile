@@ -223,7 +223,7 @@ uint64_t sub_144f51720(struct s_144f51720_0 *a1)
     v13 = v1 + 112;
     local_d8 = *(uint128_t *)v13;
     sub_144dc3790(&local_d8, local_88);
-    v14 = sub_144e75ec0(local_88, 0,   &v15);
+    v14 = ((uint64_t (*)(FD_ANYARGS))sub_144e75ec0)(local_88, 0,   &v15);
     v16 = *(float_u *)&g_1499a63b0;
     if (as_f32((uint32_t)v15) > v16 * v16) {
         return v14;

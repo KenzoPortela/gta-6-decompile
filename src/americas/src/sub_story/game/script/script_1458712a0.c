@@ -15,7 +15,7 @@ void sub_1458712a0(void *a1)
     local_18 = *(uint128_u *)a1;
     v1 = (struct s_14015dfe0_0 *)sub_1458712d0(&local_18);
     if (v1 != NULL) {
-        sub_14015dfe0(v1, (__clobbered_rdx & 0xffffffffffffff00) | 1); return;
+        ((void (*)(FD_ANYARGS))sub_14015dfe0)(v1, (__clobbered_rdx & 0xffffffffffffff00) | 1); return;
     }
     return;
 }

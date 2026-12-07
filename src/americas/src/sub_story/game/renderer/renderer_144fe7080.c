@@ -414,7 +414,7 @@ L_b8:
         v99 = v97 + -1.1920929e-7f;
         *(uint32_u *)(v98 + 8) = (uint32_t)~(int32_t)-(int32_t)(v99 < 0.0f) & as_u32(f32_min_x86(1.0f, v99));
         *(uint32_u *)(v98 + 12) = v93->f0x34_32;
-        v100 = (struct s_144fe7080_56 *)sub_140134770(v93->f0x0_64, local_180, (uint8_t)v96);
+        v100 = (struct s_144fe7080_56 *)((void * (*)(FD_ANYARGS))sub_140134770)(v93->f0x0_64, local_180, (uint8_t)v96);
         if (v100 == NULL) {
             v100 = *(ptr_u *)&g_14a92da38;
         }

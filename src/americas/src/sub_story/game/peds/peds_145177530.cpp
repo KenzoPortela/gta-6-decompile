@@ -15,7 +15,7 @@ int32_t class_14639c3d0::vf52()
         v1 = 0;
         v2 = 0;
         for (;;) {
-            v3 = *(ptr_u *)(this->f0x20_64 + (v1 << 3));
+            v3 = ((struct class_14639b670 *)(*(ptr_u *)(this->f0x20_64 + (v1 << 3))));
             v4 = (uint64_t)v3->vt->vf52;
             if (v4 != (uint64_t)class_14639b670__vf52) {
                 v5 = ((fn_t)v4)(v3);

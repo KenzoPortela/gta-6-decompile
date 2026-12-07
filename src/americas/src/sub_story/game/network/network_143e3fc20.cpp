@@ -9,9 +9,9 @@
 struct class_146558760 *class_146558760::ctor(uint64_t a2, uint64_t a3)
 {
     ((struct class_14659ef10 *)((struct class_14659ef10 *)this))->ctor();
-    this->vt = (void *)&g_146558760;
+    this->vt = ((struct class_146558760_vtbl *)((void *)&g_146558760));
     this->f0x28_64 = a2;
     this->f0x30_64 = a3;
-    *(uint128_u *)((void *)this + 56) = 0;
+    *(uint128_u *)(((char *)((void *)this)) + 56) = 0;
     return this;
 }

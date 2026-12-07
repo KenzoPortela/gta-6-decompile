@@ -69,7 +69,7 @@ int8_t class_1466770e0::sub_14478a640(uint32_t a2, uint8_t a3, void *a4)
         return 0;
     }
 L_14478a73d:
-    sub_144e37860(this->f0x8_32, this->f0xc_8, &local_20);
+    sub_144e37860(this->f0x8_32, this->f0xc_8, ((struct s_1400feec0_32 *)(&local_20)));
     v19 = local_20;
     *(uint64_u *)a4 = v19;
     return 1;

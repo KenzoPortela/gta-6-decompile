@@ -29,7 +29,7 @@ int32_t sub_14496ab00(struct s_14496ab00_0 *a1)
             v3 = (struct s_14496ab00_33 *)local_10;
         }
     }
-    v6 = sub_14496aaf0(v3->f0x10_64, v1->f0x8_32);
+    v6 = ((uint64_t (*)(FD_ANYARGS))sub_14496aaf0)(v3->f0x10_64, v1->f0x8_32);
     *(uint64_u *)a1->f0x8_64 = (uint32_t)v6;
     return v6;
 }

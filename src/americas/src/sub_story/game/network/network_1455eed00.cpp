@@ -6,5 +6,5 @@
 
 uint64_t xbox__services__Function_void_long__Callable_T7909554c::vf1()
 {
-    return sub_1455ddec8(this->f0x8_64);
+    return ((uint64_t (*)(FD_ANYARGS))sub_1455ddec8)(this->f0x8_64);
 }

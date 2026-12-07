@@ -44,9 +44,9 @@ struct s_144042560_0 *sub_144042560(struct s_144042560_0 *a1, struct s_144042560
         do {
             if (v7 != NULL) {
                 ((struct class_1461ac380 *)((struct class_1461ac380 *)v7))->ctor();
-                v7->vt = (void *)&g_14658ff50;
+                v7->vt = ((struct class_14658ff50_vtbl *)((void *)&g_14658ff50));
             }
-            v7 = (void *)v7 + 16;
+            v7 = ((struct class_14658ff50 *)(((char *)((void *)v7)) + 16));
             v8 = v8 - 16;
         } while (v8 != 0);
     }
@@ -60,29 +60,29 @@ struct s_144042560_0 *sub_144042560(struct s_144042560_0 *a1, struct s_144042560
         v12 = (uint64_t)v9 << 3;
         sub_144fc9930(&local_38, 0);
         v13 = sub_144d9c140(4, v12);
-        sub_144fd9d80(local_38,   &v11,   &v10);
+        ((struct s_144fd9d80_16 * (*)(FD_ANYARGS))sub_144fd9d80)(local_38,   &v11,   &v10);
         a1->f0x18_64 = v13;
         a1->f0x10_32 = v9;
     }
     v14 = concat256_128(v11, v10);
     v15 = v_eq32x8(v14, v14);
     a1->f0x14_32 = v9;
-    *(v256_u *)((void *)a1 + 224) = v15;
-    v16 = (void *)a1 + 32;
+    *(v256_u *)(((char *)((void *)a1)) + 224) = v15;
+    v16 = ((char *)((void *)a1)) + 32;
     *(v256_u *)v16 = v15;
-    *(v256_u *)((void *)a1 + 64) = v15;
-    *(v256_u *)((void *)a1 + 96) = v15;
-    *(v256_u *)((void *)a1 + 128) = v15;
-    *(v256_u *)((void *)a1 + 160) = v15;
-    *(v256_u *)((void *)a1 + 192) = v15;
-    *(v256_u *)((void *)a1 + 240) = v15;
+    *(v256_u *)(((char *)((void *)a1)) + 64) = v15;
+    *(v256_u *)(((char *)((void *)a1)) + 96) = v15;
+    *(v256_u *)(((char *)((void *)a1)) + 128) = v15;
+    *(v256_u *)(((char *)((void *)a1)) + 160) = v15;
+    *(v256_u *)(((char *)((void *)a1)) + 192) = v15;
+    *(v256_u *)(((char *)((void *)a1)) + 240) = v15;
     v17 = a2->f0xf0_32;
     a1->f0x110_32 = v17;
     if (v17 != 0) {
         v18 = (int64_t)v17 << 2;
         v19 = 0;
         do {
-            *(uint32_u *)(v16 + v19) = *(uint32_u *)((void *)a2 + v19);
+            *(uint32_u *)(((char *)(v16)) + v19) = *(uint32_u *)(((char *)((void *)a2)) + v19);
             v19 = v19 + 4;
         } while (v18 != v19);
     }

@@ -28,7 +28,7 @@ void sub_14507f7a0(struct s_14507f7a0_0 *a1)
                     v4->f0x30_32 = 0;
                     v4->f0x38_64 = 0;
                     sub_1401bd0a0((void *)v4 + 24);
-                    sub_144d9c130(v4, 72);
+                    ((void (*)(FD_ANYARGS))sub_144d9c130)(v4, 72);
                     v4 = v6;
                 } while (v4 != NULL);
                 v3 = a1->f0x20_32;

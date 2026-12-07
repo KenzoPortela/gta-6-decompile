@@ -42,7 +42,7 @@ uint64_t sub_145430100(struct s_145430100_0 *a1)
     }
     v7 = v6 + v3 * v2->f0x8_32;
     v8 = sub_144f1fce0(*(uint16_u *)(v7 + 76), 0);
-    v9 = (struct s_145430100_33 *)sub_144f1b9b0((uint16_t)v8, 0);
+    v9 = (struct s_145430100_33 *)((uint64_t (*)(FD_ANYARGS))sub_144f1b9b0)((uint16_t)v8, 0);
     if (v9 == NULL) {
         return 0;
     }

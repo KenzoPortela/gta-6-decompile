@@ -14,5 +14,5 @@ uint64_t class_14653a4b0::vf31()
     if (v1 == 0) {
         return v1;
     }
-    return sub_140876f40(sub_145451dc0(v1), (void *)this + 396, 0, 0);
+    return ((uint64_t (*)(FD_ANYARGS))sub_140876f40)(sub_145451dc0(((void *)(v1))), ((char *)((void *)this)) + 396, 0, 0);
 }

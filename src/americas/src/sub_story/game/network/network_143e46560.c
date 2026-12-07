@@ -523,7 +523,7 @@ int8_t sub_143e46d00(void *a1, void *a2, void *a3)
     v3 = *(ptr_u *)a2;
     local_d8 = (uint64_t)a3;
     local_c8 = v2;
-    sub_144fc2180(0, v3,   &v4);
+    ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, v3,   &v4);
     v5 = (uint8_t)v4 & 0x7f;
     local_d0 = (v4 & 0xffffffffffffff00) | v5;
     local_cc = (uint32_t)v4 >> 7;
@@ -1123,7 +1123,7 @@ void sub_143e47a30(uint64_t a1, uint32_t a2)
         v6 = ((uint64_t)v4 << 3) - 8;
         v7 = 0;
         for (;;) {
-            sub_143e47a30((uint32_t)a1, *(uint32_u *)(v5 + v7),   &v8);
+            ((void (*)(FD_ANYARGS))sub_143e47a30)((uint32_t)a1, *(uint32_u *)(v5 + v7),   &v8);
             v9 = f32_unordered(as_f32((uint32_t)v8), 0.0f);
             if (f32_lessgreater(as_f32((uint32_t)v8), 0.0f) || v9) {
                 return;

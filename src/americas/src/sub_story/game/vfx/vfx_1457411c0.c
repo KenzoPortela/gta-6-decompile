@@ -65,7 +65,7 @@ void sub_1457411c0(uint32_t a1)
             v27 = v12 + 8;
             *(uint32_u *)(v25 + 16) = v24;
             *(uint128_u *)v26 = 0;
-            sub_140ea5ec0(v26, v27, v24);
+            ((void (*)(FD_ANYARGS))sub_140ea5ec0)(v26, v27, v24);
             *(uint8_t *)v11 = 128;
             *(uint32_u *)(v12 + 12) = 0;
             v28 = v12 + 16;

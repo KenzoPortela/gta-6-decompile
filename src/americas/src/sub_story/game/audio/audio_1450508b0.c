@@ -143,7 +143,7 @@ L_b23:
     if (*(uint8_t *)&local_d8[70] == 1) {
         sub_140196e10(a1);
     }
-    return sub_140196dc0(a1);
+    return ((uint64_t (*)(FD_ANYARGS))sub_140196dc0)(a1);
 }
 
 void sub_145050bc0(struct s_145050bc0_0 *a1, struct s_145050bc0_1 *a2, int32_t a3, uint32_t a4)

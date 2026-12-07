@@ -74,7 +74,7 @@ uint64_t sub_145156980(void *a1, void *a2)
 {
     uint64_t v1;
 
-    sub_14503ff50(-1.0f, 1.0f,   &v1);
+    ((float (*)(FD_ANYARGS))sub_14503ff50)(-1.0f, 1.0f,   &v1);
     *(uint128_t *)a1 = *(uint128_t *)a2;
     return v1;
 }

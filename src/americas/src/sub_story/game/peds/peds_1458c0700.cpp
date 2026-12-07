@@ -8,7 +8,7 @@
 struct class_14647fb50 *class_14647fb50::ctor_2()
 {
     ((struct class_14647fac0 *)((struct class_14647fac0 *)this))->ctor();
-    this->vt = (void *)&g_14647fb50;
-    *(v256_u *)((void *)this + 240) = v256(0, 0, 0, 0);
+    this->vt = ((struct class_14647fb50_vtbl *)((void *)&g_14647fb50));
+    *(v256_u *)(((char *)((void *)this)) + 240) = v256(0, 0, 0, 0);
     return this;
 }

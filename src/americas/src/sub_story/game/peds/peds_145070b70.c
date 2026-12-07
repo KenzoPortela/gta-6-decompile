@@ -158,7 +158,7 @@ L_b8:
                                     *(uint64_u *)&g_146df5b88 = v44;
                                     v45 = *(uint32_u *)(*(uint64_u *)(v40 + 8) + ((uint64_t)f32_to_i32_trunc((float)(int32_t)(uint32_t)v42 * 3.0517578e-5f * (float)(int32_t)((uint32_t)v44 & 0x7fff)) << 2));
                                     local_6c = v45;
-                                    v46 = (struct s_1455411a0_1 *)sub_1403854c0(v37, &local_6c, (uint8_t)v44);
+                                    v46 = (struct s_1455411a0_1 *)((void * (*)(FD_ANYARGS))sub_1403854c0)(v37, &local_6c, (uint8_t)v44);
                                     sub_1455411a0(local_78, v46);
                                     v47 = v45;
                                     v13 = v47;

@@ -27,13 +27,13 @@ void sub_1443b43a0(struct s_1443b43a0_0 *a1, uint64_t a2, uint32_t a3)
             ((struct class_14633ab10 *)((struct class_14633ab10 *)v3))->ctor(&local_24);
             a1->f0x40_64 = (uint64_t)v3;
             v4 = atomic_add32((uint64_t)&v3->f0x8_32, 1);
-            sub_1452bc090(v1, a1->f0x40_64);
+            sub_1452bc090(v1, ((struct class_14633ab10 *)(a1->f0x40_64)));
             a2 = (uint32_t)a2;
         } else {
             v2->f0x20_32 = a3;
             v2->f0x24_16 = 0;
         }
     }
-    sub_1402f0750(a1->f0x50_64, a2);
+    sub_1402f0750(((struct class_14633aab0 *)(a1->f0x50_64)), a2);
     return;
 }

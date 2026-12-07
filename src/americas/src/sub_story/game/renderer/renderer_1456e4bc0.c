@@ -12,6 +12,6 @@ void sub_1456e4bc0(void *a1, struct s_1456e4bc0_1 *a2, uint8_t a3)
     v1 = a2->f0x10_32;
     *(uint32_u *)&local_18[16] = v1;
     *(uint128_t *)local_18 = *(uint128_u *)a2;
-    sub_1409c90a0(a1 + 704, local_18, a3, v1);
+    ((void (*)(FD_ANYARGS))sub_1409c90a0)(a1 + 704, local_18, a3, v1);
     return;
 }

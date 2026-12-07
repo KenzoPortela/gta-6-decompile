@@ -29,17 +29,17 @@ int32_t class_14647ab10::vf4(struct s_140014c20_0 *a2, struct s_140014c20_0 *a3,
     v6 = v_fsub32x4(v4, v1);
     v7 = v_fmul32x4(v6, v6);
     v8 = v_fadd32x4(v_shuffle32x4(v7, v7, 0, 2, 4, 6), v_shuffle32x4(v7, v7, 1, 3, 5, 7));
-    if (*(uint8_t *)(v5 + 77) == 1) {
+    if (*(uint8_t *)(((char *)(v5)) + 77) == 1) {
         if ((uint8_t)sub_14115a060(this->f0xe4_32, v8, a4) != 0) {
             return v3;
         }
     }
-    if (*(uint8_t *)(v5 + 53) == 1) {
+    if (*(uint8_t *)(((char *)(v5)) + 53) == 1) {
         if ((uint8_t)sub_14573ee90(this->f0xe8_32, v8, a4) != 0) {
             return v3;
         }
     }
-    if (*(uint8_t *)(v5 + 29) == 1) {
+    if (*(uint8_t *)(((char *)(v5)) + 29) == 1) {
         local_78 = v4;
         local_68 = v1;
         if ((uint8_t)sub_14361bfd0(this, &local_68, &local_78, a4) != 0) {

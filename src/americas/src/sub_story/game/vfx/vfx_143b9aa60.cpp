@@ -14,7 +14,7 @@ int32_t class_146534ab0::vf5(struct s_143b9aa60_1 *a2, struct s_143b9aa60_2 *a3)
     if (this->f0x2c_8 == 1) {
         v1 = (struct s_143b9aa60_32 *)a2->f0x20_64;
         if (v1 != NULL && v1->f0x30_8 == 3) {
-            v2 = sub_1426d7200(a2->f0x18_64, v1, (*(uint8_t *)(a3->f0x8_64 + 10) & 0x10) >> 4, this->f0x28_32);
+            v2 = sub_1426d7200(((struct s_1400016d0_33 *)(a2->f0x18_64)), v1, (*(uint8_t *)(a3->f0x8_64 + 10) & 0x10) >> 4, this->f0x28_32);
             if ((uint8_t)v2 == 0) {
                 return v2;
             }

@@ -18,7 +18,7 @@ uint64_t class_146648460::vf14()
     uint32_t v9;
 
     v1 = (struct s_14423f790_32 *)this->f0x48_64;
-    v2 = (struct s_14423f790_33 *)sub_140309e30(this);
+    v2 = (struct s_14423f790_33 *)sub_140309e30(((struct s_140007f80_0 *)(this)));
     if (v2 == NULL) {
         return (uint64_t)v2;
     }
@@ -32,9 +32,9 @@ uint64_t class_146648460::vf14()
     if (v1->f0x23_8 != 0) {
         v5 = insert128(v5, as_u32(as_f32((uint32_t)v5) * v1->f0x14_f32), 0, 32);
     }
-    v6 = (void *)this + 120;
-    sub_14571d310(v6, this->f0x30_32 == 0);
-    v7 = sub_140356ce0(v6);
+    v6 = ((char *)((void *)this)) + 120;
+    sub_14571d310(((struct class_1466c83b0 *)(v6)), this->f0x30_32 == 0);
+    v7 = sub_140356ce0(((struct class_1466c83b0 *)(v6)));
     v8 = v1->f0xe8_f32;
     v9 = v1->f0x40_32;
     if (v9 == 1) {

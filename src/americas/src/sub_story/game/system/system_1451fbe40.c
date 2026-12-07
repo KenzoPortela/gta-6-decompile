@@ -60,7 +60,7 @@ uint64_t sub_1451fbe40(struct s_1451fbe40_0 *a1)
     v12 = (v9 & 0xffffffffffffff00) | 1;
     if ((v8 & v10) == 0 && v11 == 0 && (uint8_t)v9 == 1) {
         local_88 = *(uint128_t *)((void *)a1 + 112);
-        sub_144dc3790(&local_88, &local_68, 0);
+        ((uint128_t (*)(FD_ANYARGS))sub_144dc3790)(&local_88, &local_68, 0);
         v13 = sub_144f8c5c0(&local_78);
         v14 = v_fsub32x4(local_68, local_78);
         v15 = v_shuffle32x4(v_fmul32x4(v14, v14), 0, 0, 1, 2, 7);

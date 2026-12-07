@@ -23,7 +23,7 @@ void sub_144557a20(struct s_140719b90_0 *a1, struct s_144557a20_1 *a2, uint32_t 
     v5 = a2->f0x30_64;
     v6 = v5 >> 6;
     if (v6 >= a2->f0x38_64) {
-        sub_1456d26f0((void *)a2 + 40, v6, 0);
+        ((void (*)(FD_ANYARGS))sub_1456d26f0)((void *)a2 + 40, v6, 0);
         v5 = a2->f0x30_64;
     }
     v7 = *(uint64_u *)(a2->f0x48_64 + (v6 << 3)) + (uint64_t)((uint32_t)v5 & 0x3f) * 56;

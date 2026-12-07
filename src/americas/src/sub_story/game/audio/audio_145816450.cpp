@@ -9,7 +9,7 @@ uint64_t class_14639dce0::vf5()
     uint64_t v1;
     void *v2, *v3;
 
-    v1 = ((struct class_14639b880 *)((struct class_14639b880 *)this))->vf5();
+    v1 = ((uint64_t)(((struct class_14639b880 *)((struct class_14639b880 *)this))->vf5()));
     v2 = (void *)this->f0x10_64;
     if (v2 != NULL) {
         VCALL(v2, 5)(v2);
@@ -32,5 +32,5 @@ void *class_14639b880::vf5()
     if (v2 == NULL) {
         return v2;
     }
-    return VCALL(v2, 5)(v2);
+    return ((void *)(VCALL(v2, 5)(v2)));
 }

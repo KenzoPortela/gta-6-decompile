@@ -15,5 +15,5 @@ void *class_14639b880::vf57(uint32_t a2)
     if (v2 == NULL) {
         return v2;
     }
-    return VCALL(v2, 57)(v2, a2);
+    return ((void *)(VCALL(v2, 57)(v2, a2)));
 }

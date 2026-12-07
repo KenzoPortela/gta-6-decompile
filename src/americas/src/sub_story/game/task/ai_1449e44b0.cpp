@@ -21,7 +21,7 @@ uint64_t sub_1449e44b0(struct s_1449e44b0_0 *a1, struct s_141213170_1 *a2, uint6
     void *v10, *v11, *v18;
     uint128_t local_48;
 
-    v1 = *(ptr_u *)&g_14ab56668;
+    v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_14ab56668));
     v2 = v1->f0x20_64;
     if ((uint8_t)(a1->f0xfa_8 - 5) > 1) {
         v3 = a5;
@@ -46,7 +46,7 @@ uint64_t sub_1449e44b0(struct s_1449e44b0_0 *a1, struct s_141213170_1 *a2, uint6
         if (v10 == NULL) {
             __trap("bp");
         }
-        v11 = v10 + v1->f0x8_32 * (uint32_t)v2;
+        v11 = ((char *)(v10)) + v1->f0x8_32 * (uint32_t)v2;
         if (v1->f0x18_64 != 0) {
             sub_14004c030(v1, v11);
             a3 = (uint32_t)a3;
@@ -74,9 +74,9 @@ uint64_t sub_1449e44b0(struct s_1449e44b0_0 *a1, struct s_141213170_1 *a2, uint6
         if (v18 == NULL) {
             __trap("bp");
         }
-        v11 = v18 + v1->f0x8_32 * (uint32_t)v2;
+        v11 = ((char *)(v18)) + v1->f0x8_32 * (uint32_t)v2;
         if (v1->f0x18_64 != 0) {
-            sub_14004c030(v1, v11,   &xmm0);
+            ((uint64_t (*)(FD_ANYARGS))sub_14004c030)(v1, v11,   &xmm0);
         }
         local_48 = v_shuffle32x4(xmm0, a4, -1, 4, -1, -1);
         ((struct class_1466ac480 *)((struct class_1466ac480 *)v11))->ctor(a2, &local_48, 20, 0, 0, 2, 1, 1);

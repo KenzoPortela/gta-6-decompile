@@ -45,8 +45,8 @@ void sub_1458544e0(struct class_146669180 *a1)
     v1 = (struct s_1458544e0_32 *)a1->f0x10_64;
     v2 = (struct s_14529f360_0 *)sub_144dd79f0(v1->f0x9c_32);
     if (v2 != NULL) {
-        if ((uint8_t)sub_1451565c0(a1->f0x178_32, a1->f0x190_32, 0)   != 0) {
-            sub_1419f18e0(v2, (void *)a1 + 312, 0);
+        if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_1451565c0)(a1->f0x178_32, a1->f0x190_32, 0)   != 0) {
+            ((uint64_t (*)(FD_ANYARGS))sub_1419f18e0)(v2, (void *)a1 + 312, 0);
             if (a1->f0x178_32 != -1) {
                 a1->f0x178_32 = 0xffffffff;
             }

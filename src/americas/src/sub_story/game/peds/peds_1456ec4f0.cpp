@@ -8,6 +8,6 @@
 
 uint64_t class_1466c42c0::vf141()
 {
-    sub_14505a950(sub_144eb3550(*(uint32_u *)(this->f0x10_64 + 156)) + 128, 4);
-    return sub_14546c910(this, 1);
+    sub_14505a950(((char *)(sub_144eb3550(*(uint32_u *)(this->f0x10_64 + 156)))) + 128, 4);
+    return sub_14546c910(((struct class_1463ca1c0 *)(this)), 1);
 }

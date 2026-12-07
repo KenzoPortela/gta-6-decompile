@@ -22,9 +22,9 @@ void sub_1457c83d0(struct class_14640ee90 *a1, struct s_1457c83d0_1 *a2)
         if (v1 != NULL) {
             v2 = (void *)VCALL(v1, 51)(v1);
             if (v2 != NULL) {
-                local_138 = *(uint128_t *)((void *)a2 + 112);
+                local_138 = *(uint128_t *)(((char *)((void *)a2)) + 112);
                 sub_144dc3790(&local_138, local_128);
-                sub_14188e470(a1, local_128,   &v3);
+                ((void (*)(FD_ANYARGS))sub_14188e470)(a1, local_128,   &v3);
                 ((struct class_1466e16d8 *)((struct class_1466e16d8 *)local_118))->ctor_5(v3);
                 VCALL(v2, 134)(v2, local_118);
             }

@@ -17,7 +17,7 @@ uint64_t sub_14536b190(struct class_146696f80 *a1, uint64_t a2)
     if (v1 != (uint64_t)class_146696f80__vf42) {
         return ((fn_t)v1)(a1, a2, class_146696f80__vf42);
     }
-    return class_146696f80__vf42(a1, (uint32_t)a2, class_146696f80__vf42);
+    return ((uint64_t (*)(FD_ANYARGS))class_146696f80__vf42)(a1, (uint32_t)a2, class_146696f80__vf42);
 }
 
 uint64_t class_146696f80__vf42(struct class_146696f80 *self, uint32_t a2)

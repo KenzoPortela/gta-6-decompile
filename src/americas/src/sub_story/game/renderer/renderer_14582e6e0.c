@@ -12,7 +12,7 @@ uint64_t sub_14582e6e0(void *a1, struct s_14582e6e0_1 *a2)
     if (v1 == NULL) {
         return   (uint64_t)a1;
     }
-    return sub_14582e700(v1, *(uint8_t *)a1);
+    return ((uint64_t (*)(FD_ANYARGS))sub_14582e700)(v1, *(uint8_t *)a1);
 }
 
 void sub_14582e700(struct s_14582e700_0 *a1, uint8_t a2)

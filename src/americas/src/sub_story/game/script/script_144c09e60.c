@@ -65,7 +65,7 @@ void *sub_144c09e60(struct s_144c09e60_0 *a1)
     }
     v14 = v1->f0x8_64;
     v15 = (void *)v1->f0x10_64;
-    v16 = sub_144d9fa40(*(uint32_u *)(v13 + (uint32_t)v7 * v10->f0x8_32 + 156), 0);
+    v16 = ((uint64_t (*)(FD_ANYARGS))sub_144d9fa40)(*(uint32_u *)(v13 + (uint32_t)v7 * v10->f0x8_32 + 156), 0);
     if (v16 == 0) {
         v8 = 0;
         v9 = (void *)a1->f0x8_64;

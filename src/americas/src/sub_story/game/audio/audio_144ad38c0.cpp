@@ -14,7 +14,7 @@ struct class_1466d1c00 *sub_144ad38c0(void)
 {
     struct class_1466d1c00 *v1;
 
-    v1 = (struct class_1466d1c00 *)sub_144d9c160(96, 8);
+    v1 = (struct class_1466d1c00 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(96, 8);
     if (v1 != NULL) {
         ((struct class_1466d1c00 *)(v1))->ctor_2();
     }
@@ -35,11 +35,11 @@ struct class_1466d1c00 *class_1466d1c00::ctor_2()
     uint128_t local_18;
 
     ((struct class_1466d1700 *)((struct class_1466d1700 *)this))->ctor();
-    this->vt = (void *)&g_1466d1c00;
+    this->vt = ((struct class_1466d1c00_vtbl *)((void *)&g_1466d1c00));
     ((struct class_1466d0fd0 *)((struct class_1466d0fd0 *)((uint64_t)this + 8)))->ctor_2();
     local_18 = u128(0x3f8000003f800000, 0x3f8000003f800000);
     local_28 = 0;
-    sub_141249e50((void *)this + 16, &local_28, &local_18);
+    sub_141249e50(((struct s_140e067c0_0 *)(((char *)((void *)this)) + 16)), &local_28, &local_18);
     this->f0x30_64 = 0x6d576c8d6d576c8d;
     this->f0x39_8 = 1;
     this->vt->vf18(this);
@@ -54,7 +54,7 @@ int32_t class_1466d1c00::vf8()
 
     local_18 = u128(0x3f8000003f800000, 0x3f8000003f800000);
     local_28 = 0;
-    sub_141249e50((void *)this + 16, &local_28, &local_18);
+    sub_141249e50(((struct s_140e067c0_0 *)(((char *)((void *)this)) + 16)), &local_28, &local_18);
     this->f0x48_64 = 0;
     this->f0x50_64 = 0x100000000;
     this->f0x58_64 = 0;

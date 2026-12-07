@@ -26,7 +26,7 @@ int8_t sub_1444f4e40(struct s_1444f4e40_0 *a1)
     v1 = (struct s_1444f4e40_32 *)sub_144edcc30(a1, 0);
     if (v1 != NULL) {
         v2 = (void *)v1->f0x10_64;
-        if (*(int8_t *)(v2 + 842) < 0 || (*(uint8_t *)(v2 + 850) & 0x20) != 0) {
+        if (*(int8_t *)(((char *)(v2)) + 842) < 0 || (*(uint8_t *)(((char *)(v2)) + 850) & 0x20) != 0) {
             v3 = (void *)sub_1407f3270(a1);
             if (v3 == NULL) {
                 return 0;
@@ -40,7 +40,7 @@ int8_t sub_1444f4e40(struct s_1444f4e40_0 *a1)
     }
     v5 = a1->f0x9c_32;
     if ((uint8_t)sub_144eacc20(v5) != 0) {
-        v6 = (struct class_1463445a0 *)sub_144f3ea40(*(uint64_u *)(sub_144da10f0(v5) + 1616), 338);
+        v6 = (struct class_1463445a0 *)sub_144f3ea40(((struct class_146628a10 *)(*(uint64_u *)(sub_144da10f0(v5) + 1616))), 338);
         if (v6 != NULL) {
             v7 = ((struct class_1463445a0 *)(v6))->vf134();
             v8 = 1;

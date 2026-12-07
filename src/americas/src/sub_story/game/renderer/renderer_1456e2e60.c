@@ -53,7 +53,7 @@ void sub_1456e2e60(uint32_t a1)
             v22 = (void *)(v20 + v19 * 72);
             *(uint64_u *)(v22 + 48) = *(uint64_u *)(v21 + 32);
             *(v256_u *)(v22 + 16) = *(v256_u *)v21;
-            sub_142b38400(v22 + 56, v21 + 40, __noarg);
+            ((void * (*)(FD_ANYARGS))sub_142b38400)(v22 + 56, v21 + 40, __noarg);
             v23 = *(uint128_t *)v9;
             v24 = movemask8x16(v_select8x16(v23, v_neg8x16(v23), v23) & v_ne8x16(v23, 0));
             v18 = v24 != 0 ? ctz32(v24) : 16;
@@ -69,7 +69,7 @@ void sub_1456e2e60(uint32_t a1)
             v28 = v9 + v26 * 72;
             *(uint64_u *)(v28 + 48) = *(uint64_u *)(v27 + 48);
             *(v256_u *)(v28 + 16) = *(v256_u *)(v27 + 16);
-            sub_142b38400(v28 + 56, v27 + 56, __noarg);
+            ((void * (*)(FD_ANYARGS))sub_142b38400)(v28 + 56, v27 + 56, __noarg);
             v5 = v7;
             v6 = v25;
         } else {

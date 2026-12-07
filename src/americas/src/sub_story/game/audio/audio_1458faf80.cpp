@@ -17,10 +17,10 @@ void sub_1458faf80(uint64_t a1, struct class_1463e4240 *a2)
 
 struct class_1463e4240 *class_1463e4240::ctor()
 {
-    this->vt = (void *)&g_1463e4240;
+    this->vt = ((struct class_1463e4240_vtbl *)((void *)&g_1463e4240));
     this->f0x8_32 = 0;
-    sub_1458fb010((void *)this + 12);
-    *(uint128_u *)((void *)this + 24) = 0;
+    sub_1458fb010(((struct s_1402150f0_33 *)(((char *)((void *)this)) + 12)));
+    *(uint128_u *)(((char *)((void *)this)) + 24) = 0;
     ((struct class_14671a010 *)((struct class_14671a010 *)((uint64_t)this + 40)))->ctor_2();
     ((struct class_14671a010 *)((struct class_14671a010 *)((uint64_t)this + 64)))->ctor_2();
     ((struct class_14671a010 *)((struct class_14671a010 *)((uint64_t)this + 88)))->ctor_2();

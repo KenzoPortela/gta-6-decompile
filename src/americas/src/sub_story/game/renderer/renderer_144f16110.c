@@ -202,7 +202,7 @@ int32_t sub_144f16110(uint32_t a1)
                             goto L_b61;
                         }
                         v55 = (void *)(v54 + 8);
-                        sub_144f16940(*(uint64_u *)v55 + 20, local_48, 255);
+                        ((uint64_t (*)(FD_ANYARGS))sub_144f16940)(*(uint64_u *)v55 + 20, local_48, 255);
                         if ((~*(uint32_u *)local_48 & 0xfffffff) == 0) {
                             v2 = 0;
                             goto L_b61;

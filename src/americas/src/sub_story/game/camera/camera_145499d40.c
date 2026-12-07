@@ -346,7 +346,7 @@ void sub_145499d40(void)
     v107 = v106;
     v108 = v_fconvert64to32x2(v_fsub64x2(v_zext32to64x2((uint64_t)insert128((uint128_t)v100, v101, 32, 32)) | u128(0x4330000000000000, 0x4330000000000000), u128(0x4330000000000000, 0x4330000000000000)));
     v109 = v_fdiv32x4((uint128_t)v_fconvert64to32x2(v_fsub64x2(v_zext32to64x2((uint64_t)insert128((uint128_t)v105, v104, 32, 32)) | u128(0x4330000000000000, 0x4330000000000000), u128(0x4330000000000000, 0x4330000000000000))), (uint128_t)v108);
-    sub_140c1ec30(insert128(v109, as_u32(f32_max_x86(as_f32((uint32_t)v109), as_f32((uint32_t)v_shuffle32x4(v109, v109, 1, 1, 3, 3)))), 0, 32), (uint8_t)v103);
+    ((void (*)(FD_ANYARGS))sub_140c1ec30)(insert128(v109, as_u32(f32_max_x86(as_f32((uint32_t)v109), as_f32((uint32_t)v_shuffle32x4(v109, v109, 1, 1, 3, 3)))), 0, 32), (uint8_t)v103);
     v110 = (__clobbered_rax & 0xffffffffffffff00) | (uint8_t)(v105 > v100);
     v111 = *(uint64_u *)&local_3b8[136];
     if (v104 > v101 || v106 != 0 || v105 > *(uint32_u *)&local_3b8[60]) {

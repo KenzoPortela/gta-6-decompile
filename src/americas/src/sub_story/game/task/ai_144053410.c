@@ -24,7 +24,7 @@ void sub_144053410(struct s_144053410_0 *a1)
                     sub_144d9c130(v6);
                 }
             }
-            sub_144d9c130(v5, 16);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v5, 16);
             v4 = a1->f0x50_16;
         continue_b7:
             v3 = v3 + 1;

@@ -13,7 +13,7 @@ void sub_14441b8c0(uint64_t a1, struct class_146609650 *a2)
     }
     a2->f0x8_32 = 0xffff0000;
     a2->f0xc_8 = 1;
-    a2->vt = (void *)&g_146609650;
-    v1 = (void *)a2 + 24;
+    a2->vt = ((struct class_146609650_vtbl *)((void *)&g_146609650));
+    v1 = ((char *)((void *)a2)) + 24;
     ((struct class_146347070 *)((struct class_146347070 *)v1))->ctor(); return;
 }

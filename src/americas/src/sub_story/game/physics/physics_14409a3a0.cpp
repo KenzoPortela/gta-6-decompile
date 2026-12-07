@@ -11,5 +11,5 @@ int32_t class_1465a2bb0::vf6()
     uint64_t v1;
 
     v1 = ((struct class_1465a28e0 *)((struct class_1465a28e0 *)this))->vf6();
-    return sub_14408cf80((void *)this + 32, (uint32_t)v1);
+    return sub_14408cf80(((char *)((void *)this)) + 32, (uint32_t)v1);
 }

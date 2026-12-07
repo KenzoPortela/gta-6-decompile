@@ -42,7 +42,7 @@ int8_t sub_145479b30(struct s_145479b30_0 *a1, struct s_145479b30_1 *a2, void *a
     v4 = a1->f0xfa_8;
     local_f9 = v4;
     v5 = v4 == 1;
-    sub_144dc76b0(a2, (uint128_t)as_u32(v2) ^ u128(0x8000000080000000, 0x8000000080000000), __noarg, __noarg,   &v6);
+    ((uint64_t (*)(FD_ANYARGS))sub_144dc76b0)(a2, (uint128_t)as_u32(v2) ^ u128(0x8000000080000000, 0x8000000080000000), __noarg, __noarg,   &v6);
     v7 = f32_to_i32_trunc(as_f32((uint32_t)v6));
     v8 = a2->f0x15f0_32;
     v9 = (int8_t)v7;

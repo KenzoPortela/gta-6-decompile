@@ -38,20 +38,20 @@ uint64_t class_14673b2e0::vf27()
     }
     v1 = (struct s_144d769d0_32 *)this->f0x40_64;
     v2 = (struct s_144d769d0_33 *)v1->f0x300_64;
-    v3 = (struct s_140d075d0_0 *)sub_140d07240(v1, this->f0x28_64);
+    v3 = (struct s_140d075d0_0 *)sub_140d07240(v1, ((struct class_14663e220 *)(this->f0x28_64)));
     if (v3 == NULL) {
         return this->f0x88_64;
     }
     *(uint128_t *)local_38 = 0;
     *(uint64_u *)&local_38[16] = 0;
-    sub_140d07300(this->f0x28_64, this->f0x40_64, local_38, v3, 1);
+    sub_140d07300(((struct class_14663e220 *)(this->f0x28_64)), ((struct s_1402bc1e0_32 *)(this->f0x40_64)), ((struct s_140d07300_2 *)(local_38)), v3, 1);
     if (*(uint64_u *)local_38 == 0) {
-        sub_140d075d0(v3, local_38, 0x10003);
+        sub_140d075d0(v3, ((struct s_140d075d0_1 *)(local_38)), 0x10003);
         v4 = (struct s_144d769d0_32 *)this->f0x40_64;
         v5 = v4->f0x108_64;
         if (v5 != 0) {
             v6 = v5 - 1;
-            v3 = *(ptr_u *)(*(uint64_u *)(*(uint64_u *)(*(uint64_u *)(v4->f0x120_64 + (v6 >> 6 << 3)) + ((uint32_t)v6 & 0x3f) * 160 + 24) + 160) + 376);
+            v3 = ((struct s_140d075d0_0 *)(*(ptr_u *)(*(uint64_u *)(*(uint64_u *)(*(uint64_u *)(v4->f0x120_64 + (v6 >> 6 << 3)) + ((uint32_t)v6 & 0x3f) * 160 + 24) + 160) + 376)));
         }
         *(ptr_u *)&local_38[8] = v3;
     }
@@ -75,11 +75,11 @@ uint64_t class_14673b2e0::vf27()
         if (v12 == NULL) {
             v11 = NULL;
         } else {
-            v11 = (void *)v12 + ((uint64_t)v12->f0x6d_8 << 2);
+            v11 = ((struct s_14002eb40_36 *)(((char *)((void *)v12)) + ((uint64_t)v12->f0x6d_8 << 2)));
         }
     }
-    sub_140d071e0(v11, this);
-    v11->f0x28_64 = sub_140d07210(this->f0x28_64);
-    sub_1445b91d0(this->f0x88_64);
+    sub_140d071e0(((struct s_140d071e0_0 *)(v11)), ((struct class_14672a790 *)(this)));
+    v11->f0x28_64 = ((uint64_t)(sub_140d07210(((struct class_14663e220 *)(this->f0x28_64)))));
+    sub_1445b91d0(((struct class_14663d2d0 *)(this->f0x88_64)));
     return this->f0x88_64;
 }

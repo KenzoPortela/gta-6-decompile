@@ -17,7 +17,7 @@ void class_1466e54f0::vf4(struct class_1466e54f0 *a2)
     uint8_t local_30[16];
 
     if (a2 != NULL) {
-        a2->vt = (void *)&g_1466e54f0;
+        a2->vt = ((struct class_1466e54f0_vtbl *)((void *)&g_1466e54f0));
         a2->f0x8_64 = this->f0x8_64;
     }
     if (*(int32_u *)&g_14a9ecad4 > *(int32_u *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 4)) {

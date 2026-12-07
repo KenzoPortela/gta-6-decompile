@@ -13,8 +13,8 @@ int8_t class_1465d0d80::vf5()
     struct s_140613120_0 *v2;
 
     v1 = this->f0x18_32;
-    v2 = *(ptr_u *)(*(uint64_u *)&g_14a9ec5b0 + 8);
-    if (v1 != (uint32_t)sub_140613060(v2, sub_144db7a60(this->f0x10_64))) {
+    v2 = ((struct s_140613120_0 *)(*(ptr_u *)(*(uint64_u *)&g_14a9ec5b0 + 8)));
+    if (v1 != (uint32_t)sub_140613060(v2, ((struct s_1400016d0_33 *)(sub_144db7a60(((struct s_140214df0_32 *)(this->f0x10_64))))))) {
         this->f0x1c_32 = 300;
     }
     return 1;

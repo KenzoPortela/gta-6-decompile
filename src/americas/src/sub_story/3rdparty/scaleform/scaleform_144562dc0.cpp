@@ -16,11 +16,11 @@ int32_t class_146630e30::vf4(struct s_140181530_1 *a2, struct s_141a21970_32 *a3
                 self->f0x20_64 = a3->f0x0_64;
                 self->f0x28_64 = 0;
                 self->f0x30_16 = 0;
-                *(ptr_u *)a3->f0x8_64 = (void *)self + 96;
+                *(ptr_u *)a3->f0x8_64 = ((char *)((void *)self)) + 96;
                 self->f0x60_64 = a2->f0x0_64;
                 self->f0x68_64 = 0;
                 self->f0x70_16 = 0;
-                *(ptr_u *)a2->f0x8_64 = (void *)self + 160;
+                *(ptr_u *)a2->f0x8_64 = ((char *)((void *)self)) + 160;
                 self->f0xa8_64 = 0;
                 self->f0xb0_16 = 0;
                 v2 = v1 + (uint64_t)(a2->f0x10_32 & 0x7fffffff) + 3;

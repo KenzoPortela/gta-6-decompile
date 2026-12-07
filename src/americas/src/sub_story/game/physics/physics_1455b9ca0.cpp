@@ -13,14 +13,14 @@ void class_1463cdb10::dtor()
     uint64_t v3, v4, v8, v10;
     struct s_1455b9ca0_32 *v13;
 
-    this->vt = (void *)&g_1463cdb10;
+    this->vt = ((struct class_1463cdb10_vtbl *)((void *)&g_1463cdb10));
     v1 = (void *)this->f0x148_64;
     v2 = this->f0x144_32;
     if (v2 != 0) {
         v3 = (uint64_t)v2 << 3;
         v4 = 0;
         do {
-            v5 = *(ptr_u *)(v1 + v4);
+            v5 = *(ptr_u *)(((char *)(v1)) + v4);
             if (v5 != NULL) {
                 VCALL(v5, 0)(v5, 1);
             }
@@ -30,7 +30,7 @@ void class_1463cdb10::dtor()
     }
     this->f0x144_32 = 0;
     if ((uint64_t)this + 336 != (uint64_t)v1 && v1 != NULL) {
-        sub_144d9c130(v1);
+        sub_144d9c130(((uint64_t)(v1)));
     }
     this->f0x140_32 = 4;
     this->f0x148_64 = 0;
@@ -38,15 +38,15 @@ void class_1463cdb10::dtor()
     v7 = this->f0x10_32;
     if (v7 != 0) {
         v8 = (uint64_t)v7 * 272 + (uint64_t)v6;
-        v9 = v6 + 24;
+        v9 = ((char *)(v6)) + 24;
         do {
             v10 = 0;
             v11 = v9;
             do {
-                v12 = v6 + v10;
+                v12 = ((char *)(v6)) + v10;
                 if (sub_overflow_s8(0, *(uint8_t *)v12)) goto continue_b6;
                 *(uint8_t *)v12 = 128;
-                v13 = *(ptr_u *)v11;
+                v13 = ((struct s_1400189b0_35 *)(*(ptr_u *)v11));
                 if (v13 == NULL) goto continue_b6;
                 v14 = atomic_add32((uint64_t)&v13->f0x10_32, 0xffffffff);
                 if (v14 == 1) {
@@ -54,16 +54,16 @@ void class_1463cdb10::dtor()
                 }
             continue_b6:
                 v10 = v10 + 1;
-                v11 = v11 + 16;
+                v11 = ((char *)(v11)) + 16;
             } while (v10 != 16);
-            v6 = v6 + 272;
-            v9 = v9 + 272;
+            v6 = ((char *)(v6)) + 272;
+            v9 = ((char *)(v9)) + 272;
         } while ((uint64_t)v6 != v8);
         v6 = (void *)this->f0x20_64;
     }
     this->f0x14_32 = 0;
     if ((uint64_t)this + 48 != (uint64_t)v6 && v6 != NULL) {
-        sub_144d9c130(v6);
+        sub_144d9c130(((uint64_t)(v6)));
     }
     this->f0x10_32 = 1;
     this->f0x20_64 = 0;

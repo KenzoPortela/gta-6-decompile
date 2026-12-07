@@ -173,7 +173,7 @@ void sub_14556e6f0(struct class_146546090 *a1, void *a2, uint32_t a3)
                 v37 = a1->f0x24_32;
                 if ((v37 == v36 || v37 < 2) && v37 == v36) {
                     v38 = v37 >> 1;
-                    sub_145cf1c10((void *)a1 + 32, (v37 > 1 ? v38 : 1) + v37, (uint8_t)v38);
+                    ((void (*)(FD_ANYARGS))sub_145cf1c10)((void *)a1 + 32, (v37 > 1 ? v38 : 1) + v37, (uint8_t)v38);
                     v39 = a1->f0x24_32;
                 } else {
                     v39 = v37;

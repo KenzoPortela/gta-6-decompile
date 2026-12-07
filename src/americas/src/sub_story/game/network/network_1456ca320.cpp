@@ -9,9 +9,9 @@ uint64_t class_14641c040::vf5()
 {
     uint64_t v1;
 
-    v1 = sub_14074f4f0(*(uint32_u *)(this->f0x58_64 + 156));
+    v1 = ((uint64_t)(sub_14074f4f0(*(uint32_u *)(this->f0x58_64 + 156))));
     if (v1 == 0) {
         return v1;
     }
-    return sub_140dd2c90(v1);
+    return sub_140dd2c90(((void *)(v1)));
 }

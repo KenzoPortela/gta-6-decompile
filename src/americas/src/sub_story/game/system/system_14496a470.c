@@ -37,7 +37,7 @@ int8_t sub_14496a4b0(struct s_14496a4b0_0 *a1)
             v3 = (struct s_14496a4b0_33 *)local_10;
         }
     }
-    v6 = sub_14496a470(v3->f0x10_64, v1->f0x8_32);
+    v6 = ((int8_t (*)(FD_ANYARGS))sub_14496a470)(v3->f0x10_64, v1->f0x8_32);
     *(uint64_u *)a1->f0x8_64 = (uint8_t)v6;
     return v6;
 }

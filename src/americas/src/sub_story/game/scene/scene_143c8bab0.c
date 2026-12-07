@@ -12,7 +12,7 @@ __regs_t sub_143c8bab0(struct s_14537e3a0_0 *a1, void *a2, uint64_t a3)
     struct s_143c8bab0_32 *v1;
     uint128_t v2;
 
-    v1 = (struct s_143c8bab0_32 *)sub_1406d37f0(a1, a3,   &v2);
+    v1 = (struct s_143c8bab0_32 *)((void * (*)(FD_ANYARGS))sub_1406d37f0)(a1, a3,   &v2);
     if (v1 == NULL) {
         *(uint32_u *)a2 = 0;
         return __regs(  (uint64_t)v1,   v2);

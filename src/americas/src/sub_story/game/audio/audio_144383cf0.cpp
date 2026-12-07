@@ -16,7 +16,7 @@ void class_1465eaa80::vf2(struct s_140007b80_0 *a2)
         v3 = (uint64_t)v1 << 3;
         v4 = 0;
         do {
-            v5 = *(uint64_u *)(v2 + v4);
+            v5 = *(uint64_u *)(((char *)(v2)) + v4);
             v6 = a2->f0x0_64;
             v7 = a2->f0x8_64;
             if (v6 == 0) {
@@ -35,7 +35,7 @@ void class_1465eaa80::vf2(struct s_140007b80_0 *a2)
     v10 = (uint64_t)v8 << 3;
     v11 = 0;
     do {
-        v12 = *(uint64_u *)(v9 + v11);
+        v12 = *(uint64_u *)(((char *)(v9)) + v11);
         v13 = a2->f0x0_64;
         v14 = a2->f0x8_64;
         if (v13 == 0) {

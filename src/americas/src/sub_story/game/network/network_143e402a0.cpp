@@ -17,9 +17,9 @@ uint64_t sub_143e402b0(struct class_146558760 *a1, struct s_143e402b0_1 *a2, str
     float v8;
 
     v1 = (void *)a1->f0x28_64;
-    v2 = sub_143e3fdf0(a1, VCALL(v1, 1)(v1), v1);
+    v2 = sub_143e3fdf0(a1, ((struct s_144fcd060_0 *)(VCALL(v1, 1)(v1))), v1);
     v3 = (void *)a1->f0x30_64;
-    v4 = sub_143e3fdf0(a1, VCALL(v3, 1)(v3), v3);
+    v4 = sub_143e3fdf0(a1, ((struct s_144fcd060_0 *)(VCALL(v3, 1)(v3))), v3);
     v5 = *(uint64_u *)(a3->f0x8_64 + 16);
     v6 = v2 + v5;
     v7 = v4 + v5;

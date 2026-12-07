@@ -48,9 +48,9 @@ int32_t class_1465ca530::vf1(struct s_14004dc20_0 *a2, struct s_1400535c0_34 *a3
     *(ptr_u *)&local_60[8] = (void *)sub_1442f6fa0;
     *(ptr_u *)&local_60[16] = (void *)sub_1403a85f0;
     *(ptr_u *)&local_b9[81] = (void *)sub_140004380;
-    v4 = (void *)v2 + 1232;
+    v4 = ((char *)((void *)v2)) + 1232;
     *(ptr_u *)&local_60[24] = (void *)sub_140004380;
-    sub_143096850(v4, sub_140559540(a3, a4), local_60);
+    sub_143096850(v4, sub_140559540(((struct s_140070840_0 *)(a3)), a4), local_60);
     v5 = v2->f0x4e0_32;
     v6 = this->f0x8_32;
     v7 = v5 == v6;

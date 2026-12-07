@@ -11,7 +11,7 @@ uint64_t class_14667b510::vf4(void *a2)
     uint64_t v4;
     uint128_t local_18;
 
-    v1 = v_fsub32x4(*(uint128_t *)a2, *(uint128_u *)((void *)this + 64));
+    v1 = v_fsub32x4(*(uint128_t *)a2, *(uint128_u *)(((char *)((void *)this)) + 64));
     v2 = movemask32x4(v_fcmp_oeq32x4(v1, 0));
     v3 = ~(uint8_t)v2;
     if ((v3 & 7) == 0) {

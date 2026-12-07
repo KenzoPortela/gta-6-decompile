@@ -25,7 +25,7 @@ int8_t sub_1454f8300(struct s_1454f8300_0 *a1, void *a2, uint64_t a3, uint64_t a
     if (v2 != NULL) {
         v2->f0x8_32 = 0xb066d5c;
         v2->f0xc_8 = 0;
-        v2->vt = (void *)&g_146207e90;
+        v2->vt = ((struct class_146207e90_vtbl *)((void *)&g_146207e90));
         v2->f0x30_64 = 0;
         v2->f0x38_32 = 0;
         v2->f0x40_64 = 0;
@@ -55,9 +55,9 @@ int8_t sub_1454f8300(struct s_1454f8300_0 *a1, void *a2, uint64_t a3, uint64_t a
         do {
             if (v7 != 0) {
                 v9 = (void *)(v7 + v8);
-                *(uint32_u *)(v9 - 18) = 0x1ffff;
-                *(uint64_u *)(v9 - 10) = 0;
-                *(uint32_u *)(v9 - 2) = 0;
+                *(uint32_u *)(((char *)(v9)) - 18) = 0x1ffff;
+                *(uint64_u *)(((char *)(v9)) - 10) = 0;
+                *(uint32_u *)(((char *)(v9)) - 2) = 0;
             }
             v8 = v8 + 32;
         } while (v8 != 3218);
@@ -66,14 +66,14 @@ int8_t sub_1454f8300(struct s_1454f8300_0 *a1, void *a2, uint64_t a3, uint64_t a
         v2->f0x40_64 = v7;
     }
     if (((uint8_t)v6 & 1) != 0) {
-        *(uint128_t *)((void *)v2 + 80) = *(uint128_t *)a1;
-        *(uint128_t *)((void *)v2 + 96) = *(uint128_t *)((void *)a1 + 16);
+        *(uint128_t *)(((char *)((void *)v2)) + 80) = *(uint128_t *)a1;
+        *(uint128_t *)(((char *)((void *)v2)) + 96) = *(uint128_t *)(((char *)((void *)a1)) + 16);
     } else {
         v10 = a1->f0x2c_32;
-        *(uint128_t *)((void *)v2 + 80) = *(uint128_t *)((void *)a1 + 32);
-        *(uint128_t *)((void *)v2 + 96) = v_shuffle32x4(v10, v10, 0, 0, 0, 0);
+        *(uint128_t *)(((char *)((void *)v2)) + 80) = *(uint128_t *)(((char *)((void *)a1)) + 32);
+        *(uint128_t *)(((char *)((void *)v2)) + 96) = v_shuffle32x4(v10, v10, 0, 0, 0, 0);
     }
     v2->f0x70_64 = 0x1ffff;
-    sub_140637630(a1, sub_14553a470, v2, 4096, &g_14aad4060, 1, (uint32_t)(((uint64_t)((uint32_t)v6 >> 15) << 1) + 1), 0, 2);
+    sub_140637630(a1, ((uint64_t)(sub_14553a470)), v2, 4096, ((uint64_t)(&g_14aad4060)), 1, (uint32_t)(((uint64_t)((uint32_t)v6 >> 15) << 1) + 1), 0, 2);
     return ((struct class_146207e90 *)(v2))->sub_141118af0();
 }

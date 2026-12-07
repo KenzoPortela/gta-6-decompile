@@ -265,10 +265,10 @@ void sub_144f8a490(struct s_144f8a490_0 *a1, struct s_144f8a490_1 *a2)
     v5 = (struct s_144f8a490_32 *)a1->f0x20_64;
     v6 = *(uint64_u *)(v5->f0x0_64 + 96);
     if (v6 == (uint64_t)class_1465e73a0__vf12) {
-        class_1465e73a0__vf12((struct class_1465e73a0 *)v5, a2, v4, class_1465e73a0__vf12); return;
+        ((struct s_144f8a530_1 * (*)(FD_ANYARGS))class_1465e73a0__vf12)((struct class_1465e73a0 *)v5, a2, v4, class_1465e73a0__vf12); return;
     }
     if (v6 == (uint64_t)class_1465e7310__vf12) {
-        class_1465e7310__vf12((struct class_1465e7310 *)v5, a2, v4, class_1465e7310__vf12); return;
+        ((struct s_1400f6910_1 * (*)(FD_ANYARGS))class_1465e7310__vf12)((struct class_1465e7310 *)v5, a2, v4, class_1465e7310__vf12); return;
     }
     ((fn_t)v6)(v5, a2, v4, class_1465e7310__vf12); return;
 }
@@ -339,7 +339,7 @@ uint64_t sub_144f8a660(struct s_144f8a660_0 *a1)
     if (v1 != (uint64_t)class_14633c140__vf26) {
         return ((fn_t)v1)(a1, class_14633c140__vf26);
     }
-    return class_14633c140__vf26((struct class_14633c140 *)a1, 128);
+    return ((uint64_t (*)(FD_ANYARGS))class_14633c140__vf26)((struct class_14633c140 *)a1, 128);
 }
 
 uint64_t class_14633c140__vf26(struct class_14633c140 *self)
@@ -379,7 +379,7 @@ uint64_t class_14633c140__vf26(struct class_14633c140 *self)
     if (v9 != (uint64_t)class_1463d1380__vf21) {
         return ((fn_t)v9)(v1, v4, class_1463d1380__vf21);
     }
-    return class_1463d1380__vf21((struct class_1463d1380 *)__noarg, v4, 32);
+    return ((int32_t (*)(FD_ANYARGS))class_1463d1380__vf21)((struct class_1463d1380 *)__noarg, v4, 32);
 }
 
 int32_t class_1463d1380__vf21(uint64_t a1, struct s_144f8a720_1 *a2)
@@ -409,7 +409,7 @@ uint64_t sub_144f8a750(struct s_144f8a750_0 *a1)
     if (v1 != (uint64_t)sub_145028510) {
         v2 = ((fn_t)v1)(a1, sub_145028510);
     } else {
-        v2 = sub_145028510((struct class_14633c140 *)a1, 16);
+        v2 = ((uint64_t (*)(FD_ANYARGS))sub_145028510)((struct class_14633c140 *)a1, 16);
     }
     if (v2 != 0) {
         v3 = *(uint8_t *)(v2 + *(uint8_t *)&g_14abc3b50 + 192);

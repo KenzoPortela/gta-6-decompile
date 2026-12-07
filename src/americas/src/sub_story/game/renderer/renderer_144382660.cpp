@@ -21,7 +21,7 @@ float class_1465ea5a0::vf8()
             v5 = 0;
             v6 = 0.0f;
             do {
-                v7 = *(ptr_u *)(v1 + v5);
+                v7 = *(ptr_u *)(((char *)(v1)) + v5);
                 VCALL(v7, 8)(v7);
                 v8 = VCALL(v7, 10)(v7);
                 v6 = as_f32((uint32_t)v8) + v6;
@@ -36,7 +36,7 @@ float class_1465ea5a0::vf8()
             v12 = 0;
             v13 = v3;
             do {
-                v14 = *(ptr_u *)(v10 + v12);
+                v14 = *(ptr_u *)(((char *)(v10)) + v12);
                 VCALL(v14, 8)(v14);
                 v15 = VCALL(v14, 10)(v14);
                 v13 = as_f32((uint32_t)v15) + v13;
@@ -50,7 +50,7 @@ float class_1465ea5a0::vf8()
             v17 = (uint64_t)v2 << 3;
             v18 = 0;
             do {
-                v19 = *(ptr_u *)(v1 + v18);
+                v19 = *(ptr_u *)(((char *)(v1)) + v18);
                 VCALL(v19, 8)(v19);
                 v18 = v18 + 8;
             } while (v17 != v18);
@@ -61,7 +61,7 @@ float class_1465ea5a0::vf8()
             v22 = (uint64_t)v20 << 3;
             v23 = 0;
             do {
-                v24 = *(ptr_u *)(v21 + v23);
+                v24 = *(ptr_u *)(((char *)(v21)) + v23);
                 VCALL(v24, 8)(v24);
                 v23 = v23 + 8;
             } while (v22 != v23);

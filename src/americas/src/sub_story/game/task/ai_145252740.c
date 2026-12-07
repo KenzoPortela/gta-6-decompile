@@ -67,7 +67,7 @@ int8_t sub_145252740(struct s_145252740_0 *a1)
             v6 = (struct s_145252740_35 *)sub_1450af680(v6, 163);
             if ((uint32_t)(uint64_t)v6 != 0) {
                 v16 = f32_to_i64_trunc(as_f32((uint32_t)v_select32x4(insert128(v15, (uint32_t)-(int32_t)(as_f32((uint32_t)v15) < 10.0f), 0, 32), u128(0x459c4000459c4000, 0x459c4000459c4000), insert128(0x42fa0000, as_u32(f32_fma(f32_min_x86(50.0f, as_f32((uint32_t)v15)), 125.0f, 3750.0f)), 0, 32))));
-                v17 = sub_144dc06c0((uint32_t)(uint64_t)v6, 163);
+                v17 = ((int32_t (*)(FD_ANYARGS))sub_144dc06c0)((uint32_t)(uint64_t)v6, 163);
                 v6 = (struct s_145252740_35 *)((v17 & 0xffffffffffffff00) | 1);
                 if ((uint32_t)v17 > v16) {
                     return (uint64_t)v6;

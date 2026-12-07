@@ -18,7 +18,7 @@ void class_1466c7160::sub_14580fd80()
     v3 = (uint32_t)v1 << 3;
     v4 = 0;
     do {
-        v5 = *(ptr_u *)(v2 + v4);
+        v5 = *(ptr_u *)(((char *)(v2)) + v4);
         if (v5 != NULL) {
             VCALL(v5, 0)(v5, 1);
         }

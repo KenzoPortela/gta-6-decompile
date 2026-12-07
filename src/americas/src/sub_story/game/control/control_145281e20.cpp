@@ -16,10 +16,10 @@ uint64_t class_1461fcc80::vf2()
             if (v1 != (uint64_t)class_1465f5bf0__vf4) {
                 v2 = ((fn_t)v1)(this);
             } else {
-                v2 = class_1465f5bf0__vf4((struct class_1465f5bf0 *)this);
+                v2 = ((uint64_t (*)(FD_ANYARGS))class_1465f5bf0__vf4)((struct class_1465f5bf0 *)this);
             }
         } else {
-            v2 = class_1465f5c80__vf4((struct class_1465f5c80 *)this);
+            v2 = ((uint64_t (*)(FD_ANYARGS))class_1465f5c80__vf4)((struct class_1465f5c80 *)this);
         }
     } else {
         v2 = sub_145281e90(this);
@@ -30,5 +30,5 @@ uint64_t class_1461fcc80::vf2()
 
 uint64_t sub_145281e90(struct class_1461fcc80 *a1)
 {
-    return class_1461fcc80__vf4(a1);
+    return ((uint64_t (*)(FD_ANYARGS))class_1461fcc80__vf4)(a1);
 }

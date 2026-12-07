@@ -29,14 +29,14 @@ struct class_1465adc00 *class_1465adc00::deleting_dtor(uint32_t a2)
     }
     this->f0x9d0_32 = 0;
     this->f0x9d8_64 = 0;
-    sub_140424e30((void *)this + 32);
+    sub_140424e30(((struct s_1400fbd40_0 *)(((char *)((void *)this)) + 32)));
     v4 = (struct s_1452e2b10_0 *)this->f0x18_64;
     if (v4 != NULL) {
         sub_1452e2b10(v4, this->f0x10_16);
     }
     this->f0x18_64 = 0;
     if (a2 != 0) {
-        sub_144d9c130(this, 240);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 240);
     }
     return this;
 }

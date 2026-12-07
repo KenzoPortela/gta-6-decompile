@@ -571,19 +571,19 @@ uint64_t sub_1450adc30(uint32_t a1)
     case 0:
         return *(uint64_u *)&g_147c26480 + 32;
     case 1:
-        return sub_14073b020(*(uint64_u *)&g_147c26480 + 32, 160);
+        return ((void * (*)(FD_ANYARGS))sub_14073b020)(*(uint64_u *)&g_147c26480 + 32, 160);
     case 2:
-        return sub_1403744e0(*(uint64_u *)&g_147c26480 + 32, 160);
+        return ((void * (*)(FD_ANYARGS))sub_1403744e0)(*(uint64_u *)&g_147c26480 + 32, 160);
     case 3:
-        return sub_1401ec990(*(uint64_u *)&g_147c26480 + 32, 160);
+        return ((void * (*)(FD_ANYARGS))sub_1401ec990)(*(uint64_u *)&g_147c26480 + 32, 160);
     case 4:
-        return sub_144e6e9f0(*(uint64_u *)&g_147c26480 + 32, 160);
+        return ((void * (*)(FD_ANYARGS))sub_144e6e9f0)(*(uint64_u *)&g_147c26480 + 32, 160);
     case 5:
-        return sub_1401ec9a0(*(uint64_u *)&g_147c26480 + 32, 160);
+        return ((void * (*)(FD_ANYARGS))sub_1401ec9a0)(*(uint64_u *)&g_147c26480 + 32, 160);
     case 6:
-        return sub_140c5d260(*(uint64_u *)&g_147c26480 + 32, 160);
+        return ((void * (*)(FD_ANYARGS))sub_140c5d260)(*(uint64_u *)&g_147c26480 + 32, 160);
     case 7:
-        return sub_1406aff30(*(uint64_u *)&g_147c26480 + 32, 160);
+        return ((void * (*)(FD_ANYARGS))sub_1406aff30)(*(uint64_u *)&g_147c26480 + 32, 160);
     default:
         __unreachable();
     }

@@ -8,8 +8,8 @@
 
 void class_1465b5778::dtor()
 {
-    this->vt = (void *)&g_1465b5778;
-    sub_145884370(this->f0x8_64); return;
+    this->vt = ((struct class_1465b5778_vtbl *)((void *)&g_1465b5778));
+    sub_145884370(((void *)(this->f0x8_64))); return;
 }
 
 void sub_145884370(void *a1)
@@ -18,7 +18,7 @@ void sub_145884370(void *a1)
 
     if (a1 != NULL) {
         if (*(uint32_u *)a1 == 0) {
-            sub_1457d1ec0(&g_146dd5b58, 1, 36, 0x4c39d5ff); return;
+            sub_1457d1ec0(((struct s_1400554e0_0 *)(&g_146dd5b58)), 1, 36, 0x4c39d5ff); return;
         }
         v1 = atomic_add32((uint64_t)a1, 0xffffffff);
     }

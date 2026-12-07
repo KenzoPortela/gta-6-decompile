@@ -84,7 +84,7 @@ void sub_14459da70(struct class_146637df0 *a1, struct s_14459da70_1 *a2)
         *(uint64_u *)&local_50[8] = 0;
         v25 = (struct s_140d07760_0 *)a2->f0x38_64;
         local_54 = v24;
-        sub_140d07760(v25, local_50, &local_54, v24);
+        ((int32_t (*)(FD_ANYARGS))sub_140d07760)(v25, local_50, &local_54, v24);
         v26 = *(uint32_u *)local_50;
         v27 = v26 != 0;
         if (!v27) {

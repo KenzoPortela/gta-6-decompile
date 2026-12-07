@@ -25,18 +25,18 @@ int32_t sub_1446b2920(struct s_1446b27d0_0 *a1, void *a2, void *a3, void *a4, ui
 
     v1 = (struct s_1446b2920_32 *)sub_1446b27d0(a1);
     if (v1 != NULL) {
-        v2 = sub_144d9f7c0(a5);
+        v2 = ((uint64_t)(sub_144d9f7c0(a5)));
         if (v2 != 0) {
             ((struct class_1462b4ca0 *)((struct class_1462b4ca0 *)v1))->vf12(&local_a8, &local_b8);
             if ((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(0, local_a8)) & 7) != 0) {
                 *(uint128_t *)a2 = local_a8;
                 *(uint128_t *)a3 = local_b8;
                 v3 = v1->f0x24_f32;
-                v4 = (struct s_1446b2920_33 *)sub_144ecfea0(v2);
+                v4 = (struct s_1446b2920_33 *)sub_144ecfea0(((void *)(v2)));
                 v5 = v4->f0x10_32;
                 v6 = ((uint64_t)a3 & 0xffffffffffffff00) | 1;
                 local_98 = *(uint128_t *)v4;
-                sub_144edcc50(&local_98, v5, 1,   &v7);
+                ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_98, v5, 1,   &v7);
                 v8 = as_f32((uint32_t)v7) + v3;
                 v9 = as_f32((uint32_t)v_select32x4(insert128(v7, (uint32_t)-(int32_t)(v8 <= 3.1415927f), 0, 32), v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= v8 + 3.1415927f), insert128(v7, as_u32(v8), 0, 32), insert128(v7, as_u32(v8 + 6.2831855f), 0, 32)), insert128(v7, as_u32(v8 + -6.2831855f), 0, 32)));
                 v10 = (uint128_t)as_u32(v9 * 0.63661975f);

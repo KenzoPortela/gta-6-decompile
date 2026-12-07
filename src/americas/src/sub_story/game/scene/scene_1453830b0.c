@@ -64,6 +64,6 @@ uint64_t sub_145383100(uint64_t a1, uint64_t a2, uint64_t a3, uint64_t a4, uint1
         local_38 = u128(0x3fff00003fff, 0x0);
         v10 = (uint64_t)&local_38;
     }
-    sub_1455af550(v9, v10,   &v11);
+    ((void (*)(FD_ANYARGS))sub_1455af550)(v9, v10,   &v11);
     return v11;
 }

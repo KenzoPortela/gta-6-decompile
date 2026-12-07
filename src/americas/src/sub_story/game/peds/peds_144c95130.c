@@ -56,7 +56,7 @@ int32_t sub_144c95130(struct class_1466fe7f0 *a1, struct s_144c95130_1 *a2, uint
     if (v4 == 0) {
         return 5;
     }
-    if ((uint8_t)sub_143e47940(0, v2, v4, 16)   == 0) {
+    if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_143e47940)(0, v2, v4, 16)   == 0) {
         return 5;
     }
     v5 = (void *)a1 + 80;

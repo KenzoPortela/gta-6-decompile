@@ -6,7 +6,7 @@
 
 void sub_143ceca30(void)
 {
-    sub_14451bbe0();
+    ((void (*)(FD_ANYARGS))sub_14451bbe0)();
     *(uint8_t *)&g_1492dfac0 = 0;
     return;
 }

@@ -5,6 +5,6 @@
 
 void *class_1465bc330::vf2(void *a2)
 {
-    *(uint128_t *)a2 = v_fmul32x4(v_fadd32x4(*(uint128_t *)((void *)this + 16), *(uint128_u *)((void *)this + 48)), *(uint128_u *)((void *)this + 32));
+    *(uint128_t *)a2 = v_fmul32x4(v_fadd32x4(*(uint128_t *)(((char *)((void *)this)) + 16), *(uint128_u *)(((char *)((void *)this)) + 48)), *(uint128_u *)(((char *)((void *)this)) + 32));
     return a2;
 }

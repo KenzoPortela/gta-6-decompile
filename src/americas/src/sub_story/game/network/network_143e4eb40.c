@@ -4,6 +4,8 @@
 #include "code/xbox/breakpad/src/src/common/windows/http_upload.h"
 #include "americas/src/sub_story/game/task/ai_1405e5f00.h"
 #include "americas/src/sub_story/game/audio/audio_1425bef30.h"
+uint64_t std__ctype_wchar_t__id(FD_ANYARGS);
+uint64_t std__locale__id__Id_cnt(FD_ANYARGS);
 
 uint64_t sub_143e4eb40(struct s_143e4eb40_0 *a1)
 {

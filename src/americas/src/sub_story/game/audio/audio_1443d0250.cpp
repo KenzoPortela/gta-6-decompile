@@ -18,7 +18,7 @@ int32_t class_1465f8200::vf16(uint64_t a2, uint8_t a3)
     uint32_t v9;
 
     if (a2 == 0) {
-        a2 = sub_145366470(this->f0x108_32);
+        a2 = ((uint64_t)(sub_145366470(this->f0x108_32)));
         if (a2 == 0) {
             return 3;
         }
@@ -36,19 +36,19 @@ int32_t class_1465f8200::vf16(uint64_t a2, uint8_t a3)
     if (v4 == NULL) {
         return 9;
     }
-    v5 = *(ptr_u *)(v4 + (uint64_t)this->f0x7e_8 * 0x8ad0 + 0x8ab8);
+    v5 = *(ptr_u *)(((char *)(v4)) + (uint64_t)this->f0x7e_8 * 0x8ad0 + 0x8ab8);
     if (v5 == NULL) {
         return 9;
     }
     v6 = v3 * *(uint32_u *)&g_14ab73a88;
     v7 = (void *)(v1 + ((int64_t)(v2 * 0x86800000000) >> 32));
-    v8 = sub_1451ab760(v7, this->f0x108_32);
+    v8 = sub_1451ab760(((struct class_1465f4550 *)(v7)), this->f0x108_32);
     if (a3 == 0) {
         if (this->f0x200_16 == 0xffff) {
-            if ((uint8_t)sub_144fffa50((void *)this + 512, 1) == 0) {
+            if ((uint8_t)sub_144fffa50(((char *)((void *)this)) + 512, 1) == 0) {
                 return 11;
             }
-            sub_144fffba0(v5 + v6, (void *)this + 512, 0.0, 0xffffffff, 0, 0xcb58, *(float_u *)&g_149c60e2c * 6.0f * f32_fma(this->f0x20c_f32, 0.25f, 1.25f));
+            sub_144fffba0(((struct class_1465f7e20 *)(((char *)(v5)) + v6)), ((char *)((void *)this)) + 512, 0.0, 0xffffffff, 0, 0xcb58, *(float_u *)&g_149c60e2c * 6.0f * f32_fma(this->f0x20c_f32, 0.25f, 1.25f));
             v8 = (uint32_t)v8;
         }
         this->f0x210_16 = v2;
@@ -56,7 +56,7 @@ int32_t class_1465f8200::vf16(uint64_t a2, uint8_t a3)
             if ((this->f0xf8_8 & 0x20) == 0) {
                 return 5;
             }
-            v9 = (uint32_t)((uint8_t)sub_1400491c0(v7, this->f0x108_32, (uint8_t)(((uint32_t)this->f0xfe_8 >> 4) & 3)) ^ 1) << 2;
+            v9 = (uint32_t)((uint8_t)sub_1400491c0(((struct s_1400491c0_0 *)(v7)), this->f0x108_32, (uint8_t)(((uint32_t)this->f0xfe_8 >> 4) & 3)) ^ 1) << 2;
             return v9;
         }
         if ((uint32_t)v8 == 1) {

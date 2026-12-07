@@ -10,6 +10,7 @@
 #include "americas/src/sub_story/game/scene/scene_14231ecd0.h"
 #include "americas/src/sub_story/game/frontend/frontend_14239abd0.h"
 #include "americas/src/sub_story/game/network/network_144d9a260.h"
+uint64_t g_146c59828(FD_ANYARGS);
 
 uint64_t sub_143e360e0(uint64_t a1, uint32_t a2)
 {
@@ -44,10 +45,10 @@ struct class_14655b9c0 *sub_143e36180(void)
 {
     struct class_14655b9c0 *v1;
 
-    v1 = (struct class_14655b9c0 *)sub_144d9c160(80, 8);
+    v1 = (struct class_14655b9c0 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(80, 8);
     if (v1 != NULL) {
         ((struct class_146557708 *)((struct class_146557708 *)v1))->ctor();
-        v1->vt = (void *)&g_14655b9c0;
+        v1->vt = ((struct class_14655b9c0_vtbl *)((void *)&g_14655b9c0));
     }
     return v1;
 }
@@ -56,14 +57,14 @@ void sub_143e361c0(uint64_t a1, struct class_14655b9c0 *a2)
 {
     if (a2 != NULL) {
         ((struct class_146557708 *)((struct class_146557708 *)a2))->ctor();
-        a2->vt = (void *)&g_14655b9c0;
+        a2->vt = ((struct class_14655b9c0_vtbl *)((void *)&g_14655b9c0));
     }
     return;
 }
 
 struct class_14659e650 *class_146557708__vf1(void)
 {
-    return *(ptr_u *)&g_146c36840;
+    return ((struct class_14659e650 *)(*(ptr_u *)&g_146c36840));
 }
 
 int8_t sub_143e36200(uint64_t a1, uint32_t a2)

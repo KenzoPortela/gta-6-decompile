@@ -9,7 +9,7 @@
 int32_t class_1465a06b0::vf4(struct s_14044f900_0 *a2)
 {
     if ((uint8_t)sub_144076c60(this, a2) == 0) {
-        sub_144ff93e0(this, "S</sws>");
+        sub_144ff93e0(this, ((void *)("S</sws>")));
     }
     this->f0x494_32 = 0;
     this->f0x530_32 = 0;

@@ -15,7 +15,7 @@ void *sub_1448a3250(struct s_1448a3250_0 *a1, void *a2)
     v3 = (uint64_t)a2 - v1;
     if (v2 == a1->f0x0_32) {
         v4 = v2 >> 1;
-        sub_1456ade00(a1, (v2 > 1 ? v4 : 1) + v2, v4);
+        ((void (*)(FD_ANYARGS))sub_1456ade00)(a1, (v2 > 1 ? v4 : 1) + v2, v4);
         v5 = a1->f0x4_32;
         v1 = a1->f0x8_64;
     } else {

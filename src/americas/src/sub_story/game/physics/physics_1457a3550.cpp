@@ -9,7 +9,7 @@ void class_1464ecf30::dtor()
     void *v1;
     uint64_t v2;
 
-    this->vt = (void *)&g_1464ecf30;
+    this->vt = ((struct class_1464ecf30_vtbl *)((void *)&g_1464ecf30));
     v1 = (void *)this->f0x20_64;
     if (v1 != NULL) {
         VCALL(v1, 0)(v1, 1);

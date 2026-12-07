@@ -192,7 +192,7 @@ void sub_145158c20(struct s_145158c20_0 *a1)
         if (v1 != (uint64_t)sub_1405c79a0) {
             v2 = (struct s_145158c20_32 *)((fn_t)v1)(a1, sub_1405c79a0);
         } else {
-            v2 = (struct s_145158c20_32 *)sub_1405c79a0(a1, 160);
+            v2 = (struct s_145158c20_32 *)((void * (*)(FD_ANYARGS))sub_1405c79a0)(a1, 160);
         }
     } else {
         v2 = (void *)a1 + 320;

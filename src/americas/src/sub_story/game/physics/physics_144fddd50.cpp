@@ -33,7 +33,7 @@ void class_1464884f0::vf7(struct s_140003910_0 *a2, struct s_140003910_0 *a3)
     v4 = (uint32_t)v2 << 3;
     v5 = 0;
     do {
-        v6 = *(ptr_u *)(v3 + v5);
+        v6 = ((struct s_140189130_33 *)(*(ptr_u *)(((char *)(v3)) + v5)));
         v7 = (struct s_144fddd50_34 *)sub_144fddde0(v6->f0x40_32, v6->f0x44_32);
         if (v7 != NULL) {
             v8 = (struct s_144f9c190_0 *)sub_144fdddd0(v7->f0x14_32, v7->f0x18_32);

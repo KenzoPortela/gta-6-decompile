@@ -16,19 +16,19 @@ int32_t class_146637d70::vf1(uint64_t a2, struct s_1445b3490_2 *a3)
     uint128_t v14, v16, v17;
     uint8_t local_88[73];
 
-    v1 = (void *)(*(uint64_u *)(*(uint64_u *)(sub_140eb50a0(this) + 32) + 16) + 16);
+    v1 = (void *)(*(uint64_u *)(*(uint64_u *)(((char *)(sub_140eb50a0(this))) + 32) + 16) + 16);
     v2 = (struct s_1445b3490_35 *)VCALL(v1, 3)(v1, 1);
     if (v2 == NULL) {
         v3 = 0;
     } else {
         v4 = a3->f0x20_64;
-        *(uint128_u *)&local_88[24] = *(uint128_u *)((void *)a3 + 24);
+        *(uint128_u *)&local_88[24] = *(uint128_u *)(((char *)((void *)a3)) + 24);
         v5 = a3->f0x10_64;
         *(uint64_u *)&local_88[16] = v5;
         *(uint64_u *)local_88 = a3->f0x0_64;
         *(uint64_u *)&local_88[8] = a3->f0x8_64;
         *(uint64_u *)&local_88[64] = a3->f0x40_64;
-        *(uint128_u *)&local_88[40] = v_fmul32x4(u128(0x3d4ccccd3d4ccccd, 0x3d4ccccd3d4ccccd), *(uint128_u *)((void *)a3 + 40));
+        *(uint128_u *)&local_88[40] = v_fmul32x4(u128(0x3d4ccccd3d4ccccd, 0x3d4ccccd3d4ccccd), *(uint128_u *)(((char *)((void *)a3)) + 40));
         *(uint8_t *)&local_88[72] = a3->f0x48_8;
         *(uint8_t *)&local_88[56] = a3->f0x38_8;
         if (v4 != 0) {

@@ -14,11 +14,11 @@ struct class_14665d8f0 *class_14665d8f0::ctor_2(struct class_1461bf888 *a2)
     uint64_t v1, v2;
 
     ((struct class_1465f5630 *)((struct class_1465f5630 *)this))->ctor_2(a2);
-    this->vt = (void *)&g_14665d8f0;
+    this->vt = ((struct class_14665d8f0_vtbl *)((void *)&g_14665d8f0));
     this->f0x1e0_64 = 0;
-    *(uint128_u *)((void *)this + 456) = 0;
+    *(uint128_u *)(((char *)((void *)this)) + 456) = 0;
     this->f0x1d8_8 = 0;
-    sub_1408ab380((void *)this + 488);
+    sub_1408ab380(((struct class_146400d50 *)(((char *)((void *)this)) + 488)));
     this->f0x200_64 = 0;
     this->f0x208_64 = 0xbf80000000000000;
     this->f0xd0_32 = (this->f0xd0_32 & 0xfffff800) | 0x86;

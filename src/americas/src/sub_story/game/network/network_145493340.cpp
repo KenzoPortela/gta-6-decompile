@@ -24,7 +24,7 @@ float class_146324a90::vf9(struct s_14001b020_1 *a2, struct s_14005d3e0_0 *a3)
         v7 = u128(0x7f7fffff7f7fffff, 0x7f7fffff7f7fffff);
         v8 = u128(0xff7fffffff7fffff, 0xff7fffffff7fffff);
         do {
-            v9 = *(uint128_t *)(v4 + v6);
+            v9 = *(uint128_t *)(((char *)(v4)) + v6);
             v6 = v6 + 16;
             v7 = v_fmin_x86_32x4(v7, v9);
             v8 = v_fmax_x86_32x4(v8, v9);

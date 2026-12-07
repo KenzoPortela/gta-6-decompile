@@ -495,7 +495,7 @@ void sub_144dcac30(void *a1, struct s_144dcac30_1 *a2)
     v2 = v1 & 7;
     *(uint8_t *)&local_20[4] = ((v1 >> 4) & 8) | v2;
     *(uint64_u *)&local_20[8] = a2->f0x0_64;
-    sub_144dcade0(a1, local_20, v2);
+    ((void (*)(FD_ANYARGS))sub_144dcade0)(a1, local_20, v2);
     return;
 }
 
@@ -554,7 +554,7 @@ void sub_144dcaca0(void *a1, uint64_t a2, void *a3)
     *(v256_u *)&local_68[64] = v9;
     v10 = *(uint32_u *)local_68;
     *(uint32_u *)local_68 = (v10 & 0x3fffff) | ((v10 - (v2 << 22)) & 0xffc00000);
-    sub_144dcade0(a1, local_68, __noarg);
+    ((void (*)(FD_ANYARGS))sub_144dcade0)(a1, local_68, __noarg);
     return;
 }
 

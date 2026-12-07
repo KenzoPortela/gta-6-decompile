@@ -18,7 +18,7 @@ int8_t class_146534010::vf4(struct s_14001a900_38 *a2)
     v1 = (void *)a2->f0x18_64;
     if (v1 != NULL) {
         sub_144f2b0e0(&local_28);
-        local_48 = *(uint128_t *)(v1 + 112);
+        local_48 = *(uint128_t *)(((char *)(v1)) + 112);
         sub_144dc3790(&local_48, &local_38);
         v2 = v_fsub32x4(local_28, local_38);
         v3 = v_shuffle32x4(v_fmul32x4(v2, v2), 0, 0, 1, 2, 7);

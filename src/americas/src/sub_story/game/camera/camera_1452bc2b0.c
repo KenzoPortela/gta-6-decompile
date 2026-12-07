@@ -26,7 +26,7 @@ uint64_t sub_1452bc2b0(uint64_t a1, void *a2, void *a3)
     if (v3 != (uint64_t)class_1462e68f0__vf66) {
         v4 = (struct s_144f2b490_16 *)((fn_t)v3)(v1,   &v5);
     } else {
-        v4 = (struct s_144f2b490_16 *)class_1462e68f0__vf66((struct class_1462e68f0 *)v1,   &v5);
+        v4 = (struct s_144f2b490_16 *)((struct s_144f2b490_16 * (*)(FD_ANYARGS))class_1462e68f0__vf66)((struct class_1462e68f0 *)v1,   &v5);
     }
     *(uint32_u *)a3 = v5;
     return (uint64_t)v4;

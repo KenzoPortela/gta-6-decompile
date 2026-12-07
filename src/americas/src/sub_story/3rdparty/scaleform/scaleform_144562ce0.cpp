@@ -10,7 +10,7 @@ int32_t class_146630ea0::vf6()
     uint64_t r8;
     uint64_t r9;
 
-    return sub_144562cf0(this->f0x48_64, rdx, r8, r9);
+    return sub_144562cf0(((struct s_1405e5f00_32 *)(this->f0x48_64)), rdx, r8, r9);
 }
 
 int32_t sub_144562cf0(struct s_144562cf0_0 *a1, uint32_t a2, uint32_t a3, uint32_t a4)

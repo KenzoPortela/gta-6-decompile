@@ -141,7 +141,7 @@ void *sub_144f8eca0(void)
     if (v1 == NULL) {
         v2 = *(uint8_t *)&g_149c3e0bd;
         if (v2 == *(uint8_t *)&g_149c3e0be) {
-            sub_1428c8c90(  &v3);
+            ((void (*)(FD_ANYARGS))sub_1428c8c90)(  &v3);
             v4 = (v3 & 0xffffffffffffff00) | *(uint8_t *)&g_149c3e0bd;
         } else {
             v4 = ((uint64_t)v1 & 0xffffffffffffff00) | v2;
