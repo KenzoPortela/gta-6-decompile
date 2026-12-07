@@ -1,12 +1,12 @@
 # Progress
 
 ```
-Covered: 380845/441667 functions (86.23%), exact: 124865, avg similarity: 60.98%
+Covered: 441667/441667 functions (100.00%), exact: 163151, avg similarity: 73.07%
 Source tree: 27 files in original paths, 206523 at guessed paths, 0 in unsorted/, 807 names confirmed, 340 inferred
-Since last: rescore with the 40-round repair loop is 3/4 done; c++ repairs pushed
-Decompiler: repair loop sees every clang error per round, keeps partial repairs, undoes double function pointer casts
+Since last: every function now compiles: rescored all 153,880 files, then fixed and rescored the last 282 failing functions
+Decompiler: c++ repair retypes void calls used as values, keeps undone double casts balanced (regression tests in tools/tests/test_cppfix.py)
 Blocked: nothing
-Next: finish the rescore, rerun failing files, then tune every function below 100%
+Next: tune all 278k functions below 100% with the hill-climb tuner (about 11h), then apply recovered names
 ```
 
 Target: `executable/game_scarlett_master.exe`, built with clang 19.1.7 (RSG-LLVM 0.0.105, GDK April 2026 Update 5) and lld.
@@ -26,8 +26,8 @@ Scores: normalized instruction similarity with relocations masked (`tools/fdc/di
 | Translation units recovered from `.text` layout | partial: runs joined by calls, shared data and the `.CRT$XCU` initializer table; runs that share an Xbox services source file are merged; still over-split |
 | Original names and naming conventions | partial: RTTI, import and library names used; placeholder names do not follow the original conventions yet |
 | C vs C++, classes, templates, header layout | partial: 61858 C++ files; methods of recovered classes are member functions declared inside their class (`tools/cpp.py`), C++ casts repaired from clang diagnostics (`tools/cppfix.py`); templates not recovered yet |
-| Every function compiles | 86.23% |
-| Every function below 100% tuned, leftovers logged as toolchain-caused | in progress: 0 of 316802 tuned (0 until no move improves, 0 could not be tuned alone), total gain 0 points; accepted edits: none yet |
+| Every function compiles | 100.00% |
+| Every function below 100% tuned, leftovers logged as toolchain-caused | in progress: 0 of 278516 tuned (0 until no move improves, 0 could not be tuned alone), total gain 0 points; accepted edits: none yet |
 | Work order: leaves, then library code, then outward through the call graph | the tuner orders files by call-graph layer: leaves, then library matches, then outward |
 | Recurring decompiler errors fixed with regression tests in separate commits | ongoing, see changelog |
 
@@ -35,48 +35,39 @@ Scores: normalized instruction similarity with relocations masked (`tools/fdc/di
 
 |  | functions | compiling | coverage | exact | avg similarity | avg (compiling) |
 |---|---|---|---|---|---|---|
-| .text | 441667 | 380845 | 86.23% | 124865 | 60.98% | 70.72% |
+| .text | 441667 | 441667 | 100.00% | 163151 | 73.07% | 73.07% |
 
 ## Subsystems
 
 |  | functions | compiling | coverage | exact | avg similarity | avg (compiling) |
 |---|---|---|---|---|---|---|
-| game | 342742 | 290234 | 84.68% | 87679 | 58.11% | 68.62% |
-| game-virtual | 98346 | 90033 | 91.55% | 36911 | 70.94% | 77.49% |
+| game | 342742 | 342742 | 100.00% | 120144 | 71.54% | 71.54% |
+| game-virtual | 98346 | 98346 | 100.00% | 42732 | 78.46% | 78.46% |
 | crt | 230 | 230 | 100.00% | 205 | 92.58% | 92.58% |
-| xbox-services | 186 | 185 | 99.46% | 11 | 30.98% | 31.15% |
+| xbox-services | 186 | 186 | 100.00% | 11 | 31.38% | 31.38% |
 | std | 163 | 163 | 100.00% | 59 | 63.64% | 63.64% |
 
 ## Score distribution
 
 | bucket | functions |
 |---|---|
-|   0-9% | 3250 |
-|  10-19% | 11542 |
-|  20-29% | 22604 |
-|  30-39% | 29988 |
-|  40-49% | 33931 |
-|  50-59% | 34755 |
-|  60-69% | 40008 |
-|  70-79% | 32834 |
-|  80-89% | 26587 |
-|  90-99% | 20402 |
-| 100-109% | 79 |
-| exact | 124865 |
-| not compiling | 60822 |
+|   0-9% | 3405 |
+|  10-19% | 11961 |
+|  20-29% | 23801 |
+|  30-39% | 31390 |
+|  40-49% | 35871 |
+|  50-59% | 37311 |
+|  60-69% | 42113 |
+|  70-79% | 36617 |
+|  80-89% | 33329 |
+|  90-99% | 22438 |
+| 100-109% | 280 |
+| exact | 163151 |
 
 ## Not compiling yet
 
 | compile error (normalized) | functions |
 |---|---|
-| too many arguments to function call, expected 3, have 4 | 130 |
-| expected 'X' for function-style cast or type construction | 21 |
-| too many arguments to function call, expected single argument 'X', have 2 arguments | 14 |
-| returning 'X' from a function with incompatible result type 'X' (aka 'X') | 8 |
-| unexpected type name 'X': expected expression | 1 |
-| cannot cast from type 'X' to pointer type 'X' | 1 |
-| returning 'X' from a function with incompatible result type 'X' | 1 |
-| invalid operands to binary expression ('X' and 'X') | 1 |
 
 ## Decompiler changelog
 
