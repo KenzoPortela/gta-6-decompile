@@ -1,0 +1,14 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/peds/peds_143c8de40.h"
+#include "americas/src/sub_story/game/streaming/streaming_1409487d0.h"
+#include "americas/src/sub_story/game/network/network_144d9a260.h"
+
+struct class_14653f5a0 *class_14653f5a0::deleting_dtor(uint32_t a2)
+{
+    this->dtor();
+    if (a2 != 0) {
+        sub_144d9c130(this, 80);
+    }
+    return this;
+}

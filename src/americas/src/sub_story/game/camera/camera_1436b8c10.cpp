@@ -1,0 +1,45 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/camera/camera_1436b8c10.h"
+#include "americas/src/sub_story/game/frontend/frontend_140c81290.h"
+#include "americas/src/sub_story/game/camera/camera_1436b87e0.h"
+#include "americas/src/sub_story/game/peds/peds_1436b8be0.h"
+#include "americas/src/sub_story/game/network/network_144d9a260.h"
+
+struct class_1464a59f0 *class_1464a59f0::deleting_dtor(uint32_t a2)
+{
+    uint32_t v1, v3;
+    uint64_t v2, v6;
+    struct s_1436b8c10_32 *v4, *v5;
+
+    this->vt = (void *)&g_1464a59c0;
+    v1 = this->f0x20_32;
+    if (v1 != 0) {
+        v2 = 0;
+        v3 = v1;
+        do {
+            v4 = *(ptr_u *)(this->f0x18_64 + (v2 << 3));
+            if (v4 == NULL) goto continue_b5;
+            do {
+                v5 = (struct s_1436b8c10_32 *)v4->f0xc0_64;
+                sub_140c86150((void *)v4 + 32);
+                sub_144d9c130(v4, 208);
+                v4 = v5;
+            } while (v4 != NULL);
+            v3 = this->f0x20_32;
+        continue_b5:
+            v2 = v2 + 1;
+        } while (v2 < v3);
+    }
+    v6 = this->f0x18_64;
+    if (v6 != 0) {
+        sub_144d9c130(v6);
+    }
+    this->f0x18_64 = 0;
+    this->f0x28_32 = 0;
+    this->f0x20_32 = 0;
+    if (a2 != 0) {
+        sub_144d9c130(this, 48);
+    }
+    return this;
+}

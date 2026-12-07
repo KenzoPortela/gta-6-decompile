@@ -1,0 +1,22 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/control/control_142bdbe80.h"
+#include "americas/src/sub_story/game/audio/audio_140093420.h"
+#include "americas/src/sub_story/game/audio/audio_1402769a0.h"
+#include "americas/src/sub_story/game/text/text_140b5c5f0.h"
+#include "americas/src/sub_story/game/animation/AnimSceneStore.h"
+#include "americas/src/sub_story/game/frontend/frontend_144eca5f0.h"
+#include "americas/src/sub_story/game/vehicles/vehicles_144fc99c0.h"
+
+struct class_14633bb60 *class_14633bb60::vf0(uint32_t a2)
+{
+    this->ctor_2();
+    if (a2 != 0) {
+        if ((uint8_t)sub_144eca830(&g_147c17cc0, this) == 0) {
+            sub_140093420(sub_144fc99c0(0, 0), this);
+        } else {
+            sub_144eca860(&g_147c17cc0, this);
+        }
+    }
+    return this;
+}

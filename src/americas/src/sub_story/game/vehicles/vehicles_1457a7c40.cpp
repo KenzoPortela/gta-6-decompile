@@ -1,0 +1,24 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/vehicles/vehicles_1457a7c40.h"
+#include "americas/src/sub_story/game/text/text_140428560.h"
+#include "americas/src/sub_story/game/task/ai_140b3ec00.h"
+#include "americas/src/sub_story/game/script/script_1416a9050.h"
+#include "americas/src/sub_story/game/network/network_144d9a260.h"
+
+struct class_1463d8450 *class_1463d8450::deleting_dtor(uint32_t a2)
+{
+    uint64_t v1;
+
+    this->vt = (void *)&g_1463d82a0;
+    v1 = this->f0x1d0_64;
+    if (v1 != 0) {
+        sub_144d9c130(v1, 64);
+        this->f0x1d0_64 = 0;
+    }
+    ((struct class_1463d5c40 *)((struct class_1463d5c40 *)this))->dtor();
+    if (a2 != 0) {
+        sub_144d9c130(this, 32);
+    }
+    return this;
+}

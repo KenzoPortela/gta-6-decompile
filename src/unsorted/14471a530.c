@@ -1,8 +1,0 @@
-#include "fd_prelude.h"
-#include "imports.h"
-#include "unsorted/14471a530.h"
-
-int8_t sub_14471a530(uint32_t a1)
-{
-    return (uint32_t)(((int32_t)(a1 << 7) >> 25) - 5) < 2;
-}

@@ -1,0 +1,15 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/streaming/streaming_1442b1c50.h"
+#include "americas/src/sub_story/game/network/network_144d9a260.h"
+
+struct class_1465d9000 *sub_1442b1c50(void)
+{
+    struct class_1465d9000 *v1;
+
+    v1 = (struct class_1465d9000 *)sub_144d9c160(8, 8);
+    if (v1 != NULL) {
+        v1->vt = (void *)&g_1465d9000;
+    }
+    return v1;
+}

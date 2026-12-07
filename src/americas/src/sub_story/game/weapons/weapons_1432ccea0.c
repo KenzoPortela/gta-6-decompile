@@ -1,0 +1,12 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/weapons/weapons_1432ccea0.h"
+#include "americas/src/sub_story/game/weapons/weapons_145ed8970.h"
+
+void sub_1432ccea0(uint64_t a1, struct s_145ed8970_0 *a2)
+{
+    if (a2 != NULL) {
+        sub_145ed8970(a2); return;
+    }
+    return;
+}

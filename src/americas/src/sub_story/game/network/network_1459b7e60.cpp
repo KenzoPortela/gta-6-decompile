@@ -1,0 +1,21 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/network/network_1459b7e60.h"
+#include "americas/src/sub_story/game/stats/stats_1404f4b60.h"
+
+void sub_1459b7e60(uint64_t a1, struct class_146642120 *a2)
+{
+    if (a2 == NULL) {
+        return;
+    }
+    ((struct class_146642120 *)(a2))->ctor(); return;
+}
+
+struct class_146642120 *class_146642120::ctor()
+{
+    this->f0x8_32 = 0xffff0000;
+    this->f0xc_8 = 1;
+    this->vt = (void *)&g_146642120;
+    this->f0x10_32 = 1;
+    return this;
+}

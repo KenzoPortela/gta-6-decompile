@@ -1,9 +1,0 @@
-#include "fd_prelude.h"
-#include "imports.h"
-#include "unsorted/140c80df0.h"
-#include "unsorted/140152eb0.h"
-
-void *class_146544090__vf6_off1(struct class_14650f7a0 *self)
-{
-    return (void *)self + 240;
-}

@@ -1,0 +1,17 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/renderer/renderer_1439cfff0.h"
+#include "americas/src/sub_story/game/network/network_144d9a260.h"
+
+void *sub_1439cfff0(void)
+{
+    void *v1;
+
+    v1 = (void *)sub_144d9c160(32, 8);
+    if (v1 != NULL) {
+        *(uint64_u *)v1 = 0x40e00000;
+        *(uint64_u *)(v1 + 8) = 0x3e8000003e19999a;
+        *(uint128_u *)(v1 + 16) = 0;
+    }
+    return v1;
+}

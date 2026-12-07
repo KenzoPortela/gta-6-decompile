@@ -1,0 +1,26 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/renderer/renderer_14379d980.h"
+#include "americas/src/sub_story/game/audio/audio_140086830.h"
+#include "americas/src/sub_story/game/physics/physics_14086a150.h"
+#include "americas/src/sub_story/game/renderer/renderer_140a21470.h"
+#include "americas/src/sub_story/game/system/system_14379d840.h"
+#include "americas/src/sub_story/game/task/ai_144ef6280.h"
+
+int8_t class_14650ad90::vf5(struct s_140086830_43 *a2)
+{
+    uint32_t v1;
+    struct s_14086a150_0 *v2;
+    uint8_t v3;
+    uint64_t v4;
+
+    v1 = *(uint32_u *)(sub_140a22d30(*(uint64_u *)a2->f0x0_64, a2->f0x8_8) + 156);
+    v2 = (struct s_14086a150_0 *)sub_144ef6280(v1);
+    if (v2 == NULL) {
+        v3 = 2;
+    } else {
+        v4 = sub_14086a150(v2, (void *)this + 16);
+        v3 = 2 - (uint8_t)v4;
+    }
+    return v3;
+}

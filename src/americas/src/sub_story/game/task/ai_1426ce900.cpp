@@ -1,0 +1,19 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/task/ai_1426ce900.h"
+#include "americas/src/sub_story/game/physics/physics_14086fec0.h"
+#include "americas/src/sub_story/game/scene/scene_1426b8970.h"
+
+struct class_146283d50 *class_146283d50::vf140()
+{
+    struct s_1426ce900_16 *v1;
+
+    v1 = (struct s_1426ce900_16 *)sub_140871a00();
+    if (v1 != NULL) {
+        ((struct class_146283d50 *)((struct class_146283d50 *)v1))->ctor();
+        sub_140872380(this, v1, 1);
+        v1->f0x13c_32 = this->f0x13c_32;
+        v1->f0x134_64 = this->f0x134_64;
+    }
+    return v1;
+}

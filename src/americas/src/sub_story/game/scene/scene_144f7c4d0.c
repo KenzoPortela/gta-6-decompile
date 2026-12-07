@@ -1,0 +1,27 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/scene/scene_144f7c4d0.h"
+#include "americas/src/sub_story/game/audio/audio_140013e80.h"
+#include "americas/src/sub_story/game/physics/physics_14004ca20.h"
+#include "americas/src/sub_story/game/scene/scene_1400f0100.h"
+#include "americas/src/sub_story/game/scene/scene_144f7c510.h"
+
+uint64_t sub_144f7c4d0(struct s_1400f0100_0 *a1, struct s_144f7c4d0_1 *a2, uint32_t a3, void *a4, uint64_t a5)
+{
+    void *v1;
+    uint128_t v2;
+    uint64_t v3;
+    uint32_t v4;
+
+    v1 = (void *)a5;
+    v2 = sub_144f7c510(a1, a2, a3,   &v3);
+    if (as_f32((uint32_t)v2) >= 0.0f) {
+        *(uint32_u *)a4 = v2;
+        v4 = a2->f0x14_32;
+    } else {
+        *(uint32_u *)a4 = 0;
+        v4 = 0;
+    }
+    *(uint32_u *)v1 = v4;
+    return v3;
+}

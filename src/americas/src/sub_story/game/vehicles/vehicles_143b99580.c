@@ -1,0 +1,228 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/vehicles/vehicles_143b99580.h"
+#include "americas/src/sub_story/game/audio/audio_140095400.h"
+
+void sub_143b99580(struct s_143b99580_0 *a1, void *a2, void *a3)
+{
+    void *v1, *v3, *v7, *v13, *v20, *v21, *v28, *v30, *v40, *v41, *v42, *v43, *v48, *v50, *v54;
+    int64_t v2;
+    int32_t v4, v5, v14, v16, v22, v23, v29, v31, v35, v36, v44, v45, v47, v49;
+    uint128_t v6, v8, v9, v17, v18, v19, v24, v26, v27, v32, v33, v34, v37, v38, v39, v46, v51, v52, v53,
+        v55, v56, v57;
+    uint64_t v10, v11, v12, v15, v25;
+
+    v1 = a3 - 16;
+    v2 = (int64_t)((uint64_t)v1 - (uint64_t)a2) >> 4;
+    v3 = a2 + ((int64_t)((uint64_t)a3 - (uint64_t)a2) >> 5 << 4);
+    if (v2 < 41) {
+        v4 = *(uint32_u *)v3;
+        if (v4 >= *(int32_u *)a2) {
+            v5 = v4;
+        } else {
+            v6 = *(uint128_u *)v3;
+            *(uint128_u *)v3 = *(uint128_u *)a2;
+            *(uint128_u *)a2 = v6;
+            v5 = *(uint32_u *)v3;
+        }
+        if (*(int32_u *)v1 >= v5) {
+            v7 = v3;
+        } else {
+            v8 = *(uint128_u *)v1;
+            *(uint128_u *)v1 = *(uint128_u *)v3;
+            *(uint128_u *)v3 = v8;
+            if (*(int32_u *)v3 >= *(int32_u *)a2) {
+                v7 = v3;
+            } else {
+                v9 = *(uint128_u *)v3;
+                *(uint128_u *)v3 = *(uint128_u *)a2;
+                *(uint128_u *)a2 = v9;
+                v7 = v3;
+            }
+        }
+    } else {
+        v10 = (uint64_t)(v2 + 1) >> 3;
+        v11 = v10 << 4;
+        v12 = v10 << 5;
+        v13 = a2 + v11;
+        v14 = *(uint32_u *)v13;
+        v15 = v12 + (uint64_t)a2;
+        if (v14 >= *(int32_u *)a2) {
+            v16 = v14;
+        } else {
+            v17 = *(uint128_u *)v13;
+            *(uint128_u *)v13 = *(uint128_u *)a2;
+            *(uint128_u *)a2 = v17;
+            v16 = *(uint32_u *)v13;
+        }
+        if (*(int32_u *)v15 < v16) {
+            v18 = *(uint128_u *)v15;
+            *(uint128_u *)v15 = *(uint128_u *)v13;
+            *(uint128_u *)v13 = v18;
+            if (*(int32_u *)v13 < *(int32_u *)a2) {
+                v19 = *(uint128_u *)v13;
+                *(uint128_u *)v13 = *(uint128_u *)a2;
+                *(uint128_u *)a2 = v19;
+            }
+        }
+        v20 = v3 + v11;
+        v21 = v3 - v11;
+        v22 = *(uint32_u *)v3;
+        if (v22 >= *(int32_u *)v21) {
+            v23 = v22;
+        } else {
+            v24 = *(uint128_u *)v3;
+            *(uint128_u *)v3 = *(uint128_u *)v21;
+            *(uint128_u *)v21 = v24;
+            v23 = *(uint32_u *)v3;
+        }
+        v25 = -v10;
+        if (*(int32_u *)v20 < v23) {
+            v26 = *(uint128_u *)v20;
+            *(uint128_u *)v20 = *(uint128_u *)v3;
+            *(uint128_u *)v3 = v26;
+            if (*(int32_u *)v3 < *(int32_u *)v21) {
+                v27 = *(uint128_u *)v3;
+                *(uint128_u *)v3 = *(uint128_u *)v21;
+                *(uint128_u *)v21 = v27;
+            }
+        }
+        v28 = v1 + (v25 << 4);
+        v29 = *(uint32_u *)v28;
+        v30 = v1 - v12;
+        if (v29 >= *(int32_u *)v30) {
+            v31 = v29;
+        } else {
+            v32 = *(uint128_u *)v28;
+            *(uint128_u *)v28 = *(uint128_u *)v30;
+            *(uint128_u *)v30 = v32;
+            v31 = *(uint32_u *)v28;
+        }
+        if (*(int32_u *)v1 < v31) {
+            v33 = *(uint128_u *)v1;
+            *(uint128_u *)v1 = *(uint128_u *)v28;
+            *(uint128_u *)v28 = v33;
+            if (*(int32_u *)v28 < *(int32_u *)v30) {
+                v34 = *(uint128_u *)v28;
+                *(uint128_u *)v28 = *(uint128_u *)v30;
+                *(uint128_u *)v30 = v34;
+            }
+        }
+        v35 = *(uint32_u *)v3;
+        if (v35 >= *(int32_u *)v13) {
+            v36 = v35;
+        } else {
+            v37 = *(uint128_u *)v3;
+            *(uint128_u *)v3 = *(uint128_u *)v13;
+            *(uint128_u *)v13 = v37;
+            v36 = *(uint32_u *)v3;
+        }
+        if (*(int32_u *)v28 >= v36) {
+            v7 = v3;
+        } else {
+            v38 = *(uint128_u *)v28;
+            *(uint128_u *)v28 = *(uint128_u *)v3;
+            *(uint128_u *)v3 = v38;
+            if (*(int32_u *)v3 >= *(int32_u *)v13) {
+                v7 = v3;
+            } else {
+                v39 = *(uint128_u *)v3;
+                *(uint128_u *)v3 = *(uint128_u *)v13;
+                *(uint128_u *)v13 = v39;
+                v7 = v3;
+            }
+        }
+    }
+    while ((uint64_t)v7 > (uint64_t)a2) {
+        v40 = v7 - 16;
+        if (*(uint32_u *)v7 != *(uint32_u *)v40) break;
+        v7 = v40;
+    }
+    v41 = v3 + 16;
+    while ((uint64_t)v41 < (uint64_t)a3) {
+        if (*(uint32_u *)v7 != *(uint32_u *)v41) break;
+        v41 = v41 + 16;
+    }
+    v42 = v41;
+    v43 = v7;
+    for (;;) {
+        if ((uint64_t)v41 < (uint64_t)a3) {
+            v44 = *(uint32_u *)v7;
+            v45 = *(uint32_u *)v41;
+            if (v44 >= v45) {
+                if (v44 > v45) goto L_143b99891;
+                if (v41 != v42) {
+                    v46 = *(uint128_u *)v42;
+                    *(uint128_u *)v42 = *(uint128_u *)v41;
+                    *(uint128_u *)v41 = v46;
+                }
+                v42 = v42 + 16;
+            }
+            v41 = v41 + 16;
+            continue;
+        }
+    L_143b99891:
+        if ((uint64_t)v43 > (uint64_t)a2) {
+            for (;;) {
+                v47 = *(uint32_u *)v7;
+                v48 = v43 - 16;
+                v49 = *(uint32_u *)v48;
+                if (v49 >= v47) {
+                    if (v49 > v47) break;
+                    v50 = v7 - 16;
+                    if (v43 == v7) {
+                        v7 = v50;
+                    } else {
+                        v51 = *(uint128_u *)v50;
+                        *(uint128_u *)v50 = *(uint128_u *)v48;
+                        *(uint128_u *)v48 = v51;
+                        v7 = v50;
+                    }
+                }
+                if ((uint64_t)v48 <= (uint64_t)a2) goto L_b49;
+                v43 = v48;
+            }
+        }
+        v48 = v43;
+    L_b49:
+        if (v41 == a3 && v48 == a2) {
+            a1->f0x0_64 = (uint64_t)v7;
+            a1->f0x8_64 = (uint64_t)v42;
+            return;
+        }
+        if (v48 == a2) {
+            if (v42 != v41) {
+                v52 = *(uint128_u *)v7;
+                *(uint128_u *)v7 = *(uint128_u *)v42;
+                *(uint128_u *)v42 = v52;
+            }
+            v53 = *(uint128_u *)v7;
+            *(uint128_u *)v7 = *(uint128_u *)v41;
+            *(uint128_u *)v41 = v53;
+            v41 = v41 + 16;
+            v7 = v7 + 16;
+            v42 = v42 + 16;
+            v43 = a2;
+        } else {
+            v43 = v48 - 16;
+            if (v41 == a3) {
+                v54 = v7 - 16;
+                if (v48 != v7) {
+                    v55 = *(uint128_u *)v43;
+                    *(uint128_u *)v43 = *(uint128_u *)v54;
+                    *(uint128_u *)v54 = v55;
+                }
+                v56 = *(uint128_u *)v54;
+                v42 = v42 - 16;
+                *(uint128_u *)v54 = *(uint128_u *)v42;
+                *(uint128_u *)v42 = v56;
+                v7 = v54;
+            } else {
+                v57 = *(uint128_u *)v41;
+                *(uint128_u *)v41 = *(uint128_u *)v43;
+                *(uint128_u *)v43 = v57;
+                v41 = v41 + 16;
+            }
+        }
+    }
+}

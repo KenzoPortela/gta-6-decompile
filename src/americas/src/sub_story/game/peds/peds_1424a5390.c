@@ -1,0 +1,17 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/peds/peds_1424a5390.h"
+#include "americas/src/sub_story/game/system/system_14001ae10.h"
+#include "americas/src/sub_story/game/network/network_144d9a260.h"
+
+struct s_1424a5390_16 *sub_1424a5390(void)
+{
+    struct s_1424a5390_16 *v1;
+
+    v1 = (struct s_1424a5390_16 *)sub_144d9c160(24, 8);
+    if (v1 != NULL) {
+        v1->f0x0_64 = 0;
+        v1->f0x8_32 = 0;
+    }
+    return v1;
+}

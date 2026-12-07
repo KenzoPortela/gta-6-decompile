@@ -1,9 +1,0 @@
-#include "fd_prelude.h"
-#include "imports.h"
-#include "unsorted/1426c8af0.h"
-#include "unsorted/141ad1b30.h"
-
-uint64_t class_14628bfd0__vf147(void)
-{
-    return (uint64_t)&g_1477b56e0;
-}

@@ -1,0 +1,19 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/renderer/renderer_145e0d560.h"
+#include "americas/src/sub_story/game/scene/scene_140ecff90.h"
+#include "americas/src/sub_story/game/peds/peds_140ecffd0.h"
+#include "americas/src/sub_story/game/peds/peds_144351940.h"
+#include "americas/src/sub_story/game/network/network_144d9a260.h"
+
+struct class_1465eb128 *sub_145e0d560(void)
+{
+    struct class_1465eb128 *v1;
+
+    v1 = (struct class_1465eb128 *)sub_144d9c160(16, 8);
+    if (v1 != NULL) {
+        ((struct class_1465e5d70 *)((struct class_1465e5d70 *)v1))->ctor();
+        v1->vt = (void *)&g_1465eb128;
+    }
+    return v1;
+}

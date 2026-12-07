@@ -1,0 +1,17 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/vehicles/vehicles_14367b660.h"
+#include "americas/src/sub_story/game/stats/stats_141ba2a40.h"
+#include "americas/src/sub_story/game/animation/animation_14365de60.h"
+#include "americas/src/sub_story/game/network/network_144d9a260.h"
+
+struct class_1464856d0 *sub_14367b660(void)
+{
+    struct class_1464856d0 *v1;
+
+    v1 = (struct class_1464856d0 *)sub_144d9c160(160, 8);
+    if (v1 != NULL) {
+        ((struct class_1464856d0 *)(v1))->ctor();
+    }
+    return v1;
+}

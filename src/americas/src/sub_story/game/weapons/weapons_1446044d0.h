@@ -1,0 +1,28 @@
+#pragma once
+#ifdef __cplusplus
+extern "C" {
+#endif
+#include "fd_prelude.h"
+#include "americas/src/sub_story/game/vehicles/vehicles_144604450.h"
+
+#define FD_SLOTS_class_14664fb70 FD_SLOTS_class_146645a30
+struct class_14664fb70_vtbl { FD_SLOTS_class_14664fb70 } __attribute__((packed));
+_Static_assert(sizeof(struct class_14664fb70_vtbl) == 24, "");
+#define FD_FIELDS_class_14664fb70 FD_FIELDS_class_146645a30 \
+    uint8_t _pad_0x21[7];
+struct class_14664fb70 { union { struct class_14664fb70_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_14664fb70 
+#ifdef __cplusplus
+struct class_1465b8100 * vf1();
+#endif
+} __attribute__((packed));
+_Static_assert(sizeof(struct class_14664fb70) == 40, "");
+
+struct class_14664fb70;
+
+extern const uint8_t g_14664fb70[];
+
+struct class_14664fb70 *sub_1446044d0(void);
+
+#ifdef __cplusplus
+}
+#endif

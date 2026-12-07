@@ -1,9 +1,0 @@
-#include "fd_prelude.h"
-#include "imports.h"
-#include "unsorted/144cc53c0.h"
-#include "unsorted/144cc2110.h"
-
-uint64_t sub_144cc53c0(uint16_t a1)
-{
-    return *(uint64_u *)(*(uint64_u *)&g_14abbd410 + (uint64_t)a1 * 40 + 16);
-}

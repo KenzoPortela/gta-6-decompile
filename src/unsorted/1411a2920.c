@@ -1,8 +1,0 @@
-#include "fd_prelude.h"
-#include "imports.h"
-#include "unsorted/1411a2920.h"
-
-void *sub_1411a2920(void *a1, uint32_t a2, uint32_t a3)
-{
-    return a1 + a2 * a3;
-}

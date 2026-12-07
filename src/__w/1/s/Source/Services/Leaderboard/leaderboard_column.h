@@ -3,10 +3,10 @@
 extern "C" {
 #endif
 #include "fd_prelude.h"
-#include "unsorted/14044e7b0.h"
-#include "unsorted/1404874f0.h"
-#include "unsorted/140a869e0.h"
-#include "unsorted/140d04b00.h"
+#include "americas/src/sub_story/game/control/control_14044e7b0.h"
+#include "americas/src/sub_story/game/network/network_1404874f0.h"
+#include "americas/src/sub_story/3rdparty/scaleform/scaleform_140a869e0.h"
+#include "americas/src/sub_story/game/animation/animation_140d04b00.h"
 #define s_140d40ea0_33 s_1401856d0_33
 #define s_140d3d260_32 s_1402bc1e0_32
 #define s_140d3d720_0 s_1402bc1e0_32

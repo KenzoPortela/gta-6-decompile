@@ -1,0 +1,21 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/task/ai_143625770.h"
+#include "americas/src/sub_story/game/physics/physics_14004ca20.h"
+#include "americas/src/sub_story/game/peds/peds_140264ac0.h"
+#include "americas/src/sub_story/game/peds/peds_144e6d7e0.h"
+
+void sub_143625770(uint32_t a1)
+{
+    uint64_t v1;
+    struct s_140264ac0_0 *v2;
+    uint8_t local_1;
+
+    v1 = sub_144e6ea40(a1);
+    if (v1 != 0) {
+        v2 = (struct s_140264ac0_0 *)sub_144e6e9f0(v1);
+        local_1 = 1;
+        sub_140264ac0(v2, 0xdd39f9ff, &local_1, 15);
+    }
+    return;
+}

@@ -1,0 +1,17 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/frontend/frontend_145ceb090.h"
+#include "americas/src/sub_story/game/peds/peds_140001000.h"
+#include "americas/src/sub_story/game/network/network_144d9a260.h"
+
+struct s_145ceb090_16 *sub_145ceb090(void)
+{
+    struct s_145ceb090_16 *v1;
+
+    v1 = (struct s_145ceb090_16 *)sub_144d9c160(24, 4);
+    if (v1 != NULL) {
+        v1->f0x10_64 = 0;
+        *(uint128_u *)v1 = 0;
+    }
+    return v1;
+}

@@ -1,0 +1,12 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/network/network_1442cca70.h"
+#include "americas/src/sub_story/game/network/network_141b4b2e0.h"
+
+void sub_1442cca70(uint64_t a1, struct class_1465cd0b0 *a2)
+{
+    if (a2 == NULL) {
+        return;
+    }
+    ((struct class_1465cd0b0 *)(a2))->ctor(); return;
+}

@@ -1,0 +1,16 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/frontend/frontend_144101b60.h"
+#include "americas/src/sub_story/game/camera/camera_1440fc770.h"
+#include "americas/src/sub_story/game/frontend/frontend_144108cc0.h"
+#include "americas/src/sub_story/game/frontend/frontend_145809f10.h"
+
+void sub_144101b60(uint64_t a1)
+{
+    struct s_144101b60_32 *v1;
+
+    v1 = (struct s_144101b60_32 *)sub_145809f10(a1);
+    v1->f0x38_64 = (uint64_t)sub_144108cc0;
+    v1->f0x78_32 = 0x2af8a636;
+    return;
+}

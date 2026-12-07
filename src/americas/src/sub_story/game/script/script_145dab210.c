@@ -1,0 +1,24 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/script/script_145dab210.h"
+#include "americas/src/sub_story/game/system/system_140007b80.h"
+#include "americas/src/sub_story/game/renderer/renderer_140c51680.h"
+
+void sub_145dab210(void *a1, struct s_145dab210_1 *a2)
+{
+    uint64_t v1, v2, v3;
+    uint8_t local_18[16];
+
+    *(uint128_t *)a1 = 0;
+    v1 = a2->f0x0_64;
+    v2 = a2->f0x8_64;
+    *(uint64_u *)local_18 = v1;
+    *(uint64_u *)&local_18[8] = v2;
+    if (v1 != 0) {
+        v3 = sub_140c51680(local_18);
+        if (v3 != 0) {
+            *(uint128_t *)a1 = *(uint128_t *)(v3 + 80);
+        }
+    }
+    return;
+}

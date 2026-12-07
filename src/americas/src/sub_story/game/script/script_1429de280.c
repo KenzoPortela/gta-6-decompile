@@ -1,0 +1,9 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/script/script_1429de280.h"
+#include "americas/src/sub_story/game/script/script_1429d6fb0.h"
+
+void class_14630aec0__vf1(void)
+{
+    sub_1429d7060(__noarg); return;
+}

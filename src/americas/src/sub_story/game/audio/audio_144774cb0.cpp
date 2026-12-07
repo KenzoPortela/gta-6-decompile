@@ -1,0 +1,41 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/audio/audio_144774cb0.h"
+#include "americas/src/sub_story/game/camera/camera_140014c20.h"
+#include "americas/src/sub_story/game/vfx/vfx_14002d460.h"
+#include "americas/src/sub_story/game/audio/audio_144ea3070.h"
+#include "americas/src/sub_story/game/audio/audio_144ea49f0.h"
+
+void class_146679ca0::vf2(struct s_140014c20_0 *a2)
+{
+    uint32_t v1;
+    struct s_144774cb0_33 *v2;
+    void *v3;
+
+    v1 = a2->f0x8_32;
+    if ((v1 | 2) == 0x1000002) {
+        sub_144ea36a0(this); return;
+    }
+    v2 = *(ptr_u *)(this->f0x8_64 + 40);
+    if (this->f0x34_32 != v1) {
+        if (this->f0x3c_32 != v1) {
+            if (this->f0x44_32 != v1) {
+                if (this->f0x4c_32 != v1) {
+                    if (this->f0x54_32 != v1) {
+                        return;
+                    }
+                    v3 = (void *)this + 80;
+                } else {
+                    v3 = (void *)this + 72;
+                }
+            } else {
+                v3 = (void *)this + 64;
+            }
+        } else {
+            v3 = (void *)this + 56;
+        }
+    } else {
+        v3 = (void *)this + 48;
+    }
+    sub_144ea49f0(v2->f0x10_64, *(uint32_u *)v3, 1); return;
+}

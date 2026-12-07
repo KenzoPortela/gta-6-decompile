@@ -1,0 +1,22 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/frontend/frontend_145a2a760.h"
+#include "americas/src/sub_story/game/physics/physics_1400f0e10.h"
+#include "americas/src/sub_story/game/script/script_14196bbf0.h"
+
+void sub_145a2a760(uint64_t a1, struct class_14671a4c0 *a2)
+{
+    if (a2 == NULL) {
+        return;
+    }
+    ((struct class_14671a4c0 *)(a2))->ctor(); return;
+}
+
+struct class_14671a4c0 *class_14671a4c0::ctor()
+{
+    ((struct class_14671a400 *)((struct class_14671a400 *)this))->ctor();
+    this->f0x10_64 = 0;
+    this->vt = (void *)&g_14671a4c0;
+    this->f0x18_8 = 0;
+    return this;
+}

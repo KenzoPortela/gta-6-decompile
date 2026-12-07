@@ -1,0 +1,31 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/frontend/frontend_1422c28b0.h"
+#include "americas/src/sub_story/game/audio/audio_140669c40.h"
+#include "americas/src/sub_story/game/frontend/frontend_1422c2670.h"
+#include "americas/src/sub_story/game/network/network_144d9a260.h"
+#include "americas/src/sub_story/game/frontend/frontend_1457988c0.h"
+#include "americas/src/sub_story/game/audio/audio_1458fb770.h"
+
+struct class_146310470 *class_1461a1a28::vf0(uint32_t a2)
+{
+    struct class_146310470 *v1;
+    struct s_1458fb770_0 *v2;
+
+    v1 = (void *)this - 8;
+    v1->vt = (void *)&g_1461a16d0;
+    this->vt = (void *)&g_1461a1a28;
+    this->f0x8_64 = (uint64_t)&g_1461a1a38;
+    this->f0x10_64 = (uint64_t)&g_1461a1a48;
+    this->f0x18_64 = (uint64_t)&g_1461a1a58;
+    this->f0x20_64 = (uint64_t)&g_1461a1a68;
+    v2 = (struct s_1458fb770_0 *)this->f0x1d8_64;
+    if (v2 != NULL) {
+        sub_1458fb770(v2, (void *)this + 440, 104, 88);
+    }
+    ((struct class_146310470 *)(v1))->dtor();
+    if (a2 != 0) {
+        sub_144d9c130(v1, 248);
+    }
+    return v1;
+}

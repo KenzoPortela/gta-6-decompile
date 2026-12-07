@@ -1,0 +1,19 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/renderer/renderer_145ddd360.h"
+#include "americas/src/sub_story/game/renderer/renderer_1413f3460.h"
+#include "americas/src/sub_story/game/network/network_143efe330.h"
+#include "americas/src/sub_story/game/scene/scene_143f3cc50.h"
+#include "americas/src/sub_story/game/scene/scene_143f3cc80.h"
+#include "americas/src/sub_story/game/frontend/frontend_1456eb0f0.h"
+
+void sub_145ddd360(uint64_t a1)
+{
+    uint8_t local_20[16];
+
+    sub_1456eb0f0(local_20, a1, sub_143f3cc50);
+    sub_1413f3460(&g_149973bd0, local_20, 80);
+    sub_1456eb0f0(local_20, a1, sub_143f3cc80);
+    sub_1413f3460(&g_149973c60, local_20, 128);
+    return;
+}

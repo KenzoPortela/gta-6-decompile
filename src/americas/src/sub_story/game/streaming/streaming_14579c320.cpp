@@ -1,0 +1,15 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/streaming/streaming_14579c320.h"
+#include "americas/src/sub_story/game/audio/audio_14129b880.h"
+#include "americas/src/sub_story/game/network/network_144d9a260.h"
+#include "americas/src/sub_story/game/vehicles/vehicles_1457a75f0.h"
+
+struct class_146509b30 *class_146509b30::deleting_dtor(uint32_t a2)
+{
+    this->dtor();
+    if (a2 != 0) {
+        sub_144d9c130(this, 64);
+    }
+    return this;
+}

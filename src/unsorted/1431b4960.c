@@ -1,9 +1,0 @@
-#include "fd_prelude.h"
-#include "imports.h"
-#include "unsorted/1431b4960.h"
-
-void *sub_1431b4960(uint64_t a1, void *a2)
-{
-    *(v256_t *)a2 = v256(0, 0, 0, 0);
-    return a2;
-}

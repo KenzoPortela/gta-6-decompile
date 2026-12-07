@@ -1,0 +1,21 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/vehicles/vehicles_14494f500.h"
+#include "americas/src/sub_story/game/peds/peds_14194e990.h"
+#include "americas/src/sub_story/game/network/network_144d9a260.h"
+
+struct class_1466a1950 *class_1466a1950::deleting_dtor(uint32_t a2)
+{
+    void *v1;
+
+    this->vt = (void *)&g_1466a1950;
+    v1 = (void *)this->f0x30_64;
+    if (v1 != NULL) {
+        VCALL(v1, 0)(v1, 1);
+    }
+    this->f0x30_64 = 0;
+    if (a2 != 0) {
+        sub_144d9c130(this, 72);
+    }
+    return this;
+}

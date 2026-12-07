@@ -1,0 +1,118 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/audio/audio_14027b140.h"
+#include "americas/src/sub_story/game/audio/audio_14027aab0.h"
+
+void sub_14027b140(void *a1, void *a2)
+{
+    uint64_t rax;
+    uint8_t v1, v2, v3, v4, v5, v6, v7, v8, v11, v12, v13, v14, v15, v16, v17;
+    uint32_t v9, v10, v18, v19, v25, v26, v27, v28, v30, v32, v36, v38, v40, v43, v44, v49, v50, v52,
+        v53, v54, v55, v56;
+    uint64_t v20, v21, v22, v23, v24, v29, v31, v33, v34, v35, v37, v39, v41, v42, v45, v46, v47;
+    struct s_14027b140_32 *v48;
+    struct s_14027b140_33 *v51;
+    uint8_t local_e8[168];
+
+    v1 = *(uint8_t *)(a1 + 6);
+    v2 = *(uint8_t *)(a1 + 7);
+    v3 = *(uint8_t *)(a1 + 5);
+    v4 = *(uint8_t *)(a1 + 4);
+    *(ptr_u *)&local_e8[160] = a2;
+    v5 = *(uint8_t *)(a1 + 2);
+    v6 = *(uint8_t *)(a1 + 3);
+    v7 = *(uint8_t *)a1;
+    v8 = *(uint8_t *)(a1 + 1);
+    v9 = *(uint8_t *)(a1 + 8);
+    *(ptr_u *)&local_e8[152] = a1;
+    v10 = v9 & 1;
+    v11 = v2 >> 7;
+    v12 = (v1 & 0xfe) | v11;
+    v13 = (((v1 << 7) | (v3 >> 1)) & 0xfe) | (uint8_t)v10;
+    *(uint64_u *)&local_e8[96] = v12;
+    v14 = (((v3 << 6) | (v4 >> 2)) & 0xfe) | v11;
+    v15 = (((v4 << 5) | (v6 >> 3)) & 0xfe) | (uint8_t)v10;
+    v16 = (((v6 << 4) | (v5 >> 4)) & 0xfe) | v11;
+    v17 = (((v5 << 3) | (v8 >> 5)) & 0xfe) | (uint8_t)v10;
+    *(uint64_u *)&local_e8[128] = v15;
+    *(uint64_u *)local_e8 = v16;
+    *(uint64_u *)&local_e8[8] = (((uint8_t)(((rax & 0xffffffffffffff00) | v8) << 2) | (v7 >> 6)) & 0xfe) | v11;
+    v18 = (uint8_t)(v2 << 1) | v10;
+    v19 = *(uint64_u *)local_e8;
+    v20 = *(uint64_u *)&local_e8[8];
+    *(uint64_u *)&local_e8[112] = v18;
+    *(uint64_u *)&local_e8[136] = v17;
+    v21 = ((uint32_t)v12 << 24) | ((uint32_t)v16 << 8) | ((uint32_t)v14 << 16);
+    *(uint64_u *)&local_e8[144] = v21;
+    v22 = *(uint64_u *)&local_e8[96];
+    *(uint32_u *)&local_e8[16] = v21 + v20;
+    *(uint32_u *)&local_e8[108] = (v18 << 24) | ((uint32_t)v15 << 8) | ((uint32_t)v13 << 16);
+    *(uint32_u *)&local_e8[20] = (((v18 << 20) + 0x800000 + (uint32_t)v22 * 0xf00000) & 0xff000000) | ((uint32_t)((uint32_t)v20 * 60 + ((uint64_t)v17 << 2) + 32) >> 6) | (((((uint32_t)v13 << 12) + 0x8000 + (uint32_t)v14 * 0xf000) & 0xff0000) | ((((uint32_t)v15 << 4) + 128 + (uint32_t)v16 * 240) & 0xff00));
+    *(uint32_u *)&local_e8[24] = ((((v18 * 9 + (uint32_t)v22 * 55) << 18) + 0x800000) & 0xff000000) | ((uint32_t)((uint32_t)v20 * 55 + (uint64_t)v17 * 9 + 32) >> 6) | (((((uint32_t)((uint64_t)v15 * 9) + v19 * 55) << 2) + 128) & 0xff00) | (((((uint32_t)((uint64_t)v13 * 9) + (uint32_t)v14 * 55) << 10) + 0x8000) & 0xff0000);
+    *(uint32_u *)&local_e8[28] = (((((uint32_t)(v18 + ((uint64_t)(v18 * 3) << 2)) + (uint32_t)v22 * 51) << 18) + 0x800000) & 0xff000000) | ((uint32_t)((uint32_t)v20 * 51 + (uint64_t)v17 * 13 + 32) >> 6) | (((((uint32_t)((uint64_t)v15 * 13) + v19 * 51) << 2) + 128) & 0xff00) | (((((uint32_t)((uint64_t)v13 * 13) + (uint32_t)v14 * 51) << 10) + 0x8000) & 0xff0000);
+    *(uint32_u *)&local_e8[32] = ((((v18 * 17 + (uint32_t)v22 * 47) << 18) + 0x800000) & 0xff000000) | ((uint32_t)((uint32_t)v20 * 47 + (uint64_t)((uint32_t)v17 * 17) + 32) >> 6) | (((((uint32_t)v15 * 17 + v19 * 47) << 2) + 128) & 0xff00) | (((((uint32_t)v13 * 17 + (uint32_t)v14 * 47) << 10) + 0x8000) & 0xff0000);
+    *(uint64_u *)&local_e8[88] = v14;
+    v23 = *(uint64_u *)&local_e8[8];
+    *(uint32_u *)&local_e8[36] = (((((uint32_t)(v18 + ((uint64_t)(v18 * 5) << 2)) + (uint32_t)v22 * 43) << 18) + 0x800000) & 0xff000000) | ((uint32_t)((uint32_t)v20 * 43 + (uint64_t)v17 * 21 + 32) >> 6) | (((((uint32_t)((uint64_t)v15 * 21) + v19 * 43) << 2) + 128) & 0xff00) | (((((uint32_t)((uint64_t)v13 * 21) + (uint32_t)v14 * 43) << 10) + 0x8000) & 0xff0000);
+    v24 = *(uint64_u *)local_e8;
+    *(uint64_u *)&local_e8[120] = v13;
+    v25 = (uint32_t)v23 << 5;
+    v26 = (uint32_t)v24 << 5;
+    *(uint32_u *)&local_e8[40] = ((((v18 * 26 + (uint32_t)v22 * 38) << 18) + 0x800000) & 0xff000000) | ((uint32_t)((uint32_t)v23 * 38 + (uint64_t)((uint32_t)((uint64_t)v17 * 5 + (uint64_t)v17 * 20) + v17) + 32) >> 6) | (((((uint32_t)((uint64_t)v15 * 5 + (uint64_t)v15 * 20) + v15 + (uint32_t)v24 * 38) << 2) + 128) & 0xff00) | (((((uint32_t)((uint64_t)v13 * 5 + (uint64_t)v13 * 20) + v13 + (uint32_t)v14 * 38) << 10) + 0x8000) & 0xff0000);
+    v27 = (uint32_t)v13 << 5;
+    v28 = (uint32_t)v14 << 5;
+    v29 = *(uint64_u *)&local_e8[112];
+    v30 = (uint32_t)v29 << 5;
+    v31 = *(uint64_u *)&local_e8[8];
+    v32 = (uint32_t)v22 << 5;
+    v33 = *(uint64_u *)local_e8;
+    v34 = *(uint64_u *)&local_e8[136];
+    v35 = *(uint64_u *)&local_e8[128];
+    v36 = *(uint64_u *)&local_e8[88];
+    *(uint32_u *)&local_e8[44] = ((((v30 - (uint32_t)(v29 << 1) + (uint32_t)(v32 + (v22 << 1))) << 18) + 0x800000) & 0xff000000) | ((uint32_t)((uint32_t)v17 * 30 + (uint64_t)(uint32_t)(v25 + (v23 << 1)) + 32) >> 6) | (((((uint32_t)v15 * 30 + (uint32_t)(v26 + (v24 << 1))) << 2) + 128) & 0xff00) | ((((v27 - ((uint32_t)v13 << 1) + (uint32_t)(v28 + ((uint64_t)v14 << 1))) << 10) + 0x8000) & 0xff0000);
+    v37 = *(uint64_u *)&local_e8[120];
+    v38 = v33 * 5;
+    v39 = *(uint64_u *)&local_e8[112];
+    v40 = v31 * 5;
+    *(uint32_u *)&local_e8[48] = (((((uint32_t)(v30 + (v39 << 1)) + (v32 - ((uint32_t)*(uint64_u *)&local_e8[96] << 1))) << 18) + 0x800000) & 0xff000000) | ((uint32_t)((uint32_t)(((uint32_t)v17 << 5) + (v34 << 1)) + (uint64_t)(v25 - (uint32_t)(v31 << 1)) + 32) >> 6) | (((((uint32_t)(((uint32_t)v15 << 5) + (v35 << 1)) + (v26 - (uint32_t)v33 - (uint32_t)v33)) << 2) + 128) & 0xff00) | (((((uint32_t)(v27 + (v37 << 1)) + (v28 - (v36 << 1))) << 10) + 0x8000) & 0xff0000);
+    v41 = *(uint64_u *)&local_e8[96];
+    v42 = *(uint64_u *)&local_e8[88];
+    v43 = v42 * 5;
+    v44 = v41 * 5;
+    v45 = *(uint64_u *)local_e8;
+    *(uint32_u *)&local_e8[52] = (((((uint32_t)v39 * 38 + (v44 * 5 + (uint32_t)v41)) << 18) + 0x800000) & 0xff000000) | ((uint32_t)((uint32_t)v34 * 38 + (uint64_t)(v40 * 5 + (uint32_t)v31) + 32) >> 6) | (((((uint32_t)v35 * 38 + (v38 * 5 + (uint32_t)v33)) << 2) + 128) & 0xff00) | (((((uint32_t)v37 * 38 + (v43 * 5 + (uint32_t)v42)) << 10) + 0x8000) & 0xff0000);
+    v46 = *(uint64_u *)&local_e8[8];
+    *(uint32_u *)&local_e8[56] = (((((uint32_t)v39 * 43 + (uint32_t)(v41 + ((uint64_t)v44 << 2))) << 18) + 0x800000) & 0xff000000) | ((uint32_t)((uint32_t)v34 * 43 + (uint64_t)(uint32_t)(v46 + ((uint64_t)v40 << 2)) + 32) >> 6) | (((((uint32_t)v35 * 43 + (uint32_t)(v45 + ((uint64_t)v38 << 2))) << 2) + 128) & 0xff00) | (((((uint32_t)v37 * 43 + (uint32_t)(v42 + ((uint64_t)v43 << 2))) << 10) + 0x8000) & 0xff0000);
+    v47 = *(uint64_u *)&local_e8[88];
+    *(uint32_u *)&local_e8[60] = (((((uint32_t)v39 * 47 + (uint32_t)v41 * 17) << 18) + 0x800000) & 0xff000000) | ((uint32_t)((uint32_t)v34 * 47 + (uint64_t)((uint32_t)v46 * 17) + 32) >> 6) | (((((uint32_t)v35 * 47 + (uint32_t)v45 * 17) << 2) + 128) & 0xff00) | (((((uint32_t)v37 * 47 + (uint32_t)v47 * 17) << 10) + 0x8000) & 0xff0000);
+    v48 = *(ptr_u *)&local_e8[160];
+    v49 = (((((uint32_t)v39 * 51 + (uint32_t)(v41 + ((uint64_t)(uint32_t)(v41 * 3) << 2))) << 18) + 0x800000) & 0xff000000) | ((uint32_t)((uint32_t)v34 * 51 + (uint64_t)(uint32_t)(v46 + ((uint64_t)(uint32_t)(v46 * 3) << 2)) + 32) >> 6) | (((((uint32_t)v35 * 51 + (uint32_t)(v45 + ((uint64_t)(uint32_t)(v45 * 3) << 2))) << 2) + 128) & 0xff00);
+    *(uint32_u *)&local_e8[64] = v49 | (((((uint32_t)v37 * 51 + (uint32_t)(v47 + ((uint64_t)(uint32_t)(v47 * 3) << 2))) << 10) + 0x8000) & 0xff0000);
+    v50 = *(uint32_u *)&local_e8[108];
+    *(uint32_u *)&local_e8[68] = (((((uint32_t)v39 * 55 + (uint32_t)(v41 * 9)) << 18) + 0x800000) & 0xff000000) | ((uint32_t)((uint32_t)v34 * 55 + (uint64_t)(uint32_t)(v46 * 9) + 32) >> 6) | (((((uint32_t)v35 * 55 + (uint32_t)(v45 * 9)) << 2) + 128) & 0xff00) | (((((uint32_t)v37 * 55 + (uint32_t)(v47 * 9)) << 10) + 0x8000) & 0xff0000);
+    v51 = *(ptr_u *)&local_e8[152];
+    *(uint32_u *)&local_e8[72] = (((((uint32_t)v39 * 60 + ((uint32_t)*(uint64_u *)&local_e8[144] >> 22)) << 18) + 0x800000) & 0xff000000) | ((uint32_t)((uint32_t)v34 * 60 + (v46 << 2) + 32) >> 6) | (((((uint32_t)v47 << 12) + 0x8000 + (uint32_t)v37 * 0xf000) & 0xff0000) | ((((uint32_t)v45 << 4) + 128 + (uint32_t)v35 * 240) & 0xff00));
+    *(uint32_u *)&local_e8[76] = v50 | (uint32_t)v34;
+    v52 = v51->f0x8_8;
+    v53 = v51->f0x9_8;
+    v54 = v51->f0xa_16;
+    v55 = v51->f0xc_16;
+    v56 = v51->f0xe_16;
+    v48->f0x0_32 = *(uint32_u *)(local_e8 + ((uint64_t)(v52 & 0xe) << 1) + 16);
+    v48->f0x4_32 = *(uint32_u *)(local_e8 + ((uint64_t)(v52 >> 4) << 2) + 16);
+    v48->f0x8_32 = *(uint32_u *)(local_e8 + ((uint64_t)(v53 & 0xf) << 2) + 16);
+    v48->f0xc_32 = *(uint32_u *)(local_e8 + ((uint64_t)(v53 >> 4) << 2) + 16);
+    v48->f0x10_32 = *(uint32_u *)(local_e8 + ((uint64_t)(v54 & 0xf) << 2) + 16);
+    v48->f0x14_32 = *(uint32_u *)(local_e8 + ((uint64_t)((v54 >> 4) & 0xf) << 2) + 16);
+    v48->f0x18_32 = *(uint32_u *)(local_e8 + ((uint64_t)((v54 >> 8) & 0xf) << 2) + 16);
+    v48->f0x1c_32 = *(uint32_u *)(local_e8 + ((uint64_t)(v54 >> 12) << 2) + 16);
+    v48->f0x20_32 = *(uint32_u *)(local_e8 + ((uint64_t)(v55 & 0xf) << 2) + 16);
+    v48->f0x24_32 = *(uint32_u *)(local_e8 + ((uint64_t)((v55 >> 4) & 0xf) << 2) + 16);
+    v48->f0x28_32 = *(uint32_u *)(local_e8 + ((uint64_t)((v55 >> 8) & 0xf) << 2) + 16);
+    v48->f0x2c_32 = *(uint32_u *)(local_e8 + ((uint64_t)(v55 >> 12) << 2) + 16);
+    v48->f0x30_32 = *(uint32_u *)(local_e8 + ((uint64_t)(v56 & 0xf) << 2) + 16);
+    v48->f0x34_32 = *(uint32_u *)(local_e8 + ((uint64_t)((v56 >> 4) & 0xf) << 2) + 16);
+    v48->f0x38_32 = *(uint32_u *)(local_e8 + ((uint64_t)((v56 >> 8) & 0xf) << 2) + 16);
+    v48->f0x3c_32 = *(uint32_u *)(local_e8 + ((uint64_t)(v56 >> 12) << 2) + 16);
+    return;
+}

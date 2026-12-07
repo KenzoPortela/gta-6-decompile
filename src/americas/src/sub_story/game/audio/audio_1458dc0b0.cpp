@@ -1,0 +1,25 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/audio/audio_1458dc0b0.h"
+#include "americas/src/sub_story/game/audio/audio_1443e3d10.h"
+#include "americas/src/sub_story/game/network/network_144d9a260.h"
+
+struct class_1465ffab0 *sub_1458dc0b0(void)
+{
+    struct class_1465ffab0 *v1;
+
+    v1 = (struct class_1465ffab0 *)sub_144d9c160(24, 8);
+    if (v1 != NULL) {
+        ((struct class_1465ffab0 *)(v1))->ctor();
+    }
+    return v1;
+}
+
+struct class_1465ffab0 *class_1465ffab0::ctor()
+{
+    this->f0x8_32 = 0xffff0000;
+    this->f0xc_8 = 1;
+    this->vt = (void *)&g_1465ffab0;
+    this->f0x10_32 = 1;
+    return this;
+}

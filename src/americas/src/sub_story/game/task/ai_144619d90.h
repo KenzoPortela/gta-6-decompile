@@ -1,0 +1,28 @@
+#pragma once
+#ifdef __cplusplus
+extern "C" {
+#endif
+#include "fd_prelude.h"
+#include "americas/src/sub_story/game/network/network_14195c250.h"
+
+#define FD_SLOTS_class_146640460 FD_SLOTS_class_146640048
+struct class_146640460_vtbl { FD_SLOTS_class_146640460 } __attribute__((packed));
+_Static_assert(sizeof(struct class_146640460_vtbl) == 16, "");
+#define FD_FIELDS_class_146640460 FD_FIELDS_class_146640048 \
+    uint8_t _pad_0x2d[35]; \
+    uint32_t f0x50_32; \
+    uint8_t _pad_0x54[4];
+struct class_146640460 { union { struct class_146640460_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_146640460 
+#ifdef __cplusplus
+struct class_146640460 * ctor();
+#endif
+} __attribute__((packed));
+_Static_assert(sizeof(struct class_146640460) == 88, "");
+
+struct class_146640460;
+
+struct class_146640460 *sub_144619d90(void);
+
+#ifdef __cplusplus
+}
+#endif

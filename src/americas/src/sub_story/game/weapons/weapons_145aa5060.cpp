@@ -1,0 +1,43 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/weapons/weapons_145aa5060.h"
+#include "americas/src/sub_story/game/physics/physics_140057650.h"
+#include "americas/src/sub_story/game/frontend/frontend_1403aa8f0.h"
+#include "americas/src/sub_story/game/frontend/frontend_140c884b0.h"
+#include "americas/src/sub_story/game/stats/stats_142205bd0.h"
+#include "americas/src/sub_story/game/frontend/frontend_1422c3530.h"
+#include "americas/src/sub_story/game/system/system_1423ce410.h"
+#include "americas/src/sub_story/game/script/script_142928d30.h"
+#include "americas/src/sub_story/game/streaming/streaming_145cd7ae0.h"
+#include "americas/src/sub_story/game/stats/stats_145ebeb90.h"
+#include "americas/src/sub_story/game/stats/stats_145ebeba0.h"
+
+uint64_t sub_145aa5060(void)
+{
+    struct class_14659e650 *v1;
+
+    v1 = *(ptr_u *)&g_1469488d8;
+    if (v1 == NULL) {
+        v1 = (struct class_14659e650 *)sub_140c884b0(&g_1469488d8, sub_145ebeb90);
+        ((struct class_14659e650 *)(v1))->sub_1403aa8f0(sub_142206f10, sub_142206f40, sub_142928d30);
+        *(uint64_u *)&g_14694885b = sub_145aa50c0();
+    }
+    return (uint64_t)v1;
+}
+
+uint64_t sub_145aa50c0(void)
+{
+    return sub_145aa50d0();
+}
+
+uint64_t sub_145aa50d0(void)
+{
+    struct class_14659e650 *v1;
+
+    v1 = *(ptr_u *)&g_1469487e8;
+    if (v1 == NULL) {
+        v1 = (struct class_14659e650 *)sub_140c884b0(&g_1469487e8, sub_145ebeba0);
+        ((struct class_14659e650 *)(v1))->sub_1403aa8f0(sub_145cd7ae0, sub_1423ce410, sub_1422c3530);
+    }
+    return (uint64_t)v1;
+}

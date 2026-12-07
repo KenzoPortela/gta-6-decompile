@@ -1,0 +1,20 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/scene/scene_1420c6ad0.h"
+#include "americas/src/sub_story/game/camera/camera_140014c20.h"
+#include "americas/src/sub_story/game/physics/physics_1400525e0.h"
+#include "americas/src/sub_story/game/scene/scene_140acba60.h"
+#include "americas/src/sub_story/game/network/network_14121eab0.h"
+#include "americas/src/sub_story/game/audio/audio_1440aa8b0.h"
+
+void sub_1420c6ad0(struct s_1440ab850_0 *a1, uint128_t a2)
+{
+    struct s_1420c6ad0_32 *v1;
+
+    v1 = (struct s_1420c6ad0_32 *)sub_140acc010(a1, 0x10c68c3c);
+    if (v1 != NULL) {
+        v1->f0x8_32 = a2;
+        return;
+    }
+    sub_14121eab0(a1, 0x10c68c3c, a2); return;
+}

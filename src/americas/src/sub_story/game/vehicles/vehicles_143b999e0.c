@@ -1,0 +1,16 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/vehicles/vehicles_143b999e0.h"
+#include "americas/src/sub_story/game/network/network_144d9a260.h"
+#include "americas/src/sub_story/game/network/network_145b070e0.h"
+
+struct s_145b070e0_0 *sub_143b999e0(void)
+{
+    struct s_145b070e0_0 *v1;
+
+    v1 = (struct s_145b070e0_0 *)sub_144d9c160(160, 8);
+    if (v1 != NULL) {
+        sub_145b070e0(v1);
+    }
+    return v1;
+}

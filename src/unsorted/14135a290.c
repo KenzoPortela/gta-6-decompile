@@ -1,8 +1,0 @@
-#include "fd_prelude.h"
-#include "imports.h"
-#include "unsorted/14135a290.h"
-
-int8_t sub_14135a290(uint32_t a1)
-{
-    return a1 == 0x30464252;
-}

@@ -1,0 +1,25 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/network/network_1452c9610.h"
+#include "americas/src/sub_story/game/audio/audio_140008d70.h"
+#include "americas/src/sub_story/game/audio/audio_140013790.h"
+#include "americas/src/sub_story/game/system/system_1400189b0.h"
+#include "americas/src/sub_story/game/peds/peds_1401b3540.h"
+#include "americas/src/sub_story/game/system/system_144faf710.h"
+
+void class_146209118::ctor_15()
+{
+    struct s_1452c9610_32 *v1;
+    uint32_t v2;
+
+    this->vt = (void *)&g_1465e6120;
+    v1 = (struct s_1452c9610_32 *)this->f0x28_64;
+    if (v1 != NULL) {
+        v2 = atomic_add32((uint64_t)&v1->f0x10_32, 0xffffffff);
+        if (v2 == 1) {
+            VCALL(v1, 0)(v1, 1);
+        }
+    }
+    this->vt = (void *)&g_146209118;
+    sub_144faf870(this); return;
+}

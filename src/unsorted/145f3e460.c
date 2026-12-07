@@ -1,9 +1,0 @@
-#include "fd_prelude.h"
-#include "imports.h"
-#include "unsorted/145f3e460.h"
-#include "__w/1/s/Source/Services/Achievements/achievement_service_internal.h"
-
-void sub_145f3e460(uint64_t a1, void *a2)
-{
-    sub_14561e4e0(a2 + 176); return;
-}

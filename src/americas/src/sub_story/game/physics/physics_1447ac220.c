@@ -1,0 +1,13 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/physics/physics_1447ac220.h"
+#include "americas/src/sub_story/game/physics/physics_140037fc0.h"
+
+void sub_1447ac220(uint64_t a1, struct s_1447ac220_1 *a2)
+{
+    if (a2 != NULL) {
+        a2->f0x0_64 = 0;
+        a2->f0x8_16 = 7936;
+    }
+    return;
+}

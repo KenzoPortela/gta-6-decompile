@@ -1,0 +1,10 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/camera/camera_142626be0.h"
+#include "americas/src/sub_story/game/physics/physics_140038430.h"
+#include "americas/src/sub_story/game/system/system_14011f640.h"
+
+uint64_t sub_142626be0(uint16_t a1)
+{
+    return (uint64_t)a1 * 228 + ((int64_t)*(int32_u *)&g_14a210d14 * 91200 + (uint64_t)g_149003428) + 0x52b38;
+}

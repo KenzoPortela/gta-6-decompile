@@ -1,0 +1,10 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/audio/audio_1445345c0.h"
+#include "americas/src/sub_story/game/task/ai_141ac2e00.h"
+#include "americas/src/sub_story/game/renderer/renderer_1452713f0.h"
+
+void sub_1445345c0(void)
+{
+    sub_145271bd0(&g_149e26080, 0xb4d01d40); return;
+}

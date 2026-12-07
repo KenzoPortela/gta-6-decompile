@@ -1,0 +1,58 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/task/ai_144f9e3f0.h"
+#include "americas/src/sub_story/game/network/network_140004ce0.h"
+#include "americas/src/sub_story/game/renderer/renderer_14002eb40.h"
+#include "americas/src/sub_story/game/physics/physics_142110700.h"
+#include "americas/src/sub_story/game/audio/audio_144ea3070.h"
+#include "americas/src/sub_story/game/task/ai_144f9e650.h"
+#include "americas/src/sub_story/game/renderer/renderer_1451cf5c0.h"
+#include "americas/src/sub_story/game/audio/audio_1453a58f0.h"
+
+void class_146679430::vf2(struct s_140004ce0_1 *a2)
+{
+    uint32_t v1;
+    int32_t v2;
+    struct s_144f9e3f0_32 *v3;
+    uint64_t v4, v5, v6, v7, v8;
+
+    v1 = a2->f0x8_32;
+    if (v1 != 0x10005) {
+        v2 = v1;
+    } else {
+        v3 = (struct s_144f9e3f0_32 *)this->f0x8_64;
+        v4 = v3->f0x28_64;
+        ((fn_t)this->f0x30_64)(v4, v3, this->f0x40_32, this->f0x38_64);
+        ((fn_t)this->f0x48_64)(v4, this->f0x8_64, this->f0x58_32, this->f0x50_64);
+        ((fn_t)this->f0x60_64)(v4, this->f0x8_64, this->f0x70_32, this->f0x68_64);
+        ((fn_t)this->f0x78_64)(v4, this->f0x8_64, this->f0x88_32, this->f0x80_64);
+        v2 = a2->f0x8_32;
+    }
+    if (v2 > 851993) {
+        if (v2 != 851994) {
+            if (v2 == 16777216 || v2 == 16777218) {
+                sub_144ea36a0(this); return;
+            }
+            return;
+        }
+    } else if (v2 != 786458) {
+        return;
+    }
+    v5 = this->f0x30_64;
+    if (v5 == (uint64_t)sub_1453a5bc0 || v5 == (uint64_t)sub_144f9e650 || v5 == (uint64_t)sub_1451cf5c0) {
+        ((fn_t)v5)(*(uint64_u *)(*(uint64_u *)a2->f0x0_64 + 40), this->f0x8_64, this->f0x40_32, this->f0x38_64);
+    }
+    v6 = this->f0x48_64;
+    if (v6 == (uint64_t)sub_1453a5bc0 || v6 == (uint64_t)sub_144f9e650 || v6 == (uint64_t)sub_1451cf5c0) {
+        ((fn_t)v6)(*(uint64_u *)(*(uint64_u *)a2->f0x0_64 + 40), this->f0x8_64, this->f0x58_32, this->f0x50_64);
+    }
+    v7 = this->f0x60_64;
+    if (v7 == (uint64_t)sub_1453a5bc0 || v7 == (uint64_t)sub_144f9e650 || v7 == (uint64_t)sub_1451cf5c0) {
+        ((fn_t)v7)(*(uint64_u *)(*(uint64_u *)a2->f0x0_64 + 40), this->f0x8_64, this->f0x70_32, this->f0x68_64);
+    }
+    v8 = this->f0x78_64;
+    if (v8 == (uint64_t)sub_1453a5bc0 || v8 == (uint64_t)sub_144f9e650 || v8 == (uint64_t)sub_1451cf5c0) {
+        ((fn_t)v8)(*(uint64_u *)(*(uint64_u *)a2->f0x0_64 + 40), this->f0x8_64, this->f0x88_32, this->f0x80_64); return;
+    }
+    return;
+}

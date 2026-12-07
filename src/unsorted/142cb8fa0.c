@@ -1,8 +1,0 @@
-#include "fd_prelude.h"
-#include "imports.h"
-#include "unsorted/142cb8fa0.h"
-
-uint64_t class_146353550__vf8(void)
-{
-    return 0xfc734735;
-}

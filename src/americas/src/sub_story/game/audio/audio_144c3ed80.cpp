@@ -1,0 +1,26 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/audio/audio_144c3ed80.h"
+#include "americas/src/sub_story/game/peds/peds_140001000.h"
+#include "americas/src/sub_story/game/peds/peds_140003c30.h"
+#include "americas/src/sub_story/game/network/network_140dcac40.h"
+#include "americas/src/sub_story/game/peds/peds_143ccc720.h"
+#include "americas/src/sub_story/game/audio/audio_144c3ec80.h"
+#include "americas/src/sub_story/game/animation/animation_14503f7e0.h"
+
+void class_146708f10::vf42(uint64_t a2, uint32_t a3)
+{
+    struct s_144c3ed80_32 *v1;
+    struct s_144c3ed80_33 *v2;
+
+    if (a3 == 0) {
+        v1 = (struct s_144c3ed80_32 *)sub_14503fa30((void *)this + 80);
+        if (v1 != NULL) {
+            v2 = (struct s_144c3ed80_33 *)sub_140dcade0(v1->f0x9c_32);
+            if (v2 != NULL) {
+                sub_143ccc720(v2->f0x10_8); return;
+            }
+        }
+    }
+    return;
+}

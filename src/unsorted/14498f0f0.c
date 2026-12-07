@@ -1,9 +1,0 @@
-#include "fd_prelude.h"
-#include "imports.h"
-#include "unsorted/14498f0f0.h"
-
-void sub_14498f0f0(void *a1, uint32_t a2, uint32_t a3)
-{
-    *(uint32_u *)(a1 + ((uint64_t)a2 << 2) + 688) = a3;
-    return;
-}

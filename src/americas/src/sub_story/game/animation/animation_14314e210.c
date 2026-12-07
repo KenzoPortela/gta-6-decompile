@@ -1,0 +1,120 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/animation/animation_14314e210.h"
+#include "americas/src/sub_story/game/streaming/streaming_140006180.h"
+#include "americas/src/sub_story/game/task/ai_140ac4660.h"
+#include "americas/src/sub_story/game/audio/audio_1412bb860.h"
+#include "americas/src/sub_story/game/animation/animation_14314e410.h"
+
+int32_t sub_14314e210(struct s_14314e210_0 *a1, uint32_t a2, void *a3, void *a4)
+{
+    uint64_t v1, v5, v32;
+    uint32_t v2, v3, v6, v8, v10, v17, v18, v20, v22, v23, v26, v28, v29, v30, v31, v34;
+    bool v4, v7, v12, v16;
+    int64_t v9, v11, v13, v14, v15;
+    void *v19, *v24, *v27;
+    uint128_t v21, v25;
+    v256_t v33;
+    uint8_t local_51;
+    uint8_t local_50[16];
+
+    v1 = a1->f0x0_64;
+    local_51 = 0;
+    if (v1 == 0) {
+        *(ptr_u *)&local_50[8] = a3;
+        v2 = *(uint32_u *)&g_14ab7f660;
+        for (;;) {
+            if ((v2 & 0x1ff0000) == 0) {
+                v3 = atomic_cas32((uint64_t)&g_14ab7f660, v2, v2 + 1);
+                v4 = v2 == v3;
+                if (v2 == v3) break;
+                v2 = v4 ? (uint64_t)v2 : (uint64_t)v3;
+            } else {
+                v5 = v2;
+                v6 = atomic_cas32((uint64_t)&g_14ab7f660, v2, v2 + 256);
+                v7 = v2 == v6;
+                if (v2 != v6) {
+                    v2 = v7 ? v5 : (uint64_t)v6;
+                    continue;
+                }
+                v8 = ((uint32_t)*(uint64_u *)&g_14ab7f668 >> 7) & 0xffffff;
+                v9 = *(uint64_u *)&g_14ab7f668;
+                v10 = v8;
+                while (v10 != 0) {
+                    if (v9 < 4294967296) {
+                        pause();
+                        v9 = *(uint64_u *)&g_14ab7f668;
+                    } else {
+                        v11 = atomic_cas64((uint64_t)&g_14ab7f668, (uint64_t)v9, (uint64_t)(v9 + -4294967296));
+                        v12 = v9 == v11;
+                        v13 = v12 ? v9 : v11;
+                        if (v9 == v13) goto L_b17;
+                        v9 = v13;
+                    }
+                    v10 = v10 - 1;
+                }
+                v14 = *(uint64_u *)&g_14ab7f668;
+                do {
+                    *(uint64_u *)local_50 = v14;
+                    for (; v14 <= 4294967295; v14 = *(uint64_u *)local_50) {
+                        if ((uint8_t)sub_140006180(&g_14ab7f668, 1, local_50) != 0) goto L_b17;
+                    }
+                    v15 = atomic_cas64((uint64_t)&g_14ab7f668, (uint64_t)v14, (uint64_t)(v14 + -4294967296));
+                    v16 = v14 == v15;
+                    v14 = v16 ? v14 : v15;
+                } while (*(uint64_u *)local_50 != (uint64_t)v14);
+            L_b17:
+                v2 = v5;
+            }
+        }
+        a3 = *(ptr_u *)&local_50[8];
+        local_51 = 1;
+    }
+    v17 = a1->f0x18_32;
+    if (v17 == 0) {
+        v18 = 0;
+        sub_14314e410(&local_51);
+        return v18;
+    }
+    v19 = (void *)a1->f0x20_64;
+    v20 = v17 - 1;
+    v21 = (uint8_t)a2 & 0x7f;
+    v22 = a2 >> 7;
+    for (;;) {
+        v23 = v22 & v20;
+        v24 = v19 + (uint64_t)v23 * 1552;
+        v25 = *(uint128_t *)v24;
+        v26 = movemask8x16(v_eq8x16(v25, v_shuffle8x16(v21, v21, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
+        if (v26 != 0) {
+            v27 = v24 + 16;
+            v28 = (uint16_t)v26;
+            do {
+                v29 = ctz32(v28);
+                if (*(uint32_u *)(v27 + v29 * 96) != a2) goto continue_14314e390;
+                v30 = (v23 << 4) | v29;
+                if (v30 == -1) {
+                    v18 = 0;
+                    sub_14314e410(&local_51);
+                    return v18;
+                }
+                v31 = v29 & 0xf;
+                v32 = v31 * 96 + ((uint64_t)v19 + (uint64_t)(v30 >> 4) * 1552);
+                v33 = *(v256_u *)(v32 + 32);
+                *(v256_u *)(a3 + 32) = *(v256_u *)(v32 + 64);
+                *(v256_u *)a3 = v33;
+                *(uint8_t *)a4 = *(uint8_t *)(v32 + 97);
+                v18 = ((uint64_t)v31 & 0xffffffffffffff00) | 1;
+                sub_14314e410(&local_51);
+                return v18;
+            continue_14314e390:
+                v34 = (v28 - 1) & v28;
+                v28 = v34;
+            } while (v28 != 0);
+        }
+        if (movemask8x16(v_select8x16(v25, v_neg8x16(v25), v25) & v_ne8x16(v25, 0)) != 0) break;
+        v22 = v23 + 1;
+    }
+    v18 = 0;
+    sub_14314e410(&local_51);
+    return v18;
+}

@@ -1,0 +1,20 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/control/control_1409f52e0.h"
+#include "americas/src/sub_story/game/peds/peds_144da10f0.h"
+#include "americas/src/sub_story/game/peds/peds_144e92640.h"
+
+int8_t sub_1409f52e0(uint32_t a1)
+{
+    uint64_t v1, v3;
+    uint8_t v2;
+
+    v1 = sub_144da10f0(a1);
+    if (v1 == 0) {
+        v2 = 0;
+    } else {
+        v3 = sub_144e92640(v1 + 288, 157);
+        v2 = (uint32_t)v3 != -1;
+    }
+    return v2;
+}

@@ -1,0 +1,14 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/scene/scene_1432eec80.h"
+#include "americas/src/sub_story/game/renderer/renderer_1400b1060.h"
+#include "americas/src/sub_story/game/stats/stats_14026ae90.h"
+
+struct class_146300e48 *class_146300e48::ctor_27()
+{
+    this->f0x8_64 = 0;
+    this->f0x10_8 = 9;
+    this->f0x14_64 = 0xffffffffffffffff;
+    this->vt = (void *)&g_146300e48;
+    return this;
+}

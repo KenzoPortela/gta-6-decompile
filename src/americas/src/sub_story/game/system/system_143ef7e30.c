@@ -1,0 +1,13 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/system/system_143ef7e30.h"
+#include "americas/src/sub_story/game/system/system_141e86b60.h"
+#include "americas/src/sub_story/game/network/network_143dddad0.h"
+
+void sub_143ef7e30(uint64_t a1)
+{
+    if (*(uint64_u *)&g_1498faa70 == a1) {
+        sub_143dde680(&g_1498faa20); return;
+    }
+    return;
+}

@@ -1,0 +1,13 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/streaming/streaming_143eaf9d0.h"
+#include "americas/src/sub_story/game/stats/stats_144fc2180.h"
+
+void sub_143eaf9d0(void *a1, void *a2)
+{
+    uint64_t v1;
+
+    sub_144fc2180(20, a2,   &v1);
+    *(uint32_u *)a1 = v1;
+    return;
+}

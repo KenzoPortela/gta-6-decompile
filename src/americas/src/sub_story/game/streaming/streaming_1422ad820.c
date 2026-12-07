@@ -1,0 +1,14 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/streaming/streaming_1422ad820.h"
+#include "americas/src/sub_story/game/streaming/streaming_1422a69d0.h"
+#include "americas/src/sub_story/game/network/network_144d9a260.h"
+
+struct s_1422aa390_0 *sub_1422ad820(struct s_1422aa390_0 *a1, uint32_t a2)
+{
+    sub_1422aa390(a1);
+    if (a2 != 0) {
+        sub_144d9c130(a1, 184);
+    }
+    return a1;
+}

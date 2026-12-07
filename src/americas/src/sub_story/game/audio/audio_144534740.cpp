@@ -1,0 +1,13 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/audio/audio_144534740.h"
+#include "americas/src/sub_story/game/system/system_14006b940.h"
+#include "americas/src/sub_story/game/network/network_140985c90.h"
+
+struct class_1466297f0 *class_1466297f0::ctor()
+{
+    ((struct class_146629a40 *)((struct class_146629a40 *)this))->ctor();
+    this->vt = (void *)&g_1466297f0;
+    this->f0x33c_32 = 9;
+    return this;
+}

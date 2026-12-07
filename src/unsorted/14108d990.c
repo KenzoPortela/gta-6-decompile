@@ -1,9 +1,0 @@
-#include "fd_prelude.h"
-#include "imports.h"
-#include "unsorted/14108d990.h"
-#include "unsorted/1400bcb20.h"
-
-int32_t sub_14108d990(void)
-{
-    return *(uint32_u *)&g_14a94378c;
-}

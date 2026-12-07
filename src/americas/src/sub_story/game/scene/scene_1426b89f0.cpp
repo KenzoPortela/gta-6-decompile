@@ -1,0 +1,14 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/scene/scene_1426b89f0.h"
+#include "americas/src/sub_story/game/streaming/streaming_141248390.h"
+#include "americas/src/sub_story/game/scene/scene_1426b89c0.h"
+#include "americas/src/sub_story/game/scene/scene_1426b8af0.h"
+
+struct class_14628e070 *class_14628e070::ctor()
+{
+    ((struct class_14628cab0 *)((struct class_14628cab0 *)this))->ctor();
+    this->vt = (void *)&g_14628e070;
+    this->f0x10_32 = 393;
+    return this;
+}

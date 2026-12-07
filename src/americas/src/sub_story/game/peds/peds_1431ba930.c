@@ -1,0 +1,16 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/peds/peds_1431ba930.h"
+#include "americas/src/sub_story/game/physics/physics_1412385b0.h"
+#include "americas/src/sub_story/game/network/network_144d9a260.h"
+
+void *sub_1431ba930(void)
+{
+    void *v1;
+
+    v1 = (void *)sub_144d9c160(24, 4);
+    if (v1 != NULL) {
+        sub_1412385b0(v1);
+    }
+    return v1;
+}

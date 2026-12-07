@@ -1,0 +1,9 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/network/network_14571d710.h"
+#include "americas/src/sub_story/game/network/PRES1.h"
+
+int32_t class_1465b5a30__vf1(void)
+{
+    return *(uint32_u *)&g_149a4390c;
+}

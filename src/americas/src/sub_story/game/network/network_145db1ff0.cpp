@@ -1,0 +1,15 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/network/network_145db1ff0.h"
+#include "americas/src/sub_story/game/peds/peds_14042de80.h"
+#include "americas/src/sub_story/game/network/network_144d9a260.h"
+#include "americas/src/sub_story/game/peds/peds_1456b1fd0.h"
+
+struct class_14654bdc0 *sub_145db1ff0(struct class_14654bdc0 *a1, uint32_t a2)
+{
+    ((struct class_14654bdc0 *)(a1))->dtor();
+    if (a2 != 0) {
+        sub_144d9c130(a1, 128);
+    }
+    return a1;
+}

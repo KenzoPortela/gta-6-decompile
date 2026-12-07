@@ -1,9 +1,0 @@
-#include "fd_prelude.h"
-#include "imports.h"
-#include "unsorted/1403db270.h"
-
-void sub_1403db270(void *a1)
-{
-    *(uint8_t *)a1 = 0;
-    return;
-}

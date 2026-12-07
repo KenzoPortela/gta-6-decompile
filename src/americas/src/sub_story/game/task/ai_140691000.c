@@ -1,0 +1,20 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/task/ai_140691000.h"
+#include "americas/src/sub_story/game/audio/audio_1401774e0.h"
+#include "americas/src/sub_story/game/script/script_14018d860.h"
+#include "americas/src/sub_story/game/network/network_14502f880.h"
+
+int8_t sub_140691000(uint64_t a1, uint32_t a2)
+{
+    uint8_t v1;
+    uint8_t local_38[48];
+
+    *(uint128_t *)local_38 = 0;
+    *(uint32_u *)&local_38[16] = 0;
+    *(uint128_u *)&local_38[24] = 0;
+    *(uint64_u *)&local_38[40] = 0;
+    sub_140178040(local_38, &g_14a020cb0, a1 & 0xfffffffffffffff0, a2);
+    v1 = *(uint8_t *)sub_14502f880(&g_149e48a58, local_38);
+    return v1;
+}

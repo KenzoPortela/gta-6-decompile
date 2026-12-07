@@ -1,0 +1,9 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/peds/peds_14430a320.h"
+
+void *class_1465c9240__vf6(uint64_t a1, void *a2)
+{
+    *(uint32_u *)a2 = 0xa515f7c3;
+    return a2;
+}

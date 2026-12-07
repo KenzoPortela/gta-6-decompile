@@ -1,0 +1,55 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/system/system_145b37e90.h"
+#include "americas/src/sub_story/game/scene/scene_140004380.h"
+#include "americas/src/sub_story/game/physics/physics_140057650.h"
+#include "americas/src/sub_story/game/frontend/frontend_1403aa8f0.h"
+#include "americas/src/sub_story/game/text/text_1404284e0.h"
+#include "americas/src/sub_story/game/stats/stats_1407e13d0.h"
+#include "americas/src/sub_story/game/frontend/frontend_140c884b0.h"
+#include "americas/src/sub_story/game/peds/peds_140e1f9f0.h"
+#include "americas/src/sub_story/game/frontend/initHashValue.h"
+#include "americas/src/sub_story/game/scene/scene_1432e0f90.h"
+#include "americas/src/sub_story/game/scene/scene_1432e1230.h"
+#include "americas/src/sub_story/game/weapons/weapons_1432e12b0.h"
+#include "americas/src/sub_story/game/weapons/weapons_1432e12c0.h"
+#include "americas/src/sub_story/game/weapons/weapons_1432e12f0.h"
+#include "americas/src/sub_story/game/script/script_1457e6b20.h"
+#include "americas/src/sub_story/game/audio/audio_1458dc250.h"
+#include "americas/src/sub_story/game/network/network_145af6700.h"
+
+uint64_t sub_145b37e90(void)
+{
+    struct class_14659e650 *v1;
+
+    v1 = *(ptr_u *)&g_146ae6c38;
+    if (v1 == NULL) {
+        v1 = (struct class_14659e650 *)sub_140c884b0(&g_146ae6c38, sub_1407e13d0);
+        ((struct class_14659e650 *)(v1))->sub_1403aa8f0(sub_1432e0f90, sub_145af6700, sub_1457e6b20);
+        *(uint64_u *)&g_146ae694b = sub_1458dc2f0();
+        *(uint64_u *)&g_146ae69e7 = sub_1458dc2e0();
+        *(uint64_u *)&g_146ae6a83 = sub_1458dc2e0();
+        *(uint64_u *)&g_146ae6b1f = sub_1458dc2e0();
+        *(uint64_u *)&g_146ae6bbb = sub_145b37f30();
+        ((struct class_14659e650 *)(v1))->sub_1404284e0(sub_140e1f9f0());
+    }
+    return (uint64_t)v1;
+}
+
+uint64_t sub_145b37f30(void)
+{
+    return sub_145b37f40();
+}
+
+uint64_t sub_145b37f40(void)
+{
+    struct class_14659e650 *v1;
+
+    v1 = *(ptr_u *)&g_146ae6578;
+    if (v1 == NULL) {
+        v1 = (struct class_14659e650 *)sub_140c884b0(&g_146ae6578, sub_1432e12b0);
+        ((struct class_14659e650 *)(v1))->sub_1403aa8f0(sub_1432e12c0, sub_1432e12f0, sub_140004380);
+        sub_141293be0(&g_146ae6527, 0x9872324c, 240, sub_140004380);
+    }
+    return (uint64_t)v1;
+}

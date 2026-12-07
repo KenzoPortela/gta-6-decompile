@@ -1,0 +1,15 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/task/ai_145e687e0.h"
+#include "americas/src/sub_story/game/network/network_141a93840.h"
+#include "americas/src/sub_story/game/network/network_1445ff1b0.h"
+#include "americas/src/sub_story/game/animation/animation_1458da360.h"
+
+void sub_145e687e0(uint64_t a1, struct class_146650190 *a2)
+{
+    if (a2 != NULL) {
+        ((struct class_146647d20 *)((struct class_146647d20 *)a2))->ctor();
+        a2->vt = (void *)&g_146650190;
+    }
+    return;
+}

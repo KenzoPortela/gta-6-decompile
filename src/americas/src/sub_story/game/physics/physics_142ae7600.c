@@ -1,0 +1,16 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/physics/physics_142ae7600.h"
+#include "americas/src/sub_story/game/physics/physics_140c13930.h"
+#include "americas/src/sub_story/game/network/network_144d9a260.h"
+
+struct s_140c13940_0 *sub_142ae7600(void)
+{
+    struct s_140c13940_0 *v1;
+
+    v1 = (struct s_140c13940_0 *)sub_144d9c160(64, 16);
+    if (v1 != NULL) {
+        sub_140c13940(v1);
+    }
+    return v1;
+}

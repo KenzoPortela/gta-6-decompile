@@ -1,0 +1,11 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/physics/physics_142110290.h"
+#include "americas/src/sub_story/game/audio/audio_144ea3070.h"
+
+uint64_t class_146679be0::vf3(void *a2)
+{
+    sub_144ea3380(*(uint64_u *)a2, 0x1000000);
+    sub_144ea3380(*(uint64_u *)a2, 0x1000002);
+    return sub_144ea3380(*(uint64_u *)a2, this->f0x34_32);
+}

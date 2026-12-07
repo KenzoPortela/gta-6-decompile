@@ -1,0 +1,16 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/streaming/streaming_145ca7470.h"
+#include "americas/src/sub_story/game/scene/scene_14238cfe0.h"
+#include "americas/src/sub_story/game/network/network_144d9a260.h"
+
+struct class_1461cc1b0 *sub_145ca7470(void)
+{
+    struct class_1461cc1b0 *v1;
+
+    v1 = (struct class_1461cc1b0 *)sub_144d9c160(16, 8);
+    if (v1 != NULL) {
+        v1->vt = (void *)&g_1461cc1b0;
+    }
+    return v1;
+}

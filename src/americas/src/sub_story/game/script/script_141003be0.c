@@ -1,0 +1,24 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/script/script_141003be0.h"
+#include "americas/src/sub_story/game/peds/peds_140001000.h"
+#include "americas/src/sub_story/game/audio/audio_14000aa70.h"
+#include "americas/src/sub_story/game/scene/scene_14006d200.h"
+#include "americas/src/sub_story/game/physics/physics_14032f930.h"
+
+struct s_141003be0_16 *sub_141003be0(struct s_141003be0_0 *a1)
+{
+    uint32_t v1;
+    struct s_141003be0_16 *v2;
+    void *v3;
+
+    v1 = a1->f0x9c_32;
+    if (*(uint16_u *)(*(uint64_u *)&g_14abbdff0 + ((uint64_t)((v1 & 0x1ffff) * *(uint32_u *)&g_14abbdfe4 + 10) << 1)) != 0xffff) {
+        v2 = *(ptr_u *)&g_14abbe000;
+        if (v2->f0xa0_64 != 0) {
+            return v2;
+        }
+    }
+    v3 = *(ptr_u *)(*(uint64_u *)&g_14abbdfd8 + 80);
+    return VCALL(v3, 1)(v3, a1, v1, 0);
+}

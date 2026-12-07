@@ -1,0 +1,21 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/3rdparty/scaleform/scaleform_1445839a0.h"
+
+void sub_1445839a0(void *a1, void *a2, uint64_t a3, void *a4)
+{
+    uint64_t v1, v2;
+    uint32_t v3;
+
+    v1 = 0;
+    while (a3 != v1) {
+        v2 = v1 + 1;
+        v3 = *(uint32_u *)(a4 + ((uint64_t)*(uint8_t *)(a2 + v1) << 2) + 8);
+        *(uint8_t *)a1 = v3;
+        *(uint8_t *)(a1 + 1) = (uint8_t)(v3 >> 8);
+        *(uint8_t *)(a1 + 2) = (uint8_t)(v3 >> 16);
+        v1 = v2;
+        a1 = a1 + 3;
+    }
+    return;
+}

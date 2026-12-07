@@ -1,0 +1,12 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/streaming/streaming_142013db0.h"
+#include "americas/src/sub_story/game/camera/camera_1450c9710.h"
+
+int8_t class_1463f17c0::vf5()
+{
+    uint8_t v1;
+
+    v1 = *(uint8_t *)(sub_1450c9710(this->f0x8_8) + 189);
+    return v1;
+}

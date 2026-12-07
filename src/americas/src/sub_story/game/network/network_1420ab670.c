@@ -1,0 +1,18 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/network/network_1420ab670.h"
+#include "americas/src/sub_story/game/network/network_144d9a260.h"
+
+struct s_1420ab670_16 *sub_1420ab670(void)
+{
+    struct s_1420ab670_16 *v1;
+
+    v1 = (struct s_1420ab670_16 *)sub_144d9c160(236, 4);
+    if (v1 != NULL) {
+        v1->f0xc_64 = 0;
+        v1->f0x50_32 = 0;
+        v1->f0x80_32 = 0;
+        v1->f0xc0_32 = 0;
+    }
+    return v1;
+}

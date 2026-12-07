@@ -1,0 +1,15 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/audio/audio_1445381d0.h"
+#include "americas/src/sub_story/game/frontend/frontend_141613b50.h"
+#include "americas/src/sub_story/game/vfx/vfx_14185ba40.h"
+#include "americas/src/sub_story/game/network/network_144d9a260.h"
+
+struct class_14662f410 *class_14662f410::deleting_dtor(uint32_t a2)
+{
+    this->dtor();
+    if (a2 != 0) {
+        sub_144d9c130(this, 0);
+    }
+    return this;
+}

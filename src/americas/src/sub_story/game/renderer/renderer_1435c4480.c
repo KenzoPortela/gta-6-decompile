@@ -1,0 +1,19 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/renderer/renderer_1435c4480.h"
+#include "americas/src/sub_story/game/renderer/renderer_1438a2e80.h"
+
+void sub_1435c4480(uint32_t a1, void *a2)
+{
+    uint64_t v1, v2;
+
+    if (a1 != 0) {
+        v1 = (uint64_t)a1 << 3;
+        v2 = 0;
+        do {
+            sub_1438a3e10(*(uint64_u *)(a2 + v2));
+            v2 = v2 + 8;
+        } while (v1 != v2);
+    }
+    return;
+}

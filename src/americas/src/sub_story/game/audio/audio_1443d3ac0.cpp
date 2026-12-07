@@ -1,0 +1,16 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/audio/audio_1443d3ac0.h"
+#include "americas/src/sub_story/game/audio/audio_140576cc0.h"
+#include "americas/src/sub_story/game/audio/audio_14087ead0.h"
+#include "americas/src/sub_story/game/network/network_144d9a260.h"
+
+struct class_146650370 *class_146650370::deleting_dtor(uint32_t a2)
+{
+    this->vt = (void *)&g_146650370;
+    *(v256_u *)((void *)this + 8) = v256(0, 0, 0, 0);
+    if (a2 != 0) {
+        sub_144d9c130(this, 48);
+    }
+    return this;
+}

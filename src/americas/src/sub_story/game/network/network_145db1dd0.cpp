@@ -1,0 +1,14 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/network/network_145db1dd0.h"
+#include "americas/src/sub_story/game/network/network_1403db4c0.h"
+#include "americas/src/sub_story/game/network/network_141b974f0.h"
+#include "americas/src/sub_story/game/network/network_1457d1ec0.h"
+
+uint64_t class_14654d2c0::vf16(uint32_t a2)
+{
+    if (a2 > 3) {
+        return sub_1457d1ec0(&g_146c32020, 1, 766, 0x316e370b);
+    }
+    return sub_141b974f0((void *)this + (uint64_t)a2 * 184 + 8);
+}

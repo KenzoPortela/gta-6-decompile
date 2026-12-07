@@ -1,0 +1,11 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/physics/physics_1413c1060.h"
+#include "americas/src/sub_story/game/renderer/renderer_140198500.h"
+#include "americas/src/sub_story/game/physics/physics_1413c1090.h"
+
+uint64_t sub_1413c1060(struct s_1413c1060_0 *a1, void *a2)
+{
+    sub_1413c1090((void *)a1 + 232);
+    return ((uint64_t (*)(FD_ANYARGS))sub_140198500)(a1->f0x108_64, a2);
+}

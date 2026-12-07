@@ -1,0 +1,15 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/control/control_1422ed190.h"
+#include "americas/src/sub_story/game/control/control_14100c1d0.h"
+#include "americas/src/sub_story/game/text/text_1422ed540.h"
+#include "americas/src/sub_story/game/network/network_144d9a260.h"
+
+struct class_1461ae430 *class_1461ae430::deleting_dtor(uint32_t a2)
+{
+    this->dtor();
+    if (a2 != 0) {
+        sub_144d9c130(this, 32);
+    }
+    return this;
+}

@@ -1,0 +1,17 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/streaming/streaming_142eb3980.h"
+#include "americas/src/sub_story/game/renderer/renderer_1415d5f10.h"
+#include "americas/src/sub_story/game/network/network_144d9a260.h"
+#include "americas/src/sub_story/game/system/system_145ece8e0.h"
+
+struct s_145ece8e0_0 *sub_142eb3980(void)
+{
+    struct s_145ece8e0_0 *v1;
+
+    v1 = (struct s_145ece8e0_0 *)sub_144d9c160(36, 4);
+    if (v1 != NULL) {
+        sub_145ece8e0(v1);
+    }
+    return v1;
+}

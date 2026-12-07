@@ -1,9 +1,0 @@
-#include "fd_prelude.h"
-#include "imports.h"
-#include "unsorted/1420a2a10.h"
-#include "unsorted/144f4b1d0.h"
-
-int32_t sub_1420a2a10(struct s_1420a2a10_0 *a1)
-{
-    return sub_144f4b1d0(a1->f0x0_64, a1->f0x8_16, a1->f0xa_16);
-}

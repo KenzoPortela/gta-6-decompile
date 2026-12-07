@@ -1,9 +1,0 @@
-#include "fd_prelude.h"
-#include "imports.h"
-#include "unsorted/142222300.h"
-#include "unsorted/1457b4da0.h"
-
-void sub_142222300(uint64_t a1, struct s_1457b5100_0 *a2)
-{
-    sub_1457b5100(a2); return;
-}

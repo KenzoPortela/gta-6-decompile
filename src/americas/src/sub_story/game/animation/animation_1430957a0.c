@@ -1,0 +1,15 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/animation/animation_1430957a0.h"
+#include "americas/src/sub_story/game/network/network_144d9a260.h"
+
+void *sub_1430957a0(void)
+{
+    void *v1;
+
+    v1 = (void *)sub_144d9c160(80, 8);
+    if (v1 != NULL) {
+        *(uint128_u *)(v1 + 64) = 0;
+    }
+    return v1;
+}

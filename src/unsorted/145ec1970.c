@@ -1,8 +1,0 @@
-#include "fd_prelude.h"
-#include "imports.h"
-#include "unsorted/145ec1970.h"
-
-int32_t class_146324450__vf4(void)
-{
-    return 82;
-}

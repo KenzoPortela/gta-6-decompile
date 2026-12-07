@@ -1,0 +1,17 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/renderer/renderer_1456bdb20.h"
+#include "americas/src/sub_story/game/peds/peds_140005a50.h"
+#include "americas/src/sub_story/game/audio/audio_14000aa70.h"
+#include "americas/src/sub_story/game/vfx/vfx_14041aa80.h"
+
+int32_t class_1464729e0::vf3(struct s_140057c80_38 *a2, uint8_t a3, struct s_140005a50_0 *a4)
+{
+    uint32_t v1;
+
+    if ((a3 & 8) == 0) {
+        return 0;
+    }
+    v1 = this->f0x8_32;
+    return sub_14041b5a0(a2->f0x1c_32, v1, a4);
+}

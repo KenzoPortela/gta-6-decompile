@@ -1,0 +1,14 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/scene/scene_1431a8110.h"
+#include "americas/src/sub_story/game/physics/physics_1400525e0.h"
+#include "americas/src/sub_story/game/camera/camera_144d9e2f0.h"
+#include "americas/src/sub_story/game/system/system_144deb740.h"
+
+int8_t sub_1431a8110(struct s_144d9e2f0_0 *a1)
+{
+    uint64_t local_10;
+
+    sub_144debac0(&local_10, sub_144d9e2f0(a1, 0x5a5f842b));
+    return sub_144debd30(local_10);
+}

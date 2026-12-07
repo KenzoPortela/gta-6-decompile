@@ -1,0 +1,24 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/streaming/streaming_14270aac0.h"
+#include "americas/src/sub_story/game/audio/audio_140049600.h"
+#include "americas/src/sub_story/game/physics/physics_14086fec0.h"
+#include "americas/src/sub_story/game/peds/peds_141fa4460.h"
+#include "americas/src/sub_story/game/camera/camera_1453ffbd0.h"
+
+struct class_1462dca20 *class_1462dca20::vf1()
+{
+    struct class_1462dca20 *v1;
+    uint128_t v2;
+
+    v1 = (struct class_1462dca20 *)sub_140871a00();
+    if (v1 != NULL) {
+        ((struct class_146209880 *)((struct class_146209880 *)v1))->ctor();
+        v1->vt = (void *)&g_1462dca20;
+        v2 = *(uint128_u *)((void *)this + 172);
+        *(uint128_u *)((void *)v1 + 160) = *(uint128_u *)((void *)this + 160);
+        *(uint128_u *)((void *)v1 + 172) = v2;
+        v1->f0x10_32 = 515;
+    }
+    return v1;
+}

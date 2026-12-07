@@ -1,0 +1,122 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/physics/physics_1440a0a80.h"
+#include "americas/src/sub_story/game/system/system_1401083f0.h"
+#include "americas/src/sub_story/game/vfx/vfx_140194bd0.h"
+#include "americas/src/sub_story/game/vfx/vfx_1402a7ce0.h"
+#include "americas/src/sub_story/game/vfx/vfx_140825ed0.h"
+#include "americas/src/sub_story/game/vfx/vfx_140984280.h"
+#include "americas/src/sub_story/game/vfx/vfx_1440968d0.h"
+#include "americas/src/sub_story/game/physics/physics_14409bfd0.h"
+#include "americas/src/sub_story/game/physics/physics_1440a0910.h"
+#include "americas/src/sub_story/game/network/network_144d9a260.h"
+
+struct class_1465a32b0 *class_1465a32b0::ctor()
+{
+    ((struct class_1465a28e0 *)((struct class_1465a28e0 *)this))->ctor(24);
+    this->vt = (void *)&g_1465a32b0;
+    this->f0x20_64 = 1;
+    this->f0x18_64 = 0;
+    return this;
+}
+
+struct class_1465a32b0 *class_1465a32b0::vf0()
+{
+    struct class_1465a32b0 *v1;
+    uint32_t v2;
+    uint64_t v3, v4, v6;
+    void *v5;
+
+    v1 = (struct class_1465a32b0 *)sub_144097ee0();
+    if (v1 != NULL) {
+        ((struct class_1465a28e0 *)((struct class_1465a28e0 *)v1))->ctor_2(this);
+        v1->vt = (void *)&g_1465a32b0;
+        v1->f0x20_64 = 1;
+        v1->f0x18_64 = 0;
+        v2 = this->f0x1c_32;
+        if (v2 != 0) {
+            v3 = this->f0x20_64;
+            v4 = (uint64_t)v2 << 2;
+            v5 = (void *)(v3 == 1 ? 0 : v3 + (uint64_t)this + 32);
+            sub_1409858d0((void *)v1 + 24, v2);
+            v6 = v1->f0x20_64;
+            memcpy(v6 == 1 ? 0 : (uint64_t)&v1->f0x20_64 + v6, v5, v4);
+            v1->f0x1c_32 = v2;
+        }
+    }
+    return v1;
+}
+
+int8_t class_1465a32b0::vf1(struct s_14409c0c0_0 *a2)
+{
+    uint8_t v1, v2;
+    uint32_t v3;
+    uint64_t v4, v5, v7;
+    void *v6;
+
+    v1 = this->f0x10_8;
+    v2 = a2->f0x10_8;
+    if (v1 == v2) {
+        *(uint128_u *)((void *)this + 8) = *(uint128_u *)((void *)a2 + 8);
+        if ((void *)a2 != this) {
+            this->f0x1c_32 = 0;
+            v3 = a2->f0x1c_32;
+            if (v3 != 0) {
+                v4 = a2->f0x20_64;
+                v5 = (uint64_t)v3 << 2;
+                v6 = (void *)(v4 == 1 ? 0 : v4 + (uint64_t)a2 + 32);
+                sub_1409858d0((void *)this + 24, v3);
+                v7 = this->f0x20_64;
+                memcpy(v7 == 1 ? 0 : v7 + (uint64_t)this + 32, v6, v5);
+                this->f0x1c_32 = v3;
+            }
+        }
+    }
+    return v1 == v2;
+}
+
+struct class_1465a32b0 *class_1465a32b0::deleting_dtor(uint32_t a2)
+{
+    void *v1, *v8;
+    uint64_t v2, v6;
+    int32_t v3;
+    struct s_1440a0c10_32 *v4, *v5;
+    uint32_t v7;
+
+    v1 = (void *)this + 24;
+    this->vt = (void *)&g_1465a32b0;
+    sub_140194bd0(v1);
+    sub_140985730(v1);
+    if (a2 == 0) {
+        return this;
+    }
+    v2 = *(uint64_u *)&g_149e4ff18;
+    if (((v2 <= (uint64_t)this) & (v2 != 0) & (v2 + 0x1000000 > (uint64_t)this)) == 0) {
+        sub_144d9c130(this);
+    } else {
+        v3 = *(uint32_u *)&g_149e4ff10;
+        if (v3 == 0) {
+            return this;
+        }
+        v4 = *(ptr_u *)&g_149e4ff08;
+        v5 = v4;
+        v6 = ((uint64_t)(uint32_t)v3 << 3) + ((uint64_t)(uint32_t)v3 << 4);
+        do {
+            if (v5->f0x0_64 == (uint64_t)this) {
+                v5->f0x10_8 = 0;
+                break;
+            }
+            v5 = (void *)v5 + 24;
+            v6 = v6 - 24;
+        } while (v6 != 0);
+        if (v3 >= 1) {
+            v7 = v3 - 1;
+            v8 = (void *)v4 + (uint64_t)v7 * 24;
+            if (*(uint64_u *)v8 == (uint64_t)this) {
+                *(uint64_u *)&g_149e4ff20 = *(uint64_u *)&g_149e4ff20 - *(uint64_u *)(v8 + 8);
+                *(uint32_u *)&g_149e4ff10 = v7;
+            }
+        }
+    }
+    return this;
+}

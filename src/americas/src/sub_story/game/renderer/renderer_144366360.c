@@ -1,0 +1,10 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/renderer/renderer_144366360.h"
+#include "americas/src/sub_story/game/network/network_14585df60.h"
+
+void sub_144366360(uint32_t a1)
+{
+    (void)(sub_14585df60(a1) == 0);
+    return;
+}

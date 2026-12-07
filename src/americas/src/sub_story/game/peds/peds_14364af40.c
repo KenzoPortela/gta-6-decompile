@@ -1,0 +1,15 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/peds/peds_14364af40.h"
+
+int8_t class_14647d050__vf1(uint64_t a1, uint32_t a2)
+{
+    uint8_t v1;
+
+    if (a2 == 0xb3b01a2c) {
+        v1 = 1;
+    } else {
+        v1 = (a2 == 0xcf7f956f) | (a2 == 0xa24954f7);
+    }
+    return v1;
+}

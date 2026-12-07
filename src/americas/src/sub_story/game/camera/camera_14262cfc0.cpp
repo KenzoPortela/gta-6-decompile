@@ -1,0 +1,50 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/camera/camera_14262cfc0.h"
+#include "americas/src/sub_story/game/stats/stats_14003abe0.h"
+#include "americas/src/sub_story/game/peds/peds_1408dd3e0.h"
+#include "americas/src/sub_story/game/vehicles/vehicles_14113f620.h"
+#include "americas/src/sub_story/game/stats/stats_1414855c0.h"
+#include "americas/src/sub_story/game/stats/stats_1418b4cd0.h"
+#include "americas/src/sub_story/game/camera/camera_14262ad50.h"
+#include "americas/src/sub_story/game/network/network_1457d1ec0.h"
+
+int8_t class_1462049c0::vf11(struct s_14262b7f0_1 *a2, uint32_t a3)
+{
+    uint64_t v1, v2;
+    uint8_t v3;
+    v256_t v4, v5;
+
+    if (a3 < 144) {
+        sub_1457d1ec0(&g_146cb4b88, 4, 1092, 0x5856e10);
+        __trap("bp");
+    }
+    v1 = a3;
+    v2 = this->vt->vf7(this);
+    if (v2 <= v1) {
+        v3 = 1;
+        if (a2 != NULL) {
+            a2->f0x0_64 = (uint64_t)&g_1465b5ac0;
+            *(uint128_u *)((void *)a2 + 8) = *(uint128_u *)((void *)this + 8);
+            a2->f0x18_64 = this->f0x18_64;
+            a2->f0x0_64 = (uint64_t)&g_146397430;
+            a2->f0x20_64 = this->f0x20_64;
+            a2->f0x0_64 = (uint64_t)&g_1463973c0;
+            *(uint128_t *)((void *)a2 + 48) = *(uint128_t *)((void *)this + 48);
+            a2->f0x0_64 = (uint64_t)&g_146204950;
+            v4 = *(v256_u *)((void *)this + 64);
+            v5 = *(v256_u *)((void *)this + 107);
+            *(v256_u *)((void *)a2 + 96) = *(v256_u *)((void *)this + 96);
+            *(v256_u *)((void *)a2 + 64) = v4;
+            *(v256_u *)((void *)a2 + 107) = v5;
+            a2->f0x0_64 = (uint64_t)&g_1462049c0;
+        }
+    } else {
+        if (this->vt->vf7(this)   > v1) {
+            sub_1457d1ec0(&g_146cb4b88, 4, 1092, 0x5856e10);
+            __trap("bp");
+        }
+        v3 = 0;
+    }
+    return v3;
+}

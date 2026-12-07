@@ -1,0 +1,16 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/weapons/weapons_141f6b560.h"
+#include "americas/src/sub_story/game/network/network_144d9a260.h"
+
+void *sub_141f6b560(void)
+{
+    void *v1;
+
+    v1 = (void *)sub_144d9c160(48, 8);
+    if (v1 != NULL) {
+        *(v256_u *)(v1 + 9) = v256(0, 0, 0, 0);
+        *(v256_u *)v1 = v256(0, 0, 0, 0);
+    }
+    return v1;
+}

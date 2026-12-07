@@ -1,8 +1,0 @@
-#include "fd_prelude.h"
-#include "imports.h"
-#include "unsorted/14501fbb0.h"
-
-int8_t sub_14501fbb0(uint32_t a1, uint32_t a2)
-{
-    return ((a2 & 0x80) | (uint64_t)(a1 & 2)) != 0;
-}

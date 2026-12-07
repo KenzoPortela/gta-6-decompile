@@ -1,9 +1,0 @@
-#include "fd_prelude.h"
-#include "imports.h"
-#include "unsorted/14505b080.h"
-#include "unsorted/140152eb0.h"
-
-void *class_14650f7a0::class_146544090__vf5_off1()
-{
-    return (void *)this + 240;
-}

@@ -1,0 +1,30 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/renderer/renderer_142f08080.h"
+#include "americas/src/sub_story/game/renderer/renderer_142f08050.h"
+#include "americas/src/sub_story/game/network/network_144d9a260.h"
+
+struct class_1463acc20 *class_1463acc20::deleting_dtor(uint32_t a2)
+{
+    uint64_t v1, v2;
+
+    this->vt = (void *)&g_1463acc20;
+    this->f0x2c_32 = 0;
+    v1 = this->f0x30_64;
+    if (v1 != 0) {
+        sub_144d9c130(v1);
+    }
+    this->f0x28_32 = 0;
+    this->f0x30_64 = 0;
+    this->f0x1c_32 = 0;
+    v2 = this->f0x20_64;
+    if (v2 != 0) {
+        sub_144d9c130(v2);
+    }
+    this->f0x18_32 = 0;
+    this->f0x20_64 = 0;
+    if (a2 != 0) {
+        sub_144d9c130(this, 56);
+    }
+    return this;
+}

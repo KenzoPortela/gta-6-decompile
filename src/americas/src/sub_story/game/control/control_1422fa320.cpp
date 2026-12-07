@@ -1,0 +1,16 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/control/control_1422fa320.h"
+#include "americas/src/sub_story/3rdparty/scaleform/scaleform_1411ff9e0.h"
+#include "americas/src/sub_story/game/control/control_1422fa090.h"
+
+void *class_146316660::vf16(void *a2)
+{
+    void *v1;
+
+    v1 = (void *)this + 64;
+    if (v1 == a2) {
+        return sub_1411ff9e0(this->f0x30_64);
+    }
+    return v1;
+}

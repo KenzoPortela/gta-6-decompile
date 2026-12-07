@@ -1,0 +1,26 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/audio/audio_145de2d00.h"
+#include "americas/src/sub_story/game/physics/physics_140057650.h"
+#include "americas/src/sub_story/game/frontend/frontend_1403aa8f0.h"
+#include "americas/src/sub_story/game/text/text_1404284e0.h"
+#include "americas/src/sub_story/game/stats/stats_1407e13d0.h"
+#include "americas/src/sub_story/game/frontend/frontend_140c884b0.h"
+#include "americas/src/sub_story/game/streaming/streaming_14128d4c0.h"
+#include "americas/src/sub_story/game/task/ai_143503300.h"
+#include "americas/src/sub_story/game/physics/physics_14409a0f0.h"
+#include "americas/src/sub_story/game/physics/physics_1440a2040.h"
+#include "americas/src/sub_story/game/physics/physics_1440a21a0.h"
+
+uint64_t sub_145de2d00(void)
+{
+    struct class_14659e650 *v1;
+
+    v1 = *(ptr_u *)&g_146ca9198;
+    if (v1 == NULL) {
+        v1 = (struct class_14659e650 *)sub_140c884b0(&g_146ca9198, sub_1407e13d0);
+        ((struct class_14659e650 *)(v1))->sub_1403aa8f0(sub_1440a2040, sub_1440a21a0, sub_143504000);
+        ((struct class_14659e650 *)(v1))->sub_1404284e0(sub_14128d4c0());
+    }
+    return (uint64_t)v1;
+}

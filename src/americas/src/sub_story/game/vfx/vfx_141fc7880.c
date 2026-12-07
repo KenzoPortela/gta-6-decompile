@@ -1,0 +1,18 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/vfx/vfx_141fc7880.h"
+#include "americas/src/sub_story/game/scene/scene_144db7b80.h"
+
+int32_t sub_141fc7880(uint32_t a1)
+{
+    struct s_141fc7880_32 *v1;
+    uint32_t v2;
+
+    v1 = (struct s_141fc7880_32 *)sub_144db7b80(a1);
+    if (v1 == NULL) {
+        v2 = 0;
+    } else {
+        v2 = *(uint32_u *)(v1->f0x20_64 + 164);
+    }
+    return v2;
+}

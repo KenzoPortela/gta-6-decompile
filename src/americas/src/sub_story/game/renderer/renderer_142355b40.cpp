@@ -1,0 +1,18 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/renderer/renderer_142355b40.h"
+#include "americas/src/sub_story/game/streaming/streaming_14025ec40.h"
+#include "americas/src/sub_story/game/renderer/renderer_145a8fbe0.h"
+
+void sub_142355b40(uint64_t a1, struct class_1461bc490 *a2)
+{
+    void *v1;
+
+    if (a2 != NULL) {
+        *(uint128_u *)((void *)a2 + 8) = 0;
+        a2->vt = (void *)&g_1461bc490;
+        v1 = (void *)a2 + 24;
+        ((struct class_1461b2790 *)((struct class_1461b2790 *)v1))->ctor(); return;
+    }
+    return;
+}

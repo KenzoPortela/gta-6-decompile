@@ -1,0 +1,13 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/renderer/renderer_143cdc540.h"
+#include "americas/src/sub_story/game/renderer/renderer_142b327b0.h"
+
+void sub_143cdc540(uint32_t a1, void *a2)
+{
+    uint128_t local_18;
+
+    local_18 = *(uint128_u *)a2;
+    sub_142b35930(a1, &local_18);
+    return;
+}

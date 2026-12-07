@@ -1,8 +1,0 @@
-#include "fd_prelude.h"
-#include "imports.h"
-#include "unsorted/142aff900.h"
-
-int8_t sub_142aff900(uint8_t a1)
-{
-    return a1 == 8;
-}

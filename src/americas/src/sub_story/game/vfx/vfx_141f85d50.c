@@ -1,0 +1,10 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/vfx/vfx_141f85d50.h"
+#include "americas/src/sub_story/game/streaming/streaming_140c65040.h"
+
+void sub_141f85d50(uint32_t a1)
+{
+    sub_140c65040(a1);
+    return;
+}

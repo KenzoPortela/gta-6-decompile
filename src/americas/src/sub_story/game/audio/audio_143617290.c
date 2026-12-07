@@ -1,0 +1,9 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/audio/audio_143617290.h"
+#include "americas/src/sub_story/game/physics/physics_140057650.h"
+
+struct class_14659e650 *class_146478d60__vf10(void)
+{
+    return *(ptr_u *)&g_146b58b80;
+}

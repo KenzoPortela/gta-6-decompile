@@ -1,8 +1,0 @@
-#include "fd_prelude.h"
-#include "imports.h"
-#include "unsorted/142cb63d0.h"
-
-uint64_t class_1463537f0__vf8(void)
-{
-    return 0x90ec3001;
-}

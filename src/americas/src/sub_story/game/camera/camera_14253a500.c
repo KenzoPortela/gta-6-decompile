@@ -1,0 +1,8 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/camera/camera_14253a500.h"
+
+int8_t sub_14253a500(uint64_t a1, struct s_14253a500_1 *a2)
+{
+    return *(uint8_t *)(*(uint64_u *)(*(uint64_u *)(a2->f0x78_64 + 40) + 16) + 842) >> 7;
+}

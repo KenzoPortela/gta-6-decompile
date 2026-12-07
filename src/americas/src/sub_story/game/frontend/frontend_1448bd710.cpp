@@ -1,0 +1,33 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/frontend/frontend_1448bd710.h"
+#include "americas/src/sub_story/game/physics/physics_1416ac830.h"
+#include "americas/src/sub_story/game/network/network_1419181c0.h"
+#include "americas/src/sub_story/game/network/network_144d9a260.h"
+
+struct class_146692640 *sub_1448bd710(void)
+{
+    struct class_146692640 *v1;
+
+    v1 = (struct class_146692640 *)sub_144d9c160(64, 8);
+    if (v1 != NULL) {
+        ((struct class_146692640 *)(v1))->ctor();
+    }
+    return v1;
+}
+
+void sub_1448bd740(uint64_t a1, struct class_146692640 *a2)
+{
+    if (a2 == NULL) {
+        return;
+    }
+    ((struct class_146692640 *)(a2))->ctor(); return;
+}
+
+struct class_146692640 *class_146692640::ctor()
+{
+    ((struct class_14671b360 *)((struct class_14671b360 *)this))->ctor();
+    this->vt = (void *)&g_146692640;
+    this->f0x38_32 = 0x41700000;
+    return this;
+}

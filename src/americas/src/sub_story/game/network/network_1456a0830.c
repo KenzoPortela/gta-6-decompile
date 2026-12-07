@@ -1,0 +1,287 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/network/network_1456a0830.h"
+#include "americas/src/sub_story/game/physics/physics_140053760.h"
+#include "americas/src/sub_story/game/task/ai_145676980.h"
+#include "americas/src/sub_story/game/network/network_14569efaa.h"
+
+void sub_1456a0830(struct s_1456a0830_0 *a1, struct s_1456a0830_1 *a2, uint64_t a3)
+{
+    uint64_t v1, v2, v3, v4, v5, v8, v9, v10, v11, v12, v15, v16, v17, v18, v20, v22, v23, v24, v25, v27,
+        v29, v30, v31, v32, v34, v36, v37, v38, v39, v41, v43, v45, v46, v47, v48, v49, v50, v51, v54,
+        v55, v56, v57, v58, v61, v62, v63, v64, v66, v68, v69, v70, v71, v73, v75, v76, v77, v78, v80,
+        v82, v83, v84, v85, v87, v89, v91, v92, v93, v94, v95, v96, v97, v100, v101, v102, v103, v104,
+        v107, v108, v109, v110, v112, v114, v115, v116, v117, v119, v121, v122, v123, v124, v126, v128,
+        v129, v130, v131, v133, v135, v137, v138, v139, v140, v141, v142, v143, v146, v147, v148, v149,
+        v150, v153, v154, v155, v156, v158, v160, v161, v162, v163, v165, v167, v168, v169, v170, v172,
+        v174, v175, v176, v177, v179, v181, v183, v184, v185, v186, v187, v188, v189, v192, v193, v194,
+        v195, v196, v199, v200, v201, v202, v204, v206, v207, v208, v209, v211, v213, v214, v215, v216,
+        v218, v220, v221, v222, v223, v225, v227, v229, v230, v231, v232, v233, v234, v235, v238, v239,
+        v240, v241, v242, v245, v246, v247, v248, v250, v252, v253, v254, v255, v257, v259, v260, v261,
+        v262, v264, v266, v267, v268, v269, v271, v273, v275, v276, v277, v278, v279, v281, v282, v284,
+        v285, v287, v288, v290, v291, v292, v293;
+    bool v6, v7, v13, v14, v19, v21, v26, v28, v33, v35, v40, v42, v44, v52, v53, v59, v60, v65, v67,
+        v72, v74, v79, v81, v86, v88, v90, v98, v99, v105, v106, v111, v113, v118, v120, v125, v127, v132,
+        v134, v136, v144, v145, v151, v152, v157, v159, v164, v166, v171, v173, v178, v180, v182, v190,
+        v191, v197, v198, v203, v205, v210, v212, v217, v219, v224, v226, v228, v236, v237, v243, v244,
+        v249, v251, v256, v258, v263, v265, v270, v272, v274, v280, v283, v286, v289;
+
+    v1 = a1->f0x0_64;
+    v2 = v1 * a3;
+    v3 = a2->f0x0_64;
+    v4 = mulhi_u64(v2, v3);
+    v5 = a1->f0x8_64;
+    __unknown("unlifted adcx",   v2 * v3,   v1,   0,   &v6);
+    __unknown("unlifted adox",   v4,   v5,   0,   &v7,   &v8);
+    v9 = a2->f0x8_64;
+    v10 = mulhi_u64(v2, v9);
+    v11 = a1->f0x10_64;
+    __unknown("unlifted adcx",   v2 * v9,   v8,   v6,   &v12,   &v13);
+    __unknown("unlifted adox",   v10,   v11,   v7,   &v14,   &v15);
+    v16 = a2->f0x10_64;
+    v17 = mulhi_u64(v2, v16);
+    v18 = a1->f0x18_64;
+    __unknown("unlifted adcx",   v2 * v16,   v15,   v13,   &v19,   &v20);
+    __unknown("unlifted adox",   v17,   v18,   v14,   &v21,   &v22);
+    a1->f0x10_64 = v20;
+    v23 = a2->f0x18_64;
+    v24 = mulhi_u64(v2, v23);
+    v25 = a1->f0x20_64;
+    __unknown("unlifted adcx",   v2 * v23,   v22,   v19,   &v26,   &v27);
+    __unknown("unlifted adox",   v24,   v25,   v21,   &v28,   &v29);
+    a1->f0x18_64 = v27;
+    v30 = a2->f0x20_64;
+    v31 = mulhi_u64(v2, v30);
+    v32 = a1->f0x28_64;
+    __unknown("unlifted adcx",   v2 * v30,   v29,   v26,   &v33,   &v34);
+    __unknown("unlifted adox",   v31,   v32,   v28,   &v35,   &v36);
+    a1->f0x20_64 = v34;
+    v37 = a2->f0x28_64;
+    v38 = mulhi_u64(v2, v37);
+    v39 = a1->f0x30_64;
+    __unknown("unlifted adcx",   v2 * v37,   v36,   v33,   &v40,   &v41);
+    __unknown("unlifted adox",   v38,   v39,   v35,   &v42,   &v43);
+    a1->f0x28_64 = v41;
+    __unknown("unlifted adcx",   v43,   0,   v40,   &v44,   &v45);
+    a1->f0x30_64 = v45;
+    __unknown("unlifted adox",   0,   0,   v42,   &v46);
+    __unknown("unlifted adcx",   0,   v46,   v44,   &v47);
+    v48 = v12 * a3;
+    v49 = a2->f0x0_64;
+    v50 = mulhi_u64(v48, v49);
+    v51 = a1->f0x10_64;
+    __unknown("unlifted adcx",   v48 * v49,   v12,   0,   &v52);
+    __unknown("unlifted adox",   v50,   v51,   0,   &v53,   &v54);
+    v55 = a2->f0x8_64;
+    v56 = mulhi_u64(v48, v55);
+    v57 = a1->f0x18_64;
+    __unknown("unlifted adcx",   v48 * v55,   v54,   v52,   &v58,   &v59);
+    __unknown("unlifted adox",   v56,   v57,   v53,   &v60,   &v61);
+    v62 = a2->f0x10_64;
+    v63 = mulhi_u64(v48, v62);
+    v64 = a1->f0x20_64;
+    __unknown("unlifted adcx",   v48 * v62,   v61,   v59,   &v65,   &v66);
+    __unknown("unlifted adox",   v63,   v64,   v60,   &v67,   &v68);
+    a1->f0x18_64 = v66;
+    v69 = a2->f0x18_64;
+    v70 = mulhi_u64(v48, v69);
+    v71 = a1->f0x28_64;
+    __unknown("unlifted adcx",   v48 * v69,   v68,   v65,   &v72,   &v73);
+    __unknown("unlifted adox",   v70,   v71,   v67,   &v74,   &v75);
+    a1->f0x20_64 = v73;
+    v76 = a2->f0x20_64;
+    v77 = mulhi_u64(v48, v76);
+    v78 = a1->f0x30_64;
+    __unknown("unlifted adcx",   v48 * v76,   v75,   v72,   &v79,   &v80);
+    __unknown("unlifted adox",   v77,   v78,   v74,   &v81,   &v82);
+    a1->f0x28_64 = v80;
+    v83 = a2->f0x28_64;
+    v84 = mulhi_u64(v48, v83);
+    v85 = a1->f0x38_64;
+    __unknown("unlifted adcx",   v48 * v83,   v82,   v79,   &v86,   &v87);
+    __unknown("unlifted adox",   v84,   v85,   v81,   &v88,   &v89);
+    a1->f0x30_64 = v87;
+    __unknown("unlifted adcx",   v89,   v47,   v86,   &v90,   &v91);
+    a1->f0x38_64 = v91;
+    __unknown("unlifted adox",   0,   0,   v88,   &v92);
+    __unknown("unlifted adcx",   0,   v92,   v90,   &v93);
+    v94 = v58 * a3;
+    v95 = a2->f0x0_64;
+    v96 = mulhi_u64(v94, v95);
+    v97 = a1->f0x18_64;
+    __unknown("unlifted adcx",   v94 * v95,   v58,   0,   &v98);
+    __unknown("unlifted adox",   v96,   v97,   0,   &v99,   &v100);
+    v101 = a2->f0x8_64;
+    v102 = mulhi_u64(v94, v101);
+    v103 = a1->f0x20_64;
+    __unknown("unlifted adcx",   v94 * v101,   v100,   v98,   &v104,   &v105);
+    __unknown("unlifted adox",   v102,   v103,   v99,   &v106,   &v107);
+    v108 = a2->f0x10_64;
+    v109 = mulhi_u64(v94, v108);
+    v110 = a1->f0x28_64;
+    __unknown("unlifted adcx",   v94 * v108,   v107,   v105,   &v111,   &v112);
+    __unknown("unlifted adox",   v109,   v110,   v106,   &v113,   &v114);
+    a1->f0x20_64 = v112;
+    v115 = a2->f0x18_64;
+    v116 = mulhi_u64(v94, v115);
+    v117 = a1->f0x30_64;
+    __unknown("unlifted adcx",   v94 * v115,   v114,   v111,   &v118,   &v119);
+    __unknown("unlifted adox",   v116,   v117,   v113,   &v120,   &v121);
+    a1->f0x28_64 = v119;
+    v122 = a2->f0x20_64;
+    v123 = mulhi_u64(v94, v122);
+    v124 = a1->f0x38_64;
+    __unknown("unlifted adcx",   v94 * v122,   v121,   v118,   &v125,   &v126);
+    __unknown("unlifted adox",   v123,   v124,   v120,   &v127,   &v128);
+    a1->f0x30_64 = v126;
+    v129 = a2->f0x28_64;
+    v130 = mulhi_u64(v94, v129);
+    v131 = a1->f0x40_64;
+    __unknown("unlifted adcx",   v94 * v129,   v128,   v125,   &v132,   &v133);
+    __unknown("unlifted adox",   v130,   v131,   v127,   &v134,   &v135);
+    a1->f0x38_64 = v133;
+    __unknown("unlifted adcx",   v135,   v93,   v132,   &v136,   &v137);
+    a1->f0x40_64 = v137;
+    __unknown("unlifted adox",   0,   0,   v134,   &v138);
+    __unknown("unlifted adcx",   0,   v138,   v136,   &v139);
+    v140 = v104 * a3;
+    v141 = a2->f0x0_64;
+    v142 = mulhi_u64(v140, v141);
+    v143 = a1->f0x20_64;
+    __unknown("unlifted adcx",   v140 * v141,   v104,   0,   &v144);
+    __unknown("unlifted adox",   v142,   v143,   0,   &v145,   &v146);
+    v147 = a2->f0x8_64;
+    v148 = mulhi_u64(v140, v147);
+    v149 = a1->f0x28_64;
+    __unknown("unlifted adcx",   v140 * v147,   v146,   v144,   &v150,   &v151);
+    __unknown("unlifted adox",   v148,   v149,   v145,   &v152,   &v153);
+    v154 = a2->f0x10_64;
+    v155 = mulhi_u64(v140, v154);
+    v156 = a1->f0x30_64;
+    __unknown("unlifted adcx",   v140 * v154,   v153,   v151,   &v157,   &v158);
+    __unknown("unlifted adox",   v155,   v156,   v152,   &v159,   &v160);
+    a1->f0x28_64 = v158;
+    v161 = a2->f0x18_64;
+    v162 = mulhi_u64(v140, v161);
+    v163 = a1->f0x38_64;
+    __unknown("unlifted adcx",   v140 * v161,   v160,   v157,   &v164,   &v165);
+    __unknown("unlifted adox",   v162,   v163,   v159,   &v166,   &v167);
+    a1->f0x30_64 = v165;
+    v168 = a2->f0x20_64;
+    v169 = mulhi_u64(v140, v168);
+    v170 = a1->f0x40_64;
+    __unknown("unlifted adcx",   v140 * v168,   v167,   v164,   &v171,   &v172);
+    __unknown("unlifted adox",   v169,   v170,   v166,   &v173,   &v174);
+    a1->f0x38_64 = v172;
+    v175 = a2->f0x28_64;
+    v176 = mulhi_u64(v140, v175);
+    v177 = a1->f0x48_64;
+    __unknown("unlifted adcx",   v140 * v175,   v174,   v171,   &v178,   &v179);
+    __unknown("unlifted adox",   v176,   v177,   v173,   &v180,   &v181);
+    a1->f0x40_64 = v179;
+    __unknown("unlifted adcx",   v181,   v139,   v178,   &v182,   &v183);
+    a1->f0x48_64 = v183;
+    __unknown("unlifted adox",   0,   0,   v180,   &v184);
+    __unknown("unlifted adcx",   0,   v184,   v182,   &v185);
+    v186 = v150 * a3;
+    v187 = a2->f0x0_64;
+    v188 = mulhi_u64(v186, v187);
+    v189 = a1->f0x28_64;
+    __unknown("unlifted adcx",   v186 * v187,   v150,   0,   &v190);
+    __unknown("unlifted adox",   v188,   v189,   0,   &v191,   &v192);
+    v193 = a2->f0x8_64;
+    v194 = mulhi_u64(v186, v193);
+    v195 = a1->f0x30_64;
+    __unknown("unlifted adcx",   v186 * v193,   v192,   v190,   &v196,   &v197);
+    __unknown("unlifted adox",   v194,   v195,   v191,   &v198,   &v199);
+    v200 = a2->f0x10_64;
+    v201 = mulhi_u64(v186, v200);
+    v202 = a1->f0x38_64;
+    __unknown("unlifted adcx",   v186 * v200,   v199,   v197,   &v203,   &v204);
+    __unknown("unlifted adox",   v201,   v202,   v198,   &v205,   &v206);
+    a1->f0x30_64 = v204;
+    v207 = a2->f0x18_64;
+    v208 = mulhi_u64(v186, v207);
+    v209 = a1->f0x40_64;
+    __unknown("unlifted adcx",   v186 * v207,   v206,   v203,   &v210,   &v211);
+    __unknown("unlifted adox",   v208,   v209,   v205,   &v212,   &v213);
+    a1->f0x38_64 = v211;
+    v214 = a2->f0x20_64;
+    v215 = mulhi_u64(v186, v214);
+    v216 = a1->f0x48_64;
+    __unknown("unlifted adcx",   v186 * v214,   v213,   v210,   &v217,   &v218);
+    __unknown("unlifted adox",   v215,   v216,   v212,   &v219,   &v220);
+    a1->f0x40_64 = v218;
+    v221 = a2->f0x28_64;
+    v222 = mulhi_u64(v186, v221);
+    v223 = a1->f0x50_64;
+    __unknown("unlifted adcx",   v186 * v221,   v220,   v217,   &v224,   &v225);
+    __unknown("unlifted adox",   v222,   v223,   v219,   &v226,   &v227);
+    a1->f0x48_64 = v225;
+    __unknown("unlifted adcx",   v227,   v185,   v224,   &v228,   &v229);
+    a1->f0x50_64 = v229;
+    __unknown("unlifted adox",   0,   0,   v226,   &v230);
+    __unknown("unlifted adcx",   0,   v230,   v228,   &v231);
+    v232 = v196 * a3;
+    v233 = a2->f0x0_64;
+    v234 = mulhi_u64(v232, v233);
+    v235 = a1->f0x30_64;
+    __unknown("unlifted adcx",   v232 * v233,   v196,   0,   &v236);
+    __unknown("unlifted adox",   v234,   v235,   0,   &v237,   &v238);
+    v239 = a2->f0x8_64;
+    v240 = mulhi_u64(v232, v239);
+    v241 = a1->f0x38_64;
+    __unknown("unlifted adcx",   v232 * v239,   v238,   v236,   &v242,   &v243);
+    __unknown("unlifted adox",   v240,   v241,   v237,   &v244,   &v245);
+    v246 = a2->f0x10_64;
+    v247 = mulhi_u64(v232, v246);
+    v248 = a1->f0x40_64;
+    __unknown("unlifted adcx",   v232 * v246,   v245,   v243,   &v249,   &v250);
+    __unknown("unlifted adox",   v247,   v248,   v244,   &v251,   &v252);
+    a1->f0x38_64 = v250;
+    v253 = a2->f0x18_64;
+    v254 = mulhi_u64(v232, v253);
+    v255 = a1->f0x48_64;
+    __unknown("unlifted adcx",   v232 * v253,   v252,   v249,   &v256,   &v257);
+    __unknown("unlifted adox",   v254,   v255,   v251,   &v258,   &v259);
+    a1->f0x40_64 = v257;
+    v260 = a2->f0x20_64;
+    v261 = mulhi_u64(v232, v260);
+    v262 = a1->f0x50_64;
+    __unknown("unlifted adcx",   v232 * v260,   v259,   v256,   &v263,   &v264);
+    __unknown("unlifted adox",   v261,   v262,   v258,   &v265,   &v266);
+    a1->f0x48_64 = v264;
+    v267 = a2->f0x28_64;
+    v268 = mulhi_u64(v232, v267);
+    v269 = a1->f0x58_64;
+    __unknown("unlifted adcx",   v232 * v267,   v266,   v263,   &v270,   &v271);
+    __unknown("unlifted adox",   v268,   v269,   v265,   &v272,   &v273);
+    a1->f0x50_64 = v271;
+    __unknown("unlifted adcx",   v273,   v231,   v270,   &v274,   &v275);
+    a1->f0x58_64 = v275;
+    __unknown("unlifted adox",   0,   0,   v272,   &v276);
+    __unknown("unlifted adcx",   0,   v276,   v274,   &v277);
+    v278 = -v277;
+    v279 = pext(a2->f0x0_64, v278);
+    v280 = v242 < v279;
+    v281 = a1->f0x38_64;
+    v282 = pext(a2->f0x8_64, v278);
+    a1->f0x0_64 = v242 - v279;
+    v283 = sbb_borrow_u64(v281, v282, v280);
+    v284 = a1->f0x40_64;
+    v285 = pext(a2->f0x10_64, v278);
+    a1->f0x8_64 = v281 - v282 - v280;
+    v286 = sbb_borrow_u64(v284, v285, v283);
+    v287 = a1->f0x48_64;
+    v288 = pext(a2->f0x18_64, v278);
+    a1->f0x10_64 = v284 - v285 - v283;
+    v289 = sbb_borrow_u64(v287, v288, v286);
+    v290 = a1->f0x50_64;
+    v291 = pext(a2->f0x20_64, v278);
+    a1->f0x18_64 = v287 - v288 - v286;
+    v292 = a1->f0x58_64;
+    v293 = pext(a2->f0x28_64, v278);
+    a1->f0x20_64 = v290 - v291 - v289;
+    a1->f0x28_64 = v292 - v293 - sbb_borrow_u64(v290, v291, v289);
+    return;
+}

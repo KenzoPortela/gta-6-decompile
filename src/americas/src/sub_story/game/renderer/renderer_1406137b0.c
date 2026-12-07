@@ -1,0 +1,9 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/renderer/renderer_1406137b0.h"
+#include "americas/src/sub_story/game/network/WakeAllConditionVariable.h"
+
+uint64_t sub_1406137b0(uint64_t a1, void *a2, void *a3)
+{
+    return sub_1455db9c0(a2, a3);
+}

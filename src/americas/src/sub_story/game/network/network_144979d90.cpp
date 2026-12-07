@@ -1,0 +1,26 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/network/network_144979d90.h"
+#include "americas/src/sub_story/game/system/system_14001ae10.h"
+#include "americas/src/sub_story/game/renderer/renderer_14001bd40.h"
+#include "americas/src/sub_story/game/camera/camera_14001be40.h"
+#include "americas/src/sub_story/game/network/network_140552280.h"
+#include "americas/src/sub_story/game/renderer/renderer_145010070.h"
+#include "americas/src/sub_story/game/renderer/renderer_1450141d0.h"
+
+struct s_14001b020_1 *class_14669adb0::vf22(struct s_14001b020_1 *a2)
+{
+    struct s_144979d90_33 *v1;
+    uint32_t v2;
+    uint64_t v3;
+    uint8_t local_38[16];
+
+    ((struct class_146698b00 *)((struct class_146698b00 *)local_38))->ctor_2(this->f0x8_64, this->f0x28_8, this->f0x2c_32);
+    *(ptr_u *)local_38 = (void *)&g_14669fee0;
+    v1 = *(ptr_u *)(*(uint64_u *)&local_38[8] + 0x3b30);
+    v2 = *(uint32_u *)(g_14669fed0 + ((int64_t)(int32_t)sub_1450141d0(local_38) << 2));
+    v3 = sub_14001bd40(*(uint64_u *)(v1->f0x10_64 + 128), v2);
+    a2->f0x0_64 = *(uint64_u *)&local_38[8];
+    a2->f0x8_32 = v3;
+    return a2;
+}

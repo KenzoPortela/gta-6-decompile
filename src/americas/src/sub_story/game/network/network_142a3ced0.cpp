@@ -1,0 +1,17 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/network/network_142a3ced0.h"
+#include "americas/src/sub_story/game/scene/scene_14052fa30.h"
+#include "americas/src/sub_story/game/network/network_142a270a0.h"
+#include "americas/src/sub_story/game/frontend/frontend_142a3d190.h"
+
+void *class_146312440::vf90()
+{
+    void *v1;
+
+    v1 = (void *)sub_142a3d1e0(this->f0x16c_32, this->f0x170_64);
+    if (v1 == NULL) {
+        return v1;
+    }
+    return sub_142a294d0(v1);
+}

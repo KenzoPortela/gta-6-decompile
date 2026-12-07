@@ -1,0 +1,24 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/control/control_14233e630.h"
+#include "americas/src/sub_story/game/frontend/frontend_14105b8c0.h"
+#include "americas/src/sub_story/game/scene/scene_1411cf130.h"
+#include "americas/src/sub_story/game/streaming/streaming_14148f720.h"
+#include "americas/src/sub_story/game/network/network_141b6d2c0.h"
+#include "americas/src/sub_story/game/network/network_144d9a260.h"
+#include "americas/src/sub_story/game/control/control_144fb0750.h"
+
+struct class_1461a9ca0 *sub_14233e630(struct s_14233e630_0 *a1, uint32_t a2)
+{
+    struct class_1461a9ca0 *v1;
+
+    v1 = (void *)a1 - 40;
+    a1->f0x18_64 = (uint64_t)&g_146316cb0;
+    a1->f0x108_64 = (uint64_t)&g_146317150;
+    sub_144fb0750(a1->f0x118_64);
+    ((struct class_1461a9ca0 *)(v1))->dtor();
+    if (a2 != 0) {
+        sub_144d9c130(v1, 120);
+    }
+    return v1;
+}

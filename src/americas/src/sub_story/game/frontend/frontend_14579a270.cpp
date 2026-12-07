@@ -1,0 +1,26 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/frontend/frontend_14579a270.h"
+#include "americas/src/sub_story/game/streaming/streaming_142c1f040.h"
+#include "americas/src/sub_story/game/network/network_144d9a260.h"
+
+struct class_14634a4e8 *class_14634a4e8::deleting_dtor(uint32_t a2)
+{
+    this->dtor();
+    if (a2 != 0) {
+        sub_144d9c130(this, 32);
+    }
+    return this;
+}
+
+void class_14634a4e8::dtor()
+{
+    void *v1;
+
+    this->vt = (void *)&g_14634a4e8;
+    v1 = (void *)this->f0x18_64;
+    if (v1 != NULL) {
+        VCALL(v1, 0)(v1, 1); return;
+    }
+    return;
+}

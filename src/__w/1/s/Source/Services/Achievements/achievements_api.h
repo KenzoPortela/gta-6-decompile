@@ -4,8 +4,8 @@ extern "C" {
 #endif
 #include "fd_prelude.h"
 #include "__w/1/s/Source/Services/RealTimeActivityManager/real_time_activity_manager.h"
-#include "unsorted/14042de80.h"
-#include "unsorted/141897770.h"
+#include "americas/src/sub_story/game/peds/peds_14042de80.h"
+#include "americas/src/sub_story/game/network/network_141897770.h"
 #define s_1455ebbf0_0 s_1401856d0_33
 #define s_143db9950_0 s_140bc5c60_1
 #define s_143db9e20_32 s_140150ff0_33

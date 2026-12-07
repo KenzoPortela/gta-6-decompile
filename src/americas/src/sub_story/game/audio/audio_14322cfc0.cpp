@@ -1,0 +1,15 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/audio/audio_14322cfc0.h"
+#include "americas/src/sub_story/game/weapons/weapons_14006f6c0.h"
+#include "americas/src/sub_story/game/scene/scene_1407391f0.h"
+#include "americas/src/sub_story/game/network/network_144d9a260.h"
+
+struct class_1465adf70 *sub_14322cfc0(struct class_1465adf70 *a1, uint32_t a2)
+{
+    ((struct class_1465adf70 *)(a1))->dtor();
+    if (a2 != 0) {
+        sub_144d9c130(a1, 56);
+    }
+    return a1;
+}

@@ -1,0 +1,16 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/peds/peds_144aa6890.h"
+#include "americas/src/sub_story/game/task/ai_140080df0.h"
+#include "americas/src/sub_story/game/peds/peds_1450e0d10.h"
+
+int32_t sub_144aa6890(uint32_t a1)
+{
+    void *v1;
+
+    v1 = (void *)sub_140081790(a1);
+    if (v1 == NULL) {
+        return 0;
+    }
+    return sub_1450e1330(v1, 230);
+}

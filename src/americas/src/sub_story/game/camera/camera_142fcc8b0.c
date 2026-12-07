@@ -1,0 +1,16 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/camera/camera_142fcc8b0.h"
+#include "americas/src/sub_story/game/weapons/weapons_141d25600.h"
+#include "americas/src/sub_story/game/network/network_144d9a260.h"
+
+void *sub_142fcc8b0(void)
+{
+    void *v1;
+
+    v1 = (void *)sub_144d9c160(8, 4);
+    if (v1 != NULL) {
+        sub_141d25600(v1);
+    }
+    return v1;
+}

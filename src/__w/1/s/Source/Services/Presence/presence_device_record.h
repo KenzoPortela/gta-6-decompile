@@ -3,7 +3,7 @@
 extern "C" {
 #endif
 #include "fd_prelude.h"
-#include "unsorted/14042de80.h"
+#include "americas/src/sub_story/game/peds/peds_14042de80.h"
 #define s_145a06080_32 s_14052fd10_1
 #define s_145a06590_32 s_14052fd40_0
 #define s_145a06080_0 s_142a73330_0

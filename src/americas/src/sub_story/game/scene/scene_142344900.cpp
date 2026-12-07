@@ -1,0 +1,25 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/scene/scene_142344900.h"
+#include "americas/src/sub_story/game/audio/audio_140669c40.h"
+#include "americas/src/sub_story/3rdparty/scaleform/scaleform_141033690.h"
+#include "americas/src/sub_story/game/system/system_1416f6fd0.h"
+#include "americas/src/sub_story/game/system/system_1416f7080.h"
+#include "americas/src/sub_story/game/scene/scene_142344250.h"
+
+void sub_142344900(uint64_t a1, struct class_1461bb650 *a2)
+{
+    if (a2 != NULL) {
+        ((struct class_1461b4dc0 *)((struct class_1461b4dc0 *)a2))->ctor();
+        a2->vt = (void *)&g_1461bb650;
+        a2->f0x8_64 = (uint64_t)&g_1461bb6f0;
+        a2->f0x10_64 = (uint64_t)&g_1461bb700;
+        a2->f0x18_64 = (uint64_t)&g_1461bb710;
+        a2->f0x20_64 = (uint64_t)&g_1461bb720;
+        a2->f0x28_64 = (uint64_t)&g_1461bb730;
+        a2->f0x50_32 = 0;
+        a2->f0x58_64 = 0;
+        a2->f0x48_64 = (uint64_t)&g_146317120;
+    }
+    return;
+}

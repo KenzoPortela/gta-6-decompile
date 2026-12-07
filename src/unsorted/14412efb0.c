@@ -1,8 +1,0 @@
-#include "fd_prelude.h"
-#include "imports.h"
-#include "unsorted/14412efb0.h"
-
-uint64_t class_1465aac30__vf8(void)
-{
-    return 0x80afca52;
-}

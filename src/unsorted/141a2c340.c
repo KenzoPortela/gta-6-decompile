@@ -1,8 +1,0 @@
-#include "fd_prelude.h"
-#include "imports.h"
-#include "unsorted/141a2c340.h"
-
-void *sub_141a2c340(uint64_t a1)
-{
-    return (void *)(a1 == 0 ? a1 : a1 - 48);
-}

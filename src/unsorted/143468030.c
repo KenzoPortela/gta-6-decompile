@@ -1,8 +1,0 @@
-#include "fd_prelude.h"
-#include "imports.h"
-#include "unsorted/143468030.h"
-
-int8_t sub_143468030(float a1)
-{
-    return a1 > (float)(int64_t)(uint64_t)*(uint32_u *)&g_14a951198 * 0.001f;
-}

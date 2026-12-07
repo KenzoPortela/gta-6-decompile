@@ -1,0 +1,13 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/vehicles/vehicles_145ae0b30.h"
+#include "americas/src/sub_story/game/renderer/renderer_140180b50.h"
+
+void sub_145ae0b30(struct s_145ae0b30_0 *a1, uint16_t a2, uint8_t a3)
+{
+    uint64_t v1;
+
+    v1 = a1->f0x116_16;
+    *(uint8_t *)(a1->f0xd8_64 + (a2 + (uint32_t)(v1 * 9 + v1 * 36) - a1->f0x114_16)) = a3;
+    return;
+}

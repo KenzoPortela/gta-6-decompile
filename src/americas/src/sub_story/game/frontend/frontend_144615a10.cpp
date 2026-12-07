@@ -1,0 +1,18 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/frontend/frontend_144615a10.h"
+#include "americas/src/sub_story/game/frontend/frontend_144615470.h"
+#include "americas/src/sub_story/game/network/network_144d9a260.h"
+#include "americas/src/sub_story/game/text/text_14582ac50.h"
+
+struct class_1466482d8 *sub_144615a10(void)
+{
+    struct class_1466482d8 *v1;
+
+    v1 = (struct class_1466482d8 *)sub_144d9c160(80, 8);
+    if (v1 != NULL) {
+        ((struct class_146641dc8 *)((struct class_146641dc8 *)v1))->ctor();
+        v1->vt = (void *)&g_1466482d8;
+    }
+    return v1;
+}

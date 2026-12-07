@@ -1,0 +1,13 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/control/control_144d89800.h"
+#include "americas/src/sub_story/game/peds/peds_140003c30.h"
+#include "americas/src/sub_story/game/audio/audio_141559690.h"
+
+int8_t sub_144d89800(struct s_144d89800_0 *a1)
+{
+    if (a1 == NULL) {
+        return 0;
+    }
+    return (a1->f0x10_8 & 8) >> 3;
+}

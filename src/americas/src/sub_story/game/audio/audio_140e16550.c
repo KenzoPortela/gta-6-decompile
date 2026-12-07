@@ -1,0 +1,14 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/audio/audio_140e16550.h"
+#include "americas/src/sub_story/game/physics/physics_140057650.h"
+#include "americas/src/sub_story/game/text/text_14042ab30.h"
+#include "americas/src/sub_story/game/peds/peds_144d9f880.h"
+
+int8_t sub_140e16550(void *a1)
+{
+    struct s_144d9f880_0 *v1;
+
+    v1 = (struct s_144d9f880_0 *)VCALL(a1, 2)(a1);
+    return sub_144d9f880(v1, *(uint64_u *)&g_146dd6420);
+}

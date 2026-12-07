@@ -1,0 +1,42 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/vfx/vfx_142707540.h"
+#include "americas/src/sub_story/game/peds/peds_140001000.h"
+#include "americas/src/sub_story/game/camera/camera_1401175d0.h"
+#include "americas/src/sub_story/game/network/network_1406b19e0.h"
+#include "americas/src/sub_story/game/script/script_140aeb590.h"
+#include "americas/src/sub_story/game/renderer/renderer_141dccde0.h"
+#include "americas/src/sub_story/game/task/ai_141e25070.h"
+
+int32_t class_146327d70::vf7(struct s_140001830_35 *a2, uint32_t a3)
+{
+    struct class_146327d70 *self = this;
+    struct s_140aeb590_16 *v1;
+    uint64_t v2, v3, v4;
+    uint32_t v5, v6;
+
+    v1 = (struct s_140aeb590_16 *)sub_140aeb590(self->f0xbc_32, 0, &g_14abc4420);
+    self->f0xb0_64 = (uint64_t)v1;
+    v2 = *(uint64_u *)&g_14abce178;
+    if (((v2 + 0x1fffff >= (uint64_t)v1) & (v2 <= (uint64_t)v1)) == 1) {
+        v3 = *(uint64_u *)&g_14abce1e8;
+        v4 = (uint64_t)&self->f0xb0_64 - v3;
+        if (((v4 > 0xffffff) | ((uint64_t)&self->f0xb0_64 < v3)) == 0) {
+            *(uint8_t *)(*(uint64_u *)&g_14abce1f8 + (v4 >> 9)) = 1;
+        }
+    }
+    v5 = self->f0xbc_32;
+    if (v5 != 0) {
+        memcpy(self->f0xb0_64 + 40, self->f0xc0_64, (uint64_t)v5 << 3);
+    }
+    if (a2 == NULL) {
+        v6 = 1;
+    } else if (a3 != 24) {
+        v6 = 2;
+    } else {
+        a2->f0x10_64 = self->f0xb0_64;
+        *(uint128_u *)a2 = *(uint128_u *)((void *)self + 160);
+        v6 = 0;
+    }
+    return v6;
+}

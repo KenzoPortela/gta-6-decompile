@@ -1,9 +1,0 @@
-#include "fd_prelude.h"
-#include "imports.h"
-#include "unsorted/144a0adc0.h"
-
-void sub_144a0adc0(struct s_144a0adc0_0 *a1, uint8_t a2)
-{
-    a1->f0x504_8 = a2;
-    return;
-}

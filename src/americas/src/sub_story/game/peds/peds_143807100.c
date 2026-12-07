@@ -1,0 +1,17 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/peds/peds_143807100.h"
+#include "americas/src/sub_story/game/scene/scene_1409611e0.h"
+#include "americas/src/sub_story/game/network/network_144d9a260.h"
+
+void sub_143807100(void)
+{
+    uint64_t v1;
+
+    v1 = *(uint64_u *)&g_14a958378;
+    if (v1 != 0) {
+        sub_144d9c130(v1, 1);
+    }
+    *(uint64_u *)&g_14a958378 = 0;
+    return;
+}

@@ -1,0 +1,38 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/renderer/renderer_145774130.h"
+#include "americas/src/sub_story/game/camera/camera_1400c1000.h"
+#include "americas/src/sub_story/game/network/network_1403007c0.h"
+#include "americas/src/sub_story/game/renderer/renderer_1441ffc60.h"
+#include "americas/src/sub_story/game/network/network_144d9a260.h"
+
+void class_1465bd5b0::dtor()
+{
+    void *v1;
+    uint32_t v2;
+    uint64_t v3, v4;
+    struct s_1403007c0_0 *v5;
+
+    this->vt = (void *)&g_1465bd5b0;
+    v1 = (void *)this->f0x38_64;
+    v2 = this->f0x34_32;
+    if (v2 != 0) {
+        v3 = (uint64_t)v2 << 3;
+        v4 = 0;
+        do {
+            v5 = *(ptr_u *)(v1 + v4);
+            if (v5 != NULL) {
+                sub_1403007c0(v5);
+                sub_144d9c130(v5, 24);
+            }
+            v4 = v4 + 8;
+        } while (v3 != v4);
+        v1 = (void *)this->f0x38_64;
+    }
+    this->f0x34_32 = 0;
+    if (v1 != NULL) {
+        sub_144d9c130(v1);
+    }
+    *(uint128_t *)((void *)this + 48) = 0;
+    return;
+}

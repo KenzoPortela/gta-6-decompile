@@ -1,9 +1,0 @@
-#include "fd_prelude.h"
-#include "imports.h"
-#include "unsorted/145f3ec20.h"
-#include "unsorted/14000c2b0.h"
-
-uint64_t sub_145f3ec20(uint64_t a1, struct s_145f3ec20_1 *a2)
-{
-    return std__basic_streambuf_char_struct_std_char_traits_char__dtor(a2->f0x38_64, a2);
-}

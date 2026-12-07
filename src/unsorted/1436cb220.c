@@ -1,8 +1,0 @@
-#include "fd_prelude.h"
-#include "imports.h"
-#include "unsorted/1436cb220.h"
-
-int8_t class_1464ec580__vf1(uint64_t a1, uint32_t a2)
-{
-    return (a2 == 0x3381cef5) | (a2 == 0x5ae93154);
-}

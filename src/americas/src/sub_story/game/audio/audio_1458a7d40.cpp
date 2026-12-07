@@ -1,0 +1,34 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/audio/audio_1458a7d40.h"
+#include "americas/src/sub_story/game/system/system_141ac00d0.h"
+#include "americas/src/sub_story/game/audio/audio_141ac0190.h"
+#include "americas/src/sub_story/game/scene/scene_143cf16b0.h"
+#include "americas/src/sub_story/game/network/network_144d9a260.h"
+
+struct class_146543f40 *sub_1458a7d40(void)
+{
+    struct class_146543f40 *v1;
+
+    v1 = (struct class_146543f40 *)sub_144d9c160(48, 8);
+    if (v1 != NULL) {
+        ((struct class_146543f40 *)(v1))->ctor();
+    }
+    return v1;
+}
+
+struct class_146543f40 *class_146543f40::ctor()
+{
+    void *v1;
+
+    this->f0x8_32 = 0;
+    this->f0x10_64 = 0;
+    this->f0x18_32 = 0;
+    v1 = (void *)this + 32;
+    *(uint128_u *)v1 = 0;
+    this->vt = (void *)&g_146543f40;
+    sub_141ac0190(v1);
+    sub_141ac00d0(this->f0x28_64, 68);
+    sub_141ac00d0(this->f0x28_64 + 48, 51);
+    return this;
+}

@@ -1,0 +1,28 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/streaming/streaming_141c84ac0.h"
+#include "americas/src/sub_story/game/audio/audio_140008d70.h"
+#include "americas/src/sub_story/game/physics/physics_144da62a0.h"
+#include "americas/src/sub_story/game/physics/physics_144da6330.h"
+#include "americas/src/sub_story/game/streaming/streaming_14546a680.h"
+#include "americas/src/sub_story/game/streaming/fwDummyStore.h"
+
+struct class_1461d07e0 *class_1461d07e0::ctor(void *a2)
+{
+    uint64_t v1, v2;
+
+    ((struct class_146209118 *)((struct class_146209118 *)this))->ctor_14();
+    this->vt = (void *)&g_1461d07e0;
+    sub_144da62a0(*(uint64_u *)a2, (void *)this + 32);
+    sub_145ca7ac0(*(uint64_u *)a2, (void *)this + 48);
+    if (this->f0x38_16 != 0) {
+        v1 = 0;
+        v2 = 0;
+        do {
+            sub_14546a680(this->f0x30_64 + v1);
+            v2 = v2 + 1;
+            v1 = v1 + 8;
+        } while (v2 < this->f0x38_16);
+    }
+    return this;
+}

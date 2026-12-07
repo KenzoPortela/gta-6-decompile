@@ -1,0 +1,48 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/frontend/frontend_143e27560.h"
+#include "americas/src/sub_story/game/audio/audio_1400095e0.h"
+#include "americas/src/sub_story/game/frontend/frontend_143e272f0.h"
+#include "americas/src/sub_story/game/frontend/frontend_143e27520.h"
+#include "americas/src/sub_story/game/network/network_144d9a260.h"
+#include "americas/src/sub_story/game/vehicles/vehicles_144f97130.h"
+
+struct class_14655bc00 *class_14655bc00::vf3()
+{
+    struct class_14655bc00 *v1;
+    uint32_t v2;
+    void *v3, *v5;
+    uint64_t v4;
+    struct s_143e272f0_1 *v6;
+
+    v1 = (struct class_14655bc00 *)sub_144f97130(24);
+    if (v1 == NULL) {
+        return v1;
+    }
+    v1->vt = (void *)&g_14655bc00;
+    *(uint128_u *)&v1->f0x8_32 = 0;
+    v2 = this->f0xc_32;
+    if (v2 == 0) {
+        return v1;
+    }
+    v3 = (void *)this->f0x10_64;
+    v4 = ((uint64_t)v2 << 3) + ((uint64_t)v2 << 4);
+    v5 = (void *)sub_144d9c140(8, v4);
+    v1->f0x10_64 = (uint64_t)v5;
+    if (v5 == NULL) {
+        __trap("bp");
+    }
+    v1->f0x8_32 = v2;
+    v6 = v3 + 8;
+    do {
+        if (v5 != NULL) {
+            *(uint32_u *)v5 = *(uint32_u *)((void *)v6 - 8);
+            sub_143e272f0(v5 + 8, v6);
+        }
+        v5 = v5 + 24;
+        v6 = (void *)v6 + 24;
+        v4 = v4 - 24;
+    } while (v4 != 0);
+    v1->f0xc_32 = v2;
+    return v1;
+}

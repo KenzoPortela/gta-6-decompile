@@ -3,11 +3,11 @@
 extern "C" {
 #endif
 #include "fd_prelude.h"
-#include "unsorted/14015c7e0.h"
-#include "unsorted/140301390.h"
-#include "unsorted/14042de80.h"
-#include "unsorted/140bc5c60.h"
-#include "unsorted/141897770.h"
+#include "americas/src/sub_story/game/renderer/renderer_14015c7e0.h"
+#include "americas/src/sub_story/game/network/network_140301390.h"
+#include "americas/src/sub_story/game/peds/peds_14042de80.h"
+#include "americas/src/sub_story/game/network/network_140bc5c60.h"
+#include "americas/src/sub_story/game/network/network_141897770.h"
 #define s_143db4e80_32 s_140008d40_0
 #define s_143db1a60_0 s_140bc5c60_1
 #define s_143db24d0_0 s_140bc5c60_1

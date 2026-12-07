@@ -1,0 +1,32 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/system/system_1421495b0.h"
+#include "americas/src/sub_story/game/network/network_140004b40.h"
+#include "americas/src/sub_story/game/task/ai_14005c700.h"
+#include "americas/src/sub_story/game/system/system_1400708e0.h"
+#include "americas/src/sub_story/game/system/system_140f318e0.h"
+#include "americas/src/sub_story/game/audio/audio_14161bef0.h"
+#include "americas/src/sub_story/game/network/network_144d9dab0.h"
+
+int32_t class_1466ffbe0::vf14()
+{
+    struct s_1421495b0_32 *v1;
+
+    v1 = (struct s_1421495b0_32 *)this->f0x98_64;
+    if (v1 == NULL) {
+        if (*(uint32_u *)(this->f0x8_64 + 56) == 0) {
+            return 2;
+        }
+        sub_140004b40(&g_14aaf3fe0);
+        this->f0x98_64 = sub_140f31970(*(uint64_u *)&g_14ab5d090, *(uint32_u *)(this->f0x8_64 + 56));
+        sub_144d9dab0(&g_14aaf3fe0);
+        v1 = (struct s_1421495b0_32 *)this->f0x98_64;
+        if (v1 == NULL) {
+            return 2;
+        }
+    }
+    if (v1->f0x10_16 == 3) {
+        return 0;
+    }
+    return 2;
+}

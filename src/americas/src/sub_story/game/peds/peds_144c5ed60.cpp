@@ -1,0 +1,17 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/peds/peds_144c5ed60.h"
+#include "americas/src/sub_story/game/peds/peds_140264850.h"
+#include "americas/src/sub_story/game/animation/animation_1448c4890.h"
+#include "americas/src/sub_story/game/peds/peds_144c5ec00.h"
+
+void class_146713610::vf5()
+{
+    uint64_t v1;
+
+    if (this->f0x8_64 == 0) {
+        v1 = sub_140264850(*(uint64_u *)&g_146dd7f68);
+        this->vt->vf1(this, v1, 1); return;
+    }
+    return;
+}

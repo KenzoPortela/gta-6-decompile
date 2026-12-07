@@ -1,0 +1,85 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/network/network_141fcf4d0.h"
+#include "americas/src/sub_story/game/system/system_140007b80.h"
+#include "americas/src/sub_story/game/task/ai_14152fbc0.h"
+#include "americas/src/sub_story/game/network/network_144d9a260.h"
+
+void sub_141fcf4d0(uint32_t a1)
+{
+    void *v1, *v12, *v19, *v25;
+    uint32_t v2, v3, v22;
+    uint64_t v4, v6, v11, v18, v20, v21, v23;
+    uint128_t v5, v9, v15, v17;
+    v256_t v7, v8, v10, v13, v14, v16;
+    struct s_141fcf4d0_32 *v24;
+
+    v1 = *(ptr_u *)&g_149eddce8;
+    v2 = *(uint32_u *)&g_149eddce0;
+    v3 = a1 > 32 ? a1 : 32;
+    v4 = sub_144d9c140(8, (uint64_t)v3 << 4);
+    *(uint64_u *)&g_149eddce8 = v4;
+    v5 = v_eq32x4(__clobbered_xmm3, __clobbered_xmm3);
+    *(uint32_u *)&g_149eddce0 = v3;
+    v6 = ((uint64_t)v3 + 3) & 0xfffffffffffffffc;
+    v7 = zext256_64((uint64_t)v3 - 1);
+    v8 = v_shuffle64x4(v7, v7, 0, 0, 0, 0);
+    v9 = trunc128_256(v8) ^ u128(0x8000000000000000, 0x8000000000000000);
+    v10 = xor256(v8, v256(0x8000000000000000, 0x8000000000000000, 0x8000000000000000, 0x8000000000000000));
+    v11 = 0;
+    v12 = (void *)(v4 + 48);
+    do {
+        v13 = v_shuffle64x4(zext256_64(v11), zext256_64(v11), 0, 0, 0, 0);
+        if (((uint8_t)~(uint32_t)v_sgt64x2(trunc128_256(v13) ^ u128(0x8000000000000000, 0x8000000000000000), v9) & 1) != 0) {
+            *(uint64_u *)(v12 - 48) = 0;
+        }
+        v14 = or256(v13, v256(0x3, 0x2, 0x1, 0x0));
+        v15 = v_sgt64x2(trunc128_256(v14) ^ u128(0x8000000000000000, 0x8000000000000000), v9);
+        if (((uint8_t)((v_shuffle32x4(v15, v15, 2, 2, 2, 2) ^ v5) >> 32) & 1) != 0) {
+            *(uint64_u *)(v12 - 32) = 0;
+        }
+        v16 = v_sgt64x4(xor256(v14, v256(0x8000000000000000, 0x8000000000000000, 0x8000000000000000, 0x8000000000000000)), v10);
+        v17 = extract64_256(v16, 128);
+        if (((uint8_t)((v_shuffle64x2(v17, v17, 0, 0) ^ v5) >> 64) & 1) != 0) {
+            *(uint64_u *)(v12 - 16) = 0;
+        }
+        if (((uint8_t)((v_shuffle32x4(extract128_256(v16, 128), extract128_256(v16, 128), 2, 2, 2, 2) ^ v5) >> 96) & 1) != 0) {
+            *(uint64_u *)v12 = 0;
+        }
+        v11 = v11 + 4;
+        v12 = v12 + 64;
+    } while (v6 != v11);
+    if (v2 == 0) {
+        if (v1 != NULL) {
+            sub_144d9c130(v1); return;
+        }
+        return;
+    }
+    v18 = ((uint64_t)v2 << 4) + (uint64_t)v1;
+    v19 = v1;
+    do {
+        v20 = *(uint64_u *)v19;
+        if (v20 == 0) goto continue_b16;
+        v21 = *(uint64_u *)&g_149eddce8;
+        v22 = *(uint32_u *)&g_149eddce0 - 1;
+        v23 = (uint32_t)v20 & v22;
+        v24 = (struct s_141fcf4d0_32 *)(v21 + (v23 << 4));
+        if (v24->f0x0_64 != 0) {
+            v25 = (void *)(v21 + 16);
+            for (;;) {
+                v23 = (uint32_t)(((v23 << 4) + (uint64_t)v25 - v21) >> 4) & v22;
+                v24 = (struct s_141fcf4d0_32 *)(v21 + (v23 << 4));
+                if (v24->f0x0_64 == 0) break;
+            }
+        }
+        v24->f0x0_64 = v20;
+        v24->f0x8_64 = *(uint64_u *)(v19 + 8);
+        *(uint64_u *)v19 = 0;
+    continue_b16:
+        v19 = v19 + 16;
+    } while ((uint64_t)v19 != v18);
+    if (v1 != NULL) {
+        sub_144d9c130(v1); return;
+    }
+    return;
+}

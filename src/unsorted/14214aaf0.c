@@ -1,9 +1,0 @@
-#include "fd_prelude.h"
-#include "imports.h"
-#include "unsorted/14214aaf0.h"
-#include "unsorted/141159430.h"
-
-uint64_t sub_14214aaf0(void *a1, struct s_14214aaf0_1 *a2)
-{
-    return sub_141159470(a2->f0x40_64, *(uint32_u *)a1);
-}

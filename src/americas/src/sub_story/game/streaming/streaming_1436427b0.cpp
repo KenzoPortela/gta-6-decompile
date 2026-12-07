@@ -1,0 +1,30 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/streaming/streaming_1436427b0.h"
+#include "americas/src/sub_story/game/camera/camera_14037ffb0.h"
+#include "americas/src/sub_story/game/streaming/streaming_143642750.h"
+#include "americas/src/sub_story/game/control/control_145869010.h"
+#include "americas/src/sub_story/game/task/ai_145953540.h"
+
+uint64_t class_14647e150::vf1(void *a2)
+{
+    uint64_t v1;
+    uint128_t v2;
+    void *v3;
+    uint64_t local_40;
+    uint8_t local_38[32];
+
+    v1 = this->vt->vf2(this);
+    if ((uint8_t)v1 != 0) {
+        v2 = *(uint128_t *)((void *)this + 16);
+        *(ptr_u *)local_38 = (void *)&g_146681060;
+        *(uint128_t *)&local_38[16] = v2;
+        sub_145869010(&local_40, local_38);
+        v1 = sub_14595bdb0(a2, local_40);
+        v3 = (void *)local_40;
+        if (v3 != NULL) {
+            v1 = VCALL(v3, 0)(v3, 1);
+        }
+    }
+    return v1;
+}

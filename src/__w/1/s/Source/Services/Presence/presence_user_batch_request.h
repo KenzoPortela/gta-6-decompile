@@ -4,7 +4,7 @@ extern "C" {
 #endif
 #include "fd_prelude.h"
 #include "__w/1/s/Source/Services/Leaderboard/leaderboard_column.h"
-#include "unsorted/14044e7b0.h"
+#include "americas/src/sub_story/game/control/control_14044e7b0.h"
 #define s_144d1fac0_32 s_1402bc1e0_32
 #define s_144d1fbb0_33 s_1402bc1e0_32
 #define s_144d1fe50_32 s_1402bc1e0_32

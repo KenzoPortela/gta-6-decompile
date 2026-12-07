@@ -1,0 +1,83 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/task/ai_140ac3f30.h"
+
+void sub_140ac3f30(void)
+{
+    void *rcx;
+    uint64_t r8;
+    uint64_t v1, v3, v5, v6, v7, v8, v18, v19, v20, v21;
+    uint32_t v2, v4, v11, v16, v17;
+    bool v9, v22;
+    uint16_t v10, v13, v15;
+    void *v12, *v14;
+
+    v1 = *(uint16_u *)&g_1477ad742;
+    for (;;) {
+        if ((uint16_t)v1 != 0xffff) {
+            v2 = *(uint32_u *)&g_1477ad73c;
+            v3 = *(uint16_u *)(*(uint64_u *)&g_1477ad748 + ((uint64_t)(uint16_t)v1 << 1));
+            v4 = v2 * (uint16_t)v1;
+            v5 = *(uint64_u *)&g_1477ad730 + v4;
+            rcx = *(ptr_u *)v5;
+            v6 = (uint64_t)(uint16_t)(v4 / v2) << 32;
+            v7 = *(uint64_u *)&g_1477ad728;
+            for (;;) {
+                *(uint16_u *)v5 = (uint16_t)(v7 >> 32);
+                v8 = atomic_cas64((uint64_t)&g_1477ad728, v7, (uint32_t)(v7 + 1) | v6 | ((v7 & 0xffff000000000000) + 0x1000000000000));
+                v9 = v7 == v8;
+                v7 = v9 ? v7 : v8;
+                if (v9) {
+                    v1 = v3;
+                    r8 = v4;
+                    break;
+                }
+            }
+        } else {
+            v10 = atomic_xchg16((uint64_t)&g_1477ad740, 0xffff);
+            v11 = ((uint64_t)rcx & 0xffffffffffff0000) | v10;
+            if (v10 == 0xffff) {
+                return;
+            }
+            v12 = *(ptr_u *)&g_1477ad748;
+            v13 = 0xffff;
+            for (;;) {
+                v14 = v12 + ((uint64_t)(uint16_t)v11 << 1);
+                v15 = *(uint16_u *)v14;
+                *(uint16_u *)v14 = v13;
+                if (v15 != 0xffff) {
+                    v13 = v11;
+                    v11 = v15;
+                } else {
+                    break;
+                }
+            }
+            *(uint16_u *)&g_1477ad742 = v11;
+            v16 = *(uint32_u *)&g_1477ad73c;
+            v1 = *(uint16_u *)v14;
+            v17 = (uint16_t)v11 * v16;
+            v18 = *(uint64_u *)&g_1477ad730 + v17;
+            rcx = *(ptr_u *)v18;
+            v19 = (uint64_t)(uint16_t)(v17 / v16) << 32;
+            v20 = *(uint64_u *)&g_1477ad728;
+            for (;;) {
+                *(uint16_u *)v18 = (uint16_t)(v20 >> 32);
+                v21 = atomic_cas64((uint64_t)&g_1477ad728, v20, (uint32_t)(v20 + 1) | v19 | ((v20 & 0xffff000000000000) + 0x1000000000000));
+                v22 = v20 == v21;
+                if (v20 != v21) {
+                    v20 = v22 ? v20 : v21;
+                } else {
+                    r8 = v17;
+                    break;
+                }
+            }
+        }
+        *(uint16_u *)&g_1477ad742 = v1;
+        if (rcx != NULL) {
+            VCALL(rcx, 0)(rcx, 1, r8, v1);
+            v1 = *(uint16_u *)&g_1477ad742;
+            rcx = (void *)__clobbered_rcx;
+            r8 = __clobbered_r8;
+        }
+    }
+}

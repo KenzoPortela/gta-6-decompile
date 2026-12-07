@@ -1,0 +1,20 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/animation/animation_1459737f0.h"
+#include "americas/src/sub_story/game/peds/peds_14363eeb0.h"
+
+void sub_1459737f0(uint64_t a1, struct class_14647e7d0 *a2)
+{
+    if (a2 == NULL) {
+        return;
+    }
+    ((struct class_14647e7d0 *)(a2))->ctor(); return;
+}
+
+struct class_14647e7d0 *class_14647e7d0::ctor()
+{
+    this->f0x8_32 = 0;
+    this->vt = (void *)&g_14647e7d0;
+    this->f0x10_8 = 0;
+    return this;
+}

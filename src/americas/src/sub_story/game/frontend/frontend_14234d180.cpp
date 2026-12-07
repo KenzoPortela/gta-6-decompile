@@ -1,0 +1,77 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/frontend/frontend_14234d180.h"
+#include "__w/1/s/Source/Services/Multiplayer/multiplayer_serializers.h"
+#include "americas/src/sub_story/game/audio/audio_140014c60.h"
+#include "americas/src/sub_story/game/task/ai_14014ede0.h"
+#include "americas/src/sub_story/game/frontend/frontend_14105b8c0.h"
+#include "americas/src/sub_story/game/scene/scene_1411cf130.h"
+#include "americas/src/sub_story/game/streaming/streaming_14148f720.h"
+#include "americas/src/sub_story/game/network/network_141b6d2c0.h"
+#include "americas/src/sub_story/game/network/network_144d9a260.h"
+#include "americas/src/sub_story/game/control/control_144fb0750.h"
+
+struct class_1461a9ca0 *sub_14234d180(struct s_14234d180_0 *a1, uint32_t a2)
+{
+    struct class_1461a9ca0 *v1;
+    struct s_14234d180_32 *v2, *v4;
+    void *v3;
+    bool v5;
+    struct s_1456c99f0_0 *v6;
+    struct s_14234d180_33 *v7, *v11;
+    struct s_14234d180_34 *v8, *v9;
+    struct s_14234d180_35 *v10;
+    uint64_t local_30;
+
+    v1 = (void *)a1 - 40;
+    a1->f0x80_64 = (uint64_t)&g_146316cb0;
+    a1->f0x170_64 = (uint64_t)&g_146317150;
+    sub_144fb0750(a1->f0x180_64);
+    v2 = (struct s_14234d180_32 *)a1->f0x78_64;
+    if (v2 != NULL) {
+        v3 = (void *)a1 + 88;
+        local_30 = (uint64_t)v3;
+        if ((uint64_t)a1 != 0xffffffffffffffa8) {
+            v4 = (struct s_14234d180_32 *)atomic_cas64((uint64_t)&a1->f0x78_64, (uint64_t)v2, 0);
+            v5 = v2 == v4;
+            if ((uint64_t)v2 == (v5 ? (uint64_t)v2 : (uint64_t)v4)) {
+                v6 = (struct s_1456c99f0_0 *)v2->f0x18_64;
+                if (v6 != NULL) {
+                    sub_1456c99f0(v6, &local_30);
+                }
+                v7 = (struct s_14234d180_33 *)v2->f0x0_64;
+                if (v7 != v3) {
+                    v8 = (struct s_14234d180_34 *)v2->f0x8_64;
+                    if (v8 == v3) {
+                        v2->f0x8_64 = v8->f0x18_64;
+                        a1->f0x70_64 = 0;
+                        v9 = (struct s_14234d180_34 *)v2->f0x8_64;
+                        if (v9 != NULL) {
+                            v9->f0x10_64 = 0;
+                        }
+                    } else {
+                        v10 = (struct s_14234d180_35 *)a1->f0x68_64;
+                        *(ptr_u *)(a1->f0x70_64 + 16) = v10;
+                        v10->f0x18_64 = a1->f0x70_64;
+                        *(uint128_u *)&a1->f0x68_64 = 0;
+                    }
+                } else {
+                    v2->f0x0_64 = v7->f0x10_64;
+                    a1->f0x68_64 = 0;
+                    v11 = (struct s_14234d180_33 *)v2->f0x0_64;
+                    if (v11 != NULL) {
+                        v11->f0x18_64 = 0;
+                    } else {
+                        v2->f0x8_64 = 0;
+                    }
+                }
+                v2->f0x10_64 = v2->f0x10_64 - 1;
+            }
+        }
+    }
+    ((struct class_1461a9ca0 *)(v1))->dtor();
+    if (a2 != 0) {
+        sub_144d9c130(v1, 184);
+    }
+    return v1;
+}

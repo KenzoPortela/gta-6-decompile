@@ -1,0 +1,17 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/audio/audio_142000e30.h"
+#include "americas/src/sub_story/game/system/system_14001ae10.h"
+#include "americas/src/sub_story/game/audio/audio_140086830.h"
+#include "americas/src/sub_story/game/task/ai_1404c2f00.h"
+#include "americas/src/sub_story/game/peds/peds_144e2a0d0.h"
+
+struct class_146696f80 *class_146696f80::deleting_dtor(uint32_t a2)
+{
+    this->vt = (void *)&g_146696f80;
+    sub_144e2aa90((void *)this + 16);
+    if (a2 != 0) {
+        sub_1404c30c0(this, 0x3b40);
+    }
+    return this;
+}

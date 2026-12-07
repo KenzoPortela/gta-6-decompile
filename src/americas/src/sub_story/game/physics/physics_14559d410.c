@@ -1,0 +1,13 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/physics/physics_14559d410.h"
+#include "americas/src/sub_story/game/script/script_14021e9f0.h"
+#include "americas/src/sub_story/game/task/ai_144f03250.h"
+
+void sub_14559d410(uint64_t a1, struct class_146675ab0 *a2)
+{
+    if (a2 != NULL) {
+        sub_144f03250(a1, a2, 1); return;
+    }
+    return;
+}

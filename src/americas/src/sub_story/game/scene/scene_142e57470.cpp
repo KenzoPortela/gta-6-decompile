@@ -1,0 +1,47 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/scene/scene_142e57470.h"
+#include "americas/src/sub_story/game/audio/audio_140049600.h"
+#include "americas/src/sub_story/game/scene/scene_140a790c0.h"
+#include "americas/src/sub_story/game/peds/peds_140bd27e0.h"
+#include "americas/src/sub_story/game/network/network_1416421f0.h"
+#include "americas/src/sub_story/game/task/ai_14172f830.h"
+#include "americas/src/sub_story/game/scene/scene_141fe1ea0.h"
+#include "americas/src/sub_story/game/vehicles/vehicles_144f97130.h"
+#include "americas/src/sub_story/game/scene/scene_145d13e60.h"
+
+struct class_146387140 *class_14638b670::vf4()
+{
+    struct class_146387140 *v1;
+    struct s_142e57470_32 *v2;
+    uint32_t v3, v4, v5;
+    uint64_t v6;
+    void *v7;
+
+    v1 = (struct class_146387140 *)sub_144f97130(136);
+    if (v1 != NULL) {
+        ((struct class_146387140 *)(v1))->ctor(this);
+    }
+    v2 = *(ptr_u *)&g_14908f818;
+    if (v2 == NULL) {
+        v2 = (struct s_142e57470_32 *)sub_145d13e60();
+    }
+    v3 = v2->f0x14_32;
+    v4 = v1 != NULL ? (uint32_t)(uint64_t)v1 - *(uint32_u *)&g_14ab83ec0 : 0;
+    if (v3 == v2->f0x10_32) {
+        v5 = v3 >> 1;
+        sub_1416421f0((void *)v2 + 16, (v3 > 1 ? v5 : 1) + v3, (uint8_t)v5);
+        v6 = v2->f0x14_32;
+    } else {
+        v6 = v3;
+    }
+    v7 = (void *)v2->f0x18_64;
+    v2->f0x14_32 = v6 + 1;
+    if (v7 != NULL) {
+        *(uint32_u *)(v7 + ((uint64_t)(uint32_t)v6 << 2)) = v4;
+    }
+    v2->f0x22_8 = 1;
+    v2->f0x21_8 = v2->f0x20_8;
+    v2->f0x24_8 = 1;
+    return v1;
+}

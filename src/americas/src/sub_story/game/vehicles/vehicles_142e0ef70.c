@@ -1,0 +1,39 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/vehicles/vehicles_142e0ef70.h"
+#include "americas/src/sub_story/game/audio/audio_140049600.h"
+
+void sub_142e0ef70(struct s_142e0ef70_0 *a1)
+{
+    uint32_t v1, v6;
+    void *v2, *v5, *v8;
+    uint64_t v3, v4;
+    bool v7;
+
+    if (a1->f0x24_8 != 1) {
+        a1->f0x24_8 = 0;
+        return;
+    }
+    v1 = a1->f0x14_32;
+    if (v1 == 0) {
+        a1->f0x24_8 = 0;
+        return;
+    }
+    v2 = (void *)a1->f0x18_64;
+    v3 = (uint64_t)v1 << 2;
+    v4 = 0;
+    v5 = *(ptr_u *)&g_14ab83ec0;
+    do {
+        v6 = *(uint32_u *)(v2 + v4);
+        v7 = v6 == 0;
+        v8 = (void *)(v7 ? (uint64_t)v6 : (uint64_t)v5 + v6);
+        if (*(uint8_t *)(v8 + 26) == 1) {
+            VCALL(v8, 4)(v8, 0);
+            v5 = *(ptr_u *)&g_14ab83ec0;
+            *(uint8_t *)((v7 ? (uint64_t)v6 : (uint64_t)v5 + v6) + 26) = 0;
+        }
+        v4 = v4 + 4;
+    } while (v3 != v4);
+    a1->f0x24_8 = 0;
+    return;
+}

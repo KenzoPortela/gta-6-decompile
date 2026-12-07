@@ -3,7 +3,7 @@
 extern "C" {
 #endif
 #include "fd_prelude.h"
-#include "unsorted/14014a630.h"
+#include "americas/src/sub_story/game/physics/physics_14014a630.h"
 #define s_144065ee0_32 s_140006410_0
 #define s_144066080_32 s_140006410_0
 #define s_144066e40_32 s_140006410_0

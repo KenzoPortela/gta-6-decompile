@@ -1,0 +1,22 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/scene/scene_145a0abd0.h"
+#include "americas/src/sub_story/game/audio/audio_144603530.h"
+
+void sub_145a0abd0(uint64_t a1, struct class_146646120 *a2)
+{
+    if (a2 == NULL) {
+        return;
+    }
+    ((struct class_146646120 *)(a2))->ctor(); return;
+}
+
+struct class_146646120 *class_146646120::ctor()
+{
+    this->f0x8_32 = 0xffff0000;
+    this->f0xc_8 = 1;
+    this->vt = (void *)&g_146646120;
+    this->f0x10_64 = 0;
+    this->f0x18_16 = 0;
+    return this;
+}

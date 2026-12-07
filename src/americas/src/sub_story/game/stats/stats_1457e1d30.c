@@ -1,0 +1,12 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/stats/stats_1457e1d30.h"
+#include "americas/src/sub_story/game/audio/audio_14194c760.h"
+
+int8_t sub_1457e1d30(struct s_1457e1d30_0 *a1, struct s_1457e1d30_1 *a2)
+{
+    if (a2->f0x10_32 == a1->f0x10_32) {
+        return a2->f0xa0_64 == a1->f0xa0_64;
+    }
+    return 0;
+}

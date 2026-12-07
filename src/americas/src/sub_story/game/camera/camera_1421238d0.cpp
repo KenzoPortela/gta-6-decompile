@@ -1,0 +1,15 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/camera/camera_1421238d0.h"
+#include "americas/src/sub_story/game/physics/physics_1400f0e10.h"
+#include "americas/src/sub_story/game/task/ai_140c41c80.h"
+#include "americas/src/sub_story/game/network/network_144d9a260.h"
+
+struct class_146685d60 *class_146685d60::deleting_dtor(uint32_t a2)
+{
+    this->dtor();
+    if (a2 != 0) {
+        sub_144d9c130(this, 120);
+    }
+    return this;
+}

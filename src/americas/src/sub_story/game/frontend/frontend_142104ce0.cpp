@@ -1,0 +1,16 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/frontend/frontend_142104ce0.h"
+#include "americas/src/sub_story/game/audio/audio_140080b90.h"
+#include "americas/src/sub_story/game/audio/audio_144eb0860.h"
+#include "americas/src/sub_story/game/peds/peds_144ed0ab0.h"
+
+int8_t class_146642720::vf4()
+{
+    struct s_142104ce0_32 *v1;
+    uint64_t v2;
+
+    v1 = (struct s_142104ce0_32 *)sub_144eb0860();
+    sub_144ed0ab0(1,   &v2);
+    return (uint32_t)v2 - v1->f0x128_32 <= this->f0x10_32;
+}

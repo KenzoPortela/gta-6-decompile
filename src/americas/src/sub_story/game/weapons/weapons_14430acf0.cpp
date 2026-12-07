@@ -1,0 +1,17 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/weapons/weapons_14430acf0.h"
+#include "americas/src/sub_story/game/renderer/renderer_141a67b60.h"
+#include "americas/src/sub_story/game/network/network_144d9a260.h"
+#include "americas/src/sub_story/game/network/network_145993870.h"
+
+struct class_1465c9070 *sub_14430acf0(void)
+{
+    struct class_1465c9070 *v1;
+
+    v1 = (struct class_1465c9070 *)sub_144d9c160(24, 8);
+    if (v1 != NULL) {
+        ((struct class_1465c9070 *)(v1))->ctor();
+    }
+    return v1;
+}

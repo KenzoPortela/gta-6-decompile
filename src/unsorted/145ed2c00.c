@@ -1,8 +1,0 @@
-#include "fd_prelude.h"
-#include "imports.h"
-#include "unsorted/145ed2c00.h"
-
-int32_t sub_145ed2c00(uint64_t a1)
-{
-    return 6 - (uint32_t)((a1 >> 38) & 1);
-}

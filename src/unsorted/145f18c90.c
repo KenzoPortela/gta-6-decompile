@@ -1,8 +1,0 @@
-#include "fd_prelude.h"
-#include "imports.h"
-#include "unsorted/145f18c90.h"
-
-uint64_t class_14662c810__vf8(void)
-{
-    return 0x137db02;
-}

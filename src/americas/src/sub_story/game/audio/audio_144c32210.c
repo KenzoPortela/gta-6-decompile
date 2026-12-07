@@ -1,0 +1,10 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/audio/audio_144c32210.h"
+#include "americas/src/sub_story/game/audio/audio_14000ae60.h"
+
+void sub_144c32210(struct s_144c32210_0 *a1)
+{
+    a1->f0x80_8 = a1->f0x80_8 | 0x10;
+    return;
+}

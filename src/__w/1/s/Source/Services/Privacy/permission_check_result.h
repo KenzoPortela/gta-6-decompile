@@ -3,8 +3,8 @@
 extern "C" {
 #endif
 #include "fd_prelude.h"
-#include "unsorted/140301390.h"
-#include "unsorted/14042de80.h"
+#include "americas/src/sub_story/game/network/network_140301390.h"
+#include "americas/src/sub_story/game/peds/peds_14042de80.h"
 #define s_143dd1950_0 s_140008d40_0
 #define s_143dd11d0_32 s_1401154a0_33
 #define s_143dd0230_0 s_140358f90_0

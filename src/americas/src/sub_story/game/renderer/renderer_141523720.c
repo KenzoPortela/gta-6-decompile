@@ -1,0 +1,23 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/renderer/renderer_141523720.h"
+#include "americas/src/sub_story/game/peds/peds_140001000.h"
+#include "americas/src/sub_story/game/task/ai_14014ede0.h"
+#include "americas/src/sub_story/game/camera/camera_1401fef90.h"
+
+struct s_141523720_16 *sub_141523720(struct s_141523720_0 *a1)
+{
+    uint32_t v1;
+    struct s_141523720_16 *v2;
+    void *v3;
+
+    v1 = a1->f0x9c_32;
+    if (*(uint16_u *)(*(uint64_u *)&g_14abbe030 + ((uint64_t)((v1 & 0x1ffff) * *(uint32_u *)&g_14abbe024 + 24) << 1)) != 0xffff) {
+        v2 = *(ptr_u *)&g_14abbe040;
+        if (v2->f0x180_64 != 0) {
+            return v2;
+        }
+    }
+    v3 = *(ptr_u *)(*(uint64_u *)&g_14abbe018 + 192);
+    return VCALL(v3, 1)(v3, a1, v1, 0);
+}

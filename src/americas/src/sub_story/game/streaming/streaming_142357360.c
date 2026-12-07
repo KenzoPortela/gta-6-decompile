@@ -1,0 +1,24 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/streaming/streaming_142357360.h"
+#include "americas/src/sub_story/game/system/system_141a0d850.h"
+#include "americas/src/sub_story/game/streaming/streaming_142357400.h"
+#include "americas/src/sub_story/game/control/control_142379480.h"
+
+int8_t class_1461b24b0__vf0(uint64_t a1, void *a2)
+{
+    uint64_t v1, v3;
+    uint32_t v2;
+    uint32_t local_18;
+    uint32_t local_14;
+
+    sub_142357400(&local_14,   &v1);
+    v2 = *(uint32_u *)a2;
+    if (local_14 == v2) {
+        v3 = (v1 & 0xffffffffffffff00) | 1;
+    } else {
+        local_18 = v2;
+        v3 = class_1461ca4e0__vf0((struct class_1461ca4e0 *)__noarg, &local_18);
+    }
+    return v3;
+}

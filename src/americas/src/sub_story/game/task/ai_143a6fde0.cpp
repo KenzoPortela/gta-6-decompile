@@ -1,0 +1,59 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/task/ai_143a6fde0.h"
+#include "americas/src/sub_story/game/peds/peds_140001000.h"
+#include "americas/src/sub_story/game/renderer/renderer_140057810.h"
+#include "americas/src/sub_story/game/task/ai_1419f0ba0.h"
+
+uint64_t class_146526bc0::vf4()
+{
+    int32_t v1, v2;
+    uint64_t v3, v5, v10, v14;
+    uint32_t v4;
+    void *v6, *v7, *v9, *v16;
+    uint8_t v8, v11, v15, v17;
+    struct s_143a6fde0_32 *v12;
+    int8_t v13;
+
+    v1 = this->f0x18_32;
+    v2 = v1 + 1;
+    v3 = (int64_t)v1 * 304;
+    v4 = v1 + (uint64_t)-((uint32_t)(v2 > -1 ? v2 : v1 + 4) & 0xfffffffc) + 1;
+    v5 = v4;
+    this->f0x18_32 = v4;
+    v6 = (void *)this + v3;
+    v7 = v6 + 237;
+    v8 = atomic_cas8((uint64_t)v7, 0, 1);
+    if ((uint8_t)-v8 != 0) {
+        v9 = (void *)this + 32;
+        v3 = (int64_t)(int32_t)v4 * 304;
+        v10 = (uint64_t)v9 + v3 + 205;
+        v11 = atomic_cas8(v10, 0, 1);
+        if ((uint8_t)-v11 == 0) {
+            v12 = v9 + v3;
+        } else {
+            v13 = (int8_t)((uint8_t)v4 + 1) % 4;
+            v3 = (int64_t)v13 * 304;
+            v14 = (uint64_t)v9 + v3 + 205;
+            v15 = atomic_cas8(v14, 0, 1);
+            if ((uint8_t)-v15 != 0) {
+                v5 = (int64_t)((int8_t)(v13 + 1) % 4) * 304;
+                v12 = v9 + v5;
+                v16 = (void *)v12 + 205;
+                v17 = atomic_cas8((uint64_t)v16, 0, 1);
+                if ((uint8_t)-v17 != 0) {
+                    return 0;
+                }
+            } else {
+                v5 = (v5 & 0xffffffffffffff00) | (uint8_t)v13;
+                v12 = v9 + v3;
+            }
+        }
+    } else {
+        v12 = v6 + 32;
+    }
+    this->f0xc_32 = *(uint32_u *)&g_14abbef40;
+    VCALL(v12, 1)(v12, v5, 1, v3);
+    v12->f0xc_32 = 16;
+    return (uint64_t)v12;
+}

@@ -1,8 +1,0 @@
-#include "fd_prelude.h"
-#include "imports.h"
-#include "unsorted/14371b0e0.h"
-
-int8_t class_1464f6dd0__vf1(uint64_t a1, uint32_t a2)
-{
-    return (a2 == 0xaa31010) | (a2 == 0x53b35841);
-}

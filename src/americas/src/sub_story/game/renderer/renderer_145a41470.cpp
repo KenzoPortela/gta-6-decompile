@@ -1,0 +1,36 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/renderer/renderer_145a41470.h"
+#include "americas/src/sub_story/game/peds/peds_140001000.h"
+#include "americas/src/sub_story/game/physics/physics_140066af0.h"
+#include "americas/src/sub_story/game/scene/scene_140319fd0.h"
+#include "americas/src/sub_story/game/streaming/streaming_141ce8c30.h"
+#include "americas/src/sub_story/game/renderer/renderer_142cd7110.h"
+
+void class_14635f710::vf19(struct s_14055b390_1 *a2)
+{
+    uint32_t v1, v3, v4;
+    struct s_145a41470_32 *v2;
+    void *v5, *v6;
+
+    v1 = *(uint32_u *)a2->f0x108_64;
+    if (v1 == 0x1ffff) {
+        return;
+    }
+    v2 = *(ptr_u *)&g_14abb6918;
+    v3 = v1 & 0x1ffff;
+    v4 = *(uint32_u *)(v2->f0x28_64 + ((uint64_t)v3 << 2));
+    if ((~v4 & v2->f0x30_32) != 0) {
+        return;
+    }
+    if ((v4 & 0x7fe0000) == (v1 & 0xfffe0000)) {
+        v5 = (void *)v2->f0x0_64;
+        if (v5 != NULL) {
+            v6 = v5 + v3 * v2->f0x8_32;
+            if ((uint8_t)sub_140319fd0(v6) != 0) {
+                sub_141ce8c30(v6, this->f0x8_32, this->f0xc_32); return;
+            }
+        }
+    }
+    return;
+}

@@ -1,0 +1,26 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/system/system_1452e8d00.h"
+#include "americas/src/sub_story/game/task/ai_140188d30.h"
+#include "americas/src/sub_story/game/system/system_1405182c0.h"
+#include "americas/src/sub_story/game/audio/audio_140752a20.h"
+#include "americas/src/sub_story/game/renderer/renderer_144f4cd00.h"
+#include "americas/src/sub_story/game/audio/audio_1452a1d80.h"
+#include "americas/src/sub_story/game/scene/scene_140071eb0.h"
+
+uint64_t class_14652baf0::vf7()
+{
+    uint64_t v1;
+
+    if (this->f0xa0_64 == 0) {
+        ((struct class_14652b870 *)(this))->sub_140752a20(sub_1452a1d80((void *)this + 16));
+        if (this->f0xa0_64 != 0) {
+            sub_144f4cd00(this);
+        }
+    }
+    v1 = (uint64_t)this->vt->vf6;
+    if (v1 != (uint64_t)class_14652baf0__vf6) {
+        return ((fn_t)v1)(this, class_14652baf0__vf6);
+    }
+    return class_14652baf0__vf6(this, 192);
+}

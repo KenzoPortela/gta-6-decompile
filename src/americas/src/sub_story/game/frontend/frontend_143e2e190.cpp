@@ -1,0 +1,16 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/frontend/frontend_143e2e190.h"
+#include "americas/src/sub_story/game/network/network_144d9a260.h"
+#include "americas/src/sub_story/game/peds/peds_1459d3b60.h"
+
+struct class_146559700 *sub_143e2e190(void)
+{
+    struct class_146559700 *v1;
+
+    v1 = (struct class_146559700 *)sub_144d9c160(24, 8);
+    if (v1 != NULL) {
+        ((struct class_146559700 *)(v1))->ctor();
+    }
+    return v1;
+}

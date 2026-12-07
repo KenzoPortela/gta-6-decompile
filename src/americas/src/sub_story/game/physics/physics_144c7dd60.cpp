@@ -1,0 +1,18 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/physics/physics_144c7dd60.h"
+#include "americas/src/sub_story/game/peds/peds_140486630.h"
+#include "americas/src/sub_story/game/audio/audio_140633340.h"
+#include "americas/src/sub_story/game/network/network_141868f20.h"
+#include "americas/src/sub_story/game/control/control_142149260.h"
+#include "americas/src/sub_story/game/vehicles/vehicles_144f97130.h"
+
+struct class_14670f520 *sub_144c7dd60(uint64_t a1)
+{
+    struct class_14670f520 *v1;
+
+    v1 = (struct class_14670f520 *)sub_144f97130(152);
+    ((struct class_1463cd890 *)((struct class_1463cd890 *)v1))->ctor(a1);
+    v1->vt = (void *)&g_14670f520;
+    return v1;
+}

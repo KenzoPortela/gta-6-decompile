@@ -1,0 +1,16 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/animation/animation_141fd5d50.h"
+#include "americas/src/sub_story/game/peds/peds_140001000.h"
+#include "americas/src/sub_story/game/network/network_144d9a260.h"
+
+struct s_141fd5d50_16 *sub_141fd5d50(void)
+{
+    struct s_141fd5d50_16 *v1;
+
+    v1 = (struct s_141fd5d50_16 *)sub_144d9c160(8, 4);
+    if (v1 != NULL) {
+        v1->f0x4_32 = 0;
+    }
+    return v1;
+}

@@ -1,0 +1,46 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/physics/physics_142b6c4a0.h"
+#include "americas/src/sub_story/game/peds/peds_140001000.h"
+#include "americas/src/sub_story/game/task/ai_1402f0b40.h"
+#include "americas/src/sub_story/game/stats/stats_140f975c0.h"
+#include "americas/src/sub_story/game/streaming/streaming_143064f90.h"
+#include "americas/src/sub_story/game/audio/audio_145726a50.h"
+#include "americas/src/sub_story/game/scene/scene_145a0dda0.h"
+#include "americas/src/sub_story/game/scene/scene_145a0ddc0.h"
+
+void class_146333980::sub_142b6c4a0(struct s_1402f1740_32 *a2, void *a3)
+{
+    uint32_t v1, v4, v5, v6, v7;
+    struct s_142b6c4a0_32 *v2;
+    void *v3;
+    uint128_t local_28;
+
+    sub_145726a50(this);
+    v1 = this->f0xa8_32;
+    v2 = *(ptr_u *)&g_14abb6918;
+    if (v1 != 0x1ffff) {
+        v3 = (void *)v2->f0x28_64;
+        v4 = v1 & 0x1ffff;
+        v5 = *(uint32_u *)(v3 + ((uint64_t)v4 << 2));
+        if ((~v5 & v2->f0x30_32) == 0) {
+            if ((v5 & 0x7fe0000) == (v1 & 0xfffe0000)) {
+                if (v4 * v2->f0x8_32 + v2->f0x0_64 == (uint64_t)a2) goto L_b3;
+            }
+        }
+    } else {
+        v3 = (void *)v2->f0x28_64;
+    }
+    v6 = (uint32_t)(((uint64_t)a2 - v2->f0x0_64) / v2->f0x8_32) & 0x1ffff;
+    this->f0xa8_32 = (*(uint32_u *)(v3 + ((uint64_t)v6 << 2)) & 0xfffe0000) | v6;
+L_b3:
+    local_28 = *(uint128_u *)a3;
+    sub_143064f90((void *)this + 888, &local_28);
+    this->f0x4b0_64 = 0;
+    this->sub_145a0ddc0(a2->f0x9c_32);
+    v7 = (uint32_t)sub_145a0dda0(a2->f0xf8_16);
+    if (this->f0x48_32 != v7) {
+        this->f0x48_32 = v7;
+    }
+    return;
+}

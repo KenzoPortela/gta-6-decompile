@@ -1,0 +1,13 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/frontend/frontend_1422c2660.h"
+#include "americas/src/sub_story/game/audio/audio_1405c6160.h"
+#include "americas/src/sub_story/game/frontend/frontend_14588f9e0.h"
+
+void sub_1422c2660(uint64_t a1, struct class_1461a16d0 *a2)
+{
+    if (a2 != NULL) {
+        ((struct class_1461a16d0 *)(a2))->ctor(); return;
+    }
+    return;
+}

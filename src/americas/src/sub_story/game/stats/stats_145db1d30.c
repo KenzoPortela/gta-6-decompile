@@ -1,0 +1,10 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/stats/stats_145db1d30.h"
+#include "americas/src/sub_story/game/network/network_145862880.h"
+#include "americas/src/sub_story/game/network/network_1458628d0.h"
+
+void sub_145db1d30(struct s_1458628d0_0 *a1)
+{
+    sub_1458628d0(a1); return;
+}

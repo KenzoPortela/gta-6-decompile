@@ -1,8 +1,0 @@
-#include "fd_prelude.h"
-#include "imports.h"
-#include "unsorted/1445460a0.h"
-
-uint64_t class_146630030__vf2(void)
-{
-    return 0x216993ea;
-}

@@ -1,0 +1,19 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/weapons/weapons_141f6ac80.h"
+#include "americas/src/sub_story/game/network/network_144d9a260.h"
+
+struct class_1461b1940 *sub_141f6ac80(void)
+{
+    struct class_1461b1940 *v1;
+
+    v1 = (struct class_1461b1940 *)sub_144d9c160(48, 8);
+    if (v1 != NULL) {
+        v1->f0x8_64 = 0;
+        v1->f0x10_8 = 0;
+        v1->f0x28_64 = 0;
+        *(uint128_u *)((void *)v1 + 24) = 0;
+        v1->vt = (void *)&g_1461b1940;
+    }
+    return v1;
+}

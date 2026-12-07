@@ -1,0 +1,12 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/scene/scene_14234ac40.h"
+#include "americas/src/sub_story/game/script/script_1459af310.h"
+
+void sub_14234ac40(uint64_t a1, struct class_1461bd2d0 *a2)
+{
+    if (a2 != NULL) {
+        ((struct class_1461bd2d0 *)(a2))->ctor(); return;
+    }
+    return;
+}

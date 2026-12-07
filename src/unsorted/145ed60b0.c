@@ -1,8 +1,0 @@
-#include "fd_prelude.h"
-#include "imports.h"
-#include "unsorted/145ed60b0.h"
-
-void *sub_145ed60b0(void *a1)
-{
-    return a1 + 576;
-}

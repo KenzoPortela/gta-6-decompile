@@ -1,8 +1,0 @@
-#include "fd_prelude.h"
-#include "imports.h"
-#include "unsorted/1407a9e70.h"
-
-uint64_t sub_1407a9e70(void *a1)
-{
-    return VCALL(a1, 49)(a1);
-}

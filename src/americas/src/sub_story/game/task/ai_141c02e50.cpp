@@ -1,0 +1,36 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/task/ai_141c02e50.h"
+#include "americas/src/sub_story/game/weapons/weapons_141484d20.h"
+#include "americas/src/sub_story/game/task/ai_141b8b340.h"
+#include "americas/src/sub_story/game/renderer/renderer_1451cd980.h"
+#include "americas/src/sub_story/game/streaming/streaming_1458ed5a0.h"
+
+uint64_t class_1465bdcb0::vf8()
+{
+    uint64_t v1, v2, v3;
+
+    if (this->f0x45_8 != 0) {
+        this->f0x45_8 = 0;
+    } else if (((uint32_t (*)(FD_ANYARGS))this->vt->vf2)(this)   == 0) {
+        if ((uint8_t)sub_1451cd980() != 0) {
+            this->vt->vf9(this);
+            this->vt->vf5(this);
+        }
+    }
+    v1 = this->vt->vf12(this);
+    v2 = this->f0x58_64;
+    v3 = this->vt->vf2(this);
+    if ((uint8_t)v1 == 0 || v2 != 0) {
+        if ((uint32_t)v3 != 2) {
+            sub_1458ed5a0(this);
+            v3 = this->vt->vf2(this);
+            if ((uint32_t)v3 == 2) {
+                return sub_141484dd0(this);
+            }
+        }
+    } else if ((uint32_t)v3 != 2) {
+        return this->vt->vf9(this);
+    }
+    return v3;
+}

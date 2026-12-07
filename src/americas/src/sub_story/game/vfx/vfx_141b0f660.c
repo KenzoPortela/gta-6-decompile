@@ -1,0 +1,95 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/vfx/vfx_141b0f660.h"
+#include "americas/src/sub_story/game/peds/peds_140003c10.h"
+#include "americas/src/sub_story/game/network/network_140007980.h"
+#include "americas/src/sub_story/game/system/system_14001ae10.h"
+#include "americas/src/sub_story/game/peds/peds_14004c030.h"
+#include "americas/src/sub_story/game/physics/physics_140054850.h"
+#include "americas/src/sub_story/game/streaming/streaming_1400f7520.h"
+#include "americas/src/sub_story/game/audio/audio_14043b580.h"
+#include "americas/src/sub_story/game/network/network_1407d7f30.h"
+#include "americas/src/sub_story/game/network/network_1407d8140.h"
+#include "americas/src/sub_story/game/network/network_1407d81a0.h"
+#include "americas/src/sub_story/game/renderer/renderer_1452febe0.h"
+#include "americas/src/sub_story/game/renderer/renderer_145761eb0.h"
+
+struct s_141b0f7e0_0 *sub_141b0f660(struct s_141b0f660_0 *a1, uint64_t a2, uint64_t a3)
+{
+    struct s_141b0f660_32 *v1;
+    uint64_t v2, v3, v4, v5, v8, v15, v19;
+    bool v6;
+    uint32_t v7, v13, v14, v17, v18;
+    void *v9, *v16, *v20, *v21;
+    struct s_141b0f7e0_0 *v10;
+    struct s_141b0f660_33 *v11;
+    uint16_t v12;
+    uint64_t local_30;
+    uint64_t local_28;
+
+    v1 = *(ptr_u *)&g_1474558f8;
+    if (v1->f0xc_32 == v1->f0x10_32) {
+        __trap("bp");
+    }
+    v2 = v1->f0x20_64;
+    for (;;) {
+        if ((uint32_t)v2 == 0xfffffe) break;
+        v3 = (uint64_t)(uint32_t)v2 << 2;
+        v4 = (*(uint32_u *)(v1->f0x28_64 + v3) & 0xffffff) | (v2 & 0xffffffff00000000);
+        v5 = atomic_cas64((uint64_t)&v1->f0x20_64, v2, v4);
+        v6 = v2 == v5;
+        if (v2 == v5) {
+            v7 = atomic_add32((uint64_t)&v1->f0x10_32, 1);
+            v8 = v1->f0x28_64 + v3;
+            *(uint32_u *)v8 = *(uint32_u *)v8 | v1->f0x30_32;
+            v9 = (void *)v1->f0x0_64;
+            if (v9 == NULL) break;
+            v10 = v9 + v1->f0x8_32 * (uint32_t)v2;
+            if (v1->f0x18_64 != 0) {
+                sub_14004c030(v1, v10);
+                a3 = (uint32_t)a3;
+            }
+            sub_141b0f7e0(v10, a2, a3);
+            v11 = *(ptr_u *)&g_1474558f8;
+            local_30 = (uint64_t)v10;
+            v12 = ((uint64_t)v10 - v11->f0x0_64) / v11->f0x8_32;
+            v13 = a1->f0x4_32;
+            if (v13 == a1->f0x0_32) {
+                v14 = v13 >> 1;
+                sub_1452febe0(a1, (v13 > 1 ? v14 : 1) + v13, (uint8_t)v14);
+                v15 = a1->f0x4_32;
+            } else {
+                v15 = v13;
+            }
+            v16 = (void *)a1->f0x8_64;
+            a1->f0x4_32 = v15 + 1;
+            *(uint16_u *)(v16 + ((uint64_t)(uint32_t)v15 << 1)) = v12;
+            v17 = a1->f0x14_32;
+            if (v17 == a1->f0x10_32) {
+                v18 = v17 >> 1;
+                sub_145761eb0((void *)a1 + 16, (v17 > 1 ? v18 : 1) + v17, (uint8_t)v18);
+                v19 = a1->f0x14_32;
+            } else {
+                v19 = v17;
+            }
+            v20 = (void *)a1->f0x18_64;
+            a1->f0x14_32 = v19 + 1;
+            v21 = (void *)a1 + 80;
+            *(ptr_u *)(v20 + ((uint64_t)(uint32_t)v19 << 3)) = v10;
+            local_28 = sub_1400f7520(*(uint8_t *)((void *)v10 + 16), *(uint64_u *)((void *)v10 + 56));
+            sub_1407d81a0(v21, &local_28, &local_30);
+            return v10;
+        }
+        v2 = v6 ? v2 : v5;
+    }
+    __trap("bp");
+}
+
+struct s_141b0f7e0_0 *sub_141b0f7e0(struct s_141b0f7e0_0 *a1, uint64_t a2, uint16_t a3)
+{
+    *(uint128_t *)a1 = 0;
+    a1->f0x18_64 = 0;
+    a1->f0x20_32 = 0;
+    sub_1407d8140(a1, a2, 2, a3);
+    return a1;
+}

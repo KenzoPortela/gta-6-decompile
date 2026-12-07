@@ -1,0 +1,22 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/task/ai_145ca5400.h"
+#include "americas/src/sub_story/game/physics/physics_140057650.h"
+#include "americas/src/sub_story/game/frontend/frontend_1403aa8f0.h"
+#include "americas/src/sub_story/game/text/text_1404284e0.h"
+#include "americas/src/sub_story/game/frontend/frontend_140c884b0.h"
+#include "americas/src/sub_story/game/audio/audio_1423827a0.h"
+#include "americas/src/sub_story/game/task/ai_1457678f0.h"
+
+uint64_t sub_145ca5400(void)
+{
+    struct class_14659e650 *v1;
+
+    v1 = *(ptr_u *)&g_14687d328;
+    if (v1 == NULL) {
+        v1 = (struct class_14659e650 *)sub_140c884b0(&g_14687d328, class_1461cbc80__vf6);
+        ((struct class_14659e650 *)(v1))->sub_1403aa8f0(sub_142382ac0, sub_142382af0, sub_142382b00);
+        ((struct class_14659e650 *)(v1))->sub_1404284e0(sub_1457678f0());
+    }
+    return (uint64_t)v1;
+}

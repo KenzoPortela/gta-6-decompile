@@ -1,0 +1,13 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/task/ai_143a6fc70.h"
+#include "americas/src/sub_story/game/task/ai_1419f0ba0.h"
+#include "americas/src/sub_story/game/network/network_144d9a260.h"
+
+struct class_146526bc0 *class_146526bc0::vf0(uint32_t a2)
+{
+    if (a2 != 0) {
+        sub_144d9c130(this, 240);
+    }
+    return this;
+}

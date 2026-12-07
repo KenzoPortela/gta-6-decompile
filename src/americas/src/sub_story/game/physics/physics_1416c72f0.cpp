@@ -1,0 +1,74 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/physics/physics_1416c72f0.h"
+#include "americas/src/sub_story/game/network/network_140004b40.h"
+#include "americas/src/sub_story/game/network/network_140007980.h"
+#include "americas/src/sub_story/game/peds/peds_14004c030.h"
+#include "americas/src/sub_story/game/system/system_14006b940.h"
+#include "americas/src/sub_story/game/camera/camera_1404caea0.h"
+#include "americas/src/sub_story/game/scene/scene_14097a890.h"
+#include "americas/src/sub_story/game/renderer/renderer_140bbee20.h"
+#include "americas/src/sub_story/game/network/network_144d9dab0.h"
+#include "americas/src/sub_story/game/camera/camera_1450c1870.h"
+
+uint64_t class_146630390__vf1(uint64_t a1, uint64_t a2)
+{
+    struct s_1416c72f0_32 *v1;
+    uint64_t v2, v3, v4, v5, v8;
+    bool v6;
+    uint32_t v7;
+    void *v9, *v10;
+
+    sub_140004b40(&g_149e2f378);
+    v1 = *(ptr_u *)&g_149e2f370;
+    if (v1->f0xc_32 != v1->f0x10_32) {
+        v2 = v1->f0x20_64;
+        for (;;) {
+            if ((uint32_t)v2 == 0xfffffe) break;
+            v3 = (uint64_t)(uint32_t)v2 << 2;
+            v4 = (*(uint32_u *)(v1->f0x28_64 + v3) & 0xffffff) | (v2 & 0xffffffff00000000);
+            v5 = atomic_cas64((uint64_t)&v1->f0x20_64, v2, v4);
+            v6 = v2 == v5;
+            if (v2 == v5) {
+                v7 = atomic_add32((uint64_t)&v1->f0x10_32, 1);
+                v8 = v1->f0x28_64 + v3;
+                *(uint32_u *)v8 = *(uint32_u *)v8 | v1->f0x30_32;
+                v9 = (void *)v1->f0x0_64;
+                if (v9 == NULL) break;
+                v10 = v9 + v1->f0x8_32 * (uint32_t)v2;
+                if (v1->f0x18_64 != 0) {
+                    sub_14004c030(v1, v10);
+                }
+                ((struct class_14662da30 *)((struct class_14662da30 *)v10))->ctor(a2);
+                sub_144d9dab0(&g_149e2f378);
+                return (uint64_t)v10;
+            }
+            v2 = v6 ? v2 : v5;
+        }
+        __trap("bp");
+    }
+    v10 = NULL;
+    sub_144d9dab0(&g_149e2f378);
+    return (uint64_t)v10;
+}
+
+struct class_14662da30 *class_14662da30::ctor(uint64_t a2)
+{
+    uint8_t v1;
+
+    ((struct class_1461d2110 *)((struct class_1461d2110 *)this))->ctor(a2);
+    this->vt = (void *)&g_14662da30;
+    this->f0x68_32 = 0;
+    this->f0x6c_16 = this->f0x6c_16 | 0x7ff;
+    v1 = (this->f0x76_8 & 0xe0) | 0xf;
+    this->f0x6e_8 = (this->f0x6e_8 & 0xe0) | 0xf;
+    this->f0x70_32 = 0;
+    this->f0x74_16 = this->f0x74_16 | 0x7ff;
+    this->f0x76_8 = v1;
+    sub_14097abc0((void *)this + 128);
+    this->f0xe0_32 = 0;
+    sub_14097abc0((void *)this + 240);
+    this->f0x150_32 = 0;
+    sub_1450c1870((void *)this + 352);
+    return this;
+}

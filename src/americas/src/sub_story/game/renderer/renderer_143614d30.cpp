@@ -1,0 +1,39 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/renderer/renderer_143614d30.h"
+#include "americas/src/sub_story/game/physics/physics_14004ca20.h"
+#include "americas/src/sub_story/game/renderer/renderer_1400b25e0.h"
+#include "americas/src/sub_story/game/peds/peds_1402191e0.h"
+#include "americas/src/sub_story/game/renderer/renderer_140d7c210.h"
+#include "americas/src/sub_story/game/audio/audio_143614360.h"
+#include "americas/src/sub_story/game/peds/peds_144e6d7e0.h"
+
+uint64_t class_1464760c0::vf6()
+{
+    struct s_143614d30_32 *v1;
+    struct s_1400b25e0_0 *v2;
+
+    v1 = (struct s_143614d30_32 *)this->f0x10_64;
+    if (v1 != NULL) {
+        v1 = (struct s_143614d30_32 *)v1->f0x10_64;
+        if (v1 != NULL) {
+            v1 = (struct s_143614d30_32 *)sub_144e6ea40(*(uint32_u *)((void *)v1 + 156));
+            if (v1 != NULL) {
+                v2 = (struct s_1400b25e0_0 *)sub_144e6e9f0(v1);
+                sub_140d7dcf0((void *)this + 24, v2);
+                sub_1402191e0(v2, 0xbff67458);
+                sub_140d7dd50(v2, 0x77ddbcff);
+                sub_1400b25e0(v2, 0x682331a3);
+                sub_1400b25e0(v2, 0x96d1ed7a);
+                sub_1400b25e0(v2, 0x111e7c1a);
+                sub_1400b25e0(v2, 0xf06c15ce);
+                sub_1400b25e0(v2, 0x8c3f631d);
+                sub_1400b25e0(v2, 0x517bd877);
+                sub_1402191e0(v2, 0x60256e8f);
+                sub_1400b25e0(v2, 0x579657a);
+                return sub_140d7dd50(v2, 0xe9284407);
+            }
+        }
+    }
+    return (uint64_t)v1;
+}

@@ -1,0 +1,17 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/network/network_143a26fc0.h"
+#include "americas/src/sub_story/game/audio/audio_140323870.h"
+#include "americas/src/sub_story/game/network/network_144d9a260.h"
+#include "americas/src/sub_story/game/network/network_145817540.h"
+
+struct s_145817550_0 *sub_143a26fc0(void)
+{
+    struct s_145817550_0 *v1;
+
+    v1 = (struct s_145817550_0 *)sub_144d9c160(16, 4);
+    if (v1 != NULL) {
+        sub_145817550(v1);
+    }
+    return v1;
+}

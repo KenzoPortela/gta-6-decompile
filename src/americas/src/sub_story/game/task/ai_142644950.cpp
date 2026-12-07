@@ -1,0 +1,12 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/task/ai_142644950.h"
+#include "americas/src/sub_story/game/task/ai_141d31a20.h"
+
+void sub_142644950(uint64_t a1, struct class_146406760 *a2)
+{
+    if (a2 == NULL) {
+        return;
+    }
+    ((struct class_146406760 *)(a2))->ctor(); return;
+}

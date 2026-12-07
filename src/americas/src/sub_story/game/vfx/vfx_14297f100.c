@@ -1,0 +1,18 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/vfx/vfx_14297f100.h"
+#include "americas/src/sub_story/game/renderer/FoamTrails.h"
+#include "americas/src/sub_story/game/network/network_144d9a260.h"
+
+void sub_14297f100(void)
+{
+    uint64_t v1;
+
+    if (*(uint8_t *)&g_147bbcc78 == 1) {
+        v1 = *(uint64_u *)&g_147bbcc68;
+        if (v1 != 0) {
+            sub_144d9c130(v1); return;
+        }
+    }
+    return;
+}

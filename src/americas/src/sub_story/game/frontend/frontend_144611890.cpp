@@ -1,0 +1,32 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/frontend/frontend_144611890.h"
+#include "americas/src/sub_story/game/network/network_144d9a260.h"
+
+struct class_146642900 *sub_144611890(void)
+{
+    struct class_146642900 *v1;
+
+    v1 = (struct class_146642900 *)sub_144d9c160(24, 8);
+    if (v1 != NULL) {
+        ((struct class_146642900 *)(v1))->ctor();
+    }
+    return v1;
+}
+
+void sub_1446118c0(uint64_t a1, struct class_146642900 *a2)
+{
+    if (a2 == NULL) {
+        return;
+    }
+    ((struct class_146642900 *)(a2))->ctor(); return;
+}
+
+struct class_146642900 *class_146642900::ctor()
+{
+    this->f0x8_32 = 0xffff0000;
+    this->f0xc_8 = 1;
+    this->vt = (void *)&g_146642900;
+    this->f0x10_64 = 0;
+    return this;
+}

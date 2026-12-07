@@ -1,0 +1,15 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/camera/camera_141f9ffc0.h"
+#include "americas/src/sub_story/game/peds/peds_140001000.h"
+#include "americas/src/sub_story/game/task/ai_1403e32e0.h"
+#include "americas/src/sub_story/game/task/ai_1403e3370.h"
+#include "americas/src/sub_story/game/control/control_1412c9820.h"
+
+int8_t class_146212a90::vf40(struct s_140001440_32 *a2, struct s_1403e32e0_2 *a3)
+{
+    if (a3->f0x150_8 == 0) {
+        return sub_1403e3370(this, a2, a3);
+    }
+    return 1;
+}

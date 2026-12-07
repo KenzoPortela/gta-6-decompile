@@ -1,0 +1,54 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/network/network_143e4d880.h"
+#include "americas/src/sub_story/game/peds/peds_140001000.h"
+#include "americas/src/sub_story/game/frontend/frontend_14239abd0.h"
+
+int32_t class_14655a290__vf10_off1(uint64_t a1, void *a2, struct s_143e4d890_1 *a3)
+{
+    return sub_143e4d890(a2, a3);
+}
+
+int32_t sub_143e4d890(void *a1, struct s_143e4d890_1 *a2)
+{
+    uint64_t v1, v3;
+    void *v2;
+
+    v1 = sub_143e4d8e0(a1, *(uint64_u *)a2->f0x8_64);
+    if ((uint8_t)v1 != 0) {
+        return v1;
+    }
+    v2 = *(ptr_u *)a2->f0x8_64;
+    if (v2 != NULL) {
+        v3 = VCALL(v2, 1)(v2, *(uint32_u *)&g_1498d4ab8);
+        if (v3 != 0) {
+            v1 = *(uint16_u *)v3;
+            *(uint16_u *)a1 = v1;
+            return v1;
+        }
+    }
+    v1 = 0;
+    *(uint16_u *)a1 = v1;
+    return v1;
+}
+
+int8_t sub_143e4d8e0(void *a1, void *a2)
+{
+    uint64_t v1;
+    uint16_t v2;
+    uint8_t v3;
+
+    if (a2 != NULL) {
+        v1 = VCALL(a2, 1)(a2, *(uint32_u *)&g_1498d4b04);
+        if (v1 != 0) {
+            v2 = *(uint16_u *)v1;
+            v3 = 1;
+            *(uint16_u *)a1 = v2;
+            return v3;
+        }
+    }
+    v2 = 0;
+    v3 = 0;
+    *(uint16_u *)a1 = v2;
+    return v3;
+}

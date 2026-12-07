@@ -1,0 +1,12 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/audio/audio_142c29080.h"
+#include "americas/src/sub_story/game/audio/audio_14580f710.h"
+
+void sub_142c29080(uint64_t a1, struct class_14634cb58 *a2)
+{
+    if (a2 != NULL) {
+        ((struct class_14634cb58 *)(a2))->ctor(); return;
+    }
+    return;
+}

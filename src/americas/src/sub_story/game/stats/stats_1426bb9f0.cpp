@@ -1,0 +1,17 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/stats/stats_1426bb9f0.h"
+#include "americas/src/sub_story/game/physics/physics_14086fec0.h"
+#include "americas/src/sub_story/game/peds/peds_1426b9ff0.h"
+
+struct class_14627e650 *class_14627e650::vf140()
+{
+    struct class_14627e650 *v1;
+
+    v1 = (struct class_14627e650 *)sub_140871a00();
+    if (v1 != NULL) {
+        ((struct class_14627e650 *)(v1))->ctor();
+        sub_140872380(this, v1, 1);
+    }
+    return v1;
+}

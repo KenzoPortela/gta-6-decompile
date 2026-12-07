@@ -1,0 +1,36 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/animation/animation_145b573d0.h"
+#include "americas/src/sub_story/game/peds/peds_140001000.h"
+#include "americas/src/sub_story/game/vehicles/vehicles_14378d370.h"
+#include "americas/src/sub_story/game/animation/animation_143795e20.h"
+#include "americas/src/sub_story/game/network/WakeAllConditionVariable.h"
+#include "americas/src/sub_story/game/animation/animation_1457a5800.h"
+
+void sub_145b573d0(uint64_t a1, struct class_14650cb80 *a2)
+{
+    if (a2 == NULL) {
+        return;
+    }
+    ((struct class_14650cb80 *)(a2))->ctor(); return;
+}
+
+struct class_14650cb80 *class_14650cb80::ctor()
+{
+    uint32_t v1;
+
+    this->vt = (void *)&g_14650a740;
+    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+        sub_1455db994();
+    }
+    if (*(uint64_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5192) != 0) {
+        v1 = this->f0x8_32 | 1;
+    } else {
+        v1 = 1;
+    }
+    this->f0x8_32 = v1;
+    this->vt = (void *)&g_14650cb80;
+    this->f0x10_64 = 0;
+    this->f0x18_32 = 0;
+    return this;
+}

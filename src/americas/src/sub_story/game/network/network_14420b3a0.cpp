@@ -1,0 +1,24 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/network/network_14420b3a0.h"
+#include "americas/src/sub_story/game/renderer/renderer_1406b7480.h"
+#include "americas/src/sub_story/game/renderer/renderer_14420b240.h"
+
+void class_1465bd4f0::vf5()
+{
+    uint32_t v1;
+    void *v2;
+    uint64_t v3, v4;
+
+    v1 = this->f0x64_32;
+    if (v1 != 0) {
+        v2 = (void *)this->f0x68_64;
+        v3 = (uint64_t)v1 << 3;
+        v4 = 0;
+        do {
+            sub_1406b7530(*(uint64_u *)(v2 + v4));
+            v4 = v4 + 8;
+        } while (v3 != v4);
+    }
+    return;
+}

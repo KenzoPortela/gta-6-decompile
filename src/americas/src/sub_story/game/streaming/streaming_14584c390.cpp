@@ -1,0 +1,87 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/streaming/streaming_14584c390.h"
+#include "americas/src/sub_story/game/audio/audio_140073030.h"
+#include "americas/src/sub_story/game/peds/peds_14025c8f0.h"
+#include "americas/src/sub_story/game/streaming/streaming_14030ad90.h"
+#include "americas/src/sub_story/game/physics/physics_1408e9f90.h"
+#include "americas/src/sub_story/game/stats/stats_140d9be20.h"
+#include "americas/src/sub_story/game/renderer/renderer_1410c4290.h"
+#include "americas/src/sub_story/game/script/script_14154c800.h"
+#include "americas/src/sub_story/game/network/network_1416e0bc0.h"
+#include "americas/src/sub_story/game/network/network_141a44f30.h"
+#include "americas/src/sub_story/game/frontend/frontend_141b27620.h"
+#include "americas/src/sub_story/game/weapons/weapons_1442460e0.h"
+#include "americas/src/sub_story/game/weapons/weapons_144250470.h"
+#include "americas/src/sub_story/game/streaming/streaming_14584c570.h"
+
+struct class_1465ba280 *class_14664ffb0::vf1()
+{
+    struct class_1465ba280 *v1;
+
+    v1 = (struct class_1465ba280 *)sub_14154c800();
+    if (v1 != NULL) {
+        ((struct class_1465ba280 *)(v1))->ctor(this);
+    }
+    return v1;
+}
+
+struct class_1465ba280 *class_1465ba280::ctor(struct class_14664ffb0 *a2)
+{
+    ((struct class_1465c0720 *)((struct class_1465c0720 *)this))->ctor(a2);
+    this->vt = (void *)&g_1465ba280;
+    return this;
+}
+
+struct class_1465c0720 *class_1465c0720::ctor(struct class_14664ffb0 *a2)
+{
+    void *v1, *v2, *v3, *v4, *v6, *v7, *v8;
+    uint32_t v5;
+    struct s_144246da0_1 *v9;
+
+    ((struct class_1465bef10 *)((struct class_1465bef10 *)this))->ctor(a2);
+    v1 = (void *)this + 192;
+    this->vt = (void *)&g_1465c0720;
+    this->f0x60_64 = (uint64_t)a2;
+    this->f0x68_64 = 3;
+    ((struct class_1465b6450 *)((struct class_1465b6450 *)v1))->ctor();
+    v2 = (void *)this + 432;
+    ((struct class_1466413b0 *)((struct class_1466413b0 *)v2))->ctor();
+    ((struct class_1466413e0 *)((struct class_1466413e0 *)((uint64_t)this + 480)))->ctor();
+    v3 = (void *)this + 528;
+    ((struct class_146641410 *)((struct class_146641410 *)v3))->ctor();
+    ((struct class_146641410 *)((struct class_146641410 *)((uint64_t)this + 560)))->ctor();
+    ((struct class_146641410 *)((struct class_146641410 *)((uint64_t)this + 592)))->ctor();
+    sub_14584c570((void *)this + 624);
+    ((struct class_146641680 *)((struct class_146641680 *)((uint64_t)this + 656)))->ctor();
+    v4 = (void *)this + 816;
+    *(v256_u *)((void *)this + 800) = v256(0, 0, 0, 0);
+    *(v256_u *)((void *)this + 812) = v256(0, 0, 0, 0);
+    this->f0x34c_8 = 1;
+    v5 = this->f0x6c_32;
+    v6 = (void *)this + (uint64_t)v5 * 24;
+    *(ptr_u *)(v6 + 112) = (void *)this + 808;
+    *(ptr_u *)(v6 + 120) = v1;
+    *(uint32_u *)(v6 + 128) = 109;
+    v7 = (void *)this + (uint64_t)(v5 + 1) * 24;
+    *(ptr_u *)(v7 + 112) = v4;
+    *(ptr_u *)(v7 + 120) = v2;
+    *(uint32_u *)(v7 + 128) = 46;
+    this->f0x6c_32 = v5 + 3;
+    v8 = (void *)this + (uint64_t)(v5 + 2) * 24;
+    *(ptr_u *)(v8 + 112) = v4;
+    *(ptr_u *)(v8 + 120) = v3;
+    *(uint32_u *)(v8 + 128) = 44;
+    this->f0x298_32 = 0x93306054;
+    *(uint64_u *)((void *)this + 720) = 0x3f8000003f800000;
+    *(uint64_u *)((void *)this + 728) = 0x3f8000003f800000;
+    *(v256_u *)((void *)this + 736) = v256(0, 0, 0, 0);
+    this->f0x300_64 = 0;
+    *(uint64_u *)((void *)this + 704) = 1;
+    *(uint64_u *)((void *)this + 712) = 0;
+    v9 = *(ptr_u *)(this->f0x48_64 + 16);
+    if (v9 != NULL) {
+        sub_144246da0(this, v9);
+    }
+    return this;
+}

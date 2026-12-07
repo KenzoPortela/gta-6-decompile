@@ -1,0 +1,10 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/text/text_143d675b0.h"
+#include "americas/src/sub_story/game/network/network_140007980.h"
+#include "americas/src/sub_story/game/peds/peds_144f3e760.h"
+
+uint64_t sub_143d675b0(struct s_144f3ea40_0 *a1, uint64_t a2)
+{
+    return sub_144f3ea40(a1, a2);
+}

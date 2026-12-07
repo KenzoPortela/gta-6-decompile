@@ -1,0 +1,19 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/peds/peds_144e3f9d0.h"
+#include "americas/src/sub_story/game/peds/peds_1400c8190.h"
+#include "americas/src/sub_story/game/scene/scene_144dd11e0.h"
+
+int32_t sub_144e3f9d0(uint32_t a1)
+{
+    struct s_144e3f9d0_32 *v1;
+    uint32_t v2;
+
+    v1 = (struct s_144e3f9d0_32 *)sub_144dd11e0(a1);
+    if (v1 == NULL) {
+        v2 = 0;
+    } else {
+        v2 = (v1->f0x306_8 & 2) >> 1;
+    }
+    return v2;
+}

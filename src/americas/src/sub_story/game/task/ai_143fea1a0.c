@@ -1,0 +1,24 @@
+#include "fd_prelude.h"
+#include "imports.h"
+#include "americas/src/sub_story/game/task/ai_143fea1a0.h"
+#include "americas/src/sub_story/game/peds/peds_140001000.h"
+#include "americas/src/sub_story/3rdparty/scaleform/scaleform_140a990c0.h"
+#include "americas/src/sub_story/game/streaming/streaming_144e98dd0.h"
+
+void sub_143fea1a0(void *a1, uint16_t a2)
+{
+    struct s_143fea1a0_32 *v1;
+    void *v2;
+    uint16_t local_c;
+
+    v1 = *(ptr_u *)&g_14abb6918;
+    if ((~*(uint32_u *)(v1->f0x28_64 + ((uint64_t)a2 << 2)) & v1->f0x30_32) == 0) {
+        v2 = (void *)v1->f0x0_64;
+        if (v2 != NULL) {
+            if ((uint8_t)sub_140a99180(*(uint32_u *)(v2 + a2 * v1->f0x8_32 + 156), &local_c) != 0) {
+                sub_144e98dd0(a1 + 40, local_c, 0);
+            }
+        }
+    }
+    return;
+}
