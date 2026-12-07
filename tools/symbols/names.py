@@ -86,6 +86,37 @@ class Bodies:
         return "\n".join(lines[s:e])
 
 
+VERB_RE = re.compile(r"^(?:Get|Set|Is|Has|Can|Do|Add|Remove|Update|Create|Delete|Find|On|Send|Query|Load|Save)[A-Z]")
+TYPE_RE = re.compile(r"^\S.*\bclass_([0-9a-f]+)(?:::|__)vf(\d+)\(void\)\n\{\n    return (?:\(\w+(?: \*)?\))?\"([A-Za-z][A-Za-z0-9_]{3,48})\";\n\}", re.M)
+
+
+def type_name_classes():
+    hits = collections.defaultdict(dict)
+    for root, _, files in os.walk(SRC):
+        for fn in files:
+            if not fn.endswith((".c", ".cpp")):
+                continue
+            with open(os.path.join(root, fn), errors="replace") as f:
+                text = f.read()
+            if "return (uint64_t)\"" not in text and "return \"" not in text:
+                continue
+            for v, slot, name in TYPE_RE.findall(text):
+                hits[int(slot)][int(v, 16)] = name
+    out = {}
+    for slot, by_cls in hits.items():
+        names = list(by_cls.values())
+        if len(by_cls) < 3 or len(set(names)) < len(names) * 0.9:
+            continue
+        if sum(1 for n in names if VERB_RE.match(n)) > len(names) / 3:
+            continue
+        for v, name in by_cls.items():
+            if names.count(name) > 1 or VERB_RE.match(name):
+                continue
+            full = f"rage::{name}" if re.match(r"^[a-z]{2,5}[A-Z_]", name) else name
+            out[v] = (full, f"its virtual method {slot} returns the type name \"{name}\", as {len(by_cls) - 1} other classes' do with theirs")
+    return out
+
+
 def main():
     b = Bodies()
     tables = {}
@@ -226,6 +257,12 @@ def main():
         if v in tables and tables[v]["name_source"] == "address":
             records.append({"class": hex(v), "name": name, "by": BY, "note": f"inferred: {why}"})
             cls_names.pop(v, None)
+    for v, (name, why) in type_name_classes().items():
+        if v in tables and tables[v]["name_source"] == "address" and v not in fixed_cls:
+            records.append({"class": hex(v), "name": name, "by": BY, "note": f"inferred: {why}"})
+            cls_label[v] = name
+            cls_names.pop(v, None)
+            fixed_cls[v] = (name, why)
     taken = set(cls_label.values())
     named = len(fixed_cls)
     for v, ps in sorted(cls_names.items()):

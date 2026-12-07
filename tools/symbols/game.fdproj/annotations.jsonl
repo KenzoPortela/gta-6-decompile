@@ -44,7 +44,7 @@
 {"global":"0x14924f850","name":"g_CoverMetaDataStore","by":"names.py","note":"inferred: its initializer sub_145920ce0 constructs it with the name \"CoverMetaDataStore\""}
 {"func":"0x145920ce0","name":"dynamic_initializer_for_g_CoverMetaDataStore","by":"names.py","note":"inferred: .CRT$XCU initializer that constructs g_CoverMetaDataStore"}
 {"global":"0x1498cbaa8","name":"g_FwdbStore","by":"names.py","note":"inferred: its initializer sub_141ed0060 constructs it with the name \"fwdbStore\""}
-{"global":"0x1498d49e0","name":"g_KitMetaDataStore","by":"names.py","note":"inferred: its initializer sub_141ed0060 constructs it with the name \"KitMetaDataStore\""}
+{"func":"0x141ed0060","name":"dynamic_initializer_for_g_FwdbStore","by":"names.py","note":"inferred: .CRT$XCU initializer that constructs g_FwdbStore"}
 {"global":"0x149dd7bc8","name":"g_ScriptStore","by":"names.py","note":"inferred: its initializer sub_14298b0e0 constructs it with the name \"ScriptStore\""}
 {"func":"0x14298b0e0","name":"dynamic_initializer_for_g_ScriptStore","by":"names.py","note":"inferred: .CRT$XCU initializer that constructs g_ScriptStore"}
 {"global":"0x14a9ec9e8","name":"g_AnimSceneStore","by":"names.py","note":"inferred: its initializer sub_142b8fb20 constructs it with the name \"AnimSceneStore\""}
@@ -260,6 +260,63 @@
 {"func":"0x145533f20","name":"inflate_table","by":"names.py","note":"inferred: zlib inflate_table(): called by inflate, linked right after inflate_fast as inftrees.c follows inffast.c"}
 {"class":"0x1466315c0","name":"Scaleform::Render::HAL","by":"names.py","note":"inferred: its virtual method's marker is \"virtual Scaleform::Render::HAL::PopMask\""}
 {"class":"0x146590010","name":"Scaleform::Render::D3D12::HAL","by":"names.py","note":"inferred: derives from Scaleform::Render::HAL and its methods carry HAL:: profiler markers"}
+{"class":"0x146306630","name":"rage::ptxu_CloudVolume","by":"names.py","note":"inferred: its virtual method 5 returns the type name \"ptxu_CloudVolume\", as 29 other classes' do with theirs"}
+{"class":"0x146306870","name":"rage::ptxu_GameObject","by":"names.py","note":"inferred: its virtual method 5 returns the type name \"ptxu_GameObject\", as 29 other classes' do with theirs"}
+{"class":"0x1463066d0","name":"rage::ptxu_Decal","by":"names.py","note":"inferred: its virtual method 5 returns the type name \"ptxu_Decal\", as 29 other classes' do with theirs"}
+{"class":"0x146306c50","name":"rage::ptxu_ZCull","by":"names.py","note":"inferred: its virtual method 5 returns the type name \"ptxu_ZCull\", as 29 other classes' do with theirs"}
+{"class":"0x146306a70","name":"rage::ptxu_Liquid","by":"names.py","note":"inferred: its virtual method 5 returns the type name \"ptxu_Liquid\", as 29 other classes' do with theirs"}
+{"class":"0x146306b10","name":"rage::ptxu_River","by":"names.py","note":"inferred: its virtual method 5 returns the type name \"ptxu_River\", as 29 other classes' do with theirs"}
+{"class":"0x1463069d0","name":"rage::ptxu_Light","by":"names.py","note":"inferred: its virtual method 5 returns the type name \"ptxu_Light\", as 29 other classes' do with theirs"}
+{"class":"0x146306bb0","name":"rage::ptxu_Wind","by":"names.py","note":"inferred: its virtual method 5 returns the type name \"ptxu_Wind\", as 29 other classes' do with theirs"}
+{"class":"0x1466d18e0","name":"rage::ptxd_Trail","by":"names.py","note":"inferred: its virtual method 5 returns the type name \"ptxd_Trail\", as 29 other classes' do with theirs"}
+{"class":"0x1466d1fd0","name":"rage::ptxu_ModifierCull","by":"names.py","note":"inferred: its virtual method 5 returns the type name \"ptxu_ModifierCull\", as 29 other classes' do with theirs"}
+{"class":"0x1466d17a0","name":"rage::ptxd_Model","by":"names.py","note":"inferred: its virtual method 5 returns the type name \"ptxd_Model\", as 29 other classes' do with theirs"}
+{"class":"0x1466d2110","name":"rage::ptxu_ModifierForce","by":"names.py","note":"inferred: its virtual method 5 returns the type name \"ptxu_ModifierForce\", as 29 other classes' do with theirs"}
+{"class":"0x1466d1c00","name":"rage::ptxu_CameraEvolution","by":"names.py","note":"inferred: its virtual method 5 returns the type name \"ptxu_CameraEvolution\", as 29 other classes' do with theirs"}
+{"class":"0x1466d21b0","name":"rage::ptxu_ModifierTint","by":"names.py","note":"inferred: its virtual method 5 returns the type name \"ptxu_ModifierTint\", as 29 other classes' do with theirs"}
+{"class":"0x1466d1840","name":"rage::ptxd_Sprite","by":"names.py","note":"inferred: its virtual method 5 returns the type name \"ptxd_Sprite\", as 29 other classes' do with theirs"}
+{"class":"0x1466d2070","name":"rage::ptxu_ModifierRestrict","by":"names.py","note":"inferred: its virtual method 5 returns the type name \"ptxu_ModifierRestrict\", as 29 other classes' do with theirs"}
+{"class":"0x1466d1df0","name":"rage::ptxu_Colour","by":"names.py","note":"inferred: its virtual method 5 returns the type name \"ptxu_Colour\", as 29 other classes' do with theirs"}
+{"class":"0x1466d24d0","name":"rage::ptxu_Velocity","by":"names.py","note":"inferred: its virtual method 5 returns the type name \"ptxu_Velocity\", as 29 other classes' do with theirs"}
+{"class":"0x1466d1a20","name":"rage::ptxu_Attractor","by":"names.py","note":"inferred: its virtual method 5 returns the type name \"ptxu_Attractor\", as 29 other classes' do with theirs"}
+{"class":"0x1466d2430","name":"rage::ptxu_UvDistortion","by":"names.py","note":"inferred: its virtual method 5 returns the type name \"ptxu_UvDistortion\", as 29 other classes' do with theirs"}
+{"class":"0x1466d1f30","name":"rage::ptxu_MatrixWeight","by":"names.py","note":"inferred: its virtual method 5 returns the type name \"ptxu_MatrixWeight\", as 29 other classes' do with theirs"}
+{"class":"0x1466d1980","name":"rage::ptxu_Acceleration","by":"names.py","note":"inferred: its virtual method 5 returns the type name \"ptxu_Acceleration\", as 29 other classes' do with theirs"}
+{"class":"0x1466d2250","name":"rage::ptxu_Noise","by":"names.py","note":"inferred: its virtual method 5 returns the type name \"ptxu_Noise\", as 29 other classes' do with theirs"}
+{"class":"0x1466d1ac0","name":"rage::ptxu_Age","by":"names.py","note":"inferred: its virtual method 5 returns the type name \"ptxu_Age\", as 29 other classes' do with theirs"}
+{"class":"0x1466d2390","name":"rage::ptxu_Size","by":"names.py","note":"inferred: its virtual method 5 returns the type name \"ptxu_Size\", as 29 other classes' do with theirs"}
+{"class":"0x1466d22f0","name":"rage::ptxu_Rotation","by":"names.py","note":"inferred: its virtual method 5 returns the type name \"ptxu_Rotation\", as 29 other classes' do with theirs"}
+{"class":"0x1466d1b60","name":"rage::ptxu_AnimateTexture","by":"names.py","note":"inferred: its virtual method 5 returns the type name \"ptxu_AnimateTexture\", as 29 other classes' do with theirs"}
+{"class":"0x1466d1d50","name":"rage::ptxu_Collision","by":"names.py","note":"inferred: its virtual method 5 returns the type name \"ptxu_Collision\", as 29 other classes' do with theirs"}
+{"class":"0x1466d1e90","name":"rage::ptxu_Dampening","by":"names.py","note":"inferred: its virtual method 5 returns the type name \"ptxu_Dampening\", as 29 other classes' do with theirs"}
+{"class":"0x146306770","name":"rage::ptxu_FogVolume","by":"names.py","note":"inferred: its virtual method 5 returns the type name \"ptxu_FogVolume\", as 29 other classes' do with theirs"}
+{"class":"0x14673fbf0","name":"NetStatusEvent","by":"names.py","note":"inferred: its virtual method 25 returns the type name \"NetStatusEvent\", as 2 other classes' do with theirs"}
+{"class":"0x14673d360","name":"Event","by":"names.py","note":"inferred: its virtual method 25 returns the type name \"Event\", as 2 other classes' do with theirs"}
+{"class":"0x146740c60","name":"TimerEvent","by":"names.py","note":"inferred: its virtual method 25 returns the type name \"TimerEvent\", as 2 other classes' do with theirs"}
+{"class":"0x1463c8f20","name":"StaticZoneClipSelectionRule","by":"names.py","note":"inferred: its virtual method 4 returns the type name \"StaticZoneClipSelectionRule\", as 2 other classes' do with theirs"}
+{"class":"0x1463c8fb0","name":"RectangularZone","by":"names.py","note":"inferred: its virtual method 4 returns the type name \"RectangularZone\", as 2 other classes' do with theirs"}
+{"class":"0x1463c8f70","name":"CircularZone","by":"names.py","note":"inferred: its virtual method 4 returns the type name \"CircularZone\", as 2 other classes' do with theirs"}
+{"class":"0x14639c610","name":"EarlyResetTrackingActivation","by":"names.py","note":"inferred: its virtual method 69 returns the type name \"EarlyResetTrackingActivation\", as 4 other classes' do with theirs"}
+{"class":"0x14639d130","name":"Penalty","by":"names.py","note":"inferred: its virtual method 69 returns the type name \"Penalty\", as 4 other classes' do with theirs"}
+{"class":"0x14639bf60","name":"Binding","by":"names.py","note":"inferred: its virtual method 69 returns the type name \"Binding\", as 4 other classes' do with theirs"}
+{"class":"0x14639dce0","name":"RollingReset","by":"names.py","note":"inferred: its virtual method 69 returns the type name \"RollingReset\", as 4 other classes' do with theirs"}
+{"class":"0x14639d840","name":"Resetable","by":"names.py","note":"inferred: its virtual method 69 returns the type name \"Resetable\", as 4 other classes' do with theirs"}
+{"class":"0x146402540","name":"CrimeReport","by":"names.py","note":"inferred: its virtual method 10 returns the type name \"CrimeReport\", as 15 other classes' do with theirs"}
+{"class":"0x146402600","name":"Penned","by":"names.py","note":"inferred: its virtual method 10 returns the type name \"Penned\", as 15 other classes' do with theirs"}
+{"class":"0x146402660","name":"InteriorEscape","by":"names.py","note":"inferred: its virtual method 10 returns the type name \"InteriorEscape\", as 15 other classes' do with theirs"}
+{"class":"0x1464026c0","name":"FishFlee","by":"names.py","note":"inferred: its virtual method 10 returns the type name \"FishFlee\", as 15 other classes' do with theirs"}
+{"class":"0x146402720","name":"Flock","by":"names.py","note":"inferred: its virtual method 10 returns the type name \"Flock\", as 15 other classes' do with theirs"}
+{"class":"0x1464027e0","name":"FleeGoal","by":"names.py","note":"inferred: its virtual method 10 returns the type name \"FleeGoal\", as 15 other classes' do with theirs"}
+{"class":"0x146402840","name":"GameShapeEscape","by":"names.py","note":"inferred: its virtual method 10 returns the type name \"GameShapeEscape\", as 15 other classes' do with theirs"}
+{"class":"0x14640a890","name":"Traffic","by":"names.py","note":"inferred: its virtual method 10 returns the type name \"Traffic\", as 15 other classes' do with theirs"}
+{"class":"0x14640a830","name":"Cower","by":"names.py","note":"inferred: its virtual method 10 returns the type name \"Cower\", as 15 other classes' do with theirs"}
+{"class":"0x146402480","name":"Trapped","by":"names.py","note":"inferred: its virtual method 10 returns the type name \"Trapped\", as 15 other classes' do with theirs"}
+{"class":"0x1464024e0","name":"Town","by":"names.py","note":"inferred: its virtual method 10 returns the type name \"Town\", as 15 other classes' do with theirs"}
+{"class":"0x1464022f0","name":"TakeVehicle","by":"names.py","note":"inferred: its virtual method 10 returns the type name \"TakeVehicle\", as 15 other classes' do with theirs"}
+{"class":"0x146402350","name":"Scenario","by":"names.py","note":"inferred: its virtual method 10 returns the type name \"Scenario\", as 15 other classes' do with theirs"}
+{"class":"0x1464023b0","name":"InteriorCover","by":"names.py","note":"inferred: its virtual method 10 returns the type name \"InteriorCover\", as 15 other classes' do with theirs"}
+{"class":"0x146402420","name":"Hide","by":"names.py","note":"inferred: its virtual method 10 returns the type name \"Hide\", as 15 other classes' do with theirs"}
+{"class":"0x1464025a0","name":"BurstFly","by":"names.py","note":"inferred: its virtual method 10 returns the type name \"BurstFly\", as 15 other classes' do with theirs"}
 {"class":"0x1461cf6b0","name":"CTextMetaDataStore","by":"names.py","note":"inferred: objects of it are named \"TextMetaDataStore\""}
 {"class":"0x1461cfe30","name":"CClipStore","by":"names.py","note":"inferred: objects of it are named \"ClipStore\""}
 {"class":"0x1461cff40","name":"CAnimStore","by":"names.py","note":"inferred: objects of it are named \"AnimStore\""}
