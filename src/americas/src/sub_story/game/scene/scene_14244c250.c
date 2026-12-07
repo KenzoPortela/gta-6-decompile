@@ -61,7 +61,7 @@ __regs_t sub_14244c250(struct s_14244c250_0 *a1, uint64_t a2)
         v5 = v2 + ((uint64_t)((uint32_t)v4 & 0x7fffffff) << 2);
         v6 = *(uint32_u *)v5;
         v7 = (uint64_t)v6 & 0x1ffff;
-        if (v7 != 0x1ffff) {
+        if (__builtin_expect(!!(v7 != 0x1ffff), 1)) {
             v8 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v6 >> 17) & 0x1f) << 3));
             if (v8 != NULL) {
                 v9 = *(uint32_u *)(v8->f0x28_64 + (v7 << 2));
@@ -115,7 +115,7 @@ void sub_14244c340(struct s_14244c340_0 *a1, struct s_14244c340_1 *a2)
         v8 = (void *)v5->f0x0_64;
         if (v8 == NULL) goto continue_b9;
         v9 = v8 + (uint32_t)v4 * v5->f0x8_32;
-        if ((uint8_t)sub_1455ac0c0(a1->f0xc_32, a1->f0x10_64, v9) == 0) {
+        if (__builtin_expect(!!((uint8_t)sub_1455ac0c0(a1->f0xc_32, a1->f0x10_64, v9) == 0), 1)) {
             sub_14244c0f0(a1, v9);
         }
     continue_b9:
@@ -160,7 +160,7 @@ void sub_14244c410(struct s_14244c410_0 *a1, void *a2)
         local_58 = v4;
         v6 = sub_14555db10(&local_58, v5, &local_68);
         v7 = *(uint64_u *)a2;
-        if ((uint8_t)v6 != 0) {
+        if (__builtin_expect(!!((uint8_t)v6 != 0), 0)) {
             sub_14244c250(v1, v7); return;
         }
         v8 = v1->f0x0_32;
@@ -243,7 +243,7 @@ int8_t sub_14244c600(struct s_1451d3ae0_0 *a1, void *a2)
     v5 = v4 + ((uint64_t)v2 << 1);
     v3 = ((uint64_t)v2 & 0xffffffffffffff00) | 1;
     for (;;) {
-        if (((uint8_t)v3 & 1) == 0) {
+        if (__builtin_expect(!!(((uint8_t)v3 & 1) == 0), 0)) {
             v4 = v4 + 2;
             if (v4 == v5) {
                 return 0;
@@ -403,8 +403,8 @@ struct s_14244c8c0_0 *sub_14244c8c0(struct s_14244c8c0_0 *a1, struct s_14244c8c0
 
 int32_t sub_14244ca10(int32_t a1)
 {
-    int32_t v1, v3, v6;
-    uint32_t v2, v4, v7, v8, v11, v12, v13, v14, v16, v17, v19, v21, v22, v23, v25, v26, v30;
+    uint32_t v1, v3, v6;
+    int32_t v2, v4, v7, v8, v11, v12, v13, v14, v16, v17, v19, v21, v22, v23, v25, v26, v30;
     bool v5;
     uint64_t v9, v10, v29;
     struct s_14244ca10_33 *v15;

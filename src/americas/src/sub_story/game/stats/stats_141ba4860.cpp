@@ -92,8 +92,8 @@ struct s_141ba49b0_0 *sub_141ba49b0(struct s_141ba49b0_0 *a1, uint32_t a2)
     a1->f0x8_64 = 0;
     v2 = sub_144f97130((uint32_t)((v1 << 2) + 4));
     a1->f0x10_64 = v2;
-    v3 = v1 << 1;
     v4 = v1 * 112;
+    v3 = v1 << 1;
     a1->f0x18_64 = v2 + v3 + 2;
     a1->f0x20_16 = 0;
     a1->f0x26_16 = a2;
@@ -127,8 +127,8 @@ struct s_141ba4a70_0 *sub_141ba4a70(struct s_141ba4a70_0 *a1, uint32_t a2)
     a1->f0x8_64 = 0;
     v2 = sub_144f97130((uint32_t)((v1 << 2) + 4));
     a1->f0x10_64 = v2;
-    v3 = v1 << 1;
     v4 = v1 * 560;
+    v3 = v1 << 1;
     a1->f0x18_64 = v2 + v3 + 2;
     a1->f0x20_16 = 0;
     a1->f0x24_16 = a2;
@@ -164,7 +164,7 @@ void sub_141ba4b30(uint32_t a1, uint32_t a2)
     v2 = (uint64_t)a1 * 1040;
     v3 = sub_144d9c140(16, v2);
     v4 = a2;
-    if (a2 != 0) {
+    if (__builtin_expect(!!(a2 != 0), 0)) {
         v5 = v4 * 1040;
         v6 = ((char *)(v1)) + 816;
         local_68 = (uint64_t)v6;

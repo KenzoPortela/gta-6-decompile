@@ -22,7 +22,7 @@ float sub_14528ef30(float a1)
     float v1;
 
     v1 = a1 + a1;
-    if (!(1.0f > v1)) {
+    if (__builtin_expect(!!(!(1.0f > v1)), 0)) {
         return f32_fma(v1 + -1.0f, 1.5f - a1, 0.5f);
     }
     return v1 * a1;

@@ -22,7 +22,7 @@ int32_t sub_145c3be40(void)
 
     *(uint16_u *)&g_14a1e8718 = 0;
     v1 = *(uint32_u *)&g_14a1e8700;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = *(ptr_u *)&g_14a1e8708;
         v3 = (uint64_t)v1 * 272;
         v4 = 0;

@@ -30,7 +30,7 @@ int32_t sub_1413cfe10(struct s_1413cfe10_0 *a1, void *a2)
 
     v1 = *(uint128_t *)a2;
     v2 = a1->f0x90_32;
-    if (as_f32((uint32_t)v1) > 0.0f) {
+    if (__builtin_expect(!!(as_f32((uint32_t)v1) > 0.0f), 0)) {
         v3 = v2 | 4;
     } else {
         v3 = v2 & 0xfffffffb;
@@ -38,7 +38,7 @@ int32_t sub_1413cfe10(struct s_1413cfe10_0 *a1, void *a2)
     v4 = v_fcmp_olt32x4(0, v1);
     v5 = movemask32x4(v4);
     v6 = (v3 & 0xfffffff7) + ((uint64_t)((v5 & 2) >> 1) << 3);
-    if ((v5 & 4) != 0) {
+    if (__builtin_expect(!!((v5 & 4) != 0), 0)) {
         v7 = v6 | 0x400;
     } else {
         v7 = v6 & 0xfffffbff;

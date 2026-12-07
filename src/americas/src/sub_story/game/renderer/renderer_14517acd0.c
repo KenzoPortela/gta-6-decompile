@@ -15,11 +15,11 @@ void sub_14517acd0(void *a1, void *a2, struct s_14517acd0_2 *a3, struct s_14517a
 
     v1 = a5;
     v2 = a6;
-    if (a3->f0x12330_64 != (uint64_t)a4) {
+    if (__builtin_expect(!!(a3->f0x12330_64 != (uint64_t)a4), 1)) {
         a3->f0x12330_64 = (uint64_t)a4;
-        if (a3->f0x123b0_64 != (uint64_t)a4) {
+        if (__builtin_expect(!!(a3->f0x123b0_64 != (uint64_t)a4), 1)) {
             v3 = a3->f0x12520_64;
-            if (a4 == NULL) {
+            if (__builtin_expect(!!(a4 == NULL), 1)) {
                 a3->f0x12520_64 = v3 | 0x480b90000;
                 goto L_14517ad2f;
             }
@@ -33,12 +33,12 @@ void sub_14517acd0(void *a1, void *a2, struct s_14517acd0_2 *a3, struct s_14517a
         v4 = (struct s_14517acd0_32 *)a4->f0x8_64;
         v5 = (struct s_14517acd0_32 *)a3->f0x12328_64;
         if (v5 != v4) {
-            if (v5 == NULL) {
+            if (__builtin_expect(!!(v5 == NULL), 0)) {
                 v6 = 0x700001f0ff;
             } else {
                 v7 = (void *)v5->f0x30_64;
                 v8 = (void *)v4->f0x30_64;
-                if (((v8 == NULL) | (v7 == NULL)) != 0 || *(uint64_u *)v7 != *(uint64_u *)v8 || v4->f0x50_8 != v5->f0x50_8) {
+                if (__builtin_expect(!!(((v8 == NULL) | (v7 == NULL)) != 0 || *(uint64_u *)v7 != *(uint64_u *)v8 || v4->f0x50_8 != v5->f0x50_8), 0)) {
                     v9 = 4113;
                 } else {
                     v9 = 0;
@@ -72,8 +72,8 @@ L_14517ad2f:
     }
     v17 = (struct s_14517acd0_32 *)a4->f0x8_64;
     v18 = (struct s_14517acd0_32 *)a3->f0x12328_64;
-    if (v18 != v17) {
-        if (v18 == NULL) {
+    if (__builtin_expect(!!(v18 != v17), 0)) {
+        if (__builtin_expect(!!(v18 == NULL), 0)) {
             v19 = 0x700001f0ff;
         } else {
             v20 = (void *)v18->f0x30_64;
@@ -108,7 +108,7 @@ L_14517ad2f:
     if ((*(uint8_t *)(v29 + 10) & 8) != 0) {
         v30 = *(uint8_t *)(v29 + 9);
         v31 = a3->f0x12368_32;
-        if (v31 != v30) {
+        if (__builtin_expect(!!(v31 != v30), 0)) {
             a3->f0x12368_32 = v30;
             a3->f0x12520_64 = ((uint32_t)(a3->f0x123e8_32 != v30) << 25) | (a3->f0x12520_64 & 0xfffffffffdffffff);
         }

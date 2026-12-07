@@ -7,7 +7,7 @@ void sub_144116a50(struct s_144116a50_0 *a1, uint32_t a2)
 {
     uint32_t v1, v2;
     uint64_t v3, v4, v5, v8;
-    uint16_t v6;
+    int16_t v6;
     void *v7;
 
     v1 = a2 & 0x1ffff;

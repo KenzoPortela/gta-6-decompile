@@ -14,7 +14,7 @@ int8_t sub_145efe520(void *a1)
     bool v10, v24;
 
     v1 = *(uint16_u *)&g_1498cc682;
-    if (v1 != 0xffff) {
+    if (__builtin_expect(!!(v1 != 0xffff), 0)) {
         *(uint32_u *)a1 = *(uint32_u *)(*(uint64_u *)&g_1498cc670 + v1 * *(uint32_u *)&g_1498cc67c);
         v2 = *(uint16_u *)&g_1498cc682;
         v3 = *(uint32_u *)&g_1498cc67c;

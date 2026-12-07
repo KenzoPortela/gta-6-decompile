@@ -13,7 +13,7 @@ void *sub_1455bef60(void)
 
     if (*(uint8_t *)&g_14876a0d8 == 1 && *(uint8_t *)&g_14876a180 == 1) {
         v1 = *(ptr_u *)(g_14876a260 + ((1 - *(uint32_u *)&g_14876a128) << 3));
-        if (v1 != NULL) {
+        if (__builtin_expect(!!(v1 != NULL), 0)) {
             return v1;
         }
     }

@@ -13,8 +13,8 @@ void sub_1454841f0(int32_t a1, void *a2, void *a3, uint128_t a4, uint64_t a5)
     v1 = a5;
     *(uint64_u *)&local_98[32] = 0x3f800000;
     *(uint64_u *)&local_98[40] = 0;
-    *(uint64_u *)&local_98[48] = 0x3f80000000000000;
     *(uint64_u *)&local_98[56] = 0;
+    *(uint64_u *)&local_98[48] = 0x3f80000000000000;
     *(uint64_u *)&local_98[64] = 0;
     *(uint64_u *)&local_98[72] = 0x3f800000;
     *(uint128_t *)&local_98[80] = 0;
@@ -29,7 +29,7 @@ void sub_1454841f0(int32_t a1, void *a2, void *a3, uint128_t a4, uint64_t a5)
     v5 = 0;
     v6 = 0;
     do {
-        if ((*(uint32_u *)(v3 + ((uint64_t)((uint32_t)v5 >> 5) << 2)) >> ((uint32_t)v5 & 0x1f)) & 1) {
+        if (__builtin_expect(!!((*(uint32_u *)(v3 + ((uint64_t)((uint32_t)v5 >> 5) << 2)) >> ((uint32_t)v5 & 0x1f)) & 1), 0)) {
             v7 = *(uint64_u *)a2 + (v5 << 2);
             *(float_u *)v7 = v4 * *(float_u *)v7;
             v8 = *(uint64_u *)a3 + v6;
@@ -55,7 +55,7 @@ void sub_1454842e0(int32_t a1, void *a2, struct s_1454842e0_2 *a3)
     v2 = 0;
     v3 = 0.0f;
     do {
-        if ((*(uint32_u *)(v1 + ((uint64_t)((uint32_t)v2 >> 5) << 2)) >> ((uint32_t)v2 & 0x1f)) & 1) {
+        if (__builtin_expect(!!((*(uint32_u *)(v1 + ((uint64_t)((uint32_t)v2 >> 5) << 2)) >> ((uint32_t)v2 & 0x1f)) & 1), 0)) {
             v4 = v3 + *(float_u *)(a2 + (v2 << 2));
             a3->f0x0_f32 = v4;
             v3 = v4;

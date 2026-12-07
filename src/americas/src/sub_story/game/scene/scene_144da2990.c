@@ -10,7 +10,7 @@ void sub_144da2990(uint8_t a1, struct s_144da29d0_0 *a2)
 {
     uint64_t v1;
 
-    if (a1 > 46) {
+    if (__builtin_expect(!!(a1 > 46), 0)) {
         sub_144da29d0(a2); return;
     }
     v1 = (uint64_t)a1 & 0x3f;
@@ -60,10 +60,10 @@ void sub_144da2a30(struct s_144da2a30_0 *a1, int32_t a2)
     if (v1 == 0) {
         return;
     }
-    v2 = *(uint64_u *)&g_149fe5f78;
     v3 = *(uint64_u *)&g_149fe64f0;
-    v4 = (int8_t)a1->f0x80_8;
+    v2 = *(uint64_u *)&g_149fe5f78;
     v5 = (a2 < 0 ? v3 : v2) + v1;
+    v4 = (int8_t)a1->f0x80_8;
     v6 = *(ptr_u *)(*(uint64_u *)(v5 + 40) + 16);
     v7 = v4 + 1;
     v8 = v6->f0x14_32 & 0x7fff;
@@ -71,7 +71,7 @@ void sub_144da2a30(struct s_144da2a30_0 *a1, int32_t a2)
     *(uint64_u *)((void *)a1 + (v4 << 3) + 64) = v8 != 0 ? (uint64_t)v6 : 0;
     v9 = *(uint32_u *)(v5 + 28);
     v10 = v9 & 0x7fffffff;
-    if (v10 != 0) {
+    if (__builtin_expect(!!(v10 != 0), 0)) {
         v11 = v9;
         v12 = v10;
         v13 = v7;
@@ -101,7 +101,7 @@ void sub_144da2af0(struct s_144da2af0_0 *a1, uint8_t a2, int32_t a3)
     struct s_144da2af0_32 *v4, *v5;
     int32_t v7, v16;
     uint8_t v8, v11, v12, v13;
-    int8_t v9;
+    uint8_t v9;
     struct s_144da2af0_34 *v14;
 
     v1 = (uint32_t)a3 & 0x7fffffff;
@@ -119,7 +119,7 @@ void sub_144da2af0(struct s_144da2af0_0 *a1, uint8_t a2, int32_t a3)
         do {
             v7 = v5->f0x1c_32;
             r11 = (uint64_t)(uint32_t)v7 & 0x7fffffff;
-            if (r11 == 0) {
+            if (__builtin_expect(!!(r11 == 0), 0)) {
                 v5 = NULL;
                 break;
             }
@@ -133,7 +133,7 @@ void sub_144da2af0(struct s_144da2af0_0 *a1, uint8_t a2, int32_t a3)
         v10 = v9;
         v11 = (v4 != v5) & v8;
         v8 = v11;
-        if (v11 == 1) {
+        if (__builtin_expect(!!(v11 == 1), 0)) {
             v12 = v9 + 1;
             a1->f0x80_8 = v12;
             v9 = v12;
@@ -187,7 +187,7 @@ void sub_144da2c10(struct s_144da2c10_0 *a1, uint8_t a2, int32_t a3)
     v2 = *(uint64_u *)&g_149fe5f78;
     v3 = *(uint64_u *)&g_149fe64f0;
     v4 = a3 < 0 ? v3 : v2;
-    if (a2 == 0) {
+    if (__builtin_expect(!!(a2 == 0), 1)) {
         return;
     }
     v5 = (struct s_144da2c10_32 *)(v4 + v1);

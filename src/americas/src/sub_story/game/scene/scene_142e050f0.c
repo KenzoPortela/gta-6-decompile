@@ -105,11 +105,11 @@ int32_t sub_142e050f0(struct s_142e050f0_0 *a1, uint32_t a2, struct s_142e050f0_
     v18 = (uint32_t)(((uint64_t)a3 - v17->f0x0_64) / v17->f0x8_32) & 0x1ffff;
     v19 = *(uint32_u *)(v17->f0x28_64 + ((uint64_t)v18 << 2)) & 0xfffe0000;
     v20 = v2->f0x14_32;
-    if (v20 == v2->f0x10_32) {
+    if (__builtin_expect(!!(v20 == v2->f0x10_32), 0)) {
         v21 = (v20 > 1 ? v20 >> 1 : 1) + v20;
         v22 = sub_144d9c140(4, (uint64_t)v21 << 2);
         v23 = v2->f0x14_32;
-        if (v23 != 0) {
+        if (__builtin_expect(!!(v23 != 0), 0)) {
             v24 = (void *)v2->f0x18_64;
             v25 = (uint64_t)v23 << 2;
             v26 = 0;
@@ -179,7 +179,7 @@ int32_t sub_142e05400(struct s_142e05400_0 *a1, uint32_t a2)
     }
     v5 = (uint64_t)v3 - (uint64_t)v2;
     v6 = v5 >> 2;
-    if ((int32_t)(uint32_t)(v5 >> 2) >= 0) {
+    if (__builtin_expect(!!((int32_t)(uint32_t)(v5 >> 2) >= 0), 0)) {
         v7 = v1 - 1;
         if (v7 == (uint32_t)(v5 >> 2)) {
             v8 = v7;

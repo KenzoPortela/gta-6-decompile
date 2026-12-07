@@ -12,11 +12,11 @@ int8_t sub_1455adaf0(struct s_1455adaf0_0 *a1, void *a2, int32_t a3)
     float v9, v10, v13, v14, v15, v17, v18, v21, v22, v23, v28, v29, v32, v33, v34;
 
     v1 = a1->f0x270_8;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         v2 = 1;
     } else {
         v3 = (void *)a1 + 320;
-        if (a3 >= 1) {
+        if (__builtin_expect(!!(a3 >= 1), 1)) {
             v4 = (uint32_t)v1 << 4;
             v5 = (uint64_t)(uint32_t)a3 << 4;
             v6 = 0;

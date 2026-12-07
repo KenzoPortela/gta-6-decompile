@@ -11,7 +11,7 @@ uint64_t sub_1418b6310(uint32_t a1, uint32_t a2)
 
 uint64_t sub_1418b6320(uint32_t a1, uint32_t a2)
 {
-    if (a1 == 0 || a2 == 0) {
+    if (__builtin_expect(!!(a1 == 0 || a2 == 0), 0)) {
         return 0;
     }
     return sub_1418b6330(a1, a2);
@@ -26,7 +26,7 @@ uint64_t sub_1418b6330(uint32_t a1, uint32_t a2)
     uint32_t v8;
 
     v1 = (struct s_1418b6330_32 *)sub_142c1e480(a1);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         return 0;
     }
     v2 = v1->f0xf0_16;
@@ -43,7 +43,7 @@ uint64_t sub_1418b6330(uint32_t a1, uint32_t a2)
         v4 = v8 >= a2 ? v6 : ~v6 + v4;
         v5 = v8 < a2 ? (uint64_t)v7 + 40 : v5;
     } while ((int64_t)v4 > 0);
-    if (v5 != (uint64_t)v3 + (uint64_t)v2 * 40 && *(uint32_u *)v5 == a2) {
+    if (__builtin_expect(!!(v5 != (uint64_t)v3 + (uint64_t)v2 * 40 && *(uint32_u *)v5 == a2), 0)) {
         return v5 + 8;
     }
     return 0;

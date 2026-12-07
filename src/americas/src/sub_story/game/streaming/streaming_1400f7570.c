@@ -14,7 +14,7 @@ void sub_1400f7570(struct s_1400f7570_0 *a1)
     sub_1400f7640(a1);
     sub_1400f75f0(a1);
     sub_1400f75b0(a1);
-    if (a1->f0x22_16 != 0) {
+    if (__builtin_expect(!!(a1->f0x22_16 != 0), 0)) {
         v1 = a1->f0x18_64;
         if (v1 != 0) {
             sub_144d9c130(v1); return;
@@ -28,7 +28,7 @@ void sub_1400f75b0(struct s_1400f75b0_0 *a1)
     uint32_t v1;
 
     v1 = (a1->f0x10_32 >> 2) & 3;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         sub_144de8220((void *)a1 + 40); return;
     }
     if (v1 == 1) {

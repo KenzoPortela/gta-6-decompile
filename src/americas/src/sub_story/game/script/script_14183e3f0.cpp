@@ -62,9 +62,9 @@ void sub_14183e4d0(void *a1, uint32_t a2, struct s_14183e4d0_2 *a3)
         ((fn_t)v2)(((uint64_t)v1 + 15) & 0xfffffffffffffff0);
     }
     v3 = a3->f0x0_64;
-    if (v3 == 0) {
+    if (__builtin_expect(!!(v3 == 0), 0)) {
         v4 = a3->f0x8_64;
-        if (v4 != 0) {
+        if (__builtin_expect(!!(v4 != 0), 0)) {
             *(uint64_u *)(((uint64_t)v1 + 15) & 0xfffffffffffffff0) = v4;
             v1->f0x50_64 = (uint64_t)sub_14095eb60;
             v1->f0x58_64 = (uint64_t)sub_145220e00;
@@ -75,8 +75,8 @@ void sub_14183e4d0(void *a1, uint32_t a2, struct s_14183e4d0_2 *a3)
     } else {
         ((fn_t)a3->f0x10_64)(((uint64_t)v1 + 15) & 0xfffffffffffffff0, v3);
         v1->f0x50_64 = a3->f0x8_64;
-        v1->f0x58_64 = a3->f0x10_64;
         v1->f0x60_64 = a3->f0x18_64;
+        v1->f0x58_64 = a3->f0x10_64;
     }
     return;
 }

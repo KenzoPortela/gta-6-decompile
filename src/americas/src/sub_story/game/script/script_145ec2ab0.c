@@ -15,7 +15,7 @@ void sub_145ec2ab0(struct s_145ec2ab0_0 *a1)
         return;
     }
     v2 = (struct s_145ec2ab0_32 *)a1->f0xa0_64;
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 0)) {
         v2->f0x10_64 = (uint64_t)&g_14a1efc38;
         *(uint64_u *)&g_14a1efc50 = a1->f0xa0_64;
         a1->f0xa0_64 = (uint64_t)&g_14a1efc38;

@@ -17,7 +17,7 @@ void sub_145371310(void *a1, void *a2, void *a3, void *a4, uint32_t a5, uint32_t
 
     v1 = a5;
     v2 = a6;
-    if (v2 > 3) {
+    if (__builtin_expect(!!(v2 > 3), 1)) {
         v3 = a4 - 2;
         v4 = *(uint128_t *)(a3 + ((uint32_t)*(uint16_u *)v3 << 4));
         v5 = v_fsub32x4(*(uint128_t *)(a3 + ((uint32_t)*(uint16_u *)(a4 - 4) << 4)), v4);

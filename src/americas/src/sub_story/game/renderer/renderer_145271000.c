@@ -11,13 +11,13 @@
 
 uint64_t sub_145271000(struct s_145271000_0 *a1, uint64_t a2, uint8_t a3, void *a4)
 {
-    uint32_t v1;
+    int32_t v1;
     uint64_t v2;
     struct s_145271000_32 *v3;
     uint8_t v4;
 
     v1 = (uint32_t)a3 - 1;
-    if (v1 > 22) {
+    if (__builtin_expect(!!(v1 > 22), 1)) {
         return   a2;
     }
     switch ((uint64_t)v1) {

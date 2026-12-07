@@ -18,7 +18,7 @@ int32_t sub_1438e9c20(struct s_1438e9c20_0 *a1, void *a2, uint8_t a3)
     v6 = v_fadd32x4(v_fmuladd32x4(v_fadd32x4(*(uint128_t *)((void *)a1 + 128), *(uint128_u *)((void *)a1 + 112)), u128(0xbf000000bf000000, 0xbf000000bf000000), v_fsub32x4(*(uint128_t *)a2, *(uint128_u *)((void *)a1 + 96))), v5);
     v7 = v_fmin_x86_32x4(v_fmax_x86_32x4(v6, 0), v_fmuladd32x4(v5, u128(0x4000000040000000, 0x4000000040000000), u128(0xb58637bdb58637bd, 0xb58637bdb58637bd)));
     if (a3 != 0) {
-        if ((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(v7, v6)) & 7) != 0) {
+        if (__builtin_expect(!!((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(v7, v6)) & 7) != 0), 0)) {
             return 0xffffffff;
         }
     }

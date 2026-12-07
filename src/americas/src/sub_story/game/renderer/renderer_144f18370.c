@@ -214,7 +214,7 @@ void sub_144f18910(uint16_t a1, void *a2, void *a3, void *a4, uint64_t a5)
     v2 = (uint32_t)a1 << 4;
     v3 = *(float_u *)(g_14758aecc + v2);
     v4 = f32_unordered(v3, 3.4028235e38f);
-    if (f32_lessgreater(v3, 3.4028235e38f) || v4) {
+    if (__builtin_expect(!!(f32_lessgreater(v3, 3.4028235e38f) || v4), 0)) {
         v5 = *(uint128_t *)(g_14758aec0 + v2);
         v6 = v_fsub32x4(*(uint128_t *)a4, v_shuffle32x4(v5, v5, 2, 2, 6, 6));
         v7 = v_fsub32x4(*(uint128_t *)a3, v_shuffle32x4(v5, v5, 1, 1, 5, 5));

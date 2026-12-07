@@ -42,7 +42,7 @@ uint64_t sub_1455c0e00(struct s_1455c0e00_0 *a1, struct s_1455c0e00_1 *a2)
         } while (v13 > 3);
         v3 = v12 - 1;
     }
-    if ((uint32_t)v3 != 2) {
+    if (__builtin_expect(!!((uint32_t)v3 != 2), 0)) {
         if ((uint32_t)v3 != 1) {
             v17 = *(ptr_u *)v10;
             v18 = *(ptr_u *)v17;

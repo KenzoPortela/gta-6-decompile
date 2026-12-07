@@ -167,7 +167,7 @@ struct class_14659e650 *class_1465e8fc0__vf1(void)
 
 void sub_144351280(uint64_t a1, struct class_1465e5e10 *a2)
 {
-    if (a2 != NULL) {
+    if (__builtin_expect(!!(a2 != NULL), 0)) {
         ((struct class_1465e5e10 *)(a2))->ctor(); return;
     }
     return;
@@ -338,7 +338,7 @@ void class_1465e5e00::dtor()
 
 void sub_144351530(uint64_t a1, struct class_1465e5df0 *a2)
 {
-    if (a2 != NULL) {
+    if (__builtin_expect(!!(a2 != NULL), 0)) {
         ((struct class_1465e5df0 *)(a2))->ctor(); return;
     }
     return;

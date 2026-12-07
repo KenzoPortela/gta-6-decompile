@@ -89,7 +89,7 @@ void *sub_144ff0c60(uint32_t a1)
         }
         v5 = v3;
     } while (v5 > 0);
-    if ((uint64_t)v4 != (uint64_t)v2 + ((uint32_t)((uint64_t)v1 * 9) << 4) && *(uint32_u *)v4 == a1) {
+    if (__builtin_expect(!!((uint64_t)v4 != (uint64_t)v2 + ((uint32_t)((uint64_t)v1 * 9) << 4) && *(uint32_u *)v4 == a1), 0)) {
         return v4 + 16;
     }
     return NULL;
@@ -100,7 +100,7 @@ void sub_144ff0cc0(uint32_t a1)
     struct s_144ff0cc0_32 *v1;
 
     v1 = (struct s_144ff0cc0_32 *)sub_144ff0ce0(a1);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v1->f0x18_32 = 0;
     }
     return;

@@ -15,7 +15,7 @@ void sub_145099650(struct s_145099650_0 *a1, struct s_145099650_1 *a2, uint32_t 
     struct s_145099650_32 *v1;
     void *v2, *v4, *v8, *v12, *v23, *v24, *v25, *v28, *v29, *v30, *v32, *v33, *v38;
     struct s_145099650_33 *v3;
-    uint32_t v5, v9, v10, v11, v14, v15, v16, v17, v20, v27, v37, v39;
+    int32_t v5, v9, v10, v11, v14, v15, v16, v17, v20, v27, v37, v39;
     uint64_t v6, v7, v22, v31;
     uint128_t v13, v18;
     struct s_145099650_34 *v19;
@@ -193,8 +193,8 @@ uint64_t sub_1450998e0(struct s_1450998e0_0 *a1, struct s_1450998e0_1 *a2, uint3
         *(uint128_u *)a2 = 0;
         return v1;
     }
-    v2 = (struct s_1450998e0_32 *)a1->f0x0_64;
     v3 = (uint64_t)a3 | 0x1a00000000;
+    v2 = (struct s_1450998e0_32 *)a1->f0x0_64;
     v4 = v1;
     v5 = v2;
     do {
@@ -241,7 +241,7 @@ float sub_1450999c0(void *a1, uint32_t a2, uint32_t a3, uint32_t a4, uint32_t a5
     struct s_1401db730_0 *v1;
     struct s_1450999c0_32 *v2;
     uint64_t v3;
-    uint32_t v4;
+    int32_t v4;
     uint8_t v5;
     bool v6;
     uint128_t v7, v8, v9, v11;
@@ -256,7 +256,7 @@ float sub_1450999c0(void *a1, uint32_t a2, uint32_t a3, uint32_t a4, uint32_t a5
     if (!(((uint32_t)sub_145099b30((uint32_t)v3) >> (a2 & 0x1f)) & 1)) {
         return as_f32((uint32_t)0x3f800000);
     }
-    if ((uint32_t)v3 != 5) {
+    if (__builtin_expect(!!((uint32_t)v3 != 5), 0)) {
         v4 = (uint32_t)v3 - 1;
         if (v4 > 5) {
             v5 = 0;
@@ -264,7 +264,7 @@ float sub_1450999c0(void *a1, uint32_t a2, uint32_t a3, uint32_t a4, uint32_t a5
         }
         switch ((uint64_t)v4) {
         case 0: case 2:
-            if (a2 == 2) {
+            if (__builtin_expect(!!(a2 == 2), 0)) {
                 return as_f32((uint32_t)0);
             }
             v5 = 0;
@@ -286,20 +286,20 @@ float sub_1450999c0(void *a1, uint32_t a2, uint32_t a3, uint32_t a4, uint32_t a5
     } else {
         v6 = a2 == 0;
     }
-    if (a2 == 2) {
+    if (__builtin_expect(!!(a2 == 2), 0)) {
         return as_f32((uint32_t)0);
     }
     v5 = v6;
 L_b5:
     v7 = sub_145027d60(a1, a3);
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 1)) {
         if (v5 == 0) {
             return as_f32((uint32_t)v7);
         }
         return as_f32((uint32_t)insert128(0x3f800000, as_u32(1.0f - as_f32((uint32_t)v7)), 0, 32));
     }
     v8 = sub_1401db730(v2, a3);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v9 = sub_1401db730(v1, a3);
     } else {
         v9 = 0x3f800000;

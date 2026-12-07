@@ -22,8 +22,8 @@ int32_t class_146514a70::vf8(struct s_140007b80_0 *a2)
     v2 = 0;
     do {
         v3 = ((struct s_1407b64d0_34 *)(*(ptr_u *)(((char *)((void *)v1)) + (v2 << 3) + 8)));
-        v4 = a2->f0x0_64;
         v5 = v3->f0x0_32;
+        v4 = a2->f0x0_64;
         v6 = v3->f0x38_32;
         v7 = a2->f0x8_64;
         if (v4 == 0) {

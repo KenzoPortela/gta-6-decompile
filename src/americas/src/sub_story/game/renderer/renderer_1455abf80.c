@@ -12,10 +12,10 @@ void sub_1455abf80(struct class_1461d96f0 *a1)
 
     v1 = a1->f0x390_32;
     v2 = v1 < 4;
-    if (v1 == 4) {
+    if (__builtin_expect(!!(v1 == 4), 1)) {
         return;
     }
-    if (!v2) {
+    if (__builtin_expect(!!(!v2), 1)) {
         v3 = 4;
         a1->f0x390_32 = v3;
         return;

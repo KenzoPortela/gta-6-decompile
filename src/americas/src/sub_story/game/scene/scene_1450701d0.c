@@ -13,7 +13,7 @@ int8_t sub_1450701d0(uint32_t a1, void *a2)
     uint64_t v3;
     struct s_1450701d0_33 *v4;
 
-    if ((a1 & 0x3e0000) == 0x60000) {
+    if (__builtin_expect(!!((a1 & 0x3e0000) == 0x60000), 0)) {
         v1 = *(uint16_u *)(*(uint64_u *)&g_14abbeed8 + ((uint64_t)((a1 & 0x1ffff) * *(uint32_u *)&g_14abbeecc + 56) << 1));
         if (v1 != 0xffff) {
             v2 = *(ptr_u *)&g_14abbeee8;

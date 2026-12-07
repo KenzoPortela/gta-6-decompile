@@ -51,7 +51,7 @@ uint64_t class_146203c80__vf3(void)
     uint8_t v3;
 
     v1 = ((struct s_140001550_33 *)(*(ptr_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3))));
-    if (*(int32_u *)&g_1476d1e34 > (int32_t)v1->f0x4_32) {
+    if (__builtin_expect(!!(*(int32_u *)&g_1476d1e34 > (int32_t)v1->f0x4_32), 0)) {
         sub_1455db8cc(&g_1476d1e34);
         if (*(uint32_u *)&g_1476d1e34 != -1) {
             v1 = (struct s_142633370_33 *)__clobbered_rcx;
@@ -81,7 +81,7 @@ uint64_t class_146203c80__vf3(void)
 int32_t class_146203c80::vf6(struct s_1404e3040_0 *a2, struct s_140003730_35 *a3)
 {
     uint64_t rbp;
-    uint64_t v1, v3, v4, v5, v7, v8, v9, v11, v12, v16, v18, v19, v21, v22;
+    int64_t v1, v3, v4, v5, v7, v8, v9, v11, v12, v16, v18, v19, v21, v22;
     int32_t v2, v6, v10, v17;
     uint32_t v13, v14, v15, v20;
 
@@ -168,7 +168,7 @@ L_b21:
     }
     v21 = sub_1404e4b00(a2, ((void *)("VehLabel")));
     if ((uint8_t)v21 != 0) {
-        if ((int32_t)v15 >= 1) {
+        if (__builtin_expect(!!((int32_t)v15 >= 1), 1)) {
             v22 = 19;
             for (;;) {
                 v21 = ((int8_t (*)(FD_ANYARGS))sub_1404e39d0)(a2, 0, *(uint32_u *)(((char *)((void *)this)) + (v22 << 2)));
@@ -287,7 +287,7 @@ uint64_t class_146203cf0__vf3(void)
     uint8_t v3;
 
     v1 = ((struct s_140001550_33 *)(*(ptr_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3))));
-    if (*(int32_u *)&g_1476d1e58 > (int32_t)v1->f0x4_32) {
+    if (__builtin_expect(!!(*(int32_u *)&g_1476d1e58 > (int32_t)v1->f0x4_32), 0)) {
         sub_1455db8cc(&g_1476d1e58);
         if (*(uint32_u *)&g_1476d1e58 != -1) {
             v1 = (struct s_1426337c0_33 *)__clobbered_rcx;
@@ -465,24 +465,24 @@ int8_t class_146203cf0::vf10(int32_t a2, void *a3)
     uint64_t v1;
 
     if (a2 < -336918830) {
-        if (a2 == -1540871615) {
+        if (__builtin_expect(!!(a2 == -1540871615), 0)) {
             v1 = this->f0x44_32;
         } else if (a2 == -875551801) {
             v1 = this->f0x4c_32;
         } else {
-            if (a2 != -655258832) {
+            if (__builtin_expect(!!(a2 != -655258832), 0)) {
                 return 0;
             }
             v1 = this->f0x40_32;
         }
     } else if (a2 > 706916507) {
-        if (a2 == 706916508) {
-            v1 = this->f0x48_32;
-        } else {
+        if (!(a2 == 706916508)) {
             if (a2 != 797562634) {
                 return 0;
             }
             v1 = this->f0x58_32;
+        } else {
+            v1 = this->f0x48_32;
         }
     } else if (a2 == -336918830) {
         v1 = this->f0x50_32;

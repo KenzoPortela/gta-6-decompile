@@ -7,7 +7,7 @@
 
 void sub_145c07960(uint32_t a1)
 {
-    if (a1 == 32) {
+    if (__builtin_expect(!!(a1 == 32), 1)) {
         sub_145c07980(); return;
     }
     if (a1 == 2) {
@@ -24,9 +24,9 @@ void sub_145c07980(void)
     bool v9;
 
     v1 = *(uint32_u *)&g_1492dff90;
-    v2 = *(ptr_u *)&g_1492dff98;
     v3 = v1 << 4;
-    if (v3 != 0) {
+    v2 = *(ptr_u *)&g_1492dff98;
+    if (__builtin_expect(!!(v3 != 0), 0)) {
         v4 = 0;
         for (;;) {
             if (!sub_overflow_s8(0, *(uint8_t *)(v2 + (uint64_t)(v4 >> 4) * 1296 + (v4 & 0xf)))) break;
@@ -41,13 +41,13 @@ void sub_145c07980(void)
         v4 = 0;
     }
     v6 = (uint64_t)(v4 >> 4) * 1296 + (v4 & 0xf) * 80;
-    if (v6 == (uint64_t)(v1 & 0xfffffff) * 1296) {
+    if (__builtin_expect(!!(v6 == (uint64_t)(v1 & 0xfffffff) * 1296), 1)) {
         sub_141dfa1b0(); return;
     }
     v7 = v2 + (v6 + 16);
     for (;;) {
         sub_142b331a0(v7 + 8);
-        if (v4 != v3) {
+        if (__builtin_expect(!!(v4 != v3), 0)) {
             v8 = v4 + 1;
             for (;;) {
                 v9 = v8 == v3;

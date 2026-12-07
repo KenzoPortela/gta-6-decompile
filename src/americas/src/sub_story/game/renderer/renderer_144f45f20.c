@@ -13,15 +13,15 @@ void sub_144f45f20(struct s_144f45f20_0 *a1, struct s_144f45f20_1 *a2, uint32_t 
     v4 = (uint64_t)(a3 >> 2) << 4;
     a2->f0x8_64 = v3 == 0 ? v3 : v3 + v2;
     v5 = a1->f0x10_64;
-    if (v5 == 0) {
+    if (__builtin_expect(!!(v5 == 0), 1)) {
         v6 = 0;
     } else {
         v6 = v5 + v4;
     }
     a2->f0x10_64 = v6;
     v7 = a1->f0x18_64;
-    v8 = v1 << 2;
     a2->f0x18_64 = v7 == 0 ? v7 : v7 + v4;
+    v8 = v1 << 2;
     a2->f0x28_64 = a1->f0x28_64 + v8;
     a2->f0x20_64 = v8 + a1->f0x20_64;
     a2->f0x30_64 = a1->f0x30_64 + v4;

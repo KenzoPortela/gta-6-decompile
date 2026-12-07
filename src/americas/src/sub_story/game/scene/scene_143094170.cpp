@@ -96,7 +96,7 @@ uint64_t class_1463c9000::vf1(void *a2, struct s_1400016d0_33 *a3, void *a4, uin
     uint8_t local_50[8];
 
     v1 = (void *)sub_144d9f7c0(a3->f0x9c_32);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         return (uint64_t)v1;
     }
     v2 = (struct s_1430942e0_33 *)a5;
@@ -143,7 +143,7 @@ uint128_t sub_143094410(void *a1, void *a2, uint32_t a3)
     if (v2 != NULL) {
         sub_144fbdf60(v2, &local_68);
         v1 = local_68;
-        if ((v2->f0x96_8 & 0x40) != 0) {
+        if (__builtin_expect(!!((v2->f0x96_8 & 0x40) != 0), 0)) {
             v1 = v1 ^ u128(0x8000000080000000, 0x8000000080000000);
         }
     }

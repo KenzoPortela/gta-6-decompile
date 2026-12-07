@@ -50,7 +50,7 @@ uint64_t class_1463a3730::vf4(struct s_140221a80_32 *a2)
         return sub_144e6e530(v1, ((struct s_1400704c0_1 *)(a2)));
     }
     v2 = (void *)sub_144e6ea20(((struct s_14004dc20_0 *)(a2)), this->f0x10_32);
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 1)) {
         return 0;
     }
     VCALL(v2, 15)(v2, &local_128);

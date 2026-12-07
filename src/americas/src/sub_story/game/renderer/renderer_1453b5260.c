@@ -6,7 +6,7 @@
 void sub_1453b5260(struct s_1453b5260_0 *a1, struct s_1453b5260_1 *a2)
 {
     struct s_1453b5260_32 *v1;
-    uint64_t v2, v6, v10, v12, v14, v16, v18, v22, v26, v28, v30, v32, v34, v38, v40, v42;
+    int64_t v2, v6, v10, v12, v14, v16, v18, v22, v26, v28, v30, v32, v34, v38, v40, v42;
     uint8_t v3, v7, v11, v15, v19, v23, v27, v31, v35, v39;
     uint32_t v4, v20;
     void *v5, *v9, *v13, *v17, *v21, *v25, *v29, *v33, *v37, *v41;
@@ -40,7 +40,7 @@ void sub_1453b5260(struct s_1453b5260_0 *a1, struct s_1453b5260_1 *a2)
         v12 = *(uint64_u *)(*(uint64_u *)(a1->f0x8_64 + ((uint64_t)*(uint16_u *)(v14 - 8) << 3)) + *(uint16_u *)(v13 + (uint64_t)*(uint16_u *)v13 * 24 + (uint64_t)*(uint16_u *)(v14 - 6) * 24 + 12));
     }
     v15 = *(uint8_t *)(v2 + 30);
-    if (v15 == 0) {
+    if (__builtin_expect(!!(v15 == 0), 1)) {
         v16 = 0;
     } else {
         v17 = (void *)v1->f0xc88_64;

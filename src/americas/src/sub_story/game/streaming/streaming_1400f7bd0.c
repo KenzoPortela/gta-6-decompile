@@ -6,7 +6,7 @@ int8_t sub_1400f7bd0(struct s_1400f7bd0_0 *a1)
 {
     uint16_t v1;
     void *v2;
-    uint8_t v3, v6, v7;
+    int8_t v3, v6, v7;
     uint64_t v4;
     bool v5;
 

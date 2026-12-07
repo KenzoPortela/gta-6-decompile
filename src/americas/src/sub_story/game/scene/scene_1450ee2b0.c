@@ -40,7 +40,7 @@ void sub_1450ee300(struct s_1450ee300_0 *a1)
         v5 = a1->f0x84_32;
         sub_1402338e0(v5, a1->f0x88_64);
     }
-    if (a1->f0xe8_64 != 0) {
+    if (__builtin_expect(!!(a1->f0xe8_64 != 0), 0)) {
         v6 = a1->f0xa4_32;
         sub_1402338e0(v6, a1->f0xa8_64); return;
     }

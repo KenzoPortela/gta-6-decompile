@@ -170,7 +170,7 @@ uint64_t sub_1423273a0(struct class_1461ba970 *a1)
 
     *(uint32_u *)&local_28[24] = 0;
     v1 = (struct s_144dda200_0 *)a1->f0x50_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = 0;
     } else {
         v2 = ((uint64_t (*)(FD_ANYARGS))sub_1423273e0)(v1, local_28);

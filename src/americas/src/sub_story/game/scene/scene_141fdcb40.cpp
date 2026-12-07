@@ -11,7 +11,7 @@ int8_t class_14637d720::sub_141fdcb40()
     uint64_t v3, v4;
     struct s_141fdcb40_32 *v5;
 
-    if (this->f0xa8_16 != 0 || this->f0x68_16 != 0 || this->f0x58_16 != 0 || this->f0xe8_16 != 0 || this->f0x38_16 != 0 || this->f0x48_16 != 0) {
+    if (__builtin_expect(!!(this->f0xa8_16 != 0 || this->f0x68_16 != 0 || this->f0x58_16 != 0 || this->f0xe8_16 != 0 || this->f0x38_16 != 0 || this->f0x48_16 != 0), 1)) {
         return 1;
     }
     v1 = this->f0x98_16;
@@ -33,7 +33,7 @@ int8_t class_14637d720::sub_141fdcb40()
             return 1;
         }
         v4 = v4 + 8;
-        if (v3 == v4) {
+        if (__builtin_expect(!!(v3 == v4), 1)) {
             return 0;
         }
         rax = NULL;

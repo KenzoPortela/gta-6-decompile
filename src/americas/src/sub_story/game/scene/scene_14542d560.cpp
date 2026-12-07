@@ -14,7 +14,7 @@ uint64_t class_14619c4b0::vf7()
     uint64_t v3, v4, v6;
 
     v1 = this->f0x8_32;
-    if (v1 != 2) {
+    if (__builtin_expect(!!(v1 != 2), 0)) {
         if (v1 == 0) {
             v2 = (void *)sub_144e76200();
             return VCALL(v2, 16)(v2, 1, 1);
@@ -27,9 +27,9 @@ uint64_t class_14619c4b0::vf7()
     } else {
         v5 = (void *)sub_144e76200();
         v6 = *(uint64_u *)(*(uint64_u *)v5 + 128);
-        if (v6 != (uint64_t)class_1465adf70__vf20) {
+        if (__builtin_expect(!!(v6 != (uint64_t)class_1465adf70__vf20), 0)) {
             v7 = (rsi & 0xffffffffffffff00) | 1;
-            if (((uint8_t (*)(FD_ANYARGS))((fn_t)v6))(v5, 1, 1)   != 0) {
+            if (__builtin_expect(!!(((uint8_t (*)(FD_ANYARGS))((fn_t)v6))(v5, 1, 1)   != 0), 0)) {
                 return v7;
             }
         } else {

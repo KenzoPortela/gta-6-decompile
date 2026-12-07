@@ -11,7 +11,7 @@ void *sub_1413361f0(struct s_1413361f0_0 *a1)
     void *v3;
 
     v1 = a1->f0x8_8;
-    if ((v1 & 2) != 0) {
+    if (__builtin_expect(!!((v1 & 2) != 0), 0)) {
         a1->f0x8_8 = v1 & 0xfd;
         v2 = *(ptr_u *)&g_14abcc310;
         v2->vt->vf12__purecall(v2, a1->f0x10_64);

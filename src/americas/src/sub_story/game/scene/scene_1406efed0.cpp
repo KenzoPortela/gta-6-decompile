@@ -30,11 +30,11 @@ __regs_t sub_1406efee0(struct class_1462f8ca0 *a1)
     uint128_t local_a8;
     uint128_t local_98;
 
-    if ((uint8_t)sub_1406f0340(((struct s_14026efb0_33 *)(a1))) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_1406f0340(((struct s_14026efb0_33 *)(a1))) == 0), 1)) {
         sub_1406f0330(((struct s_1406f0330_0 *)(((char *)((void *)a1)) + 1504)));
         return __tailcall(sub_1406f0330(((struct s_1406f0330_0 *)(((char *)((void *)a1)) + 1600))));
     }
-    if ((uint8_t)sub_1428143b0(a1) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_1428143b0(a1) == 0), 0)) {
         sub_142814430(((struct s_1406f0330_0 *)(((char *)((void *)a1)) + 1504)), a1->f0x108_64);
         return __tailcall(sub_142814430(((struct s_1406f0330_0 *)(((char *)((void *)a1)) + 1600)), a1->f0x108_64));
     }
@@ -43,7 +43,7 @@ __regs_t sub_1406efee0(struct class_1462f8ca0 *a1)
     v3 = ((int8_t (*)(FD_ANYARGS))sub_142814440)(a1,   &v4);
     v5 = (struct s_1406efee0_32 *)a1->f0x108_64;
     v6 = sub_144da28f0(v5->f0x9c_32);
-    if ((uint8_t)v6 == 0) {
+    if (__builtin_expect(!!((uint8_t)v6 == 0), 1)) {
         return __regs(  v6,   v4);
     }
     local_98 = 0;
@@ -76,7 +76,7 @@ __regs_t sub_1406efee0(struct class_1462f8ca0 *a1)
     v14 = 0.8f * v11;
     v15 = 0.8f * v8;
     v16 = (uint64_t)v13 & 0x1ffff;
-    if (v16 != 0x1ffff) {
+    if (__builtin_expect(!!(v16 != 0x1ffff), 0)) {
         v17 = ((struct s_140001440_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v13 >> 17) & 0x1f) << 3))));
         if (v17 == NULL) {
             v18 = NULL;
@@ -108,7 +108,7 @@ __regs_t sub_1406efee0(struct class_1462f8ca0 *a1)
     sub_142811850(((struct s_1406f0330_0 *)(v29)), ((struct s_1400016d0_33 *)(a1->f0x108_64)), &local_98);
     v33 = a1->f0x608_32;
     v34 = (uint64_t)v33 & 0x1ffff;
-    if (v34 != 0x1ffff) {
+    if (__builtin_expect(!!(v34 != 0x1ffff), 0)) {
         v35 = ((struct s_140001440_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v33 >> 17) & 0x1f) << 3))));
         if (v35 == NULL) {
             v36 = NULL;

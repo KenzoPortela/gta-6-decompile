@@ -30,7 +30,7 @@ void *class_1465d76b0::vf1(void *a2, struct s_140065f80_16 *a3)
     v2 = (struct s_1442ca6b0_1 *)sub_144f96a30(a3->f0x88_64);
     sub_1442ca6b0(((struct s_140817c70_0 *)(local_40)), v2, ((struct s_1442ca6b0_2 *)(v1)), ((struct s_1442ca6b0_2 *)(this->f0x8_64)), this->f0x10_16);
     local_28 = 0;
-    if ((uint8_t)sub_1420c0bc0(((struct s_14002dec0_36 *)(a3)), &local_28) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_1420c0bc0(((struct s_14002dec0_36 *)(a3)), &local_28) != 0), 1)) {
         v3 = (struct s_1442ca590_32 *)local_28;
         v4 = *(uint16_u *)&local_40[8];
         v5 = !(v3->f0x104_f32 > v3->f0xe4_f32);

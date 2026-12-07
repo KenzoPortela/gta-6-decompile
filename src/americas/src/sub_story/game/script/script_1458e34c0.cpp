@@ -108,8 +108,8 @@ struct class_1461ae0e0 *class_1461ae0e0::ctor_7()
     this->f0xa0_64 = 127;
     this->f0xa8_32 = 0;
     this->f0xc8_64 = 127;
-    this->f0xc0_32 = 0;
     this->f0xbc_32 = this->f0xc0_32;
+    this->f0xc0_32 = 0;
     this->f0xb8_32 = this->f0xbc_32;
     this->f0xd0_8 = 0;
     return this;

@@ -58,7 +58,7 @@ uint64_t sub_1400f0690(struct s_1400f0690_0 *a1, struct s_1400f0690_1 *a2, void 
         a2->f0x1c_32 = v3 << 1;
         v7 = ((fn_t)v4)(a1->f0x18_64, v5, v6);
         a2->f0x8_64 = v7;
-        if (v7 == 0) {
+        if (__builtin_expect(!!(v7 == 0), 1)) {
             a2->f0x8_64 = v5;
             return 0xfffffff;
         }

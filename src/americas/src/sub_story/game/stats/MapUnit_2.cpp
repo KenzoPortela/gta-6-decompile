@@ -71,7 +71,7 @@ int32_t sub_143dd8ff0(struct s_143dd8ff0_0 *a1, struct s_1404e33d0_0 *a2, struct
 
     v1 = (struct s_143dd8ff0_32 *)a1->f0x0_64;
     if (v1 != NULL) {
-        if (a1->f0x8_64 == 0) {
+        if (__builtin_expect(!!(a1->f0x8_64 == 0), 1)) {
             return 0;
         }
         if (v1->f0x2c_32 == 0) {
@@ -293,7 +293,7 @@ int8_t sub_143dd9570(struct s_1459682f0_0 *a1, uint32_t a2, void *a3)
 int32_t sub_143dd9580(struct s_143dd9580_0 *a1, uint32_t a2, void *a3)
 {
     struct s_143dd9580_32 *v1;
-    uint32_t v2, v3;
+    int32_t v2, v3;
     uint64_t v4, v5;
     void *v6;
     uint8_t local_20[8];
@@ -306,7 +306,7 @@ int32_t sub_143dd9580(struct s_143dd9580_0 *a1, uint32_t a2, void *a3)
         return 0;
     }
     v2 = (uint32_t)*(uint8_t *)(v1->f0x0_64 + (uint64_t)a2 * 80 + 74) - 1;
-    if (v2 > 11) {
+    if (__builtin_expect(!!(v2 > 11), 0)) {
         return 0;
     }
     switch ((uint64_t)v2) {
@@ -369,7 +369,7 @@ struct class_14654cd60 *class_14654cd60::ctor(void *a2, uint32_t a3, uint32_t a4
     this->f0x70_64 = 0;
     local_18 = a2 != NULL ? (uint64_t)a2 : (uint64_t)"METRIC_JIT";
     sub_144dac8f0(((char *)((void *)this)) + 32, &local_18, 32);
-    if (*(uint64_u *)&g_1498c0e90 != 0) {
+    if (__builtin_expect(!!(*(uint64_u *)&g_1498c0e90 != 0), 0)) {
         sub_145eb7c30(this);
     }
     return this;
@@ -464,7 +464,7 @@ L_143dd98a1:
     *(ptr_u *)(v14 + 88) = ((char *)((void *)this)) + 116;
     *(uint32_u *)(v14 + 96) = this->f0x70_32;
     *(uint64_u *)(v14 + 80) = ((uint64_u)(sub_141d774b0(this->f0x44_32)));
-    if ((uint8_t)sub_143dd8fe0(local_98, a2, a3) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_143dd8fe0(local_98, a2, a3) == 0), 0)) {
         v1 = 0;
     }
     return v1;
@@ -507,7 +507,7 @@ int32_t class_14654cd60::vf11(struct class_14654cd60 *a2, uint32_t a3)
     v256_t v2, v3;
     uint32_t v4, v5;
 
-    if (a3 < 128) {
+    if (__builtin_expect(!!(a3 < 128), 1)) {
         sub_1457d1ec0(((struct s_1400554e0_0 *)(&g_146cb4b88)), 4, 1092, 0x5856e10);
         __trap("bp");
     }

@@ -20,7 +20,7 @@ void sub_1456c2fd0(struct s_1456c2fd0_0 *a1, uint32_t a2)
 
     v1 = a1->f0x0_64;
     v2 = sub_144d9c140(8, (uint64_t)a2 << 3);
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         sub_144d9c130(v1);
     }
     a1->f0xa_16 = a2;
@@ -47,14 +47,14 @@ void sub_1456c3020(struct s_1456c3020_0 *a1, float a2, uint32_t a3)
     *(uint8_t *)&local_48[26] = 0;
     v2 = a2 * a1->f0xc_f32;
     *(uint32_u *)&local_48[16] = (uint32_t)~(int32_t)-(int32_t)(v2 < 0.0f) & as_u32(f32_min_x86(1.0f, v2));
-    if (a1->f0x15_8 != 0) {
+    if (__builtin_expect(!!(a1->f0x15_8 != 0), 1)) {
         v3 = 0.0f;
     } else {
         v3 = (float)(int64_t)(uint64_t)a3 * 0.001f;
     }
     *(float_u *)&local_48[20] = v3;
     v4 = a1->f0x8_32;
-    if (v4 == 1) {
+    if (__builtin_expect(!!(v4 == 1), 1)) {
         v5 = 1;
         v6 = 0;
     } else {

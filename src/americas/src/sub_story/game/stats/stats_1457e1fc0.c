@@ -10,7 +10,7 @@ int8_t sub_1457e1fc0(struct s_1457e1fc0_0 *a1, struct s_1457e1fc0_1 *a2)
 
     v1 = a2->f0x0_32;
     v2 = a1->f0x0_32;
-    if (v2 == v1) {
+    if (__builtin_expect(!!(v2 == v1), 0)) {
         v3 = a2->f0x4_32;
         v4 = a1->f0x4_32;
         if (v4 != v3) {

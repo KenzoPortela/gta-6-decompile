@@ -78,7 +78,7 @@ struct class_146535270 *class_146535270::ctor()
     this->f0x5038_64 = 1024;
     this->f0xb040_32 = 50;
     this->f0xb044_16 = 20;
-    if (this->f0x1018_32 < 64) {
+    if (__builtin_expect(!!(this->f0x1018_32 < 64), 0)) {
         sub_143bb7eb0(((char *)((void *)this)) + 4120, 64);
         v1 = this->f0xb044_16;
     } else {
@@ -327,7 +327,7 @@ struct class_146535210 *class_146535210::ctor()
     this->f0x13c30_32 = 0xffffffff;
     this->f0x13c48_32 = 50;
     this->f0x13c4c_16 = 20;
-    if (this->f0x1018_32 < 64) {
+    if (__builtin_expect(!!(this->f0x1018_32 < 64), 0)) {
         sub_143bb7eb0(((char *)((void *)this)) + 4120, 64);
         v1 = this->f0x13c4c_16;
     } else {

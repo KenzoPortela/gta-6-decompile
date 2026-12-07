@@ -71,7 +71,7 @@ void sub_145141100(void *a1, void *a2, uint64_t a3, uint64_t a4, uint64_t a5)
     if ((uint32_t)a4 == 0) {
         return;
     }
-    if (a2 == NULL) {
+    if (__builtin_expect(!!(a2 == NULL), 0)) {
         v2 = (void *)&g_146681790;
         v3 = 0;
         v4 = (uint64_t)a1 + 4;

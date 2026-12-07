@@ -8,7 +8,7 @@ void sub_141fdb730(struct s_141fdb730_0 *a1)
     void *v1;
 
     v1 = (void *)a1->f0x17a0_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         VCALL(v1, 1)(v1, 1);
         a1->f0x17a0_64 = 0;
     }

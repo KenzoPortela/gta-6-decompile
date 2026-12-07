@@ -12,7 +12,7 @@ int32_t sub_145335730(struct s_145335730_0 *a1, int32_t a2)
     int32_t v10;
 
     v1 = a1->f0x48_16;
-    if (a1->f0x38_8 == 0) {
+    if (__builtin_expect(!!(a1->f0x38_8 == 0), 0)) {
         if (v1 == 0) {
             return 0xffffffff;
         }
@@ -20,7 +20,7 @@ int32_t sub_145335730(struct s_145335730_0 *a1, int32_t a2)
         v3 = 0;
         while (*(uint32_u *)(v2 + (v3 << 3)) != (uint32_t)a2) {
             v3 = v3 + 1;
-            if (v1 == v3) {
+            if (__builtin_expect(!!(v1 == v3), 1)) {
                 return 0xffffffff;
             }
         }

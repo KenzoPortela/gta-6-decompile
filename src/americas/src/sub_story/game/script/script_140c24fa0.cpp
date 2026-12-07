@@ -100,7 +100,7 @@ __regs_t class_14631efb0::vf1(uint64_t a2, struct s_140c24fa0_2 *a3)
         v19 = v13;
         for (;;) {
             ((void (*)(FD_ANYARGS))sub_140c252c0)(v17, this, v16, v18,   &v20,   &v21);
-            if (this->f0xfa9_8 == 0) {
+            if (__builtin_expect(!!(this->f0xfa9_8 == 0), 0)) {
                 v22 = (uint32_t)v19;
                 sub_140c253e0(v14, this, ((struct s_14005d3e0_34 *)(sub_140c25230(v1, (uint32_t)v19))), v22);
                 ((void (*)(FD_ANYARGS))sub_140c25250)(v15, this, sub_140c25230(v1, (uint32_t)v19), v22,   &v21,   &v20);
@@ -162,7 +162,7 @@ __regs_t class_14631efb0::vf1(uint64_t a2, struct s_140c24fa0_2 *a3)
 
 void *sub_140c25230(void *a1, int32_t a2)
 {
-    if (a2 > 6) {
+    if (__builtin_expect(!!(a2 > 6), 0)) {
         return NULL;
     }
     return *(ptr_u *)(((char *)(a1)) + ((int64_t)a2 << 4) + 8);
@@ -175,7 +175,7 @@ void sub_140c25250(struct s_140c25250_0 *a1, struct class_14631efb0 *a2, struct 
 
     a1->f0x0_64 = (uint64_t)a2;
     a1->f0x8_64 = (uint64_t)a3;
-    if (a3 != NULL) {
+    if (__builtin_expect(!!(a3 != NULL), 0)) {
         v1 = (struct s_144dd3550_0 *)sub_144ddb100(5);
         sub_144dd3330(((void *)(a3->f0x8_32)), &local_24);
         a1->f0x10_64 = ((uint64_t)(sub_144dd3550(v1, local_24, 13)));
@@ -188,7 +188,7 @@ void sub_140c25250(struct s_140c25250_0 *a1, struct class_14631efb0 *a2, struct 
 void sub_140c252c0(struct s_140c252c0_0 *a1, struct class_14631efb0 *a2, uint64_t a3, uint32_t a4)
 {
     struct class_14631efb0 *v1;
-    uint32_t v2, v4, v7, v8;
+    int32_t v2, v4, v7, v8;
     struct s_1451fcd90_0 *v3;
     uint64_t v5, v6;
     uint64_t local_48;
@@ -200,7 +200,7 @@ void sub_140c252c0(struct s_140c252c0_0 *a1, struct class_14631efb0 *a2, uint64_
     v2 = *(uint32_u *)(g_14631ef80 + ((uint64_t)a4 << 2));
     v3 = (struct s_1451fcd90_0 *)v1->f0x1f0_64;
     v4 = (uint32_t)sub_1451fcdb0(v3);
-    if (v4 != 0 && v3 != NULL) {
+    if (__builtin_expect(!!(v4 != 0 && v3 != NULL), 1)) {
         v5 = 0;
         v6 = v4 - 1;
         do {
@@ -221,7 +221,7 @@ void sub_140c252c0(struct s_140c252c0_0 *a1, struct class_14631efb0 *a2, uint64_
 L_b10:
     a1->f0x28_64 = local_48;
     a1->f0x30_32 = a4;
-    if (a4 == 5) {
+    if (__builtin_expect(!!(a4 == 5), 0)) {
         a1->f0x35_8 = 15;
     } else if (a4 == 8) {
         a1->f0x35_8 = *(uint8_t *)(a1->f0x10_64 + 4008) + 99;
@@ -242,7 +242,7 @@ int32_t sub_140c253d0(uint8_t a1)
 void sub_140c253e0(struct s_140c253e0_0 *a1, struct class_14631efb0 *a2, struct s_140c253e0_2 *a3, uint32_t a4)
 {
     uint64_t v1, v7, v8, v10;
-    uint8_t v2;
+    int8_t v2;
     uint32_t v3, v4, v6, v11, v12, v13;
     void *v5;
     struct s_140c253e0_32 *v9;
@@ -250,7 +250,7 @@ void sub_140c253e0(struct s_140c253e0_0 *a1, struct class_14631efb0 *a2, struct 
     a1->f0x0_64 = (uint64_t)a2;
     a1->f0x8_64 = (uint64_t)a3;
     a1->f0x10_32 = a4;
-    if (a4 == 6) {
+    if (__builtin_expect(!!(a4 == 6), 0)) {
         v1 = (uint32_t)a2->f0xfa8_8 + 99;
     } else if (a4 == 3) {
         v1 = 15;
@@ -260,21 +260,21 @@ void sub_140c253e0(struct s_140c253e0_0 *a1, struct class_14631efb0 *a2, struct 
         v1 = sub_140c253d0(a4 == 0);
     }
     a1->f0x28_32 = v1;
-    if (a3 != NULL) {
+    if (__builtin_expect(!!(a3 != NULL), 0)) {
         v2 = a3->f0x24_8;
         v3 = a1->f0x1c_32;
         if (v3 < v2) {
-            if (a1->f0x18_32 >= v2) {
+            if (__builtin_expect(!!(a1->f0x18_32 >= v2), 0)) {
                 v4 = v3;
                 v5 = (void *)a1->f0x20_64;
             } else {
                 v5 = (void *)sub_144d9c140(4, (uint64_t)v2 << 3);
                 v6 = a1->f0x1c_32;
-                if (v6 != 0) {
+                if (__builtin_expect(!!(v6 != 0), 0)) {
                     memcpy(v5, ((void *)(a1->f0x20_64)), (uint64_t)v6 << 3);
                 }
                 v7 = a1->f0x20_64;
-                if (v7 != 0) {
+                if (__builtin_expect(!!(v7 != 0), 0)) {
                     sub_144d9c130(v7);
                 }
                 a1->f0x20_64 = (uint64_t)v5;

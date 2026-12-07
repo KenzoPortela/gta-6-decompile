@@ -10,7 +10,7 @@ int32_t sub_1450b1f60(void)
     uint64_t v3, v4, v5;
 
     v1 = *(uint16_u *)&g_149df7860;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 1)) {
         v2 = *(ptr_u *)&g_149df7858;
         v3 = (uint64_t)v1 - 1;
         v4 = 0;
@@ -44,7 +44,7 @@ int8_t sub_1450b1fb0(struct s_1450b1fb0_0 *a1)
             }
         }
     }
-    if (a1->f0x348_32 == 0) {
+    if (__builtin_expect(!!(a1->f0x348_32 == 0), 1)) {
         return 0 & 1;
     }
     return (a1->f0x3b0_8 ^ 1) & 1;

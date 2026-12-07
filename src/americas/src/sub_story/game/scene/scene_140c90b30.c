@@ -62,8 +62,8 @@ void sub_140c90c10(struct s_140c90c10_0 *a1, struct s_140c90c10_1 *a2)
     uint128_t local_38;
 
     v1 = (struct s_140c90c10_32 *)sub_144ecff10(a1->f0x8_64);
-    v2 = a1->f0x38_64;
     v3 = a2->f0x78_64;
+    v2 = a1->f0x38_64;
     if (((v2 != v3) | (v2 == 0)) == 0 && v3 != a2->f0x20_64) {
         local_38 = 0;
         sub_14534ae00(v1, &local_38);

@@ -20,15 +20,15 @@ __regs_t sub_142aa4160(struct s_142aa4160_0 *a1, uint64_t a2)
     void *v4;
     float v6;
 
-    if ((int32_t)a1->f0x19c_32 < 3) {
+    if (__builtin_expect(!!((int32_t)a1->f0x19c_32 < 3), 0)) {
         return __regs(  rax,   xmm0);
     }
     v1 = a1->f0x30_16;
-    if ((int32_t)v1 <= (int32_t)a2) {
+    if (__builtin_expect(!!((int32_t)v1 <= (int32_t)a2), 0)) {
         return __tailcall(sub_140adce30(a1, 6));
     }
     v2 = a1->f0x1e4_32;
-    if (v2 < v1) {
+    if (__builtin_expect(!!(v2 < v1), 0)) {
         ((void (*)(FD_ANYARGS))sub_145ce0630)((uint64_t)v2 * 224 + a1->f0x28_64,   &xmm0);
         a2 = (uint32_t)a2;
     }

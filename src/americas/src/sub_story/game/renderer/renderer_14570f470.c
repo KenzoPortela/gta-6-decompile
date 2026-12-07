@@ -22,8 +22,8 @@ void sub_14570f470(struct s_14570f470_0 *a1, struct s_14570f470_1 *a2)
     if (v4->f0x0_64 == -2 || *(uint64_u *)(v3 + 24) != v2) {
         return;
     }
-    v5 = a2->f0x0_64;
     v6 = (void *)a1 + 16;
+    v5 = a2->f0x0_64;
     v7 = v2;
     v8 = v2;
     v9 = 0xffffffffffffffff;

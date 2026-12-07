@@ -30,7 +30,7 @@ uint64_t sub_1446072c0(void)
         for (;;) {
             v7 = *(ptr_u *)v1;
             if (((uint8_t (*)(FD_ANYARGS))VCALL(v7, 1))(v7, 0xc1732c1b)   != 0) break;
-            if (v5 == 8) {
+            if (__builtin_expect(!!(v5 == 8), 0)) {
                 v1 = v6;
                 break;
             }
@@ -62,7 +62,7 @@ uint64_t sub_144607330(void)
         for (;;) {
             v7 = *(ptr_u *)v1;
             if (((uint8_t (*)(FD_ANYARGS))VCALL(v7, 1))(v7, 0x9681ded9)   != 0) break;
-            if (v5 == 8) {
+            if (__builtin_expect(!!(v5 == 8), 0)) {
                 v1 = v6;
                 break;
             }

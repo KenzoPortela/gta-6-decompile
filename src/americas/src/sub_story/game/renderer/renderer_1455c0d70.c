@@ -18,7 +18,7 @@ void sub_1455c0d70(struct s_1455c0d70_0 *a1, struct s_1455c0d70_1 *a2)
     v4 = (void *)a2->f0x0_64;
     v5 = (void *)a1->f0x0_64;
     v6 = v3 - 1;
-    if (v3 != 1) {
+    if (__builtin_expect(!!(v3 != 1), 0)) {
         v7 = 0;
         for (;;) {
             v8 = v7 << 2;

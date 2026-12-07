@@ -30,7 +30,7 @@ int8_t sub_1451cde80(uint32_t a1, void *a2, struct class_14647ba30 *a3)
     void *v4, *v6;
     uint32_t v5;
 
-    if (a1 != 0) {
+    if (__builtin_expect(!!(a1 != 0), 0)) {
         v1 = a1;
         v2 = 0;
         v3 = 1;
@@ -49,7 +49,7 @@ int8_t sub_1451cde80(uint32_t a1, void *a2, struct class_14647ba30 *a3)
             }
             v2 = v2 + 1;
             v3 = v2 < v1;
-            if (v2 == v1) {
+            if (__builtin_expect(!!(v2 == v1), 1)) {
                 return v3 & 1;
             }
         }

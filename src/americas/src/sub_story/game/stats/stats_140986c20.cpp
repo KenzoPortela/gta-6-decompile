@@ -8,7 +8,7 @@ int8_t class_1465e2430::vf2(uint32_t a2, struct s_14000c2f0_35 *a3, uint64_t a4,
     void *v1;
     uint64_t v2;
     uint128_t v3, v6;
-    uint32_t v4, v5;
+    int32_t v4, v5;
     uint128_t local_58;
     uint128_t local_48;
     uint128_t local_38;
@@ -53,7 +53,7 @@ uint64_t class_1465e2430::sub_140986d10(uint32_t a2)
     int32_t v7;
 
     v1 = this->f0x38_16;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = (void *)this->f0x30_64;
         v3 = v1;
         v4 = (uint64_t)v2;

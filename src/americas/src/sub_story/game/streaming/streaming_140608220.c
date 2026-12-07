@@ -15,7 +15,7 @@ void sub_140608220(struct s_140608220_0 *a1, float a2, float a3, void *a4)
         return;
     }
     v2 = a1->f0x26c_8;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         *(uint8_t *)(a4 + 16) = 1;
         a1->f0x26c_8 = v2 - 1;
         v3 = v2 != 1;

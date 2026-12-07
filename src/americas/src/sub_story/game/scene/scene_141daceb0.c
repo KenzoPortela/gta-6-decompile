@@ -51,8 +51,8 @@ int32_t sub_141daced0(uint32_t a1, uint64_t a2)
             do {
                 v14 = ctz32(v13);
                 if (*(uint64_u *)(v12 + (v14 << 5)) != a2) goto continue_141dacf98;
-                v15 = v1 << 4;
                 v16 = v14 | (v7 << 4);
+                v15 = v1 << 4;
                 if (v16 != v15) {
                     v17 = a1;
                     v18 = v16;

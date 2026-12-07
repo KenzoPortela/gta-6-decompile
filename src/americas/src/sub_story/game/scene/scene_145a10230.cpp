@@ -45,7 +45,7 @@ struct class_14659e650 *sub_145a102c0(void)
     struct class_14659e650 *v1;
 
     v1 = ((struct class_14659e650 *)(*(ptr_u *)&g_146a9be98));
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         return v1;
     }
     return sub_140c884b0(((struct s_140c884b0_0 *)(&g_146a9be98)), ((uint64_t)(sub_14067edf0)));

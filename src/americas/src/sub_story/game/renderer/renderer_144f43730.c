@@ -9,7 +9,7 @@ uint64_t sub_144f43730(uint32_t a1, void *a2)
     uint32_t v1;
 
     v1 = ~a1;
-    if ((v1 & 0x3fffff) == 0) {
+    if (__builtin_expect(!!((v1 & 0x3fffff) == 0), 0)) {
         *(uint32_u *)a2 = 0xfffffff;
         return   v1;
     }

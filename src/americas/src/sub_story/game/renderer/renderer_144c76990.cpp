@@ -6,7 +6,7 @@
 
 void class_1467037d0::vf40(uint64_t a2, uint32_t a3)
 {
-    if (a3 == 1) {
+    if (__builtin_expect(!!(a3 == 1), 0)) {
         sub_145eb7280(1); return;
     }
     return;

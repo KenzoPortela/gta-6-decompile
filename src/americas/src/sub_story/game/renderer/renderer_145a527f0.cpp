@@ -13,7 +13,10 @@ float class_14669abf0::vf4(uint64_t a2)
     this->f0x8_64 = a2;
     this->f0x28_8 = ((uint8_t (*)(FD_ANYARGS))this->vt->vf27__purecall)(this);
     v1 = this->f0x30_32;
-    if (v1 != 2) {
+    if (!(v1 != 2)) {
+        this->vt->vf26__purecall(this, local_28);
+        v3 = (uint64_t)local_28;
+    } else {
         if (v1 == 0) {
             v2 = this->f0x1c_32;
             this->f0x20_32 = this->f0x18_32;
@@ -21,9 +24,6 @@ float class_14669abf0::vf4(uint64_t a2)
             return as_f32(v2);
         }
         this->vt->vf25__purecall(this, local_28);
-        v3 = (uint64_t)local_28;
-    } else {
-        this->vt->vf26__purecall(this, local_28);
         v3 = (uint64_t)local_28;
     }
     v4 = as_f32((uint32_t)*(uint128_t *)v3);

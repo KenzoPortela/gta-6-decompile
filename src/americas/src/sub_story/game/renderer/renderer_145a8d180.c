@@ -5,7 +5,7 @@
 
 void sub_145a8d180(struct s_145a8d180_0 *a1)
 {
-    if (a1->f0xe5_8 != 0) {
+    if (__builtin_expect(!!(a1->f0xe5_8 != 0), 0)) {
         return;
     }
     a1->f0xe5_8 = 1;

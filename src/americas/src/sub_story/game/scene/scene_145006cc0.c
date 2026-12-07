@@ -9,10 +9,10 @@ void *sub_145006cc0(void *a1)
     uint64_t v1;
 
     v1 = *(uint64_u *)(*(uint64_u *)a1 + 8);
-    if (v1 == (uint64_t)sub_1452ff150) {
+    if (__builtin_expect(!!(v1 == (uint64_t)sub_1452ff150), 1)) {
         return a1;
     }
-    if (v1 != (uint64_t)sub_140426320) {
+    if (__builtin_expect(!!(v1 != (uint64_t)sub_140426320), 0)) {
         if (((uint32_t (*)(FD_ANYARGS))((fn_t)v1))(a1)   == 2) {
             return a1;
         }

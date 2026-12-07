@@ -15,9 +15,9 @@ int32_t sub_145305f90(struct s_145305f90_0 *a1)
         return v1;
     }
     v2 = a1->f0x18_f32;
-    if (a1->f0x34_8 == 1) {
+    if (__builtin_expect(!!(a1->f0x34_8 == 1), 0)) {
         v3 = a1->f0x2c_32;
-        if (v3 == 2) {
+        if (__builtin_expect(!!(v3 == 2), 1)) {
             v4 = (uint128_t)as_u32(v2);
         } else {
             if (v3 != 1) {

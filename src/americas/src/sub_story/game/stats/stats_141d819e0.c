@@ -8,7 +8,7 @@ int32_t sub_141d819e0(uint32_t a1, void *a2, uint32_t a3)
     uint128_t v2, v6;
     void *v5;
 
-    if (a1 == 0) {
+    if (__builtin_expect(!!(a1 == 0), 1)) {
         return 0xffffffff;
     }
     v1 = a1 - 1;
@@ -24,7 +24,7 @@ int32_t sub_141d819e0(uint32_t a1, void *a2, uint32_t a3)
             do {
                 v9 = ctz32(v8);
                 v10 = *(uint32_u *)(v5 + ((uint64_t)v9 << 2) + 16);
-                if (v10 != 0 && v10 == a3) {
+                if (__builtin_expect(!!(v10 != 0 && v10 == a3), 1)) {
                     return v9 | (v4 << 4);
                 }
                 v11 = (v8 - 1) & v8;

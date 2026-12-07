@@ -10,7 +10,7 @@ void sub_1404bf860(void *a1, uint32_t a2)
     uint32_t v3, v8, v15, v16, v17;
     void *v4, *v5, *v11, *v12;
     uint64_t v6, v7, v13, v14;
-    int32_t v10;
+    uint32_t v10;
 
     v1 = *(ptr_u *)&g_14a922f88;
     if (((a2 == 0) | (v1 == NULL)) != 0) {

@@ -41,7 +41,7 @@ void sub_1450989e0(uint32_t a1, void *a2)
 {
     uint64_t v1, v2;
 
-    if (a1 != 0) {
+    if (__builtin_expect(!!(a1 != 0), 0)) {
         v1 = (uint64_t)a1 << 3;
         v2 = 0;
         for (;;) {
@@ -86,12 +86,12 @@ void class_1461fde60::vf8()
     uint8_t local_20[32];
 
     v1 = atomic_add32((uint64_t)&self->f0x48_32, 1);
-    *(uint128_t *)local_58 = 0;
     *(uint64_u *)&local_58[16] = 0x400000005;
+    *(uint128_t *)local_58 = 0;
     *(uint32_u *)&local_58[24] = 4;
     *(uint64_u *)&local_58[32] = 0;
     *(uint32_u *)&local_58[8] = 8;
-    if (self->f0x5c_8 == 1) {
+    if (__builtin_expect(!!(self->f0x5c_8 == 1), 0)) {
         *(uint64_u *)&local_58[16] = 0x500000010;
     }
     v2 = ((struct s_145560970_0 *)(*(ptr_u *)&g_14a210cb0));

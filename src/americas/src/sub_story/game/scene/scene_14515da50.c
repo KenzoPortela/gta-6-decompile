@@ -26,18 +26,18 @@ int32_t sub_14515dac0(struct s_14515dac0_0 *a1, struct s_14515dac0_1 *a2)
     uint32_t v1;
     float v2, v3, v4, v5;
 
-    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
         sub_1455db994();
     }
     v1 = a1->f0x3c_32 | a1->f0x38_32;
-    if (((uint8_t)v1 & 2) != 0) {
+    if (__builtin_expect(!!(((uint8_t)v1 & 2) != 0), 0)) {
         v2 = 0.5f;
         a2->f0x0_f32 = v2 + a2->f0x0_f32;
     } else if (((uint8_t)v1 & 1) != 0) {
         v3 = 0.2f;
         a2->f0x0_f32 = v3 + a2->f0x0_f32;
     }
-    if (((uint8_t)v1 & 8) != 0) {
+    if (__builtin_expect(!!(((uint8_t)v1 & 8) != 0), 0)) {
         v4 = 0.3f;
         a2->f0x4_f32 = v4 + a2->f0x4_f32;
     } else if (((uint8_t)v1 & 4) != 0) {

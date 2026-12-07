@@ -118,7 +118,7 @@ int8_t sub_1433f2d90(void *a1)
     struct s_1433f2d90_33 *v10;
 
     v1 = *(uint32_u *)a1;
-    if (v1 == 0x1ffff) {
+    if (__builtin_expect(!!(v1 == 0x1ffff), 1)) {
         return 0;
     }
     v2 = ((struct s_140001440_34 *)(*(ptr_u *)&g_14ab7f648));

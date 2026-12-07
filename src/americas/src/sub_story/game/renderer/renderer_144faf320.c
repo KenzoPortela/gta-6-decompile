@@ -9,7 +9,7 @@ void sub_144faf320(struct s_144faf320_0 *a1, void *a2)
         v21, v22, v23;
     v256_t v24;
 
-    if (a1->f0xc9_8 == 1) {
+    if (__builtin_expect(!!(a1->f0xc9_8 == 1), 0)) {
         v1 = *(uint128_t *)((void *)a1 + 32);
         v2 = *(uint128_t *)((void *)a1 + 128);
         v3 = *(uint128_t *)&a1->f0x60_32;

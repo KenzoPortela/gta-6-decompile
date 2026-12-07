@@ -12,14 +12,14 @@ int32_t sub_145eb8150(uint64_t a1)
     uint128_t v7, v11;
 
     v1 = *(uint32_u *)&g_1476d4818;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return 0xffffffff;
     }
     v2 = v1 - 1;
     v3 = ((a1 >> 33) ^ a1) * 0xff51afd7ed558ccd;
-    v4 = *(ptr_u *)&g_1476d4820;
     v5 = ((v3 >> 33) ^ v3) * 0xc4ceb9fe1a85ec53;
     v6 = (v5 >> 33) ^ v5;
+    v4 = *(ptr_u *)&g_1476d4820;
     v7 = (uint8_t)v6 & 0x7f;
     v8 = v6 >> 7;
     for (;;) {

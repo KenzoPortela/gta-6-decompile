@@ -40,7 +40,7 @@ uint64_t sub_145b66140(struct s_145b66140_0 *a1)
     v2 = ((char *)(v1)) + 8;
     sub_14515adb0(((struct s_140004b40_0 *)(v2)));
     v3 = *(uint64_u *)&g_14abcc310 != 0;
-    if (!v3) {
+    if (__builtin_expect(!!(!v3), 1)) {
         v4 = *(ptr_u *)&g_149e306e8;
         *(v256_u *)local_48 = *(v256_u *)a1;
         *(uint64_u *)&local_48[32] = a1->f0x20_64;

@@ -18,7 +18,7 @@ void sub_1459d4a30(void *a1, int32_t a2, struct s_1459d4a30_2 *a3, void *a4)
     }
     ((fn_t)v1)(&local_18, a4);
     v4 = (struct s_1459d4a30_32 *)a3->f0x8_64;
-    if (v4 != NULL) {
+    if (__builtin_expect(!!(v4 != NULL), 0)) {
         v5 = atomic_add32((uint64_t)&v4->f0x8_32, 0xffffffff);
         if (v5 == 1) {
             VCALL(v4, 1)(v4);

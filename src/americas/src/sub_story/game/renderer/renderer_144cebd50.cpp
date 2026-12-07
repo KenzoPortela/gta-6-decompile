@@ -46,8 +46,8 @@ int8_t class_146725b40::vf7(void *a2)
     *(uint32_u *)v13 = 0x30003;
     *(uint8_t *)(((char *)(v13)) + 4) = 0;
     v14 = ((char *)(v13)) + 6;
-    *(uint8_t *)v14 = (*(uint8_t *)v14 & 0xfc) | 2;
     v15 = *(uint8_t *)v5;
+    *(uint8_t *)v14 = (*(uint8_t *)v14 & 0xfc) | 2;
     *(uint8_t *)(((char *)(v13)) + 5) = v15;
     *(uint8_t *)v5 = v15 + 1;
     v16 = ((char *)(a2)) + ((uint64_t)(uint8_t)(v2 + 4) << 3);
@@ -142,7 +142,7 @@ int8_t class_146725b40::vf7(void *a2)
     v48 = (v12 & 0xffffffffffffff00) | v47;
     v49 = ((char *)(v46)) + 6;
     v50 = *(uint8_t *)v49;
-    if (v45 == 0) {
+    if (__builtin_expect(!!(v45 == 0), 0)) {
         v44 = (uint64_t)v2 + 16;
         *(uint8_t *)v5 = v48 + 1;
         v51 = ((char *)(a2)) + ((uint64_t)(uint8_t)v44 << 3);
@@ -179,8 +179,8 @@ int8_t class_146725b40::vf7(void *a2)
     *(uint8_t *)v6 = *(uint8_t *)v6 + 1;
     v60 = this->f0x335_8 & 1;
     v61 = ((char *)(a2)) + ((uint64_t)(uint8_t)v59 << 3);
-    *(uint32_u *)v61 = 0x80008;
     v62 = *(uint8_t *)v5;
+    *(uint32_u *)v61 = 0x80008;
     v63 = (v12 & 0xffffffffffffff00) | v62;
     v64 = ((char *)(v61)) + 6;
     v65 = *(uint8_t *)v64;

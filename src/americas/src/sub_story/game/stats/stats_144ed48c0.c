@@ -13,8 +13,8 @@ uint64_t class_1462e68f0__vf68(struct class_1462e68f0 *self, struct s_144ed48c0_
     uint128_t local_28;
 
     v1 = (uint64_t)self->vt->vf69;
-    if (v1 != (uint64_t)class_1462e6510__vf69) {
-        if (v1 != (uint64_t)class_1462e68f0__vf69) {
+    if (__builtin_expect(!!(v1 != (uint64_t)class_1462e6510__vf69), 0)) {
+        if (__builtin_expect(!!(v1 != (uint64_t)class_1462e68f0__vf69), 0)) {
             v2 = ((fn_t)v1)(self, &local_28);
         } else {
             v2 = class_1462e68f0__vf69(self, &local_28);

@@ -23,7 +23,7 @@ void sub_1452b42e0(struct s_1452b42e0_0 *a1, uint64_t a2, struct s_1404a9b80_2 *
         v4 = a1->f0x180_64;
         v5 = *(ptr_u *)(a1->f0x188_64 + (popcnt64((uint8_t)v2 > 63 ? v4 : v4 & (shl64(1, (uint8_t)v2) - 1)) << 3));
         v6 = (uint64_t)v5->vt->vf15;
-        if (v6 != (uint64_t)class_1466d1840__vf15) {
+        if (__builtin_expect(!!(v6 != (uint64_t)class_1466d1840__vf15), 0)) {
             if (v6 != (uint64_t)class_1466d18e0__vf15) {
                 if (v6 != (uint64_t)class_1466d17a0__vf15) {
                     ((fn_t)v6)(v5, a2, a3);

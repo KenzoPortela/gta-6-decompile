@@ -11,7 +11,7 @@ uint64_t sub_1455befa0(void)
 {
     uint64_t v1;
 
-    if (*(uint8_t *)&g_14876a0d8 != 1 || *(uint8_t *)&g_14876a180 != 1) {
+    if (__builtin_expect(!!(*(uint8_t *)&g_14876a0d8 != 1 || *(uint8_t *)&g_14876a180 != 1), 0)) {
         v1 = *(uint64_u *)&g_14a958670 + 40;
     } else {
         v1 = ((uint64_t)*(uint32_u *)&g_14876a128 << 3) + (uint64_t)g_14876a3c0;

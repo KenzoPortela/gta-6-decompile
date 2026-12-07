@@ -6,11 +6,11 @@
 
 void sub_14212ff40(struct class_146697800 *a1)
 {
-    uint8_t v1;
+    int8_t v1;
     bool v2;
     uint32_t v3;
 
-    if (*(uint8_t *)(a1->f0x20_64 + 1837) != 1) {
+    if (__builtin_expect(!!(*(uint8_t *)(a1->f0x20_64 + 1837) != 1), 1)) {
         return;
     }
     v1 = a1->f0x60_8;

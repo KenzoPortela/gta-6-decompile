@@ -6,7 +6,7 @@ uint128_t sub_145f31cf0(uint8_t a1, uint128_t a2)
 {
     uint128_t v1;
 
-    if (a1 != 0) {
+    if (__builtin_expect(!!(a1 != 0), 0)) {
         if (as_f32((uint32_t)a2) > 0.0f) {
             return insert128(a2, (uint32_t)-(int32_t)(as_f32((uint32_t)a2) < 3.1415927f - as_f32((uint32_t)a2)), 0, 32) & 0x3f800000;
         }

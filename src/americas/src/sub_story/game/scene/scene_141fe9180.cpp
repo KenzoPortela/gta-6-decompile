@@ -9,7 +9,7 @@ uint64_t class_14639afb0::vf15()
     uint64_t rax;
     uint64_t v1;
 
-    if (this->f0x1e_8 == 3) {
+    if (__builtin_expect(!!(this->f0x1e_8 == 3), 0)) {
         if (this->f0x1f_8 == 0) {
             return ((struct class_14639b400 *)((struct class_14639b400 *)this))->sub_1408e8c50();
         }

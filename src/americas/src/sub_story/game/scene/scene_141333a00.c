@@ -22,17 +22,17 @@ struct s_141333a00_0 *sub_141333a00(struct s_141333a00_0 *a1, struct s_141333a00
     *(uint128_u *)&a1->f0x20_64 = 0;
     a1->f0x30_64 = 0;
     a1->f0x38_64 = v1;
-    if ((uint32_t)a4 == 0) {
+    if (__builtin_expect(!!((uint32_t)a4 == 0), 1)) {
         return a1;
     }
     v2 = a3->f0x10_32;
-    if ((uint32_t)a4 > 8) {
+    if (__builtin_expect(!!((uint32_t)a4 > 8), 1)) {
         if (v2 < (uint32_t)a4) {
             v3 = v2;
             v4 = 0;
         } else {
-            *(ptr_u *)&local_54[12] = (void *)a1 + 32;
             v5 = (uint32_t)a4;
+            *(ptr_u *)&local_54[12] = (void *)a1 + 32;
             v6 = v2 - v5;
             v7 = ((uint64_t)v2 << 3) - (v5 << 3);
             *(uint64_u *)&local_54[4] = v7;
@@ -56,8 +56,8 @@ struct s_141333a00_0 *sub_141333a00(struct s_141333a00_0 *a1, struct s_141333a00
                     *(uint32_u *)local_54 = 2;
                     v18 = VCALL(v19, 10)(v19, v15, local_54);
                 }
-                v7 = *(uint64_u *)&local_54[4];
                 a1->f0x20_64 = v18;
+                v7 = *(uint64_u *)&local_54[4];
                 a1->f0x30_64 = v14;
                 a4 = (uint32_t)a4;
             continue_b14:

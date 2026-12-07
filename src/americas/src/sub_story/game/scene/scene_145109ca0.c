@@ -4,11 +4,11 @@
 
 int8_t sub_145109ca0(int32_t a1)
 {
-    if (a1 == 1330140418) {
+    if (__builtin_expect(!!(a1 == 1330140418), 1)) {
         return 2;
     }
-    if (a1 < 1423466245) {
-        if (a1 == -991030145) {
+    if (__builtin_expect(!!(a1 < 1423466245), 0)) {
+        if (__builtin_expect(!!(a1 == -991030145), 1)) {
             return 1;
         }
         if (a1 == 451935870) {

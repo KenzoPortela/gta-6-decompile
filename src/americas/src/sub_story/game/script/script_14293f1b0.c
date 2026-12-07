@@ -5,7 +5,7 @@
 
 uint64_t sub_14293f1b0(struct class_1463012d0 *a1, uint64_t a2, void *a3)
 {
-    if (((a2 == 0) | (a1 == NULL)) == 0) {
+    if (__builtin_expect(!!(((a2 == 0) | (a1 == NULL)) == 0), 0)) {
         return a1->vt->vf6(a1, a3, a3);
     }
     return 1;

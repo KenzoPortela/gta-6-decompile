@@ -443,13 +443,13 @@ float sub_14241fe30(void *a1, void *a2)
 {
     void *v1;
 
-    if (a2 == NULL) {
+    if (!(a2 == NULL)) {
+        v1 = a2 + 364;
+    } else {
         if (a1 == NULL) {
             return 0.5f;
         }
         v1 = a1 + 636;
-    } else {
-        v1 = a2 + 364;
     }
     return *(float_u *)v1;
 }

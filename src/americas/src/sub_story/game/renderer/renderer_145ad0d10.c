@@ -288,8 +288,8 @@ void sub_145ad1500(void)
     v18 = *(uint32_u *)&g_14764bb0c;
     *(uint32_u *)&g_14764bbf8 = (uint32_t)-(int32_t)(0.0f < v16) & as_u32(1.0f / v16);
     v19 = v11 - v12;
-    v20 = *(float_u *)&g_14764badc;
     v21 = *(float_u *)&g_14764bae0;
+    v20 = *(float_u *)&g_14764badc;
     *(uint32_u *)&g_14764bc04 = (uint32_t)-(int32_t)(0.0f < v19) & as_u32(1.0f / v19);
     v22 = *(uint32_u *)&g_14764bb10;
     *(float_u *)&g_14764bc10 = v17;
@@ -304,8 +304,8 @@ void sub_145ad1500(void)
     v26 = *(uint32_u *)&g_14764bb18;
     *(uint32_u *)&g_14764bc18 = (uint32_t)-(int32_t)(0.0f < v24) & as_u32(1.0f / v24);
     v27 = v21 - v20;
-    v28 = *(float_u *)&g_14764bae8;
     v29 = *(float_u *)&g_14764baec;
+    v28 = *(float_u *)&g_14764bae8;
     *(uint32_u *)&g_14764bc24 = (uint32_t)-(int32_t)(0.0f < v27) & as_u32(1.0f / v27);
     v30 = *(uint32_u *)&g_14764bb1c;
     *(float_u *)&g_14764bc30 = v25;

@@ -15,7 +15,7 @@ void sub_145046490(struct s_145046490_0 *a1, struct s_145046490_1 *a2, struct s_
     struct s_145046490_1 *v17;
 
     a3->f0x28_8 = 1;
-    if (a1->f0x0_64 == 0) {
+    if (__builtin_expect(!!(a1->f0x0_64 == 0), 0)) {
         a1->f0x0_64 = (uint64_t)a3;
         a3->f0x20_64 = 0;
     } else {
@@ -32,7 +32,7 @@ void sub_145046490(struct s_145046490_0 *a1, struct s_145046490_1 *a2, struct s_
         }
         v8 = (struct s_145046490_2 *)a2->f0x20_64;
         v9 = (struct s_145046490_2 *)a1->f0x8_64;
-        if (v9 == NULL) {
+        if (__builtin_expect(!!(v9 == NULL), 0)) {
             v10 = (struct s_145046490_32 *)a1->f0x20_64;
             v11 = v10->f0x10_64;
             for (;;) {
@@ -58,7 +58,7 @@ void sub_145046490(struct s_145046490_0 *a1, struct s_145046490_1 *a2, struct s_
         v9->f0x28_16 = 1;
         *(uint128_t *)v9 = v_fmin_x86_32x4(*(uint128_t *)a3, *(uint128_u *)a2);
         *(uint128_t *)((void *)v9 + 16) = v_fmax_x86_32x4(*(uint128_t *)((void *)a3 + 16), *(uint128_u *)((void *)a2 + 16));
-        if (v8 == NULL) {
+        if (__builtin_expect(!!(v8 == NULL), 0)) {
             v9->f0x30_64 = (uint64_t)a2;
             a2->f0x20_64 = (uint64_t)v9;
             v9->f0x38_64 = (uint64_t)a3;
@@ -84,8 +84,8 @@ void sub_145046490(struct s_145046490_0 *a1, struct s_145046490_1 *a2, struct s_
                 break;
             continue_1450465d0:
                 v8->f0x28_8 = 1;
-                v17 = (struct s_145046490_1 *)v8->f0x30_64;
                 v18 = (struct s_145046490_2 *)v8->f0x38_64;
+                v17 = (struct s_145046490_1 *)v8->f0x30_64;
                 v19 = (struct s_145046490_2 *)v8->f0x20_64;
                 v16 = v_fmin_x86_32x4(*(uint128_t *)v17, *(uint128_u *)v18);
                 *(uint128_t *)v8 = v16;

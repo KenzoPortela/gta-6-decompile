@@ -36,8 +36,8 @@ struct s_140aee160_0 *sub_140aee160(struct s_140aee160_0 *a1)
     a1->f0x48a8_32 = 0;
     a1->f0x48c8_64 = 127;
     a1->f0x48c0_32 = 0;
-    a1->f0x48bc_32 = a1->f0x48c0_32;
     a1->f0x48b8_32 = a1->f0x48bc_32;
+    a1->f0x48bc_32 = a1->f0x48c0_32;
     v5 = 0x48e0;
     do {
         v6 = (void *)a1 + v5;

@@ -13,7 +13,7 @@ struct class_146192060 *class_146192060::ctor(uint32_t a2, struct s_14006be10_32
     uint8_t local_79[89];
 
     v1 = a3->f0x58_64;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         ((fn_t)v1)((uint64_t)local_79 & 0xfffffffffffffff0, ((uint64_t)a3 + 15) & 0xfffffffffffffff0);
     }
     *(uint64_u *)&local_79[65] = a3->f0x50_64;
@@ -30,7 +30,7 @@ struct class_146192060 *class_146192060::ctor(uint32_t a2, struct s_14006be10_32
     this->f0x1be_8 = 0;
     this->f0x1c0_32 = 5;
     v2 = a3->f0x60_64;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         ((fn_t)v2)(((uint64_t)a3 + 15) & 0xfffffffffffffff0);
     }
     return this;
@@ -44,7 +44,7 @@ struct class_146192030 *class_146192030::ctor_2(struct s_14006be10_32 *a2, uint6
     this->f0x8_32 = 0;
     this->vt = ((struct class_146192030_vtbl *)((void *)&g_146192030));
     v1 = a2->f0x58_64;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = (void *)(((uint64_t)a2 + 15) & 0xfffffffffffffff0);
         ((fn_t)v1)(((uint64_t)this + 31) & 0xfffffffffffffff0, v2, a3);
         a3 = (uint32_t)a3;

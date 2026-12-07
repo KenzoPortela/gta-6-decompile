@@ -74,7 +74,7 @@ void sub_1423912f0(struct s_1423912f0_0 *a1, void *a2, uint16_t a3, uint8_t a4)
             v5 = v4->f0x4_32;
             if (v5 < -788867901) {
                 if (v5 > -1215011791) {
-                    if (v5 < -1125622984) {
+                    if (__builtin_expect(!!(v5 < -1125622984), 1)) {
                         if (v5 == -1215011790) goto L_142391504;
                         if (v5 != -1149966181) goto L_b58;
                         goto L_1423914f7;
@@ -136,9 +136,9 @@ void sub_1423912f0(struct s_1423912f0_0 *a1, void *a2, uint16_t a3, uint8_t a4)
                         goto L_b58;
                     }
                 } else if (v5 != 556797527) {
-                    if (v5 == 675018461) {
+                    if (__builtin_expect(!!(v5 == 675018461), 0)) {
                         v6 = v4->f0xc_f32;
-                        if (0.0f > v6) {
+                        if (__builtin_expect(!!(0.0f > v6), 0)) {
                             a1->f0x5b_8 = 1;
                             goto L_b58;
                         }
@@ -178,9 +178,9 @@ void sub_1423915d0(struct s_1423911e0_0 *a1, uint32_t a2)
 
     sub_1423911e0(a1);
     *(ptr_u *)local_30 = &local_38;
+    local_38 = (uint64_t)a1;
     *(ptr_u *)&local_30[8] = (void *)sub_142391290;
     *(ptr_u *)&local_30[16] = (void *)sub_1401167b0;
-    local_38 = (uint64_t)a1;
     *(ptr_u *)&local_30[24] = (void *)sub_140004380;
     sub_1427f81a0(a2, local_30);
     return;

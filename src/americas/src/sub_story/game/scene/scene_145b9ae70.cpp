@@ -35,7 +35,7 @@ int8_t sub_145b9aee0(struct s_145b9aee0_0 *a1)
         return 1;
     }
     v1 = a1->f0x49ec_32;
-    if (v1 == 0x1ffff) {
+    if (__builtin_expect(!!(v1 == 0x1ffff), 1)) {
         return 0;
     }
     v2 = ((struct s_14000b5b0_33 *)(*(ptr_u *)&g_14abb6918));
@@ -44,7 +44,7 @@ int8_t sub_145b9aee0(struct s_145b9aee0_0 *a1)
         return 0;
     }
     v4 = v1 & 0xfffe0000;
-    if ((v3 & 0x7fe0000) == v4 && v2->f0x0_64 != 0) {
+    if (__builtin_expect(!!((v3 & 0x7fe0000) == v4 && v2->f0x0_64 != 0), 1)) {
         rax = v4;
         return 1;
     }

@@ -37,7 +37,7 @@ void sub_145ecde80(uint128_t a1, float a2, float a3, void *a4, uint64_t a5)
     v18 = (uint128_t)as_u32(a3);
     v19 = v_fmul32x4(v_fmuladd32x4(v9, v_fmuladd32x4(v9, v_shuffle32x4(v16, v16, 0, 0, 0, 0), v_shuffle32x4(v17, v17, 0, 0, 0, 0)), v_shuffle32x4(v18, v18, 0, 0, 0, 0)), v9);
     v20 = as_f32((uint32_t)v_shuffle32x4(v19, v19, 1, 1, 3, 3));
-    if ((0.0f > v20 || v20 > 1.0f) && 0.0f > as_f32((uint32_t)v11) && as_f32((uint32_t)v_shuffle32x4(v11, v11, 1, 1, 3, 3)) > 0.0f) {
+    if (__builtin_expect(!!((0.0f > v20 || v20 > 1.0f) && 0.0f > as_f32((uint32_t)v11) && as_f32((uint32_t)v_shuffle32x4(v11, v11, 1, 1, 3, 3)) > 0.0f), 0)) {
         if (((uint8_t)((uint32_t)v_fcmp_olt32x4(v19, 0) | (uint32_t)v_fcmp_olt32x4(0x3f800000, v19)) & 1) != 0) {
             return;
         }

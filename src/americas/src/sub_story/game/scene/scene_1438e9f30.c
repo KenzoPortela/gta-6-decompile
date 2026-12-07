@@ -60,8 +60,8 @@ void sub_1438e9f30(struct s_1438e9f30_0 *a1, float a2)
             }
         }
     } else {
-        a1->f0xb9_8 = a1->f0xb9_8 & 0xfd;
         v12 = a1->f0x8_16;
+        a1->f0xb9_8 = a1->f0xb9_8 & 0xfd;
         if (v12 == 0) {
             v6 = 0;
         } else {
@@ -162,7 +162,7 @@ void sub_1438ea080(struct s_1438ea080_0 *a1, uint128_t a2, void *a3)
     local_c8 = xmm8;
     local_d8 = xmm7;
     local_e8 = xmm6;
-    if (1e-6f > f32_max_x86(as_f32((uint32_t)(a2 ^ u128(0x8000000080000000, 0x8000000080000000))), as_f32((uint32_t)a2))) {
+    if (__builtin_expect(!!(1e-6f > f32_max_x86(as_f32((uint32_t)(a2 ^ u128(0x8000000080000000, 0x8000000080000000))), as_f32((uint32_t)a2))), 1)) {
         return;
     }
     v1 = *(uint128_t *)a3;
@@ -363,7 +363,7 @@ void sub_1438ea080(struct s_1438ea080_0 *a1, uint128_t a2, void *a3)
                 *(uint32_u *)&local_128[8] = v146;
                 *(uint32_u *)&local_128[12] = v148;
                 v149 = *(uint128_t *)local_128;
-                if ((v_fcmp_une32x4(0, v149) & u128(0x8000000080000000, 0x8000000080000000)) == 0) {
+                if (__builtin_expect(!!((v_fcmp_une32x4(0, v149) & u128(0x8000000080000000, 0x8000000080000000)) == 0), 0)) {
                     v126 = *(uint64_u *)&local_178[72];
                 } else {
                     *(uint64_u *)&local_178[32] = v140;
@@ -650,7 +650,7 @@ void sub_1438eb030(struct s_1438eb030_0 *a1)
     }
     v16 = as_f32((uint32_t)v2) - a1->f0xa4_f32;
     v17 = insert128(v2, as_u32(v16), 0, 32) ^ u128(0x8000000080000000, 0x8000000080000000);
-    if (!(1e-6f >= f32_max_x86(as_f32((uint32_t)v17), v16))) {
+    if (__builtin_expect(!!(!(1e-6f >= f32_max_x86(as_f32((uint32_t)v17), v16))), 0)) {
         local_28 = *(uint128_t *)((void *)a1 + 128);
         sub_1438ea080(a1, v17, &local_28);
     }
@@ -674,7 +674,7 @@ void sub_1438eb150(struct s_1438eb150_0 *a1, struct s_1438eb150_1 *a2)
     uint8_t local_108[64];
 
     v1 = *(uint32_u *)(a1->f0x90_64 + 4);
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return;
     }
     v2 = (struct s_1400746e0_0 *)VCALL(a2, 20)(a2);

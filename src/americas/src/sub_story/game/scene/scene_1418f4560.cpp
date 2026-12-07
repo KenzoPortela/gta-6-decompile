@@ -46,7 +46,7 @@ struct class_1463b8400 *class_1463b8400::ctor(struct s_1411113e0_37 *a2)
     sub_1418f4700(((struct class_1465007f0 *)(this)));
     this->f0x20_32 = a2->f0x10_32;
     v1 = (void *)a2->f0x18_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         local_38 = 0;
     } else {
         VCALL(v1, 4)(v1, &local_38);
@@ -59,7 +59,7 @@ struct class_1463b8400 *class_1463b8400::ctor(struct s_1411113e0_37 *a2)
     v3 = (struct s_140118360_2 *)VCALL(v2, 27)(v2);
     this->f0x18_64 = ((uint64_t)(sub_141153a10(((void *)(a2->f0x18_64)), v3)));
     v4 = (struct s_1418f4560_35 *)sub_144f93d60(a2->f0x24_32, ((void *)(a2->f0x28_64)), 30);
-    if (v4 != NULL) {
+    if (__builtin_expect(!!(v4 != NULL), 0)) {
         v5 = v4->f0x28_32;
         if (v5 != 0) {
             v6 = v5;
@@ -68,7 +68,7 @@ struct class_1463b8400 *class_1463b8400::ctor(struct s_1411113e0_37 *a2)
         }
     }
     v7 = (struct s_1418f4560_36 *)sub_144f93d60(a2->f0x24_32, ((void *)(a2->f0x28_64)), 146);
-    if (v7 != NULL && v7->f0x8_32 != 0) {
+    if (__builtin_expect(!!(v7 != NULL && v7->f0x8_32 != 0), 0)) {
         v6 = v4->f0x28_32;
         this->f0x64_32 = v6;
     }

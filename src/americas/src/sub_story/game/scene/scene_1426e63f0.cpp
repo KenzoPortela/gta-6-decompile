@@ -162,7 +162,7 @@ int32_t class_14620ce20::vf86(struct s_140001440_32 *a2)
         v10 = v9 + v7 * v6->f0x8_32;
         v11 = (struct s_1426e6590_35 *)sub_144e63d10(v1);
         if ((v11->f0xb79_8 & 8) != 0) {
-            if (v10 == ((uint64_t)(sub_1450021b0(v11->f0x688_64)))) {
+            if (__builtin_expect(!!(v10 == ((uint64_t)(sub_1450021b0(v11->f0x688_64)))), 0)) {
                 return 85;
             }
         }

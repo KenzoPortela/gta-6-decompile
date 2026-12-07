@@ -26,7 +26,7 @@ int32_t sub_1459b1b20(struct s_1459b1b20_0 *a1, struct s_1459b1b20_1 *a2, int32_
     if (v3 == 0) {
         return 0;
     }
-    if (a3 < -1) {
+    if (__builtin_expect(!!(a3 < -1), 0)) {
         if (v3 != 0) {
             v4 = 0;
         } else {
@@ -37,7 +37,7 @@ int32_t sub_1459b1b20(struct s_1459b1b20_0 *a1, struct s_1459b1b20_1 *a2, int32_
         v5 = (uint64_t)v3 - 1;
         a1->f0x8_32 = v5;
     }
-    if (v3 <= v2) {
+    if (__builtin_expect(!!(v3 <= v2), 0)) {
         a1->f0xc_32 = (uint32_t)v3 - 1;
     }
     return sub_1459b1ba0(a2);

@@ -67,7 +67,7 @@ void *sub_1440e3e80(struct s_1440e3e80_0 *a1, struct s_1440e3e80_1 *a2, void *a3
         v4 = v8 > 0xe355d037 ? v6 : ~v6 + v4;
         v5 = (struct s_1440e3e80_33 *)(v8 < 0xe355d038 ? (uint64_t)v7 + 16 : (uint64_t)v5);
     } while ((int64_t)v4 > 0);
-    if ((uint64_t)v5 == (uint64_t)v3 + ((uint32_t)v2 << 4) || v5->f0x0_32 != 0xe355d038) {
+    if (__builtin_expect(!!((uint64_t)v5 == (uint64_t)v3 + ((uint32_t)v2 << 4) || v5->f0x0_32 != 0xe355d038), 0)) {
         return NULL;
     }
     v9 = (void *)v5->f0x8_64;
@@ -139,8 +139,8 @@ void *sub_1440e3e80(struct s_1440e3e80_0 *a1, struct s_1440e3e80_1 *a2, void *a3
     v25 = (void *)sub_14366efa0(v9, local_9c, local_68);
     if (v25 != NULL) {
         *(ptr_u *)local_68 = &local_48;
-        local_48 = (uint64_t)a2;
         *(ptr_u *)&local_68[8] = (void *)sub_143a503a0;
+        local_48 = (uint64_t)a2;
         *(ptr_u *)&local_68[16] = (void *)sub_1401167b0;
         *(ptr_u *)&local_68[24] = (void *)sub_140004380;
         VCALL(v25, 15)(v25, local_68, sub_1401167b0);

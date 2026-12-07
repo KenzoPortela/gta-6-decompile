@@ -8,7 +8,7 @@ int8_t sub_145eb9bc0(struct s_145eb9bc0_0 *a1, struct s_145eb9bc0_1 *a2)
     uint32_t v1, v2, v3;
     uint8_t v4;
 
-    if (a2->f0x10_32 == a1->f0x10_32) {
+    if (__builtin_expect(!!(a2->f0x10_32 == a1->f0x10_32), 0)) {
         v1 = a1->f0xc0_32;
         v2 = a2->f0xc0_32;
         v3 = v2 & 0xff;

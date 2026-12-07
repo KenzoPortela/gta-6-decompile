@@ -14,7 +14,7 @@ int32_t sub_145eb83f0(float a1, float a2)
         v2 = 0;
     } else {
         v3 = *(uint128_t *)&g_1476d5b00;
-        if (!(as_f32((uint32_t)v3) > a1)) {
+        if (__builtin_expect(!!(!(as_f32((uint32_t)v3) > a1)), 1)) {
             v2 = 0;
         } else if (!(a2 > as_f32((uint32_t)v_shuffle32x4(v1, v1, 1, 1, 3, 3)))) {
             v2 = 0;

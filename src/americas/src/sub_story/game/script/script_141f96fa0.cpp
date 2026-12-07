@@ -10,7 +10,7 @@ void class_146208640::vf111(struct class_146208640 *a2, void *a3)
     struct s_141f96fa0_32 *v1;
     struct s_141f96fa0_33 *v2;
 
-    if (this->f0x155_8 != 3) {
+    if (__builtin_expect(!!(this->f0x155_8 != 3), 1)) {
         return;
     }
     v1 = (struct s_141f96fa0_32 *)a2->f0x38_64;

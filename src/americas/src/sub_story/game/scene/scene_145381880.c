@@ -18,13 +18,13 @@ uint64_t sub_145381880(struct s_145381880_0 *a1, void *a2, void *a3)
     *(uint8_t *)a3 = 0;
     v1 = (void *)a1->f0x50_64;
     v2 = a1->f0x4c_32;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         v3 = (uint64_t)v2 << 3;
         v4 = v1 + v3;
         for (;;) {
             v5 = *(ptr_u *)v1;
             if (VCALL(v5, 21)(v5)   == (uint64_t)a2) break;
-            if (v3 == 8) {
+            if (__builtin_expect(!!(v3 == 8), 0)) {
                 v1 = v4;
                 break;
             }
@@ -38,7 +38,7 @@ uint64_t sub_145381880(struct s_145381880_0 *a1, void *a2, void *a3)
         v6 = 0;
         v7 = v1;
     }
-    if ((uint64_t)v7 == (uint64_t)v1 + (v6 << 3)) {
+    if (__builtin_expect(!!((uint64_t)v7 == (uint64_t)v1 + (v6 << 3)), 1)) {
         v8 = (void *)a1->f0x40_64;
         v9 = a1->f0x3c_32;
         if (v9 == 0) {
@@ -50,7 +50,7 @@ uint64_t sub_145381880(struct s_145381880_0 *a1, void *a2, void *a3)
             for (;;) {
                 v14 = *(ptr_u *)v8;
                 if (VCALL(v14, 21)(v14)   == (uint64_t)a2) break;
-                if (v12 == 8) {
+                if (__builtin_expect(!!(v12 == 8), 0)) {
                     v8 = v13;
                     break;
                 }
@@ -67,7 +67,7 @@ uint64_t sub_145381880(struct s_145381880_0 *a1, void *a2, void *a3)
         }
         v16 = (void *)a1->f0x30_64;
         v17 = a1->f0x2c_32;
-        if (v17 == 0) {
+        if (__builtin_expect(!!(v17 == 0), 0)) {
             v18 = 0;
             v19 = v16;
         } else {

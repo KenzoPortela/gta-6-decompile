@@ -13,7 +13,7 @@ void sub_1456d1890(struct s_1456d1890_0 *a1, void *a2, void *a3, void *a4, uint8
     uint128_t local_138;
     uint8_t local_128[80];
 
-    if (a5 != 0) {
+    if (__builtin_expect(!!(a5 != 0), 0)) {
         v1 = *(uint128_t *)a2;
         v2 = a2 + 32;
         v3 = *(uint128_t *)v2;

@@ -44,13 +44,13 @@ void sub_145306090(struct s_145306090_0 *a1, uint32_t a2)
     do {
         v8 = ((struct s_140572990_0 *)(*(ptr_u *)(a1->f0x0_64 + (v3 << 3))));
         if ((uint32_t)sub_145122470(((void *)(v8->f0x8_64)), v8->f0x10_16) == 0) goto continue_b7;
-        if ((uint8_t)sub_1453061f0(((struct s_144be2660_32 *)(v8)), v_shuffle64x2(v1, v1, 1, 2), v2, a1->f0x104_32) == 0) {
+        if (__builtin_expect(!!((uint8_t)sub_1453061f0(((struct s_144be2660_32 *)(v8)), v_shuffle64x2(v1, v1, 1, 2), v2, a1->f0x104_32) == 0), 0)) {
             if ((uint8_t)sub_1453062c0(((struct s_140007340_32 *)(v8->f0x8_64)), v8->f0x10_16) != 0) {
                 sub_140572990(v8);
             }
         } else {
             if (v4 < 1) goto continue_b7;
-            if ((v5 & 1) == 0) {
+            if (__builtin_expect(!!((v5 & 1) == 0), 0)) {
                 v7 = ((uint64_t)(sub_145288ff0(a1->f0x118_32)));
                 local_78 = *(uint128_t *)(((char *)((void *)a1)) + 128);
                 v6 = (uint8_t)sub_145289370(&local_78, 18);
@@ -70,7 +70,7 @@ int8_t sub_1453061f0(struct s_1453061f0_0 *a1, float a2, float a3, uint128_t a4)
     uint8_t local_68[12];
     uint8_t local_58[12];
 
-    if ((a1->f0x19_8 & 2) != 0) {
+    if (__builtin_expect(!!((a1->f0x19_8 & 2) != 0), 1)) {
         return 1;
     }
     if (a2 > as_f32((uint32_t)a4)) {
@@ -98,7 +98,7 @@ int8_t sub_1453062c0(struct s_1453062c0_0 *a1, uint16_t a2)
     uint64_t v2, v3, v4;
     void *v5;
 
-    if (a2 == 0) {
+    if (__builtin_expect(!!(a2 == 0), 0)) {
         v1 = 0;
     } else if (a1->f0x18_8 == 3) {
         v1 = 1;
@@ -128,7 +128,7 @@ int32_t sub_145306300(struct s_145306300_0 *a1, uint64_t a2, uint8_t a3, uint32_
     void *v5;
 
     v1 = a5;
-    if (a1->f0x10_16 == 0) {
+    if (__builtin_expect(!!(a1->f0x10_16 == 0), 0)) {
         v2 = 0;
     } else {
         v3 = 0;
@@ -140,7 +140,7 @@ int32_t sub_145306300(struct s_145306300_0 *a1, uint64_t a2, uint8_t a3, uint32_
             sub_1405722a0(((struct s_14025f410_0 *)(v5)), a2, a3, a4);
             if ((uint8_t)sub_145122560(v5) == 0) goto continue_b3;
             v6 = v2 + 1;
-            if (v6 == v1) {
+            if (__builtin_expect(!!(v6 == v1), 0)) {
                 v2 = v1;
                 break;
             }

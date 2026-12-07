@@ -53,8 +53,8 @@ int8_t sub_14501ad40(uint32_t a1, void *a2)
     uint32_t v7;
     uint8_t v8;
 
-    v1 = *(ptr_u *)&g_149aa53c0;
     v2 = *(uint16_u *)&g_149aa53c8;
+    v1 = *(ptr_u *)&g_149aa53c0;
     if (v2 == 0) {
         v3 = v1;
     } else {

@@ -9,7 +9,7 @@ void sub_140b4bcc0(uint64_t a1, struct s_140b4bcc0_1 *a2)
         return;
     }
     if (((uint8_t (*)(FD_ANYARGS))VCALL(a2, 3))(a2, 140)   != 0) {
-        if ((a2->f0x6d_8 & 0x20) != 0 || (a2->f0x79_8 & 0x20) != 0) {
+        if (__builtin_expect(!!((a2->f0x6d_8 & 0x20) != 0 || (a2->f0x79_8 & 0x20) != 0), 0)) {
             *(uint8_t *)&g_14ab76d38 = 1;
             *(uint32_u *)&g_14ab76bb8 = 0;
         }

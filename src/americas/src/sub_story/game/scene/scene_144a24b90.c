@@ -18,7 +18,7 @@ uint128_t sub_144a24b90(struct s_144a24b90_0 *a1, uint128_t a2)
     v4 = insert128(v2, as_u32(v3), 0, 32);
     if (!(1e-6f >= v3)) {
         v5 = (struct s_144a1db40_0 *)a1->f0x20_64;
-        if (v5 != NULL) {
+        if (__builtin_expect(!!(v5 != NULL), 0)) {
             return sub_144a1db40(v5);
         }
     }

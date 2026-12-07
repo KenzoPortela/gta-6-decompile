@@ -12,7 +12,7 @@ int8_t sub_142dbcaf0(struct s_142dbcaf0_0 *a1)
 {
     uint32_t v1;
 
-    if (a1->f0xb0c_32 - 1 > 1) {
+    if (__builtin_expect(!!(a1->f0xb0c_32 - 1 > 1), 0)) {
         v1 = a1->f0x10_32;
         return sub_142dbcae0(v1, a1->f0x8e8_64);
     }

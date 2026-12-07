@@ -29,8 +29,8 @@ void sub_145145570(void *a1, void *a2)
         v10 = 0;
         v11 = 1;
         do {
-            v12 = (uint32_t)v8;
             v13 = *(ptr_u *)a2;
+            v12 = (uint32_t)v8;
             v14 = v13 + ((uint64_t)*(uint16_u *)(v4 + (v12 << 1)) << 2);
             v15 = *(uint64_u *)(v14 + 4);
             v16 = *(uint32_u *)v14;

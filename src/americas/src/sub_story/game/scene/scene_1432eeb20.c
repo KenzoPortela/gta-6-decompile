@@ -4,7 +4,7 @@
 
 int8_t sub_1432eeb20(struct s_1432eeb20_0 *a1)
 {
-    if (a1 != NULL) {
+    if (__builtin_expect(!!(a1 != NULL), 0)) {
         return (*(uint8_t *)(a1->f0x10_64 + 366) & 0x20) >> 5;
     }
     return 0;

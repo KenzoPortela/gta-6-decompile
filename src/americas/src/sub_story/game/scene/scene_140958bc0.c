@@ -43,7 +43,7 @@ int8_t sub_140958c40(struct s_140958c40_0 *a1)
     void *v4;
     uint8_t v5;
 
-    if ((a1->f0xa4_8 & 0x28) == 0) {
+    if (__builtin_expect(!!((a1->f0xa4_8 & 0x28) == 0), 1)) {
         rax = 0;
         return (uint8_t)rax & 1;
     }

@@ -22,7 +22,7 @@ uint64_t sub_145543660(struct s_145543660_0 *a1, uint32_t a2)
         do {
             v5 = (uint32_t)(v3 + v4) >> 1;
             v6 = *(uint32_u *)(v2 + ((uint64_t)v5 << 2));
-            if (v6 == a2) {
+            if (__builtin_expect(!!(v6 == a2), 1)) {
                 v7 = v5;
                 return *(uint64_u *)(a1->f0x30_64 + (v7 << 3));
             }

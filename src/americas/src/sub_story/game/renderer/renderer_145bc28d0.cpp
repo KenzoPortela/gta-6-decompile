@@ -57,7 +57,7 @@ uint64_t sub_145bc28d0(uint64_t a1, struct s_145bc28d0_1 *a2, uint32_t a3)
         sub_14503e5c0(((struct class_146568df0 *)(v5)));
     }
     a2->f0x18_64 = (uint64_t)v2;
-    if (a3 != 1) {
+    if (__builtin_expect(!!(a3 != 1), 0)) {
         if (a3 == 0) {
             v6 = ((struct class_14663bde0 *)(*(ptr_u *)&g_14abcc310));
             v7 = *(uint32_u *)&g_1492d7924;
@@ -67,7 +67,7 @@ uint64_t sub_145bc28d0(uint64_t a1, struct s_145bc28d0_1 *a2, uint32_t a3)
             *(uint32_u *)&local_200[4] = v8;
             ((struct class_14656a550 *)((struct class_14656a550 *)v9))->ctor(local_200);
             v10 = (struct s_145bc28d0_32 *)a2->f0x20_64;
-            if (v10 != NULL) {
+            if (__builtin_expect(!!(v10 != NULL), 0)) {
                 sub_14503e5c0(v10);
             }
             a2->f0x20_64 = (uint64_t)v9;
@@ -79,7 +79,7 @@ uint64_t sub_145bc28d0(uint64_t a1, struct s_145bc28d0_1 *a2, uint32_t a3)
         VCALL(v12, 8)(v12, 0xffffffff, 0x400000);
         sub_14503e5b0(v12);
         v13 = (struct s_145bc28d0_32 *)a2->f0x20_64;
-        if (v13 != NULL) {
+        if (__builtin_expect(!!(v13 != NULL), 0)) {
             sub_14503e5c0(v13);
         }
         a2->f0x20_64 = (uint64_t)v12;
@@ -91,7 +91,7 @@ uint64_t sub_145bc28d0(uint64_t a1, struct s_145bc28d0_1 *a2, uint32_t a3)
         ((fn_t)v14)((uint64_t)local_161 & 0xfffffffffffffff0);
     }
     v15 = *(uint64_u *)&local_1d8[96];
-    if (v15 != 0) {
+    if (__builtin_expect(!!(v15 != 0), 0)) {
         ((fn_t)v15)(local_1d8);
     }
     v16 = *(uint64_u *)&local_91[81];
@@ -99,7 +99,7 @@ uint64_t sub_145bc28d0(uint64_t a1, struct s_145bc28d0_1 *a2, uint32_t a3)
         ((fn_t)v16)((uint64_t)local_91 & 0xfffffffffffffff0);
     }
     v17 = *(uint64_u *)&local_108[96];
-    if (v17 != 0) {
+    if (__builtin_expect(!!(v17 != 0), 0)) {
         v17 = ((fn_t)v17)(local_108);
     }
     return v17;
@@ -121,7 +121,7 @@ uint64_t class_146630d80::vf8(uint64_t a2, uint64_t a3)
     v1 = this->f0x18_64;
     this->f0x18_64 = a2;
     this->f0x20_64 = a3;
-    if (v1 > a2) {
+    if (__builtin_expect(!!(v1 > a2), 0)) {
         sub_140745f30(this, 6);
         return sub_140745f30(this, 4);
     }

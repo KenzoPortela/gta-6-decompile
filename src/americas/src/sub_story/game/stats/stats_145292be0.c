@@ -5,7 +5,7 @@
 
 int8_t sub_145292be0(uint32_t a1)
 {
-    if (a1 > 127) {
+    if (__builtin_expect(!!(a1 > 127), 0)) {
         return 0;
     }
     return (*(uint8_t *)(g_1462fea60 + a1) & 2) >> 1;

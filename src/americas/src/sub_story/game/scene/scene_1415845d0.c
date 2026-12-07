@@ -21,7 +21,7 @@ struct s_1415845d0_0 *sub_1415845d0(struct s_1415845d0_0 *a1, struct s_141584710
     *(uint64_u *)((void *)a1 + 136) = 0x3f8000003f800000;
     *(uint128_t *)((void *)a1 + 80) = 0;
     a1->f0x128_8 = 0;
-    if ((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(0x3f80000000000000, *(uint128_u *)((void *)a2 + 16)) & v_fcmp_oeq32x4(u128(0x3f800000, 0x0), *(uint128_u *)((void *)a2 + 32)) & v_fcmp_oeq32x4(0x3f800000, *(uint128_u *)a2)) & 7) == 0) {
+    if (__builtin_expect(!!((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(0x3f80000000000000, *(uint128_u *)((void *)a2 + 16)) & v_fcmp_oeq32x4(u128(0x3f800000, 0x0), *(uint128_u *)((void *)a2 + 32)) & v_fcmp_oeq32x4(0x3f800000, *(uint128_u *)a2)) & 7) == 0), 0)) {
         local_18 = *(uint128_t *)a3;
         local_28 = *(uint128_t *)((void *)a2 + 48);
         sub_1415846a0(a1, &local_28, &local_18);

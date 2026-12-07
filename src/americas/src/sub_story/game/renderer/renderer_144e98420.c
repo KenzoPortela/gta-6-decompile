@@ -13,7 +13,7 @@ int32_t sub_144e98420(uint64_t a1)
 
     v1 = *(uint64_u *)&g_14a92ea38;
     v2 = v1 + 0x212f60;
-    if (v1 > a1) {
+    if (__builtin_expect(!!(v1 > a1), 1)) {
         v3 = 0;
     } else {
         v3 = v2 >= a1;

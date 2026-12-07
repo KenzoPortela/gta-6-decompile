@@ -36,7 +36,7 @@ void class_14670b970::vf19(struct class_1463cd830 *a2)
     bool v4, v9, v14, v18;
     struct s_144c24810_33 *v5;
     uint64_t v7;
-    int64_t v11, v13, v15, v16, v17;
+    uint64_t v11, v13, v15, v16, v17;
     uint64_t local_50;
     uint64_t local_48;
     uint64_t local_40;
@@ -65,7 +65,7 @@ void class_14670b970::vf19(struct class_1463cd830 *a2)
             v5 = (struct s_144c24810_33 *)sub_142441340(this->f0x9c_32);
             if (v5 != NULL) {
                 v6 = v5->f0x84_32;
-                if (v6 >= 3) {
+                if (__builtin_expect(!!(v6 >= 3), 0)) {
                     sub_140323580(((struct s_14002cd70_36 *)(&g_14ab45ca8)));
                     if (v6 == 4) break;
                     this->sub_141d54db0(a2); return;
@@ -150,7 +150,7 @@ void class_14670b970::vf41(struct class_1463cd830 *a2)
     }
     v1 = *(uint32_u *)&g_14ab45ca8;
     for (;;) {
-        if ((v1 & 0x1ff0000) == 0) {
+        if (__builtin_expect(!!((v1 & 0x1ff0000) == 0), 1)) {
             v2 = atomic_cas32((uint64_t)&g_14ab45ca8, v1, v1 + 1);
             v3 = v1 == v2;
             if (v1 != v2) {
@@ -163,7 +163,7 @@ void class_14670b970::vf41(struct class_1463cd830 *a2)
                 sub_140323580(((struct s_14002cd70_36 *)(&g_14ab45ca8))); return;
             }
             v5 = v4->f0x84_32;
-            if ((v5 > 4 || v5 == 3) && this->f0xad_8 == 1) {
+            if (__builtin_expect(!!((v5 > 4 || v5 == 3) && this->f0xad_8 == 1), 0)) {
                 this->sub_144c24bc0(a2);
             }
             this->sub_144c24dc0(a2);
@@ -181,7 +181,7 @@ void class_14670b970::vf41(struct class_1463cd830 *a2)
             v10 = *(uint64_u *)&g_14ab45cb0;
             v11 = v9;
             for (;;) {
-                if (v10 < 4294967296) {
+                if (__builtin_expect(!!(v10 < 4294967296), 0)) {
                     pause();
                     v10 = *(uint64_u *)&g_14ab45cb0;
                 } else {
@@ -232,7 +232,7 @@ void class_14670b970::sub_144c24bc0(struct class_1463cd830 *a2)
     v1 = *(uint32_u *)&g_14ab45ca8;
     for (;;) {
     continue_b2:
-        if ((v1 & 0x1ff0000) == 0) {
+        if (__builtin_expect(!!((v1 & 0x1ff0000) == 0), 0)) {
             v2 = atomic_cas32((uint64_t)&g_14ab45ca8, v1, v1 + 1);
             v3 = v1 == v2;
             if (v1 != v2) {
@@ -280,14 +280,14 @@ void class_14670b970::sub_144c24bc0(struct class_1463cd830 *a2)
         v15 = *(uint64_u *)&g_14ab45cb0;
         v16 = v14;
         while (v16 != 0) {
-            if (v15 < 4294967296) {
+            if (__builtin_expect(!!(v15 < 4294967296), 0)) {
                 pause();
                 v15 = *(uint64_u *)&g_14ab45cb0;
             } else {
                 v17 = atomic_cas64((uint64_t)&g_14ab45cb0, (uint64_t)v15, (uint64_t)(v15 + -4294967296));
                 v18 = v15 == v17;
                 v19 = v18 ? v15 : v17;
-                if (v15 == v19) {
+                if (__builtin_expect(!!(v15 == v19), 0)) {
                     v1 = v11;
                     goto continue_b2;
                 }
@@ -322,7 +322,7 @@ void class_14670b970::sub_144c24dc0(struct class_1463cd830 *a2)
     uint128_t v8;
     uint32_t local_4c;
 
-    if (a2 == NULL) {
+    if (__builtin_expect(!!(a2 == NULL), 1)) {
         return;
     }
     if (this->f0xb5_8 != 1) {
@@ -384,7 +384,7 @@ void class_14670b970::sub_144c24f00(struct s_140004850_16 *a2)
     v1 = this->f0x40_f32;
     v2 = sub_145100b40(((struct class_146707380 *)(this)));
     ((uint64_t (*)(FD_ANYARGS))sub_145100b00)(this,   &v3);
-    if (v1 > as_f32((uint32_t)v2) - as_f32((uint32_t)v3)) {
+    if (__builtin_expect(!!(v1 > as_f32((uint32_t)v2) - as_f32((uint32_t)v3)), 1)) {
         return;
     }
     if (a2 == NULL) {
@@ -432,7 +432,7 @@ void class_14670b970::sub_144c24f00(struct s_140004850_16 *a2)
             v13 = *(uint64_u *)&g_14ab45cb0;
             v14 = v12;
             for (;;) {
-                if (v13 < 4294967296) {
+                if (__builtin_expect(!!(v13 < 4294967296), 0)) {
                     pause();
                     v13 = *(uint64_u *)&g_14ab45cb0;
                 } else {

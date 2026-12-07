@@ -9,12 +9,12 @@ void sub_144f55040(struct s_144f55040_0 *a1, struct s_144f55040_1 *a2, uint32_t 
     uint64_t v1;
     void *v2;
 
-    if (a2->f0x3a_8 == 2) {
+    if (__builtin_expect(!!(a2->f0x3a_8 == 2), 0)) {
         return;
     }
     ((void (*)(FD_ANYARGS))sub_144f550c0)(a2->f0x40_64, a3, (void *)a1 + 0x12210,   &v1);
     v2 = (void *)a1->f0x127c8_64;
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 0)) {
         sub_140188430((void *)a1 + 0x12780);
         v2 = (void *)a1->f0x127c8_64;
         v1 = (uint32_t)v1;

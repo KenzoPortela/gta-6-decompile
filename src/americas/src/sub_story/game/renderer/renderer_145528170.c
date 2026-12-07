@@ -15,7 +15,7 @@ void sub_145528170(void *a1, void *a2, struct s_145528170_2 *a3, float a4, uint8
         v57, v58, v59, v60, v61, v62, v63, v64, v65, v66, v67, v68, v69, v70, v71, v72, v73, v74, v75,
         v76, v77, v78, v79, v98, v99, v101, v102, v104, v105, v106, v107;
     uint16_t v7;
-    uint32_t v10, v17, v96, v97, v100, v103;
+    int32_t v10, v17, v96, v97, v100, v103;
     void *v14, *v15, *v16, *v18, *v19, *v24, *v25, *v38;
 
     v1 = (uint16_t)v_eq32x4(insert128(xmm0, as_u32((float)(int32_t)(uint32_t)a5), 0, 32), 0);
@@ -129,8 +129,8 @@ void sub_145528170(void *a1, void *a2, struct s_145528170_2 *a3, float a4, uint8
         v11 = v_shuffle32x4(v82, v82, 0, 0, 0, 0);
         v83 = v_eq32x4(xmm6, xmm6);
         do {
-            v84 = *(uint128_t *)a2;
             v85 = *(uint128_t *)a1;
+            v84 = *(uint128_t *)a2;
             a2 = a2 + 16;
             v86 = v_select32x4(v_eq32x4(v84, v83) | v81, v85, v84);
             v87 = v_select32x4(v_eq32x4(v85, v83) | v80, v86, v85);

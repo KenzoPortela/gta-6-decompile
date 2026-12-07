@@ -29,7 +29,7 @@ uint64_t sub_1409c85d0(struct s_1409c85d0_0 *a1, uint32_t a2)
     v4 = a1->f0xc0_64 + ((uint64_t)(v2 >> 5) << 2);
     v5 = *(uint32_u *)v4;
     *(uint32_u *)v4 = v5 & ~shl32(1, v3);
-    if (lshr32(v5, v3) & 1) {
+    if (__builtin_expect(!!(lshr32(v5, v3) & 1), 0)) {
         sub_144d9edb0(a1->f0x8_32, &local_c, a2);
         return sub_140810bb0(local_c);
     }

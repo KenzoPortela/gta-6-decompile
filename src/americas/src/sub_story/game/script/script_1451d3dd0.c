@@ -28,7 +28,7 @@ void *sub_1451d3dd0(uint32_t a1, void *a2, uint32_t a3)
     } else {
         v6 = v5 == 0;
     }
-    if (v6 != 0) {
+    if (__builtin_expect(!!(v6 != 0), 1)) {
         return (void *)(v2 * v3->f0x8_32 + v3->f0x0_64);
     }
     return NULL;

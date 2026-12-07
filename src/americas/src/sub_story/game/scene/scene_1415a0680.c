@@ -31,7 +31,7 @@ void sub_1415a0680(void)
         if (v5 < 0) goto continue_b3;
         v6 = v1->f0x54_32;
         if (v6 < 0) goto continue_b3;
-        if ((uint8_t)sub_14079a280((uint32_t)v4, (uint32_t)v5, (uint32_t)v6, v3) != 0) {
+        if (__builtin_expect(!!((uint8_t)sub_14079a280((uint32_t)v4, (uint32_t)v5, (uint32_t)v6, v3) != 0), 0)) {
             v1->f0x7d_8 = 1;
             *(uint128_t *)((void *)v1 + 96) = 0;
             v1->f0x70_64 = 0x3f8000003f800000;

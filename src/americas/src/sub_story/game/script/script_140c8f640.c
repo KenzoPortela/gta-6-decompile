@@ -20,7 +20,7 @@ uint64_t sub_140c8f660(struct s_140c8f660_0 *a1, struct s_140c8f660_1 *a2)
 
     v1 = (struct s_140c8f660_32 *)a1->f0x8_64;
     v2 = (struct s_140c8f660_33 *)v1->f0x20_64;
-    if ((v2->f0x6c_8 & 0x1c) != 0) {
+    if (__builtin_expect(!!((v2->f0x6c_8 & 0x1c) != 0), 1)) {
         v3 = v2->f0x1c_32 + 0x7ffffff9;
         if (v3 < 4) {
             switch ((uint64_t)v3) {
@@ -42,14 +42,14 @@ uint64_t sub_140c8f660(struct s_140c8f660_0 *a1, struct s_140c8f660_1 *a2)
             *(uint64_u *)a2->f0x8_64 = 0;
             v6 = (struct s_140c8f660_32 *)a1->f0x8_64;
             v7 = v2->f0x70_16;
-            v5 = (void *)a2->f0x8_64;
             v8 = (void *)v6 + v6->f0x10_32 * a1->f0x10_32 + 40;
+            v5 = (void *)a2->f0x8_64;
             if (v7 == 8) {
                 v9 = *(uint64_u *)v8;
                 *(uint64_u *)v5 = v9;
                 return v9;
             }
-            if (v7 != 4) {
+            if (__builtin_expect(!!(v7 != 4), 0)) {
                 return memcpy(v5, v8, v7);
             }
             v4 = *(uint32_u *)v8;

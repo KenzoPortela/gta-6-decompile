@@ -42,7 +42,7 @@ __regs_t sub_145149980(struct s_145149980_0 *a1, uint64_t a2, uint64_t a3)
             v4 = ((struct class_146628a10 *)(*(ptr_u *)&g_14a9ec938));
             v5 = v4->f0x20_64;
             for (;;) {
-                if ((uint32_t)v5 == 0x1fffe) {
+                if (__builtin_expect(!!((uint32_t)v5 == 0x1fffe), 1)) {
                     __trap("bp");
                 }
                 v6 = (uint64_t)(uint32_t)v5 << 2;
@@ -71,7 +71,7 @@ __regs_t sub_145149980(struct s_145149980_0 *a1, uint64_t a2, uint64_t a3)
             v14 = ((struct class_146628a10 *)(*(ptr_u *)&g_14abbe2e8));
             v15 = v14->f0x20_64;
             for (;;) {
-                if ((uint32_t)v15 == 0x1fffe) {
+                if (__builtin_expect(!!((uint32_t)v15 == 0x1fffe), 1)) {
                     __trap("bp");
                 }
                 v16 = (uint64_t)(uint32_t)v15 << 2;

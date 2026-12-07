@@ -14,8 +14,8 @@ void sub_141dd19b0(struct s_141dd19b0_0 *a1)
     bool v10;
 
     v1 = a1->f0x0_32;
-    v2 = (void *)a1->f0x8_64;
     v3 = v1 << 4;
+    v2 = (void *)a1->f0x8_64;
     if (v3 == 0) {
         v4 = 0;
     } else {

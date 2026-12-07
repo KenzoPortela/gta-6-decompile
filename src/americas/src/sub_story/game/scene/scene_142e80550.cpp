@@ -34,7 +34,7 @@ void class_146393390::dtor()
     this->vt = ((struct class_146393390_vtbl *)((void *)&g_146393390));
     v1 = this->f0x10_16;
     if (v1 == 0) {
-        if (this->f0x12_16 != 0) {
+        if (__builtin_expect(!!(this->f0x12_16 != 0), 0)) {
             v2 = this->f0x8_64;
             if (v2 != 0) {
                 sub_144d9c130(v2); return;

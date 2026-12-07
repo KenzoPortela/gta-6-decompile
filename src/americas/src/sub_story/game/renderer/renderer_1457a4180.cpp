@@ -10,11 +10,11 @@ void class_1465fdb30::dtor()
 
     this->vt = ((struct class_1465fdb30_vtbl *)((void *)&g_1465fdb30));
     v1 = (void *)this->f0x18_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         VCALL(v1, 2)(v1, 1);
     }
     v2 = (void *)this->f0x20_64;
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 0)) {
         VCALL(v2, 2)(v2, 1); return;
     }
     return;

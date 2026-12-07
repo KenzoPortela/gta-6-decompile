@@ -6,7 +6,7 @@
 
 void *sub_144f96840(void *a1, uint64_t a2)
 {
-    int64_t v1;
+    uint64_t v1;
     uint64_t v2;
     struct s_144f96840_32 *v3;
 

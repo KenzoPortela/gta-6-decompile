@@ -59,7 +59,7 @@ void sub_14006d250(struct s_14006d250_0 *a1)
     *(ptr_u *)&local_70[8] = &local_58;
     *(ptr_u *)&local_70[16] = &local_50;
     local_58 = v1;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         sub_14006d4b0(local_70, 1);
     }
     sub_14006d4b0(local_70, 0);
@@ -116,15 +116,15 @@ void sub_14006d390(void *a1, int32_t a2)
     uint32_t v2;
 
     if (a2 > -184236237) {
-        if (a2 == -184236236) {
-            v1 = 2;
-        } else {
+        if (!(a2 == -184236236)) {
             if (a2 != 1704829083) {
                 v2 = 0;
                 *(uint32_u *)a1 = v2;
                 return;
             }
             v1 = 0;
+        } else {
+            v1 = 2;
         }
     } else if (a2 == -1824554157) {
         v1 = 3;
@@ -261,7 +261,7 @@ void sub_14006d4b0(struct s_14006d4b0_0 *a1, uint8_t a2)
                 if (v26 == NULL) goto continue_b37;
                 v27 = (uint64_t)v13 | 0x2deefadd00000000;
                 v28 = v3->f0x24_8;
-                if ((*(uint64_u *)(a1->f0x8_64 + ((uint64_t)((uint32_t)v28 >> 6) << 3)) >> ((uint64_t)v28 & 0x3f)) & 1) {
+                if (__builtin_expect(!!((*(uint64_u *)(a1->f0x8_64 + ((uint64_t)((uint32_t)v28 >> 6) << 3)) >> ((uint64_t)v28 & 0x3f)) & 1), 1)) {
                     v29 = v26 + 168;
                     __unknown("unlifted vcvtph2ps",   v11->f0x4_16,   &v30);
                     sub_144f82240(v29, v27, v30, 2);
@@ -278,15 +278,15 @@ void sub_14006d4b0(struct s_14006d4b0_0 *a1, uint8_t a2)
                 v34 = v31 > as_f32((uint32_t)v33);
                 v35 = (v32 & 0x7f) | (v34 << 7);
                 v3->f0x25_8 = v35;
-                if ((v32 > -1) ^ v34) {
+                if (__builtin_expect(!!((v32 > -1) ^ v34), 1)) {
                     v36 = v35;
                 } else {
-                    v1->f0x60_8 = v1->f0x60_8 | 0x40;
                     v36 = v3->f0x25_8;
+                    v1->f0x60_8 = v1->f0x60_8 | 0x40;
                 }
                 v3->f0x25_8 = (v36 & 0xbf) | (v14->f0x8_8 << 6);
-                v37 = (struct s_14006d4b0_37 *)a1->f0x10_64;
                 v38 = v14->f0xc_32;
+                v37 = (struct s_14006d4b0_37 *)a1->f0x10_64;
                 v39 = v37->f0x4_32;
                 v40 = (uint64_t)v39 << 2;
                 if (v39 != 0) {

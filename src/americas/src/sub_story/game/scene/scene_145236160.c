@@ -10,14 +10,14 @@ uint64_t sub_145236160(struct s_145236160_0 *a1)
     uint64_t v3;
 
     v1 = a1->f0x34_32;
-    if ((v1 & 0x10000) != 0) {
+    if (__builtin_expect(!!((v1 & 0x10000) != 0), 1)) {
         return 1;
     }
     if ((v1 & 0x200) != 0) {
         return (uint32_t)((v1 >> 11) & 1) + 4;
     }
     v2 = a1->f0x30_8;
-    if (v2 == 12) {
+    if (__builtin_expect(!!(v2 == 12), 1)) {
         v3 = 2;
     } else {
         v3 = (uint64_t)(v2 == 13) * 3;

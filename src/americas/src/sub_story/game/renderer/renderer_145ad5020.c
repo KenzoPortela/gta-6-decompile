@@ -11,7 +11,7 @@ uint64_t sub_145ad5020(uint32_t a1)
 
 uint64_t sub_145ad5030(uint32_t a1)
 {
-    uint16_t v1;
+    int16_t v1;
     struct s_145ad5030_32 *v2;
     uint64_t v3;
     void *v4;

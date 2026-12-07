@@ -13,7 +13,7 @@ void sub_1455ad910(struct s_1455ad910_0 *a1)
     uint8_t v8;
 
     v1 = *(ptr_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 2592);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         if (v1->f0x198_8 == 1) {
             v2 = (struct s_1455ad910_35 *)v1->f0x150_64;
             if (v2 != NULL) {

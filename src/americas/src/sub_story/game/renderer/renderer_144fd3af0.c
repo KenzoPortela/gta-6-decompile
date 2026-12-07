@@ -43,12 +43,12 @@ float sub_144fd3b80(struct s_144fd3b80_0 *a1)
 
 float sub_144fd3bc0(float a1, float a2)
 {
-    int32_t v1;
+    uint32_t v1;
     uint64_t v2;
     float v3;
 
     v1 = f32_to_i32_trunc(a1);
-    if (v1 == 15) {
+    if (__builtin_expect(!!(v1 == 15), 0)) {
         return *(float_u *)&g_147f562ec;
     }
     v2 = (int64_t)v1 << 2;

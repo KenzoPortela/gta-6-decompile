@@ -8,7 +8,7 @@ int32_t sub_141555c10(uint32_t a1, uint64_t a2)
     uint32_t v2, v3;
 
     v1 = a1 & 0xfff;
-    if (v1 > 20) {
+    if (__builtin_expect(!!(v1 > 20), 0)) {
         if (v1 <= 99) {
             if (v1 == 21) {
                 a2 = (uint32_t)a2 << 1;

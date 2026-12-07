@@ -36,7 +36,7 @@ int8_t class_1462f0490::vf9()
     uint64_t v1;
 
     this->f0x24_32 = 1;
-    if ((uint8_t)sub_1428bc150(this->f0x20_32) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_1428bc150(this->f0x20_32) == 0), 0)) {
         v1 = 2;
     } else {
         v1 = sub_1428bc350(this->f0x20_32);

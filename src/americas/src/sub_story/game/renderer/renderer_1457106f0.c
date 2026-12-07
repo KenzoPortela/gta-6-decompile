@@ -43,7 +43,7 @@ void sub_145710770(struct s_145710770_0 *a1, uint32_t a2)
     void *v2, *v4;
     uint64_t v3;
 
-    if (a2 == -1) {
+    if (__builtin_expect(!!(a2 == -1), 0)) {
         return;
     }
     if (a2 == 0) {

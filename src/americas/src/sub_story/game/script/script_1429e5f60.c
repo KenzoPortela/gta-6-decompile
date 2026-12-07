@@ -77,7 +77,7 @@ void sub_1429e6070(void)
     uint64_t v1, v2, v3, v10, v11, v12;
     void *v4, *v6, *v7, *v9, *v13;
     uint32_t v5;
-    int64_t v8;
+    uint64_t v8;
 
     if (*(uint16_u *)&g_147bc4f48 == 0) {
         return;

@@ -38,7 +38,7 @@ uint64_t sub_1401938d0(struct s_1401938d0_0 *a1, struct s_1401938d0_1 *a2)
     uint8_t local_3b88[15176];
 
     __chkstk();
-    if (a1->f0x30_64 == 0) {
+    if (__builtin_expect(!!(a1->f0x30_64 == 0), 0)) {
         return 0x3b98;
     }
     v1 = (struct s_1401938d0_33 *)a2->f0x10_64;
@@ -46,7 +46,7 @@ uint64_t sub_1401938d0(struct s_1401938d0_0 *a1, struct s_1401938d0_1 *a2)
     ((struct class_146699460 *)((struct class_146699460 *)&local_3b98))->ctor_2(((struct class_146696f80 *)(a2->f0x8_64)), v2);
     sub_145464ab0(v1);
     v3 = (struct s_1401938d0_34 *)v1->f0x30_64;
-    if (v3 == NULL) {
+    if (__builtin_expect(!!(v3 == NULL), 0)) {
         v4 = 0;
         v5 = 0;
     } else {
@@ -85,8 +85,8 @@ uint64_t sub_1401938d0(struct s_1401938d0_0 *a1, struct s_1401938d0_1 *a2)
             v3 = (struct s_1401938d0_34 *)v3->f0x20_64;
             v1->f0x30_64 = (uint64_t)v3;
             if (v3 == NULL) break;
-            v1->f0x8_32 = 0;
             v15 = v3->f0x8b_8;
+            v1->f0x8_32 = 0;
             v1->f0xc_32 = v15;
             if (v15 == 0) {
                 v16 = 1;
@@ -156,7 +156,7 @@ void *class_146696f80::vf32(void *a2, uint32_t a3)
     uint8_t local_1c[4];
 
     v1 = (struct s_144e05fa0_0 *)this->f0x8_64;
-    if ((uint32_t)sub_144e05fa0(v1) == a3) {
+    if (__builtin_expect(!!((uint32_t)sub_144e05fa0(v1) == a3), 0)) {
         v2 = 0xde7ecd51;
     } else {
         v2 = *(uint32_u *)(((char *)(sub_144da1090(v1, a3, local_1c))) + 28);

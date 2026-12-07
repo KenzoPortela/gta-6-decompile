@@ -21,7 +21,7 @@ struct s_144f3db60_16 *sub_144f3db60(void *a1, struct s_144f3db60_1 *a2, uint64_
     v3 = (struct s_144f3db60_16 *)((v1 + v2 + 7) & 0xfffffffffffffff8);
     v4 = (uint64_t)v3 + 20;
     v5 = a2->f0x20_64;
-    if (v5 > (uint32_t)v4 - (uint32_t)v2) {
+    if (__builtin_expect(!!(v5 > (uint32_t)v4 - (uint32_t)v2), 1)) {
         v6 = (uint32_t)(uint64_t)v3 - (uint32_t)v2 + 16;
     } else {
         if (v1 < v5) {
@@ -39,7 +39,7 @@ struct s_144f3db60_16 *sub_144f3db60(void *a1, struct s_144f3db60_1 *a2, uint64_
     }
     a2->f0x10_32 = v6;
     v3->f0x0_32 = a3;
-    v3->f0x8_64 = *(uint64_u *)a1;
     *(ptr_u *)a1 = v3;
+    v3->f0x8_64 = *(uint64_u *)a1;
     return v3;
 }

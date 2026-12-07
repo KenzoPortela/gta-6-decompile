@@ -78,8 +78,8 @@ void sub_145ebb040(void)
     *(uint128_u *)&g_147127c80 = *(uint128_u *)&g_147127c80 & u128(0xffffffffffffffdf, 0xfffffffbffffffff);
     v7 = *(v256_u *)&g_147127888;
     v8 = *(v256_u *)&g_147127a08;
-    v9 = *(v256_u *)&g_147127b88;
     *(uint64_u *)&g_147127cd0 = *(uint64_u *)&g_147127cd0 | 0x800000000;
+    v9 = *(v256_u *)&g_147127b88;
     *(uint128_u *)&g_147127d08 = *(uint128_u *)&g_147127d08 & u128(0xfffffff7ffffffff, 0xfffffffffbffff5f);
     *(uint8_t *)&g_147127d54 = *(uint8_t *)&g_147127d54 | 8;
     *(uint8_t *)&g_147127d94 = *(uint8_t *)&g_147127d94 | 8;
@@ -151,8 +151,8 @@ void sub_145ebb040(void)
     v37 = *(uint64_u *)&g_147127df8 & 0xf9ffffffffffffff;
     v38 = *(uint64_u *)&g_147127e38 | 0x600000000000000;
     v39 = *(uint64_u *)&g_147127e78 & 0xf9ffffffffffffff;
-    v40 = *(uint64_u *)&g_147127f38 & 0xf9ffffffffffffff;
     v41 = *(uint64_u *)&g_147127f78 & 0xf9ffffffffffffff;
+    v40 = *(uint64_u *)&g_147127f38 & 0xf9ffffffffffffff;
     v42 = *(uint64_u *)&g_147127eb8 | 0x600000000000000;
     v43 = *(uint64_u *)&g_147127ef8 | 0x600000000000000;
     *(uint64_u *)&g_147127cb8 = *(uint64_u *)&g_147127cb8 | 0x600000000000000;

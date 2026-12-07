@@ -75,7 +75,7 @@ void sub_14575c7e0(struct s_14575c7e0_0 *a1)
         v5 = (void *)a1->f0x0_64;
         v6 = v3 << 3;
         v7 = *(ptr_u *)(v5 + v6);
-        if (v7 != NULL) {
+        if (__builtin_expect(!!(v7 != NULL), 0)) {
             do {
                 v8 = (struct s_14575c7e0_32 *)v7->f0x38_64;
                 sub_14575c850(v7);
@@ -104,7 +104,7 @@ void sub_14575c850(struct s_14575c850_0 *a1)
     }
     a1->f0x24_32 = 0;
     v1 = a1->f0x28_64;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         sub_144d9c130(v1);
     }
     a1->f0x20_32 = 0;

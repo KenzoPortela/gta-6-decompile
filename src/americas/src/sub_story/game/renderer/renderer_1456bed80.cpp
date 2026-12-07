@@ -36,7 +36,7 @@ uint64_t sub_1456bed80(struct s_1456bed80_0 *a1, uint8_t a2)
         sub_140283ef0(a1);
         a1->f0xa2_8 = 1;
         if (a2 == 0) break;
-        if (a1->f0x98_64 != 0) {
+        if (__builtin_expect(!!(a1->f0x98_64 != 0), 0)) {
             if (a1->f0xa0_8 != 0) {
                 sub_14515ada0(((struct s_140004b40_0 *)(v1)));
                 ((struct class_14663bd40 *)((struct class_14663bd40 *)local_78))->ctor();
@@ -77,7 +77,7 @@ void sub_1456beea0(struct s_1456beea0_0 *a1)
 
     v1 = (struct s_1456beea0_32 *)a1->f0xd0_64;
     v2 = ((char *)((void *)a1)) + 184;
-    if (v1 == v2) {
+    if (__builtin_expect(!!(v1 == v2), 1)) {
         return;
     }
     for (;;) {
@@ -107,7 +107,7 @@ struct s_1456bef00_0 *sub_1456bef00(struct s_1456bef00_0 *a1)
 
     v1 = (struct s_1456bef00_32 *)a1->f0x8_64;
     v2 = v1->f0x8_64;
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 1)) {
         return a1;
     }
     v3 = 0;

@@ -127,8 +127,8 @@ struct class_14631a840 *sub_142a45690(void)
         v1->f0x30_32 = 0;
         v1->f0x34_8 = 0;
         v1->vt = ((struct class_14631a840_vtbl *)((void *)&g_14631a840));
-        v1->f0x20_64 = (uint64_t)&g_14631a860;
         v1->f0x38_32 = 0;
+        v1->f0x20_64 = (uint64_t)&g_14631a860;
     }
     return v1;
 }
@@ -143,8 +143,8 @@ void sub_142a456f0(uint64_t a1, struct class_14631a840 *a2)
         a2->f0x30_32 = 0;
         a2->f0x34_8 = 0;
         a2->vt = ((struct class_14631a840_vtbl *)((void *)&g_14631a840));
-        a2->f0x20_64 = (uint64_t)&g_14631a860;
         a2->f0x38_32 = 0;
+        a2->f0x20_64 = (uint64_t)&g_14631a860;
     }
     return;
 }

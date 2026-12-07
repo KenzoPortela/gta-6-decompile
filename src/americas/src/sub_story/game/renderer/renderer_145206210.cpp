@@ -37,8 +37,8 @@ struct class_1465462d0 *class_1465462d0::deleting_dtor(uint32_t a2)
             v8 = (v7 & 0x7fe0000) != 0 ? v7 : (v6 & 0x1ffff) | 0x20000;
             v9 = v5->f0x20_64;
             v10 = atomic_add32((uint64_t)&v5->f0x10_32, 0xffffffff);
-            v11 = v8 & 0x1ffff;
             v12 = v8 & 0x7fe0000;
+            v11 = v8 & 0x1ffff;
             for (;;) {
                 *(uint32_u *)(v5->f0x28_64 + (v11 << 2)) = ((uint32_t)v9 & 0x1ffff) | v12;
                 v13 = atomic_cas64((uint64_t)&v5->f0x20_64, v9, ((v9 & 0xffffffff00000000) | v11) + 0x100000000);
@@ -70,7 +70,7 @@ void sub_145206350(struct s_145206350_0 *a1)
     v1 = (struct s_145206350_32 *)a1->f0x50_64;
     if (v1 != NULL) {
         v2 = atomic_add32((uint64_t)&v1->f0x10_32, 0xffffffff);
-        if (v2 == 1) {
+        if (__builtin_expect(!!(v2 == 1), 0)) {
             VCALL(v1, 0)(v1, 1);
         }
     }

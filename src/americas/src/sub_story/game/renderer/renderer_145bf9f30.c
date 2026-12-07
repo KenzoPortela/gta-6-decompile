@@ -25,9 +25,9 @@ void sub_145bf9f30(struct class_146202ec0 *a1)
     uint128_t xmm8;
     uint128_t xmm7;
     uint128_t xmm6;
-    uint32_t v1, v3, v8;
+    int32_t v1, v3, v8;
     uint64_t v2, v4, v5, v9, v10, v12, v15, v16, v18, v21;
-    uint8_t v6, v7;
+    int8_t v6, v7;
     float v11, v13, v14;
     void *v17;
     v256_t v19, v20;
@@ -62,7 +62,7 @@ void sub_145bf9f30(struct class_146202ec0 *a1)
     sub_141add060(local_1e8, 6);
     sub_141420f10(local_1e8, 32, 1);
     v1 = *(uint32_u *)&local_1e8[312];
-    if (((uint8_t)v1 & 1) == 0) {
+    if (__builtin_expect(!!(((uint8_t)v1 & 1) == 0), 0)) {
         v2 = (v1 << 3) & 0x1fe0;
     } else {
         v2 = sub_140f83f70(local_1e8, 32);
@@ -134,7 +134,7 @@ void sub_145bfa210(struct class_146202ec0 *a1, void *a2)
 
     v1 = (void *)a1->f0x8_64;
     if (v1 != a2) {
-        if (v1 != NULL) {
+        if (__builtin_expect(!!(v1 != NULL), 0)) {
             VCALL(v1, 0)(v1, 1);
         }
         a1->f0x8_64 = (uint64_t)a2;

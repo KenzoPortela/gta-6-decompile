@@ -17,13 +17,13 @@ void sub_1455209e0(struct s_1455209e0_0 *a1, uint16_t a2, uint64_t a3, uint64_t 
     *(uint16_u *)v4 = *(uint16_u *)v4 + (uint16_t)a4;
     v5 = *(uint64_u *)(a1->f0x50_64 + 72) + ((uint32_t)a2 << 6);
     v6 = *(uint32_u *)(v5 + 36);
-    if (v6 == 0) {
+    if (__builtin_expect(!!(v6 == 0), 1)) {
         return;
     }
     v7 = *(ptr_u *)(v5 + 40);
     v8 = (uint64_t)v6 << 1;
     v9 = (uint64_t)v1 + 1;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v10 = 0;
         for (;;) {
             sub_1455209e0(a1, *(uint16_u *)(v7 + v10), a3, a4, v9);

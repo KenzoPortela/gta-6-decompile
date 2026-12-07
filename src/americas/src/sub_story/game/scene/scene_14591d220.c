@@ -11,7 +11,7 @@ void sub_14591d220(void *a1, uint64_t a2, fn_t a3)
     uint32_t v6, v7;
 
     if (a3 != NULL) {
-        if (a2 == 0) {
+        if (__builtin_expect(!!(a2 == 0), 0)) {
             a3();
         } else {
             a3(a2, a1);

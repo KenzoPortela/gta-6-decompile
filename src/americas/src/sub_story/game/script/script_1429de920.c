@@ -15,7 +15,7 @@ int32_t sub_1429de940(struct s_1429de940_0 *a1)
     uint8_t v1;
 
     v1 = a1->f0x30_8;
-    if (v1 == 4) {
+    if (__builtin_expect(!!(v1 == 4), 0)) {
         if ((a1->f0xb4_32 & 0x3e) == 10) {
             return 1;
         }

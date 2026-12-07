@@ -9,7 +9,7 @@ int32_t class_146216120::vf37()
     struct s_14573f5c0_32 *v1;
 
     v1 = (struct s_14573f5c0_32 *)this->f0xb0_64;
-    if ((v1->f0xd0_32 & 0x7ff) == 207) {
+    if (__builtin_expect(!!((v1->f0xd0_32 & 0x7ff) == 207), 0)) {
         return sub_141b880e0(v1->f0x480_8, v1->f0x498_32);
     }
     return 20;

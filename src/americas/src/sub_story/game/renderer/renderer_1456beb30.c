@@ -14,7 +14,7 @@ void sub_1456beb30(struct class_146636ac0 *a1)
     struct s_1456beb30_33 *v7, *v8;
 
     v1 = (struct s_1456beb30_32 *)a1->f0x4c48_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         sub_1456be510((void *)a1 + 0x4c48); return;
     }
     v2 = v1->f0x8_64;
@@ -27,7 +27,7 @@ void sub_1456beb30(struct class_146636ac0 *a1)
     } while (v4 <= v2);
     do {
         v5 = v1->f0x8_64;
-        if ((int64_t)v4 > (int64_t)v5) {
+        if (__builtin_expect(!!((int64_t)v4 > (int64_t)v5), 0)) {
             sub_1456be510((void *)a1 + 0x4c48); return;
         }
         v6 = v4 * 24;

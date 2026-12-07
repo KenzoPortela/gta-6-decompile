@@ -7,7 +7,7 @@
 void *sub_1432eea10(uint32_t a1)
 {
     struct s_1432eea10_32 *v1;
-    int32_t v2;
+    uint32_t v2;
     void *v3, *v4, *v12, *v13;
     uint64_t v5, v6, v14, v15;
     uint32_t v7, v8, v10, v11, v16;

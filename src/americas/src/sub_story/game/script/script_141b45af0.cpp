@@ -87,7 +87,7 @@ uint64_t sub_141b45bb0(struct s_141b45bb0_0 *a1, void *a2)
     }
     v6 = (uint64_t)v4 - (uint64_t)v3;
     v7 = v6 >> 4;
-    if ((uint32_t)(v6 >> 4) == -1) {
+    if (__builtin_expect(!!((uint32_t)(v6 >> 4) == -1), 1)) {
         v8 = v1;
     } else {
         v9 = v1 - 1;

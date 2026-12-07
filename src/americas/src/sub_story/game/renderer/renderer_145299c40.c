@@ -9,7 +9,7 @@ void *sub_145299c40(uint64_t a1, void *a2, uint64_t a3)
     void *v4;
     uint32_t v6;
 
-    if ((uint32_t)a1 == 0) {
+    if (__builtin_expect(!!((uint32_t)a1 == 0), 0)) {
         v1 = 1;
     } else {
         v2 = (uint32_t)a1;

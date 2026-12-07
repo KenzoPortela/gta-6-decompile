@@ -25,14 +25,14 @@ uint64_t sub_145381a40(struct s_145381a40_0 *a1, struct s_145381a40_1 *a2, void 
     if (v1 < 1) {
         return 0;
     }
-    if (v1 == 1) {
+    if (__builtin_expect(!!(v1 == 1), 0)) {
         v2 = a2->f0x8_64;
         if (v2 == 0) {
             return a1->f0x10_64;
         }
-        v3 = a1->f0x10_64;
         v4 = a2->f0x0_64;
-        if (v4 == 0) {
+        v3 = a1->f0x10_64;
+        if (__builtin_expect(!!(v4 == 0), 0)) {
             v5 = ((fn_t)v2)(v3);
         } else {
             v5 = ((fn_t)v2)(v4, v3);
@@ -61,8 +61,8 @@ uint64_t sub_145381a40(struct s_145381a40_0 *a1, struct s_145381a40_1 *a2, void 
         }
     }
     for (;;) {
-        if (!(v10 > 0.0f)) {
-            if (a3 == NULL) {
+        if (__builtin_expect(!!(!(v10 > 0.0f)), 0)) {
+            if (__builtin_expect(!!(a3 == NULL), 1)) {
                 v13 = *(uint64_u *)&g_146df5b88;
                 v14 = (uint64_t)(uint32_t)v13 * 0x5cdcfaa7 + (v13 >> 32);
                 *(uint64_u *)&g_146df5b88 = v14;
@@ -78,15 +78,15 @@ uint64_t sub_145381a40(struct s_145381a40_0 *a1, struct s_145381a40_1 *a2, void 
             if (a3 == NULL) {
                 v19 = *(uint64_u *)&g_146df5b88;
                 v20 = (uint64_t)(uint32_t)v19 * 0x5cdcfaa7 + (v19 >> 32);
-                *(uint64_u *)&g_146df5b88 = v20;
                 v21 = (uint32_t)v20 & 0x7fff;
+                *(uint64_u *)&g_146df5b88 = v20;
                 v22 = 3.051851e-5f * v10;
             } else {
                 v23 = *(uint64_u *)a3;
                 v24 = (uint64_t)(uint32_t)v23 * 0x5cdcfaa7 + (v23 >> 32);
                 *(uint64_u *)a3 = v24;
-                v21 = (uint32_t)v24 & 0x7fffff;
                 v22 = 1.1920929e-7f * v10;
+                v21 = (uint32_t)v24 & 0x7fffff;
             }
             v15 = 0;
             v18 = v22 * (float)v21;
@@ -110,7 +110,7 @@ uint64_t sub_145381a40(struct s_145381a40_0 *a1, struct s_145381a40_1 *a2, void 
             return (uint64_t)v27;
         }
         v31 = a2->f0x0_64;
-        if (v31 == 0) {
+        if (__builtin_expect(!!(v31 == 0), 0)) {
             v32 = ((fn_t)v30)(v27, v15);
         } else {
             v32 = ((fn_t)v30)(v31, v27);

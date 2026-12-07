@@ -5,7 +5,7 @@
 
 void class_146308330__ctor(struct class_146308330 *self)
 {
-    if (self == NULL) {
+    if (__builtin_expect(!!(self == NULL), 0)) {
         return;
     }
     self->vt = (void *)&g_146308330;

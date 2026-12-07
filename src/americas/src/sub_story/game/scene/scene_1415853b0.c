@@ -20,7 +20,7 @@ void sub_1415853b0(struct s_1415853b0_0 *a1, uint64_t a2)
     v3 = *(ptr_u *)&g_14abb6918;
     v4 = (uint32_t)((a2 - v3->f0x0_64) / v3->f0x8_32) & 0x1ffff;
     v5 = *(uint32_u *)(v3->f0x28_64 + ((uint64_t)v4 << 2)) & 0xfffe0000;
-    if (v1 == a1->f0x10_32) {
+    if (__builtin_expect(!!(v1 == a1->f0x10_32), 0)) {
         v6 = (v1 > 1 ? v1 >> 1 : 1) + v1;
         v2 = (void *)sub_144d9c140(4, (uint64_t)v6 << 2);
         v7 = a1->f0x14_32;

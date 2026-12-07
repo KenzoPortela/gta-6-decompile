@@ -20,7 +20,7 @@ void sub_1416a7590(struct s_1416a7590_0 *a1)
         v1->f0x38_64 = 0;
         v1->f0x24_32 = 0;
         v3 = v1->f0x28_64;
-        if (v3 != 0) {
+        if (__builtin_expect(!!(v3 != 0), 0)) {
             sub_144d9c130(v3);
         }
         v1->f0x20_32 = 0;
@@ -32,7 +32,7 @@ void sub_1416a7590(struct s_1416a7590_0 *a1)
         }
         ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 64);
     }
-    if (a1->f0x1a_16 != 0) {
+    if (__builtin_expect(!!(a1->f0x1a_16 != 0), 0)) {
         v5 = a1->f0x10_64;
         if (v5 != 0) {
             sub_144d9c130(v5);

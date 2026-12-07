@@ -13,7 +13,7 @@ int8_t sub_144f82c90(struct s_144f82c90_0 *a1)
     uint32_t v3;
 
     v1 = sub_144f82cf0(*(uint64_u *)(*(uint64_u *)&g_14ab56e30 + 64), *(uint16_u *)((a1->f0x8_64 & 0xfffffffffffffff0) + 194));
-    if ((uint8_t)v1 == 0) {
+    if (__builtin_expect(!!((uint8_t)v1 == 0), 0)) {
         v2 = 1;
     } else if (a1->f0xd2_8 != 0) {
         v2 = 0;

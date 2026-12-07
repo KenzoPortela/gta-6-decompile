@@ -15,9 +15,9 @@ void sub_14506fda0(struct s_14506fda0_0 *a1, uint128_t a2, uint8_t a3, struct s_
     }
     a1->f0x41_8 = a3;
     a1->f0xb4_32 = a2;
-    if (a4 == NULL) {
+    if (__builtin_expect(!!(a4 == NULL), 1)) {
         v1 = *(ptr_u *)((a1->f0x8_64 & 0xfffffffffffffff0) + 40);
-        if (v1 == NULL) {
+        if (__builtin_expect(!!(v1 == NULL), 0)) {
             return;
         }
         a4 = (struct s_14506fe10_0 *)sub_144f56f90(v1);

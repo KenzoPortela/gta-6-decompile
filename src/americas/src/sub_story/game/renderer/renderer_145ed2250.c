@@ -7,7 +7,7 @@ void sub_145ed2250(struct s_145ed2250_0 *a1, void *a2)
     uint32_t v1, v2, v3, v4, v5, v6;
 
     v1 = a1->f0x38_32;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 1)) {
         v2 = v1;
         *(uint32_u *)a2 = v2;
         return;

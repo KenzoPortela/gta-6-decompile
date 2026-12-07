@@ -52,7 +52,7 @@ void sub_145bd3d70(void *a1)
     struct s_145bd3d70_33 *v4;
     struct s_145bd3d70_32 *v7;
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 1)) {
         return;
     }
     v1 = *(uint32_u *)&g_14980fab4;

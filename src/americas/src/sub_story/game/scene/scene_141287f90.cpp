@@ -34,7 +34,12 @@ struct s_1403873b0_32 *class_146317150::vf3(struct s_1403873b0_32 *a2)
     }
     v5 = 0;
     for (;;) {
-        if (v4 == 0 || v4 == 46) {
+        if (!(v4 == 0 || v4 == 46)) {
+            v9 = ((uint32_t)v5 + v4) * 1025;
+            v1 = ((char *)(v1)) + 1;
+            v5 = (v9 >> 6) ^ v9;
+            v4 = *(uint8_t *)v1;
+        } else {
             if ((uint32_t)v5 != 0) {
                 v6 = v5 * 9;
                 v7 = a2->f0xd0_32;
@@ -47,11 +52,6 @@ struct s_1403873b0_32 *class_146317150::vf3(struct s_1403873b0_32 *a2)
             if (v8 == 0) break;
             v4 = v8;
             v5 = 0;
-        } else {
-            v9 = ((uint32_t)v5 + v4) * 1025;
-            v1 = ((char *)(v1)) + 1;
-            v4 = *(uint8_t *)v1;
-            v5 = (v9 >> 6) ^ v9;
         }
     }
     v10 = (int32_t)a2->f0xd0_32;

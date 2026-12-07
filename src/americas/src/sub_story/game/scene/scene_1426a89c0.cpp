@@ -308,7 +308,7 @@ int32_t class_14626dbe0::vf86(struct s_1400016d0_33 *a2)
     if (v12 == 0) {
         return 1;
     }
-    if (v12 == v4) {
+    if (__builtin_expect(!!(v12 == v4), 0)) {
         return 355;
     }
     if (((uint64_t)(sub_144de6230(v2))) == v12) {

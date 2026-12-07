@@ -23,15 +23,15 @@ int32_t sub_145171a20(struct s_145171a20_0 *a1)
     v6 = v3;
     for (;;) {
         v7 = *(uint32_u *)sub_145171b20(v4, v5, (uint32_t)v6);
-        if (v1->f0xd4_8 == 0) {
+        if (__builtin_expect(!!(v1->f0xd4_8 == 0), 0)) {
             v8 = (uint8_t)v7;
         } else {
             v8 = v7;
         }
-        if (a1->f0x11_8 == 1) {
+        if (__builtin_expect(!!(a1->f0x11_8 == 1), 1)) {
             v9 = v1->f0x38_64;
             v10 = a1->f0xc_32;
-            if (v9 != (uint64_t)sub_144dd3480) {
+            if (__builtin_expect(!!(v9 != (uint64_t)sub_144dd3480), 0)) {
                 v11 = ((fn_t)v9)(v8, v10);
                 v6 = a1->f0x8_32;
                 if ((uint8_t)v11 != 0) {
@@ -91,7 +91,7 @@ void *sub_145171b20(struct s_145171b20_0 *a1, uint16_t a2, uint64_t a3)
     uint64_t v1;
     uint32_t v2, v3;
 
-    if (a2 == 0) {
+    if (__builtin_expect(!!(a2 == 0), 0)) {
         return NULL;
     }
     v1 = a2;

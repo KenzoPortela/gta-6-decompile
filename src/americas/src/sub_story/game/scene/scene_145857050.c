@@ -12,8 +12,8 @@ uint64_t sub_145857050(uint32_t a1)
     if (a1 == 0) {
         return 0;
     }
-    v1 = a1 < 256 ? a1 : a1 >> 8;
     v2 = (a1 > 255) << 3;
+    v1 = a1 < 256 ? a1 : a1 >> 8;
     v3 = v1 < 16;
     v4 = v3 ? v1 : v1 >> 4;
     v5 = v3 ? (uint32_t)(uint8_t)(((rdx & 0xffffffffffffff00) | v2) + 1) : (uint32_t)(v2 | 5);

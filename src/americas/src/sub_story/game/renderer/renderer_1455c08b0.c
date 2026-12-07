@@ -4,7 +4,7 @@
 
 int8_t sub_1455c08b0(uint32_t a1, void *a2)
 {
-    if (a1 != 0) {
+    if (__builtin_expect(!!(a1 != 0), 0)) {
         return *(uint8_t *)(a2 + ((uint64_t)(a1 - 1) << 3) + 4) ^ 1;
     }
     return 0;

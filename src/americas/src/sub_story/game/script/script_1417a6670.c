@@ -14,7 +14,7 @@ int8_t sub_1417a6670(struct s_1408b19b0_0 *a1, int32_t a2)
     uint64_t v3;
 
     v1 = (struct s_1417a6670_32 *)sub_1408b19b0(a1, (uint32_t)a2);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = 0;
     } else {
         v3 = sub_1417a66a0(v1->f0x8_32);
@@ -28,7 +28,7 @@ int32_t sub_1417a66a0(uint32_t a1)
     struct s_1417a66a0_32 *v1;
     uint32_t v2, v3, v4;
 
-    if (a1 != 0x1ffff) {
+    if (__builtin_expect(!!(a1 != 0x1ffff), 0)) {
         v1 = *(ptr_u *)&g_149eddc80;
         v2 = *(uint32_u *)(v1->f0x28_64 + ((uint64_t)(a1 & 0x1ffff) << 2));
         if ((a1 ^ v2) > 0x1ffff || (v3 = v1->f0x30_32, (v2 & v3) != v3)) {

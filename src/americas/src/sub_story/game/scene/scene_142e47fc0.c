@@ -82,7 +82,7 @@ void sub_142e481a0(struct s_142e481a0_0 *a1, uint32_t a2, void *a3, void *a4, ui
 {
     uint128_t v1, v4, v5, v7, v10;
     void *v2, *v3, *v9;
-    uint32_t v6, v8, v11;
+    int32_t v6, v8, v11;
     uint128_t local_128;
     uint128_t local_118;
     uint128_t local_108;

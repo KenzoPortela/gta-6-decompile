@@ -22,7 +22,7 @@ void sub_1451cdf80(struct s_1451cdf80_0 *a1)
     v2 = v1->f0x9c_32;
     v3 = (struct s_1451cdf80_33 *)sub_144d9f7c0(v2);
     local_2c = 0;
-    if ((uint8_t)sub_1451ce030((__clobbered_rcx & 0xffffffffffffff00) | v3->f0x13d4_8, v3->f0x13d8_32, &local_2c) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_1451ce030((__clobbered_rcx & 0xffffffffffffff00) | v3->f0x13d4_8, v3->f0x13d8_32, &local_2c) == 0), 1)) {
         if (class_1462e6510__vf36((struct class_1462e6510 *)v1) != 0) {
             v4 = (struct s_1451cdf80_34 *)sub_144fa1050(v2);
             if (v4 != NULL) {

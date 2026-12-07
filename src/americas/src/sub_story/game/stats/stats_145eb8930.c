@@ -10,18 +10,18 @@ void sub_145eb8930(struct s_145eb8930_0 *a1, struct s_145eb8930_1 *a2)
     struct s_145eb8930_34 *v4;
 
     v1 = (struct s_145eb8930_32 *)a1->f0x0_64;
-    if ((void *)v1 == a2) {
+    if (__builtin_expect(!!((void *)v1 == a2), 0)) {
         a1->f0x0_64 = v1->f0x478_64;
         a2->f0x478_64 = 0;
         v2 = (struct s_145eb8930_32 *)a1->f0x0_64;
-        if (v2 != NULL) {
+        if (__builtin_expect(!!(v2 != NULL), 0)) {
             v2->f0x480_64 = 0;
         } else {
             a1->f0x8_64 = 0;
         }
     } else {
         v3 = (struct s_145eb8930_33 *)a1->f0x8_64;
-        if ((void *)v3 != a2) {
+        if (__builtin_expect(!!((void *)v3 != a2), 0)) {
             v4 = (struct s_145eb8930_34 *)a2->f0x478_64;
             *(ptr_u *)(a2->f0x480_64 + 1144) = v4;
             v4->f0x480_64 = a2->f0x480_64;

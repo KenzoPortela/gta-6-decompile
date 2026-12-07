@@ -10,7 +10,7 @@ void sub_1456be590(struct class_146636ac0 *a1)
 
     v1 = (struct s_1456be590_32 *)a1->f0x5308_64;
     v2 = (void *)a1 + 0x52f0;
-    if (v2 != v1) {
+    if (__builtin_expect(!!(v2 != v1), 0)) {
         for (;;) {
             v3 = (struct s_1456be590_32 *)v1->f0x18_64;
             *(uint128_u *)((void *)v1 + 16) = 0;

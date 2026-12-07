@@ -15,7 +15,7 @@ int32_t sub_142f745d0(uint32_t a1, uint32_t a2)
     uint128_t v17, v21;
 
     v1 = *(ptr_u *)&g_1492dfb80;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = 0;
     } else {
         v3 = v1->f0x40_16;

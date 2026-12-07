@@ -11,8 +11,8 @@ void sub_14509b330(struct s_14509b330_0 *a1, int32_t a2)
 
     v1 = 35 - a2;
     if (a2 <= 34) {
-        v2 = (void *)a1 + 6;
         v3 = (int32_t)v1 > 1 ? v1 : 1;
+        v2 = (void *)a1 + 6;
         do {
             v4 = v2 + ((int64_t)a2 << 3);
             *(uint32_u *)(v2 - 6) = *(uint32_u *)(v4 - 6);

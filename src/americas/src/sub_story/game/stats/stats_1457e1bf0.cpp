@@ -12,7 +12,7 @@ uint64_t class_1463b5390::vf137()
     uint64_t v4, v5;
 
     v1 = (struct s_1457e1bf0_32 *)this->f0x2298_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return (uint64_t)v1;
     }
     v2 = v1->f0x1e8_16;

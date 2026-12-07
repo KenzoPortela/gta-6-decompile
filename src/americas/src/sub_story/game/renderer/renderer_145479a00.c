@@ -11,15 +11,15 @@ int32_t sub_145479a00(struct s_145479a00_0 *a1, uint32_t a2, int32_t a3, uint32_
     uint64_t v9;
 
     v1 = a1->f0x15f0_32;
-    if ((int32_t)v1 < 1) {
+    if (__builtin_expect(!!((int32_t)v1 < 1), 1)) {
         return 0xffffffff;
     }
     if (a2 > 0xfffeffff) {
         return 0xffffffff;
     }
     v2 = a1->f0x1640_32;
-    if (v2 != 0) {
-        if (v2 == 1) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
+        if (__builtin_expect(!!(v2 == 1), 0)) {
             if ((uint16_t)a2 != 0xffff) {
                 return 0xffffffff;
             }

@@ -18,7 +18,7 @@ int8_t sub_144376820(struct s_144376820_0 *a1, uint32_t a2, uint32_t a3)
     v3 = v1 - 1;
     v4 = v3 & a2;
     v5 = *(uint32_u *)(v2 + (v4 << 3));
-    if (((v5 != a2) & (v5 != 0)) != 1) {
+    if (__builtin_expect(!!(((v5 != a2) & (v5 != 0)) != 1), 1)) {
         if (v5 == 0) {
             return 0;
         }

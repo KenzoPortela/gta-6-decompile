@@ -12,8 +12,8 @@ void *sub_1455c0720(uint64_t a1)
     struct s_1455c0720_32 *v13;
 
     v1 = *(uint32_u *)&g_14a1e78d0;
-    v2 = *(ptr_u *)&g_14a1e78d8;
     v3 = v1 << 4;
+    v2 = *(ptr_u *)&g_14a1e78d8;
     if (v3 == 0) {
         v4 = 0;
     } else {
@@ -64,7 +64,7 @@ void *sub_1455c0720(uint64_t a1)
             v19 = v4 + 1;
             for (;;) {
                 if (v19 >= v3) {
-                    if (v19 == v3) {
+                    if (__builtin_expect(!!(v19 == v3), 1)) {
                         v19 = v3;
                         break;
                     }

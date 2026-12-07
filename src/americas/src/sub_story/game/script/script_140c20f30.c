@@ -9,7 +9,7 @@ void sub_140c20f30(void *a1, uint64_t a2, void *a3)
 
     v1 = a2 - 1;
     v2 = a2 >> 1;
-    if (a2 > 40) {
+    if (__builtin_expect(!!(a2 > 40), 0)) {
         v3 = a2 >> 3;
         v4 = v3 << 1;
         v5 = a1 + v4;

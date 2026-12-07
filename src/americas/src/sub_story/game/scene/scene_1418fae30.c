@@ -54,7 +54,7 @@ uint64_t sub_1418fae30(uint64_t a1, struct s_1418fae30_1 *a2, struct s_1418fae30
     sub_145218b70(a2, v3, 1.0f);
     sub_1405d3f90(a2, v3, 1.0f);
     v7 = (struct s_1418fae30_33 *)sub_1418fb010(a3->f0x8_64, *(uint8_t *)(a3->f0x40_64 + 61));
-    if (v7 != NULL) {
+    if (__builtin_expect(!!(v7 != NULL), 0)) {
         v8 = *(uint8_t *)(a3->f0x40_64 + 61);
         v9 = v8 != 255 ? (uint32_t)v8 : 0xffffffff;
         sub_145218ac0(local_54, a2, v9);

@@ -14,8 +14,8 @@ int8_t sub_14308ab20(void *a1, uint16_t a2, uint32_t a3)
     if (a2 == 0) {
         return 0;
     }
-    v1 = *(ptr_u *)&g_14a9b3f48;
     v2 = (uint32_t)a2 << 4;
+    v1 = *(ptr_u *)&g_14a9b3f48;
     v3 = 0;
     do {
         v4 = *(uint32_u *)(a1 + v3);

@@ -25,7 +25,7 @@ int32_t sub_145eab6c0(void *a1, uint64_t a2)
         v10 = v3 + (uint64_t)v9 * 400;
         v11 = *(uint128_t *)v10;
         v12 = movemask8x16(v_eq8x16(v11, v_shuffle8x16(v7, v7, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
-        if (v12 != 0) {
+        if (__builtin_expect(!!(v12 != 0), 0)) {
             v13 = v10 + 16;
             v14 = (uint16_t)v12;
             for (;;) {

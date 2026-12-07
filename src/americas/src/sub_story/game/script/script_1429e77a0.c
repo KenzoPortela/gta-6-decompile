@@ -14,9 +14,9 @@ uint64_t sub_1429e77a0(int32_t a1)
     int32_t v10, v15;
     struct s_1429e77a0_32 *v17;
 
-    v1 = *(uint16_u *)&g_147bc4f48;
     v2 = *(uint8_t *)&g_147bc4f38 == 0;
-    if (v2) {
+    v1 = *(uint16_u *)&g_147bc4f48;
+    if (__builtin_expect(!!(v2), 0)) {
         if (v1 == 0) {
             return v1;
         }

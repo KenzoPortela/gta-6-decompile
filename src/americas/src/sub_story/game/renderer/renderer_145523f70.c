@@ -5,7 +5,7 @@
 
 int32_t sub_145523f70(uint32_t a1)
 {
-    uint16_t v1;
+    int16_t v1;
     uint64_t v2, v4, v5, v6;
     void *v3, *v7;
     uint8_t v8;

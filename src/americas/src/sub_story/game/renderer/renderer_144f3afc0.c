@@ -24,7 +24,7 @@ int8_t sub_144f3afc0(struct s_144f3afc0_0 *a1, void *a2)
         if (v6 == NULL) goto continue_144f3b043;
         v7 = *(uint32_u *)(v6->f0x28_64 + (v5 << 2));
         if (((v7 >> 17) & 0x3ff) == v4 >> 22 && (v8 = v6->f0x30_32, (v7 & v8) == v8)) {
-            if ((uint32_t)v5 * v6->f0x8_32 + v6->f0x0_64 == (uint64_t)a2) {
+            if (__builtin_expect(!!((uint32_t)v5 * v6->f0x8_32 + v6->f0x0_64 == (uint64_t)a2), 1)) {
                 return 1;
             }
         }

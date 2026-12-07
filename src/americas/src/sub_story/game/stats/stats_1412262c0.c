@@ -71,11 +71,11 @@ void sub_1412263f0(struct s_1412263f0_0 *a1, uint16_t a2)
     uint32_t v1;
     int32_t v2;
 
-    if (a1->f0x0_64 == 0) {
+    if (__builtin_expect(!!(a1->f0x0_64 == 0), 1)) {
         sub_141226420(a1, a2); return;
     }
-    v1 = a1->f0x4c_16;
     v2 = a2;
+    v1 = a1->f0x4c_16;
     if ((int32_t)(a1->f0x2a_16 - v1) >= v2) {
         return;
     }
@@ -88,7 +88,7 @@ void sub_141226420(struct s_141226420_0 *a1, uint32_t a2)
 
     v1 = sub_141f6f000(*(uint64_u *)&g_147528e08, a2, a1);
     a1->f0x0_64 = v1;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         sub_145099620(a1); return;
     }
     __trap("bp");

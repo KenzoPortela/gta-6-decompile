@@ -13,7 +13,7 @@ void *sub_142f736a0(uint32_t a1, uint32_t a2, uint32_t a3)
     bool v35;
 
     v1 = *(uint32_u *)&g_147efe980;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         v2 = *(ptr_u *)&g_147efe988;
         v3 = v1 << 4;
     } else {

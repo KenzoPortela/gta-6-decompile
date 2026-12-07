@@ -9,7 +9,7 @@ int32_t sub_1437a0200(struct s_1437a0200_0 *a1)
     uint32_t v2, v3, v4, v5, v6, v7, v8, v10;
     bool v9;
     uint64_t v11;
-    uint8_t v12;
+    int8_t v12;
     struct s_1437a0200_33 *v13;
     void *v14, *v15;
 

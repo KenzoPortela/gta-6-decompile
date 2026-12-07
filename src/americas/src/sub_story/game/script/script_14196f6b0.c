@@ -24,9 +24,9 @@ void sub_14196f6b0(struct s_14196f6b0_0 *a1, void *a2, void *a3)
     do {
         v4 = *(ptr_u *)((void *)a1 + (v1 << 3) + 64);
         v5 = v4->f0x624_f32;
-        if (v5 >= v2) {
+        if (__builtin_expect(!!(v5 >= v2), 0)) {
             v6 = (struct s_14196f6b0_33 *)v4->f0x360_64;
-            if (v6 == NULL) {
+            if (__builtin_expect(!!(v6 == NULL), 0)) {
                 v7 = 0;
             } else {
                 v7 = v6->f0x8_32;
@@ -35,7 +35,7 @@ void sub_14196f6b0(struct s_14196f6b0_0 *a1, void *a2, void *a3)
             v2 = v5;
         } else if (v3 >= v5) {
             v8 = (struct s_14196f6b0_33 *)v4->f0x360_64;
-            if (v8 == NULL) {
+            if (__builtin_expect(!!(v8 == NULL), 0)) {
                 v9 = 0;
             } else {
                 v9 = v8->f0x8_32;
@@ -45,7 +45,7 @@ void sub_14196f6b0(struct s_14196f6b0_0 *a1, void *a2, void *a3)
         }
         v1 = v1 + 1;
     } while (v1 < a1->f0x964_32);
-    if (*(uint32_u *)a2 != 0) {
+    if (__builtin_expect(!!(*(uint32_u *)a2 != 0), 0)) {
         return;
     }
     *(uint32_u *)a3 = 0;

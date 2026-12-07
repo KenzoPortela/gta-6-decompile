@@ -9,7 +9,7 @@ int8_t class_1463763a0::vf27()
     uint64_t v1;
 
     v1 = ((struct class_1463720d0 *)((struct class_1463720d0 *)this))->vf27();
-    if (this->f0x5d_8 == 1) {
+    if (__builtin_expect(!!(this->f0x5d_8 == 1), 0)) {
         this->f0x32_8 = this->f0x32_8 & 0xfe;
     }
     return v1;
@@ -56,8 +56,8 @@ int8_t class_1463720d0::vf27()
             v9 = 63;
         }
     }
-    v18 = this->f0x31_8 | 4;
     v19 = this->f0x32_8 | 1;
+    v18 = this->f0x31_8 | 4;
     this->f0x31_8 = v18;
     v20 = this->f0x33_8 | 0x40;
     this->f0x33_8 = v20;

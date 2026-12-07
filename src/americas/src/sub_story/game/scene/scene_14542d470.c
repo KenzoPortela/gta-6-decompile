@@ -7,7 +7,7 @@ void sub_14542d470(void *a1, uint16_t a2, void *a3, void *a4)
     uint64_t v1, v2, v3, v4;
     void *v5;
 
-    if (a2 == 0) {
+    if (__builtin_expect(!!(a2 == 0), 0)) {
         v1 = 0;
         v2 = 0;
     } else {

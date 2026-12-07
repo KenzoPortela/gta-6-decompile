@@ -11,7 +11,7 @@
 uint64_t class_146319530::vf7(struct s_1415590e0_0 *a2)
 {
     uint64_t rax;
-    uint8_t v1, v6, v7, v11;
+    int8_t v1, v6, v7, v11;
     struct s_141aaefe0_32 *v2;
     uint64_t v3, v4, v5, v12, v13, v14;
     struct s_141aaefe0_33 *v8;
@@ -39,7 +39,7 @@ uint64_t class_146319530::vf7(struct s_1415590e0_0 *a2)
     v6 = this->f0xd_8;
     if (v6 == 1) {
         v7 = this->f0xc_8;
-        if ((v7 & 1) == 0) {
+        if (__builtin_expect(!!((v7 & 1) == 0), 0)) {
             v2 = (struct s_141aaefe0_32 *)(((uint64_t)v2 & 0xffffffffffffff00) | v7);
         } else {
             v8 = (struct s_141aaefe0_33 *)a2->f0x58_64;
@@ -81,7 +81,7 @@ uint64_t class_146319530::vf7(struct s_1415590e0_0 *a2)
             v2->f0x60_32 = v2->f0x60_32 + 1;
         }
     }
-    if (this->f0x8_16 != 0) {
+    if (__builtin_expect(!!(this->f0x8_16 != 0), 1)) {
         return (uint64_t)v2;
     }
     v11 = this->f0xc_8;
@@ -110,14 +110,14 @@ uint64_t sub_141aaf130(uint32_t a1, uint8_t a2, struct s_141aaf130_2 *a3)
     uint64_t v1;
     float v2;
     uint8_t v3;
-    uint16_t v4;
+    int16_t v4;
     uint32_t v5;
 
     v1 = a1;
-    if ((a2 & 1) == 0) {
+    if (__builtin_expect(!!((a2 & 1) == 0), 0)) {
         return sub_141a79120(a3, 1, a1, 0.0f);
     }
-    if ((uint16_t)a1 == 0) {
+    if (__builtin_expect(!!((uint16_t)a1 == 0), 0)) {
         a3->f0x18_32 = 0x3f800000;
         a3->f0x2c_32 = 0x3f800000;
         a3->f0x40_32 = 0x3f800000;
@@ -127,7 +127,7 @@ uint64_t sub_141aaf130(uint32_t a1, uint8_t a2, struct s_141aaf130_2 *a3)
     } else {
         v2 = a3->f0x40_f32;
         v3 = a3->f0x65_8;
-        if ((v3 & 2) != 0) {
+        if (__builtin_expect(!!((v3 & 2) != 0), 0)) {
             v4 = f32_to_i32_trunc(as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(v2 < 1.0f), (uint128_t)as_u32(v2), insert128(0x3f800000, as_u32(1.0f - v2), 0, 32))) * (float)(int32_t)(uint32_t)(uint16_t)a1);
             v1 = (uint16_t)a1 < v4 ? 0 : (uint32_t)((v1 & 0xffffffffffff0000) | (uint16_t)((uint16_t)a1 - v4));
         }

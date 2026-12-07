@@ -49,7 +49,7 @@ void sub_14196fbf0(struct s_14196fbf0_0 *a1)
     uint16_t v1;
     void *v2;
     uint64_t v3, v5;
-    uint32_t v4;
+    int32_t v4;
 
     v1 = a1->f0x30_16;
     if (v1 == 0) {

@@ -35,7 +35,7 @@ void *sub_1400f02a0(uint64_t a1, void *a2, uint32_t a3)
                     return (void *)(v2 != (uint64_t)((uint32_t)a1 & 0xfffffff) * 2960 ? (uint64_t)a2 + v2 + 24 : 0);
                 }
                 v14 = (uint32_t)a1 << 4;
-                if (v13 == v14) {
+                if (__builtin_expect(!!(v13 == v14), 0)) {
                     v1 = v13;
                     v2 = (v1 & 0xf) * 184 + (uint64_t)(v1 >> 4) * 2960;
                     return (void *)(v2 != (uint64_t)((uint32_t)a1 & 0xfffffff) * 2960 ? (uint64_t)a2 + v2 + 24 : 0);

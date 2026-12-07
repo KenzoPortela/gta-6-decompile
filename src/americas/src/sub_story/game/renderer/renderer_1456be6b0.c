@@ -10,7 +10,7 @@ void sub_1456be6b0(struct class_146636ac0 *a1)
     void *v3;
 
     v1 = a1->f0x4c80_64;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = 0;
         for (;;) {
             v3 = *(ptr_u *)(a1->f0x4c78_64 + (v2 << 3));

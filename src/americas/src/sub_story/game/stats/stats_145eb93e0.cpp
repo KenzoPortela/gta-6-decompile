@@ -27,7 +27,7 @@ int32_t class_146289f30::vf55()
     v5 = v3->f0x30_32;
     if ((v4 & v5) == v5) {
         v6 = (void *)v3->f0x0_64;
-        if (v6 != NULL && *(uint8_t *)(((char *)(v6)) + (uint32_t)v2 * v3->f0x8_32 + 48) == 3) {
+        if (__builtin_expect(!!(v6 != NULL && *(uint8_t *)(((char *)(v6)) + (uint32_t)v2 * v3->f0x8_32 + 48) == 3), 0)) {
             return 82;
         }
     }

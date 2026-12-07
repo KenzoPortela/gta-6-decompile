@@ -46,7 +46,7 @@ int8_t sub_145217070(struct s_145217070_0 *a1, uint32_t a2)
     uint64_t v1, v2;
     uint8_t v3;
 
-    if (a1->f0x1c_32 <= a2) {
+    if (__builtin_expect(!!(a1->f0x1c_32 <= a2), 0)) {
         v1 = 5;
     } else {
         v2 = a1->f0x10_64 + ((uint64_t)a2 << 4);

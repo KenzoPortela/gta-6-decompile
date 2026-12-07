@@ -10,10 +10,10 @@ uint64_t class_1466450e0::vf4()
     uint32_t v1;
 
     v1 = this->f0x10_32;
-    if (v1 == 3) {
+    if (__builtin_expect(!!(v1 == 3), 0)) {
         return sub_1404adae0();
     }
-    if (v1 == 2) {
+    if (__builtin_expect(!!(v1 == 2), 1)) {
         return sub_1446072b0();
     }
     if (v1 == 1) {
@@ -38,7 +38,7 @@ uint64_t sub_1404adaf0(void)
 
     v1 = *(ptr_u *)&g_149e38478;
     v2 = *(uint32_u *)&g_149e38474;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         v3 = (uint64_t)v2 << 3;
         v4 = ((char *)(v1)) + v3;
         for (;;) {

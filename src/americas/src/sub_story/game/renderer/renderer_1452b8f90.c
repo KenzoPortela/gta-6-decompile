@@ -54,7 +54,7 @@ void sub_1452b8f90(struct s_1452b8f90_0 *a1)
             if ((v10 & v6) != 0) goto continue_b9;
             v11 = (uint32_t)(v4 + v5) % v3;
             v12 = v1->f0x20_64;
-            if (v12 == 1) {
+            if (__builtin_expect(!!(v12 == 1), 1)) {
                 v13 = 0;
             } else {
                 v13 = v12 + (uint64_t)&v1->f0x20_64;
@@ -72,14 +72,14 @@ void sub_1452b8f90(struct s_1452b8f90_0 *a1)
             v18 = f32_unordered(v2, 0.0f);
             v19 = *(float_u *)(v17 + 72);
             v20 = *(float_u *)(v17 + 76);
-            if (!f32_lessgreater(v2, 0.0f) && !v18) {
+            if (__builtin_expect(!!(!f32_lessgreater(v2, 0.0f) && !v18), 1)) {
                 if (v16 == 1.0f) {
                     v7 = v10;
                     break;
                 }
             }
-            if (!(v20 >= v19)) {
-                if (!(v16 >= v2)) {
+            if (__builtin_expect(!!(!(v20 >= v19)), 0)) {
+                if (__builtin_expect(!!(!(v16 >= v2)), 0)) {
                     if (v2 != 1.0f) {
                         if (!(v19 > v16)) {
                             v7 = v10;

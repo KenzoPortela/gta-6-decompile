@@ -19,7 +19,7 @@ uint64_t sub_1418f79f0(struct s_1418f79f0_0 *a1, uint64_t a2)
 {
     void *v1;
 
-    if ((a1->f0x14_8 & 4) != 0) {
+    if (__builtin_expect(!!((a1->f0x14_8 & 4) != 0), 0)) {
         v1 = (void *)a1->f0x28_64;
     } else {
         v1 = (void *)a1 + 40;

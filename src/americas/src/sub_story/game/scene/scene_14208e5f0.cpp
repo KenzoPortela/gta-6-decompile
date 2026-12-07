@@ -14,7 +14,7 @@ uint64_t class_1465d15b0::vf30()
     struct s_14208e5f0_34 *v5;
 
     v1 = (struct s_14208e5f0_32 *)self->f0x248_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return sub_1408ff770(((struct class_14632f570 *)(self)));
     }
     v1->f0x0_64 = 0;

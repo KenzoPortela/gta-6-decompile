@@ -9,7 +9,7 @@ void *sub_144fd2940(uint64_t a1, void *a2)
 
     v1 = sub_144fd2980(a1, a2);
     v2 = *(uint64_u *)&g_149e1dad0;
-    if (v2 <= v1 && *(uint64_u *)&g_149e1dac8 + v2 > v1) {
+    if (__builtin_expect(!!(v2 <= v1 && *(uint64_u *)&g_149e1dac8 + v2 > v1), 0)) {
         v1 = v1 - v2 + *(uint64_u *)&g_149e1dac0;
     }
     return (void *)v1;

@@ -90,8 +90,8 @@ void class_1463b4740::dtor()
             v10 = (uint64_t)(v12 >> 4) * 272 + (uint8_t)(v12 << 4) + 16;
             v4 = v12;
         } while (v10 != v9);
-        v8 = this->f0x18_32;
         v2 = (void *)this->f0x20_64;
+        v8 = this->f0x18_32;
     }
     if (v8 != 0) {
         v14 = (uint64_t)v8 * 272;

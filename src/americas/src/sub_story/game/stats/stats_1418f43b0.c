@@ -17,7 +17,7 @@ void sub_1418f43c0(struct s_1418f43c0_0 *a1, struct s_1418f43c0_1 *a2, uint32_t 
     uint64_t v5, v10, v13;
     uint16_t v6, v7;
 
-    if (a1->f0x24_32 - 1 <= a3) {
+    if (__builtin_expect(!!(a1->f0x24_32 - 1 <= a3), 0)) {
         v1 = 0;
         v2 = 0.0f;
         v3 = 0xffffffff;
@@ -54,7 +54,7 @@ void sub_1418f43c0(struct s_1418f43c0_0 *a1, struct s_1418f43c0_1 *a2, uint32_t 
                 v19 = *(uint32_u *)(v18 + 4);
                 v20 = (uint32_t)f32_to_i64_trunc(v17) + *(uint32_u *)v18;
                 if (v20 >= v19) goto continue_1418f4424;
-                if (v20 < v19 - 1) {
+                if (__builtin_expect(!!(v20 < v19 - 1), 1)) {
                     v2 = v17 - f32_round_floor(v17);
                 } else {
                     v2 = 0.0f;

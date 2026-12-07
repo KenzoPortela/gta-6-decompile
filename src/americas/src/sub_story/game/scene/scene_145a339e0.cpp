@@ -22,7 +22,7 @@ uint64_t class_1462fa870::vf2(uint32_t a2)
     void *v2;
 
     v1 = this->vt->vf5__purecall(this);
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         return v1;
     }
     v2 = (void *)this->vt->vf5__purecall(this);

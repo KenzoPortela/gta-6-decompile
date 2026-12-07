@@ -27,7 +27,7 @@ void sub_140af3140(struct class_146721410 *a1, struct s_140af3140_1 *a2, struct 
     } else {
         v2 = v1->f0x294_32;
     }
-    if (v1->f0x29c_8 == 0) {
+    if (__builtin_expect(!!(v1->f0x29c_8 == 0), 0)) {
         if (v1->f0x29d_8 != 0) {
             v3 = 1;
         } else if (v1->f0x29e_8 != 0) {
@@ -181,7 +181,7 @@ L_b7:
     v91 = a1->f0x46b_8;
     v92 = a1->f0x46c_8;
     v93 = a1->f0x46d_8;
-    if (v84->f0x2a8_8 != 1) {
+    if (__builtin_expect(!!(v84->f0x2a8_8 != 1), 1)) {
         v94 = 0;
     } else if (v84->f0x29f_8 == 0) {
         v94 = (uint32_t)(1.0f > a1->f0x2cc_f32) << 3;
@@ -276,8 +276,8 @@ void sub_140af3ae0(struct class_146721410 *a1, void *a2, void *a3, float a4)
                 }
                 v22 = v20 & 0x10;
             } else {
-                v23 = v7 - v11;
                 v24 = !(v11 > v7) << 4;
+                v23 = v7 - v11;
                 v22 = v24;
                 a1->f0x303_8 = (a1->f0x303_8 & 0xef) | v24;
                 if (!(v8 > 0.0f)) {

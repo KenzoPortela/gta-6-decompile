@@ -27,7 +27,7 @@ int8_t class_1466fdb10::vf1(uint64_t a2, uint64_t a3, void *a4, uint64_t a5, uin
     if (((uint8_t (*)(FD_ANYARGS))VCALL(v5, 1))(v5, a2, a4, ((char *)((void *)this)) + 64)   == 0) {
         return 0;
     }
-    if (((v1 == 0) | (a4 == NULL)) != 0) {
+    if (__builtin_expect(!!(((v1 == 0) | (a4 == NULL)) != 0), 0)) {
         this->f0x30_64 = 0;
     } else {
         v6 = v1 < 16 ? v1 : 16;

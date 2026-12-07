@@ -16,7 +16,7 @@ void sub_141df5100(struct s_141df5100_0 *a1, uint32_t a2, uint32_t a3)
     v3 = (v1 << 4) + (v1 << 5);
     v4 = sub_144d9c140(8, v3);
     v5 = a3;
-    if (a3 != 0) {
+    if (__builtin_expect(!!(a3 != 0), 0)) {
         v6 = (v5 << 4) + (v5 << 5);
         v7 = 0;
         for (;;) {

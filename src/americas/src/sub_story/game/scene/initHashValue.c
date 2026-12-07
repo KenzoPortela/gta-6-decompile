@@ -6,7 +6,7 @@
 
 uint64_t sub_144efc6a0(struct s_145283330_0 *a1)
 {
-    if (a1 != NULL) {
+    if (__builtin_expect(!!(a1 != NULL), 0)) {
         return sub_140086f90(a1, "initHashValue", 0);
     }
     return 0;

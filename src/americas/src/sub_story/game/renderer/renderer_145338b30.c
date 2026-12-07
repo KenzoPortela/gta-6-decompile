@@ -12,7 +12,7 @@ uint64_t sub_145338b30(struct s_145338b30_0 *a1, uint64_t a2)
     uint64_t v2, v5;
     struct s_145338b30_32 *v4;
 
-    if ((uint32_t)a2 != 3) {
+    if (__builtin_expect(!!((uint32_t)a2 != 3), 0)) {
         if ((uint32_t)a2 != 0) {
             if ((uint32_t)a2 != 1) {
                 return 0;
@@ -20,7 +20,7 @@ uint64_t sub_145338b30(struct s_145338b30_0 *a1, uint64_t a2)
             v1 = (void *)a1->f0xe0_64;
             if (v1 != NULL) {
                 v2 = sub_1451cc4f0(v1, 0);
-                if ((uint8_t)v2 != 0) {
+                if (__builtin_expect(!!((uint8_t)v2 != 0), 0)) {
                     return (v2 & 0xffffffffffffff00) | 1;
                 }
                 return sub_1451cc4f0(v1, 1);

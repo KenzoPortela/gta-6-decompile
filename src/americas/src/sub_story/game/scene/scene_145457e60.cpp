@@ -23,7 +23,7 @@ void class_1463df010::vf4(uint64_t a2)
         v5 = ((struct class_1463e2240 *)(*(ptr_u *)(((char *)(v2)) + v4)));
         if (v5 == NULL) goto continue_b8;
         v6 = (uint64_t)v5->vt->vf4;
-        if (v6 == (uint64_t)sub_140a79160) {
+        if (__builtin_expect(!!(v6 == (uint64_t)sub_140a79160), 0)) {
             v7 = (struct class_1463e2310 *)sub_140a79160(v5);
         } else if (v6 == (uint64_t)class_1463e2240__vf4) {
             v7 = (struct class_1463e2310 *)class_1463e2240__vf4(v5);

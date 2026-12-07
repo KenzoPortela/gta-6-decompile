@@ -120,15 +120,15 @@ void sub_14262deb0(uint32_t a1, uint64_t a2, uint32_t a3, uint32_t a4)
     v1 = a4;
     sub_145ebee50(((struct s_14007c4d0_32 *)(local_108)), a1);
     local_f8 = 0;
-    if (a3 == 0) {
+    if (__builtin_expect(!!(a3 == 0), 1)) {
         v2 = ((struct s_140001440_32 *)(*(ptr_u *)&g_14ab56e38));
         if (v2 == NULL) goto L_b13;
         v3 = (struct s_14262deb0_33 *)sub_144f68b80(v2->f0x9c_32);
         if (v3 != NULL && v3->f0x5f2c_32 != 0) {
             v4 = *(uint32_u *)&g_1476cf464;
-            if (v4 != *(uint32_u *)&g_1476cf460) {
-                v5 = (uint64_t)v4 << 4;
+            if (__builtin_expect(!!(v4 != *(uint32_u *)&g_1476cf460), 1)) {
                 *(uint32_u *)&g_1476cf464 = v4 + 1;
+                v5 = (uint64_t)v4 << 4;
                 *(uint64_u *)(g_1476cf468 + v5) = a2;
                 *(uint32_u *)(g_1476cf470 + v5) = a1;
                 return;
@@ -157,7 +157,7 @@ int8_t class_146203ac0::vf10(int32_t a2, void *a3)
     uint64_t v1;
 
     if (a2 < 817922668) {
-        if (a2 < -198261153) {
+        if (__builtin_expect(!!(a2 < -198261153), 0)) {
             if (a2 == -1176646217) {
                 v1 = this->f0x6c_32;
             } else {
@@ -266,8 +266,8 @@ int8_t class_146203b30::vf10(int32_t a2, void *a3)
     uint64_t v1;
 
     if (a2 > 817922667) {
-        if (a2 > 1567796166) {
-            if (a2 == 1567796167) {
+        if (__builtin_expect(!!(a2 > 1567796166), 0)) {
+            if (__builtin_expect(!!(a2 == 1567796167), 1)) {
                 v1 = this->f0x68_32;
             } else {
                 if (a2 != 1690028865) {
@@ -278,19 +278,19 @@ int8_t class_146203b30::vf10(int32_t a2, void *a3)
         } else if (a2 == 817922668) {
             v1 = this->f0x60_64;
         } else {
-            if (a2 != 1187370393) {
+            if (__builtin_expect(!!(a2 != 1187370393), 0)) {
                 return 0;
             }
             v1 = this->f0x5c_32;
         }
     } else if (a2 > 495203493) {
-        if (a2 == 495203494) {
-            v1 = this->f0x54_32;
-        } else {
+        if (!(a2 == 495203494)) {
             if (a2 != 797562634) {
                 return 0;
             }
             v1 = this->f0x70_32;
+        } else {
+            v1 = this->f0x54_32;
         }
     } else if (a2 == -185435683) {
         v1 = this->f0x40_32;
@@ -403,8 +403,8 @@ void sub_14262e410(void)
     v1 = *(v256_u *)local_278;
     v2 = *(uint64_u *)&local_238[24];
     *(v256_u *)&g_1476cfad0 = *(v256_u *)&local_278[32];
-    v3 = *(uint128_u *)&local_238[8];
     *(v256_u *)&g_1476cfab0 = v1;
+    v3 = *(uint128_u *)&local_238[8];
     *(uint64_u *)&g_1476cfb08 = v2;
     v4 = *(uint64_u *)&local_238[32];
     *(uint128_u *)&g_1476cfaf8 = v3;

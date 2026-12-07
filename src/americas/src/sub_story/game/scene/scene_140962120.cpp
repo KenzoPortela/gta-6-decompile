@@ -41,7 +41,7 @@ uint64_t class_1466227b0::vf3(struct s_140038650_32 *a2)
     VCALL(a2, 10)(a2, &local_38);
     v2 = ((char *)((void *)this)) + 80;
     *(uint128_t *)v2 = v_shuffle32x4(local_38, *(uint128_u *)v2, 0, 1, 2, 7);
-    if (a2->f0x10_32 - 1 > 2) {
+    if (__builtin_expect(!!(a2->f0x10_32 - 1 > 2), 0)) {
         v3 = 0x3f800000;
     } else {
         v3 = a2->f0x60_32;

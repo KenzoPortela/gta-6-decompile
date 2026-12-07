@@ -133,7 +133,7 @@ struct class_1461d82e0 *class_1461d82e0::deleting_dtor(uint32_t a2)
 {
     void *v1, *v2, *v3, *v4, *v5, *v6, *v7, *v8, *v9, *v10, *v11, *v12, *v13, *v14, *v15, *v16, *v17;
     struct s_142452ae0_32 *v18;
-    uint32_t v19, v21, v22, v23, v25;
+    int32_t v19, v21, v22, v23, v25;
     uint64_t v20, v24, v26;
     bool v27;
 
@@ -267,8 +267,8 @@ struct class_1461d82e0 *class_1461d82e0::deleting_dtor(uint32_t a2)
     v21 = ((*(uint32_u *)(v18->f0x28_64 + ((uint64_t)v19 << 2)) & 0x7f000000) | v19) + 0x1000000;
     v22 = (v21 & 0x7f000000) != 0 ? v21 : (v19 & 0xffffff) | 0x1000000;
     v23 = atomic_add32((uint64_t)&v18->f0x10_32, 0xffffffff);
-    v24 = v22 & 0xffffff;
     v25 = v22 & 0x7f000000;
+    v24 = v22 & 0xffffff;
     for (;;) {
         *(uint32_u *)(v18->f0x28_64 + (v24 << 2)) = ((uint32_t)v20 & 0xffffff) | v25;
         v26 = atomic_cas64((uint64_t)&v18->f0x20_64, v20, ((v20 & 0xffffffff00000000) | v24) + 0x100000000);

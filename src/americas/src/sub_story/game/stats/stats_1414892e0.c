@@ -11,9 +11,9 @@ void sub_1414892e0(struct s_1414892e0_0 *a1, struct s_1414892e0_1 *a2)
     struct s_1414892e0_34 *v3;
 
     v1 = (struct s_1414892e0_32 *)a1->f0x0_64;
-    if ((void *)v1 != a2) {
+    if (__builtin_expect(!!((void *)v1 != a2), 0)) {
         v2 = (struct s_1414892e0_33 *)a1->f0x8_64;
-        if ((void *)v2 != a2) {
+        if (__builtin_expect(!!((void *)v2 != a2), 0)) {
             v3 = (struct s_1414892e0_34 *)a2->f0x60_64;
             *(ptr_u *)(a2->f0x68_64 + 96) = v3;
             v3->f0x68_64 = a2->f0x68_64;

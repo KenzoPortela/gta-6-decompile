@@ -35,8 +35,8 @@ void sub_140151c50(struct class_1462e6510 *a1)
     v5 = *(uint32_u *)(v3->f0x28_64 + ((uint64_t)v4 << 2));
     v6 = *(uint32_u *)&g_14abbef44;
     v1->f0xce_8 = v1->f0xce_8 | 8;
-    v1->f0x4_32 = v6;
     v7 = (((uint32_t)v2 & 0x1f) << 17) | v4 | ((v5 << 5) & 0xffc00000);
+    v1->f0x4_32 = v6;
     ((void * (*)(FD_ANYARGS))sub_140004b40)(&g_147bdd5c8, __noarg);
     v8 = *(ptr_u *)&g_147bdd5c0;
     v9 = *(uint32_u *)&g_147bdd5bc;

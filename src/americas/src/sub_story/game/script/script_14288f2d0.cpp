@@ -201,7 +201,7 @@ uint64_t class_1462fba50::vf1()
         } while (v61 < v32);
     }
     v62 = *(uint16_u *)&g_14a9e90f0;
-    if (v62 == 0) {
+    if (__builtin_expect(!!(v62 == 0), 1)) {
         return v32;
     }
     v32 = *(uint64_u *)&g_14a9e90e8;

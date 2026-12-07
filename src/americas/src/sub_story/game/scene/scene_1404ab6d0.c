@@ -25,7 +25,7 @@ void sub_1404ab6d0(struct s_1404ab6d0_0 *a1, struct s_1404ab6d0_1 *a2, void *a3)
     v7 = (v6 >> 16) ^ v6;
     v8 = v7 >> 7;
     v9 = (uint8_t)v7 & 0x7f;
-    if (((uint8_t)v3 & 1) != 0) {
+    if (__builtin_expect(!!(((uint8_t)v3 & 1) != 0), 0)) {
         for (;;) {
             v10 = v8 & v4;
             v11 = v1 + (uint64_t)v10 * 80;
@@ -37,12 +37,12 @@ void sub_1404ab6d0(struct s_1404ab6d0_0 *a1, struct s_1404ab6d0_1 *a2, void *a3)
                     v15 = ctz32(v14);
                     v16 = *(uint32_u *)(v11 + ((uint64_t)v15 << 2) + 16);
                     if (((v16 != v3) | (((uint8_t)v16 & 1) == 0)) == 0) {
-                        v17 = v2 << 4;
                         v18 = v15 | (v10 << 4);
+                        v17 = v2 << 4;
                         if (v18 != v17) {
                             v19 = v18;
                             do {
-                                if (!sub_overflow_s8(0, *(uint8_t *)(v1 + (uint64_t)(v19 >> 4) * 80 + (v19 & 0xf)))) {
+                                if (__builtin_expect(!!(!sub_overflow_s8(0, *(uint8_t *)(v1 + (uint64_t)(v19 >> 4) * 80 + (v19 & 0xf)))), 1)) {
                                     v20 = v19;
                                     goto L_b23;
                                 }
@@ -78,7 +78,7 @@ void sub_1404ab6d0(struct s_1404ab6d0_0 *a1, struct s_1404ab6d0_1 *a2, void *a3)
             v28 = *(uint128_t *)(v1 + (uint64_t)v27 * 80);
             v8 = v27 + 1;
             v29 = movemask8x16(v_select8x16(v28, v_neg8x16(v28), v28) & v_ne8x16(v28, 0));
-            if (v29 != 0) {
+            if (__builtin_expect(!!(v29 != 0), 1)) {
                 v24 = v27;
                 v25 = v29;
                 v26 = v27;
@@ -87,7 +87,7 @@ void sub_1404ab6d0(struct s_1404ab6d0_0 *a1, struct s_1404ab6d0_1 *a2, void *a3)
         }
     }
     v30 = a1->f0x4_32;
-    if (v30 == v2 * 1392 / 100) {
+    if (__builtin_expect(!!(v30 == v2 * 1392 / 100), 0)) {
         __trap("bp");
     }
     v31 = ctz32(v25);
@@ -95,7 +95,7 @@ void sub_1404ab6d0(struct s_1404ab6d0_0 *a1, struct s_1404ab6d0_1 *a2, void *a3)
     v33 = (v26 << 4) | v31;
     *(uint8_t *)(v1 + v24 * 80 + v31) = v9;
     a1->f0x4_32 = v30 + 1;
-    if (v33 == v32) {
+    if (__builtin_expect(!!(v33 == v32), 1)) {
         v34 = v32;
     } else {
         v35 = v33;

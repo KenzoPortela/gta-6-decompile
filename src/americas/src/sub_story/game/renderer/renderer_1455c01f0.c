@@ -19,25 +19,25 @@ int32_t sub_1455c01f0(void *a1, void *a2, uint64_t a3, uint64_t a4, uint32_t a5,
     v1 = (struct s_1455c01f0_32 *)a6;
     v2 = a5;
     v3 = *(uint8_t *)&g_1499a9fc1;
-    if (v3 == 255) {
+    if (__builtin_expect(!!(v3 == 255), 0)) {
         v4 = NULL;
     } else {
         v4 = *(ptr_u *)(*(uint64_u *)&g_1499a9fb8 + (uint64_t)v3 * 40 + 8);
     }
     v5 = *(uint8_t *)&g_1499a9fc2;
-    if (v5 == 255) {
+    if (__builtin_expect(!!(v5 == 255), 0)) {
         v6 = NULL;
     } else {
         v6 = *(ptr_u *)(*(uint64_u *)&g_1499a9fb8 + (uint64_t)v5 * 40 + 8);
     }
     v7 = *(uint8_t *)&g_1499a9fc3;
-    if (v7 == 255) {
+    if (__builtin_expect(!!(v7 == 255), 0)) {
         v8 = NULL;
     } else {
         v8 = *(ptr_u *)(*(uint64_u *)&g_1499a9fb8 + (uint64_t)v7 * 40 + 8);
     }
     v9 = *(uint8_t *)&g_1499a9fc4;
-    if (v9 == 255) {
+    if (__builtin_expect(!!(v9 == 255), 0)) {
         v10 = NULL;
     } else {
         v10 = *(ptr_u *)(*(uint64_u *)&g_1499a9fb8 + (uint64_t)v9 * 40 + 8);

@@ -18,7 +18,7 @@ void sub_1454aa1f0(void *a1, int32_t a2)
         v3 = *(ptr_u *)(a1 + (v2 << 3));
         if (v3 != NULL) break;
         v2 = v2 + 1;
-        if ((uint64_t)v1 == v2) {
+        if (__builtin_expect(!!((uint64_t)v1 == v2), 1)) {
             return;
         }
     }

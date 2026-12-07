@@ -89,19 +89,19 @@ void sub_14544a780(struct s_14544a780_0 *a1, struct s_14544a780_1 *a2)
     float v15, v16, v17;
 
     v1 = (struct s_14544a780_32 *)a1->f0x140_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         a2->f0x80_32 = 5;
         *(uint128_t *)a2 = 0;
     } else {
         v2 = a1->f0x160_32;
-        if (v2 != 4) {
+        if (__builtin_expect(!!(v2 != 4), 0)) {
             v3 = v2 + 1;
             if (v3 > 10) {
                 return;
             }
             v4 = v3 & 0x1f;
             if (!(lshr32(1933, v4) & 1)) {
-                if (lshr32(66, v4) & 1) {
+                if (__builtin_expect(!!(lshr32(66, v4) & 1), 1)) {
                     v5 = v1->f0x40_32;
                     v6 = v_shuffle32x4(v5, v5, 0, 0, 0, 0);
                     v7 = v1->f0x44_32;

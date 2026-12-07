@@ -9,7 +9,7 @@ void *sub_1456cffc0(uint32_t a1, void *a2, uint64_t a3, uint64_t a4)
     uint64_t v2, v3, v4, v6;
     struct s_1456cffc0_32 *v5;
 
-    if (a1 == 0 || a3 == 0) {
+    if (__builtin_expect(!!(a1 == 0 || a3 == 0), 0)) {
         return NULL;
     }
     v1 = a1 - 1;

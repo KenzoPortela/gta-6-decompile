@@ -24,7 +24,7 @@ void sub_1404f3710(struct s_1404f3710_0 *a1, struct s_1453d8ff0_1 *a2, struct s_
     void *v3;
     uint8_t v5, v24;
     uint64_t v7, v10;
-    uint16_t v27;
+    int16_t v27;
     uint128_t local_148;
     uint128_t local_138;
     uint128_t local_128;
@@ -32,7 +32,7 @@ void sub_1404f3710(struct s_1404f3710_0 *a1, struct s_1453d8ff0_1 *a2, struct s_
     uint8_t local_108[32];
     uint8_t local_e8[64];
 
-    if ((a1->f0x5fb_8 & 0x10) != 0) {
+    if (__builtin_expect(!!((a1->f0x5fb_8 & 0x10) != 0), 0)) {
         sub_1453d8ff0(a1, a2);
         xmm4 = __clobbered_xmm4;
     }

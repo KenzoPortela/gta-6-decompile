@@ -9,7 +9,7 @@ void *sub_145ecf6d0(uint32_t a1, void *a2, uint64_t a3)
     uint8_t v4;
     void *v5;
 
-    if (a3 == 0) {
+    if (__builtin_expect(!!(a3 == 0), 1)) {
         return NULL;
     }
     if (a1 == 0) {
@@ -18,7 +18,7 @@ void *sub_145ecf6d0(uint32_t a1, void *a2, uint64_t a3)
     v1 = a1 - 1;
     v2 = v1 & (uint32_t)a3;
     v3 = *(uint64_u *)(a2 + (v2 << 4));
-    if (((v3 == a3) | (v3 == 0)) != 0) {
+    if (__builtin_expect(!!(((v3 == a3) | (v3 == 0)) != 0), 0)) {
         v4 = v3 != 0;
     } else {
         v5 = a2 + 16;

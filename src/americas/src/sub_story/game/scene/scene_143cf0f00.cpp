@@ -151,8 +151,8 @@ int8_t sub_143cf1060(void *a1)
         v14 = 0xffff;
         for (;;) {
             v15 = ((char *)(v13)) + ((uint64_t)(uint16_t)v12 << 1);
-            v16 = *(uint16_u *)v15;
             *(uint16_u *)v15 = v14;
+            v16 = *(uint16_u *)v15;
             if (v16 != 0xffff) {
                 v14 = v12;
                 v12 = v16;
@@ -300,7 +300,10 @@ uint64_t sub_143cf1350(struct s_143cf1350_0 *a1, void *a2)
     v1 = (struct s_143cf1350_32 *)a1->f0x8_64;
     v2 = *(uint32_u *)a2;
     v3 = v1->f0x8_32;
-    if (v3 == 0) {
+    if (!(v3 == 0)) {
+        v6 = v3;
+        v7 = v1->f0x17_8 == 0;
+    } else {
         v4 = (uint32_t)sub_1400f6200(10);
         v1->f0x8_32 = v4;
         v1->f0x0_64 = sub_144f97130(v4 > -1 ? (uint64_t)(uint32_t)v4 << 3 : 0xffffffffffffffff);
@@ -314,9 +317,6 @@ uint64_t sub_143cf1350(struct s_143cf1350_0 *a1, void *a2)
         v1->f0x17_8 = 1;
         v6 = v4;
         v7 = 0;
-    } else {
-        v6 = v3;
-        v7 = v1->f0x17_8 == 0;
     }
     v8 = v1->f0x10_32 + 1;
     v1->f0x10_32 = v8;
@@ -395,7 +395,7 @@ uint64_t class_1465467e0::vf5()
     v2 = v1->f0x8_32;
     v3 = v1->f0x10_32;
     v4 = v2 != 0;
-    if (((v3 != 0) & v4) != 1) {
+    if (__builtin_expect(!!(((v3 != 0) & v4) != 1), 0)) {
         v5 = (void *)((rax & 0xffffffffffffff00) | v4);
         v1->f0x10_32 = 0;
         return (uint64_t)v5;
@@ -430,14 +430,14 @@ uint64_t class_1465467e0::vf5()
 int8_t class_146546770::vf6(void *a2)
 {
     struct s_143cf15a0_32 *v1;
-    uint32_t v2, v3;
+    int32_t v2, v3;
     void *v4;
     struct s_143cf15a0_33 *v5, *v6, *v7;
     uint64_t v8;
 
     v1 = (struct s_143cf15a0_32 *)this->f0x8_64;
     v2 = v1->f0x8_32;
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 0)) {
         return 0;
     }
     v3 = *(uint32_u *)a2;
@@ -489,7 +489,7 @@ struct class_146546140 *sub_143cf1640(void)
     struct class_146546140 *v1;
 
     v1 = (struct class_146546140 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(32, 8);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         ((struct class_1465608e0 *)((struct class_1465608e0 *)v1))->ctor();
         v1->vt = ((struct class_146546140_vtbl *)((void *)&g_146546140));
     }
@@ -498,7 +498,7 @@ struct class_146546140 *sub_143cf1640(void)
 
 void sub_143cf1680(uint64_t a1, struct class_146546140 *a2)
 {
-    if (a2 != NULL) {
+    if (__builtin_expect(!!(a2 != NULL), 0)) {
         ((struct class_1465608e0 *)((struct class_1465608e0 *)a2))->ctor();
         a2->vt = ((struct class_146546140_vtbl *)((void *)&g_146546140));
     }

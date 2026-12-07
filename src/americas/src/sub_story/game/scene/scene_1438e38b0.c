@@ -60,8 +60,8 @@ void sub_1438e38b0(struct s_1438e38b0_0 *a1, struct class_146510ac0 *a2, void *a
     v10 = (void *)a2 + 80;
     v11 = *(uint128_t *)v10;
     v12 = (void *)a2 + 96;
-    local_78 = *(uint128_t *)v12;
     local_68 = v11;
+    local_78 = *(uint128_t *)v12;
     local_88 = v9;
     a1->f0x50_32 = (uint32_t)sub_1438e3bd0(&local_68, &local_78, &local_88);
     v13 = (void *)a2 + 64;
@@ -91,8 +91,8 @@ void sub_1438e38b0(struct s_1438e38b0_0 *a1, struct class_146510ac0 *a2, void *a
     v23 = v_fsub32x4(*(uint128_t *)v22, *(uint128_u *)a3);
     *(uint128_t *)v22 = v23;
     v24 = v_fsub32x4(v23, *(uint128_u *)a4);
-    *(uint128_t *)v22 = v24;
     v25 = *(uint128_t *)v10;
+    *(uint128_t *)v22 = v24;
     local_d8 = *(uint128_t *)v12;
     local_c8 = v25;
     local_e8 = v24;
@@ -170,10 +170,10 @@ uint128_t sub_1438e3d10(void *a1, void *a2)
 
 uint128_t sub_1438e3d40(uint128_t a1)
 {
-    if (as_f32((uint32_t)a1) > 1.5707964f) {
+    if (__builtin_expect(!!(as_f32((uint32_t)a1) > 1.5707964f), 1)) {
         return insert128(a1, as_u32(as_f32((uint32_t)a1) + -3.1415927f), 0, 32);
     }
-    if (-1.5707964f > as_f32((uint32_t)a1)) {
+    if (__builtin_expect(!!(-1.5707964f > as_f32((uint32_t)a1)), 0)) {
         a1 = insert128(a1, as_u32(as_f32((uint32_t)a1) + 3.1415927f), 0, 32);
     }
     return a1;

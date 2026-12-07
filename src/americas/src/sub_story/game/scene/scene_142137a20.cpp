@@ -17,7 +17,7 @@ uint64_t class_1466cad90::vf30()
     struct class_14633d7c0 *v8;
 
     v1 = (struct s_142137a20_32 *)self->f0x1a8_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v1->f0x0_64 = 0;
         v2 = (struct s_142137a20_33 *)v1->f0x10_64;
         if (v2 != NULL) {
@@ -45,7 +45,7 @@ uint64_t class_1466cad90::vf30()
         *(uint128_u *)&self->f0x1a8_64 = 0;
     }
     v8 = (struct class_14633d7c0 *)self->f0x218_64;
-    if (v8 != NULL) {
+    if (__builtin_expect(!!(v8 != NULL), 0)) {
         v9 = atomic_add32((uint64_t)&v8->f0x8_32, 0xffffffff);
         if (v9 == 1) {
             v8->vt->vf1(v8);

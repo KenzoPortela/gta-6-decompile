@@ -13,7 +13,7 @@ int8_t sub_14552fce0(struct s_14552fce0_0 *a1, struct s_14552fce0_1 *a2, struct 
     float v1, v2, v3, v50, v61, v62;
     struct s_14552fce0_32 *v4;
     struct s_14552fce0_33 *v5;
-    uint16_t v6, v23, v33;
+    int16_t v6, v23, v33;
     uint64_t v7, v11, v16, v18, v19, v20, v21, v22, v25, v52, v53;
     uint32_t v8, v10, v12, v13, v14, v15, v17, v24, v26, v27, v29, v30, v32, v34, v39, v42, v43, v44,
         v64, v65;
@@ -126,7 +126,7 @@ int8_t sub_14552fce0(struct s_14552fce0_0 *a1, struct s_14552fce0_1 *a2, struct 
                 v43 = *(uint16_u *)(*(uint64_u *)(v31 + (v42 >> 13 << 4)) + ((uint64_t)(v42 & 0x1fff) << 1));
                 v44 = ((v43 >> 1) * 0xc00d) >> 26;
                 v45 = *(ptr_u *)(v38 + (v44 << 4));
-                if (v45 == NULL) {
+                if (__builtin_expect(!!(v45 == NULL), 1)) {
                     v36 = *(uint128_t *)(a2->f0x78_64 + (v43 << 4));
                 } else {
                     v46 = v45 + (uint64_t)(v43 + v44 * 0xfffff556) * 6;

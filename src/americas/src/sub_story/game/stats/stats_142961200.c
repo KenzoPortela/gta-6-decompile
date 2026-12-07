@@ -11,7 +11,7 @@ void sub_142961200(struct s_142961200_0 *a1)
 
     a1->f0x10_32 = 0;
     v1 = a1->f0x4_32;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = (void *)a1->f0x8_64;
         v3 = ((uint64_t)v1 << 4) + ((uint64_t)v1 << 5);
         v4 = 0.0f;

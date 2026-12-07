@@ -27,7 +27,7 @@ void sub_1453f9fa0(struct s_1453f9fa0_0 *a1)
     v7 = *(uint8_t *)(v4 - 3);
     v8 = *(ptr_u *)(v4 - 16);
     sub_144fc6a50(a1, v6, v5, 1);
-    if (((v8 == NULL) | (v6 != 0)) == 0) {
+    if (__builtin_expect(!!(((v8 == NULL) | (v6 != 0)) == 0), 0)) {
         v9 = *(uint8_t *)(v8->f0x8_64 + 65);
         if (a1->f0x1237a_8 != v9) {
             a1->f0x1237a_8 = v9;

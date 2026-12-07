@@ -44,7 +44,7 @@ int8_t sub_140260450(uint64_t a1, struct s_140260450_1 *a2)
             }
             v7 = v5;
         } while (v7 > 0);
-        if ((uint64_t)v6 == ((uint32_t)((uint64_t)v1 * 3) << 4) + (uint64_t)v2 || v6->f0x0_64 != a1) {
+        if (__builtin_expect(!!((uint64_t)v6 == ((uint32_t)((uint64_t)v1 * 3) << 4) + (uint64_t)v2 || v6->f0x0_64 != a1), 0)) {
             return 0;
         }
     }
@@ -53,7 +53,7 @@ int8_t sub_140260450(uint64_t a1, struct s_140260450_1 *a2)
     do {
         v12 = v10 >> 1;
         v13 = (void *)v2 + ((v12 + (v10 & 0xfffffffffffffffe)) << 4);
-        if (*(uint64_u *)v13 >= a1) {
+        if (__builtin_expect(!!(*(uint64_u *)v13 >= a1), 1)) {
             v10 = v12;
         } else {
             v10 = ~v12 + v11;

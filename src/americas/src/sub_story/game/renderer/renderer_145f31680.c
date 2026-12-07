@@ -9,7 +9,7 @@ uint64_t sub_145f31680(struct s_145f31680_0 *a1, struct s_145f31680_1 *a2)
     uint32_t v2, v3;
 
     v1 = (struct s_145f31680_1 *)a1->f0x20_64;
-    if (v1 == a2) {
+    if (__builtin_expect(!!(v1 == a2), 1)) {
         return (uint64_t)v1;
     }
     if (a2 != NULL) {

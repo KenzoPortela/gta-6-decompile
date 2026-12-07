@@ -14,7 +14,7 @@ uint64_t sub_14591d8d0(uint64_t a1, struct s_14591d8d0_1 *a2)
 {
     uint8_t v1;
     uint64_t v2;
-    uint32_t v3;
+    int32_t v3;
 
     if (a2->f0x2dc_8 != 1) {
         v1 = 0;

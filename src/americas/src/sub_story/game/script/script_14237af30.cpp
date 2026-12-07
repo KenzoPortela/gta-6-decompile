@@ -39,7 +39,7 @@ uint64_t class_1461ca060::vf6()
         return sub_1419699b0(((struct class_1461ade80 *)(this)), 0);
     }
     v2 = (struct s_1457ce020_0 *)this->f0x28_64;
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 0)) {
         sub_1457ce020(v2, v1);
         v1 = (struct s_14237af80_32 *)this->f0x30_64;
         this->f0x28_64 = 0;

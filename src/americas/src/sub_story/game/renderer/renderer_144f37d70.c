@@ -9,7 +9,7 @@ uint64_t sub_144f37d70(uint32_t a1, void *a2, uint32_t a3, uint32_t a4)
     struct s_144f37d70_32 *v5;
 
     v1 = a3 & 0x3fffff;
-    if (((a1 == 0) | ((int32_t)a4 < 0) | (v1 == 0x3fffff)) != 0) {
+    if (__builtin_expect(!!(((a1 == 0) | ((int32_t)a4 < 0) | (v1 == 0x3fffff)) != 0), 1)) {
         return 0;
     }
     v2 = a1 - 1;

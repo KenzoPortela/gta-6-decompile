@@ -15,7 +15,7 @@ uint64_t sub_145017630(uint128_t a1, float a2, float a3, float a4, uint32_t a5, 
     if (v3 != 0.0f) {
         v4 = 1.0f / v3;
         v5 = (v2 - as_f32((uint32_t)a1)) * v4;
-        if (!(a3 > as_f32((uint32_t)a1))) {
+        if (__builtin_expect(!!(!(a3 > as_f32((uint32_t)a1))), 0)) {
             if (v5 > 1.0f) {
                 return 0;
             }
@@ -24,7 +24,7 @@ uint64_t sub_145017630(uint128_t a1, float a2, float a3, float a4, uint32_t a5, 
                 return 0;
             }
             v7 = !(v5 >= 0.0f);
-            if (v5 >= 0.0f) {
+            if (__builtin_expect(!!(v5 >= 0.0f), 0)) {
                 v8 = (uint128_t)as_u32(v5);
             } else {
                 v8 = 0xbf800000;
@@ -60,7 +60,7 @@ uint64_t sub_145017630(uint128_t a1, float a2, float a3, float a4, uint32_t a5, 
         v10 = 0xffffffff;
     }
     v13 = a4 - a2;
-    if (v13 != 0.0f) {
+    if (__builtin_expect(!!(v13 != 0.0f), 1)) {
         v14 = 1.0f / v13;
         v15 = (v1 - a2) * v14;
         if (!(a4 > a2)) {
@@ -73,7 +73,7 @@ uint64_t sub_145017630(uint128_t a1, float a2, float a3, float a4, uint32_t a5, 
             }
             v17 = ((uint8_t)((uint32_t)v_fcmp_ole32x4(0, (uint128_t)as_u32(v15)) & (uint32_t)v_fcmp_olt32x4(v8, (uint128_t)as_u32(v15))) & 1) != 0;
             v10 = v17 ? 6 : (uint32_t)v10;
-            if (!v17) {
+            if (__builtin_expect(!!(!v17), 0)) {
                 v15 = as_f32((uint32_t)v8);
             }
             v18 = v15;

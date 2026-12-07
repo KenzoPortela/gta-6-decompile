@@ -10,7 +10,7 @@ void sub_145ea6560(void)
     struct s_145ea6560_32 *v1;
 
     v1 = *(ptr_u *)&g_14aad4500;
-    if (v1->f0x20_8 == 1) {
+    if (__builtin_expect(!!(v1->f0x20_8 == 1), 0)) {
         sub_1456be3e0(v1, 915, 0); return;
     }
     return;

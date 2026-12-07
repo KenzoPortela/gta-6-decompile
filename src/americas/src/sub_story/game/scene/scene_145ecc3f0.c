@@ -23,8 +23,8 @@ void sub_145ecc3f0(void)
     *(uint64_u *)&g_14a4a4d60 = 51;
     *(uint64_u *)&g_14a4a5098 = 51;
     *(uint64_u *)&g_14a4a53d0 = 51;
-    *(uint64_u *)&g_14a4a5708 = 51;
     *(ptr_u *)&g_14a4a5a48 = (void *)&g_14a4a5a50;
+    *(uint64_u *)&g_14a4a5708 = 51;
     *(uint64_u *)&g_14a4a5a40 = 300;
     *(uint64_u *)&g_14a4a7774 = 0;
     *(uint32_u *)&g_14a4a7770 = 0;

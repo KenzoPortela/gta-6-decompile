@@ -7,7 +7,7 @@
 
 void sub_143cfe940(struct class_146545240 *a1)
 {
-    if ((*(uint8_t *)((a1->f0x8_64 & 0xfffffffffffffff0) + 250) & 0xfd) != 0) {
+    if (__builtin_expect(!!((*(uint8_t *)((a1->f0x8_64 & 0xfffffffffffffff0) + 250) & 0xfd) != 0), 0)) {
         return;
     }
     sub_1411d9480(a1, *(float_u *)&g_146c31090 * 9.8f); return;

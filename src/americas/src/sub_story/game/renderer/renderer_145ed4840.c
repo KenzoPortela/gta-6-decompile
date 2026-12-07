@@ -11,10 +11,10 @@ int8_t sub_145ed4840(uint64_t a1)
     uint32_t v2, v4, v6;
     void *v5;
 
-    v1 = *(uint32_u *)&g_14a4acae4;
     v2 = *(uint32_u *)&g_14a4acae0;
+    v1 = *(uint32_u *)&g_14a4acae4;
     v3 = (rax & 0xffffffffffffff00) | 1;
-    if (v2 >= (uint32_t)(v1 + a1)) {
+    if (__builtin_expect(!!(v2 >= (uint32_t)(v1 + a1)), 1)) {
         return v3;
     }
     if (v2 == 0) {

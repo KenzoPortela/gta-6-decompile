@@ -33,7 +33,7 @@ void sub_145350ed0(void *a1, struct s_145350ed0_1 *a2)
             v2 = v7;
         } while (v2 < v1->f0x10_32);
     }
-    *(uint128_u *)a2 = 0;
     a2->f0x8_32 = 0xffffffff;
+    *(uint128_u *)a2 = 0;
     return;
 }

@@ -12,7 +12,7 @@ int8_t sub_145304cb0(void *a1, struct s_145304cb0_1 *a2)
     void *v3;
 
     v1 = *(uint64_u *)(a2->f0x0_64 + 320);
-    if (v1 != (uint64_t)sub_145304d00) {
+    if (__builtin_expect(!!(v1 != (uint64_t)sub_145304d00), 0)) {
         if (v1 != (uint64_t)class_1464801c0__vf40) {
             v2 = ((fn_t)v1)(a2);
         } else {
@@ -35,9 +35,9 @@ int32_t sub_145304d00(struct s_145304d00_0 *a1)
     v1 = sub_145304b50(a1, (void *)a1 + 120);
     v2 = (struct s_145304d00_32 *)a1->f0xe0_64;
     v3 = (uint32_t)v1;
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 1)) {
         v4 = *(uint64_u *)(v2->f0x0_64 + 320);
-        if (v4 != (uint64_t)class_1464801c0__vf40) {
+        if (__builtin_expect(!!(v4 != (uint64_t)class_1464801c0__vf40), 0)) {
             if (v4 != (uint64_t)sub_145304d00) {
                 v5 = ((fn_t)v4)(v2, sub_145304d00);
             } else {

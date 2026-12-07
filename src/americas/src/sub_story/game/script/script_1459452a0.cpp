@@ -70,7 +70,7 @@ void *sub_145945380(struct s_145945380_0 *a1, struct s_145945380_1 *a2)
     void *v3, *v6;
     uint64_t v4, v5;
 
-    if (a2 != NULL) {
+    if (__builtin_expect(!!(a2 != NULL), 1)) {
         v1 = (struct s_145945380_32 *)a2->f0x20_64;
         for (;;) {
             v2 = v1->f0xc_32;

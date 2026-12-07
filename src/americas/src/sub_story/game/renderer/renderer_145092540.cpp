@@ -31,7 +31,7 @@ int8_t class_146677730::vf2(struct s_140004550_0 *a2)
         v3 = insert128(0x3f800000, as_u32(f32_min_x86(1.0f, v2)), 0, 32);
     }
     v4 = sub_144f39840(v1, this->f0xec_8, v3, 0.0f, 0x3f800000);
-    if ((uint8_t)sub_145092730(v1, v3) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_145092730(v1, v3) != 0), 0)) {
         *(uint64_u *)local_58 = 0;
         *(uint32_u *)&local_58[8] = 0x10009;
         v5 = (struct s_145092540_33 *)this->f0x30_64;
@@ -43,12 +43,12 @@ int8_t class_146677730::vf2(struct s_140004550_0 *a2)
             } while (v5 != NULL);
         }
     }
-    if ((int32_t)v4 > -1) {
+    if (__builtin_expect(!!((int32_t)v4 > -1), 0)) {
         sub_1401d7270(((struct class_14668b7a0 *)(this)), (uint32_t)v4, a2);
     } else {
         v7 = this->f0x18_32;
         v8 = (uint64_t)(uint32_t)v7 & 0x7fffffff;
-        if (v8 == 0) {
+        if (__builtin_expect(!!(v8 == 0), 0)) {
             v9 = NULL;
         } else if (v7 < 0) {
             v9 = (struct s_145092540_32 *)(v8 + *(uint64_u *)&g_149fe64f0);
@@ -57,7 +57,7 @@ int8_t class_146677730::vf2(struct s_140004550_0 *a2)
         }
         v10 = v9->f0x1c_32;
         v11 = (uint64_t)(uint32_t)v10 & 0x7fffffff;
-        if (v11 == 0) {
+        if (__builtin_expect(!!(v11 == 0), 0)) {
             v12 = NULL;
         } else if (v10 < 0) {
             v12 = (struct s_145092540_32 *)(v11 + *(uint64_u *)&g_149fe64f0);
@@ -82,7 +82,7 @@ int8_t class_146677730::vf2(struct s_140004550_0 *a2)
             v17 = v16 & 0xffef;
         } else {
             v18 = (uint32_t)this->f0x8_16 & 0xfffffff7;
-            if (v14 != 0) {
+            if (__builtin_expect(!!(v14 != 0), 0)) {
                 v17 = v18 | 0x10;
             } else {
                 v19 = v18;
@@ -100,7 +100,7 @@ uint64_t sub_145092730(uint128_t a1, uint128_t a2)
     uint64_t rax;
     uint64_t v1;
 
-    if (!(as_f32((uint32_t)a2) >= 1.0f) || !(as_f32((uint32_t)a1) > 0.0f)) {
+    if (__builtin_expect(!!(!(as_f32((uint32_t)a2) >= 1.0f) || !(as_f32((uint32_t)a1) > 0.0f)), 0)) {
         v1 = (uint32_t)(v_fcmp_ole32x4(a2, 0) & v_fcmp_olt32x4(a1, 0));
     } else {
         v1 = (rax & 0xffffffffffffff00) | 1;

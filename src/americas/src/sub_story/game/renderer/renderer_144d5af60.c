@@ -498,7 +498,7 @@ void sub_144d5aff0(struct s_144d5aff0_0 *a1, uint64_t a2)
     v94 = (struct s_144d5aff0_78 *)local_288;
     v95 = v94->f0x18_32;
     v94->f0x18_32 = v95 - 1;
-    if (v95 == 1) {
+    if (__builtin_expect(!!(v95 == 1), 1)) {
         sub_140d0a190(v94, __noarg);
     }
     v96 = (struct s_144d5aff0_79 *)local_1b8;
@@ -586,7 +586,7 @@ void sub_144d5aff0(struct s_144d5aff0_0 *a1, uint64_t a2)
     v120 = (struct s_144d5aff0_90 *)local_260;
     v121 = v120->f0x18_32;
     v120->f0x18_32 = v121 - 1;
-    if (v121 == 1) {
+    if (__builtin_expect(!!(v121 == 1), 0)) {
         sub_140d0a190(v120, __noarg);
     }
     v122 = (struct s_144d5aff0_91 *)local_1e8;
@@ -630,7 +630,7 @@ void sub_144d5aff0(struct s_144d5aff0_0 *a1, uint64_t a2)
     v133 = (struct s_144d5aff0_96 *)local_250;
     v134 = v133->f0x18_32;
     v133->f0x18_32 = v134 - 1;
-    if (v134 == 1) {
+    if (__builtin_expect(!!(v134 == 1), 0)) {
         sub_140d0a190(v133, __noarg);
     }
     v135 = (struct s_144d5aff0_97 *)local_200;

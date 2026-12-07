@@ -10,13 +10,13 @@ uint64_t sub_142136480(struct class_1466cb1e0 *a1)
     void *v2;
 
     v1 = a1->f0x510_32;
-    if (((uint8_t)v1 & 0x20) != 0) {
+    if (__builtin_expect(!!(((uint8_t)v1 & 0x20) != 0), 0)) {
         sub_14034bbb0((void *)a1 + 2304, 4);
         v2 = (void *)(uint64_t)a1->f0x510_32;
     } else {
         v2 = (void *)(uint64_t)v1;
     }
-    if (((uint64_t)v2 >> 10) & 1) {
+    if (__builtin_expect(!!(((uint64_t)v2 >> 10) & 1), 0)) {
         v2 = (void *)a1 + 2304;
         sub_14034bbb0(v2, 2);
     }

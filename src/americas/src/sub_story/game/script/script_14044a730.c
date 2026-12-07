@@ -60,8 +60,8 @@ void sub_14044a730(struct s_14044a730_0 *a1)
         v24 = (v_fcmp_ugt32x4(v_fadd32x4(v_shuffle32x4(v18, v18, 0, 2, 4, 6), v_shuffle32x4(v18, v18, 1, 3, 5, 7)), v_shuffle32x4(v23, v23, 3, 3, 7, 7)) & u128(0x8000000080000000, 0x8000000080000000)) == 0;
         __unknown("unlifted vcvtps2ph",   v_fadd32x4(v_shuffle32x4(v20, v14, 0, 2, 4, 6), v_shuffle32x4(v20, v14, 1, 3, 5, 7)),   &v25);
         v26 = v7 >> 5;
-        v27 = -(int32_t)v12 & v11;
         v28 = -(int32_t)v24 & v11;
+        v27 = -(int32_t)v12 & v11;
         __unknown("unlifted vcvtps2ph",   v_fmin_x86_32x4(v_fmax_x86_32x4(v_fadd32x4(v_shuffle32x4(v22, v22, 0, 2, 4, 6), v_shuffle32x4(v22, v22, 1, 3, 5, 7)), 0), u128(0x4400000044000000, 0x4400000044000000)),   &v29);
         v30 = (void *)(v1 + (v7 << 1));
         *(uint16_u *)v30 = v29;

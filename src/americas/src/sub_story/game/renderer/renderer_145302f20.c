@@ -9,7 +9,7 @@ void sub_145302f20(struct s_145302f20_0 *a1, struct s_145302f20_1 *a2)
 
     v1 = a1->f0x54_f32;
     v2 = a1->f0x50_f32 - v1;
-    if (!(v2 > 0.0001f)) {
+    if (__builtin_expect(!!(!(v2 > 0.0001f)), 0)) {
         v2 = 0.0001f;
     }
     v3 = 1.0f / v2;

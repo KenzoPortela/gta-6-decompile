@@ -324,7 +324,7 @@ void *class_146202da0__vf5(struct class_146202da0 *self, void *a2, uint128_t a3,
     v3 = *(uint128_t *)(((char *)((void *)self)) + 32);
     *(uint8_t *)v1 = 0;
     v4 = self->f0x250_32;
-    if (v4 == 0) {
+    if (__builtin_expect(!!(v4 == 0), 0)) {
         *(uint128_t *)a2 = *(uint128_t *)a6;
         return a2;
     }
@@ -336,7 +336,7 @@ void *class_146202da0__vf5(struct class_146202da0 *self, void *a2, uint128_t a3,
         v9 = self->f0x200_64 + ((uint64_t)*(uint32_u *)(((char *)((void *)self)) + v8 + 528) << 6);
         v10 = (void *)(v9 + 16);
         v11 = (void *)(v9 + 32);
-        if ((~(uint8_t)movemask32x4(v_fcmp_ole32x4(v7, *(uint128_u *)v11) & v_fcmp_ole32x4(*(uint128_t *)v10, v7)) & 7) == 0) {
+        if (__builtin_expect(!!((~(uint8_t)movemask32x4(v_fcmp_ole32x4(v7, *(uint128_u *)v11) & v_fcmp_ole32x4(*(uint128_t *)v10, v7)) & 7) == 0), 0)) {
             if (*(uint8_t *)(v9 + 49) == 0) {
                 sub_144d9edb0(*(uint32_u *)&g_1476b9180, &local_70, *(uint32_u *)v9);
                 v12 = local_70 & 0xfffffff;
@@ -511,7 +511,7 @@ void sub_145eb7200(struct s_145eb7200_0 *a1)
 {
     struct s_145eb7200_34 *v1;
 
-    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
         sub_1455db994();
     }
     v1 = ((struct s_140046740_34 *)(*(ptr_u *)*(uint64_t __seg_gs *)0x58));
@@ -554,7 +554,7 @@ void sub_145eb72f0(void)
     struct s_145eb72f0_33 *v9;
 
     v1 = *(uint32_u *)&g_1476765e0;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return;
     }
     v2 = *(uint32_u *)&g_1476765e4;
@@ -627,7 +627,7 @@ void sub_145eb7420(void *a1, void *a2, void *a3)
 void sub_145eb7440(uint32_t a1)
 {
     void *v1, *v7;
-    uint32_t v2, v3, v4, v5, v9, v10, v11, v14, v15, v16, v17, v22, v23;
+    int32_t v2, v3, v4, v5, v9, v10, v11, v14, v15, v16, v17, v22, v23;
     uint64_t v6, v12, v13, v18, v19, v20, v24;
     uint128_t v8, v21;
 

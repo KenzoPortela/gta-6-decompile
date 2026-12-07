@@ -5,7 +5,7 @@
 
 void *sub_14552d140(uint64_t a1)
 {
-    uint32_t v1, v3, v4, v6, v7, v10, v12, v13, v14;
+    int32_t v1, v3, v4, v6, v7, v10, v12, v13, v14;
     void *v2, *v8, *v11;
     uint128_t v5, v9;
 

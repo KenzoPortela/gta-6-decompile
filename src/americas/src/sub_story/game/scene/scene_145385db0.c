@@ -10,7 +10,7 @@ int8_t sub_145385db0(struct s_145385db0_0 *a1)
     bool v4;
 
     v1 = 1;
-    if (a1->f0x12d8_16 != 0 || a1->f0x12e0_8 != 0) {
+    if (__builtin_expect(!!(a1->f0x12d8_16 != 0 || a1->f0x12e0_8 != 0), 0)) {
         return v1;
     }
     v2 = (struct s_145385db0_32 *)a1->f0x1240_64;

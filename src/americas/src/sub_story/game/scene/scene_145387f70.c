@@ -14,11 +14,11 @@ void sub_145387f70(void *a1)
         v2 = a1 + (v1 << 3);
         v3 = v2 + 6;
         v4 = *(uint8_t *)v3;
-        if ((v4 & 4) != 0) {
+        if (__builtin_expect(!!((v4 & 4) != 0), 1)) {
             rdx = (rdx & 0xffffffffffffff00) | v4;
             goto continue_b2;
         }
-        if ((v4 & 1) != 0) {
+        if (__builtin_expect(!!((v4 & 1) != 0), 0)) {
             rdx = (rdx & 0xffffffffffffff00) | (v4 & 0xfa);
         } else {
             *(uint32_u *)v2 = 0xffffffff;

@@ -15,8 +15,8 @@ void *sub_1403446e0(uint32_t a1)
             v2 = 0;
             return (void *)(v2 == 0 ? v2 : v2 + 4);
         }
-        v3 = v1 - 1;
         v4 = *(uint64_u *)&g_149eddd70;
+        v3 = v1 - 1;
         v5 = v3 & a1;
         v2 = v4 + v5 * 12;
         v6 = *(uint32_u *)v2;

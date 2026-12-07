@@ -21,7 +21,7 @@ void sub_1457f9a20(uint64_t a1, struct s_1457f9a20_1 *a2)
     v1 = *(uint128_u *)((void *)a2 + 56);
     *(uint128_u *)&g_149f15e98 = v_shuffle32x4(v1, v1, 3, 1, 2, 0);
     *(uint32_u *)&g_149f15eac = a2->f0x30_32;
-    if (a2->f0x5c_8 == 1) {
+    if (__builtin_expect(!!(a2->f0x5c_8 == 1), 0)) {
         v2 = a2->f0x48_32;
     } else {
         v2 = 0;
@@ -51,7 +51,7 @@ void sub_1457f9ac0(int32_t a1)
     uint32_t v2;
     uint128_t v3;
 
-    if (*(uint32_u *)&g_149ce48bc != (uint32_t)a1) {
+    if (__builtin_expect(!!(*(uint32_u *)&g_149ce48bc != (uint32_t)a1), 0)) {
         v1 = a1 < 10 ? a1 : 10;
         v2 = ~(v1 >> 31) & v1;
         *(uint32_u *)&g_149ce48bc = v2;

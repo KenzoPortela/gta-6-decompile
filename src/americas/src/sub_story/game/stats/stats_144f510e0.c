@@ -13,7 +13,7 @@ float sub_144f510e0(struct s_144f510e0_0 *a1)
     if (v2 >= v1 && v2 > 0.0f) {
         return v1 / v2;
     }
-    if (!(v1 > v2)) {
+    if (__builtin_expect(!!(!(v1 > v2)), 0)) {
         return 0.0f;
     }
     v3 = a1->f0xa4_f32;

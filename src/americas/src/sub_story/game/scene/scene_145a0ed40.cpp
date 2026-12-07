@@ -28,7 +28,7 @@ uint64_t sub_145a0ed40(void)
     uint64_t local_18;
 
     v1 = ((struct class_14659e650 *)(*(ptr_u *)&g_146973c40));
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         v1 = (struct class_14659e650 *)sub_140c884b0(((struct s_140c884b0_0 *)(&g_146973c40)), ((uint64_t)(class_14630f7a0__vf2)));
         ((struct class_14659e650 *)(v1))->sub_1403aa8f0(((uint64_t)(sub_141513d20)), ((uint64_t)(sub_142a451f0)), ((uint64_t)(sub_142a45200)));
         *(uint64_u *)&g_146973aff = sub_145a0ee10();

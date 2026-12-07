@@ -10,7 +10,7 @@ void sub_145ed2150(uint32_t a1, struct s_145ed2150_1 *a2, uint32_t a3)
     if (a2 == NULL) {
         return;
     }
-    if (a3 != 0) {
+    if (__builtin_expect(!!(a3 != 0), 1)) {
         a2->f0x38_32 = 0;
         if (a3 == 1) {
             a2->f0x40_32 = 0;

@@ -59,7 +59,7 @@ void sub_1452df210(void *a1, uint128_t a2, float a3, float a4, uint32_t a5, uint
             v27 = *(float_u *)(v13 + v26) - v25;
             v25 = f32_fma(v27, 1.0f - as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= v27), v22, v23)), v25);
             *(float_u *)(a1 + v26) = 1.0f / v25;
-            if (v24 == 255) {
+            if (__builtin_expect(!!(v24 == 255), 0)) {
                 *(float_u *)v2 = v25;
                 return;
             }

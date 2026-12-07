@@ -36,8 +36,8 @@ void sub_1404f83d0(void)
     v7 = v1->f0x15378_64;
     v8 = v1->f0x15380_64;
     v9 = v1->f0x154f8_64;
-    v10 = v1->f0x15500_64;
     local_60 = v1->f0x15440_64;
+    v10 = v1->f0x15500_64;
     local_58 = v2;
     sub_1400e8c30(local_4c);
     *(uint32_u *)&g_149265380 = (uint32_t)sub_1404f84c0(v3, v4);

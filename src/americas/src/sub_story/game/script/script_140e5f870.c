@@ -57,7 +57,7 @@ void sub_140e5f880(void)
         }
     } else {
         v5 = v_fmax_x86_32x4((uint128_t)*(uint64_u *)&g_14ab4a044, v_select32x4(v_fcmp_ugt32x4(0, v5), v_shuffle32x4(v3, (uint128_t)*(uint32_u *)&g_14ab4a040, 0, 4, 2, 3), v5));
-        if (*(float_u *)&g_14ab4a01c > 0.0f) {
+        if (__builtin_expect(!!(*(float_u *)&g_14ab4a01c > 0.0f), 1)) {
             v1 = 0xffffffff;
         } else if (*(float_u *)&g_14ab4a020 > 0.0f) {
             v1 = 0xffffffff;
@@ -101,7 +101,7 @@ void sub_140e5f880(void)
     *(uint8_t *)&g_149e6fc42 = (*(uint32_u *)&g_149e6ffc8 != 0) & v20;
     *(uint64_u *)&g_149e6fc4c = 0;
     v22 = *(ptr_u *)&g_149e6fe70;
-    if (v22 != NULL) {
+    if (__builtin_expect(!!(v22 != NULL), 0)) {
         *(float_u *)&g_149e6fc4c = v22->f0x4_f32 * v22->f0x8_f32;
         *(uint32_u *)&g_149e6fc50 = v22->f0xc_32;
     }
@@ -211,7 +211,7 @@ void sub_140e5fbd0(float a1, uint32_t a2, uint64_t a3, float a4, uint32_t a5, ui
                 v19 = (void *)g_149e6fec8 + (uint64_t)v22;
                 if (*(uint64_u *)v19 == v20) break;
                 v22 = v22 + 8;
-                if (v17 == (uint64_t)v22) {
+                if (__builtin_expect(!!(v17 == (uint64_t)v22), 1)) {
                     v19 = v18;
                     goto L_b54;
                 }
@@ -369,7 +369,7 @@ void sub_140e60040(uint64_t a1, uint64_t a2, uint128_t a3)
     uint32_t v17, v19;
     int32_t v18, v20, v28;
 
-    if (!(*(float_u *)&g_14ab4a04c > 0.5f)) {
+    if (__builtin_expect(!!(!(*(float_u *)&g_14ab4a04c > 0.5f)), 0)) {
         if (*(uint8_t *)&g_14abbe2e0 != 0) {
             v1 = 0.0f;
         } else if ((uint8_t)sub_144f7b6a0() != 0) {
@@ -382,7 +382,7 @@ void sub_140e60040(uint64_t a1, uint64_t a2, uint128_t a3)
         v2 = *(float_u *)&g_149e6fea0 - v1;
         *(float_u *)&g_149e6fea0 = v2;
         *(uint8_t *)&g_149e6fea5 = 0;
-        if (0.0f > v2) {
+        if (__builtin_expect(!!(0.0f > v2), 1)) {
             v3 = *(uint8_t *)&g_149e6fea4;
             if (v3 != 1) {
                 v4 = *(uint64_u *)&g_14ab4e7c0;
@@ -396,8 +396,8 @@ void sub_140e60040(uint64_t a1, uint64_t a2, uint128_t a3)
                 *(uint8_t *)&g_149e6fea5 = 1;
                 v11 = f32_fma((float)(int32_t)((uint32_t)v8 & 0x7fffff), (v9 - v10) * 1.1920929e-7f, v10);
             } else {
-                v12 = *(uint64_u *)&g_14ab4e7c0;
                 v13 = *(float_u *)&g_149e6fc80;
+                v12 = *(uint64_u *)&g_14ab4e7c0;
                 v8 = (uint64_t)(uint32_t)v12 * 0x5cdcfaa7 + (v12 >> 32);
                 v11 = f32_fma((float)(int32_t)((uint32_t)v8 & 0x7fffff), (*(float_u *)&g_149e6fc84 - v13) * 1.1920929e-7f, v13);
             }
@@ -469,7 +469,7 @@ void sub_140e60040(uint64_t a1, uint64_t a2, uint128_t a3)
         }
     } else {
         v27 = *(uint64_u *)&g_149e6fe80;
-        if (v27 == 0) {
+        if (__builtin_expect(!!(v27 == 0), 1)) {
             return;
         }
         v28 = *(uint32_u *)&g_149e6ffc8;
@@ -536,7 +536,7 @@ void sub_140e60410(void)
     uint128_t local_f8;
 
     v1 = *(ptr_u *)g_149e6f220;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return;
     }
     *(uint128_u *)&local_178[12] = 0;
@@ -579,8 +579,8 @@ void sub_140e60410(void)
     }
     v5 = *(uint32_u *)&g_149e6fc28;
     if (v5 >= 1) {
-        v6 = (void *)g_149e6f200 + (int64_t)v5 * 40;
         v7 = *(ptr_u *)&g_149e6fc70;
+        v6 = (void *)g_149e6f200 + (int64_t)v5 * 40;
         v8 = (int64_t)v5 + 1;
         do {
             v9 = v6->f0x24_8;
@@ -630,7 +630,7 @@ void sub_140e60410(void)
                     }
                     if (*(uint32_u *)&g_149e6fc28 == 64) goto continue_b23;
                     v28 = v25 + (uint64_t)g_149e6f1a0;
-                    if (0.0f >= *(float_u *)v28) {
+                    if (__builtin_expect(!!(0.0f >= *(float_u *)v28), 1)) {
                         v29 = *(uint64_u *)&g_14ab4e7c0;
                         v30 = *(uint64_u *)&g_149e6fc70 + (uint64_t)(uint32_t)v24 * 272;
                         v31 = *(float_u *)(v30 + 80);

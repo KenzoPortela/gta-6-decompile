@@ -36,7 +36,7 @@ void sub_141cb60f0(void *a1, uint32_t a2, int32_t a3)
     uint128_t xmm7;
     uint128_t xmm6;
     v256_t v1, v6, v7, v10, v11, v12, v15, v16, v19, v20, v21;
-    int32_t v2;
+    uint32_t v2;
     uint32_t v3;
     uint64_t v4, v5, v8, v9, v22, v23, v25, v26, v31, v32;
     uint128_t v13, v14, v17, v18;

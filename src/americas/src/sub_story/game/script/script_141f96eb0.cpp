@@ -8,9 +8,9 @@ int8_t class_146208640::vf29()
 {
     struct s_141f96eb0_32 *v1;
 
-    if (this->vt->vf58(this)   != 0) {
+    if (__builtin_expect(!!(this->vt->vf58(this)   != 0), 0)) {
         v1 = (struct s_141f96eb0_32 *)this->vt->vf58(this);
-        if (v1->f0x360_32 != 5) {
+        if (__builtin_expect(!!(v1->f0x360_32 != 5), 1)) {
             return 1;
         }
     }

@@ -8,8 +8,8 @@ void sub_145ebd760(uint32_t a1)
 {
     if (a1 == 2) {
         *(uint32_u *)&g_14692cf20 = 0xffffffff;
-        *(ptr_u *)&g_1478ccbf0 = (void *)sub_1428b9080;
         *(uint32_u *)&g_1478ccbf8 = 0;
+        *(ptr_u *)&g_1478ccbf0 = (void *)sub_1428b9080;
         *(uint16_u *)&g_1478ccbfc = 1282;
         *(ptr_u *)&g_1478ccc18 = (void *)sub_1428b9080;
         *(uint32_u *)&g_1478ccc20 = 0;

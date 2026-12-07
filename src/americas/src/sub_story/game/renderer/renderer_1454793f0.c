@@ -87,13 +87,13 @@ void sub_1454793f0(struct s_1454793f0_0 *a1, struct s_1454793f0_1 *a2, uint8_t a
     if ((v16 & 0xf) == 0) {
         return;
     }
-    if ((v16 & 1) != 0) {
+    if (__builtin_expect(!!((v16 & 1) != 0), 0)) {
         v17 = *(uint8_t *)(v15 + 6);
         v18 = a2->f0x1236c_8;
         if (v18 != v17) {
             a2->f0x1236c_8 = v17;
             v19 = a2->f0x12520_64;
-            if (a2->f0x123ec_8 == v17) {
+            if (__builtin_expect(!!(a2->f0x123ec_8 == v17), 0)) {
                 v20 = v19 & 0xfffffffffff7ffff;
             } else {
                 v20 = v19 | 0x80000;

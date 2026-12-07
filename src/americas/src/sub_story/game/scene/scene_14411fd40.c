@@ -46,7 +46,7 @@ void sub_14411fda0(void)
             v5 = v2 + v4;
             if (*(uint16_u *)(v5 + 10) == 0) goto continue_b3;
             v6 = *(uint64_u *)v5;
-            if (v6 != 0) {
+            if (__builtin_expect(!!(v6 != 0), 0)) {
                 sub_144d9c130(v6);
             }
         continue_b3:
@@ -86,7 +86,7 @@ void sub_14411fda0(void)
             v17 = v14 + v16;
             if (*(uint16_u *)(v17 + 10) == 0) goto continue_b19;
             v18 = *(uint64_u *)v17;
-            if (v18 != 0) {
+            if (__builtin_expect(!!(v18 != 0), 0)) {
                 sub_144d9c130(v18);
             }
         continue_b19:

@@ -59,7 +59,7 @@ void sub_1442ca9a0(void *a1, struct s_1442ca9a0_1 *a2, struct s_1442ca9a0_2 *a3)
     uint8_t local_34[4];
 
     v1 = (struct s_1442ca9a0_32 *)sub_144f96a30(a2->f0x88_64);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = *(uint32_u *)&g_149aa39cc;
         v3 = *(ptr_u *)&g_149aa39d0;
         local_48 = 0;

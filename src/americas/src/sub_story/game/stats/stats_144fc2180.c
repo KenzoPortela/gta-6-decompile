@@ -16,7 +16,7 @@ __regs_t sub_144fc2180(uint32_t a1, void *a2)
 
     v1 = *(uint64_u *)(*(uint64_u *)&g_1499fed18 + (uint64_t)a1 * 88 + 40);
     if (v1 != 0x144fc21c0) {
-        if (v1 != (uint64_t)sub_144fc2270) {
+        if (__builtin_expect(!!(v1 != (uint64_t)sub_144fc2270), 1)) {
             __indirect_jump(v1,   v1,   a2,   a2,   r8,   r9,   r10,   r11);
         }
         return __tailcall(sub_144fc2270(a2));
@@ -41,12 +41,12 @@ int32_t sub_144fc21f0(void *a1, uint32_t a2)
     uint32_t v2, v5, v8;
     void *v3, *v7;
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 0)) {
         return 0;
     }
     v1 = *(uint8_t *)a1;
     v2 = a2;
-    if (v1 == 34) {
+    if (__builtin_expect(!!(v1 == 34), 0)) {
         v3 = a1 + 1;
         for (;;) {
             v4 = *(uint8_t *)v3;
@@ -62,8 +62,8 @@ int32_t sub_144fc21f0(void *a1, uint32_t a2)
     v7 = a1 + 1;
     while (v6 != 0) {
         v8 = (*(uint8_t *)(g_1465b23b0 + v6) + v2) * 1025;
-        v9 = *(uint8_t *)v7;
         v2 = (v8 >> 6) ^ v8;
+        v9 = *(uint8_t *)v7;
         v6 = v9;
         v7 = v7 + 1;
     }

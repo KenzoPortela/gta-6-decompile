@@ -73,7 +73,7 @@ void sub_143601d80(void *a1, uint32_t a2, void *a3, float a4)
 
 void sub_143601dc0(uint64_t a1, struct class_146478c00 *a2)
 {
-    if (a2 != NULL) {
+    if (__builtin_expect(!!(a2 != NULL), 0)) {
         ((struct class_146478c00 *)(a2))->ctor(); return;
     }
     return;

@@ -58,7 +58,7 @@ int8_t class_1463d0a20::vf3(uint64_t a2, uint64_t a3, uint64_t a4, uint64_t a5)
 
     v1 = a5;
     v2 = (void *)this->f0x8_64;
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 0)) {
         v3 = 0;
     } else {
         v4 = VCALL(v2, 3)(v2, a2, a3, a4, v1);

@@ -23,7 +23,7 @@ uint64_t sub_14266a690(struct s_14266a690_0 *a1, void *a2)
     uint128_t v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17;
     uint128_t local_28;
 
-    if ((*(uint8_t *)(a1->f0x20_64 + 83) & 2) != 0) {
+    if (__builtin_expect(!!((*(uint8_t *)(a1->f0x20_64 + 83) & 2) != 0), 0)) {
         v1 = 0;
         return (v1 & 0xffffffffffffff00) | ((uint8_t)v1 & 1);
     }
@@ -59,7 +59,7 @@ uint64_t sub_14266a690(struct s_14266a690_0 *a1, void *a2)
 
 void sub_14266a7d0(void)
 {
-    if (*(uint64_u *)&g_1476d5420 == 0) {
+    if (__builtin_expect(!!(*(uint64_u *)&g_1476d5420 == 0), 1)) {
         *(ptr_u *)&g_1476d5420 = (void *)sub_142282d20;
     }
     return;

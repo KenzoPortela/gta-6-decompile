@@ -18,7 +18,7 @@ void sub_1454a6ee0(uint32_t a1, void *a2)
     do {
         v3 = *(ptr_u *)(a2 + v2);
         v4 = *(uint64_u *)(v3->f0x0_64 + 80);
-        if (v4 != (uint64_t)class_14638d570__vf10) {
+        if (__builtin_expect(!!(v4 != (uint64_t)class_14638d570__vf10), 0)) {
             ((fn_t)v4)(v3);
         } else {
             class_14638d570__vf10((struct class_14638d570 *)v3);

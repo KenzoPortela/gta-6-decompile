@@ -63,7 +63,7 @@ void sub_1409c9260(void)
                 v9 = *(uint64_u *)&g_149e576d8;
                 v10 = v8;
                 for (;;) {
-                    if (v9 < 4294967296) {
+                    if (__builtin_expect(!!(v9 < 4294967296), 0)) {
                         pause();
                         v9 = *(uint64_u *)&g_149e576d8;
                     } else {

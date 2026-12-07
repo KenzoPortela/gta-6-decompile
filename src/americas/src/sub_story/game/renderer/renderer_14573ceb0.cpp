@@ -11,7 +11,7 @@ int32_t sub_14573ceb0(struct s_14573ceb0_0 *a1, uint64_t a2, struct s_141121a80_
     struct s_14573ceb0_32 *v1;
 
     v1 = (struct s_14573ceb0_32 *)a1->f0x138_64;
-    if (v1 == NULL || (v1->f0xd0_32 & 0x7ff) != 114) {
+    if (__builtin_expect(!!(v1 == NULL || (v1->f0xd0_32 & 0x7ff) != 114), 1)) {
         return 0;
     }
     return ((struct class_1463fc300 *)((struct class_1463fc300 *)v1))->vf81(a2, a3);

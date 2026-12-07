@@ -9,7 +9,7 @@ int8_t sub_1455c10d0(void *a1, void *a2, uint32_t a3)
     void *v6, *v9;
     uint32_t v8;
 
-    if (a3 != 0) {
+    if (__builtin_expect(!!(a3 != 0), 0)) {
         v1 = a3;
         v2 = (v1 - 1) >> 2;
         v3 = ((uint64_t)(uint32_t)(v2 < 9 ? v2 : 9) << 2) + 4;

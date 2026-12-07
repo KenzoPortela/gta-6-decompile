@@ -19,7 +19,7 @@ uint128_t sub_1453074b0(struct s_1453074b0_0 *a1)
         return (uint128_t)as_u32((a1->f0x44_f32 - as_f32((uint32_t)~(int32_t)-(int32_t)(v2 < 0.0f) & as_u32(f32_min_x86(1.0f, v2)))) * *(float_u *)&g_14abbef54);
     }
     v3 = (void *)a1->f0x10_64;
-    if ((*(uint8_t *)(v3 + 54) & 6) == 0 && (*(uint8_t *)(v3 + 49) & 0x41) == 0) {
+    if (__builtin_expect(!!((*(uint8_t *)(v3 + 54) & 6) == 0 && (*(uint8_t *)(v3 + 49) & 0x41) == 0), 1)) {
         v4 = *(uint64_u *)(v1->f0x0_64 + 48);
         if (v4 == (uint64_t)class_146544f20__vf6) {
             return ((uint128_t (*)(FD_ANYARGS))class_146544f20__vf6)((struct class_146544f20 *)v1, 32);

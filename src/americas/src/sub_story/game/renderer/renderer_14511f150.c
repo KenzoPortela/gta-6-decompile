@@ -20,7 +20,7 @@ void sub_14511f160(void *a1, uint16_t a2, uint64_t a3, uint64_t a4, uint64_t a5,
 
     v1 = a6;
     v2 = a5;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         v3 = v2;
     } else {
         v3 = (uint32_t)sub_144d9f3c0(v1) >> 3;
@@ -28,7 +28,7 @@ void sub_14511f160(void *a1, uint16_t a2, uint64_t a3, uint64_t a4, uint64_t a5,
     *(uint32_u *)local_b0 = v1;
     *(uint32_u *)&local_b0[4] = 1;
     *(uint64_u *)&local_b0[8] = 0;
-    if (v3 == 0) {
+    if (__builtin_expect(!!(v3 == 0), 0)) {
         v4 = 1;
     } else {
         v4 = a4 / v3;
@@ -36,8 +36,8 @@ void sub_14511f160(void *a1, uint16_t a2, uint64_t a3, uint64_t a4, uint64_t a5,
     *(uint32_u *)&local_b0[16] = v4;
     *(uint32_u *)&local_b0[20] = v2;
     *(uint32_u *)local_70 = 1;
-    v5 = (uint32_t)a2 >> 2;
     *(uint32_u *)&local_b0[32] = (v1 == 39) & (v2 == 0);
+    v5 = (uint32_t)a2 >> 2;
     v6 = a1 + (v5 << 5);
     v7 = v6 + 0x2e020;
     v8 = *(ptr_u *)&g_148759d00;

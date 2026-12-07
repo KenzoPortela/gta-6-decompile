@@ -46,7 +46,7 @@ void sub_1457db640(uint32_t a1)
     *(float_u *)&g_149188510 = v1;
     *(float_u *)&g_146be96e0 = v3;
     v6 = f32_unordered(v2, 0.0f);
-    if (f32_lessgreater(v2, 0.0f) || v6) {
+    if (__builtin_expect(!!(f32_lessgreater(v2, 0.0f) || v6), 0)) {
         sub_1419011e0(1); return;
     }
     return;
@@ -57,7 +57,7 @@ void sub_1457db6b0(uint32_t a1, void *a2, void *a3)
     uint32_t v1, v2;
     uint64_t v3;
 
-    if (a1 > 3) {
+    if (__builtin_expect(!!(a1 > 3), 0)) {
         v1 = 0x3f800000;
         v2 = 0x3f800000;
     } else {

@@ -19,12 +19,12 @@ void sub_144efb860(struct s_144efb860_0 *a1, struct s_144efb860_1 *a2)
     do {
         v1 = (struct s_144efb860_32 *)a2->f0x0_64;
         v2 = a2->f0x8_64;
-        if (v1 == NULL) {
+        if (__builtin_expect(!!(v1 == NULL), 1)) {
             v3 = ((fn_t)v2)();
         } else {
             if (v2 == (uint64_t)sub_145f31340) {
                 v4 = *(uint64_u *)(a1->f0x0_64 + 80);
-                if (v4 != (uint64_t)sub_1401a2390) {
+                if (__builtin_expect(!!(v4 != (uint64_t)sub_1401a2390), 0)) {
                     if (v4 == (uint64_t)sub_1451005c0) {
                         v5 = 1;
                     } else if (v4 == (uint64_t)sub_14503f490) {

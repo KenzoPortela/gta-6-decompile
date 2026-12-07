@@ -8,7 +8,7 @@
 
 int8_t sub_145b96f30(uint64_t a1, struct s_145b96f30_1 *a2)
 {
-    if (a2->f0x90_32 == 593) {
+    if (__builtin_expect(!!(a2->f0x90_32 == 593), 0)) {
         return sub_145b96f50(a2);
     }
     return 1;
@@ -25,7 +25,7 @@ int8_t sub_145b96f50(struct s_145b96f50_0 *a1)
     uint64_t local_128;
     uint8_t local_120[264];
 
-    if (a1->f0x90_32 != 593) {
+    if (__builtin_expect(!!(a1->f0x90_32 != 593), 0)) {
         v1 = 0;
     } else if ((uint32_t)sub_141dab4b0(a1->f0xb8_64) != -1) {
         v1 = 0;

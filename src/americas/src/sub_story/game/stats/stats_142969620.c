@@ -38,7 +38,7 @@ void sub_142969620(struct s_142969620_0 *a1, uint128_t a2)
     v2 = (void *)(a1->f0x8_64 & 0xfffffffffffffff0);
     v3 = v2 + 156;
     v4 = (struct s_142969620_32 *)sub_1450a16e0(*(uint32_u *)v3);
-    if (v4->f0x2f0_8 == 0) {
+    if (__builtin_expect(!!(v4->f0x2f0_8 == 0), 0)) {
         v5 = v4->f0x154_32;
         if (v5 == 0) goto L_142969682;
         v6 = (void *)v4->f0x300_64;

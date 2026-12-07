@@ -17,7 +17,7 @@ void sub_1423cfed0(void *a1)
     uint32_t local_18;
     uint32_t local_14;
 
-    if (sub_14534bd30(*(uint32_u *)a1) == (uint64_t)&g_14ab42e88) {
+    if (__builtin_expect(!!(sub_14534bd30(*(uint32_u *)a1) == (uint64_t)&g_14ab42e88), 0)) {
         sub_14534bd60(a1, &local_14);
         v1 = local_14 & 0x3fffff;
         v2 = v1 != 0x3fffff ? v1 : 0xffffffff;

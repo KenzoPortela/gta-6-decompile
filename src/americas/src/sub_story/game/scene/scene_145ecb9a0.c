@@ -11,7 +11,7 @@ int32_t sub_145ecb9a0(uint32_t a1)
     uint128_t v7, v11;
 
     v1 = *(uint32_u *)&g_14ab76ae0;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return 0xffffffff;
     }
     v2 = v1 - 1;
@@ -26,7 +26,7 @@ int32_t sub_145ecb9a0(uint32_t a1)
         v10 = v6 + (uint64_t)v9 * 1296;
         v11 = *(uint128_t *)v10;
         v12 = movemask8x16(v_eq8x16(v11, v_shuffle8x16(v7, v7, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
-        if (v12 != 0) {
+        if (__builtin_expect(!!(v12 != 0), 0)) {
             v13 = v10 + 16;
             v14 = (uint16_t)v12;
             for (;;) {

@@ -13,7 +13,7 @@ uint64_t class_146187c20__vf13(struct class_146187c20 *self)
     uint64_t v1;
 
     v1 = (uint64_t)self->vt->vf12__purecall;
-    if (v1 == (uint64_t)sub_140004810) {
+    if (__builtin_expect(!!(v1 == (uint64_t)sub_140004810), 1)) {
         return 0;
     }
     if (v1 == (uint64_t)class_146187fe0__vf12) {

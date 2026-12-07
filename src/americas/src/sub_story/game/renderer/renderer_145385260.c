@@ -8,7 +8,7 @@ void sub_145385260(struct s_145385260_0 *a1, void *a2, void *a3)
     uint32_t v1, v7, v8, v15, v16, v17, v24, v25, v26, v27, v34, v35, v36, v37;
     void *v2, *v5, *v9, *v12, *v14, *v18, *v21, *v23, *v28, *v31, *v33;
     uint64_t v3, v4, v10, v11, v19, v20, v29, v30;
-    uint16_t v6, v13, v22, v32;
+    int16_t v6, v13, v22, v32;
 
     v1 = a1->f0x4_32;
     if (v1 != 0) {

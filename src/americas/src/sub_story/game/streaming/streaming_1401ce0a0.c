@@ -18,7 +18,7 @@ void sub_1401ce0a0(void *a1, void *a2, struct s_144806590_1 *a3, uint32_t a4)
     *(uint64_u *)a3 = 0;
     *(uint64_u *)((void *)a3 + 8) = 0x7cf0bdc27e967699;
     v3 = ((uint32_t (*)(FD_ANYARGS))VCALL(v2, 1))(v2);
-    if (v3 > 4) {
+    if (__builtin_expect(!!(v3 > 4), 0)) {
         return;
     }
     switch ((uint64_t)v3) {

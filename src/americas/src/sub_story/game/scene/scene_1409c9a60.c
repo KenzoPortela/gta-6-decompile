@@ -33,8 +33,8 @@ void sub_1409c9ac0(struct s_140610710_0 *a1, struct s_1453446d0_1 *a2, void *a3,
     *(uint128_t *)a3 = v3;
     v4 = a3 + 16;
     v5 = v_fadd32x4(v2, *(uint128_u *)v4);
-    *(uint128_t *)v4 = v5;
     v6 = *(uint128_t *)a4;
+    *(uint128_t *)v4 = v5;
     *(uint128_t *)v4 = v_fadd32x4(v_fmax_x86_32x4(v6, 0), v5);
     *(uint128_t *)a3 = v_fadd32x4(v_fmin_x86_32x4(v6, 0), v3);
     sub_140610710(a1, a2, a3); return;

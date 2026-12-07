@@ -10,13 +10,13 @@ int32_t class_1465a2830::vf6()
     uint64_t v1, v4;
     void *v2;
     uint8_t v3;
-    uint32_t v5;
+    int32_t v5;
 
     v1 = this->f0x20_64;
     v2 = (void *)(v1 != 1 ? v1 + (uint64_t)this + 32 : 0);
     v3 = *(uint8_t *)(((char *)(v2)) + 4);
     v4 = ((struct class_1465a28e0 *)((struct class_1465a28e0 *)this))->vf6();
-    if (v3 == 0) {
+    if (__builtin_expect(!!(v3 == 0), 1)) {
         return sub_14053b9c0(this, (uint32_t)v4);
     }
     v5 = (uint32_t)v3 - 1;

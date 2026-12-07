@@ -46,7 +46,7 @@ void sub_143b97bf0(struct s_143b97bf0_0 *a1)
 
 void sub_143b97c30(uint64_t a1, struct s_1458fc860_0 *a2)
 {
-    if (a2 != NULL) {
+    if (__builtin_expect(!!(a2 != NULL), 0)) {
         sub_1458fc860(a2); return;
     }
     return;
@@ -278,7 +278,7 @@ struct class_14659e650 *sub_143b97f40(void)
 
 void sub_143b97f50(uint64_t a1, struct class_146531328 *a2)
 {
-    if (a2 != NULL) {
+    if (__builtin_expect(!!(a2 != NULL), 0)) {
         ((struct class_146531328 *)(a2))->ctor(); return;
     }
     return;
@@ -307,7 +307,7 @@ void class_146531328::dtor()
 
 void sub_143b97fc0(uint64_t a1, struct class_146531318 *a2)
 {
-    if (a2 != NULL) {
+    if (__builtin_expect(!!(a2 != NULL), 0)) {
         ((struct class_146531318 *)(a2))->ctor(); return;
     }
     return;
@@ -440,7 +440,7 @@ uint64_t sub_143b980b0(struct s_143b980b0_0 *a1)
             v26 = 0;
             do {
                 v3 = *(ptr_u *)(((char *)(v24)) + v26);
-                if (v3 != NULL && v21 == *(uint32_u *)v3) {
+                if (__builtin_expect(!!(v3 != NULL && v21 == *(uint32_u *)v3), 0)) {
                     a1->f0x20_64 = (uint64_t)v3;
                     return (uint64_t)v1;
                 }
@@ -759,8 +759,8 @@ uint64_t class_146534fa0::vf2()
     int32_t v3;
 
     v1 = this->f0x20_32;
-    v2 = *(uint64_u *)&g_146df5b88;
     v3 = this->f0x24_32 - v1;
+    v2 = *(uint64_u *)&g_146df5b88;
     v4 = (uint64_t)(uint32_t)v2 * 0x5cdcfaa7 + (v2 >> 32);
     *(uint64_u *)&g_146df5b88 = v4;
     return f32_to_i32_trunc((float)v3 * 3.0517578e-5f * (float)(int32_t)((uint32_t)v4 & 0x7fff)) + v1;
@@ -820,7 +820,7 @@ uint64_t sub_143b98530(struct s_143b98530_0 *a1)
 
 void sub_143b98590(uint64_t a1, struct s_145b2a390_0 *a2)
 {
-    if (a2 != NULL) {
+    if (__builtin_expect(!!(a2 != NULL), 0)) {
         sub_145b2a390(a2); return;
     }
     return;

@@ -19,7 +19,7 @@ int8_t sub_141ba5130(struct class_1465b2338 *a1)
         v6 = v_fmuladd32x4(v_shuffle64x2(v5, v5, 1, 3), 0x4200000042000000, v4);
         if ((~(uint8_t)movemask32x4(v_fcmp_olt32x4(v6 & u128(0x7fffffff7fffffff, 0x7fffffff7fffffff), u128(0x7f8000007f800000, 0x7f8000007f800000))) & 7) == 0) {
             v7 = movemask32x4(v_fcmp_oeq32x4(v6, u128(0x4880000046a8c000, 0x4880000048800000)));
-            if ((~(uint8_t)v7 & 7) != 0) {
+            if (__builtin_expect(!!((~(uint8_t)v7 & 7) != 0), 1)) {
                 v8 = a1->f0x80_32;
                 return (~v_fcmp_olt32x4(v_shuffle32x4(v8, v8, 0, 0, 0, 0) & u128(0x7fffffff7fffffff, 0x7fffffff7fffffff), u128(0x7f8000007f800000, 0x7f8000007f800000)) & u128(0x8000000080000000, 0x8000000080000000)) == 0;
             }

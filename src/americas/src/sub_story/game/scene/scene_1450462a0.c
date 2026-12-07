@@ -15,18 +15,18 @@ void *sub_1450462a0(struct s_1450462a0_0 *a1, struct s_1450462a0_1 *a2)
     void *v18, *v19, *v23;
     uint128_t v20, v21, v22, v24;
 
-    if (a1->f0x0_64 == (uint64_t)a2) {
+    if (__builtin_expect(!!(a1->f0x0_64 == (uint64_t)a2), 0)) {
         a1->f0x0_64 = 0;
         v1 = NULL;
     } else {
         v2 = (struct s_1450462a0_33 *)a2->f0x20_64;
         v1 = (struct s_1450462a0_34 *)v2->f0x20_64;
         v3 = *(ptr_u *)((void *)v2 + ((uint64_t)(v2->f0x38_64 != (uint64_t)a2) << 3) + 48);
-        if (v1 == NULL) {
+        if (__builtin_expect(!!(v1 == NULL), 0)) {
             a1->f0x0_64 = (uint64_t)v3;
             v3->f0x20_64 = 0;
             v4 = (struct s_1450462a0_33 *)a1->f0x8_64;
-            if (v4 != NULL) {
+            if (__builtin_expect(!!(v4 != NULL), 0)) {
                 v5 = (struct s_1450462a0_35 *)a1->f0x20_64;
                 v6 = v5->f0x0_64 + (uint32_t)((int64_t)((uint64_t)v4 - v5->f0x8_64) / v5->f0x18_32);
                 *(uint8_t *)v6 = *(uint8_t *)v6 & 0xfe;
@@ -50,7 +50,7 @@ void *sub_1450462a0(struct s_1450462a0_0 *a1, struct s_1450462a0_1 *a2)
             *(ptr_u *)((void *)v1 + ((uint64_t)(v1->f0x38_64 == (uint64_t)v2) << 3) + 48) = v3;
             v3->f0x20_64 = (uint64_t)v1;
             v11 = (struct s_1450462a0_33 *)a1->f0x8_64;
-            if (v11 != NULL) {
+            if (__builtin_expect(!!(v11 != NULL), 0)) {
                 v12 = (struct s_1450462a0_35 *)a1->f0x20_64;
                 v13 = v12->f0x0_64 + (uint32_t)((int64_t)((uint64_t)v11 - v12->f0x8_64) / v12->f0x18_32);
                 *(uint8_t *)v13 = *(uint8_t *)v13 & 0xfe;

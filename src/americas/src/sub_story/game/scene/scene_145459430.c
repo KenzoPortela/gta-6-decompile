@@ -50,10 +50,10 @@ void sub_145459430(void)
     *(uint32_u *)&g_14957f19c = 0;
     v1 = *(uint32_u *)&g_14957f18c;
     if (v1 != 0) {
-        if (*(uint32_u *)&g_14957f198 < v1) {
+        if (__builtin_expect(!!(*(uint32_u *)&g_14957f198 < v1), 0)) {
             v2 = (void *)sub_144d9c140(4, ((uint64_t)v1 << 2) + ((uint64_t)v1 << 3));
             v3 = *(uint32_u *)&g_14957f19c;
-            if (v3 != 0) {
+            if (__builtin_expect(!!(v3 != 0), 0)) {
                 memcpy(v2, *(uint64_u *)&g_14957f1a0, ((uint64_t)v3 << 2) + ((uint64_t)v3 << 3));
             }
             v4 = *(uint64_u *)&g_14957f1a0;
@@ -84,8 +84,8 @@ void sub_145459430(void)
     }
     *(uint32_u *)&g_14957f19c = v1;
     sub_140a829a0();
-    if (*(uint8_t *)&g_14765b150 == 1) {
-        if (*(int32_u *)&g_14765b154 < 1) {
+    if (__builtin_expect(!!(*(uint8_t *)&g_14765b150 == 1), 0)) {
+        if (__builtin_expect(!!(*(int32_u *)&g_14765b154 < 1), 0)) {
             v10 = 0;
             v11 = 1;
         } else {

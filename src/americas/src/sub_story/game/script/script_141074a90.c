@@ -35,8 +35,8 @@ void sub_141074a90(struct s_141074a90_0 *a1, void *a2)
             do {
                 v16 = ctz32(v15);
                 if (*(uint64_u *)(v14 + (v16 << 4)) != v2) goto continue_141074ba3;
-                v17 = v1 << 4;
                 v18 = v16 | (v9 << 4);
+                v17 = v1 << 4;
                 if (v18 == v17) {
                     v19 = v17;
                 } else {
@@ -118,7 +118,7 @@ void sub_141074ca0(uint32_t a1)
         v9 = *(uint128_t *)v7;
         v10 = movemask8x16(v_select8x16(v9, v_neg8x16(v9), v9) & v_ne8x16(v9, 0));
         v11 = v10 == 0 ? 16 : ctz32(v10);
-        if (v2 != v3) {
+        if (__builtin_expect(!!(v2 != v3), 0)) {
             if (v11 == 0) break;
             v12 = v1 - 1;
             v13 = v8;

@@ -13,7 +13,7 @@ void sub_1404f3650(struct s_1404f3650_0 *a1, uint64_t a2)
 {
     uint64_t v1;
 
-    if (a1->f0x8_16 != 0) {
+    if (__builtin_expect(!!(a1->f0x8_16 != 0), 0)) {
         v1 = 0;
         for (;;) {
             sub_143908860(*(uint64_u *)(a1->f0x0_64 + (v1 << 3)), a2);

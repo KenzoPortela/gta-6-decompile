@@ -17,7 +17,7 @@ void sub_145eb77c0(void)
         return;
     }
     v2 = *(ptr_u *)&g_147665d20;
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 0)) {
         v2->f0x10_64 = (uint64_t)&g_147453e90;
         *(ptr_u *)&g_147665d20 = (void *)&g_147453e90;
         *(ptr_u *)&g_147453ea8 = v2;

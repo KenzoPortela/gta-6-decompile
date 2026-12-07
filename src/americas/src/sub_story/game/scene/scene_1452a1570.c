@@ -8,7 +8,7 @@ uint128_t sub_1452a1570(uint128_t a1)
     uint128_t v2;
 
     v1 = as_f32((uint32_t)a1) + 3.1415927f;
-    if (v1 >= 0.0f) {
+    if (__builtin_expect(!!(v1 >= 0.0f), 0)) {
         if (3.1415927f >= as_f32((uint32_t)a1)) {
             if (as_f32((uint32_t)a1) > 1.5707964f) {
                 return insert128(0x40490fdb, as_u32(3.1415927f - as_f32((uint32_t)a1)), 0, 32);

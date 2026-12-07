@@ -19,17 +19,17 @@ void sub_141345a80(struct s_141345a80_0 *a1, struct s_141345a80_1 *a2, void *a3)
     uint32_t local_20;
     uint32_t local_1c;
 
-    if (a1->f0x2010_64 != 0 && a1->f0x2018_64 != 0) {
+    if (__builtin_expect(!!(a1->f0x2010_64 != 0 && a1->f0x2018_64 != 0), 0)) {
         return;
     }
-    if ((uint8_t)sub_1404e2ed0(a2->f0x40_32) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_1404e2ed0(a2->f0x40_32) != 0), 1)) {
         sub_141345b50(a1, (void *)a2 + 32, a3); return;
     }
     if ((uint8_t)sub_1404e2f30(a2->f0x38_64) != 0) {
         sub_141345b50(a1, (void *)a2 + 32, a3); return;
     }
     v1 = a2->f0x5c_32;
-    if (v1 - 1 >= 0xfffffffe) {
+    if (__builtin_expect(!!(v1 - 1 >= 0xfffffffe), 1)) {
         return;
     }
     v2 = sub_140b44d50(*(uint64_u *)&g_14a922bd8, v1);

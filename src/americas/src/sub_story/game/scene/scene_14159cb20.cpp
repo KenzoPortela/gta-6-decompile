@@ -37,7 +37,7 @@ uint64_t sub_14159cb50(struct s_14159cb50_0 *a1)
     v1 = a1->f0x0_32;
     v2 = (void *)a1->f0x8_64;
     v3 = v1 << 4;
-    if (v3 == 0) {
+    if (__builtin_expect(!!(v3 == 0), 0)) {
         v4 = 0;
     } else {
         v4 = 0;
@@ -163,7 +163,7 @@ uint64_t sub_14159cd70(struct s_14159cd70_0 *a1)
     v1 = a1->f0x0_32;
     v2 = (void *)a1->f0x8_64;
     v3 = v1 << 4;
-    if (v3 == 0) {
+    if (__builtin_expect(!!(v3 == 0), 0)) {
         v4 = 0;
     } else {
         v4 = 0;
@@ -273,7 +273,7 @@ uint64_t sub_14159cf40(struct s_14159cf40_0 *a1)
     v1 = a1->f0x0_32;
     v2 = (void *)a1->f0x8_64;
     v3 = v1 << 4;
-    if (v3 == 0) {
+    if (__builtin_expect(!!(v3 == 0), 0)) {
         v4 = 0;
     } else {
         v4 = 0;

@@ -5,7 +5,7 @@
 
 uint64_t sub_141db16c0(uint32_t a1)
 {
-    uint16_t v1;
+    int16_t v1;
     void *v2, *v5, *v7, *v9;
     uint64_t v3, v4, v6;
     int64_t v8;

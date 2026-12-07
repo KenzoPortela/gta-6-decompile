@@ -42,8 +42,8 @@ uint64_t sub_145307830(struct s_145307830_0 *a1)
     bool v12;
     struct s_145307830_36 *v17;
     uint128_t v20;
-    int32_t v22, v38;
-    int64_t v23, v28;
+    uint32_t v22, v38;
+    uint64_t v23, v28;
     struct s_145307830_37 *v24;
     struct s_145307830_38 *v33;
     struct s_145307830_39 *v44;
@@ -59,7 +59,7 @@ uint64_t sub_145307830(struct s_145307830_0 *a1)
     uint8_t local_268[104];
 
     v1 = (void *)a1 + 48;
-    if (a1->f0x16_8 != 1) {
+    if (__builtin_expect(!!(a1->f0x16_8 != 1), 0)) {
         v2 = a1->f0x1b_8;
         if (a1->f0x17_8 != 1) {
             v3 = (struct s_1452578f0_1 *)&g_14a1e9da8;
@@ -98,8 +98,8 @@ uint64_t sub_145307830(struct s_145307830_0 *a1)
         }
     }
     v14 = (void *)a1 + 4912;
-    v15 = a1->f0x1340_32;
     local_278 = *(uint128_t *)v14;
+    v15 = a1->f0x1340_32;
     local_2a1 = (uint8_t)sub_145307d90(&local_278, v15);
     *(v256_u *)local_268 = v256(0, 0, 0, 0);
     *(uint128_t *)&local_268[32] = *(uint128_t *)a1;
@@ -108,20 +108,20 @@ uint64_t sub_145307830(struct s_145307830_0 *a1)
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();
     }
-    v16 = *(uint64_u *)&g_14ab76e54;
     *(uint64_u *)&local_268[88] = 0x20000006d;
+    v16 = *(uint64_u *)&g_14ab76e54;
     *(uint128_t *)&local_268[64] = 0;
     *(uint64_u *)&local_268[80] = 0;
     *(uint32_u *)&local_268[60] = 0x800000;
     *(uint64_u *)&local_268[96] = v16;
     v17 = (struct s_145307830_36 *)sub_1452afc90(local_268);
-    if (v17 != NULL) {
+    if (__builtin_expect(!!(v17 != NULL), 0)) {
         v17 = (struct s_145307830_36 *)sub_144f93d60(v17->f0x24_32, v17->f0x28_64, 23);
         local_290 = v17 == NULL ? (uint64_t)v17 : (uint64_t)v17 + 8;
     } else {
         local_290 = 0;
     }
-    if (a1->f0x1f_8 != 1) {
+    if (__builtin_expect(!!(a1->f0x1f_8 != 1), 0)) {
         *(uint32_u *)local_294 = 0;
         *(uint32_u *)local_298 = 0;
     } else {
@@ -151,10 +151,10 @@ uint64_t sub_145307830(struct s_145307830_0 *a1)
             v31 = v30 + (v28 << 3);
             v32 = *(uint32_u *)v31;
             v33 = (struct s_145307830_38 *)sub_144e929d0(v32);
-            if (v8 != NULL) {
+            if (__builtin_expect(!!(v8 != NULL), 1)) {
                 if ((uint8_t)sub_140576e90((uint8_t)v33->f0x404_32, (uint16_t)v33->f0x418_32, v8->f0xc_32, v8->f0x2b_8) == 0) goto L_b27;
             }
-            if (*(uint8_t *)local_298 == 0 || v33->f0x1dc_32 - 7 > 1) {
+            if (__builtin_expect(!!(*(uint8_t *)local_298 == 0 || v33->f0x1dc_32 - 7 > 1), 0)) {
                 if (*(uint8_t *)local_294 != 0) {
                     if (v33->f0x48_f32 - v33->f0x38_f32 > 6.0f) goto L_b27;
                 }
@@ -162,10 +162,10 @@ uint64_t sub_145307830(struct s_145307830_0 *a1)
                     v34 = v33->f0x404_32;
                     if (((((uint8_t)v34 & 8) == 0) | (a1->f0x1310_32 == 0)) != 1 || (v34 & 2) != 0) goto L_b27;
                 }
-                if (local_2a1 != 0) {
+                if (__builtin_expect(!!(local_2a1 != 0), 1)) {
                     v35 = v33->f0x60_64;
                     if (v35 != 0) {
-                        if (v24->f0x20_8 == 0) {
+                        if (__builtin_expect(!!(v24->f0x20_8 == 0), 1)) {
                             v36 = v24->f0x14_32;
                         } else {
                             v37 = v24->f0x14_32;
@@ -228,7 +228,7 @@ uint64_t sub_145307830(struct s_145307830_0 *a1)
             }
         L_b27:
             v56 = local_2a0;
-            if (v56 != v29) {
+            if (__builtin_expect(!!(v56 != v29), 1)) {
                 *(uint64_u *)v31 = *(uint64_u *)(v30 + ((uint64_t)(v56 - 1) << 3));
                 v56 = a1->f0x34_32;
             }
@@ -250,7 +250,7 @@ uint64_t sub_145307830(struct s_145307830_0 *a1)
         return v23;
     }
     v23 = sub_140577040();
-    if ((uint8_t)v23 != 0) {
+    if (__builtin_expect(!!((uint8_t)v23 != 0), 1)) {
         a1->f0x2c_8 = 1;
         return v23;
     }

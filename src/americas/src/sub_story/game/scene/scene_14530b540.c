@@ -34,8 +34,8 @@ void sub_14530b540(struct s_14530b540_0 *a1, uint32_t a2, uint32_t a3, uint8_t a
     *(uint64_u *)local_158 = 0;
     sub_14520bce0(local_108);
     sub_144ec37c0(&local_118);
-    v1 = local_118;
     *(ptr_u *)&local_158[8] = (void *)a1 + 32;
+    v1 = local_118;
     v2 = 0;
     v3 = (uint64_t)local_158;
     v4 = (uint64_t)&local_158[3];
@@ -43,7 +43,7 @@ void sub_14530b540(struct s_14530b540_0 *a1, uint32_t a2, uint32_t a3, uint8_t a
     for (;;) {
         v6 = v2 * 6480;
         v7 = sub_14530b940(*(uint8_t *)(g_149e6a385 + v6), a3);
-        if (((uint8_t)v7 & local_159) != 1) {
+        if (__builtin_expect(!!(((uint8_t)v7 & local_159) != 1), 0)) {
             v8 = 0.0f;
         } else {
             v9 = *(uint128_t *)*(uint64_u *)&local_158[8];
@@ -92,7 +92,7 @@ void sub_14530b540(struct s_14530b540_0 *a1, uint32_t a2, uint32_t a3, uint8_t a
                                 }
                             }
                         }
-                        if ((uint8_t)sub_14530b950(a1->f0x80_64) != 0) {
+                        if (__builtin_expect(!!((uint8_t)sub_14530b950(a1->f0x80_64) != 0), 1)) {
                             if (*(float_u *)(g_149e504f0 + v16) >= as_f32((uint32_t)((uint128_t)a1->f0x48_32 & u128(0x7fffffff7fffffff, 0x7fffffff7fffffff)))) {
                                 *(uint16_u *)(v3 + 2) = 257;
                             }
@@ -106,14 +106,14 @@ void sub_14530b540(struct s_14530b540_0 *a1, uint32_t a2, uint32_t a3, uint8_t a
         v29 = 128;
         do {
             v30 = v28->f0x20_32;
-            if (v30 != a2) {
+            if (__builtin_expect(!!(v30 != a2), 0)) {
                 if (v30 != -1) goto continue_14530b755;
             } else if (v28->f0x1c_32 != a3) goto continue_14530b755;
             v31 = *(uint8_t *)v4;
             v28->f0x1c_32 = a3;
             v28->f0x20_32 = a2;
             v28->f0x24_8 = v31;
-            if (v31 == 1) {
+            if (__builtin_expect(!!(v31 == 1), 0)) {
                 v32 = *(ptr_u *)&local_158[8];
                 v28->f0x18_f32 = v8;
                 local_128 = *(uint128_t *)v32;
@@ -154,7 +154,7 @@ uint64_t sub_14530b950(uint16_t a1)
 
 uint64_t sub_14530b970(struct s_14530b970_0 *a1)
 {
-    uint8_t v1;
+    int8_t v1;
     uint64_t v2;
 
     if (a1 != NULL) {

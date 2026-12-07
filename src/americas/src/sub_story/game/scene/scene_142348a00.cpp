@@ -40,7 +40,7 @@ void class_1461bd480::vf16(void *a2)
 {
     struct class_1461bd480 *self = this;
     struct class_146528770 *v1;
-    uint32_t v2;
+    int32_t v2;
     struct s_141b464a0_0 *v3;
     uint8_t local_48[16];
 

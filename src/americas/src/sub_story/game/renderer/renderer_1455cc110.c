@@ -4,7 +4,7 @@
 
 void sub_1455cc110(uint32_t a1, uint8_t a2, void *a3)
 {
-    if (a2 != 0 || *(uint32_u *)a3 < a1) {
+    if (__builtin_expect(!!(a2 != 0 || *(uint32_u *)a3 < a1), 0)) {
         *(uint32_u *)a3 = a1;
         return;
     }

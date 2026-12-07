@@ -6,7 +6,7 @@
 
 void sub_14208add0(uint64_t a1, struct s_14208add0_1 *a2)
 {
-    if ((*(uint8_t *)((a1 & 0xfffffffffffffff0) + 238) & 8) == 0) {
+    if (__builtin_expect(!!((*(uint8_t *)((a1 & 0xfffffffffffffff0) + 238) & 8) == 0), 1)) {
         sub_144dd13d0(a1); return;
     }
     if (a2 == NULL) {

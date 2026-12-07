@@ -19,7 +19,7 @@ void sub_14537b380(struct s_14537b380_0 *a1, uint64_t a2)
     uint64_t v1, v2;
 
     v1 = *(uint64_u *)(a1->f0x0_64 + 96);
-    if (v1 != (uint64_t)class_1466e2290__vf12) {
+    if (__builtin_expect(!!(v1 != (uint64_t)class_1466e2290__vf12), 0)) {
         v2 = ((fn_t)v1)(a1);
     } else {
         v2 = a1->f0x30_64 + a1->f0x28_64 - a1->f0x38_64;

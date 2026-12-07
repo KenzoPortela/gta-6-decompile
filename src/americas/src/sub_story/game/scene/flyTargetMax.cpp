@@ -216,7 +216,7 @@ void class_14619cf10::sub_1422cd340(struct s_14052fd40_0 *a2)
         sub_1422cd430(a2, ((uint64_t)("flyTargetMin")), ((char *)((void *)this)) + 400, v2);
         sub_1422cd430(a2, ((uint64_t)("flyTargetMax")), ((char *)((void *)this)) + 404, v3);
     }
-    if ((v4 & 2) != 0) {
+    if (__builtin_expect(!!((v4 & 2) != 0), 0)) {
         sub_1422cd430(a2, ((uint64_t)("flyZoneInner")), ((char *)((void *)this)) + 392, v1->f0x45c_32); return;
     }
     return;
@@ -278,7 +278,7 @@ void class_14619cf10::sub_1422cd490(struct s_1400016d0_33 *a2, uint128_t a3)
                     goto L_b14;
                 }
             }
-            if (this->f0x1a0_8 != 1) {
+            if (__builtin_expect(!!(this->f0x1a0_8 != 1), 0)) {
                 v14 = (struct s_1422cd490_34 *)sub_140575280(v3);
                 if (v14 == NULL) {
                     v13 = 0;

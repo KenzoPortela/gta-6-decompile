@@ -14,7 +14,7 @@ void sub_145ed04b0(void *a1, uint32_t a2)
 
     *(uint32_u *)a1 = a2;
     v1 = a2 & 0xffff;
-    if (v1 == 0xffff || v1 > 4799) {
+    if (__builtin_expect(!!(v1 == 0xffff || v1 > 4799), 0)) {
         v2 = 0;
         *(uint128_t *)(a1 + 16) = v2;
         return;
@@ -29,7 +29,7 @@ void sub_145ed04b0(void *a1, uint32_t a2)
     v5 = a2 >> 16;
     v6 = v4 != 0;
     v7 = v3->f0x48_16 != 0;
-    if (v5 >= v4 || (v6 | v7) == 0) {
+    if (__builtin_expect(!!(v5 >= v4 || (v6 | v7) == 0), 0)) {
         v2 = 0;
     } else {
         v8 = (void *)v3->f0x0_64;

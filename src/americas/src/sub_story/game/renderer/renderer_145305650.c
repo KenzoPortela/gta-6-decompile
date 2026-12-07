@@ -9,10 +9,10 @@ uint128_t sub_145305650(float a1, uint128_t a2, uint128_t a3, uint128_t a4)
     uint128_t v5, v8, v9;
 
     if (!(0.0f > a1)) {
-        if (as_f32((uint32_t)a3) >= as_f32((uint32_t)a2)) {
+        if (__builtin_expect(!!(as_f32((uint32_t)a3) >= as_f32((uint32_t)a2)), 1)) {
             v1 = as_f32((uint32_t)a3) - as_f32((uint32_t)a2);
             v2 = as_f32((uint32_t)a2) > as_f32((uint32_t)a4);
-            if (!v2 && !(as_f32((uint32_t)a4) > as_f32((uint32_t)a3)) && v1 != 0.0f) {
+            if (__builtin_expect(!!(!v2 && !(as_f32((uint32_t)a4) > as_f32((uint32_t)a3)) && v1 != 0.0f), 0)) {
                 return insert128(a4, as_u32((as_f32((uint32_t)a4) - as_f32((uint32_t)a2)) / v1), 0, 32);
             }
             if (v2) {

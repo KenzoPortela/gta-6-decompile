@@ -15,11 +15,11 @@ int8_t sub_145070130(uint8_t a1, uint32_t a2)
     struct s_145070130_32 *v1;
     uint8_t v2;
 
-    if (a1 != 3) {
+    if (__builtin_expect(!!(a1 != 3), 1)) {
         return 1;
     }
     v1 = (struct s_145070130_32 *)sub_144e59150(a2);
-    if (v1 == NULL || v1->f0x80_64 == 0) {
+    if (__builtin_expect(!!(v1 == NULL || v1->f0x80_64 == 0), 0)) {
         v2 = 1;
     } else {
         v2 = 3;

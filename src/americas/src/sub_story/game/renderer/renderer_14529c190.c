@@ -20,7 +20,7 @@ int8_t sub_14529c190(struct s_14529c190_0 *a1, struct s_14529c190_1 *a2)
     int32_t v14, v16;
     bool v15;
 
-    if (a1->f0x80_16 == 0) {
+    if (__builtin_expect(!!(a1->f0x80_16 == 0), 1)) {
         v1 = 0;
     } else {
         v2 = (void *)a1 + 112;
@@ -39,7 +39,7 @@ int8_t sub_14529c190(struct s_14529c190_0 *a1, struct s_14529c190_1 *a2)
                 if (v10 == 0) goto continue_b9;
                 v11 = a2->f0x0_64;
                 v12 = a2->f0x8_64;
-                if (v11 == 0) {
+                if (__builtin_expect(!!(v11 == 0), 0)) {
                     v13 = ((fn_t)v12)(v10);
                 } else {
                     v13 = ((fn_t)v12)(v11, v10);

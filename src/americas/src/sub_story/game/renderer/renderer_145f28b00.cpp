@@ -5,7 +5,7 @@
 
 int32_t class_1466652d0::vf35()
 {
-    if ((this->f0x1b8_8 & 1) != 0) {
+    if (__builtin_expect(!!((this->f0x1b8_8 & 1) != 0), 0)) {
         if ((this->f0x1be_8 & 2) == 0) {
             return 0;
         }

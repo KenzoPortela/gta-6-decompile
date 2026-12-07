@@ -48,8 +48,8 @@ void class_14670d780::vf10(struct s_140007de0_32 *a2, void *a3)
                 sub_140198500(v5->f0x20_64, local_60);
                 sub_140073530(((struct class_14670d520 *)(local_30)), *(uint32_u *)local_60, *(uint32_u *)&local_60[4]);
                 ((struct class_14670d520 *)((struct class_14670d520 *)local_60))->ctor(a2->f0x60_32, 0);
-                v6 = *(uint64_u *)&local_30[8];
                 *(ptr_u *)local_40 = (void *)&g_14670d520;
+                v6 = *(uint64_u *)&local_30[8];
                 *(ptr_u *)local_50 = (void *)&g_14670d520;
                 *(uint64_u *)&local_40[8] = v6;
                 *(uint64_u *)&local_50[8] = *(uint64_u *)&local_60[8];

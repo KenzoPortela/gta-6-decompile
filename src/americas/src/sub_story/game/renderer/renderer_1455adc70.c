@@ -37,7 +37,7 @@ int32_t sub_1455adc70(struct s_1455adc70_0 *a1, struct s_1455adc70_1 *a2)
             }
         }
         v11 = v2 & 0xf;
-        if (v11 - 1 < 2) {
+        if (__builtin_expect(!!(v11 - 1 < 2), 1)) {
             v1 = 0xfffff501;
         } else {
             v12 = (struct s_1455adc70_33 *)a1->f0x70_64;

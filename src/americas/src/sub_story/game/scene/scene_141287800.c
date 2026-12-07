@@ -11,13 +11,13 @@ int32_t sub_141287810(struct s_141287810_0 *a1, uint32_t a2)
 {
     uint32_t v1;
 
-    if (a2 != 0x3ae81bdf) {
+    if (__builtin_expect(!!(!(a2 != 0x3ae81bdf)), 1)) {
+        v1 = 1;
+    } else {
         if (a2 != 0x2d1c4d8d) {
             return 1;
         }
         v1 = 0;
-    } else {
-        v1 = 1;
     }
     a1->f0x700_32 = v1;
     return v1;

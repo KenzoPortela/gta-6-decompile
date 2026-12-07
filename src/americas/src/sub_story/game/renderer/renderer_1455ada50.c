@@ -10,7 +10,7 @@ int8_t sub_1455ada50(struct s_1455ada50_0 *a1, void *a2)
     bool v8;
     uint64_t v10;
 
-    if (a1->f0x4_32 == a1->f0x8_32) {
+    if (__builtin_expect(!!(a1->f0x4_32 == a1->f0x8_32), 0)) {
         v1 = 0;
     } else {
         do {

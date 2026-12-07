@@ -19,7 +19,7 @@ void sub_145206190(struct s_145206190_0 *a1)
     }
     local_8 = (uint64_t)a1;
     v2 = *(uint64_u *)(g_146510018 + ((uint64_t)v1 << 3));
-    if (v2 != (uint64_t)sub_1452061f0) {
+    if (__builtin_expect(!!(v2 != (uint64_t)sub_1452061f0), 0)) {
         if (v2 != (uint64_t)sub_14034c6c0) {
             ((fn_t)v2)(&local_8, g_146510018);
         } else {

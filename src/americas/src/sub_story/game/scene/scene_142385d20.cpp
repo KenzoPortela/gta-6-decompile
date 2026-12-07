@@ -142,7 +142,7 @@ struct s_1459f4c80_0 *sub_142386000(void)
     struct s_1459f4c80_0 *v1;
 
     v1 = (struct s_1459f4c80_0 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(160, 8);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_1459f4c80(v1);
     }
     return v1;
@@ -150,7 +150,7 @@ struct s_1459f4c80_0 *sub_142386000(void)
 
 void sub_142386030(uint64_t a1, struct s_1459f4c80_0 *a2)
 {
-    if (a2 != NULL) {
+    if (__builtin_expect(!!(a2 != NULL), 0)) {
         sub_1459f4c80(a2); return;
     }
     return;
@@ -167,7 +167,7 @@ void sub_142386050(struct s_142386050_0 *a1)
 
     sub_142386080(((struct s_14002dec0_36 *)(a1)));
     v1 = (struct s_1458fb770_0 *)a1->f0x98_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_1458fb770(v1, ((struct s_1419c5fc0_1 *)(((char *)((void *)a1)) + 120))); return;
     }
     return;
@@ -242,7 +242,7 @@ struct s_1459f4c80_0 *sub_1423861f0(void)
     struct s_1459f4c80_0 *v1;
 
     v1 = (struct s_1459f4c80_0 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(480, 8);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_1459f4c80(v1);
         sub_1459f4c80(((struct s_1459f4c80_0 *)(((char *)((void *)v1)) + 160)));
         sub_1459f4c80(((struct s_1459f4c80_0 *)(((char *)((void *)v1)) + 320)));
@@ -252,7 +252,7 @@ struct s_1459f4c80_0 *sub_1423861f0(void)
 
 void sub_142386240(uint64_t a1, struct s_1459f4c80_0 *a2)
 {
-    if (a2 != NULL) {
+    if (__builtin_expect(!!(a2 != NULL), 0)) {
         sub_1459f4c80(a2);
         sub_1459f4c80(((struct s_1459f4c80_0 *)(((char *)((void *)a2)) + 160)));
         sub_1459f4c80(((struct s_1459f4c80_0 *)(((char *)((void *)a2)) + 320))); return;
@@ -434,16 +434,16 @@ struct s_1401ebae0_34 *class_1461cc710::dtor()
     uint64_t local_20;
 
     this->vt = ((struct class_1461cc710_vtbl *)((void *)&g_1461cc710));
-    this->f0x8_64 = (uint64_t)&g_1461cc750;
     this->f0x60_64 = (uint64_t)&g_1461cc780;
+    this->f0x8_64 = (uint64_t)&g_1461cc750;
     v1 = this->f0x78_16;
     if (v1 != 0) {
         v2 = (-(uint32_t)v1 | 0xffff0000) + this->f0x6c_32;
         this->f0x6c_32 = v2;
         this->f0x78_16 = 0;
         if (v2 != 0) {
-            v3 = (void *)this->f0x70_64;
             v4 = (uint64_t)v2 << 3;
+            v3 = (void *)this->f0x70_64;
             v5 = 0;
             do {
                 v6 = ((struct s_142382cf0_36 *)(*(ptr_u *)(((char *)(v3)) + v5)));

@@ -14,9 +14,9 @@ void sub_145ece5b0(struct s_145ece5b0_0 *a1)
     struct s_145ece5b0_33 *v5;
 
     v1 = *(ptr_u *)&g_149e40ca0;
-    if ((void *)v1 != a1) {
+    if (__builtin_expect(!!((void *)v1 != a1), 0)) {
         v2 = *(ptr_u *)&g_149e40ca8;
-        if ((void *)v2 != a1) {
+        if (__builtin_expect(!!((void *)v2 != a1), 0)) {
             v3 = (struct s_145ece5b0_36 *)a1->f0x20_64;
             *(ptr_u *)(a1->f0x28_64 + 32) = v3;
             v3->f0x28_64 = a1->f0x28_64;

@@ -10,7 +10,7 @@ void sub_1451cf610(struct s_1451cf610_0 *a1, struct s_1451cf610_1 *a2, uint64_t 
     struct s_1451cf610_32 *v1;
     uint64_t v2;
 
-    if (a2->f0x9c_8 != 1) {
+    if (__builtin_expect(!!(a2->f0x9c_8 != 1), 0)) {
         v1 = (struct s_1451cf610_32 *)a2->f0x40_64;
         if (v1 == NULL) {
             v2 = 0;

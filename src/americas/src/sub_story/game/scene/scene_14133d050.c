@@ -16,7 +16,7 @@ int32_t sub_14133d050(struct s_14133d0e3_0 *a1, uint64_t a2, uint64_t a3, void *
     if ((int32_t)v1 < 1) {
         return v1;
     }
-    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
         sub_1455db994();
         v2 = (void *)*(uint64_t __seg_gs *)0x58;
         v3 = *(ptr_u *)(v2 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3));

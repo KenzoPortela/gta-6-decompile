@@ -25,7 +25,7 @@ void sub_145acc6c0(void)
 
 void sub_145acc730(void)
 {
-    int8_t v1;
+    uint8_t v1;
     bool v2;
     void *v3, *v4;
     struct s_1409519a0_0 *v5;
@@ -38,7 +38,7 @@ void sub_145acc730(void)
     *(uint8_t *)&g_14ab44098 = *(uint8_t *)&g_14ab44098 & 0xf8;
     v1 = *(uint8_t *)&g_14ab44087;
     v2 = v1 < 0;
-    if (v2 || *(uint16_u *)&g_14ab44082 != 0) {
+    if (__builtin_expect(!!(v2 || *(uint16_u *)&g_14ab44082 != 0), 0)) {
         if (v2) {
             *(uint8_t *)&g_14ab44087 = 128;
             v3 = (void *)&g_14ab44078;
@@ -54,7 +54,7 @@ void sub_145acc730(void)
     }
     sub_145acc810();
     v5 = (struct s_1409519a0_0 *)sub_144da31b0(&g_14ab44038);
-    if (v5 != NULL) {
+    if (__builtin_expect(!!(v5 != NULL), 0)) {
         sub_1409519a0(v5, 1, 0x7585d45d);
     }
     *(uint32_u *)&g_14ab44018 = 0;

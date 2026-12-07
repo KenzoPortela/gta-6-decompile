@@ -31,7 +31,7 @@ uint64_t class_1465cfd80::vf6()
     uint32_t local_24;
 
     v1 = (struct s_1442b2b00_35 *)this->vt->vf11(this, rdx);
-    if ((uint8_t)(uint64_t)v1 != 0) {
+    if (__builtin_expect(!!((uint8_t)(uint64_t)v1 != 0), 0)) {
         return (uint64_t)v1;
     }
     v2 = (struct s_1442b2b00_32 *)this->f0x30_64;
@@ -60,7 +60,7 @@ uint64_t class_1465cfd80::vf6()
         }
     }
     v1 = (struct s_1442b2b00_35 *)sub_140de5e80(((struct s_140214df0_32 *)(this->f0x10_64)), this->f0x38_32);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 1)) {
         sub_141657c90(((struct s_141657c90_0 *)(v1)), ((struct class_14647ba30 *)(this)));
         v9 = this->vt->vf12(this);
         if ((uint8_t)v9 == 0) {

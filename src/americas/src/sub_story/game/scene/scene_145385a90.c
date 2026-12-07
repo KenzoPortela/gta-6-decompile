@@ -15,7 +15,7 @@ void sub_145385a90(struct s_145385a90_0 *a1, struct s_145385b80_1 *a2, uint64_t 
     bool v7;
 
     v1 = a3 - (uint64_t)a2;
-    if (v1 < 64) {
+    if (__builtin_expect(!!(v1 < 64), 0)) {
         sub_145385b80(a1->f0x0_64, a2, a3, 0); return;
     }
     v2 = *(ptr_u *)&g_1498c41d8;

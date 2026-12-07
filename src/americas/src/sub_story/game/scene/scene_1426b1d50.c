@@ -12,7 +12,7 @@ void sub_1426b1d50(struct s_1426b1d50_0 *a1)
     struct s_1426b1d50_32 *v9;
 
     v1 = a1->f0x4_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return;
     }
     v2 = *(uint32_u *)&g_14abbef40;
@@ -31,7 +31,7 @@ void sub_1426b1d50(struct s_1426b1d50_0 *a1)
             }
         }
         v12 = v5 - 1;
-        if (v6 != v5) {
+        if (__builtin_expect(!!(v6 != v5), 0)) {
             *(v256_u *)(v4 - 16) = *(v256_u *)(v3 + ((uint64_t)v12 << 5));
         }
         a1->f0x4_32 = v12;

@@ -7,7 +7,7 @@
 
 void class_1466a2700::sub_145f31df0(struct class_14669b8f0 *a2)
 {
-    uint32_t v1;
+    int32_t v1;
     uint16_t v2;
     void *v3, *v4;
 

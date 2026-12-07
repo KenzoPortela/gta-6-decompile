@@ -81,7 +81,7 @@ void sub_1441ade10(struct s_1441ade10_0 *a1, uint16_t a2, uint32_t a3, void *a4,
     uint8_t local_200[258];
     uint8_t local_f8[128];
 
-    if (a1->f0x390_8 != 0) {
+    if (__builtin_expect(!!(a1->f0x390_8 != 0), 0)) {
         return;
     }
     v1 = a7;
@@ -339,8 +339,8 @@ uint64_t sub_1441ae330(struct s_1441ae330_0 *a1, uint32_t a2, void *a3, uint32_t
     *(uint128_u *)&local_a1[74] = 0;
     if (v13 == 0) {
         v18 = *(uint64_u *)&local_219[81];
-        *(uint64_u *)&local_109[65] = *(uint64_u *)&local_219[65];
         *(uint64_u *)&local_109[73] = 0;
+        *(uint64_u *)&local_109[65] = *(uint64_u *)&local_219[65];
         *(uint64_u *)&local_109[81] = v18;
         v19 = (uint64_t)local_b0;
     } else {
@@ -358,7 +358,7 @@ uint64_t sub_1441ae330(struct s_1441ae330_0 *a1, uint32_t a2, void *a3, uint32_t
         }
     }
     v22 = *(uint64_u *)&local_1b1[73];
-    if (v22 != 0) {
+    if (__builtin_expect(!!(v22 != 0), 0)) {
         ((fn_t)v22)((v19 + 15) & 0xfffffffffffffff0, v12);
     }
     v23 = *(uint64_u *)&local_1b1[81];
@@ -389,7 +389,7 @@ uint64_t sub_1441ae330(struct s_1441ae330_0 *a1, uint32_t a2, void *a3, uint32_t
         ((fn_t)v31)(v12);
     }
     v3 = *(uint64_u *)&local_219[81];
-    if (v3 == 0) {
+    if (__builtin_expect(!!(v3 == 0), 0)) {
         return v3;
     }
     v3 = ((fn_t)v3)(v6);
@@ -449,7 +449,7 @@ void sub_1441ae670(struct s_1441ae670_0 *a1, struct s_1441ae670_1 *a2, uint32_t 
         if (v11 != NULL && *(uint32_u *)v11 != 0) goto continue_b21;
         sub_140e28f40(((struct s_140369600_34 *)(v10)), &local_80, 0, 0);
         v12 = local_80;
-        if (v12 != 0) {
+        if (__builtin_expect(!!(v12 != 0), 1)) {
             *(uint64_u *)local_78 = 0;
             *(uint16_u *)&local_78[8] = 1;
             if ((uint8_t)sub_140c528f0(((struct s_140324ed0_0 *)(local_78)), v12, 25, 1) != 0) {
@@ -492,7 +492,7 @@ int8_t sub_1441ae8c0(uint32_t a1)
 void sub_1441ae8e0(struct s_1441ae8e0_0 *a1, uint64_t a2)
 {
     struct s_1441ae9d0_0 *v1;
-    uint8_t v2, v7;
+    int8_t v2, v7;
     uint32_t v3, v4, v5, v6, v8, v9, v12, v13;
     struct s_140522a80_2 *v10;
     struct s_1441ae8e0_32 *v11;

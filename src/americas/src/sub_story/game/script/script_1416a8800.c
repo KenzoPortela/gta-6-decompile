@@ -34,19 +34,19 @@ void sub_1416a8800(struct s_1416a8800_0 *a1)
             sub_144d9c130(v3);
         }
     }
-    if (a1->f0x42_16 != 0) {
+    if (__builtin_expect(!!(a1->f0x42_16 != 0), 0)) {
         v8 = a1->f0x38_64;
         if (v8 != 0) {
             sub_144d9c130(v8);
         }
     }
-    if (a1->f0x32_16 != 0) {
+    if (__builtin_expect(!!(a1->f0x32_16 != 0), 0)) {
         v9 = a1->f0x28_64;
         if (v9 != 0) {
             sub_144d9c130(v9);
         }
     }
-    if (a1->f0x22_16 != 0) {
+    if (__builtin_expect(!!(a1->f0x22_16 != 0), 0)) {
         v10 = a1->f0x18_64;
         if (v10 != 0) {
             sub_144d9c130(v10);

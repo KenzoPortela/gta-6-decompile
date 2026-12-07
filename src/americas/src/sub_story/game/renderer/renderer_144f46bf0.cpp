@@ -12,7 +12,7 @@ void sub_144f46bf0(struct s_144f46bf0_0 *a1)
 {
     void *v1;
 
-    if ((a1->f0xe5_8 & 3) != 0) {
+    if (__builtin_expect(!!((a1->f0xe5_8 & 3) != 0), 0)) {
         a1->f0x68_64 = 0;
         a1->f0xc8_64 = 0;
     }
@@ -51,7 +51,7 @@ void sub_144f46cb0(struct s_144f46cb0_0 *a1)
 {
     uint8_t v1;
 
-    if (a1 != NULL) {
+    if (__builtin_expect(!!(a1 != NULL), 0)) {
         v1 = a1->f0xe5_8;
         sub_144f46bf0(((struct s_144f46bf0_0 *)(a1)));
         if ((v1 & 1) == 0) {

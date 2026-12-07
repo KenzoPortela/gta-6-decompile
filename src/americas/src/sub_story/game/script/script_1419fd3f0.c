@@ -15,7 +15,7 @@ void sub_1419fd3f0(uint64_t a1, struct s_1419fd3f0_1 *a2, struct s_1419fd3f0_2 *
     struct s_1419fd3f0_32 *v1;
 
     v1 = (struct s_1419fd3f0_32 *)a6;
-    if (a2->f0xb8_8 != 0) {
+    if (__builtin_expect(!!(a2->f0xb8_8 != 0), 0)) {
         return;
     }
     sub_1419fd410(a3->f0x10_64, v1->f0x10_8); return;
@@ -28,10 +28,10 @@ uint64_t sub_1419fd410(struct s_1419fd410_0 *a1, uint8_t a2)
 
     v1 = (struct s_1419fd410_32 *)a1->f0x88_64;
     v2 = (struct s_1419fd410_33 *)v1->f0xe0_64;
-    if ((v2->f0x14e_8 & 8) >> 3 == a2) {
+    if (__builtin_expect(!!((v2->f0x14e_8 & 8) >> 3 == a2), 1)) {
         return sub_140eb5080(v1);
     }
-    if (a2 == 0) {
+    if (__builtin_expect(!!(a2 == 0), 0)) {
         sub_14571dd40(v2);
     } else {
         sub_140eb64b0(v2);

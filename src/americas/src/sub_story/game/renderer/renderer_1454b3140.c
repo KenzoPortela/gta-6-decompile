@@ -18,7 +18,7 @@ void sub_1454b3140(struct s_1454b3140_0 *a1, struct s_1454b3140_1 *a2)
     bool v13;
 
     v1 = a2->f0x4_32;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 1)) {
         v2 = (struct s_1454b3140_32 *)a1->f0x8_64;
         v3 = (void *)a2 + 16;
         v4 = v2->f0x14_64;

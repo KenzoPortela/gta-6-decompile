@@ -18,14 +18,14 @@ void sub_1455ae5a0(void *a1, uint64_t a2)
         v4 = a1 + ((uint64_t)((uint32_t)v1 >> 6) << 3);
         v5 = v4 + 256;
         v6 = *(uint64_u *)v5;
-        if ((v6 >> (v1 & 0x3f)) & 1) {
+        if (__builtin_expect(!!((v6 >> (v1 & 0x3f)) & 1), 0)) {
             v7 = v4 + 320;
             v8 = *(uint64_u *)v7;
             if ((v8 & v3) != 0) goto continue_1455ae60b;
             v9 = *(uint64_u *)v4;
             v10 = v4 + 128;
             v11 = *(uint64_u *)v10;
-            if ((v9 & v3) == 0) {
+            if (__builtin_expect(!!((v9 & v3) == 0), 0)) {
                 v12 = 256;
                 v13 = 0;
                 v14 = *(uint64_u *)(v4 + 192);

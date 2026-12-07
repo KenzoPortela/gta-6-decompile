@@ -10,7 +10,7 @@ void sub_143b703f0(struct class_14652c990 *a1)
     uint128_t local_28;
     uint8_t local_18[16];
 
-    if (a1->f0x30_8 == 0) {
+    if (__builtin_expect(!!(a1->f0x30_8 == 0), 0)) {
         sub_145309ff0(a1, 10); return;
     }
     if (a1->f0x154_8 <= 31) {

@@ -14,13 +14,13 @@ uint128_t class_1463cbeb0::vf38(float a2, uint128_t a3)
     float v6;
 
     v1 = (uint64_t)this->vt->vf15__purecall;
-    if (v1 != (uint64_t)class_1466dfd90__vf15) {
+    if (__builtin_expect(!!(v1 != (uint64_t)class_1466dfd90__vf15), 0)) {
         v2 = ((fn_t)v1)(this);
     } else {
         ((uint64_t (*)(FD_ANYARGS))class_1466dfd90__vf15)((struct class_1466dfd90 *)this,   &v2);
     }
     v3 = (uint64_t)this->vt->vf33__purecall;
-    if (v3 != (uint64_t)class_1466dfd90__vf33) {
+    if (__builtin_expect(!!(v3 != (uint64_t)class_1466dfd90__vf33), 0)) {
         v4 = ((fn_t)v3)(this, a3);
     } else {
         v4 = class_1466dfd90__vf33((struct class_1466dfd90 *)this, a3);

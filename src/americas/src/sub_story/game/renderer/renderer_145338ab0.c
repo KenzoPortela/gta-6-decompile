@@ -14,7 +14,7 @@ void sub_145338ac0(struct s_145338ac0_0 *a1, uint64_t a2)
     uint64_t v1, v2, v3;
     struct s_14060e870_0 *v4;
 
-    if ((uint16_t)a1->f0x14_32 == 0) {
+    if (__builtin_expect(!!((uint16_t)a1->f0x14_32 == 0), 1)) {
         return;
     }
     v1 = 8;

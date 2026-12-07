@@ -8,12 +8,12 @@
 void sub_142e06e50(struct s_142e06e50_0 *a1, struct s_142e06e50_1 *a2, void *a3, uint8_t a4)
 {
     struct s_142e06e50_32 *v1;
-    int32_t v2, v3;
+    uint32_t v2, v3;
     struct s_142e06e50_33 *v4;
     void *v5, *v11, *v12;
     uint64_t v6;
     int64_t v7;
-    uint32_t v8, v9, v10, v14, v16, v17;
+    int32_t v8, v9, v10, v14, v16, v17;
     uint8_t v13;
     struct s_142e06e50_34 *v15;
 
@@ -66,8 +66,8 @@ void sub_142e06e50(struct s_142e06e50_0 *a1, struct s_142e06e50_1 *a2, void *a3,
             }
         }
         if (v7 < 1) break;
-        v5 = v5 - 40;
         v7 = v7 - 1;
+        v5 = v5 - 40;
     } while (v2 > 1);
     return;
 }

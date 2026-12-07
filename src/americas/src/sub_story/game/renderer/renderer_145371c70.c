@@ -31,8 +31,8 @@ float sub_145371c70(void *a1, struct s_145371c70_1 *a2)
     uint8_t local_148[64];
     uint8_t local_c8[64];
 
-    *(uint128_t *)local_258 = 0;
     v1 = *(uint128_t *)a1;
+    *(uint128_t *)local_258 = 0;
     v2 = a1 + 32;
     local_298 = *(uint128_t *)v2;
     local_288 = v1;
@@ -76,7 +76,7 @@ float sub_145371c70(void *a1, struct s_145371c70_1 *a2)
                     local_2b8 = *(uint128_t *)((void *)a2 + 1424);
                     sub_1453721d0(&local_2b8, local_1c8, (uint32_t)v10, local_148, &local_2c0);
                     v11 = local_2c0;
-                    if (v11 < 3) {
+                    if (__builtin_expect(!!(v11 < 3), 0)) {
                         v12 = v10;
                         v6 = 0;
                         v5 = v12;
@@ -104,7 +104,7 @@ float sub_145371c70(void *a1, struct s_145371c70_1 *a2)
         local_268 = *(uint128_t *)((void *)a2 + 240);
         v15 = v_fround_rtz32x4(v_fadd32x4(v14, u128(0x3f0000003f000000, 0x3f0000003f000000)));
         v16 = sub_145241d60(a1, &local_268, &local_2bc);
-        if (v6 != 0) {
+        if (__builtin_expect(!!(v6 != 0), 1)) {
             if ((uint8_t)v16 != 0) {
                 v17 = as_f32(local_2bc);
                 if (!(v17 > a2->f0x6d0_f32)) goto L_b22;
@@ -137,7 +137,7 @@ float sub_145371c70(void *a1, struct s_145371c70_1 *a2)
                 }
             }
             v35 = *(uint128_t *)&local_258[16];
-            if (v25 == -1) {
+            if (__builtin_expect(!!(v25 == -1), 0)) {
                 v36 = v35;
                 v37 = 0.0f;
             } else {
@@ -224,7 +224,7 @@ void sub_1453721d0(struct s_1453721d0_0 *a1, void *a2, uint64_t a3, void *a4, ui
         v13 = v_fadd32x4(v_fadd32x4(v_shuffle32x4(v12, v12, 0, 2, 4, 6), v_shuffle32x4(v12, v12, 1, 3, 5, 7)), v_shuffle32x4(v10, v10, 0, 0, 0, 0));
         v14 = movemask32x4(v_fcmp_uge32x4(0, v13));
         v15 = v14 == 0;
-        if (v7 != v15) {
+        if (__builtin_expect(!!(v7 != v15), 0)) {
             v16 = *(uint32_u *)v1;
             v17 = v_fsub32x4(v13, v6);
             *(uint32_u *)v1 = v16 + 1;

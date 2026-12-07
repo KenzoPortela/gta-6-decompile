@@ -112,7 +112,7 @@ int32_t sub_1423ad030(struct s_1423ad030_0 *a1, struct s_1423ad030_1 *a2)
 
 void sub_1423ad070(struct s_1423ad070_0 *a1, void *a2)
 {
-    uint32_t v1;
+    int32_t v1;
     uint64_t v2;
     struct s_1423ad070_32 *v3;
 

@@ -70,8 +70,8 @@ struct s_14183b6d0_0 *sub_14183b6d0(struct s_14183b6d0_0 *a1, void *a2, void *a3
     a1->f0x18_32 = v2;
     a1->f0x20_64 = 0;
     a1->f0x28_32 = 0;
-    v3 = v1->f0x8_32;
     a1->f0x20_64 = v1->f0x0_64;
+    v3 = v1->f0x8_32;
     a1->f0x28_32 = v3;
     return a1;
 }
@@ -101,7 +101,7 @@ void sub_14183b710(struct s_14183b710_0 *a1, struct s_14183b710_1 *a2)
     v5 = VCALL(v3, 2)(v3);
     v6 = v4->f0x10_32;
     v7 = sub_14505db30(v6, v4->f0x18_64, (uint32_t)v5);
-    if ((uint8_t)sub_144da4370(((uint64_t)v6 & 0xffffffffffffff00) | *(uint8_t *)(*(uint64_u *)&g_14ab7ef10 + 566)) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_144da4370(((uint64_t)v6 & 0xffffffffffffff00) | *(uint8_t *)(*(uint64_u *)&g_14ab7ef10 + 566)) == 0), 0)) {
         v8 = (struct s_14183b710_36 *)sub_144df8430(v1);
     } else {
         v9 = v7 + 16;

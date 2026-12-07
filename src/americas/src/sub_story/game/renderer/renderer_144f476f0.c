@@ -13,9 +13,9 @@ int8_t sub_144f476f0(struct s_144f476f0_0 *a1, int32_t a2)
     bool v11, v13;
 
     v1 = *(uint32_u *)&g_14abbef40;
-    if (a2 == 0) {
-        v2 = (void *)a1->f0xc0_64;
+    if (__builtin_expect(!!(a2 == 0), 0)) {
         v3 = a1->f0xb8_32 << 4;
+        v2 = (void *)a1->f0xc0_64;
         if (v3 != 0) {
             v4 = 0;
             for (;;) {
@@ -39,7 +39,7 @@ int8_t sub_144f476f0(struct s_144f476f0_0 *a1, int32_t a2)
             for (;;) {
                 v11 = v1 <= *(uint32_u *)(v2 + v9 + 4);
                 v10 = v11;
-                if (v11) {
+                if (__builtin_expect(!!(v11), 1)) {
                     return v10;
                 }
                 if (v4 != v3) {

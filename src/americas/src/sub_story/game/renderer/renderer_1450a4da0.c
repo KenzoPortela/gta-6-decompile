@@ -18,8 +18,8 @@
 
 void sub_1450a4da0(struct s_1450a4da0_0 *a1, int32_t a2, struct s_1450a4da0_2 *a3, void *a4, uint64_t a5, uint64_t a6, uint32_t a7)
 {
-    uint64_t v1, v4, v7;
-    uint32_t v2, v8, v9;
+    int64_t v1, v4, v7;
+    int32_t v2, v8, v9;
     void *v3;
     struct s_1450a4f10_0 *v5;
     struct s_1450a4da0_32 *v6;
@@ -180,8 +180,8 @@ void sub_1450a5220(struct s_1401e9d80_0 *a1, void *a2, void *a3, void *a4, uint6
     v2 = (void *)a8;
     v3 = *(uint128_t *)a6;
     v4 = a9;
-    v5 = *(uint128_t *)a7;
     local_d8 = *(uint128_t *)a5;
+    v5 = *(uint128_t *)a7;
     local_c8 = v1;
     local_e8 = v5;
     sub_1401e9d80(a1, a3, &local_c8, &local_d8, &local_e8, &local_a8, &local_b8, v4);
@@ -230,7 +230,7 @@ void sub_1450a5440(struct s_1450a5440_0 *a1, void *a2, void *a3)
     v3 = v_select32x4((uint128_t)(uint32_t)-(int32_t)(v2 < 0.0f), u128(0x3f8000003f800000, 0x3f8000003f800000), ~insert128(0x3f800000, (uint32_t)-(int32_t)(1.0f < v2), 0, 32) & insert128(0x40733333, as_u32(3.8f - v1), 0, 32));
     v4 = f32_fma(as_f32((uint32_t)sub_144f51140((void *)a1 + 2784) & 0x7fffffff), 1.2499999f, -1.1249999f);
     v5 = as_f32((uint32_t)(~insert128(0x3f9fffff, (uint32_t)-(int32_t)(v4 < 0.0f), 0, 32) & insert128(0x3f800000, as_u32(f32_min_x86(1.0f, v4)), 0, 32)));
-    if (*(int32_u *)&g_14a01fe48 > *(int32_u *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 4)) {
+    if (__builtin_expect(!!(*(int32_u *)&g_14a01fe48 > *(int32_u *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 4)), 0)) {
         sub_1455db8cc(&g_14a01fe48);
         if (*(uint32_u *)&g_14a01fe48 == -1) {
             sub_140d993b0(&g_14a01fe50);
@@ -241,7 +241,7 @@ void sub_1450a5440(struct s_1450a5440_0 *a1, void *a2, void *a3)
     v6 = (struct s_1450a5440_34 *)a1->f0x1188_64;
     v7 = a1->f0x1198_64;
     if (!(as_f32((uint32_t)v3) > 1.0f)) {
-        if (!(0.0f > as_f32((uint32_t)v3)) && v6 != NULL) {
+        if (__builtin_expect(!!(!(0.0f > as_f32((uint32_t)v3)) && v6 != NULL), 0)) {
             if ((v7 & 8) != 0) {
                 return;
             }

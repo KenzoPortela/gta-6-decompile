@@ -26,7 +26,7 @@ int8_t sub_145430570(struct s_145430570_0 *a1, uint64_t a2)
     } else {
         v7 = v2 - 12;
         v6 = v7;
-        if ((uint8_t)v7 <= 252) {
+        if (__builtin_expect(!!((uint8_t)v7 <= 252), 0)) {
             if (v1 > 6 || !(((uint32_t)98 >> ((uint32_t)v1 & 0x1f)) & 1)) {
                 v8 = 3.4028235e38f;
                 v9 = VCALL(a1, 66)(a1, v5, v1, v6);
@@ -40,7 +40,7 @@ int8_t sub_145430570(struct s_145430570_0 *a1, uint64_t a2)
     if (v4 == 0) {
         return 0;
     }
-    if (v1 <= 6) {
+    if (__builtin_expect(!!(v1 <= 6), 1)) {
         if (((uint32_t)98 >> ((uint32_t)v1 & 0x1f)) & 1) {
             v5 = 98;
             v8 = *(float_u *)&g_14abbe10c;

@@ -22,7 +22,7 @@ void sub_1459af430(struct s_1459af430_0 *a1, struct s_1459af430_1 *a2)
     v2 = a1 == v1;
     if ((v2 ? (uint64_t)a1 : (uint64_t)v1) == (uint64_t)a1) {
         v3 = (struct s_1421c2490_0 *)a1->f0x18_64;
-        if (v3 != NULL) {
+        if (__builtin_expect(!!(v3 != NULL), 0)) {
             sub_1421c2490(v3, &local_18);
         }
         sub_1459af490(a1, a2); return;
@@ -37,7 +37,7 @@ void sub_1459af490(struct s_1459af490_0 *a1, struct s_1459af490_1 *a2)
     struct s_1459af490_34 *v4;
 
     v1 = (struct s_1459af490_32 *)a1->f0x0_64;
-    if ((void *)v1 != a2) {
+    if (__builtin_expect(!!((void *)v1 != a2), 0)) {
         v2 = (struct s_1459af490_33 *)a1->f0x8_64;
         if ((void *)v2 == a2) {
             a1->f0x8_64 = v2->f0x18_64;
@@ -56,7 +56,7 @@ void sub_1459af490(struct s_1459af490_0 *a1, struct s_1459af490_1 *a2)
         a1->f0x0_64 = v1->f0x10_64;
         a2->f0x10_64 = 0;
         v5 = (struct s_1459af490_32 *)a1->f0x0_64;
-        if (v5 != NULL) {
+        if (__builtin_expect(!!(v5 != NULL), 0)) {
             v5->f0x18_64 = 0;
         } else {
             a1->f0x8_64 = 0;

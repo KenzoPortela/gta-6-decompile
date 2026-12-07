@@ -5,7 +5,7 @@
 
 void sub_145ecbb20(uint8_t a1, uint32_t a2, struct s_145ecbb20_2 *a3)
 {
-    if (a2 == 2) {
+    if (__builtin_expect(!!(a2 == 2), 0)) {
         if ((a1 & 0xe0) == 0) {
             a3->f0x50_32 = a3->f0x50_32 | ((uint32_t)1 << (a1 & 0x1f));
             return;

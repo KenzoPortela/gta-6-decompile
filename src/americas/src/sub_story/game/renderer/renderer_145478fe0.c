@@ -25,7 +25,7 @@ void sub_145478fe0(struct s_145478fe0_0 *a1)
     v1 = a1->f0x200_32;
     v2 = (void *)a1->f0x208_64;
     v3 = v1 << 4;
-    if (v3 == 0) {
+    if (__builtin_expect(!!(v3 == 0), 0)) {
         v4 = 0;
     } else {
         v4 = 0;
@@ -41,7 +41,7 @@ void sub_145478fe0(struct s_145478fe0_0 *a1)
     }
     v6 = (uint8_t)(v4 << 4);
     v7 = (uint64_t)(v4 >> 4) * 272 + v6;
-    if (v7 == (uint64_t)(v1 & 0xfffffff) * 272) {
+    if (__builtin_expect(!!(v7 == (uint64_t)(v1 & 0xfffffff) * 272), 1)) {
         return;
     }
     v8 = v2 + (v7 + 16);
@@ -71,7 +71,7 @@ void sub_145478fe0(struct s_145478fe0_0 *a1)
                 v19 = *(uint128_t *)v18;
                 v20 = movemask8x16(v_select8x16(v19, v_neg8x16(v19), v19) & v_ne8x16(v19, 0));
                 v21 = v20 == 0 ? 16 : ctz32(v20);
-                if (v12 != v13) {
+                if (__builtin_expect(!!(v12 != v13), 0)) {
                     if (v21 == 0) break;
                     v22 = v18 + 16;
                     local_68 = 0;
@@ -87,7 +87,7 @@ void sub_145478fe0(struct s_145478fe0_0 *a1)
                         local_60 = (uint64_t)v22;
                         v25 = v25 + 1;
                         local_68 = v25;
-                        if (v21 == v25) {
+                        if (__builtin_expect(!!(v21 == v25), 1)) {
                             v30 = v21;
                             goto L_b27;
                         }
@@ -158,8 +158,8 @@ void sub_145478fe0(struct s_145478fe0_0 *a1)
                     VCALL(v47, 0)(v47, 1, v16);
                 }
             }
-            a1->f0x204_32 = a1->f0x204_32 - 1;
             v2 = (void *)a1->f0x208_64;
+            a1->f0x204_32 = a1->f0x204_32 - 1;
             v49 = a1->f0x200_32 << 4;
             if (v4 != v49) {
                 for (;;) {

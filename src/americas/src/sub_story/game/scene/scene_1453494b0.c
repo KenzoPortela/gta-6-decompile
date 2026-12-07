@@ -33,7 +33,7 @@ uint64_t sub_145349500(void *a1, struct s_145349500_1 *a2)
     uint64_t v2, v3, v4;
 
     v1 = a2->f0x4_32;
-    if (v1 >= 1) {
+    if (__builtin_expect(!!(v1 >= 1), 1)) {
         v2 = (int64_t)v1 * 24 - 24;
         v3 = v1;
         for (;;) {

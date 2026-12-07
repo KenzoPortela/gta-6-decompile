@@ -178,7 +178,7 @@ void *sub_144ae1d40(struct s_144ae1d40_0 *a1, uint64_t a2, uint64_t a3)
 
     v1 = a1->f0x8_16;
     v2 = (void *)a1->f0x0_64;
-    if (v1 != a1->f0xa_16) {
+    if (__builtin_expect(!!(v1 != a1->f0xa_16), 0)) {
         v3 = v1;
         v4 = v2;
     } else {

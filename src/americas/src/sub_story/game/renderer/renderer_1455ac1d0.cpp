@@ -10,7 +10,7 @@ int32_t class_1461d9dc0::vf9()
     uint32_t v2;
     struct s_1455ac1d0_33 *v3;
 
-    if (this->f0x3d5_8 != 0) {
+    if (__builtin_expect(!!(this->f0x3d5_8 != 0), 0)) {
         return 7;
     }
     v1 = (struct s_1455ac1d0_32 *)this->f0x3e8_64;

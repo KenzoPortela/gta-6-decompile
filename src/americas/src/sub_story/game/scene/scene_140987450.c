@@ -16,7 +16,7 @@ void sub_140987450(struct s_140987450_0 *a1, int32_t a2)
     v1 = a2;
     v2 = (struct s_140987510_0 *)sub_144d9c140(16, (v1 << 6) + (v1 << 8));
     v3 = a1->f0x4_32;
-    if (v3 != 0) {
+    if (__builtin_expect(!!(v3 != 0), 0)) {
         v4 = (struct s_140987510_0 *)a1->f0x8_64;
         v5 = ((int64_t)v3 << 6) + ((int64_t)v3 << 8);
         v6 = v2;
@@ -37,7 +37,7 @@ void sub_140987450(struct s_140987450_0 *a1, int32_t a2)
         } while (v5 != 0);
     }
     v9 = a1->f0x8_64;
-    if (v9 != 0) {
+    if (__builtin_expect(!!(v9 != 0), 0)) {
         sub_144d9c130(v9);
     }
     a1->f0x8_64 = (uint64_t)v2;
@@ -47,7 +47,7 @@ void sub_140987450(struct s_140987450_0 *a1, int32_t a2)
 
 void sub_140987510(struct s_140987510_0 *a1)
 {
-    uint16_t v1, v9;
+    int16_t v1, v9;
     uint64_t v2, v3, v4, v6, v10, v11, v12, v14, v17;
     void *v5, *v13;
     struct s_140987510_32 *v7;
@@ -56,7 +56,7 @@ void sub_140987510(struct s_140987510_0 *a1)
     struct s_140fd44a0_0 *v18;
 
     v1 = a1->f0x106_16;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = a1->f0x104_16;
         v3 = (uint32_t)v1 << 4;
         v4 = v2 + a1->f0x98_64;
@@ -64,7 +64,7 @@ void sub_140987510(struct s_140987510_0 *a1)
         v6 = (uint64_t)v1 + 1;
         for (;;) {
             v7 = *(ptr_u *)v5;
-            if (v7 != NULL) {
+            if (__builtin_expect(!!(v7 != NULL), 0)) {
                 v8 = atomic_add32((uint64_t)&v7->f0x10_32, 0xffffffff);
                 if (v8 == 1) {
                     VCALL(v7, 0)(v7, 1);
@@ -77,7 +77,7 @@ void sub_140987510(struct s_140987510_0 *a1)
     }
     a1->f0x104_32 = 0;
     v9 = a1->f0x102_16;
-    if (v9 != 0) {
+    if (__builtin_expect(!!(v9 != 0), 0)) {
         v10 = a1->f0x100_16;
         v11 = (uint32_t)v9 << 4;
         v12 = v10 + a1->f0x98_64;
@@ -104,7 +104,7 @@ void sub_140987510(struct s_140987510_0 *a1)
         ((void (*)(FD_ANYARGS))sub_144d9c130)(v17, 132);
     }
     v18 = (struct s_140fd44a0_0 *)a1->f0x88_64;
-    if (v18 != NULL) {
+    if (__builtin_expect(!!(v18 != NULL), 0)) {
         sub_140fd44a0(v18);
         ((void (*)(FD_ANYARGS))sub_144d9c130)(v18, 32); return;
     }

@@ -10,7 +10,7 @@ int8_t sub_145bf7100(struct s_145bf7100_0 *a1)
     uint8_t v5;
 
     v1 = (void *)a1->f0x0_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v2 = VCALL(v1, 3)(v1);
         if ((uint8_t)v2 != 0) {
             return 1;

@@ -7,7 +7,7 @@
 int32_t class_146534ef0::vf2(struct s_140567160_44 *a2)
 {
     uint16_t v1;
-    int32_t v2, v3, v4;
+    uint32_t v2, v3, v4;
     uint32_t v5;
 
     v1 = this->f0x18_16;

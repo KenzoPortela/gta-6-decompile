@@ -30,19 +30,19 @@ int8_t sub_1417adcd0(void *a1, struct s_1417adcd0_1 *a2, void *a3, struct s_1417
     if (v1 == NULL) {
         return 0;
     }
-    if (1e-6f > a4->f0x20_f32) {
+    if (__builtin_expect(!!(1e-6f > a4->f0x20_f32), 0)) {
         return 0;
     }
     VCALL(v1, 16)(v1, local_138);
     v2 = a2->f0x9c_32;
     v3 = (struct s_1417adcd0_32 *)sub_144fa1860(v2);
-    if (v3 == NULL) {
+    if (__builtin_expect(!!(v3 == NULL), 0)) {
         v4 = 0;
     } else {
         v4 = (v3->f0xe45_8 & 4) >> 2;
     }
     v5 = v4 | a4->f0x0_8;
-    if (v5 == 1) {
+    if (__builtin_expect(!!(v5 == 1), 0)) {
         v3 = (struct s_1417adcd0_32 *)sub_144e63d10(v2);
         if (v3 != NULL) {
             v6 = v3->f0xa48_f32;

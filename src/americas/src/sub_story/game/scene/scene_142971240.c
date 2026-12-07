@@ -10,7 +10,7 @@ void sub_142971240(struct s_142971240_0 *a1, struct s_140872980_1 *a2)
     uint32_t v2;
 
     v1 = a1->f0x1788_32;
-    if (v1 == 8) {
+    if (__builtin_expect(!!(v1 == 8), 0)) {
         return;
     }
     v2 = v1 + 1;

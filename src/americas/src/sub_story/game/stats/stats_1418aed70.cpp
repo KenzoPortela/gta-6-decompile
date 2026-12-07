@@ -74,26 +74,23 @@ int32_t class_1465a8e20::vf1()
     v1 = (void *)(self->f0x8_64 & 0xfffffffffffffff0);
     v2 = (void *)sub_144e3bfa0(v1);
     v3 = (struct s_1418aee10_32 *)sub_144e8f430(v2, *(uint32_u *)&g_1499f76e4);
-    if (v3 != NULL) {
+    if (__builtin_expect(!!(v3 != NULL), 0)) {
         v4 = (struct s_1457d3d90_0 *)sub_1457d3d90(((struct s_140123730_33 *)(((char *)((void *)self)) + 16)), ((struct s_140040120_33 *)(((char *)((void *)v3)) + 8)));
         v5 = ((uint64_t)v4 & 0xffffffffffffff00) | v3->f0x18_8;
     } else {
         v6 = ((char *)(v1)) + 32;
         v7 = (struct s_1418aee10_32 *)sub_144e8f430(((void *)(*(uint64_u *)v6 + 16)), *(uint32_u *)&g_1499f771c);
-        if (v7 == NULL) {
+        if (__builtin_expect(!!(v7 == NULL), 1)) {
             v8 = ((struct s_140306380_33 *)(*(ptr_u *)v6));
             if ((v8->f0x99_8 & 7) != 3) {
                 v5 = ((uint64_t)v7 & 0xffffffffffffff00) | self->f0x20_8;
                 goto L_b14;
             }
             v9 = (struct s_1418aee10_34 *)VCALL(v8, 29)(v8);
-            if ((void *)&self->f0x10_64 == v9) {
-                v10 = v9;
-                v5 = ((uint64_t)v10 & 0xffffffffffffff00) | v9->f0x10_8;
-            } else {
+            if (!((void *)&self->f0x10_64 == v9)) {
                 v11 = self->f0x18_16;
                 v12 = v9->f0x8_16;
-                if (v11 == v12 || self->f0x1a_16 == 0) {
+                if (__builtin_expect(!!(v11 == v12 || self->f0x1a_16 == 0), 1)) {
                     v13 = (struct s_1418aee10_34 *)(uint64_t)v11;
                     v14 = v12;
                 } else {
@@ -133,6 +130,9 @@ int32_t class_1465a8e20::vf1()
                     } while (v18 != v19);
                     v5 = ((uint64_t)v16 & 0xffffffffffffff00) | v9->f0x10_8;
                 }
+            } else {
+                v10 = v9;
+                v5 = ((uint64_t)v10 & 0xffffffffffffff00) | v9->f0x10_8;
             }
         L_b13:
             self->f0x20_8 = v5;
@@ -143,10 +143,10 @@ int32_t class_1465a8e20::vf1()
     }
     self->f0x20_8 = v5;
 L_b14:
-    if (((uint8_t)v5 & 1) == 0) {
+    if (__builtin_expect(!!(((uint8_t)v5 & 1) == 0), 1)) {
         return v5;
     }
-    if ((*(uint16_u *)(((char *)(v1)) + 150) & 0xf) == 5) {
+    if (__builtin_expect(!!((*(uint16_u *)(((char *)(v1)) + 150) & 0xf) == 5), 0)) {
         v5 = 0;
     } else {
         v5 = ((uint32_t)sub_1457d3d60(((struct s_1457d3d60_0 *)(v1))) >> 2) & 0x1f;

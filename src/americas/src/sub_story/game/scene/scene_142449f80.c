@@ -12,7 +12,7 @@ void sub_142449f80(struct s_142449f80_0 *a1, int32_t a2)
 {
     void *v1;
 
-    if (a1->f0x2a8_8 == 1) {
+    if (__builtin_expect(!!(a1->f0x2a8_8 == 1), 0)) {
         v1 = (void *)a1 + ((int64_t)a2 << 8);
         sub_14244a160(*(uint32_u *)(v1 + 100), *(uint64_u *)(v1 + 104)); return;
     }
@@ -22,7 +22,7 @@ void sub_142449f80(struct s_142449f80_0 *a1, int32_t a2)
 void sub_142449fb0(void *a1, struct s_142449fb0_1 *a2, int32_t a3, uint64_t a4, uint32_t a5)
 {
     void *v1, *v2, *v3, *v14, *v17, *v20;
-    uint32_t v4, v9, v12, v13, v15, v16;
+    int32_t v4, v9, v12, v13, v15, v16;
     uint64_t v5, v7, v10, v11, v18;
     struct s_142449fb0_32 *v6;
     uint8_t v8;
@@ -43,7 +43,7 @@ void sub_142449fb0(void *a1, struct s_142449fb0_1 *a2, int32_t a3, uint64_t a4, 
             v9 = a2->f0x8_32;
             v10 = ((uint64_t)(uint32_t)sub_144e66270(a2->f0x0_32) << 32) | v9;
             v11 = sub_144e66270(v6->f0x0_32);
-            if (v10 == (v6->f0x8_32 | (v11 << 32))) {
+            if (__builtin_expect(!!(v10 == (v6->f0x8_32 | (v11 << 32))), 0)) {
                 v6->f0x2c_8 = 1;
                 v6 = (void *)v6 + 48;
                 if ((uint64_t)v6 == v7) {

@@ -5,7 +5,7 @@
 
 void sub_1440cff70(struct s_1440cff70_0 *a1, uint32_t a2)
 {
-    if (a1->f0x258_32 != a2) {
+    if (__builtin_expect(!!(a1->f0x258_32 != a2), 0)) {
         a1->f0x258_32 = a2;
     }
     return;

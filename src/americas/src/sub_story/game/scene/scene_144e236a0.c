@@ -13,7 +13,7 @@ int8_t sub_144e236a0(void *a1)
 
     v1 = *(uint64_u *)(*(uint64_u *)a1 + 40);
     v2 = v1 == (uint64_t)sub_144df8430;
-    if (v2 || v2 || v1 == (uint64_t)sub_144df8430) {
+    if (__builtin_expect(!!(v2 || v2 || v1 == (uint64_t)sub_144df8430), 0)) {
         v3 = a1 + 24;
     } else {
         v3 = (struct s_144e236a0_32 *)((fn_t)v1)(a1, sub_144df8430);

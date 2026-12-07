@@ -33,7 +33,7 @@ uint64_t sub_1453b5070(struct s_1453b5070_0 *a1, struct s_1453b5070_1 *a2, uint6
 
     v1 = ((struct class_14633c140 *)(*(ptr_u *)(a2->f0x2b0_64 + 24)));
     v2 = *(uint64_u *)(v1->f0x0_64 + 24);
-    if (v2 != (uint64_t)sub_145028510) {
+    if (__builtin_expect(!!(v2 != (uint64_t)sub_145028510), 0)) {
         v3 = ((fn_t)v2)(v1, sub_145028510);
     } else {
         v3 = ((uint64_t (*)(FD_ANYARGS))sub_145028510)((struct class_14633c140 *)v1, 16);
@@ -58,8 +58,8 @@ uint64_t sub_1453b5070(struct s_1453b5070_0 *a1, struct s_1453b5070_1 *a2, uint6
     }
     *(ptr_u *)local_48 = a2;
     *(ptr_u *)local_38 = local_48;
-    *(ptr_u *)&local_48[8] = local_58;
     *(ptr_u *)&local_38[8] = (void *)sub_14074d170;
+    *(ptr_u *)&local_48[8] = local_58;
     *(uint64_u *)&local_58[8] = v4;
     *(ptr_u *)&local_38[16] = (void *)sub_1408d04c0;
     *(ptr_u *)&local_38[24] = (void *)sub_140004380;
@@ -68,11 +68,11 @@ uint64_t sub_1453b5070(struct s_1453b5070_0 *a1, struct s_1453b5070_1 *a2, uint6
 
 uint64_t sub_1453b5140(uint32_t a1, void *a2, struct s_1453b5140_2 *a3)
 {
-    uint32_t v1, v2, v3;
+    int32_t v1, v2, v3;
     uint64_t v4, v5, v6, v7, v8, v9, v10, v11;
 
     v1 = a1 << 4;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         v2 = 0;
     } else {
         v2 = 0;
@@ -89,7 +89,7 @@ uint64_t sub_1453b5140(uint32_t a1, void *a2, struct s_1453b5140_2 *a3)
     v4 = (uint64_t)(a1 & 0xfffffff) * 400;
     v5 = (uint64_t)(v2 >> 4) * 400;
     v6 = v5 + (v2 & 0xf) * 24;
-    if (v6 == v4) {
+    if (__builtin_expect(!!(v6 == v4), 1)) {
         return v5;
     }
     v7 = v4 + 16;
@@ -104,12 +104,12 @@ uint64_t sub_1453b5140(uint32_t a1, void *a2, struct s_1453b5140_2 *a3)
             v5 = ((fn_t)v11)(v10, v9, a3, v6);
         }
         if ((uint8_t)v5 != 0) break;
-        if (v2 == v1) {
+        if (__builtin_expect(!!(v2 == v1), 0)) {
             v5 = v1;
         } else {
             v5 = v2 + 1;
             for (;;) {
-                if ((uint32_t)v5 >= v1) {
+                if (__builtin_expect(!!((uint32_t)v5 >= v1), 0)) {
                     if ((uint32_t)v5 == v1) {
                         v5 = v1;
                         break;

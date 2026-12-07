@@ -17,7 +17,7 @@ uint64_t sub_140ecc8e0(struct s_140ecc8e0_0 *a1, uint64_t a2)
     v4 = (v1 & 0xfd) | v3;
     v5 = v4;
     a1->f0x50_8 = v4;
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 0)) {
         v6 = 0;
     } else {
         v7 = VCALL(a1, 7)(a1, v3);
@@ -33,7 +33,7 @@ uint64_t sub_140ecc8e0(struct s_140ecc8e0_0 *a1, uint64_t a2)
     a1->f0x4c_32 = 0x3f800000;
     a1->f0x50_8 = a1->f0x50_8 & 0x8e;
     v9 = a1->f0x14_32;
-    if (v9 != 0) {
+    if (__builtin_expect(!!(v9 != 0), 0)) {
         v10 = (void *)a1->f0x18_64;
         v11 = (uint64_t)v9 << 3;
         v12 = 0;

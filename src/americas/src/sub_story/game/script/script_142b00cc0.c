@@ -23,7 +23,7 @@ void sub_142b00cc0(struct s_142b00cc0_0 *a1, struct s_142b00cc0_1 *a2, struct s_
     struct s_142b00cc0_33 *v16;
     uint64_t local_48;
 
-    if (a3->f0xe_8 == 1) {
+    if (__builtin_expect(!!(a3->f0xe_8 == 1), 1)) {
         v1 = (struct s_142b00cc0_32 *)sub_142b00ec0(a3);
         if (v1 != NULL) goto L_b21;
     }

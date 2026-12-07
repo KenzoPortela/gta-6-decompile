@@ -11,7 +11,7 @@ struct s_140025f40_2 *class_146544f20::vf22()
 
     v1 = (struct s_1456c0e40_16 *)this->f0x38_64;
     v2 = v1->f0x4_f32;
-    if (!(v2 >= 0.0f)) {
+    if (__builtin_expect(!!(!(v2 >= 0.0f)), 0)) {
         return ((struct s_140025f40_2 *)(this->vt->vf21__purecall(this, v2)));
     }
     return v1;

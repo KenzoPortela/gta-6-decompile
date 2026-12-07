@@ -79,7 +79,7 @@ void sub_1418af920(struct s_1418af920_0 *a1, void *a2)
         v41, v42, v43, v44, v45, v46, v47, v48, v49, v50, v51, v52, v53, v54, v55, v56, v57;
 
     v1 = (struct s_1418af920_32 *)a1->f0xb70_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v2 = *(uint128_t *)&v1->f0x40_32;
         v3 = *(uint128_t *)((void *)v1 + 80);
         v4 = *(uint128_t *)((void *)v1 + 96);
@@ -154,8 +154,8 @@ void sub_1418afc40(struct s_1418afc40_0 *a1, struct s_1418afc40_1 *a2)
     v2 = (void *)a2 + 16;
     v3 = *(uint128_t *)v2;
     v4 = (void *)a2 + 32;
-    v5 = *(uint128_t *)v4;
     v6 = a2->f0x28_32;
+    v5 = *(uint128_t *)v4;
     v7 = v_shuffle32x4(v6, v6, 0, 0, 0, 0);
     v8 = (void *)a2 + 48;
     v9 = *(uint128_t *)v8;

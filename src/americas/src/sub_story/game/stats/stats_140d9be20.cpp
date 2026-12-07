@@ -106,7 +106,7 @@ void sub_140d9c060(struct class_1465b91c0 *a1)
 
     v1 = (struct s_140d9c060_32 *)a1->f0x48_64;
     v2 = v1->f0x30_64;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         ((struct class_1466c7160 *)(a1))->sub_141af0bd0(v2, v1->f0x38_32); return;
     }
     return;

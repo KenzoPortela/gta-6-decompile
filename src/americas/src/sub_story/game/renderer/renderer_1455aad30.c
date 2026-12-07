@@ -8,7 +8,7 @@ int32_t sub_1455aad30(uint32_t a1, void *a2, uint32_t a3, void *a4)
     uint32_t v1, v5, v6, v7;
     uint64_t v2, v3, v4;
 
-    if (a1 != a3) {
+    if (__builtin_expect(!!(a1 != a3), 0)) {
         v1 = 0;
     } else {
         if (a1 != 0) {

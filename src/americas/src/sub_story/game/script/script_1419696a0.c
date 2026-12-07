@@ -11,7 +11,7 @@ uint64_t sub_1419696a0(uint32_t a1, uint64_t a2)
 
     if (a2 != 0) {
         v1 = a1 & 0x1ffff;
-        if (v1 != 0x1ffff) {
+        if (__builtin_expect(!!(v1 != 0x1ffff), 0)) {
             v2 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((a1 >> 17) & 0x1f) << 3));
             if (v2 != NULL) {
                 v3 = v2->f0x30_32;

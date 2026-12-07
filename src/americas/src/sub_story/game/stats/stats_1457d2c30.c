@@ -18,7 +18,7 @@ void sub_1457d2c30(void *a1, uint64_t a2, void *a3, uint64_t a4)
     v4 = (void *)v1 + (v3 << 5);
     v5 = v4 + 16;
     v6 = *(uint64_u *)v5;
-    if (v6 != -2) {
+    if (__builtin_expect(!!(v6 != -2), 0)) {
         v7 = (void *)v1 + 16;
         v8 = v3;
         do {
@@ -61,11 +61,11 @@ void sub_1457d2d20(void *a1, uint64_t a2)
     uint64_t v2;
 
     v1 = *(ptr_u *)a1;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         sub_1418a2420(a1, a2, 8); return;
     }
     v2 = v1->f0x8_64;
-    if (v1->f0x0_64 * 5 > (v2 << 2) + 4) {
+    if (__builtin_expect(!!(v1->f0x0_64 * 5 > (v2 << 2) + 4), 0)) {
         sub_1418a2420(a1, a2, (v2 + 1) << 1); return;
     }
     return;

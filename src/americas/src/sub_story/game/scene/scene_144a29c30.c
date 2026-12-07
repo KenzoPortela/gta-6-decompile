@@ -63,7 +63,7 @@ int8_t sub_144a29c60(struct s_144a29c60_0 *a1)
         }
         v12 = v11 + (uint32_t)v7 * v8->f0x8_32;
         v13 = *(uint8_t *)((void *)v12 + 48);
-        if (v13 != 2) {
+        if (__builtin_expect(!!(v13 != 2), 1)) {
             if (v13 != 3) break;
             v12 = (struct s_144a29c60_34 *)sub_144dd7510(v12->f0x9c_32);
             if (v12 == NULL) break;
@@ -96,7 +96,7 @@ void sub_144a29d70(struct s_144a29d70_0 *a1, void *a2, void *a3)
     uint128_t local_a8;
 
     v1 = a1->f0x94_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         v2 = 0;
     } else {
         local_e0 = (uint64_t)a2;

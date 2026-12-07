@@ -28,7 +28,7 @@ void class_1465210e0::sub_14528d540(struct s_1425e3500_1 *a2, uint32_t a3, uint3
         }
     }
     v5 = (uint64_t)this->vt->vf25;
-    if (v5 != (uint64_t)class_1465210e0__vf25) {
+    if (__builtin_expect(!!(v5 != (uint64_t)class_1465210e0__vf25), 0)) {
         ((fn_t)v5)(this, local_48, v3, v2);
     } else {
         class_1465210e0__vf25(this, local_48, v3);
@@ -36,8 +36,8 @@ void class_1465210e0::sub_14528d540(struct s_1425e3500_1 *a2, uint32_t a3, uint3
     v6 = *(uint128_t *)&local_48[16];
     *(uint128_t *)(((char *)((void *)a2)) + 16) = *(uint128_t *)local_48;
     *(uint128_t *)(((char *)((void *)a2)) + 32) = v6;
-    a2->f0x30_32 = (a4 << 16) | (uint16_t)a3;
     a2->f0x38_8 = (v1 & 0xfc) + 1;
+    a2->f0x30_32 = (a4 << 16) | (uint16_t)a3;
     return;
 }
 
@@ -50,7 +50,7 @@ void *class_1465210e0__vf25(struct class_1465210e0 *self, void *a2, uint32_t a3)
     v2 = a3 / v1;
     v3 = a3 % v1;
     v4 = (uint64_t)self->vt->vf24;
-    if (v4 != (uint64_t)class_1465210e0__vf24) {
+    if (__builtin_expect(!!(v4 != (uint64_t)class_1465210e0__vf24), 0)) {
         ((fn_t)v4)(self, a2, v3, v2);
     } else {
         class_1465210e0__vf24(self, a2, v3, v2);

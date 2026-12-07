@@ -53,7 +53,7 @@ uint64_t class_146720180__vf1(void)
     uint64_t v1;
 
     v1 = *(uint64_u *)&g_14abbcdb8;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         v1 = sub_143134c90(*(uint32_u *)(*(uint64_u *)&g_146df3d38 + 104));
         *(uint64_u *)&g_14abbcdb8 = v1;
         if (v1 == 0) {
@@ -73,7 +73,7 @@ uint64_t class_146720180__vf3(void)
     uint64_t v1;
 
     v1 = *(uint64_u *)&g_14abbcdc0;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         v1 = sub_14165d660(*(uint32_u *)(*(uint64_u *)&g_146df3d38 + 104));
         *(uint64_u *)&g_14abbcdc0 = v1;
         if (v1 == 0) {
@@ -88,7 +88,7 @@ uint64_t class_146720180__vf4(void)
     uint64_t v1;
 
     v1 = *(uint64_u *)&g_14abbcdc8;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         v1 = sub_14168dba0(*(uint32_u *)(*(uint64_u *)&g_146df3d38 + 104));
         *(uint64_u *)&g_14abbcdc8 = v1;
         if (v1 == 0) {
@@ -115,7 +115,7 @@ struct class_14671fad0 *sub_144cae3f0(void)
     struct class_14671fad0 *v1;
 
     v1 = (struct class_14671fad0 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(144, 16);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         ((struct class_14671fad0 *)(v1))->ctor();
     }
     return v1;
@@ -126,7 +126,7 @@ uint64_t class_14671fad0__vf1_off1(void)
     uint64_t v1;
 
     v1 = *(uint64_u *)&g_14abbcda0;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         v1 = sub_143134c90(*(uint32_u *)(*(uint64_u *)&g_146df3bc8 + 104));
         *(uint64_u *)&g_14abbcda0 = v1;
         if (v1 == 0) {

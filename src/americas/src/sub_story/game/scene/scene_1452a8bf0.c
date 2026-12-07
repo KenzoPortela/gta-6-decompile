@@ -10,8 +10,8 @@ void sub_1452a8bf0(void *a1, void *a2, void *a3)
     uint128_t local_28;
     uint128_t local_18;
 
-    v1 = *(uint128_t *)a3;
     v2 = *(uint128_t *)a2;
+    v1 = *(uint128_t *)a3;
     v3 = v_shuffle32x4(v_fmul32x4(v2, v1), 0, 0, 1, 2, 7);
     v4 = v_fmuladd32x4(v_fneg32x4(v_shuffle32x4(v2, v2, 2, 0, 5, 7)), v_shuffle32x4(v1, v1, 1, 2, 4, 7), v_fmul32x4(v_shuffle32x4(v2, v2, 1, 2, 4, 7), v_shuffle32x4(v1, v1, 2, 0, 5, 7)));
     v5 = v_fadd32x4(v_shuffle32x4(v3, v3, 0, 2, 4, 6), v_shuffle32x4(v3, v3, 1, 3, 5, 7));

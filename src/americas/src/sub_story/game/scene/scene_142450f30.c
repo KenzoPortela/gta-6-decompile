@@ -102,7 +102,7 @@ uint64_t sub_142451010(struct s_142451010_0 *a1)
     v10 = (void *)(v8 + v9);
     v11 = *(ptr_u *)v10;
     v12 = a1->f0x14_32;
-    if ((v12 & 6) == 0) {
+    if (__builtin_expect(!!((v12 & 6) == 0), 0)) {
         v8 = VTCALL(v11, 45)(v10, 1, v11, v7);
     } else {
         v8 = VTCALL(v11, 44)(v10, v9, v11, v7);

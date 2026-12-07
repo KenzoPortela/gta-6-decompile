@@ -12,7 +12,7 @@ float sub_143ddc350(uint128_t a1)
 
     v1 = as_f32((uint32_t)a1) - *(float_u *)&g_146c32268;
     v2 = insert128(a1, as_u32(v1), 0, 32) ^ u128(0x8000000080000000, 0x8000000080000000);
-    if (f32_max_x86(as_f32((uint32_t)v2), v1) > 1e-6f) {
+    if (__builtin_expect(!!(f32_max_x86(as_f32((uint32_t)v2), v1) > 1e-6f), 0)) {
         v3 = insert128(a1, as_u32(as_f32((uint32_t)a1) * 0.5625f), 0, 32);
         v4 = *(uint64_u *)modff;
         v5 = f32_min_x86(as_f32(((uint32_t (*)(FD_ANYARGS))((fn_t)v4))(v3, local_6c, v2)), 1.0f);

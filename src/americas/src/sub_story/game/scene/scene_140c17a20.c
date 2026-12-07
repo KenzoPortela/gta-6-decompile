@@ -59,15 +59,15 @@ void sub_140c17a20(float a1, float a2, uint32_t a3, uint64_t a4)
                 v21 = *(ptr_u *)(local_e8 + (v20 << 3) + 64);
                 v22 = v21->f0x4_32;
                 if ((uint32_t)v20 == 0) {
-                    v15->f0x24_32 = v22;
                     v23 = v21->f0x8_32;
+                    v15->f0x24_32 = v22;
                     v24 = v19;
                 } else if ((uint32_t)v20 != 1) {
-                    if ((uint32_t)v20 != 2) {
+                    if (__builtin_expect(!!((uint32_t)v20 != 2), 0)) {
                         __trap("bp");
                     }
-                    v15->f0x2c_32 = v22;
                     v23 = v21->f0x8_32;
+                    v15->f0x2c_32 = v22;
                     v24 = v18;
                 } else {
                     v15->f0x28_32 = v22;
@@ -105,7 +105,7 @@ void sub_140c17a20(float a1, float a2, uint32_t a3, uint64_t a4)
             v38 = *(ptr_u *)(v36 + 64);
             v39 = v38->f0x4_f32;
             v40 = f32_fma(v25, v37->f0x4_f32 - v39, v39);
-            if ((uint32_t)v35 == 2) {
+            if (__builtin_expect(!!((uint32_t)v35 == 2), 0)) {
                 v15->f0x2c_f32 = v40;
                 v41 = v37->f0x8_f32;
                 v42 = v38->f0x8_f32;

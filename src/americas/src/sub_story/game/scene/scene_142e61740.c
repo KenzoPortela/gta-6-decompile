@@ -99,7 +99,7 @@ void *sub_142e61820(uint64_t a1, uint32_t a2)
                         v24 = v17 + (uint64_t)v23 * 1040;
                         v25 = *(uint128_t *)v24;
                         v26 = movemask8x16(v_eq8x16(v25, v_shuffle8x16(v21, v21, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
-                        if (v26 != 0) {
+                        if (__builtin_expect(!!(v26 != 0), 0)) {
                             v27 = v24 + 16;
                             v28 = (uint16_t)v26;
                             do {

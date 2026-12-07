@@ -10,15 +10,15 @@ void *sub_145002240(uint32_t a1, uint32_t a2)
     uint32_t v2, v3, v4, v5, v6;
     bool v7, v8;
 
-    if ((a1 & 0x10000) == 0) {
+    if (__builtin_expect(!!((a1 & 0x10000) == 0), 1)) {
         return NULL;
     }
     if (a2 == 0x1ffff) {
         return NULL;
     }
     v1 = *(ptr_u *)&g_14abbe8c8;
-    v2 = a2 & 0xfffe0000;
     v3 = a2 & 0x1ffff;
+    v2 = a2 & 0xfffe0000;
     v4 = *(uint32_u *)(v1->f0x28_64 + ((uint64_t)v3 << 2));
     v5 = ~v4 & v1->f0x30_32;
     v6 = v4 & 0x7fe0000;

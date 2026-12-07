@@ -37,7 +37,7 @@ float sub_14509f620(uint8_t a1, uint8_t a2, struct s_14509f620_2 *a3, struct s_1
         v4 = a3->f0xf0_32;
         ((__regs_t (*)(FD_ANYARGS))sub_14509f780)((uint8_t)((v4 >> 19) & 1), (uint8_t)((v4 >> 18) & 1),   &v5);
         v6 = a3->f0xf0_32;
-        if (v1 == -1) {
+        if (__builtin_expect(!!(v1 == -1), 0)) {
             v7 = a3->f0x108_f32;
             v8 = a3->f0x9c_32;
             if (v7 > 1.0f) {
@@ -49,7 +49,7 @@ float sub_14509f620(uint8_t a1, uint8_t a2, struct s_14509f620_2 *a3, struct s_1
             v11 = as_f32((uint32_t)v10) * as_f32((uint32_t)v5);
             v5 = insert128(v10, as_u32(v11 * as_f32((uint32_t)sub_14509f910(((uint64_t)v8 & 0xffffffffffffff00) | (uint8_t)((int16_t)v6 > -1), ((uint32_t)v6 & 0x10000) == 0, v7, a3->f0x10c_32, f32_fma(0.016666668f, f32_fma(0.016666668f, (float)*(int32_u *)&g_14ab5cdd8, (float)*(int32_u *)&g_14ab5cdd4), (float)*(int32_u *)&g_14ab5cdd0)))), 0, 32);
         }
-        if (((a4 == NULL) | (v6 > -1)) == 0 && (a3->f0x98_8 & 8) == 0) {
+        if (__builtin_expect(!!(((a4 == NULL) | (v6 > -1)) == 0 && (a3->f0x98_8 & 8) == 0), 0)) {
             v12 = sub_14509fa60(a4);
             v5 = insert128(v12, as_u32(as_f32((uint32_t)v12) * as_f32((uint32_t)v5)), 0, 32);
         }
@@ -67,7 +67,7 @@ __regs_t sub_14509f780(uint8_t a1, uint8_t a2)
     uint128_t v7;
     uint8_t local_1c[4];
 
-    if (a1 != 0 || a2 != 0) {
+    if (__builtin_expect(!!(a1 != 0 || a2 != 0), 0)) {
         if ((a1 & a2) == 0) {
             v1 = a1 ^ 1;
             sub_1451a1110(local_1c);
@@ -122,7 +122,7 @@ void sub_14509f860(uint32_t a1, uint64_t a2, uint32_t a3, uint32_t a4, uint32_t 
     v2 = insert128(xmm0, as_u32(f32_fma((float)(int64_t)(uint64_t)a4, 0.016666668f, (float)(int64_t)(uint64_t)a3)), 0, 32);
     v3 = (uint32_t)1 << ((uint8_t)a2 & 0x1f);
     if ((a1 >> ((uint32_t)(a2 + (uint32_t)(a2 + 1) / 24 * 0xffffffe8 + 1) & 0x1f)) & 1) {
-        if ((v3 & a1) == 0) {
+        if (__builtin_expect(!!((v3 & a1) == 0), 0)) {
             sub_1401df910(v2, 60.0f - v1, v1); return;
         }
     } else if ((v3 & a1) != 0) {
@@ -139,8 +139,8 @@ float sub_14509f910(uint8_t a1, uint8_t a2, float a3, float a4, uint32_t a5)
     uint32_t v12;
 
     v1 = a5;
-    if (a1 != 0 || a2 == 0) {
-        if ((a1 | a2) != 1) {
+    if (__builtin_expect(!!(a1 != 0 || a2 == 0), 0)) {
+        if (__builtin_expect(!!((a1 | a2) != 1), 0)) {
             return 0.0f;
         }
         v2 = a1 == 0;

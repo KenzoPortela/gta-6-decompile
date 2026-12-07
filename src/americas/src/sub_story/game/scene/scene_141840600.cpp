@@ -22,14 +22,14 @@
 void *sub_141840600(uint32_t a1)
 {
     struct s_141840600_32 *v1;
-    uint32_t v2, v8, v17, v25;
+    int32_t v2, v8, v17, v25;
     uint64_t v3, v4, v5, v6, v9, v12, v13, v14, v15, v18, v20, v21, v22, v23, v26;
     bool v7, v16, v24;
     void *v10, *v19, *v27;
     struct class_146354240 *v11;
 
     v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_149977318));
-    if (v1->f0xc_32 == v1->f0x10_32) {
+    if (__builtin_expect(!!(v1->f0xc_32 == v1->f0x10_32), 1)) {
         return NULL;
     }
     v2 = a1 - 1;
@@ -40,7 +40,7 @@ void *sub_141840600(uint32_t a1)
     case 0: case 1: case 2:
         v3 = v1->f0x20_64;
         for (;;) {
-            if ((uint32_t)v3 == 0x1fffe) {
+            if (__builtin_expect(!!((uint32_t)v3 == 0x1fffe), 1)) {
                 __trap("bp");
             }
             v4 = (uint64_t)(uint32_t)v3 << 2;
@@ -69,7 +69,7 @@ void *sub_141840600(uint32_t a1)
     case 3:
         v12 = v1->f0x20_64;
         for (;;) {
-            if ((uint32_t)v12 == 0x1fffe) {
+            if (__builtin_expect(!!((uint32_t)v12 == 0x1fffe), 1)) {
                 __trap("bp");
             }
             v13 = (uint64_t)(uint32_t)v12 << 2;
@@ -108,7 +108,7 @@ void *sub_141840600(uint32_t a1)
     case 5:
         v20 = v1->f0x20_64;
         for (;;) {
-            if ((uint32_t)v20 == 0x1fffe) {
+            if (__builtin_expect(!!((uint32_t)v20 == 0x1fffe), 1)) {
                 __trap("bp");
             }
             v21 = (uint64_t)(uint32_t)v20 << 2;

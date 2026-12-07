@@ -32,7 +32,7 @@ int32_t sub_144f4b1d0(struct s_1400bc280_0 *a1, uint64_t a2, uint64_t a3)
 void sub_144f4b210(struct s_1400bc280_0 *a1, uint32_t a2, uint64_t a3)
 {
     uint64_t v1;
-    uint16_t v2;
+    int16_t v2;
 
     if ((uint16_t)a3 == 0xffff) {
     L_b2:
@@ -126,14 +126,14 @@ int32_t sub_144f4b390(struct s_144f4b390_0 *a1, uint16_t a2)
     }
     sub_144f4b4a0(a1, 0);
     *(uint32_u *)(a1->f0x3918_64 + v1) = 0xffffffe0;
-    if ((uint8_t)sub_144f4b450(a1, a2) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_144f4b450(a1, a2) != 0), 0)) {
         v5 = a1->f0x3918_64 + v1;
         v6 = atomic_cas32(v5, 0xffffffe0, 1);
         if (v6 == -32) {
             return 0;
         }
     }
-    if ((uint8_t)sub_144f4b420(a1, a2, 0) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_144f4b420(a1, a2, 0) == 0), 1)) {
         return 0;
     }
     v4 = 0;
@@ -146,7 +146,7 @@ int8_t sub_144f4b420(struct s_144f4b420_0 *a1, uint16_t a2, struct s_1402b5780_2
     uint32_t v1;
 
     v1 = atomic_add32((uint64_t)&a1->f0x3954_32, 0xffffffff);
-    if (v1 == 1) {
+    if (__builtin_expect(!!(v1 == 1), 0)) {
         rax = sub_1400bc5a0(a1, a2, a3);
         if ((uint8_t)rax == 0) {
             return 0;
@@ -177,7 +177,7 @@ void sub_144f4b4a0(struct s_144f4b4a0_0 *a1, struct s_1402b5780_2 *a2)
 
     v1 = (struct s_144f4b4a0_32 *)a1->f0x3960_64;
     v2 = v1->f0x866_16;
-    if ((int32_t)(v1->f0x862_16 - (uint32_t)v1->f0x860_16 + v2) % v2 != 0) {
+    if (__builtin_expect(!!((int32_t)(v1->f0x862_16 - (uint32_t)v1->f0x860_16 + v2) % v2 != 0), 0)) {
         v3 = atomic_cas32((uint64_t)&a1->f0x39a0_32, 0, 1);
         if (-v3 == 0) {
             v4 = atomic_add32((uint64_t)&a1->f0x3954_32, 1);
@@ -200,8 +200,8 @@ void sub_144f4b500(void *a1, uint16_t a2, uint16_t a3)
     *(uint32_u *)&local_28[24] = 4;
     *(uint64_u *)&local_28[32] = 0;
     *(uint32_u *)&local_28[8] = 4;
-    *(uint64_u *)&local_28[16] = 0x500000010;
     *(ptr_u *)local_58 = a1;
+    *(uint64_u *)&local_28[16] = 0x500000010;
     *(uint16_u *)&local_58[8] = a2;
     *(uint16_u *)&local_58[10] = a3;
     *(ptr_u *)local_48 = local_58;

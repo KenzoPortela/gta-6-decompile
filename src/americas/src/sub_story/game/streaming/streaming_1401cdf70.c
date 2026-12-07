@@ -16,7 +16,7 @@ void sub_1401cdf70(void *a1, void *a2, uint32_t a3, struct s_1448038c0_1 *a4)
     v1 = a2 + ((uint64_t)(a3 >> 16) << 3);
     v2 = *(ptr_u *)(a1 + ((uint64_t)*(uint16_u *)(v1 + 4) << 3));
     v3 = ((uint32_t (*)(FD_ANYARGS))VCALL(v2, 1))(v2);
-    if (v3 > 4) {
+    if (__builtin_expect(!!(v3 > 4), 0)) {
         return;
     }
     switch ((uint64_t)v3) {

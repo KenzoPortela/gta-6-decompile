@@ -229,7 +229,7 @@ void sub_144d54e10(struct s_144d54e10_0 *a1, void *a2)
         v9 = (double)*(float_u *)(local_2d8 + (v7 << 2) + 64);
         v10 = *(uint32_u *)v8;
         if ((v10 & 0x1e) <= 9) goto continue_b9;
-        if ((v10 >> 9) & 1) {
+        if (__builtin_expect(!!((v10 >> 9) & 1), 0)) {
             sub_141a1bbd0(((struct s_14041fc70_0 *)(v8)));
         } else {
             sub_145282af0(((struct s_14041fc70_0 *)(v8)));
@@ -375,7 +375,7 @@ void sub_144d54e10(struct s_144d54e10_0 *a1, void *a2)
 void sub_144d55320(struct s_144d55320_0 *a1, double a2)
 {
     void *v1, *v3, *v4;
-    uint64_t v2;
+    int64_t v2;
     uint8_t local_38[12];
 
     a1->f0x50_f64 = (double)(float)a2;

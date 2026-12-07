@@ -13,7 +13,7 @@ uint64_t class_1463e91c0::vf1(uint64_t a2, struct s_140007b80_0 *a3)
     v1 = this->f0x10_64;
     v2 = a3->f0x0_64;
     v3 = a3->f0x8_64;
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 0)) {
         v4 = ((fn_t)v3)(v1);
     } else {
         v4 = ((fn_t)v3)(v2, v1);

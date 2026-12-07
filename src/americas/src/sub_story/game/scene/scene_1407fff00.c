@@ -46,7 +46,7 @@ void sub_1407fff00(struct s_1400aec80_0 *a1, struct s_1407fff00_1 *a2, void *a3,
     uint8_t local_598[64];
     uint8_t local_558[1280];
 
-    if ((a2->f0x2a2_8 & 8) != 0) {
+    if (__builtin_expect(!!((a2->f0x2a2_8 & 8) != 0), 0)) {
         return;
     }
     v1 = a6;
@@ -101,7 +101,7 @@ void sub_140800170(struct s_140800170_0 *a1, struct s_1408001c0_1 *a2, void *a3,
 {
     uint128_t local_18;
 
-    if ((uint8_t)(~a4 >> 32) == 0) {
+    if (__builtin_expect(!!((uint8_t)(~a4 >> 32) == 0), 0)) {
         *(uint8_t *)a5 = 1;
         a1->f0x0_64 = 0;
     } else {
@@ -148,7 +148,7 @@ void sub_1408002a0(struct s_1408002a0_0 *a1, void *a2, uint64_t a3)
     uint128_t local_58;
 
     v1 = *(uint128_t *)a2;
-    if ((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(v1, 0)) & 7) == 0) {
+    if (__builtin_expect(!!((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(v1, 0)) & 7) == 0), 1)) {
         return;
     }
     v2 = a1->f0xa0_f32;
@@ -161,7 +161,7 @@ void sub_1408002a0(struct s_1408002a0_0 *a1, void *a2, uint64_t a3)
     v3 = as_f32(local_5c);
     v4 = local_5d;
     v5 = v3 + v3;
-    if (!(v3 > 0.5f)) {
+    if (__builtin_expect(!!(!(v3 > 0.5f)), 0)) {
         v6 = 1.0f;
         v7 = as_f32((uint32_t)~(int32_t)-(int32_t)(v5 < 0.0f) & as_u32(f32_min_x86(1.0f, v5)));
     } else {
@@ -197,9 +197,9 @@ int8_t sub_140800420(struct s_140800420_0 *a1, uint64_t a2, void *a3, void *a4)
     uint8_t local_28[7];
 
     sub_140696c40(a1, local_28, a2, 0);
-    if (*(uint8_t *)&local_28[6] != 0) {
+    if (__builtin_expect(!!(*(uint8_t *)&local_28[6] != 0), 1)) {
         v1 = a1->f0x34_32;
-        if (v1 != 0) {
+        if (__builtin_expect(!!(v1 != 0), 1)) {
             v2 = *(float_u *)local_28;
             v3 = (struct s_140800420_32 *)a1->f0x38_64;
             v4 = 0.0f;
@@ -208,7 +208,7 @@ int8_t sub_140800420(struct s_140800420_0 *a1, uint64_t a2, void *a3, void *a4)
                 v6 = v3->f0x0_f32;
                 v7 = v6 + v4;
                 if (!(v7 > v2)) goto continue_14080047c;
-                if (!(v6 > 0.001f)) {
+                if (__builtin_expect(!!(!(v6 > 0.001f)), 0)) {
                     v8 = 0;
                 } else {
                     v9 = (v2 - v4) / v6;

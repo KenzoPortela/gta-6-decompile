@@ -14,7 +14,7 @@ void sub_144da2570(struct s_144da2570_0 *a1, struct s_144da2570_1 *a2, uint32_t 
 
     sub_144da2640(a1, &local_20, a3);
     v1 = (struct s_144da2570_32 *)local_20;
-    if ((uint8_t)sub_144da25d0(v1->f0x8_8) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_144da25d0(v1->f0x8_8) == 0), 0)) {
         v1 = (struct s_144da2570_32 *)&g_1499a6b78;
         v2 = 0;
         v3 = 0;

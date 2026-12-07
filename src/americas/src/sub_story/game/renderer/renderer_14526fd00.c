@@ -7,7 +7,7 @@ void sub_14526fd00(struct s_14526fd00_0 *a1, void *a2, void *a3)
     uint128_t v1, v2, v3;
 
     *(uint128_t *)a2 = *(uint128_t *)&a1->f0x10_32;
-    if (a1->f0x39_8 == 1) {
+    if (__builtin_expect(!!(a1->f0x39_8 == 1), 0)) {
         v1 = a1->f0x10_32;
         v2 = a1->f0x14_32;
         v3 = a1->f0x18_32;

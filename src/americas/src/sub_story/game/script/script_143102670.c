@@ -50,7 +50,7 @@ uint64_t sub_143102730(void *a1, void *a2, float a3)
     v2 = *(uint128_t *)a1;
     v3 = v_fsub32x4(v1, v2);
     v4 = v_fmul32x4(v3, v3);
-    if (!(a3 > as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v4, v4, 0, 2, 4, 6), v_shuffle32x4(v4, v4, 1, 3, 5, 7))))) {
+    if (__builtin_expect(!!(!(a3 > as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v4, v4, 0, 2, 4, 6), v_shuffle32x4(v4, v4, 1, 3, 5, 7))))), 0)) {
         v5 = 0;
     } else {
         v6 = v_shuffle64x2(v1, v1, 1, 2);

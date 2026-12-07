@@ -8,7 +8,7 @@ void sub_141332950(struct class_1462b07f0 *a1, struct s_141332950_1 *a2)
     int64_t v1;
     void *v2;
 
-    if ((int32_t)a2->f0x5c_32 > 0) {
+    if (__builtin_expect(!!((int32_t)a2->f0x5c_32 > 0), 0)) {
         v1 = 0;
         for (;;) {
             v2 = *(ptr_u *)((void *)a2 + ((uint32_t)*(uint16_u *)((void *)a2 + (v1 << 1) + 84) << 4) + 16);

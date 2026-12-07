@@ -11,7 +11,7 @@ int8_t sub_144f389d0(uint32_t a1, struct s_144f389e0_1 *a2)
 
 int8_t sub_144f389e0(uint32_t a1, struct s_144f389e0_1 *a2)
 {
-    if (a1 != 0) {
+    if (__builtin_expect(!!(a1 != 0), 0)) {
         return 1;
     }
     return sub_1450903f0(a2->f0x24_32);

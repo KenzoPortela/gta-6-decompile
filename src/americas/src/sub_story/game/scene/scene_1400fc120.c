@@ -5,11 +5,11 @@
 int8_t sub_1400fc120(struct s_1400fc120_0 *a1)
 {
     uint8_t v1;
-    uint32_t v2, v3, v4, v5, v6, v7, v9;
+    int32_t v2, v3, v4, v5, v6, v7, v9;
     bool v8;
     uint64_t v10;
 
-    if (*(uint32_u *)&g_149ab8174 == *(uint32_u *)&g_149ab8178) {
+    if (__builtin_expect(!!(*(uint32_u *)&g_149ab8174 == *(uint32_u *)&g_149ab8178), 0)) {
         v1 = 0;
     } else {
         do {

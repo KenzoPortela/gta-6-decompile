@@ -11,7 +11,7 @@ float sub_1455bcc60(struct s_1455bcc60_0 *a1, uint32_t a2, int32_t a3, int32_t a
 
     v1 = as_f32(a5);
     v2 = (float)(int32_t)(uint32_t)a1->f0xd4_16 * 3.8910505e-7f;
-    if (!(v2 > 1e-6f)) {
+    if (__builtin_expect(!!(!(v2 > 1e-6f)), 1)) {
         v3 = 0x358637bd;
     } else {
         v3 = insert128(xmm0, as_u32(v2), 0, 32);

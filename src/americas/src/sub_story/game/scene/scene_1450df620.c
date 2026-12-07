@@ -26,7 +26,7 @@ void sub_1450df620(struct class_14655ce30 *a1)
         v4 = *(ptr_u *)(a1->f0x8_64 + v3 - 8);
         if (v4 == NULL) goto continue_b7;
         v5 = (uint64_t)a1->vt->vf17__purecall;
-        if (v5 != (uint64_t)class_14655ce30__vf17) {
+        if (__builtin_expect(!!(v5 != (uint64_t)class_14655ce30__vf17), 0)) {
             ((fn_t)v5)(a1, v4);
         } else {
             class_14655ce30__vf17((struct class_14655ce30 *)__noarg, v4);

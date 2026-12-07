@@ -11,7 +11,7 @@ void sub_144d9df60(struct s_144d9df60_0 *a1, struct s_144d9df60_1 *a2)
     uint8_t v5;
     uint128_t v8;
 
-    if ((a2->f0x18_8 & 1) != 0) {
+    if (__builtin_expect(!!((a2->f0x18_8 & 1) != 0), 0)) {
         v1 = 16;
         v2 = 0;
         v3 = 0;
@@ -22,7 +22,7 @@ void sub_144d9df60(struct s_144d9df60_0 *a1, struct s_144d9df60_1 *a2)
         v5 = a2->f0x18_8;
         v2 = sub_144d9e070(a2->f0x10_16, v5);
         v3 = sub_144d9e090(a2->f0x12_16, v5);
-        if ((a2->f0x1a_16 & 0x1e0) < 160) {
+        if (__builtin_expect(!!((a2->f0x1a_16 & 0x1e0) < 160), 0)) {
             v6 = 40;
             v7 = (void *)a1 + v6;
             *(uint64_u *)v7 = *(uint64_u *)v7 + 1;

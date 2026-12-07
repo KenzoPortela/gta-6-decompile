@@ -12,7 +12,7 @@ void sub_145541720(void *a1, uint32_t a2, void *a3)
     v1 = *(uint32_u *)a1;
     v2 = (uint32_t)(52 / (uint64_t)-a2) * 0x9e3779b9 + 0xb54cda56;
     v3 = ~a2;
-    if (a2 != -1) {
+    if (__builtin_expect(!!(a2 != -1), 1)) {
         for (;;) {
             v4 = v2 >> 2;
             v5 = (uint32_t)v3;

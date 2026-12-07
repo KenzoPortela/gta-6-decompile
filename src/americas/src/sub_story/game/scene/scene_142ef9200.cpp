@@ -111,7 +111,7 @@ void sub_142ef93a0(struct s_142ef93a0_0 *a1, void *a2, uint64_t a3, struct s_142
             v9 = ((struct s_142ef93a0_32 *)(((char *)((void *)v7)) + v8 * 96));
             v10 = v9->f0x0_32;
             v11 = v10 != 0;
-            if (((v10 == v4) | (v10 == 0)) != 0) {
+            if (__builtin_expect(!!(((v10 == v4) | (v10 == 0)) != 0), 1)) {
                 v7 = v9;
             } else {
                 v12 = ((char *)((void *)v7)) + 96;
@@ -139,14 +139,14 @@ void sub_142ef93a0(struct s_142ef93a0_0 *a1, void *a2, uint64_t a3, struct s_142
         v18 = a1->f0x208_32;
         v19 = (struct s_142ef93a0_32 *)a1->f0x210_64;
         v20 = v18 == 0;
-        if (!v20) {
+        if (__builtin_expect(!!(!v20), 1)) {
             v21 = *(uint32_u *)a2;
             v22 = v18 - 1;
             v23 = v21 & v22;
             v24 = v23 * 96;
             v25 = (uint64_t)v19 + v24;
             v26 = *(uint32_u *)v25;
-            if (v26 != v21) {
+            if (__builtin_expect(!!(v26 != v21), 0)) {
                 v27 = v26;
                 while (v27 != 0) {
                     v23 = ((uint32_t)((v25 - (uint64_t)v19 + 96) >> 5) * 0xaaaaaaab) & v22;
@@ -190,7 +190,7 @@ void sub_142ef93a0(struct s_142ef93a0_0 *a1, void *a2, uint64_t a3, struct s_142
             }
             for (;;) {
             L_b50:
-                if (v18 == (uint32_t)v23) {
+                if (__builtin_expect(!!(v18 == (uint32_t)v23), 1)) {
                     v35 = v18;
                     break;
                 }
@@ -333,7 +333,7 @@ void sub_142ef99e0(struct s_142ef99e0_0 *a1)
     uint128_t local_108;
     uint8_t local_f8[64];
 
-    if (a1->f0x40_64 == 0) {
+    if (__builtin_expect(!!(a1->f0x40_64 == 0), 1)) {
         return;
     }
     v1 = a1->f0x0_32;

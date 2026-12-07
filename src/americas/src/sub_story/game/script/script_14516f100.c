@@ -12,11 +12,11 @@ uint128_t sub_14516f100(struct class_14655f2f0 *a1, float a2, uint128_t a3, uint
     float v5;
 
     v1 = a5;
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 0)) {
         v2 = 0;
     } else {
         v3 = (uint64_t)a1->vt->vf4__purecall;
-        if (v3 != (uint64_t)class_14655f2f0__vf4) {
+        if (__builtin_expect(!!(v3 != (uint64_t)class_14655f2f0__vf4), 0)) {
             v4 = ((fn_t)v3)(a1, class_14655f2f0__vf4);
         } else {
             v4 = ((float (*)(FD_ANYARGS))class_14655f2f0__vf4)(a1, 208);

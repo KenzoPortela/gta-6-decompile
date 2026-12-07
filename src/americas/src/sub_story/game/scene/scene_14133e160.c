@@ -34,10 +34,10 @@ uint128_t sub_14133e160(struct s_14133e160_0 *a1, uint128_t a2, uint128_t a3, ui
 void sub_14133e200(uint64_t a1, struct s_14133e200_1 *a2, float a3, uint128_t a4)
 {
     uint64_t v1, v2, v9;
-    int32_t v3, v4;
+    uint32_t v3, v4;
     int64_t v5, v6, v7, v8;
 
-    if (a3 >= 0.0f) {
+    if (__builtin_expect(!!(a3 >= 0.0f), 0)) {
         if ((int32_t)a1 < 1) {
             v1 = 0;
         } else {

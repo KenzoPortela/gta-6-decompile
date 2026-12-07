@@ -18,7 +18,7 @@ struct s_145ef8ff0_0 *sub_145ef8ff0(struct s_145ef8ff0_0 *a1)
     v4 = *(v256_t *)&g_146177ac0;
     *(v256_u *)((void *)a1 + 140) = v3;
     *(v256_u *)((void *)a1 + 172) = v4;
-    a1->f0xcc_64 = 0x40a0000040c80000;
     a1->f0xd4_32 = 0x40a00000;
+    a1->f0xcc_64 = 0x40a0000040c80000;
     return a1;
 }

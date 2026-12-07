@@ -22,7 +22,7 @@ struct class_1462095a0 *class_1462095a0::deleting_dtor(uint32_t a2)
 
 void class_1462b03b0::sub_1426af010(void *a2)
 {
-    int32_t v1;
+    uint32_t v1;
     void *v2, *v8, *v11;
     uint32_t v3;
     uint64_t v4, v5, v6, v10;
@@ -71,7 +71,7 @@ void class_1462b03b0::sub_1426af010(void *a2)
 
 void class_1462b03b0::sub_1426af100()
 {
-    int32_t v1;
+    uint32_t v1;
     void *v2, *v8, *v11;
     uint32_t v3;
     uint64_t v4, v5, v10;

@@ -10,7 +10,7 @@
 
 void class_14639cab0__vf66(struct class_14639cab0 *self, struct s_1404ed450_1 *a2)
 {
-    uint32_t v1;
+    int32_t v1;
 
     if (a2 == NULL) {
         return;
@@ -19,7 +19,7 @@ void class_14639cab0__vf66(struct class_14639cab0 *self, struct s_1404ed450_1 *a
         return;
     }
     v1 = a2->f0x8_32 - 1;
-    if (v1 > 5) {
+    if (__builtin_expect(!!(v1 > 5), 0)) {
         return;
     }
     switch ((uint64_t)v1) {

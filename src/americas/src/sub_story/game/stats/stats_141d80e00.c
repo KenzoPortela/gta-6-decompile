@@ -6,7 +6,7 @@
 
 void sub_141d80e00(struct s_141d80e00_0 *a1, void *a2)
 {
-    uint32_t v1, v2, v3, v6, v7, v9;
+    int32_t v1, v2, v3, v6, v7, v9;
     uint64_t v4, v5, v8;
     uint8_t v10;
 

@@ -20,7 +20,7 @@ void sub_1459679d0(struct s_1459679d0_0 *a1, struct s_1459679d0_1 *a2)
         return;
     }
     v2 = v1->f0x314_32;
-    if (v2 < 2) {
+    if (__builtin_expect(!!(v2 < 2), 0)) {
         v3 = 760;
     } else {
         v4 = v2 - 2;

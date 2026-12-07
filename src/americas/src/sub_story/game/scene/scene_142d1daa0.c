@@ -5,8 +5,8 @@
 void sub_142d1daa0(uint64_t a1, struct s_142d1daa0_1 *a2)
 {
     if (a2 != NULL) {
-        a2->f0x8_32 = 0;
         a2->f0x0_64 = (uint64_t)&g_146370010;
+        a2->f0x8_32 = 0;
         a2->f0x10_64 = 0;
         a2->f0x18_32 = 0;
     }

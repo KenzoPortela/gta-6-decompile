@@ -13,7 +13,7 @@ uint64_t sub_142f74e90(uint32_t a1)
     uint32_t v8;
 
     v1 = *(ptr_u *)&g_1492dfbe8;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         return 0;
     }
     v2 = v1->f0x10_16;
@@ -30,7 +30,7 @@ uint64_t sub_142f74e90(uint32_t a1)
         v4 = v8 >= a1 ? v6 : ~v6 + v4;
         v5 = v8 < a1 ? (uint64_t)v7 + 32 : v5;
     } while ((int64_t)v4 > 0);
-    if (v5 != (uint64_t)v3 + ((uint32_t)v2 << 5) && *(uint32_u *)v5 == a1) {
+    if (__builtin_expect(!!(v5 != (uint64_t)v3 + ((uint32_t)v2 << 5) && *(uint32_u *)v5 == a1), 0)) {
         return v5 + 8;
     }
     return 0;

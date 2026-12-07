@@ -17,7 +17,7 @@ void *sub_1455ad9d0(struct s_1455ad9d0_0 *a1)
         v4 = (uint64_t)a1 + (v2 << 2) + 8;
         v5 = *(uint32_u *)v4;
         v6 = (int32_t)(v5 - v3) < 0;
-        if (v5 == v3) {
+        if (__builtin_expect(!!(v5 == v3), 0)) {
             v7 = atomic_cas32((uint64_t)&a1->f0x4_32, v1, v5);
             v8 = v1 == v7;
             v9 = v8 ? (uint64_t)v1 : (uint64_t)v7;

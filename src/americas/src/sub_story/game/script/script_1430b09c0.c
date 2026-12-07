@@ -115,7 +115,7 @@ uint64_t sub_1430b0b40(uint32_t a1)
     uint64_t v3, v4, v5;
     uint32_t v7;
 
-    if (a1 == 0) {
+    if (__builtin_expect(!!(a1 == 0), 0)) {
         return 0;
     }
     v1 = *(uint16_u *)&g_147f05680;
@@ -132,7 +132,7 @@ uint64_t sub_1430b0b40(uint32_t a1)
         v3 = v7 >= a1 ? v5 : ~v5 + v3;
         v4 = v7 < a1 ? (uint64_t)v6 + 24 : v4;
     } while ((int64_t)v3 > 0);
-    if (v4 != (uint64_t)v2 + (uint64_t)v1 * 24 && *(uint32_u *)v4 == a1) {
+    if (__builtin_expect(!!(v4 != (uint64_t)v2 + (uint64_t)v1 * 24 && *(uint32_u *)v4 == a1), 0)) {
         return v4 + 8;
     }
     return 0;

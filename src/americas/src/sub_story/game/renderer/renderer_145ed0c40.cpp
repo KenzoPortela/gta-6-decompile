@@ -10,7 +10,7 @@ void class_1463b6648::sub_145ed0c40()
     uint8_t v3;
 
     v1 = this->f0xf0_8;
-    if (v1 <= -1) {
+    if (__builtin_expect(!!(v1 <= -1), 1)) {
         v2 = this->f0x64_32;
         if (v2 >= 1) {
             v3 = *(uint8_t *)(((char *)((void *)this)) + (uint64_t)(uint32_t)(v2 - 1) * 24 + 120);

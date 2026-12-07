@@ -4,7 +4,7 @@
 
 int32_t sub_141ba5b00(int32_t a1)
 {
-    if (a1 > 181545985) {
+    if (__builtin_expect(!!(a1 > 181545985), 0)) {
         if (a1 > 1525092348) {
             if (a1 == 1525092349) {
                 return 6;

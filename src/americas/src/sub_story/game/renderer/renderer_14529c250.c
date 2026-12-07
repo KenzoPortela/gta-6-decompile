@@ -102,7 +102,7 @@ void sub_14529c2a0(void *a1, void *a2, void *a3, uint32_t a4)
             ((fn_t)v14)();
         }
     }
-    if (*(uint32_u *)&g_147f0a3e0 == a4) {
+    if (__builtin_expect(!!(*(uint32_u *)&g_147f0a3e0 == a4), 0)) {
         v15 = *(uint64_u *)&g_147f0a3e8;
         if (v15 != 0) {
             ((fn_t)v15)(a1, a2, a3); return;

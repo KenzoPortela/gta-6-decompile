@@ -50,8 +50,8 @@ void class_1462fa9e0::vf1()
         if (((uint8_t (*)(FD_ANYARGS))this->vt->vf10)(this, v6)   == 0) goto continue_b7;
         v7 = VCALL(v6, 6)(v6);
         if (v7 != 0) {
-            v8 = this->f0x18_16;
             v9 = (void *)this->f0x10_64;
+            v8 = this->f0x18_16;
             this->f0x18_16 = v8 + 1;
             *(uint64_u *)(((char *)(v9)) + ((uint64_t)v8 << 3)) = v7;
         }
@@ -83,7 +83,7 @@ uint64_t class_1462fa9e0::vf2()
         if (v6 == NULL) goto continue_b5;
         v7 = ((struct s_140245e50_32 *)(*(ptr_u *)&g_1492e0468));
         v1 = (void *)sub_142f62e00(v7->f0x4c_32, ((void *)(v7->f0x50_64)), v6->f0x8_32);
-        if (v1 != NULL) {
+        if (__builtin_expect(!!(v1 != NULL), 1)) {
             v1 = (void *)VCALL(v1, 7)(v1, v6);
         }
     continue_b5:
@@ -136,7 +136,7 @@ int8_t class_1462fa9e0__vf10(uint64_t a1, void *a2)
     uint8_t v1;
     uint64_t v2;
 
-    if (a2 == NULL) {
+    if (__builtin_expect(!!(a2 == NULL), 0)) {
         v1 = 0;
     } else {
         v2 = VCALL(a2, 11)(a2, 3);

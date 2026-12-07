@@ -31,9 +31,9 @@ float sub_144f7c510(struct s_1400f0100_0 *a1, struct s_144f7c510_1 *a2, uint32_t
     *(uint64_u *)local_258 = 64;
     sub_1400f0100(a1, a2->f0x0_32, local_258);
     v1 = *(uint32_u *)&local_258[4];
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = a2->f0x8_32;
-        if (v2 != 0) {
+        if (__builtin_expect(!!(v2 != 0), 0)) {
             v3 = sub_140252c30(a1, v2);
             if (v3 == 0) {
                 v4 = v1;
@@ -51,7 +51,7 @@ float sub_144f7c510(struct s_1400f0100_0 *a1, struct s_144f7c510_1 *a2, uint32_t
         v6 = a2->f0x10_32;
         v7 = 1.0f / (float)(int64_t)(uint64_t)(uint32_t)v4;
         v8 = insert128(0x3f800000, as_u32(v7), 0, 32);
-        if (v6 != 0) {
+        if (__builtin_expect(!!(v6 != 0), 0)) {
             v9 = (float)(int64_t)(uint64_t)(v6 >= (uint32_t)v4 ? (uint32_t)v4 : v6);
             v8 = insert128(0x3f800000, as_u32(1.0f / as_f32((uint32_t)v_select32x4(insert128(__clobbered_xmm2, (uint32_t)-(int32_t)(v9 < v7), 0, 32), v8, insert128(0x3f800000, as_u32(f32_min_x86(1.0f, v9)), 0, 32)))), 0, 32);
         } else {
@@ -76,7 +76,7 @@ float sub_144f7c510(struct s_1400f0100_0 *a1, struct s_144f7c510_1 *a2, uint32_t
     }
     *(uint32_u *)&local_258[4] = 0;
     v14 = *(uint64_u *)&local_258[8];
-    if ((uint64_t)local_248 != v14 && v14 != 0) {
+    if (__builtin_expect(!!((uint64_t)local_248 != v14 && v14 != 0), 1)) {
         sub_144d9c130(v14);
     }
     return as_f32((uint32_t)v13);
@@ -104,7 +104,7 @@ void *sub_144f7c720(uint64_t a1)
     uint8_t v1;
 
     v1 = *(uint8_t *)((a1 & 0xfffffffffffffff0) + 48);
-    if (v1 != 2) {
+    if (__builtin_expect(!!(v1 != 2), 0)) {
         return v1 == 3 ? (void *)&g_148fe61e0 : NULL;
     }
     return (void *)&g_14a020cb0;
@@ -166,10 +166,10 @@ float sub_144f7c750(uint32_t a1, uint64_t a2, uint128_t a3, struct s_144f7c750_3
         v7 = v7 - 8;
     } while (v7 != 0);
     v15 = f32_unordered(as_f32((uint32_t)v6), 0.0f);
-    if (f32_lessgreater(as_f32((uint32_t)v6), 0.0f) || v15) {
+    if (__builtin_expect(!!(f32_lessgreater(as_f32((uint32_t)v6), 0.0f) || v15), 0)) {
         v16 = as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f < as_f32((uint32_t)a3)), a3, v6));
         v17 = f32_min_x86(v3, v16) * (v3 * v1) / (v2 * v16);
-        if (v5 > 0.0f) {
+        if (__builtin_expect(!!(v5 > 0.0f), 0)) {
             v18 = f32_min_x86(v4 / v5, 1.0f);
         } else {
             v18 = 0.0f;

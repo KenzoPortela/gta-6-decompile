@@ -28,7 +28,7 @@ uint64_t sub_1405e8990(struct s_1405e8990_0 *a1, struct s_1405e8990_1 *a2, uint6
     uint64_t v3, v4, v5;
 
     v1 = (struct s_1405e8990_32 *)sub_1405e63c0(a2->f0x8_32, a2->f0x10_64, a1->f0x20_32);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         return (uint64_t)v1;
     }
     v2 = v1->f0x4_32;
@@ -54,7 +54,7 @@ void *sub_1405e89f0(uint32_t a1)
 {
     uint64_t v1, v5;
     uint32_t v2;
-    uint8_t v3;
+    int8_t v3;
     uint16_t v4;
 
     v1 = (uint64_t)((a1 >> 17) & 0x1f) * 568;

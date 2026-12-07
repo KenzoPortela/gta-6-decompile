@@ -14,7 +14,7 @@ int8_t sub_141345690(struct s_141345690_0 *a1)
     v2 = *(uint64_u *)&g_14abce178;
     v3 = (struct s_141345690_33 *)v1->f0x0_64;
     local_10 = (uint64_t)v3;
-    if (((v2 + 0x1fffff >= (uint64_t)v3) & (v2 <= (uint64_t)v3)) == 1) {
+    if (__builtin_expect(!!(((v2 + 0x1fffff >= (uint64_t)v3) & (v2 <= (uint64_t)v3)) == 1), 0)) {
         v4 = *(uint64_u *)&g_14abce1e8;
         v5 = (uint64_t)&local_10 - v4;
         if (((v5 > 0xffffff) | ((uint64_t)&local_10 < v4)) == 0) {
@@ -32,7 +32,7 @@ int32_t sub_141345720(struct s_141345720_0 *a1, void *a2)
 {
     uint64_t rax;
 
-    if (a2 != NULL) {
+    if (__builtin_expect(!!(a2 != NULL), 1)) {
         rax = VCALL(a2, 12)(a2, *(uint64_u *)(*(uint64_u *)(a1->f0x28_64 + 56) + 152));
         a1 = (struct s_141345720_0 *)__clobbered_rcx;
     }

@@ -16,7 +16,7 @@ void class_146195668::sub_14293ece0()
     struct class_1463012d0 *v5, *v6, *v7;
     struct s_145c601d0_0 *v8;
 
-    if (this->f0x10_64 != 0) {
+    if (__builtin_expect(!!(this->f0x10_64 != 0), 0)) {
         v1 = ((char *)((void *)this)) + 8;
         sub_145c8f5f0(((struct s_1419c5fc0_1 *)(v1)));
         *(uint128_u *)v1 = 0;
@@ -47,7 +47,7 @@ void class_146195668::sub_14293ece0()
         this->f0x2a0_64 = 0;
     }
     v8 = (struct s_145c601d0_0 *)this->f0x2b0_64;
-    if (v8 != NULL) {
+    if (__builtin_expect(!!(v8 != NULL), 0)) {
         if (this->f0x2b8_8 == 1) {
             sub_145c601d0(v8);
             ((void (*)(FD_ANYARGS))sub_144d9c130)(v8, 112);

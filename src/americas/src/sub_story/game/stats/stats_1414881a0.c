@@ -8,8 +8,8 @@ int8_t sub_1414881a0(int32_t a1, void *a2, void *a3, float a4)
     uint128_t v2, v5, v6, v7, v8, v10, v11, v13, v14, v15;
     int64_t v3, v4;
 
-    v1 = a4 * a4;
     v2 = *(uint128_t *)a3;
+    v1 = a4 * a4;
     v3 = (uint32_t)(~(a1 >> 31) & a1);
     v4 = 0xffffffffffffffff;
     for (;;) {

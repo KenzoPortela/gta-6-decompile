@@ -6,7 +6,7 @@
 
 void sub_145077080(struct s_1450770a0_0 *a1, uint64_t a2, uint128_t a3)
 {
-    if (a2 != 0) {
+    if (__builtin_expect(!!(a2 != 0), 0)) {
         sub_145079060(a1, a2); return;
     }
     sub_1450770a0(a1, a3); return;

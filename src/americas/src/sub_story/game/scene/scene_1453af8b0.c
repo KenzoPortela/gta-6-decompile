@@ -44,15 +44,15 @@ int16_t sub_1453af8b0(struct s_1453af8b0_0 *a1, struct s_1453af8b0_1 *a2)
             v27 = *(uint128_t *)v1;
             v28 = (void *)a1 + 16;
             v29 = v_shuffle32x4(v27, *(uint128_u *)v28, 0, 1, 2, 7);
-            *(uint128_t *)v28 = v27;
             v30 = *(uint128_t *)v3;
+            *(uint128_t *)v28 = v27;
             *(uint128_t *)v28 = v29;
             v31 = (void *)a1 + 32;
             *(uint128_t *)v31 = v_shuffle32x4(v30, *(uint128_u *)v31, 0, 1, 2, 7);
         }
     }
     v32 = a2->f0x50_f32;
-    if (!(v32 >= 1.0f) || !(130.0f >= v32)) {
+    if (__builtin_expect(!!(!(v32 >= 1.0f) || !(130.0f >= v32)), 0)) {
         v32 = as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(v32 < 1.0f), u128(0x3f8000003f800000, 0x3f8000003f800000), insert128(0x43020000, as_u32(f32_min_x86(130.0f, v32)), 0, 32)));
     }
     a1->f0x50_f32 = v32;

@@ -62,8 +62,8 @@ void sub_1412bce40(void)
     *(v256_u *)&g_1497df510 = *(v256_u *)&g_1497df390;
     v9 = *(v256_u *)&g_14877df70;
     *(uint8_t *)&g_1497df83c = *(uint8_t *)&g_1497df839;
-    v10 = *(uint8_t *)&g_1497df83f;
     *(v256_u *)&g_14877dfd0 = v9;
+    v10 = *(uint8_t *)&g_1497df83f;
     if (v10 == 1) {
         *(uint8_t *)&g_1497df839 = 0;
     }
@@ -73,8 +73,8 @@ void sub_1412bce40(void)
     *(v256_u *)&g_1497df590 = *(v256_u *)&g_1497df410;
     v11 = *(v256_u *)&g_14877df90;
     *(uint8_t *)&g_1497df83d = *(uint8_t *)&g_1497df83a;
-    v12 = *(uint8_t *)&g_1497df840;
     *(v256_u *)&g_14877dff0 = v11;
+    v12 = *(uint8_t *)&g_1497df840;
     if (v12 == 1) {
         *(uint8_t *)&g_1497df83a = 0;
     }

@@ -8,7 +8,7 @@ int8_t sub_1418f9530(struct s_1418f9530_0 *a1, void *a2, void *a3, uint64_t a4)
         v52, v53, v54, v55, v61, v62, v63, v64, v65, v67, v68, v69;
     void *v2, *v4, *v6, *v8, *v10, *v12, *v14, *v39;
     uint8_t v20, v37;
-    uint64_t v21, v22, v23, v24, v26, v28, v30, v32, v34, v36, v40, v43, v44, v56, v59, v60;
+    int64_t v21, v22, v23, v24, v26, v28, v30, v32, v34, v36, v40, v43, v44, v56, v59, v60;
     uint32_t v25, v27, v29, v31, v33, v35;
     float v41, v42, v50, v57, v58, v66;
     uint64_t local_410;
@@ -92,8 +92,8 @@ int8_t sub_1418f9530(struct s_1418f9530_0 *a1, void *a2, void *a3, uint64_t a4)
     }
     *(uint128_t *)(v22 + ((uint32_t)v21 << 4) + 16) = *(uint128_t *)v2;
     local_2a8 = v19;
-    local_298 = v5;
     local_2b8 = v16;
+    local_298 = v5;
     local_2c8 = u128(0x358637bd358637bd, 0x358637bd358637bd);
     if ((uint8_t)sub_1418f9ba0(&local_298, &local_2a8, &local_2b8, &local_2c8) == 0) {
         v25 = v24;

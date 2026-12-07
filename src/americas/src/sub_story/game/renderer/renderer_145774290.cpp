@@ -27,12 +27,12 @@ void class_1461b5c70::vf24()
     v1 = (struct s_1415b9610_0 *)this->f0xf8_64;
     v2 = sub_140299090(v1);
     v3 = this->f0x100_64;
-    if ((uint8_t)v2 == 0) {
+    if (__builtin_expect(!!((uint8_t)v2 == 0), 0)) {
         if ((uint8_t)sub_140299090(((void *)(v3))) == 0) goto L_b6;
     }
     if ((uint32_t)sub_145774390(v1, v3) != 0) {
         v4 = (struct s_1415b9610_0 *)this->f0xf8_64;
-        if ((uint8_t)sub_140299090(v4) == 0) {
+        if (__builtin_expect(!!((uint8_t)sub_140299090(v4) == 0), 0)) {
             sub_14260ddb0(&local_24, this->f0x100_64, 0);
             v5 = ((int32_t (*)(FD_ANYARGS))sub_1426179d0)(this->f0x100_64, local_24, 0);
         } else {
@@ -96,7 +96,7 @@ void sub_145774470(void *a1, uint32_t a2, uint32_t a3)
     struct s_1457744e0_0 *v2;
 
     v1 = (struct class_1461a8ef0 *)sub_144f97130(16);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = ((struct s_1457744e0_0 *)(((char *)(a1)) + 24));
         v1 = NULL;
     } else {
@@ -119,7 +119,7 @@ void sub_1457744e0(struct s_1457744e0_0 *a1, struct class_1461a8ef0 *a2)
     struct class_1461a8ef0 *v1;
 
     v1 = (struct class_1461a8ef0 *)a1->f0x1f0_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v1->vt->vf0(v1, 1);
     }
     a1->f0x1f0_64 = (uint64_t)a2;

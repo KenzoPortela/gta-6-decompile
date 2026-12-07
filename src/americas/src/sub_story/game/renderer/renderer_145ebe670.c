@@ -11,8 +11,8 @@
 
 void sub_145ebe670(void)
 {
-    *(ptr_u *)&g_147b98488 = (void *)sub_145400190;
     *(ptr_u *)&g_1498cc0e0 = (void *)&g_147b98488;
+    *(ptr_u *)&g_147b98488 = (void *)sub_145400190;
     *(ptr_u *)&g_147b98490 = (void *)sub_1407e92f0;
     return;
 }

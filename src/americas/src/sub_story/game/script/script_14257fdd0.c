@@ -43,7 +43,7 @@ uint64_t sub_14257fe20(void *a1, uint16_t a2)
             v2 = (void *)(v6 < 0x3a9aa10e ? (uint64_t)v5 + 24 : (uint64_t)v2);
         } while ((int64_t)v3 > 0);
     }
-    if ((uint64_t)v2 == (uint64_t)a1 + v1 * 24) {
+    if (__builtin_expect(!!((uint64_t)v2 == (uint64_t)a1 + v1 * 24), 0)) {
         return 0;
     }
     return *(uint32_u *)v2 == 0x3a9aa10e ? (uint64_t)v2 + 8 : 0;

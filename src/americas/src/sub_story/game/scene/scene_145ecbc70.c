@@ -6,7 +6,7 @@ void *sub_145ecbc70(uint32_t a1, void *a2, int32_t a3)
 {
     uint64_t v1, v2;
 
-    if (a3 > 254) {
+    if (__builtin_expect(!!(a3 > 254), 1)) {
         return NULL;
     }
     if (a1 == 0) {

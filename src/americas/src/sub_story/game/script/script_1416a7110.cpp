@@ -18,15 +18,15 @@ void class_14637ffc0::dtor()
 
     this->vt = ((struct class_14637ffc0_vtbl *)((void *)&g_14637ffc0));
     v1 = (void *)this->f0x68_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         VCALL(v1, 0)(v1, 1);
     }
     v2 = (void *)this->f0x70_64;
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 0)) {
         VCALL(v2, 0)(v2, 1);
     }
     v3 = (void *)this->f0x78_64;
-    if (v3 != NULL) {
+    if (__builtin_expect(!!(v3 != NULL), 0)) {
         VCALL(v3, 0)(v3, 1); return;
     }
     return;

@@ -8,11 +8,11 @@ void *class_14639afb0::vf14(void *a2)
     uint64_t v1;
     void *v2;
 
-    if (this->f0x23_8 == 1) {
+    if (__builtin_expect(!!(this->f0x23_8 == 1), 0)) {
         v1 = 0x100000001;
     } else {
         v2 = (void *)this->f0x8_64;
-        if (v2 != NULL) {
+        if (__builtin_expect(!!(v2 != NULL), 1)) {
             VCALL(v2, 14)(v2);
             return a2;
         }

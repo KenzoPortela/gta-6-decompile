@@ -11,7 +11,7 @@ void sub_1420db100(struct s_1420db100_0 *a1)
     uint8_t v1;
     uint64_t v2;
 
-    if (a1 != NULL) {
+    if (__builtin_expect(!!(a1 != NULL), 0)) {
         v1 = a1->f0x30_8;
         v2 = v1 != 2 ? (v1 == 3 ? (uint32_t)0x34d90761 : 0xe4df46d5) : 0xdd245b9c;
     } else {

@@ -73,7 +73,7 @@ L_b6:
     v6 = (struct s_141dbdd70_1 *)sub_14504c1b0();
     sub_141dbdd70(*(uint64_u *)&g_148f05d50, v6);
     v7 = (struct s_1425ca5d0_0 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(3296, 16);
-    if (v7 == NULL) {
+    if (__builtin_expect(!!(v7 == NULL), 0)) {
         v8 = *(ptr_u *)&g_148f05d40;
         if (v8 == NULL) {
             return;

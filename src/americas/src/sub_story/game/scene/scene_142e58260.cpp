@@ -151,7 +151,7 @@ void class_14638b550::vf6()
     struct s_142e584e0_33 *v4, *v11;
     void *v6, *v7, *v14, *v15, *v21, *v22, *v26;
     uint64_t v8, v9, v16, v17, v23, v24, v25;
-    int32_t v13;
+    uint32_t v13;
 
     v1 = ((struct s_140ed14d0_32 *)(*(ptr_u *)&g_1499f7748));
     if (v1 == NULL) {
@@ -202,7 +202,7 @@ void class_14638b550::vf6()
                 v19 = *(uint32_u *)(((char *)(v14)) + ((uint64_t)v18 << 2));
                 v11 = ((struct s_140ed14d0_33 *)(((char *)(v15)) + v19));
                 v20 = *(uint32_u *)((v19 != 0 ? (uint64_t)v11 : (uint64_t)v19) + 32);
-                if (v20 == v2) {
+                if (__builtin_expect(!!(v20 == v2), 0)) {
                     v3 = v12;
                     break;
                 }
@@ -442,7 +442,7 @@ void sub_142e58960(struct s_142e58960_0 *a1, uint32_t a2)
     v1 = a2;
     v2 = (struct s_142e58960_32 *)sub_144d9c140(8, (v1 << 3) + (v1 << 4));
     v3 = a1->f0x4_32;
-    if (v3 != 0) {
+    if (__builtin_expect(!!(v3 != 0), 1)) {
         v4 = (struct s_142e58960_32 *)a1->f0x8_64;
         local_74 = a2;
         local_60 = (uint64_t)a1;
@@ -456,12 +456,12 @@ void sub_142e58960(struct s_142e58960_0 *a1, uint32_t a2)
             v6->f0x0_64 = v7->f0x0_64;
             *(uint128_u *)&v6->f0x8_32 = 0;
             v8 = v7->f0xc_32;
-            if (v8 != 0 && v7->f0x8_32 == 0) {
+            if (__builtin_expect(!!(v8 != 0 && v7->f0x8_32 == 0), 1)) {
                 v6->f0x10_64 = 0;
                 v6->f0x8_32 = 0;
                 v9 = sub_144d9c140(8, ((uint64_t)v8 << 3) + ((uint64_t)v8 << 5));
                 v6->f0x10_64 = v9;
-                if (v9 == 0) {
+                if (__builtin_expect(!!(v9 == 0), 1)) {
                     __trap("bp");
                 }
                 v6->f0x8_32 = v8;
@@ -505,8 +505,8 @@ void sub_142e58960(struct s_142e58960_0 *a1, uint32_t a2)
             if (v21 != 0) {
                 sub_144d9c130(v21);
             }
-            v6->f0x10_64 = 0;
             v6->f0x10_64 = v7->f0x10_64;
+            v6->f0x10_64 = 0;
             v7->f0x10_64 = 0;
             v7->f0x8_32 = 0;
         continue_b18:

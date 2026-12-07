@@ -74,8 +74,8 @@ uint64_t sub_142e0a140(void *a1, void *a2, void *a3, float a4, uint32_t a5)
     local_c8 = v2;
     local_e8 = v1;
     v4 = sub_142e0a340(&local_c8, &local_d8, &local_e8);
-    v5 = *(uint128_t *)a3;
     local_108 = v3;
+    v5 = *(uint128_t *)a3;
     local_f8 = v2;
     local_118 = v5;
     if ((uint8_t)v4 == (uint8_t)sub_142e0a340(&local_f8, &local_108, &local_118)) {
@@ -120,8 +120,8 @@ int8_t sub_142e0a340(void *a1, void *a2, void *a3)
     uint128_t local_18;
 
     v1 = *(uint128_t *)a3;
-    v2 = *(uint128_t *)a1;
     local_28 = *(uint128_t *)a2;
+    v2 = *(uint128_t *)a1;
     local_18 = v2;
     local_38 = v1;
     return sub_142e0a380(&local_18, &local_28, &local_38);
@@ -511,14 +511,18 @@ int8_t sub_142e0aa80(void *a1, void *a2, void *a3, void *a4)
         return 0;
     }
     v7 = *(uint128_t *)a2;
-    local_98 = v2;
     local_88 = v1;
+    local_98 = v2;
     local_a8 = v7;
     sub_142e0abc0(&local_88, &local_98, &local_78, &local_a8);
     v8 = v_fsub32x4(v7, local_78);
     v9 = v_shuffle32x4(v_fmul32x4(v8, v8), 0, 0, 1, 2, 7);
     v10 = v_fadd32x4(v_shuffle32x4(v9, v9, 0, 2, 4, 6), v_shuffle32x4(v9, v9, 1, 3, 5, 7));
-    if (!(1e-6f > as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v10, v10, 0, 2, 4, 6), v_shuffle32x4(v10, v10, 1, 3, 5, 7))))) {
+    if (!(!(1e-6f > as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v10, v10, 0, 2, 4, 6), v_shuffle32x4(v10, v10, 1, 3, 5, 7)))))) {
+        *(uint32_u *)a3 = 0;
+        *(uint32_u *)a4 = 0;
+        rax = 0;
+    } else {
         v11 = *(uint128_t *)(((char *)(a1)) + 80);
         v12 = v_shuffle32x4(v_fmul32x4(v11, v11), 0, 0, 1, 2, 7);
         v13 = v_fadd32x4(v_shuffle32x4(v12, v12, 0, 2, 4, 6), v_shuffle32x4(v12, v12, 1, 3, 5, 7));
@@ -529,10 +533,6 @@ int8_t sub_142e0aa80(void *a1, void *a2, void *a3, void *a4)
         v15 = v_fmul32x4(rsqrtps(v6), v_fmul32x4(v3, v8));
         *(uint32_u *)a4 = v_fadd32x4(v_shuffle32x4(v14, v14, 0, 2, 4, 6), v_shuffle32x4(v14, v14, 1, 3, 5, 7));
         *(uint32_u *)a3 = v_fadd32x4(v_shuffle32x4(v15, v15, 0, 2, 4, 6), v_shuffle32x4(v15, v15, 1, 3, 5, 7));
-    } else {
-        *(uint32_u *)a3 = 0;
-        *(uint32_u *)a4 = 0;
-        rax = 0;
     }
     return 1;
 }

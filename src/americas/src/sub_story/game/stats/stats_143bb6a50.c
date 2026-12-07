@@ -11,7 +11,7 @@ int8_t sub_143bb6a50(void)
     v1 = *(ptr_u *)&g_14929bbc0;
     if (v1 != NULL) {
         v2 = 1;
-        if (v1->f0x28_16 != 0 || v1->f0x38_16 != 0) {
+        if (__builtin_expect(!!(v1->f0x28_16 != 0 || v1->f0x38_16 != 0), 0)) {
             return v2;
         }
     }

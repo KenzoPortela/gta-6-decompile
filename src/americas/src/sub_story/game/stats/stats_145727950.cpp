@@ -21,7 +21,7 @@ int32_t sub_145727950(struct s_1457279c0_0 *a1, struct s_1457279c0_1 *a2)
 void *class_146509520__vf26(uint64_t a1, void *a2)
 {
     *(uint32_u *)a2 = 0;
-    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
         sub_1455db994();
     }
     if (*(uint64_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5192) == 0) {
@@ -75,7 +75,7 @@ int32_t class_146505a00::vf17(struct s_145727aa0_1 *a2)
     uint8_t v7;
 
     v1 = a2->f0x110_32;
-    if (((uint8_t)v1 & 2) != 0) {
+    if (__builtin_expect(!!(((uint8_t)v1 & 2) != 0), 0)) {
         a2->f0x110_32 = v1 | 1;
         a2->f0x20_16 = 25;
         v2 = ((char *)((void *)this)) + 48;
@@ -90,7 +90,7 @@ int32_t class_146505a00::vf17(struct s_145727aa0_1 *a2)
             VCALL(v6, 9)(v6);
         }
     }
-    if (a2->f0x100_32 != 0 && a2->f0x104_32 != 0) {
+    if (__builtin_expect(!!(a2->f0x100_32 != 0 && a2->f0x104_32 != 0), 0)) {
         a2->f0x108_64 = a2->f0x100_64;
     }
     v7 = a2->f0x21_8;
@@ -109,14 +109,14 @@ void *sub_145727b30(struct s_145727b30_0 *a1, void *a2)
     uint32_t local_3c;
 
     v1 = ((struct s_1400016d0_33 *)(*(ptr_u *)(*(uint64_u *)a2 + 2192)));
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = 0;
     } else {
         sub_141777370(&local_3c, v1);
         v2 = local_3c;
     }
     v3 = a1->f0x10_16;
-    if (v3 == 0) {
+    if (__builtin_expect(!!(v3 == 0), 0)) {
         return NULL;
     }
     v4 = 0;
@@ -143,7 +143,7 @@ int32_t sub_145727c00(void *a1, uint32_t a2, struct s_145727c00_2 *a3)
     uint64_t v2, v4, v5;
     uint8_t v3;
 
-    if ((uint16_t)a2 != 0) {
+    if (__builtin_expect(!!((uint16_t)a2 != 0), 0)) {
         v1 = (struct s_14189ace0_0 *)sub_14189aa80(((struct s_140003730_35 *)(*(uint64_u *)(*(uint64_u *)a1 + 72))), ((void *)(*(uint64_u *)(a3->f0x0_64 + 2192))));
         v2 = (rbx & 0xffffffffffffff00) | 1;
         if (v1 == NULL) {

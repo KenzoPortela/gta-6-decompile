@@ -9,7 +9,7 @@ int8_t class_146687200::vf12()
     uint8_t v2;
 
     v1 = this->vt->vf6(this);
-    if ((uint32_t)v1 == 2) {
+    if (__builtin_expect(!!((uint32_t)v1 == 2), 0)) {
         v2 = 1;
     } else {
         v3 = this->vt->vf6(this);

@@ -15,8 +15,8 @@ void sub_1428c19e0(struct s_1428c19e0_0 *a1, uint32_t a2, uint32_t a3)
             v2 = (void *)a1->f0x8_64;
             a1->f0x4_32 = v1 + 1;
             *(uint32_u *)(v2 + ((uint64_t)v1 << 2)) = a2;
-            v3 = a1->f0x14_32;
             v4 = (void *)a1->f0x18_64;
+            v3 = a1->f0x14_32;
             a1->f0x14_32 = v3 + 1;
             *(uint32_u *)(v4 + ((uint64_t)v3 << 2)) = a3;
         }

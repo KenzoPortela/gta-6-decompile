@@ -13,7 +13,7 @@ void *sub_14559ffe0(void *a1, struct s_14559ffe0_1 *a2, struct s_142119c40_2 *a3
 
     *(uint32_u *)a1 = 0xffffffff;
     v1 = a2->f0x4_32;
-    if (v1 < 1) {
+    if (__builtin_expect(!!(v1 < 1), 1)) {
         return sub_142119c40(a1, a2, a3);
     }
     v2 = 0;

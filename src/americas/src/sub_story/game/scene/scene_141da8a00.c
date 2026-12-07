@@ -17,7 +17,7 @@ void sub_141da8a00(struct s_141da8a00_0 *a1, struct s_141da8a00_1 *a2, void *a3,
     v2 = (uint8_t)v1 & 0x7f;
     v3 = v1 >> 7;
     v4 = a1->f0x0_32;
-    if (v4 == 0) {
+    if (__builtin_expect(!!(v4 == 0), 1)) {
         __trap("bp");
     }
     v5 = (void *)a1->f0x8_64;
@@ -69,8 +69,8 @@ void sub_141da8a00(struct s_141da8a00_0 *a1, struct s_141da8a00_1 *a2, void *a3,
         *(uint8_t *)(v8 + v21) = v2;
         a1->f0x4_32 = a1->f0x4_32 + 1;
         v22 = (v7 << 4) | v21;
-        v23 = (void *)a1->f0x8_64;
         v24 = a1->f0x0_32 << 4;
+        v23 = (void *)a1->f0x8_64;
         if (v22 != v24) {
             v25 = v22;
             for (;;) {

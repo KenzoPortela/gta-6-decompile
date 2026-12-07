@@ -10,12 +10,12 @@ void sub_145521470(struct class_1461fd2a8 *a1, uint32_t a2)
     uint128_t v4, v6, v11;
     uint64_t v5, v7, v8, v9, v10, v12, v15, v16, v17, v20, v21;
 
-    if ((a1->f0x10_8 & 4) == 0) {
+    if (__builtin_expect(!!((a1->f0x10_8 & 4) == 0), 0)) {
         return;
     }
     a1->f0xc8_32 = a2;
     v1 = a1->f0xc4_32;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = (v1 + 3) & 0xfffffffc;
         v3 = *(ptr_u *)(a1->f0x98_64 + 16);
         v4 = v1 - 1;
@@ -28,10 +28,10 @@ void sub_145521470(struct class_1461fd2a8 *a1, uint32_t a2)
         do {
             v11 = v_eq32x4(v6, v_umin32x4(v6, v_shuffle32x4(v4, v4, 0, 0, 0, 0)));
             v12 = (mulhi_u64(v5 >> 2, 0x2c0b02c0b02c0b03) >> 4) * 0x3ff0;
-            if (((uint8_t)v11 & 1) != 0) {
+            if (__builtin_expect(!!(((uint8_t)v11 & 1) != 0), 0)) {
                 *(uint32_u *)(*(uint64_u *)(v3 + (((uint32_t)v5 / 372) << 4)) + (v7 - v12)) = a2;
             }
-            if (((uint8_t)(v11 >> 32) & 1) != 0) {
+            if (__builtin_expect(!!(((uint8_t)(v11 >> 32) & 1) != 0), 1)) {
                 *(uint32_u *)(*(uint64_u *)(v3 + (((uint32_t)v5 / 372) << 4)) + (v8 - v12)) = a2;
             }
             if (((uint8_t)(v11 >> 64) & 1) != 0) {

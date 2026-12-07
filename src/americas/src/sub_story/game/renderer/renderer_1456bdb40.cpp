@@ -9,7 +9,7 @@ int32_t class_1464729c0::vf3(struct s_140003730_35 *a2, uint8_t a3, struct s_140
 {
     uint32_t v1;
 
-    if ((a3 & 4) == 0) {
+    if (__builtin_expect(!!((a3 & 4) == 0), 0)) {
         return 0;
     }
     v1 = this->f0x8_32;

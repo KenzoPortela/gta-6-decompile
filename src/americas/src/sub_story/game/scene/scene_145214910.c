@@ -8,7 +8,7 @@ int32_t sub_145214910(void *a1, uint64_t a2, uint8_t a3)
     uint64_t rax;
     uint32_t v1;
     uint64_t v2;
-    int8_t v3;
+    uint8_t v3;
 
     if ((uint8_t)a2 > 30) {
         v1 = (rax & 0xffffffffffffff00) | 255;

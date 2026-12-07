@@ -12,7 +12,7 @@ uint64_t sub_14575aaf0(void *a1, void *a2)
     v1 = (rax & 0xffffffffffffff00) | 1;
     v2 = *(uint8_t *)(a1 + 5) >> 6;
     v3 = *(uint8_t *)(a2 + 5) >> 6;
-    if (v2 < v3) {
+    if (__builtin_expect(!!(v2 < v3), 0)) {
         return v1;
     }
     if (v2 == v3) {

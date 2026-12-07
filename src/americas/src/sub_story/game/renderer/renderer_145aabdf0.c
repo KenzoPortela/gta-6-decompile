@@ -35,7 +35,7 @@ int32_t sub_145aabdf0(void)
 
 void sub_145aabe20(void)
 {
-    if (*(uint8_t *)&g_148fc017c == 1) {
+    if (__builtin_expect(!!(*(uint8_t *)&g_148fc017c == 1), 0)) {
         sub_145244d50();
         sub_145244d50(); return;
     }
@@ -80,7 +80,7 @@ void sub_145aabef0(void)
     *(uint32_u *)&g_148b2fda0 = 1000;
     *(uint32_u *)&g_148b37aac = 0;
     v1 = *(uint64_u *)&g_148b37ab0;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         sub_144d9c130(v1);
     }
     *(uint64_u *)&g_148b37ab0 = 0;

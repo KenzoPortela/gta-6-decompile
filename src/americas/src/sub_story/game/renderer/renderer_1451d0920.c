@@ -25,8 +25,8 @@ int32_t sub_1451d0920(struct s_1451d0920_0 *a1, struct s_1451d0920_1 *a2)
     if (v1 == 0) {
         return local_58;
     }
-    v2 = (void *)a1->f0x30_64;
     *(ptr_u *)&local_4c[4] = (void *)a1 + 48;
+    v2 = (void *)a1->f0x30_64;
     v3 = v2 + ((uint64_t)v1 << 3);
     for (;;) {
         v4 = (uint32_t)sub_1451d0aa0(*(uint32_u *)(*(uint64_u *)a1->f0x10_64 + ((uint64_t)*(uint32_u *)v2 << 4) + 8));
@@ -62,7 +62,7 @@ int32_t sub_1451d0920(struct s_1451d0920_0 *a1, struct s_1451d0920_1 *a2)
         sub_1451d0a60(local_4c, v13, v12);
         sub_144fefc40(v14, *(uint32_u *)local_4c, (__clobbered_r8 & 0xffffffffffff0000) | 17);
         v2 = v2 + 8;
-        if (v2 == v3) {
+        if (__builtin_expect(!!(v2 == v3), 1)) {
             return local_58;
         }
     }

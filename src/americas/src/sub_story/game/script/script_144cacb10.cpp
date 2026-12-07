@@ -11,8 +11,8 @@ struct class_14671d750 *sub_144cacb10(void)
     v1 = (struct class_14671d750 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(40, 8);
     if (v1 != NULL) {
         v1->vt = ((struct class_14671d750_vtbl *)((void *)&g_14671d750));
-        v1->f0x8_64 = (uint64_t)&g_146720420;
         v1->f0x10_32 = 0;
+        v1->f0x8_64 = (uint64_t)&g_146720420;
         v1->f0x18_64 = (uint64_t)&g_146720420;
         v1->f0x20_32 = 0;
     }
@@ -23,8 +23,8 @@ void sub_144cacb50(uint64_t a1, struct class_14671d750 *a2)
 {
     if (a2 != NULL) {
         a2->vt = ((struct class_14671d750_vtbl *)((void *)&g_14671d750));
-        a2->f0x8_64 = (uint64_t)&g_146720420;
         a2->f0x10_32 = 0;
+        a2->f0x8_64 = (uint64_t)&g_146720420;
         a2->f0x18_64 = (uint64_t)&g_146720420;
         a2->f0x20_32 = 0;
     }

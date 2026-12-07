@@ -23,7 +23,7 @@ void sub_145ea65b0(void)
     *(uint8_t *)&local_38[40] = 255;
     *(ptr_u *)&g_147133fc0 = local_38;
     *(uint64_u *)local_38 = v2;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         *(uint64_u *)&g_147133fc0 = v2;
         return;
     }

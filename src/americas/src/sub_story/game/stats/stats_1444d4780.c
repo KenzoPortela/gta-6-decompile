@@ -7,8 +7,8 @@
 
 void sub_1444d4780(int32_t a1, uint8_t a2)
 {
-    if (a1 < 975168204) {
-        if (a1 > 801624259) {
+    if (__builtin_expect(!!(a1 < 975168204), 0)) {
+        if (__builtin_expect(!!(a1 > 801624259), 1)) {
             if (a1 == 801624260) {
                 sub_14263a060(a2); return;
             }

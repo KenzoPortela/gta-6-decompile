@@ -11,7 +11,7 @@ int8_t sub_14573ef40(struct s_14573ef40_0 *a1, struct s_14573ef40_1 *a2)
     v1 = a1->f0x2c_f32;
     if (v1 != 0.0f) {
         v2 = a2->f0x2c_f32;
-        if (v2 > v1) {
+        if (__builtin_expect(!!(v2 > v1), 0)) {
             v3 = 1;
         } else {
             v3 = v2 == 0.0f;

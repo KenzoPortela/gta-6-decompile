@@ -13,7 +13,7 @@ void sub_1452179d0(uint32_t a1, float a2, void *a3)
     }
     v1 = a3 + 512;
     v2 = *(uint32_u *)v1;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 1)) {
         v3 = a3;
         v4 = (int64_t)v2 << 3;
         do {

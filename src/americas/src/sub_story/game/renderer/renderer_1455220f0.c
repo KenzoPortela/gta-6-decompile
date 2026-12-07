@@ -18,7 +18,7 @@ void sub_1455220f0(struct s_1455220f0_0 *a1, void *a2)
     v3 = a1->f0x38_32;
     v4 = (void *)a1->f0x40_64;
     v5 = v3 << 4;
-    if (v5 == 0) {
+    if (__builtin_expect(!!(v5 == 0), 1)) {
         v6 = 0;
     } else {
         v6 = 0;
@@ -51,7 +51,7 @@ void sub_1455220f0(struct s_1455220f0_0 *a1, void *a2)
         v13 = v6 + 1;
         for (;;) {
             if (v13 >= v5) {
-                if (v13 == v5) {
+                if (__builtin_expect(!!(v13 == v5), 1)) {
                     v13 = v5;
                     break;
                 }

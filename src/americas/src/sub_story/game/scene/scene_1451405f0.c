@@ -8,7 +8,7 @@ void *sub_1451405f0(struct s_1451405f0_0 *a1, uint32_t a2)
     void *v2;
     uint64_t v3;
 
-    if (a1->f0x598_8 != 0) {
+    if (__builtin_expect(!!(a1->f0x598_8 != 0), 0)) {
         return NULL;
     }
     v1 = a1->f0x5a4_32;

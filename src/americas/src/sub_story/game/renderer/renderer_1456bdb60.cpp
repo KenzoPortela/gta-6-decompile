@@ -8,7 +8,7 @@ int8_t class_146472a00::vf3(struct s_14003aff0_32 *a2, uint8_t a3)
 {
     uint32_t v1;
 
-    if ((a3 & 0x10) == 0) {
+    if (__builtin_expect(!!((a3 & 0x10) == 0), 0)) {
         return 0;
     }
     v1 = this->f0x8_32;

@@ -9,8 +9,8 @@ struct class_1463ecc80 *class_1463ecc80::ctor(int32_t a2)
 
     this->vt = ((struct class_1463ecc80_vtbl *)((void *)&g_1463ecc80));
     this->f0x10_32 = a2;
-    if (a2 != 1568796667) {
-        if (a2 > -1) {
+    if (__builtin_expect(!!(a2 != 1568796667), 0)) {
+        if (__builtin_expect(!!(a2 > -1), 0)) {
             if (a2 > 1647242061) {
                 if (a2 != 1647242062) {
                     if (a2 != 2039059988) {
@@ -27,8 +27,8 @@ struct class_1463ecc80 *class_1463ecc80::ctor(int32_t a2)
                 v1 = 0xffffffff;
             }
         } else if (a2 != -1826183412) {
-            if (a2 != -1203328519) {
-                if (a2 != -588846746) {
+            if (__builtin_expect(!!(a2 != -1203328519), 0)) {
+                if (__builtin_expect(!!(a2 != -588846746), 0)) {
                     v1 = 0xffffffff;
                 } else {
                     v1 = 1;

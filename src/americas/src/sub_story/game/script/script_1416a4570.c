@@ -70,7 +70,7 @@ void *sub_1416a4650(uint32_t a1)
 {
     uint64_t v1, v5;
     uint32_t v2;
-    uint8_t v3;
+    int8_t v3;
     uint16_t v4;
 
     v1 = (uint64_t)((a1 >> 17) & 0x1f) * 568;
@@ -100,7 +100,7 @@ void *sub_1416a46c0(struct s_1416a46c0_0 *a1, void *a2)
     uint8_t local_838[48];
 
     *(uint32_u *)a2 = 0xffffffff;
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 1)) {
         return NULL;
     }
     v1 = (struct s_1416a46c0_32 *)sub_1450da490(a1->f0x9c_32);

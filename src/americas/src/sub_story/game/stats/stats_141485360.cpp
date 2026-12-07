@@ -24,7 +24,7 @@ uint64_t sub_141485380(uint32_t a1, float a2)
     v1 = (void *)sub_144dd3120(a1);
     if (v1 != NULL) {
         v1 = (void *)sub_144dd9c70(((struct class_146629d10 *)(VCALL(v1, 44)(v1))), 0x172feb5a);
-        if (v1 != NULL) {
+        if (__builtin_expect(!!(v1 != NULL), 0)) {
             *(float_u *)(((char *)(v1)) + 136) = a2;
         }
     }

@@ -5,11 +5,11 @@
 
 uint64_t class_146384d40::sub_145ecc720()
 {
-    int32_t v1;
+    uint32_t v1;
     uint64_t v2, v3, v4;
 
     v1 = this->f0xb30_32;
-    if (v1 > 0) {
+    if (__builtin_expect(!!(v1 > 0), 0)) {
         v2 = (uint64_t)(uint32_t)v1 * 44;
         v3 = 0;
         v4 = 0;

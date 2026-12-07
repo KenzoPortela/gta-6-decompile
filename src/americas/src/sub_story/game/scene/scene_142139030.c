@@ -11,7 +11,7 @@ uint64_t sub_142139030(uint32_t a1)
     void *v3, *v4, *v5, *v9;
     uint16_t v6;
     uint64_t v7, v11, v12;
-    uint8_t v10;
+    int8_t v10;
 
     if (((uint8_t)a1 & 1) == 0) {
         return 0;
@@ -25,7 +25,7 @@ uint64_t sub_142139030(uint32_t a1)
     v7 = ((uint32_t)((uint64_t)v6 * 3) << 3) + *(uint64_u *)(v2->f0x10_64 + 8);
     if (*(uint8_t *)(v5 + 7) != 0) {
         v8 = a1;
-        if (*(uint32_u *)v7 != v8 && *(uint32_u *)(v7 + 4) != v8) {
+        if (__builtin_expect(!!(*(uint32_u *)v7 != v8 && *(uint32_u *)(v7 + 4) != v8), 1)) {
             return 0;
         }
         return sub_144fd3c00(v6);

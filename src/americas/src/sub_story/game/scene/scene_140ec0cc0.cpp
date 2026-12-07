@@ -41,7 +41,7 @@ uint64_t sub_140ec0cc0(void *a1, uint64_t a2, uint32_t a3, struct class_14637890
     void *v9;
     struct s_140ec0cc0_33 *v10;
 
-    if ((a3 & 0x3e0000) == 0x60000 && *(uint16_u *)(*(uint64_u *)&g_14abbeed8 + ((uint64_t)((a3 & 0x1ffff) * *(uint32_u *)&g_14abbeecc + 76) << 1)) != 0xffff) {
+    if (__builtin_expect(!!((a3 & 0x3e0000) == 0x60000 && *(uint16_u *)(*(uint64_u *)&g_14abbeed8 + ((uint64_t)((a3 & 0x1ffff) * *(uint32_u *)&g_14abbeecc + 76) << 1)) != 0xffff), 0)) {
         if (*(uint64_u *)(*(uint64_u *)&g_14abbeee8 + 1216) != 0) {
             a4 = NULL;
             return (uint64_t)a4;
@@ -56,7 +56,7 @@ uint64_t sub_140ec0cc0(void *a1, uint64_t a2, uint32_t a3, struct class_14637890
             v4 = (*(uint32_u *)(v1->f0x28_64 + v3) & 0x1ffff) | (v2 & 0xffffffff00000000);
             v5 = atomic_cas64((uint64_t)&v1->f0x20_64, v2, v4);
             v6 = v2 == v5;
-            if (v2 == v5) {
+            if (__builtin_expect(!!(v2 == v5), 0)) {
                 v7 = atomic_add32((uint64_t)&v1->f0x10_32, 1);
                 v8 = v1->f0x28_64 + v3;
                 *(uint32_u *)v8 = *(uint32_u *)v8 | v1->f0x30_32;
@@ -128,7 +128,7 @@ struct class_146378900 *class_146378900::ctor()
     ((struct class_1465304f0 *)((struct class_1465304f0 *)&self->f0x10_64))->ctor();
     self->vt = ((struct class_146378900_vtbl *)((void *)&g_146378900));
     self->f0x10_64 = (uint64_t)&g_146378930;
-    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
         sub_1455db994();
     }
     if (*(uint64_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5192) == 0) {
@@ -277,7 +277,7 @@ int32_t sub_140ec1250(struct s_140ec1250_0 *a1)
     uint32_t local_24;
 
     v1 = a1->f0x4c_32;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         local_24 = a1->f0x40_32;
         v2 = (void *)a1->f0x50_64;
         v3 = sub_144dd1920(&local_24, 4, 0);

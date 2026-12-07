@@ -34,7 +34,7 @@ void sub_145a42e40(struct s_145a42e40_0 *a1, uint64_t a2)
     struct class_1463d6590 *v1, *v2, *v3, *v4;
 
     v1 = (struct class_1463d6590 *)a1->f0x380_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return;
     }
     v1->vt->vf5(v1, ((char *)((void *)a1)) + 432);

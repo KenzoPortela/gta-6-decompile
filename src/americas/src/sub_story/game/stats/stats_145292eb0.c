@@ -8,7 +8,7 @@
 
 void sub_145292eb0(struct s_145292eb0_0 *a1)
 {
-    uint32_t v1;
+    int32_t v1;
 
     v1 = (uint32_t)a1->f0x30_8 - 1;
     if (v1 > 13) {

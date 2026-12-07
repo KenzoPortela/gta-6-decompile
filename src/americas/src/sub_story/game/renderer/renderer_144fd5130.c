@@ -9,7 +9,7 @@ uint64_t class_1462e6510__vf22(struct class_1462e6510 *self)
     uint64_t v1;
 
     v1 = (uint64_t)self->vt->vf82;
-    if (v1 != (uint64_t)class_1462e6510__vf82) {
+    if (__builtin_expect(!!(v1 != (uint64_t)class_1462e6510__vf82), 0)) {
         return ((fn_t)v1)(self, class_1462e6510__vf82);
     }
     return ((void * (*)(FD_ANYARGS))class_1462e6510__vf82)(self, 80);

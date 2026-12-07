@@ -11,7 +11,7 @@ void sub_144f38960(struct s_144f38960_0 *a1, struct s_144f38960_1 *a2)
     struct s_144f38960_32 *v2;
 
     v1 = a1->f0x180_64;
-    if ((v1 & 0x4000000) != 0) {
+    if (__builtin_expect(!!((v1 & 0x4000000) != 0), 0)) {
         v2 = *(ptr_u *)(a1->f0x188_64 + ((uint64_t)popcnt32(v1 & 0x3ffffff) << 3));
         if (v2 != NULL && (v2->f0x4c_8 & 1) != 0) {
             v3 = v2->f0x30_16;

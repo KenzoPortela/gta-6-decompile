@@ -12,7 +12,7 @@ void sub_144fc3c00(struct s_144fc3c00_0 *a1)
 
 int32_t sub_144fc3c20(struct s_144fc3c20_0 *a1)
 {
-    uint32_t v1, v2, v3, v5, v18;
+    int32_t v1, v2, v3, v5, v18;
     uint64_t v4, v6, v17;
     uint128_t v7, v8, v9, v10, v15, v16;
     void *v11;
@@ -23,7 +23,7 @@ int32_t sub_144fc3c20(struct s_144fc3c20_0 *a1)
     if (v1 == 2) {
         v3 = 0;
     } else {
-        if (v2 < 16) {
+        if (__builtin_expect(!!(v2 < 16), 0)) {
             v4 = 0;
             v3 = 0;
         } else {
@@ -56,10 +56,10 @@ int32_t sub_144fc3c20(struct s_144fc3c20_0 *a1)
             v4 = v17;
         } while (v2 != v4);
     L_b6:
-        if (v3 > 0xffff) {
+        if (__builtin_expect(!!(v3 > 0xffff), 0)) {
             for (;;) {
                 v18 = (v3 & 0xffff) + (v3 >> 16);
-                if (v18 < 0x10000) {
+                if (__builtin_expect(!!(v18 < 0x10000), 1)) {
                     v3 = v18;
                     break;
                 }

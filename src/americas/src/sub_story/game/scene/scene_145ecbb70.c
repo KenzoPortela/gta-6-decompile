@@ -11,7 +11,7 @@ void sub_145ecbb70(struct s_145ecbb70_0 *a1, struct s_145ecbb70_1 *a2)
 
     if (a2 != NULL) {
         v1 = a1->f0x58_32;
-        if (((uint8_t)v1 & 0xe0) == 0 && (a2->f0x50_32 >> (v1 & 0x1f)) & 1) {
+        if (__builtin_expect(!!(((uint8_t)v1 & 0xe0) == 0 && (a2->f0x50_32 >> (v1 & 0x1f)) & 1), 0)) {
             sub_142dd7950(a1, 2); return;
         }
     }

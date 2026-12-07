@@ -20,8 +20,8 @@ float sub_144f51140(void *a1)
     v10 = as_f32((uint32_t)(v_fcmp_ole32x4(u128(0x80000000800000, 0x80000000800000), v6) & v_fmul32x4(v_fmuladd32x4(v_fmuladd32x4(u128(0xbf000000bf000000, 0xbf000000bf000000), v_fmul32x4(v_fmul32x4(v9, v9), v6), u128(0x3f0000003f000000, 0x3f0000003f000000)), v9, v9), v6)));
     v11 = rsqrtps(v8);
     v12 = as_f32((uint32_t)v_fcmp_ole32x4(u128(0x80000000800000, 0x80000000800000), v8) & (uint32_t)v_fmul32x4(v_fmuladd32x4(v_fmuladd32x4(u128(0xbf000000bf000000, 0xbf000000bf000000), v_fmul32x4(v_fmul32x4(v11, v11), v8), u128(0x3f0000003f000000, 0x3f0000003f000000)), v11, v11), v8));
-    if (!(v12 >= v10) || !(v12 > 0.0f)) {
-        if (!(v10 > v12)) {
+    if (__builtin_expect(!!(!(v12 >= v10) || !(v12 > 0.0f)), 0)) {
+        if (__builtin_expect(!!(!(v10 > v12)), 0)) {
             v13 = 0;
         } else {
             v14 = *(uint128_t *)(a1 + 160);

@@ -315,7 +315,7 @@ void sub_145963a70(uint8_t a1, uint64_t a2, uint64_t a3)
 
     sub_141d5d7c0(&local_14, 0x346347a77a5c99b1, (a3 & 0xffffffffffff0000) | 38);
     *(uint32_u *)&g_146bd1660 = local_14;
-    if (a1 != 0) {
+    if (__builtin_expect(!!(a1 != 0), 0)) {
         sub_1459634c0(38); return;
     }
     return;

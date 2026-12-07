@@ -56,7 +56,7 @@ int8_t sub_143b77bb0(struct s_143b77bb0_0 *a1)
 uint64_t sub_143b77c50(uint32_t a1)
 {
     struct s_143b77c50_32 *v1;
-    uint32_t v2, v3, v5, v7, v8, v11, v13, v14, v16;
+    int32_t v2, v3, v5, v7, v8, v11, v13, v14, v16;
     void *v4, *v9, *v12;
     uint128_t v6, v10;
     bool v15;
@@ -109,7 +109,7 @@ int8_t sub_143b77d20(struct s_143b77d20_0 *a1, uint32_t a2)
     bool v26;
 
     a1->f0x30_32 = a2;
-    if (a2 == 0) {
+    if (__builtin_expect(!!(a2 == 0), 1)) {
         return 0;
     }
     v1 = a1->f0x4_32;

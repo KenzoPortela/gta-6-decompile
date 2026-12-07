@@ -18,7 +18,7 @@ uint64_t sub_144ed4670(struct s_144ed4670_0 *a1, uint32_t a2)
     uint64_t v2;
 
     v1 = (void *)a1->f0x48_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         sub_140188430(a1);
         v1 = (void *)a1->f0x48_64;
     }

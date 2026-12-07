@@ -7,7 +7,7 @@
 void sub_145520690(struct s_145520690_0 *a1, float a2, float a3, float a4, uint32_t a5)
 {
     float v1, v2, v3, v9;
-    int32_t v4, v5, v6, v7, v8, v10, v11, v12, v13, v14, v15, v16, v18, v19, v28, v29, v30, v33;
+    uint32_t v4, v5, v6, v7, v8, v10, v11, v12, v13, v14, v15, v16, v18, v19, v28, v29, v30, v33;
     uint64_t v17, v23, v34, v35, v40, v44, v49;
     void *v20, *v21, *v26, *v32;
     uint32_t v22, v31, v48;
@@ -61,7 +61,7 @@ void sub_145520690(struct s_145520690_0 *a1, float a2, float a3, float a4, uint3
             v33 = v29;
         } else {
             v34 = (uint64_t)v31 + 1;
-            if (v31 < 31) {
+            if (__builtin_expect(!!(v31 < 31), 0)) {
                 v35 = 0;
             } else {
                 v35 = v34 & 0x1ffffffe0;
@@ -83,7 +83,7 @@ void sub_145520690(struct s_145520690_0 *a1, float a2, float a3, float a4, uint3
                     v25 = 1;
                     goto continue_b16;
                 }
-                if (((uint8_t)v34 & 0x10) == 0) {
+                if (__builtin_expect(!!(((uint8_t)v34 & 0x10) == 0), 0)) {
                     v33 = v29 + (uint32_t)v35;
                     v32 = v32 + v35;
                     goto L_b13;

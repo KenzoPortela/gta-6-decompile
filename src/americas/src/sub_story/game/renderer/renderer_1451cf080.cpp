@@ -18,10 +18,10 @@ void class_146679c10::vf2(struct s_140014c20_0 *a2)
         sub_144ea36a0(((struct class_146675d60 *)(this))); return;
     }
     v2 = ((struct s_14002d460_32 *)(*(ptr_u *)(this->f0x8_64 + 40)));
-    if (this->f0x34_32 == v1) {
+    if (__builtin_expect(!!(this->f0x34_32 == v1), 0)) {
         v3 = ((char *)((void *)this)) + 48;
     } else {
-        if (this->f0x3c_32 != v1) {
+        if (__builtin_expect(!!(this->f0x3c_32 != v1), 1)) {
             return;
         }
         v3 = ((char *)((void *)this)) + 56;

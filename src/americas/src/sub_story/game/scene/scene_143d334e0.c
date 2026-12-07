@@ -12,7 +12,7 @@ void sub_143d334e0(struct s_143d334e0_0 *a1, uint32_t a2, uint8_t a3)
     }
     v1 = (uint32_t)1 << ((uint8_t)a2 & 0x1f);
     v2 = a1->f0x2f2_8;
-    if (a3 != 0) {
+    if (__builtin_expect(!!(a3 != 0), 0)) {
         v3 = v2 | v1;
     } else {
         v3 = v2 & ~v1;

@@ -10,7 +10,7 @@
 
 void sub_145a35980(uint32_t a1)
 {
-    if (a1 == 8) {
+    if (__builtin_expect(!!(a1 == 8), 1)) {
         *(uint32_u *)&g_14692cf10 = 3;
         *(uint8_t *)&g_1478ccafc = 0;
         *(uint8_t *)&g_1478ccafd = 0;

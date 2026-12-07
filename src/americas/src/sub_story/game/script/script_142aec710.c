@@ -33,17 +33,17 @@ void sub_142aec7a0(struct s_142aec7a0_0 *a1, struct s_142aec7a0_1 *a2, uint8_t a
     int64_t v1;
     uint8_t v2;
 
-    if (a3 == 0) {
+    if (!(a3 == 0)) {
+        a1->f0xa8_8 = 1;
+        v1 = 0;
+    } else {
         if (a4 == 0) {
             return;
         }
         v1 = 1;
-    } else {
-        a1->f0xa8_8 = 1;
-        v1 = 0;
     }
     v2 = a2->f0x30_8;
-    if (v2 == 2) {
+    if (__builtin_expect(!!(v2 == 2), 1)) {
         sub_142aec750(a1, a2, v1); return;
     }
     if (v2 == 3) {

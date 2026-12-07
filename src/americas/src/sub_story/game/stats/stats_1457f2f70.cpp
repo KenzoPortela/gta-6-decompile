@@ -14,7 +14,7 @@ int32_t class_1463a2390::vf13()
         VCALL(v1, 13)(v1);
     }
     v2 = (void *)this->f0x30_64;
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 0)) {
         VCALL(v2, 13)(v2);
     }
     return ((struct class_1463a2290 *)((struct class_1463a2290 *)this))->vf13();

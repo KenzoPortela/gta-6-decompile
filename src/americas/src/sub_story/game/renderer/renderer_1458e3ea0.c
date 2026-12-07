@@ -37,9 +37,9 @@ struct s_1458e3f20_0 *sub_1458e3f20(struct s_1458e3f20_0 *a1, struct s_1458e3f20
     double v1, v2, v3, v4, v5, v6;
 
     v1 = a1->f0x0_f64;
-    v2 = a1->f0x20_f64;
     v3 = a1->f0x8_f64;
     v4 = a1->f0x18_f64;
+    v2 = a1->f0x20_f64;
     v5 = a1->f0x28_f64;
     v6 = a1->f0x38_f64;
     a1->f0x0_f64 = f64_fma(v2, a2->f0x8_f64, v1 * a2->f0x0_f64);

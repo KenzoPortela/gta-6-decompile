@@ -26,7 +26,7 @@ int32_t sub_1455c05f0(uint32_t a1, void *a2, struct s_1455c05f0_2 *a3, struct s_
     v11 = (uint32_t)f32_to_i64_trunc(f32_round_trunc(v10 + as_f32((as_u32(v10) & 0x80000000) | 0x3effffff))) + a1;
     v12 = v1->f0x2_8;
     v13 = v12 & 8;
-    if (v13 == 0) {
+    if (__builtin_expect(!!(v13 == 0), 0)) {
         if ((v12 & 1) != 0) {
             if ((a3->f0x31_8 & 1) != 0) {
                 v14 = v9 * 179.99998f;
@@ -38,7 +38,7 @@ int32_t sub_1455c05f0(uint32_t a1, void *a2, struct s_1455c05f0_2 *a3, struct s_
             return v15;
         }
     }
-    if ((v12 & 1) == 0 || (a3->f0x31_8 & 1) == 0) {
+    if (__builtin_expect(!!((v12 & 1) == 0 || (a3->f0x31_8 & 1) == 0), 1)) {
         v15 = v11;
     } else {
         v15 = v11 + (uint32_t)f32_to_i64_trunc(v9 * 179.99998f);

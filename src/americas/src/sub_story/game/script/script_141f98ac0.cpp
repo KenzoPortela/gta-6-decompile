@@ -19,7 +19,7 @@ uint64_t class_146287e90::vf56(struct class_1463b7370 *a2, struct s_140886cc0_0 
     v1 = (struct s_141f98ac0_32 *)this->vt->vf61(this);
     v2 = a2->f0x118_32;
     v3 = (uint64_t)v2 & 0x1ffff;
-    if (v3 != 0x1ffff) {
+    if (__builtin_expect(!!(v3 != 0x1ffff), 0)) {
         v4 = ((struct s_140001440_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v2 >> 17) & 0x1f) << 3))));
         if (v4 == NULL) {
             v5 = 0;
@@ -31,8 +31,8 @@ uint64_t class_146287e90::vf56(struct class_1463b7370 *a2, struct s_140886cc0_0 
     } else {
         v5 = 0;
     }
-    if (v5 != (uint64_t)v1) {
-        if (v1 == NULL) {
+    if (__builtin_expect(!!(v5 != (uint64_t)v1), 0)) {
+        if (__builtin_expect(!!(v1 == NULL), 1)) {
             v8 = 0x1ffff;
         } else {
             v9 = v1->f0x30_8;

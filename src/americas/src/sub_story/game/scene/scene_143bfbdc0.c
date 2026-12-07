@@ -14,9 +14,9 @@ int8_t sub_143bfbdc0(struct s_143bfbdc0_0 *a1)
         return 0;
     }
     v2 = a1->f0x8_64 & 0xfffffffffffffff0;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 1)) {
         v3 = *(uint32_u *)(v2 + 48);
-        if (((uint32_t)28 >> (v3 & 0x1f)) & 1) {
+        if (__builtin_expect(!!(((uint32_t)28 >> (v3 & 0x1f)) & 1), 1)) {
             v4 = 1;
             if (v1 || (*(uint8_t *)(v2 + 238) & 1) != 0) {
                 return v4;

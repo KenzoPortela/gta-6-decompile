@@ -12,7 +12,7 @@ int8_t sub_142c11f10(struct s_142c11f10_0 *a1, uint64_t a2)
     v2 = (uint32_t)((a2 - v1->f0x0_64) / v1->f0x8_32) & 0x1ffff;
     v3 = (*(uint32_u *)(v1->f0x28_64 + ((uint64_t)v2 << 2)) & 0xfffe0000) | v2;
     if ((int32_t)a1->f0x974_32 >= 0) {
-        if (v3 == a1->f0x970_32) {
+        if (__builtin_expect(!!(v3 == a1->f0x970_32), 1)) {
             return 1;
         }
     }

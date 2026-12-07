@@ -19,7 +19,7 @@ void *class_1463a2390::vf5(void *a2)
     void *v1;
 
     v1 = (void *)sub_1404e2b20(this, ((void *)(*(uint64_u *)a2)));
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         return v1;
     }
     return ((void *)(VCALL(v1, 5)(v1, a2)));
@@ -30,7 +30,7 @@ void *class_1463a2390::vf8(void *a2, uint64_t a3)
     void *v1;
 
     v1 = (void *)sub_1404e2b20(this, ((void *)(*(uint64_u *)a2)));
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         return v1;
     }
     return ((void *)(VCALL(v1, 8)(v1, a2, a3)));
@@ -41,7 +41,7 @@ void *class_1463a2390::vf9(void *a2, uint64_t a3)
     void *v1;
 
     v1 = (void *)sub_1404e2b20(this, ((void *)(*(uint64_u *)a2)));
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         return v1;
     }
     return ((void *)(VCALL(v1, 9)(v1, a2, a3)));

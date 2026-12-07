@@ -10,7 +10,7 @@ void sub_144a1a070(struct s_144a1a070_0 *a1)
 
     v1 = *(uint64_u *)&g_146df5b88;
     v2 = (uint64_t)(uint32_t)v1 * 0x5cdcfaa7 + (v1 >> 32);
-    *(uint64_u *)&g_146df5b88 = v2;
     a1->f0x29a_8 = ((uint32_t)v2 & 0x7fff) < 0x3fff;
+    *(uint64_u *)&g_146df5b88 = v2;
     return;
 }

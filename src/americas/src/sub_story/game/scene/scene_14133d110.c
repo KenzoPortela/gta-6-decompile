@@ -20,7 +20,7 @@ uint64_t sub_14133d120(struct s_14133d200_1 *a1, uint64_t a2, uint32_t a3, uint8
     struct s_14133d120_32 *v1;
 
     v1 = *(ptr_u *)&g_149ab1468;
-    if (v1->f0xc_32 != v1->f0x10_32) {
+    if (__builtin_expect(!!(v1->f0xc_32 != v1->f0x10_32), 0)) {
         return sub_14133d140(a1, a2, a3, a4);
     }
     return 0;
@@ -76,15 +76,15 @@ struct s_14133d200_0 *sub_14133d200(struct s_14133d200_0 *a1, struct s_14133d200
     *(uint128_u *)&a1->f0x8_32 = 0;
     v1 = a2->f0x14_32;
     if (v1 != 0) {
-        v2 = (void *)a2->f0x18_64;
         v3 = (uint64_t)v1 << 3;
+        v2 = (void *)a2->f0x18_64;
         v4 = (void *)sub_144d9c140(8, v3);
         a1->f0x10_64 = (uint64_t)v4;
-        if (v4 == NULL) {
+        if (__builtin_expect(!!(v4 == NULL), 1)) {
             __trap("bp");
         }
         a1->f0x8_32 = v1;
-        if (v1 != 2) {
+        if (__builtin_expect(!!(v1 != 2), 0)) {
             memcpy(v4, v2, v3);
         } else {
             *(uint128_u *)v4 = *(uint128_u *)v2;
@@ -95,8 +95,8 @@ struct s_14133d200_0 *sub_14133d200(struct s_14133d200_0 *a1, struct s_14133d200
     v5 = a5;
     v6 = a2->f0x24_32;
     if (v6 != 0) {
-        v7 = (void *)a2->f0x28_64;
         v8 = ((uint64_t)v6 << 3) + ((uint64_t)v6 << 4);
+        v7 = (void *)a2->f0x28_64;
         v9 = (void *)sub_144d9c140(8, v8);
         a1->f0x20_64 = (uint64_t)v9;
         if (v9 == NULL) {
@@ -112,7 +112,7 @@ struct s_14133d200_0 *sub_14133d200(struct s_14133d200_0 *a1, struct s_14133d200
     a1->f0x32_8 = a2->f0x1_8;
     a1->f0x33_8 = a2->f0x0_8;
     a1->f0x34_16 = 0;
-    if (a1->f0x0_64 == 0) {
+    if (__builtin_expect(!!(a1->f0x0_64 == 0), 0)) {
         sub_140ee7830(&local_68, a4, v5);
         local_78 = local_68;
         sub_145335670(&local_78, &local_80);
@@ -133,7 +133,7 @@ void sub_14133d370(void *a1)
         return;
     }
     v1 = *(uint64_u *)a1;
-    if (sub_14057b270(v1) != 0) {
+    if (__builtin_expect(!!(sub_14057b270(v1) != 0), 0)) {
         return;
     }
     v2 = (uint8_t)v1 & 0x7f;

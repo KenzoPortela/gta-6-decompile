@@ -35,7 +35,7 @@ int8_t sub_145002520(struct s_145002520_0 *a1, uint32_t a2, uint8_t a3, void *a4
     *(uint8_t *)&local_38[21] = v2;
     *(uint8_t *)&local_38[22] = 0;
     v3 = (struct s_145002520_32 *)a1->f0x30_64;
-    if (v3 == NULL) {
+    if (__builtin_expect(!!(v3 == NULL), 0)) {
         v4 = 0;
     } else {
         do {

@@ -16,7 +16,7 @@ uint64_t sub_145a3f020(struct s_145a3f020_0 *a1)
     v1 = *(uint32_u *)&g_1492a7ff8;
     v2 = *(uint32_u *)&g_1492a7ffc;
     for (;;) {
-        if ((uint32_t)v2 == v1) {
+        if (__builtin_expect(!!((uint32_t)v2 == v1), 1)) {
             v3 = v1;
             break;
         }

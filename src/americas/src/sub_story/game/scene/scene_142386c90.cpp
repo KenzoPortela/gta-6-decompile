@@ -142,19 +142,11 @@ void sub_142386ea0(struct s_142386ea0_0 *a1, void *a2)
     uint64_t v4;
 
     a1->f0x24_32 = 0;
-    if (a2 == NULL) {
+    if (__builtin_expect(!!(a2 == NULL), 0)) {
         return;
     }
     v1 = (uint32_t)sub_1423870e0(a1->f0x18_32);
-    if (v1 == 0xa4a3cb17) {
-        if (((uint8_t (*)(FD_ANYARGS))VCALL(a2, 16))(a2)   != 0) {
-            v2 = 0x3f800000;
-        } else {
-            v2 = 0;
-        }
-        a1->f0x20_32 = v2;
-        v3 = 1.0f;
-    } else {
+    if (!(v1 == 0xa4a3cb17)) {
         if (v1 == 0x4d0a6333) {
             a1->f0x20_f32 = (float)(int64_t)(uint64_t)((uint32_t (*)(FD_ANYARGS))VCALL(a2, 5))(a2);
             v4 = VCALL(a2, 7)(a2);
@@ -166,6 +158,14 @@ void sub_142386ea0(struct s_142386ea0_0 *a1, void *a2)
             v4 = VCALL(a2, 6)(a2);
         }
         v3 = (float)(int64_t)(uint64_t)(uint32_t)v4;
+    } else {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(a2, 16))(a2)   != 0) {
+            v2 = 0x3f800000;
+        } else {
+            v2 = 0;
+        }
+        a1->f0x20_32 = v2;
+        v3 = 1.0f;
     }
     a1->f0x28_f32 = v3;
     sub_142387120(a1); return;
@@ -173,18 +173,18 @@ void sub_142386ea0(struct s_142386ea0_0 *a1, void *a2)
 
 void sub_142386f60(struct s_142386f60_0 *a1, void *a2)
 {
-    int32_t v1;
+    uint32_t v1;
     uint64_t v2;
     float v3;
     bool v4, v5;
 
     a1->f0x24_32 = 0;
-    if (a2 == NULL) {
+    if (__builtin_expect(!!(a2 == NULL), 0)) {
         return;
     }
     v1 = (uint32_t)sub_1423870e0(a1->f0x18_32);
     if (v1 < 1292526387) {
-        if (v1 == -1532769513) {
+        if (__builtin_expect(!!(v1 == -1532769513), 1)) {
             a1->f0x20_f32 = (float)(int64_t)(uint64_t)(uint32_t)sub_141228050(a2);
             v2 = VCALL(a2, 9)(a2, 0);
         } else {
@@ -226,7 +226,7 @@ void sub_142386f60(struct s_142386f60_0 *a1, void *a2)
 
 uint64_t sub_1423870e0(int32_t a1)
 {
-    if (a1 < 1292526387) {
+    if (__builtin_expect(!!(a1 < 1292526387), 0)) {
         if (a1 == -1532769513 || a1 == 1258009013) {
             return (uint32_t)a1;
         }

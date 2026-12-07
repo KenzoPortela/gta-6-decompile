@@ -13,7 +13,7 @@ int32_t class_1466263c0::vf24()
     uint128_t v5;
 
     v1 = (struct s_1420f5540_32 *)this->f0x4b8_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = 2;
     } else {
         v3 = (void *)this->f0x10_64;

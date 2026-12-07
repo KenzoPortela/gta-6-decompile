@@ -10,7 +10,7 @@ int32_t sub_1450a0bf0(struct s_1450a0bf0_0 *a1)
     if (a1->f0xd0_8 == 1) {
         return a1->f0xb4_32;
     }
-    if (a1->f0xe0_8 != 0 || a1->f0xd9_8 != 0) {
+    if (__builtin_expect(!!(a1->f0xe0_8 != 0 || a1->f0xd9_8 != 0), 0)) {
         v1 = 1;
     } else {
         v1 = a1->f0xac_32;

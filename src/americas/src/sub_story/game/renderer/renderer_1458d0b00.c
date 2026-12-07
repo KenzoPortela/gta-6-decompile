@@ -36,7 +36,7 @@ int8_t sub_1458d0b00(struct s_1458d0b00_0 *a1, struct class_146302060 *a2)
         } else {
             v14 = *(uint64_u *)(v10 + 104);
             v12 = (void *)((v10 + 23) & 0xfffffffffffffff0);
-            if (v14 == 0) {
+            if (__builtin_expect(!!(v14 == 0), 0)) {
                 v11 = *(uint64_u *)v12;
                 v12 = NULL;
                 v13 = 0;
@@ -52,7 +52,7 @@ int8_t sub_1458d0b00(struct s_1458d0b00_0 *a1, struct class_146302060 *a2)
             local_50 = (uint64_t)v12;
             ((fn_t)v15)(((uint64_t)a2 + 23) & 0xfffffffffffffff0, v12);
         }
-        if (v12 == NULL) {
+        if (__builtin_expect(!!(v12 == NULL), 0)) {
             if (v11 == 0) {
                 *(uint128_u *)&a2->f0x58_64 = 0;
             } else {

@@ -13,7 +13,7 @@ void sub_145bb6b80(void *a1, void *a2, uint128_t a3, uint64_t a4, uint8_t a5)
     uint128_t local_48;
 
     v1 = a5;
-    if (*(uint8_t *)&g_147c260e0 == 1) {
+    if (__builtin_expect(!!(*(uint8_t *)&g_147c260e0 == 1), 0)) {
         sub_141b0d9d0(0);
         a4 = (uint32_t)a4;
     }
@@ -32,7 +32,7 @@ void sub_145bb6c00(void *a1, void *a2, uint128_t a3, uint64_t a4, uint8_t a5)
     *(uint128_t *)&g_147c260f0 = v_shuffle32x4(*(uint128_t *)a1, 0x3f800000, 0, 1, 2, 4);
     *(uint128_t *)&g_147c26100 = v_shuffle32x4(*(uint128_t *)a1, a3, 0, 1, 2, 4);
     *(uint128_t *)&g_147c26110 = v_shuffle32x4(*(uint128_t *)a1, 0x41200000, 0, 1, 2, 4);
-    *(uint128_t *)&g_147c261c0 = *(uint128_t *)a2;
     *(uint32_u *)&g_147c261d0 = a3;
+    *(uint128_t *)&g_147c261c0 = *(uint128_t *)a2;
     sub_141b8dd20(&g_147c260e0, (uint32_t)a4, 1, v1); return;
 }

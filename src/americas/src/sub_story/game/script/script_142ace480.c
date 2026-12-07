@@ -35,7 +35,7 @@ uint64_t sub_142ace490(uint32_t a1)
                     v12 = ctz32(v11);
                     if (*(uint32_u *)(v10 + v12 * 160) != a1) goto continue_142ace4fa;
                     v13 = v12 | (v6 << 4);
-                    if (v13 == -1) {
+                    if (__builtin_expect(!!(v13 == -1), 1)) {
                         v14 = v1 << 4;
                         v15 = (v14 & 0xf) * 160 + (uint64_t)(v14 >> 4) * 2576;
                         return v15 != (uint64_t)(v1 & 0xfffffff) * 2576 ? (uint64_t)v2 + v15 + 24 : 0;

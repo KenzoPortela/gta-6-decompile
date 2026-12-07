@@ -11,7 +11,7 @@ void sub_1453c5c80(uint64_t a1, void *a2)
     struct s_1453c5c80_32 *v2;
     uint64_t v3;
 
-    if (a1 == 0) {
+    if (__builtin_expect(!!(a1 == 0), 1)) {
         return;
     }
     if ((~*(uint32_u *)a2 & 0x3fffff) == 0) {

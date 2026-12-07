@@ -5,7 +5,7 @@
 
 int8_t sub_1455abdf0(struct s_1455abdf0_0 *a1)
 {
-    int32_t v1;
+    uint32_t v1;
     uint8_t v2;
 
     v1 = a1->f0x10_32;

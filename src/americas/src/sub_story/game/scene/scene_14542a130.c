@@ -39,7 +39,7 @@ void *sub_14542a130(uint32_t a1)
                         return (void *)(v18 != (uint64_t)(v1 & 0xfffffff) * 1808 ? (uint64_t)v2 + v18 + 20 : 0);
                     }
                     v19 = v1 << 4;
-                    if (v16 == v19) {
+                    if (__builtin_expect(!!(v16 == v19), 1)) {
                         v17 = v16;
                         v18 = (v17 & 0xf) * 112 + (uint64_t)(v17 >> 4) * 1808;
                         return (void *)(v18 != (uint64_t)(v1 & 0xfffffff) * 1808 ? (uint64_t)v2 + v18 + 20 : 0);

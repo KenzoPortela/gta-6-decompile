@@ -10,7 +10,7 @@ void *sub_145b68bb0(struct s_145b68bb0_0 *a1)
     uint64_t r8;
     uint64_t v1, v3, v4;
     struct s_145b68bb0_32 *v2;
-    uint8_t v5;
+    int8_t v5;
     void *v6;
     uint64_t local_30;
     uint128_t local_28;
@@ -23,7 +23,7 @@ void *sub_145b68bb0(struct s_145b68bb0_0 *a1)
         v4 = (uint64_t)&local_30 - v3;
         v5 = (v4 > 0xffffff) | ((uint64_t)&local_30 < v3);
         r8 = (r8 & 0xffffffffffffff00) | v5;
-        if (v5 == 0) {
+        if (__builtin_expect(!!(v5 == 0), 0)) {
             *(uint8_t *)(*(uint64_u *)&g_14abce1f8 + (v4 >> 9)) = 1;
             v2 = (struct s_145b68bb0_32 *)local_30;
         }

@@ -23,7 +23,7 @@ struct class_14647d3d0 *class_14647d3d0::ctor(struct class_14647d400 *a2)
     uint16_t v1;
     void *v2, *v5, *v9;
     uint64_t v3, v4, v6, v8, v12;
-    uint32_t v7, v10, v11;
+    int32_t v7, v10, v11;
 
     self->f0x8_64 = (uint64_t)a2;
     self->f0x10_8 = 0;
@@ -102,13 +102,13 @@ uint64_t class_14647d3d0::vf4()
     void *v3, *v6;
 
     v1 = (rax & 0xffffffffffffff00) | 1;
-    if (this->f0x10_8 != 0) {
+    if (__builtin_expect(!!(this->f0x10_8 != 0), 0)) {
         return v1;
     }
     v2 = this->f0x1c_32;
     if (v2 != 0) {
-        v3 = (void *)this->f0x20_64;
         v4 = ((uint64_t)v2 << 3) - 8;
+        v3 = (void *)this->f0x20_64;
         v5 = 0;
         for (;;) {
             v6 = *(ptr_u *)(((char *)(v3)) + v5);

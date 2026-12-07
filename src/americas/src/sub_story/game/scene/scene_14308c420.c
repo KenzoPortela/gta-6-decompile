@@ -43,8 +43,8 @@ int8_t sub_14308c490(void *a1, uint16_t a2)
     if (a2 == 0) {
         return 0;
     }
-    v1 = *(ptr_u *)&g_14ab83d70;
     v2 = (uint32_t)a2 << 2;
+    v1 = *(ptr_u *)&g_14ab83d70;
     v3 = 0;
     do {
         v4 = *(uint32_u *)(a1 + v3);
@@ -78,8 +78,8 @@ int8_t sub_14308c530(void *a1, uint16_t a2)
     if (a2 == 0) {
         return 0;
     }
-    v1 = *(ptr_u *)&g_14ab83d70;
     v2 = (uint32_t)a2 << 2;
+    v1 = *(ptr_u *)&g_14ab83d70;
     v3 = 0;
     do {
         v4 = *(uint32_u *)(a1 + v3);

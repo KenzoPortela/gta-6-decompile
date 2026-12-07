@@ -7,8 +7,8 @@ void sub_145ea63f0(void *a1, uint16_t a2)
 {
     uint64_t v1, v2, v3, v4, v5, v6, v7;
 
-    v1 = (uint64_t)1 << ((uint8_t)a2 & 0x3f);
     v2 = (uint32_t)a2 >> 6;
+    v1 = (uint64_t)1 << ((uint8_t)a2 & 0x3f);
     if (*(uint64_u *)&g_14764a8c0 <= 15) {
         v3 = (uint64_t)a1 + (v2 << 3) + 256;
         *(uint64_u *)v3 = *(uint64_u *)v3 | v1;

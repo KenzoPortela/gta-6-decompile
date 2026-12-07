@@ -33,7 +33,7 @@ void sub_144118450(void *a1, uint32_t a2)
 
 int8_t sub_144118460(uint64_t a1, void *a2)
 {
-    uint8_t v1, v2, v3, v4;
+    int8_t v1, v2, v3, v4;
 
     v1 = *(uint8_t *)a2;
     v2 = v1;
@@ -62,7 +62,7 @@ void sub_1441184c0(struct s_1441184c0_0 *a1, uint8_t a2)
 {
     uint8_t v1, v2;
 
-    if (a2 == 0) {
+    if (__builtin_expect(!!(a2 == 0), 0)) {
         v1 = atomic_and8((uint64_t)&a1->f0x108_8, 247);
     } else {
         v2 = atomic_or8((uint64_t)&a1->f0x108_8, 8);
@@ -87,7 +87,7 @@ int32_t sub_144118510(struct s_144118510_0 *a1)
 {
     uint32_t v1;
 
-    if (a1->f0x100_32 == *(uint32_u *)&g_14abbef44) {
+    if (__builtin_expect(!!(a1->f0x100_32 == *(uint32_u *)&g_14abbef44), 0)) {
         v1 = (uint32_t)(a1->f0x108_8 >> 1) & 1;
     } else {
         v1 = 0xffffffff;
@@ -99,7 +99,7 @@ int32_t sub_144118540(struct s_144118540_0 *a1)
 {
     uint32_t v1;
 
-    if (a1->f0x104_32 == *(uint32_u *)&g_14abbef44) {
+    if (__builtin_expect(!!(a1->f0x104_32 == *(uint32_u *)&g_14abbef44), 0)) {
         v1 = (uint32_t)(a1->f0x108_8 >> 3) & 1;
     } else {
         v1 = 0xffffffff;
@@ -160,7 +160,7 @@ uint64_t sub_1441185d0(struct s_1409cc340_0 *a1, void *a2)
     do {
         v8 = *(ptr_u *)(v5 + v7);
         v9 = sub_144fcadf0(v8->f0x44_32, v8->f0x48_64, v1);
-        if ((uint8_t)v9 != 0 && (v8->f0x2a2_8 & 4) != 0) {
+        if (__builtin_expect(!!((uint8_t)v9 != 0 && (v8->f0x2a2_8 & 4) != 0), 1)) {
             v9 = sub_14210f780(v8, &local_58, 0x100003f000000);
             *(uint128_t *)a2 = local_58;
         }
@@ -172,7 +172,7 @@ uint64_t sub_1441185d0(struct s_1409cc340_0 *a1, void *a2)
 void sub_1441186a0(struct s_1441186a0_0 *a1, struct s_1441186a0_1 *a2)
 {
     uint128_t v1;
-    uint64_t v2, v3, v4;
+    int64_t v2, v3, v4;
 
     v1 = *(uint128_t *)a2;
     if ((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(v1, 0)) & 7) != 0) {
@@ -198,7 +198,7 @@ void sub_1441186a0(struct s_1441186a0_0 *a1, struct s_1441186a0_1 *a2)
 void sub_144118760(struct s_144118760_0 *a1, struct s_144118760_1 *a2)
 {
     uint128_t v1;
-    uint64_t v2, v3, v4;
+    int64_t v2, v3, v4;
 
     v1 = *(uint128_t *)a2;
     if ((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(v1, 0)) & 7) != 0) {

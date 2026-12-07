@@ -13,7 +13,7 @@ void sub_144f7c980(struct s_144f7c980_0 *a1)
 
     v1 = (void *)a1->f0x8_64;
     v2 = (struct s_144f7c980_32 *)a1->f0x20_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v3 = v2->f0x10_64;
         if (v3 != (uint64_t)sub_144e89130) {
             for (;;) {

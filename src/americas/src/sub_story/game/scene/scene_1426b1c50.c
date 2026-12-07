@@ -22,7 +22,7 @@ int8_t sub_1426b1c50(struct s_1426b1c50_0 *a1, struct s_1426b1c50_1 *a2)
         v6 = 0;
         do {
             v7 = *(uint64_u *)((void *)a1 + v6 + 80) + (v5 << 3);
-            if (v2 == *(uint32_u *)(v7 + 8) && (*(uint8_t *)(v7 + 12) & 0x40) != 0) {
+            if (__builtin_expect(!!(v2 == *(uint32_u *)(v7 + 8) && (*(uint8_t *)(v7 + 12) & 0x40) != 0), 1)) {
                 return 1;
             }
             v6 = v6 + 128;
@@ -35,7 +35,7 @@ int8_t sub_1426b1c50(struct s_1426b1c50_0 *a1, struct s_1426b1c50_1 *a2)
         v10 = 0;
         do {
             v11 = *(uint64_u *)((void *)a1 + v10 + 4192) + (v5 << 3);
-            if (v2 == *(uint32_u *)(v11 + 8) && (*(uint8_t *)(v11 + 12) & 0x40) != 0) {
+            if (__builtin_expect(!!(v2 == *(uint32_u *)(v11 + 8) && (*(uint8_t *)(v11 + 12) & 0x40) != 0), 1)) {
                 return 1;
             }
             v10 = v10 + 128;

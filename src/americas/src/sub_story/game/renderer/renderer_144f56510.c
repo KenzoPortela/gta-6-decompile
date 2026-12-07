@@ -42,7 +42,7 @@ float sub_144f56590(void)
 void sub_144f565d0(uint32_t a1)
 {
     struct s_144f565d0_32 *v1, *v3;
-    uint16_t v2;
+    int16_t v2;
     uint64_t v4;
     uint32_t v5, v6;
 
@@ -80,7 +80,7 @@ int8_t sub_144f56660(uint32_t a1, uint32_t a2)
 
 int8_t sub_144f56670(int32_t a1, int32_t a2, int32_t a3)
 {
-    if (a2 > a3) {
+    if (__builtin_expect(!!(a2 > a3), 0)) {
         if (((a1 >= a2) | (a1 < a3)) != 0) {
             return 1;
         }

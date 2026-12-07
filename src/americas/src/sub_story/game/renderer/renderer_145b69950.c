@@ -33,7 +33,7 @@ int32_t sub_145b69960(struct s_145b69960_0 *a1, struct s_1451d2260_0 *a2)
         v2 = v2 + 4;
     }
     v3 = (v1 >> 6) & 3;
-    if (v3 == 2) {
+    if (__builtin_expect(!!(v3 == 2), 0)) {
         v4 = v2;
         v5 = 4;
         sub_1451d2260(a2, v4, 4);
@@ -46,7 +46,7 @@ int32_t sub_145b69960(struct s_145b69960_0 *a1, struct s_1451d2260_0 *a2)
         v2 = v2 + v7;
     }
     v8 = (v1 >> 8) & 3;
-    if (v8 != 2) {
+    if (__builtin_expect(!!(v8 != 2), 1)) {
         if (v8 != 1) {
             return v8;
         }

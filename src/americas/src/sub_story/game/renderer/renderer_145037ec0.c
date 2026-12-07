@@ -47,7 +47,7 @@ uint64_t sub_145037f20(uint32_t a1)
     void *v3;
 
     v1 = sub_145007090(a1);
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         v2 = sub_144e63d10(a1);
         if (v2 == 0) {
             v3 = (void *)(*(uint64_u *)&g_14a9b33c0 + 40);
@@ -84,7 +84,7 @@ void sub_145037f70(struct s_145037f70_0 *a1, uint64_t a2)
 
     v1 = *(ptr_u *)&g_14a9b33c0;
     v2 = v1->f0x10_64 & a2;
-    if (v2 >= v1->f0x18_32) {
+    if (__builtin_expect(!!(v2 >= v1->f0x18_32), 0)) {
         v2 = 0;
     }
     v3 = a1->f0x9c_32;
@@ -222,7 +222,7 @@ void *sub_145038240(struct s_145038240_0 *a1, uint16_t a2, int32_t a3)
     do {
         v1 = v1 >> 1;
         v9 = (void *)a1 + (v1 << 4);
-        if (*(int32_u *)v9 < 0) {
+        if (__builtin_expect(!!(*(int32_u *)v9 < 0), 0)) {
             v1 = ~v1 + v8;
             a1 = v9 + 16;
         }

@@ -30,7 +30,7 @@ void *sub_140312600(struct s_140312600_0 *a1, uint32_t a2)
         }
         v5 = v3;
     } while (v5 > 0);
-    if ((uint64_t)v4 != (uint64_t)v2 + (uint64_t)v1 * 112 && *(uint32_u *)v4 == a2) {
+    if (__builtin_expect(!!((uint64_t)v4 != (uint64_t)v2 + (uint64_t)v1 * 112 && *(uint32_u *)v4 == a2), 0)) {
         return v4 + 8;
     }
     return NULL;

@@ -82,8 +82,8 @@ struct class_14662d6d0 *class_14662d6d0::ctor(uint64_t a2)
     this->vt = ((struct class_14662d6d0_vtbl *)((void *)&g_14662d6d0));
     this->f0x80_32 = 0;
     this->f0x84_16 = this->f0x84_16 | 0x7ff;
-    v1 = (this->f0x8e_8 & 0xe0) | 0xf;
     this->f0x86_8 = (this->f0x86_8 & 0xe0) | 0xf;
+    v1 = (this->f0x8e_8 & 0xe0) | 0xf;
     this->f0x88_32 = 0;
     this->f0x8c_16 = this->f0x8c_16 | 0x7ff;
     this->f0x8e_8 = v1;

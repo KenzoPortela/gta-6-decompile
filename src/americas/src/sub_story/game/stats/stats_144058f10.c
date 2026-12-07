@@ -7,7 +7,7 @@
 
 uint64_t sub_144058f10(uint32_t a1)
 {
-    uint16_t v1;
+    int16_t v1;
     struct s_144058f10_32 *v2, *v4;
     uint64_t v3, v5;
     void *v6;
@@ -35,7 +35,7 @@ uint64_t sub_144058f10(uint32_t a1)
 
 void *sub_144058f80(uint32_t a1)
 {
-    uint16_t v1;
+    int16_t v1;
     struct s_144058f80_32 *v2, *v4;
     uint64_t v3, v5;
     void *v6;
@@ -73,8 +73,8 @@ uint64_t sub_144058ff0(uint32_t a1, uint32_t a2)
 
     v1 = (struct s_144058ff0_32 *)sub_144058f80(a1);
     if (v1 != NULL) {
-        v2 = v1->f0x10_16;
         v3 = (struct s_1404e85c0_0 *)v1->f0x8_64;
+        v2 = v1->f0x10_16;
         sub_1404e85c0(v3, v2, &local_24, a2);
         v4 = local_24;
         if (v4 != 0) {

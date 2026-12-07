@@ -34,7 +34,7 @@ void *sub_1405eb070(struct s_1405eb070_0 *a1)
     struct s_1405eb070_32 *v1;
     float v2;
     uint8_t v3, v15, v30;
-    uint32_t v4, v8, v12, v13, v17, v22, v26, v33, v35;
+    int32_t v4, v8, v12, v13, v17, v22, v26, v33, v35;
     struct s_1405eb070_33 *v5;
     struct s_1405eb070_35 *v6;
     void *v7, *v25;
@@ -76,7 +76,7 @@ void *sub_1405eb070(struct s_1405eb070_0 *a1)
                 v9 = *(uint16_u *)(*(uint64_u *)(v6->f0x8_64 + 8) + (uint64_t)(((v8 >> 1) & 0x7fff) + *(uint32_u *)(v7 + (uint64_t)(v8 >> 16) * 60 + 56)) * 20 + 2);
                 v10 = sub_144fd3af0(v5, *(uint8_t *)(v7 + v9 * 60 + 43));
                 v11 = sub_1405eb4e0(v2);
-                if (v5->f0x0_32 >= (uint32_t)v11) {
+                if (__builtin_expect(!!(v5->f0x0_32 >= (uint32_t)v11), 1)) {
                     v3 = as_f32((uint32_t)v10) > 2.0f;
                 } else {
                     v3 = 0;
@@ -111,10 +111,10 @@ void *sub_1405eb070(struct s_1405eb070_0 *a1)
         } else {
             v17 = v16->f0x9c_32;
             v18 = (struct s_1405eb070_41 *)sub_144f855e0(v17);
-            if (v18 == NULL || (uint8_t)(v18->f0x1e0_8 - 10) >= 3) {
+            if (__builtin_expect(!!(v18 == NULL || (uint8_t)(v18->f0x1e0_8 - 10) >= 3), 0)) {
                 v19 = sub_144eb3550(v17);
                 if (v19 != 0) {
-                    if ((uint8_t)sub_144dd09e0(v19 + 128, 4) != 0) {
+                    if (__builtin_expect(!!((uint8_t)sub_144dd09e0(v19 + 128, 4) != 0), 0)) {
                         v15 = 0;
                         goto L_b20;
                     }
@@ -123,7 +123,7 @@ void *sub_1405eb070(struct s_1405eb070_0 *a1)
                 if (v20 == NULL) {
                     return (void *)v16;
                 }
-                if ((uint8_t)sub_1451a56b0(v20->f0x78_64, 475) == 0) {
+                if (__builtin_expect(!!((uint8_t)sub_1451a56b0(v20->f0x78_64, 475) == 0), 1)) {
                     return (void *)v16;
                 }
                 v15 = 0;
@@ -161,7 +161,7 @@ L_b20:
     if (v3 == 0 || (v21 | v30) == 0) {
         return NULL;
     }
-    if (v15 != 0) {
+    if (__builtin_expect(!!(v15 != 0), 1)) {
         v31 = (struct s_1405eb070_49 *)sub_144e24670(v13);
         if (v31 == NULL) {
             return NULL;
@@ -214,7 +214,7 @@ void *sub_1405eb480(uint32_t a1)
     void *v2;
 
     v1 = (uint32_t)sub_1456cc810(a1);
-    if (v1 == -1) {
+    if (__builtin_expect(!!(v1 == -1), 0)) {
         v2 = NULL;
     } else {
         v2 = *(ptr_u *)(((v1 & 0xf) << 4) + ((uint64_t)(v1 >> 4) * 272 + *(uint64_u *)&g_14a17faf8) + 24);

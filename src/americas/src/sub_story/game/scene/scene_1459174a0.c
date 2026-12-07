@@ -14,7 +14,7 @@ int8_t sub_1459174a0(struct s_1459174a0_0 *a1, uint64_t a2)
     uint32_t local_14;
 
     v1 = a1->f0xc_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         v2 = 0;
     } else {
         v3 = (void *)a1->f0x10_64;

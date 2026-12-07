@@ -37,18 +37,18 @@ struct s_1456c2320_16 *sub_1456c2320(struct s_1456c2320_0 *a1, struct s_1456c232
     uint8_t v8;
     struct s_1456c2320_33 *v13;
     struct s_1456c2320_36 *v15;
-    int32_t v18;
+    uint32_t v18;
     struct s_1456c2320_16 *v21;
     uint8_t local_58[16];
 
     v1 = a1->f0x11c_32;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = (struct s_1456c2320_35 *)a2->f0x10_64;
         v3 = ((char *)((void *)a1)) + 280;
         v4 = (struct s_1456c2320_34 *)a1->f0x120_64;
         v5 = ((uint64_t)v1 << 3) + ((uint64_t)v1 << 4);
         for (;;) {
-            if (v4->f0x0_32 == v2->f0x8_32) {
+            if (__builtin_expect(!!(v4->f0x0_32 == v2->f0x8_32), 1)) {
                 sub_14241e580(a1, v4->f0xc_32, ((struct s_145ca9aa0_1 *)(v4->f0x10_64)));
                 sub_144533450(((struct s_1400095e0_32 *)(v3)), v4);
                 break;
@@ -62,7 +62,7 @@ struct s_1456c2320_16 *sub_1456c2320(struct s_1456c2320_0 *a1, struct s_1456c232
     v7 = a2->f0x2c_32;
     v8 = a2->f0x70_8;
     v9 = v7 - v8;
-    if (v7 != v8) {
+    if (__builtin_expect(!!(v7 != v8), 0)) {
         v10 = (void *)(((uint64_t)v8 << 3) + a2->f0x30_64);
         v11 = ((char *)(v10)) + (v9 << 3);
         do {
@@ -82,7 +82,7 @@ struct s_1456c2320_16 *sub_1456c2320(struct s_1456c2320_0 *a1, struct s_1456c232
             v17 = 0;
             do {
                 v18 = *(uint32_u *)v16;
-                if (v18 > -126498677) {
+                if (__builtin_expect(!!(v18 > -126498677), 0)) {
                     if (v18 != 806834882) {
                         if (v18 != -126498676) goto continue_b23;
                         v19 = 0x63cb9f3e;

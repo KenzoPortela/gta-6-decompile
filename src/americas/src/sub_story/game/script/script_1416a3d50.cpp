@@ -23,7 +23,7 @@ int32_t sub_1416a3d50(void *a1)
         if (v2 + 0x1fffff >= (uint64_t)v3) {
             v4 = *(uint64_u *)&g_14abce1e8;
             v5 = (uint64_t)&local_8 - v4;
-            if (((v5 > 0xffffff) | ((uint64_t)&local_8 < v4)) == 0) {
+            if (__builtin_expect(!!(((v5 > 0xffffff) | ((uint64_t)&local_8 < v4)) == 0), 0)) {
                 *(uint8_t *)(*(uint64_u *)&g_14abce1f8 + (v5 >> 9)) = 1;
                 v1 = ((struct s_1416a3d50_32 *)(*(ptr_u *)a1));
                 v3 = (struct s_1416a3d50_33 *)local_8;

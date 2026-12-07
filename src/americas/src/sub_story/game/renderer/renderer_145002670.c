@@ -22,7 +22,7 @@ int8_t sub_145002680(uint32_t a1)
     if (v2 != 0) {
         v3 = *(uint8_t *)(g_14abbf405 + v1);
         if (v3 != 255) {
-            if (*(uint16_u *)(*(uint64_u *)(g_14abbf3d0 + v1) + ((uint64_t)(v2 * (a1 & 0x1ffff) + v3) << 1)) != 0xffff) {
+            if (__builtin_expect(!!(*(uint16_u *)(*(uint64_u *)(g_14abbf3d0 + v1) + ((uint64_t)(v2 * (a1 & 0x1ffff) + v3) << 1)) != 0xffff), 0)) {
                 v4 = *(ptr_u *)(g_14abbf3e0 + v1);
                 return *(uint64_u *)(v4 + ((uint32_t)v3 << 4)) != 0;
             }

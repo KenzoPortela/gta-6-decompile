@@ -29,9 +29,7 @@ void sub_145792340(void *a1, struct s_145792340_1 *a2, uint8_t a3)
     if ((uint32_t)sub_140255b50(*(uint32_u *)a1) != 2) {
         return;
     }
-    if (a3 > 6) {
-        v1 = *(uint128_t *)((void *)a2 + 32);
-    } else {
+    if (!(a3 > 6)) {
         switch ((uint64_t)a3) {
         case 0:
             v2 = a2->f0x4_32;
@@ -117,7 +115,7 @@ void sub_145792340(void *a1, struct s_145792340_1 *a2, uint8_t a3)
             }
             v35 = a2->f0x50_f32;
             v36 = *(uint128_t *)((void *)a2 + 48);
-            if (v35 > 10.0f) {
+            if (__builtin_expect(!!(v35 > 10.0f), 0)) {
                 v37 = *(uint128_t *)((void *)a2 + 64);
                 v38 = v_shuffle32x4(v_fmul32x4(v37, v37), 0, 0, 1, 2, 7);
                 v39 = v_fadd32x4(v_shuffle32x4(v38, v38, 0, 2, 4, 6), v_shuffle32x4(v38, v38, 1, 3, 5, 7));
@@ -139,7 +137,7 @@ void sub_145792340(void *a1, struct s_145792340_1 *a2, uint8_t a3)
                 }
             }
             v41 = *(float_u *)(g_146168610 + ((uint64_t)(a3 == 5) << 2));
-            if (v31 != NULL) {
+            if (__builtin_expect(!!(v31 != NULL), 1)) {
             L_b9:
                 VCALL(v31, 138)(v31, local_2b8, 0);
                 v1 = v_fmuladd32x4(v36, v_shuffle32x4((uint128_t)as_u32(v41), (uint128_t)as_u32(v41), 0, 0, 0, 0), *(uint128_u *)local_2b8);
@@ -154,6 +152,8 @@ void sub_145792340(void *a1, struct s_145792340_1 *a2, uint8_t a3)
         default:
             __unreachable();
         }
+    } else {
+        v1 = *(uint128_t *)((void *)a2 + 32);
     }
     local_2c8 = v1;
     if ((uint8_t)sub_1452fb540(&local_2c8) != 0) {

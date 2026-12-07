@@ -26,12 +26,12 @@ void *sub_1419fb9e0(struct s_1419fb9e0_0 *a1)
         v4 = v4 >> 1;
         v7 = v4 * 304;
         if (*(int32_u *)(v5 + v7) < v1) {
-            v4 = ~v4 + v6;
             v5 = v5 + 304 + v7;
+            v4 = ~v4 + v6;
         }
         v6 = v4;
     } while (v6 > 0);
-    if ((uint64_t)v5 != (uint64_t)v3 + (uint64_t)v2 * 304 && *(uint32_u *)v5 == (uint32_t)v1) {
+    if (__builtin_expect(!!((uint64_t)v5 != (uint64_t)v3 + (uint64_t)v2 * 304 && *(uint32_u *)v5 == (uint32_t)v1), 0)) {
         return v5 + 16;
     }
     return NULL;

@@ -37,7 +37,7 @@ void sub_1456fb1a0(struct s_1456fb1a0_0 *a1)
 
     v1 = (struct s_140d9b480_1 *)sub_140d9b3b0(*(uint32_u *)(a1->f0x48_64 + 12));
     v2 = (void *)a1->f0x58_64;
-    if (v2 != NULL && v2 != v1) {
+    if (__builtin_expect(!!(v2 != NULL && v2 != v1), 0)) {
         sub_141484dd0(a1);
     }
     sub_140d9b480(((struct s_140d9b480_0 *)(((char *)((void *)a1)) + 80)), v1); return;
@@ -57,7 +57,7 @@ uint64_t sub_1456fb1f0(struct class_1465c02c0 *a1)
         return (uint64_t)v1;
     }
     v1 = (struct class_146648120 *)sub_1456fb380(a1);
-    if ((uint8_t)(uint64_t)v1 == 0) {
+    if (__builtin_expect(!!((uint8_t)(uint64_t)v1 == 0), 0)) {
         return (uint64_t)v1;
     }
     v2 = (void *)a1->f0x178_64;
@@ -69,7 +69,7 @@ uint64_t sub_1456fb1f0(struct class_1465c02c0 *a1)
     v4 = (struct s_1456fb1f0_32 *)a1->f0x58_64;
     sub_140bd14b0(v4->f0x1dc_32, ((void *)(v4->f0x1e0_64)), 73, ((char *)((void *)a1)) + 96, ((uint64_t)(v3)));
     v5 = (struct class_146648120 *)a1->f0x48_64;
-    if ((uint8_t)sub_140ca7130(((struct s_140ca7070_32 *)(v5))) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_140ca7130(((struct s_140ca7070_32 *)(v5))) == 0), 0)) {
         a1->f0x1b1_16 = 0;
     } else {
         v6 = ((char *)((void *)a1)) + 272;
@@ -83,8 +83,8 @@ uint64_t sub_1456fb1f0(struct class_1465c02c0 *a1)
     }
     v10 = *(uint32_u *)(((char *)(sub_145162240(((struct s_1405cb100_0 *)(a1->f0x58_64 + 408))))) + 20);
     a1->f0xe8_32 = v10;
-    a1->f0xe0_32 = v10;
     v11 = a1->f0x104_32;
+    a1->f0xe0_32 = v10;
     a1->f0xe4_32 = a1->f0xec_32;
     a1->f0x100_32 = 0x3f800000;
     a1->f0xf8_32 = 0x3f800000;
@@ -135,11 +135,11 @@ void sub_1456fb3b0(struct class_1465c02c0 *a1)
     v2 = (struct s_1456fb3b0_34 *)sub_145047900();
     a1->f0x174_32 = (uint32_t)sub_1450a0bf0(((struct class_1465b7d70 *)(v2)));
     v3 = (struct class_146648120 *)a1->f0x48_64;
-    if (v1 != 0 && v3->f0x50_8 == 1) {
+    if (__builtin_expect(!!(v1 != 0 && v3->f0x50_8 == 1), 0)) {
         a1->f0x174_32 = (uint32_t)sub_140a166f0(v2->f0xbc_32);
     }
-    a1->f0x68_32 = v3->f0x10_32;
     a1->f0x1b0_8 = 0;
+    a1->f0x68_32 = v3->f0x10_32;
     *(uint64_u *)(((char *)((void *)a1)) + 176) = 0x3f8000003f800000;
     *(uint64_u *)(((char *)((void *)a1)) + 184) = 0x3f8000003f800000;
     *(uint64_u *)(((char *)((void *)a1)) + 144) = 0x3f8000003f800000;

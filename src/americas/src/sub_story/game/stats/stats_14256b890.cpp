@@ -730,8 +730,8 @@ void sub_14256c2c0(void)
     }
     *(uint64_u *)&g_14abcd220 = 0;
     *(uint32_u *)&g_14abcd230 = 0;
-    *(uint32_u *)&g_14abcd228 = 0;
     *(ptr_u *)&g_14abcd1f8 = (void *)&g_146540c40;
+    *(uint32_u *)&g_14abcd228 = 0;
     if (*(uint16_u *)&g_14abcd21a != 0) {
         v7 = *(uint64_u *)&g_14abcd210;
         if (v7 != 0) {

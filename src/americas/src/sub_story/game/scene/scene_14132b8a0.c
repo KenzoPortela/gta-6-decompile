@@ -13,14 +13,14 @@ int32_t sub_14132b8a0(struct s_1453f7240_0 *a1, void *a2, uint32_t a3)
 {
     void *v1;
     struct s_14132b8a0_33 *v2;
-    uint16_t v3;
+    int16_t v3;
     uint32_t v4;
     int32_t v5;
 
     v1 = (void *)(*(uint64_u *)(*(uint64_u *)&g_14a9ec5b0 + 8) + 344);
     sub_140004b40(v1);
     v2 = (struct s_14132b8a0_33 *)sub_1453f7240(a1, a2);
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 0)) {
         v3 = v2->f0x58_16;
         if (v3 >= v2->f0x5a_16) {
             v4 = 0;
@@ -58,7 +58,7 @@ int32_t sub_14132b930(void *a1, uint16_t a2, uint32_t a3)
 
 uint64_t sub_14132b960(uint32_t a1, uint32_t a2, uint32_t a3)
 {
-    if (a3 == 0xdd676155) {
+    if (__builtin_expect(!!(a3 == 0xdd676155), 1)) {
         return a1;
     }
     if (a3 != 0x1e120bf9) {

@@ -35,7 +35,7 @@ void sub_14594db20(struct s_14594db20_0 *a1, void *a2, void *a3)
     }
     v8 = (uint64_t)a3 - (uint64_t)a2;
     v9 = (v8 >> 3) & 0xffffffff;
-    if (v9 == 0) {
+    if (__builtin_expect(!!(v9 == 0), 1)) {
         a1->f0x4_32 = (uint32_t)v2 - (uint32_t)(v8 >> 3);
         return;
     }

@@ -33,7 +33,7 @@ int8_t sub_142950870(struct s_142950870_0 *a1)
             v11 = v7->f0x48_16 != 0;
             if (v9 < v8 && (v10 | v11) != 0) {
                 v12 = (void *)v7->f0x0_64;
-                if (v12 != NULL && *(uint8_t *)(v12 + (uint64_t)v9 * 52 + 44) > 2) {
+                if (__builtin_expect(!!(v12 != NULL && *(uint8_t *)(v12 + (uint64_t)v9 * 52 + 44) > 2), 0)) {
                     return 1;
                 }
             }
@@ -58,7 +58,7 @@ int8_t sub_142950870(struct s_142950870_0 *a1)
     v20 = v16->f0x48_16 != 0;
     if (v18 < v17 && (v19 | v20) != 0) {
         v4 = (void *)v16->f0x0_64;
-        if (v4 != NULL && *(uint8_t *)(v4 + (uint64_t)v18 * 52 + 44) > 2) {
+        if (__builtin_expect(!!(v4 != NULL && *(uint8_t *)(v4 + (uint64_t)v18 * 52 + 44) > 2), 0)) {
             return 1;
         }
     }

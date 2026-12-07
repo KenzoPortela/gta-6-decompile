@@ -45,7 +45,7 @@ int8_t sub_144f88000(struct s_144f88000_0 *a1, struct s_144f88000_1 *a2, struct 
     }
     v27 = ((uint8_t)v26 == 0) | a1->f0x5dc_8;
     v28 = (r10 & 0xffffffffffffff00) | v27;
-    if ((v27 & 1) == 0) {
+    if (__builtin_expect(!!((v27 & 1) == 0), 0)) {
         v29 = 0;
     } else {
         if (v_eq32x4(v25, v25) == 0) {
@@ -103,7 +103,7 @@ int8_t sub_144f88000(struct s_144f88000_0 *a1, struct s_144f88000_1 *a2, struct 
             v30 = (uint8_t)v76 | a1->f0x5d5_8;
         }
         *(uint8_t *)a4 = v30;
-        if ((uint8_t)v26 == 0) {
+        if (__builtin_expect(!!((uint8_t)v26 == 0), 1)) {
             return 1 & 1;
         }
         v29 = v30 & 0xf8;

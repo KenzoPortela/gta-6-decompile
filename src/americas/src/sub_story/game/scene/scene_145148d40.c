@@ -67,15 +67,15 @@ void sub_145148d40(struct s_145148d40_0 *a1, void *a2)
     *(uint128_t *)((void *)a1 + 3040) = v12;
     a1->f0xbfc_32 = 0;
     v15 = (void *)a1 + 2896;
-    if (a1->f0xc08_8 == 1 && a1->f0xbb0_32 == 2 && v1 >= 1) {
+    if (__builtin_expect(!!(a1->f0xc08_8 == 1 && a1->f0xbb0_32 == 2 && v1 >= 1), 0)) {
         if (!(a1->f0xc00_f32 > 0.0f)) {
             a1->f0xc00_64 = 0x3f8000003f000000;
             v16 = a1->f0xba0_f32 * 0.5f;
             a1->f0xbf0_f32 = v16;
             local_118 = *(uint128_t *)v4;
             sub_145149660(v15, &local_f8, &local_118);
-            v17 = local_f8;
             local_108 = 0;
+            v17 = local_f8;
             local_128 = v17;
             sub_1451494e0(v15, local_1b8, &local_108, &local_128);
             a1->f0xbfc_f32 = f32_max_x86(*(float_u *)local_1b8 - v16, 0.0f);
@@ -85,14 +85,14 @@ void sub_145148d40(struct s_145148d40_0 *a1, void *a2)
     a1->f0xc08_8 = 0;
     a1->f0xc00_64 = 0x3f80000000000000;
     sub_145149440(v15);
-    if (v1 < 1) {
+    if (__builtin_expect(!!(v1 < 1), 1)) {
         return;
     }
     if ((int32_t)v2 >= (int32_t)(a1->f0x940_32 - 1)) {
         return;
     }
-    if (200.0f > *(float_u *)(v5 + 40)) {
-        if ((*(uint8_t *)(v5 + 58) & 2) != 0) {
+    if (__builtin_expect(!!(200.0f > *(float_u *)(v5 + 40)), 1)) {
+        if (__builtin_expect(!!((*(uint8_t *)(v5 + 58) & 2) != 0), 0)) {
             v18 = *(float_u *)(v5 + 52) - (float)(int32_t)*(int8_t *)(v5 + 56);
             if (!(f32_max_x86(as_f32(as_u32(v18) ^ 0x80000000), v18) > 0.01f)) {
                 v19 = (uint64_t)(uint32_t)v1 << 6;
@@ -111,8 +111,8 @@ void sub_145148d40(struct s_145148d40_0 *a1, void *a2)
                         v23 = v21 - 1;
                         v24 = ((v22 >> 16) ^ v22) * 0x85ebca6b;
                         v25 = ((v24 >> 13) ^ v24) * 0xc2b2ae35;
-                        v26 = (v25 >> 16) ^ v25;
                         v27 = *(ptr_u *)&g_14a1e78d8;
+                        v26 = (v25 >> 16) ^ v25;
                         v28 = (uint8_t)v26 & 0x7f;
                         v29 = v26 >> 7;
                         for (;;) {
@@ -174,8 +174,8 @@ void sub_145148d40(struct s_145148d40_0 *a1, void *a2)
                     a1->f0xc04_32 = 0x3f000000;
                     local_138 = *(uint128_t *)v4;
                     sub_145149660(v15, &local_d8, &local_138);
-                    v48 = local_d8;
                     local_e8 = 0;
+                    v48 = local_d8;
                     local_148 = v48;
                     sub_1451494e0(v15, local_1c8, &local_e8, &local_148);
                     a1->f0xbfc_32 = *(uint32_u *)local_1c8;
@@ -184,9 +184,9 @@ void sub_145148d40(struct s_145148d40_0 *a1, void *a2)
         }
         if (a1->f0xc08_8 == 0) {
             v49 = *(uint128_t *)((void *)a1 + ((uint64_t)(uint32_t)(v1 - 1) << 6));
-            *(uint128_t *)&local_1b8[16] = *(uint128_t *)v4;
             *(uint128_t *)local_198 = *(uint128_t *)v7;
             v50 = *(uint128_t *)&local_1b8[16];
+            *(uint128_t *)&local_1b8[16] = *(uint128_t *)v4;
             v51 = *(uint128_t *)local_198;
             v52 = v_fsub32x4(v50, v51);
             v53 = v_fsub32x4(v49, v50);
@@ -213,7 +213,7 @@ void sub_145148d40(struct s_145148d40_0 *a1, void *a2)
         return;
     }
     v68 = a1->f0xba0_f32;
-    if (a1->f0xbb0_32 != 1) {
+    if (__builtin_expect(!!(a1->f0xbb0_32 != 1), 0)) {
         v69 = v68 * 0.5f;
     } else {
         v69 = v68;
@@ -237,11 +237,7 @@ void sub_145149460(struct s_145149460_0 *a1, void *a2, uint32_t a3, uint32_t a4)
     void *v5;
     uint32_t v6;
 
-    if (a3 == 0) {
-        a1->f0x40_32 = 0;
-        a1->f0x60_32 = a4;
-        v1 = a3;
-    } else {
+    if (!(a3 == 0)) {
         v1 = a3;
         v2 = v1 << 4;
         v3 = 0;
@@ -254,6 +250,10 @@ void sub_145149460(struct s_145149460_0 *a1, void *a2, uint32_t a3, uint32_t a4)
         if (a3 >= 4) {
             sub_140279f10(a1); return;
         }
+    } else {
+        a1->f0x40_32 = 0;
+        a1->f0x60_32 = a4;
+        v1 = a3;
     }
     v4 = v1 + 1;
     v5 = (void *)a1 + (v1 << 4);

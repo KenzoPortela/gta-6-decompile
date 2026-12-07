@@ -27,8 +27,8 @@ int32_t class_1461a91f0::vf8()
     if ((uint32_t)((uint64_t)v9 - 5) <= 2) {
         return v8;
     }
-    if (v9 > 19) {
-        if (v9 == 35 || v9 == 20 || v9 == 33) {
+    if (__builtin_expect(!!(v9 > 19), 0)) {
+        if (__builtin_expect(!!(v9 == 35 || v9 == 20 || v9 == 33), 0)) {
             return v8;
         }
     } else if (v9 == 11) {

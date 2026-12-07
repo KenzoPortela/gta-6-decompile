@@ -29,7 +29,7 @@ uint64_t sub_141334190(struct s_141334190_0 *a1, uint8_t a2)
     void *v8, *v9;
 
     v1 = a1->f0x10_8;
-    if ((v1 & 1) == a2) {
+    if (__builtin_expect(!!((v1 & 1) == a2), 0)) {
         v2 = (v1 & 0xfe) | a2;
         v3 = (rax & 0xffffffffffffff00) | v2;
         a1->f0x10_8 = v2;
@@ -57,7 +57,7 @@ uint64_t sub_141334190(struct s_141334190_0 *a1, uint8_t a2)
     a1->f0x144_64 = 0xffffffffffffffff;
     a1->f0x14c_32 = 0;
     a1->f0x130_64 = 0;
-    if (((uint8_t)v3 & 0x10) != 0) {
+    if (__builtin_expect(!!(((uint8_t)v3 & 0x10) != 0), 0)) {
         v7 = a1->f0x8_64 & 0xfffffffffffffff0;
         v8 = (void *)(v7 + 56);
         v9 = *(ptr_u *)v8;

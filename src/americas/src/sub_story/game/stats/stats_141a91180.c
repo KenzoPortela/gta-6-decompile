@@ -37,16 +37,16 @@ void sub_141a91180(struct s_141a91180_0 *a1)
     if (a1->f0x8_64 != 0) {
         sub_140004b40(&g_14abbf350);
         v1 = (struct s_1450cb0e0_0 *)a1->f0x8_64;
-        if (v1 != NULL) {
+        if (__builtin_expect(!!(v1 != NULL), 0)) {
             sub_1452dfd90(v1, (void *)a1 + 8);
         }
         a1->f0x8_64 = 0;
         sub_144d9dab0(&g_14abbf350);
     }
-    if (a1->f0x10_64 != 0) {
+    if (__builtin_expect(!!(a1->f0x10_64 != 0), 0)) {
         sub_145302dc0((void *)a1 + 16, 0);
     }
-    if (a1->f0x18_64 != 0) {
+    if (__builtin_expect(!!(a1->f0x18_64 != 0), 0)) {
         sub_145302dc0((void *)a1 + 24, 0);
     }
     v2 = (void *)a1 + 6200;
@@ -114,16 +114,16 @@ void sub_141a91180(struct s_141a91180_0 *a1)
     a1->f0x1f74_32 = 0;
     v15 = (void *)a1 + 8048;
     v16 = a1->f0x1f78_64;
-    if (v16 != 0) {
+    if (__builtin_expect(!!(v16 != 0), 0)) {
         sub_144d9c130(v16);
     }
     *(uint128_t *)v15 = 0;
     v17 = (void *)a1->f0x1f68_64;
     v18 = a1->f0x1f64_32;
-    if (v18 != 0) {
+    if (__builtin_expect(!!(v18 != 0), 0)) {
         v19 = v18;
         do {
-            if (*(uint64_u *)v17 != 0) {
+            if (__builtin_expect(!!(*(uint64_u *)v17 != 0), 0)) {
                 v20 = v19 - 1;
                 *(uint64_u *)v17 = 0;
                 a1->f0x1f64_32 = v20;
@@ -133,7 +133,7 @@ void sub_141a91180(struct s_141a91180_0 *a1)
         } while (v19 != 0);
         v17 = (void *)a1->f0x1f68_64;
     }
-    if (v17 != NULL) {
+    if (__builtin_expect(!!(v17 != NULL), 0)) {
         sub_144d9c130(v17);
     }
     a1->f0x1f60_32 = 0;
@@ -297,7 +297,7 @@ void sub_141a91770(uint32_t a1)
         v7 = v2 + (uint64_t)v6 * 80;
         v8 = *(uint128_t *)v7;
         v9 = movemask8x16(v_eq8x16(v8, v_shuffle8x16(v4, v4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
-        if (v9 != 0) {
+        if (__builtin_expect(!!(v9 != 0), 0)) {
             v10 = (uint16_t)v9;
             do {
                 v11 = ctz32(v10);
@@ -390,7 +390,7 @@ void sub_141a91980(uint32_t a1)
         v3 = *(uint32_u *)v2;
         if (v3 >= 1) {
             *(uint32_u *)v2 = v3 - 1;
-            if (v3 == 1) {
+            if (__builtin_expect(!!(v3 == 1), 0)) {
                 *(uint32_u *)v1 = 0;
             }
         }

@@ -6,7 +6,7 @@
 void sub_1455ac400(struct s_1455ac400_0 *a1, uint64_t a2)
 {
     void *v1, *v3, *v5;
-    uint32_t v2, v6, v11, v12, v13, v14, v18, v19;
+    int32_t v2, v6, v11, v12, v13, v14, v18, v19;
     uint64_t v4, v9, v10, v15, v16, v23, v24, v27, v28;
     uint128_t v7, v21, v25;
     bool v8, v22, v26;
@@ -74,7 +74,7 @@ void sub_1455ac400(struct s_1455ac400_0 *a1, uint64_t a2)
         *(uint128_t *)v3 = v26 ? ((uint128_t)((uint32_t)(v10 + 1) | (v10 & 0xffffffff00000000)) << 64) | v9 : v25;
         v27 = v26 ? v9 : (uint64_t)v25;
         v28 = v26 ? v10 : (uint64_t)(v25 >> 64);
-        if (((v9 ^ v27) | (v10 ^ v28)) == 0) {
+        if (__builtin_expect(!!(((v9 ^ v27) | (v10 ^ v28)) == 0), 1)) {
             return;
         }
         v9 = v27;

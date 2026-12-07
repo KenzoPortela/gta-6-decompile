@@ -4,7 +4,7 @@
 
 int32_t sub_14537bc50(float a1)
 {
-    if (a1 >= 2.001f) {
+    if (__builtin_expect(!!(a1 >= 2.001f), 0)) {
         return 4;
     }
     if (a1 >= 1.501f) {

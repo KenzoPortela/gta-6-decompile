@@ -39,7 +39,7 @@ int8_t sub_1452ad970(struct s_1452ad970_0 *a1)
         v9 = (uint32_t)(((uint64_t)a1 - v8->f0x0_64) / v8->f0x8_32) & 0x1ffff;
         if (v2 != ((((uint32_t)v7 & 0x1f) << 17) | v9 | ((*(uint32_u *)(v8->f0x28_64 + ((uint64_t)v9 << 2)) << 5) & 0xffc00000))) goto continue_1452ada3b;
         v10 = *(ptr_u *)(g_149e50660 + v1);
-        if (v10 != NULL) {
+        if (__builtin_expect(!!(v10 != NULL), 1)) {
             return (v10->f0xbd6_8 & 8) >> 3;
         }
     continue_1452ada3b:

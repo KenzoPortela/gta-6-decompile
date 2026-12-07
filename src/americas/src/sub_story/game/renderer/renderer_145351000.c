@@ -15,8 +15,8 @@ void sub_145351000(struct s_145351000_0 *a1, void *a2)
         v3 = a1->f0x98_f32;
         v4 = as_f32((uint32_t)v2) / v3;
         v5 = !(v3 > 0.0f);
-        if (v5 || 0.0f > v4) {
-            if (v5) {
+        if (__builtin_expect(!!(v5 || 0.0f > v4), 0)) {
+            if (__builtin_expect(!!(v5), 0)) {
                 v6 = 0.0f;
                 v7 = (uint128_t)as_u32(v6 * *(float_u *)&g_14ab563ac);
                 v8 = v_fadd32x4(v_shuffle32x4(v7, v7, 0, 0, 0, 0), v2);

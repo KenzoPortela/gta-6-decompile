@@ -11,7 +11,7 @@ void *sub_14528b490(void *a1, int32_t a2, void *a3, void *a4, uint64_t a5)
 
     v1 = (void *)a5;
     v2 = *(float_u *)a1;
-    if (v2 == 1.0f) {
+    if (__builtin_expect(!!(v2 == 1.0f), 0)) {
         return memcpy(v1, a4, (int64_t)a2 << 4);
     }
     if (a2 >= 1) {

@@ -22,8 +22,8 @@ uint128_t sub_144fb1c50(void *a1, struct s_144fbd7e0_1 *a2, struct s_144fbd7e0_2
     uint128_t v2;
 
     v1 = *(uint64_u *)(*(uint64_u *)a1 + 8);
-    if (v1 != (uint64_t)sub_144fbd840) {
-        if (v1 == (uint64_t)sub_14001a4d0) {
+    if (__builtin_expect(!!(v1 != (uint64_t)sub_144fbd840), 0)) {
+        if (__builtin_expect(!!(v1 == (uint64_t)sub_14001a4d0), 0)) {
             v2 = 0;
         } else if (v1 == (uint64_t)sub_144fbd7e0) {
             ((uint64_t (*)(FD_ANYARGS))sub_144fbd7e0)(__noarg, a2, a3, sub_144fbd7e0,   &v2);

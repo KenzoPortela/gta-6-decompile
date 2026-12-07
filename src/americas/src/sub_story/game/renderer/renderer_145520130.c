@@ -18,7 +18,7 @@ void sub_145520130(uint32_t a1, void *a2)
         v3 = *(ptr_u *)(a2 + v2);
         v4 = (void *)v3->f0x0_64;
         v5 = *(uint64_u *)(v4 + 56);
-        if (v5 != (uint64_t)class_14638d650__vf7) {
+        if (__builtin_expect(!!(v5 != (uint64_t)class_14638d650__vf7), 0)) {
             if (((uint8_t (*)(FD_ANYARGS))((fn_t)v5))(v3)   == 0) goto continue_b4;
             v4 = (void *)v3->f0x0_64;
         } else if (v3->f0x6e_8 != 1) goto continue_b4;

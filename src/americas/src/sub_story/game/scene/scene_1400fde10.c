@@ -11,7 +11,7 @@ int8_t sub_1400fde10(struct s_1400fde10_0 *a1)
 
     v1 = (struct s_1400fde10_32 *)a1->f0x28_64;
     v2 = (void *)v1->f0x28_64;
-    if (((uint8_t (*)(FD_ANYARGS))VTCALL(v2, 3))(v1)   == 0) {
+    if (__builtin_expect(!!(((uint8_t (*)(FD_ANYARGS))VTCALL(v2, 3))(v1)   == 0), 0)) {
         v3 = 0;
     } else {
         a1->f0x0_64 = *(uint64_u *)v2;

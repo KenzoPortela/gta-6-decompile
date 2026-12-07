@@ -15,7 +15,7 @@ int8_t sub_1459bed30(struct s_1459bed30_0 *a1)
         return 0;
     }
     v1 = (struct class_1464ecb40 *)a1->f0x70_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         return 1;
     }
     ((struct class_1464ecb40 *)(v1))->sub_1459bedb0();

@@ -7,7 +7,7 @@
 
 void sub_142109670(struct class_14665cbc0 *a1, struct s_142109670_1 *a2)
 {
-    if (a1->f0x248_32 == -1 || (a1->f0x131_8 & 1) != 0) {
+    if (__builtin_expect(!!(a1->f0x248_32 == -1 || (a1->f0x131_8 & 1) != 0), 1)) {
         return;
     }
     sub_140c5ad70(a2->f0x9c_32, (void *)a1 + 584); return;

@@ -37,8 +37,8 @@ void sub_142e47e80(struct s_142e47e80_0 *a1, void *a2, void *a3, void *a4)
             if (v5 > v20) {
                 *(uint32_u *)a3 = v6;
                 *(uint128_t *)a4 = v17;
-                v7 = a1->f0x14_32;
                 v4 = *(uint128_t *)a2;
+                v7 = a1->f0x14_32;
                 v5 = v20;
             }
             v6 = v6 + 1;

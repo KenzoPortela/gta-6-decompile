@@ -15,7 +15,7 @@
 int32_t sub_1451fcdc0(void *a1, struct s_1451fcdc0_1 *a2, struct s_1451fcdc0_2 *a3, struct s_1451fcdc0_3 *a4, uint8_t a5)
 {
     uint64_t v1, v3, v9, v10, v14, v17, v33;
-    uint32_t v2, v6, v12, v13, v19, v25, v29, v30;
+    int32_t v2, v6, v12, v13, v19, v25, v29, v30;
     uint8_t v4, v18;
     float v5, v11, v15, v27, v28, v31;
     uint16_t v7, v8, v20;
@@ -29,10 +29,10 @@ int32_t sub_1451fcdc0(void *a1, struct s_1451fcdc0_1 *a2, struct s_1451fcdc0_2 *
     uint128_t local_a8;
     uint32_t local_98;
 
-    if (!(0.0f >= a4->f0xa8_f32)) {
-        if (!(0.0f >= a3->f0x44_f32)) {
-            if (!(0.0f >= a4->f0xb4_f32)) {
-                if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+    if (__builtin_expect(!!(!(0.0f >= a4->f0xa8_f32)), 1)) {
+        if (__builtin_expect(!!(!(0.0f >= a3->f0x44_f32)), 1)) {
+            if (__builtin_expect(!!(!(0.0f >= a4->f0xb4_f32)), 1)) {
+                if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
                     sub_1455db994();
                 }
                 v1 = *(uint64_u *)*(uint64_t __seg_gs *)0x58 + 4824;
@@ -40,7 +40,7 @@ int32_t sub_1451fcdc0(void *a1, struct s_1451fcdc0_1 *a2, struct s_1451fcdc0_2 *
                 if (((uint8_t)v2 & 6) != 0) {
                     v3 = 92;
                 } else {
-                    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+                    if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
                         sub_1455db994();
                         v4 = *(uint32_u *)v1;
                     } else {
@@ -124,13 +124,13 @@ int32_t sub_1451fd100(uint8_t a1, float a2, float a3, float a4, uint32_t a5)
     float v2;
 
     v1 = a5;
-    if ((v1 >> 22) & 1) {
+    if (__builtin_expect(!!((v1 >> 22) & 1), 0)) {
         return 2;
     }
-    if ((v1 >> 28) & 1) {
+    if (__builtin_expect(!!((v1 >> 28) & 1), 0)) {
         return 1;
     }
-    if (a1 == 32) {
+    if (__builtin_expect(!!(a1 == 32), 1)) {
         v2 = a4 + a2;
     } else if (a1 == 4) {
         v2 = f32_fma(a2, 2.0f, a3);

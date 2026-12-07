@@ -8,7 +8,7 @@ int32_t sub_14025f510(uint8_t a1, void *a2)
     uint64_t v1, v2, v5, v14;
     uint32_t v3, v4, v6, v7, v9, v10, v16, v17;
     float v8, v13, v15, v19;
-    int32_t v11;
+    uint32_t v11;
     void *v12, *v18;
 
     v1 = *(uint64_u *)&g_146df5b88;
@@ -20,7 +20,7 @@ int32_t sub_14025f510(uint8_t a1, void *a2)
     if (a1 == 0) {
         return 0;
     }
-    if (((uint8_t)v5 & 0x10) == 0) {
+    if (__builtin_expect(!!(((uint8_t)v5 & 0x10) == 0), 0)) {
         v6 = v4 + v3;
         v7 = 0;
         v8 = -3.4028235e38f;

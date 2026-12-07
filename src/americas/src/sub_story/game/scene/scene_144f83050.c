@@ -27,7 +27,7 @@ uint64_t sub_144f83050(struct s_144f83050_0 *a1)
             v7 = *(ptr_u *)(v4 + v6);
             if (v7 != NULL) {
                 v8 = *(uint64_u *)(*(uint64_u *)v7 + 56);
-                if (v8 == (uint64_t)class_1463ff400__vf7) {
+                if (__builtin_expect(!!(v8 == (uint64_t)class_1463ff400__vf7), 0)) {
                     v2 = class_1463ff400__vf7();
                 } else {
                     v2 = ((fn_t)v8)(v7);
@@ -52,7 +52,7 @@ int32_t sub_144f830d0(uint8_t a1)
 
     v1 = *(ptr_u *)&g_14ab7f648;
     v2 = v1 == NULL;
-    if (v2 || a1 != 0) {
+    if (__builtin_expect(!!(v2 || a1 != 0), 0)) {
         if (v2) {
             v3 = 0;
         } else {

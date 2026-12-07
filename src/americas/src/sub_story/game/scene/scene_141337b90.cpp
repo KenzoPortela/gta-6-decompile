@@ -43,7 +43,7 @@ void sub_141337bc0(struct s_141337bc0_0 *a1)
     struct s_141337bc0_34 *v13;
     struct s_141337bc0_35 *v14;
     struct s_140140130_0 *v16;
-    int32_t v17, v20, v26, v28, v32, v34;
+    uint32_t v17, v20, v26, v28, v32, v34;
     float v18, v25, v35, v36;
     uint8_t v21;
     struct s_141337bc0_36 *v23;

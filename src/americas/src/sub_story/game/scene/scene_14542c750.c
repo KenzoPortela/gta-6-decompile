@@ -10,7 +10,7 @@ struct s_14542c750_1 *sub_14542c750(struct s_14542c750_0 *a1, struct s_14542c750
     uint32_t v1;
     struct s_14542c750_1 *v2;
 
-    if (a2 != NULL) {
+    if (__builtin_expect(!!(a2 != NULL), 0)) {
         v1 = atomic_add32((uint64_t)&a2->f0x3c_32, 1);
     }
     v2 = (struct s_14542c750_1 *)a1->f0x20_64;

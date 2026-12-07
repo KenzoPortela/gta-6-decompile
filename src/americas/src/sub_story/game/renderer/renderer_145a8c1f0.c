@@ -31,7 +31,7 @@ void sub_145a8c1f0(struct s_145a8c1f0_0 *a1, uint64_t a2)
     struct s_1406eb740_0 *v16, *v18;
     struct s_1406eb740_2 *v17;
     struct s_145a8c840_2 *v19;
-    uint16_t v20;
+    int16_t v20;
     struct s_145a8c1f0_33 *v21;
     struct s_141d40f90_0 *v22;
     uint64_t local_78;
@@ -146,7 +146,7 @@ void sub_145a8c1f0(struct s_145a8c1f0_0 *a1, uint64_t a2)
 
 float sub_145a8c820(uint32_t a1)
 {
-    if (a1 > 7) {
+    if (__builtin_expect(!!(a1 > 7), 0)) {
         return 1.0f;
     }
     return *(float_u *)(g_1463def98 + ((uint64_t)a1 << 2));

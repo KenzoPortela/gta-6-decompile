@@ -10,7 +10,7 @@ void sub_1455c0950(struct s_1455c0950_0 *a1)
     void *v4;
 
     v1 = a1->f0xc_32;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = ((uint64_t)v1 << 7) + ((uint64_t)v1 << 2);
         v3 = 0;
         for (;;) {

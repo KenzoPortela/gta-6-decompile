@@ -86,8 +86,8 @@ void sub_14026d520(struct s_14026d520_0 *a1, struct s_14026d520_1 *a2, struct s_
                 v7 = a1->f0x4_32;
                 v8 = a2->f0x8_32;
                 v9 = v7 > v8 ? v7 : v8;
-                a3->f0x4_32 = v9;
                 v10 = a2->f0xc_32;
+                a3->f0x4_32 = v9;
                 v11 = a1->f0xc_32;
                 v12 = v11 < v10 ? v11 : v10;
                 a3->f0xc_32 = v12;

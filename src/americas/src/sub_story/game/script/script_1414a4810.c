@@ -41,7 +41,7 @@ void sub_1414a48c0(struct s_1414a48c0_0 *a1)
 {
     uint32_t v1;
 
-    if (a1->f0x58_8 == 0) {
+    if (__builtin_expect(!!(a1->f0x58_8 == 0), 1)) {
         v1 = atomic_add32((uint64_t)&a1->f0x54_32, 1);
         a1->f0x58_8 = 1;
     }

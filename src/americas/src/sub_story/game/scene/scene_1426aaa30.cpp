@@ -134,7 +134,7 @@ struct class_1462b0590 *class_1462b0590::vf0(uint32_t a2)
 
 uint64_t class_1462b0540::vf1(struct s_1401b3190_35 *a2, uint32_t a3)
 {
-    if (*(uint64_u *)&g_1477b1688 == 0 || *(uint64_u *)&g_14ab5d008 == 0) {
+    if (__builtin_expect(!!(*(uint64_u *)&g_1477b1688 == 0 || *(uint64_u *)&g_14ab5d008 == 0), 1)) {
         return 0;
     }
     return ((struct class_1462b0590 *)((struct class_1462b0590 *)this))->vf1(a2, a3);
@@ -295,7 +295,7 @@ uint64_t class_1462b0540::vf7()
 
 uint64_t class_1462b0590::vf8()
 {
-    int32_t v1;
+    uint32_t v1;
     void *v2, *v8, *v11, *v12, *v13, *v15;
     uint32_t v3;
     uint64_t v4, v5, v10;

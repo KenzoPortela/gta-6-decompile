@@ -36,7 +36,7 @@ struct class_1467149b0 *class_1467149b0::class_14625c0a0__deleting_dtor(uint32_t
     struct class_1467149b0 *self = this;
     struct s_1450cb0e0_0 *v1;
     struct s_1426cee30_32 *v2;
-    uint32_t v3, v7;
+    int32_t v3, v7;
     uint64_t v4, v6, v8;
     uint8_t v5;
     bool v9;

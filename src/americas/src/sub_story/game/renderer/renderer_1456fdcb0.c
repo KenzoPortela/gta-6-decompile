@@ -6,7 +6,7 @@
 
 void sub_1456fdcb0(uint32_t a1)
 {
-    if (a1 == 2) {
+    if (__builtin_expect(!!(a1 == 2), 0)) {
         sub_1403db270(&g_14765834d); return;
     }
     return;

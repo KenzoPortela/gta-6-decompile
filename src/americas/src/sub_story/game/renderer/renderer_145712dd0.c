@@ -13,8 +13,8 @@ uint64_t sub_145712dd0(struct s_145712dd0_0 *a1, uint32_t a2, uint8_t a3)
         a1->f0x518_64 = v1;
     }
     a1->f0x778_32 = a2;
-    if (a2 == 18) {
-        if (!((v1 >> 33) & 1)) {
+    if (__builtin_expect(!!(a2 == 18), 1)) {
+        if (__builtin_expect(!!(!((v1 >> 33) & 1)), 0)) {
             v2 = 0x200000000;
             v1 = v1 | v2;
             a1->f0x518_64 = v1;

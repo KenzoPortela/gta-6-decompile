@@ -30,7 +30,7 @@ void sub_141336e80(struct s_141336e80_0 *a1, uint64_t a2, float a3, struct s_140
         sub_144e3f340(local_78);
         return;
     }
-    if ((uint8_t)sub_140070240(a4, a1->f0x6b8_64, 0xd0303468, &local_84) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_140070240(a4, a1->f0x6b8_64, 0xd0303468, &local_84) != 0), 0)) {
         v1 = as_f32(local_80);
         v2 = as_f32(local_84);
         v3 = f32_unordered(v1, v2);

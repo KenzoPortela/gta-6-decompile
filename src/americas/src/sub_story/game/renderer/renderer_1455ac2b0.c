@@ -8,7 +8,7 @@ int8_t sub_1455ac2b0(struct s_1455ac2b0_0 *a1)
 {
     uint16_t v1;
 
-    if ((uint16_t)((uint32_t)a1->f0x12_16 - 1) < *(uint16_u *)&g_14a943ab8) {
+    if (__builtin_expect(!!((uint16_t)((uint32_t)a1->f0x12_16 - 1) < *(uint16_u *)&g_14a943ab8), 0)) {
         return 1;
     }
     v1 = a1->f0xe_16;

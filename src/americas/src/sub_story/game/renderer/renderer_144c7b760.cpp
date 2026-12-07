@@ -22,7 +22,7 @@ uint64_t class_146710280::vf40()
     uint64_t v4;
 
     v1 = (struct s_144c7b760_32 *)sub_140381890(((struct s_1403805c0_0 *)(((char *)((void *)this)) + 80)));
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         return (uint64_t)v1;
     }
     v2 = (uint32_t)this->f0x88_64 & 0x20;
@@ -123,7 +123,7 @@ int32_t sub_144c7b910(struct class_146710280 *a1)
     v4 = *(ptr_u *)&g_146de6f58;
     v5 = sub_144d9f880(v3, v4);
     v6 = ((struct s_144c7b910_33 *)(*(ptr_u *)(a1->f0x8_64 + 56)));
-    if ((uint8_t)v5 == 0) {
+    if (__builtin_expect(!!((uint8_t)v5 == 0), 1)) {
         if (v6 != NULL) {
             v7 = (struct s_144d9f880_0 *)VCALL(v6, 1)(v6, v4);
             v8 = *(ptr_u *)&g_146de6fd8;

@@ -24,7 +24,7 @@ void sub_14536b740(struct s_14536b740_0 *a1, uint64_t a2, struct s_1406a1ec0_3 *
 
     local_8 = a2;
     v1 = *(uint64_u *)(a1->f0x0_64 + 368);
-    if (v1 != (uint64_t)sub_14536b8c0) {
+    if (__builtin_expect(!!(v1 != (uint64_t)sub_14536b8c0), 0)) {
         ((fn_t)v1)(a1, &local_8);
     } else {
         sub_14536b8c0(a1, &local_8, a3);
@@ -107,12 +107,12 @@ void sub_14536b8c0(struct s_14536b8c0_0 *a1, void *a2, struct s_1406a1ec0_3 *a3)
         if ((v1 & 0xffffffff00000000) != 0x7fffffff00000000) {
             v2 = *(ptr_u *)&g_14a9b1b48;
             v3 = *(uint64_u *)(a1->f0x0_64 + 136);
-            if (v3 != (uint64_t)class_146696f80__vf17) {
+            if (__builtin_expect(!!(v3 != (uint64_t)class_146696f80__vf17), 0)) {
                 ((fn_t)v3)(a1, local_88, local_88);
                 v1 = *(uint64_u *)a2;
             } else {
                 v4 = (void *)a1->f0x20_64;
-                if (v4 == NULL) {
+                if (__builtin_expect(!!(v4 == NULL), 0)) {
                     *(uint64_u *)local_88 = 0x3f800000;
                     *(uint64_u *)&local_88[8] = 0;
                     *(uint64_u *)&local_88[16] = 0x3f80000000000000;
@@ -137,7 +137,7 @@ void sub_14536b8c0(struct s_14536b8c0_0 *a1, void *a2, struct s_1406a1ec0_3 *a3)
         }
     }
     v9 = VCALL(a1, 25)(a1);
-    if (v9 != 0) {
+    if (__builtin_expect(!!(v9 != 0), 0)) {
         v10 = *(uint8_t *)(v9 + *(uint8_t *)&g_14a95df40 + 192);
         if (v10 != 255) {
             v11 = *(ptr_u *)(v9 + ((uint64_t)v10 << 3) + 16);
@@ -178,7 +178,7 @@ void sub_14536b8c0(struct s_14536b8c0_0 *a1, void *a2, struct s_1406a1ec0_3 *a3)
                                     v25 = (uint32_t)v23 == v24;
                                     if ((uint32_t)v23 == v24) {
                                         v26 = sub_140005d90(v11, v13, (uint32_t)v12);
-                                        if (v26 == 0) {
+                                        if (__builtin_expect(!!(v26 == 0), 0)) {
                                             v27 = u128(0x3f80000000000000, 0x0);
                                         } else {
                                             v27 = *(uint128_t *)v26;

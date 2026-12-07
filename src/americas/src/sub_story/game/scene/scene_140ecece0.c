@@ -19,7 +19,7 @@ int32_t sub_140ecece0(struct s_140ecece0_0 *a1, struct s_140ecece0_1 *a2)
     v8 = (uint64_t)v2 << 1;
     v9 = a1->f0x8_64 + v8;
     v10 = atomic_add16(v9, (uint16_t)v1);
-    if ((uint16_t)((uint32_t)(((uint64_t)v1 & 0xffffffffffff0000) | v10) + v1) > 1024) {
+    if (__builtin_expect(!!((uint16_t)((uint32_t)(((uint64_t)v1 & 0xffffffffffff0000) | v10) + v1) > 1024), 0)) {
         v11 = a1->f0x8_64 + v8;
         v12 = atomic_sub16(v11, (uint16_t)v1);
     } else {
@@ -28,7 +28,7 @@ int32_t sub_140ecece0(struct s_140ecece0_0 *a1, struct s_140ecece0_1 *a2)
                 v13 = atomic_add16((uint64_t)&a1->f0x14_16, (uint16_t)v1);
                 goto L_140eced59;
             }
-            if (v2 == 5) {
+            if (__builtin_expect(!!(v2 == 5), 0)) {
                 v14 = atomic_add16((uint64_t)&a1->f0x10_16, (uint16_t)v1);
             }
         }

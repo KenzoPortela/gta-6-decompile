@@ -5,7 +5,7 @@
 
 void sub_143c84160(struct s_143c84160_0 *a1, uint32_t a2)
 {
-    if ((a1->f0x40_32 | a1->f0x38_32) == 0) {
+    if (__builtin_expect(!!((a1->f0x40_32 | a1->f0x38_32) == 0), 1)) {
         a1->f0x38_32 = a2;
     }
     return;

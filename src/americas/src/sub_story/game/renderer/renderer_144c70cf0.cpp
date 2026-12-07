@@ -123,7 +123,7 @@ uint64_t sub_144c70e10(struct class_146704250 *a1, uint128_t a2)
         v2 = (struct s_144c70e10_32 *)local_50;
     }
     v3 = sub_1453588a0(((struct class_1463cda20 *)(a1->f0x48_64)), &local_50);
-    if (local_50 == 0 || v2 == NULL) {
+    if (__builtin_expect(!!(local_50 == 0 || v2 == NULL), 0)) {
         return v3;
     }
     sub_140004b40(((struct s_140004b40_0 *)(&g_14ab41f28)));

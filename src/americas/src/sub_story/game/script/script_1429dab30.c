@@ -20,7 +20,7 @@ void sub_1429dab40(uint64_t a1)
 
     v1 = *(uint32_u *)&g_147bc4450;
     v2 = *(ptr_u *)&g_147bc4458;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         v3 = 0;
     } else {
         v4 = v2;
@@ -33,7 +33,7 @@ void sub_1429dab40(uint64_t a1)
             v4 = v4 + 16;
         }
     }
-    if ((uint32_t)v3 == v1) {
+    if (__builtin_expect(!!((uint32_t)v3 == v1), 0)) {
         return;
     }
     v5 = (uint32_t)v3;
@@ -77,7 +77,7 @@ void sub_1429dabf0(uint64_t a1)
 
     v1 = *(uint32_u *)&g_147bc4410;
     v2 = *(ptr_u *)&g_147bc4418;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         v3 = 0;
     } else {
         v4 = v2;
@@ -90,15 +90,15 @@ void sub_1429dabf0(uint64_t a1)
             v4 = v4 + 16;
         }
     }
-    if ((uint32_t)v3 == v1) {
+    if (__builtin_expect(!!((uint32_t)v3 == v1), 0)) {
         sub_14299eea0(&g_147bc4408); return;
     }
     for (;;) {
         v5 = v2 + ((uint64_t)(uint32_t)v3 << 4);
         v6 = *(uint64_u *)(v5 + 8);
         if (v6 != 0) {
-            v7 = *(uint32_u *)&g_147bc4450;
             v8 = *(uint64_u *)v5;
+            v7 = *(uint32_u *)&g_147bc4450;
             local_60 = v8;
             if (v7 != 0 && v8 != 0) {
                 v9 = v7 - 1;

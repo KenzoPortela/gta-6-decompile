@@ -27,7 +27,7 @@ void sub_141207fc0(void)
         v4 = v2 & 0x1ffff;
         v5 = *(uint32_u *)(v3->f0x28_64 + ((uint64_t)v4 << 2));
         if ((~v5 & v3->f0x30_32) == 0) {
-            if ((v5 & 0x7fe0000) == (v2 & 0xfffe0000)) {
+            if (__builtin_expect(!!((v5 & 0x7fe0000) == (v2 & 0xfffe0000)), 1)) {
                 v6 = (void *)v3->f0x0_64;
                 if (v6 != NULL) {
                     v7 = v6 + v4 * v3->f0x8_32;
@@ -58,7 +58,7 @@ void sub_141207fc0(void)
     }
     v12 = (struct s_141207fc0_33 *)sub_144e761d0();
     if (v12 != NULL) {
-        if ((v12->f0x3fa_8 & 1) != 0) {
+        if (__builtin_expect(!!((v12->f0x3fa_8 & 1) != 0), 0)) {
             sub_141208100(v11, 0.7f, 1);
             v13 = *(ptr_u *)&g_14abbe8c8;
             v14 = (uint32_t)(((uint64_t)v1 - v13->f0x0_64) / v13->f0x8_32) & 0x1ffff;

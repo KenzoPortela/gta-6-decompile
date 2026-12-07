@@ -12,7 +12,7 @@ void sub_142971270(struct s_142971270_0 *a1, void *a2)
     uint32_t v5;
 
     v1 = a1->f0x1788_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return;
     }
     v2 = (void *)a1 + 5960;

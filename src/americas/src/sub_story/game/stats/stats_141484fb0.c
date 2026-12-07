@@ -7,7 +7,7 @@ void sub_141484fb0(uint32_t a1, void *a2, void *a3, uint32_t a4)
     uint64_t v1, v2, v3;
     void *v4;
 
-    if (a1 != 0) {
+    if (__builtin_expect(!!(a1 != 0), 1)) {
         v1 = (uint64_t)a1 << 3;
         v2 = 0;
         v3 = 0;

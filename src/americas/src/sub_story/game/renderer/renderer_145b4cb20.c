@@ -19,16 +19,16 @@ void sub_145b4cb20(void)
     *(v256_u *)&g_14a4a7d10 = v256(0x3f8000003f800000, 0x3f8000003f800000, 0x3f8000003f800000, 0x3f8000003f800000);
     *(uint64_u *)&g_14a4a7d30 = 0x3f8000003f800000;
     *(uint64_u *)((void *)&g_14a4a7d30 + 8) = 0x3f8000003f800000;
-    *(uint64_u *)&g_14a4a7d40 = 0x103f800000;
     *(uint64_u *)&g_14a4a7d48 = 0x3f8000003f800000;
+    *(uint64_u *)&g_14a4a7d40 = 0x103f800000;
     *(uint8_t *)&g_14a4a7d50 = 0;
     *(uint64_u *)&g_14a4a7d54 = 0x3e800000;
     *(uint64_u *)((void *)&g_14a4a7d54 + 8) = 0;
     sub_145b4cc30();
     v1 = (struct s_145b4cb20_32 *)sub_145b4cbf0();
     *(ptr_u *)&g_14a4a7ce0 = v1;
-    v1->f0x10_64 = 0x4296000043160000;
     v1->f0x1c_64 = 0x13f800000;
+    v1->f0x10_64 = 0x4296000043160000;
     v1->f0x24_32 = 1;
     v2 = (struct s_145b4cb20_33 *)sub_145b4cbf0();
     *(ptr_u *)&g_14a4a7ce8 = v2;
@@ -43,7 +43,7 @@ void *sub_145b4cbf0(void)
     uint64_t v2;
 
     v1 = *(uint32_u *)&g_14a4a7a54;
-    if (v1 == *(uint32_u *)&g_14a4a7a50) {
+    if (__builtin_expect(!!(v1 == *(uint32_u *)&g_14a4a7a50), 0)) {
         return NULL;
     }
     v2 = (uint64_t)v1 << 6;

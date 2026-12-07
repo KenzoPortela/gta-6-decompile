@@ -41,8 +41,8 @@ void sub_145ed3820(void)
     *(uint8_t *)&g_14a1e8ac0 = 0;
     *(v256_u *)&g_14a1e8aa0 = v256(0, 0, 0, 0);
     *(v256_u *)&g_14a1e8a80 = v256(0, 0, 0, 0);
-    *(ptr_u *)&g_14a1e8ad0 = (void *)&g_14a1e8ad8;
     *(uint64_u *)&g_14a1e8ac8 = 300;
+    *(ptr_u *)&g_14a1e8ad0 = (void *)&g_14a1e8ad8;
     *(ptr_u *)&g_14a1e9440 = (void *)&g_14a1e9448;
     *(uint64_u *)&g_14a1e9438 = 300;
     *(ptr_u *)&g_14a1e9db0 = (void *)&g_14a1e9db8;

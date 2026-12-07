@@ -4,7 +4,7 @@
 
 int8_t sub_14528a800(void *a1, uint64_t a2)
 {
-    if ((uint32_t)(a2 - 83) > 11) {
+    if (__builtin_expect(!!((uint32_t)(a2 - 83) > 11), 0)) {
         return 0;
     }
     return *(uint8_t *)(a1 - (uint32_t)a2 + 1322);

@@ -26,7 +26,7 @@ void sub_1452557a0(struct s_1452557a0_0 *a1, void *a2, uint32_t a3, uint128_t a4
         if (v7 != -1.0f) {
             v8 = *(uint32_u *)(a1->f0x50_64 + v6);
             v9 = v_shuffle32x4(v_shuffle32x4(v_shuffle32x4(v8, (uint128_t)*(uint32_u *)(a1->f0x60_64 + v6), 0, 4, 2, 3), (uint128_t)*(uint32_u *)(a1->f0x70_64 + v6), 0, 1, 4, 3), v8, 0, 1, 2, 4);
-            if (a1->f0x24_8 != 1) {
+            if (__builtin_expect(!!(a1->f0x24_8 != 1), 0)) {
                 v10 = a1->f0x40_64 + v5 * 12;
                 v11 = insert128((uint128_t)*(uint64_u *)v10, *(uint32_u *)(v10 + 8), 64, 32);
                 v12 = v_shuffle32x4(v11, v11, 0, 1, 2, 0);

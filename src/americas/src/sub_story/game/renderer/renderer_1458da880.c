@@ -13,12 +13,12 @@ void sub_1458da880(void *a1, int32_t a2)
     int32_t v8, v10;
 
     v1 = (uint32_t)sub_145547480((uint32_t)a2);
-    if (v1 != -1) {
+    if (__builtin_expect(!!(v1 != -1), 0)) {
         v2 = (uint64_t)(v1 >> 4) * 1360 + *(uint64_u *)&g_147f035c0;
         v3 = (uint64_t)(v1 & 0xf) * 84;
         v4 = sub_144fd53c0();
-        v5 = *(uint64_u *)&g_146df5b88;
         v6 = v3 + v2;
+        v5 = *(uint64_u *)&g_146df5b88;
         v7 = *(uint32_u *)(v6 + 32);
         v8 = *(uint32_u *)(v6 + 36) - v7;
         v9 = (uint64_t)(uint32_t)v5 * 0x5cdcfaa7 + (v5 >> 32);

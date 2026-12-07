@@ -5,7 +5,7 @@
 
 int32_t class_14626a570::vf55()
 {
-    if (this->f0x131_8 == 1) {
+    if (__builtin_expect(!!(this->f0x131_8 == 1), 0)) {
         if (this->f0x132_8 != 1) {
             return 1;
         }

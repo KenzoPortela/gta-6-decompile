@@ -18,7 +18,7 @@ int32_t class_14639daa0::vf6()
             return v2;
         }
     }
-    if (this->f0x11_8 == 0) {
+    if (__builtin_expect(!!(this->f0x11_8 == 0), 0)) {
         return 0;
     }
     v2 = 0;

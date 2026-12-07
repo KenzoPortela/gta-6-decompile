@@ -59,8 +59,8 @@ void sub_141833ce0(void *a1, void *a2, void *a3)
     uint128_t local_28;
     uint128_t local_18;
 
-    v1 = *(uint128_t *)a2;
     local_28 = *(uint128_t *)a3;
+    v1 = *(uint128_t *)a2;
     local_18 = v1;
     sub_141833d40(a1, &local_18, &local_28);
     return;
@@ -71,7 +71,7 @@ uint64_t sub_141833d10(void *a1)
     uint64_t v1;
 
     v1 = sub_141833ea0(((struct s_141833ea0_0 *)(((char *)(a1)) + 16)));
-    if ((uint8_t)v1 != 0) {
+    if (__builtin_expect(!!((uint8_t)v1 != 0), 0)) {
         return sub_145af6ba0(((struct s_142a61610_0 *)(((char *)(a1)) + 0x19bd0)));
     }
     return v1;
@@ -83,8 +83,8 @@ void sub_141833d40(void *a1, void *a2, void *a3)
     uint128_t local_28;
     uint128_t local_18;
 
-    v1 = *(uint128_t *)a2;
     local_28 = *(uint128_t *)a3;
+    v1 = *(uint128_t *)a2;
     local_18 = v1;
     sub_141833d80(((struct s_141833d80_0 *)(((char *)(a1)) + 0x1a4e0)), &local_18, &local_28);
     return;

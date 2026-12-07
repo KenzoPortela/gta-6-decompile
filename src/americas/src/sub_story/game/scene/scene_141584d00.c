@@ -50,7 +50,7 @@ int32_t sub_141584d00(struct class_146516590 *a1)
     }
     sub_1415851f0(local_18c, 0);
     v5 = (struct s_141584d00_34 *)sub_14030c4a0(v4->f0x20_64, *(uint32_u *)local_18c);
-    if (v5 != NULL) {
+    if (__builtin_expect(!!(v5 != NULL), 0)) {
         v6 = (struct s_141584d00_35 *)v5->f0x8_64;
         if (v6->f0x40_64 != 0) {
             local_198 = 0;
@@ -81,7 +81,7 @@ int32_t sub_141584d00(struct class_146516590 *a1)
             local_138 = v17;
             local_148 = v9;
             sub_141585210((void *)a1 + 288, 0, &local_148, &local_138, v18);
-            if (a1->f0x150_8 != 0) {
+            if (__builtin_expect(!!(a1->f0x150_8 != 0), 1)) {
                 return v12;
             }
             v19 = (void *)a1 + 400;
@@ -94,7 +94,7 @@ int32_t sub_141584d00(struct class_146516590 *a1)
             do {
                 sub_1415851f0(&local_190, v23);
                 v25 = (struct s_141584d00_37 *)sub_14030c4a0(v4->f0x20_64, local_190);
-                if (v25 != NULL) {
+                if (__builtin_expect(!!(v25 != NULL), 0)) {
                     v26 = (struct s_141584d00_38 *)v25->f0x8_64;
                     if (v26->f0x40_64 != 0) {
                         local_198 = 0;

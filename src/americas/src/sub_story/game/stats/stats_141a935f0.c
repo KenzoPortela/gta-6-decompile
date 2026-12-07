@@ -13,7 +13,7 @@ void sub_141a935f0(uint64_t a1)
     uint32_t v6;
     void *v7;
 
-    if (a1 == 0) {
+    if (__builtin_expect(!!(a1 == 0), 1)) {
         return;
     }
     v1 = *(uint64_u *)&g_149e4ff18;

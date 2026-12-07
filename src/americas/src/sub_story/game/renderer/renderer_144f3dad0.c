@@ -22,7 +22,7 @@ uint64_t sub_144f3db00(uint32_t a1, uint16_t a2)
     uint16_t v2, v5;
     struct s_1400b2470_0 *v3;
 
-    if (a2 < 8964) {
+    if (__builtin_expect(!!(a2 < 8964), 0)) {
         v1 = ((uint64_t)a2 << 1) + (uint64_t)g_149e4a210;
         v2 = atomic_add16(v1, 1);
     }

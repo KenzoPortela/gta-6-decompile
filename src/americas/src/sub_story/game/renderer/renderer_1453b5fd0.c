@@ -57,7 +57,7 @@ void sub_1453b5fe0(uint32_t a1, void *a2, uint32_t a3, uint64_t a4)
     }
     v17 = (uint64_t)v15 - (uint64_t)v14;
     v18 = v17 >> 3;
-    if ((uint32_t)(v17 >> 3) != -1) {
+    if (__builtin_expect(!!((uint32_t)(v17 >> 3) != -1), 0)) {
         v19 = v13 - 1;
         if (v19 != (uint32_t)(v17 >> 3)) {
             *(uint64_u *)(v14 + ((uint64_t)(uint32_t)(v17 >> 3) << 3)) = *(uint64_u *)(v14 + ((uint64_t)v19 << 3));

@@ -19,7 +19,7 @@
 
 uint64_t sub_1430c02e0(struct s_1430c02e0_0 *a1, uint32_t a2, struct s_14004d030_0 *a3, uint64_t a4)
 {
-    uint32_t v1, v3, v5, v6, v9, v11, v12, v13, v15, v22, v26, v27;
+    int32_t v1, v3, v5, v6, v9, v11, v12, v13, v15, v22, v26, v27;
     void *v2, *v7, *v10, *v24, *v25, *v29;
     uint128_t v4, v8;
     struct s_1430c02e0_32 *v14;
@@ -115,7 +115,7 @@ break_b10:
 L_b24:
     v35 = (struct s_1430c02e0_34 *)v14->f0x8_64;
     if (v35 != NULL) {
-        if (a3 != NULL && v35->f0x1a_8 == 0) {
+        if (__builtin_expect(!!(a3 != NULL && v35->f0x1a_8 == 0), 0)) {
             sub_1430c0570(((struct s_14004d070_0 *)(v35)), a3);
             sub_14004d030(a3, v35);
             v35 = (struct s_1430c02e0_34 *)v14->f0x8_64;

@@ -12,7 +12,7 @@ int8_t sub_144db8d90(struct s_144db8d90_0 *a1, uint64_t a2)
     v1 = a1->f0x0_8;
     v2 = a1->f0x1_8;
     v3 = v1 + (uint32_t)v2;
-    if (v3 == 0) {
+    if (__builtin_expect(!!(v3 == 0), 0)) {
         return 0;
     }
     v4 = a1->f0x18_64;

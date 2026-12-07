@@ -20,9 +20,9 @@ void sub_140c95b70(struct s_140c95b70_0 *a1, uint8_t a2, struct s_140c95b70_2 *a
         ((fn_t)v2)(((uint64_t)a1 + 1223) & 0xfffffffffffffff0, v1);
     }
     v3 = a3->f0x0_64;
-    if (v3 == 0) {
+    if (__builtin_expect(!!(v3 == 0), 0)) {
         v4 = a3->f0x8_64;
-        if (v4 != 0) {
+        if (__builtin_expect(!!(v4 != 0), 0)) {
             *(uint64_u *)(((uint64_t)a1 + 1223) & 0xfffffffffffffff0) = v4;
             a1->f0x508_64 = (uint64_t)sub_14095eb60;
             a1->f0x510_64 = (uint64_t)sub_145220e00;
@@ -33,8 +33,8 @@ void sub_140c95b70(struct s_140c95b70_0 *a1, uint8_t a2, struct s_140c95b70_2 *a
     } else {
         ((fn_t)a3->f0x10_64)(((uint64_t)a1 + 1223) & 0xfffffffffffffff0, v3);
         a1->f0x508_64 = a3->f0x8_64;
-        a1->f0x510_64 = a3->f0x10_64;
         a1->f0x518_64 = a3->f0x18_64;
+        a1->f0x510_64 = a3->f0x10_64;
     }
     a1->f0x4b0_32 = 0;
     sub_14509b3e0(a1); return;
@@ -42,7 +42,7 @@ void sub_140c95b70(struct s_140c95b70_0 *a1, uint8_t a2, struct s_140c95b70_2 *a
 
 void sub_140c95c60(struct s_140c95c60_0 *a1, struct s_140c95c60_1 *a2, uint64_t a3, uint128_t a4)
 {
-    int32_t v1;
+    uint32_t v1;
     void *v2, *v18;
     uint128_t v3, v7, v9, v11, v12, v15;
     uint64_t v4, v10, v19;

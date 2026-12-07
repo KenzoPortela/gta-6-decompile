@@ -20,8 +20,8 @@ int8_t class_146208640::vf27()
     if ((this->f0x1b8_8 & 1) == 0) {
         return v2;
     }
-    if ((this->f0x1a_8 & 0x20) != 0 && (this->f0x1c_8 & 8) == 0) {
-        if ((this->f0x1ba_8 & 2) != 0) {
+    if (__builtin_expect(!!((this->f0x1a_8 & 0x20) != 0 && (this->f0x1c_8 & 8) == 0), 0)) {
+        if (__builtin_expect(!!((this->f0x1ba_8 & 2) != 0), 1)) {
             return v2;
         }
     }

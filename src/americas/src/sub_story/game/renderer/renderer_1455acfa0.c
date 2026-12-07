@@ -12,7 +12,7 @@ void sub_1455acfa0(struct s_1455acfa0_0 *a1, struct s_1455acfa0_1 *a2)
 
     if (a1->f0x12330_64 != (uint64_t)a2) {
         a1->f0x12330_64 = (uint64_t)a2;
-        if (a1->f0x123b0_64 != (uint64_t)a2) {
+        if (__builtin_expect(!!(a1->f0x123b0_64 != (uint64_t)a2), 1)) {
             v1 = a1->f0x12520_64;
             if (a2 == NULL) {
                 a1->f0x12520_64 = v1 | 0x480b90000;
@@ -37,7 +37,7 @@ L_1455acfe1:
     } else {
         v5 = (void *)v3->f0x30_64;
         v6 = (void *)v2->f0x30_64;
-        if (((v6 == NULL) | (v5 == NULL)) != 0 || *(uint64_u *)v5 != *(uint64_u *)v6 || v2->f0x50_8 != v3->f0x50_8) {
+        if (__builtin_expect(!!(((v6 == NULL) | (v5 == NULL)) != 0 || *(uint64_u *)v5 != *(uint64_u *)v6 || v2->f0x50_8 != v3->f0x50_8), 0)) {
             v7 = 4113;
         } else {
             v7 = 0;

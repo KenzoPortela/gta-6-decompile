@@ -7,14 +7,14 @@
 int8_t sub_14544b360(struct s_14544b360_0 *a1)
 {
     uint64_t v1, v2, v4, v6;
-    uint8_t v3, v5, v9;
+    int8_t v3, v5, v9;
     struct s_14544b360_32 *v7, *v8, *v11;
     uint32_t v10, v12;
 
     v1 = a1->f0x40_64;
     a1->f0x18_64 = 0xffffffffffffffff;
     v2 = a1->f0xc_16;
-    if (v1 <= v2) {
+    if (__builtin_expect(!!(v1 <= v2), 0)) {
         v3 = 0;
     } else {
         v4 = a1->f0x48_64;

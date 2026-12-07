@@ -7,7 +7,7 @@ void *sub_145aabd60(uint64_t a1)
     void *v1;
 
     v1 = (void *)(a1 & 0xfffffffffffffff0);
-    if (v1 == NULL || *(uint8_t *)(v1 + 48) != 3) {
+    if (__builtin_expect(!!(v1 == NULL || *(uint8_t *)(v1 + 48) != 3), 0)) {
         v1 = NULL;
     }
     return v1;

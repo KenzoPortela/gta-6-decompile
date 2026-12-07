@@ -8,7 +8,7 @@ uint64_t sub_144efcba0(struct s_144efcba0_0 *a1, uint64_t a2)
     void *v2;
     uint64_t v3, v4, v5;
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 1)) {
         return (uint64_t)a1;
     }
     if (a1->f0x8_64 == a2) {

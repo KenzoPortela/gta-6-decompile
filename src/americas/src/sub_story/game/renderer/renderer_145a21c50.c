@@ -74,7 +74,7 @@ uint64_t sub_145a21d50(void *a1, uint64_t a2)
     }
     if (v2 != 0) {
         v3 = (struct s_1404cc440_0 *)VCALL(v2, 44)(v2);
-        if (((uint8_t)a2 & 2) == 0) {
+        if (__builtin_expect(!!(((uint8_t)a2 & 2) == 0), 0)) {
             return sub_1452cd000(v3, 0x791cff45);
         }
         return sub_144dd9c70(v3, 0x791cff45);

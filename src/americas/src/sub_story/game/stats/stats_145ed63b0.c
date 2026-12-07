@@ -26,7 +26,7 @@ void sub_145ed63b0(struct s_145ed63b0_0 *a1)
         }
     }
     v8 = (void *)a1->f0x100_64;
-    if (v8 != NULL) {
+    if (__builtin_expect(!!(v8 != NULL), 0)) {
         v9 = *(ptr_u *)v8;
         if (v9 != NULL) {
             v10 = (void *)a1->f0x1b8_64;

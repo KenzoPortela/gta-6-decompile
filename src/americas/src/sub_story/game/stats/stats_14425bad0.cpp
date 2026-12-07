@@ -85,7 +85,7 @@ void sub_14425bc00(uint32_t a1, struct class_146647560 *a2)
 {
     uint32_t v1;
 
-    if (a1 == 2) {
+    if (__builtin_expect(!!(a1 == 2), 1)) {
         return;
     }
     v1 = a2->f0x10_32;
@@ -121,8 +121,8 @@ void class_1465ba5a0::deleting_dtor_2()
     this->vt = ((struct class_1465ba5a0_vtbl *)((void *)&g_1465ba5a0));
     sub_141484dd0(((struct s_140007f80_0 *)(this)));
     v1 = this->f0x20_32;
-    v2 = (void *)this->f0x28_64;
     v3 = v1 << 4;
+    v2 = (void *)this->f0x28_64;
     if (v3 == 0) {
         v4 = 0;
     } else {

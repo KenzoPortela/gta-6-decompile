@@ -7,7 +7,7 @@ void *sub_145069ef0(struct s_145069ef0_0 *a1)
 {
     void *v1;
 
-    if (a1 != NULL) {
+    if (__builtin_expect(!!(a1 != NULL), 0)) {
         v1 = (void *)a1->f0x8_64;
         if (v1 != NULL) {
             return *(ptr_u *)v1;

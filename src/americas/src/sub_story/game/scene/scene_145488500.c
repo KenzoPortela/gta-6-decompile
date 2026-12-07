@@ -18,7 +18,7 @@ void sub_145488500(struct s_145488500_0 *a1, struct s_145488500_1 *a2, uint32_t 
     a1->f0x30_32 = 0;
     v3 = a2->f0x8_32;
     v4 = a3 < v3 ? a3 : v3;
-    if (a2->f0x3a_8 == 2) {
+    if (__builtin_expect(!!(a2->f0x3a_8 == 2), 0)) {
         if (v4 == 0) {
             return;
         }
@@ -50,7 +50,7 @@ void sub_145488500(struct s_145488500_0 *a1, struct s_145488500_1 *a2, uint32_t 
             do {
                 v14 = a4->f0x0_64;
                 v15 = a4->f0x8_64;
-                if (v14 == 0) {
+                if (__builtin_expect(!!(v14 == 0), 0)) {
                     v16 = ((fn_t)v15)(v12);
                 } else {
                     v16 = ((fn_t)v15)(v14, v12);

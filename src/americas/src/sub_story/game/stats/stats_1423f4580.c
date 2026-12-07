@@ -9,7 +9,7 @@ void sub_1423f4580(void)
     uint128_t v2, v3, v4;
 
     v1 = *(uint32_u *)&g_1475311e0;
-    if (v1 == -1) {
+    if (__builtin_expect(!!(v1 == -1), 0)) {
         v2 = u128(0x3f8000003f800000, 0xbf800000bf800000);
     } else {
         __unknown("unlifted vcvtph2ps mem=read",   (int64_t)v1 << 4,   &g_147528f80,   &v3,   &v4);

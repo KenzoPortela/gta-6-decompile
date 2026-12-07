@@ -17,7 +17,7 @@ uint64_t sub_14183b4c0(struct s_14183b4c0_0 *a1)
         return 0;
     }
     v1 = a1->f0x30_8;
-    if (v1 == 2) {
+    if (__builtin_expect(!!(v1 == 2), 1)) {
         return sub_14183b510(a1);
     }
     if (v1 == 3) {

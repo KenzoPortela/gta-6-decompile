@@ -107,7 +107,7 @@ void sub_142f74ff0(void *a1, void *a2, uint32_t a3)
         v23 = (v13 & 0xf) * 48 + ((uint64_t)(v13 >> 4) * 784 + (uint64_t)v7);
         if (*(uint8_t *)(v23 + 56) != 1) goto continue_142f751f5;
         v24 = (void *)(v23 + 16);
-        if (a3 == 0) {
+        if (__builtin_expect(!!(a3 == 0), 1)) {
             v2 = *(uint32_u *)v24;
             *(uint32_u *)a1 = v2;
             return;

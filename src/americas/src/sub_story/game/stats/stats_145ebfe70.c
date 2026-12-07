@@ -11,7 +11,7 @@ uint64_t sub_145ebfe70(uint32_t a1)
     uint8_t v9;
 
     v1 = *(uint32_u *)&g_149dd7cb8;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return 0;
     }
     if (a1 == 0) {
@@ -40,7 +40,7 @@ uint64_t sub_145ebfe70(uint32_t a1)
             return (uint64_t)v7;
         } while (v12 != a1);
     }
-    if (v9 != 0) {
+    if (__builtin_expect(!!(v9 != 0), 0)) {
         return (uint64_t)v7;
     }
     return 0;

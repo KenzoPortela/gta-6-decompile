@@ -51,7 +51,7 @@ void sub_145aacbe0(struct s_145aacbe0_0 *a1, int32_t a2, uint32_t a3)
     v3 = (void *)sub_144d9c140(8, (v1 << 3) + (v1 << 4));
     v4 = a3;
     memcpy(v3, v2, (v4 << 3) + (v4 << 4));
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 0)) {
         sub_144d9c130(v2);
     }
     a1->f0xa_16 = a2;

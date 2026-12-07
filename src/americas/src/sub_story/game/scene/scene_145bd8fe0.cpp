@@ -168,7 +168,7 @@ void sub_145bd9260(void)
 {
     struct class_1462b0640 *v1;
 
-    if (*(uint64_u *)&g_149df7870 != 0) {
+    if (__builtin_expect(!!(*(uint64_u *)&g_149df7870 != 0), 0)) {
         sub_1457d1ec0(((struct s_1400554e0_0 *)(&g_146ddf668)), 1, 1217, 0x9f13b117); return;
     }
     v1 = (struct class_1462b0640 *)sub_144f97130(0x8cf8);
@@ -201,8 +201,8 @@ struct class_1462b0740 *class_1462b0740::ctor()
     this->f0xd4_32 = 0;
     this->f0x78_64 = (uint64_t)&g_1462b07c0;
     this->f0xe0_64 = 127;
-    this->f0xd8_64 = 0xffffffff00000000;
     this->f0xe8_32 = 0;
+    this->f0xd8_64 = 0xffffffff00000000;
     this->f0xf4_32 = 1000;
     this->vt = ((struct class_1462b0740_vtbl *)((void *)&g_1462b0740));
     return this;
@@ -230,8 +230,8 @@ struct class_1462b07f0 *class_1462b07f0::ctor()
     this->f0xd4_32 = 0;
     this->f0x78_64 = (uint64_t)&g_1462b07c0;
     this->f0xe0_64 = 127;
-    this->f0xd8_64 = 0xffffffff00000000;
     this->f0xe8_32 = 0;
+    this->f0xd8_64 = 0xffffffff00000000;
     this->f0xf4_32 = 1000;
     this->vt = ((struct class_1462b07f0_vtbl *)((void *)&g_1462b07f0));
     return this;
@@ -377,8 +377,8 @@ struct class_1462b0540 *class_1462b0540::ctor()
     this->f0x534_32 = 0;
     this->f0x2a8_64 = (uint64_t)&g_1462b0610;
     this->f0x540_64 = 127;
-    this->f0x538_64 = 0xffffffff00000000;
     this->f0x548_32 = 0;
+    this->f0x538_64 = 0xffffffff00000000;
     this->f0x554_32 = 1000;
     this->vt = ((struct class_1462b0540_vtbl *)((void *)&g_1462b0540));
     return this;
@@ -538,8 +538,8 @@ struct class_1462b0840 *class_1462b0840::ctor()
     this->f0xa34_32 = 0;
     this->f0x528_64 = (uint64_t)&g_1462b08c0;
     this->f0xa40_64 = 127;
-    this->f0xa38_64 = 0xffffffff00000000;
     this->f0xa48_32 = 0;
+    this->f0xa38_64 = 0xffffffff00000000;
     this->f0xa54_32 = 1000;
     this->vt = ((struct class_1462b0840_vtbl *)((void *)&g_1462b0840));
     return this;

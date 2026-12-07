@@ -14,7 +14,7 @@ void sub_1451f78a0(struct s_1451f78a0_0 *a1, uint64_t a2)
     v2 = a1->f0x50_32;
     v3 = v1 - v2;
     v4 = (uint32_t)a2 - v1;
-    if ((int32_t)a2 >= v1 || v3 > (int32_t)a2) {
+    if (__builtin_expect(!!((int32_t)a2 >= v1 || v3 > (int32_t)a2), 0)) {
         if (a1->f0x58_8 == 0) {
             if (v3 + a1->f0x4c_32 == (uint32_t)a2) {
                 return;

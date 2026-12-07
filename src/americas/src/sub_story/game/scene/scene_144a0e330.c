@@ -68,8 +68,8 @@ int32_t sub_144a0e440(struct s_144a0e440_0 *a1)
 
     sub_140936f40(local_48);
     sub_140b84d70(local_48, &local_30, 0);
-    v1 = (struct s_142a77fc0_0 *)local_30;
     v2 = ((uint64_t)&local_30 & 0xffffffffffffff00) | 1;
+    v1 = (struct s_142a77fc0_0 *)local_30;
     if (v1 != NULL) {
         if ((uint8_t)sub_142a77fc0(v1) != 0) {
             sub_142a777c0(local_48, v1);

@@ -136,11 +136,11 @@ float sub_14154e390(struct s_14154e390_0 *a1, struct s_14154e390_1 *a2)
     if (a1->f0x4381_8 == 1) {
         v3 = (struct s_14154e390_32 *)a2->f0x20_64;
         if (v3 != NULL && v3->f0x30_8 == 3) {
-            if ((uint8_t)sub_14146f050(*(uint32_u *)(a2->f0x0_64 + 156), v3) != 0) {
+            if (__builtin_expect(!!((uint8_t)sub_14146f050(*(uint32_u *)(a2->f0x0_64 + 156), v3) != 0), 0)) {
                 return v1 * 0.75f;
             }
             v4 = v3->f0x9c_32;
-            if ((uint8_t)sub_144e72580(v4) == 0) {
+            if (__builtin_expect(!!((uint8_t)sub_144e72580(v4) == 0), 1)) {
                 if ((uint8_t)sub_14154e540(a2->f0x0_64, v4) != 0) {
                     return v1 * 0.75f;
                 }
@@ -183,7 +183,7 @@ int8_t sub_14154e540(struct s_14154e540_0 *a1, uint32_t a2)
 
     v1 = sub_144dd7510(a1->f0x9c_32);
     v2 = sub_144dd7510(a2);
-    if (v1 != v2) {
+    if (__builtin_expect(!!(v1 != v2), 1)) {
         return 0;
     }
     if (v1 != 0 && v2 != 0) {

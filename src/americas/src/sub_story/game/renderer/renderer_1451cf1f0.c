@@ -52,7 +52,7 @@ uint64_t sub_1451cf250(uint64_t a1, void *a2, uint64_t a3)
                     v14 = ctz32(v13);
                     if (*(uint64_u *)(v12 + (v14 << 4)) != a3) goto continue_1451cf358;
                     v15 = v14 | (v8 << 4);
-                    if (v15 == -1) {
+                    if (__builtin_expect(!!(v15 == -1), 1)) {
                         v1 = (uint32_t)a1 << 4;
                         v16 = (uint64_t)(v1 >> 4) * 272 + (uint8_t)(v1 << 4);
                         if (v16 == (uint64_t)((uint32_t)a1 & 0xfffffff) * 272) {

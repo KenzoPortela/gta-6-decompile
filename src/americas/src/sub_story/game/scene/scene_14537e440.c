@@ -7,11 +7,11 @@ int32_t sub_14537e440(struct s_14537e440_0 *a1)
 {
     uint32_t v1, v2, v3, v4, v5, v6, v7;
 
-    if (a1->f0x34_8 == 1) {
+    if (__builtin_expect(!!(a1->f0x34_8 == 1), 0)) {
         v1 = a1->f0x6c_32;
     } else {
         v2 = a1->f0x58_32;
-        if (a1->f0x35_8 != 0) {
+        if (__builtin_expect(!!(a1->f0x35_8 != 0), 0)) {
             v1 = v2;
         } else {
             if (v2 == 0) {
@@ -39,7 +39,7 @@ int32_t sub_14537e440(struct s_14537e440_0 *a1)
                     return 1;
                 }
             }
-            if (v7 == 0) {
+            if (__builtin_expect(!!(v7 == 0), 1)) {
                 v1 = 0;
             } else {
                 v1 = -(uint32_t)((v7 == -1) | (v6 == -1) | ((v5 == -1) | (v4 == -1) | ((v3 == -1) | (v2 == -1)))) | 1;

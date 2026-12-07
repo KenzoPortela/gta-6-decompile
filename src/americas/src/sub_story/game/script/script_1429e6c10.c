@@ -14,7 +14,7 @@ void sub_1429e6c10(uint64_t a1)
 
     v1 = *(uint16_u *)&g_147bc4f28;
     v2 = *(uint8_t *)&g_147bc4f18 == 0;
-    if (v2) {
+    if (__builtin_expect(!!(v2), 0)) {
         if (v1 == 0) {
             return;
         }
@@ -52,8 +52,8 @@ void sub_1429e6c10(uint64_t a1)
     }
     if (v2) {
         v11 = v1 - 1;
-        *(uint16_u *)&g_147bc4f28 = v11;
         v12 = v3 + (uint64_t)v11 * 24;
+        *(uint16_u *)&g_147bc4f28 = v11;
         v13 = v3 + (uint64_t)(uint16_t)v5 * 24;
         *(uint64_u *)(v13 + 16) = *(uint64_u *)(v12 + 16);
         *(uint128_u *)v13 = *(uint128_u *)v12;

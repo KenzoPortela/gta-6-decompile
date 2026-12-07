@@ -5,7 +5,7 @@
 
 void sub_144a1dd10(struct s_144a1dd10_0 *a1)
 {
-    if (a1 == NULL || a1->f0x60_8 != 1 || a1->f0x48_32 == 4) {
+    if (__builtin_expect(!!(a1 == NULL || a1->f0x60_8 != 1 || a1->f0x48_32 == 4), 1)) {
         return;
     }
     sub_140357920(a1, 0.0); return;

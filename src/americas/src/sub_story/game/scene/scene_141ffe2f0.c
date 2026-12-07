@@ -7,7 +7,7 @@
 
 int32_t sub_141ffe2f0(struct s_141ffe2f0_0 *a1)
 {
-    if (a1 != NULL) {
+    if (__builtin_expect(!!(a1 != NULL), 0)) {
         return sub_145228e90(a1->f0x497_8);
     }
     return *(uint32_u *)&g_148002ef4;

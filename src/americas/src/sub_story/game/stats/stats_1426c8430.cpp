@@ -7,7 +7,7 @@ int32_t class_14628bfd0::vf55()
 {
     uint32_t v1;
 
-    if (this->f0x138_32 == 0) {
+    if (__builtin_expect(!!(this->f0x138_32 == 0), 1)) {
         v1 = 105;
     } else if (this->f0x140_8 != 1) {
         v1 = 105;

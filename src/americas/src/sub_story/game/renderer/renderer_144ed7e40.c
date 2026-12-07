@@ -8,7 +8,7 @@ uint64_t sub_144ed7e40(uint32_t a1)
     if ((*(uint8_t *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 2560) & 1) != 0) {
         return sub_144ed7e80(a1);
     }
-    if (a1 == 3) {
+    if (__builtin_expect(!!(a1 == 3), 0)) {
         return sub_144ed7e80(4);
     }
     if (a1 != 2) {

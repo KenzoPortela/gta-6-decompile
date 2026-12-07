@@ -23,7 +23,7 @@ uint64_t sub_1400fd960(struct s_1400fd960_0 *a1, uint64_t a2, void *a3, uint32_t
         VCALL(&a1->f0x1b0_64, 1)(a1, a2, a3, a4, v4, (void *)v1 + 20, 8);
         v5 = v1->f0x14_32;
     }
-    if ((uint32_t)v5 != 8) {
+    if (__builtin_expect(!!((uint32_t)v5 != 8), 1)) {
         return v5;
     }
     for (;;) {
@@ -41,7 +41,7 @@ uint64_t sub_1400fd960(struct s_1400fd960_0 *a1, uint64_t a2, void *a3, uint32_t
             return v7;
         }
         v5 = VCALL(&a1->f0x1b0_64, 1)(a1, a2, a3, a4, v4, (void *)v1 + 20, 8);
-        if (v1->f0x14_32 != 8) {
+        if (__builtin_expect(!!(v1->f0x14_32 != 8), 1)) {
             return v5;
         }
     }

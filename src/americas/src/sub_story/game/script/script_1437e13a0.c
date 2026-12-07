@@ -7,7 +7,7 @@ int8_t sub_1437e13a0(uint32_t a1, void *a2, uint32_t a3)
     uint64_t v1;
     bool v2;
 
-    if (a3 == 0) {
+    if (__builtin_expect(!!(a3 == 0), 1)) {
         return 0;
     }
     v1 = (uint64_t)a1 - 1;

@@ -5,7 +5,7 @@
 
 int8_t sub_1452b36c0(uint32_t a1)
 {
-    if (((uint8_t)a1 & 0xe0) != 0) {
+    if (__builtin_expect(!!(((uint8_t)a1 & 0xe0) != 0), 0)) {
         return 0;
     }
     return *(uint64_u *)(g_149ab14c8 + ((uint64_t)(a1 & 0x1f) << 3)) != 0;

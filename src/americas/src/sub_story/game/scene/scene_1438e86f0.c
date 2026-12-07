@@ -8,7 +8,7 @@ uint128_t sub_1438e86f0(void *a1, uint128_t a2, uint128_t a3, void *a4, uint32_t
     uint128_t v2, v3, v4, v5, v6, v7, v8;
 
     v1 = as_f32(a5);
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 0)) {
         v2 = v_select32x4(insert128(a2, (uint32_t)-(int32_t)(as_f32((uint32_t)a2) < 0.0f), 0, 32), u128(0xbf800000bf800000, 0xbf800000bf800000), ~insert128(a2, (uint32_t)-(int32_t)(as_f32((uint32_t)a2) == 0.0f), 0, 32) & 0x3f800000);
     } else {
         v3 = *(uint128_t *)a4;

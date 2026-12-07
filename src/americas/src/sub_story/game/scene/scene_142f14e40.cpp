@@ -87,7 +87,7 @@ uint64_t class_14639d840::vf6()
         v2 = (void *)this->f0x10_64;
         VCALL(v2, 57)(v2, 1);
     }
-    if (this->f0x18_8 == 0) {
+    if (__builtin_expect(!!(this->f0x18_8 == 0), 1)) {
         v3 = (void *)this->f0x10_64;
         if (((uint8_t (*)(FD_ANYARGS))VCALL(v3, 6))(v3)   != 0) {
             v4 = (void *)this->f0x10_64;

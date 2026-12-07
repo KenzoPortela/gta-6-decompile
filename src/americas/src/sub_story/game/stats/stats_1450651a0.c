@@ -15,12 +15,12 @@ void *sub_1450651a0(struct class_146484ce0 *a1)
     uint8_t local_28[32];
 
     *(ptr_u *)local_28 = &local_29;
+    local_29 = 1;
     *(ptr_u *)&local_28[8] = (void *)sub_145065270;
     *(ptr_u *)&local_28[16] = (void *)sub_1422b2820;
-    local_29 = 1;
     *(ptr_u *)&local_28[24] = (void *)sub_140004380;
     v1 = (uint64_t)a1->vt->vf14;
-    if (v1 != (uint64_t)class_146484ce0__vf14) {
+    if (__builtin_expect(!!(v1 != (uint64_t)class_146484ce0__vf14), 0)) {
         v2 = ((fn_t)v1)(a1, local_28, sub_1422b2820);
     } else {
         v2 = ((void * (*)(FD_ANYARGS))class_146484ce0__vf14)(a1, local_28, sub_1422b2820);
@@ -43,7 +43,7 @@ void *class_146484ce0__vf14(struct class_146484ce0 *self, struct s_145065230_1 *
     }
     v2 = a2->f0x0_64;
     v3 = a2->f0x8_64;
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 0)) {
         v4 = ((fn_t)v3)(v1);
     } else {
         v4 = ((fn_t)v3)(v2, v1);

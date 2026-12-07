@@ -75,9 +75,9 @@ void sub_140b39e10(struct s_1440ab850_0 *a1, uint32_t a2)
     uint8_t local_30[12];
     uint8_t local_20[32];
 
-    *(ptr_u *)local_20 = local_30;
-    *(ptr_u *)&local_20[8] = (void *)sub_144350f10;
     *(ptr_u *)&local_20[16] = (void *)sub_1408d04c0;
+    *(ptr_u *)&local_20[8] = (void *)sub_144350f10;
+    *(ptr_u *)local_20 = local_30;
     *(ptr_u *)local_30 = a1;
     *(uint32_u *)&local_30[8] = a2;
     local_34 = a2;

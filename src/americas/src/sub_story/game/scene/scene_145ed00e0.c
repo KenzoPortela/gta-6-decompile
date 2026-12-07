@@ -17,7 +17,7 @@ int32_t sub_145ed00e0(struct s_145ed00e0_0 *a1)
             v4 = v2 + (v3 << 3);
             v5 = *(uint32_u *)v4;
             v6 = v4 + 4;
-            if (*(int32_u *)v6 < v5) {
+            if (__builtin_expect(!!(*(int32_u *)v6 < v5), 0)) {
                 *(uint32_u *)v6 = v5;
             }
             v3 = v3 + 1;
@@ -31,7 +31,7 @@ int32_t sub_145ed00e0(struct s_145ed00e0_0 *a1)
             v10 = v8 + (v9 << 3);
             v11 = *(uint32_u *)v10;
             v12 = v10 + 4;
-            if (*(int32_u *)v12 < v11) {
+            if (__builtin_expect(!!(*(int32_u *)v12 < v11), 0)) {
                 *(uint32_u *)v12 = v11;
             }
             v9 = v9 + 1;
@@ -45,7 +45,7 @@ int32_t sub_145ed00e0(struct s_145ed00e0_0 *a1)
             v16 = v14 + (v15 << 3);
             v17 = *(uint32_u *)v16;
             v18 = v16 + 4;
-            if (*(int32_u *)v18 < v17) {
+            if (__builtin_expect(!!(*(int32_u *)v18 < v17), 0)) {
                 *(uint32_u *)v18 = v17;
             }
             v15 = v15 + 1;

@@ -12,7 +12,7 @@ struct s_145ebf930_0 *sub_145ebf930(struct s_145ebf930_0 *a1, struct s_145ebf930
     a1->f0x0_32 = a2->f0x0_32;
     a1->f0x4_32 = a2->f0x4_32;
     a1->f0x8_32 = a2->f0x8_32;
-    if ((void *)a2 == a1) {
+    if (__builtin_expect(!!((void *)a2 == a1), 1)) {
         return a1;
     }
     v1 = a1->f0x50_64;
@@ -20,7 +20,7 @@ struct s_145ebf930_0 *sub_145ebf930(struct s_145ebf930_0 *a1, struct s_145ebf930
         ((fn_t)v1)(((uint64_t)a1 + 31) & 0xfffffffffffffff0, a2);
     }
     v2 = a2->f0x48_64;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         v3 = (void *)(((uint64_t)a2 + 31) & 0xfffffffffffffff0);
         ((fn_t)v2)(((uint64_t)a1 + 31) & 0xfffffffffffffff0, v3);
     }

@@ -17,7 +17,7 @@ void sub_1455c0560(struct s_1455c0560_0 *a1, struct s_1455c0560_1 *a2, uint32_t 
         v5 = *(uint32_u *)v4;
         if (v5 != -1) goto continue_1455c058b;
         v6 = a1->f0x98_32;
-        if (v6 >= a1->f0x94_32) {
+        if (__builtin_expect(!!(v6 >= a1->f0x94_32), 0)) {
             v7 = 0;
         } else {
             a1->f0x98_32 = v6 + 1;

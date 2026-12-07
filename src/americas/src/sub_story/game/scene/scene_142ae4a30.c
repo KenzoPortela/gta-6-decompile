@@ -9,8 +9,8 @@ struct class_14632ca70 *sub_142ae4a30(void)
 
     v1 = (struct class_14632ca70 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(24, 8);
     if (v1 != NULL) {
-        v1->f0x8_32 = 0;
         v1->vt = (void *)&g_14632ca70;
+        v1->f0x8_32 = 0;
         v1->f0x10_32 = 0;
     }
     return v1;
@@ -19,8 +19,8 @@ struct class_14632ca70 *sub_142ae4a30(void)
 void sub_142ae4a60(uint64_t a1, struct class_14632ca70 *a2)
 {
     if (a2 != NULL) {
-        a2->f0x8_32 = 0;
         a2->vt = (void *)&g_14632ca70;
+        a2->f0x8_32 = 0;
         a2->f0x10_32 = 0;
     }
     return;

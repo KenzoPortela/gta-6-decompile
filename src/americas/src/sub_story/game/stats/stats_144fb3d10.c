@@ -22,7 +22,7 @@ float sub_144fb3d10(struct class_146629a40 *a1, uint64_t a2)
     struct s_144fb3d10_32 *v1;
     uint64_t v2;
 
-    if ((uint32_t)a2 > 3) {
+    if (__builtin_expect(!!((uint32_t)a2 > 3), 0)) {
         return 0.0f;
     }
     switch ((uint64_t)(uint32_t)a2) {
@@ -103,7 +103,7 @@ float sub_144fb3e60(uint32_t a1, uint8_t a2)
         return f32_max_x86(0.0f, f32_fma(v2, -0.001f, 1.0f));
     }
     v4 = (void *)v1->f0x98_64;
-    if (a2 == 0) {
+    if (__builtin_expect(!!(a2 == 0), 0)) {
         v5 = 0;
         v6 = 0.0f;
         v2 = 1000.0f;
@@ -136,7 +136,7 @@ float sub_144fb3e60(uint32_t a1, uint8_t a2)
 float sub_144fb3f40(struct s_144fb3f40_0 *a1)
 {
     float v1, v3, v4, v5;
-    uint64_t v2;
+    int64_t v2;
     uint128_t v6;
 
     v1 = a1->f0x10_f32;
@@ -195,7 +195,7 @@ float sub_144fb3fc0(struct s_144fb3fc0_0 *a1)
     *(uint64_u *)local_2a8 = 64;
     sub_1400f0100(v2, 0xc647b0e0, local_2a8);
     v7 = *(ptr_u *)&local_2a8[8];
-    if (*(uint32_u *)&local_2a8[4] == 0) {
+    if (__builtin_expect(!!(*(uint32_u *)&local_2a8[4] == 0), 0)) {
         v8 = 0;
         v9 = 0;
         v10 = 0.0f;
@@ -236,10 +236,10 @@ float sub_144fb3fc0(struct s_144fb3fc0_0 *a1)
     }
     v3 = f32_fma(-as_f32((uint32_t)v21), 1000.0f, 1000.0f);
     v23 = insert128(0x447a0000, as_u32(v3), 0, 32);
-    if ((void *)local_298 != v11 || as_f32((uint32_t)v21) > 1.0f || 0.0f > as_f32((uint32_t)v21)) {
+    if (__builtin_expect(!!((void *)local_298 != v11 || as_f32((uint32_t)v21) > 1.0f || 0.0f > as_f32((uint32_t)v21)), 0)) {
         *(uint32_u *)&local_2a8[4] = 0;
         v3 = as_f32((uint32_t)v_select32x4(insert128(v21, (uint32_t)-(int32_t)!(as_f32((uint32_t)v21) < 0.0f), 0, 32), insert128(0x3f800000, (uint32_t)-(int32_t)!(1.0f < as_f32((uint32_t)v21)), 0, 32) & v23, u128(0x447a0000447a0000, 0x447a0000447a0000)));
-        if ((void *)local_298 != v11 && v11 != NULL) {
+        if (__builtin_expect(!!((void *)local_298 != v11 && v11 != NULL), 1)) {
             sub_144d9c130(v11);
         }
     }

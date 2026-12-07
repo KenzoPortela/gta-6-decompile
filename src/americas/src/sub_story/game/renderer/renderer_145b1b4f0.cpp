@@ -46,7 +46,7 @@ int32_t sub_145b1b510(uint32_t a1)
     uint8_t local_7c[68];
 
     if (a1 != 4) {
-        if (a1 != 2) {
+        if (__builtin_expect(!!(a1 != 2), 0)) {
             return sub_145b1b7d0();
         }
         v1 = (struct class_146680950 *)sub_144f97130(7936);
@@ -127,8 +127,8 @@ int32_t sub_145b1b7d0(void)
 {
     *(uint64_u *)&g_1480185b8 = 0;
     *(ptr_u *)&g_148018580 = (void *)&g_1483f2950;
-    *(uint64_u *)&g_1480195a0 = 0;
     *(ptr_u *)&g_148019590 = (void *)&g_1483f5160;
+    *(uint64_u *)&g_1480195a0 = 0;
     *(uint32_u *)&g_14801857c = 1;
     *(uint32_u *)&g_148019584 = 1;
     return 0;

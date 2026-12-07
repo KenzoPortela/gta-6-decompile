@@ -13,7 +13,7 @@ void *class_1463acdc0::vf3(void *a2, struct s_142f065f0_2 *a3)
     uint32_t v6, v7, v8, v12, v13, v15, v22, v24, v26;
     uint64_t v9, v10, v11, v16, v17, v20, v21;
     uint8_t v14, v25;
-    int32_t v19;
+    uint32_t v19;
     bool v27;
 
     v1 = (struct s_142f065f0_32 *)a3->f0x128_64;
@@ -34,8 +34,8 @@ void *class_1463acdc0::vf3(void *a2, struct s_142f065f0_2 *a3)
         *(uint32_u *)a2 = *(uint32_u *)v2;
         return a2;
     }
-    v5 = (void *)this->f0x20_64;
     v6 = this->f0x18_32 << 4;
+    v5 = (void *)this->f0x20_64;
     if (v6 == 0) {
         v7 = 0;
     } else {

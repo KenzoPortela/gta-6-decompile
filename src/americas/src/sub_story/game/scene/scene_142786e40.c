@@ -25,7 +25,7 @@ int8_t sub_142786e40(struct class_1462ea990 *a1, struct s_142786e40_1 *a2)
     uint64_t v6, v9;
     void *v7;
     struct s_142786e40_36 *v8;
-    uint32_t v11, v12;
+    int32_t v11, v12;
 
     if (a2 == NULL) {
         return 0;
@@ -73,7 +73,7 @@ int8_t sub_142786e40(struct class_1462ea990 *a1, struct s_142786e40_1 *a2)
         }
     }
     v11 = atomic_add32((uint64_t)&g_14a952bc8, 1);
-    if (v11 > 255) {
+    if (__builtin_expect(!!(v11 > 255), 0)) {
         v12 = atomic_add32((uint64_t)&g_14a952bc8, 0xffffffff);
     } else {
         sub_14037cfd0(g_14a952bd0 + ((uint64_t)v11 << 5), v7, v3, v6);

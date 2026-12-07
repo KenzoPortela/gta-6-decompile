@@ -101,7 +101,7 @@ uint64_t class_1462035c0__vf3(void)
     uint8_t v3;
 
     v1 = ((struct s_140001550_33 *)(*(ptr_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3))));
-    if (*(int32_u *)&g_1476d1c14 > (int32_t)v1->f0x4_32) {
+    if (__builtin_expect(!!(*(int32_u *)&g_1476d1c14 > (int32_t)v1->f0x4_32), 0)) {
         sub_1455db8cc(&g_1476d1c14);
         if (*(uint32_u *)&g_1476d1c14 != -1) {
             v1 = (struct s_14262e630_33 *)__clobbered_rcx;
@@ -278,7 +278,7 @@ uint64_t class_146203680__vf3(void)
     uint8_t v3;
 
     v1 = ((struct s_140001550_33 *)(*(ptr_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3))));
-    if (*(int32_u *)&g_1476d1c50 > (int32_t)v1->f0x4_32) {
+    if (__builtin_expect(!!(*(int32_u *)&g_1476d1c50 > (int32_t)v1->f0x4_32), 0)) {
         sub_1455db8cc(&g_1476d1c50);
         if (*(uint32_u *)&g_1476d1c50 != -1) {
             v1 = (struct s_14262e980_33 *)__clobbered_rcx;
@@ -526,7 +526,7 @@ uint64_t class_1462036f0__vf3(void)
     uint8_t v3;
 
     v1 = ((struct s_140001550_33 *)(*(ptr_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3))));
-    if (*(int32_u *)&g_1476d1c6c > (int32_t)v1->f0x4_32) {
+    if (__builtin_expect(!!(*(int32_u *)&g_1476d1c6c > (int32_t)v1->f0x4_32), 0)) {
         sub_1455db8cc(&g_1476d1c6c);
         if (*(uint32_u *)&g_1476d1c6c != -1) {
             v1 = (struct s_14262ee00_33 *)__clobbered_rcx;
@@ -702,7 +702,7 @@ L_b39:
         v28 = v23;
     } else {
         v30 = sub_1404e4b00(a2, ((void *)("VibeStage")));
-        if (v29 >= 1 && (uint8_t)v30 != 0) {
+        if (__builtin_expect(!!(v29 >= 1 && (uint8_t)v30 != 0), 1)) {
             v31 = 15;
             for (;;) {
                 v30 = ((int8_t (*)(FD_ANYARGS))sub_1404e39d0)(a2, 0, *(uint32_u *)(((char *)((void *)this)) + (v31 << 2)));
@@ -929,7 +929,7 @@ L_b122:
             v71 = v76;
         }
         v77 = sub_1404e4b00(a2, ((void *)("PedName")));
-        if ((uint8_t)v77 != 0) {
+        if (__builtin_expect(!!((uint8_t)v77 != 0), 0)) {
             if ((int32_t)v71 >= 1) {
                 v78 = 51;
                 for (;;) {
@@ -970,7 +970,7 @@ L_b135:
             v80 = v85;
         }
         v86 = sub_1404e4b00(a2, ((void *)("PropsUsed")));
-        if ((((int32_t)v80 < 1) | ((uint8_t)v86 ^ 1)) == 0) {
+        if (__builtin_expect(!!((((int32_t)v80 < 1) | ((uint8_t)v86 ^ 1)) == 0), 1)) {
             v87 = 34;
             for (;;) {
                 v86 = sub_1404e32c0(a2, 0, *(uint64_u *)(((char *)((void *)this)) + (v87 << 3)));
@@ -1010,7 +1010,7 @@ L_b148:
             v89 = v94;
         }
         v95 = sub_1404e4b00(a2, ((void *)("PropsAttached")));
-        if ((((int32_t)v89 < 1) | ((uint8_t)v95 ^ 1)) == 0) {
+        if (__builtin_expect(!!((((int32_t)v89 < 1) | ((uint8_t)v95 ^ 1)) == 0), 1)) {
             v96 = 45;
             for (;;) {
                 v95 = sub_1404e32c0(a2, 0, *(uint64_u *)(((char *)((void *)this)) + (v96 << 3)));
@@ -1050,7 +1050,7 @@ L_b161:
             v98 = v103;
         }
         v104 = sub_1404e4b00(a2, ((void *)("PedVehName")));
-        if ((((int32_t)v98 < 1) | ((uint8_t)v104 ^ 1)) == 0) {
+        if (__builtin_expect(!!((((int32_t)v98 < 1) | ((uint8_t)v104 ^ 1)) == 0), 1)) {
             v105 = 56;
             for (;;) {
                 v104 = sub_1404e32c0(a2, 0, *(uint64_u *)(((char *)((void *)this)) + (v105 << 3)));
@@ -1177,12 +1177,12 @@ int8_t class_1462036f0::vf10(int32_t a2, void *a3)
 
     if (a2 > -451211316) {
         if (a2 > 1039098404) {
-            if (a2 == 1039098405) {
+            if (__builtin_expect(!!(a2 == 1039098405), 0)) {
                 v1 = this->f0x2c_32;
             } else if (a2 == 1166338989) {
                 v1 = (int32_t)this->f0x98_32;
             } else {
-                if (a2 != 1347686207) {
+                if (__builtin_expect(!!(a2 != 1347686207), 0)) {
                     return 0;
                 }
                 v1 = this->f0x38_32;
@@ -1227,7 +1227,7 @@ int32_t class_1462036f0::vf11(struct s_14262b7f0_1 *a2, uint32_t a3)
     uint64_t v1;
     uint32_t v2;
 
-    if (a3 < 592) {
+    if (__builtin_expect(!!(a3 < 592), 1)) {
         sub_1457d1ec0(((struct s_1400554e0_0 *)(&g_146cb4b88)), 4, 1092, 0x5856e10);
         __trap("bp");
     }
@@ -1277,8 +1277,8 @@ int8_t class_146203760::vf10(int32_t a2, void *a3)
     uint64_t v1;
 
     if (a2 > 129425939) {
-        if (a2 > 914197109) {
-            if (a2 == 914197110) {
+        if (__builtin_expect(!!(a2 > 914197109), 0)) {
+            if (__builtin_expect(!!(a2 == 914197110), 1)) {
                 v1 = this->f0x50_32;
             } else {
                 if (a2 != 2113686613) {
@@ -1289,19 +1289,19 @@ int8_t class_146203760::vf10(int32_t a2, void *a3)
         } else if (a2 == 129425940) {
             v1 = (int32_t)this->f0x54_32;
         } else {
-            if (a2 != 790705155) {
+            if (__builtin_expect(!!(a2 != 790705155), 0)) {
                 return 0;
             }
             v1 = this->f0x48_32;
         }
     } else if (a2 > -918191613) {
-        if (a2 == -918191612) {
-            v1 = this->f0x44_32;
-        } else {
+        if (!(a2 == -918191612)) {
             if (a2 != -323858341) {
                 return 0;
             }
             v1 = (int32_t)this->f0x58_32;
+        } else {
+            v1 = this->f0x44_32;
         }
     } else if (a2 == -1731949618) {
         v1 = this->f0x4c_32;
@@ -1373,8 +1373,8 @@ int8_t class_1462037d0::vf10(int32_t a2, void *a3)
     uint64_t v1;
 
     if (a2 > 48178273) {
-        if (a2 > 790705154) {
-            if (a2 == 790705155) {
+        if (__builtin_expect(!!(a2 > 790705154), 0)) {
+            if (__builtin_expect(!!(a2 == 790705155), 1)) {
                 v1 = this->f0x1b0_32;
             } else {
                 if (a2 != 2019135055) {
@@ -1385,19 +1385,19 @@ int8_t class_1462037d0::vf10(int32_t a2, void *a3)
         } else if (a2 == 48178274) {
             v1 = this->f0x54_32;
         } else {
-            if (a2 != 634777318) {
+            if (__builtin_expect(!!(a2 != 634777318), 0)) {
                 return 0;
             }
             v1 = this->f0xa4_32;
         }
     } else if (a2 > -463332541) {
-        if (a2 == -463332540) {
-            v1 = (int32_t)this->f0x84_32;
-        } else {
+        if (!(a2 == -463332540)) {
             if (a2 != -123693291) {
                 return 0;
             }
             v1 = (int32_t)this->f0x9c_32;
+        } else {
+            v1 = (int32_t)this->f0x84_32;
         }
     } else if (a2 == -2064701147) {
         v1 = (int32_t)this->f0x88_32;
@@ -1416,7 +1416,7 @@ int32_t class_1462037d0::vf11(struct s_14262b7f0_1 *a2, uint32_t a3)
     uint64_t v1;
     uint32_t v2;
 
-    if (a3 < 448) {
+    if (__builtin_expect(!!(a3 < 448), 1)) {
         sub_1457d1ec0(((struct s_1400554e0_0 *)(&g_146cb4b88)), 4, 1092, 0x5856e10);
         __trap("bp");
     }
@@ -1698,10 +1698,10 @@ struct class_1462038b0 *class_1462038b0::ctor(uint32_t a2, uint32_t a3, uint32_t
     this->f0x24_32 = a3;
     this->f0x28_32 = a4;
     this->f0x2c_64 = 0x8b88e127;
-    this->f0x34_32 = v1;
     this->f0x38_32 = v2;
-    this->f0x3c_32 = v3;
+    this->f0x34_32 = v1;
     this->f0x40_32 = v4;
+    this->f0x3c_32 = v3;
     this->f0x44_32 = v5;
     *(uint128_u *)(((char *)((void *)this)) + 72) = 0;
     return this;
@@ -1720,7 +1720,7 @@ uint64_t class_1462038b0__vf3(void)
 {
     uint64_t v1;
 
-    if (*(int32_u *)&g_1476d1d00 > *(int32_u *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 4)) {
+    if (__builtin_expect(!!(*(int32_u *)&g_1476d1d00 > *(int32_u *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 4)), 0)) {
         sub_1455db8cc(&g_1476d1d00);
         if (*(uint32_u *)&g_1476d1d00 == -1) {
             *(uint64_u *)&g_1476d1cdc = 0x5f54595053435540;
@@ -2179,7 +2179,7 @@ uint64_t class_1462039e0__vf3(void)
 {
     uint64_t v1;
 
-    if (*(int32_u *)&g_1476d1d6c > *(int32_u *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 4)) {
+    if (__builtin_expect(!!(*(int32_u *)&g_1476d1d6c > *(int32_u *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 4)), 0)) {
         sub_1455db8cc(&g_1476d1d6c);
         if (*(uint32_u *)&g_1476d1d6c == -1) {
             *(uint64_u *)&g_1476d1d55 = 0xefbabfa3bbafbbb7;
@@ -2278,7 +2278,7 @@ L_b16:
             v11 = v16;
         }
         v17 = sub_1404e4b00(a2, ((void *)("Ctx")));
-        if ((uint8_t)v17 != 0) {
+        if (__builtin_expect(!!((uint8_t)v17 != 0), 0)) {
             if ((int32_t)v11 >= 1) {
                 v18 = 18;
                 for (;;) {
@@ -2390,12 +2390,12 @@ int8_t class_1462039e0::vf10(int32_t a2, void *a3)
 
     if (a2 > 602124131) {
         if (a2 > 1817085622) {
-            if (a2 == 1817085623) {
+            if (__builtin_expect(!!(a2 == 1817085623), 0)) {
                 v1 = (int32_t)this->f0x58_32;
             } else if (a2 == 1929512943) {
                 v1 = (int32_t)this->f0x70_32;
             } else {
-                if (a2 != 1949994142) {
+                if (__builtin_expect(!!(a2 != 1949994142), 0)) {
                     return 0;
                 }
                 v1 = this->f0x44_32;
@@ -2506,7 +2506,7 @@ uint64_t class_146203a50__vf3(void)
 {
     uint64_t v1;
 
-    if (*(int32_u *)&g_1476d1d8c > *(int32_u *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 4)) {
+    if (__builtin_expect(!!(*(int32_u *)&g_1476d1d8c > *(int32_u *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 4)), 0)) {
         sub_1455db8cc(&g_1476d1d8c);
         if (*(uint32_u *)&g_1476d1d8c == -1) {
             *(uint64_u *)&g_1476d1d75 = 0xe4b7aeb4a1998189;
@@ -2721,7 +2721,7 @@ uint64_t class_146203ba0__vf3(void)
 {
     uint64_t v1;
 
-    if (*(int32_u *)&g_1476d1dec > *(int32_u *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 4)) {
+    if (__builtin_expect(!!(*(int32_u *)&g_1476d1dec > *(int32_u *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 4)), 0)) {
         sub_1455db8cc(&g_1476d1dec);
         if (*(uint32_u *)&g_1476d1dec == -1) {
             *(uint64_u *)&g_1476d1dd2 = 0x4e0e05190f070d00;
@@ -2913,7 +2913,7 @@ int32_t sub_142631850(struct s_142631850_0 *a1)
 
     if (a1 != NULL) {
         v1 = (struct s_142631850_32 *)sub_144dd7540(a1->f0x9c_32);
-        if (v1 != NULL) {
+        if (__builtin_expect(!!(v1 != NULL), 0)) {
             v2 = (struct s_142631850_33 *)v1->f0x898_64;
             if (((v2 == NULL) | ((v1->f0x10_8 & 0x20) == 0)) == 0) {
                 return sub_140d8bf10(((struct class_1463e5de0 *)(v2->f0x20_64)), v2->f0x9c_32);
@@ -3013,16 +3013,16 @@ void sub_142631bc0(uint32_t a1, uint32_t a2, uint32_t a3)
 
 uint64_t sub_142631bf0(int32_t a1)
 {
-    uint32_t v1, v3;
+    int32_t v1, v3;
     uint64_t v2;
 
     if (a1 >= -1073741684) {
         v1 = a1 + 1073741684;
-        if (v1 > 10) {
+        if (__builtin_expect(!!(v1 > 10), 0)) {
             if (a1 == -1073741571) {
                 return 0xd15e31ae;
             }
-            if (a1 != 0) {
+            if (__builtin_expect(!!(a1 != 0), 1)) {
                 return 0x2e8ffceb;
             }
             v2 = (uint32_t)a1;
@@ -3058,15 +3058,8 @@ uint64_t sub_142631bf0(int32_t a1)
         return v2;
     }
     if (a1 > -1073741819) {
-        if (a1 < -1073741795) {
-            if (a1 == -1073741818) {
-                return 0x5eb4a31e;
-            }
-            if (a1 == -1073741816) {
-                return 0x1681ad6c;
-            }
-        } else {
-            if (a1 == -1073741795) {
+        if (!(a1 < -1073741795)) {
+            if (__builtin_expect(!!(a1 == -1073741795), 0)) {
                 return 0xed384c17;
             }
             if (a1 == -1073741787) {
@@ -3074,6 +3067,13 @@ uint64_t sub_142631bf0(int32_t a1)
             }
             if (a1 == -1073741786) {
                 return 0xecda2902;
+            }
+        } else {
+            if (__builtin_expect(!!(a1 == -1073741787), 0)) {
+                return 0x5eb4a31e;
+            }
+            if (a1 == -1073741816) {
+                return 0x1681ad6c;
             }
         }
     } else {
@@ -3110,8 +3110,8 @@ void sub_142631d10(struct s_142631d10_0 *a1)
         v2 = a1->f0x0_32;
         v3 = a1->f0xc_32;
         v4 = a1->f0x8_32;
-        v5 = a1->f0x4_32;
         v6 = ((uint32_t)a1->f0x10_8 << 1) + ((uint64_t)a1->f0x11_8 << 2) + ((uint64_t)a1->f0x12_8 << 3);
+        v5 = a1->f0x4_32;
         v7 = sub_142631bf0(v2);
         ((struct class_146203680 *)((struct class_146203680 *)local_98))->ctor((uint32_t)v7, v2, v6, v5, v4, v3);
         v8 = sub_145268610();
@@ -3141,7 +3141,7 @@ uint64_t class_146204330__vf3(void)
 {
     uint64_t v1;
 
-    if (*(int32_u *)&g_1476d1a3c > *(int32_u *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 4)) {
+    if (__builtin_expect(!!(*(int32_u *)&g_1476d1a3c > *(int32_u *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 4)), 0)) {
         sub_1455db8cc(&g_1476d1a3c);
         if (*(uint32_u *)&g_1476d1a3c == -1) {
             *(uint64_u *)&g_1476d1a28 = 0x8bc3c8d7d0c9c9c2;
@@ -3293,19 +3293,19 @@ void sub_142632150(uint32_t a1, void *a2, void *a3, void *a4, uint64_t a5)
     *(ptr_u *)local_b8 = (void *)&g_1462042c0;
     *(uint32_u *)&local_b8[64] = a1;
     v1 = a2 != NULL;
-    if (v1) {
+    if (__builtin_expect(!!(v1), 0)) {
         v2 = *(uint8_t *)a2;
     } else {
         v2 = 0;
     }
     *(uint8_t *)&local_b8[68] = v2;
-    if (a3 == NULL) {
+    if (__builtin_expect(!!(a3 == NULL), 0)) {
         v3 = 0;
     } else {
         v3 = *(uint64_u *)a3;
     }
     *(uint64_u *)&local_b8[72] = v3;
-    if (a4 == NULL) {
+    if (__builtin_expect(!!(a4 == NULL), 0)) {
         v4 = 0;
     } else {
         v4 = *(uint64_u *)a4;
@@ -3493,7 +3493,7 @@ uint64_t class_146204790__vf3(void)
 {
     uint64_t v1;
 
-    if (*(int32_u *)&g_1476d1b74 > *(int32_u *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 4)) {
+    if (__builtin_expect(!!(*(int32_u *)&g_1476d1b74 > *(int32_u *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 4)), 0)) {
         sub_1455db8cc(&g_1476d1b74);
         if (*(uint32_u *)&g_1476d1b74 == -1) {
             *(uint64_u *)&g_1476d1b60 = 0x4b031c1710090902;
@@ -3620,7 +3620,7 @@ void sub_142632880(struct s_142632880_0 *a1, uint32_t a2)
         return;
     }
     if (a1->f0x4_32 == *(uint32_u *)&local_20[4]) {
-        if (a1->f0x8_32 == *(uint32_u *)&local_20[8]) {
+        if (__builtin_expect(!!(a1->f0x8_32 == *(uint32_u *)&local_20[8]), 0)) {
             if (a1->f0xc_32 == *(uint32_u *)&local_20[12]) {
                 sub_145b52a10(a1, 0); return;
             }
@@ -3671,7 +3671,7 @@ void sub_1426329e0(uint8_t a1)
 
     *(uint8_t *)&g_1476cf418 = a1;
     v1 = *(uint32_u *)&g_1476cf414;
-    if ((uint8_t)(a1 != 0 ? (uint32_t)(v1 != 0) : (uint32_t)(v1 != 0xcd2c2f6a)) == 0) {
+    if (__builtin_expect(!!((uint8_t)(a1 != 0 ? (uint32_t)(v1 != 0) : (uint32_t)(v1 != 0xcd2c2f6a)) == 0), 0)) {
         sub_140d8f530((v1 == 0) & a1, 0xcd2c2f6a); return;
     }
     return;
@@ -3711,12 +3711,12 @@ int8_t class_146203e40::vf10(int32_t a2, void *a3)
     uint64_t v1;
 
     if (a2 > -521541813) {
-        if (a2 == -521541812) {
+        if (__builtin_expect(!!(a2 == -521541812), 0)) {
             v1 = this->f0x5c_32;
         } else if (a2 == 797562634) {
             v1 = this->f0x84_32;
         } else {
-            if (a2 != 802203685) {
+            if (__builtin_expect(!!(a2 != 802203685), 0)) {
                 return 0;
             }
             v1 = this->f0x60_32;
@@ -3837,7 +3837,7 @@ void sub_142632c60(uint32_t a1, uint8_t a2, uint32_t a3, uint64_t a4, uint64_t a
     if ((v10 | v9) == 1) {
         sub_142632e30(0x9804d118, a1, v9, v3, (uint32_t)a4, v5, ((uint64_t)(&g_1476cf448)), ((uint64_t)(&g_1476cf458)));
     }
-    if (((v7 == 0) | a2) == 0) {
+    if (__builtin_expect(!!(((v7 == 0) | a2) == 0), 0)) {
         *(uint32_u *)&local_50[7] = 0;
         *(uint64_u *)local_50 = 0;
         sub_145a780b0(local_50, ((void *)("%u")), v2);
@@ -3947,7 +3947,7 @@ uint64_t class_146203840__vf3(void)
 {
     uint64_t v1;
 
-    if (*(int32_u *)&g_1476d1cd8 > *(int32_u *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 4)) {
+    if (__builtin_expect(!!(*(int32_u *)&g_1476d1cd8 > *(int32_u *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 4)), 0)) {
         sub_1455db8cc(&g_1476d1cd8);
         if (*(uint32_u *)&g_1476d1cd8 == -1) {
             *(uint64_u *)&g_1476d1cc1 = 0xd48a869884818b92;

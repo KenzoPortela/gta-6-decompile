@@ -15,10 +15,10 @@ void sub_145204e70(void *a1, void *a2, struct s_145204e70_2 *a3, uint64_t a4, ui
 
     v1 = (struct s_14034c150_0 *)a5;
     v2 = *(uint8_t *)(a1 + (uint64_t)(uint16_t)a4 * 2000 + 26);
-    if (v2 != 255) {
+    if (__builtin_expect(!!(v2 != 255), 0)) {
         v3 = *(uint64_u *)(a2 + ((uint64_t)v2 << 3));
         if (v3 != (uint64_t)sub_14034c150) {
-            if (v3 != (uint64_t)sub_14034c1a0) {
+            if (__builtin_expect(!!(v3 != (uint64_t)sub_14034c1a0), 0)) {
                 v4 = ((fn_t)v3)(v1, sub_14034c1a0);
             } else {
                 v4 = ((int8_t (*)(FD_ANYARGS))sub_14034c1a0)(v1, 160);

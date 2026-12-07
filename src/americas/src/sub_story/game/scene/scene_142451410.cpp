@@ -35,8 +35,8 @@ int8_t class_1461d7c70::vf9(uint32_t a2)
     if (v6 == 0) {
         return 0;
     }
-    v7 = *(ptr_u *)&g_1475a09c8;
     v8 = ((uint64_t)v6 << 2) - 4;
+    v7 = *(ptr_u *)&g_1475a09c8;
     v9 = 0;
     for (;;) {
         v10 = *(uint32_u *)(((char *)(v7)) + v9) == a2;

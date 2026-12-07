@@ -23,7 +23,7 @@ int8_t sub_143d20660(struct s_143d20660_0 *a1)
         if (v4 == NULL) goto continue_b5;
         if (((uint8_t (*)(FD_ANYARGS))VCALL(v4, 0))(v4, 0xad173297)   == 0) goto continue_b5;
         v5 = VCALL(v4, 0)(v4, 0xad173297);
-        if ((uint8_t)v5 == 0) {
+        if (__builtin_expect(!!((uint8_t)v5 == 0), 1)) {
             return 0;
         }
         return v4->f0x46_8;

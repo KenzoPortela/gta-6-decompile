@@ -39,7 +39,7 @@ void sub_14517b210(struct s_14517b210_0 *a1)
 
     v1 = (void *)(a1->f0x8_64 & 0xfffffffffffffff0);
     v2 = *(uint8_t *)(v1 + 48);
-    if ((uint8_t)sub_144dd12a0(v2, *(uint32_u *)(v1 + 156), local_278) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_144dd12a0(v2, *(uint32_u *)(v1 + 156), local_278) == 0), 0)) {
         v3 = 0;
     } else {
         v3 = *(uint128_t *)(*(uint64_u *)(*(uint64_u *)(g_14a951468 + ((uint64_t)v2 << 3)) + 8) + ((uint64_t)*(uint32_u *)local_278 << 4));
@@ -67,7 +67,7 @@ void sub_14517b210(struct s_14517b210_0 *a1)
             local_318 = *(uint128_t *)(v1 + 112);
             sub_144dc3790(&local_318, &local_308);
             local_328 = local_308;
-            if (v8 <= (40000.0f > as_f32((uint32_t)sub_14517b720(&local_328)) ? (uint32_t)1500 : 5000)) {
+            if (__builtin_expect(!!(v8 <= (40000.0f > as_f32((uint32_t)sub_14517b720(&local_328)) ? (uint32_t)1500 : 5000)), 1)) {
                 return;
             }
             a1->f0x4cc_32 = v7;
@@ -105,7 +105,7 @@ L_b13:
     *(uint32_u *)&local_278[92] = 2;
     *(uint64_u *)&local_278[96] = v11;
     sub_145024b40(local_278, local_370);
-    if (*(uint32_u *)&local_370[12] != 0) {
+    if (__builtin_expect(!!(*(uint32_u *)&local_370[12] != 0), 0)) {
         *(uint64_u *)&local_2f8[16] = 0x3f8000003f800000;
         *(uint64_u *)&local_2f8[24] = 0x3f8000003f800000;
         *(uint64_u *)&local_2f8[32] = 0x3f8000003f800000;
@@ -127,7 +127,7 @@ L_b13:
             for (;;) {
                 v17 = *(ptr_u *)(v14 + v16);
                 v18 = (void *)v17->f0x18_64;
-                if (((uint8_t (*)(FD_ANYARGS))VCALL(v18, 8))(v18, local_3c8)   == 0) {
+                if (__builtin_expect(!!(((uint8_t (*)(FD_ANYARGS))VCALL(v18, 8))(v18, local_3c8)   == 0), 0)) {
                     if (((uint8_t (*)(FD_ANYARGS))VCALL(v18, 8))(v18, local_3b8)   == 0) {
                         if (((uint8_t (*)(FD_ANYARGS))VCALL(v18, 8))(v18, local_3a8)   == 0) {
                             if (((uint8_t (*)(FD_ANYARGS))VCALL(v18, 8))(v18, local_398)   == 0) {
@@ -173,7 +173,7 @@ int8_t sub_14517b680(void *a1)
     v3 = *(uint32_u *)&g_149251b28;
     v4 = *(uint32_u *)&g_149251b24;
     v5 = v4 + v3;
-    if (v4 == 0) {
+    if (__builtin_expect(!!(v4 == 0), 1)) {
         v6 = v3;
         return ((int32_t)(v6 - v3) > -1) & (v6 != v5);
     }
@@ -201,7 +201,7 @@ uint128_t sub_14517b720(void *a1)
     uint128_t local_28;
 
     v1 = *(ptr_u *)&g_14ab56e38;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = 0x7f7fffff;
     } else {
         v3 = *(uint128_t *)a1;

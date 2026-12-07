@@ -20,8 +20,8 @@ int8_t class_1465ead40::vf2(uint64_t a2, struct s_1400044d0_16 *a3, uint64_t a4,
         v7 = ((char *)((void *)this)) + 64;
     } else {
         v8 = (uint64_t)1 << ((uint8_t)a2 & 0x3f);
-        if (((uint8_t)v8 & 0x24) == 0) {
-            if (((uint8_t)v8 & 0x48) != 0) {
+        if (__builtin_expect(!!(((uint8_t)v8 & 0x24) == 0), 1)) {
+            if (__builtin_expect(!!(((uint8_t)v8 & 0x48) != 0), 0)) {
                 v7 = ((char *)((void *)this)) + 72;
             } else {
                 if ((v8 & 0x1980) != 0) {

@@ -12,12 +12,12 @@ uint64_t sub_144da31b0(struct s_144da31b0_0 *a1)
 
     v1 = a1->f0x6_8;
     v2 = (uint32_t)v1 & 0xf;
-    if (v2 == 15) {
+    if (__builtin_expect(!!(v2 == 15), 1)) {
         return 0;
     }
     v3 = a1->f0x0_32;
     v4 = (uint32_t)a1->f0x4_16 & 0x7ff;
-    if (v4 == 2047) {
+    if (__builtin_expect(!!(v4 == 2047), 1)) {
         v5 = 0;
     } else {
         v5 = v3 != 0;

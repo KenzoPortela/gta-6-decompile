@@ -17,7 +17,7 @@ float class_1463720d0__vf10(uint64_t a1, struct s_1404e20c0_1 *a2, struct s_1404
     if (((uint8_t)v1 & 0x10) != 0) {
         v2 = 0;
     } else {
-        if (a2 != NULL) {
+        if (__builtin_expect(!!(a2 != NULL), 0)) {
             v3 = (void *)a2->f0x10_64;
             VCALL(a3, 4)(a3, local_38);
             v4 = VCALL(v3, 1)(v3, local_38);
@@ -26,7 +26,7 @@ float class_1463720d0__vf10(uint64_t a1, struct s_1404e20c0_1 *a2, struct s_1404
             v5 = v1;
             v4 = 0;
         }
-        if ((v5 & 8) == 0) {
+        if (__builtin_expect(!!((v5 & 8) == 0), 0)) {
             if ((v5 & 0x20) != 0) {
                 v6 = 0x40200000;
             } else if ((v5 & 1) != 0) {

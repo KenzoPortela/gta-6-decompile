@@ -18,7 +18,7 @@ float sub_144ed4540(float a1, uint32_t a2)
         v1 = 1.0f;
     } else {
         v2 = *(ptr_u *)&g_14ab7f990;
-        if (v2->f0x18d_8 == 0 || v2->f0x134_8 != 1) {
+        if (__builtin_expect(!!(v2->f0x18d_8 == 0 || v2->f0x134_8 != 1), 1)) {
             v1 = 1.0f;
         } else {
             v1 = as_f32(v2->f0x13c_32);

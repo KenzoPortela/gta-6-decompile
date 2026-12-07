@@ -8,7 +8,7 @@ int8_t sub_1452b2e40(struct s_1452b2e40_0 *a1, uint64_t a2)
 {
     uint64_t v1, v2;
 
-    if (a1 == NULL || (uint32_t)a2 > 0xfffffffd) {
+    if (__builtin_expect(!!(a1 == NULL || (uint32_t)a2 > 0xfffffffd), 0)) {
         return 0;
     }
     v1 = *(uint64_u *)(a1->f0x0_64 + 8);

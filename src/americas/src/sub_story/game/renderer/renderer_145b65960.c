@@ -49,7 +49,7 @@ void sub_145b65a00(struct s_145b65a00_0 *a1, uint64_t a2)
         v1 = *(ptr_u *)&g_1499aada8;
         v2 = (a2 - v1->f0x0_64) / v1->f0x8_32;
         v3 = (v2 >> 5) & 0x7ff;
-        if (!((*(uint32_u *)(a1->f0xa0_64 + ((uint64_t)v3 << 2)) >> (v2 & 0x1f)) & 1)) {
+        if (__builtin_expect(!!(!((*(uint32_u *)(a1->f0xa0_64 + ((uint64_t)v3 << 2)) >> (v2 & 0x1f)) & 1)), 1)) {
             sub_144e7c6d0(a1, (uint16_t)v2, v3); return;
         }
     }
@@ -65,7 +65,7 @@ void sub_145b65a50(struct s_145b65a50_0 *a1, uint64_t a2)
         v1 = *(ptr_u *)&g_1499ab138;
         v2 = (a2 - v1->f0x0_64) / v1->f0x8_32;
         v3 = (v2 >> 5) & 0x7ff;
-        if (!((*(uint32_u *)(a1->f0xa0_64 + ((uint64_t)v3 << 2)) >> (v2 & 0x1f)) & 1)) {
+        if (__builtin_expect(!!(!((*(uint32_u *)(a1->f0xa0_64 + ((uint64_t)v3 << 2)) >> (v2 & 0x1f)) & 1)), 1)) {
             sub_144e7c6d0(a1, (uint16_t)v2, v3); return;
         }
     }
@@ -96,7 +96,7 @@ void sub_145b65aa0(struct class_14651c9a0 *a1, uint64_t a2)
         v6 = *(ptr_u *)&g_1499aad98;
         v7 = (a2 - v6->f0x0_64) / v6->f0x8_32;
         v8 = (v7 >> 5) & 0x7ff;
-        if (!((*(uint32_u *)(v5->f0xa0_64 + ((uint64_t)v8 << 2)) >> (v7 & 0x1f)) & 1)) {
+        if (__builtin_expect(!!(!((*(uint32_u *)(v5->f0xa0_64 + ((uint64_t)v8 << 2)) >> (v7 & 0x1f)) & 1)), 1)) {
             sub_144e7c6d0(v5, (uint16_t)v7, v8); return;
         }
     }

@@ -23,10 +23,10 @@ int8_t class_14659f5d0::vf64(uint64_t a2, uint64_t a3, uint64_t a4, uint64_t a5)
     if (v2 <= 11) {
         if (((uint32_t)2582 >> ((uint32_t)v2 & 0x1f)) & 1) goto L_b6;
     }
-    if (a4 != 0) {
+    if (__builtin_expect(!!(a4 != 0), 1)) {
         v3 = (struct class_1465a13c0 *)v1->f0x10_64;
         v4 = (uint64_t)v3->vt->vf4;
-        if (v4 != (uint64_t)class_14659e6c0__vf4) {
+        if (__builtin_expect(!!(v4 != (uint64_t)class_14659e6c0__vf4), 0)) {
             if (v4 != (uint64_t)class_1465a13c0__vf4) {
                 v5 = ((fn_t)v4)(v3);
             } else {
@@ -54,7 +54,7 @@ int8_t sub_144fb1050(struct class_14659ef10 *a1, uint64_t a2, uint64_t a3, uint6
 
     v1 = a5;
     v2 = (uint64_t)a1->vt->vf2;
-    if (v2 != (uint64_t)sub_144e89130) {
+    if (__builtin_expect(!!(v2 != (uint64_t)sub_144e89130), 0)) {
         ((fn_t)v2)(a1, a2, v1);
     }
     return 1;

@@ -15,7 +15,7 @@ uint64_t sub_142e04da0(struct s_142e04da0_0 *a1)
     uint32_t v6, v7, v8;
 
     v1 = a1->f0x10c_32 - 1;
-    if (v1 < 0) {
+    if (__builtin_expect(!!(v1 < 0), 1)) {
         v2 = 0;
     } else {
         v3 = (void *)a1->f0x110_64;

@@ -19,7 +19,7 @@ void class_146685d60::vf20(struct s_14006a390_32 *a2, void *a3)
     struct s_144f80570_32 *v3;
 
     ((struct class_146687200 *)((struct class_146687200 *)this))->vf20(((struct s_140095710_34 *)(a2)), a3);
-    if (a2->f0x1b_8 != 1) {
+    if (__builtin_expect(!!(a2->f0x1b_8 != 1), 1)) {
         return;
     }
     v1 = this->f0x110_32;
@@ -46,7 +46,7 @@ void class_146687200::vf20(struct s_140095710_34 *a2, void *a3)
 {
     struct s_144f80600_32 *v1;
 
-    if (a2->f0x1f_8 == 1) {
+    if (__builtin_expect(!!(a2->f0x1f_8 == 1), 0)) {
         if (((uint32_t (*)(FD_ANYARGS))this->vt->vf6)(this)   == 7) {
             return;
         }
@@ -67,7 +67,7 @@ void class_146687200::sub_144f80660(void *a2)
     uint8_t local_19;
 
     v1 = ((struct s_1400095e0_32 *)(*(ptr_u *)(this->f0x8_64 + 16)));
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         this->f0x101_8 = this->f0x101_8 & 0xfb;
         return;
     }
@@ -80,14 +80,14 @@ void class_146687200::sub_144f80660(void *a2)
         this->f0x101_8 = this->f0x101_8 & 0xfb;
         return;
     }
-    if (((uint32_t)this->f0x6c_16 & 0x4080) != 0) {
+    if (__builtin_expect(!!(((uint32_t)this->f0x6c_16 & 0x4080) != 0), 0)) {
         this->f0x101_8 = this->f0x101_8 & 0xfb;
         return;
     }
     this->f0x98_32 = v2;
     local_19 = 0;
     if ((uint8_t)sub_1400f0e20(v1, a2, &local_19) == 0) {
-        if (local_19 != 0) {
+        if (__builtin_expect(!!(local_19 != 0), 0)) {
             sub_140ce9900(((struct s_14023cbc0_0 *)(this->f0x48_64)), ((struct s_14023dde0_0 *)(this)), 0, 1, 0, 1, 0);
         } else {
             v3 = this->f0x6c_32;

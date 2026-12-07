@@ -14,7 +14,7 @@ void sub_145a52d50(uint32_t a1)
     uint128_t xmm0;
     struct class_146527878 *v1;
 
-    if (a1 != 2) {
+    if (__builtin_expect(!!(a1 != 2), 0)) {
         if (a1 == 4) {
             sub_145a52dc0(xmm0);
             *(uint8_t *)(*(uint64_u *)&g_1492e3560 + 1416) = 1;

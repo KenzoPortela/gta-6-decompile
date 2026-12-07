@@ -22,7 +22,7 @@ int8_t sub_145a0ecd0(void *a1, uint64_t a2, struct s_141517f60_0 *a3, uint32_t a
     uint32_t v1;
 
     v1 = *(uint32_u *)a1;
-    if (v1 != (uint32_t)a2) {
+    if (__builtin_expect(!!(v1 != (uint32_t)a2), 0)) {
         sub_1422cd780(a1, (uint32_t)a2, a3, a4);
         a2 = (uint32_t)a2;
     }

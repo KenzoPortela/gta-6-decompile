@@ -7,14 +7,14 @@
 
 void sub_1452178c0(struct s_1452178c0_0 *a1, void *a2)
 {
-    int16_t v1;
+    uint16_t v1;
     uint64_t v2, v6;
     void *v3;
     uint32_t v4;
     uint128_t v5;
     int32_t v7;
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 1)) {
         return;
     }
     v1 = a1->f0xa2_16;
@@ -92,7 +92,7 @@ int32_t sub_1452179a0(struct s_1452179a0_0 *a1, uint64_t a2)
             }
         }
     }
-    if (a1->f0x80_32 <= (uint32_t)a2) {
+    if (__builtin_expect(!!(a1->f0x80_32 <= (uint32_t)a2), 0)) {
         return 0;
     }
     return *(uint32_u *)((void *)a1 + ((uint64_t)(uint32_t)a2 << 3));

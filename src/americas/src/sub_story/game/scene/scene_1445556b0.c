@@ -61,8 +61,8 @@ void sub_1445556e0(struct s_1445556e0_0 *a1)
                 *(uint64_u *)&g_14ab7ef38 = v11;
                 v12 = (uint32_t)v11 & 0x7fffffff;
                 v2->f0xa8_32 = v12 - (uint32_t)(((uint64_t)v12 * 0xbab65611) >> 40) * 351;
-                if ((uint8_t)sub_1453b65a0(v3, 29) == 0) {
-                    if (a1->f0x9_8 != 1) {
+                if (__builtin_expect(!!((uint8_t)sub_1453b65a0(v3, 29) == 0), 0)) {
+                    if (__builtin_expect(!!(a1->f0x9_8 != 1), 0)) {
                         v9 = 2 - (uint32_t)v8;
                     } else {
                         v9 = 4;

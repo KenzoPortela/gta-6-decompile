@@ -27,7 +27,7 @@ void sub_141324d80(uint64_t a1, struct s_14161b600_2 *a2, void *a3)
     uint128_t local_38;
 
     v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_148568a78));
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return;
     }
     if (v1->f0xc_32 == v1->f0x10_32) {

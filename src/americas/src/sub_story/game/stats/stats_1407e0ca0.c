@@ -27,7 +27,7 @@ uint64_t sub_1407e0ca0(uint32_t a1, uint8_t a2, uint32_t a3)
         }
         v5 = atomic_add32((uint64_t)&g_148568494, 0xffffffff);
         v6 = v5 - 1;
-        if (v6 < 0) {
+        if (__builtin_expect(!!(v6 < 0), 0)) {
             v7 = atomic_add32((uint64_t)&g_148568494, 1);
         }
         if ((a1 >> 28) & 1) {

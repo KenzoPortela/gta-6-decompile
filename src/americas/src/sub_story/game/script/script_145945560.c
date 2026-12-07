@@ -27,8 +27,8 @@ void sub_145945560(struct s_145945560_0 *a1, struct s_145945560_1 *a2, void *a3,
     if (v8 != NULL) {
         v9 = *(uint128_t *)a2;
         if (v8->f0x30_8 == 2 && (~(uint8_t)movemask32x4(v_fcmp_oeq32x4(v9, 0)) & 7) == 0) {
-            *(uint128_t *)a2 = *(uint128_t *)v7;
             *(uint32_u *)a3 = a2->f0x8_32;
+            *(uint128_t *)a2 = *(uint128_t *)v7;
             *(uint128_t *)((void *)a1 + 64) = *(uint128_t *)v5;
             *(uint128_t *)((void *)a1 + 48) = *(uint128_t *)v7;
             a1->f0x58_64 = (uint64_t)v8;
@@ -45,7 +45,7 @@ void sub_145945560(struct s_145945560_0 *a1, struct s_145945560_1 *a2, void *a3,
         return;
     }
     v10 = v7->f0x8_f32;
-    if (!(v10 > *(float_u *)a3)) {
+    if (__builtin_expect(!!(!(v10 > *(float_u *)a3)), 0)) {
         a4 = v6;
         *(uint8_t *)a4 = 1;
         return;

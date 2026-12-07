@@ -43,7 +43,7 @@ int8_t class_14631a150::vf17()
     v3 = v_fcmp_olt32x4(v_fmax_x86_32x4((uint128_t)v2 ^ u128(0x8000000080000000, 0x8000000080000000), (uint128_t)v2), u128(0x358637bd358637bd, 0x358637bd358637bd));
     v4 = movemask64x2(v_shuffle32x4(v3, v3, 0, 0, 5, 5));
     v5 = v4 >> 1;
-    if ((v4 & 1) == 0) {
+    if (__builtin_expect(!!((v4 & 1) == 0), 0)) {
         if (v5 != 0) {
             this->f0x1c_32 = v2;
         }

@@ -67,8 +67,8 @@ int32_t class_14654ceb0::vf8(void *a2)
         sub_144d9dab0(((struct s_140004b40_0 *)(&g_1498f84e0)));
         return v2;
     }
-    v3 = (struct s_143ddbca0_32 *)this->f0x40_64;
     v4 = (uint32_t)v1 << 5;
+    v3 = (struct s_143ddbca0_32 *)this->f0x40_64;
     do {
         v5 = (struct s_143ddbca0_32 *)v3->f0x0_64;
         if ((uint32_t)strcmp(((void *)((int8_t)v3->f0xf_8 < 0 ? (uint64_t)v3 : (v5 == NULL ? (uint64_t)&g_14678d1bb : (uint64_t)v5))), a2) == 0) {
@@ -95,7 +95,7 @@ int32_t class_14654ceb0::vf9(void *a2)
     uint64_t v3;
     bool v5;
 
-    if ((uint8_t)sub_144f136c0(a2) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_144f136c0(a2) == 0), 1)) {
         sub_140004b40(((struct s_140004b40_0 *)(&g_1498f84e0)));
         v1 = self->f0x48_16;
         if (v1 == 0) {

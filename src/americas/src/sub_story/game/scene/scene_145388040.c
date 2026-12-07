@@ -15,7 +15,7 @@ int8_t sub_145388040(struct s_145388040_0 *a1, struct s_145388040_1 *a2, uint64_
     v2 = 0;
     for (;;) {
         v3 = (void *)a2 + (v2 << 3);
-        if ((*(uint8_t *)(v3 + 6) & 4) == 0 && *(uint32_u *)v3 == a1->f0xc_32) {
+        if (__builtin_expect(!!((*(uint8_t *)(v3 + 6) & 4) == 0 && *(uint32_u *)v3 == a1->f0xc_32), 1)) {
             v4 = 0;
             break;
         }
@@ -25,100 +25,100 @@ int8_t sub_145388040(struct s_145388040_0 *a1, struct s_145388040_1 *a2, uint64_
             }
             v5 = a2->f0x6_8;
             v6 = v5;
-            if ((v5 & 4) == 0) {
+            if (__builtin_expect(!!((v5 & 4) == 0), 0)) {
                 v7 = a2->f0xe_8;
                 v6 = v7;
-                if ((v7 & 4) == 0) {
+                if (__builtin_expect(!!((v7 & 4) == 0), 0)) {
                     v8 = a2->f0x16_8;
                     v6 = v8;
-                    if ((v8 & 4) == 0) {
+                    if (__builtin_expect(!!((v8 & 4) == 0), 0)) {
                         v9 = a2->f0x1e_8;
                         v6 = v9;
-                        if ((v9 & 4) == 0) {
+                        if (__builtin_expect(!!((v9 & 4) == 0), 0)) {
                             v10 = a2->f0x26_8;
                             v6 = v10;
-                            if ((v10 & 4) == 0) {
+                            if (__builtin_expect(!!((v10 & 4) == 0), 0)) {
                                 v11 = a2->f0x2e_8;
                                 v6 = v11;
-                                if ((v11 & 4) == 0) {
+                                if (__builtin_expect(!!((v11 & 4) == 0), 0)) {
                                     v12 = a2->f0x36_8;
                                     v6 = v12;
-                                    if ((v12 & 4) == 0) {
+                                    if (__builtin_expect(!!((v12 & 4) == 0), 0)) {
                                         v13 = a2->f0x3e_8;
                                         v6 = v13;
-                                        if ((v13 & 4) == 0) {
+                                        if (__builtin_expect(!!((v13 & 4) == 0), 0)) {
                                             v14 = a2->f0x46_8;
                                             v6 = v14;
-                                            if ((v14 & 4) == 0) {
+                                            if (__builtin_expect(!!((v14 & 4) == 0), 0)) {
                                                 v15 = a2->f0x4e_8;
                                                 v6 = v15;
-                                                if ((v15 & 4) == 0) {
+                                                if (__builtin_expect(!!((v15 & 4) == 0), 0)) {
                                                     v16 = a2->f0x56_8;
                                                     v6 = v16;
-                                                    if ((v16 & 4) == 0) {
+                                                    if (__builtin_expect(!!((v16 & 4) == 0), 0)) {
                                                         v17 = a2->f0x5e_8;
                                                         v6 = v17;
-                                                        if ((v17 & 4) == 0) {
+                                                        if (__builtin_expect(!!((v17 & 4) == 0), 0)) {
                                                             v18 = a2->f0x66_8;
                                                             v6 = v18;
-                                                            if ((v18 & 4) == 0) {
+                                                            if (__builtin_expect(!!((v18 & 4) == 0), 0)) {
                                                                 v19 = a2->f0x6e_8;
                                                                 v6 = v19;
-                                                                if ((v19 & 4) == 0) {
+                                                                if (__builtin_expect(!!((v19 & 4) == 0), 0)) {
                                                                     v20 = a2->f0x76_8;
                                                                     v6 = v20;
-                                                                    if ((v20 & 4) == 0) {
+                                                                    if (__builtin_expect(!!((v20 & 4) == 0), 0)) {
                                                                         v21 = a2->f0x7e_8;
                                                                         v6 = v21;
-                                                                        if ((v21 & 4) == 0) {
+                                                                        if (__builtin_expect(!!((v21 & 4) == 0), 0)) {
                                                                             v22 = a2->f0x86_8;
                                                                             v6 = v22;
-                                                                            if ((v22 & 4) == 0) {
+                                                                            if (__builtin_expect(!!((v22 & 4) == 0), 0)) {
                                                                                 v23 = a2->f0x8e_8;
                                                                                 v6 = v23;
-                                                                                if ((v23 & 4) == 0) {
+                                                                                if (__builtin_expect(!!((v23 & 4) == 0), 0)) {
                                                                                     v24 = a2->f0x96_8;
                                                                                     v6 = v24;
-                                                                                    if ((v24 & 4) == 0) {
+                                                                                    if (__builtin_expect(!!((v24 & 4) == 0), 0)) {
                                                                                         v25 = a2->f0x9e_8;
                                                                                         v6 = v25;
-                                                                                        if ((v25 & 4) == 0) {
+                                                                                        if (__builtin_expect(!!((v25 & 4) == 0), 0)) {
                                                                                             v26 = a2->f0xa6_8;
                                                                                             v6 = v26;
-                                                                                            if ((v26 & 4) == 0) {
+                                                                                            if (__builtin_expect(!!((v26 & 4) == 0), 0)) {
                                                                                                 v27 = a2->f0xae_8;
                                                                                                 v6 = v27;
-                                                                                                if ((v27 & 4) == 0) {
+                                                                                                if (__builtin_expect(!!((v27 & 4) == 0), 0)) {
                                                                                                     v28 = a2->f0xb6_8;
                                                                                                     v6 = v28;
-                                                                                                    if ((v28 & 4) == 0) {
+                                                                                                    if (__builtin_expect(!!((v28 & 4) == 0), 0)) {
                                                                                                         v29 = a2->f0xbe_8;
                                                                                                         v6 = v29;
-                                                                                                        if ((v29 & 4) == 0) {
+                                                                                                        if (__builtin_expect(!!((v29 & 4) == 0), 0)) {
                                                                                                             v30 = a2->f0xc6_8;
                                                                                                             v6 = v30;
-                                                                                                            if ((v30 & 4) == 0) {
+                                                                                                            if (__builtin_expect(!!((v30 & 4) == 0), 0)) {
                                                                                                                 v31 = a2->f0xce_8;
                                                                                                                 v6 = v31;
-                                                                                                                if ((v31 & 4) == 0) {
+                                                                                                                if (__builtin_expect(!!((v31 & 4) == 0), 0)) {
                                                                                                                     v32 = a2->f0xd6_8;
                                                                                                                     v6 = v32;
-                                                                                                                    if ((v32 & 4) == 0) {
+                                                                                                                    if (__builtin_expect(!!((v32 & 4) == 0), 0)) {
                                                                                                                         v33 = a2->f0xde_8;
                                                                                                                         v6 = v33;
-                                                                                                                        if ((v33 & 4) == 0) {
+                                                                                                                        if (__builtin_expect(!!((v33 & 4) == 0), 0)) {
                                                                                                                             v34 = a2->f0xe6_8;
                                                                                                                             v6 = v34;
-                                                                                                                            if ((v34 & 4) == 0) {
+                                                                                                                            if (__builtin_expect(!!((v34 & 4) == 0), 0)) {
                                                                                                                                 v35 = a2->f0xee_8;
                                                                                                                                 v6 = v35;
-                                                                                                                                if ((v35 & 4) == 0) {
+                                                                                                                                if (__builtin_expect(!!((v35 & 4) == 0), 0)) {
                                                                                                                                     v36 = a2->f0xf6_8;
                                                                                                                                     v6 = v36;
-                                                                                                                                    if ((v36 & 4) == 0) {
+                                                                                                                                    if (__builtin_expect(!!((v36 & 4) == 0), 0)) {
                                                                                                                                         v37 = a2->f0xfe_8;
                                                                                                                                         v6 = v37;
-                                                                                                                                        if ((v37 & 4) == 0) {
+                                                                                                                                        if (__builtin_expect(!!((v37 & 4) == 0), 0)) {
                                                                                                                                             return 0;
                                                                                                                                         }
                                                                                                                                         a2 = (void *)a2 + 248;

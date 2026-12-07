@@ -33,7 +33,7 @@ void sub_145bfa640(void *a1, void *a2)
         v3 = *(uint32_u *)a2;
         v4 = 1920;
     }
-    if (v3 > 1080) {
+    if (__builtin_expect(!!(v3 > 1080), 0)) {
         *(uint32_u *)a1 = f32_to_i64_trunc((float)(int32_t)(v4 * 1080) / (float)(int64_t)(uint64_t)v3);
         *(uint32_u *)a2 = 1080;
         v4 = *(uint32_u *)a1;
@@ -42,7 +42,7 @@ void sub_145bfa640(void *a1, void *a2)
     v5 = *(uint32_u *)a2 & 0xfffffff0;
     *(uint32_u *)a2 = v5;
     v6 = *(uint32_u *)a1;
-    if (v6 > 1920) {
+    if (__builtin_expect(!!(v6 > 1920), 0)) {
         *(uint32_u *)a2 = f32_to_i64_trunc((float)(int64_t)(uint64_t)v5 * 1920.0f / (float)(int64_t)(uint64_t)v6);
         *(uint32_u *)a1 = 1920;
         v7 = *(uint32_u *)a2;
@@ -51,7 +51,7 @@ void sub_145bfa640(void *a1, void *a2)
         v7 = v5;
         v8 = v6;
     }
-    if (v7 > 1080) {
+    if (__builtin_expect(!!(v7 > 1080), 0)) {
         *(uint32_u *)a1 = f32_to_i64_trunc((float)(int32_t)(v8 * 1080) / (float)(int64_t)(uint64_t)v7);
         *(uint32_u *)a2 = 1080;
         v8 = *(uint32_u *)a1;

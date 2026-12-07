@@ -8,7 +8,7 @@ int8_t sub_1455acd90(struct s_1455acd90_0 *a1)
     void *v1, *v2;
 
     v1 = (void *)a1->f0x12330_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v2 = v1 + 28;
     } else {
         v2 = (void *)a1 + 0x1236c;

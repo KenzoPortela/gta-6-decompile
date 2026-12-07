@@ -13,7 +13,7 @@ int8_t class_146535040__vf1(uint64_t a1, struct s_145a0ddf0_1 *a2, struct s_145a
     int32_t v3;
 
     v1 = (struct s_145a0ddf0_32 *)sub_141248370(a2->f0x8_64 & 0xfffffffffffffff0);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v2 = (struct s_145a0ddf0_32 *)sub_145a0de80(v1->f0x70_64, v1->f0x78_64, 2);
         if (v2 != NULL) {
             v3 = (uint32_t)((uint64_t (*)(FD_ANYARGS))sub_145a0de60)(a3->f0x18_64, a2, 2);
@@ -33,8 +33,8 @@ uint64_t sub_145a0de60(struct s_145a0de60_0 *a1, void *a2)
 
 void *sub_145a0de80(struct s_145a0de80_0 *a1, struct s_145a0de80_1 *a2, uint32_t a3)
 {
-    if (a1 == NULL || a1->f0x68_32 != a3) {
-        if (a2 == NULL || a2->f0x68_32 != a3) {
+    if (__builtin_expect(!!(a1 == NULL || a1->f0x68_32 != a3), 0)) {
+        if (__builtin_expect(!!(a2 == NULL || a2->f0x68_32 != a3), 0)) {
             a1 = NULL;
         } else {
             a1 = (struct s_145a0de80_0 *)a2;

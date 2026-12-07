@@ -20,7 +20,7 @@ uint64_t class_1465e9d10::vf29(void *a2, void *a3)
 
     ((struct class_146681240 *)((struct class_146681240 *)local_b0))->ctor();
     v1 = (uint64_t)this->vt->vf20;
-    if (v1 != (uint64_t)sub_144e0a940) {
+    if (__builtin_expect(!!(v1 != (uint64_t)sub_144e0a940), 0)) {
         ((fn_t)v1)(this, local_98, local_b0);
     } else {
         sub_144e0a940(((struct class_1465e9810 *)(this)), ((struct s_140003c30_33 *)(local_98)), ((struct s_1401b3800_1 *)(local_b0)));
@@ -59,7 +59,7 @@ void sub_145109e40(void *a1, struct s_145109e40_1 *a2, struct s_145109e40_2 *a3)
     v1 = a3->f0x4_f32;
     v2 = f32_fma(v1, 0.5f, 0.5f);
     v3 = insert128(0x3f000000, as_u32(v2), 0, 32);
-    if (v1 > 1.0f || -1.0f > v1) {
+    if (__builtin_expect(!!(v1 > 1.0f || -1.0f > v1), 0)) {
         v2 = as_f32(-(int32_t)!(v1 < -1.0f) & (uint32_t)v_select32x4(insert128(0x3f800000, (uint32_t)-(int32_t)!(1.0f < v1), 0, 32), v3, u128(0x3f8000003f800000, 0x3f8000003f800000)));
     }
     v4 = a2->f0x8_f32;

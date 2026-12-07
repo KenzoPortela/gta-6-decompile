@@ -13,7 +13,7 @@ int32_t class_146301060::vf1(struct s_140003340_34 *a2)
     void *v2, *v5, *v10, *v13;
     uint128_t v7, v11;
 
-    if ((uint8_t)sub_141ab99e0(a2->f0x10_32) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_141ab99e0(a2->f0x10_32) == 0), 0)) {
         v1 = 0;
     } else {
         v2 = ((char *)((void *)this)) + 128;
@@ -41,7 +41,7 @@ int32_t class_146301060::vf1(struct s_140003340_34 *a2)
                     v15 = ctz32(v14);
                     if (*(uint32_u *)(((char *)(v13)) + v15 * 80) != v4) goto continue_141ab9978;
                     v16 = (v9 << 4) | v15;
-                    if (v16 == -1) {
+                    if (__builtin_expect(!!(v16 == -1), 1)) {
                         sub_144d9dab0(((struct s_140004b40_0 *)(v2)));
                         return v1;
                     }

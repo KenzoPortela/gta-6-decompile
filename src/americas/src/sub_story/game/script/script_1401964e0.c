@@ -11,14 +11,14 @@ int8_t sub_1401964e0(void *a1)
     uint8_t v5;
 
     v1 = *(uint32_u *)&g_149d171b0;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = (int64_t)v1 * 1008;
         v3 = 0;
         for (;;) {
             v4 = *(ptr_u *)(g_149ce8178 + v3);
             if (v4 != NULL && v4->f0x10_64 == (uint64_t)a1) break;
             v3 = v3 + 1008;
-            if (v2 == v3) {
+            if (__builtin_expect(!!(v2 == v3), 1)) {
                 return 0;
             }
         }

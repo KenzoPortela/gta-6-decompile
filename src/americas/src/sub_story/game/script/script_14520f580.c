@@ -6,10 +6,10 @@ int32_t sub_14520f580(int32_t a1)
 {
     uint32_t v1;
 
-    if (a1 == 255) {
+    if (__builtin_expect(!!(a1 == 255), 1)) {
         return 7;
     }
-    if (a1 > 7) {
+    if (__builtin_expect(!!(a1 > 7), 0)) {
         if (a1 <= 31) {
             if (a1 == 16) {
                 return 3;
@@ -19,7 +19,7 @@ int32_t sub_14520f580(int32_t a1)
             }
             return 2;
         }
-        if (a1 == 32) {
+        if (__builtin_expect(!!(a1 == 32), 0)) {
             return 4;
         }
         if (a1 != 64) {
@@ -30,7 +30,7 @@ int32_t sub_14520f580(int32_t a1)
         }
         v1 = 5;
     } else {
-        if (a1 == 4) {
+        if (__builtin_expect(!!(a1 == 4), 0)) {
             return 1;
         }
         if (a1 != 1) {

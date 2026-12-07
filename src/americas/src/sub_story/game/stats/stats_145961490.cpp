@@ -92,7 +92,7 @@ void sub_1459616b0(struct s_1459616b0_0 *a1, struct s_1459617f0_1 *a2)
     uint64_t v5, v6;
     struct s_1459616b0_32 *v8;
 
-    if (a1->f0x0_64 == (uint64_t)a2) {
+    if (__builtin_expect(!!(a1->f0x0_64 == (uint64_t)a2), 1)) {
         return;
     }
     v1 = ((char *)((void *)a1)) + 56;
@@ -160,7 +160,7 @@ void *sub_1459617f0(void *a1, struct s_1459617f0_1 *a2)
         }
         v1 = ((struct s_1459617f0_1 *)(*(ptr_u *)a1));
     }
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         *(ptr_u *)a1 = a2;
         return a1;
     }
@@ -223,12 +223,12 @@ void sub_145961960(struct s_145961960_0 *a1)
     }
     v1 = (struct s_145961960_32 *)a1->f0x18_64;
     v2 = atomic_add32((uint64_t)&a1->f0x10_32, 0xffffffff);
-    if (v2 == 1) {
+    if (__builtin_expect(!!(v2 == 1), 0)) {
         VCALL(a1, 0)(a1, 1);
     }
     if (v1 != NULL) {
         v3 = atomic_add32((uint64_t)&v1->f0x10_32, 0xffffffff);
-        if (v3 == 1) {
+        if (__builtin_expect(!!(v3 == 1), 0)) {
             VCALL(v1, 0)(v1, 1); return;
         }
     }
@@ -243,7 +243,7 @@ void sub_1459619b0(struct s_1459619b0_0 *a1)
 
     v1 = (void *)a1->f0x8_64;
     v2 = a1->f0x4_32;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         v3 = (uint64_t)v2 << 3;
         v4 = 0;
         do {

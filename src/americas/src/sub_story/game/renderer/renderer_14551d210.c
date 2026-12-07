@@ -9,8 +9,8 @@ int8_t sub_14551d210(uint64_t a1, uint8_t a2)
 
     v1 = (uint8_t)a1 | a2;
     v2 = (((uint8_t)a1 ^ 0xc) | (a2 ^ 6)) == 0;
-    if (v2 || (uint8_t)a1 == 13 || v1 == 0) {
-        if (v1 == 0 || v2) {
+    if (__builtin_expect(!!(v2 || (uint8_t)a1 == 13 || v1 == 0), 0)) {
+        if (__builtin_expect(!!(v1 == 0 || v2), 0)) {
             v3 = 0;
         } else {
             v3 = (a2 != 7) & ((uint8_t)a1 != 13);

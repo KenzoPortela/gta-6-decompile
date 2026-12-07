@@ -5,7 +5,7 @@
 
 void sub_143c28600(uint32_t a1, int32_t a2, uint128_t a3)
 {
-    if (0.0f > as_f32((uint32_t)a3) || as_f32((uint32_t)a3) > 1.0f) {
+    if (__builtin_expect(!!(0.0f > as_f32((uint32_t)a3) || as_f32((uint32_t)a3) > 1.0f), 1)) {
         return;
     }
     sub_144343870(a1, (uint32_t)a2, a3); return;

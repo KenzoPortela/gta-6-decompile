@@ -11,7 +11,7 @@ void sub_141483390(uint64_t a1, struct s_141483390_1 *a2, struct s_141483390_2 *
     struct s_141483390_32 *v1;
 
     v1 = (struct s_141483390_32 *)a6;
-    if (a2->f0xb8_8 != 0) {
+    if (__builtin_expect(!!(a2->f0xb8_8 != 0), 0)) {
         return;
     }
     sub_1414833b0(a3->f0x10_64, v1->f0x10_32, v1->f0x30_64); return;

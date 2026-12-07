@@ -8,12 +8,12 @@
 
 int32_t class_1465d15b0::vf27(int32_t a2, uint32_t a3)
 {
-    if (a2 >= 0) {
-        if (a2 == 0) {
+    if (__builtin_expect(!!(a2 >= 0), 1)) {
+        if (__builtin_expect(!!(a2 == 0), 1)) {
             if (a3 == 1) {
                 return sub_140983fd0(*(uint64_u *)this->f0x248_64);
             }
-            if (a3 == 0) {
+            if (__builtin_expect(!!(a3 == 0), 0)) {
                 sub_140983fe0(this);
                 return 0;
             }
@@ -23,7 +23,7 @@ int32_t class_1465d15b0::vf27(int32_t a2, uint32_t a3)
             this->sub_140984070();
             return 0;
         }
-        if (a2 != 1 || a3 == 1) {
+        if (__builtin_expect(!!(a2 != 1 || a3 == 1), 0)) {
             return 1;
         }
     }
@@ -64,7 +64,7 @@ void *class_1465d15b0::sub_140984020()
     v1 = (struct s_140984020_32 *)this->f0x248_64;
     v2 = (void *)v1->f0x8_64;
     v3 = (struct s_140984020_33 *)v1->f0x10_64;
-    if (v3 != NULL) {
+    if (__builtin_expect(!!(v3 != NULL), 0)) {
         v4 = atomic_add32((uint64_t)&v3->f0x8_32, 1);
         v5 = atomic_add32((uint64_t)&v3->f0x8_32, 0xffffffff);
         if (v5 == 1) {

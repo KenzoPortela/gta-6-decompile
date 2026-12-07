@@ -63,7 +63,7 @@ uint64_t class_1463934e0::vf4(struct s_140a49120_1 *a2)
         break;
     case 3:
         v2 = (void *)this->f0x20_64;
-        if (v2 != NULL) {
+        if (__builtin_expect(!!(v2 != NULL), 1)) {
             return VCALL(v2, 4)(v2, a2);
         }
         v3 = 0xd3a826ff;
@@ -110,7 +110,7 @@ int32_t sub_142e80100(struct s_142e80100_0 *a1)
     struct s_140668f90_0 *v5;
 
     v1 = a1->f0x34_32;
-    if (((uint8_t)v1 & 1) != 0) {
+    if (__builtin_expect(!!(((uint8_t)v1 & 1) != 0), 0)) {
         v2 = a1->f0x30_32;
     } else {
         v3 = (struct s_142e80100_32 *)a1->f0x8_64;

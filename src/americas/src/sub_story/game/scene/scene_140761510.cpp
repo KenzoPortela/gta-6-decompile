@@ -20,14 +20,14 @@ uint64_t class_1465e5b10::vf9(struct s_140761510_1 *a2, void *a3)
     uint128_t local_68;
 
     v1 = this->f0x40_32;
-    if (v1 == a2->f0x40_32) {
+    if (__builtin_expect(!!(v1 == a2->f0x40_32), 1)) {
         v2 = *(uint128_t *)a3;
         v3 = *(uint128_t *)(((char *)((void *)this)) + 32);
         v4 = *(uint128_t *)(((char *)((void *)a2)) + 32);
         v5 = (void *)this->f0x30_64;
         v6 = a2->f0x30_64;
         if (v5 != NULL) {
-            if (v6 == 0) {
+            if (__builtin_expect(!!(v6 == 0), 0)) {
                 v7 = v1;
                 v8 = v2;
                 v9 = 0;
@@ -49,9 +49,9 @@ uint64_t class_1465e5b10::vf9(struct s_140761510_1 *a2, void *a3)
             v9 = 0;
         }
         v10 = (uint8_t)movemask32x4(v_fcmp_ole32x4(v_fsub32x4(v3, v2), v4) & v_fcmp_ole32x4(v4, v_fadd32x4(v3, v2))) & 7;
-        if (v7 != 2) {
+        if (__builtin_expect(!!(v7 != 2), 0)) {
             if (v7 != 1) {
-                if (v7 == 0) {
+                if (__builtin_expect(!!(v7 == 0), 0)) {
                     v11 = 1;
                     return (v6 & 0xffffffffffffff00) | ((v10 == 7) & v9 & v11);
                 }
@@ -94,7 +94,7 @@ void *sub_140761720(void *a1, void *a2, void *a3)
     uint128_t local_38;
 
     v1 = VCALL(a2, 1)(a2);
-    if ((uint32_t)v1 != ((uint32_t (*)(FD_ANYARGS))VCALL(a1, 1))(a1)) {
+    if (__builtin_expect(!!((uint32_t)v1 != ((uint32_t (*)(FD_ANYARGS))VCALL(a1, 1))(a1)), 0)) {
         v2 = NULL;
     } else {
         local_38 = *(uint128_t *)a3;

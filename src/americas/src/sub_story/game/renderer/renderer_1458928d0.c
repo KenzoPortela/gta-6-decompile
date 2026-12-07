@@ -17,7 +17,7 @@ void sub_1458928d0(struct s_1458928d0_0 *a1, struct s_1458928d0_1 *a2)
     int32_t v8, v9, v10, v11, v12, v13, v14, v15, v16;
     uint128_t local_28;
 
-    if (a2->f0xac_8 != 0) {
+    if (__builtin_expect(!!(a2->f0xac_8 != 0), 0)) {
         v1 = 1;
     } else if (a2->f0xad_8 != 0) {
         v1 = 0;
@@ -31,11 +31,11 @@ void sub_1458928d0(struct s_1458928d0_0 *a1, struct s_1458928d0_1 *a2)
     } else {
         v3 = a1->f0x8_32;
     }
-    a1->f0x8_32 = v3;
     v4 = a1->f0xc_32 | a2->f0x4_32;
+    a1->f0x8_32 = v3;
     a1->f0xc_32 = v4;
-    a1->f0xc_32 = ~a2->f0x8_32 & v4;
     v5 = a2->f0xb0_64;
+    a1->f0xc_32 = ~a2->f0x8_32 & v4;
     a1->f0x94_64 = v_select32x4(v_fcmp_une32x4(v5, u128(0xbf800000bf800000, 0xbf800000bf800000)), v5, (uint128_t)a1->f0x94_64);
     v6 = a2->f0xc0_16;
     if (v6 != 0) {
@@ -47,13 +47,13 @@ void sub_1458928d0(struct s_1458928d0_0 *a1, struct s_1458928d0_1 *a2)
     v8 = a1->f0xa8_32;
     v9 = a2->f0xc4_32;
     v10 = a2->f0xc8_32;
-    a1->f0xa8_32 = v8 > v10 ? v10 : (v8 > v9 ? v8 : v9);
     v11 = a1->f0xac_32;
+    a1->f0xa8_32 = v8 > v10 ? v10 : (v8 > v9 ? v8 : v9);
     v12 = a2->f0xcc_32;
     v13 = a2->f0xd0_32;
-    a1->f0xac_32 = v11 > v13 ? v13 : (v11 > v12 ? v11 : v12);
     v14 = a1->f0xb0_32;
     v15 = a2->f0xd4_32;
+    a1->f0xac_32 = v11 > v13 ? v13 : (v11 > v12 ? v11 : v12);
     v16 = a2->f0xd8_32;
     a1->f0xb0_32 = v14 > v16 ? v16 : (v14 > v15 ? v14 : v15);
     ((void (*)(FD_ANYARGS))sub_145892ae0)((void *)a1 + 48, (void *)a2 + 56, (uint8_t)v16);
@@ -133,8 +133,8 @@ void sub_145892b30(struct s_145892b30_0 *a1, struct s_145892b30_1 *a2)
     a1->f0x0_32 = ~a2->f0x4_32 & v1;
     v3 = a1->f0xc_32 | a2->f0x14_32;
     a1->f0xc_32 = v3;
-    a1->f0xc_32 = ~a2->f0x18_32 & v3;
     v4 = v2 | a2->f0xc_32;
+    a1->f0xc_32 = ~a2->f0x18_32 & v3;
     a1->f0x8_32 = v4;
     a1->f0x8_32 = ~a2->f0x10_32 & v4;
     v5 = a2->f0x1c_64;
@@ -166,8 +166,8 @@ void sub_145892bb0(struct s_145892bb0_0 *a1, struct s_145892bb0_1 *a2)
     v1 = a1->f0x0_32 | a2->f0x0_32;
     v2 = a1->f0x4_32;
     a1->f0x0_32 = v1;
-    a1->f0x0_32 = ~a2->f0x4_32 & v1;
     v3 = v2 | a2->f0x8_32;
+    a1->f0x0_32 = ~a2->f0x4_32 & v1;
     a1->f0x4_32 = v3;
     a1->f0x4_32 = ~a2->f0xc_32 & v3;
     v4 = a2->f0x10_f32;

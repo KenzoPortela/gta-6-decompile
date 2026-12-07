@@ -25,12 +25,12 @@ int8_t class_1466774f0::vf2(struct s_140004550_0 *a2)
     v1 = this->f0xe4_f32;
     v2 = f32_fma(v1, a2->f0xc_f32, this->f0xe0_f32);
     v3 = (uint32_t)sub_144f39840(v1, this->f0xec_8, v2, this->f0xf0_32, this->f0xf4_32);
-    if (v3 > -1) {
+    if (__builtin_expect(!!(v3 > -1), 0)) {
         sub_1401d7270(((struct class_14668b7a0 *)(this)), (uint32_t)v3, a2);
     } else {
         v4 = this->f0x18_32;
         v5 = (uint64_t)(uint32_t)v4 & 0x7fffffff;
-        if (v5 == 0) {
+        if (__builtin_expect(!!(v5 == 0), 0)) {
             v6 = NULL;
         } else if (v4 < 0) {
             v6 = (struct s_144f396e0_32 *)(v5 + *(uint64_u *)&g_149fe64f0);
@@ -48,7 +48,7 @@ int8_t class_1466774f0::vf2(struct s_140004550_0 *a2)
         }
         v10 = v9->f0x8_16;
         v11 = 0.001f >= as_f32((uint32_t)((uint128_t)as_u32(v2) & u128(0x7fffffff7fffffff, 0x7fffffff7fffffff)));
-        if (v11) {
+        if (__builtin_expect(!!(v11), 0)) {
             v12 = (uint32_t)v10 | 0x20;
             v9->f0x8_16 = v12;
             v13 = v12;

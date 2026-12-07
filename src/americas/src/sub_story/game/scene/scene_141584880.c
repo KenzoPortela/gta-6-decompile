@@ -13,7 +13,7 @@ struct s_141584880_16 *sub_141584880(struct s_141584880_0 *a1)
     void *v3;
 
     v1 = a1->f0x9c_32;
-    if (*(uint16_u *)(*(uint64_u *)&g_14abbdff0 + ((uint64_t)((v1 & 0x1ffff) * *(uint32_u *)&g_14abbdfe4 + 47) << 1)) != 0xffff) {
+    if (__builtin_expect(!!(*(uint16_u *)(*(uint64_u *)&g_14abbdff0 + ((uint64_t)((v1 & 0x1ffff) * *(uint32_u *)&g_14abbdfe4 + 47) << 1)) != 0xffff), 0)) {
         v2 = *(ptr_u *)&g_14abbe000;
         if (v2->f0x2f0_64 != 0) {
             return v2;

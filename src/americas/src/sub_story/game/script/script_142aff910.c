@@ -36,7 +36,7 @@ int32_t sub_142aff910(uint32_t a1, uint32_t a2, uint8_t a3)
             v15 = v3 + (uint64_t)v14 * 272;
             v16 = *(uint128_t *)v15;
             v17 = movemask8x16(v_eq8x16(v16, v_shuffle8x16(v12, v12, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
-            if (v17 != 0) {
+            if (__builtin_expect(!!(v17 != 0), 0)) {
                 v18 = v15 + 16;
                 v19 = (uint16_t)v17;
                 for (;;) {

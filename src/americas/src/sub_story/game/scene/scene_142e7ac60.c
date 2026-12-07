@@ -47,7 +47,7 @@ int8_t sub_142e7acd0(struct s_142e7acd0_0 *a1)
     v2 = (struct s_142e7acd0_32 *)a1->f0x48_64;
     if (((v2 == NULL) | ((a1->f0x154_8 & 1) == 0)) == 0) {
         v3 = (struct s_142e7acd0_33 *)v2->f0x20_64;
-        if (v3 != NULL && (v3->f0x52_8 & 1) != 0) {
+        if (__builtin_expect(!!(v3 != NULL && (v3->f0x52_8 & 1) != 0), 0)) {
             v1 = 0;
         }
     }
@@ -119,7 +119,7 @@ void sub_142e7adc0(uint64_t a1, struct s_142e7adc0_1 *a2)
         v5 = atomic_add32((uint64_t)&v2->f0x3c_32, 1);
         v4 = *(ptr_u *)v3;
     }
-    if (v4 != NULL) {
+    if (__builtin_expect(!!(v4 != NULL), 0)) {
         sub_14017dc60(v4, 1);
     }
     *(ptr_u *)v3 = v2;

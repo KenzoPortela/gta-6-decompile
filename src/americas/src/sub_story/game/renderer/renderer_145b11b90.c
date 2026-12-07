@@ -18,12 +18,12 @@ void sub_145b11b90(struct s_145b11b90_0 *a1)
     struct s_145b11c30_0 *v2;
 
     v1 = a1->f0x9c_32;
-    if ((uint8_t)sub_140610110(v1) == 2) {
+    if (__builtin_expect(!!((uint8_t)sub_140610110(v1) == 2), 0)) {
         sub_141225c20(v1); return;
     }
     sub_145b11bf0(*(uint64_u *)&g_14ab56e30, a1);
     v2 = (struct s_145b11c30_0 *)sub_144f1bf10(a1->f0x9c_32);
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 0)) {
         return;
     }
     sub_145b11c30(v2); return;
@@ -46,7 +46,7 @@ void sub_145b11c30(struct s_145b11c30_0 *a1)
     v2 = (void *)a1->f0x30_64;
     v3 = (uint64_t)v1 * 192;
     v4 = v2 + v3;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v5 = ((uint64_t)v1 << 6) + ((uint64_t)v1 << 7);
         v6 = v5 - 192;
         v7 = 0;
@@ -98,7 +98,7 @@ void sub_145b11d40(struct s_145b11d40_0 *a1, void *a2, void *a3)
     void *v4, *v8;
     v256_t v5, v6, v7, v9, v10;
 
-    if (a2 == a3) {
+    if (__builtin_expect(!!(a2 == a3), 1)) {
         return;
     }
     v1 = a1->f0x4_32;

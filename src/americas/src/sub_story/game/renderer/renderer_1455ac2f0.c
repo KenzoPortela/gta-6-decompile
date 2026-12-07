@@ -11,7 +11,7 @@ uint64_t sub_1455ac2f0(struct s_1455ac2f0_0 *a1)
 
     v1 = a1->f0xc_32;
     v2 = a1->f0x8_32;
-    if (v1 + 4 > v2) {
+    if (__builtin_expect(!!(v1 + 4 > v2), 0)) {
         v1 = 0;
     }
     v3 = a1->f0x10_32;

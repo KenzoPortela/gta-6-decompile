@@ -11,7 +11,7 @@ int8_t class_1463ac800::vf4(struct s_140151410_33 *a2)
     void *v1, *v5, *v8, *v13;
     struct s_142f094e0_32 *v2;
     struct s_142f094e0_33 *v3;
-    uint32_t v4, v7, v9, v15, v18;
+    int32_t v4, v7, v9, v15, v18;
     struct s_142f094e0_34 *v6;
     uint8_t v10;
     uint64_t v11, v14, v16, v17;

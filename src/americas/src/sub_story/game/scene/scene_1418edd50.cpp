@@ -80,7 +80,7 @@ __regs_t sub_1418edd90(struct s_1418edd90_0 *a1, struct s_1418edd90_1 *a2, struc
     L_b3:
         ((void (*)(FD_ANYARGS))sub_1418edf50)(((char *)((void *)a1)) + 664, v1, v4,   &rax);
     }
-    if (a1->f0x2a0_16 != 0) {
+    if (__builtin_expect(!!(a1->f0x2a0_16 != 0), 0)) {
         return __regs(  rax,   xmm0);
     }
     ((struct class_1465adee0 *)((struct class_1465adee0 *)a1))->vf5(a2->f0x4_32, a2->f0x15_8, (uint64_t)(&xmm0), (uint64_t)(&rax));
@@ -96,9 +96,9 @@ __regs_t sub_1418edd90(struct s_1418edd90_0 *a1, struct s_1418edd90_1 *a2, struc
             v16 = a2->f0x8_32;
             *(uint8_t *)local_48 = 0;
         } else {
-            v17 = a2->f0xc_32;
             v18 = a2->f0x10_32;
-            if ((v17 | v18) != 0) {
+            v17 = a2->f0xc_32;
+            if (__builtin_expect(!!((v17 | v18) != 0), 0)) {
                 v19 = (struct s_14420f2b0_0 *)sub_145073c10();
                 ((void (*)(FD_ANYARGS))sub_14420f2b0)(v19, v17, v18, v12, a2->f0x0_32, a2->f0x8_32, 1, a2->f0x17_8,   &xmm0,   &rax);
                 return __regs(  rax,   xmm0);
@@ -131,12 +131,12 @@ void sub_1418edf50(struct s_1418edf50_0 *a1, void *a2, void *a3)
     uint64_t v2;
     void *v3, *v4, *v5;
 
-    if (a2 == a3) {
+    if (__builtin_expect(!!(a2 == a3), 1)) {
         return;
     }
     v1 = a1->f0x8_16;
     v2 = (v1 << 2) + a1->f0x0_64;
-    if (v2 != (uint64_t)a3) {
+    if (__builtin_expect(!!(v2 != (uint64_t)a3), 0)) {
         v3 = a3;
         v4 = a2;
         for (;;) {

@@ -49,15 +49,15 @@ int32_t sub_144fd22d0(uint8_t a1)
             v3 = v1->f0x6c_32;
             if (v3 != v2) {
                 v4 = (struct s_144fd22d0_33 *)v1->f0x60_64;
-                v5 = v4->f0x10_32;
                 v6 = (void *)v4->f0x0_64;
+                v5 = v4->f0x10_32;
                 v7 = v2;
                 do {
                     v8 = *(uint64_u *)(v6 + ((uint64_t)v7 << 4));
                     v9 = v8 >> 61;
                     if (((uint8_t)v8 & 7) > (uint8_t)v9) {
                         v10 = (void *)(v8 & 0x1ffffffffffffff8);
-                        if (v8 > 0x1fffffffffffffff) {
+                        if (__builtin_expect(!!(v8 > 0x1fffffffffffffff), 0)) {
                             if (((uint32_t)*(uint8_t *)(g_149c3e1d7 + (uint64_t)(*(uint32_u *)v10 & 0xfff) * 56) & 7) >= v9) goto L_b7;
                         }
                         if ((uint8_t)sub_144fd26e0(v10, v8) == 0) {
@@ -89,7 +89,7 @@ break_b18:
     sub_140121f20();
     v13 = *(ptr_u *)&g_149c3d828;
     while (v13 != NULL) {
-        if (local_49 != 0) {
+        if (__builtin_expect(!!(local_49 != 0), 0)) {
             if (v13->f0x88_32 == 0) {
                 v14 = v13;
                 goto continue_b40;
@@ -116,7 +116,7 @@ break_b18:
             do {
                 v23 = v21 + ((uint64_t)v22 << 4);
                 v24 = *(uint64_u *)(v23 + 8);
-                if (v24 != 0) {
+                if (__builtin_expect(!!(v24 != 0), 0)) {
                     v25 = *(uint64_u *)v23;
                     v26 = (uint8_t)v25 & 7;
                     v27 = *(uint32_u *)(v25 & 0x1ffffffffffffff8);
@@ -124,7 +124,7 @@ break_b18:
                         v28 = (uint32_t)*(uint8_t *)(g_149c3e1d7 + (uint64_t)(v27 & 0xfff) * 56) & 7;
                         v15 = v15 + ((v28 >= (uint32_t)(v25 >> 61)) | (v28 >= v26));
                     }
-                    if ((uint8_t)sub_144fd2620(v27, v25, v24) == 0) {
+                    if (__builtin_expect(!!((uint8_t)sub_144fd2620(v27, v25, v24) == 0), 1)) {
                         rbx = v20;
                         goto break_b41;
                     }
@@ -191,7 +191,7 @@ int8_t sub_144fd2620(uint32_t a1, uint64_t a2, uint64_t a3)
     uint64_t rax;
     uint8_t v1;
     uint64_t v2, v5, v6;
-    uint32_t v3, v4;
+    int32_t v3, v4;
     int32_t v7;
 
     v1 = (uint8_t)a2 & 7;
@@ -202,8 +202,8 @@ int8_t sub_144fd2620(uint32_t a1, uint64_t a2, uint64_t a3)
     rax = v2 + (uint64_t)g_149c3e1d0;
     v3 = *(uint32_u *)(g_149c3e1d4 + v2);
     v4 = (v3 >> 24) & 7;
-    if (v4 < v1) {
-        if (v4 < (uint32_t)(a2 >> 61)) {
+    if (__builtin_expect(!!(v4 < v1), 0)) {
+        if (__builtin_expect(!!(v4 < (uint32_t)(a2 >> 61)), 1)) {
             return 1;
         }
         v5 = rax + ((uint64_t)((v3 & 7) - v1 + 1 - (*(uint32_u *)rax < 0x10000000)) << 1);
@@ -223,23 +223,23 @@ int8_t sub_144fd26e0(struct s_144fd26e0_0 *a1, uint64_t a2)
 {
     uint64_t v1, v3, v4, v5, v7, v9, v11, v12, v16;
     uint8_t v2;
-    uint32_t v6, v8, v10, v13, v14, v18;
+    int32_t v6, v8, v10, v13, v14, v18;
     struct s_144fd26e0_33 *v15;
     uint16_t v17;
     int32_t v19;
 
     v1 = a2 >> 61;
     v2 = (uint8_t)a2 & 7;
-    if (((uint8_t)v1 | v2) == 0) {
+    if (__builtin_expect(!!(((uint8_t)v1 | v2) == 0), 0)) {
         v3 = ((uint64_t)(uint32_t)a2 & 0xffffffffffffff00) | v2;
         return 1;
     }
     v4 = (uint64_t)(a1->f0x0_32 & 0xfff) * 56;
     v5 = v4 + (uint64_t)g_149c3e1d0;
     v6 = *(uint32_u *)(g_149c3e1d4 + v4);
-    if (((v6 >> 24) & 7) < v2) {
+    if (__builtin_expect(!!(((v6 >> 24) & 7) < v2), 0)) {
         v7 = v4 + (uint64_t)g_149c3e1f8;
-        if (*(uint16_u *)v7 == 0) {
+        if (__builtin_expect(!!(*(uint16_u *)v7 == 0), 1)) {
             v3 = v6;
             return 1;
         }
@@ -280,7 +280,7 @@ int8_t sub_144fd26e0(struct s_144fd26e0_0 *a1, uint64_t a2)
 
 int32_t sub_144fd2840(uint32_t a1)
 {
-    if (a1 > 0x18000) {
+    if (__builtin_expect(!!(a1 > 0x18000), 0)) {
         return (a1 + 0xffff) & 0xffff0000;
     }
     return (uint32_t)*(uint8_t *)(g_1465f6d20 + ((a1 + 4095) >> 12)) << 12;

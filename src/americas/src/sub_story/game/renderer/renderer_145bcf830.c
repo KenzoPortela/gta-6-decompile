@@ -19,7 +19,7 @@ void sub_145bcf830(uint32_t a1)
 {
     struct s_145bcf8a0_0 *v1;
 
-    if (a1 == 32) {
+    if (__builtin_expect(!!(a1 == 32), 1)) {
         sub_141dcda90(); return;
     }
     if (a1 == 2) {

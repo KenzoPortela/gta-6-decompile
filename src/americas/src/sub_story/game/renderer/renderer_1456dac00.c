@@ -11,7 +11,7 @@
 void sub_1456dac00(struct s_1456dac00_0 *a1, struct s_1456dac00_1 *a2, void *a3)
 {
     void *v1, *v2;
-    uint64_t v3, v4, v9, v15;
+    int64_t v3, v4, v9, v15;
     struct s_1456dac00_32 *v5;
     v256_t v6;
     uint32_t v7, v8, v11, v12;
@@ -22,11 +22,11 @@ void sub_1456dac00(struct s_1456dac00_0 *a1, struct s_1456dac00_1 *a2, void *a3)
     uint128_t local_38;
 
     sub_14081b150(a2);
-    v1 = (void *)a1 + 1696;
     v2 = (void *)a2 + 80;
+    v1 = (void *)a1 + 1696;
     if (v1 != v2) {
         v3 = a2->f0xb0_64;
-        if (v3 != 0) {
+        if (__builtin_expect(!!(v3 != 0), 0)) {
             ((fn_t)v3)(v2, v1);
         }
         v4 = a1->f0x6f8_64;
@@ -59,8 +59,8 @@ void sub_1456dac00(struct s_1456dac00_0 *a1, struct s_1456dac00_1 *a2, void *a3)
             goto L_b8;
         }
     }
-    a2->f0xd0_64 = 0;
     a2->f0xd8_64 = (uint64_t)a3;
+    a2->f0xd0_64 = 0;
     v14 = NULL;
 L_b8:
     sub_14081aff0((void *)a1 + 320, &local_38, v14, a1->f0x7cc_32, a1->f0x7d0_32, 0);

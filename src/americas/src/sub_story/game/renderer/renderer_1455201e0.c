@@ -8,7 +8,7 @@ int8_t sub_1455201e0(uint32_t a1, void *a2, uint32_t a3)
     uint8_t v4;
     bool v5;
 
-    if (a1 != 0) {
+    if (__builtin_expect(!!(a1 != 0), 0)) {
         v1 = a1;
         v2 = v1 * 72 - 72;
         v3 = 0;

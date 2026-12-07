@@ -70,7 +70,7 @@ void sub_1416a81f0(struct s_1416a81f0_0 *a1, struct s_1416a81f0_1 *a2)
     }
     *(uint128_t *)(((char *)((void *)a1)) + 368) = local_38;
     v2 = a1->f0x138_16;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         v3 = 0;
         for (;;) {
             sub_1416a81f0(((struct s_14109c690_32 *)(*(uint64_u *)(a1->f0x130_64 + (v3 << 3)))), a2);

@@ -10,7 +10,7 @@ uint64_t sub_1455c0fb0(void *a1, uint8_t a2)
     uint64_t v2;
 
     v1 = *(ptr_u *)(a1 + ((uint32_t)a2 << 5) + 8);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         v2 = 0;
     } else {
         v2 = (v1->f0x18_64 - *(uint64_u *)&g_14a943aa8) >> 5;

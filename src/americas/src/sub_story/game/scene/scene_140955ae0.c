@@ -23,7 +23,7 @@ int32_t sub_140955ae0(struct s_140955ae0_0 *a1, void *a2)
         if ((int32_t)v4->f0x54_32 < 0) goto continue_b4;
         *(v256_u *)local_58 = *(v256_u *)a2;
         v5 = ((uint32_t (*)(FD_ANYARGS))VCALL(v4, 8))(v4, local_58);
-        if (v5 > -1) {
+        if (__builtin_expect(!!(v5 > -1), 0)) {
             v6 = v5;
             break;
         }

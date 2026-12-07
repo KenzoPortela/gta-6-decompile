@@ -5,14 +5,14 @@
 
 void sub_1452b3020(struct s_1452b3020_0 *a1, uint32_t a2)
 {
-    int32_t v1;
+    uint32_t v1;
     uint64_t v2, v3;
 
     v1 = a1->f0x36c_32;
-    if (v1 == 10) {
+    if (__builtin_expect(!!(v1 == 10), 0)) {
         return;
     }
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 1)) {
         v2 = (int64_t)v1 << 2;
         v3 = 0;
         do {

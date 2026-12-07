@@ -10,7 +10,7 @@ int8_t sub_143d13720(struct s_143d13720_0 *a1, void *a2)
     uint64_t v2, v3, v4;
 
     v1 = a1->f0x34_32;
-    if (v1 != a1->f0x30_32) {
+    if (__builtin_expect(!!(v1 != a1->f0x30_32), 1)) {
         if (v1 == 0) {
             return 1;
         }

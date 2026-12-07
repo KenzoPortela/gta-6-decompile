@@ -9,7 +9,7 @@
 void sub_143d3bfc0(struct s_143d3bfc0_0 *a1, struct s_143d3bfc0_1 *a2, void *a3, void *a4)
 {
     struct s_143d3bfc0_32 *v1;
-    uint16_t v2, v11;
+    int16_t v2, v11;
     int32_t v3;
     uint32_t v4, v31, v33, v36, v37;
     int64_t v5;
@@ -88,8 +88,8 @@ void sub_143d3bfc0(struct s_143d3bfc0_0 *a1, struct s_143d3bfc0_1 *a2, void *a3,
         v23 = *(v256_u *)((void *)v1 + 8);
         *(v256_u *)(v22 + 20) = *(v256_u *)((void *)v1 + 20);
         *(v256_u *)(v22 + 8) = v23;
-        v24 = (void *)a1->f0x1f8_64;
         v25 = a1->f0x200_16;
+        v24 = (void *)a1->f0x1f8_64;
         if ((uint64_t)v3 != v25) {
             v26 = (void *)(v10 + 60);
             v27 = v25 * 52 + (uint64_t)v24;
@@ -123,7 +123,7 @@ void sub_143d3bfc0(struct s_143d3bfc0_0 *a1, struct s_143d3bfc0_1 *a2, void *a3,
         v36 = (v33 > 1 ? v33 >> 1 : 1) + v33;
         v35 = (void *)sub_144d9c140(8, (uint64_t)v36 << 3);
         v37 = a2->f0x4_32;
-        if (v37 != 0) {
+        if (__builtin_expect(!!(v37 != 0), 0)) {
             v38 = (void *)a2->f0x8_64;
             if (v37 != 1) {
                 memcpy(v35, v38, (uint64_t)v37 << 3);

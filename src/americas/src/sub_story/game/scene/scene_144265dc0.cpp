@@ -112,30 +112,30 @@ int32_t sub_144265fa0(struct class_146647950 *a1, void *a2, void *a3)
     uint32_t v2;
 
     v1 = a1->f0x20_32;
-    if (v1 > 11) {
-        if (v1 == 12) {
-            return sub_1442661b0(a3);
-        }
-        if (v1 == 15) {
-            return sub_1442663a0(a3);
-        }
-        if (v1 != 21) {
-            v2 = 0;
-        } else {
-            *(uint32_u *)a3 = 0;
-            v2 = 1;
-        }
-    } else {
+    if (__builtin_expect(!!(!(v1 > 11)), 0)) {
         if (v1 == 0) {
             return sub_144266000(a2, a3);
         }
         if (v1 == 2) {
             return sub_144266170(a3);
         }
-        if (v1 == 3) {
+        if (__builtin_expect(!!(v1 != 21), 0)) {
             return sub_1442660f0(a3);
         }
         v2 = 0;
+    } else {
+        if (v1 == 12) {
+            return sub_1442661b0(a3);
+        }
+        if (__builtin_expect(!!(v1 == 15), 0)) {
+            return sub_1442663a0(a3);
+        }
+        if (__builtin_expect(!!(v1 != 21), 0)) {
+            v2 = 0;
+        } else {
+            *(uint32_u *)a3 = 0;
+            v2 = 1;
+        }
     }
     return v2;
 }
@@ -363,8 +363,8 @@ void class_1465bf680::deleting_dtor()
     this->vt = ((struct class_1465bf680_vtbl *)((void *)&g_1465bf680));
     sub_141484dd0(((struct s_140007f80_0 *)(this)));
     v1 = this->f0x20_32;
-    v2 = (void *)this->f0x28_64;
     v3 = v1 << 4;
+    v2 = (void *)this->f0x28_64;
     if (v3 == 0) {
         v4 = 0;
     } else {

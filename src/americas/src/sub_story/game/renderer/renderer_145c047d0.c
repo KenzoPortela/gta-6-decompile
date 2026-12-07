@@ -31,7 +31,7 @@ void sub_145c047d0(uint32_t a1)
     struct s_145c04870_0 *v2;
     struct s_145c047d0_32 *v3;
 
-    if (a1 != 32) {
+    if (__builtin_expect(!!(a1 != 32), 0)) {
         if (a1 == 2) {
             v1 = (struct s_145c053b0_0 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(3968, 16);
             if (v1 != NULL) {
@@ -297,7 +297,7 @@ void sub_145c04870(struct s_145c04870_0 *a1, uint8_t a2)
             }
         }
     }
-    if (!v2) {
+    if (__builtin_expect(!!(!v2), 0)) {
         v50 = a1->f0xf44_32;
         if (v50 != 0) {
             v51 = (struct s_142958070_0 *)a1->f0xf48_64;
@@ -340,7 +340,7 @@ void sub_145c04d90(struct s_145c04d90_0 *a1)
     uint32_t v1;
 
     v1 = a1->f0x430_32;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         sub_140ade020(v1, 0);
         a1->f0x430_32 = 0;
     }
@@ -351,7 +351,7 @@ void sub_145c04dc0(struct s_145c04dc0_0 *a1)
 {
     void *v1;
 
-    if (a1->f0xcec_32 != 0) {
+    if (__builtin_expect(!!(a1->f0xcec_32 != 0), 0)) {
         sub_144ec8b40();
         v1 = (void *)sub_1401268f0();
         sub_14225d290(v1, 4, a1->f0xcec_32);
@@ -367,7 +367,7 @@ void sub_145c04e10(struct s_145c04e10_0 *a1)
     uint64_t v3, v4;
 
     v1 = a1->f0x6bc_32;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = (void *)a1->f0x6c0_64;
         v3 = (uint64_t)v1 << 2;
         v4 = 0;
@@ -422,7 +422,7 @@ void sub_145c04e80(struct s_145c04e80_0 *a1)
                 ((void (*)(FD_ANYARGS))sub_144d9c130)(v11, 40);
             }
             *(uint64_u *)v10 = 0;
-            if (v4 != v3) {
+            if (__builtin_expect(!!(v4 != v3), 0)) {
                 v12 = v4 + 1;
                 for (;;) {
                     v13 = v12 == v3;
@@ -531,7 +531,7 @@ uint64_t sub_145c050c0(struct s_145c050c0_0 *a1)
     uint64_t v3, v5, v7, v9, v11, v13, v15, v17, v19, v21, v23, v25, v27, v29, v31, v33, v35, v37;
 
     v1 = a1->f0x0_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         v2 = (void *)(uint64_t)v1;
         a1->f0x4_32 = 0;
         return (uint64_t)v2;

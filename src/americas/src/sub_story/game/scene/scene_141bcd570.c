@@ -14,7 +14,7 @@ int32_t sub_141bcd570(void)
     v2 = 0;
     for (; v1 != NULL; v1 = v1->f0x8_64) {
         v3 = (struct s_141bcd570_33 *)v1->f0x0_64;
-        if (v3 != NULL) {
+        if (__builtin_expect(!!(v3 != NULL), 0)) {
             v4 = v3->f0x14_32;
             v2 = v4 > v2 ? v4 : v2;
         }

@@ -30,10 +30,10 @@ void sub_145770d50(void *a1)
             if ((uint64_t)v3 >= v10) {
                 v6 = 0;
             }
-            if ((uint32_t)(((v11 << 4) + (uint64_t)a1 - v10) >> 4) < (uint32_t)(((v6 << 4) + (uint64_t)v3 - v10) >> 4)) {
+            if (__builtin_expect(!!((uint32_t)(((v11 << 4) + (uint64_t)a1 - v10) >> 4) < (uint32_t)(((v6 << 4) + (uint64_t)v3 - v10) >> 4)), 0)) {
                 *(uint128_u *)a1 = *(uint128_u *)v3;
-                v12 = *(uint32_u *)&g_14ab54e80;
                 v1 = *(uint64_u *)&g_14ab54e88;
+                v12 = *(uint32_u *)&g_14ab54e80;
                 v13 = v12 - 1;
                 v5 = v12;
                 a1 = v3;

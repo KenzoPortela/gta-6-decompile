@@ -5,7 +5,7 @@
 
 void sub_14509f530(uint32_t a1, void *a2)
 {
-    int32_t v1, v2;
+    uint32_t v1, v2;
     uint128_t v3, v4, v5, v6, v7;
 
     v1 = f32_to_i32_trunc(f32_fma(*(float_u *)&g_14ab490f4, 255.0f, 0.5f));

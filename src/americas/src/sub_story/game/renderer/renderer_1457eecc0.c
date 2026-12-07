@@ -14,10 +14,10 @@ void sub_1457eecc0(struct s_1457eecc0_0 *a1, uint8_t a2, uint8_t a3)
         a1->f0x7f0_64 = v1;
     }
     v2 = a1->f0x9a8_64;
-    if ((uint8_t)(((uint32_t)v2 >> 30) & 1) != a2) {
+    if (__builtin_expect(!!((uint8_t)(((uint32_t)v2 >> 30) & 1) != a2), 0)) {
         a1->f0x9a8_64 = ((uint32_t)a2 << 30) | (v2 & 0xffffffffbfffffff);
     }
-    if ((uint8_t)((uint32_t)(v1 >> 52) & 1) != a3) {
+    if (__builtin_expect(!!((uint8_t)((uint32_t)(v1 >> 52) & 1) != a3), 0)) {
         a1->f0x7f0_64 = (a3 != 0 ? (uint64_t)0x10000000000000 : 0) | (v1 & 0xffefffffffffffff);
     }
     sub_141315780(a1, 0); return;

@@ -13,7 +13,7 @@ struct s_144ff03c0_16 *sub_144ff02e0(struct class_1463dd760 *a1, uint32_t a2, ui
 {
     uint64_t v1;
 
-    if (a5 != 0) {
+    if (__builtin_expect(!!(a5 != 0), 0)) {
         v1 = 0;
     } else {
         v1 = sub_144ff0330(a1);

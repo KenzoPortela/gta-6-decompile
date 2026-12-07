@@ -13,8 +13,8 @@ void sub_140467300(struct class_1462e6bf0 *a1)
     void *v8, *v9;
     struct s_140467300_32 *v11;
 
-    v1 = *(uint32_u *)&g_1477bea28;
     v2 = *(uint32_u *)&g_1477bea2c;
+    v1 = *(uint32_u *)&g_1477bea28;
     for (;;) {
         if ((uint32_t)v2 == v1) {
             v3 = v1;
@@ -33,7 +33,7 @@ void sub_140467300(struct class_1462e6bf0 *a1)
             }
             v9 = v8 + (v3 << 2);
             *(uint32_u *)v9 = 0x1ffff;
-            if (a1 == NULL) {
+            if (__builtin_expect(!!(a1 == NULL), 0)) {
                 v10 = 0x1ffff;
             } else {
                 v11 = *(ptr_u *)&g_14a9ec948;

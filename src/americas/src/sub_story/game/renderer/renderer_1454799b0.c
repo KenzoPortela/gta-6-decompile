@@ -11,20 +11,20 @@ void sub_1454799b0(struct s_1454799b0_0 *a1, uint16_t a2, uint16_t a3, uint16_t 
     v1 = a6;
     v2 = a7;
     v3 = a5;
-    if (v3 == 0) {
+    if (__builtin_expect(!!(v3 == 0), 0)) {
         v4 = 0;
     } else {
         v5 = a4;
-        if (v5 + (uint64_t)v3 * 20 > v2) {
+        if (__builtin_expect(!!(v5 + (uint64_t)v3 * 20 > v2), 0)) {
             v4 = 0;
         } else {
             v4 = v5 + v1;
-            if (((uint8_t)v4 & 3) != 0) {
+            if (__builtin_expect(!!(((uint8_t)v4 & 3) != 0), 0)) {
                 v4 = 0;
             }
         }
     }
-    a1->f0x0_64 = v4 + (uint64_t)a2 * 20;
     a1->f0x8_32 = a3;
+    a1->f0x0_64 = v4 + (uint64_t)a2 * 20;
     return;
 }

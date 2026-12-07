@@ -95,7 +95,7 @@ void sub_141baa490(struct class_1463c9130 *a1, void *a2, uint32_t a3)
         v33 = insert128(0x40490fdb, as_u32(3.1415927f - as_f32((uint32_t)v33)), 0, 32);
     }
     *(uint8_t *)a2 = 0;
-    if (0.785398f > as_f32((uint32_t)v33)) {
+    if (__builtin_expect(!!(0.785398f > as_f32((uint32_t)v33)), 0)) {
         v34 = 3;
     } else if (1.5708f > as_f32((uint32_t)v33)) {
         v34 = 2;

@@ -9,7 +9,7 @@
 uint64_t sub_144106560(struct s_144106560_0 *a1)
 {
     uint32_t v1;
-    uint16_t v2;
+    int16_t v2;
     struct s_144106560_32 *v3;
     uint64_t v4;
     void *v5;

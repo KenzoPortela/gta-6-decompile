@@ -26,7 +26,7 @@ uint128_t sub_1421b67e0(void)
         }
     }
     v2 = *(uint32_u *)&g_14abcd880;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 1)) {
         v3 = 0;
         v4 = v2;
         do {

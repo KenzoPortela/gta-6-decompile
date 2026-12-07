@@ -23,7 +23,7 @@ int32_t sub_1415977a0(struct s_1415977a0_0 *a1, struct s_1415977a0_1 *a2)
     struct s_1415977a0_32 *v20;
 
     v1 = a2->f0x10_32;
-    if (v1 == 32) {
+    if (__builtin_expect(!!(v1 == 32), 0)) {
         v2 = a2->f0xf4_f32 + a2->f0xf0_f32;
         if (v2 != 0.0f) {
             v3 = a2->f0xb8_32;
@@ -98,17 +98,17 @@ int32_t sub_1415977a0(struct s_1415977a0_0 *a1, struct s_1415977a0_1 *a2)
             }
         }
         if (v1 != 165) {
-            if (v1 < 259) {
-                if (v1 < 160) {
+            if (__builtin_expect(!!(v1 < 259), 0)) {
+                if (__builtin_expect(!!(v1 < 160), 0)) {
                     if (v1 > 38) {
                         if (v1 > 46) {
                             if (v1 > 128) {
-                                if (v1 == 129) {
+                                if (__builtin_expect(!!(v1 == 129), 0)) {
                                     v5 = 0x8000;
                                 } else if (v1 == 131) {
                                     v5 = 8192;
                                 } else {
-                                    if (v1 != 137) {
+                                    if (__builtin_expect(!!(v1 != 137), 0)) {
                                         sub_141597c70((void *)a1 - 32, a2);
                                         return 7;
                                     }
@@ -177,7 +177,7 @@ int32_t sub_1415977a0(struct s_1415977a0_0 *a1, struct s_1415977a0_1 *a2)
                 }
             } else if (v1 > 259) {
                 if (v1 > 270) {
-                    if (v1 != 271) {
+                    if (__builtin_expect(!!(v1 != 271), 0)) {
                         if (v1 == 489) {
                             v5 = 0x100000;
                         } else {
@@ -224,10 +224,10 @@ int8_t sub_141597b60(void *a1, void *a2)
     local_48 = *(uint128_t *)(a2 + 112);
     sub_144dc3790(&local_48, &local_68);
     v3 = as_f32(((uint32_t (*)(FD_ANYARGS))VCALL(a1, 118))(a1, &local_68));
-    if (0.0f >= v3) {
+    if (__builtin_expect(!!(0.0f >= v3), 0)) {
         v4 = 0;
     } else {
-        if ((uint8_t)v1 == 0) {
+        if (__builtin_expect(!!((uint8_t)v1 == 0), 1)) {
             v4 = 0;
         } else {
             VCALL(a1, 72)(a1, &local_58);
@@ -249,7 +249,7 @@ int8_t sub_141597b60(void *a1, void *a2)
 
 void sub_141597c70(struct s_141597c70_0 *a1, struct s_141597c70_1 *a2)
 {
-    uint32_t v1, v4, v5, v6;
+    int32_t v1, v4, v5, v6;
     uint64_t v2, v8;
     struct s_141597c70_32 *v3;
     uint128_t v7;
@@ -279,7 +279,7 @@ void sub_141597c70(struct s_141597c70_0 *a1, struct s_141597c70_1 *a2)
     }
     v6 = a2->f0x10_32;
     local_a8 = 0;
-    if (v6 - 259 < 2) {
+    if (__builtin_expect(!!(v6 - 259 < 2), 0)) {
         local_78 = *(uint128_t *)(v2 + 112);
         sub_144dc3790(&local_78, &local_48);
         v7 = local_48;
@@ -309,12 +309,12 @@ void sub_141597dd0(struct s_141597dd0_0 *a1, uint64_t a2, void *a3, uint32_t a4)
     struct s_141597dd0_32 *v8;
     uint32_t local_48;
 
-    if ((uint32_t)(a2 - 259) < 2) {
+    if (__builtin_expect(!!((uint32_t)(a2 - 259) < 2), 0)) {
         v1 = 0x40a00000;
         v2 = 0x41200000;
         v3 = 0x41200000;
     } else {
-        if ((uint32_t)a2 == 165) {
+        if (__builtin_expect(!!((uint32_t)a2 == 165), 1)) {
             v4 = sub_14503ff50(5.0f, 10.0f);
             v5 = sub_14503ff50(10.0f, 20.0f);
             v6 = a1->f0xf4_32;
@@ -342,7 +342,7 @@ void sub_141597dd0(struct s_141597dd0_0 *a1, uint64_t a2, void *a3, uint32_t a4)
             return;
         }
         if ((uint32_t)a2 == 32) {
-            if (a4 > 7) {
+            if (__builtin_expect(!!(a4 > 7), 0)) {
                 return;
             }
             if (!(((uint32_t)208 >> (a4 & 0x1f)) & 1)) {
@@ -377,8 +377,8 @@ void sub_141597f70(struct s_141597f70_0 *a1, void *a2, float a3, float a4, uint3
     bool v16;
 
     v1 = a5;
-    v2 = *(uint32_u *)&g_14abbef40;
     v3 = a1->f0x1b4_32;
+    v2 = *(uint32_u *)&g_14abbef40;
     v4 = (void *)a1 + 112;
     if (v3 < 2) {
         v5 = v3;

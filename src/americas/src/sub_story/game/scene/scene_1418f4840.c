@@ -9,7 +9,7 @@ int8_t sub_1418f4840(void)
     struct s_1418f4840_32 *v1;
 
     v1 = *(ptr_u *)&g_1498f84c8;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         return v1->f0xb_8 != 0;
     }
     return 0;

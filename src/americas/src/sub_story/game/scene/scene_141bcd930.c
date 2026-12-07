@@ -21,7 +21,7 @@ int32_t sub_141bcd930(struct s_141bcd930_0 *a1, struct s_1458b60f0_0 *a2)
         sub_141bcd9b0(a1);
         v3 = a1->f0x58_f32;
         v4 = v2 - v3;
-        if (!(1e-6f >= f32_max_x86(as_f32((uint32_t)((uint128_t)as_u32(v4) ^ u128(0x8000000080000000, 0x8000000080000000))), v4))) {
+        if (__builtin_expect(!!(!(1e-6f >= f32_max_x86(as_f32((uint32_t)((uint128_t)as_u32(v4) ^ u128(0x8000000080000000, 0x8000000080000000))), v4))), 0)) {
             sub_1458b60f0(a2, v3);
             v1 = 1;
         } else {

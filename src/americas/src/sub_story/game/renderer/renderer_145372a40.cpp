@@ -19,7 +19,7 @@ uint64_t class_14667c850::vf13(void *a2, uint64_t a3, struct s_14153e000_33 *a4,
     v3 = self->f0x28_64;
     v4 = (struct s_145372a40_32 *)self->f0x8_64;
     v5 = v4 == NULL;
-    if (v5 || self->f0x18_16 != 0) {
+    if (__builtin_expect(!!(v5 || self->f0x18_16 != 0), 0)) {
         v6 = (struct s_145372b00_1 *)self->f0x10_64;
         v7 = (uint64_t)self->vt->vf4;
         if (v7 != (uint64_t)sub_144f76f90) {
@@ -57,8 +57,8 @@ void sub_145372b00(int32_t a1, struct s_145372b00_1 *a2, void *a3, struct s_1453
     v3 = (void *)a7;
     if (a1 >= 1) {
         v4 = a4->f0x18_f32;
-        v5 = a4->f0xc_f32;
         v6 = a4->f0x0_32;
+        v5 = a4->f0xc_f32;
         v7 = 0;
         for (;;) {
             v8 = a2;
@@ -69,7 +69,7 @@ void sub_145372b00(int32_t a1, struct s_145372b00_1 *a2, void *a3, struct s_1453
                 v12 = as_f32(rsqrtss(as_u32(v11)));
                 v13 = v4 * v8->f0x10_f32 / v11;
                 v14 = v12 * -0.5f * f32_fma(v12, v11 * v12, -3.0f);
-                if (!(v13 > 1.0000009e-18f)) {
+                if (__builtin_expect(!!(!(v13 > 1.0000009e-18f)), 0)) {
                     v13 = 1.0000009e-18f;
                 }
                 v15 = v8->f0x4_16;

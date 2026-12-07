@@ -11,7 +11,7 @@ void sub_142e04bc0(struct s_142e04bc0_0 *a1, void *a2, uint64_t a3)
     if (v1 == 0) {
         VCALL(a1, 15)(a1, a2, a3); return;
     }
-    if (((v1 <= (uint32_t)a3) | ((int32_t)a3 < 0)) != 0) {
+    if (__builtin_expect(!!(((v1 <= (uint32_t)a3) | ((int32_t)a3 < 0)) != 0), 0)) {
         *(uint128_t *)a2 = 0;
         return;
     }

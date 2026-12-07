@@ -11,7 +11,7 @@ uint64_t sub_145aafa10(void *a1, uint64_t a2, uint32_t a3, struct class_14651f50
 {
     struct s_145aafa10_32 *v1;
 
-    if ((a3 & 0x3e0000) == 0x60000) {
+    if (__builtin_expect(!!((a3 & 0x3e0000) == 0x60000), 0)) {
         if (*(uint16_u *)(*(uint64_u *)&g_14abbeed8 + ((uint64_t)((a3 & 0x1ffff) * *(uint32_u *)&g_14abbeecc + 22) << 1)) != 0xffff) {
             if (*(uint64_u *)(*(uint64_u *)&g_14abbeee8 + 352) != 0) {
                 a4 = NULL;

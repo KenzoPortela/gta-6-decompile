@@ -72,7 +72,7 @@ void sub_145bbc4d0(struct s_145bbc4d0_0 *a1)
         }
     }
     a1->f0x11f94_32 = 0;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_144d9c130(((uint64_t)(v1)));
     }
     a1->f0x11f98_64 = 0;
@@ -89,7 +89,7 @@ void sub_145bbc4d0(struct s_145bbc4d0_0 *a1)
         }
     }
     a1->f0x11fa4_32 = 0;
-    if (v5 != NULL) {
+    if (__builtin_expect(!!(v5 != NULL), 0)) {
         sub_144d9c130(((uint64_t)(v5)));
     }
     a1->f0x11fa8_64 = 0;

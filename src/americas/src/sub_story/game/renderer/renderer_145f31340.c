@@ -13,7 +13,7 @@ int8_t sub_145f31340(struct s_145f31340_0 *a1, void *a2)
     void *v4;
 
     v1 = *(uint64_u *)(*(uint64_u *)a2 + 80);
-    if (v1 != (uint64_t)sub_1401a2390) {
+    if (__builtin_expect(!!(v1 != (uint64_t)sub_1401a2390), 0)) {
         if (v1 == (uint64_t)sub_1451005c0) {
             v2 = 1;
         } else if (v1 == (uint64_t)sub_14503f490) {
@@ -24,7 +24,7 @@ int8_t sub_145f31340(struct s_145f31340_0 *a1, void *a2)
     } else {
         v2 = 6;
     }
-    if ((uint32_t)v2 != a1->f0x0_32) {
+    if (__builtin_expect(!!((uint32_t)v2 != a1->f0x0_32), 0)) {
         v3 = 0;
     } else {
         v4 = (void *)a1->f0x8_64;

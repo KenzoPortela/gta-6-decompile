@@ -62,9 +62,9 @@ void sub_145710c00(struct s_145710c00_0 *a1, uint64_t a2, uint64_t a3)
     if (a1->f0x10_64 == a3) {
         return;
     }
-    if (a3 == 0) {
+    if (__builtin_expect(!!(a3 == 0), 0)) {
         v1 = a1->f0x0_64;
-        if (v1 == 0) {
+        if (__builtin_expect(!!(v1 == 0), 1)) {
             v2 = 0;
             a1->f0x10_64 = v2;
             return;
@@ -74,10 +74,10 @@ void sub_145710c00(struct s_145710c00_0 *a1, uint64_t a2, uint64_t a3)
         v4 = 0;
         v2 = 0;
     } else {
-        v5 = a1->f0x0_64;
         v2 = (a3 + 3) & 0xfffffffffffffffc;
+        v5 = a1->f0x0_64;
         v6 = v2 << 3;
-        if (v5 == 0) {
+        if (__builtin_expect(!!(v5 == 0), 0)) {
             v7 = ((struct class_14663bde0 *)(*(ptr_u *)&g_14abcc310));
             local_14 = 344;
             v4 = v7->vt->vf14__purecall(v7, a2, v6, &local_14);

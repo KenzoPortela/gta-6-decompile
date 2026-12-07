@@ -5,7 +5,7 @@
 
 int8_t sub_144fc22e0(uint32_t a1)
 {
-    if ((a1 & 0x3e0000) != 0x80000 || *(uint16_u *)(*(uint64_u *)&g_14abbe030 + ((uint64_t)((a1 & 0x1ffff) * *(uint32_u *)&g_14abbe024 + 8) << 1)) == 0xffff) {
+    if (__builtin_expect(!!((a1 & 0x3e0000) != 0x80000 || *(uint16_u *)(*(uint64_u *)&g_14abbe030 + ((uint64_t)((a1 & 0x1ffff) * *(uint32_u *)&g_14abbe024 + 8) << 1)) == 0xffff), 1)) {
         return 0;
     }
     return *(uint64_u *)(*(uint64_u *)&g_14abbe040 + 128) != 0;

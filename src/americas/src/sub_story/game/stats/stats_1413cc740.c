@@ -5,7 +5,7 @@
 
 void sub_1413cc740(struct class_146636ac0 *a1)
 {
-    uint64_t v1;
+    int64_t v1;
     uint128_t v2, v4;
     float v3, v5;
 

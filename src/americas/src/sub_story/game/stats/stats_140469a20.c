@@ -11,7 +11,7 @@ void sub_140469a20(void *a1, void *a2, int32_t a3)
     uint128_t v10, v14;
     uint64_t v23;
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 0)) {
         v1 = 0;
     } else {
         v2 = a1 + ((int64_t)a3 << 2);
@@ -36,7 +36,7 @@ void sub_140469a20(void *a1, void *a2, int32_t a3)
                 v13 = v6 + (uint64_t)v12 * 1424;
                 v14 = *(uint128_t *)v13;
                 v15 = movemask8x16(v_eq8x16(v14, v_shuffle8x16(v10, v10, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
-                if (v15 != 0) {
+                if (__builtin_expect(!!(v15 != 0), 0)) {
                     v16 = v13 + 16;
                     v17 = (uint16_t)v15;
                     do {

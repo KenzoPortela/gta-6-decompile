@@ -50,10 +50,10 @@ void class_14619ce68::sub_141994340(struct s_1401afbd0_36 *a2)
                 v11 = (void *)v10->f0x78_64;
                 v12 = v10->f0x80_16;
                 v13 = ((char *)(v11)) + ((uint64_t)v12 << 3);
-                if (v12 != 0) {
+                if (__builtin_expect(!!(v12 != 0), 0)) {
                     v14 = (uint32_t)v12 << 3;
                     while (*(uint64_u *)v11 != (uint64_t)a2) {
-                        if (v14 == 8) {
+                        if (__builtin_expect(!!(v14 == 8), 1)) {
                             v11 = v13;
                             goto L_b11;
                         }
@@ -70,7 +70,7 @@ void class_14619ce68::sub_141994340(struct s_1401afbd0_36 *a2)
                                 v16 = ((char *)(v16)) + 8;
                             }
                             v15 = v15 + 8;
-                            if (v14 == v15) {
+                            if (__builtin_expect(!!(v14 == v15), 1)) {
                                 v11 = v16;
                                 break;
                             }
@@ -90,12 +90,12 @@ void class_14619ce68::sub_141994340(struct s_1401afbd0_36 *a2)
                 v19 = v10->f0x20_32;
                 v20 = (int64_t)v19 << 3;
                 v21 = ((struct s_141994340_32 *)(((char *)((void *)v10)) + v20));
-                if (v19 == 0) {
+                if (__builtin_expect(!!(v19 == 0), 1)) {
                     v22 = v10;
                 } else {
                     v22 = v10;
                     while (v22->f0x0_64 != (uint64_t)a2) {
-                        if (v20 == 8) {
+                        if (__builtin_expect(!!(v20 == 8), 1)) {
                             v22 = v21;
                             goto L_b21;
                         }
@@ -112,7 +112,7 @@ void class_14619ce68::sub_141994340(struct s_1401afbd0_36 *a2)
                                 v24 = ((struct s_141994340_32 *)(((char *)((void *)v24)) + 8));
                             }
                             v23 = v23 + 8;
-                            if (v20 == v23) {
+                            if (__builtin_expect(!!(v20 == v23), 1)) {
                                 v22 = v24;
                                 break;
                             }
@@ -178,12 +178,12 @@ void sub_1419945e0(struct s_1419945e0_0 *a1, void *a2, void *a3)
     int32_t v1;
     void *v2, *v3, *v4, *v5;
 
-    if (a2 == a3) {
+    if (__builtin_expect(!!(a2 == a3), 1)) {
         return;
     }
     v1 = a1->f0x20_32;
     v2 = ((char *)((void *)a1)) + ((int64_t)v1 << 3);
-    if (v2 != a3) {
+    if (__builtin_expect(!!(v2 != a3), 0)) {
         v3 = a3;
         v4 = a2;
         for (;;) {

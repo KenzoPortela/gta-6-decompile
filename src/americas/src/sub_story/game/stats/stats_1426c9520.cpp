@@ -26,7 +26,7 @@ uint64_t class_1462638b0::vf120(struct s_1400016d0_33 *a2, uint8_t a3, uint32_t 
     uint64_t v1;
 
     v1 = sub_1426c96b0(this, a2, a3, a4);
-    if ((uint8_t)v1 == 0) {
+    if (__builtin_expect(!!((uint8_t)v1 == 0), 0)) {
         return ((uint64_t)(sub_14060d320(((struct class_14626b050 *)(this)))));
     }
     return v1;

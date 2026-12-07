@@ -12,7 +12,7 @@ void sub_144fad540(struct class_14667b950 *a1, float a2)
     a1->f0x14_32 = as_u32(a2);
     v1 = (uint128_t)as_u32(a2);
     v2 = v_shuffle32x4(v1, v1, 0, 0, 0, 0);
-    if (v_fcmp_ole32x4(0, v2) == 0) {
+    if (__builtin_expect(!!(v_fcmp_ole32x4(0, v2) == 0), 0)) {
         a1->f0x2c_32 = 0x3d23d70a;
     } else {
         v3 = (void *)a1 + 32;

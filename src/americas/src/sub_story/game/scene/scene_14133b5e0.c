@@ -20,12 +20,12 @@ void sub_14133b5e0(struct s_14133b5e0_0 *a1, struct s_14133b5e0_1 *a2, uint32_t 
             v2 = ((a3 >> 16) ^ a3) * 0x85ebca6b;
             v3 = ((v2 >> 13) ^ v2) * 0xc2b2ae35;
             v4 = v1 - 1;
-            v5 = a1->f0x200_64;
             v6 = ((v3 >> 16) ^ v3) & v4;
+            v5 = a1->f0x200_64;
             v7 = (void *)(v5 + v6 * 12);
             v8 = *(uint32_u *)v7;
             v9 = v8 != 0;
-            if (((v8 == a3) | (v8 == 0)) == 0) {
+            if (__builtin_expect(!!(((v8 == a3) | (v8 == 0)) == 0), 0)) {
                 for (;;) {
                     v6 = ((uint32_t)((v6 * 12 + 12) >> 2) * 0xaaaaaaab) & v4;
                     v7 = (void *)(v5 + v6 * 12);
@@ -44,7 +44,7 @@ void sub_14133b5e0(struct s_14133b5e0_0 *a1, struct s_14133b5e0_1 *a2, uint32_t 
                     if (*(uint32_u *)v14 == 0) goto continue_14133b6e7;
                     if (v13) break;
                     a2->f0x0_64 = *(uint64_u *)(v14 + 4);
-                    if (a4 == 0) {
+                    if (__builtin_expect(!!(a4 == 0), 1)) {
                         return;
                     }
                     for (;;) {
@@ -61,7 +61,7 @@ void sub_14133b5e0(struct s_14133b5e0_0 *a1, struct s_14133b5e0_1 *a2, uint32_t 
                     v18 = (struct s_14133b5e0_32 *)(v17 + v5);
                     v19 = (struct s_14133b5e0_32 *)(v5 + (uint64_t)(((uint32_t)((v17 + 12) >> 2) * 0xaaaaaaab) & v4) * 12);
                     v20 = v19->f0x0_32;
-                    if (v20 != 0) {
+                    if (__builtin_expect(!!(v20 != 0), 0)) {
                         v21 = v20;
                         v22 = v1;
                         for (;;) {
@@ -75,7 +75,7 @@ void sub_14133b5e0(struct s_14133b5e0_0 *a1, struct s_14133b5e0_1 *a2, uint32_t 
                             } else {
                                 v28 = 0;
                             }
-                            if ((uint64_t)v19 >= v27) {
+                            if (__builtin_expect(!!((uint64_t)v19 >= v27), 0)) {
                                 v23 = 0;
                             }
                             if ((uint32_t)(((uint64_t)v18 + v28 * 12 - v27) >> 2) * 0xaaaaaaab < (uint32_t)(((uint64_t)v19 + v23 * 12 - v27) >> 2) * 0xaaaaaaab) {

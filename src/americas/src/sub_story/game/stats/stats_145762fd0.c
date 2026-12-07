@@ -23,7 +23,7 @@ int32_t sub_145762fd0(struct s_145762fd0_0 *a1)
     do {
         v6 = *(ptr_u *)(a1->f0x8_64 + v3);
         if (v6 == NULL || v6->f0x8_8 != 1) goto continue_b6;
-        if (((uint8_t (*)(FD_ANYARGS))VCALL(v6, 6))(v6)   == 0) {
+        if (__builtin_expect(!!(((uint8_t (*)(FD_ANYARGS))VCALL(v6, 6))(v6)   == 0), 0)) {
             v2 = 0;
             break;
         }

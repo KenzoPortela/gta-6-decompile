@@ -168,14 +168,14 @@ void class_1463d3850::dtor()
 
     this->vt = ((struct class_1463d3850_vtbl *)((void *)&g_1463d3850));
     v1 = this->f0x10_64;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         ((void (*)(FD_ANYARGS))sub_144d9c130)(v1 - 8, 8);
     }
     v2 = this->f0x20_64;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         ((void (*)(FD_ANYARGS))sub_144d9c130)(v2 - 8, 8);
     }
-    if (this->f0x2e_8 > 1) {
+    if (__builtin_expect(!!(this->f0x2e_8 > 1), 0)) {
         v3 = this->f0x18_64;
         if (v3 != 0) {
             sub_144d9c130(v3); return;

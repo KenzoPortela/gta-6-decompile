@@ -7,11 +7,11 @@
 uint64_t sub_14528e900(struct s_14528e900_0 *a1, uint64_t a2)
 {
     void *v1;
-    uint32_t v2, v6, v8;
+    int32_t v2, v6, v8;
     uint64_t v3, v4, v7;
     struct s_14528e900_32 *v5;
 
-    if (a1->f0x8_32 == 0) {
+    if (__builtin_expect(!!(a1->f0x8_32 == 0), 0)) {
         return 0;
     }
     v1 = (void *)a1 + 24;

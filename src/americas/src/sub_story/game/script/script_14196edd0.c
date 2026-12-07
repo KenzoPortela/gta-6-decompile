@@ -23,14 +23,14 @@ void *sub_14196edd0(struct s_14196edd0_0 *a1)
         v4 = (uint64_t)&local_40 - v3;
         v5 = (v4 > 0xffffff) | ((uint64_t)&local_40 < v3);
         r8 = (r8 & 0xffffffffffffff00) | v5;
-        if (v5 == 0) {
+        if (__builtin_expect(!!(v5 == 0), 0)) {
             *(uint8_t *)(*(uint64_u *)&g_14abce1f8 + (v4 >> 9)) = 1;
             v2 = (struct s_14196edd0_32 *)local_40;
         }
     }
     sub_14196ee70(v2->f0x10_64, local_38, r8);
-    *(uint128_u *)a1->f0x8_64 = *(uint128_t *)local_38;
     v6 = (void *)a1->f0x8_64;
+    *(uint128_u *)a1->f0x8_64 = *(uint128_t *)local_38;
     *(uint128_u *)(v6 + 16) = *(uint128_t *)&local_38[16];
     return v6;
 }

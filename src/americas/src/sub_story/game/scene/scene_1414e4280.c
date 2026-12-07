@@ -20,10 +20,10 @@ void sub_1414e42a0(struct s_1440ab850_0 *a1, uint32_t a2)
     uint32_t local_24;
     uint8_t local_20[32];
 
-    *(ptr_u *)local_20 = &local_24;
     *(ptr_u *)&local_20[8] = (void *)sub_144349130;
-    *(ptr_u *)&local_20[16] = (void *)sub_1413b41f0;
+    *(ptr_u *)local_20 = &local_24;
     local_24 = a2;
+    *(ptr_u *)&local_20[16] = (void *)sub_1413b41f0;
     local_28 = a2;
     *(ptr_u *)&local_20[24] = (void *)sub_140004380;
     sub_14016cf50(a1, 0x23fe82e7, &local_28, sub_144348e90, local_20, 0xff06455f, 0xff06455f);

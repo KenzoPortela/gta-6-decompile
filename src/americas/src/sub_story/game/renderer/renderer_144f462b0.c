@@ -15,7 +15,7 @@
 
 void sub_144f462b0(struct s_1400bb540_0 *a1, uint8_t a2, uint64_t a3, uint64_t a4)
 {
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 1)) {
         return;
     }
     if (a2 > 21) {
@@ -89,8 +89,8 @@ void sub_144f46340(struct s_144f46340_0 *a1)
     }
     v2 = a1->f0xc_32;
     if (v2 != 0) {
-        v3 = v1 + 768;
         v4 = (struct s_144f46340_32 *)a1->f0x10_64;
+        v3 = v1 + 768;
         v5 = (uint64_t)v2 << 6;
         do {
             v6 = v4->f0x2c_32;

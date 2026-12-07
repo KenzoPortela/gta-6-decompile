@@ -49,7 +49,7 @@ void sub_14521e460(struct s_14521eb60_0 *a1, struct s_14521e460_1 *a2, struct s_
         *(v256_u *)local_158 = *(v256_u *)local_118;
         *(uint128_t *)&local_158[48] = v_fmuladd32x4(v_shuffle64x2(v15, v15, 1, 3), 0x4200000042000000, v14);
     }
-    if (a3 == NULL || (a3->f0x28_8 & 2) == 0) {
+    if (__builtin_expect(!!(a3 == NULL || (a3->f0x28_8 & 2) == 0), 0)) {
         *(v256_u *)local_118 = v256(0xffffffff00000000, 0xffffffff00000000, 0xffffffff00000000, 0xffffffff00000000);
         *(v256_u *)&local_118[32] = v256(0xffffffff00000000, 0xffffffff00000000, 0xffffffff00000000, 0xffffffff00000000);
         *(v256_u *)&local_118[64] = v256(0xffffffff00000000, 0xffffffff00000000, 0xffffffff00000000, 0xffffffff00000000);
@@ -83,7 +83,7 @@ void sub_14521e600(struct s_14521eb60_0 *a1, struct s_14521e600_1 *a2, struct s_
 
     v1 = a5;
     v2 = a6;
-    if ((a2->f0x28_8 & 1) == 0) {
+    if (__builtin_expect(!!((a2->f0x28_8 & 1) == 0), 0)) {
         v3 = a2->f0x10_64;
         v4 = a2->f0x20_64;
     } else {

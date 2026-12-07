@@ -34,7 +34,7 @@ void sub_141e48b70(struct s_141e48b70_0 *a1)
                 do {
                     v13 = v7 + v12;
                     v14 = v13 - 15;
-                    if (!sub_overflow_s8(0, *(uint8_t *)v14)) {
+                    if (__builtin_expect(!!(!sub_overflow_s8(0, *(uint8_t *)v14)), 0)) {
                         *(uint8_t *)v14 = 128;
                     }
                     v15 = v13 - 14;
@@ -54,7 +54,7 @@ void sub_141e48b70(struct s_141e48b70_0 *a1)
                         *(uint8_t *)v18 = 128;
                     }
                     v19 = v13 - 10;
-                    if (!sub_overflow_s8(0, *(uint8_t *)v19)) {
+                    if (__builtin_expect(!!(!sub_overflow_s8(0, *(uint8_t *)v19)), 0)) {
                         *(uint8_t *)v19 = 128;
                     }
                     v20 = v13 - 9;

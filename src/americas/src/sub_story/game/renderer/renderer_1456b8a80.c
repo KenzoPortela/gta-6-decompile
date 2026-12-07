@@ -18,7 +18,7 @@ int32_t sub_1456b8a80(struct class_146404bd0 *a1, struct s_140091fc0_0 *a2)
     sub_144ecf9d0(a1);
     sub_1456b8b10(a1);
     v1 = (struct s_140091fc0_1 *)sub_140d4a2b0(a2, __noarg, __noarg);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         a1->f0xa29_8 = a1->f0xa29_8 | 0x40;
         v2 = 1;
     } else {

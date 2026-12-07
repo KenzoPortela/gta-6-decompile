@@ -48,7 +48,7 @@ int8_t sub_143e02820(struct s_143e02820_0 *a1)
     if (((v2 + 0x1fffff >= (uint64_t)v3) & (v2 <= (uint64_t)v3)) == 1) {
         v4 = *(uint64_u *)&g_14abce1e8;
         v5 = (uint64_t)&local_18 - v4;
-        if (((v5 > 0xffffff) | ((uint64_t)&local_18 < v4)) == 0) {
+        if (__builtin_expect(!!(((v5 > 0xffffff) | ((uint64_t)&local_18 < v4)) == 0), 1)) {
             *(uint8_t *)(*(uint64_u *)&g_14abce1f8 + (v5 >> 9)) = 1;
             v1 = (struct s_143e02820_32 *)a1->f0x0_64;
             v2 = *(uint64_u *)&g_14abce178;

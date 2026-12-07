@@ -24,7 +24,7 @@ int32_t sub_141580e90(void)
 
     sub_140004b40(&g_1478ccc80);
     v1 = *(uint32_u *)&g_1478ccd68;
-    if (v1 > 0) {
+    if (__builtin_expect(!!(v1 > 0), 0)) {
         v2 = *(uint32_u *)&g_1478ccd64;
         v3 = (int64_t)(int32_t)(v2 + 1) * 715827883;
         v4 = v3 >> 63;

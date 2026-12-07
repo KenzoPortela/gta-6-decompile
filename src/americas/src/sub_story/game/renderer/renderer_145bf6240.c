@@ -14,7 +14,7 @@ void sub_145bf6240(struct class_146673230 *a1, struct s_145bf6240_1 *a2)
     }
     v1 = ((uint32_t (*)(FD_ANYARGS))VCALL(a2, 1))(a2);
     a1->f0x1e0_32 = v1;
-    if (v1 != 1) {
+    if (__builtin_expect(!!(v1 != 1), 0)) {
         if (v1 != 3) {
             if (v1 != 5) {
                 return;
@@ -27,8 +27,8 @@ void sub_145bf6240(struct class_146673230 *a1, struct s_145bf6240_1 *a2)
             a1->f0x1d2_8 = a2->f0x1a_8;
             a1->f0x1d0_16 = a2->f0x18_16;
         L_145bf62d4:
-            a1->f0x1c0_8 = a2->f0x8_8;
             a1->f0x1d8_32 = a2->f0x20_32;
+            a1->f0x1c0_8 = a2->f0x8_8;
         } else {
             a1->f0x1a8_8 = a2->f0x8_8;
         }

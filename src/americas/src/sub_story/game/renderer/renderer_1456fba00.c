@@ -93,7 +93,7 @@ void sub_1456fbb50(struct s_1456fbb50_0 *a1)
         v2 = (void *)v1 == &g_1476bca10;
         v3 = ((uint64_t)v1 + 16 == (uint64_t)a1) | v2;
     } while (v3 != 1);
-    if (v2) {
+    if (__builtin_expect(!!(v2), 0)) {
         sub_1402675a0(&g_146dd5b58, 1, __noarg, 341, 0xc210bf52, 0);
     } else {
         v4 = (struct s_1456fbb50_32 *)v1->f0x0_64;

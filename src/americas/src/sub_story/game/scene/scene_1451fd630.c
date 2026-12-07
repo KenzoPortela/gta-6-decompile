@@ -16,9 +16,9 @@ void sub_1451fd630(struct s_1451fd630_0 *a1, uint32_t a2)
     uint64_t v8, v9;
     uint8_t local_d8[36];
 
-    if (a2 != 0) {
-        v1 = a1->f0x88_32;
+    if (__builtin_expect(!!(a2 != 0), 0)) {
         v2 = a1->f0xd0_32;
+        v1 = a1->f0x88_32;
         a1->f0x80_32 = v1;
         a1->f0xc8_32 = v2;
         v3 = a1->f0x118_32;
@@ -27,8 +27,8 @@ void sub_1451fd630(struct s_1451fd630_0 *a1, uint32_t a2)
         a1->f0x158_32 = v4;
         v5 = a1->f0x1a8_32;
         a1->f0x1a0_32 = v5;
-        v6 = a1->f0x1f0_32;
         v7 = (void *)a1 + 568;
+        v6 = a1->f0x1f0_32;
         v8 = 640;
         v9 = 712;
         v10 = v2;
@@ -180,7 +180,7 @@ int32_t sub_1451fdac0(struct s_1451fdac0_0 *a1, uint128_t a2, uint128_t a3, uint
     v4 = f32_to_i64_trunc(as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)!(0.0f <= v2), a3, insert128(a3, as_u32(f32_min_x86(as_f32((uint32_t)a3), v2)), 0, 32))) * 1000.0f);
     a1->f0x10_32 = v4;
     a1->f0x18_32 = v1;
-    if (v4 == 0) {
+    if (__builtin_expect(!!(v4 == 0), 1)) {
         a1->f0x0_32 = v3;
     }
     return v1;
@@ -205,7 +205,7 @@ uint128_t sub_1451fdb20(struct s_1451fdb20_0 *a1, struct s_1451fdb20_1 *a2, void
     uint128_t xmm1;
     uint64_t r10;
     uint64_t r11;
-    uint16_t v1;
+    int16_t v1;
     uint64_t v2, v3, v4, v5, v6, v13, v14;
     uint128_t v7, v8, v9, v11, v12, v16, v19, v20, v22, v26, v29, v30;
     float v10, v15, v17, v18, v21, v23, v24, v25, v27, v28, v31;

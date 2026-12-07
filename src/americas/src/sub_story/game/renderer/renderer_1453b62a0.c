@@ -34,8 +34,8 @@ void sub_1453b62a0(void *a1, uint64_t a2, uint64_t a3, uint8_t a4)
         v12 = a2 & 0xfffffffffffff000;
         v13 = ((a2 >> 33) ^ v12) * 0xff51afd7ed558ccd;
         v14 = ((v13 >> 33) ^ v13) * 0xc4ceb9fe1a85ec53;
-        v15 = (v14 >> 33) ^ v14;
         v16 = v8 - 1;
+        v15 = (v14 >> 33) ^ v14;
         v17 = (uint8_t)v15 & 0x7f;
         v18 = v15 >> 7;
         for (;;) {

@@ -7,11 +7,11 @@ int32_t sub_1407e0c50(struct s_1407e0c50_0 *a1, uint8_t a2)
 {
     uint32_t v1, v3, v4, v6;
     uint8_t v2;
-    int32_t v5;
+    uint32_t v5;
 
     v1 = a1->f0x14_32;
     v2 = !((v1 >> 29) & 1);
-    if ((v2 & a2) == 0) {
+    if (__builtin_expect(!!((v2 & a2) == 0), 0)) {
         if ((v2 | a2) != 0) {
             v3 = (v1 & 0xdfffffff) | ((uint32_t)a2 << 29);
             a1->f0x14_32 = v3;

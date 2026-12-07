@@ -12,12 +12,12 @@ int8_t sub_1455247a0(struct s_1455247a0_0 *a1, struct s_1455247a0_1 *a2, float a
     uint64_t v6, v7, v9, v17;
     float v16, v18;
 
-    if ((a4->f0x3a_32 & 0x2000400) == 0) {
+    if (__builtin_expect(!!((a4->f0x3a_32 & 0x2000400) == 0), 1)) {
         if ((a1->f0xc_8 & 0x40) != 0 || (a2->f0xc_8 & 0x40) != 0) {
             return 1;
         }
     }
-    if (a1 == NULL || a2 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL || a2 == NULL), 0)) {
         return 1;
     }
     v1 = (struct s_1455247a0_32 *)a4->f0x70_64;
@@ -68,7 +68,7 @@ L_b12:
     v17 = 0;
     do {
         v18 = *(float_u *)v15;
-        if (v18 > v16) {
+        if (__builtin_expect(!!(v18 > v16), 0)) {
             a4->f0x6c_32 = v17;
             v16 = v18;
         }

@@ -21,8 +21,8 @@ struct s_140345f70_0 *sub_140345f70(struct s_140345f70_0 *a1, struct s_140345f70
     sub_144f86dc0((void *)a1 + 352);
     sub_144f86dc0((void *)a1 + 408);
     a1->f0x1d0_32 = 0;
-    a1->f0x1d4_64 = 0x3f80000000000000;
     a1->f0x1dc_64 = 0xffffffff00000000;
+    a1->f0x1d4_64 = 0x3f80000000000000;
     a1->f0x1e4_16 = 0;
     if (a2 != NULL) {
         a1->f0x1d4_32 = a2->f0x1c_32;

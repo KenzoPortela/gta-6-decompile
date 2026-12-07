@@ -10,7 +10,7 @@ void class_1464019a0::vf3(uint8_t a2)
     struct s_145579660_33 *v1;
 
     if (a2 == 0) {
-        if (this->f0x54_f32 > 0.0f) {
+        if (__builtin_expect(!!(this->f0x54_f32 > 0.0f), 0)) {
             v1 = ((struct s_140001440_32 *)(*(ptr_u *)(this->f0x8_64 + 160)));
             if (v1 != NULL) {
                 sub_1451a8a40(v1->f0x9c_32); return;

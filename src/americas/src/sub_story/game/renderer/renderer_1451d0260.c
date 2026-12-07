@@ -6,7 +6,7 @@
 
 void *sub_1451d0260(struct s_1451d0260_0 *a1, void *a2)
 {
-    int16_t v1;
+    uint16_t v1;
     void *v2;
     uint64_t v3, v5;
     uint32_t v4, v7, v8;

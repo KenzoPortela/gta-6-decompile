@@ -8,7 +8,7 @@ int8_t sub_143e0a160(void *a1, uint32_t a2, uint32_t a3, uint64_t a4)
     void *v3;
     uint32_t v4;
 
-    if (a2 == 0) {
+    if (__builtin_expect(!!(a2 == 0), 1)) {
         return 0;
     }
     v1 = (uint64_t)a2 << 5;
@@ -16,7 +16,7 @@ int8_t sub_143e0a160(void *a1, uint32_t a2, uint32_t a3, uint64_t a4)
     do {
         v3 = a1 + v2;
         v4 = ~*(uint32_u *)(v3 + 16);
-        if ((v4 & 0x410) == 0 && *(uint32_u *)v3 == a3) {
+        if (__builtin_expect(!!((v4 & 0x410) == 0 && *(uint32_u *)v3 == a3), 0)) {
             if (*(uint64_u *)(v3 + 8) == a4) {
                 return 1;
             }

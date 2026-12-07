@@ -11,7 +11,7 @@ void sub_145ed0800(struct s_145ed0800_0 *a1, struct class_14653d3b0 *a2)
     uint32_t v1, v3;
     struct s_145ed0800_32 *v2;
 
-    if (a2 == NULL) {
+    if (__builtin_expect(!!(a2 == NULL), 0)) {
         v1 = 0x1ffff;
     } else {
         v2 = *(ptr_u *)&g_1492dcda8;

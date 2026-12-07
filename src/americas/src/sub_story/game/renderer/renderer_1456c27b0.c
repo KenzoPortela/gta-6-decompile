@@ -9,7 +9,7 @@ void sub_1456c27b0(struct class_1466aadb0 *a1)
     int32_t v1;
 
     v1 = a1->f0x404_32;
-    if (v1 < 2) {
+    if (__builtin_expect(!!(v1 < 2), 0)) {
         return;
     }
     sub_1456c27e0((void *)a1 + 1024, (void *)a1 + (int64_t)v1 * 80 + 960); return;
@@ -25,7 +25,7 @@ void sub_1456c27e0(struct s_1456c27e0_0 *a1, void *a2)
     v2 = (void *)a1 + 16;
     v3 = a2 + 80;
     v4 = (uint64_t)a1 + v1 * 80 + 16;
-    if ((uint64_t)v3 != v4) {
+    if (__builtin_expect(!!((uint64_t)v3 != v4), 0)) {
         do {
             v5 = v3 - 16;
             v6 = v3 + 64;

@@ -43,7 +43,7 @@ void class_14670cec0::vf5()
 {
     uint64_t v1;
 
-    if (this->f0x8_64 == 0) {
+    if (__builtin_expect(!!(this->f0x8_64 == 0), 0)) {
         v1 = ((uint64_t)(sub_140264850(((struct s_14005bce0_43 *)(*(uint64_u *)&g_146dd62e0)))));
         this->vt->vf1(this, v1, 1); return;
     }
@@ -60,7 +60,7 @@ void class_14670cec0::vf40(uint64_t a2, uint32_t a3)
     uint32_t v8, v9, v16, v18, v20;
     bool v10, v17, v22, v26;
     struct s_14017c310_0 *v11;
-    int64_t v19, v21, v23, v24, v25;
+    uint64_t v19, v21, v23, v24, v25;
     struct s_144c91850_33 *v27;
     uint8_t local_48[8];
 
@@ -101,7 +101,7 @@ void class_14670cec0::vf40(uint64_t a2, uint32_t a3)
             }
             v8 = *(uint32_u *)&g_14aaf3f28;
             for (;;) {
-                if ((v8 & 0x10000ff) == 0) {
+                if (__builtin_expect(!!((v8 & 0x10000ff) == 0), 1)) {
                     v9 = atomic_cas32((uint64_t)&g_14aaf3f28, v8, v8 | 0x1000000);
                     v10 = v8 == v9;
                     if (v8 != v9) {
@@ -310,7 +310,7 @@ uint64_t class_14670cec0::sub_144c91cd0(uint8_t a2)
                 v2 = (struct s_144c91cd0_32 *)this->f0x8_64;
                 v13 = ((uint64_t)*(uint32_u *)*(uint64_u *)(((char *)((void *)v2)) + 72) << 32) | *(uint32_u *)(((char *)((void *)v2)) + 56);
                 if (v13 != 0) {
-                    if (*(uint8_t *)(((char *)((void *)v2)) + 61) != 1) {
+                    if (__builtin_expect(!!(*(uint8_t *)(((char *)((void *)v2)) + 61) != 1), 1)) {
                         if (this->f0x9c_8 == 1) {
                             v2 = (struct s_144c91cd0_32 *)sub_144f82240(((struct s_1400716e0_0 *)(((char *)(v12)) + 168)), v13, this->f0x98_32, 2);
                         }
@@ -337,7 +337,7 @@ uint64_t class_14670cec0::sub_144c91de0(uint64_t a2)
     uint32_t v4, v5, v8, v10, v12, v21, v22;
     bool v6, v9, v14, v18;
     uint64_t v7, v19;
-    int64_t v11, v13, v15, v16, v17;
+    uint64_t v11, v13, v15, v16, v17;
     struct s_144c91de0_33 *v20;
     uint128_t v23;
     uint16_t v24;
@@ -371,7 +371,7 @@ uint64_t class_14670cec0::sub_144c91de0(uint64_t a2)
                     v11 = *(uint64_u *)&g_14aaf3f38;
                     v12 = v10;
                     for (;;) {
-                        if (v11 < 4294967296) {
+                        if (__builtin_expect(!!(v11 < 4294967296), 0)) {
                             pause();
                             v11 = *(uint64_u *)&g_14aaf3f38;
                         } else {

@@ -53,9 +53,9 @@ void sub_141152320(void)
     uint8_t local_8e[30];
 
     sub_144ec37c0(local_558);
-    v1 = *(uint8_t *)&g_14a9f3c7f;
     local_55c = 0;
-    if (v1 != 1) {
+    v1 = *(uint8_t *)&g_14a9f3c7f;
+    if (__builtin_expect(!!(v1 != 1), 1)) {
         sub_1411528f0(&g_14a9f03b0);
         return;
     }
@@ -249,7 +249,7 @@ L_b67:
     sub_144f86e10(local_478, v36);
     v43 = sub_144d9ff70(local_4b0, *(uint32_u *)&g_14a9f3c4c);
     v44 = sub_144d9ff70(local_4e8, v2);
-    if (*(uint64_u *)&local_478[32] == 0) {
+    if (__builtin_expect(!!(*(uint64_u *)&local_478[32] == 0), 0)) {
         v45 = 0;
     } else {
         v46 = f32_max_x86(0.0f, as_f32((uint32_t)sub_144d9ff70(local_478, sub_141152920(0))));
@@ -287,7 +287,7 @@ void sub_1411528f0(void *a1)
     struct s_1409519a0_0 *v1;
 
     v1 = (struct s_1409519a0_0 *)sub_144da31b0(a1 + 0x32e0);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_1409519a0(v1, 1, 0x7585d45d); return;
     }
     return;
@@ -295,7 +295,7 @@ void sub_1411528f0(void *a1)
 
 float sub_141152920(uint32_t a1)
 {
-    if (a1 > 3) {
+    if (__builtin_expect(!!(a1 > 3), 0)) {
         return 0.0f;
     }
     return *(float_u *)(g_149ed7be4 + ((uint64_t)a1 << 2));

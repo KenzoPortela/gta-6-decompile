@@ -88,7 +88,7 @@ void sub_14238fb70(struct s_14238fb70_0 *a1, struct s_14238fb70_1 *a2)
 
 void sub_14238fbc0(struct s_14238fbc0_0 *a1)
 {
-    int32_t v1, v2, v4, v5;
+    uint32_t v1, v2, v4, v5;
     uint64_t v3;
 
     if (a1->f0x4_32 < 2) {
@@ -347,7 +347,7 @@ break_b11:
 
 void sub_142390250(struct s_142390250_0 *a1, uint32_t a2, uint8_t a3, struct s_142390250_3 *a4)
 {
-    uint32_t v1, v3, v5, v6, v9, v11, v12, v13, v20, v21;
+    int32_t v1, v3, v5, v6, v9, v11, v12, v13, v20, v21;
     void *v2, *v7, *v10, *v17;
     uint128_t v4, v8;
     uint64_t v14, v18;

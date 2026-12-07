@@ -26,7 +26,7 @@ void sub_1404f35c0(struct class_14668b560 *a1)
 
     ((struct class_146678980 *)((struct class_146678980 *)a1))->vf1();
     v1 = (struct s_1404f35c0_32 *)a1->f0x40_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v2 = atomic_add32((uint64_t)&v1->f0x10_32, 0xffffffff);
         if (v2 == 1) {
             VCALL(v1, 0)(v1, 1);
@@ -41,7 +41,7 @@ void class_146678980::vf1()
     uint32_t v2;
 
     v1 = (struct s_1404f3600_32 *)this->f0x40_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v2 = atomic_add32((uint64_t)&v1->f0x10_32, 0xffffffff);
         if (v2 == 1) {
             VCALL(v1, 0)(v1, 1);

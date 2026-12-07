@@ -8,7 +8,7 @@ void sub_140987080(struct s_140987080_0 *a1, struct s_140987080_1 *a2)
     int32_t v1;
     void *v2;
 
-    if ((uint8_t)sub_140987100(a2) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_140987100(a2) == 0), 1)) {
         v1 = a1->f0x69e4_32;
         if (v1 <= 15) {
             a1->f0x69e4_32 = v1 + 1;

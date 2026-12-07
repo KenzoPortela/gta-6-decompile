@@ -12,7 +12,7 @@ void *sub_145ed01d0(uint64_t a1)
     uint32_t v8, v11, v15;
 
     v1 = *(ptr_u *)&g_149e40a68;
-    if ((uint32_t)a1 != 0) {
+    if (__builtin_expect(!!((uint32_t)a1 != 0), 0)) {
         v2 = v1->f0x118_16;
         if (v2 == 0) {
             return NULL;

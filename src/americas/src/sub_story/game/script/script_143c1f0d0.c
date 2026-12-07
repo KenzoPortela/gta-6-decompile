@@ -17,9 +17,9 @@ int32_t sub_143c1f0d0(uint32_t a1, uint32_t a2, uint32_t a3, void *a4)
 
     v1 = a4 + 8;
     v2 = *(uint32_u *)(*(uint64_u *)a4 + 24);
-    if (v2 > -191628996) {
+    if (__builtin_expect(!!(v2 > -191628996), 0)) {
         if (v2 > 1724962476) {
-            if (v2 == 1724962477) {
+            if (__builtin_expect(!!(v2 == 1724962477), 1)) {
                 return sub_143c1f6f0(a1, a2, a3, v1);
             }
             if (v2 == 1769042441) {

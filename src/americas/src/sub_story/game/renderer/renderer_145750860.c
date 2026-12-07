@@ -32,7 +32,7 @@ int32_t sub_1457508a0(uint32_t a1, struct s_1457508a0_1 *a2, uint32_t a3)
     } else if (a1 == 5) {
         v1 = (rax & 0xffffffffffffff00) | 1;
     } else {
-        if (a1 == 4 && a2 != NULL) {
+        if (__builtin_expect(!!(a1 == 4 && a2 != NULL), 0)) {
             v2 = a2->f0xd0_32;
             if ((v2 & 0x7ff) == 447) {
                 return sub_140c39da0((uint32_t)((int32_t)(v2 << 7) >> 25));

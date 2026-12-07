@@ -49,7 +49,7 @@ float sub_1405286b0(struct s_1405286b0_0 *a1)
         v8 = local_5c;
         if (v8 == 0x706e3c09 || v8 == 0x3546718c) {
             v9 = (struct s_1405286b0_34 *)sub_144d9f7c0(a1->f0x9c_32);
-            if (v9 != NULL && v9->f0x1490_f32 > 8.0f) {
+            if (__builtin_expect(!!(v9 != NULL && v9->f0x1490_f32 > 8.0f), 0)) {
                 v7 = 3.0f;
             }
         }
@@ -63,7 +63,7 @@ float sub_1405286b0(struct s_1405286b0_0 *a1)
             v7 = v7 * 8.0f;
         }
         v13 = (struct s_1405286b0_33 *)sub_144dd1230(a1->f0x9c_32);
-        if (v13 != NULL && (v13->f0x10_8 & 1) != 0) {
+        if (__builtin_expect(!!(v13 != NULL && (v13->f0x10_8 & 1) != 0), 0)) {
             v7 = f32_fma(f32_min_x86(1.0f, as_f32((uint32_t)v10) / as_f32((uint32_t)v11)), 0.5f - v7, v7);
         }
         v2 = as_u32(v7 * 90.0f);

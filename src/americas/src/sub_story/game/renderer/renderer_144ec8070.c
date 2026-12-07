@@ -15,8 +15,8 @@ int32_t sub_144ec8070(struct s_144ec8070_0 *a1, uint8_t a2)
     if ((a2 & 1) != 0) {
         v1 = a1->f0x18_16;
         if (v1 != 0) {
-            v2 = (void *)a1->f0x10_64;
             v3 = (uint64_t)v1 - 1;
+            v2 = (void *)a1->f0x10_64;
             v4 = 0;
             for (;;) {
                 v5 = sub_144ec80c0(*(uint64_u *)(v2 + (v4 << 3)), a2);
@@ -34,8 +34,8 @@ int8_t sub_144ec80c0(struct s_144ec80c0_0 *a1, uint8_t a2)
 {
     uint64_t v1;
 
-    if ((a2 & 1) != 0 && (*(uint32_u *)(*(uint64_u *)&g_148420a48 + ((uint32_t)((uint64_t)*(uint16_u *)(a1->f0x0_64 + 3348) * 3) << 4)) & 0x1c) == 16) {
-        if ((uint8_t)sub_144ec8110(a1) == 0) {
+    if (__builtin_expect(!!((a2 & 1) != 0 && (*(uint32_u *)(*(uint64_u *)&g_148420a48 + ((uint32_t)((uint64_t)*(uint16_u *)(a1->f0x0_64 + 3348) * 3) << 4)) & 0x1c) == 16), 1)) {
+        if (__builtin_expect(!!((uint8_t)sub_144ec8110(a1) == 0), 1)) {
             v1 = sub_144ec8180(a1);
             return (uint8_t)v1 ^ 1;
         }

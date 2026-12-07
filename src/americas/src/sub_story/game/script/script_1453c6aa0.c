@@ -10,8 +10,8 @@ void sub_1453c6aa0(void *a1, void *a2, void *a3, void *a4)
     uint128_t local_88;
     uint8_t local_78[16];
 
-    v1 = *(uint128_t *)a3;
     local_98 = *(uint128_t *)a2;
+    v1 = *(uint128_t *)a3;
     local_88 = v1;
     sub_1453c6cc0(local_78, &local_88, &local_98);
     v2 = *(uint128_t *)local_78;

@@ -20,14 +20,14 @@ uint64_t sub_144fefb40(struct s_144fefb40_0 *a1, uint128_t a2, uint64_t a3)
         } while (v3 >= 0.033333335f);
         a1->f0x8_f32 = v3;
         v4 = *(uint64_u *)(a1->f0x0_64 + 8);
-        if (v4 != (uint64_t)sub_144fefbd0) {
+        if (__builtin_expect(!!(v4 != (uint64_t)sub_144fefbd0), 0)) {
             ((fn_t)v4)(a1, v2, -0.033333335f);
         } else {
             sub_144fefbd0(a1);
         }
     }
     v5 = *(uint64_u *)(a1->f0x0_64 + 16);
-    if (v5 != (uint64_t)sub_145ecd780) {
+    if (__builtin_expect(!!(v5 != (uint64_t)sub_145ecd780), 0)) {
         return ((fn_t)v5)(a1, a3);
     }
     a1->f0x14_64 = a3;

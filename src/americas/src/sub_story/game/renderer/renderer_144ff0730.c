@@ -39,7 +39,7 @@ int32_t sub_144ff07c0(void *a1, uint16_t a2, void *a3)
     uint32_t v2;
     struct s_144ff0810_0 *v3;
 
-    if (a2 != 0) {
+    if (__builtin_expect(!!(a2 != 0), 1)) {
         v1 = 0;
         v2 = 0;
         for (;;) {

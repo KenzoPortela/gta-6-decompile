@@ -28,7 +28,7 @@ void class_1462ea350::dtor()
     this->vt = ((struct class_1462ea350_vtbl *)((void *)&g_1462ea350));
     v1 = this->f0x10_16;
     if (v1 == 0) {
-        if (this->f0x12_16 != 0) {
+        if (__builtin_expect(!!(this->f0x12_16 != 0), 0)) {
             v2 = this->f0x8_64;
             if (v2 != 0) {
                 sub_144d9c130(v2); return;

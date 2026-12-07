@@ -11,9 +11,9 @@ void sub_1453c72f0(void *a1, void *a2, uint64_t a3)
     void *v5, *v7, *v9, *v13, *v17, *v18, *v20, *v22, *v23, *v25, *v27, *v28, *v30, *v32, *v33, *v34,
         *v37, *v43, *v44, *v45, *v53, *v55, *v56, *v58, *v60, *v61, *v62, *v67, *v72, *v73, *v74;
     uint32_t v24, v36, v46, v48, v50, v65, v66, v76;
-    uint8_t v29, v51, v52, v57, v70, v77;
-    int8_t v35, v39, v41, v63, v69;
-    int32_t v47, v49, v64, v75;
+    int8_t v29, v51, v52, v57, v70, v77;
+    uint8_t v35, v39, v41, v63, v69;
+    uint32_t v47, v49, v64, v75;
     uint64_t local_178;
     uint8_t local_168[312];
 
@@ -40,7 +40,7 @@ void sub_1453c72f0(void *a1, void *a2, uint64_t a3)
                     *(ptr_u *)v3 = v7;
                     v9 = a1 + ((uint32_t)((uint64_t)v8 * 9) << 4) + 134;
                     v10 = *(uint16_u *)v9;
-                    if (v10 != 0xffff) {
+                    if (__builtin_expect(!!(v10 != 0xffff), 0)) {
                         v11 = v3;
                         v12 = v10;
                         for (;;) {
@@ -89,7 +89,7 @@ void sub_1453c72f0(void *a1, void *a2, uint64_t a3)
                     v23 = v22 + 138;
                     v24 = *(int8_t *)v23 - *(uint32_u *)(v4 - 8);
                     *(uint8_t *)v23 = v24;
-                    if (v24 == -2) {
+                    if (__builtin_expect(!!(v24 == -2), 1)) {
                         v25 = v22 + 134;
                         v26 = *(uint16_u *)v25;
                         v27 = a1 + ((uint32_t)((uint64_t)v26 * 9) << 4);
@@ -100,8 +100,8 @@ void sub_1453c72f0(void *a1, void *a2, uint64_t a3)
                             v31 = *(uint16_u *)v30;
                             v32 = a1 + ((uint32_t)((uint64_t)v31 * 9) << 4);
                             v33 = v32 + 134;
-                            *(uint16_u *)v30 = *(uint16_u *)v33;
                             *(uint16_u *)v33 = v26;
+                            *(uint16_u *)v30 = *(uint16_u *)v33;
                             v34 = v32 + 138;
                             v35 = *(uint8_t *)v34;
                             v36 = v35 > 0 ? (uint32_t)(uint8_t)v35 : 0;

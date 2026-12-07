@@ -30,7 +30,7 @@ void sub_145713fc0(struct class_146353a90 *a1)
     uint64_t v1;
 
     v1 = sub_145714090(a1, (void *)a1 + 112, 1);
-    if (v1 == 0 || (a1->f0x24_8 & 1) == 0) {
+    if (__builtin_expect(!!(v1 == 0 || (a1->f0x24_8 & 1) == 0), 0)) {
         v1 = a1->f0x208_64;
         sub_145309ff0(a1, 11);
         if (v1 == 0) {
@@ -64,7 +64,7 @@ uint64_t sub_145714090(struct s_145714090_0 *a1, struct s_145714090_1 *a2, uint8
     struct s_145714090_32 *v2;
     struct s_140d92fd0_0 *v3;
 
-    if (a3 == 0) {
+    if (__builtin_expect(!!(a3 == 0), 0)) {
         v1 = a1->f0x210_64;
     } else {
         v2 = (struct s_145714090_32 *)sub_140d914c0(*(uint64_u *)&g_149dc5c30 + 104, a2->f0x70_32);

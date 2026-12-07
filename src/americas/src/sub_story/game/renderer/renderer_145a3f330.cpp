@@ -75,7 +75,7 @@ int32_t class_1463012d0::vf1(uint64_t a2)
     }
     v13 = this->f0x10e8_64;
     v14 = (void *)(((uint64_t)this + 4247) & 0xfffffffffffffff0);
-    if (v13 != 0) {
+    if (__builtin_expect(!!(v13 != 0), 0)) {
         ((fn_t)v13)(v14);
     }
     v15 = ((char *)((void *)this)) + 4232;
@@ -171,14 +171,14 @@ int8_t sub_145a3f630(struct s_145a3f630_0 *a1, struct class_146302060 *a2)
                 v9 = v8 & v1;
                 v10 = a2->f0x58_64;
                 v11 = v9 * 112 + a1->f0x18_64;
-                if (v10 == 0) {
+                if (__builtin_expect(!!(v10 == 0), 1)) {
                     v12 = NULL;
                     v13 = 0;
                     v14 = 0;
                 } else {
                     v14 = a2->f0x68_64;
                     v12 = (void *)(((uint64_t)a2 + 23) & 0xfffffffffffffff0);
-                    if (v14 == 0) {
+                    if (__builtin_expect(!!(v14 == 0), 1)) {
                         v10 = *(uint64_u *)v12;
                         v12 = NULL;
                         v13 = 0;
@@ -189,10 +189,10 @@ int8_t sub_145a3f630(struct s_145a3f630_0 *a1, struct class_146302060 *a2)
                 }
                 v15 = (void *)(v11 + 104);
                 v16 = *(uint64_u *)v15;
-                if (v16 != 0) {
+                if (__builtin_expect(!!(v16 != 0), 0)) {
                     ((fn_t)v16)((v11 + 23) & 0xfffffffffffffff0, v16, v3);
                 }
-                if (v12 == NULL) {
+                if (__builtin_expect(!!(v12 == NULL), 0)) {
                     if (v10 == 0) {
                         *(uint128_u *)(v11 + 88) = 0;
                     } else {
@@ -233,17 +233,17 @@ void sub_145a3f7a0(struct s_145a3f7a0_0 *a1, uint32_t a2)
     v5 = (v4 >> 4) | v4;
     v6 = (v5 >> 8) | v5;
     v7 = ((v6 >> 16) | v6) + 1;
-    if (v2 >= v7) {
+    if (__builtin_expect(!!(v2 >= v7), 0)) {
         if (v2 == 0) goto L_b10;
         v8 = v2;
         v9 = (void *)a1->f0x10_64;
     } else {
         v10 = a1->f0x10_64;
-        if (v10 != 0) {
+        if (__builtin_expect(!!(v10 != 0), 0)) {
             sub_144d9c130(v10);
         }
         v11 = a1->f0x18_64;
-        if (v11 != 0) {
+        if (__builtin_expect(!!(v11 != 0), 0)) {
             sub_144d9c130(v11);
         }
         v12 = (uint64_t)v7 << 2;

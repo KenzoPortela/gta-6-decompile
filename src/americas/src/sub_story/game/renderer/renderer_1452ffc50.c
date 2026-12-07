@@ -24,7 +24,7 @@ uint64_t class_146309160__vf3(struct class_146309160 *self, uint32_t a2)
     void *v2, *v3, *v5;
     uint64_t v8;
 
-    if (a2 == 0) {
+    if (__builtin_expect(!!(a2 == 0), 0)) {
         return 0;
     }
     v1 = *(uint32_u *)(*(uint64_u *)((void *)self - 32) + ((uint64_t)(a2 % *(uint32_u *)((void *)self - 24)) << 2));
@@ -44,7 +44,7 @@ uint64_t class_146309160__vf3(struct class_146309160 *self, uint32_t a2)
         v4 = v6;
     }
     v7 = *(uint32_u *)(v5 + 4) & 0x3fffff;
-    if (v7 != 0x3fffff) {
+    if (__builtin_expect(!!(v7 != 0x3fffff), 1)) {
         v8 = *(uint64_u *)sub_144da24a0(v3, ((*(uint32_u *)((void *)self - 164) & 0x3f) << 22) | v7);
         return v8;
     }

@@ -10,8 +10,8 @@ void class_1465b7930::sub_145f05d30(uint64_t x1)
 
     this->f0x28c_32 = 0;
     v1 = this->f0x288_32;
-    if (v1 > -1287187390) {
-        if (v1 != 2124988888) {
+    if (__builtin_expect(!!(v1 > -1287187390), 0)) {
+        if (__builtin_expect(!!(v1 != 2124988888), 0)) {
             if (v1 == -1287187389 || v1 == -700727948) {
                 v2 = 3;
                 this->f0x28c_32 = v2;
@@ -19,7 +19,7 @@ void class_1465b7930::sub_145f05d30(uint64_t x1)
             return;
         }
     } else if (v1 != -1829379316 && v1 != -1786396413) {
-        if (v1 == -2074919087) {
+        if (__builtin_expect(!!(v1 == -2074919087), 0)) {
             v2 = 1;
             this->f0x28c_32 = v2;
         }

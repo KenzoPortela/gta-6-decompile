@@ -23,7 +23,7 @@ void sub_141fe6650(struct s_141fe6650_0 *a1, void *a2)
     v2 = *(uint64_u *)&local_79[81];
     a1->f0x70_64 = (uint64_t)sub_145220e00;
     a1->f0x78_64 = v2;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         ((fn_t)v2)(v1);
     }
     return;

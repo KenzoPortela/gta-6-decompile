@@ -8,7 +8,7 @@ int8_t sub_141f999c0(struct s_141f999c0_0 *a1, uint64_t a2, struct s_141f999c0_2
 {
     uint64_t v1;
 
-    if (a3->f0x10_32 != 10) {
+    if (__builtin_expect(!!(a3->f0x10_32 != 10), 1)) {
         return 0;
     }
     if (((uint8_t (*)(FD_ANYARGS))VCALL(a3, 23))(a3)   != 0 && a4->f0x14_8 != 1) {

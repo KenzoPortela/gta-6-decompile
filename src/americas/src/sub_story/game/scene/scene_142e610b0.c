@@ -69,7 +69,7 @@ void *sub_142e610b0(struct s_142e610b0_0 *a1, uint64_t a2)
         }
         v13 = v11;
     } while (v13 > 0);
-    if ((uint64_t)v12 != (uint64_t)v3 + ((uint32_t)((uint64_t)v2 * 3) << 4) && *(uint64_u *)v12 == a2) {
+    if (__builtin_expect(!!((uint64_t)v12 != (uint64_t)v3 + ((uint32_t)((uint64_t)v2 * 3) << 4) && *(uint64_u *)v12 == a2), 0)) {
         return v12 + 16;
     }
     return NULL;

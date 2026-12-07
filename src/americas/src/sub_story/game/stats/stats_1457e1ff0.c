@@ -20,7 +20,7 @@ uint64_t sub_1457e1ff0(struct s_1457e1ff0_0 *a1, uint32_t a2, struct s_1457e20e0
     uint64_t v3, v4;
 
     v1 = a1->f0x12c_32;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = (void *)a1->f0x130_64;
         v3 = ((uint64_t)v1 << 4) + (uint64_t)v2;
         for (;;) {
@@ -59,7 +59,7 @@ void sub_1457e20e0(struct s_1457e20e0_0 *a1)
     struct s_1450cb0e0_0 *v1;
 
     v1 = (struct s_1450cb0e0_0 *)a1->f0x60_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_1450cb0e0(v1, (void *)a1 + 96);
     }
     a1->f0x60_64 = 0;

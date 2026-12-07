@@ -7,7 +7,7 @@ uint64_t class_1465a8b50::sub_1441176f0()
 {
     uint64_t v1, v6, v8;
     uint8_t v2;
-    uint32_t v3, v4, v5, v9, v10, v11, v12, v13;
+    int32_t v3, v4, v5, v9, v10, v11, v12, v13;
     void *v7;
 
     v1 = this->f0x8_64 & 0xfffffffffffffff0;
@@ -15,7 +15,7 @@ uint64_t class_1465a8b50::sub_1441176f0()
         return v1;
     }
     v2 = *(uint8_t *)(v1 + 48);
-    if (v2 == 2) {
+    if (__builtin_expect(!!(v2 == 2), 0)) {
         v3 = this->f0x10_32;
         if ((int8_t)v3 < 0) {
             v1 = v3;
@@ -44,14 +44,14 @@ uint64_t class_1465a8b50::sub_1441176f0()
         }
         this->f0x10_32 = (uint32_t)v1 | 0x800;
         v1 = this->f0x28_64 | this->f0x18_64;
-        if (v1 == 0) {
+        if (__builtin_expect(!!(v1 == 0), 1)) {
             return v1;
         }
         v6 = this->f0x30_64;
         v7 = ((char *)((void *)this)) + 24;
         v8 = 11;
     } else {
-        if (v2 != 3) {
+        if (__builtin_expect(!!(v2 != 3), 0)) {
             return v2;
         }
         v9 = this->f0x10_32;
@@ -60,7 +60,7 @@ uint64_t class_1465a8b50::sub_1441176f0()
         } else {
             v10 = v9 | 0x20;
             this->f0x10_32 = v10;
-            if ((this->f0x28_64 | this->f0x18_64) == 0) {
+            if (__builtin_expect(!!((this->f0x28_64 | this->f0x18_64) == 0), 0)) {
                 v1 = v10;
             } else {
                 ((fn_t)this->f0x30_64)(((char *)((void *)this)) + 24, 5);

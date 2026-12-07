@@ -9,10 +9,10 @@ void sub_1455bcc00(uint8_t a1)
     uint64_t v1;
     void *v2;
 
-    if (a1 != 69) {
+    if (__builtin_expect(!!(a1 != 69), 0)) {
         if (a1 != 205) {
             if (a1 != 197) {
-                if (a1 != 77) {
+                if (__builtin_expect(!!(a1 != 77), 1)) {
                     return;
                 }
                 v1 = 1;

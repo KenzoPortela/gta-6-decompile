@@ -35,7 +35,7 @@ void sub_14157f6b0(struct s_14157f6b0_0 *a1, struct s_14157f6b0_1 *a2)
     do {
         v4 = *(ptr_u *)(a1->f0x10_64 + (v2 << 3));
         if (v4 == NULL) goto continue_b15;
-        if (v4->f0x96_8 == 4) {
+        if (__builtin_expect(!!(v4->f0x96_8 == 4), 0)) {
             v5 = a2->f0xc_32;
             if (v5 == 0) goto continue_b15;
             v6 = v4->f0x80_32;
@@ -125,7 +125,7 @@ void sub_14157f800(void *a1, uint32_t a2, struct s_14157f800_2 *a3)
 
 struct s_14157f920_0 *sub_14157f920(struct s_14157f920_0 *a1, struct s_14157f920_1 *a2)
 {
-    if (a1->f0x10_8 != a2->f0x10_8) {
+    if (__builtin_expect(!!(a1->f0x10_8 != a2->f0x10_8), 0)) {
         sub_145206190(a1);
         a1->f0x10_8 = a2->f0x10_8;
         sub_14157fa50(a1, a2);
@@ -137,7 +137,7 @@ struct s_14157f920_0 *sub_14157f920(struct s_14157f920_0 *a1, struct s_14157f920
 
 void sub_14157f970(struct s_14157f970_0 *a1, void *a2)
 {
-    uint8_t v1;
+    int8_t v1;
     uint8_t local_10[16];
 
     v1 = a1->f0x10_8;
@@ -181,7 +181,7 @@ struct s_14157f9f0_0 *sub_14157f9f0(struct s_14157f9f0_0 *a1, struct s_14157f9f0
         a1->f0x9_8 = a2->f0x9_8;
         v2 = a2->f0x8_8;
         a1->f0x8_8 = v2;
-        if (v1 != 0) {
+        if (__builtin_expect(!!(v1 != 0), 0)) {
             sub_14258e8b0(sub_144d9eda0() + 0x16960, v1, v2);
         }
     }
@@ -190,7 +190,7 @@ struct s_14157f9f0_0 *sub_14157f9f0(struct s_14157f9f0_0 *a1, struct s_14157f9f0
 
 void sub_14157fa50(struct s_14157fa50_0 *a1, void *a2)
 {
-    uint8_t v1;
+    int8_t v1;
     uint8_t local_10[16];
 
     v1 = a1->f0x10_8;

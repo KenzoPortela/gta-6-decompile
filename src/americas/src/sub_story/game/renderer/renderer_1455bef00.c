@@ -11,7 +11,7 @@ void *sub_1455bef00(uint8_t a1)
     void *v1, *v3;
     uint32_t v2;
 
-    if (*(uint8_t *)&g_14876a0d8 != 1) {
+    if (__builtin_expect(!!(*(uint8_t *)&g_14876a0d8 != 1), 0)) {
         v1 = (void *)&g_14876a850;
     } else {
         v2 = *(uint32_u *)&g_14876a128;

@@ -12,8 +12,8 @@ void sub_1454b3370(struct s_1454b3370_0 *a1, void *a2, uint32_t a3)
     if (a3 == 0) {
         return;
     }
-    v1 = a1->f0x0_32;
     v2 = (uint64_t)a3 << 2;
+    v1 = a1->f0x0_32;
     v3 = a1->f0x4_32;
     v4 = 0;
     do {
@@ -22,7 +22,7 @@ void sub_1454b3370(struct s_1454b3370_0 *a1, void *a2, uint32_t a3)
             goto continue_b5;
         }
         v6 = a2 + v4;
-        if (*(uint32_u *)v6 == 0) {
+        if (__builtin_expect(!!(*(uint32_u *)v6 == 0), 0)) {
             v5 = v3;
         } else {
             v7 = v3 + 1;

@@ -12,7 +12,7 @@ uint128_t sub_144fcace0(struct s_144fcace0_0 *a1, void *a2)
     uint8_t local_28[32];
 
     v1 = *(uint64_u *)(a1->f0x0_64 + 568);
-    if (v1 != (uint64_t)class_14646fe50__vf71) {
+    if (__builtin_expect(!!(v1 != (uint64_t)class_14646fe50__vf71), 0)) {
         ((fn_t)v1)(a1, local_28);
     } else {
         class_14646fe50__vf71((struct class_14646fe50 *)a1, local_28);

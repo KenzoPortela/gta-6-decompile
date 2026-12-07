@@ -51,7 +51,7 @@ int32_t sub_144d46a20(uint64_t a1, struct s_144d46a20_1 *a2, uint64_t a3, uint64
     v5 = local_20;
     v6 = v4->f0x0_32;
     if ((v6 & 0x1e) >= 10) {
-        if ((v6 >> 9) & 1) {
+        if (__builtin_expect(!!((v6 >> 9) & 1), 0)) {
             sub_141a1bbd0(v4);
         } else {
             sub_145282af0(v4);
@@ -103,7 +103,7 @@ int32_t sub_144d46ae0(uint64_t a1, struct s_144d46ae0_1 *a2, uint64_t a3, uint64
     v5 = local_20;
     v6 = v4->f0x0_32;
     if ((v6 & 0x1e) >= 10) {
-        if ((v6 >> 9) & 1) {
+        if (__builtin_expect(!!((v6 >> 9) & 1), 0)) {
             sub_141a1bbd0(v4);
         } else {
             sub_145282af0(v4);
@@ -188,7 +188,7 @@ void sub_144d46c20(struct s_144d46c20_0 *a1, uint8_t a2)
 
     if (a1 != NULL) {
         v1 = (struct s_144d46c20_32 *)a1->f0x88_64;
-        if (v1 != NULL && (int8_t)v1->f0x6a_8 <= -1) {
+        if (__builtin_expect(!!(v1 != NULL && (int8_t)v1->f0x6a_8 <= -1), 1)) {
             v1->f0xb8_32 = ((uint32_t)a2 << 11) | (v1->f0xb8_32 & 0xfffff7ff);
         }
     }

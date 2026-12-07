@@ -12,7 +12,7 @@ void sub_1413ce7e0(struct class_1465cf020 *a1, void *a2, struct s_1413ce7e0_2 *a
     void *v3;
     float v8, v9, v10, v16, v18, v21;
     bool v11;
-    uint32_t v17, v19, v20;
+    int32_t v17, v19, v20;
     uint128_t local_78;
     uint128_t local_68;
 
@@ -39,7 +39,7 @@ void sub_1413ce7e0(struct class_1465cf020 *a1, void *a2, struct s_1413ce7e0_2 *a
     v16 = as_f32((uint32_t)-(int32_t)v11 & as_u32(v10));
     a3->f0x8_32 = v15;
     a3->f0x10_32 = 0;
-    if (as_f32((uint32_t)v12) >= v16) {
+    if (__builtin_expect(!!(as_f32((uint32_t)v12) >= v16), 1)) {
         v17 = 0x3f800000;
         a3->f0x10_32 = v17;
     } else if (as_f32((uint32_t)v13) > v16) {
@@ -48,7 +48,7 @@ void sub_1413ce7e0(struct class_1465cf020 *a1, void *a2, struct s_1413ce7e0_2 *a
         a3->f0x10_32 = v19;
     }
     a3->f0x14_32 = 0;
-    if (as_f32((uint32_t)v14) >= v16) {
+    if (__builtin_expect(!!(as_f32((uint32_t)v14) >= v16), 1)) {
         v20 = 0x3f800000;
     } else {
         if (!(as_f32((uint32_t)v15) > v16)) {

@@ -8,7 +8,7 @@ int8_t sub_14586d520(struct s_14586d520_0 *a1)
     uint8_t v1, v2;
 
     v1 = a1->f0xb34_8;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         if (v1 != 1) {
             return 0;
         }

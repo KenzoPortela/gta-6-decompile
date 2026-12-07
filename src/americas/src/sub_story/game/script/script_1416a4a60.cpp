@@ -10,7 +10,7 @@
 int32_t class_1464078d0::vf28()
 {
     if ((uint8_t)sub_1416a4ad0(this->f0xd0_32) != 0) {
-        if ((uint8_t)sub_145311e80(((struct s_1401013c0_1 *)(((char *)((void *)this)) + 288))) == 0) {
+        if (__builtin_expect(!!((uint8_t)sub_145311e80(((struct s_1401013c0_1 *)(((char *)((void *)this)) + 288))) == 0), 0)) {
             return 1;
         }
     }
@@ -38,7 +38,7 @@ void sub_1416a4af0(struct class_1464078d0 *a1)
 
     v1 = a1->f0x148_32;
     v2 = (uint64_t)v1 & 0x1ffff;
-    if (v2 == 0x1ffff) {
+    if (__builtin_expect(!!(v2 == 0x1ffff), 1)) {
         return;
     }
     v3 = ((struct s_140001440_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v1 >> 17) & 0x1f) << 3))));

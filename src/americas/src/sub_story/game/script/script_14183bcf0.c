@@ -29,7 +29,7 @@ void sub_14183bd10(void *a1, uint32_t a2, uint32_t a3)
 
 uint64_t sub_14183bd50(struct s_14183bd50_0 *a1, void *a2, uint32_t a3, struct s_14017c310_0 *a4)
 {
-    uint32_t v1, v2, v3, v10, v11;
+    int32_t v1, v2, v3, v10, v11;
     void *v4, *v5, *v9, *v13;
     uint64_t v6, v8, v12;
     struct s_14183bd50_32 *v7;

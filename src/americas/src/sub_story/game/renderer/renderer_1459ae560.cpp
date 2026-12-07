@@ -38,7 +38,7 @@ void sub_1459ae600(void *a1, void *a2, void *a3, void *a4)
 
     v1 = as_f32((uint32_t)*(uint128_t *)a3);
     v2 = as_f32((uint32_t)*(uint128_t *)a2);
-    if (v1 > v2) {
+    if (__builtin_expect(!!(v1 > v2), 0)) {
         v3 = v1 - v2;
     } else {
         v4 = as_f32((uint32_t)*(uint128_t *)a4);

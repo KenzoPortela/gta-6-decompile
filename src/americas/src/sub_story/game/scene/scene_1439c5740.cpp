@@ -26,8 +26,8 @@ void class_146563050::vf1(uint32_t a2)
     } else {
         v6 = a2;
         v7 = ((char *)((void *)this)) + 56;
-        v8 = (v6 << 4) + (v6 << 7);
         v9 = ((uint64_t)v1 << 4) + ((uint64_t)v1 << 7);
+        v8 = (v6 << 4) + (v6 << 7);
         do {
             v10 = ((char *)(v7)) + v9;
             *(uint32_u *)(((char *)(v10)) + 40) = 0;

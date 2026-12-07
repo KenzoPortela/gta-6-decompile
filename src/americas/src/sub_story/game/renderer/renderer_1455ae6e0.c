@@ -15,11 +15,11 @@ struct s_1455ae6e0_1 *sub_1455ae6e0(struct s_1455ae6e0_0 *a1, struct s_1455ae6e0
         return NULL;
     }
     v1 = a1->f0x4_32;
-    if (v1 == a1->f0x0_32) {
+    if (__builtin_expect(!!(v1 == a1->f0x0_32), 0)) {
         return NULL;
     }
     v2 = (void *)a1->f0x8_64;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 1)) {
         v3 = (uint64_t)v1 << 3;
         v4 = 0;
         do {

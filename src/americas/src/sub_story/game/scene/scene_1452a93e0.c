@@ -53,8 +53,8 @@ int16_t sub_1452a93e0(void)
             }
         }
     }
-    v21 = *(uint16_u *)&g_149975a00;
     v22 = *(uint16_u *)&g_149975a04;
+    v21 = *(uint16_u *)&g_149975a00;
     if (v21 == v22) {
         return v22;
     }

@@ -59,7 +59,7 @@ void sub_143b77990(uint32_t a1)
             v13 = *(uint64_u *)&g_1492823f0;
             v14 = v12;
             for (;;) {
-                if (v13 < 4294967296) {
+                if (__builtin_expect(!!(v13 < 4294967296), 0)) {
                     pause();
                     v13 = *(uint64_u *)&g_1492823f0;
                 } else {

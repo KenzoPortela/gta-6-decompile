@@ -21,8 +21,8 @@ int8_t sub_142e423a0(void *a1)
         return 0;
     }
     v2 = *(ptr_u *)&g_14a01e800;
-    v3 = *(ptr_u *)&g_14abbe8c8;
     v4 = (uint64_t)v1 * 56 + (uint64_t)v2;
+    v3 = *(ptr_u *)&g_14abbe8c8;
     do {
         v5 = v2->f0x24_32;
         if (v5 == 0) goto continue_142e42454;

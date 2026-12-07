@@ -24,7 +24,7 @@ void sub_142e66370(struct s_142e66370_0 *a1)
             v7 = 0;
             do {
                 v8 = v4 + v7;
-                if (v8 != NULL) {
+                if (__builtin_expect(!!(v8 != NULL), 0)) {
                     v9 = v2 + v7;
                     *(uint32_u *)v8 = *(uint32_u *)v9;
                     *(uint64_u *)(v8 + 4) = *(uint64_u *)(v9 + 4);
@@ -127,8 +127,8 @@ void sub_142e665b0(uint32_t a1)
         *(v256_u *)(v7 - 68) = *(v256_u *)(v7 + 60);
         *(v256_u *)(v7 - 96) = *(v256_u *)(v7 + 32);
         *(v256_u *)(v7 - 128) = *(v256_u *)v7;
-        v6 = (uint32_t)*(uint16_u *)&g_14a4dc038 - 1;
         v4 = (uint32_t)v4 + 1;
+        v6 = (uint32_t)*(uint16_u *)&g_14a4dc038 - 1;
         v3 = v3 + 128;
     }
     *(uint16_u *)&g_14a4dc038 = v6;

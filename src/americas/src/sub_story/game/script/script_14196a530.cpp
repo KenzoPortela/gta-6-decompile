@@ -12,7 +12,7 @@ void class_146530c90::dtor()
 
 void class_146530c88::sub_14196a550(struct class_146530c90 *a2)
 {
-    if ((uint8_t)((struct class_146530c90 *)(a2))->sub_14196a5f0(((struct s_140040120_33 *)(((char *)((void *)this)) + 32))) != 0) {
+    if (__builtin_expect(!!((uint8_t)((struct class_146530c90 *)(a2))->sub_14196a5f0(((struct s_140040120_33 *)(((char *)((void *)this)) + 32))) != 0), 0)) {
         return;
     }
     ((struct class_146530c90 *)(a2))->sub_14196a590(((struct s_140040120_33 *)(((char *)((void *)this)) + 48))); return;
@@ -25,7 +25,7 @@ void class_146530c90::sub_14196a590(struct s_140040120_33 *a2)
     uint64_t v4, v5;
 
     v1 = a2->f0x8_16;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return;
     }
     v2 = (void *)a2->f0x0_64;

@@ -42,7 +42,7 @@ int32_t sub_141482270(struct s_141482430_0 *a1, struct s_141482270_1 *a2)
 
 void sub_1414822d0(void *a1, uint8_t a2)
 {
-    if ((((a2 & 4) == 0) & (a1 != NULL)) == 1) {
+    if (__builtin_expect(!!((((a2 & 4) == 0) & (a1 != NULL)) == 1), 1)) {
         *(uint8_t *)&g_14958865a = 1;
     }
     return;
@@ -75,8 +75,8 @@ int32_t sub_1414822f0(struct s_141482430_0 *a1, struct s_1414822f0_1 *a2)
         if (v4 == 0) {
             return 0;
         }
-        v5 = (void *)v2->f0x18_64;
         v6 = *(ptr_u *)&g_14ab83ec0;
+        v5 = (void *)v2->f0x18_64;
         v7 = (uint64_t)v4 << 2;
         v8 = 0;
         for (;;) {

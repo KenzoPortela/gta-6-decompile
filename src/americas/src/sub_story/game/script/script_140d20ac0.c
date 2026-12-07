@@ -4,11 +4,11 @@
 
 int32_t sub_140d20ac0(struct s_140d20ac0_0 *a1, void *a2)
 {
-    int32_t v1;
+    uint32_t v1;
     uint32_t v2;
 
     v1 = a1->f0x1c_32;
-    if (((v1 < 0) | (uint8_t)sub_140d20b00((uint32_t)v1)) != 0) {
+    if (__builtin_expect(!!(((v1 < 0) | (uint8_t)sub_140d20b00((uint32_t)v1)) != 0), 0)) {
         v2 = 0;
     } else {
         v2 = *(uint32_u *)(a1->f0x50_64 + 16);

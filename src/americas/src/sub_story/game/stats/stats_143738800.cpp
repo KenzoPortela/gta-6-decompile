@@ -14,7 +14,7 @@ uint64_t class_1464ec9c0::vf7()
     uint8_t local_48[72];
 
     v1 = this->f0x18_16;
-    if (v1 > 8 || v1 == 0) {
+    if (__builtin_expect(!!(v1 > 8 || v1 == 0), 0)) {
         return 0xffffffff;
     }
     v2 = (void *)this->f0x10_64;
@@ -31,8 +31,8 @@ uint64_t class_1464ec9c0::vf7()
     }
     v6 = *(uint64_u *)&g_146df5b88;
     v7 = (uint64_t)(uint32_t)v6 * 0x5cdcfaa7 + (v6 >> 32);
-    *(uint64_u *)&g_146df5b88 = v7;
     v8 = (uint32_t)v7 & 0x7fff;
+    *(uint64_u *)&g_146df5b88 = v7;
     v9 = v4 * 3.051851e-5f * (float)v8;
     v10 = 0.0f;
     v11 = 0;

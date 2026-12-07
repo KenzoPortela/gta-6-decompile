@@ -17,7 +17,7 @@ int8_t sub_1455ac580(uint8_t a1, struct s_1455ac580_1 *a2)
     v4 = v2 >> 24;
     v5 = (v3 == v4) | (a1 != 0);
     v6 = v5;
-    if (v5 != 1) {
+    if (__builtin_expect(!!(v5 != 1), 1)) {
         v7 = 1;
     } else {
         if (a2 == NULL) {

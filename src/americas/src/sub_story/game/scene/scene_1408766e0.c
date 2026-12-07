@@ -51,7 +51,7 @@ void sub_1408766e0(uint32_t a1)
             v13 = v5;
         }
         v24 = v18 - 1;
-        if (v24 == (uint32_t)v13) {
+        if (__builtin_expect(!!(v24 == (uint32_t)v13), 1)) {
             v4 = v6;
             v5 = v13;
         } else {

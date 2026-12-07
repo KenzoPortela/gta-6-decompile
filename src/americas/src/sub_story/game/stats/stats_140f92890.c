@@ -33,8 +33,8 @@ void sub_140f92890(void *a1, void *a2, void *a3, uint64_t a4, uint64_t a5, uint6
             *(uint64_u *)&local_188[24] = v8;
             *(ptr_u *)&local_188[40] = a3;
             v11 = (uint32_t)v10 & 1;
-            v12 = v11 - 1;
             v13 = -v11;
+            v12 = v11 - 1;
             local_108 = *(uint128_t *)(v8 & 0xfffffffffffffff0);
             v14 = (int32_t)((uint64_t)v10 - 1) >> 1;
             v15 = (int32_t)((uint32_t)v10 << 30) >> 31;

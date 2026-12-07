@@ -8,7 +8,7 @@ void *sub_1453f8b90(struct s_1453f8b90_0 *a1)
 {
     uint32_t v1;
 
-    if ((a1->f0x224_8 & 4) == 0) {
+    if (__builtin_expect(!!((a1->f0x224_8 & 4) == 0), 0)) {
         return sub_140233a50(*(uint64_u *)(*(uint64_u *)((a1->f0x8_64 & 0xfffffffffffffff0) + 32) + 96));
     }
     v1 = a1->f0x264_32;

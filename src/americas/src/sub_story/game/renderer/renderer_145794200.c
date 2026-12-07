@@ -26,7 +26,7 @@ int8_t sub_145794210(struct s_145794210_0 *a1, uint16_t a2, struct s_145794210_2
 {
     bool v1;
 
-    if (a5 != 0) {
+    if (__builtin_expect(!!(a5 != 0), 0)) {
         v1 = a1->f0xa6_16 <= a3->f0xa6_16;
     } else {
         v1 = a2 <= a4;
@@ -38,10 +38,10 @@ int32_t sub_145794230(struct s_145794230_0 *a1, struct s_145794230_1 *a2, struct
 {
     uint64_t rax;
 
-    if ((void *)a1 == a2) {
+    if (__builtin_expect(!!((void *)a1 == a2), 1)) {
         return 0;
     }
-    if ((a1->f0xe1_8 & 0x20) == 0 || (a2->f0xe1_8 & 0x20) != 0) {
+    if (__builtin_expect(!!((a1->f0xe1_8 & 0x20) == 0 || (a2->f0xe1_8 & 0x20) != 0), 1)) {
         return sub_145794540(a1, a2);
     }
     if (a3 != NULL) {
@@ -68,7 +68,7 @@ int32_t sub_145794290(struct s_145794290_0 *a1, struct s_145794290_1 *a2, void *
     a1->f0x178_32 = a2->f0x16c_32;
     a1->f0xe0_64 = a1->f0xe0_64 | a2->f0xe0_64;
     v2 = a2->f0x158_16;
-    if (a1->f0x158_16 < v2) {
+    if (__builtin_expect(!!(a1->f0x158_16 < v2), 0)) {
         a1->f0x158_16 = v2;
         VCALL(a2, 4)(a2, local_38);
         *(uint128_t *)((void *)a1 + 320) = *(uint128_t *)local_38;
@@ -82,12 +82,12 @@ int32_t sub_145794290(struct s_145794290_0 *a1, struct s_145794290_1 *a2, void *
         }
     }
     v3 = sub_144f3a220(a2->f0x100_32);
-    if (v3 == 0) {
+    if (__builtin_expect(!!(v3 == 0), 0)) {
         v3 = sub_144f3a220(a1->f0x100_32);
     }
     sub_1419bac20((void *)a1 + 240, v3);
     v4 = (struct s_145524260_1 *)sub_144de7c70(a2->f0x118_32);
-    if (v4 == NULL) {
+    if (__builtin_expect(!!(v4 == NULL), 0)) {
         v4 = (struct s_145524260_1 *)sub_144de7c70(a1->f0x118_32);
     }
     sub_145524260((void *)a1 + 264, v4);
@@ -106,7 +106,7 @@ int8_t sub_145794440(struct s_145794440_0 *a1, struct s_145794440_1 *a2)
 
     v1 = a1->f0xc0_32;
     v2 = a2->f0xc0_32;
-    if ((v1 | v2) == 0) {
+    if (__builtin_expect(!!((v1 | v2) == 0), 0)) {
         v3 = sub_144f3a220(a1->f0x100_32);
         if (v3 == 0) {
             return 0;
@@ -132,7 +132,7 @@ int8_t sub_145794440(struct s_145794440_0 *a1, struct s_145794440_1 *a2)
             if (v6 != 0) {
                 if (v6 == sub_144f3a220(a2->f0x100_32)) {
                     v7 = sub_14164f6c0(a1->f0x118_32, a2->f0x118_32);
-                    if ((uint8_t)v7 != 0) {
+                    if (__builtin_expect(!!((uint8_t)v7 != 0), 0)) {
                         return 1;
                     }
                 }

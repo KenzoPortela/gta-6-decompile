@@ -89,7 +89,7 @@ void sub_143346000(struct s_143346000_0 *a1, uint32_t a2)
                     v24 = *(uint128_t *)v23;
                     v25 = movemask8x16(v_select8x16(v24, v_neg8x16(v24), v24) & v_ne8x16(v24, 0));
                     v26 = v25 == 0 ? 16 : ctz32(v25);
-                    if (v17 != v18) {
+                    if (__builtin_expect(!!(v17 != v18), 0)) {
                         if (v26 == 0) break;
                         v27 = v20 - 1;
                         v28 = v23 + 16;
@@ -130,8 +130,8 @@ void sub_143346000(struct s_143346000_0 *a1, uint32_t a2)
                     if (v41 != (uint32_t)v29) {
                         v42 = (uint32_t)v29;
                         *(uint8_t *)(v23 + v42) = *(uint8_t *)(v23 + v41);
-                        v43 = v23 + (uint64_t)v41 * 96;
                         v44 = v23 + v42 * 96;
+                        v43 = v23 + (uint64_t)v41 * 96;
                         *(uint32_u *)(v44 + 16) = *(uint32_u *)(v43 + 16);
                         v45 = *(v256_u *)(v43 + 48);
                         *(v256_u *)(v44 + 24) = *(v256_u *)(v43 + 24);

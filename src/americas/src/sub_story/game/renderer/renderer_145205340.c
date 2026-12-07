@@ -31,7 +31,7 @@ void sub_145205390(struct s_145205390_0 *a1, struct s_145205390_1 *a2)
     struct s_145205390_33 *v2;
 
     v1 = (struct s_145205390_32 *)a2->f0x30_64;
-    if (a1->f0x10_64 == (uint64_t)a2) {
+    if (__builtin_expect(!!(a1->f0x10_64 == (uint64_t)a2), 0)) {
         a1->f0x10_64 = (uint64_t)v1;
     }
     v2 = (struct s_145205390_33 *)a2->f0x28_64;

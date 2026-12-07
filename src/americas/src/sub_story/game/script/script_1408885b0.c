@@ -24,7 +24,7 @@ void sub_1408885b0(struct s_1408885b0_0 *a1, uint128_t a2, uint128_t a3, void *a
         v7 = v5;
     }
     v8 = as_f32((uint32_t)v5) < 0.0f;
-    if ((v6 & 1) != 0) {
+    if (__builtin_expect(!!((v6 & 1) != 0), 1)) {
         v9 = 0x3f800000;
     } else {
         v9 = v3;

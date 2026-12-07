@@ -59,7 +59,7 @@ void sub_142c15f80(void *a1, uint8_t a2)
                 *(uint32_u *)a1 = v9;
                 return;
             }
-            if ((uint8_t)v11 == a2) {
+            if (__builtin_expect(!!((uint8_t)v11 == a2), 0)) {
                 v9 = *(uint32_u *)(v2 + v14);
                 *(uint32_u *)a1 = v9;
                 return;

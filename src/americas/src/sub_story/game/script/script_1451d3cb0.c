@@ -25,7 +25,7 @@ int8_t sub_1451d3cb0(void *a1, void *a2)
         for (;;) {
             v5 = v3 == (uint64_t)a1;
             v1 = (struct s_1451d3cb0_32 *)(((uint64_t)v1 & 0xffffffffffffff00) | (uint8_t)v5);
-            if (v5) {
+            if (__builtin_expect(!!(v5), 1)) {
                 return (uint64_t)v1;
             }
             if (v4 == 0) {

@@ -20,11 +20,11 @@ void *sub_141857430(struct s_141857430_0 *a1, uint16_t a2, void *a3, uint64_t a4
         a1 = NULL;
     } else {
         v4 = (uint32_t)a2 << 5;
-        if ((uint32_t)a4 == 0) {
+        if (__builtin_expect(!!((uint32_t)a4 == 0), 0)) {
             for (;;) {
                 if (v2 == 0 || a1->f0x10_64 == v2) {
                     v5 = a1->f0x18_8;
-                    if ((v1 == 0 || (v5 & 1) != 0) && (uint8_t)((v5 & 2) == 0) != v3 && (v6 = a1->f0x0_64, ((v6 == (uint64_t)a3) | (((uint64_t)a3 | v6) == 0)) != 0)) {
+                    if (__builtin_expect(!!((v1 == 0 || (v5 & 1) != 0) && (uint8_t)((v5 & 2) == 0) != v3 && (v6 = a1->f0x0_64, ((v6 == (uint64_t)a3) | (((uint64_t)a3 | v6) == 0)) != 0)), 1)) {
                         return (void *)a1;
                     }
                 }

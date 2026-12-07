@@ -4,9 +4,9 @@
 
 int32_t sub_1439c5600(int32_t a1)
 {
-    if (a1 > -391826309) {
-        if (a1 > 1201219362) {
-            if (a1 == 1201219363) {
+    if (__builtin_expect(!!(a1 > -391826309), 0)) {
+        if (__builtin_expect(!!(a1 > 1201219362), 0)) {
+            if (__builtin_expect(!!(a1 == 1201219363), 1)) {
                 return 5;
             }
             if (a1 == 1352478086) {
@@ -16,7 +16,7 @@ int32_t sub_1439c5600(int32_t a1)
                 return 11;
             }
         } else {
-            if (a1 == -391826308) {
+            if (__builtin_expect(!!(a1 == -391826308), 0)) {
                 return 1;
             }
             if (a1 == 487435928) {

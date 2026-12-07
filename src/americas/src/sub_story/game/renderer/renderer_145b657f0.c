@@ -5,7 +5,7 @@
 
 void sub_145b657f0(struct s_145b657f0_0 *a1, uint32_t a2)
 {
-    uint32_t v1, v2, v3, v9, v10, v11, v12, v15, v20, v21;
+    int32_t v1, v2, v3, v9, v10, v11, v12, v15, v20, v21;
     void *v4, *v7, *v18;
     uint64_t v5, v6, v13, v14, v16, v17, v22;
     uint128_t v8, v19;
@@ -31,7 +31,7 @@ void sub_145b657f0(struct s_145b657f0_0 *a1, uint32_t a2)
                 v15 = (*(uint32_u *)v14 >> 7) & v12;
                 if ((v2 < v15 ? v11 : 0) + (v2 - v15) <= (v1 < v15 ? v11 : 0) + (v1 - v15)) break;
                 v13 = v13 + 1;
-                if (v10 == v13) {
+                if (__builtin_expect(!!(v10 == v13), 0)) {
                     v16 = v10;
                     goto L_b5;
                 }

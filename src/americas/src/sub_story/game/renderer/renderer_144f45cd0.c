@@ -19,7 +19,7 @@ uint64_t sub_144f45cd0(struct s_144f45cd0_0 *a1, void *a2, void *a3, void *a4, u
     v1 = (struct s_144f45cd0_32 *)a5;
     v2 = *(uint128_t *)a2;
     v3 = a1->f0x5c_32;
-    if (v3 == 1) {
+    if (__builtin_expect(!!(v3 == 1), 1)) {
         v4 = *(uint128_t *)((void *)a1 + 32);
         v5 = v_fsub32x4(v4, v2);
         v6 = v_fadd32x4(v4, v2);

@@ -51,8 +51,8 @@ int32_t class_1462fb400::vf1(struct s_140014c20_0 *a2)
     } else {
         sub_1428a0550(this, ((struct s_1428a0550_1 *)(a2)));
         this->f0x10_64 = (uint64_t)sub_1428a05d0;
-        this->f0x18_32 = 0;
         this->f0x1c_16 = 4096;
+        this->f0x18_32 = 0;
         this->f0x1b_8 = 2;
         this->f0x50_64 = (uint64_t)sub_1428a05d0;
         this->f0x5c_16 = 4096;
@@ -78,7 +78,7 @@ int8_t class_1461ae0e0::sub_1428a0530()
 void sub_1428a0550(struct class_1462fb400 *a1, struct s_1428a0550_1 *a2)
 {
     struct s_1428a0550_32 *v1;
-    uint16_t v2;
+    int16_t v2;
     uint64_t v3, v4, v5, v6, v7;
     uint32_t v8;
 
@@ -141,7 +141,7 @@ void sub_1428a0630(struct s_1428a0630_0 *a1, struct s_1428a0630_1 *a2, uint32_t 
 
     v1 = ((struct s_140003a10_33 *)(*(ptr_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3))));
     v2 = v1->f0x8_8;
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 0)) {
         sub_1455db994();
         v3 = ((struct s_140003a10_33 *)(*(ptr_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3))));
         v4 = v3->f0x8_8;
@@ -171,7 +171,7 @@ void sub_1428a0630(struct s_1428a0630_0 *a1, struct s_1428a0630_1 *a2, uint32_t 
         *(uint64_u *)v5 = v8;
     }
     v9 = (struct s_1428a0630_36 *)a2->f0x10_64;
-    if (v9 == NULL) {
+    if (__builtin_expect(!!(v9 == NULL), 0)) {
         v10 = 0;
         sub_1428a0d50(((struct s_1428a0d50_0 *)(a1)), v10);
     } else {
@@ -330,7 +330,7 @@ int8_t sub_1428a09b0(struct s_1428a09b0_0 *a1, uint32_t a2, uint32_t a3)
                             }
                             v5->f0xc_32 = 0;
                             v22 = v5->f0x10_64;
-                            if (v22 != 0) {
+                            if (__builtin_expect(!!(v22 != 0), 0)) {
                                 sub_144d9c130(v22);
                             }
                             v5->f0x10_64 = 0;
@@ -362,8 +362,8 @@ int8_t sub_1428a09b0(struct s_1428a09b0_0 *a1, uint32_t a2, uint32_t a3)
     for (;;) {
         v26 = a1->f0x0_32;
         if (v26 == 0) goto continue_b35;
-        v27 = v26 - 1;
         v28 = a1->f0x8_64;
+        v27 = v26 - 1;
         v29 = v27 & a2;
         v30 = (void *)(v28 + v29 * 24);
         v31 = *(uint32_u *)v30;
@@ -455,7 +455,7 @@ void sub_1428a0d50(struct s_1428a0d50_0 *a1, uint8_t a2)
     void *v10;
     uint64_t local_38;
 
-    if (a1->f0xc0_32 != 0) {
+    if (__builtin_expect(!!(a1->f0xc0_32 != 0), 1)) {
         return;
     }
     v1 = ((uint32_t)a1->f0x90_64 >> 7) & 0xffffff;
@@ -463,7 +463,7 @@ void sub_1428a0d50(struct s_1428a0d50_0 *a1, uint8_t a2)
         v2 = a1->f0x90_64;
         v3 = v1;
         for (;;) {
-            if (v2 < 4294967296) {
+            if (__builtin_expect(!!(v2 < 4294967296), 0)) {
                 pause();
                 v2 = a1->f0x90_64;
             } else {
@@ -480,7 +480,7 @@ void sub_1428a0d50(struct s_1428a0d50_0 *a1, uint8_t a2)
     v7 = a1->f0x90_64;
     local_38 = v7;
     for (;;) {
-        if (v7 > 4294967295) {
+        if (__builtin_expect(!!(v7 > 4294967295), 0)) {
             v8 = atomic_cas64((uint64_t)&a1->f0x90_64, (uint64_t)v7, (uint64_t)(v7 + -4294967296));
             v9 = v7 == v8;
             v7 = v9 ? v7 : v8;
@@ -525,7 +525,7 @@ L_b14:
 void sub_1428a0ee0(struct s_1428a0ee0_0 *a1, uint32_t a2)
 {
     struct s_1428a0ee0_32 *v1, *v4, *v24, *v26;
-    uint32_t v2, v3, v25, v27;
+    int32_t v2, v3, v25, v27;
     uint128_t v5, v9;
     uint64_t v6, v11, v14, v15, v17, v19, v20, v28, v32;
     v256_t v7, v8, v10, v12, v13, v16, v18, v21, v22;
@@ -536,8 +536,8 @@ void sub_1428a0ee0(struct s_1428a0ee0_0 *a1, uint32_t a2)
     v3 = a2 > 32 ? a2 : 32;
     v4 = (struct s_1428a0ee0_32 *)sub_144d9c140(8, ((uint64_t)v3 << 3) + ((uint64_t)v3 << 4));
     v5 = v_eq32x4(__clobbered_xmm4, __clobbered_xmm4);
-    a1->f0x8_64 = (uint64_t)v4;
     a1->f0x0_32 = v3;
+    a1->f0x8_64 = (uint64_t)v4;
     v6 = ((uint64_t)v3 + 7) & 0xfffffffffffffff8;
     v7 = zext256_64((uint64_t)v3 - 1);
     v8 = v_shuffle64x4(v7, v7, 0, 0, 0, 0);

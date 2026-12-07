@@ -78,8 +78,8 @@ struct class_1465aa180 *class_1465aa180::ctor(uint64_t a2)
     this->vt = ((struct class_1465aa180_vtbl *)((void *)&g_1465aa180));
     this->f0x6c_32 = 0;
     this->f0x70_16 = this->f0x70_16 | 0x7ff;
-    v1 = (this->f0x7a_8 & 0xe0) | 0xf;
     this->f0x72_8 = (this->f0x72_8 & 0xe0) | 0xf;
+    v1 = (this->f0x7a_8 & 0xe0) | 0xf;
     this->f0x74_32 = 0;
     this->f0x78_16 = this->f0x78_16 | 0x7ff;
     this->f0x7a_8 = v1;

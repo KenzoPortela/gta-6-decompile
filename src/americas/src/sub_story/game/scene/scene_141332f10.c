@@ -14,7 +14,7 @@ void sub_141332f10(struct class_1462b0690 *a1, struct s_141332f10_1 *a2)
         v52, v54, v55, v57, v58, v59, v60, v62, v63, v64, v65;
     uint64_t v8, v15, v16, v17, v23, v24, v25, v29, v39, v42, v43, v44, v48, v49, v50, v53, v61;
 
-    if ((int32_t)a2->f0x465c_32 > 0) {
+    if (__builtin_expect(!!((int32_t)a2->f0x465c_32 > 0), 0)) {
         v1 = 0;
         for (;;) {
             v2 = *(ptr_u *)((void *)a2 + ((uint32_t)*(uint16_u *)((void *)a2 + (v1 << 1) + 0x3f54) << 4) + 16);

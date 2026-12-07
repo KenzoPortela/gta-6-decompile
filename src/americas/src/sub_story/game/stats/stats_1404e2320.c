@@ -68,7 +68,7 @@ void *sub_1404e2400(struct s_1404e2400_0 *a1, void *a2)
             v6 = a1->f0x18_64 + v4;
             v7 = (void *)(v6 + 8);
             v8 = *(ptr_u *)v7;
-            if (v8 == NULL) {
+            if (__builtin_expect(!!(v8 == NULL), 0)) {
                 v9 = (void *)(v6 + 16);
                 v10 = *(ptr_u *)v9;
                 if (v10 == NULL) goto continue_b4;

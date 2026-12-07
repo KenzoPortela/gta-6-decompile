@@ -33,14 +33,14 @@ void sub_1418f74d0(struct s_1418f74d0_0 *a1, void *a2, struct s_1418f74d0_2 *a3)
         return;
     }
     v2 = (uint64_t)v1 << 3;
-    if (a3 != NULL) {
+    if (__builtin_expect(!!(a3 != NULL), 0)) {
         v3 = 0;
         for (;;) {
             v4 = *(ptr_u *)((void *)a1 + v3 + 24);
             VCALL(v4, 27)(v4);
             sub_1418f7560(a3->f0x854_32, a3->f0x858_64);
             v3 = v3 + 8;
-            if (v2 == v3) {
+            if (__builtin_expect(!!(v2 == v3), 1)) {
                 return;
             }
         }

@@ -9,7 +9,7 @@ int8_t sub_1455aae20(struct s_1455aae20_0 *a1, uint32_t a2)
     uint16_t v3;
 
     v1 = a2 & 0x3fffff;
-    if (v1 == 0x3fffff) {
+    if (__builtin_expect(!!(v1 == 0x3fffff), 1)) {
         v2 = 0xffffffff;
     } else {
         v2 = v1;

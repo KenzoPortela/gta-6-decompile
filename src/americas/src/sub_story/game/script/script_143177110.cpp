@@ -318,7 +318,7 @@ void class_1463d2620::sub_143177530(void *a2, uint32_t a3, void *a4)
     uint8_t v6;
 
     v1 = this->f0x8_32;
-    if (((a3 == 0) | (v1 == 0)) != 0) {
+    if (__builtin_expect(!!(((a3 == 0) | (v1 == 0)) != 0), 0)) {
         v2 = ((char *)((void *)this)) + 12;
         *(uint32_u *)a2 = *(uint32_u *)v2;
         return;
@@ -347,7 +347,7 @@ void class_1463d2620::sub_143177530(void *a2, uint32_t a3, void *a4)
 
 uint64_t sub_1431775b0(uint32_t a1)
 {
-    uint16_t v1;
+    int16_t v1;
     struct s_1431775b0_32 *v2, *v4;
     uint64_t v3, v5;
     void *v6;

@@ -6,7 +6,7 @@
 
 uint64_t sub_145f17f00(struct s_145f17f00_0 *a1, void *a2, struct s_145f17f00_2 *a3)
 {
-    uint32_t v1, v3, v7, v8, v10;
+    int32_t v1, v3, v7, v8, v10;
     uint64_t v2, v5;
     bool v4;
     void *v6, *v9;

@@ -10,8 +10,8 @@ void sub_145ec22a0(uint64_t a1, struct class_14632bae0 *a2)
         a2->f0x8_32 = 0;
         a2->f0x18_64 = 0;
         a2->f0x20_32 = 0;
-        a2->f0x10_8 = 1;
         a2->f0x28_64 = (uint64_t)&g_14632bad0;
+        a2->f0x10_8 = 1;
         a2->f0x38_64 = 0;
         a2->f0x40_32 = 0;
         a2->f0x30_8 = 1;

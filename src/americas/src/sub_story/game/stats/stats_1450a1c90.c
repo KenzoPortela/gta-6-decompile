@@ -23,7 +23,7 @@ int8_t sub_1450a1c90(struct s_1450a1c90_0 *a1, struct s_1450a1c90_1 *a2)
     uint64_t v1, v10, v11, v12, v13, v17, v18, v19, v20, v21, v26, v32, v38, v44, v50, v56, v62, v68,
         v74, v80, v86, v92, v98;
     struct s_1450a1c90_32 *v2;
-    int32_t v3;
+    uint32_t v3;
     struct s_1450a1c90_33 *v4;
     struct s_14004d4a0_0 *v5;
     uint32_t v6, v7, v9, v14, v15, v16, v22, v23, v25, v27, v28, v29, v31, v33, v34, v35, v37, v39, v40,
@@ -39,11 +39,11 @@ int8_t sub_1450a1c90(struct s_1450a1c90_0 *a1, struct s_1450a1c90_1 *a2)
         return local_19;
     }
     v1 = sub_1450a3ad0(a2);
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return local_19;
     }
     v2 = *(ptr_u *)v1;
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 1)) {
         return local_19;
     }
     v3 = v2->f0x1c_32;
@@ -83,7 +83,7 @@ int8_t sub_1450a1c90(struct s_1450a1c90_0 *a1, struct s_1450a1c90_1 *a2)
         return local_19;
     }
     VCALL(v4, 2)(v4, local_38);
-    if (*(uint32_u *)local_38 != 0x9fd172e8) {
+    if (__builtin_expect(!!(*(uint32_u *)local_38 != 0x9fd172e8), 1)) {
         VCALL(v4, 2)(v4, local_38);
         if (*(uint32_u *)local_38 == 0xe28aec63) {
             v5 = (struct s_14004d4a0_0 *)sub_1452c44c0(a1->f0x0_64);
@@ -91,7 +91,7 @@ int8_t sub_1450a1c90(struct s_1450a1c90_0 *a1, struct s_1450a1c90_1 *a2)
                 return local_19;
             }
             v6 = v4->f0xc_32;
-            if (v6 == 0) {
+            if (__builtin_expect(!!(v6 == 0), 1)) {
                 v7 = v4->f0x10_32;
                 v8 = v7 == 0xdf3407b5;
                 if (!v8 && v7 != 0x45835226) {
@@ -136,7 +136,7 @@ int8_t sub_1450a1c90(struct s_1450a1c90_0 *a1, struct s_1450a1c90_1 *a2)
             L_b58:
                 if (!v8 && v7 != 0x45835226) {
                     v14 = v4->f0x10_32;
-                    if (v14 != 0xdb982272) {
+                    if (__builtin_expect(!!(v14 != 0xdb982272), 1)) {
                         v15 = v14;
                         goto L_b73;
                     }
@@ -148,7 +148,7 @@ int8_t sub_1450a1c90(struct s_1450a1c90_0 *a1, struct s_1450a1c90_1 *a2)
                     if (!v8 && v7 != 0x45835226) {
                         v15 = v4->f0x10_32;
                     L_b73:
-                        if (v15 != 0x461e92af) {
+                        if (__builtin_expect(!!(v15 != 0x461e92af), 1)) {
                             if ((uint8_t)v11 != 0) goto L_b77;
                             goto L_b75;
                         }
@@ -182,7 +182,7 @@ int8_t sub_1450a1c90(struct s_1450a1c90_0 *a1, struct s_1450a1c90_1 *a2)
                     local_19 = *(uint8_t *)local_38;
                     return local_19;
                 }
-                if (v8 || v7 == 0x45835226 || v4->f0x10_32 == 0x5ce90019) {
+                if (__builtin_expect(!!(v8 || v7 == 0x45835226 || v4->f0x10_32 == 0x5ce90019), 0)) {
                     v20 = v4->f0x8_32;
                     *(uint8_t *)local_38 = 0;
                     v21 = sub_14004d4a0(v5, v20 | 0x700000000, local_38);
@@ -241,7 +241,7 @@ int8_t sub_1450a1c90(struct s_1450a1c90_0 *a1, struct s_1450a1c90_1 *a2)
                     if (!v24 && v23 != 0x45835226) {
                         v28 = v4->f0x10_32;
                     L_b258:
-                        if (v28 != 0x461e92af) {
+                        if (__builtin_expect(!!(v28 != 0x461e92af), 1)) {
                             if ((uint8_t)v26 != 0) goto L_b465;
                             goto L_b457;
                         }
@@ -349,7 +349,7 @@ int8_t sub_1450a1c90(struct s_1450a1c90_0 *a1, struct s_1450a1c90_1 *a2)
                 v35 = v4->f0x10_32;
                 v36 = v35 == 0xdf3407b5;
                 if (!v36 && v35 != 0x45835226) {
-                    if (v35 != 0x36c1f20f) {
+                    if (__builtin_expect(!!(v35 != 0x36c1f20f), 0)) {
                         v37 = v35;
                         goto L_b123;
                     }
@@ -424,7 +424,7 @@ int8_t sub_1450a1c90(struct s_1450a1c90_0 *a1, struct s_1450a1c90_1 *a2)
                 v41 = v4->f0x10_32;
                 v42 = v41 == 0xdf3407b5;
                 if (!v42 && v41 != 0x45835226) {
-                    if (v41 != 0x36c1f20f) {
+                    if (__builtin_expect(!!(v41 != 0x36c1f20f), 0)) {
                         v43 = v41;
                         goto L_b135;
                     }

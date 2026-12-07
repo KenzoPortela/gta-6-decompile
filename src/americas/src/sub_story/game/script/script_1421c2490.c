@@ -12,7 +12,7 @@ void sub_1421c2490(struct s_1421c2490_0 *a1, void *a2)
     do {
         v2 = a1->f0x8_64;
         if ((((uint64_t)v1 == v2) & (v2 != a1->f0x18_64)) != 1) goto continue_b8;
-        if (v1 == NULL) {
+        if (__builtin_expect(!!(v1 == NULL), 0)) {
             v3 = a1->f0x10_64;
             if (((((uint8_t)v3 & 1) == 0) | (v3 < 2)) == 0) {
                 v4 = v3 & 0xfffffffffffffffe;

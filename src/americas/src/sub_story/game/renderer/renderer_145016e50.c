@@ -27,7 +27,7 @@ void *sub_145016e50(uint32_t a1, uint32_t a2)
     } else {
         v5 = v4 == 0;
     }
-    if (v5 != 0) {
+    if (__builtin_expect(!!(v5 != 0), 1)) {
         return (void *)(v1 * v2->f0x8_32 + v2->f0x0_64);
     }
     return NULL;

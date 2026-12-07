@@ -42,7 +42,7 @@ void sub_142ad9060(uint32_t a1)
                     v14 = ctz32(v13);
                     if (*(uint32_u *)(v12 + (v14 << 4)) != a1) goto continue_142ad90da;
                     v15 = v14 | (v8 << 4);
-                    if (v15 == -1) {
+                    if (__builtin_expect(!!(v15 == -1), 1)) {
                         v3 = v1 << 4;
                         v4 = v3;
                         goto L_b11;
@@ -92,8 +92,8 @@ L_b11:
         v24 = ((*(uint32_u *)(v21->f0x28_64 + ((uint64_t)v22 << 2)) & 0x7f000000) | v22) + 0x1000000;
         v25 = (v24 & 0x7f000000) != 0 ? v24 : (v22 & 0xffffff) | 0x1000000;
         v26 = atomic_add32((uint64_t)&v21->f0x10_32, 0xffffffff);
-        v27 = v25 & 0xffffff;
         v28 = v25 & 0x7f000000;
+        v27 = v25 & 0xffffff;
         for (;;) {
             *(uint32_u *)(v21->f0x28_64 + (v27 << 2)) = ((uint32_t)v23 & 0xffffff) | v28;
             v29 = atomic_cas64((uint64_t)&v21->f0x20_64, v23, ((v23 & 0xffffffff00000000) | v27) + 0x100000000);
@@ -128,7 +128,7 @@ L_b26:
         v39 = *(uint128_t *)v38;
         v40 = movemask8x16(v_select8x16(v39, v_neg8x16(v39), v39) & v_ne8x16(v39, 0));
         v41 = v40 == 0 ? 16 : ctz32(v40);
-        if (v32 != v34) {
+        if (__builtin_expect(!!(v32 != v34), 1)) {
             if (v41 == 0) break;
             v42 = *(uint32_u *)&g_14ab7eb08;
             v43 = v42 + 0x1ffffff;
@@ -142,8 +142,8 @@ L_b26:
                 }
                 v44 = v44 + 16;
             }
-            v48 = v35;
             v49 = v33 + (uint64_t)v34 * 272;
+            v48 = v35;
             *(uint8_t *)(v49 + v48) = *(uint8_t *)(v38 + v45);
             *(uint128_u *)(v49 + (v48 << 4) + 16) = *(uint128_u *)v44;
             v33 = *(ptr_u *)&g_14ab7eb10;
@@ -281,13 +281,13 @@ void sub_142ad9550(struct s_142ad9550_0 *a1)
     struct s_142ad9550_37 *v5;
     struct s_142ad9550_35 *v6;
 
-    v1 = (struct s_142ad9550_32 *)a1->f0x18_64;
     v2 = (struct s_142ad9550_33 *)a1->f0x10_64;
+    v1 = (struct s_142ad9550_32 *)a1->f0x18_64;
     v3 = *(ptr_u *)&g_14ab7eb18;
     if ((((void *)v3 == a1) | (((uint64_t)v1 | (uint64_t)v2) != 0)) != 1) {
         return;
     }
-    if ((void *)v3 != a1) {
+    if (__builtin_expect(!!((void *)v3 != a1), 0)) {
         v4 = *(ptr_u *)&g_14ab7eb20;
         if ((void *)v4 == a1) {
             *(uint64_u *)&g_14ab7eb20 = v4->f0x18_64;

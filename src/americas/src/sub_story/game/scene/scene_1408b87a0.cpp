@@ -7,15 +7,15 @@
 
 void class_146678f80::vf2(struct s_140014c20_0 *a2)
 {
-    uint32_t v1, v2, v8;
+    int32_t v1, v2, v8;
     uint8_t v3, v6, v7, v11, v12;
     struct s_1408b87a0_32 *v4;
     struct s_1408b87a0_33 *v5;
     uint64_t v9, v10;
 
     v1 = a2->f0x8_32;
-    if (v1 != 0x10004) {
-        if (v1 != 0x10003) {
+    if (__builtin_expect(!!(v1 != 0x10004), 0)) {
+        if (__builtin_expect(!!(v1 != 0x10003), 1)) {
             v2 = v1 + 0xff000000;
             if (v2 > 4) {
                 return;

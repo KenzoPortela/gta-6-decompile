@@ -14,7 +14,7 @@ int8_t sub_1451ab600(struct s_1451ab600_0 *a1, struct s_1451ab600_1 *a2, float a
 
     v1 = a1->f0x28_32;
     v2 = (uint64_t)v1 & 0x1ffff;
-    if (v2 == 0x1ffff) {
+    if (__builtin_expect(!!(v2 == 0x1ffff), 0)) {
         v3 = 0;
     } else {
         v4 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v1 >> 17) & 0x1f) << 3));
@@ -45,8 +45,8 @@ int8_t sub_1451ab600(struct s_1451ab600_0 *a1, struct s_1451ab600_1 *a2, float a
     }
     v13 = (uint128_t)as_u32(a3);
     v14 = v_shuffle32x4(v13, v13, 0, 0, 0, 0);
-    v15 = *(uint128_t *)a1;
     v16 = *(uint128_t *)a2;
+    v15 = *(uint128_t *)a1;
     if ((~(uint8_t)movemask32x4(v_fcmp_ole32x4(v_fsub32x4(v15, v14), v16) & v_fcmp_ole32x4(v16, v_fadd32x4(v15, v14))) & 7) == 0 && ((uint8_t)(a2->f0x10_32 ^ a1->f0x10_32) & 0x7f) == 0 && a1->f0x30_32 == a2->f0x30_32) {
         v17 = a1->f0x34_32;
         return v17 == a2->f0x34_32;

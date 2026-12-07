@@ -7,7 +7,7 @@ void sub_145148d00(struct s_145148d00_0 *a1)
 {
     uint64_t v1;
 
-    if (a1->f0x3cdfb_8 == 1) {
+    if (__builtin_expect(!!(a1->f0x3cdfb_8 == 1), 0)) {
         if (a1->f0x3cdfa_8 != 1) {
             return;
         }

@@ -11,7 +11,7 @@ int8_t class_1464ec9c0::vf6(struct s_140096f50_44 *a2, uint64_t a3)
     uint8_t v3, v4;
 
     v1 = (void *)a2->f0x50_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 1)) {
         v2 = VCALL(v1, 47)(v1);
         if (this->f0x18_16 == 0) {
             v3 = 0;

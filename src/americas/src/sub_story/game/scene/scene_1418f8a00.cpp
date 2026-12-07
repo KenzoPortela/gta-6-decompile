@@ -34,7 +34,7 @@ void sub_1418f8a70(struct s_1418f8a70_0 *a1, uint64_t a2, uint64_t a3)
     struct s_1418f8a70_33 *v8;
 
     v1 = a1->f0xf24_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return;
     }
     v2 = 0;

@@ -53,8 +53,8 @@ uint64_t sub_144d59b80(uint64_t a1, uint64_t a2, struct s_144d59b80_2 *a3, uint6
     v1 = (struct s_144d59b80_32 *)a3->f0x10_64;
     local_40 = a2;
     local_38 = a4;
-    local_30 = 0xfff8000000000000;
     v2 = v1->f0x40_64;
+    local_30 = 0xfff8000000000000;
     local_28 = *(uint128_u *)(((char *)((void *)v1)) + 72);
     sub_144d5ac90(v2, &local_28, &local_30);
     v3 = (struct s_144d59b80_33 *)local_40;
@@ -64,7 +64,7 @@ uint64_t sub_144d59b80(uint64_t a1, uint64_t a2, struct s_144d59b80_2 *a3, uint6
     v4 = (struct s_144d59b80_34 *)local_38;
     v5 = local_30;
     v6 = v4->f0x0_32;
-    if ((v6 & 0x1e) > 9) {
+    if (__builtin_expect(!!((v6 & 0x1e) > 9), 0)) {
         if ((v6 >> 9) & 1) {
             sub_141a1bbd0(v4);
         } else {
@@ -277,7 +277,7 @@ int32_t sub_144d59e80(uint64_t a1, struct s_144d59e80_1 *a2, struct s_144d59e80_
     v5 = (struct s_144d59e80_34 *)local_30;
     v6 = local_28;
     v7 = v5->f0x0_32;
-    if ((v7 & 0x1e) > 9) {
+    if (__builtin_expect(!!((v7 & 0x1e) > 9), 0)) {
         if ((v7 >> 9) & 1) {
             sub_141a1bbd0(v5);
         } else {
@@ -323,7 +323,7 @@ int32_t sub_144d59f30(uint64_t a1, struct s_144d59f30_1 *a2, struct s_144d59f30_
     v7 = local_28;
     v8 = v6->f0x0_32;
     if ((v8 & 0x1e) >= 10) {
-        if ((v8 >> 9) & 1) {
+        if (__builtin_expect(!!((v8 >> 9) & 1), 0)) {
             sub_141a1bbd0(((struct s_14041fc70_0 *)(v6)));
         } else {
             sub_145282af0(((struct s_14041fc70_0 *)(v6)));
@@ -379,7 +379,7 @@ int32_t sub_144d59fe0(uint64_t a1, struct s_144d59fe0_1 *a2, struct s_144d59fe0_
     v7 = local_30;
     v8 = v6->f0x0_32;
     if ((v8 & 0x1e) >= 10) {
-        if ((v8 >> 9) & 1) {
+        if (__builtin_expect(!!((v8 >> 9) & 1), 0)) {
             sub_141a1bbd0(((struct s_14041fc70_0 *)(v6)));
         } else {
             sub_145282af0(((struct s_14041fc70_0 *)(v6)));
@@ -707,7 +707,7 @@ void sub_144d5a620(struct s_144d5a620_0 *a1, void *a2, struct s_144d5a620_2 *a3,
 {
     struct s_144d5a620_33 *v1;
     struct s_144d5a620_35 *v2;
-    uint32_t v3;
+    int32_t v3;
     uint8_t v4;
     uint64_t v5, v6;
     uint8_t local_48[16];

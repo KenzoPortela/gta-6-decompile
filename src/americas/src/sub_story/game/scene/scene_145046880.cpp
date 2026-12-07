@@ -9,7 +9,7 @@ void class_146334668::sub_145046880(struct s_140252ef0_32 *a2, uint64_t a3, stru
 
     this->f0x8_64 = (uint64_t)a2;
     this->f0x10_64 = a3;
-    if (a4 == NULL) {
+    if (__builtin_expect(!!(a4 == NULL), 0)) {
         v1 = a2->f0x18_64;
     } else {
         v1 = sub_1450468b0(a4);

@@ -45,8 +45,8 @@ void *sub_144128a30(struct s_144128a30_0 *a1)
     if (v12 > v10) {
         return v2;
     }
-    v13 = (uint64_t)v9 - 1;
     v14 = (uint64_t)v9 * 12;
+    v13 = (uint64_t)v9 - 1;
     v15 = (void *)a1 + v14 + 8;
     v16 = 0;
     v17 = v2;

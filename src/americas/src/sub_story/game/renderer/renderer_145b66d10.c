@@ -55,7 +55,7 @@ void sub_145b66d10(struct class_1463b0020 *a1, struct s_14546b690_1 *a2, void *a
     *(uint32_u *)local_98 = 0x3f800000;
     *(uint32_u *)&local_98[20] = 0x3f800000;
     *(uint32_u *)&local_98[40] = 0x3f800000;
-    if ((uint8_t)sub_1416a3080(v4, 1) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_1416a3080(v4, 1) != 0), 0)) {
         v8 = (uint32_t)v2 | 0x110;
     } else {
         *(uint8_t *)local_a9 = 0;
@@ -107,7 +107,7 @@ void *sub_145b66ec0(void *a1, struct s_141acb730_2 *a2, struct s_145b66e90_1 *a3
     v2 = a6;
     *(uint8_t *)a1 = 0;
     v3 = (void *)sub_145b66f60(a3, v2);
-    if (v3 != NULL) {
+    if (__builtin_expect(!!(v3 != NULL), 1)) {
         return v3;
     }
     v4 = (struct s_145b66ec0_32 *)sub_145b66e90(a2, a3);

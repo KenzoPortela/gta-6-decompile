@@ -13,7 +13,7 @@ int8_t sub_144a28880(struct s_144a28880_0 *a1)
 
     v1 = (struct s_144a28880_32 *)a1->f0x100_64;
     v2 = a1->f0x108_64;
-    if (((uint64_t)v1 | v2) != 0) {
+    if (__builtin_expect(!!(((uint64_t)v1 | v2) != 0), 1)) {
         if (v1 == NULL) {
             v3 = (struct s_144a28880_0 *)(v2 == 0 ? (uint64_t)a1 : v2 + 384);
         } else {

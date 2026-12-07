@@ -13,8 +13,8 @@ void sub_1414a3230(struct s_1414a3230_0 *a1, struct s_1414a3230_1 *a2)
     a2->f0x20_64 = 4;
     v1 = a1->f0x4_8;
     v2 = v1 == 0 ? (uint64_t)a1 + 5 : (uint64_t)a1 + ((uint64_t)v1 << 2) + 8;
-    v3 = *(uint8_t *)v2;
     a2->f0x0_64 = (uint64_t)a1 + 8;
+    v3 = *(uint8_t *)v2;
     a2->f0x8_32 = v1;
     v4 = (v2 + 4) & 0xfffffffffffffffc;
     v5 = *(uint8_t *)v2;

@@ -21,7 +21,7 @@ int8_t sub_14501f4a0(struct s_14501f4a0_0 *a1, uint64_t a2, uint16_t a3, uint16_
     a1->f0x7_8 = a2;
     a1->f0xa_8 = v2;
     a1->f0x6_8 = v3;
-    if (((uint8_t)a2 > 55 || !(((uint64_t)0x80010000100000 >> ((uint64_t)(uint8_t)a2 & 0x3f)) & 1)) && (uint8_t)a2 != 118) {
+    if (__builtin_expect(!!(((uint8_t)a2 > 55 || !(((uint64_t)0x80010000100000 >> ((uint64_t)(uint8_t)a2 & 0x3f)) & 1)) && (uint8_t)a2 != 118), 1)) {
         v6 = (uint8_t)(v4 - 1) < 13;
         v7 = 0;
     } else {

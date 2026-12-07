@@ -56,7 +56,7 @@ void sub_145b67850(struct s_145b67850_0 *a1, struct s_145b67850_1 *a2)
     } else {
         v2 = a2->f0xd0_32;
         a1->f0xd0_32 = v2;
-        if (v2 == 0) {
+        if (__builtin_expect(!!(v2 == 0), 0)) {
             v1 = 0;
         } else {
             v3 = (int64_t)v2 << 2;

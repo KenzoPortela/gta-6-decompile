@@ -17,13 +17,13 @@ int32_t class_146644180::vf4(struct s_14004dc20_0 *a2)
     struct s_145270ef0_33 *v2;
     struct s_145270ef0_34 *v3;
     uint128_t v4, v5, v7, v8;
-    uint32_t v6;
+    int32_t v6;
     uint128_t local_68;
     uint128_t local_58;
     uint8_t local_48[12];
 
     v1 = ((uint64_t)(sub_144e6ea00(a2, 0)));
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return 0;
     }
     if ((uint8_t)sub_145270ff0() == 0) {

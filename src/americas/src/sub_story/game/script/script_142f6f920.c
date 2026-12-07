@@ -14,7 +14,7 @@ uint64_t sub_142f6f920(struct s_142f6f920_0 *a1, uint32_t a2)
     v1 = (struct s_142f6f920_32 *)a1->f0x10_64;
     v2 = v1->f0x18_32;
     v3 = (void *)v1->f0x20_64;
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 0)) {
         v4 = 0;
     } else {
         v5 = v3;

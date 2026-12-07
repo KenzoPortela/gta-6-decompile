@@ -10,7 +10,7 @@ uint64_t sub_1450468d0(struct s_1450468d0_0 *a1, struct s_145046920_0 *a2)
     uint64_t v1, v2;
 
     v1 = a1->f0x68_64;
-    if (v1 != (uint64_t)sub_141fc73e0) {
+    if (__builtin_expect(!!(v1 != (uint64_t)sub_141fc73e0), 0)) {
         return ((fn_t)v1)((void *)a1 + 80, a2, sub_141fc73e0);
     }
     v2 = a1->f0x50_64;

@@ -33,30 +33,30 @@ int32_t class_1466bfd60::vf27(int32_t a2, uint32_t a3)
     if (v1 == NULL) {
         return 1;
     }
-    if (a2 >= 0) {
+    if (__builtin_expect(!!(a2 >= 0), 0)) {
         if (a2 == 2) {
-            if (a3 == 2) {
+            if (__builtin_expect(!!(a3 == 2), 0)) {
                 this->f0xc4_8 = this->f0xc4_8 | 0x20;
                 return 0;
             }
-            if (a3 == 1) {
+            if (__builtin_expect(!!(a3 == 1), 0)) {
                 return sub_144a198b0(this);
             }
-            if (a3 != 0) {
+            if (__builtin_expect(!!(a3 != 0), 1)) {
                 return 0;
             }
             sub_14499c130(((struct class_1466c1a00 *)(this)));
             return 0;
         }
         if (a2 == 1) {
-            if (a3 == 2) {
+            if (__builtin_expect(!!(a3 == 2), 1)) {
                 this->f0xc4_8 = this->f0xc4_8 | 0x20;
                 return 0;
             }
             if (a3 == 1) {
                 return sub_144a19690(this, v1);
             }
-            if (a3 != 0) {
+            if (__builtin_expect(!!(a3 != 0), 0)) {
                 return 0;
             }
             sub_144a19680(this, ((uint64_t)(v1)));
@@ -92,7 +92,7 @@ int32_t sub_144a19580(struct class_1466bfd60 *a1, struct s_144a19580_1 *a2)
     struct s_144a19580_32 *v7;
 
     v1 = a2->f0xfa_8;
-    if (v1 > 14) {
+    if (__builtin_expect(!!(v1 > 14), 0)) {
         return 1;
     }
     if (!(((uint32_t)0x718d >> ((uint32_t)v1 & 0x1f)) & 1) || v1 > 11) {
@@ -142,8 +142,8 @@ int32_t sub_144a19690(struct class_1466bfd60 *a1, struct s_144a19690_1 *a2)
     if ((uint8_t)sub_14126a640(((struct class_1463ca1c0 *)(v2 != 0 ? (uint64_t)v3 : 0))) == 0) {
         ((struct class_1465c1168 *)((struct class_1465c1168 *)local_178))->ctor();
         *(ptr_u *)local_178 = (void *)&g_146714218;
-        *(uint128_t *)&local_178[48] = 0;
         v4 = a1->f0x140_32;
+        *(uint128_t *)&local_178[48] = 0;
         *(uint32_u *)&local_178[64] = v4;
         *(uint32_u *)&local_178[88] = 0;
         *(uint128_u *)&local_178[72] = 0;

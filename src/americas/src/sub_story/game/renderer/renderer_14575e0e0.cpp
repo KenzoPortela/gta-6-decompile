@@ -28,10 +28,10 @@ void class_146535450::vf35(struct s_14575e120_1 *a2, uint64_t a3, uint64_t a4)
     v1 = this->f0x8_64 & 0xfffffffffffffff0;
     v2 = (void *)(v1 + 48);
     v3 = *(uint8_t *)v2;
-    if (v3 != 4) {
+    if (__builtin_expect(!!(v3 != 4), 0)) {
         v4 = v3;
     } else {
-        if (*(uint64_u *)(v1 + 56) != (uint64_t)a2) {
+        if (__builtin_expect(!!(*(uint64_u *)(v1 + 56) != (uint64_t)a2), 1)) {
             return;
         }
         v5 = (struct s_14575e120_32 *)sub_1401b01d0(*(uint32_u *)(v1 + 156));

@@ -44,7 +44,7 @@ int32_t sub_1413b6e70(struct s_1413b6e70_0 *a1)
         v1 = 5;
     } else {
         v2 = a1->f0x20_32;
-        if ((uint16_t)(v2 - 1) > 1) {
+        if (__builtin_expect(!!((uint16_t)(v2 - 1) > 1), 0)) {
             v3 = v2 - 3;
             if (v3 > 8) {
                 v1 = 5;
@@ -75,7 +75,7 @@ void sub_1413b6eb0(struct s_1413b6eb0_0 *a1, struct s_1413b6eb0_1 *a2)
             a1->f0x70_64 = (uint64_t)v3;
             a1->f0xf4_32 = v3->f0xc_32;
             v4 = v3->f0x24_8;
-            if (a1->f0x104_32 != v4) {
+            if (__builtin_expect(!!(a1->f0x104_32 != v4), 0)) {
                 a1->f0x104_32 = v4;
             }
         }

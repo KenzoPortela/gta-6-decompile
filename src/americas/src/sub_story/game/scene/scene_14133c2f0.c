@@ -7,7 +7,7 @@ int32_t sub_14133c2f0(struct s_14133c2f0_0 *a1, uint32_t a2, uint64_t a3)
     uint32_t v1, v3;
     uint8_t v2;
 
-    if (a3 == 0) {
+    if (__builtin_expect(!!(a3 == 0), 0)) {
         v1 = 0;
     } else {
         v2 = a1->f0x238_8;

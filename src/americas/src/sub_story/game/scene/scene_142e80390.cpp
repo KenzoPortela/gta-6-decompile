@@ -80,7 +80,7 @@ struct class_14659e650 *class_1463933c0__vf5(void)
 
 void sub_142e804c0(uint64_t a1, struct class_146393400 *a2)
 {
-    if (a2 != NULL) {
+    if (__builtin_expect(!!(a2 != NULL), 0)) {
         ((struct class_146393400 *)(a2))->ctor(); return;
     }
     return;

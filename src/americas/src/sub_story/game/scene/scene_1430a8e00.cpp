@@ -11,7 +11,7 @@ struct s_140661db0_33 *class_1463c6ea0::vf173(float a2, uint128_t a3, void *a4)
     uint128_t v4, v6, v8;
 
     v1 = (struct s_1430a8e00_16 *)this->f0x290_64;
-    if (v1 == NULL || v1->f0x1f1_8 != 1) {
+    if (__builtin_expect(!!(v1 == NULL || v1->f0x1f1_8 != 1), 1)) {
         return v1;
     }
     v2 = this->f0x8e4_f32;

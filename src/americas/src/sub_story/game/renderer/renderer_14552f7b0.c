@@ -43,7 +43,7 @@ void sub_14552f7b0(struct s_14552f7b0_0 *a1)
                 v18 = v8 + (uint64_t)v17 * 336;
                 v19 = *(uint128_t *)v18;
                 v20 = movemask8x16(v_eq8x16(v19, v_shuffle8x16(v15, v15, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
-                if (v20 != 0) {
+                if (__builtin_expect(!!(v20 != 0), 0)) {
                     v21 = v18 + 16;
                     v22 = (uint16_t)v20;
                     for (;;) {

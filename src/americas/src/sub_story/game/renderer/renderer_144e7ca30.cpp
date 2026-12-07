@@ -17,7 +17,7 @@ uint64_t sub_144e7ca40(uint32_t a1, void *a2)
     struct s_144e7ca40_32 *v9;
 
     v1 = a1 << 4;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         v2 = 0;
     } else {
         v2 = 0;
@@ -47,13 +47,13 @@ uint64_t sub_144e7ca40(uint32_t a1, void *a2)
         } else {
             class_1465e8640__vf1((struct class_1465e8640 *)v9);
         }
-        if (v2 == v1) {
+        if (__builtin_expect(!!(v2 == v1), 0)) {
             v5 = v1;
             goto continue_b8;
         }
         v5 = v2 + 1;
         for (;;) {
-            if ((uint32_t)v5 >= v1) {
+            if (__builtin_expect(!!((uint32_t)v5 >= v1), 0)) {
                 if ((uint32_t)v5 == v1) {
                     v5 = v1;
                     break;

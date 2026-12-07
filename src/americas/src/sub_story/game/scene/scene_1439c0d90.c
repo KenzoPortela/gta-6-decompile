@@ -30,7 +30,7 @@ void sub_1439c0d90(struct s_1439c0d90_0 *a1, uint32_t a2)
         v12 = v2 + (uint64_t)v11 * 144;
         v13 = *(uint128_t *)v12;
         v14 = movemask8x16(v_eq8x16(v13, v_shuffle8x16((uint128_t)v7, (uint128_t)v7, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
-        if (v14 != 0) {
+        if (__builtin_expect(!!(v14 != 0), 0)) {
             v15 = (uint16_t)v14;
             do {
                 v16 = ctz32(v15);

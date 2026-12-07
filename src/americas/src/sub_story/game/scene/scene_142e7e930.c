@@ -15,8 +15,8 @@ void *sub_142e7e930(void)
     if (v2 == 0) {
         v3 = 0;
     } else {
-        v4 = (void *)v1->f0x28_64;
         v5 = v1->f0x30_32;
+        v4 = (void *)v1->f0x28_64;
         v3 = 0;
         do {
             if ((~*(uint32_u *)(v4 + ((uint64_t)(v3 & 0x1ffff) << 2)) & v5) == 0) {

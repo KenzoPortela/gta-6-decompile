@@ -14,7 +14,7 @@ int32_t sub_140f93c20(void *a1, uint64_t a2, uint32_t a3, uint32_t a4, uint32_t 
         v57, v64, v65, v66, v68, v69, v70, v71, v72, v73, v105, v106, v110;
     uint64_t v9, v10, v11, v60, v61, v63, v78, v107, v109, v111, v112;
     bool v22, v23, v33, v91, v93;
-    int32_t v24, v26, v58;
+    uint32_t v24, v26, v58;
     uint8_t v32, v62, v81, v86, v97, v103;
     uint8_t local_1b1;
     uint32_t local_1b0;
@@ -40,7 +40,7 @@ int32_t sub_140f93c20(void *a1, uint64_t a2, uint32_t a3, uint32_t a4, uint32_t 
     uint128_t local_f8;
 
     v1 = a3 - 1;
-    if (a3 != 0) {
+    if (__builtin_expect(!!(a3 != 0), 1)) {
         v2 = (void *)a13;
         v3 = a7;
         v4 = 1.0f / *(float_u *)&g_14aaec124;
@@ -66,8 +66,8 @@ int32_t sub_140f93c20(void *a1, uint64_t a2, uint32_t a3, uint32_t a4, uint32_t 
             v19 = as_f32((uint32_t)v_shuffle32x4(v5, v5, 1, 1, 3, 3));
             v20 = f32_fma(v19, v19, as_f32((uint32_t)v5) * as_f32((uint32_t)v5));
             v21 = v17 - v16;
-            *(uint8_t *)local_1a8 = !(v21 >= 0.0f);
             v22 = !(v17 - v18 >= 0.0f);
+            *(uint8_t *)local_1a8 = !(v21 >= 0.0f);
             v23 = !(v17 - v20 >= 0.0f);
             v24 = v14 - a4;
             v25 = v24 >> 31;
@@ -181,7 +181,7 @@ int32_t sub_140f93c20(void *a1, uint64_t a2, uint32_t a3, uint32_t a4, uint32_t 
             v97 = v86 & *(uint8_t *)local_1a8;
             local_1b0 = v93 ? v87 : local_1b0;
             local_1ac = v95;
-            if ((v97 & 1) == 0) {
+            if (__builtin_expect(!!((v97 & 1) == 0), 0)) {
                 v98 = *(ptr_u *)v82;
                 *(ptr_u *)v82 = v98 + 1;
                 *(uint8_t *)v98 = 254;
@@ -248,7 +248,7 @@ int32_t sub_140f944a0(void *a1, void *a2, uint32_t a3, uint64_t a4, uint32_t a5,
     uint64_t v7, v14, v15, v23, v32, v34, v35, v40, v41, v47;
     float v12, v13;
     bool v16, v27, v29;
-    int32_t v17, v19;
+    uint32_t v17, v19;
     uint8_t local_d0[8];
 
     v1 = a8;
@@ -258,7 +258,7 @@ int32_t sub_140f944a0(void *a1, void *a2, uint32_t a3, uint64_t a4, uint32_t a5,
     v5 = (void *)a9;
     v6 = 1;
     v7 = (rbx & 0xffffffffffffff00) | 1;
-    if (a3 != 0) {
+    if (__builtin_expect(!!(a3 != 0), 1)) {
         v8 = v4;
         v9 = v2;
         v10 = a3 - 1;

@@ -27,7 +27,7 @@ void sub_1452170b0(void)
             v6 = *(uint64_u *)&g_14983bcb8 + v4;
             if (*(uint8_t *)(v6 + 12) != 1) goto continue_b5;
             v7 = *(ptr_u *)(*(uint64_u *)v6 + 216);
-            if (v5 < 10) {
+            if (__builtin_expect(!!(v5 < 10), 0)) {
                 sub_145217320(v7, (__clobbered_rdx & 0xffffffffffffff00) | 1, 0);
                 v5 = v5 + 1;
             } else {
@@ -49,7 +49,7 @@ void sub_1452170b0(void)
             v13 = *(uint64_u *)&g_14983bcc8 + v11;
             if (*(uint8_t *)(v13 + 12) != 1) goto continue_b12;
             v14 = *(ptr_u *)(*(uint64_u *)v13 + 216);
-            if (v12 < 13) {
+            if (__builtin_expect(!!(v12 < 13), 0)) {
                 sub_145217320(v14, (__clobbered_rdx & 0xffffffffffffff00) | 1, 1);
                 v12 = v12 + 1;
             } else {
@@ -71,7 +71,7 @@ void sub_1452170b0(void)
             v20 = *(uint64_u *)&g_14983bcd8 + v18;
             if (*(uint8_t *)(v20 + 12) != 1) goto continue_b19;
             v21 = *(ptr_u *)(*(uint64_u *)v20 + 216);
-            if (v19 < 10) {
+            if (__builtin_expect(!!(v19 < 10), 0)) {
                 sub_145217320(v21, (__clobbered_rdx & 0xffffffffffffff00) | 1, 2);
                 v19 = v19 + 1;
             } else {
@@ -93,7 +93,7 @@ void sub_1452170b0(void)
             v27 = *(uint64_u *)&g_14983bce8 + v25;
             if (*(uint8_t *)(v27 + 12) != 1) goto continue_b26;
             v28 = *(ptr_u *)(*(uint64_u *)v27 + 216);
-            if (v26 < 5) {
+            if (__builtin_expect(!!(v26 < 5), 0)) {
                 sub_145217320(v28, (__clobbered_rdx & 0xffffffffffffff00) | 1, 3);
                 v26 = v26 + 1;
             } else {
@@ -118,7 +118,7 @@ void sub_1452170b0(void)
         v34 = *(uint64_u *)&g_14983bcf8 + v32;
         if (*(uint8_t *)(v34 + 12) != 1) goto continue_b33;
         v35 = *(ptr_u *)(*(uint64_u *)v34 + 216);
-        if (v33 < 10) {
+        if (__builtin_expect(!!(v33 < 10), 0)) {
             sub_145217320(v35, (__clobbered_rdx & 0xffffffffffffff00) | 1, 4);
             v33 = v33 + 1;
         } else {

@@ -27,7 +27,7 @@ void sub_143b6eb60(uint32_t a1, void *a2, void *a3, uint32_t a4)
                 v10 = ctz32(v9);
                 if (*(uint32_u *)(v6 + ((uint64_t)v10 << 3) + 16) != a4) goto continue_143b6ebb4;
                 v11 = (v5 << 4) | v10;
-                if (v11 == -1) {
+                if (__builtin_expect(!!(v11 == -1), 0)) {
                     v1 = 0;
                     *(uint32_u *)a3 = v1;
                     return;

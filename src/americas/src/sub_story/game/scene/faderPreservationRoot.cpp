@@ -103,7 +103,7 @@ int32_t class_146319ae0::vf14(struct s_142a49c70_1 *a2)
     } while ((uint16_t)v22 != 15);
     v25 = (__clobbered_r9 & 0xffffffffffff0000) | 6;
     sub_14052fbe0(v7->f0x0_32, ((void *)(v7->f0x8_64)), ((struct class_14658ff50 *)(local_d0)), 6);
-    if ((uint8_t)sub_14530d6f0(((struct s_14052fd40_0 *)(local_d0))) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_14530d6f0(((struct s_14052fd40_0 *)(local_d0))) == 0), 0)) {
         *(uint32_u *)&local_b0[32] = v2;
         sub_145b5a5d0(v7, ((struct s_14052fd40_0 *)(local_d0)), ((uint64_t)("faderPreservationRoot")));
         sub_1405305f0(v7, 6, ((struct s_140007210_32 *)(local_d0)), 0, 0, (uint32_t)f32_to_i64_trunc(v15));
@@ -151,7 +151,7 @@ int32_t class_146319ae0::vf14(struct s_142a49c70_1 *a2)
         sub_1405915e0(((struct s_14052fd70_32 *)(*(uint64_u *)&local_c0[8])), (__clobbered_rdx & 0xffffffffffffff00) | (uint8_t)(v31 >= v15));
     } else {
         *(uint32_u *)&local_b0[20] = f32_to_i32_trunc(v21 * v5);
-        if ((int32_t)v23 >= 1) {
+        if (__builtin_expect(!!((int32_t)v23 >= 1), 1)) {
             *(uint32_u *)&local_b0[32] = f32_to_i32_trunc(v20 * v5);
             v35 = 0;
             do {
@@ -254,7 +254,7 @@ void sub_142a4a310(uint32_t a1, void *a2, struct class_14658ff50 *a3, uint16_t a
     ((struct class_1461ac380 *)((struct class_1461ac380 *)a3))->ctor();
     a3->vt = ((struct class_14658ff50_vtbl *)((void *)&g_14658ff50));
     v2 = (uint32_t)sub_145b5a690(a1, a2, a4);
-    if (v2 != -1) {
+    if (__builtin_expect(!!(v2 != -1), 0)) {
         v3 = (v2 & 0xf) * 48 + ((uint64_t)a2 + (uint64_t)(v2 >> 4) * 784);
         v4 = *(ptr_u *)(v3 + 48);
         v5 = (uint32_t)sub_145b5a740(*(uint32_u *)(v3 + 40), v4, v1);

@@ -72,8 +72,8 @@ void sub_140468c20(struct s_140468c20_0 *a1, uint32_t a2)
                 *(uint32_u *)v18 = *(uint32_u *)v21;
                 v20 = a1->f0x45c_32 - 1;
             }
-            a1->f0x45c_32 = v20;
             a1->f0x4e9_8 = a1->f0x4e9_8 | 0x10;
+            a1->f0x45c_32 = v20;
             return;
         continue_140468d0d:
             v18 = v18 + 4;

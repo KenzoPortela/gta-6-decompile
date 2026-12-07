@@ -23,7 +23,7 @@ void sub_140608280(struct s_140608280_0 *a1)
         sub_145336970(v3);
     }
     v4 = (struct s_145336970_0 *)a1->f0x70_64;
-    if (v4 != NULL) {
+    if (__builtin_expect(!!(v4 != NULL), 0)) {
         sub_145336970(v4); return;
     }
     return;

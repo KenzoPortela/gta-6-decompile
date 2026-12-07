@@ -40,7 +40,7 @@ void sub_144da8bd0(struct s_144da8bd0_0 *a1, struct s_144da8bd0_1 *a2, void *a3)
     uint32_t local_44;
 
     v1 = *(uint8_t *)a3;
-    if (v1 == -1) {
+    if (__builtin_expect(!!(v1 == -1), 0)) {
         if (*(uint8_t *)(a3 + 1) == 0) goto L_b5;
         v2 = (struct s_144da8bd0_32 *)a1->f0x0_64;
         v3 = v2->f0xcfd_8;
@@ -79,7 +79,7 @@ void sub_144da8bd0(struct s_144da8bd0_0 *a1, struct s_144da8bd0_1 *a2, void *a3)
 L_b5:
     v12 = *(uint8_t *)(a3 + 2);
     v13 = a3 + 3;
-    if (v12 != 0) {
+    if (__builtin_expect(!!(v12 != 0), 0)) {
         v14 = v12;
         for (;;) {
             v15 = *(uint8_t *)v13;
@@ -183,7 +183,7 @@ void sub_144da8e70(void *a1, uint16_t a2, uint64_t a3, uint32_t a4, uint64_t a5)
     *(uint64_u *)local_30 = v8;
     *(uint32_u *)&local_30[8] = v3 & 0xfffffff0;
     v9 = *(ptr_u *)(v4 - 0xb308);
-    if (v7->f0x18_8 != 0) {
+    if (__builtin_expect(!!(v7->f0x18_8 != 0), 0)) {
         VCALL(v7, 17)(v7, local_30, v9);
     } else {
         v9->f0x0_64 = v8 + 0x10000000000000;
@@ -289,11 +289,11 @@ void *sub_144da90a0(struct s_144da90a0_0 *a1, void *a2, void *a3, void *a4)
     local_38 = rdi;
     local_40 = rbx;
     local_48 = rax;
-    if (*(uint8_t *)a4 == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)a4 == 0), 1)) {
         return a4 + 1;
     }
-    v1 = a1->f0xcfd_8;
     local_48 = (uint64_t)a3;
+    v1 = a1->f0xcfd_8;
     v2 = v1 << 2;
     v3 = (uint32_t)(v2 + 15) & 0xfffffff0;
     __chkstk();

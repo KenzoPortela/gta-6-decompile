@@ -26,7 +26,7 @@ void sub_145149ba0(struct s_145149ba0_0 *a1, uint8_t a2)
 {
     uint8_t v1;
 
-    if (a2 != 0) {
+    if (__builtin_expect(!!(a2 != 0), 0)) {
         v1 = a1->f0x2_8;
         a1->f0x0_32 = 0;
         a1->f0x2_8 = v1 & 0x80;

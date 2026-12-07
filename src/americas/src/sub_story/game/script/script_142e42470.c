@@ -18,8 +18,8 @@ int8_t sub_142e42470(void *a1)
         return 0;
     }
     v2 = *(ptr_u *)&g_14a01e7f0;
-    v3 = *(ptr_u *)&g_14abbe8c8;
     v4 = (uint64_t)v1 * 1536 + (uint64_t)v2;
+    v3 = *(ptr_u *)&g_14abbe8c8;
     do {
         v5 = *(uint32_u *)(v2 + 1440);
         if (v5 < 1) goto continue_142e424ff;

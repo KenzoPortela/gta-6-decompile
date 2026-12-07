@@ -28,7 +28,7 @@ int32_t sub_14196a2c0(uint64_t a1, uint32_t a2)
             v14 = v13;
             return v14 + 1;
         }
-        if (v11 == 3) {
+        if (__builtin_expect(!!(v11 == 3), 0)) {
             v15 = (void *)(v7 - 0x8ead < 0xfffffffffffffa4b ? (uint64_t)&g_1465500d0 : (v5 == 3 ? (uint64_t)&g_1465500d0 : (uint64_t)&g_146550090));
         } else {
             v15 = (void *)&g_146550090;

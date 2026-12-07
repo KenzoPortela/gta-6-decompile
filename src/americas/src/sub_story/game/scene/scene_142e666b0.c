@@ -115,8 +115,8 @@ void sub_142e66800(struct s_142e66800_0 *a1, void *a2, uint32_t a3)
     v3 = v1->f0xc_32;
     v4 = v3 - 1;
     v5 = (float)(int32_t)(a3 & 0xfffffff);
-    *(uint32_u *)&local_78[4] = v2 < v4 ? v2 : v4;
     v6 = v3 > 1;
+    *(uint32_u *)&local_78[4] = v2 < v4 ? v2 : v4;
     if (!v6) {
         v5 = v5 * 0.3f;
     }

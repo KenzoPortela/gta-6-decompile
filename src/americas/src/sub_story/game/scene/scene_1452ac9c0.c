@@ -23,7 +23,7 @@ void sub_1452ac9c0(struct s_1452ac9c0_0 *a1, struct s_1452ac9c0_1 *a2, void *a3)
         v5 = a2->f0x800_32;
         do {
             v6 = *(uint32_u *)(v3 + v4 * 12);
-            if (v5 == 0) {
+            if (__builtin_expect(!!(v5 == 0), 0)) {
                 v7 = 0;
             } else {
                 v7 = v5;
@@ -63,7 +63,7 @@ void sub_1452ac9c0(struct s_1452ac9c0_0 *a1, struct s_1452ac9c0_1 *a2, void *a3)
         v15 = v12 + (v14 << 4);
         if (0.0f >= *(float_u *)(v15 + 4)) goto continue_b23;
         v16 = *(ptr_u *)(v13 + ((uint64_t)*(uint32_u *)v15 << 3));
-        if (v1 != 0) {
+        if (__builtin_expect(!!(v1 != 0), 0)) {
             rbx = (rbx & 0xffffffffffffff00) | 1;
         } else {
             rbx = (rbx & 0xffffffffffffff00) | (v16->f0x49_8 & 1);

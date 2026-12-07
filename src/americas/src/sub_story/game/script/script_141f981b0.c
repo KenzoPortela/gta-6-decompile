@@ -33,7 +33,7 @@ void sub_141f981b0(struct s_141f981b0_0 *a1)
     a1->f0xb8_64 = 0;
     a1->f0xc8_32 = 0;
     a1->f0xc0_32 = 0;
-    if (a1->f0x5a_16 != 0) {
+    if (__builtin_expect(!!(a1->f0x5a_16 != 0), 0)) {
         v7 = a1->f0x50_64;
         if (v7 != 0) {
             sub_144d9c130(v7);

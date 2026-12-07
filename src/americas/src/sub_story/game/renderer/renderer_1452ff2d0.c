@@ -19,7 +19,7 @@ void sub_1452ff2d0(void *a1, void *a2, void *a3, uint32_t a4)
             *(float_u *)(a2 + v4) = v5;
             v3 = v3 + 1;
         } while (v1 != v3);
-        if (v2 >= 0.001f) {
+        if (__builtin_expect(!!(v2 >= 0.001f), 1)) {
             v6 = 1.0f / v2;
             *(uint32_u *)a3 = 0;
             v7 = 0;

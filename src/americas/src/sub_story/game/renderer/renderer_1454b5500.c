@@ -20,7 +20,7 @@ int32_t sub_1454b5500(void *a1, void *a2)
     v5 = 0;
     while (*(uint32_u *)a1 != v4) {
         v5 = v5 + 1;
-        if ((uint64_t)v1 == v5) {
+        if (__builtin_expect(!!((uint64_t)v1 == v5), 1)) {
             return 0xffffffff;
         }
         a1 = a1 + 20;

@@ -37,8 +37,8 @@ void sub_1454f7720(struct s_1454f7720_0 *a1, struct s_1454f7720_1 *a2)
     v17 = *(uint8_t *)v9;
     a2->f0x30_64 = (uint64_t)v11;
     a2->f0x38_32 = v17;
-    v18 = *(uint8_t *)v12;
     a2->f0x40_64 = (uint64_t)v14;
+    v18 = *(uint8_t *)v12;
     a2->f0x48_32 = v18;
     a2->f0x58_64 = (v13 == 0 ? (uint64_t)v14 : v12 + ((uint64_t)v13 << 2) + 1) - (uint64_t)a1;
     return;

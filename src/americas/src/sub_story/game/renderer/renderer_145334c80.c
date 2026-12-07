@@ -12,7 +12,7 @@ int32_t sub_145334c80(struct s_145334c80_0 *a1, uint8_t a2, uint8_t a3)
         return 4;
     }
     v1 = a1->f0x14_8;
-    if (v1 == a2 || v1 == 255 || v1 == 0) {
+    if (__builtin_expect(!!(v1 == a2 || v1 == 255 || v1 == 0), 0)) {
         v2 = (uint32_t)((v1 | a2) == 0) + 1;
     } else {
         v2 = 3;

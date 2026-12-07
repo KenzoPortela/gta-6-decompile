@@ -185,7 +185,7 @@ void sub_1445396a0(uint32_t a1)
     if (v1 != NULL) {
         local_8 = v1->f0x80_64;
         v2 = (struct s_1409519a0_0 *)sub_144da31b0(((struct s_140837590_37 *)(&local_8)));
-        if (v2 != NULL) {
+        if (__builtin_expect(!!(v2 != NULL), 0)) {
             sub_1409519a0(v2, 1, 0x7585d45d);
         }
     }

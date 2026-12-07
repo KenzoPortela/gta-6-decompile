@@ -21,7 +21,7 @@ void sub_1439c1ea0(struct s_1439c1ea0_0 *a1)
     v2 = *(ptr_u *)&g_14ab5cff8;
     v3 = v1 & 0x1ffff;
     v4 = *(uint32_u *)(v2->f0x28_64 + ((uint64_t)v3 << 2));
-    if ((v1 ^ v4) <= 0x1ffff && (v5 = v2->f0x30_32, (v4 & v5) == v5)) {
+    if (__builtin_expect(!!((v1 ^ v4) <= 0x1ffff && (v5 = v2->f0x30_32, (v4 & v5) == v5)), 0)) {
         v6 = (void *)v2->f0x0_64;
         if (v6 != NULL) {
             v7 = (uint64_t)v6 + v3 * v2->f0x8_32 + 9;

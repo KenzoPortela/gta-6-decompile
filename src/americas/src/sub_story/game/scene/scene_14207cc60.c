@@ -10,13 +10,13 @@ int8_t sub_14207cc60(struct s_14207cc60_0 *a1)
     void *v2;
     struct s_14207cc60_32 *v3;
 
-    if (a1->f0x9c8_32 == 9) {
+    if (__builtin_expect(!!(a1->f0x9c8_32 == 9), 0)) {
         v1 = 1;
     } else {
         v2 = (void *)a1->f0x8a8_64;
         if (v2 != NULL) {
             v3 = (struct s_14207cc60_32 *)VCALL(v2, 15)(v2, a1->f0x9a8_32);
-            if (v3 != NULL) {
+            if (__builtin_expect(!!(v3 != NULL), 0)) {
                 return (v3->f0x24_8 & 2) >> 1;
             }
         }

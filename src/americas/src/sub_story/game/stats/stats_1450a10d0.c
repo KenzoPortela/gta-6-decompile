@@ -72,7 +72,7 @@ void sub_1450a1150(struct s_1450a1150_0 *a1)
 
 void sub_1450a1190(struct s_1450a1190_0 *a1)
 {
-    uint32_t v1;
+    int32_t v1;
     uint64_t v2, v3, v4, v5, v6, v7, v10, v11, v12;
     void *v8, *v13, *v14, *v15, *v16;
     struct s_1450a1190_32 *v9;
@@ -86,8 +86,8 @@ void sub_1450a1190(struct s_1450a1190_0 *a1)
     v4 = 40;
     v5 = 1;
     do {
-        v6 = v2 + 1;
         v7 = a1->f0x28_64 + (v2 << 5);
+        v6 = v2 + 1;
         v8 = (void *)(v7 + 8);
         v9 = *(ptr_u *)v8;
         if (v9 == NULL) goto continue_b2;
@@ -96,7 +96,7 @@ void sub_1450a1190(struct s_1450a1190_0 *a1)
         v11 = v5;
         do {
             v12 = a1->f0x28_64 + v10;
-            if (*(uint64_u *)v8 == *(uint64_u *)v12) {
+            if (__builtin_expect(!!(*(uint64_u *)v8 == *(uint64_u *)v12), 0)) {
                 v13 = (void *)(v7 + 18);
                 *(uint16_u *)v13 = *(uint16_u *)v13 | *(uint16_u *)(v12 + 10);
                 v14 = (void *)(v7 + 20);

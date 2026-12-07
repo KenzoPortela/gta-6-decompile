@@ -6,7 +6,7 @@
 
 int8_t class_1462e0840::vf2(struct s_140003340_34 *a2)
 {
-    if (a2->f0x10_32 == this->f0x10_32) {
+    if (__builtin_expect(!!(a2->f0x10_32 == this->f0x10_32), 0)) {
         return *(uint128_u *)(((char *)((void *)a2)) + 160) == *(uint128_u *)(((char *)((void *)this)) + 160);
     }
     return 0;

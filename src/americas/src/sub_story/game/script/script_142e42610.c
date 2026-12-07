@@ -63,7 +63,7 @@ int8_t sub_142e42610(void *a1)
             }
             v19 = (uint64_t)v9 != (uint64_t)v6 + ((uint64_t)v8 << 3);
             v1 = v19;
-            if (v19) {
+            if (__builtin_expect(!!(v19), 1)) {
                 return v1;
             }
             v2 = v2 + 1;

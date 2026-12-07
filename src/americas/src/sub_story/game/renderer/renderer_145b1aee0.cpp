@@ -12,7 +12,7 @@ uint64_t class_146660100::vf67()
     uint64_t v6;
 
     v1 = this->f0x51c_32;
-    if (v1 == 0x1ffff) {
+    if (__builtin_expect(!!(v1 == 0x1ffff), 1)) {
         return 0;
     }
     v2 = ((struct s_140002320_36 *)(*(ptr_u *)&g_14ab7f648));

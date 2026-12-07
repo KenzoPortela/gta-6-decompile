@@ -5,7 +5,7 @@
 
 void sub_1455ad700(struct s_1455ad700_0 *a1, uint32_t a2, uint32_t a3, uint32_t a4)
 {
-    if ((a2 >> (a3 & 0x1f)) & 1) {
+    if (__builtin_expect(!!((a2 >> (a3 & 0x1f)) & 1), 0)) {
         a1->f0x34_32 = a1->f0x34_32 | a4;
     }
     return;

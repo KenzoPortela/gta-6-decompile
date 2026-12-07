@@ -17,7 +17,7 @@ void sub_1442a8950(struct s_1442a8950_0 *a1, struct s_1442a8950_1 *a2, uint128_t
     struct s_1442a8950_32 *v14;
 
     v1 = a2->f0x1a_8;
-    if (v1 != 1) {
+    if (__builtin_expect(!!(v1 != 1), 0)) {
         if (v1 == 4) {
             v2 = a1->f0xbc_32;
             if (v2 <= 0) {

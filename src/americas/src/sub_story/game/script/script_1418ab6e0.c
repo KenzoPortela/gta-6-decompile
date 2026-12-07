@@ -7,7 +7,7 @@
 void sub_1418ab6e0(struct s_1418ab6e0_0 *a1, struct s_1418ab740_0 *a2, uint64_t a3)
 {
     struct s_1418ab6e0_32 *v1;
-    uint32_t v2;
+    int32_t v2;
 
     if (a2 == NULL) {
         return;

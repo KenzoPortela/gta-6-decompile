@@ -10,7 +10,7 @@ int32_t sub_144dd12a0(uint8_t a1, uint32_t a2, void *a3)
     if (a1 == 2) {
         return sub_144dd1420(a2, a3);
     }
-    if (a1 == 4) {
+    if (__builtin_expect(!!(a1 == 4), 0)) {
         return sub_144dd1520(a2, a3);
     }
     if (a1 != 3) {

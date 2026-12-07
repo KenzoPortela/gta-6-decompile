@@ -43,7 +43,7 @@ void sub_1416a7240(struct s_1416a7240_0 *a1)
         VCALL(v1, 0)(v1, 1);
     }
     v2 = (void *)a1->f0x8_64;
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 0)) {
         VCALL(v2, 0)(v2, 1); return;
     }
     return;

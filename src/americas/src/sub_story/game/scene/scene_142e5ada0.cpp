@@ -13,13 +13,13 @@ int8_t class_1463873c0::vf4()
     struct s_142e5ada0_33 *v4, *v11;
     void *v6, *v7, *v13, *v14, *v24, *v25, *v31, *v32;
     uint64_t v8, v9, v15, v16, v26, v27, v33, v34;
-    int32_t v12, v30;
+    uint32_t v12, v30;
     struct s_142e5ada0_35 *v21, *v29;
     struct s_142e5ada0_34 *v22;
 
     v1 = (struct s_142e5ada0_32 *)this->f0x10_64;
     v2 = v1->f0x10_32;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         v3 = ((struct s_140049890_33 *)(*(ptr_u *)&g_149fefb08));
         if (v3 == NULL) {
             v4 = NULL;
@@ -145,7 +145,7 @@ L_b2:
             }
         }
     }
-    if (v29 != NULL) {
+    if (__builtin_expect(!!(v29 != NULL), 0)) {
         v21 = v29->f0x19_8 != 0 ? v29 : NULL;
         this->f0x30_64 = (uint64_t)v21;
         return 1;

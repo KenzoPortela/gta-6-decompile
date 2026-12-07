@@ -10,7 +10,7 @@ int8_t sub_14520a510(void *a1)
     void *v4;
 
     v1 = *(uint32_u *)&g_1498c14f4;
-    if (v1 >= 1) {
+    if (__builtin_expect(!!(v1 >= 1), 1)) {
         if (*(uint64_u *)&g_1498c14f8 == (uint64_t)a1) {
             return 1;
         }

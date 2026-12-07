@@ -20,7 +20,7 @@ void sub_145459090(void)
     do {
         v5 = *(ptr_u *)(v2 + v4);
         v6 = *(uint64_u *)(*(uint64_u *)v5 + 48);
-        if (v6 != (uint64_t)sub_145955790) {
+        if (__builtin_expect(!!(v6 != (uint64_t)sub_145955790), 0)) {
             ((fn_t)v6)(v5);
         }
         v4 = v4 + 8;

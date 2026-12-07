@@ -7,7 +7,7 @@ int8_t sub_1429e2630(uint32_t a1)
 {
     uint64_t v1;
 
-    if (*(uint32_u *)&g_14a4a7a20 != a1) {
+    if (__builtin_expect(!!(*(uint32_u *)&g_14a4a7a20 != a1), 1)) {
         if (*(uint32_u *)&g_14a4a7a28 == a1) {
             return *(uint32_u *)(g_14a4a7a24 + ((uint64_t)1 << 3)) > 7000;
         }

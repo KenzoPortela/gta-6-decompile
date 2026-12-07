@@ -14,13 +14,13 @@ int32_t sub_145338810(struct s_145338810_0 *a1, void *a2)
 
     v1 = movemask32x4(v_fcmp_olt32x4(*(uint128_u *)a2 & u128(0x7fffffff7fffffff, 0x7fffffff7fffffff), u128(0x7f8000007f800000, 0x7f8000007f800000)));
     v2 = ~(uint8_t)v1;
-    if ((v2 & 7) != 0) {
+    if (__builtin_expect(!!((v2 & 7) != 0), 1)) {
         return ((uint64_t)v1 & 0xffffffffffffff00) | v2;
     }
     v3 = a1->f0x28_32;
-    v4 = (uint64_t)v3 & 0x1ffff;
     a1->f0x10_32 = (a1->f0x10_32 & 0xffffff80) | 4;
-    if (v4 != 0x1ffff) {
+    v4 = (uint64_t)v3 & 0x1ffff;
+    if (__builtin_expect(!!(v4 != 0x1ffff), 0)) {
         v5 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v3 >> 17) & 0x1f) << 3));
         if (v5 == NULL) {
             v6 = v3;

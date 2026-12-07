@@ -41,7 +41,7 @@ int32_t class_1462f0760::vf9()
     v2 = (rsi & 0xffffffffffffff00) | 1;
     this->f0x20_32 = v1;
     if ((uint32_t)v1 == 1) {
-        if ((uint8_t)sub_1428bc0b0() == 0) {
+        if (__builtin_expect(!!((uint8_t)sub_1428bc0b0() == 0), 1)) {
             this->f0x20_32 = 2;
         } else {
             v2 = 0;

@@ -11,7 +11,7 @@ int32_t sub_141085be0(struct s_141085be0_0 *a1)
     uint64_t v4, v5, v7;
 
     v1 = a1->f0x4_32;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 1)) {
         v2 = (void *)a1->f0x8_64;
         v3 = a1->f0xc0_32;
         v4 = (uint64_t)v1 * 72 - 72;
@@ -19,7 +19,7 @@ int32_t sub_141085be0(struct s_141085be0_0 *a1)
         for (;;) {
             v6 = v2 + v5;
             v7 = sub_141085c40(v3, *(uint32_u *)(v6 + 52), *(uint32_u *)(v6 + 60));
-            if ((uint8_t)v7 != 0) {
+            if (__builtin_expect(!!((uint8_t)v7 != 0), 1)) {
                 return v7;
             }
             if (v4 == v5) {

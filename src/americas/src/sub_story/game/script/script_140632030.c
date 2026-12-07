@@ -5,7 +5,7 @@
 int8_t sub_140632030(uint8_t a1, uint32_t a2)
 {
     if (a1 <= 4) {
-        if (((uint32_t)26 >> ((uint32_t)a1 & 0x1f)) & 1) {
+        if (__builtin_expect(!!(((uint32_t)26 >> ((uint32_t)a1 & 0x1f)) & 1), 0)) {
             return 1;
         }
     }

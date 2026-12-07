@@ -7,7 +7,7 @@ void *sub_1455c06f0(uint32_t a1)
 {
     uint64_t v1;
 
-    if (a1 > 127) {
+    if (__builtin_expect(!!(a1 > 127), 0)) {
         return NULL;
     }
     v1 = (uint64_t)a1 * 3184;

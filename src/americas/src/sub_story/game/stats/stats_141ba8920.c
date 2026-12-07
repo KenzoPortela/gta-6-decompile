@@ -12,7 +12,7 @@ float sub_141ba8920(struct s_141ba8920_0 *a1, void *a2, void *a3)
     v256_t v7, v8;
 
     v1 = a1->f0xb4_32;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 1)) {
         v2 = (void *)a1->f0xb8_64;
         v3 = (uint64_t)v1 << 5;
         v4 = 0;

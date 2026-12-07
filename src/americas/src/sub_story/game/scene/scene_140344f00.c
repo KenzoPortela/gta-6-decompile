@@ -19,7 +19,7 @@ uint64_t sub_140344f30(uint32_t a1)
     uint32_t v1;
 
     v1 = a1 - 1;
-    if (v1 > 9) {
+    if (__builtin_expect(!!(v1 > 9), 0)) {
         return (uint64_t)sub_144e7b680;
     }
     return *(uint64_u *)(g_1465ec4a0 + ((uint64_t)v1 << 3));

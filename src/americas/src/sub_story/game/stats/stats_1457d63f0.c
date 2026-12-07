@@ -12,7 +12,7 @@ int32_t sub_1457d63f0(uint64_t a1, uint32_t a2)
     uint64_t v2;
 
     v1 = (rbx & 0xffffffffffffff00) | 1;
-    if ((uint8_t)sub_1457d6440() != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_1457d6440() != 0), 0)) {
         if ((uint8_t)sub_1428668d0(a1 & 0xfffffffffffffff0) != 0) {
             v2 = sub_1406d7320(a2);
             v1 = (rbx & 0xffffffffffffff00) | (uint8_t)((uint32_t)v2 > *(uint32_u *)(*(uint64_u *)&g_14a4b9c50 + 256));

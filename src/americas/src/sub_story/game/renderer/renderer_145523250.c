@@ -5,7 +5,7 @@
 int32_t sub_145523250(void *a1)
 {
     uint64_t rdx;
-    uint8_t v1, v8;
+    int8_t v1, v8;
     uint64_t v2;
     uint32_t v3, v5, v6, v7;
     void *v4;

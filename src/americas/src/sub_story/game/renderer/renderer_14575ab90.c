@@ -8,7 +8,7 @@ void sub_14575ab90(struct s_14575ab90_0 *a1, float a2)
 {
     struct s_14575ab90_32 *v1;
 
-    if (a1->f0x14_8 == 1) {
+    if (__builtin_expect(!!(a1->f0x14_8 == 1), 0)) {
         a1->f0xc_32 = as_u32(a2);
         return;
     }

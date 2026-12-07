@@ -47,7 +47,7 @@ void sub_145302990(struct s_145302990_0 *a1)
                 }
                 v14 = *(uint64_u *)v12;
                 v15 = *(uint64_u *)(a1->f0x0_64 + 56);
-                if (v15 != (uint64_t)class_14647c890__vf7) {
+                if (__builtin_expect(!!(v15 != (uint64_t)class_14647c890__vf7), 0)) {
                     if (v15 != (uint64_t)class_14647c8f0__vf7) {
                         ((fn_t)v15)(a1, v14);
                     } else {
@@ -78,7 +78,7 @@ int8_t sub_145302ab0(struct s_145302ab0_0 *a1)
     uint8_t v3;
 
     v1 = (void *)a1->f0x50_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v2 = VCALL(v1, 1)(v1, rdx, r8, a1);
         v3 = (uint8_t)v2 | a1->f0x48_8;
     } else {

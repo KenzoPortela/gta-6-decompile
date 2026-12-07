@@ -24,10 +24,10 @@ void sub_14132db00(void *a1, uint128_t a2, uint8_t a3, uint32_t a4, uint8_t a5, 
         sub_1407c9130(a1 + 40, a2);
         sub_1407c9130(a1 + 24, a2);
     }
-    if ((uint8_t)a4 == 0) {
+    if (__builtin_expect(!!((uint8_t)a4 == 0), 0)) {
         sub_1407c9130(a1 + 88, a2);
     }
-    if (((v1 ^ 1) | a3) == 0) {
+    if (__builtin_expect(!!(((v1 ^ 1) | a3) == 0), 0)) {
         sub_1407c9130(a1 + 56, a2); return;
     }
     return;

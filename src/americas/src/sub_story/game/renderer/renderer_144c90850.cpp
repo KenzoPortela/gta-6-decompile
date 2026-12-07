@@ -36,7 +36,7 @@ void class_14670d1e0::vf5()
 {
     uint64_t v1;
 
-    if (this->f0x8_64 == 0) {
+    if (__builtin_expect(!!(this->f0x8_64 == 0), 0)) {
         v1 = ((uint64_t)(sub_140264850(((struct s_14005bce0_43 *)(*(uint64_u *)&g_146dd6328)))));
         this->vt->vf1(this, v1, 1); return;
     }
@@ -53,7 +53,7 @@ void class_14670d1e0::vf40(uint64_t a2, uint32_t a3)
     uint32_t v7, v8, v15, v17, v19;
     bool v9, v16, v21, v25;
     struct s_14013fb30_0 *v10;
-    int64_t v18, v20, v22, v23, v24;
+    uint64_t v18, v20, v22, v23, v24;
     uint8_t local_48[8];
 
     if (a3 != 1) {
@@ -91,7 +91,7 @@ void class_14670d1e0::vf40(uint64_t a2, uint32_t a3)
         }
         v7 = *(uint32_u *)&g_14aaf3f28;
         for (;;) {
-            if ((v7 & 0x10000ff) == 0) {
+            if (__builtin_expect(!!((v7 & 0x10000ff) == 0), 1)) {
                 v8 = atomic_cas32((uint64_t)&g_14aaf3f28, v7, v7 | 0x1000000);
                 v9 = v7 == v8;
                 if (v7 != v8) {
@@ -129,7 +129,7 @@ void class_14670d1e0::vf40(uint64_t a2, uint32_t a3)
                 v18 = *(uint64_u *)&g_14aaf3f38;
                 v19 = v17;
                 for (;;) {
-                    if (v18 < 4294967296) {
+                    if (__builtin_expect(!!(v18 < 4294967296), 0)) {
                         pause();
                         v18 = *(uint64_u *)&g_14aaf3f38;
                     } else {
@@ -236,7 +236,7 @@ uint64_t class_14670d1e0::sub_144c90c90(uint64_t a2)
     uint32_t v4, v5, v8, v10, v12, v21;
     bool v6, v9, v14, v18;
     uint64_t v7;
-    int64_t v11, v13, v15, v16, v17;
+    uint64_t v11, v13, v15, v16, v17;
     struct s_1404b8950_0 *v19;
     struct s_144c90c90_33 *v20;
     uint8_t local_49;
@@ -269,7 +269,7 @@ uint64_t class_14670d1e0::sub_144c90c90(uint64_t a2)
                         v11 = *(uint64_u *)&g_14aaf3f38;
                         v12 = v10;
                         for (;;) {
-                            if (v11 < 4294967296) {
+                            if (__builtin_expect(!!(v11 < 4294967296), 0)) {
                                 pause();
                                 v11 = *(uint64_u *)&g_14aaf3f38;
                             } else {

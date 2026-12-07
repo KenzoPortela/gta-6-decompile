@@ -16,7 +16,7 @@ void sub_144da2e30(struct s_144da2e30_0 *a1, uint32_t a2)
     v1 = a1->f0x26_16;
     v2 = a1->f0x28_16;
     v3 = v1 + a2;
-    if (v3 <= v2 || a1->f0x24_16 <= 64) {
+    if (__builtin_expect(!!(v3 <= v2 || a1->f0x24_16 <= 64), 1)) {
         v4 = v3;
         v5 = v2;
         v6 = v1;
@@ -27,7 +27,7 @@ void sub_144da2e30(struct s_144da2e30_0 *a1, uint32_t a2)
         v5 = a1->f0x28_16;
         v6 = v7;
     }
-    if (v4 > v5) {
+    if (__builtin_expect(!!(v4 > v5), 0)) {
         v8 = sub_144da2fa0(v5, v4);
         v9 = (uint32_t)v8;
         v10 = sub_1401379f0(v9);
@@ -45,7 +45,7 @@ void sub_144da2e30(struct s_144da2e30_0 *a1, uint32_t a2)
 
 uint64_t sub_144da2ee0(struct s_144da2ee0_0 *a1)
 {
-    uint32_t v1;
+    int32_t v1;
     uint64_t v2, v3, v4, v5, v6, v7;
 
     v1 = (uint32_t)a1->f0xf_8 - 2;
@@ -88,10 +88,10 @@ int32_t sub_144da2fc0(uint32_t a1)
 {
     uint32_t v1;
 
-    if (a1 == 0) {
+    if (__builtin_expect(!!(a1 == 0), 1)) {
         return 256;
     }
-    if (a1 > 1023) {
+    if (__builtin_expect(!!(a1 > 1023), 0)) {
         v1 = a1 + 256;
     } else {
         v1 = a1 << 1;
@@ -101,82 +101,82 @@ int32_t sub_144da2fc0(uint32_t a1)
 
 uint32_t sub_144da2fe0(uint32_t a1)
 {
-    if (a1 < 9) {
+    if (__builtin_expect(!!(a1 < 9), 0)) {
         return 8;
     }
-    if (a1 < 17) {
+    if (__builtin_expect(!!(a1 < 17), 0)) {
         return 16;
     }
-    if (a1 < 33) {
+    if (__builtin_expect(!!(a1 < 33), 0)) {
         return 32;
     }
-    if (a1 < 49) {
+    if (__builtin_expect(!!(a1 < 49), 0)) {
         return 48;
     }
-    if (a1 < 57) {
+    if (__builtin_expect(!!(a1 < 57), 0)) {
         return 56;
     }
-    if (a1 < 65) {
+    if (__builtin_expect(!!(a1 < 65), 0)) {
         return 64;
     }
-    if (a1 < 81) {
+    if (__builtin_expect(!!(a1 < 81), 0)) {
         return 80;
     }
-    if (a1 < 97) {
+    if (__builtin_expect(!!(a1 < 97), 0)) {
         return 96;
     }
-    if (a1 < 129) {
+    if (__builtin_expect(!!(a1 < 129), 0)) {
         return 128;
     }
-    if (a1 < 193) {
+    if (__builtin_expect(!!(a1 < 193), 0)) {
         return 192;
     }
-    if (a1 < 257) {
+    if (__builtin_expect(!!(a1 < 257), 0)) {
         return 256;
     }
-    if (a1 < 417) {
+    if (__builtin_expect(!!(a1 < 417), 0)) {
         return 416;
     }
-    if (a1 < 513) {
+    if (__builtin_expect(!!(a1 < 513), 0)) {
         return 512;
     }
-    if (a1 < 609) {
+    if (__builtin_expect(!!(a1 < 609), 0)) {
         return 608;
     }
-    if (a1 < 769) {
+    if (__builtin_expect(!!(a1 < 769), 0)) {
         return 768;
     }
-    if (a1 < 1025) {
+    if (__builtin_expect(!!(a1 < 1025), 0)) {
         return 1024;
     }
-    if (a1 < 1313) {
+    if (__builtin_expect(!!(a1 < 1313), 0)) {
         return 1312;
     }
-    if (a1 < 1633) {
+    if (__builtin_expect(!!(a1 < 1633), 0)) {
         return 1632;
     }
-    if (a1 < 2049) {
+    if (__builtin_expect(!!(a1 < 2049), 0)) {
         return 2048;
     }
-    if (a1 < 2609) {
+    if (__builtin_expect(!!(a1 < 2609), 0)) {
         return 2608;
     }
-    if (a1 < 3073) {
+    if (__builtin_expect(!!(a1 < 3073), 0)) {
         return 3072;
     }
-    if (a1 < 4097) {
+    if (__builtin_expect(!!(a1 < 4097), 0)) {
         return 4096;
     }
-    if (a1 < 6145) {
+    if (__builtin_expect(!!(a1 < 6145), 0)) {
         return 6144;
     }
-    if (a1 < 8193) {
+    if (__builtin_expect(!!(a1 < 8193), 0)) {
         return 8192;
     }
-    if (a1 < 0x3001) {
+    if (__builtin_expect(!!(a1 < 0x3001), 0)) {
         return 0x3000;
     }
-    if (a1 < 0x4001) {
+    if (__builtin_expect(!!(a1 < 0x4001), 0)) {
         return 0x4000;
     }
     return a1 > 0x4fe0 ? a1 : 0x4fe0;

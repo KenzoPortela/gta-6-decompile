@@ -47,7 +47,7 @@ uint64_t class_14639f400::vf28()
     v1 = this->vt->vf12__purecall(this);
     if ((uint8_t)v1 == 0) {
         v2 = (void *)this->f0x18_64;
-        if (v2 != NULL && this->f0x14_8 == 0) {
+        if (__builtin_expect(!!(v2 != NULL && this->f0x14_8 == 0), 0)) {
             return VCALL(v2, 5)(v2);
         }
     }

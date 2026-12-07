@@ -9,7 +9,7 @@ int32_t class_1463d7160::vf1(struct s_1406f7060_0 *a2)
     uint32_t v1, v2, v3, v4, v5, v6;
 
     v1 = this->f0x8_32 - 2;
-    if (v1 > 3) {
+    if (__builtin_expect(!!(v1 > 3), 1)) {
         return v1;
     }
     switch ((uint64_t)v1) {

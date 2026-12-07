@@ -9,7 +9,7 @@ struct s_145ed4a70_0 *sub_145ed4a70(struct s_145ed4a70_0 *a1, struct s_145ed4a70
 
     a1->f0x8_32 = a2->f0x8_32;
     a1->f0x0_64 = a2->f0x0_64;
-    if ((void *)a2 == a1) {
+    if (__builtin_expect(!!((void *)a2 == a1), 1)) {
         a1->f0x148_32 = a2->f0x148_32;
         return a1;
     }

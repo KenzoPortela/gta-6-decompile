@@ -12,7 +12,7 @@ uint64_t sub_1421c2230(void *a1)
     bool v12;
 
     v1 = (struct s_1421c2230_32 *)VCALL(a1, 16)(a1);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         return (uint64_t)v1;
     }
     v2 = (struct s_1421c2230_33 *)v1->f0x20_64;
