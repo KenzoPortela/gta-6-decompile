@@ -34,3 +34,57 @@
 {"func": "0x1458ac0d0", "name": "XblHttpCall::Init", "by": "xsapi_names.py", "note": "inferred: ?Init@XblHttpCall@@UEAAJV?$shared_ptr@VXboxLiveContextSettings@services@xbox@@@std@@AEBV?$basic_string@DU?$char_traits@D@std@@U?$Allocator@D@services@xbox@@@3@1W4xbox_live_api@services@xbox@@@Z"}
 {"func": "0x145a06080", "name": "xbox::services::presence::DeviceRecord::TitleViewStateFromString", "by": "xsapi_names.py", "note": "inferred: ?TitleViewStateFromString@DeviceRecord@presence@services@xbox@@CA?AW4XblPresenceTitleViewState@@AEBV?$basic_string@DU?$char_traits@D@std@@U?$Allocator@D@services@xbox@@@std@@@Z"}
 {"func": "0x145df2a80", "name": "xbox::services::title_storage::TitleStorageService::TitleStorageUploadBlobSubpath", "by": "xsapi_names.py", "note": "inferred: ?TitleStorageUploadBlobSubpath@TitleStorageService@title_storage@services@xbox@@CA?AV?$Result@V?$basic_string@DU?$char_traits@D@std@@U?$Allocator@D@services@xbox@@@std@@@34@AEBUXblTitleStorageBlobMetadata@@AEBV?$basic_string@DU?$char_traits@D@std@@U?$Allocator@D@services@xbox@@@std@@_N@Z"}
+{"global":"0x147bba998","name":"g_PtFxAssetStore","by":"names.py","note":"inferred: its initializer sub_145c36720 constructs it with the name \"PtFxAssetStore\""}
+{"func":"0x145c36720","name":"dynamic_initializer_for_g_PtFxAssetStore","by":"names.py","note":"inferred: .CRT$XCU initializer that constructs g_PtFxAssetStore"}
+{"global":"0x147bdd5e8","name":"g_AnimScriptDataStore","by":"names.py","note":"inferred: its initializer sub_142b8fb20 constructs it with the name \"AnimScriptDataStore\""}
+{"global":"0x147bde288","name":"g_ComputeGraphStore","by":"names.py","note":"inferred: its initializer sub_142b8fb20 constructs it with the name \"ComputeGraphStore\""}
+{"global":"0x147bde338","name":"g_ComputeGraphConstantsStore","by":"names.py","note":"inferred: its initializer sub_142b8fb20 constructs it with the name \"ComputeGraphConstantsStore\""}
+{"global":"0x147bde3e8","name":"g_ComputeSchemeStore","by":"names.py","note":"inferred: its initializer sub_142b8fb20 constructs it with the name \"ComputeSchemeStore\""}
+{"global":"0x148004810","name":"g_AnimStore","by":"names.py","note":"inferred: its initializer sub_1423c2d20 constructs it with the name \"AnimStore\""}
+{"global":"0x14924f850","name":"g_CoverMetaDataStore","by":"names.py","note":"inferred: its initializer sub_145920ce0 constructs it with the name \"CoverMetaDataStore\""}
+{"func":"0x145920ce0","name":"dynamic_initializer_for_g_CoverMetaDataStore","by":"names.py","note":"inferred: .CRT$XCU initializer that constructs g_CoverMetaDataStore"}
+{"global":"0x1498cbaa8","name":"g_FwdbStore","by":"names.py","note":"inferred: its initializer sub_141ed0060 constructs it with the name \"fwdbStore\""}
+{"global":"0x1498d49e0","name":"g_KitMetaDataStore","by":"names.py","note":"inferred: its initializer sub_141ed0060 constructs it with the name \"KitMetaDataStore\""}
+{"global":"0x149dd7bc8","name":"g_ScriptStore","by":"names.py","note":"inferred: its initializer sub_14298b0e0 constructs it with the name \"ScriptStore\""}
+{"func":"0x14298b0e0","name":"dynamic_initializer_for_g_ScriptStore","by":"names.py","note":"inferred: .CRT$XCU initializer that constructs g_ScriptStore"}
+{"global":"0x14a9ec9e8","name":"g_AnimSceneStore","by":"names.py","note":"inferred: its initializer sub_142b8fb20 constructs it with the name \"AnimSceneStore\""}
+{"global":"0x14ab3cdf8","name":"g_ClipStore","by":"names.py","note":"inferred: its initializer sub_1423c2d20 constructs it with the name \"ClipStore\""}
+{"global":"0x14ab42f70","name":"g_ScaleformStore","by":"names.py","note":"inferred: its initializer sub_145c6b740 constructs it with the name \"ScaleformStore\""}
+{"func":"0x145c6b740","name":"dynamic_initializer_for_g_ScaleformStore","by":"names.py","note":"inferred: .CRT$XCU initializer that constructs g_ScaleformStore"}
+{"global":"0x14ab44380","name":"g_TextMetaDataStore","by":"names.py","note":"inferred: its initializer sub_143755060 constructs it with the name \"TextMetaDataStore\""}
+{"func":"0x143755060","name":"dynamic_initializer_for_g_TextMetaDataStore","by":"names.py","note":"inferred: .CRT$XCU initializer that constructs g_TextMetaDataStore"}
+{"global":"0x14abcc4b8","name":"g_MetaDataStore","by":"names.py","note":"inferred: its initializer sub_145c0af10 constructs it with the name \"MetaDataStore\""}
+{"func":"0x145c0af10","name":"dynamic_initializer_for_g_MetaDataStore","by":"names.py","note":"inferred: .CRT$XCU initializer that constructs g_MetaDataStore"}
+{"class":"0x1461cf6b0","name":"CTextMetaDataStore","by":"names.py","note":"inferred: objects of it are named \"TextMetaDataStore\""}
+{"class":"0x1461cfe30","name":"CClipStore","by":"names.py","note":"inferred: objects of it are named \"ClipStore\""}
+{"class":"0x1461cff40","name":"CAnimStore","by":"names.py","note":"inferred: objects of it are named \"AnimStore\""}
+{"class":"0x1461d1800","name":"CAnimScriptDataStore","by":"names.py","note":"inferred: objects of it are named \"AnimScriptDataStore\""}
+{"class":"0x146307650","name":"CPtFxAssetStore","by":"names.py","note":"inferred: objects of it are named \"PtFxAssetStore\""}
+{"class":"0x14630aae0","name":"CScriptStore","by":"names.py","note":"inferred: objects of it are named \"ScriptStore\""}
+{"class":"0x14633ca30","name":"CStore","by":"names.py","note":"inferred: objects of it are named ComputeGraphConstantsStore, ComputeGraphStore"}
+{"class":"0x14633cb50","name":"CComputeSchemeStore","by":"names.py","note":"inferred: objects of it are named \"ComputeSchemeStore\""}
+{"class":"0x14654cfc0","name":"CXblAchievementsUpdateAchievementForTitleIdTask","by":"names.py","note":"inferred: its virtual method calls XblAchievementsUpdateAchievementForTitleIdAsync"}
+{"class":"0x14654d080","name":"CXStoreGetUserPurchaseIdTask","by":"names.py","note":"inferred: its virtual method calls XStoreGetUserPurchaseIdAsync"}
+{"class":"0x14654d140","name":"CXStoreGetUserCollectionsIdTask","by":"names.py","note":"inferred: its virtual method calls XStoreGetUserCollectionsIdAsync"}
+{"class":"0x14654e8f0","name":"CXblAchievementsGetAchievementsForTitleIdTask","by":"names.py","note":"inferred: its virtual method calls XblAchievementsGetAchievementsForTitleIdAsync"}
+{"class":"0x14654e9b0","name":"CXStoreQueryConsumableBalanceRemainingTask","by":"names.py","note":"inferred: its virtual method calls XStoreQueryConsumableBalanceRemainingAsync"}
+{"class":"0x14654ea70","name":"CXStoreReportConsumableFulfillmentTask","by":"names.py","note":"inferred: its virtual method calls XStoreReportConsumableFulfillmentAsync"}
+{"class":"0x14654eb10","name":"CXStoreQueryAssociatedProductsTask","by":"names.py","note":"inferred: its virtual method calls XStoreQueryAssociatedProductsAsync"}
+{"class":"0x14654ebd0","name":"CXStoreQueryEntitledProductsTask","by":"names.py","note":"inferred: its virtual method calls XStoreQueryEntitledProductsAsync"}
+{"class":"0x14654ed10","name":"CXStoreShowPurchaseUITask","by":"names.py","note":"inferred: its virtual method calls XStoreShowPurchaseUIAsync"}
+{"class":"0x14654edb0","name":"CXStoreShowProductPageUITask","by":"names.py","note":"inferred: its virtual method calls XStoreShowProductPageUIAsync"}
+{"class":"0x14654ee50","name":"CXStoreShowRedeemTokenUITask","by":"names.py","note":"inferred: its virtual method calls XStoreShowRedeemTokenUIAsync"}
+{"class":"0x14654f050","name":"CXStoreQueryGameLicenseTask","by":"names.py","note":"inferred: its virtual method calls XStoreQueryGameLicenseAsync"}
+{"class":"0x14654f1b0","name":"CXblPrivacyBatchCheckPermissionTask","by":"names.py","note":"inferred: its virtual method calls XblPrivacyBatchCheckPermissionAsync"}
+{"class":"0x14654f270","name":"CXblPrivacyCheckPermissionTask","by":"names.py","note":"inferred: its virtual method calls XblPrivacyCheckPermissionAsync"}
+{"class":"0x14654f330","name":"CXblPresenceSetPresenceTask","by":"names.py","note":"inferred: its virtual method calls XblPresenceSetPresenceAsync"}
+{"class":"0x14654f3d0","name":"CXblPresenceGetPresenceTask","by":"names.py","note":"inferred: its virtual method calls XblPresenceGetPresenceAsync"}
+{"class":"0x14654f490","name":"CXUserResolvePrivilegeWithUiTask","by":"names.py","note":"inferred: its virtual method calls XUserResolvePrivilegeWithUiAsync"}
+{"class":"0x14654f550","name":"CXblStringVerifyStringTask","by":"names.py","note":"inferred: its virtual method calls XblStringVerifyStringAsync"}
+{"class":"0x14654f610","name":"CXGameUiShowPlayerProfileCardTask","by":"names.py","note":"inferred: its virtual method calls XGameUiShowPlayerProfileCardAsync"}
+{"class":"0x14654f810","name":"CXGameUiShowTextEntryTask","by":"names.py","note":"inferred: its virtual method calls XGameUiShowTextEntryAsync"}
+{"class":"0x14655a830","name":"CFwdbStore","by":"names.py","note":"inferred: objects of it are named \"FwdbStore\""}
+{"class":"0x14658fd40","name":"CScaleformStore","by":"names.py","note":"inferred: objects of it are named \"ScaleformStore\""}
+{"class":"0x1465b57d0","name":"CXNetworkingQueryPreferredLocalUdpMultiplayerPortTask","by":"names.py","note":"inferred: its virtual method calls XNetworkingQueryPreferredLocalUdpMultiplayerPortAsync"}
+{"class":"0x1465b58d0","name":"CXNetworkingQuerySecurityInformationForUrlTask","by":"names.py","note":"inferred: its virtual method calls XNetworkingQuerySecurityInformationForUrlAsync"}
+{"class":"0x1465b5c60","name":"CXUserGetTokenAndSignatureTask","by":"names.py","note":"inferred: its virtual method calls XUserGetTokenAndSignatureAsync"}

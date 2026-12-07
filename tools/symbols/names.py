@@ -1,0 +1,196 @@
+import os
+import re
+import sys
+import json
+import bisect
+import collections
+
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+sys.path.insert(0, os.path.join(ROOT, "tools", "fdc"))
+import tree_run
+
+EXPORT = os.environ.get("FD_EXPORT") or os.path.join(ROOT, "build", "export")
+OUT = os.path.dirname(os.path.abspath(__file__))
+SRC = os.path.join(ROOT, "src")
+PROJECT = os.path.join(OUT, "game.fdproj", "annotations.jsonl")
+BY = "names.py"
+VPTR_RE = re.compile(r"\*\(ptr_u \*\)&(g_[0-9a-f]+) = \(void \*\)&g_([0-9a-f]+);")
+CALL_RE = re.compile(r"\b(sub_[0-9a-f]+|class_[0-9a-f]+__\w+)\(")
+STR_CALL_RE = re.compile(r"&(g_[0-9a-f]+)\)*(?:->\w+)?\(\"([A-Za-z][A-Za-z0-9 _]{2,48})\"")
+ASYNC_RE = re.compile(r"^X[A-Za-z]+Async$")
+
+
+def read_tsv(path):
+    with open(path, encoding="utf-8", errors="replace") as f:
+        head = f.readline().rstrip("\n").split("\t")
+        for line in f:
+            yield dict(zip(head, line.rstrip("\n").split("\t")))
+
+
+def pascal(text):
+    words = re.split(r"[^A-Za-z0-9]+", text)
+    out = "".join(w[:1].upper() + w[1:] for w in words if w)
+    return out if out and not out[0].isdigit() else None
+
+
+class Bodies:
+    def __init__(self):
+        self.addr = {}
+        self.name = {}
+        for r in read_tsv(os.path.join(EXPORT, "index.tsv")):
+            a = int(r["address"], 16)
+            self.addr[r["c_name"]] = a
+            self.name[a] = r["c_name"]
+        rows = [line.rstrip("\n").split("\t") for line in open(os.path.join(ROOT, "build", "srctree.tsv"))][1:]
+        self.files = [(int(r[3], 16), int(r[4], 16), r[0], r[5]) for r in rows]
+        self.files.sort()
+        self.firsts = [f[0] for f in self.files]
+        self.cache = {}
+
+    def path_of(self, a):
+        i = bisect.bisect_right(self.firsts, a) - 1
+        while i >= 0:
+            lo, hi, path, listed = self.files[i]
+            if lo <= a <= hi:
+                return path
+            i -= 1
+            if i >= 0 and self.files[i][1] < a and not self.files[i][3]:
+                break
+        return None
+
+    def body(self, name):
+        a = self.addr.get(name)
+        if a is None:
+            return None
+        path = self.path_of(a)
+        if path is None:
+            return None
+        if path not in self.cache:
+            if len(self.cache) > 4096:
+                self.cache.clear()
+            with open(os.path.join(SRC, path), errors="replace") as f:
+                lines = f.read().split("\n")
+            self.cache[path] = (lines, tree_run.def_lines(lines, set(self.addr)))
+        lines, spans = self.cache[path]
+        if name not in spans:
+            return None
+        s, e = spans[name]
+        return "\n".join(lines[s:e])
+
+
+def main():
+    b = Bodies()
+    tables = {}
+    for r in read_tsv(os.path.join(EXPORT, "classes.tsv")):
+        for t in r["tables"].split(","):
+            if t.endswith("@0x0"):
+                tables[int(t[:-4], 16)] = r
+    records = []
+    gnames = {}
+    cls_names = collections.defaultdict(set)
+    inits = [int(r["function"], 16) for r in read_tsv(os.path.join(OUT, "initializers.tsv"))]
+    for a in inits:
+        n = b.name.get(a)
+        text = b.body(n) if n else None
+        if not text:
+            continue
+        parts = [text]
+        seen = {n}
+        frontier = [text]
+        for _ in range(2):
+            nxt = []
+            for t0 in frontier:
+                for callee in CALL_RE.findall(t0)[:8]:
+                    if callee in seen:
+                        continue
+                    seen.add(callee)
+                    t = b.body(callee)
+                    if t:
+                        parts.append(t)
+                        nxt.append(t)
+            frontier = nxt
+        allt = "\n".join(parts)
+        found = {}
+        for g, s in STR_CALL_RE.findall(allt):
+            found.setdefault(g, s)
+        vt = {}
+        for g, v in VPTR_RE.findall(allt):
+            vt[g] = int(v, 16)
+        for g, s in found.items():
+            p = pascal(s)
+            if not p:
+                continue
+            gnames.setdefault(g, (p, s, n, vt.get(g)))
+    used = set()
+    per_init = collections.Counter(v[2] for v in gnames.values())
+    for g, (p, s, init, v) in sorted(gnames.items()):
+        name = f"g_{p}"
+        k = 2
+        while name in used:
+            name = f"g_{p}_{k}"
+            k += 1
+        used.add(name)
+        records.append({"global": "0x" + g[2:], "name": name, "by": BY,
+                        "note": f"inferred: its initializer {init} constructs it with the name \"{s}\""})
+        if per_init[init] == 1:
+            records.append({"func": hex(b.addr[init]), "name": f"dynamic_initializer_for_{name}", "by": BY,
+                            "note": f"inferred: .CRT$XCU initializer that constructs {name}"})
+        if v is not None and v in tables and tables[v]["name_source"] == "address":
+            cls_names[v].add(p)
+    for r in read_tsv(os.path.join(EXPORT, "strings.tsv")):
+        if r["referenced"] != "yes":
+            continue
+        text = r["text"].lstrip("u").strip('"')
+        users = [u for u in r["functions"].split(",") if u]
+        if len(users) == 1 and ASYNC_RE.match(text):
+            m = re.match(r"^class_([0-9a-f]+)__vf\d+$", users[0])
+            if m:
+                cls_names[int(m.group(1), 16)].add(text[:-5] + "Task")
+    taken = set()
+    named = 0
+    for v, ps in sorted(cls_names.items()):
+        if v not in tables or tables[v]["name_source"] != "address":
+            continue
+        if len(ps) == 1:
+            p = next(iter(ps))
+            name = p if p.endswith("Task") else "C" + p
+            why = f"objects of it are named \"{p}\"" if not p.endswith("Task") else f"its virtual method calls {p[:-4]}Async"
+        elif any(x.endswith("Task") for x in ps):
+            continue
+        else:
+            suffix = os.path.commonprefix([x[::-1] for x in ps])[::-1]
+            m = re.search(r"[A-Z][a-z]+$", suffix)
+            if not m:
+                continue
+            name = "C" + m.group(0)
+            why = "objects of it are named " + ", ".join(sorted(ps)[:4])
+        if name.endswith("Task") and not name.startswith("C"):
+            name = "C" + name
+        k = 2
+        base = name
+        while name in taken:
+            name = f"{base}_{k}"
+            k += 1
+        taken.add(name)
+        records.append({"class": hex(v), "name": name, "by": BY, "note": f"inferred: {why}"})
+        named += 1
+    keep = []
+    if os.path.exists(PROJECT):
+        with open(PROJECT) as f:
+            for line in f:
+                try:
+                    r = json.loads(line)
+                except ValueError:
+                    continue
+                if r.get("by") != BY:
+                    keep.append(line.rstrip("\n"))
+    with open(PROJECT, "w") as f:
+        for line in keep:
+            f.write(line + "\n")
+        for r in records:
+            f.write(json.dumps(r, separators=(",", ":")) + "\n")
+    print(f"globals {len(gnames)} classes {named} records {len(records)}", file=sys.stderr)
+
+
+if __name__ == "__main__":
+    main()
