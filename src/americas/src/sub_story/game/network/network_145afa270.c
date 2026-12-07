@@ -93,7 +93,7 @@ void sub_145afa3f0(struct s_145afa4f0_0 *a1, struct s_145afa3f0_1 *a2, void *a3)
     v2 = *(uint32_u *)a3;
     v3 = (uint64_t)(v1 >> 4) * 208 + a2->f0x0_64 + (uint64_t)(v1 & 0xf) * 12;
     *(uint32_u *)(v3 + 16) = v2;
-    sub_1407cc710(v3 + 20, (uint8_t)v2); return;
+    ((void * (*)(FD_ANYARGS))sub_1407cc710)(v3 + 20, (uint8_t)v2); return;
 }
 
 void *sub_145afa440(struct s_145afa440_0 *a1)
@@ -276,7 +276,7 @@ void sub_145afa690(struct s_145afa690_0 *a1, uint32_t a2)
             v25 = *(uint32_u *)v12;
             v26 = v20 + v24 * 12;
             *(uint32_u *)(v26 + 16) = v25;
-            sub_144036090(v26 + 20, v23, (uint8_t)v25);
+            ((void * (*)(FD_ANYARGS))sub_144036090)(v26 + 20, v23, (uint8_t)v25);
             *(uint8_t *)v11 = 128;
             sub_144036260(v23);
             sub_144036260(v23);

@@ -13,7 +13,7 @@ void sub_145f33e10(struct s_145f33e10_0 *a1)
     v1 = *(uint32_u *)&g_14a4a0274;
     if (v1 == *(uint32_u *)&g_14a4a0270) {
         v2 = v1 >> 1;
-        sub_14192de80((v1 > 1 ? v2 : 1) + v1, (uint8_t)v2);
+        ((void (*)(FD_ANYARGS))sub_14192de80)((v1 > 1 ? v2 : 1) + v1, (uint8_t)v2);
         v3 = *(uint32_u *)&g_14a4a0274;
     } else {
         v3 = v1;

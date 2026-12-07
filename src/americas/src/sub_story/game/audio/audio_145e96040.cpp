@@ -20,7 +20,7 @@ void class_146707560::vf3(void *a2, uint8_t a3)
     struct s_141191450_0 *v7;
     uint64_t local_30;
 
-    sub_145227d00((void *)this + 80, &local_30);
+    sub_145227d00(((struct s_1403805c0_0 *)(((char *)((void *)this)) + 80)), &local_30);
     if (local_30 != (uint64_t)a2) {
         if (((uint32_t (*)(FD_ANYARGS))VCALL(a2, 6))(a2)   != 4) {
             return;
@@ -45,7 +45,7 @@ void class_146707560::vf3(void *a2, uint8_t a3)
         v5 = (uint64_t)v3 << 3;
         v6 = 0;
         do {
-            v7 = *(ptr_u *)(v4 + v6);
+            v7 = ((struct s_141191450_0 *)(*(ptr_u *)(((char *)(v4)) + v6)));
             if (v7 != a2) {
                 sub_141191450(v7, this);
             }

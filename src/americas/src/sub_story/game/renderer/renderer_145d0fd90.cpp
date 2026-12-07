@@ -10,14 +10,14 @@ struct class_146380940 *sub_145d0fd90(void)
 {
     struct class_146380940 *v1;
 
-    v1 = (struct class_146380940 *)sub_144d9c160(160, 16);
+    v1 = (struct class_146380940 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(160, 16);
     if (v1 != NULL) {
         ((struct class_14637ff80 *)((struct class_14637ff80 *)v1))->ctor();
         v1->f0x40_32 = 0;
-        *(uint128_u *)((void *)v1 + 48) = 0;
-        v1->vt = (void *)&g_146380940;
+        *(uint128_u *)(((char *)((void *)v1)) + 48) = 0;
+        v1->vt = ((struct class_146380940_vtbl *)((void *)&g_146380940));
         v1->f0x50_64 = 0;
-        sub_145855100((void *)v1 + 96);
+        sub_145855100(((struct s_14005bce0_43 *)(((char *)((void *)v1)) + 96)));
     }
     return v1;
 }

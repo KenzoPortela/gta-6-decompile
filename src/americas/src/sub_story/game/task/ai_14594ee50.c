@@ -20,7 +20,7 @@ __regs_t sub_14594ee50(struct s_14594ee50_0 *a1, uint32_t a2, uint8_t a3)
     if (a2 == -1) {
         rax = (struct s_14050a060_0 *)sub_1412b3d10(a1->f0x9c_32);
     } else {
-        rax = (struct s_14050a060_0 *)sub_141c75100(*(uint64_u *)&g_14ab56e30, a1,   &xmm0);
+        rax = (struct s_14050a060_0 *)((void * (*)(FD_ANYARGS))sub_141c75100)(*(uint64_u *)&g_14ab56e30, a1,   &xmm0);
     }
     if (rax != NULL) {
         return __tailcall(sub_14050a060(rax, a2, a3));

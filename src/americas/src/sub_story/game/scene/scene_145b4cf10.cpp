@@ -19,8 +19,8 @@ void sub_145b4cf10(uint64_t a1, struct class_1466907f0 *a2)
 struct class_1466907f0 *class_1466907f0::ctor()
 {
     ((struct class_14671b360 *)((struct class_14671b360 *)this))->ctor();
-    this->vt = (void *)&g_1466907f0;
-    this->f0x38_64 = (uint64_t)&g_146720420;
+    this->vt = ((struct class_1466907f0_vtbl *)((void *)&g_1466907f0));
+    (*(uint64_u *)((char *)(this) + 0x38)) = (uint64_t)&g_146720420;
     this->f0x40_32 = 0;
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();

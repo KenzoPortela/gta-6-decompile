@@ -26,7 +26,7 @@ uint64_t class_146701b30::vf3(struct s_14003d350_40 *a2, uint8_t a3)
         this->sub_1458f7ed0(a3);
         this->f0x14d_8 = 0;
     }
-    v1 = sub_145227d00((void *)this + 80, &local_28);
+    v1 = sub_145227d00(((struct s_1403805c0_0 *)(((char *)((void *)this)) + 80)), &local_28);
     if (local_28 == (uint64_t)a2) {
         if (this->f0x14a_8 == 1) {
             if (a3 == 0) {
@@ -40,7 +40,7 @@ uint64_t class_146701b30::vf3(struct s_14003d350_40 *a2, uint8_t a3)
             }
             this->f0x14a_8 = 0;
         }
-        v1 = sub_1414f56d0((void *)this + 264);
+        v1 = sub_1414f56d0(((struct s_1414f56d0_0 *)(((char *)((void *)this)) + 264)));
         this->f0x14c_8 = 0;
     }
     v4 = this->f0x144_32;

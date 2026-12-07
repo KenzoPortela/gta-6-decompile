@@ -115,7 +115,7 @@ uint64_t sub_145afa990(struct s_145afa990_0 *a1)
     local_274 = 0;
     *(uint64_u *)&local_268[80] = v35;
     local_b8 = *(uint128_t *)v31;
-    v36 = sub_145afaee0(&local_b8, &local_274, v34);
+    v36 = ((int8_t (*)(FD_ANYARGS))sub_145afaee0)(&local_b8, &local_274, v34);
     v37 = *(uint8_t *)&local_268[385];
     if ((uint8_t)v36 != 0) {
         v38 = local_274;
@@ -184,7 +184,7 @@ int8_t sub_145afaee0(void *a1, void *a2)
         *(ptr_u *)&local_40[16] = (void *)sub_141b7b630;
         *(ptr_u *)&local_90[16] = &local_91;
         *(ptr_u *)&local_40[24] = (void *)sub_140004380;
-        sub_141b5d400(local_40,   &v3);
+        ((void (*)(FD_ANYARGS))sub_141b5d400)(local_40,   &v3);
         if (local_91 == 0) {
             *(ptr_u *)local_90 = a1;
             *(ptr_u *)&local_90[8] = a2;

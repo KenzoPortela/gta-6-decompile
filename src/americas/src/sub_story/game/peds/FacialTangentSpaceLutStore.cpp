@@ -24,7 +24,7 @@ void sub_145b92cd0(void)
     struct s_1401bd1f0_0 *v2;
     int64_t v3;
 
-    ((struct class_14658fe50 *)((struct class_14658fe50 *)&g_147bdef58))->ctor("FacialTangentSpaceLutStore", 101, 1, 0, 11);
+    ((struct class_14658fe50 *)((struct class_14658fe50 *)&g_147bdef58))->ctor(((void *)("FacialTangentSpaceLutStore")), 101, 1, 0, 11);
     *(ptr_u *)&g_147bdef58 = (void *)&g_14633cd50;
     *(uint64_u *)&g_147bdefb0 = 0;
     sub_141a625a0();
@@ -38,7 +38,7 @@ void sub_145b92cd0(void)
         v2 = (struct s_1401bd1f0_0 *)&g_147bdefc8;
     }
     sub_1401bd1f0(v2, v1, v3);
-    sub_1417c8b30(&g_147bdefd8);
+    sub_1417c8b30(((struct s_1417c8b30_0 *)(&g_147bdefd8)));
     *(uint8_t *)&g_147bdf000 = 0;
     return;
 }

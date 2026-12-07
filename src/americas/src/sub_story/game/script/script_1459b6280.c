@@ -14,5 +14,5 @@ void *sub_1459b6280(void *a1, int32_t a2)
     }
     *(uint16_u *)(v1 + 153) = 256;
     *(uint8_t *)(v1 + 155) = 1;
-    return sub_14554c590(*(uint64_u *)(*(uint64_u *)(*(uint64_u *)&g_14ab760a0 + 1088) + 2472), a1);
+    return ((uint64_t (*)(FD_ANYARGS))sub_14554c590)(*(uint64_u *)(*(uint64_u *)(*(uint64_u *)&g_14ab760a0 + 1088) + 2472), a1);
 }

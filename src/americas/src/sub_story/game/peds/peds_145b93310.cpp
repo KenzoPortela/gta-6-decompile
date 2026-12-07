@@ -35,15 +35,15 @@ int32_t sub_145b93310(void *a1)
             *(uint128_u *)&g_14aaf40c8 = v2;
             *(uint64_u *)&g_14aaf40d8 = v3;
         }
-        sub_141da65d0(local_98);
-        sub_141da68b0(local_88);
-        sub_141da6c40(local_70);
-        sub_141da7030(local_58);
-        sub_141da6680(local_40);
+        sub_141da65d0(((struct s_1400095e0_32 *)(local_98)));
+        sub_141da68b0(((struct s_140bb2c30_34 *)(local_88)));
+        sub_141da6c40(((struct s_140bb2c30_34 *)(local_70)));
+        sub_141da7030(((struct s_140bb2c30_34 *)(local_58)));
+        sub_141da6680(((struct s_140bb2c30_34 *)(local_40)));
         v4 = sub_144fb5bf0(a1, 0xffffffff);
         local_e0 = v4;
-        sub_141b83c60(&g_14aaf4150, &local_e0);
-        sub_144fb0750(v4);
+        sub_141b83c60(((struct s_140a9d040_1 *)(&g_14aaf4150)), &local_e0);
+        sub_144fb0750(((void *)(v4)));
     }
     ((struct class_146520a48 *)((struct class_146520a48 *)local_d8))->dtor();
     return v1;

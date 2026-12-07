@@ -35,7 +35,7 @@ uint128_t class_14669fb60::vf8(struct s_140006c10_32 *a2)
     v23 = self->f0x50_32;
     v24 = self->f0x54_32;
     v25 = self->f0x60_32;
-    v26 = v_fmuladd32x4(v15, v_shuffle32x4(v25, v25, 0, 0, 0, 0), *(uint128_u *)((void *)a2 + 16));
+    v26 = v_fmuladd32x4(v15, v_shuffle32x4(v25, v25, 0, 0, 0, 0), *(uint128_u *)(((char *)((void *)a2)) + 16));
     v27 = self->f0x64_32;
     *(uint128_t *)&self->f0x30_32 = v_fmuladd32x4(v16, v_shuffle32x4(v14, v14, 0, 0, 0, 0), v_fmuladd32x4(v18, v_shuffle32x4(v10, v10, 0, 0, 0, 0), v_fmul32x4(v15, v_shuffle32x4(v17, v17, 0, 0, 0, 0))));
     *(uint128_t *)&self->f0x40_32 = v_fmuladd32x4(v16, v_shuffle32x4(v19, v19, 0, 0, 0, 0), v_fmuladd32x4(v18, v_shuffle32x4(v22, v22, 0, 0, 0, 0), v_fmul32x4(v15, v_shuffle32x4(v21, v21, 0, 0, 0, 0))));

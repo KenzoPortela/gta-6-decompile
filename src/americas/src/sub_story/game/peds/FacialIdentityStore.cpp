@@ -27,7 +27,7 @@ void sub_145ba6990(void)
     struct s_1401bd1f0_0 *v2;
     int64_t v3;
 
-    ((struct class_14658fe50 *)((struct class_14658fe50 *)&g_14875a080))->ctor("FacialIdentityStore", 103, 1, 0, 11);
+    ((struct class_14658fe50 *)((struct class_14658fe50 *)&g_14875a080))->ctor(((void *)("FacialIdentityStore")), 103, 1, 0, 11);
     *(ptr_u *)&g_14875a080 = (void *)&g_146208020;
     *(uint64_u *)&g_14875a0d8 = 0;
     sub_141a625a0();
@@ -41,7 +41,7 @@ void sub_145ba6990(void)
         v2 = (struct s_1401bd1f0_0 *)&g_14875a0f0;
     }
     sub_1401bd1f0(v2, v1, v3);
-    sub_1417c8b30(&g_14875a100);
+    sub_1417c8b30(((struct s_1417c8b30_0 *)(&g_14875a100)));
     *(uint8_t *)&g_14875a128 = 0;
     return;
 }

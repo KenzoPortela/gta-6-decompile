@@ -17,7 +17,7 @@ void class_1463c0030::dtor()
     struct s_145c1bad0_32 *v24;
     struct s_145c1bad0_33 *v28;
 
-    this->vt = (void *)&g_1463c0030;
+    this->vt = ((struct class_1463c0030_vtbl *)((void *)&g_1463c0030));
     v1 = this->f0x18_16;
     if (v1 != 0) {
         v2 = (uint32_t)v1 << 4;
@@ -88,10 +88,10 @@ void class_1463c0030::dtor()
         v22 = (uint32_t)v21 << 4;
         v23 = 0;
         for (;;) {
-            v24 = *(ptr_u *)(this->f0x88_64 + v23 + 8);
+            v24 = ((struct s_1412db420_34 *)(*(ptr_u *)(this->f0x88_64 + v23 + 8)));
             if (v24 != NULL) {
-                sub_1459e60c0(v24->f0x8_64, v24->f0x12_16);
-                sub_144d9c130(v24, 24);
+                sub_1459e60c0(((void *)(v24->f0x8_64)), v24->f0x12_16);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v24, 24);
             }
             v23 = v23 + 16;
             if (v22 == v23) break;
@@ -102,10 +102,10 @@ void class_1463c0030::dtor()
         v26 = (uint32_t)v25 << 4;
         v27 = 0;
         for (;;) {
-            v28 = *(ptr_u *)(this->f0xa0_64 + v27 + 8);
+            v28 = ((struct s_1412db420_34 *)(*(ptr_u *)(this->f0xa0_64 + v27 + 8)));
             if (v28 != NULL) {
-                sub_142cbc530(v28->f0x8_64, v28->f0x12_16);
-                sub_144d9c130(v28, 24);
+                sub_142cbc530(((void *)(v28->f0x8_64)), v28->f0x12_16);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v28, 24);
             }
             v27 = v27 + 16;
             if (v26 == v27) break;

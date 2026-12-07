@@ -45,10 +45,10 @@ uint64_t sub_1459857c0(void)
 uint64_t sub_145985820(struct class_146186550 *a1, uint8_t a2)
 {
     sub_1401416f0(a1);
-    sub_140141730(a1);
+    sub_140141730(((struct s_140141730_0 *)(a1)));
     sub_145985860(a2);
-    sub_140141810(a1);
-    return sub_140141710();
+    sub_140141810(((struct s_140141730_0 *)(a1)));
+    return ((uint64_t)(sub_140141710()));
 }
 
 void sub_145985860(uint8_t a1)
@@ -82,7 +82,7 @@ struct class_146186550 *class_146186550::ctor_2()
     local_14 = 0xfffffff;
     this->ctor(0xba261fab, &local_14, v1, 0);
     sub_144fefc30(&local_14);
-    this->vt = (void *)&g_146186550;
+    this->vt = ((struct class_146186550_vtbl *)((void *)&g_146186550));
     return this;
 }
 

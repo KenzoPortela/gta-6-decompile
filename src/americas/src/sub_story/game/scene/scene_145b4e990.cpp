@@ -18,16 +18,16 @@ void sub_145b4e990(uint64_t a1, struct class_146646960 *a2)
 struct class_146646960 *class_146646960::ctor()
 {
     ((struct class_146647b40 *)((struct class_146647b40 *)this))->ctor();
-    this->vt = (void *)&g_146646960;
+    this->vt = ((struct class_146646960_vtbl *)((void *)&g_146646960));
     this->f0x10_64 = 0;
     this->f0x18_32 = 0;
-    sub_141885ad0((void *)this + 28);
-    sub_141885ad0((void *)this + 44);
-    sub_141885ad0((void *)this + 60);
-    sub_141885ad0((void *)this + 76);
-    sub_141885ad0((void *)this + 92);
+    sub_141885ad0(((char *)((void *)this)) + 28);
+    sub_141885ad0(((char *)((void *)this)) + 44);
+    sub_141885ad0(((char *)((void *)this)) + 60);
+    sub_141885ad0(((char *)((void *)this)) + 76);
+    sub_141885ad0(((char *)((void *)this)) + 92);
     this->f0x6c_64 = 0x3f800000;
     this->f0x74_64 = 0x3f80000000000000;
-    *(uint128_u *)((void *)this + 124) = 0;
+    *(uint128_u *)(((char *)((void *)this)) + 124) = 0;
     return this;
 }

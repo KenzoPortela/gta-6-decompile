@@ -144,7 +144,7 @@ void sub_145c316f0(void)
         *(uint64_u *)&local_308[720] = 0xd03034682deefadd;
         *(uint16_u *)&local_308[728] = 7940;
         sub_145c31f10();
-        sub_144f92480(local_678);
+        sub_144f92480(((struct s_140075a70_38 *)(local_678)));
         *(uint64_u *)local_630 = 0;
         *(uint64_u *)&local_630[12] = 0;
         *(uint64_u *)&local_630[24] = 0;
@@ -212,16 +212,16 @@ void sub_145c316f0(void)
         *(uint64_u *)&local_630[768] = 0;
         *(uint64_u *)&local_630[780] = 0;
         *(uint64_u *)&local_630[792] = 0;
-        sub_14521d290(local_678, local_630, 804);
-        sub_141e1a330(local_678, &g_1499aa720, 36);
-        sub_141e1a330(&g_149099148, local_678);
+        sub_14521d290(((struct s_140075a70_38 *)(local_678)), local_630, 804);
+        ((struct s_141e1a330_0 * (*)(FD_ANYARGS))sub_141e1a330)(local_678, &g_1499aa720, 36);
+        sub_141e1a330(((struct s_140075a70_38 *)(&g_149099148)), ((struct s_140075a70_38 *)(local_678)));
         memcpy(&g_149099190, local_630, 804);
-        sub_14521d280(local_678);
+        sub_14521d280(((struct s_140b0ad20_0 *)(local_678)));
         ((struct class_1461ae0e0 *)((struct class_1461ae0e0 *)local_678))->ctor_6(0, 0, &g_14abbebc8);
         *(ptr_u *)local_678 = (void *)&g_146727740;
         *(uint32_u *)&local_678[48] = 61;
         *(ptr_u *)&local_678[56] = local_308;
-        sub_144db8f30(local_678, &g_149099148);
+        sub_144db8f30(((struct class_14667a880 *)(local_678)), ((struct s_140075a70_38 *)(&g_149099148)));
     }
     return;
 }
@@ -238,12 +238,12 @@ void sub_145c31f10(void)
         *(uint64_u *)&local_a8[12] = 0xb5c955c1;
         *(uint16_u *)&local_a8[20] = 7940;
         ((struct class_14667a8e0 *)((struct class_14667a8e0 *)local_90))->ctor();
-        sub_144db8f30(local_90, &g_1499aa720);
+        sub_144db8f30(((struct class_14667a880 *)(local_90)), ((struct s_140075a70_38 *)(&g_1499aa720)));
         ((struct class_1461ae0e0 *)((struct class_1461ae0e0 *)local_58))->ctor_6(0, 0, &g_14abbebc8);
         *(ptr_u *)local_58 = (void *)&g_146727740;
         *(uint32_u *)&local_58[48] = 2;
         *(ptr_u *)&local_58[56] = local_a8;
-        sub_144db8f30(local_58, &g_1499aa720, 0, &g_14abbebc8);
+        ((void (*)(FD_ANYARGS))sub_144db8f30)(local_58, &g_1499aa720, 0, &g_14abbebc8);
     }
     return;
 }

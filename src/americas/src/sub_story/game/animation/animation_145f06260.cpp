@@ -6,9 +6,9 @@
 
 struct class_1465c33f8 *class_1465c33f8::ctor()
 {
-    this->vt = (void *)&g_1465c33f8;
+    this->vt = ((struct class_1465c33f8_vtbl *)((void *)&g_1465c33f8));
     this->f0x1f_8 = 0;
-    *(uint128_u *)((void *)this + 8) = 0;
+    *(uint128_u *)(((char *)((void *)this)) + 8) = 0;
     this->f0x18_32 = 0;
     return this;
 }

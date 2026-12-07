@@ -14,17 +14,17 @@ int32_t class_1466b3080::vf28()
     struct s_145e899a0_32 *v1;
     uint8_t local_18[14];
 
-    sub_144ecf9d0(this);
+    sub_144ecf9d0(((struct class_1463ca1c0 *)(this)));
     v1 = (struct s_145e899a0_32 *)this->f0x10_64;
     if (v1 != NULL) {
         if (this->f0x264_8 == 1) {
-            sub_1402895d0(sub_144da0df0(v1->f0x9c_32));
+            sub_1402895d0(((struct s_1402895d0_0 *)(sub_144da0df0(v1->f0x9c_32))));
         }
         *(uint32_u *)&local_18[8] = 0;
         *(uint16_u *)&local_18[12] = 0;
         *(uint64_u *)local_18 = 0xffffffff40f00000;
         *(uint8_t *)&local_18[8] = 1;
-        sub_1410483d0(&g_14a4a2a00, v1, local_18);
+        sub_1410483d0(((struct s_1410483d0_0 *)(&g_14a4a2a00)), v1, ((struct s_1410483d0_2 *)(local_18)));
     }
     sub_144ecf9b0();
     return 0;

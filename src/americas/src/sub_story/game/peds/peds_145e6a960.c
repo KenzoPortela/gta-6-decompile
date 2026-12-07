@@ -27,5 +27,5 @@ struct class_146660100 *sub_145e6a960(struct class_146660100 *a1)
     v4 = (void *)a1 + ((uint64_t)(uint32_t)v3 << 3) + 2632;
     a1->f0xa44_32 = v3 + 1;
     *(ptr_u *)v4 = v1;
-    return sub_1450caf90(v1, v4, __noarg);
+    return ((int32_t (*)(FD_ANYARGS))sub_1450caf90)(v1, v4, __noarg);
 }

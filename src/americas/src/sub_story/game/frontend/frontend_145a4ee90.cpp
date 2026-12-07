@@ -17,7 +17,7 @@ uint64_t class_146568c90::vf14(uint64_t a2, uint32_t a3)
                 return 0xffffffff;
             }
             v1 = (struct s_145a4ee90_32 *)this->f0x10_64;
-            a2 = (uint32_t)sub_140048a50(v1->f0x0_64, v1->f0x8_64)   - (uint32_t)a2;
+            a2 = (uint32_t)((uint64_t (*)(FD_ANYARGS))sub_140048a50)(v1->f0x0_64, v1->f0x8_64)   - (uint32_t)a2;
         } else {
             v1 = (struct s_145a4ee90_32 *)this->f0x10_64;
             a2 = (uint32_t)a2 + (uint32_t)sub_1406af070(v1->f0x18_64, v1->f0x20_32);

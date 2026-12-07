@@ -46,7 +46,7 @@ void sub_145ba7510(void)
 struct class_14631da30 *class_14631da30::ctor()
 {
     ((struct class_1465fb480 *)((struct class_1465fb480 *)this))->ctor();
-    this->vt = (void *)&g_14631da30;
+    this->vt = ((struct class_14631da30_vtbl *)((void *)&g_14631da30));
     ((struct class_14631e190 *)((struct class_14631e190 *)((uint64_t)this + 232)))->ctor(this, 0);
     return this;
 }
@@ -59,7 +59,7 @@ void sub_145ba7620(void)
     *(v256_u *)&g_14a9f6ae8 = v256(0, 0, 0, 0);
     *(v256_u *)&g_14a9f6ac8 = v256(0, 0, 0, 0);
     local_18 = u128(0xc700000047000000, 0x47000000c7000000);
-    sub_14041de20(&g_14a9f6b18, &local_18, 8);
+    sub_14041de20(((struct s_14041de20_0 *)(&g_14a9f6b18)), &local_18, 8);
     return;
 }
 

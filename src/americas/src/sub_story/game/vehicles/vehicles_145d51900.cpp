@@ -8,7 +8,7 @@
 
 void sub_145d51900(struct class_1463f0340 *a1, struct s_145d51900_1 *a2)
 {
-    if ((uint8_t)sub_141ad0a00(a1, a2->f0x10_64, a2->f0x18_64) == 0) {
+    if ((uint8_t)sub_141ad0a00(((struct s_1400c0340_33 *)(a1)), ((struct s_14179d4f0_32 *)(a2->f0x10_64)), ((struct s_141ad0a00_2 *)(a2->f0x18_64))) == 0) {
         return;
     }
     ((struct class_1463f0340 *)(a1))->vf7(a2); return;

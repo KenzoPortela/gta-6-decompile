@@ -20,7 +20,7 @@ void class_146703af0::vf40(uint64_t a2, uint32_t a3)
     if (a3 != 3) {
         return;
     }
-    v1 = (struct s_145e96b20_32 *)sub_14503fa30((void *)this + 80);
+    v1 = (struct s_145e96b20_32 *)sub_14503fa30(((struct s_1403805c0_0 *)(((char *)((void *)this)) + 80)));
     if (v1 == NULL) {
         return;
     }
@@ -34,13 +34,13 @@ void class_146703af0::vf40(uint64_t a2, uint32_t a3)
         if (v4 != NULL) {
             v5 = v4->f0xc_32;
             v6 = v4->f0x8_32;
-            sub_1439c1240(v2, v5, v6, __noarg); return;
+            sub_1439c1240(v2, v5, v6, ((void *)(__noarg))); return;
         }
     }
     if ((v3->f0x78_8 & 0x10) != 0) {
         v5 = 0;
         v6 = 0;
-        sub_1439c1240(v2, v5, v6, __noarg); return;
+        sub_1439c1240(v2, v5, v6, ((void *)(__noarg))); return;
     }
     return;
 }

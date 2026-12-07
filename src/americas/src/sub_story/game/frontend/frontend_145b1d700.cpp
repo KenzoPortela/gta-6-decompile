@@ -22,7 +22,7 @@ int32_t sub_145b1d700(uint32_t a1, uint32_t a2, uint8_t a3)
         if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 14))(v1, local_68)   != 0) {
             ((struct class_146309b20 *)((struct class_146309b20 *)local_58))->ctor(&local_6c, v1, a3);
             v2 = (uint32_t)sub_140d3b910(sub_140a54d90(), local_58);
-            sub_141aaef80(local_58);
+            sub_141aaef80(((struct class_146309b20 *)(local_58)));
             return v2;
         }
     }

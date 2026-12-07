@@ -46,7 +46,7 @@ int32_t class_146522510::sub_145d9c950(uint32_t a2)
         v2 = 0;
         return (v2 & 0xffffffffffffff00) | ((uint8_t)v2 & 1);
     }
-    if ((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(0, *(uint128_u *)((void *)this + 624))) & 7) != 0 && (this->f0xa4c_8 & 4) == 0) {
+    if ((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(0, *(uint128_u *)(((char *)((void *)this)) + 624))) & 7) != 0 && (this->f0xa4c_8 & 4) == 0) {
         v2 = 0;
         return (v2 & 0xffffffffffffff00) | ((uint8_t)v2 & 1);
     }

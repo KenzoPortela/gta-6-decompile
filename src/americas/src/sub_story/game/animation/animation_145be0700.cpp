@@ -19,7 +19,7 @@ struct class_1464facd0 *class_1464facd0::ctor()
 
     this->f0x8_32 = 0xffff0000;
     this->f0xc_8 = 1;
-    this->vt = (void *)&g_1464facd0;
+    this->vt = ((struct class_1464facd0_vtbl *)((void *)&g_1464facd0));
     this->f0x1c_64 = 0;
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();

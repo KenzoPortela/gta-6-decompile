@@ -24,7 +24,7 @@ __regs_t sub_145979a90(struct class_146627820 *a1)
     struct s_14452ed00_0 *v1;
     uint128_t v2;
 
-    v1 = (struct s_14452ed00_0 *)sub_140dcd1d0(a1, 1,   &v2);
+    v1 = (struct s_14452ed00_0 *)((void * (*)(FD_ANYARGS))sub_140dcd1d0)(a1, 1,   &v2);
     if (v1 != NULL) {
         return __tailcall(sub_14452ed00(v1));
     }

@@ -6,5 +6,5 @@
 
 uint64_t class_1465cf990::vf4()
 {
-    return sub_1416fb980(this);
+    return ((uint64_t)(sub_1416fb980(((struct class_1465cf8b0 *)(this)))));
 }

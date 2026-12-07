@@ -29,6 +29,6 @@ void sub_145aab4f0(void)
 
 struct class_1463d0f20 *class_1463d0f20::ctor()
 {
-    this->vt = (void *)&g_1463d0f20;
+    this->vt = ((struct class_1463d0f20_vtbl *)((void *)&g_1463d0f20));
     return this;
 }

@@ -19,11 +19,11 @@ uint128_t class_1465335a0::vf7(void *a2)
     uint32_t local_18;
     uint32_t local_14;
 
-    v1 = *(ptr_u *)(a2 + ((uint64_t)(this->f0x1c_32 == 0) << 3) + 24);
+    v1 = ((struct s_14003d350_38 *)(*(ptr_u *)(((char *)(a2)) + ((uint64_t)(this->f0x1c_32 == 0) << 3) + 24)));
     if (v1 == NULL || v1->f0x30_8 != 3) {
         v2 = 0;
     } else {
-        sub_145a2a810(v1, this->f0x18_32, &local_14, &local_18, a2 + 40);
+        sub_145a2a810(((struct s_1400016d0_33 *)(v1)), this->f0x18_32, &local_14, &local_18, ((uint64_t)(((char *)(a2)) + 40)));
         v3 = as_f32(local_18);
         v2 = (uint128_t)(uint32_t)-(int32_t)(v3 != 0.0f) & (uint128_t)as_u32(as_f32(local_14) / v3);
     }
@@ -41,7 +41,7 @@ void sub_145a2a810(struct s_145a2a810_0 *a1, uint32_t a2, void *a3, void *a4, ui
     v1 = (void *)a5;
     *(uint32_u *)a3 = 0;
     *(uint32_u *)a4 = 0;
-    sub_1413adb60(local_40);
+    sub_1413adb60(((struct s_1401da720_35 *)(local_40)));
     if (a2 != 2) {
         if (a2 != 0) {
             if (a2 != 3) {
@@ -51,11 +51,11 @@ void sub_145a2a810(struct s_145a2a810_0 *a1, uint32_t a2, void *a3, void *a4, ui
                 sub_1404c8390(a1, a3, a4);
                 return;
             }
-            v2 = sub_1450dbe50(a1->f0x9c_32);
+            v2 = ((uint64_t)(sub_1450dbe50(a1->f0x9c_32)));
             if (v2 == 0) {
                 return;
             }
-            v3 = (struct s_145a2a810_32 *)sub_144df8430(v2);
+            v3 = (struct s_145a2a810_32 *)sub_144df8430(((void *)(v2)));
             *(uint32_u *)a3 = v3->f0x40_32;
             v4 = as_f32(v3->f0x38_32);
         } else {
@@ -63,7 +63,7 @@ void sub_145a2a810(struct s_145a2a810_0 *a1, uint32_t a2, void *a3, void *a4, ui
             if (v1 == NULL) {
                 return;
             }
-            if ((uint32_t)sub_1413adb80(*(uint64_u *)v1, local_40) == 6) {
+            if ((uint32_t)sub_1413adb80(*(uint64_u *)v1, ((struct s_140001830_35 *)(local_40))) == 6) {
                 return;
             }
             *(float_u *)a3 = *(float_u *)a3 + *(float_u *)local_40;
@@ -73,7 +73,7 @@ void sub_145a2a810(struct s_145a2a810_0 *a1, uint32_t a2, void *a3, void *a4, ui
         if (v1 == NULL) {
             return;
         }
-        if ((uint32_t)sub_1413adb80(*(uint64_u *)v1, local_40) == 6) {
+        if ((uint32_t)sub_1413adb80(*(uint64_u *)v1, ((struct s_140001830_35 *)(local_40))) == 6) {
             return;
         }
         *(uint32_u *)a3 = *(uint32_u *)local_40;

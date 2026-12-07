@@ -19,8 +19,8 @@ struct s_141fd35f0_33 *class_14635a190::vf19(struct s_145d09830_1 *a2)
     struct s_145d09830_16 *v5;
     uint8_t local_21;
 
-    v1 = (struct s_145d09830_32 *)sub_144e6ea00(a2, this->f0x8_32);
-    v2 = (struct s_145d09830_33 *)sub_144e6ea00(a2, this->f0xc_32);
+    v1 = (struct s_145d09830_32 *)sub_144e6ea00(((struct s_14004dc20_0 *)(a2)), this->f0x8_32);
+    v2 = (struct s_145d09830_33 *)sub_144e6ea00(((struct s_14004dc20_0 *)(a2)), this->f0xc_32);
     if (v1 != NULL && v2 != NULL) {
         v3 = (void *)sub_144f3aef0(v1->f0x9c_32);
         if (v3 != NULL) {

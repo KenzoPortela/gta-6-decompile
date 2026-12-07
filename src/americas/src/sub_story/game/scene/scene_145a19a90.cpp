@@ -48,7 +48,7 @@ int32_t sub_145a19a90(struct s_145a19a90_0 *a1, uint8_t a2)
             v6 = (struct class_146535450 *)sub_144e63d10(v4);
             if (v6 != NULL) {
                 v2 = ((uint64_t)v4 & 0xffffffffffffff00) | 1;
-                if ((uint8_t)sub_141cc8640(v6, 10.0f, 1, 0, 1) == 0) {
+                if ((uint8_t)sub_141cc8640(((struct s_141cc8640_0 *)(v6)), 10.0f, 1, 0, 1) == 0) {
                     ((struct class_146535450 *)(v6))->vf59(1, 2, 0);
                     v2 = 0;
                 }

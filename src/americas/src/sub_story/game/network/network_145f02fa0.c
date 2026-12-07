@@ -79,8 +79,8 @@ void sub_145f02fa0(void *a1, struct s_145f02fa0_1 *a2, void *a3)
             v29 = (struct s_145f02fa0_33 *)sub_144ecfea0(v5);
             v30 = v29->f0x10_32;
             local_c8 = *(uint128_t *)v29;
-            sub_144edcc50(&local_c8, v30, 1,   &v31);
-            sub_140be3690(  &v32);
+            ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_c8, v30, 1,   &v31);
+            ((void (*)(FD_ANYARGS))sub_140be3690)(  &v32);
             v33 = as_f32((uint32_t)v32) - v13;
             v34 = as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= v33), 0x40490fdb, u128(0xc0490fdbc0490fdb, 0xc0490fdbc0490fdb)));
             v35 = fmodf(v34 + v33, 6.2831855f);

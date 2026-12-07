@@ -19,7 +19,7 @@ int8_t sub_145edd970(uint32_t a1, float a2, uint8_t a3)
     }
     v1 = (struct s_1451d0260_0 *)sub_145311f50(a1);
     if (((v1 == NULL) | ((uint8_t)sub_144f47310(a1, 0) ^ 1)) == 0) {
-        v2 = sub_1452cd0d0(v1, 0);
+        v2 = ((void * (*)(FD_ANYARGS))sub_1452cd0d0)(v1, 0);
         if (v2 != 0) {
             v3 = sub_140a3b040(v1, v2);
             v4 = 1;

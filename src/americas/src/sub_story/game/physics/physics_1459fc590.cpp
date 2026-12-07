@@ -23,7 +23,7 @@ struct class_1465ba1a0 *class_1465ba1a0::ctor(struct class_1466470e0 *a2)
 {
     struct class_1465ba1a0 *self = this;
     ((struct class_1465bee30 *)((struct class_1465bee30 *)self))->ctor(a2);
-    self->vt = (void *)&g_1465ba1a0;
+    self->vt = ((struct class_1465ba1a0_vtbl *)((void *)&g_1465ba1a0));
     ((struct class_1466412a0 *)((struct class_1466412a0 *)&self->f0x60_64))->ctor();
     self->f0x60_64 = (uint64_t)&g_1466482b0;
     self->f0x78_32 = 0;

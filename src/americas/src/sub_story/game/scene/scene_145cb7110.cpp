@@ -8,7 +8,7 @@ struct class_1465b5ac0 *sub_145cb7110(struct class_1465b5ac0 *a1, uint32_t a2)
 {
     ((struct class_1465b5ac0 *)(a1))->dtor();
     if (a2 != 0) {
-        sub_144d9c130(a1, 128);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(a1, 128);
     }
     return a1;
 }

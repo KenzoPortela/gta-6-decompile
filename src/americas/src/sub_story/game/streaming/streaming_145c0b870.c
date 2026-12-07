@@ -26,7 +26,7 @@ void sub_145c0b880(void)
     sub_145c0b900(local_48);
     sub_145305f30();
     sub_145c0b920(&g_14618c600);
-    sub_145305f30(0);
+    ((void (*)(FD_ANYARGS))sub_145305f30)(0);
     sub_145c0b8e0(); return;
 }
 

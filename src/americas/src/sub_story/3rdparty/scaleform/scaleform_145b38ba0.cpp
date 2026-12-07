@@ -19,8 +19,8 @@ struct class_146559620 *class_146559620::ctor()
     v256_t v1;
 
     v1 = *(v256_t *)&g_1461794c0;
-    this->vt = (void *)&g_146559620;
-    *(v256_u *)((void *)this + 8) = v1;
+    this->vt = ((struct class_146559620_vtbl *)((void *)&g_146559620));
+    *(v256_u *)(((char *)((void *)this)) + 8) = v1;
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();
     }

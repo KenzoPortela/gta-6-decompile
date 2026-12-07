@@ -17,10 +17,10 @@ uint64_t class_146187c20__vf13(struct class_146187c20 *self)
         return 0;
     }
     if (v1 == (uint64_t)class_146187fe0__vf12) {
-        return class_146187fe0__vf12((struct class_146187fe0 *)self, 144);
+        return ((uint64_t (*)(FD_ANYARGS))class_146187fe0__vf12)((struct class_146187fe0 *)self, 144);
     }
     if (v1 == (uint64_t)class_1461883a0__vf12) {
-        return class_1461883a0__vf12((struct class_1461883a0 *)self, 112);
+        return ((uint64_t (*)(FD_ANYARGS))class_1461883a0__vf12)((struct class_1461883a0 *)self, 112);
     }
     return ((fn_t)v1)(self, class_1461883a0__vf12);
 }

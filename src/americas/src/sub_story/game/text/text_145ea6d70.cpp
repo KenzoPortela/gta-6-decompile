@@ -10,7 +10,7 @@ uint64_t class_146195140::vf11(struct s_145ea6d70_1 *a2)
 
     v1 = VCALL(a2, 0)(a2, 0xff51a23b);
     if ((uint8_t)v1 != 0) {
-        v2 = this->vt->vf12(this, a2->f0x50_32, (void *)this + 32);
+        v2 = this->vt->vf12(this, a2->f0x50_32, ((char *)((void *)this)) + 32);
         this->f0x55_8 = a2->f0x55_8;
         this->f0x56_8 = a2->f0x56_8;
         v3 = a2->f0x57_8;

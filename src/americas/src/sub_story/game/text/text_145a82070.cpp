@@ -14,10 +14,10 @@ void sub_145a82070(uint64_t a1, struct class_1463e5aa0 *a2)
 
 struct class_1463e5aa0 *class_1463e5aa0::ctor()
 {
-    this->vt = (void *)&g_1463e5aa0;
+    this->vt = ((struct class_1463e5aa0_vtbl *)((void *)&g_1463e5aa0));
     this->f0x8_32 = 0;
-    *(uint64_u *)((void *)this + 12) = 0x3f8000003f800000;
-    *(uint64_u *)((void *)this + 20) = 0x3e4ccccd;
+    *(uint64_u *)(((char *)((void *)this)) + 12) = 0x3f8000003f800000;
+    *(uint64_u *)(((char *)((void *)this)) + 20) = 0x3e4ccccd;
     this->f0x1c_32 = 0x3ecccccd;
     this->f0x20_64 = 0;
     this->f0x28_32 = 0;

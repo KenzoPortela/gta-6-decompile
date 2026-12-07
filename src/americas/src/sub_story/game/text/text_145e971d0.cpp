@@ -17,7 +17,7 @@ struct s_140060340_1 *class_14670db20::vf44()
     this->f0x80_32 = this->f0x80_32 | (uint32_t)v3;
     v4 = (struct s_145e971d0_16 *)this->f0x8_64;
     if (v4->f0x38_32 == 0) {
-        return sub_140249fd0(this, 1);
+        return ((struct s_140060340_1 *)(sub_140249fd0(((struct class_146707380 *)(this)), 1)));
     }
     return v4;
 }

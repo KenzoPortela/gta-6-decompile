@@ -23,7 +23,7 @@ void class_1463e7940::vf9()
     struct s_141a1fce0_0 *v4;
     struct s_145a14f10_36 *v5;
 
-    v1 = *(ptr_u *)&g_149a631e8;
+    v1 = ((struct s_140049890_33 *)(*(ptr_u *)&g_149a631e8));
     if (v1 == NULL) {
         return;
     }
@@ -54,7 +54,7 @@ void class_1463e7940::vf9()
         }
     }
 L_b7:
-    v4 = *(ptr_u *)&g_14ab83eb8;
+    v4 = ((struct s_140049890_33 *)(*(ptr_u *)&g_14ab83eb8));
     if (v4 != NULL) {
         v5 = (struct s_145a14f10_36 *)sub_141a1fce0(v4, this->f0x20_32);
         if (v5 != NULL && v5->f0x19_8 == 1 && v5->f0x70_8 != 0) {

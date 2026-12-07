@@ -18,13 +18,13 @@ struct class_1463e15c0 *class_1463e15c0::ctor()
 
     __unknown("unlifted vcvtps2ph",   0.0,   &v1);
     this->f0x8_32 = 0;
-    this->vt = (void *)&g_1463e15c0;
+    this->vt = ((struct class_1463e15c0_vtbl *)((void *)&g_1463e15c0));
     this->f0x10_32 = 0;
-    *(uint128_u *)((void *)this + 24) = 0;
+    *(uint128_u *)(((char *)((void *)this)) + 24) = 0;
     this->f0x28_16 = v1;
-    *(v256_u *)((void *)this + 108) = v256(0, 0, 0, 0);
-    *(v256_u *)((void *)this + 44) = v256(0, 0, 0, 0);
-    *(v256_u *)((void *)this + 76) = v256(0, 0, 0, 0);
-    *(v256_u *)((void *)this + 128) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)this)) + 108) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)this)) + 44) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)this)) + 76) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)this)) + 128) = v256(0, 0, 0, 0);
     return this;
 }

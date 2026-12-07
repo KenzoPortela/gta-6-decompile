@@ -21,14 +21,14 @@ struct class_1466a19e0 *class_1466a19b0::vf1(uint16_t a2, float a3, float a4, ui
         v3->f0x1c_32 = v1;
         v3->f0x20_32 = v2;
         v3->f0x24_32 = as_u32(a3);
-        v3->vt = (void *)&g_1466a19e0;
+        v3->vt = ((struct class_1466a19e0_vtbl *)((void *)&g_1466a19e0));
     }
     return v3;
 }
 
 struct class_1466a19e0 *class_1466a19e0::deleting_dtor(uint32_t a2)
 {
-    this->vt = (void *)&g_1466a19e0;
+    this->vt = ((struct class_1466a19e0_vtbl *)((void *)&g_1466a19e0));
     if (a2 != 0) {
         sub_1404c30c0(this, 40);
     }

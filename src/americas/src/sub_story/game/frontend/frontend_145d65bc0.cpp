@@ -11,7 +11,7 @@ uint64_t class_1464772a0::vf4()
     struct s_145d65bc0_32 *v1;
     uint16_t v2;
 
-    v1 = (struct s_145d65bc0_32 *)sub_144db7a60(this->f0x10_64);
+    v1 = (struct s_145d65bc0_32 *)sub_144db7a60(((struct s_140214df0_32 *)(this->f0x10_64)));
     if (v1 == NULL) {
         return (uint64_t)v1;
     }
@@ -20,7 +20,7 @@ uint64_t class_1464772a0::vf4()
     }
     v1 = (struct s_145d65bc0_32 *)sub_144fdf400(v1->f0x9c_32);
     if (v1 != NULL) {
-        if ((*(uint16_u *)((void *)v1 + 20) >> 8) & 1) {
+        if ((*(uint16_u *)(((char *)((void *)v1)) + 20) >> 8) & 1) {
             this->f0x18_8 = 0;
         } else {
             v2 = atomic_or16((uint64_t)v1 + 20, 256);

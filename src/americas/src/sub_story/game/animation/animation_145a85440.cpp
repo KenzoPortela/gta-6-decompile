@@ -18,7 +18,7 @@ struct class_14638b200 *class_14638b200::ctor()
     ((struct class_14638b0b0 *)((struct class_14638b0b0 *)((uint64_t)this + 8)))->ctor();
     ((struct class_14638b0b0 *)((struct class_14638b0b0 *)((uint64_t)this + 48)))->ctor();
     ((struct class_14638b0b0 *)((struct class_14638b0b0 *)((uint64_t)this + 88)))->ctor();
-    this->vt = (void *)&g_14638b200;
+    this->vt = ((struct class_14638b200_vtbl *)((void *)&g_14638b200));
     this->f0x80_8 = 0;
     return this;
 }

@@ -16,7 +16,7 @@
 
 uint64_t sub_145b7e4e0(void *a1, struct s_141d910c0_0 *a2)
 {
-    sub_145b7e500(a1, a2);
+    sub_145b7e500(((uint64_t)(a1)), a2);
     return sub_141d910c0(a2);
 }
 
@@ -32,7 +32,7 @@ void sub_145b7e500(uint64_t a1, struct s_145b7e500_1 *a2)
     if (v2 == NULL) {
         return;
     }
-    if ((uint8_t)sub_144ead4e0(v2->f0x8_64, v2->f0x28_64) == 0) {
+    if ((uint8_t)sub_144ead4e0(v2->f0x8_64, ((void *)(v2->f0x28_64))) == 0) {
         return;
     }
     v3 = (struct s_140004b40_0 *)sub_141223540(v1, 1);
@@ -45,8 +45,8 @@ void sub_145b7e500(uint64_t a1, struct s_145b7e500_1 *a2)
     do {
         ((struct class_1466597d0 *)((struct class_1466597d0 *)&local_198))->ctor();
         local_198 = (uint64_t)&g_1466597a0;
-        if ((uint8_t)sub_1412dd620(v3, v5, &local_198) != 0) {
-            sub_141987ec0(a1, a2, 0, &local_198, 0);
+        if ((uint8_t)sub_1412dd620(v3, v5, ((struct class_14665a2d0 *)(&local_198))) != 0) {
+            sub_141987ec0(((void *)(a1)), ((struct class_1462e6510 *)(a2)), 0, ((struct class_1466597a0 *)(&local_198)), 0);
         }
         v6 = v5 + 1;
         v5 = v6;

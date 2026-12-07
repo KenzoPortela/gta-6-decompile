@@ -110,7 +110,7 @@ int8_t sub_1459e6680(struct class_1465af680 *a1, struct s_1459e6680_1 *a2, float
             }
         }
     }
-    sub_140b6a2b0((void *)a1 + 1080, v42, v44, v43, 0,   &v46);
+    ((void (*)(FD_ANYARGS))sub_140b6a2b0)((void *)a1 + 1080, v42, v44, v43, 0,   &v46);
     v2->f0x8_32 = v46;
     if ((a1->f0x4a1_8 & 1) != 0) {
         v47 = 1;

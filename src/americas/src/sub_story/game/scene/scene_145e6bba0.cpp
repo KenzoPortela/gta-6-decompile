@@ -17,7 +17,7 @@ uint64_t class_14665b220::vf31()
     if (v1 == 0) {
         return v1;
     }
-    v2 = (struct s_140876f40_0 *)sub_145451dc0(v1);
-    sub_141702310(v2, (void *)this + 464);
-    return sub_140876cc0(v2, (void *)this + 400);
+    v2 = (struct s_140876f40_0 *)sub_145451dc0(((void *)(v1)));
+    sub_141702310(v2, ((char *)((void *)this)) + 464);
+    return sub_140876cc0(v2, ((struct s_140003340_34 *)(((char *)((void *)this)) + 400)));
 }

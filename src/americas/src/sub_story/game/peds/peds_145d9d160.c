@@ -39,7 +39,7 @@ int8_t sub_145d9d160(struct s_145d9d160_0 *a1)
             return (uint8_t)(uint64_t)v1 & v2;
         }
         v7 = sub_140de03c0(a1);
-        v8 = sub_140f0b590(a1, 0, 0,   &v9);
+        v8 = ((float (*)(FD_ANYARGS))sub_140f0b590)(a1, 0, 0,   &v9);
         v1 = (struct s_145d9d160_32 *)((v9 & 0xffffffffffffff00) | (uint8_t)(as_f32((uint32_t)v7) > as_f32((uint32_t)v8)));
         return (uint8_t)(uint64_t)v1 & v2;
     }

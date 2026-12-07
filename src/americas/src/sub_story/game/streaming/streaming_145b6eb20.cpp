@@ -9,12 +9,12 @@
 struct class_1461b2670 *class_1461b2670::ctor()
 {
     ((struct class_1461b2890 *)((struct class_1461b2890 *)this))->ctor();
-    this->vt = (void *)&g_1461b2670;
-    this->f0x80_64 = 0;
-    this->f0x86_64 = 0;
-    *(v256_u *)((void *)this + 144) = v256(0, 0, 0, 0);
-    *(v256_u *)((void *)this + 160) = v256(0, 0, 0, 0);
-    sub_144daa2b0((void *)this + 192);
+    this->vt = ((struct class_1461b2670_vtbl *)((void *)&g_1461b2670));
+    (*(uint64_u *)((char *)(this) + 0x80)) = 0;
+    (*(uint64_u *)((char *)(this) + 0x86)) = 0;
+    *(v256_u *)(((char *)((void *)this)) + 144) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)this)) + 160) = v256(0, 0, 0, 0);
+    sub_144daa2b0(((char *)((void *)this)) + 192);
     this->f0xc8_32 = 0;
     this->f0xcb_32 = 0;
     return this;

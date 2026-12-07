@@ -16,7 +16,7 @@ void sub_145cc6b50(struct s_145cc6b50_0 *a1, void *a2, void *a3)
         v2 = a1->f0x9c_32;
         v1 = NULL;
     } else {
-        ((struct class_14621d5c0 *)(v1))->ctor(*(uint64_u *)a2, *(uint32_u *)a3, 0, 0, 0xffffffff);
+        ((struct class_14621d5c0 *)(v1))->ctor(((struct s_1400016d0_33 *)(*(uint64_u *)a2)), *(uint32_u *)a3, 0, 0, 0xffffffff);
         v2 = a1->f0x9c_32;
     }
     sub_140871790(v2, v1); return;

@@ -27,12 +27,12 @@ void sub_145aaea30(struct s_145aaea30_0 *a1)
     v5 = (struct s_145aaeb00_0 *)a1->f0x18_64;
     if (v5 != NULL) {
         sub_145aaeb00(v5);
-        sub_144d9c130(v5, 48);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v5, 48);
     }
     v6 = (struct s_145aaeb90_0 *)a1->f0x20_64;
     if (v6 != NULL) {
         sub_145aaeb90(v6);
-        sub_144d9c130(v6, 96);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v6, 96);
     }
     if (a1->f0x12_16 != 0) {
         v7 = a1->f0x8_64;

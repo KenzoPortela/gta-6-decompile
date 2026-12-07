@@ -42,7 +42,7 @@ int32_t sub_145f2b360(uint32_t a1)
             v21 = *(uint32_u *)v12;
             v22 = v19 * 528 + v20;
             *(uint32_u *)(v22 + 16) = v21;
-            sub_144852010(v22 + 24, v12 + 8, (uint8_t)v21);
+            ((void * (*)(FD_ANYARGS))sub_144852010)(v22 + 24, v12 + 8, (uint8_t)v21);
             v23 = *(uint128_t *)v7;
             v24 = movemask8x16(v_select8x16(v23, v_neg8x16(v23), v23) & v_ne8x16(v23, 0));
             v18 = v24 != 0 ? ctz32(v24) : 16;

@@ -46,7 +46,7 @@ void sub_145bec8b0(void)
     *(uint8_t *)&g_14a02444c = 0;
     *(uint64_u *)&g_14a024450 = 0xffffffff003fffff;
     *(uint64_u *)&g_14a024458 = 0;
-    sub_141285b10(&g_14a024460);
+    sub_141285b10(((struct s_140107cf0_0 *)(&g_14a024460)));
     *(uint8_t *)&g_14a0244d8 = 0;
     *(uint8_t *)&g_14a0242e1 = 0;
     *(uint128_u *)&g_14a024478 = 0;
@@ -57,7 +57,7 @@ void sub_145bec8b0(void)
     *(v256_u *)&g_14a0244b0 = v256(0, 0, 0, 0);
     *(uint128_u *)&g_14a0244e8 = 0;
     *(uint64_u *)&g_14a0244f8 = 0;
-    sub_141de6750(&g_14a0244a0, 16, 0); return;
+    sub_141de6750(((struct s_140145b90_0 *)(&g_14a0244a0)), 16, 0); return;
 }
 
 void sub_145beca30(void)
@@ -66,7 +66,7 @@ void sub_145beca30(void)
     struct s_1401bd1f0_0 *v2;
     int64_t v3;
 
-    ((struct class_14658fe50 *)((struct class_14658fe50 *)&g_14a024230))->ctor("MapDataStore", 73, 1, 1, 0);
+    ((struct class_14658fe50 *)((struct class_14658fe50 *)&g_14a024230))->ctor(((void *)("MapDataStore")), 73, 1, 1, 0);
     *(ptr_u *)&g_14a024230 = (void *)&g_1461d07f0;
     *(uint64_u *)&g_14a024288 = 0;
     sub_141a625a0();
@@ -80,7 +80,7 @@ void sub_145beca30(void)
         v2 = (struct s_1401bd1f0_0 *)&g_14a0242a0;
     }
     sub_1401bd1f0(v2, v1, v3);
-    sub_145978830(&g_14a0242b0);
+    sub_145978830(((struct s_1417c8b30_0 *)(&g_14a0242b0)));
     *(uint8_t *)&g_14a0242d8 = 0;
     return;
 }

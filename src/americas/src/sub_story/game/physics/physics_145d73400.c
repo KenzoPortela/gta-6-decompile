@@ -19,7 +19,7 @@ void sub_145d73400(struct s_145d73400_0 *a1)
             v4 = *(ptr_u *)(a1->f0x40_64 + v3 + 8);
             if (v4 != NULL) {
                 sub_1436ccb30(v4->f0x8_64);
-                sub_144d9c130(v4, 16);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v4, 16);
             }
             v3 = v3 + 16;
             if (v2 == v3) break;

@@ -20,10 +20,10 @@ struct class_146647fc0 *class_146647fc0::ctor()
 
     ((struct class_146647ba0 *)((struct class_146647ba0 *)this))->ctor();
     v1 = *(v256_t *)&g_14617e620;
-    this->vt = (void *)&g_146647fc0;
-    this->f0x40_32 = 0;
-    *(v256_u *)((void *)this + 68) = v1;
+    this->vt = ((struct class_146647fc0_vtbl *)((void *)&g_146647fc0));
+    (*(uint32_u *)((char *)(this) + 0x40)) = 0;
+    *(v256_u *)(((char *)((void *)this)) + 68) = v1;
     this->f0x64_32 = 0;
-    sub_141885ad0((void *)this + 104);
+    sub_141885ad0(((char *)((void *)this)) + 104);
     return this;
 }

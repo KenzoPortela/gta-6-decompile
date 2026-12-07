@@ -189,7 +189,7 @@ int8_t sub_145c0fc90(struct class_1466bf8f0 *a1, struct s_145c0fc90_1 *a2, struc
     }
     VCALL(a2, 138)(a2, local_138, 0);
     sub_14513b9d0(&local_c8, local_138, 20.0f);
-    sub_14513b900(&local_c8,   &v21);
+    ((int32_t (*)(FD_ANYARGS))sub_14513b900)(&local_c8,   &v21);
     v22 = *(uint16_u *)local_58;
     if (v22 != 0xffff) {
         v23 = a4->f0x0_32;
@@ -290,7 +290,7 @@ int8_t sub_145c0fc90(struct class_1466bf8f0 *a1, struct s_145c0fc90_1 *a2, struc
                     sub_144dc3790(&local_198, local_158);
                     sub_140589610(v1, 0);
                     local_148 = *(uint128_t *)((void *)a1 + 1360);
-                    sub_141809080(*(uint32_u *)(a1->f0x10_64 + 156), a1->f0x140_32, v1, local_158, &local_148,   &v21);
+                    ((void (*)(FD_ANYARGS))sub_141809080)(*(uint32_u *)(a1->f0x10_64 + 156), a1->f0x140_32, v1, local_158, &local_148,   &v21);
                     v1->f0x118_16 = 1;
                     return (v22 != 0xffff) & (uint8_t)rbp;
                 continue_145c101be:

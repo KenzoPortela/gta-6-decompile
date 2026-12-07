@@ -36,6 +36,6 @@ void class_14649e400::dtor()
     if (v1 != NULL) {
         sub_14594d700(v1->f0x9c_32);
     }
-    sub_1403c9020(((char *)((void *)this)) + 2440);
+    sub_1403c9020(((struct s_140008d40_0 *)(((char *)((void *)this)) + 2440)));
     ((struct class_146488ca0 *)((struct class_146488ca0 *)this))->dtor(); return;
 }

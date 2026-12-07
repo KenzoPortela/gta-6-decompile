@@ -16,7 +16,7 @@ struct class_14671a490 *class_14671a490::ctor()
 {
     ((struct class_14671a400 *)((struct class_14671a400 *)this))->ctor();
     this->f0x10_32 = 0;
-    this->vt = (void *)&g_14671a490;
+    this->vt = ((struct class_14671a490_vtbl *)((void *)&g_14671a490));
     this->f0x18_8 = 0;
     return this;
 }

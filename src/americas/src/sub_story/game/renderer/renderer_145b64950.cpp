@@ -21,7 +21,7 @@ uint64_t class_14637e0e0::vf30(struct s_140001440_32 *a2, struct s_140001550_33 
     v2 = (struct s_145b64950_32 *)sub_1452f7180(a3->f0x4_32);
     if (v2 != NULL) {
         v2 = (struct s_145b64950_32 *)v2->f0x10_64;
-        if ((*(uint8_t *)((void *)v2 + 840) & 0x10) != 0) {
+        if ((*(uint8_t *)(((char *)((void *)v2)) + 840) & 0x10) != 0) {
             v2 = (struct s_145b64950_32 *)sub_14041bb10(a2->f0x9c_32);
             if ((uint8_t)(uint64_t)v2 != 0) {
                 return this->vt->vf33__purecall(this, a2, 0x53d142f1, __noarg);

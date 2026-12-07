@@ -21,7 +21,7 @@ void sub_145b11a80(struct s_145b11a80_0 *a1, uint32_t a2)
     if (v3 == NULL) {
         v4 = v3;
     } else {
-        memset(v3, 0, v2,   &v4);
+        memset(v3, 0, v2);
     }
     a1->f0x8_64 = (uint64_t)v3;
     a1->f0x10_32 = a2;

@@ -65,7 +65,7 @@ void sub_145bdab50(struct s_145bdab50_0 *a1, struct s_145bdab50_1 *a2)
             v24 = *(uint32_u *)v12;
             v25 = v20 + v23 * 2840;
             *(uint32_u *)(v25 + 16) = v24;
-            sub_145ecc600(v25 + 24, v12 + 8, (uint8_t)v24);
+            ((struct s_145ecc600_0 * (*)(FD_ANYARGS))sub_145ecc600)(v25 + 24, v12 + 8, (uint8_t)v24);
             v7 = v7 - 1;
         continue_b14:
             v11 = v11 + 1;

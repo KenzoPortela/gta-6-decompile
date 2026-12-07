@@ -17,20 +17,20 @@ void sub_145a542c0(uint64_t a1, struct class_1463e4480 *a2)
 
 struct class_1463e4480 *class_1463e4480::ctor()
 {
-    this->vt = (void *)&g_1463e4480;
-    *(uint128_u *)((void *)this + 8) = 0;
-    *(uint128_u *)((void *)this + 20) = 0;
+    this->vt = ((struct class_1463e4480_vtbl *)((void *)&g_1463e4480));
+    *(uint128_u *)(((char *)((void *)this)) + 8) = 0;
+    *(uint128_u *)(((char *)((void *)this)) + 20) = 0;
     ((struct class_1463e4468 *)((struct class_1463e4468 *)((uint64_t)this + 40)))->ctor();
-    sub_145804c30((void *)this + 88);
-    *(uint128_u *)((void *)this + 112) = 0;
-    *(uint128_u *)((void *)this + 124) = 0;
-    *(uint64_u *)((void *)this + 140) = 0xbf800000;
-    *(uint64_u *)((void *)this + 148) = 0;
-    *(uint64_u *)((void *)this + 156) = 0xbf800000bf800000;
-    *(uint64_u *)((void *)this + 164) = 0x3ecccccdbf800000;
+    sub_145804c30(((struct s_140001830_35 *)(((char *)((void *)this)) + 88)));
+    *(uint128_u *)(((char *)((void *)this)) + 112) = 0;
+    *(uint128_u *)(((char *)((void *)this)) + 124) = 0;
+    *(uint64_u *)(((char *)((void *)this)) + 140) = 0xbf800000;
+    *(uint64_u *)(((char *)((void *)this)) + 148) = 0;
+    *(uint64_u *)(((char *)((void *)this)) + 156) = 0xbf800000bf800000;
+    *(uint64_u *)(((char *)((void *)this)) + 164) = 0x3ecccccdbf800000;
     this->f0xac_16 = 0;
-    *(v256_u *)((void *)this + 176) = v256(0, 0, 0, 0);
-    *(v256_u *)((void *)this + 196) = v256(0, 0, 0, 0);
-    *(v256_u *)((void *)this + 232) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)this)) + 176) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)this)) + 196) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)this)) + 232) = v256(0, 0, 0, 0);
     return this;
 }

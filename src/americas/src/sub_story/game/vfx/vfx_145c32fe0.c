@@ -192,17 +192,17 @@ void sub_145c33430(struct s_145c33430_0 *a1)
     v1 = (struct s_145c33830_0 *)a1->f0x0_64;
     if (v1 != NULL) {
         sub_145c33830(v1);
-        sub_144d9c130(v1, 240);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 240);
     }
     v2 = (struct s_145c33600_0 *)a1->f0x8_64;
     if (v2 != NULL) {
         sub_145c33600(v2);
-        sub_144d9c130(v2, 8);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v2, 8);
     }
     v3 = (struct s_145c334a0_0 *)a1->f0x10_64;
     if (v3 == NULL) {
         return;
     }
     sub_145c334a0(v3);
-    sub_144d9c130(v3, 72); return;
+    ((void (*)(FD_ANYARGS))sub_144d9c130)(v3, 72); return;
 }

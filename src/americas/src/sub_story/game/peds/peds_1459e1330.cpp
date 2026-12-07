@@ -6,7 +6,7 @@
 
 void class_1461dccc0::vf2()
 {
-    sub_140813660(this, 0);
+    sub_140813660(((struct class_1463da560 *)(this)), 0);
     this->f0x18_32 = 0;
     return;
 }

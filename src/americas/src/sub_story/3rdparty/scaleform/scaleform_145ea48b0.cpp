@@ -9,9 +9,9 @@ struct class_14673bc40 *class_14673bc40::vf2(uint32_t a2)
 {
     struct class_14663bde0 *v1;
 
-    sub_140eaeda0(this);
+    sub_140eaeda0(((struct class_146739880 *)(this)));
     if (a2 != 0) {
-        v1 = *(ptr_u *)&g_14abcc310;
+        v1 = ((struct class_14663bde0 *)(*(ptr_u *)&g_14abcc310));
         v1->vt->vf12__purecall(v1, this);
     }
     return this;

@@ -113,7 +113,7 @@ uint128_t sub_145b4dfa0(struct s_145b4dfa0_0 *a1, uint128_t a2, uint32_t a3, uin
     v22 = as_f32(rsqrtss(as_u32(v21)));
     v23 = insert128(0x800000, (uint32_t)-(int32_t)(1.1754944e-38f <= v21), 0, 32) & insert128(0xbf000000, as_u32(f32_fma(f32_fma(v22 * v22 * v21, -0.5f, 0.5f), v22, v22) * v21), 0, 32);
     if (20.0f > as_f32((uint32_t)v23)) {
-        sub_144fe3300(a1, local_74, &local_78, 0);
+        ((float (*)(FD_ANYARGS))sub_144fe3300)(a1, local_74, &local_78, 0);
         VCALL(a1, 142)(a1, &local_68, 0);
         v24 = v_fmul32x4(v18, (uint128_t)local_68);
         v25 = v_fadd32x4(v_shuffle32x4(v24, v24, 0, 2, 4, 6), v_shuffle32x4(v24, v24, 1, 3, 5, 7));

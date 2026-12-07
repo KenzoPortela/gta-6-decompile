@@ -7,7 +7,7 @@
 
 struct class_146509bb0 *class_146509bb0::ctor()
 {
-    this->vt = (void *)&g_146509bb0;
+    this->vt = ((struct class_146509bb0_vtbl *)((void *)&g_146509bb0));
     this->f0x30_64 = 0;
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();
@@ -21,9 +21,9 @@ struct class_146509bb0 *class_146509bb0::ctor()
 
 void sub_1459ac450(void *a1)
 {
-    *(uint64_u *)(a1 + 16) = 0x3f8000003f800000;
-    *(uint64_u *)(a1 + 24) = 0x3f8000003f800000;
-    *(uint128_t *)(a1 + 32) = 0;
-    *(uint128_u *)(a1 + 44) = 0;
+    *(uint64_u *)(((char *)(a1)) + 16) = 0x3f8000003f800000;
+    *(uint64_u *)(((char *)(a1)) + 24) = 0x3f8000003f800000;
+    *(uint128_t *)(((char *)(a1)) + 32) = 0;
+    *(uint128_u *)(((char *)(a1)) + 44) = 0;
     VCALL(a1, 3)(a1); return;
 }

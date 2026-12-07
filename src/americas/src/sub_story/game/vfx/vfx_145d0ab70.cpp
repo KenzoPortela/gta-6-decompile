@@ -14,7 +14,7 @@ struct class_1463542b0 *class_1463542b0::vf0(uint32_t a2)
 
     ((struct class_146354240 *)((struct class_146354240 *)this))->ctor();
     if (a2 != 0) {
-        v1 = *(ptr_u *)&g_149977318;
+        v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_149977318));
         sub_1455060a0(v1, this);
         if (v1->f0x18_64 != 0) {
             sub_140189080(v1, this);

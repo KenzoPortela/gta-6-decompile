@@ -16,7 +16,7 @@ void sub_145a9ed00(void)
     sub_1453758b0(&g_149d27468, v1, 0);
     sub_1453758b0(&g_149d27478, v1, 0);
     sub_1453758b0(&g_149d27488, v1, 0);
-    sub_145a9ed90(136); return;
+    ((void (*)(FD_ANYARGS))sub_145a9ed90)(136); return;
 }
 
 void sub_145a9ed90(void)

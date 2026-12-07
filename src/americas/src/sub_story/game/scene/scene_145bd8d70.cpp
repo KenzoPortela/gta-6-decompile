@@ -18,8 +18,8 @@ uint64_t class_146682a00::vf1()
     struct s_14485cc70_0 *v6;
     uint32_t local_14;
 
-    sub_141789170((void *)this + 40, this->f0x10_32);
-    sub_145bd8fc0(this->f0x28_64, &local_14);
+    sub_141789170(((struct s_140b4ce50_0 *)(((char *)((void *)this)) + 40)), this->f0x10_32);
+    sub_145bd8fc0(((struct s_140d8cef0_41 *)(this->f0x28_64)), &local_14);
     v1 = local_14 + 2;
     if (v1 <= 2) {
         return v1;
@@ -86,6 +86,6 @@ uint64_t class_146682a00::vf1()
         sub_14485cc00(v3, v4);
     }
     this->f0x40_32 = v5;
-    v6 = (void *)g_14aa52808 + (v5 << 7);
+    v6 = ((struct s_14485cc70_0 *)(((char *)((void *)g_14aa52808)) + (v5 << 7)));
     return sub_14485cc70(v6, this);
 }

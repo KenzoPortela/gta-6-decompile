@@ -23,7 +23,7 @@ void class_1462041f0::sub_145a90c70()
     *(uint64_u *)&local_28[8] = 0;
     *(uint32_u *)&local_28[16] = 0xffffffff;
     *(uint8_t *)&local_28[20] = 0;
-    sub_141d10750(local_28);
+    sub_141d10750(((struct s_140001830_35 *)(local_28)));
     return;
 }
 

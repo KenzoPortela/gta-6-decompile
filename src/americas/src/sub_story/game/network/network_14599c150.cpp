@@ -22,8 +22,8 @@ struct class_1465470a0 *sub_14599c150(void)
 struct class_1465470a0 *class_1465470a0::ctor()
 {
     ((struct class_146547000 *)((struct class_146547000 *)this))->ctor();
-    this->vt = (void *)&g_1465470a0;
-    *(uint128_u *)((void *)this + 32) = 0;
+    this->vt = ((struct class_1465470a0_vtbl *)((void *)&g_1465470a0));
+    *(uint128_u *)(((char *)((void *)this)) + 32) = 0;
     this->f0x2d_64 = 0;
     return this;
 }

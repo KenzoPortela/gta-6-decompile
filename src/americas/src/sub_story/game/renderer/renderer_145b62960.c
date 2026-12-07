@@ -15,7 +15,7 @@ void sub_145b62970(void)
     struct s_145b629c0_0 *v1;
 
     if (*(uint64_u *)&g_148fe3c70 == 0) {
-        v1 = (struct s_145b629c0_0 *)sub_144d9c160(320, 8);
+        v1 = (struct s_145b629c0_0 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(320, 8);
         if (v1 != NULL) {
             memset(v1, 0, 320);
             sub_145b629c0(v1);

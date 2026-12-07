@@ -31,7 +31,7 @@ uint64_t sub_145ebbb60(void)
         if (v8 != NULL) {
             do {
                 v9 = (struct s_145ebbb60_32 *)v8->f0x8_64;
-                sub_144d9c130(v8, 16);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v8, 16);
                 v6 = v6 - 1;
                 v8 = v9;
             } while (v8 != NULL);

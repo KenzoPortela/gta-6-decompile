@@ -6,5 +6,5 @@
 
 int32_t class_14654cd60::vf8()
 {
-    return sub_144fc21d0((void *)this + 32, 0);
+    return sub_144fc21d0(((char *)((void *)this)) + 32, 0);
 }

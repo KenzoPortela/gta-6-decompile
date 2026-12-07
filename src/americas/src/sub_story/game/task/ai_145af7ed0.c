@@ -45,7 +45,7 @@ void sub_145af7ed0(void)
         sub_1407cc710(v1 + 8);
     }
     *(ptr_u *)&g_149dd8f20 = v1;
-    v2 = (void *)sub_144f97130(16,   &v3,   &v4);
+    v2 = (void *)((uint64_t (*)(FD_ANYARGS))sub_144f97130)(16,   &v3,   &v4);
     if (v2 != NULL) {
         sub_1407cc710(v2);
         sub_1407cc710(v2 + 8);

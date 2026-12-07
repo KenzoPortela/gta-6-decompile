@@ -19,17 +19,17 @@ struct class_1466cfc30 *class_1466cfc30::deleting_dtor(uint32_t a2)
     struct s_1450cb0e0_0 *v1;
     struct s_145e8c380_32 *v2;
 
-    sub_140439fb0((void *)this + 592);
+    sub_140439fb0(((struct s_14043a010_0 *)(((char *)((void *)this)) + 592)));
     v1 = (struct s_1450cb0e0_0 *)this->f0x1d0_64;
     if (v1 != NULL) {
-        sub_1450cb0e0(v1, (void *)this + 464);
+        sub_1450cb0e0(v1, ((char *)((void *)this)) + 464);
     }
     this->f0x1d0_64 = 0;
-    sub_14141d510((void *)this + 352);
-    sub_144d9c180((void *)this + 288);
+    sub_14141d510(((struct class_1466e16d8 *)(((char *)((void *)this)) + 352)));
+    sub_144d9c180(((struct s_140003c80_0 *)(((char *)((void *)this)) + 288)));
     ((struct class_1463fa7c0 *)((struct class_1463fa7c0 *)this))->dtor();
     if (a2 != 0) {
-        v2 = *(ptr_u *)&g_14ab56668;
+        v2 = ((struct class_146628a10 *)(*(ptr_u *)&g_14ab56668));
         sub_1455060a0(v2, this);
         if (v2->f0x18_64 != 0) {
             sub_140189080(v2, this);

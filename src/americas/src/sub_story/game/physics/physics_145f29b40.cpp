@@ -20,10 +20,10 @@ void class_14667d780::vf15(uint64_t a2, void *a3)
         v5 = 0;
         while (v4 != v5) {
             v6 = (uint64_t)v2 + (v5 << 1) + 4;
-            *(uint16_u *)v6 = *(uint16_u *)(a3 + ((uint64_t)*(uint16_u *)v6 << 2));
+            *(uint16_u *)v6 = *(uint16_u *)(((char *)(a3)) + ((uint64_t)*(uint16_u *)v6 << 2));
             v5 = v5 + 1;
         }
-        v2 = v2 + 304;
+        v2 = ((char *)(v2)) + 304;
         if ((uint64_t)v2 == v3) break;
     }
     return;

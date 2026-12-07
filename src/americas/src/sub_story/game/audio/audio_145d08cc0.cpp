@@ -22,7 +22,7 @@ void class_14635c250::vf19(struct s_14055b390_1 *a2)
     if (v1 == 0x1ffff) {
         return;
     }
-    v2 = *(ptr_u *)&g_14abb6918;
+    v2 = ((struct s_140001440_34 *)(*(ptr_u *)&g_14abb6918));
     v3 = v1 & 0x1ffff;
     v4 = *(uint32_u *)(v2->f0x28_64 + ((uint64_t)v3 << 2));
     v5 = ~v4 & v2->f0x30_32;
@@ -37,7 +37,7 @@ void class_14635c250::vf19(struct s_14055b390_1 *a2)
     if (v7 == NULL) {
         return;
     }
-    v8 = (struct s_1403e6780_0 *)sub_1403e6730(*(uint32_u *)(v7 + v3 * v2->f0x8_32 + 156));
+    v8 = (struct s_1403e6780_0 *)sub_1403e6730(*(uint32_u *)(((char *)(v7)) + v3 * v2->f0x8_32 + 156));
     if (v8 == NULL) {
         return;
     }
@@ -46,7 +46,7 @@ void class_14635c250::vf19(struct s_14055b390_1 *a2)
         v10 = (struct s_145d08cc0_34 *)v9->f0x1250_64;
         if (v10 != NULL) {
             if (((uint8_t (*)(FD_ANYARGS))VCALL(v10, 26))(v10, __noarg, v6, v5)   != 0) {
-                sub_144151320(v10->f0x4b0_64, this->f0x8_8); return;
+                sub_144151320(((struct s_140e6ff20_37 *)(v10->f0x4b0_64)), this->f0x8_8); return;
             }
         }
     }

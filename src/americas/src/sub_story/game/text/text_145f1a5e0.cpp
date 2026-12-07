@@ -11,7 +11,7 @@ void class_14674a830::ctor_2(uint64_t a2)
     void *v1, *v3, *v4;
     uint8_t v2;
 
-    self->vt = (void *)&g_14674a830;
+    self->vt = ((struct class_14674a830_vtbl *)((void *)&g_14674a830));
     v1 = (void *)self->f0x18_64;
     v2 = ((void *)v1 == &self->f0x20_64) | (v1 == NULL);
     if (v2 == 0) {

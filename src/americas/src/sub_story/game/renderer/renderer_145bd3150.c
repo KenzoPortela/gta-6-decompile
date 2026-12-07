@@ -22,5 +22,5 @@ uint64_t sub_145bd31a0(void *a1, uint32_t a2, uint32_t a3, struct s_141dce280_3 
 
     v1 = a2 - 7 < 2 ? (uint32_t)1000 : 1;
     v2 = a3 / v1;
-    return sub_141dce280(a1, a2, v2 + sub_145332a70(a2, __noarg, (uint8_t)v1), a4, a5);
+    return sub_141dce280(a1, a2, v2 + ((int32_t (*)(FD_ANYARGS))sub_145332a70)(a2, __noarg, (uint8_t)v1), a4, a5);
 }

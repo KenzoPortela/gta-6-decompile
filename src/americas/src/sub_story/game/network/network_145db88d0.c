@@ -178,7 +178,7 @@ void sub_145db8fe0(void *a1)
             *(uint64_u *)&g_1498c5968 = 0x200000002;
             *(v256_u *)&g_1498c5970 = v1;
             *(v256_u *)&g_1498c5990 = v2;
-            atexit(sub_143df8290, 69, 0, 2);
+            ((int32_t (*)(FD_ANYARGS))atexit)(sub_143df8290, 69, 0, 2);
             sub_1455db934(&g_1498c59b0);
         }
     }

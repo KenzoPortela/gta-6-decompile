@@ -23,7 +23,7 @@ void class_1465c8120::vf6()
     if (v1 == NULL) {
         return;
     }
-    v2 = (struct s_145b65fd0_33 *)sub_141bf71f0(v1->f0x20_64);
+    v2 = (struct s_145b65fd0_33 *)sub_141bf71f0(((struct s_140212fd0_33 *)(v1->f0x20_64)));
     if (v2 == NULL) {
         return;
     }

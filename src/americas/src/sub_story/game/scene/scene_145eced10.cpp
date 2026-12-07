@@ -5,5 +5,5 @@
 
 void *class_146396980::vf15()
 {
-    return (void *)this + 72;
+    return ((char *)((void *)this)) + 72;
 }

@@ -32,7 +32,7 @@ void sub_145bf1530(uint32_t a1)
         do {
             v11 = *(uint64_u *)(v3 + v10 + 8);
             if (v11 != 0) {
-                sub_144d9c130(v11, 4);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v11, 4);
             }
             v10 = v10 + 16;
         } while (v4 != v10);

@@ -29,6 +29,6 @@ int32_t class_1463d72c0::vf1(struct s_145ed54c0_1 *a2)
         a2->f0xec_32 = this->f0x10_32;
         v2 = 176;
     }
-    *(uint32_u *)((void *)a2 + v2) = this->f0xc_32;
+    *(uint32_u *)(((char *)((void *)a2)) + v2) = this->f0xc_32;
     return v2;
 }

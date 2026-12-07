@@ -8,6 +8,6 @@ uint128_t class_14654d200::vf13(void *a2)
     v256_t v1;
 
     v1 = *(v256_u *)a2;
-    *(v256_u *)((void *)this + 1032) = v1;
+    *(v256_u *)(((char *)((void *)this)) + 1032) = v1;
     return trunc128_256(v1);
 }

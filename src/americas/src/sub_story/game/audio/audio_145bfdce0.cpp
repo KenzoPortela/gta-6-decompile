@@ -19,7 +19,7 @@ struct class_146399040 *class_146399040::vf0(uint32_t a2)
 
     this->ctor_2();
     if (a2 != 0) {
-        v1 = *(ptr_u *)&g_14a02ceb8;
+        v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_14a02ceb8));
         sub_1455060a0(v1, this);
         if (v1->f0x18_64 != 0) {
             sub_140189080(v1, this);
@@ -49,7 +49,7 @@ void class_146399040::ctor_2()
     struct s_1452e2b10_0 *v17;
     struct s_1452e2b10_0 *v18;
 
-    this->vt = (void *)&g_146399040;
+    this->vt = ((struct class_146399040_vtbl *)((void *)&g_146399040));
     this->f0x8_64 = (uint64_t)"pH";
     *(uint8_t *)&g_147efbe68 = *(uint8_t *)&g_147efbe68 - 1;
     v1 = (struct s_1452e2b10_0 *)this->f0x2ee8_64;

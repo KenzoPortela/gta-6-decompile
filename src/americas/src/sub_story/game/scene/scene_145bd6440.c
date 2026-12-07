@@ -42,8 +42,8 @@ void sub_145bd6470(struct s_145bd6470_0 *a1, struct s_144d9e2f0_0 *a2)
         return;
     }
     sub_1403c6660(a2, &local_40);
-    sub_1431a8110(a2,   &v2);
-    sub_1403c6620(a2,   &v3);
+    ((int8_t (*)(FD_ANYARGS))sub_1431a8110)(a2,   &v2);
+    ((int8_t (*)(FD_ANYARGS))sub_1403c6620)(a2,   &v3);
     v4 = (struct s_141c80a00_0 *)sub_140d9b720(sub_145073c10());
     if (v4 == NULL) {
         v4 = (struct s_141c80a00_0 *)sub_1406becf0();

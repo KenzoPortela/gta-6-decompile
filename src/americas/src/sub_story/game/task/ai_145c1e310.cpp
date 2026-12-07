@@ -128,7 +128,7 @@ int32_t sub_145c1e310(void)
     *(ptr_u *)&g_1487650c8 = (void *)&g_1487650b0;
     *(ptr_u *)&g_1487650b8 = (void *)&g_1487650a0;
     *(ptr_u *)&g_1487650d8 = (void *)&g_1487650c0;
-    sub_145c1ecf0(&g_1487651a8);
+    sub_145c1ecf0(((struct s_14197e000_0 *)(&g_1487651a8)));
     atexit(sub_143465f00);
     v2 = *(uint64_u *)&g_14abce390;
     *(uint64_u *)&g_148765288 = 0;
@@ -266,7 +266,7 @@ int32_t sub_145c1e310(void)
     ((struct class_146415df0 *)((struct class_146415df0 *)&g_148765788))->ctor();
     atexit(sub_1434661b0);
     *(uint64_u *)&g_1487657b0 = 0x3f33333300000000;
-    *(uint64_u *)((void *)&g_1487657b0 + 8) = 0x3f0000003fb2b8c2;
+    *(uint64_u *)(((char *)((void *)&g_1487657b0)) + 8) = 0x3f0000003fb2b8c2;
     *(uint8_t *)&g_1487657c0 = 0;
     *(uint32_u *)&g_1487657c4 = 0x3ecccccd;
     *(uint8_t *)&g_1487657c8 = 0;

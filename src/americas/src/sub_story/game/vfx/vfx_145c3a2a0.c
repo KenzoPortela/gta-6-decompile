@@ -28,7 +28,7 @@ void *sub_145c3a2e0(void *a1, void *a2, uint64_t a3)
     memset(v1, 0, 4096);
     if (a2 != NULL) {
         if (strlen(a2) > 4095) {
-            sub_1402675a0(&g_146c31de8, 1, __noarg, 140, 0x64a2bf8, 8, a2);
+            ((uint64_t (*)(FD_ANYARGS))sub_1402675a0)(&g_146c31de8, 1, __noarg, 140, 0x64a2bf8, 8, a2);
         } else {
             sub_144dac8f0(v1, &local_20, 4096);
         }

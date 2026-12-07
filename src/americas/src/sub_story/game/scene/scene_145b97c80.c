@@ -30,10 +30,10 @@ int32_t sub_145b97c80(uint32_t a1)
         if (a1 == 2) {
             v1 = *(ptr_u *)&g_14abbeef0;
             v2 = (uint32_t)(sub_1450cef40(v1->f0x8_64, v1->f0x10_32, 0x39958261, 1) + 3) & 0xfffffffc;
-            sub_141dac810(&g_147c1cc20, v2, 97);
+            ((void (*)(FD_ANYARGS))sub_141dac810)(&g_147c1cc20, v2, 97);
             v3 = *(ptr_u *)&g_14abbeef0;
             v4 = (uint32_t)(sub_1450cef40(v3->f0x8_64, v3->f0x10_32, 0xda140c85, 1) + 3) & 0xfffffffc;
-            sub_141dac810(&g_147c1cc48, v4, 133);
+            ((void (*)(FD_ANYARGS))sub_141dac810)(&g_147c1cc48, v4, 133);
             *(uint32_u *)&g_14926a98c = 0;
             *(uint64_u *)&g_14926a998 = 0;
             sub_141dac950();

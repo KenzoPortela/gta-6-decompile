@@ -28,8 +28,8 @@ struct class_14651c7e0 *class_14651c7e0::ctor()
     struct s_145a78a80_32 *v1;
 
     ((struct class_14668a250 *)((struct class_14668a250 *)this))->ctor_2();
-    this->vt = (void *)&g_14651c7e0;
-    *(uint128_u *)((void *)this + 880) = 0;
+    this->vt = ((struct class_14651c7e0_vtbl *)((void *)&g_14651c7e0));
+    *(uint128_u *)(((char *)((void *)this)) + 880) = 0;
     this->f0x380_32 = 0;
     this->f0x387_64 = 0;
     this->f0x38c_64 = 0;
@@ -43,9 +43,9 @@ struct class_14651c7e0 *class_14651c7e0::ctor()
     this->f0x3a8_64 = 0;
     this->f0x3b0_32 = 0;
     this->f0x3d8_32 = 0;
-    *(uint128_u *)((void *)this + 964) = 0;
-    *(uint128_u *)((void *)this + 952) = 0;
-    sub_145a78b30((void *)this + 984);
+    *(uint128_u *)(((char *)((void *)this)) + 964) = 0;
+    *(uint128_u *)(((char *)((void *)this)) + 952) = 0;
+    sub_145a78b30(((char *)((void *)this)) + 984);
     return this;
 }
 
@@ -56,14 +56,14 @@ void sub_145a78b30(void *a1)
 
 struct class_14659e650 *sub_145a78b50(void)
 {
-    return *(ptr_u *)&g_146bd1248;
+    return ((struct class_14659e650 *)(*(ptr_u *)&g_146bd1248));
 }
 
 struct class_14668a250 *class_14668a250::ctor_2()
 {
-    this->vt = (void *)&g_14668a250;
+    this->vt = ((struct class_14668a250_vtbl *)((void *)&g_14668a250));
     this->f0x8_64 = 0;
     this->f0x10_64 = 0xffffffffffffffff;
-    *(uint128_u *)((void *)this + 24) = 0;
+    *(uint128_u *)(((char *)((void *)this)) + 24) = 0;
     return this;
 }

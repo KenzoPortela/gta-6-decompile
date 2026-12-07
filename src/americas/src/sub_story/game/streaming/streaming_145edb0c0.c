@@ -63,7 +63,7 @@ int8_t sub_145edb0c0(struct s_145edb0c0_0 *a1)
     a1->f0x0_64 = *(uint64_u *)v19;
     v21 = *(uint16_u *)&g_1492ac72a;
     v12 = *(uint16_u *)(*(uint64_u *)&g_1492ac730 + ((uint64_t)v21 << 1));
-    sub_1454b5490(&g_1492ac710, v21, (uint8_t)v20,   &v18);
+    ((void (*)(FD_ANYARGS))sub_1454b5490)(&g_1492ac710, v21, (uint8_t)v20,   &v18);
     *(uint16_u *)&g_1492ac72a = v12;
     return 1;
 }

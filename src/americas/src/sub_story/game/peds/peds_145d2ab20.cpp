@@ -10,8 +10,8 @@ void *class_1463ca700::vf33()
 
     v1 = (void *)sub_144eda700(*(uint32_u *)(this->f0x10_64 + 156));
     if (v1 != NULL) {
-        if ((*(uint8_t *)(v1 + 18) & 0x40) != 0) {
-            *(uint8_t *)(v1 + 0xfa88) = 0;
+        if ((*(uint8_t *)(((char *)(v1)) + 18) & 0x40) != 0) {
+            *(uint8_t *)(((char *)(v1)) + 0xfa88) = 0;
         }
     }
     return v1;

@@ -87,7 +87,7 @@ uint64_t sub_145c74140(void)
         v8 = *(ptr_u *)&g_1486181b8;
         if (v8 != NULL) {
             sub_1427cc510(v8);
-            sub_144d9c130(v8, 64);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v8, 64);
         }
         v9 = (struct s_1415e6800_0 *)sub_144f97130(64);
         *(v256_u *)v9 = v256(0, 0, 0, 0);

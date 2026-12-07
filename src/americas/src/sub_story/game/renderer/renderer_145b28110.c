@@ -45,7 +45,7 @@ void sub_145b28110(void)
         *(uint8_t *)&g_148d59c29 = 1;
         *(uint8_t *)&g_148d7aae0 = 1;
     }
-    sub_145b28160(0); return;
+    ((void (*)(FD_ANYARGS))sub_145b28160)(0); return;
 }
 
 void sub_145b28160(void)
@@ -252,7 +252,7 @@ struct s_145b286f0_0 *sub_145b285f0(uint32_t a1, uint32_t a2, uint32_t a3, uint3
     v6 = (uint64_t)v4 * 1120;
     *(uint32_u *)&g_14840a4f4 = v5;
     v7 = (void *)&g_14840a500 + v6;
-    sub_145b286f0(v7, (uint8_t)v5);
+    ((struct s_145b286f0_0 * (*)(FD_ANYARGS))sub_145b286f0)(v7, (uint8_t)v5);
     sub_145b28840(v7, v3);
     *(uint32_u *)(g_14840a5f0 + v6) = a1;
     *(uint32_u *)(g_14840a5f4 + v6) = a2;

@@ -20,7 +20,7 @@ __regs_t sub_145ab6320(struct s_145ab6320_0 *a1)
     if (a1->f0x2dc8_8 != 0) {
         v2 = 4;
     } else {
-        v1 = (struct s_145ab6320_32 *)sub_145ab6390(1, 0,   &xmm0);
+        v1 = (struct s_145ab6320_32 *)((int32_t (*)(FD_ANYARGS))sub_145ab6390)(1, 0,   &xmm0);
         if ((uint8_t)(uint64_t)v1 == 0) {
             return __regs(  (uint64_t)v1,   xmm0);
         }

@@ -11,14 +11,14 @@ struct class_146650f00 *class_146650f00::deleting_dtor(uint32_t a2)
 {
     uint16_t v1;
 
-    this->vt = (void *)&g_146650f00;
+    this->vt = ((struct class_146650f00_vtbl *)((void *)&g_146650f00));
     v1 = this->f0x22_16;
     if (v1 != 0) {
-        sub_141d7a830(this->f0x18_64, v1);
+        sub_141d7a830(((void *)(this->f0x18_64)), v1);
     }
     ((struct class_146727710 *)((struct class_146727710 *)this))->dtor();
     if (a2 != 0) {
-        sub_144d9c130(this, 40);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 40);
     }
     return this;
 }

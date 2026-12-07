@@ -15,7 +15,7 @@ uint64_t class_146660100::vf67()
     if (v1 == 0x1ffff) {
         return 0;
     }
-    v2 = *(ptr_u *)&g_14ab7f648;
+    v2 = ((struct s_140002320_36 *)(*(ptr_u *)&g_14ab7f648));
     v3 = v1 & 0x1ffff;
     v4 = *(uint32_u *)(v2->f0x28_64 + ((uint64_t)v3 << 2));
     if ((v1 ^ v4) > 0x1ffff || (v5 = v2->f0x30_32, (v4 & v5) != v5)) {

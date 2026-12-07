@@ -35,9 +35,9 @@ void sub_145e82d70(struct class_146698980 *a1, void *a2)
 
     __chkstk();
     v1 = (struct s_145e82d70_33 *)a1->f0x20_64;
-    v2 = (struct s_144f62a80_2 *)sub_14037bcb0(*(uint64_u *)(*(uint64_u *)(a1->f0x28_64 + 56) + 152));
+    v2 = (struct s_144f62a80_2 *)sub_14037bcb0(((void *)(*(uint64_u *)(*(uint64_u *)(a1->f0x28_64 + 56) + 152))));
     v3 = *(ptr_u *)(*(uint64_u *)(a1->f0x28_64 + 56) + 152);
-    ((struct class_146699460 *)((struct class_146699460 *)local_3b98))->ctor_2(*(uint64_u *)(v3 + ((uint64_t)*(uint8_t *)(v3 + *(uint8_t *)&g_14a952378 + 192) << 3) + 16) + 32, v2);
+    ((struct class_146699460 *)((struct class_146699460 *)local_3b98))->ctor_2(((struct class_146696f80 *)(*(uint64_u *)(((char *)(v3)) + ((uint64_t)*(uint8_t *)(((char *)(v3)) + *(uint8_t *)&g_14a952378 + 192) << 3) + 16) + 32)), v2);
     v4 = v1->f0x94_32;
     v5 = v_shuffle32x4(v4, v4, 0, 0, 0, 0);
     v6 = *(uint128_u *)&v1->f0x94_32;
@@ -63,11 +63,11 @@ void sub_145e82d70(struct class_146698980 *a1, void *a2)
         }
     }
     if (v1->f0x83_8 == 1) {
-        v19 = *(uint32_u *)(sub_144f62e80(*(uint64_u *)(*(uint64_u *)&local_3b88[15136] + 8)) + 56);
-        sub_1451e9330(local_3b98, v19, local_3bb0, 0);
-        sub_14536b740(*(uint64_u *)local_3bb0, *(uint64_u *)&local_3bb0[8], local_3bf8);
+        v19 = *(uint32_u *)(sub_144f62e80(((struct class_146696f80 *)(*(uint64_u *)(*(uint64_u *)&local_3b88[15136] + 8)))) + 56);
+        sub_1451e9330(((struct class_146696f80 *)(local_3b98)), v19, ((struct s_14031f560_33 *)(local_3bb0)), 0);
+        sub_14536b740(((struct s_1400e24b0_32 *)(*(uint64_u *)local_3bb0)), *(uint64_u *)&local_3bb0[8], ((struct s_14029a420_1 *)(local_3bf8)));
         v20 = *(uint128_t *)local_3bf8;
-        if (v19 == (uint32_t)sub_144e05fa0(*(uint64_u *)&local_3b98[8])) {
+        if (v19 == (uint32_t)sub_144e05fa0(((struct class_146699e40 *)(*(uint64_u *)&local_3b98[8])))) {
             v21 = u128(0x3f80000000000000, 0x0);
         } else {
             v22 = VCALL(local_3b98, 30)(local_3b98, v19);

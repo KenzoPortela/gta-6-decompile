@@ -14,7 +14,7 @@ void class_146325620::vf1(void *a2)
     uint32_t v2;
     float v3;
 
-    if ((uint8_t)sub_141785aa0(this->f0x8_8, *(uint64_u *)a2) != 0) {
+    if ((uint8_t)sub_141785aa0(this->f0x8_8, ((struct s_1400010f0_32 *)(*(uint64_u *)a2))) != 0) {
         return;
     }
     v1 = (struct s_145cebf60_32 *)sub_14019bad0(this->f0x10_32);

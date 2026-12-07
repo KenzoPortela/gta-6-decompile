@@ -33,7 +33,7 @@ void sub_145bbb410(void)
         }
     }
     ((struct class_146727740 *)((struct class_146727740 *)local_48))->ctor_2(3, &g_147f0a920, 1);
-    sub_144db8f30(local_48, &g_147f0a8d0);
+    sub_144db8f30(((struct class_14667a880 *)(local_48)), ((struct s_140075a70_38 *)(&g_147f0a8d0)));
     return;
 }
 
@@ -64,6 +64,6 @@ void sub_145bbb4d0(void)
         }
     }
     ((struct class_146727740 *)((struct class_146727740 *)local_48))->ctor_2(8, &g_147f0a850, 1);
-    sub_144db8f30(local_48, &g_147f0a808);
+    sub_144db8f30(((struct class_14667a880 *)(local_48)), ((struct s_140075a70_38 *)(&g_147f0a808)));
     return;
 }

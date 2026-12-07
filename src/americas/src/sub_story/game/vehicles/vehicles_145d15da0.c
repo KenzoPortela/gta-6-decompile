@@ -23,7 +23,7 @@ uint64_t sub_145d15da0(void)
         sub_141cd3390(v1);
     }
     *(ptr_u *)&g_147ec8890 = v1;
-    sub_144fc2180(0, "watersystemheightmap",   &v2);
+    ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, "watersystemheightmap",   &v2);
     sub_141d26950();
     v3 = sub_141cfc8a0(v1, (uint32_t)v2);
     *(uint16_u *)&g_147ec8898 = 0;

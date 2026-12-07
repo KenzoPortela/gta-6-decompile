@@ -22,10 +22,10 @@ uint64_t sub_145a7c280(void)
 {
     struct class_14659e650 *v1;
 
-    v1 = *(ptr_u *)&g_146868fa8;
+    v1 = ((struct class_14659e650 *)(*(ptr_u *)&g_146868fa8));
     if (v1 == NULL) {
-        v1 = (struct class_14659e650 *)sub_140c884b0(&g_146868fa8, sub_14067edf0);
-        ((struct class_14659e650 *)(v1))->sub_1403aa8f0(sub_14232a0a0, sub_14232a0d0, sub_140c10490);
+        v1 = (struct class_14659e650 *)sub_140c884b0(((struct s_140c884b0_0 *)(&g_146868fa8)), ((uint64_t)(sub_14067edf0)));
+        ((struct class_14659e650 *)(v1))->sub_1403aa8f0(((uint64_t)(sub_14232a0a0)), ((uint64_t)(sub_14232a0d0)), ((uint64_t)(sub_140c10490)));
         *(uint64_u *)&g_146868d83 = sub_145a7c310();
         *(uint64_u *)&g_146868ddf = sub_1457c3dd0();
         *(uint64_u *)&g_146868ee7 = sub_141279920();
@@ -48,9 +48,9 @@ uint64_t sub_145a7c330(void)
 {
     struct class_14659e650 *v1;
 
-    v1 = *(ptr_u *)&g_146868ce8;
+    v1 = ((struct class_14659e650 *)(*(ptr_u *)&g_146868ce8));
     if (v1 == NULL) {
-        v1 = (struct class_14659e650 *)sub_140c884b0(&g_146868ce8, sub_14067edf0);
+        v1 = (struct class_14659e650 *)sub_140c884b0(((struct s_140c884b0_0 *)(&g_146868ce8)), ((uint64_t)(sub_14067edf0)));
         *(uint64_u *)&g_146868cab = sub_141279920();
         ((struct class_14659e650 *)(v1))->sub_1404284e0(sub_1458d5f70());
     }
@@ -61,10 +61,10 @@ uint64_t sub_145a7c380(void)
 {
     struct class_14659e650 *v1;
 
-    v1 = *(ptr_u *)&g_146869520;
+    v1 = ((struct class_14659e650 *)(*(ptr_u *)&g_146869520));
     if (v1 == NULL) {
-        v1 = (struct class_14659e650 *)sub_140c884b0(&g_146869520, sub_142328780);
-        ((struct class_14659e650 *)(v1))->sub_1403aa8f0(sub_142328790, sub_1423287c0, sub_140004380);
+        v1 = (struct class_14659e650 *)sub_140c884b0(((struct s_140c884b0_0 *)(&g_146869520)), ((uint64_t)(sub_142328780)));
+        ((struct class_14659e650 *)(v1))->sub_1403aa8f0(((uint64_t)(sub_142328790)), ((uint64_t)(sub_1423287c0)), ((uint64_t)(sub_140004380)));
     }
     return (uint64_t)v1;
 }

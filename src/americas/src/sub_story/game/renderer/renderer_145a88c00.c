@@ -35,7 +35,7 @@ void sub_145a88c00(void *a1, struct s_145a88c00_1 *a2)
     v6 = (struct s_145a88c00_33 *)sub_144f013e0(*(uint32_u *)v5);
     v7 = (uint32_t)((v1 - v2->f0x0_64) / v2->f0x8_32) & 0x1ffff;
     v6->f0x64_32 = (*(uint32_u *)(v3 + ((uint64_t)v7 << 2)) & 0xfffe0000) | v7;
-    v8 = sub_144f3aef0(*(uint32_u *)v5, __noarg);
+    v8 = ((uint64_t (*)(FD_ANYARGS))sub_144f3aef0)(*(uint32_u *)v5, __noarg);
     if (v8 != 0) {
         sub_145478af0(v8 + 16, 230, *(uint32_u *)&g_14abbef40);
     }

@@ -17,7 +17,7 @@ void class_1463f51b0::vf1(struct s_1402c4480_34 *a2)
         v3 = (uint32_t)v1 << 2;
         v4 = 0;
         do {
-            ((struct class_1463f31c0 *)(this))->sub_140a0ef30(*(uint32_u *)(v2 + v4));
+            ((struct class_1463f31c0 *)(this))->sub_140a0ef30(*(uint32_u *)(((char *)(v2)) + v4));
             v4 = v4 + 4;
         } while (v3 != v4);
     }

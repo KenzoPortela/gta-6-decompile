@@ -14,7 +14,7 @@ void sub_145d156f0(void)
 
     v1 = *(ptr_u *)&g_147c82128;
     *(uint8_t *)&g_147c82130 = (uint8_t)sub_144f28cd0(v1->f0xc80_64, v1->f0xcf8_16, 0x606542f0);
-    *(uint16_u *)&g_147c82132 = (uint16_t)sub_1408e8930(0x75d2e1ce, 0, 240);
+    *(uint16_u *)&g_147c82132 = (uint16_t)((int32_t (*)(FD_ANYARGS))sub_1408e8930)(0x75d2e1ce, 0, 240);
     *(uint16_u *)&g_147c82134 = (uint16_t)sub_1408e8930(0x5d3d09a, 0);
     *(uint16_u *)&g_147c82136 = (uint16_t)sub_1408e8930(0x49432c57, 0);
     *(uint16_u *)&g_147c82138 = (uint16_t)sub_1408e8930(0x5ea287dd, 0);

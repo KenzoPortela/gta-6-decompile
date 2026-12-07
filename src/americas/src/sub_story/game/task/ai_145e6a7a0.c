@@ -18,7 +18,7 @@ void sub_145e6a7a0(struct class_146660100 *a1, struct s_145e6a7a0_1 *a2)
     }
     if ((a2->f0xb6_8 & 2) != 0) {
         if ((uint8_t)sub_144eada70(v1->f0x14_32, v1->f0x40_8, 1) == 0) {
-            if ((uint8_t)sub_144eada80(v1, 1, 1)   == 0) {
+            if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_144eada80)(v1, 1, 1)   == 0) {
                 return;
             }
         }

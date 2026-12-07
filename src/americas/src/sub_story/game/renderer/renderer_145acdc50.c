@@ -133,7 +133,7 @@ L_b11:
     *(uint32_u *)local_68 = 0x3f800000;
     *(uint32_u *)&local_68[20] = 0x3f800000;
     *(uint32_u *)&local_68[40] = 0x3f800000;
-    sub_141b93fe0(v2, local_68,   &v5);
+    ((uint64_t (*)(FD_ANYARGS))sub_141b93fe0)(v2, local_68,   &v5);
     v12 = *(v256_u *)local_68;
     v13 = *(v256_u *)&local_68[32];
     v8 = trunc128_256(v13);

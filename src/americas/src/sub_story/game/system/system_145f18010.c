@@ -9,7 +9,7 @@ void sub_145f18010(void)
 
     v1 = *(uint64_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 4544);
     if (v1 != 0) {
-        sub_144d9c130(v1, 128); return;
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 128); return;
     }
     return;
 }

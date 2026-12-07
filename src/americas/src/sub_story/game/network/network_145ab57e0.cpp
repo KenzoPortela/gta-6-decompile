@@ -20,10 +20,10 @@ void sub_145ab57e0(void)
 
 struct class_14651cab8 *class_14651cab8::ctor()
 {
-    this->vt = (void *)&g_14651cab8;
+    this->vt = ((struct class_14651cab8_vtbl *)((void *)&g_14651cab8));
     this->f0x8_32 = 0;
     this->f0x10_64 = 127;
     this->f0x18_64 = 127;
-    *(v256_u *)((void *)this + 32) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)this)) + 32) = v256(0, 0, 0, 0);
     return this;
 }

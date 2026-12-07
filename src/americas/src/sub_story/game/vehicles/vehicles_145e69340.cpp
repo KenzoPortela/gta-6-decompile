@@ -74,10 +74,10 @@ uint64_t sub_145e69340(void)
     atexit(sub_14461b6b0);
     v2 = *(v256_t *)&g_14617fac0;
     *(uint64_u *)&g_149e397f0 = 0x4349e22b00000001;
-    *(uint64_u *)((void *)&g_149e397f0 + 8) = 0x8451f94f8451f94f;
+    *(uint64_u *)(((char *)((void *)&g_149e397f0)) + 8) = 0x8451f94f8451f94f;
     *(v256_t *)&g_149e39800 = v2;
     *(uint64_u *)&g_149e39820 = 0xf9ab15bbf9ab15bb;
-    *(uint64_u *)((void *)&g_149e39820 + 8) = 0xf9ab15bb84dc271f;
+    *(uint64_u *)(((char *)((void *)&g_149e39820)) + 8) = 0xf9ab15bb84dc271f;
     ((struct class_1466594d0 *)((struct class_1466594d0 *)&g_149e39838))->ctor();
     atexit(sub_14461b6c0);
     v3 = *(uint64_u *)&g_14abce390;

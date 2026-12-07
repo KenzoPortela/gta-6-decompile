@@ -15,9 +15,9 @@ struct class_146641620 *class_146641620::ctor()
 {
     this->f0x20_64 = 0;
     this->f0x28_32 = 0;
-    *(uint128_u *)((void *)this + 8) = 0;
+    *(uint128_u *)(((char *)((void *)this)) + 8) = 0;
     this->f0x18_32 = 0;
-    this->vt = (void *)&g_146641620;
+    this->vt = ((struct class_146641620_vtbl *)((void *)&g_146641620));
     this->f0x30_32 = 0;
     return this;
 }

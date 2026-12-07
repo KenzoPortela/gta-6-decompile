@@ -23,7 +23,7 @@ struct class_1465b94d0 *class_1465b94d0::ctor_2(struct class_146646a80 *a2)
     uint64_t v2, v3;
 
     this->ctor(a2);
-    this->vt = (void *)&g_1465b94d0;
+    this->vt = ((struct class_1465b94d0_vtbl *)((void *)&g_1465b94d0));
     this->f0x60_64 = 0;
     this->f0x68_8 = 0;
     v1 = (struct class_146646a80 *)this->f0x48_64;

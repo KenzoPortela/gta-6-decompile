@@ -38,7 +38,7 @@ void sub_145e52e10(void *a1, struct s_145e52e10_1 *a2, void *a3, void *a4, uint6
         if (v5 == 0) {
             return;
         }
-        v6 = (struct s_145e52e10_32 *)sub_140d35050(local_1a8);
+        v6 = (struct s_145e52e10_32 *)sub_140d35050(((struct s_1404372d0_0 *)(local_1a8)));
         if (v6 == NULL) {
             return;
         }
@@ -52,7 +52,7 @@ void sub_145e52e10(void *a1, struct s_145e52e10_1 *a2, void *a3, void *a4, uint6
             if ((uint64_t)v7 == 0) {
                 return;
             }
-            v8 = sub_140d35050(local_1a8);
+            v8 = sub_140d35050(((struct s_1404372d0_0 *)(local_1a8)));
             if (v8 == 0) {
                 return;
             }
@@ -66,7 +66,7 @@ void sub_145e52e10(void *a1, struct s_145e52e10_1 *a2, void *a3, void *a4, uint6
             if ((uint64_t)v9 == 0) {
                 return;
             }
-            v8 = sub_14526e340(local_1a8);
+            v8 = ((uint64_t)(sub_14526e340(((struct s_1404372d0_0 *)(local_1a8)))));
             if (v8 == 0) {
                 return;
             }
@@ -78,7 +78,7 @@ void sub_145e52e10(void *a1, struct s_145e52e10_1 *a2, void *a3, void *a4, uint6
         v14 = a6;
         v15 = a5;
         v16 = v_select32x4((uint128_t)(uint32_t)-(int32_t)(v10 < 0.0f), u128(0x4080000040800000, 0x4080000040800000), (uint128_t)as_u32(v10));
-        sub_141246b10(local_1a8);
+        sub_141246b10(((struct s_141246b10_0 *)(local_1a8)));
         *(ptr_u *)local_1a8 = v6;
         *(uint32_u *)&local_1a8[8] = v14;
         *(uint64_u *)&local_1a8[16] = v8;
@@ -88,7 +88,7 @@ void sub_145e52e10(void *a1, struct s_145e52e10_1 *a2, void *a3, void *a4, uint6
         *(uint32_u *)&local_1a8[280] = v12;
         *(uint32_u *)&local_1a8[204] = v16;
         *(uint32_u *)&local_1a8[140] = 0x41200000;
-        v17 = sub_141ce59e0(local_1a8);
+        v17 = sub_141ce59e0(((struct s_141ce59e0_0 *)(local_1a8)));
         local_1c8 = v17;
         if (v17 != 0) {
             v18 = (struct class_14666b350 *)sub_14130ca10();
@@ -98,7 +98,7 @@ void sub_145e52e10(void *a1, struct s_145e52e10_1 *a2, void *a3, void *a4, uint6
             local_1c0 = (uint64_t)v18;
             v19 = (uint32_t)sub_145a3daa0(v14);
             local_1b8 = *(uint128_u *)a1;
-            sub_141b7e490(v6, &local_1c8, &local_1c0, &local_1b8, 0, 0, v19);
+            sub_141b7e490(v6, &local_1c8, &local_1c0, ((struct s_14007c4d0_32 *)(&local_1b8)), 0, 0, v19);
         }
     }
     return;

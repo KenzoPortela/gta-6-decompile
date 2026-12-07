@@ -18,7 +18,7 @@ struct class_14624ee90 *class_14624ee90::vf1()
         v1->f0x20_8 = v1->f0x20_8 & 0xf0;
         v1->f0x28_64 = this->f0x28_64;
         v1->f0x10_32 = 0x9f915b7f;
-        v1->vt = (void *)&g_14624ee90;
+        v1->vt = ((struct class_14624ee90_vtbl *)((void *)&g_14624ee90));
     }
     return v1;
 }

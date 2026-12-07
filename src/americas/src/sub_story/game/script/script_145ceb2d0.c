@@ -10,7 +10,7 @@ struct s_145ceb2d0_16 *sub_145ceb2d0(void)
     uint64_t v2;
     void *v3;
 
-    v1 = (struct s_145ceb2d0_16 *)sub_144d9c160(164, 4);
+    v1 = (struct s_145ceb2d0_16 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(164, 4);
     if (v1 != NULL) {
         v2 = 36;
         do {

@@ -10,7 +10,7 @@ void class_14655da70::vf1()
 
     v1 = this->f0x10_64;
     if (v1 != 0) {
-        sub_144d9c130(v1, 0);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 0);
     }
     this->f0x10_64 = 0;
     return;

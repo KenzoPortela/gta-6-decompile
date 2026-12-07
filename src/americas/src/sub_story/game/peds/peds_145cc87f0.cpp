@@ -20,7 +20,7 @@ uint64_t class_1462223b0::vf94()
     if (v2 != NULL && v2->f0x30_8 == 2) {
         v3 = sub_144eb3780(v2->f0x9c_32);
         if (v3 != 0) {
-            return sub_14503f360(v3 + 64);
+            return ((uint64_t)(sub_14503f360(((struct s_1404e0980_0 *)(v3 + 64)))));
         }
     }
     return 0;

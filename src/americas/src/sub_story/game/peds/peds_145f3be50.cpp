@@ -33,14 +33,14 @@ void class_146736300::vf11(uint32_t a2, struct s_144d82990_2 *a3)
         return;
     }
     v1 = (struct s_145f3be50_32 *)this->f0x40_64;
-    if ((uint8_t)sub_145b19b70(v1, a3, "flash.display.BitmapData", v1->f0x1c8_64) != 0) {
+    if ((uint8_t)sub_145b19b70(v1, ((struct s_14110be40_32 *)(a3)), ((void *)("flash.display.BitmapData")), ((struct s_1402bfcf0_34 *)(v1->f0x1c8_64))) != 0) {
         v2 = (struct s_145f3be50_33 *)a3->f0x10_64;
         v3 = (struct s_145f3be50_33 *)this->f0x98_64;
         if (v3 != v2) {
             if (v2 != NULL) {
                 v2->f0x8_32 = (v2->f0x8_32 + 1) & 0x8fffffff;
             }
-            sub_145af4ac0((void *)this + 152);
+            sub_145af4ac0(((char *)((void *)this)) + 152);
             this->f0x98_64 = (uint64_t)v2;
             v3 = v2;
         }
@@ -55,18 +55,18 @@ void class_146736300::vf11(uint32_t a2, struct s_144d82990_2 *a3)
         }
     }
     if (a2 == 1) {
-        sub_145af4a70(this->f0x88_64); return;
+        sub_145af4a70(((struct s_145af4b70_0 *)(this->f0x88_64))); return;
     }
-    v6 = *(ptr_u *)(*(uint64_u *)(this->f0x40_64 + 16) + 536);
+    v6 = ((struct class_146634c98 *)(*(ptr_u *)(*(uint64_u *)(this->f0x40_64 + 16) + 536)));
     local_30 = (uint64_t)v6 + 72;
     v6->f0x60_32 = v6->f0x60_32 + 1;
-    sub_141126550((void *)a3 + 32, &local_31, &local_30);
+    sub_141126550(((struct s_140aa0d40_1 *)(((char *)((void *)a3)) + 32)), &local_31, &local_30);
     v7 = local_31;
     v8 = (struct s_145f3be50_36 *)local_30;
     if (v7 == 1) {
-        this->f0xa0_32 = (uint32_t)sub_144d86dc0(this->f0x40_64, v8->f0x0_64);
+        this->f0xa0_32 = (uint32_t)sub_144d86dc0(((struct s_1402bc1e0_32 *)(this->f0x40_64)), ((void *)(v8->f0x0_64)));
         if (a2 >= 3) {
-            this->f0xa4_8 = (uint8_t)sub_140d04ef0((void *)a3 + 64);
+            this->f0xa4_8 = (uint8_t)sub_140d04ef0(((struct s_140d04ef0_0 *)(((char *)((void *)a3)) + 64)));
         }
     }
     v9 = v8->f0x18_32;
@@ -77,5 +77,5 @@ void class_146736300::vf11(uint32_t a2, struct s_144d82990_2 *a3)
     if (v7 == 0) {
         return;
     }
-    sub_145af4a70(this->f0x88_64); return;
+    sub_145af4a70(((struct s_145af4b70_0 *)(this->f0x88_64))); return;
 }

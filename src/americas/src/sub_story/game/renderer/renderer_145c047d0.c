@@ -33,7 +33,7 @@ void sub_145c047d0(uint32_t a1)
 
     if (a1 != 32) {
         if (a1 == 2) {
-            v1 = (struct s_145c053b0_0 *)sub_144d9c160(3968, 16);
+            v1 = (struct s_145c053b0_0 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(3968, 16);
             if (v1 != NULL) {
                 sub_145c053b0(v1);
             }
@@ -419,7 +419,7 @@ void sub_145c04e80(struct s_145c04e80_0 *a1)
             v11 = *(ptr_u *)v10;
             if (v11 != NULL) {
                 sub_142952e20(v11);
-                sub_144d9c130(v11, 40);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v11, 40);
             }
             *(uint64_u *)v10 = 0;
             if (v4 != v3) {

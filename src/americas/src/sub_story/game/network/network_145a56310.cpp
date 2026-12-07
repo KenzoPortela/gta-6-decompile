@@ -27,5 +27,5 @@ uint64_t class_14670b970::vf16(struct s_14023cbc0_0 *a2)
             }
         }
     }
-    return sub_141cf35c0(this, a2, 0, 0);
+    return sub_141cf35c0(((struct class_146707380 *)(this)), a2, 0, 0);
 }

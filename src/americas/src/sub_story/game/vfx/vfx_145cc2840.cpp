@@ -16,9 +16,9 @@ struct class_1462aff30 *class_1462aff30::vf140()
     if (v1 != NULL) {
         local_14 = this->f0xb8_32;
         ((struct class_146215810 *)((struct class_146215810 *)v1))->ctor(&local_14);
-        v1->vt = (void *)&g_1462aff30;
+        v1->vt = ((struct class_1462aff30_vtbl *)((void *)&g_1462aff30));
         v1->f0x10_32 = 15;
-        *(uint128_t *)((void *)v1 + 192) = *(uint128_t *)((void *)this + 192);
+        *(uint128_t *)(((char *)((void *)v1)) + 192) = *(uint128_t *)(((char *)((void *)this)) + 192);
         v1->f0xd0_8 = this->f0xd0_8;
     }
     return v1;

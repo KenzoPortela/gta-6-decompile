@@ -23,7 +23,7 @@ void sub_145ba51f0(void)
     v2 = *(ptr_u *)&g_148fe0d00;
     if (v2 != NULL) {
         sub_142e5fc10(v2);
-        sub_144d9c130(v2, 16);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v2, 16);
     }
     *(uint64_u *)&g_148fe0d00 = v1;
     v3 = (struct class_14638c8e0 *)sub_144f97130(8);

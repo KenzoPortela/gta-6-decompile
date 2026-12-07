@@ -16,7 +16,7 @@ void sub_145b211f0(struct s_145b211f0_0 *a1, uint64_t a2, uint8_t a3)
     } else {
         ((struct class_146623780 *)(v1))->ctor();
         a1->f0x78_64 = (uint64_t)v1;
-        sub_145c061f0(v1, 0xa6700457, a2);
+        sub_145c061f0(v1, 0xa6700457, ((void *)(a2)));
     }
     a1->f0x84_8 = a3;
     a1->f0x85_8 = 1;

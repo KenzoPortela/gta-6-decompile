@@ -13,7 +13,7 @@ void class_14656b7a0__vf1(struct class_14656b7a0 *self, uint32_t a2)
     }
     v1 = (uint64_t)self->vt->vf4;
     if (v1 == (uint64_t)class_14656b7a0__vf4) {
-        class_14656b7a0__vf4(self, 64); return;
+        ((uint128_t (*)(FD_ANYARGS))class_14656b7a0__vf4)(self, 64); return;
     }
     ((fn_t)v1)(self, class_14656b7a0__vf4); return;
 }

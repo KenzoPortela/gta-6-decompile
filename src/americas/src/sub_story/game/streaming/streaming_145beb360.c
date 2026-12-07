@@ -157,14 +157,14 @@ void sub_145beb680(struct s_145beb680_0 *a1)
     v1 = (struct s_145beb930_0 *)a1->f0x0_64;
     if (v1 != NULL) {
         sub_145beb930(v1);
-        sub_144d9c130(v1, 144);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 144);
     }
     v2 = (struct s_145beb760_0 *)a1->f0x8_64;
     if (v2 == NULL) {
         return;
     }
     sub_145beb760(v2);
-    sub_144d9c130(v2, 160); return;
+    ((void (*)(FD_ANYARGS))sub_144d9c130)(v2, 160); return;
 }
 
 int8_t sub_145beb6e0(void *a1, void *a2, uint64_t a3)

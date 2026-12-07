@@ -14,7 +14,7 @@ void sub_145d3f5a0(uint64_t a1, struct class_1463d7d00 *a2)
         return;
     }
     ((struct class_1463d7d90 *)((struct class_1463d7d90 *)a2))->ctor();
-    a2->vt = (void *)&g_1463d7d00;
+    a2->vt = ((struct class_1463d7d00_vtbl *)((void *)&g_1463d7d00));
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();
     }

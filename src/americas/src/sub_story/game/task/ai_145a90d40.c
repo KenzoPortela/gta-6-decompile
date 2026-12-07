@@ -32,8 +32,8 @@ void sub_145a90d40(struct class_1466712d0 *a1)
             sub_14546c910(a1, v5); return;
         }
         v6 = v4 == NULL;
-        if ((((uint8_t)sub_144edb730(sub_144fa1860(v2, 4), 115) ^ 1) | v6) == 0 && (uint8_t)(v4->f0xfa_8 - 5) > 1) {
-            if ((uint8_t)sub_14525ef70(v4->f0x9c_32, 115)   != 0) {
+        if ((((uint8_t)sub_144edb730(((uint64_t (*)(FD_ANYARGS))sub_144fa1860)(v2, 4), 115) ^ 1) | v6) == 0 && (uint8_t)(v4->f0xfa_8 - 5) > 1) {
+            if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_14525ef70)(v4->f0x9c_32, 115)   != 0) {
                 v5 = 1;
                 sub_14546c910(a1, v5); return;
             }

@@ -20,6 +20,6 @@ void sub_145cb1980(void)
     if (v2 != NULL) {
         ((struct class_1465f6fc0 *)(v2))->ctor();
     }
-    sub_14196b920(v1, 0, v2, 15);
+    sub_14196b920(((struct s_14007ee40_0 *)(v1)), 0, ((struct class_1465fa390 *)(v2)), 15);
     sub_1452715f0(v1->f0x7d4_32, 0, 108, 1); return;
 }

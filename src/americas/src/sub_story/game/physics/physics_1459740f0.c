@@ -43,7 +43,7 @@ uint64_t sub_145974190(struct s_141c86e50_0 *a1, void *a2)
     v1 = *(v256_u *)a2;
     *(v256_u *)((void *)a1 + 16) = *(v256_u *)(a2 + 16);
     *(v256_u *)a1 = v1;
-    return sub_141c86e50(a1);
+    return ((uint64_t (*)(FD_ANYARGS))sub_141c86e50)(a1);
 }
 
 uint64_t sub_1459741b0(struct s_1459741b0_0 *a1)
@@ -55,7 +55,7 @@ uint64_t sub_1459741b0(struct s_1459741b0_0 *a1)
     a1->f0x538_32 = 0;
     a1->f0x5b8_32 = 0;
     a1->f0x560_32 = 0xbf800000;
-    return sub_140671070(a1);
+    return ((uint64_t (*)(FD_ANYARGS))sub_140671070)(a1);
 }
 
 void sub_145974210(struct s_145974210_0 *a1, uint32_t a2)

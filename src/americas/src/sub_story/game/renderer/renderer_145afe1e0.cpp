@@ -19,5 +19,5 @@ void sub_145afe1e0(struct class_146655fc0 *a1)
         ((struct class_146656b30 *)(v1))->ctor(0);
         v2 = 0;
     }
-    sub_1418eb520(a1, v1, v2); return;
+    sub_1418eb520(a1, ((struct class_1463ca1c0 *)(v1)), v2); return;
 }

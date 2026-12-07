@@ -74,7 +74,7 @@ void sub_145bc3ac0(struct s_145bc3ac0_0 *a1, void *a2, struct s_145bc3ac0_2 *a3,
                 v3 = v1;
                 goto L_b2;
             }
-            v4 = (struct s_145bc3ac0_2 *)sub_144fe4780(a3, 28);
+            v4 = (struct s_145bc3ac0_2 *)((void * (*)(FD_ANYARGS))sub_144fe4780)(a3, 28);
             if (v4 == NULL) {
                 v3 = v1;
                 a4 = __clobbered_r9;

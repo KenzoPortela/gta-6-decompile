@@ -16,21 +16,21 @@ void sub_145bd46f0(uint64_t a1, struct class_146640420 *a2)
 struct class_146640420 *class_146640420::ctor()
 {
     ((struct class_146640048 *)((struct class_146640048 *)this))->ctor();
-    this->vt = (void *)&g_146640420;
+    this->vt = ((struct class_146640420_vtbl *)((void *)&g_146640420));
     this->f0x30_64 = 0x3e19999a;
     this->f0x38_32 = 0x41600000;
     this->f0x3c_8 = 0;
     this->f0x40_64 = 0x3f8000003e570a3d;
     this->f0x48_64 = 0x3e83f4ccccd;
     this->f0x50_32 = 2000;
-    *(uint64_u *)((void *)this + 84) = 0x3f80000040400000;
-    *(uint64_u *)((void *)this + 92) = 0x41f0000042340000;
+    *(uint64_u *)(((char *)((void *)this)) + 84) = 0x3f80000040400000;
+    *(uint64_u *)(((char *)((void *)this)) + 92) = 0x41f0000042340000;
     this->f0x64_32 = 2000;
     this->f0x68_8 = 0;
     this->f0x6c_64 = 0x4270000000000000;
     this->f0x74_64 = 0x3f32b8c700000000;
-    *(uint64_u *)((void *)this + 128) = 0x40490fd800000000;
-    *(uint64_u *)((void *)this + 136) = 0;
+    *(uint64_u *)(((char *)((void *)this)) + 128) = 0x40490fd800000000;
+    *(uint64_u *)(((char *)((void *)this)) + 136) = 0;
     this->f0x90_16 = 0;
     this->f0x92_8 = 0;
     this->f0x94_64 = 0x3f80000047c34f80;

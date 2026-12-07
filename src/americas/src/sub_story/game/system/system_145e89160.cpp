@@ -19,12 +19,12 @@ uint64_t class_1466ae8a0::vf138()
     if (v1 == NULL) {
         return (uint64_t)v1;
     }
-    v2 = *(uint32_u *)((void *)v1 + 20);
+    v2 = *(uint32_u *)(((char *)((void *)v1)) + 20);
     if ((v2 >> 19) & 1) {
-        *(uint32_u *)((void *)v1 + 20) = v2 & 0xfff7ffff;
-        if ((*(uint64_u *)((void *)v1 + 48) | *(uint64_u *)((void *)v1 + 32)) != 0) {
-            ((fn_t)*(uint64_u *)((void *)v1 + 56))((void *)v1 + 32, 51);
+        *(uint32_u *)(((char *)((void *)v1)) + 20) = v2 & 0xfff7ffff;
+        if ((*(uint64_u *)(((char *)((void *)v1)) + 48) | *(uint64_u *)(((char *)((void *)v1)) + 32)) != 0) {
+            ((fn_t)*(uint64_u *)(((char *)((void *)v1)) + 56))(((char *)((void *)v1)) + 32, 51);
         }
     }
-    return sub_14114d590(v1, 1);
+    return sub_14114d590(((struct s_14114d590_0 *)(v1)), 1);
 }

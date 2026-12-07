@@ -14,6 +14,6 @@ void sub_145d5d3d0(void)
     v1 = (struct s_145d5d3d0_32 *)sub_141adcc20("weathering", 0);
     *(ptr_u *)&g_1492acb68 = v1;
     *(uint8_t *)&g_1492acb70 = (uint8_t)sub_144f28cd0(v1->f0xc80_64, v1->f0xcf8_16, 0xe71b0d34);
-    *(uint16_u *)&g_1492acb72 = (uint16_t)sub_1408e8930(0x6ca65d30, 3, 52);
+    *(uint16_u *)&g_1492acb72 = (uint16_t)((int32_t (*)(FD_ANYARGS))sub_1408e8930)(0x6ca65d30, 3, 52);
     return;
 }

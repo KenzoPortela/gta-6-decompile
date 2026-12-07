@@ -29,7 +29,7 @@ struct class_1465bb280 *class_1465bb280::ctor(struct class_146648020 *a2)
 {
     struct class_1465bb280 *self = this;
     ((struct class_1465bfe60 *)((struct class_1465bfe60 *)self))->ctor(a2);
-    self->vt = (void *)&g_1465bb280;
+    self->vt = ((struct class_1465bb280_vtbl *)((void *)&g_1465bb280));
     ((struct class_1466413b0 *)((struct class_1466413b0 *)((uint64_t)self + 96)))->ctor();
     ((struct class_1466413b0 *)((struct class_1466413b0 *)((uint64_t)self + 144)))->ctor();
     ((struct class_1466413b0 *)((struct class_1466413b0 *)((uint64_t)self + 192)))->ctor();
@@ -55,7 +55,7 @@ struct class_1465bb280 *class_1465bb280::ctor(struct class_146648020 *a2)
     ((struct class_146641680 *)((struct class_146641680 *)((uint64_t)self + 848)))->ctor();
     ((struct class_146641680 *)((struct class_146641680 *)((uint64_t)self + 992)))->ctor();
     self->f0x480_32 = 0;
-    *(uint128_t *)((void *)self + 1136) = 0;
+    *(uint128_t *)(((char *)((void *)self)) + 1136) = 0;
     self->f0x484_64 = 0x3f800000;
     self->f0x48c_32 = 0;
     self->f0x490_8 = self->f0x490_8 & 0xc0;

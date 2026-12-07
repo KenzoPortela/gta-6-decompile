@@ -8,7 +8,7 @@
 void class_1461de510::vf9()
 {
     sub_145ab03a0(this->f0x16c_32);
-    sub_14179e740(this); return;
+    sub_14179e740(((struct class_146682670 *)(this))); return;
 }
 
 void sub_145ab03a0(uint32_t a1)
@@ -25,9 +25,9 @@ void sub_145ab03a0(uint32_t a1)
     v3 = ((uint64_t)v1 << 2) + ((uint64_t)v1 << 3);
     v4 = 0;
     do {
-        v5 = v2 + v4;
-        if (*(uint32_u *)(v5 + 4) == a1) {
-            *(uint8_t *)(v5 + 9) = 1;
+        v5 = ((char *)(v2)) + v4;
+        if (*(uint32_u *)(((char *)(v5)) + 4) == a1) {
+            *(uint8_t *)(((char *)(v5)) + 9) = 1;
         }
         v4 = v4 + 12;
     } while (v3 != v4);

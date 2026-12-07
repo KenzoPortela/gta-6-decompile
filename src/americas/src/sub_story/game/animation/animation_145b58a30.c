@@ -28,7 +28,7 @@ uint64_t sub_145b58a30(uint8_t a1, uint32_t a2, uint8_t a3, uint32_t a4, uint8_t
     *(uint32_u *)local_1c = a4;
     *(uint32_u *)&local_1c[4] = v1;
     *(uint32_u *)&local_1c[8] = 1;
-    v6 = sub_141d72d90(local_38, local_1c, a3);
+    v6 = ((int32_t (*)(FD_ANYARGS))sub_141d72d90)(local_38, local_1c, a3);
     v7 = *(uint8_t *)&local_38[16];
     v8 = (void *)((v6 & 0xffffffffffffff00) | v7);
     if (v7 == 1) {

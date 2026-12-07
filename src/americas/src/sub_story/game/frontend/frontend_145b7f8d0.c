@@ -21,7 +21,7 @@ uint64_t sub_145b7f8d0(struct s_145b7f8d0_0 *a1)
             v1 = (struct s_145b7f8d0_32 *)a1->f0x0_64;
         }
     }
-    v6 = sub_141d920d0(v1->f0x8_32, v1->f0x10_32 != 0, v1->f0x18_32, v1->f0x20_64, v1->f0x28_32, v3);
+    v6 = ((uint64_t (*)(FD_ANYARGS))sub_141d920d0)(v1->f0x8_32, v1->f0x10_32 != 0, v1->f0x18_32, v1->f0x20_64, v1->f0x28_32, v3);
     *(uint64_u *)a1->f0x8_64 = v6;
     return v6;
 }

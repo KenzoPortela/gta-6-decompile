@@ -9,8 +9,8 @@ struct s_141c89b50_16 *class_14619e180::vf13()
 {
     uint32_t local_c;
 
-    local_c = *(uint32_u *)(sub_145978ee0(this->f0x10_64) + 308);
-    return (struct s_141c89b50_16 *)sub_141c89b50((void *)this + 64, &local_c);
+    local_c = *(uint32_u *)(sub_145978ee0(((void *)(this->f0x10_64))) + 308);
+    return (struct s_141c89b50_16 *)sub_141c89b50(((struct s_1400fb5b0_0 *)(((char *)((void *)this)) + 64)), &local_c);
 }
 
 uint64_t sub_145978ee0(void *a1)

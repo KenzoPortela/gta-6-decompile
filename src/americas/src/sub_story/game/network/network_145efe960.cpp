@@ -19,9 +19,9 @@ void *class_14655a830::vf2(void *a2, struct s_140014c20_0 *a3)
     v4 = (void *)this->f0x80_64;
     v5 = v2;
     for (;;) {
-        v6 = v4 + (uint64_t)v5 * 12;
+        v6 = ((char *)(v4)) + (uint64_t)v5 * 12;
         if (*(uint32_u *)v6 == v1) break;
-        v7 = *(uint32_u *)(v6 + 8);
+        v7 = *(uint32_u *)(((char *)(v6)) + 8);
         if (v7 == -1) {
             v3 = 0x3fffff;
             *(uint32_u *)a2 = v3;
@@ -29,7 +29,7 @@ void *class_14655a830::vf2(void *a2, struct s_140014c20_0 *a3)
         }
         v5 = v7;
     }
-    v8 = *(uint32_u *)(v6 + 4);
+    v8 = *(uint32_u *)(((char *)(v6)) + 4);
     if (v8 == -1) {
         v3 = 0x3fffff;
     } else {

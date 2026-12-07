@@ -16,8 +16,8 @@ struct s_145bf9290_16 *class_1466e14f0::vf11(struct s_1412eab00_33 *a2, uint8_t 
     uint8_t local_88[96];
 
     if (a3 == 0) {
-        v1 = sub_145895290(a2);
-        return this->vt->vf10(this, a2->f0x10_64, v1);
+        v1 = sub_145895290(((struct s_1403454d0_1 *)(a2)));
+        return ((struct s_145bf9290_16 *)(this->vt->vf10(this, a2->f0x10_64, v1)));
     }
     *(uint64_u *)local_88 = 0;
     *(uint32_u *)&local_88[8] = 0;
@@ -28,8 +28,8 @@ struct s_145bf9290_16 *class_1466e14f0::vf11(struct s_1412eab00_33 *a2, uint8_t 
     *(uint128_t *)&local_88[64] = 0;
     *(uint32_u *)&local_88[80] = 0x7f7fffff;
     *(uint64_u *)&local_88[88] = 0;
-    v2 = sub_141d2c0b0(this, local_88, a2);
-    v3 = *(ptr_u *)&local_88[88];
+    v2 = sub_141d2c0b0(this, ((struct s_141d2c210_0 *)(local_88)), a2);
+    v3 = ((struct s_145bf9290_16 *)(*(ptr_u *)&local_88[88]));
     if (v3 != NULL) {
         v4 = (struct s_145bf9290_32 *)v3->f0x18_64;
         v5 = atomic_add32((uint64_t)&v3->f0x10_32, 0xffffffff);
@@ -46,6 +46,6 @@ struct s_145bf9290_16 *class_1466e14f0::vf11(struct s_1412eab00_33 *a2, uint8_t 
     if ((uint8_t)v2 != 0) {
         return v3;
     }
-    v1 = sub_145895290(a2);
-    return this->vt->vf10(this, a2->f0x10_64, v1);
+    v1 = sub_145895290(((struct s_1403454d0_1 *)(a2)));
+    return ((struct s_145bf9290_16 *)(this->vt->vf10(this, a2->f0x10_64, v1)));
 }

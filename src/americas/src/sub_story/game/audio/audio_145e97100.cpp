@@ -6,5 +6,5 @@
 
 uint64_t class_1466ffd70::sub_145e97100()
 {
-    return sub_141162450((void *)this + 208, 4000);
+    return ((uint64_t)(sub_141162450(((char *)((void *)this)) + 208, 4000)));
 }

@@ -16,7 +16,7 @@ uint64_t class_14654d6e0::vf10()
     if (v1 == 1) {
         v2 = sub_143dab430(this);
         if ((uint8_t)v2 == 0) {
-            return sub_141921790(this, 0, 0xffffffff);
+            return sub_141921790(((struct class_14654bc50 *)(this)), 0, 0xffffffff);
         }
         v3 = this->f0x2950_8;
     } else {
@@ -24,7 +24,7 @@ uint64_t class_14654d6e0::vf10()
     }
     if (v3 == 0) {
         if ((uint8_t)sub_141d93920(this) == 0) {
-            return sub_141921790(this, 0, 0xffffffff);
+            return sub_141921790(((struct class_14654bc50 *)(this)), 0, 0xffffffff);
         }
     }
     return sub_141d938e0(this);

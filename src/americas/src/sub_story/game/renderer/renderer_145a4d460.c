@@ -17,7 +17,7 @@ void sub_145a4d460(uint32_t a1)
         *(uint8_t *)&g_1478b2ccd = 0;
         v1 = sub_145a4d4e0();
         sub_141af2a80(&g_1478b2ce8, 4, (uint32_t)v1);
-        *(uint32_u *)&g_1478b2d18 = (uint32_t)sub_1459eb1a0(4, 4);
+        *(uint32_u *)&g_1478b2d18 = (uint32_t)((int32_t (*)(FD_ANYARGS))sub_1459eb1a0)(4, 4);
     } else {
         *(uint8_t *)&g_1478b2ccc = 0;
         *(uint64_u *)&g_1478b2cd8 = 0;

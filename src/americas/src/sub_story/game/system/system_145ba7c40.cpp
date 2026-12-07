@@ -14,11 +14,11 @@ void class_1465d29f0::vf3(uint64_t a2, void *a3)
 
     v1 = (struct class_1463ca700 *)sub_14130ca10();
     if (v1 == NULL) {
-        v2 = a3 + 72;
+        v2 = ((char *)(a3)) + 72;
         v1 = NULL;
     } else {
         ((struct class_1463ca700 *)(v1))->ctor();
-        v2 = a3 + 72;
+        v2 = ((char *)(a3)) + 72;
     }
-    sub_1408e2990(v2, v1); return;
+    sub_1408e2990(v2, ((struct s_1400016d0_33 *)(v1))); return;
 }

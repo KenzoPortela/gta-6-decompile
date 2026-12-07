@@ -42,5 +42,5 @@ uint64_t sub_145bfe070(void)
     *(ptr_u *)&g_149e44e60 = (void *)&g_149e44e48;
     *(ptr_u *)&g_149e44e80 = (void *)&g_149e44e68;
     *(ptr_u *)&g_149e44ec0 = (void *)&g_149e44e88;
-    return sub_145bfe1f0();
+    return ((uint64_t (*)(FD_ANYARGS))sub_145bfe1f0)();
 }

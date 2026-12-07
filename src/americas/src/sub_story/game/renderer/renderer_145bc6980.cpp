@@ -27,7 +27,7 @@ struct class_1465bb720 *class_1465bb720::ctor(struct class_146646ee0 *a2)
     uint32_t v1;
 
     ((struct class_1465be810 *)((struct class_1465be810 *)self))->ctor(a2);
-    self->vt = (void *)&g_1465bb720;
+    self->vt = ((struct class_1465bb720_vtbl *)((void *)&g_1465bb720));
     ((struct class_1466413e0 *)((struct class_1466413e0 *)((uint64_t)self + 96)))->ctor();
     ((struct class_1466413e0 *)((struct class_1466413e0 *)((uint64_t)self + 144)))->ctor();
     ((struct class_1466412a0 *)((struct class_1466412a0 *)&self->f0xc0_64))->ctor();

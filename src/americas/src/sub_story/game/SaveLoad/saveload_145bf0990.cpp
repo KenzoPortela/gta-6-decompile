@@ -36,7 +36,7 @@ void class_14639aa60::vf5(uint32_t a2)
     v3 = (void *)this->f0x120_64;
     v4 = 0;
     for (;;) {
-        v5 = *(ptr_u *)(v3 + (v4 << 3));
+        v5 = ((struct s_145bf0990_32 *)(*(ptr_u *)(((char *)(v3)) + (v4 << 3))));
         if (v5 != NULL) break;
         v4 = v4 + 1;
         if ((uint64_t)v2 == v4) {
@@ -52,7 +52,7 @@ void class_14639aa60::vf5(uint32_t a2)
             if (v6 < v2) {
                 v7 = (int64_t)v6 + 1;
                 for (;;) {
-                    v5 = *(ptr_u *)(v3 + (v7 << 3) - 8);
+                    v5 = ((struct s_145bf0990_32 *)(*(ptr_u *)(((char *)(v3)) + (v7 << 3) - 8)));
                     if (v5 != NULL) break;
                     if (v7 < v2) {
                         v7 = v7 + 1;
@@ -79,7 +79,7 @@ void class_14639aa60::class_14639a9e0__vf5_off1(uint64_t a2)
     if (v1 != 0) {
         v2 = 0;
         for (;;) {
-            v3 = (void *)sub_14080bb30(this->f0x4c_32, this->f0x50_64, v2);
+            v3 = (void *)sub_14080bb30(this->f0x4c_32, ((void *)(this->f0x50_64)), v2);
             if (v3 != NULL) {
                 VCALL(v3, 4)(v3, (uint32_t)a2);
             }
@@ -96,9 +96,9 @@ void class_14639aa60::class_14639a9e0__vf5_off1(uint64_t a2)
     v6 = v5;
     v7 = 0;
     for (;;) {
-        v8 = (struct s_145bf0a70_32 *)sub_144fdebb0(v6, this->f0x40_64, v7);
+        v8 = (struct s_145bf0a70_32 *)sub_144fdebb0(v6, ((void *)(this->f0x40_64)), v7);
         if (v8 != NULL && (v8->f0x11_8 & 1) == 0) {
-            sub_142f0e950(v8, (uint8_t)a2);
+            sub_142f0e950(((struct s_142f0e7c0_1 *)(v8)), (uint8_t)a2);
             v6 = this->f0x3c_32;
         }
         v9 = v7 + 1;

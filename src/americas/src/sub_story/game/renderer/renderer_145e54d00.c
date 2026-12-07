@@ -50,7 +50,7 @@ void sub_145e54d00(struct class_146627820 *a1, struct s_145e54d00_1 *a2, struct 
         v14 = v11;
     } else {
         v15 = v11 >> 1;
-        sub_1456f8730((void *)a1 + 0x3160, (v11 > 1 ? v15 : 1) + v11, (uint8_t)v15);
+        ((void (*)(FD_ANYARGS))sub_1456f8730)((void *)a1 + 0x3160, (v11 > 1 ? v15 : 1) + v11, (uint8_t)v15);
         v14 = a1->f0x3164_32;
     }
     v16 = (void *)a1->f0x3168_64;
@@ -64,5 +64,5 @@ void sub_145e54d00(struct class_146627820 *a1, struct s_145e54d00_1 *a2, struct 
     *(uint8_t *)(v17 + 8) = v5;
     *(uint8_t *)(v17 + 9) = v8;
     *(uint8_t *)(v17 + 10) = v9;
-    sub_144d9dab0(v3, __noarg, __noarg, v1); return;
+    ((void * (*)(FD_ANYARGS))sub_144d9dab0)(v3, __noarg, __noarg, v1); return;
 }

@@ -6,6 +6,6 @@
 void sub_145f3d010(uint64_t a1, struct s_145f3d010_1 *a2)
 {
     sub_1455f1770(a2->f0x90_64, a2->f0x98_64, a2->f0x20_64);
-    sub_1455f0050(a2->f0x90_64, a2->f0x28_64, a2->f0xa8_64);
+    ((void (*)(FD_ANYARGS))sub_1455f0050)(a2->f0x90_64, a2->f0x28_64, a2->f0xa8_64);
     _CxxThrowException(0, 0);
 }

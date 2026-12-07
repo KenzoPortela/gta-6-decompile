@@ -20,7 +20,7 @@ int32_t class_14632eda0::vf6(void *a2)
         if (v2 == 0) {
             return 2;
         }
-        v3 = (struct s_145ceb5b0_32 *)sub_1451ccaf0(v2);
+        v3 = (struct s_145ceb5b0_32 *)sub_1451ccaf0(((void *)(v2)));
     } else {
         v3 = (struct s_145ceb5b0_32 *)sub_140c18350(v1);
     }

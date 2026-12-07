@@ -29,7 +29,7 @@ uint64_t sub_145a59970(void)
     atexit(sub_1421b5dd0);
     sub_144e523e0(&g_1498f8270, 1);
     *(uint128_u *)&g_1471275a0 = 0;
-    atexit(sub_1421b5de0, 1);
+    ((int32_t (*)(FD_ANYARGS))atexit)(sub_1421b5de0, 1);
     *(uint32_u *)&g_1471275b0 = 0xfffffff;
     atexit(sub_1421b5e20);
     *(uint64_u *)&g_1471275e0 = 0;

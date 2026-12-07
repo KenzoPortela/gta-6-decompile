@@ -12,10 +12,10 @@ uint64_t class_1461b0070::vf8()
     uint8_t local_f0[16];
     uint8_t local_e0[196];
 
-    VCALL(&self->f0xf0_64, 3)((void *)self + 240, local_f0);
+    VCALL(&self->f0xf0_64, 3)(((char *)((void *)self)) + 240, local_f0);
     if ((void *)local_f0 != &self->f0x18_64) {
         v1 = *(uint32_u *)&local_e0[192];
-        v2 = (void *)self + 40;
+        v2 = ((char *)((void *)self)) + 40;
         self->f0xe8_32 = v1;
         if (v1 != 0) {
             memcpy(v2, local_e0, (int64_t)v1 << 2);
@@ -28,9 +28,9 @@ uint64_t class_1461b0070::vf8()
     }
     self->f0x10_32 = self->f0xf8_32;
     self->f0xf8_32 = 1;
-    v4 = (VCALL(&self->f0xf0_64, 4)((void *)self + 240)   & 0xffffffffffffff00) | 1;
+    v4 = (VCALL(&self->f0xf0_64, 4)(((char *)((void *)self)) + 240)   & 0xffffffffffffff00) | 1;
     if (self->f0x10_32 != 1) {
-        v4 = VCALL(&self->f0x8_64, 2)((void *)self + 8);
+        v4 = VCALL(&self->f0x8_64, 2)(((char *)((void *)self)) + 8);
     }
     return v4;
 }

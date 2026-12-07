@@ -20,7 +20,7 @@ int8_t class_14626f1a0::vf55(struct s_140001440_32 *a2)
     struct s_144ef62d0_0 *v4;
     uint64_t v5, v6;
 
-    v1 = (struct s_145cc5dc0_32 *)sub_145245780(this);
+    v1 = (struct s_145cc5dc0_32 *)sub_145245780(((struct class_14626b050 *)(this)));
     if (v1 == NULL) {
         v2 = 19;
     } else if ((void *)v1 == a2) {
@@ -46,7 +46,7 @@ int8_t class_14626f1a0::vf55(struct s_140001440_32 *a2)
                     return (this->f0xb3_8 >> 1) & 1;
                 }
             }
-            v6 = sub_144fc0fb0(v1->f0x30_8, v3);
+            v6 = ((uint64_t)(sub_144fc0fb0(v1->f0x30_8, v3)));
             v2 = 60;
             if (v6 == (uint64_t)a2) {
                 v2 = (this->f0xb3_8 >> 1) & 1;

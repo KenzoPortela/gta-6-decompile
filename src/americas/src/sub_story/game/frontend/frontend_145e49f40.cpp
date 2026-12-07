@@ -30,9 +30,9 @@ int32_t class_146617070::vf4(struct s_14004dc20_0 *a2)
             v4 = (v3 & 0xffffffffffffff00) | ((uint8_t)v3 | (uint8_t)(uint64_t)v2);
             return (v4 & 0xffffffffffffff00) | ((uint8_t)v4 & 1);
         }
-        v2 = (struct s_145e49f40_33 *)sub_1452e3580(v2->f0x650_64);
+        v2 = (struct s_145e49f40_33 *)sub_1452e3580(((struct class_146628a10 *)(v2->f0x650_64)));
         if (v2 != NULL) {
-            v2 = (struct s_145e49f40_33 *)sub_14197a4a0(v2, v1);
+            v2 = (struct s_145e49f40_33 *)sub_14197a4a0(((struct class_1463ca1c0 *)(v2)), v1);
             v3 = 0;
             v4 = (v3 & 0xffffffffffffff00) | ((uint8_t)v3 | (uint8_t)(uint64_t)v2);
             return (v4 & 0xffffffffffffff00) | ((uint8_t)v4 & 1);

@@ -20,7 +20,7 @@ void sub_145eaa1b0(struct s_145eaa1b0_0 *a1, struct s_145eaa1b0_1 *a2)
     if (v1 != a1->f0x0_32) {
         v2 = v1;
     } else {
-        sub_140ea8200(a1, (v1 > 1 ? v1 >> 1 : 1) + v1,   &xmm0);
+        ((void (*)(FD_ANYARGS))sub_140ea8200)(a1, (v1 > 1 ? v1 >> 1 : 1) + v1,   &xmm0);
         v2 = a1->f0x4_32;
     }
     v3 = (void *)a1->f0x8_64;

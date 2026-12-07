@@ -11,7 +11,7 @@ int8_t sub_145e51900(uint32_t a1, void *a2)
     if (*(uint32_u *)&g_14ab76970 > a1) {
         v1 = *(ptr_u *)(g_14ab767f0 + ((uint64_t)a1 << 3));
         if (v1 != NULL) {
-            sub_141c3aae0(v1, a2 + 8, 240);
+            ((void (*)(FD_ANYARGS))sub_141c3aae0)(v1, a2 + 8, 240);
             return 1;
         }
     }

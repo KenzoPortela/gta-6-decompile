@@ -11,14 +11,14 @@ struct class_14647aaa0 *class_14647aaa0::ctor(uint64_t a2, struct s_1459797f0_2 
     uint32_t v3, v4;
 
     v1 = a5;
-    this->vt = (void *)&g_14647aaa0;
-    sub_145071840((void *)this + 16);
-    *(uint64_u *)((void *)this + 80) = 0x7f8000007f800000;
-    *(uint64_u *)((void *)this + 88) = 0x7f8000007f800000;
+    this->vt = ((struct class_14647aaa0_vtbl *)((void *)&g_14647aaa0));
+    sub_145071840(((struct s_1400ff690_0 *)(((char *)((void *)this)) + 16)));
+    *(uint64_u *)(((char *)((void *)this)) + 80) = 0x7f8000007f800000;
+    *(uint64_u *)(((char *)((void *)this)) + 88) = 0x7f8000007f800000;
     this->f0x60_64 = 0xa4ca1326;
     this->f0x68_32 = 0xffffffff;
-    *(v256_u *)((void *)this + 112) = v256(0, 0, 0, 0);
-    *(v256_u *)((void *)this + 144) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)this)) + 112) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)this)) + 144) = v256(0, 0, 0, 0);
     this->f0xb0_64 = (uint64_t)a3;
     this->f0xb8_64 = a2;
     this->f0xc0_f32 = a4;

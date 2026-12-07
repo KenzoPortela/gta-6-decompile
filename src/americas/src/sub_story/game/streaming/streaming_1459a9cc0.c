@@ -137,7 +137,7 @@ void sub_1459a9ef0(struct s_1459a9ef0_0 *a1, uint64_t a2, void *a3, uint32_t a4,
         return;
     }
     v1 = (struct s_1459a9ef0_32 *)a5;
-    v2 = (struct s_1459a9ef0_33 *)sub_144d9c160(416, 8);
+    v2 = (struct s_1459a9ef0_33 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(416, 8);
     if (v2 != NULL) {
         sub_141b7ae90(v2);
     }
@@ -182,7 +182,7 @@ void sub_1459a9ef0(struct s_1459a9ef0_0 *a1, uint64_t a2, void *a3, uint32_t a4,
     v8 = (struct s_141d1d260_0 *)local_40;
     if (v8 != NULL) {
         sub_141d1d260(v8);
-        sub_144d9c130(v8, 160);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v8, 160);
     }
     return;
 }

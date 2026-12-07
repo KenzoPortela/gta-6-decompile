@@ -5,5 +5,5 @@
 
 void *class_1461af050::vf1()
 {
-    return (void *)this + 24;
+    return ((char *)((void *)this)) + 24;
 }

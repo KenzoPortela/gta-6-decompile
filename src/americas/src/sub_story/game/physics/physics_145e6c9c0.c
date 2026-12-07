@@ -27,7 +27,7 @@ void sub_145e6c9c0(struct class_146663950 *a1)
         v3 = 51;
         sub_140ecd880(a1, v3); return;
     }
-    v4 = (struct s_145e6c9c0_34 *)sub_144dd7540(v2->f0x9c_32, 51);
+    v4 = (struct s_145e6c9c0_34 *)((uint64_t (*)(FD_ANYARGS))sub_144dd7540)(v2->f0x9c_32, 51);
     if (v4 == NULL) {
         v5 = 0;
     } else {

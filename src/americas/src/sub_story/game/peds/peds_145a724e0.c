@@ -23,7 +23,7 @@ uint64_t sub_145a724f0(struct s_145a724f0_0 *a1, struct s_145a724f0_1 *a2)
 
     v1 = (struct s_145a724f0_32 *)a2->f0x8_64;
     sub_1403c60d0(&local_3c, v1, 0x5ba1ade8);
-    v2 = sub_145a725c0(*(uint64_u *)(*(uint64_u *)&g_14abb6490 + 184), local_3c, 232,   &v3);
+    v2 = ((uint64_t (*)(FD_ANYARGS))sub_145a725c0)(*(uint64_u *)(*(uint64_u *)&g_14abb6490 + 184), local_3c, 232,   &v3);
     v4 = v1->f0x48_f32;
     v5 = v1->f0x4c_f32;
     v6 = f32_unordered(v4, v5);

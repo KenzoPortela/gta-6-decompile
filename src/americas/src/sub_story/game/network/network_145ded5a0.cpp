@@ -14,7 +14,7 @@ int8_t class_1465ab680::vf8()
     if (v1 == NULL) {
         v2 = 1;
     } else {
-        v3 = sub_144da31b0(v1 + ((int64_t)(int32_t)this->f0x30_32 << 3) + 692);
+        v3 = sub_144da31b0(((struct s_140837590_37 *)(((char *)(v1)) + ((int64_t)(int32_t)this->f0x30_32 << 3) + 692)));
         v2 = v3 == 0;
     }
     return v2;

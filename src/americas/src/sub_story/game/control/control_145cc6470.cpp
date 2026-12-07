@@ -38,7 +38,7 @@ int8_t class_146260250::vf163(struct class_146209ce0 *a2)
     if (v3 == NULL) {
         if (this->f0x138_8 == 1 && v2->f0x2b58_32 == 4) {
             sub_1404b1f10(a2, &local_48);
-            sub_1404b1f10(this, &local_58);
+            sub_1404b1f10(((struct class_146209ce0 *)(this)), &local_58);
             v4 = v_fsub32x4(local_58, local_48);
             v5 = v_shuffle32x4(v_fmul32x4(v4, v4), 0, 0, 1, 2, 7);
             v6 = *(float_u *)&g_1477b2cb8;
@@ -50,7 +50,7 @@ int8_t class_146260250::vf163(struct class_146209ce0 *a2)
         }
     } else {
         v9 = v2->f0x2b50_32;
-        local_38 = *(uint128_t *)((void *)v2 + 0x2ad0);
+        local_38 = *(uint128_t *)(((char *)((void *)v2)) + 0x2ad0);
         v10 = sub_144de7c70(v2->f0x2a78_32);
         v11 = VCALL(v3, 49)(v3, v2->f0x2b58_32, v10, &local_38, v9);
         if ((uint8_t)v11 != 0) {

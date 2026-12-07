@@ -63,7 +63,7 @@ int32_t sub_145b23380(uint64_t a1)
 
     v1 = sub_14581fef0(a1);
     if ((uint8_t)v1 == 0) {
-        sub_1402675a0(&g_146c31de8, 1, __noarg, 49, 0x4abe1f35, 8, "ros.attrs.refresh");
+        ((uint64_t (*)(FD_ANYARGS))sub_1402675a0)(&g_146c31de8, 1, __noarg, 49, 0x4abe1f35, 8, "ros.attrs.refresh");
         v1 = (uint32_t)v1;
     }
     return v1;

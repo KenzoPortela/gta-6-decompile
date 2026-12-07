@@ -14,11 +14,11 @@
 struct class_1463d9c70 *class_1463d9c70::ctor(struct s_140f31930_1 *a2)
 {
     ((struct class_1465adee0 *)((struct class_1465adee0 *)this))->ctor(a2);
-    this->vt = (void *)&g_1463d9c70;
+    this->vt = ((struct class_1463d9c70_vtbl *)((void *)&g_1463d9c70));
     this->f0x270_64 = (uint64_t)a2;
     this->f0x2a8_64 = 0;
-    *(v256_u *)((void *)this + 632) = v256(0, 0, 0, 0);
-    *(v256_u *)((void *)this + 644) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)this)) + 632) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)this)) + 644) = v256(0, 0, 0, 0);
     this->f0x2b0_32 = 0xffffffff;
     this->f0x2c4_32 = 0;
     this->f0x2c8_16 = 0;
@@ -32,7 +32,7 @@ void sub_145bd4c20(struct class_1463d9c70 *a1)
 {
     uint64_t v1;
 
-    sub_141b9a150(a1);
+    sub_141b9a150(((struct class_1465adee0 *)(a1)));
     sub_145bd4c90(a1);
     v1 = a1->f0x298_64;
     if (v1 != 0) {
@@ -76,19 +76,19 @@ void sub_145bd4c90(struct class_1463d9c70 *a1)
     if (v4 != 0) {
         v6 = (uint64_t)v4 << 3;
         do {
-            v7 = *(ptr_u *)v5;
+            v7 = ((struct s_1400016d0_33 *)(*(ptr_u *)v5));
             if (v7 != NULL) {
                 sub_1450cb0e0(v7, v5);
             }
             *(uint64_u *)v5 = 0;
-            v5 = v5 + 8;
+            v5 = ((char *)(v5)) + 8;
             v6 = v6 - 8;
         } while (v6 != 0);
         v5 = (void *)a1->f0x280_64;
     }
     a1->f0x27c_32 = 0;
     if (v5 != NULL) {
-        sub_144d9c130(v5);
+        sub_144d9c130(((uint64_t)(v5)));
     }
     a1->f0x280_64 = 0;
     a1->f0x278_32 = 0;
@@ -97,19 +97,19 @@ void sub_145bd4c90(struct class_1463d9c70 *a1)
     if (v9 != 0) {
         v10 = (uint64_t)v9 << 3;
         do {
-            v11 = *(ptr_u *)v8;
+            v11 = ((struct s_1400016d0_33 *)(*(ptr_u *)v8));
             if (v11 != NULL) {
                 sub_1450cb0e0(v11, v8);
             }
             *(uint64_u *)v8 = 0;
-            v8 = v8 + 8;
+            v8 = ((char *)(v8)) + 8;
             v10 = v10 - 8;
         } while (v10 != 0);
         v8 = (void *)a1->f0x290_64;
     }
     a1->f0x28c_32 = 0;
     if (v8 != NULL) {
-        sub_144d9c130(v8);
+        sub_144d9c130(((uint64_t)(v8)));
     }
     a1->f0x290_64 = 0;
     a1->f0x288_32 = 0;

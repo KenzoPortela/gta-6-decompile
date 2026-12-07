@@ -8,7 +8,7 @@
 void class_146317ad0::vf26()
 {
     this->f0x1fc_8 = 1;
-    sub_14100c770(this, 0);
+    sub_14100c770(((struct s_14050c330_0 *)(this)), 0);
     this->f0x1fc_8 = 0;
     ((struct class_146310470 *)((struct class_146310470 *)this))->vf26(); return;
 }

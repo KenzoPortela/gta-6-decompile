@@ -23,25 +23,25 @@ void class_14670ca10::vf40(struct s_14023cbc0_0 *a2, uint32_t a3)
     if (0.0f > a2->f0x468_f32) {
         return;
     }
-    v1 = (void *)this + 80;
-    v2 = (struct s_141bebfc0_1 *)sub_145228e00(v1);
+    v1 = ((char *)((void *)this)) + 80;
+    v2 = (struct s_141bebfc0_1 *)sub_145228e00(((struct s_1403805c0_0 *)(v1)));
     if (v2 == NULL) {
         return;
     }
     v3 = *(uint32_u *)(this->f0x8_64 + 176);
     if (v3 != 0) {
         if (v3 == 1) {
-            sub_141d2afa0(this, a2, v2, 0); return;
+            sub_141d2afa0(((struct class_1463cd890 *)(this)), a2, v2, 0); return;
         }
     } else {
-        sub_145227d00(v1, &local_28);
+        sub_145227d00(((struct s_1403805c0_0 *)(v1)), &local_28);
         v4 = (struct s_145e97230_33 *)local_28;
         if (v4 != NULL) {
             if (((uint32_t (*)(FD_ANYARGS))VCALL(v4, 6))(v4)   == 4) {
                 v4->f0x420_8 = v4->f0x420_8 & 0xdf;
             }
         }
-        sub_141bebfc0(this, v2);
+        sub_141bebfc0(((struct class_1463cd890 *)(this)), v2);
     }
     return;
 }

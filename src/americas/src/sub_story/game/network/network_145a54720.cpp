@@ -18,7 +18,7 @@ struct class_14653ad30 *class_14653ad30::vf4()
 
     v1 = (struct class_14653ad30 *)sub_14130ca10();
     if (v1 != NULL) {
-        ((struct class_14653ad30 *)(v1))->ctor((void *)this + 304, (void *)this + 368);
+        ((struct class_14653ad30 *)(v1))->ctor(((struct s_14048a690_39 *)(((char *)((void *)this)) + 304)), ((struct s_141620590_1 *)(((char *)((void *)this)) + 368)));
     }
     return v1;
 }
@@ -29,15 +29,15 @@ struct class_14653ad30 *class_14653ad30::ctor(struct s_14048a690_39 *a2, struct 
     uint64_t v2, v3;
 
     ((struct class_1463fa7c0 *)((struct class_1463fa7c0 *)this))->ctor();
-    v1 = (void *)this + 304;
-    this->vt = (void *)&g_14653ad30;
-    *(uint128_t *)((void *)this + 256) = 0;
+    v1 = ((char *)((void *)this)) + 304;
+    this->vt = ((struct class_14653ad30_vtbl *)((void *)&g_14653ad30));
+    *(uint128_t *)(((char *)((void *)this)) + 256) = 0;
     this->f0x110_8 = 0;
-    *(uint128_t *)((void *)this + 288) = 0;
-    sub_145071840(v1);
+    *(uint128_t *)(((char *)((void *)this)) + 288) = 0;
+    sub_145071840(((struct s_1400ff690_0 *)(v1)));
     *(uint128_t *)v1 = *(uint128_t *)a2;
     this->f0x13d_64 = a2->f0xd_64;
-    sub_1453c60b0((void *)this + 328, (void *)a2 + 24);
+    sub_1453c60b0(((struct s_1400028d0_0 *)(((char *)((void *)this)) + 328)), ((struct s_1400028d0_0 *)(((char *)((void *)a2)) + 24)));
     this->f0x160_64 = a2->f0x30_64;
     this->f0x170_64 = a3->f0x0_64;
     this->f0x178_32 = a3->f0x8_32;
@@ -45,10 +45,10 @@ struct class_14653ad30 *class_14653ad30::ctor(struct s_14048a690_39 *a2, struct 
     this->f0x184_32 = a3->f0x14_32;
     this->f0x188_64 = a3->f0x18_64;
     this->f0x190_32 = a3->f0x20_32;
-    *(v256_u *)((void *)this + 404) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)this)) + 404) = v256(0, 0, 0, 0);
     this->f0x1b4_64 = 0;
     this->f0x1bc_64 = *(uint64_u *)&g_1492dc65c;
-    *(uint128_u *)((void *)this + 452) = 0;
+    *(uint128_u *)(((char *)((void *)this)) + 452) = 0;
     this->f0x1d4_32 = 0;
     this->f0xd0_32 = (this->f0xd0_32 & 0xfffff800) | 0x19e;
     if ((*(uint8_t *)&g_14a955043 & 0x40) == 0) {
@@ -57,6 +57,6 @@ struct class_14653ad30 *class_14653ad30::ctor(struct s_14048a690_39 *a2, struct 
     if ((*(uint8_t *)&g_14a9550c3 & 0x40) == 0) {
         v3 = atomic_or64((uint64_t)&g_14a9550c0, 0x40000000);
     }
-    sub_141854670(this);
+    sub_141854670(((struct class_1463fa7c0 *)(this)));
     return this;
 }

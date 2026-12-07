@@ -6,7 +6,7 @@
 
 struct class_1463fe730 *class_1463fe730::ctor_2()
 {
-    this->vt = (void *)&g_1463fe730;
-    *(v256_u *)((void *)this + 16) = v256(0, 0, 0, 0);
+    this->vt = ((struct class_1463fe730_vtbl *)((void *)&g_1463fe730));
+    *(v256_u *)(((char *)((void *)this)) + 16) = v256(0, 0, 0, 0);
     return this;
 }

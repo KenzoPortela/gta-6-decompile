@@ -10,11 +10,11 @@
 struct class_1461fdf30 *class_1461fdf30::ctor()
 {
     ((struct class_146187c20 *)((struct class_146187c20 *)this))->ctor();
-    this->vt = (void *)&g_1461fdf30;
-    *(uint128_u *)((void *)this + 32) = 0;
+    this->vt = ((struct class_1461fdf30_vtbl *)((void *)&g_1461fdf30));
+    *(uint128_u *)(((char *)((void *)this)) + 32) = 0;
     this->f0x30_16 = 0;
-    sub_145b559b0((void *)this + 56);
-    memset((void *)this + 112, 0, 520);
+    sub_145b559b0(((struct class_146628a10 *)(((char *)((void *)this)) + 56)));
+    memset(((char *)((void *)this)) + 112, 0, 520);
     return this;
 }
 

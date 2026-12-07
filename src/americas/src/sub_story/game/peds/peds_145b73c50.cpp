@@ -15,7 +15,7 @@ struct class_1462ec930 *sub_145b73c50(void)
 {
     struct class_1462ec930 *v1;
 
-    v1 = (struct class_1462ec930 *)sub_144d9c160(408, 8);
+    v1 = (struct class_1462ec930 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(408, 8);
     if (v1 != NULL) {
         ((struct class_1462ec930 *)(v1))->ctor();
     }
@@ -27,7 +27,7 @@ struct class_1462ec930 *class_1462ec930::ctor()
     uint32_t local_c;
 
     ((struct class_1462ece30 *)((struct class_1462ece30 *)this))->ctor();
-    this->vt = (void *)&g_1462ec930;
+    this->vt = ((struct class_1462ec930_vtbl *)((void *)&g_1462ec930));
     local_c = 0x944d352f;
     ((struct class_1462f3f80 *)((struct class_1462f3f80 *)((uint64_t)this + 80)))->ctor(&local_c);
     return this;
@@ -41,8 +41,8 @@ struct class_1462f3f80 *class_1462f3f80::ctor(void *a2)
     uint32_t v4, v5, v6;
     uint32_t local_1c;
 
-    v1 = (void *)this + 8;
-    this->vt = (void *)&g_1462f3f80;
+    v1 = ((char *)((void *)this)) + 8;
+    this->vt = ((struct class_1462f3f80_vtbl *)((void *)&g_1462f3f80));
     memset(v1, 0, 304);
     ((struct class_146315ad0 *)((struct class_146315ad0 *)v1))->ctor();
     v2 = (struct class_1461ab350 *)sub_144f97130(1232);
@@ -55,7 +55,7 @@ struct class_1462f3f80 *class_1462f3f80::ctor(void *a2)
         v3 = (struct class_146625660 *)sub_144f97130(24);
         if (v3 != NULL) {
             v3->f0x8_64 = 0x100000001;
-            v3->vt = (void *)&g_146625660;
+            v3->vt = ((struct class_146625660_vtbl *)((void *)&g_146625660));
             v3->f0x10_64 = (uint64_t)&v2->f0x8_64;
             this->f0x140_64 = (uint64_t)v3;
             v4 = atomic_add32((uint64_t)&v3->f0x8_32, 1);
@@ -63,7 +63,7 @@ struct class_1462f3f80 *class_1462f3f80::ctor(void *a2)
             if (v5 != 1) {
                 return this;
             }
-            VCALL(&v2->f0x8_64, 0)((void *)v2 + 8, 1);
+            VCALL(&v2->f0x8_64, 0)(((char *)((void *)v2)) + 8, 1);
             v3->f0x10_64 = 0;
             v6 = atomic_add32((uint64_t)&v3->f0xc_32, 0xffffffff);
             if (v6 != 1) {

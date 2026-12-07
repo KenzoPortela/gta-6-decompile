@@ -8,5 +8,5 @@
 void sub_145af46e0(void)
 {
     sub_141d40020(&g_14927f830, 0xe4df46d5);
-    sub_141ec8ec0(48, 213); return;
+    ((void (*)(FD_ANYARGS))sub_141ec8ec0)(48, 213); return;
 }

@@ -39,7 +39,7 @@ void sub_145e6b020(struct class_1466605f0 *a1, uint32_t a2)
     if (v4 == NULL) {
         return;
     }
-    sub_144dd13d0(v4->f0x8_64,   &v5);
+    ((struct s_144dd13d0_16 * (*)(FD_ANYARGS))sub_144dd13d0)(v4->f0x8_64,   &v5);
     v6 = sub_14464fae0(v5, 50.0f);
     v7 = *(uint128_t *)((void *)v2 + 80);
     v8 = (uint32_t)v6;

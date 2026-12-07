@@ -12,7 +12,7 @@ void class_1463ad9e0::vf1(struct s_140163360_0 *a2)
     uint8_t local_1c[4];
 
     local_20 = 0;
-    sub_1405e6610(a2, local_1c, (void *)this + 12, &local_20);
-    sub_140fdbf60(a2, (void *)this + 8, local_1c);
+    sub_1405e6610(a2, local_1c, ((char *)((void *)this)) + 12, &local_20);
+    sub_140fdbf60(a2, ((char *)((void *)this)) + 8, ((uint64_t)(local_1c)));
     return;
 }

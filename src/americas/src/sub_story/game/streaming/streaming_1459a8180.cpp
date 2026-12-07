@@ -5,8 +5,8 @@
 
 struct class_1463feeb0 *class_1463feeb0::ctor_2()
 {
-    this->vt = (void *)&g_1463feeb0;
-    *(uint128_t *)((void *)this + 16) = 0;
+    this->vt = ((struct class_1463feeb0_vtbl *)((void *)&g_1463feeb0));
+    *(uint128_t *)(((char *)((void *)this)) + 16) = 0;
     this->f0x20_32 = 0xbf800000;
     return this;
 }

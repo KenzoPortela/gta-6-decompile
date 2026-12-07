@@ -44,11 +44,11 @@ int32_t sub_145c374c0(void)
         v2 = 0;
         v3 = v1;
         for (;;) {
-            v4 = *(ptr_u *)(*(uint64_u *)&g_147bc1240 + (v2 << 3));
+            v4 = ((struct s_145c374c0_32 *)(*(ptr_u *)(*(uint64_u *)&g_147bc1240 + (v2 << 3))));
             if (v4 != NULL) {
                 do {
                     v5 = (struct s_145c374c0_32 *)v4->f0x10_64;
-                    sub_144d9c130(v4, 24);
+                    ((void (*)(FD_ANYARGS))sub_144d9c130)(v4, 24);
                     v4 = v5;
                 } while (v4 != NULL);
                 v3 = *(uint32_u *)&g_147bc1248;
@@ -78,11 +78,11 @@ void sub_145c37540(void)
         v2 = 0;
         v3 = v1;
         for (;;) {
-            v4 = *(ptr_u *)(*(uint64_u *)&g_147bc1258 + (v2 << 3));
+            v4 = ((struct s_145c37540_32 *)(*(ptr_u *)(*(uint64_u *)&g_147bc1258 + (v2 << 3))));
             if (v4 != NULL) {
                 do {
                     v5 = (struct s_145c37540_32 *)v4->f0x18_64;
-                    sub_144d9c130(v4, 32);
+                    ((void (*)(FD_ANYARGS))sub_144d9c130)(v4, 32);
                     v4 = v5;
                 } while (v4 != NULL);
                 v3 = *(uint32_u *)&g_147bc1260;
@@ -161,7 +161,7 @@ void sub_145c37660(void)
     do {
         v3 = v1 + 256;
         *(uint16_u *)v2 = v3;
-        v2 = v2 + 8;
+        v2 = ((char *)(v2)) + 8;
         v1 = v1 + 1;
     } while (v1 != 0);
     *(uint16_u *)v2 = 0xffff;
@@ -176,7 +176,7 @@ void sub_145c37770(void)
     struct s_1401bd1f0_0 *v2;
     int64_t v3;
 
-    ((struct class_14658fe50 *)((struct class_14658fe50 *)&g_147bba998))->ctor("PtFxAssetStore", 72, 1, 0, 106);
+    ((struct class_14658fe50 *)((struct class_14658fe50 *)&g_147bba998))->ctor(((void *)("PtFxAssetStore")), 72, 1, 0, 106);
     *(ptr_u *)&g_147bba998 = (void *)&g_146307650;
     *(uint64_u *)&g_147bba9f0 = 0;
     sub_141a625a0();
@@ -190,7 +190,7 @@ void sub_145c37770(void)
         v2 = (struct s_1401bd1f0_0 *)&g_147bbaa08;
     }
     sub_1401bd1f0(v2, v1, v3);
-    sub_1417c8b30(&g_147bbaa18);
+    sub_1417c8b30(((struct s_1417c8b30_0 *)(&g_147bbaa18)));
     *(uint8_t *)&g_147bbaa40 = 0;
     return;
 }

@@ -28,7 +28,7 @@ void sub_145ef92e0(void)
         if (v3 != 0) {
             sub_144d9c130(v3);
         }
-        sub_144d9c130(v2, 16);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v2, 16);
         v1 = *(ptr_u *)&g_149e2ff18;
     }
     v1->f0x20_64 = 0;
@@ -37,7 +37,7 @@ void sub_145ef92e0(void)
         sub_140107cf0(local_28, &g_149275740, 0);
     } else {
         sub_143b639e0(v1);
-        sub_144d9c130(v1, 40);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 40);
     }
     *(uint64_u *)&g_149e2ff18 = 0;
     return;

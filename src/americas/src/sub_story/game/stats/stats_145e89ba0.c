@@ -166,7 +166,7 @@ L_b15:
     } else {
         v66 = 0;
     }
-    sub_140b6a2b0(v65, v64, v66, v63, 1,   &v67);
+    ((void (*)(FD_ANYARGS))sub_140b6a2b0)(v65, v64, v66, v63, 1,   &v67);
     v68 = (uint128_t)as_u32(as_f32((uint32_t)v67) * as_f32((uint32_t)v4));
     *(uint128_t *)v1 = v_fmul32x4(v_shuffle32x4(v68, v68, 0, 0, 0, 0), v26);
     return;

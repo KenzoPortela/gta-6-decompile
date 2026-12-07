@@ -13,8 +13,8 @@ struct class_1465aff40 *class_1465aff40::ctor(struct s_1404f7fd0_16 *a2)
     uint32_t v2;
     int32_t v3;
 
-    ((struct class_1465afeb0 *)((struct class_1465afeb0 *)self))->ctor(a2);
-    self->vt = (void *)&g_1465aff40;
+    ((struct class_1465afeb0 *)((struct class_1465afeb0 *)self))->ctor(((struct s_141aaff20_1 *)(a2)));
+    self->vt = ((struct class_1465aff40_vtbl *)((void *)&g_1465aff40));
     self->f0x70_64 = (uint64_t)a2;
     self->f0x78_32 = 2;
     *(v256_u *)&self->f0x7c_32 = v256(0, 0, 0, 0);

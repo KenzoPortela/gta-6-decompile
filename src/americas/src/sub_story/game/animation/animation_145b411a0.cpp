@@ -25,14 +25,14 @@ struct class_1465badd0 *class_1465badd0::ctor(struct class_146647c70 *a2)
 {
     struct class_1465badd0 *self = this;
     ((struct class_1465bf8b0 *)((struct class_1465bf8b0 *)self))->ctor(a2);
-    self->vt = (void *)&g_1465badd0;
+    self->vt = ((struct class_1465badd0_vtbl *)((void *)&g_1465badd0));
     ((struct class_146641320 *)((struct class_146641320 *)((uint64_t)self + 96)))->ctor();
     *(v256_u *)&self->f0xd0_64 = v256(0, 0, 0, 0);
     ((struct class_1466412a0 *)((struct class_1466412a0 *)&self->f0xd0_64))->ctor();
     self->f0xd0_64 = (uint64_t)&g_1466482b0;
     self->f0xe8_32 = 0;
-    sub_1412fe200((void *)self + 240);
-    *(uint128_t *)((void *)self + 272) = 0;
+    sub_1412fe200(((struct s_14076ff70_0 *)(((char *)((void *)self)) + 240)));
+    *(uint128_t *)(((char *)((void *)self)) + 272) = 0;
     self->f0x120_64 = 0x1ffff0001ffff;
     return self;
 }

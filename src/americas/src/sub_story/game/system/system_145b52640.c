@@ -79,7 +79,7 @@ void sub_145b526e0(void)
 uint64_t sub_145b526f0(void)
 {
     sub_141d6c280();
-    return sub_141d6c080();
+    return ((uint64_t (*)(FD_ANYARGS))sub_141d6c080)();
 }
 
 void sub_145b52710(void)

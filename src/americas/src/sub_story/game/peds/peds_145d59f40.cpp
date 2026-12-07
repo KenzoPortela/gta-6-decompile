@@ -31,10 +31,10 @@ uint64_t class_146416460::vf31()
         v3->f0x1630_32 = 0;
         v4 = v1->f0x9c_32;
     }
-    if ((uint8_t)sub_145449c80(*(uint64_u *)&g_1499aad30, v4) == 0) {
-        v5 = sub_14074f4f0(v1->f0x9c_32);
+    if ((uint8_t)sub_145449c80(((struct s_142362d70_32 *)(*(uint64_u *)&g_1499aad30)), v4) == 0) {
+        v5 = ((uint64_t)(sub_14074f4f0(v1->f0x9c_32)));
         if (v5 != 0) {
-            sub_140424c20(v5);
+            sub_140424c20(((void *)(v5)));
         }
     }
     return ((struct class_1465f5630 *)((struct class_1465f5630 *)this))->vf31();

@@ -77,7 +77,7 @@ int8_t sub_145cd1030(void *a1, void *a2, void *a3)
             *(ptr_u *)&local_40[24] = (void *)sub_140004380;
             *(uint128_t *)&local_78[16] = v12;
             *(uint8_t *)&local_78[32] = 1;
-            sub_14399c030(v10, local_40,   &v10);
+            ((void (*)(FD_ANYARGS))sub_14399c030)(v10, local_40,   &v10);
         }
     }
     v13 = *(float_u *)a3;

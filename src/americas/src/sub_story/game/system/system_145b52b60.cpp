@@ -15,17 +15,17 @@ void sub_145b52b60(uint64_t a1, struct class_1463e3020 *a2)
 
 struct class_1463e3020 *class_1463e3020::ctor()
 {
-    this->vt = (void *)&g_1463e3020;
+    this->vt = ((struct class_1463e3020_vtbl *)((void *)&g_1463e3020));
     this->f0x8_64 = 0;
     this->f0x10_8 = 1;
-    *(uint128_u *)((void *)this + 20) = 0;
-    *(v256_u *)((void *)this + 40) = v256(0, 0, 0, 0);
-    *(v256_u *)((void *)this + 72) = v256(0, 0, 0, 0);
-    sub_14100ae10((void *)this + 104);
-    *(uint128_u *)((void *)this + 144) = 0;
+    *(uint128_u *)(((char *)((void *)this)) + 20) = 0;
+    *(v256_u *)(((char *)((void *)this)) + 40) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)this)) + 72) = v256(0, 0, 0, 0);
+    sub_14100ae10(((char *)((void *)this)) + 104);
+    *(uint128_u *)(((char *)((void *)this)) + 144) = 0;
     this->f0x9e_64 = 0;
-    *(uint128_u *)((void *)this + 168) = 0;
+    *(uint128_u *)(((char *)((void *)this)) + 168) = 0;
     this->f0xb6_64 = 0;
-    *(uint128_u *)((void *)this + 192) = 0;
+    *(uint128_u *)(((char *)((void *)this)) + 192) = 0;
     return this;
 }

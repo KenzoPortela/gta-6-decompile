@@ -62,7 +62,7 @@ int32_t class_146526900::vf2(uint64_t a2)
         v16 = atomic_cas8((uint64_t)&self->f0xed_8, 0, 1);
     }
 L_b2:
-    VCALL(&self->f0x20_64, 1)((void *)self + 32, 1);
+    VCALL(&self->f0x20_64, 1)(((char *)((void *)self)) + 32, 1);
     self->f0x28_64 = 0xa00000000;
     self->f0xed_8 = 0;
     self->f0xee_8 = 0;
@@ -116,7 +116,7 @@ L_b2:
         v33 = atomic_cas8((uint64_t)&self->f0x71dd_8, 0, 1);
     }
 L_b4:
-    VCALL(&self->f0x7110_64, 1)((void *)self + 0x7110, 1);
+    VCALL(&self->f0x7110_64, 1)(((char *)((void *)self)) + 0x7110, 1);
     self->f0x7118_64 = 0xa00000000;
     self->f0x71dd_8 = 0;
     self->f0x71de_8 = 0;
@@ -170,7 +170,7 @@ L_b4:
         v50 = atomic_cas8((uint64_t)&self->f0xe2cd_8, 0, 1);
     }
 L_b6:
-    VCALL(&self->f0xe200_64, 1)((void *)self + 0xe200, 1);
+    VCALL(&self->f0xe200_64, 1)(((char *)((void *)self)) + 0xe200, 1);
     self->f0xe208_64 = 0xa00000000;
     self->f0xe2cd_8 = 0;
     self->f0xe2ce_8 = 0;
@@ -224,7 +224,7 @@ L_b6:
         v67 = atomic_cas8((uint64_t)&self->f0x153bd_8, 0, 1);
     }
 L_b8:
-    VCALL(&self->f0x152f0_64, 1)((void *)self + 0x152f0);
+    VCALL(&self->f0x152f0_64, 1)(((char *)((void *)self)) + 0x152f0);
     self->f0x152f8_64 = 0xa00000000;
     self->f0x153bd_8 = 0;
     self->f0x153be_8 = 0;

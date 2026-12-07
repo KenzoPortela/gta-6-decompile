@@ -80,7 +80,7 @@ int8_t sub_145b13ff0(void *a1, float a2)
     v1 = sub_1450e52e0(a1 + 16, 25);
     if ((uint32_t)v1 != 0) {
         v2 = f32_to_i64_trunc(a2 * 1000.0f);
-        v3 = sub_144dc06c0((uint32_t)v1, 25);
+        v3 = ((int32_t (*)(FD_ANYARGS))sub_144dc06c0)((uint32_t)v1, 25);
         v4 = (uint32_t)v3 < v2;
     } else {
         v4 = 0;
@@ -119,7 +119,7 @@ int8_t sub_145b14040(struct s_145b14040_0 *a1, struct s_145b14040_1 *a2)
         if ((uint8_t)sub_1408087c0(a1->f0xa0_32, a1->f0xa4_32, v1->f0xa0_32, v1->f0xa4_32, 0) == 0) {
             return 0;
         }
-        sub_14534ea50((void *)v2 + 24, 0, 0,   &v4);
+        ((void * (*)(FD_ANYARGS))sub_14534ea50)((void *)v2 + 24, 0, 0,   &v4);
         local_58 = *(uint128_t *)((void *)v1 + 112);
         sub_144dc3790(&local_58, &local_38);
         local_68 = *(uint128_t *)((void *)a1 + 112);

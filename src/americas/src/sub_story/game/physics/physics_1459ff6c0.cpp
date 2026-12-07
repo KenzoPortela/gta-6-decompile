@@ -18,10 +18,10 @@ void sub_1459ff6c0(uint64_t a1, struct class_146690760 *a2)
 struct class_146690760 *class_146690760::ctor()
 {
     ((struct class_14671b360 *)((struct class_14671b360 *)this))->ctor();
-    this->vt = (void *)&g_146690760;
-    this->f0x38_64 = 0x3f800000;
+    this->vt = ((struct class_146690760_vtbl *)((void *)&g_146690760));
+    (*(uint64_u *)((char *)(this) + 0x38)) = 0x3f800000;
     this->f0x40_32 = 0;
-    sub_1459ff710((void *)this + 68);
+    sub_1459ff710(((struct s_140007b80_0 *)(((char *)((void *)this)) + 68)));
     this->f0x58_64 = 0;
     return this;
 }

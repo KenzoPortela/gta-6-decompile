@@ -75,7 +75,7 @@ void *sub_145a60020(struct s_145a60020_0 *a1)
 L_b10:
     v16 = v_shuffle16x8(v2, v6, 0, 8, 1, 9, 2, 10, 3, 11);
     if ((uint32_t)(v16 & u128(0x101010101010101, 0x101010101010101)) != 0) {
-        v17 = (struct class_14647b140 *)sub_144f97130(80, rdx, r8, r9, v16);
+        v17 = (struct class_14647b140 *)((uint64_t (*)(FD_ANYARGS))sub_144f97130)(80, rdx, r8, r9, v16);
         if (v17 != NULL) {
             v17->vt = (void *)&g_14647b140;
             *(uint128_u *)((void *)v17 + 8) = v10;

@@ -9,7 +9,7 @@ float class_14668b010::vf7()
     uint128_t v1, v2, v3;
     float v4, v5, v6;
 
-    v1 = *(uint128_t *)((void *)this + 160);
+    v1 = *(uint128_t *)(((char *)((void *)this)) + 160);
     v2 = v_shuffle32x4(v_fmul32x4(v1, v1), 0, 0, 1, 2, 7);
     v3 = v_fadd32x4(v_shuffle32x4(v2, v2, 0, 2, 4, 6), v_shuffle32x4(v2, v2, 1, 3, 5, 7));
     v4 = as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v3, v3, 0, 2, 4, 6), v_shuffle32x4(v3, v3, 1, 3, 5, 7)));

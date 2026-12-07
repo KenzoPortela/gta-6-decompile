@@ -18,12 +18,12 @@ struct class_1465b7b90 *class_1466459f0::vf2()
 
 struct class_1465b7b90 *class_1465b7b90::ctor(struct class_1466459f0 *a2)
 {
-    this->vt = (void *)&g_1465b7b90;
+    this->vt = ((struct class_1465b7b90_vtbl *)((void *)&g_1465b7b90));
     this->f0x8_64 = (uint64_t)a2;
-    *(v256_u *)((void *)this + 16) = v256(0, 0, 0, 0);
-    *(v256_u *)((void *)this + 32) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)this)) + 16) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)this)) + 32) = v256(0, 0, 0, 0);
     this->f0x40_32 = 0x3f800000;
-    *(uint128_u *)((void *)this + 68) = 0;
+    *(uint128_u *)(((char *)((void *)this)) + 68) = 0;
     this->f0x54_64 = 0xffffffff00000000;
     this->f0x5c_8 = 16;
     this->f0x5d_8 = this->f0x5d_8 & 4;

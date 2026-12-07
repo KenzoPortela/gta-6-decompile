@@ -27,7 +27,7 @@ void *sub_145d13e60(void)
     v2 = *(uint32_u *)&g_14856468c;
     if (v2 == *(uint32_u *)&g_148564688) {
         v3 = v2 >> 1;
-        sub_140fdaec0(&g_148564688, (v2 > 1 ? v3 : 1) + v2, (uint8_t)v3);
+        ((void (*)(FD_ANYARGS))sub_140fdaec0)(&g_148564688, (v2 > 1 ? v3 : 1) + v2, (uint8_t)v3);
         v4 = *(uint32_u *)&g_14856468c;
     } else {
         v4 = v2;

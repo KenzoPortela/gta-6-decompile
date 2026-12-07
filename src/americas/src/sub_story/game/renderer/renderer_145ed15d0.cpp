@@ -18,7 +18,7 @@ int8_t class_1463b4410::vf4(void *a2, void *a3, struct s_1400ca9a0_35 *a4)
     v1 = this->f0x68_f32;
     if (v1 >= 0.0f) {
         sub_142fcfbe0(local_78, a3, a4->f0x28_32);
-        local_98 = *(uint128_t *)(a2 + 112);
+        local_98 = *(uint128_t *)(((char *)(a2)) + 112);
         sub_144dc3790(&local_98, &local_88);
         v2 = *(uint128_t *)local_78;
         v3 = *(uint128_t *)&local_78[32];

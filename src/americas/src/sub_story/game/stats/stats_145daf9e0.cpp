@@ -83,7 +83,7 @@ void class_1465441a0::sub_145daf9e0()
         if (*(uint32_u *)v16 == 0) goto continue_b20;
         v17 = *(uint32_u *)(v16 - 24) + 83;
         if (v17 <= 94) {
-            sub_1404579f0(this, v17, 0, -1.0f);
+            sub_1404579f0(((struct s_1404570d0_0 *)(this)), v17, 0, -1.0f);
             v15 = v11->f0xc4_32;
         }
     continue_b20:

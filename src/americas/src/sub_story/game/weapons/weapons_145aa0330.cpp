@@ -137,7 +137,7 @@ void sub_145aa0330(struct s_145aa0330_0 *a1, uint64_t a2, uint64_t a3, struct s_
                     v66 = v_fmuladd32x4(v65, *(uint128_u *)&local_118[32], v_fmuladd32x4(v64, *(uint128_u *)&local_118[16], v_fmuladd32x4(v62, *(uint128_t *)local_118, *(uint128_u *)&local_118[48])));
                     *(uint128_t *)&local_d8[48] = v_fmuladd32x4(v65, *(uint128_u *)&local_d8[32], v_fmuladd32x4(v64, *(uint128_u *)&local_d8[16], v63));
                     *(uint128_t *)&local_118[48] = v66;
-                    sub_145aa0990(local_d8, local_118, v9, v11, v1);
+                    sub_145aa0990(local_d8, local_118, v9, v11, ((uint64_t)(v1)));
                     v67 = v56 + 1;
                     v56 = v67;
                 } while (v48 != (uint32_t)v56);
@@ -165,7 +165,7 @@ void sub_145aa0330(struct s_145aa0330_0 *a1, uint64_t a2, uint64_t a3, struct s_
         local_128 = (uint64_t)v1;
         v12 = v11;
     }
-    sub_145aa0990(a2, a3, v9, v11, local_128);
+    sub_145aa0990(((void *)(a2)), ((void *)(a3)), v9, v11, local_128);
     sub_14017dc60(v12, 1); return;
 }
 
@@ -177,7 +177,7 @@ void *sub_145aa08d0(void *a1)
 
     v1 = (void *)VCALL(a1, 2)(a1);
     if (v1 != NULL) {
-        v2 = a1 + 16;
+        v2 = ((char *)(a1)) + 16;
         if ((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(u128(0x3f8000003f800000, 0x3f8000003f800000), *(uint128_u *)v2)) & 7) != 0) {
             local_18 = u128(0x3f8000003f800000, 0x3f8000003f800000);
             local_28 = *(uint128_t *)v2;
@@ -213,11 +213,11 @@ void sub_145aa0990(void *a1, void *a2, uint64_t a3, struct s_1450349c0_2 *a4, ui
             v3 = *(v256_u *)a1;
             v4 = (uint32_t)v2 << 6;
             v5 = v1->f0x80_64 + v4;
-            *(v256_u *)(v5 + 32) = *(v256_u *)(a1 + 32);
+            *(v256_u *)(v5 + 32) = *(v256_u *)(((char *)(a1)) + 32);
             *(v256_u *)v5 = v3;
             v6 = *(v256_u *)a2;
             v7 = v1->f0x78_64 + v4;
-            *(v256_u *)(v7 + 32) = *(v256_u *)(a2 + 32);
+            *(v256_u *)(v7 + 32) = *(v256_u *)(((char *)(a2)) + 32);
             *(v256_u *)v7 = v6;
             v1->f0x9c_8 = v1->f0x9c_8 | 4;
             *(uint64_u *)(v1->f0x88_64 + ((uint32_t)v2 << 4) + 8) = a3;

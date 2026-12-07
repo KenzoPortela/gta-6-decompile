@@ -33,7 +33,7 @@ void sub_145a9cc90(void)
             ((struct class_1465f7400 *)(v5))->ctor(0);
             v6 = (uint32_t)v2;
         }
-        sub_14196b920(v1, v6, v5, v4);
+        sub_14196b920(((struct s_14007ee40_0 *)(v1)), v6, ((struct class_1465fa390 *)(v5)), v4);
         v2 = v3;
         if (v1->f0x7d0_32 > v3) {
             v3 = v2 + 1;

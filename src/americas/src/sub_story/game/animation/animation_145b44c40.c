@@ -22,7 +22,7 @@ void sub_145b44c40(void)
     *(ptr_u *)&local_20[24] = (void *)sub_140004380;
     sub_141c86590(local_20, 0xad57e9da, 0);
     v1 = *(ptr_u *)&g_149844898;
-    sub_1413ec8b0(sub_141549b40(v1->f0x628_32, v1->f0x630_64, 0xb198ec07), 1, 7);
+    ((void (*)(FD_ANYARGS))sub_1413ec8b0)(sub_141549b40(v1->f0x628_32, v1->f0x630_64, 0xb198ec07), 1, 7);
     sub_1412ec180(17, 0, 0);
     return;
 }

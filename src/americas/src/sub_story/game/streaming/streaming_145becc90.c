@@ -82,13 +82,13 @@ uint64_t sub_145beccf0(struct s_145beccf0_0 *a1, struct s_145beccf0_1 *a2)
         v4 = v3;
     } else {
         v5 = v3 >> 1;
-        sub_145bece60((v3 > 1 ? v5 : 1) + v3, (uint8_t)v5);
+        ((void (*)(FD_ANYARGS))sub_145bece60)((v3 > 1 ? v5 : 1) + v3, (uint8_t)v5);
         v4 = *(uint32_u *)&g_147c1cca4;
     }
     v6 = *(ptr_u *)&g_147c1cca8;
     *(uint32_u *)&g_147c1cca4 = v4 + 1;
     *(ptr_u *)(v6 + ((uint64_t)(uint32_t)v4 << 3)) = v1;
-    return sub_144d9dab0(&g_147c1eff8, __noarg);
+    return ((void * (*)(FD_ANYARGS))sub_144d9dab0)(&g_147c1eff8, __noarg);
 }
 
 void sub_145bece60(uint32_t a1)

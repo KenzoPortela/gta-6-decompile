@@ -50,7 +50,7 @@ int8_t class_1465ff000::vf4(struct s_14004dc20_0 *a2)
         if (v7 == 0) {
             v8 = v3;
         } else {
-            v9 = sub_1450e52e0(v7 + 16, 141);
+            v9 = sub_1450e52e0(((void *)(v7 + 16)), 141);
             if (*(uint32_u *)&g_14abbef40 - (uint32_t)v9 < *(uint32_u *)&g_14a951210) {
                 return 0;
             }

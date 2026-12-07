@@ -24,9 +24,9 @@ int32_t class_1465f7140::vf3()
     v4 = 0;
     v3 = v2;
     do {
-        v5 = *(ptr_u *)((void *)this + (v4 << 3) + 32);
+        v5 = *(ptr_u *)(((char *)((void *)this)) + (v4 << 3) + 32);
         if (v5 != NULL) {
-            *(uint128_t *)(v5 + 32) = 0;
+            *(uint128_t *)(((char *)(v5)) + 32) = 0;
             v3 = this->f0xa0_32;
         }
         v4 = v4 + 1;

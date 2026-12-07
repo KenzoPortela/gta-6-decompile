@@ -14,9 +14,9 @@ void sub_145a88f80(uint64_t a1, struct class_1463e1b00 *a2)
 struct class_1463e1b00 *class_1463e1b00::ctor()
 {
     this->f0x8_32 = 0;
-    this->vt = (void *)&g_1463e1b00;
+    this->vt = ((struct class_1463e1b00_vtbl *)((void *)&g_1463e1b00));
     this->f0x10_32 = 0;
-    *(uint128_t *)((void *)this + 32) = 0;
+    *(uint128_t *)(((char *)((void *)this)) + 32) = 0;
     this->f0x30_64 = 0x3f8000003f800000;
     this->f0x38_32 = 0x3f800000;
     this->f0x3c_16 = 0;

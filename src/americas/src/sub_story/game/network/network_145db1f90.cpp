@@ -9,10 +9,10 @@
 struct class_14654ca10 *class_14654ca10::ctor()
 {
     ((struct class_14655d9a0 *)((struct class_14655d9a0 *)this))->ctor();
-    this->vt = (void *)&g_14655d9a0;
+    this->vt = ((struct class_14654ca10_vtbl *)((void *)&g_14655d9a0));
     ((struct class_14655d9a0 *)(this))->sub_141897e30(128);
-    this->vt = (void *)&g_14654ca10;
+    this->vt = ((struct class_14654ca10_vtbl *)((void *)&g_14654ca10));
     this->f0x938_64 = 0;
-    memset((void *)this + 288, 0, 2048);
+    memset(((char *)((void *)this)) + 288, 0, 2048);
     return this;
 }

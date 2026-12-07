@@ -59,7 +59,7 @@ void sub_145abe330(void)
 
     v1 = *(ptr_u *)&g_14abbeef0;
     v2 = sub_1450cef40(v1->f0x8_64, v1->f0x10_32, 0xc8476d31, 1);
-    sub_144fd9dd0(&local_18, sub_144fc99c0(0, 5, 49), 49);
+    ((void * (*)(FD_ANYARGS))sub_144fd9dd0)(&local_18, ((void * (*)(FD_ANYARGS))sub_144fc99c0)(0, 5, 49), 49);
     v3 = (struct s_145abe330_33 *)sub_144f97130(56);
     if (v3 != NULL) {
         v3->f0x20_64 = 0;

@@ -11,9 +11,9 @@
 
 uint64_t class_146722510::vf13(struct class_146699e40 *a2)
 {
-    this->f0xb58_64 = sub_1452f95c0(this->f0x40_64);
-    sub_140b21fa0(this, a2);
-    return sub_145be8a50(this);
+    this->f0xb58_64 = ((uint64_t)(sub_1452f95c0(((struct s_1400cb560_0 *)(this->f0x40_64)))));
+    sub_140b21fa0(((struct class_146720e30 *)(this)), a2);
+    return ((uint64_t)(sub_145be8a50(this)));
 }
 
 struct s_145be8a50_16 *sub_145be8a50(struct class_146722510 *a1)

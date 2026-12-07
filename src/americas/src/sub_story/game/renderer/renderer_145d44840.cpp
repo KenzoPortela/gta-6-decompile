@@ -9,7 +9,7 @@
 struct class_1463de210 *class_1463de210::ctor(uint64_t a2)
 {
     ((struct class_1463dd760 *)((struct class_1463dd760 *)this))->ctor(a2, 36, 1);
-    this->vt = (void *)&g_1463de210;
-    sub_1451d17a0((void *)this + 1920);
+    this->vt = ((struct class_1463de210_vtbl *)((void *)&g_1463de210));
+    sub_1451d17a0(((struct s_140031a00_35 *)(((char *)((void *)this)) + 1920)));
     return this;
 }

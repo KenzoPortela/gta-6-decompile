@@ -14,9 +14,9 @@ void sub_1459d3ba0(uint64_t a1, struct class_146559540 *a2)
 
 struct class_146559540 *class_146559540::ctor()
 {
-    this->vt = (void *)&g_146559540;
-    *(uint64_u *)((void *)this + 8) = 0xc0a0000040a00000;
-    *(uint64_u *)((void *)this + 16) = 0x4248000042480000;
+    this->vt = ((struct class_146559540_vtbl *)((void *)&g_146559540));
+    *(uint64_u *)(((char *)((void *)this)) + 8) = 0xc0a0000040a00000;
+    *(uint64_u *)(((char *)((void *)this)) + 16) = 0x4248000042480000;
     this->f0x18_32 = 0x40a00000;
     return this;
 }

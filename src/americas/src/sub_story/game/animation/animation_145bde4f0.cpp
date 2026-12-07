@@ -7,10 +7,10 @@
 
 struct class_1466d09d0 *class_1466d09d0::ctor()
 {
-    this->vt = (void *)&g_1466d09d0;
-    *(v256_u *)((void *)this + 8) = v256(0, 0, 0, 0);
+    this->vt = ((struct class_1466d09d0_vtbl *)((void *)&g_1466d09d0));
+    *(v256_u *)(((char *)((void *)this)) + 8) = v256(0, 0, 0, 0);
     this->f0x28_64 = 0;
-    sub_144e523e0((void *)this + 48, 1);
+    sub_144e523e0(((char *)((void *)this)) + 48, 1);
     this->f0x38_32 = 0;
     this->f0x40_64 = 127;
     this->f0x48_64 = 127;

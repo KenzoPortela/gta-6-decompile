@@ -16,7 +16,7 @@ void class_146681e90::class_146682170__vf10_off1()
         v2 = 0;
         do {
             v3 = (void *)(this->f0x428_64 + v1);
-            *(uint64_u *)(v3 - 8) = 0;
+            *(uint64_u *)(((char *)(v3)) - 8) = 0;
             sub_144fefc30(v3);
             v4 = this->f0x424_32;
             v2 = v2 + 1;
@@ -24,11 +24,11 @@ void class_146681e90::class_146682170__vf10_off1()
         } while (v2 < v4);
         v5 = (void *)this->f0x428_64;
         if (v4 != 0) {
-            v6 = v5 + 8;
+            v6 = ((char *)(v5)) + 8;
             v7 = (uint64_t)v4 << 4;
             do {
                 sub_144fefc30(v6);
-                v6 = v6 + 16;
+                v6 = ((char *)(v6)) + 16;
                 v7 = v7 - 16;
             } while (v7 != 0);
             v5 = (void *)this->f0x428_64;
@@ -38,7 +38,7 @@ void class_146681e90::class_146682170__vf10_off1()
     }
     this->f0x424_32 = 0;
     if (v5 != NULL) {
-        sub_144d9c130(v5);
+        sub_144d9c130(((uint64_t)(v5)));
     }
     this->f0x428_64 = 0;
     this->f0x420_32 = 0;

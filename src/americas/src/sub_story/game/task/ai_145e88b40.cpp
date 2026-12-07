@@ -14,8 +14,8 @@ struct class_1466c1120 *class_1466c1120::ctor(uint8_t a2, uint32_t a3, uint8_t a
     uint64_t v1, v2;
 
     ((struct class_1466c1a00 *)((struct class_1466c1a00 *)this))->ctor_2();
-    this->vt = (void *)&g_1466c1120;
-    sub_140e51380((void *)this + 592);
+    this->vt = ((struct class_1466c1120_vtbl *)((void *)&g_1466c1120));
+    sub_140e51380(((struct s_14000e2a0_36 *)(((char *)((void *)this)) + 592)));
     this->f0x380_64 = 0;
     this->f0x388_32 = a3;
     this->f0x38e_8 = a2;

@@ -32,7 +32,7 @@ void sub_145b959c0(struct s_145b959c0_0 *a1, uint64_t a2)
     uint8_t local_140[24];
     uint8_t local_128[264];
 
-    sub_144fc2180(0, a2,   &v1);
+    ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, a2,   &v1);
     if (*(uint8_t *)(a2 + 161) != 0) {
         return;
     }

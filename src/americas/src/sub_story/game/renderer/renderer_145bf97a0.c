@@ -19,7 +19,7 @@ void sub_145bf97b0(void)
     v1 = (struct s_145bf97b0_32 *)sub_141adcc20("water_combined_reflections", 0);
     *(ptr_u *)&g_1476b4910 = v1;
     *(uint8_t *)&g_1476b4918 = (uint8_t)sub_144f28cd0(v1->f0xc80_64, v1->f0xcf8_16, 0xfa4b0324);
-    *(uint16_u *)&g_1476b491a = (uint16_t)sub_1408e8930(0xf0145e4e, 1, 36);
+    *(uint16_u *)&g_1476b491a = (uint16_t)((int32_t (*)(FD_ANYARGS))sub_1408e8930)(0xf0145e4e, 1, 36);
     *(uint16_u *)&g_1476b491c = (uint16_t)sub_1408e8930(0x8ae393ee, 1);
     *(uint16_u *)&g_1476b491e = (uint16_t)sub_1408e8930(0xc0021bb1, 1);
     *(uint16_u *)&g_1476b4920 = (uint16_t)sub_1408e8930(0x4c9a0d3e, 0);

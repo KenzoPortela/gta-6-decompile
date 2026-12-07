@@ -1420,11 +1420,11 @@ void sub_145b42e00(void)
     struct s_141b8e670_0 *v1;
     uint8_t local_28[32];
 
-    v1 = *(ptr_u *)&g_149844898;
+    v1 = ((struct s_140141730_0 *)(*(ptr_u *)&g_149844898));
     *(uint64_u *)local_28 = 0;
     *(ptr_u *)&local_28[8] = (void *)sub_1456e0df0;
     *(uint128_u *)&local_28[16] = 0;
-    ((struct class_146186300 *)(v1))->sub_141b8e670(sub_141c86590(local_28, 0xa80859e0, 0)); return;
+    ((struct class_146186300 *)(v1))->sub_141b8e670(((struct s_1404184a0_51 *)(sub_141c86590(local_28, 0xa80859e0, 0)))); return;
 }
 
 void sub_145b42e50(void)

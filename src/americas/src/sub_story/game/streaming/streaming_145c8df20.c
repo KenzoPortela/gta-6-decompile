@@ -11,5 +11,5 @@
 int32_t sub_145c8df20(void)
 {
     sub_141643cf0(&g_14abcd7b8, sub_1421b60c0, class_146501850__ctor_3, 0);
-    return atexit(sub_1421b6740, 192, 32, 0);
+    return ((int32_t (*)(FD_ANYARGS))atexit)(sub_1421b6740, 192, 32, 0);
 }

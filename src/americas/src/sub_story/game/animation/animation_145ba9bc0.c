@@ -146,7 +146,7 @@ void sub_145ba9d10(struct s_145ba9d10_0 *a1, uint32_t a2)
             v32 = v7 + v29 * 24;
             v33 = v32 + 24;
             *(uint64_u *)(v32 + 16) = *(uint64_u *)(v30 + 16);
-            sub_145105bb0(v33, __noarg);
+            ((void (*)(FD_ANYARGS))sub_145105bb0)(v33, __noarg);
             v34 = v32 + 28;
             *(uint32_u *)v34 = (*(uint32_u *)v34 & 0xfffffff0) | (*(uint32_u *)(v30 + 28) & 0xf);
             sub_145105bc0(v33, v31);

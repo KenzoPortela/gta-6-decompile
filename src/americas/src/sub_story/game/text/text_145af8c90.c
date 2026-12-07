@@ -36,7 +36,7 @@ void sub_145af8c90(void *a1, uint32_t a2, struct s_145af8c90_2 *a3)
     v1 = sub_145af8eb0(local_4c);
     v2 = *(uint32_u *)&g_14ab5cdd0;
     local_48 = *(uint128_t *)(a1 + 112);
-    sub_14506f480(&local_48, 1,   &v3);
+    ((void (*)(FD_ANYARGS))sub_14506f480)(&local_48, 1,   &v3);
     v4 = sub_145af8e80();
     if ((uint8_t)v1 != 0) {
         v5 = (int64_t)v2 * 715827883;

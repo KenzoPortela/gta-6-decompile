@@ -30,7 +30,7 @@ void sub_145ec2c80(void)
             sub_141b32fa0((void *)v5 + 32);
             sub_142b06b80((void *)v5 + 16);
             sub_1416a8920(v5);
-            sub_144d9c130(v5, 64);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v5, 64);
         }
         v4 = v4 + 8;
         if (v3 == v4) break;

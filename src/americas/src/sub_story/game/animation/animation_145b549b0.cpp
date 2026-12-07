@@ -14,7 +14,7 @@ struct class_146635ab0 *class_146635ab0::deleting_dtor(uint32_t a2)
 
     this->dtor();
     if (a2 != 0) {
-        v1 = *(ptr_u *)&g_14abcc310;
+        v1 = ((struct class_14663bde0 *)(*(ptr_u *)&g_14abcc310));
         v1->vt->vf12__purecall(v1, this);
     }
     return this;
@@ -28,18 +28,18 @@ void class_146635ab0::dtor()
     struct class_14663bde0 *v5;
     struct class_14663bde0 *v6;
 
-    this->vt = (void *)&g_146635ab0;
+    this->vt = ((struct class_146635ab0_vtbl *)((void *)&g_146635ab0));
     v1 = (struct s_145b549e0_32 *)this->f0x18_64;
     if (v1 != NULL) {
         v2 = (void *)(v1->f0x18_64 & 0xfffffffffffffffc);
-        v3 = v2 + 8;
+        v3 = ((char *)(v2)) + 8;
         v4 = atomic_add32((uint64_t)v3, 0xffffffff);
         if (v4 == 1) {
-            v5 = *(ptr_u *)&g_14abcc310;
+            v5 = ((struct class_14663bde0 *)(*(ptr_u *)&g_14abcc310));
             v5->vt->vf12__purecall(v5, v2);
         }
-        sub_145999df0(v1);
-        v6 = *(ptr_u *)&g_14abcc310;
+        sub_145999df0(((struct s_140045f20_0 *)(v1)));
+        v6 = ((struct class_14663bde0 *)(*(ptr_u *)&g_14abcc310));
         v6->vt->vf12__purecall(v6, v1);
     }
     ((struct class_146639ac0 *)((struct class_146639ac0 *)this))->dtor(); return;

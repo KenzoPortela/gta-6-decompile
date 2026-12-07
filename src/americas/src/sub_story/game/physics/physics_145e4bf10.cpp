@@ -32,27 +32,27 @@ int8_t class_146610df0::vf4(struct s_14004dc20_0 *a2)
         }
         v3 = (uint64_t)((uint32_t)*(uint8_t *)&g_14abc3b18 << 1) * 3;
         v4 = (void *)(v2 + v3);
-        v5 = *(uint8_t *)(v4 + 24);
+        v5 = *(uint8_t *)(((char *)(v4)) + 24);
         if (v5 != 30) {
             v6 = v5;
         } else {
-            v7 = *(uint8_t *)(v4 + 25);
+            v7 = *(uint8_t *)(((char *)(v4)) + 25);
             if (v7 != 30) {
                 v6 = v7;
             } else {
-                v8 = *(uint8_t *)(v4 + 26);
+                v8 = *(uint8_t *)(((char *)(v4)) + 26);
                 if (v8 != 30) {
                     v6 = v8;
                 } else {
-                    v9 = *(uint8_t *)(v4 + 27);
+                    v9 = *(uint8_t *)(((char *)(v4)) + 27);
                     if (v9 != 30) {
                         v6 = v9;
                     } else {
-                        v10 = *(uint8_t *)(v4 + 28);
+                        v10 = *(uint8_t *)(((char *)(v4)) + 28);
                         if (v10 != 30) {
                             v6 = v10;
                         } else {
-                            v11 = *(uint8_t *)(v4 + 29);
+                            v11 = *(uint8_t *)(((char *)(v4)) + 29);
                             if (v11 == 30) {
                                 return 0;
                             }
@@ -66,7 +66,7 @@ int8_t class_146610df0::vf4(struct s_14004dc20_0 *a2)
         if (v12 == NULL) {
             return 0;
         }
-        v13 = sub_144ee4200(v12 + 168, ((uint64_t)this->f0x1c_32 << 32) | this->f0x14_32, &local_11);
+        v13 = sub_144ee4200(((struct s_1400716e0_0 *)(((char *)(v12)) + 168)), ((uint64_t)this->f0x1c_32 << 32) | this->f0x14_32, &local_11);
         if ((uint8_t)v13 == 0) {
             return 0;
         }
@@ -76,7 +76,7 @@ int8_t class_146610df0::vf4(struct s_14004dc20_0 *a2)
         if (v15 == 0) {
             return 0;
         }
-        v16 = (struct s_140066b50_0 *)sub_144e6e9f0(v15);
+        v16 = (struct s_140066b50_0 *)sub_144e6e9f0(((void *)(v15)));
         if ((uint8_t)sub_14044d3a0(v16, this->f0x14_32) == 0) {
             return 0;
         }

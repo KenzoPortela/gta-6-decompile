@@ -228,7 +228,7 @@ int8_t sub_145c13020(struct s_145c13020_0 *a1, uint64_t a2, void *a3, uint64_t a
     } else {
         v48 = v47->f0xb08_32 & 7;
     }
-    sub_145c13490(v2->f0x20_64, v34, v48,   &v49);
+    ((void (*)(FD_ANYARGS))sub_145c13490)(v2->f0x20_64, v34, v48,   &v49);
     return v46 > as_f32((uint32_t)v49);
 }
 

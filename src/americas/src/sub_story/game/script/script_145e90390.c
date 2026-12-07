@@ -35,7 +35,7 @@ void sub_145e90390(void *a1, uint8_t a2)
         *(v256_u *)((void *)v1 + 16) = v256(0, 0, 0, 0);
         *(v256_u *)((void *)v1 + 32) = v256(0, 0, 0, 0);
         v1->f0x0_64 = (uint64_t)&g_1466fdc30;
-        sub_141b43cb5((void *)v1 + 64, 0, 254);
+        ((int32_t (*)(FD_ANYARGS))sub_141b43cb5)((void *)v1 + 64, 0, 254);
         v2 = (uint64_t)&g_1466fdc70;
     } else {
         v1 = (struct s_145e90390_32 *)sub_144f97130(416);
@@ -47,7 +47,7 @@ void sub_145e90390(void *a1, uint8_t a2)
         *(v256_u *)((void *)v1 + 16) = v256(0, 0, 0, 0);
         *(v256_u *)((void *)v1 + 32) = v256(0, 0, 0, 0);
         v1->f0x0_64 = (uint64_t)&g_1466fdc30;
-        sub_141b43cb5((void *)v1 + 64, 0, 254);
+        ((int32_t (*)(FD_ANYARGS))sub_141b43cb5)((void *)v1 + 64, 0, 254);
         v2 = (uint64_t)&g_1466fdbf0;
     }
     v1->f0x0_64 = v2;

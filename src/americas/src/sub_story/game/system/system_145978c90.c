@@ -49,7 +49,7 @@ void sub_145978c90(struct s_145978c90_0 *a1, struct s_145978c90_1 *a2)
     if ((uint8_t)sub_1406618e0(v3->f0xc_32, 5) == 0) {
         v4 = 0;
     } else {
-        v5 = *(float_u *)(sub_1418eba60(v3, 5)   + 4);
+        v5 = *(float_u *)(((void * (*)(FD_ANYARGS))sub_1418eba60)(v3, 5)   + 4);
         if (!(v5 > 0.0f)) {
             v4 = 0;
         } else {

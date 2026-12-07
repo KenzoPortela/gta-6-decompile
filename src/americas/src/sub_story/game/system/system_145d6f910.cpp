@@ -15,7 +15,7 @@ void class_14647db40::vf4(uint64_t a2, uint64_t a3)
         v3 = (uint32_t)v1 << 3;
         v4 = 0;
         do {
-            v5 = *(ptr_u *)(v2 + v4);
+            v5 = *(ptr_u *)(((char *)(v2)) + v4);
             if (v5 != NULL) {
                 VCALL(v5, 5)(v5, a3);
             }
@@ -30,7 +30,7 @@ void class_14647db40::vf4(uint64_t a2, uint64_t a3)
     v8 = (uint32_t)v6 << 3;
     v9 = 0;
     do {
-        v10 = *(ptr_u *)(v7 + v9);
+        v10 = *(ptr_u *)(((char *)(v7)) + v9);
         if (v10 != NULL) {
             VCALL(v10, 5)(v10, a3);
         }

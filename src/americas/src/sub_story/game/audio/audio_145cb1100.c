@@ -17,7 +17,7 @@ void sub_145cb1100(struct s_145cb1100_0 *a1)
         v3 = v2;
     } else {
         v4 = v2 >> 1;
-        sub_145791040((void *)a1 + 120, (v2 > 1 ? v4 : 1) + v2, (uint8_t)v4);
+        ((void * (*)(FD_ANYARGS))sub_145791040)((void *)a1 + 120, (v2 > 1 ? v4 : 1) + v2, (uint8_t)v4);
         v3 = a1->f0x7c_32;
     }
     v5 = (void *)a1->f0x80_64;

@@ -80,7 +80,7 @@ void sub_145b81e00(void)
     *(uint32_u *)&g_1476b4e00 = 0;
     *(uint32_u *)&g_1476b4e30 = 0;
     *(v256_u *)&g_1476b4e10 = v256(0, 0, 0, 0);
-    sub_145b82010((uint8_t)v1, (uint8_t)v2);
+    ((void (*)(FD_ANYARGS))sub_145b82010)((uint8_t)v1, (uint8_t)v2);
     sub_145b82110();
     sub_145b81fb0(); return;
 }

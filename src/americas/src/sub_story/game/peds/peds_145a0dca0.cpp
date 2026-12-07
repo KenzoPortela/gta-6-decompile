@@ -18,18 +18,18 @@ void class_146333980::sub_145a0dca0(struct s_1402f1740_32 *a2, uint64_t a3, void
     struct s_145a0dca0_32 *v8;
 
     sub_145726a50(this);
-    sub_1419bac20((void *)this + 152, a2);
-    v1 = a4 + 4;
+    sub_1419bac20(((struct s_1400ff690_0 *)(((char *)((void *)this)) + 152)), a2);
+    v1 = ((char *)(a4)) + 4;
     v2 = *(uint32_u *)v1;
     if (v2 != 0) {
-        v3 = (void *)this + 176;
+        v3 = ((char *)((void *)this)) + 176;
         v4 = 0;
         v5 = v2;
         do {
-            v6 = *(uint32_u *)(a4 + (v4 << 2) + 8);
+            v6 = *(uint32_u *)(((char *)(a4)) + (v4 << 2) + 8);
             v7 = (uint64_t)v6 & 0x1ffff;
             if (v7 == 0x1ffff) goto continue_b8;
-            v8 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v6 >> 17) & 0x1f) << 3));
+            v8 = ((struct s_140001440_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v6 >> 17) & 0x1f) << 3))));
             if (v8 == NULL) goto continue_b8;
             v9 = *(uint32_u *)(v8->f0x28_64 + (v7 << 2));
             if (((v9 >> 17) & 0x3ff) != v6 >> 22) goto continue_b8;
@@ -37,7 +37,7 @@ void class_146333980::sub_145a0dca0(struct s_1402f1740_32 *a2, uint64_t a3, void
             if ((v9 & v10) != v10) goto continue_b8;
             v11 = (void *)v8->f0x0_64;
             if (v11 != NULL) {
-                sub_14598fe20(v3, v11 + (uint32_t)v7 * v8->f0x8_32);
+                sub_14598fe20(((struct s_140001550_33 *)(v3)), ((struct class_1462e6510 *)(((char *)(v11)) + (uint32_t)v7 * v8->f0x8_32)));
                 v5 = *(uint32_u *)v1;
             }
         continue_b8:

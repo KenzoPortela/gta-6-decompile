@@ -31,7 +31,7 @@ int32_t class_14666aab0::vf27(int32_t a2, uint32_t a3)
                     return 1;
                 }
                 if (a3 == 1) {
-                    sub_1456ec4e0(this);
+                    sub_1456ec4e0(((struct class_1463fa7c0 *)(this)));
                     return 0;
                 }
             } else if (a3 == 1) {
@@ -60,7 +60,7 @@ void sub_145b672a0(struct class_14666aab0 *a1)
     if (v1 != 0.0f) {
         v2 = (struct s_145b672a0_33 *)sub_144dd7540(*(uint32_u *)(a1->f0x10_64 + 156));
         if (v2 == NULL || v2->f0x910_32 == -1) {
-            sub_14546c910(a1, 2); return;
+            sub_14546c910(((struct class_1463ca1c0 *)(a1)), 2); return;
         }
     }
     return;

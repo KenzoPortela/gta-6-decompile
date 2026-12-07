@@ -49,8 +49,8 @@ uint64_t class_1463cd450::vf17(struct s_140001440_32 *a2)
         }
         v3 = sub_14515d830(v2->f0xc_32, v2->f0x10_32, 0);
     } else {
-        v4 = (struct s_1459a7070_32 *)sub_1451b1310(v1);
-        v5 = (struct s_1459a7070_33 *)sub_1402eccc0(v4->f0x0_32, v4->f0x8_64, this->f0xa8_32);
+        v4 = (struct s_1459a7070_32 *)sub_1451b1310(((struct s_1451b1310_0 *)(v1)));
+        v5 = (struct s_1459a7070_33 *)sub_1402eccc0(v4->f0x0_32, ((void *)(v4->f0x8_64)), this->f0xa8_32);
         if (v5 == NULL) {
             v3 = 0x41f00000;
         } else {

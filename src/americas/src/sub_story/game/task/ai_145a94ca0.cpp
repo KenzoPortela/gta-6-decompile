@@ -17,11 +17,11 @@ void sub_145a94ca0(uint64_t a1, struct class_146647c90 *a2)
 struct class_146647c90 *class_146647c90::ctor()
 {
     ((struct class_146647b40 *)((struct class_146647b40 *)this))->ctor();
-    this->vt = (void *)&g_146647c90;
-    *(uint128_u *)((void *)this + 16) = 0;
-    *(uint128_u *)((void *)this + 28) = 0;
-    *(uint64_u *)((void *)this + 44) = 0x3f800000;
-    *(uint64_u *)((void *)this + 52) = 0x3f800000;
+    this->vt = ((struct class_146647c90_vtbl *)((void *)&g_146647c90));
+    *(uint128_u *)(((char *)((void *)this)) + 16) = 0;
+    *(uint128_u *)(((char *)((void *)this)) + 28) = 0;
+    *(uint64_u *)(((char *)((void *)this)) + 44) = 0x3f800000;
+    *(uint64_u *)(((char *)((void *)this)) + 52) = 0x3f800000;
     this->f0x3c_32 = 0x3f800000;
     return this;
 }

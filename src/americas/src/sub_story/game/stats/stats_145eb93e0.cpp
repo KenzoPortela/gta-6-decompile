@@ -16,7 +16,7 @@ int32_t class_146289f30::vf55()
     if (v2 == 0x1ffff) {
         return ((uint32_t)this->f0xb3_8 >> 1) & 1;
     }
-    v3 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v1 >> 17) & 0x1f) << 3));
+    v3 = ((struct s_140001440_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v1 >> 17) & 0x1f) << 3))));
     if (v3 == NULL) {
         return ((uint32_t)this->f0xb3_8 >> 1) & 1;
     }
@@ -27,7 +27,7 @@ int32_t class_146289f30::vf55()
     v5 = v3->f0x30_32;
     if ((v4 & v5) == v5) {
         v6 = (void *)v3->f0x0_64;
-        if (v6 != NULL && *(uint8_t *)(v6 + (uint32_t)v2 * v3->f0x8_32 + 48) == 3) {
+        if (v6 != NULL && *(uint8_t *)(((char *)(v6)) + (uint32_t)v2 * v3->f0x8_32 + 48) == 3) {
             return 82;
         }
     }

@@ -51,7 +51,7 @@ L_b3:
                     v5 = v4;
                 } else if ((uint8_t)sub_1406618e0(*(uint32_u *)(*(uint64_u *)(v5 + 336) + 12), 3) != 0) {
                     if ((uint8_t)sub_1406618e0(*(uint32_u *)(*(uint64_u *)(v4 + 336) + 12), 3) != 0) {
-                        v9 = (struct s_145d27550_34 *)sub_1405e46f0(*(uint32_u *)(v4 + 280), 3);
+                        v9 = (struct s_145d27550_34 *)((void * (*)(FD_ANYARGS))sub_1405e46f0)(*(uint32_u *)(v4 + 280), 3);
                         if (v9 != NULL) {
                             v5 = (uint8_t)sub_144e23920(v9->f0x9c_32) != 0 ? v4 : v5;
                         }

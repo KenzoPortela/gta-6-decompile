@@ -15,7 +15,7 @@ void sub_145bafec0(uint64_t a1, struct class_14638b280 *a2)
 struct class_14638b280 *class_14638b280::ctor()
 {
     this->f0x8_32 = 0;
-    this->vt = (void *)&g_14638b280;
+    this->vt = ((struct class_14638b280_vtbl *)((void *)&g_14638b280));
     this->f0x10_64 = 0;
     this->f0x18_32 = 0;
     this->f0x20_64 = 0;
@@ -34,12 +34,12 @@ struct class_14638b280 *class_14638b280::ctor()
     this->f0xa8_64 = 0;
     this->f0xb0_32 = 0;
     this->f0x80_32 = 0;
-    *(uint128_u *)((void *)this + 112) = 0;
+    *(uint128_u *)(((char *)((void *)this)) + 112) = 0;
     this->f0xa0_8 = 1;
     this->f0xd8_64 = 0;
     this->f0xe0_32 = 0;
     this->f0xc8_32 = 0;
-    *(uint128_u *)((void *)this + 184) = 0;
+    *(uint128_u *)(((char *)((void *)this)) + 184) = 0;
     this->f0xd0_8 = 1;
     this->f0xe8_8 = 0;
     this->f0xf0_64 = 0;

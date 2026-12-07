@@ -15,9 +15,9 @@ struct class_1463f7ba0 *class_1463f7ba0::ctor(struct s_14001b020_1 *a2, struct s
     v1 = a2->f0x8_32;
     *(uint32_u *)&local_20[8] = v1;
     *(uint64_u *)local_20 = a2->f0x0_64;
-    ((struct class_1463ea560 *)((struct class_1463ea560 *)self))->ctor(local_20, a3, (uint64_t)((uint8_t)v1));
-    *(uint128_u *)((void *)self + 24) = 0;
-    self->vt = (void *)&g_1463f7ba0;
+    ((struct class_1463ea560 *)((struct class_1463ea560 *)self))->ctor(((struct s_14001b020_1 *)(local_20)), a3, (uint64_t)((uint8_t)v1));
+    *(uint128_u *)(((char *)((void *)self)) + 24) = 0;
+    self->vt = ((struct class_1463f7ba0_vtbl *)((void *)&g_1463f7ba0));
     self->f0x41_8 = 0;
     *(uint128_u *)&self->f0x28_32 = 0;
     self->f0x38_64 = 0;

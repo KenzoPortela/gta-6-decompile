@@ -12,7 +12,7 @@ int32_t sub_145e8f380(struct s_14088b860_0 *a1)
     if (a1 == NULL) {
         v1 = 0;
     } else {
-        sub_14088b860(a1,   &v2);
+        ((void (*)(FD_ANYARGS))sub_14088b860)(a1,   &v2);
         v1 = f32_to_i32_trunc(as_f32((uint32_t)v2));
     }
     return v1;

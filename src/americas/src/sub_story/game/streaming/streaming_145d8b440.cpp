@@ -26,18 +26,18 @@ int8_t class_1464f1710::vf4(struct s_14004dc20_0 *a2)
         return 0;
     }
     v2 = v1->f0x9c_32;
-    v3 = sub_144d9f7c0(v2);
+    v3 = ((uint64_t)(sub_144d9f7c0(v2)));
     if (v3 == 0) {
         return 0;
     }
-    if (*(uint32_u *)(sub_144edcaf0(v3) + 12) != 0) {
+    if (*(uint32_u *)(sub_144edcaf0(((void *)(v3))) + 12) != 0) {
         return 0;
     }
     v4 = sub_144e6ea40(v2);
     if (v4 == 0) {
         return 0;
     }
-    v5 = (struct s_140140130_0 *)sub_144e6e9f0(v4);
+    v5 = (struct s_140140130_0 *)sub_144e6e9f0(((void *)(v4)));
     local_14 = 0;
     if ((uint8_t)sub_140140130(v5, 0x179dc4f9, &local_14) != 0) {
         v6 = local_14;

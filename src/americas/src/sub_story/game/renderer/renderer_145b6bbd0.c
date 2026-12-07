@@ -32,7 +32,7 @@ int32_t sub_145b6bbd0(void)
     sub_145b6bd50(&g_1498c1438);
     *(uint32_u *)&g_1498c1450 = 0xffffffff;
     sub_145b6bd50(&g_1498c1448);
-    sub_145b6bd70(72);
+    ((void (*)(FD_ANYARGS))sub_145b6bd70)(72);
     atexit(sub_143ddbe60);
     sub_140809010(&g_14a02cf40);
     *(uint64_u *)&g_1498c1470 = 0;

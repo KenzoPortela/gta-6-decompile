@@ -34,7 +34,7 @@ void sub_145bbddc0(void)
     *(uint64_u *)&g_14909704c = ~*(uint64_u *)&g_14909704c & 0x7eb07ffff;
     *(uint64_u *)&g_14ab731a8 = ~(uint128_t)*(uint64_u *)&g_14ab731a8 & 0x5ffffffffe117f1d;
     *(uint32_u *)&g_14ab731b0 = ~*(uint32_u *)&g_14ab731b0 & 7;
-    sub_145bbdeb0((uint8_t)v3, (uint8_t)v8, v5); return;
+    ((void (*)(FD_ANYARGS))sub_145bbdeb0)((uint8_t)v3, (uint8_t)v8, v5); return;
 }
 
 void sub_145bbdeb0(void)

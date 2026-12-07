@@ -25,7 +25,7 @@ int32_t sub_145967af0(struct class_146343980 *a1)
     v1 = sub_1450a0e20(a1->f0x8_64, 0);
     v2 = *(uint32_u *)(a1->f0x8_64 + 156);
     v3 = sub_144f47310(v2, 0);
-    v4 = (struct s_145967af0_33 *)sub_144d9f7c0(v2, 0);
+    v4 = (struct s_145967af0_33 *)((void * (*)(FD_ANYARGS))sub_144d9f7c0)(v2, 0);
     if (v4 == NULL) {
         v5 = 0;
     } else {

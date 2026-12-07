@@ -19,7 +19,7 @@ struct class_1465bab80 *class_1465bab80::deleting_dtor(uint32_t a2)
 
     this->dtor();
     if (a2 != 0) {
-        v1 = *(ptr_u *)&g_149e38458;
+        v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_149e38458));
         sub_1455060a0(v1, this);
         if (v1->f0x18_64 != 0) {
             sub_140189080(v1, this);
@@ -32,7 +32,7 @@ void class_1465bab80::dtor()
 {
     struct s_1452e2b10_0 *v1;
 
-    this->vt = (void *)&g_1465bab80;
+    this->vt = ((struct class_1465bab80_vtbl *)((void *)&g_1465bab80));
     ((struct class_1466412a0 *)((struct class_1466412a0 *)((uint64_t)this + 272)))->dtor();
     v1 = (struct s_1452e2b10_0 *)this->f0x80_64;
     if (v1 != NULL) {

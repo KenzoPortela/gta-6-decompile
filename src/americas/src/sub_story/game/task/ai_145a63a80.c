@@ -7,7 +7,7 @@
 void sub_145a63a80(void)
 {
     sub_140091b50(&g_1498457b0);
-    sub_145a63aa0(176); return;
+    ((uint128_t (*)(FD_ANYARGS))sub_145a63aa0)(176); return;
 }
 
 uint128_t sub_145a63aa0(void)

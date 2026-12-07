@@ -16,12 +16,12 @@ void sub_145b72db0(uint64_t a1, struct class_146640520 *a2)
 struct class_146640520 *class_146640520::ctor()
 {
     ((struct class_146640048 *)((struct class_146640048 *)this))->ctor();
-    this->vt = (void *)&g_146640520;
+    this->vt = ((struct class_146640520_vtbl *)((void *)&g_146640520));
     this->f0x30_64 = 0x3dcccccd00000000;
     this->f0x38_64 = 0;
     this->f0x40_32 = 0;
-    *(uint64_u *)((void *)this + 72) = 0x3f80000041200000;
-    *(uint64_u *)((void *)this + 80) = 0x47c34f8040000000;
+    *(uint64_u *)(((char *)((void *)this)) + 72) = 0x3f80000041200000;
+    *(uint64_u *)(((char *)((void *)this)) + 80) = 0x47c34f8040000000;
     this->f0x58_32 = 0x3e3851ec;
     this->f0x5c_8 = 0;
     this->f0x60_64 = 0x3f80000047c34f80;
@@ -30,8 +30,8 @@ struct class_146640520 *class_146640520::ctor()
     this->f0x70_64 = 0x3f80000041200000;
     this->f0x78_8 = 0;
     this->f0x7c_32 = 1500;
-    *(uint64_u *)((void *)this + 128) = 0x40a000003f800000;
-    *(uint64_u *)((void *)this + 136) = 0x47c34f8042c80000;
+    *(uint64_u *)(((char *)((void *)this)) + 128) = 0x40a000003f800000;
+    *(uint64_u *)(((char *)((void *)this)) + 136) = 0x47c34f8042c80000;
     this->f0x90_16 = 0;
     return this;
 }

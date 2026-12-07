@@ -24,7 +24,7 @@ struct s_145cb1050_16 *sub_145cb1050(struct class_146567010 *a1)
         v3 = v2;
     } else {
         v4 = v2 >> 1;
-        sub_145761eb0((void *)a1 + 8, (v2 > 1 ? v4 : 1) + v2, (uint8_t)v4);
+        ((void (*)(FD_ANYARGS))sub_145761eb0)((void *)a1 + 8, (v2 > 1 ? v4 : 1) + v2, (uint8_t)v4);
         v3 = a1->f0xc_32;
     }
     v5 = (void *)a1->f0x10_64;

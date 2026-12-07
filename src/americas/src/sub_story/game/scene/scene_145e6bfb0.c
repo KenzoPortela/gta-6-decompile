@@ -55,7 +55,7 @@ uint64_t sub_145e6bfb0(struct s_145e6bfb0_0 *a1, uint32_t a2, void *a3, void *a4
         v6 = (struct s_145e6bfb0_35 *)sub_1450bb780(v2->f0x9c_32);
         if (v6 != NULL) {
             v7 = as_f32(a5);
-            sub_144dd13d0(v6->f0x8_64,   &v8);
+            ((struct s_144dd13d0_16 * (*)(FD_ANYARGS))sub_144dd13d0)(v6->f0x8_64,   &v8);
             v9 = sub_14464fae0(v8, 2.5f);
             v10 = *(uint64_u *)local_78;
             v11 = (uint128_t)as_u32(as_f32((uint32_t)v9) * v7);

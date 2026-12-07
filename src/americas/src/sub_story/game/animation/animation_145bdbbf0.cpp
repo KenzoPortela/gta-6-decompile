@@ -8,7 +8,7 @@
 void sub_145bdbbf0(struct class_1465c32d0 *a1)
 {
     ((struct class_1465c32d0 *)(a1))->ctor();
-    sub_141dd6470((void *)a1 + 16);
+    sub_141dd6470(((struct s_140003fc0_0 *)(((char *)((void *)a1)) + 16)));
     a1->f0x20_32 = 0xffd91af2;
     return;
 }

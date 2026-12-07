@@ -20,7 +20,7 @@ uint64_t class_1465c8660::vf4()
     uint64_t local_28;
     uint64_t local_20;
 
-    v1 = (struct s_145e09370_32 *)sub_144db7a60(this->f0x10_64);
+    v1 = (struct s_145e09370_32 *)sub_144db7a60(((struct s_140214df0_32 *)(this->f0x10_64)));
     if (v1 == NULL) {
         return (uint64_t)v1;
     }
@@ -31,11 +31,11 @@ uint64_t class_1465c8660::vf4()
         if (v4 == NULL) {
             v1 = (struct s_145e09370_32 *)v4;
         } else {
-            v1 = (struct s_145e09370_32 *)sub_143858e80(v1, v4->f0x20_64, v4->f0x9c_32);
+            v1 = (struct s_145e09370_32 *)sub_143858e80(v1, ((struct s_14014da20_52 *)(v4->f0x20_64)), v4->f0x9c_32);
             if ((uint8_t)(uint64_t)v1 != 0) {
                 local_20 = 0;
-                local_28 = sub_140bdcb00(this, sub_140560450, 0, &local_20);
-                v1 = (struct s_145e09370_32 *)sub_140bdcb40(this, &local_28);
+                local_28 = ((uint64_t)(sub_140bdcb00(this, ((uint64_t)(sub_140560450)), 0, &local_20)));
+                v1 = (struct s_145e09370_32 *)sub_140bdcb40(((struct s_14016e410_0 *)(this)), &local_28);
             }
         }
     } else {

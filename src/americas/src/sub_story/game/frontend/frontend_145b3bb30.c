@@ -27,7 +27,7 @@ void sub_145b3bb30(struct class_1466e56c0 *a1, void *a2)
     *(uint128_t *)local_88 = *(uint128_t *)a2;
     *(uint32_u *)&local_88[100] = 0x40400000;
     sub_1403fc0d0(local_88, 0);
-    if ((uint8_t)sub_14014cec0(local_88, 0)   == 0) {
+    if ((uint8_t)((int32_t (*)(FD_ANYARGS))sub_14014cec0)(local_88, 0)   == 0) {
         v1 = 0;
         sub_141d64f50(a1, v1);
         return;

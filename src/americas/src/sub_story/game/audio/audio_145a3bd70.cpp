@@ -20,14 +20,14 @@ void sub_145a3bd70(uint64_t a1, struct class_146646700 *a2)
 struct class_146646700 *class_146646700::ctor()
 {
     ((struct class_146647b40 *)((struct class_146647b40 *)this))->ctor();
-    this->vt = (void *)&g_146646700;
+    this->vt = ((struct class_146646700_vtbl *)((void *)&g_146646700));
     this->f0x18_64 = 0;
     this->f0x20_32 = 0;
     this->f0x10_8 = 1;
-    *(uint64_u *)((void *)this + 48) = 0x3f8000003f800000;
-    *(uint64_u *)((void *)this + 56) = 0x3f8000003f800000;
+    *(uint64_u *)(((char *)((void *)this)) + 48) = 0x3f8000003f800000;
+    *(uint64_u *)(((char *)((void *)this)) + 56) = 0x3f8000003f800000;
     this->f0x40_32 = 0;
-    sub_145a3bde0((void *)this + 80);
+    sub_145a3bde0(((char *)((void *)this)) + 80);
     ((struct class_1466415c0 *)((struct class_1466415c0 *)((uint64_t)this + 112)))->ctor();
     return this;
 }

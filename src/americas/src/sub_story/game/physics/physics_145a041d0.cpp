@@ -31,9 +31,9 @@ struct class_1465bd070 *class_1465bd070::ctor(struct class_146648c70 *a2)
     struct s_145a04200_33 *v6;
 
     ((struct class_1465bc570 *)((struct class_1465bc570 *)this))->ctor(a2);
-    this->vt = (void *)&g_1465bd070;
-    sub_1410c4470((void *)this + 88, 0.0f, 0.0f);
-    v1 = (void *)this + 112;
+    this->vt = ((struct class_1465bd070_vtbl *)((void *)&g_1465bd070));
+    sub_1410c4470(((struct s_140ae5f50_33 *)(((char *)((void *)this)) + 88)), 0.0f, 0.0f);
+    v1 = ((char *)((void *)this)) + 112;
     *(v256_u *)v1 = v256(0, 0, 0, 0);
     this->f0x90_64 = 0xbf800000bf800000;
     v2 = (struct s_140c71100_0 *)sub_1454a7930();
@@ -43,7 +43,7 @@ struct class_1465bd070 *class_1465bd070::ctor(struct class_146648c70 *a2)
     } else {
         v4 = 0;
     }
-    sub_140c71100(v2, v1, v4, 0, 7);
+    sub_140c71100(v2, ((struct s_14030c430_0 *)(v1)), v4, 0, 7);
     v5 = (struct s_140c71100_0 *)sub_1454a7930();
     v6 = (struct s_145a04200_33 *)a2->f0x38_64;
     if (v6 != NULL) {
@@ -51,6 +51,6 @@ struct class_1465bd070 *class_1465bd070::ctor(struct class_146648c70 *a2)
     } else {
         v7 = 0;
     }
-    sub_140c71100(v5, (void *)this + 128, v7, 0, 7);
+    sub_140c71100(v5, ((struct s_14030c430_0 *)(((char *)((void *)this)) + 128)), v7, 0, 7);
     return this;
 }

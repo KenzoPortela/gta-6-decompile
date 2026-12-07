@@ -64,6 +64,6 @@ int8_t sub_145a76030(struct s_145a76030_0 *a1)
         }
     }
     a1->f0x94_32 = 0;
-    v5 = (int32_t)sub_1455dcef0((void *)a1 + 144, sub_143e41c00)   > -1;
+    v5 = (int32_t)((int32_t (*)(FD_ANYARGS))sub_1455dcef0)((void *)a1 + 144, sub_143e41c00)   > -1;
     return v5;
 }

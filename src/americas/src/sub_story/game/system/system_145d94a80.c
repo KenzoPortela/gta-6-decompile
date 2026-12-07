@@ -150,7 +150,7 @@ void sub_145d94e90(struct s_145d94e90_0 *a1)
     if (v9 == 0) {
         sub_144d9dab0(v4); return;
     }
-    sub_140b162f0(v3, 20,   &v10);
+    ((void * (*)(FD_ANYARGS))sub_140b162f0)(v3, 20,   &v10);
     v11 = *(uint64_u *)&g_146df5b88;
     v12 = (uint64_t)(uint32_t)v11 * 0x5cdcfaa7 + (v11 >> 32);
     v13 = insert128(0x3f800000, as_u32(1.0f - f32_min_x86(1.0f, as_f32((uint32_t)v10))), 0, 32);

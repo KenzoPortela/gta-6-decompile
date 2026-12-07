@@ -20,7 +20,7 @@ struct class_1467203c0 *class_1467203c0::ctor()
     ((struct class_14671b070 *)((struct class_14671b070 *)this))->ctor();
     this->f0x38_64 = 0;
     this->f0x40_32 = 0;
-    this->vt = (void *)&g_1467203c0;
+    this->vt = ((struct class_1467203c0_vtbl *)((void *)&g_1467203c0));
     this->f0x48_64 = (uint64_t)&g_146720420;
     this->f0x50_32 = 0;
     this->f0x58_32 = 0;

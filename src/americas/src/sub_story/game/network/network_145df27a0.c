@@ -22,7 +22,7 @@ void *sub_145df27a0(uint32_t a1)
     v3 = (void *)*(uint64_t __seg_gs *)0x58;
     v4 = *(uint64_u *)v3 + 5032;
     *(uint64_u *)v4 = v2;
-    v5 = (void *)sub_140104070(sub_14551d260(), a1, 16);
+    v5 = (void *)((uint64_t (*)(FD_ANYARGS))sub_140104070)(sub_14551d260(), a1, 16);
     if (*(uint8_t *)(*(uint64_u *)(v3 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();
     }

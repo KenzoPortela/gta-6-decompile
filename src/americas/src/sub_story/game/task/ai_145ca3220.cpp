@@ -12,10 +12,10 @@ uint64_t class_1461bcce0::vf15()
     void *v1;
     uint64_t v2;
 
-    v1 = (void *)this + 64;
-    sub_14066b310(v1, sub_14530dc70(this->f0x30_64));
+    v1 = ((char *)((void *)this)) + 64;
+    sub_14066b310(((struct class_1461a9290 *)(v1)), ((struct s_14050c330_0 *)(sub_14530dc70(((struct s_140669d40_32 *)(this->f0x30_64))))));
     this->f0x168_64 = 0;
-    v2 = sub_1457daf00(this, sub_1456c9930, 0, (void *)this + 360);
+    v2 = ((uint64_t)(sub_1457daf00(this, ((uint64_t)(sub_1456c9930)), 0, ((char *)((void *)this)) + 360)));
     this->f0x160_64 = v2;
     return v2;
 }

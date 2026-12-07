@@ -27,6 +27,6 @@ int32_t sub_145a29f00(void *a1)
 {
     uint64_t v1;
 
-    sub_144fc2180(0, a1,   &v1);
+    ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, a1,   &v1);
     return sub_141cd5210((uint32_t)v1);
 }

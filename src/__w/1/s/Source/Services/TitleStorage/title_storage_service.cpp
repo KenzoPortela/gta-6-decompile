@@ -7,8 +7,8 @@ void xbox__services__title_storage__TitleStorageService__TitleStorageUploadBlobS
 {
     uint8_t local_34[36];
 
-    sub_141a32620(a1, local_34);
-    if (strftime(a2, 255, "%a, %d %b %Y %H:%M:%S GMT", local_34) == 0) {
+    sub_141a32620(a1, ((struct tm *)(local_34)));
+    if (strftime(a2, 255, ((void *)("%a, %d %b %Y %H:%M:%S GMT")), local_34) == 0) {
         *(uint8_t *)a2 = 0;
     }
     return;

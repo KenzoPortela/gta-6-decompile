@@ -63,7 +63,7 @@ void sub_145c57fb0(uint32_t a1)
             v25 = v12 + 8;
             *(uint8_t *)(v23 + 16) = *(uint8_t *)v12;
             *(uint128_u *)v24 = 0;
-            sub_142bc2b30(v24, v25, __noarg);
+            ((void (*)(FD_ANYARGS))sub_142bc2b30)(v24, v25, __noarg);
             *(uint8_t *)v11 = 128;
             *(uint32_u *)(v12 + 12) = 0;
             v26 = v12 + 16;

@@ -11,8 +11,8 @@
 struct class_14671ebd0 *class_14671ebd0::ctor()
 {
     ((struct class_14671b070 *)((struct class_14671b070 *)this))->ctor();
-    this->vt = (void *)&g_14671ebd0;
+    this->vt = ((struct class_14671ebd0_vtbl *)((void *)&g_14671ebd0));
     ((struct class_14671c9d0 *)((struct class_14671c9d0 *)((uint64_t)this + 64)))->ctor();
-    *(uint128_t *)((void *)this + 144) = 0;
+    *(uint128_t *)(((char *)((void *)this)) + 144) = 0;
     return this;
 }

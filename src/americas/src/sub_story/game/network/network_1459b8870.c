@@ -35,13 +35,13 @@ void sub_1459b8870(struct class_1466c1120 *a1, struct s_1459b8870_1 *a2)
         sub_14546c910(a1, 3);
         return;
     }
-    sub_140743850(sub_144da0df0(a2->f0x9c_32, 3), 3);
+    ((void (*)(FD_ANYARGS))sub_140743850)(((void * (*)(FD_ANYARGS))sub_144da0df0)(a2->f0x9c_32, 3), 3);
     if (a1->f0x68_32 == 0) {
         v5 = NULL;
     } else {
         v5 = (struct s_1402f2ca0_0 *)a1->f0x20_64;
     }
-    if ((uint8_t)sub_1402f2ca0(v5, 3)   == 0) {
+    if ((uint8_t)((uint64_t (*)(FD_ANYARGS))sub_1402f2ca0)(v5, 3)   == 0) {
         return;
     }
     sub_1459b8970(a1, a2, local_38, &local_48);

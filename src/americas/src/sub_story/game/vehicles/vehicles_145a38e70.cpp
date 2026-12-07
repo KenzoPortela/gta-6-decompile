@@ -5,13 +5,13 @@
 
 struct class_1463df7f0 *class_1463df7f0::ctor()
 {
-    this->vt = (void *)&g_1463df7f0;
+    this->vt = ((struct class_1463df7f0_vtbl *)((void *)&g_1463df7f0));
     this->f0x8_64 = 0xffffffff00000000;
     this->f0x10_64 = 0xbdcccccdbdcccccd;
     this->f0x28_64 = 0;
-    *(uint128_u *)((void *)this + 24) = 0;
-    *(uint64_u *)((void *)this + 48) = 0x3f8000003f800000;
-    *(uint64_u *)((void *)this + 56) = 0x3f8000003f800000;
+    *(uint128_u *)(((char *)((void *)this)) + 24) = 0;
+    *(uint64_u *)(((char *)((void *)this)) + 48) = 0x3f8000003f800000;
+    *(uint64_u *)(((char *)((void *)this)) + 56) = 0x3f8000003f800000;
     this->f0x40_64 = 0x43fa000043fa0000;
     this->f0x48_32 = 0x43fa0000;
     this->f0x4c_16 = 1;

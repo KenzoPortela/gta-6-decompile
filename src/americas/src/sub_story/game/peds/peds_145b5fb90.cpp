@@ -29,11 +29,11 @@ uint64_t sub_145b5fba0(uint32_t a1)
         v1->f0x84_8 = (v1->f0x84_8 & 0xf8) | 4;
         v1->f0x52_8 = v1->f0x52_8 | 2;
         v1->f0x3c_32 = 0x42200000;
-        v2 = (void *)v1 + 48;
+        v2 = ((char *)((void *)v1)) + 48;
         *(uint128_t *)v2 = v_shuffle32x4(u128(0xbf000000bf000000, 0xbf000000bf000000), *(uint128_u *)v2, 0, 1, 2, 7);
-        v3 = (void *)v1 + 64;
+        v3 = ((char *)((void *)v1)) + 64;
         *(uint128_t *)v3 = v_shuffle32x4(u128(0x3f0000003f000000, 0x3f0000003f000000), *(uint128_u *)v3, 0, 1, 2, 7);
-        *(uint128_t *)((void *)v1 + 32) = 0;
+        *(uint128_t *)(((char *)((void *)v1)) + 32) = 0;
         if ((uint8_t)sub_1403d5cf0(v1) == 0) {
             __trap("bp");
         }

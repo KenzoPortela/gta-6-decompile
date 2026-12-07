@@ -16,13 +16,13 @@ uint64_t class_1461aa390::vf7(uint128_t a2)
     }
     v2 = (void *)this->f0x40_64;
     v3 = (uint64_t)v1 * 112;
-    v4 = v2 + 23;
+    v4 = ((char *)(v2)) + 23;
     v5 = 0;
     v6 = v1;
     do {
-        v7 = *(uint64_u *)(v2 + v5 + 88);
+        v7 = *(uint64_u *)(((char *)(v2)) + v5 + 88);
         if (v7 != 0) {
-            v6 = ((fn_t)v7)(((uint64_t)v4 + v5) & 0xfffffffffffffff0, sub_14530dc70(this->f0x30_64), a2);
+            v6 = ((fn_t)v7)(((uint64_t)v4 + v5) & 0xfffffffffffffff0, sub_14530dc70(((struct s_140669d40_32 *)(this->f0x30_64))), a2);
         }
         v5 = v5 + 112;
     } while (v3 != v5);

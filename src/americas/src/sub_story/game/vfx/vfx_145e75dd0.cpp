@@ -32,9 +32,9 @@ uint64_t class_1466854c0::sub_145e75dd0(uint8_t a2)
                 v5 = this->f0x540_32;
                 if (v5 != -1 && v5 == v3->f0x150_32) {
                     if ((uint8_t)sub_140b808a0(v4->f0x8_64, 0) != 0) {
-                        sub_1409a0580(v3, 0);
+                        sub_1409a0580(((struct class_146302ea0 *)(v3)), 0);
                     }
-                    sub_140fc2cd0((void *)v4 + 5968, 14);
+                    sub_140fc2cd0(((struct s_140fc2ce0_0 *)(((char *)((void *)v4)) + 5968)), 14);
                 }
             }
             v6 = this->f0x548_32;

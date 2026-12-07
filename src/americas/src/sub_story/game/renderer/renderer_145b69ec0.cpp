@@ -9,7 +9,7 @@
 
 struct class_14671fa50 *class_14671fa50::ctor()
 {
-    this->vt = (void *)&g_14671fa50;
+    this->vt = ((struct class_14671fa50_vtbl *)((void *)&g_14671fa50));
     this->f0x8_32 = 0;
     this->f0x10_64 = (uint64_t)&g_146720420;
     this->f0x18_32 = 0;
@@ -20,8 +20,8 @@ struct class_14671fa50 *class_14671fa50::ctor()
         this->f0x20_32 = 0;
     }
     this->f0x88_64 = 0;
-    *(v256_u *)((void *)this + 104) = v256(0, 0, 0, 0);
-    *(v256_u *)((void *)this + 72) = v256(0, 0, 0, 0);
-    *(v256_u *)((void *)this + 40) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)this)) + 104) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)this)) + 72) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)this)) + 40) = v256(0, 0, 0, 0);
     return this;
 }

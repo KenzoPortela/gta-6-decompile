@@ -14,7 +14,7 @@ int32_t class_146282220::vf55(void *a2)
     uint32_t v2;
     struct s_145cc4e70_32 *v3;
 
-    v1 = this->vf94();
+    v1 = ((uint64_t)(this->vf94()));
     if (v1 == 0) {
         v2 = 4;
     } else {
@@ -22,7 +22,7 @@ int32_t class_146282220::vf55(void *a2)
         if (v3 == NULL) {
             return ((uint32_t)this->f0xb3_8 >> 1) & 1;
         }
-        if (sub_1414fc240(v3->f0x9c_32, 1) != v1) {
+        if (((uint64_t)(sub_1414fc240(v3->f0x9c_32, 1))) != v1) {
             return 15;
         }
         if (v3 == a2) {

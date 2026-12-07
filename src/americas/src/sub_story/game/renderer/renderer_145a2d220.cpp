@@ -21,8 +21,8 @@ void sub_145a2d220(uint32_t a1)
 
 struct class_1462fa838 *class_1462fa838::ctor()
 {
-    sub_141c9bf90(this);
-    this->vt = (void *)&g_1462fa838;
+    sub_141c9bf90(((struct class_146187b70 *)(this)));
+    this->vt = ((struct class_1462fa838_vtbl *)((void *)&g_1462fa838));
     sub_145a2d290(this);
     return this;
 }

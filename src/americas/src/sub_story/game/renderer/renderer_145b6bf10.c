@@ -41,7 +41,7 @@ int8_t sub_145b6bf30(void *a1)
             sub_144fb0e90();
         }
     L_145b6bf83:
-        sub_141f8a1b0(  &v4);
+        ((void (*)(FD_ANYARGS))sub_141f8a1b0)(  &v4);
         if (*(uint8_t *)&g_149247f68 != 1) goto continue_b12;
         for (;;) {
             v4 = sub_142578760(v1);

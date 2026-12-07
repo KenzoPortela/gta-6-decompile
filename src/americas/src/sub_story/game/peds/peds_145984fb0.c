@@ -47,7 +47,7 @@ void sub_145984fb0(struct s_145984fb0_0 *a1, void *a2)
         v6 = v5;
     } else {
         v7 = v5 >> 1;
-        sub_141c8f4e0((void *)a1 + 168, (v5 > 1 ? v7 : 1) + v5, (uint8_t)v7);
+        ((void (*)(FD_ANYARGS))sub_141c8f4e0)((void *)a1 + 168, (v5 > 1 ? v7 : 1) + v5, (uint8_t)v7);
         v6 = a1->f0xac_32;
     }
     v8 = (void *)a1->f0xb0_64;

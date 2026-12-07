@@ -11,7 +11,7 @@ void sub_145d5e750(void)
 {
     struct class_1464716c0 *v1, *v2;
 
-    v1 = (struct class_1464716c0 *)sub_144d9c160(8, 8);
+    v1 = (struct class_1464716c0 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(8, 8);
     if (v1 == NULL) {
         v2 = *(ptr_u *)&g_148d479f0;
         if (v2 == NULL) {

@@ -18,7 +18,7 @@ void sub_145a9dc60(void)
     v1 = *(ptr_u *)&g_14abbeef0;
     v2 = sub_1450cef40(v1->f0x8_64, v1->f0x10_32, 0x74b31be3, 1);
     if (*(uint32_u *)&g_1476d4ef0 < (uint32_t)v2) {
-        sub_145a9dd60(&g_1476d4ef0, (uint32_t)v2, 227);
+        ((void (*)(FD_ANYARGS))sub_145a9dd60)(&g_1476d4ef0, (uint32_t)v2, 227);
     }
     if (*(uint32_u *)&g_1476d4f00 < (uint32_t)v2) {
         sub_145a9dd60(&g_1476d4f00, (uint32_t)v2);

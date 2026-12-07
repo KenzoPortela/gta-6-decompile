@@ -37,7 +37,7 @@ void sub_145badfe0(void)
     do {
         v3 = v1 + 2048;
         *(uint16_u *)v2 = v3;
-        v2 = v2 + 4;
+        v2 = ((char *)(v2)) + 4;
         v1 = v1 + 1;
     } while (v1 != 0);
     *(uint16_u *)v2 = 0xffff;
@@ -65,7 +65,7 @@ void sub_145bae100(void)
     struct s_1401bd1f0_0 *v2;
     int64_t v3;
 
-    ((struct class_14658fe50 *)((struct class_14658fe50 *)&g_148004810))->ctor("AnimStore", 78, 1, 0, 39);
+    ((struct class_14658fe50 *)((struct class_14658fe50 *)&g_148004810))->ctor(((void *)("AnimStore")), 78, 1, 0, 39);
     *(ptr_u *)&g_148004810 = (void *)&g_1461cff40;
     *(uint64_u *)&g_148004868 = 0;
     sub_141a625a0();
@@ -79,7 +79,7 @@ void sub_145bae100(void)
         v2 = (struct s_1401bd1f0_0 *)&g_148004880;
     }
     sub_1401bd1f0(v2, v1, v3);
-    sub_1417c8b30(&g_148004890);
+    sub_1417c8b30(((struct s_1417c8b30_0 *)(&g_148004890)));
     *(uint8_t *)&g_1480048b8 = 0;
     return;
 }

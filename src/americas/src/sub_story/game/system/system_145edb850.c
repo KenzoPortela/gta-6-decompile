@@ -12,5 +12,5 @@ uint64_t sub_145edb850(void *a1, struct s_144de5400_0 *a2, uint64_t a3)
     if (v1 != (uint64_t)sub_144de5400) {
         return ((fn_t)v1)(a2, (uint32_t)a3, a3);
     }
-    return sub_144de5400(a2, 0);
+    return ((uint64_t (*)(FD_ANYARGS))sub_144de5400)(a2, 0);
 }

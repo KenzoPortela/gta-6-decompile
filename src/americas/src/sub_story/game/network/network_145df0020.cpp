@@ -28,8 +28,8 @@ struct class_1465b4e30 *class_1465b50a0::vf4(struct s_140001550_33 *a2, struct s
         v1->f0x28_64 = 0x100000001;
         v1->f0x38_64 = 0xf000ff;
         v1->f0x40_16 = 256;
-        v1->vt = (void *)&g_1465b4e30;
-        *(v256_u *)((void *)v1 + 80) = v256(0, 0, 0, 0);
+        v1->vt = ((struct class_1465b4e30_vtbl *)((void *)&g_1465b4e30));
+        *(v256_u *)(((char *)((void *)v1)) + 80) = v256(0, 0, 0, 0);
         v1->f0x70_32 = 0;
         ((struct class_1465b4cb0 *)(v1))->sub_141405720(a2->f0x4_32);
     }

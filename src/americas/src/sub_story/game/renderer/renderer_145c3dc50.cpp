@@ -10,12 +10,12 @@ void sub_145c3dc50(void)
 {
     struct class_146530c88 *v1;
 
-    v1 = *(ptr_u *)&g_14929bbc0;
+    v1 = ((struct class_146530c88 *)(*(ptr_u *)&g_14929bbc0));
     if (v1 == NULL) {
-        v1 = (struct class_146530c88 *)sub_144d9c160(64, 8);
+        v1 = (struct class_146530c88 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(64, 8);
         if (v1 != NULL) {
             ((struct class_146530c88 *)(v1))->ctor();
-            v1->vt = (void *)&g_146530c88;
+            v1->vt = ((struct class_146530c88_vtbl *)((void *)&g_146530c88));
         }
         *(ptr_u *)&g_14929bbc0 = v1;
     }
@@ -24,7 +24,7 @@ void sub_145c3dc50(void)
 
 struct class_146530c88 *class_146530c88::ctor()
 {
-    this->vt = (void *)&g_146530c88;
+    this->vt = ((struct class_146530c88_vtbl *)((void *)&g_146530c88));
     this->f0x8_64 = 0x10000014b;
     this->f0x10_64 = 0;
     this->f0x18_32 = 0;

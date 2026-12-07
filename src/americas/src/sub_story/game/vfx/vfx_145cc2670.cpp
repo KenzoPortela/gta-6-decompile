@@ -15,7 +15,7 @@ int32_t class_146289450::vf103()
     uint64_t v3;
     uint32_t local_14;
 
-    v1 = (struct s_143015e70_0 *)sub_145245780(this);
+    v1 = (struct s_143015e70_0 *)sub_145245780(((struct class_14626b050 *)(this)));
     v2 = (struct s_1410381a0_0 *)sub_140886700(this);
     if (v2 == NULL) {
         v3 = ((uint64_t)v2 & 0xffffffffffffff00) | 1;

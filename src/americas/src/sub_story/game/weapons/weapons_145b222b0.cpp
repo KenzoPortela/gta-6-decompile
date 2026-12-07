@@ -9,8 +9,8 @@
 
 struct class_14633ce88 *class_14633ce88::ctor()
 {
-    this->vt = (void *)&g_14633ce88;
-    *(uint128_u *)((void *)this + 8) = 0;
+    this->vt = ((struct class_14633ce88_vtbl *)((void *)&g_14633ce88));
+    *(uint128_u *)(((char *)((void *)this)) + 8) = 0;
     this->f0x18_64 = 0;
     sub_145b222f0(this);
     return this;
@@ -33,12 +33,12 @@ void sub_145b222f0(struct s_145b222f0_0 *a1)
 
 struct s_145b22330_0 *sub_145b22330(struct s_145b22330_0 *a1)
 {
-    *(uint128_u *)((void *)a1 + 8) = 0;
+    *(uint128_u *)(((char *)((void *)a1)) + 8) = 0;
     a1->f0x18_64 = 0;
     a1->f0x0_64 = (uint64_t)a1;
     a1->f0x38_64 = (uint64_t)a1;
     a1->f0x40_8 = 0;
-    *(uint128_u *)((void *)a1 + 32) = 0;
+    *(uint128_u *)(((char *)((void *)a1)) + 32) = 0;
     a1->f0x30_32 = 0;
     a1->f0x58_64 = 127;
     a1->f0x50_64 = 0xffffffff00000000;

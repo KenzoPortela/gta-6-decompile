@@ -44,7 +44,7 @@ void sub_1459ba260(uint32_t a1)
     v8 = *(ptr_u *)&g_14abbeef0;
     *(uint32_u *)&g_1477d8a0c = 0;
     v9 = (uint32_t)sub_1450cef40(v8->f0x8_64, v8->f0x10_32, 0x9af473c7, 1);
-    sub_1459ba340(&g_1477d89f0, (uint32_t)((v9 > 5000 ? v9 : 5000) + 7) & 0x7ffffff8, 199);
+    ((void (*)(FD_ANYARGS))sub_1459ba340)(&g_1477d89f0, (uint32_t)((v9 > 5000 ? v9 : 5000) + 7) & 0x7ffffff8, 199);
     if (*(uint32_u *)&g_1477bea28 <= 999) {
         sub_1459ba450(); return;
     }

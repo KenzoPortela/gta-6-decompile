@@ -13,8 +13,8 @@ void sub_145d3f3a0(uint64_t a1, struct class_1463d83c0 *a2)
         a2->f0x1e0_32 = 0;
         a2->f0x1f0_64 = 0;
         a2->f0x1f8_32 = 0;
-        *(uint128_u *)((void *)a2 + 532) = 0;
-        a2->vt = (void *)&g_1463d83c0;
+        *(uint128_u *)(((char *)((void *)a2)) + 532) = 0;
+        a2->vt = ((struct class_1463d83c0_vtbl *)((void *)&g_1463d83c0));
     }
     return;
 }

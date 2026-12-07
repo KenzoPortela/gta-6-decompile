@@ -5,5 +5,5 @@
 
 uint64_t class_146333ee0::vf133(struct s_14002ff10_1 *a2)
 {
-    return sub_14002ff10(this, a2);
+    return ((uint64_t)(sub_14002ff10(this, a2)));
 }

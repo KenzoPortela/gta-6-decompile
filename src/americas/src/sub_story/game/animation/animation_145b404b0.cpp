@@ -29,7 +29,7 @@ void sub_145b404b0(void)
 void sub_145b40500(struct s_145b40500_0 *a1, uint64_t a2)
 {
     sub_141d66670(a1, a2);
-    sub_145b40530((void *)a1 + 128, a1->f0x28_64); return;
+    sub_145b40530(((struct s_145b40530_0 *)(((char *)((void *)a1)) + 128)), ((struct s_141d66670_32 *)(a1->f0x28_64))); return;
 }
 
 void sub_145b40530(struct s_145b40530_0 *a1, struct s_145b40530_1 *a2)
@@ -38,7 +38,7 @@ void sub_145b40530(struct s_145b40530_0 *a1, struct s_145b40530_1 *a2)
         return;
     }
     a1->f0x40_32 = a2->f0x10_32;
-    sub_141d66380(a1, a2); return;
+    sub_141d66380(((struct s_141d66380_0 *)(a1)), ((struct s_140040120_33 *)(a2))); return;
 }
 
 struct s_145b40550_0 *sub_145b40550(struct s_145b40550_0 *a1)
@@ -48,27 +48,27 @@ struct s_145b40550_0 *sub_145b40550(struct s_145b40550_0 *a1)
     *(v256_u *)a1 = v256(0, 0, 0, 0);
     a1->f0x20_32 = 0;
     ((struct class_1465fd810 *)((struct class_1465fd810 *)((uint64_t)a1 + 48)))->ctor(0);
-    sub_145b405f0((void *)a1 + 128);
+    sub_145b405f0(((struct s_145b40530_0 *)(((char *)((void *)a1)) + 128)));
     return a1;
 }
 
 struct class_1465fd810 *class_1465fd810::ctor(uint8_t a2)
 {
     ((struct class_14659ef10 *)((struct class_14659ef10 *)this))->ctor();
-    this->vt = (void *)&g_1465fd810;
+    this->vt = ((struct class_1465fd810_vtbl *)((void *)&g_1465fd810));
     this->f0x28_64 = 0;
     this->f0x30_32 = 0;
-    *(uint128_u *)((void *)this + 56) = 0;
-    sub_145538d80((void *)this + 40, a2);
+    *(uint128_u *)(((char *)((void *)this)) + 56) = 0;
+    sub_145538d80(((struct s_1405e0540_0 *)(((char *)((void *)this)) + 40)), a2);
     return this;
 }
 
 struct s_145b405f0_0 *sub_145b405f0(struct s_145b405f0_0 *a1)
 {
-    *(v256_u *)((void *)a1 + 32) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)a1)) + 32) = v256(0, 0, 0, 0);
     *(v256_u *)a1 = v256(0, 0, 0, 0);
     a1->f0x40_32 = 0;
-    sub_145bba760((void *)a1 + 72);
+    sub_145bba760(((struct s_145bba760_0 *)(((char *)((void *)a1)) + 72)));
     a1->f0x208_8 = a1->f0x208_8 & 0xfe;
     return a1;
 }

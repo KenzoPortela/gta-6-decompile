@@ -23,10 +23,10 @@ uint64_t sub_145a72e60(void)
 {
     struct class_14659e650 *v1;
 
-    v1 = *(ptr_u *)&g_146b74ad8;
+    v1 = ((struct class_14659e650 *)(*(ptr_u *)&g_146b74ad8));
     if (v1 == NULL) {
-        v1 = (struct class_14659e650 *)sub_140c884b0(&g_146b74ad8, sub_1408cefd0);
-        ((struct class_14659e650 *)(v1))->sub_1403aa8f0(sub_14203f1b0, sub_143680ef0, sub_140c10490);
+        v1 = (struct class_14659e650 *)sub_140c884b0(((struct s_140c884b0_0 *)(&g_146b74ad8)), ((uint64_t)(sub_1408cefd0)));
+        ((struct class_14659e650 *)(v1))->sub_1403aa8f0(((uint64_t)(sub_14203f1b0)), ((uint64_t)(sub_143680ef0)), ((uint64_t)(sub_140c10490)));
         *(uint64_u *)&g_146b74a9f = sub_145a72ed0();
         ((struct class_14659e650 *)(v1))->sub_1404284e0(sub_1415dbd60());
     }
@@ -42,10 +42,10 @@ uint64_t sub_145a72ee0(void)
 {
     struct class_14659e650 *v1;
 
-    v1 = *(ptr_u *)&g_1469e3f80;
+    v1 = ((struct class_14659e650 *)(*(ptr_u *)&g_1469e3f80));
     if (v1 == NULL) {
-        v1 = (struct class_14659e650 *)sub_140c884b0(&g_1469e3f80, sub_142c1f680);
-        ((struct class_14659e650 *)(v1))->sub_1403aa8f0(sub_141fff780, sub_1422224f0, sub_1422a4070);
+        v1 = (struct class_14659e650 *)sub_140c884b0(((struct s_140c884b0_0 *)(&g_1469e3f80)), ((uint64_t)(sub_142c1f680)));
+        ((struct class_14659e650 *)(v1))->sub_1403aa8f0(((uint64_t)(sub_141fff780)), ((uint64_t)(sub_1422224f0)), ((uint64_t)(sub_1422a4070)));
         *(uint64_u *)&g_1469e3f03 = sub_145a72f40();
     }
     return (uint64_t)v1;
@@ -60,10 +60,10 @@ uint64_t sub_145a72f50(void)
 {
     struct class_14659e650 *v1;
 
-    v1 = *(ptr_u *)&g_1469e3e90;
+    v1 = ((struct class_14659e650 *)(*(ptr_u *)&g_1469e3e90));
     if (v1 == NULL) {
-        v1 = (struct class_14659e650 *)sub_140c884b0(&g_1469e3e90, sub_142c1f690);
-        ((struct class_14659e650 *)(v1))->sub_1403aa8f0(sub_142ae5ea0, sub_141fd0350, sub_140004380);
+        v1 = (struct class_14659e650 *)sub_140c884b0(((struct s_140c884b0_0 *)(&g_1469e3e90)), ((uint64_t)(sub_142c1f690)));
+        ((struct class_14659e650 *)(v1))->sub_1403aa8f0(((uint64_t)(sub_142ae5ea0)), ((uint64_t)(sub_141fd0350)), ((uint64_t)(sub_140004380)));
     }
     return (uint64_t)v1;
 }

@@ -13,11 +13,11 @@ struct class_1463ecbc0 *class_1463ecbc0::ctor(struct class_146399310 *a2, uint8_
     uint8_t v2;
 
     this->f0x8_8 = 0;
-    this->vt = (void *)&g_1463ecbc0;
+    this->vt = ((struct class_1463ecbc0_vtbl *)((void *)&g_1463ecbc0));
     v1 = sub_140e6b1c0(a2->f0x2b50_32);
     v2 = (a3 << 2) | (a4 << 1) | ((uint32_t)v1 == 0) | (this->f0x10_8 & 0xf8);
     this->f0x10_8 = v2;
-    this->f0x10_8 = (v2 & 0xf7) | ((uint8_t)sub_145b9aee0(a2) << 3);
+    this->f0x10_8 = (v2 & 0xf7) | ((uint8_t)sub_145b9aee0(((struct s_145b9aee0_0 *)(a2))) << 3);
     this->f0x8_8 = 1;
     return this;
 }
@@ -38,7 +38,7 @@ int8_t sub_145b9aee0(struct s_145b9aee0_0 *a1)
     if (v1 == 0x1ffff) {
         return 0;
     }
-    v2 = *(ptr_u *)&g_14abb6918;
+    v2 = ((struct s_14000b5b0_33 *)(*(ptr_u *)&g_14abb6918));
     v3 = *(uint32_u *)(v2->f0x28_64 + ((uint64_t)(v1 & 0x1ffff) << 2));
     if ((~v3 & v2->f0x30_32) != 0) {
         return 0;

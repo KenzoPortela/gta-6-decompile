@@ -60,7 +60,7 @@ int32_t class_146526a50::vf2()
         v16 = atomic_cas8((uint64_t)&self->f0xed_8, 0, 1);
     }
 L_b2:
-    VCALL(&self->f0x20_64, 1)((void *)self + 32);
+    VCALL(&self->f0x20_64, 1)(((char *)((void *)self)) + 32);
     self->f0x28_64 = 0xd00000000;
     self->f0xed_8 = 0;
     self->f0xee_8 = 0;

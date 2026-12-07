@@ -12,8 +12,8 @@ struct class_146635ae0 *class_146635ae0::ctor()
 
     this->f0x8_32 = 1;
     this->f0x10_32 = 23;
-    this->vt = (void *)&g_146635ae0;
-    v1 = *(ptr_u *)&g_14abcc310;
+    this->vt = ((struct class_146635ae0_vtbl *)((void *)&g_146635ae0));
+    v1 = ((struct class_14663bde0 *)(*(ptr_u *)&g_14abcc310));
     v2 = v1->vt->vf10__purecall(v1, 8, 0);
     if (v2 != 0) {
         *(uint64_u *)v2 = 0;

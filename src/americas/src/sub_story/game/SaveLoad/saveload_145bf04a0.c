@@ -42,7 +42,7 @@ void *sub_145bf04a0(struct s_145bf04a0_0 *a1, uint32_t a2)
     }
     if (!v4) {
         sub_142aedb00(v3);
-        sub_144d9c130(v3, 16);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v3, 16);
     }
     return NULL;
 }

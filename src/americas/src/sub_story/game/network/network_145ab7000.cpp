@@ -18,11 +18,11 @@ struct class_146640580 *class_146640580::ctor()
 
     ((struct class_146640048 *)((struct class_146640048 *)this))->ctor();
     v1 = *(v256_t *)&g_14617f300;
-    this->vt = (void *)&g_146640580;
-    *(uint128_t *)((void *)this + 48) = 0;
-    *(v256_u *)((void *)this + 64) = v1;
-    *(uint64_u *)((void *)this + 96) = 0x41a0000041200000;
-    *(uint64_u *)((void *)this + 104) = 0x3dcccccd42b30000;
+    this->vt = ((struct class_146640580_vtbl *)((void *)&g_146640580));
+    *(uint128_t *)(((char *)((void *)this)) + 48) = 0;
+    *(v256_u *)(((char *)((void *)this)) + 64) = v1;
+    *(uint64_u *)(((char *)((void *)this)) + 96) = 0x41a0000041200000;
+    *(uint64_u *)(((char *)((void *)this)) + 104) = 0x3dcccccd42b30000;
     this->f0x70_32 = 0x3e99999a;
     return this;
 }

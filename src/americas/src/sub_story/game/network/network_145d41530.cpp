@@ -17,8 +17,8 @@ int32_t sub_145d41530(struct s_145d41530_0 *a1)
         sub_143ec9470(v1);
         a1->f0x30_32 = 0xffffffff;
     }
-    v2 = (void *)a1 + 64;
-    sub_14180fee0(v2);
+    v2 = ((char *)((void *)a1)) + 64;
+    sub_14180fee0(((struct s_14003ac60_0 *)(v2)));
     ((struct class_1463a01e0 *)((struct class_1463a01e0 *)v2))->vf30();
     if (a1->f0x38_32 == 1) {
         v3 = atomic_cas32((uint64_t)&a1->f0x38_32, 1, 4);

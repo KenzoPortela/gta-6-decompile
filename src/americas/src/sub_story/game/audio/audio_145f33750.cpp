@@ -17,7 +17,7 @@ int32_t class_1466b9f50::vf27(int32_t a2, uint32_t a3)
     if (a2 >= 0) {
         if (a2 == 0) {
             if (a3 == 1) {
-                sub_1415c31e0(this);
+                sub_1415c31e0(((struct class_1463fa7c0 *)(this)));
                 return 0;
             }
             if ((a3 & 0xfffffffd) != 0) {

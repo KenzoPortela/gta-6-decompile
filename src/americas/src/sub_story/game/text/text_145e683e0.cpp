@@ -13,8 +13,8 @@ struct class_146648630 *class_146647fa0::vf1()
 
     v1 = (struct class_146648630 *)sub_14154c800();
     if (v1 != NULL) {
-        ((struct class_1465b9540 *)((struct class_1465b9540 *)v1))->ctor(this);
-        v1->vt = (void *)&g_146648630;
+        ((struct class_1465b9540 *)((struct class_1465b9540 *)v1))->ctor(((struct class_146647ba0 *)(this)));
+        v1->vt = ((struct class_146648630_vtbl *)((void *)&g_146648630));
     }
     return v1;
 }

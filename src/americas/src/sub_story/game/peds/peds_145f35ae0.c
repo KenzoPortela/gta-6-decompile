@@ -15,6 +15,6 @@ uint64_t sub_145f35ae0(struct s_145f35ae0_0 *a1, uint64_t a2)
     if (v1 != (uint64_t)sub_145f35ac0) {
         return ((fn_t)v1)(v2, a2, r8, sub_145f35ac0);
     }
-    sub_145306d30(v2->f0x8_64, (uint16_t)a2, v2->f0x10_64, sub_145f35ac0);
+    ((void (*)(FD_ANYARGS))sub_145306d30)(v2->f0x8_64, (uint16_t)a2, v2->f0x10_64, sub_145f35ac0);
     return 0;
 }

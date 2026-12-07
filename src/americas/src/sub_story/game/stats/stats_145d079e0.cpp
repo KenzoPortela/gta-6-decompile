@@ -14,5 +14,5 @@ struct class_146367c20 *class_146367c20::vf19(struct s_140afadc0_1 *a2)
     if (v1 == NULL) {
         return this;
     }
-    return sub_141a45e00(v1, this->f0x8_32);
+    return ((struct class_146367c20 *)(sub_141a45e00(v1, this->f0x8_32)));
 }

@@ -73,7 +73,7 @@ uint64_t sub_145bb9d70(struct s_145bb9d70_0 *a1, struct s_141dbf2f0_1 *a2)
         a1->f0xb26e_8 = a1->f0xb26e_8 | 4;
         sub_145bba060(a1, 1);
         a1->f0xaca8_8 = a1->f0xaca8_8 | 0xf;
-        v7 = (struct s_145bb9d70_32 *)sub_1451ad2b0(a1->f0x2a78_32, 1);
+        v7 = (struct s_145bb9d70_32 *)((void * (*)(FD_ANYARGS))sub_1451ad2b0)(a1->f0x2a78_32, 1);
         if (v7 != NULL) {
             v8 = sub_140d01e10(v7->f0x9c_32);
             if (v8 != 0) {

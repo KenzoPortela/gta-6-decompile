@@ -153,13 +153,13 @@ int8_t sub_145d28160(struct s_145d28160_0 *a1, struct s_145d28160_1 *a2, uint128
         }
         local_118 = v36;
         sub_145338810(a1, &local_118);
-        sub_143053f70(a2, &local_198, a1, a3, v19,   &v17);
+        ((void (*)(FD_ANYARGS))sub_143053f70)(a2, &local_198, a1, a3, v19,   &v17);
         v18 = 1;
     }
     *(uint32_u *)&local_188[4] = 0;
     v54 = *(uint64_u *)&local_188[8];
     if (v54 != 0) {
-        sub_144d9c130(v54,   &v17);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v54,   &v17);
     }
     v55 = 1;
     if (v18 != 0) {

@@ -21,10 +21,10 @@ int32_t sub_145ba4840(void)
     struct s_145ba48c0_0 *v1;
 
     if (*(uint64_u *)&g_1498f6ad8 == 0) {
-        *(uint64_u *)&g_1498f6ad8 = sub_144d9c160(1, 1);
+        *(uint64_u *)&g_1498f6ad8 = ((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(1, 1);
     }
     if (*(uint64_u *)&g_149aa53b0 == 0) {
-        v1 = (struct s_145ba48c0_0 *)sub_144d9c160(72, 8);
+        v1 = (struct s_145ba48c0_0 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(72, 8);
         if (v1 != NULL) {
             sub_145ba48c0(v1);
         }

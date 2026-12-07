@@ -72,7 +72,7 @@ void sub_145efa470(void)
             v12 = *(ptr_u *)(v8 + v11);
             if (v12 != NULL) {
                 sub_143b9fc90(v12);
-                sub_144d9c130(v12, 32);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v12, 32);
             }
             v11 = v11 + 8;
         } while (v10 != v11);
@@ -94,7 +94,7 @@ void sub_145efa470(void)
         sub_1412e3400(v15);
         sub_1412e3400((void *)v14 + 32);
         sub_1412e3400(v14);
-        sub_144d9c130(v14, 128);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v14, 128);
         v13 = *(ptr_u *)&g_14929b300;
     }
     v13->f0x98_64 = 0;
@@ -105,7 +105,7 @@ void sub_145efa470(void)
             v18 = *(ptr_u *)(v16->f0x8_64 + ((uint64_t)v17 << 4) + 8);
             if (v18 != NULL) {
                 sub_143b99a40(v18);
-                sub_144d9c130(v18, 48);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v18, 48);
             }
             v19 = v17 + 1;
             if (v19 < v16->f0x10_16) {
@@ -153,7 +153,7 @@ void sub_145efa470(void)
                 if (v28 != 0) {
                     sub_143b9f8c0(v24->f0x8_64, v28);
                 }
-                sub_144d9c130(v24, 80);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v24, 80);
             }
             v29 = v23 + 1;
             if (v29 < v22->f0x10_16) {
@@ -181,7 +181,7 @@ void sub_145efa470(void)
         do {
             v34 = *(uint64_u *)(v32->f0x8_64 + ((uint64_t)v33 << 4) + 8);
             if (v34 != 0) {
-                sub_144d9c130(v34, 8);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v34, 8);
             }
             v35 = v33 + 1;
             if (v35 < v32->f0x10_16) {
@@ -210,7 +210,7 @@ void sub_145efa470(void)
             v40 = *(ptr_u *)(v38->f0x8_64 + ((uint64_t)v39 << 4) + 8);
             if (v40 != NULL) {
                 sub_1459e60c0(v40->f0x8_64, v40->f0x12_16);
-                sub_144d9c130(v40, 24);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v40, 24);
             }
             v41 = v39 + 1;
             if (v41 < v38->f0x10_16) {
@@ -250,7 +250,7 @@ void sub_145efa470(void)
                     sub_144d9c130(v48);
                 }
             }
-            sub_144d9c130(v46, 40);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v46, 40);
         continue_b85:
             v49 = v45 + 1;
             v50 = v49 >= v44->f0x10_16;

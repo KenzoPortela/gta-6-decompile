@@ -6,6 +6,6 @@
 
 int32_t class_1465c32e0::dtor()
 {
-    this->vt = (void *)&g_1465c32e0;
-    return sub_141d6b990((void *)this + 8);
+    this->vt = ((struct class_1465c32e0_vtbl *)((void *)&g_1465c32e0));
+    return sub_141d6b990(((struct s_14046d820_33 *)(((char *)((void *)this)) + 8)));
 }

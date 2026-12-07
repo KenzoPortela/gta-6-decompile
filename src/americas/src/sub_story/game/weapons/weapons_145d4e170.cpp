@@ -12,7 +12,7 @@ void class_1463e9010::vf2()
     if (this->f0x21_8 == 1 && this->f0x20_8 == 1) {
         v1 = (void *)this->f0x18_64;
         v2 = this->f0x14_32;
-        sub_1417c5bb0(v1, v1 + (v2 << 2), v2);
+        sub_1417c5bb0(v1, ((char *)(v1)) + (v2 << 2), v2);
         this->f0x21_8 = 0;
     }
     return;

@@ -26,7 +26,7 @@ void sub_145efb0e0(void)
         v6 = *(ptr_u *)v5;
         if (v6 != NULL) {
             sub_142be8a60(v6);
-            sub_144d9c130(v6, 40);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v6, 40);
         }
         *(uint64_u *)v5 = 0;
         v4 = v4 + 8;

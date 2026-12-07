@@ -32,25 +32,25 @@ void sub_145a39540(uint64_t a1, struct class_1465597a0 *a2)
 
 struct class_1465597a0 *class_1465597a0::ctor()
 {
-    this->vt = (void *)&g_1465597a0;
-    sub_145a398e0((void *)this + 16);
-    sub_145a39700((void *)this + 112);
-    sub_145a397e0((void *)this + 132);
-    sub_145a39840((void *)this + 188);
-    sub_1456a36a0((void *)this + 264);
-    sub_145a396d0((void *)this + 272);
-    sub_14573bc70((void *)this + 280);
-    sub_145a39780((void *)this + 288);
-    sub_145a39760((void *)this + 316);
-    sub_145a396c0((void *)this + 340);
-    sub_145a39810((void *)this + 352);
-    sub_145a396e0((void *)this + 432);
-    sub_145a396b0((void *)this + 464);
-    sub_145a39720((void *)this + 472);
-    sub_145a397b0((void *)this + 496);
-    sub_145a39880((void *)this + 544);
-    sub_145a39940((void *)this + 656);
-    sub_145a39740((void *)this + 784);
+    this->vt = ((struct class_1465597a0_vtbl *)((void *)&g_1465597a0));
+    sub_145a398e0(((struct s_145a398e0_0 *)(((char *)((void *)this)) + 16)));
+    sub_145a39700(((struct s_140003340_34 *)(((char *)((void *)this)) + 112)));
+    sub_145a397e0(((struct s_145a397e0_0 *)(((char *)((void *)this)) + 132)));
+    sub_145a39840(((struct s_1406e80b0_32 *)(((char *)((void *)this)) + 188)));
+    sub_1456a36a0(((char *)((void *)this)) + 264);
+    sub_145a396d0(((char *)((void *)this)) + 272);
+    sub_14573bc70(((char *)((void *)this)) + 280);
+    sub_145a39780(((struct s_141c8da10_0 *)(((char *)((void *)this)) + 288)));
+    sub_145a39760(((struct s_1458072c0_0 *)(((char *)((void *)this)) + 316)));
+    sub_145a396c0(((struct s_1408e49b0_0 *)(((char *)((void *)this)) + 340)));
+    sub_145a39810(((char *)((void *)this)) + 352);
+    sub_145a396e0(((char *)((void *)this)) + 432);
+    sub_145a396b0(((struct s_1400feec0_32 *)(((char *)((void *)this)) + 464)));
+    sub_145a39720(((struct s_140003340_34 *)(((char *)((void *)this)) + 472)));
+    sub_145a397b0(((struct s_145a397b0_0 *)(((char *)((void *)this)) + 496)));
+    sub_145a39880(((struct s_145a39880_0 *)(((char *)((void *)this)) + 544)));
+    sub_145a39940(((struct s_145a39940_0 *)(((char *)((void *)this)) + 656)));
+    sub_145a39740(((char *)((void *)this)) + 784);
     this->f0x330_16 = 257;
     this->f0x334_32 = 0x3e800000;
     this->f0x338_8 = 0;

@@ -19,7 +19,7 @@ uint128_t sub_145f36140(struct s_145f36140_0 *a1, struct s_145f36140_1 *a2, floa
     if (((uint8_t)v2 & 1) != 0) {
         *(uint8_t *)a4 = 1;
         v3 = sub_145100b40(a1);
-        sub_145100b00(a1,   &v4);
+        ((uint64_t (*)(FD_ANYARGS))sub_145100b00)(a1,   &v4);
         v5 = a1->f0x40_f32;
         v6 = ~(uint128_t)(uint32_t)-(int32_t)(v5 < 0.0f) & insert128(v3, as_u32(f32_min_x86(as_f32((uint32_t)v3) - as_f32((uint32_t)v4), v5)), 0, 32);
     } else {

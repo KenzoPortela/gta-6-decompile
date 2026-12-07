@@ -14,7 +14,7 @@ struct class_1461b35c0 *sub_145b2c3b0(void)
 {
     struct class_1461b35c0 *v1;
 
-    v1 = (struct class_1461b35c0 *)sub_144d9c160(544, 8);
+    v1 = (struct class_1461b35c0 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(544, 8);
     if (v1 != NULL) {
         ((struct class_1461b35c0 *)(v1))->ctor();
     }
@@ -25,7 +25,7 @@ struct class_1461b35c0 *class_1461b35c0::ctor()
 {
     struct class_1461b35c0 *self = this;
     ((struct class_1461b34d0 *)((struct class_1461b34d0 *)self))->ctor();
-    self->vt = (void *)&g_1461b35c0;
+    self->vt = ((struct class_1461b35c0_vtbl *)((void *)&g_1461b35c0));
     self->f0x8_64 = (uint64_t)&g_1461b3658;
     self->f0x10_64 = (uint64_t)&g_1461b3668;
     self->f0x18_64 = (uint64_t)&g_1461b3678;
@@ -39,7 +39,7 @@ struct class_1461b35c0 *class_1461b35c0::ctor()
     self->f0x60_64 = (uint64_t)&g_1461a7638;
     self->f0x68_64 = (uint64_t)&g_1461a7648;
     self->f0x218_64 = 0;
-    *(uint128_u *)((void *)self + 512) = 0;
+    *(uint128_u *)(((char *)((void *)self)) + 512) = 0;
     self->f0x210_32 = 0;
     return self;
 }

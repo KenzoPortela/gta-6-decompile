@@ -18,7 +18,7 @@ void class_14666dee0::vf33()
     if (v1 != NULL) {
         VCALL(v1, 0)(v1, 1);
     }
-    sub_1454d6430((void *)this + 264, 0); return;
+    sub_1454d6430(((char *)((void *)this)) + 264, 0); return;
 }
 
 void sub_145b3e4b0(struct class_14666dee0 *a1)
@@ -44,7 +44,7 @@ void sub_145b3e4b0(struct class_14666dee0 *a1)
     if (v3 == 0) {
         v4 = 0x1ffff;
     } else {
-        v5 = *(ptr_u *)&g_14ab7f648;
+        v5 = ((struct s_1400019e0_34 *)(*(ptr_u *)&g_14ab7f648));
         v6 = (uint32_t)((v3 - v5->f0x0_64) / v5->f0x8_32) & 0x1ffff;
         v4 = (*(uint32_u *)(v5->f0x28_64 + ((uint64_t)v6 << 2)) & 0xfffe0000) | v6;
     }

@@ -24,7 +24,7 @@ uint64_t class_14635b870::vf20(struct s_145b610d0_1 *a2)
     if (v2 == 0x1ffff) {
         return 0;
     }
-    v3 = *(ptr_u *)&g_14abb6918;
+    v3 = ((struct s_14000b5b0_33 *)(*(ptr_u *)&g_14abb6918));
     v4 = *(uint32_u *)(v3->f0x28_64 + ((uint64_t)(v2 & 0x1ffff) << 2));
     if ((~v4 & v3->f0x30_32) != 0) {
         return 0;

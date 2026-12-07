@@ -28,7 +28,7 @@ void sub_145a59b80(struct class_146663950 *a1)
     sub_141801ff0(a1, 115, 0);
     if (v1 != NULL && (a1->f0x1b8_32 & 8) != 0) {
         v2 = (struct s_144ef62d0_0 *)sub_144e59150(v1->f0x9c_32);
-        if ((uint8_t)sub_144ef62d0(v2, 0, 0)   != 0) {
+        if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_144ef62d0)(v2, 0, 0)   != 0) {
             v3 = v1->f0x9c_32;
             if ((*(uint8_t *)(sub_144dd7540(v3) + 59) & 2) != 0) {
                 v4 = (struct s_145a59b80_34 *)sub_141460980(v3);

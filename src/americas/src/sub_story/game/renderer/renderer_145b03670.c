@@ -91,7 +91,7 @@ void sub_145b037c0(void)
 
     v1 = *(ptr_u *)&g_14abbeef0;
     v2 = sub_1450cef40(v1->f0x8_64, v1->f0x10_32, 0xd0c5a13b, 1);
-    sub_144fd9dd0(&local_18, sub_144fc99c0(0, 5, 59), 59);
+    ((void * (*)(FD_ANYARGS))sub_144fd9dd0)(&local_18, ((void * (*)(FD_ANYARGS))sub_144fc99c0)(0, 5, 59), 59);
     v3 = (struct s_145b037c0_33 *)sub_144f97130(56);
     if (v3 != NULL) {
         v3->f0x20_64 = 0;
@@ -117,7 +117,7 @@ struct s_144fd9d80_16 *sub_145b03840(void)
     v3 = v1->f0x10_32;
     v4 = sub_1450cef40(v2, v3, 0xb74ae5dd, 1);
     v5 = sub_1450cef40(v2, v3, 0xb74ae5dd, (uint32_t)v4);
-    sub_144fd9dd0(&local_18, sub_144fc99c0(0, 5, 221), 221);
+    ((void * (*)(FD_ANYARGS))sub_144fd9dd0)(&local_18, ((void * (*)(FD_ANYARGS))sub_144fc99c0)(0, 5, 221), 221);
     v6 = (struct s_145b03840_33 *)sub_144f97130(56);
     if (v6 != NULL) {
         v6->f0x20_64 = 0;
@@ -142,7 +142,7 @@ void sub_145b038e0(void)
     v3 = v1->f0x10_32;
     v4 = sub_1450cef40(v2, v3, 0xbdafd444, 1);
     v5 = sub_1450cef40(v2, v3, 0xbdafd444, (uint32_t)v4);
-    sub_144fd9dd0(&local_18, sub_144fc99c0(0, 5, 68), 68);
+    ((void * (*)(FD_ANYARGS))sub_144fd9dd0)(&local_18, ((void * (*)(FD_ANYARGS))sub_144fc99c0)(0, 5, 68), 68);
     v6 = (struct s_145b038e0_33 *)sub_144f97130(56);
     if (v6 != NULL) {
         v6->f0x20_64 = 0;
@@ -168,7 +168,7 @@ void sub_145b03980(void)
     v3 = v1->f0x10_32;
     v4 = sub_1450cef40(v2, v3, 0x40e9b904, 1);
     v5 = sub_1450cef40(v2, v3, 0x40e9b904, (uint32_t)v4);
-    sub_144fd9dd0(&local_18, sub_144fc99c0(0, 5, 4), 4);
+    ((void * (*)(FD_ANYARGS))sub_144fd9dd0)(&local_18, ((void * (*)(FD_ANYARGS))sub_144fc99c0)(0, 5, 4), 4);
     v6 = (struct s_145b03980_33 *)sub_144f97130(56);
     if (v6 != NULL) {
         v6->f0x20_64 = 0;
@@ -194,7 +194,7 @@ void sub_145b03a20(void)
     v3 = v1->f0x10_32;
     v4 = sub_1450cef40(v2, v3, 0x4ae101f, 1);
     v5 = sub_1450cef40(v2, v3, 0x4ae101f, (uint32_t)v4);
-    sub_144fd9dd0(&local_18, sub_144fc99c0(0, 5, 31), 31);
+    ((void * (*)(FD_ANYARGS))sub_144fd9dd0)(&local_18, ((void * (*)(FD_ANYARGS))sub_144fc99c0)(0, 5, 31), 31);
     v6 = (struct s_145b03a20_33 *)sub_144f97130(56);
     if (v6 != NULL) {
         v6->f0x20_64 = 0;

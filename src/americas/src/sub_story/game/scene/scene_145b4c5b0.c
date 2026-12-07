@@ -42,7 +42,7 @@ __regs_t sub_145b4c5b0(struct s_144e95640_0 *a1, struct s_145b4c5b0_1 *a2, struc
         if (v3 == (uint64_t)&g_1499a6b88) {
             v2 = (uint64_t)&g_1499a6b88;
         } else {
-            sub_145b4ca10(a1, v3, a4,   &xmm0,   &v2);
+            ((void (*)(FD_ANYARGS))sub_145b4ca10)(a1, v3, a4,   &xmm0,   &v2);
         }
         break;
     case 5: case 8: case 10: case 64: case 69: case 86: case 88:
@@ -79,12 +79,12 @@ __regs_t sub_145b4c5b0(struct s_144e95640_0 *a1, struct s_145b4c5b0_1 *a2, struc
     case 78:
         v5 = a3->f0xc_32;
         sub_144da26b0(a2->f0x10_64, &local_48, a3->f0xa_16);
-        sub_145223d50(&local_38, &local_40, &local_48,   &xmm0,   &v2);
+        ((uint64_t (*)(FD_ANYARGS))sub_145223d50)(&local_38, &local_40, &local_48,   &xmm0,   &v2);
         if (v5 >= 1) {
             v6 = local_48;
             v7 = v5;
             do {
-                sub_145b4c5b0(local_38, local_40, v6, a4,   &v8,   &xmm0);
+                ((__regs_t (*)(FD_ANYARGS))sub_145b4c5b0)(local_38, local_40, v6, a4,   &v8,   &xmm0);
                 a4 = (void *)a4 + v2;
                 v7 = v7 - 1;
             } while (v7 != 0);
@@ -95,7 +95,7 @@ __regs_t sub_145b4c5b0(struct s_144e95640_0 *a1, struct s_145b4c5b0_1 *a2, struc
         return __tailcall(sub_145b4c9f0(a4));
     case 81:
         sub_144da26b0(a2->f0x10_64, &local_48, a3->f0xa_16);
-        v9 = sub_145223d50(&local_38, &local_40, &local_48,   &xmm0);
+        v9 = ((uint64_t (*)(FD_ANYARGS))sub_145223d50)(&local_38, &local_40, &local_48,   &xmm0);
         v10 = (void *)a4 + ((uint64_t)(int32_t)(a3->f0xc_32 * (uint32_t)v9 + 3) & 0xfffffffffffffffc);
         v11 = bswap32(*(uint32_u *)v10);
         *(uint32_u *)v10 = v11;
@@ -105,7 +105,7 @@ __regs_t sub_145b4c5b0(struct s_144e95640_0 *a1, struct s_145b4c5b0_1 *a2, struc
             v12 = local_48;
             v13 = 0;
             do {
-                sub_145b4c5b0(local_38, local_40, v12, a4,   &v2,   &xmm0);
+                ((__regs_t (*)(FD_ANYARGS))sub_145b4c5b0)(local_38, local_40, v12, a4,   &v2,   &xmm0);
                 v14 = v13 + 1;
                 a4 = (void *)a4 + v9;
                 v13 = v14;
@@ -114,7 +114,7 @@ __regs_t sub_145b4c5b0(struct s_144e95640_0 *a1, struct s_145b4c5b0_1 *a2, struc
         break;
     case 82:
         sub_144da26b0(a2->f0x10_64, &local_48, a3->f0xa_16);
-        sub_145223d50(&local_38, &local_40, &local_48,   &xmm0,   &v2);
+        ((uint64_t (*)(FD_ANYARGS))sub_145223d50)(&local_38, &local_40, &local_48,   &xmm0,   &v2);
         v15 = bswap32(a4->f0x4_32);
         a4->f0x4_32 = v15;
         if (v15 >= 1) {
@@ -122,7 +122,7 @@ __regs_t sub_145b4c5b0(struct s_144e95640_0 *a1, struct s_145b4c5b0_1 *a2, struc
             v17 = (void *)a4 + 8;
             v18 = 0;
             do {
-                sub_145b4c5b0(local_38, local_40, v16, v17,   &v19,   &xmm0);
+                ((__regs_t (*)(FD_ANYARGS))sub_145b4c5b0)(local_38, local_40, v16, v17,   &v19,   &xmm0);
                 v20 = v18 + 1;
                 v17 = v17 + v2;
                 v18 = v20;

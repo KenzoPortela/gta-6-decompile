@@ -11,7 +11,7 @@ int8_t class_1465f71a0::vf1()
     this->f0x14_32 = 0;
     local_28 = u128(0x3f8000003f800000, 0x3f8000003f800000);
     local_18 = u128(0x45fa000045fa0000, 0x45fa000045fa0000);
-    sub_145c0a300((void *)this + 1792, &local_18, &local_28);
+    sub_145c0a300(((char *)((void *)this)) + 1792, &local_18, &local_28);
     return 1;
 }
 
@@ -52,9 +52,9 @@ void sub_145c0a300(void *a1, void *a2, void *a3)
     v30 = v_fmul32x4(v29, v_fsub32x4(u128(0x3f8000003f800000, 0x3f8000003f800000), v13));
     v31 = v_fmul32x4(v30, u128(0x3f0000003f000000, 0x3f0000003f000000));
     *(uint128_t *)a1 = v31;
-    *(uint128_t *)(a1 + 16) = v30;
-    *(uint128_t *)(a1 + 32) = v31;
-    *(uint128_t *)(a1 + 48) = v_fmul32x4(v_fmul32x4(v13, u128(0xc0000000c0000000, 0xc0000000c0000000)), v29);
-    *(uint128_t *)(a1 + 64) = v_fmul32x4(v29, v_fsub32x4(u128(0x3f8000003f800000, 0x3f8000003f800000), v26));
+    *(uint128_t *)(((char *)(a1)) + 16) = v30;
+    *(uint128_t *)(((char *)(a1)) + 32) = v31;
+    *(uint128_t *)(((char *)(a1)) + 48) = v_fmul32x4(v_fmul32x4(v13, u128(0xc0000000c0000000, 0xc0000000c0000000)), v29);
+    *(uint128_t *)(((char *)(a1)) + 64) = v_fmul32x4(v29, v_fsub32x4(u128(0x3f8000003f800000, 0x3f8000003f800000), v26));
     return;
 }

@@ -11,10 +11,10 @@ struct class_1461d9010 *class_1461d9010::ctor()
     uint128_t v1;
 
     ((struct class_1461d8dd0 *)((struct class_1461d8dd0 *)this))->ctor((uint64_t)(&v1));
-    this->vt = (void *)&g_1461d9010;
+    this->vt = ((struct class_1461d9010_vtbl *)((void *)&g_1461d9010));
     this->f0x3e8_64 = 0;
     this->f0x3f0_32 = 0x1ffff;
-    *(uint128_u *)((void *)this + 1012) = v_eq32x4(v1, v1);
+    *(uint128_u *)(((char *)((void *)this)) + 1012) = v_eq32x4(v1, v1);
     this->f0x388_32 = 1;
     return this;
 }

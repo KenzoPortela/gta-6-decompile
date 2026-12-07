@@ -19,11 +19,11 @@ struct class_146641ee8 *class_146641ee8::ctor()
 
     ((struct class_146641b80 *)((struct class_146641b80 *)this))->ctor();
     v1 = *(v256_t *)&g_14617edc0;
-    this->vt = (void *)&g_146641ee8;
+    this->vt = ((struct class_146641ee8_vtbl *)((void *)&g_146641ee8));
     this->f0x28_32 = 0;
-    *(v256_u *)((void *)this + 44) = v1;
-    *(uint64_u *)((void *)this + 76) = 0x4000000040400000;
-    *(uint64_u *)((void *)this + 84) = 0x3e4ccccd40600000;
+    *(v256_u *)(((char *)((void *)this)) + 44) = v1;
+    *(uint64_u *)(((char *)((void *)this)) + 76) = 0x4000000040400000;
+    *(uint64_u *)(((char *)((void *)this)) + 84) = 0x3e4ccccd40600000;
     this->f0x5c_64 = 0x3e4ccccd3f800000;
     this->f0x64_32 = 300;
     return this;

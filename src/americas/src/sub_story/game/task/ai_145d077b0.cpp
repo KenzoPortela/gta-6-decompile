@@ -19,12 +19,12 @@ uint64_t class_1463693e0::vf19(struct s_14004dc20_0 *a2)
     }
     v1 = (struct s_145d077b0_32 *)sub_144fe39f0(v1->f0x9c_32);
     if (v1 != NULL) {
-        v1 = (struct s_145d077b0_32 *)sub_1451a56d0(*(uint64_u *)((void *)v1 + 120));
+        v1 = (struct s_145d077b0_32 *)sub_1451a56d0(((struct class_146628a10 *)(*(uint64_u *)(((char *)((void *)v1)) + 120))));
         if (v1 != NULL) {
-            v2 = *(uint32_u *)((void *)v1 + 320);
+            v2 = *(uint32_u *)(((char *)((void *)v1)) + 320);
             v3 = ~this->f0x10_32 & (this->f0xc_32 | v2);
             if (v2 != v3) {
-                *(uint32_u *)((void *)v1 + 320) = v3;
+                *(uint32_u *)(((char *)((void *)v1)) + 320) = v3;
             }
         }
     }

@@ -10,11 +10,11 @@ struct class_14633fac0 *sub_145cf39a0(void)
 {
     struct class_14633fac0 *v1;
 
-    v1 = (struct class_14633fac0 *)sub_144d9c160(40, 8);
+    v1 = (struct class_14633fac0 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(40, 8);
     if (v1 != NULL) {
         ((struct class_14633fa80 *)((struct class_14633fa80 *)v1))->ctor();
-        v1->vt = (void *)&g_14633fac0;
-        *(uint128_u *)((void *)v1 + 24) = 0;
+        v1->vt = ((struct class_14633fac0_vtbl *)((void *)&g_14633fac0));
+        *(uint128_u *)(((char *)((void *)v1)) + 24) = 0;
     }
     return v1;
 }

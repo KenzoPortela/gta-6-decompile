@@ -8,5 +8,5 @@
 int32_t sub_145ccc230(void)
 {
     sub_141643cf0(&g_1478acd48, sub_1427f0d30, sub_1427f0d60, sub_1427f0d70);
-    return atexit(sub_1427f0df0, 48, 96, 112);
+    return ((int32_t (*)(FD_ANYARGS))atexit)(sub_1427f0df0, 48, 96, 112);
 }

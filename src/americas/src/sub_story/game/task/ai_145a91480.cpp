@@ -32,13 +32,13 @@ void class_1463c9590::vf15()
     if (v2 == 0x1ffff) {
         return;
     }
-    v3 = *(ptr_u *)&g_14abbe2e8;
+    v3 = ((struct s_140001440_34 *)(*(ptr_u *)&g_14abbe2e8));
     v4 = v2 & 0x1ffff;
     v5 = *(uint32_u *)(v3->f0x28_64 + ((uint64_t)v4 << 2));
     if ((~v5 & v3->f0x30_32) == 0 && (v5 & 0x7fe0000) == (v2 & 0xfffe0000)) {
         v6 = (void *)v3->f0x0_64;
         if (v6 != NULL) {
-            sub_145a914f0(this, v1, v6 + v4 * v3->f0x8_32); return;
+            sub_145a914f0(this, v1, ((struct class_1462e6510 *)(((char *)(v6)) + v4 * v3->f0x8_32))); return;
         }
     }
     return;

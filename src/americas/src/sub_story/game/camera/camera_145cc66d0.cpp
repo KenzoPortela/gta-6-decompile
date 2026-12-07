@@ -17,7 +17,7 @@ int32_t class_1462a00a0::vf8()
     uint32_t v2;
     struct s_145cc66d0_33 *v4;
 
-    v1 = (struct s_145cc66d0_32 *)sub_145245810(this);
+    v1 = (struct s_145cc66d0_32 *)sub_145245810(((struct class_14626b050 *)(this)));
     if (v1 == NULL) {
         return ((uint64_t)v1 & 0xffffffffffffff00) | 1;
     }

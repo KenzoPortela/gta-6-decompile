@@ -26,7 +26,7 @@ void sub_145e54090(struct s_145e54090_0 *a1)
     v3 = (struct s_145e54090_32 *)sub_1407ba630(local_10);
     if (v3 != NULL) {
         if (((uint32_t)28 >> (v3->f0x30_32 & 0x1f)) & 1) {
-            v4 = (struct s_145e54090_33 *)sub_1450bb780(v3->f0x9c_32, 28);
+            v4 = (struct s_145e54090_33 *)((uint64_t (*)(FD_ANYARGS))sub_1450bb780)(v3->f0x9c_32, 28);
             if (v4 != NULL) {
                 sub_1415a7a10(v4->f0x8_64, &g_14ab440c8); return;
             }

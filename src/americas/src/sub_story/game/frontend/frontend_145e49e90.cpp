@@ -27,7 +27,7 @@ int32_t class_1466178b0::vf4(struct s_14004dc20_0 *a2)
         return 0;
     }
     v3 = (rdi & 0xffffffffffffff00) | 1;
-    v4 = (struct s_145e49e90_34 *)sub_145203960(v2->f0x650_64, v2->f0x660_64, 398, 1);
+    v4 = (struct s_145e49e90_34 *)sub_145203960(((void *)(v2->f0x650_64)), ((void *)(v2->f0x660_64)), 398, 1);
     if (v4 == NULL) {
         return 0;
     }

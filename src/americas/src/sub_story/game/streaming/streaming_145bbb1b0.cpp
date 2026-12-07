@@ -63,12 +63,12 @@ int32_t sub_145bbb1b0(void)
     *(ptr_u *)&g_1499fcb60 = (void *)sub_145dedae0;
     *(uint128_u *)&g_1499fcf68 = 0;
     *(ptr_u *)&g_1499fcb58 = (void *)&g_1499fcb40;
-    v3 = *(ptr_u *)&g_1499fcb70;
+    v3 = ((struct s_140006c10_32 *)(*(ptr_u *)&g_1499fcb70));
     *(ptr_u *)&g_14abce390 = (void *)&g_1499fcb60;
     *(uint64_u *)&g_1499fcb48 = v2;
     *(ptr_u *)&g_1499fcb68 = (void *)&g_1499fcb50;
     if (v3 != NULL) {
-        sub_145520620(&g_1499fcf68, v3->f0xc_32, sub_145dedae0);
+        ((void (*)(FD_ANYARGS))sub_145520620)(&g_1499fcf68, v3->f0xc_32, sub_145dedae0);
     }
     atexit(sub_14413b1b0);
     ((struct class_1465ad860 *)((struct class_1465ad860 *)&g_1499fcf80))->ctor();

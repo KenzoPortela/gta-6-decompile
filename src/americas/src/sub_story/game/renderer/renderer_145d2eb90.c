@@ -64,7 +64,7 @@ void sub_145d2eb90(struct s_145d2eb90_0 *a1, uint32_t a2, uint64_t a3)
     v14 = *(ptr_u *)v9;
     if (v14 != NULL) {
         sub_14131d9d0(v14);
-        sub_144d9c130(v14, 8);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v14, 8);
     }
     *(uint64_u *)v9 = 0;
     v15 = *(ptr_u *)v7;

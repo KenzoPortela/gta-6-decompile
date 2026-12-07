@@ -43,9 +43,9 @@ void sub_145e7dda0(uint64_t a1, struct class_146693fc0 *a2)
 {
     if (a2 != NULL) {
         ((struct class_14671b360 *)((struct class_14671b360 *)a2))->ctor();
-        a2->vt = (void *)&g_146693fc0;
+        a2->vt = ((struct class_146693fc0_vtbl *)((void *)&g_146693fc0));
         a2->f0x48_32 = 0;
-        *(uint128_u *)((void *)a2 + 56) = 0;
+        *(uint128_u *)(((char *)((void *)a2)) + 56) = 0;
     }
     return;
 }

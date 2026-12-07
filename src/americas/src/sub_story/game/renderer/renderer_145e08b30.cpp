@@ -22,7 +22,7 @@ void class_1465ca280::vf1(struct s_14002dec0_36 *a2)
     struct s_145e08b30_35 *v4;
     struct s_145e08b30_36 *v5;
 
-    v1 = (struct s_145e08b30_32 *)sub_144e6ea00(a2, 0);
+    v1 = (struct s_145e08b30_32 *)sub_144e6ea00(((struct s_14004dc20_0 *)(a2)), 0);
     if (v1 == NULL) {
         return;
     }
@@ -30,7 +30,7 @@ void class_1465ca280::vf1(struct s_14002dec0_36 *a2)
     if (v2 == NULL) {
         return;
     }
-    v3 = (struct s_145e08b30_34 *)sub_141d0a7c0(v2->f0x10_64, v2->f0x18_64);
+    v3 = (struct s_145e08b30_34 *)sub_141d0a7c0(((struct s_141b27590_0 *)(v2->f0x10_64)), ((struct s_141b27590_0 *)(v2->f0x18_64)));
     if (v3 != NULL) {
         v4 = (struct s_145e08b30_35 *)v3->f0x28_64;
         if (v4 != NULL) {

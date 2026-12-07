@@ -10,7 +10,7 @@ uint64_t class_1463f0480::vf1()
     this->f0x1b4_32 = 0;
     this->f0x1a8_32 = 0;
     sub_1459a32a0(this);
-    return sub_1459a3290(this);
+    return ((uint64_t)(((uint64_t (*)(FD_ANYARGS))sub_1459a3290)(this)));
 }
 
 void sub_1459a3290(struct s_1459a3290_0 *a1)
@@ -40,7 +40,7 @@ void class_1463efe40::vf1()
     v3 = (uint32_t)v1 << 3;
     v4 = 0;
     do {
-        v5 = *(ptr_u *)(v2 + v4);
+        v5 = *(ptr_u *)(((char *)(v2)) + v4);
         if (v5 != NULL) {
             VCALL(v5, 1)(v5);
         }

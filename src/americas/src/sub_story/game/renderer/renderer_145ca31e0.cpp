@@ -6,5 +6,5 @@
 
 uint64_t class_1461bce40::vf14()
 {
-    return sub_141601e30((void *)this + 360);
+    return sub_141601e30(((struct s_14148ff70_34 *)(((char *)((void *)this)) + 360)));
 }

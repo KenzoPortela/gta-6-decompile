@@ -30,7 +30,7 @@ void sub_145bbbb50(void)
     struct s_1401bd1f0_0 *v2;
     int64_t v3;
 
-    ((struct class_14658fe50 *)((struct class_14658fe50 *)&g_1476b9178))->ctor("ImageMaskStore", 104, 1, 1, 0);
+    ((struct class_14658fe50 *)((struct class_14658fe50 *)&g_1476b9178))->ctor(((void *)("ImageMaskStore")), 104, 1, 1, 0);
     *(ptr_u *)&g_1476b9178 = (void *)&g_1461d04b0;
     *(uint64_u *)&g_1476b91d0 = 0;
     sub_141a625a0();
@@ -44,7 +44,7 @@ void sub_145bbbb50(void)
         v2 = (struct s_1401bd1f0_0 *)&g_1476b91e8;
     }
     sub_1401bd1f0(v2, v1, v3);
-    sub_1417c8b30(&g_1476b91f8);
+    sub_1417c8b30(((struct s_1417c8b30_0 *)(&g_1476b91f8)));
     *(uint8_t *)&g_1476b9220 = 0;
     return;
 }

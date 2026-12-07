@@ -64,7 +64,7 @@ int32_t sub_145d28790(struct s_145d28790_0 *a1)
                 *(uint8_t *)&local_50[8] = 0;
                 sub_14027f860(local_50, v4);
                 v5 = sub_14526ac60(local_50);
-                sub_144de8220(local_50,   &v1);
+                ((void (*)(FD_ANYARGS))sub_144de8220)(local_50,   &v1);
                 if ((uint8_t)v5 == 0) {
                     local_54 = 0;
                     return local_54;
@@ -77,7 +77,7 @@ int32_t sub_145d28790(struct s_145d28790_0 *a1)
                 *(uint8_t *)&local_50[8] = 0;
                 sub_14027f860(local_50, v6);
                 v7 = sub_14526ac60(local_50);
-                sub_144de8220(local_50,   &v1);
+                ((void (*)(FD_ANYARGS))sub_144de8220)(local_50,   &v1);
                 if ((uint8_t)v7 == 0) {
                     local_54 = 0;
                     return local_54;

@@ -19,7 +19,7 @@ void sub_145ecb480(struct s_145ecb480_0 *a1)
             if (v4 != NULL) {
                 do {
                     v5 = (struct s_145ecb480_32 *)v4->f0x258_64;
-                    sub_144d9c130(v4, 96);
+                    ((void (*)(FD_ANYARGS))sub_144d9c130)(v4, 96);
                     v4 = v5;
                 } while (v4 != NULL);
                 v3 = a1->f0x8_32;

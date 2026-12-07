@@ -18,7 +18,7 @@ int32_t class_1466107f0::vf4(struct s_14004dc20_0 *a2)
     if (sub_144e6ea00(a2, this->f0x10_32) == 0) {
         return 0;
     }
-    v1 = (struct s_145e4c170_32 *)sub_1404f17e0(a2);
+    v1 = (struct s_145e4c170_32 *)sub_1404f17e0(((struct s_14002dec0_36 *)(a2)));
     if (v1 == NULL) {
         return 0;
     }

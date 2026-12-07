@@ -19,28 +19,28 @@ void sub_145be7220(void)
     uint8_t local_118[264];
 
     sub_144e4cc20(local_118, "AnimScene_MixQuery_%d", 0);
-    sub_144fc2180(0, local_118,   &v1);
+    ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, local_118,   &v1);
     *(uint32_u *)&g_14ab56408 = v1;
     sub_144e4cc20(local_118, "AnimScene_MixQuery_%d", 1);
-    sub_144fc2180(0, local_118,   &v2);
+    ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, local_118,   &v2);
     *(uint32_u *)&g_14ab5640c = v2;
     sub_144e4cc20(local_118, "AnimScene_MixQuery_%d", 2);
-    sub_144fc2180(0, local_118,   &v3);
+    ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, local_118,   &v3);
     *(uint32_u *)&g_14ab56410 = v3;
     sub_144e4cc20(local_118, "AnimScene_MixQuery_%d", 3);
-    sub_144fc2180(0, local_118,   &v4);
+    ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, local_118,   &v4);
     *(uint32_u *)&g_14ab56414 = v4;
     sub_144e4cc20(local_118, "AnimScene_MixQuery_%d", 4);
-    sub_144fc2180(0, local_118,   &v5);
+    ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, local_118,   &v5);
     *(uint32_u *)&g_14ab56418 = v5;
     sub_144e4cc20(local_118, "AnimScene_MixQuery_%d", 5);
-    sub_144fc2180(0, local_118,   &v6);
+    ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, local_118,   &v6);
     *(uint32_u *)&g_14ab5641c = v6;
     sub_144e4cc20(local_118, "AnimScene_MixQuery_%d", 6);
-    sub_144fc2180(0, local_118,   &v7);
+    ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, local_118,   &v7);
     *(uint32_u *)&g_14ab56420 = v7;
     sub_144e4cc20(local_118, "AnimScene_MixQuery_%d", 7);
-    sub_144fc2180(0, local_118,   &v8);
+    ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, local_118,   &v8);
     *(uint32_u *)&g_14ab56424 = v8;
     return;
 }

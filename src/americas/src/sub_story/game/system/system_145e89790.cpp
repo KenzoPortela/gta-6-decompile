@@ -14,18 +14,18 @@ struct class_1466ae8a0 *class_1466ae8a0::ctor_2(void *a2, void *a3, void *a4)
     uint64_t v3, v4;
 
     ((struct class_1466c1a00 *)((struct class_1466c1a00 *)this))->ctor_2();
-    this->vt = (void *)&g_1466ae8a0;
+    this->vt = ((struct class_1466ae8a0_vtbl *)((void *)&g_1466ae8a0));
     v1 = *(uint128_t *)a2;
-    *(uint128_t *)((void *)this + 592) = 0;
-    *(uint128_t *)((void *)this + 608) = v1;
+    *(uint128_t *)(((char *)((void *)this)) + 592) = 0;
+    *(uint128_t *)(((char *)((void *)this)) + 608) = v1;
     v2 = *(uint128_t *)a3;
-    *(uint128_t *)((void *)this + 624) = 0;
-    *(uint128_t *)((void *)this + 640) = v2;
+    *(uint128_t *)(((char *)((void *)this)) + 624) = 0;
+    *(uint128_t *)(((char *)((void *)this)) + 640) = v2;
     this->f0x2a0_32 = 0;
-    *(uint128_t *)((void *)this + 656) = 0;
-    *(uint128_t *)((void *)this + 688) = *(uint128_t *)a4;
+    *(uint128_t *)(((char *)((void *)this)) + 656) = 0;
+    *(uint128_t *)(((char *)((void *)this)) + 688) = *(uint128_t *)a4;
     this->f0x2d0_32 = 0;
-    *(uint128_t *)((void *)this + 704) = 0;
+    *(uint128_t *)(((char *)((void *)this)) + 704) = 0;
     this->f0x2d4_64 = 0x3e4ccccd;
     this->f0x2dc_8 = 0;
     this->f0xd0_32 = (this->f0xd0_32 & 0xfffff800) | 0x210;

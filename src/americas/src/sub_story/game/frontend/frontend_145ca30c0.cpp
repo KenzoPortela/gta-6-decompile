@@ -29,8 +29,8 @@ uint64_t class_1461bd570::vf8(struct class_1463178b0 *a2)
     if ((uint8_t)(uint64_t)v1 != 0) {
         sub_144ec8b40();
         v2 = (struct s_145ca30c0_32 *)sub_1459930c0();
-        v3 = (struct s_140591260_0 *)sub_14530dc70(this->f0x30_64);
-        v1 = (struct s_144f21c60_0 *)sub_140591260(v3, local_28);
+        v3 = (struct s_140591260_0 *)sub_14530dc70(((struct s_140669d40_32 *)(this->f0x30_64)));
+        v1 = (struct s_144f21c60_0 *)sub_140591260(v3, ((struct s_140007b80_0 *)(local_28)));
         v4 = *(uint32_u *)local_28;
         v5 = *(uint32_u *)&local_28[12];
         v2->f0x2b8_32 = v4;

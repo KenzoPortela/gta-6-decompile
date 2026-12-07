@@ -10,7 +10,7 @@ uint64_t class_146627e80::vf17(struct s_140d2ac60_1 *a2)
 {
     uint64_t v1;
 
-    v1 = sub_141acb760(a2->f0x0_64);
+    v1 = sub_141acb760(((struct s_141acb760_0 *)(a2->f0x0_64)));
     if ((uint32_t)v1 != 2 || this->f0x5c3_8 != 0 || a2->f0x0_64 == 0) {
         return v1;
     }

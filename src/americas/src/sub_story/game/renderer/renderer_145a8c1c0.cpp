@@ -8,7 +8,7 @@ struct class_14671cdb8 *class_14671cdb8::ctor()
 {
     this->f0x8_64 = (uint64_t)&g_146720420;
     this->f0x10_32 = 0;
-    this->vt = (void *)&g_14671cdb8;
+    this->vt = ((struct class_14671cdb8_vtbl *)((void *)&g_14671cdb8));
     this->f0x18_8 = 0;
     return this;
 }

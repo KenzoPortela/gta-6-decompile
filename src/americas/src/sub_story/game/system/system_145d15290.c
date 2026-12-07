@@ -36,7 +36,7 @@ void sub_145d15290(struct s_145d15290_0 *a1)
         v6 = (struct s_14256d920_0 *)v4->f0x8_64;
         if (v6 != NULL) {
             sub_14256d920(v6);
-            sub_144d9c130(v6, 176);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v6, 176);
             v5 = a1->f0x8_32;
         }
         v4 = (struct s_145d15290_32 *)v4->f0x10_64;

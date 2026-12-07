@@ -14,7 +14,7 @@ void sub_145aab360(void)
     struct s_145aab3f0_0 *v1;
 
     if (*(uint64_u *)&g_147c26480 == 0) {
-        v1 = (struct s_145aab3f0_0 *)sub_144d9c160(312, 8);
+        v1 = (struct s_145aab3f0_0 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(312, 8);
         if (v1 != NULL) {
             sub_145aab3f0(v1);
         }

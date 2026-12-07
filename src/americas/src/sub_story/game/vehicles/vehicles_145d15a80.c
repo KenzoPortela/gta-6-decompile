@@ -29,6 +29,6 @@ void sub_145d15a80(void *a1, void *a2, uint8_t a3)
     *(uint8_t *)&local_40[20] = v3;
     *(uint16_u *)&local_40[16] = v1;
     *(uint16_u *)&local_40[18] = v4;
-    *(uint64_u *)&g_147c86178 = sub_140b5a490(local_40, (uint8_t)v1, v3);
+    *(uint64_u *)&g_147c86178 = ((uint64_t (*)(FD_ANYARGS))sub_140b5a490)(local_40, (uint8_t)v1, v3);
     return;
 }

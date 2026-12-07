@@ -34,9 +34,9 @@ void sub_145d978b0(struct s_145d978b0_0 *a1)
         v2->f0x390_32 = *(uint32_u *)&g_14abbef40;
     }
     v2->f0x3b4_32 = 0;
-    *(uint128_u *)((void *)v2 + 920) = 0;
+    *(uint128_u *)(((char *)((void *)v2)) + 920) = 0;
     v2->f0x3a5_64 = 0;
-    v4 = *(ptr_u *)&g_14ab7f658;
+    v4 = ((struct class_1462b03e0 *)(*(ptr_u *)&g_14ab7f658));
     ((struct class_14624f850 *)((struct class_14624f850 *)local_e0))->ctor_2(a1, 0);
     v4->vt->vf1(v4, local_e0, 0);
     ((struct class_146209880 *)((struct class_146209880 *)local_e0))->dtor();

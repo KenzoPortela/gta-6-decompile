@@ -69,7 +69,7 @@ uint64_t sub_145b58050(struct s_145b58050_0 *a1, struct s_145b58050_1 *a2, struc
         VCALL(v1, 112)(v1, *(uint32_u *)local_34);
     }
     VCALL(v1, 116)(v1, 0);
-    sub_140b57250(*(uint64_u *)(*(uint64_u *)(v9->f0x300_64 + 408) + 280),   &v10);
+    ((void (*)(FD_ANYARGS))sub_140b57250)(*(uint64_u *)(*(uint64_u *)(v9->f0x300_64 + 408) + 280),   &v10);
     v11 = (struct s_145b58050_34 *)v9->f0x300_64;
     v12 = v11->f0x920_8;
     if ((v12 & 1) != 0) {

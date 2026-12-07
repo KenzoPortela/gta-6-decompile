@@ -21,7 +21,7 @@ void sub_145ed2c70(void)
         for (;;) {
             v5 = *(uint64_u *)(v2 + (v3 << 3));
             if (v5 != 0) {
-                sub_144d9c130(v5, 124);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v5, 124);
                 v4 = *(uint16_u *)&g_147f0a7e0;
                 v2 = *(ptr_u *)&g_147f0a7d8;
             }
@@ -43,7 +43,7 @@ void sub_145ed2c70(void)
             v10 = *(ptr_u *)(v7 + (v8 << 3));
             if (v10 != NULL) {
                 sub_1430c5d90(v10);
-                sub_144d9c130(v10, 104);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v10, 104);
                 v9 = *(uint16_u *)&g_147f0a7f0;
                 v7 = *(ptr_u *)&g_147f0a7e8;
             }

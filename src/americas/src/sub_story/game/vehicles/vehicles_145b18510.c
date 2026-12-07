@@ -58,7 +58,7 @@ void sub_145b18510(void)
     v4 = *(uint32_u *)local_16;
     *(uint32_u *)&g_1476b4fa6 = v4;
     *(uint16_u *)&g_1476b4faa = v3;
-    sub_145b18660((uint8_t)v4); return;
+    ((void (*)(FD_ANYARGS))sub_145b18660)((uint8_t)v4); return;
 }
 
 void sub_145b18610(void *a1)

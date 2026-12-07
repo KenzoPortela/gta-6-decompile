@@ -23,7 +23,7 @@ int32_t class_146534290::vf4()
         v4 = ((uint64_t)v2 << 2) - 4;
         v5 = 0;
         for (;;) {
-            v6 = sub_140527b40(v1, *(uint32_u *)(v3 + v5));
+            v6 = sub_140527b40(v1, *(uint32_u *)(((char *)(v3)) + v5));
             if ((uint8_t)v6 != 0) {
                 return v6;
             }

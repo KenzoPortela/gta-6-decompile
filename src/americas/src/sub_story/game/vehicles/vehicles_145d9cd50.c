@@ -109,7 +109,7 @@ void sub_145d9cd50(struct class_146523ca0 *a1)
     v15 = (struct s_145d9cd50_37 *)sub_144e371c0(v14);
     if (v15 != NULL) {
         if ((uint8_t)sub_144def740(v15->f0x10_32, 2) == 0) {
-            v16 = (void *)sub_144d9f7c0(v14, 2);
+            v16 = (void *)((void * (*)(FD_ANYARGS))sub_144d9f7c0)(v14, 2);
             if (v16 != NULL) {
                 sub_141be0790(v16 + 8144, v4);
                 sub_14004f4b0(v16);

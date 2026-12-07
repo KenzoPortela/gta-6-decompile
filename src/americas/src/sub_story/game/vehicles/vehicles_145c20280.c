@@ -187,7 +187,7 @@ int32_t sub_145c202a0(struct s_145c202a0_0 *a1, struct s_145c202a0_1 *a2)
             v16 = v15;
         } else {
             v17 = v15 >> 1;
-            sub_140054850((void *)a1 + 896, (v15 > 1 ? v17 : 1) + v15, (uint8_t)v17);
+            ((void (*)(FD_ANYARGS))sub_140054850)((void *)a1 + 896, (v15 > 1 ? v17 : 1) + v15, (uint8_t)v17);
             v16 = a1->f0x384_32;
         }
         v18 = (void *)a1->f0x388_64;

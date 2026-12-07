@@ -67,10 +67,10 @@ uint64_t sub_145e864b0(uint32_t a1, uint64_t a2, uint32_t a3, uint32_t a4, uint3
             v25 = a1;
             v24 = NULL;
         } else {
-            v24->vt = (void *)&g_14669b8d0;
-            sub_141623d50((void *)v24 + 16, 0);
-            v24->vt = (void *)&g_14669d560;
-            ((struct class_14669d560 *)(v24))->sub_1459370b0(local_138);
+            v24->vt = ((struct class_14669d560_vtbl *)((void *)&g_14669b8d0));
+            sub_141623d50(((struct s_141623d50_0 *)(((char *)((void *)v24)) + 16)), 0);
+            v24->vt = ((struct class_14669d560_vtbl *)((void *)&g_14669d560));
+            ((struct class_14669d560 *)(v24))->sub_1459370b0(((struct s_1459370b0_1 *)(local_138)));
             v25 = a1;
         }
         v1 = (void *)sub_14172c920(v25, v24, v9);

@@ -523,7 +523,7 @@ void sub_145cb5310(void)
     v2 = v1->f0xcf8_16;
     v3 = (void *)v1->f0xc80_64;
     *(uint8_t *)&g_1476667de = (uint8_t)sub_144f28cd0(v3, v2, 0x14152601);
-    *(uint16_u *)&g_1476667e2 = (uint16_t)sub_1408e8930(0x212469a4, 0, 1);
+    *(uint16_u *)&g_1476667e2 = (uint16_t)((int32_t (*)(FD_ANYARGS))sub_1408e8930)(0x212469a4, 0, 1);
     *(uint16_u *)&g_1476667e0 = (uint16_t)sub_1408e8930(0x7e6fe9b6, 3);
     *(uint16_u *)&g_1476667e4 = (uint16_t)sub_1408e8930(0x3595a682, 0);
     *(uint16_u *)&g_1476667e6 = (uint16_t)sub_1408e8930(0xd3d4689c, 0);

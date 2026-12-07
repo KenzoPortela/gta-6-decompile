@@ -9,5 +9,5 @@ void class_146567010::sub_145c8de50()
 {
     this->sub_141f45850();
     this->f0x700_32 = this->f0x3c_32;
-    sub_141d07dd0(this, 0xc1607417); return;
+    sub_141d07dd0(((struct s_140141730_0 *)(this)), 0xc1607417); return;
 }

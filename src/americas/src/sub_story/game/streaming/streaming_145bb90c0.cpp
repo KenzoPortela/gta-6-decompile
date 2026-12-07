@@ -6,20 +6,20 @@
 
 struct class_1462f7e48 *class_1462f7e48::ctor()
 {
-    this->vt = (void *)&g_1462f7e48;
+    this->vt = ((struct class_1462f7e48_vtbl *)((void *)&g_1462f7e48));
     this->f0x90_8 = 0;
     this->f0x120_8 = 0;
-    *(uint128_u *)((void *)this + 8) = 0;
+    *(uint128_u *)(((char *)((void *)this)) + 8) = 0;
     this->f0x18_64 = 0;
     this->f0x88_32 = 0;
     this->f0x8b_32 = 0;
-    *(uint128_u *)((void *)this + 152) = 0;
+    *(uint128_u *)(((char *)((void *)this)) + 152) = 0;
     this->f0xa8_64 = 0;
     this->f0x118_32 = 0;
     this->f0x11b_32 = 0;
-    *(uint128_u *)((void *)this + 296) = 0;
-    *(uint128_u *)((void *)this + 328) = 0;
-    sub_145bb9170((void *)this + 344);
+    *(uint128_u *)(((char *)((void *)this)) + 296) = 0;
+    *(uint128_u *)(((char *)((void *)this)) + 328) = 0;
+    sub_145bb9170(((struct s_145bb9170_0 *)(((char *)((void *)this)) + 344)));
     this->f0x1a0_64 = 127;
     this->f0x198_64 = 0xffffffff00000000;
     this->f0x1a8_32 = 0;

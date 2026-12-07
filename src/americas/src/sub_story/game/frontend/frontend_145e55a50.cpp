@@ -14,7 +14,7 @@ uint64_t class_14662f2f0::vf31()
     uint64_t v4;
     uint8_t v5;
 
-    v1 = *(uint32_u *)(sub_140007d70(this->f0x40_64) + 156);
+    v1 = *(uint32_u *)(sub_140007d70(((struct class_1465fb480 *)(this->f0x40_64))) + 156);
     v2 = (struct s_145e55a50_33 *)sub_144dd1230(v1);
     if (v2 == NULL) {
         this->f0xcb_16 = 0;

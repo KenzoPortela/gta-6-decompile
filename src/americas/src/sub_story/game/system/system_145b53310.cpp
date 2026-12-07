@@ -22,12 +22,12 @@ void class_14637d720::sub_145b53310()
     v2 = (int64_t)v1 << 3;
     v3 = 0;
     do {
-        v4 = *(ptr_u *)(g_14ab767f0 + v3);
+        v4 = ((struct s_1401b13b0_0 *)(*(ptr_u *)(g_14ab767f0 + v3)));
         if (this->f0x184_32 == v4->f0x184_32) goto continue_b5;
         sub_140ae4080(this->f0x294_32, this->f0x2b8_32, &local_3c);
         sub_140ae4080(v4->f0x294_32, v4->f0x2b8_32, &local_40);
         if (local_3c == local_40) {
-            sub_145b533c0(this, v4);
+            sub_145b533c0(((struct s_1401b13b0_0 *)(this)), v4);
         }
     continue_b5:
         v3 = v3 + 8;

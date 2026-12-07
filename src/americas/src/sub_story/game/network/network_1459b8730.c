@@ -24,7 +24,7 @@ void sub_1459b8730(struct class_1466c1120 *a1, struct s_1459b8730_1 *a2)
     uint128_t local_38;
 
     local_5c = 0;
-    sub_1459b8970(a1, a2, &local_58, &local_5c,   &v1);
+    ((void (*)(FD_ANYARGS))sub_1459b8970)(a1, a2, &local_58, &local_5c,   &v1);
     sub_1453e5ef0(a1, f32_min_x86(a1->f0x1d4_f32, 10.0f));
     if (2.0f > as_f32((uint32_t)v1)) {
         sub_1453e5ef0(a1, f32_min_x86(a1->f0x1d4_f32, 5.0f));

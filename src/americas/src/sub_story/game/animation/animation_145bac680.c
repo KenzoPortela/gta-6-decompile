@@ -51,13 +51,13 @@ void sub_145bac680(struct s_145bac680_0 *a1, struct s_145bac680_1 *a2)
             }
         }
         sub_1403a8ee0(&local_1a8, 256, "%s", v3);
-        sub_144fc2180(0, &local_1a8,   &v7);
+        ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, &local_1a8,   &v7);
         if ((uint8_t)sub_143a1b7d0((uint32_t)v7) == 0) {
             v8 = (uint64_t)local_1f8 + strlen(&local_1a8) + 76;
             if ((uint32_t)strcmp(v8, ".bk2") == 0) {
                 *(uint8_t *)v8 = 0;
             }
-            sub_144fc2180(0, &local_1a8,   &v9);
+            ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, &local_1a8,   &v9);
             if ((uint8_t)sub_143a1b7d0((uint32_t)v9) == 0) {
                 v10 = (uint64_t)local_1f8 + strlen(&local_1a8);
                 *(uint32_u *)(v10 + 80) = 0x326b622e;

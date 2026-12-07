@@ -46,7 +46,7 @@ void sub_145d0d530(struct s_145d0d530_0 *a1, struct s_145d0d530_1 *a2, uint8_t a
     *(uint8_t *)&local_d8[172] = 1;
     *(uint32_u *)&local_d8[16] = 0x615c7c06;
     *(uint32_u *)&local_1f8[140] = 1;
-    if ((uint8_t)sub_140fbd330(a1, local_1f8, __noarg)   != 0) {
+    if ((uint8_t)((int32_t (*)(FD_ANYARGS))sub_140fbd330)(a1, local_1f8, __noarg)   != 0) {
         sub_141774140(&g_147ed14a0, *(uint32_u *)&g_14a94b36c, *(uint32_u *)&g_14a94b058);
     }
     sub_1403c9020(local_d8);

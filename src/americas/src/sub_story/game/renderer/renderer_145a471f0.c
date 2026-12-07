@@ -26,5 +26,5 @@ void sub_145a471f0(struct s_145a471f0_0 *a1)
 
 uint64_t sub_145a47260(void)
 {
-    return sub_144d9c160(768, 2);
+    return ((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(768, 2);
 }

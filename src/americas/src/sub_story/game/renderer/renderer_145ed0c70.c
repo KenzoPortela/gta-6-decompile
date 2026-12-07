@@ -65,7 +65,7 @@ void sub_145ed0c70(struct class_1463b0070 *a1)
     local_60 = 0;
     local_68 = 0;
     sub_141778e60(a1, &local_60, &local_68);
-    sub_145d23ee0(v6, local_60, local_68, 0, a1->f0x5f0_32, v6,   &v9);
+    ((void (*)(FD_ANYARGS))sub_145d23ee0)(v6, local_60, local_68, 0, a1->f0x5f0_32, v6,   &v9);
     if (v7 != 4) {
         if (v7 != 2) {
             sub_1450e0910(v1); return;

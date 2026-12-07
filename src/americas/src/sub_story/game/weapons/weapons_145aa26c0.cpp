@@ -10,7 +10,7 @@
 struct class_1463d0fb0 *class_1463d0fb0::ctor_2()
 {
     ((struct class_14667a400 *)((struct class_14667a400 *)this))->ctor_3();
-    this->vt = (void *)&g_1463d0fb0;
+    this->vt = ((struct class_1463d0fb0_vtbl *)((void *)&g_1463d0fb0));
     this->f0xc_32 = 0x88d7a146;
     return this;
 }
@@ -18,7 +18,7 @@ struct class_1463d0fb0 *class_1463d0fb0::ctor_2()
 struct class_14667a400 *class_14667a400::ctor_3()
 {
     ((struct class_14667a370 *)((struct class_14667a370 *)this))->ctor(66);
-    this->vt = (void *)&g_14667a400;
-    *(uint128_u *)((void *)this + 48) = 0;
+    this->vt = ((struct class_14667a400_vtbl *)((void *)&g_14667a400));
+    *(uint128_u *)(((char *)((void *)this)) + 48) = 0;
     return this;
 }

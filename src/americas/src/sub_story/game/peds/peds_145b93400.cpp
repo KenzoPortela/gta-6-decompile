@@ -9,10 +9,10 @@
 
 struct class_146520a48 *class_146520a48::ctor()
 {
-    this->vt = (void *)&g_146520a48;
+    this->vt = ((struct class_146520a48_vtbl *)((void *)&g_146520a48));
     this->f0x58_64 = 0;
     this->f0x60_32 = 0;
-    *(uint128_u *)((void *)this + 64) = 0;
+    *(uint128_u *)(((char *)((void *)this)) + 64) = 0;
     this->f0x50_8 = 1;
     this->f0x70_64 = 0;
     this->f0x78_32 = 0;
@@ -36,23 +36,23 @@ void class_146520a48::dtor()
     struct s_1439cf070_0 *v5;
     uint16_t v7, v8;
 
-    this->vt = (void *)&g_146520a48;
+    this->vt = ((struct class_146520a48_vtbl *)((void *)&g_146520a48));
     v1 = this->f0x44_32;
     if (v1 != 0) {
         v2 = (void *)this->f0x48_64;
         v3 = (uint64_t)v1 << 3;
         v4 = 0;
         for (;;) {
-            v5 = *(ptr_u *)(v2 + v4);
+            v5 = ((struct s_1439cf070_0 *)(*(ptr_u *)(((char *)(v2)) + v4)));
             if (v5 != NULL) {
                 sub_1439cf070(v5);
-                sub_144d9c130(v5, 200);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v5, 200);
             }
             v4 = v4 + 8;
             if (v3 == v4) break;
         }
     }
-    sub_145b93570(this->f0xb0_64, this->f0xba_16);
+    sub_145b93570(((void *)(this->f0xb0_64)), this->f0xba_16);
     if (this->f0xaa_16 != 0) {
         v6 = this->f0xa0_64;
         if (v6 != 0) {
@@ -61,11 +61,11 @@ void class_146520a48::dtor()
     }
     v7 = this->f0x92_16;
     if (v7 != 0) {
-        sub_140155dd0(this->f0x88_64, v7);
+        sub_140155dd0(((void *)(this->f0x88_64)), v7);
     }
     v8 = this->f0x7a_16;
     if (v8 != 0) {
-        sub_140155dd0(this->f0x70_64, v8);
+        sub_140155dd0(((void *)(this->f0x70_64)), v8);
     }
     if (this->f0x62_16 != 0) {
         v9 = this->f0x58_64;

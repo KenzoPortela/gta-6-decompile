@@ -48,7 +48,7 @@ L_b7:
         v6 = (uint64_t)(uint32_t)v5 * 0x5cdcfaa7 + (v5 >> 32);
         *(uint64_u *)&g_146df5b88 = v6;
         v7 = (float)(int32_t)((uint32_t)v6 & 0x7fff) * 3.051851e-5f;
-        sub_140b162f0(v4, 12,   &v3,   &v8);
+        ((void * (*)(FD_ANYARGS))sub_140b162f0)(v4, 12,   &v3,   &v8);
         if (!(v7 > as_f32((uint32_t)v8))) {
             return 1;
         }

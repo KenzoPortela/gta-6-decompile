@@ -28,7 +28,7 @@ void sub_145bf5b40(struct s_145bf5c80_0 *a1, struct s_145bf5b40_1 *a2, void *a3,
     *(uint32_u *)(v3 + 16) = v2;
     *(uint64_u *)(v3 + 32) = v3 + 40;
     *(uint64_u *)v4 = 1;
-    sub_145bf5bc0(v4, a4, (uint8_t)v2); return;
+    ((void (*)(FD_ANYARGS))sub_145bf5bc0)(v4, a4, (uint8_t)v2); return;
 }
 
 void sub_145bf5bc0(struct s_145bf5bc0_0 *a1, struct s_145bf5bc0_1 *a2)

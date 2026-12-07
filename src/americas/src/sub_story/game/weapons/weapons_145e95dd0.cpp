@@ -7,5 +7,5 @@
 
 int32_t class_14670b970::vf14(struct s_14023cbc0_0 *a2)
 {
-    return sub_141d192a0(this, a2);
+    return sub_141d192a0(((uint64_t)(this)), a2);
 }

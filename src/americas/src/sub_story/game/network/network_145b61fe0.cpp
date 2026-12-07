@@ -29,12 +29,12 @@ void *sub_145b62010(uint64_t a1, uint64_t a2)
 
     *(uint64_u *)local_28 = a1;
     *(uint64_u *)&local_28[8] = a2;
-    sub_1407cd470(&local_18, *(uint64_u *)&g_1498cb7d8);
+    sub_1407cd470(&local_18, ((struct s_1407cd470_1 *)(*(uint64_u *)&g_1498cb7d8)));
     v1 = (void *)local_18;
     if (v1 == NULL) {
         ((struct class_146550380 *)((struct class_146550380 *)8))->ctor_2(local_28, 2);
     } else {
-        v2 = sub_145171ec0(v1);
+        v2 = sub_145171ec0(((uint64_t)(v1)));
         ((struct class_146550380 *)((struct class_146550380 *)((uint64_t)v1 + 8)))->ctor_2(local_28, 2);
         sub_145171ef0((uint32_t)v2);
     }

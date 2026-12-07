@@ -15,15 +15,15 @@ void sub_145a88fd0(struct class_1465294b0 *a1)
 {
     sub_1401416f0(a1);
     a1->f0x121_8 = a1->f0x121_8 | 0x80;
-    sub_140141730(a1);
-    sub_141ec0270(a1);
+    sub_140141730(((struct s_140141730_0 *)(a1)));
+    sub_141ec0270(((struct s_140141730_0 *)(a1)));
     ((struct class_1465294b0 *)(a1))->sub_141ed3b20();
     sub_141ecb340(a1);
-    sub_145a89020(a1);
+    sub_145a89020(((struct class_146186550 *)(a1)));
     sub_140141710(); return;
 }
 
 void sub_145a89020(struct class_146186550 *a1)
 {
-    sub_140141810(a1); return;
+    sub_140141810(((struct s_140141730_0 *)(a1))); return;
 }

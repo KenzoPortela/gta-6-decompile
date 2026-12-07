@@ -125,8 +125,8 @@ void sub_145c51970(void)
     *(uint32_u *)&g_14a996560 = 0;
     *(uint32_u *)&g_14a99656c = 1000;
     *(uint128_t *)&g_14a996570 = 0;
-    sub_144f86dc0(&g_14a996580);
-    sub_144f86dc0(&g_14a9965b8);
+    sub_144f86dc0(((struct s_140004c80_0 *)(&g_14a996580)));
+    sub_144f86dc0(((struct s_140004c80_0 *)(&g_14a9965b8)));
     *(uint64_u *)&g_14a996610 = 0;
     *(uint64_u *)&g_14a996618 = 0xffffffff00000000;
     *(uint32_u *)&g_14a996620 = 0;
@@ -135,8 +135,8 @@ void sub_145c51970(void)
     *(uint64_u *)&g_14a99cc50 = 32;
     *(uint64_u *)&g_14a99d260 = 32;
     *(uint64_u *)&g_14a99d670 = 8192;
-    sub_144f86dc0(&g_14a9ad678);
-    sub_144f86dc0(&g_14a9ad6b0);
-    sub_144f86dc0(&g_14a9ad6e8);
-    sub_144f86dc0(&g_14a9ad720); return;
+    sub_144f86dc0(((struct s_140004c80_0 *)(&g_14a9ad678)));
+    sub_144f86dc0(((struct s_140004c80_0 *)(&g_14a9ad6b0)));
+    sub_144f86dc0(((struct s_140004c80_0 *)(&g_14a9ad6e8)));
+    sub_144f86dc0(((struct s_140004c80_0 *)(&g_14a9ad720))); return;
 }

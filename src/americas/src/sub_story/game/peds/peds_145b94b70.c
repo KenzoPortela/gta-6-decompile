@@ -21,7 +21,7 @@ uint64_t class_1465d5920__vf14(uint64_t a1, struct s_145b94b70_1 *a2, struct s_1
         v3 = v2;
     } else {
         v4 = v2 >> 1;
-        sub_1402dcf90((void *)a2 + 416, (v2 > 1 ? v4 : 1) + v2, (uint8_t)v4);
+        ((void (*)(FD_ANYARGS))sub_1402dcf90)((void *)a2 + 416, (v2 > 1 ? v4 : 1) + v2, (uint8_t)v4);
         v3 = a2->f0x1a4_32;
     }
     v5 = (void *)a2->f0x1a8_64;

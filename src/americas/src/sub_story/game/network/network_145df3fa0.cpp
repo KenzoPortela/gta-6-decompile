@@ -13,7 +13,7 @@ void *class_1466c7160::sub_145df3fa0()
     v2 = this->f0x14_32;
     if (v2 != 0) {
         v3 = (uint64_t)v2 << 3;
-        v4 = v1 + v3;
+        v4 = ((char *)(v1)) + v3;
         for (;;) {
             v5 = *(ptr_u *)v1;
             if (((uint8_t (*)(FD_ANYARGS))VCALL(v5, 17))(v5)   != 0) break;
@@ -21,7 +21,7 @@ void *class_1466c7160::sub_145df3fa0()
                 v1 = v4;
                 break;
             }
-            v1 = v1 + 8;
+            v1 = ((char *)(v1)) + 8;
             v3 = v3 - 8;
         }
         v6 = this->f0x14_32;

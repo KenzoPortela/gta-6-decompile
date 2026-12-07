@@ -23,10 +23,10 @@ uint64_t sub_145a593e0(void)
 {
     struct class_14659e650 *v1;
 
-    v1 = *(ptr_u *)&g_146a45328;
+    v1 = ((struct class_14659e650 *)(*(ptr_u *)&g_146a45328));
     if (v1 == NULL) {
-        v1 = (struct class_14659e650 *)sub_140c884b0(&g_146a45328, sub_14067edf0);
-        ((struct class_14659e650 *)(v1))->sub_1403aa8f0(sub_142e66040, sub_142e66070, sub_140c10490);
+        v1 = (struct class_14659e650 *)sub_140c884b0(((struct s_140c884b0_0 *)(&g_146a45328)), ((uint64_t)(sub_14067edf0)));
+        ((struct class_14659e650 *)(v1))->sub_1403aa8f0(((uint64_t)(sub_142e66040)), ((uint64_t)(sub_142e66070)), ((uint64_t)(sub_140c10490)));
         *(uint64_u *)&g_146a452af = sub_145a59440();
     }
     return (uint64_t)v1;
@@ -43,11 +43,11 @@ uint64_t sub_145a59450(void)
     uint64_t local_28;
     uint64_t local_20;
 
-    v1 = *(ptr_u *)&g_146a45268;
+    v1 = ((struct class_14659e650 *)(*(ptr_u *)&g_146a45268));
     if (v1 == NULL) {
-        v1 = (struct class_14659e650 *)sub_140c884b0(&g_146a45268, sub_142e66090);
-        ((struct class_14659e650 *)(v1))->sub_1403aa8f0(sub_142e660a0, sub_141facea0, sub_14235dac0);
-        sub_141be6350(&g_146a45245, "initValue", "deepocean.dds", sub_14235dac0);
+        v1 = (struct class_14659e650 *)sub_140c884b0(((struct s_140c884b0_0 *)(&g_146a45268)), ((uint64_t)(sub_142e66090)));
+        ((struct class_14659e650 *)(v1))->sub_1403aa8f0(((uint64_t)(sub_142e660a0)), ((uint64_t)(sub_141facea0)), ((uint64_t)(sub_14235dac0)));
+        ((void (*)(FD_ANYARGS))sub_141be6350)(&g_146a45245, "initValue", "deepocean.dds", sub_14235dac0);
         ((struct class_14659e650 *)(v1))->sub_1410424f0(1);
         local_20 = 0;
         sub_14574f970(&local_20);

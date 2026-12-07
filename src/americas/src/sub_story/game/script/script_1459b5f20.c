@@ -53,7 +53,7 @@ void *sub_1459b6030(void)
         v2 = v1;
     } else {
         v3 = v1 >> 1;
-        sub_141ca7450((v1 > 1 ? v3 : 1) + v1, (uint8_t)v3);
+        ((void (*)(FD_ANYARGS))sub_141ca7450)((v1 > 1 ? v3 : 1) + v1, (uint8_t)v3);
         v2 = *(uint32_u *)&g_1499a9fb4;
     }
     v4 = *(ptr_u *)&g_1499a9fb8;

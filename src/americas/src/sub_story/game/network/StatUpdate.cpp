@@ -21,7 +21,7 @@ void sub_145b84660(void)
             sub_1455db934(&g_148013418);
         }
     }
-    ((struct class_146187830 *)(*(uint64_u *)&g_148018538))->sub_141d96830("StatUpdate", &g_148013368);
+    ((struct class_146187830 *)(*(uint64_u *)&g_148018538))->sub_141d96830(((void *)("StatUpdate")), ((uint64_t)(&g_148013368)));
     if (*(int32_u *)&g_1480135d8 > *(int32_u *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 4)) {
         sub_1455db8cc(&g_1480135d8);
         if (*(uint32_u *)&g_1480135d8 == -1) {
@@ -32,7 +32,7 @@ void sub_145b84660(void)
             sub_1455db934(&g_1480135d8);
         }
     }
-    ((struct class_146187830 *)(*(uint64_u *)&g_148018538))->sub_141d96830("rockstar_message", &g_148013420);
+    ((struct class_146187830 *)(*(uint64_u *)&g_148018538))->sub_141d96830(((void *)("rockstar_message")), ((uint64_t)(&g_148013420)));
     if (*(int32_u *)&g_148013638 > *(int32_u *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 4)) {
         sub_1455db8cc(&g_148013638);
         if (*(uint32_u *)&g_148013638 == -1) {
@@ -42,5 +42,5 @@ void sub_145b84660(void)
             sub_1455db934(&g_148013638);
         }
     }
-    ((struct class_146187830 *)(*(uint64_u *)&g_148018538))->sub_141d96830("gtri", &g_1480135e0); return;
+    ((struct class_146187830 *)(*(uint64_u *)&g_148018538))->sub_141d96830(((void *)("gtri")), ((uint64_t)(&g_1480135e0))); return;
 }

@@ -69,7 +69,7 @@ void sub_145dbae80(void *a1)
             *(uint64_u *)&g_1498cb778 = 0x200000002;
             *(v256_u *)&g_1498cb780 = v1;
             *(v256_u *)&g_1498cb7a0 = v2;
-            atexit(sub_143df67d0, 39, 0, 2);
+            ((int32_t (*)(FD_ANYARGS))atexit)(sub_143df67d0, 39, 0, 2);
             sub_1455db934(&g_1498cb7c0);
         }
     }

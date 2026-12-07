@@ -56,7 +56,7 @@ int8_t sub_145ebf1e0(void *a1)
     *(uint16_u *)&g_147bbaad2 = v12;
     *(uint64_u *)a1 = *(uint64_u *)(*(uint64_u *)&g_147bbaac0 + (uint16_t)v12 * *(uint32_u *)&g_147bbaacc);
     v4 = *(uint16_u *)(*(uint64_u *)&g_147bbaad8 + v15);
-    sub_1454b5490(&g_147bbaab8, (uint16_t)v12,   &v10);
+    ((void (*)(FD_ANYARGS))sub_1454b5490)(&g_147bbaab8, (uint16_t)v12,   &v10);
     *(uint16_u *)&g_147bbaad2 = v4;
     return 1;
 }

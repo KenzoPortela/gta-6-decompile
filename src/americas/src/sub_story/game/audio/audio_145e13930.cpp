@@ -29,7 +29,7 @@ int32_t sub_145e13930(void)
     atexit(sub_1443b41d0);
     *(uint64_u *)&g_149b95370 = 64;
     atexit(sub_1443b4220);
-    sub_1405b7db0(&g_149c34f90);
+    sub_1405b7db0(((struct s_1405b7c30_0 *)(&g_149c34f90)));
     atexit(sub_1443b4270);
     *(uint64_u *)&g_149c37770 = 0;
     *(uint16_u *)&g_149c37778 = 0;

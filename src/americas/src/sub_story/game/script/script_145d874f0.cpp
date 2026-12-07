@@ -48,7 +48,7 @@ int32_t class_1464ff830::vf4(struct s_14004dc20_0 *a2)
             sub_140019da0(v5->f0xcc00_32, &local_24);
             v8 = local_24;
         }
-        v9 = *(uint32_u *)(sub_140081740(v5, v8) + 456);
+        v9 = *(uint32_u *)(((char *)(sub_140081740(v5, v8))) + 456);
         v10 = sub_144fd53c0();
         if ((uint32_t)sub_144dc06d0(v9, (uint32_t)v10) <= 0x240c83ff) {
             v11 = sub_144dc06c0(v9);

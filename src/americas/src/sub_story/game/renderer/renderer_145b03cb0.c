@@ -50,7 +50,7 @@ void sub_145b03cb0(void)
     v1 = (struct s_145b03cb0_32 *)sub_140b5a4f0(0x964deeb7);
     *(ptr_u *)&g_148406248 = v1;
     *(uint8_t *)&g_146adb3b6 = (uint8_t)sub_144f28cd0(v1->f0xc80_64, v1->f0xcf8_16, 0x9237d37a);
-    v2 = sub_1408e8930(0xd00e950b, 0, 122);
+    v2 = ((int32_t (*)(FD_ANYARGS))sub_1408e8930)(0xd00e950b, 0, 122);
     v3 = *(uint64_u *)&g_148406258;
     *(uint16_u *)&g_148406250 = v2;
     v4 = (uint32_t)sub_144d9f3c0(42) >> 3;
@@ -93,7 +93,7 @@ void sub_145b03cb0(void)
     v19 = (struct s_145b03cb0_33 *)sub_141adcc20("meshlet_culling", 0);
     *(ptr_u *)&g_1484062b8 = v19;
     *(uint8_t *)&g_146adb3b7 = (uint8_t)sub_144f28cd0(v19->f0xc80_64, v19->f0xcf8_16, 0x711b6e86);
-    v20 = sub_1408e8930(0x65732cce, 1, 134);
+    v20 = ((int32_t (*)(FD_ANYARGS))sub_1408e8930)(0x65732cce, 1, 134);
     v21 = *(uint64_u *)&g_1484062d0;
     *(uint16_u *)&g_1484062c0 = v20;
     v22 = (struct s_1406eb740_0 *)sub_141d47da0(0, 0x80000, v4, 42, 136, 255, v21);
@@ -142,7 +142,7 @@ void sub_145b03cb0(void)
     *(uint16_u *)&g_148406332 = (uint16_t)sub_1408e8930(0x6c7f3ade, 0);
     *(uint16_u *)&g_148406334 = (uint16_t)sub_1408e8930(0xda852a4d, 0);
     *(uint16_u *)&g_148406336 = (uint16_t)sub_1408e8930(0x489dff6d, 0);
-    sub_145b041b0(109); return;
+    ((void (*)(FD_ANYARGS))sub_145b041b0)(109); return;
 }
 
 void sub_145b041b0(void)

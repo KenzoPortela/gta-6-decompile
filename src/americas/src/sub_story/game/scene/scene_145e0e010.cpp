@@ -11,8 +11,8 @@ struct class_146681330 *class_146681330::vf2()
 
     v1 = (struct class_146681330 *)sub_144f97130(160);
     if (v1 != NULL) {
-        v1->vt = (void *)&g_146681330;
-        memcpy((void *)v1 + 16, (void *)this + 16, 132);
+        v1->vt = ((struct class_146681330_vtbl *)((void *)&g_146681330));
+        memcpy(((char *)((void *)v1)) + 16, ((char *)((void *)this)) + 16, 132);
     }
     return v1;
 }

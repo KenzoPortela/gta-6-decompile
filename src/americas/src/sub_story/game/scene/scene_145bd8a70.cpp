@@ -68,7 +68,7 @@ void sub_145bd8af0(struct s_145bd8af0_0 *a1)
     v3 = (int64_t)v2 + 1;
     v4 = 0;
     do {
-        v5 = *(uint64_u *)((void *)v1 + (v3 << 3) + 16);
+        v5 = *(uint64_u *)(((char *)((void *)v1)) + (v3 << 3) + 16);
         if (v5 != 0) {
             *(uint64_u *)(local_128 + ((int64_t)v4 << 3) + 32) = v5;
             v4 = v4 + 1;
@@ -79,14 +79,14 @@ void sub_145bd8af0(struct s_145bd8af0_0 *a1)
         return;
     }
     for (;;) {
-        v6 = *(ptr_u *)(local_128 + ((int64_t)v4 << 3) + 24);
+        v6 = ((struct class_146331510 *)(*(ptr_u *)(local_128 + ((int64_t)v4 << 3) + 24)));
         if ((v6->f0xd0_32 & 0x7ff) == 324) break;
         v7 = v6->f0x68_32;
         v4 = v4 - 1;
         if (v7 <= 0) goto continue_b11;
         v8 = (int64_t)v7 + 1;
         for (;;) {
-            v9 = *(uint64_u *)((void *)v6 + (v8 << 3) + 16);
+            v9 = *(uint64_u *)(((char *)((void *)v6)) + (v8 << 3) + 16);
             if (v9 != 0) {
                 *(uint64_u *)(local_128 + ((int64_t)v4 << 3) + 32) = v9;
                 v4 = v4 + 1;

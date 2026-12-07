@@ -73,7 +73,7 @@ int32_t sub_1459feb00(void *a1, void *a2, void *a3)
             if (v4 == NULL) {
                 return 0;
             }
-            v5 = (uint32_t)sub_140048a50(v4->f0x0_64, v4->f0x8_64);
+            v5 = (uint32_t)((uint64_t (*)(FD_ANYARGS))sub_140048a50)(v4->f0x0_64, v4->f0x8_64);
             local_34 = v5;
             v6 = (void *)sub_144d9c140(16, (int64_t)v5);
             local_30 = (uint64_t)v6;

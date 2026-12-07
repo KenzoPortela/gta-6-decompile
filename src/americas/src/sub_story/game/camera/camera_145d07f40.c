@@ -44,7 +44,7 @@ uint64_t class_146362760__vf19(uint64_t a1, struct s_145d07f40_1 *a2)
             v10 = v6 + v7;
             v1 = (struct s_145d07f40_32 *)sub_140af88c0(v10);
             if ((void *)v1 != v9) {
-                return sub_143b6ba40(v9, v10, 0);
+                return ((uint64_t (*)(FD_ANYARGS))sub_143b6ba40)(v9, v10, 0);
             }
         }
     }

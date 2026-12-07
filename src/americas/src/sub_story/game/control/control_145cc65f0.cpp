@@ -31,7 +31,7 @@ int8_t class_146283270::vf55(struct s_1400016d0_33 *a2)
     if (a2 == NULL) {
         return (this->f0xb3_8 >> 1) & 1;
     }
-    v3 = (struct s_145cc65f0_33 *)sub_1451ae730(a2, __noarg, __noarg, __noarg);
+    v3 = (struct s_145cc65f0_33 *)sub_1451ae730(a2, ((void *)(__noarg)), ((void *)(__noarg)), __noarg);
     if (v3 == NULL || v3->f0xfa_8 > 6) {
         return (this->f0xb3_8 >> 1) & 1;
     }

@@ -15,7 +15,7 @@ int8_t class_1463ba0c0::vf81(uint32_t a2, struct s_14006a130_0 *a3)
     if ((uint8_t)sub_145b61480((uint32_t)((int32_t)(this->f0xd0_32 << 7) >> 25)) == 0) {
         return 0;
     }
-    v1 = sub_140754e80(this->f0x150_64);
+    v1 = sub_140754e80(((struct s_140754e20_0 *)(this->f0x150_64)));
     v2 = 1;
     if ((uint8_t)v1 == 0) {
         return v2;

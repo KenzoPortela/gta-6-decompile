@@ -10,7 +10,7 @@ void sub_145c0ef80(void)
 {
     *(uint16_u *)&g_14908f720 = (uint16_t)sub_1408e8930(0x9a931722, 0);
     *(uint16_u *)&g_14908f722 = (uint16_t)sub_1408e8930(0x4adaf522, 0);
-    sub_141dfeba0(34);
+    ((void (*)(FD_ANYARGS))sub_141dfeba0)(34);
     sub_145c0efc0(); return;
 }
 

@@ -64,7 +64,7 @@ void sub_145e6bc00(uint32_t a1, uint8_t a2, struct s_145e6bc00_2 *a3, struct s_1
     if (v5 == NULL) {
         return;
     }
-    v6 = (struct s_145e6bc00_33 *)sub_140e0a070(v5, 0);
+    v6 = (struct s_145e6bc00_33 *)((uint64_t (*)(FD_ANYARGS))sub_140e0a070)(v5, 0);
     if (v6 == NULL) {
         return;
     }

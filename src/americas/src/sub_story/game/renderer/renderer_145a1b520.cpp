@@ -27,7 +27,7 @@ int8_t class_146605330::vf4(struct s_14004dc20_0 *a2)
         v2 = 0;
         v3 = 0;
         for (;;) {
-            rax = sub_145a1b5b0(this->f0x18_64 + v1, a2);
+            rax = sub_145a1b5b0(((struct s_1400087f0_1 *)(this->f0x18_64 + v1)), a2);
             v4 = this->f0x10_32;
             if (v4 != 0) {
                 if (v4 != 1) {
@@ -74,10 +74,10 @@ int32_t sub_145a1b5b0(struct s_145a1b5b0_0 *a1, struct s_14004dc20_0 *a2)
                         v5 = 0;
                     } else {
                         v7 = (void *)(v6 + 1232);
-                        v8 = sub_144e6ea00(a2, a1->f0x4_32);
+                        v8 = ((uint64_t)(sub_144e6ea00(a2, a1->f0x4_32)));
                         v9 = a1->f0x14_32;
                         if (v8 != 0) {
-                            if (v8 != sub_14525b1e0(v7, v9)) {
+                            if (v8 != ((uint64_t)(sub_14525b1e0(v7, v9)))) {
                                 v5 = 0;
                                 v4 = 0;
                                 goto L_b7;
@@ -122,7 +122,7 @@ int32_t sub_145a1b5b0(struct s_145a1b5b0_0 *a1, struct s_14004dc20_0 *a2)
             v4 = 0;
             v5 = 0;
         } else {
-            v5 = sub_1450e52e0(v14 + 16, v2);
+            v5 = sub_1450e52e0(((void *)(v14 + 16)), v2);
             v4 = (uint32_t)v5 != 0;
         }
     }

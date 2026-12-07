@@ -20,7 +20,7 @@ int8_t sub_145bdca90(void *a1)
 
     v1 = *(uint64_u *)&g_149e24f70;
     if (v1 != 0) {
-        sub_144d9c130(v1, 12);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 12);
     }
     sub_1459f2b60(local_30);
     v2 = *(uint8_t *)&local_30[8];
@@ -38,7 +38,7 @@ void sub_145bdcb00(struct s_145bdcb00_0 *a1)
 
     v1 = a1->f0x0_64;
     if (v1 != 0) {
-        sub_144d9c130(v1, 12);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 12);
     }
     v2 = a1->f0x1a_16;
     if (v2 != 0) {

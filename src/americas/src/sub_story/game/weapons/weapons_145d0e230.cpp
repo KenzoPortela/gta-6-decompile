@@ -20,7 +20,7 @@ void sub_145d0e230(struct s_145d0e230_0 *a1, uint8_t a2, uint64_t a3, uint8_t a4
         if (a2 != 0) {
             v2 = (void *)(v1 & 0xfffffffffffffff0);
             ((struct class_1462f7170 *)((struct class_1462f7170 *)v2))->vf41(0, 0, 4);
-            v3 = (struct s_145d0e230_32 *)sub_144e63d10(*(uint32_u *)(v2 + 156));
+            v3 = (struct s_145d0e230_32 *)sub_144e63d10(*(uint32_u *)(((char *)(v2)) + 156));
             if (v3 != NULL) {
                 v3->f0x237_8 = v3->f0x237_8 | 0x10;
             }

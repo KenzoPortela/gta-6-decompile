@@ -16,8 +16,8 @@ void sub_145a2ec10(uint64_t a1, struct class_146641da8 *a2)
 struct class_146641da8 *class_146641da8::ctor()
 {
     ((struct class_146641ce8 *)((struct class_146641ce8 *)this))->ctor();
-    this->vt = (void *)&g_146641da8;
-    *(uint64_u *)((void *)this + 72) = 0x23f19999a;
-    *(uint64_u *)((void *)this + 80) = 0x7d0000007d0;
+    this->vt = ((struct class_146641da8_vtbl *)((void *)&g_146641da8));
+    *(uint64_u *)(((char *)((void *)this)) + 72) = 0x23f19999a;
+    *(uint64_u *)(((char *)((void *)this)) + 80) = 0x7d0000007d0;
     return this;
 }

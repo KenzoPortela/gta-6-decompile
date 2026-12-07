@@ -90,7 +90,7 @@ void sub_1459bf440(struct s_1459bf440_0 *a1, uint128_t a2, uint128_t a3, uint128
         v19 = sub_140440d80(a1);
     }
     if (v17 != NULL) {
-        v20 = sub_144e23ca0(v17->f0xe80_32, a1);
+        v20 = ((uint64_t)(sub_144e23ca0(v17->f0xe80_32, a1)));
         if (((uint8_t)v5 & 2) != 0 && (uint8_t)v20 != 0) {
             local_b8 = v_shuffle32x4(v_shuffle32x4(v_shuffle32x4(a2, a3, 0, 4, 2, 3), v7, 0, 1, 4, 3), a2, 0, 1, 2, 4);
             sub_141cabdd0(v17, &local_b8, v19, v12, v3);

@@ -24,7 +24,7 @@ void class_146716c30::vf40(struct class_1463cd830 *a2, uint32_t a3)
         return;
     }
     if (v1->f0x78_32 == 0x2ba049d6) {
-        sub_1403805c0((void *)this + 80, &local_2c);
+        sub_1403805c0(((struct s_1403805c0_0 *)(((char *)((void *)this)) + 80)), &local_2c);
         sub_1402499a0(a2, &local_28, local_2c, 1, 0);
         v2 = (void *)local_28;
         if (v2 != NULL) {

@@ -19,10 +19,10 @@ uint64_t class_146626060::vf1()
         return (uint64_t)v1;
     }
     v2 = this->f0x10_32;
-    sub_144dd3330(v1->f0x18_32, &local_1c);
-    this->f0x20_64 = sub_14595f240(local_1c, v2);
+    sub_144dd3330(((void *)(v1->f0x18_32)), &local_1c);
+    this->f0x20_64 = ((uint64_t)(sub_14595f240(local_1c, v2)));
     v3 = this->f0x10_32;
-    sub_144dd3330(*(uint32_u *)(this->f0x18_64 + 28), &local_20);
+    sub_144dd3330(((void *)(*(uint32_u *)(this->f0x18_64 + 28))), &local_20);
     v1 = (struct s_14595f1b0_32 *)sub_14595f240(local_20, v3);
     this->f0x28_64 = (uint64_t)v1;
     v4 = (struct s_14595f1b0_34 *)this->f0x20_64;
@@ -34,7 +34,7 @@ uint64_t class_146626060::vf1()
     if (v1 != NULL) {
         VCALL(v1, 1)(v1);
         v1 = (struct s_14595f1b0_32 *)this->f0x28_64;
-        *(ptr_u *)((void *)v1 + 8) = this;
+        *(ptr_u *)(((char *)((void *)v1)) + 8) = this;
     }
     return (uint64_t)v1;
 }

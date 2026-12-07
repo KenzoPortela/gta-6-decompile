@@ -85,7 +85,7 @@ uint64_t sub_145b86550(struct s_145b86550_0 *a1, void *a2, struct s_145b86550_2 
     if ((v16 & 0x1e) < 10) {
         v17 = v16;
     } else if ((v16 >> 9) & 1) {
-        sub_141a1bbd0(local_98,   &v17);
+        ((uint128_t (*)(FD_ANYARGS))sub_141a1bbd0)(local_98,   &v17);
     } else {
         v17 = sub_145282af0(local_98);
     }

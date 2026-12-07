@@ -16,7 +16,7 @@ void sub_145cb2700(uint64_t a1, uint64_t a2, uint64_t a3, uint64_t a4)
 {
     struct s_145cb2700_32 *v1;
 
-    v1 = (struct s_145cb2700_32 *)((struct class_1465f4800 *)(*(uint64_u *)&g_14a924088))->sub_14180e380("PublicAnnouncements", 1, (a4 & 0xffffffffffffff00) | 1, 0, 1);
+    v1 = (struct s_145cb2700_32 *)((struct class_1465f4800 *)(*(uint64_u *)&g_14a924088))->sub_14180e380(((void *)("PublicAnnouncements")), 1, (a4 & 0xffffffffffffff00) | 1, 0, 1);
     sub_14083fcd0(v1->f0x7d4_32, 1, 1);
     *(uint16_u *)&g_14aa36940 = (uint16_t)sub_144eef150(*(uint64_u *)(*(uint64_u *)&g_14a924088 + 24), v1);
     sub_14180e2b0(v1, (uint32_t)*(int16_u *)&g_14aa36932, 1, 1, 0xffff, 0xffff);

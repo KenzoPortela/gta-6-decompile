@@ -15,8 +15,8 @@ struct class_146643df0 *class_146643df0::ctor()
 {
     this->f0x8_32 = 0xffff0000;
     this->f0xc_8 = 1;
-    this->vt = (void *)&g_146643df0;
+    this->vt = ((struct class_146643df0_vtbl *)((void *)&g_146643df0));
     this->f0x10_32 = 0;
-    *(uint128_t *)((void *)this + 32) = 0;
+    *(uint128_t *)(((char *)((void *)this)) + 32) = 0;
     return this;
 }

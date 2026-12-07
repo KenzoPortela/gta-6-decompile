@@ -139,7 +139,7 @@ void sub_145c36050(struct s_145c36050_0 *a1)
             v40 = *(ptr_u *)(a1->f0xe0_64 + v39 + 8);
             if (v40 != NULL) {
                 sub_1459e60c0(v40->f0x8_64, v40->f0x12_16);
-                sub_144d9c130(v40, 24);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v40, 24);
             }
             v39 = v39 + 16;
             if (v38 == v39) break;

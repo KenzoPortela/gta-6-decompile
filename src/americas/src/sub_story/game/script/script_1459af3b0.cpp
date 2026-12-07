@@ -15,7 +15,7 @@ struct class_1461bb370 *class_1461bb370::ctor()
     this->f0x60_32 = 0;
     this->f0x58_64 = (uint64_t)&g_1461bd0c0;
     this->f0x68_32 = 0;
-    this->vt = (void *)&g_1461bb370;
+    this->vt = ((struct class_1461bb370_vtbl *)((void *)&g_1461bb370));
     this->f0x8_64 = (uint64_t)&g_1461bb408;
     this->f0x10_64 = (uint64_t)&g_1461bb418;
     this->f0x18_64 = (uint64_t)&g_1461bb428;

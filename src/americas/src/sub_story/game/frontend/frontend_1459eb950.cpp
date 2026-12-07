@@ -19,8 +19,8 @@ struct class_1464772a0 *class_146477690::vf1(uint64_t a2)
 
 struct class_1464772a0 *class_1464772a0::ctor(uint64_t a2, struct class_146477690 *a3)
 {
-    ((struct class_14647ba30 *)((struct class_14647ba30 *)this))->ctor(a3, a2);
-    this->vt = (void *)&g_1464772a0;
+    ((struct class_14647ba30 *)((struct class_14647ba30 *)this))->ctor(a3, ((void *)(a2)));
+    this->vt = ((struct class_1464772a0_vtbl *)((void *)&g_1464772a0));
     this->f0x18_8 = a3->f0x10_8;
     return this;
 }

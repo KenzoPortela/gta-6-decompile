@@ -23,15 +23,15 @@ int8_t class_1465f7140::vf1(uint32_t a2, void *a3)
         v4 = this->f0xa0_32;
         v5 = this->f0x128_32;
         do {
-            if ((*(uint64_u *)((void *)this + ((uint64_t)((uint32_t)v2 >> 6) << 3) + 8) >> (v2 & 0x3f)) & 1) {
+            if ((*(uint64_u *)(((char *)((void *)this)) + ((uint64_t)((uint32_t)v2 >> 6) << 3) + 8) >> (v2 & 0x3f)) & 1) {
                 v6 = v3 + 1;
                 v7 = v4 + 1;
                 this->f0x11_8 = v6;
                 this->f0xa0_32 = v7;
-                *(uint64_u *)((void *)this + ((int64_t)v4 << 3) + 32) = 0;
+                *(uint64_u *)(((char *)((void *)this)) + ((int64_t)v4 << 3) + 32) = 0;
                 v8 = v5 + 1;
                 this->f0x128_32 = v8;
-                *(uint64_u *)((void *)this + ((int64_t)v5 << 3) + 168) = 0;
+                *(uint64_u *)(((char *)((void *)this)) + ((int64_t)v5 << 3) + 168) = 0;
                 v3 = v6;
                 v4 = v7;
                 v5 = v8;

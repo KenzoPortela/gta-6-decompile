@@ -11,10 +11,10 @@ struct class_146187b70 *class_146187b70::ctor_20()
     uint64_t v1, v2, v4;
     uint32_t v3;
 
-    this->vt = (void *)&g_146187b70;
+    this->vt = ((struct class_146187b70_vtbl *)((void *)&g_146187b70));
     this->f0x1f_8 = 0;
     this->f0x20_64 = 0;
-    *(uint128_u *)((void *)this + 8) = 0;
+    *(uint128_u *)(((char *)((void *)this)) + 8) = 0;
     this->f0x18_32 = 0;
     *(uint8_t *)&g_147445f20 = *(uint8_t *)&g_147445f20 | 3;
     *(uint8_t *)&g_147445f1c = 131;

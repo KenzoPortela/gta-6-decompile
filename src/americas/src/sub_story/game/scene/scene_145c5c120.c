@@ -111,7 +111,7 @@ void sub_145c5c120(struct s_145c5c120_0 *a1, uint128_t a2, float a3)
     sub_141e84b50(a1, local_430, v9, v17);
     if ((uint8_t)sub_145213e80(local_430, (uint64_t)*(uint32_u *)&g_14ab4344c | 0xffffffff00000000) != 0) {
         sub_1452b3070(local_3f8);
-        sub_1451e3ee0(0xdfd1fb49,   &v21);
+        ((uint64_t (*)(FD_ANYARGS))sub_1451e3ee0)(0xdfd1fb49,   &v21);
         *(uint32_u *)&local_7e[18] = v21;
         *(uint128_t *)local_418 = 0;
         *(uint64_u *)&local_418[16] = 0xfffcffff;

@@ -35,7 +35,7 @@ void sub_145a9e260(struct s_145a9e260_0 *a1, void *a2, void *a3, void *a4, uint6
         if (v9 == 0) {
             v10 = 0x1ffff;
         } else {
-            v11 = *(ptr_u *)&g_14abbe8c8;
+            v11 = ((struct s_1400019e0_34 *)(*(ptr_u *)&g_14abbe8c8));
             v12 = (uint32_t)((v9 - v11->f0x0_64) / v11->f0x8_32) & 0x1ffff;
             v10 = (*(uint32_u *)(v11->f0x28_64 + ((uint64_t)v12 << 2)) & 0xfffe0000) | v12;
         }

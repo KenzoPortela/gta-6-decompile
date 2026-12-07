@@ -9,7 +9,7 @@
 struct s_145de6600_0 *sub_145de6600(struct s_145de6600_0 *a1)
 {
     ((struct class_1466e4b68 *)((struct class_1466e4b68 *)a1))->ctor_2();
-    sub_144fdb460(a1);
+    sub_144fdb460(((struct s_1400028d0_0 *)(a1)));
     a1->f0x120_32 = 0;
     a1->f0x128_64 = 0;
     a1->f0x130_16 = 1;

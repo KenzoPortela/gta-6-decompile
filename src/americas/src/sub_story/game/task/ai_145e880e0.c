@@ -34,7 +34,7 @@ void sub_145e880e0(struct class_1466bf8f0 *a1, void *a2, struct s_145e880e0_2 *a
         v2 = sub_144e24670(v1);
         if (v2 != 0 && (uint8_t)(a3->f0xfa_8 - 9) >= 3) {
             if ((uint8_t)sub_144dd09f0(v1) == 0) {
-                sub_14038bd90(v2 + 4288, 3,   &v3);
+                ((uint64_t (*)(FD_ANYARGS))sub_14038bd90)(v2 + 4288, 3,   &v3);
                 if (as_f32((uint32_t)v3) > 5.0f) {
                     v4 = local_78;
                     *(uint128_t *)a2 = v4;

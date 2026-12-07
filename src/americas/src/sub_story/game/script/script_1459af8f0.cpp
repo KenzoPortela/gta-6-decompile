@@ -23,6 +23,6 @@ void class_1462f2250::vf8(void *a2)
         }
     }
     this->f0x181_8 = 0;
-    sub_140864100(this, 0x4bcd2941);
+    sub_140864100(((struct class_1462f1ef0 *)(this)), 0x4bcd2941);
     return;
 }

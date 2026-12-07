@@ -53,7 +53,7 @@ void sub_1459fc840(struct class_14666e300 *a1)
             v2 = 1;
             sub_14546c910(a1, v2); return;
         }
-        v6 = (struct s_1459fc840_35 *)sub_144eb3780(v5->f0x9c_32, 1);
+        v6 = (struct s_1459fc840_35 *)((uint64_t (*)(FD_ANYARGS))sub_144eb3780)(v5->f0x9c_32, 1);
         v7 = 1;
         if (v6 == NULL) {
             v8 = NULL;

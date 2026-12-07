@@ -39,7 +39,7 @@ void sub_1459d3560(struct s_1459d3560_0 *a1, struct s_1459d3560_1 *a2)
             return;
         }
     }
-    sub_1459d35f0(a2->f0x8_64, 0x900f3e38,   &v2);
+    ((struct s_1459d35f0_16 * (*)(FD_ANYARGS))sub_1459d35f0)(a2->f0x8_64, 0x900f3e38,   &v2);
     a1->f0x99c_32 = v2;
     sub_145930890(a1);
     a1->f0xb9c_8 = a1->f0xb9c_8 | 1;

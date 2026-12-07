@@ -23,7 +23,7 @@ void sub_145ef9420(void)
         sub_140107cf0(local_20, &g_14927f7b0, 0);
     } else {
         sub_143b54ac0(v1);
-        sub_144d9c130(v1, 200);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 200);
     }
     *(uint64_u *)&g_14927f7a8 = 0;
     return;

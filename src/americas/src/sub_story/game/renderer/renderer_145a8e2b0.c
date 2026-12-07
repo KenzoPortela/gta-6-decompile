@@ -89,7 +89,7 @@ void sub_145a8e2b0(struct class_1465bf0d0 *a1, struct s_145a8e2b0_1 *a2, struct 
         v18 = a1->f0x358_8;
         a1->f0x358_8 = v18 & 0xef;
         v19 = (v18 & 0x10) >> 4;
-        sub_141d0ef10(a1, a2->f0x8_64, v3, a4, v19, v7, v8, v10, v9, a1->f0x300_64, 0,   &v20);
+        ((void (*)(FD_ANYARGS))sub_141d0ef10)(a1, a2->f0x8_64, v3, a4, v19, v7, v8, v10, v9, a1->f0x300_64, 0,   &v20);
         if (12.56637f > as_f32((uint32_t)v20)) {
             v21 = as_f32((uint32_t)v20);
         } else {
@@ -103,7 +103,7 @@ void sub_145a8e2b0(struct class_1465bf0d0 *a1, struct s_145a8e2b0_1 *a2, struct 
                 } else {
                     v24 = sub_1452f0240(v23->f0x650_64);
                 }
-                sub_141d0ef10(a1, a2->f0x8_64, v3, a4, v19, v7, v8, v10, v9, v24, 1,   &v25);
+                ((void (*)(FD_ANYARGS))sub_141d0ef10)(a1, a2->f0x8_64, v3, a4, v19, v7, v8, v10, v9, v24, 1,   &v25);
                 v21 = as_f32((uint32_t)v25);
             }
             if (!(12.56637f > v21)) {
@@ -137,7 +137,7 @@ L_b13:
     a1->f0x358_8 = (((uint8_t)v30 & ((v32 ^ 1) & (v31 >> 6))) << 6) | (v31 & 0xbf);
     v33 = (struct s_145a8eb70_1 *)a1->f0x300_64;
     local_cc = *(uint32_u *)(v29 + ((uint64_t)(v33 == NULL) << 2) + 524);
-    v34 = (uint8_t)sub_145a8eb70(a2->f0x8_64, v33, __noarg);
+    v34 = (uint8_t)((int32_t (*)(FD_ANYARGS))sub_145a8eb70)(a2->f0x8_64, v33, __noarg);
     v35 = sub_141d0f3e0(a1, a3, &local_cc, v28, v27, v34);
     v36 = (void *)a1->f0x48_64;
     v37 = a1->f0x20_32;

@@ -12,5 +12,5 @@ uint64_t class_146716dc0::vf44()
     v1 = sub_14544ed30(8, 16);
     v2 = sub_14544ed30((uint32_t)v1, 32);
     this->f0x80_32 = this->f0x80_32 | (uint32_t)v2;
-    return sub_140c92be0(this, 0);
+    return sub_140c92be0(((struct class_146707380 *)(this)), 0);
 }

@@ -9,8 +9,8 @@ void sub_145e9c350(uint64_t a1, struct class_1467205f0 *a2)
 {
     if (a2 != NULL) {
         ((struct class_14671b070 *)((struct class_14671b070 *)a2))->ctor();
-        a2->vt = (void *)&g_1467205f0;
-        *(uint128_u *)((void *)a2 + 56) = 0;
+        a2->vt = ((struct class_1467205f0_vtbl *)((void *)&g_1467205f0));
+        *(uint128_u *)(((char *)((void *)a2)) + 56) = 0;
     }
     return;
 }

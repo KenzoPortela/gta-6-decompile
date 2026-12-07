@@ -19,7 +19,7 @@ int32_t class_1461b9510::vf8(struct class_1463178b0 *a2)
     sub_1405916c0(&local_28);
     v1 = local_24;
     if (v1 == local_28) {
-        v2 = *(ptr_u *)&g_1474fc250;
+        v2 = ((struct s_14005b720_0 *)(*(ptr_u *)&g_1474fc250));
         if (a2->f0x28_8 != 1) {
             sub_14225fef0(v2, this);
         } else {

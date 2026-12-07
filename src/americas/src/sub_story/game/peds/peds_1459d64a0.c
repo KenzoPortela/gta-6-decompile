@@ -19,5 +19,5 @@ void sub_1459d64a0(struct s_1459d64a0_0 *a1)
     if (v2 != 0) {
         sub_144d9c130(v2);
     }
-    sub_144d9c130(a1, 104); return;
+    ((void (*)(FD_ANYARGS))sub_144d9c130)(a1, 104); return;
 }

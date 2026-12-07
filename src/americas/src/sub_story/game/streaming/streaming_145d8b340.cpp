@@ -35,7 +35,7 @@ int8_t class_1464ecd10::vf1(struct s_14004dc20_0 *a2, void *a3)
         if (v4 != NULL) {
             v5 = sub_144de7c70(v4->f0x2a78_32);
             if (v5 != 0) {
-                sub_144ed0120(a3, this->f0xc_32, v5);
+                sub_144ed0120(a3, this->f0xc_32, ((void *)(v5)));
                 return 1;
             }
         }

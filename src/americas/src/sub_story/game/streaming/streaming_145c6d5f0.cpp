@@ -411,7 +411,7 @@ void *sub_145c6d5f0(void)
     *(v256_u *)&local_78[32] = v14;
     *(v256_u *)local_78 = v15;
     *(ptr_u *)&local_88[8] = &local_20;
-    sub_141eb90c0(local_88);
+    sub_141eb90c0(((struct s_140095400_0 *)(local_88)));
     atexit(sub_143c878b0);
     return (void *)sub_144e523e0(&g_1492dd8d0, 1);
 }

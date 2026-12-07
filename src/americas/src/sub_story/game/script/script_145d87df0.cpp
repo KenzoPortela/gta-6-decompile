@@ -30,7 +30,7 @@ int8_t class_1464fd3d0::vf4(struct s_14004dc20_0 *a2)
     if (v3 == NULL) {
         return 0;
     }
-    v4 = sub_144e6ea20(a2, this->f0x14_32);
+    v4 = ((uint64_t)(sub_144e6ea20(a2, this->f0x14_32)));
     if (v4 == 0) {
         return v3->f0x34_32 != 0;
     }
@@ -42,7 +42,7 @@ int8_t class_1464fd3d0::vf4(struct s_14004dc20_0 *a2)
     v7 = ((uint64_t)v5 << 7) + ((uint64_t)v5 << 8);
     v8 = 0;
     for (;;) {
-        v9 = sub_1419696a0(*(uint32_u *)(v6 + v8 + 280), v4);
+        v9 = sub_1419696a0(*(uint32_u *)(((char *)(v6)) + v8 + 280), v4);
         if ((uint8_t)v9 != 0) break;
         v8 = v8 + 384;
         if (v7 == v8) {

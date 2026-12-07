@@ -109,9 +109,9 @@ void sub_145a8f820(void)
 struct class_14631ebf0 *class_14631ebf0::ctor()
 {
     ((struct class_14631eb30 *)((struct class_14631eb30 *)this))->ctor();
-    this->vt = (void *)&g_14631ebf0;
+    this->vt = ((struct class_14631ebf0_vtbl *)((void *)&g_14631ebf0));
     this->f0x4f_8 = 0;
-    *(uint128_u *)((void *)this + 56) = 0;
+    *(uint128_u *)(((char *)((void *)this)) + 56) = 0;
     this->f0x48_32 = 0;
     this->f0x18_32 = 7;
     return this;

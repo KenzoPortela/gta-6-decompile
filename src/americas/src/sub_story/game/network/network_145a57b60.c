@@ -40,7 +40,7 @@ void sub_145a57b60(struct s_145a57b60_0 *a1)
                 v5 = v4 == 1;
                 v6 = v5 ? 1 : (uint64_t)v4;
                 if (v4 != 1) {
-                    sub_1402675a0(&g_146dd5b58, 1, __noarg, 133, 0x2ac1ef23, 3, v6);
+                    ((uint64_t (*)(FD_ANYARGS))sub_1402675a0)(&g_146dd5b58, 1, __noarg, 133, 0x2ac1ef23, 3, v6);
                 }
             }
         }

@@ -15,10 +15,10 @@ uint64_t class_146289f30::vf56(struct class_1463b7370 *a2, struct s_140886cc0_0 
     struct s_145cc2e90_32 *v2;
     uint128_t local_38;
 
-    sub_14060d080(this, &local_38);
-    v1 = (void *)a2 + 288;
-    *(uint128_t *)((void *)a2 + 320) = local_38;
-    sub_145524260(v1, this->vt->vf61(this));
+    sub_14060d080(((struct class_14620ae90 *)(this)), &local_38);
+    v1 = ((char *)((void *)a2)) + 288;
+    *(uint128_t *)(((char *)((void *)a2)) + 320) = local_38;
+    sub_145524260(((struct s_142b7ddb0_1 *)(v1)), ((struct s_1400016d0_33 *)(this->vt->vf61(this))));
     a3->f0x0_32 = 0;
     v2 = (struct s_145cc2e90_32 *)sub_140886700(this);
     if (v2 == NULL) {

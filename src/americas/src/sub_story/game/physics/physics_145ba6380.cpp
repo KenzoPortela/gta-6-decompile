@@ -35,7 +35,7 @@ int32_t sub_145ba6380(struct s_145ba6380_0 *a1)
     if (v1 == 0x1ffff) {
         v2 = NULL;
     } else {
-        v3 = *(ptr_u *)&g_14abbe2e8;
+        v3 = ((struct s_140001440_34 *)(*(ptr_u *)&g_14abbe2e8));
         v4 = v1 & 0x1ffff;
         v5 = *(uint32_u *)(v3->f0x28_64 + ((uint64_t)v4 << 2));
         if ((~v5 & v3->f0x30_32) != 0) {
@@ -54,7 +54,7 @@ int32_t sub_145ba6380(struct s_145ba6380_0 *a1)
             a1->f0x104_32 = v8;
             return v8;
         }
-        v9 = *(ptr_u *)&g_14abbe2e8;
+        v9 = ((struct s_140001440_34 *)(*(ptr_u *)&g_14abbe2e8));
         v10 = v7 & 0x1ffff;
         v11 = *(uint32_u *)(v9->f0x28_64 + ((uint64_t)v10 << 2));
         if ((~v11 & v9->f0x30_32) != 0) {
@@ -65,9 +65,9 @@ int32_t sub_145ba6380(struct s_145ba6380_0 *a1)
         if ((v11 & 0x7fe0000) == (v7 & 0xfffe0000)) {
             v12 = (void *)v9->f0x0_64;
             if (v12 != NULL) {
-                v13 = *(uint32_u *)(v12 + v10 * v9->f0x8_32 + 156);
+                v13 = *(uint32_u *)(((char *)(v12)) + v10 * v9->f0x8_32 + 156);
                 if ((uint8_t)sub_144f680e0(v13) != 0) {
-                    v14 = *(ptr_u *)(sub_1453c0100(v13) + 24);
+                    v14 = ((struct s_1402b2330_0 *)(*(ptr_u *)(((char *)(sub_1453c0100(v13))) + 24)));
                     sub_141b8db30(&local_28);
                     sub_145e6dd30(v14, local_28);
                     a1->f0x139_8 = 1;
@@ -82,13 +82,13 @@ int32_t sub_145ba6380(struct s_145ba6380_0 *a1)
         }
         v15 = (struct s_145ba6380_34 *)sub_144da10f0(v6->f0x9c_32);
         if (v15 != NULL) {
-            if (sub_144eb7510(v15->f0x650_64, 347) == 0) {
+            if (sub_144eb7510(((struct class_146628a10 *)(v15->f0x650_64)), 347) == 0) {
                 v16 = (struct class_1463bf710 *)sub_14130ca10();
                 if (v16 != NULL) {
                     ((struct class_1463bf710 *)(v16))->ctor(v2, 0x10004, 0);
                     v17 = (void *)v15->f0x658_64;
                     VCALL(v17, 8)(v17, v16, 1);
-                    VCALL(&v15->f0x640_64, 5)((void *)v15 + 1600);
+                    VCALL(&v15->f0x640_64, 5)(((char *)((void *)v15)) + 1600);
                     a1->f0x138_8 = 1;
                 }
             }

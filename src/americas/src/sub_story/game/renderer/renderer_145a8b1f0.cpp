@@ -17,9 +17,9 @@ struct class_1465c9110 *class_1465c9110::ctor()
 
     v1 = *(v256_t *)&g_14617b740;
     this->f0x8_32 = 0;
-    this->vt = (void *)&g_1465c9110;
+    this->vt = ((struct class_1465c9110_vtbl *)((void *)&g_1465c9110));
     this->f0x10_16 = 0;
-    *(v256_u *)((void *)this + 20) = v1;
+    *(v256_u *)(((char *)((void *)this)) + 20) = v1;
     this->f0x34_64 = 0x3e99999a3e800000;
     this->f0x3c_32 = 0x3e99999a;
     return this;

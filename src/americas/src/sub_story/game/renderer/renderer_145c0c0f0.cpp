@@ -6,16 +6,16 @@
 
 struct class_14630a8c0 *class_14630a8c0::ctor()
 {
-    this->vt = (void *)&g_14630a8c0;
+    this->vt = ((struct class_14630a8c0_vtbl *)((void *)&g_14630a8c0));
     this->f0x8_64 = 0;
     this->f0x10_32 = 0;
     this->f0x14_8 = 1;
     this->f0x88_64 = 0;
     this->f0x90_32 = 0;
     this->f0x15_32 = 0;
-    *(v256_u *)((void *)this + 32) = v256(0, 0, 0, 0);
-    *(v256_u *)((void *)this + 64) = v256(0, 0, 0, 0);
-    *(v256_u *)((void *)this + 96) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)this)) + 32) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)this)) + 64) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)this)) + 96) = v256(0, 0, 0, 0);
     this->f0x80_8 = 1;
     this->f0xa0_64 = 0;
     this->f0xa8_32 = 0;

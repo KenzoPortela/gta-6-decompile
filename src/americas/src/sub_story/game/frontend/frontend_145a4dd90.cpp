@@ -5,7 +5,7 @@
 
 struct class_14647e210 *class_14647e210::ctor()
 {
-    this->vt = (void *)&g_14647e210;
-    *(uint128_t *)((void *)this + 16) = 0;
+    this->vt = ((struct class_14647e210_vtbl *)((void *)&g_14647e210));
+    *(uint128_t *)(((char *)((void *)this)) + 16) = 0;
     return this;
 }

@@ -153,11 +153,11 @@ struct s_145aad240_0 *sub_145aad240(struct s_145aad240_0 *a1)
     a1->f0x7c8_64 = (uint64_t)&g_1463dbfa8;
     a1->f0x7f8_64 = 0;
     a1->f0x800_32 = 0;
-    v1 = (void *)a1 + 2080;
+    v1 = ((char *)((void *)a1)) + 2080;
     a1->f0x7f0_8 = 1;
-    *(uint128_u *)((void *)a1 + 2056) = 0;
-    sub_145071840(v1);
-    sub_145118560(v1);
+    *(uint128_u *)(((char *)((void *)a1)) + 2056) = 0;
+    sub_145071840(((struct s_1400ff690_0 *)(v1)));
+    sub_145118560(((struct s_1401013c0_1 *)(v1)));
     a1->f0x860_32 = 0xbf800000;
     sub_141d20660(a1);
     return a1;

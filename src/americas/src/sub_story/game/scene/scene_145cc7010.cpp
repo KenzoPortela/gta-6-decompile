@@ -19,12 +19,12 @@ struct class_14620bbf0 *class_14620bbf0::vf140()
     }
     v2 = this->f0xd4_32;
     v3 = this->f0xd0_32;
-    local_28 = *(uint128_t *)((void *)this + 192);
+    local_28 = *(uint128_t *)(((char *)((void *)this)) + 192);
     v4 = this->f0xb8_32;
     if (v4 == 0x1ffff) {
         v5 = NULL;
     } else {
-        v6 = *(ptr_u *)&g_14abb6918;
+        v6 = ((struct s_140001440_34 *)(*(ptr_u *)&g_14abb6918));
         v7 = v4 & 0x1ffff;
         v8 = *(uint32_u *)(v6->f0x28_64 + ((uint64_t)v7 << 2));
         if ((~v8 & v6->f0x30_32) != 0) {

@@ -27,7 +27,7 @@ struct class_1465ba610 *class_1465ba610::ctor(struct class_146647580 *a2)
 {
     struct class_1465ba610 *self = this;
     ((struct class_1465bf220 *)((struct class_1465bf220 *)self))->ctor(a2);
-    self->vt = (void *)&g_1465ba610;
+    self->vt = ((struct class_1465ba610_vtbl *)((void *)&g_1465ba610));
     ((struct class_146641380 *)((struct class_146641380 *)((uint64_t)self + 112)))->ctor();
     ((struct class_1466413e0 *)((struct class_1466413e0 *)((uint64_t)self + 160)))->ctor();
     ((struct class_1466413e0 *)((struct class_1466413e0 *)((uint64_t)self + 208)))->ctor();
@@ -57,9 +57,9 @@ struct class_1465ba610 *class_1465ba610::ctor(struct class_146647580 *a2)
     ((struct class_146641410 *)((struct class_146641410 *)((uint64_t)self + 912)))->ctor();
     ((struct class_146641380 *)((struct class_146641380 *)((uint64_t)self + 944)))->ctor();
     ((struct class_1466413b0 *)((struct class_1466413b0 *)((uint64_t)self + 992)))->ctor();
-    *(uint128_t *)((void *)self + 1040) = 0;
-    *(uint64_u *)((void *)self + 1088) = 0x3f8000003f7d70a4;
-    *(uint64_u *)((void *)self + 1096) = 0xbf800000;
+    *(uint128_t *)(((char *)((void *)self)) + 1040) = 0;
+    *(uint64_u *)(((char *)((void *)self)) + 1088) = 0x3f8000003f7d70a4;
+    *(uint64_u *)(((char *)((void *)self)) + 1096) = 0xbf800000;
     self->f0x450_8 = 1;
     return self;
 }

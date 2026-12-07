@@ -11,7 +11,7 @@ void class_14655c9a0::dtor()
     uint64_t v2, v4, v7, v8, v12, v13, v15, v16, v17, v18, v19, v20, v21, v22;
     void *v3, *v6, *v9, *v11, *v14;
 
-    this->vt = (void *)&g_14655c9a0;
+    this->vt = ((struct class_14655c9a0_vtbl *)((void *)&g_14655c9a0));
     v1 = this->f0xd8_16;
     if (v1 != 0) {
         v2 = 0;
@@ -36,12 +36,12 @@ void class_14655c9a0::dtor()
         v7 = (uint64_t)v5 * 416;
         v8 = 0;
         do {
-            v9 = v6 + v8;
+            v9 = ((char *)(v6)) + v8;
             VCALL(v9, 0)(v9, 0);
             v8 = v8 + 416;
         } while (v7 != v8);
         if (v6 != NULL) {
-            sub_144d9c130(v6);
+            sub_144d9c130(((uint64_t)(v6)));
         }
     }
     v10 = this->f0x152_16;
@@ -50,12 +50,12 @@ void class_14655c9a0::dtor()
         v12 = (uint64_t)v10 * 368;
         v13 = 0;
         do {
-            v14 = v11 + v13;
+            v14 = ((char *)(v11)) + v13;
             VCALL(v14, 0)(v14, 0);
             v13 = v13 + 368;
         } while (v12 != v13);
         if (v11 != NULL) {
-            sub_144d9c130(v11);
+            sub_144d9c130(((uint64_t)(v11)));
         }
     }
     if (this->f0x13a_16 != 0) {
@@ -121,7 +121,7 @@ void sub_145c3ac00(uint64_t a1, uint16_t a2)
     v1 = (uint64_t)((uint32_t)a2 << 3) * 3;
     v2 = 0;
     do {
-        sub_1423ce7d0(a1 + v2);
+        sub_1423ce7d0(((struct s_140a4e3c0_0 *)(a1 + v2)));
         v2 = v2 + 24;
     } while (v1 != v2);
     if (a1 != 0) {

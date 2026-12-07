@@ -18,14 +18,14 @@ int8_t class_14661b3d0::vf4(struct s_14004dc20_0 *a2)
     if (v1 == NULL) {
         return 0;
     }
-    v2 = sub_144eda700(v1->f0x9c_32);
+    v2 = ((uint64_t)(sub_144eda700(v1->f0x9c_32)));
     if (v2 != 0) {
         v3 = this->f0x14_32;
         v4 = (void *)(v2 + ((uint64_t)(v3 >> 5) << 2));
-        if ((*(uint32_u *)(v4 + 1576) >> (v3 & 0x1f)) & 1) {
+        if ((*(uint32_u *)(((char *)(v4)) + 1576) >> (v3 & 0x1f)) & 1) {
             return 1;
         }
-        return (*(uint32_u *)(v4 + 1584) & ((uint32_t)1 << ((uint8_t)v3 & 0x1f))) != 0;
+        return (*(uint32_u *)(((char *)(v4)) + 1584) & ((uint32_t)1 << ((uint8_t)v3 & 0x1f))) != 0;
     }
     return 0;
 }

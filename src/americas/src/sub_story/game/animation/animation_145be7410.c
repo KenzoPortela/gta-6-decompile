@@ -78,11 +78,11 @@ int8_t sub_145be7410(void *a1, void *a2)
     }
     v11 = *(uint16_u *)&local_58[26];
     if (v11 != 0) {
-        sub_141c2aea0(*(uint64_u *)&local_58[16], v11,   &v2);
+        ((void (*)(FD_ANYARGS))sub_141c2aea0)(*(uint64_u *)&local_58[16], v11,   &v2);
     }
     v12 = *(uint16_u *)&local_58[10];
     if (v12 != 0) {
-        sub_141c2aea0(*(uint64_u *)local_58, v12,   &v2);
+        ((void (*)(FD_ANYARGS))sub_141c2aea0)(*(uint64_u *)local_58, v12,   &v2);
     }
     if (v4 != 0) {
         return 1;

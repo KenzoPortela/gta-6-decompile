@@ -20,7 +20,7 @@ struct class_146505a00 *class_146505a00::ctor()
     uint64_t v1, v2;
 
     ((struct class_1465065a0 *)((struct class_1465065a0 *)this))->ctor_2();
-    this->vt = (void *)&g_146505a00;
+    this->vt = ((struct class_146505a00_vtbl *)((void *)&g_146505a00));
     this->f0x50_64 = 0;
     this->f0x58_32 = 0;
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {

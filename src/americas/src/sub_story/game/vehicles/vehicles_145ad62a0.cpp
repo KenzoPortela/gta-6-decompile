@@ -21,7 +21,7 @@ struct class_146509c00 *class_146509c00::ctor()
 {
     ((struct class_1466c7160 *)((struct class_1466c7160 *)this))->ctor();
     this->f0x10_32 = 0;
-    this->vt = (void *)&g_146509c00;
+    this->vt = ((struct class_146509c00_vtbl *)((void *)&g_146509c00));
     this->f0x20_64 = 0;
     this->f0x28_32 = 0;
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {

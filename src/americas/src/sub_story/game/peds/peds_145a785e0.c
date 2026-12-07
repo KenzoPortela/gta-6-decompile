@@ -12,7 +12,7 @@ uint64_t sub_145a785e0(void)
     if (v1 >= 1) {
         memset(*(uint64_u *)&g_147445e70, 0, (int64_t)v1 << 2);
     }
-    return sub_145a78610();
+    return ((uint64_t (*)(FD_ANYARGS))sub_145a78610)();
 }
 
 void sub_145a78610(void)

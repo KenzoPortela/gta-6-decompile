@@ -37,7 +37,7 @@ uint64_t class_1465bc570::vf3()
         v10 = (uint64_t)v8 << 3;
         v11 = 0;
         for (;;) {
-            v12 = *(ptr_u *)(v9 + v11);
+            v12 = *(ptr_u *)(((char *)(v9)) + v11);
             v7 = VCALL(v12, 2)(v12);
             v11 = v11 + 8;
             if (v10 == v11) break;

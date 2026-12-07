@@ -25,12 +25,12 @@ struct class_1465b9db0 *class_1465b9db0::ctor(struct class_146646ff0 *a2)
     uint32_t v1;
 
     ((struct class_1465bea40 *)((struct class_1465bea40 *)this))->ctor(a2);
-    this->vt = (void *)&g_1465b9db0;
+    this->vt = ((struct class_1465b9db0_vtbl *)((void *)&g_1465b9db0));
     ((struct class_146641410 *)((struct class_146641410 *)((uint64_t)this + 96)))->ctor();
     ((struct class_146641410 *)((struct class_146641410 *)((uint64_t)this + 128)))->ctor();
     ((struct class_146641410 *)((struct class_146641410 *)((uint64_t)this + 160)))->ctor();
     ((struct class_1466413e0 *)((struct class_1466413e0 *)((uint64_t)this + 192)))->ctor();
-    sub_1410c4470((void *)this + 248, 0.0f, 0.0f);
+    sub_1410c4470(((struct s_140ae5f50_33 *)(((char *)((void *)this)) + 248)), 0.0f, 0.0f);
     v1 = a2->f0x18_32;
     this->f0xc8_32 = v1;
     this->f0xa8_32 = v1;

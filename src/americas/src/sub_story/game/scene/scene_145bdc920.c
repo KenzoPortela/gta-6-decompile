@@ -18,7 +18,7 @@ void sub_145bdc920(void)
     sub_141b37510(99, &g_147c2e9a0, 3);
     sub_141b37510(100, &g_147c2e9a0, 3);
     sub_141b37510(101, &g_147c2e9a0, 3);
-    v1 = (struct s_145bdc920_32 *)sub_144f97130(240, 160);
+    v1 = (struct s_145bdc920_32 *)((uint64_t (*)(FD_ANYARGS))sub_144f97130)(240, 160);
     if (v1 != NULL) {
         v1->f0x0_64 = 0;
         v1->f0x8_32 = 0;

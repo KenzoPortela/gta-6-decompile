@@ -14,9 +14,9 @@ uint64_t class_14628e5e0::vf56(struct class_1463b7370 *a2, struct s_140886cc0_0 
 
     a3->f0x0_32 = 8;
     a3->f0xc_8 = a3->f0xc_8 | 2;
-    v1 = (struct s_140888210_1 *)sub_145245810(this);
+    v1 = (struct s_140888210_1 *)sub_145245810(((struct class_14626b050 *)(this)));
     if (v1 != NULL) {
-        sub_145524260((void *)a2 + 264, v1);
+        sub_145524260(((struct s_142b7ddb0_1 *)(((char *)((void *)a2)) + 264)), v1);
         a2->f0xe3_8 = a2->f0xe3_8 | 8;
         v1 = (struct s_140888210_1 *)sub_140888210(a3, v1);
     }

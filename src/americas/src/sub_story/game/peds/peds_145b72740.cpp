@@ -5,7 +5,7 @@
 
 uint64_t class_1463a0480::vf20()
 {
-    return sub_145b72750((void *)this + 24);
+    return sub_145b72750(((struct s_14056f380_0 *)(((char *)((void *)this)) + 24)));
 }
 
 uint64_t sub_145b72750(struct s_145b72750_0 *a1)
@@ -23,7 +23,7 @@ uint64_t sub_145b72750(struct s_145b72750_0 *a1)
     v2 = (void *)a1->f0x30_64;
     v3 = 0;
     for (;;) {
-        v4 = *(ptr_u *)(v2 + (v3 << 3));
+        v4 = ((struct s_145b72750_32 *)(*(ptr_u *)(((char *)(v2)) + (v3 << 3))));
         if (v4 != NULL) {
             v5 = (uint32_t)v1;
             break;
@@ -51,7 +51,7 @@ uint64_t sub_145b72750(struct s_145b72750_0 *a1)
                 v9 = (void *)a1->f0x30_64;
                 v10 = (int64_t)v8 + 1;
                 for (;;) {
-                    v4 = *(ptr_u *)(v9 + (v10 << 3) - 8);
+                    v4 = ((struct s_145b72750_32 *)(*(ptr_u *)(((char *)(v9)) + (v10 << 3) - 8)));
                     if (v4 != NULL) break;
                     if (v10 < v7) {
                         v10 = v10 + 1;

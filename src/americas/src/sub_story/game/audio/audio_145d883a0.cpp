@@ -47,7 +47,7 @@ int8_t class_1464fbf90::vf4(struct s_14004dc20_0 *a2)
     if (v7 != NULL) {
         v8 = (struct s_145d883a0_36 *)sub_140971600(v7->f0x8_64, v7->f0xf40_32, v6);
         if (v8 != NULL) {
-            v9 = sub_14195f5b0(v8->f0x2c_32, v8->f0x30_64, v3->f0x60c_32);
+            v9 = ((uint64_t)(sub_14195f5b0(v8->f0x2c_32, v8->f0x30_64, v3->f0x60c_32)));
             if (v9 != 0) {
                 v10 = this->f0x14_32;
                 v11 = *(uint32_u *)(*(uint64_u *)v9 + ((uint64_t)(v10 >> 5) << 2) + 52);

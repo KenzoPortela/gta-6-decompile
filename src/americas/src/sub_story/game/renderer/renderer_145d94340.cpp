@@ -24,7 +24,7 @@ int8_t class_14650c580::vf5(struct s_140086830_43 *a2)
     }
     v5 = this->f0x10_32;
     if (v5 == 0 || v5 == v3->f0x10888_32) {
-        v6 = *(uint32_u *)(sub_140a22d30(*(uint64_u *)v1, v2) + 156);
+        v6 = *(uint32_u *)(((char *)(sub_140a22d30(((struct s_1406d3150_0 *)(*(uint64_u *)v1)), v2))) + 156);
         v7 = sub_144f47600(v6, 1, 0, this->f0x15_8);
         v4 = 2 - (uint8_t)v7;
     }

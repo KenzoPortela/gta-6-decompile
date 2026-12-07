@@ -129,7 +129,7 @@ void sub_145d54040(struct s_145d54040_0 *a1)
     v23 = v10->f0x19_8;
     v24 = *(uint32_u *)((void *)v10 + v21);
     *(uint128_t *)local_318 = v7;
-    sub_144e75ec0(local_318, v23,   &v25);
+    ((uint64_t (*)(FD_ANYARGS))sub_144e75ec0)(local_318, v23,   &v25);
     if ((uint8_t)sub_140057660(v24, (void *)v10 + 88, v25, 0) == 0) {
         return;
     }

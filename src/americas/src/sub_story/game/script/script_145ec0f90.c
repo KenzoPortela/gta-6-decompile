@@ -17,7 +17,7 @@ void sub_145ec0f90(struct s_140364650_0 *a1, struct s_145ec0f90_1 *a2, void *a3)
         v2 = *(uint32_u *)a3;
         v3 = (uint64_t)(v1 & 0xf) * 112 + ((uint64_t)(v1 >> 4) * 1808 + a2->f0x0_64);
         *(uint32_u *)(v3 + 16) = v2;
-        sub_141fbf810(v3 + 32, (uint8_t)v2); return;
+        ((struct s_141fbf810_0 * (*)(FD_ANYARGS))sub_141fbf810)(v3 + 32, (uint8_t)v2); return;
     }
     return;
 }

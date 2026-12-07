@@ -234,7 +234,7 @@ void sub_145c0ef10(void)
     v2 = *(ptr_u *)&g_14ab47f38;
     if (v2 != NULL) {
         sub_14415d3a0(v2);
-        sub_144d9c130(v2, 24);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v2, 24);
         *(uint64_u *)&g_14ab47f38 = 0;
     }
     return;

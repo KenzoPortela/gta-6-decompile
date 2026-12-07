@@ -23,7 +23,7 @@ void sub_145d26590(void)
     v3 = v1->f0x10_32;
     v4 = sub_1450cef40(v2, v3, 0xec8d60b5, 1);
     v5 = sub_1450cef40(v2, v3, 0xec8d60b5, (uint32_t)v4);
-    sub_144fd9dd0(&local_18, sub_144fc99c0(0, 5, 181), 181);
+    ((void * (*)(FD_ANYARGS))sub_144fd9dd0)(&local_18, ((void * (*)(FD_ANYARGS))sub_144fc99c0)(0, 5, 181), 181);
     v6 = (struct s_145d26590_33 *)sub_144f97130(56);
     if (v6 != NULL) {
         v6->f0x20_64 = 0;

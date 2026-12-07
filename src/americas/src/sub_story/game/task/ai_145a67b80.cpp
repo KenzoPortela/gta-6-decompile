@@ -26,7 +26,7 @@ struct class_1465cf990 *class_1465cffa0::vf1(struct s_14007cb10_16 *a2)
 struct class_1465cf990 *class_1465cf990::ctor(struct s_14007cb10_16 *a2, struct class_1465cffa0 *a3)
 {
     ((struct class_1465cf8b0 *)((struct class_1465cf8b0 *)this))->ctor_2(a3, a2);
-    this->vt = (void *)&g_1465cf990;
+    this->vt = ((struct class_1465cf990_vtbl *)((void *)&g_1465cf990));
     this->f0xe0_64 = (uint64_t)a3;
     this->f0xe8_64 = 0;
     this->f0xf0_32 = 0;
@@ -37,19 +37,19 @@ struct class_1465cf990 *class_1465cf990::ctor(struct s_14007cb10_16 *a2, struct 
 struct class_1465cf8b0 *class_1465cf8b0::ctor_2(struct class_1465cffa0 *a2, struct s_14007cb10_16 *a3)
 {
     ((struct class_14647ba30 *)((struct class_14647ba30 *)this))->ctor(a2, a3);
-    this->vt = (void *)&g_1465cf8b0;
+    this->vt = ((struct class_1465cf8b0_vtbl *)((void *)&g_1465cf8b0));
     this->f0x78_32 = 0;
     this->f0x9c_8 = 0;
     this->f0xa0_32 = 0;
-    *(v256_u *)((void *)this + 24) = v256(0, 0, 0, 0);
-    *(v256_u *)((void *)this + 36) = v256(0, 0, 0, 0);
-    *(uint128_u *)((void *)this + 71) = 0;
+    *(v256_u *)(((char *)((void *)this)) + 24) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)this)) + 36) = v256(0, 0, 0, 0);
+    *(uint128_u *)(((char *)((void *)this)) + 71) = 0;
     this->f0x54_64 = 0;
-    *(uint128_u *)((void *)this + 95) = 0;
+    *(uint128_u *)(((char *)((void *)this)) + 95) = 0;
     this->f0x6d_64 = 0;
-    *(uint128_t *)((void *)this + 128) = 0;
+    *(uint128_t *)(((char *)((void *)this)) + 128) = 0;
     this->f0x90_64 = 0;
-    *(v256_u *)((void *)this + 176) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)this)) + 176) = v256(0, 0, 0, 0);
     this->f0xd0_64 = 0x1ffff00000000;
     this->f0xd8_8 = 0;
     this->f0xdc_32 = 0;

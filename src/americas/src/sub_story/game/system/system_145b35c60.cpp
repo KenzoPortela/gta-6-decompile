@@ -24,7 +24,7 @@ uint64_t class_1465c91b0::vf1(void *a2)
 struct class_1465c8120 *class_1465c8120::ctor(struct class_1465c91b0 *a2, void *a3)
 {
     ((struct class_14647da00 *)((struct class_14647da00 *)this))->ctor(a2, a3);
-    this->vt = (void *)&g_1465c8120;
+    this->vt = ((struct class_1465c8120_vtbl *)((void *)&g_1465c8120));
     this->f0x18_64 = (uint64_t)&g_146477e28;
     this->f0x30_64 = 0;
     this->f0x36_64 = 0;

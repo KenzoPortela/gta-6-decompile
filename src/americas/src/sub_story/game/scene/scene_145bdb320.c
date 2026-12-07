@@ -60,7 +60,7 @@ void sub_145bdb3e0(struct class_146627820 *a1)
         if (v6 == 0) {
             v2 = v3;
         } else {
-            sub_144d9c130(v6, 4);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v6, 4);
             v2 = a1->f0x2740_32;
         }
         if (v2 == 0) break;

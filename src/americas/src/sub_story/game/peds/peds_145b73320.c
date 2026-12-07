@@ -117,7 +117,7 @@ struct s_145b73670_0 *sub_145b73670(struct s_145b73670_0 *a1, void *a2, uint32_t
     a1->f0x8_32 = v4;
     a1->f0xc_32 = a4;
     a1->f0x10_64 = v3;
-    v5 = sub_144d9c140(v2, v4 * a3, (uint8_t)v1);
+    v5 = ((uint64_t (*)(FD_ANYARGS))sub_144d9c140)(v2, v4 * a3, (uint8_t)v1);
     a1->f0x18_64 = v5;
     v6 = (void *)a1 + 32;
     *(uint128_u *)v6 = 0;

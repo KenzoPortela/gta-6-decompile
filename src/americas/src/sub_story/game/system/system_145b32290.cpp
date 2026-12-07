@@ -38,13 +38,13 @@ void sub_145b32310(void *a1)
     uint8_t local_a8[9];
     uint8_t local_90[127];
 
-    sub_145b32370(local_a8);
+    sub_145b32370(((struct s_140107cf0_0 *)(local_a8)));
     *(uint8_t *)&local_a8[8] = *(uint8_t *)&local_a8[8] | 1;
     *(ptr_u *)local_90 = (void *)&g_1480047e8;
     *(uint64_u *)&local_90[8] = 0;
     *(uint32_u *)&local_90[120] = 0;
     *(uint32_u *)&local_90[123] = 0;
-    sub_141621a70(local_a8, a1, "zmt", local_90);
+    sub_141621a70(((struct s_140107cf0_0 *)(local_a8)), a1, ((void *)("zmt")), ((struct s_140324330_1 *)(local_90)));
     return;
 }
 

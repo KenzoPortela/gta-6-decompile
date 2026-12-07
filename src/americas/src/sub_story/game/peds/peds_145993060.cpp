@@ -14,8 +14,8 @@ struct s_141e18520_0 *class_1461a7ad0::vf26()
     struct s_145993060_16 *v1;
 
     ((struct class_14619f590 *)((struct class_14619f590 *)this))->vf26();
-    sub_1457f98f0(sub_1459930a0(), (void *)this + 464);
-    v1 = (struct s_145993060_16 *)sub_14076bf70(this);
+    sub_1457f98f0(((struct s_140096f50_129 *)(sub_1459930a0())), ((char *)((void *)this)) + 464);
+    v1 = (struct s_145993060_16 *)sub_14076bf70(((struct s_14050c330_0 *)(this)));
     v1->f0x1324_32 = 8;
     return v1;
 }

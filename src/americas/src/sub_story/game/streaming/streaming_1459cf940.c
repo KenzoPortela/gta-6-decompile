@@ -13,7 +13,7 @@ int8_t sub_1459cf940(struct s_1411254c0_0 *a1, void *a2)
     uint128_t local_48;
     uint8_t local_38[16];
 
-    sub_1411254c0(a1,   &v1);
+    ((void (*)(FD_ANYARGS))sub_1411254c0)(a1,   &v1);
     v2 = insert128(v1, as_u32(as_f32((uint32_t)v1) + 0.2f), 0, 32);
     local_48 = *(uint128_t *)((void *)a1 + 112);
     sub_144dc3790(&local_48, local_38);

@@ -12,7 +12,7 @@ struct class_14633dcc0 *class_14633dcc0::vf3()
     v1 = (struct class_14633dcc0 *)sub_144f97130(16);
     if (v1 != NULL) {
         v1->f0x8_32 = this->f0x8_32;
-        v1->vt = (void *)&g_14633dcc0;
+        v1->vt = ((struct class_14633dcc0_vtbl *)((void *)&g_14633dcc0));
     }
     return v1;
 }

@@ -77,7 +77,7 @@ uint64_t sub_145bedcc0(void)
     *(uint64_u *)&g_14ab73aa0 = 0;
     sub_144f86dc0(&g_149ce1020);
     *(uint64_u *)&g_149ce1058 = 0;
-    sub_145beded0(32);
+    ((void (*)(FD_ANYARGS))sub_145beded0)(32);
     atexit(sub_1443c7b70);
     sub_144f86dc0(&g_149ce1090);
     return sub_144f86dc0(&g_149ce10c8);

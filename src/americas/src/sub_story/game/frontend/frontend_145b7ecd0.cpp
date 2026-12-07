@@ -39,14 +39,14 @@ void class_1463d9c70::vf4(uint32_t a2, uint8_t a3)
         ((struct class_1465adee0 *)((struct class_1465adee0 *)this))->vf4(a2, a3);
         return;
     }
-    v3 = *(uint32_u *)(sub_144f61f30(local_2c) + 840);
+    v3 = *(uint32_u *)(((char *)(sub_144f61f30(local_2c))) + 840);
     v4 = (void *)this->f0x298_64;
     v5 = this->f0x2a0_16;
     if (v5 != 0) {
         v6 = (uint64_t)v5 << 2;
         v7 = 0;
         for (;;) {
-            if (*(uint32_u *)(v4 + v7) == v3) {
+            if (*(uint32_u *)(((char *)(v4)) + v7) == v3) {
                 ((struct class_1465adee0 *)((struct class_1465adee0 *)this))->vf4(a2, a3);
                 return;
             }
@@ -58,13 +58,13 @@ void class_1463d9c70::vf4(uint32_t a2, uint8_t a3)
         v8 = v5;
         v9 = v5;
     } else {
-        sub_141d91900((void *)this + 664, (uint64_t)v5 + 16, v5);
+        sub_141d91900(((struct s_140145b90_0 *)(((char *)((void *)this)) + 664)), (uint64_t)v5 + 16, v5);
         v8 = this->f0x2a0_16;
         v4 = (void *)this->f0x298_64;
         v9 = v8;
     }
     this->f0x2a0_16 = (uint32_t)v8 + 1;
-    *(uint32_u *)(v4 + (v9 << 2)) = v3;
+    *(uint32_u *)(((char *)(v4)) + (v9 << 2)) = v3;
     ((struct class_1465adee0 *)((struct class_1465adee0 *)this))->vf4(a2, a3);
     return;
 }
@@ -83,10 +83,10 @@ void class_1465adee0::vf4(uint32_t a2, uint8_t a3)
             VCALL(v1, 0)(v1, 1);
         }
         v2 = this->vt->vf17(this);
-        if ((uint8_t)sub_143234aa0(*(uint64_u *)&g_14a02d018) != 0) {
+        if ((uint8_t)sub_143234aa0(((struct class_146628a10 *)(*(uint64_u *)&g_14a02d018))) != 0) {
             v3 = (struct s_145b7edc0_32 *)sub_144165c80();
             if (v3 != NULL) {
-                ((struct class_1466c83d0 *)((struct class_1466c83d0 *)v3))->ctor_3((void *)this + 208, a2, (uint32_t)v2);
+                ((struct class_1466c83d0 *)((struct class_1466c83d0 *)v3))->ctor_3(((struct class_1465ad8c0 *)(((char *)((void *)this)) + 208)), a2, (uint32_t)v2);
                 this->f0x250_64 = (uint64_t)v3;
                 this->f0x258_32 = 0;
                 v3->f0x1c0_32 = *(uint32_u *)(this->f0x260_64 + 32);

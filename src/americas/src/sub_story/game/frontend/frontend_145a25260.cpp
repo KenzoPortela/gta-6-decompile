@@ -20,7 +20,7 @@ int32_t class_146284830::vf55()
     uint64_t v4;
     struct s_145a25260_34 *v5;
 
-    v1 = (struct s_145a25260_32 *)sub_145245780(this);
+    v1 = (struct s_145a25260_32 *)sub_145245780(((struct class_14626b050 *)(this)));
     if (v1 == NULL) {
         v2 = 19;
     } else {

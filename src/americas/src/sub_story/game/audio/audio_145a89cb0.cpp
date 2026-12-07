@@ -18,8 +18,8 @@ struct class_1465e8310 *class_1465e8310::vf3()
     v1->f0x8_8 = this->f0x8_8;
     v1->f0x18_64 = this->f0x18_64;
     v1->f0x20_32 = this->f0x20_32;
-    *(uint128_t *)((void *)v1 + 48) = *(uint128_t *)((void *)this + 48);
-    *(uint128_t *)((void *)v1 + 64) = *(uint128_t *)((void *)this + 64);
+    *(uint128_t *)(((char *)((void *)v1)) + 48) = *(uint128_t *)(((char *)((void *)this)) + 48);
+    *(uint128_t *)(((char *)((void *)v1)) + 64) = *(uint128_t *)(((char *)((void *)this)) + 64);
     v2 = (void *)this->f0x10_64;
     if (v2 != NULL) {
         v3 = VCALL(v2, 1)(v2);

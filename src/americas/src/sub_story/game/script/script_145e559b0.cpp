@@ -10,6 +10,6 @@ int8_t class_14662f540::vf29()
 
     v1 = this->f0x48_64 + 30;
     *(uint16_u *)v1 = *(uint16_u *)v1 | 0x200;
-    sub_140e12db0(&g_149e2fd80, 0x6d1adcc7, 0.3f);
-    return sub_140e12db0(&g_149e2fd90, 0x843b8b19, 0.5f);
+    sub_140e12db0(((struct s_1407ab840_0 *)(&g_149e2fd80)), 0x6d1adcc7, 0.3f);
+    return sub_140e12db0(((struct s_1407ab840_0 *)(&g_149e2fd90)), 0x843b8b19, 0.5f);
 }

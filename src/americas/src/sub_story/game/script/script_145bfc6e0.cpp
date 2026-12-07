@@ -12,7 +12,7 @@ int32_t class_1464f4fd0::vf4(struct s_145bfc6e0_1 *a2)
     uint64_t v3;
     uint8_t v6, v7;
 
-    v1 = (void *)sub_144e6ea00(a2, this->f0x10_32);
+    v1 = (void *)sub_144e6ea00(((struct s_14004dc20_0 *)(a2)), this->f0x10_32);
     if (v1 != NULL) {
         if (this->f0x1b_8 == 1) {
             v2 = (struct s_145bfc6e0_32 *)a2->f0x50_64;
@@ -46,7 +46,7 @@ int32_t class_1464f4fd0::vf4(struct s_145bfc6e0_1 *a2)
         }
         v6 = this->f0x19_8;
         v7 = this->f0x18_8;
-        return sub_145bfc7c0(v1, sub_144e6ea00(a2, this->f0x14_32), v7, v6);
+        return sub_145bfc7c0(v1, sub_144e6ea00(((struct s_14004dc20_0 *)(a2)), this->f0x14_32), v7, v6);
     }
     return 0;
 }

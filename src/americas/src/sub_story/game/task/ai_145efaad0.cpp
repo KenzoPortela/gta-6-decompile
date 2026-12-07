@@ -15,7 +15,7 @@ void class_146535150::ctor_3()
     }
     this->f0x80_32 = 0;
     this->f0x88_64 = 0;
-    this->vt = (void *)&g_146535150;
+    this->vt = ((struct class_146535150_vtbl *)((void *)&g_146535150));
     this->f0x14_32 = 0;
     v2 = this->f0x18_64;
     if (v2 != 0) {

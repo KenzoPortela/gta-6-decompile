@@ -40,7 +40,7 @@ int8_t sub_145b6e340(struct s_145b6e340_0 *a1)
                     sub_144d9c130(v11);
                 }
             continue_b7:
-                sub_144d9c130(v9, 32);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v9, 32);
                 v6 = v6 - 1;
                 v9 = v10;
             } while (v9 != NULL);

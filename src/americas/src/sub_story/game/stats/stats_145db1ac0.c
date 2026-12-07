@@ -8,7 +8,7 @@
 void sub_145db1ac0(uint32_t a1)
 {
     if (((a1 < 4) | ((uint8_t)sub_144fb0f10() ^ 1)) == 0) {
-        sub_1402675a0(&g_146c31b38, 1, __noarg, 2001, 0xe9c0d73e, 2, a1);
+        ((uint64_t (*)(FD_ANYARGS))sub_1402675a0)(&g_146c31b38, 1, __noarg, 2001, 0xe9c0d73e, 2, a1);
     }
     return;
 }

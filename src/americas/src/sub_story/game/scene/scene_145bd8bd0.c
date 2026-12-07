@@ -23,7 +23,7 @@ void sub_145bd8bd0(void)
     v5 = *(uint64_u *)&g_1492dd4d4;
     *(uint128_t *)&g_1492dd4d0 = insert128(v_shuffle32x4(v_shuffle32x4(v5, v5, 0, 0, 1, 1), v4, 4, 1, 2, 3), v3 & 0x17ff, 96, 32) ^ u128(0x17ffffffffff, 0xfffffffffffeffff);
     *(uint128_t *)&g_1492dd4e0 = ~*(uint128_t *)&g_1492dd4e0 & u128(0x1fffffbfffff, 0xfffeff7ffbbfffcf);
-    sub_145bd8ca0((uint8_t)v3); return;
+    ((void (*)(FD_ANYARGS))sub_145bd8ca0)((uint8_t)v3); return;
 }
 
 void sub_145bd8ca0(void)

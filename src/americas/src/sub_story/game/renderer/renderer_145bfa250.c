@@ -72,7 +72,7 @@ void sub_145bfa250(struct s_145bfa250_0 *a1, uint8_t a2)
     sub_1452b3070(local_3f8);
     *(uint8_t *)&local_7e[22] = 0;
     *(uint32_u *)&local_3f8[768] = (uint32_t)sub_140638fe0((uint8_t)a1->f0xa28_32, 22, 1);
-    sub_1451e3e90(0x9f20b1b1, (*(uint8_t *)(*(uint64_u *)(a1->f0x8_64 + 64) + 1664) & 0x10) >> 4,   &v3);
+    ((void (*)(FD_ANYARGS))sub_1451e3e90)(0x9f20b1b1, (*(uint8_t *)(*(uint64_u *)(a1->f0x8_64 + 64) + 1664) & 0x10) >> 4,   &v3);
     v4 = local_48;
     *(uint32_u *)&local_7e[18] = v3;
     *(uint8_t *)&local_7e[28] = *(uint8_t *)&local_7e[28] | 2;

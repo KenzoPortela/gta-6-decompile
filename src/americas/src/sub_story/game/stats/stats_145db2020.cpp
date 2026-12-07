@@ -8,7 +8,7 @@
 struct class_14654c8e0 *class_14654c8e0::ctor(uint64_t a2)
 {
     ((struct class_14654bdc0 *)((struct class_14654bdc0 *)this))->ctor((a2 & 0xffffffffffffff00) | 23, 0, 0);
-    this->vt = (void *)&g_14654c8e0;
+    this->vt = ((struct class_14654c8e0_vtbl *)((void *)&g_14654c8e0));
     this->f0x2138_64 = (uint64_t)"pH";
     this->f0x2778_64 = 0;
     this->f0x2780_32 = 0;

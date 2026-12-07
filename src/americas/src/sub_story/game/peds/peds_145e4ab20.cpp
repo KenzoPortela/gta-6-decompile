@@ -15,13 +15,13 @@ int32_t class_1466151d0::vf4(struct s_14004dc20_0 *a2)
     uint32_t local_18;
     uint32_t local_14;
 
-    v1 = sub_144e6ea00(a2, this->f0x10_32);
+    v1 = ((uint64_t)(sub_144e6ea00(a2, this->f0x10_32)));
     if (v1 != 0) {
         v2 = (void *)sub_14161fd90();
         if (v2 != NULL) {
             local_14 = 0;
             local_18 = 0;
-            if ((uint8_t)sub_141238070(v1, &local_18, &local_14)   != 0) {
+            if ((uint8_t)sub_141238070(v1, ((uint64_t)(&local_18)), ((uint64_t)(&local_14)))   != 0) {
                 return sub_14161fd80(v2, local_18, local_14);
             }
         }

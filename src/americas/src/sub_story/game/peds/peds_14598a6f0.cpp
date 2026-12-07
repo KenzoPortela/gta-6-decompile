@@ -13,11 +13,11 @@ struct class_1461a5950 *class_1461a5950::deleting_dtor(uint32_t a2)
 {
     struct class_14663bde0 *v1;
 
-    this->vt = (void *)&g_1461a5950;
-    sub_14598a740((void *)this + 24);
+    this->vt = ((struct class_1461a5950_vtbl *)((void *)&g_1461a5950));
+    sub_14598a740(((struct s_140003fc0_0 *)(((char *)((void *)this)) + 24)));
     ((struct class_146639ac0 *)((struct class_146639ac0 *)this))->dtor();
     if (a2 != 0) {
-        v1 = *(ptr_u *)&g_14abcc310;
+        v1 = ((struct class_14663bde0 *)(*(ptr_u *)&g_14abcc310));
         v1->vt->vf12__purecall(v1, this);
     }
     return this;
@@ -36,7 +36,7 @@ void sub_14598a740(struct s_14598a740_0 *a1)
         v3 = (uint64_t)v2 << 3;
         v4 = 0;
         do {
-            v5 = *(ptr_u *)(v1 + v4);
+            v5 = ((struct class_146568df0 *)(*(ptr_u *)(((char *)(v1)) + v4)));
             if (v5 != NULL) {
                 sub_14503e5c0(v5);
             }

@@ -5,5 +5,5 @@
 
 void *class_1463c1270::vf63()
 {
-    return (void *)this + 888;
+    return ((char *)((void *)this)) + 888;
 }

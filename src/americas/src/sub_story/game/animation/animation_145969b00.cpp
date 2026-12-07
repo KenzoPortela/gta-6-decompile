@@ -7,5 +7,5 @@
 uint64_t class_1465d3ba0::vf4(struct s_1402116c0_1 *a2, struct s_1402138e0_2 *a3)
 {
     this->vt->vf17(this, a2, a3);
-    return sub_1402116c0(this, a2, a3);
+    return sub_1402116c0(((struct class_14647d050 *)(this)), a2, a3);
 }

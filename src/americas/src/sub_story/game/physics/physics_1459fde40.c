@@ -47,13 +47,13 @@ L_b5:
         v8 = v7;
     } else {
         v9 = v7 >> 1;
-        sub_145791040((void *)v5 + 8, (v7 > 1 ? v9 : 1) + v7, (uint8_t)v9);
+        ((void * (*)(FD_ANYARGS))sub_145791040)((void *)v5 + 8, (v7 > 1 ? v9 : 1) + v7, (uint8_t)v9);
         v8 = v5->f0xc_32;
     }
     v10 = (void *)v5->f0x10_64;
     v5->f0xc_32 = v8 + 1;
     *(ptr_u *)(v10 + ((uint64_t)(uint32_t)v8 << 3)) = a4;
-    sub_140644920(local_50, __noarg);
+    ((uint64_t (*)(FD_ANYARGS))sub_140644920)(local_50, __noarg);
     return;
 }
 

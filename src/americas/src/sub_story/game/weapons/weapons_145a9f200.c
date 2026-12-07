@@ -298,7 +298,7 @@ int32_t sub_145a9fa50(uint32_t a1, uint128_t a2)
 {
     uint128_t v1;
 
-    sub_1451ce040(*(uint64_u *)(sub_144fa1050(a1) + 8),   &v1);
+    ((void (*)(FD_ANYARGS))sub_1451ce040)(*(uint64_u *)(sub_144fa1050(a1) + 8),   &v1);
     return sub_145a9fa90(insert128(v1, as_u32(as_f32((uint32_t)v1) * 0.31830987f), 0, 32), a2);
 }
 

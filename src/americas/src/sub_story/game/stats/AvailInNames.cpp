@@ -15,30 +15,30 @@ int32_t class_146203910::vf6(struct s_1404e3040_0 *a2, struct s_140003730_35 *a3
     uint32_t v9, v10;
 
     if (a3->f0x18_32 != 0) {
-        sub_144fc2180(0, "TriggerType",   &v1);
+        ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, "TriggerType",   &v1);
         v2 = a3->f0x18_32;
         if (v2 != 0) {
             v3 = (int64_t)v2 << 2;
             v4 = 0;
             for (;;) {
-                if (*(uint32_u *)((void *)a3 + v4) == (uint32_t)v1) goto L_b12;
+                if (*(uint32_u *)(((char *)((void *)a3)) + v4) == (uint32_t)v1) goto L_b12;
                 v4 = v4 + 4;
                 if (v3 == v4) break;
             }
         }
     }
-    if ((uint8_t)sub_1404e39d0(a2, "TriggerType", this->f0x20_32)   == 0) {
+    if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_1404e39d0)(a2, "TriggerType", this->f0x20_32)   == 0) {
         return 0;
     }
     if (a3->f0x18_32 != 0) {
     L_b12:
-        sub_144fc2180(0, "AvailInNames",   &v5);
+        ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, "AvailInNames",   &v5);
         v6 = a3->f0x18_32;
         if (v6 != 0) {
             v7 = (int64_t)v6 << 2;
             v8 = 0;
             do {
-                if (*(uint32_u *)((void *)a3 + v8) == (uint32_t)v5) {
+                if (*(uint32_u *)(((char *)((void *)a3)) + v8) == (uint32_t)v5) {
                     return ((uint64_t)a3 & 0xffffffffffffff00) | 1;
                 }
                 v8 = v8 + 4;
@@ -50,7 +50,7 @@ int32_t class_146203910::vf6(struct s_1404e3040_0 *a2, struct s_140003730_35 *a3
     if (v9 == 0) {
         return v10;
     }
-    if ((uint8_t)sub_1459607c0(a2, "AvailInNames", (void *)this + 36, v9) == 0) {
+    if ((uint8_t)sub_1459607c0(a2, ((void *)("AvailInNames")), ((char *)((void *)this)) + 36, v9) == 0) {
         v10 = 0;
     }
     return v10;

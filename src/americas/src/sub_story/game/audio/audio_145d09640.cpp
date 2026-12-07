@@ -19,16 +19,16 @@ uint64_t class_14635ac90::vf19(struct s_14055b390_1 *a2)
     }
     v1 = *(ptr_u *)&g_14abb6918;
     v3 = v2 & 0x1ffff;
-    v4 = *(uint32_u *)(*(uint64_u *)(v1 + 40) + ((uint64_t)v3 << 2));
-    if ((~v4 & *(uint32_u *)(v1 + 48)) != 0) {
+    v4 = *(uint32_u *)(*(uint64_u *)(((char *)(v1)) + 40) + ((uint64_t)v3 << 2));
+    if ((~v4 & *(uint32_u *)(((char *)(v1)) + 48)) != 0) {
         return (uint64_t)v1;
     }
     if ((v4 & 0x7fe0000) == (v2 & 0xfffe0000)) {
         v5 = *(ptr_u *)v1;
         if (v5 != NULL) {
-            v1 = (void *)sub_14549d080(*(uint32_u *)(v5 + v3 * *(uint32_u *)(v1 + 8) + 156));
+            v1 = (void *)sub_14549d080(*(uint32_u *)(((char *)(v5)) + v3 * *(uint32_u *)(((char *)(v1)) + 8) + 156));
             if (v1 != NULL) {
-                return sub_141a45d90(v1, this->f0x8_32);
+                return sub_141a45d90(((struct s_1400525e0_33 *)(v1)), this->f0x8_32);
             }
         }
     }

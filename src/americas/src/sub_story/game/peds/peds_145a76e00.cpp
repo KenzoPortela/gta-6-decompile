@@ -27,13 +27,13 @@ int8_t class_14638b5e0::vf1(struct s_1400016d0_33 *a2, struct s_1400016d0_33 *a3
     if (v1 != -1) {
         v2 = v1;
     } else {
-        v2 = (uint32_t)sub_140217690(a3->f0x9c_32, a2, 1);
+        v2 = (uint32_t)((int32_t (*)(FD_ANYARGS))sub_140217690)(a3->f0x9c_32, a2, 1);
     }
     if ((uint8_t)sub_14092e5d0(a3, v2) != 0) {
         v3 = (void *)a5;
         sub_14096c770(local_68, a3, v2, a2, 0);
         v4 = *(v256_u *)local_68;
-        *(v256_u *)(v3 + 32) = *(v256_u *)&local_68[32];
+        *(v256_u *)(((char *)(v3)) + 32) = *(v256_u *)&local_68[32];
         *(v256_u *)v3 = v4;
         return 1;
     }

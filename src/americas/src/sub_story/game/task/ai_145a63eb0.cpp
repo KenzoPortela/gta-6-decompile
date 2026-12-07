@@ -17,7 +17,7 @@ void class_1466975c0::vf4()
     v1 = 8;
     v2 = 0;
     for (;;) {
-        v3 = *(ptr_u *)(this->f0x10_64 + v1);
+        v3 = ((struct s_1400189b0_35 *)(*(ptr_u *)(this->f0x10_64 + v1)));
         v4 = atomic_add32((uint64_t)&v3->f0x10_32, 0xffffffff);
         if (v4 == 1) {
             VCALL(v3, 0)(v3, 1);

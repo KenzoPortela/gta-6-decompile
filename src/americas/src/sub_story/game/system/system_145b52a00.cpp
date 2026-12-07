@@ -9,5 +9,5 @@ int8_t class_146663200::vf6()
     uint32_t v1;
 
     v1 = this->f0x28_32;
-    return sub_1414bfbe0(v1, this->f0x30_64);
+    return sub_1414bfbe0(v1, ((void *)(this->f0x30_64)));
 }

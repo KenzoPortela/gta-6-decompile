@@ -21,14 +21,14 @@ uint64_t class_146682a00::vf3()
     v1 = this->f0x40_32;
     if (v1 != -1) {
         v2 = (void *)(v1 < 16 ? ((int64_t)(int32_t)v1 << 7) + (uint64_t)g_14aa52808 : (uint64_t)&g_14aa4d4f0);
-        sub_14485cbf0(v2);
+        sub_14485cbf0(((struct s_14039dc10_71 *)(v2)));
         v3 = this->f0x40_32;
         if (v3 > 15) {
             v4 = v3;
         } else {
             v4 = (uint64_t)v3 << 7;
             if (*(uint32_u *)(g_14aa52818 + v4) != 0) {
-                v4 = sub_1415183e0(g_14aa52808 + v4);
+                v4 = sub_1415183e0(((struct s_140668bc0_1 *)(g_14aa52808 + v4)));
             }
         }
     } else {

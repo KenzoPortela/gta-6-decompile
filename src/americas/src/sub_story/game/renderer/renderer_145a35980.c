@@ -34,7 +34,7 @@ uint64_t sub_145a359f0(void)
 {
     uint64_t v1;
 
-    sub_1403c9020(&g_1478ccac8,   &v1);
+    ((uint128_t (*)(FD_ANYARGS))sub_1403c9020)(&g_1478ccac8,   &v1);
     *(uint32_u *)&g_1478ccad8 = 3;
     return v1;
 }

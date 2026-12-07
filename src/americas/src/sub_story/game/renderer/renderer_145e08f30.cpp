@@ -10,10 +10,10 @@ struct s_140001440_32 *class_1465c8980::vf6()
 {
     struct s_145e08f30_16 *v1;
 
-    v1 = (struct s_145e08f30_16 *)sub_144db7a60(this->f0x10_64);
+    v1 = (struct s_145e08f30_16 *)sub_144db7a60(((struct s_140214df0_32 *)(this->f0x10_64)));
     if (v1 == NULL) {
         return v1;
     }
     sub_141293550(v1->f0x9c_32, 0, 0);
-    return sub_141293550(v1->f0x9c_32, 3, 0);
+    return ((struct s_140001440_32 *)(sub_141293550(v1->f0x9c_32, 3, 0)));
 }

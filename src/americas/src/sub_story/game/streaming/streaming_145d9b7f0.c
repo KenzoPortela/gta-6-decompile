@@ -48,7 +48,7 @@ void sub_145d9b7f0(uint32_t a1)
             v23 = v22 + v21 * 12;
             v24 = *(uint32_u *)v13;
             *(uint32_u *)(v23 + 16) = v24;
-            sub_141420da0(v23 + 20, v13 + 4, (uint8_t)v24, ((uint64_t)v11 & 0xffffffffffffff00) | v20);
+            ((struct s_141420da0_0 * (*)(FD_ANYARGS))sub_141420da0)(v23 + 20, v13 + 4, (uint8_t)v24, ((uint64_t)v11 & 0xffffffffffffff00) | v20);
             v2 = *(ptr_u *)&g_149165a58;
             v7 = v2 + v6;
             v25 = *(uint128_t *)v7;

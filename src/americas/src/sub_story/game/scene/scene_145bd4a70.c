@@ -36,7 +36,7 @@ void sub_145bd4a70(void)
     *(uint32_u *)&g_1492dd320 = v8;
     *(uint64_u *)&g_1492dd328 = ~v11 & 0xffffffadddcef21f;
     *(uint32_u *)&g_1492dd330 = ~*(uint32_u *)&g_1492dd330;
-    sub_145bd4b50((uint8_t)v6, (uint8_t)v8, (uint8_t)v7);
+    ((void (*)(FD_ANYARGS))sub_145bd4b50)((uint8_t)v6, (uint8_t)v8, (uint8_t)v7);
     *(uint32_u *)&g_1492dd338 = *(uint32_u *)&g_1492dd338 | 0x302;
     return;
 }

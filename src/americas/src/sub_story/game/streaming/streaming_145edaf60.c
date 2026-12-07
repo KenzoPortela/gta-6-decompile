@@ -64,7 +64,7 @@ int8_t sub_145edaf60(void *a1)
     *(v256_u *)a1 = v21;
     v22 = *(uint16_u *)&g_14958752a;
     v13 = *(uint16_u *)(*(uint64_u *)&g_149587530 + ((uint64_t)v22 << 1));
-    sub_1454b5490(&g_149587510, v22,   &v19);
+    ((void (*)(FD_ANYARGS))sub_1454b5490)(&g_149587510, v22,   &v19);
     *(uint16_u *)&g_14958752a = v13;
     return 1;
 }

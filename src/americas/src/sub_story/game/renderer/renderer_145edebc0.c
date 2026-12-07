@@ -11,7 +11,7 @@ void sub_145edebc0(uint128_t a1)
     float v2;
 
     if (*(uint8_t *)&g_149aa53b8 == 1) {
-        sub_14501aca0(0x62468868, 1000.0f,   &v1);
+        ((int8_t (*)(FD_ANYARGS))sub_14501aca0)(0x62468868, 1000.0f,   &v1);
         v2 = as_f32((uint32_t)v1) + -50.0f;
     } else {
         v2 = 950.0f;

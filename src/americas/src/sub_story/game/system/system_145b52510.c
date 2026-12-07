@@ -21,7 +21,7 @@ int8_t sub_145b52510(struct s_145b52510_0 *a1)
     v2 = v1 ? (uint32_t)0xa00000 : 0x1e00000;
     *(uint32_u *)&g_149aea50c = v1 ? (uint32_t)24 : 30;
     *(uint32_u *)&g_149aea510 = v2;
-    v3 = sub_145b525b0(a1, (uint8_t)v2);
+    v3 = ((int32_t (*)(FD_ANYARGS))sub_145b525b0)(a1, (uint8_t)v2);
     if ((uint8_t)v3 == 0) {
         v4 = (v3 & 0xffffffffffffff00) | a1->f0x4c8_8;
     } else {

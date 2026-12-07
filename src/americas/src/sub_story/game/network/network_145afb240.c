@@ -89,7 +89,7 @@ void sub_145afb360(void *a1, uint16_t a2)
     for (;;) {
         v3 = *(uint64_u *)(a1 + v2);
         if (v3 != 0) {
-            sub_144d9c130(v3, 24);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v3, 24);
         }
         v2 = v2 + 8;
         if (v1 == v2) break;

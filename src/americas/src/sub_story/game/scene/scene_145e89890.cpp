@@ -16,12 +16,12 @@ struct class_1466b3080 *class_1466b3080::ctor_2(struct s_140001440_32 *a2, uint8
     uint32_t v3;
 
     ((struct class_1466c1a00 *)((struct class_1466c1a00 *)this))->ctor_2();
-    this->vt = (void *)&g_1466b3080;
+    this->vt = ((struct class_1466b3080_vtbl *)((void *)&g_1466b3080));
     this->f0x250_64 = 0;
     this->f0x258_16 = 0;
     this->f0x25c_64 = 0;
     this->f0x264_16 = 0;
-    *(uint128_u *)((void *)this + 616) = 0;
+    *(uint128_u *)(((char *)((void *)this)) + 616) = 0;
     this->f0x278_32 = 0;
     this->f0x27c_8 = 1;
     this->f0x280_32 = 0x1ffff;
@@ -29,7 +29,7 @@ struct class_1466b3080 *class_1466b3080::ctor_2(struct s_140001440_32 *a2, uint8
     this->f0x285_8 = 0;
     this->f0x28c_32 = 0;
     this->f0x290_8 = 0;
-    sub_141999400((void *)this + 660);
+    sub_141999400(((char *)((void *)this)) + 660);
     this->f0xd0_32 = (this->f0xd0_32 & 0xfffff800) | 0x20b;
     if ((*(uint8_t *)&g_14a955051 & 8) == 0) {
         v1 = atomic_or64((uint64_t)&g_14a955050, 2048);

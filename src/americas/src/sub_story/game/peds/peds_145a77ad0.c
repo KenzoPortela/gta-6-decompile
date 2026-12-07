@@ -29,7 +29,7 @@ int32_t sub_145a77af0(void *a1)
         v2 = v1;
     } else {
         v3 = v1 >> 1;
-        sub_145a77b50((v1 > 1 ? v3 : 1) + v1, (uint8_t)v3);
+        ((void (*)(FD_ANYARGS))sub_145a77b50)((v1 > 1 ? v3 : 1) + v1, (uint8_t)v3);
         v2 = *(uint32_u *)&g_1478b2274;
     }
     v4 = *(ptr_u *)&g_1478b2278;

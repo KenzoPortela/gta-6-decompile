@@ -19,7 +19,7 @@ struct class_14650eac0 *class_14650eac0::ctor()
 {
     uint32_t v1;
 
-    this->vt = (void *)&g_14650a740;
+    this->vt = ((struct class_14650eac0_vtbl *)((void *)&g_14650a740));
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();
     }
@@ -29,7 +29,7 @@ struct class_14650eac0 *class_14650eac0::ctor()
         v1 = 1;
     }
     this->f0x8_32 = v1;
-    this->vt = (void *)&g_14650eac0;
+    this->vt = ((struct class_14650eac0_vtbl *)((void *)&g_14650eac0));
     this->f0x10_64 = 0;
     this->f0x18_32 = 0;
     return this;

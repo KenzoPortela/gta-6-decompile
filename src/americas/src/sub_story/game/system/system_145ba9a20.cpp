@@ -15,7 +15,7 @@ uint64_t sub_145ba9a20(struct s_145ba9a20_0 *a1)
 
     a1->f0x120_32 = a1->f0x118_32;
     v1 = sub_145ba9a80(a1);
-    sub_145ba9ab0((void *)a1 + 256, (uint32_t)v1);
+    sub_145ba9ab0(((struct s_140003fc0_0 *)(((char *)((void *)a1)) + 256)), (uint32_t)v1);
     v2 = a1->f0x118_32;
     v3 = a1->f0x11c_32;
     v4 = v2 | v3;
@@ -73,11 +73,11 @@ void sub_145ba9ab0(struct s_145ba9ab0_0 *a1, uint64_t a2)
                 ((struct class_146209118 *)((struct class_146209118 *)v6))->ctor_14();
                 v6->f0x18_64 = 0;
                 v6->f0x20_32 = 0;
-                v6->vt = (void *)&g_146625940;
+                v6->vt = ((struct class_146625940_vtbl *)((void *)&g_146625940));
                 v6->f0x10_64 = (uint64_t)&g_1461af828;
                 v6->f0x28_8 = 0;
             }
-            v6 = (void *)v6 + 48;
+            v6 = ((struct class_146625940 *)(((char *)((void *)v6)) + 48));
             v7 = v7 - 48;
         } while (v7 != 0);
         a2 = v3;
@@ -89,7 +89,7 @@ void sub_145ba9ab0(struct s_145ba9ab0_0 *a1, uint64_t a2)
         do {
             VCALL(v10, 0)(v10, 0);
             a2 = (uint32_t)a2;
-            v10 = v10 + 48;
+            v10 = ((char *)(v10)) + 48;
             v11 = v11 - 48;
         } while (v11 != 0);
     }

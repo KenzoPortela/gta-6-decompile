@@ -9,7 +9,7 @@ struct class_1465f7200 *class_1465f7200::deleting_dtor(uint32_t a2)
 {
     this->dtor();
     if (a2 != 0) {
-        sub_144d9c130(this, 16);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 16);
     }
     return this;
 }
@@ -21,15 +21,15 @@ void class_1465f7200::dtor()
     uint64_t v2, v4, v6, v8, v10, v12, v14, v16, v18, v20, v22, v24, v26, v28, v30, v32, v34, v36, v38,
         v40, v42, v44, v46, v48, v50, v52, v54, v56, v58, v60, v62, v64;
 
-    this->vt = (void *)&g_1465f7200;
+    this->vt = ((struct class_1465f7200_vtbl *)((void *)&g_1465f7200));
     v1 = this->f0x824_32;
     if (v1 != 0) {
         v2 = 0;
         v3 = v1;
         for (;;) {
-            v4 = *(uint64_u *)((void *)this + (v2 << 3) + 2088);
+            v4 = *(uint64_u *)(((char *)((void *)this)) + (v2 << 3) + 2088);
             if (v4 != 0) {
-                sub_144d9c130(v4, 80);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v4, 80);
                 v3 = this->f0x824_32;
             }
             v2 = v2 + 1;
@@ -41,9 +41,9 @@ void class_1465f7200::dtor()
         v6 = 0;
         v7 = v5;
         for (;;) {
-            v8 = *(uint64_u *)((void *)this + (v6 << 3) + 2112);
+            v8 = *(uint64_u *)(((char *)((void *)this)) + (v6 << 3) + 2112);
             if (v8 != 0) {
-                sub_144d9c130(v8, 80);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v8, 80);
                 v7 = this->f0x83c_32;
             }
             v6 = v6 + 1;
@@ -55,9 +55,9 @@ void class_1465f7200::dtor()
         v10 = 0;
         v11 = v9;
         for (;;) {
-            v12 = *(uint64_u *)((void *)this + (v10 << 3) + 2136);
+            v12 = *(uint64_u *)(((char *)((void *)this)) + (v10 << 3) + 2136);
             if (v12 != 0) {
-                sub_144d9c130(v12, 80);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v12, 80);
                 v11 = this->f0x854_32;
             }
             v10 = v10 + 1;
@@ -69,9 +69,9 @@ void class_1465f7200::dtor()
         v14 = 0;
         v15 = v13;
         for (;;) {
-            v16 = *(uint64_u *)((void *)this + (v14 << 3) + 2160);
+            v16 = *(uint64_u *)(((char *)((void *)this)) + (v14 << 3) + 2160);
             if (v16 != 0) {
-                sub_144d9c130(v16, 80);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v16, 80);
                 v15 = this->f0x86c_32;
             }
             v14 = v14 + 1;
@@ -83,9 +83,9 @@ void class_1465f7200::dtor()
         v18 = 0;
         v19 = v17;
         for (;;) {
-            v20 = *(uint64_u *)((void *)this + (v18 << 3) + 2184);
+            v20 = *(uint64_u *)(((char *)((void *)this)) + (v18 << 3) + 2184);
             if (v20 != 0) {
-                sub_144d9c130(v20, 80);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v20, 80);
                 v19 = this->f0x884_32;
             }
             v18 = v18 + 1;
@@ -97,9 +97,9 @@ void class_1465f7200::dtor()
         v22 = 0;
         v23 = v21;
         for (;;) {
-            v24 = *(uint64_u *)((void *)this + (v22 << 3) + 2208);
+            v24 = *(uint64_u *)(((char *)((void *)this)) + (v22 << 3) + 2208);
             if (v24 != 0) {
-                sub_144d9c130(v24, 80);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v24, 80);
                 v23 = this->f0x89c_32;
             }
             v22 = v22 + 1;
@@ -111,9 +111,9 @@ void class_1465f7200::dtor()
         v26 = 0;
         v27 = v25;
         for (;;) {
-            v28 = *(uint64_u *)((void *)this + (v26 << 3) + 2232);
+            v28 = *(uint64_u *)(((char *)((void *)this)) + (v26 << 3) + 2232);
             if (v28 != 0) {
-                sub_144d9c130(v28, 80);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v28, 80);
                 v27 = this->f0x8b4_32;
             }
             v26 = v26 + 1;
@@ -125,9 +125,9 @@ void class_1465f7200::dtor()
         v30 = 0;
         v31 = v29;
         for (;;) {
-            v32 = *(uint64_u *)((void *)this + (v30 << 3) + 2256);
+            v32 = *(uint64_u *)(((char *)((void *)this)) + (v30 << 3) + 2256);
             if (v32 != 0) {
-                sub_144d9c130(v32, 80);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v32, 80);
                 v31 = this->f0x8cc_32;
             }
             v30 = v30 + 1;
@@ -139,9 +139,9 @@ void class_1465f7200::dtor()
         v34 = 0;
         v35 = v33;
         for (;;) {
-            v36 = *(uint64_u *)((void *)this + (v34 << 3) + 2280);
+            v36 = *(uint64_u *)(((char *)((void *)this)) + (v34 << 3) + 2280);
             if (v36 != 0) {
-                sub_144d9c130(v36, 80);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v36, 80);
                 v35 = this->f0x8e4_32;
             }
             v34 = v34 + 1;
@@ -153,9 +153,9 @@ void class_1465f7200::dtor()
         v38 = 0;
         v39 = v37;
         for (;;) {
-            v40 = *(uint64_u *)((void *)this + (v38 << 3) + 2304);
+            v40 = *(uint64_u *)(((char *)((void *)this)) + (v38 << 3) + 2304);
             if (v40 != 0) {
-                sub_144d9c130(v40, 80);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v40, 80);
                 v39 = this->f0x8fc_32;
             }
             v38 = v38 + 1;
@@ -167,9 +167,9 @@ void class_1465f7200::dtor()
         v42 = 0;
         v43 = v41;
         for (;;) {
-            v44 = *(uint64_u *)((void *)this + (v42 << 3) + 2328);
+            v44 = *(uint64_u *)(((char *)((void *)this)) + (v42 << 3) + 2328);
             if (v44 != 0) {
-                sub_144d9c130(v44, 80);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v44, 80);
                 v43 = this->f0x914_32;
             }
             v42 = v42 + 1;
@@ -181,9 +181,9 @@ void class_1465f7200::dtor()
         v46 = 0;
         v47 = v45;
         for (;;) {
-            v48 = *(uint64_u *)((void *)this + (v46 << 3) + 2352);
+            v48 = *(uint64_u *)(((char *)((void *)this)) + (v46 << 3) + 2352);
             if (v48 != 0) {
-                sub_144d9c130(v48, 80);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v48, 80);
                 v47 = this->f0x92c_32;
             }
             v46 = v46 + 1;
@@ -195,9 +195,9 @@ void class_1465f7200::dtor()
         v50 = 0;
         v51 = v49;
         for (;;) {
-            v52 = *(uint64_u *)((void *)this + (v50 << 3) + 2376);
+            v52 = *(uint64_u *)(((char *)((void *)this)) + (v50 << 3) + 2376);
             if (v52 != 0) {
-                sub_144d9c130(v52, 80);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v52, 80);
                 v51 = this->f0x944_32;
             }
             v50 = v50 + 1;
@@ -209,9 +209,9 @@ void class_1465f7200::dtor()
         v54 = 0;
         v55 = v53;
         for (;;) {
-            v56 = *(uint64_u *)((void *)this + (v54 << 3) + 2400);
+            v56 = *(uint64_u *)(((char *)((void *)this)) + (v54 << 3) + 2400);
             if (v56 != 0) {
-                sub_144d9c130(v56, 80);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v56, 80);
                 v55 = this->f0x95c_32;
             }
             v54 = v54 + 1;
@@ -223,9 +223,9 @@ void class_1465f7200::dtor()
         v58 = 0;
         v59 = v57;
         for (;;) {
-            v60 = *(uint64_u *)((void *)this + (v58 << 3) + 2424);
+            v60 = *(uint64_u *)(((char *)((void *)this)) + (v58 << 3) + 2424);
             if (v60 != 0) {
-                sub_144d9c130(v60, 80);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v60, 80);
                 v59 = this->f0x974_32;
             }
             v58 = v58 + 1;
@@ -237,9 +237,9 @@ void class_1465f7200::dtor()
         v62 = 0;
         v63 = v61;
         for (;;) {
-            v64 = *(uint64_u *)((void *)this + (v62 << 3) + 2448);
+            v64 = *(uint64_u *)(((char *)((void *)this)) + (v62 << 3) + 2448);
             if (v64 != 0) {
-                sub_144d9c130(v64, 80);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v64, 80);
                 v63 = this->f0x98c_32;
             }
             v62 = v62 + 1;

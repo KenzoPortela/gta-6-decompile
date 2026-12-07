@@ -8,7 +8,7 @@ struct s_145aafeb0_0 *sub_145aafe80(void)
 {
     struct s_145aafeb0_0 *v1;
 
-    v1 = (struct s_145aafeb0_0 *)sub_144d9c160(1776, 16);
+    v1 = (struct s_145aafeb0_0 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(1776, 16);
     if (v1 != NULL) {
         sub_145aafeb0(v1);
     }

@@ -9,10 +9,10 @@ void class_1465bc2c0::sub_145bd4df0(void *a2)
     uint64_t v1;
     uint8_t v2;
 
-    v1 = this->sub_145bd4e40(a2);
+    v1 = this->sub_145bd4e40(((uint64_t)(a2)));
     v2 = this->f0x40_8;
     this->f0x40_8 = (v2 & 0xfd) | (uint8_t)((uint8_t)v1 == 0 ? (uint32_t)(v2 & 2) : 2);
-    sub_145bd4ea0(this->f0x38_64, a2, 0); return;
+    sub_145bd4ea0(((struct class_1465b66c0 *)(this->f0x38_64)), a2, 0); return;
 }
 
 int8_t class_1465bc2c0::sub_145bd4e40(uint64_t a2)
@@ -32,16 +32,16 @@ int8_t class_1465bc2c0::sub_145bd4e40(uint64_t a2)
             if (v4 == 8) {
                 return 0;
             }
-            v3 = v3 + 8;
+            v3 = ((char *)(v3)) + 8;
             v4 = v4 - 8;
         }
     }
-    v5 = v1 + ((uint64_t)v2 << 3);
+    v5 = ((char *)(v1)) + ((uint64_t)v2 << 3);
     if (v3 == v5) {
         return 0;
     }
-    v6 = v3 + 8;
-    memmove(v3, v6, v5 - (uint64_t)v6);
+    v6 = ((char *)(v3)) + 8;
+    memmove(v3, v6, ((uint64_t)(((char *)(v5)) - (uint64_t)v6)));
     this->f0xc_32 = this->f0xc_32 - 1;
     return 1;
 }

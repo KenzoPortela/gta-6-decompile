@@ -17,7 +17,7 @@ struct class_146716c30 *class_146716c30::ctor(struct s_14118f5b0_0 *a2)
     struct s_145f36320_32 *v4;
 
     ((struct class_1463cd890 *)((struct class_1463cd890 *)this))->ctor(a2);
-    this->vt = (void *)&g_146716c30;
+    this->vt = ((struct class_146716c30_vtbl *)((void *)&g_146716c30));
     v1 = (struct s_141029af0_1 *)a2->f0x40_64;
     if (v1 != NULL) {
         v2 = (struct class_14669ee68 *)sub_144f97130(136);

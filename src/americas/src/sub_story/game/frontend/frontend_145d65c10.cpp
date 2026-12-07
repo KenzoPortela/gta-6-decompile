@@ -11,7 +11,7 @@ uint64_t class_1464772a0::vf6()
     struct s_145d65c10_32 *v1;
     uint16_t v2;
 
-    v1 = (struct s_145d65c10_32 *)sub_144db7a60(this->f0x10_64);
+    v1 = (struct s_145d65c10_32 *)sub_144db7a60(((struct s_140214df0_32 *)(this->f0x10_64)));
     if (v1 != NULL && this->f0x18_8 != 0) {
         v1 = (struct s_145d65c10_32 *)sub_144fdf400(v1->f0x9c_32);
         if (v1 != NULL) {

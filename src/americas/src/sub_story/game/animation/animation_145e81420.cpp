@@ -16,7 +16,7 @@ uint64_t sub_145e81420(void)
     v1 = (struct class_146698410 *)sub_1407f2880(272);
     if (v1 != NULL) {
         ((struct class_146695010 *)((struct class_146695010 *)v1))->ctor();
-        v1->vt = (void *)&g_146698410;
+        v1->vt = ((struct class_146698410_vtbl *)((void *)&g_146698410));
         v1->f0x88_64 = 0;
         v1->f0x90_32 = 0;
         v1->f0x98_64 = 0;

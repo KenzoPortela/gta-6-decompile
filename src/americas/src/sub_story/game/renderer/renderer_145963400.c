@@ -77,7 +77,7 @@ uint64_t sub_1459634c0(uint16_t a1)
     }
     sub_145963500(a1);
     sub_141c82b20(a1);
-    return sub_145963510();
+    return ((uint64_t (*)(FD_ANYARGS))sub_145963510)();
 }
 
 void sub_145963500(uint16_t a1)

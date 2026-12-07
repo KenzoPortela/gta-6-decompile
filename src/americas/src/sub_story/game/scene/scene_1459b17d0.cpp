@@ -64,7 +64,7 @@ void sub_1459b17d0(struct s_1459b17d0_0 *a1, struct s_1459b17d0_1 *a2, struct s_
         if (v5 == 0) {
             return;
         }
-        v6 = (struct s_1459b17d0_32 *)sub_140d35050(local_188);
+        v6 = (struct s_1459b17d0_32 *)sub_140d35050(((struct s_1404372d0_0 *)(local_188)));
         if (v6 == NULL) {
             return;
         }
@@ -99,7 +99,7 @@ void sub_1459b17d0(struct s_1459b17d0_0 *a1, struct s_1459b17d0_1 *a2, struct s_
         }
         v15 = (struct class_1466b7fc0 *)sub_14130ca10();
         if (v15 != NULL) {
-            ((struct class_1466b7fc0 *)(v15))->ctor(local_188, a3);
+            ((struct class_1466b7fc0 *)(v15))->ctor(((struct s_140fdecc0_1 *)(local_188)), a3);
         }
         local_190 = (uint64_t)v15;
         sub_141ca4bd0(v6, &local_190);
@@ -111,7 +111,7 @@ void sub_1459b17d0(struct s_1459b17d0_0 *a1, struct s_1459b17d0_1 *a2, struct s_
             if ((uint8_t)v19 != v18) {
                 v16->f0x10_32 = (v17 & 0xfffbffff) | ((uint32_t)v18 << 18);
                 if ((v16->f0x30_64 | v16->f0x20_64) != 0) {
-                    ((fn_t)v16->f0x38_64)((void *)v16 + 32, 18, v19);
+                    ((fn_t)v16->f0x38_64)(((char *)((void *)v16)) + 32, 18, v19);
                 }
             }
         }
@@ -131,7 +131,7 @@ void sub_1459b17d0(struct s_1459b17d0_0 *a1, struct s_1459b17d0_1 *a2, struct s_
             if (v24 == 0) {
                 return;
             }
-            v25 = (struct s_1459b17d0_35 *)sub_14526e340(local_1b8);
+            v25 = (struct s_1459b17d0_35 *)sub_14526e340(((struct s_1404372d0_0 *)(local_1b8)));
             if (v25 == NULL) {
                 return;
             }
@@ -167,7 +167,7 @@ void sub_1459b17d0(struct s_1459b17d0_0 *a1, struct s_1459b17d0_1 *a2, struct s_
             v30 = (uint64_t)local_1a8;
         }
         *(uint128_t *)v30 = v29;
-        sub_141a5f680(v30, v28, 209, 0.0, local_1e8, __noarg, local_1d8, local_1d0, local_1c8);
+        sub_141a5f680(((struct s_141322e40_0 *)(v30)), ((struct s_1400016d0_33 *)(v28)), 209, 0.0, local_1e8, __noarg, local_1d8, local_1d0, local_1c8);
     }
     return;
 }

@@ -16,7 +16,7 @@ struct class_1463e2a80 *class_1463e2a80::ctor()
     uint128_t v1, v2, v3, v4;
 
     __unknown("unlifted vcvtps2ph",   0.0,   &v1);
-    this->vt = (void *)&g_1463e2a80;
+    this->vt = ((struct class_1463e2a80_vtbl *)((void *)&g_1463e2a80));
     this->f0x8_32 = 0;
     this->f0xc_8 = 0;
     __unknown("unlifted vcvtps2ph",   0.1f,   &v2);
@@ -37,7 +37,7 @@ struct class_1463e2a80 *class_1463e2a80::ctor()
     this->f0x2e_16 = v3;
     this->f0x30_16 = v1;
     this->f0x34_32 = 0;
-    *(uint128_u *)((void *)this + 56) = pshufb(v_shuffle16x8(v1, v3, 0, 8, 1, 9, 2, 10, 3, 11), u128(0x100010001000100, 0x302010003020100));
+    *(uint128_u *)(((char *)((void *)this)) + 56) = pshufb(v_shuffle16x8(v1, v3, 0, 8, 1, 9, 2, 10, 3, 11), u128(0x100010001000100, 0x302010003020100));
     this->f0x48_16 = v1;
     this->f0x4a_16 = v1;
     return this;

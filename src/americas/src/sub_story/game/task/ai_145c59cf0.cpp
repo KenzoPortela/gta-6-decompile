@@ -90,8 +90,8 @@ int32_t sub_145c59cf0(void)
 {
     uint64_t v1, v2, v3, v4, v5, v6, v7;
 
-    sub_1451acce0(&g_14ab5cdc0);
-    sub_1451acce0(&g_14856e494);
+    sub_1451acce0(((struct s_14012ea30_0 *)(&g_14ab5cdc0)));
+    sub_1451acce0(((struct s_14012ea30_0 *)(&g_14856e494)));
     v1 = *(uint64_u *)&g_14abce390;
     *(uint64_u *)&g_147f02908 = 0;
     *(uint64_u *)&g_147f02918 = 0;

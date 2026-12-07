@@ -21,7 +21,7 @@ void sub_145f04860(struct s_145f04860_0 *a1, void *a2)
         *(uint32_u *)(v3 + 28) = 0xffffffff;
         *(uint8_t *)(v3 + 32) = 0;
         *(uint64_u *)(v3 + 36) = 0xbf80000000000000;
-        sub_140a16ed0(v3 + 44, (uint8_t)v2);
+        ((struct s_140a16ed0_0 * (*)(FD_ANYARGS))sub_140a16ed0)(v3 + 44, (uint8_t)v2);
         *(uint128_u *)(v3 + 64) = 0;
     }
     return;

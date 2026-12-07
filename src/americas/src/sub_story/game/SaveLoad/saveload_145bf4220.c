@@ -19,7 +19,7 @@ void sub_145bf4220(void *a1)
         v2 = v1;
     } else {
         v3 = (uint32_t)v1 >> 1;
-        sub_145bf42a0((uint16_t)((v1 > 1 ? v3 : 1) + v1), (uint8_t)v3);
+        ((void (*)(FD_ANYARGS))sub_145bf42a0)((uint16_t)((v1 > 1 ? v3 : 1) + v1), (uint8_t)v3);
         v2 = *(uint16_u *)&g_1499a7a02;
     }
     v4 = *(ptr_u *)&g_1499a7a08;

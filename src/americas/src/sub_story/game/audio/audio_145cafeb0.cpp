@@ -14,10 +14,10 @@ uint64_t class_1461fb860::vf11()
 
     v1 = (struct s_145cafeb0_32 *)this->f0x20_64;
     if (v1 != NULL) {
-        v1 = (struct s_145cafeb0_32 *)sub_1453bc3d0(v1->f0x340_64);
+        v1 = (struct s_145cafeb0_32 *)sub_1453bc3d0(((struct class_1462e6510 *)(v1->f0x340_64)));
         if (v1 != NULL) {
-            v2 = *(ptr_u *)((void *)v1 + 8);
-            v1 = (struct s_145cafeb0_32 *)sub_1400f9df0(*(uint64_u *)v1, v2->f0x0_64, v2->f0x30_32, 0x2deefadd, 0x1ced18c3, this->f0x2c_32);
+            v2 = ((struct s_140006000_32 *)(*(ptr_u *)(((char *)((void *)v1)) + 8)));
+            v1 = (struct s_145cafeb0_32 *)sub_1400f9df0(((void *)(*(uint64_u *)v1)), ((void *)(v2->f0x0_64)), v2->f0x30_32, 0x2deefadd, 0x1ced18c3, this->f0x2c_32);
         }
     }
     return (uint64_t)v1;

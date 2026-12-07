@@ -43,14 +43,14 @@ int8_t class_146607190::vf4(struct s_14004dc20_0 *a2)
     v5 = (int64_t)v4 * 88;
     v6 = 0;
     do {
-        v7 = (void *)v3 + v6;
-        if (*(uint8_t *)(v7 + 80) != 1) goto continue_b8;
+        v7 = ((char *)((void *)v3)) + v6;
+        if (*(uint8_t *)(((char *)(v7)) + 80) != 1) goto continue_b8;
         v8 = this->f0x3c_32;
         if (v8 == 0) {
-            v9 = *(uint32_u *)(v7 + 28);
+            v9 = *(uint32_u *)(((char *)(v7)) + 28);
         } else {
-            v10 = *(uint32_u *)(v7 + 28);
-            if ((uint32_t)sub_1452f70d0(*(uint32_u *)(v7 + 24), v10, 0, 0) != v8) goto continue_b8;
+            v10 = *(uint32_u *)(((char *)(v7)) + 28);
+            if ((uint32_t)sub_1452f70d0(*(uint32_u *)(((char *)(v7)) + 24), v10, 0, 0) != v8) goto continue_b8;
             v9 = v10;
         }
         v11 = (struct s_145e4e980_35 *)sub_1452f7180(v9);

@@ -14,11 +14,11 @@ uint64_t class_1466899e0::vf52(struct s_140004850_16 *a2)
     if (v1->f0x130_32 == 1) {
         v1 = (struct s_145f2c0c0_32 *)sub_145a532b0(this, a2);
     }
-    *(uint64_u *)((void *)this + 304) = 0x7fc000007fc00000;
-    *(uint64_u *)((void *)this + 312) = 0x7fc000007fc00000;
-    *(uint64_u *)((void *)this + 320) = 0x7fc000007fc00000;
-    *(uint64_u *)((void *)this + 328) = 0x7fc000007fc00000;
-    *(uint64_u *)((void *)this + 336) = 0x7fc000007fc00000;
-    *(uint64_u *)((void *)this + 344) = 0x7fc000007fc00000;
+    *(uint64_u *)(((char *)((void *)this)) + 304) = 0x7fc000007fc00000;
+    *(uint64_u *)(((char *)((void *)this)) + 312) = 0x7fc000007fc00000;
+    *(uint64_u *)(((char *)((void *)this)) + 320) = 0x7fc000007fc00000;
+    *(uint64_u *)(((char *)((void *)this)) + 328) = 0x7fc000007fc00000;
+    *(uint64_u *)(((char *)((void *)this)) + 336) = 0x7fc000007fc00000;
+    *(uint64_u *)(((char *)((void *)this)) + 344) = 0x7fc000007fc00000;
     return (uint64_t)v1;
 }

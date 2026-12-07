@@ -20,7 +20,7 @@ struct class_1463d84e0 *class_1463d84e0::ctor()
     uint64_t v1, v2;
 
     ((struct class_1463d5c40 *)((struct class_1463d5c40 *)this))->ctor();
-    this->vt = (void *)&g_1463d84e0;
+    this->vt = ((struct class_1463d84e0_vtbl *)((void *)&g_1463d84e0));
     this->f0x1b8_8 = 0;
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();

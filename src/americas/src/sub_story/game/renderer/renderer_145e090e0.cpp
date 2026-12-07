@@ -41,7 +41,7 @@ void class_1465c8830::vf4()
     uint8_t local_88[24];
     uint8_t local_60[24];
 
-    v1 = (struct s_145e090e0_32 *)sub_144db7a60(this->f0x10_64);
+    v1 = (struct s_145e090e0_32 *)sub_144db7a60(((struct s_140214df0_32 *)(this->f0x10_64)));
     if (v1 == NULL) {
         return;
     }
@@ -90,20 +90,20 @@ void class_1465c8830::vf4()
     *(uint64_u *)local_d8 = 3;
     *(uint32_u *)&local_a0[16] = 0;
     *(uint32_u *)&local_c8[16] = 0;
-    if ((uint8_t)sub_14115bb90(local_b0, v9->f0x1c_32) != 0) {
-        if ((uint8_t)sub_14115bb90(local_d8, v10->f0x1c_32) != 0) {
-            sub_1416c6d80(local_60, v3, 0, local_b0);
-            v11 = (struct s_1420cad50_1 *)sub_14021d280(local_60);
+    if ((uint8_t)sub_14115bb90(((struct s_14115bab0_0 *)(local_b0)), v9->f0x1c_32) != 0) {
+        if ((uint8_t)sub_14115bb90(((struct s_14115bab0_0 *)(local_d8)), v10->f0x1c_32) != 0) {
+            sub_1416c6d80(((struct s_1416c6d80_0 *)(local_60)), v3, 0, ((uint64_t)(local_b0)));
+            v11 = (struct s_1420cad50_1 *)sub_14021d280(((struct s_14021d280_0 *)(local_60)));
             if (v11 != NULL) {
-                sub_14065f580(this->f0x30_64, &g_1465d21b0, v11, 0);
+                sub_14065f580(((struct s_1401ef860_0 *)(this->f0x30_64)), ((void *)(&g_1465d21b0)), v11, 0);
             }
-            sub_1416c6d80(local_88, v3, 0, local_d8);
-            v12 = (struct s_1420cad50_1 *)sub_14021d280(local_88);
+            sub_1416c6d80(((struct s_1416c6d80_0 *)(local_88)), v3, 0, ((uint64_t)(local_d8)));
+            v12 = (struct s_1420cad50_1 *)sub_14021d280(((struct s_14021d280_0 *)(local_88)));
             if (v12 != NULL) {
-                sub_14065f580(this->f0x30_64, &g_1465d21b4, v12, 0);
+                sub_14065f580(((struct s_1401ef860_0 *)(this->f0x30_64)), ((void *)(&g_1465d21b4)), v12, 0);
             }
-            v13 = (struct s_145e090e0_36 *)sub_14523f890(this->f0x10_64);
-            sub_141317e70(this->f0x30_64, v13->f0x50_64);
+            v13 = (struct s_145e090e0_36 *)sub_14523f890(((void *)(this->f0x10_64)));
+            sub_141317e70(((struct s_1401ef860_0 *)(this->f0x30_64)), ((struct class_14633aab0 *)(v13->f0x50_64)));
             v14 = *(ptr_u *)&local_88[16];
             if (v14 != NULL) {
                 VCALL(v14, 0)(v14, 1);

@@ -76,7 +76,7 @@ void sub_145beebf0(struct s_145beebf0_0 *a1, uint64_t a2, uint32_t a3)
     a1->f0x14_32 = v6;
     v7 = (v6 + 63) >> 6;
     a1->f0x18_32 = v7;
-    v8 = sub_144d9c140(16, v5 + ((uint64_t)v7 << 3), (uint8_t)v1);
+    v8 = ((uint64_t (*)(FD_ANYARGS))sub_144d9c140)(16, v5 + ((uint64_t)v7 << 3), (uint8_t)v1);
     a1->f0x0_64 = v8;
     v9 = (void *)(a1->f0x10_32 + v8);
     v10 = (uint64_t)a1->f0x18_32 << 3;

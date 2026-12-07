@@ -33,7 +33,7 @@ int32_t class_1464f0150::vf4(struct s_14004dc20_0 *a2)
     }
     v4 = (struct s_145d8b9f0_34 *)sub_144f1f810(v3->f0x1b0_32);
     if (v4 != NULL) {
-        local_28 = *(uint128_t *)((void *)v1 + 112);
+        local_28 = *(uint128_t *)(((char *)((void *)v1)) + 112);
         sub_144dc3790(&local_28, local_38);
         v5 = (void *)v4->f0x18_64;
         if (v5 != NULL) {

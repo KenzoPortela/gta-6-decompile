@@ -16,9 +16,9 @@ uint64_t sub_145e814d0(void)
     v1 = (struct class_146698670 *)sub_1407f2880(432);
     if (v1 != NULL) {
         ((struct class_146695010 *)((struct class_146695010 *)v1))->ctor();
-        v1->vt = (void *)&g_146698670;
-        *(v256_u *)((void *)v1 + 248) = v256(0, 0, 0, 0);
-        *(v256_u *)((void *)v1 + 280) = v256(0, 0, 0, 0);
+        v1->vt = ((struct class_146698670_vtbl *)((void *)&g_146698670));
+        *(v256_u *)(((char *)((void *)v1)) + 248) = v256(0, 0, 0, 0);
+        *(v256_u *)(((char *)((void *)v1)) + 280) = v256(0, 0, 0, 0);
         if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
             sub_1455db994();
         }

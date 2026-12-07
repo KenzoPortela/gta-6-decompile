@@ -39,7 +39,7 @@ void sub_145bfaa80(struct s_145bfaa80_0 *a1, uint64_t a2, uint8_t a3, struct s_1
     }
     *(uint8_t *)&local_6e[28] = *(uint8_t *)&local_6e[28] | 0x80;
     if (a3 != 0) {
-        sub_1451e3ee0(0x9d8e5c19,   &v2);
+        ((uint64_t (*)(FD_ANYARGS))sub_1451e3ee0)(0x9d8e5c19,   &v2);
         *(uint32_u *)&local_6e[18] = v2;
         *(uint8_t *)&local_6e[29] = *(uint8_t *)&local_6e[29] | 4;
     }

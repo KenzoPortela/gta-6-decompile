@@ -53,7 +53,7 @@ void sub_145bc38c0(struct s_145bc38c0_0 *a1, uint32_t a2)
             v10 = *(ptr_u *)(v3 + v9);
             if (v10 != NULL) {
                 sub_140d95680(v10 + 16);
-                sub_144d9c130(v10, 48);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v10, 48);
             }
             v9 = v9 + 8;
         } while (v4 != v9);

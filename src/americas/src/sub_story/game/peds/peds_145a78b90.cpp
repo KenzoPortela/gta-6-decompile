@@ -16,14 +16,14 @@ struct class_1466415e0 *class_1466415e0::ctor()
 {
     this->f0x20_64 = 0;
     this->f0x28_32 = 0;
-    *(uint128_u *)((void *)this + 8) = 0;
+    *(uint128_u *)(((char *)((void *)this)) + 8) = 0;
     this->f0x18_32 = 0;
-    this->vt = (void *)&g_1466415e0;
+    this->vt = ((struct class_1466415e0_vtbl *)((void *)&g_1466415e0));
     this->f0x30_64 = 0;
     this->f0x38_32 = 0;
     this->f0x40_64 = 0;
     this->f0x48_32 = 0;
-    *(uint128_u *)((void *)this + 80) = 0;
+    *(uint128_u *)(((char *)((void *)this)) + 80) = 0;
     this->f0x60_8 = 0;
     return this;
 }

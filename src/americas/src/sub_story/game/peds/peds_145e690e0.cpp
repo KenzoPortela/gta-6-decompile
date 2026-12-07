@@ -13,6 +13,6 @@ void sub_145e690e0(uint64_t a1, struct class_146648bf8 *a2)
         return;
     }
     ((struct class_1466414d0 *)((struct class_1466414d0 *)a2))->ctor();
-    a2->vt = (void *)&g_146648bf8;
+    a2->vt = ((struct class_146648bf8_vtbl *)((void *)&g_146648bf8));
     ((struct class_1466409b0 *)((struct class_1466409b0 *)((uint64_t)a2 + 16)))->ctor(); return;
 }

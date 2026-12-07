@@ -34,7 +34,7 @@ int32_t class_1463c9130::vf32(uint32_t a2, struct s_1400189b0_35 *a3)
         return v1;
     }
     if (v2 == 125) {
-        return sub_1430af4f0(this, 1, __noarg, __noarg);
+        return sub_1430af4f0(((struct s_141667fe0_0 *)(this)), 1, __noarg, __noarg);
     }
     return 0;
 }

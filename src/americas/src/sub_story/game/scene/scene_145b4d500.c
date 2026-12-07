@@ -57,7 +57,7 @@ void sub_145b4d500(struct s_145b4d500_0 *a1, uint64_t a2)
             if (v10 != NULL) {
                 v10->f0x1608_64 = 123;
                 sub_1404b6840(v10);
-                sub_144d9c130(v10, 48);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v10, 48);
             }
             v9 = v9 + 32;
             a2 = (uint32_t)a2;

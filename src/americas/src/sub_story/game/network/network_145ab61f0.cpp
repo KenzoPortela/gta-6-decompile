@@ -18,7 +18,7 @@ struct class_14659d310 *class_14659d310::vf0(uint32_t a2)
 
     this->ctor_2();
     if (a2 != 0) {
-        v1 = *(ptr_u *)&g_14999b040;
+        v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_14999b040));
         sub_14551cc70(v1, this);
         if (v1->f0x18_64 != 0) {
             sub_140189080(v1, this);
@@ -34,14 +34,14 @@ void class_14659d310::ctor_2()
     struct s_145ab6240_32 *v3;
     uint64_t v4;
 
-    this->vt = (void *)&g_14659d310;
+    this->vt = ((struct class_14659d310_vtbl *)((void *)&g_14659d310));
     if ((int32_t)this->f0x14_32 >= 1) {
         v1 = 0;
         do {
-            v2 = *(ptr_u *)(this->f0x18_64 + (v1 << 3));
+            v2 = ((struct s_140152900_33 *)(*(ptr_u *)(this->f0x18_64 + (v1 << 3))));
             if (v2 == NULL) goto continue_b4;
             sub_145ab62e0(v2);
-            v3 = *(ptr_u *)&g_14999b038;
+            v3 = ((struct class_146628a10 *)(*(ptr_u *)&g_14999b038));
             sub_1455060a0(v3, v2);
             if (v3->f0x18_64 != 0) {
                 sub_140189080(v3, v2);

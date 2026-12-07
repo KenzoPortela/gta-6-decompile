@@ -11,7 +11,7 @@ void *sub_145efd9d0(struct s_145efd9d0_0 *a1)
 
     v1 = (struct s_145efd9d0_32 *)a1->f0x5c0_64;
     if ((void *)&a1->f0x5c0_64 == v1) {
-        sub_1402675a0(&g_146dd5b58, 1, __noarg, 401, 0xfa7f0d6e, 3, 8);
+        ((uint64_t (*)(FD_ANYARGS))sub_1402675a0)(&g_146dd5b58, 1, __noarg, 401, 0xfa7f0d6e, 3, 8);
         v2 = NULL;
     } else {
         v3 = (struct s_145efd9d0_32 *)v1->f0x0_64;

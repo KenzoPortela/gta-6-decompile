@@ -15,7 +15,7 @@ void sub_145a89040(struct s_145a89040_0 *a1, uint32_t a2)
         v2 = v1;
     } else {
         v3 = v1 >> 1;
-        sub_14571fe80((void *)a1 + 40, (v1 > 1 ? v3 : 1) + v1, (uint8_t)v3);
+        ((void (*)(FD_ANYARGS))sub_14571fe80)((void *)a1 + 40, (v1 > 1 ? v3 : 1) + v1, (uint8_t)v3);
         v2 = a1->f0x2c_32;
     }
     v4 = (void *)a1->f0x30_64;

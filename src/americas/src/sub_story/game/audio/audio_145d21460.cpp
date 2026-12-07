@@ -6,5 +6,5 @@
 
 uint64_t class_14639df50::vf12()
 {
-    return sub_1409e4820((void *)this + 8, (void *)this + 56);
+    return ((uint64_t)(sub_1409e4820(((struct s_1400947e0_0 *)(((char *)((void *)this)) + 8)), ((struct s_1400947e0_0 *)(((char *)((void *)this)) + 56)))));
 }

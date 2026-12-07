@@ -53,7 +53,7 @@ void sub_145d52850(uint32_t a1, uint32_t a2)
         if ((v8 & 2) == 0) {
             v9 = v8 | 2;
             v7->f0x2c2_8 = v9;
-            sub_143331e10(v9); return;
+            ((void (*)(FD_ANYARGS))sub_143331e10)(v9); return;
         }
     }
     return;

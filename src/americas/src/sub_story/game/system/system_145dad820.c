@@ -18,7 +18,7 @@ uint64_t sub_145dad820(struct s_145dad820_0 *a1)
     v1 = *(uint32_u *)&g_1492df6a4;
     if (v1 == *(uint32_u *)&g_1492df6a0) {
         v2 = v1 >> 1;
-        sub_145b63410((v1 > 1 ? v2 : 1) + v1, (uint8_t)v2);
+        ((void (*)(FD_ANYARGS))sub_145b63410)((v1 > 1 ? v2 : 1) + v1, (uint8_t)v2);
         v3 = *(uint32_u *)&g_1492df6a4;
     } else {
         v3 = v1;

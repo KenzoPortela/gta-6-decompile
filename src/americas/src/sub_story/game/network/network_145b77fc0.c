@@ -99,6 +99,6 @@ int8_t sub_145b77fe0(struct s_145b77fe0_0 *a1, uint8_t a2)
             return (uint8_t)0 & 1;
         }
     }
-    sub_1453f8460(v7,   &v13);
+    ((uint64_t (*)(FD_ANYARGS))sub_1453f8460)(v7,   &v13);
     return (uint8_t)((v13 & 0xffffffffffffff00) | v7->f0x10_8) & 1;
 }

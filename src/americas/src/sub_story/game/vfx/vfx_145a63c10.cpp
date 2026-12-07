@@ -29,9 +29,9 @@ struct class_1465ba530 *class_1465ba530::ctor(struct class_1466474e0 *a2)
     uint64_t v2;
 
     ((struct class_1465bf1b0 *)((struct class_1465bf1b0 *)this))->ctor(a2);
-    this->vt = (void *)&g_1465ba530;
+    this->vt = ((struct class_1465ba530_vtbl *)((void *)&g_1465ba530));
     ((struct class_1466413e0 *)((struct class_1466413e0 *)((uint64_t)this + 96)))->ctor();
-    sub_1410c4470((void *)this + 152, 1.0f, 1.0f);
+    sub_1410c4470(((struct s_140ae5f50_33 *)(((char *)((void *)this)) + 152)), 1.0f, 1.0f);
     this->f0xb0_64 = 0x3f80000000000000;
     this->f0xa8_32 = a2->f0x68_32;
     this->f0xac_f32 = f32_max_x86(0.0f, a2->f0x70_f32);

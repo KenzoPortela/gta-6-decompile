@@ -8,5 +8,5 @@ void class_14655a830__vf10(uint64_t a1, uint64_t a2)
     if (a2 == 0) {
         return;
     }
-    sub_144d9c130(a2, 28); return;
+    ((void (*)(FD_ANYARGS))sub_144d9c130)(a2, 28); return;
 }

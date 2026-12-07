@@ -34,7 +34,7 @@ int32_t sub_145b61c20(uint32_t a1)
         *(uint128_u *)&local_228[24] = 0;
         *(uint64_u *)&local_228[40] = 0;
         if (v4 != NULL) {
-            v6 = sub_14553bf20(v4->f0x18_32, 0);
+            v6 = ((uint64_t (*)(FD_ANYARGS))sub_14553bf20)(v4->f0x18_32, 0);
         } else {
             v6 = 0;
         }

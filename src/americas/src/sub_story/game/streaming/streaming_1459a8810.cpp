@@ -19,12 +19,12 @@ void sub_1459a8810(uint64_t a1, struct class_14634a4d8 *a2)
 struct class_14634a4d8 *class_14634a4d8::ctor()
 {
     ((struct class_146348810 *)((struct class_146348810 *)this))->ctor();
-    this->vt = (void *)&g_14634a4d8;
+    this->vt = ((struct class_14634a4d8_vtbl *)((void *)&g_14634a4d8));
     this->f0x10_64 = 0;
-    sub_1459a8880((void *)this + 24);
+    sub_1459a8880(((struct s_1400df830_33 *)(((char *)((void *)this)) + 24)));
     this->f0x5c_8 = 0;
-    sub_1459a88b0((void *)this + 96);
-    sub_1457d8d30((void *)this + 168);
+    sub_1459a88b0(((struct s_1459a88b0_0 *)(((char *)((void *)this)) + 96)));
+    sub_1457d8d30(((char *)((void *)this)) + 168);
     this->f0xb0_64 = 0;
     return this;
 }

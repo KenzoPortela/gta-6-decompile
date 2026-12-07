@@ -15,11 +15,11 @@ struct class_1465c0480 *class_1465c0480::deleting_dtor(uint32_t a2)
 {
     struct s_145978fc0_32 *v1;
 
-    this->vt = (void *)&g_1465c0480;
+    this->vt = ((struct class_1465c0480_vtbl *)((void *)&g_1465c0480));
     ((struct class_1466412a0 *)((struct class_1466412a0 *)((uint64_t)this + 96)))->dtor();
     ((struct class_1465be1f0 *)((struct class_1465be1f0 *)this))->deleting_dtor();
     if (a2 != 0) {
-        v1 = *(ptr_u *)&g_149e38458;
+        v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_149e38458));
         sub_1455060a0(v1, this);
         if (v1->f0x18_64 != 0) {
             sub_140189080(v1, this);

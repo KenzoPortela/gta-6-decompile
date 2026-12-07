@@ -599,7 +599,7 @@ void sub_145c475c0(void)
     *(uint8_t *)(v162 + 8) = 1;
     if ((v159 & 1) == 0) {
         if (v161 != 0) {
-            sub_141e40cf0(v160, v160 + ((uint32_t)v161 << 4), v161, 29);
+            ((void (*)(FD_ANYARGS))sub_141e40cf0)(v160, v160 + ((uint32_t)v161 << 4), v161, 29);
         }
         *(uint8_t *)&g_149096ff8 = 1;
     }

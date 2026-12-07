@@ -645,7 +645,7 @@ uint64_t sub_145c9c3f0(void)
     *(ptr_u *)&g_1474f9930 = (void *)&g_1474f9918;
     *(ptr_u *)&g_1474f9940 = (void *)&g_1474f9928;
     *(ptr_u *)&g_14abce390 = (void *)&g_1474f9938;
-    sub_144fc2180(0, "COLOR_MISSING",   &v5);
+    ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, "COLOR_MISSING",   &v5);
     v6 = *(uint64_u *)&g_14abce390;
     *(uint32_u *)&g_1474f9948 = v5;
     *(uint64_u *)&g_1474f99a8 = 0;

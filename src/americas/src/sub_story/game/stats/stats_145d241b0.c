@@ -66,9 +66,9 @@ void sub_145d241b0(struct class_1463b0070 *a1)
         *(v256_u *)&local_138[226] = v256(0, 0, 0, 0);
         sub_144ed0120(local_138, 0, v1);
         if ((v6->f0x30_8 & 1) != 0) {
-            v7 = sub_1404e2c40(a1->f0x2c0_32, 0);
+            v7 = ((void * (*)(FD_ANYARGS))sub_1404e2c40)(a1->f0x2c0_32, 0);
         } else {
-            v7 = sub_1416a4a50(a1, 0);
+            v7 = ((uint64_t (*)(FD_ANYARGS))sub_1416a4a50)(a1, 0);
         }
         sub_144ed0120(local_138, 1, v7);
         if ((uint8_t)sub_14519fae0(v6->f0x28_64, local_138) == 0) goto continue_b7;

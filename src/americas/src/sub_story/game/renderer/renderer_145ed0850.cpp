@@ -15,7 +15,7 @@ void class_14639aa60::sub_145ed0850()
     }
     v2 = 0;
     for (;;) {
-        v3 = (void *)sub_14080bb30(this->f0x4c_32, this->f0x50_64, v2);
+        v3 = (void *)sub_14080bb30(this->f0x4c_32, ((void *)(this->f0x50_64)), v2);
         if (v3 != NULL) {
             v4 = *(ptr_u *)v3;
             VTCALL(v4, 8)(v3, v4, v2);

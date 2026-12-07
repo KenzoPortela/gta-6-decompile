@@ -1678,7 +1678,7 @@ int32_t sub_145c7cbf0(void)
     *(ptr_u *)&g_1499a4f00 = (void *)sub_145aa9010;
     *(ptr_u *)&g_1499a4f08 = (void *)&g_1499a4ef0;
     *(ptr_u *)&g_14abce390 = (void *)&g_1499a4f00;
-    sub_144fc2180(0, "VFX_TRANSMISSION_OLD",   &v23);
+    ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, "VFX_TRANSMISSION_OLD",   &v23);
     *(uint64_u *)&g_1499a4f20 = 0;
     *(uint16_u *)&g_1499a4f28 = 0;
     *(uint16_u *)&g_1499a4f2a = 0;

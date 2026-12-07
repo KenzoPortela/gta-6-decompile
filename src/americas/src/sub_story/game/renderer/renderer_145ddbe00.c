@@ -12,8 +12,8 @@ void sub_145ddbe00(uint64_t a1)
     uint8_t local_20[16];
 
     sub_1456eb0f0(local_20, a1, sub_143f3faa0);
-    sub_1413f3460(&g_1499680c8, local_20, 160);
+    ((void (*)(FD_ANYARGS))sub_1413f3460)(&g_1499680c8, local_20, 160);
     sub_1456eb0f0(local_20, a1, sub_143f3fad0);
-    sub_1413f3460(&g_149968158, local_20, 208);
+    ((void (*)(FD_ANYARGS))sub_1413f3460)(&g_149968158, local_20, 208);
     return;
 }

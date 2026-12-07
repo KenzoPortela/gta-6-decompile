@@ -9,7 +9,7 @@ struct class_146393390 *sub_145d167a0(void)
 {
     struct class_146393390 *v1;
 
-    v1 = (struct class_146393390 *)sub_144d9c160(24, 8);
+    v1 = (struct class_146393390 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(24, 8);
     if (v1 != NULL) {
         v1->vt = (void *)&g_146393390;
         v1->f0x8_64 = 0;

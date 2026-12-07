@@ -21,10 +21,10 @@ struct class_1465bb210 *class_146647da0::vf1()
 struct class_1465bb210 *class_1465bb210::ctor(struct class_146647da0 *a2)
 {
     ((struct class_1465bfdf0 *)((struct class_1465bfdf0 *)this))->ctor(a2);
-    this->vt = (void *)&g_1465bb210;
+    this->vt = ((struct class_1465bb210_vtbl *)((void *)&g_1465bb210));
     ((struct class_146641410 *)((struct class_146641410 *)((uint64_t)this + 96)))->ctor();
-    *(uint128_u *)((void *)this + 128) = 0;
-    sub_1410c4470((void *)this + 144, 0.0f, 0.0f);
+    *(uint128_u *)(((char *)((void *)this)) + 128) = 0;
+    sub_1410c4470(((struct s_140ae5f50_33 *)(((char *)((void *)this)) + 144)), 0.0f, 0.0f);
     this->f0xa8_64 = 0;
     return this;
 }

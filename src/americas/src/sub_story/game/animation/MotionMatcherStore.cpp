@@ -27,21 +27,21 @@ void sub_145b40bf0(void)
 void sub_145b40c30(void)
 {
     *(uint128_u *)&g_1493f6760 = 0;
-    sub_1457429e0(&g_1493f6770);
-    sub_1457429e0(&g_1493f6780);
-    sub_1457429e0(&g_1493f6790);
-    sub_1457429e0(&g_1493f67a0);
-    sub_1457429e0(&g_1493f67b0); return;
+    sub_1457429e0(((struct s_140187f80_1 *)(&g_1493f6770)));
+    sub_1457429e0(((struct s_140187f80_1 *)(&g_1493f6780)));
+    sub_1457429e0(((struct s_140187f80_1 *)(&g_1493f6790)));
+    sub_1457429e0(((struct s_140187f80_1 *)(&g_1493f67a0)));
+    sub_1457429e0(((struct s_140187f80_1 *)(&g_1493f67b0))); return;
 }
 
 void sub_145b40c80(void)
 {
     *(uint128_u *)&g_1493f67c0 = 0;
-    sub_1457429e0(&g_1493f67d0);
-    sub_1457429e0(&g_1493f67e0);
-    sub_1457429e0(&g_1493f67f0);
-    sub_1457429e0(&g_1493f6800);
-    sub_1457429e0(&g_1493f6810); return;
+    sub_1457429e0(((struct s_140187f80_1 *)(&g_1493f67d0)));
+    sub_1457429e0(((struct s_140187f80_1 *)(&g_1493f67e0)));
+    sub_1457429e0(((struct s_140187f80_1 *)(&g_1493f67f0)));
+    sub_1457429e0(((struct s_140187f80_1 *)(&g_1493f6800)));
+    sub_1457429e0(((struct s_140187f80_1 *)(&g_1493f6810))); return;
 }
 
 void sub_145b40cd0(void)
@@ -66,7 +66,7 @@ void sub_145b40cd0(void)
     do {
         v3 = v1 + 2048;
         *(uint16_u *)v2 = v3;
-        v2 = v2 + 4;
+        v2 = ((char *)(v2)) + 4;
         v1 = v1 + 1;
     } while (v1 != 0);
     *(uint16_u *)v2 = 0xffff;
@@ -84,7 +84,7 @@ uint64_t sub_145b40d90(void)
             sub_1455db934(&g_14758fc10);
         }
     }
-    return sub_14583ec30(&g_1493f3668, &g_14688bb80);
+    return ((uint64_t)(((uint64_t (*)(FD_ANYARGS))sub_14583ec30)(((struct class_146306520 *)(&g_1493f3668)), ((uint64_t)(&g_14688bb80)))));
 }
 
 void sub_145b40df0(void)
@@ -93,7 +93,7 @@ void sub_145b40df0(void)
     struct s_1401bd1f0_0 *v2;
     int64_t v3;
 
-    ((struct class_14658fe50 *)((struct class_14658fe50 *)&g_1493f3668))->ctor("MotionMatcherStore", 102, 1, 0, 36);
+    ((struct class_14658fe50 *)((struct class_14658fe50 *)&g_1493f3668))->ctor(((void *)("MotionMatcherStore")), 102, 1, 0, 36);
     *(ptr_u *)&g_1493f3668 = (void *)&g_1461d14b0;
     *(uint64_u *)&g_1493f36c0 = 0;
     sub_141a625a0();
@@ -107,7 +107,7 @@ void sub_145b40df0(void)
         v2 = (struct s_1401bd1f0_0 *)&g_1493f36d8;
     }
     sub_1401bd1f0(v2, v1, v3);
-    sub_1417c8b30(&g_1493f36e8);
+    sub_1417c8b30(((struct s_1417c8b30_0 *)(&g_1493f36e8)));
     *(uint8_t *)&g_1493f3710 = 0;
     return;
 }

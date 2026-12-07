@@ -29,7 +29,7 @@ int32_t sub_145b62900(uint64_t a1, uint8_t a2, uint32_t a3)
     uint32_t local_1c;
 
     if ((a2 & 1) != 0) {
-        v1 = *(ptr_u *)&g_14ab56e38;
+        v1 = ((struct s_1400016d0_33 *)(*(ptr_u *)&g_14ab56e38));
         if (v1 != NULL) {
             v2 = (struct s_145b62900_33 *)sub_144f68b80(v1->f0x9c_32);
             if (v2 != NULL) {

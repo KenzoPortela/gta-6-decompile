@@ -19,7 +19,7 @@ void class_146712660::vf16()
     if (*(uint32_u *)(this->f0x8_64 + 72) != 0) {
         return;
     }
-    v1 = (struct s_145e96690_33 *)sub_14503fa30((void *)this + 80);
+    v1 = (struct s_145e96690_33 *)sub_14503fa30(((struct s_1403805c0_0 *)(((char *)((void *)this)) + 80)));
     if (v1 == NULL) {
         return;
     }
@@ -28,7 +28,7 @@ void class_146712660::vf16()
         v3 = v2->f0x38_32;
         if ((uint8_t)sub_14096afb0(v3, v2->f0x544_32, 1) == 0) {
             if (((v3 & 0x200) | (v2->f0x10_32 & 0x200000)) == 0) {
-                sub_14167c8c0((void *)v2 + 1232, 0);
+                sub_14167c8c0(((struct s_1403c4850_0 *)(((char *)((void *)v2)) + 1232)), 0);
                 v2->f0x5f8_32 = 0xffffffff;
             }
         }

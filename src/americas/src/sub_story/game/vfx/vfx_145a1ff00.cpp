@@ -10,7 +10,7 @@ void class_146378490::vf4()
 {
     sub_141ccd830(this->f0x8_64 & 0xfffffffffffffff0);
     sub_145a1ff40(this->f0x8_64);
-    sub_145834f20((void *)this + 0x5610);
+    sub_145834f20(((struct s_145834e20_0 *)(((char *)((void *)this)) + 0x5610)));
     this->f0x8_8 = this->f0x8_8 | 1;
     return;
 }

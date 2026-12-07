@@ -12,7 +12,7 @@ int32_t class_14651ca30::vf3(void *a2)
     uint64_t v5, v7;
     uint32_t v6;
 
-    v1 = *(ptr_u *)&g_14ab760a0;
+    v1 = ((struct s_145ef5000_32 *)(*(ptr_u *)&g_14ab760a0));
     v2 = *(ptr_u *)(*(uint64_u *)a2 + 6816);
     v3 = *(uint16_u *)(*(uint64_u *)(v1->f0x40_64 + ((uint64_t)v1->f0x72c_32 << 3)) + 206);
     v4 = *(uint16_u *)(*(uint64_u *)(this->f0x40_64 + ((uint64_t)this->f0x9c4_32 << 3)) + 206);

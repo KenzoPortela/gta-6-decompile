@@ -66,7 +66,7 @@ int8_t sub_145b2f840(struct s_145b2f840_0 *a1, struct s_145b2f840_1 *a2)
                 } while (v12 != v13);
             }
             sub_142aeca70(v8);
-            sub_144d9c130(v8, 16,   &v4);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v8, 16,   &v4);
             v3 = a1->f0x4_32;
             v5 = (void *)a1->f0x8_64;
         }

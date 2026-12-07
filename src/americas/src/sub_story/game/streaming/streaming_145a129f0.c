@@ -18,7 +18,7 @@ void sub_145a129f0(struct class_1463b0070 *a1)
     uint128_t v1;
     float v2;
 
-    sub_141b7ea50(a1,   &v1);
+    ((void (*)(FD_ANYARGS))sub_141b7ea50)(a1,   &v1);
     v2 = f32_max_x86(0.0f, as_f32((uint32_t)v1));
     sub_145a12a40(a1, sub_1412eab00(a1, 1, 1), v2, 1.0f); return;
 }

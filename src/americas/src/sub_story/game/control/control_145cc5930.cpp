@@ -19,7 +19,7 @@ int8_t class_14628a4a0::vf163(struct s_1400189b0_35 *a2)
     v1 = (rbx & 0xffffffffffffff00) | this->f0x112_8;
     if ((uint8_t)sub_1409f2bb0(v1) != 0) {
         if ((uint8_t)sub_144fc30b0(v1) == 0 && this->f0x10_32 == a2->f0x10_32) {
-            sub_1404b1f10(this, &local_28);
+            sub_1404b1f10(((struct class_146209ce0 *)(this)), &local_28);
             VCALL(a2, 72)(a2, &local_38);
             v2 = v_fsub32x4(local_28, local_38);
             v3 = v_shuffle32x4(v_fmul32x4(v2, v2), 0, 0, 1, 2, 7);

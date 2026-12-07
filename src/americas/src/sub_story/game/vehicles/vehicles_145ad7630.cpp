@@ -16,7 +16,7 @@ void sub_145ad7630(void)
     if (v1 == NULL) {
         sub_145f3c7d0();
     } else {
-        v1->vt = (void *)&g_146186910;
+        v1->vt = ((struct class_146186910_vtbl *)((void *)&g_146186910));
         ((struct class_146186910 *)(v1))->sub_145ad7670();
     }
     sub_145ad7680();
@@ -33,11 +33,11 @@ void sub_145ad7680(void)
 {
     struct class_146186910 *v1;
 
-    v1 = *(ptr_u *)&g_1475285a8;
+    v1 = ((struct class_146186910 *)(*(ptr_u *)&g_1475285a8));
     v1->vt->vf1(v1); return;
 }
 
 void sub_145ad7690(void)
 {
-    sub_1455448d0(&g_1477be8d8, *(uint32_u *)(*(uint64_u *)&g_14a9ec948 + 12)); return;
+    sub_1455448d0(((struct s_14264e810_0 *)(&g_1477be8d8)), *(uint32_u *)(*(uint64_u *)&g_14a9ec948 + 12)); return;
 }

@@ -15,7 +15,7 @@ struct class_1461aa630 *class_1461aa630::deleting_dtor(uint32_t a2)
 
     ((struct class_1461a9ca0 *)((struct class_1461a9ca0 *)this))->dtor();
     if (a2 != 0) {
-        v1 = *(ptr_u *)&g_1474f9070;
+        v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_1474f9070));
         sub_1455060a0(v1, this);
         if (v1->f0x18_64 != 0) {
             sub_140189080(v1, this);

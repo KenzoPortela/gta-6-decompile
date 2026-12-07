@@ -21,7 +21,7 @@ void sub_145b93da0(struct s_145b93da0_0 *a1, void *a2)
     v2 = *(uint32_u *)a2;
     v3 = (v1 & 0xf) * 80 + ((uint64_t)(v1 >> 4) * 1296 + a1->f0x0_64);
     *(uint32_u *)(v3 + 16) = v2;
-    sub_145b93df0(v3 + 32, (uint8_t)v2); return;
+    ((struct s_145b93df0_0 * (*)(FD_ANYARGS))sub_145b93df0)(v3 + 32, (uint8_t)v2); return;
 }
 
 struct s_145b93df0_0 *sub_145b93df0(struct s_145b93df0_0 *a1)

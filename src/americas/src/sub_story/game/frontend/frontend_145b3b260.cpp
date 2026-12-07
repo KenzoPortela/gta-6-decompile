@@ -35,7 +35,7 @@ void class_1465a0ad0::vf3(uint64_t a2, struct class_14659e760 *a3)
         }
         switch ((uint64_t)v1) {
         case 0:
-            sub_14407c590(this->f0x28_64, a3, a2); return;
+            sub_14407c590(((struct s_14044f900_0 *)(this->f0x28_64)), a3, ((void *)(a2))); return;
         case 1:
             v2 = *(int8_t *)a2;
             v3 = (struct s_145b3b550_1 *)this->f0x28_64;
@@ -82,20 +82,20 @@ void class_1465a0ad0::vf3(uint64_t a2, struct class_14659e760 *a3)
         case 30:
             __unknown("unlifted vcvtph2ps",   *(uint16_u *)a2,   &v8);
             *(uint32_u *)local_20 = v8;
-            v9 = (struct s_145b3b550_0 *)sub_14407c5e0(this->f0x28_64, a3, local_20);
+            v9 = (struct s_145b3b550_0 *)sub_14407c5e0(((struct s_14044f900_0 *)(this->f0x28_64)), a3, local_20);
             v10 = (void *)"value";
             goto L_b24;
         case 33:
-            v9 = (struct s_145b3b550_0 *)sub_14407c640(this->f0x28_64, a3, a2);
-            v11 = sub_14044fdf0(v9, "value") + 17;
+            v9 = (struct s_145b3b550_0 *)sub_14407c640(((struct s_14044f900_0 *)(this->f0x28_64)), a3, ((void *)(a2)));
+            v11 = sub_14044fdf0(v9, ((void *)("value"))) + 17;
             *(uint8_t *)v11 = *(uint8_t *)v11 | 4;
             v10 = (void *)"value";
             goto L_b24;
         default:
             __unreachable();
         }
-        v9 = (struct s_145b3b550_0 *)sub_14407c5e0(v6, a3, a2);
-        v12 = (struct s_145b3b260_35 *)sub_14044fdf0(v9, "value");
+        v9 = (struct s_145b3b550_0 *)sub_14407c5e0(v6, a3, ((void *)(a2)));
+        v12 = (struct s_145b3b260_35 *)sub_14044fdf0(v9, ((void *)("value")));
         if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
             sub_1455db994();
         }
@@ -113,7 +113,7 @@ void class_1465a0ad0::vf3(uint64_t a2, struct class_14659e760 *a3)
     *(uint64_u *)local_20 = *(uint32_u *)a2;
     v15 = (struct s_145b3b550_0 *)sub_145b3b4c0(v14, a3, local_20);
     v16 = sub_144ed9290(*(uint8_t *)(a3->f0x8_64 + 29));
-    v17 = sub_14044fdf0(v15, "value") + 17;
+    v17 = sub_14044fdf0(v15, ((void *)("value"))) + 17;
     v18 = *(uint8_t *)v17;
     if ((uint32_t)v16 == 1) {
         v19 = v18 | 0x10;
@@ -125,7 +125,7 @@ void class_1465a0ad0::vf3(uint64_t a2, struct class_14659e760 *a3)
 L_b12:
     *(uint64_u *)local_20 = v4;
     v20 = (struct s_145b3b550_0 *)sub_145b3b4c0(v5, a3, local_20);
-    v21 = sub_14044fdf0(v20, "value") + 17;
+    v21 = sub_14044fdf0(v20, ((void *)("value"))) + 17;
     *(uint8_t *)v21 = *(uint8_t *)v21 | 8;
     return;
 L_b10:
@@ -149,6 +149,6 @@ struct s_145b3b550_0 *sub_145b3b4c0(struct s_145b3b550_1 *a1, struct s_145b3b5a0
 
 void *sub_145b3b520(void *a1, uint64_t a2)
 {
-    sub_14080e1b0(a1, "value", a2, 0);
+    sub_14080e1b0(a1, ((void *)("value")), a2, 0);
     return a1;
 }

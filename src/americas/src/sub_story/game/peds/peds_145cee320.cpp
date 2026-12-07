@@ -19,5 +19,5 @@ uint64_t class_146330fe0::vf31()
             v2->f0x10_8 = v2->f0x10_8 & 0xfb;
         }
     }
-    return sub_140c30d20(this);
+    return sub_140c30d20(((struct class_14632f570 *)(this)));
 }

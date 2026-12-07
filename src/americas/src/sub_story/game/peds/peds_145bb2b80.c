@@ -46,5 +46,5 @@ void sub_145bb2c10(uint8_t a1, uint32_t a2)
     *(uint32_u *)&g_1476d0570 = v2 + 1;
     *(uint32_u *)(g_1476d0548 + ((int64_t)(int32_t)v2 << 2)) = (a2 << 16) | v3;
     *(uint32_u *)&g_1476d0544 = v3;
-    sub_144d9dab0(&g_1476cf910, a1); return;
+    ((void * (*)(FD_ANYARGS))sub_144d9dab0)(&g_1476cf910, a1); return;
 }

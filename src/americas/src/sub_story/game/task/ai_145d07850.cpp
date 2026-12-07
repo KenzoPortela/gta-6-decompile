@@ -17,7 +17,7 @@ uint64_t class_146369250::vf19(struct s_14004dc20_0 *a2)
         v1 = (struct s_145d07850_32 *)sub_140d01e10(v1->f0x9c_32);
         if (v1 != NULL) {
             v2 = this->f0xc_f32;
-            *(uint32_u *)((void *)v1 + 0xcccc) = ~(uint128_t)(uint32_t)-(int32_t)(v2 < 0.0f) & insert128(0x3f800000, as_u32(f32_min_x86(1.0f, v2)), 0, 32);
+            *(uint32_u *)(((char *)((void *)v1)) + 0xcccc) = ~(uint128_t)(uint32_t)-(int32_t)(v2 < 0.0f) & insert128(0x3f800000, as_u32(f32_min_x86(1.0f, v2)), 0, 32);
         }
     }
     return (uint64_t)v1;

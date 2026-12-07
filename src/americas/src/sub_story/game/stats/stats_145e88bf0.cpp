@@ -19,10 +19,10 @@ uint64_t class_1466c1120::vf138()
         if (v1 != NULL) {
             *(uint128_u *)&local_90[80] = 0;
             *(uint64_u *)&local_90[96] = 0;
-            sub_14006be10(v1, &g_1466cea30, 5, 0, 0, 0, local_90);
+            sub_14006be10(((struct s_14006bfa0_0 *)(v1)), ((void *)(&g_1466cea30)), 5, 0, 0, 0, ((uint64_t)(local_90)));
             *(uint64_u *)&local_f8[96] = 0;
             *(uint128_u *)&local_f8[80] = 0;
-            v1 = (struct s_145e88bf0_32 *)sub_14006be10(v1, &g_146700b84, 5, 0, 0, 0, local_f8);
+            v1 = (struct s_145e88bf0_32 *)sub_14006be10(((struct s_14006bfa0_0 *)(v1)), ((void *)(&g_146700b84)), 5, 0, 0, 0, ((uint64_t)(local_f8)));
         }
     }
     return (uint64_t)v1;

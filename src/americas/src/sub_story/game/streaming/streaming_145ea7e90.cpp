@@ -5,7 +5,7 @@
 
 struct class_146196d80 *class_146196d80::ctor()
 {
-    this->vt = (void *)&g_146196d80;
+    this->vt = ((struct class_146196d80_vtbl *)((void *)&g_146196d80));
     this->f0x8_32 = 0x41700000;
     this->f0x10_64 = 0;
     this->f0x18_32 = 0;

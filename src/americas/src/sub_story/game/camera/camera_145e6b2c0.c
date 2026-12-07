@@ -32,7 +32,7 @@ float sub_145e6b2c0(struct s_145e6b2c0_0 *a1, struct s_145e6b2c0_1 *a2, void *a3
     if (v2 == NULL) {
         v3 = 0;
     } else if (((uint32_t)28 >> (v2->f0x30_32 & 0x1f)) & 1) {
-        v4 = (struct s_144e40a00_0 *)sub_1450bb780(v2->f0x9c_32, 28);
+        v4 = (struct s_144e40a00_0 *)((uint64_t (*)(FD_ANYARGS))sub_1450bb780)(v2->f0x9c_32, 28);
         if (v4 == NULL) {
             v3 = 0;
         } else {

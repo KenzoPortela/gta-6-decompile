@@ -14,8 +14,8 @@ int8_t class_14655df20::vf20()
     v1 = (struct s_1456c4170_1 *)this->f0x25c0_64;
     if (v1 != NULL) {
         ((struct class_14654bd40 *)((struct class_14654bd40 *)local_640))->ctor();
-        v2 = (void *)this + 296;
-        sub_1456c4170(this->f0x11f_8, v1, v2, local_640);
+        v2 = ((char *)((void *)this)) + 296;
+        sub_1456c4170(this->f0x11f_8, v1, ((struct s_1404e0f50_0 *)(v2)), ((struct s_1456c43a0_0 *)(local_640)));
     }
     return 1;
 }

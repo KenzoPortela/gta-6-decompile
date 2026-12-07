@@ -27,5 +27,5 @@ int32_t class_1461864b0::vf1()
     }
     sub_140875aa0();
     v1 = *(uint32_u *)&g_148013340;
-    return sub_1451d15d0(sub_14073b020(this), 52.5f, v1, 0.5f, 0x44480000, 0);
+    return sub_1451d15d0(((struct s_140031a00_35 *)(sub_14073b020(this))), 52.5f, v1, 0.5f, 0x44480000, 0);
 }

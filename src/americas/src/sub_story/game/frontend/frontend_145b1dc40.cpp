@@ -12,7 +12,7 @@ uint64_t class_14670b970::vf40(struct class_1463cd830 *a2)
 
     v1 = this->sub_141d54db0(a2);
     if ((a2->f0x495_8 & 2) != 0 && (int8_t)a2->f0x496_8 >= 0) {
-        return sub_144c24ed0(this->f0x48_64, this->f0xa4_32);
+        return sub_144c24ed0(((struct class_1463cda20 *)(this->f0x48_64)), this->f0xa4_32);
     }
     return v1;
 }

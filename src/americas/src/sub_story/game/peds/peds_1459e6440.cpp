@@ -8,9 +8,9 @@ struct class_146646b20 *class_146646b20::ctor()
 {
     this->f0x20_64 = 0;
     this->f0x28_32 = 0;
-    *(uint128_u *)((void *)this + 8) = 0;
+    *(uint128_u *)(((char *)((void *)this)) + 8) = 0;
     this->f0x18_32 = 0;
-    this->vt = (void *)&g_146646b20;
+    this->vt = ((struct class_146646b20_vtbl *)((void *)&g_146646b20));
     this->f0x30_32 = 1000;
     this->f0x34_64 = 0x40a000003f800000;
     this->f0x3c_32 = 0;

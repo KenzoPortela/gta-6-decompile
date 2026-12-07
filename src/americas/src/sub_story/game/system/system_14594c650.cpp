@@ -39,11 +39,11 @@ struct class_146248880 *class_146248880::vf1()
         v11 = *(uint32_u *)(v9->f0x28_64 + ((uint64_t)v10 << 2));
         if ((~v11 & v9->f0x30_32) == 0 && (v11 & 0x7fe0000) == (v8 & 0xfffe0000)) {
             v12 = v10 * v9->f0x8_32 + v9->f0x0_64;
-            ((struct class_146248880 *)(v1))->ctor(((struct s_14003aff0_32 *)(((char *)((void *)this)) + 160)), ((void *)(v12)), v3);
+            ((struct class_146248880 *)(v1))->ctor(((struct s_14003aff0_32 *)(((char *)((void *)this)) + 160)), ((void *)(v12)), ((void *)(v3)));
             return v1;
         }
     }
     v12 = 0;
-    ((struct class_146248880 *)(v1))->ctor(((struct s_14003aff0_32 *)(((char *)((void *)this)) + 160)), ((void *)(v12)), v3);
+    ((struct class_146248880 *)(v1))->ctor(((struct s_14003aff0_32 *)(((char *)((void *)this)) + 160)), ((void *)(v12)), ((void *)(v3)));
     return v1;
 }

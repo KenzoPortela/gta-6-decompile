@@ -37,7 +37,7 @@ uint64_t class_1461cda00::vf8()
     v6 = (uint64_t)v3 << 3;
     v7 = 0;
     do {
-        v8 = *(uint64_u *)(v5 + v7);
+        v8 = *(uint64_u *)(((char *)(v5)) + v7);
         if (v8 != 0) {
             v1 = (struct s_145a06a60_32 *)((fn_t)*(uint64_u *)&local_79[65])(v2, v8);
         }

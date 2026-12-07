@@ -43,7 +43,7 @@ void sub_145a60d60(struct class_1463339b0 *a1, uint64_t a2)
                 v9 = *(ptr_u *)v8;
                 if (v9 != NULL) {
                     sub_14589bac0(v9);
-                    sub_144d9c130(v9, 96);
+                    ((void (*)(FD_ANYARGS))sub_144d9c130)(v9, 96);
                     *(uint64_u *)v8 = 0;
                     v7 = a1->f0x368_32;
                     a2 = (uint32_t)a2;

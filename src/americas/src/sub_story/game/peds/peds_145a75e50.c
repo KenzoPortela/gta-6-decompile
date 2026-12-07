@@ -36,7 +36,7 @@ void sub_145a75e60(void)
         v2 = (*(uint8_t *)&g_1498cc17c & 0xf7) | ((uint8_t)v1 << 3);
         *(uint8_t *)&g_1498cc17c = v2;
         *(uint64_u *)&g_1498cc100 = 0;
-        sub_145a75f00(v2);
+        ((void (*)(FD_ANYARGS))sub_145a75f00)(v2);
         v3 = *(ptr_u *)&g_14aad3ce0;
         *(ptr_u *)&g_1498cc0f8 = (void *)&g_1498cc0f0;
         v4 = (struct class_146194cc0 *)v3->f0x8_64;

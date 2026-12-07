@@ -16,13 +16,13 @@ int32_t class_1464f0ab0::vf4(struct s_14004dc20_0 *a2)
     if (sub_144e6ea20(a2, this->f0x10_32) == 0) {
         return 0;
     }
-    if (*(uint8_t *)(sub_144e6ea20(a2, this->f0x10_32) + 48) != 3) {
+    if (*(uint8_t *)(((char *)(sub_144e6ea20(a2, this->f0x10_32))) + 48) != 3) {
         return 0;
     }
     if (sub_144e6ea20(a2, this->f0x14_32) == 0) {
         return 0;
     }
-    if (*(uint8_t *)(sub_144e6ea20(a2, this->f0x14_32) + 48) == 3) {
+    if (*(uint8_t *)(((char *)(sub_144e6ea20(a2, this->f0x14_32))) + 48) == 3) {
         v1 = (struct s_145c34ba0_0 *)sub_144e6ea00(a2, this->f0x10_32);
         v2 = (struct s_145c34ba0_1 *)sub_144e6ea00(a2, this->f0x14_32);
         if (v1 != NULL && v2 != NULL) {

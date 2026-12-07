@@ -7,5 +7,5 @@
 
 void class_1463a2150::vf1(struct s_140163360_0 *a2)
 {
-    sub_1405e6e20(a2, (void *)this + 8, this->f0xc_32); return;
+    sub_1405e6e20(a2, ((char *)((void *)this)) + 8, this->f0xc_32); return;
 }

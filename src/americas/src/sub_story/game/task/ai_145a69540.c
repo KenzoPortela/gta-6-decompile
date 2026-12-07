@@ -23,7 +23,7 @@ void sub_145a69540(void)
     sub_141cfc8a0(&g_1476b48d8, 0xaf1ec90a);
     *(uint16_u *)&g_1476b48b8 = (uint16_t)sub_1408e8930(0x11c755b3, 0);
     *(uint16_u *)&g_1476b48bc = (uint16_t)sub_1408e8930(0x47ec835d, 0);
-    sub_141d26950(93);
+    ((void (*)(FD_ANYARGS))sub_141d26950)(93);
     sub_141cfc8a0(&g_1476b48f0, 0xba9eb536);
     *(uint16_u *)&g_1476b48ba = (uint16_t)sub_1408e8930(0x1c190cd1, 0);
     *(uint16_u *)&g_1476b48be = (uint16_t)sub_1408e8930(0x9e8579c5, 0);

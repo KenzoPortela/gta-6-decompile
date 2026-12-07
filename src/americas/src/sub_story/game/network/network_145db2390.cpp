@@ -8,10 +8,10 @@
 struct class_14654bfa0 *class_14654bfa0::ctor(uint64_t a2)
 {
     ((struct class_14654bdc0 *)((struct class_14654bdc0 *)this))->ctor((a2 & 0xffffffffffffff00) | 11, 0, 0);
-    this->vt = (void *)&g_14654bfa0;
+    this->vt = ((struct class_14654bfa0_vtbl *)((void *)&g_14654bfa0));
     this->f0x2138_64 = (uint64_t)"pH";
     this->f0x2778_8 = 0;
-    *(uint128_u *)((void *)this + 0x27f8) = 0;
+    *(uint128_u *)(((char *)((void *)this)) + 0x27f8) = 0;
     this->f0x2034_32 = 1000;
     return this;
 }

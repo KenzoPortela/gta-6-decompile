@@ -55,7 +55,7 @@ void sub_1459f1420(void)
             v10 = *(ptr_u *)(v2 + v9 + 8);
             if (v10 != NULL) {
                 sub_1421c1400(v10);
-                sub_144d9c130(v10, 88);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v10, 88);
             }
             if (v4 != v3) {
                 v11 = v4 + 1;

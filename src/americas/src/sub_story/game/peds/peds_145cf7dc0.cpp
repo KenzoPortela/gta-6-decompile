@@ -18,7 +18,7 @@ int32_t class_146342a00::vf140()
     if (v1 != 1) {
         return v3;
     }
-    v4 = (struct s_145cf7dc0_32 *)sub_1450aae30(this);
+    v4 = (struct s_145cf7dc0_32 *)sub_1450aae30(((struct s_1402a1a50_0 *)(this)));
     if (v4 != NULL) {
         if (*(uint32_u *)(v4->f0x28_64 + 4) != 1) {
             return v3;

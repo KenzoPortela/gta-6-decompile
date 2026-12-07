@@ -6,5 +6,5 @@
 
 int8_t class_1463938a0::vf5()
 {
-    return sub_1458f69f0(this->f0x8_64);
+    return sub_1458f69f0(((struct s_1400f1680_0 *)(this->f0x8_64)));
 }

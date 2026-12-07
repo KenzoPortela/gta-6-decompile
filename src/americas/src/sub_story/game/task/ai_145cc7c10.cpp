@@ -14,5 +14,5 @@ int32_t class_146213c70::vf40(struct s_140001440_32 *a2, struct s_1403e32e0_2 *a
     if (v1 == 160 || v1 == 211) {
         return 0;
     }
-    return sub_1403e3370(this, a2, a3);
+    return sub_1403e3370(((struct class_146209ce0 *)(this)), a2, a3);
 }

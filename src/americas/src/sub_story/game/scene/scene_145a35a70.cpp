@@ -14,12 +14,12 @@ void sub_145a35a70(uint64_t a1, struct class_146384cd8 *a2)
 
 struct class_146384cd8 *class_146384cd8::ctor()
 {
-    this->vt = (void *)&g_146384cd8;
+    this->vt = ((struct class_146384cd8_vtbl *)((void *)&g_146384cd8));
     this->f0x38_64 = 0;
     this->f0x40_32 = 0;
     this->f0x48_64 = 0;
     this->f0x50_32 = 0;
-    *(v256_u *)((void *)this + 16) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)this)) + 16) = v256(0, 0, 0, 0);
     this->f0x30_8 = 0;
     return this;
 }

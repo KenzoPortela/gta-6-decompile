@@ -24,7 +24,7 @@ void sub_145c56e20(void)
     v1 = ~*(uint32_u *)&g_147c332e4 & 0x1187f;
     *(uint32_u *)&g_147c332e0 = ~*(uint32_u *)&g_147c332e0 & 0xe780;
     *(uint32_u *)&g_147c332e4 = v1;
-    sub_145c56e50((uint8_t)v1); return;
+    ((void (*)(FD_ANYARGS))sub_145c56e50)((uint8_t)v1); return;
 }
 
 void sub_145c56e50(void)

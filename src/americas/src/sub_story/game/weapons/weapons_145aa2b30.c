@@ -20,13 +20,13 @@ void *sub_145aa2b30(struct s_145aa2b30_0 *a1)
     a1->f0x110_8 = v1;
     v3 = (struct s_145aa2b30_32 *)a1->f0x60_64;
     if (v3 != NULL && (v3->f0x125_8 & 0x20) != 0) {
-        sub_145aa2b90(v3,   &v4);
+        ((void (*)(FD_ANYARGS))sub_145aa2b90)(v3,   &v4);
         v2 = (v4 & 0xffffffffffffff00) | a1->f0x110_8;
     }
     if (((uint8_t)v2 & 8) == 0) {
         v5 = (struct s_1458f9ac0_0 *)a1->f0xc0_64;
         if (v5 != NULL) {
-            return sub_1458f9ac0(v5, a1, 0);
+            return ((uint64_t (*)(FD_ANYARGS))sub_1458f9ac0)(v5, a1, 0);
         }
     }
     return (void *)v2;

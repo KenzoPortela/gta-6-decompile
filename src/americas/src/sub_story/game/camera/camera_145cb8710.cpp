@@ -20,7 +20,7 @@ struct class_146204a70 *class_146204a70__vf13(void)
         v1->f0x1c_8 = v1->f0x1c_8 & 0xe0;
         v1->f0x20_8 = v1->f0x20_8 & 0xf0;
         v1->f0x10_32 = 0x6e8129ea;
-        v1->vt = (void *)&g_146204a70;
+        v1->vt = ((struct class_146204a70_vtbl *)((void *)&g_146204a70));
     }
     return v1;
 }

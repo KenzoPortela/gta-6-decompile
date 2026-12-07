@@ -95,12 +95,12 @@ __regs_t sub_145a9c550(uint64_t a1, void *a2, uint64_t a3, void *a4, uint64_t a5
             if ((~(uint8_t)v2 & v12) != 0) {
                 v9 = (struct s_145a9c550_34 *)((v10 & 0xffffffffffffff00) | v12);
             } else {
-                v9 = (struct s_145a9c550_34 *)sub_144f52490(v7,   &xmm0);
+                v9 = (struct s_145a9c550_34 *)((void * (*)(FD_ANYARGS))sub_144f52490)(v7,   &xmm0);
                 v13 = (struct s_140cc94e0_1 *)v9->f0x0_64;
                 if (v13 != NULL) {
                     v14 = v9->f0xc_8;
                     if (v14 != 255) {
-                        sub_1415f2100(v13, v14, 5, local_48, local_58, 0,   &xmm0,   &v9);
+                        ((void (*)(FD_ANYARGS))sub_1415f2100)(v13, v14, 5, local_48, local_58, 0,   &xmm0,   &v9);
                     }
                 }
             }
@@ -110,7 +110,7 @@ __regs_t sub_145a9c550(uint64_t a1, void *a2, uint64_t a3, void *a4, uint64_t a5
     if (((((uint8_t)v7 & 0xc) == 0) & (uint8_t)v2 & v15) != 1) {
         return __regs(  ((uint64_t)v9 & 0xffffffffffffff00) | v15,   xmm0);
     }
-    v16 = (struct s_145a9c550_35 *)sub_144f52490(v7 | 1,   &xmm0);
+    v16 = (struct s_145a9c550_35 *)((void * (*)(FD_ANYARGS))sub_144f52490)(v7 | 1,   &xmm0);
     v17 = (struct s_140cc94e0_1 *)v16->f0x0_64;
     if (v17 == NULL) {
         return __regs(  (uint64_t)v16,   xmm0);
@@ -119,7 +119,7 @@ __regs_t sub_145a9c550(uint64_t a1, void *a2, uint64_t a3, void *a4, uint64_t a5
     if (v18 == 255) {
         return __regs(  (uint64_t)v16,   xmm0);
     }
-    sub_1415f2100(v17, v18, 5, local_48, local_58, 0,   &xmm0,   &v16);
+    ((void (*)(FD_ANYARGS))sub_1415f2100)(v17, v18, 5, local_48, local_58, 0,   &xmm0,   &v16);
     return __regs(  (uint64_t)v16,   xmm0);
 L_b2:
     v19 = *(uint8_t *)(sub_1452159a0() + 19);
@@ -139,7 +139,7 @@ L_b2:
     *(uint32_u *)&local_48[24] = 0;
     *(uint32_u *)&local_48[27] = 0;
     *(uint8_t *)&local_48[31] = v19;
-    v16 = (struct s_145a9c550_35 *)sub_140b5a490(local_48,   &xmm0);
+    v16 = (struct s_145a9c550_35 *)((uint64_t (*)(FD_ANYARGS))sub_140b5a490)(local_48,   &xmm0);
     *(ptr_u *)v6 = v16;
     return __regs(  (uint64_t)v16,   xmm0);
 }

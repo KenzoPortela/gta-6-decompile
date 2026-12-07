@@ -15,7 +15,7 @@ int32_t class_1466712d0::vf29(uint64_t a2, uint64_t a3, uint64_t a4)
     if (v1 != NULL && (v1->f0x10_8 & 0x20) != 0 && v1->f0x898_64 != 0) {
         v2 = this->f0x110_32;
         if (v2 != 0) {
-            sub_1402d9100((void *)this + 256, v2, 7, (a4 & 0xffffffffffffff00) | 1, 0xffff);
+            sub_1402d9100(((struct s_140003c80_0 *)(((char *)((void *)this)) + 256)), v2, 7, (a4 & 0xffffffffffffff00) | 1, 0xffff);
         }
     }
     return 0;

@@ -14,14 +14,14 @@ void sub_145e0e060(void)
 
     v1 = (struct class_1465e96e0 *)sub_144f97130(48);
     if (v1 == NULL) {
-        v2 = *(ptr_u *)&g_149aafbe0;
+        v2 = ((struct class_1465e96e0 *)(*(ptr_u *)&g_149aafbe0));
         if (v2 == NULL) {
             return;
         }
     } else {
         ((struct class_1465e6e10 *)((struct class_1465e6e10 *)v1))->ctor(0xffffffff);
-        v2 = *(ptr_u *)&g_149aafbe0;
-        v1->vt = (void *)&g_1465e96e0;
+        v2 = ((struct class_1465e96e0 *)(*(ptr_u *)&g_149aafbe0));
+        v1->vt = ((struct class_1465e96e0_vtbl *)((void *)&g_1465e96e0));
         v1->f0x28_32 = 0;
         if ((void *)v2 == v1) {
             return;

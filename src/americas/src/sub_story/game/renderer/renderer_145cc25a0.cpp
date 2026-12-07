@@ -33,10 +33,10 @@ int32_t class_146289450::vf86(struct s_1400016d0_33 *a2)
             }
         }
     }
-    if (sub_145245780(this) == 0) {
+    if (sub_145245780(((struct class_14626b050 *)(this))) == 0) {
         return 24;
     }
-    if (this->vf62() == (uint64_t)a2) {
+    if (((uint64_t)(this->vf62())) == (uint64_t)a2) {
         return 66;
     }
     v4 = (uint32_t)((struct class_1467149b0 *)((struct class_1467149b0 *)this))->vf86(a2);

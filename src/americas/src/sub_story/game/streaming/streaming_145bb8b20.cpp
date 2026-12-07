@@ -114,7 +114,7 @@ int32_t sub_145bb8b70(uint32_t a1, uint32_t a2, struct s_145bb8b70_2 *a3, void *
             ((struct class_146197590 *)((struct class_146197590 *)v5))->ctor(a2, &local_b8, v1);
             v6 = (uint64_t)&g_146624c00;
         }
-        v5->vt = (void *)v6;
+        v5->vt = ((struct class_146624f30_vtbl *)((void *)v6));
         goto L_b3;
     L_145bb8e32:
         v7 = (void *)a3->f0x18_64;
@@ -124,10 +124,10 @@ int32_t sub_145bb8b70(uint32_t a1, uint32_t a2, struct s_145bb8b70_2 *a3, void *
             v5->f0x8_64 = 0;
             v5->f0x10_64 = 0x100000000;
             v5->f0x18_8 = v1;
-            v5->vt = (void *)&g_146624f30;
+            v5->vt = ((struct class_146624f30_vtbl *)((void *)&g_146624f30));
             v5->f0x20_64 = (uint64_t)v8;
             if (v8 != NULL) {
-                sub_1450caf90(v8, (void *)v5 + 32);
+                sub_1450caf90(v8, ((char *)((void *)v5)) + 32);
             }
             v5->f0x28_64 = (uint64_t)v8;
         }
@@ -147,7 +147,7 @@ L_b3:
     } else {
         ((struct class_146309b20 *)((struct class_146309b20 *)local_78))->ctor_4(v10->f0x140_32);
         v11 = (uint32_t)sub_140d3b910(sub_140a54d90(), local_78);
-        sub_141aaef80(local_78);
+        sub_141aaef80(((struct class_146309b20 *)(local_78)));
     }
     v12 = (struct class_146624f30 *)local_f8;
     if (v12 != NULL) {
@@ -159,7 +159,7 @@ L_b3:
 struct class_146309b20 *class_146309b20::ctor_4(uint32_t a2)
 {
     ((struct class_146309480 *)((struct class_146309480 *)this))->ctor(16, 0);
-    this->vt = (void *)&g_146309b20;
+    this->vt = ((struct class_146309b20_vtbl *)((void *)&g_146309b20));
     this->f0x38_64 = 0;
     this->f0x10_32 = a2;
     if (a2 != 0) {
@@ -176,7 +176,7 @@ struct class_1461976a0 *class_1461976a0::ctor(uint32_t a2, void *a3, uint8_t a4,
     v1 = a5;
     local_28 = *(uint128_t *)a3;
     ((struct class_146197590 *)((struct class_146197590 *)this))->ctor(a2, &local_28, v1);
-    this->vt = (void *)&g_1461976a0;
+    this->vt = ((struct class_1461976a0_vtbl *)((void *)&g_1461976a0));
     this->f0x28_8 = a4;
     this->sub_145bb8f40();
     return this;
@@ -197,9 +197,9 @@ void class_1461976a0::sub_145bb8f40()
             VCALL(v2, 9)(v2, &local_38, &local_48);
             v3 = local_38;
             v4 = v_fsub32x4(local_48, v3);
-            *(uint128_t *)((void *)this + 48) = v_fmuladd32x4(v4, u128(0x3f0000003f000000, 0x3f0000003f000000), v3);
+            *(uint128_t *)(((char *)((void *)this)) + 48) = v_fmuladd32x4(v4, u128(0x3f0000003f000000, 0x3f0000003f000000), v3);
             this->f0x38_32 = (uint32_t)(v3 >> 64);
-            *(uint128_t *)((void *)this + 64) = v4;
+            *(uint128_t *)(((char *)((void *)this)) + 64) = v4;
         }
     }
     return;

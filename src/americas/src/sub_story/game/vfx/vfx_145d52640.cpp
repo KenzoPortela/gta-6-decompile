@@ -15,13 +15,13 @@ struct class_1463ec2c0 *class_1463ec2c0::ctor()
     uint8_t local_28[12];
 
     this->f0x8_8 = 0;
-    this->vt = (void *)&g_1463ec2c0;
+    this->vt = ((struct class_1463ec2c0_vtbl *)((void *)&g_1463ec2c0));
     this->f0x10_32 = 0;
     this->f0x14_16 = 0;
-    v1 = *(ptr_u *)&g_14ab56e38;
+    v1 = ((struct s_140001440_32 *)(*(ptr_u *)&g_14ab56e38));
     if (v1 != NULL) {
         if ((uint8_t)sub_144e3fa30(v1->f0x9c_32) == 0) {
-            local_38 = *(uint128_t *)((void *)v1 + 112);
+            local_38 = *(uint128_t *)(((char *)((void *)v1)) + 112);
             sub_144dc3790(&local_38, local_28);
             this->f0x10_32 = *(uint32_u *)&local_28[8];
             this->f0x14_8 = 1;

@@ -24,5 +24,5 @@ uint64_t sub_145973190(struct class_146310820 *a1)
         }
         a1->f0xf0_64 = (uint64_t)v1;
     }
-    return sub_1458c25b0(v1);
+    return ((uint64_t)(sub_1458c25b0(v1)));
 }

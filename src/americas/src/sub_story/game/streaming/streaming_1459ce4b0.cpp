@@ -40,12 +40,12 @@ void sub_1459ce4f0(struct class_1465be420 *a1)
         }
     }
     if (v1->f0x18_64 != 0) {
-        sub_1458c2d30((void *)a1 + 112);
-        v3 = (void *)a1 + 272;
+        sub_1458c2d30(((struct s_1408e44d0_0 *)(((char *)((void *)a1)) + 112)));
+        v3 = ((char *)((void *)a1)) + 272;
         a1->f0x118_32 = *(uint32_u *)(*(uint64_u *)(a1->f0x48_64 + 24) + 8);
         v4 = (void *)((struct class_1466c7160 *)(a1))->sub_141bd9130(v2);
         v5 = (struct s_1459ce4f0_33 *)a1->f0x58_64;
-        sub_140bd14b0(v5->f0x1dc_32, v5->f0x1e0_64, 39, v3, v4);
+        sub_140bd14b0(v5->f0x1dc_32, ((void *)(v5->f0x1e0_64)), 39, v3, ((uint64_t)(v4)));
         a1->f0x30_32 = 0;
     }
     return;

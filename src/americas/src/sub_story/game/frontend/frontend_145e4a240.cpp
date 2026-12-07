@@ -30,7 +30,7 @@ uint64_t class_1466168f0::vf4(struct s_14004dc20_0 *a2)
         if (v3 == NULL) {
             v4 = 0;
         } else {
-            v5 = (struct s_145e4a240_34 *)sub_144f3ea40(v3->f0x650_64, 434);
+            v5 = (struct s_145e4a240_34 *)sub_144f3ea40(((struct class_146628a10 *)(v3->f0x650_64)), 434);
             if (v5 == NULL) {
                 rbx = (rbx & 0xffffffffffffff00) | 1;
             } else {

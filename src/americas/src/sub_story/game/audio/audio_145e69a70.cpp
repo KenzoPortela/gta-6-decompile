@@ -8,6 +8,6 @@
 
 uint64_t class_146651b80::vf30()
 {
-    sub_144de8220((void *)this + 1712);
+    sub_144de8220(((struct s_140018d40_0 *)(((char *)((void *)this)) + 1712)));
     return ((struct class_146651560 *)((struct class_146651560 *)this))->vf30();
 }

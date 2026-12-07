@@ -20,7 +20,7 @@ void sub_145cb18f0(void)
     if (v2 != NULL) {
         ((struct class_1465f7400 *)(v2))->ctor(1);
     }
-    sub_14196b920(v1, 0, v2, 1);
+    sub_14196b920(((struct s_14007ee40_0 *)(v1)), 0, ((struct class_1465fa390 *)(v2)), 1);
     if (v1->f0x7d0_32 != 0) {
         v3 = 0;
         v4 = 1;

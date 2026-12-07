@@ -17,7 +17,7 @@ void sub_145d4e1b0(void)
             *(uint64_u *)local_20 = 0;
             *(ptr_u *)&local_20[8] = (void *)sub_140004380;
             *(uint128_u *)&local_20[16] = 0;
-            ((struct class_1465b5a10 *)((struct class_1465b5a10 *)&g_148566d88))->ctor(0, 0x220d67db, local_20);
+            ((struct class_1465b5a10 *)((struct class_1465b5a10 *)&g_148566d88))->ctor(0, 0x220d67db, ((struct s_1400548c0_2 *)(local_20)));
             atexit(sub_1432cdc60);
             sub_1455db934(&g_148566e28); return;
         }

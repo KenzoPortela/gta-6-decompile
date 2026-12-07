@@ -14,7 +14,7 @@ void class_1461bcce0::vf16(void *a2)
         return;
     }
     if (this->f0x18d_8 == 0) {
-        v1 = *(uint32_u *)(sub_14530dc70(this->f0x30_64) + 328);
+        v1 = *(uint32_u *)(((char *)(sub_14530dc70(((struct s_140669d40_32 *)(this->f0x30_64))))) + 328);
         if ((uint8_t)sub_144f82050(v1) != 0) {
             if ((uint8_t)sub_14530e200(v1) != 0) {
                 this->sub_145a94840(); return;

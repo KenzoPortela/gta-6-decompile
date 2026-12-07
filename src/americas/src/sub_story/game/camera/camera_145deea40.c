@@ -68,7 +68,7 @@ void sub_145deea40(struct class_1465af680 *a1, void *a2)
                 a1->f0x358_32 = 0;
             }
         } else if (v17 == 0) {
-            sub_144ed0ab0(1,   &v23);
+            ((__regs_t (*)(FD_ANYARGS))sub_144ed0ab0)(1,   &v23);
             if ((uint32_t)v23 - a1->f0x490_32 >= a1->f0x344_32) {
                 a1->f0x4a0_8 = a1->f0x4a0_8 | 0x80;
             }

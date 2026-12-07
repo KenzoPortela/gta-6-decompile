@@ -5,5 +5,5 @@
 
 void *class_1465a4880::vf150()
 {
-    return (void *)this + 480;
+    return ((char *)((void *)this)) + 480;
 }

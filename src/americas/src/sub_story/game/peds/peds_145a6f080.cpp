@@ -61,7 +61,7 @@ void class_146399040::vf26()
     v5 = 0;
     v6 = 0xbf800000;
     do {
-        v7 = *(float_u *)(v3 + v5 + 44);
+        v7 = *(float_u *)(((char *)(v3)) + v5 + 44);
         if (v7 > 0.0f) {
             v6 = v_select32x4(insert128(v6, (uint32_t)-(int32_t)(as_f32((uint32_t)v6) < 0.0f), 0, 32), (uint128_t)as_u32(v7), (uint128_t)as_u32(f32_min_x86(v7, as_f32((uint32_t)v6))));
         }
@@ -114,11 +114,11 @@ uint64_t sub_145a6f150(struct s_142f24090_1 *a1, struct s_141cffd40_2 *a2)
         v1->f0xf0_32 = 0x1ffff;
         v1->f0x110_32 = 0;
         v1->f0x114_8 = 0;
-        sub_141cffd40(v1, a1, a2);
+        sub_141cffd40(((struct s_141cffd40_0 *)(v1)), a1, a2);
     }
     if ((uint8_t)sub_145a6f280(v1, a1) == 0) {
         sub_145c321f0(v1);
-        v2 = *(ptr_u *)&g_147ed5f68;
+        v2 = ((struct class_146628a10 *)(*(ptr_u *)&g_147ed5f68));
         sub_14551cc70(v2, v1);
         if (v2->f0x18_64 != 0) {
             sub_140189080(v2, v1);

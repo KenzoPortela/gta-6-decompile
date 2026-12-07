@@ -16,7 +16,7 @@ int8_t class_1465ea210__vf15(struct class_1465ea210 *self, uint32_t a2, uint32_t
         if (v2 != (uint64_t)class_1465ea210__vf12) {
             v3 = ((fn_t)v2)(self, class_1465ea210__vf12);
         } else {
-            v3 = class_1465ea210__vf12(self, 144);
+            v3 = ((int32_t (*)(FD_ANYARGS))class_1465ea210__vf12)(self, 144);
         }
         v1 = (uint32_t)v3 == a3;
     }

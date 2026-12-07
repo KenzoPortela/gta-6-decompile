@@ -8,9 +8,9 @@
 struct class_1463800a0 *class_1463800a0::ctor()
 {
     ((struct class_14637ff80 *)((struct class_14637ff80 *)this))->ctor();
-    *(uint128_t *)((void *)this + 48) = 0;
+    *(uint128_t *)(((char *)((void *)this)) + 48) = 0;
     this->f0x40_32 = 0;
-    this->vt = (void *)&g_1463800a0;
+    this->vt = ((struct class_1463800a0_vtbl *)((void *)&g_1463800a0));
     this->f0x50_16 = 256;
     this->f0x52_8 = 0;
     this->f0x58_64 = 0;

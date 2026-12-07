@@ -18,6 +18,6 @@ uint64_t class_1461d8dd0::vf31()
         return 0;
     }
     v2 = (struct s_144dd3550_0 *)sub_144ddb100(5);
-    sub_144dd3330(v1->f0x28_32, &local_14);
-    return sub_144dd3550(v2, local_14, 13);
+    sub_144dd3330(((void *)(v1->f0x28_32)), &local_14);
+    return ((uint64_t)(sub_144dd3550(v2, local_14, 13)));
 }

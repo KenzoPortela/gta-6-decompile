@@ -10,9 +10,9 @@ struct class_146634c20 *class_146634c20::ctor()
 {
     this->f0x8_32 = 1;
     this->f0x10_32 = 41;
-    this->vt = (void *)&g_146634c20;
-    sub_1459ab580(76, sub_144595d00);
-    sub_1459ab580(82, sub_144595f90);
+    this->vt = ((struct class_146634c20_vtbl *)((void *)&g_146634c20));
+    sub_1459ab580(76, ((uint64_t)(sub_144595d00)));
+    sub_1459ab580(82, ((uint64_t)(sub_144595f90)));
     return this;
 }
 

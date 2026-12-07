@@ -16,9 +16,9 @@ void sub_145b81180(void)
 {
     sub_145b81220();
     *(uint64_u *)&g_14aad5d28 = 0;
-    sub_145347870(&g_14aad5d30);
+    sub_145347870(((struct s_1408a0000_0 *)(&g_14aad5d30)));
     *(uint32_u *)&g_14aad5d58 = 0;
-    sub_144e72fd0(&g_14aad5d60);
+    sub_144e72fd0(((struct s_14242bfd0_0 *)(&g_14aad5d60)));
     *(v256_u *)&g_14aad5d88 = v256(0, 0, 0, 0);
     *(v256_u *)&g_14aad5da8 = v256(0, 0, 0, 0);
     *(v256_u *)&g_14aad5dc8 = v256(0, 0, 0, 0);
@@ -27,7 +27,7 @@ void sub_145b81180(void)
     *(uint32_u *)&g_14aad5df8 = 0;
     *(uint32_u *)&g_14aad5e04 = 1000;
     *(uint32_u *)&g_14aad5d5c = 257;
-    sub_145b812d0(96); return;
+    ((void (*)(FD_ANYARGS))sub_145b812d0)(96); return;
 }
 
 void sub_145b81220(void)
@@ -50,11 +50,11 @@ void sub_145b81220(void)
 void *sub_145b812a0(void *a1)
 {
     *(uint8_t *)a1 = 0;
-    *(uint8_t *)(a1 + 64) = 0;
-    *(uint8_t *)(a1 + 128) = 0;
-    *(uint8_t *)(a1 + 640) = 0;
-    *(uint128_u *)(a1 + 1152) = 0;
-    *(uint128_u *)(a1 + 1164) = 0;
+    *(uint8_t *)(((char *)(a1)) + 64) = 0;
+    *(uint8_t *)(((char *)(a1)) + 128) = 0;
+    *(uint8_t *)(((char *)(a1)) + 640) = 0;
+    *(uint128_u *)(((char *)(a1)) + 1152) = 0;
+    *(uint128_u *)(((char *)(a1)) + 1164) = 0;
     return a1;
 }
 

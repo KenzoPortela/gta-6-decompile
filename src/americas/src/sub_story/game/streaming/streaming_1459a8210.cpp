@@ -13,8 +13,8 @@ void sub_1459a8210(uint64_t a1, struct class_146480750 *a2)
 
 struct class_146480750 *class_146480750::ctor()
 {
-    *(uint128_u *)((void *)this + 8) = 0;
-    this->vt = (void *)&g_146480750;
+    *(uint128_u *)(((char *)((void *)this)) + 8) = 0;
+    this->vt = ((struct class_146480750_vtbl *)((void *)&g_146480750));
     this->f0x18_32 = 0;
     return this;
 }

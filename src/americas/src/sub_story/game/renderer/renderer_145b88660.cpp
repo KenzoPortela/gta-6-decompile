@@ -19,11 +19,11 @@ struct class_146192060 *class_146192060::ctor(uint32_t a2, struct s_14006be10_32
     *(uint64_u *)&local_79[65] = a3->f0x50_64;
     *(uint64_u *)&local_79[73] = v1;
     *(uint64_u *)&local_79[81] = a3->f0x60_64;
-    ((struct class_146192030 *)((struct class_146192030 *)this))->ctor_2(local_88, a2);
-    this->vt = (void *)&g_146192060;
+    ((struct class_146192030 *)((struct class_146192030 *)this))->ctor_2(((struct s_14006be10_32 *)(local_88)), a2);
+    this->vt = ((struct class_146192060_vtbl *)((void *)&g_146192060));
     this->f0x88_64 = 0x200000000;
     this->f0x80_64 = (uint64_t)&g_146194e60;
-    sub_145347870((void *)this + 144);
+    sub_145347870(((struct s_1408a0000_0 *)(((char *)((void *)this)) + 144)));
     this->f0xb8_32 = 0xffffffff;
     this->f0xbe_8 = 0;
     this->f0xbc_16 = 0;
@@ -42,7 +42,7 @@ struct class_146192030 *class_146192030::ctor_2(struct s_14006be10_32 *a2, uint6
     void *v2, *v4;
 
     this->f0x8_32 = 0;
-    this->vt = (void *)&g_146192030;
+    this->vt = ((struct class_146192030_vtbl *)((void *)&g_146192030));
     v1 = a2->f0x58_64;
     if (v1 != 0) {
         v2 = (void *)(((uint64_t)a2 + 15) & 0xfffffffffffffff0);

@@ -69,7 +69,7 @@ void sub_145ccf450(struct s_145ccf450_0 *a1, uint32_t a2)
             v27 = v12 + 8;
             *(uint32_u *)(v25 + 16) = v24;
             *(uint128_u *)v26 = 0;
-            sub_1456d0f20(v26, v27, (uint8_t)v24);
+            ((void (*)(FD_ANYARGS))sub_1456d0f20)(v26, v27, (uint8_t)v24);
             *(uint8_t *)v11 = 128;
             *(uint32_u *)(v12 + 12) = 0;
             v28 = v12 + 16;

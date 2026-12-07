@@ -11,11 +11,11 @@ struct class_1466c3070 *class_1466c3070::ctor_2(struct s_1419087c0_1 *a2, uint8_
     uint64_t v1, v2;
 
     ((struct class_1466c1e70 *)((struct class_1466c1e70 *)this))->ctor(a2);
-    this->vt = (void *)&g_1466c3070;
+    this->vt = ((struct class_1466c3070_vtbl *)((void *)&g_1466c3070));
     this->f0x280_32 = 0x1ffff;
-    *(v256_u *)((void *)this + 688) = v256(0, 0, 0, 0);
-    *(v256_u *)((void *)this + 656) = v256(0, 0, 0, 0);
-    *(v256_u *)((void *)this + 708) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)this)) + 688) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)this)) + 656) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)this)) + 708) = v256(0, 0, 0, 0);
     this->f0x2e4_64 = 0xbf800000;
     this->f0x2ec_16 = 1;
     this->f0x2ee_8 = 3;

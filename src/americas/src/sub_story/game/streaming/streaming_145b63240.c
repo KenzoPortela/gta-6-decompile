@@ -54,14 +54,14 @@ void sub_145b63330(void)
     uint64_t v1, v2;
 
     if (*(uint64_u *)&g_14aad45a8 == 0) {
-        v1 = sub_144d9c160(16, 8);
+        v1 = ((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(16, 8);
         if (v1 != 0) {
             *(uint128_u *)v1 = 0;
         }
         *(uint64_u *)&g_14aad45a8 = v1;
     }
     if (*(uint64_u *)&g_14aae38f8 == 0) {
-        v2 = sub_144d9c160(16, 8);
+        v2 = ((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(16, 8);
         if (v2 != 0) {
             *(uint128_u *)v2 = 0;
         }

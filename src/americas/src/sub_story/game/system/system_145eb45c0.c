@@ -58,7 +58,7 @@ int32_t sub_145eb45c0(struct s_145eb45c0_0 *a1, struct s_145eb45c0_1 *a2)
         v16 = v15;
     } else {
         v17 = v15 >> 1;
-        sub_140d25920((void *)a1 + 8048, (v15 > 1 ? v17 : 1) + v15, (uint8_t)v17);
+        ((void (*)(FD_ANYARGS))sub_140d25920)((void *)a1 + 8048, (v15 > 1 ? v17 : 1) + v15, (uint8_t)v17);
         v16 = a1->f0x1f74_32;
     }
     v18 = (void *)a1->f0x1f78_64;

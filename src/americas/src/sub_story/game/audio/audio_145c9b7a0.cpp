@@ -9,7 +9,7 @@ uint64_t class_1461a1ac0::vf9()
 {
     uint64_t v1;
 
-    v1 = sub_14066a990(this);
+    v1 = sub_14066a990(((struct s_140592fb0_34 *)(this)));
     if (this->f0x309_8 != 0 || this->f0x30b_8 == 1) {
         this->f0x30b_8 = 0;
         v1 = this->f0x1f0_64 | this->f0x1e8_64;

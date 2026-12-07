@@ -32,7 +32,7 @@ void sub_145b89180(struct class_1465c8660 *a1)
                 v7 = *(ptr_u *)v5;
                 if (v7 != NULL) {
                     sub_144e510e0(v7);
-                    sub_144d9c130(v7, 40);
+                    ((void (*)(FD_ANYARGS))sub_144d9c130)(v7, 40);
                 }
                 *(uint64_u *)v5 = 0;
             }
@@ -53,7 +53,7 @@ void sub_145b89180(struct class_1465c8660 *a1)
                 v14 = *(ptr_u *)v12;
                 if (v14 != NULL) {
                     sub_144e510e0(v14);
-                    sub_144d9c130(v14, 40);
+                    ((void (*)(FD_ANYARGS))sub_144d9c130)(v14, 40);
                 }
                 *(uint64_u *)v12 = 0;
             }

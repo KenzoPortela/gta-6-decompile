@@ -24,7 +24,7 @@ uint64_t class_14647e790::vf1(struct s_14004dc20_0 *a2)
     if (v1 == NULL) {
         return (uint64_t)v1;
     }
-    v2 = *(ptr_u *)((void *)v1 + 0x6e68);
+    v2 = ((struct s_14014bcc0_33 *)(*(ptr_u *)(((char *)((void *)v1)) + 0x6e68)));
     if (v2 == NULL) {
         return (uint64_t)v1;
     }

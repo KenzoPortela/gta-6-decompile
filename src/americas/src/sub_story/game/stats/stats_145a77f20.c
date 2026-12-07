@@ -60,7 +60,7 @@ void sub_145a77f30(struct s_145a77f30_0 *a1, void *a2, uint32_t a3)
     }
     sub_140107cf0(local_d0, local_b8, 0);
     if (v3 != NULL) {
-        sub_144d9c130(v3, 1);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v3, 1);
     }
     return;
 }

@@ -6,5 +6,5 @@
 
 uint64_t class_146636ac0::vf27(uint8_t a2)
 {
-    return sub_1456bed80((void *)this + 0x5330, a2);
+    return sub_1456bed80(((struct s_140180f00_0 *)(((char *)((void *)this)) + 0x5330)), a2);
 }

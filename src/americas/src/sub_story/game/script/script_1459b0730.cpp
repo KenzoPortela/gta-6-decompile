@@ -11,5 +11,5 @@ uint64_t class_14631eb90::vf3()
 {
     sub_1459b0760(this);
     ((struct class_14631eb30 *)((struct class_14631eb30 *)this))->vf3();
-    return sub_1408925f0((void *)this + 56);
+    return ((uint64_t)(sub_1408925f0(((char *)((void *)this)) + 56)));
 }

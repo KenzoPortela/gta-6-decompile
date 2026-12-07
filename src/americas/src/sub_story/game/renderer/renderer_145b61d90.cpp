@@ -50,7 +50,7 @@ int8_t sub_145b61d90(struct s_145b61d90_0 *a1, uint8_t a2)
     v2 = 0;
     v3 = 0;
     do {
-        v4 = *(ptr_u *)(local_118 + (v2 << 3) + 96);
+        v4 = ((struct s_1400016d0_33 *)(*(ptr_u *)(local_118 + (v2 << 3) + 96)));
         if (v4 == NULL) goto continue_b7;
         v5 = sub_141feda50(v4);
         if ((uint8_t)v5 != 0) goto continue_b7;
@@ -67,7 +67,7 @@ int8_t sub_145b61d90(struct s_145b61d90_0 *a1, uint8_t a2)
             if (v6 != 3) goto continue_b7;
         }
         v8 = v3 + 1;
-        v9 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)v7 << 3));
+        v9 = ((struct s_1400019e0_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)v7 << 3))));
         *(uint32_u *)&local_cc[4] = v8;
         v10 = (uint32_t)(((uint64_t)v4 - v9->f0x0_64) / v9->f0x8_32) & 0x1ffff;
         *(uint32_u *)(local_118 + ((uint64_t)(uint32_t)v3 << 2) + 84) = (((uint32_t)v7 & 0x1f) << 17) | v10 | ((*(uint32_u *)(v9->f0x28_64 + ((uint64_t)v10 << 2)) << 5) & 0xffc00000);
@@ -83,11 +83,11 @@ int8_t sub_145b61d90(struct s_145b61d90_0 *a1, uint8_t a2)
     }
     v11 = (struct class_1463bf710 *)sub_14130ca10();
     if (v11 != NULL) {
-        ((struct class_1463bf710 *)(v11))->ctor_2(local_cc, 0x210040, 0);
+        ((struct class_1463bf710 *)(v11))->ctor_2(((struct s_140001550_33 *)(local_cc)), 0x210040, 0);
         v12 = (struct class_146216120 *)sub_140871a00();
         if (v12 == NULL) {
             sub_1458f9860(v11);
-            v13 = *(ptr_u *)&g_14ab56668;
+            v13 = ((struct class_146628a10 *)(*(ptr_u *)&g_14ab56668));
             sub_1455060a0(v13, v11);
             if (v13->f0x18_64 == 0) {
                 return 0;
@@ -111,8 +111,8 @@ int8_t sub_145b61d90(struct s_145b61d90_0 *a1, uint8_t a2)
     *(uint64_u *)&local_80[48] = *(uint64_u *)&g_14ab767b0;
     *(uint128_u *)&local_80[32] = v14;
     *(uint32_u *)&local_80[56] = 0;
-    sub_1451eda70(local_80);
-    ((struct class_146216120 *)(v12))->ctor(3, v11, 0, 405, local_80, 0, 0, 0);
+    sub_1451eda70(((struct s_1403315c0_1 *)(local_80)));
+    ((struct class_146216120 *)(v12))->ctor(3, ((struct s_1400016d0_33 *)(v11)), 0, 405, ((uint64_t)(local_80)), 0, 0, 0);
     sub_140871790(a1->f0x9c_32, v12);
     return 1;
 }

@@ -146,7 +146,7 @@ int32_t sub_145c3def0(void)
     *(ptr_u *)&g_14856e1f8 = (void *)&g_14856e1e0;
     *(ptr_u *)&g_14abce390 = (void *)&g_14856e1f0;
     *(ptr_u *)&g_14856e200 = (void *)&g_1463f8e60;
-    sub_14574eb70(&g_14856e208);
+    sub_14574eb70(((struct s_1412cfa50_32 *)(&g_14856e208)));
     atexit(sub_14333aaf0);
     *(uint64_u *)&g_14856e250 = 127;
     *(uint64_u *)&g_14856e248 = 0xffffffff00000000;

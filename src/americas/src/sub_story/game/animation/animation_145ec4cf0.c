@@ -14,12 +14,12 @@ void sub_145ec4cf0(void)
     v1 = *(ptr_u *)&g_147c18330;
     if (v1 != NULL) {
         sub_142bf1910(v1);
-        sub_144d9c130(v1, 64);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 64);
     }
     v2 = *(uint64_u *)&g_147c18328;
     *(uint64_u *)&g_147c18330 = 0;
     if (v2 != 0) {
-        sub_144d9c130(v2, 12);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v2, 12);
     }
     *(uint64_u *)&g_147c18328 = 0;
     return;

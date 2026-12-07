@@ -63,7 +63,7 @@ void sub_145e13da0(struct s_145e13da0_0 *a1, struct s_145e13da0_1 *a2, struct s_
         return;
     }
     v10 = atan2f(v3 ^ u128(0x8000000080000000, 0x8000000080000000), v4);
-    sub_140be3690(  &v11);
+    ((void (*)(FD_ANYARGS))sub_140be3690)(  &v11);
     v12 = as_f32((uint32_t)v11) + as_f32((uint32_t)v10);
     v13 = v_select32x4(insert128(v11, (uint32_t)-(int32_t)(v12 <= 3.1415927f), 0, 32), v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= v12 + 3.1415927f), insert128(v11, as_u32(v12), 0, 32), insert128(v11, as_u32(v12 + 6.2831855f), 0, 32)), insert128(v11, as_u32(v12 + -6.2831855f), 0, 32));
     if (a3 != NULL) {

@@ -17,18 +17,18 @@ void class_146696f80::sub_145e84920(struct s_14001cf40_32 *a2, void *a3, float a
     uint8_t local_a8[16];
     uint32_t local_88;
 
-    v1 = (uint32_t)(int16_t)sub_14536c1f0(*(uint64_u *)(this->f0x3b30_64 + 16));
+    v1 = (uint32_t)(int16_t)sub_14536c1f0(((void *)(*(uint64_u *)(this->f0x3b30_64 + 16))));
     this->vt->vf18(this, local_a8, 1);
     v2 = *(float_u *)local_a8;
     v3 = (float)v1;
-    v4 = (uint32_t)sub_14536b190(a2->f0x0_64, a2->f0x8_32);
+    v4 = (uint32_t)sub_14536b190(((struct class_146696f80 *)(a2->f0x0_64)), a2->f0x8_32);
     if (v4 == 0) {
         v5 = 0.0f;
     } else {
         v6 = 0;
         v5 = 0.0f;
         do {
-            sub_1451e9330(a2->f0x0_64, a2->f0x8_32, local_a8, v6);
+            sub_1451e9330(((struct class_146696f80 *)(a2->f0x0_64)), a2->f0x8_32, ((struct s_14031f560_33 *)(local_a8)), v6);
             sub_14536b780(*(uint64_u *)&local_a8[8], &local_88);
             v5 = v5 + as_f32(local_88);
             v7 = v6 + 1;

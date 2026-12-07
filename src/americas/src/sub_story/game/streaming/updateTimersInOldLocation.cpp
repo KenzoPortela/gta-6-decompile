@@ -60,10 +60,10 @@ uint64_t sub_145c0af10(void)
 {
     uint64_t v1, v2, v3, v4, v5;
 
-    ((struct class_1462fe9e8 *)((struct class_1462fe9e8 *)&g_147445e08))->ctor(15, &g_14999efb8);
+    ((struct class_1462fe9e8 *)((struct class_1462fe9e8 *)&g_147445e08))->ctor(15, ((uint64_t)(&g_14999efb8)));
     *(ptr_u *)&g_147445e08 = (void *)&g_146186898;
     sub_141bf9290();
-    sub_141bf91b0(&g_14999eff0, &g_147445e08);
+    sub_141bf91b0(((struct s_141b505a0_0 *)(&g_14999eff0)), ((struct s_140086d80_36 *)(&g_147445e08)));
     *(ptr_u *)&g_147445e08 = (void *)&g_146186898;
     atexit(sub_142220d00);
     *(uint128_u *)&g_147445e40 = 0;
@@ -208,10 +208,10 @@ uint64_t sub_145c0af10(void)
     *(ptr_u *)&g_147446210 = (void *)&g_1474461f8;
     *(ptr_u *)&g_14abce390 = (void *)&g_147446208;
     sub_145c0b870();
-    ((struct class_1461cf6b0 *)((struct class_1461cf6b0 *)&g_14abcc4b8))->ctor("MetaDataStore", 11);
+    ((struct class_1461cf6b0 *)((struct class_1461cf6b0 *)&g_14abcc4b8))->ctor(((void *)("MetaDataStore")), 11);
     atexit(sub_142220f10);
-    sub_141cf44b0(&g_147446248, "updateTimersInOldLocation");
-    sub_144daa2b0(&g_147446270, 235);
+    sub_141cf44b0(((struct s_141cf44b0_0 *)(&g_147446248)), ((uint64_t)("updateTimersInOldLocation")));
+    ((void * (*)(FD_ANYARGS))sub_144daa2b0)(&g_147446270, 235);
     *(uint64_u *)&g_147446288 = 127;
     *(uint64_u *)&g_147446280 = 0xffffffff00000000;
     *(uint32_u *)&g_147446290 = 0;

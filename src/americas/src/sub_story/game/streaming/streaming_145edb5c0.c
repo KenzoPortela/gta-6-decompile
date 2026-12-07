@@ -69,7 +69,7 @@ int8_t sub_145edb5c0(void *a1)
     *(v256_u *)a1 = v22;
     v24 = *(uint16_u *)&g_14a9b05aa;
     v8 = *(uint16_u *)(*(uint64_u *)&g_14a9b05b0 + ((uint64_t)v24 << 1));
-    sub_1454b5490(&g_14a9b0590, v24,   &v14);
+    ((void (*)(FD_ANYARGS))sub_1454b5490)(&g_14a9b0590, v24,   &v14);
     *(uint16_u *)&g_14a9b05aa = v8;
     return 1;
 }

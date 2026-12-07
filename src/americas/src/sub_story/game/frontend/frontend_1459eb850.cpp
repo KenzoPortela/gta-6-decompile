@@ -14,9 +14,9 @@ void sub_1459eb850(uint64_t a1, struct class_146384cb8 *a2)
 
 struct class_146384cb8 *class_146384cb8::ctor()
 {
-    this->vt = (void *)&g_146384cb8;
-    *(v256_u *)((void *)this + 48) = v256(0, 0, 0, 0);
-    *(v256_u *)((void *)this + 16) = v256(0, 0, 0, 0);
-    *(v256_u *)((void *)this + 60) = v256(0, 0, 0, 0);
+    this->vt = ((struct class_146384cb8_vtbl *)((void *)&g_146384cb8));
+    *(v256_u *)(((char *)((void *)this)) + 48) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)this)) + 16) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)this)) + 60) = v256(0, 0, 0, 0);
     return this;
 }

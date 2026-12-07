@@ -32,9 +32,9 @@ int32_t sub_145b14300(uint32_t a1)
     if ((uint32_t)sub_144e92640(v2, 114) != -1) {
         return v4;
     }
-    v5 = (struct s_144fb8950_0 *)sub_144fab120(a1, 114);
+    v5 = (struct s_144fb8950_0 *)((void * (*)(FD_ANYARGS))sub_144fab120)(a1, 114);
     if (v5 != NULL) {
-        if ((uint8_t)sub_144fb8930(v5, 114)   != 0) {
+        if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_144fb8930)(v5, 114)   != 0) {
             return 0;
         }
     }

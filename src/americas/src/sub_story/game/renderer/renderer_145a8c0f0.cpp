@@ -21,7 +21,7 @@ void sub_145a8c0f0(uint64_t a1, struct class_146690190 *a2)
 struct class_146690190 *class_146690190::ctor()
 {
     ((struct class_146690ec0 *)((struct class_146690ec0 *)this))->ctor();
-    this->vt = (void *)&g_146690190;
+    this->vt = ((struct class_146690190_vtbl *)((void *)&g_146690190));
     ((struct class_14671cdb8 *)((struct class_14671cdb8 *)((uint64_t)this + 312)))->ctor();
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();
@@ -34,6 +34,6 @@ struct class_146690190 *class_146690190::ctor()
     this->f0x170_32 = 0;
     this->f0x178_64 = 0;
     this->f0x180_64 = 0xbf8000003dcccccd;
-    *(uint128_u *)((void *)this + 392) = 0;
+    *(uint128_u *)(((char *)((void *)this)) + 392) = 0;
     return this;
 }

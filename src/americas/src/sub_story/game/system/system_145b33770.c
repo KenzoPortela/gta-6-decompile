@@ -111,7 +111,7 @@ void sub_145b33770(void *a1, struct s_145b33770_1 *a2, void *a3, struct s_145b33
         *(float_u *)a3 = v63;
         v62 = v_fmuladd32x4(v_shuffle32x4((uint128_t)as_u32(v63), (uint128_t)as_u32(v63), 0, 0, 0, 0), *(uint128_u *)v34, v62);
     }
-    sub_145b33bc0(*(uint64_u *)(a4->f0x3b30_64 + 16),   &v64);
+    ((void (*)(FD_ANYARGS))sub_145b33bc0)(*(uint64_u *)(a4->f0x3b30_64 + 16),   &v64);
     v65 = (uint128_t)as_u32(as_f32((uint32_t)v64) + v4->f0x38_f32);
     v66 = v_shuffle32x4(v65, v65, 0, 0, 0, 0);
     if ((v_fcmp_uge32x4(v62, v66) & u128(0x8000000080000000, 0x8000000080000000)) == 0) {

@@ -55,7 +55,7 @@ void sub_145a84fd0(uint32_t a1)
             *(uint8_t *)(v22 + v21) = v20;
             v23 = v21 * 96 + (uint64_t)v22;
             *(uint32_u *)(v23 + 16) = v13->f0x0_32;
-            sub_145a85210(v23 + 24, (void *)v13 + 8, ((uint64_t)v11 & 0xffffffffffffff00) | v20);
+            ((struct s_145a85210_0 * (*)(FD_ANYARGS))sub_145a85210)(v23 + 24, (void *)v13 + 8, ((uint64_t)v11 & 0xffffffffffffff00) | v20);
             *(uint8_t *)(v23 + 104) = v13->f0x58_8;
             v2 = *(ptr_u *)&g_14a4acad8;
             v7 = v2 + v6;

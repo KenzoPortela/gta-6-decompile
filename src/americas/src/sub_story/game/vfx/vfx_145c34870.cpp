@@ -44,10 +44,10 @@ void *sub_145c34870(struct class_14652e0f0 *a1, struct s_145c34870_1 *a2)
         return NULL;
     }
     ((struct class_14621ba60 *)((struct class_14621ba60 *)local_200))->ctor(v1);
-    v4 = (void *)v3 + 0x6860;
+    v4 = ((char *)((void *)v3)) + 0x6860;
     *(uint128_u *)&local_218[4] = 0;
     sub_144e089a0(local_140);
-    sub_140114d70(v4, a2, local_200, local_140, local_218);
+    sub_140114d70(((struct s_140114d70_0 *)(v4)), a2, ((struct class_14626b050 *)(local_200)), ((uint64_t)(local_140)), ((uint64_t)(local_218)));
     v5 = *(ptr_u *)&local_218[8];
     if (v5 != NULL) {
         *(uint16_u *)local_140 = 0;
@@ -65,8 +65,8 @@ void *sub_145c34870(struct class_14652e0f0 *a1, struct s_145c34870_1 *a2)
         *(uint8_t *)&local_140[257] = 1;
         *(ptr_u *)&local_140[80] = local_200;
         sub_144ed0120(local_140, 0, a2);
-        sub_144ed0120(local_140, 1, ((struct class_14621ba60 *)((struct class_14621ba60 *)local_200))->vf57());
-        sub_144ed0120(local_140, 2, ((struct class_14621ba60 *)((struct class_14621ba60 *)local_200))->vf61());
+        sub_144ed0120(local_140, 1, ((void *)(((struct class_14621ba60 *)((struct class_14621ba60 *)local_200))->vf57())));
+        sub_144ed0120(local_140, 2, ((void *)(((struct class_14621ba60 *)((struct class_14621ba60 *)local_200))->vf61())));
         VCALL(v5, 6)(v5, local_140, &local_220);
     }
     v6 = (struct s_1450cb0e0_0 *)local_148;

@@ -22,10 +22,10 @@ int32_t class_14626fc80::vf55()
     if (v1 == NULL) {
         v2 = 19;
     } else {
-        v3 = (struct s_145cc59d0_33 *)sub_145245780(this);
+        v3 = (struct s_145cc59d0_33 *)sub_145245780(((struct class_14626b050 *)(this)));
         if (v3 == NULL) {
             v2 = 4;
-        } else if (sub_1414fc240(v1->f0x9c_32, 1) != (uint64_t)v3) {
+        } else if (((uint64_t)(sub_1414fc240(v1->f0x9c_32, 1))) != (uint64_t)v3) {
             v2 = 15;
         } else {
             if ((uint8_t)sub_144e238f0(v3->f0x9c_32) == 0) {

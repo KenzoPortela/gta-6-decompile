@@ -17,11 +17,11 @@ void class_1465c0a50::sub_145df3690(void *a2)
     } else {
         v3 = (void *)this->f0x10_64;
         v4 = (uint64_t)v1 << 3;
-        v5 = v3 + v4;
+        v5 = ((char *)(v3)) + v4;
         do {
-            v6 = v3 + 8;
+            v6 = ((char *)(v3)) + 8;
             if (*(uint64_u *)v3 == (uint64_t)a2) {
-                memmove(v3, v6, v5 - (uint64_t)v6);
+                memmove(v3, v6, ((uint64_t)(((char *)(v5)) - (uint64_t)v6)));
                 v7 = this->f0xc_32 - 1;
                 this->f0xc_32 = v7;
                 v2 = v7;
@@ -34,7 +34,7 @@ void class_1465c0a50::sub_145df3690(void *a2)
     }
 L_b4:
     if ((uint8_t)sub_140006170(v2) == 0) {
-        sub_145747270((void *)this + 144);
+        sub_145747270(((char *)((void *)this)) + 144);
         this->f0x1b0_8 = this->f0x1b0_8 & 0xfd;
         this->f0x190_8 = 0;
     }

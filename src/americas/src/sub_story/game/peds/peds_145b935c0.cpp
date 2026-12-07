@@ -15,7 +15,7 @@ struct class_1462ec660 *sub_145b935c0(void)
 {
     struct class_1462ec660 *v1;
 
-    v1 = (struct class_1462ec660 *)sub_144d9c160(256, 8);
+    v1 = (struct class_1462ec660 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(256, 8);
     if (v1 != NULL) {
         ((struct class_1462ec660 *)(v1))->ctor();
     }
@@ -27,7 +27,7 @@ struct class_1462ec660 *class_1462ec660::ctor()
     uint32_t local_c;
 
     ((struct class_1462ece30 *)((struct class_1462ece30 *)this))->ctor();
-    this->vt = (void *)&g_1462ec660;
+    this->vt = ((struct class_1462ec660_vtbl *)((void *)&g_1462ec660));
     local_c = 0x53cc7fb9;
     ((struct class_1462f3ed0 *)((struct class_1462f3ed0 *)((uint64_t)this + 80)))->ctor(&local_c);
     return this;
@@ -40,16 +40,16 @@ struct class_1462f3ed0 *class_1462f3ed0::ctor(void *a2)
     uint32_t v3, v4, v5;
     uint32_t local_1c;
 
-    this->vt = (void *)&g_1462f3ed0;
+    this->vt = ((struct class_1462f3ed0_vtbl *)((void *)&g_1462f3ed0));
     this->f0x8_64 = (uint64_t)&g_1462f3f10;
     this->f0x10_64 = (uint64_t)&g_1462f3f28;
-    *(v256_u *)((void *)this + 24) = v256(0, 0, 0, 0);
-    *(v256_u *)((void *)this + 56) = v256(0, 0, 0, 0);
-    *(v256_u *)((void *)this + 88) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)this)) + 24) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)this)) + 56) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)this)) + 88) = v256(0, 0, 0, 0);
     this->f0x78_32 = 0x10001;
     this->f0x7c_8 = 0;
     this->f0x80_32 = 0;
-    sub_1401bd1f0((void *)this + 136, 0, 0);
+    sub_1401bd1f0(((struct s_140008d40_0 *)(((char *)((void *)this)) + 136)), 0, 0);
     v1 = (struct class_1461ab350 *)sub_144f97130(1232);
     if (v1 == NULL) {
         this->f0xa0_64 = 0;
@@ -60,7 +60,7 @@ struct class_1462f3ed0 *class_1462f3ed0::ctor(void *a2)
         v2 = (struct class_146625660 *)sub_144f97130(24);
         if (v2 != NULL) {
             v2->f0x8_64 = 0x100000001;
-            v2->vt = (void *)&g_146625660;
+            v2->vt = ((struct class_146625660_vtbl *)((void *)&g_146625660));
             v2->f0x10_64 = (uint64_t)&v1->f0x8_64;
             this->f0xa8_64 = (uint64_t)v2;
             v3 = atomic_add32((uint64_t)&v2->f0x8_32, 1);
@@ -68,7 +68,7 @@ struct class_1462f3ed0 *class_1462f3ed0::ctor(void *a2)
             if (v4 != 1) {
                 return this;
             }
-            VCALL(&v1->f0x8_64, 0)((void *)v1 + 8, 1);
+            VCALL(&v1->f0x8_64, 0)(((char *)((void *)v1)) + 8, 1);
             v2->f0x10_64 = 0;
             v5 = atomic_add32((uint64_t)&v2->f0xc_32, 0xffffffff);
             if (v5 != 1) {

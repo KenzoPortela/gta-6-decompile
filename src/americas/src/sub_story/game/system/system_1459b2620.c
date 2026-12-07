@@ -29,7 +29,7 @@ uint64_t sub_1459b2640(void *a1)
     v6 = v_fmuladd32x4(v_fmuladd32x4(v_fmul32x4(v_fmul32x4(v5, v5), v4), u128(0xbf000000bf000000, 0xbf000000bf000000), u128(0x3f0000003f000000, 0x3f0000003f000000)), v5, v5);
     *(uint32_u *)&g_146dd5d7c = (uint32_t)-(int32_t)(1.1754944e-38f <= as_f32((uint32_t)v4)) & as_u32(as_f32((uint32_t)v6) * as_f32((uint32_t)v4));
     *(uint128_t *)&g_149090750 = v_fcmp_olt32x4(u128(0x3727c5ac3727c5ac, 0x3727c5ac3727c5ac), v4) & v_fmul32x4(v6, v1);
-    return sub_1459b26c0();
+    return ((uint64_t (*)(FD_ANYARGS))sub_1459b26c0)();
 }
 
 void sub_1459b26c0(void)

@@ -22,7 +22,7 @@ struct class_1465059e0 *class_1465059e0::ctor_2()
 
     ((struct class_1466c7160 *)((struct class_1466c7160 *)this))->ctor();
     this->f0x10_32 = 0;
-    this->vt = (void *)&g_1465059e0;
+    this->vt = ((struct class_1465059e0_vtbl *)((void *)&g_1465059e0));
     this->f0x58_64 = 0;
     this->f0x60_32 = 0;
     this->f0x68_64 = 0;
@@ -37,13 +37,13 @@ struct class_1465059e0 *class_1465059e0::ctor_2()
         this->f0x80_32 = 0;
     }
     this->f0xa4_64 = 0;
-    *(v256_u *)((void *)this + 132) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)this)) + 132) = v256(0, 0, 0, 0);
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();
         v2 = *(uint64_u *)v1;
     }
     if (v2 == 0) {
-        *(uint128_u *)((void *)this + 176) = 0;
+        *(uint128_u *)(((char *)((void *)this)) + 176) = 0;
         this->f0xc0_32 = 0;
     }
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
@@ -69,17 +69,17 @@ void class_1465059e0::sub_145bbdd30()
     uint16_t v1;
 
     this->f0xc8_32 = 0;
-    *(v256_u *)((void *)this + 24) = v256(0, 0, 0, 0);
-    *(v256_u *)((void *)this + 56) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)this)) + 24) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)this)) + 56) = v256(0, 0, 0, 0);
     v1 = this->f0x60_16;
     if (v1 != 0) {
-        memset(this->f0x58_64, 0, (uint32_t)v1 << 2);
+        memset(((void *)(this->f0x58_64)), 0, (uint32_t)v1 << 2);
     }
     this->f0xcc_32 = 0;
     this->f0x70_16 = 0;
     this->f0x88_64 = 0;
-    *(uint128_u *)((void *)this + 120) = 0;
-    *(uint128_u *)((void *)this + 172) = 0;
-    *(uint128_u *)((void *)this + 184) = 0;
+    *(uint128_u *)(((char *)((void *)this)) + 120) = 0;
+    *(uint128_u *)(((char *)((void *)this)) + 172) = 0;
+    *(uint128_u *)(((char *)((void *)this)) + 184) = 0;
     return;
 }

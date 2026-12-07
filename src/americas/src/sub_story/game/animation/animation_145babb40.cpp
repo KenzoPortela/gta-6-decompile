@@ -37,15 +37,15 @@ void sub_145babb80(void)
 
 void sub_145babbd0(void)
 {
-    sub_145babca0(&g_1491c1cc0);
+    sub_145babca0(((struct s_14294f370_0 *)(&g_1491c1cc0)));
     *(uint8_t *)&g_1491c1d40 = 0;
     *(uint64_u *)&g_1491c1d48 = 0;
     *(uint64_u *)&g_1491c1d20 = 0x7f7fffff7f7fffff;
-    *(uint64_u *)((void *)&g_1491c1d20 + 8) = 0x7f7fffff7f7fffff;
+    *(uint64_u *)(((char *)((void *)&g_1491c1d20)) + 8) = 0x7f7fffff7f7fffff;
     *(uint64_u *)&g_1491c1d30 = 0xff7fffffff7fffff;
-    *(uint64_u *)((void *)&g_1491c1d30 + 8) = 0xff7fffffff7fffff;
+    *(uint64_u *)(((char *)((void *)&g_1491c1d30)) + 8) = 0xff7fffffff7fffff;
     *(uint16_u *)&g_1491c5050 = 0;
-    sub_144ea6f40(&g_1491c5060);
+    sub_144ea6f40(((struct s_140063850_0 *)(&g_1491c5060)));
     ((struct class_1461fd3e0 *)((struct class_1461fd3e0 *)&g_1491c6080))->ctor();
     *(ptr_u *)&g_1491c6080 = (void *)&g_146526310;
     *(uint32_u *)&g_1491c1be0 = 15;
@@ -55,7 +55,7 @@ void sub_145babbd0(void)
 
 struct class_1461fd3e0 *class_1461fd3e0::ctor()
 {
-    this->vt = (void *)&g_1461fd3e0;
+    this->vt = ((struct class_1461fd3e0_vtbl *)((void *)&g_1461fd3e0));
     this->vf1();
     return this;
 }

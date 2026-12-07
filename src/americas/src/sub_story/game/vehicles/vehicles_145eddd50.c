@@ -27,7 +27,7 @@ void sub_145eddd50(void)
         if (v7 != NULL) {
             do {
                 v8 = (struct s_145eddd50_32 *)v7->f0x10_64;
-                sub_144d9c130(v7, 24);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v7, 24);
                 v5 = v5 - 1;
                 v7 = v8;
             } while (v7 != NULL);

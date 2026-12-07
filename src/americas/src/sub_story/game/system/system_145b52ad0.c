@@ -27,7 +27,7 @@ struct s_144fd9d80_16 *sub_145b52ae0(void)
 
     v1 = *(ptr_u *)&g_14abbeef0;
     v2 = sub_1450cef40(v1->f0x8_64, v1->f0x10_32, 0x47b000e8, 1);
-    sub_144fd9dd0(&local_18, sub_144fc99c0(0, 5, 232), 232);
+    ((void * (*)(FD_ANYARGS))sub_144fd9dd0)(&local_18, ((void * (*)(FD_ANYARGS))sub_144fc99c0)(0, 5, 232), 232);
     v3 = (struct s_145b52ae0_33 *)sub_144f97130(56);
     if (v3 != NULL) {
         v3->f0x20_64 = 0;

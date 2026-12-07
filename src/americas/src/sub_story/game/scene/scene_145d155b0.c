@@ -48,7 +48,7 @@ uint64_t sub_145d155b0(struct s_145d155b0_0 *a1, uint64_t a2, uint128_t a3)
     v7 = (struct s_1419a88c0_0 *)a1->f0x20050_64;
     if (v7 != NULL) {
         sub_14415d3a0(v7);
-        sub_144d9c130(v7, 24);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v7, 24);
         a1->f0x20050_64 = 0;
     }
     v8 = (struct s_1419a88c0_0 *)sub_144f97130(24);

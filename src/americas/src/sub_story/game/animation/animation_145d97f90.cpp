@@ -7,9 +7,9 @@
 
 uint64_t class_146519cc0::vf31()
 {
-    sub_144ecf9d0(this);
+    sub_144ecf9d0(((struct class_1463ca1c0 *)(this)));
     if (this->f0x158_8 == 1) {
-        sub_1457d8f50((void *)this + 320);
+        sub_1457d8f50(((struct s_140406f40_0 *)(((char *)((void *)this)) + 320)));
     }
-    return sub_144ecf9b0();
+    return ((uint64_t)(sub_144ecf9b0()));
 }

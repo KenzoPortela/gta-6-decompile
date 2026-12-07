@@ -34,11 +34,11 @@ int8_t class_146601250::vf4(struct s_14004dc20_0 *a2)
             v3 = 0;
             return (uint8_t)(uint64_t)v2 & v3;
         }
-        v5 = (struct s_145e506e0_33 *)sub_144f3ea40(v4->f0x650_64, 442);
+        v5 = (struct s_145e506e0_33 *)sub_144f3ea40(((struct class_146628a10 *)(v4->f0x650_64)), 442);
         if (v5 == NULL) {
             v2 = v5;
         } else {
-            v6 = (struct s_145e506e0_33 *)sub_14151de00(v5);
+            v6 = (struct s_145e506e0_33 *)sub_14151de00(((struct class_14652e0f0 *)(v5)));
             if (v6 == NULL) {
                 v2 = v6;
             } else {

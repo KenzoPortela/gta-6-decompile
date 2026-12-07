@@ -7,6 +7,6 @@
 struct class_146398a50 *class_146398a50::ctor()
 {
     ((struct class_1463985b0 *)((struct class_1463985b0 *)this))->ctor(10);
-    this->vt = (void *)&g_146398a50;
+    this->vt = ((struct class_146398a50_vtbl *)((void *)&g_146398a50));
     return this;
 }

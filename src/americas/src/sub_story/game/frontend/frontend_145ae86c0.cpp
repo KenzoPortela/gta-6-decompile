@@ -9,8 +9,8 @@
 
 void sub_145ae86c0(void)
 {
-    sub_145ae8700(sub_144fc99c0(0, 0), 0);
-    sub_141cff250(&g_1471bfa60);
+    ((void (*)(FD_ANYARGS))sub_145ae8700)(sub_144fc99c0(0, 0), 0);
+    sub_141cff250(((struct class_146187d60 *)(&g_1471bfa60)));
     *(ptr_u *)&g_1471bfa58 = (void *)&g_1471bfa60;
     return;
 }

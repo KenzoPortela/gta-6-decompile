@@ -36,7 +36,7 @@ void sub_145eb4450(void)
         for (;;) {
             v11 = *(uint64_u *)(v7 + v8);
             if (v11 != 0) {
-                sub_144d9c130(v11, 40);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v11, 40);
                 v10 = *(uint16_u *)&g_147c26070;
                 v7 = *(ptr_u *)&g_147c26068;
             }

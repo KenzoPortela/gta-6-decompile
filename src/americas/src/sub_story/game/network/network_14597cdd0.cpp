@@ -18,12 +18,12 @@ struct class_14655d770 *class_14655d770::ctor(uint32_t a2, uint32_t a3, uint16_t
     v1 = a5;
     v2 = (struct s_14597cdd0_32 *)a6;
     ((struct class_14655d540 *)((struct class_14655d540 *)this))->ctor();
-    this->vt = (void *)&g_14655d5b0;
+    this->vt = ((struct class_14655d770_vtbl *)((void *)&g_14655d5b0));
     this->f0x318_32 = 0;
-    sub_145347870((void *)this + 800);
-    this->vt = (void *)&g_14655d770;
+    sub_145347870(((struct s_1408a0000_0 *)(((char *)((void *)this)) + 800)));
+    this->vt = ((struct class_14655d770_vtbl *)((void *)&g_14655d770));
     *(v256_u *)local_58 = *(v256_u *)v2;
     *(uint64_u *)&local_58[32] = v2->f0x20_64;
-    sub_14597ce70(this, a2, a3, a4, v1, local_58);
+    sub_14597ce70(((struct class_14655d5b0 *)(this)), a2, a3, a4, v1, ((uint64_t)(local_58)));
     return this;
 }

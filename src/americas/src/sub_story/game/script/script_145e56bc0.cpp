@@ -6,5 +6,5 @@
 
 uint64_t class_14662a4c0::vf33()
 {
-    return sub_14068ae90((void *)this + 104);
+    return sub_14068ae90(((struct s_1402249b0_0 *)(((char *)((void *)this)) + 104)));
 }

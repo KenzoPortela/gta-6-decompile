@@ -29,7 +29,7 @@ int8_t sub_145c0d6d0(struct s_145c0d6d0_0 *a1, uint32_t a2, uint32_t a3, uint32_
     if (v11 != NULL && v11->f0x1c_32 != 0) {
         v12 = a1->f0x110_32;
         v13 = VCALL(a1, 7)(a1);
-        sub_1402675a0(VCALL(a1, 8)(a1), 1, __noarg, 704, 0x37a7414a, 51, (uint32_t)v13, v12);
+        ((uint64_t (*)(FD_ANYARGS))sub_1402675a0)(VCALL(a1, 8)(a1), 1, __noarg, 704, 0x37a7414a, 51, (uint32_t)v13, v12);
     } else if ((uint8_t)sub_141dfde90((void *)a1 + 288, a2, a3, a4, v2, v3, v4, v5, v6, v7, v10, v8, v9) != 0) {
         a1->f0x2838_64 = v1->f0x10_64;
         *(uint128_u *)&a1->f0x2828_64 = *(uint128_u *)v1;

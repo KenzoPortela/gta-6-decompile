@@ -12,8 +12,8 @@ struct class_14671a208 *class_14671a208::ctor(struct class_14671a208 *a2)
     uint64_t v4;
 
     this->f0x8_32 = a2->f0x8_32;
-    this->vt = (void *)&g_14671a208;
-    v1 = (void *)this + 32;
+    this->vt = ((struct class_14671a208_vtbl *)((void *)&g_14671a208));
+    v1 = ((char *)((void *)this)) + 32;
     this->f0x18_64 = (uint64_t)v1;
     this->f0x10_64 = 1;
     v2 = a2->f0x14_32;

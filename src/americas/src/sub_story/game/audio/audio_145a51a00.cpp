@@ -33,18 +33,18 @@ struct s_145a51a40_0 *sub_145a51a40(struct s_145a51a40_0 *a1)
     a1->f0x10_32 = 0;
     a1->f0x1c_64 = 0x1000003e8;
     a1->f0x24_32 = 0;
-    v1 = (void *)a1 + 64;
+    v1 = ((char *)((void *)a1)) + 64;
     a1->f0x30_64 = (uint64_t)v1;
     *(uint64_u *)v1 = 0x8080808080808080;
-    *(uint64_u *)(v1 + 8) = 0x8080808080808080;
+    *(uint64_u *)(((char *)(v1)) + 8) = 0x8080808080808080;
     ((struct class_146205e28 *)((struct class_146205e28 *)((uint64_t)a1 + 336)))->ctor();
     return a1;
 }
 
 struct class_146205e28 *class_146205e28::ctor()
 {
-    sub_141c9bf90(this);
-    this->vt = (void *)&g_146205e28;
+    sub_141c9bf90(((struct class_146187b70 *)(this)));
+    this->vt = ((struct class_146205e28_vtbl *)((void *)&g_146205e28));
     this->f0x30_64 = 0xffffffffffffffff;
     return this;
 }

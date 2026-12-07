@@ -124,7 +124,7 @@ void sub_145d51a70(struct s_145d51a70_0 *a1, struct s_145d51a70_1 *a2)
                         do {
                             v33 = *(uint32_u *)v30;
                             sub_1401807d0(local_68, 0xeda60da2, v33, 0xd609028b);
-                            v34 = sub_143311cd0(local_68, 162);
+                            v34 = ((uint64_t (*)(FD_ANYARGS))sub_143311cd0)(local_68, 162);
                             if (v29 != 0) {
                                 v35 = (uint8_t)v33 & 0x7f;
                                 v36 = v33 >> 7;
@@ -266,7 +266,7 @@ void sub_145d51a70(struct s_145d51a70_0 *a1, struct s_145d51a70_1 *a2)
                 }
                 if (v69 == 25) {
                     sub_1401807d0(local_68, 0xbb8d6a51, a2->f0x14_32, 0xd609028b);
-                    if ((uint8_t)sub_141912460(local_68, 81)   != 0) {
+                    if ((uint8_t)((uint64_t (*)(FD_ANYARGS))sub_141912460)(local_68, 81)   != 0) {
                         return;
                     }
                     sub_1457dd180(local_68, 1);

@@ -26,7 +26,7 @@ void sub_145ba61f0(void)
     struct s_1401bd1f0_0 *v2;
     int64_t v3;
 
-    ((struct class_14658fe50 *)((struct class_14658fe50 *)&g_1484208c0))->ctor("BvhDrawableStore", 15, 1, 0, 6);
+    ((struct class_14658fe50 *)((struct class_14658fe50 *)&g_1484208c0))->ctor(((void *)("BvhDrawableStore")), 15, 1, 0, 6);
     *(ptr_u *)&g_1484208c0 = (void *)&g_1461d1af0;
     *(uint64_u *)&g_148420918 = 0;
     sub_141a625a0();
@@ -40,7 +40,7 @@ void sub_145ba61f0(void)
         v2 = (struct s_1401bd1f0_0 *)&g_148420930;
     }
     sub_1401bd1f0(v2, v1, v3);
-    sub_145978830(&g_148420940);
+    sub_145978830(((struct s_1417c8b30_0 *)(&g_148420940)));
     *(uint8_t *)&g_148420968 = 0;
     return;
 }

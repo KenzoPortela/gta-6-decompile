@@ -63,9 +63,9 @@ struct s_145c24140_0 *sub_145c24140(struct s_145c24140_0 *a1)
 {
     *(uint128_u *)a1 = 0;
     a1->f0x10_32 = 0;
-    *(v256_u *)((void *)a1 + 23) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)a1)) + 23) = v256(0, 0, 0, 0);
     a1->f0x34_64 = 0;
-    *(v256_u *)((void *)a1 + 63) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)a1)) + 63) = v256(0, 0, 0, 0);
     a1->f0x5f_8 = 0;
     a1->f0x48_64 = 127;
     a1->f0x40_64 = 0xffffffff00000000;
@@ -94,7 +94,7 @@ struct class_1462f8f10 *class_1462f8f10::ctor()
         v1 = v1 + 1;
         v2 = v2 - 1;
     } while (v1 != 9);
-    this->vt = (void *)&g_146727710;
+    this->vt = ((struct class_1462f8f10_vtbl *)((void *)&g_146727710));
     this->f0x8_32 = 0x1143b9b3;
     sub_141279100(this, local_16, 4);
     if (*(uint8_t *)&local_48[49] == 1) {
@@ -104,8 +104,8 @@ struct class_1462f8f10 *class_1462f8f10::ctor()
             v4 = v4 + 1;
         } while (v4 != 0);
     }
-    this->vt = (void *)&g_1462f8f10;
-    *(uint128_u *)((void *)this + 60) = 0;
+    this->vt = ((struct class_1462f8f10_vtbl *)((void *)&g_1462f8f10));
+    *(uint128_u *)(((char *)((void *)this)) + 60) = 0;
     this->f0x4c_32 = 0;
     return this;
 }
@@ -127,7 +127,7 @@ struct class_1462f8c80 *class_1462f8c80::ctor()
         v1 = v1 + 1;
         v2 = v2 - 1;
     } while (v2 != 0);
-    this->vt = (void *)&g_146727710;
+    this->vt = ((struct class_1462f8c80_vtbl *)((void *)&g_146727710));
     this->f0x8_32 = 0x62c2979f;
     sub_141279100(this, local_14, 4);
     if (*(uint8_t *)&local_20[11] == 1) {
@@ -137,7 +137,7 @@ struct class_1462f8c80 *class_1462f8c80::ctor()
             v3 = v3 + 1;
         } while (v3 != 0);
     }
-    this->vt = (void *)&g_1462f8c80;
+    this->vt = ((struct class_1462f8c80_vtbl *)((void *)&g_1462f8c80));
     this->f0x58_64 = 0;
     this->f0x60_32 = 0;
     this->f0x68_64 = 0;
@@ -160,7 +160,7 @@ struct class_1462f94a0 *class_1462f94a0::ctor()
         *(uint8_t *)(v2 + 45) = (uint8_t)(v1 - 84) ^ *(uint8_t *)(v2 + 32);
         v1 = v1 + 1;
     } while (v1 != 12);
-    this->vt = (void *)&g_146727710;
+    this->vt = ((struct class_1462f94a0_vtbl *)((void *)&g_146727710));
     this->f0x8_32 = 0x6ee79a66;
     sub_141279100(this, local_1b, 4);
     if (*(uint8_t *)&local_48[44] == 1) {
@@ -170,20 +170,20 @@ struct class_1462f94a0 *class_1462f94a0::ctor()
             v3 = v3 + 1;
         } while (v3 != 0);
     }
-    this->vt = (void *)&g_1462f94a0;
+    this->vt = ((struct class_1462f94a0_vtbl *)((void *)&g_1462f94a0));
     this->f0x18_64 = 0;
     this->f0x20_32 = 0;
     this->f0x10_8 = 1;
     this->f0x108_64 = 0;
     this->f0x110_32 = 0;
-    *(v256_u *)((void *)this + 72) = v256(0, 0, 0, 0);
-    *(v256_u *)((void *)this + 40) = v256(0, 0, 0, 0);
-    *(v256_u *)((void *)this + 96) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)this)) + 72) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)this)) + 40) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)this)) + 96) = v256(0, 0, 0, 0);
     this->f0x100_8 = 1;
     this->f0x118_32 = 0;
-    *(uint128_t *)((void *)this + 288) = 0;
-    *(uint64_u *)((void *)this + 304) = 0x3f8000003f800000;
-    *(uint64_u *)((void *)this + 312) = 0x3f8000003f800000;
+    *(uint128_t *)(((char *)((void *)this)) + 288) = 0;
+    *(uint64_u *)(((char *)((void *)this)) + 304) = 0x3f8000003f800000;
+    *(uint64_u *)(((char *)((void *)this)) + 312) = 0x3f8000003f800000;
     return this;
 }
 
@@ -202,7 +202,7 @@ struct class_1462f94c0 *class_1462f94c0::ctor()
         *(uint8_t *)(v2 + 46) = (uint8_t)(v1 + 121) ^ *(uint8_t *)(v2 + 32);
         v1 = v1 + 1;
     } while (v1 != 13);
-    this->vt = (void *)&g_146727710;
+    this->vt = ((struct class_1462f94c0_vtbl *)((void *)&g_146727710));
     this->f0x8_32 = 0x6ee79a66;
     sub_141279100(this, local_1a, 4);
     if (*(uint8_t *)&local_48[45] == 1) {
@@ -212,20 +212,20 @@ struct class_1462f94c0 *class_1462f94c0::ctor()
             v3 = v3 + 1;
         } while (v3 != 0);
     }
-    this->vt = (void *)&g_1462f94c0;
+    this->vt = ((struct class_1462f94c0_vtbl *)((void *)&g_1462f94c0));
     this->f0x18_64 = 0;
     this->f0x20_32 = 0;
     this->f0x10_8 = 1;
     this->f0x108_64 = 0;
     this->f0x110_32 = 0;
-    *(v256_u *)((void *)this + 72) = v256(0, 0, 0, 0);
-    *(v256_u *)((void *)this + 40) = v256(0, 0, 0, 0);
-    *(v256_u *)((void *)this + 96) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)this)) + 72) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)this)) + 40) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)this)) + 96) = v256(0, 0, 0, 0);
     this->f0x100_8 = 1;
     this->f0x118_32 = 0;
-    *(uint128_t *)((void *)this + 288) = 0;
-    *(uint64_u *)((void *)this + 304) = 0x3f8000003f800000;
-    *(uint64_u *)((void *)this + 312) = 0x3f8000003f800000;
+    *(uint128_t *)(((char *)((void *)this)) + 288) = 0;
+    *(uint64_u *)(((char *)((void *)this)) + 304) = 0x3f8000003f800000;
+    *(uint64_u *)(((char *)((void *)this)) + 312) = 0x3f8000003f800000;
     return this;
 }
 
@@ -247,8 +247,8 @@ struct class_1462f91f0 *class_1462f91f0::ctor()
         v1 = v1 + 1;
         v2 = v2 - 1;
     } while (v1 != 10);
-    this->vt = (void *)&g_146727710;
-    *(uint32_u *)((void *)this + 8) = 0x11c6244a;
+    this->vt = ((struct class_1462f91f0_vtbl *)((void *)&g_146727710));
+    *(uint32_u *)(((char *)((void *)this)) + 8) = 0x11c6244a;
     sub_141279100(this, local_15, 4);
     if (*(uint8_t *)&local_48[50] == 1) {
         v4 = 0xfffffffffffffff6;
@@ -257,14 +257,14 @@ struct class_1462f91f0 *class_1462f91f0::ctor()
             v4 = v4 + 1;
         } while (v4 != 0);
     }
-    this->vt = (void *)&g_1462f91f0;
+    this->vt = ((struct class_1462f91f0_vtbl *)((void *)&g_1462f91f0));
     this->f0x40_32 = 0;
     this->f0x50_64 = 0;
     this->f0x58_32 = 0;
     this->f0x48_8 = 1;
     this->f0x78_64 = 0;
     this->f0x80_32 = 0;
-    *(uint128_u *)((void *)this + 96) = 0;
+    *(uint128_u *)(((char *)((void *)this)) + 96) = 0;
     this->f0x70_8 = 1;
     this->f0x88_64 = (uint64_t)&g_14671a010;
     this->f0x90_64 = 0;

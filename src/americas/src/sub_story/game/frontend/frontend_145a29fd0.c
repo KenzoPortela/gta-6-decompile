@@ -10,7 +10,7 @@ void sub_145a29fd0(void)
 {
     *(uint64_u *)&g_147b9a2e8 = sub_141adcc20("water_hierarchical_transmittance_occluders", 0);
     *(uint16_u *)&g_147b9a2f0 = (uint16_t)sub_1408e8930(0xa60170d6, 0);
-    sub_145a2a010(214); return;
+    ((void (*)(FD_ANYARGS))sub_145a2a010)(214); return;
 }
 
 void sub_145a2a010(void)

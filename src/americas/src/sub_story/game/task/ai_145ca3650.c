@@ -28,5 +28,5 @@ void sub_145ca3650(struct s_145ca3650_0 *a1)
     if (v3 != 0) {
         sub_144d9c130(v3);
     }
-    sub_144d9c130(a1, 80); return;
+    ((void (*)(FD_ANYARGS))sub_144d9c130)(a1, 80); return;
 }

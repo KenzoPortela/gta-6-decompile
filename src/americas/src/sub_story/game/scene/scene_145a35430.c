@@ -121,7 +121,7 @@ void sub_145a35670(struct s_145a35670_0 *a1)
     uint32_t local_14;
 
     sub_144ec8b40();
-    sub_144fc2180(0, "persistent_assets/busy_spinner",   &v1);
+    ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, "persistent_assets/busy_spinner",   &v1);
     v2 = sub_14169da90((uint32_t)v1);
     sub_141baef90((void *)a1 + 56, v2 == 0 ? v2 : v2 + 216);
     if (a1->f0x40_64 == 0) {
