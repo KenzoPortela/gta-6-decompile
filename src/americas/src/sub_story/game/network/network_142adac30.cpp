@@ -49,7 +49,7 @@ uint64_t class_146324510::vf2(struct s_1400152e0_32 *a2)
                         goto L_b11;
                     }
                     v17 = v1 << 4;
-                    if (v16 == v17) {
+                    if (__builtin_expect(!!(v16 == v17), 0)) {
                         v4 = v16;
                         v3 = v16;
                         goto L_b11;
@@ -89,7 +89,7 @@ L_b11:
     v23 = ((struct s_142adac30_32 *)(*(ptr_u *)v22));
     v24 = (struct s_142adac30_33 *)this->f0xf6a0_64;
     v25 = (struct s_142adac30_34 *)v23->f0x20_64;
-    if (v25 == NULL) {
+    if (__builtin_expect(!!(v25 == NULL), 1)) {
         v26 = v23->f0x18_64 != 0;
         v21 = (v21 & 0xffffffffffffff00) | v26;
         if ((((void *)v24 == v23) | v26) != 1) {
@@ -101,21 +101,21 @@ L_b11:
     if ((void *)v24 != v23) {
         v28 = (struct s_142adac30_35 *)this->f0xf6a8_64;
         if ((void *)v28 == v23) {
-            this->f0xf6a8_64 = v28->f0x20_64;
             v23->f0x20_64 = 0;
+            this->f0xf6a8_64 = v28->f0x20_64;
             v29 = (struct s_142adac30_35 *)this->f0xf6a8_64;
             if (v29 != NULL) {
                 v29->f0x18_64 = 0;
             }
         } else {
             v30 = (struct s_142adac30_36 *)v23->f0x18_64;
-            v25->f0x18_64 = (uint64_t)v30;
             v30->f0x20_64 = v23->f0x20_64;
+            v25->f0x18_64 = (uint64_t)v30;
             *(uint128_u *)&v23->f0x18_64 = 0;
         }
     } else {
-        this->f0xf6a0_64 = v24->f0x18_64;
         v23->f0x18_64 = 0;
+        this->f0xf6a0_64 = v24->f0x18_64;
         v31 = (struct s_142adac30_33 *)this->f0xf6a0_64;
         if (v31 == NULL) {
             this->f0xf6a8_64 = 0;

@@ -11,7 +11,7 @@ void sub_1455c5ef0(struct s_1455c5ef0_0 *a1)
     a1->f0x68_f32 = a1->f0x68_f32 + *(float_u *)&g_14abbef4c;
     v1 = *(uint32_u *)&g_1492e0e48;
     v2 = atomic_and32((uint64_t)&a1->f0x14_32, v1);
-    if (a1->f0x60_8 == 1) {
+    if (__builtin_expect(!!(a1->f0x60_8 == 1), 0)) {
         v3 = *(uint32_u *)&g_1492e0e4c;
         v4 = atomic_and32((uint64_t)&a1->f0x14_32, v3);
         return;

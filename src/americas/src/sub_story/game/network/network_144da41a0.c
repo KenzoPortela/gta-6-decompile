@@ -11,7 +11,7 @@ void sub_144da41a0(void *a1, struct s_144da41a0_1 *a2)
 int32_t sub_144da41c0(void *a1, void *a2)
 {
     uint64_t v1, v2, v3, v7;
-    uint32_t v4, v5;
+    int32_t v4, v5;
     bool v6;
 
     for (;;) {

@@ -11,7 +11,7 @@ uint64_t class_146480630::vf6(struct s_140007b80_0 *a2)
     uint64_t v3, v4, v5, v6, v7;
 
     v1 = this->f0x30_16;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         return v1;
     }
     v2 = (void *)this->f0x28_64;

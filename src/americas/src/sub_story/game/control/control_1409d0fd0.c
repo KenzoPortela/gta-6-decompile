@@ -45,14 +45,14 @@ void *sub_1409d0fd0(struct class_1466279e0 *a1)
     VCALL(v6, 3)(v6, 0x49b5427);
     v7 = (void *)sub_144da31b0(v1);
     v8 = a1->f0x1b4_f32;
-    if (v8 > 0.0f) {
+    if (__builtin_expect(!!(v8 > 0.0f), 0)) {
         exp2f(f32_fma(v8, 11.513367f, -11.513367f));
     }
     v9 = *(ptr_u *)v7;
     VTCALL(v9, 3)(v7, 0x9b7d5696, v9);
     v10 = (void *)sub_144da31b0(v1);
     v11 = a1->f0x1b8_f32;
-    if (v11 > 0.0f) {
+    if (__builtin_expect(!!(v11 > 0.0f), 0)) {
         exp2f(f32_fma(v11, 11.513367f, -11.513367f));
     }
     v12 = *(ptr_u *)v10;

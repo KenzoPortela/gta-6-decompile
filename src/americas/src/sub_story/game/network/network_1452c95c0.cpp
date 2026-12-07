@@ -14,7 +14,7 @@ void class_1465e67d0::dtor()
 
     this->vt = ((struct class_1465e67d0_vtbl *)((void *)&g_1465e67d0));
     v1 = (struct s_1452c95c0_32 *)this->f0x28_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v2 = atomic_add32((uint64_t)&v1->f0x10_32, 0xffffffff);
         if (v2 == 1) {
             VCALL(v1, 0)(v1, 1);

@@ -51,7 +51,7 @@ int32_t class_1463536a0::sub_140216940(uint8_t a2)
         v2 = 5;
     } else {
         v3 = this->f0x21e_8;
-        if ((v3 & 0x10) != 0) {
+        if (__builtin_expect(!!((v3 & 0x10) != 0), 0)) {
             this->f0x21e_8 = v3 & 0xef;
             v2 = 5;
         } else {

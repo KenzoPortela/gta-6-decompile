@@ -14,9 +14,9 @@ int32_t sub_1419cb210(void *a1, struct s_1419cb210_1 *a2)
 {
     struct s_1419cb310_0 *v1;
 
-    if (a1 != NULL && a2 != NULL) {
+    if (__builtin_expect(!!(a1 != NULL && a2 != NULL), 1)) {
         v1 = (struct s_1419cb310_0 *)sub_1419cb2a0(a2->f0x9c_32);
-        if (v1 == NULL) {
+        if (__builtin_expect(!!(v1 == NULL), 0)) {
             sub_14052a0c0(*(uint64_u *)&g_14ab56e30, a2, a2->f0xc0_16, 44, 1, 1, 1, 1, 5);
             v1 = (struct s_1419cb310_0 *)sub_1419cb2a0(a2->f0x9c_32);
             if (v1 == NULL) {
@@ -32,7 +32,7 @@ void *sub_1419cb2a0(uint32_t a1)
 {
     uint64_t v1, v5;
     uint32_t v2;
-    uint8_t v3;
+    int8_t v3;
     uint16_t v4;
 
     v1 = (uint64_t)((a1 >> 17) & 0x1f) * 568;

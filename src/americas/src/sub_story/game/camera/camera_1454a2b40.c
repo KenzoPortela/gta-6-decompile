@@ -16,7 +16,7 @@ void *sub_1454a2b40(void *a1)
     struct s_1454a2b40_33 *v11;
 
     v1 = *(uint16_u *)&g_149eddcb8;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 1)) {
         v2 = *(uint128_t *)a1;
         v3 = *(ptr_u *)&g_149eddcb0;
         v4 = ((uint32_t)v1 << 4) + (uint64_t)v3;
@@ -40,7 +40,7 @@ void *sub_1454a2b40(void *a1)
                     v17 = v_shuffle32x4(v_fmul32x4(v16, v16), 0, 0, 1, 2, 7);
                     v18 = v_fadd32x4(v_shuffle32x4(v17, v17, 0, 2, 4, 6), v_shuffle32x4(v17, v17, 1, 3, 5, 7));
                     v19 = as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v18, v18, 0, 2, 4, 6), v_shuffle32x4(v18, v18, 1, 3, 5, 7)));
-                    if (v5 > v19) {
+                    if (__builtin_expect(!!(v5 > v19), 0)) {
                         v5 = v19;
                         v6 = (void *)v11;
                     }

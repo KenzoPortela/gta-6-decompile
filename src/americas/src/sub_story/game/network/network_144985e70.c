@@ -26,8 +26,8 @@ struct s_144985eb0_0 *sub_144985eb0(struct s_144985eb0_0 *a1)
 {
     v256_t v1;
 
-    v1 = *(v256_t *)&g_146182b60;
     *(v256_u *)a1 = *(v256_t *)&g_146182b00;
+    v1 = *(v256_t *)&g_146182b60;
     *(v256_u *)((void *)a1 + 32) = *(v256_t *)&g_146182b20;
     *(uint64_u *)((void *)a1 + 64) = 0x3e8000003e4ccccd;
     *(uint64_u *)((void *)a1 + 72) = 0x3df5c28f3dcccccd;

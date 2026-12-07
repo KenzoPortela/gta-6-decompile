@@ -11,7 +11,7 @@ int8_t sub_140bb7980(struct s_140bb7980_0 *a1, struct s_140bb7980_1 *a2, uint64_
     void *v12, *v13, *v17, *v18;
 
     v1 = a2->f0x0_64;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return 0;
     }
     v2 = a2->f0x8_64;
@@ -24,7 +24,7 @@ int8_t sub_140bb7980(struct s_140bb7980_0 *a1, struct s_140bb7980_1 *a2, uint64_
         v5 = v4;
         v6 = 0;
         for (;;) {
-            if (v5->f0x8_64 == v2 && v5->f0x0_64 == v1) {
+            if (__builtin_expect(!!(v5->f0x8_64 == v2 && v5->f0x0_64 == v1), 0)) {
                 if (v5->f0x18_8 == 1) {
                     v7 = v5->f0x10_64;
                     if (v7 == 0) {
@@ -34,7 +34,7 @@ int8_t sub_140bb7980(struct s_140bb7980_0 *a1, struct s_140bb7980_1 *a2, uint64_
                     *(uint64_u *)a4 = *(uint64_u *)a4 - v7;
                     *(uint64_u *)((void *)v4 + v8 + 16) = a3;
                     v9 = a2->f0x0_64;
-                    if (v9 == 0) {
+                    if (__builtin_expect(!!(v9 == 0), 1)) {
                         *(uint8_t *)((void *)v4 + v8 + 24) = 0;
                         return 1;
                     }

@@ -86,7 +86,7 @@ __regs_t sub_145af5850(struct s_145af5850_0 *a1, uint32_t a2)
         break;
     case 1:
         v3 = (void *)a1 + 32;
-        if (a1->f0x30_16 != 0) {
+        if (__builtin_expect(!!(a1->f0x30_16 != 0), 0)) {
             v12 = v3;
             v13 = 0;
             do {
@@ -113,7 +113,7 @@ __regs_t sub_145af5850(struct s_145af5850_0 *a1, uint32_t a2)
         break;
     case 2:
         v3 = (void *)a1 + 56;
-        if (a1->f0x48_16 != 0) {
+        if (__builtin_expect(!!(a1->f0x48_16 != 0), 0)) {
             v17 = v3;
             v18 = 0;
             do {
@@ -131,7 +131,7 @@ __regs_t sub_145af5850(struct s_145af5850_0 *a1, uint32_t a2)
             } while (v18 != 0 || v17 != NULL);
         }
         v21 = a1->f0x40_64;
-        if (v21 != 0) {
+        if (__builtin_expect(!!(v21 != 0), 0)) {
             ((void (*)(FD_ANYARGS))sub_144d9c130)(v21,   &xmm0);
         }
         v9 = (void *)a1 + 64;
@@ -155,8 +155,8 @@ __regs_t sub_145af5850(struct s_145af5850_0 *a1, uint32_t a2)
                         }
                         v28 = v26 + 1;
                         v29 = v28 >= v25->f0x10_16;
-                        v30 = v29 ? 0 : v28;
                         v25 = v29 ? NULL : v25;
+                        v30 = v29 ? 0 : v28;
                         v26 = v30;
                     } while (v26 != 0 || v25 != NULL);
                 }
@@ -164,7 +164,7 @@ __regs_t sub_145af5850(struct s_145af5850_0 *a1, uint32_t a2)
                 v32 = v31 >= v22->f0x10_16;
                 v22 = v32 ? NULL : v22;
                 v33 = v32 ? 0 : v31;
-                if (v33 != 0) {
+                if (__builtin_expect(!!(v33 != 0), 1)) {
                     v23 = v33;
                     continue;
                 }
@@ -194,7 +194,7 @@ __regs_t sub_145af5850(struct s_145af5850_0 *a1, uint32_t a2)
                 v39 = v38 >= v34->f0x10_16;
                 v40 = v39 ? 0 : v38;
                 v34 = v39 ? NULL : v34;
-                if (v40 != 0) {
+                if (__builtin_expect(!!(v40 != 0), 1)) {
                     v35 = v40;
                     continue;
                 }

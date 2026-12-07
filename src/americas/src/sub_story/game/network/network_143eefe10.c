@@ -7,7 +7,7 @@ void sub_143eefe10(uint64_t a1, void *a2, uint32_t a3)
     uint64_t v1, v2, v3;
     void *v4;
     uint128_t v5, v6, v7, v9, v11, v12, v14, v16, v17, v19, v21, v22, v23, v24;
-    uint16_t v8, v13, v15, v18, v20;
+    int16_t v8, v13, v15, v18, v20;
     uint32_t v10;
     v256_t v25, v26, v27, v28, v29, v30, v31, v32;
 

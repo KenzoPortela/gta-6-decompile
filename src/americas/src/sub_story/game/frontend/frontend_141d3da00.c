@@ -11,11 +11,11 @@ uint64_t sub_141d3da00(struct s_141d3da00_0 *a1, uint64_t a2)
     void *v3, *v6, *v9;
 
     v1 = a1->f0x4_32;
-    if (v1 < (uint32_t)a2) {
+    if (__builtin_expect(!!(v1 < (uint32_t)a2), 0)) {
         v2 = (uint32_t)a2;
         v3 = (void *)a1 + 76;
-        v4 = (v2 << 5) + (v2 << 6);
         v5 = ((uint64_t)v1 << 5) + ((uint64_t)v1 << 6);
+        v4 = (v2 << 5) + (v2 << 6);
         for (;;) {
             v6 = v3 + v5;
             *(v256_u *)(v6 - 60) = v256(0, 0, 0, 0);

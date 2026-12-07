@@ -5,9 +5,9 @@
 
 void *sub_145ea7d90(struct s_145ea7d90_0 *a1, uint32_t a2, uint64_t a3)
 {
-    if (a2 > 127) {
-        if (a2 > 2047) {
-            if (a2 > 0xffff) {
+    if (__builtin_expect(!!(a2 > 127), 0)) {
+        if (__builtin_expect(!!(a2 > 2047), 1)) {
+            if (__builtin_expect(!!(a2 > 0xffff), 0)) {
                 if (a3 >= 4) {
                     a1->f0x0_32 = insert128(insert128(insert128((uint128_t)(a2 >> 18), (uint8_t)(a2 >> 12) & 0x3f, 8, 8), (uint8_t)(a2 >> 6) & 0x3f, 16, 8), (uint8_t)a2 & 0x3f, 24, 8) | 0x808080f0;
                     return (void *)a1 + 4;

@@ -6,7 +6,7 @@
 
 uint64_t sub_143329900(struct s_143329900_0 *a1)
 {
-    uint32_t v1, v3, v4, v5;
+    int32_t v1, v3, v4, v5;
     void *v2;
     uint64_t v6, v7, v8;
     struct s_143329900_32 *v9;
@@ -14,8 +14,8 @@ uint64_t sub_143329900(struct s_143329900_0 *a1)
     bool v11;
 
     v1 = a1->f0x10_32;
-    v2 = (void *)a1->f0x18_64;
     v3 = v1 << 4;
+    v2 = (void *)a1->f0x18_64;
     if (v3 == 0) {
         v4 = 0;
     } else {

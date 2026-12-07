@@ -25,7 +25,7 @@ int8_t sub_14263ce70(uint64_t a1)
 
     v1 = *(ptr_u *)&g_14aae3b70;
     if (*(uint8_t *)(v1 + 428) != 1 || *(uint8_t *)&g_1476d19a0 == 1) {
-        if ((uint8_t)sub_144da4370((a1 & 0xffffffffffffff00) | *(uint8_t *)(v1 + 256)) == 0) {
+        if (__builtin_expect(!!((uint8_t)sub_144da4370((a1 & 0xffffffffffffff00) | *(uint8_t *)(v1 + 256)) == 0), 0)) {
             sub_14598a820();
         }
     }

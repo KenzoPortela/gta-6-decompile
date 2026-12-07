@@ -34,8 +34,8 @@ void sub_1456a01e2(struct s_1456a01e2_0 *a1, struct s_1456a01e2_1 *a2)
     v19 = (uint32_t)-(int32_t)v18;
     v20 = (uint64_t)-(int32_t)v18 & 0xffffffff00000000;
     v21 = (uint64_t)-(int32_t)v18 & 0xfffffffffffffffe;
-    v22 = v7 - v19;
     v23 = v7 < v19;
+    v22 = v7 - v19;
     v24 = v9 - v20 - v23;
     v25 = sbb_borrow_u64(v9, v20, v23);
     v26 = v11 - v21 - v25;

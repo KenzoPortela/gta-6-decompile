@@ -8,7 +8,7 @@
 int8_t sub_1436dc890(struct s_1436dc890_0 *a1, struct s_1436dc890_1 *a2, void *a3, void *a4, uint32_t a5)
 {
     uint64_t rax;
-    uint32_t v1;
+    int32_t v1;
     float v2;
     uint64_t v3;
     uint128_t v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14;

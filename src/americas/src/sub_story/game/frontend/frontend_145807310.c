@@ -9,7 +9,7 @@ void sub_145807310(struct s_145807310_0 *a1, struct s_145807310_1 *a2, uint8_t a
 {
     struct s_145807310_32 *v1;
 
-    if (a1 != NULL) {
+    if (__builtin_expect(!!(a1 != NULL), 0)) {
         sub_1432e9bd0(a1->f0x10_64, a3); return;
     }
     v1 = (struct s_145807310_32 *)a2->f0x10_64;

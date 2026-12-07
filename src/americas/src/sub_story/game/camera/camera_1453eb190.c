@@ -13,7 +13,7 @@ int8_t sub_1453eb190(uint32_t a1, uint32_t a2)
     if ((((int8_t)a1 < 0) & ((int8_t)a2 > -1)) != 0) {
         return v1;
     }
-    if (((uint8_t)a1 & 4) == 0 || !((a2 >> 17) & 1)) {
+    if (__builtin_expect(!!(((uint8_t)a1 & 4) == 0 || !((a2 >> 17) & 1)), 0)) {
         v1 = 0;
     }
     return v1;

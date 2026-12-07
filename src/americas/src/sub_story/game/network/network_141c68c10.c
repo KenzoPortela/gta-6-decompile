@@ -8,7 +8,7 @@ uint64_t sub_141c68c10(struct s_141c68c10_0 *a1, int32_t a2, uint32_t a3)
 {
     void *v1;
 
-    if ((a1->f0x14_8 & 4) != 0) {
+    if (__builtin_expect(!!((a1->f0x14_8 & 4) != 0), 0)) {
         v1 = (void *)a1->f0x28_64;
     } else {
         v1 = (void *)a1 + 40;

@@ -5,7 +5,7 @@
 
 int32_t sub_14243e6b0(struct s_14243e6b0_0 *a1)
 {
-    uint32_t v1;
+    int32_t v1;
     uint64_t v2, v3;
 
     v1 = a1->f0x4_32;

@@ -32,8 +32,8 @@ struct s_142651a40_0 *sub_142651a40(struct s_142651a40_0 *a1)
     uint16_t local_2c;
     uint16_t local_2a;
 
-    a1->f0xa_32 = 0;
     a1->f0x2_64 = 0;
+    a1->f0xa_32 = 0;
     a1->f0x0_16 = 4;
     sub_142651af0(&local_2a, 0.0, 0.0);
     a1->f0x2_16 = local_2a;

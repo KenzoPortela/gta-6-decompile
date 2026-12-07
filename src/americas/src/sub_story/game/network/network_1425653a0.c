@@ -14,7 +14,7 @@ int8_t sub_1425653a0(void *a1, uint64_t a2)
     struct s_1425653a0_38 *v6;
     struct s_1425653a0_40 *v7;
 
-    if (((uint64_t)1551 >> (a2 & 0x3f)) & 1) {
+    if (__builtin_expect(!!(((uint64_t)1551 >> (a2 & 0x3f)) & 1), 1)) {
         v1 = a1 + (int64_t)*(int32_u *)(g_14670ec90 + ((uint64_t)(uint32_t)a2 << 2)) * 40 + 136;
     } else {
         v1 = (struct s_1425653a0_32 *)&g_14ab6c948;

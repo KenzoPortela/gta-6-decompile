@@ -47,7 +47,7 @@ void sub_144be2a80(void *a1, uint32_t a2, void *a3, int32_t a4, uint64_t a5, uin
         return;
     }
     v3 = (struct s_140315fb0_0 *)sub_14531ddb0(v2->f0x9c_32);
-    if (v3 == NULL) {
+    if (__builtin_expect(!!(v3 == NULL), 0)) {
         return;
     }
     v4 = *(uint128_u *)a3;
@@ -66,7 +66,7 @@ void sub_144be2a80(void *a1, uint32_t a2, void *a3, int32_t a4, uint64_t a5, uin
     v7 = (void *)a5;
     v8 = ~(a4 >> 31) & a4;
     v9 = sub_144be2d50(a2, v5);
-    if (a2 - 3 > 1) {
+    if (__builtin_expect(!!(a2 - 3 > 1), 0)) {
         if (a2 != 1) {
             return;
         }
@@ -113,7 +113,7 @@ uint64_t sub_144be2d50(uint64_t a1, uint32_t a2)
 {
     uint64_t v1;
 
-    if ((uint32_t)(a1 - 3) > 1) {
+    if (__builtin_expect(!!((uint32_t)(a1 - 3) > 1), 0)) {
         if ((uint32_t)a1 == 1) {
             return ((a2 >> 3) & 1) | 0x20;
         }

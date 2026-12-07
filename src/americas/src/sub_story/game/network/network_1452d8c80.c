@@ -14,9 +14,9 @@ void sub_1452d8c80(struct s_1452d8c80_0 *a1, struct s_1452d8c80_1 *a2, uint64_t 
     v1 = a2->f0x8_64;
     v2 = *(uint64_u *)((void *)a1 + ((uint64_t)a1->f0x1f9_8 << 3) + 208);
     v3 = a2->f0x0_64;
-    if (v3 == 0) {
-        *(uint32_u *)local_1c = 0xffffffff;
+    if (__builtin_expect(!!(v3 == 0), 0)) {
         *(uint16_u *)&local_1c[4] = 0xffff;
+        *(uint32_u *)local_1c = 0xffffffff;
         ((fn_t)v1)(v2, local_1c, 1, 1);
     } else {
         *(uint32_u *)local_1c = 0xffffffff;
@@ -26,9 +26,9 @@ void sub_1452d8c80(struct s_1452d8c80_0 *a1, struct s_1452d8c80_1 *a2, uint64_t 
     v4 = a1->f0x108_64;
     v5 = a2->f0x0_64;
     v6 = a2->f0x8_64;
-    if (v5 == 0) {
-        *(uint32_u *)local_1c = 0xffffffff;
+    if (__builtin_expect(!!(v5 == 0), 0)) {
         *(uint16_u *)&local_1c[4] = 0xffff;
+        *(uint32_u *)local_1c = 0xffffffff;
         ((fn_t)v6)(v4, local_1c, 1, 1);
     } else {
         *(uint32_u *)local_1c = 0xffffffff;
@@ -39,9 +39,9 @@ void sub_1452d8c80(struct s_1452d8c80_0 *a1, struct s_1452d8c80_1 *a2, uint64_t 
     if (v7 != 0) {
         v8 = a2->f0x0_64;
         v9 = a2->f0x8_64;
-        if (v8 == 0) {
-            *(uint32_u *)local_1c = 0xffffffff;
+        if (__builtin_expect(!!(v8 == 0), 0)) {
             *(uint16_u *)&local_1c[4] = 0xffff;
+            *(uint32_u *)local_1c = 0xffffffff;
             ((fn_t)v9)(v7, local_1c, 1, 1);
         } else {
             *(uint32_u *)local_1c = 0xffffffff;
@@ -53,7 +53,7 @@ void sub_1452d8c80(struct s_1452d8c80_0 *a1, struct s_1452d8c80_1 *a2, uint64_t 
     if (v10 != 0) {
         v11 = a2->f0x0_64;
         v12 = a2->f0x8_64;
-        if (v11 == 0) {
+        if (__builtin_expect(!!(v11 == 0), 0)) {
             *(uint32_u *)local_16 = 0xffffffff;
             *(uint16_u *)&local_16[4] = 0xffff;
             ((fn_t)v12)(v10, local_16, 1, 1);
@@ -67,7 +67,7 @@ void sub_1452d8c80(struct s_1452d8c80_0 *a1, struct s_1452d8c80_1 *a2, uint64_t 
     if (v13 != 0) {
         v14 = a2->f0x0_64;
         v15 = a2->f0x8_64;
-        if (v14 == 0) {
+        if (__builtin_expect(!!(v14 == 0), 0)) {
             *(uint32_u *)local_16 = 0xffffffff;
             *(uint16_u *)&local_16[4] = 0xffff;
             ((fn_t)v15)(v13, local_16, 1, 1);

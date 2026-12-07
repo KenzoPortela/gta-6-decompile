@@ -9,7 +9,7 @@ int8_t class_1463da8e0::vf5()
     uint8_t v2;
 
     v1 = this->f0x30_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         v2 = 0;
     } else {
         v3 = v1 - 1;

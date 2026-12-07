@@ -111,7 +111,7 @@ int32_t class_1461ba540::vf21(void *a2)
     uint32_t local_38;
 
     local_78 = this->f0x98_32;
-    if (((uint8_t (*)(FD_ANYARGS))VCALL(a2, 0))(a2, &local_78)   == 0) {
+    if (__builtin_expect(!!(((uint8_t (*)(FD_ANYARGS))VCALL(a2, 0))(a2, &local_78)   == 0), 1)) {
         return 0;
     }
     if (this->f0xa1_8 != 1 || this->f0x3c_8 != 1) {
@@ -131,8 +131,8 @@ int32_t class_1461ba540::vf21(void *a2)
         v2 = local_7c;
         if (v2 != 0) {
             local_74 = v2;
-            *(uint32_u *)local_68 = 11;
             *(uint16_u *)&local_68[4] = 7681;
+            *(uint32_u *)local_68 = 11;
             *(uint32_u *)local_70 = 11;
             *(uint16_u *)&local_70[4] = 7681;
             sub_140592930(((struct s_14127ac00_0 *)(&local_38)), 4, ((uint64_t)local_68 & 0xffffffffffffff00) | 11, ((struct s_140063cc0_0 *)(local_70)), ((uint64_t)(&local_74)), 4, 11, ((uint64_t)(local_68)));

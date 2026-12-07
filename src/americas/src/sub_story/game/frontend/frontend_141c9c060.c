@@ -17,7 +17,7 @@ void sub_141c9c060(struct s_141c9c060_0 *a1)
         sub_1413cace0(a1, v2, 1);
     }
     v3 = (void *)a1->f0x130_64;
-    if (v3 != NULL) {
+    if (__builtin_expect(!!(v3 != NULL), 0)) {
         sub_1413cace0(a1, v3, 1); return;
     }
     return;

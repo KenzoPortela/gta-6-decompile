@@ -117,8 +117,8 @@ void sub_145432220(struct s_145432220_0 *a1)
     v85 = a1->f0x2a0_32;
     v86 = v_fmuladd32x4(v7, v_shuffle32x4(v82, v82, 0, 0, 0, 0), v_fmuladd32x4(v5, v_shuffle32x4(v79, v79, 0, 0, 0, 0), v_fmuladd32x4(v3, v_shuffle32x4(v76, v76, 0, 0, 0, 0), v_fmul32x4(v_shuffle32x4(v78, v78, 0, 0, 0, 0), v1))));
     v87 = a1->f0x2a8_32;
-    v88 = a1->f0x2bc_32;
     v89 = a1->f0x2b0_32;
+    v88 = a1->f0x2bc_32;
     v90 = v_fmuladd32x4(v7, v_shuffle32x4(v87, v87, 0, 0, 0, 0), v_fmuladd32x4(v5, v_shuffle32x4(v85, v85, 0, 0, 0, 0), v_fmuladd32x4(v3, v_shuffle32x4(v83, v83, 0, 0, 0, 0), v_fmul32x4(v_shuffle32x4(v80, v80, 0, 0, 0, 0), v1))));
     v91 = a1->f0x2b8_32;
     v92 = v_fmuladd32x4(v7, v_shuffle32x4(v91, v91, 0, 0, 0, 0), v_fmuladd32x4(v5, v_shuffle32x4(v89, v89, 0, 0, 0, 0), v_fmuladd32x4(v3, v_shuffle32x4(v88, v88, 0, 0, 0, 0), v_fmul32x4(v_shuffle32x4(v84, v84, 0, 0, 0, 0), v1))));

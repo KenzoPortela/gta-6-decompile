@@ -8,7 +8,7 @@ uint64_t sub_1451c44a0(void *a1, uint16_t a2, int32_t a3)
     void *v5;
     int32_t v6;
 
-    if (a3 == 0) {
+    if (__builtin_expect(!!(a3 == 0), 1)) {
         return 0xffffffff;
     }
     if (a2 == 0) {

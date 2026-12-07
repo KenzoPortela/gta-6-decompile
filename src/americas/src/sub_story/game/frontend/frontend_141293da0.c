@@ -13,7 +13,7 @@ void sub_141293da0(uint64_t a1, struct s_141293db0_0 *a2)
 
 struct s_141293db0_0 *sub_141293db0(struct s_141293db0_0 *a1)
 {
-    a1->f0x0_64 = 0xbf800000bf800000;
     a1->f0x8_64 = 0;
+    a1->f0x0_64 = 0xbf800000bf800000;
     return a1;
 }

@@ -25,7 +25,7 @@ void sub_1401395e0(struct s_144da31b0_0 *a1)
     struct s_1409519a0_0 *v1;
 
     v1 = (struct s_1409519a0_0 *)sub_144da31b0(a1);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_1409519a0(v1, 1, 0x7585d45d); return;
     }
     return;

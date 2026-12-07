@@ -22,12 +22,12 @@ int8_t class_1463ccc10::vf3(void *a2, uint128_t a3)
     v5 = as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v4, v4, 0, 2, 4, 6), v_shuffle32x4(v4, v4, 1, 3, 5, 7)));
     v6 = as_f32(rsqrtss(as_u32(v5)));
     v7 = this->f0x78_f32;
-    if (as_f32((uint32_t)a3) >= as_f32((uint32_t)-(int32_t)(1.1754944e-38f <= v5) & as_u32(f32_fma(f32_fma(v6 * v6 * v5, -0.5f, 0.5f), v6, v6) * v5)) + v7) {
+    if (__builtin_expect(!!(as_f32((uint32_t)a3) >= as_f32((uint32_t)-(int32_t)(1.1754944e-38f <= v5) & as_u32(f32_fma(f32_fma(v6 * v6 * v5, -0.5f, 0.5f), v6, v6) * v5)) + v7), 0)) {
         v8 = 1;
     } else {
         v9 = this->f0x74_f32;
         v10 = this->f0x70_32;
-        if ((uint8_t)sub_1457c50d0(v2, v_shuffle32x4(v2, v2, 1, 1, 3, 3), a3, v1, (uint32_t)(v1 >> 32), v7, ((uint64_t)(local_12c)), ((uint64_t)(&local_134)), ((uint64_t)(&local_130)), ((uint64_t)(&local_138))) == 0) {
+        if (__builtin_expect(!!((uint8_t)sub_1457c50d0(v2, v_shuffle32x4(v2, v2, 1, 1, 3, 3), a3, v1, (uint32_t)(v1 >> 32), v7, ((uint64_t)(local_12c)), ((uint64_t)(&local_134)), ((uint64_t)(&local_130)), ((uint64_t)(&local_138))) == 0), 0)) {
             v8 = 0;
         } else {
             local_13c = a3;

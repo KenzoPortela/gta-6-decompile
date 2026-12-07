@@ -47,13 +47,13 @@ void sub_143238bb0(int32_t a1, uint8_t a2, void *a3, uint64_t a4, uint32_t a5, u
                 v11 = (*(float_u *)(g_1498c13d4 + v9) >= 0.0f) | v10;
                 if (((~v11 | v10) & 1) != 0) goto continue_b10;
                 v12 = (void *)g_1498c13d0 + v9;
-                if (*(uint8_t *)v12 == 0) {
+                if (__builtin_expect(!!(*(uint8_t *)v12 == 0), 0)) {
                     *(uint32_u *)&g_1498c1420 = v8;
                     sub_145ed6a10(v12);
                     v7 = (sub_14073d690(0.0) & 0xffffffffffffff00) | 1;
                 }
             continue_b10:
-                if (v11 != 0) {
+                if (__builtin_expect(!!(v11 != 0), 1)) {
                     v6 = v8;
                     break;
                 }
@@ -74,7 +74,7 @@ L_b14:
         *(uint32_u *)(g_1498c13dc + v4) = *(uint32_u *)a3;
     }
     *(uint32_u *)(g_1498c13e0 + v4) = v1;
-    if (*(int32_u *)&g_1498c1420 <= v2) {
+    if (__builtin_expect(!!(*(int32_u *)&g_1498c1420 <= v2), 0)) {
         *(uint32_u *)&g_1498c1420 = v2;
         sub_145ed6a10(v5);
         sub_14073d690(0.0);
@@ -100,7 +100,7 @@ void sub_143238d40(void)
         v1 = 1;
     } else {
         if (!(*(float_u *)&g_1498c13d4 >= 0.0f)) {
-            if (!(*(float_u *)&g_1498c13d8 >= 0.0f)) {
+            if (__builtin_expect(!!(!(*(float_u *)&g_1498c13d8 >= 0.0f)), 0)) {
                 v1 = 0xffffffff;
                 *(uint32_u *)&g_1498c1420 = v1;
                 return;

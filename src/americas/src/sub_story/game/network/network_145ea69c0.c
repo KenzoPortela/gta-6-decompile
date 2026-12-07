@@ -11,7 +11,7 @@ int8_t sub_145ea69c0(void *a1, void *a2)
 
     *(uint64_u *)a2 = 0;
     v1 = *(uint8_t *)a1;
-    if (v1 == 45) {
+    if (__builtin_expect(!!(v1 == 45), 0)) {
         return 0;
     }
     local_20 = 0;
@@ -22,7 +22,7 @@ int8_t sub_145ea69c0(void *a1, void *a2)
     }
     v3 = _strtoui64(a1, &local_20, v2);
     v4 = (void *)local_20;
-    if (v4 != a1 && *(uint8_t *)v4 == 0) {
+    if (__builtin_expect(!!(v4 != a1 && *(uint8_t *)v4 == 0), 1)) {
         *(uint64_u *)a2 = v3;
         return 1;
     }

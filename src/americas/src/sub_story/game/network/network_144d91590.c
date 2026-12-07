@@ -17,7 +17,7 @@ void sub_144d91590(struct s_144d91590_0 *a1)
     uint128_t xmm12;
     uint128_t xmm10;
     struct s_144d91590_32 *v1;
-    uint32_t v2, v4, v5, v127, v131;
+    int32_t v2, v4, v5, v127, v131;
     void *v3, *v17, *v130;
     uint64_t v6, v7, v8, v13, v16, v21, v22, v23, v27, v28, v29, v32, v42, v43, v45, v46, v53, v56, v57,
         v62, v76, v77, v78, v81, v82, v83, v86, v95, v96, v98, v99, v105, v108, v109, v114, v128, v129;
@@ -44,7 +44,7 @@ void sub_144d91590(struct s_144d91590_0 *a1)
     VTCALL(v3, 0)(a1, sub_140004380);
 L_b6:
     v4 = a1->f0x40_32;
-    if (v4 == 4) {
+    if (__builtin_expect(!!(v4 == 4), 0)) {
         a1->f0x7c_32 = 4;
         v5 = a1->f0x3c_32;
         if (v5 == 4) {
@@ -56,7 +56,7 @@ L_b6:
         v7 = (uint64_t)sub_144d92250;
     } else {
         if (v4 != 2) {
-            if (v4 != 1) {
+            if (__builtin_expect(!!(v4 != 1), 0)) {
                 if (v4 != a1->f0x3c_32) goto L_144d91eb2;
                 a1->f0x7c_32 = a1->f0x38_32;
                 v8 = (uint64_t)sub_144d921e0;
@@ -408,8 +408,8 @@ void sub_144d920a0(struct s_144d920a0_0 *a1)
         v6 = v6 + 91881;
         v7 = v7 + 4;
         v8 = v8 + 116130;
-        v9 = v9 - 0xb6d2;
         v10 = v10 - 0x581a;
+        v9 = v9 - 0xb6d2;
     } while (v7 != 1024);
     return;
 }

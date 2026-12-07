@@ -7,7 +7,7 @@ void sub_1440e4670(void *a1, struct s_1440e4670_1 *a2)
 {
     v256_t v1, v2;
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 0)) {
         *(v256_u *)((void *)a2 + 32) = v256(0, 0, 0, 0);
         *(v256_u *)a2 = v256(0, 0, 0, 0);
         a2->f0x40_32 = 0xbf800000;

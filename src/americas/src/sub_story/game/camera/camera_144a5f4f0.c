@@ -17,7 +17,7 @@ void sub_144a5f4f0(uint32_t a1, uint32_t a2)
     v1 = (uint64_t)a2 << 4;
     v2 = v1 + (uint64_t)g_14a4b9c00;
     v3 = *(uint32_u *)v2;
-    if (v3 == 0) {
+    if (__builtin_expect(!!(v3 == 0), 1)) {
         return;
     }
     v4 = v3 - 1;
@@ -39,7 +39,7 @@ void sub_144a5f4f0(uint32_t a1, uint32_t a2)
                 v17 = ctz32(v16);
                 if (*(uint32_u *)(v13 + ((uint64_t)v17 << 3) + 16) != a1) goto continue_144a5f5a1;
                 v18 = (v12 << 4) | v17;
-                if (v18 == -1) {
+                if (__builtin_expect(!!(v18 == -1), 1)) {
                     return;
                 }
                 v19 = v18 >> 4;
@@ -53,7 +53,7 @@ void sub_144a5f4f0(uint32_t a1, uint32_t a2)
                     v26 = *(uint128_t *)v25;
                     v27 = movemask8x16(v_select8x16(v26, v_neg8x16(v26), v26) & v_ne8x16(v26, 0));
                     v28 = v27 == 0 ? 16 : ctz32(v27);
-                    if (v19 != v20) {
+                    if (__builtin_expect(!!(v19 != v20), 0)) {
                         if (v28 == 0) break;
                         v29 = v22 - 1;
                         v30 = 0;
@@ -84,7 +84,7 @@ void sub_144a5f4f0(uint32_t a1, uint32_t a2)
                         v30 = v21;
                     }
                     v41 = v36 - 1;
-                    if (v41 != (uint32_t)v30) {
+                    if (__builtin_expect(!!(v41 != (uint32_t)v30), 0)) {
                         v42 = (uint32_t)v30;
                         *(uint8_t *)(v25 + v42) = *(uint8_t *)(v25 + v41);
                         *(uint64_u *)(v25 + (v42 << 3) + 16) = *(uint64_u *)(v25 + ((uint64_t)v41 << 3) + 16);

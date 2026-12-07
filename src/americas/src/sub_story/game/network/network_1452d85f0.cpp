@@ -13,7 +13,7 @@
 
 void class_14633bb00::vf3(uint8_t a2, uint64_t a3, void *a4)
 {
-    if (a2 == 8) {
+    if (__builtin_expect(!!(a2 == 8), 1)) {
         sub_1452d8620(this); return;
     }
     if (a2 != 6 || *(uint8_t *)a4 != 0) {
@@ -32,7 +32,7 @@ void sub_1452d8620(struct class_14633bb00 *a1)
     uint8_t local_58[64];
 
     v1 = a1->f0x28_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return;
     }
     if (a1->f0x30_64 != 0 && a1->f0x38_64 != 0) {

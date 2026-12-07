@@ -9,7 +9,7 @@ uint64_t class_14654dc10::vf11(uint64_t a2)
     uint32_t v1;
 
     v1 = this->f0x120_32;
-    if (v1 == 1) {
+    if (__builtin_expect(!!(v1 == 1), 1)) {
         return v1;
     }
     if (v1 != 3) {

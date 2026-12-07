@@ -85,8 +85,8 @@ void sub_14569c462(struct s_14569c462_0 *a1, struct s_14569c462_1 *a2)
     v71 = v64 + v68 + v70;
     v72 = add_carry_u64(v69, v67);
     v73 = v71 + v68 + v72;
-    a1->f0x28_64 = v69 + v67;
     v74 = a2->f0x18_64;
+    a1->f0x28_64 = v69 + v67;
     v75 = v74 * v74;
     a1->f0x30_64 = v73 + v75;
     a1->f0x38_64 = adc_carry_u64(v64, v68, v70) + (uint64_t)adc_carry_u64(v71, v68, v72) + mulhi_u64(v74, v74) + add_carry_u64(v73, v75);

@@ -15,7 +15,7 @@ void class_1463b4f30__vf69(uint64_t a1, struct s_144e4df70_0 *a2, uint128_t a3, 
     if (as_f32((uint32_t)a4) >= 0.0f) {
         sub_144e4df00(a2, 0x33b86d92, a4);
     }
-    if (v1 >= 0.0f) {
+    if (__builtin_expect(!!(v1 >= 0.0f), 0)) {
         sub_144e4df00(a2, 0xbfe5cb04, v1); return;
     }
     return;

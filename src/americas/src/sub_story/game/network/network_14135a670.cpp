@@ -49,11 +49,11 @@ void class_146480a10::vf18(uint64_t a2)
         VCALL(v1, 18)(v1, a2);
     }
     v2 = (struct s_14135a710_32 *)this->f0x60_64;
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 0)) {
         sub_143631120(v2->f0x1c_32, ((void *)(v2->f0x20_64)), a2);
     }
     v3 = (void *)this->f0x70_64;
-    if (v3 != NULL) {
+    if (__builtin_expect(!!(v3 != NULL), 0)) {
         VCALL(v3, 18)(v3, a2); return;
     }
     return;

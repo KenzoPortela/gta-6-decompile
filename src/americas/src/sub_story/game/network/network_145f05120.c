@@ -17,7 +17,7 @@ void sub_145f05120(struct s_145f05120_0 *a1)
     }
     v4 = (struct s_145f05120_0 *)a1->f0x38_64;
     v2->f0x38_64 = (uint64_t)v4;
-    if (*(uint64_u *)&g_149a46d48 == (uint64_t)a1) {
+    if (__builtin_expect(!!(*(uint64_u *)&g_149a46d48 == (uint64_t)a1), 0)) {
         *(ptr_u *)&g_149a46d48 = v2;
     } else if (v4->f0x30_64 != (uint64_t)a1) {
         v4->f0x28_64 = ((uint32_t)v4->f0x28_64 & 1) | (uint64_t)v2;

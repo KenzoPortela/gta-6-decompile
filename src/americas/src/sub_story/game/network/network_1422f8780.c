@@ -141,7 +141,7 @@ void sub_1422f8950(void *a1)
 
 void *sub_1422f8960(struct s_1422f8960_0 *a1, int32_t a2)
 {
-    int32_t v1, v3;
+    uint32_t v1, v3;
     uint64_t v2, v4, v5, v6, v7, v8;
 
     v1 = a1->f0xc0_32;

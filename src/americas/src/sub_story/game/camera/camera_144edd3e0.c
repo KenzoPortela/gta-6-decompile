@@ -9,7 +9,7 @@ void *class_1461efe00__vf13(struct class_1461efe00 *self, void *a2)
     uint128_t v2, v3;
 
     *(uint128_t *)a2 = *(uint128_t *)((void *)self + 240);
-    if ((v_fcmp_une32x4(0, *(uint128_u *)((void *)self + 336)) & u128(0x8000000080000000, 0x8000000080000000)) != 0) {
+    if (__builtin_expect(!!((v_fcmp_une32x4(0, *(uint128_u *)((void *)self + 336)) & u128(0x8000000080000000, 0x8000000080000000)) != 0), 0)) {
         v1 = (void *)self + 384;
         v2 = *(uint128_t *)v1;
         if ((v_fcmp_une32x4(v2, 0) & u128(0x8000000080000000, 0x8000000080000000)) != 0) {

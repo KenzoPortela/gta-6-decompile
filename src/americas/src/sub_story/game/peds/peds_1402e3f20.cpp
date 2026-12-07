@@ -92,8 +92,8 @@ void sub_1402e4030(struct s_1402e4030_0 *a1, struct s_1402e4030_1 *a2, void *a3)
             v3 = 0;
             v4 = 0;
         } else {
-            v5 = v1 - 1;
             v6 = *(uint32_u *)a3;
+            v5 = v1 - 1;
             v7 = (uint8_t)v6 & 0x7f;
             v8 = (v6 >> 7) & v5;
             for (;;) {
@@ -143,8 +143,8 @@ void sub_1402e4030(struct s_1402e4030_0 *a1, struct s_1402e4030_1 *a2, void *a3)
                 *(uint8_t *)(((char *)(v9)) + v23) = v7;
                 a1->f0x4_32 = a1->f0x4_32 + 1;
                 v24 = (v8 << 4) | v23;
-                v25 = (void *)a1->f0x8_64;
                 v26 = a1->f0x0_32 << 4;
+                v25 = (void *)a1->f0x8_64;
                 if (v24 == v26) {
                     v27 = v24;
                 } else {
@@ -246,7 +246,7 @@ uint64_t class_14653f3f0::vf2(float a2, uint8_t a3)
     uint128_t v3, v4;
 
     v1 = this->f0x2c_32;
-    if (a3 == 0) {
+    if (__builtin_expect(!!(a3 == 0), 0)) {
         if (v1 != 2) {
             if (v1 == 1) {
                 this->f0x28_64 = 0x200000000;

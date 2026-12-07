@@ -17,8 +17,8 @@ struct s_141b67a00_0 *sub_141b67a00(struct s_141b67a00_0 *a1, uint32_t a2, uint6
     v5 = (void *)(v4 + v3);
     a1->f0x10_64 = v4;
     a1->f0x18_64 = (uint64_t)v5;
-    a1->f0x20_32 = a2 - 1;
     a1->f0x28_64 = v3 + (uint64_t)v5;
+    a1->f0x20_32 = a2 - 1;
     if (a2 == 0) {
         a1->f0x30_64 = 0;
         return a1;

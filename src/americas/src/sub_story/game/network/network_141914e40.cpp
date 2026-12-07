@@ -23,7 +23,7 @@ int32_t class_146287e90::vf55()
     struct s_141914e40_35 *v9;
 
     v1 = (struct s_141914e40_32 *)sub_145245780(((struct class_14626b050 *)(this)));
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = 4;
     } else {
         v3 = this->f0x134_32;
@@ -32,10 +32,10 @@ int32_t class_146287e90::vf55()
         v6 = (struct s_141914e40_34 *)sub_144fc0590(v5);
         if (v6 != NULL) {
             v7 = v6->f0x204_32;
-            if (((uint8_t)v7 & 1) != 0) {
+            if (__builtin_expect(!!(((uint8_t)v7 & 1) != 0), 0)) {
                 return 94;
             }
-            if (v4 != NULL && (v7 & 2) != 0) {
+            if (__builtin_expect(!!(v4 != NULL && (v7 & 2) != 0), 0)) {
                 if ((*(uint8_t *)(v4->f0x10_64 + 849) & 2) == 0) goto L_141914ea4;
                 return 106;
             }
@@ -47,7 +47,7 @@ int32_t class_146287e90::vf55()
         if ((uint8_t)sub_141914f50(v4) == 0) {
             return 93;
         }
-        if ((*(uint8_t *)(v4->f0x10_64 + 867) & 1) == 0) {
+        if (__builtin_expect(!!((*(uint8_t *)(v4->f0x10_64 + 867) & 1) == 0), 0)) {
             v8 = sub_1452f70d0(this->f0x130_32, v3, 0, 0);
             if ((uint8_t)sub_140dbc1b0((uint32_t)v8, 0) == 0) {
                 v2 = 93;
@@ -76,12 +76,12 @@ int8_t sub_141914f50(struct s_141914f50_0 *a1)
 
     v1 = (struct s_141914f50_32 *)a1->f0x10_64;
     v2 = v1->f0x34c_32;
-    if ((v2 & 0x20002000) == 0 && (v1->f0x352_8 & 0x20) == 0 && ((v2 & 0x18) | (v1->f0x360_32 & 0x200200)) == 0) {
+    if (__builtin_expect(!!((v2 & 0x20002000) == 0 && (v1->f0x352_8 & 0x20) == 0 && ((v2 & 0x18) | (v1->f0x360_32 & 0x200200)) == 0), 1)) {
         if (a1->f0x118_16 != 0) {
             v3 = ((struct s_141914f50_33 *)(*(ptr_u *)a1->f0x110_64));
             if (v3 != NULL) {
                 v4 = *(uint32_u *)(v3->f0x10_64 + 224);
-                if (v4 != 0) {
+                if (__builtin_expect(!!(v4 != 0), 0)) {
                     v5 = v4;
                     return v5 != 1;
                 }

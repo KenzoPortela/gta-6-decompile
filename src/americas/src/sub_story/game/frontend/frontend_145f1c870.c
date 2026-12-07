@@ -8,7 +8,7 @@
 
 uint64_t sub_145f1c870(struct s_145f1c870_0 *a1, struct s_145f1c870_1 *a2)
 {
-    uint32_t v1, v2;
+    int32_t v1, v2;
     void *v3, *v4, *v6;
     struct s_145f1c870_32 *v5;
     uint64_t v7;

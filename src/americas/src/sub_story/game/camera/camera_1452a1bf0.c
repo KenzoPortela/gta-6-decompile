@@ -23,14 +23,14 @@ void *sub_1452a1bf0(uint32_t a1, void *a2, uint32_t a3, uint16_t a4)
         v9 = a2 + (uint64_t)v8 * 272;
         v10 = *(uint128_t *)v9;
         v11 = movemask8x16(v_eq8x16(v10, v_shuffle8x16(v6, v6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
-        if (v11 != 0) {
+        if (__builtin_expect(!!(v11 != 0), 0)) {
             v12 = v9 + 16;
             v13 = (uint16_t)v11;
             for (;;) {
                 v14 = ctz32(v13);
                 if (*(uint32_u *)(v12 + (v14 << 4)) == v1) {
                     v15 = (v8 << 4) | v14;
-                    if (v15 != -1) {
+                    if (__builtin_expect(!!(v15 != -1), 0)) {
                         return *(ptr_u *)(a2 + (uint64_t)(v15 >> 4) * 272 + ((v14 & 0xf) << 4) + 24);
                     }
                     return NULL;

@@ -11,9 +11,9 @@ uint64_t class_1461fcc80::vf2()
 
     this->f0xc8_8 = this->f0xc8_8 | 8;
     v1 = (uint64_t)this->vt->vf4;
-    if (v1 != (uint64_t)sub_145281e90) {
-        if (v1 != (uint64_t)class_1465f5c80__vf4) {
-            if (v1 != (uint64_t)class_1465f5bf0__vf4) {
+    if (__builtin_expect(!!(v1 != (uint64_t)sub_145281e90), 0)) {
+        if (__builtin_expect(!!(v1 != (uint64_t)class_1465f5c80__vf4), 0)) {
+            if (__builtin_expect(!!(v1 != (uint64_t)class_1465f5bf0__vf4), 0)) {
                 v2 = ((fn_t)v1)(this);
             } else {
                 v2 = ((uint64_t (*)(FD_ANYARGS))class_1465f5bf0__vf4)((struct class_1465f5bf0 *)this);

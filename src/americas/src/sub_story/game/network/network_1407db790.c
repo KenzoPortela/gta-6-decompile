@@ -12,7 +12,7 @@ void sub_1407db790(void *a1, struct s_1407db790_1 *a2, struct s_1407db790_2 *a3)
     void *v4, *v6, *v17, *v21, *v22, *v25, *v26, *v28, *v32, *v49, *v51, *v53, *v55, *v57;
     uint16_t v7, v18, v45;
     uint32_t v19, v20, v24, v35;
-    int32_t v29, v33, v36, v38, v40, v41, v47;
+    uint32_t v29, v33, v36, v38, v40, v41, v47;
     struct s_1407db790_34 *v44;
 
     v1 = a3->f0x0_32;
@@ -25,7 +25,7 @@ void sub_1407db790(void *a1, struct s_1407db790_1 *a2, struct s_1407db790_2 *a3)
     v6 = (void *)a2 + 5744;
     *(uint128_t *)v6 = v_fmul32x4(v_shuffle32x4(v5, v5, 0, 0, 0, 0), *(uint128_u *)v6);
     v7 = *(uint16_u *)(a2->f0x1850_64 + 16);
-    if (v7 < 2) {
+    if (__builtin_expect(!!(v7 < 2), 0)) {
         v8 = 0;
     } else {
         v9 = a3->f0x10_32;
@@ -45,7 +45,7 @@ void sub_1407db790(void *a1, struct s_1407db790_1 *a2, struct s_1407db790_2 *a3)
     v16 = a3->f0x6c_32;
     v17 = (void *)a2 + 1408;
     v18 = *(uint16_u *)(a2->f0x1860_64 + 16);
-    if (v18 != 0) {
+    if (__builtin_expect(!!(v18 != 0), 0)) {
         v19 = 0;
         do {
             v20 = v19 + 1;
@@ -55,8 +55,8 @@ void sub_1407db790(void *a1, struct s_1407db790_1 *a2, struct s_1407db790_2 *a3)
         } while (v18 != v19);
     }
     v22 = a1 + 2717;
-    v23 = a2->f0x19e8_32 + (uint64_t)v18;
     v24 = ((uint32_t)*(uint8_t *)v22 >> 3) & 1;
+    v23 = a2->f0x19e8_32 + (uint64_t)v18;
     v25 = v17 + ((int64_t)(int32_t)v23 << 4);
     *(uint128_t *)v25 = v_fmul32x4(v15, *(uint128_u *)v25);
     v26 = v17 + ((int64_t)(int32_t)(v23 + 1) << 4);
@@ -117,7 +117,7 @@ void sub_1407db790(void *a1, struct s_1407db790_1 *a2, struct s_1407db790_2 *a3)
     v56 = a3->f0x44_32;
     v57 = (void *)a2 + 5808;
     *(uint128_t *)v57 = v_fmul32x4(v_shuffle32x4(v56, v56, 0, 0, 0, 0), *(uint128_u *)v57);
-    if (*(int8_t *)(a1 + 1531) < 0) {
+    if (__builtin_expect(!!(*(int8_t *)(a1 + 1531) < 0), 0)) {
         v58 = v_fmin_x86_32x4(v_fmax_x86_32x4(v_fsub32x4(u128(0x3f8000003f800000, 0x3f8000003f800000), v8), 0), u128(0x3f8000003f800000, 0x3f8000003f800000));
         *(uint128_t *)((void *)a2 + 5824) = v58;
         *(uint128_t *)((void *)a2 + 5840) = v58;

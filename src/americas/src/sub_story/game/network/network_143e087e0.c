@@ -16,14 +16,14 @@ uint64_t sub_143e087e0(void *a1)
     if (((v1 + 0x1fffff >= v2) & (v1 <= v2)) == 1) {
         v3 = *(uint64_u *)&g_14abce1e8;
         v4 = (uint64_t)&local_10 - v3;
-        if (((v4 > 0xffffff) | ((uint64_t)&local_10 < v3)) == 0) {
+        if (__builtin_expect(!!(((v4 > 0xffffff) | ((uint64_t)&local_10 < v3)) == 0), 1)) {
             *(uint8_t *)(*(uint64_u *)&g_14abce1f8 + (v4 >> 9)) = 1;
             v1 = *(uint64_u *)&g_14abce178;
             v2 = *(uint64_u *)*(uint64_u *)a1;
         }
     }
     v5 = (v1 + 0x1fffff >= v2) & (v1 <= v2);
-    if (v5 != 1) {
+    if (__builtin_expect(!!(v5 != 1), 0)) {
         v6 = (v2 & 0xffffffffffffff00) | v5;
     } else {
         v7 = *(uint64_u *)&g_14abce1e8;

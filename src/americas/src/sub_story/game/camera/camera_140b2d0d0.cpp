@@ -74,8 +74,8 @@ struct class_146724de0 *class_146724de0::ctor_2()
     *(uint128_u *)(((char *)((void *)this)) + 2686) = 0;
     this->f0xa8d_64 = 0;
     *(uint128_t *)(((char *)((void *)this)) + 1680) = *(uint128_t *)v1;
-    this->f0xa95_32 = 0;
     v2 = this->f0x5fb_8;
+    this->f0xa95_32 = 0;
     v3 = insert128((uint128_t)v2, v2 >> 1, 8, 8);
     this->f0xa99_32 = v_shuffle8x16(v3, v3, 0, 16, 1, 17, 2, 18, 3, 19, 4, 20, 5, 21, 6, 22, 7, 23) & u128(0x101010101010101, 0x101010101010101);
     v4 = sub_1409d3e70(0xa40e02fa, (__clobbered_rdx & 0xffffffffffffff00) | 1);
@@ -202,8 +202,8 @@ void sub_140b2d5b0(struct s_140b2d5b0_0 *a1)
     *(uint128_u *)(((char *)((void *)a1)) + 736) = 0;
     a1->f0x2fc_32 = 0x2020202;
     a1->f0x300_8 = 2;
-    a1->f0x301_64 = 0;
     a1->f0x308_32 = 0;
+    a1->f0x301_64 = 0;
     a1->f0x306_16 = 257;
     a1->f0x308_8 = 1;
     a1->f0x30c_16 = 0;

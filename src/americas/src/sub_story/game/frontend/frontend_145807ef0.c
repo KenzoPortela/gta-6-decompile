@@ -14,7 +14,7 @@ void sub_145807ef0(struct class_1465a5750 *a1)
         v2 = a1->f0x230_32;
     } else {
         v3 = a1->f0x230_32;
-        if (((v3 == 0) & (a1->f0xc5_8 >> 5)) == 1) {
+        if (__builtin_expect(!!(((v3 == 0) & (a1->f0xc5_8 >> 5)) == 1), 0)) {
             v4 = v_fsub32x4(v1, *(uint128_u *)((void *)a1 + 1520));
             v5 = v_fmul32x4(v4, v4);
             if (as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v5, v5, 0, 2, 4, 6), v_shuffle32x4(v5, v5, 1, 3, 5, 7))) > 1.0f) {

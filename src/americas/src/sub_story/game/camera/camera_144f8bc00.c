@@ -12,7 +12,7 @@ void sub_144f8bc00(struct s_144f8bc00_0 *a1, struct s_144f8bc00_1 *a2)
 {
     uint64_t v1;
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 0)) {
         a2->f0x0_64 = 0;
         a2->f0x8_32 = 0xffffffff;
         return;

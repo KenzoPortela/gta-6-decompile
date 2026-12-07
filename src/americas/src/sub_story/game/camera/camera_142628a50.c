@@ -13,10 +13,10 @@ int8_t sub_142628a50(struct s_142628a50_0 *a1)
         return 1;
     }
     v2 = v1 & 0x1f;
-    if (lshr32(3680, v2) & 1) {
+    if (__builtin_expect(!!(lshr32(3680, v2) & 1), 0)) {
         return 2;
     }
-    if (lshr32(138, v2) & 1) {
+    if (__builtin_expect(!!(lshr32(138, v2) & 1), 0)) {
         v3 = a1->f0x4_8 == (uint8_t)((a1->f0x18_8 - 1) | 0x80);
     } else {
         if (!(lshr32(276, v2) & 1)) {

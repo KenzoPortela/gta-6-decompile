@@ -8,7 +8,7 @@ int8_t sub_1455c3d00(struct s_1455c3d00_0 *a1, struct s_1455c3d00_1 *a2, void *a
     uint32_t v1, v4, v7, v10, v11, v12, v14, v16, v17, v18, v20, v26, v30, v31, v32, v34, v36, v37, v39,
         v45;
     struct s_1455c3d00_32 *v2;
-    int8_t v3;
+    uint8_t v3;
     uint8_t v5, v9, v29;
     struct s_1455c3d00_33 *v6, *v28;
     bool v8;
@@ -18,7 +18,7 @@ int8_t sub_1455c3d00(struct s_1455c3d00_0 *a1, struct s_1455c3d00_1 *a2, void *a
     uint128_t v23, v27, v42, v46;
 
     v1 = a1->f0x4_32 & 0xf;
-    if (v1 < 3) {
+    if (__builtin_expect(!!(v1 < 3), 1)) {
         return 0;
     }
     v2 = *(ptr_u *)a3;
@@ -93,7 +93,7 @@ int8_t sub_1455c3d00(struct s_1455c3d00_0 *a1, struct s_1455c3d00_1 *a2, void *a
         *(float_u *)((void *)v2 + (v33 << 2) + 0x31a0) = a4;
         *(uint8_t *)((void *)v2 + v33 + 0x41a0) = v5;
         v2->f0x45a4_f32 = f32_max_x86(v2->f0x45a4_f32, a4);
-        if (!(v2->f0x174_f32 > a4)) {
+        if (__builtin_expect(!!(!(v2->f0x174_f32 > a4)), 1)) {
             v16 = v32;
             if (v16 != 1024) {
                 return 0;

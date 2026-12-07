@@ -94,19 +94,19 @@ void sub_141233500(struct s_141233500_0 *a1, void *a2)
                             if (((uint8_t (*)(FD_ANYARGS))VCALL(a2, 1))(a2, 0xd79df044)   != 0) {
                                 a1->f0x0_32 = 256;
                             } else {
-                                if (((uint8_t (*)(FD_ANYARGS))VCALL(a2, 1))(a2, 0xf32bc254)   != 0) {
+                                if (__builtin_expect(!!(((uint8_t (*)(FD_ANYARGS))VCALL(a2, 1))(a2, 0xf32bc254)   != 0), 0)) {
                                     a1->f0x0_32 = 4;
                                     a1->f0x4_8 = 1;
                                     a1->f0x8_32 = 0x3fde2d56;
                                     return;
                                 }
-                                if (((uint8_t (*)(FD_ANYARGS))VCALL(a2, 1))(a2, 0x8a3d63f3)   != 0) {
+                                if (__builtin_expect(!!(((uint8_t (*)(FD_ANYARGS))VCALL(a2, 1))(a2, 0x8a3d63f3)   != 0), 0)) {
                                     a1->f0x0_32 = 0x80000;
                                     a1->f0x4_8 = 0;
                                     a1->f0x8_32 = 0x67872434;
                                     return;
                                 }
-                                if (((uint8_t (*)(FD_ANYARGS))VCALL(a2, 1))(a2, 0xa47eab50)   != 0) {
+                                if (__builtin_expect(!!(((uint8_t (*)(FD_ANYARGS))VCALL(a2, 1))(a2, 0xa47eab50)   != 0), 0)) {
                                     a1->f0x0_32 = 0x20000;
                                     goto L_b42;
                                 }
@@ -115,13 +115,13 @@ void sub_141233500(struct s_141233500_0 *a1, void *a2)
                                         a1->f0x0_32 = 0x4000;
                                     } else {
                                         VCALL(a2, 1)(a2, 0x755ed4f2);
-                                        if (((uint8_t (*)(FD_ANYARGS))VCALL(a2, 1))(a2, 0x83fd7258)   != 0) {
+                                        if (__builtin_expect(!!(((uint8_t (*)(FD_ANYARGS))VCALL(a2, 1))(a2, 0x83fd7258)   != 0), 0)) {
                                             a1->f0x0_32 = 0x8000;
                                             a1->f0x4_8 = 1;
                                             a1->f0x8_32 = 0x8eadf292;
                                             return;
                                         }
-                                        if (((uint8_t (*)(FD_ANYARGS))VCALL(a2, 1))(a2, 0x78bcfaa5)   != 0) {
+                                        if (__builtin_expect(!!(((uint8_t (*)(FD_ANYARGS))VCALL(a2, 1))(a2, 0x78bcfaa5)   != 0), 0)) {
                                             a1->f0x0_32 = 2;
                                             a1->f0x4_8 = 1;
                                             a1->f0x8_32 = 0x4865b942;
@@ -131,13 +131,13 @@ void sub_141233500(struct s_141233500_0 *a1, void *a2)
                                             a1->f0x0_32 = 16;
                                             goto L_b26;
                                         }
-                                        if (((uint8_t (*)(FD_ANYARGS))VCALL(a2, 1))(a2, 0x5796d8e6)   != 0) {
+                                        if (__builtin_expect(!!(((uint8_t (*)(FD_ANYARGS))VCALL(a2, 1))(a2, 0x5796d8e6)   != 0), 0)) {
                                             a1->f0x0_32 = 4096;
                                             a1->f0x4_8 = 1;
                                             a1->f0x8_32 = 0x7882c469;
                                             return;
                                         }
-                                        if (((uint8_t (*)(FD_ANYARGS))VCALL(a2, 1))(a2, 0x5299c421)   == 0) {
+                                        if (__builtin_expect(!!(((uint8_t (*)(FD_ANYARGS))VCALL(a2, 1))(a2, 0x5299c421)   == 0), 0)) {
                                             if (((uint8_t (*)(FD_ANYARGS))VCALL(a2, 1))(a2, 0x71957727)   == 0) {
                                                 a1->f0x8_32 = 0;
                                                 a1->f0x0_64 = 0;

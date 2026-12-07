@@ -42,7 +42,7 @@ void class_1465addd0::dtor(uint64_t a2)
     }
     this->f0x278_64 = 0;
     v3 = (struct class_146719da0 *)this->f0x280_64;
-    if (v3 != NULL) {
+    if (__builtin_expect(!!(v3 != NULL), 0)) {
         v3->vt->vf0_deleting_dtor(v3, 1);
     }
     this->f0x280_64 = 0;
@@ -68,7 +68,7 @@ void sub_1457f34b0(struct s_1457f34b0_0 *a1)
     struct class_1466c83d0 *v1;
 
     v1 = (struct class_1466c83d0 *)a1->f0x190_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v1->vt->vf0(v1, 1);
         a1->f0x190_64 = 0;
     }
@@ -81,7 +81,7 @@ void sub_1457f34f0(struct s_1457f34f0_0 *a1)
 
     a1->f0x4_32 = 0;
     v1 = a1->f0x8_64;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         sub_144d9c130(v1);
     }
     a1->f0x0_32 = 0;
@@ -98,7 +98,7 @@ void sub_1457f3530(struct s_1457f3530_0 *a1)
 
     v1 = (void *)a1->f0x8_64;
     v2 = a1->f0x4_32;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         v3 = (uint64_t)v2 << 3;
         do {
             v4 = ((struct s_1400016d0_33 *)(*(ptr_u *)v1));
@@ -127,7 +127,7 @@ void sub_1457f35a0(struct s_1457f35a0_0 *a1)
     a1->f0x4_32 = 0;
     sub_14087d240(((struct s_1400598b0_0 *)(((char *)((void *)a1)) + 32)));
     v1 = a1->f0x28_64;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         sub_144d9c130(v1);
     }
     a1->f0x28_64 = 0;
@@ -155,21 +155,21 @@ void class_1465b8d60::dtor()
     this->vt = ((struct class_1465b8d60_vtbl *)((void *)&g_1465b8d60));
     this->f0x2c_32 = 0;
     v1 = this->f0x30_64;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         sub_144d9c130(v1);
     }
     this->f0x28_32 = 0;
     this->f0x30_64 = 0;
     this->f0x1c_32 = 0;
     v2 = this->f0x20_64;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         sub_144d9c130(v2);
     }
     this->f0x18_32 = 0;
     this->f0x20_64 = 0;
     this->f0xc_32 = 0;
     v3 = this->f0x10_64;
-    if (v3 != 0) {
+    if (__builtin_expect(!!(v3 != 0), 0)) {
         sub_144d9c130(v3);
     }
     this->f0x8_32 = 0;

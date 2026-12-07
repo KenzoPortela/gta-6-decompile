@@ -16,8 +16,8 @@ void *class_1465c27f0::vf1(void *a2)
     } else {
         v1 = (void *)this->f0x10_64;
     }
-    v2 = *(uint128_t *)v1;
     v3 = ((uint64_t)this->f0x34_32 << 3) + this->f0x38_64;
+    v2 = *(uint128_t *)v1;
     for (;;) {
         if (v3 == this->f0x38_64) {
             *(uint128_t *)a2 = v2;

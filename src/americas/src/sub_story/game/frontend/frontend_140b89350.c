@@ -98,7 +98,7 @@ void sub_140b89500(struct s_140b89500_0 *a1)
     struct s_140b89550_0 *v3;
 
     v1 = atomic_xchg8((uint64_t)&a1->f0x64_8, 0);
-    if ((v1 & 1) == 0) {
+    if (__builtin_expect(!!((v1 & 1) == 0), 1)) {
         return;
     }
     v2 = a1->f0x3c_32;
@@ -138,7 +138,7 @@ void sub_140b89550(struct s_140b89550_0 *a1)
         }
         v4 = (uint32_t)v4 - 1;
         v10 = v2 + (v4 << 2);
-        if (v10 != v5) {
+        if (__builtin_expect(!!(v10 != v5), 0)) {
             *(uint32_u *)v5 = *(uint32_u *)v10;
             v4 = a1->f0x4_32 - 1;
             v2 = (void *)a1->f0x8_64;

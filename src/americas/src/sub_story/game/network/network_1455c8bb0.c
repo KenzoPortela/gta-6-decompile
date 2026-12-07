@@ -9,7 +9,7 @@ void sub_1455c8bb0(struct s_1455c8bb0_0 *a1, void *a2, int32_t a3, uint16_t a4)
     uint32_t v1, v2, v8, v12, v19, v20, v21, v22, v23, v24;
     uint64_t v3, v9, v14, v15, v16, v18;
     uint16_t v4, v5, v13;
-    uint8_t v6, v7, v10, v11, v17;
+    int8_t v6, v7, v10, v11, v17;
     uint8_t local_48[8];
 
     *(uint64_u *)local_48 = rax;
@@ -19,7 +19,7 @@ void sub_1455c8bb0(struct s_1455c8bb0_0 *a1, void *a2, int32_t a3, uint16_t a4)
         v2 = atomic_sub32((uint64_t)&a1->f0x3870_32, (uint32_t)a3);
     } else {
         v3 = ((uint32_t)((uint64_t)a4 * 3) << 4) + a1->f0x3868_64;
-        if (a3 < 1) {
+        if (__builtin_expect(!!(a3 < 1), 0)) {
             v4 = v1;
             v5 = v1;
             v6 = 0;

@@ -8,7 +8,7 @@ void *sub_1453cdaa0(void *a1)
     uint64_t v1;
     void *v2;
 
-    if (a1 != NULL) {
+    if (__builtin_expect(!!(a1 != NULL), 0)) {
         v1 = VCALL(a1, 1)(a1);
         if (((v1 == (uint64_t)&g_146c57538) | (v1 == 0)) == 0) {
             for (;;) {

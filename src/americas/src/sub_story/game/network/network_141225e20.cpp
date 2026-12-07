@@ -30,7 +30,7 @@ void sub_141225e20(struct s_141225e20_0 *a1, struct s_141225e20_1 *a2)
 
 void class_1465441a0::vf2()
 {
-    if ((this->f0x8_8 & 1) == 0) {
+    if (__builtin_expect(!!((this->f0x8_8 & 1) == 0), 0)) {
         this->vt->vf4(this);
     }
     sub_141225ea0(this); return;
@@ -44,7 +44,7 @@ void sub_141225ea0(struct s_141225ea0_0 *a1)
     struct s_140509850_0 *v7;
 
     v1 = a1->f0x54c_32;
-    if (v1 == 0x1ffff) {
+    if (__builtin_expect(!!(v1 == 0x1ffff), 1)) {
         return;
     }
     v2 = ((struct s_140001440_34 *)(*(ptr_u *)&g_14a9b3f48));

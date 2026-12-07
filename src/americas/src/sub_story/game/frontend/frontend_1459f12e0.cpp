@@ -29,8 +29,8 @@ void class_146633e00::ctor()
     v1 = (struct class_146633e00 *)self->f0x10_64;
     if (v1 != NULL) {
         v2 = (struct class_146633e00 *)self->f0x18_64;
-        v1->f0x18_64 = (uint64_t)v2;
         v2->f0x10_64 = self->f0x10_64;
+        v1->f0x18_64 = (uint64_t)v2;
         *(uint128_t *)&self->f0x10_64 = 0;
     }
     v3 = (void *)self->f0xc0_64;

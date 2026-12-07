@@ -34,7 +34,7 @@ void class_146697c50::vf3()
     *(uint32_u *)&local_3b88[24] = (uint32_t)sub_141a261b0(this);
     v1 = *(ptr_u *)(*(uint64_u *)(this->f0x28_64 + 56) + 152);
     v2 = sub_144efb7e0(((struct class_146696f80 *)(*(uint64_u *)(*(uint64_u *)(((char *)(v1)) + ((uint64_t)*(uint8_t *)(((char *)(v1)) + *(uint8_t *)&g_14a952378 + 192) << 3) + 16) + 40))), 1);
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 0)) {
         sub_14182bfa0(((struct s_14036ec00_0 *)(this->f0x10_64)), 3);
         this->f0x61_8 = 3;
     } else {
@@ -68,7 +68,7 @@ uint128_t sub_141a261b0(struct class_146697c50 *a1)
     void *v9;
 
     v1 = a1->f0x94_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         v2 = 0;
         v3 = v_shuffle32x4(v_fmul32x4(v2, v2), 0, 0, 1, 2, 7);
         v4 = v_fadd32x4(v_shuffle32x4(v3, v3, 0, 2, 4, 6), v_shuffle32x4(v3, v3, 1, 3, 5, 7));

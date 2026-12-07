@@ -52,7 +52,7 @@ L_b7:
         v15 = ((char *)(v11)) + (uint64_t)v14 * 12;
         if (*(uint32_u *)v15 == v9) break;
         v16 = *(uint32_u *)(((char *)(v15)) + 8);
-        if (v16 == -1) {
+        if (__builtin_expect(!!(v16 == -1), 0)) {
             v13 = 0x3fffff;
             this->f0x10_32 = v13;
             return (uint64_t)v11;
@@ -60,7 +60,7 @@ L_b7:
         v14 = v16;
     }
     v17 = *(uint32_u *)(((char *)(v15)) + 4);
-    if (v17 == -1) {
+    if (__builtin_expect(!!(v17 == -1), 1)) {
         v13 = 0x3fffff;
         v11 = (void *)(uint64_t)v17;
     } else {

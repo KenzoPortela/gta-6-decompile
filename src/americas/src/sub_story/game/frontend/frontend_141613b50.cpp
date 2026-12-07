@@ -78,12 +78,12 @@ struct class_14662f420 *class_14662f420::ctor(uint64_t a2)
     *(uint64_u *)(((char *)((void *)this)) + 488) = 0xff7fffffff7fffff;
     this->f0x1f0_32 = 0;
     this->f0x1f4_16 = this->f0x1f4_16 | 0x7ff;
-    v1 = (this->f0x1fe_8 & 0xe0) | 0xf;
     this->f0x1f6_8 = (this->f0x1f6_8 & 0xe0) | 0xf;
+    v1 = (this->f0x1fe_8 & 0xe0) | 0xf;
     this->f0x1f8_32 = 0;
     this->f0x1fc_16 = this->f0x1fc_16 | 0x7ff;
     this->f0x1fe_8 = v1;
-    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
         sub_1455db994();
     }
     v2 = *(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5192;
@@ -97,7 +97,7 @@ struct class_14662f420 *class_14662f420::ctor(uint64_t a2)
     ((struct class_14662f410 *)((struct class_14662f410 *)((uint64_t)this + 8976)))->ctor();
     ((struct class_14662f410 *)((struct class_14662f410 *)((uint64_t)this + 0x2e10)))->ctor();
     this->f0x3910_32 = 0xffffffff;
-    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
         sub_1455db994();
     }
     if (*(uint64_u *)v2 == 0) {
@@ -116,8 +116,8 @@ struct class_14662f410 *class_14662f410::ctor()
     this->f0x18_64 = (uint64_t)this + 32;
     this->f0x10_32 = 2;
     this->f0x50_64 = 0;
-    this->f0x58_32 = 0xa9ff81be;
     this->f0x5c_16 = 255;
+    this->f0x58_32 = 0xa9ff81be;
     this->f0x5e_8 = 0;
     this->f0x68_64 = (uint64_t)this + 112;
     this->f0x60_64 = 2;
@@ -132,8 +132,8 @@ struct class_14662f410 *class_14662f410::ctor()
     this->f0xfc_16 = 255;
     this->f0xfe_8 = 0;
     this->f0x104_32 = 0;
-    this->f0x108_64 = (uint64_t)this + 272;
     this->f0x100_32 = 2;
+    this->f0x108_64 = (uint64_t)this + 272;
     this->f0x140_64 = 0;
     this->f0x148_32 = 0xa9ff81be;
     this->f0x14c_16 = 255;

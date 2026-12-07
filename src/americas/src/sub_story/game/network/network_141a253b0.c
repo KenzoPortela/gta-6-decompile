@@ -11,7 +11,7 @@ int32_t sub_141a253b0(struct s_141a253b0_0 *a1)
     v1 = (struct s_141a253b0_32 *)a1->f0x1a0_64;
     VCALL(&a1->f0x1e0_64, 2)(a1);
     v2 = v1->f0x20_32;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         if (v2 == 1) {
             v1->f0x20_32 = 2;
             v1->f0x24_32 = v1->f0x24_32 + 1;

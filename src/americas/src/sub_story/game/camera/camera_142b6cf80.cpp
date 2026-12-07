@@ -100,7 +100,7 @@ struct class_146333ee0 *class_146333ee0::ctor()
         ((struct class_14633ab50 *)(v4))->ctor();
     }
     v6 = (struct class_14633d7c0 *)self->f0x2f0_64;
-    if (v6 != NULL) {
+    if (__builtin_expect(!!(v6 != NULL), 0)) {
         v7 = atomic_add32((uint64_t)&v6->f0x8_32, 0xffffffff);
         if (v7 == 1) {
             v6->vt->vf1(v6);
@@ -232,7 +232,7 @@ int8_t class_1466c7160::class_146333ee0__vf8_off560(void *a2)
         if (((uint8_t (*)(FD_ANYARGS))VCALL(v5, 1))(v5, 0x201e89c0)   != 0) {
             *(uint64_u *)local_68 = 3;
             v6 = sub_140ded9a0(this->f0x48_32);
-            if ((int32_t)sub_142fd3fa0(((struct s_1402efcb0_37 *)(local_68)), ((struct s_14012e780_1 *)(v5)), ((struct s_140001550_33 *)(sub_14159e730(((struct s_140852bc0_43 *)(v4->f0x2298_64)), v4->f0x22a0_8, (uint8_t)v6))), local_70) > 1) {
+            if (__builtin_expect(!!((int32_t)sub_142fd3fa0(((struct s_1402efcb0_37 *)(local_68)), ((struct s_14012e780_1 *)(v5)), ((struct s_140001550_33 *)(sub_14159e730(((struct s_140852bc0_43 *)(v4->f0x2298_64)), v4->f0x22a0_8, (uint8_t)v6))), local_70) > 1), 0)) {
                 ((uint128_t (*)(FD_ANYARGS))sub_142fd4550)(v4, v5, v5->f0x60_32, v5->f0x64_32, *(uint32_u *)&local_68[16], *(uint32_u *)(local_a8 + ((uint64_t)(*(uint32_u *)&local_68[4] - 1) << 4) + 80),   &v7);
                 *(uint32_u *)a2 = v7;
                 return 1;

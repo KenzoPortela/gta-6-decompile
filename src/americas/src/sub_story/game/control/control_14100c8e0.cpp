@@ -16,7 +16,7 @@ uint64_t class_146625840::vf4(uint64_t a2)
     *(ptr_u *)local_70 = &local_74;
     *(uint64_u *)&local_70[8] = a2;
     v1 = this->vt->vf1(this);
-    if ((uint32_t)v1 != 0) {
+    if (__builtin_expect(!!((uint32_t)v1 != 0), 1)) {
         v2 = (uint32_t)v1 - 1;
         v3 = 0;
         for (;;) {

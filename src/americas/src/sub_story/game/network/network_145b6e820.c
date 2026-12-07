@@ -97,7 +97,7 @@ void sub_145b6e940(struct s_145b6e940_0 *a1)
     uint64_t v4;
 
     v1 = a1->f0x4_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return;
     }
     v2 = (struct s_145b6e940_32 *)a1->f0x8_64;
@@ -131,7 +131,7 @@ void sub_145b6e9a0(void)
 
     v1 = *(uint32_u *)&g_149eddd08;
     v2 = *(uint32_u *)&g_149eddd10;
-    if (((v2 != 0) & (v1 != 0)) != 1) {
+    if (__builtin_expect(!!(((v2 != 0) & (v1 != 0)) != 1), 1)) {
         *(uint32_u *)&g_149eddd10 = 0;
         return;
     }
@@ -166,7 +166,7 @@ int32_t sub_145b6ea30(void)
 
     v1 = *(uint32_u *)&g_149eddd18;
     v2 = *(ptr_u *)&g_149eddd20;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v3 = v2;
         v4 = 0;
         while (*(uint64_u *)v3 == 0) {

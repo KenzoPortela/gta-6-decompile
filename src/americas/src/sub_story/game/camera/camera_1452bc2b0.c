@@ -16,14 +16,14 @@ uint64_t sub_1452bc2b0(uint64_t a1, void *a2, void *a3)
 
     v1 = (void *)(a1 & 0xfffffffffffffff0);
     v2 = *(uint64_u *)(*(uint64_u *)v1 + 520);
-    if (v2 != (uint64_t)class_1462e68f0__vf65) {
+    if (__builtin_expect(!!(v2 != (uint64_t)class_1462e68f0__vf65), 0)) {
         ((fn_t)v2)(v1, &local_28);
     } else {
         class_1462e68f0__vf65((struct class_1462e68f0 *)v1, &local_28);
     }
     *(uint128_t *)a2 = local_28;
     v3 = *(uint64_u *)(*(uint64_u *)v1 + 528);
-    if (v3 != (uint64_t)class_1462e68f0__vf66) {
+    if (__builtin_expect(!!(v3 != (uint64_t)class_1462e68f0__vf66), 0)) {
         v4 = (struct s_144f2b490_16 *)((fn_t)v3)(v1,   &v5);
     } else {
         v4 = (struct s_144f2b490_16 *)((struct s_144f2b490_16 * (*)(FD_ANYARGS))class_1462e68f0__vf66)((struct class_1462e68f0 *)v1,   &v5);

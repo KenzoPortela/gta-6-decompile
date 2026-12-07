@@ -19,12 +19,12 @@ void sub_140d60010(struct s_140d60010_0 *a1, void *a2)
     uint64_t v4, v5;
 
     v1 = a1->f0x4_32;
-    if (v1 < 2) {
+    if (__builtin_expect(!!(v1 < 2), 0)) {
         return;
     }
     v2 = (void *)a1->f0x8_64;
     v3 = *(ptr_u *)(v2 + 8);
-    if (v3 != a2) {
+    if (__builtin_expect(!!(v3 != a2), 0)) {
         v4 = 2 - (uint64_t)v1;
         v5 = 1;
         for (;;) {
@@ -39,7 +39,7 @@ void sub_140d60010(struct s_140d60010_0 *a1, void *a2)
         v5 = 1;
     }
     sub_140d600b0(v3);
-    if (v3->f0x30_32 == 0) {
+    if (__builtin_expect(!!(v3->f0x30_32 == 0), 1)) {
         v6 = (void *)a1->f0x8_64;
         v7 = v6 + (v5 << 3);
         v8 = v7 + 8;
@@ -57,7 +57,7 @@ void sub_140d600b0(struct s_140d600b0_0 *a1)
 
     a1->f0x30_32 = a1->f0x30_32 - 1;
     v1 = a1->f0x38_32;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         a1->f0x38_32 = v1 - 1;
     }
     return;

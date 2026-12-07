@@ -10,7 +10,7 @@ int8_t sub_1455c9180(void *a1, void *a2, void *a3)
     v1 = *(uint64_u *)(*(uint64_u *)a1 + 48);
     *(uint64_u *)a1 = v1;
     v2 = v1 == *(uint64_u *)a3;
-    if (v2) {
+    if (__builtin_expect(!!(v2), 0)) {
         *(uint64_u *)a1 = *(uint64_u *)a2;
     }
     return v2;

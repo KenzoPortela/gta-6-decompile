@@ -17,7 +17,7 @@ int8_t sub_1414db7b0(struct s_1414db7b0_0 *a1)
     if (((v2 + 0x1fffff >= v1) & (v2 <= v1)) == 1) {
         v3 = *(uint64_u *)&g_14abce1e8;
         v4 = (uint64_t)&local_10 - v3;
-        if (((v4 > 0xffffff) | ((uint64_t)&local_10 < v3)) == 0) {
+        if (__builtin_expect(!!(((v4 > 0xffffff) | ((uint64_t)&local_10 < v3)) == 0), 0)) {
             *(uint8_t *)(*(uint64_u *)&g_14abce1f8 + (v4 >> 9)) = 1;
             v1 = local_10;
         }

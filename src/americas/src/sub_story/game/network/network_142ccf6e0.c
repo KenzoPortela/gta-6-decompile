@@ -46,7 +46,7 @@ void sub_142ccf6e0(struct s_142ccf6e0_0 *a1, uint32_t a2)
                     v21 = *(uint128_t *)v20;
                     v22 = movemask8x16(v_select8x16(v21, v_neg8x16(v21), v21) & v_ne8x16(v21, 0));
                     v23 = v22 == 0 ? 16 : ctz32(v22);
-                    if (v14 != v15) {
+                    if (__builtin_expect(!!(v14 != v15), 0)) {
                         if (v23 == 0) break;
                         v24 = v17 + 0x1ffffff;
                         v25 = v20 + 16;

@@ -4,14 +4,14 @@
 
 void *sub_14144db20(void *a1)
 {
-    uint32_t v1, v4, v6, v7, v10, v12, v13, v14, v16, v17, v19, v21, v22, v23, v26, v28, v29, v30;
+    int32_t v1, v4, v6, v7, v10, v12, v13, v14, v16, v17, v19, v21, v22, v23, v26, v28, v29, v30;
     uint64_t v2, v15;
     void *v3, *v8, *v11, *v18, *v24, *v27;
     uint128_t v5, v9, v25;
     bool v20;
 
     v1 = *(uint32_u *)&g_147c363c8;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = *(uint64_u *)a1;
         v3 = *(ptr_u *)&g_147c363d0;
         v4 = v1 - 1;

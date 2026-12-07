@@ -16,7 +16,7 @@ int32_t sub_1440f8ed0(void *a1, uint16_t a2, void *a3)
     do {
         v2 = *(uint32_u *)(a1 + (v1 << 2));
         v3 = (uint64_t)v2 & 0x1ffff;
-        if (v3 == 0x1ffff) {
+        if (__builtin_expect(!!(v3 == 0x1ffff), 0)) {
             v4 = 0;
         } else {
             v5 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v2 >> 17) & 0x1f) << 3));

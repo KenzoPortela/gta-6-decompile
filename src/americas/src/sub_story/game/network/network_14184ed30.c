@@ -14,7 +14,7 @@ void sub_14184ed30(struct s_14184ed30_0 *a1)
     uint32_t v6, v7, v8, v9, v11, v12, v13, v14;
 
     v1 = *(uint64_u *)&g_14ab83ef0 + 31;
-    if ((uint32_t)(v1 >> 5) == 0) {
+    if (__builtin_expect(!!((uint32_t)(v1 >> 5) == 0), 1)) {
         return;
     }
     v2 = (v1 >> 5) & 0xffffffff;
@@ -51,11 +51,11 @@ void sub_14184ed30(struct s_14184ed30_0 *a1)
 void sub_14184ede0(void *a1, uint64_t a2, fn_t a3)
 {
     uint64_t v1, v2, v3, v8, v9;
-    uint16_t v4, v5;
+    int16_t v4, v5;
     uint32_t v6, v7;
 
     if (a3 != NULL) {
-        if (a2 == 0) {
+        if (__builtin_expect(!!(a2 == 0), 0)) {
             a3();
         } else {
             a3(a2, a1);

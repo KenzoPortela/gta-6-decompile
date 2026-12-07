@@ -11,7 +11,7 @@ void sub_1407d3ba0(struct s_1407d3ba0_0 *a1)
     uint64_t v3, v4;
 
     v1 = a1->f0x8_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         a1->f0xc_32 = 0;
         return;
     }
@@ -40,7 +40,7 @@ void sub_1407d3ba0(struct s_1407d3ba0_0 *a1)
             *(uint8_t *)v9 = 128;
         }
         v10 = v5 + 5;
-        if (!sub_overflow_s8(0, *(uint8_t *)v10)) {
+        if (__builtin_expect(!!(!sub_overflow_s8(0, *(uint8_t *)v10)), 0)) {
             *(uint8_t *)v10 = 128;
         }
         v11 = v5 + 6;

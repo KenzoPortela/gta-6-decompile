@@ -25,7 +25,7 @@ uint64_t class_14652e780::vf14(struct s_14168b940_1 *a2)
         return (uint64_t)v1;
     }
     v1 = (struct s_14168b940_32 *)sub_14168ba10(this->f0xd0_32);
-    if ((*(uint8_t *)v1 & 1) == 0) {
+    if (__builtin_expect(!!((*(uint8_t *)v1 & 1) == 0), 0)) {
         return this->vt->vf25(this, a2);
     }
     return (uint64_t)v1;
@@ -61,8 +61,8 @@ void *sub_14168ba10(uint32_t a1)
     void *v3, *v4;
 
     v1 = ((struct s_140073030_34 *)(*(ptr_u *)&g_149298170));
-    v2 = v1->f0x18_16;
     v3 = (void *)v1->f0x10_64;
+    v2 = v1->f0x18_16;
     if (a1 != 0) {
         v4 = (void *)sub_14168ba60(v3, v2, a1);
         if (v4 != NULL) {
@@ -94,7 +94,7 @@ void *sub_14168ba60(void *a1, uint16_t a2, uint32_t a3)
         }
         v4 = v2;
     } while (v4 > 0);
-    if ((uint64_t)v3 != (uint64_t)a1 + v1 * 88 && *(uint32_u *)v3 == a3) {
+    if (__builtin_expect(!!((uint64_t)v3 != (uint64_t)a1 + v1 * 88 && *(uint32_u *)v3 == a3), 0)) {
         return ((char *)(v3)) + 8;
     }
     return NULL;

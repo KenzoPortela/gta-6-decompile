@@ -18,7 +18,7 @@ int32_t sub_141df3690(void)
         v2 = *(ptr_u *)&g_1499a3c98;
         v3 = 0;
         for (;;) {
-            if (*(uint32_u *)v2 == 0xa6bf082d) {
+            if (__builtin_expect(!!(*(uint32_u *)v2 == 0xa6bf082d), 0)) {
                 return v3;
             }
             v3 = v3 + 1;

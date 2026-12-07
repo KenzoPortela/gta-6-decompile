@@ -14,13 +14,13 @@ void sub_140a1c070(struct s_140a1c070_0 *a1, uint8_t a2)
         a1->f0x10_8 = a2;
         return;
     }
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         v2 = atomic_add32((uint64_t)&g_149099624, 1);
     } else {
         v3 = ((uint64_t)v1 << 2) + (uint64_t)g_149099628;
         v4 = atomic_add32(v3, 0xffffffff);
     }
-    if (a2 == 0) {
+    if (__builtin_expect(!!(a2 == 0), 0)) {
         v5 = atomic_add32((uint64_t)&g_149099624, 0xffffffff);
     } else {
         v6 = ((uint64_t)a2 << 2) + (uint64_t)g_149099628;

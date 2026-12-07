@@ -9,7 +9,7 @@ int8_t sub_14522fbe0(void *a1, void *a2, void *a3, void *a4, uint64_t a5)
     uint128_t v1, v2, v3, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21,
         v22, v23, v25, v26, v27;
     struct s_14522fbe0_32 *v4;
-    uint64_t v24, v29, v30;
+    int64_t v24, v29, v30;
     uint32_t v28, v31;
     uint128_t local_1d8;
     uint128_t local_1c8;
@@ -49,7 +49,7 @@ int8_t sub_14522fbe0(void *a1, void *a2, void *a3, void *a4, uint64_t a5)
     v14 = v_fmuladd32x4(v9, v_shuffle32x4(v13, v13, 0, 0, 0, 0), v_fmuladd32x4(v11, v_shuffle32x4(v12, v12, 0, 0, 0, 0), v_fmul32x4(v10, v_shuffle32x4(v7, v7, 0, 0, 0, 0))));
     v15 = v_shuffle32x4(v_fmul32x4(v14, v5), 0, 0, 1, 2, 7);
     v16 = v_fadd32x4(v_shuffle32x4(v15, v15, 0, 2, 4, 6), v_shuffle32x4(v15, v15, 1, 3, 5, 7));
-    if ((v_fcmp_uge32x4(0, v_fadd32x4(v_shuffle32x4(v16, v16, 0, 2, 4, 6), v_shuffle32x4(v16, v16, 1, 3, 5, 7))) & u128(0x8000000080000000, 0x8000000080000000)) == 0) {
+    if (__builtin_expect(!!((v_fcmp_uge32x4(0, v_fadd32x4(v_shuffle32x4(v16, v16, 0, 2, 4, 6), v_shuffle32x4(v16, v16, 1, 3, 5, 7))) & u128(0x8000000080000000, 0x8000000080000000)) == 0), 1)) {
         v17 = *(uint128_t *)(a2 + 112);
         v18 = *(uint128_t *)(a2 + 128);
         v19 = *(uint128_t *)(a2 + 144);
@@ -74,8 +74,8 @@ int8_t sub_14522fbe0(void *a1, void *a2, void *a3, void *a4, uint64_t a5)
         local_128 = v5;
         local_138 = v14;
         v29 = (uint32_t)sub_14522fea0(&local_f8, &local_108, &local_118, &local_128, &local_138);
-        local_158 = v19;
         local_148 = v18;
+        local_158 = v19;
         local_168 = v_shuffle32x4(v26, v26, 0, 0, 0, 0);
         local_178 = v5;
         local_188 = v14;
@@ -86,7 +86,7 @@ int8_t sub_14522fbe0(void *a1, void *a2, void *a3, void *a4, uint64_t a5)
         local_1c8 = v5;
         local_1d8 = v14;
         v31 = (uint32_t)(v29 + (v30 << 1)) + (sub_14522fea0(&local_198, &local_1a8, &local_1b8, &local_1c8, &local_1d8) << 2);
-        if ((v28 & v31) == 0) {
+        if (__builtin_expect(!!((v28 & v31) == 0), 1)) {
             return 0;
         }
         a1 = (void *)(uint64_t)v31;

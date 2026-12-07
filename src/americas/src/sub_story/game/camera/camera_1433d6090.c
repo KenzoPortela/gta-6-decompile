@@ -41,7 +41,7 @@ struct class_14659e650 *sub_1433d6100(void)
 
 void sub_1433d6110(uint64_t a1, struct s_145887a50_0 *a2)
 {
-    if (a2 != NULL) {
+    if (__builtin_expect(!!(a2 != NULL), 0)) {
         sub_145887a50(a2); return;
     }
     return;

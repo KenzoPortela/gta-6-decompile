@@ -11,7 +11,7 @@ void sub_145f1b5e0(void *a1)
     struct class_14663bde0 *v2;
 
     v1 = *(ptr_u *)a1;
-    if ((void *)v1 != &g_149e312b0) {
+    if (__builtin_expect(!!((void *)v1 != &g_149e312b0), 0)) {
         sub_145f1b630(v1, sub_140d06fa0, 0);
         v1->f0x8_32 = 0;
         v2 = *(ptr_u *)&g_14abcc310;
@@ -36,8 +36,8 @@ void sub_145f1b630(struct s_145f1b630_0 *a1, fn_t a2, int32_t a3)
     v2 = a1->f0x10_64;
     *(ptr_u *)local_40 = (void *)a1 + 64;
     v3 = (v2 - (uint64_t)&a1->f0x40_64) << 3;
-    v4 = v3 + 63;
     *(uint64_u *)&local_40[8] = v3;
+    v4 = v3 + 63;
     if (v4 < 64) {
         return;
     }

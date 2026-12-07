@@ -12,7 +12,7 @@ int32_t sub_142762850(void *a1)
     uint32_t v13;
 
     v1 = *(uint16_u *)&g_14999ee88;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = *(uint128_t *)a1;
         v3 = *(ptr_u *)&g_14999ee80;
         v4 = (uint32_t)v1 << 7;

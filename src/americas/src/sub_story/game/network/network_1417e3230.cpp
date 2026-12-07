@@ -8,7 +8,7 @@
 
 void class_1461fb980::vf17(uint32_t a2)
 {
-    if (a2 == 1) {
+    if (__builtin_expect(!!(a2 == 1), 0)) {
         sub_1417e3290(this);
         sub_1417e3260(this); return;
     }
@@ -23,7 +23,7 @@ void sub_1417e3260(struct class_1461fb980 *a1)
     if (a1->f0x34_8 == 1) {
         a1->f0x44_32 = 0x3f800000;
     }
-    if (a1->f0x2a_8 == 1) {
+    if (__builtin_expect(!!(a1->f0x2a_8 == 1), 0)) {
         a1->f0x30_32 = 0x3f800000;
     }
     return;
@@ -31,7 +31,7 @@ void sub_1417e3260(struct class_1461fb980 *a1)
 
 void sub_1417e3290(struct class_1461fb980 *a1)
 {
-    if (a1->f0x34_8 == 0) {
+    if (__builtin_expect(!!(a1->f0x34_8 == 0), 0)) {
         if (a1->f0x2a_8 == 0) {
             return;
         }

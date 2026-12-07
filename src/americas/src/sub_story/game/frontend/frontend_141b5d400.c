@@ -29,7 +29,7 @@ void sub_141b5d400(struct s_141b5d400_0 *a1)
             v10 = a1->f0x0_64;
             v11 = (uint64_t)(v8 | v7) * 592 + *(uint64_u *)&g_14ab83ed0;
             v12 = a1->f0x8_64;
-            if (v10 == 0) {
+            if (__builtin_expect(!!(v10 == 0), 0)) {
                 ((fn_t)v12)(v11);
             } else {
                 ((fn_t)v12)(v10, v11);

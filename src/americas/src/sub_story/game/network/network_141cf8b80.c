@@ -6,7 +6,7 @@
 
 int64_t sub_141cf8b80(struct s_141cf8b80_0 *a1, uint8_t a2)
 {
-    int8_t v1;
+    uint8_t v1;
     struct s_141cf8b80_0 *v2, *v4;
     bool v3;
     int64_t v5, v6;

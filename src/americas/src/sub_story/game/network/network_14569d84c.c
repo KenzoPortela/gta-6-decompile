@@ -117,8 +117,8 @@ struct s_14569d84c_0 *sub_14569d84c(struct s_14569d84c_0 *a1, struct s_14569d84c
     __unknown("unlifted adox",   0,   0,   v133,   &v137);
     __unknown("unlifted adcx",   0,   v137,   v136,   &v138);
     v139 = -v138;
-    v140 = v139 & 0xf3b9cac2fc632551;
     v141 = v139 & 0xbce6faada7179e84;
+    v140 = v139 & 0xf3b9cac2fc632551;
     v142 = v117 < v140;
     v143 = sbb_borrow_u64(v124, v141, v142);
     a1->f0x0_64 = v117 - v140;

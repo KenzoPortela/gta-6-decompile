@@ -47,9 +47,7 @@ uint64_t sub_145883bb0(struct s_145883bb0_0 *a1)
     int32_t v2, v4;
     int64_t v3;
 
-    if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 1))(a1, 0xf7f56ee4)   != 0) {
-        v1 = (uint64_t)a1;
-    } else {
+    if (__builtin_expect(!!(!(((uint8_t (*)(FD_ANYARGS))VCALL(a1, 1))(a1, 0xf7f56ee4)   != 0)), 1)) {
         v2 = a1->f0x68_32;
         if (v2 < 1) {
             v1 = 0;
@@ -60,7 +58,7 @@ uint64_t sub_145883bb0(struct s_145883bb0_0 *a1)
                 v5 = *(uint64_u *)((void *)a1 + (v3 << 3) + 32);
                 if (v5 == 0) goto continue_b9;
                 v1 = sub_145883bb0(v5);
-                if (v1 != 0) {
+                if (__builtin_expect(!!(v1 != 0), 1)) {
                     return v1;
                 }
                 v4 = a1->f0x68_32;
@@ -69,6 +67,8 @@ uint64_t sub_145883bb0(struct s_145883bb0_0 *a1)
             } while (v3 < v4);
             v1 = 0;
         }
+    } else {
+        v1 = (uint64_t)a1;
     }
     return v1;
 }

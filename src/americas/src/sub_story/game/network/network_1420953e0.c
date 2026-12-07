@@ -5,7 +5,7 @@
 
 void sub_1420953e0(uint64_t a1, uint32_t a2, uint32_t a3)
 {
-    if ((int32_t)a3 < 0 || a2 <= a3) {
+    if (__builtin_expect(!!((int32_t)a3 < 0 || a2 <= a3), 0)) {
         return;
     }
     sub_145056b30(a1, a3); return;

@@ -32,7 +32,7 @@ void sub_145f1b500(struct s_145f1b500_0 *a1, uint64_t a2, void *a3, uint64_t a4,
     *(uint64_u *)(v2 + 16) = 0;
     *(uint128_u *)v2 = 0;
     v4 = (void *)a1->f0x40_64;
-    if (v4 == NULL) {
+    if (__builtin_expect(!!(v4 == NULL), 0)) {
         v5 = (void *)a1 + 64;
         v4 = (void *)a1 + 64;
     } else {

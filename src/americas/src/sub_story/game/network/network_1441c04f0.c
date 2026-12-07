@@ -14,8 +14,8 @@ int8_t sub_1441c04f0(void)
     if (v1 == 0) {
         return 0;
     }
-    v2 = *(ptr_u *)&g_14a94aca8;
     v3 = ((uint64_t)v1 << 3) - 8;
+    v2 = *(ptr_u *)&g_14a94aca8;
     v4 = 0;
     for (;;) {
         v5 = *(uint8_t *)*(uint64_u *)(v2 + v4) != 11;

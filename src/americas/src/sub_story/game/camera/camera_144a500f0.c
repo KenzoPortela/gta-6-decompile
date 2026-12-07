@@ -21,7 +21,7 @@ void sub_144a500f0(struct class_1466cb1e0 *a1, struct s_144a500f0_1 *a2, float a
             }
             v1 = (struct s_144a500f0_1 *)a1->f0x960_64;
         }
-        if (v1 != NULL) {
+        if (__builtin_expect(!!(v1 != NULL), 0)) {
             v5 = (struct s_144a500f0_32 *)v1->f0x18_64;
             v6 = atomic_add32((uint64_t)&v1->f0x10_32, 0xffffffff);
             if (v6 == 1) {

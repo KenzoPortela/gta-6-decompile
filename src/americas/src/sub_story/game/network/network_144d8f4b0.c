@@ -39,7 +39,7 @@ void sub_144d8f4b0(struct s_144d8f4b0_0 *a1)
         v1->f0x20_64 = 0;
     } else {
         v5 = a1->f0x6c_32;
-        if ((int32_t)v5 > 7) {
+        if (__builtin_expect(!!((int32_t)v5 > 7), 1)) {
             if (v5 < 257) goto L_b11;
             v6 = 0x10000000039;
         } else {
@@ -178,8 +178,8 @@ void sub_144d8f910(struct s_144d8f910_0 *a1)
     v1 = (struct s_144d8f910_32 *)a1->f0x250_64;
     v2 = (struct s_144d8f910_33 *)VCALL(&a1->f0x8_64, 0)(a1, 1, 2044);
     v3 = *(v256_t *)&g_146186080;
-    v4 = *(v256_t *)&g_14615c160;
     v5 = *(v256_t *)&g_1461860a0;
+    v4 = *(v256_t *)&g_14615c160;
     v1->f0x50_64 = (uint64_t)v2 + 1020;
     *(v256_u *)((void *)v2 + 992) = v3;
     *(v256_u *)((void *)v2 + 1024) = v4;

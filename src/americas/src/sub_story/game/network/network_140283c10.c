@@ -27,7 +27,7 @@ void sub_140283c10(struct s_140283c10_0 *a1, struct s_140283c10_1 *a2)
         return;
     }
     v4 = a1->f0xac_32;
-    if (v4 != 0) {
+    if (__builtin_expect(!!(v4 != 0), 0)) {
         v5 = (uint64_t)v4 << 3;
         v6 = 0;
         for (;;) {
@@ -46,7 +46,7 @@ void sub_140283c10(struct s_140283c10_0 *a1, struct s_140283c10_1 *a2)
     sub_140dc4760(1);
     v7 = a2->f0xac_32;
     v8 = (uint64_t)v7 << 3;
-    if (v7 != 0) {
+    if (__builtin_expect(!!(v7 != 0), 0)) {
         v9 = 0;
         do {
             if (*(uint64_u *)((void *)a2 + v9 + 176) == (uint64_t)a1) {

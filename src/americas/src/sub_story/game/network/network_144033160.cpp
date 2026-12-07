@@ -253,7 +253,7 @@ void class_146597cb0::ctor()
         v1 = this->f0x20_16;
     }
     v6 = (struct s_144033500_33 *)this->f0x10_64;
-    if (v6 != NULL) {
+    if (__builtin_expect(!!(v6 != NULL), 0)) {
         v7 = v6->f0x20_16;
         if (v7 != 0) {
             v8 = (void *)v6->f0x18_64;

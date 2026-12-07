@@ -10,7 +10,7 @@ void sub_141b2a790(struct s_141b2a790_0 *a1)
     void *v5, *v10;
 
     v1 = a1->f0x2844_32;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = 0;
         v3 = v1;
         for (;;) {
@@ -27,7 +27,7 @@ void sub_141b2a790(struct s_141b2a790_0 *a1)
     }
     a1->f0x2840_64 = 3;
     v6 = a1->f0x2864_32;
-    if (v6 == 0) {
+    if (__builtin_expect(!!(v6 == 0), 1)) {
         a1->f0x2860_64 = 1;
         return;
     }

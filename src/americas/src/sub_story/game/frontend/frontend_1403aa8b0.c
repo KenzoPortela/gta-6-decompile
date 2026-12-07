@@ -5,7 +5,7 @@
 
 void sub_1403aa8b0(struct class_14646d8b0 *a1)
 {
-    uint32_t v1, v3;
+    int32_t v1, v3;
     uint64_t v2, v5;
     bool v4;
 

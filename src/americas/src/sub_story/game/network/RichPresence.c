@@ -9,8 +9,8 @@ uint64_t sub_1458173e0(int32_t a1)
     if (a1 == 1) {
         return (uint64_t)"auth";
     }
-    if (a1 > 15) {
-        if (a1 == 16) {
+    if (__builtin_expect(!!(a1 > 15), 0)) {
+        if (__builtin_expect(!!(a1 == 16), 1)) {
             return (uint64_t)"tm";
         }
         if (a1 == 32) {
@@ -20,10 +20,10 @@ uint64_t sub_1458173e0(int32_t a1)
             return (uint64_t)"RichPresence";
         }
     } else {
-        if (a1 == 2) {
+        if (__builtin_expect(!!(a1 == 2), 1)) {
             return (uint64_t)"feed";
         }
-        if (a1 == 4) {
+        if (__builtin_expect(!!(a1 == 4), 1)) {
             return (uint64_t)"ps";
         }
         if (a1 == 8) {

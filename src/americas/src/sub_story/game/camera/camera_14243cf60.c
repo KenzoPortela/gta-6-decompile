@@ -87,7 +87,7 @@ void sub_14243cfa0(void)
     if (*(uint32_u *)&g_14ab45a84 == 4) {
         sub_145857fa0(&g_14ab45a00);
     }
-    if (*(uint32_u *)&g_14ab45b84 == 4) {
+    if (__builtin_expect(!!(*(uint32_u *)&g_14ab45b84 == 4), 0)) {
         sub_145857fa0(&g_14ab45b00); return;
     }
     return;

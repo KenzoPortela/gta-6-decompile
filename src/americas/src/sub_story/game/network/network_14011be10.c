@@ -11,8 +11,8 @@ void sub_14011be10(void *a1, void *a2, float a3, struct s_14011be10_3 *a4, uint3
     void *v4;
 
     v1 = a5;
-    v2 = a3 * 0.025f;
     v3 = *(uint128_t *)a6;
+    v2 = a3 * 0.025f;
     v4 = a2 + 16;
     v5 = (uint32_t)~(int32_t)-(int32_t)(v2 < 0.0f) & as_u32(f32_min_x86(1.0f, v2) * 0.25f);
     v6 = v_fmuladd32x4(v_shuffle32x4(v5, v5, 0, 0, 0, 0), v_fsub32x4(*(uint128_t *)v4, v3), v3);

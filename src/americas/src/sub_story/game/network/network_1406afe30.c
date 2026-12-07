@@ -31,7 +31,7 @@ uint64_t sub_1406afe30(void *a1, void *a2)
     v6 = (uint32_t)v2 & v4;
     v7 = *(uint64_u *)(v5 + (v6 << 4));
     v8 = v7 != 0;
-    if (v7 != 0) {
+    if (__builtin_expect(!!(v7 != 0), 0)) {
         v9 = v1->f0x30_64;
         if (v7 != v9) {
             v10 = (void *)(v5 + 16);

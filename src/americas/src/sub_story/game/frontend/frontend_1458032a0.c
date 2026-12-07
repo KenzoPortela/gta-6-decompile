@@ -64,8 +64,8 @@ void sub_1458032a0(struct s_1458032a0_0 *a1)
     for (;;) {
         v9 = *(ptr_u *)local_38;
         v10 = *(uint32_u *)&local_38[8];
-        if (v9 == NULL) {
-            if (v10 == -1) {
+        if (__builtin_expect(!!(v9 == NULL), 1)) {
+            if (__builtin_expect(!!(v10 == -1), 1)) {
                 a1->f0xd0_16 = 0;
                 a1->f0xe0_16 = 0;
                 v11 = a1->f0x6c_32;
@@ -146,7 +146,7 @@ void sub_1458034e0(void)
     uint64_t v3, v4, v5;
 
     v1 = *(uint16_u *)&g_1492496e0;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = *(ptr_u *)&g_1492496d8;
         v3 = 0;
         for (;;) {

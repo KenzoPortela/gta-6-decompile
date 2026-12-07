@@ -81,11 +81,11 @@ void sub_142333ed0(struct class_1461b92c0 *a1)
     if (v3 == 0x5829d3a) {
         *(ptr_u *)local_28 = (void *)&g_1461bbee0;
     } else if (v3 != 0x62996ffd) {
-        *(ptr_u *)local_28 = (void *)&g_146316ec0;
         *(uint32_u *)&local_28[8] = v3;
+        *(ptr_u *)local_28 = (void *)&g_146316ec0;
     } else {
-        *(ptr_u *)local_28 = (void *)&g_146316f10;
         *(uint8_t *)&local_28[8] = 1;
+        *(ptr_u *)local_28 = (void *)&g_146316f10;
     }
     sub_140591110(v2, ((uint64_t)(local_28)));
     return;

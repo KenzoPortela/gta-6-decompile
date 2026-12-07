@@ -8,7 +8,7 @@ int8_t sub_14534a5d0(uint32_t a1)
 {
     uint64_t v1;
     uint32_t v2;
-    uint8_t v3;
+    int8_t v3;
     void *v4;
 
     v1 = (uint64_t)((a1 >> 17) & 0x1f) * 568;

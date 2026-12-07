@@ -37,10 +37,10 @@ void sub_145af49f0(struct s_145af49f0_0 *a1, struct s_145af49f0_1 *a2)
         v1 = a2;
     }
     v2 = (struct s_145af4a80_0 *)a1->f0x88_64;
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 0)) {
         v3 = NULL;
     } else {
-        if (v1 == NULL) {
+        if (__builtin_expect(!!(v1 == NULL), 0)) {
             v4 = NULL;
         } else {
             v4 = (struct s_1407d50f0_0 *)v1->f0x50_64;
@@ -96,7 +96,7 @@ void sub_145af4ac0(void *a1)
         v1->f0x8_32 = v3;
         v4 = (void *)(v1->f0x20_64 & 0xfffffffffffffffc);
         if (((uint32_t)v3 & 0x3fffff) == 0) {
-            if (!(((uint32_t)v3 >> 24) & 1)) {
+            if (__builtin_expect(!!(!(((uint32_t)v3 >> 24) & 1)), 1)) {
                 v1->f0x8_32 = (uint32_t)v3 & 0x8ec00000;
                 if (v3 <= -1) {
                     sub_140d05660(v4, v1);
@@ -131,11 +131,11 @@ void sub_145af4b70(struct s_145af4b70_0 *a1)
 
     v1 = (struct s_145af4b70_32 *)sub_145b3d820(a1->f0x98_64, a1->f0xa0_64);
     v2 = (struct s_145af4b70_33 *)a1->f0x48_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         v3 = NULL;
         v4 = 0xffffffff;
     } else {
-        if (v2 != NULL) {
+        if (__builtin_expect(!!(v2 != NULL), 0)) {
             if (v2->f0x30_64 != 0) {
                 if ((*(uint8_t *)(sub_145159620(v2) + 10) & 0x20) != 0) {
                     v3 = NULL;
@@ -144,8 +144,8 @@ void sub_145af4b70(struct s_145af4b70_0 *a1)
                 }
                 v5 = (struct s_145af4b70_36 *)sub_145159620(v3);
                 v6 = v5->f0x90_64;
-                if (v6 != 0) {
-                    if (((uint8_t)v6 & 1) != 0) {
+                if (__builtin_expect(!!(v6 != 0), 0)) {
+                    if (__builtin_expect(!!(((uint8_t)v6 & 1) != 0), 0)) {
                         v7 = *(uint64_u *)((v6 & 0xfffffffffffffffe) + 8);
                         if (v7 == 0) goto L_145af4ce0;
                     } else {
@@ -185,7 +185,7 @@ void sub_145af4b70(struct s_145af4b70_0 *a1)
         }
         a1->f0xd0_64 = (uint64_t)v10;
     }
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 1)) {
         return;
     }
     v12 = (struct s_145af4b70_33 *)a1->f0x48_64;

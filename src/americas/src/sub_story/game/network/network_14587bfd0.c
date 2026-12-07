@@ -41,7 +41,7 @@ void sub_14587bfd0(struct s_14132acb0_0 *a1, struct s_14587bfd0_1 *a2)
     v5 = (void *)sub_144dd30b0(a2->f0x9c_32);
     if (v5 != NULL) {
         v6 = (void *)sub_144dd9c70(VCALL(v5, 44)(v5), 0x7d6b4cd6);
-        if (v6 != NULL) {
+        if (__builtin_expect(!!(v6 != NULL), 0)) {
             sub_144138bd0(v6, a1); return;
         }
     }

@@ -14,8 +14,8 @@ uint64_t sub_145f03e70(void)
 {
     uint64_t v1;
 
-    v1 = *(uint64_u *)&g_14abce390;
     *(ptr_u *)&g_1499fd2c8 = (void *)sub_145b63b10;
+    v1 = *(uint64_u *)&g_14abce390;
     *(uint64_u *)&g_1499fd2d0 = v1;
     *(uint64_u *)&g_1499fd2d8 = 0;
     *(uint64_u *)&g_1499fd2e8 = 0;

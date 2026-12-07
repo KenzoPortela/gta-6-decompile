@@ -15,7 +15,7 @@ struct class_14659e650 *sub_1452d27f0(uint64_t a1, void *a2)
     if (v1 == (uint64_t)class_1466911e0__vf2) {
         return *(ptr_u *)&g_146dd7e70;
     }
-    if (v1 == (uint64_t)class_1466912a0__vf2) {
+    if (__builtin_expect(!!(v1 == (uint64_t)class_1466912a0__vf2), 0)) {
         return *(ptr_u *)&g_146dd7f28;
     }
     return ((fn_t)v1)(a2, a2);

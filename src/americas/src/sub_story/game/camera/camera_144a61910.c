@@ -81,7 +81,7 @@ void sub_144a61a20(struct s_144a61a20_0 *a1, uint64_t a2)
         return;
     }
     v2 = a2 == 0;
-    if (v2) {
+    if (__builtin_expect(!!(v2), 0)) {
         v3 = 0x1ffff;
     } else {
         v4 = *(ptr_u *)&g_14abbe8c8;
@@ -101,7 +101,7 @@ void sub_144a61a20(struct s_144a61a20_0 *a1, uint64_t a2)
     a1->f0x34_32 = v1 + 1;
     v8 = (uint64_t)a1 + v6 + 56;
     *(uint32_u *)v8 = 0x1ffff;
-    if (v2) {
+    if (__builtin_expect(!!(v2), 0)) {
         v9 = 0x1ffff;
     } else {
         v10 = *(ptr_u *)&g_14abbe8c8;

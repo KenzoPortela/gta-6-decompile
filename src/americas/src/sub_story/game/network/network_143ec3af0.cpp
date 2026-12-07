@@ -163,7 +163,7 @@ void class_14655d3b0::dtor()
         VCALL(v1, 0)(v1, 1);
     }
     v2 = this->f0x28_32;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         v3 = 0;
         v4 = v2;
         for (;;) {
@@ -181,7 +181,7 @@ void class_14655d3b0::dtor()
         }
     }
     v7 = this->f0x20_64;
-    if (v7 != 0) {
+    if (__builtin_expect(!!(v7 != 0), 0)) {
         sub_144d9c130(v7);
     }
     this->f0x20_64 = 0;

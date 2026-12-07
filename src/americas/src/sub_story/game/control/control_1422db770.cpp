@@ -94,7 +94,7 @@ int8_t sub_1422db850(uint32_t a1, uint32_t a2)
     uint64_t v1;
     uint8_t v2;
 
-    if (a1 != 0) {
+    if (__builtin_expect(!!(a1 != 0), 0)) {
         v1 = sub_144e58980(a2);
         v2 = (a1 == 1) ^ (v1 != 0);
     } else {
@@ -275,7 +275,7 @@ void sub_1422dbb20(struct s_1422dbb20_0 *a1, uint32_t a2)
     }
     v4 = ((struct s_14042cf90_0 *)(((char *)((void *)a1)) + 48));
     v2->f0x8_64 = (uint64_t)v4;
-    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
         sub_1455db994();
     }
     if (*(uint64_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5192) == 0) {
@@ -334,8 +334,8 @@ void class_14619fa10::sub_1422dbd50(uint32_t a2, uint32_t a3, uint32_t a4, uint3
         if (*(uint64_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5192) == 0) {
             v2->f0x10_16 = 0;
         }
-        v2->f0x14_32 = 0;
         v2->f0x18_8 = 2;
+        v2->f0x14_32 = 0;
         v2->f0x20_8 = this->f0x124_8 & 1;
         v2->f0x28_32 = 0;
         v2->f0x30_64 = 0;
@@ -345,8 +345,8 @@ void class_14619fa10::sub_1422dbd50(uint32_t a2, uint32_t a3, uint32_t a4, uint3
         v2->f0x44_32 = 0;
         v2->f0x48_8 = 0;
         v2->f0x4c_32 = v1;
-        v2->f0x50_32 = 0;
         v2->f0x54_8 = 2;
+        v2->f0x50_32 = 0;
         if ((this->f0xc2_8 & 0x20) != 0) {
             sub_14042de50(((struct s_14042cf90_0 *)(v3)), 0);
         }
@@ -432,8 +432,8 @@ void sub_1422dbf80(struct s_1422dbf80_0 *a1, uint32_t a2, uint32_t a3, uint32_t 
         v2->f0x18_8 = 2;
         v2->f0x20_8 = a1->f0x124_8 & 1;
         v2->vt = ((struct class_1461a5320_vtbl *)((void *)&g_1461a5320));
-        v2->f0x28_32 = a4;
         v2->f0x2c_32 = 0;
+        v2->f0x28_32 = a4;
         v2->f0x30_f32 = (float)(int64_t)(uint64_t)a2;
         v2->f0x34_f32 = (float)(int64_t)(uint64_t)a3;
         v2->f0x38_64 = 0;
@@ -484,8 +484,8 @@ void class_14619fa10::sub_1422dc0b0(uint32_t a2, uint32_t a3, uint32_t a4, uint3
         v2->f0x18_8 = 255;
         v2->f0x20_8 = this->f0x124_8 & 1;
         v2->vt = ((struct class_1461a5320_vtbl *)((void *)&g_1461a5320));
-        v2->f0x28_32 = a4;
         v2->f0x2c_32 = 0;
+        v2->f0x28_32 = a4;
         v2->f0x30_f32 = (float)(int64_t)(uint64_t)a2;
         v2->f0x34_f32 = (float)(int64_t)(uint64_t)a3;
         v2->f0x38_64 = 0;

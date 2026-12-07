@@ -16,7 +16,7 @@ void *sub_144da4590(void)
 
 void sub_144da45a0(void *a1, struct s_144da45a0_1 *a2, uint16_t a3)
 {
-    if (a3 > 767) {
+    if (__builtin_expect(!!(a3 > 767), 0)) {
         a2->f0x4_16 = a2->f0x4_16 | 0x7fff;
         a2->f0x0_32 = 0;
         a2->f0x6_8 = a2->f0x6_8 & 0xfe;

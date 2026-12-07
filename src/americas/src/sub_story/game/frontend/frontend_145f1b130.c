@@ -17,7 +17,7 @@ void sub_145f1b130(struct s_145f1b130_0 *a1)
     v1 = (void *)(a1->f0x30_64 & 0xfffffffffffffffc);
     v2 = v1 + 8;
     v3 = atomic_add32((uint64_t)v2, 0xffffffff);
-    if (v3 == 1) {
+    if (__builtin_expect(!!(v3 == 1), 0)) {
         v4 = *(ptr_u *)&g_14abcc310;
         v4->vt->vf12__purecall(v4, v1);
     }

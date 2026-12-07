@@ -11,7 +11,7 @@ uint64_t class_1465eacc0::vf2()
 
     v1 = *(ptr_u *)(this->f0x8_64 + 32);
     v2 = *(uint64_u *)(*(uint64_u *)v1 + 120);
-    if (v2 != (uint64_t)sub_144e89130) {
+    if (__builtin_expect(!!(v2 != (uint64_t)sub_144e89130), 0)) {
         return ((fn_t)v2)(v1, sub_144e89130);
     }
     return v2;

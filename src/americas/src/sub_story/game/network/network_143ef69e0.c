@@ -21,7 +21,7 @@ void *sub_143ef6a00(struct s_143ef6a00_0 *a1)
     v2 = *(uint64_u *)&g_14abce178;
     v3 = (struct s_143ef6a00_33 *)v1->f0x0_64;
     local_10 = (uint64_t)v3;
-    if (((v2 + 0x1fffff >= (uint64_t)v3) & (v2 <= (uint64_t)v3)) == 1) {
+    if (__builtin_expect(!!(((v2 + 0x1fffff >= (uint64_t)v3) & (v2 <= (uint64_t)v3)) == 1), 1)) {
         v4 = *(uint64_u *)&g_14abce1e8;
         v5 = (uint64_t)&local_10 - v4;
         if (((v5 > 0xffffff) | ((uint64_t)&local_10 < v4)) == 0) {

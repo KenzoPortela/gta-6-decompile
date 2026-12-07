@@ -61,11 +61,11 @@ void sub_1437cca10(struct class_14650a3d0 *a1)
                         local_a8 = 0;
                     }
                 }
-                v19 = *(float_u *)&g_148fe3c1c;
                 v20 = *(float_u *)&local_98[4] - *(float_u *)local_98;
+                v19 = *(float_u *)&g_148fe3c1c;
                 if (v20 > v19 || (v12 & 1) != 0) {
                     v21 = ((!(v20 > v19) | v12) & 1) != 0;
-                    if (v21) {
+                    if (__builtin_expect(!!(v21), 0)) {
                         v22 = (uint64_t)v3 - 112;
                     } else {
                         v22 = (uint64_t)local_98;
@@ -90,7 +90,7 @@ void sub_1437cca10(struct class_14650a3d0 *a1)
                     v25 = -0.1f + *(float_u *)v24;
                     v26 = as_f32(local_a4);
                     if (*(float_u *)&local_98[4] - *(float_u *)local_98 > *(float_u *)&g_148fe3c1c || v25 > v26) {
-                        if (v25 > v26) {
+                        if (__builtin_expect(!!(v25 > v26), 1)) {
                             v27 = 0;
                         } else {
                             v27 = *(uint128_t *)local_98;
@@ -117,7 +117,7 @@ void sub_1437cca10(struct class_14650a3d0 *a1)
     v30 = (uint64_t)v28 * 208 + (uint64_t)v29;
     do {
         v31 = v29->f0xba_16;
-        if (v31 != 0) {
+        if (__builtin_expect(!!(v31 != 0), 0)) {
             v32 = v29->f0xb0_64;
             v33 = (uint64_t)((uint32_t)v31 << 3) * 5;
             v34 = 0;
@@ -177,7 +177,7 @@ void sub_1437ccdd0(void *a1, uint16_t a2, float a3, void *a4, uint64_t a5, uint6
         v3 = v3 + 16;
     } while (a2 != v5);
     v8 = *(uint32_u *)v2;
-    if ((int32_t)(v4 | v8) > -1) {
+    if (__builtin_expect(!!((int32_t)(v4 | v8) > -1), 0)) {
         v9 = v_fsub32x4(*(uint128_t *)(a1 + ((uint64_t)v4 << 4)), *(uint128_u *)(a1 + ((uint64_t)v8 << 4)));
         v10 = v_fmul32x4(v9, v9);
         v11 = as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v10, v10, 0, 2, 4, 6), v_shuffle32x4(v10, v10, 1, 3, 5, 7)));
@@ -194,7 +194,7 @@ void sub_1437cceb0(void *a1, struct s_1437cceb0_1 *a2, uint16_t a3, void *a4)
     uint64_t v6, v8;
     void *v7;
 
-    if (a3 == 0) {
+    if (__builtin_expect(!!(a3 == 0), 0)) {
         *(uint128_t *)a1 = 0;
     } else {
         v1 = a2->f0x8_32;
@@ -213,7 +213,7 @@ void sub_1437cceb0(void *a1, struct s_1437cceb0_1 *a2, uint16_t a3, void *a4)
             do {
                 v10 = *(float_u *)v7;
                 v11 = v10 + 0.4f;
-                if (v8 >= v6) {
+                if (__builtin_expect(!!(v8 >= v6), 0)) {
                     if (as_f32((uint32_t)v3) > v11) {
                         v5 = v9;
                         break;

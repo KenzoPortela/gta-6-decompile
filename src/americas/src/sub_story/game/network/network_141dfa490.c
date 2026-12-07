@@ -28,7 +28,7 @@ void sub_141dfa490(uint32_t a1, void *a2, struct s_1401bd1f0_0 *a3, uint32_t a4)
         v9 = a2 + (uint64_t)v8 * 400;
         v10 = *(uint128_t *)v9;
         v11 = movemask8x16(v_eq8x16(v10, v6));
-        if (v11 != 0) {
+        if (__builtin_expect(!!(v11 != 0), 0)) {
             v12 = v9 + 16;
             v13 = (uint16_t)v11;
             do {

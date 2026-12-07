@@ -24,7 +24,7 @@ __regs_t sub_145807a90(struct s_145807a90_0 *a1, void *a2)
     }
     v1 = VCALL(a2, 6)(a2,   &xmm0);
     v2 = a1->f0x0_32;
-    if ((uint8_t)v1 == 0) {
+    if (__builtin_expect(!!((uint8_t)v1 == 0), 0)) {
         if (v2 != 0x1ffff) {
             v3 = *(ptr_u *)&g_14abb6918;
             v4 = *(uint32_u *)(v3->f0x28_64 + ((uint64_t)(v2 & 0x1ffff) << 2));
@@ -97,8 +97,11 @@ __regs_t sub_145807a90(struct s_145807a90_0 *a1, void *a2)
             return __regs(  rax,   xmm0);
         }
         v25 = a1->f0x1c_32;
-        if (v25 != 0) {
-            if (v25 != 1) {
+        if (!(v25 != 0)) {
+            v12 = (void *)a1 + 24;
+            v13 = 1;
+        } else {
+            if (__builtin_expect(!!(v25 != 1), 0)) {
                 if (v25 != 2) {
                     rax = v25;
                     return __regs(  rax,   xmm0);
@@ -109,9 +112,6 @@ __regs_t sub_145807a90(struct s_145807a90_0 *a1, void *a2)
                 v12 = (void *)a1 + 24;
                 v13 = 0;
             }
-        } else {
-            v12 = (void *)a1 + 24;
-            v13 = 1;
         }
     }
     return __tailcall(sub_1407e5920(v12, v13));

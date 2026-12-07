@@ -15,8 +15,8 @@ void sub_141615220(void *a1, void *a2, uint64_t a3, uint64_t a4)
     v3 = ((int32_t)(a3 + a4 - 1) >> 3) - v1;
     v4 = (uint32_t)a4 & 7;
     v5 = (uint8_t)shl32((uint32_t)*(uint8_t *)v2, v4);
-    if ((int32_t)a3 < 9 || v3 < 1) {
-        if (v3 < 1) {
+    if (__builtin_expect(!!((int32_t)a3 < 9 || v3 < 1), 0)) {
+        if (__builtin_expect(!!(v3 < 1), 1)) {
             *(uint32_u *)a2 = v5 >> ((uint8_t)(((uint32_t)(a3 + 7) & 0xf8) - (uint32_t)a3) & 0x1f);
             return;
         }
@@ -35,7 +35,7 @@ void sub_141615220(void *a1, void *a2, uint64_t a3, uint64_t a4)
                 break;
             }
         }
-        if (v7 >= (uint32_t)v3) {
+        if (__builtin_expect(!!(v7 >= (uint32_t)v3), 1)) {
             *(uint32_u *)a2 = v5 >> ((uint8_t)(((uint32_t)(a3 + 7) & 0xf8) - (uint32_t)a3) & 0x1f);
             return;
         }

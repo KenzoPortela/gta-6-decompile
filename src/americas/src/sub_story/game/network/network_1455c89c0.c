@@ -21,7 +21,7 @@ void sub_1455c89c0(struct s_1455c89c0_0 *a1)
     v5 = 0;
     do {
         v6 = *(uint32_u *)(v2 + v5) & 0x1ffff;
-        if (v6 != 0x1ffff) {
+        if (__builtin_expect(!!(v6 != 0x1ffff), 0)) {
             *(uint16_u *)(v3 + ((uint64_t)v6 << 1)) = 0xffff;
         }
         v5 = v5 + 12;

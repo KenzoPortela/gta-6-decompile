@@ -91,14 +91,14 @@ void sub_1441fa1f0(struct s_1441fa1f0_0 *a1, uint8_t a2, struct s_14546b690_1 *a
     v11 = a1->f0x5d_8;
     v12 = (v11 & 0xfe) | v4;
     a1->f0x5d_8 = v12;
-    v13 = (void *)a1->f0x30_64;
     v14 = (void *)a1->f0x38_64;
+    v13 = (void *)a1->f0x30_64;
     if (((v14 == NULL) | (v13 == NULL) | ((v9 & 6) != 2)) != 0) {
         v15 = v12;
     } else {
         v16 = (struct s_1441fa1f0_32 *)a1->f0x8_64;
-        v17 = v12 & 0x7f;
         v18 = (v11 < 0) | (*(uint32_u *)&g_14a958358 < v16->f0x38_32 + a1->f0x54_32);
+        v17 = v12 & 0x7f;
         a1->f0x5d_8 = (v18 << 7) | v17;
         v19 = *(uint128_t *)(v13 + 112);
         v20 = *(uint128_t *)(v14 + 112);
@@ -168,8 +168,8 @@ void sub_1441fa450(struct s_14546b690_1 *a1, struct s_14546b690_1 *a2, void *a3,
     v3 = a7;
     v4 = a8;
     v5 = (struct s_1441fa4f0_0 *)sub_1441fa160();
-    v6 = *(uint128_t *)a4;
     local_58 = *(uint128_t *)a3;
+    v6 = *(uint128_t *)a4;
     local_68 = v6;
     sub_1441fa4f0(v5, a1, a2, &local_58, &local_68, v1, v2, v3, v4);
     return;

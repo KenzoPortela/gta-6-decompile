@@ -4,10 +4,10 @@
 
 int32_t sub_1456c7060(uint32_t a1)
 {
-    uint32_t v1;
+    int32_t v1;
 
     v1 = a1 - 1;
-    if (v1 > 15) {
+    if (__builtin_expect(!!(v1 > 15), 0)) {
         return 0;
     }
     switch ((uint64_t)v1) {

@@ -24,8 +24,8 @@ void sub_1414dc520(struct s_1414dc520_0 *a1, uint32_t a2)
             if (v5 != NULL) {
                 sub_1414dc600(v5, v6);
             }
-            v5 = (void *)v5 + 16;
             v6 = (void *)v6 + 16;
+            v5 = (void *)v5 + 16;
             v7 = v7 - 16;
         } while (v7 != 0);
         do {
@@ -50,7 +50,7 @@ void sub_1414dc5c0(struct s_1414dc5d0_0 *a1)
 
 void sub_1414dc5d0(struct s_1414dc5d0_0 *a1)
 {
-    if (a1->f0xd_8 == 1) {
+    if (__builtin_expect(!!(a1->f0xd_8 == 1), 0)) {
         a1->f0x8_32 = 0;
         sub_1414dc670(a1);
         a1->f0xd_8 = 0;
@@ -73,7 +73,7 @@ struct s_1414dc620_0 *sub_1414dc620(struct s_1414dc620_0 *a1, struct s_1414dc620
         a1->f0x0_64 = a2->f0x0_64;
         a1->f0x8_32 = a2->f0x8_32;
         a1->f0xc_8 = a2->f0xc_8;
-        if (a2->f0xd_8 == 1) {
+        if (__builtin_expect(!!(a2->f0xd_8 == 1), 0)) {
             sub_1419777b0(a1);
         }
     }
@@ -85,7 +85,7 @@ void sub_1414dc670(void *a1)
     int32_t v1;
 
     v1 = *(uint32_u *)a1;
-    if (v1 == 0 || v1 > 96) {
+    if (__builtin_expect(!!(v1 == 0 || v1 > 96), 0)) {
         return;
     }
     ((void (*)(FD_ANYARGS))sub_141fc0270)((void *)&g_14aa27210 + (int64_t)v1 * 24, a1, 8); return;

@@ -34,7 +34,7 @@ void sub_1458fb060(uint32_t a1, uint32_t a2, uint32_t a3, uint32_t a4)
             ((fn_t)v4)(v3, a1, a2, a3, (uint8_t)a4);
         }
         v5 = *(uint8_t *)&local_50[40];
-        if ((v5 & 1) == 0) {
+        if (__builtin_expect(!!((v5 & 1) == 0), 0)) {
             *(uint8_t *)&local_50[40] = v5 | 1;
             v1 = *(ptr_u *)&local_50[8];
         } else {

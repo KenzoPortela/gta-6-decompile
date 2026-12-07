@@ -133,13 +133,13 @@ uint64_t class_1462ec750::vf28(struct s_1427ec220_1 *a2)
         v1 = sub_142395d80(((struct s_142394e60_0 *)(((char *)((void *)this)) + 88)));
         v4 = 0x37418674;
     } else {
-        if (v3 != 0xbdf84637) {
+        if (__builtin_expect(!!(v3 != 0xbdf84637), 0)) {
             return v3;
         }
         v1 = sub_142395d10(((struct s_142394e60_0 *)(((char *)((void *)this)) + 88)));
         v4 = 0xdc46f9cc;
     }
-    if ((uint8_t)v1 == 0) {
+    if (__builtin_expect(!!((uint8_t)v1 == 0), 1)) {
         sub_140864100(((struct class_1462f1ef0 *)(this)), v4);
     }
     return v1;

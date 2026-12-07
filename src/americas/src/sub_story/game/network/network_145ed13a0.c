@@ -15,9 +15,9 @@ struct s_145ed13a0_0 *sub_145ed13a0(struct s_145ed13a0_0 *a1)
     v4 = *(v256_t *)&g_146169ac0;
     *(v256_u *)((void *)a1 + 68) = v3;
     *(v256_u *)((void *)a1 + 100) = v4;
-    a1->f0x84_64 = 0x3d4ccccd3dcccccd;
     a1->f0x8c_32 = 0x3dcccccd;
     a1->f0x90_16 = 30;
+    a1->f0x84_64 = 0x3d4ccccd3dcccccd;
     a1->f0x94_64 = 0x2bc000003e8;
     a1->f0x9c_64 = 0x3fe000003fa00000;
     a1->f0xa4_32 = 3000;

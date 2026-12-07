@@ -17,7 +17,7 @@ void sub_145229760(struct s_145229760_0 *a1, struct s_145229760_1 *a2)
     v1 = a1->f0x0_32;
     v2 = (void *)a1->f0x8_64;
     v3 = v1 << 4;
-    if (v3 == 0) {
+    if (__builtin_expect(!!(v3 == 0), 0)) {
         v4 = 0;
     } else {
         v4 = 0;
@@ -40,7 +40,7 @@ void sub_145229760(struct s_145229760_0 *a1, struct s_145229760_1 *a2)
     v9 = v2;
     do {
         v10 = v7->f0x8_64;
-        if (v10 == 0) {
+        if (__builtin_expect(!!(v10 == 0), 0)) {
             if (v4 != v3) {
                 v11 = v4 + 1;
                 for (;;) {
@@ -59,7 +59,7 @@ void sub_145229760(struct s_145229760_0 *a1, struct s_145229760_1 *a2)
                 v11 = v4 + 1;
                 for (;;) {
                     if (v11 >= v3) {
-                        if (v11 == v3) {
+                        if (__builtin_expect(!!(v11 == v3), 1)) {
                             v11 = v3;
                             break;
                         }
@@ -71,7 +71,7 @@ void sub_145229760(struct s_145229760_0 *a1, struct s_145229760_1 *a2)
             v14 = v7->f0x4_32;
             v15 = a2->f0x0_64;
             v16 = a2->f0x8_64;
-            if (v15 == 0) {
+            if (__builtin_expect(!!(v15 == 0), 0)) {
                 *(uint32_u *)local_40 = v13;
                 *(uint32_u *)&local_40[4] = v14;
                 v17 = ((fn_t)v16)(local_40, v10, v10, v7);

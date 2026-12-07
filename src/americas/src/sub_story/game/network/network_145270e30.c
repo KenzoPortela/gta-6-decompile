@@ -13,7 +13,7 @@ uint64_t sub_145270e30(void *a1, void *a2)
     if (a1 != NULL) {
         strtod(a1, &local_20);
         v1 = (void *)local_20;
-        if (*(uint8_t *)v1 == 35) {
+        if (__builtin_expect(!!(*(uint8_t *)v1 == 35), 0)) {
             v2 = v1 + 1;
             v3 = *(uint8_t *)v2;
             if (v3 != 48 || ((uint32_t)*(uint8_t *)(v1 + 2) | 0x20) != 120) {

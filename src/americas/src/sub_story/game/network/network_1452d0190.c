@@ -15,7 +15,7 @@ void sub_1452d0190(uint32_t a1, void *a2, fn_t a3, uint64_t a4)
     v2 = 0;
     for (;;) {
         v3 = v1 == v2;
-        if (v3) {
+        if (__builtin_expect(!!(v3), 0)) {
             v4 = *(uint64_u *)(a2 + v2);
             if (v4 == 0) break;
         } else {

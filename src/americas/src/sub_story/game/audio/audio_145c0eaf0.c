@@ -225,14 +225,14 @@ void sub_145c0ef10(void)
     struct s_14415d3a0_0 *v2;
 
     v1 = *(uint64_u *)&g_14ab47f40;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         sub_144d9c130(v1);
     }
     *(uint64_u *)&g_14ab47f40 = 0;
     *(uint32_u *)&g_14ab47f48 = 0;
     *(uint8_t *)&g_14ab47f50 = 0;
     v2 = *(ptr_u *)&g_14ab47f38;
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 0)) {
         sub_14415d3a0(v2);
         ((void (*)(FD_ANYARGS))sub_144d9c130)(v2, 24);
         *(uint64_u *)&g_14ab47f38 = 0;

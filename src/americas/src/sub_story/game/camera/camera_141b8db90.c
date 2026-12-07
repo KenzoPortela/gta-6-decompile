@@ -13,7 +13,7 @@ void sub_141b8db90(struct s_141b8db90_0 *a1, uint64_t a2)
     uint8_t local_1c[4];
 
     v1 = a1->f0x10_64;
-    if (a1->f0x8_64 > a2) {
+    if (__builtin_expect(!!(a1->f0x8_64 > a2), 0)) {
         if (v1 >> 1 <= a2) {
             a1->f0x8_64 = a2;
             return;
@@ -26,12 +26,12 @@ void sub_141b8db90(struct s_141b8db90_0 *a1, uint64_t a2)
             goto L_b11;
         }
     } else {
-        if (v1 >= a2) {
+        if (__builtin_expect(!!(v1 >= a2), 1)) {
             a1->f0x8_64 = a2;
             return;
         }
         v6 = (a2 >> 2) + a2;
-        if (v1 == v6) {
+        if (__builtin_expect(!!(v1 == v6), 1)) {
             a1->f0x8_64 = a2;
             return;
         }

@@ -10,13 +10,13 @@ float sub_14001b8c0(struct s_14001b8c0_0 *a1, struct s_14001b8c0_1 *a2, struct s
     uint32_t v8, v18;
     bool v9, v17, v22, v23, v32;
     uint64_t v10;
-    int32_t v11;
+    uint32_t v11;
     uint8_t v20, v21, v31;
 
     v1 = (void *)a5;
     v2 = a2->f0x0_f32;
     v3 = a3->f0x0_f32;
-    if (v2 != 0.0f) {
+    if (__builtin_expect(!!(v2 != 0.0f), 1)) {
         v4 = a1->f0x0_f32;
         v5 = 1.0f / v2;
         v6 = (v3 - v4) * v5;
@@ -50,7 +50,7 @@ float sub_14001b8c0(struct s_14001b8c0_0 *a1, struct s_14001b8c0_1 *a2, struct s
         v16 = (v15 - v13) * v14;
         if (v12 > 0.0f) {
             v17 = ((uint8_t)v10 & !(as_f32(v8) > v16)) != 0;
-            if (!v17) {
+            if (__builtin_expect(!!(!v17), 0)) {
                 v8 = as_u32(v16);
             }
             v18 = v17 ? (uint32_t)(uint8_t)v10 : 1;
@@ -67,7 +67,7 @@ float sub_14001b8c0(struct s_14001b8c0_0 *a1, struct s_14001b8c0_1 *a2, struct s
             v21 = (uint8_t)v10 & !(v16 > v6);
             v22 = v21 == 0;
             v23 = v21 != 0;
-            if (!v23) {
+            if (__builtin_expect(!!(!v23), 0)) {
                 v6 = v16;
             }
             v20 = v23 ? (uint32_t)(uint8_t)v10 : 1;
@@ -88,7 +88,7 @@ float sub_14001b8c0(struct s_14001b8c0_0 *a1, struct s_14001b8c0_1 *a2, struct s
         return as_f32(v8);
     }
     v25 = a2->f0x8_f32;
-    if (v25 != 0.0f) {
+    if (__builtin_expect(!!(v25 != 0.0f), 1)) {
         v26 = a1->f0x8_f32;
         v27 = 1.0f / v25;
         v28 = a3->f0x8_f32;

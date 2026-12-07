@@ -13,8 +13,8 @@ void sub_143ef0530(void *a1, struct s_143ef0530_1 *a2, void *a3, uint16_t a4, ui
     v1 = a5;
     v2 = a6;
     memset(a2, 0, 0x20000);
-    v3 = a4;
     v4 = a4 == 0;
+    v3 = a4;
     if (v4) {
         v5 = 0;
     } else {
@@ -56,7 +56,7 @@ void sub_143ef0530(void *a1, struct s_143ef0530_1 *a2, void *a3, uint16_t a4, ui
         for (;;) {
             v20 = *(uint16_u *)(a3 + (v18 << 1));
             if (v9 >= v20) {
-                if (v9 == v20 && (uint16_t)v19 != 0) {
+                if (__builtin_expect(!!(v9 == v20 && (uint16_t)v19 != 0), 0)) {
                     v21 = v17 + v18;
                     v22 = (uint16_t)v14;
                     v14 = v14 + 1;

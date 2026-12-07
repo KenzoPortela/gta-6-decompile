@@ -11,7 +11,7 @@ int8_t sub_14548f220(struct s_14548f220_0 *a1)
     void *v3, *v8, *v11;
     uint128_t v5, v9;
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 0)) {
         v1 = 0;
     } else {
         v1 = a1->f0x60_64;
@@ -29,7 +29,7 @@ int8_t sub_14548f220(struct s_14548f220_0 *a1)
         v8 = v3 + (uint64_t)v7 * 3344;
         v9 = *(uint128_t *)v8;
         v10 = movemask8x16(v_eq8x16(v9, v_shuffle8x16(v5, v5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
-        if (v10 != 0) {
+        if (__builtin_expect(!!(v10 != 0), 0)) {
             v11 = v8 + 16;
             v12 = (uint16_t)v10;
             do {

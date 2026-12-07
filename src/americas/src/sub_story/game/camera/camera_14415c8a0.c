@@ -16,7 +16,7 @@ void sub_14415c8a0(void *a1, void *a2, int32_t a3)
     v2 = a2 + 16;
     v3 = 0;
     do {
-        if (v1 >= a3) {
+        if (__builtin_expect(!!(v1 >= a3), 0)) {
             v4 = (uint64_t)local_208 + v3;
             *(uint64_u *)(v4 + 256) = 0x7f7fffff7f7fffff;
             *(uint64_u *)((void *)(v4 + 256) + 8) = 0x7f7fffff7f7fffff;

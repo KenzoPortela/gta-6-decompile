@@ -6,7 +6,7 @@
 void sub_140747470(struct s_140747470_0 *a1, uint32_t a2)
 {
     uint64_t rax;
-    uint8_t v1, v3, v8;
+    int8_t v1, v3, v8;
     uint32_t v2, v5, v7;
     uint64_t v4, v6;
 
@@ -20,14 +20,14 @@ void sub_140747470(struct s_140747470_0 *a1, uint32_t a2)
         } else {
             v5 = (v4 & 0xffffffffffffff00) | (v1 | 4);
         }
-        if (v1 != (uint8_t)v5) {
+        if (__builtin_expect(!!(v1 != (uint8_t)v5), 0)) {
             a1->f0x70_8 = v5;
             v2 = v5;
         }
     }
-    if ((uint8_t)((int16_t)a2 < 0) != ((uint8_t)v2 & 2) >> 1) {
+    if (__builtin_expect(!!((uint8_t)((int16_t)a2 < 0) != ((uint8_t)v2 & 2) >> 1), 0)) {
         v6 = v2;
-        if ((int16_t)a2 > -1) {
+        if (__builtin_expect(!!((int16_t)a2 > -1), 0)) {
             v7 = (v6 & 0xffffffffffffff00) | ((uint8_t)v2 & 0xfd);
         } else {
             v7 = (v6 & 0xffffffffffffff00) | ((uint8_t)v2 | 2);
@@ -37,7 +37,7 @@ void sub_140747470(struct s_140747470_0 *a1, uint32_t a2)
             v2 = v7;
         }
     }
-    if ((uint8_t)((a2 >> 16) & 1) == ((uint8_t)v2 & 1)) {
+    if (__builtin_expect(!!((uint8_t)((a2 >> 16) & 1) == ((uint8_t)v2 & 1)), 1)) {
         return;
     }
     if ((a2 >> 16) & 1) {

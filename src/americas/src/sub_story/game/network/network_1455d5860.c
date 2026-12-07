@@ -9,7 +9,7 @@ void sub_1455d5860(uint8_t a1)
 {
     uint64_t v1, v2;
 
-    if (a1 != 0) {
+    if (__builtin_expect(!!(a1 != 0), 1)) {
         v1 = 0x4021;
         for (;;) {
             *(uint32_u *)(g_14a04e743 + v1) = 0;

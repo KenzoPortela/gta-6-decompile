@@ -13,7 +13,7 @@ uint64_t sub_145a87ad0(void *a1, uint64_t a2, uint32_t a3, uint64_t a4)
 
     v1 = *(ptr_u *)&g_14abbeed8;
     v2 = (a3 & 0x1ffff) * *(uint32_u *)&g_14abbeecc + 51;
-    if ((a3 & 0x3e0000) == 0x60000 && *(uint16_u *)(v1 + (v2 << 1)) != 0xffff) {
+    if (__builtin_expect(!!((a3 & 0x3e0000) == 0x60000 && *(uint16_u *)(v1 + (v2 << 1)) != 0xffff), 0)) {
         if (*(uint64_u *)(*(uint64_u *)&g_14abbeee8 + 816) != 0) {
             a4 = 0;
             return a4;

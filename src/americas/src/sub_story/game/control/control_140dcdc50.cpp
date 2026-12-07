@@ -40,7 +40,7 @@ void class_1465c4800::vf6()
         local_20 = (uint64_t)v2;
         v3 = (struct s_140dcdc50_32 *)atomic_cas64((uint64_t)&self->f0x58_64, (uint64_t)v1, 0);
         v4 = v1 == v3;
-        if ((uint64_t)v1 == (v4 ? (uint64_t)v1 : (uint64_t)v3)) {
+        if (__builtin_expect(!!((uint64_t)v1 == (v4 ? (uint64_t)v1 : (uint64_t)v3)), 0)) {
             v5 = (struct s_1421c2490_0 *)v1->f0x18_64;
             if (v5 != NULL) {
                 sub_1421c2490(v5, &local_20);
@@ -62,8 +62,8 @@ void class_1465c4800::vf6()
                     *(uint128_u *)&self->f0x48_64 = 0;
                 }
             } else {
-                v1->f0x0_64 = v6->f0x10_64;
                 self->f0x48_64 = 0;
+                v1->f0x0_64 = v6->f0x10_64;
                 v10 = (struct s_140dcdc50_33 *)v1->f0x0_64;
                 if (v10 != NULL) {
                     v10->f0x18_64 = 0;
@@ -80,7 +80,7 @@ void class_1465c4800::vf6()
     sub_140dcdde0(self);
     sub_1406d1e40(self);
     v11 = (struct s_140215660_0 *)self->f0x70_64;
-    if (v11 != NULL) {
+    if (__builtin_expect(!!(v11 != NULL), 0)) {
         sub_1410a5100(v11);
         sub_140215660(v11);
         ((void (*)(FD_ANYARGS))sub_144d9c130)(v11, 128);
@@ -106,7 +106,7 @@ void sub_140dcdde0(struct class_1465c4800 *a1)
     uint64_t v3;
     uint128_t local_18;
 
-    if (a1->f0x68_64 != 0) {
+    if (__builtin_expect(!!(a1->f0x68_64 != 0), 0)) {
         v1 = ((char *)((void *)a1)) + 96;
         v2 = *(uint32_u *)(((char *)(sub_144db7a60(((struct s_140214df0_32 *)(a1->f0x10_64))))) + 156);
         v3 = ((uint64_t)(sub_144d9f7c0(v2)));

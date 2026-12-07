@@ -22,7 +22,7 @@ void sub_144d98ed0(struct s_144d98ed0_0 *a1, int64_t a2, int64_t a3)
     v1 = (uint64_t)local_2b8;
     for (;;) {
         v2 = a3 - a2;
-        if ((int64_t)v2 < 10) {
+        if (__builtin_expect(!!((int64_t)v2 < 10), 0)) {
             v3 = a2 + 1;
             if (v3 < a3) {
                 v4 = 0xffffffffffffffff;
@@ -41,8 +41,8 @@ void sub_144d98ed0(struct s_144d98ed0_0 *a1, int64_t a2, int64_t a3)
                         v11 = v12 + 1;
                         local_2c0 = *(uint32_u *)v14;
                         v15 = v13 + 12;
-                        local_2c8 = *(uint64_u *)v15;
                         *(uint64_u *)v15 = *(uint64_u *)v13;
+                        local_2c8 = *(uint64_u *)v15;
                         v16 = v13 + 8;
                         *(uint32_u *)v14 = *(uint32_u *)v16;
                         *(uint64_u *)v13 = local_2c8;
@@ -154,8 +154,8 @@ void sub_144d98ed0(struct s_144d98ed0_0 *a1, int64_t a2, int64_t a3)
                 if (v49 >= v25) break;
                 v52 = v44 + v26 * 12;
                 v53 = v52 + 8;
-                local_2c0 = *(uint32_u *)v53;
                 local_2c8 = *(uint64_u *)v52;
+                local_2c0 = *(uint32_u *)v53;
                 v54 = v51 + 8;
                 *(uint32_u *)v53 = *(uint32_u *)v54;
                 *(uint64_u *)v52 = *(uint64_u *)v51;

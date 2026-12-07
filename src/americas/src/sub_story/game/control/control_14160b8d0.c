@@ -40,12 +40,12 @@ void sub_14160b8d0(struct s_14160b8d0_0 *a1)
         return;
     }
     v2 = v1->f0x9c_32;
-    if ((uint8_t)sub_144e238f0(v2) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_144e238f0(v2) != 0), 0)) {
         v3 = *(uint64_u *)&g_146df5b88;
         v4 = *(float_u *)&g_14a9ae064;
         v5 = (uint64_t)(uint32_t)v3 * 0x5cdcfaa7 + (v3 >> 32);
         *(uint64_u *)&g_146df5b88 = v5;
-        if (v4 > (float)(int32_t)((uint32_t)v5 & 0x7fff) * 3.051851e-5f) {
+        if (__builtin_expect(!!(v4 > (float)(int32_t)((uint32_t)v5 & 0x7fff) * 3.051851e-5f), 0)) {
             sub_14160ba20(v1);
         }
         sub_140dd3000(v1->f0x9c_32, 68);
@@ -119,7 +119,7 @@ void sub_14160ba20(struct s_14160ba20_0 *a1)
     }
     sub_1407d1e30(local_1e8);
     v3 = a1->f0x9c_32;
-    if ((uint8_t)sub_144e238f0(v3) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_144e238f0(v3) != 0), 0)) {
         v4 = 0x97ac2eeb;
     } else {
         if ((uint8_t)sub_142d48690(v3) != 0) goto L_b9;

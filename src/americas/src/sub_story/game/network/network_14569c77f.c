@@ -167,8 +167,8 @@ void sub_14569c77f(struct s_14569c77f_0 *a1, struct s_14569c77f_1 *a2, struct s_
     v149 = (uint32_t)v148;
     v150 = v142 < v148;
     v151 = sbb_borrow_u64(v144, v149, v150);
-    a1->f0x0_64 = v142 - v148;
     a1->f0x8_64 = v144 - v149 - v150;
+    a1->f0x0_64 = v142 - v148;
     a1->f0x10_64 = v146 - v151;
     a1->f0x18_64 = v140 + v147 - (v148 & 0xffffffff00000001) - sbb_borrow_u64(v146, 0, v151);
     return;

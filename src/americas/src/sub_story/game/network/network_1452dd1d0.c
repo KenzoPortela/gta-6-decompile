@@ -9,7 +9,7 @@ int8_t sub_1452dd1d0(int32_t a1, struct s_1452dd1d0_1 *a2)
     uint64_t v2, v3, v4;
     void *v5;
 
-    if (a1 < 1) {
+    if (__builtin_expect(!!(a1 < 1), 0)) {
         v1 = 0;
     } else {
         if (a2->f0x50_32 != 0) {

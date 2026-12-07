@@ -6,11 +6,11 @@
 
 void class_146627b50::vf15(uint64_t a2)
 {
-    if (this->f0x98_64 == a2) {
+    if (__builtin_expect(!!(this->f0x98_64 == a2), 0)) {
         this->f0x98_64 = 0;
         return;
     }
-    if (this->f0xa0_64 == a2) {
+    if (__builtin_expect(!!(this->f0xa0_64 == a2), 1)) {
         this->f0xa0_64 = 0;
         sub_1401272f0(((struct class_146627d10 *)(this))); return;
     }

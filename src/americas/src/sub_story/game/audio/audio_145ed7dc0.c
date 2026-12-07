@@ -15,7 +15,7 @@ void sub_145ed7dc0(struct s_145ed7dc0_0 *a1, struct s_145ed7dc0_1 *a2, void *a3)
 
     v1 = (void *)a1 + 16;
     v2 = a1->f0x0_32;
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 1)) {
         __trap("bp");
     }
     v3 = *(uint32_u *)a3;
@@ -30,7 +30,7 @@ void sub_145ed7dc0(struct s_145ed7dc0_0 *a1, struct s_145ed7dc0_1 *a2, void *a3)
         v11 = v1 + (uint64_t)v10 * 464;
         v12 = *(uint128_t *)v11;
         v13 = movemask8x16(v_eq8x16(v12, v_shuffle8x16((uint128_t)v8, (uint128_t)v8, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
-        if (v13 != 0) {
+        if (__builtin_expect(!!(v13 != 0), 0)) {
             v14 = v11 + 16;
             v15 = (uint16_t)v13;
             for (;;) {

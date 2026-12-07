@@ -37,7 +37,7 @@ int32_t sub_14589ec30(struct s_14589ec30_0 *a1, void *a2)
     v2 = ((uint64_t)a2 - v1->f0x0_64) / v1->f0x8_32;
     v3 = a1->f0x48_32;
     v4 = ((*(uint32_u *)(v1->f0x28_64 + ((uint64_t)(v2 & 0x7fff) << 2)) << 7) & 0xffc00000) | v2 | 0x128000;
-    if (v3 != 0) {
+    if (__builtin_expect(!!(v3 != 0), 0)) {
         v5 = 0;
         for (;;) {
             v6 = (uint64_t)a1 + (v5 << 2) + 40;

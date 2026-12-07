@@ -65,7 +65,7 @@ uint64_t class_146484f60::vf19(struct s_143678b90_1 *a2)
             v2 = NULL;
         } else {
             v4 = ((struct s_143678b90_32 *)(*(ptr_u *)(a2->f0x10_64 + ((uint64_t)(v1 % v3) << 3))));
-            if (v4 == NULL) {
+            if (__builtin_expect(!!(v4 == NULL), 1)) {
                 v2 = NULL;
             } else {
                 while (v1 != v4->f0x0_32) {
@@ -80,7 +80,7 @@ uint64_t class_146484f60::vf19(struct s_143678b90_1 *a2)
         }
     }
 L_b8:
-    if (this->f0x20_16 == 0) {
+    if (__builtin_expect(!!(this->f0x20_16 == 0), 0)) {
         if (v2 != NULL) {
             *(uint32_u *)v2 = 0;
         }
@@ -100,8 +100,8 @@ L_b8:
                     }
                     v12 = v10 + 1;
                     v13 = v12 >= v9->f0x10_16;
-                    v14 = v13 ? 0 : v12;
                     v9 = v13 ? NULL : v9;
+                    v14 = v13 ? 0 : v12;
                     v10 = v14;
                 } while (((v9 != NULL) | (v10 != 0)) != 0);
             }
@@ -183,7 +183,7 @@ L_b8:
             v47 = v37 + v39->f0x8_f32;
             if (v47 >= v35) {
                 v48 = a2->f0x8_32;
-                if (v48 == 0) {
+                if (__builtin_expect(!!(v48 == 0), 0)) {
                     return v39->f0x10_64;
                 }
                 v49 = a2->f0x18_32;

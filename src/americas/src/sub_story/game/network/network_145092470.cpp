@@ -10,7 +10,7 @@ int32_t class_1461883a0::vf9(uint64_t a2)
 {
     uint64_t v1;
 
-    if (a2 == 0) {
+    if (__builtin_expect(!!(a2 == 0), 0)) {
         v1 = 0;
     } else {
         sub_140004b40(((struct s_140004b40_0 *)(&g_1471bfa88)));
@@ -25,7 +25,7 @@ int32_t sub_1450924c0(void *a1, void *a2, uint64_t a3)
     uint32_t v1, v2;
 
     v1 = (uint32_t)sub_1450924f0(a1, a2, a3);
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         v2 = 0;
     } else {
         v2 = *(uint32_u *)(((char *)(a2)) + (uint64_t)v1 * 20 + 16);

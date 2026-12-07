@@ -14,7 +14,7 @@ void sub_1423163f0(struct s_1423163f0_0 *a1, struct class_1461afd20 *a2)
     int32_t v5;
 
     v1 = a1->f0x28_16;
-    if (((v1 != 0) & (a2 != NULL)) != 1) {
+    if (__builtin_expect(!!(((v1 != 0) & (a2 != NULL)) != 1), 0)) {
         return;
     }
     v2 = (void *)a1->f0x20_64;

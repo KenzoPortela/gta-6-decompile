@@ -9,7 +9,7 @@ int8_t sub_14353f3d0(struct s_14353f3d0_0 *a1)
     if (a1->f0x107_8 != 1) {
         return 0;
     }
-    if (a1->f0xe8_8 != 0 || a1->f0xe4_8 != 0 || a1->f0xe5_8 != 0 || a1->f0xe6_8 != 0) {
+    if (__builtin_expect(!!(a1->f0xe8_8 != 0 || a1->f0xe4_8 != 0 || a1->f0xe5_8 != 0 || a1->f0xe6_8 != 0), 0)) {
         return 0;
     }
     if (a1->f0xf8_8 != 0 || (a1->f0xea_8 == 1 && (a1->f0xfe_8 != 0 || a1->f0xfa_8 == 0))) {

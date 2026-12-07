@@ -55,7 +55,7 @@ void sub_140b83220(struct s_140b83220_0 *a1, uint64_t a2)
 
     if ((int32_t)a1->f0x4_32 >= 16) {
         v1 = ((struct s_140151770_33 *)(*(ptr_u *)(a1->f0x8_64 + 120)));
-        if (v1 != NULL && v1->f0x10_64 != 0) {
+        if (__builtin_expect(!!(v1 != NULL && v1->f0x10_64 != 0), 0)) {
             v2 = ((struct s_14001b020_1 *)(*(ptr_u *)&g_149974930));
             v3 = (a2 - v2->f0x0_64) / v2->f0x8_32;
             sub_143cb2580(v1, v3); return;
@@ -72,7 +72,7 @@ void sub_140b83260(struct s_140b83260_0 *a1, uint64_t a2)
 
     if ((int32_t)a1->f0x4_32 >= 3) {
         v1 = ((struct s_140151770_33 *)(*(ptr_u *)(a1->f0x8_64 + 16)));
-        if (v1 != NULL && v1->f0x10_64 != 0) {
+        if (__builtin_expect(!!(v1 != NULL && v1->f0x10_64 != 0), 0)) {
             v2 = ((struct s_14001b020_1 *)(*(ptr_u *)&g_1499aa710));
             v3 = (a2 - v2->f0x0_64) / v2->f0x8_32;
             sub_143cb2580(v1, v3); return;
@@ -83,7 +83,7 @@ void sub_140b83260(struct s_140b83260_0 *a1, uint64_t a2)
 
 void class_146543930::vf2()
 {
-    if ((this->f0x8_8 & 1) == 0) {
+    if (__builtin_expect(!!((this->f0x8_8 & 1) == 0), 0)) {
         this->vt->vf4(this);
     }
     sub_14098ec90(this); return;

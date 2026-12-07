@@ -10,7 +10,7 @@ void sub_145abea90(void *a1, void *a2, void *a3)
     void *v5, *v10, *v16, *v18, *v20, *v25;
 
     v1 = (int64_t)((uint64_t)a3 - (uint64_t)a1) >> 3;
-    if (v1 > 40) {
+    if (__builtin_expect(!!(v1 > 40), 0)) {
         v2 = v1 + 1;
         v3 = *(uint64_u *)a1;
         v4 = v2 & 0xfffffffffffffff8;
@@ -18,7 +18,7 @@ void sub_145abea90(void *a1, void *a2, void *a3)
         v6 = *(uint64_u *)v5;
         v7 = v2 >> 3;
         v8 = v7 << 1;
-        if (v6 < v3) {
+        if (__builtin_expect(!!(v6 < v3), 0)) {
             *(uint64_u *)v5 = v3;
             *(uint64_u *)a1 = v6;
             v6 = *(uint64_u *)v5;
@@ -105,7 +105,7 @@ void sub_145abea90(void *a1, void *a2, void *a3)
             *(uint64_u *)a3 = v31;
             *(uint64_u *)a2 = v33;
             v34 = *(uint64_u *)a1;
-            if (v33 < v34) {
+            if (__builtin_expect(!!(v33 < v34), 0)) {
                 *(uint64_u *)a2 = v34;
                 *(uint64_u *)a1 = v33;
             }

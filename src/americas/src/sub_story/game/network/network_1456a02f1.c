@@ -57,8 +57,8 @@ void sub_1456a02f1(struct s_1456a02f1_0 *a1, struct s_1456a02f1_1 *a2, struct s_
     v44 = adc_carry_u64(v32, v41, v43);
     a1->f0x8_64 = v30 + v40 + v42;
     v45 = adc_carry_u64(v34, v38, v44);
-    a1->f0x10_64 = v32 + v41 + v43;
     a1->f0x18_64 = v34 + v38 + v44;
+    a1->f0x10_64 = v32 + v41 + v43;
     a1->f0x20_64 = v36 + v38 + v45;
     a1->f0x28_64 = v23 + -(int32_t)v24 + v37 + v38 + adc_carry_u64(v36, v38, v45);
     return;

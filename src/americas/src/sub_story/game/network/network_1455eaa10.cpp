@@ -38,7 +38,7 @@ struct s_140064f50_2 *std__basic_stringbuf_Tb77902bc::vf10(struct s_140064f50_2 
                 a2->f0x0_64 = 0xffffffffffffffff;
                 goto L_1455eab40;
             }
-            if (v4 == 0 && v6 != 0) {
+            if (__builtin_expect(!!(v4 == 0 && v6 != 0), 1)) {
                 a2->f0x0_64 = 0xffffffffffffffff;
                 goto L_1455eab40;
             }
@@ -72,9 +72,9 @@ struct s_140064f50_2 *std__basic_stringbuf_Tb77902bc::vf10(struct s_140064f50_2 
             }
         }
         v10 = v6 + v9;
-        if (((uint8_t)v1 & 1) != 0 && v3 != 0) {
-            *(uint64_u *)v2 = v10;
+        if (__builtin_expect(!!(((uint8_t)v1 & 1) != 0 && v3 != 0), 1)) {
             *(uint32_u *)this->f0x50_64 = (uint32_t)v5 - (uint32_t)v10;
+            *(uint64_u *)v2 = v10;
         }
         if (((uint8_t)v1 & 2) != 0 && v4 != 0) {
             v11 = (uint32_t)(*(int32_u *)this->f0x58_64 + *(uint64_u *)this->f0x40_64) - (uint32_t)v10;

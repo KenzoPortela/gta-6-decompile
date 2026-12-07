@@ -5,7 +5,7 @@
 
 uint64_t sub_141a3e770(uint32_t a1)
 {
-    uint16_t v1;
+    int16_t v1;
     struct s_141a3e770_32 *v2;
     uint64_t v3;
     void *v4;

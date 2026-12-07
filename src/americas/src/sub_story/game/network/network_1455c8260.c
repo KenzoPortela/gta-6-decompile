@@ -7,7 +7,7 @@ void sub_1455c8260(uint64_t a1, void *a2, uint32_t a3)
     uint64_t v1, v2, v3;
     void *v4;
     uint128_t v5, v6, v8, v10, v11, v13, v15, v16, v18, v20, v21, v23, v25, v26;
-    uint16_t v7, v12, v14, v17, v19, v22, v24;
+    int16_t v7, v12, v14, v17, v19, v22, v24;
     uint32_t v9;
 
     if (a3 < 8) {

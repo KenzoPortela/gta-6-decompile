@@ -29,7 +29,7 @@ void class_14663fbf8::dtor()
     this->f0x94_8 = this->f0x94_8 | 0x20;
     sub_1408fec60(((struct s_14044e720_0 *)(this)), 2, 0, 0);
     v1 = (struct s_14503e5c0_0 *)this->f0x98_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_14503e5c0(v1);
     }
     sub_1458e8090(((char *)((void *)this)) + 136);
@@ -44,7 +44,7 @@ void sub_1458e8090(void *a1)
     struct class_14663bde0 *v6;
 
     v1 = ((struct s_140007210_32 *)(*(ptr_u *)a1));
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return;
     }
     v2 = v1->f0x8_64;

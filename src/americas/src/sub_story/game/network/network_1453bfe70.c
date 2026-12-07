@@ -50,7 +50,7 @@ int32_t sub_1453bfe70(struct s_1453bfe70_0 *a1, uint32_t a2)
             v15 = a1->f0x10_64;
             v16 = a1->f0x0_64 + v15;
             v17 = *(uint8_t *)v16 & v7;
-            if (v6 > 16) {
+            if (__builtin_expect(!!(v6 > 16), 1)) {
                 v8 = v15 + 2;
                 v3 = *(uint8_t *)(v16 + 2) | (((uint32_t)*(uint8_t *)(v16 + 1) << 8) | (v17 << 16));
                 a1->f0x10_64 = v8;
@@ -68,7 +68,7 @@ int32_t sub_1453bfe70(struct s_1453bfe70_0 *a1, uint32_t a2)
             v20 = a1->f0x0_64 + v19;
             v21 = *(uint8_t *)(v20 + 1);
             v22 = *(uint8_t *)v20 & v7;
-            if (v6 > 24) {
+            if (__builtin_expect(!!(v6 > 24), 1)) {
                 v8 = v19 + 3;
                 v3 = *(uint8_t *)(v20 + 3) | (((uint32_t)*(uint8_t *)(v20 + 2) << 8) | (((uint32_t)v21 << 16) | (v22 << 24)));
                 a1->f0x10_64 = v8;

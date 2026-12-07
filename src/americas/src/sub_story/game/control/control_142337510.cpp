@@ -47,7 +47,7 @@ struct class_14659e650 *class_1461b8300__vf2(void)
 
 void sub_1423375e0(uint64_t a1, struct class_1461b8300 *a2)
 {
-    if (a2 != NULL) {
+    if (__builtin_expect(!!(a2 != NULL), 0)) {
         ((struct class_1461b8300 *)(a2))->ctor(); return;
     }
     return;
@@ -58,7 +58,7 @@ uint64_t sub_1423375f0(uint64_t a1, struct s_1423375f0_1 *a2)
     void *v1;
 
     v1 = (void *)a2->f0x80_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_14587b740(v1, a2->f0x78_16);
     }
     a2->f0x80_64 = 0;

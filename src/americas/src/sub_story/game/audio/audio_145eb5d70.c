@@ -88,10 +88,10 @@ void sub_145eb5d70(void)
         v36 = v_truncsats32to16x4(v_sgt64x2(v11 ^ u128(0x8000000000000000, 0x8000000000000000), u128(0x80000000000000fe, 0x80000000000000fe)));
         v37 = v_truncsats32to16x4((((uint128_t)v36 << 64) | v36) ^ v1);
         v38 = v_truncsats16to8x8(((uint128_t)v37 << 64) | v37);
-        if (((uint8_t)(v38 >> 32) & 1) != 0) {
+        if (__builtin_expect(!!(((uint8_t)(v38 >> 32) & 1) != 0), 1)) {
             *(uint16_u *)(g_149e580f0 + (v5 << 1)) = v5 + 264;
         }
-        if (((uint8_t)(v38 >> 40) & 1) != 0) {
+        if (__builtin_expect(!!(((uint8_t)(v38 >> 40) & 1) != 0), 1)) {
             *(uint16_u *)(g_149e580f2 + (v5 << 1)) = v5 + 265;
         }
         v39 = concat256_128(v12, v11);

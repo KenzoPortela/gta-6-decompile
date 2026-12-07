@@ -11,7 +11,7 @@ int8_t sub_140216de0(uint32_t a1, uint32_t a2)
     uint32_t v2, v4;
     struct s_140216de0_33 *v3;
 
-    if (a1 == 0x1ffff) {
+    if (__builtin_expect(!!(a1 == 0x1ffff), 1)) {
         return 0;
     }
     v1 = *(ptr_u *)&g_14abb6918;

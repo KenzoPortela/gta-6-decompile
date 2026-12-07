@@ -8,7 +8,7 @@ void sub_1407e6c60(struct s_1407e6c60_0 *a1, void *a2, struct s_1407e6c60_2 *a3)
     uint16_t v1;
     uint128_t local_28;
 
-    if (a3 == NULL) {
+    if (__builtin_expect(!!(a3 == NULL), 0)) {
         a1->f0x84_32 = 0xf6a70676;
     } else {
         v1 = a3->f0x28_32;
@@ -55,11 +55,11 @@ void sub_1407e6d50(struct s_1407e6d50_0 *a1, struct s_1407e6d50_1 *a2, uint8_t a
     }
     if (a3 != 0) {
         v1 = a2->f0xd0_f32;
-        if (v1 > 0.0f) {
+        if (__builtin_expect(!!(v1 > 0.0f), 0)) {
             a1->f0x10_32 = f32_to_i64_trunc(v1 * 100.0f);
         }
         v2 = a2->f0xd4_f32;
-        if (v2 > 0.0f) {
+        if (__builtin_expect(!!(v2 > 0.0f), 0)) {
             a1->f0x14_32 = f32_to_i64_trunc(v2 * 100.0f);
         }
     }

@@ -23,12 +23,12 @@ int8_t class_1467236a0::sub_1414e5890(uint32_t a2, struct s_140015390_0 *a3, flo
     v1 = (struct s_1414e5890_32 *)a5;
     v2 = a6;
     v3 = sub_145028490(((struct s_14016dc20_32 *)(this->f0x428_64)));
-    if (!(a4 > 0.0f)) {
+    if (__builtin_expect(!!(!(a4 > 0.0f)), 0)) {
         if ((uint8_t)v3 != 0) {
             this->sub_1414e5c50();
         }
     } else {
-        if ((uint8_t)v3 == 0) {
+        if (__builtin_expect(!!((uint8_t)v3 == 0), 0)) {
             this->sub_1414e5960(((char *)((void *)this)) + 1064, 31);
         } else if (v2 == 0) goto L_b3;
         sub_140acbb80(((char *)((void *)this)) + 1064, ((struct s_140005030_32 *)(v1)));
@@ -57,7 +57,7 @@ void class_1467236a0::sub_1414e5960(void *a2, uint32_t a3)
     sub_14016dcf0(((struct s_140001140_32 *)(this->f0x410_64)), &local_30, ((struct s_14016e410_3 *)(local_68)));
     sub_140acbf50(a2, &local_30);
     v1 = (struct s_1414e5960_32 *)local_30;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v2 = atomic_add32((uint64_t)&v1->f0x10_32, 0xffffffff);
         if (v2 == 1) {
             VCALL(v1, 0)(v1, 1);
@@ -66,21 +66,21 @@ void class_1467236a0::sub_1414e5960(void *a2, uint32_t a3)
     sub_14016e2f0(a2, *(uint32_u *)(((char *)((void *)this)) + ((uint64_t)a3 << 2) + 1484));
     sub_140acbf60(a2, 1.0f);
     v3 = *(ptr_u *)&local_68[32];
-    if (v3 != NULL) {
+    if (__builtin_expect(!!(v3 != NULL), 0)) {
         VCALL(v3, 0)(v3, 1);
     }
     v4 = ((struct s_1400189b0_35 *)(*(ptr_u *)&local_68[24]));
-    if (v4 != NULL) {
+    if (__builtin_expect(!!(v4 != NULL), 0)) {
         v5 = atomic_add32((uint64_t)&v4->f0x10_32, 0xffffffff);
         if (v5 == 1) {
             VCALL(v4, 0)(v4, 1);
         }
     }
     v6 = ((struct s_1414e5960_34 *)(*(ptr_u *)&local_68[16]));
-    if (v6 != NULL) {
+    if (__builtin_expect(!!(v6 != NULL), 0)) {
         v7 = (struct s_1414e5960_35 *)v6->f0x18_64;
         v8 = atomic_add32((uint64_t)&v6->f0x10_32, 0xffffffff);
-        if (v8 == 1) {
+        if (__builtin_expect(!!(v8 == 1), 0)) {
             VCALL(v6, 0)(v6, 1);
         }
         if (v7 != NULL) {
@@ -101,7 +101,7 @@ void class_1467236a0::sub_1414e5960(void *a2, uint32_t a3)
                 *(uint8_t *)v14 = 128;
             }
             v15 = ((char *)(v14)) + 1;
-            if (!sub_overflow_s8(0, *(uint8_t *)v15)) {
+            if (__builtin_expect(!!(!sub_overflow_s8(0, *(uint8_t *)v15)), 0)) {
                 *(uint8_t *)v15 = 128;
             }
             v16 = ((char *)(v14)) + 2;

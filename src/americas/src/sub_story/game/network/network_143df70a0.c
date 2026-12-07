@@ -149,7 +149,7 @@ uint128_t sub_143df72d0(struct s_143df72d0_0 *a1, uint128_t a2)
     uint8_t v2;
     uint16_t v3;
     uint128_t v4;
-    int32_t v5;
+    uint32_t v5;
     uint32_t v6;
     void *v7;
 

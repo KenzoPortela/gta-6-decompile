@@ -329,7 +329,7 @@ void sub_144046580(struct s_144046580_0 *a1, uint32_t a2)
     uint64_t local_70;
 
     sub_144fc9930(&local_70, 0);
-    if (a1->f0x4_32 < a2 && a1->f0x0_32 < a2) {
+    if (__builtin_expect(!!(a1->f0x4_32 < a2 && a1->f0x0_32 < a2), 0)) {
         sub_145791040(a1, a2);
     }
     a1->f0x4_32 = a2;
@@ -346,11 +346,11 @@ void sub_144046580(struct s_144046580_0 *a1, uint32_t a2)
         v8 = a1->f0x20_64;
     } else {
         v9 = a1->f0x20_64;
-        if (v9 != 0) {
+        if (__builtin_expect(!!(v9 != 0), 0)) {
             sub_144d9c130(v9);
         }
         v10 = a1->f0x28_64;
-        if (v10 != 0) {
+        if (__builtin_expect(!!(v10 != 0), 0)) {
             sub_144d9c130(v10);
         }
         v11 = (uint64_t)v7 << 2;
@@ -498,8 +498,8 @@ int32_t sub_1440467d0(struct s_1440467d0_0 *a1)
                     }
                 }
             }
-            v24 = v19 - a1->f0x14_32;
             v25 = a1->f0x10_32;
+            v24 = v19 - a1->f0x14_32;
             v15 = v25;
         } while (v24 < v15);
         v3 = v24;

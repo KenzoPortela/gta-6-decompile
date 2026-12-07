@@ -8,7 +8,7 @@ void class_14663e8c0::vf0(uint64_t a2, fn_t a3)
     uint64_t v1, v2, v6, v7, v9, v10, v11, v12;
     void *v3, *v4, *v5, *v13, *v14;
     int64_t v8;
-    uint32_t v15;
+    int32_t v15;
 
     v1 = this->f0x40_64;
     v2 = 40;

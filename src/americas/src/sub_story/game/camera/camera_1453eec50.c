@@ -16,7 +16,7 @@ void sub_1453eec50(struct s_1453eec50_0 *a1)
     v1 = (struct s_1453eec50_32 *)a1->f0x0_64;
     v2 = a1->f0x20_f32;
     v3 = v1->f0x1c_32 & 0x7fffffff;
-    if (v2 > 0.0f) {
+    if (__builtin_expect(!!(v2 > 0.0f), 0)) {
         if (v3 == 0) {
             a1->f0xc_32 = 0;
             a1->f0x14_32 = 0xffffffff;
@@ -68,7 +68,7 @@ void sub_1453eec50(struct s_1453eec50_0 *a1)
             v17 = f32_unordered(v2, 0.0f);
             v18 = *(float_u *)(v16 + 72);
             v19 = *(float_u *)(v16 + 76);
-            if (!f32_lessgreater(v2, 0.0f) && !v17) {
+            if (__builtin_expect(!!(!f32_lessgreater(v2, 0.0f) && !v17), 1)) {
                 if (v15 == 1.0f) {
                     v6 = v10;
                     break;

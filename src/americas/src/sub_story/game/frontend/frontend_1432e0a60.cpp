@@ -15,7 +15,7 @@ int32_t class_1463e0fe0::vf9(struct s_140040480_32 *a2)
     uint64_t v7, v11, v12;
 
     v1 = ((struct s_140049890_33 *)(*(ptr_u *)&g_148fe1150));
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         v2 = (rax & 0xffffffffffff0000) | 0xffff;
     } else {
         v3 = this->f0x14_32;
@@ -24,15 +24,15 @@ int32_t class_1463e0fe0::vf9(struct s_140040480_32 *a2)
             a2->f0x24_32 = this->f0x1c_16 != (uint16_t)v2;
             return v2;
         }
-        if (v1->f0x20_8 != 1 || v1->f0x21_8 == 1) {
+        if (__builtin_expect(!!(v1->f0x20_8 != 1 || v1->f0x21_8 == 1), 1)) {
             v4 = v1->f0x14_32;
             if (v4 == 0) {
                 v2 = 0xffffffff;
                 a2->f0x24_32 = this->f0x1c_16 != (uint16_t)v2;
                 return v2;
             }
-            v5 = (void *)v1->f0x18_64;
             v6 = *(ptr_u *)&g_14ab83ec0;
+            v5 = (void *)v1->f0x18_64;
             v7 = 0;
             while ((v8 = *(uint32_u *)(((char *)(v5)) + (v7 << 2)), *(uint32_u *)((v8 == 0 ? (uint64_t)v8 : (uint64_t)v6 + v8) + 32) != v3)) {
                 v7 = v7 + 1;

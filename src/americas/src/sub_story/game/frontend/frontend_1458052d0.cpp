@@ -7,7 +7,7 @@ void class_1463b6648::sub_1458052d0(uint64_t x1)
 {
     struct class_1463b6648 *self = this;
     VCALL(&self->f0x30_64, 2)(((char *)((void *)self)) + 48);
-    if (self->f0xf0_8 != 255) {
+    if (__builtin_expect(!!(self->f0xf0_8 != 255), 0)) {
         self->f0xf0_8 = 255;
     }
     return;

@@ -30,7 +30,7 @@ void sub_144d92840(struct s_144d92840_0 *a1, struct s_144d92840_1 *a2, void *a3,
         *(uint8_t *)(v9 + 1) = (uint8_t)((v10 * 3 + v11 + 7) >> 4);
         v12 = v9 + 2;
         v13 = a2->f0x28_32;
-        if (v13 == 2) {
+        if (__builtin_expect(!!(v13 == 2), 0)) {
             v14 = v11;
             v15 = v10;
             v16 = v12;

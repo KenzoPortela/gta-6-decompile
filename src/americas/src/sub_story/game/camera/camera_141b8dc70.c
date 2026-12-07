@@ -10,7 +10,7 @@ void sub_141b8dc70(void *a1, uint32_t a2, uint32_t a3, uint32_t a4, uint64_t a5,
     void *v1;
 
     v1 = (void *)g_147c260e0 + (uint64_t)a4 * 464;
-    if (*(uint8_t *)v1 == 1) {
+    if (__builtin_expect(!!(*(uint8_t *)v1 == 1), 0)) {
         ((void (*)(FD_ANYARGS))sub_141b0d9d0)(a4, 224);
     }
     sub_141b8dcd0(v1, a1, a2, a3, a5, a6); return;
@@ -28,7 +28,7 @@ void sub_141b8dcd0(struct s_141b8dcd0_0 *a1, void *a2, uint32_t a3, uint64_t a4,
     *(uint128_t *)((void *)a1 + 16) = *(uint128_t *)a2;
     *(uint128_t *)((void *)a1 + 32) = *(uint128_t *)a2;
     v3 = *(uint128_t *)a2;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v3 = v_shuffle32x4(v3, 0x41200000, 0, 1, 2, 4);
     }
     *(uint128_t *)((void *)a1 + 48) = v3;

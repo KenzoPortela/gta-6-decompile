@@ -40,7 +40,7 @@ void sub_14127e1b0(struct s_14127e1b0_0 *a1)
 
 void sub_14127e1c0(struct s_14127e1c0_0 *a1)
 {
-    if (sub_14055e110(a1->f0xf98_64 + 64) == 0) {
+    if (__builtin_expect(!!(sub_14055e110(a1->f0xf98_64 + 64) == 0), 0)) {
         *(uint8_t *)(a1->f0xf98_64 + 0x3a18) = 1;
     }
     return;
@@ -96,7 +96,7 @@ void sub_14127e310(struct s_14127e310_0 *a1, void *a2, void *a3)
     *(ptr_u *)&local_20[16] = v1;
     sub_145084ac0(v1, 1, local_20);
     v2 = (struct s_14127e310_32 *)a1->f0xf98_64;
-    if (v2->f0x3a20_64 != 0) {
+    if (__builtin_expect(!!(v2->f0x3a20_64 != 0), 0)) {
         *(v256_u *)((void *)v2 + 0x3a38) = v256(0, 0, 0, 0);
         *(v256_u *)&v2->f0x3a20_64 = v256(0, 0, 0, 0);
         v3 = (struct s_14127e310_32 *)a1->f0xf98_64;
@@ -122,7 +122,7 @@ void sub_14127e390(struct s_14127e390_0 *a1)
 
 void sub_14127e420(struct s_14127e420_0 *a1)
 {
-    uint64_t v1, v4, v6, v8, v9, v12, v14, v16, v17, v21, v25, v27, v28, v29;
+    int64_t v1, v4, v6, v8, v9, v12, v14, v16, v17, v21, v25, v27, v28, v29;
     struct s_14127e420_33 *v2, *v3, *v5;
     void *v7, *v15, *v22, *v23, *v24, *v26;
     struct s_14127e420_34 *v10, *v11, *v13;
@@ -193,7 +193,7 @@ void sub_14127e420(struct s_14127e420_0 *a1)
     v18 = (struct s_14127e420_35 *)a1->f0x38_64;
     v19 = NULL;
     while (v18 != NULL) {
-        if (v18->f0x8_64 == 63) {
+        if (__builtin_expect(!!(v18->f0x8_64 == 63), 0)) {
             v20 = (struct s_14127e420_35 *)v18->f0x0_64;
             v21 = v18->f0x18_8;
             *(ptr_u *)(v19 == NULL ? (uint64_t)&a1->f0x38_64 : (uint64_t)v19) = v20;
@@ -249,8 +249,8 @@ void sub_14127e770(void *a1, struct s_14127e770_1 *a2, uint64_t a3, uint8_t a4)
 
     a2->f0x8_64 = a3;
     v1 = ((uint32_t)a4 << 9) + (uint64_t)a1 + (a3 >> 10 << 3) + 64;
-    a2->f0x0_64 = *(uint64_u *)v1;
     *(ptr_u *)v1 = a2;
+    a2->f0x0_64 = *(uint64_u *)v1;
     return;
 }
 
@@ -290,7 +290,7 @@ void sub_14127e7e0(struct s_14127e7e0_0 *a1, struct s_14127e7e0_1 *a2)
     v2 = a2->f0x8_64 & 0xfffffffffffffffc;
     a1->f0x440_64 = a1->f0x440_64 - v2;
     v3 = v1 + v2;
-    if (v3 > 0xf800) {
+    if (__builtin_expect(!!(v3 > 0xf800), 0)) {
         v4 = (v3 + 0xffff) & 0xffffffffffff0000;
         sub_143e1c1d0(a2, v4);
         sub_1418bfa70(a2, v4);

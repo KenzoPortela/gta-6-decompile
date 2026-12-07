@@ -13,7 +13,7 @@ int8_t sub_14265d780(void)
     uint32_t v2;
 
     v1 = 1;
-    if (*(uint32_u *)&g_148d7aa04 == 0 && *(uint32_u *)&g_1476d4f04 == 0 && *(uint32_u *)&g_1476d4ef4 == 0 && *(uint32_u *)&g_1476d4ed4 == 0) {
+    if (__builtin_expect(!!(*(uint32_u *)&g_148d7aa04 == 0 && *(uint32_u *)&g_1476d4f04 == 0 && *(uint32_u *)&g_1476d4ef4 == 0 && *(uint32_u *)&g_1476d4ed4 == 0), 0)) {
         v2 = *(uint32_u *)&g_1476d4ee4;
         v1 = v2 != 0;
     }

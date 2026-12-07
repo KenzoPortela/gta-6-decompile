@@ -31,7 +31,7 @@ void *class_1466c7160::sub_145df3fa0()
         v6 = 0;
         v7 = v1;
     }
-    if ((uint64_t)v7 != (uint64_t)v1 + (v6 << 3)) {
+    if (__builtin_expect(!!((uint64_t)v7 != (uint64_t)v1 + (v6 << 3)), 0)) {
         v8 = *(ptr_u *)v7;
     } else {
         v8 = NULL;

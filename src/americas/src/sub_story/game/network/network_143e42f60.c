@@ -4,7 +4,7 @@
 
 int8_t sub_143e42f60(uint64_t a1)
 {
-    uint16_t v1;
+    int16_t v1;
     uint8_t v2;
 
     v1 = (uint32_t)a1 - 1;

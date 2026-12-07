@@ -41,7 +41,7 @@ uint64_t sub_142379480(void)
     struct class_14659e650 *v1;
 
     v1 = ((struct class_14659e650 *)(*(ptr_u *)&g_1468859f0));
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v1 = (struct class_14659e650 *)sub_140c884b0(((struct s_140c884b0_0 *)(&g_1468859f0)), ((uint64_t)(sub_1408cefd0)));
         ((struct class_14659e650 *)(v1))->sub_1403aa8f0(((uint64_t)(sub_14237a190)), ((uint64_t)(sub_14237a1e0)), ((uint64_t)(sub_14224e6e0)));
         ((void (*)(FD_ANYARGS))sub_141be6350)(&g_1468859cd, "initValue", &g_146789716, sub_14224e6e0);
@@ -55,7 +55,7 @@ uint64_t sub_142379500(void)
     struct class_14659e650 *v1;
 
     v1 = ((struct class_14659e650 *)(*(ptr_u *)&g_146885a48));
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v1 = (struct class_14659e650 *)sub_140c884b0(((struct s_140c884b0_0 *)(&g_146885a48)), ((uint64_t)(sub_1408cefd0)));
         ((struct class_14659e650 *)(v1))->sub_1403aa8f0(((uint64_t)(sub_14237a0c0)), ((uint64_t)(sub_14237a100)), ((uint64_t)(sub_14224e6e0)));
         ((void (*)(FD_ANYARGS))sub_141293be0)(&g_146885a25, 0x6e3c5c6b, 0, sub_14224e6e0);
@@ -74,7 +74,7 @@ struct class_1461cde70 *sub_142379580(void)
     struct class_1461cde70 *v1;
 
     v1 = (struct class_1461cde70 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(32, 8);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         ((struct class_1461caa40 *)((struct class_1461caa40 *)v1))->ctor();
         v1->vt = ((struct class_1461cde70_vtbl *)((void *)&g_1461cde70));
         v1->f0x10_64 = 0x3f800000000000fa;
@@ -85,7 +85,7 @@ struct class_1461cde70 *sub_142379580(void)
 
 void sub_1423795d0(uint64_t a1, struct class_1461cde70 *a2)
 {
-    if (a2 != NULL) {
+    if (__builtin_expect(!!(a2 != NULL), 0)) {
         ((struct class_1461caa40 *)((struct class_1461caa40 *)a2))->ctor();
         a2->vt = ((struct class_1461cde70_vtbl *)((void *)&g_1461cde70));
         a2->f0x10_64 = 0x3f800000000000fa;
@@ -122,7 +122,7 @@ struct class_14659e650 *sub_142379660(void)
 
 void sub_142379670(uint64_t a1, struct class_1461cde50 *a2)
 {
-    if (a2 != NULL) {
+    if (__builtin_expect(!!(a2 != NULL), 0)) {
         ((struct class_1461caa40 *)((struct class_1461caa40 *)a2))->ctor();
         a2->vt = ((struct class_1461cde50_vtbl *)((void *)&g_1461cde50));
         a2->f0x10_64 = (uint64_t)&g_1461cdda8;

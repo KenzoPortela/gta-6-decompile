@@ -7,7 +7,7 @@ uint64_t sub_141ac58b0(struct s_141ac58b0_0 *a1, uint64_t a2)
 {
     uint64_t v1, v2;
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 1)) {
         return 0;
     }
     if (a2 < 8) {

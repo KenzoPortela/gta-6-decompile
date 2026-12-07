@@ -47,7 +47,7 @@ int32_t sub_1426c5790(void)
 
 int32_t class_146272290::vf55()
 {
-    if (this->f0x134_8 == 1) {
+    if (__builtin_expect(!!(this->f0x134_8 == 1), 0)) {
         if (this->f0x135_8 != 0) {
             return 83;
         }

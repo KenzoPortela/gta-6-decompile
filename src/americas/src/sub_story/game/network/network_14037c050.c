@@ -5,10 +5,10 @@
 uint64_t sub_14037c050(uint8_t a1, void *a2)
 {
     uint64_t rax;
-    uint32_t v1;
+    int32_t v1;
     uint64_t v2, v3, v4, v5, v6, v7, v8, v9, v10;
 
-    if (a1 == 74) {
+    if (__builtin_expect(!!(a1 == 74), 1)) {
         *(uint8_t *)a2 = 9;
         return (rax & 0xffffffffffffff00) | 11;
     }
@@ -82,39 +82,39 @@ uint64_t sub_14037c050(uint8_t a1, void *a2)
     case 56:
         return (rax & 0xffffffffffffff00) | 37;
     case 63:
-        v2 = (rax & 0xffffffffffffff00) | 11;
         *(uint8_t *)a2 = 0;
+        v2 = (rax & 0xffffffffffffff00) | 11;
         return v2;
     case 65:
-        v4 = (rax & 0xffffffffffffff00) | 11;
         *(uint8_t *)a2 = 1;
+        v4 = (rax & 0xffffffffffffff00) | 11;
         return v4;
     case 67:
-        v3 = (rax & 0xffffffffffffff00) | 11;
         *(uint8_t *)a2 = 3;
+        v3 = (rax & 0xffffffffffffff00) | 11;
         return v3;
     case 68:
         v5 = (rax & 0xffffffffffffff00) | 11;
         *(uint8_t *)a2 = 4;
         return v5;
     case 70:
-        v6 = (rax & 0xffffffffffffff00) | 11;
         *(uint8_t *)a2 = 5;
+        v6 = (rax & 0xffffffffffffff00) | 11;
         return v6;
     case 72:
         v7 = (rax & 0xffffffffffffff00) | 11;
         *(uint8_t *)a2 = 6;
         return v7;
     case 74: case 128:
-        v8 = (rax & 0xffffffffffffff00) | 11;
         *(uint8_t *)a2 = 10;
+        v8 = (rax & 0xffffffffffffff00) | 11;
         return v8;
     case 75: case 127:
         *(uint8_t *)a2 = 9;
         return (rax & 0xffffffffffffff00) | 11;
     case 76:
-        v9 = (rax & 0xffffffffffffff00) | 11;
         *(uint8_t *)a2 = 12;
+        v9 = (rax & 0xffffffffffffff00) | 11;
         return v9;
     case 77:
         *(uint8_t *)a2 = 13;
@@ -123,27 +123,27 @@ uint64_t sub_14037c050(uint8_t a1, void *a2)
         *(uint8_t *)a2 = 15;
         return (rax & 0xffffffffffffff00) | 11;
     case 79:
-        v5 = (rax & 0xffffffffffffff00) | 13;
         *(uint8_t *)a2 = 4;
+        v5 = (rax & 0xffffffffffffff00) | 13;
         return v5;
     case 81:
-        v2 = (rax & 0xffffffffffffff00) | 13;
         *(uint8_t *)a2 = 0;
+        v2 = (rax & 0xffffffffffffff00) | 13;
         return v2;
     case 82:
-        v4 = (rax & 0xffffffffffffff00) | 13;
         *(uint8_t *)a2 = 1;
+        v4 = (rax & 0xffffffffffffff00) | 13;
         return v4;
     case 83:
         *(uint8_t *)a2 = 11;
         return (rax & 0xffffffffffffff00) | 13;
     case 85:
-        v6 = (rax & 0xffffffffffffff00) | 13;
         *(uint8_t *)a2 = 5;
+        v6 = (rax & 0xffffffffffffff00) | 13;
         return v6;
     case 87:
-        v3 = (rax & 0xffffffffffffff00) | 13;
         *(uint8_t *)a2 = 3;
+        v3 = (rax & 0xffffffffffffff00) | 13;
         return v3;
     case 89:
         v7 = (rax & 0xffffffffffffff00) | 13;
@@ -154,8 +154,8 @@ uint64_t sub_14037c050(uint8_t a1, void *a2)
         *(uint8_t *)a2 = 10;
         return v8;
     case 93:
-        v9 = (rax & 0xffffffffffffff00) | 13;
         *(uint8_t *)a2 = 12;
+        v9 = (rax & 0xffffffffffffff00) | 13;
         return v9;
     case 95:
         v3 = (rax & 0xffffffffffffff00) | 14;

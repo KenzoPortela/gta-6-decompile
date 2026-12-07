@@ -6,7 +6,7 @@
 uint64_t sub_1455c9060(struct s_1455c9060_0 *a1, uint64_t a2, uint64_t a3, uint8_t a4)
 {
     uint8_t v1, v10;
-    uint32_t v2, v4, v6, v7;
+    int32_t v2, v4, v6, v7;
     uint64_t v3, v5, v8, v9, v13, v14;
     void *v11, *v12;
 

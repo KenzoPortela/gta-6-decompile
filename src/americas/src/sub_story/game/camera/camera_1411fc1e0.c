@@ -13,9 +13,9 @@ void sub_1411fc1e0(void)
     uint64_t v6, v7, v8, v10;
 
     v1 = *(uint32_u *)&g_14ab77e80;
-    v2 = *(ptr_u *)&g_14ab77e88;
     v3 = v1 << 4;
-    if (v3 == 0) {
+    v2 = *(ptr_u *)&g_14ab77e88;
+    if (__builtin_expect(!!(v3 == 0), 0)) {
         v4 = 0;
     } else {
         v4 = 0;
@@ -46,7 +46,7 @@ void sub_1411fc1e0(void)
         v11 = v4 + 1;
         for (;;) {
             if (v11 >= v3) {
-                if (v11 == v3) {
+                if (__builtin_expect(!!(v11 == v3), 1)) {
                     v11 = v3;
                     break;
                 }

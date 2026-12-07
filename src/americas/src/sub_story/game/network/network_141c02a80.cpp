@@ -5,7 +5,7 @@
 
 void class_1465f7260::vf6(uint32_t a2, uint32_t a3)
 {
-    if (a2 != 508) {
+    if (__builtin_expect(!!(a2 != 508), 0)) {
         if (a2 == 509) {
             this->f0x12_8 = a3 != 0;
             if (a3 != 0) {

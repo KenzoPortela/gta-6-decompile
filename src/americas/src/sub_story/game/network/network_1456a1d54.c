@@ -18,7 +18,7 @@ int32_t sub_1456a1d54(void)
     void *v4, *v5;
     uint8_t local_18;
 
-    if ((uint8_t)sub_1455dd690(1) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_1455dd690(1) == 0), 0)) {
         ((void (*)(FD_ANYARGS))sub_1455e9bcc)(7);
     } else {
         v1 = 0;
@@ -26,7 +26,7 @@ int32_t sub_1456a1d54(void)
         v2 = sub_1455dd630();
         v3 = *(uint32_u *)&g_146e04e38;
         if (v3 != 1) {
-            if (v3 != 0) {
+            if (__builtin_expect(!!(v3 != 0), 0)) {
                 local_18 = 1;
                 v1 = 1;
             } else {

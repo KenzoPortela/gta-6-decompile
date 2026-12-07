@@ -10,7 +10,7 @@ void sub_14127c560(void *a1, int32_t a2)
     int32_t v4;
 
     v1 = *(uint32_u *)a1;
-    if (v1 == -1) {
+    if (__builtin_expect(!!(v1 == -1), 0)) {
         v2 = *(uint64_u *)&g_146df5b88;
         v3 = (uint64_t)(uint32_t)v2 * 0x5cdcfaa7 + (v2 >> 32);
         *(uint64_u *)&g_146df5b88 = v3;

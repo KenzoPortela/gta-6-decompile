@@ -12,13 +12,13 @@ int8_t class_1463801c0::vf4()
     uint64_t v7, v8, v9, v10;
 
     v1 = (struct s_1419e5780_32 *)this->f0x18_64;
-    if (v1 != NULL && v1->f0x4_32 != 0) {
+    if (__builtin_expect(!!(v1 != NULL && v1->f0x4_32 != 0), 0)) {
         return 1;
     }
     v2 = this->f0xa8_32;
-    v3 = (void *)this->f0xb0_64;
     v4 = v2 << 4;
-    if (v4 == 0) {
+    v3 = (void *)this->f0xb0_64;
+    if (__builtin_expect(!!(v4 == 0), 1)) {
         v5 = 0;
     } else {
         v5 = 0;
@@ -34,7 +34,7 @@ int8_t class_1463801c0::vf4()
     }
     v7 = (uint64_t)(v2 & 0xfffffff) * 1808;
     v8 = (uint64_t)(v5 >> 4) * 1808 + (v5 & 0xf) * 112;
-    if (v8 == v7) {
+    if (__builtin_expect(!!(v8 == v7), 0)) {
         return 0;
     }
     v9 = v7 + 16;
@@ -56,13 +56,13 @@ int8_t class_1463801c0::vf4()
             v1 = (struct s_1419e5780_32 *)VCALL(v14, 3)(v14);
             if ((uint8_t)(uint64_t)v1 != 0) break;
         }
-        if (v5 == v4) {
+        if (__builtin_expect(!!(v5 == v4), 0)) {
             v15 = v4;
             goto continue_b17;
         }
         v15 = v5 + 1;
         for (;;) {
-            if (v15 >= v4) {
+            if (__builtin_expect(!!(v15 >= v4), 0)) {
                 if (v15 == v4) {
                     v15 = v4;
                     break;
@@ -73,7 +73,7 @@ int8_t class_1463801c0::vf4()
     continue_b17:
         v8 = (v15 & 0xf) * 112;
         v10 = (uint64_t)(v15 >> 4) * 1808 + v8 + 16;
-        if (v10 == v9) {
+        if (__builtin_expect(!!(v10 == v9), 1)) {
             return 0;
         }
         v5 = v15;

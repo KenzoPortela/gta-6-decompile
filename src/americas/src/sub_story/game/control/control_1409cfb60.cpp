@@ -17,22 +17,22 @@ void sub_1409cfb70(struct s_1409cfb70_0 *a1, struct s_1409cfb70_0 *a2)
     v256_t v15, v17, v19;
     void *v16, *v20;
 
-    if (a2 == a1) {
+    if (__builtin_expect(!!(a2 == a1), 1)) {
         return;
     }
     v1 = a1->f0x4_32;
     v2 = a1->f0x0_32;
     v3 = a2->f0x4_32;
-    if (((v1 != 0) & (v2 == 0)) == 0) {
+    if (__builtin_expect(!!(((v1 != 0) & (v2 == 0)) == 0), 0)) {
         v4 = a2->f0x0_32;
-        if (((v3 != 0) & (v4 == 0)) == 0) {
+        if (__builtin_expect(!!(((v3 != 0) & (v4 == 0)) == 0), 0)) {
             a1->f0x0_32 = v4;
             a2->f0x0_32 = v2;
             a1->f0x4_32 = v3;
             a2->f0x4_32 = v1;
             v5 = a1->f0x8_64;
-            a1->f0x8_64 = 0;
             a1->f0x8_64 = a2->f0x8_64;
+            a1->f0x8_64 = 0;
             a2->f0x8_64 = v5;
             return;
         }
@@ -88,8 +88,8 @@ L_b13:
             v13 = v13 + 64;
         } while (v12 != v13);
     }
-    v21 = a1->f0x0_64;
     a1->f0x0_64 = a2->f0x0_64;
+    v21 = a1->f0x0_64;
     a2->f0x0_64 = v21;
     return;
 }

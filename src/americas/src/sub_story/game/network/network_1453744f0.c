@@ -187,7 +187,7 @@ void sub_1453749e0(struct s_1453749e0_0 *a1, struct s_1453749e0_1 *a2, uint8_t a
     int32_t v25;
     void *v27;
 
-    if (a1->f0x9d_8 != 0) {
+    if (__builtin_expect(!!(a1->f0x9d_8 != 0), 0)) {
         return;
     }
     for (;;) {
@@ -200,11 +200,11 @@ void sub_1453749e0(struct s_1453749e0_0 *a1, struct s_1453749e0_1 *a2, uint8_t a
         }
         v5 = (struct s_1453749e0_33 *)v1->f0x18_64;
         v6 = v1->f0x8_f32;
-        v7 = v1->f0x10_32;
         v8 = v5->f0x48_f32;
+        v7 = v1->f0x10_32;
         v9 = v5->f0x4c_f32;
         v10 = !(v9 >= v8);
-        if (0.0f > v1->f0xc_f32 || v10) {
+        if (__builtin_expect(!!(0.0f > v1->f0xc_f32 || v10), 0)) {
             v11 = !(v8 > v6);
             if (!(v8 > v6)) {
                 if (!v10 && !(v8 > v9)) {
@@ -239,12 +239,12 @@ void sub_1453749e0(struct s_1453749e0_0 *a1, struct s_1453749e0_1 *a2, uint8_t a
             }
             if (v18 >= v8 && v17 >= v18) {
                 v19 = v17 - v8;
-                if (v19 != 0.0f) {
+                if (__builtin_expect(!!(v19 != 0.0f), 0)) {
                     v14 = (v18 - v8) / v19;
                     goto L_b11;
                 }
             }
-            if (v10) {
+            if (__builtin_expect(!!(v10), 1)) {
                 v20 = v8;
             } else {
                 v20 = v8 + 1.0f;

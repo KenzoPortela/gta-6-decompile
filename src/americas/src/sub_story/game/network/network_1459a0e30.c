@@ -19,7 +19,7 @@ int32_t sub_1459a0e30(struct s_1459a0e30_0 *a1, uint64_t a2)
         return v1->f0x0_32;
     }
     v2 = a1->f0x1250_16;
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 1)) {
         return 0xffffffff;
     }
     v3 = (uint64_t)v2 * 720;
@@ -29,7 +29,7 @@ int32_t sub_1459a0e30(struct s_1459a0e30_0 *a1, uint64_t a2)
         v1 = v4 + v5;
         if (*(uint64_u *)((void *)v1 + 8) == a2) break;
         v5 = v5 + 720;
-        if (v3 == v5) {
+        if (__builtin_expect(!!(v3 == v5), 1)) {
             return 0xffffffff;
         }
     }
@@ -41,7 +41,7 @@ void *sub_1459a0ec0(void *a1, uint16_t a2, uint64_t a3)
     uint64_t v1;
     struct s_1459a0ec0_32 *v2;
 
-    if (a2 == 0) {
+    if (__builtin_expect(!!(a2 == 0), 1)) {
         return NULL;
     }
     v1 = 0;

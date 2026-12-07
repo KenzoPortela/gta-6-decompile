@@ -51,7 +51,7 @@ void sub_1407e8cd0(struct s_1407e8cd0_0 *a1)
         } while (v15 != 0);
     }
     v16 = (void *)a1->f0xb0_64;
-    if (v16 != NULL) {
+    if (__builtin_expect(!!(v16 != NULL), 0)) {
         sub_1407e8de0(v16, v1); return;
     }
     return;

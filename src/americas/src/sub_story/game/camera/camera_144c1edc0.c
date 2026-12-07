@@ -48,7 +48,7 @@ void sub_144c1eed0(struct s_144c1eed0_0 *a1, struct s_144c1eed0_1 *a2)
     uint32_t v1;
     uint64_t v2;
     void *v3, *v5, *v6, *v8, *v9, *v10;
-    int8_t v4, v7;
+    uint8_t v4, v7;
     uint8_t local_a8[128];
 
     v1 = a2->f0x0_32;
@@ -111,11 +111,11 @@ uint64_t sub_144c1f020(void *a1, void *a2)
         v5 = *(uint64_u *)&g_14abce1e8;
         v6 = (uint64_t)a1 - v5;
         v7 = (uint64_t)a1 < v5;
-        if (((v6 > 0xffffff) | v7) != 0) {
-            v4 = (v1 & 0xffffffffffffff00) | v7;
-        } else {
+        if (!(((v6 > 0xffffff) | v7) != 0)) {
             v4 = *(uint64_u *)&g_14abce1f8;
             *(uint8_t *)(v4 + (v6 >> 9)) = 1;
+        } else {
+            v4 = (v1 & 0xffffffffffffff00) | v7;
         }
     }
     return v4;

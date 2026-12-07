@@ -19,7 +19,7 @@ void *sub_144d9d9f0(struct s_144d9d9f0_0 *a1)
     v2 = (int64_t)v1 * 24584;
     v3 = (int64_t)v1 + 1;
     for (;;) {
-        if ((uint8_t)sub_144d9da50(a1->f0x8_64 + v2) == 0) {
+        if (__builtin_expect(!!((uint8_t)sub_144d9da50(a1->f0x8_64 + v2) == 0), 0)) {
             v4 = (void *)sub_144d9da60(a1->f0x8_64 + v2);
             if (v4 != NULL) {
                 return v4;
@@ -44,7 +44,7 @@ uint64_t sub_144d9da60(struct s_144d9da60_0 *a1)
 {
     uint32_t v1, v3, v5, v7, v9;
     uint64_t v2, v4, v10;
-    int32_t v6;
+    uint32_t v6;
     bool v8;
 
     do {

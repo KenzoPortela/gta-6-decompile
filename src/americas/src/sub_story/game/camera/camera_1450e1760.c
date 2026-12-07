@@ -16,7 +16,7 @@ int32_t sub_1450e1770(struct s_144db62b0_0 *a1)
     uint32_t v2;
 
     v1 = (struct s_1450e1770_32 *)sub_144db62b0(a1);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = 0;
     } else {
         v2 = v1->f0x83c_8;
@@ -56,7 +56,7 @@ int32_t sub_1450e1800(void *a1, uint32_t a2, uint32_t a3)
     if (v2 == 0) {
         return 0xffffffff;
     }
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         if (a2 == 0) {
             return *(uint32_u *)a1;
         }
@@ -66,7 +66,7 @@ int32_t sub_1450e1800(void *a1, uint32_t a2, uint32_t a3)
         return *(uint32_u *)(a1 + 4);
     }
     v3 = *(uint32_u *)a1;
-    if (((v2 < 1) | (a3 == -1)) == 0) {
+    if (__builtin_expect(!!(((v2 < 1) | (a3 == -1)) == 0), 1)) {
         v4 = 0;
         do {
             v5 = *(uint32_u *)(a1 + (v4 << 2));

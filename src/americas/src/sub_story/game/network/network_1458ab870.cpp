@@ -14,7 +14,7 @@ uint128_t class_146635af0::vf6(uint32_t a2)
     v1 = this->f0x70_64;
     if (v1 != 0) {
         v2 = a2;
-        if (v1 <= v2) {
+        if (__builtin_expect(!!(v1 <= v2), 0)) {
             return 0;
         }
         return insert128(xmm0, as_u32((float)(int32_t)(uint32_t)*(uint16_u *)(this->f0x68_64 + v2 * 12 + 10) * 0.05f), 0, 32);

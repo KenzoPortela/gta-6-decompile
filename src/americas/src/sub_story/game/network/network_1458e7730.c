@@ -22,7 +22,7 @@ void sub_1458e7740(struct s_1458e7740_0 *a1, struct s_1458e7740_1 *a2, struct s_
     v2 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)v1 << 3));
     v3 = (uint32_t)(((uint64_t)a2 - v2->f0x0_64) / v2->f0x8_32) & 0x1ffff;
     a1->f0x0_32 = (((uint32_t)v1 & 0x1f) << 17) | v3 | ((*(uint32_u *)(v2->f0x28_64 + ((uint64_t)v3 << 2)) << 5) & 0xffc00000);
-    if (a3 == NULL) {
+    if (__builtin_expect(!!(a3 == NULL), 0)) {
         v4 = 0x1ffff;
     } else {
         v5 = a3->f0x30_8;

@@ -14,7 +14,7 @@ void *sub_145b2c150(struct s_145b2c150_0 *a1)
 
     v1 = a1->f0x9c_32;
     v2 = *(uint16_u *)(*(uint64_u *)&g_14abbeed8 + ((uint64_t)((v1 & 0x1ffff) * *(uint32_u *)&g_14abbeecc + 65) << 1));
-    if (v2 != 0xffff) {
+    if (__builtin_expect(!!(v2 != 0xffff), 0)) {
         v3 = *(ptr_u *)&g_14abbeee8;
         v4 = (void *)v3->f0x410_64;
         if (v4 != NULL) {

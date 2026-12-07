@@ -19,7 +19,7 @@ int8_t sub_144305330(struct class_1465c8350 *a1, uint64_t a2)
         return 0 & (uint8_t)a2;
     }
     v3 = (void *)v1->f0x10_64;
-    if (*(uint32_u *)v3 == (uint32_t)a2) {
+    if (__builtin_expect(!!(*(uint32_u *)v3 == (uint32_t)a2), 0)) {
         v4 = 0;
         v5 = 1;
     } else {

@@ -13,7 +13,7 @@ int32_t sub_14253a580(uint64_t a1, struct s_14253a580_1 *a2)
 
     v1 = *(ptr_u *)(a2->f0x78_64 + 40);
     v2 = (struct s_14253a580_34 *)v1->f0x10_64;
-    if (v2->f0x30_32 != 2) {
+    if (__builtin_expect(!!(v2->f0x30_32 != 2), 0)) {
         v3 = 0;
     } else {
         if ((v2->f0x348_8 & 4) == 0) {

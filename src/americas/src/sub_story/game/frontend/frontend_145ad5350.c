@@ -11,7 +11,7 @@ uint64_t class_1462041e0__vf1(uint64_t a1, struct s_145ad5350_1 *a2)
     uint64_t v1;
 
     v1 = VCALL(a2, 1)(a2);
-    if ((uint32_t)v1 == 4 && a2->f0x8_8 == 1) {
+    if (__builtin_expect(!!((uint32_t)v1 == 4 && a2->f0x8_8 == 1), 0)) {
         return sub_145ad5380();
     }
     return v1;

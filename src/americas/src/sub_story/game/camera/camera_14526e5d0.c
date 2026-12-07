@@ -37,7 +37,7 @@ uint64_t sub_14526e620(struct s_14526e620_0 *a1, struct s_1404381d0_0 *a2)
 
     a1->f0x256_8 = a1->f0x256_8 | 0x20;
     v1 = (struct s_14526e620_32 *)a1->f0x160_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return (uint64_t)v1;
     }
     v1 = (struct s_14526e620_32 *)v1->f0x20_64;

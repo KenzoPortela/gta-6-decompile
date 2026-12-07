@@ -6,7 +6,7 @@ void *sub_145eff890(void *a1, uint16_t a2, uint64_t a3, uint64_t a4)
 {
     uint64_t v1;
 
-    if (a2 == 0) {
+    if (__builtin_expect(!!(a2 == 0), 1)) {
         return NULL;
     }
     v1 = a2;

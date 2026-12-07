@@ -6,12 +6,12 @@ void *sub_14501bdd0(void *a1, uint64_t a2, uint16_t a3, uint8_t a4)
 {
     uint8_t v1, v2;
 
-    if (a4 == 0) {
+    if (__builtin_expect(!!(a4 == 0), 1)) {
         v1 = 0;
     } else {
         v1 = a3 != 0;
     }
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         v2 = 0;
     } else {
         v2 = a4 == (uint8_t)a2;

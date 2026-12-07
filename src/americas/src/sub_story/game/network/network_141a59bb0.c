@@ -26,7 +26,7 @@ uint64_t sub_141a59bb0(struct s_144237200_0 *a1)
     if ((uint8_t)sub_141521db0(a1) != 0) {
         return sub_1442372e0(a1);
     }
-    if ((uint8_t)sub_141521de0(a1) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_141521de0(a1) != 0), 0)) {
         return sub_144237350(a1);
     }
     if ((uint8_t)sub_141a59cc0(a1) != 0) {

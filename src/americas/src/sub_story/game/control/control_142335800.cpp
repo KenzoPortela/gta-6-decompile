@@ -274,7 +274,7 @@ void *sub_142335c80(void *a1, void *a2)
         sub_141a34480(a1);
     }
     v1 = ((char *)(a1)) + 160;
-    if (v1 == a2) {
+    if (__builtin_expect(!!(v1 == a2), 0)) {
         return ((void *)(VCALL(a1, 31)(a1)));
     }
     return v1;
@@ -340,8 +340,8 @@ uint128_t class_1461b8b20::vf30(float a2)
 
     v1 = this->f0xa8_64;
     v2 = this->f0xb8_64;
-    v3 = this->f0xc0_64 - ((uint64_t)this->f0xc9_8 ^ 1);
     v4 = v1 >> 1;
+    v3 = this->f0xc0_64 - ((uint64_t)this->f0xc9_8 ^ 1);
     v5 = v3 - v2;
     if ((int64_t)v5 < 0) {
         v6 = (float)(int64_t)(((uint32_t)v5 & 1) | (v5 >> 1));
@@ -676,8 +676,8 @@ uint128_t class_1461b89a0::vf30(float a2)
     double v1, v2, v3, v4, v5, v7, v8, v10, v11;
     uint128_t v6, v9;
 
-    v1 = this->f0xb8_f64;
     v2 = this->f0xa8_f64;
+    v1 = this->f0xb8_f64;
     v3 = this->f0xc0_f64 - (double)(int32_t)(uint32_t)(this->f0xc9_8 ^ 1);
     v4 = v2 * 0.5;
     v5 = v1 + (double)(float)((v3 - v1) * (double)a2);
@@ -986,8 +986,8 @@ uint128_t class_1461b8870::vf30(float a2)
     float v1, v2, v3, v4, v5, v7, v8, v10, v11;
     uint128_t v6, v9;
 
-    v1 = this->f0xb0_f32;
     v2 = this->f0xa4_f32;
+    v1 = this->f0xb0_f32;
     v3 = this->f0xb4_f32 - (float)(int32_t)(uint32_t)(this->f0xb9_8 ^ 1);
     v4 = v2 * 0.5f;
     v5 = f32_fma(a2, v3 - v1, v1);
@@ -1232,8 +1232,8 @@ void class_1461b86f0::vf29(uint64_t a2)
 uint128_t class_1461b86f0::vf30(float a2)
 {
     uint128_t xmm0;
-    uint32_t v1, v3, v9, v12;
-    int32_t v2, v4, v7, v8, v10;
+    int32_t v1, v3, v9, v12;
+    uint32_t v2, v4, v7, v8, v10;
     float v5;
     uint128_t v6;
     bool v11;
@@ -1258,7 +1258,7 @@ uint128_t class_1461b86f0::vf30(float a2)
     } else {
         v9 = v1;
     }
-    if (this->f0xa0_32 != v9) {
+    if (__builtin_expect(!!(this->f0xa0_32 != v9), 0)) {
         this->f0xa0_32 = v9;
         sub_141a3f260(((struct s_1418601e0_34 *)(this)), ((char *)((void *)this)) + 160);
         return this->vt->vf31(this);
@@ -1275,8 +1275,8 @@ void class_1461b86f0::vf31()
     v2 = this->f0xb0_32;
     v3 = this->f0xb4_32 - ((uint32_t)this->f0xb9_8 ^ 1);
     v4 = (v2 != v3) & (this->f0xb8_8 ^ 1);
-    this->f0xba_8 = (v1 == v2) & v4;
     this->f0xbb_8 = (v1 == v3) & v4;
+    this->f0xba_8 = (v1 == v2) & v4;
     ((void (*)(FD_ANYARGS))sub_141a3f260)(this, ((char *)((void *)this)) + 186, (uint8_t)v3, __noarg);
     sub_141a3f260(((struct s_1418601e0_34 *)(this)), ((char *)((void *)this)) + 187); return;
 }

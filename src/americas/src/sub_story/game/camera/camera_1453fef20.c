@@ -19,16 +19,16 @@ uint64_t sub_1453fef20(struct s_1453fef20_0 *a1, struct s_14086d560_1 *a2, void 
     uint8_t local_10[12];
 
     v1 = (struct class_14667f230 *)a1->f0x18_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = 0;
     } else {
         v3 = a1->f0x2c_32;
         *(ptr_u *)local_10 = a3 + ((uint64_t)a1->f0x28_32 << 2);
         *(uint32_u *)&local_10[8] = v3;
         v4 = (uint64_t)v1->vt->vf5__purecall;
-        if (v4 != (uint64_t)class_14667f380__vf5) {
+        if (__builtin_expect(!!(v4 != (uint64_t)class_14667f380__vf5), 0)) {
             if (v4 != (uint64_t)class_14667f230__vf5) {
-                if (v4 == (uint64_t)class_14667f310__vf5) {
+                if (__builtin_expect(!!(v4 == (uint64_t)class_14667f310__vf5), 1)) {
                     v5 = class_14667f310__vf5((struct class_14667f310 *)v1, a2, local_10);
                     return (v5 & 0xffffffffffffff00) | 1;
                 }
@@ -56,9 +56,9 @@ int8_t class_14667f380__vf5(struct class_14667f380 *self, struct s_1453fefb0_1 *
         v44, v47;
 
     sub_14522d970(a3->f0x0_64, a3->f0x8_32);
-    v1 = self->f0x18_16;
     v2 = (void *)self->f0x10_64;
     v3 = (void *)a2->f0x8_64;
+    v1 = self->f0x18_16;
     ((uint64_t (*)(FD_ANYARGS))sub_14512ae40)(v2, v1, v3, 0,   &v4);
     v5 = self->f0x94_f32;
     v6 = v_select32x4(insert128(v4, (uint32_t)-(int32_t)(as_f32((uint32_t)v4) < v5), 0, 32), (uint128_t)as_u32(v5), (uint128_t)as_u32(f32_min_x86(self->f0x98_f32, as_f32((uint32_t)v4))));
@@ -102,7 +102,7 @@ int8_t class_14667f380__vf5(struct class_14667f380 *self, struct s_1453fefb0_1 *
     v35 = v_fadd32x4(v_shuffle32x4(v34, v34, 0, 2, 4, 6), v_shuffle32x4(v34, v34, 1, 3, 5, 7));
     v36 = as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v35, v35, 0, 2, 4, 6), v_shuffle32x4(v35, v35, 1, 3, 5, 7)));
     v37 = v36 + -1.0f;
-    if (!(1e-6f >= f32_max_x86(as_f32(as_u32(v37) ^ 0x80000000), v37))) {
+    if (__builtin_expect(!!(!(1e-6f >= f32_max_x86(as_f32(as_u32(v37) ^ 0x80000000), v37))), 1)) {
         v38 = zext256_32(as_u32(1.0f / v36));
         v39 = 0;
         for (;;) {

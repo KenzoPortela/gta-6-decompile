@@ -11,10 +11,10 @@ struct HINSTANCE__ *sub_1455e2768(void)
     struct HINSTANCE__ *v1;
 
     v1 = *(ptr_u *)&g_146e04e90;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         v1 = (struct HINSTANCE__ *)LoadLibraryExA("kernel32.dll", 0, 2048);
         *(ptr_u *)&g_146e04e90 = v1;
-        if (v1 == NULL) {
+        if (__builtin_expect(!!(v1 == NULL), 1)) {
             return v1;
         }
     }
@@ -26,10 +26,10 @@ struct HINSTANCE__ *sub_1455e27b4(void)
     struct HINSTANCE__ *v1;
 
     v1 = *(ptr_u *)&g_146e04e98;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         v1 = (struct HINSTANCE__ *)LoadLibraryExA("advapi32.dll", 0, 2048);
         *(ptr_u *)&g_146e04e98 = v1;
-        if (v1 == NULL) {
+        if (__builtin_expect(!!(v1 == NULL), 1)) {
             return v1;
         }
     }
@@ -108,7 +108,7 @@ uint64_t sub_1455e2910(void *a1)
     uint8_t local_228[528];
 
     *(uint8_t *)a1 = 0;
-    if ((uint32_t)GetModuleFileNameW(0, local_228, 260) != 0) {
+    if (__builtin_expect(!!((uint32_t)GetModuleFileNameW(0, local_228, 260) != 0), 1)) {
         v1 = (struct s_1455e2910_32 *)wcsrchr(local_228, 92);
         if (v1 != NULL) {
             v1->f0x2_16 = 0;
@@ -130,7 +130,7 @@ uint64_t sub_1455e2910(void *a1)
 
 int32_t sub_1455e29dc(void)
 {
-    uint64_t v1, v2;
+    int64_t v1, v2;
     struct HINSTANCE__ *v3;
     uint32_t v4;
     uint8_t shadow_0;
@@ -151,7 +151,7 @@ int32_t sub_1455e29dc(void)
             *(uint64_u *)&g_146e04ea8 = 1;
             v1 = 1;
         }
-        if (v1 != 2) {
+        if (__builtin_expect(!!(v1 != 2), 1)) {
             v2 = 2048;
         } else {
             v2 = 2560;
@@ -232,12 +232,12 @@ int32_t sub_1455e2a70(uint64_t a1, uint64_t a2)
         *(ptr_u *)&g_146e04ed8 = v10;
         v7 = *(ptr_u *)&g_146e04ec0;
     }
-    if (*(uint64_u *)&g_146e04eb0 == 0 || (*(uint64_u *)&g_146e04eb8 == 0 && v7 == NULL && v8 == NULL) || v9 == NULL || v10 == NULL) {
+    if (__builtin_expect(!!(*(uint64_u *)&g_146e04eb0 == 0 || (*(uint64_u *)&g_146e04eb8 == 0 && v7 == NULL && v8 == NULL) || v9 == NULL || v10 == NULL), 0)) {
         v3 = 0x89240101;
         ReleaseSRWLockExclusive(&g_146e04e80);
         return v3;
     }
-    if (v7 != NULL || v2 == 0) {
+    if (__builtin_expect(!!(v7 != NULL || v2 == 0), 1)) {
         if (*(uint8_t *)&g_146e04e88 == 0 || (*(uint8_t *)&g_146e04e89 != 0 && v2 == 0)) {
             v11 = a1 | 2;
             if (v8 == NULL) {

@@ -12,7 +12,7 @@ void *sub_1417896e0(uint32_t a1)
     void *v3, *v4, *v10, *v11, *v19;
     uint64_t v5, v6, v12, v13, v20, v21;
     struct s_1417896e0_33 *v8;
-    int32_t v9;
+    uint32_t v9;
     struct s_1417896e0_34 *v17;
     uint16_t v18;
 

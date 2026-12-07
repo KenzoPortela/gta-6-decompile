@@ -10,7 +10,7 @@ int8_t sub_145862e70(struct s_145862e70_0 *a1)
     uint32_t v3;
 
     a1->f0x22f0_64 = 0;
-    if (a1->f0x22c4_32 != 0) {
+    if (__builtin_expect(!!(a1->f0x22c4_32 != 0), 0)) {
         v1 = a1->f0x22f8_8;
         if (v1 >= 0) {
             v2 = *(uint64_u *)((void *)a1 + ((int64_t)v1 << 3) + 8904);

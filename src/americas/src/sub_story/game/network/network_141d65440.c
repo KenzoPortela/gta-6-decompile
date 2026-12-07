@@ -9,7 +9,7 @@ void *sub_141d65440(struct s_141d65440_0 *a1)
 {
     uint32_t v1, v3;
     uint64_t v2, v6, v7;
-    uint8_t v4;
+    int8_t v4;
     uint16_t v5;
     void *v8;
 

@@ -11,7 +11,7 @@ void sub_145ea9f10(struct s_145ea9f10_0 *a1, struct s_145ea9f10_1 *a2)
     struct s_145ea9f10_34 *v4;
 
     v1 = (struct s_145ea9f10_32 *)a1->f0x0_64;
-    if ((void *)v1 != a2) {
+    if (__builtin_expect(!!((void *)v1 != a2), 0)) {
         v2 = (struct s_145ea9f10_33 *)a1->f0x8_64;
         if ((void *)v2 == a2) {
             a1->f0x8_64 = v2->f0x58_64;

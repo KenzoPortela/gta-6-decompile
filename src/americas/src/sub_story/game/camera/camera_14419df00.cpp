@@ -168,8 +168,8 @@ L_b18:
     VCALL(v41, 11)(v41, v8);
     ((__regs_t (*)(FD_ANYARGS))sub_144ed0ab0)(1,   &v42);
     sub_144e523e0(&local_30, (uint32_t)v42);
-    v43 = local_30;
     v44 = (struct s_14419df60_34 *)this->f0x38_64;
+    v43 = local_30;
     this->f0x24_32 = (uint32_t)sub_145a08cf0(insert128(__clobbered_xmm3, as_u32((float)(int32_t)(((uint32_t)(v43 >> 32) + (uint32_t)v43 * 0x5cfaa7) & 0x7fffff) * 1.1920929e-7f), 0, 32), v44->f0x18_32, v44->f0x1c_32);
     return;
 }
@@ -185,7 +185,7 @@ void class_1465b0d60::vf14()
         VCALL(v1, 0)(v1, 1);
     }
     this->f0x40_64 = 0;
-    if (this->f0x18_64 == 0) {
+    if (__builtin_expect(!!(this->f0x18_64 == 0), 1)) {
         return;
     }
     sub_140004b40(((struct s_140004b40_0 *)(&g_14abbf350)));

@@ -57,12 +57,12 @@ int32_t sub_1414715d0(struct s_1414715d0_0 *a1)
     uint32_t v1;
 
     sub_1414716f0(a1);
-    if ((uint8_t)sub_1408726b0((__clobbered_rcx & 0xffffffffffffff00) | a1->f0x208_8) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_1408726b0((__clobbered_rcx & 0xffffffffffffff00) | a1->f0x208_8) != 0), 0)) {
         sub_1441d39d0((void *)a1 + 376);
     }
     a1->f0x210_8 = 0;
     sub_144f1fc70((void *)a1 + 529);
-    if (a1->f0x218_32 == 1) {
+    if (__builtin_expect(!!(a1->f0x218_32 == 1), 0)) {
         v1 = atomic_cas32((uint64_t)&a1->f0x218_32, 1, 4);
     }
     a1->f0x21c_32 = 0;
@@ -91,9 +91,9 @@ void sub_1414716a0(uint64_t a1)
     uint32_t v1;
     uint8_t v2;
 
-    if ((uint8_t)a1 == 10) {
-        v1 = *(uint32_u *)&g_149a3fba0;
+    if (__builtin_expect(!!((uint8_t)a1 == 10), 0)) {
         *(uint8_t *)&g_149a3fb78 = 0;
+        v1 = *(uint32_u *)&g_149a3fba0;
         if (v1 != 0x4896b4b9) {
             *(uint32_u *)&g_149a3fba0 = 0x4896b4b9;
             sub_1459e2a00();

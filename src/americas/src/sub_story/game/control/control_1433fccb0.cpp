@@ -18,7 +18,7 @@ void class_146401bd0::vf7(uint8_t a2)
     uint8_t v2, v3, v4, v5, v6, v10, v12, v15, v16, v18;
     uint32_t v7;
     uint64_t v8, v9, v19, v20;
-    int8_t v11;
+    uint8_t v11;
     struct s_144e4df70_0 *v13;
     uint128_t v14;
     struct s_144e4e1b0_0 *v17;

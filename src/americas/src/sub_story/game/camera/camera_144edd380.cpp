@@ -11,7 +11,7 @@ void *class_1461efe00::vf9(void *a2)
     uint128_t local_18;
 
     v1 = (uint64_t)this->vt->vf13__purecall;
-    if (v1 != (uint64_t)class_1461efe00__vf13) {
+    if (__builtin_expect(!!(v1 != (uint64_t)class_1461efe00__vf13), 0)) {
         ((fn_t)v1)(this, &local_18, 0);
     } else {
         class_1461efe00__vf13(this, &local_18);

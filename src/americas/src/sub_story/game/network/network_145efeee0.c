@@ -23,7 +23,7 @@ void sub_145efeee0(uint8_t a1)
         v2 = 0x3f666666;
     }
     *(uint32_u *)&g_14a15e0dc = v2;
-    if (v1) {
+    if (__builtin_expect(!!(v1), 1)) {
         v3 = 0x3e99999a;
     } else {
         v3 = 0x3f000000;

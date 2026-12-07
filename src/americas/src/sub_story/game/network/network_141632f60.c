@@ -71,7 +71,7 @@ float sub_141633070(struct s_141633070_0 *a1, uint64_t a2, uint128_t a3)
     v2 = a1->f0x4_f32;
     v3 = a1->f0x8_f32;
     v4 = v1 - v2;
-    if (!(v4 >= 1e-6f)) {
+    if (__builtin_expect(!!(!(v4 >= 1e-6f)), 0)) {
         v5 = ~(uint128_t)(uint32_t)-(int32_t)(v1 <= as_f32((uint32_t)xmm1)) & 0x3f800000;
         v6 = 0x3f800000;
         v7 = (uint128_t)as_u32(v4);

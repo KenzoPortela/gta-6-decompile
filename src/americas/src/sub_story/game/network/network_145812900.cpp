@@ -122,8 +122,8 @@ struct class_1465585b8 *class_1465585b8::ctor()
 {
     this->f0x8_32 = 0;
     this->vt = ((struct class_1465585b8_vtbl *)((void *)&g_1465585b8));
-    this->f0x10_8 = 1;
     this->f0x14_64 = 0x25800000032;
+    this->f0x10_8 = 1;
     this->f0x1c_32 = 1000;
     this->f0x20_8 = 0;
     this->f0x24_64 = 0x32000003e8;
@@ -162,8 +162,8 @@ struct class_1465585c8 *class_1465585c8::ctor()
     this->f0x90_64 = 0x3f80000041800000;
     *(uint64_u *)(((char *)((void *)this)) + 152) = 0x300000000;
     *(uint64_u *)(((char *)((void *)this)) + 160) = 0x100000003;
-    this->f0xb0_8 = 0;
     this->f0xa8_64 = 0;
+    this->f0xb0_8 = 0;
     this->f0xb1_8 = 1;
     this->f0xb4_64 = 0x100000000;
     this->f0xbc_32 = 0;

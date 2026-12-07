@@ -44,7 +44,7 @@ void class_146568df0::vf60(struct s_140b833e0_1 *a2)
         this->f0x9ff4_32 = v5;
         v6 = ((struct s_140b833e0_32 *)(((char *)((void *)this)) + 0x9fe0));
     } else {
-        if (((uint8_t)v1 & 2) != 0) {
+        if (__builtin_expect(!!(((uint8_t)v1 & 2) != 0), 0)) {
             v7 = a2->f0x10_32;
         } else {
             v7 = 0x3f000000;
@@ -71,7 +71,7 @@ void class_146568df0::vf60(struct s_140b833e0_1 *a2)
             local_68 = v9;
             sub_144041510(((struct s_140704910_1 *)(v6)), ((struct s_14007c4d0_32 *)(&local_68)));
         } else {
-            if ((uint32_t)sub_140b83810(((void *)((a2->f0x18_64 & 0xfffffffffffffffc) + 12)), ((void *)("StencilOccluded"))) != 0) {
+            if (__builtin_expect(!!((uint32_t)sub_140b83810(((void *)((a2->f0x18_64 & 0xfffffffffffffffc) + 12)), ((void *)("StencilOccluded"))) != 0), 0)) {
                 v15 = (void *)((a2->f0x18_64 & 0xfffffffffffffffc) + 12);
                 if ((uint32_t)strncmp(v15, ((void *)("Swatch_")), 7) != 0) {
                     if ((uint32_t)sub_140b83810(v15, ((void *)("LiveRenderer"))) != 0) {
@@ -121,7 +121,7 @@ void class_146568df0::vf60(struct s_140b833e0_1 *a2)
             }
             v26 = (uint8_t)v1 & 0x10;
             v6 = (struct s_140b833e0_32 *)(v26 == 0 ? (uint64_t)this + 0x9fa0 : (uint64_t)this + 0xa030);
-            if (v26 != 0) {
+            if (__builtin_expect(!!(v26 != 0), 0)) {
                 v27 = a2->f0x10_32;
                 this->f0xa070_32 = v2;
                 this->f0xa074_32 = v3;

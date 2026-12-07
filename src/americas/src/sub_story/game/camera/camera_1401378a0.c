@@ -12,7 +12,7 @@ uint64_t class_14659e700__vf4(struct class_14659e700 *self)
 
     v1 = (struct s_1401378a0_32 *)self->f0x8_64;
     v2 = v1->f0x1d_8;
-    if (v2 == 10) {
+    if (__builtin_expect(!!(v2 == 10), 1)) {
         return 16;
     }
     if (v2 > 12) {
@@ -24,8 +24,8 @@ uint64_t class_14659e700__vf4(struct class_14659e700 *self)
         return 16;
     case 1:
         v4 = (void *)self->f0x10_64;
-        v5 = v1->f0x24_64;
         v6 = *(ptr_u *)v4;
+        v5 = v1->f0x24_64;
         v7 = VTCALL(v6, 5)(v4, v6, v3, g_146762578);
         v8 = v7 > 4 ? v7 : 4;
         v9 = v8 + *(uint32_u *)(self->f0x8_64 + 44) * v5 + 3;

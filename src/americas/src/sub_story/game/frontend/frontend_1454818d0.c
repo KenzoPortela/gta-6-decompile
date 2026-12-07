@@ -19,7 +19,7 @@ void sub_1454818d0(struct s_1454818d0_0 *a1)
     v3 = v1->f0x434_16;
     v4 = v2 - v3;
     v5 = 256 - v3;
-    if ((uint16_t)((uint32_t)v4 >> 2) >= v5) {
+    if (__builtin_expect(!!((uint16_t)((uint32_t)v4 >> 2) >= v5), 0)) {
         v6 = f32_to_i32_trunc(f32_round_ceil((float)(int32_t)(uint32_t)v4 / (float)(int32_t)(int16_t)v5)) + 1;
         v7 = v4 / (uint16_t)v6;
         v8 = v6;

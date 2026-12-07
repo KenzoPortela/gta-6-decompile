@@ -39,11 +39,11 @@ __regs_t sub_1448b6bc0(struct s_1448b6bc0_0 *a1, uint128_t a2)
     rax = (void *)a1->f0x8_64;
     v2 = (uint32_t)(v1 - 1);
     v3 = *(uint32_u *)rax;
-    if (!(1.0f >= as_f32((uint32_t)a2))) {
+    if (__builtin_expect(!!(!(1.0f >= as_f32((uint32_t)a2))), 1)) {
         v4 = 0;
         do {
             v5 = *(float_u *)(((char *)(rax)) + (v4 << 3) + 8);
-            if (!(as_f32((uint32_t)v3) > v5)) {
+            if (__builtin_expect(!!(!(as_f32((uint32_t)v3) > v5)), 0)) {
                 if (!(as_f32((uint32_t)a2) >= as_f32((uint32_t)v3)) || !(v5 >= as_f32((uint32_t)a2))) goto continue_1448b6c15;
                 v6 = *(float_u *)(((char *)(rax)) + (v4 << 3) + 4);
                 v7 = *(float_u *)(((char *)(rax)) + ((v4 + 1) << 3) + 4);
@@ -77,7 +77,7 @@ __regs_t sub_1448b6bc0(struct s_1448b6bc0_0 *a1, uint128_t a2)
         v4 = 0;
         for (;;) {
             v5 = *(float_u *)(((char *)(rax)) + (v4 << 3) + 8);
-            if (!(as_f32((uint32_t)v3) > v5)) {
+            if (__builtin_expect(!!(!(as_f32((uint32_t)v3) > v5)), 1)) {
                 if (!(as_f32((uint32_t)a2) >= as_f32((uint32_t)v3)) || !(v5 >= as_f32((uint32_t)a2))) goto continue_1448b6cdc;
                 v6 = *(float_u *)(((char *)(rax)) + (v4 << 3) + 4);
                 v7 = *(float_u *)(((char *)(rax)) + ((v4 + 1) << 3) + 4);
@@ -101,7 +101,7 @@ __regs_t sub_1448b6bc0(struct s_1448b6bc0_0 *a1, uint128_t a2)
         v4 = 0;
         for (;;) {
             v5 = *(float_u *)(((char *)(rax)) + (v4 << 3) + 8);
-            if (!(as_f32((uint32_t)v3) > v5)) {
+            if (__builtin_expect(!!(!(as_f32((uint32_t)v3) > v5)), 0)) {
                 if (!(as_f32((uint32_t)a2) >= as_f32((uint32_t)v3)) || !(v5 >= as_f32((uint32_t)a2))) goto continue_1448b6ca0;
                 v6 = *(float_u *)(((char *)(rax)) + (v4 << 3) + 4);
                 v7 = *(float_u *)(((char *)(rax)) + ((v4 + 1) << 3) + 4);
@@ -155,7 +155,7 @@ float sub_1448b6d20(struct s_1448b6d20_0 *a1, uint128_t a2)
     uint128_t v8, v11, v13, v18, v22;
 
     v1 = a1->f0x4_32;
-    if (v1 < 2) {
+    if (__builtin_expect(!!(v1 < 2), 0)) {
         return -1.0f;
     }
     v2 = a1->f0x14_f32;
@@ -248,7 +248,7 @@ float sub_1448b6d20(struct s_1448b6d20_0 *a1, uint128_t a2)
         do {
             v25 = *(float_u *)(((char *)(v5)) - 4);
             v7 = *(float_u *)(((char *)(v5)) + 4);
-            if (!(v25 > v7)) {
+            if (__builtin_expect(!!(!(v25 > v7)), 1)) {
                 if (!(as_f32((uint32_t)a2) >= v25) || !(v7 >= as_f32((uint32_t)a2))) goto continue_1448b6d71;
                 v8 = (uint128_t)as_u32(v25);
                 v9 = *(float_u *)(((char *)(v5)) - 8);

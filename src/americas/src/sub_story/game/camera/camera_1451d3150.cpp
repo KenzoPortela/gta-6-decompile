@@ -9,10 +9,10 @@
 uint64_t sub_1451d3150(struct s_1451d3230_0 *a1, uint32_t a2)
 {
     struct class_146401700 *v1;
-    uint64_t v2;
+    int64_t v2;
 
     v1 = (struct class_146401700 *)sub_1451d3230(a1, a2);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         return 0;
     }
     v2 = (uint64_t)v1->vt->vf10;
@@ -102,13 +102,13 @@ int8_t class_146401700__vf10(struct class_146401700 *self)
     uint128_t v4;
 
     v1 = (uint64_t)self->vt->vf11;
-    if (v1 != (uint64_t)class_146401700__vf11) {
+    if (__builtin_expect(!!(v1 != (uint64_t)class_146401700__vf11), 0)) {
         v1 = ((fn_t)v1)(self, class_146401700__vf11);
         v2 = v1;
     } else {
         v2 = self->f0x60_8;
     }
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         v3 = 1;
     } else {
         v4 = ((struct class_146401700 *)(self))->sub_1451d3310();
@@ -123,7 +123,7 @@ float class_146401700::sub_1451d3310()
     bool v2;
 
     v1 = this->f0x3c_f32;
-    if (v1 == 1.0f) {
+    if (__builtin_expect(!!(v1 == 1.0f), 1)) {
         return f32_max_x86(0.0f, v1);
     }
     v2 = f32_unordered(v1, 0.0f);

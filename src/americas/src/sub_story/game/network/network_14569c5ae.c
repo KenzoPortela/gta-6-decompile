@@ -11,9 +11,9 @@ struct s_14569c5ae_1 *sub_14569c5ae(struct s_14569c5ae_0 *a1, struct s_14569c5ae
         v56, v58, v59, v60, v61, v63, v64, v66;
     bool v8, v10, v14, v17, v20, v23, v26, v33, v35, v37, v42, v44, v49, v51, v53, v55, v57, v62, v65;
 
-    v1 = a2->f0x0_64;
     v2 = a2->f0x8_64;
     v3 = a2->f0x10_64;
+    v1 = a2->f0x0_64;
     v4 = a2->f0x18_64;
     v5 = v1 * v2;
     v6 = mulhi_u64(v1, v3);
@@ -58,8 +58,8 @@ struct s_14569c5ae_1 *sub_14569c5ae(struct s_14569c5ae_0 *a1, struct s_14569c5ae
     __unknown("unlifted adcx",   0,   v57,   &v63);
     __unknown("unlifted adox",   v59,   v56,   v62,   &v64,   &v65);
     __unknown("unlifted adox",   v60,   v63,   v65,   &v66);
-    a1->f0x0_64 = v30;
     a1->f0x8_64 = v36;
+    a1->f0x0_64 = v30;
     a1->f0x10_64 = v43;
     a1->f0x18_64 = v50;
     a1->f0x20_64 = v54;

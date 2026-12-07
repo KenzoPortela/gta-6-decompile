@@ -25,8 +25,8 @@ int32_t sub_1419be370(struct s_1419be370_0 *a1)
     } else {
         v2 = a1->f0xc_32;
         v3 = v2 & 3;
-        if (v3 != 2) {
-            if (v3 != 1) {
+        if (__builtin_expect(!!(v3 != 2), 0)) {
+            if (__builtin_expect(!!(v3 != 1), 0)) {
                 v4 = 28;
                 v5 = (void *)a1 + 28;
             } else {
@@ -50,9 +50,9 @@ int32_t sub_1419be370(struct s_1419be370_0 *a1)
         v16 = v11 & 2;
         v17 = v16 != 0 ? v15 : v15 + 4;
         v18 = (uint64_t)v5 + ((uint64_t)(v7 != 0) << 2) + ((uint64_t)(v9 != 0) << 2) + ((uint64_t)(v12 == 0) << 2) + ((uint64_t)(v14 == 0) << 2) + ((uint64_t)(v16 == 0) << 2) + ((uint64_t)((uint32_t)(uint8_t)~v11 & 1) << 2);
-        v19 = *(uint32_u *)v18;
         v20 = (v11 & 1) != 0 ? v17 : v17 + 4;
-        if (v19 != 0) {
+        v19 = *(uint32_u *)v18;
+        if (__builtin_expect(!!(v19 != 0), 0)) {
             v21 = *(uint32_u *)(v18 + 4);
             v22 = 0;
             v23 = v19;
@@ -71,7 +71,7 @@ int32_t sub_1419be370(struct s_1419be370_0 *a1)
             v24 = v20 + 4;
         }
         v28 = v25->f0x0_32;
-        if (v28 != 0) {
+        if (__builtin_expect(!!(v28 != 0), 0)) {
             v29 = v25->f0x4_32;
             v30 = 0;
             v31 = (uint32_t)v24 + 8;
@@ -82,8 +82,8 @@ int32_t sub_1419be370(struct s_1419be370_0 *a1)
                 v35 = lshr32(shl32(3, v34) & v29, v34);
                 if (v35 != 2) {
                     if (v35 != 1) {
-                        v31 = v31 + 4;
                         v32 = v32 + 4;
+                        v31 = v31 + 4;
                     } else {
                         v31 = v31 + 16;
                         v32 = v32 + 16;
@@ -100,7 +100,7 @@ int32_t sub_1419be370(struct s_1419be370_0 *a1)
             v31 = (uint32_t)v24 + 4;
         }
         v36 = *(uint32_u *)v32;
-        if (v36 != 0) {
+        if (__builtin_expect(!!(v36 != 0), 0)) {
             v37 = *(uint32_u *)(v32 + 4);
             v38 = 0;
             v39 = v31 + 8;
@@ -111,8 +111,8 @@ int32_t sub_1419be370(struct s_1419be370_0 *a1)
                 v43 = lshr32(shl32(3, v42) & v37, v42);
                 if (v43 != 2) {
                     if (v43 != 1) {
-                        v39 = v39 + 4;
                         v40 = v40 + 4;
+                        v39 = v39 + 4;
                     } else {
                         v39 = v39 + 20;
                         v40 = v40 + 20;
@@ -131,7 +131,7 @@ int32_t sub_1419be370(struct s_1419be370_0 *a1)
             v39 = v31 + 4;
         }
         v45 = *(uint32_u *)v40;
-        if (v45 != 0) {
+        if (__builtin_expect(!!(v45 != 0), 0)) {
             v46 = *(uint32_u *)(v40 + 4);
             v47 = 0;
             v48 = v39 + 8;
@@ -140,9 +140,9 @@ int32_t sub_1419be370(struct s_1419be370_0 *a1)
             do {
                 v51 = (uint8_t)v47 & 0x1f;
                 v52 = lshr32(shl32(3, v51) & v46, v51);
-                if (v52 == 1) {
-                    v48 = v48 + 20;
+                if (__builtin_expect(!!(v52 == 1), 0)) {
                     v49 = v49 + 20;
+                    v48 = v48 + 20;
                 } else if (v52 != 2) {
                     v48 = v48 + 4;
                     v49 = v49 + 4;
@@ -158,7 +158,7 @@ int32_t sub_1419be370(struct s_1419be370_0 *a1)
             v48 = v39 + 4;
         }
         v53 = *(uint32_u *)v49;
-        if (v53 != 0) {
+        if (__builtin_expect(!!(v53 != 0), 1)) {
             v54 = zext256_32(*(uint32_u *)(v49 + 4));
             v55 = v53 - 1;
             v56 = v48 + 8;

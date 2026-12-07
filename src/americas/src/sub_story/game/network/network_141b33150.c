@@ -11,7 +11,7 @@ void sub_141b33150(struct s_141b33150_0 *a1, uint32_t a2)
     void *v4, *v7;
 
     if (a2 == 0) {
-        if (a1 != NULL) {
+        if (__builtin_expect(!!(a1 != NULL), 0)) {
             sub_144d9c130(a1); return;
         }
         return;
@@ -56,13 +56,13 @@ void sub_141b33150(struct s_141b33150_0 *a1, uint32_t a2)
                 sub_144d9c130(v11);
             }
         }
-        if (v2->f0x2a_16 != 0) {
+        if (__builtin_expect(!!(v2->f0x2a_16 != 0), 0)) {
             v12 = v2->f0x20_64;
             if (v12 != 0) {
                 sub_144d9c130(v12);
             }
         }
-        if (v2->f0x1a_16 != 0) {
+        if (__builtin_expect(!!(v2->f0x1a_16 != 0), 0)) {
             v13 = v2->f0x10_64;
             if (v13 != 0) {
                 sub_144d9c130(v13);

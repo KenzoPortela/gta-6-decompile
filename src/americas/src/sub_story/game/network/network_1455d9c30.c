@@ -5,7 +5,7 @@
 void sub_1455d9c30(void *a1, uint64_t a2)
 {
     uint64_t v1, v2, v3, v7;
-    uint32_t v4, v5;
+    int32_t v4, v5;
     bool v6;
 
     for (;;) {

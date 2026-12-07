@@ -8,7 +8,7 @@
 
 void class_14634f2c0::vf18(struct s_1400016d0_33 *a2)
 {
-    if (this->f0x29_8 == 1) {
+    if (__builtin_expect(!!(this->f0x29_8 == 1), 0)) {
         sub_145805860(a2); return;
     }
     return;

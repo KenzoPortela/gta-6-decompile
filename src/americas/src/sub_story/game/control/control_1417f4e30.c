@@ -28,7 +28,7 @@ int8_t sub_1417f4e90(struct s_1417f4e90_0 *a1, uint64_t a2)
     uint8_t v1;
     void *v2;
 
-    if (a1->f0x1a8_32 == -1) {
+    if (__builtin_expect(!!(a1->f0x1a8_32 == -1), 1)) {
         v1 = (a1->f0x254_8 & 0x7f) | ((uint8_t)a2 << 7);
         a1->f0x254_8 = v1;
         return v1;
@@ -51,7 +51,7 @@ void sub_1417f4ee0(struct s_1417f4ee0_0 *a1)
 
     v1 = a1->f0x8_32;
     if (v1 != -1) {
-        if (v1 > 0xffffec76) {
+        if (__builtin_expect(!!(v1 > 0xffffec76), 1)) {
             v2 = 0xffffffff;
         } else {
             v2 = v1;

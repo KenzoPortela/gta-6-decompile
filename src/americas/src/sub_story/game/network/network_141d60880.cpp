@@ -8,7 +8,7 @@
 
 void class_1465c04f0::vf6(struct s_140073030_34 *a2)
 {
-    if (this->f0x320_64 == (uint64_t)a2) {
+    if (__builtin_expect(!!(this->f0x320_64 == (uint64_t)a2), 1)) {
         return;
     }
     this->f0x320_64 = (uint64_t)a2;

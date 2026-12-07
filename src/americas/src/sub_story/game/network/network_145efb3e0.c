@@ -14,7 +14,7 @@ __regs_t sub_145efb3e0(void *a1, uint32_t a2)
 
     v1 = a2 - 1;
     v2 = v_fmul32x4(u128(0x3fb504f33fb504f3, 0x3fb504f33fb504f3), *(uint128_u *)a1);
-    if (v1 < 5) {
+    if (__builtin_expect(!!(v1 < 5), 0)) {
         switch ((uint64_t)v1) {
         case 0:
             v3 = v_fmul32x4(v_shuffle32x4(v2, v2, 2, 0, 4, 4), v_shuffle32x4(v2, v2, 1, 1, 6, 6)) ^ u128(0x80000000, 0x80000000);

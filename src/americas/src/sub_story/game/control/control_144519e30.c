@@ -18,7 +18,7 @@ void *sub_144519e30(void *a1, uint32_t a2, uint32_t a3, uint64_t a4)
         return a1;
     }
     v2 = *(ptr_u *)(*(uint64_u *)&g_14a951d08 + ((uint64_t)a2 << 3));
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 0)) {
         v1 = 0;
         *(uint128_t *)a1 = v1;
         return a1;

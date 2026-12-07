@@ -21,7 +21,7 @@ void sub_1456a175e(struct s_1456a175e_0 *a1, struct s_1456a175e_1 *a2, struct s_
     v11 = a3->f0x20_64;
     v12 = a3->f0x28_64;
     v13 = v1 & 1;
-    if (v13 != 0) {
+    if (__builtin_expect(!!(v13 != 0), 1)) {
         v14 = add_carry_u64(v1, v7);
         v15 = adc_carry_u64(v2, v8, v14);
         v16 = adc_carry_u64(v3, v9, v15);

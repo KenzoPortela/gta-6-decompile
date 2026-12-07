@@ -9,10 +9,10 @@ int8_t sub_1401d6340(struct s_1401d6340_0 *a1, uint32_t a2)
     uint64_t v4, v6;
     void *v10;
 
-    if (a1->f0x4_32 == 0) {
+    if (__builtin_expect(!!(a1->f0x4_32 == 0), 0)) {
         v1 = a1->f0x10_8;
     } else {
-        if (a2 != 0) {
+        if (__builtin_expect(!!(a2 != 0), 1)) {
             v2 = a1->f0x0_32;
             if (v2 == 0) {
                 v3 = 0;

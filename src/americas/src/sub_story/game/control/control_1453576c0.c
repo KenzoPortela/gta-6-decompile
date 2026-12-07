@@ -10,11 +10,11 @@ int8_t sub_1453576c0(struct s_1453576c0_0 *a1, void *a2)
     void *v5;
 
     v1 = a1->f0x8_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         return 0;
     }
     v2 = v1 < 64 ? v1 : 64;
-    if (a1->f0x18_64 == (uint64_t)a2) {
+    if (__builtin_expect(!!(a1->f0x18_64 == (uint64_t)a2), 0)) {
         return 1;
     }
     v3 = v2 - 1;

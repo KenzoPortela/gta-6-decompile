@@ -47,7 +47,7 @@ int32_t sub_1416a2660(struct s_1416a2660_0 *a1, void *a2)
         v2 = v2 + 56;
         if (v2 == a2) break;
         v3 = v3 + 1;
-        if (v1 == v3) {
+        if (__builtin_expect(!!(v1 == v3), 0)) {
             return 0xffffffff;
         }
     }

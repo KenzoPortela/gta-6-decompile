@@ -8,7 +8,7 @@ uint32_t sub_14037bcd0(void)
     uint32_t v3;
 
     v1 = *(uint64_u *)&g_1498448d0;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         v2 = *(uint32_u *)&g_1498448c8;
     } else {
         v2 = ((fn_t)v1)();

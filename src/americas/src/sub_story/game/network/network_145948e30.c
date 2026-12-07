@@ -42,9 +42,9 @@ void sub_145948ed0(struct s_145948ed0_0 *a1, struct s_145948ed0_1 *a2)
         ((fn_t)v1)(((uint64_t)a1 + 31) & 0xfffffffffffffff0);
     }
     v2 = a2->f0x0_64;
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 0)) {
         v3 = a2->f0x8_64;
-        if (v3 == 0) {
+        if (__builtin_expect(!!(v3 == 0), 0)) {
             *(uint128_u *)&a1->f0x60_64 = 0;
         } else {
             *(uint64_u *)(((uint64_t)a1 + 31) & 0xfffffffffffffff0) = v3;
@@ -55,8 +55,8 @@ void sub_145948ed0(struct s_145948ed0_0 *a1, struct s_145948ed0_1 *a2)
     } else {
         ((fn_t)a2->f0x10_64)(((uint64_t)a1 + 31) & 0xfffffffffffffff0, v2);
         a1->f0x60_64 = a2->f0x8_64;
-        a1->f0x68_64 = a2->f0x10_64;
         a1->f0x70_64 = a2->f0x18_64;
+        a1->f0x68_64 = a2->f0x10_64;
     }
     return;
 }

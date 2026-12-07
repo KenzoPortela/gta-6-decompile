@@ -13,7 +13,7 @@
 uint64_t class_146399310::vf52(struct s_1400bf940_16 *a2)
 {
     uint64_t v1, v10;
-    uint32_t v2, v4, v5, v7;
+    int32_t v2, v4, v5, v7;
     struct s_141a356a0_32 *v3;
     void *v6, *v11;
     uint128_t v8;
@@ -46,7 +46,7 @@ uint64_t class_146399310::vf52(struct s_1400bf940_16 *a2)
     local_e8 = *(uint128_t *)(((char *)(v6)) + v4 * v3->f0x8_32 + 112);
     sub_144dc3790(&local_e8, local_d8);
     v9 = (uint32_t)sub_145478bf0(this, local_d8, v7, v8, ((uint64_t)(local_c8)));
-    if (v9 > 0) {
+    if (__builtin_expect(!!(v9 > 0), 0)) {
         v10 = 0;
         for (;;) {
             v11 = *(ptr_u *)(local_118 + (v10 << 3) + 80);
@@ -61,7 +61,7 @@ uint64_t class_146399310::vf52(struct s_1400bf940_16 *a2)
 
 int32_t sub_141a357c0(struct s_141a357c0_0 *a1, void *a2)
 {
-    int32_t v1;
+    uint32_t v1;
     uint64_t v2, v3;
     uint32_t v4;
 

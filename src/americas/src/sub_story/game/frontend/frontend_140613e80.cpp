@@ -21,13 +21,13 @@ void class_146384d40::sub_140613e80()
         return;
     }
     v1 = (struct s_140613e80_32 *)sub_140613f30(((struct s_140613f30_0 *)(this->f0x18_64)));
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return;
     }
     if ((uint8_t)this->sub_140613f50(v1->f0x10_32) == 0) {
         return;
     }
-    if (this->f0x10_32 != 0) {
+    if (__builtin_expect(!!(this->f0x10_32 != 0), 0)) {
         this->f0x10_32 = 0;
     }
     v2 = (struct s_140613f30_0 *)this->f0x18_64;
@@ -64,7 +64,7 @@ int32_t class_146384d40::sub_140613f50(uint128_t a2)
     void *v1;
 
     v1 = *(ptr_u *)&g_14ab56e38;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 1)) {
         rax = self->sub_140613f80(v1, a2);
         self = (struct class_146384d40 *)__clobbered_rcx;
     }
@@ -89,7 +89,7 @@ int8_t class_146384d40::sub_140613f80(void *a2, float a3)
         v2 = (void *)v1->f0x18_64;
         if (v2 != NULL) {
             rax = VCALL(v2, 8)(v2, local_68);
-            if ((uint8_t)rax != 0) {
+            if (__builtin_expect(!!((uint8_t)rax != 0), 0)) {
                 return 1;
             }
         }

@@ -50,7 +50,7 @@ struct class_1465addd0 *class_1465addd0::ctor(struct s_141c80690_1 *a2)
     this->f0x2b0_64 = 127;
     this->f0x2b8_64 = 127;
     v4 = (struct s_141c80a00_1 *)sub_1411c5ea0(*(uint32_u *)(this->f0x248_64 + 24), ((struct class_14659e650 *)(*(uint64_u *)&g_146dc8e38)));
-    if (v4 != NULL) {
+    if (__builtin_expect(!!(v4 != NULL), 0)) {
         sub_141c80a00(((struct s_1400016d0_33 *)(this)), v4, 1.0f, 1, 0);
     }
     v5 = (struct s_140abe100_1 *)sub_1411c5ea0(*(uint32_u *)(this->f0x248_64 + 28), ((struct class_14659e650 *)(*(uint64_u *)&g_146ddb200)));

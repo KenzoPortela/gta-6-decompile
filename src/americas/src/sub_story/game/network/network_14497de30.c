@@ -44,8 +44,8 @@ int32_t sub_14497de30(struct s_14497de30_0 *a1, void *a2, struct s_14497de30_2 *
         } while (v2 != v11);
         v19 = (uint32_t)(v4 - 1);
         if ((int32_t)v4 > 1) {
-            a4 = (uint32_t)a4 + 1;
             a2 = a2 + 8;
+            a4 = (uint32_t)a4 + 1;
             v4 = v19;
         } else {
             break;

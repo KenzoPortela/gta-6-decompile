@@ -9,7 +9,7 @@ uint64_t sub_1456a2a60(uint64_t a1, uint64_t a2, struct s_1456a2a60_2 *a3, struc
 {
     uint64_t v1, v2, v3;
 
-    if (((uint32_t)a2 & 0xc000) != 0x8000) {
+    if (__builtin_expect(!!(((uint32_t)a2 & 0xc000) != 0x8000), 1)) {
         return ((fn_t)a4->f0x0_64)(a1, a2, a4->f0x8_64, a4->f0x18_64);
     }
     v1 = *(uint64_u *)&g_1475e6ff0;

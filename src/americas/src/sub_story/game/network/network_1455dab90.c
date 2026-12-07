@@ -10,12 +10,12 @@ void sub_1455dab90(struct s_1455dab90_0 *a1, struct s_1455dab90_1 *a2)
         v81, v87, v88, v93;
     void *v2, *v4, *v8, *v17, *v19, *v21, *v25, *v29, *v34, *v35, *v37, *v39, *v40, *v42, *v45, *v46,
         *v47, *v50, *v51, *v58, *v63, *v65, *v66, *v68, *v71, *v72, *v73, *v78, *v84;
-    uint32_t v5, v6, v36, v56, v86;
+    int32_t v5, v6, v36, v56, v86;
     uint64_t v7, v11, v14, v16, v18, v24, v27, v31, v33, v53, v57, v62, v69, v80, v83, v89, v90, v91;
-    uint8_t v9, v41, v49, v61, v67, v76, v82;
+    int8_t v9, v41, v49, v61, v67, v76, v82;
     struct s_1455dab90_0 *v15, *v30, *v32;
     int8_t v48, v54, v74;
-    int32_t v59, v60, v75, v85;
+    uint32_t v59, v60, v75, v85;
     bool v92;
     uint16_t local_19a;
     uint8_t local_198[8];
@@ -24,7 +24,7 @@ void sub_1455dab90(struct s_1455dab90_0 *a1, struct s_1455dab90_1 *a2)
     uint8_t local_178[312];
 
     v1 = a1->f0x2_16;
-    if (v1 == 0xffff) {
+    if (__builtin_expect(!!(v1 == 0xffff), 1)) {
         return;
     }
     v2 = (void *)a2->f0x8_64;
@@ -50,7 +50,7 @@ void sub_1455dab90(struct s_1455dab90_0 *a1, struct s_1455dab90_1 *a2)
                 v16 = v14 - 16;
                 v17 = v2 + (uint64_t)v13 * 40;
                 v18 = *(uint64_u *)v17;
-                if (v18 > v11) {
+                if (__builtin_expect(!!(v18 > v11), 1)) {
                     *(uint32_u *)(v14 - 8) = 0xffffffff;
                     v15 = v17 + 34;
                 } else {
@@ -70,7 +70,7 @@ void sub_1455dab90(struct s_1455dab90_0 *a1, struct s_1455dab90_1 *a2)
                                     *(ptr_u *)v24 = v21;
                                     v25 = v2 + (uint64_t)v23 * 40 + 34;
                                     v26 = *(uint16_u *)v25;
-                                    if (v26 != 0xffff) {
+                                    if (__builtin_expect(!!(v26 != 0xffff), 1)) {
                                         v23 = v26;
                                         v21 = v25;
                                     } else {
@@ -114,15 +114,15 @@ void sub_1455dab90(struct s_1455dab90_0 *a1, struct s_1455dab90_1 *a2)
                                 v39 = v2 + (uint64_t)v38 * 40;
                                 v40 = v39 + 38;
                                 v41 = *(uint8_t *)v40;
-                                if (v41 == 1) {
+                                if (__builtin_expect(!!(v41 == 1), 0)) {
                                     v42 = v39 + 36;
                                     v43 = *(uint16_u *)v42;
                                     *(ptr_u *)local_198 = v37;
                                     v44 = local_19a;
                                     v45 = v2 + (uint64_t)v43 * 40;
                                     v46 = v45 + 34;
-                                    *(uint16_u *)v42 = *(uint16_u *)v46;
                                     *(uint16_u *)v46 = v44;
+                                    *(uint16_u *)v42 = *(uint16_u *)v46;
                                     v47 = v45 + 38;
                                     v48 = *(uint8_t *)v47;
                                     v49 = v48 < 1 ? 0 : (uint32_t)(uint8_t)v48;
@@ -216,8 +216,8 @@ void sub_1455dab90(struct s_1455dab90_0 *a1, struct s_1455dab90_1 *a2)
                     *(uint32_u *)(v14 - 8) = 1;
                     v15 = v17 + 36;
                 }
-                *(ptr_u *)v14 = v15;
                 v88 = v15->f0x0_16;
+                *(ptr_u *)v14 = v15;
                 v13 = v88;
                 v14 = v14 + 16;
             }

@@ -20,7 +20,7 @@ void *sub_14214d940(void *a1, void *a2)
     if (v3 == 1) {
         VCALL(v1, 0)(v1, 1);
     }
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 0)) {
         v4 = atomic_add32((uint64_t)&v2->f0x10_32, 0xffffffff);
         if (v4 == 1) {
             VCALL(v2, 0)(v2, 1);

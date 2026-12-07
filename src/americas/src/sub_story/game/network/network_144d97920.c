@@ -42,15 +42,15 @@ void sub_144d97920(void *a1, uint32_t a2, uint32_t a3, int32_t a4, uint32_t a5, 
     v8 = v7 < 1;
     v9 = (v8 ? a2 : 0) + v7;
     v10 = v6 / (int32_t)a2 - (uint32_t)v8;
-    v11 = (v3 << 7) / a2;
     v12 = v9 - a2;
+    v11 = (v3 << 7) / a2;
     v13 = 0;
     do {
         v14 = v12 + v9;
         *(uint32_u *)(v5 + (v13 << 2)) = v11 - 128;
         v15 = v14 > 0;
-        v13 = v13 + 1;
         v11 = v15 + ((uint32_t)v11 + v10);
+        v13 = v13 + 1;
         v12 = v14 - (v15 ? a2 : 0);
     } while (local_80 != v13);
     v16 = a8;
@@ -59,16 +59,16 @@ void sub_144d97920(void *a1, uint32_t a2, uint32_t a3, int32_t a4, uint32_t a5, 
     v19 = v18 / (int32_t)v17;
     v20 = v18 % (int32_t)v17;
     v21 = v20 < 1;
-    v22 = v3 - 1;
     v23 = (v21 ? v17 : 0) + v20;
+    v22 = v3 - 1;
     local_94 = v23;
     local_90 = v19 - (uint32_t)v21;
     v24 = (v16 << 7) / v17;
     local_84 = v22;
     local_58 = (uint64_t)v5;
     local_98 = v16 - 1;
-    local_70 = v4;
     local_50 = v22 * a10;
+    local_70 = v4;
     local_78 = a4;
     v25 = 0;
     v26 = v23 - v17;
@@ -93,7 +93,7 @@ void sub_144d97920(void *a1, uint32_t a2, uint32_t a3, int32_t a4, uint32_t a5, 
         v40 = v2;
         for (;;) {
             if (*(int32_u *)(v5 + (v39 << 2)) <= -1) goto continue_144d97ada;
-            if ((int32_t)v39 < (int32_t)v2) {
+            if (__builtin_expect(!!((int32_t)v39 < (int32_t)v2), 1)) {
                 v39 = (uint32_t)v39;
                 for (;;) {
                     v41 = *(uint32_u *)(v5 + (v39 << 2));
@@ -108,7 +108,7 @@ void sub_144d97920(void *a1, uint32_t a2, uint32_t a3, int32_t a4, uint32_t a5, 
                     v2 = (uint32_t)v2;
                     v48 = (uint32_t)v35;
                     *(uint8_t *)a1 = (uint8_t)(((*(uint8_t *)(v34 + v45) * v44 + *(uint8_t *)(v34 + v46) * v47) * v36 + (uint64_t)((*(uint8_t *)(v38 + v45) * v44 + *(uint8_t *)(v38 + v46) * v47) * (uint32_t)v35) + 0x8000) >> 16);
-                    if (v40 == 1) {
+                    if (__builtin_expect(!!(v40 == 1), 0)) {
                         v35 = v48;
                         goto break_b14;
                     }

@@ -34,7 +34,7 @@ struct s_14503b290_16 *sub_14503b290(struct s_14503b290_0 *a1)
     if (v1 != NULL) {
         v2 = v1->f0x58_64;
         a1->f0x8_64 = v2;
-        if (v2 == 0) {
+        if (__builtin_expect(!!(v2 == 0), 0)) {
             a1->f0x0_64 = 0;
         }
         sub_14503b2d0(v1);
@@ -49,7 +49,7 @@ void sub_14503b2d0(struct s_14503b2d0_0 *a1)
 
     v1 = (struct s_14503b2d0_32 *)a1->f0x50_64;
     v2 = (struct s_14503b2d0_33 *)a1->f0x58_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v1->f0x58_64 = (uint64_t)v2;
     }
     if (v2 != NULL) {

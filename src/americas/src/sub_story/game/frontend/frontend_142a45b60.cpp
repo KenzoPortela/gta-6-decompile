@@ -93,7 +93,7 @@ uint64_t sub_142a45cb0(void *a1, uint64_t a2)
 
     local_c = 0xcbf1c808;
     v1 = (void *)VCALL(a1, 1)(a1, &local_c);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 1)) {
         v1 = (void *)VCALL(v1, 1)(v1, a2);
     }
     return (uint64_t)v1;

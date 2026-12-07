@@ -16,7 +16,7 @@ void sub_1440f1df0(struct s_1440f1df0_0 *a1, void *a2)
     uint32_t v1, v3;
     struct s_1440f1df0_32 *v2;
     void *v4, *v10, *v14, *v15;
-    uint16_t v5;
+    int16_t v5;
     bool v6;
     uint64_t v7, v8, v9, v11, v12, v13;
     v256_t v16, v17, v18, v19, v21, v22, v23, v25;

@@ -7,7 +7,7 @@
 
 void sub_1456a0d9f(struct s_1456a0d9f_0 *a1, struct s_1456a0d9f_1 *a2, struct s_1456a0d9f_2 *a3)
 {
-    uint64_t v1, v2, v3, v4, v5, v8, v9, v10, v11, v14, v15, v16, v17, v19, v20, v21, v22, v23;
+    int64_t v1, v2, v3, v4, v5, v8, v9, v10, v11, v14, v15, v16, v17, v19, v20, v21, v22, v23;
     bool v6, v7, v12, v13, v18;
 
     v1 = -(a2->f0x0_64 & 1);
@@ -26,8 +26,8 @@ void sub_1456a0d9f(struct s_1456a0d9f_0 *a1, struct s_1456a0d9f_1 *a2, struct s_
     v12 = adc_carry_u64(v8, v10, v7);
     v13 = adc_carry_u64(v9, v11, v12);
     a1->f0x10_64 = v8 + v10 + v7;
-    a1->f0x18_64 = v9 + v11 + v12;
     v14 = a2->f0x20_64;
+    a1->f0x18_64 = v9 + v11 + v12;
     v15 = a2->f0x28_64;
     v16 = pext(a3->f0x20_64, v1);
     v17 = pext(a3->f0x28_64, v1);

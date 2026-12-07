@@ -10,7 +10,7 @@ int32_t class_1463bbf80::vf95()
 
     v1 = this->f0x128_32;
     if (v1 != 0) {
-        if (this->f0x154_8 == 0) {
+        if (__builtin_expect(!!(this->f0x154_8 == 0), 1)) {
             this->f0x14c_32 = *(uint32_u *)&g_14abbef40;
             this->f0x150_32 = v1;
             this->f0x154_8 = 1;

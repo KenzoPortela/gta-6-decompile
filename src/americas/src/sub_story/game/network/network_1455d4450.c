@@ -16,7 +16,7 @@ int32_t sub_1455d4450(struct s_1455d4450_0 *a1, void *a2)
 
     v1 = a1->f0x8_32;
     v2 = v1 < 8 ? v1 : 8;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         v3 = 0;
     } else {
         v4 = *(uint32_u *)(a1->f0x30_64 + 52);
@@ -27,7 +27,7 @@ int32_t sub_1455d4450(struct s_1455d4450_0 *a1, void *a2)
             v3 = v3 + v4;
             v5 = v5 + 1;
         } while (v2 != v5);
-        if (v1 <= 8) {
+        if (__builtin_expect(!!(v1 <= 8), 1)) {
             return v3;
         }
         v6 = 8;

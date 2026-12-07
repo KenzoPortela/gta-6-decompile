@@ -9,7 +9,7 @@ void sub_1436dde60(uint32_t a1, void *a2)
     void *v4;
 
     v1 = *(uint64_u *)&g_14ab56e38;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return;
     }
     if (a1 == 0) {

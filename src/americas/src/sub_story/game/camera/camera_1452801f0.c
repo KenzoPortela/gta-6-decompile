@@ -67,13 +67,13 @@ uint128_t sub_145280360(void *a1, void *a2, void *a3)
     uint128_t v1, v2, v3, v4, v5, v7, v8, v10, v11;
     float v6, v9;
 
-    v1 = *(uint128_t *)a2;
     v2 = *(uint128_t *)a1;
+    v1 = *(uint128_t *)a2;
     v3 = v_fsub32x4(*(uint128_t *)a3, v1);
     v4 = v_fsub32x4(v2, v1);
     v5 = v_fmul32x4(v3, v3);
     v6 = as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v5, v5, 0, 2, 4, 6), v_shuffle32x4(v5, v5, 1, 3, 5, 7)));
-    if (1e-6f >= f32_max_x86(as_f32(as_u32(v6) ^ 0x80000000), v6)) {
+    if (__builtin_expect(!!(1e-6f >= f32_max_x86(as_f32(as_u32(v6) ^ 0x80000000), v6)), 0)) {
         v7 = v_fmul32x4(v4, v4);
     } else {
         v8 = v_fmul32x4(v4, v3);

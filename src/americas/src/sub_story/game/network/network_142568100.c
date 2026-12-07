@@ -35,7 +35,7 @@ int8_t sub_142568170(uint64_t a1)
     v1 = *(ptr_u *)&g_14abbe2e8;
     v2 = (a1 - v1->f0x0_64) / v1->f0x8_32;
     v3 = *(uint32_u *)&g_147647df4;
-    if (v3 == 0) {
+    if (__builtin_expect(!!(v3 == 0), 0)) {
         return 0;
     }
     v4 = (void *)v1->f0x28_64;

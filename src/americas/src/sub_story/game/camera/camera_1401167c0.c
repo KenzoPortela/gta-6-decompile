@@ -26,7 +26,7 @@ void sub_1401167c0(struct s_1401167c0_0 *a1, uint32_t a2)
         v8 = *(uint128_t *)v7;
         v9 = movemask8x16(v_select8x16(v8, v_neg8x16(v8), v8) & v_ne8x16(v8, 0));
         v10 = v9 == 0 ? 16 : ctz32(v9);
-        if (v1 != v2) {
+        if (__builtin_expect(!!(v1 != v2), 0)) {
             if (v10 == 0) break;
             v11 = a1->f0x0_32;
             local_48 = v11;
@@ -82,8 +82,8 @@ void sub_1401167c0(struct s_1401167c0_0 *a1, uint32_t a2)
             v30 = (uint32_t)v14;
             *(uint8_t *)(v7 + v30) = *(uint8_t *)(v7 + v29);
             v31 = v30 * 3;
-            v32 = v7 + (uint64_t)v29 * 24;
             v33 = v7 + v30 * 24;
+            v32 = v7 + (uint64_t)v29 * 24;
             *(uint64_u *)(v33 + 16) = *(uint64_u *)(v32 + 16);
             *(uint32_u *)(v33 + 24) = *(uint32_u *)(v32 + 24);
             v34 = v33 + 32;
@@ -107,11 +107,11 @@ void sub_1401167c0(struct s_1401167c0_0 *a1, uint32_t a2)
         }
         v1 = (v1 + 1) & (a1->f0x0_32 - 1);
     }
-    v38 = v3;
     v39 = (uint64_t)v2 * 400 + (uint64_t)v5;
+    v38 = v3;
     *(uint8_t *)(v38 + v39) = 128;
     v40 = *(ptr_u *)(v39 + v38 * 24 + 32);
-    if (v40 != NULL) {
+    if (__builtin_expect(!!(v40 != NULL), 0)) {
         VCALL(v40, 0)(v40, 1, v5);
     }
     a1->f0x4_32 = a1->f0x4_32 - 1;

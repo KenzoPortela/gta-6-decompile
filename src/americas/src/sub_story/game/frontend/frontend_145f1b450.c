@@ -28,7 +28,7 @@ void *sub_145f1b450(void *a1, uint64_t a2)
             v2 = v2 << 1;
         } while (a1 != NULL);
         for (;;) {
-            if (v3 == 0) {
+            if (__builtin_expect(!!(v3 == 0), 1)) {
                 a1 = (void *)v4;
                 return a1;
             }

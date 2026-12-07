@@ -15,7 +15,7 @@ void sub_145f1c5c0(struct s_145f1c5c0_0 *a1, void *a2, uint64_t a3)
     if (a1->f0x10_64 == a3) {
         return;
     }
-    if (a3 == 0) {
+    if (__builtin_expect(!!(a3 == 0), 0)) {
         v1 = a1->f0x0_64;
         if (v1 == 0) {
             v2 = 0;
@@ -27,15 +27,15 @@ void sub_145f1c5c0(struct s_145f1c5c0_0 *a1, void *a2, uint64_t a3)
         v4 = 0;
         v2 = 0;
     } else {
-        v5 = a1->f0x0_64;
         v2 = (a3 + 3) & 0xfffffffffffffffc;
+        v5 = a1->f0x0_64;
         v6 = v2 << 4;
-        if (v5 != 0) {
+        if (__builtin_expect(!!(v5 != 0), 0)) {
             v7 = *(ptr_u *)&g_14abcc310;
             v4 = v7->vt->vf11__purecall(v7, v5, v6);
         } else {
-            v8 = *(ptr_u *)&g_14abcc310;
             local_14 = 340;
+            v8 = *(ptr_u *)&g_14abcc310;
             v4 = v8->vt->vf14__purecall(v8, a2, v6, &local_14);
         }
     }

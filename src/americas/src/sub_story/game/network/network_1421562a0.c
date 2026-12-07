@@ -10,7 +10,7 @@ __regs_t sub_1421562a0(struct s_1421562a0_0 *a1, struct s_1421562a0_1 *a2)
 {
     uint64_t rax;
     uint128_t xmm0;
-    uint32_t v1;
+    int32_t v1;
 
     if (a1 == NULL) {
         return __regs(  rax,   xmm0);

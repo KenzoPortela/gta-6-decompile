@@ -207,7 +207,7 @@ void sub_14362f3d0(void *a1, struct s_14362f3d0_1 *a2, uint32_t a3)
 
 int32_t sub_14362f460(uint32_t a1)
 {
-    if (a1 > 4) {
+    if (__builtin_expect(!!(a1 > 4), 0)) {
         return 0;
     }
     return *(uint32_u *)(g_148ef9fe0 + ((uint64_t)a1 << 2));

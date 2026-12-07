@@ -7,15 +7,15 @@ uint64_t sub_14585f3f0(int32_t a1)
     if (a1 == -1398899147) {
         return (uint64_t)&g_1465f92a0;
     }
-    if (a1 < 1530873226) {
-        if (a1 == 627603640) {
+    if (__builtin_expect(!!(a1 < 1530873226), 0)) {
+        if (__builtin_expect(!!(a1 == 627603640), 1)) {
             return (uint64_t)&g_1465f9270;
         }
         if (a1 == 1182075558) {
             return (uint64_t)&g_1465f9260;
         }
     } else {
-        if (a1 == 1530873226) {
+        if (__builtin_expect(!!(a1 == 1530873226), 1)) {
             return (uint64_t)&g_1465f9280;
         }
         if (a1 == 1654511086) {

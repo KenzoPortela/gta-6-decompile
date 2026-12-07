@@ -8,7 +8,7 @@ void sub_1417f97d0(struct s_1417f97d0_0 *a1, void *a2, uint32_t a3, void *a4)
     uint16_t v2, v5;
     uint64_t v3, v10, v17;
     float v4, v13, v14;
-    uint32_t v6, v19;
+    int32_t v6, v19;
     void *v7, *v9, *v16;
     uint128_t v8, v11, v12, v15, v18;
     uint64_t local_80;
@@ -36,7 +36,7 @@ void sub_1417f97d0(struct s_1417f97d0_0 *a1, void *a2, uint32_t a3, void *a4)
     v5 = v2;
     v6 = 0;
     for (;;) {
-        if (v5 == 0) {
+        if (__builtin_expect(!!(v5 == 0), 1)) {
             v7 = (void *)a1->f0x18_64;
             if (v7 == NULL) {
                 v8 = 0;
@@ -44,8 +44,8 @@ void sub_1417f97d0(struct s_1417f97d0_0 *a1, void *a2, uint32_t a3, void *a4)
                 v8 = *(uint128_t *)v7;
             }
         } else {
-            v9 = (void *)a1->f0x0_64;
             v10 = (uint64_t)v5 - 1;
+            v9 = (void *)a1->f0x0_64;
             v8 = *(uint128_t *)(v9 + ((uint64_t)(uint32_t)v10 << 5) + 16);
             if (v5 != 1) {
                 v11 = *(uint128_t *)(v9 + 32);

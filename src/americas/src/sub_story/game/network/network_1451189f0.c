@@ -44,13 +44,13 @@ void sub_145118a30(struct s_145118a30_0 *a1, struct s_142157654_3 *a2, uint64_t 
     local_20 = rdi;
     local_28 = rbx;
     v1 = a1->f0x2_8;
-    if (a3 == 0) {
+    if (__builtin_expect(!!(a3 == 0), 0)) {
         a3 = sub_145118a20(v1);
     }
     v2 = (a3 + 15) & 0xfffffffffffffff0;
     __chkstk();
     v3 = (uint64_t)local_38 - v2;
-    if (v1 != 13) {
+    if (__builtin_expect(!!(v1 != 13), 0)) {
         if (v1 == 3) {
             memcpy(a2, (void *)a1 + 12, a1->f0x8_32); return;
         }

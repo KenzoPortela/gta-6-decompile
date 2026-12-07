@@ -12,7 +12,7 @@ int32_t class_146401c40::vf6()
     if (this->f0x138_32 != v1) {
         this->f0x13c_8 = 0;
         v2 = this->f0x12c_32;
-        if (v2 - 1 < 2) {
+        if (__builtin_expect(!!(v2 - 1 < 2), 0)) {
             if (v2 != 1) {
                 this->f0x134_8 = 1;
             } else if (this->f0x130_f32 > 0.0f) {
@@ -28,14 +28,14 @@ int32_t class_146401c40::vf6()
     }
     this->f0x26c_8 = 0;
     v3 = this->f0x25c_32;
-    if (v3 - 1 < 2) {
+    if (__builtin_expect(!!(v3 - 1 < 2), 0)) {
         if (v3 != 1) {
             this->f0x264_8 = 1;
         } else if (this->f0x260_f32 > 0.0f) {
             this->f0x264_8 = 1;
         }
     }
-    if (this->f0x264_8 != 0) {
+    if (__builtin_expect(!!(this->f0x264_8 != 0), 0)) {
         v4 = v3;
     } else {
         this->f0x258_32 = 0;

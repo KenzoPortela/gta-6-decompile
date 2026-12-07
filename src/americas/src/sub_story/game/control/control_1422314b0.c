@@ -67,7 +67,7 @@ uint64_t sub_1422314b0(struct s_1457d37e0_0 *a1)
                         v10 = *(uint64_u *)local_a8;
                     }
                 }
-                if (v10 != 0) {
+                if (__builtin_expect(!!(v10 != 0), 1)) {
                     v14 = sub_145171ec0(v10);
                     sub_142231850(v10 + 8);
                     sub_145171ef0((uint32_t)v14);
@@ -89,8 +89,8 @@ uint64_t sub_1422314b0(struct s_1457d37e0_0 *a1)
     sub_144dd57c0(local_60, 0, sub_1422314b0, 0, 0);
     *(ptr_u *)&local_60[24] = (void *)sub_1422316c0;
     v15 = *(uint128_u *)local_60;
-    v16 = *(uint64_u *)&local_60[16];
     *(uint64_u *)&local_88[24] = *(uint64_u *)&local_60[24];
+    v16 = *(uint64_u *)&local_60[16];
     v17 = *(ptr_u *)&local_a8[8];
     *(uint64_u *)&local_88[16] = v16;
     *(uint128_u *)local_88 = v15;
@@ -163,7 +163,7 @@ void sub_142231750(struct s_142231750_0 *a1, struct s_142231750_1 *a2)
             } else {
                 v4 = (void *)sub_144d9c140(4, v2 << 2);
                 a1->f0x8_64 = (uint64_t)v4;
-                if (v4 == NULL) {
+                if (__builtin_expect(!!(v4 == NULL), 0)) {
                     a1->f0x8_64 = (uint64_t)v6;
                     v4 = v6;
                 }
@@ -210,14 +210,14 @@ void sub_142231850(struct s_142231850_0 *a1)
     if (((v1 + 0x1fffff >= v2) & (v1 <= v2)) == 1) {
         v3 = *(uint64_u *)&g_14abce1e8;
         v4 = (uint64_t)local_b0 - v3;
-        if (((v4 > 0xffffff) | ((uint64_t)local_b0 < v3)) == 0) {
+        if (__builtin_expect(!!(((v4 > 0xffffff) | ((uint64_t)local_b0 < v3)) == 0), 1)) {
             *(uint8_t *)(*(uint64_u *)&g_14abce1f8 + (v4 >> 9)) = 1;
             v1 = *(uint64_u *)&g_14abce178;
             v2 = *(uint64_u *)local_b0;
         }
     }
     local_c8 = v2;
-    if (((v1 + 0x1fffff >= v2) & (v1 <= v2)) == 1) {
+    if (__builtin_expect(!!(((v1 + 0x1fffff >= v2) & (v1 <= v2)) == 1), 1)) {
         v5 = *(uint64_u *)&g_14abce1e8;
         v6 = (uint64_t)&local_c8 - v5;
         if (((v6 > 0xffffff) | ((uint64_t)&local_c8 < v5)) == 0) {

@@ -16,11 +16,11 @@ void sub_143b63480(uint64_t a1, struct s_143b63480_1 *a2)
     }
     if (a2->f0x1a_16 != 0) {
         v2 = a2->f0x10_64;
-        if (v2 != 0) {
+        if (__builtin_expect(!!(v2 != 0), 0)) {
             sub_144d9c130(v2);
         }
     }
-    if (a2->f0xa_16 != 0) {
+    if (__builtin_expect(!!(a2->f0xa_16 != 0), 0)) {
         v3 = a2->f0x0_64;
         if (v3 != 0) {
             sub_144d9c130(v3); return;

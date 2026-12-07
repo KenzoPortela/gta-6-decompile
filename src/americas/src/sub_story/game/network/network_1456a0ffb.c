@@ -32,7 +32,7 @@ uint64_t sub_1456a0ffb(void *a1, void *a2, uint32_t a3)
         v19 = or256(concat256_128(v12, v11), and256(*(v256_u *)(v1 + 48), v16));
         v13 = v13 | (*(uint128_u *)(v1 + 80) & trunc128_256(v16));
         v20 = v14 - 1;
-        if (v14 != 1) {
+        if (__builtin_expect(!!(v14 != 1), 0)) {
             v6 = trunc128_256(v17);
             v7 = extract128_256(v17, 128);
             v1 = v1 + 96;

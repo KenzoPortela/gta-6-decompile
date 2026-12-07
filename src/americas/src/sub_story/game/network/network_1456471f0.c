@@ -7,14 +7,14 @@
 uint64_t sub_1456471f0(int32_t a1)
 {
     bool v1, v2, v3, v4, v7;
-    uint32_t v5, v6;
+    int32_t v5, v6;
 
     v1 = a1 == -2145844948;
-    if (a1 > -2145844948) {
+    if (__builtin_expect(!!(a1 > -2145844948), 0)) {
         v2 = a1 == -2138701812;
-        if (a1 > -2138701812) {
+        if (__builtin_expect(!!(a1 > -2138701812), 0)) {
             v3 = a1 == -1994173952;
-            if (a1 > -1994173952) {
+            if (!(!(a1 > -1994173952))) {
                 v4 = a1 == 0;
                 if (a1 > 0) {
                     return 1011;
@@ -58,11 +58,11 @@ uint64_t sub_1456471f0(int32_t a1)
                 }
             }
         } else {
-            if (v2) {
+            if (__builtin_expect(!!(v2), 0)) {
                 return 2001;
             }
             v6 = a1 + 2145844947;
-            if (v6 > 210) {
+            if (__builtin_expect(!!(v6 > 210), 0)) {
                 return 1011;
             }
             switch ((int64_t)(int32_t)v6) {
@@ -163,11 +163,11 @@ uint64_t sub_1456471f0(int32_t a1)
             }
         }
     } else {
-        if (v1) {
+        if (__builtin_expect(!!(v1), 0)) {
             return 300;
         }
         v7 = a1 == -2147024872;
-        if (a1 > -2147024872) {
+        if (__builtin_expect(!!(a1 > -2147024872), 0)) {
             if (a1 == -2147024809) {
                 return 1002;
             }

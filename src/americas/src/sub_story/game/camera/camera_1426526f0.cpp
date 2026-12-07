@@ -86,10 +86,10 @@ uint64_t class_146206ab0::vf2()
             v16 = v16 + 368;
         } while (v17 < v2);
     }
-    v18 = this->f0x28_32;
     v19 = this->f0x30_32;
+    v18 = this->f0x28_32;
     v20 = v18 != 0;
-    if (((v19 != 0) & v20) != 1) {
+    if (__builtin_expect(!!(((v19 != 0) & v20) != 1), 0)) {
         v21 = (void *)((v2 & 0xffffffffffffff00) | v20);
         this->f0x30_32 = 0;
         return (uint64_t)v21;
@@ -135,7 +135,7 @@ uint64_t class_146206ab0::vf4(void *a2, uint8_t a3)
     v1 = this->f0x3c_32;
     local_71 = a3;
     v2 = v1 - 1;
-    if (v2 < 0) {
+    if (__builtin_expect(!!(v2 < 0), 0)) {
         v3 = (uint32_t)v2;
     } else {
         local_70 = (uint64_t)this + 56;
@@ -174,7 +174,7 @@ uint64_t class_146206ab0::vf4(void *a2, uint8_t a3)
             v13 = local_58;
             v14 = movemask32x4(v_fcmp_ole32x4(v13, *(uint128_u *)(((char *)(a2)) + 16)) & v_fcmp_ole32x4(*(uint128_t *)a2, v13));
             v15 = ~(uint8_t)v14;
-            if ((v15 & 7) != 0) {
+            if (__builtin_expect(!!((v15 & 7) != 0), 0)) {
                 v3 = ((uint64_t)v14 & 0xffffffffffffff00) | v15;
                 goto continue_b19;
             }
@@ -194,7 +194,7 @@ uint64_t class_146206ab0::vf4(void *a2, uint8_t a3)
         }
     }
     v16 = this->f0x50_16;
-    if (v16 == 0) {
+    if (__builtin_expect(!!(v16 == 0), 0)) {
         return v3;
     }
     v17 = (uint64_t)v16 * 368 - 12;
@@ -262,7 +262,7 @@ struct s_142652b70_1 *sub_142652b70(struct s_142652b70_0 *a1, struct s_142652b70
         v4 = a2->f0x10_16;
         v5 = (void *)(v3 + 16);
         v6 = *(uint16_u *)v5;
-        if (v4 == v6 || a2->f0x12_16 == 0) {
+        if (__builtin_expect(!!(v4 == v6 || a2->f0x12_16 == 0), 0)) {
             v7 = v4;
             v8 = v6;
         } else {
@@ -465,7 +465,7 @@ void sub_142652f30(struct s_142652f30_0 *a1, uint32_t a2)
 
     v1 = (struct s_142652f30_33 *)sub_144d9c140(16, (uint64_t)a2 * 208);
     v2 = a1->f0x4_32;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 1)) {
         v3 = (struct s_142652f30_33 *)a1->f0x8_64;
         v4 = ((struct s_140003fc0_33 *)(*(ptr_u *)*(uint64_t __seg_gs *)0x58));
         v5 = (uint64_t)v2 * 208 + (uint64_t)v3;

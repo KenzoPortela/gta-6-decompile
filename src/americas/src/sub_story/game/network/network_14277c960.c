@@ -45,8 +45,8 @@ void sub_14277c990(struct s_14277c990_0 *a1)
     do {
         v5 = (uint32_t)v3 & 0x1ffff;
         v6 = ~*(uint32_u *)(v1->f0x28_64 + ((uint64_t)v5 << 2)) & v1->f0x30_32;
-        v7 = (void *)v1->f0x0_64;
         v8 = v1->f0x8_32;
+        v7 = (void *)v1->f0x0_64;
         v9 = (void *)a1 + (v3 << 2);
         *(uint32_u *)v9 = 0;
         if (((v7 == NULL) | (v6 != 0)) != 0) goto continue_b5;
@@ -83,7 +83,7 @@ void sub_14277ca20(void *a1)
         v7 = (uint32_t)v5 & 0x1ffff;
         if (((v6 == NULL) | ((~*(uint32_u *)(v3 + ((uint64_t)v7 << 2)) & v4) != 0)) != 0) goto continue_b5;
         v8 = *(uint32_u *)(a1 + (v5 << 2));
-        if (v8 != 0) {
+        if (__builtin_expect(!!(v8 != 0), 0)) {
             v9 = v7 * v1->f0x8_32;
             *(uint64_u *)(v6 + v9 + 5480) = sub_1454e2760(v8);
         }

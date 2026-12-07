@@ -13,7 +13,7 @@ int32_t std__basic_stringbuf_Tb77902bc::vf6()
     if (v2 == 0) {
         return 0xffffffff;
     }
-    if (v2 < *(int32_u *)this->f0x50_64 + v2) {
+    if (__builtin_expect(!!(v2 < *(int32_u *)this->f0x50_64 + v2), 1)) {
         return *(uint8_t *)v2;
     }
     v3 = *(uint64_u *)this->f0x40_64;

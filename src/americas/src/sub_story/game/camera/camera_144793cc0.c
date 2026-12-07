@@ -6,7 +6,7 @@
 
 void sub_144793cc0(void *a1, struct s_144793cc0_1 *a2, struct s_144793cc0_2 *a3)
 {
-    uint32_t v1, v8, v9, v12, v13, v14, v20;
+    int32_t v1, v8, v9, v12, v13, v14, v20;
     void *v2, *v3, *v4, *v5, *v7, *v21, *v22;
     uint64_t v6, v10, v15;
     uint16_t v11, v16, v18;

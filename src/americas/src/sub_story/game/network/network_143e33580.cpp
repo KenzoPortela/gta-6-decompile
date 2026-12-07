@@ -31,7 +31,7 @@ struct class_1465585c8 *sub_143e335e0(void)
     struct class_1465585c8 *v1;
 
     v1 = (struct class_1465585c8 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(328, 8);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         ((struct class_1465585c8 *)(v1))->ctor();
     }
     return v1;
@@ -39,7 +39,7 @@ struct class_1465585c8 *sub_143e335e0(void)
 
 void sub_143e33610(uint64_t a1, struct class_1465585c8 *a2)
 {
-    if (a2 != NULL) {
+    if (__builtin_expect(!!(a2 != NULL), 0)) {
         ((struct class_1465585c8 *)(a2))->ctor(); return;
     }
     return;
@@ -50,7 +50,7 @@ int8_t sub_143e33620(uint64_t a1, uint32_t a2)
     uint8_t v1;
 
     v1 = 1;
-    if (*(uint32_u *)&g_1498d4ac8 != a2 && *(uint32_u *)&g_1498d4acc != a2 && *(uint32_u *)&g_14abcd7b0 != a2) {
+    if (__builtin_expect(!!(*(uint32_u *)&g_1498d4ac8 != a2 && *(uint32_u *)&g_1498d4acc != a2 && *(uint32_u *)&g_14abcd7b0 != a2), 0)) {
         v1 = *(uint32_u *)&g_1498d5380 == a2;
     }
     return v1;

@@ -17,7 +17,7 @@ void sub_14548f140(uint32_t a1, void *a2, uint32_t a3, void *a4)
     do {
         v3 = *(ptr_u *)(a2 + v2);
         v4 = *(uint64_u *)v3->f0x0_64;
-        if (v4 != (uint64_t)sub_1450141d0) {
+        if (__builtin_expect(!!(v4 != (uint64_t)sub_1450141d0), 0)) {
             if (v4 == (uint64_t)sub_1450141d0) {
                 v5 = sub_1450141d0(v3);
             } else {
@@ -26,7 +26,7 @@ void sub_14548f140(uint32_t a1, void *a2, uint32_t a3, void *a4)
         } else {
             v5 = sub_1450141d0(v3);
         }
-        if ((uint32_t)v5 == a3) {
+        if (__builtin_expect(!!((uint32_t)v5 == a3), 0)) {
             VCALL(v3, 3)(v3, a4);
         }
         v2 = v2 + 8;

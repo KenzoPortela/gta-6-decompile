@@ -44,7 +44,7 @@ uint64_t class_1461c97e0::vf22()
         v2 = 0xa4155897;
         this->f0x20_32 = v2;
     }
-    if (this->f0x3c_32 == 0 && this->f0x40_32 == 0) {
+    if (__builtin_expect(!!(this->f0x3c_32 == 0 && this->f0x40_32 == 0), 0)) {
         this->f0x3c_64 = 0xa20fda98d8638663;
         return 0xa20fda98d8638663;
     }

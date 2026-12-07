@@ -25,7 +25,7 @@ void sub_1423ae040(struct s_1423ae040_0 *a1, void *a2, uint32_t a3)
     sub_1423ae0f0(a1->f0x140_64, &local_30, (uint32_t)v2);
     v3 = (void *)local_30;
     if (v3 != a2) {
-        if (((a2 == NULL) | (v3 == NULL)) == 0) {
+        if (__builtin_expect(!!(((a2 == NULL) | (v3 == NULL)) == 0), 1)) {
             v4 = strcmp(v3, a2);
             sub_144fb0750(v3);
             if ((uint32_t)v4 == 0) {
@@ -73,7 +73,7 @@ void sub_1423ae170(void *a1, void *a2, struct s_141517f60_0 *a3)
 
     v1 = *(ptr_u *)a1;
     if (v1 != a2) {
-        if (((a2 == NULL) | (v1 == NULL)) == 0) {
+        if (__builtin_expect(!!(((a2 == NULL) | (v1 == NULL)) == 0), 0)) {
             if ((uint32_t)strcmp(v1, a2) == 0) {
                 return;
             }
@@ -99,7 +99,7 @@ void sub_1423ae1d0(struct s_1423ae1d0_0 *a1, void *a2, uint32_t a3)
     sub_1423ae280(a1->f0x140_64, &local_30, (uint32_t)v2);
     v3 = (void *)local_30;
     if (v3 != a2) {
-        if (((a2 == NULL) | (v3 == NULL)) == 0) {
+        if (__builtin_expect(!!(((a2 == NULL) | (v3 == NULL)) == 0), 1)) {
             v4 = strcmp(v3, a2);
             sub_144fb0750(v3);
             if ((uint32_t)v4 == 0) {

@@ -10,7 +10,7 @@ void sub_145942820(void *a1, uint32_t a2)
     struct s_145942820_32 *v4;
     uint32_t v5, v6;
 
-    if (a2 == 0) {
+    if (__builtin_expect(!!(a2 == 0), 0)) {
         if (a1 != NULL) {
             sub_144d9c130(a1); return;
         }

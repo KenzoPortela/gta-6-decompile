@@ -23,8 +23,8 @@ void sub_140119df0(struct s_140119df0_0 *a1, uint8_t a2)
         }
     }
     v4 = (struct s_140119df0_33 *)v1->f0x8_64;
-    v5 = v4->f0x3a_16;
     v6 = (uint32_t)v4->f0x38_16 >> ((v1->f0x12_8 >> 1) & 0xf);
+    v5 = v4->f0x3a_16;
     v7 = v6 + (v6 == 0);
     a1->f0x126e4_32 = v7;
     v8 = v5 >> ((v1->f0x12_8 >> 1) & 0xf);

@@ -49,7 +49,7 @@ void sub_1457193c0(struct class_14651a0e0 *a1, uint32_t a2)
                 }
             }
         }
-        if (((a2 ^ 2) | (v1 ^ 0x200000)) == 0) {
+        if (__builtin_expect(!!(((a2 ^ 2) | (v1 ^ 0x200000)) == 0), 0)) {
             v11 = *(ptr_u *)(a1->f0x208_64 + 48);
             if (v11 != NULL) {
                 v12 = ((struct class_14651a0e0 *)(a1))->vf67(0);

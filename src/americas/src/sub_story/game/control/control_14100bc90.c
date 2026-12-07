@@ -73,7 +73,7 @@ uint64_t class_146546f30__vf6(uint64_t a1, int32_t a2, struct s_14127ac00_0 *a3,
     uint8_t local_78[6];
     uint8_t local_70;
 
-    if (a2 < 0) {
+    if (__builtin_expect(!!(a2 < 0), 0)) {
         v1 = 0;
     } else {
         v2 = (struct s_14100be00_32 *)a6;
@@ -198,7 +198,7 @@ uint64_t sub_14100bff0(struct s_14100bff0_0 *a1, void *a2, uint64_t a3, uint32_t
     v9 = a1->f0x28_32;
     v10 = v7 < v9 ? v9 : (v7 < v8 ? v7 : v8);
     *(uint32_u *)local_48 = v10;
-    if ((uint8_t)a4 != 11) {
+    if (__builtin_expect(!!((uint8_t)a4 != 11), 0)) {
         *(uint32_u *)local_50 = 0;
         *(uint16_u *)&local_50[4] = 0xff00;
         *(uint32_u *)local_58 = v4->f0x0_32;

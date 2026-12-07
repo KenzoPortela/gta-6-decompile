@@ -10,7 +10,7 @@ int32_t sub_142566080(uint64_t a1, struct s_142566080_1 *a2)
 
     v1 = *(ptr_u *)(*(uint64_u *)(a2->f0x78_64 + 40) + 16);
     v2 = v1->f0x348_32;
-    if (((uint8_t)v2 & 0x10) != 0 || (v1->f0x34c_8 & 0x20) != 0) {
+    if (__builtin_expect(!!(((uint8_t)v2 & 0x10) != 0 || (v1->f0x34c_8 & 0x20) != 0), 0)) {
         return (v2 >> 10) & 1;
     }
     return 0;

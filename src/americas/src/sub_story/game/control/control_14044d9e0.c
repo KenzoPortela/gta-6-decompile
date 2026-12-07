@@ -29,8 +29,8 @@ void sub_14044d9e0(struct s_14044d9e0_0 *a1)
         if (*(uint16_u *)(v7 + 8) != (uint16_t)(v6 >> 16)) goto continue_b6;
         v8 = *(ptr_u *)v7;
         if (v8 == NULL) goto continue_b6;
-        v9 = (void *)v8->f0x48_64;
         v10 = (v8->f0x154_8 & 1) == 0;
+        v9 = (void *)v8->f0x48_64;
         v11 = (v9 == NULL) | v10;
         if (v11 == 0) {
             VCALL(v9, 52)(v9, v10, v11);

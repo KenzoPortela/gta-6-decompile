@@ -27,7 +27,7 @@ void sub_1451d3ae0(struct s_1451d3ae0_0 *a1, struct s_1451d3ae0_1 *a2)
     v9 = v7 == 0 ? v6 + 1 : v8 + ((uint64_t)v7 << 3);
     v10 = *(uint8_t *)v9;
     v11 = (v9 + 4) & 0xfffffffffffffffc;
-    if (v10 != 0) {
+    if (__builtin_expect(!!(v10 != 0), 0)) {
         v12 = (void *)(v11 + (uint64_t)v10 * 12);
     } else {
         v12 = (void *)(v9 + 1);

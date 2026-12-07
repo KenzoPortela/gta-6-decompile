@@ -15,7 +15,7 @@ void sub_142446e90(void *a1, uint64_t a2, uint64_t a3)
         return;
     }
     v1 = *(uint32_u *)a1;
-    if (v1 == 0x1ffff) {
+    if (__builtin_expect(!!(v1 == 0x1ffff), 1)) {
         return;
     }
     v2 = *(ptr_u *)&g_1499fc910;

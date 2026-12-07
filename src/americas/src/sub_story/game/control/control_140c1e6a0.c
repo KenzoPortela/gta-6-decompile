@@ -10,7 +10,7 @@ int8_t sub_140c1e6a0(uint32_t a1, void *a2, void *a3)
     struct s_140c1e6a0_32 *v4;
     uint8_t v7;
 
-    if (a1 != 0) {
+    if (__builtin_expect(!!(a1 != 0), 0)) {
         v1 = (uint64_t)a1 << 2;
         v2 = 0;
         for (;;) {

@@ -6,11 +6,11 @@
 
 uint64_t class_146354e20__vf11(uint64_t a1, struct s_1419121a0_1 *a2, uint64_t a3)
 {
-    uint32_t v1, v4, v5, v6;
+    int32_t v1, v4, v5, v6;
     uint64_t v2, v7, v8;
     struct s_1419121a0_32 *v3;
 
-    if (a3 != 0) {
+    if (__builtin_expect(!!(a3 != 0), 1)) {
         v1 = a2->f0x68_32;
         v2 = (uint64_t)v1 & 0x1ffff;
         if (v2 != 0x1ffff) {

@@ -12,7 +12,7 @@ void sub_140d0bac0(void)
     uint32_t v1, v2;
     struct s_140d0bac0_32 *v3;
 
-    if (*(uint32_u *)&g_14a9586b8 != 0) {
+    if (__builtin_expect(!!(*(uint32_u *)&g_14a9586b8 != 0), 0)) {
         v1 = atomic_add32((uint64_t)&g_14a9586b8, 0x80000000);
         if (v1 != 0) {
             sub_1401784d0(*(uint64_u *)&g_14a9586c0);
@@ -37,7 +37,7 @@ void sub_140d0bb40(void)
     uint64_t v2, v3, v4, v5, v6, v7;
 
     v1 = *(uint32_u *)&g_14a958774;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         (void)(atomic_xchg32((uint64_t)&g_14a958774, 0));
         return;
     }
@@ -48,7 +48,7 @@ void sub_140d0bb40(void)
         v5 = (uint32_t)*(uint8_t *)(g_14a9587b5 + v3) << 4;
         v6 = *(uint64_u *)(g_14a958740 + v5);
         v7 = *(uint64_u *)(g_14a958748 + v5);
-        if (v6 == 0) {
+        if (__builtin_expect(!!(v6 == 0), 0)) {
             ((fn_t)v7)(v4);
         } else {
             ((fn_t)v7)(v6, v4);
@@ -73,7 +73,7 @@ void sub_140d0bbb0(void)
     uint8_t local_558[1284];
 
     v1 = *(uint32_u *)&g_14a95dbf0;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         *(uint32_u *)&local_558[16] = 0xffffffff;
         *(uint32_u *)&local_558[80] = 0xffffffff;
         *(uint32_u *)&local_558[144] = 0xffffffff;
@@ -116,7 +116,7 @@ void sub_140d0bbb0(void)
         *(uint32_u *)&local_928[928] = 0xffffffff;
         *(uint32_u *)&local_558[1280] = 0;
         *(uint32_u *)&local_928[960] = 0;
-        if (v1 < 1) {
+        if (__builtin_expect(!!(v1 < 1), 0)) {
             *(uint32_u *)&g_14a95d090 = 0;
         } else {
             v2 = 0;
@@ -130,7 +130,7 @@ void sub_140d0bbb0(void)
                     v6 = (struct s_140d0bbb0_32 *)sub_144ba97c0(v5);
                     v7 = v6->f0x10_32;
                     v6->f0x10_32 = 0xffffffff;
-                    if ((int32_t)v5 < 0) {
+                    if (__builtin_expect(!!((int32_t)v5 < 0), 0)) {
                         v8 = *(uint32_u *)&local_558[1280];
                         *(uint32_u *)&local_558[1280] = v8 + 1;
                         v9 = *(v256_u *)v6;

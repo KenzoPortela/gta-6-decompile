@@ -31,7 +31,7 @@ int32_t sub_143d44eb0(void *a1, uint32_t a2)
 
 void sub_143d44ed0(struct s_143d44ed0_0 *a1, uint32_t a2)
 {
-    uint16_t v1, v4;
+    int16_t v1, v4;
     void *v2;
     uint64_t v3, v5;
 
@@ -161,17 +161,17 @@ uint64_t sub_143d45160(void *a1, uint32_t a2)
     void *v4, *v5, *v11, *v12;
     uint64_t v6, v7, v13, v17, v18;
     struct s_143d45160_33 *v9;
-    int32_t v10;
+    uint32_t v10;
     uint8_t local_58[56];
 
     v1 = ((struct s_140049890_33 *)(*(ptr_u *)&g_14ab83eb8));
     v2 = v1 == NULL;
-    if (((a2 == 0) | v2) != 0) {
+    if (__builtin_expect(!!(((a2 == 0) | v2) != 0), 0)) {
         return (rax & 0xffffffffffffff00) | v2;
     }
     if (v1->f0x20_8 != 1 || v1->f0x21_8 == 1) {
         v3 = v1->f0x14_32;
-        if (v3 == 0) {
+        if (__builtin_expect(!!(v3 == 0), 0)) {
             return v3;
         }
         v4 = (void *)v1->f0x18_64;
@@ -219,7 +219,7 @@ uint64_t sub_143d45160(void *a1, uint32_t a2)
     v17 = ((uint64_t)(sub_144edd980(v9, ((struct s_1400fcfb0_32 *)(local_58)))));
     ((struct class_1463e2020 *)((struct class_1463e2020 *)local_58))->ctor_112();
     v18 = ((uint64_t)(sub_144edd980(v9, ((struct s_1400fcfb0_32 *)(local_58)))));
-    if ((uint8_t)v17 == 0) {
+    if (__builtin_expect(!!((uint8_t)v17 == 0), 0)) {
         v6 = v18;
     } else {
         v6 = sub_143d44eb0(a1, 0);

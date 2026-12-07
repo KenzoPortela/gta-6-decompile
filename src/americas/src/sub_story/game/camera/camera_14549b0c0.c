@@ -16,7 +16,7 @@ void sub_14549b0c0(void *a1)
     v3 = v2 < 16 ? v2 : 16;
     v4 = 0;
     do {
-        if (*(uint8_t *)(a1 + v4 + 0x9628) == 1) {
+        if (__builtin_expect(!!(*(uint8_t *)(a1 + v4 + 0x9628) == 1), 0)) {
             *(uint8_t *)(*(uint64_u *)(v1->f0xf90_64 + (v4 << 3)) + 114) = 0;
         }
         v4 = v4 + 1;

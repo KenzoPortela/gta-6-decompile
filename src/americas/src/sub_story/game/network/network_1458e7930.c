@@ -13,7 +13,7 @@ void sub_1458e7930(struct s_1458e7930_0 *a1, struct s_1458e7930_1 *a2)
     v1 = (void *)a1 + 38;
     v2 = a1->f0x25_8;
     a2->f0x0_64 = (uint64_t)v1;
-    a2->f0x8_32 = v2;
     a2->f0x18_64 = (v2 == 0 ? (uint64_t)v1 : (uint64_t)a1 + (uint64_t)v2 * 12 + 38) - (uint64_t)a1;
+    a2->f0x8_32 = v2;
     return;
 }

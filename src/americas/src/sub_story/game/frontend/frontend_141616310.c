@@ -68,7 +68,7 @@ void sub_141616310(struct s_144ff6c20_0 *a1, uint32_t a2, struct s_141616310_2 *
         do {
             v7 = (struct s_141616310_33 *)v2->f0x0_64;
             v5 = 1;
-            if (v7 == NULL) {
+            if (__builtin_expect(!!(v7 == NULL), 1)) {
                 v8 = NULL;
             } else if (v7->f0x74_16 != 0xffff) {
                 v8 = (struct s_141616310_34 *)sub_1451c6b80(v7, v2->f0x10_32);
@@ -93,7 +93,7 @@ void sub_141616310(struct s_144ff6c20_0 *a1, uint32_t a2, struct s_141616310_2 *
             if ((uint8_t)sub_144edbef0(v2->f0x10_32) != 0) goto continue_b16;
             v11 = (struct s_141616310_33 *)v2->f0x0_64;
             if (v11->f0x91_8 == 0) goto continue_b16;
-            if (a3 == NULL) {
+            if (__builtin_expect(!!(a3 == NULL), 0)) {
                 v12 = 0;
             } else {
                 local_198 = u128(0x3f8000003f800000, 0x3f8000003f800000);
@@ -112,7 +112,7 @@ void sub_141616310(struct s_144ff6c20_0 *a1, uint32_t a2, struct s_141616310_2 *
                 v18 = v_shuffle32x4(v_fmul32x4(v17, v17), 0, 0, 1, 2, 7);
                 v19 = v_fadd32x4(v_shuffle32x4(v18, v18, 0, 2, 4, 6), v_shuffle32x4(v18, v18, 1, 3, 5, 7));
                 if (!(v4 > as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v19, v19, 0, 2, 4, 6), v_shuffle32x4(v19, v19, 1, 3, 5, 7))))) goto continue_b16;
-                if (a8 != 0) {
+                if (__builtin_expect(!!(a8 != 0), 0)) {
                     v20 = a9;
                     local_178 = v10;
                     if (((uint8_t (*)(FD_ANYARGS))((fn_t)a8))(v2, &local_178, v20, v16)   == 0) goto continue_b16;
@@ -159,8 +159,8 @@ uint64_t sub_141616710(uint64_t a1, void *a2, struct s_141616710_2 *a3)
     struct s_1405bd320_0 *v1;
     uint128_t local_18;
 
-    v1 = (struct s_1405bd320_0 *)a3->f0x10_64;
     local_18 = *(uint128_t *)a2;
+    v1 = (struct s_1405bd320_0 *)a3->f0x10_64;
     return sub_1405bd320(v1, &local_18);
 }
 
@@ -222,12 +222,12 @@ int8_t sub_1416168b0(struct s_1416168b0_0 *a1, uint32_t a2, struct s_1416168b0_2
     if (a2 == 0) {
         return 0;
     }
-    if (a1 != NULL && (void *)a1 != a3) {
+    if (__builtin_expect(!!(a1 != NULL && (void *)a1 != a3), 1)) {
         if ((uint8_t)sub_144e238f0(a1->f0x9c_32) != 0) {
             return 0;
         }
         rax = sub_144e238f0(a3->f0x9c_32);
-        if ((uint8_t)rax == 0) {
+        if (__builtin_expect(!!((uint8_t)rax == 0), 1)) {
             return 0;
         }
     }

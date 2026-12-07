@@ -50,7 +50,7 @@ void sub_1438321a0(struct s_1438321a0_0 *a1, uint128_t a2)
         v47, v48, v49, v50, v51, v52, v53;
     uint64_t v8, v12;
     uint8_t v9, v10;
-    int16_t v11;
+    uint16_t v11;
     bool v14;
     struct s_1438321a0_34 *v54;
     struct s_14555f540_0 *v55;
@@ -83,7 +83,7 @@ void sub_1438321a0(struct s_1438321a0_0 *a1, uint128_t a2)
         v12 = *(uint64_u *)(VCALL(a1, 22)(a1)   + 40) + (int64_t)v11 * 80;
         v13 = *(uint128_t *)(v12 + 16);
         v14 = (v9 & 1) != 0;
-        if (v14) {
+        if (__builtin_expect(!!(v14), 0)) {
             v15 = insert128(v13, as_u32(as_f32((uint32_t)v13) + *(float_u *)local_168), 0, 32);
         } else {
             v15 = insert128(v13, as_u32(as_f32((uint32_t)v13) - *(float_u *)local_168), 0, 32);
@@ -139,7 +139,7 @@ void sub_1438321a0(struct s_1438321a0_0 *a1, uint128_t a2)
         sub_1440a9660(v54, (uint32_t)v11, local_108);
         v55 = (struct s_14555f540_0 *)v54->f0x0_64;
         sub_14555f540(v55, (uint32_t)v11, v55);
-        if ((v10 & 1) != 0) {
+        if (__builtin_expect(!!((v10 & 1) != 0), 0)) {
             v8 = 328;
             v9 = 1;
             v10 = 0;
@@ -157,7 +157,7 @@ void sub_1438325d0(struct s_1438325d0_0 *a1, float a2)
     float v3, v4, v5, v12, v17, v18, v19, v20;
     uint64_t v6, v13, v14, v15;
     struct s_1438325d0_34 *v7;
-    int16_t v8;
+    uint16_t v8;
     struct s_1440a9240_0 *v9;
     struct s_1438325d0_35 *v10;
     uint8_t v11;

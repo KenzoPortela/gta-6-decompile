@@ -64,7 +64,7 @@ void class_146384d40::sub_141a4a530()
             v14 = v12 * 24;
             v15 = ((struct s_140c681a0_16 *)(((char *)(v13)) + v14));
             v16 = v15->f0x0_32;
-            if (v16 != 0x1ffff) {
+            if (__builtin_expect(!!(v16 != 0x1ffff), 0)) {
                 v17 = ((struct s_140002320_36 *)(*(ptr_u *)&g_14abbe8c8));
                 v18 = v16 & 0x1ffff;
                 v19 = *(uint32_u *)(v17->f0x28_64 + ((uint64_t)v18 << 2));
@@ -125,7 +125,7 @@ void class_146384d40::sub_141a4a530()
         }
     }
     v27 = this->f0xb30_32;
-    if (v27 <= 0) {
+    if (__builtin_expect(!!(v27 <= 0), 1)) {
         return;
     }
     v28 = ((struct s_14000b5b0_33 *)(*(ptr_u *)&g_14abbe8c8));
@@ -141,7 +141,7 @@ void class_146384d40::sub_141a4a530()
                 if ((v34 & 0x7fe0000) == (v33 & 0xfffe0000) && v28->f0x0_64 != 0) goto L_b33;
             }
             v35 = ((char *)(v31)) + 12;
-            if (*(uint32_u *)v35 == 0) {
+            if (__builtin_expect(!!(*(uint32_u *)v35 == 0), 1)) {
                 v36 = ((struct s_140014c20_0 *)(*(ptr_u *)(v29->f0x90_64 + ((uint64_t)*(uint32_u *)(((char *)(v31)) + 4) << 3))));
                 if (v36 == NULL) goto L_b33;
                 v37 = (void *)this->f0xe10_64;

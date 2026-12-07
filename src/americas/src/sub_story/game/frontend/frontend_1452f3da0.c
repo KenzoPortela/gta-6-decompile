@@ -53,7 +53,7 @@ void sub_1452f3da0(struct s_1452f3da0_0 *a1, void *a2, void *a3, void *a4)
     *(uint128_t *)(a3 + 16) = v27;
     *(uint128_t *)(a3 + 32) = v29;
     v39 = a1->f0x40_f32;
-    if (a1->f0x0_8 != 1) {
+    if (__builtin_expect(!!(a1->f0x0_8 != 1), 0)) {
         v40 = v39 * v39 * 4.1887903f * v39;
     } else {
         v40 = v39 * 8.0f * a1->f0x44_f32 * a1->f0x48_f32;

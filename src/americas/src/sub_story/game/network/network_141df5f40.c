@@ -90,7 +90,7 @@ void *sub_141df5f40(void)
             do {
                 v28 = *(uint32_u *)v22;
                 v29 = *(float_u *)(v25 + v27) / *(float_u *)v21;
-                if (v28 == *(uint32_u *)v19) {
+                if (__builtin_expect(!!(v28 == *(uint32_u *)v19), 0)) {
                     sub_1454b5fa0(v19, (v28 > 1 ? v28 >> 1 : 1) + v28);
                     v30 = *(uint32_u *)v22;
                 } else {
@@ -125,7 +125,7 @@ void *sub_141df5f40(void)
                 v41 = v44 < v39 ? (uint64_t)v43 + 32 : v41;
             } while ((int64_t)v40 > 0);
             v45 = ((uint32_t)v37 << 5) + v38;
-            if (v41 == v45) {
+            if (__builtin_expect(!!(v41 == v45), 0)) {
                 v46 = 0;
             } else {
                 v46 = *(uint32_u *)v41 == v39 ? v41 + 8 : 0;

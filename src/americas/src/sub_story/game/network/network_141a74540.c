@@ -17,8 +17,8 @@ void sub_141a74540(void *a1, void *a2, uint32_t a3, uint8_t a4)
     uint128_t local_38;
 
     v1 = a3;
-    if (a4 != 0 || *(uint8_t *)(a1 + v1 + 388) == 0) {
-        if (((uint8_t)sub_1451c36f0(a1, a3) & 8) != 0) {
+    if (__builtin_expect(!!(a4 != 0 || *(uint8_t *)(a1 + v1 + 388) == 0), 1)) {
+        if (__builtin_expect(!!(((uint8_t)sub_1451c36f0(a1, a3) & 8) != 0), 0)) {
             sub_1451fccf0(&local_38);
             sub_144f2b0e0(&local_48);
             *(uint128_t *)a2 = v_fmuladd32x4(local_38, u128(0x4120000041200000, 0x4120000041200000), local_48);

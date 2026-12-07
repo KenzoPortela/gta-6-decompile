@@ -202,7 +202,7 @@ uint64_t sub_1457f1fd0(void *a1, struct s_1457f1fd0_1 *a2)
 
 void sub_1457f2c50(void *a1, float a2)
 {
-    if (a2 >= 0.0f) {
+    if (__builtin_expect(!!(a2 >= 0.0f), 0)) {
         *(float_u *)a1 = a2;
     }
     return;

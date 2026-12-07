@@ -15,7 +15,7 @@ void sub_145a23290(struct s_145a23290_0 *a1, uint8_t a2, void *a3, int32_t a4)
     }
     v1 = a1->f0x12c_32;
     if (a4 == -1) {
-        if (a2 == 0) {
+        if (__builtin_expect(!!(a2 == 0), 0)) {
             if (v1 >= 1) {
                 v2 = 0;
                 do {
@@ -55,7 +55,7 @@ int8_t sub_145a23380(struct s_145a23380_0 *a1, void *a2, uint32_t a3, uint8_t a4
     void *v3;
 
     v1 = a3;
-    if (a4 != 0) {
+    if (__builtin_expect(!!(a4 != 0), 0)) {
         if ((*(uint8_t *)(a1->f0x30_64 + v1 * 22) & 4) == 0) {
             return 0;
         }

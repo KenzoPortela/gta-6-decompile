@@ -30,11 +30,11 @@ void class_1461dd290::vf2()
     uint128_t v3;
 
     v1 = (struct s_140d65450_32 *)this->f0x38_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         this->sub_145712c20(); return;
     }
     v2 = v1->f0x10_16;
-    if (v2 != 3) {
+    if (__builtin_expect(!!(v2 != 3), 0)) {
         if (v2 != 2) {
             if (v2 != 1) {
                 this->sub_145712c20();
@@ -78,7 +78,7 @@ uint64_t sub_140d65520(struct s_140d65520_0 *a1, float a2)
     struct s_140d65520_32 *v4;
 
     v1 = a1->f0x358_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return v1;
     }
     v2 = (int64_t)v1 << 3;

@@ -30,7 +30,7 @@ struct s_140064f50_2 *std__basic_stringbuf_Tb77902bc::vf11(struct s_140064f50_2 
         a2->f0x0_64 = 0xffffffffffffffff;
     } else {
         if (v2 != 0) {
-            if ((a4 & 1) != 0 && v3 == 0) {
+            if (__builtin_expect(!!((a4 & 1) != 0 && v3 == 0), 1)) {
                 a2->f0x0_64 = 0xffffffffffffffff;
                 goto L_1455eac44;
             }
@@ -40,14 +40,14 @@ struct s_140064f50_2 *std__basic_stringbuf_Tb77902bc::vf11(struct s_140064f50_2 
             }
         }
         v7 = v6 + v2;
-        if ((a4 & 1) != 0 && v3 != 0) {
+        if (__builtin_expect(!!((a4 & 1) != 0 && v3 != 0), 1)) {
             *(uint64_u *)v1 = v7;
             *(uint32_u *)this->f0x50_64 = (uint32_t)v5 - (uint32_t)v7;
         }
-        if ((a4 & 2) != 0 && v4 != 0) {
+        if (__builtin_expect(!!((a4 & 2) != 0 && v4 != 0), 0)) {
             v8 = (uint32_t)(*(int32_u *)this->f0x58_64 + *(uint64_u *)this->f0x40_64) - (uint32_t)v7;
-            *(uint64_u *)this->f0x20_64 = v6;
             *(uint64_u *)this->f0x40_64 = v7;
+            *(uint64_u *)this->f0x20_64 = v6;
             *(uint32_u *)this->f0x58_64 = v8;
         }
         a2->f0x0_64 = v2;

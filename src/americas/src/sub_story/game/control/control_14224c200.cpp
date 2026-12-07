@@ -85,7 +85,7 @@ void class_146196af0__vf8(uint64_t a1, struct s_14224c260_1 *a2, uint64_t a3, ui
     struct s_141a4d070_0 *v6;
     struct class_1463164b0 *v7;
 
-    if (a4 == 0) {
+    if (__builtin_expect(!!(a4 == 0), 1)) {
         return;
     }
     v1 = a2->f0x140_32;
@@ -195,7 +195,7 @@ int32_t class_146196af0::vf14(struct s_14224c330_1 *a2)
         v15 = *(uint32_u *)&g_1474551f0;
         v16 = v2->f0x24_32;
         v2->f0x24_32 = v15;
-        if (v16 != v15) {
+        if (__builtin_expect(!!(v16 != v15), 0)) {
             sub_14224c790(((struct s_14052fd40_0 *)(local_b0)), (uint8_t)v3);
         } else {
             if ((v14 | local_b3) == 1) {
@@ -240,7 +240,7 @@ int32_t sub_14224c720(struct s_14224c880_0 *a1, uint32_t a2)
     uint8_t local_1c[4];
 
     v1 = ((struct s_140001140_32 *)(*(ptr_u *)&g_147455200));
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return (rax & 0xffffffffffffff00) | 255;
     }
     v2 = (struct s_14224c720_33 *)sub_14224c880(a1, a2);
@@ -276,7 +276,7 @@ void sub_14224c810(struct s_1405949f0_0 *a1, uint8_t a2)
     uint32_t local_1c;
 
     v1 = ((struct s_140001140_32 *)(*(ptr_u *)&g_147455200));
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_1457ba6c0(((void *)(v1->f0x8_64)), &local_1c);
         v2 = local_1c;
         sub_1410db410(a1, ((uint64_t)("outlineColor")), (ror32(v2, 16) & 0xff00ff) | (((uint32_t)a2 << 24) | (v2 & 0xff00)), 1);
@@ -327,7 +327,7 @@ int32_t class_146196af0::sub_14224c8b0(struct s_14224c6f0_1 *a2)
     }
     v5 = (struct s_14224c8b0_33 *)this->sub_14224ca90();
     if (v5 != NULL && local_29 == 0) {
-        if (!(a2->f0x108_f32 > v5->f0x18_f32)) {
+        if (__builtin_expect(!!(!(a2->f0x108_f32 > v5->f0x18_f32)), 0)) {
             return 0;
         }
     }
@@ -401,7 +401,7 @@ void *class_146196af0::sub_14224ca90()
         v4 = *(uint8_t *)v3;
         v5 = VCALL(v2, 6)(v2, 0);
         v6 = *(uint8_t *)v3;
-        if (v6 == 6) {
+        if (__builtin_expect(!!(v6 == 6), 0)) {
             return (void *)(this->f0x8_64 + 84);
         }
         if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 5))(v2)   == 0) {

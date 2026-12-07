@@ -13,7 +13,7 @@ int8_t sub_1436b88b0(uint64_t a1, void *a2)
 
     v1 = *(ptr_u *)&g_1492e0490;
     v2 = v1->f0x10_32;
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 1)) {
         return 0;
     }
     v3 = (void *)v1->f0x18_64;

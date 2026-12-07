@@ -16,7 +16,7 @@
 void sub_145796d50(struct class_146663950 *a1)
 {
     float v1;
-    uint64_t v2, v4;
+    int64_t v2, v4;
     uint128_t v3;
     struct s_1403e5eb0_0 *v5;
     void *v6;

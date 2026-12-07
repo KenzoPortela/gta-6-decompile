@@ -19,7 +19,7 @@ uint64_t sub_1453ebea0(struct class_1463da560 *a1)
 {
     uint128_t v1;
     uint16_t v2, v8;
-    int16_t v3, v6;
+    uint16_t v3, v6;
     uint64_t v4, v5, v7, v9, v10, v11, v12, v13;
 
     v1 = *(uint32_u *)&g_14abbef4c;
@@ -28,7 +28,7 @@ uint64_t sub_1453ebea0(struct class_1463da560 *a1)
         v2 = a1->f0x12_16;
         v3 = a1->f0x10_16;
         v4 = (uint32_t)v3;
-        if ((uint16_t)v3 != v2) {
+        if (__builtin_expect(!!((uint16_t)v3 != v2), 1)) {
             a1->f0x10_16 = v2;
             v5 = a1->vt->vf1__purecall(a1, v4, 0xffffffff, 2);
             a1->f0x16_8 = a1->f0x16_8 | 2;
@@ -84,7 +84,7 @@ int32_t sub_1453ebfe0(struct s_140813660_0 *a1, int32_t a2, uint64_t a3, uint32_
     if (a2 < 0) {
         return 0;
     }
-    if (a2 != 0) {
+    if (__builtin_expect(!!(a2 != 0), 0)) {
         v1 = a2 - 1;
         if (v1 > 5) {
             return 2;
@@ -136,7 +136,7 @@ int32_t sub_1453ebfe0(struct s_140813660_0 *a1, int32_t a2, uint64_t a3, uint32_
         }
         return 2;
     }
-    if (a4 != 1) {
+    if (__builtin_expect(!!(a4 != 1), 0)) {
         if (a4 != 2) {
             if (a4 != 0) {
                 return 0;
@@ -151,7 +151,7 @@ int32_t sub_1453ebfe0(struct s_140813660_0 *a1, int32_t a2, uint64_t a3, uint32_
 
 void sub_1453ec0c0(uint32_t a1)
 {
-    if (*(uint32_u *)&g_147446510 != a1) {
+    if (__builtin_expect(!!(*(uint32_u *)&g_147446510 != a1), 0)) {
         *(uint64_u *)&g_147446508 = (uint32_t)sub_144e4ba80();
         *(uint32_u *)&g_147446510 = a1;
     }
@@ -177,7 +177,7 @@ int32_t class_1463cbb20__vf1(struct class_1463cbb20 *self, uint32_t a2, uint64_t
             sub_140813400(self);
             return 0;
         case 1:
-            if (a4 == 1) {
+            if (__builtin_expect(!!(a4 == 1), 1)) {
                 return sub_1430ccdd0(self);
             }
             if (a4 != 0) {
@@ -186,10 +186,10 @@ int32_t class_1463cbb20__vf1(struct class_1463cbb20 *self, uint32_t a2, uint64_t
             sub_1430ccd40(self);
             return 0;
         case 2:
-            if (a4 == 1) {
+            if (__builtin_expect(!!(a4 == 1), 1)) {
                 return sub_140812770(self);
             }
-            if (a4 == 0) {
+            if (__builtin_expect(!!(a4 == 0), 0)) {
                 sub_140812dc0(self);
                 return 0;
             }
@@ -202,7 +202,7 @@ int32_t class_1463cbb20__vf1(struct class_1463cbb20 *self, uint32_t a2, uint64_t
             break;
         case 4:
             if (a4 != 1) {
-                if (a4 != 0) {
+                if (__builtin_expect(!!(a4 != 0), 0)) {
                     return 0;
                 }
                 sub_140813680(self);
@@ -218,7 +218,7 @@ int32_t class_1463cbb20__vf1(struct class_1463cbb20 *self, uint32_t a2, uint64_t
         if (a4 == 1) {
             return sub_140810f10(self);
         }
-        if (a4 != 0) {
+        if (__builtin_expect(!!(a4 != 0), 0)) {
             if (a4 != 2) {
                 v1 = 0;
             } else {

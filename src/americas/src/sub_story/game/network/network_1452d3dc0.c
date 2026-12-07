@@ -11,7 +11,7 @@ int8_t sub_1452d3dc0(void *a1, uint64_t a2, void *a3, void *a4)
     uint32_t v5;
     void *v6;
 
-    if ((uint8_t)a2 > 30) {
+    if (__builtin_expect(!!((uint8_t)a2 > 30), 0)) {
         *(uint8_t *)a3 = 255;
         v1 = 255;
     } else {

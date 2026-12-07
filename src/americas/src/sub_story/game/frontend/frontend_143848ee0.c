@@ -132,7 +132,7 @@ void sub_143849340(struct s_143849340_0 *a1, struct s_143849340_1 *a2, struct s_
         return;
     }
     v3 = (struct s_140217690_1 *)v2->f0x588_64;
-    if (((v1 ^ 1) | (v3 != NULL)) == 0) {
+    if (__builtin_expect(!!(((v1 ^ 1) | (v3 != NULL)) == 0), 1)) {
         v4 = (struct s_143849340_33 *)sub_145234970(a2, 0, 1);
         if ((((void *)v4 == a1) | (v4 == NULL)) != 0) {
             return;
@@ -148,7 +148,7 @@ void sub_143849340(struct s_143849340_0 *a1, struct s_143849340_1 *a2, struct s_
         v7 = sub_140217690(v6, v3);
         if ((uint32_t)v7 != -1) {
             v8 = sub_140ea5850(v6, a3->f0xf8_32);
-            if ((uint8_t)((uint32_t)v8 != (uint32_t)sub_140ea5850(v6, (uint32_t)v7)) != a4) {
+            if (__builtin_expect(!!((uint8_t)((uint32_t)v8 != (uint32_t)sub_140ea5850(v6, (uint32_t)v7)) != a4), 1)) {
                 sub_1414e18d0(a3, 25, 5.0f); return;
             }
         }

@@ -10,7 +10,7 @@ void class_1461fb980::vf16(struct s_140001550_33 *a2)
     void *v2, *v4, *v6, *v8, *v9;
     uint64_t v5;
 
-    if (this->f0x34_8 != 0 || this->f0x2a_8 == 1) {
+    if (__builtin_expect(!!(this->f0x34_8 != 0 || this->f0x2a_8 == 1), 1)) {
         v1 = a2->f0x4_32;
         v2 = ((char *)((void *)a2)) + 8;
         v3 = v1 + 1;
@@ -31,7 +31,7 @@ void class_1461fb980::vf16(struct s_140001550_33 *a2)
             *(uint16_u *)(((char *)(v8)) + 8) = 7940;
             v5 = v7;
         }
-        if (this->f0x2a_8 == 1) {
+        if (__builtin_expect(!!(this->f0x2a_8 == 1), 0)) {
             a2->f0x4_32 = v5 + 1;
             v9 = ((char *)(v2)) + (uint64_t)(uint32_t)v5 * 12;
             *(uint64_u *)v9 = 0x924858102deefadd;

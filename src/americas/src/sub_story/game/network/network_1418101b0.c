@@ -14,7 +14,7 @@ int32_t sub_1418101b0(struct s_1418101b0_0 *a1, void *a2, void *a3, void *a4, ui
     uint32_t v1, v8, v15, v16, v19, v20;
     uint128_t v2, v3, v5;
     float v4, v11;
-    uint16_t v6;
+    int16_t v6;
     struct s_1418101b0_32 *v7;
     bool v9, v12;
     v256_t v10;
@@ -27,7 +27,7 @@ int32_t sub_1418101b0(struct s_1418101b0_0 *a1, void *a2, void *a3, void *a4, ui
 
     v1 = a7;
     *(uint32_u *)a8 = 0xffffffff;
-    if ((v1 >> 9) & 1) {
+    if (__builtin_expect(!!((v1 >> 9) & 1), 0)) {
         v2 = v_fsub32x4((uint128_t)*(uint64_u *)a2, (uint128_t)a1->f0x0_64);
         v3 = v_fmul32x4(v2, v2);
         v4 = f32_sqrt(as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v3, v3, 0, 2, 4, 6), v_shuffle32x4(v3, v3, 1, 3, 5, 7))));
@@ -44,12 +44,12 @@ int32_t sub_1418101b0(struct s_1418101b0_0 *a1, void *a2, void *a3, void *a4, ui
     }
     v7 = (struct s_1418101b0_32 *)a9;
     v8 = a6;
-    if (-200.0f >= a1->f0x8_f32) {
+    if (__builtin_expect(!!(-200.0f >= a1->f0x8_f32), 0)) {
         a1->f0x8_32 = (uint32_t)sub_140fdba70(a1->f0x0_32, a1->f0x4_32);
     }
     v9 = v8 == 0;
     sub_140bbed00(local_d8);
-    if (v7 != NULL) {
+    if (__builtin_expect(!!(v7 != NULL), 0)) {
         v10 = *(v256_u *)v7;
         *(v256_u *)&local_d8[24] = *(v256_u *)((void *)v7 + 24);
         *(v256_u *)local_d8 = v10;

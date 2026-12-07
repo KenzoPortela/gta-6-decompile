@@ -24,7 +24,7 @@ void class_1465c9b60::vf1(struct s_14002dec0_36 *a2)
 
 void sub_145abe800(struct s_145abe800_0 *a1, uint32_t a2)
 {
-    if (a1->f0x2c_32 == 0) {
+    if (__builtin_expect(!!(a1->f0x2c_32 == 0), 1)) {
         a1->f0x2c_32 = a2;
         a1->f0x28_32 = *(uint32_u *)(a1->f0x20_64 + 8) + *(uint32_u *)&g_14abbef40;
     }

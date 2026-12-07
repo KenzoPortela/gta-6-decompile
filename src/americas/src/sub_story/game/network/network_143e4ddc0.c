@@ -18,7 +18,7 @@ uint64_t sub_143e4ddd0(void *a1, struct s_143e4ddd0_1 *a2)
     double v3;
 
     v1 = sub_143e4de30(a1, a2);
-    if ((uint8_t)v1 != 0) {
+    if (__builtin_expect(!!((uint8_t)v1 != 0), 0)) {
         return v1;
     }
     v1 = a2->f0x8_64;
@@ -27,7 +27,7 @@ uint64_t sub_143e4ddd0(void *a1, struct s_143e4ddd0_1 *a2)
         v3 = 2.2250738585072014e-308;
     } else {
         v1 = VCALL(v2, 1)(v2, *(uint32_u *)&g_1498d4ab8);
-        if (v1 == 0) {
+        if (__builtin_expect(!!(v1 == 0), 0)) {
             v3 = 2.2250738585072014e-308;
         } else {
             v3 = (double)*(int32_u *)v1;

@@ -180,8 +180,8 @@ void sub_14402fdd0(struct s_14402fdd0_0 *a1)
             }
             v10 = v3;
         continue_b19:
-            v12 = a1->f0x100_32;
             v6 = (v10 & 0xf) << 4;
+            v12 = a1->f0x100_32;
             v13 = (void *)a1->f0x108_64;
             v14 = v6 + ((uint64_t)(v10 >> 4) * 272 + (uint64_t)v2);
             v8 = (struct s_14402fdd0_32 *)(v14 + 16);

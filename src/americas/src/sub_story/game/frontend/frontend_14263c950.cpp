@@ -197,10 +197,10 @@ void sub_14263cc70(struct class_1462041e0 *a1, uint32_t a2)
     bool v19;
 
     sub_1426379b0(a2);
-    if (a2 != 1) {
+    if (__builtin_expect(!!(a2 != 1), 1)) {
         return;
     }
-    if ((uint8_t)sub_14262de50(2) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_14262de50(2) == 0), 0)) {
         sub_1457d1ec0(((struct s_1400554e0_0 *)(&g_1468beca8)), 1, 333, 0xd6637882);
     }
     sub_143dd7460(((struct s_143dd7460_0 *)(((char *)((void *)a1)) + 256)));

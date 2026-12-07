@@ -29,8 +29,8 @@ int8_t sub_1452d2880(uint32_t a1, struct s_1452d2880_1 *a2, void *a3)
     if (a1 == 0) {
         return 0;
     }
-    v1 = *(ptr_u *)&g_14abbe2e8;
     v2 = (uint64_t)a1 * 232 + (uint64_t)a2;
+    v1 = *(ptr_u *)&g_14abbe2e8;
     do {
         v3 = a2->f0x4_32;
         if (v3 == 0) goto continue_1452d2906;
@@ -42,7 +42,7 @@ int8_t sub_1452d2880(uint32_t a1, struct s_1452d2880_1 *a2, void *a3)
             v7 = v6 & 0x1ffff;
             v8 = *(uint32_u *)(v1->f0x28_64 + ((uint64_t)v7 << 2));
             if ((~v8 & v1->f0x30_32) != 0 || (v8 & 0x7fe0000) != (v6 & 0xfffe0000) || v7 * v1->f0x8_32 + v1->f0x0_64 != (uint64_t)a3) goto continue_1452d28f0;
-            if ((*(uint8_t *)(a2->f0x50_64 + 94) & 1) != 0) {
+            if (__builtin_expect(!!((*(uint8_t *)(a2->f0x50_64 + 94) & 1) != 0), 0)) {
                 return 1;
             }
         continue_1452d28f0:

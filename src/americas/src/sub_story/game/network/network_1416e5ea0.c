@@ -20,7 +20,7 @@ int32_t sub_1416e5ea0(uint32_t a1, uint32_t a2)
         return a2;
     }
     v1 = (struct s_1416e5ea0_32 *)sub_144e23c00(a1);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v2 = v1->f0x48_32;
         if ((uint8_t)sub_144e23d10(v2) == 0) {
             r8 = __clobbered_r8;
@@ -47,10 +47,10 @@ uint64_t sub_1416e5f20(struct s_14075e170_0 *a1, uint8_t a2, uint8_t a3)
 {
     uint64_t rax;
 
-    if (a1 != NULL) {
+    if (__builtin_expect(!!(a1 != NULL), 0)) {
         return ((uint64_t (*)(FD_ANYARGS))sub_14075e020)(1, a1);
     }
-    if (a2 != 0) {
+    if (__builtin_expect(!!(a2 != 0), 0)) {
         return (rax & 0xffffffffffff0000) | 1;
     }
     return ((uint64_t (*)(FD_ANYARGS))sub_14075e020)((uint32_t)a3 << 1, 0);

@@ -131,7 +131,7 @@ void sub_143e4f050(void)
     }
     *(ptr_u *)&g_1498d56f0 = v1;
     v2 = (struct s_143e4f050_33 *)sub_144f97130(88);
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 0)) {
         v3 = *(uint64_u *)&g_146dd59d0;
         *(v256_u *)&v2->f0x38_64 = v256(0, 0, 0, 0);
         *(v256_u *)&v2->f0x20_64 = v256(0, 0, 0, 0);
@@ -152,7 +152,7 @@ void sub_143e4f050(void)
     }
     *(ptr_u *)&g_1498d56f8 = v2;
     v11 = (struct s_143e4f050_34 *)sub_144f97130(24);
-    if (v11 != NULL) {
+    if (__builtin_expect(!!(v11 != NULL), 0)) {
         v11->f0x10_64 = 0;
         *(ptr_u *)&g_1498d5700 = v11;
         *(uint128_u *)v11 = 0;
@@ -556,11 +556,11 @@ void sub_143e4f890(void *a1, uint32_t a2, struct s_143e4f890_2 *a3)
 
 void sub_143e4f8e0(struct s_143e4f670_0 *a1, struct s_143e4f8e0_1 *a2, uint32_t a3)
 {
-    uint32_t v1;
+    int32_t v1;
 
     *(uint32_u *)a2->f0x70_64 = a3;
     v1 = a2->f0x68_32 - 1;
-    if (v1 > 3) {
+    if (__builtin_expect(!!(v1 > 3), 0)) {
         return;
     }
     switch ((uint64_t)v1) {
@@ -589,7 +589,7 @@ void sub_143e4f930(struct s_143e4f930_0 *a1, uint32_t a2)
     }
     if (v1->f0x18_32 - 3 <= 1) {
         v2 = a1->f0x64_32;
-        if (v2 - 1 > 1) {
+        if (__builtin_expect(!!(v2 - 1 > 1), 0)) {
             v3 = a1->f0x60_32;
             if (v3 == 0) {
                 v4 = 0;

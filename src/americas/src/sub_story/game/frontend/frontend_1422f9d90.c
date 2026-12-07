@@ -19,9 +19,9 @@ void sub_1422f9d90(uint32_t a1, void *a2, struct s_1422f9d90_2 *a3)
         v3 = *(uint32_u *)(a2 + 4);
         v4 = a3->f0x0_64;
         v5 = a3->f0x8_64;
-        if (v4 == 0) {
-            *(uint32_u *)local_28 = v2;
+        if (__builtin_expect(!!(v4 == 0), 0)) {
             *(uint32_u *)&local_28[4] = v3;
+            *(uint32_u *)local_28 = v2;
             ((fn_t)v5)(local_28, v3, v2);
         } else {
             *(uint32_u *)local_28 = v2;

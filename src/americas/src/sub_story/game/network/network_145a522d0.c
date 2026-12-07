@@ -31,7 +31,7 @@ __regs_t sub_145a522d0(struct s_145a522d0_0 *a1)
             v6 = v_fadd32x4(v_shuffle32x4(v5, v5, 0, 2, 4, 6), v_shuffle32x4(v5, v5, 1, 3, 5, 7));
             return __regs(  (uint64_t)rax,   v_fadd32x4(v_shuffle32x4(v6, v6, 0, 2, 4, 6), v_shuffle32x4(v6, v6, 1, 3, 5, 7)));
         }
-        if ((uint8_t)sub_145a52370(rax) != 0) {
+        if (__builtin_expect(!!((uint8_t)sub_145a52370(rax) != 0), 0)) {
             v7 = 1696;
         } else {
             if (rax->f0x698_8 != 1) {

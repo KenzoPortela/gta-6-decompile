@@ -10,7 +10,7 @@ void sub_143210b90(void)
     uint16_t v1;
 
     v1 = *(uint16_u *)&g_148012940;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         sub_145858130(*(uint64_u *)&g_148012930, v1); return;
     }
     return;

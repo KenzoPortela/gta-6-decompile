@@ -12,8 +12,8 @@ uint64_t sub_144083df0(struct s_144083df0_0 *a1, void *a2)
 
     local_8 = rax;
     v1 = a1->f0x1d_8;
-    if ((uint32_t)((uint64_t)v1 - 1) > 4) {
-        if (v1 == 6) {
+    if (__builtin_expect(!!((uint32_t)((uint64_t)v1 - 1) > 4), 0)) {
+        if (__builtin_expect(!!(v1 == 6), 0)) {
             v2 = *(uint64_u *)(a2 + a1->f0x10_64);
             v3 = v2 != 1 ? (uint64_t)&local_8 + v2 : 0;
         } else if (v1 != 0) {

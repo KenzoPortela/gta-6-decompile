@@ -14,7 +14,7 @@ void sub_1452c9000(struct s_1452c9000_0 *a1, void *a2, uint64_t a3)
     } else {
         v2 = v1 < a3;
     }
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         return;
     }
     sub_1452c9040(((uint32_t)((uint64_t)*(uint8_t *)(a1->f0x30_64 + a3) * 3) << 3) + a1->f0x0_64, a2); return;

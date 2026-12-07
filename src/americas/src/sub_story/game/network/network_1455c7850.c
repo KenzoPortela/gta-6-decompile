@@ -23,8 +23,8 @@ void sub_1455c7850(struct s_1455c7850_0 *a1, uint16_t a2, void *a3, void *a4)
     v5 = v2 - v3;
     v6 = (uint32_t)v_fcmp_olt32x4((uint128_t)as_u32(v5), 0) | (uint32_t)v_fcmp_olt32x4((uint128_t)as_u32(v4), (uint128_t)as_u32(v5));
     v7 = v5 - v4;
-    if (!(0.0f > v5) || !(0.0f > v7)) {
-        if ((v6 & 1) != 0) {
+    if (__builtin_expect(!!(!(0.0f > v5) || !(0.0f > v7)), 0)) {
+        if (__builtin_expect(!!((v6 & 1) != 0), 0)) {
             if (!(1e-6f >= f32_max_x86(as_f32(as_u32(v5) ^ 0x80000000), v5)) && !(1e-6f >= f32_max_x86(as_f32(as_u32(v7) ^ 0x80000000), v7))) {
                 v8 = v3 / v4;
                 v9 = f32_to_i32_trunc(v8);
@@ -90,7 +90,7 @@ void sub_1455c7850(struct s_1455c7850_0 *a1, uint16_t a2, void *a3, void *a4)
     }
     if (((uint8_t)((uint32_t)v_fcmp_ugt32x4(0xb58637bd, (uint128_t)as_u32(v5)) & (uint32_t)v_fcmp_ugt32x4(0xb58637bd, (uint128_t)as_u32(v7))) & v6 & 1) == 0) {
         v13 = a1->f0x0_f32;
-        if (v13 >= v5) {
+        if (__builtin_expect(!!(v13 >= v5), 1)) {
             v19 = a1->f0x4_f32;
             goto L_b9;
         }
@@ -163,7 +163,7 @@ L_b8:
     v34 = *(float_u *)(v32 + 4);
     v19 = f32_fma(as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(v33 == v23), u128(0x3f8000003f800000, 0x3f8000003f800000), (uint128_t)as_u32((v5 - v33) / (v23 - v33)))), *(float_u *)(v21 + 4) - v34, v34);
 L_b9:
-    if (v13 >= v2) {
+    if (__builtin_expect(!!(v13 >= v2), 0)) {
         v35 = a1->f0x4_f32;
     } else if (a2 == 1) {
         v35 = *(float_u *)((void *)a1 + ((uint64_t)((uint32_t)a2 - 1) << 4) + 4);

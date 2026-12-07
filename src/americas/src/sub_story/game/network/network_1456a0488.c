@@ -27,7 +27,7 @@ void sub_1456a0488(void *a1, void *a2, uint32_t a3)
         v8 = v8 | (*(uint128_u *)(v4 + 96) & v12);
         v9 = v9 | (*(uint128_u *)(v4 + 112) & v12);
         v10 = v10 | (*(uint128_u *)(v4 + 128) & v12);
-        if (v11 != 1) {
+        if (__builtin_expect(!!(v11 != 1), 0)) {
             v3 = v_add32x4(v3, u128(0x100000001, 0x100000001));
             v4 = v4 + 296;
             v11 = v11 - 1;

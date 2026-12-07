@@ -22,8 +22,8 @@ void sub_14006e3d0(struct s_14006e3d0_0 *a1, struct s_14006e3d0_1 *a2, void *a3)
     v5 = ((v4 >> 33) ^ v4) * 0xc4ceb9fe1a85ec53;
     v6 = (v5 >> 33) ^ v5;
     v7 = (void *)a1->f0x8_64;
-    v8 = (uint8_t)v6 & 0x7f;
     v9 = (v6 >> 7) & v3;
+    v8 = (uint8_t)v6 & 0x7f;
     for (;;) {
         v10 = v7 + (uint64_t)v9 * 1808;
         v11 = *(uint128_t *)v10;
@@ -70,8 +70,8 @@ void sub_14006e3d0(struct s_14006e3d0_0 *a1, struct s_14006e3d0_1 *a2, void *a3)
         *(uint8_t *)(v10 + v23) = v8;
         a1->f0x4_32 = a1->f0x4_32 + 1;
         v24 = (v9 << 4) | v23;
-        v25 = (void *)a1->f0x8_64;
         v26 = a1->f0x0_32 << 4;
+        v25 = (void *)a1->f0x8_64;
         if (v24 == v26) {
             v27 = v24;
         } else {

@@ -10,7 +10,7 @@ int8_t sub_1455d5150(struct s_1455d5150_0 *a1, struct s_1455d5150_1 *a2)
     uint64_t v2, v3;
     bool v4;
 
-    if (a2->f0x13_8 <= 1) {
+    if (__builtin_expect(!!(a2->f0x13_8 <= 1), 1)) {
         return 0;
     }
     v1 = a1->f0xc_32;

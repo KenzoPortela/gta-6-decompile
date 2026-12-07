@@ -11,10 +11,10 @@ void *sub_1455d5190(void *a1)
     uint64_t local_8;
 
     local_8 = rax;
-    v1 = *(uint64_u *)&g_14abce178;
     local_8 = (uint64_t)a1;
+    v1 = *(uint64_u *)&g_14abce178;
     v2 = v1 + 0x1fffff;
-    if (v1 <= (uint64_t)a1) {
+    if (__builtin_expect(!!(v1 <= (uint64_t)a1), 0)) {
         v3 = v2 >= (uint64_t)a1;
     } else {
         v3 = 0;

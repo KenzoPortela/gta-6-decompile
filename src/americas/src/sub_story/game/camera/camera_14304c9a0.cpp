@@ -34,15 +34,15 @@ void sub_14304ca30(struct class_1463be4b0 *a1, uint16_t a2)
 {
     uint32_t v1;
 
-    if (a2 == 0) {
-        if (a1->f0x128_32 != 0) {
-            a1->f0x128_32 = 0;
-        }
-    } else {
+    if (!(a2 == 0)) {
         v1 = a2 + *(uint32_u *)&g_149e40a5c;
         if (a1->f0x128_32 != v1) {
             a1->f0x128_32 = v1;
             return;
+        }
+    } else {
+        if (a1->f0x128_32 != 0) {
+            a1->f0x128_32 = 0;
         }
     }
     return;
@@ -60,11 +60,11 @@ struct class_1463be4b0 *class_1463be4b0::vf4()
     struct class_1463be4b0 *v13;
 
     v1 = this->f0x128_32;
-    if (v1 == 0) {
-        v2 = 0;
-    } else {
+    if (!(v1 == 0)) {
         v3 = *(uint32_u *)&g_149e40a5c - v1;
         v2 = ~(v3 >> 31) & v3;
+    } else {
+        v2 = 0;
     }
     v4 = ((struct class_146628a10 *)(*(ptr_u *)&g_14ab56668));
     v5 = v4->f0x20_64;

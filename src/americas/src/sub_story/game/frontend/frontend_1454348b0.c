@@ -21,7 +21,7 @@ void sub_1454348b0(struct s_1454348b0_0 *a1)
         v3 = v2->f0x8_64 + (uint64_t)v1 * 56 + 8;
         v4 = a1->f0x0_64;
         v5 = a1->f0x8_64;
-        if (v4 == 0) {
+        if (__builtin_expect(!!(v4 == 0), 0)) {
             ((fn_t)v5)(v3);
         } else {
             ((fn_t)v5)(v4, v3);

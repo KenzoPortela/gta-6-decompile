@@ -25,7 +25,7 @@ void sub_140294db0(struct s_140294db0_0 *a1, void *a2, uint64_t a3)
     VCALL(a2, 53)(a2, a1->f0x50_64, 1);
     VCALL(a2, 39)(a2, *(uint16_u *)&g_147c82136, a1->f0x30_64);
     VCALL(a2, 39)(a2, *(uint16_u *)&g_147c82138, a1->f0x50_64);
-    if (a3 == 0) {
+    if (__builtin_expect(!!(a3 == 0), 0)) {
         VCALL(a2, 62)(a2, a1->f0x88_64, 5);
         VCALL(a2, 62)(a2, a1->f0x78_64, 5);
         VCALL(a2, 18)(a2, *(uint16_u *)&g_147c82146, a1->f0x78_64);

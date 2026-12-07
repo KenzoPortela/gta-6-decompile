@@ -37,8 +37,8 @@ uint64_t sub_14112da20(struct s_14112da20_0 *a1, void *a2, uint8_t a3, uint32_t 
         if (v2 > 31) {
             return sub_144d9dab0(v1);
         }
-        a1->f0x208_32 = v2 + 1;
         v3 = (void *)a1 + ((int64_t)v2 << 4) + 8;
+        a1->f0x208_32 = v2 + 1;
     } else {
         v4 = a1->f0x250_32;
         if (v4 > 3) {

@@ -21,7 +21,7 @@ void sub_141d67710(struct s_141d67710_0 *a1)
         v3 = *(uint64_u *)(v1->f0x8_64 + ((uint64_t)v2 << 4) + 8);
         v4 = a1->f0x0_64;
         v5 = a1->f0x8_64;
-        if (v4 == 0) {
+        if (__builtin_expect(!!(v4 == 0), 1)) {
             ((fn_t)v5)(v3);
         } else {
             ((fn_t)v5)(v4, v3);

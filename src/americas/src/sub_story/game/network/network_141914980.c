@@ -40,7 +40,7 @@ void sub_141914980(struct s_141914980_0 *a1, struct s_141914980_1 *a2)
 
     sub_140622f40(a1, a2);
     v1 = (struct s_141914b70_0 *)a1->f0x80_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v2 = (struct s_141914980_34 *)a2->f0x18_64;
         sub_141914b60(&local_80);
         v3 = VCALL(v2, 0)(v2, &local_80);
@@ -92,8 +92,8 @@ float sub_141914b70(struct s_141914b70_0 *a1, void *a2, uint8_t a3)
     uint64_t v6;
     uint128_t local_38;
 
-    v1 = (struct s_141914c50_0 *)a1->f0x0_64;
     local_38 = *(uint128_t *)a2;
+    v1 = (struct s_141914c50_0 *)a1->f0x0_64;
     v2 = sub_141914c50(v1, &local_38, a3);
     if ((int16_t)a1->f0x1c_16 < 1) {
         a1->f0x10_32 = v2;
@@ -144,8 +144,8 @@ float sub_141914c50(struct s_141914c50_0 *a1, void *a2, uint8_t a3)
     if (a3 != 4) {
         v2 = as_u32(v1);
     } else {
-        v3 = a1->f0xc_f32;
         v4 = a1->f0x8_f32;
+        v3 = a1->f0xc_f32;
         v5 = a1->f0x0_f32;
         v6 = v_fadd32x4(u128(0xbf000000bf000000, 0xbf000000bf000000), *(uint128_u *)a2);
         v7 = v_fmul32x4(v6, v6);

@@ -40,9 +40,9 @@ uint64_t sub_14534a8f0(struct s_14534a8f0_0 *a1, uint128_t a2)
     } else {
         v15 = as_f32((uint32_t)a2);
     }
-    if (v3 > as_f32((uint32_t)a2)) {
+    if (__builtin_expect(!!(v3 > as_f32((uint32_t)a2)), 0)) {
         v16 = sub_140626670(v3, v5);
-        if (((!f32_lessgreater(as_f32((uint32_t)v10), as_f32((uint32_t)v14)) & !f32_unordered(as_f32((uint32_t)v10), as_f32((uint32_t)v14))) | (uint8_t)v16) == 0) {
+        if (__builtin_expect(!!(((!f32_lessgreater(as_f32((uint32_t)v10), as_f32((uint32_t)v14)) & !f32_unordered(as_f32((uint32_t)v10), as_f32((uint32_t)v14))) | (uint8_t)v16) == 0), 0)) {
             v17 = as_f32((uint32_t)v14) - as_f32((uint32_t)v10);
             v18 = as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= v17), 0x40490fdb, 0xc0490fdb));
             v19 = fmodf(v18 + v17, 6.2831855f);

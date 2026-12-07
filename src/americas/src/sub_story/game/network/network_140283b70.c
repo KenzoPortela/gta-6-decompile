@@ -12,7 +12,7 @@ uint64_t sub_140283b80(uint64_t a1, void *a2)
 {
     uint64_t v1;
 
-    if (a1 == 0) {
+    if (__builtin_expect(!!(a1 == 0), 0)) {
         v1 = VCALL(a2, 3)(a2);
         a1 = *(uint64_u *)(*(uint64_u *)(v1 + ((uint64_t)*(uint8_t *)(v1 + *(uint8_t *)&g_14abc3b60 + 192) << 3) + 16) + 32);
     }

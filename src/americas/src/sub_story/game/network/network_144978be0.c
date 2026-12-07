@@ -24,7 +24,7 @@ void sub_144978be0(void *a1, void *a2, void *a3)
         v8 = v6->f0x14_32;
         v9 = v7->f0x14_32;
         v10 = v8 > 3;
-        if (v10 || v8 == 2) {
+        if (__builtin_expect(!!(v10 || v8 == 2), 0)) {
             if (v9 <= 3 && v9 != 2) goto L_b24;
             if (v8 != 3) goto L_144978c7c;
         }
@@ -74,8 +74,8 @@ L_b24:
         v25 = v23->f0x14_32;
         v26 = v24->f0x14_32;
         v27 = v25 > 3;
-        if (v27 || v25 == 2) {
-            if (v26 <= 3 && v26 != 2) {
+        if (__builtin_expect(!!(v27 || v25 == 2), 0)) {
+            if (__builtin_expect(!!(v26 <= 3 && v26 != 2), 1)) {
                 return;
             }
             if (v25 != 3) goto L_144978d78;
@@ -137,11 +137,11 @@ L_b47:
     } else {
         v38 = (struct s_144978be0_33 *)v19->f0x8_64;
         v39 = (struct s_144978be0_33 *)v35->f0x8_64;
-        v40 = v38->f0x14_32;
         v41 = v39->f0x14_32;
+        v40 = v38->f0x14_32;
         v42 = v40 > 3;
-        if (v42 || v40 == 2) {
-            if (v41 <= 3 && v41 != 2) {
+        if (__builtin_expect(!!(v42 || v40 == 2), 0)) {
+            if (__builtin_expect(!!(v41 <= 3 && v41 != 2), 1)) {
                 return;
             }
             if (v40 != 3) goto L_144978e78;

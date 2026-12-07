@@ -14,12 +14,12 @@ void sub_141b89d10(void *a1, uint32_t a2)
 
     v1 = *(ptr_u *)&g_148d47520;
     v2 = v1->f0x10_32;
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 0)) {
         v3 = (void *)v1->f0x18_64;
         v4 = v2 << 4;
     } else {
-        v3 = (void *)v1->f0x18_64;
         v5 = v2 - 1;
+        v3 = (void *)v1->f0x18_64;
         v6 = (uint8_t)a2 & 0x7f;
         v7 = a2 >> 7;
         for (;;) {
@@ -27,7 +27,7 @@ void sub_141b89d10(void *a1, uint32_t a2)
             v9 = v3 + (uint64_t)v8 * 144;
             v10 = *(uint128_t *)v9;
             v11 = movemask8x16(v_eq8x16(v10, v_shuffle8x16(v6, v6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
-            if (v11 != 0) {
+            if (__builtin_expect(!!(v11 != 0), 0)) {
                 v12 = (uint16_t)v11;
                 do {
                     v13 = ctz32(v12);

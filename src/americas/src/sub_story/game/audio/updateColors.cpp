@@ -24,7 +24,7 @@ uint64_t class_1461a2f00::vf25()
 
     v1 = (struct s_140938940_0 *)((struct class_146209ce0 *)((struct class_146209ce0 *)this))->vf113();
     v2 = sub_14530d6f0(v1);
-    if ((uint8_t)v2 == 0) {
+    if (__builtin_expect(!!((uint8_t)v2 == 0), 1)) {
         return v2;
     }
     v3 = ((struct s_140938880_32 *)(*(ptr_u *)&g_1474f8b20));
@@ -77,7 +77,7 @@ uint64_t sub_1409389a0(struct s_1409389a0_0 *a1)
     uint8_t local_28[24];
 
     v1 = sub_14530d6f0(a1);
-    if ((uint8_t)v1 != 0) {
+    if (__builtin_expect(!!((uint8_t)v1 != 0), 1)) {
         ((struct class_1461acf50 *)((struct class_1461acf50 *)local_28))->ctor(*(uint32_u *)(a1->f0x8_64 + 20));
         v1 = sub_1406c5270(a1);
     }

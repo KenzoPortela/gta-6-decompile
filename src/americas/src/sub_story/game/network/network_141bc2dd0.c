@@ -20,10 +20,10 @@ int8_t sub_141bc2de0(uint8_t a1, struct s_141bc2de0_1 *a2, struct s_141bc2de0_2 
 {
     uint64_t rdi;
     struct s_141bc2de0_32 *v1, *v42;
-    uint16_t v2, v3, v32, v36, v37, v41;
+    int16_t v2, v3, v32, v36, v37, v41;
     uint8_t v4, v7, v26, v28, v43;
-    uint32_t v5, v15, v19, v30, v31, v35, v40, v49;
-    int32_t v6, v9, v14, v16, v18, v20, v22, v23;
+    int32_t v5, v15, v19, v30, v31, v35, v40, v49;
+    uint32_t v6, v9, v14, v16, v18, v20, v22, v23;
     int64_t v8, v10, v12, v44, v59;
     void *v11, *v33, *v34, *v38, *v39, *v51, *v55;
     uint64_t v13, v17, v21, v24, v25, v27, v29, v45, v46, v47, v48, v50, v52, v53, v54, v56, v57, v58,
@@ -36,7 +36,7 @@ int8_t sub_141bc2de0(uint8_t a1, struct s_141bc2de0_1 *a2, struct s_141bc2de0_2 
 
     *(uint64_u *)&local_178[112] = sub_141b56030(a1);
     v1 = (struct s_141bc2de0_32 *)sub_140051b60(a4);
-    if (((a1 != 1) & (v1 == NULL)) != 0) {
+    if (__builtin_expect(!!(((a1 != 1) & (v1 == NULL)) != 0), 0)) {
         return 0;
     }
     v2 = a5;
@@ -49,7 +49,7 @@ int8_t sub_141bc2de0(uint8_t a1, struct s_141bc2de0_1 *a2, struct s_141bc2de0_2 
     v4 = a6;
     v5 = (rdi & 0xffffffffffffff00) | v4;
     v6 = a2->f0x0_32;
-    if (v6 < 1) {
+    if (__builtin_expect(!!(v6 < 1), 0)) {
         v7 = v5;
         v8 = (uint32_t)v6;
         v9 = 0;
@@ -141,7 +141,7 @@ int8_t sub_141bc2de0(uint8_t a1, struct s_141bc2de0_1 *a2, struct s_141bc2de0_2 
             v33 = (void *)a3->f0x10_64;
             v34 = (void *)sub_144d9c140(8, (int64_t)(int32_t)v30 << 3);
             ((uint64_t (*)(FD_ANYARGS))memcpy)(v34, v33, (uint32_t)v32 << 3,   &v1);
-            if (v33 != NULL) {
+            if (__builtin_expect(!!(v33 != NULL), 0)) {
                 ((void (*)(FD_ANYARGS))sub_144d9c130)(v33,   &v1);
             }
             a3->f0x1a_16 = v30;
@@ -158,7 +158,7 @@ int8_t sub_141bc2de0(uint8_t a1, struct s_141bc2de0_1 *a2, struct s_141bc2de0_2 
             v38 = (void *)a3->f0x0_64;
             v39 = (void *)sub_144d9c140(8, (int64_t)(int32_t)v31 << 3);
             ((uint64_t (*)(FD_ANYARGS))memcpy)(v39, v38, (uint32_t)v37 << 3,   &v1);
-            if (v38 != NULL) {
+            if (__builtin_expect(!!(v38 != NULL), 0)) {
                 ((void (*)(FD_ANYARGS))sub_144d9c130)(v38,   &v1);
             }
             a3->f0xa_16 = v31;
@@ -184,7 +184,7 @@ int8_t sub_141bc2de0(uint8_t a1, struct s_141bc2de0_1 *a2, struct s_141bc2de0_2 
             v8 = a2->f0x0_32;
         }
         a3->f0x28_16 = v31;
-        if ((int32_t)v8 < 1) {
+        if (__builtin_expect(!!((int32_t)v8 < 1), 1)) {
             v43 = 1;
             a3->f0x30_8 = v43;
             return 1;

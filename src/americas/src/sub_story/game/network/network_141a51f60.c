@@ -28,8 +28,8 @@ void sub_141a51fe0(uint32_t a1)
 
     v1 = *(uint32_u *)&g_1475919cc;
     if (v1 != *(uint32_u *)&g_1475919c8) {
-        v2 = *(uint32_u *)&g_14abbef40;
         *(uint32_u *)&g_1475919cc = v1 + 1;
+        v2 = *(uint32_u *)&g_14abbef40;
         *(uint32_u *)(g_1475919d0 + ((uint64_t)v1 << 3)) = a1;
         *(uint32_u *)(g_1475919d0 + ((uint64_t)v1 << 3) + 4) = v2;
     }
@@ -69,7 +69,7 @@ void sub_141a520a0(struct s_141a520a0_0 *a1, uint32_t a2, float a3, float a4, ui
         v5 = a1->f0x348_32;
         for (;;) {
             v6 = *(uint32_u *)(a1->f0x350_64 + ((uint64_t)((uint32_t)v5 & v4) << 2));
-            if (v6 != (uint32_t)v5) {
+            if (__builtin_expect(!!(v6 != (uint32_t)v5), 1)) {
                 v7 = a1->f0x348_32;
                 if (v6 < (uint32_t)v5) break;
                 v5 = v7;

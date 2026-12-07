@@ -14,7 +14,7 @@ void sub_1455d4520(struct s_1455d4520_0 *a1, void *a2, void *a3, uint64_t a4)
     uint8_t v5, v6, v8;
     uint16_t v7;
 
-    if (a1->f0x4_32 == 0) {
+    if (__builtin_expect(!!(a1->f0x4_32 == 0), 1)) {
         return;
     }
     v1 = 0;
@@ -27,7 +27,7 @@ void sub_1455d4520(struct s_1455d4520_0 *a1, void *a2, void *a3, uint64_t a4)
         *(ptr_u *)((void *)v3 + ((uint64_t)v6 << 3) + 8) = v4;
         v7 = atomic_add16((uint64_t)&v4->f0x8_16, 1);
         v8 = v3->f0xa_8;
-        if (v8 == 0) {
+        if (__builtin_expect(!!(v8 == 0), 0)) {
             v9 = 0;
         } else {
             v10 = v8;

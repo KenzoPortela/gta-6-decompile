@@ -5,7 +5,7 @@
 
 void sub_140bdd980(uint32_t a1, void *a2)
 {
-    uint16_t v1;
+    int16_t v1;
     void *v2, *v3;
     uint64_t v4, v5;
 

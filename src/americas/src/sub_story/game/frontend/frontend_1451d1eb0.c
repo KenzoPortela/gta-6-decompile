@@ -31,7 +31,7 @@ int32_t sub_1451d1f00(uint64_t a1)
     uint32_t v2;
 
     v1 = sub_1451d1f20(a1);
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         v2 = 0xffffffff;
     } else {
         v2 = *(uint32_u *)v1;
@@ -41,7 +41,7 @@ int32_t sub_1451d1f00(uint64_t a1)
 
 void *sub_1451d1f20(uint64_t a1)
 {
-    uint32_t v1, v3, v5, v8, v10, v11, v14, v16, v17, v18;
+    int32_t v1, v3, v5, v8, v10, v11, v14, v16, v17, v18;
     void *v2, *v12, *v15;
     bool v4;
     uint64_t v6, v7;

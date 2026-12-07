@@ -5,7 +5,7 @@
 int8_t class_1463d19d0__vf15(uint64_t a1, int32_t a2)
 {
     if (a2 > -204117357) {
-        if (a2 < 537934897) {
+        if (__builtin_expect(!!(a2 < 537934897), 1)) {
             if (a2 < 43374840) {
                 if (a2 == -204117356 || a2 == -166893524 || a2 == -63145418) {
                     return 1;
@@ -18,7 +18,7 @@ int8_t class_1463d19d0__vf15(uint64_t a1, int32_t a2)
                 return 1;
             }
         } else if (a2 > 1636522063) {
-            if (a2 > 1811388907) {
+            if (__builtin_expect(!!(a2 > 1811388907), 0)) {
                 if (a2 == 1811388908 || a2 == 1957030063) {
                     return 1;
                 }
@@ -45,7 +45,7 @@ int8_t class_1463d19d0__vf15(uint64_t a1, int32_t a2)
             return 1;
         }
     } else if (a2 > -687001341) {
-        if (a2 > -510179817) {
+        if (__builtin_expect(!!(a2 > -510179817), 0)) {
             if (a2 == -510179816 || a2 == -395480796) {
                 return 1;
             }

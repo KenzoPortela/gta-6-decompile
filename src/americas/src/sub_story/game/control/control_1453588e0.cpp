@@ -7,7 +7,7 @@
 
 void class_14670ab60::vf41(uint64_t a2, uint32_t a3)
 {
-    if (a3 == 5) {
+    if (__builtin_expect(!!(a3 == 5), 1)) {
         if (*(uint8_t *)&g_14ab5cdb1 == 1) {
             sub_140657910(this); return;
         }

@@ -24,7 +24,7 @@ void sub_1421092b0(struct class_1466605f0 *a1)
             v5 = (struct s_1421092b0_32 *)a1->f0x5f0_64;
             v6 = (uint128_t)(uint32_t)-(int32_t)(0.0f < v4) & insert128(xmm0, as_u32(v3 / (v4 * 30.0f)), 0, 32);
             v7 = as_f32((uint32_t)v6) + v5->f0xa0_f32;
-            if (v5->f0x50_f32 > as_f32((uint32_t)(~insert128(v6, (uint32_t)-(int32_t)(v7 < 0.0f), 0, 32) & insert128(0x3f800000, as_u32(f32_min_x86(1.0f, v7)), 0, 32)))) {
+            if (__builtin_expect(!!(v5->f0x50_f32 > as_f32((uint32_t)(~insert128(v6, (uint32_t)-(int32_t)(v7 < 0.0f), 0, 32) & insert128(0x3f800000, as_u32(f32_min_x86(1.0f, v7)), 0, 32)))), 0)) {
                 a1->f0xa9f_8 = a1->f0xa9f_8 | 0x20;
             }
         }

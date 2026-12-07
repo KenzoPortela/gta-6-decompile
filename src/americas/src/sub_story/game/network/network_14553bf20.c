@@ -13,7 +13,7 @@ uint64_t sub_14553bf20(uint32_t a1)
     uint8_t v8;
     void *v9;
 
-    if (a1 == 0x1ffff) {
+    if (__builtin_expect(!!(a1 == 0x1ffff), 0)) {
         return 0;
     }
     v1 = *(ptr_u *)&g_14abbe2e8;

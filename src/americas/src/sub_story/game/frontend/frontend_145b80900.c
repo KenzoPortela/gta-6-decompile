@@ -19,8 +19,8 @@ void sub_145b80900(void)
     *(uint8_t *)&g_14abcd898 = 0;
     *(uint128_u *)&g_14abcd878 = 0;
     *(uint32_u *)&g_14abcd888 = 0;
-    *(uint64_u *)&g_14abcd8b0 = 127;
     *(uint64_u *)&g_14abcd8a8 = 0xffffffff00000000;
+    *(uint64_u *)&g_14abcd8b0 = 127;
     *(uint32_u *)&g_14abcd8b8 = 0;
     *(uint32_u *)&g_14abcd8c4 = 1000;
     *(uint64_u *)&g_14abcd8c8 = 0;

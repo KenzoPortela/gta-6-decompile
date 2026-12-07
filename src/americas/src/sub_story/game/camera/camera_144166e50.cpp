@@ -148,8 +148,8 @@ void sub_144167120(struct s_144167120_0 *a1)
             if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 16))(v2)   == 0) {
                 v3 = (struct s_144167120_33 *)a1->f0x0_64;
                 v4 = v3->f0x50_f32;
-                v5 = *(uint64_u *)&g_146df5b88;
                 v6 = (v3->f0x54_f32 - v4) * 3.051851e-5f;
+                v5 = *(uint64_u *)&g_146df5b88;
                 v7 = (uint64_t)(uint32_t)v5 * 0x5cdcfaa7 + (v5 >> 32);
                 *(uint64_u *)&g_146df5b88 = v7;
                 sub_1441671b0(((struct s_1441671b0_0 *)(v2)), f32_fma((float)(int32_t)((uint32_t)v7 & 0x7fff), v6, v4)); return;
@@ -269,7 +269,7 @@ int32_t sub_144167360(struct s_144167360_0 *a1)
 
 int8_t sub_1441673e0(struct s_1441673e0_0 *a1, uint8_t a2)
 {
-    if (((a1 != NULL) & a2) != 1) {
+    if (__builtin_expect(!!(((a1 != NULL) & a2) != 1), 0)) {
         return 0;
     }
     return (a1->f0x34_8 & 8) >> 3;

@@ -62,7 +62,7 @@ struct class_1465ba0c0 *class_1465ba0c0::ctor(struct class_146647120 *a2)
 struct class_1465c0640 *class_1465c0640::ctor(struct class_146647120 *a2)
 {
     void *v1, *v2, *v3, *v4, *v6, *v7, *v8;
-    uint32_t v5;
+    int32_t v5;
     struct s_14580fca0_1 *v9;
 
     ((struct class_1465bed50 *)((struct class_1465bed50 *)this))->ctor(a2);

@@ -5,7 +5,7 @@
 
 uint64_t class_14653d6c0::vf1()
 {
-    uint32_t v1, v2, v3, v4;
+    int32_t v1, v2, v3, v4;
     uint64_t v5;
 
     v1 = this->f0x20_32;

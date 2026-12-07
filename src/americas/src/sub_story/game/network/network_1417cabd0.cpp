@@ -40,7 +40,7 @@ int32_t sub_1417cac30(struct s_1417cac30_0 *a1, float a2)
     uint64_t v5;
 
     v1 = a1->f0x1da8_32;
-    if (v1 <= 0) {
+    if (__builtin_expect(!!(v1 <= 0), 1)) {
         return 0;
     }
     v2 = *(uint32_u *)&g_14abbef40;

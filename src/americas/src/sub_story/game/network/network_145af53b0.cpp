@@ -115,8 +115,8 @@ struct class_14654d200 *class_14654d200::ctor()
     self->f0x2b8_64 = (uint64_t)&self->f0x58_64;
     self->f0xf8_64 = (uint64_t)&self->f0x58_64;
     self->f0x58_64 = (uint64_t)&self->f0xf0_64;
-    self->f0x190_64 = (uint64_t)&self->f0xf0_64;
     self->f0xf0_64 = (uint64_t)&self->f0x188_64;
+    self->f0x190_64 = (uint64_t)&self->f0xf0_64;
     self->f0x220_64 = (uint64_t)&self->f0x2b8_64;
     self->f0x228_64 = (uint64_t)&self->f0x188_64;
     self->f0x2c0_64 = (uint64_t)&self->f0x220_64;

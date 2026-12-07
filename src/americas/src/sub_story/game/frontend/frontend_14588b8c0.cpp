@@ -97,7 +97,7 @@ void sub_14588b8e0(struct s_14588b8e0_0 *a1)
     }
     v11 = ((char *)(v10)) + v8 * v7->f0x8_32;
     v12 = a1->f0xd0c_8;
-    if ((v12 & 1) != 0) {
+    if (__builtin_expect(!!((v12 & 1) != 0), 1)) {
         sub_14588b9c0(v2, ((struct s_1400016d0_33 *)(v11)), a1->f0xd08_32); return;
     }
     if ((v12 & 2) != 0) {
@@ -295,7 +295,7 @@ void sub_14588bdc0(struct class_146281cb0 *a1)
             v5 = (struct s_14588bdc0_33 *)sub_144f3aef0(v2->f0x9c_32);
             if (v5 != NULL) {
                 v6 = (struct s_14588bdc0_34 *)sub_14112c960(v5, 0);
-                if (v6 != NULL && v6->f0x100_8 == 1) {
+                if (__builtin_expect(!!(v6 != NULL && v6->f0x100_8 == 1), 0)) {
                     sub_1419612a0(v5->f0x8_64, (uint32_t)v3);
                 }
             }

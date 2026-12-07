@@ -143,11 +143,11 @@ void class_14639a848::sub_142f61880(uint32_t a2)
         v4 = (v1 > 1 ? v1 >> 1 : 1) + v1;
         v2 = (void *)sub_144d9c140(4, (uint64_t)v4 << 2);
         v5 = this->f0xc_32;
-        if (v5 != 0) {
+        if (__builtin_expect(!!(v5 != 0), 0)) {
             memcpy(v2, ((void *)(this->f0x10_64)), (uint64_t)v5 << 2);
         }
         v6 = this->f0x10_64;
-        if (v6 != 0) {
+        if (__builtin_expect(!!(v6 != 0), 0)) {
             sub_144d9c130(v6);
         }
         this->f0x10_64 = (uint64_t)v2;
@@ -194,7 +194,7 @@ void class_14639aa60::vf2(uint64_t a2)
     struct s_142209460_0 *v1;
     void *v2;
 
-    if ((uint32_t)a2 == 1) {
+    if (__builtin_expect(!!((uint32_t)a2 == 1), 0)) {
         sub_142ad03d0(((struct s_142ad03d0_0 *)(*(uint64_u *)&g_14a922f90)), ((struct s_14105c640_32 *)(((char *)((void *)this)) + 344)));
         sub_144ec8b40();
         v1 = (struct s_142209460_0 *)sub_1458a6500();
@@ -1138,7 +1138,7 @@ void class_14639a9e0::ctor()
             if (v22 == NULL) continue;
             v23 = atomic_cas64((uint64_t)&v22->f0x20_64, (uint64_t)&self->f0x78_64, 0);
             v24 = (uint64_t)&self->f0x78_64 == v23;
-            if ((uint64_t)&self->f0x78_64 == (v24 ? (uint64_t)&self->f0x78_64 : v23)) {
+            if (__builtin_expect(!!((uint64_t)&self->f0x78_64 == (v24 ? (uint64_t)&self->f0x78_64 : v23)), 0)) {
                 v25 = (struct s_142f62870_41 *)self->f0x90_64;
                 for (; v25 != NULL; v25 = ((struct s_142f62870_41 *)(v25->f0x0_64))) {
                     v26 = (struct s_142f62870_42 *)v25->f0x8_64;
@@ -1187,7 +1187,7 @@ void class_14639a9e0::ctor()
             if (v33 == NULL) continue;
             v34 = atomic_cas64((uint64_t)&v33->f0x20_64, (uint64_t)&self->f0x58_64, 0);
             v35 = (uint64_t)&self->f0x58_64 == v34;
-            if ((uint64_t)&self->f0x58_64 == (v35 ? (uint64_t)&self->f0x58_64 : v34)) {
+            if (__builtin_expect(!!((uint64_t)&self->f0x58_64 == (v35 ? (uint64_t)&self->f0x58_64 : v34)), 0)) {
                 v36 = (struct s_142f62870_47 *)self->f0x70_64;
                 for (; v36 != NULL; v36 = ((struct s_142f62870_47 *)(v36->f0x0_64))) {
                     v37 = (struct s_142f62870_48 *)v36->f0x8_64;

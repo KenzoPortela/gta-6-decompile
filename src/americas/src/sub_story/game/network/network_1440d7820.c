@@ -27,7 +27,7 @@ void sub_1440d7820(struct s_1440d7820_0 *a1, void *a2)
     v6 = v5 >> 3;
     if ((uint32_t)(v5 >> 3) != -1) {
         v7 = v1 - 1;
-        if (v7 != (uint32_t)(v5 >> 3)) {
+        if (__builtin_expect(!!(v7 != (uint32_t)(v5 >> 3)), 0)) {
             *(uint64_u *)(v2 + ((uint64_t)(uint32_t)(v5 >> 3) << 3)) = *(uint64_u *)(v2 + ((uint64_t)v7 << 3));
             v6 = a1->f0x3c_32 - 1;
         }

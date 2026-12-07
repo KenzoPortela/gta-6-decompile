@@ -5,7 +5,7 @@
 
 void *sub_145813350(uint8_t a1)
 {
-    if (a1 > 4) {
+    if (__builtin_expect(!!(a1 > 4), 0)) {
         return (void *)&g_14678d1bb;
     }
     return *(ptr_u *)(g_1463dd0e0 + ((uint64_t)a1 << 3));

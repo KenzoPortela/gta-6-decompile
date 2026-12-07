@@ -7,7 +7,7 @@ uint64_t sub_1406d72a0(uint64_t a1, struct s_1406d72a0_1 *a2, uint32_t a3)
 {
     struct s_1406d72a0_32 *v1;
 
-    if (a3 == 1) {
+    if (__builtin_expect(!!(a3 == 1), 1)) {
         return a2->f0x18_64;
     }
     if (a3 == 0) {

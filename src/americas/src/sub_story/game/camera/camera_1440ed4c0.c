@@ -102,7 +102,7 @@ void sub_1440ed4c0(struct s_1440ed4c0_0 *a1)
 void sub_1440ed660(void *a1)
 {
     void *v1, *v4, *v7;
-    uint16_t v2;
+    int16_t v2;
     uint64_t v3, v5, v6, v8, v9, v10;
 
     v1 = *(ptr_u *)&g_1499aa7d0;

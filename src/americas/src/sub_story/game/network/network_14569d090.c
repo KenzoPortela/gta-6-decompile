@@ -18,8 +18,8 @@ void sub_14569d090(struct s_14569d090_0 *a1, struct s_14569d090_1 *a2, struct s_
     v3 = a2->f0x10_64;
     v4 = a2->f0x18_64;
     v5 = a3->f0x0_64;
-    v6 = a3->f0x8_64;
     v7 = a3->f0x10_64;
+    v6 = a3->f0x8_64;
     v8 = a3->f0x18_64;
     v9 = v5 << 1;
     v10 = add_carry_u64(v5, v5);

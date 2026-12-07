@@ -13,7 +13,7 @@ int8_t sub_145a637a0(void *a1, uint16_t a2, uint32_t a3)
 int32_t sub_145a637c0(void *a1, uint16_t a2, uint32_t a3)
 {
     void *v1;
-    int64_t v2, v4;
+    uint64_t v2, v4;
     uint32_t v3;
 
     v1 = a1 + (uint64_t)a2 * 24;

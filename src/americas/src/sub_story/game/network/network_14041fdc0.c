@@ -17,8 +17,8 @@ void sub_14041fdc0(void *a1)
     }
     v2 = v1->f0x8_64;
     v3 = v2 + 1;
-    v4 = (void *)v1 + 16;
     v5 = v3 + (v2 == -1);
+    v4 = (void *)v1 + 16;
     do {
         if (*(uint64_u *)v4 != -2) {
             *(uint64_u *)v4 = 0xfffffffffffffffe;

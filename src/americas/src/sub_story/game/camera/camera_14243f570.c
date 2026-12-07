@@ -13,7 +13,7 @@ void sub_14243f570(struct s_14243f570_0 *a1)
 
     v1 = (struct s_14243f570_32 *)a1->f0x0_64;
     v2 = v1->f0x4f0_32;
-    if (v2 == 48) {
+    if (__builtin_expect(!!(v2 == 48), 0)) {
         return;
     }
     v3 = (struct s_145302dc0_1 *)a1->f0x8_64;

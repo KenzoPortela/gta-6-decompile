@@ -51,7 +51,7 @@ int32_t class_1461bc9d0::vf7(struct s_140003730_35 *a2)
     uint8_t local_3c[28];
 
     v1 = a2->f0x18_32;
-    if ((uint8_t)sub_142351b20(v1) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_142351b20(v1) == 0), 0)) {
         v2 = 0;
     } else {
         sub_142309db0(((struct s_14014ede0_33 *)(local_3c)), v1);

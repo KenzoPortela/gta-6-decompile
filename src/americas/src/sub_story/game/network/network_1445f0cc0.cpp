@@ -10,7 +10,7 @@ void class_14663ead0::vf0()
     uint64_t v1;
     void *v2;
 
-    if (this->f0x48_64 != 0) {
+    if (__builtin_expect(!!(this->f0x48_64 != 0), 0)) {
         v1 = 0;
         for (;;) {
             v2 = *(ptr_u *)(this->f0x40_64 + (v1 << 3));

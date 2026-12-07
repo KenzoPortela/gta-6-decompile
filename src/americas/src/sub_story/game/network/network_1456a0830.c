@@ -263,8 +263,8 @@ void sub_1456a0830(struct s_1456a0830_0 *a1, struct s_1456a0830_1 *a2, uint64_t 
     __unknown("unlifted adcx",   0,   v276,   v274,   &v277);
     v278 = -v277;
     v279 = pext(a2->f0x0_64, v278);
-    v280 = v242 < v279;
     v281 = a1->f0x38_64;
+    v280 = v242 < v279;
     v282 = pext(a2->f0x8_64, v278);
     a1->f0x0_64 = v242 - v279;
     v283 = sbb_borrow_u64(v281, v282, v280);

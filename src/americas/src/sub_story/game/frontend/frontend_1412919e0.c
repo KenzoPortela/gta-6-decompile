@@ -12,8 +12,8 @@ void sub_1412919e0(void)
     v256_t v1;
 
     v1 = *(v256_t *)&g_146164040;
-    *(ptr_u *)&g_147b99cf0 = (void *)sub_142913aa0;
     *(ptr_u *)&g_147b99cf8 = (void *)sub_142913b10;
+    *(ptr_u *)&g_147b99cf0 = (void *)sub_142913aa0;
     *(ptr_u *)&g_147b99d00 = (void *)sub_1406a7e70;
     *(ptr_u *)&g_147b99d08 = (void *)sub_1406a7e20;
     *(ptr_u *)&g_147b99d10 = (void *)sub_142913b80;

@@ -25,7 +25,7 @@ int8_t sub_14589cc10(void *a1)
     void *v1;
 
     v1 = a1 + 16;
-    if ((uint8_t)sub_141bae560(v1, 0xb1091b1d) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_141bae560(v1, 0xb1091b1d) != 0), 0)) {
         return 1;
     }
     return sub_141bae560(v1, 0xeddf6250);

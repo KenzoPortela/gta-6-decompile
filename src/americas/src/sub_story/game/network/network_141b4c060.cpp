@@ -17,7 +17,7 @@ int32_t class_1466857a0::sub_141b4c060()
         return 0;
     }
     v1 = this->f0x414_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return 0;
     }
     v2 = (void *)this->f0x418_64;

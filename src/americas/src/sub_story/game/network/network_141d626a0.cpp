@@ -19,7 +19,7 @@ void class_146651b80::vf193()
     uint64_t v3, v5;
     uint8_t local_1b8[256];
 
-    if ((this->f0x734_8 & 8) != 0 || (this->f0x658_8 & 2) != 0) {
+    if (__builtin_expect(!!((this->f0x734_8 & 8) != 0 || (this->f0x658_8 & 2) != 0), 1)) {
         return;
     }
     if ((uint8_t)this->vf165() != 0) {

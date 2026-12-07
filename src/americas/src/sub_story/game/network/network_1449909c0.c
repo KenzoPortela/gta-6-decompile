@@ -6,9 +6,20 @@ void sub_1449909c0(void *a1, int32_t a2, int32_t a3)
 {
     uint32_t v1;
 
-    if (a2 > 465284455) {
-        if (a2 == 1542327893) {
-            if (a3 > 465284455) {
+    if (__builtin_expect(!!(a2 > 465284455), 0)) {
+        if (__builtin_expect(!!(a2 == 1542327893), 1)) {
+            if (!(a3 > 465284455)) {
+                if (__builtin_expect(!!(a3 == 465284456), 0)) {
+                    v1 = 0x53f4d3ea;
+                    *(uint32_u *)a1 = v1;
+                    return;
+                }
+                if (a3 == -429839084) {
+                    v1 = 0x2fb79b40;
+                    *(uint32_u *)a1 = v1;
+                    return;
+                }
+            } else {
                 if (a3 == 465284456) {
                     v1 = 0xa35553aa;
                     *(uint32_u *)a1 = v1;
@@ -16,17 +27,6 @@ void sub_1449909c0(void *a1, int32_t a2, int32_t a3)
                 }
                 if (a3 == 1542327893) {
                     v1 = 0x2944a80e;
-                    *(uint32_u *)a1 = v1;
-                    return;
-                }
-            } else {
-                if (a3 == -1301515711) {
-                    v1 = 0x53f4d3ea;
-                    *(uint32_u *)a1 = v1;
-                    return;
-                }
-                if (a3 == -429839084) {
-                    v1 = 0x2fb79b40;
                     *(uint32_u *)a1 = v1;
                     return;
                 }
@@ -62,7 +62,7 @@ void sub_1449909c0(void *a1, int32_t a2, int32_t a3)
             }
         }
     } else if (a2 == -1301515711) {
-        if (a3 > 465284455) {
+        if (__builtin_expect(!!(a3 > 465284455), 0)) {
             if (a3 == 465284456) {
                 v1 = 0x974cd62f;
                 *(uint32_u *)a1 = v1;
@@ -91,7 +91,7 @@ void sub_1449909c0(void *a1, int32_t a2, int32_t a3)
             *(uint32_u *)a1 = v1;
             return;
         }
-        if (a3 > 465284455) {
+        if (__builtin_expect(!!(a3 > 465284455), 0)) {
             if (a3 == 465284456) {
                 v1 = 0x51df1a4f;
                 *(uint32_u *)a1 = v1;

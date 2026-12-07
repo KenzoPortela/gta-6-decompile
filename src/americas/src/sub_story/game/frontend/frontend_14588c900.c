@@ -37,7 +37,7 @@ int8_t sub_14588c960(uint64_t a1)
     v2 = *(uint32_u *)&g_1475a4154;
     v3 = (uint64_t)v2 << 3;
     v4 = v1 + v3;
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 1)) {
         return v1 != v4;
     }
     do {

@@ -9,7 +9,7 @@ int8_t sub_1456cca50(struct s_1456cca50_0 *a1)
     uint8_t v2;
 
     v1 = (struct s_1456cca50_32 *)a1->f0x1170_64;
-    if ((v1->f0x20b_8 & 0x10) != 0) {
+    if (__builtin_expect(!!((v1->f0x20b_8 & 0x10) != 0), 0)) {
         v2 = 0;
     } else if (a1->f0x11b3_8 != 255) {
         v2 = (a1->f0x1198_8 & 0x40) >> 6;

@@ -54,7 +54,7 @@ void sub_145905070(struct s_145905070_0 *a1, struct s_1404b2810_1 *a2, uint8_t a
     v1 = a3 != 0 ? (uint32_t)0x19c8f40 : 0xa4e223d3;
     local_14 = v1;
     ((void (*)(FD_ANYARGS))sub_1408e2260)(a1, &local_14, (uint8_t)v1);
-    if (a1->f0x50_64 != 0) {
+    if (__builtin_expect(!!(a1->f0x50_64 != 0), 0)) {
         sub_1450e0910(((struct s_1400196d0_0 *)(a1)));
     }
     sub_1402104d0(a1, a2, &local_14, 0);
@@ -95,7 +95,7 @@ void *sub_145905150(struct s_145905150_0 *a1, uint32_t a2)
     struct class_146187b70 *v1;
 
     v1 = (struct class_146187b70 *)sub_1459051f0(((struct class_146187b70 *)(a1->f0x3d0_64)), ((struct class_146187b70 *)(a1->f0x3d8_64)), a2);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         return (void *)v1;
     }
     if (a2 != 2) {
@@ -124,7 +124,7 @@ void *sub_145905150(struct s_145905150_0 *a1, uint32_t a2)
 
 struct class_146187b70 *sub_1459051f0(struct class_146187b70 *a1, struct class_146187b70 *a2, uint32_t a3)
 {
-    if (a3 == 2) {
+    if (__builtin_expect(!!(a3 == 2), 1)) {
         return a2;
     }
     if (a3 != 0) {
@@ -302,8 +302,8 @@ void sub_145905210(struct s_145905210_0 *a1, struct s_145905210_1 *a2)
         *(ptr_u *)&local_248[24] = (void *)sub_1458ddee0;
         v29 = *(uint128_u *)local_248;
         v30 = *(uint64_u *)&local_248[24];
-        *(uint64_u *)&local_228[16] = *(uint64_u *)&local_248[16];
         *(uint64_u *)&local_228[24] = v30;
+        *(uint64_u *)&local_228[16] = *(uint64_u *)&local_248[16];
         *(uint128_u *)local_228 = v29;
         sub_140a53050(((struct s_14020d810_34 *)(a2->f0x50_64)), ((struct s_1401bd0b0_0 *)(((char *)((void *)a1)) + 1504)), 0xfe8e637, local_228, 0, 0);
         a1->f0x4fa_8 = a1->f0x4fa_8 | 1;

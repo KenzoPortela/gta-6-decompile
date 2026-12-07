@@ -12,7 +12,7 @@ uint64_t sub_1431a4b00(struct s_1431a4b00_0 *a1)
     uint32_t v3, v4;
 
     v1 = (struct s_1431a4b00_32 *)a1->f0x8_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return (uint64_t)v1;
     }
     v2 = (struct s_1431a4b00_33 *)v1->f0x18_64;

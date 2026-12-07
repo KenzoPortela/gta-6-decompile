@@ -13,7 +13,7 @@ void sub_1410373a0(uint128_t a1)
     v3 = a1 & u128(0x7fffffff7fffffff, 0x7fffffff7fffffff);
     *(uint8_t *)&g_149a9d601 = v1;
     v4 = *(float_u *)&g_149a9d4b4;
-    if (v4 > as_f32((uint32_t)v3)) {
+    if (__builtin_expect(!!(v4 > as_f32((uint32_t)v3)), 0)) {
         v5 = v1 | 0x10;
         *(uint8_t *)&g_149a9d601 = v5;
         v3 = (uint128_t)as_u32(v4);
@@ -29,7 +29,7 @@ void sub_1410373a0(uint128_t a1)
     v8 = as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f < as_f32((uint32_t)a1)), v3, v3 ^ u128(0x8000000080000000, 0x8000000080000000))) + *(float_u *)&g_149a9d5f4;
     *(float_u *)&g_149a9d5f4 = v8;
     v9 = *(float_u *)&g_149a9d4bc;
-    if (v8 > v9) {
+    if (__builtin_expect(!!(v8 > v9), 0)) {
         *(float_u *)&g_149a9d5f4 = v9;
         *(uint8_t *)&g_149a9d601 = v2 | 0x40;
     }

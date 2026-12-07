@@ -35,7 +35,7 @@ uint64_t class_1461b6ee0::dtor()
     }
     v2 = (struct s_14233bc50_32 *)atomic_cas64((uint64_t)&self->f0x60_64, (uint64_t)v1, 0);
     v3 = v1 == v2;
-    if ((uint64_t)v1 != (v3 ? (uint64_t)v1 : (uint64_t)v2)) {
+    if (__builtin_expect(!!((uint64_t)v1 != (v3 ? (uint64_t)v1 : (uint64_t)v2)), 1)) {
         return ((struct class_1461a9ca0 *)((struct class_1461a9ca0 *)self))->dtor();
     }
     v4 = ((char *)((void *)self)) + 64;

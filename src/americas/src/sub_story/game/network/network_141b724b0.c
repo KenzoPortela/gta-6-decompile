@@ -34,7 +34,7 @@ void sub_141b724b0(struct s_141b724b0_0 *a1)
     float v7, v22, v23, v24;
     uint64_t v8, v9, v15;
     struct s_141b724b0_37 *v10;
-    uint32_t v11, v14, v17, v18;
+    int32_t v11, v14, v17, v18;
     uint8_t v12;
     struct s_141b724b0_38 *v13;
     struct s_141b724b0_39 *v16;
@@ -68,7 +68,7 @@ void sub_141b724b0(struct s_141b724b0_0 *a1)
     sub_144dc3790(&local_f8, local_c8);
     ((uint64_t (*)(FD_ANYARGS))sub_144e75ec0)(local_c8, 0,   &v6);
     v7 = v5->f0x4_f32;
-    if (as_f32((uint32_t)v6) > v7 * v7) {
+    if (__builtin_expect(!!(as_f32((uint32_t)v6) > v7 * v7), 1)) {
         return;
     }
     local_109 = 0;
@@ -121,7 +121,7 @@ uint64_t sub_141b72770(uint32_t a1)
 
 uint64_t sub_141b72780(uint32_t a1)
 {
-    uint16_t v1;
+    int16_t v1;
     struct s_141b72780_32 *v2, *v4;
     uint64_t v3, v5;
     void *v6;

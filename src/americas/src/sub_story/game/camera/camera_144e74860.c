@@ -5,7 +5,7 @@
 
 void *sub_144e74860(struct s_144e74860_0 *a1)
 {
-    int32_t v1;
+    uint32_t v1;
     void *v2;
 
     v1 = a1->f0x2f0_32;

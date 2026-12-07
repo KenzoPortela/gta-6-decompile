@@ -20,7 +20,7 @@ uint64_t sub_14192a430(struct s_14192a430_0 *a1, struct s_14192a430_1 *a2, uint3
     uint128_t v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v33;
     uint64_t v17, v20, v22, v26;
     uint16_t v18;
-    int32_t v19, v24;
+    uint32_t v19, v24;
     void *v21, *v23, *v27, *v32, *v34;
     float v28, v29;
     struct s_140114e20_0 *v30;
@@ -45,7 +45,7 @@ uint64_t sub_14192a430(struct s_14192a430_0 *a1, struct s_14192a430_1 *a2, uint3
     sub_140a58af0(a1, a3, a4);
     v2 = a1->f0x34_32;
     local_158 = (uint64_t)a4;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         v3 = (struct s_14192a430_33 *)a1->f0x0_64;
         v4 = v3->f0x4c_32;
         v5 = a2->f0x18_32;
@@ -68,8 +68,8 @@ uint64_t sub_14192a430(struct s_14192a430_0 *a1, struct s_14192a430_1 *a2, uint3
         v12 = local_128;
         a2->f0x10_64 = v12;
     } else {
-        v13 = a2->f0x18_32;
         v3 = (struct s_14192a430_33 *)a1->f0x0_64;
+        v13 = a2->f0x18_32;
         v12 = a2->f0x10_64;
         v8 = a2->f0x0_64;
         v6 = v_shuffle32x4(v13, v13, 0, 0, 0, 0);

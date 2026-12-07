@@ -42,7 +42,7 @@ int32_t sub_14549cd50(struct s_14549cd50_0 *a1, uint32_t a2)
         if (v7 <= 3) break;
         v7 = v6;
     }
-    if ((uint32_t)v6 != a2) {
+    if (__builtin_expect(!!((uint32_t)v6 != a2), 0)) {
         v1 = (uint32_t)v6;
         v17 = v1 << 4;
         v18 = a1->f0x8_64 + v17;

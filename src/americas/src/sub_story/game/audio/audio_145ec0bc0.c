@@ -9,8 +9,8 @@ uint64_t sub_145ec0bc0(void)
 {
     *(uint64_u *)&g_147bc7f08 = 127;
     *(uint64_u *)&g_147bc7f00 = 0xffffffff00000000;
-    *(uint32_u *)&g_147bc7f10 = 0;
     *(uint32_u *)&g_147bc7f1c = 1000;
+    *(uint32_u *)&g_147bc7f10 = 0;
     *(uint64_u *)&g_147bc7f28 = 127;
     *(uint64_u *)&g_147bc7f20 = 0xffffffff00000000;
     *(uint32_u *)&g_147bc7f30 = 0;

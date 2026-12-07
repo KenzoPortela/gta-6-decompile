@@ -147,9 +147,9 @@ int32_t sub_1455da240(struct s_1455da240_0 *a1, void *a2, void *a3)
         v61 = v_fmuladd32x4(v_fsub32x4(v107, v63), v_shuffle32x4(v113, v113, 0, 0, 0, 0), v_fmuladd32x4(v_fsub32x4(v88, v62), v_shuffle32x4(v111, v111, 0, 0, 0, 0), v_fmuladd32x4(v_fsub32x4(v96, v60), v_shuffle32x4(v109, v109, 0, 0, 0, 0), v_fneg32x4(v_fmuladd32x4(v81, *(uint128_t *)((void *)v59 + 80), v_fneg32x4(*(uint128_u *)((void *)v58 + 48)))))));
     }
     v114 = a1->f0x50_32;
-    if (v114 != 1) {
-        if (v114 != 2) {
-            if (v114 != 0) {
+    if (__builtin_expect(!!(v114 != 1), 0)) {
+        if (__builtin_expect(!!(v114 != 2), 1)) {
+            if (__builtin_expect(!!(v114 != 0), 0)) {
                 v115 = 0;
                 *(uint128_t *)a2 = v115;
                 return v114;

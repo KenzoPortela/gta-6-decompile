@@ -11,14 +11,14 @@ uint64_t class_146506310::vf6()
     int32_t v6, v7;
 
     v1 = this->f0x10_16;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         return v1;
     }
     v2 = 0;
     v3 = v1;
     do {
         v4 = (void *)this->f0x8_64;
-        if (*(uint64_u *)(((char *)(v4)) + ((uint64_t)v2 << 3)) == 0) {
+        if (__builtin_expect(!!(*(uint64_u *)(((char *)(v4)) + ((uint64_t)v2 << 3)) == 0), 0)) {
             v5 = (uint32_t)v3 - 1;
             this->f0x10_16 = v5;
             *(uint64_u *)(((char *)(v4)) + ((uint64_t)(v2 & 0xffff) << 3)) = *(uint64_u *)(((char *)(v4)) + ((uint64_t)(v5 & 0xffff) << 3));

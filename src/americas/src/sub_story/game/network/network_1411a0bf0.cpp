@@ -8,7 +8,7 @@ int8_t class_146309480::vf4()
     bool v1;
     uint32_t v2;
 
-    if (((uint8_t (*)(FD_ANYARGS))this->vt->vf6)(this)   != 0) {
+    if (__builtin_expect(!!(((uint8_t (*)(FD_ANYARGS))this->vt->vf6)(this)   != 0), 0)) {
         v1 = this->f0x18_64 == 0;
     } else {
         v2 = this->f0x10_32;

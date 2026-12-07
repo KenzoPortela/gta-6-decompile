@@ -17,7 +17,7 @@ void class_1465b1630::vf11(uint64_t a2, uint64_t a3)
     v2 = this->f0x30_64;
     v3 = (struct s_1441a09a0_32 *)this->f0x20_64;
     v4 = (v3 == NULL) | (v2 == 0);
-    if (v4 != 0) {
+    if (__builtin_expect(!!(v4 != 0), 0)) {
         return;
     }
     if (this->f0x70_8 == 0) {

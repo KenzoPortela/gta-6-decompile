@@ -32,7 +32,7 @@ int32_t sub_142f58be0(uint32_t a1)
                 v15 = ctz32(v14);
                 if (*(uint32_u *)(v13 + v15 * 48) != a1) goto continue_142f58c73;
                 v16 = (v9 << 4) | v15;
-                if (v16 == -1) {
+                if (__builtin_expect(!!(v16 == -1), 0)) {
                     return 0;
                 }
                 return *(uint32_u *)(v6 + (uint64_t)(v16 >> 4) * 784 + (v15 & 0xf) * 48 + 56);
@@ -63,8 +63,8 @@ void sub_142f58cc0(uint32_t a1)
     v2 = v1 - 1;
     v3 = ((a1 >> 16) ^ a1) * 0x85ebca6b;
     v4 = ((v3 >> 13) ^ v3) * 0xc2b2ae35;
-    v5 = (v4 >> 16) ^ v4;
     v6 = *(ptr_u *)&g_147f03618;
+    v5 = (v4 >> 16) ^ v4;
     v7 = (uint8_t)v5 & 0x7f;
     v8 = v5 >> 7;
     for (;;) {
@@ -72,7 +72,7 @@ void sub_142f58cc0(uint32_t a1)
         v10 = v6 + (uint64_t)v9 * 784;
         v11 = *(uint128_t *)v10;
         v12 = movemask8x16(v_eq8x16(v11, v_shuffle8x16(v7, v7, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
-        if (v12 != 0) {
+        if (__builtin_expect(!!(v12 != 0), 0)) {
             v13 = v10 + 16;
             v14 = (uint16_t)v12;
             do {
@@ -124,7 +124,7 @@ void sub_142f58da0(void *a1, uint32_t a2)
                 v16 = ctz32(v15);
                 if (*(uint32_u *)(v14 + v16 * 48) != a2) goto continue_142f58e37;
                 v17 = (v10 << 4) | v16;
-                if (v17 == -1) {
+                if (__builtin_expect(!!(v17 == -1), 0)) {
                     v2 = 0;
                     *(uint32_u *)a1 = v2;
                     return;
@@ -210,7 +210,7 @@ void sub_142f58e90(void *a1, uint32_t a2, uint32_t a3)
                             v32 = ctz32(v31);
                             if (*(uint32_u *)(v28 + ((uint64_t)v32 << 3) + 16) != a3) goto continue_142f58ff4;
                             v33 = (v27 << 4) | v32;
-                            if (v33 == -1) {
+                            if (__builtin_expect(!!(v33 == -1), 0)) {
                                 v2 = 0;
                                 *(uint32_u *)a1 = v2;
                                 return;

@@ -5,7 +5,7 @@
 
 void *sub_1412eaae0(struct s_1412eaae0_0 *a1)
 {
-    if (a1 == NULL || (a1->f0xd0_32 & 0x7ff) != 13) {
+    if (__builtin_expect(!!(a1 == NULL || (a1->f0xd0_32 & 0x7ff) != 13), 0)) {
         a1 = NULL;
     }
     return (void *)a1;

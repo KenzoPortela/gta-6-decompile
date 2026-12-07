@@ -18,7 +18,7 @@ struct s_1455c1d30_0 *sub_1455c1d30(struct s_1455c1d30_0 *a1, struct s_1455c1d30
     *(uint64_u *)((void *)a1 + 424) = 0x8080808080808080;
     v2 = a2->f0x0_32;
     v3 = a2->f0x4_32;
-    if (v3 == 0 || (v2 & 0xfffffff) != 2) {
+    if (__builtin_expect(!!(v3 == 0 || (v2 & 0xfffffff) != 2), 0)) {
         a1->f0x0_32 = v2;
         a1->f0x4_32 = v3;
         a2->f0x0_64 = 2;
@@ -37,7 +37,7 @@ struct s_1455c1d30_0 *sub_1455c1d30(struct s_1455c1d30_0 *a1, struct s_1455c1d30
             v9 = (v8 >> 8) | v8;
             v10 = (v9 >> 16) | v9;
             v11 = (v10 >> 32) | v10;
-            if (v11 > 46) {
+            if (__builtin_expect(!!(v11 > 46), 0)) {
                 v12 = (uint32_t)((v11 + 1) >> 4);
                 a1->f0x0_32 = v12;
                 v4 = (uint64_t)v12 * 400;

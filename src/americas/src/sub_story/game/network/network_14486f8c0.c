@@ -28,8 +28,8 @@ float sub_14486f8c0(struct s_14486f8c0_0 *a1, uint8_t a2, void *a3, uint32_t a4)
     do {
         v7 = *(ptr_u *)(v3 + v5);
         if (v7 == NULL || v7->f0x20_8 != a4) goto continue_b17;
-        v8 = v7->f0xc_f32;
         v9 = v7->f0x18_f32;
+        v8 = v7->f0xc_f32;
         v10 = as_f32((uint32_t)v_shuffle64x2(v2, v2, 1, 2));
         if (!(v10 >= v8 - v9) || !(v9 + v8 >= v10)) goto continue_b17;
         v11 = v7->f0x4_64;

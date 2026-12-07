@@ -11,8 +11,8 @@ uint64_t sub_141a784b0(uint32_t a1)
     bool v15;
 
     v1 = *(uint32_u *)&g_147c22960;
-    v2 = *(ptr_u *)&g_147c22968;
     v3 = v1 << 4;
+    v2 = *(ptr_u *)&g_147c22968;
     if (v3 == 0) {
         v4 = 0;
     } else {

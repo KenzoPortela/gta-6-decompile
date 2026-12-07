@@ -10,7 +10,7 @@ uint128_t sub_143ef6b80(uint128_t a1, uint128_t a2, uint128_t a3, uint128_t a4)
     float v2, v3, v5, v6;
 
     v1 = insert128(a1, (uint32_t)-(int32_t)f32_lessgreater(as_f32((uint32_t)a1), 0.0f), 0, 32) & insert128(a4, as_u32(as_f32((uint32_t)a4) / as_f32((uint32_t)a1 & 0x7fffffff)), 0, 32);
-    if (!(0.0f > as_f32((uint32_t)a1))) {
+    if (__builtin_expect(!!(!(0.0f > as_f32((uint32_t)a1))), 0)) {
         if (as_f32((uint32_t)a3) >= as_f32((uint32_t)a2)) {
             if (as_f32((uint32_t)a2) > as_f32((uint32_t)v1)) {
                 return 0;

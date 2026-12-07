@@ -17,7 +17,7 @@ void sub_145ea8a20(struct s_145ea8a20_0 *a1, uint32_t a2, void *a3, void *a4)
     *(uint32_u *)a4 = 0xffffffff;
     *(uint32_u *)a3 = 0xffffffff;
     v1 = a1->f0x1c_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return;
     }
     v2 = (void *)a1->f0x20_64;

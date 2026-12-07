@@ -9,7 +9,7 @@ void sub_1456a013a(struct s_1456a013a_0 *a1, struct s_1456a013a_1 *a2)
 {
     uint64_t v1, v2, v3, v4, v5, v7, v9, v11, v13, v15, v16, v17, v18, v19, v20, v21, v23, v25, v27, v29,
         v31, v32, v33, v34;
-    int64_t v6;
+    uint64_t v6;
     bool v8, v10, v12, v14, v22, v24, v26, v28, v30, v35, v36, v37, v38;
 
     v1 = a2->f0x0_64;
@@ -53,8 +53,8 @@ void sub_1456a013a(struct s_1456a013a_0 *a1, struct s_1456a013a_1 *a2)
     a1->f0x8_64 = v23 - v33 - v35;
     v38 = sbb_borrow_u64(v27, v31, v37);
     a1->f0x10_64 = v25 - v34 - v36;
-    a1->f0x18_64 = v27 - v31 - v37;
     a1->f0x20_64 = v29 - v31 - v38;
+    a1->f0x18_64 = v27 - v31 - v37;
     a1->f0x28_64 = v16 - v17 - v30 - v31 - sbb_borrow_u64(v29, v31, v38);
     return;
 }

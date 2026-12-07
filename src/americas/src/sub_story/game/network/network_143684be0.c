@@ -7,14 +7,14 @@
 uint64_t sub_143684be0(uint32_t a1)
 {
     struct s_143684be0_32 *v1;
-    int32_t v2;
+    uint32_t v2;
     void *v3, *v4, *v12, *v13;
     uint64_t v5, v6, v14, v15;
     uint32_t v7, v8, v10, v11, v16;
     struct s_143684be0_33 *v9;
 
     v1 = *(ptr_u *)&g_148efd870;
-    if (((a1 == 0) | (v1 == NULL)) != 0) {
+    if (__builtin_expect(!!(((a1 == 0) | (v1 == NULL)) != 0), 0)) {
         return 0;
     }
     if (v1->f0x20_8 == 1 && v1->f0x21_8 != 1) {

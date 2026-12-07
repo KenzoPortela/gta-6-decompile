@@ -9,7 +9,7 @@ int32_t class_1463a2410::vf13()
     uint32_t v3, v4, v5, v6;
 
     v1 = (void *)this->f0x28_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         VCALL(v1, 13)(v1);
     }
     v2 = (void *)this->f0x30_64;

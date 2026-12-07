@@ -14,7 +14,7 @@ void *sub_1454a3c10(uint32_t a1)
     v1 = *(uint32_u *)&g_1487651e8;
     v2 = *(ptr_u *)&g_1487651f0;
     v3 = v1 == 0;
-    if (v3) {
+    if (__builtin_expect(!!(v3), 0)) {
         v4 = 0xffffffff;
         v5 = v4 & 0xf;
         v6 = v4 == -1;
@@ -60,7 +60,7 @@ break_1454a3c9e:
         v23 = v2 + (uint64_t)v22 * 2192;
         v24 = *(uint128_t *)v23;
         v25 = movemask8x16(v_eq8x16(v24, u128(0x5555555555555555, 0x5555555555555555)));
-        if (v25 != 0) {
+        if (__builtin_expect(!!(v25 != 0), 0)) {
             v26 = v23 + 16;
             v27 = (uint16_t)v25;
             do {

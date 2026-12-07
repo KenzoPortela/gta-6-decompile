@@ -19,7 +19,7 @@ int8_t sub_14093cd30(struct class_1463ded60 *a1, uint32_t a2)
 {
     sub_140369a80(a1, (uint8_t)a2 != 0 ? (uint32_t)78 : 37, 1);
     sub_145003ee0((void *)a1 + 1920, __noarg);
-    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
         sub_1455db994();
     }
     sub_140369a50(*(uint64_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 4776), 41);

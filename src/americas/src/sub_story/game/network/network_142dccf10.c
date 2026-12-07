@@ -20,7 +20,7 @@ void sub_142dccf10(void)
     }
     v2 = (struct s_142dccf10_32 *)atomic_cas64((uint64_t)&g_147c34a50, (uint64_t)v1, 0);
     v3 = v1 == v2;
-    if ((uint64_t)v1 != (v3 ? (uint64_t)v1 : (uint64_t)v2)) {
+    if (__builtin_expect(!!((uint64_t)v1 != (v3 ? (uint64_t)v1 : (uint64_t)v2)), 1)) {
         return;
     }
     v4 = (struct s_142dccf10_33 *)v1->f0x18_64;
@@ -31,7 +31,7 @@ void sub_142dccf10(void)
         }
         v4 = (struct s_142dccf10_33 *)v4->f0x0_64;
     }
-    if (v1->f0x0_64 == (uint64_t)&g_147c34a30) {
+    if (__builtin_expect(!!(v1->f0x0_64 == (uint64_t)&g_147c34a30), 0)) {
         v1->f0x0_64 = *(uint64_u *)&g_147c34a40;
         *(uint64_u *)&g_147c34a40 = 0;
         v5 = (struct s_142dccf10_36 *)v1->f0x0_64;
@@ -41,8 +41,8 @@ void sub_142dccf10(void)
             v5->f0x18_64 = 0;
         }
     } else if (v1->f0x8_64 == (uint64_t)&g_147c34a30) {
-        v1->f0x8_64 = *(uint64_u *)&g_147c34a48;
         *(uint64_u *)&g_147c34a48 = 0;
+        v1->f0x8_64 = *(uint64_u *)&g_147c34a48;
         v6 = (struct s_142dccf10_37 *)v1->f0x8_64;
         if (v6 != NULL) {
             v6->f0x10_64 = 0;
@@ -72,7 +72,7 @@ void sub_142dcd000(void)
     }
     v2 = (struct s_142dcd000_32 *)atomic_cas64((uint64_t)&g_147c34a78, (uint64_t)v1, 0);
     v3 = v1 == v2;
-    if ((uint64_t)v1 != (v3 ? (uint64_t)v1 : (uint64_t)v2)) {
+    if (__builtin_expect(!!((uint64_t)v1 != (v3 ? (uint64_t)v1 : (uint64_t)v2)), 1)) {
         return;
     }
     v4 = (struct s_142dcd000_33 *)v1->f0x18_64;
@@ -83,7 +83,7 @@ void sub_142dcd000(void)
         }
         v4 = (struct s_142dcd000_33 *)v4->f0x0_64;
     }
-    if (v1->f0x0_64 == (uint64_t)&g_147c34a58) {
+    if (__builtin_expect(!!(v1->f0x0_64 == (uint64_t)&g_147c34a58), 0)) {
         v1->f0x0_64 = *(uint64_u *)&g_147c34a68;
         *(uint64_u *)&g_147c34a68 = 0;
         v5 = (struct s_142dcd000_36 *)v1->f0x0_64;
@@ -93,8 +93,8 @@ void sub_142dcd000(void)
             v5->f0x18_64 = 0;
         }
     } else if (v1->f0x8_64 == (uint64_t)&g_147c34a58) {
-        v1->f0x8_64 = *(uint64_u *)&g_147c34a70;
         *(uint64_u *)&g_147c34a70 = 0;
+        v1->f0x8_64 = *(uint64_u *)&g_147c34a70;
         v6 = (struct s_142dcd000_37 *)v1->f0x8_64;
         if (v6 != NULL) {
             v6->f0x10_64 = 0;

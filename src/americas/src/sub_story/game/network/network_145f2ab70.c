@@ -22,10 +22,10 @@ void sub_145f2ab70(struct s_145f2ab70_0 *a1, struct s_145f2ab70_1 *a2)
         v9 = ((v8 >> 47) ^ (v6 ^ v8)) * 0x9ddfea08eb382d69;
         v10 = v5 - 1;
         v11 = ((uint64_t)((((uint32_t)(v9 >> 47) ^ (uint32_t)v9) * 0xeb382d69) & v10) << 4) + v1;
-        if ((uint32_t)(((((uint64_t)a2 < v11 ? v7 : 0) << 4) + (uint64_t)a2 - v11) >> 4) < (uint32_t)(((((uint64_t)v3 >= v11 ? 0 : v7) << 4) + (uint64_t)v3 - v11) >> 4)) {
+        if (__builtin_expect(!!((uint32_t)(((((uint64_t)a2 < v11 ? v7 : 0) << 4) + (uint64_t)a2 - v11) >> 4) < (uint32_t)(((((uint64_t)v3 >= v11 ? 0 : v7) << 4) + (uint64_t)v3 - v11) >> 4)), 0)) {
             *(uint128_u *)a2 = *(uint128_u *)v3;
-            v12 = a1->f0x0_32;
             v1 = a1->f0x8_64;
+            v12 = a1->f0x0_32;
             v13 = v12 - 1;
             v5 = v12;
             a2 = v3;

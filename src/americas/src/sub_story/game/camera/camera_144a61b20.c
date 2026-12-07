@@ -10,7 +10,7 @@ void sub_144a61b20(struct class_1466cd140 *a1, void *a2)
     uint32_t v1, v3;
     struct s_144a61b20_32 *v2;
 
-    if (a2 == NULL) {
+    if (__builtin_expect(!!(a2 == NULL), 0)) {
         v1 = 0x1ffff;
     } else {
         v2 = *(ptr_u *)&g_14abbe8c8;

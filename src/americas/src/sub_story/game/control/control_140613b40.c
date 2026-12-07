@@ -11,7 +11,7 @@ uint64_t sub_140613b40(void *a1)
     uint32_t v3;
     uint128_t local_28;
 
-    if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 1))(a1, 0xdf1fb4f)   == 0) {
+    if (__builtin_expect(!!(((uint8_t (*)(FD_ANYARGS))VCALL(a1, 1))(a1, 0xdf1fb4f)   == 0), 0)) {
         return sub_140613be0(a1 + 80);
     }
     local_28 = 0;
@@ -33,7 +33,7 @@ uint64_t sub_140613be0(struct s_140613be0_0 *a1)
     uint32_t v3;
     uint128_t local_18;
 
-    if (a1->f0x50_64 != 0) {
+    if (__builtin_expect(!!(a1->f0x50_64 != 0), 0)) {
         v1 = (rax & 0xffffffffffffff00) | 1;
     } else {
         sub_1453153b0(a1, &local_18);

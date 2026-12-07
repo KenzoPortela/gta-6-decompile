@@ -28,7 +28,7 @@ uint64_t sub_143df3500(struct s_143df3500_0 *a1, uint32_t a2)
     uint8_t local_88[12];
     uint8_t local_78[32];
 
-    if ((uint8_t)sub_143df3800(a1, a2) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_143df3800(a1, a2) != 0), 1)) {
         return sub_140bccb20();
     }
     v1 = atomic_cas32((uint64_t)&a1->f0x98_32, 0, 1);
@@ -105,8 +105,8 @@ uint64_t sub_143df3500(struct s_143df3500_0 *a1, uint32_t a2)
         a1->f0x14_32 = v7 + 1;
         if (v8 != NULL) {
             v18 = (void *)v8 + (uint64_t)(uint32_t)v7 * 40;
-            v19 = v18 + 8;
             *(uint32_u *)v18 = *(uint32_u *)&local_88[8];
+            v19 = v18 + 8;
             *(uint64_u *)v19 = 0;
             *(uint8_t *)(v18 + 16) = 0;
             *(uint128_u *)(v18 + 24) = 0;

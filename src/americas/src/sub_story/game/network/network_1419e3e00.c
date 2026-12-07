@@ -70,7 +70,7 @@ int8_t sub_1419e3e00(struct s_1419e3e00_0 *a1, struct s_1419e3e00_1 *a2, struct 
         v18 = *(uint128_t *)a3;
         local_f8 = insert128(v12, (uint64_t)v13, 64, 64);
         local_178 = v18;
-        if ((uint8_t)sub_142923450(&local_168, &local_178, &local_f8) == 0) {
+        if (__builtin_expect(!!((uint8_t)sub_142923450(&local_168, &local_178, &local_f8) == 0), 1)) {
             v19 = as_f32((uint32_t)v2);
             v20 = as_f32((uint32_t)v3);
             v21 = as_f32((uint32_t)(v3 >> 32));
@@ -86,7 +86,7 @@ int8_t sub_1419e3e00(struct s_1419e3e00_0 *a1, struct s_1419e3e00_1 *a2, struct 
             local_108 = v_fmul32x4(v_fsub32x4(v27, v26), u128(0x3f0000003f000000, 0x3f0000003f000000));
             local_128 = v_fmuladd32x4(u128(0xbf000000bf000000, 0xbf000000bf000000), v_fadd32x4(v27, v26), v25);
             v29 = ((float (*)(FD_ANYARGS))sub_14001b8c0)(&local_128, &local_118, &local_108, local_1dc, &local_1e0,   &v30);
-            if ((uint8_t)v30 != 0) {
+            if (__builtin_expect(!!((uint8_t)v30 != 0), 0)) {
                 v31 = v_shuffle32x4(v29, (uint128_t)as_u32(v16), -1, -1, 4, -1);
                 v32 = as_f32(local_1e0);
                 *(uint128_t *)&local_18c[4] = v31;
@@ -311,15 +311,15 @@ int8_t sub_1419e3e00(struct s_1419e3e00_0 *a1, struct s_1419e3e00_1 *a2, struct 
     if (!(as_f32((uint32_t)v118) >= (float)(int32_t)(int16_t)v5->f0x0_16)) {
         return 0;
     }
-    if (!((float)(int32_t)(int16_t)v5->f0x4_16 >= as_f32((uint32_t)v118))) {
+    if (__builtin_expect(!!(!((float)(int32_t)(int16_t)v5->f0x4_16 >= as_f32((uint32_t)v118))), 0)) {
         return 0;
     }
     v119 = as_f32((uint32_t)v_shuffle32x4(v118, v118, 1, 1, 3, 3));
-    if (!(v119 >= (float)(int32_t)(int16_t)v5->f0x2_16)) {
+    if (__builtin_expect(!!(!(v119 >= (float)(int32_t)(int16_t)v5->f0x2_16)), 0)) {
         return 0;
     }
     v120 = (int16_t)v5->f0x6_16;
-    if (!((float)v120 >= v119)) {
+    if (__builtin_expect(!!(!((float)v120 >= v119)), 0)) {
         return 0;
     }
     if (v5->f0x1c_8 == 0) {

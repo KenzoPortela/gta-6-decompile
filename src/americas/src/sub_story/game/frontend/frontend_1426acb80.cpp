@@ -449,7 +449,7 @@ uint64_t class_1462b0690::vf6(struct s_1401b3190_35 *a2, void *a3, uint8_t a4)
 
 uint64_t class_1462b0690::vf8()
 {
-    int32_t v1;
+    uint32_t v1;
     void *v2, *v8, *v11, *v12;
     uint32_t v3;
     uint64_t v4, v5, v10;
@@ -589,7 +589,7 @@ void class_1462b06e0::sub_1426ad990(int32_t a2)
 
 void class_1462b06e0::sub_1426ada20(void *a2)
 {
-    int32_t v1;
+    uint32_t v1;
     void *v2, *v8, *v11;
     uint32_t v3;
     uint64_t v4, v5, v6, v10;
@@ -638,7 +638,7 @@ void class_1462b06e0::sub_1426ada20(void *a2)
 
 void class_1462b06e0::sub_1426adb10()
 {
-    int32_t v1;
+    uint32_t v1;
     void *v2, *v8, *v11;
     uint32_t v3;
     uint64_t v4, v5, v10;

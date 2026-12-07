@@ -67,8 +67,8 @@ int32_t sub_144a0a600(struct class_1466adfa0 *a1, struct s_144a0a600_1 *a2)
         a1->f0x140_32 = v3 | 0x1000000;
     }
     *(v256_u *)&local_110[8] = v256(0, 0, 0, 0);
-    *(uint32_u *)&local_110[40] = 0;
     *(ptr_u *)local_110 = (void *)&g_146714220;
+    *(uint32_u *)&local_110[40] = 0;
     *(uint128_u *)&local_110[48] = 0;
     *(uint32_u *)&local_110[64] = 3;
     *(uint128_u *)&local_110[72] = 0;
@@ -190,7 +190,7 @@ void sub_144a0a9f0(struct s_144a0a9f0_0 *a1)
         }
     }
     v3 = (struct s_144ec2da0_0 *)sub_144ec2d10(a1->f0x9c_32);
-    if (v3 != NULL) {
+    if (__builtin_expect(!!(v3 != NULL), 0)) {
         sub_140a147c0(v3, 0.0f, 0);
         sub_1458101a0(v3, 0.0f, 0);
         sub_140a14850(v3, 0.0f, 0);
@@ -219,8 +219,8 @@ void sub_144a0aaa0(struct class_1466adfa0 *a1)
     *(uint128_t *)&local_198[48] = 0;
     *(uint32_u *)&local_198[64] = 0x104083;
     *(uint128_u *)&local_198[72] = 0;
-    *(uint32_u *)&local_198[88] = 0;
     *(uint64_u *)&local_198[92] = 0xbf800000;
+    *(uint32_u *)&local_198[88] = 0;
     *(uint8_t *)&local_198[100] = 0;
     *(v256_u *)&local_198[112] = v256(0, 0, 0, 0);
     *(v256_u *)&local_198[129] = v256(0, 0, 0, 0);
@@ -238,7 +238,7 @@ void sub_144a0aaa0(struct class_1466adfa0 *a1)
     *(uint32_u *)&local_198[240] = 0x1ffff;
     local_58 = 0;
     local_48 = 0;
-    if ((uint8_t)sub_144fdb1a0(&local_48, &local_58) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_144fdb1a0(&local_48, &local_58) == 0), 0)) {
         *(uint32_u *)&local_198[244] = 0;
     }
     *(uint128_t *)&local_198[272] = 0;
@@ -263,7 +263,7 @@ void sub_144a0aaa0(struct class_1466adfa0 *a1)
         v12 = (*(uint32_u *)(v9->f0x28_64 + v11) & 0x1ffff) | (v10 & 0xffffffff00000000);
         v13 = atomic_cas64((uint64_t)&v9->f0x20_64, v10, v12);
         v14 = v10 == v13;
-        if (v10 == v13) {
+        if (__builtin_expect(!!(v10 == v13), 0)) {
             v15 = atomic_add32((uint64_t)&v9->f0x10_32, 1);
             v16 = v9->f0x28_64 + v11;
             *(uint32_u *)v16 = *(uint32_u *)v16 | v9->f0x30_32;

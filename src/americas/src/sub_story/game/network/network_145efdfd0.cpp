@@ -21,7 +21,7 @@ struct class_146551260 *class_146551260::ctor(struct s_140001830_35 *a2, uint8_t
     if (((v2 + 0x1fffff >= v1) & (v2 <= v1)) == 1) {
         v3 = *(uint64_u *)&g_14abce1e8;
         v4 = (uint64_t)&self->f0x20_64 - v3;
-        if ((uint64_t)&self->f0x20_64 >= v3 && v4 <= 0xffffff) {
+        if (__builtin_expect(!!((uint64_t)&self->f0x20_64 >= v3 && v4 <= 0xffffff), 1)) {
             *(uint8_t *)(*(uint64_u *)&g_14abce1f8 + (v4 >> 9)) = 1;
         }
     }

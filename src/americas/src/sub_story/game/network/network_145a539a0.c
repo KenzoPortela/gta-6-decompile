@@ -30,7 +30,7 @@ void sub_145a539a0(struct s_145a539a0_0 *a1)
             sub_144d9c130(v5);
         }
     }
-    if (a1->f0x52_16 != 0) {
+    if (__builtin_expect(!!(a1->f0x52_16 != 0), 0)) {
         v6 = a1->f0x48_64;
         if (v6 != 0) {
             sub_144d9c130(v6); return;

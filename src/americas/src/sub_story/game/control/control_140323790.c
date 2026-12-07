@@ -12,7 +12,7 @@ uint64_t class_146195790__vf9(struct class_146195790 *self)
 
     v1 = (struct class_146194cc0 *)self->f0x8_64;
     v2 = (uint64_t)v1->vt->vf9;
-    if (v2 != (uint64_t)class_146194cc0__vf9) {
+    if (__builtin_expect(!!(v2 != (uint64_t)class_146194cc0__vf9), 0)) {
         return ((fn_t)v2)(v1, class_146194cc0__vf9);
     }
     return ((void * (*)(FD_ANYARGS))class_146194cc0__vf9)(v1, 16);

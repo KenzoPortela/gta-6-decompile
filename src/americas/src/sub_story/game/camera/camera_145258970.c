@@ -8,7 +8,7 @@ uint64_t sub_145258970(void *a1, void *a2)
     uint64_t v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12;
 
     v1 = *(uint128_t *)a2;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         v2 = 0;
     } else {
         v3 = ((uint64_t)((uint32_t)(v1 >> 96) >> 24) << 56) | (((uint64_t)(((uint32_t)(v1 >> 96) >> 16) & 0xff) << 48) | (((uint64_t)(uint8_t)(v1 >> 104) << 40) | (((uint64_t)(uint8_t)(v1 >> 96) << 32) | (uint32_t)(v1 >> 64))));

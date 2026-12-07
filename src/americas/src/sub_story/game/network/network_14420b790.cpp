@@ -42,7 +42,7 @@ int32_t class_1465bba50::vf6()
                 v9 = self->f0x28_64;
                 v10 = v8;
                 for (;;) {
-                    if (v9 < 4294967296) {
+                    if (__builtin_expect(!!(v9 < 4294967296), 0)) {
                         pause();
                         v9 = self->f0x28_64;
                     } else {
@@ -96,7 +96,7 @@ int32_t class_1465bba50::vf7(uint64_t a2)
             v5 = v1;
             v6 = atomic_cas32((uint64_t)&self->f0x20_32, v1, v1 + 256);
             v7 = v1 == v6;
-            if (v1 != v6) {
+            if (__builtin_expect(!!(v1 != v6), 1)) {
                 v1 = v7 ? v5 : (uint64_t)v6;
                 continue;
             }
@@ -105,7 +105,7 @@ int32_t class_1465bba50::vf7(uint64_t a2)
                 v9 = self->f0x28_64;
                 v10 = v8;
                 for (;;) {
-                    if (v9 < 4294967296) {
+                    if (__builtin_expect(!!(v9 < 4294967296), 0)) {
                         pause();
                         v9 = self->f0x28_64;
                     } else {

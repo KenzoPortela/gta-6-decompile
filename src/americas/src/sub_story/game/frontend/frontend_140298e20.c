@@ -15,8 +15,8 @@ void sub_140298e20(struct s_140298e20_0 *a1, uint8_t a2)
         do {
             v2 = v2 + 1;
             v4 = a1->f0xf8_64 + v3;
-            *(uint8_t *)v4 = (*(uint8_t *)v4 & 0xfc) | v1;
             v3 = v3 + 80;
+            *(uint8_t *)v4 = (*(uint8_t *)v4 & 0xfc) | v1;
         } while (v2 < a1->f0xf4_32);
     }
     return;

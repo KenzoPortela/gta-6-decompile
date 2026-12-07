@@ -25,7 +25,7 @@ int32_t sub_141a16350(void *a1, uint64_t a2)
     v4 = 0;
     v1 = 0;
     for (;;) {
-        if (v3 == 38) {
+        if (__builtin_expect(!!(v3 == 38), 1)) {
             a1 = a1 + 1;
             v4 = 38;
         } else {
@@ -44,13 +44,13 @@ int32_t sub_141a16350(void *a1, uint64_t a2)
             if (v5 != 32) break;
             a1 = a1 + 1;
         }
-        if (v5 == 40) {
+        if (__builtin_expect(!!(v5 == 40), 0)) {
             a1 = a1 + 1;
             v6 = sub_141a16350(a1, a2);
             v7 = 1;
             for (;;) {
                 v8 = *(uint8_t *)a1;
-                if (v8 == 40) {
+                if (__builtin_expect(!!(v8 == 40), 0)) {
                     v7 = v7 + 1;
                 } else if (v8 == 41) {
                     if (v7 == 1) break;

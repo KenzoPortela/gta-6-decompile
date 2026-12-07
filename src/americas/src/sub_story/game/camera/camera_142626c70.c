@@ -27,12 +27,12 @@ int8_t sub_142626c70(void *a1, uint64_t a2)
     v7 = v2;
     do {
         v8 = *(uint32_u *)(v3 + (v4 << 2));
-        if ((uint32_t)v2 != -1) {
+        if (__builtin_expect(!!((uint32_t)v2 != -1), 0)) {
             if (v8 != 0) {
                 v9 = (uint32_t)v4 << 5;
                 v10 = v9 - (uint32_t)v2;
                 v11 = (uint32_t)a2 - v10;
-                if ((uint32_t)a2 <= v10) {
+                if (__builtin_expect(!!((uint32_t)a2 <= v10), 1)) {
                     v12 = 0xffffffff;
                     v6 = (uint32_t)v12;
                     *(uint32_u *)a1 = v12;
@@ -113,13 +113,13 @@ int8_t sub_142626c70(void *a1, uint64_t a2)
             } while ((uint32_t)a2 != v21);
             return v1;
         }
-        if (v8 == 0) {
+        if (__builtin_expect(!!(v8 == 0), 1)) {
             v12 = (uint32_t)v4 << 5;
             v6 = (uint32_t)v12;
             *(uint32_u *)a1 = v12;
             v7 = v6;
         } else {
-            if (((v8 == -1) | ((uint32_t)a2 > 31)) != 0) {
+            if (__builtin_expect(!!(((v8 == -1) | ((uint32_t)a2 > 31)) != 0), 1)) {
                 v12 = 0xffffffff;
                 goto continue_b33;
             }

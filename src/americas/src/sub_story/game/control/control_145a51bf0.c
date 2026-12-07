@@ -10,7 +10,7 @@ void *sub_145a51bf0(void *a1, uint32_t a2, struct s_145a51c40_0 *a3)
     struct s_145a51bf0_32 *v3;
 
     v1 = sub_145a51c40(a3);
-    if (a2 == 0) {
+    if (__builtin_expect(!!(a2 == 0), 0)) {
         v2 = NULL;
     } else {
         v3 = *(ptr_u *)(a1 + ((uint64_t)((uint32_t)v1 % a2) << 3));
@@ -38,11 +38,11 @@ uint64_t sub_145a51c40(struct s_145a51c40_0 *a1)
     if ((v1 >> 26) & 1) {
         return 0;
     }
-    if ((v1 >> 41) & 1) {
+    if (__builtin_expect(!!((v1 >> 41) & 1), 0)) {
         return 2;
     }
     v2 = a1->f0xc8_64;
-    if (((uint8_t)v2 & 0x10) == 0) {
+    if (__builtin_expect(!!(((uint8_t)v2 & 0x10) == 0), 0)) {
         v3 = (uint64_t)((v2 >> 12) & 1) * 3 + 1;
     } else {
         v3 = 3;

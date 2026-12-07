@@ -355,8 +355,8 @@ uint64_t sub_1427eb590(uint32_t a1)
     *(uint32_u *)&local_c0[120] = v2->f0x6e0_32;
     *(ptr_u *)&local_c0[112] = (void *)&g_146558608;
     *(uint32_u *)&local_c0[128] = v2->f0x6e8_32;
-    *(uint32_u *)&local_c0[136] = v2->f0x6f0_32;
     *(uint32_u *)&local_728[1060] = a1;
+    *(uint32_u *)&local_c0[136] = v2->f0x6f0_32;
     v20 = (struct class_146194cc0 *)v19->f0x8_64;
     v20->vt->vf8(v20, local_728);
     *(ptr_u *)local_728 = (void *)&g_14655b9a0;
@@ -400,7 +400,7 @@ struct class_14659e650 *sub_1427ebd40(void)
 
 void sub_1427ebd50(uint64_t a1, struct class_1462ec860 *a2)
 {
-    if (a2 != NULL) {
+    if (__builtin_expect(!!(a2 != NULL), 0)) {
         ((struct class_1462ec860 *)(a2))->ctor(); return;
     }
     return;

@@ -37,7 +37,7 @@
 
 int32_t class_1462053e0::vf3(int32_t a2, uint32_t a3)
 {
-    if (a2 < 0) {
+    if (__builtin_expect(!!(a2 < 0), 1)) {
         return 0;
     }
     if (a2 == 0) {
@@ -49,13 +49,13 @@ int32_t class_1462053e0::vf3(int32_t a2, uint32_t a3)
         }
         sub_14264aa70(this);
     } else if (a2 == 2) {
-        if (a3 == 1) {
-            sub_14264ac30(this);
-        } else {
+        if (!(a3 == 1)) {
             if (a3 != 0) {
                 return 0;
             }
             sub_14264abe0(this);
+        } else {
+            sub_14264ac30(this);
         }
     } else if (a2 != 3) {
         return 1;
@@ -111,7 +111,7 @@ void sub_14264aa70(struct class_1462053e0 *a1)
         v11 = 0;
     } else {
         v12 = ((uint64_t)(sub_144ed0b20(v10->f0xc_32)));
-        if (v12 == 0) {
+        if (__builtin_expect(!!(v12 == 0), 1)) {
             v11 = 0;
         } else {
             v11 = *(uint128_t *)(v12 + 16);
@@ -197,7 +197,7 @@ int8_t sub_14264acc0(struct s_14264acc0_0 *a1, struct s_14264acc0_1 *a2)
         return 0;
     }
     ((struct class_1461bf888 *)((struct class_1461bf888 *)local_b0))->ctor_5();
-    if ((uint8_t)sub_145156580(v2->f0x26f0_32, (__clobbered_rdx & 0xffffffffffffff00) | v2->f0x2760_8, *(uint32_u *)&local_b0[64], *(uint32_u *)&local_b0[88]) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_145156580(v2->f0x26f0_32, (__clobbered_rdx & 0xffffffffffffff00) | v2->f0x2760_8, *(uint32_u *)&local_b0[64], *(uint32_u *)&local_b0[88]) == 0), 1)) {
         return 0;
     }
     if (v2->f0x2a70_8 != 1) {
@@ -293,8 +293,8 @@ int8_t sub_14264ade0(struct class_1462053e0 *a1, struct s_14264ade0_1 *a2)
     *(uint32_u *)&local_198[252] = 0;
     *(uint8_t *)&local_198[248] = 0;
     *(uint8_t *)&local_198[249] = 0;
-    *(uint8_t *)&local_198[250] = 1;
     *(uint128_t *)&local_198[256] = 0;
+    *(uint8_t *)&local_198[250] = 1;
     *(uint64_u *)&local_198[272] = 0xffffffff00000000;
     *(uint64_u *)&local_198[280] = 0xffffffffffffffff;
     *(uint16_u *)&local_198[288] = 1;

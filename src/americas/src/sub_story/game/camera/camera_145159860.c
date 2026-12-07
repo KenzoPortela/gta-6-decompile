@@ -12,7 +12,7 @@ struct s_145159920_0 *sub_145159860(struct s_145159860_0 *a1, struct s_145159920
 
     v1 = (struct s_145159920_0 *)sub_14515ba70(a1, 1);
     sub_145159920(v1, a2);
-    if (a1->f0x38_64 != 0) {
+    if (__builtin_expect(!!(a1->f0x38_64 != 0), 0)) {
         return v1;
     }
     return sub_1451598a0(a1);

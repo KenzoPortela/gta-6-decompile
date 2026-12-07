@@ -11,7 +11,7 @@ uint64_t sub_14180fee0(struct s_14180fee0_0 *a1)
     uint64_t v1, v2, v3;
     uint32_t local_28;
 
-    if (a1->f0x14_32 != 0) {
+    if (__builtin_expect(!!(a1->f0x14_32 != 0), 0)) {
         QueryPerformanceCounter(&local_28);
         sub_14180ff80(&local_28, local_28);
         v1 = sub_14195f910(a1);
@@ -27,11 +27,11 @@ uint64_t sub_14180fee0(struct s_14180fee0_0 *a1)
 
 uint64_t sub_14180ff50(struct s_14180ff50_0 *a1)
 {
-    int32_t v1;
+    uint32_t v1;
     uint64_t v2;
 
     v1 = a1->f0xc_32;
-    if (a1->f0x14_32 != 0) {
+    if (__builtin_expect(!!(a1->f0x14_32 != 0), 0)) {
         v2 = (uint32_t)v1;
     } else {
         v2 = mulhi_u64((a1->f0x20_32 * (uint64_t)v1) >> 2, 0x28f5c28f5c28f5c3) >> 2;

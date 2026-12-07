@@ -9,7 +9,7 @@ uint64_t sub_1414d3f80(uint32_t a1)
 {
     uint64_t v1, v3, v6, v7, v8;
     uint32_t v2;
-    uint8_t v4;
+    int8_t v4;
     uint16_t v5;
     void *v9;
 

@@ -84,7 +84,7 @@ int8_t sub_1417f1c60(struct s_1417f1c60_0 *a1, float a2, void *a3)
         return 0;
     }
     v2 = (void *)a1 + 1792;
-    if (a1->f0x70c_8 == 0) {
+    if (__builtin_expect(!!(a1->f0x70c_8 == 0), 0)) {
         sub_141396aa0(a1, v1);
     }
     ((void (*)(FD_ANYARGS))sub_1452cb890)(v2, __noarg,   &v3);

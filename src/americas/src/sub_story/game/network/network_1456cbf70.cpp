@@ -42,7 +42,7 @@ void sub_1456cbff0(struct class_146412c90 *a1)
     sub_1456cc030(a1);
     sub_1456cc060(a1);
     v1 = a1->f0x708_16;
-    if (((uint8_t)v1 & 2) != 0) {
+    if (__builtin_expect(!!(((uint8_t)v1 & 2) != 0), 0)) {
         a1->f0x708_16 = (uint32_t)v1 & 0xfffd;
     }
     return;
@@ -53,7 +53,7 @@ void sub_1456cc030(struct class_146412c90 *a1)
     struct s_1456cc030_32 *v1;
 
     v1 = (struct s_1456cc030_32 *)sub_1405b80f0(((struct s_1400016d0_33 *)(a1->f0x10_64)), a1->f0x608_32, ((char *)((void *)a1)) + 1352);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v1->f0x64_32 = 0;
     }
     return;
@@ -64,7 +64,7 @@ void sub_1456cc060(struct class_146412c90 *a1)
     struct s_1456cc060_32 *v1;
 
     v1 = (struct s_1456cc060_32 *)sub_1456cc090(((struct s_1400016d0_33 *)(a1->f0x10_64)), a1->f0x608_32, ((char *)((void *)a1)) + 1352);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v1->f0x64_32 = 0;
     }
     return;

@@ -10,10 +10,10 @@ void __report_securityfailure(uint32_t a1)
     uint32_t shadow_0;
 
     shadow_0 = a1;
-    if ((uint32_t)IsProcessorFeaturePresent(23) == 0) {
+    if (__builtin_expect(!!((uint32_t)IsProcessorFeaturePresent(23) == 0), 0)) {
         capture_current_context(&g_146e09060);
-        *(uint64_u *)&g_146e09158 = ret_addr;
         *(ptr_u *)&g_146e090f8 = &shadow_0;
+        *(uint64_u *)&g_146e09158 = ret_addr;
         *(uint64_u *)&g_146e08fd0 = *(uint64_u *)&g_146e09158;
         *(uint32_u *)&g_146e08fc0 = 0xc0000409;
         *(uint32_u *)&g_146e08fc4 = 1;
@@ -39,10 +39,10 @@ void __report_gsfailure(uint64_t a1)
     uint64_t shadow_0;
 
     shadow_0 = a1;
-    if ((uint32_t)IsProcessorFeaturePresent(23) == 0) {
+    if (__builtin_expect(!!((uint32_t)IsProcessorFeaturePresent(23) == 0), 0)) {
         capture_previous_context(&g_146e09060);
-        *(uint64_u *)&g_146e09158 = ret_addr;
         *(ptr_u *)&g_146e090f8 = &shadow_0;
+        *(uint64_u *)&g_146e09158 = ret_addr;
         *(uint64_u *)&g_146e08fd0 = *(uint64_u *)&g_146e09158;
         *(uint64_u *)&g_146e090e0 = shadow_0;
         *(uint32_u *)&g_146e08fc0 = 0xc0000409;

@@ -80,8 +80,8 @@ struct class_1465ccc40 *class_1465ccc40::ctor(struct class_1465ccd50 *a2, void *
     this->f0xa8_64 = 0;
     this->f0xa0_32 = 0;
     *(v256_u *)(((char *)((void *)this)) + 128) = v256(0, 0, 0, 0);
-    v1 = (this->f0xf0_8 & 0xf8) | 2;
     this->f0xb0_8 = (this->f0xb0_8 & 0xf8) | 2;
+    v1 = (this->f0xf0_8 & 0xf8) | 2;
     this->f0xe8_64 = 0;
     this->f0xe0_32 = 0;
     *(v256_u *)(((char *)((void *)this)) + 192) = v256(0, 0, 0, 0);

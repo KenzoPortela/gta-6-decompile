@@ -6,7 +6,7 @@
 void class_146681ab0::vf5()
 {
     void *v1, *v4, *v15, *v16, *v17, *v18, *v19, *v21, *v22, *v23, *v24, *v25, *v26, *v27;
-    uint32_t v2, v28;
+    int32_t v2, v28;
     uint64_t v3, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14;
     v256_t v20;
 
@@ -95,7 +95,7 @@ void sub_1451c9970(void *a1, uint128_t a2, uint32_t a3)
 {
     float v1;
 
-    if (a3 != 0) {
+    if (__builtin_expect(!!(a3 != 0), 0)) {
         if (a3 != 1) {
             return;
         }
@@ -128,8 +128,8 @@ void sub_1451c9990(struct s_1451c9990_0 *a1)
     a1->f0x348_8 = 0;
     *(uint128_t *)(((char *)((void *)a1)) + 816) = 0;
     a1->f0x340_32 = 0;
-    a1->f0x344_32 = 0x4cbebc20;
     a1->f0x368_8 = 0;
+    a1->f0x344_32 = 0x4cbebc20;
     *(uint128_t *)(((char *)((void *)a1)) + 848) = 0;
     a1->f0x360_64 = 0x4cbebc2000000000;
     a1->f0x388_8 = 0;

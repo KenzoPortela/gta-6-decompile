@@ -63,8 +63,8 @@ void *sub_14221f710(void *a1, void *a2, int32_t a3)
     v1 = a1;
     v4 = 1;
     do {
-        if (v3 > 127) {
-            if (v3 > 2047) {
+        if (__builtin_expect(!!(v3 > 127), 0)) {
+            if (__builtin_expect(!!(v3 > 2047), 0)) {
                 *(uint8_t *)v1 = (uint8_t)((uint32_t)v3 >> 12) | 0xe0;
                 *(uint8_t *)(v1 + 1) = ((uint8_t)(v3 >> 6) & 0x3f) | 0x80;
                 *(uint8_t *)(v1 + 2) = ((uint8_t)v3 & 0x3f) | 0x80;
@@ -94,13 +94,13 @@ int8_t sub_14221f7c0(uint8_t a1)
 
 int32_t sub_14221f7d0(void *a1, void *a2)
 {
-    int32_t v1;
+    uint32_t v1;
     void *v2, *v3, *v7;
     uint64_t v4, v5;
     uint32_t v6, v9;
     uint8_t v8;
 
-    if (a1 == NULL || a2 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL || a2 == NULL), 0)) {
         return 0;
     }
     if (*(uint8_t *)a1 == 0) {
@@ -274,7 +274,7 @@ uint64_t sub_14221fa10(void *a1, void *a2)
     uint32_t local_48;
     uint32_t local_44;
 
-    if (a2 == NULL) {
+    if (__builtin_expect(!!(a2 == NULL), 1)) {
         a1 = NULL;
         return (uint64_t)a1;
     }

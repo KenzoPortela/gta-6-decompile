@@ -60,7 +60,7 @@ uint64_t sub_141b97710(uint32_t a1, void *a2, uint32_t a3, void *a4, uint64_t a5
             v7 = *(uint32_u *)(a2 + (v6 << 2) + 40);
             if ((v7 & 0x3f8000) == 0xf0000) break;
             v6 = v6 + 1;
-            if (v5 == v6) {
+            if (__builtin_expect(!!(v5 == v6), 1)) {
                 return (uint64_t)a4 + (uint64_t)(uint32_t)v4 * 112;
             }
         }

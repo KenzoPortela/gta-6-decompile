@@ -117,7 +117,7 @@ void sub_142332b20(struct s_142332f20_0 *a1)
 
 int32_t sub_142332b30(struct s_142332bb0_0 *a1, struct s_142332b30_1 *a2)
 {
-    int8_t v1;
+    uint8_t v1;
     uint64_t v2;
     uint8_t local_38[9];
     uint8_t local_28[12];
@@ -132,8 +132,8 @@ int32_t sub_142332b30(struct s_142332bb0_0 *a1, struct s_142332b30_1 *a2)
     sub_142332bb0(a1, (uint32_t)v1, ((struct class_1461ca4e0 *)(local_28)));
     if (v1 < 1) {
         *(ptr_u *)local_38 = (void *)&g_1461bbc20;
-        *(uint8_t *)&local_38[8] = 255;
         v2 = (uint64_t)local_38;
+        *(uint8_t *)&local_38[8] = 255;
     } else {
         *(ptr_u *)local_38 = (void *)&g_1461bbbe0;
         *(uint8_t *)&local_38[8] = 1;
@@ -369,7 +369,7 @@ void class_1461b99f0::sub_142332ff0()
 
 void sub_142333060(uint32_t a1, uint8_t a2, void *a3)
 {
-    if ((a2 & 1) == 0) {
+    if (__builtin_expect(!!((a2 & 1) == 0), 0)) {
         sub_142333090(a3, a1); return;
     }
     sub_142333080(a3, a1); return;

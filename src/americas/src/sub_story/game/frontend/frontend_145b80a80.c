@@ -16,8 +16,8 @@ void sub_145b80a80(void)
     *(uint8_t *)&g_14abcda10 = 0;
     *(uint128_u *)&g_14abcd9f0 = 0;
     *(uint32_u *)&g_14abcda00 = 0;
-    *(uint64_u *)&g_14abcda28 = 127;
     *(uint64_u *)&g_14abcda20 = 0xffffffff00000000;
+    *(uint64_u *)&g_14abcda28 = 127;
     *(uint32_u *)&g_14abcda30 = 0;
     *(uint32_u *)&g_14abcda3c = 1000;
     *(uint64_u *)&g_14abcda40 = 0;

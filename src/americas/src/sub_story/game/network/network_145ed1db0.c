@@ -11,14 +11,14 @@ int32_t sub_145ed1db0(struct s_145ed1db0_0 *a1, int32_t a2)
     int32_t v9;
 
     v1 = a1->f0x10_16;
-    if (a1->f0x0_8 == 0) {
+    if (__builtin_expect(!!(a1->f0x0_8 == 0), 1)) {
         if (v1 == 0) {
             return 0xffffffff;
         }
         v2 = (void *)a1->f0x8_64;
         v3 = 0;
         for (;;) {
-            if (*(uint32_u *)(v2 + (v3 << 3)) == (uint32_t)a2) {
+            if (__builtin_expect(!!(*(uint32_u *)(v2 + (v3 << 3)) == (uint32_t)a2), 0)) {
                 return v3;
             }
             v3 = v3 + 1;

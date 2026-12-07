@@ -90,7 +90,7 @@ struct s_1455c1f80_0 *sub_1455c1f80(struct s_1455c1f80_0 *a1, struct s_1455c1f80
     a1->f0x0_64 = 2;
     v21 = a2->f0x0_32;
     v22 = a2->f0x4_32;
-    if (v22 == 0 || (v21 & 0xfffffff) != 2) {
+    if (__builtin_expect(!!(v22 == 0 || (v21 & 0xfffffff) != 2), 0)) {
         a1->f0x0_32 = v21;
         a1->f0x4_32 = v22;
         a2->f0x0_64 = 2;

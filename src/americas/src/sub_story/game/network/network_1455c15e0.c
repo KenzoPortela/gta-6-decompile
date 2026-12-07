@@ -25,7 +25,7 @@ void *sub_1455c15e0(struct s_1455c15e0_0 *a1, uint32_t a2)
         v3 = v7 >= a2 ? v5 : ~v5 + v3;
         v4 = (struct s_1455c15e0_32 *)(v7 < a2 ? (uint64_t)v6 + 16 : (uint64_t)v4);
     } while ((int64_t)v3 > 0);
-    if ((uint64_t)v4 != (uint64_t)v2 + ((uint32_t)v1 << 4) && v4->f0x0_32 == a2) {
+    if (__builtin_expect(!!((uint64_t)v4 != (uint64_t)v2 + ((uint32_t)v1 << 4) && v4->f0x0_32 == a2), 0)) {
         return (void *)v4->f0x8_64;
     }
     return NULL;

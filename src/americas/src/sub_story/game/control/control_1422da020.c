@@ -15,7 +15,7 @@ __regs_t sub_1422da020(uint32_t a1)
 
     local_8 = rsi;
     v1 = *(uint32_u *)&g_1474f75b0;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return __regs(  0,   xmm0);
     }
     v2 = *(ptr_u *)&g_1474f75b8;

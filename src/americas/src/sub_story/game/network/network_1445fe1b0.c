@@ -4,11 +4,11 @@
 
 void *sub_1445fe1b0(struct s_1445fe1b0_0 *a1, uint32_t a2, struct s_1445fe1b0_2 *a3)
 {
-    uint32_t v1;
+    int32_t v1;
     uint64_t v2, v3, v4;
 
     v1 = (a2 & 0x1f) - 1;
-    if (v1 > 13) {
+    if (__builtin_expect(!!(v1 > 13), 0)) {
         v2 = a1->f0x298_64 + 208;
     } else {
         switch ((uint64_t)v1) {
@@ -42,7 +42,7 @@ void *sub_1445fe1b0(struct s_1445fe1b0_0 *a1, uint32_t a2, struct s_1445fe1b0_2 
             v2 = a1->f0x298_64 + 208;
             break;
         case 9:
-            if (a3 == NULL) {
+            if (__builtin_expect(!!(a3 == NULL), 1)) {
                 v2 = a1->f0x208_64 + 208;
             } else {
                 v2 = a1->f0x240_64 + 208;

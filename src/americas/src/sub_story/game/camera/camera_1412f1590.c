@@ -8,7 +8,7 @@ int32_t sub_1412f1590(uint64_t a1, struct s_1412f1590_1 *a2)
 {
     uint64_t rax;
 
-    if ((uint32_t)(a1 - 4) <= 1) {
+    if (__builtin_expect(!!((uint32_t)(a1 - 4) <= 1), 1)) {
         return (rax & 0xffffffffffffff00) | 1;
     }
     if ((uint32_t)a1 == 2) {

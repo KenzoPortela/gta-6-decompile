@@ -27,7 +27,7 @@ uint64_t class_1465b0a20::vf13()
     ((void (*)(FD_ANYARGS))sub_145a08e10)(18,   &v1);
     ((void (*)(FD_ANYARGS))sub_145a08e10)(*(uint32_u *)(this->f0x50_64 + 44),   &v2);
     v3 = (struct s_14419ccb0_34 *)sub_14510c5f0();
-    if (v2 == 0 || v1 == NULL || (int8_t)v3->f0x8c_8 > -1) {
+    if (__builtin_expect(!!(v2 == 0 || v1 == NULL || (int8_t)v3->f0x8c_8 > -1), 1)) {
         return (uint64_t)v3;
     }
     if (*(uint32_u *)(this->f0x50_64 + 76) == 0) {

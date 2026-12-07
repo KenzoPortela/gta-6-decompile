@@ -5,7 +5,7 @@
 
 void sub_143303460(uint64_t a1, struct s_145999800_0 *a2)
 {
-    if (a2 != NULL) {
+    if (__builtin_expect(!!(a2 != NULL), 0)) {
         sub_145999800(a2); return;
     }
     return;

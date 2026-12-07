@@ -31,7 +31,7 @@ void *sub_144d8bee0(struct s_144d8bee0_0 *a1, struct s_144d8bee0_1 *a2, void *a3
             v10 = v7;
             v11 = v9;
         } else {
-            if (v9 != 0) {
+            if (__builtin_expect(!!(v9 != 0), 0)) {
                 v11 = v9;
             } else {
                 if (*(uint16_u *)(v6 + 64) == 0) {
@@ -75,8 +75,8 @@ void *sub_144d8bee0(struct s_144d8bee0_0 *a1, struct s_144d8bee0_1 *a2, void *a3
         v32 = v26 - v29;
         v33 = v11 * *(uint32_u *)(v18 + 96);
         v34 = *(int16_u *)(v6 + 112) * *(uint32_u *)(v18 + 224);
-        v35 = v30 + v33;
         v36 = v30 - v33;
+        v35 = v30 + v33;
         v37 = v34 + v23;
         v38 = v23 - v34;
         v39 = v37 + v35;
@@ -143,11 +143,11 @@ void *sub_144d8bee0(struct s_144d8bee0_0 *a1, struct s_144d8bee0_1 *a2, void *a3
         v67 = v66 + v61;
         v68 = v61 - v66;
         v69 = *(uint32_u *)(v47 + 8);
-        v70 = v53 + v69;
         v71 = v69 - (uint32_t)v53;
+        v70 = v53 + v69;
         v72 = *(uint32_u *)(v47 + 16);
-        v73 = v72 + v49;
         v74 = v49 - v72;
+        v73 = v72 + v49;
         v75 = v73 + v70;
         v76 = (int32_t)((v74 + v71) * 473) >> 8;
         v77 = ((int32_t)(v71 * 0xfffffd63) >> 8) - v75 + v76;

@@ -41,7 +41,7 @@ uint64_t class_1465e7430::sub_140090a20(struct s_140007b80_0 *a2)
         v7 = ((fn_t)v6)(v5, 5, v4);
     }
     v8 = this->f0x28_64;
-    if (v8 == 0) {
+    if (__builtin_expect(!!(v8 == 0), 1)) {
         return v7;
     }
     v9 = a2->f0x0_64;

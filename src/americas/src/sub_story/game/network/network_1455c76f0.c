@@ -9,12 +9,12 @@ void sub_1455c76f0(struct s_1455c76f0_0 *a1, struct s_1455c76f0_1 *a2)
     uint128_t xmm0;
     int16_t v1;
     struct s_1455c76f0_32 *v2;
-    int32_t v3;
+    uint32_t v3;
     void *v4;
     uint64_t v5;
     uint128_t v6;
 
-    if ((a2->f0x94_8 & 1) == 0) {
+    if (__builtin_expect(!!((a2->f0x94_8 & 1) == 0), 1)) {
         return;
     }
     v1 = a1->f0x92_16;

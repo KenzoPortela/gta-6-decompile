@@ -50,7 +50,7 @@ uint64_t class_146203970__vf3(void)
 {
     uint64_t v1;
 
-    if (*(int32_u *)&g_1476d1d4c > *(int32_u *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 4)) {
+    if (__builtin_expect(!!(*(int32_u *)&g_1476d1d4c > *(int32_u *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 4)), 0)) {
         sub_1455db8cc(&g_1476d1d4c);
         if (*(uint32_u *)&g_1476d1d4c == -1) {
             *(uint64_u *)&g_1476d1d32 = 0x551a1c1b05130e11;
@@ -230,7 +230,7 @@ int8_t class_146203970::vf10(int32_t a2, void *a3)
             *(uint64_u *)a3 = *(uint32_u *)(((char *)((void *)this)) + v1);
             return 1;
         }
-        if (a2 == -1321259985) {
+        if (__builtin_expect(!!(a2 == -1321259985), 0)) {
             v1 = 84;
             *(uint64_u *)a3 = *(uint32_u *)(((char *)((void *)this)) + v1);
             return 1;

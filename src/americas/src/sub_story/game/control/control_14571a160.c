@@ -16,7 +16,7 @@ void sub_14571a160(struct class_1463fc300 *a1)
     uint8_t local_81[89];
 
     v1 = (struct class_1465b24e0 *)a1->f0x768_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         a1->f0x9d4_32 = 0xbf800000;
         return;
     }

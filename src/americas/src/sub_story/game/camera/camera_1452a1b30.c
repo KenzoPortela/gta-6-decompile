@@ -35,7 +35,7 @@ void sub_1452a1b80(uint32_t a1, void *a2, struct class_14652c990 *a3)
     for (;;) {
         v3 = *(ptr_u *)(a2 + v2);
         v4 = *(uint64_u *)(v3->f0x0_64 + 56);
-        if (v4 != (uint64_t)class_14652bed0__vf7) {
+        if (__builtin_expect(!!(v4 != (uint64_t)class_14652bed0__vf7), 0)) {
             if (v4 != (uint64_t)class_14652bd10__vf7) {
                 ((fn_t)v4)(v3, a3);
             } else {

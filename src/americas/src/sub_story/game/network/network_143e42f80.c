@@ -11,7 +11,7 @@ int8_t sub_143e42f80(uint32_t a1)
 
     v1 = *(ptr_u *)&g_1498cc2c8;
     v2 = a1 & 0x1fffffff;
-    if (((v1 == NULL) | (v2 == 0)) == 0) {
+    if (__builtin_expect(!!(((v1 == NULL) | (v2 == 0)) == 0), 0)) {
         v3 = *(uint8_t *)(v1 + ((uint64_t)(v2 - 1) << 4) + 12);
         return (v3 != 3) & (v3 != 0);
     }

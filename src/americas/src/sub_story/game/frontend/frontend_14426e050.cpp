@@ -175,7 +175,7 @@ int32_t sub_14426e370(struct class_1465bfa70 *a1)
     v1 = (void *)sub_140aa68b0();
     v2 = ((char *)((void *)a1)) + 336;
     v3 = sub_140aa68c0(v1, *(uint32_u *)(a1->f0x48_64 + 44), v2);
-    if ((uint8_t)v3 == 0) {
+    if (__builtin_expect(!!((uint8_t)v3 == 0), 0)) {
         return v3;
     }
     v4 = *(uint128_t *)v2;
@@ -413,8 +413,8 @@ void class_1465bfa70::deleting_dtor()
     this->vt = ((struct class_1465bfa70_vtbl *)((void *)&g_1465bfa70));
     sub_141484dd0(((struct s_140007f80_0 *)(this)));
     v1 = this->f0x20_32;
-    v2 = (void *)this->f0x28_64;
     v3 = v1 << 4;
+    v2 = (void *)this->f0x28_64;
     if (v3 == 0) {
         v4 = 0;
     } else {

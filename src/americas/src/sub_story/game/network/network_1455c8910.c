@@ -10,7 +10,7 @@ uint64_t sub_1455c8910(uint64_t a1, struct s_1455c8910_1 *a2)
 
     v1 = (a1 - (a2->f0x68_64 + a2->f0x58_64)) / a2->f0x50_64;
     v2 = a2->f0x70_32;
-    if (a2->f0x78_32 - a2->f0x74_32 >= v2) {
+    if (__builtin_expect(!!(a2->f0x78_32 - a2->f0x74_32 >= v2), 1)) {
         return v1;
     }
     v3 = v2;

@@ -24,9 +24,7 @@ uint64_t sub_1459ed3a0(uint32_t a1)
 
     v1 = ((struct class_14639aa60 *)(*(ptr_u *)&g_1492e0468));
     v2 = a1 != 2;
-    if (((v1 != NULL) | v2) != 0) {
-        v3 = (rax & 0xffffffffffffff00) | v2;
-    } else {
+    if (!(((v1 != NULL) | v2) != 0)) {
         v1 = (struct class_14639aa60 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(432, 8);
         if (v1 == NULL) {
             v3 = (uint64_t)v1;
@@ -36,6 +34,8 @@ uint64_t sub_1459ed3a0(uint32_t a1)
             v3 = (uint64_t)&g_14639aa60;
         }
         *(ptr_u *)&g_1492e0468 = v1;
+    } else {
+        v3 = (rax & 0xffffffffffffff00) | v2;
     }
     if (v1 == NULL) {
         return v3;

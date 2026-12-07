@@ -33,7 +33,7 @@ int8_t class_1463d19d0__vf22(uint64_t a1, int32_t a2)
             return 1;
         }
     } else if (a2 > 1035186396) {
-        if (a2 > 1649309961) {
+        if (__builtin_expect(!!(a2 > 1649309961), 0)) {
             if (a2 > 1794484403) {
                 if (a2 == 1794484404 || a2 == 1965792960) {
                     return 1;

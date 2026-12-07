@@ -59,7 +59,7 @@ void class_146641b70::dtor()
     this->vt = ((struct class_146641b70_vtbl *)((void *)&g_146641b70));
     v1 = this->f0x20_16;
     if (v1 == 0) {
-        if (this->f0x22_16 != 0) {
+        if (__builtin_expect(!!(this->f0x22_16 != 0), 0)) {
             v2 = this->f0x18_64;
             if (v2 != 0) {
                 sub_144d9c130(v2); return;
@@ -139,9 +139,9 @@ void sub_144616a10(uint64_t a1, struct s_144616960_0 *a2)
 struct s_144616a20_0 *sub_144616a20(struct s_144616a20_0 *a1)
 {
     a1->f0x0_64 = 0xffffffffffffffff;
-    a1->f0x8_64 = 0x4311000042480000;
     a1->f0x10_32 = 0x41a00000;
     a1->f0x28_32 = 0;
+    a1->f0x8_64 = 0x4311000042480000;
     *(uint128_u *)(((char *)((void *)a1)) + 24) = 0;
     return a1;
 }

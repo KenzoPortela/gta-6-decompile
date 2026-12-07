@@ -66,7 +66,7 @@ uint64_t class_146679a60::vf5(uint64_t a2, uint16_t a3, uint16_t a4, uint64_t a5
     *(uint64_u *)(((char *)(v3)) + 56) = a2;
     *(uint16_u *)(((char *)(v3)) + 72) = a4;
     *(uint64_u *)(((char *)(v3)) + 64) = v1;
-    if (this->f0xb0_16 < a3) {
+    if (__builtin_expect(!!(this->f0xb0_16 < a3), 0)) {
         this->f0xb0_16 = a3;
     }
     return v1;
@@ -130,7 +130,7 @@ int32_t sub_140138870(struct s_140138870_0 *a1, struct s_144e28fc0_0 *a2)
     uint32_t v1;
     uint32_t local_c;
 
-    if ((uint8_t)sub_140b245f0(a2, a1->f0x4_32, &local_c) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_140b245f0(a2, a1->f0x4_32, &local_c) == 0), 0)) {
         v1 = 0;
     } else {
         v1 = a1->f0x8_32 == local_c;

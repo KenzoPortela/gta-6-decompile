@@ -16,7 +16,7 @@ int8_t sub_140423a40(void)
 
 int8_t sub_140423a60(uint32_t a1)
 {
-    if (a1 != 0) {
+    if (__builtin_expect(!!(a1 != 0), 1)) {
         return 1;
     }
     return *(uint32_u *)&g_149251cf4 != 0;

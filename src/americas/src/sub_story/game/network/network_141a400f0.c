@@ -24,7 +24,7 @@ uint64_t sub_141a400f0(void *a1)
     }
     v2 = (struct s_140004b40_0 *)sub_14541e950(v1->f0x140_32);
     sub_140004b40(v2);
-    if (v1->f0x138_64 != 0) {
+    if (__builtin_expect(!!(v1->f0x138_64 != 0), 0)) {
         sub_141a40250(v1->f0x140_32, 0);
         v3 = v1->f0x140_32;
         if ((uint8_t)sub_141a401c0(v3) == 0) {
@@ -49,7 +49,7 @@ int8_t sub_141a401c0(uint32_t a1)
 {
     struct s_141a401c0_32 *v1;
 
-    if (*(uint32_u *)&g_149dd6f50 == a1) {
+    if (__builtin_expect(!!(*(uint32_u *)&g_149dd6f50 == a1), 0)) {
         v1 = (struct s_141a401c0_32 *)&g_149dd6f50;
     } else if (*(uint32_u *)&g_149dd6f90 == a1) {
         v1 = (struct s_141a401c0_32 *)&g_149dd6f90;
@@ -64,7 +64,7 @@ int8_t sub_141a401c0(uint32_t a1)
     } else if (*(uint32_u *)&g_149dd70d0 == a1) {
         v1 = (struct s_141a401c0_32 *)&g_149dd70d0;
     } else {
-        if (*(uint32_u *)&g_149dd7110 != a1) {
+        if (__builtin_expect(!!(*(uint32_u *)&g_149dd7110 != a1), 1)) {
             return 0;
         }
         v1 = (struct s_141a401c0_32 *)&g_149dd7110;
@@ -76,7 +76,7 @@ void sub_141a40250(uint32_t a1, uint8_t a2)
 {
     struct s_141a40250_32 *v1;
 
-    if (*(uint32_u *)&g_149dd6f50 == a1) {
+    if (__builtin_expect(!!(*(uint32_u *)&g_149dd6f50 == a1), 0)) {
         v1 = (struct s_141a40250_32 *)&g_149dd6f50;
     } else if (*(uint32_u *)&g_149dd6f90 == a1) {
         v1 = (struct s_141a40250_32 *)&g_149dd6f90;
@@ -104,7 +104,7 @@ void sub_141a402e0(uint32_t a1, uint64_t a2)
 {
     struct s_141a402e0_32 *v1;
 
-    if (*(uint32_u *)&g_149dd6f50 == a1) {
+    if (__builtin_expect(!!(*(uint32_u *)&g_149dd6f50 == a1), 0)) {
         v1 = (struct s_141a402e0_32 *)&g_149dd6f50;
     } else if (*(uint32_u *)&g_149dd6f90 == a1) {
         v1 = (struct s_141a402e0_32 *)&g_149dd6f90;
@@ -134,8 +134,8 @@ void sub_141a40370(uint32_t a1, uint64_t a2)
     uint64_t v2, v4, v5, v6, v7, v8, v9, v10;
     struct s_141a40370_32 *v3;
 
-    if (a2 == -1) {
-        if (*(uint32_u *)&g_149dd6f50 != a1) {
+    if (__builtin_expect(!!(a2 == -1), 0)) {
+        if (__builtin_expect(!!(*(uint32_u *)&g_149dd6f50 != a1), 0)) {
             if (*(uint32_u *)&g_149dd6f90 != a1) {
                 if (*(uint32_u *)&g_149dd6fd0 != a1) {
                     if (*(uint32_u *)&g_149dd7010 != a1) {
@@ -167,8 +167,8 @@ void sub_141a40370(uint32_t a1, uint64_t a2)
         } else {
             v1 = (struct s_141a40370_33 *)&g_149dd6f50;
         }
-        v1->f0x0_32 = 0;
         v1->f0x8_64 = 0xffffffffffffffff;
+        v1->f0x0_32 = 0;
         return;
     }
     v2 = *(uint64_u *)&g_149dd6f58;

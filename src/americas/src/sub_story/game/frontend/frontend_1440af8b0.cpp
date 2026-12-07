@@ -42,7 +42,7 @@ void class_1462f97e0::sub_1440af8b0(void *a2, uint8_t a3)
     }
     v12 = v_shuffle32x4(v3, v3, 3, 3, 7, 7);
     v13 = as_f32((uint32_t)v_shuffle32x4(v1, v1, 3, 3, 7, 7));
-    if (v13 > as_f32((uint32_t)v12)) {
+    if (__builtin_expect(!!(v13 > as_f32((uint32_t)v12)), 0)) {
         v14 = insert128(v12, as_u32(f32_min_x86(as_f32((uint32_t)v12) + v4, v13)), 0, 32);
     } else {
         v14 = insert128(v12, as_u32(f32_max_x86(as_f32((uint32_t)v12) - v4, v13)), 0, 32);

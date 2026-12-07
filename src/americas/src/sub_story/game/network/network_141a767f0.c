@@ -12,7 +12,7 @@ int32_t sub_141a767f0(struct s_141a767f0_0 *a1, void *a2)
 
     v1 = a1->f0x30_8;
     if (v1 != 4) {
-        if (v1 == 2) {
+        if (__builtin_expect(!!(v1 == 2), 1)) {
             return sub_1458175d0(a1, a2);
         }
     } else {

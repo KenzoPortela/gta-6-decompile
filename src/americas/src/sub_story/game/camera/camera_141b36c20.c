@@ -33,7 +33,7 @@ void *sub_141b36c20(uint32_t a1)
                     v13 = ctz32(v12);
                     if (*(uint32_u *)(v11 + (uint64_t)v13 * 368) != a1) goto continue_141b36c95;
                     v14 = v13 | (v7 << 4);
-                    if (v14 == -1) {
+                    if (__builtin_expect(!!(v14 == -1), 1)) {
                         v15 = v2 << 4;
                         v16 = (v15 & 0xf) * 368 + (uint64_t)(v15 >> 4) * 5904;
                         return (void *)(v16 != (uint64_t)(v2 & 0xfffffff) * 5904 ? (uint64_t)v3 + v16 + 24 : 0);

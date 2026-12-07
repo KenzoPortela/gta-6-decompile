@@ -31,7 +31,7 @@ uint64_t class_1467117f0::vf44()
         }
     }
     this->f0x80_32 = v5 | 0x10;
-    if (v6->f0x5c_8 != 0) {
+    if (__builtin_expect(!!(v6->f0x5c_8 != 0), 0)) {
         return v4;
     }
     return sub_140c92be0(((struct class_146707380 *)(this)), 1);
@@ -42,7 +42,7 @@ int8_t sub_145b3d1a0(uint32_t a1, void *a2)
     uint64_t v1, v2, v3, v5;
     bool v4;
 
-    if (a1 != 0) {
+    if (__builtin_expect(!!(a1 != 0), 0)) {
         v1 = a1;
         v2 = (v1 << 3) - 8;
         v3 = 0;

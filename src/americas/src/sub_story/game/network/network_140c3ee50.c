@@ -15,8 +15,8 @@ uint64_t sub_140c3ee50(struct s_140c3ee50_0 *a1)
 
     v1 = (void *)a1->f0x0_64;
     v2 = *(uint8_t *)(v1 + 8);
-    if (v2 < 68) {
-        if (v2 == 12) {
+    if (__builtin_expect(!!(v2 < 68), 0)) {
+        if (__builtin_expect(!!(v2 == 12), 1)) {
             v3 = (struct s_140c3ee50_32 *)a1->f0x10_64;
             v4 = 1;
             return sub_144da8040(v4, v3->f0x0_32);

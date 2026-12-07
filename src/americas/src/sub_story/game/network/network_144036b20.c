@@ -7,15 +7,15 @@
 
 uint64_t sub_144036b20(struct s_144036b20_0 *a1, struct s_144036b20_1 *a2)
 {
-    uint32_t v1, v3, v4, v5;
+    int32_t v1, v3, v4, v5;
     void *v2;
     uint64_t v6, v7, v9, v10, v11, v13;
     struct s_144036b20_32 *v8;
     bool v12;
 
     v1 = a1->f0x10_32;
-    v2 = (void *)a1->f0x20_64;
     v3 = v1 << 4;
+    v2 = (void *)a1->f0x20_64;
     if (v3 == 0) {
         v4 = 0;
     } else {

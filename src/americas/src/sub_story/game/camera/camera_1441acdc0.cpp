@@ -17,8 +17,8 @@ int8_t class_1465b26a0::vf13(uint32_t a2)
     if (v1 == 0) {
         return 0;
     }
-    v2 = (void *)this->f0x300_64;
     v3 = ((uint64_t)v1 << 3) - 8;
+    v2 = (void *)this->f0x300_64;
     v4 = 0;
     for (;;) {
         v5 = *(uint32_u *)(((char *)(v2)) + v4) == a2;

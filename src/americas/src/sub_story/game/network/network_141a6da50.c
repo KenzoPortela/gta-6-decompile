@@ -6,7 +6,7 @@
 
 int32_t sub_141a6da50(struct s_141a6da50_0 *a1, uint64_t a2)
 {
-    int16_t v1;
+    uint16_t v1;
     void *v2;
     uint64_t v3, v5;
     uint32_t v4, v7, v8;
@@ -25,7 +25,7 @@ int32_t sub_141a6da50(struct s_141a6da50_0 *a1, uint64_t a2)
         v6 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v4 >> 17) & 0x1f) << 3));
         if (v6 == NULL) goto continue_141a6dae8;
         v7 = *(uint32_u *)(v6->f0x28_64 + (v5 << 2));
-        if (((v7 >> 17) & 0x3ff) == v4 >> 22 && (v8 = v6->f0x30_32, (v7 & v8) == v8) && (uint32_t)v5 * v6->f0x8_32 + v6->f0x0_64 == a2) {
+        if (__builtin_expect(!!(((v7 >> 17) & 0x3ff) == v4 >> 22 && (v8 = v6->f0x30_32, (v7 & v8) == v8) && (uint32_t)v5 * v6->f0x8_32 + v6->f0x0_64 == a2), 1)) {
             return v3;
         }
     continue_141a6dae8:

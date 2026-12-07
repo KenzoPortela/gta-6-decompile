@@ -20,7 +20,7 @@ int8_t sub_14078b6b0(struct s_14078b6b0_0 *a1)
     if (a1 == NULL) {
         return 1;
     }
-    if ((a1->f0x14_8 & 4) != 0) {
+    if (__builtin_expect(!!((a1->f0x14_8 & 4) != 0), 0)) {
         v1 = (void *)a1->f0x28_64;
     } else {
         v1 = (void *)a1 + 40;

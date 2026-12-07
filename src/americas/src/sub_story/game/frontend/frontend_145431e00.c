@@ -12,11 +12,11 @@ int8_t sub_145431e00(struct s_145431e00_0 *a1)
     void *v14, *v16, *v18, *v21, *v34;
 
     v1 = a1->f0x3c_8 != 0;
-    if (!v1) {
+    if (__builtin_expect(!!(!v1), 1)) {
         return v1;
     }
     v2 = a1->f0x40_32;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         if (a1->f0x44_32 != a1->f0x48_32) {
             v3 = v2;
             for (;;) {
@@ -53,7 +53,7 @@ int8_t sub_145431e00(struct s_145431e00_0 *a1)
         v16 = (void *)(v13 + 12);
         v17 = *(uint32_u *)v16 - v15;
         v18 = (void *)(v13 + 16);
-        if (*(uint8_t *)v18 != 0) {
+        if (__builtin_expect(!!(*(uint8_t *)v18 != 0), 0)) {
             v19 = atomic_add32((uint64_t)&a1->f0x38_32, v17);
             v20 = *(uint32_u *)v13;
             if (v20 != 0) {

@@ -7,7 +7,7 @@
 
 void sub_140590a60(void *a1)
 {
-    uint32_t v1, v3, v4, v7, v9;
+    int32_t v1, v3, v4, v7, v9;
     struct s_140590a60_32 *v2;
     struct s_140590a60_33 *v5;
     uint64_t v6, v8, v11;
@@ -34,7 +34,7 @@ void sub_140590a60(void *a1)
         v5 = (void *)v5 + 64;
         v6 = v6 - 64;
     }
-    if (v5->f0x30_8 != 0) {
+    if (__builtin_expect(!!(v5->f0x30_8 != 0), 0)) {
         return;
     }
     v5->f0x30_8 = 1;

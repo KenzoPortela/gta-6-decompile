@@ -12,7 +12,7 @@ void sub_145efec90(void *a1, uint32_t a2)
     v2 = 0;
     do {
         v3 = a1 + v2;
-        if (*(uint16_u *)(v3 + 82) != 0) {
+        if (__builtin_expect(!!(*(uint16_u *)(v3 + 82) != 0), 0)) {
             v4 = *(uint64_u *)(v3 + 72);
             if (v4 != 0) {
                 sub_144d9c130(v4);

@@ -9,7 +9,7 @@ uint64_t sub_1455c2350(struct s_1455c2350_0 *a1, uint32_t a2)
     void *v5;
 
     v1 = (a2 >> 6) + 1 - ((a2 & 0x3f) == 0);
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 1)) {
         return 0;
     }
     v2 = ~((uint64_t)0xffffffffffffffff << ((uint8_t)v1 & 0x3f));
@@ -24,7 +24,7 @@ uint64_t sub_1455c2350(struct s_1455c2350_0 *a1, uint32_t a2)
                     return memset(v5, 0, v1 << 6);
                 }
                 v6 = v2 << 1;
-                if (v4 > 18) {
+                if (__builtin_expect(!!(v4 > 18), 1)) {
                     v2 = v6;
                     break;
                 }

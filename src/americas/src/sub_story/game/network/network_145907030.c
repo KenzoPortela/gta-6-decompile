@@ -10,11 +10,11 @@ int8_t sub_145907030(uint8_t a1, uint16_t a2, uint32_t a3)
     struct s_145907030_32 *v2;
     void *v5;
 
-    if ((a1 & 2) == 0 || !((a2 >> 13) & 1)) {
+    if (__builtin_expect(!!((a1 & 2) == 0 || !((a2 >> 13) & 1)), 1)) {
         return 1;
     }
     v1 = a3 & 0x1ffff;
-    if (v1 == 0x1ffff) {
+    if (__builtin_expect(!!(v1 == 0x1ffff), 1)) {
         return 0;
     }
     v2 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((a3 >> 17) & 0x1f) << 3));

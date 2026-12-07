@@ -23,7 +23,7 @@ uint64_t sub_145282900(struct s_14044dba0_0 *a1)
     v2 = 0xfffffffffffffca0;
     do {
         v3 = *(uint32_u *)((void *)a1 + ((uint64_t)((uint32_t)v1 >> 5) << 2) + 68);
-        if (!((v3 >> ((uint32_t)v1 & 0x1f)) & 1)) {
+        if (__builtin_expect(!!(!((v3 >> ((uint32_t)v1 & 0x1f)) & 1)), 1)) {
             v4 = v3;
             goto continue_b2;
         }
@@ -50,7 +50,7 @@ void sub_145282990(void *a1)
     do {
         if (!((*(uint32_u *)(a1 + ((uint64_t)((uint32_t)v1 >> 5) << 2) + 68) >> ((uint32_t)v1 & 0x1f)) & 1)) goto continue_b2;
         v3 = *(ptr_u *)(g_14ab5d5b0 + v2);
-        if (v3 != NULL) {
+        if (__builtin_expect(!!(v3 != NULL), 0)) {
             VCALL(v3, 4)(v3, a1);
         }
     continue_b2:

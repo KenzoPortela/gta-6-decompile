@@ -17,8 +17,8 @@ void sub_1417f7560(float a1, float a2, float a3, uint32_t a4)
 
     v1 = *(uint8_t *)&g_1491ccdfc;
     v2 = a1 + -4.0f;
-    v3 = a2 + -4.0f;
     v4 = a1 + 4.0f;
+    v3 = a2 + -4.0f;
     v5 = a2 + 4.0f;
     if (v1 == 1) {
         v6 = *(float_u *)&g_1491ccde8;
@@ -79,11 +79,11 @@ void sub_1417f7560(float a1, float a2, float a3, uint32_t a4)
             }
         }
     }
-    if (v1 != 0) {
-        if (v9 != 0) {
-            if (v13 != 0) {
-                if (v17 != 0) {
-                    if (v21 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
+        if (__builtin_expect(!!(v9 != 0), 0)) {
+            if (__builtin_expect(!!(v13 != 0), 0)) {
+                if (__builtin_expect(!!(v17 != 0), 0)) {
+                    if (__builtin_expect(!!(v21 != 0), 0)) {
                         if (v25 != 0) {
                             return;
                         }

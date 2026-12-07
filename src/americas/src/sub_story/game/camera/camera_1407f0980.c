@@ -12,7 +12,7 @@ void *sub_1407f0980(struct s_1407f0980_0 *a1, void *a2)
     uint128_t v7;
 
     v1 = a1->f0xc_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         v2 = 0;
         v3 = 3.4028235e38f;
     } else {

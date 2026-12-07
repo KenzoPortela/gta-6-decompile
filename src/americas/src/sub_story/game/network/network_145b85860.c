@@ -39,17 +39,17 @@ void sub_145b85860(struct s_145b85860_0 *a1, struct s_145b85860_1 *a2)
     } else {
         v3 = v2;
     }
-    if ((uint8_t)sub_1406618e0(v3, 3) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_1406618e0(v3, 3) != 0), 0)) {
         *(v256_u *)local_78 = *(v256_u *)local_d8;
         sub_145b85b70(v1 + 300, local_78);
         v3 = *(uint32_u *)(a2->f0x150_64 + 12);
     }
-    if ((uint8_t)sub_1406618e0(v3, 5) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_1406618e0(v3, 5) != 0), 0)) {
         *(v256_u *)local_98 = *(v256_u *)local_d8;
         sub_145b85b70(v1 + 224, local_98);
         v3 = *(uint32_u *)(a2->f0x150_64 + 12);
     }
-    if ((uint8_t)sub_1406618e0(v3, 4) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_1406618e0(v3, 4) != 0), 0)) {
         *(v256_u *)local_b8 = *(v256_u *)local_d8;
         sub_145b85b70(v1 + 452, local_b8);
     }
@@ -68,7 +68,7 @@ void sub_145b85860(struct s_145b85860_0 *a1, struct s_145b85860_1 *a2)
         v5 = (struct s_145b85860_32 *)a2->f0x150_64;
     }
     v7 = v5->f0xc_32;
-    if ((uint8_t)sub_1406618e0(v7, 2) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_1406618e0(v7, 2) != 0), 0)) {
         v8 = (void *)(v1 + 192);
         if ((int32_t)v4 <= (int32_t)sub_145351dc0(v8, 1970)) {
             v9 = v7;
@@ -79,7 +79,7 @@ void sub_145b85860(struct s_145b85860_0 *a1, struct s_145b85860_1 *a2)
     } else {
         v9 = v7;
     }
-    if ((uint8_t)sub_1406618e0(v9, 3) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_1406618e0(v9, 3) != 0), 0)) {
         v10 = (void *)(v1 + 160);
         if ((int32_t)v4 > (int32_t)sub_145351dc0(v10, 1970)) {
             *(v256_u *)v10 = *(v256_u *)local_d8;
@@ -161,7 +161,7 @@ void *sub_145b85bd0(struct s_145b85bd0_0 *a1, void *a2)
     }
     v3 = a1->f0x10_32 + 1;
     a1->f0x10_32 = v3;
-    if (v3 == (uint32_t)v2 && a1->f0x17_8 != 0) {
+    if (__builtin_expect(!!(v3 == (uint32_t)v2 && a1->f0x17_8 != 0), 0)) {
         v4 = sub_1400f6200(v2);
         sub_143014950(a1, (uint32_t)v4);
         v2 = a1->f0x8_32;

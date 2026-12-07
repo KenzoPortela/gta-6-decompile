@@ -66,7 +66,7 @@ uint64_t class_146316cb0::vf8(void *a2)
     VCALL(local_100, 3)(local_100, local_1d8);
     this->vt->vf13__purecall(this, local_1d8, local_1e0, local_1e8, &local_1f0, &local_1f8);
     v1 = (struct s_1456c9d40_32 *)local_1f0;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = 0;
     } else {
         v2 = sub_145055cd0(((void *)(v1->f0x8_64)), ((void *)(local_1f8)));

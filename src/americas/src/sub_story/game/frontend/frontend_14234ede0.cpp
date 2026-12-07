@@ -46,7 +46,7 @@ uint64_t class_1461b3ca0::vf13()
         v4 = ((char *)(v2)) + (uint64_t)v3 * 144;
         v5 = *(uint128_t *)v4;
         v6 = movemask8x16(v_eq8x16(v5, 0));
-        if (v6 != 0) {
+        if (__builtin_expect(!!(v6 != 0), 0)) {
             v7 = (uint16_t)v6;
             for (;;) {
                 v8 = ctz32(v7);

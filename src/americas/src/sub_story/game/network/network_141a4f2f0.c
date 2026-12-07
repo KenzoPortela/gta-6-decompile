@@ -13,7 +13,7 @@ uint64_t sub_141a4f2f0(void *a1, struct s_144ffb1c0_3 *a2)
     struct s_141a4f2f0_33 *v3;
 
     v1 = *(uint8_t *)(a1 + (uint64_t)*(uint8_t *)&g_14abbe908 * 6 + 28);
-    if (v1 == 30) {
+    if (__builtin_expect(!!(v1 == 30), 0)) {
         v2 = (struct s_141a4f2f0_32 *)(uint64_t)v1;
     } else {
         v2 = *(ptr_u *)(a1 + ((uint64_t)v1 << 3) + 160);

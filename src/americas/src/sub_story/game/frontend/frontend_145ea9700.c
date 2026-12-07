@@ -11,7 +11,7 @@ void sub_145ea9700(struct s_145ea9700_0 *a1)
     void *v4;
 
     v1 = a1->f0x10_16;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         a1->f0x10_16 = 0;
         return;
     }

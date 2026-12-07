@@ -9,7 +9,7 @@ int8_t sub_141a1b600(uint32_t a1, uint32_t a2, void *a3)
 
     v1 = (uint64_t)a2 << 2;
     v2 = a3 + v1;
-    if (a2 == 0) {
+    if (__builtin_expect(!!(a2 == 0), 1)) {
         return a3 != v2;
     }
     do {

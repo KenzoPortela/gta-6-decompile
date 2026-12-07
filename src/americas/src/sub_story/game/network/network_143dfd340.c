@@ -206,7 +206,7 @@ int32_t sub_143dfd6b0(struct s_143dfd6b0_0 *a1)
 void sub_143dfd6e0(uint64_t a1, void *a2, uint32_t a3)
 {
     uint64_t v1, v10;
-    uint32_t v2, v3, v4, v5, v6, v7, v8;
+    int32_t v2, v3, v4, v5, v6, v7, v8;
     void *v9, *v11;
     int32_t v12;
 

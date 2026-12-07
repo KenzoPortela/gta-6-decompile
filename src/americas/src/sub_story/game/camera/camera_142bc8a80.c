@@ -12,7 +12,7 @@ void *sub_142bc8a80(uint32_t a1)
     uint128_t v6, v10;
     uint64_t v15;
 
-    if (a1 == 0) {
+    if (__builtin_expect(!!(a1 == 0), 0)) {
         return NULL;
     }
     v1 = *(ptr_u *)&g_14a9582c0;
@@ -21,8 +21,8 @@ void *sub_142bc8a80(uint32_t a1)
         v3 = (void *)v1->f0x28_64;
         v4 = v2 << 4;
     } else {
-        v3 = (void *)v1->f0x28_64;
         v5 = v2 - 1;
+        v3 = (void *)v1->f0x28_64;
         v6 = (uint8_t)a1 & 0x7f;
         v7 = a1 >> 7;
         for (;;) {
@@ -30,7 +30,7 @@ void *sub_142bc8a80(uint32_t a1)
             v9 = v3 + (uint64_t)v8 * 144;
             v10 = *(uint128_t *)v9;
             v11 = movemask8x16(v_eq8x16(v10, v_shuffle8x16(v6, v6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
-            if (v11 != 0) {
+            if (__builtin_expect(!!(v11 != 0), 0)) {
                 v12 = (uint16_t)v11;
                 do {
                     v13 = ctz32(v12);

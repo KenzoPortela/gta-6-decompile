@@ -8,7 +8,7 @@ void sub_14574f900(void *a1, uint32_t a2)
     uint64_t v1, v2, v3, v5, v6;
     void *v4;
 
-    if (a2 == 0) {
+    if (__builtin_expect(!!(a2 == 0), 0)) {
         if (a1 != NULL) {
             sub_144d9c130(a1); return;
         }

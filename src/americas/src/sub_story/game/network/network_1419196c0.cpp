@@ -20,7 +20,7 @@ uint64_t class_146394710::vf17()
         do {
             v6 = *(ptr_u *)(((char *)(v3)) + v5);
             v2 = VCALL(v6, 22)(v6);
-            if ((uint8_t)v2 == 0) {
+            if (__builtin_expect(!!((uint8_t)v2 == 0), 1)) {
                 return v2;
             }
             v5 = v5 + 8;

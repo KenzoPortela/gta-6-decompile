@@ -15,14 +15,14 @@ void sub_1456a29e0(struct s_1456a29e0_0 *a1, void *a2, uint32_t a3, uint64_t a4)
     v1 = a1->f0x1714_32;
     v2 = (uint16_t)((uint32_t)a4 << ((uint8_t)v1 & 0x1f)) | a1->f0x1710_16;
     a1->f0x1710_16 = v2;
-    if (v1 > 13) {
-        v3 = a1->f0x28_32;
+    if (__builtin_expect(!!(v1 > 13), 0)) {
         v4 = (void *)a1->f0x10_64;
+        v3 = a1->f0x28_32;
         a1->f0x28_32 = v3 + 1;
         *(uint8_t *)(v4 + v3) = v2;
-        v5 = a1->f0x28_32;
         v6 = a1->f0x1711_8;
         v7 = (void *)a1->f0x10_64;
+        v5 = a1->f0x28_32;
         a1->f0x28_32 = v5 + 1;
         *(uint8_t *)(v7 + v5) = v6;
         v8 = a1->f0x1714_32;

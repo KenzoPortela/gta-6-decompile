@@ -39,7 +39,7 @@ L_b6:
         if (v1 != NULL) {
             v1->f0x10_64 = (uint64_t)v5;
             v6 = (struct s_145f1b330_32 *)a2->f0x18_64;
-            if (v6 != NULL) {
+            if (__builtin_expect(!!(v6 != NULL), 0)) {
                 v1->f0x18_64 = (uint64_t)v6;
                 v6->f0x10_64 = (uint64_t)v1;
             }

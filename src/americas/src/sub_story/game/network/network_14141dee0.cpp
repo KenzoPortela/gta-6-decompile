@@ -28,7 +28,7 @@ uint64_t class_14640af00::vf9()
         do {
             *(uint64_u *)v5 = 0;
             v8 = *(ptr_u *)(((char *)(v5)) - 8);
-            if (v8 != NULL) {
+            if (__builtin_expect(!!(v8 != NULL), 0)) {
                 VCALL(v8, 3)(v8);
                 v7 = this->f0x600_32;
             }

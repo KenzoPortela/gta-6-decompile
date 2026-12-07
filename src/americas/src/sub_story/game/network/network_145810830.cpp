@@ -22,8 +22,8 @@ struct class_1465f48b0 *class_1465f48b0::ctor()
     this->f0x3ce94_32 = 1000;
     this->f0x3ce98_8 = 0;
     this->f0x3ce99_8 = 1;
-    this->f0x3cea0_64 = 0xffffffffffffffff;
     this->f0x3cea8_8 = 0;
+    this->f0x3cea0_64 = 0xffffffffffffffff;
     this->f0x3cea9_8 = 1;
     this->f0x3ceaa_8 = 0;
     this->f0x3ceb0_64 = 0xffffffffffffffff;
@@ -50,16 +50,16 @@ struct class_1465f4c00 *class_1465f4c00::ctor()
     *(uint128_u *)(((char *)((void *)this)) + 32) = 0;
     *(v256_u *)(((char *)((void *)this)) + 56) = v256(0, 0, 0, 0);
     this->f0x58_64 = 0;
-    this->f0x18_64 = 0x200000001;
     this->f0x30_64 = 0;
+    this->f0x18_64 = 0x200000001;
     return this;
 }
 
 struct s_1458109b0_0 *sub_1458109b0(struct s_1458109b0_0 *a1)
 {
     a1->f0x8_64 = 127;
-    a1->f0x0_64 = 0xffffffff00000000;
     a1->f0x10_32 = 0;
+    a1->f0x0_64 = 0xffffffff00000000;
     a1->f0x1c_32 = 1000;
     a1->f0x28_64 = 127;
     a1->f0x20_64 = 0xffffffff00000000;

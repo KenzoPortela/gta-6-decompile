@@ -12,7 +12,7 @@ int8_t sub_140471840(void *a1)
     v1 = *(uint8_t *)(a1 + 45);
     v2 = *(uint8_t *)(a1 + 27);
     v3 = v1 | v2;
-    if (v3 == 0) {
+    if (__builtin_expect(!!(v3 == 0), 0)) {
         return v3 != 0;
     }
     v4 = a1 + 1600;
@@ -37,7 +37,7 @@ void sub_1404718a0(struct s_1404718a0_0 *a1)
 
     v1 = a1->f0x10_32;
     a1->f0x14_32 = v1;
-    if (v1 < 0) {
+    if (__builtin_expect(!!(v1 < 0), 0)) {
         v2 = NULL;
     } else {
         v2 = *(ptr_u *)((void *)a1 + ((int64_t)v1 << 3) + 32);

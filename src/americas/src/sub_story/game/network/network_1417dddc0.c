@@ -33,7 +33,7 @@ void sub_1417dde40(struct s_1417dde40_0 *a1)
 
 void sub_1417dde50(struct s_1417dde50_0 *a1)
 {
-    if (a1->f0x18_8 == 1) {
+    if (__builtin_expect(!!(a1->f0x18_8 == 1), 0)) {
         a1->f0x18_8 = 0;
         sub_1417dde40((void *)a1 + 72);
         sub_1417dde40((void *)a1 + 112);

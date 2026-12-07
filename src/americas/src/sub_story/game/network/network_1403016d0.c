@@ -11,10 +11,10 @@ void sub_1403016d0(struct s_1403016d0_0 *a1, int16_t a2)
         return;
     }
     v1 = a1->f0x0_16;
-    if (v1 > a2 || v1 == -1) {
+    if (__builtin_expect(!!(v1 > a2 || v1 == -1), 0)) {
         a1->f0x0_16 = a2;
     }
-    if ((int16_t)a1->f0x2_16 < a2) {
+    if (__builtin_expect(!!((int16_t)a1->f0x2_16 < a2), 0)) {
         a1->f0x2_16 = a2;
     }
     return;

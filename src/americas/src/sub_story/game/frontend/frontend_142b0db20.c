@@ -34,7 +34,7 @@ int32_t sub_142b0db20(struct s_142b0db20_0 *a1)
                 v13 = ctz32(v12);
                 if (*(uint32_u *)(v11 + (uint64_t)v13 * 20) != v1) goto continue_142b0db9c;
                 v14 = (v7 << 4) | v13;
-                if (v14 == -1) {
+                if (__builtin_expect(!!(v14 == -1), 0)) {
                     return 0;
                 }
                 return *(uint32_u *)&g_14abbef40 - *(uint32_u *)(v3 + (uint64_t)(v14 >> 4) * 336 + (uint64_t)(v13 & 0xf) * 20 + 28);

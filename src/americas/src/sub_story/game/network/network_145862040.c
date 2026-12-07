@@ -34,7 +34,7 @@ uint64_t sub_145862070(void *a1, void *a2)
     *(uint8_t *)&local_98[40] = 255;
     *(ptr_u *)&g_147665d30 = local_98;
     *(uint64_u *)local_98 = v2;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         *(uint64_u *)&g_147665d30 = v2;
         return (uint64_t)v1;
     }
@@ -75,14 +75,14 @@ void sub_145862170(uint64_t a1, fn_t a2, void *a3, void *a4)
     uint8_t local_48[32];
     uint8_t local_28[32];
 
-    if (a1 != 0) {
+    if (__builtin_expect(!!(a1 != 0), 1)) {
         *(v256_u *)local_28 = *(v256_u *)a4;
         v1 = *(v256_u *)a3;
         *(v256_u *)local_48 = v1;
         a2(trunc128_256(v1), local_48, local_28);
     } else {
-        *(v256_u *)local_28 = *(v256_u *)a4;
         *(v256_u *)local_48 = *(v256_u *)a3;
+        *(v256_u *)local_28 = *(v256_u *)a4;
         a2(local_48, local_28);
     }
     return;

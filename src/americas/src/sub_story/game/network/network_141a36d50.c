@@ -18,7 +18,7 @@ void sub_141a36d50(struct s_141a36d50_0 *a1)
     a1->f0x34_32 = 0;
     a1->f0x44_32 = 0;
     v1 = a1->f0x50_32;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = (void *)a1->f0x58_64;
         v3 = ((uint64_t)v1 << 4) + ((uint64_t)v1 << 7);
         v4 = 0;

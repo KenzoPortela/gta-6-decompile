@@ -14,7 +14,7 @@ void sub_1407de870(struct s_1407de870_0 *a1)
     uint32_t v4;
 
     a1->f0x20_64 = 0;
-    if (a1->f0x30_8 == 1) {
+    if (__builtin_expect(!!(a1->f0x30_8 == 1), 0)) {
         v1 = (struct s_1407de870_32 *)a1->f0x28_64;
         if (v1 == NULL) {
             v2 = (struct s_1407de870_33 *)a1->f0x0_64;
@@ -64,8 +64,8 @@ void sub_1407de8e0(struct s_1407de8e0_0 *a1)
 
     v1 = (struct s_1407de8e0_32 *)a1->f0x0_64;
     if (v1 != NULL) {
-        v2 = a1->f0x30_8;
         v3 = (struct s_1407de8e0_33 *)a1->f0x28_64;
+        v2 = a1->f0x30_8;
         v4 = a1->f0x32_8;
         v5 = a1->f0x31_8;
         v6 = a1->f0x8_32;
@@ -81,7 +81,7 @@ void sub_1407de8e0(struct s_1407de8e0_0 *a1)
         v10 = -(v2 & 1) | 1;
         for (;;) {
             for (;;) {
-                if (v3 != NULL) {
+                if (__builtin_expect(!!(v3 != NULL), 0)) {
                     v11 = v9 + v10;
                     a1->f0x10_32 = v11;
                     v12 = (uint8_t)sub_1450fdf70(v3->f0x68_64);
@@ -117,7 +117,7 @@ void sub_1407de8e0(struct s_1407de8e0_0 *a1)
                         if (local_60 != 0) {
                             sub_140019da0(v15->f0xb0_32, &local_48);
                             v16 = local_48;
-                            if ((((local_60 != v16) | v12) & 1) == 0) {
+                            if (__builtin_expect(!!((((local_60 != v16) | v12) & 1) == 0), 1)) {
                                 v17 = v15->f0x1c1_8 == 0;
                             } else {
                                 v17 = local_60 == v16;
@@ -134,7 +134,7 @@ void sub_1407de8e0(struct s_1407de8e0_0 *a1)
             L_b22:
                 v3 = (struct s_1407de8e0_33 *)local_58;
                 if (v3 != NULL) goto break_b27;
-                if ((*(uint8_t *)local_4c & 1) == 0) {
+                if (__builtin_expect(!!((*(uint8_t *)local_4c & 1) == 0), 1)) {
                     v18 = (uint32_t)v8 + 1;
                     a1->f0x14_32 = v18;
                     a1->f0x10_32 = 0xffffffff;
@@ -178,13 +178,13 @@ int8_t sub_1407deb20(struct s_1407deb20_0 *a1, int32_t a2)
     uint64_t rax;
     uint32_t v1;
 
-    if (a1->f0x30_8 == 1) {
+    if (__builtin_expect(!!(a1->f0x30_8 == 1), 0)) {
         if (a2 > -1) {
             return 1;
         }
     } else {
         v1 = a1->f0x14_32;
-        if (v1 < *(uint32_u *)(a1->f0x0_64 + 2364)) {
+        if (__builtin_expect(!!(v1 < *(uint32_u *)(a1->f0x0_64 + 2364)), 0)) {
             rax = v1;
             return 1;
         }

@@ -12,12 +12,12 @@ float sub_1438849c0(uint128_t a1, struct s_1438849c0_1 *a2)
         return as_f32((uint32_t)a1) / as_f32((uint32_t)a1);
     }
     v2 = a2->f0x20_f32;
-    if (!(as_f32(as_u32(v1 - v2) & 0x7fffffff) > 1e-6f)) {
+    if (__builtin_expect(!!(!(as_f32(as_u32(v1 - v2) & 0x7fffffff) > 1e-6f)), 0)) {
         v3 = v1;
     } else {
         v4 = a2->f0x18_f32;
         v5 = v4 - v1;
-        if (!(v5 >= 1e-6f)) {
+        if (__builtin_expect(!!(!(v5 >= 1e-6f)), 0)) {
             v3 = as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(v4 <= as_f32((uint32_t)a1)), (uint128_t)as_u32(v2), (uint128_t)as_u32(v1)));
         } else {
             v6 = (as_f32((uint32_t)a1) - v1) / v5;

@@ -8,7 +8,7 @@ int32_t sub_1455c1660(struct s_1455c1660_0 *a1)
     uint64_t rbp;
     uint64_t rbx;
     uint64_t r10;
-    uint32_t v1, v2, v9, v22;
+    int32_t v1, v2, v9, v22;
     uint64_t v3, v4, v5, v24, v25, v26;
     void *v6, *v7, *v10, *v12, *v16, *v17, *v20;
     uint8_t v8, v11, v13, v15, v18, v19;
@@ -29,7 +29,7 @@ int32_t sub_1455c1660(struct s_1455c1660_0 *a1)
             v7 = v6 + 46;
             v8 = *(uint8_t *)v7;
             v9 = (v4 & 0xffffffffffffff00) | v8;
-            if ((v8 & 1) != 0) {
+            if (__builtin_expect(!!((v8 & 1) != 0), 1)) {
                 v10 = v6 + 45;
                 v11 = v8 & 0xfe;
                 *(uint8_t *)v10 = (*(uint8_t *)v10 & 0xf) | 0x40;
@@ -54,7 +54,7 @@ int32_t sub_1455c1660(struct s_1455c1660_0 *a1)
             v18 = *(uint8_t *)v17;
             rbp = (rbp & 0xffffffffffffff00) | v18;
             v19 = (*(uint8_t *)(v6 + 108) & 0xf) == 4;
-            if ((v18 & 1) != 0) {
+            if (__builtin_expect(!!((v18 & 1) != 0), 0)) {
                 v20 = v6 + 109;
                 *(uint8_t *)v20 = (*(uint8_t *)v20 & 0xf) | 0x40;
                 *(uint8_t *)v17 = v18 & 0xfe;
@@ -66,7 +66,7 @@ int32_t sub_1455c1660(struct s_1455c1660_0 *a1)
                 v23 = *(ptr_u *)(a1->f0x10_64 + v5);
                 if ((int8_t)v23->f0x98_8 >= 0) {
                     v24 = a1->f0x78_64;
-                    if (v24 != 0) {
+                    if (__builtin_expect(!!(v24 != 0), 0)) {
                         v25 = a1->f0x80_64;
                         ((fn_t)v24)(v25, v23->f0x80_32);
                         r10 = __clobbered_r10;

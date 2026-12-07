@@ -47,8 +47,8 @@ uint64_t class_1461ae470__vf6(uint64_t a1, int32_t a2, struct s_14127ac00_0 *a3,
             v2 = 6;
         }
         v3 = (struct s_1422ecd80_32 *)a6;
-        v4 = ((uint64_t)&local_b8 & 0xffffffffffffff00) | a5;
         v5 = v2 - 1 + (v2 == 0);
+        v4 = ((uint64_t)&local_b8 & 0xffffffffffffff00) | a5;
         local_70 = 0;
         sub_14375d2d0(&local_70, v5, f64_to_i32_trunc(*(double_u *)(local_f8 + ((uint64_t)v5 << 3) + 64)));
         *(uint32_u *)local_78 = 0;

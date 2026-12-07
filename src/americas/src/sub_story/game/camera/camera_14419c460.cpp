@@ -77,8 +77,8 @@ int64_t class_1465b0840::vf13()
 
     ((__regs_t (*)(FD_ANYARGS))sub_144ed0ab0)(1,   &v1,   &v2);
     sub_144e523e0(&local_18, (uint32_t)v2);
-    v3 = local_18;
     v4 = (struct s_14419c530_32 *)this->f0x38_64;
+    v3 = local_18;
     v5 = sub_145a08cf0(insert128(v1, as_u32((float)(int32_t)(((uint32_t)(v3 >> 32) + (uint32_t)v3 * 0x5cfaa7) & 0x7fffff) * 1.1920929e-7f), 0, 32), v4->f0x18_32, v4->f0x1c_32);
     this->f0x24_32 = v5;
     return v5;
@@ -115,7 +115,7 @@ void class_1465b0840::dtor()
 
     this->vt = ((struct class_1465b0840_vtbl *)((void *)&g_1465b0840));
     v1 = (struct s_14419c5f0_32 *)this->f0x18_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         this->f0x40_64 = 0;
         ((struct class_1465b0700 *)((struct class_1465b0700 *)this))->ctor(); return;
     }

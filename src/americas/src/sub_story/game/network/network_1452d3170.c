@@ -21,7 +21,7 @@ int32_t sub_1452d3170(void *a1, float a2, float a3, float a4, uint32_t a5, uint6
     v11 = *(uint128_t *)(a1 + 1504);
     v12 = *(uint128_t *)(a1 + 1520);
     v13 = v_fmuladd32x4(v8, *(uint128_u *)(a1 + 1536), v_fmuladd32x4(v4, *(uint128_u *)(a1 + 1552), v_fmuladd32x4(v6, *(uint128_t *)(a1 + 1568), *(uint128_u *)(a1 + 1584))));
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         *(uint32_u *)v1 = v13;
     }
     v14 = v_shuffle32x4((uint128_t)v2, (uint128_t)v2, 0, 0, 0, 0);

@@ -21,7 +21,7 @@ void sub_145402d30(struct s_145402d30_0 *a1)
         } while (v2 != v3);
     }
     v6 = a1->f0xe94_32;
-    if (v6 != 0) {
+    if (__builtin_expect(!!(v6 != 0), 0)) {
         v7 = (void *)a1->f0xe98_64;
         v8 = (uint64_t)v6 << 3;
         v9 = 0;

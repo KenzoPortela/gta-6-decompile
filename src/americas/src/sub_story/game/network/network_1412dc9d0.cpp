@@ -66,7 +66,7 @@ void sub_1412dca50(struct s_1412dca50_0 *a1, struct class_146631ef0 *a2)
         } else {
             v8 = v3->f0x0_64;
             if (v3->f0x10_64 == (uint64_t)a2) {
-                if (v1 != v5) {
+                if (__builtin_expect(!!(v1 != v5), 0)) {
                     *(uint64_u *)(((char *)(v4)) + v7 * 24) = v8;
                 } else if (v8 != -1) {
                     v3->f0x0_64 = 0xfffffffffffffffe;

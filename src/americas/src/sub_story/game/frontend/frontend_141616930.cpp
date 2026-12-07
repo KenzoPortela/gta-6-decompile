@@ -53,7 +53,7 @@ int32_t sub_1416169a0(uint32_t a1)
     v3 = 0;
     while (*(uint32_u *)v2 != a1) {
         v3 = v3 + 1;
-        if (v1 == v3) {
+        if (__builtin_expect(!!(v1 == v3), 1)) {
             return 0xffffffff;
         }
         v2 = ((char *)(v2)) + 32;
@@ -91,7 +91,7 @@ uint64_t sub_1416169e0(uint32_t a1, uint32_t a2, uint32_t a3)
     do {
         v12 = *(uint32_u *)(((char *)(v8)) + v11);
         v13 = ((char *)(v1)) + (uint64_t)v12 * 24;
-        if (*(uint32_u *)v13 == a2) {
+        if (__builtin_expect(!!(*(uint32_u *)v13 == a2), 0)) {
             v14 = *(uint64_u *)v10 + ((uint64_t)*(uint32_u *)(((char *)(v13)) + 4) << 6);
             sub_141616af0(v12, (uint32_t)sub_141616ac0(*(uint32_u *)(v14 + 4), ((void *)(*(uint64_u *)(v14 + 8))), a3));
             v1 = *(ptr_u *)&g_1475289b0;

@@ -10,7 +10,7 @@
 struct class_146702620 *class_146702620::deleting_dtor(uint32_t a2)
 {
     this->dtor();
-    if (a2 != 0) {
+    if (__builtin_expect(!!(a2 != 0), 0)) {
         ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 224);
     }
     return this;
@@ -28,7 +28,7 @@ void class_146702620::dtor()
     }
     this->f0xd0_64 = 0;
     v2 = (void *)this->f0x98_64;
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 0)) {
         VCALL(v2, 0)(v2, 1);
     }
     ((struct class_1463cd890 *)((struct class_1463cd890 *)this))->dtor(); return;

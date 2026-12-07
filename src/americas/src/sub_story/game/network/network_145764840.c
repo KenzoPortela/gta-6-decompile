@@ -22,7 +22,7 @@ void sub_145764840(struct class_1465ab260 *a1, uint64_t a2)
         sub_1452db2e0((void *)a1 + 600, 0);
         a2 = (uint32_t)a2;
     }
-    if (a1->f0x280_32 == (uint32_t)a2) {
+    if (__builtin_expect(!!(a1->f0x280_32 == (uint32_t)a2), 0)) {
         sub_1452db2e0((void *)a1 + 648, 0); return;
     }
     return;

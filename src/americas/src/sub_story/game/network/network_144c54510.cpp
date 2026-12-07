@@ -75,7 +75,7 @@ int32_t class_146713e70::vf15(struct s_14023cbc0_0 *a2)
         v3 = 5;
     } else {
         v3 = sub_14023f610(v2, ((struct s_140069d60_32 *)(this)), 0);
-        if ((uint32_t)v3 != 0) {
+        if (__builtin_expect(!!((uint32_t)v3 != 0), 0)) {
             return v3;
         }
         v4 = (struct s_144c54510_33 *)sub_144eae890(v2->f0x110_32);
@@ -91,7 +91,7 @@ int32_t class_146713e70::vf15(struct s_14023cbc0_0 *a2)
             return 5;
         }
         v8 = v7 & 2;
-        if ((((uint8_t)v5 ^ 1) | (v8 == 0)) != 0) {
+        if (__builtin_expect(!!((((uint8_t)v5 ^ 1) | (v8 == 0)) != 0), 0)) {
             v3 = v8 ^ 2;
         } else {
             v9 = (struct s_144c54510_34 *)sub_1403e2080(v4->f0x9c_32);
@@ -148,7 +148,7 @@ struct s_14062a410_0 *class_146713e70::vf16()
         v2 = ((struct s_140001440_34 *)(*(ptr_u *)&g_14ab5cff8));
         v3 = v1 & 0x1ffff;
         v4 = *(uint32_u *)(v2->f0x28_64 + ((uint64_t)v3 << 2));
-        if ((v1 ^ v4) <= 0x1ffff && (v5 = v2->f0x30_32, (v4 & v5) == v5)) {
+        if (__builtin_expect(!!((v1 ^ v4) <= 0x1ffff && (v5 = v2->f0x30_32, (v4 & v5) == v5)), 0)) {
             v6 = (void *)v2->f0x0_64;
             if (v6 != NULL) {
                 v7 = (uint64_t)v6 + v3 * v2->f0x8_32 + 9;
@@ -177,7 +177,7 @@ uint64_t class_146713e70::vf40()
     struct s_144c54780_32 *v1;
     uint64_t v2;
     uint32_t v3, v4, v7;
-    uint8_t v5, v8;
+    int8_t v5, v8;
     struct s_1453588a0_0 *v6;
 
     this->f0x9c_64 = 0xffffffff;
@@ -223,7 +223,7 @@ uint64_t class_146713e70::vf41(struct s_14023cbc0_0 *a2)
     v2 = this->f0x9c_32;
     v3 = 0;
     for (;;) {
-        if (v2 == 2) {
+        if (__builtin_expect(!!(v2 == 2), 0)) {
             this->sub_144c54af0(a2);
         } else if (v2 == 1) {
             this->sub_144c54a90();
@@ -267,7 +267,7 @@ int32_t class_146713e70::vf44()
 
 uint64_t class_146713e70::sub_144c54940(uint64_t a2, uint8_t a3)
 {
-    uint32_t v1, v2, v5;
+    int32_t v1, v2, v5;
     struct s_144c54940_32 *v3;
     struct s_144c54940_33 *v4;
     void *v6;
@@ -280,7 +280,7 @@ uint64_t class_146713e70::sub_144c54940(uint64_t a2, uint8_t a3)
     if (((uint8_t)v1 & 2) == 0) {
         v2 = v1;
     } else {
-        if (a3 == 0) {
+        if (__builtin_expect(!!(a3 == 0), 1)) {
             v3 = (struct s_144c54940_32 *)sub_144c549e0(((struct class_1463cd890 *)(this)));
             if (v3 != NULL) {
                 v4 = (struct s_144c54940_33 *)sub_1455c2b30(v3->f0x9c_32);
@@ -389,7 +389,7 @@ void class_146713e70::sub_144c54af0(struct s_14023cbc0_0 *a2)
                 v7 = v6 < 0xfffffffc;
                 goto L_b9;
             }
-            if (v6 > 0xfffffffb) {
+            if (__builtin_expect(!!(v6 > 0xfffffffb), 0)) {
                 v8 = this->f0xa0_f32 + a2->f0x468_f32;
                 this->f0xa0_f32 = v8;
                 if (v8 >= *(float_u *)(this->f0x8_64 + 72)) {
@@ -529,7 +529,7 @@ int32_t sub_144c54de0(struct s_144c54de0_0 *a1, struct s_1453588a0_0 *a2)
     sub_1453588a0(a2, &local_18);
     v1 = (struct s_144c54de0_32 *)local_18;
     v2 = v1->f0x80_64;
-    if ((v2 >> 23) & 1) {
+    if (__builtin_expect(!!((v2 >> 23) & 1), 0)) {
         v3 = 0;
     } else if ((a1->f0x38_8 & 1) != 0) {
         v3 = ((uint64_t)v1 & 0xffffffffffffff00) | 1;
@@ -665,8 +665,8 @@ uint64_t sub_144c55020(struct class_146713e70 *a1)
         *(ptr_u *)&local_80[24] = (void *)sub_14014ba90;
         v2 = *(uint128_u *)local_80;
         v3 = *(uint64_u *)&local_80[24];
-        *(uint64_u *)&local_a8[16] = *(uint64_u *)&local_80[16];
         *(uint64_u *)&local_a8[24] = v3;
+        *(uint64_u *)&local_a8[16] = *(uint64_u *)&local_80[16];
         *(uint128_u *)local_a8 = v2;
         v4 = ((struct s_1400095e0_32 *)(*(ptr_u *)(a1->f0x8_64 + 80)));
         v5 = (void *)v4->f0x8_64;
@@ -682,7 +682,7 @@ uint64_t sub_144c55020(struct class_146713e70 *a1)
                 if (v11 != 0) {
                     if (((uint8_t (*)(FD_ANYARGS))((fn_t)*(uint64_u *)&local_a8[24]))(local_a8, v11, local_b0)   == 0) break;
                 }
-                if (v9 == 8) {
+                if (__builtin_expect(!!(v9 == 8), 1)) {
                     v5 = v10;
                     break;
                 }

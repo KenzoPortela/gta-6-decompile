@@ -30,7 +30,7 @@ void sub_1458f5c30(uint32_t a1, uint32_t a2, uint128_t a3)
     if (v2 == NULL) {
         return;
     }
-    if (v3 == NULL || v3 == v2) {
+    if (__builtin_expect(!!(v3 == NULL || v3 == v2), 0)) {
         v4 = a3;
         v3 = v2;
     } else {

@@ -93,7 +93,7 @@ uint64_t class_1463fd1f0::vf31()
 
 int32_t class_1463fd1f0::vf35()
 {
-    int32_t v1, v3, v6;
+    uint32_t v1, v3, v6;
     uint64_t v2, v4, v7, v8;
     struct s_1433d37f0_32 *v5;
     uint8_t local_108[264];
@@ -385,7 +385,7 @@ void *sub_1433d3d00(struct s_1433d3d00_0 *a1, uint8_t a2, int32_t a3, uint8_t a4
     v1 = sub_140a2f020(a1->f0x4c_16);
     local_3c = 0;
     v2 = (struct s_1433d3d00_32 *)sub_140a727c0((uint16_t)v1, local_38, &local_3c, a1, a2 ^ 1, a4 ^ 1, a2);
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 1)) {
         if ((v2->f0xd0_32 & 0x7ff) == 114) {
             v3 = a5;
             v4 = a3 == 0;
@@ -412,7 +412,7 @@ void *sub_1433d3d00(struct s_1433d3d00_0 *a1, uint8_t a2, int32_t a3, uint8_t a4
             v10 = (*(uint32_u *)(v7->f0x28_64 + v9) & 0x1ffff) | (v8 & 0xffffffff00000000);
             v11 = atomic_cas64((uint64_t)&v7->f0x20_64, v8, v10);
             v12 = v8 == v11;
-            if (v8 == v11) {
+            if (__builtin_expect(!!(v8 == v11), 0)) {
                 v13 = atomic_add32((uint64_t)&v7->f0x10_32, 1);
                 v14 = v7->f0x28_64 + v9;
                 *(uint32_u *)v14 = *(uint32_u *)v14 | v7->f0x30_32;
@@ -469,7 +469,7 @@ uint64_t sub_1433d3e80(struct class_1463fd1f0 *a1)
 void *sub_1433d3f30(uint64_t a1, void *a2, void *a3, uint8_t a4, uint8_t a5, uint8_t a6, uint8_t a7, uint8_t a8)
 {
     uint8_t v1, v2, v3, v5, v6;
-    uint32_t v4;
+    int32_t v4;
     void *v7;
     uint64_t local_a0;
     uint128_t local_98;
@@ -479,8 +479,8 @@ void *sub_1433d3f30(uint64_t a1, void *a2, void *a3, uint8_t a4, uint8_t a5, uin
     v2 = a6;
     v3 = a5;
     local_a0 = 0;
-    v4 = *(uint32_u *)a3;
     local_98 = *(uint128_t *)a2;
+    v4 = *(uint32_u *)a3;
     sub_145ef91f0(((struct s_145ef91f0_0 *)(local_88)), &local_98, v4);
     v5 = a8;
     v6 = v2 ^ 1;

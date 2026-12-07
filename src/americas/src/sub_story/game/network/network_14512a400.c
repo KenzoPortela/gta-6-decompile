@@ -15,7 +15,7 @@ void sub_14512a400(void *a1)
         v2 = *(ptr_u *)(a1 + (v1 << 3));
         if (v2 == NULL) goto continue_b4;
         v3 = *(uint64_u *)(v2->f0x0_64 + 40);
-        if (v3 != (uint64_t)sub_140114e20) {
+        if (__builtin_expect(!!(v3 != (uint64_t)sub_140114e20), 0)) {
             if (v3 != (uint64_t)sub_1430c0070) {
                 ((fn_t)v3)(v2);
             } else {

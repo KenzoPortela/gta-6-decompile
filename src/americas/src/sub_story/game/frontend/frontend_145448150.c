@@ -6,14 +6,14 @@
 
 void sub_145448150(struct s_145448150_0 *a1)
 {
-    int32_t v1;
+    uint32_t v1;
     uint32_t v2;
     uint64_t v3, v5;
     void *v4;
 
     a1->f0x10_64 = (uint64_t)&g_149edd978;
     v1 = *(uint32_u *)&g_149edd980;
-    if (v1 < 1) {
+    if (__builtin_expect(!!(v1 < 1), 0)) {
         v2 = 0;
         v3 = 0;
     } else {

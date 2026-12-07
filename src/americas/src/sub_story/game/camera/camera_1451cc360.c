@@ -10,7 +10,7 @@ void sub_1451cc360(void *a1, uint32_t a2, uint32_t a3, uint64_t a4)
     uint64_t v2, v3;
 
     v1 = (struct s_1451cc360_32 *)sub_1451cc3c0(a1, a2, a3);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return;
     }
     if (v1->f0x8_16 != 0) {

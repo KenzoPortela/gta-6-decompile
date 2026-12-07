@@ -22,7 +22,7 @@ int32_t class_146535930::vf182()
 
     ((struct class_146208640 *)((struct class_146208640 *)this))->vf182();
     v1 = (struct s_140ee2760_32 *)this->f0x170_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return sub_145351310(this);
     }
     if (v1->f0x514_16 == 0) {
@@ -33,7 +33,7 @@ int32_t class_146535930::vf182()
         return sub_145351310(this);
     }
     v3 = (struct s_140ee2760_34 *)sub_144dd11e0(v2->f0x9c_32);
-    if (v3 == NULL) {
+    if (__builtin_expect(!!(v3 == NULL), 0)) {
         v4 = 1;
     } else {
         v4 = (v3->f0x306_8 & 0x10) == 0;
@@ -52,7 +52,7 @@ void class_146208640::vf182()
     struct s_140ee2800_32 *v2;
 
     v1 = (struct s_140ee2890_0 *)this->f0x1b0_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_140ee2890(v1, this); return;
     }
     v2 = (struct s_140ee2800_32 *)this->vt->vf172(this);

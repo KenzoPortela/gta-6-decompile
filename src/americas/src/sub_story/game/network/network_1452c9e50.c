@@ -18,11 +18,11 @@ int8_t sub_1452c9e50(void *a1, void *a2)
         v3 = 32;
         do {
             v4 = *(uint32_u *)(a1 + v3);
-            if (v4 == 0x1ffff) {
+            if (__builtin_expect(!!(v4 == 0x1ffff), 0)) {
                 v5 = 0;
             } else {
-                v6 = v4 & 0xfffe0000;
                 v7 = v4 & 0x1ffff;
+                v6 = v4 & 0xfffe0000;
                 v8 = *(uint32_u *)(v2->f0x28_64 + ((uint64_t)v7 << 2));
                 v9 = ~v8 & v2->f0x30_32;
                 v10 = v8 & 0x7fe0000;
@@ -36,7 +36,7 @@ int8_t sub_1452c9e50(void *a1, void *a2)
             }
             v13 = v5 == (uint64_t)a2;
             v1 = v13;
-            if (v13) {
+            if (__builtin_expect(!!(v13), 1)) {
                 return v1;
             }
             v3 = v3 + 192;

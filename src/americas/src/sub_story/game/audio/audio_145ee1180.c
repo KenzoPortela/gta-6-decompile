@@ -7,8 +7,8 @@
 void sub_145ee1180(uint64_t a1, struct class_146483420 *a2)
 {
     if (a2 != NULL) {
-        a2->f0x8_32 = 0;
         a2->vt = (void *)&g_146483420;
+        a2->f0x8_32 = 0;
         a2->f0x10_64 = 0;
         a2->f0x18_32 = 0;
     }

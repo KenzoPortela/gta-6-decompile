@@ -12,7 +12,7 @@ void sub_145802570(struct s_145802570_0 *a1, float a2, float a3)
     a1->f0x7c_32 = as_u32(a3);
     v1 = a1->f0x74_f32;
     v2 = f32_unordered(v1, 0.0f);
-    if (!f32_lessgreater(v1, 0.0f) && !v2) {
+    if (__builtin_expect(!!(!f32_lessgreater(v1, 0.0f) && !v2), 1)) {
         a1->f0x74_f32 = a2;
     }
     return;

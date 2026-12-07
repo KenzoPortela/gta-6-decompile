@@ -17,7 +17,7 @@ int32_t class_1463a25f0::vf14(void *a2)
         *(uint32_u *)a2 = v4;
         v3 = v4;
     }
-    if ((int32_t)this->f0x28_32 > -1) {
+    if (__builtin_expect(!!((int32_t)this->f0x28_32 > -1), 0)) {
         v5 = v3 | 0x18;
         *(uint32_u *)a2 = v5;
         v3 = v5;

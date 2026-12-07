@@ -34,8 +34,8 @@ void sub_1458f96f0(struct s_1458f96f0_0 *a1, uint64_t a2)
         }
         v5 = *(uint8_t *)&local_40[40];
         if ((v5 & 1) == 0) {
-            *(uint8_t *)&local_40[40] = v5 | 1;
             v1 = *(ptr_u *)&local_40[8];
+            *(uint8_t *)&local_40[40] = v5 | 1;
         } else {
             v6 = *(ptr_u *)&local_40[8];
             if (v6 == NULL) {

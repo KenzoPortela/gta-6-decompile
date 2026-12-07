@@ -133,8 +133,8 @@ struct class_1466d2990 *class_1466d2990::vf1()
         do {
             v10 = *(ptr_u *)(((char *)(v7)) + v9);
             v11 = VCALL(v10, 1)(v10);
-            v12 = v1->f0x38_16;
             v13 = (void *)v1->f0x30_64;
+            v12 = v1->f0x38_16;
             v9 = v9 + 8;
             v1->f0x38_16 = v12 + 1;
             *(uint64_u *)(((char *)(v13)) + (v12 << 3)) = v11;
@@ -342,7 +342,7 @@ uint64_t class_1466d27e0::vf13(uint32_t a2)
         if (v4 != NULL && v4->f0x9c_32 == a2) break;
         v5 = v2 + 1;
         v1 = this->vt->vf6(this);
-        if (v5 >= (int32_t)v1) {
+        if (__builtin_expect(!!(v5 >= (int32_t)v1), 1)) {
             return v1;
         }
         v2 = v5;

@@ -11,7 +11,7 @@ uint64_t class_146484d80::vf14(struct s_140007b80_0 *a2)
     uint64_t v3, v4, v5, v6;
     int32_t v7;
 
-    if (this->f0x20_16 != 0) {
+    if (__builtin_expect(!!(this->f0x20_16 != 0), 1)) {
         v1 = ((struct s_1400682f0_33 *)(((char *)((void *)this)) + 16));
         v2 = 0;
         for (;;) {

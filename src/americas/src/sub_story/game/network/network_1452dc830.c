@@ -20,7 +20,7 @@ uint64_t sub_1452dc830(void *a1, struct s_1452dc830_1 *a2, uint128_t a3, uint128
     v7 = v4 - as_f32((uint32_t)a4);
     v8 = v6 - v2;
     v9 = f32_fma(v8, v3 - v4, (v6 - v5) * v7);
-    if (v9 == 0.0f) {
+    if (__builtin_expect(!!(v9 == 0.0f), 0)) {
         return VCALL(a1, 4)(a1, v4, v6);
     }
     v10 = v1;

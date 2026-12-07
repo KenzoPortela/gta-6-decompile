@@ -10,8 +10,8 @@ uint64_t sub_145c9ba40(struct s_145c9ba40_0 *a1, struct s_145c9ba40_1 *a2)
     uint32_t v1, v5;
     uint8_t v2, v3, v4, v6;
 
-    if (a2 == NULL) {
-        if (a1->f0x8_32 == 4) {
+    if (__builtin_expect(!!(a2 == NULL), 0)) {
+        if (__builtin_expect(!!(a1->f0x8_32 == 4), 0)) {
             a1->f0x8_32 = 5;
         } else {
             a1->f0x8_32 = 0;
@@ -21,7 +21,7 @@ uint64_t sub_145c9ba40(struct s_145c9ba40_0 *a1, struct s_145c9ba40_1 *a2)
         a1->f0x8_32 = v1;
         if (v1 != 6) {
             v2 = a1->f0x35_8;
-            if (v1 != 4) {
+            if (__builtin_expect(!!(v1 != 4), 1)) {
                 v3 = v2;
                 v4 = v3 | 1;
                 a1->f0x35_8 = v4;

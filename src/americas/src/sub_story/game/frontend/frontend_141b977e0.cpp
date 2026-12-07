@@ -68,7 +68,7 @@ void sub_141b977e0(struct s_141b977e0_0 *a1, struct s_141b977e0_1 *a2, struct s_
     if (v5 != NULL) {
         v6 = (struct s_141b977e0_33 *)v5->f0x1f08_64;
         if (v6 != NULL) {
-            if (*(uint8_t *)&g_1495871c8 == 0) {
+            if (__builtin_expect(!!(*(uint8_t *)&g_1495871c8 == 0), 0)) {
                 sub_143b16810(v5);
             }
             if (a1->f0x718_64 != 0) {
@@ -99,7 +99,7 @@ void sub_141b977e0(struct s_141b977e0_0 *a1, struct s_141b977e0_1 *a2, struct s_
         return;
     }
     v10 = (void *)a4->f0x68_64;
-    if (v10 != NULL) {
+    if (__builtin_expect(!!(v10 != NULL), 0)) {
         v11 = *(v256_u *)v10;
         *(v256_u *)&local_b8[32] = *(v256_u *)(((char *)(v10)) + 32);
         *(v256_u *)local_b8 = v11;
@@ -181,7 +181,7 @@ void sub_141b97ba0(struct s_141b97ba0_0 *a1, struct s_141b97ba0_1 *a2)
     uint8_t v2;
     struct s_141b97ba0_32 *v3;
 
-    if (a2 == NULL) {
+    if (__builtin_expect(!!(a2 == NULL), 0)) {
         v1 = 0x1ffff;
     } else {
         v2 = a2->f0x30_8;
@@ -196,7 +196,7 @@ void sub_141b97ba0(struct s_141b97ba0_0 *a1, struct s_141b97ba0_1 *a2)
 void sub_141b97c00(struct s_141b97c00_0 *a1, struct s_141b97c00_1 *a2)
 {
     uint32_t v1, v4;
-    uint8_t v2;
+    int8_t v2;
     struct s_141b97c00_32 *v3;
 
     if (a2 == NULL) {
@@ -215,17 +215,17 @@ void sub_141b97c60(struct s_141b97c60_0 *a1, struct s_14154e7e0_0 *a2, struct s_
 {
     struct s_141b97c60_32 *v1;
 
-    if (a2 != NULL) {
+    if (__builtin_expect(!!(a2 != NULL), 0)) {
         sub_14154e7b0(a1, a2);
     }
     v1 = (struct s_141b97c60_32 *)a1->f0x290_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         if ((uint8_t)sub_1410ab780(v1) != 0) {
             sub_14154b1b0(a1, ((struct class_1462e6510 *)(v1->f0x340_64)), ((void *)(v1->f0x348_64)));
         }
     }
     if (a3 != NULL && a3->f0x30_8 == 3) {
-        if ((uint8_t)sub_144da28f0(a3->f0x9c_32) != 0) {
+        if (__builtin_expect(!!((uint8_t)sub_144da28f0(a3->f0x9c_32) != 0), 0)) {
             a1->f0x370_32 = 3;
             a1->f0xac_8 = 1;
         }

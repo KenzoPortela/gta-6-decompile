@@ -10,7 +10,7 @@ void sub_141a1a1f0(struct s_141a1a1f0_0 *a1)
     v1 = (void *)a1->f0x8_64;
     if (v1 != NULL) {
         VTCALL(v1, 9)(a1, 1);
-        if (a1->f0x20_8 != 0) {
+        if (__builtin_expect(!!(a1->f0x20_8 != 0), 0)) {
             a1->f0x24_32 = 200;
             a1->f0x170_64 = 0;
         } else {

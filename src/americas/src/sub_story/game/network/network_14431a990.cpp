@@ -256,7 +256,7 @@ L_b11:
 int32_t sub_14431adb0(struct s_14431adb0_0 *a1)
 {
     struct s_14431adb0_32 *v1;
-    uint16_t v2;
+    int16_t v2;
     struct s_14431adb0_33 *v3, *v5;
     uint64_t v4, v6, v10, v12;
     void *v7;
@@ -339,8 +339,8 @@ int8_t sub_14431aed0(struct s_14431aed0_0 *a1)
         return 0;
     }
     v4 = (uint32_t)sub_144dc06d0(v3, *(uint32_u *)&g_14abbef40);
-    v5 = *(float_u *)&g_149aa28c8;
     v6 = (float)v4 * 0.001f;
+    v5 = *(float_u *)&g_149aa28c8;
     if (!(v6 >= v5)) {
         return 0;
     }
@@ -379,7 +379,7 @@ void sub_14431afb0(struct s_14431afb0_0 *a1)
     struct s_14431afb0_35 *v9;
     struct s_143661350_1 *v10;
     struct s_14431afb0_36 *v11;
-    uint16_t v12;
+    int16_t v12;
     struct s_14431afb0_37 *v13, *v15;
     struct s_14431afb0_38 *v21;
     struct s_14431afb0_39 *v22;

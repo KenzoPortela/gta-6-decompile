@@ -8,7 +8,7 @@
 uint64_t sub_1458fa570(uint64_t a1, struct s_1458fa570_1 *a2, uint64_t a3, uint64_t a4, uint64_t a5, uint64_t a6)
 {
     struct s_1458fa570_32 *v1;
-    uint8_t v2, v3;
+    int8_t v2, v3;
     uint64_t local_28;
     uint64_t local_20;
     uint64_t local_18;

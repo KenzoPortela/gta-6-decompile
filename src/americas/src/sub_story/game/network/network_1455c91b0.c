@@ -6,11 +6,11 @@ int32_t sub_1455c91b0(uint16_t a1, uint16_t a2, uint16_t a3, uint16_t a4)
 {
     bool v1;
 
-    if (a1 != a3) {
+    if (__builtin_expect(!!(a1 != a3), 1)) {
         return 0;
     }
     v1 = a2 > a4;
-    if (!v1) {
+    if (__builtin_expect(!!(!v1), 0)) {
         if (a2 >= a4) {
             return 3;
         }

@@ -10,7 +10,7 @@ int32_t class_146533820::vf4()
     struct s_14207e750_32 *v1;
 
     v1 = (struct s_14207e750_32 *)this->vt->vf8(this);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         return sub_144e238f0(v1->f0x9c_32);
     }
     return 0;

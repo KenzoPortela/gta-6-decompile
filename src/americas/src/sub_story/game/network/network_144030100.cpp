@@ -154,7 +154,7 @@ void sub_1440302e0(struct class_14658eba0 *a1)
 
     sub_144030490(a1, ((struct s_14127ac00_0 *)(&local_14)));
     v1 = a1->f0x100_32;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = local_14;
         v3 = (void *)a1->f0x108_64;
         v4 = v1 - 1;
@@ -207,7 +207,7 @@ void sub_1440302e0(struct class_14658eba0 *a1)
                     v27 = v30;
                 } while (v27 != 0);
             }
-            if (movemask8x16(v_select8x16(v24, v_neg8x16(v24), v24) & v_ne8x16(v24, 0)) != 0) {
+            if (__builtin_expect(!!(movemask8x16(v_select8x16(v24, v_neg8x16(v24), v24) & v_ne8x16(v24, 0)) != 0), 1)) {
                 v29 = 0xffffffff;
                 break;
             }

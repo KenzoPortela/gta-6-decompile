@@ -14,7 +14,7 @@ int8_t class_14652d0b0::vf4()
     if (v1 != 0) {
         rax = sub_143b62770(v1);
         this->f0x10_64 = rax;
-        if (rax == 0) {
+        if (__builtin_expect(!!(rax == 0), 0)) {
             return 0;
         }
     }
@@ -24,7 +24,7 @@ int8_t class_14652d0b0::vf4()
 uint64_t sub_143b62770(uint32_t a1)
 {
     struct s_143b62770_32 *v1;
-    uint16_t v2;
+    int16_t v2;
     void *v3;
     uint64_t v4;
 

@@ -14,8 +14,8 @@ int8_t class_1465b2740::vf13(uint32_t a2)
     if (v1 == NULL) {
         return 0;
     }
-    v2 = (void *)v1->f0x28_64;
     v3 = v1->f0x24_32;
+    v2 = (void *)v1->f0x28_64;
     v4 = (uint64_t)v3 << 2;
     v5 = ((char *)(v2)) + v4;
     if (v3 == 0) {

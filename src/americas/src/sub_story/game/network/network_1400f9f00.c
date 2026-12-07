@@ -5,8 +5,8 @@
 
 void sub_1400f9f00(struct s_1400f9f00_0 *a1, uint64_t a2)
 {
-    int32_t v1, v2, v3, v4, v5, v12, v20, v23;
-    uint32_t v6, v8, v9, v14, v15, v17, v18, v19, v22, v24, v25, v27;
+    uint32_t v1, v2, v3, v4, v5, v12, v20, v23;
+    int32_t v6, v8, v9, v14, v15, v17, v18, v19, v22, v24, v25, v27;
     void *v7;
     uint64_t v10, v16, v21, v26;
     uint8_t v11, v13;
@@ -21,8 +21,8 @@ void sub_1400f9f00(struct s_1400f9f00_0 *a1, uint64_t a2)
         v5 = v3;
     } else {
         v6 = *(uint32_u *)&g_14760e178;
-        v7 = *(ptr_u *)&g_14760e170;
         v8 = v6 - 1;
+        v7 = *(ptr_u *)&g_14760e170;
         do {
             v9 = *(uint32_u *)&g_14760e168;
             v10 = v9;

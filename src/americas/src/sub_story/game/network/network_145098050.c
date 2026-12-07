@@ -5,7 +5,7 @@
 
 int32_t sub_145098050(struct s_145098050_0 *a1)
 {
-    if ((a1->f0x73_8 & 0x40) == 0) {
+    if (__builtin_expect(!!((a1->f0x73_8 & 0x40) == 0), 0)) {
         return 0;
     }
     return a1->f0x7c_32;

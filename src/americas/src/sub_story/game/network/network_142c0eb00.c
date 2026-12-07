@@ -21,8 +21,8 @@ uint64_t sub_142c0eb00(uint32_t a1)
         return 0;
     }
     v2 = *(ptr_u *)&g_149eddcb0;
-    v3 = a1 >> 7;
     v4 = ((uint32_t)v1 << 4) + (uint64_t)v2;
+    v3 = a1 >> 7;
     v5 = (uint8_t)a1 & 0x7f;
     do {
         v6 = *(ptr_u *)v2;

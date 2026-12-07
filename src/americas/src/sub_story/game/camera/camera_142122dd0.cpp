@@ -5,14 +5,14 @@
 
 uint64_t class_1466867e0::vf43()
 {
-    uint32_t v1, v3, v4, v5;
+    int32_t v1, v3, v4, v5;
     void *v2, *v11;
     uint64_t v6, v7, v8, v9, v10;
 
     v1 = this->f0x108_32;
     v2 = (void *)this->f0x110_64;
     v3 = v1 << 4;
-    if (v3 == 0) {
+    if (__builtin_expect(!!(v3 == 0), 0)) {
         v4 = 0;
     } else {
         v4 = 0;
@@ -46,7 +46,7 @@ uint64_t class_1466867e0::vf43()
         v7 = v4 + 1;
         for (;;) {
             if ((uint32_t)v7 >= v3) {
-                if ((uint32_t)v7 == v3) {
+                if (__builtin_expect(!!((uint32_t)v7 == v3), 1)) {
                     v7 = v3;
                     break;
                 }

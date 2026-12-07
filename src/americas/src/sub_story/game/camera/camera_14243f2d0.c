@@ -17,7 +17,7 @@ void sub_14243f2d0(struct s_14243f2d0_0 *a1, uint32_t a2)
     struct s_14243f2d0_32 *v4;
     struct s_14243f2d0_34 *v5;
     uint64_t v7;
-    int64_t v11, v13, v15, v16, v17;
+    uint64_t v11, v13, v15, v16, v17;
     uint64_t local_40;
 
     v1 = *(uint32_u *)&g_147596400;
@@ -81,7 +81,7 @@ void sub_14243f2d0(struct s_14243f2d0_0 *a1, uint32_t a2)
             v11 = *(uint64_u *)&g_147596410;
             v12 = v10;
             for (;;) {
-                if (v11 < 4294967296) {
+                if (__builtin_expect(!!(v11 < 4294967296), 0)) {
                     pause();
                     v11 = *(uint64_u *)&g_147596410;
                 } else {

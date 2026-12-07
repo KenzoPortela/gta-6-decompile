@@ -18,8 +18,8 @@ void sub_142654f10(struct s_142654f10_0 *a1)
     bool v11;
 
     v1 = a1->f0x20_32;
-    v2 = (void *)a1->f0x30_64;
     v3 = v1 << 4;
+    v2 = (void *)a1->f0x30_64;
     if (v3 == 0) {
         v4 = 0;
     } else {

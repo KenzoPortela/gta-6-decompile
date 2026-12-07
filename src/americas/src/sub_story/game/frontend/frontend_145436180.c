@@ -7,7 +7,7 @@ void sub_145436180(void *a1)
     void *v1;
 
     v1 = *(ptr_u *)a1;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         VCALL(v1, 0)(v1, 1);
         *(uint64_u *)a1 = 0;
     }

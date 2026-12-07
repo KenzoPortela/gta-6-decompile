@@ -25,7 +25,7 @@ struct s_145c0e670_0 *sub_145c0e670(struct s_145c0e670_0 *a1, uint8_t a2)
     *(uint128_u *)(((char *)((void *)a1)) + 5) = 0;
     a1->f0x15_8 = 1;
     a1->f0x18_16 = 0;
-    if (a2 == 0) {
+    if (__builtin_expect(!!(a2 == 0), 1)) {
         a1->f0x6_8 = 1;
     }
     return a1;
@@ -125,8 +125,8 @@ void sub_145c0e810(void)
     *(uint8_t *)&g_149e40d54 = 0;
     *(v256_u *)&g_149e40d58 = v256(0, 0, 0, 0);
     *(v256_u *)&g_149e40d74 = v256(0, 0, 0, 0);
-    *(uint64_u *)&g_149e40da0 = 127;
     *(uint64_u *)&g_149e40d98 = 0xffffffff00000000;
+    *(uint64_u *)&g_149e40da0 = 127;
     *(uint32_u *)&g_149e40da8 = 0;
     *(uint32_u *)&g_149e40db4 = 1000;
     *(uint64_u *)&g_149e40dc0 = 127;

@@ -53,8 +53,8 @@ int8_t sub_143e4eda0(struct s_143e4eda0_0 *a1, uint32_t a2, uint64_t a3, uint32_
     if (v7 != a1->f0x0_32) {
         v8 = (void *)a1->f0x10_64;
     } else {
-        v9 = (void *)a1->f0x10_64;
         v10 = (v7 > 1 ? v7 >> 1 : 1) + v7;
+        v9 = (void *)a1->f0x10_64;
         v8 = (void *)sub_144d9c140(8, (uint64_t)v10 << 3);
         v11 = a1->f0x4_32;
         if (v11 != 0) {

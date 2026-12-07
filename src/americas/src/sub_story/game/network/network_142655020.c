@@ -13,8 +13,8 @@ void sub_142655020(struct s_142655020_0 *a1)
     bool v11;
 
     v1 = a1->f0x20_32;
-    v2 = (void *)a1->f0x30_64;
     v3 = v1 << 4;
+    v2 = (void *)a1->f0x30_64;
     if (v3 == 0) {
         v4 = 0;
     } else {

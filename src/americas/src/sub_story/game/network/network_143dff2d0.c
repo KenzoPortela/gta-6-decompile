@@ -22,7 +22,7 @@ int8_t sub_143dff2d0(struct s_143dff2d0_0 *a1, void *a2)
         v4 = (void *)local_18;
         v5 = *(uint8_t *)v4;
         v1 = v5 == 0;
-        if (v5 == 0) {
+        if (__builtin_expect(!!(v5 == 0), 1)) {
             *(uint64_u *)a2 = v3;
         }
     }

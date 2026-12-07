@@ -61,8 +61,8 @@ int8_t sub_144e98660(uint64_t a1, void *a2, void *a3)
             return 0;
         }
     }
-    *(uint32_u *)a2 = v5;
     *(uint32_u *)a3 = v4;
+    *(uint32_u *)a2 = v5;
     return 1;
 }
 
@@ -92,7 +92,7 @@ uint64_t sub_144e98720(void *a1, uint32_t a2, uint16_t a3)
 {
     void *v1, *v3, *v7;
     struct s_144e98720_32 *v2, *v4, *v5, *v6, *v10, *v15;
-    uint32_t v8;
+    int32_t v8;
     uint64_t v9, v11, v12, v14;
     bool v13;
 

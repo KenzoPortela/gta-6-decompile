@@ -273,17 +273,17 @@ void class_1461a3e80::sub_14580a800(struct s_14052fd40_0 *a2, uint32_t a3)
     local_d8 = 0;
     local_d0 = 0x4200000040400000;
     sub_141a32a70(((struct s_14052fd40_0 *)(v4)), &local_d8, &local_d0, this->f0x190_32, 0x42c80000, 0, 0xffffffff, 0);
-    local_e0 = 0x41d0000044058000;
     local_e8 = 0x4040000040400000;
+    local_e0 = 0x41d0000044058000;
     this->sub_14580aca0(a3, &local_e8, &local_e0);
     this->sub_14580adc0();
     this->sub_14580b4b0(a3);
-    if (this->f0x21e_8 == 1) {
+    if (__builtin_expect(!!(this->f0x21e_8 == 1), 0)) {
         v5 = ((char *)((void *)this)) + 1208;
         sub_14580b940(((struct s_140db05a0_0 *)(v5)), ((struct s_14052fd40_0 *)(v1)));
         sub_14580b740(((struct s_140db05a0_0 *)(v5)), ((struct s_14052fd40_0 *)(v1)));
     }
-    if (this->f0x21f_8 == 1) {
+    if (__builtin_expect(!!(this->f0x21f_8 == 1), 0)) {
         this->sub_14580b7f0();
     }
     if (this->f0x21c_8 == 1) {

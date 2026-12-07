@@ -10,7 +10,7 @@ void sub_1417b1f00(struct s_1417b1f00_0 *a1)
     void *v4;
 
     v1 = a1->f0xb8_32;
-    if (v1 <= 0) {
+    if (__builtin_expect(!!(v1 <= 0), 1)) {
         a1->f0xb8_32 = 0;
         return;
     }
@@ -18,7 +18,7 @@ void sub_1417b1f00(struct s_1417b1f00_0 *a1)
     v3 = v1;
     for (;;) {
         v4 = *(ptr_u *)((void *)a1 + (v2 << 3) + 112);
-        if (v4 != NULL) {
+        if (__builtin_expect(!!(v4 != NULL), 0)) {
             VCALL(v4, 0)(v4, 1);
             v3 = a1->f0xb8_32;
         }

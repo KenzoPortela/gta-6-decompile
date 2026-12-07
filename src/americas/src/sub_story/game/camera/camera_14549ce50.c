@@ -38,12 +38,12 @@ void *sub_14549ce50(uint32_t a1, void *a2, uint32_t a3, void *a4)
         }
         v3 = v8;
     }
-    if (v5 == a3) {
+    if (__builtin_expect(!!(v5 == a3), 0)) {
         return NULL;
     }
     v9 = v5;
     v10 = a2 + v9 * 20;
-    if (*(uint32_u *)v10 >> 6 != a1) {
+    if (__builtin_expect(!!(*(uint32_u *)v10 >> 6 != a1), 0)) {
         return NULL;
     }
     v11 = -((v9 << 2) + (v9 << 4));
@@ -54,7 +54,7 @@ void *sub_14549ce50(uint32_t a1, void *a2, uint32_t a3, void *a4)
             break;
         }
         v13 = v12 - 20;
-        if (*(uint32_u *)(v12 - 40) >> 6 == a1) {
+        if (__builtin_expect(!!(*(uint32_u *)(v12 - 40) >> 6 == a1), 1)) {
             v11 = v11 + 20;
             v12 = v13;
         } else {

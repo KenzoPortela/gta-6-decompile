@@ -23,7 +23,7 @@ __regs_t class_14633bb40::vf3(uint8_t a2, uint8_t a3)
 {
     uint128_t xmm0;
 
-    if (a2 == 2) {
+    if (__builtin_expect(!!(a2 == 2), 1)) {
         if (a3 != 0) {
             if (a3 != 3) {
                 return __regs(  a3,   xmm0);
@@ -49,16 +49,16 @@ uint64_t sub_144eca690(struct class_14633bb40 *a1, uint8_t a2)
 {
     struct s_144eca690_32 *v1;
     uint64_t v2, v6;
-    uint8_t v3;
+    int8_t v3;
     struct s_144eca690_33 *v4;
     uint32_t v5;
     struct s_144eca690_34 *v7;
 
-    if (a2 != 3) {
+    if (__builtin_expect(!!(a2 != 3), 1)) {
         return ((uint64_t)(((uint64_t (*)(FD_ANYARGS))sub_144eca730)(((struct class_1465fb190 *)(((char *)((void *)a1)) + 56)))));
     }
     v1 = ((struct s_14003d350_38 *)(*(ptr_u *)a1->f0x8_64));
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = 0x1ffff;
     } else {
         v3 = v1->f0x30_8;
@@ -88,7 +88,7 @@ void sub_144eca740(struct class_14633bb40 *a1)
     int32_t v5;
     uint64_t v6, v7;
 
-    if (a1->f0x20_16 == 0) {
+    if (__builtin_expect(!!(a1->f0x20_16 == 0), 1)) {
         return;
     }
     sub_140004b40(((struct s_140004b40_0 *)(&g_147c17c70)));
@@ -197,7 +197,7 @@ void *sub_144eca8c0(struct s_144eca8c0_0 *a1, uint32_t a2)
                     v14 = ctz32(v13);
                     if (*(uint32_u *)(((char *)(v10)) + ((uint64_t)v14 << 3) + 16) == a2) {
                         v15 = v14 | (v9 << 4);
-                        if (v15 == -1) {
+                        if (__builtin_expect(!!(v15 == -1), 1)) {
                             v16 = v1 << 4;
                             v17 = (uint64_t)(v16 >> 4) * 144 + ((uint64_t)(v16 & 0xf) << 3);
                             if (v17 != (uint64_t)(v1 << 4) * 9) {
@@ -208,7 +208,7 @@ void *sub_144eca8c0(struct s_144eca8c0_0 *a1, uint32_t a2)
                             return v18;
                         }
                         v19 = v1 << 4;
-                        if (v15 == v19) {
+                        if (__builtin_expect(!!(v15 == v19), 0)) {
                             v16 = v15;
                             v17 = (uint64_t)(v16 >> 4) * 144 + ((uint64_t)(v16 & 0xf) << 3);
                             if (v17 != (uint64_t)(v1 << 4) * 9) {

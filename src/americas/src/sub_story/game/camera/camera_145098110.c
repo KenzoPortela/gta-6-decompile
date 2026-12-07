@@ -10,10 +10,10 @@ int8_t sub_145098110(struct s_145098110_0 *a1, struct s_145098110_1 *a2)
 
     v1 = a2->f0xcf_8;
     v2 = v1;
-    if ((a2->f0xd0_8 & v1) == 1) {
+    if (__builtin_expect(!!((a2->f0xd0_8 & v1) == 1), 0)) {
         v3 = a1->f0x28_32;
         v4 = a2->f0xc4_32;
-        if (v3 == v4) {
+        if (__builtin_expect(!!(v3 == v4), 0)) {
             v5 = a1->f0x2c_32;
             v6 = a2->f0xc8_32;
             if (v5 != v6) {
@@ -37,7 +37,7 @@ int8_t sub_145098110(struct s_145098110_0 *a1, struct s_145098110_1 *a2)
     } else if ((v1 & 1) == 0) {
         return 0;
     }
-    if (a2->f0xd1_8 != 1) {
+    if (__builtin_expect(!!(a2->f0xd1_8 != 1), 1)) {
         return 0;
     }
     v8 = a1->f0x28_32;

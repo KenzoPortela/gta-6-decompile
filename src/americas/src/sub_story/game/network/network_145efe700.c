@@ -6,10 +6,10 @@
 
 uint64_t sub_145efe700(uint64_t a1, uint32_t a2)
 {
-    if (*(uint32_u *)&g_1498d4ab8 == a2) {
+    if (__builtin_expect(!!(*(uint32_u *)&g_1498d4ab8 == a2), 0)) {
         return (uint64_t)&g_1498d566c;
     }
-    if (*(uint32_u *)&g_1498d4abc == a2) {
+    if (__builtin_expect(!!(*(uint32_u *)&g_1498d4abc == a2), 0)) {
         return (uint64_t)&g_146c5a078;
     }
     return *(uint32_u *)&g_1498cbba0 == a2 ? (uint64_t)&g_146c5a07c : 0;

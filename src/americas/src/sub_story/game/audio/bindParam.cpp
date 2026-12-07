@@ -220,7 +220,7 @@ int8_t class_14639bd20::vf24()
 
 void sub_142f177e0(uint64_t a1, struct class_14639b1c0 *a2)
 {
-    if (a2 != NULL) {
+    if (__builtin_expect(!!(a2 != NULL), 0)) {
         ((struct class_14639b1c0 *)(a2))->ctor_2(); return;
     }
     return;
@@ -331,7 +331,7 @@ uint64_t class_14639afb0::vf4(uint64_t a2, uint32_t a3)
 
     v1 = this->sub_1412cfff0();
     v2 = (void *)this->f0x8_64;
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 0)) {
         return v1;
     }
     return VCALL(v2, 4)(v2, a2, a3);
@@ -377,7 +377,7 @@ int32_t class_14639afb0::vf6()
             }
         }
     }
-    if ((uint8_t)sub_1455aa1a0() != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_1455aa1a0() != 0), 0)) {
         v4 = this->f0x1e_8;
         if (v4 > 4) {
             return v2;
@@ -405,7 +405,7 @@ int32_t class_14639afb0::vf6()
             }
             break;
         case 1:
-            if ((uint8_t)v2 == 0 && this->f0x22_8 != 1) {
+            if (__builtin_expect(!!((uint8_t)v2 == 0 && this->f0x22_8 != 1), 1)) {
                 return 0;
             }
             this->f0x22_8 = 0;
@@ -422,7 +422,7 @@ int32_t class_14639afb0::vf6()
             } else {
                 this->f0x10_32 = v8;
             }
-            if ((uint32_t)sub_145ea66e0(this->f0x14_32) != 100) {
+            if (__builtin_expect(!!((uint32_t)sub_145ea66e0(this->f0x14_32) != 100), 1)) {
                 return v2;
             }
             v5 = (__clobbered_rdx & 0xffffffffffffff00) | 2;
@@ -473,7 +473,7 @@ __regs_t class_14639afb0::vf12()
     if (v1 != NULL) {
         VCALL(v1, 12)(v1,   &xmm0,   &rax);
     }
-    if (*(uint8_t *)&g_147efcca8 != 1) {
+    if (__builtin_expect(!!(*(uint8_t *)&g_147efcca8 != 1), 0)) {
         return __tailcall(this->sub_142f17c50(3));
     }
     this->f0x1f_8 = 1;
@@ -609,8 +609,8 @@ struct class_14639ad40 *class_14639ad40::ctor(struct class_14639ad10 *a2)
     ((struct class_14639bf60 *)((struct class_14639bf60 *)this))->ctor(((struct class_14639bf30 *)(((char *)((void *)a2)) + 32)));
     this->vt = ((struct class_14639ad40_vtbl *)((void *)&g_14639ad40));
     this->f0x20_8 = 0;
-    this->f0x24_64 = 0x200000000;
     v1 = a2->f0x8_32;
+    this->f0x24_64 = 0x200000000;
     this->f0x30_32 = 2;
     this->f0x2c_32 = v1;
     return this;
@@ -634,7 +634,7 @@ struct class_1463a7800 *class_14639ad40::vf2()
 
     v1 = (void *)sub_144d9c140(8, 16);
     v2 = (void *)this->f0x8_64;
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 0)) {
         v3 = 0;
     } else {
         *(uint64_u *)v1 = VCALL(v2, 2)(v2);

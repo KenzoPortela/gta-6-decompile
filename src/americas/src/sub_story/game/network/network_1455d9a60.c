@@ -9,7 +9,7 @@ int8_t sub_1455d9a60(struct s_1455d9a60_0 *a1, uint8_t a2)
     struct s_1455d9a60_32 *v2;
     void *v3;
 
-    if ((a2 & 1) != 0 && (v1 = a1->f0x155_8, (((v1 & 0xfffffffe) != 2) & (v1 - 11 > 5)) == 0)) {
+    if (__builtin_expect(!!((a2 & 1) != 0 && (v1 = a1->f0x155_8, (((v1 & 0xfffffffe) != 2) & (v1 - 11 > 5)) == 0)), 0)) {
         v2 = (struct s_1455d9a60_32 *)a1->f0x170_64;
         if (v2 != NULL) {
             v3 = (void *)v2->f0x180_64;

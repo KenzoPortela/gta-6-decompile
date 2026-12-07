@@ -9,7 +9,7 @@ int8_t sub_143e33890(uint64_t a1, uint32_t a2)
     uint8_t v1;
 
     v1 = 1;
-    if (*(uint32_u *)&g_1498d4ab8 != a2 && *(uint32_u *)&g_1498d4abc != a2 && *(uint32_u *)&g_1498d5348 != a2) {
+    if (__builtin_expect(!!(*(uint32_u *)&g_1498d4ab8 != a2 && *(uint32_u *)&g_1498d4abc != a2 && *(uint32_u *)&g_1498d5348 != a2), 0)) {
         v1 = *(uint32_u *)&g_1498d534c == a2;
     }
     return v1;

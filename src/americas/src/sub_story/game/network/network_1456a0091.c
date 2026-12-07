@@ -16,8 +16,8 @@ void sub_1456a0091(struct s_1456a0091_0 *a1, struct s_1456a0091_1 *a2, struct s_
     v3 = a2->f0x10_64;
     v4 = a2->f0x18_64;
     v5 = a2->f0x20_64;
-    v6 = a2->f0x28_64;
     v7 = a3->f0x0_64;
+    v6 = a2->f0x28_64;
     v8 = v1 + v7;
     v9 = add_carry_u64(v1, v7);
     v10 = a3->f0x8_64;
@@ -35,8 +35,8 @@ void sub_1456a0091(struct s_1456a0091_0 *a1, struct s_1456a0091_1 *a2, struct s_
     v22 = a3->f0x28_64;
     v23 = v6 + v22 + v21;
     v24 = adc_carry_u64(v6, v22, v21);
-    v25 = (uint32_t)-(int32_t)v24;
     v26 = (uint64_t)-(int32_t)v24 & 0xffffffff00000000;
+    v25 = (uint32_t)-(int32_t)v24;
     v27 = (uint64_t)-(int32_t)v24 & 0xfffffffffffffffe;
     v28 = v8 - v25;
     v29 = v8 < v25;

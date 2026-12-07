@@ -18,7 +18,7 @@ uint64_t class_1465d59b0__vf1(uint64_t a1, struct s_1442ed560_1 *a2, struct s_14
     struct s_1442ed560_35 *v12;
 
     v1 = (struct s_1442ed560_32 *)a2->f0x40_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v1 = (struct s_1442ed560_32 *)a2->f0x38_64;
         if (v1 == NULL) goto L_b8;
     }
@@ -41,7 +41,7 @@ uint64_t class_1465d59b0__vf1(uint64_t a1, struct s_1442ed560_1 *a2, struct s_14
     } while (v2 != NULL);
 L_b8:
     v8 = (struct s_1442ed560_34 *)a2->f0x30_64;
-    if (v8 == NULL) {
+    if (__builtin_expect(!!(v8 == NULL), 0)) {
         return (uint64_t)v8;
     }
     v9 = v8->f0x4_32;
@@ -83,8 +83,8 @@ L_b20:
     if (v18 != NULL) {
         *(ptr_u *)v18 = v7;
     }
-    a3->f0x50_64 = (uint64_t)sub_1442ed6a0;
     a3->f0x58_64 = (uint64_t)sub_1401167b0;
+    a3->f0x50_64 = (uint64_t)sub_1442ed6a0;
     a3->f0x60_64 = (uint64_t)sub_140004380;
     return (uint64_t)sub_1442ed6a0;
 }

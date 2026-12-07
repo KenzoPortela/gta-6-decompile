@@ -14,7 +14,7 @@ int8_t sub_1455d9c70(struct s_1455d9c70_0 *a1, void *a2, void *a3, uint8_t a4)
     v1 = (void *)a1 + (a4 != 0 ? (uint64_t)1952 : 32);
     v2 = atomic_add32((uint64_t)v1, 1);
     v3 = a1->f0x1254_32;
-    if (v2 < v3) {
+    if (__builtin_expect(!!(v2 < v3), 0)) {
         v4 = (void *)a1->f0x1260_64;
         v5 = v2;
         for (;;) {

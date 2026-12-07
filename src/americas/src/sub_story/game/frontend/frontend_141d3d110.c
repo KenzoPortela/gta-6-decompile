@@ -21,7 +21,7 @@ void *sub_141d3d110(struct s_141d3d110_0 *a1, void *a2, struct s_141d3d110_2 *a3
         v6 = v4 + (uint64_t)v5 * 12;
         if (*(uint32_u *)v6 == v1) break;
         v7 = *(uint32_u *)(v6 + 8);
-        if (v7 == -1) {
+        if (__builtin_expect(!!(v7 == -1), 1)) {
             v3 = 0x3fffff;
             *(uint32_u *)a2 = v3;
             return a2;

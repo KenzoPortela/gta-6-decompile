@@ -63,8 +63,8 @@ void sub_14569cc1d(struct s_14569cc1d_0 *a1)
     v51 = (uint32_t)v50;
     v52 = v44 < v50;
     v53 = sbb_borrow_u64(v46, v51, v52);
-    a1->f0x0_64 = v44 - v50;
     a1->f0x8_64 = v46 - v51 - v52;
+    a1->f0x0_64 = v44 - v50;
     a1->f0x10_64 = v48 - v53;
     a1->f0x18_64 = v42 + v49 - (v50 & 0xffffffff00000001) - sbb_borrow_u64(v48, 0, v53);
     return;

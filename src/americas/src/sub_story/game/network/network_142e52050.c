@@ -25,8 +25,8 @@ void sub_142e52050(struct s_142e52050_0 *a1)
         v8 = v7 < v4;
         v9 = v8 ? (uint32_t)v6 : v5;
         v6 = v6 + 1;
-        v3 = v3 + 80;
         v4 = v8 ? v7 : v4;
+        v3 = v3 + 80;
         v5 = v9;
     } while (v1 != v6);
     if (v9 != -1) {

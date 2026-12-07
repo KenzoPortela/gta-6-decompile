@@ -16,7 +16,7 @@ uint64_t sub_1455d9e40(struct s_1455d9e40_0 *a1)
         v4 = (uint64_t)a1 + (v2 << 2) + 8;
         v5 = *(uint32_u *)v4;
         v6 = (int32_t)(v5 - v3) < 0;
-        if (v5 != v3) {
+        if (__builtin_expect(!!(v5 != v3), 1)) {
             if (v6) {
                 v7 = 0;
                 break;

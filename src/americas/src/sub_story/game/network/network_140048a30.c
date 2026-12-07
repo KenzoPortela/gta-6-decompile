@@ -29,7 +29,7 @@ int32_t sub_140048a60(uint32_t a1)
     uint32_t v3;
 
     v1 = sub_140048ad0(sub_144ddb100(1), a1);
-    if ((uint32_t)v1 == 0) {
+    if (__builtin_expect(!!((uint32_t)v1 == 0), 0)) {
         v2 = *(ptr_u *)&g_14764e688;
         v3 = (uint32_t)sub_14519e820(*(uint32_u *)&g_14764e680, v2, a1);
         if (v3 == -1) {
@@ -75,7 +75,7 @@ int32_t sub_140048ad0(struct s_140048ad0_0 *a1, uint32_t a2)
         v6 = v6 - 1;
     }
     v9 = a1->f0x58_64 + (uint64_t)*(uint32_u *)v4 * 248;
-    if (*(uint8_t *)(v9 + 241) != 1) {
+    if (__builtin_expect(!!(*(uint8_t *)(v9 + 241) != 1), 0)) {
         v3 = 0;
     } else {
         v3 = *(uint32_u *)(*(uint64_u *)(v9 + 160) + ((uint64_t)v5 << 2));

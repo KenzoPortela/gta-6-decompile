@@ -15,7 +15,7 @@ int8_t sub_1407dd270(void *a1, uint16_t a2)
     struct s_1407dd270_32 *v4;
     struct s_1407dd2d0_0 *v5;
 
-    if (a2 != 0) {
+    if (__builtin_expect(!!(a2 != 0), 0)) {
         v1 = (uint32_t)a2 << 4;
         v2 = 0;
         for (;;) {
@@ -25,7 +25,7 @@ int8_t sub_1407dd270(void *a1, uint16_t a2)
                 if (v4 != NULL) {
                     v5 = (struct s_1407dd2d0_0 *)v4->f0xb0_64;
                     v6 = sub_1407dd2d0(v5);
-                    if ((uint8_t)v6 != 0) {
+                    if (__builtin_expect(!!((uint8_t)v6 != 0), 1)) {
                         return 1;
                     }
                 }

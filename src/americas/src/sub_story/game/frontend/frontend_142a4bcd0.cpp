@@ -39,14 +39,14 @@ int32_t class_146319320::vf14(struct s_142a4bd40_1 *a2)
 {
     float v1, v2, v3, v4, v5, v6, v7, v8, v9;
 
-    if (*(uint32_u *)(a2->f0x18_64 + 12) == 0) {
+    if (__builtin_expect(!!(*(uint32_u *)(a2->f0x18_64 + 12) == 0), 0)) {
         v1 = this->f0x10_f32;
         v2 = *(float_u *)(a2->f0x0_64 + 264);
-        if (v2 > v1) {
+        if (__builtin_expect(!!(v2 > v1), 0)) {
             v3 = this->f0x8_f32;
         } else {
             v4 = this->f0x14_f32;
-            if (v4 > v2) {
+            if (__builtin_expect(!!(v4 > v2), 0)) {
                 v3 = this->f0xc_f32;
             } else {
                 v5 = v1 - v4;

@@ -10,9 +10,9 @@ int8_t sub_141d67320(void)
     uint8_t v11;
 
     v1 = *(uint32_u *)&g_147bd1c78;
-    v2 = *(ptr_u *)&g_147bd1c80;
     v3 = v1 << 4;
-    if (v3 == 0) {
+    v2 = *(ptr_u *)&g_147bd1c80;
+    if (__builtin_expect(!!(v3 == 0), 0)) {
         v4 = 0;
     } else {
         v4 = 0;
@@ -29,22 +29,22 @@ int8_t sub_141d67320(void)
     v6 = (uint64_t)(v1 & 0xfffffff) * 2576;
     v7 = (uint64_t)(v4 >> 4) * 2576;
     v8 = v7 + (v4 & 0xf) * 160;
-    if (v8 != v6) {
+    if (__builtin_expect(!!(v8 != v6), 0)) {
         v9 = v6 + 16;
         v10 = v8 + 16;
         for (;;) {
             v11 = *(uint8_t *)(v2 + v10 + 8);
             v7 = (v7 & 0xffffffffffffff00) | v11;
-            if ((v11 & 1) != 0) {
+            if (__builtin_expect(!!((v11 & 1) != 0), 1)) {
                 return (uint8_t)v7 & 1;
             }
-            if (v4 == v3) {
+            if (__builtin_expect(!!(v4 == v3), 0)) {
                 v12 = v3;
                 goto continue_b15;
             }
             v12 = v4 + 1;
             for (;;) {
-                if (v12 >= v3) {
+                if (__builtin_expect(!!(v12 >= v3), 0)) {
                     if (v12 == v3) {
                         v12 = v3;
                         break;

@@ -4,7 +4,7 @@
 
 uint64_t sub_1400f12f0(struct s_1400f12f0_0 *a1, int32_t a2)
 {
-    uint32_t v1, v4;
+    int32_t v1, v4;
     void *v2;
     uint64_t v3, v5;
 

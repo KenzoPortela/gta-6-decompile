@@ -6,7 +6,7 @@
 
 uint64_t class_1465b0060::vf6(uint64_t a2)
 {
-    if (((uint8_t (*)(FD_ANYARGS))this->vt->vf4__purecall)(this, 1)   == 0) {
+    if (__builtin_expect(!!(((uint8_t (*)(FD_ANYARGS))this->vt->vf4__purecall)(this, 1)   == 0), 0)) {
         return ((uint64_t)(sub_14520d610()));
     }
     return this->f0x80_64;

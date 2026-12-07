@@ -31,7 +31,7 @@ int32_t sub_145a10530(struct s_145a10530_0 *a1, struct s_145a10530_1 *a2)
     }
     v1 = (struct s_145a10530_32 *)a1->f0x0_64;
     v2 = v1->f0x70_16;
-    if ((v1->f0x6c_8 & 0x40) == 0) {
+    if (__builtin_expect(!!((v1->f0x6c_8 & 0x40) == 0), 0)) {
         if (v2 == 4) {
             return sub_143df6ed0(a1->f0x8_32, a2->f0x8_32);
         }
@@ -43,7 +43,7 @@ int32_t sub_145a10530(struct s_145a10530_0 *a1, struct s_145a10530_1 *a2)
         }
         return sub_143df6e90(a1->f0x8_8, a2->f0x8_8);
     }
-    if (v2 == 4) {
+    if (__builtin_expect(!!(v2 == 4), 1)) {
         return sub_145a105d0(a1->f0x8_32, a2->f0x8_32);
     }
     if (v2 == 2) {

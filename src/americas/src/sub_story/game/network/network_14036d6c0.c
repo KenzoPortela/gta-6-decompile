@@ -8,8 +8,8 @@ uint64_t sub_14036d6c0(uint8_t a1)
     uint64_t r9;
     uint64_t r10;
     uint64_t r11;
-    uint8_t v1, v2, v3, v5, v7, v9;
-    uint32_t v4, v6, v8, v10, v11;
+    int8_t v1, v2, v3, v5, v7, v9;
+    int32_t v4, v6, v8, v10, v11;
 
     v1 = *(uint8_t *)&g_1469cc698;
     v2 = v1;
@@ -40,7 +40,7 @@ uint64_t sub_14036d6c0(uint8_t a1)
         return *(uint64_u *)(*(uint64_u *)&g_147c22948 + ((uint64_t)v2 << 3));
     }
     v11 = (uint32_t)a1 - 2;
-    if (v11 > 3) {
+    if (__builtin_expect(!!(v11 > 3), 0)) {
         return 0;
     }
     switch ((uint64_t)v11) {

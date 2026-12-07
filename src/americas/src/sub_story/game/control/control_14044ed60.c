@@ -23,7 +23,7 @@ void sub_14044ed60(struct s_14044ed60_0 *a1, struct s_14044ed60_1 *a2, uint64_t 
         local_28 = 0;
         sub_14044ef80(a1, a2, local_30, &local_28);
         v1 = local_28;
-        if (a1->f0x39_8 == 1) {
+        if (__builtin_expect(!!(a1->f0x39_8 == 1), 0)) {
             a3 = -v1 & (v1 + a1->f0x20_32 - 1);
             a1->f0x20_32 = *(uint32_u *)local_30 + (uint32_t)a3;
         }
@@ -42,7 +42,7 @@ int8_t sub_14044ede0(uint64_t a1)
 
 void *sub_14044edf0(struct s_14044edf0_0 *a1, uint64_t a2, uint64_t a3)
 {
-    uint16_t v1;
+    int16_t v1;
     uint32_t v2, v4;
     void *v3, *v5, *v6, *v8;
     uint64_t v7;
@@ -50,10 +50,10 @@ void *sub_14044edf0(struct s_14044edf0_0 *a1, uint64_t a2, uint64_t a3)
     v1 = a1->f0x30_16;
     v2 = a1->f0x3c_32;
     v3 = (void *)a1->f0x28_64;
-    if (v1 == a1->f0x32_16) {
+    if (__builtin_expect(!!(v1 == a1->f0x32_16), 0)) {
         v4 = (uint32_t)v1 + 16;
         v5 = (void *)sub_144d9c140(4, v4 << 4);
-        if (v1 != 0) {
+        if (__builtin_expect(!!(v1 != 0), 0)) {
             memcpy(v5, v3, (uint32_t)v1 << 4);
         }
         v6 = v5 + ((uint32_t)v1 << 4);
@@ -109,14 +109,14 @@ uint64_t sub_14044ef80(struct s_14044ef80_0 *a1, struct s_14044ef80_1 *a2, void 
     if (*(uint64_u *)a3 != 0) {
         return v2;
     }
-    if (v1 > 82) {
+    if (__builtin_expect(!!(v1 > 82), 1)) {
         v3 = (uint64_t)v1 - 99;
         if (v3 > 5) {
-            if (v1 == 83) {
+            if (__builtin_expect(!!(v1 == 83), 0)) {
                 sub_14044ef80(a1, ((uint32_t)a2->f0xa_16 << 4) + a1->f0x28_64, a3, a4);
                 v4 = *(uint64_u *)a4;
-                *(uint64_u *)a4 = v4 > 4 ? v4 : 4;
                 v5 = a2->f0xc_32 * *(uint64_u *)a3;
+                *(uint64_u *)a4 = v4 > 4 ? v4 : 4;
                 *(uint64_u *)a3 = v5 + 4;
                 v6 = *(uint64_u *)a4;
                 v2 = v6 + v5 + 3;
@@ -139,13 +139,13 @@ uint64_t sub_14044ef80(struct s_14044ef80_0 *a1, struct s_14044ef80_1 *a2, void 
             switch ((uint64_t)v3) {
             case 0:
                 v2 = (uint32_t)(uint16_t)(a2->f0xa_16 + 7) >> 3;
-                *(uint64_u *)a3 = v2;
                 *(uint64_u *)a4 = 1;
+                *(uint64_u *)a3 = v2;
                 return v2;
             case 1:
                 v2 = (((uint32_t)a2->f0xa_16 + 15) >> 3) & 0x1ffe;
-                *(uint64_u *)a3 = v2;
                 *(uint64_u *)a4 = 2;
+                *(uint64_u *)a3 = v2;
                 return v2;
             case 2:
                 v2 = (((uint32_t)a2->f0xa_16 + 31) >> 3) & 0x1ffc;
@@ -168,9 +168,9 @@ uint64_t sub_14044ef80(struct s_14044ef80_0 *a1, struct s_14044ef80_1 *a2, void 
             }
         }
     } else if (v1 > 63) {
-        if (v1 == 64) {
-            *(uint64_u *)a4 = 1;
+        if (__builtin_expect(!!(v1 == 64), 1)) {
             v2 = a2->f0xc_32;
+            *(uint64_u *)a4 = 1;
             *(uint64_u *)a3 = v2;
             return v2;
         }
@@ -200,8 +200,8 @@ uint64_t sub_14044ef80(struct s_14044ef80_0 *a1, struct s_14044ef80_1 *a2, void 
     } else {
         if (v1 == 8) {
             v2 = 8;
-            *(uint64_u *)a3 = v2;
             *(uint64_u *)a4 = v2;
+            *(uint64_u *)a3 = v2;
             return v2;
         }
         if (v1 == 13) {

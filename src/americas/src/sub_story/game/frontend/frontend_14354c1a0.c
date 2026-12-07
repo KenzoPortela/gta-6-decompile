@@ -44,7 +44,7 @@ void sub_14354c1a0(void *a1, uint32_t a2)
         v2 = *(ptr_u *)&g_1499fd240;
         v7 = v6;
         do {
-            if (*(uint32_u *)v2 == a2) {
+            if (__builtin_expect(!!(*(uint32_u *)v2 == a2), 1)) {
                 *(uint128_t *)a1 = *(uint128_t *)(v2 + 128);
                 return;
             }

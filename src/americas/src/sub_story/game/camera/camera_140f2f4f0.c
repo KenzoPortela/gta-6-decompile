@@ -10,7 +10,7 @@ void sub_140f2f4f0(struct s_140f2f4f0_0 *a1, uint8_t a2)
     uint8_t v1;
 
     v1 = a1->f0xa4_8;
-    if (((~(v1 ^ a2) | ((v1 & 2) == 0)) & 1) != 0) {
+    if (__builtin_expect(!!(((~(v1 ^ a2) | ((v1 & 2) == 0)) & 1) != 0), 1)) {
         return;
     }
     a1->f0xa4_8 = (v1 & 0xfe) | a2;

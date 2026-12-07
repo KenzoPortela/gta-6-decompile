@@ -37,7 +37,7 @@ void sub_14139b040(uint32_t a1)
                 sub_140019da0(*(uint32_u *)&local_44[8], &local_4c);
                 if (sub_144f61f30(local_4c) == 0) goto continue_b8;
                 sub_140019da0(*(uint32_u *)&local_44[8], &local_50);
-                if (*(uint32_u *)(sub_144f61f30(local_50) + 840) == a1) {
+                if (__builtin_expect(!!(*(uint32_u *)(sub_144f61f30(local_50) + 840) == a1), 0)) {
                     sub_1427c50f0(*(uint64_u *)&g_1478aba28 + v2);
                 }
             continue_b8:
@@ -70,7 +70,7 @@ void sub_14139b040(uint32_t a1)
         sub_140019da0(*(uint32_u *)&local_44[8], &local_4c);
         if (sub_144f61f30(local_4c) == 0) goto continue_b17;
         sub_140019da0(*(uint32_u *)&local_44[8], &local_50);
-        if (*(uint32_u *)(sub_144f61f30(local_50) + 840) == a1) {
+        if (__builtin_expect(!!(*(uint32_u *)(sub_144f61f30(local_50) + 840) == a1), 0)) {
             sub_1427c5170(*(uint64_u *)&g_1478aba38 + v7);
         }
     continue_b17:

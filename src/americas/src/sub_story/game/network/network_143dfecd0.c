@@ -13,7 +13,7 @@ int8_t sub_143dfecd0(struct s_143dfecd0_0 *a1, void *a2)
     if (a1 == NULL) {
         v1 = 0;
     } else {
-        if ((a1->f0x14_8 & 4) != 0) {
+        if (__builtin_expect(!!((a1->f0x14_8 & 4) != 0), 0)) {
             v2 = (void *)a1->f0x28_64;
         } else {
             v2 = (void *)a1 + 40;
@@ -22,7 +22,7 @@ int8_t sub_143dfecd0(struct s_143dfecd0_0 *a1, void *a2)
         v4 = (void *)local_18;
         v5 = *(uint8_t *)v4;
         v1 = v5 == 0;
-        if (v5 == 0) {
+        if (__builtin_expect(!!(v5 == 0), 1)) {
             *(uint64_u *)a2 = v3;
         }
     }

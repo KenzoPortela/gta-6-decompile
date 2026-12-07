@@ -104,8 +104,8 @@ void class_146324510::dtor()
             v13 = (uint64_t)(v15 >> 4) * 272 + (uint8_t)(v15 << 4) + 16;
             v7 = v15;
         } while (v13 != v12);
-        v11 = this->f0xf5f8_32;
         v5 = (void *)this->f0xf600_64;
+        v11 = this->f0xf5f8_32;
     }
     if (v11 != 0) {
         v17 = (uint64_t)v11 * 272;
@@ -686,8 +686,8 @@ void sub_142ada490(struct s_142ada490_0 *a1)
             v10 = (uint64_t)(v12 >> 4) * 272 + (uint8_t)(v12 << 4) + 16;
             v4 = v12;
         } while (v10 != v9);
-        v8 = a1->f0x0_32;
         v2 = (void *)a1->f0x8_64;
+        v8 = a1->f0x0_32;
     }
     if (v8 != 0) {
         v14 = (uint64_t)v8 * 272;
@@ -779,7 +779,7 @@ void sub_142ada690(struct s_142ada690_0 *a1)
 
     v1 = a1->f0x0_32;
     v2 = (void *)a1->f0x8_64;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         v3 = 0;
     } else {
         v4 = v2;
@@ -790,7 +790,7 @@ void sub_142ada690(struct s_142ada690_0 *a1)
             v4 = ((char *)(v4)) + 16;
         }
     }
-    if ((uint32_t)v3 != v1) {
+    if (__builtin_expect(!!((uint32_t)v3 != v1), 1)) {
         for (;;) {
             v5 = *(ptr_u *)(((char *)(v2)) + ((uint64_t)(uint32_t)v3 << 4) + 8);
             if (v5 != NULL) {
@@ -1045,8 +1045,8 @@ void sub_142ada960(struct s_142ada960_0 *a1)
             v14 = (uint64_t)(v16 >> 4) * 272 + (uint8_t)(v16 << 4) + 16;
             v8 = v16;
         } while (v14 != v13);
-        v12 = a1->f0x0_32;
         v6 = (void *)a1->f0x8_64;
+        v12 = a1->f0x0_32;
     }
     if (v12 != 0) {
         v18 = (uint64_t)v12 * 272;
@@ -1122,7 +1122,7 @@ void sub_142ada960(struct s_142ada960_0 *a1)
     a1->f0x4_32 = 0;
     v36 = a1->f0x28_32;
     v37 = (void *)a1->f0x30_64;
-    if (v36 == 0) {
+    if (__builtin_expect(!!(v36 == 0), 0)) {
         v38 = 0;
     } else {
         v39 = v37;

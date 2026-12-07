@@ -20,7 +20,7 @@ __regs_t sub_140689350(void)
 
     v1 = *(uint8_t *)&g_1498c1454;
     v2 = (rax & 0xffffffffffffff00) | v1;
-    if ((v1 & 2) != 0 || (v1 & 1) != 0) {
+    if (__builtin_expect(!!((v1 & 2) != 0 || (v1 & 1) != 0), 0)) {
         ((void (*)(FD_ANYARGS))sub_145975410)(  &v2);
         v3 = *(float_u *)&g_1498c144c;
         if (v3 > 0.0f) {

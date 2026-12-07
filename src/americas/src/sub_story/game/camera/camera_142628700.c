@@ -20,7 +20,7 @@ void sub_142628700(struct s_142628700_0 *a1, struct s_1432a8140_0 *a2)
     }
     v1 = a1->f0xc_32;
     v2 = (void *)a1->f0x10_64;
-    if ((uint8_t)sub_142628840(v1, v2, a2) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_142628840(v1, v2, a2) != 0), 0)) {
         return;
     }
     if (v1 != a1->f0x8_32) {
@@ -79,7 +79,7 @@ int8_t sub_142628840(uint32_t a1, void *a2, void *a3)
     uint64_t v1, v2;
     bool v3;
 
-    if (a3 == NULL) {
+    if (__builtin_expect(!!(a3 == NULL), 1)) {
         return 0;
     }
     if (a1 == 0) {

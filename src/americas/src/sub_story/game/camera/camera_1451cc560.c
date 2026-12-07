@@ -26,7 +26,7 @@ uint64_t sub_1451cc5a0(uint64_t a1, struct s_1451cc5a0_1 *a2)
     void *v5;
 
     v1 = a2->f0x4_32;
-    if (v1 >= 1) {
+    if (__builtin_expect(!!(v1 >= 1), 1)) {
         v2 = (int64_t)v1 * 24 - 24;
         v3 = v1;
         for (;;) {

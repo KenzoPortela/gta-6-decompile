@@ -68,14 +68,14 @@ void class_1465ca580::dtor()
     v1->f0xa0_64 = 0;
     v1->f0x8c_32 = 0;
     v3 = v1->f0x90_64;
-    if (v3 != 0) {
+    if (__builtin_expect(!!(v3 != 0), 0)) {
         sub_144d9c130(v3);
     }
     v1->f0x88_32 = 0;
     v1->f0x90_64 = 0;
     v1->f0x7c_32 = 0;
     v4 = v1->f0x80_64;
-    if (v4 != 0) {
+    if (__builtin_expect(!!(v4 != 0), 0)) {
         sub_144d9c130(v4);
     }
     v1->f0x78_32 = 0;

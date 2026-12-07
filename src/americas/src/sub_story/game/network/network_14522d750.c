@@ -57,7 +57,7 @@ void sub_14522d750(struct s_14522d750_0 *a1, void *a2, struct s_14522d750_2 *a3,
     continue_b4:
         v7 = v7 + 1;
     } while (v7 != v1);
-    if (v8 > v9) {
+    if (__builtin_expect(!!(v8 > v9), 0)) {
         return;
     }
     v22 = (void *)a3->f0x0_64;
@@ -95,7 +95,7 @@ void sub_14522d970(void *a1, uint32_t a2)
     if ((uint8_t)sub_144df8950(0) != 0) {
         sub_14522da80(a1, v1); return;
     }
-    if (a2 != 0) {
+    if (__builtin_expect(!!(a2 != 0), 0)) {
         v2 = concat256_128(ymm4h, xmm4);
         v3 = v1 + 0x3fffffffffffffff;
         v4 = v3 & 0x3fffffffffffffff;

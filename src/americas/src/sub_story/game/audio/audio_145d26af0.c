@@ -18,7 +18,7 @@ uint64_t sub_145d26af0(void)
 
 void sub_145d26b00(void)
 {
-    if (*(uint16_u *)&g_147f0268a > 299) {
+    if (__builtin_expect(!!(*(uint16_u *)&g_147f0268a > 299), 0)) {
         return;
     }
     sub_1411da310(&g_147f02680, 300, *(uint16_u *)&g_147f02688); return;
@@ -47,7 +47,7 @@ void sub_145d26b30(struct s_145d26b30_0 *a1)
         v4 = v3->f0x9c_32;
         v5 = (struct s_145d26b30_32 *)sub_144f99dc0(v4);
         v6 = (struct s_145d26b30_33 *)sub_1450ed6c0(v4);
-        if (v6 != NULL && (v6->f0x150_8 & 0x20) != 0) {
+        if (__builtin_expect(!!(v6 != NULL && (v6->f0x150_8 & 0x20) != 0), 0)) {
             sub_14031ebd0(v3, 0);
         }
         v3 = v5;

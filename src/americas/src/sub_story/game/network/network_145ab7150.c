@@ -20,13 +20,13 @@ void sub_145ab7150(void *a1, struct s_145ab7150_1 *a2)
     v2 = a2;
     do {
         if ((v1 & 1) == 0) {
-            if (v2->f0x48_64 != 0) {
+            if (__builtin_expect(!!(v2->f0x48_64 != 0), 0)) {
                 VCALL(a1, 3)(a1, v2, 1, 0);
                 v2 = (struct s_145ab7150_1 *)v2->f0x48_64;
                 v1 = 0;
                 continue;
             }
-            if ((v2->f0x1a_8 & 0x20) != 0) {
+            if (__builtin_expect(!!((v2->f0x1a_8 & 0x20) != 0), 0)) {
                 if (v2->f0x58_32 == 0) {
                     VCALL(a1, 4)(a1, v2);
                 } else {

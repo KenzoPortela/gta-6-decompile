@@ -20,7 +20,7 @@ void *sub_1417f9690(void)
     void *v1;
 
     v1 = *(ptr_u *)&g_14856e340;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v1 = (void *)sub_144f97130(32);
         if (v1 != NULL) {
             sub_1457b8010(v1);
@@ -37,7 +37,7 @@ void sub_1417f96d0(struct s_1417f96d0_0 *a1, uint32_t a2)
     uint128_t v7, v11;
 
     v1 = a1->f0x10_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return;
     }
     v2 = v1 - 1;

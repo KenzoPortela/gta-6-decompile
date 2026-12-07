@@ -177,7 +177,7 @@ int32_t class_14639d3c0::vf6()
     if (v1 != NULL) {
         if (this->f0x48_64 != 0) {
             v2 = ((struct class_1462e6510 *)(*(ptr_u *)&g_14ab56e38));
-            if (v2 == NULL) {
+            if (__builtin_expect(!!(v2 == NULL), 0)) {
                 return 0;
             }
             v3 = this->f0x80_8;
@@ -230,7 +230,7 @@ int32_t class_14639d3c0::vf6()
                 if (v15 == NULL) {
                     return 0;
                 }
-                if (((uint8_t (*)(FD_ANYARGS))VCALL(v15, 15))(v15, &local_48)   != 0) {
+                if (__builtin_expect(!!(((uint8_t (*)(FD_ANYARGS))VCALL(v15, 15))(v15, &local_48)   != 0), 0)) {
                     this->f0x60_32 = 0;
                     return v10;
                 }

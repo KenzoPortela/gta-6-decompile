@@ -11,7 +11,7 @@ void class_14652e780::vf25(struct s_143b91b20_1 *a2)
     void *v1;
     struct s_14593f9d0_32 *v2;
 
-    if (a2 == NULL) {
+    if (__builtin_expect(!!(a2 == NULL), 1)) {
         return;
     }
     if (this->f0xf8_64 == 0) {

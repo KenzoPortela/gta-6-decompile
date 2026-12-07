@@ -15,7 +15,7 @@ int8_t sub_141237df0(struct s_141237df0_0 *a1)
         if (v2 != 0) {
             v3 = VCALL(v1, 4)(v1, v2);
             rax = (v3 & 0xffffffffffffff00) | 1;
-            if ((uint8_t)v3 == 0) {
+            if (__builtin_expect(!!((uint8_t)v3 == 0), 1)) {
                 return rax;
             }
         }

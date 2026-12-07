@@ -9,7 +9,7 @@ uint64_t sub_145f1c730(struct s_145f1c730_0 *a1, void *a2)
     uint64_t v1, v2, v5, v7, v8;
     void *v3, *v4, *v6;
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 1)) {
         return 0xffffffffffffffff;
     }
     v1 = a1->f0x8_64;

@@ -141,8 +141,8 @@ void sub_14569f61b(struct s_14569f61b_0 *a1, struct s_14569f61b_1 *a2)
     v122 = add_carry_u64(v116, v120);
     v123 = v118 + v121 + v122;
     v124 = adc_carry_u64(v98, v102, v104) + (uint64_t)adc_carry_u64(v105, v102, v107) + adc_carry_u64(v108, v112, v114) + adc_carry_u64(v115, v112, v117) + adc_carry_u64(v118, v121, v122);
-    a1->f0x30_64 = v116 + v120;
     v125 = a2->f0x28_64;
+    a1->f0x30_64 = v116 + v120;
     v126 = a2->f0x10_64;
     v127 = v125 * v126;
     v128 = mulhi_u64(v125, v126);
@@ -189,8 +189,8 @@ void sub_14569f61b(struct s_14569f61b_0 *a1, struct s_14569f61b_1 *a2)
     v167 = v160 + v164 + v166;
     v168 = add_carry_u64(v165, v163);
     v169 = v167 + v164 + v168;
-    a1->f0x48_64 = v165 + v163;
     v170 = a2->f0x28_64;
+    a1->f0x48_64 = v165 + v163;
     v171 = v170 * v170;
     a1->f0x50_64 = v169 + v171;
     a1->f0x58_64 = adc_carry_u64(v160, v164, v166) + (uint64_t)adc_carry_u64(v167, v164, v168) + mulhi_u64(v170, v170) + add_carry_u64(v169, v171);

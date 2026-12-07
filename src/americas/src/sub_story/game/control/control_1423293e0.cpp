@@ -80,7 +80,7 @@ uint64_t sub_142329530(uint32_t a1)
     uint32_t v2;
     uint64_t v3;
 
-    if (((uint8_t)a1 & 1) == 0) {
+    if (__builtin_expect(!!(((uint8_t)a1 & 1) == 0), 0)) {
         if (((uint8_t)a1 & 8) != 0) {
             return 0xb841988c;
         }

@@ -51,7 +51,7 @@ int8_t sub_141199cf0(struct s_141199cf0_0 *a1)
     uint8_t local_138[258];
 
     v1 = (struct s_141199cf0_32 *)sub_145265e00(a1->f0x8_64);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = (struct s_1452d2330_0 *)a1->f0x188_64;
         v3 = a1->f0x184_32;
         if (v3 != 0) {
@@ -105,9 +105,9 @@ int8_t sub_141199cf0(struct s_141199cf0_0 *a1)
                 }
             }
             v12 = (struct s_141199cf0_35 *)sub_144dc0560(v1, 0);
-            if (v12 != NULL) {
+            if (__builtin_expect(!!(v12 != NULL), 0)) {
                 v13 = (struct s_141199cf0_37 *)sub_144f80af0(v12->f0x9c_32);
-                if (v13 == NULL) {
+                if (__builtin_expect(!!(v13 == NULL), 0)) {
                     v14 = 0;
                 } else {
                     v14 = v13->f0x688_f32 > 0.0f;

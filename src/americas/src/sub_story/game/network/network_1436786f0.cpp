@@ -106,7 +106,7 @@ void sub_143678800(struct s_143678800_0 *a1, struct s_143678800_1 *a2)
             if (v4 != 0) {
                 v5 = a2->f0x0_64;
                 v6 = a2->f0x8_64;
-                if (v5 == 0) {
+                if (__builtin_expect(!!(v5 == 0), 0)) {
                     v7 = ((fn_t)v6)(v4);
                 } else {
                     v7 = ((fn_t)v6)(v5, v4);

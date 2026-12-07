@@ -99,13 +99,13 @@ uint64_t class_1461b38d0::vf8(struct class_1463178b0 *a2)
     v14 = this->f0x44_8;
     v15 = v14 ^ 1;
     if ((v8 | v15) == 0) {
-        if (v5) {
+        if (__builtin_expect(!!(v5), 0)) {
             v16 = v2 == v6;
             if ((v16 & v14) != 0) goto L_14234fbc4;
             return (v13 & 0xffffffffffffff00) | v16;
         }
         v17 = (((uint8_t)v13 ^ 1) & v12) | v15;
-        if (v17 != 0) {
+        if (__builtin_expect(!!(v17 != 0), 0)) {
             return (v13 & 0xffffffffffffff00) | v17;
         }
     } else if (v14 == 0) {
@@ -333,7 +333,7 @@ uint64_t class_1461b37c0::vf8(struct class_1463178b0 *a2)
         v2 = (struct s_140593f40_0 *)sub_14530dc70(((struct s_140669d40_32 *)(this->f0x30_64)));
         sub_1422c4e60(&local_58);
         v1 = (struct class_146209ce0 *)sub_140593f40(v2, &local_58);
-        if (v1 != NULL) {
+        if (__builtin_expect(!!(v1 != NULL), 1)) {
             v3 = (struct s_140b1fe60_0 *)((struct class_146209ce0 *)(v1))->vf113();
             local_58 = 0;
             v4 = (struct s_14234ff20_32 *)sub_14530dc70(((struct s_140669d40_32 *)(this->f0x30_64)));
@@ -486,7 +486,7 @@ void class_1461b36d0::sub_142350260()
     uint64_t r8;
     struct s_142350260_32 *v1;
     struct s_142350260_33 *v2;
-    int32_t v3, v4;
+    uint32_t v3, v4;
     void *v5;
     uint64_t v6, v7;
 

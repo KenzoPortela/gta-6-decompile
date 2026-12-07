@@ -5,7 +5,7 @@
 
 uint64_t class_1465b26a0__vf15(uint64_t a1, uint32_t a2)
 {
-    uint32_t v1, v3, v4, v5, v8;
+    int32_t v1, v3, v4, v5, v8;
     uint64_t v2, v6, v7;
     void *v9;
 
@@ -56,11 +56,11 @@ int32_t sub_1441acf30(uint32_t a1)
     v2 = v1 - 1;
     v3 = ((a1 >> 16) ^ a1) * 0x85ebca6b;
     v4 = ((v3 >> 13) ^ v3) * 0xc2b2ae35;
-    v5 = *(ptr_u *)&g_1499fee98;
     v6 = ((v4 >> 16) ^ v4) & v2;
+    v5 = *(ptr_u *)&g_1499fee98;
     v7 = *(uint32_u *)(v5 + (v6 << 3));
     v8 = v7 != 0;
-    if (((v7 == a1) | (v7 == 0)) == 0) {
+    if (__builtin_expect(!!(((v7 == a1) | (v7 == 0)) == 0), 0)) {
         for (;;) {
             v6 = (uint32_t)(((v6 << 3) + 8) >> 3) & v2;
             v9 = *(uint32_u *)(v5 + (v6 << 3));

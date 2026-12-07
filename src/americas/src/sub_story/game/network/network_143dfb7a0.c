@@ -15,15 +15,15 @@ int32_t sub_143dfb7a0(void *a1)
 
     local_8 = rax;
     v1 = *(uint64_u *)a1;
-    if (v1 == (uint64_t)&g_14abc4b08) {
+    if (__builtin_expect(!!(v1 == (uint64_t)&g_14abc4b08), 0)) {
         v2 = 4;
     } else if (v1 == (uint64_t)&g_14abc4a80) {
         v3 = *(uint64_u *)&g_14abce178;
         local_8 = (uint64_t)a1;
-        if (((v3 + 0x1fffff >= (uint64_t)a1) & (v3 <= (uint64_t)a1)) == 1) {
+        if (__builtin_expect(!!(((v3 + 0x1fffff >= (uint64_t)a1) & (v3 <= (uint64_t)a1)) == 1), 1)) {
             v4 = *(uint64_u *)&g_14abce1e8;
             v5 = (uint64_t)&local_8 - v4;
-            if (((v5 > 0xffffff) | ((uint64_t)&local_8 < v4)) == 0) {
+            if (__builtin_expect(!!(((v5 > 0xffffff) | ((uint64_t)&local_8 < v4)) == 0), 1)) {
                 *(uint8_t *)(*(uint64_u *)&g_14abce1f8 + (v5 >> 9)) = 1;
                 a1 = (void *)local_8;
             }

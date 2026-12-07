@@ -19,7 +19,7 @@ void sub_140073490(struct s_140073490_0 *a1, struct s_140073490_1 *a2)
         v6 = 0;
     } else {
         v7 = a2->f0xd6_8;
-        if (v7 == 2) {
+        if (__builtin_expect(!!(v7 == 2), 0)) {
             v6 = v4 | 4;
         } else if (v7 == 1) {
             v6 = v4 | 0x10;
@@ -31,7 +31,7 @@ void sub_140073490(struct s_140073490_0 *a1, struct s_140073490_1 *a2)
             v6 = v4 | 2;
         }
     }
-    a1->f0x0_32 = v5 == 0 ? v5 : v4 | 1;
     a1->f0x4_32 = v6;
+    a1->f0x0_32 = v5 == 0 ? v5 : v4 | 1;
     return;
 }

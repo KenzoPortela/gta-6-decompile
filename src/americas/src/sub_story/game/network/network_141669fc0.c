@@ -29,7 +29,7 @@ void sub_141669fc0(void *a1, struct s_141669fc0_1 *a2, uint64_t a3, fn_t a4)
             v9 = ((uint32_t)*(uint8_t *)(a1 + v10) & 0x3f) | (uint32_t)v7;
         } else {
             v11 = (uint32_t)(uint8_t)v5 & 0xe0;
-            if (v11 == 192) {
+            if (__builtin_expect(!!(v11 == 192), 1)) {
                 v12 = 1;
                 v7 = ((uint32_t)(uint8_t)v5 & 0x1f) << 6;
                 v8 = 2;
@@ -55,7 +55,7 @@ void sub_141669fc0(void *a1, struct s_141669fc0_1 *a2, uint64_t a3, fn_t a4)
             v9 = a4((uint32_t)v9, v7);
             v2 = 0;
         }
-        if ((uint32_t)v9 > 127) {
+        if (__builtin_expect(!!((uint32_t)v9 > 127), 1)) {
             if ((uint32_t)v9 <= 2047) {
                 if (v3 < 2) break;
                 v4->f0x0_8 = (uint8_t)(v9 >> 6) | 0xc0;
@@ -64,7 +64,7 @@ void sub_141669fc0(void *a1, struct s_141669fc0_1 *a2, uint64_t a3, fn_t a4)
                 v14 = 0xfffffffffffffffe;
                 goto continue_b11;
             }
-            if ((uint32_t)v9 > 0xffff) {
+            if (__builtin_expect(!!((uint32_t)v9 > 0xffff), 0)) {
                 if (v3 < 4) break;
                 v4->f0x0_32 = insert128(insert128(insert128((uint128_t)((uint32_t)v9 >> 18), (uint8_t)(v9 >> 12) & 0x3f, 8, 8), (uint8_t)(v9 >> 6) & 0x3f, 16, 8), (uint8_t)v9 & 0x3f, 24, 8) | 0x808080f0;
                 v13 = 4;

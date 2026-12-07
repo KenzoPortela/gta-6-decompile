@@ -8,7 +8,7 @@ float sub_140f0c1d0(float a1, float a2, struct s_140f0c1d0_2 *a3, struct s_140f0
     float v1;
     uint32_t local_4c;
 
-    if (a3->f0x8_8 != 1 || a3->f0x9_8 == 0) {
+    if (__builtin_expect(!!(a3->f0x8_8 != 1 || a3->f0x9_8 == 0), 0)) {
         v1 = 50.0f;
     } else {
         v1 = -200.0f;

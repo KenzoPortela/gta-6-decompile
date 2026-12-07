@@ -187,7 +187,7 @@ void sub_142a2c100(void *a1, struct s_142a2c100_1 *a2)
 {
     struct s_142a2c100_32 *v1;
     uint32_t v2;
-    uint64_t v3, v4, v5, v6, v7;
+    int64_t v3, v4, v5, v6, v7;
 
     v1 = (struct s_142a2c100_32 *)sub_145359d40(a1);
     if (v1 == NULL) {

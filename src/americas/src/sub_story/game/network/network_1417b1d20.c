@@ -12,10 +12,10 @@ uint64_t sub_1417b1d20(struct s_1417b1d20_0 *a1, struct s_1417b1d20_1 *a2)
     void *v3, *v8, *v18, *v22;
     uint64_t v4, v6, v9, v16, v17, v19, v21, v23;
     uint32_t v5, v10, v11, v12, v13, v20, v24, v25, v26, v27;
-    int16_t v7;
+    uint16_t v7;
     int32_t v14, v28;
 
-    if (a1 != NULL) {
+    if (__builtin_expect(!!(a1 != NULL), 0)) {
         if (a2 == NULL) {
             return a1 != NULL ? (uint32_t)(((void *)a2 == a1) & (a2 != NULL)) : (uint32_t)(a2 == NULL);
         }
@@ -78,7 +78,7 @@ uint64_t sub_1417b1d20(struct s_1417b1d20_0 *a1, struct s_1417b1d20_1 *a2)
             v20 = *(uint32_u *)(v18 + (v19 << 2));
             if (v20 != 0) break;
             v19 = v19 + 1;
-            if (v15 == v19) {
+            if (__builtin_expect(!!(v15 == v19), 1)) {
                 v16 = v15;
                 v17 = (v16 & 0xffffffffffffff00) | 1;
                 if (v2 != 0) {

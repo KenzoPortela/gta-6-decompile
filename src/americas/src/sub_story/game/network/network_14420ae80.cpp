@@ -39,7 +39,7 @@ int32_t sub_14420ae80(struct s_14420ae80_0 *a1)
                 v9 = a1->f0x28_64;
                 v10 = v8;
                 for (;;) {
-                    if (v9 < 4294967296) {
+                    if (__builtin_expect(!!(v9 < 4294967296), 0)) {
                         pause();
                         v9 = a1->f0x28_64;
                     } else {

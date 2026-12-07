@@ -34,7 +34,7 @@ int8_t class_1463e4180::vf4(uint64_t x1)
     v6 = ((struct s_140049890_33 *)(*(ptr_u *)&g_1485683a0));
     v7 = 0;
     do {
-        if (v6 != NULL) {
+        if (__builtin_expect(!!(v6 != NULL), 1)) {
             v8 = ((char *)(v4)) + v7;
             v9 = (struct s_141a1fc30_33 *)sub_141a1fce0(v6, *(uint32_u *)v8);
             if (v9 != NULL && v9->f0x19_8 == 1) {
@@ -52,7 +52,7 @@ void *sub_141a1fce0(struct s_141a1fce0_0 *a1, uint32_t a2)
     uint32_t v1, v6, v13, v14, v15;
     void *v2, *v3, *v7, *v9, *v10;
     uint64_t v4, v5, v11, v12;
-    int32_t v8;
+    uint32_t v8;
 
     if (a2 == 0) {
         return NULL;
@@ -107,7 +107,7 @@ void sub_141a1fd80(void *a1, uint32_t a2)
     uint32_t v3, v8, v15, v16, v17;
     void *v4, *v5, *v11, *v12;
     uint64_t v6, v7, v13, v14;
-    int32_t v10;
+    uint32_t v10;
 
     if (a2 == 0) {
         v1 = NULL;
@@ -171,7 +171,7 @@ void sub_141a1fd80(void *a1, uint32_t a2)
             }
         }
     }
-    if (v9 != NULL) {
+    if (__builtin_expect(!!(v9 != NULL), 0)) {
         v1 = v9->f0x19_8 != 0 ? v9 : NULL;
         *(ptr_u *)a1 = v1;
         return;

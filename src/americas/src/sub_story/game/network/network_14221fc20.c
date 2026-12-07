@@ -6,7 +6,7 @@ int8_t sub_14221fc20(uint64_t a1)
 {
     uint32_t v1;
 
-    if ((int32_t)a1 < 8192) {
+    if (__builtin_expect(!!((int32_t)a1 < 8192), 0)) {
         if ((int32_t)a1 > 132) {
             if ((int32_t)a1 > 5759) {
                 if ((uint32_t)a1 == 5760 || (uint32_t)a1 == 6158) {

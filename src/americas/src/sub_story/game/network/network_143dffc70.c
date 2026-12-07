@@ -14,7 +14,7 @@ int8_t sub_143dffc70(struct s_143dffc70_0 *a1, void *a2)
     if (a1 == NULL) {
         v1 = 0;
     } else {
-        if ((a1->f0x14_8 & 4) != 0) {
+        if (__builtin_expect(!!((a1->f0x14_8 & 4) != 0), 0)) {
             v2 = (void *)a1->f0x28_64;
         } else {
             v2 = (void *)a1 + 40;

@@ -22,7 +22,7 @@ int32_t class_1465b1580::vf5()
     struct s_1441a0650_33 *v4;
 
     v1 = (void *)this->f0x58_64;
-    if (*(uint8_t *)(((char *)(v1)) + 88) == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(((char *)(v1)) + 88) == 0), 0)) {
         if ((uint8_t)sub_140b79480(0) != 0) {
             return 0;
         }
@@ -34,9 +34,9 @@ int32_t class_1465b1580::vf5()
             return 0;
         }
     }
-    if (*(uint8_t *)(((char *)(v1)) + 90) == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(((char *)(v1)) + 90) == 0), 1)) {
         v3 = (struct s_1441a0650_32 *)this->f0x30_64;
-        if (v3 != NULL && v3->f0x30_8 == 3) {
+        if (__builtin_expect(!!(v3 != NULL && v3->f0x30_8 == 3), 1)) {
             v4 = (struct s_1441a0650_33 *)v3->f0x20_64;
             if (v4 != NULL) {
                 if ((uint8_t)sub_144ead9f0(v4->f0x264_32) != 0) {
@@ -93,7 +93,7 @@ int32_t class_1465b1580::vf16()
     if (v1 == NULL || this->f0x28_64 == 0) {
         return 0;
     }
-    if (v1->f0x30_8 != 3) {
+    if (__builtin_expect(!!(v1->f0x30_8 != 3), 0)) {
         v2 = sub_1441a07f0(this);
         return v2;
     }

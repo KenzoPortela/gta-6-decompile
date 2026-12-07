@@ -33,8 +33,8 @@ int32_t sub_145ea7cf0(struct s_145ea7cf0_0 *a1, struct s_145ea7cf0_1 *a2)
                         v12 = (uint32_t)v11 & v4;
                         v13 = a1->f0x18_64 + v12 * 24;
                         *(uint64_u *)(v13 + 16) = a2->f0x10_64;
-                        *(uint128_u *)v13 = *(uint128_u *)a2;
                         v14 = a1->f0x10_64 + (v12 << 2);
+                        *(uint128_u *)v13 = *(uint128_u *)a2;
                         v15 = atomic_xchg32(v14, v8);
                         return ((uint64_t)v15 & 0xffffffffffffff00) | 1;
                     }

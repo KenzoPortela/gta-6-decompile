@@ -7,7 +7,7 @@ int8_t sub_14139c780(struct s_14139c780_0 *a1)
 {
     uint8_t v1;
 
-    if (a1 == NULL || a1->f0x30_8 != 4) {
+    if (__builtin_expect(!!(a1 == NULL || a1->f0x30_8 != 4), 1)) {
         v1 = 0;
     } else {
         v1 = (a1->f0xc2_16 != 12) & (a1->f0xc0_16 != 12);

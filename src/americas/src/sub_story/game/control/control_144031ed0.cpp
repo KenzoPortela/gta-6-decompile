@@ -151,7 +151,7 @@ struct class_14659e650 *sub_1440320a0(void)
 
 void sub_1440320b0(uint64_t a1, struct class_14658e860 *a2)
 {
-    if (a2 != NULL) {
+    if (__builtin_expect(!!(a2 != NULL), 0)) {
         ((struct class_14658e860 *)(a2))->ctor(); return;
     }
     return;
@@ -172,7 +172,7 @@ int32_t class_14658e860::vf14()
     uint8_t local_28[20];
 
     v1 = sub_144032190(this->f0x20_32);
-    if ((uint8_t)v1 == 0) {
+    if (__builtin_expect(!!((uint8_t)v1 == 0), 0)) {
         ((struct class_1461a9a00 *)((struct class_1461a9a00 *)local_28))->ctor(this->f0x20_32);
         sub_14583f040(((struct s_14131c200_0 *)(sub_1404c2ef0())), ((struct s_14131c280_1 *)(local_28)));
         v2 = *(uint32_u *)&local_28[16];
@@ -275,7 +275,7 @@ struct class_14658e790 *sub_144032300(void)
     struct class_14658e790 *v1;
 
     v1 = (struct class_14658e790 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(48, 8);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         ((struct class_14658e790 *)(v1))->ctor();
     }
     return v1;
@@ -283,7 +283,7 @@ struct class_14658e790 *sub_144032300(void)
 
 void sub_144032330(uint64_t a1, struct class_14658e790 *a2)
 {
-    if (a2 != NULL) {
+    if (__builtin_expect(!!(a2 != NULL), 0)) {
         ((struct class_14658e790 *)(a2))->ctor(); return;
     }
     return;

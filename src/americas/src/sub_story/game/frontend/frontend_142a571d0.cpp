@@ -48,7 +48,7 @@
 
 void sub_142a571d0(void *a1, uint64_t a2, struct s_142a571d0_2 *a3, struct s_140c75480_0 *a4)
 {
-    int32_t v1, v5;
+    uint32_t v1, v5;
     uint64_t v2;
     struct s_142a571d0_32 *v3;
     struct s_142a571d0_33 *v4;
@@ -237,8 +237,8 @@ int32_t sub_142a57640(struct s_142a57640_0 *a1, uint32_t a2)
     if (a1->f0x14b_8 != 1) {
         v1 = (struct class_1463160d0 *)sub_144f97130(24);
         if (v1 != NULL) {
-            v2 = ((uint64_t)a1 & 0xffffffffffffff00) | 1;
             v1->f0x8_32 = a1->f0x140_32;
+            v2 = ((uint64_t)a1 & 0xffffffffffffff00) | 1;
             v1->f0xc_8 = 1;
             v1->vt = ((struct class_1463160d0_vtbl *)((void *)&g_1463160d0));
             v1->f0x10_32 = a2;
@@ -249,7 +249,7 @@ int32_t sub_142a57640(struct s_142a57640_0 *a1, uint32_t a2)
         sub_140c1b850(0);
     } else {
         v3 = (struct s_142a57fa0_2 *)sub_1413cac80(((void *)(*(uint64_u *)&g_14999aa00)), *(uint16_u *)&g_14999aa08, a2);
-        if (v3 == NULL) {
+        if (__builtin_expect(!!(v3 == NULL), 0)) {
             return 0;
         }
         sub_140c1b6b0(a1, 0);
@@ -323,12 +323,12 @@ struct class_1463163c0 *sub_142a57850(struct s_142a57850_0 *a1, uint32_t a2, uin
     struct class_1463163c0 *v1, *v2;
 
     v1 = (struct class_1463163c0 *)a1->f0x120_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = (struct class_1463163c0 *)sub_144f97130(24);
         v2->f0x8_8 = 0;
         v2->vt = ((struct class_1463163c0_vtbl *)((void *)&g_1463163c0));
-        v2->f0x10_32 = a2;
         v2->f0x14_8 = a3;
+        v2->f0x10_32 = a2;
         a1->f0x120_64 = (uint64_t)v2;
         return ((struct class_1463163c0 *)(sub_1413cace0(a1, v2, 1)));
     }
@@ -735,9 +735,9 @@ void sub_142a57f90(void *a1)
 
 uint64_t sub_142a57fa0(struct s_142a57fa0_0 *a1, uint32_t a2, struct s_142a57fa0_2 *a3)
 {
-    uint32_t v1, v8, v9, v11;
+    int32_t v1, v8, v9, v11;
     void *v2, *v4;
-    int32_t v3;
+    uint32_t v3;
     uint16_t v5;
     int64_t v6;
     struct s_142a57fa0_32 *v7;
@@ -1053,7 +1053,7 @@ void *sub_142a58540(void *a1, uint32_t a2)
     }
     v2 = ((struct class_146628a10 *)(*(ptr_u *)&g_147bc6828));
     local_20 = (uint64_t)v1;
-    if (v2->f0xc_32 != v2->f0x10_32) {
+    if (__builtin_expect(!!(v2->f0xc_32 != v2->f0x10_32), 1)) {
         v3 = v2->f0x20_64;
         for (;;) {
             if ((uint32_t)v3 == 0xfffffe) break;

@@ -25,7 +25,7 @@ void *sub_144dd7690(int32_t a1)
         v3 = v7 ? v5 : ~v5 + v3;
         v4 = (struct s_144dd7690_32 *)(v7 ? (uint64_t)v4 : (uint64_t)v6 + 16);
     } while ((int64_t)v3 > 0);
-    if ((uint64_t)v4 != (uint64_t)v2 + ((uint32_t)v1 << 4) && v4->f0x0_32 == (uint32_t)a1) {
+    if (__builtin_expect(!!((uint64_t)v4 != (uint64_t)v2 + ((uint32_t)v1 << 4) && v4->f0x0_32 == (uint32_t)a1), 0)) {
         return (void *)v4->f0x8_64;
     }
     return NULL;

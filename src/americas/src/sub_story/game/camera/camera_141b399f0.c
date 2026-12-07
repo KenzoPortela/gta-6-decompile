@@ -59,7 +59,7 @@ void sub_141b399f0(struct s_141b399f0_0 *a1, struct s_140a96670_0 *a2)
             return;
         }
     }
-    if ((a1->f0xd0_32 & 0x1fc0000) == 0x240000 || (a1->f0x533_8 & 0x40) != 0) {
+    if (__builtin_expect(!!((a1->f0xd0_32 & 0x1fc0000) == 0x240000 || (a1->f0x533_8 & 0x40) != 0), 1)) {
         sub_141739390(v5, a2, ((uint64_t)v6 & 0xffffffffffffff00) | 1);
         sub_141b39af0(*(uint32_u *)(a1->f0x10_64 + 156), a1->f0x530_64, a2); return;
     }

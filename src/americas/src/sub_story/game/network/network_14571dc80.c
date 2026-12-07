@@ -24,7 +24,7 @@ void sub_14571dcc0(void *a1, uint8_t a2)
     v1 = a1 + 336;
     if (*(uint8_t *)v1 != a2) {
         *(uint8_t *)v1 = a2;
-        if ((*(uint8_t *)(a1 + 334) & 8) != 0 && *(uint8_t *)(a1 + 335) != 0) {
+        if (__builtin_expect(!!((*(uint8_t *)(a1 + 334) & 8) != 0 && *(uint8_t *)(a1 + 335) != 0), 0)) {
             v2 = a1 + 339;
             *(uint8_t *)v2 = *(uint8_t *)v2 | 2;
         }

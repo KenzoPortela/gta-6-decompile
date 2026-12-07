@@ -117,9 +117,9 @@ void sub_1458b6360(void)
 
 struct s_1458b63d0_0 *sub_1458b63d0(struct s_1458b63d0_0 *a1)
 {
-    a1->f0x0_64 = 0x3f80000000000000;
     a1->f0x8_32 = 0;
     a1->f0xc_8 = 0;
+    a1->f0x0_64 = 0x3f80000000000000;
     return a1;
 }
 
@@ -339,10 +339,10 @@ void sub_1458b6990(void)
     v256_t v1;
 
     v1 = *(v256_t *)&g_14615eae0;
-    *(uint64_u *)&g_14aa4067c = 0x3cf5c28f3ea8f5c3;
     *(uint64_u *)&g_14aa40690 = 0x3e47ae143e8f5c29;
-    *(uint32_u *)&g_14aa40684 = 0xbca3d70a;
     *(uint64_u *)&g_14aa40698 = 0xbba3d70a3d75c28f;
+    *(uint64_u *)&g_14aa4067c = 0x3cf5c28f3ea8f5c3;
+    *(uint32_u *)&g_14aa40684 = 0xbca3d70a;
     *(uint64_u *)&g_14aa40688 = 0x3cf5c28f;
     *(v256_u *)&g_14aa406a0 = v1;
     *(uint32_u *)&g_14aa406c0 = 0xbe47ae14;
@@ -351,8 +351,8 @@ void sub_1458b6990(void)
     *(v256_u *)&g_14aa406e0 = v256(0, 0, 0, 0);
     *(v256_u *)&g_14aa406d4 = v256(0, 0, 0, 0);
     *(uint64_u *)&g_14aa40700 = 0xbd23d70abeb33333;
-    *(uint64_u *)&g_14aa40714 = 0xbc23d70a3ecf5c29;
     *(uint64_u *)&g_14aa40708 = 0xbccccccdbca3d70a;
+    *(uint64_u *)&g_14aa40714 = 0xbc23d70a3ecf5c29;
     *(uint64_u *)&g_14aa4071c = 0x3cf5c28fbd75c28f;
     *(uint32_u *)&g_14aa40710 = 0;
     *(uint64_u *)&g_14aa40724 = 0x3f10a3d700000000;
@@ -521,7 +521,7 @@ struct class_1461fedd8 *class_1461fedd8::ctor()
 
 struct s_1458b7060_0 *sub_1458b7060(struct s_1458b7060_0 *a1)
 {
-    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
         sub_1455db994();
     }
     if (*(uint64_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5192) == 0) {
@@ -585,8 +585,8 @@ struct s_1458b7060_0 *sub_1458b7060(struct s_1458b7060_0 *a1)
 struct s_1458b72e0_0 *sub_1458b72e0(struct s_1458b72e0_0 *a1)
 {
     a1->f0x70_64 = (uint64_t)&g_146682388;
-    a1->f0x78_64 = 0x3f35c28f;
     a1->f0x84_16 = 13;
+    a1->f0x78_64 = 0x3f35c28f;
     a1->f0x80_32 = 0;
     a1->f0x86_8 = 0;
     a1->f0x88_64 = (uint64_t)&g_146682388;
@@ -700,7 +700,7 @@ struct s_1458b72e0_0 *sub_1458b72e0(struct s_1458b72e0_0 *a1)
 
 void sub_1458b7650(void)
 {
-    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
         sub_1455db994();
     }
     if (*(uint64_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5192) == 0) {

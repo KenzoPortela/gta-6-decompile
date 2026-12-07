@@ -69,7 +69,7 @@ uint64_t sub_1456c4170(uint8_t a1, struct s_1456c4170_1 *a2, struct s_1456c4170_
         }
         local_3c = 384;
         memset(local_1c8, 0, 384);
-        if ((uint8_t)sub_1404e0da0(a3->f0x58_64, a3->f0x74_32, "Location", local_1c8, &local_3c) != 0) {
+        if (__builtin_expect(!!((uint8_t)sub_1404e0da0(a3->f0x58_64, a3->f0x74_32, "Location", local_1c8, &local_3c) != 0), 0)) {
             sub_144dac8f0((void *)a2 + 12, &local_48, 384);
         }
         local_3c = 384;
@@ -119,7 +119,7 @@ uint64_t sub_1456c4400(uint64_t a1)
     local_1cc = 0;
     local_90 = a1;
     sub_144dac8f0(local_198, &local_90, 256);
-    if (strchr(local_198, 45) != 0) {
+    if (__builtin_expect(!!(strchr(local_198, 45) != 0), 0)) {
         v1 = 0;
         do {
             v2 = (uint64_t)local_218 + v1;
@@ -240,7 +240,7 @@ uint64_t sub_1456c4400(uint64_t a1)
         v9 = 0;
         v8 = 0;
     }
-    if ((uint32_t)sub_1412da520(local_198, "%s %d %s %d %d:%d:%d GMT", local_88, &local_1bc, local_1b8, &local_1d0, &local_1c0, &local_1c4, &local_1c8)   != 7) {
+    if (__builtin_expect(!!((uint32_t)sub_1412da520(local_198, "%s %d %s %d %d:%d:%d GMT", local_88, &local_1bc, local_1b8, &local_1d0, &local_1c0, &local_1c4, &local_1c8)   != 7), 0)) {
         if ((uint32_t)sub_1412da520(local_198, "%s %s %d %d:%d:%d %d", local_88, local_1b8, &local_1bc, &local_1c0, &local_1c4, &local_1c8, &local_1d0)   != 7) {
             if ((uint32_t)sub_1412da520(local_198, "%d %d %d %d:%d:%d", &local_1d0, &local_1cc, &local_1bc, &local_1c0, &local_1c4, &local_1c8)   != 6) {
                 return 0;
@@ -248,7 +248,7 @@ uint64_t sub_1456c4400(uint64_t a1)
         }
     }
     v10 = local_1d0;
-    if (v8 != 0) {
+    if (__builtin_expect(!!(v8 != 0), 0)) {
         if (v10 > 69) {
             v11 = v10 + 1900;
         } else {
@@ -258,11 +258,11 @@ uint64_t sub_1456c4400(uint64_t a1)
     } else {
         v11 = v10;
     }
-    v12 = local_1c0;
     v13 = local_1c4;
+    v12 = local_1c0;
     v14 = local_1c8;
-    v15 = local_1bc;
     v16 = v11 - 1900;
+    v15 = local_1bc;
     if (v9 != 0) {
         v17 = local_1cc - 1;
     } else if ((uint32_t)_strnicmp("Jan", local_1b8, 3) == 0) {

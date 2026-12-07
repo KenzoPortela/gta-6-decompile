@@ -43,7 +43,7 @@ void sub_145b13ea0(struct s_145b13ea0_0 *a1)
         return;
     }
     v2 = ((struct s_145b13ea0_32 *)(*(ptr_u *)&g_149ab3030));
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 0)) {
         v2->f0x10_64 = (uint64_t)a1;
         a1->f0x18_64 = *(uint64_u *)&g_149ab3030;
         *(ptr_u *)&g_149ab3030 = a1;
@@ -54,7 +54,7 @@ void sub_145b13ea0(struct s_145b13ea0_0 *a1)
     } else {
         *(ptr_u *)&g_149ab3030 = a1;
     }
-    *(ptr_u *)&g_149ab3028 = a1;
     *(uint64_u *)&g_149ab3038 = *(uint64_u *)&g_149ab3038 + 1;
+    *(ptr_u *)&g_149ab3028 = a1;
     return;
 }

@@ -25,10 +25,10 @@ void sub_145374360(uint64_t a1, uint32_t a2, uint8_t a3)
     *(uint32_u *)&local_b8[128] = 0xffffffff;
     *(uint64_u *)&local_b8[136] = 0;
     sub_144f03b10(local_b8, 0, 0xffffffff, 26, a2);
-    if (*(uint8_t *)&local_b8[157] != 0) {
+    if (__builtin_expect(!!(*(uint8_t *)&local_b8[157] != 0), 0)) {
         return;
     }
-    if (a3 == 0) {
+    if (__builtin_expect(!!(a3 == 0), 1)) {
         for (;;) {
             sub_1453744c0(*(uint64_u *)(*(uint64_u *)&local_b8[88] + 16), local_c8);
             v1 = *(ptr_u *)local_c8;
@@ -68,7 +68,7 @@ void sub_145374360(uint64_t a1, uint32_t a2, uint8_t a3)
         v11 = *(ptr_u *)local_c8;
         if (v11 == NULL) goto continue_b13;
         v12 = *(uint32_u *)&local_c8[8];
-        if (v12 < v11->f0x10_16) {
+        if (__builtin_expect(!!(v12 < v11->f0x10_16), 1)) {
             *(uint64_u *)(v11->f0x0_64 + ((uint64_t)v12 << 5) + 24) = 0;
             break;
         }

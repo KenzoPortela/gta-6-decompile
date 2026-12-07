@@ -6,7 +6,7 @@ void sub_1440f71c0(struct s_1440f71c0_0 *a1, void *a2, void *a3)
 {
     uint128_t v1, v2, v3, v4, v5, v6, v7, v8, v9, v10, v11;
 
-    if (a1->f0x10b0_8 == 1 && a1->f0xf70_64 == (uint64_t)a2) {
+    if (__builtin_expect(!!(a1->f0x10b0_8 == 1 && a1->f0xf70_64 == (uint64_t)a2), 0)) {
         v1 = a1->f0x1080_32;
         v2 = *(uint128_t *)(a3 + 48);
         v3 = a1->f0x1084_32;

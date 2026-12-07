@@ -63,7 +63,7 @@ struct s_141924430_16 *sub_141924430(struct s_141924430_0 *a1, uint32_t a2)
 
 struct s_1419244a0_16 *sub_1419244a0(void *a1, uint32_t a2)
 {
-    uint16_t v1;
+    int16_t v1;
     struct class_14663bde0 *v2;
     uint64_t v3;
     struct s_1419244a0_16 *v4;

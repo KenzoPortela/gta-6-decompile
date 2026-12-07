@@ -7,7 +7,7 @@
 
 uint64_t sub_140234420(struct s_140234420_0 *a1)
 {
-    if ((uint8_t)sub_140234450() != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_140234450() != 0), 0)) {
         return 0xffffffff;
     }
     return sub_140234490(a1->f0x40_32);

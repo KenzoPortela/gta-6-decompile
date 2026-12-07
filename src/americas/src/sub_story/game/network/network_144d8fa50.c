@@ -10,7 +10,7 @@ int32_t sub_144d8fa50(struct s_144d8fa50_0 *a1, void *a2, uint64_t a3, int32_t a
     uint16_t v7;
 
     v1 = a1->f0x74_32;
-    if (((v1 == 0) | (a4 < 1)) != 0) {
+    if (__builtin_expect(!!(((v1 == 0) | (a4 < 1)) != 0), 0)) {
         return v1;
     }
     v2 = *(ptr_u *)(a1->f0x250_64 + 48);

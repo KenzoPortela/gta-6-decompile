@@ -31,7 +31,7 @@ int8_t sub_141b82660(struct class_146516590 *a1)
 
     v1 = (struct s_141b82660_32 *)a1->f0x10_64;
     v2 = v1 == NULL;
-    if (v2) {
+    if (__builtin_expect(!!(v2), 0)) {
         if (a1->f0x300_32 != 2) {
             return 0;
         }
@@ -49,7 +49,7 @@ int8_t sub_141b82660(struct class_146516590 *a1)
             v4 = sub_144e6ea40(v1->f0x9c_32);
             if (v4 != 0) {
                 v5 = sub_140066b50(sub_144e6e9f0(v4), 0x11552430a);
-                if ((uint8_t)v5 != 0) {
+                if (__builtin_expect(!!((uint8_t)v5 != 0), 0)) {
                     return 1;
                 }
             }

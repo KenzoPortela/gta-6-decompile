@@ -7,7 +7,7 @@ uint64_t sub_1455c6fb0(void *a1)
 {
     uint64_t v1, v2;
 
-    if (a1 != NULL) {
+    if (__builtin_expect(!!(a1 != NULL), 0)) {
         v1 = VCALL(a1, 1)(a1);
         if (((v1 == (uint64_t)&g_146c57558) | (v1 == 0)) == 0) {
             do {

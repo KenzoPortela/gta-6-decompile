@@ -77,11 +77,11 @@ void class_1465b0c20::vf13()
 
     if (this->f0x160_64 != 0) {
         sub_14546b690(((char *)((void *)this)) + 24, ((struct s_1400016d0_33 *)(sub_14419d4e0(this, ((char *)((void *)this)) + 64, 0))));
-        if (this->f0x18_64 != 0) {
+        if (__builtin_expect(!!(this->f0x18_64 != 0), 0)) {
             ((__regs_t (*)(FD_ANYARGS))sub_144ed0ab0)(1,   &v1,   &v2);
             sub_144e523e0(&local_18, (uint32_t)v2);
-            v3 = local_18;
             v4 = (struct s_14419d330_32 *)this->f0x38_64;
+            v3 = local_18;
             v5 = (uint32_t)sub_145a08cf0(insert128(v1, as_u32((float)(int32_t)(((uint32_t)(v3 >> 32) + (uint32_t)v3 * 0x5cfaa7) & 0x7fffff) * 1.1920929e-7f), 0, 32), v4->f0x18_32, v4->f0x1c_32);
             this->f0x24_32 = v5;
             this->f0x168_32 = f32_to_i64_trunc((float)(int64_t)(uint64_t)v5 * 0.5f);
@@ -97,7 +97,7 @@ void class_1465b0c20::vf14()
 
     ((struct class_1463bbee0 *)((struct class_1463bbee0 *)this))->vf7();
     v1 = (struct s_14419d3e0_32 *)this->f0x18_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return;
     }
     VCALL(v1, 0)(v1, 1);
@@ -120,7 +120,7 @@ void class_1465b0c20::vf15()
     struct s_14546b690_1 *v3;
     void *v4;
 
-    if (this->f0x160_64 == 0) {
+    if (__builtin_expect(!!(this->f0x160_64 == 0), 0)) {
         v1 = 1;
     } else {
         v1 = ((uint8_t (*)(FD_ANYARGS))this->vt->vf16)(this);
@@ -174,14 +174,14 @@ void class_1465b0c20::dtor()
     }
     this->f0xd4_32 = 0;
     v2 = (void *)this->f0xd8_64;
-    if ((uint64_t)this + 224 != (uint64_t)v2 && v2 != NULL) {
+    if (__builtin_expect(!!((uint64_t)this + 224 != (uint64_t)v2 && v2 != NULL), 0)) {
         sub_144d9c130(((uint64_t)(v2)));
     }
     this->f0xd0_32 = 16;
     this->f0xd8_64 = 0;
     this->f0x44_32 = 0;
     v3 = (void *)this->f0x48_64;
-    if ((uint64_t)this + 80 != (uint64_t)v3 && v3 != NULL) {
+    if (__builtin_expect(!!((uint64_t)this + 80 != (uint64_t)v3 && v3 != NULL), 0)) {
         sub_144d9c130(((uint64_t)(v3)));
     }
     this->f0x40_32 = 16;

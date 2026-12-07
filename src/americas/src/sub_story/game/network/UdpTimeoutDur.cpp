@@ -81,7 +81,7 @@ uint64_t class_14654cce0__vf3(void)
     uint8_t v3;
 
     v1 = ((struct s_140001550_33 *)(*(ptr_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3))));
-    if (*(int32_u *)&g_1498c1364 > (int32_t)v1->f0x4_32) {
+    if (__builtin_expect(!!(*(int32_u *)&g_1498c1364 > (int32_t)v1->f0x4_32), 0)) {
         sub_1455db8cc(&g_1498c1364);
         if (*(uint32_u *)&g_1498c1364 != -1) {
             v1 = (struct s_143dd84b0_33 *)__clobbered_rcx;
@@ -472,7 +472,7 @@ int32_t class_14654cce0::vf11(struct class_14654cce0 *a2, uint32_t a3)
     uint64_t v1;
     uint32_t v2;
 
-    if (a3 < 304) {
+    if (__builtin_expect(!!(a3 < 304), 1)) {
         sub_1457d1ec0(((struct s_1400554e0_0 *)(&g_146cb4b88)), 4, 1092, 0x5856e10);
         __trap("bp");
     }

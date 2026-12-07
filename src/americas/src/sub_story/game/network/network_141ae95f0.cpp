@@ -18,12 +18,12 @@ void class_146637910::dtor()
     v1 = (void *)(this->f0x30_64 & 0xfffffffffffffffc);
     v2 = ((char *)(v1)) + 8;
     v3 = atomic_add32((uint64_t)v2, 0xffffffff);
-    if (v3 == 1) {
+    if (__builtin_expect(!!(v3 == 1), 0)) {
         v4 = ((struct class_14663bde0 *)(*(ptr_u *)&g_14abcc310));
         v4->vt->vf12__purecall(v4, v1);
     }
     v5 = (struct s_14503e5c0_0 *)this->f0x20_64;
-    if (v5 != NULL) {
+    if (__builtin_expect(!!(v5 != NULL), 0)) {
         sub_14503e5c0(v5); return;
     }
     return;

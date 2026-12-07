@@ -10,8 +10,8 @@ float sub_1455c2bf0(int8_t a1)
 
     v1 = (float)(int32_t)a1;
     v2 = insert128(xmm0, as_u32(v1), 0, 32);
-    if ((uint8_t)(a1 + 10) > 20) {
-        if (a1 >= 11) {
+    if (__builtin_expect(!!((uint8_t)(a1 + 10) > 20), 0)) {
+        if (__builtin_expect(!!(a1 >= 11), 0)) {
             v2 = 0x41200000;
         }
         if (a1 <= -11) {

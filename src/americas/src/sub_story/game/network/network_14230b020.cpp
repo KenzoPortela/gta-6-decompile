@@ -91,10 +91,10 @@ void sub_14230b0d0(struct s_14230b0d0_0 *a1, void *a2, void *a3)
 void sub_14230b0e0(void *a1, uint32_t a2)
 {
     *(uint32_u *)a1 = 0;
-    if (a2 == 2) {
+    if (__builtin_expect(!!(a2 == 2), 1)) {
         sub_142a27f10(a1); return;
     }
-    if (a2 == 1) {
+    if (__builtin_expect(!!(a2 == 1), 1)) {
         *(uint32_u *)a1 = 0xf060ec30;
     } else if (a2 == 0) {
         sub_140c80c20(a1); return;
@@ -107,8 +107,8 @@ int8_t sub_14230b110(struct s_14230b110_0 *a1, uint64_t a2)
     uint8_t v1;
     uint8_t local_28[17];
 
-    if ((uint32_t)(a2 - 1) > 1) {
-        if ((uint32_t)a2 == 0) {
+    if (__builtin_expect(!!((uint32_t)(a2 - 1) > 1), 0)) {
+        if (__builtin_expect(!!((uint32_t)a2 == 0), 1)) {
             return sub_140c80b90(((struct s_14050c330_0 *)(a1)));
         }
         v1 = 0;

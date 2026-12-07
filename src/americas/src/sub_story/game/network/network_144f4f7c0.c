@@ -7,7 +7,7 @@
 
 void sub_144f4f7c0(void *a1, struct s_144f4f7c0_1 *a2, uint32_t a3)
 {
-    int32_t v1;
+    uint32_t v1;
     uint64_t v2;
     struct s_144f4f7c0_32 *v3;
 

@@ -19,10 +19,10 @@ int32_t sub_14587cf20(struct s_14587cf20_0 *a1, struct s_14587cf20_1 *a2)
     uint8_t v1;
 
     v1 = a1->f0x1e_8;
-    if (v1 != a2->f0x1e_8) {
+    if (__builtin_expect(!!(v1 != a2->f0x1e_8), 1)) {
         return 0;
     }
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         return (rax & 0xffffffffffffff00) | 1;
     }
     if (v1 != 3) {

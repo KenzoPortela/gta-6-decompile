@@ -12,7 +12,7 @@ void sub_145f1c6c0(struct s_145f1c6c0_0 *a1, void *a2)
     struct class_14663bde0 *v4;
 
     v1 = (void *)a1->f0x0_64;
-    if (v1 == a2) {
+    if (__builtin_expect(!!(v1 == a2), 1)) {
         a1->f0x8_8 = a2 != NULL;
         return;
     }

@@ -17,7 +17,7 @@ int8_t sub_144ecaa30(struct s_144ecaa30_0 *a1)
     uint128_t local_18;
 
     v1 = *(uint64_u *)(a1->f0x0_64 + 568);
-    if (v1 != (uint64_t)class_1462e68f0__vf71) {
+    if (__builtin_expect(!!(v1 != (uint64_t)class_1462e68f0__vf71), 0)) {
         if (v1 != (uint64_t)class_1463f99d0__vf71) {
             ((fn_t)v1)(a1, local_48);
         } else {
@@ -89,7 +89,7 @@ void sub_144ecab70(struct s_144ecab70_0 *a1, struct s_144ecac00_0 *a2, void *a3)
     v1 = a3 + 16;
     *(uint64_u *)v1 = 0xff7fffffff7fffff;
     *(uint64_u *)(v1 + 8) = 0xff7fffffff7fffff;
-    if (a1->f0x58_8 != 0) {
+    if (__builtin_expect(!!(a1->f0x58_8 != 0), 0)) {
         *(uint128_t *)a3 = *(uint128_t *)((void *)a2 + 2768);
         *(uint128_t *)v1 = *(uint128_t *)((void *)a2 + 2784);
     } else {

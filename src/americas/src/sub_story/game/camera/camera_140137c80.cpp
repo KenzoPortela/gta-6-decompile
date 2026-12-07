@@ -72,7 +72,7 @@ uint64_t sub_140137d40(struct s_140137d40_0 *a1, uint64_t a2)
     uint8_t local_68[96];
 
     v1 = (struct s_140137d40_32 *)sub_140137de0(((void *)(a1->f0x50_64)), ((struct s_140137de0_1 *)(a1->f0x58_64)));
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = (uint64_t)sub_140004380;
     } else {
         v3 = *(ptr_u *)&g_149febac8;

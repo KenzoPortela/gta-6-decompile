@@ -12,7 +12,7 @@ void *sub_1455d4110(void *a1, uint32_t a2, uint8_t a3, uint8_t a4, uint32_t a5)
 
     v1 = as_f32(a5);
     v2 = *(ptr_u *)&g_14a9ed720;
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 0)) {
         v3 = *(uint128_t *)a1;
         v4 = v1 * v1;
         if (a4 != 0) {
@@ -24,7 +24,7 @@ void *sub_1455d4110(void *a1, uint32_t a2, uint8_t a3, uint8_t a4, uint32_t a5)
                 v8 = v_shuffle32x4(v_fmul32x4(v7, v7), 0, 0, 1, 2, 7);
                 v9 = v_fadd32x4(v_shuffle32x4(v8, v8, 0, 2, 4, 6), v_shuffle32x4(v8, v8, 1, 3, 5, 7));
                 v10 = v_fadd32x4(v_shuffle32x4(v9, v9, 0, 2, 4, 6), v_shuffle32x4(v9, v9, 1, 3, 5, 7));
-                if (v5 > as_f32((uint32_t)v10) && ((uint8_t)((uint32_t)v_fcmp_olt32x4(v10, (uint128_t)as_u32(v4)) | (uint32_t)v_fcmp_olt32x4((uint128_t)as_u32(v1), 0)) & 1) != 0) {
+                if (__builtin_expect(!!(v5 > as_f32((uint32_t)v10) && ((uint8_t)((uint32_t)v_fcmp_olt32x4(v10, (uint128_t)as_u32(v4)) | (uint32_t)v_fcmp_olt32x4((uint128_t)as_u32(v1), 0)) & 1) != 0), 1)) {
                     v5 = as_f32((uint32_t)v10);
                     v6 = (void *)v2;
                 }

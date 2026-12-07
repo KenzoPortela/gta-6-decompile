@@ -230,7 +230,7 @@ void sub_1423320d0(struct s_1423320d0_0 *a1)
     struct s_14066abd0_0 *v1;
 
     v1 = (struct s_14066abd0_0 *)a1->f0x58_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_14066abd0(v1, ((struct s_140669d40_32 *)(a1->f0x30_64))); return;
     }
     __trap("bp");
@@ -284,7 +284,7 @@ struct class_1461be7f0 *class_1461be7f0::ctor()
 
 int8_t class_1461be7f0__vf3(uint64_t a1, void *a2)
 {
-    uint64_t v1, v3;
+    int64_t v1, v3;
     uint32_t v2;
     uint32_t local_18;
     uint32_t local_14;
@@ -561,7 +561,7 @@ struct class_1461be5e0 *class_1461be5e0::ctor()
 
 int8_t class_1461be5e0__vf3(uint64_t a1, void *a2)
 {
-    uint64_t v1, v3;
+    int64_t v1, v3;
     uint32_t v2;
     uint32_t local_18;
     uint32_t local_14;

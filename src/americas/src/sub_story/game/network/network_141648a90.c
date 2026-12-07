@@ -32,7 +32,7 @@ void sub_141648a90(struct s_141648a90_0 *a1)
     float v6, v22, v23;
     uint64_t v7, v8, v14;
     struct s_141648a90_36 *v9;
-    uint32_t v10, v13, v17, v18;
+    int32_t v10, v13, v17, v18;
     uint8_t v11;
     struct s_141648a90_37 *v12;
     struct s_141648a90_38 *v15;
@@ -107,7 +107,7 @@ void sub_141648a90(struct s_141648a90_0 *a1)
         sub_144e90390(v15, 0xf997622b, sub_144e8f130(insert128(0x800000, (uint32_t)-(int32_t)(1.1754944e-38f <= v22), 0, 32) & insert128(0xbf000000, as_u32(f32_fma(f32_fma(v23 * v23 * v22, -0.5f, 0.5f), v23, v23) * v22), 0, 32), v17, v18));
     }
     sub_144e90590(v15, v1, 0xffffffff, 0, 0);
-    if (local_f9 == 1) {
+    if (__builtin_expect(!!(local_f9 == 1), 0)) {
         v15->f0x388_8 = a1->f0x1f0_64 > 65;
         sub_1410ccc70(a1, local_88);
         local_f8 = *(uint128_t *)&local_88[48];
@@ -125,7 +125,7 @@ uint64_t sub_141648d30(uint32_t a1)
 
 uint64_t sub_141648d40(uint32_t a1)
 {
-    uint16_t v1;
+    int16_t v1;
     struct s_141648d40_32 *v2, *v4;
     uint64_t v3, v5;
     void *v6;

@@ -5,7 +5,7 @@
 
 void *sub_141b5ea70(uint32_t a1)
 {
-    uint16_t v1;
+    int16_t v1;
     struct s_141b5ea70_32 *v2, *v4;
     uint64_t v3, v5;
     void *v6;

@@ -5,7 +5,7 @@
 
 int8_t sub_145082f80(struct s_145082f80_0 *a1)
 {
-    if (a1->f0x216_16 != 0xffff) {
+    if (__builtin_expect(!!(a1->f0x216_16 != 0xffff), 0)) {
         return a1->f0x21a_16 != 0xffff;
     }
     return 0;

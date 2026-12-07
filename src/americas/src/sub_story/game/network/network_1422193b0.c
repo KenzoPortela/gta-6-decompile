@@ -16,7 +16,7 @@ void sub_1422193b0(struct s_1422193b0_0 *a1)
     struct s_1422193b0_39 *v8;
     struct s_1422193b0_36 *v9;
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 1)) {
         return;
     }
     v1 = atomic_cas64((uint64_t)&a1->f0x20_64, (uint64_t)&g_149ab3028, 0);

@@ -23,7 +23,7 @@ int32_t class_14661d770::vf4(struct s_14004dc20_0 *a2)
 
     v1 = (struct s_1419e3a50_32 *)sub_144e6ea00(a2, this->f0x10_32);
     v2 = (struct s_1419e3a50_33 *)sub_144e6ea00(a2, this->f0x14_32);
-    if (v1 == NULL || v2 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL || v2 == NULL), 0)) {
         return 0;
     }
     v3 = (struct s_1419e3a50_34 *)sub_144f3aef0(v1->f0x9c_32);
@@ -58,7 +58,7 @@ int32_t class_14661d770::vf4(struct s_14004dc20_0 *a2)
 
 int32_t sub_1419e3b20(uint32_t a1, void *a2, uint8_t a3)
 {
-    if (a3 >= a1) {
+    if (__builtin_expect(!!(a3 >= a1), 0)) {
         return 0;
     }
     return *(uint32_u *)(((char *)(a2)) + (uint64_t)a3 * 36 + 20);

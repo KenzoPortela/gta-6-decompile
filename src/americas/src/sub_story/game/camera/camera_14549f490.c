@@ -7,15 +7,15 @@ struct s_14549f490_0 *sub_14549f490(struct s_14549f490_0 *a1)
 {
     struct s_14549f490_32 *v1;
     int32_t v2, v3, v6;
-    uint32_t v4, v5, v8, v10, v13, v16, v24;
+    int32_t v4, v5, v8, v10, v13, v16, v24;
     uint64_t v7, v9, v14, v15, v17;
     int64_t v11, v12;
     float v18, v20, v22, v23;
     void *v19;
     bool v21;
 
-    v1 = (struct s_14549f490_32 *)a1->f0x0_64;
     v2 = a1->f0x8_32;
+    v1 = (struct s_14549f490_32 *)a1->f0x0_64;
     v3 = v1->f0x1c_32 & 0x7fffffff;
     if (v2 >= v3) {
         return a1;
@@ -31,7 +31,7 @@ struct s_14549f490_0 *sub_14549f490(struct s_14549f490_0 *a1)
         v7 = (uint32_t)v6;
         do {
             v10 = (int32_t)(v7 - 1) > 30 ? 0 : (uint32_t)1 << ((uint8_t)v7 & 0x1f);
-            if ((v10 & v4) == 0) {
+            if (__builtin_expect(!!((v10 & v4) == 0), 1)) {
                 v11 = (int32_t)(v9 + v7);
                 v12 = v11 / (uint32_t)v3;
                 if ((int32_t)v12 != v12) __trap("de");

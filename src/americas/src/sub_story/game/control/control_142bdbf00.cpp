@@ -19,7 +19,7 @@ int8_t class_14633bb60::vf8(struct s_142bdbf00_1 *a2, int8_t a3)
         v6 = *(ptr_u *)(((char *)(v2)) + 24);
         *(uint16_u *)v4 = v5 + 1;
         *(ptr_u *)(((char *)(v6)) + ((uint64_t)v5 << 3)) = a2;
-        if ((a2->f0x4a_8 & 1) != 0) {
+        if (__builtin_expect(!!((a2->f0x4a_8 & 1) != 0), 0)) {
             this->f0x74_16 = this->f0x74_16 + 1;
             v7 = (uint64_t)this + (v1 << 1) + 128;
             *(uint16_u *)v7 = *(uint16_u *)v7 + 1;

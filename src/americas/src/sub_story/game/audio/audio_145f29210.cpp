@@ -16,7 +16,7 @@ uint64_t class_146679ac0::vf5(uint64_t a2, uint16_t a3, uint16_t a4, uint64_t a5
     *(uint64_u *)(((char *)(v3)) + 56) = a2;
     *(uint16_u *)(((char *)(v3)) + 72) = a4;
     *(uint64_u *)(((char *)(v3)) + 64) = v1;
-    if (this->f0xe0_16 < a3) {
+    if (__builtin_expect(!!(this->f0xe0_16 < a3), 0)) {
         this->f0xe0_16 = a3;
     }
     return v1;

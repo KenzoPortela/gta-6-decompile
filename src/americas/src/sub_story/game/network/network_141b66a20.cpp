@@ -30,7 +30,7 @@ struct s_141b66a20_0 *sub_141b66a20(struct s_141b66a20_0 *a1)
     }
     v3 = (uint64_t)(uint32_t)v2 * 272;
     v4 = sub_144f97130(v3 + 16);
-    if (v4 != 0) {
+    if (__builtin_expect(!!(v4 != 0), 1)) {
         *(uint64_u *)v4 = (uint32_t)v2;
         v5 = (struct s_141b66b00_0 *)(v4 + 16);
         v6 = v5;

@@ -4,8 +4,8 @@
 
 struct s_145a3d700_0 *sub_145a3d700(struct s_145a3d700_0 *a1)
 {
-    a1->f0x0_64 = 0x29a000003e8;
     a1->f0x8_8 = 1;
+    a1->f0x0_64 = 0x29a000003e8;
     *(uint64_u *)((void *)a1 + 12) = 0x3fe000003f59999a;
     *(uint64_u *)((void *)a1 + 20) = 0x3eb333333fa66666;
     a1->f0x1c_64 = 0x3dcccccd42480000;

@@ -14,7 +14,7 @@ float class_146324a90::vf9(struct s_14001b020_1 *a2, struct s_14005d3e0_0 *a3)
     float v10;
 
     v1 = this->f0x10_16;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         v2 = 0x7f7fffff7f7fffff;
         v3 = 0xff7fffffff7fffff;
     } else {

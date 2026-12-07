@@ -8,7 +8,7 @@
 
 void sub_145915000(void)
 {
-    if ((uint8_t)sub_145915060() != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_145915060() != 0), 0)) {
         sub_1457d1ec0(&g_146cb4b88, 1, 3164, 0x6d552efc); return;
     }
     sub_145915070();

@@ -11,7 +11,7 @@ int8_t sub_1456c8900(void *a1, struct s_1456c8900_1 *a2)
     void *v3;
 
     v1 = *(uint64_u *)(a2->f0x0_64 + 288);
-    if (v1 != (uint64_t)sub_145304ac0) {
+    if (__builtin_expect(!!(v1 != (uint64_t)sub_145304ac0), 0)) {
         if (v1 != (uint64_t)class_1464801c0__vf36) {
             v2 = ((fn_t)v1)(a2);
         } else {

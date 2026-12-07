@@ -18,7 +18,7 @@ uint64_t sub_145a294b0(void *a1, uint64_t a2, uint32_t a3, struct class_14651eb2
 {
     struct s_145a294b0_32 *v1;
 
-    if ((a3 & 0x3e0000) == 0x60000) {
+    if (__builtin_expect(!!((a3 & 0x3e0000) == 0x60000), 0)) {
         if (*(uint16_u *)(*(uint64_u *)&g_14abbeed8 + ((uint64_t)((a3 & 0x1ffff) * *(uint32_u *)&g_14abbeecc + 8) << 1)) != 0xffff) {
             if (*(uint64_u *)(*(uint64_u *)&g_14abbeee8 + 128) != 0) {
                 a4 = NULL;
@@ -70,7 +70,7 @@ void sub_145a295e0(int32_t a1, struct s_145a295e0_1 *a2, uint64_t a3)
 
     if (a1 >= 108) {
         v1 = (struct s_145a295e0_32 *)a2->f0x358_64;
-        if (v1 != NULL) {
+        if (__builtin_expect(!!(v1 != NULL), 0)) {
             v2 = (struct s_144e98dd0_0 *)v1->f0x10_64;
             if (v2 != NULL) {
                 v3 = ((struct s_14001b020_1 *)(*(ptr_u *)&g_1499ab088));

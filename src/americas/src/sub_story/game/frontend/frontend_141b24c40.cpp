@@ -48,7 +48,7 @@ void sub_141b24c80(struct class_1467212b0 *a1, struct s_140a89e00_2 *a2, struct 
     v2 = a1->f0x1c8_f32;
     v3 = a1->f0x164_f32;
     v4 = as_f32((uint32_t)(~(uint128_t)(uint32_t)-(int32_t)(v3 < 0.0f) & insert128(0x3f800000, as_u32(f32_min_x86(1.0f, v3)), 0, 32)));
-    if (v2 != -1.0f) {
+    if (__builtin_expect(!!(v2 != -1.0f), 0)) {
         if (v4 > v2) {
             v5 = v2 + v1;
             v6 = v5;
@@ -63,7 +63,7 @@ void sub_141b24c80(struct class_1467212b0 *a1, struct s_140a89e00_2 *a2, struct 
             v7 = !(v4 > v8);
         }
         a1->f0x1c8_f32 = v6;
-        if (!v7) {
+        if (__builtin_expect(!!(!v7), 0)) {
             a1->f0x1c8_f32 = v4;
             v6 = v4;
         }
@@ -75,7 +75,7 @@ L_b4:
     v9 = a1->f0x1cc_f32;
     v10 = a1->f0x168_f32;
     v11 = as_f32((uint32_t)(~(uint128_t)(uint32_t)-(int32_t)(v10 < 0.0f) & insert128(0x3f800000, as_u32(f32_min_x86(1.0f, v10)), 0, 32)));
-    if (v9 != -1.0f) {
+    if (__builtin_expect(!!(v9 != -1.0f), 0)) {
         if (v11 > v9) {
             v9 = v9 + v1;
             v12 = !(v9 > v11);
@@ -85,7 +85,7 @@ L_b4:
             v12 = !(v11 > v9);
         }
         a1->f0x1cc_f32 = v9;
-        if (!v12) {
+        if (__builtin_expect(!!(!v12), 0)) {
             a1->f0x1cc_f32 = v11;
             v9 = v11;
         }
@@ -95,7 +95,7 @@ L_b4:
     }
 L_b8:
     v13 = f32_unordered(v6, 0.0f);
-    if (!f32_lessgreater(v6, 0.0f) && !v13) {
+    if (__builtin_expect(!!(!f32_lessgreater(v6, 0.0f) && !v13), 0)) {
         v14 = f32_unordered(v9, 0.0f);
         if (!f32_lessgreater(v9, 0.0f) && !v14) {
             return;

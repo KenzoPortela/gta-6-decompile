@@ -7,7 +7,7 @@
 uint64_t sub_143b631a0(uint32_t a1)
 {
     struct s_143b631a0_32 *v1;
-    uint32_t v2, v3, v5, v7, v8, v11, v13, v14, v16;
+    int32_t v2, v3, v5, v7, v8, v11, v13, v14, v16;
     void *v4, *v9, *v12;
     uint128_t v6, v10;
     bool v15;

@@ -25,7 +25,7 @@ void sub_1405506d0(struct s_14042fa70_0 *a1, uint32_t a2, uint128_t a3)
 
 void *sub_1405506e0(struct s_1405506e0_0 *a1, uint32_t a2)
 {
-    if (a2 == 0 || a1 == NULL || (a1->f0xd0_32 & 0x7ff) != 141) {
+    if (__builtin_expect(!!(a2 == 0 || a1 == NULL || (a1->f0xd0_32 & 0x7ff) != 141), 0)) {
         a1 = NULL;
     }
     return (void *)a1;
@@ -38,7 +38,7 @@ uint64_t sub_140550710(struct class_1463fc300 *a1)
     struct s_140550710_32 *v4;
 
     v1 = ((struct class_1463fbe50 *)((struct class_1463fbe50 *)a1))->vf132();
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 1)) {
         return v1;
     }
     v2 = a1->f0x2c0_32;

@@ -47,13 +47,13 @@ void class_14667ab40__vf2(struct class_14667ab40 *self, struct s_144da54f0_1 *a2
     uint64_t v3, v4;
     uint8_t local_10[16];
 
-    if (*(uint8_t *)a4 != 0) {
+    if (__builtin_expect(!!(*(uint8_t *)a4 != 0), 1)) {
         return;
     }
     v1 = (struct s_144da4d00_32 *)self->f0x8_64;
     v2 = (struct s_144da4d00_33 *)v1->f0x80_64;
     v3 = v1->f0xa8_64;
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 0)) {
         v4 = 0;
     } else {
         v4 = v2->f0x40_64;

@@ -7,7 +7,7 @@ uint64_t class_1463d19d0::vf3(uint64_t a2, uint32_t a3)
 {
     uint64_t v1;
 
-    if ((uint32_t)(a2 - 4) > 6) {
+    if (__builtin_expect(!!((uint32_t)(a2 - 4) > 6), 0)) {
         if ((uint32_t)a2 == 3) {
             return this->vt->vf32(this, a3);
         }

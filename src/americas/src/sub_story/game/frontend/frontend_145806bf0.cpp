@@ -24,7 +24,7 @@ uint64_t sub_145806bf0(void *a1, uint64_t a2, uint32_t a3, struct class_14653591
     v1 = (uint64_t)((a3 >> 17) & 0x1f) * 568;
     v2 = v1 + (uint64_t)g_14abbf3c4;
     v3 = *(uint32_u *)v2;
-    if (v3 != 0) {
+    if (__builtin_expect(!!(v3 != 0), 0)) {
         v4 = *(uint8_t *)(g_14abbf422 + v1);
         if (v4 != 255) {
             if (*(uint16_u *)(*(uint64_u *)(g_14abbf3d0 + v1) + ((uint64_t)(v3 * (a3 & 0x1ffff) + v4) << 1)) != 0xffff) {
@@ -37,7 +37,7 @@ uint64_t sub_145806bf0(void *a1, uint64_t a2, uint32_t a3, struct class_14653591
     }
     if (a4 == NULL) {
         a4 = (struct class_146535910 *)sub_141a1ab70();
-        if (a4 != NULL) {
+        if (__builtin_expect(!!(a4 != NULL), 1)) {
             ((struct class_146535910 *)(a4))->ctor();
         }
     }
@@ -105,7 +105,7 @@ void sub_145806dc0(int32_t a1, struct s_145806dc0_1 *a2, uint64_t a3)
 
     if (a1 >= 59) {
         v1 = (struct s_145806dc0_32 *)a2->f0x1d0_64;
-        if (v1 != NULL) {
+        if (__builtin_expect(!!(v1 != NULL), 0)) {
             v2 = (struct s_144e98dd0_0 *)v1->f0x10_64;
             if (v2 != NULL) {
                 v3 = ((struct s_14001b020_1 *)(*(ptr_u *)&g_149974918));

@@ -14,7 +14,7 @@ uint64_t class_1463b4f30::vf94(uint8_t a2)
     uint64_t v6, v7;
 
     v1 = this->f0x2540_32;
-    if (v1 <= 0) {
+    if (__builtin_expect(!!(v1 <= 0), 1)) {
         return this->vt->vf33(this);
     }
     v2 = (void *)this->f0x2538_64;
@@ -23,7 +23,7 @@ uint64_t class_1463b4f30::vf94(uint8_t a2)
         v4 = ((struct s_141b3cf00_32 *)(*(ptr_u *)(((char *)(v2)) + (v3 << 3))));
         if (v4 != NULL) break;
         v3 = v3 + 1;
-        if (v1 == v3) {
+        if (__builtin_expect(!!(v1 == v3), 1)) {
             return this->vt->vf33(this);
         }
     }

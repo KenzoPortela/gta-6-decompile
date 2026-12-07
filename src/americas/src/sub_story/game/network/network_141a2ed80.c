@@ -29,14 +29,14 @@ int32_t class_1465eeea0__vf4(uint64_t a1, struct s_141a2ed80_1 *a2)
     uint8_t local_38[12];
     uint8_t local_28[12];
 
-    *(uint64_u *)local_28 = 0;
     *(uint64_u *)local_38 = 0;
-    local_3c = 0;
+    *(uint64_u *)local_28 = 0;
     local_40 = 0;
-    *(uint32_u *)&local_28[8] = 0;
+    local_3c = 0;
     *(uint32_u *)&local_38[8] = 0;
+    *(uint32_u *)&local_28[8] = 0;
     v1 = (struct s_141a2ed80_32 *)sub_1451f5350(a2->f0xc0_64);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = (rsi & 0xffffffffffffff00) | 1;
     } else {
         v3 = (struct s_141a2ef40_0 *)v1->f0x60_64;
@@ -55,7 +55,7 @@ int32_t class_1465eeea0__vf4(uint64_t a1, struct s_141a2ed80_1 *a2)
                     }
                 }
                 v8 = (struct s_141a2ed80_34 *)sub_144e6ea00(a2, 0);
-                if (v8 == NULL) {
+                if (__builtin_expect(!!(v8 == NULL), 1)) {
                     v2 = 0;
                     goto L_b7;
                 }
@@ -91,7 +91,7 @@ int32_t class_1465eeea0__vf4(uint64_t a1, struct s_141a2ed80_1 *a2)
 int32_t sub_141a2eee0(uint8_t a1, float a2)
 {
     uint64_t v1, v5;
-    uint32_t v2, v3;
+    int32_t v2, v3;
     struct s_141a2eee0_32 *v4;
 
     if (*(uint32_u *)&g_14ab5684c == 0) {
@@ -134,7 +134,7 @@ int8_t sub_141a2ef40(struct s_141a2ef40_0 *a1, void *a2, void *a3, struct s_141a
 
     v1 = (struct s_141a2ef40_33 *)a5;
     v2 = (struct s_141a2ef40_32 *)a1->f0x68_64;
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 0)) {
         return v2 != NULL;
     }
     *(uint32_u *)a2 = v2->f0x0_32;
@@ -142,7 +142,7 @@ int8_t sub_141a2ef40(struct s_141a2ef40_0 *a1, void *a2, void *a3, struct s_141a
     if ((void *)&v2->f0x8_64 != a4) {
         v3 = a4->f0x8_16;
         v4 = v2->f0x10_16;
-        if (v3 == v4 || a4->f0xa_16 == 0) {
+        if (__builtin_expect(!!(v3 == v4 || a4->f0xa_16 == 0), 0)) {
             v5 = v3;
             v6 = v4;
         } else {
@@ -209,7 +209,7 @@ L_b17:
     }
     v29 = v1->f0x8_16;
     v30 = v28->f0x20_16;
-    if (v29 == v30 || v1->f0xa_16 == 0) {
+    if (__builtin_expect(!!(v29 == v30 || v1->f0xa_16 == 0), 0)) {
         v31 = v29;
         v32 = v30;
     } else {

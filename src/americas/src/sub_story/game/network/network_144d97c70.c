@@ -49,8 +49,8 @@ void sub_144d97c70(void *a1, uint32_t a2, uint32_t a3, int32_t a4, uint32_t a5, 
     v9 = v8 < 1;
     v10 = (v9 ? a2 : 0) + v8;
     v11 = v7 - (uint32_t)v9;
-    v12 = (v2 << 7) / a2;
     v13 = v10 - a2;
+    v12 = (v2 << 7) / a2;
     v14 = 0;
     do {
         v15 = v13 + v10;
@@ -75,8 +75,8 @@ void sub_144d97c70(void *a1, uint32_t a2, uint32_t a3, int32_t a4, uint32_t a5, 
     local_58 = v4;
     local_60 = (uint64_t)v5;
     local_90 = v17 - 1;
-    local_a0 = v3;
     local_50 = v23 * a10;
+    local_a0 = v3;
     local_78 = a4;
     v26 = v24 - v18;
     v27 = 0;
@@ -103,7 +103,7 @@ void sub_144d97c70(void *a1, uint32_t a2, uint32_t a3, int32_t a4, uint32_t a5, 
             v39 = *(uint32_u *)(v5 + (v38 << 2));
             if (v39 <= -1) goto continue_144d97e4b;
             local_b0 = v37;
-            if ((int32_t)v38 < (int32_t)local_bc) {
+            if (__builtin_expect(!!((int32_t)v38 < (int32_t)local_bc), 1)) {
                 v38 = (uint32_t)v38;
                 for (;;) {
                     v40 = *(uint32_u *)(v5 + (v38 << 2));

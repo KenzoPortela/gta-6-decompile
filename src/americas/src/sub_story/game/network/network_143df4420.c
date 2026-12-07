@@ -14,15 +14,15 @@ int32_t sub_143df4420(struct s_143df4420_0 *a1)
     uint16_t v5;
     void *v7, *v12;
     uint32_t v9, v14, v15, v16, v17;
-    int16_t v11;
-    int32_t v18;
+    uint16_t v11;
+    uint32_t v18;
     uint64_t local_10;
 
     local_10 = rax;
     v1 = *(uint64_u *)&g_14abce178;
     v2 = *(ptr_u *)a1->f0x0_64;
     local_10 = (uint64_t)v2;
-    if (((v1 + 0x1fffff >= (uint64_t)v2) & (v1 <= (uint64_t)v2)) == 1) {
+    if (__builtin_expect(!!(((v1 + 0x1fffff >= (uint64_t)v2) & (v1 <= (uint64_t)v2)) == 1), 0)) {
         v3 = *(uint64_u *)&g_14abce1e8;
         v4 = (uint64_t)&local_10 - v3;
         if (((v4 > 0xffffff) | ((uint64_t)&local_10 < v3)) == 0) {

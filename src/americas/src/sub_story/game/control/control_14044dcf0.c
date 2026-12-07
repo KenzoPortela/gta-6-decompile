@@ -24,7 +24,7 @@ void sub_14044dcf0(struct s_14044dcf0_0 *a1)
         v7 = a1->f0x38_64;
         v8 = (uint64_t)((uint32_t (*)(FD_ANYARGS))VCALL(v6, 4))(v6)   * 12;
         v9 = *(uint32_u *)(v7 == 0 ? v8 + (uint64_t)g_14ab76d40 : v8 + (uint64_t)&g_14ab76d44);
-        if (v9 - 1 <= 107) {
+        if (__builtin_expect(!!(v9 - 1 <= 107), 1)) {
             v10 = v1 + ((uint64_t)(v9 >> 5) << 2);
             *(uint32_u *)v10 = *(uint32_u *)v10 | ((uint32_t)1 << ((uint8_t)v9 & 0x1f));
         }

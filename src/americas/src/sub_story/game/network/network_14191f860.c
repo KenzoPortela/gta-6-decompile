@@ -8,7 +8,7 @@ float sub_14191f860(void *a1, int32_t a2)
     void *v2;
     float v3;
 
-    if (a2 > 3) {
+    if (__builtin_expect(!!(a2 > 3), 0)) {
         return 0.0f;
     }
     v1 = (uint32_t)a2;

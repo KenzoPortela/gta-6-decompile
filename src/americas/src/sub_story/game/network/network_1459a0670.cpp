@@ -30,7 +30,7 @@ void sub_1459a06c0(struct s_1459a06c0_0 *a1, uint32_t a2)
 
     a1->f0x18_32 = a2;
     if (a2 <= 6) {
-        if (((uint32_t)83 >> (a2 & 0x1f)) & 1) {
+        if (__builtin_expect(!!(((uint32_t)83 >> (a2 & 0x1f)) & 1), 1)) {
             v1 = a2;
             sub_14132ad80(((struct s_14132ad80_0 *)(g_147591548 + v1 * 24)), *(uint32_u *)(g_1461df8c0 + (v1 << 2))); return;
         }

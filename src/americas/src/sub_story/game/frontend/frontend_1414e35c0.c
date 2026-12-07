@@ -30,9 +30,9 @@ void sub_1414e35c0(struct s_1414e35c0_0 *a1, uint32_t a2, uint32_t a3, void *a4,
     v2 = a7;
     v3 = (struct s_1414e35c0_32 *)a1->f0x90_64;
     v4 = (struct s_1414e35c0_33 *)sub_144ed5af0(v3, a2);
-    if (v4 != NULL) {
+    if (__builtin_expect(!!(v4 != NULL), 0)) {
         v5 = (struct s_1414e35c0_34 *)sub_1414e3690(v4->f0x3c_32, v4->f0x40_64);
-        if (v5 != NULL) {
+        if (__builtin_expect(!!(v5 != NULL), 1)) {
             v6 = (struct s_1414e35c0_35 *)sub_144eb3780(v3->f0x9c_32);
             v7 = v6->f0x8_64;
             v8 = sub_14411b180(v7, v6->f0xf40_32, v5->f0x10_64);
@@ -46,7 +46,7 @@ void sub_1414e35c0(struct s_1414e35c0_0 *a1, uint32_t a2, uint32_t a3, void *a4,
 
 void *sub_1414e3690(int32_t a1, void *a2)
 {
-    if (a1 > 0) {
+    if (__builtin_expect(!!(a1 > 0), 0)) {
         return *(ptr_u *)a2;
     }
     return NULL;
@@ -105,11 +105,11 @@ void sub_1414e36a0(struct s_1414e36a0_0 *a1, struct s_1414e36a0_1 *a2)
     v15 = v4 + 264;
     *(uint128_u *)v15 = 0;
     v16 = a2->f0x10c_32;
-    if (v16 == 0) {
+    if (__builtin_expect(!!(v16 == 0), 1)) {
         return;
     }
-    v17 = (uint64_t)v16 * 112;
     v18 = (void *)a2->f0x110_64;
+    v17 = (uint64_t)v16 * 112;
     v19 = (void *)sub_144d9c140(16, v17);
     *(ptr_u *)(v4 + 272) = v19;
     if (v19 == NULL) {
@@ -156,7 +156,7 @@ void sub_1414e38c0(struct s_1414e38c0_0 *a1, uint32_t a2, uint32_t a3, void *a4,
     v1 = (struct s_14096d100_0 *)a1->f0x90_64;
     v2 = (struct s_1414e38c0_32 *)a5;
     v3 = (struct s_1414e38c0_33 *)sub_144ed5ad0(v1, a2);
-    if (v3 == NULL) {
+    if (__builtin_expect(!!(v3 == NULL), 0)) {
         v4 = 0;
     } else {
         v4 = v3->f0x34_32 == 8;
@@ -167,7 +167,7 @@ void sub_1414e38c0(struct s_1414e38c0_0 *a1, uint32_t a2, uint32_t a3, void *a4,
     }
     local_e8 = 0;
     local_d8 = 0;
-    if (v4 != 0) {
+    if (__builtin_expect(!!(v4 != 0), 0)) {
         if ((uint8_t)sub_1409714f0(v1, &local_e8, &local_d8, a2, 3, 0) != 0) {
             *(uint128_t *)a4 = local_e8;
         }

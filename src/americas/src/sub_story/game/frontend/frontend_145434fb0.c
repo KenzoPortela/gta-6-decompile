@@ -11,7 +11,7 @@ void *sub_145434fb0(uint32_t a1)
     uint8_t v10, v13;
 
     v1 = *(uint32_u *)&g_14999e788;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return NULL;
     }
     if (a1 == 0) {
@@ -26,7 +26,7 @@ void *sub_145434fb0(uint32_t a1)
     v8 = (void *)(v5 + v7);
     v9 = *(uint32_u *)v8;
     v10 = v9 != 0;
-    if (v9 != 0 && v9 != a1) {
+    if (__builtin_expect(!!(v9 != 0 && v9 != a1), 1)) {
         v11 = (void *)(v5 + 48);
         do {
             v6 = ((uint32_t)((v6 * 48 + (uint64_t)v11 - v5) >> 4) * 0xaaaaaaab) & v2;

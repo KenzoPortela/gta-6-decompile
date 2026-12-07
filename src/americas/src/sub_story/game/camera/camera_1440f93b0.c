@@ -23,7 +23,7 @@ int8_t sub_1440f93b0(void *a1)
         if (!(*(float_u *)(v5 + 16) > 0.0f)) goto continue_1440f945c;
         v6 = *(uint32_u *)(v5 + 12);
         v7 = (uint64_t)v6 & 0x1ffff;
-        if (v7 == 0x1ffff) {
+        if (__builtin_expect(!!(v7 == 0x1ffff), 0)) {
             v8 = 0;
         } else {
             v9 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v6 >> 17) & 0x1f) << 3));

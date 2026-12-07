@@ -21,7 +21,7 @@ int32_t class_146615dd0::vf11(struct s_1400b2bd0_32 *a2, uint32_t a3)
 
     v1 = sub_140668f90(a2);
     if (a2 != NULL && a3 == 0 && (uint32_t)v1 == 1) {
-        if (this->f0x28_8 != 0) {
+        if (__builtin_expect(!!(this->f0x28_8 != 0), 0)) {
             if ((*(uint8_t *)(a2->f0x10_64 + 867) & 0x10) != 0) {
                 return 3;
             }

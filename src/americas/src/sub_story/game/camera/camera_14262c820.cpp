@@ -15,7 +15,7 @@ uint64_t class_146204560__vf3(void)
 {
     uint64_t v1;
 
-    if (*(int32_u *)&g_1476d1ad4 > *(int32_u *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 4)) {
+    if (__builtin_expect(!!(*(int32_u *)&g_1476d1ad4 > *(int32_u *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 4)), 0)) {
         sub_1455db8cc(&g_1476d1ad4);
         if (*(uint32_u *)&g_1476d1ad4 == -1) {
             *(uint64_u *)&g_1476d1abd = 0x78323a3c20203d39;

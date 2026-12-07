@@ -5,12 +5,12 @@
 
 int32_t sub_1416e99c0(struct class_1463fa7c0 *a1)
 {
-    int32_t v1;
+    uint32_t v1;
     uint64_t v2, v3;
     void *v4;
 
     v1 = a1->f0x68_32;
-    if (v1 >= 1) {
+    if (__builtin_expect(!!(v1 >= 1), 1)) {
         v2 = 0;
         v3 = 0;
         for (;;) {

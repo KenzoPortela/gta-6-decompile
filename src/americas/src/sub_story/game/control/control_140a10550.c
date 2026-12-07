@@ -21,7 +21,7 @@ void sub_140a10550(struct s_140a105e0_0 *a1, void *a2, void *a3, uint32_t a4, ui
     v2 = (void *)a5;
     *(uint32_u *)v1 = 0;
     *(uint32_u *)v2 = 0;
-    if ((uint8_t)sub_144ec8200(a1) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_144ec8200(a1) != 0), 0)) {
         if ((uint8_t)sub_140a105e0(a1) != 0) {
             *(v256_u *)local_58 = *(v256_u *)a3;
             sub_140a10650(local_60, a2, local_58, a4);
@@ -70,7 +70,7 @@ void sub_140a10650(void *a1, uint64_t a2, void *a3, uint64_t a4)
     bool v12, v25, v39, v44, v48, v51, v56, v60;
     uint16_t v15, v29;
     struct s_140a10650_33 *v17;
-    int64_t v41, v43, v45, v46, v47, v53, v55, v57, v58, v59;
+    uint64_t v41, v43, v45, v46, v47, v53, v55, v57, v58, v59;
     uint8_t local_68[40];
 
     v1 = a3 + 16;
@@ -104,7 +104,7 @@ L_b7:
     *(uint64_u *)a1 = 0xffffffff;
     v10 = *(uint32_u *)&g_1476b26d8;
     for (;;) {
-        if ((v10 & 0x1ff0000) == 0) {
+        if (__builtin_expect(!!((v10 & 0x1ff0000) == 0), 1)) {
             v11 = atomic_cas32((uint64_t)&g_1476b26d8, v10, v10 + 1);
             v12 = v10 == v11;
             if (v10 != v11) {
@@ -136,7 +136,7 @@ L_b7:
             v17->f0x0_32 = v16;
             v17->f0x4_32 = (uint32_t)((*(uint64_u *)(*(uint64_u *)(*(uint64_u *)(*(uint64_u *)(v14 + 80) + 8) + 40) + 24) - *(uint64_u *)&g_14a943aa8) >> 5);
             sub_140323580(&g_1476b26d8);
-            if (v16 != -1) {
+            if (__builtin_expect(!!(v16 != -1), 1)) {
                 v21 = *(ptr_u *)&g_1476b23b8;
                 v22 = (uint64_t)v16 << 2;
                 if (*(uint32_u *)(*(uint64_u *)(v21 + v13 + 64) + v22) != 1) {
@@ -148,7 +148,7 @@ L_b7:
             }
             v23 = *(uint32_u *)&g_1476b26d8;
             for (;;) {
-                if ((v23 & 0x10000ff) == 0) {
+                if (__builtin_expect(!!((v23 & 0x10000ff) == 0), 1)) {
                     v24 = atomic_cas32((uint64_t)&g_1476b26d8, v23, v23 | 0x1000000);
                     v25 = v23 == v24;
                     if (v23 != v24) {
@@ -199,7 +199,7 @@ L_b7:
                     v41 = *(uint64_u *)&g_1476b26e8;
                     v42 = v40;
                     for (;;) {
-                        if (v41 < 4294967296) {
+                        if (__builtin_expect(!!(v41 < 4294967296), 0)) {
                             pause();
                             v41 = *(uint64_u *)&g_1476b26e8;
                         } else {
@@ -239,7 +239,7 @@ L_b7:
                 v53 = *(uint64_u *)&g_1476b26e0;
                 v54 = v52;
                 for (;;) {
-                    if (v53 < 4294967296) {
+                    if (__builtin_expect(!!(v53 < 4294967296), 0)) {
                         pause();
                         v53 = *(uint64_u *)&g_1476b26e0;
                     } else {

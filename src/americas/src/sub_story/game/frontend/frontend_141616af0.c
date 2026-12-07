@@ -12,7 +12,7 @@ uint64_t sub_141616af0(uint32_t a1, uint32_t a2)
 
     v1 = a1;
     v2 = v1 * 24 + *(uint64_u *)&g_1475289b0;
-    if (a2 != -1) {
+    if (__builtin_expect(!!(a2 != -1), 0)) {
         *(uint32_u *)(v2 + 12) = a2;
         v3 = (void *)(v2 + 20);
         v4 = (*(uint8_t *)v3 & 0xf9) | 2;

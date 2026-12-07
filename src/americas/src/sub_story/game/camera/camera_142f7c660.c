@@ -32,8 +32,8 @@ void sub_142f7c660(void)
         }
         if (v3 != v4) {
             *(uint32_u *)v5 = *(uint32_u *)(v2 + ((uint64_t)(v4 - 1) << 2));
-            v4 = *(uint32_u *)&g_147f00c4c;
             v2 = *(ptr_u *)&g_147f00c50;
+            v4 = *(uint32_u *)&g_147f00c4c;
         }
         v11 = v4 - 1;
         *(uint32_u *)&g_147f00c4c = v11;

@@ -11,7 +11,7 @@ void sub_1455ea098(void *a1, void *a2)
     uint32_t v11;
 
     v1 = (uint64_t)a2 - (uint64_t)a1;
-    if (v1 >= 64 && (*(uint32_u *)&g_1467e2014 >> 5) & 1) {
+    if (__builtin_expect(!!(v1 >= 64 && (*(uint32_u *)&g_1467e2014 >> 5) & 1), 0)) {
         v2 = ((v1 >> 1) & 0x7fffffffffffffe0) + (uint64_t)a1;
         do {
             v3 = *(v256_u *)a1;
@@ -39,10 +39,10 @@ void sub_1455ea098(void *a1, void *a2)
     while (a1 != a2) {
         a2 = a2 - 4;
         if (a1 == a2) break;
-        v11 = *(uint32_u *)a1;
         *(uint32_u *)a1 = *(uint32_u *)a2;
-        *(uint32_u *)a2 = v11;
+        v11 = *(uint32_u *)a1;
         a1 = a1 + 4;
+        *(uint32_u *)a2 = v11;
     }
     return;
 }

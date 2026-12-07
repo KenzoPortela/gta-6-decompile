@@ -7,14 +7,14 @@ int8_t sub_141bfcbb0(int32_t a1)
     uint8_t v1;
 
     v1 = 1;
-    if (a1 < 890209905) {
+    if (__builtin_expect(!!(a1 < 890209905), 0)) {
         if (a1 > -312045596) {
             if (a1 > 195939427) {
                 if (a1 > 552856538) {
                     if (a1 == 552856539 || a1 == 579589410) {
                         return v1;
                     }
-                    if (a1 == 777286891) {
+                    if (__builtin_expect(!!(a1 == 777286891), 1)) {
                         return v1;
                     }
                 } else {
@@ -29,7 +29,7 @@ int8_t sub_141bfcbb0(int32_t a1)
                 if (a1 == -15778723 || a1 == 150595013) {
                     return v1;
                 }
-                if (a1 == 158507969) {
+                if (__builtin_expect(!!(a1 == 158507969), 1)) {
                     return v1;
                 }
             } else {
@@ -73,7 +73,7 @@ int8_t sub_141bfcbb0(int32_t a1)
         }
     } else if (a1 > 911357023) {
         if (a1 > 1391801541) {
-            if (a1 > 1976292962) {
+            if (__builtin_expect(!!(a1 > 1976292962), 0)) {
                 if (a1 == 1976292963 || a1 == 2013569583) {
                     return v1;
                 }
@@ -92,7 +92,7 @@ int8_t sub_141bfcbb0(int32_t a1)
             if (a1 == 1152175614 || a1 == 1204773888) {
                 return v1;
             }
-            if (a1 == 1259919053) {
+            if (__builtin_expect(!!(a1 == 1259919053), 1)) {
                 return v1;
             }
         } else {

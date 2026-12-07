@@ -9,7 +9,7 @@ int8_t class_146533900__vf4(uint64_t a1, struct s_143b9e690_1 *a2)
 
     v1 = (struct s_143b9e690_32 *)a2->f0x20_64;
     if (v1 != NULL) {
-        if (v1->f0x30_8 == 3) {
+        if (__builtin_expect(!!(v1->f0x30_8 == 3), 1)) {
             return 1;
         }
     }

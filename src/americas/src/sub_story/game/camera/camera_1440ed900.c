@@ -7,7 +7,7 @@ int32_t class_1465a7060__vf5(uint64_t a1, uint64_t a2)
 {
     uint64_t v1, v2, v6, v7, v11;
     uint32_t v3, v4, v5;
-    uint16_t v8;
+    int16_t v8;
     void *v9, *v10, *v12;
 
     v1 = (uint64_t)(((uint32_t)a2 >> 17) & 0x1f) * 568;

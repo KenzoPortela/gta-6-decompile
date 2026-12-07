@@ -37,7 +37,7 @@ int32_t sub_14594b040(struct s_141c729d0_1 *a1, uint64_t a2)
     v1->f0x10_32 = v4;
     sub_141c729d0(v1, a1, a2);
     v5 = *(uint32_u *)&g_14a4b9c2c;
-    if (v5 == *(uint32_u *)&g_14a4b9c28) {
+    if (__builtin_expect(!!(v5 == *(uint32_u *)&g_14a4b9c28), 0)) {
         v6 = v5 >> 1;
         ((void (*)(FD_ANYARGS))sub_14594b170)((v5 > 1 ? v6 : 1) + v5, (uint8_t)v6);
         v7 = *(uint32_u *)&g_14a4b9c2c;
@@ -61,8 +61,8 @@ int8_t sub_14594b130(uint32_t a1)
 
     v1 = *(uint32_u *)&g_14a4b9c2c;
     if (v1 != 0) {
-        v2 = *(ptr_u *)&g_14a4b9c30;
         v3 = ((uint64_t)v1 << 3) - 8;
+        v2 = *(ptr_u *)&g_14a4b9c30;
         v4 = 0;
         for (;;) {
             v5 = *(ptr_u *)(v2 + v4);

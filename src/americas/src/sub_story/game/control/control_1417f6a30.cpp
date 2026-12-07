@@ -66,12 +66,12 @@ void *sub_1417f6ba0(uint32_t a1, uint32_t a2)
 
     v1 = *(ptr_u *)&g_1475df010;
     v2 = a2;
-    if (((int32_t (*)(FD_ANYARGS))VCALL(v1, 9))(v1, a1, &g_1461e0658, &local_50)   < 0) {
+    if (__builtin_expect(!!(((int32_t (*)(FD_ANYARGS))VCALL(v1, 9))(v1, a1, &g_1461e0658, &local_50)   < 0), 0)) {
         return NULL;
     }
     v3 = v2 << 4;
     v4 = sub_144f97130(v3 + 8);
-    if (v4 == 0) {
+    if (__builtin_expect(!!(v4 == 0), 0)) {
         v5 = NULL;
     } else {
         *(uint64_u *)v4 = v2;
@@ -84,13 +84,13 @@ void *sub_1417f6ba0(uint32_t a1, uint32_t a2)
             v7 = v7 - 16;
         } while (v7 != 0);
         v3 = v3 + (uint64_t)v5;
-        if (v4 != -8) {
+        if (__builtin_expect(!!(v4 != -8), 1)) {
             v8 = v5;
             for (;;) {
                 if ((int32_t)sub_1417f6cf0(v1, a1, local_50, &local_48) < 0) break;
                 *(uint64_u *)v8 = local_48;
                 v8 = ((char *)(v8)) + 16;
-                if ((uint64_t)v8 >= v3) {
+                if (__builtin_expect(!!((uint64_t)v8 >= v3), 1)) {
                     v9 = (void *)local_50;
                     VCALL(v9, 2)(v9);
                     return v5;

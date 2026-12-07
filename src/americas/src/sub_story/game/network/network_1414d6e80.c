@@ -42,7 +42,7 @@ void sub_1414d6e80(struct s_1414d6e80_0 *a1, struct s_1414d6e80_1 *a2, void *a3)
     *(uint128_t *)v26 = v_select32x4(v_shuffle32x4(v25, v25, 0, 0, 0, 0), v_fmul32x4(v_shuffle32x4(v15, v15, 3, 3, 7, 7), v_shuffle32x4(v14, v8, 0, 1, 2, 7)), v_select32x4(v_fcmp_olt32x4(v24, v17) & v_fcmp_olt32x4(v22, v17), v_fmul32x4(v_shuffle32x4(v15, v15, 2, 2, 6, 6), v_shuffle32x4(v_shuffle32x4(v13, v14, 1, 0, 6, 6), v8, 0, 1, 6, 3)), v_select32x4(v_fcmp_olt32x4(v22, v24), v_fmul32x4(v_shuffle32x4(v_shuffle64x2(v19, v19, 1, 2), v8, 0, 5, 2, 3), v_shuffle32x4(v15, v15, 1, 1, 5, 5)), v_fmul32x4(v_shuffle32x4(v20, v20, 0, 0, 0, 0), v_shuffle32x4(v_shuffle32x4(v18, v18, 0, 2, 5, 4), v8, 4, 1, 2, 3)))));
     *(uint128_t *)((void *)a1 + 528) = v4;
     v27 = a1->f0x454_f32;
-    if (v27 != -1.0f) {
+    if (__builtin_expect(!!(v27 != -1.0f), 0)) {
         if (1.0f > v27) {
             v28 = *(float_u *)&g_14abbef4c;
             if (v28 > 0.25f) {

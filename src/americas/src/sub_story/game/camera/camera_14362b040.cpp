@@ -52,7 +52,7 @@ uint128_t class_14647b1c8::vf1(uint128_t a2, uint128_t a3, float a4)
     uint128_t v3, v5;
 
     v1 = this->f0xc_f32;
-    if (0.0f > v1) {
+    if (__builtin_expect(!!(0.0f > v1), 1)) {
         return a3;
     }
     if (!(as_f32((uint32_t)a3) > as_f32((uint32_t)a2))) {

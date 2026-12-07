@@ -78,7 +78,7 @@ uint64_t sub_1419102e0(uint64_t a1, uint64_t a2, uint8_t a3)
         v20 = v18 & v16;
         v21 = (void *)(v19 + (v20 << 4));
         v22 = *(uint64_u *)v21;
-        if (v22 != a1) {
+        if (__builtin_expect(!!(v22 != a1), 0)) {
             while (v22 != 0) {
                 v20 = (uint32_t)(((uint64_t)v21 - v19 + 16) >> 4) & v18;
                 v21 = (void *)(v19 + (v20 << 4));
@@ -91,7 +91,7 @@ uint64_t sub_1419102e0(uint64_t a1, uint64_t a2, uint8_t a3)
             v23 = *(uint64_u *)&g_14ab54e88;
             v24 = (uint32_t)(((uint64_t)v21 - v23) >> 4);
             v25 = *(uint32_u *)&g_14ab54e80;
-            if (v25 == v24) {
+            if (__builtin_expect(!!(v25 == v24), 0)) {
                 v26 = v24;
                 *(ptr_u *)(v23 + ((uint64_t)v26 << 4) + 8) = v13;
                 sub_140522430(&g_14ab54e58);

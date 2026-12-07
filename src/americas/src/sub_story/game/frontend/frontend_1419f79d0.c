@@ -32,14 +32,14 @@ void *sub_1419f79d0(void *a1, uint64_t a2, uint32_t a3, uint32_t a4)
     } else if ((uint8_t)sub_14128b960() == 0) {
         v1 = 0;
     } else {
-        if ((uint32_t)strncmp(a1, "memory:", 7) == 0) {
+        if (__builtin_expect(!!((uint32_t)strncmp(a1, "memory:", 7) == 0), 0)) {
             v2 = (void *)strchr(a1 + 7, 58);
             a1 = (void *)(v2 != NULL ? (uint64_t)v2 + 1 : (uint64_t)a1);
             local_340 = (uint64_t)a1;
         }
         sub_144dac8f0(local_338, &local_340, 256);
         sub_140643cd0();
-        if ((uint8_t)sub_140643c90(local_338) == 0) {
+        if (__builtin_expect(!!((uint8_t)sub_140643c90(local_338) == 0), 0)) {
             v3 = (struct s_14128ba10_0 *)sub_140643cd0();
             sub_14128ba10(v3, local_338, 256, a1, &g_14678d1bb, 0);
         }
@@ -76,7 +76,7 @@ void *sub_1419f7bd0(void)
     int32_t v1;
 
     v1 = *(uint32_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 4160);
-    if (v1 > 0) {
+    if (__builtin_expect(!!(v1 > 0), 0)) {
         return *(ptr_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + ((uint64_t)(uint32_t)(v1 - 1) << 3) + 4096);
     }
     return NULL;

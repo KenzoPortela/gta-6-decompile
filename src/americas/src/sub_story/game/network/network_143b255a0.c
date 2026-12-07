@@ -5,7 +5,7 @@
 
 void sub_143b255a0(uint32_t a1)
 {
-    uint32_t v1, v4, v9;
+    int32_t v1, v4, v9;
     uint64_t v2, v3, v5, v6, v8, v11;
     bool v7, v13;
     uint16_t v10, v12;

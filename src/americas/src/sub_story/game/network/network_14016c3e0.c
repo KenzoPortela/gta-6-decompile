@@ -12,7 +12,7 @@ int8_t sub_14016c3e0(uint16_t a1, struct s_14016c3e0_1 *a2)
     *(ptr_u *)local_20 = &local_21;
     local_21 = 0;
     *(uint32_u *)&local_20[8] = 0x1000b;
-    if (((a2 == NULL) | !((a1 >> 11) & 1)) == 0) {
+    if (__builtin_expect(!!(((a2 == NULL) | !((a1 >> 11) & 1)) == 0), 0)) {
         do {
             v1 = (struct s_14016c3e0_1 *)a2->f0x10_64;
             VCALL(a2, 2)(a2, local_20);

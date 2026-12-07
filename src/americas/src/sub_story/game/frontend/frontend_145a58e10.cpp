@@ -63,7 +63,7 @@ void sub_145a58ea0(struct class_1462041e0 *a1, uint32_t a2)
     void *v1;
 
     if (a2 != 32) {
-        if (a2 == 2) {
+        if (__builtin_expect(!!(a2 == 2), 1)) {
             sub_141cd8b20();
             *(ptr_u *)&g_1498c0e90 = (void *)sub_145eb7c30;
             sub_145a58f90(((struct s_143dd7460_0 *)(((char *)((void *)a1)) + 256)));
@@ -81,7 +81,7 @@ void sub_145a58ea0(struct class_1462041e0 *a1, uint32_t a2)
 
 void sub_145a58f20(struct s_141cf4430_0 *a1, uint32_t a2)
 {
-    if (a2 == 32) {
+    if (__builtin_expect(!!(a2 == 32), 1)) {
         sub_141cf4430(a1); return;
     }
     if (a2 == 2) {
@@ -98,7 +98,7 @@ void sub_145a58f40(void)
 
 void sub_145a58f50(uint32_t a1)
 {
-    if (a1 == 32) {
+    if (__builtin_expect(!!(a1 == 32), 1)) {
         sub_145a58fb0(); return;
     }
     if (a1 != 2) {
@@ -186,7 +186,7 @@ void sub_145a590c0(void)
         sub_144d9dab0(((struct s_140004b40_0 *)(&g_1476d0398))); return;
     }
     v2 = ((struct s_1400065c0_32 *)(*(ptr_u *)&g_149e24ba8));
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 0)) {
         v2->f0x10_64 = (uint64_t)&g_1476d0358;
         *(ptr_u *)&g_149e24ba8 = (void *)&g_1476d0358;
         *(ptr_u *)&g_1476d0370 = v2;
@@ -240,7 +240,7 @@ void sub_145a59240(struct s_145a59240_0 *a1, uint8_t a2)
     struct s_145a59240_32 *v8;
 
     sub_140004b40(((struct s_140004b40_0 *)(&g_149891c00)));
-    if (a2 != 1) {
+    if (__builtin_expect(!!(a2 != 1), 0)) {
         if (a1 == NULL) {
             sub_144d9dab0(((struct s_140004b40_0 *)(&g_149891c00))); return;
         }
@@ -277,7 +277,7 @@ void sub_145a59240(struct s_145a59240_0 *a1, uint8_t a2)
             sub_144d9dab0(((struct s_140004b40_0 *)(&g_149891c00))); return;
         }
         v8 = ((struct s_145a59240_32 *)(*(ptr_u *)&g_149891c58));
-        if (v8 != NULL) {
+        if (__builtin_expect(!!(v8 != NULL), 0)) {
             v8->f0x10_64 = (uint64_t)a1;
             a1->f0x18_64 = *(uint64_u *)&g_149891c58;
             *(ptr_u *)&g_149891c58 = a1;

@@ -12,7 +12,7 @@ void sub_1417f6920(uint64_t a1)
 
     v1 = *(ptr_u *)&g_14a9b3e18;
     v2 = a1 & 0xfffffffffffffff0;
-    if ((uint8_t)sub_1417f6970(v1->f0xe94_32, v1->f0xe98_64, 0xec1b14cf, v2) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_1417f6970(v1->f0xe94_32, v1->f0xe98_64, 0xec1b14cf, v2) != 0), 0)) {
         sub_142568100(v2); return;
     }
     return;
@@ -35,7 +35,7 @@ int8_t sub_1417f6970(uint32_t a1, void *a2, uint32_t a3, uint64_t a4)
         if (v3 == NULL || v3->f0x24_32 != a3) goto continue_1417f6a0b;
         v4 = v3->f0x58_32;
         v5 = (uint64_t)v4 & 0x1ffff;
-        if (v5 == 0x1ffff) {
+        if (__builtin_expect(!!(v5 == 0x1ffff), 0)) {
             v6 = 0;
         } else {
             v7 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v4 >> 17) & 0x1f) << 3));

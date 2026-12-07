@@ -7,7 +7,7 @@ int32_t sub_145eef310(struct s_145eef310_0 *a1, uint32_t a2)
 {
     uint32_t v1;
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 1)) {
         v1 = 0xffffffff;
     } else if (a2 > 30 || a1->f0x8_16 <= a2) {
         v1 = 0xffffffff;

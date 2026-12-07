@@ -56,12 +56,12 @@ uint64_t sub_141a22220(struct s_141a22220_0 *a1, struct s_141a22220_1 *a2, void 
         v9 = (void *)sub_140300cf0(((void *)(a1->f0x20_64)), a1->f0x28_16, v6);
         v10 = *(ptr_u *)v9;
         v11 = VTCALL(v10, 12)(v9, v10, v6);
-        if ((uint8_t)v8 != 0) {
+        if (__builtin_expect(!!((uint8_t)v8 != 0), 1)) {
             if ((uint8_t)sub_141a224b0(v4, v2, v6) != 0) goto continue_b11;
             if (((uint8_t)v11 | ((uint8_t)sub_141a22470(v4, v2, v6) ^ 1)) != 1) goto continue_b11;
             v12 = ((uint64_t)(sub_140300cf0(((void *)(a1->f0x20_64)), a1->f0x28_16, v6)));
             v13 = local_6c;
-            if ((uint32_t)v7 == v13) {
+            if (__builtin_expect(!!((uint32_t)v7 == v13), 0)) {
                 local_6c = v13;
                 v14 = (v13 > 1 ? v13 >> 1 : 1) + v13;
                 v15 = sub_144d9c140(8, (uint64_t)v14 << 3);
@@ -92,7 +92,7 @@ uint64_t sub_141a22220(struct s_141a22220_0 *a1, struct s_141a22220_1 *a2, void 
         v2 = v2;
         v6 = v20;
     } while (v3 != v6);
-    if ((uint32_t)v7 == 0) {
+    if (__builtin_expect(!!((uint32_t)v7 == 0), 0)) {
         v21 = *(ptr_u *)&local_58[8];
     } else {
         v22 = (void *)local_68;
@@ -138,7 +138,7 @@ int8_t sub_141a22470(void *a1, uint32_t a2, uint32_t a3)
 
 int8_t sub_141a22490(void *a1, uint32_t a2)
 {
-    if (a2 > 41) {
+    if (__builtin_expect(!!(a2 > 41), 0)) {
         return 0;
     }
     return (*(uint32_u *)(((char *)(a1)) + ((uint64_t)(a2 >> 5) << 2) + 16) >> (a2 & 0x1f)) & 1;
@@ -151,7 +151,7 @@ int8_t sub_141a224b0(void *a1, uint32_t a2, uint32_t a3)
 
 int8_t sub_141a224d0(void *a1, uint32_t a2)
 {
-    if (a2 > 41) {
+    if (__builtin_expect(!!(a2 > 41), 0)) {
         return 0;
     }
     return (*(uint32_u *)(((char *)(a1)) + ((uint64_t)(a2 >> 5) << 2) + 24) >> (a2 & 0x1f)) & 1;
@@ -210,7 +210,7 @@ int8_t sub_141a224f0(void *a1, struct s_141a224f0_1 *a2, struct s_141a224f0_2 *a
 
 uint64_t sub_141a22620(struct s_141a22620_0 *a1)
 {
-    uint32_t v1;
+    int32_t v1;
     uint64_t v2, v3, v4, v5, v8, v9, v10, v11;
     void *v6, *v7;
 

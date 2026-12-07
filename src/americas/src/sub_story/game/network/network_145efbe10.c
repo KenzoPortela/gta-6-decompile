@@ -14,7 +14,7 @@ void sub_145efbe10(struct s_145efbe10_0 *a1, struct s_145efbe10_1 *a2)
     v2 = a1->f0x0_32;
     v3 = (struct s_145efbe10_1 *)(v1 + (uint64_t)((v2 - 1) & ((uint32_t)(((uint64_t)a2 - v1 + 40) >> 3) * 0xcccccccd)) * 40);
     v4 = v3->f0x0_32;
-    if (v4 != 0) {
+    if (__builtin_expect(!!(v4 != 0), 0)) {
         v5 = v4;
         v6 = v2;
         for (;;) {
@@ -28,7 +28,7 @@ void sub_145efbe10(struct s_145efbe10_0 *a1, struct s_145efbe10_1 *a2)
             } else {
                 v12 = 0;
             }
-            if ((uint64_t)v3 >= v11) {
+            if (__builtin_expect(!!((uint64_t)v3 >= v11), 0)) {
                 v7 = 0;
             }
             if ((uint32_t)(((uint64_t)a2 + v12 * 40 - v11) >> 3) * 0xcccccccd >= (uint32_t)(((uint64_t)v3 + v7 * 40 - v11) >> 3) * 0xcccccccd) {
@@ -38,8 +38,8 @@ void sub_145efbe10(struct s_145efbe10_0 *a1, struct s_145efbe10_1 *a2)
                 a2->f0x10_64 = v3->f0x10_64;
                 a2->f0x20_16 = v3->f0x20_16;
                 a2->f0x18_64 = v3->f0x18_64;
-                v14 = a1->f0x0_32;
                 v1 = a1->f0x8_64;
+                v14 = a1->f0x0_32;
                 v13 = v14 - 1;
                 v6 = v14;
                 a2 = v3;

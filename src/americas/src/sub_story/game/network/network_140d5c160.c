@@ -10,7 +10,7 @@ void *sub_140d5c160(struct s_140d5c160_0 *a1, uint32_t a2)
     void *v3, *v5;
 
     v1 = a1->f0x84_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return NULL;
     }
     v2 = (uint64_t)v1 * 304;

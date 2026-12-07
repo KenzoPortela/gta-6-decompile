@@ -9,7 +9,7 @@ void sub_1417f6e80(uint32_t a1, void *a2, uint32_t a3)
     struct s_1417f6e80_32 *v3;
     uint32_t v4;
 
-    if (a1 == 0) {
+    if (__builtin_expect(!!(a1 == 0), 0)) {
         v1 = 0;
     } else {
         v2 = a2;
@@ -22,7 +22,7 @@ void sub_1417f6e80(uint32_t a1, void *a2, uint32_t a3)
             v2 = v2 + 16;
         }
     }
-    if ((uint32_t)v1 == a1) {
+    if (__builtin_expect(!!((uint32_t)v1 == a1), 0)) {
         return;
     }
     for (;;) {

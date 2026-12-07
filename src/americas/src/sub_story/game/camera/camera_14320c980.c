@@ -11,7 +11,7 @@ int8_t sub_14320c980(struct s_14320c980_0 *a1)
     v1 = 1;
     if (a1 != NULL) {
         v2 = (struct s_14320c980_32 *)a1->f0x48_64;
-        if (((v2 == NULL) | ((a1->f0x154_8 & 1) == 0)) == 0) {
+        if (__builtin_expect(!!(((v2 == NULL) | ((a1->f0x154_8 & 1) == 0)) == 0), 1)) {
             v1 = v2->f0x30_8 != 3;
         }
     }

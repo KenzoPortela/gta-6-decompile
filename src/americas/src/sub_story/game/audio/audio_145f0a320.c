@@ -9,11 +9,11 @@ int8_t class_1465ea210__vf15(struct class_1465ea210 *self, uint32_t a2, uint32_t
     uint8_t v1;
     uint64_t v2, v3;
 
-    if (self->f0x28_32 != a2) {
+    if (__builtin_expect(!!(self->f0x28_32 != a2), 0)) {
         v1 = 0;
     } else {
         v2 = (uint64_t)self->vt->vf12;
-        if (v2 != (uint64_t)class_1465ea210__vf12) {
+        if (__builtin_expect(!!(v2 != (uint64_t)class_1465ea210__vf12), 0)) {
             v3 = ((fn_t)v2)(self, class_1465ea210__vf12);
         } else {
             v3 = ((int32_t (*)(FD_ANYARGS))class_1465ea210__vf12)(self, 144);

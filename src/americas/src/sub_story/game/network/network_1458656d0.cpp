@@ -18,8 +18,8 @@ struct class_1465121a0 *class_1465121a0::ctor()
     *(uint64_u *)(((char *)((void *)this)) + 36) = 0x3ecccccd3f4ccccd;
     *(uint64_u *)(((char *)((void *)this)) + 44) = 0xfa3ecccccd;
     *(uint64_u *)(((char *)((void *)this)) + 52) = 0x7d0000001f4;
-    this->f0x3c_64 = 0x3f59999a3e99999a;
     this->f0x44_64 = 0x1f4000001f4;
+    this->f0x3c_64 = 0x3f59999a3e99999a;
     this->f0x4c_8 = 0;
     this->f0x50_64 = (uint64_t)&g_14671a010;
     this->f0x58_64 = 0;

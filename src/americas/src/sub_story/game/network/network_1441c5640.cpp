@@ -27,7 +27,7 @@ struct class_1465b47c0 *class_1465b47c0::ctor(struct class_1465b4f90 *a2, struct
     void *v2, *v6, *v8, *v15;
     uint32_t v3, v4, v5, v7;
     v256_t v9, v10, v14, v18, v19, v20, v21, v22, v24;
-    uint64_t v11, v12, v13, v16, v17;
+    int64_t v11, v12, v13, v16, v17;
     uint128_t v23;
 
     v1 = a5;
@@ -38,8 +38,8 @@ struct class_1465b47c0 *class_1465b47c0::ctor(struct class_1465b4f90 *a2, struct
     self->f0x1a_8 = v1;
     self->f0x1b_8 = 0;
     self->f0x1c_64 = 8;
-    self->f0x30_64 = (uint64_t)&self->f0x38_64;
     self->f0x28_64 = 0x100000001;
+    self->f0x30_64 = (uint64_t)&self->f0x38_64;
     self->f0x38_64 = 0xf000ff;
     self->f0x40_16 = 256;
     self->vt = ((struct class_1465b47c0_vtbl *)((void *)&g_1465b47c0));
@@ -48,7 +48,7 @@ struct class_1465b47c0 *class_1465b47c0::ctor(struct class_1465b4f90 *a2, struct
     v3 = a3->f0x4_32;
     ((struct class_1465b4cb0 *)(self))->sub_141405720(v3);
     v4 = self->f0x4c_32;
-    if (v4 < v3) {
+    if (__builtin_expect(!!(v4 < v3), 0)) {
         if (self->f0x48_32 >= v3) {
             v5 = v4;
             v6 = (void *)self->f0x50_64;
@@ -156,7 +156,7 @@ struct class_1465b47c0 *class_1465b47c0::deleting_dtor(uint32_t a2)
     this->vt = ((struct class_1465b47c0_vtbl *)((void *)&g_1465b4cb0));
     this->f0x2c_32 = 0;
     v2 = (void *)this->f0x30_64;
-    if ((uint64_t)this + 56 != (uint64_t)v2 && v2 != NULL) {
+    if (__builtin_expect(!!((uint64_t)this + 56 != (uint64_t)v2 && v2 != NULL), 0)) {
         sub_144d9c130(((uint64_t)(v2)));
     }
     this->f0x28_32 = 1;

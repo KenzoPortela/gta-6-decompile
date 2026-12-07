@@ -18,7 +18,7 @@ void sub_1414e5fd0(uint64_t a1, struct s_1414e5fd0_1 *a2, struct s_1414e5fd0_2 *
     struct s_1414e5fd0_32 *v2;
 
     v1 = (struct s_1414e5fd0_33 *)a6;
-    if (a2->f0xb8_8 != 0) {
+    if (__builtin_expect(!!(a2->f0xb8_8 != 0), 0)) {
         return;
     }
     v2 = (struct s_1414e5fd0_32 *)a3->f0x10_64;
@@ -34,7 +34,7 @@ void sub_1414e6000(struct s_1414e6000_0 *a1, struct s_1414e6000_1 *a2, struct s_
     uint32_t v5;
     uint8_t local_20[16];
 
-    if (a3 == NULL) {
+    if (__builtin_expect(!!(a3 == NULL), 0)) {
         sub_1417f52e0(local_20, 2007, *(uint64_u *)(a1->f0x10_64 + 536));
         sub_1445df7b0(a1, local_20);
         v1 = (uint64_t)local_20;

@@ -5,7 +5,7 @@
 uint64_t sub_145f042c0(uint128_t a1, void *a2, void *a3)
 {
     uint128_t v1, v2, v3;
-    uint32_t v4;
+    int32_t v4;
 
     v1 = v_fsub32x4(*(uint128_t *)a2, *(uint128_u *)a3);
     v2 = v_fmul32x4(v1, v1);

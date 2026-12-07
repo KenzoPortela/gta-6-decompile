@@ -11,7 +11,7 @@ uint64_t class_1466315c0__vf79(struct class_1466315c0 *self)
     struct class_146631d90 *v2;
 
     v1 = (uint64_t)self->vt->vf34;
-    if (v1 != (uint64_t)class_1466315c0__vf34) {
+    if (__builtin_expect(!!(v1 != (uint64_t)class_1466315c0__vf34), 0)) {
         v2 = (struct class_146631d90 *)((fn_t)v1)(self);
     } else {
         v2 = (struct class_146631d90 *)self->f0x258_64;

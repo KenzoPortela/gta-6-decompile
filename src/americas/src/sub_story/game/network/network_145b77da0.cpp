@@ -71,12 +71,12 @@ void sub_145b77f40(struct class_1463d97e0 *a1)
     void *v1, *v2;
 
     v1 = (void *)a1->f0x2d0_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         VCALL(v1, 0)(v1, 1);
         sub_14546b690(((char *)((void *)a1)) + 720, 0);
     }
     v2 = (void *)a1->f0x2d8_64;
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 0)) {
         VCALL(v2, 0)(v2, 1);
         sub_14546b690(((char *)((void *)a1)) + 728, 0); return;
     }

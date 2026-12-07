@@ -12,7 +12,7 @@ int32_t sub_145b78140(struct s_145b78140_0 *a1, uint32_t a2, uint32_t a3)
     v1 = VCALL(&a1->f0x8_64, 20)((void *)a1 + 8);
     v2 = a1->f0x128_32;
     v3 = v2 - (uint32_t)v1;
-    if (v2 <= (uint32_t)v1) {
+    if (__builtin_expect(!!(v2 <= (uint32_t)v1), 1)) {
         return 0;
     }
     v4 = a1->f0x124_32;

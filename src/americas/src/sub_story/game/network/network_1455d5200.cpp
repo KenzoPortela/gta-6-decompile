@@ -9,7 +9,7 @@ void class_14668bd40::vf5(struct s_14005c400_0 *a2)
 {
     uint128_t xmm1;
 
-    if (this->f0x48_64 == 0) {
+    if (__builtin_expect(!!(this->f0x48_64 == 0), 0)) {
         sub_14108dca0(a2, xmm1); return;
     }
     return;

@@ -67,7 +67,7 @@ int8_t class_1463e44d0::vf4(uint64_t x1)
     self->f0x80_32 = 0;
     self->f0x78_32 = 0;
     v18 = v6->f0x44_32;
-    if (v18 != 0) {
+    if (__builtin_expect(!!(v18 != 0), 0)) {
         v19 = (struct s_141789ed0_32 *)v6->f0x48_64;
         v20 = (uint64_t)v18 << 4;
         v21 = 0;
@@ -102,7 +102,7 @@ void sub_14178a0a0(void *a1, uint32_t a2, struct s_14178a0a0_2 *a3)
     uint32_t v3, v8, v15, v16, v17;
     void *v4, *v5, *v11, *v12;
     uint64_t v6, v7, v13, v14;
-    int32_t v10;
+    uint32_t v10;
 
     if (a2 == 0) {
         *(ptr_u *)a1 = a3;
@@ -162,7 +162,7 @@ void sub_14178a0a0(void *a1, uint32_t a2, struct s_14178a0a0_2 *a3)
             } else {
                 v13 = v15 + 1;
             }
-            if ((int32_t)v13 > (int32_t)v14) {
+            if (__builtin_expect(!!((int32_t)v13 > (int32_t)v14), 0)) {
                 v2 = NULL;
                 a3 = v2 != NULL ? v2 : a3;
                 *(ptr_u *)a1 = a3;
@@ -189,7 +189,7 @@ void sub_14178a180(void *a1, uint32_t a2, struct s_14178a180_2 *a3)
     uint32_t v3, v8, v15, v16, v17;
     void *v4, *v5, *v11, *v12;
     uint64_t v6, v7, v13, v14;
-    int32_t v10;
+    uint32_t v10;
 
     if (a2 == 0) {
         *(ptr_u *)a1 = a3;
@@ -249,7 +249,7 @@ void sub_14178a180(void *a1, uint32_t a2, struct s_14178a180_2 *a3)
             } else {
                 v13 = v15 + 1;
             }
-            if ((int32_t)v13 > (int32_t)v14) {
+            if (__builtin_expect(!!((int32_t)v13 > (int32_t)v14), 0)) {
                 v2 = NULL;
                 a3 = v2 != NULL ? v2 : a3;
                 *(ptr_u *)a1 = a3;
@@ -276,7 +276,7 @@ void sub_14178a260(void *a1, uint32_t a2)
     uint32_t v3, v8, v15, v16, v17;
     void *v4, *v5, *v11, *v12;
     uint64_t v6, v7, v13, v14;
-    int32_t v10;
+    uint32_t v10;
 
     if (a2 == 0) {
         v1 = NULL;
@@ -340,7 +340,7 @@ void sub_14178a260(void *a1, uint32_t a2)
             }
         }
     }
-    if (v9 != NULL) {
+    if (__builtin_expect(!!(v9 != NULL), 0)) {
         v1 = v9->f0x19_8 != 0 ? v9 : NULL;
         *(ptr_u *)a1 = v1;
         return;
@@ -357,7 +357,7 @@ void sub_14178a330(void *a1, uint32_t a2)
     uint32_t v3, v8, v15, v16, v17;
     void *v4, *v5, *v11, *v12;
     uint64_t v6, v7, v13, v14;
-    int32_t v10;
+    uint32_t v10;
 
     if (a2 == 0) {
         v1 = NULL;
@@ -421,7 +421,7 @@ void sub_14178a330(void *a1, uint32_t a2)
             }
         }
     }
-    if (v9 != NULL) {
+    if (__builtin_expect(!!(v9 != NULL), 0)) {
         v1 = v9->f0x19_8 != 0 ? v9 : NULL;
         *(ptr_u *)a1 = v1;
         return;
@@ -438,7 +438,7 @@ void sub_14178a400(void *a1, uint32_t a2)
     uint32_t v3, v8, v15, v16, v17;
     void *v4, *v5, *v11, *v12;
     uint64_t v6, v7, v13, v14;
-    int32_t v10;
+    uint32_t v10;
 
     if (a2 == 0) {
         v1 = NULL;
@@ -502,7 +502,7 @@ void sub_14178a400(void *a1, uint32_t a2)
             }
         }
     }
-    if (v9 != NULL) {
+    if (__builtin_expect(!!(v9 != NULL), 0)) {
         v1 = v9->f0x19_8 != 0 ? v9 : NULL;
         *(ptr_u *)a1 = v1;
         return;

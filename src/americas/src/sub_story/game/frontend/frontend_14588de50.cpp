@@ -28,7 +28,7 @@ int32_t class_1461a9240::vf4()
 
 void *sub_14588df00(uint32_t a1)
 {
-    if (a1 > 7) {
+    if (__builtin_expect(!!(a1 > 7), 0)) {
         return NULL;
     }
     return *(ptr_u *)(g_1461b1ec0 + ((uint64_t)a1 << 3));

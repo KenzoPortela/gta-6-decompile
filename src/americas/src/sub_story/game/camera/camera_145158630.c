@@ -11,7 +11,7 @@ uint128_t sub_145158630(void *a1, int32_t a2, void *a3)
     uint64_t v4;
 
     v1 = a1 + (int64_t)a2 * 336;
-    if (*(uint8_t *)(v1 + 44) != 1) {
+    if (__builtin_expect(!!(*(uint8_t *)(v1 + 44) != 1), 0)) {
         return 0;
     }
     v2 = v1 + 16;

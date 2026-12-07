@@ -42,8 +42,8 @@ void sub_140a555a0(struct s_140a555a0_0 *a1, uint32_t a2)
                 }
                 v18 = v16 & 0xf;
                 v19 = (uint64_t)v7 + (uint64_t)(v17 >> 4) * 464 + (v18 * 9 + v18 * 18 + v18) + 24;
-                *(uint32_u *)v19 = *(uint32_u *)v19 + (a2 - a1->f0x8_32);
                 a1->f0x8_32 = a2;
+                *(uint32_u *)v19 = *(uint32_u *)v19 + (a2 - a1->f0x8_32);
                 return;
             continue_140a55676:
                 v20 = (v15 - 1) & v15;

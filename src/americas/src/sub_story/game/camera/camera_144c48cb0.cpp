@@ -97,13 +97,13 @@ void class_146714230::vf41(struct class_1463cd830 *a2, uint32_t a3)
     if (v1 == 0) {
         v2 = (struct s_144c48cd0_33 *)this->f0xa8_64;
     } else {
-        v3 = (struct s_144c48cd0_32 *)this->f0xa0_64;
         v2 = (struct s_144c48cd0_33 *)this->f0xa8_64;
+        v3 = (struct s_144c48cd0_32 *)this->f0xa0_64;
         if ((uint8_t)sub_144c48f80(v3, v2) == 0) {
             this->f0xb1_8 = 1;
         }
     }
-    if (v2 != NULL && v2->f0x68_32 != 0) {
+    if (__builtin_expect(!!(v2 != NULL && v2->f0x68_32 != 0), 0)) {
         v4 = (struct s_144c48cd0_34 *)v2->f0x20_64;
         if (v4 != NULL) {
             if ((v4->f0xd0_32 & 0x7ff) == 252) {
@@ -361,8 +361,8 @@ void class_146714230::sub_144c49020()
                 *(uint128_t *)&local_f0[8] = v22;
                 *(uint128_u *)&local_f0[32] = v23;
                 v26 = *(uint128_u *)&local_240[62];
-                *(uint128_u *)&local_f0[48] = v24;
                 *(uint128_u *)&local_f0[62] = v26;
+                *(uint128_u *)&local_f0[48] = v24;
                 local_a0 = (uint64_t)v25;
                 if (v25 != NULL) {
                     sub_1450caf90(v25, &local_a0);
@@ -384,7 +384,7 @@ void class_146714230::sub_144c49020()
                         v34 = v27->f0x28_64 + v29;
                         *(uint32_u *)v34 = *(uint32_u *)v34 | v27->f0x30_32;
                         v35 = (void *)v27->f0x0_64;
-                        if (v35 == NULL) {
+                        if (__builtin_expect(!!(v35 == NULL), 1)) {
                             __trap("bp");
                         }
                         v36 = ((char *)(v35)) + v27->f0x8_32 * (uint32_t)v28;
@@ -393,7 +393,7 @@ void class_146714230::sub_144c49020()
                         }
                         sub_141abcea0(((struct s_141abcea0_0 *)(v36)));
                         sub_145b6aff0(((struct s_145b6b010_0 *)(v36)), v19, 1);
-                        if (*(uint8_t *)(this->f0x8_64 + 86) == 1) {
+                        if (__builtin_expect(!!(*(uint8_t *)(this->f0x8_64 + 86) == 1), 0)) {
                             v37 = ((struct class_146628a10 *)(*(ptr_u *)&g_14ab56668));
                             v38 = v37->f0x20_64;
                             for (;;) {
@@ -681,7 +681,7 @@ void sub_144c49ab0(void *a1, uint64_t a2, struct s_1403805c0_0 *a3)
     if (v1 != NULL) {
         sub_145227d10(a3, local_68);
         v2 = *(ptr_u *)local_68;
-        if (((uint32_t (*)(FD_ANYARGS))VCALL(v2, 6))(v2)   != 3) {
+        if (__builtin_expect(!!(((uint32_t (*)(FD_ANYARGS))VCALL(v2, 6))(v2)   != 3), 0)) {
             v3 = (struct s_144c49ab0_35 *)v1->f0x20_64;
             sub_144c49de0(a1, v3->f0x38_32, v3->f0x48_32); return;
         }

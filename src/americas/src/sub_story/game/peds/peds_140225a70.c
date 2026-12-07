@@ -24,8 +24,8 @@ void *sub_140225a70(struct s_140225a70_0 *a1, struct s_140225a70_1 *a2)
     v2 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)v1 << 3));
     v3 = (uint32_t)(((uint64_t)a2 - v2->f0x0_64) / v2->f0x8_32) & 0x1ffff;
     v4 = (*(uint32_u *)(v2->f0x28_64 + ((uint64_t)v3 << 2)) << 5) & 0xffc00000;
-    a1->f0x284_32 = (((uint32_t)v1 & 0x1f) << 17) | v3 | v4;
     a1->f0x294_32 = a1->f0x294_32 | 0x1fffff;
+    a1->f0x284_32 = (((uint32_t)v1 & 0x1f) << 17) | v3 | v4;
     a1->f0x290_32 = 0x1fffff;
     v5 = (void *)a2->f0x28_64;
     if (v5 == NULL) {
@@ -37,7 +37,7 @@ void *sub_140225a70(struct s_140225a70_0 *a1, struct s_140225a70_1 *a2)
         v6 = (*(uint8_t *)(v5 + 2912) >> 3) & 2;
     }
     a1->f0x368_8 = (a1->f0x368_8 & 0xfd) | v6;
-    if ((*(uint8_t *)(v5 + 300) & 0x20) != 0) {
+    if (__builtin_expect(!!((*(uint8_t *)(v5 + 300) & 0x20) != 0), 1)) {
         a1->f0x3c3_8 = a1->f0x3c3_8 | 1;
     }
     return v5;

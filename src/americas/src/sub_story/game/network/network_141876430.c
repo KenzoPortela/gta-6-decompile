@@ -36,7 +36,7 @@ void sub_141876460(struct s_141876460_0 *a1, struct s_141876460_1 *a2)
     if (v1 != NULL) {
         a2->f0x40_64 = v1->f0x40_64;
         v1->f0x40_64 = 0;
-        if (a2->f0x40_64 == 0) {
+        if (__builtin_expect(!!(a2->f0x40_64 == 0), 0)) {
             a1->f0x8_64 = (uint64_t)a2;
         }
         a1->f0x10_32 = a1->f0x10_32 - 1;
@@ -52,7 +52,7 @@ void sub_141876490(struct s_141876490_0 *a1)
     if (v1 != NULL) {
         a1->f0x0_64 = v1->f0x40_64;
         v1->f0x40_64 = 0;
-        if (a1->f0x8_64 == (uint64_t)v1) {
+        if (__builtin_expect(!!(a1->f0x8_64 == (uint64_t)v1), 0)) {
             a1->f0x8_64 = 0;
         }
         a1->f0x10_32 = a1->f0x10_32 - 1;

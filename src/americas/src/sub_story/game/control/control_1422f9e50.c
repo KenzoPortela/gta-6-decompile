@@ -10,7 +10,7 @@ void sub_1422f9e50(uint32_t a1, void *a2, struct s_1422f9e50_2 *a3)
     uint64_t v4, v5;
     uint8_t local_28[8];
 
-    if (a1 == 0) {
+    if (__builtin_expect(!!(a1 == 0), 1)) {
         return;
     }
     v1 = a2 + ((uint64_t)a1 << 3);
@@ -20,8 +20,8 @@ void sub_1422f9e50(uint32_t a1, void *a2, struct s_1422f9e50_2 *a3)
         v4 = a3->f0x0_64;
         v5 = a3->f0x8_64;
         if (v4 == 0) {
-            *(uint32_u *)local_28 = v2;
             *(uint32_u *)&local_28[4] = v3;
+            *(uint32_u *)local_28 = v2;
             ((fn_t)v5)(local_28, v3, a3, v2);
         } else {
             *(uint32_u *)local_28 = v2;

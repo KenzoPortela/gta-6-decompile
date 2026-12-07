@@ -10,7 +10,7 @@ uint64_t sub_1402bc500(struct s_1402bc500_0 *a1)
     void *v2;
     uint8_t local_14[20];
 
-    if ((a1->f0x18_8 & 2) != 0) {
+    if (__builtin_expect(!!((a1->f0x18_8 & 2) != 0), 0)) {
         v1 = (rax & 0xffffffffffffff00) | 1;
     } else {
         *(uint32_u *)local_14 = 2;

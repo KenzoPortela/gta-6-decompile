@@ -104,7 +104,7 @@ float sub_1419514f0(float a1, float a2, void *a3, void *a4)
     *(uint32_u *)a3 = 0xbf800000;
     v1 = f32_fma(a2, -0.5f, 1.0f);
     v2 = *(uint16_u *)&g_1492de680;
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 0)) {
         *(uint32_u *)a4 = 0x3f800000;
         return v1 * 10.0f;
     }
@@ -135,7 +135,7 @@ uint64_t sub_141951580(uint32_t a1)
     void *v4;
 
     v1 = *(uint16_u *)(*(uint64_u *)&g_14abbeed8 + ((uint64_t)((a1 & 0x1ffff) * *(uint32_u *)&g_14abbeecc + 68) << 1));
-    if (v1 != 0xffff) {
+    if (__builtin_expect(!!(v1 != 0xffff), 0)) {
         v2 = ((struct s_1407dda30_32 *)(*(ptr_u *)&g_14abbeee8));
         v3 = v2->f0x440_64;
         if (v3 != 0) {

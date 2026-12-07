@@ -117,7 +117,7 @@ void sub_14243f770(struct s_14243f770_0 *a1, uint64_t a2, struct s_14243f770_2 *
     }
     v5 = a1->f0x8_16;
     v6 = (void *)a1->f0x0_64;
-    if (v5 != a1->f0xa_16) {
+    if (__builtin_expect(!!(v5 != a1->f0xa_16), 1)) {
         v7 = v5;
         v8 = v6;
         v9 = v1;
@@ -829,7 +829,7 @@ uint64_t sub_142440980(void)
         return (uint64_t)&g_14aa460b0;
     }
     v8 = *(ptr_u *)&g_14aa46ac0;
-    if (v8 == NULL || (v8->f0x4_32 & 0x30000) != 0x10000) {
+    if (__builtin_expect(!!(v8 == NULL || (v8->f0x4_32 & 0x30000) != 0x10000), 0)) {
         return 0;
     }
     return (uint64_t)&g_14aa46630;

@@ -36,7 +36,7 @@ int8_t sub_143e39930(uint64_t a1, uint32_t a2)
     uint8_t v1;
 
     v1 = 1;
-    if (*(uint32_u *)&g_1498d5348 != a2 && *(uint32_u *)&g_1498d534c != a2 && *(uint32_u *)&g_1498d537c != a2) {
+    if (__builtin_expect(!!(*(uint32_u *)&g_1498d5348 != a2 && *(uint32_u *)&g_1498d534c != a2 && *(uint32_u *)&g_1498d537c != a2), 0)) {
         v1 = *(uint32_u *)&g_1498d5408 == a2;
     }
     return v1;
@@ -61,7 +61,7 @@ int8_t sub_143e399b0(uint64_t a1, uint32_t a2)
     uint8_t v1;
 
     v1 = 1;
-    if (*(uint32_u *)&g_1498d5348 != a2 && *(uint32_u *)&g_1498d534c != a2 && *(uint32_u *)&g_1498d53a0 != a2 && *(uint32_u *)&g_1498d537c != a2) {
+    if (__builtin_expect(!!(*(uint32_u *)&g_1498d5348 != a2 && *(uint32_u *)&g_1498d534c != a2 && *(uint32_u *)&g_1498d53a0 != a2 && *(uint32_u *)&g_1498d537c != a2), 0)) {
         v1 = *(uint32_u *)&g_1498d5408 == a2;
     }
     return v1;

@@ -8,7 +8,7 @@
 
 uint64_t sub_14501bc50(struct s_14501bc50_0 *a1)
 {
-    if (a1 == NULL || (a1->f0x158_8 & 2) == 0) {
+    if (__builtin_expect(!!(a1 == NULL || (a1->f0x158_8 & 2) == 0), 1)) {
         return (uint64_t)&g_1499ff490;
     }
     return sub_14501bc70(a1);

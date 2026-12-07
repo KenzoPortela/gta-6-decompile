@@ -7,7 +7,7 @@
 
 void sub_14265d240(void)
 {
-    if ((uint8_t)sub_1451ed070() != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_1451ed070() != 0), 0)) {
         return;
     }
     sub_14265d260(); return;

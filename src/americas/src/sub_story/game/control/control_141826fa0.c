@@ -5,7 +5,7 @@
 
 int8_t sub_141826fa0(uint32_t a1, uint32_t a2)
 {
-    if (a1 != 0) {
+    if (__builtin_expect(!!(a1 != 0), 0)) {
         if ((uint8_t)sub_1408a62e0(a2) == 0) {
             return sub_141826fe0(a1, a2);
         }

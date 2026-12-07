@@ -8,7 +8,7 @@ void sub_140be8c30(struct class_1463fa7c0 *a1, uint8_t a2)
     float v1;
     bool v2;
 
-    if (a1->f0x10_64 == 0) {
+    if (__builtin_expect(!!(a1->f0x10_64 == 0), 1)) {
         return;
     }
     if (a2 == 0) {

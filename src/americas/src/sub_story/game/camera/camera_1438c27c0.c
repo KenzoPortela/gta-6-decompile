@@ -20,7 +20,7 @@ int8_t sub_1438c27c0(struct s_1438c27f0_0 *a1, uint32_t a2)
 
 void *sub_1438c27f0(struct s_1438c27f0_0 *a1, uint32_t a2)
 {
-    if (((a1 == NULL) | (a2 == 0)) == 0) {
+    if (__builtin_expect(!!(((a1 == NULL) | (a2 == 0)) == 0), 0)) {
         return (a1->f0xd0_32 & 0x7ff) == 119 ? (void *)a1 : NULL;
     }
     return NULL;
@@ -31,9 +31,9 @@ int8_t sub_1438c2820(struct s_1438c2820_0 *a1)
     struct s_1438c2820_32 *v1;
 
     v1 = (struct s_1438c2820_32 *)a1->f0x208_64;
-    if (v1->f0x30_64 == 0) {
+    if (__builtin_expect(!!(v1->f0x30_64 == 0), 1)) {
         v1 = (struct s_1438c2820_32 *)sub_1409eb450(a1);
-        if ((uint8_t)(uint64_t)v1 == 0) {
+        if (__builtin_expect(!!((uint8_t)(uint64_t)v1 == 0), 1)) {
             sub_142062330(a1);
             v1 = (struct s_1438c2820_32 *)a1->f0x208_64;
             if (v1->f0x30_64 != 0) {

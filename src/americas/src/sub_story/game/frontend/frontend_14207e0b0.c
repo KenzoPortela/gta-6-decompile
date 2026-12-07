@@ -18,7 +18,7 @@ int8_t sub_14207e0b0(struct s_14207e0b0_0 *a1, struct s_14207e0b0_1 *a2)
         return 0;
     }
     v2 = (void *)v1->f0x18_64;
-    if (v2 != a2 || a1->f0x1c_32 <= *(uint32_u *)&g_14abbef40) {
+    if (__builtin_expect(!!(v2 != a2 || a1->f0x1c_32 <= *(uint32_u *)&g_14abbef40), 1)) {
         return v2 == NULL;
     }
     return 1;

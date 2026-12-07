@@ -15,11 +15,11 @@ void sub_14354a4e0(uint64_t a1, void *a2, struct s_14354a4e0_2 *a3, uint32_t a4,
     a3->f0x4_32 = 0;
     a3->f0x8_64 = (uint64_t)v1;
     a3->f0x0_32 = v2;
-    if ((uint32_t)a1 == 0) {
+    if (__builtin_expect(!!((uint32_t)a1 == 0), 0)) {
         v3 = (uint32_t)a1 << 4;
     } else {
-        v4 = a1 - 1;
         v5 = ((a4 >> 16) ^ a4) * 0x85ebca6b;
+        v4 = a1 - 1;
         v6 = ((v5 >> 13) ^ v5) * 0xc2b2ae35;
         v7 = (v6 >> 16) ^ v6;
         v8 = (uint8_t)v7 & 0x7f;

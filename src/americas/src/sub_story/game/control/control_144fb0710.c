@@ -9,7 +9,7 @@ void sub_144fb0710(struct s_144fb0710_0 *a1)
     void *v1;
 
     v1 = (void *)a1->f0x38_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         VCALL(v1, 0)(v1, 1);
     }
     sub_144fb0750(a1->f0x30_64); return;

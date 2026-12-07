@@ -60,7 +60,7 @@ void sub_1458bc4a0(void)
     struct s_1458bc620_0 *v8;
     struct s_1458bc620_0 *v9;
 
-    if (*(uint8_t *)&g_14764e4e4 != 0) {
+    if (__builtin_expect(!!(*(uint8_t *)&g_14764e4e4 != 0), 1)) {
         return;
     }
     sub_1458bc660();

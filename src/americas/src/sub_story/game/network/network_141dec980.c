@@ -16,8 +16,8 @@ void *sub_141dec980(void)
         *(uint16_u *)(v1 - 6) = 0xffff;
         *(uint32_u *)(v1 - 2) = 0;
         *(uint16_u *)(v1 - 4) = v2;
-        v1 = v1 + 56;
         v2 = v2 + 1;
+        v1 = v1 + 56;
     } while (v2 != 256);
     return v1;
 }

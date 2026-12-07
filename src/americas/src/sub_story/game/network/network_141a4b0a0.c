@@ -13,8 +13,8 @@ void sub_141a4b0a0(uint32_t a1)
     v1 = *(uint32_u *)&g_147895a10;
     v2 = *(ptr_u *)&g_147895a18;
     v3 = a1 >> 4;
-    v4 = v1 + 0x1ffffff;
     v5 = v1 - 1;
+    v4 = v1 + 0x1ffffff;
     v6 = v3;
     v7 = a1 & 0xf;
     for (;;) {
@@ -23,7 +23,7 @@ void sub_141a4b0a0(uint32_t a1)
         v10 = *(uint128_t *)v9;
         v11 = movemask8x16(v_select8x16(v10, v_neg8x16(v10), v10) & v_ne8x16(v10, 0));
         v12 = v11 == 0 ? 16 : ctz32(v11);
-        if (v3 != v6) {
+        if (__builtin_expect(!!(v3 != v6), 1)) {
             if (v12 == 0) break;
             v13 = v9 + 16;
             v14 = 0;
@@ -47,7 +47,7 @@ void sub_141a4b0a0(uint32_t a1)
             v14 = v7;
         }
         v21 = v16 - 1;
-        if (v21 != (uint32_t)v14) {
+        if (__builtin_expect(!!(v21 != (uint32_t)v14), 0)) {
             v22 = (uint32_t)v14;
             *(uint8_t *)(v9 + v22) = *(uint8_t *)(v9 + v21);
             *(uint128_u *)(v9 + (v22 << 4) + 16) = *(uint128_u *)(v9 + ((uint64_t)v21 << 4) + 16);

@@ -35,7 +35,7 @@ int8_t sub_143543c70(struct s_143543c70_0 *a1, uint32_t a2, uint32_t a3, uint8_t
             v8 = 0;
             v9 = 0;
             do {
-                if ((v7 & 1) == 0) {
+                if (__builtin_expect(!!((v7 & 1) == 0), 1)) {
                     v10 = *(uint32_u *)((void *)a1 + v9 + 64);
                     if (v10 == a2) {
                         v7 = 1;

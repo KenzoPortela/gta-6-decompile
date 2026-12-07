@@ -38,7 +38,7 @@ uint64_t sub_143dfdd40(struct s_143dfdd40_0 *a1)
         }
     } else {
         v11 = (void *)v2 + 40;
-        if ((v5 & 1) != 0) {
+        if (__builtin_expect(!!((v5 & 1) != 0), 0)) {
             return memcpy(v11 + v3 * v2->f0x10_32, (void *)v1 + 16, v4->f0x70_16);
         }
         v12 = v2->f0x10_32;
@@ -47,7 +47,7 @@ uint64_t sub_143dfdd40(struct s_143dfdd40_0 *a1)
         v15 = (uint64_t)v13 - v14;
         v16 = (v15 > 0xffffff) | ((uint64_t)v13 < v14);
         v9 = (v15 & 0xffffffffffffff00) | v16;
-        if (v16 == 0) {
+        if (__builtin_expect(!!(v16 == 0), 1)) {
             return sub_1453c7fe0(v13, (void *)v1 + 16, v12);
         }
         if ((void *)v13 != &v1->f0x10_64) {

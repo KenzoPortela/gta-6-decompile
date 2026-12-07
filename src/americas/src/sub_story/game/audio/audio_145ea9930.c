@@ -19,7 +19,7 @@ uint64_t sub_145ea9930(uint32_t a1, void *a2, uint32_t a3, uint32_t a4)
     v1 = a1 - 1;
     v2 = a2 + (uint64_t)(v1 & a4) * 12;
     v3 = *(uint32_u *)v2;
-    if (v3 == 0) {
+    if (__builtin_expect(!!(v3 == 0), 1)) {
         return 0;
     }
     v4 = *(uint32_u *)(v2 + 4);
@@ -29,7 +29,7 @@ uint64_t sub_145ea9930(uint32_t a1, void *a2, uint32_t a3, uint32_t a4)
     v5 = v3;
     v6 = v4;
     do {
-        if (v5 == a3 && v6 == a4) {
+        if (__builtin_expect(!!(v5 == a3 && v6 == a4), 1)) {
             return (uint64_t)v2;
         }
         v2 = a2 + (uint64_t)(((uint32_t)(((uint64_t)v2 - (uint64_t)a2 + 12) >> 2) * 0xaaaaaaab) & v1) * 12;

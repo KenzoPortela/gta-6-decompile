@@ -15,7 +15,7 @@ void sub_14172b330(struct s_14172b330_0 *a1, struct s_14172b330_1 *a2, float a3,
     v1 = a5;
     v2 = a6;
     v3 = (void *)a7;
-    if (a2 == NULL) {
+    if (__builtin_expect(!!(a2 == NULL), 0)) {
         v4 = 0x1ffff;
     } else {
         v5 = a2->f0x30_8;

@@ -14,7 +14,7 @@ int16_t sub_143df4340(void *a1)
     local_8 = rax;
     v1 = *(uint64_u *)&g_14abce178;
     local_8 = (uint64_t)a1;
-    if (((v1 + 0x1fffff >= (uint64_t)a1) & (v1 <= (uint64_t)a1)) == 1) {
+    if (__builtin_expect(!!(((v1 + 0x1fffff >= (uint64_t)a1) & (v1 <= (uint64_t)a1)) == 1), 1)) {
         v2 = *(uint64_u *)&g_14abce1e8;
         v3 = (uint64_t)&local_8 - v2;
         if (((v3 > 0xffffff) | ((uint64_t)&local_8 < v2)) == 0) {

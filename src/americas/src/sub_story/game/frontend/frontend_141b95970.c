@@ -9,7 +9,7 @@ int8_t sub_141b95970(uint64_t a1, void *a2, uint32_t a3, void *a4)
     void *v6, *v9, *v17, *v18;
     uint64_t v16;
 
-    if ((uint32_t)a1 == 0) {
+    if (__builtin_expect(!!((uint32_t)a1 == 0), 0)) {
         v1 = (uint32_t)a1 << 4;
     } else {
         v2 = a1 - 1;

@@ -166,10 +166,10 @@ void *sub_1459d5a00(void)
     *(uint128_u *)local_168 = v26;
     *(uint64_u *)&local_168[24] = v27;
     sub_144dd57c0(local_60, 0, sub_140644160, 0, 0);
-    *(ptr_u *)&local_60[24] = (void *)sub_140644000;
     v28 = *(uint128_u *)local_60;
-    v29 = *(uint64_u *)&local_60[16];
+    *(ptr_u *)&local_60[24] = (void *)sub_140644000;
     *(uint64_u *)&local_188[24] = *(uint64_u *)&local_60[24];
+    v29 = *(uint64_u *)&local_60[16];
     *(uint64_u *)&local_188[16] = v29;
     *(ptr_u *)local_80 = local_60;
     *(ptr_u *)&local_80[8] = (void *)sub_142bac000;
@@ -248,11 +248,11 @@ void sub_1459d6020(struct s_1459d6020_0 *a1, struct s_1459d6020_1 *a2)
     uint64_t v1, v2, v3, v4, v5, v6;
 
     v1 = *(uint64_u *)&g_149fe5fe8;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         ((fn_t)v1)(&g_149fe5f90);
     }
     v2 = a1->f0x0_64;
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 0)) {
         v3 = a1->f0x8_64;
         if (v3 == 0) {
             *(uint128_u *)&g_149fe5fd8 = 0;
@@ -265,15 +265,15 @@ void sub_1459d6020(struct s_1459d6020_0 *a1, struct s_1459d6020_1 *a2)
     } else {
         ((fn_t)a1->f0x10_64)(&g_149fe5f90, v2);
         *(uint64_u *)&g_149fe5fd8 = a1->f0x8_64;
-        *(uint64_u *)&g_149fe5fe0 = a1->f0x10_64;
         *(uint64_u *)&g_149fe5fe8 = a1->f0x18_64;
+        *(uint64_u *)&g_149fe5fe0 = a1->f0x10_64;
     }
     v4 = *(uint64_u *)&g_149fe6050;
     if (v4 != 0) {
         ((fn_t)v4)(&g_149fe5ff0);
     }
     v5 = a2->f0x0_64;
-    if (v5 == 0) {
+    if (__builtin_expect(!!(v5 == 0), 0)) {
         v6 = a2->f0x8_64;
         if (v6 == 0) {
             *(uint128_u *)&g_149fe6040 = 0;
@@ -286,8 +286,8 @@ void sub_1459d6020(struct s_1459d6020_0 *a1, struct s_1459d6020_1 *a2)
     } else {
         ((fn_t)a2->f0x10_64)(&g_149fe5ff0, v5);
         *(uint64_u *)&g_149fe6040 = a2->f0x8_64;
-        *(uint64_u *)&g_149fe6048 = a2->f0x10_64;
         *(uint64_u *)&g_149fe6050 = a2->f0x18_64;
+        *(uint64_u *)&g_149fe6048 = a2->f0x10_64;
     }
     *(uint8_t *)&g_149fe6058 = 1;
     return;

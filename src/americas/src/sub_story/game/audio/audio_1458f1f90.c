@@ -10,7 +10,7 @@ float sub_1458f1f90(struct s_1458f1f90_0 *a1, void *a2, float a3)
     uint128_t local_28;
 
     local_28 = *(uint128_t *)a2;
-    if (0.2f > as_f32((uint32_t)sub_1458f1ff0(a1, &local_28)) && a3 > 0.98f) {
+    if (__builtin_expect(!!(0.2f > as_f32((uint32_t)sub_1458f1ff0(a1, &local_28)) && a3 > 0.98f), 0)) {
         v1 = a1->f0x40c_32;
     } else {
         v1 = 0x3f800000;

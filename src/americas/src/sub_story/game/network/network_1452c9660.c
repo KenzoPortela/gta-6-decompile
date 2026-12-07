@@ -17,12 +17,12 @@ int8_t sub_1452c9660(struct s_1452c9660_0 *a1, void *a2, uint64_t a3, void *a4)
     bool v11;
 
     *(uint8_t *)a4 = 0;
-    if (a2 == NULL) {
+    if (__builtin_expect(!!(a2 == NULL), 1)) {
         return 0;
     }
     v1 = (void *)a1->f0x0_64;
     v2 = *(uint64_u *)(v1 + 232);
-    if (v2 != (uint64_t)sub_145ed9e90) {
+    if (__builtin_expect(!!(v2 != (uint64_t)sub_145ed9e90), 0)) {
         if (((uint8_t (*)(FD_ANYARGS))((fn_t)v2))(a1, (uint32_t)a3)   == 0) {
             return 0;
         }
@@ -47,7 +47,7 @@ int8_t sub_1452c9660(struct s_1452c9660_0 *a1, void *a2, uint64_t a3, void *a4)
     if (v6 != (uint64_t)sub_145ed9ee0) {
         if (v6 != (uint64_t)sub_145ed9f30) {
             v5 = ((fn_t)v6)(a1, a2);
-            if ((uint8_t)v5 != 0) {
+            if (__builtin_expect(!!((uint8_t)v5 != 0), 0)) {
                 return 1;
             }
             v5 = a1->f0x0_64;

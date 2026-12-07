@@ -5,7 +5,7 @@
 
 void sub_14415c790(struct s_14415c790_0 *a1, uint32_t a2, void *a3)
 {
-    uint32_t v1, v2, v3;
+    int32_t v1, v2, v3;
     uint64_t v4, v5, v6, v7, v11, v12, v13;
     uint128_t v8, v9;
     void *v10;

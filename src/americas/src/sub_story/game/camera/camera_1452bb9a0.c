@@ -59,12 +59,12 @@ void *sub_1452bb9a0(struct s_1452bb9a0_0 *a1, uint64_t a2)
         if (v7 == NULL) goto continue_b18;
         v7->f0x20_8 = v7->f0x20_8 | 2;
         v8 = v7->f0x44_32;
-        if ((uint16_t)v8 != 0xffff && v8 <= 0xfffeffff) {
+        if (__builtin_expect(!!((uint16_t)v8 != 0xffff && v8 <= 0xfffeffff), 0)) {
             v9 = (int32_t)v8 >> 16;
             if (*(int16_u *)&local_ec[2] <= v9) {
                 v10 = (struct s_1452bb9a0_32 *)a1->f0x170_64;
                 v11 = *(uint64_u *)(v7->f0x0_64 + 176);
-                if (v11 != (uint64_t)sub_144f98280) {
+                if (__builtin_expect(!!(v11 != (uint64_t)sub_144f98280), 0)) {
                     if (v11 != (uint64_t)class_146209ce0__vf22) {
                         v12 = ((fn_t)v11)(v7, v10);
                     } else {
@@ -73,11 +73,11 @@ void *sub_1452bb9a0(struct s_1452bb9a0_0 *a1, uint64_t a2)
                 } else {
                     v12 = sub_144f98280(v7);
                 }
-                if ((uint8_t)v12 != 0 && (v7->f0x29_8 & 1) != 0 && (v7->f0x1c_8 & 0x1f) == 0) {
+                if (__builtin_expect(!!((uint8_t)v12 != 0 && (v7->f0x29_8 & 1) != 0 && (v7->f0x1c_8 & 0x1f) == 0), 0)) {
                     if ((uint8_t)sub_1404b1ec0(v7, a1->f0x170_64, local_dc) != 0) {
                         v13 = *(uint32_u *)local_ec;
                         if (v13 >> 16 < v9) {
-                            if ((int32_t)v6 > 0) {
+                            if (__builtin_expect(!!((int32_t)v6 > 0), 0)) {
                                 v14 = 0;
                                 for (;;) {
                                     v15 = v14 + 1;
@@ -137,7 +137,7 @@ uint64_t sub_1452bbbd0(uint32_t a1, struct s_1452bbbd0_1 *a2, uint32_t a3)
         return   rax;
     }
     v1 = a1 >> 16;
-    if (v1 == 0xffff) {
+    if (__builtin_expect(!!(v1 == 0xffff), 0)) {
         rax = v1;
         return   rax;
     }
@@ -151,7 +151,7 @@ uint64_t sub_1452bbbd0(uint32_t a1, struct s_1452bbbd0_1 *a2, uint32_t a3)
         return ((uint64_t (*)(FD_ANYARGS))sub_144f1fc60)(a2);
     }
     if (((v3 >= (int16_t)a3) & ((int16_t)a1 <= (int16_t)a3)) != 0 || v3 == v2) {
-        if ((int16_t)(uint16_t)(a1 >> 16) <= (int16_t)(uint16_t)(a3 >> 16)) {
+        if (__builtin_expect(!!((int16_t)(uint16_t)(a1 >> 16) <= (int16_t)(uint16_t)(a3 >> 16)), 1)) {
             a2->f0x2_16 = a3;
             rax = v1;
         } else {

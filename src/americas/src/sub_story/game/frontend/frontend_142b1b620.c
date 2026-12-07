@@ -229,7 +229,7 @@ void *sub_142b1ba40(struct s_142b1ba40_0 *a1)
         if (a1 == NULL) {
             return NULL;
         }
-        if (a1->f0x0_8 != 0) {
+        if (__builtin_expect(!!(a1->f0x0_8 != 0), 0)) {
             v2 = (void *)(((uint64_t)v1 & 0xffffffffffffff00) | 1);
             break;
         }
@@ -283,7 +283,7 @@ void *sub_142b1ba40(struct s_142b1ba40_0 *a1)
         }
         v23 = v1->f0x30_32;
         v24 = v23 - 1;
-        if (v23 == 0) {
+        if (__builtin_expect(!!(v23 == 0), 0)) {
             return NULL;
         }
         v25 = (void *)v3->f0x20_64;
@@ -351,7 +351,7 @@ void *sub_142b1bc20(struct s_142b1bc20_0 *a1)
     v3 = *(ptr_u *)&g_1498f80b8;
     v4 = v3->f0x40_32;
     v5 = v4 - 1;
-    if (v4 == 0) {
+    if (__builtin_expect(!!(v4 == 0), 0)) {
         return NULL;
     }
     v6 = (void *)v1->f0x10_64;

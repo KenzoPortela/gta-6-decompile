@@ -31,8 +31,8 @@ int32_t sub_14497dce0(struct s_14497dce0_0 *a1, void *a2, void *a3, uint64_t a4,
         } while (v2 != v7);
         v8 = (uint32_t)(v4 - 1);
         if ((int32_t)v4 > 1) {
-            a4 = (uint32_t)a4 + 1;
             a2 = a2 + 8;
+            a4 = (uint32_t)a4 + 1;
             v4 = v8;
         } else {
             break;

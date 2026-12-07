@@ -14,7 +14,7 @@ void sub_1419bf920(struct s_1419bf920_0 *a1, void *a2, uint32_t a3)
     v1 = a1->f0x18_64;
     v2 = ((uint32_t)v1 >> 3) & 0x3f;
     a1->f0x18_64 = (a3 << 3) + v1;
-    if (v2 + a3 > 63) {
+    if (__builtin_expect(!!(v2 + a3 > 63), 0)) {
         v3 = (void *)a1 + 32;
         v4 = 64 - v2;
         memcpy((void *)a1 + v2 + 32, a2, v4);

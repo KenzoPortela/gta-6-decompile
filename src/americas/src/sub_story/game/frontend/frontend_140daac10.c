@@ -29,7 +29,7 @@ int8_t sub_140daac10(struct s_140daac10_0 *a1, void *a2)
     uint8_t local_19;
 
     v1 = VCALL(a1, 1)(a1);
-    if ((uint8_t)sub_144fd5f10((uint32_t)v1) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_144fd5f10((uint32_t)v1) != 0), 0)) {
         v2 = VCALL(a1, 1)(a1);
         if ((uint8_t)sub_140b7cb40((uint32_t)v2) != 0) {
             sub_144ec8b40();
@@ -50,11 +50,11 @@ int8_t sub_140daac10(struct s_140daac10_0 *a1, void *a2)
 
 void sub_140daacb0(struct class_146395130 *a1, uint32_t a2)
 {
-    uint32_t v1, v2, v6, v8, v12, v14, v16;
+    int32_t v1, v2, v6, v8, v12, v14, v16;
     bool v3, v9, v13, v18, v22;
     void *v4;
     uint64_t v5, v7, v10, v11;
-    int64_t v15, v17, v19, v20, v21;
+    uint64_t v15, v17, v19, v20, v21;
     uint64_t local_48;
 
     v1 = a1->f0x7c30_32;
@@ -109,7 +109,7 @@ void sub_140daacb0(struct class_146395130 *a1, uint32_t a2)
             v15 = a1->f0x7c38_64;
             v16 = v14;
             for (;;) {
-                if (v15 < 4294967296) {
+                if (__builtin_expect(!!(v15 < 4294967296), 0)) {
                     pause();
                     v15 = a1->f0x7c38_64;
                 } else {
@@ -142,7 +142,7 @@ void sub_140daae00(struct s_140daae00_0 *a1, void *a2, void *a3)
 {
     void *v1, *v11, *v15, *v17, *v22, *v23;
     uint64_t v2, v4, v7, v8, v9, v24;
-    uint32_t v3, v5, v10, v13, v14, v16, v18, v19, v20, v21, v25, v26, v27;
+    int32_t v3, v5, v10, v13, v14, v16, v18, v19, v20, v21, v25, v26, v27;
     int32_t v6, v12;
     uint8_t local_44[4];
     uint64_t local_40;
@@ -152,8 +152,8 @@ void sub_140daae00(struct s_140daae00_0 *a1, void *a2, void *a3)
     *(uint8_t *)a3 = (uint8_t)sub_140637cf0(a1);
     v2 = VCALL(a2, 18)(a2, 0xad3bd82);
     v3 = a1->f0x4_32;
-    if ((uint8_t)v2 != 0) {
-        if (v3 != 0) {
+    if (__builtin_expect(!!((uint8_t)v2 != 0), 0)) {
+        if (__builtin_expect(!!(v3 != 0), 0)) {
             v4 = sub_142ec0850(a1);
             local_40 = 0;
             sub_142ec08e0(a1, &local_40);
@@ -241,7 +241,7 @@ void sub_140dab020(struct s_140dab020_0 *a1, struct s_140dab060_0 *a2)
 
     v1 = atomic_add16((uint64_t)&a1->f0x18_16, 1);
     v2 = v1 + 1;
-    if (v1 == 0xffff) {
+    if (__builtin_expect(!!(v1 == 0xffff), 0)) {
         v3 = atomic_add16((uint64_t)&a1->f0x18_16, 1);
         v4 = (uint32_t)((r8 & 0xffffffffffff0000) | v3) + 1;
     } else {

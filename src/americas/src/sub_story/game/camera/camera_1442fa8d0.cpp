@@ -63,8 +63,8 @@ void class_1465c9f40::vf1()
                 *(ptr_u *)local_30 = local_40;
                 *(ptr_u *)&local_30[8] = (void *)sub_1442faa00;
                 *(uint64_u *)local_40 = v2;
-                *(ptr_u *)&local_30[16] = (void *)sub_1408d04c0;
                 *(ptr_u *)&local_40[8] = this;
+                *(ptr_u *)&local_30[16] = (void *)sub_1408d04c0;
                 *(ptr_u *)&local_30[24] = (void *)sub_140004380;
                 sub_1402e5b80(4, ((struct s_140007b80_0 *)(local_30)));
             }

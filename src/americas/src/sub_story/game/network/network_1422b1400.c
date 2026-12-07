@@ -31,7 +31,7 @@ void sub_1422b1400(void *a1, uint32_t a2, struct s_1422b1400_2 *a3)
         v4 = v2->f0x20_64;
         *(uint64_u *)local_40 = v4;
         v2->f0x20_64 = (uint64_t)local_40;
-        if (v3 != NULL) {
+        if (__builtin_expect(!!(v3 != NULL), 1)) {
             do {
                 v5 = v3->f0x0_64;
                 v6 = v3->f0x8_64;
@@ -42,11 +42,11 @@ void sub_1422b1400(void *a1, uint32_t a2, struct s_1422b1400_2 *a3)
                 }
                 v7 = *(uint8_t *)&local_40[40];
                 if ((v7 & 1) == 0) {
-                    *(uint8_t *)&local_40[40] = v7 | 1;
                     v3 = *(ptr_u *)&local_40[8];
+                    *(uint8_t *)&local_40[40] = v7 | 1;
                 } else {
                     v8 = *(ptr_u *)&local_40[8];
-                    if (v8 == NULL) {
+                    if (__builtin_expect(!!(v8 == NULL), 0)) {
                         v9 = *(uint64_u *)&local_40[16];
                         if (((((uint8_t)v9 & 1) == 0) | (v9 < 2)) != 0) {
                             v3 = NULL;

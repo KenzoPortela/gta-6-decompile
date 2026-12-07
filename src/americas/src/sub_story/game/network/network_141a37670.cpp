@@ -203,7 +203,7 @@ uint64_t class_14663ea30::vf0(uint64_t a2, fn_t a3)
             if ((int64_t)v14 > (int64_t)v15) goto L_b19;
             v16 = v14 << 5;
             v17 = ((char *)((void *)v11)) + v16 + 40;
-            if (*(uint64_u *)v17 != 0) {
+            if (__builtin_expect(!!(*(uint64_u *)v17 != 0), 0)) {
                 a3(a2, v17);
                 v11 = (struct s_141a378a0_33 *)this->f0x70_64;
                 v15 = v11->f0x8_64;

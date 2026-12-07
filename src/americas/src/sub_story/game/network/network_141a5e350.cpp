@@ -42,7 +42,7 @@ void *class_14659d550::vf3(struct s_141a5e510_1 *a2)
                 v14 = (v11 > 1 ? v11 >> 1 : 1) + v11;
                 v13 = (void *)sub_144d9c140(8, (uint64_t)v14 << 3);
                 v15 = this->f0xc_32;
-                if (v15 != 0) {
+                if (__builtin_expect(!!(v15 != 0), 0)) {
                     memcpy(v13, ((void *)(this->f0x10_64)), (uint64_t)v15 << 3);
                 }
                 v16 = this->f0x10_64;
@@ -107,7 +107,7 @@ void sub_141a5e510(struct s_141a5e510_0 *a1, struct s_141a5e510_1 *a2)
     a1->f0x54_8 = (v3 & 0xf7) | (a2->f0x56_8 << 3);
     a1->f0x50_32 = a2->f0x90_32;
     v4 = *(uint128_t *)(((char *)((void *)a2)) + 112);
-    if ((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(v4, 0)) & 7) != 0) {
+    if (__builtin_expect(!!((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(v4, 0)) & 7) != 0), 0)) {
         v5 = v_fmul32x4(v4, u128(0x3bb60b603bb60b60, 0x3bb60b603bb60b60));
         v6 = (v5 & u128(0x8000000080000000, 0x8000000080000000)) | u128(0x3f0000003f000000, 0x3f0000003f000000);
         v7 = v_ftosi_rtz32x4(v_fadd32x4(v5, v6));

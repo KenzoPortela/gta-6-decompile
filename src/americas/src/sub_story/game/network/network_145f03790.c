@@ -16,8 +16,8 @@ uint64_t sub_145f03790(void)
     *(uint64_u *)&g_1499aace0 = 0;
     *(uint32_u *)&g_1499aacc0 = 0;
     *(uint32_u *)&g_1499aaccc = 1000;
-    v1 = *(uint64_u *)&g_14abce390;
     *(ptr_u *)&g_1499aace8 = (void *)sub_140004380;
+    v1 = *(uint64_u *)&g_14abce390;
     *(ptr_u *)&g_1499aacd0 = (void *)sub_145a477c0;
     *(ptr_u *)&g_1499aacf0 = (void *)sub_1458f67a0;
     *(ptr_u *)&g_1499aad00 = (void *)sub_145a47960;

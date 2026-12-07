@@ -26,7 +26,7 @@ int32_t sub_14195aaf0(struct s_14195aaf0_0 *a1)
     if (v1 == 3) {
         return sub_14195ac80(a1);
     }
-    if (v1 == 2) {
+    if (__builtin_expect(!!(v1 == 2), 1)) {
         return sub_143a10730(a1);
     }
     return 1;
@@ -52,11 +52,11 @@ int8_t sub_14195ab20(struct s_14195ab20_0 *a1)
     }
     sub_141a9b770(local_20, &g_14ab4e8d0, 1);
     v3 = *(ptr_u *)&g_14ab4e8f8;
-    if (v3 != NULL) {
+    if (__builtin_expect(!!(v3 != NULL), 0)) {
         v4 = NULL;
         do {
             v5 = v3->f0x20_64;
-            if (v5 < (uint64_t)a1 || (v5 <= (uint64_t)a1 && (int32_t)v3->f0x28_32 <= -2)) {
+            if (__builtin_expect(!!(v5 < (uint64_t)a1 || (v5 <= (uint64_t)a1 && (int32_t)v3->f0x28_32 <= -2)), 1)) {
                 v3 = (struct s_14195ab20_33 *)(v3->f0x8_64 & 0xfffffffffffffffe);
             } else {
                 v4 = v3;

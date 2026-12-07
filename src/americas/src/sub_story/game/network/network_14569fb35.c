@@ -29,8 +29,8 @@ int8_t sub_14569fb35(struct s_14569fb35_0 *a1, struct s_14569fb35_1 *a2, struct 
     v17 = a3->f0x28_64;
     a1->f0x0_64 = v1 - v7;
     a1->f0x8_64 = v2 - v9 - v8;
-    a1->f0x10_64 = v3 - v11 - v10;
     a1->f0x18_64 = v4 - v13 - v12;
+    a1->f0x10_64 = v3 - v11 - v10;
     a1->f0x20_64 = v5 - v15 - v14;
     a1->f0x28_64 = v6 - v17 - v16;
     return (int64_t)-(int32_t)sbb_borrow_u64(v6, v17, v16);

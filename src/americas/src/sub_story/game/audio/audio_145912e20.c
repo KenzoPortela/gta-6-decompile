@@ -12,7 +12,7 @@ void sub_145912e20(void)
 
 void sub_145912e30(void)
 {
-    if (*(uint8_t *)&g_149ab1c04 == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)&g_149ab1c04 == 0), 1)) {
         *(uint8_t *)&g_149ab1c04 = 1;
     }
     return;

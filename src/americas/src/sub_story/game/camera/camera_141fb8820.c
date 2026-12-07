@@ -5,7 +5,7 @@
 
 int32_t sub_141fb8820(struct s_141fb8820_0 *a1)
 {
-    if ((a1->f0x19d7_8 & 0x40) == 0) {
+    if (__builtin_expect(!!((a1->f0x19d7_8 & 0x40) == 0), 0)) {
         return 0;
     }
     a1->f0x18_32 = 0;

@@ -30,7 +30,7 @@ void sub_141852ed0(struct s_141852ed0_0 *a1)
     struct s_142cf1350_1 *v4;
     uint128_t v5, v6, v7, v8, v17, v18;
     uint64_t v9, v10, v16;
-    int32_t v11, v19;
+    uint32_t v11, v19;
     uint32_t v12, v13, v14, v15, v20, v21;
     uint8_t local_43d8[68];
     uint32_t local_4394;
@@ -71,8 +71,8 @@ void sub_141852ed0(struct s_141852ed0_0 *a1)
         *(uint64_u *)((void *)a1 + 8408) = 0xff7fffffff7fffff;
         *(uint128_t *)((void *)a1 + 8416) = 0;
     }
-    local_438c = 0;
     local_4390 = 0;
+    local_438c = 0;
     local_4394 = 0;
     v9 = 64;
     do {
@@ -90,8 +90,8 @@ void sub_141852ed0(struct s_141852ed0_0 *a1)
     } while (v9 != 0x3c40);
     *(uint64_u *)local_40a8 = 0x3f800000;
     *(uint64_u *)&local_40a8[8] = 0;
-    *(uint64_u *)&local_40a8[16] = 0x3f80000000000000;
     *(uint64_u *)&local_40a8[24] = 0;
+    *(uint64_u *)&local_40a8[16] = 0x3f80000000000000;
     *(uint64_u *)&local_40a8[32] = 0;
     *(uint64_u *)&local_40a8[40] = 0x3f800000;
     *(uint32_u *)&local_3ca8[15360] = 0;
@@ -120,8 +120,8 @@ void sub_141852ed0(struct s_141852ed0_0 *a1)
         v17 = u128(0x40a0000000000000, 0x40a00000);
         v18 = u128(0x3f80000000000000, 0x3f800000);
         while (*(uint8_t *)local_40a8 == 0) {
-            local_4378 = v17;
             local_4388 = v18;
+            local_4378 = v17;
             if ((uint8_t)sub_145317980(local_3ca8, local_4328, &local_4394, &local_4388, &local_4378, local_40a8) != 0) break;
             v18 = v_fadd32x4(u128(0x3f8000003f800000, 0x3f8000003f800000), v18);
             local_4394 = 0;

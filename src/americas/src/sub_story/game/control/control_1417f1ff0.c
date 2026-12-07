@@ -14,7 +14,7 @@ int32_t sub_1417f1ff0(struct s_1417f1ff0_0 *a1, uint64_t a2)
     v2 = 0;
     while (*(uint64_u *)((void *)a1 + (v2 << 3) + 64) != a2) {
         v2 = v2 + 1;
-        if ((uint64_t)v1 == v2) {
+        if (__builtin_expect(!!((uint64_t)v1 == v2), 0)) {
             return 255;
         }
     }

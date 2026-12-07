@@ -9,7 +9,7 @@ int32_t sub_141a6efe0(uint32_t a1, void *a2)
     uint32_t v3;
     struct s_141a6efe0_32 *v4;
 
-    if (a1 == 0) {
+    if (__builtin_expect(!!(a1 == 0), 1)) {
         return 0;
     }
     v1 = (uint64_t)a1 << 3;

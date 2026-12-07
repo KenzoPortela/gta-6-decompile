@@ -31,11 +31,11 @@ uint64_t class_146535930::vf64(uint64_t a2, void *a3, void *a4, uint64_t a5, uin
     local_88 = *(uint128_t *)a4;
     v6 = this->vt->vf62(this, a2, &local_d8, &local_88, &local_78, &local_68, &local_58, v5, 0, v4, v3);
     if ((uint8_t)v6 != 0) {
-        v7 = local_d8;
         local_98 = *(uint128_t *)v1;
         local_a8 = *(uint128_t *)v2;
-        v8 = *(uint128_t *)a4;
+        v7 = local_d8;
         local_c8 = v7;
+        v8 = *(uint128_t *)a4;
         local_b8 = v8;
         v6 = this->vt->vf63(this, a2, &local_c8, &local_b8, &local_a8, &local_98, v5, v4, v3);
     }

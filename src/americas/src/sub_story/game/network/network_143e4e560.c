@@ -17,7 +17,7 @@ uint64_t sub_143e4e570(void *a1, struct s_143e4e570_1 *a2)
     float v3;
 
     v1 = sub_143e4e5d0(a1, a2);
-    if ((uint8_t)v1 != 0) {
+    if (__builtin_expect(!!((uint8_t)v1 != 0), 0)) {
         return v1;
     }
     v1 = a2->f0x8_64;
@@ -26,7 +26,7 @@ uint64_t sub_143e4e570(void *a1, struct s_143e4e570_1 *a2)
         v3 = 3.4028235e38f;
     } else {
         v1 = VCALL(v2, 1)(v2, *(uint32_u *)&g_1498d4abc);
-        if (v1 == 0) {
+        if (__builtin_expect(!!(v1 == 0), 0)) {
             v3 = 3.4028235e38f;
         } else {
             v3 = (float)*(int32_u *)v1;

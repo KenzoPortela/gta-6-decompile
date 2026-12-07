@@ -4,7 +4,7 @@
 
 void *sub_145efbd60(uint32_t a1, void *a2, uint32_t a3)
 {
-    uint32_t v1, v2, v3, v6, v9;
+    int32_t v1, v2, v3, v6, v9;
     uint64_t v4;
     void *v5, *v8;
     uint8_t v7, v10;
@@ -22,7 +22,7 @@ void *sub_145efbd60(uint32_t a1, void *a2, uint32_t a3)
     v5 = a2 + v4 * 40;
     v6 = *(uint32_u *)v5;
     v7 = v6 != 0;
-    if (((v6 == a3) | (v6 == 0)) == 0) {
+    if (__builtin_expect(!!(((v6 == a3) | (v6 == 0)) == 0), 0)) {
         v8 = a2 + 40;
         for (;;) {
             v4 = ((uint32_t)(((uint64_t)v8 + v4 * 40 - (uint64_t)a2) >> 3) * 0xcccccccd) & v1;
@@ -30,7 +30,7 @@ void *sub_145efbd60(uint32_t a1, void *a2, uint32_t a3)
             v9 = *(uint32_u *)v5;
             v10 = v9 != 0;
             v7 = v10;
-            if ((v10 & (v9 != a3)) == 0) {
+            if (__builtin_expect(!!((v10 & (v9 != a3)) == 0), 1)) {
                 if (v7 == 0) {
                     v5 = NULL;
                 }

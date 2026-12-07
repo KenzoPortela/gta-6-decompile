@@ -14,12 +14,12 @@ uint64_t sub_145bfe070(void)
 {
     uint64_t v1;
 
-    v1 = *(uint64_u *)&g_14abce390;
     *(ptr_u *)&g_149e44dd8 = (void *)sub_145e6dcc0;
+    v1 = *(uint64_u *)&g_14abce390;
     *(ptr_u *)&g_149e44df8 = (void *)sub_145e6dce0;
     *(ptr_u *)&g_149e44de8 = (void *)sub_145e6dcd0;
-    *(ptr_u *)&g_149e44df0 = (void *)&g_149e44dd8;
     *(ptr_u *)&g_149e44e08 = (void *)sub_14592ce30;
+    *(ptr_u *)&g_149e44df0 = (void *)&g_149e44dd8;
     *(ptr_u *)&g_149e44e18 = (void *)sub_145e6dcf0;
     *(ptr_u *)&g_149e44e10 = (void *)&g_149e44df8;
     *(ptr_u *)&g_149e44e38 = (void *)sub_145e6dd00;
@@ -33,8 +33,8 @@ uint64_t sub_145bfe070(void)
     *(ptr_u *)&g_149e44e78 = (void *)sub_14592cd50;
     *(ptr_u *)&g_149e44e68 = (void *)sub_14592cda0;
     *(ptr_u *)&g_149e44e20 = (void *)&g_149e44e08;
-    *(ptr_u *)&g_149e44e70 = (void *)&g_149e44e58;
     *(ptr_u *)&g_149e44e88 = (void *)sub_14592ccd0;
+    *(ptr_u *)&g_149e44e70 = (void *)&g_149e44e58;
     *(ptr_u *)&g_149e44eb8 = (void *)sub_145e6dd20;
     *(ptr_u *)&g_149e44e40 = (void *)&g_149e44e28;
     *(ptr_u *)&g_149e44e90 = (void *)&g_149e44e78;

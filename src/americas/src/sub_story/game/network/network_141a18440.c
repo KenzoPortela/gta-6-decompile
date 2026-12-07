@@ -21,7 +21,7 @@ uint64_t sub_141a18440(struct s_141a18440_0 *a1)
         return v1;
     }
     v3 = (uint32_t)sub_141a184b0(v2->f0x60_64);
-    if (v3 != v1) {
+    if (__builtin_expect(!!(v3 != v1), 1)) {
         v4 = v3;
     } else if ((v2->f0x99_8 & 8) != 0) {
         v5 = v2->f0x5c_32;
@@ -48,7 +48,7 @@ uint64_t sub_141a184b0(uint64_t a1)
     void *v8;
 
     v1 = *(uint32_u *)&g_1499a3ca8;
-    if (((a1 == 0) | (v1 == 0)) != 0) {
+    if (__builtin_expect(!!(((a1 == 0) | (v1 == 0)) != 0), 0)) {
         return *(uint32_u *)&g_1499a3cb8;
     }
     v2 = v1 - 1;
@@ -56,7 +56,7 @@ uint64_t sub_141a184b0(uint64_t a1)
     v4 = v2 & (uint32_t)a1;
     v5 = *(uint64_u *)(v3 + (v4 << 4));
     v6 = v5 != 0;
-    if (((v5 != a1) & v6) != 1) {
+    if (__builtin_expect(!!(((v5 != a1) & v6) != 1), 0)) {
         v7 = v6;
     } else {
         v8 = (void *)(v3 + 16);

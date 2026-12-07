@@ -21,7 +21,7 @@ int8_t class_1465c4dc0::vf4(struct s_14002dec0_36 *a2)
     struct s_14432d4c0_36 *v9;
 
     v1 = (struct s_14432d4c0_32 *)sub_144f96a30(a2->f0x80_64);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         return 0;
     }
     if (this->f0x10_32 == 0) {
@@ -64,7 +64,7 @@ struct class_14659e650 *class_1465c4dc0__vf10(void)
 
 int32_t sub_14432d580(uint32_t a1, void *a2, uint32_t a3)
 {
-    uint32_t v1, v3, v4, v7, v9, v10, v11, v12;
+    int32_t v1, v3, v4, v7, v9, v10, v11, v12;
     uint128_t v2, v6;
     void *v5, *v8;
 

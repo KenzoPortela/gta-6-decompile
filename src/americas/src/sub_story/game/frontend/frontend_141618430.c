@@ -9,7 +9,7 @@ void sub_141618430(uint64_t a1, struct s_141618430_1 *a2, struct s_141618430_2 *
     struct s_141618430_32 *v1;
 
     v1 = (struct s_141618430_32 *)a6;
-    if (a2->f0xb8_8 != 0) {
+    if (__builtin_expect(!!(a2->f0xb8_8 != 0), 0)) {
         return;
     }
     sub_141618450(a3->f0x10_64, v1->f0x10_64); return;

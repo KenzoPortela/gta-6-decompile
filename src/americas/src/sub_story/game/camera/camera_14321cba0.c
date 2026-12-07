@@ -18,7 +18,7 @@ void sub_14321cba0(struct s_14321cba0_0 *a1, struct s_14583d120_0 *a2)
     if ((uint8_t)sub_14034bc20(v2, v1, a2) != 0) {
         return;
     }
-    if (v1 == a1->f0xaa_16) {
+    if (__builtin_expect(!!(v1 == a1->f0xaa_16), 0)) {
         sub_14582c260((void *)a1 + 160, (uint64_t)v1 + 16, v1);
         v3 = a1->f0xa8_16;
         v2 = (void *)a1->f0xa0_64;
@@ -62,7 +62,7 @@ int32_t sub_14321cc60(void *a1, void *a2)
                 return 0xffffffff;
             }
             v7 = v2 == v6;
-            if (v2 == v6) {
+            if (__builtin_expect(!!(v2 == v6), 1)) {
                 return v7;
             }
         }

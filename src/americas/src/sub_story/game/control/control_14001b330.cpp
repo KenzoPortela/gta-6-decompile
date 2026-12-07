@@ -98,7 +98,7 @@ uint64_t class_1465e69a0__vf4(struct class_1465e69a0 *self, void *a2)
 
     local_98 = *(uint128_t *)(((char *)((void *)self)) + 48);
     v1 = sub_144df3e80(&local_98);
-    if ((uint8_t)v1 == 0) {
+    if (__builtin_expect(!!((uint8_t)v1 == 0), 1)) {
         v2 = (void *)self->f0x20_64;
         return VCALL(v2, 4)(v2, a2);
     }

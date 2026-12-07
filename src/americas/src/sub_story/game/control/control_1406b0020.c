@@ -24,7 +24,7 @@ void sub_1406b0060(void *a1)
     uint32_t v1;
 
     v1 = *(uint32_u *)&g_14ab56f74;
-    if (v1 == 1) {
+    if (__builtin_expect(!!(v1 == 1), 0)) {
         sub_144f2b0e0(a1); return;
     }
     if (v1 == 2) {
@@ -41,7 +41,7 @@ void sub_1406b0090(void *a1)
     uint32_t v1;
 
     v1 = *(uint32_u *)&g_14ab56f74;
-    if (v1 == 1) {
+    if (__builtin_expect(!!(v1 == 1), 0)) {
         *(uint128_t *)a1 = *(uint128_t *)&g_149e58200;
         return;
     }

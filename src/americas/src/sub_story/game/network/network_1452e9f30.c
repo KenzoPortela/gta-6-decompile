@@ -4,7 +4,7 @@
 
 int8_t sub_1452e9f30(void *a1)
 {
-    if (*(uint8_t *)(a1 + 13) != 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(a1 + 13) != 0), 1)) {
         a1 = a1 + 12;
     } else {
         if (*(uint8_t *)(a1 + 11) != 0) {

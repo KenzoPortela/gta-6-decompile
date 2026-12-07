@@ -9,9 +9,9 @@ uint64_t class_1465333d0::vf4()
     uint64_t v3, v4, v6;
 
     v1 = this->f0x10_16;
-    if (v1 != 0) {
-        v2 = (void *)this->f0x8_64;
+    if (__builtin_expect(!!(v1 != 0), 1)) {
         v3 = ((uint64_t)v1 << 3) - 8;
+        v2 = (void *)this->f0x8_64;
         v4 = 0;
         for (;;) {
             v5 = *(ptr_u *)(((char *)(v2)) + v4);

@@ -11,7 +11,7 @@ int8_t sub_141924ff0(uint64_t a1)
     v1 = *(ptr_u *)((a1 & 0xfffffffffffffff0) + 32);
     if (v1 != NULL) {
         v2 = v1->f0x1c8_32 - 3;
-        if (v2 < 2) {
+        if (__builtin_expect(!!(v2 < 2), 0)) {
             return 1;
         }
     }

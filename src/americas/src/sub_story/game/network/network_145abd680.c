@@ -5,7 +5,7 @@
 
 uint64_t sub_145abd680(struct s_145abd680_0 *a1, uint32_t a2, uint32_t a3)
 {
-    if (a2 == 2) {
+    if (__builtin_expect(!!(a2 == 2), 1)) {
         return ((uint64_t (*)(FD_ANYARGS))sub_145abd6d0)(a1, 3);
     }
     if (a2 == 4) {
@@ -15,7 +15,7 @@ uint64_t sub_145abd680(struct s_145abd680_0 *a1, uint32_t a2, uint32_t a3)
         return ((uint64_t (*)(FD_ANYARGS))sub_145abd6d0)(a1, 4);
     }
     if (a2 == 6) {
-        if (a3 == 3) {
+        if (__builtin_expect(!!(a3 == 3), 0)) {
             return ((uint64_t (*)(FD_ANYARGS))sub_145abd6d0)(a1, 2);
         }
         if ((int32_t)a1->f0x1d8_32 >= 2) {

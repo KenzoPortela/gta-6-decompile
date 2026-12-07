@@ -44,7 +44,7 @@ void sub_1401accf0(struct s_1401accf0_0 *a1, uint32_t a2, void *a3, void *a4)
         }
     }
     v16 = a1->f0xa8_16;
-    if (v16 == 0) {
+    if (__builtin_expect(!!(v16 == 0), 1)) {
         return;
     }
     v17 = (void *)a1->f0xa0_64;

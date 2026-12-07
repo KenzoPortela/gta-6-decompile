@@ -12,7 +12,7 @@ void sub_144045ee0(struct s_144045ee0_0 *a1, uint128_t a2)
     uint32_t v1;
 
     v1 = a1->f0x28_32;
-    if (v1 == 2) {
+    if (__builtin_expect(!!(v1 == 2), 0)) {
         sub_144045f40(a1, a2); return;
     }
     if (v1 == 1) {
@@ -27,7 +27,7 @@ void sub_144045f00(struct s_144045f00_0 *a1, float a2)
     float v2, v3;
 
     v1 = (void *)a1->f0x20_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = 0.0f;
     } else {
         v2 = *(float_u *)v1;
@@ -50,7 +50,7 @@ void sub_144045f40(struct s_144045f40_0 *a1, float a2)
 
     v1 = a1->f0x2c_f32 - a2;
     a1->f0x2c_f32 = v1;
-    if (0.0f >= v1) {
+    if (__builtin_expect(!!(0.0f >= v1), 0)) {
         a1->f0x2c_32 = 0;
         v2 = (struct s_144045f40_32 *)a1->f0x8_64;
         if ((uint8_t)sub_1456ac290(v2->f0x0_32) == 0) {

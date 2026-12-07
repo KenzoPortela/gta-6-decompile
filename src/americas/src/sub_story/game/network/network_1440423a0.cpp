@@ -42,7 +42,7 @@ void sub_144042420(void *a1)
     struct s_14586f6c0_0 *v1;
 
     v1 = ((struct s_140ea8b20_0 *)(*(ptr_u *)a1));
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_14586f6c0(v1);
         ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 40);
     }
@@ -78,7 +78,7 @@ int32_t sub_1440424b0(void)
 {
     struct s_140ea8f70_0 *v1;
 
-    if (*(uint64_u *)&g_1474e0030 != 0) {
+    if (__builtin_expect(!!(*(uint64_u *)&g_1474e0030 != 0), 0)) {
         sub_144042420(&g_1474e0030);
     }
     v1 = (struct s_140ea8f70_0 *)sub_144f97130(40);

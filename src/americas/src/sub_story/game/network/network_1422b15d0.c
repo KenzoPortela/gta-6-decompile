@@ -131,7 +131,7 @@ int32_t sub_1422b17c0(struct s_1422b17c0_0 *a1, uint32_t a2)
     sub_14059d3b0((void *)a1 + 80, local_58);
     a1->f0xdb_8 = 0;
     v1 = sub_14102d610(a1->f0x68_64);
-    if ((uint8_t)v1 == 0) {
+    if (__builtin_expect(!!((uint8_t)v1 == 0), 0)) {
         return v1;
     }
     return sub_1422b1990(a1, a2);
@@ -151,7 +151,7 @@ void sub_1422b1860(struct s_1422b1860_0 *a1, uint32_t a2)
 {
     struct class_1461a8ef0 *v1;
     uint128_t v2, v12, v13;
-    int32_t v3, v4, v5, v6, v7, v8;
+    uint32_t v3, v4, v5, v6, v7, v8;
     uint8_t v9;
     bool v10, v11;
     uint32_t local_50;
@@ -399,7 +399,7 @@ int32_t sub_1422b1ce0(struct s_1422b1ce0_0 *a1)
     void *v4, *v7;
     uint32_t v6;
 
-    if (a1->f0x0_32 == 0) {
+    if (__builtin_expect(!!(a1->f0x0_32 == 0), 0)) {
         v1 = 0;
     } else {
         v2 = a1->f0x10_16;

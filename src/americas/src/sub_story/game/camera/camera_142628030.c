@@ -6,7 +6,7 @@
 
 uint64_t sub_142628030(void)
 {
-    if (*(uint64_u *)&g_1476b8eb8 == (uint64_t)&g_1478cdd58) {
+    if (__builtin_expect(!!(*(uint64_u *)&g_1476b8eb8 == (uint64_t)&g_1478cdd58), 0)) {
         *(uint64_u *)&g_1476b8eb8 = 0;
         return ((uint64_t (*)(FD_ANYARGS))sub_1425f3910)();
     }

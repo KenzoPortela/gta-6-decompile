@@ -19,7 +19,7 @@ uint64_t sub_144034a00(struct s_144034a00_0 *a1, struct s_144034a00_1 *a2)
     v1 = a1->f0x0_32;
     v2 = (void *)a1->f0x10_64;
     v3 = v1 << 4;
-    if (v3 == 0) {
+    if (__builtin_expect(!!(v3 == 0), 0)) {
         v4 = 0;
     } else {
         v4 = 0;
@@ -95,8 +95,8 @@ void sub_144034bb0(struct s_144034a00_0 *a1, struct s_144034bb0_1 *a2, uint32_t 
     a2->f0x17_8 = 0;
     *(ptr_u *)&local_30[8] = a2;
     *(ptr_u *)local_20 = local_30;
-    *(ptr_u *)&local_20[8] = (void *)sub_144034c10;
     *(ptr_u *)&local_20[16] = (void *)sub_142254ff0;
+    *(ptr_u *)&local_20[8] = (void *)sub_144034c10;
     *(ptr_u *)&local_20[24] = (void *)sub_140004380;
     sub_144034a00(a1, local_20);
     return;

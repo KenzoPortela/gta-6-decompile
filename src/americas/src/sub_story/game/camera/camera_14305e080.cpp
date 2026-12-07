@@ -13,7 +13,7 @@ uint64_t sub_14305e080(struct s_14305e080_0 *a1)
     uint64_t v5;
 
     v1 = a1->f0x0_32;
-    if (v1 == 0x1ffff) {
+    if (__builtin_expect(!!(v1 == 0x1ffff), 0)) {
         return v1;
     }
     v2 = ((struct s_140001440_34 *)(*(ptr_u *)&g_14abb6918));

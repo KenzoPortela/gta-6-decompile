@@ -9,12 +9,12 @@ void sub_1403aa910(struct s_1403aa910_0 *a1)
     uint64_t v6, v7;
 
     v1 = a1->f0x40_32;
-    if (v1 != -1) {
+    if (__builtin_expect(!!(v1 != -1), 0)) {
         sub_1403aa9a0(v1);
         a1->f0x40_32 = 0xffffffff;
     }
     v2 = a1->f0x58_32;
-    if (v2 != -1) {
+    if (__builtin_expect(!!(v2 != -1), 0)) {
         sub_1403aaa60(v2);
         a1->f0x58_32 = 0xffffffff;
     }
@@ -27,7 +27,7 @@ void sub_1403aa910(struct s_1403aa910_0 *a1)
     do {
         v6 = *(uint64_u *)v4;
         v7 = *(uint64_u *)(v4 + 8);
-        if (v6 == 0) {
+        if (__builtin_expect(!!(v6 == 0), 0)) {
             ((fn_t)v7)(0, 0);
         } else {
             ((fn_t)v7)(v6, 0, 0);

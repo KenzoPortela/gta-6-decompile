@@ -12,9 +12,9 @@ void sub_1452d6390(struct s_1452d6390_0 *a1)
     struct s_1452d6390_32 *v8;
 
     v1 = a1->f0x200_32;
-    v2 = (void *)a1->f0x208_64;
     v3 = v1 << 4;
-    if (v3 == 0) {
+    v2 = (void *)a1->f0x208_64;
+    if (__builtin_expect(!!(v3 == 0), 0)) {
         v4 = 0;
     } else {
         v4 = 0;
@@ -46,7 +46,7 @@ void sub_1452d6390(struct s_1452d6390_0 *a1)
         v10 = v4 + 1;
         for (;;) {
             if (v10 >= v3) {
-                if (v10 == v3) {
+                if (__builtin_expect(!!(v10 == v3), 1)) {
                     v10 = v3;
                     break;
                 }

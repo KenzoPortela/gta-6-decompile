@@ -12,8 +12,8 @@ int32_t sub_1422dd400(struct s_1422dd400_0 *a1, uint32_t a2)
 
     v1 = atomic_add32((uint64_t)&a1->f0x18_32, 1);
     v2 = v1 + 1;
-    v3 = a1->f0x28_16;
     v4 = (void *)a1->f0x20_64;
+    v3 = a1->f0x28_16;
     v5 = v2;
     v6 = 0xfffffffe;
     for (;;) {
@@ -48,7 +48,7 @@ uint64_t sub_1422dd4b0(void *a1, uint16_t a2, uint32_t a3)
     void *v1;
     uint64_t v2, v3;
 
-    if (a2 == 0) {
+    if (__builtin_expect(!!(a2 == 0), 1)) {
         return 0;
     }
     v1 = a1;

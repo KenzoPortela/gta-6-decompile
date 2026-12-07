@@ -12,8 +12,8 @@ struct s_141dfd050_0 *sub_141dfd050(struct s_141dfd050_0 *a1)
     a1->f0x6_16 = 0;
     v1 = (void *)a1 + 24;
     a1->f0x8_64 = (uint64_t)v1;
-    a1->f0x10_64 = 0x2800000800;
     a1->f0x0_32 = 0;
+    a1->f0x10_64 = 0x2800000800;
     a1->f0x4_16 = 0;
     a1->f0x6_16 = 2048;
     v2 = 0xfffffffffffff801;

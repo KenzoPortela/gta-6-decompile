@@ -23,7 +23,7 @@ uint64_t sub_14569dad0(void *a1, void *a2, uint32_t a3)
         v6 = v6 | (*(uint128_u *)(v3 + 32) & v9);
         v7 = v7 | (*(uint128_u *)(v3 + 48) & v9);
         v10 = v8 - 1;
-        if (v8 != 1) {
+        if (__builtin_expect(!!(v8 != 1), 0)) {
             v2 = v_add32x4(v2, u128(0x100000001, 0x100000001));
             v3 = v3 + 64;
             v8 = v10;

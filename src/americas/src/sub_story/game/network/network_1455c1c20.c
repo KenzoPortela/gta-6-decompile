@@ -25,7 +25,7 @@ void sub_1455c1c20(void)
             }
         }
     }
-    if ((uint32_t)v2 == v1) {
+    if (__builtin_expect(!!((uint32_t)v2 == v1), 0)) {
         return;
     }
     v4 = *(ptr_u *)&g_148fef360;

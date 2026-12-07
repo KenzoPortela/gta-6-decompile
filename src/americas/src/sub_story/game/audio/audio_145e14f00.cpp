@@ -11,7 +11,7 @@ void class_1465fa1b0::vf15()
     void *v2, *v3;
 
     v1 = this->f0xb4_16;
-    if (v1 != 0xffff) {
+    if (__builtin_expect(!!(v1 != 0xffff), 0)) {
         v2 = *(ptr_u *)&g_14ab73aa0;
         if (v2 != NULL) {
             v3 = *(ptr_u *)(((char *)(v2)) + (uint64_t)this->f0x7e_8 * 0x8ad0 + 0x8ab8);

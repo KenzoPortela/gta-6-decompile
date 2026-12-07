@@ -15,8 +15,8 @@ void class_1465f7200::vf7(struct s_141a15e40_1 *a2)
     uint32_t v1;
 
     v1 = a2->f0x4_32;
-    if (v1 == 1609) {
-        if (a2->f0x14_16 < 0x4e20) {
+    if (__builtin_expect(!!(v1 == 1609), 1)) {
+        if (__builtin_expect(!!(a2->f0x14_16 < 0x4e20), 0)) {
             sub_141a15e90(this, 1, ((struct s_141a15f40_1 *)(((char *)((void *)a2)) + 12))); return;
         }
         sub_145806770(this, 1); return;
@@ -32,7 +32,7 @@ void class_1465f7200::vf7(struct s_141a15e40_1 *a2)
 
 int8_t sub_141a15e90(struct class_1465f7200 *a1, uint32_t a2, struct s_141a15f40_1 *a3)
 {
-    uint8_t v1, v2;
+    int8_t v1, v2;
     uint64_t v3;
     struct s_141a15e90_32 *v4;
     struct s_141a15f80_0 *v5;
@@ -48,7 +48,7 @@ int8_t sub_141a15e90(struct class_1465f7200 *a1, uint32_t a2, struct s_141a15f40
     do {
         if (!((*(uint64_u *)(((char *)((void *)a1)) + (v3 >> 6 << 3) + 8) >> (v3 & 0x3f)) & 1)) goto continue_b8;
         v5 = (struct s_141a15f80_0 *)sub_14190f130(v4, a2);
-        if (v5 == NULL) {
+        if (__builtin_expect(!!(v5 == NULL), 1)) {
             v5 = (struct s_141a15f80_0 *)sub_144f97130(80);
             if (v5 != NULL) {
                 sub_141a15f80(v5);
@@ -68,10 +68,10 @@ int8_t sub_141a15e90(struct class_1465f7200 *a1, uint32_t a2, struct s_141a15f40
 
 void sub_141a15f40(struct s_141a16030_0 *a1, struct s_141a15f40_1 *a2)
 {
-    uint32_t v1, v2;
+    int32_t v1, v2;
 
     v1 = a2->f0x0_32;
-    if (v1 < 4) {
+    if (__builtin_expect(!!(v1 < 4), 0)) {
         sub_141a15fc0(a1, a2); return;
     }
     v2 = v1 - 4;
@@ -173,7 +173,7 @@ void sub_141a16090(struct s_141a16090_0 *a1, uint128_t a2)
     v3 = a1->f0x40_f32;
     v4 = as_f32((uint32_t)((uint128_t)(uint32_t)-(int32_t)(0.0f <= v1 + 99.0f) & v2));
     v5 = f32_unordered(v3, v4);
-    if (f32_lessgreater(v3, v4) || v5) {
+    if (__builtin_expect(!!(f32_lessgreater(v3, v4) || v5), 0)) {
         a1->f0x40_f32 = v4;
         a1->f0x4a_8 = 1;
     }

@@ -4,8 +4,8 @@
 
 int8_t class_1463d19d0__vf36(uint64_t a1, int32_t a2)
 {
-    if (a2 < 653977142) {
-        if (a2 < -650884438) {
+    if (__builtin_expect(!!(a2 < 653977142), 0)) {
+        if (__builtin_expect(!!(a2 < -650884438), 0)) {
             if (a2 > -1355282390) {
                 if (a2 == -1355282389 || a2 == -872885318) {
                     return 1;
@@ -21,7 +21,7 @@ int8_t class_1463d19d0__vf36(uint64_t a1, int32_t a2)
             return 1;
         }
     } else if (a2 > 1490364733) {
-        if (a2 < 1782773758) {
+        if (__builtin_expect(!!(a2 < 1782773758), 0)) {
             if (a2 == 1490364734 || a2 == 1570943936) {
                 return 1;
             }

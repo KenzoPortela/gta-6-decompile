@@ -47,7 +47,7 @@ void class_146679790::vf2(struct s_140004ce0_1 *a2)
         ((fn_t)this->f0x228_64)(v4, this->f0x8_64, this->f0x238_32, this->f0x230_64);
         v2 = a2->f0x8_32;
     }
-    if (v2 > 16777215) {
+    if (__builtin_expect(!!(v2 > 16777215), 0)) {
         if (v2 == 16777216 || v2 == 16777218) {
             sub_144ea36a0(((struct class_146675d60 *)(this))); return;
         }

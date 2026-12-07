@@ -70,7 +70,7 @@ int32_t sub_1422cede0(uint8_t a1)
 
 int8_t sub_1422cee40(int32_t a1, int32_t a2, uint32_t a3)
 {
-    if (a3 > 5) {
+    if (__builtin_expect(!!(a3 > 5), 0)) {
         return 0;
     }
     switch ((uint64_t)a3) {

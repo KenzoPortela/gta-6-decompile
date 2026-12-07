@@ -80,7 +80,7 @@ int32_t class_1463b0070::vf21()
     local_c8 = 0xbf800000;
     sub_1418ee4b0(this, &local_c8, local_bc, 0);
     if (v2 != NULL) {
-        if (v2->f0x30_8 == 3) {
+        if (__builtin_expect(!!(v2->f0x30_8 == 3), 0)) {
             if ((uint8_t)sub_14527f5c0(v2, 1, 0, 1) != 0) {
                 v4 = (struct s_140315fb0_0 *)sub_14531ddb0(v2->f0x9c_32);
                 if (v4 != NULL) {
@@ -109,8 +109,8 @@ int32_t class_1463b0070::vf21()
                 if ((this->f0x161_8 & 4) != 0) {
                     sub_145ed0fc0(this, ((struct class_1463e5de0 *)(v2->f0x20_64)), v2->f0x9c_32);
                     v7 = v2->f0x9c_32;
-                    if ((uint8_t)sub_144e23920(v7) == 0) {
-                        if ((uint8_t)sub_144e71090(v7) == 0) {
+                    if (__builtin_expect(!!((uint8_t)sub_144e23920(v7) == 0), 0)) {
+                        if (__builtin_expect(!!((uint8_t)sub_144e71090(v7) == 0), 0)) {
                             v8 = (struct s_1418ee060_33 *)sub_144e63d10(v7);
                             if (v8 != NULL) {
                                 local_b8 = *(uint128_t *)(((char *)((void *)v2)) + 112);
@@ -138,7 +138,7 @@ int32_t class_1463b0070::vf21()
                         } else {
                             v12 = this->f0x138_32;
                             v13 = (struct s_1453d8250_0 *)sub_144eda820(v7);
-                            if (v13 == NULL) {
+                            if (__builtin_expect(!!(v13 == NULL), 0)) {
                                 v14 = 0;
                             } else {
                                 v14 = (uint32_t)sub_1453d8250(v13, 0, 0, 1);
@@ -225,7 +225,7 @@ int32_t sub_1418ee4b0(struct s_1418ee4b0_0 *a1, void *a2, void *a3, uint8_t a4)
     *(uint32_u *)a2 = 0;
     *(uint32_u *)a3 = 0x3f800000;
     v1 = (int32_t)(a1->f0xd0_32 << 7) >> 25;
-    if (v1 != 4) {
+    if (__builtin_expect(!!(v1 != 4), 0)) {
         if (v1 != 2) {
             return 0;
         }
@@ -291,7 +291,7 @@ void sub_1418ee5d0(struct class_1463b0070 *a1, struct s_142fcbd80_0 *a2, uint128
     struct s_141fed1c0_1 *v11;
 
     v1 = (struct s_1418ee5d0_32 *)sub_141778ed0(a1->f0x158_64, a1->f0x3a4_32);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         return;
     }
     v2 = (struct s_1414727a0_0 *)VCALL(v1, 105)(v1);

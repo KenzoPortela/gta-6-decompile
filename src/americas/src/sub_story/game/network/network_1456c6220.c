@@ -5,7 +5,7 @@
 uint64_t sub_1456c6220(struct s_1456c6220_0 *a1, float a2, float a3)
 {
     float v1, v3, v4, v7;
-    uint32_t v2, v5, v6;
+    int32_t v2, v5, v6;
 
     v1 = a1->f0x4_f32;
     if (!(a3 >= v1)) {

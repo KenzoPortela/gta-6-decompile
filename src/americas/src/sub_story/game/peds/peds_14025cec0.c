@@ -14,7 +14,7 @@ void sub_14025cec0(struct s_14025cec0_0 *a1)
     sub_14025cf90(a1->f0x90_8, a1->f0x9c_32);
     sub_14025cf80(a1->f0x60_32, a1->f0x91_8);
     sub_14025cfb0(a1);
-    if (a1->f0x94_8 == 1) {
+    if (__builtin_expect(!!(a1->f0x94_8 == 1), 0)) {
         v1 = (void *)a1 + 112;
         if (a1->f0x99_8 == 1) {
             sub_14025cfe0(v1);
@@ -39,7 +39,7 @@ void sub_14025cec0(struct s_14025cec0_0 *a1)
 
 void sub_14025cf80(uint32_t a1, uint8_t a2)
 {
-    if ((a2 & 1) == 0 || a1 == 0) {
+    if (__builtin_expect(!!((a2 & 1) == 0 || a1 == 0), 0)) {
         return;
     }
     sub_142b1d730(a1); return;

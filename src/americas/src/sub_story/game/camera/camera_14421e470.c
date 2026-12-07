@@ -6,7 +6,7 @@ int8_t sub_14421e470(struct s_14421e470_0 *a1, void *a2)
 {
     uint64_t v1;
 
-    if (a2 == NULL) {
+    if (__builtin_expect(!!(a2 == NULL), 1)) {
         return 0;
     }
     if (a1->f0x1e8_64 == (uint64_t)a2) {

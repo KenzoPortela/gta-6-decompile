@@ -14,7 +14,7 @@ uint64_t class_146530790::vf4(struct s_1406d7030_1 *a2)
     void *v10;
 
     v1 = (struct s_1406d7030_32 *)a2->f0x0_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = 0;
     } else {
         v3 = this->f0x8_64;

@@ -12,7 +12,7 @@ void class_1463b45c0::vf6()
         VCALL(v1, 4)(v1);
     }
     v2 = (void *)this->f0x2f8_64;
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 0)) {
         VCALL(v2, 4)(v2); return;
     }
     return;

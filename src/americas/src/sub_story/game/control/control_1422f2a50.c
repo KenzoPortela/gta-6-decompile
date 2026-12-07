@@ -12,8 +12,8 @@ struct class_1461b0f50 *sub_1422f2a50(void)
     if (v1 != NULL) {
         v1->f0x10_32 = 0;
         v1->f0x18_64 = 0;
-        v1->f0x8_64 = (uint64_t)&g_146317120;
         v1->vt = (void *)&g_1461b0f50;
+        v1->f0x8_64 = (uint64_t)&g_146317120;
         v1->f0x20_32 = 0;
     }
     return v1;
@@ -24,8 +24,8 @@ void sub_1422f2a90(uint64_t a1, struct class_1461b0f50 *a2)
     if (a2 != NULL) {
         a2->f0x10_32 = 0;
         a2->f0x18_64 = 0;
-        a2->f0x8_64 = (uint64_t)&g_146317120;
         a2->vt = (void *)&g_1461b0f50;
+        a2->f0x8_64 = (uint64_t)&g_146317120;
         a2->f0x20_32 = 0;
     }
     return;

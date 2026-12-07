@@ -28,10 +28,10 @@ void sub_142f7c5c0(void)
             v9 = *(uint32_u *)(v8->f0x28_64 + ((uint64_t)(v7 & 0x1ffff) << 2));
             if ((~v9 & v8->f0x30_32) == 0 && (v9 & 0x7fe0000) == (v7 & 0xfffe0000) && v8->f0x0_64 != 0 && *(uint32_u *)(v5 - 4) != 0) goto continue_b7;
         }
-        if (v3 != v4) {
+        if (__builtin_expect(!!(v3 != v4), 0)) {
             *(uint64_u *)v6 = *(uint64_u *)(v2 + ((uint64_t)(v4 - 1) << 3));
-            v4 = *(uint32_u *)&g_147f00c7c;
             v2 = *(ptr_u *)&g_147f00c80;
+            v4 = *(uint32_u *)&g_147f00c7c;
         }
         v10 = v4 - 1;
         *(uint32_u *)&g_147f00c7c = v10;

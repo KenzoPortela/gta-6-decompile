@@ -32,9 +32,9 @@ void sub_1407dddc0(struct s_1407dddc0_0 *a1, void *a2)
             for (;;) {
                 v14 = ctz32(v13);
                 v15 = *(uint32_u *)(v10 + ((uint64_t)v14 << 2) + 16);
-                if (v15 != -1 && v15 == v2) {
-                    v16 = v1 << 4;
+                if (__builtin_expect(!!(v15 != -1 && v15 == v2), 0)) {
                     v17 = v14 | (v9 << 4);
+                    v16 = v1 << 4;
                     if (v17 == v16) {
                         v18 = v16;
                     } else {
@@ -72,7 +72,7 @@ void sub_1407dddc0(struct s_1407dddc0_0 *a1, void *a2)
         *(uint8_t *)(v10 + v24) = v7;
         v26 = (v9 << 4) | v24;
         *(uint32_u *)&g_14a150584 = v23 + 1;
-        if (v26 == v25) {
+        if (__builtin_expect(!!(v26 == v25), 0)) {
             v27 = v25;
         } else {
             v28 = v26;

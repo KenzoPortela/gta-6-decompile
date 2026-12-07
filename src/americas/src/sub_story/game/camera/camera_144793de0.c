@@ -6,7 +6,7 @@
 
 void sub_144793de0(struct s_144793de0_0 *a1, struct s_144793de0_1 *a2, void *a3)
 {
-    uint32_t v1, v2, v7, v12, v13, v24, v25, v26, v27, v68;
+    int32_t v1, v2, v7, v12, v13, v24, v25, v26, v27, v68;
     uint64_t v3, v6, v11, v14, v15, v28, v29;
     void *v4, *v5, *v8, *v16, *v30;
     uint16_t v9, v17, v31;
@@ -19,8 +19,8 @@ void sub_144793de0(struct s_144793de0_0 *a1, struct s_144793de0_1 *a2, void *a3)
     if (v1 == 0) {
         return;
     }
-    v2 = a1->f0x0_32;
     v3 = (uint64_t)a1 + 8;
+    v2 = a1->f0x0_32;
     v4 = (void *)a1 + 12;
     v5 = (void *)a1 + 272;
     v6 = (uint64_t)a2 + (uint64_t)v1 * 48 + 16;

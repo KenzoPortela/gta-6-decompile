@@ -157,7 +157,7 @@ struct class_1461c5eb0 *sub_1423a5790(struct s_1423a5790_0 *a1, void *a2, uint32
     v2 = VCALL(&a1->f0xed8_64, 15)(((char *)((void *)a1)) + 3800);
     v3 = a1->f0x1b6c_32;
     v4 = (struct class_1461c5eb0 *)sub_144f97130(72);
-    if (v4 == NULL) {
+    if (__builtin_expect(!!(v4 == NULL), 0)) {
         return v4;
     }
     local_3c = *(uint32_u *)a2;
@@ -377,12 +377,7 @@ __regs_t sub_1423a5cb0(struct s_1423a5cb0_0 *a1)
     uint64_t v2;
 
     v1 = a1->f0x1234_32;
-    if (v1 == 0xb86613ff) {
-        if (*(uint8_t *)&g_147526eb8 != 1) {
-            return __regs(  v1,   xmm0);
-        }
-        *(uint8_t *)&g_147526eb8 = 0;
-    } else {
+    if (!(v1 == 0xb86613ff)) {
         if (v1 != 0x5926d505) {
             return __regs(  v1,   xmm0);
         }
@@ -390,6 +385,11 @@ __regs_t sub_1423a5cb0(struct s_1423a5cb0_0 *a1)
         if ((uint8_t)v2 == 0) {
             return __regs(  v2,   xmm0);
         }
+    } else {
+        if (*(uint8_t *)&g_147526eb8 != 1) {
+            return __regs(  v1,   xmm0);
+        }
+        *(uint8_t *)&g_147526eb8 = 0;
     }
     return __tailcall(sub_1423a5d10(((struct s_1423a5d10_0 *)(a1))));
 }
@@ -410,7 +410,7 @@ int32_t sub_1423a5d20(struct s_1423a5d20_0 *a1)
     uint8_t local_1c[4];
 
     v1 = a1->f0x158_32;
-    if (v1 == 2) {
+    if (__builtin_expect(!!(v1 == 2), 0)) {
         v2 = sub_143242120(((struct s_143242120_0 *)(*(uint64_u *)&g_14aae3b68)), local_20);
         v3 = v2;
         if ((uint8_t)v2 == 0) {

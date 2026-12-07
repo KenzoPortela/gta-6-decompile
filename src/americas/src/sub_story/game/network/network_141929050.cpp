@@ -7,7 +7,7 @@ int8_t class_146216120::vf23()
 {
     uint8_t v1;
 
-    if (this->f0xfb_8 != 0) {
+    if (__builtin_expect(!!(this->f0xfb_8 != 0), 0)) {
         v1 = 1;
     } else if (this->f0xfd_8 == 0) {
         v1 = this->f0xa8_32 == 1;

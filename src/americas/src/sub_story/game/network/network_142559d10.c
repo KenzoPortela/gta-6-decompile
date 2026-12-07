@@ -14,7 +14,7 @@ uint128_t sub_142559d10(uint128_t a1, uint128_t a2)
     v4 = v_select32x4(insert128(a2, (uint32_t)-(int32_t)(v2 < v3), 0, 32), insert128(0x3f000000, as_u32(v3), 0, 32), (uint128_t)as_u32(f32_min_x86(v1 * 0.5f, v2)));
     v5 = v_select32x4((uint128_t)(uint32_t)-(int32_t)!(0.0f <= v2), a2, a1);
     v6 = as_f32((uint32_t)v4) + as_f32((uint32_t)a1);
-    if (v2 >= 0.0f) {
+    if (__builtin_expect(!!(v2 >= 0.0f), 0)) {
         a1 = a2;
     }
     return v_select32x4(insert128(v4, (uint32_t)-(int32_t)(v6 < as_f32((uint32_t)v5)), 0, 32), v5, insert128(a1, as_u32(f32_min_x86(as_f32((uint32_t)a1), v6)), 0, 32));

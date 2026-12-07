@@ -109,9 +109,9 @@ struct class_1462f38f0 *class_1461b4b90::vf19(struct class_1462f38f0 *a2)
     if (a2 != NULL) {
         v3 = local_98;
         v4 = this->f0xd4_32;
-        v5 = this->f0xc0_64;
         v6 = this->f0xd0_32;
         v7 = this->f0xcc_32;
+        v5 = this->f0xc0_64;
         v8 = this->f0xc8_32;
         v9 = this->f0xdb_8;
         v10 = this->f0xda_8;
@@ -119,8 +119,8 @@ struct class_1462f38f0 *class_1461b4b90::vf19(struct class_1462f38f0 *a2)
         *(uint64_u *)local_48 = v5;
         *(uint32_u *)&local_48[8] = v4;
         *(uint64_u *)local_68 = v5;
-        *(uint32_u *)&local_68[8] = v7;
         *(uint64_u *)local_78 = v5;
+        *(uint32_u *)&local_68[8] = v7;
         *(uint32_u *)&local_78[8] = v8;
         *(uint64_u *)local_58 = v5;
         *(uint32_u *)&local_58[8] = v6;
@@ -217,13 +217,13 @@ void sub_142346000(struct class_1462f38f0 *a1)
     v2 = ((struct class_1461b47f0 *)(a1))->sub_142340c80();
     v3 = (struct s_142346000_33 *)sub_1423467c0(a1);
     v4 = (struct s_142346000_33 *)((void * (*)(FD_ANYARGS))sub_1423468a0)(a1,   &v5);
-    if (v1 == NULL || v2 == 0) {
+    if (__builtin_expect(!!(v1 == NULL || v2 == 0), 0)) {
         return;
     }
     v6 = a1->f0x6e_8;
     v7 = v6 == 2 ? v4 : v3;
     v8 = v6 == 0 ? (uint32_t)a1->f0x6d_8 : 2;
-    if ((uint8_t)v8 == 1) {
+    if (__builtin_expect(!!((uint8_t)v8 == 1), 1)) {
         v9 = *(uint32_u *)&g_149162c7c;
         local_1b8 = 6;
         v10 = 0;
@@ -629,7 +629,7 @@ void sub_142346ae0(struct class_1461b4b90 *a1)
     if (a1->f0xdc_8 != 1) {
         return;
     }
-    if (a1->f0xd8_8 != 1) {
+    if (__builtin_expect(!!(a1->f0xd8_8 != 1), 0)) {
         sub_14572a810(((struct class_1461b4740 *)(a1)));
     } else {
         sub_1422db460(((struct class_1461b4740 *)(a1)));

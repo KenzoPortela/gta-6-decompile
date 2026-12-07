@@ -20,10 +20,10 @@
 
 void sub_1417888d0(struct s_1417888d0_0 *a1)
 {
-    if (a1->f0x3a4_32 != 0) {
+    if (__builtin_expect(!!(a1->f0x3a4_32 != 0), 0)) {
         sub_141788930(a1, (void *)a1 + 224, (void *)a1 + 928, 1);
     }
-    if (a1->f0x3b4_32 != 0) {
+    if (__builtin_expect(!!(a1->f0x3b4_32 != 0), 0)) {
         sub_141788930(a1, (void *)a1 + 240, (void *)a1 + 944, 0); return;
     }
     return;
@@ -32,7 +32,7 @@ void sub_1417888d0(struct s_1417888d0_0 *a1)
 void sub_141788930(struct s_141788930_0 *a1, struct s_141788930_1 *a2, struct s_141788930_2 *a3, uint8_t a4)
 {
     uint32_t v1, v4, v7, v12, v14, v15, v18, v23, v26, v27, v29, v32, v34, v35, v37;
-    int32_t v2, v13;
+    uint32_t v2, v13;
     int64_t v3, v16, v36;
     void *v5, *v6, *v9, *v11, *v19, *v22, *v25, *v38, *v40, *v41, *v42, *v43;
     uint64_t v8, v10, v17, v20, v24, v28, v31, v39;
@@ -64,7 +64,7 @@ void sub_141788930(struct s_141788930_0 *a1, struct s_141788930_1 *a2, struct s_
         if ((uint8_t)sub_144e7ac10(v6) == 0) goto continue_b32;
         sub_144f16940(*(uint64_u *)&local_6c[12], local_6c);
         v7 = *(uint32_u *)local_6c;
-        if ((~v7 & 0xfffffff) == 0) {
+        if (__builtin_expect(!!((~v7 & 0xfffffff) == 0), 0)) {
             local_70 = 0x3fffff;
             v8 = 0x3fffff;
         } else {
@@ -161,7 +161,7 @@ void sub_141788930(struct s_141788930_0 *a1, struct s_141788930_1 *a2, struct s_
         v37 = a3->f0x4_32;
         v38 = (void *)a3->f0x8_64;
         v39 = v37 - 1;
-        if (v37 != v4) {
+        if (__builtin_expect(!!(v37 != v4), 0)) {
             v40 = v38 + v39 * 24;
             v41 = v38 + (*(uint64_u *)&local_6c[4] << 3);
             sub_140af4480(v41, v40);
@@ -175,7 +175,7 @@ void sub_141788930(struct s_141788930_0 *a1, struct s_141788930_1 *a2, struct s_
         *(uint32_u *)(v42 + 4) = 0;
         v43 = v42 + 8;
         v44 = *(ptr_u *)v43;
-        if (v44 != NULL) {
+        if (__builtin_expect(!!(v44 != NULL), 0)) {
             sub_144d9c130(v44);
         }
         *(uint32_u *)v42 = 0;

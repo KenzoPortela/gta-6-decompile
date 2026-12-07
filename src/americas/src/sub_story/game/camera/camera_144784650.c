@@ -13,7 +13,7 @@ int8_t sub_144784650(struct s_144784650_0 *a1, struct s_144784650_1 *a2)
     v2 = a1->f0x8_32;
     v3 = (uint64_t)v2 << 2;
     v4 = v1 + v3;
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 1)) {
         return v1 != v4;
     }
     v5 = *(uint32_u *)(a2->f0x48_64 + 12);

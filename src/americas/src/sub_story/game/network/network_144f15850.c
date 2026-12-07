@@ -19,7 +19,7 @@ void sub_144f15850(void)
     uint64_t rdi;
     uint64_t rbx;
     uint128_t xmm6;
-    int32_t v1;
+    uint32_t v1;
     uint64_t v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v25, v39, v41, v42, v43,
         v44, v45, v46, v47, v48, v49, v50, v51, v52, v53, v54, v55, v56, v57, v58, v59;
     uint32_t v17, v18, v20, v21, v23, v24, v27, v28, v29, v30, v31, v32, v33, v34, v35, v36, v37, v40;
@@ -49,7 +49,7 @@ void sub_144f15850(void)
     local_40 = rbx;
     local_58 = xmm6;
     v1 = *(uint32_u *)&g_149296504;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         v2 = 0;
     } else {
         v3 = (int64_t)v1 * 100 + 86;
@@ -92,7 +92,7 @@ void sub_144f15850(void)
             v20 = v19 ? 0xffffffff : v18;
             v21 = v20 >> 7;
             v22 = (uint8_t)v20 & 0x7f;
-            if ((uint32_t)v2 == 0) {
+            if (__builtin_expect(!!((uint32_t)v2 == 0), 0)) {
                 __trap("bp");
             }
             v11 = *(uint64_u *)&local_78[8];
@@ -108,7 +108,7 @@ void sub_144f15850(void)
                     v28 = (uint16_t)v27;
                     for (;;) {
                         v29 = *(uint32_u *)(v25 + ((uint64_t)ctz32(v28) << 2) + 16) & 0x3fffff;
-                        if ((uint8_t)(v29 != 0x3fffff ? (uint32_t)((v18 == v29) & *(uint8_t *)&local_78[31]) : (uint32_t)v19) != 0) {
+                        if (__builtin_expect(!!((uint8_t)(v29 != 0x3fffff ? (uint32_t)((v18 == v29) & *(uint8_t *)&local_78[31]) : (uint32_t)v19) != 0), 0)) {
                             v16 = *(uint64_u *)&local_88[8];
                             v2 = *(uint64_u *)local_88;
                             goto continue_b17;
@@ -131,19 +131,19 @@ void sub_144f15850(void)
                 *(uint32_u *)&local_78[4] = v32 + 1;
                 v34 = (v24 << 4) | v33;
                 v35 = (uint32_t)v2 << 4;
-                if (v34 == v35) {
-                    v36 = v34;
-                } else {
+                if (!(v34 == v35)) {
                     v36 = v34;
                     for (;;) {
                         if (!sub_overflow_s8(0, *(uint8_t *)((v36 & 0xf) + ((uint64_t)(v36 >> 4) * 80 + v11)))) break;
                         v37 = v36 + 1;
-                        if (v35 == v37) {
+                        if (__builtin_expect(!!(v35 == v37), 0)) {
                             v36 = v35;
                             break;
                         }
                         v36 = v37;
                     }
+                } else {
+                    v36 = v34;
                 }
                 *(uint32_u *)((uint64_t)(v36 >> 4) * 80 + v11 + ((uint64_t)(v36 & 0xf) << 2) + 16) = v17;
                 goto continue_b17;
@@ -311,7 +311,7 @@ void sub_144f15db0(struct s_144f15db0_0 *a1, struct s_144f15db0_1 *a2)
         v2 = *(uint32_u *)(a1->f0x10_64 + (v1 << 3));
         v3 = a2->f0x0_32;
         v4 = v2 & 0x3fffff;
-        if (v4 == 0x3fffff) {
+        if (__builtin_expect(!!(v4 == 0x3fffff), 0)) {
             if (v3 == 0) {
                 a1->f0x9b0_32 = a1->f0x9b0_32 + 1;
                 v5 = 1;
@@ -366,7 +366,7 @@ void sub_144f15db0(struct s_144f15db0_0 *a1, struct s_144f15db0_1 *a2)
                 v21 = v17 + (uint64_t)v20 * 80;
                 v22 = *(uint128_t *)v21;
                 v23 = movemask8x16(v_eq8x16(v22, u128(0x7f7f7f7f7f7f7f7f, 0x7f7f7f7f7f7f7f7f)));
-                if (v23 != 0) {
+                if (__builtin_expect(!!(v23 != 0), 0)) {
                     v24 = (uint16_t)v23;
                     for (;;) {
                         v25 = ctz32(v24);
@@ -440,7 +440,7 @@ void sub_144f15db0(struct s_144f15db0_0 *a1, struct s_144f15db0_1 *a2)
                 v46 = v41 + (uint64_t)v45 * 80;
                 v47 = *(uint128_t *)v46;
                 v48 = movemask8x16(v_eq8x16(v47, v_shuffle8x16(v43, v43, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
-                if (v48 != 0) {
+                if (__builtin_expect(!!(v48 != 0), 0)) {
                     v49 = (uint16_t)v48;
                     for (;;) {
                         v25 = ctz32(v49);

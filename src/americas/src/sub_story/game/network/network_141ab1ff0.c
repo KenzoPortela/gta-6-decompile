@@ -10,7 +10,7 @@ int8_t sub_141ab1ff0(int32_t a1, void *a2)
 
     *(uint8_t *)a2 = 0;
     v1 = (uint32_t)sub_141ab2050((uint32_t)a1);
-    if (v1 < 0) {
+    if (__builtin_expect(!!(v1 < 0), 0)) {
         sub_1457d1ec0(&g_146adae10, 1, 185, 0x935f991);
     } else {
         sub_145373ee0(a2, "Pr0x%08x", (uint32_t)a1);
@@ -20,8 +20,8 @@ int8_t sub_141ab1ff0(int32_t a1, void *a2)
 
 int32_t sub_141ab2050(int32_t a1)
 {
-    if (a1 > 1417422312) {
-        if (a1 == 1417422313) {
+    if (__builtin_expect(!!(a1 > 1417422312), 0)) {
+        if (__builtin_expect(!!(a1 == 1417422313), 1)) {
             return 1;
         }
         if (a1 == 2081333381) {

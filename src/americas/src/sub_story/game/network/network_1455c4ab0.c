@@ -16,7 +16,7 @@ void *sub_1455c4ab0(uint32_t a1, uint32_t a2, uint64_t a3)
         return NULL;
     }
     v2 = v1->f0xc_32;
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 1)) {
         v3 = 0;
     } else {
         v4 = (void *)v1->f0x28_64;
@@ -34,8 +34,8 @@ void *sub_1455c4ab0(uint32_t a1, uint32_t a2, uint64_t a3)
     if ((uint32_t)v3 == v2) {
         return NULL;
     }
-    v7 = (void *)v1->f0x0_64;
     v8 = v1->f0x8_32;
+    v7 = (void *)v1->f0x0_64;
     if (a3 == -1) {
         for (;;) {
             v9 = v7 + v8 * (uint32_t)v3;

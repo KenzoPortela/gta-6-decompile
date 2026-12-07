@@ -12,7 +12,7 @@ int8_t sub_1455c8d40(struct s_1455c8d40_0 *a1, uint32_t a2)
 
     v1 = a1->f0x3998_32;
     v2 = a1->f0x3994_32;
-    if (v2 >= v1) {
+    if (__builtin_expect(!!(v2 >= v1), 0)) {
         return 1;
     }
     v3 = (int64_t)v2 * 24;

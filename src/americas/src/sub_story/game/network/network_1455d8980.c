@@ -4,7 +4,7 @@
 
 int32_t sub_1455d8980(uint32_t a1, uint8_t a2)
 {
-    if (a1 == 1) {
+    if (__builtin_expect(!!(a1 == 1), 0)) {
         return a2 ^ 1;
     }
     if (a1 == 3) {

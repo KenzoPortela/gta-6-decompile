@@ -15,7 +15,7 @@ int32_t sub_14152d550(struct s_14152d550_0 *a1)
         return 0;
     }
     v1 = (void *)a1 + 124;
-    if ((uint32_t)sub_140300ce0(a1->f0x4_32, a1->f0x10_32) != 0) {
+    if (__builtin_expect(!!((uint32_t)sub_140300ce0(a1->f0x4_32, a1->f0x10_32) != 0), 0)) {
         if ((uint32_t)sub_14152d5d0(v1, 0) == 0) {
             return 0;
         }

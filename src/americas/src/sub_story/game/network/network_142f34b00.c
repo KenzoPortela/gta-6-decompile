@@ -33,8 +33,8 @@ void sub_142f34b00(struct s_142f34b00_0 *a1, void *a2, void *a3)
             *(v256_u *)local_58 = v8;
             v10 = *(v256_u *)a2;
             v11 = a2 + 16;
-            *(v256_u *)v9 = *(v256_u *)v11;
             *(v256_u *)v3 = v10;
+            *(v256_u *)v9 = *(v256_u *)v11;
             v12 = *(v256_u *)local_58;
             *(v256_u *)v11 = *(v256_u *)&local_58[16];
             *(v256_u *)a2 = v12;
@@ -62,8 +62,8 @@ void sub_142f34b00(struct s_142f34b00_0 *a1, void *a2, void *a3)
                 *(v256_u *)local_58 = v19;
                 v20 = *(v256_u *)a2;
                 v21 = a2 + 16;
-                *(v256_u *)v17 = *(v256_u *)v21;
                 *(v256_u *)v3 = v20;
+                *(v256_u *)v17 = *(v256_u *)v21;
                 v22 = *(v256_u *)local_58;
                 *(v256_u *)v21 = *(v256_u *)&local_58[16];
                 *(v256_u *)a2 = v22;
@@ -358,9 +358,9 @@ void sub_142f34b00(struct s_142f34b00_0 *a1, void *a2, void *a3)
             v102 = a2;
         } else {
             v102 = v111 - 48;
-            if (v100 == a3) {
+            if (__builtin_expect(!!(v100 == a3), 1)) {
                 v129 = v13 - 48;
-                if (v111 != v13) {
+                if (__builtin_expect(!!(v111 != v13), 0)) {
                     v130 = *(v256_u *)v102;
                     v131 = v111 - 32;
                     *(v256_u *)&local_58[16] = *(v256_u *)v131;

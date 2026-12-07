@@ -93,7 +93,7 @@ void sub_144166d90(int32_t a1, void *a2, uint32_t a3, uint8_t a4)
     v2 = a2 + ((uint64_t)(uint32_t)v1 << 3);
     v3 = *(ptr_u *)v2;
     if (v3 != NULL) {
-        if (a4 != 0) {
+        if (__builtin_expect(!!(a4 != 0), 0)) {
             sub_1457f3760(v3, v2); return;
         }
         sub_1414eb7c0(v3); return;

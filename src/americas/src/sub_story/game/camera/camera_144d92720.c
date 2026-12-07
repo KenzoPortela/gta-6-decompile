@@ -21,8 +21,8 @@ void sub_144d92720(struct s_144d92720_0 *a1, struct s_144d92720_1 *a2, void *a3,
         v3 = v2 << 3;
         v4 = *(ptr_u *)(a3 + v3);
         v5 = *(ptr_u *)(v1 + v3);
-        v6 = *(uint8_t *)v4;
         v7 = v4 + 1;
+        v6 = *(uint8_t *)v4;
         *(uint8_t *)v5 = v6;
         *(uint8_t *)(v5 + 1) = (uint8_t)((*(uint8_t *)v7 + (uint64_t)v6 * 3 + 2) >> 2);
         v8 = v5 + 2;

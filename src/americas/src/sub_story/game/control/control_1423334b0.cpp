@@ -175,8 +175,8 @@ uint64_t sub_142333780(void *a1, struct s_142333780_1 *a2)
     v4 = (struct s_14530e230_0 *)v1->f0x70_64;
     local_58 = v1->f0x108_64;
     v5 = sub_142a2a480(v4, &local_58);
-    v6 = (struct s_14530e230_0 *)v1->f0x70_64;
     local_68 = v1->f0x108_64;
+    v6 = (struct s_14530e230_0 *)v1->f0x70_64;
     v7 = as_f32((uint32_t)sub_142a2a4b0(v6, &local_68)) * v3;
     *(float_u *)local_70 = v2 * as_f32((uint32_t)v5);
     *(float_u *)&local_70[4] = v7;
@@ -198,7 +198,7 @@ struct s_14585e580_0 *sub_142333880(struct s_14530dc70_0 *a1)
     struct s_14585e580_0 *v1;
 
     v1 = (struct s_14585e580_0 *)sub_1457cf130(sub_14530dc70(a1));
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         return ((struct s_14050c330_0 *)(sub_14585e580(v1)));
     }
     return v1;

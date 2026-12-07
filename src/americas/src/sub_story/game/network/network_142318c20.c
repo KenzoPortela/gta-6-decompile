@@ -9,7 +9,7 @@ int8_t sub_142318c20(int32_t a1, uint32_t a2)
     int32_t v2;
 
     v1 = 1;
-    if (a1 != 0) {
+    if (__builtin_expect(!!(a1 != 0), 0)) {
         if (a2 != 0) {
             v2 = *(uint32_u *)&g_14ab73138 - a2;
             v1 = v2 >= a1;

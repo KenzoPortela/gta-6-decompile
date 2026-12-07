@@ -20,7 +20,7 @@ struct s_14513fe10_0 *sub_14513fe10(struct s_14513fe10_0 *a1, struct s_14513fe10
     a1->f0x8_64 = ((uint64_t)a4 << 55) | (((uint64_t)(a3 & 0xf) << 51) | ((uint64_t)a1->f0xf_8 << 56));
     sub_1400e9be0(a2, 1);
     v1 = (uint64_t)(a2->f0x0_32 & 0xfff) * 56;
-    if (*(uint16_u *)(g_149c3e1da + v1) == 4 && *(uint16_u *)(g_149c3e1d8 + v1) == 4) {
+    if (__builtin_expect(!!(*(uint16_u *)(g_149c3e1da + v1) == 4 && *(uint16_u *)(g_149c3e1d8 + v1) == 4), 0)) {
         a1->f0x8_64 = (a1->f0x8_64 & 0xff87ffffffffffff) | 0x48000000000000;
     }
     v2 = *(uint16_u *)&g_1498d26aa;
@@ -34,7 +34,7 @@ struct s_14513fe10_0 *sub_14513fe10(struct s_14513fe10_0 *a1, struct s_14513fe10
 
 int32_t sub_14513ff10(struct s_14513ff10_0 *a1)
 {
-    uint8_t v1;
+    int8_t v1;
 
     if (a1 == NULL) {
         return 0;

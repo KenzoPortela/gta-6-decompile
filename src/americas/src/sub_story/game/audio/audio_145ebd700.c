@@ -4,7 +4,7 @@
 
 void *sub_145ebd700(uint32_t a1)
 {
-    if (a1 > 4) {
+    if (__builtin_expect(!!(a1 > 4), 0)) {
         return NULL;
     }
     return *(ptr_u *)(g_1462fc408 + ((uint64_t)a1 << 3));

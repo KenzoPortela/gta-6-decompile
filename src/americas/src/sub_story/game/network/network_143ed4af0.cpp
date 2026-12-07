@@ -68,7 +68,7 @@ void class_14655e420::vf4(struct class_14655e420 *a2)
         a2->f0x80_32 = 0;
         v5 = sub_144d9c140(8, (uint64_t)v4 << 4);
         a2->f0x88_64 = v5;
-        if (v5 == 0) {
+        if (__builtin_expect(!!(v5 == 0), 1)) {
             __trap("bp");
         }
         a2->f0x80_32 = v4;
@@ -86,7 +86,7 @@ void class_14655e420::vf4(struct class_14655e420 *a2)
                 v13 = ((char *)(v12)) + 4;
                 v14 = *(uint32_u *)v13;
                 v15 = *(uint32_u *)v12;
-                if (((v15 != 0) | (v14 == 0)) != 1) {
+                if (__builtin_expect(!!(((v15 != 0) | (v14 == 0)) != 1), 0)) {
                     v16 = (void *)sub_144d9c140(1, v14);
                     v17 = ((char *)(v11)) + 8;
                     *(ptr_u *)v17 = v16;

@@ -25,8 +25,8 @@ void sub_141998d00(struct s_141998d00_0 *a1, struct s_141998d00_1 *a2)
     v9 = *(uint8_t *)v3;
     a2->f0x10_64 = (uint64_t)v5;
     a2->f0x18_32 = v9;
-    v10 = *(uint8_t *)v6;
     a2->f0x20_64 = (uint64_t)v8;
+    v10 = *(uint8_t *)v6;
     a2->f0x28_32 = v10;
     a2->f0x38_64 = (v7 == 0 ? (uint64_t)v8 : v6 + (uint64_t)v7 * 12 + 1) - (uint64_t)a1;
     return;

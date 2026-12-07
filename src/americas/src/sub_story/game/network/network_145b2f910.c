@@ -16,13 +16,13 @@ void sub_145b2f910(void)
     *(uint64_u *)&g_1499fd260 = 0;
     *(uint32_u *)&g_1499fd268 = 0;
     v1 = *(uint64_u *)&g_1499fd230;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         sub_144d9c130(v1);
     }
     *(uint64_u *)&g_1499fd230 = 0;
     *(uint32_u *)&g_1499fd238 = 0;
     v2 = *(uint64_u *)&g_1499fd220;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         sub_144d9c130(v2);
     }
     *(uint64_u *)&g_1499fd220 = 0;
@@ -35,7 +35,7 @@ void sub_145b2f9b0(void *a1, uint32_t a2)
     uint64_t v1, v2, v4;
     void *v3;
 
-    if (a2 == 0) {
+    if (__builtin_expect(!!(a2 == 0), 0)) {
         if (a1 != NULL) {
             sub_144d9c130(a1); return;
         }

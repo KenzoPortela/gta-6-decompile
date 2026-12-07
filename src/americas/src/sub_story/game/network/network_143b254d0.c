@@ -5,7 +5,7 @@
 
 uint64_t sub_143b254d0(uint32_t a1)
 {
-    uint32_t v1, v4, v9, v10;
+    int32_t v1, v4, v9, v10;
     uint64_t v2, v3, v5, v6, v8, v11;
     bool v7, v13;
     uint16_t v12;

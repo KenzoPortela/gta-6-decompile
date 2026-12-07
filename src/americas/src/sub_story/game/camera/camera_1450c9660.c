@@ -12,7 +12,7 @@ uint64_t class_1463efe40__vf3(struct class_1463efe40 *self)
     void *v3, *v6;
 
     v1 = (uint64_t)self->vt->vf5;
-    if (v1 != (uint64_t)sub_140004870) {
+    if (__builtin_expect(!!(v1 != (uint64_t)sub_140004870), 0)) {
         v1 = ((fn_t)v1)(self);
         if ((uint8_t)v1 == 0) {
             if (self->f0x30_8 != 1) {

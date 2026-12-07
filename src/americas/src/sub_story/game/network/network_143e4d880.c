@@ -15,7 +15,7 @@ int32_t sub_143e4d890(void *a1, struct s_143e4d890_1 *a2)
     void *v2;
 
     v1 = sub_143e4d8e0(a1, *(uint64_u *)a2->f0x8_64);
-    if ((uint8_t)v1 != 0) {
+    if (__builtin_expect(!!((uint8_t)v1 != 0), 0)) {
         return v1;
     }
     v2 = *(ptr_u *)a2->f0x8_64;

@@ -39,7 +39,7 @@ uint64_t sub_144613d50(struct s_144613d50_0 *a1)
             v7 = *(ptr_u *)v1;
             VCALL(v7, 1)(v7, &local_2c);
             if (local_2c == 0xde2772db) break;
-            if (v5 == 8) {
+            if (__builtin_expect(!!(v5 == 8), 0)) {
                 v1 = v6;
                 break;
             }
@@ -93,7 +93,7 @@ uint64_t sub_144613d50(struct s_144613d50_0 *a1)
             v23 = *(ptr_u *)v17;
             VCALL(v23, 1)(v23, &local_2c);
             if (local_2c == 0xde2772db) break;
-            if (v21 == 8) {
+            if (__builtin_expect(!!(v21 == 8), 0)) {
                 v17 = v22;
                 break;
             }
@@ -117,7 +117,7 @@ void *sub_144613e80(struct s_144613e80_0 *a1)
 
     v1 = (void *)a1->f0x10_64;
     v2 = a1->f0xc_32;
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 0)) {
         v3 = 0;
         v4 = v1;
     } else {
@@ -138,7 +138,7 @@ void *sub_144613e80(struct s_144613e80_0 *a1)
         v4 = v1;
         v1 = (void *)a1->f0x10_64;
     }
-    if ((uint64_t)v4 != (uint64_t)v1 + (v3 << 3)) {
+    if (__builtin_expect(!!((uint64_t)v4 != (uint64_t)v1 + (v3 << 3)), 1)) {
         return *(ptr_u *)v4;
     }
     v8 = (void *)a1->f0x20_64;

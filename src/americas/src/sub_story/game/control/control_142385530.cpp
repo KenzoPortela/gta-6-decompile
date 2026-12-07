@@ -116,7 +116,7 @@ void sub_142385700(struct s_142385700_0 *a1)
 uint64_t sub_142385730(struct s_142385730_0 *a1)
 {
     uint8_t v1;
-    uint32_t v2, v4;
+    int32_t v2, v4;
     uint64_t v3, v6, v7;
     void *v5;
 

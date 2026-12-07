@@ -21,7 +21,7 @@ int8_t sub_1455b9fd0(struct s_1455b9fd0_0 *a1, struct s_1455b9fd0_1 *a2)
                 v4 = a1->f0xd20_32;
                 v5 = a1->f0xd24_32;
                 for (;;) {
-                    if ((uint32_t)v5 == v4) {
+                    if (__builtin_expect(!!((uint32_t)v5 == v4), 0)) {
                         v6 = v4;
                         break;
                     }

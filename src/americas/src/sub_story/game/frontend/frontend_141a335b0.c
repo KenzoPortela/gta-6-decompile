@@ -7,8 +7,8 @@ int8_t sub_141a335b0(struct s_141a335b0_0 *a1)
 {
     uint8_t v1;
 
-    if (a1->f0x0_f32 > 0.0f) {
-        if (a1->f0x18_64 != 0) {
+    if (__builtin_expect(!!(a1->f0x0_f32 > 0.0f), 0)) {
+        if (__builtin_expect(!!(a1->f0x18_64 != 0), 0)) {
             v1 = 1;
         } else {
             v1 = a1->f0x10_32 > 0xffffff;

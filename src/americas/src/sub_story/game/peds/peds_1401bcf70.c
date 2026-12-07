@@ -45,10 +45,10 @@ void sub_1401bd010(uint64_t a1, uint64_t a2, uint32_t a3, uint32_t a4)
 
     v1 = (struct s_1401bd010_32 *)sub_1401bd080(a1, a4);
     sub_1408298d0((void *)v1 + 32, a2, a3);
-    if (v1->f0x24_32 != 0 || v1->f0x8_64 == 0) {
+    if (__builtin_expect(!!(v1->f0x24_32 != 0 || v1->f0x8_64 == 0), 0)) {
         return;
     }
-    if (a4 > 1) {
+    if (__builtin_expect(!!(a4 > 1), 0)) {
         sub_140993770(v1); return;
     }
     sub_140828c00(v1); return;

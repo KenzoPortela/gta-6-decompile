@@ -11,7 +11,7 @@ int8_t sub_141478bc0(struct s_141478bc0_0 *a1, struct s_141478bc0_1 *a2, uint32_
 {
     uint32_t local_1c;
 
-    if (a2 == NULL) {
+    if (__builtin_expect(!!(a2 == NULL), 0)) {
         sub_1457d1ec0(&g_146dd5b58, 1, 1146, 0xb30917a2);
     } else {
         memset(a2, 0, a3);

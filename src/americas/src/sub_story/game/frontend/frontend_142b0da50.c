@@ -40,7 +40,7 @@ int32_t sub_142b0da50(struct s_142b0da50_0 *a1, uint32_t a2)
                     v11 = v15;
                 } while (v11 != 0);
             }
-            if (movemask8x16(v_select8x16(v8, v_neg8x16(v8), v8) & v_ne8x16(v8, 0)) != 0) {
+            if (__builtin_expect(!!(movemask8x16(v_select8x16(v8, v_neg8x16(v8), v8) & v_ne8x16(v8, 0)) != 0), 1)) {
                 return 0;
             }
             v5 = v6 + 1;

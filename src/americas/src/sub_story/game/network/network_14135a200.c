@@ -6,7 +6,7 @@
 
 int32_t sub_14135a200(struct s_14135a200_0 *a1, uint32_t a2)
 {
-    int32_t v1;
+    uint32_t v1;
     void *v2, *v10;
     int64_t v3, v9, v11;
     struct s_14135a200_32 *v4;

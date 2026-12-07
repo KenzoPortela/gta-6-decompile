@@ -49,7 +49,7 @@ int32_t class_1466ff390::vf15()
     uint8_t local_58[32];
 
     v1 = (void *)this->f0x98_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = sub_14148d6e0(((struct s_140069d60_32 *)(this)));
     } else {
         v2 = VCALL(v1, 2)(v1, rdx, this);
@@ -60,13 +60,13 @@ int32_t class_1466ff390::vf15()
     }
     v4 = ((char *)((void *)this)) + 80;
     v5 = (struct s_14148cb80_32 *)sub_14503fa30(((struct s_1403805c0_0 *)(v4)));
-    if ((uint32_t)v2 == 5 || v5 == NULL) {
+    if (__builtin_expect(!!((uint32_t)v2 == 5 || v5 == NULL), 0)) {
         return v3;
     }
     v6 = v5->f0x9c_32;
     v7 = sub_14506d5a0(v6);
     v8 = this->f0xa8_32;
-    if ((uint8_t)v7 == 0) {
+    if (__builtin_expect(!!((uint8_t)v7 == 0), 0)) {
         if (((uint8_t)v8 & 1) != 0) {
             v9 = v8;
         } else {
@@ -74,9 +74,9 @@ int32_t class_1466ff390::vf15()
             sub_145100600(((struct s_1403805c0_0 *)(v4)), local_60);
             sub_14065de60(((struct s_14065de60_0 *)(*(uint64_u *)local_60)), this);
             v10 = v5->f0x9c_32;
-            if ((uint8_t)sub_14506d5a0(v10) == 0) {
+            if (__builtin_expect(!!((uint8_t)sub_14506d5a0(v10) == 0), 0)) {
                 v11 = (struct s_14148cb80_36 *)sub_140651480(((struct class_1465a8b10 *)(*(uint64_u *)&g_14ab56e30)), v5, 0x2001a, 0, 1, 5);
-                if (v11 == NULL) {
+                if (__builtin_expect(!!(v11 == NULL), 1)) {
                     v12 = 0x1ffff;
                 } else {
                     v13 = v11->f0x70_64;
@@ -188,7 +188,7 @@ int32_t class_14670d8b0::vf2(uint64_t a2, struct s_14148cf00_2 *a3)
     }
     v2 = (void *)v1->f0x8_64;
     v3 = (struct s_14148cf00_33 *)VCALL(v2, 2)(v2, &local_28);
-    if (v3->f0x68_32 != *(uint32_u *)(*(uint64_u *)&g_146dd6420 + 104)) {
+    if (__builtin_expect(!!(v3->f0x68_32 != *(uint32_u *)(*(uint64_u *)&g_146dd6420 + 104)), 0)) {
         v4 = (void *)v1->f0x8_64;
         v5 = (struct s_14148cf00_35 *)VCALL(v4, 2)(v4);
         if (v5->f0x68_32 != *(uint32_u *)(*(uint64_u *)&g_146dd6498 + 104)) {

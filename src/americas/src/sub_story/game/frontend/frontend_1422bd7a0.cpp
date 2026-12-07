@@ -125,7 +125,7 @@ uint64_t class_14619e180::vf17(struct s_1418601e0_35 *a2)
     v2 = local_14;
     v3 = ((struct s_1422bd8c0_32 *)(*(ptr_u *)(this->f0x40_64 + ((uint64_t)(v2 % v1) << 3))));
     for (; v3 != NULL; v3 = ((struct s_1422bd8c0_32 *)(v3->f0x40_64))) {
-        if (v2 == v3->f0x0_32) {
+        if (__builtin_expect(!!(v2 == v3->f0x0_32), 0)) {
             return sub_140187100(((char *)((void *)v3)) + 8);
         }
     }
@@ -237,8 +237,8 @@ void *sub_1422bdae0(struct s_1422bdae0_0 *a1, void *a2)
         v2 = v3;
     }
     v5 = *(uint32_u *)a2;
-    v6 = v5 % v2;
     v7 = (void *)a1->f0x0_64;
+    v6 = v5 % v2;
     v8 = ((struct s_1422bdae0_32 *)(*(ptr_u *)(((char *)(v7)) + (v6 << 3))));
     v9 = v8;
     while (v9 != NULL) {
@@ -275,8 +275,8 @@ void *sub_1422bdae0(struct s_1422bdae0_0 *a1, void *a2)
             v19 = v12;
         } else {
             sub_144d9c130(((uint64_t)(v7)));
-            v18 = *(uint32_u *)a2;
             v19 = a1->f0x8_32;
+            v18 = *(uint32_u *)a2;
         }
         a1->f0x0_64 = (uint64_t)v11;
         v6 = v18 % v19;
@@ -363,7 +363,7 @@ void sub_1422bddc0(struct s_1422bddc0_0 *a1, uint64_t a2)
         v5 = ((struct s_140003a10_33 *)(*(ptr_u *)(((char *)(v2)) + v4)));
         if ((uint8_t)sub_1422bdef0(v5, a2) != 0) break;
         v3 = v3 + 1;
-        if (v1 == v3) {
+        if (__builtin_expect(!!(v1 == v3), 1)) {
             return;
         }
     }
@@ -384,7 +384,7 @@ int8_t sub_1422bde60(struct s_1422bdf30_0 *a1, uint64_t a2)
     uint8_t v2;
 
     v1 = sub_1422bdf30(a1, a2);
-    if ((uint8_t)v1 != 0) {
+    if (__builtin_expect(!!((uint8_t)v1 != 0), 0)) {
         v2 = 1;
     } else {
         v2 = (uint8_t)sub_1422bdff0(((struct s_1422bdff0_0 *)(a1)), a2);
@@ -551,7 +551,7 @@ void sub_1422be120(struct s_1422bdf20_0 *a1, uint64_t a2)
     uint64_t v1;
 
     v1 = ((uint64_t)(sub_1422bdf20(a1)));
-    if (v1 == 0 || *(uint64_u *)v1 != a2) {
+    if (__builtin_expect(!!(v1 == 0 || *(uint64_u *)v1 != a2), 1)) {
         return;
     }
     sub_1422be0f0(a1, 0); return;
@@ -703,7 +703,7 @@ struct s_1422be380_0 *sub_1422be380(struct s_1422be380_0 *a1, struct s_1422be380
 
 void sub_1422be3b0(struct s_1422be3b0_0 *a1, void *a2)
 {
-    uint8_t v1;
+    int8_t v1;
     uint8_t local_10[16];
 
     v1 = a1->f0x8_8;
@@ -717,7 +717,7 @@ void sub_1422be3b0(struct s_1422be3b0_0 *a1, void *a2)
 
 void sub_1422be3f0(struct s_1422be3f0_0 *a1, void *a2)
 {
-    uint8_t v1;
+    int8_t v1;
     uint8_t local_10[16];
 
     v1 = a1->f0x8_8;
@@ -1219,7 +1219,7 @@ void class_14619e180::sub_1422bebe0(void *a2)
     void *v4;
 
     v1 = this->f0x5c_32;
-    if (v1 == this->f0x58_32) {
+    if (__builtin_expect(!!(v1 == this->f0x58_32), 0)) {
         v2 = (v1 > 1 ? v1 >> 1 : 1) + v1;
         sub_145791040(((struct s_140a7ac70_2 *)(((char *)((void *)this)) + 88)), v2);
         v3 = this->f0x5c_32;
@@ -1269,7 +1269,7 @@ void sub_1422bece0(uint32_t a1, void *a2, uint8_t a3)
 {
     struct s_1422bece0_32 *v1;
 
-    if (a3 != 0) {
+    if (__builtin_expect(!!(a3 != 0), 0)) {
         v1 = (struct s_1422bece0_32 *)sub_14583f380(a1, a2);
         if (v1 != NULL) {
             sub_1422bf210(v1->f0x2c_32, ((void *)(v1->f0x30_64)));
@@ -1286,7 +1286,7 @@ void sub_1422bed20(struct class_14619e180 *a1, uint8_t a2)
     uint8_t local_20[8];
     uint8_t local_14[4];
 
-    if (((a1 == NULL) | (a2 ^ 1)) != 0) {
+    if (__builtin_expect(!!(((a1 == NULL) | (a2 ^ 1)) != 0), 0)) {
         return;
     }
     v1 = (struct s_142a823d0_0 *)sub_140593240(a1);
@@ -1315,7 +1315,7 @@ uint64_t class_14619e180::sub_1422beda0(struct s_140004ce0_1 *a2)
     struct s_1423c2b90_0 *v7;
 
     v1 = this->f0x5c_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         this->sub_1422beed0(a2);
     } else {
         v2 = ((struct s_1422bee30_0 *)(*(ptr_u *)(this->f0x60_64 + ((uint64_t)(v1 - 1) << 3))));
@@ -1389,7 +1389,7 @@ void class_14619e180::sub_1422beed0(struct s_140004ce0_1 *a2)
         return;
     }
     v1 = a2->f0x8_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         this->sub_1422bef90();
     } else if (v1 == 1) {
         this->sub_1422befd0();

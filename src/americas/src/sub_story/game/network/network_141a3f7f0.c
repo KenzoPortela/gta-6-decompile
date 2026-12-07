@@ -10,7 +10,7 @@ void sub_141a3f7f0(void)
     struct s_141a3f7f0_32 *v1;
 
     v1 = (struct s_141a3f7f0_32 *)sub_14553e600();
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_141a3f8a0(v1->f0x0_32, v1->f0x4_32);
         sub_141a3f830(v1->f0x8_32, v1->f0xc_32); return;
     }

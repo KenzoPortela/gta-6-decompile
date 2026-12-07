@@ -71,11 +71,11 @@ struct s_143c8be90_16 *sub_143c8be90(void *a1, uint32_t a2)
     for (;;) {
         v25 = v24->f0x0_32;
         if (v25 == 0) goto continue_143c8c117;
+        v28 = *(uint32_u *)a1 - 1;
         v26 = ((v25 >> 16) ^ v25) * 0x85ebca6b;
         v27 = ((v26 >> 13) ^ v26) * 0xc2b2ae35;
-        v28 = *(uint32_u *)a1 - 1;
         v29 = ((v27 >> 16) ^ v27) & v28;
-        if (*(uint32_u *)(a1 + (v29 << 3) + 8) != 0) {
+        if (__builtin_expect(!!(*(uint32_u *)(a1 + (v29 << 3) + 8) != 0), 0)) {
             do {
                 v29 = (uint32_t)(((uint64_t)v4 + (v29 << 3) - (uint64_t)v6) >> 3) & v28;
             } while (*(uint32_u *)((void *)v6 + (v29 << 3)) != 0);
@@ -85,7 +85,7 @@ struct s_143c8be90_16 *sub_143c8be90(void *a1, uint32_t a2)
         *(uint8_t *)(v30 + 4) = v24->f0x4_8;
         v24->f0x0_32 = 0;
     continue_143c8c117:
-        if (v24 != v23) {
+        if (__builtin_expect(!!(v24 != v23), 0)) {
             v24 = (void *)v24 + 8;
         } else {
             break;

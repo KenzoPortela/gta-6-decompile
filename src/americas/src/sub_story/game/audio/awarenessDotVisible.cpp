@@ -61,7 +61,7 @@ void class_146199d60__vf8(uint64_t a1, struct s_14224e1a0_1 *a2, uint64_t a3, ui
     struct class_1463164b0 *v3;
     struct class_1463164e0 *v4;
 
-    if (a4 == 0) {
+    if (__builtin_expect(!!(a4 == 0), 1)) {
         return;
     }
     v1 = a2->f0x140_32;
@@ -94,7 +94,7 @@ int32_t class_146199d60::vf14(struct s_14052fe70_1 *a2)
     struct s_14224e240_35 *v10;
     uint64_t v13;
     struct s_144e36e50_0 *v15;
-    uint32_t v19;
+    int32_t v19;
     uint8_t local_83;
     uint8_t local_82;
     uint8_t local_81;
@@ -127,8 +127,8 @@ int32_t class_146199d60::vf14(struct s_14052fe70_1 *a2)
         v12 = 0;
     } else {
         v13 = sub_141986710(v10->f0x9c_32);
-        v14 = v1->f0x4a_8;
         v1->f0x4a_8 = v13;
+        v14 = v1->f0x4a_8;
         v11 = v14 != (uint8_t)v13;
         v12 = v13;
     }

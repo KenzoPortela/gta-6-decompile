@@ -174,7 +174,7 @@ void sub_144270810(struct class_1465bfca0 *a1)
     uint64_t v2, v3, v4;
 
     v1 = a1->f0x30_32;
-    if (v1 == 1) {
+    if (__builtin_expect(!!(v1 == 1), 1)) {
         v2 = sub_145014060(((struct s_1400095e0_32 *)(a1->f0x58_64 + 472)), 76, ((char *)((void *)a1)) + 112);
         v3 = sub_145014060(((struct s_1400095e0_32 *)(a1->f0x58_64 + 472)), 70, ((char *)((void *)a1)) + 160);
         v4 = sub_145014060(((struct s_1400095e0_32 *)(a1->f0x58_64 + 472)), 83, ((char *)((void *)a1)) + 192);
@@ -287,8 +287,8 @@ void sub_144270a40(struct class_1465bfca0 *a1, void *a2, void *a3)
         *(uint128_t *)(((char *)((void *)a1)) + 256) = *(uint128_t *)(((char *)((void *)a1)) + 288);
     } else {
         v6 = ((char *)((void *)a1)) + 256;
-        v7 = *(uint128_t *)v6;
         v8 = v4 * v4 * v3;
+        v7 = *(uint128_t *)v6;
         v9 = v8 * v3;
         v10 = f32_fma(v5, v4, 1.0f);
         v11 = *(uint128_t *)&a1->f0xf0_32;
@@ -376,8 +376,8 @@ void class_1465bfca0::deleting_dtor()
     this->vt = ((struct class_1465bfca0_vtbl *)((void *)&g_1465bfca0));
     sub_141484dd0(((struct s_140007f80_0 *)(this)));
     v1 = this->f0x20_32;
-    v2 = (void *)this->f0x28_64;
     v3 = v1 << 4;
+    v2 = (void *)this->f0x28_64;
     if (v3 == 0) {
         v4 = 0;
     } else {

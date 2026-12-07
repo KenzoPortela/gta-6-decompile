@@ -12,7 +12,7 @@ void *sub_1455c0a30(struct s_1455c0a30_0 *a1, void *a2)
     struct s_1455c0a30_32 *v4;
     void *v7;
 
-    if ((a1->f0x40_32 & 0x7f) == 4) {
+    if (__builtin_expect(!!((a1->f0x40_32 & 0x7f) == 4), 0)) {
         v1 = 0;
         *(uint128_t *)a2 = v1;
         return a2;
@@ -31,11 +31,11 @@ void *sub_1455c0a30(struct s_1455c0a30_0 *a1, void *a2)
         return a2;
     }
     v5 = *(uint32_u *)(v4->f0x28_64 + (v3 << 2));
-    if (((v5 >> 17) & 0x3ff) != v2 >> 22 || (v6 = v4->f0x30_32, (v5 & v6) != v6)) {
+    if (__builtin_expect(!!(((v5 >> 17) & 0x3ff) != v2 >> 22 || (v6 = v4->f0x30_32, (v5 & v6) != v6)), 0)) {
         v1 = 0;
     } else {
         v7 = (void *)v4->f0x0_64;
-        if (v7 == NULL) {
+        if (__builtin_expect(!!(v7 == NULL), 1)) {
             v1 = 0;
         } else {
             v8 = *(uint128_t *)(v7 + (uint32_t)v3 * v4->f0x8_32 + 80);

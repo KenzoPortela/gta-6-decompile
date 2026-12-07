@@ -11,13 +11,13 @@ void sub_141d40020(struct s_141d40020_0 *a1, uint32_t a2)
         return;
     }
     v1 = a1->f0x4_32;
-    if (v1 < 301) {
-        v2 = v1;
-    } else {
+    if (!(v1 < 301)) {
         a1->f0x4_32 = 300;
         v2 = 300;
+    } else {
+        v2 = v1;
     }
-    if (0.0f > a1->f0x14_f32) {
+    if (__builtin_expect(!!(0.0f > a1->f0x14_f32), 0)) {
         a1->f0x14_f32 = (float)v2;
     }
     if (0.0f > a1->f0x10_f32) {

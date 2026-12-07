@@ -25,7 +25,7 @@ uint64_t class_1464805c0::vf6(struct s_140007b80_0 *a2)
             v6 = a2->f0x0_64;
             v7 = a2->f0x8_64;
             v2 = ((char *)(v2)) + 8;
-            if (v6 == 0) {
+            if (__builtin_expect(!!(v6 == 0), 0)) {
                 v4 = ((fn_t)v7)(v5);
             } else {
                 v4 = ((fn_t)v7)(v6, v5);

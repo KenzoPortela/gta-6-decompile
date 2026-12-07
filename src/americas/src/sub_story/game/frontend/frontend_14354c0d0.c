@@ -41,7 +41,7 @@ int8_t sub_14354c0e0(uint32_t a1, uint8_t a2, uint8_t a3, void *a4, uint64_t a5,
         } while (v7 != 0);
     }
     v8 = *(uint16_u *)&g_1499fd248;
-    if (v8 == 0) {
+    if (__builtin_expect(!!(v8 == 0), 1)) {
         return 0;
     }
     v4 = *(ptr_u *)&g_1499fd240;

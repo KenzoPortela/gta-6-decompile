@@ -20,7 +20,7 @@ int32_t sub_1415a7d40(uint32_t a1)
 {
     uint64_t v1;
 
-    if ((uint8_t)sub_1415a7d70() != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_1415a7d70() != 0), 0)) {
         v1 = (uint32_t)sub_142246e50();
     } else {
         v1 = a1;

@@ -36,7 +36,7 @@ int8_t sub_1427ef8e0(struct s_1427ef8e0_0 *a1, uint64_t a2)
             a1->f0x408_32 = a1->f0x408_32 + 1;
             return v2;
         }
-        if (v1 == 124) {
+        if (__builtin_expect(!!(v1 == 124), 1)) {
             if ((v2 & 1) == 0) break;
             a1->f0x408_32 = a1->f0x408_32 + 1;
             return v2;

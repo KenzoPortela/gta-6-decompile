@@ -32,7 +32,7 @@ void sub_1455d45c0(void *a1, void *a2, struct s_1455d45c0_2 *a3, uint128_t a4, u
     v5 = (uint16_t)v_eq32x4(insert128(xmm0, as_u32((float)(int32_t)(uint32_t)a5), 0, 32), 0);
     v6 = v_sext16to32x8(v_shuffle16x8(v5, v5, 0, 0, 0, 0, 0, 0, 0, 0));
     v7 = and256(v3, v256(0x7fffffff7fffffff, 0x7fffffff7fffffff, 0x7fffffff7fffffff, 0x7fffffff7fffffff));
-    if (v1 < 5) {
+    if (__builtin_expect(!!(v1 < 5), 0)) {
         v8 = trunc128_256(v7);
         v9 = extract128_256(v7, 128);
     } else {
@@ -142,7 +142,7 @@ void sub_1455d45c0(void *a1, void *a2, struct s_1455d45c0_2 *a3, uint128_t a4, u
             *(uint128_u *)v19 = extract128_256(v98, 128);
             *(uint128_u *)v21 = extract128_256(v100, 128);
             a1 = a1 + 128;
-            if (v17 > 7) {
+            if (__builtin_expect(!!(v17 > 7), 0)) {
                 a2 = v39;
                 v4 = v17;
             } else {
@@ -227,8 +227,8 @@ void sub_1455d45c0(void *a1, void *a2, struct s_1455d45c0_2 *a3, uint128_t a4, u
         v148 = v_eq32x8(v147, v147);
         v149 = v144;
         do {
-            v150 = *(v256_u *)a2;
             v151 = *(v256_u *)a1;
+            v150 = *(v256_u *)a2;
             a2 = a2 + 32;
             v152 = v149 - 2;
             v153 = v_fmuladd32x8(v150, v3, v151);

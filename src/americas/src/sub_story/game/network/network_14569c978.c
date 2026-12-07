@@ -123,8 +123,8 @@ void sub_14569c978(struct s_14569c978_0 *a1, struct s_14569c978_1 *a2)
     v107 = v99 < v105;
     v108 = sbb_borrow_u64(v101, v106, v107);
     a1->f0x0_64 = v99 - v105;
-    a1->f0x8_64 = v101 - v106 - v107;
     a1->f0x10_64 = v103 - v108;
+    a1->f0x8_64 = v101 - v106 - v107;
     a1->f0x18_64 = v97 + v104 - (v105 & 0xffffffff00000001) - sbb_borrow_u64(v103, 0, v108);
     return;
 }

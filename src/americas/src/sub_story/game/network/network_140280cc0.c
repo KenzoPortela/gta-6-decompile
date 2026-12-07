@@ -6,7 +6,7 @@ void sub_140280cc0(struct s_140280cc0_0 *a1, uint128_t a2, uint32_t a3)
 {
     uint32_t v1, v2;
 
-    if (a3 == 5) {
+    if (__builtin_expect(!!(a3 == 5), 0)) {
         if (1e-6f >= f32_max_x86(as_f32((uint32_t)(a2 ^ u128(0x8000000080000000, 0x8000000080000000))), as_f32((uint32_t)a2))) {
             *(v256_u *)&a1->f0x20_64 = v256(0, 0, 0, 0);
             return;

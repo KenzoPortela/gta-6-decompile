@@ -13,11 +13,11 @@ uint64_t sub_145374c80(void *a1)
     uint64_t v1, v2;
     void *v3;
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 0)) {
         v1 = 0;
     } else {
         v2 = *(uint64_u *)(*(uint64_u *)a1 + 8);
-        if (v2 == (uint64_t)class_1465a3000__vf1) {
+        if (__builtin_expect(!!(v2 == (uint64_t)class_1465a3000__vf1), 1)) {
             v3 = (void *)&g_146cab0e0;
             return (void *)v3 == &g_146cab0e0 ? (uint64_t)a1 : 0;
         }

@@ -5,13 +5,13 @@
 void sub_144da4200(struct s_144da4200_0 *a1, uint32_t a2)
 {
     uint32_t v1;
-    int32_t v2;
+    uint32_t v2;
     struct s_144da4240_0 *v3;
 
     v1 = (a2 + 15) >> 4;
     sub_144da4240(a1, v1);
     v2 = v1 - a1->f0x14_32;
-    if (v2 >= 1) {
+    if (__builtin_expect(!!(v2 >= 1), 0)) {
         v3 = (struct s_144da4240_0 *)a1->f0x28_64;
         if (v3 != NULL) {
             sub_144da4240(v3, (uint32_t)v2); return;

@@ -9,7 +9,7 @@ void sub_141b32ff0(void *a1, uint32_t a2)
     void *v4;
 
     if (a2 == 0) {
-        if (a1 != NULL) {
+        if (__builtin_expect(!!(a1 != NULL), 0)) {
             sub_144d9c130(a1); return;
         }
         return;
@@ -19,7 +19,7 @@ void sub_141b32ff0(void *a1, uint32_t a2)
     v3 = 0;
     do {
         v4 = a1 + v3;
-        if (*(uint16_u *)(v4 + 34) != 0) {
+        if (__builtin_expect(!!(*(uint16_u *)(v4 + 34) != 0), 0)) {
             v5 = *(uint64_u *)(v4 + 24);
             if (v5 != 0) {
                 sub_144d9c130(v5);

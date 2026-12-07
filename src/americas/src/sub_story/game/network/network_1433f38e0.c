@@ -16,7 +16,7 @@ int8_t sub_1433f38e0(uint32_t a1, void *a2, uint64_t a3)
     uint8_t v1;
     uint64_t v2, v3, v4, v5;
 
-    if (a1 == 0) {
+    if (__builtin_expect(!!(a1 == 0), 0)) {
         v1 = 1;
     } else if (*(uint64_u *)*(uint64_u *)a2 == a3) {
         v1 = 0;
@@ -46,7 +46,7 @@ void sub_1433f3920(struct s_1433f3920_0 *a1, uint64_t a2, void *a3, void *a4)
     struct s_1433f3920_32 *v7;
     uint64_t v8, v9, v14;
     struct s_1433f3920_33 *v10;
-    int64_t v18, v20, v22, v23, v24;
+    uint64_t v18, v20, v22, v23, v24;
     uint8_t local_58[24];
 
     *(ptr_u *)&local_58[8] = a4;
@@ -100,7 +100,7 @@ void sub_1433f3920(struct s_1433f3920_0 *a1, uint64_t a2, void *a3, void *a4)
             v18 = a1->f0x80_64;
             v19 = v17;
             for (;;) {
-                if (v18 < 4294967296) {
+                if (__builtin_expect(!!(v18 < 4294967296), 0)) {
                     pause();
                     v18 = a1->f0x80_64;
                 } else {
@@ -135,7 +135,7 @@ int32_t sub_1433f3ab0(struct s_1433f3ab0_0 *a1, struct s_141dffd00_0 *a2)
     uint32_t v2, v3, v5, v6, v14, v16, v18;
     bool v4, v15, v20, v24;
     void *v7;
-    int64_t v17, v19, v21, v22, v23;
+    uint64_t v17, v19, v21, v22, v23;
     uint64_t local_150;
     uint64_t local_148;
     uint8_t local_140[6];
@@ -230,7 +230,7 @@ int32_t sub_1433f3ab0(struct s_1433f3ab0_0 *a1, struct s_141dffd00_0 *a2)
                 v2 = v4 ? (uint64_t)v2 : (uint64_t)v3;
                 continue;
             }
-            if ((int32_t)v1 < 1) {
+            if (__builtin_expect(!!((int32_t)v1 < 1), 0)) {
                 v5 = ((uint64_t)a1 & 0xffffffffffffff00) | 1;
             } else {
                 v6 = a1->f0x34_32;
@@ -270,7 +270,7 @@ int32_t sub_1433f3ab0(struct s_1433f3ab0_0 *a1, struct s_141dffd00_0 *a2)
             v17 = a1->f0x80_64;
             v18 = v16;
             for (;;) {
-                if (v17 < 4294967296) {
+                if (__builtin_expect(!!(v17 < 4294967296), 0)) {
                     pause();
                     v17 = a1->f0x80_64;
                 } else {

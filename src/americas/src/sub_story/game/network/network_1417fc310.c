@@ -34,7 +34,7 @@ void sub_1417fc310(struct s_1417fc310_0 *a1)
     void *v11, *v18;
     uint8_t v12, v14, v15, v17, v80;
     bool v13, v62;
-    uint32_t v19, v40, v75, v76, v79, v82;
+    int32_t v19, v40, v75, v76, v79, v82;
     uint64_t v41, v44, v47, v85;
     struct s_14026db50_1 *v42;
     struct s_144e40a00_0 *v46;
@@ -79,7 +79,7 @@ void sub_1417fc310(struct s_1417fc310_0 *a1)
     v13 = v5 > 0.0f;
     v14 = v6 > 0.0f;
     v15 = (0.0f >= v5) & v14;
-    if ((!(0.0f >= v5) | v15) != 1) {
+    if (__builtin_expect(!!((!(0.0f >= v5) | v15) != 1), 0)) {
         return;
     }
     v16 = v4 + v4;
@@ -87,7 +87,7 @@ void sub_1417fc310(struct s_1417fc310_0 *a1)
         return;
     }
     v17 = v13 & v14;
-    if (((v12 | v15 | v17) & 1) == 0) {
+    if (__builtin_expect(!!(((v12 | v15 | v17) & 1) == 0), 1)) {
         return;
     }
     if (v12 != 0) {
@@ -236,7 +236,7 @@ uint64_t sub_1417fca00(uint32_t a1)
 
 uint64_t sub_1417fca10(uint32_t a1)
 {
-    uint16_t v1;
+    int16_t v1;
     struct s_1417fca10_32 *v2, *v4;
     uint64_t v3, v5;
     void *v6;

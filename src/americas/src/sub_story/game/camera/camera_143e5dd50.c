@@ -38,7 +38,7 @@ int32_t sub_143e5dd50(uint32_t a1, void *a2, uint32_t a3)
                     v15 = v18;
                 } while (v15 != 0);
             }
-            if (movemask8x16(v_select8x16(v13, v_neg8x16(v13), v13) & v_ne8x16(v13, 0)) != 0) {
+            if (__builtin_expect(!!(movemask8x16(v_select8x16(v13, v_neg8x16(v13), v13) & v_ne8x16(v13, 0)) != 0), 1)) {
                 v1 = 0xffffffff;
                 break;
             }

@@ -21,8 +21,8 @@ void sub_141643d70(struct s_141643d70_0 *a1, struct s_141643d70_1 *a2, struct s_
 
     v1 = (struct s_141643d70_32 *)a1->f0x0_64;
     v2 = v1->f0xd0_32;
-    if ((v2 & 0x300) != 0) {
-        if ((v2 >> 25) & 1) {
+    if (__builtin_expect(!!((v2 & 0x300) != 0), 0)) {
+        if (__builtin_expect(!!((v2 >> 25) & 1), 0)) {
             v3 = 65536.0f;
         } else {
             v3 = *(float_u *)(g_146168660 + ((uint64_t)(((v2 & 0x400000) | (v1->f0xd4_32 & 0x8000)) == 0) << 2));

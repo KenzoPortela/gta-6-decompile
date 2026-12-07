@@ -23,9 +23,9 @@ uint64_t sub_141226510(struct s_141226510_0 *a1)
     uint64_t v2;
 
     v1 = a1->f0x30_8;
-    if (v1 != 2) {
+    if (__builtin_expect(!!(v1 != 2), 0)) {
         if (v1 != 1) {
-            if (v1 != 0) {
+            if (__builtin_expect(!!(v1 != 0), 0)) {
                 v2 = 0xffffffffffffffff;
             } else {
                 v2 = (int64_t)((uint64_t)a1 - *(uint64_u *)&g_147528e28) >> 7;

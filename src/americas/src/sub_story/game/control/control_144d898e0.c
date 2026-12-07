@@ -64,7 +64,7 @@ void sub_144d898e0(struct s_144d898e0_0 *a1, uint64_t a2, void *a3)
                         v8 = v7->f0x8_64;
                     } else {
                         v8 = v7->f0x8_64;
-                        if (*(uint64_u *)(v15->f0xa0_64 + 376) == a2) {
+                        if (__builtin_expect(!!(*(uint64_u *)(v15->f0xa0_64 + 376) == a2), 0)) {
                             v16 = (struct s_144d898e0_34 *)v7->f0x0_64;
                             if (v8 != 1) {
                                 v17 = (void *)v16 + v10 + 8;
@@ -85,7 +85,7 @@ void sub_144d898e0(struct s_144d898e0_0 *a1, uint64_t a2, void *a3)
                             }
                             v21 = v16->f0x8_32;
                             if ((v21 & 0x1e) >= 10) {
-                                if ((v21 >> 9) & 1) {
+                                if (__builtin_expect(!!((v21 >> 9) & 1), 0)) {
                                     sub_141a1bbd0((void *)v16 + 8);
                                 } else {
                                     sub_145282af0((void *)v16 + 8);

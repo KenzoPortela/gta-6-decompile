@@ -7,7 +7,7 @@ int32_t sub_145efc840(struct s_145efc840_0 *a1)
 {
     uint32_t v1;
 
-    if (a1 != NULL) {
+    if (__builtin_expect(!!(a1 != NULL), 0)) {
         v1 = a1->f0x8_32;
     } else {
         v1 = 0;

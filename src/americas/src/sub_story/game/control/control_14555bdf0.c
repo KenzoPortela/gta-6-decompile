@@ -12,7 +12,7 @@ int8_t sub_14555bdf0(void *a1)
     struct s_14555bdf0_32 *v3;
 
     v1 = *(uint64_u *)(*(uint64_u *)a1 + 40);
-    if (v1 != (uint64_t)sub_144df8430) {
+    if (__builtin_expect(!!(v1 != (uint64_t)sub_144df8430), 0)) {
         v2 = v1 == (uint64_t)sub_144df8430;
         if (!v2 && !v2) {
             v3 = (struct s_14555bdf0_32 *)((fn_t)v1)(a1, sub_144df8430);

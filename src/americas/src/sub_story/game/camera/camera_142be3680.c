@@ -4,7 +4,7 @@
 
 int8_t class_1463d19d0__vf13(uint64_t a1, int32_t a2)
 {
-    if (a2 < 1053014839) {
+    if (__builtin_expect(!!(a2 < 1053014839), 0)) {
         if (a2 == -1351644736 || a2 == 857010754) {
             return 1;
         }

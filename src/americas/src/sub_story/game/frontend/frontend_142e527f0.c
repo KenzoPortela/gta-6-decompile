@@ -6,7 +6,7 @@
 float sub_142e527f0(struct s_142e527f0_0 *a1, float a2, uint128_t a3)
 {
     float v1, v2, v4, v5, v6, v7;
-    uint32_t v3;
+    int32_t v3;
 
     v1 = as_f32((uint32_t)a3) + a1->f0x0_f32;
     v2 = a1->f0x4_f32;
@@ -15,8 +15,8 @@ float sub_142e527f0(struct s_142e527f0_0 *a1, float a2, uint128_t a3)
     if (!(v1 >= v2)) {
         return as_f32(v3);
     }
-    v4 = v1 - v2;
     v5 = a1->f0xc_f32;
+    v4 = v1 - v2;
     if (!(v4 > v5)) {
         v6 = v4 * 0.1f;
         return powf(v3, powf(v_select32x4(insert128(a3, (uint32_t)-(int32_t)(v6 < 0.0f), 0, 32), u128(0x3f8000003f800000, 0x3f8000003f800000), ~insert128(0x3f800000, (uint32_t)-(int32_t)(1.0f < v6), 0, 32) & insert128(0x3f800000, as_u32(1.0f - v6), 0, 32)), a1->f0x18_32));

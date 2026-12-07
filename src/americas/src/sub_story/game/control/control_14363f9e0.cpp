@@ -84,7 +84,7 @@ uint64_t class_14647e2f0::vf2(struct s_140068c00_35 *a2, struct s_140001140_32 *
         v2 = (void *)VCALL(v1, 1)(v1);
     }
     v3 = (void *)this->f0x10_64;
-    if (v3 == NULL) {
+    if (__builtin_expect(!!(v3 == NULL), 0)) {
         v4 = NULL;
     } else {
         v5 = (void *)VCALL(v3, 1)(v3);

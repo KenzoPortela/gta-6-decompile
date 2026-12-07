@@ -5,7 +5,7 @@
 
 int8_t sub_1440f6bf0(struct s_1440f6bf0_0 *a1)
 {
-    if (a1 != NULL) {
+    if (__builtin_expect(!!(a1 != NULL), 0)) {
         return a1->f0x30_8 == 2;
     }
     return 0;

@@ -18,8 +18,8 @@ void sub_14569e0de(struct s_14569e0de_0 *a1, struct s_14569e0de_1 *a2, struct s_
         v131, v135, v136, v140, v141, v144, v149, v150, v154, v155, v159, v160, v164, v165, v168, v173,
         v174, v178, v179, v183, v184, v188, v189, v192, v198, v199;
 
-    v1 = a2->f0x0_64;
     v2 = a3->f0x8_64;
+    v1 = a2->f0x0_64;
     v3 = a3->f0x0_64;
     v4 = v1 * v3;
     v5 = mulhi_u64(v1, v2);

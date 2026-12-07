@@ -8,7 +8,7 @@
 
 int8_t class_146217c00::vf38()
 {
-    if ((uint8_t)sub_141b240d0(this->f0xa0_32) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_141b240d0(this->f0xa0_32) != 0), 0)) {
         return 1;
     }
     return sub_141a570e0(this->f0xa0_32);

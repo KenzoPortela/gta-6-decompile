@@ -8,7 +8,7 @@
 uint64_t sub_142bc7d60(uint32_t a1)
 {
     struct s_142bc7d60_32 *v1;
-    uint32_t v2, v4, v6, v7, v10, v12, v13, v14, v16, v17, v19;
+    int32_t v2, v4, v6, v7, v10, v12, v13, v14, v16, v17, v19;
     void *v3, *v8, *v11, *v18;
     uint128_t v5, v9;
     struct s_142bc7d60_33 *v15;

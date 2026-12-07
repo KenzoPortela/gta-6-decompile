@@ -115,15 +115,15 @@ uint64_t sub_145718a70(uint32_t a1, void *a2, uint64_t a3)
             v9 = *(uint64_u *)v5;
             v10 = v9 != 0;
             v7 = v10;
-            if ((v10 & (v9 != a3)) == 0) {
-                if (v7 == 0) {
+            if (__builtin_expect(!!((v10 & (v9 != a3)) == 0), 1)) {
+                if (__builtin_expect(!!(v7 == 0), 0)) {
                     v5 = NULL;
                 }
                 return (uint64_t)v5;
             }
         }
     }
-    if (v7 != 0) {
+    if (__builtin_expect(!!(v7 != 0), 0)) {
         return (uint64_t)v5;
     }
     return 0;

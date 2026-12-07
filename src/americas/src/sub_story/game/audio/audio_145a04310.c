@@ -22,12 +22,12 @@ int8_t sub_145a04310(struct s_145a04310_0 *a1)
         return 0;
     }
     v2 = VCALL(a1, 8)(a1);
-    if ((uint8_t)v2 == 0) {
+    if (__builtin_expect(!!((uint8_t)v2 == 0), 0)) {
         return 0;
     }
     v3 = v1->f0x8_f32;
     v4 = v1->f0xc_f32;
-    if (v3 > 0.0f || v4 > 0.0f) {
+    if (__builtin_expect(!!(v3 > 0.0f || v4 > 0.0f), 0)) {
         v5 = *(uint64_u *)&g_14ab7ef38;
         v6 = (uint64_t)(uint32_t)v5 * 0x5cdcfaa7 + (v5 >> 32);
         *(uint64_u *)&g_14ab7ef38 = v6;

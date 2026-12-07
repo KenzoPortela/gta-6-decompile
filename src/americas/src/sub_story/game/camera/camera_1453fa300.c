@@ -11,7 +11,7 @@ uint64_t sub_1453fa300(struct s_1453fa300_0 *a1, void *a2)
     uint32_t v6;
 
     v1 = a1->f0x36_16;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 1)) {
         v2 = (void *)a1->f0x8_64;
         v3 = (void *)a1->f0x20_64;
         v4 = 0;

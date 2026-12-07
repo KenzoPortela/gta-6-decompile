@@ -8,7 +8,7 @@ uint64_t sub_14571d670(void *a1)
     uint64_t v1;
 
     v1 = VCALL(a1, 1)(a1);
-    if ((uint32_t)v1 != 0) {
+    if (__builtin_expect(!!((uint32_t)v1 != 0), 0)) {
         return v1;
     }
     sub_140e78c00(0);

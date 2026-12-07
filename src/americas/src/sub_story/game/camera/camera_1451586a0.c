@@ -7,10 +7,10 @@ float sub_1451586a0(uint32_t a1)
 {
     uint32_t v1;
 
-    if (a1 == 3) {
+    if (__builtin_expect(!!(a1 == 3), 1)) {
         return *(float_u *)&g_1492de86c;
     }
-    if (a1 == 1) {
+    if (__builtin_expect(!!(a1 == 1), 0)) {
         return *(float_u *)&g_1492de864;
     }
     if (a1 == 4) {

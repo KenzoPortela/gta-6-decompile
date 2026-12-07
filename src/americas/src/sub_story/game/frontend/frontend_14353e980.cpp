@@ -13,8 +13,8 @@ uint128_t class_14641bf50::vf9(void *a2)
     v1 = self->f0x30_32;
     v2 = ((char *)(a2)) + 48;
     v3 = *(uint128_t *)v2;
-    v4 = self->f0x34_32;
     v5 = self->f0x38_32;
+    v4 = self->f0x34_32;
     v6 = ((char *)(a2)) + 16;
     v7 = ((char *)(a2)) + 32;
     v8 = v_fmuladd32x4(v_shuffle32x4(v5, v5, 0, 0, 0, 0), *(uint128_u *)v7, v_fmuladd32x4(v_shuffle32x4(v4, v4, 0, 0, 0, 0), *(uint128_u *)v6, v_fmuladd32x4(v_shuffle32x4(v1, v1, 0, 0, 0, 0), *(uint128_u *)a2, v3)));

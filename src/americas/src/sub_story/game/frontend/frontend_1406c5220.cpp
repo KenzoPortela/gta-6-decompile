@@ -14,7 +14,7 @@ uint64_t sub_1406c5220(struct s_1406c5220_0 *a1, uint32_t a2)
     uint8_t local_30[24];
 
     v1 = sub_14530d6f0(a1);
-    if ((uint8_t)v1 != 0) {
+    if (__builtin_expect(!!((uint8_t)v1 != 0), 1)) {
         ((struct class_1461ac830 *)((struct class_1461ac830 *)local_30))->ctor(*(uint32_u *)(a1->f0x8_64 + 20), a2);
         v1 = sub_1406c5270(a1);
     }
@@ -31,7 +31,7 @@ uint64_t sub_1406c5270(struct s_1406c5270_0 *a1)
     sub_14530d770(((struct s_14530d770_0 *)(a1->f0x8_64)), local_30);
     v1 = ((uint64_t (*)(FD_ANYARGS))sub_1406c52f0)(*(uint64_u *)(a1->f0x8_64 + 48), *(uint64_u *)local_30, __noarg);
     v2 = ((struct s_140003fc0_36 *)(*(ptr_u *)&local_30[8]));
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 0)) {
         v3 = atomic_add32((uint64_t)&v2->f0x8_32, 0xffffffff);
         if (v3 == 1) {
             VCALL(v2, 1)(v2);

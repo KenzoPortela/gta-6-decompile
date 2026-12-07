@@ -12,7 +12,7 @@ void class_1461fb430::vf16(struct s_140001550_33 *a2)
     void *v3, *v4, *v8, *v13;
     uint64_t v5, v9, v10;
 
-    if (this->f0x28_32 != 1) {
+    if (__builtin_expect(!!(this->f0x28_32 != 1), 1)) {
         return;
     }
     v1 = this->f0x34_32;

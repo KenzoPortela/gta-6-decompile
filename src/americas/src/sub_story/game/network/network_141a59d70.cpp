@@ -18,7 +18,7 @@ int32_t class_146192730::sub_141a59d70(uint32_t a2)
     v3 = v2;
     v4 = (uint32_t)v1 << 2;
     for (;;) {
-        if (*(uint32_u *)v3 == a2) {
+        if (__builtin_expect(!!(*(uint32_u *)v3 == a2), 1)) {
             v5 = (uint32_t)(((uint64_t)v3 - (uint64_t)v2) >> 2);
             break;
         }
@@ -48,7 +48,7 @@ int32_t class_146192730::sub_141a59dc0(uint64_t a2)
         return 0;
     }
     v2 = v1 - 1;
-    if (v2 > (uint32_t)a2) {
+    if (__builtin_expect(!!(v2 > (uint32_t)a2), 0)) {
         v3 = (void *)this->f0x98_64;
         for (;;) {
             v4 = (uint32_t)a2 + 1;

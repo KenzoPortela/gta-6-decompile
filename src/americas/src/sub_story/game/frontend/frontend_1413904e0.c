@@ -33,14 +33,14 @@ int8_t sub_141390510(struct s_141390510_0 *a1)
     }
     v3 = (struct s_141390510_33 *)a1->f0x70_64;
     v4 = v3->f0x10_32;
-    if (v4 > -1) {
+    if (__builtin_expect(!!(v4 > -1), 0)) {
         if (*(uint64_u *)((void *)v3 + ((int64_t)v4 << 3) + 32) != 0) {
             return 0;
         }
     }
     v5 = (struct s_141390510_34 *)a1->f0x78_64;
     v6 = v5->f0x10_32;
-    if (v6 > -1) {
+    if (__builtin_expect(!!(v6 > -1), 0)) {
         v2 = *(uint64_u *)((void *)v5 + ((int64_t)v6 << 3) + 32) == 0;
     }
     return v2;

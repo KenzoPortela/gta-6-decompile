@@ -31,15 +31,15 @@ uint64_t sub_14571d090(struct class_1465ae1d0 *a1)
     uint8_t local_70[8];
 
     ((void (*)(FD_ANYARGS))sub_140e77540)(*(uint64_u *)(a1->f0x298_64 + 24),   &v1);
-    if (!(0.999999f > as_f32((uint32_t)v1))) {
+    if (__builtin_expect(!!(!(0.999999f > as_f32((uint32_t)v1))), 0)) {
         v2 = 0;
         v3 = 0.0f;
     } else if ((uint8_t)sub_14571d3c0(((struct s_1401a1ac0_32 *)(a1->f0x298_64))) == 0) {
         v2 = 0;
         v3 = 0.0f;
     } else {
-        v2 = (__clobbered_rdx & 0xffffffffffffff00) | 1;
         v3 = 1.0f;
+        v2 = (__clobbered_rdx & 0xffffffffffffff00) | 1;
     }
     v4 = (struct s_140356ce0_0 *)a1->f0x2a8_64;
     if (v4 != NULL) {
@@ -58,7 +58,7 @@ uint64_t sub_14571d090(struct class_1465ae1d0 *a1)
     sub_14501bda0(*(uint64_u *)&g_14ab77bd8, *(uint8_t *)&g_14ab7a315, local_70, *(uint16_u *)&g_14ab7a350, *(uint8_t *)&g_14ab7a352);
     v10 = *(uint32_u *)&g_14a9b3f50;
     ((uint64_t (*)(FD_ANYARGS))sub_144db8640)(sub_14501bc50(((struct s_140250010_38 *)(*(uint64_u *)local_70))), 0, v10,   &v11);
-    if (as_f32((uint32_t)v11) > 0.0f && v5->f0x0_8 == 1) {
+    if (__builtin_expect(!!(as_f32((uint32_t)v11) > 0.0f && v5->f0x0_8 == 1), 0)) {
         v7 = (uint128_t)as_u32(f32_fma(f32_min_x86(as_f32((uint32_t)v11), 1.0f), v5->f0x4_f32 + -1.0f, 1.0f) * v6);
     } else if (0.0f > as_f32((uint32_t)v11) && v5->f0x8_8 == 1) {
         v7 = (uint128_t)as_u32(f32_fma(f32_min_x86(as_f32((uint32_t)v11 ^ 0x80000000), 1.0f), v5->f0xc_f32 - v6, v6));
@@ -140,7 +140,7 @@ int32_t sub_14571d3c0(struct s_14571d3c0_0 *a1)
     if (((uint8_t (*)(FD_ANYARGS))VCALL(v3, 16))(v3)   != 0) {
         return v2;
     }
-    if (((int32_t (*)(FD_ANYARGS))VCALL(v3, 10))(v3)   > -1) {
+    if (__builtin_expect(!!(((int32_t (*)(FD_ANYARGS))VCALL(v3, 10))(v3)   > -1), 0)) {
         v4 = ((uint32_t (*)(FD_ANYARGS))VCALL(v3, 10))(v3);
         v5 = (struct s_14571d3c0_33 *)a1->f0x0_64;
     } else {
@@ -148,7 +148,7 @@ int32_t sub_14571d3c0(struct s_14571d3c0_0 *a1)
         v4 = v5->f0x1c_32;
     }
     v6 = v5->f0x20_32;
-    if ((uint32_t)sub_14014ca00(v3) >= v6) {
+    if (__builtin_expect(!!((uint32_t)sub_14014ca00(v3) >= v6), 0)) {
         if (v4 == 0) {
             return v2;
         }

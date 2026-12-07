@@ -24,7 +24,7 @@ void sub_1402038d0(void *a1, void *a2)
             v4 = v4 + 12;
         } while (v3 != v4);
     }
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         v7 = 0;
         for (;;) {
             v8 = v7 << 3;

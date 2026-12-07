@@ -7,7 +7,7 @@ int8_t sub_1455d5340(struct s_1455d5340_0 *a1)
 {
     uint8_t v1;
 
-    if (a1 != NULL) {
+    if (__builtin_expect(!!(a1 != NULL), 0)) {
         v1 = a1->f0xc0_8;
     } else {
         v1 = 0;

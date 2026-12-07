@@ -8,13 +8,13 @@ int8_t class_14652d080::vf4()
     uint32_t v1, v2;
 
     v1 = this->f0x8_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         this->f0x8_32 = 1;
         v2 = 1;
     } else {
         v2 = v1;
     }
-    if (this->f0xc_32 < v2) {
+    if (__builtin_expect(!!(this->f0xc_32 < v2), 0)) {
         this->f0xc_32 = v2;
     }
     return 1;

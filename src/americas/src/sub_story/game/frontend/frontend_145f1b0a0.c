@@ -14,7 +14,7 @@ void sub_145f1b0a0(void *a1)
     struct class_14663bde0 *v11;
 
     v1 = *(ptr_u *)a1;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return;
     }
     v2 = v1->f0x8_64;

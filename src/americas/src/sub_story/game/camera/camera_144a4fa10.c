@@ -51,7 +51,7 @@ void *sub_144a4fa10(struct s_144a4fa10_0 *a1)
         v7 = v4;
         v8 = v2;
         do {
-            if (*(uint32_u *)(v7 + 64) == 0xe0c02e41) {
+            if (__builtin_expect(!!(*(uint32_u *)(v7 + 64) == 0xe0c02e41), 1)) {
                 return v7;
             }
             v7 = v7 + 80;
@@ -62,7 +62,7 @@ void *sub_144a4fa10(struct s_144a4fa10_0 *a1)
         v10 = v2;
         for (;;) {
             if (*(uint32_u *)v9 == 0x7848bcf4) break;
-            if (v10 == 1) {
+            if (__builtin_expect(!!(v10 == 1), 0)) {
                 return NULL;
             }
             v9 = v9 + 80;
@@ -163,7 +163,7 @@ L_b15:
             v21 = atomic_add32((uint64_t)&v20->f0x10_32, 1);
         }
         v22 = (struct s_144a4fab0_34 *)a1->f0x4f8_64;
-        if (v22 != NULL) {
+        if (__builtin_expect(!!(v22 != NULL), 0)) {
             v23 = (struct s_144a4fab0_41 *)v22->f0x18_64;
             v24 = atomic_add32((uint64_t)&v22->f0x10_32, 0xffffffff);
             if (v24 == 1) {

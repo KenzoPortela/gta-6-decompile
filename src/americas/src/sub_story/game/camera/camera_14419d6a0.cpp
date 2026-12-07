@@ -111,8 +111,8 @@ void class_1465b0cc0::vf13()
     }
     ((__regs_t (*)(FD_ANYARGS))sub_144ed0ab0)(1,   &v5);
     sub_144e523e0(&local_18, (uint32_t)v5);
-    v6 = local_18;
     v7 = (struct s_14419d700_32 *)this->f0x40_64;
+    v6 = local_18;
     this->f0x24_32 = (uint32_t)sub_145a08cf0(insert128(__clobbered_xmm3, as_u32((float)(int32_t)(((uint32_t)(v6 >> 32) + (uint32_t)v6 * 0x5cfaa7) & 0x7fffff) * 1.1920929e-7f), 0, 32), v7->f0x18_32, v7->f0x1c_32);
     return;
 }
@@ -129,7 +129,7 @@ void class_1465b0cc0::vf14()
         VCALL(v1, 0)(v1, 1);
     }
     this->f0x48_64 = 0;
-    if (this->f0x18_64 != 0) {
+    if (__builtin_expect(!!(this->f0x18_64 != 0), 0)) {
         sub_140004b40(((struct s_140004b40_0 *)(&g_14abbf350)));
         v2 = (struct s_1452dfd90_0 *)this->f0x18_64;
         if (v2 != NULL) {
@@ -224,7 +224,7 @@ void sub_14419da20(struct class_1465b0cc0 *a1)
     v1 = (struct s_14419da20_32 *)sub_144f96b80();
     v2 = (struct s_14419da20_33 *)sub_144ed2680();
     v3 = *(uint32_u *)(a1->f0x60_32 != 0 ? (uint64_t)&a1->f0x60_32 : a1->f0x40_64 + 76);
-    if (v3 == 0) {
+    if (__builtin_expect(!!(v3 == 0), 0)) {
         v4 = NULL;
     } else {
         v4 = (struct s_1431a4a50_1 *)sub_14421cb00(((struct s_14026bf10_0 *)(v2)), v3);
@@ -250,7 +250,7 @@ void sub_14419da20(struct class_1465b0cc0 *a1)
                     v12 = *(uint64_u *)&g_146df5b88;
                     v13 = (uint64_t)(uint32_t)v12 * 0x5cdcfaa7 + (v12 >> 32);
                     *(uint64_u *)&g_146df5b88 = v13;
-                    if ((int32_t)f32_to_i32_trunc((float)(int32_t)((uint32_t)v13 & 0x7fff) * 0.0030517578f) >= 31) {
+                    if (__builtin_expect(!!((int32_t)f32_to_i32_trunc((float)(int32_t)((uint32_t)v13 & 0x7fff) * 0.0030517578f) >= 31), 1)) {
                         v14 = sub_1450e1d70(v8, ((void *)(sub_14411b3a0(v8))));
                         v11 = (uint32_t)v14 <= (uint32_t)sub_14421cc90(((struct s_14421cc90_0 *)(v2->f0x8_64)), v2->f0x278_32) ? (uint32_t)v14 : 0;
                         v6 = (struct class_1466408a0 *)a1->f0x40_64;

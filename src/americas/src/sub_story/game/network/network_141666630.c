@@ -21,14 +21,14 @@ uint64_t sub_141666630(struct s_141666630_0 *a1)
     v4 = v2 == 0;
     if ((v4 | (v1 != 0)) == 0) {
         v5 = a1->f0x40_32;
-        if (v5 > 2) {
+        if (__builtin_expect(!!(v5 > 2), 0)) {
             v6 = 0xa56b09f2;
         } else {
             v6 = *(uint32_u *)(g_1461fcae4 + ((uint64_t)v5 << 2));
         }
         return v6;
     }
-    if ((v4 | v3) != 0) {
+    if (__builtin_expect(!!((v4 | v3) != 0), 0)) {
         return 0xc9206cac;
     }
     return sub_1416666b0(a1->f0x1c_32, a1->f0x28_32);
@@ -41,7 +41,7 @@ uint64_t sub_1416666b0(uint32_t a1, uint32_t a2)
 
     v1 = a1 ^ 2;
     v2 = a2 ^ 1;
-    if ((v1 | v2) == 0) {
+    if (__builtin_expect(!!((v1 | v2) == 0), 1)) {
         v3 = 0x2da8d93a;
     } else {
         v4 = a1 ^ 1;

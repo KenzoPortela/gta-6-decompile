@@ -12,7 +12,7 @@ void sub_144991b60(void *a1, struct s_1450169f0_0 *a2)
     struct s_144991b60_32 *v1;
 
     v1 = (struct s_144991b60_32 *)sub_144991bb0();
-    if (((v1 == NULL) | (a2 == NULL)) != 0) {
+    if (__builtin_expect(!!(((v1 == NULL) | (a2 == NULL)) != 0), 0)) {
         *(uint32_u *)a1 = 0;
         return;
     }

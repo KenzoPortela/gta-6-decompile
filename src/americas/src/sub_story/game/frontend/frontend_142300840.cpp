@@ -100,7 +100,7 @@ void sub_1423009e0(double a1, uint128_t a2, void *a3, float a4, uint64_t a5, uin
     }
     v3 = (void *)a6;
     v4 = a5;
-    if ((v1 & 0xfffffffe) == 2) {
+    if (__builtin_expect(!!((v1 & 0xfffffffe) == 2), 1)) {
         a2 = insert128(a2, as_u64(as_f64((uint64_t)a2) + *(double_u *)a3), 0, 64);
     }
     *(uint64_u *)&local_48[16] = 0;
@@ -192,8 +192,8 @@ void sub_142300c40(uint32_t a1, struct s_142300c40_1 *a2, void *a3, float a4, ui
     v1 = ((struct s_141b714b0_0 *)(*(ptr_u *)&g_149e24db8));
     sub_14047e790(v1, &local_7c, a1);
     sub_14047e790(v1, &local_80, a2->f0x18_32);
-    v2 = local_7c;
     v3 = local_80;
+    v2 = local_7c;
     v4 = v2 >> 24;
     v5 = (v2 >> 16) & 0xff;
     v6 = v2 & 0xff;
@@ -211,8 +211,8 @@ void sub_142300c40(uint32_t a1, struct s_142300c40_1 *a2, void *a3, float a4, ui
         v13 = (uint64_t)local_78;
     } else {
         sub_14047e790(v1, &local_84, *(uint32_u *)a3);
-        v14 = local_84;
         *(uint128_t *)local_78 = 0;
+        v14 = local_84;
         *(uint64_u *)&local_78[16] = 0;
         v15 = v14 >> 16;
         v16 = v14 >> 8;

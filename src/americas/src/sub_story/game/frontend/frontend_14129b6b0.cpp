@@ -39,7 +39,7 @@ float sub_14129b730(struct s_14129b730_0 *a1)
 
     v1 = a1->f0x8_f32;
     v2 = a1->f0xc_f32;
-    if (v1 > v2) {
+    if (__builtin_expect(!!(v1 > v2), 0)) {
         a1->f0x8_f32 = v2;
         a1->f0xc_f32 = v1;
     }

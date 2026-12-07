@@ -13,7 +13,7 @@ uint64_t sub_141b6fba0(struct s_141b6fba0_0 *a1)
 
     v1 = a1->f0x9c_32;
     v2 = (uint64_t)((v1 >> 17) & 0x1f) * 568;
-    if (*(uint32_u *)(g_14abbf3c4 + v2) != 0) {
+    if (__builtin_expect(!!(*(uint32_u *)(g_14abbf3c4 + v2) != 0), 0)) {
         return sub_145806b80(g_14abbf3b0 + v2, a1, v1);
     }
     return 0;

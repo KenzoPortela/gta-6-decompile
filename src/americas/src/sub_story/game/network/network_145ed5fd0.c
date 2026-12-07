@@ -24,7 +24,7 @@ int32_t sub_145ed5fd0(uint32_t a1, void *a2, uint32_t a3, uint32_t a4)
         v9 = a2 + (uint64_t)v8 * 464;
         v10 = *(uint128_t *)v9;
         v11 = movemask8x16(v_eq8x16(v10, v_shuffle8x16(v6, v6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
-        if (v11 != 0) {
+        if (__builtin_expect(!!(v11 != 0), 0)) {
             v12 = (uint16_t)v11;
             for (;;) {
                 v13 = ctz32(v12);

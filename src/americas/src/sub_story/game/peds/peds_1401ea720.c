@@ -14,7 +14,7 @@ void sub_1401ea720(struct s_1401ea720_0 *a1, struct s_1401ea720_1 *a2, uint8_t a
     }
     v1 = (struct s_1401ea720_1 *)a1->f0x200_64;
     if (v1 == NULL) {
-        if (a2 == NULL) {
+        if (__builtin_expect(!!(a2 == NULL), 0)) {
             a1->f0x200_64 = (uint64_t)a2;
             return;
         }

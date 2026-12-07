@@ -10,7 +10,7 @@ int32_t sub_1414d2170(uint32_t a1, void *a2, struct s_1414d2170_2 *a3, uint8_t a
     uint128_t v9, v13;
 
     v1 = a5;
-    if (*(uint32_u *)(a2 + 4) > a1) {
+    if (__builtin_expect(!!(*(uint32_u *)(a2 + 4) > a1), 0)) {
         v2 = *(uint32_u *)(a2 + ((uint64_t)a1 << 2) + 8);
         if (v2 != 0 && ((v2 != 3) | v1) != 0) {
             return v2;
@@ -23,8 +23,8 @@ int32_t sub_1414d2170(uint32_t a1, void *a2, struct s_1414d2170_2 *a3, uint8_t a
     if (v3 == 0) {
         return sub_1414d2270(a1, a4);
     }
-    v4 = a1 * 0x85ebca6b;
     v5 = (void *)a3->f0x188_64;
+    v4 = a1 * 0x85ebca6b;
     v6 = v3 - 1;
     v7 = ((v4 >> 13) ^ v4) * 0xc2b2ae35;
     v8 = (v7 >> 16) ^ v7;
@@ -41,11 +41,11 @@ int32_t sub_1414d2170(uint32_t a1, void *a2, struct s_1414d2170_2 *a3, uint8_t a
                 v16 = ctz32(v15);
                 if (*(uint32_u *)(v12 + ((uint64_t)v16 << 3) + 16) != a1) goto continue_1414d2228;
                 v17 = (v11 << 4) | v16;
-                if (v17 == -1) {
+                if (__builtin_expect(!!(v17 == -1), 1)) {
                     return sub_1414d2270(a1, a4);
                 }
                 v18 = *(uint32_u *)(v5 + (uint64_t)(v17 >> 4) * 144 + ((uint64_t)(v16 & 0xf) << 3) + 20);
-                if (v18 == 0) {
+                if (__builtin_expect(!!(v18 == 0), 1)) {
                     return sub_1414d2270(a1, a4);
                 }
                 if (v1 != 0) {
@@ -82,8 +82,8 @@ int32_t sub_1414d2270(uint32_t a1, uint8_t a2)
         v2 = a1 * 0x85ebca6b;
         v3 = v1 - 1;
         v4 = ((v2 >> 13) ^ v2) * 0xc2b2ae35;
-        v5 = (v4 >> 16) ^ v4;
         v6 = *(ptr_u *)&g_149e43e60;
+        v5 = (v4 >> 16) ^ v4;
         v7 = (uint8_t)v5 & 0x7f;
         v8 = v5 >> 7;
         for (;;) {
@@ -122,8 +122,8 @@ int32_t sub_1414d2270(uint32_t a1, uint8_t a2)
         v20 = a1 * 0x85ebca6b;
         v21 = v19 - 1;
         v22 = ((v20 >> 13) ^ v20) * 0xc2b2ae35;
-        v23 = (v22 >> 16) ^ v22;
         v6 = *(ptr_u *)&g_149e43e70;
+        v23 = (v22 >> 16) ^ v22;
         v24 = (uint8_t)v23 & 0x7f;
         v25 = v23 >> 7;
         for (;;) {

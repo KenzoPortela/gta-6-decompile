@@ -13,7 +13,7 @@ int32_t class_14652df90::vf4()
 
     v1 = ((struct s_140948260_0 *)(*(ptr_u *)&g_14a9e9058));
     v2 = v1->f0x80_32;
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 0)) {
         v3 = 0;
     } else {
         v4 = this->f0x6128_32;

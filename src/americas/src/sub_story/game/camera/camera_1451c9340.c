@@ -12,7 +12,7 @@ void sub_1451c9340(struct s_1451c9340_0 *a1, uint32_t a2, uint64_t a3)
     v1 = a2 & 0x3fffff;
     v2 = v1 != 0x3fffff ? v1 : 0xffffffff;
     *(uint16_u *)(a1->f0x18_64 + ((uint64_t)v2 << 1)) = (uint32_t)a3 << 9;
-    if (a1->f0x24_8 == 1) {
+    if (__builtin_expect(!!(a1->f0x24_8 == 1), 0)) {
         v3 = (void *)(((uint64_t)v2 << 2) + a1->f0x30_64);
     } else {
         v4 = a1->f0x40_64 + (uint64_t)v2 * 12;

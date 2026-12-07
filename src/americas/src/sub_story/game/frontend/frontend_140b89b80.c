@@ -8,7 +8,7 @@ int8_t sub_140b89b80(void *a1)
     uint8_t v1;
     uint64_t v2;
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 0)) {
         v1 = 0;
     } else {
         v2 = VCALL(a1, 11)(a1, rdx, 0);

@@ -88,7 +88,7 @@ uint64_t sub_1427daba0(void)
     sub_144ec8b40();
     v1 = (struct s_1427daba0_32 *)sub_144ec8b50();
     v2 = sub_14006e5d0(((struct s_1400262f0_0 *)(v1->f0x20_64)), v1->f0x28_16, 0xbaab6434);
-    if ((uint8_t)v2 == 0) {
+    if (__builtin_expect(!!((uint8_t)v2 == 0), 0)) {
         v3 = ((struct class_146195790 *)(*(ptr_u *)&g_14aad3ce0));
         return v3->vt->vf14(v3, 1);
     }

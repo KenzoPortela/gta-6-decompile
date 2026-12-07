@@ -27,7 +27,7 @@ int32_t sub_140f5eb70(struct s_140f5eb70_0 *a1, uint32_t a2)
 {
     uint64_t v1;
 
-    if (a1 != NULL) {
+    if (__builtin_expect(!!(a1 != NULL), 0)) {
         v1 = sub_1403010a0(a1->f0x20_64, a1->f0x28_16, a2);
         if (v1 != 0) {
             return sub_140f5ebb0(*(uint64_u *)&g_149dc5c30, *(uint32_u *)v1);
@@ -51,7 +51,7 @@ int32_t sub_140f5ebb0(struct s_140f5ebb0_0 *a1, uint32_t a2)
         v2 = (void *)a1->f0x40_64;
         v3 = 0;
         for (;;) {
-            if (*(uint32_u *)v2 == a2) {
+            if (__builtin_expect(!!(*(uint32_u *)v2 == a2), 0)) {
                 return v3;
             }
             v3 = v3 + 1;

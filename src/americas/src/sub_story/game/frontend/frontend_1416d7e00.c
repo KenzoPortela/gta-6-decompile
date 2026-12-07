@@ -19,7 +19,7 @@ void sub_1416d7e00(struct class_1466314a8 *a1, uint32_t a2, uint8_t a3)
     v1 = *(ptr_u *)&g_14abcc310;
     v2 = (uint32_t)(uint16_t)a2 << 3;
     v3 = (void *)(uint64_t)v1->vt;
-    if (a3 != 0) {
+    if (__builtin_expect(!!(a3 != 0), 0)) {
         v4 = ((struct class_14663bde0_vtbl *)v3)->vf10__purecall(v1, v2, 0);
     } else {
         v4 = ((struct class_14663bde0_vtbl *)v3)->vf14__purecall(v1, a1, v2, 0);
@@ -28,7 +28,7 @@ void sub_1416d7e00(struct class_1466314a8 *a1, uint32_t a2, uint8_t a3)
         return;
     }
     v5 = a1->f0x20_64;
-    if (v5 != 0) {
+    if (__builtin_expect(!!(v5 != 0), 0)) {
         v6 = a1->f0x1c_32;
         v7 = (uint16_t)a2 >= (uint16_t)v6 ? v6 : a2;
         if (v7 != 0) {

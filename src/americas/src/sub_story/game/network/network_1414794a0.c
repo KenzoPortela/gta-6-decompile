@@ -22,7 +22,7 @@ void sub_1414794a0(struct s_1414794a0_0 *a1, uint32_t a2)
     do {
         v5 = (void *)a1->f0x18_64;
         v6 = *(ptr_u *)(v5 + (v3 << 3));
-        if (v6->f0x90_32 == 3) {
+        if (__builtin_expect(!!(v6->f0x90_32 == 3), 0)) {
             sub_141479530(v6, *(uint64_u *)(v5 + (v2 << 3)));
             v4 = a1->f0x14_32;
         }
@@ -45,7 +45,7 @@ void sub_1414794a0(struct s_1414794a0_0 *a1, uint32_t a2)
 
 void sub_141479530(struct s_141479530_0 *a1, uint64_t a2)
 {
-    if (a1->f0xb0_64 == a2) {
+    if (__builtin_expect(!!(a1->f0xb0_64 == a2), 0)) {
         a1->f0xb0_64 = 0;
         a1->f0x310_8 = 1;
         a1->f0x360_8 = 1;

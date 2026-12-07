@@ -34,7 +34,7 @@ void sub_145888610(struct s_145888610_0 *a1)
     struct s_142e88e30_0 *v1;
 
     v1 = (struct s_142e88e30_0 *)a1->f0x8_64;
-    if (v1 != NULL && a1->f0x0_64 != 0) {
+    if (__builtin_expect(!!(v1 != NULL && a1->f0x0_64 != 0), 0)) {
         sub_142e88e30(v1);
         sub_141511bd0(a1, 17); return;
     }

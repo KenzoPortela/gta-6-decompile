@@ -20,7 +20,7 @@ int32_t class_1463b72e0::vf3()
     uint32_t v2;
 
     v1 = this->f0x15e_8;
-    if (v1 > -1) {
+    if (__builtin_expect(!!(v1 > -1), 0)) {
         v2 = v1;
     } else {
         v2 = *(uint32_u *)(this->f0x150_64 + 172);

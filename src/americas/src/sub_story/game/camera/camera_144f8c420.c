@@ -25,7 +25,7 @@ int8_t sub_144f8c440(struct s_144f8c440_0 *a1)
         v4 = *(uint64_u *)(a1->f0x0_64 + 24);
         v5 = v4 == (uint64_t)sub_14503f490;
         v6 = (v4 == (uint64_t)sub_140004870) | v5;
-        if (v6 == 0) {
+        if (__builtin_expect(!!(v6 == 0), 0)) {
             ((fn_t)v4)(a1, v5, v6,   &v4);
         }
         a1->f0x19_8 = 1;

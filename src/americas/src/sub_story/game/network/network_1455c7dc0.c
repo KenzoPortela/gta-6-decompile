@@ -15,8 +15,8 @@ void sub_1455c7dc0(void *a1, void *a2, uint64_t a3, uint32_t a4)
     v1 = (uint64_t)local_98 & 0xffffffffffffffe0;
     v2 = a4 & 7;
     v3 = a4 > 7;
-    if (v3 || v2 == 0) {
-        if (v3) {
+    if (__builtin_expect(!!(v3 || v2 == 0), 0)) {
+        if (__builtin_expect(!!(v3), 1)) {
             v4 = a3 << 1;
             v5 = a3 << 3;
             v6 = (uint32_t)(a3 * 3);
@@ -37,7 +37,7 @@ void sub_1455c7dc0(void *a1, void *a2, uint64_t a3, uint32_t a4)
                 v17 = a2 + ((uint64_t)v11 << 1);
                 __unknown("unlifted vcvtph2ps",   v_shuffle64x2(v_shuffle32x4(v_shuffle16x8(insert128(v13, *(uint16_u *)v17, 0, 16), insert128(v13, *(uint16_u *)(v17 + ((uint64_t)(uint32_t)a3 << 1)), 0, 16), 0, 8, 1, 9, 2, 10, 3, 11), v_shuffle16x8(insert128(v13, *(uint16_u *)(v17 + ((uint64_t)v4 << 1)), 0, 16), insert128(v13, *(uint16_u *)(v17 + (v6 << 1)), 0, 16), 0, 8, 1, 9, 2, 10, 3, 11), 0, 4, 1, 5), v_shuffle32x4(v_shuffle16x8(insert128(v13, *(uint16_u *)(v17 + (*(uint64_u *)v10 << 1)), 0, 16), insert128(v13, *(uint16_u *)(v17 + (*(uint64_u *)v9 << 1)), 0, 16), 0, 8, 1, 9, 2, 10, 3, 11), v_shuffle16x8(insert128(v13, *(uint16_u *)(v17 + (*(uint64_u *)v7 << 1)), 0, 16), insert128(v13, *(uint16_u *)(v17 + (v8 << 1)), 0, 16), 0, 8, 1, 9, 2, 10, 3, 11), 0, 4, 1, 5), 0, 2),   &v18,   &v19);
                 v20 = v_fadd32x8(concat256_128(v14, v13), concat256_128(v18, v19));
-                if (v12 != 1) {
+                if (__builtin_expect(!!(v12 != 1), 0)) {
                     v11 = v15;
                     v12 = v16;
                     v13 = trunc128_256(v20);

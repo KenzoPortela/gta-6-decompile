@@ -14,10 +14,10 @@ void sub_141642390(struct s_14167eb70_0 *a1, uint8_t a2, uint64_t a3, uint64_t a
     v1 = a6;
     v2 = a5;
     sub_141642410(((struct class_1461f6018 *)(local_e0)), a2, a3, a4, a7);
-    if (((uint8_t)v1 & 1) != 0) {
+    if (__builtin_expect(!!(((uint8_t)v1 & 1) != 0), 0)) {
         sub_1457939b0(((struct s_1400f3720_67 *)(local_e0)), (uint8_t)((uint32_t)v1 >> 8));
     }
-    if (((uint8_t)v2 & 1) != 0) {
+    if (__builtin_expect(!!(((uint8_t)v2 & 1) != 0), 0)) {
         sub_1457939a0(((struct s_140adf960_34 *)(local_e0)), (uint8_t)(((uint32_t)v2 >> 8) & 1));
     }
     sub_141642440(a1, ((struct s_141642440_1 *)(local_e0)));
@@ -56,7 +56,7 @@ struct class_1461f6018 *class_1461f6018::ctor(uint8_t a2, uint64_t a3, uint64_t 
     this->vt = ((struct class_1461f6018_vtbl *)((void *)&g_1461f6018));
     *(uint128_u *)(((char *)((void *)this)) + 48) = 0;
     this->f0x40_64 = 0x1ffff;
-    if (a3 != 0) {
+    if (__builtin_expect(!!(a3 != 0), 0)) {
         v3 = ((struct s_1400019e0_34 *)(*(ptr_u *)&g_14abb6918));
         v4 = (uint32_t)((a3 - v3->f0x0_64) / v3->f0x8_32) & 0x1ffff;
         this->f0x40_32 = (*(uint32_u *)(v3->f0x28_64 + ((uint64_t)v4 << 2)) & 0xfffe0000) | v4;

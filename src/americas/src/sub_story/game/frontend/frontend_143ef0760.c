@@ -30,7 +30,7 @@ void sub_143ef0760(void *a1, void *a2, uint64_t a3, uint64_t a4, uint32_t a5)
             if (v7 < v1) {
                 v4 = v7;
             } else {
-                if (v6 >= v2) {
+                if (__builtin_expect(!!(v6 >= v2), 1)) {
                     return;
                 }
                 v4 = 0;
@@ -53,7 +53,7 @@ void sub_143ef0760(void *a1, void *a2, uint64_t a3, uint64_t a4, uint32_t a5)
             if (v15 != v1) {
                 v13 = v15;
             } else {
-                if (v14 >= v2) {
+                if (__builtin_expect(!!(v14 >= v2), 0)) {
                     return;
                 }
                 v13 = 0;
@@ -72,7 +72,7 @@ void sub_143ef0760(void *a1, void *a2, uint64_t a3, uint64_t a4, uint32_t a5)
         __unknown("unlifted vcvtph2ps mem=read",   a2,   (uint32_t)a4,   &v27,   &v28);
         v29 = v_fadd32x8(concat256_128(v27, v28), concat256_128(v25, v26));
         __unknown("unlifted vcvtps2ph mem=rw",   a1,   v22,   trunc128_256(v29),   extract128_256(v29, 128));
-        if (v24 < v3) {
+        if (__builtin_expect(!!(v24 < v3), 1)) {
             a4 = v23;
             v21 = v24;
             continue;

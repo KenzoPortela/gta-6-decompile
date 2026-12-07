@@ -16,7 +16,7 @@ void sub_1435e7560(struct s_1435e7560_0 *a1, uint32_t a2)
     void *v5, *v13, *v16, *v19;
     uint128_t v10, v14;
     uint64_t v22;
-    int64_t v26, v28, v30, v31, v32;
+    uint64_t v26, v28, v30, v31, v32;
     uint64_t local_40;
 
     v1 = a1->f0x0_32;
@@ -82,7 +82,7 @@ void sub_1435e7560(struct s_1435e7560_0 *a1, uint32_t a2)
             v26 = a1->f0x10_64;
             v27 = v25;
             for (;;) {
-                if (v26 < 4294967296) {
+                if (__builtin_expect(!!(v26 < 4294967296), 0)) {
                     pause();
                     v26 = a1->f0x10_64;
                 } else {

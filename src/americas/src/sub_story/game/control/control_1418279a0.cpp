@@ -73,14 +73,14 @@ int8_t sub_141827a90(uint64_t a1, struct s_141827a90_1 *a2, void *a3)
     uint64_t local_10;
 
     local_10 = a1;
-    if (a2 == NULL || a2->f0x8_64 != a1) {
+    if (__builtin_expect(!!(a2 == NULL || a2->f0x8_64 != a1), 0)) {
         v1 = (void *)a2->f0x108_64;
         if (v1 == NULL) {
             return 0;
         }
         v2 = VCALL(v1, 5)(v1, &local_10, 0);
-        if (a3 == NULL || v2 == 0) {
-            if (v2 == 0) {
+        if (__builtin_expect(!!(a3 == NULL || v2 == 0), 1)) {
+            if (__builtin_expect(!!(v2 == 0), 1)) {
                 return 0;
             }
         } else {
@@ -89,7 +89,7 @@ int8_t sub_141827a90(uint64_t a1, struct s_141827a90_1 *a2, void *a3)
         return 1;
     }
     v3 = 1;
-    if (a3 != NULL) {
+    if (__builtin_expect(!!(a3 != NULL), 0)) {
         *(ptr_u *)a3 = a2;
     }
     return v3;

@@ -12,7 +12,7 @@ uint64_t sub_145efd850(struct s_145efd850_0 *a1)
     struct s_145efd850_32 *v3;
 
     v1 = *(ptr_u *)&g_149891f10;
-    if (v1 != a1) {
+    if (__builtin_expect(!!(v1 != a1), 0)) {
         v2 = *(ptr_u *)&g_149891f18;
         if ((void *)v2 == a1) {
             v3 = (struct s_145efd850_32 *)v2->f0x8_64;

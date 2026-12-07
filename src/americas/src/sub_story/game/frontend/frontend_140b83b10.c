@@ -71,7 +71,7 @@ void sub_140b83bd0(struct s_140b83bd0_0 *a1, void *a2)
     struct s_140b83bd0_41 *v27;
     struct s_140b83bd0_43 *v29;
     struct s_140b83bd0_44 *v34;
-    int64_t v38, v40, v42, v43, v44;
+    uint64_t v38, v40, v42, v43, v44;
     uint64_t local_40;
 
     *(uint128_t *)a1->f0x20ec0_64 = *(uint128_t *)a2;
@@ -177,7 +177,7 @@ void sub_140b83bd0(struct s_140b83bd0_0 *a1, void *a2)
             v38 = v7->f0x150_64;
             v39 = v37;
             for (;;) {
-                if (v38 < 4294967296) {
+                if (__builtin_expect(!!(v38 < 4294967296), 0)) {
                     pause();
                     v38 = v7->f0x150_64;
                 } else {

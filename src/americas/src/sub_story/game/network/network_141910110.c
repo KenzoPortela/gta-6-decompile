@@ -13,7 +13,7 @@ int32_t sub_141910110(struct s_141910110_0 *a1)
     struct s_141910110_32 *v6;
 
     v1 = a1->f0x10c_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return 0;
     }
     v2 = (void *)a1->f0x110_64;

@@ -9,7 +9,7 @@ void sub_141206850(struct s_141206850_0 *a1, void *a2)
     uint128_t v2, v3;
 
     v1 = a1->f0x3c_32;
-    if ((v1 >> 13) & 1) {
+    if (__builtin_expect(!!((v1 >> 13) & 1), 1)) {
         *(uint128_t *)a2 = *(uint128_t *)a1;
         return;
     }

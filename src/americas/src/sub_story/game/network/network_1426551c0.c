@@ -22,7 +22,7 @@ int8_t sub_1426551c0(void *a1)
             v6 = atomic_cas32((uint64_t)&g_1476d48a4, v3, v4);
             v7 = v3 == v6;
             v8 = v7 ? (uint64_t)v3 : (uint64_t)v6;
-            if (v7) {
+            if (__builtin_expect(!!(v7), 0)) {
                 v9 = v8 & v2;
                 *(uint64_u *)a1 = *(uint64_u *)(*(uint64_u *)&g_1476d48b8 + (v9 << 3));
                 *(uint32_u *)(*(uint64_u *)&g_1476d48b0 + (v9 << 2)) = v3 + v1;

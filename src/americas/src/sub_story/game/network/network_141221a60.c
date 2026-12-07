@@ -12,7 +12,7 @@ void *sub_141221a60(struct s_141221a60_0 *a1)
     uint64_t v3, v4;
 
     v1 = (struct s_141221a60_32 *)a1->f0x170_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v2 = v1->f0x4a8_32;
         if (v2 != 0) {
             v3 = *(uint64_u *)(*(uint64_u *)&g_14abbf348 + 40) + ((uint32_t)(uint16_t)v2 << 4);

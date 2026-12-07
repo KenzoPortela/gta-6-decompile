@@ -56,7 +56,7 @@ struct s_141a61710_16 *sub_141a61710(struct s_141a61710_0 *a1, uint32_t a2)
 
 struct s_141a61780_16 *sub_141a61780(void *a1, uint32_t a2)
 {
-    uint16_t v1;
+    int16_t v1;
     struct class_14663bde0 *v2;
     struct s_141a61780_16 *v3;
 

@@ -7,7 +7,7 @@
 
 void class_14641cc00::vf1(uint32_t a2)
 {
-    uint32_t v1;
+    int32_t v1;
     uint64_t v2, v3, v5, v6, v7, v9;
     void *v4, *v8, *v10;
 

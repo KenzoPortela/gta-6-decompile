@@ -48,19 +48,19 @@ void sub_144dd7720(void)
             if (v13 == 0) {
                 v14 = 0;
             } else {
-                v15 = (void *)v12->f0x18_64;
                 v16 = ((uint64_t)v13 << 5) - 32;
+                v15 = (void *)v12->f0x18_64;
                 v17 = 0;
                 v14 = 0;
                 for (;;) {
                     v18 = v15 + v17;
                     v19 = *(uint32_u *)(v18 + 20);
-                    if (v19 > v1) {
+                    if (__builtin_expect(!!(v19 > v1), 0)) {
                         v20 = 0;
                     } else {
                         v20 = (r13 & 0xffffffffffffff00) | (uint8_t)(*(uint32_u *)(v18 + 24) > v1);
                     }
-                    if (v19 > v6) {
+                    if (__builtin_expect(!!(v19 > v6), 0)) {
                         v21 = 1;
                     } else {
                         v21 = *(uint32_u *)(v18 + 24) <= v6;

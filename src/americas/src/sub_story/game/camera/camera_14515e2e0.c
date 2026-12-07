@@ -36,8 +36,8 @@ int32_t sub_14515e2e0(struct s_14515e2e0_0 *a1, void *a2, uint64_t a3, uint64_t 
             if (v7 == 1) {
                 return v6;
             }
-            v4 = v4 + 160;
             a3 = (uint32_t)a3 + 1;
+            v4 = v4 + 160;
             v7 = v7 - 1;
         }
     }

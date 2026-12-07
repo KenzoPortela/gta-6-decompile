@@ -7,11 +7,11 @@
 
 uint64_t sub_143df6c00(struct s_143df6c00_0 *a1, struct s_143df6c00_1 *a2)
 {
-    uint32_t v1;
+    int32_t v1;
     uint64_t v2;
 
     v1 = *(uint32_u *)(a2->f0x0_64 + 28) + 0x7ffffff9;
-    if (v1 > 7) {
+    if (__builtin_expect(!!(v1 > 7), 0)) {
         return 0;
     }
     switch ((uint64_t)v1) {

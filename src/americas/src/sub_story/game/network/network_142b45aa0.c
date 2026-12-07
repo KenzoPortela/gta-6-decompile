@@ -17,7 +17,7 @@ void sub_142b45aa0(struct s_142b45aa0_0 *a1, uint32_t a2)
     do {
         if (v2 >= a1->f0x68_32) goto continue_b5;
         v3 = *(ptr_u *)((void *)a1 + (v2 << 3) + 32);
-        if (v3 != NULL) {
+        if (__builtin_expect(!!(v3 != NULL), 0)) {
             VCALL(v3, 76)(v3, a2);
         }
     continue_b5:

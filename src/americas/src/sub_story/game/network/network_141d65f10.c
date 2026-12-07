@@ -31,7 +31,7 @@ void sub_141d65f10(uint32_t a1)
     uint8_t local_68[61];
     uint8_t local_2b[43];
 
-    if (a1 == 32) {
+    if (__builtin_expect(!!(a1 == 32), 1)) {
         sub_141d66050();
         sub_145b40230(*(uint64_u *)(*(uint64_u *)&g_147f00510 + 680));
         sub_145b40210();
@@ -69,8 +69,8 @@ void sub_141d65f10(uint32_t a1)
     *(uint64_u *)&g_147528b00 = 0;
     *(uint64_u *)&g_147528d28 = 0;
     *(uint64_u *)&g_147528d48 = 0;
-    *(uint64_u *)&g_147528d38 = 0;
     *(ptr_u *)&g_147528af8 = (void *)sub_14054bca0;
+    *(uint64_u *)&g_147528d38 = 0;
     *(ptr_u *)&g_147528b08 = (void *)sub_1450ea770;
     *(ptr_u *)&g_147528d30 = (void *)sub_1404b2160;
     *(ptr_u *)&g_147528d50 = (void *)sub_1404b2160;
@@ -151,8 +151,8 @@ uint64_t sub_141d660e0(void)
         if (v5->f0x94_32 == -1) break;
         sub_14227b640(v5);
         v8 = *(ptr_u *)&g_14abcd238;
-        v9 = v8->f0x4_32;
         v10 = v5->f0x94_32 + 1;
+        v9 = v8->f0x4_32;
         for (;;) {
             if (v10 >= v9) break;
             v11 = (struct s_141d660e0_33 *)(v8->f0x8_64 + (uint64_t)v10 * 192);

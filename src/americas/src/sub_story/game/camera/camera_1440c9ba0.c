@@ -16,7 +16,7 @@ int8_t sub_1440c9ba0(struct s_1440c9ba0_0 *a1, void *a2)
         return 0;
     }
     v1 = a1->f0x99c_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return 0;
     }
     v2 = ((uint64_t)v1 << 3) + ((uint64_t)v1 << 5) - 40;
@@ -24,7 +24,7 @@ int8_t sub_1440c9ba0(struct s_1440c9ba0_0 *a1, void *a2)
     for (;;) {
         v4 = *(uint32_u *)((void *)a1 + v3 + 2468);
         v5 = (uint64_t)v4 & 0x1ffff;
-        if (v5 == 0x1ffff) {
+        if (__builtin_expect(!!(v5 == 0x1ffff), 0)) {
             v6 = 0;
         } else {
             v7 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v4 >> 17) & 0x1f) << 3));
@@ -39,7 +39,7 @@ int8_t sub_1440c9ba0(struct s_1440c9ba0_0 *a1, void *a2)
         }
         v11 = v6 == (uint64_t)a2;
         v12 = v11;
-        if (v11) {
+        if (__builtin_expect(!!(v11), 1)) {
             return v12;
         }
         v13 = v3 + 40;

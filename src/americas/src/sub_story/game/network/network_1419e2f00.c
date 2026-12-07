@@ -47,8 +47,8 @@ void sub_1419e2f00(struct s_1419e2f00_0 *a1, struct s_1419e2f00_1 *a2)
         v11 = v11 + 4;
         v12 = v12 - 4;
     }
-    v13 = a1->f0x5f0_64;
     v14 = (uint64_t)v11 == (uint64_t)v2 + v9;
+    v13 = a1->f0x5f0_64;
     if ((uint8_t)v14 != (uint8_t)(((uint32_t)v13 >> 24) & 1)) {
         a1->f0x5f0_64 = ((uint32_t)v14 << 24) | (v13 & 0xfffffffffeffffff);
     }

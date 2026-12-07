@@ -151,7 +151,7 @@ struct s_1400554e0_0 *class_146196cb0::vf21(struct s_1400554e0_0 *a2)
     uint8_t v2;
 
     v1 = (void *)this->f0x8_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = 0;
     } else {
         v2 = (*(uint32_u *)v1 == 0) << 7;

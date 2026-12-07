@@ -7,7 +7,7 @@
 
 uint64_t sub_141924b60(uint32_t a1)
 {
-    uint16_t v1;
+    int16_t v1;
     struct s_141924b60_32 *v2;
     uint64_t v3;
     void *v4;

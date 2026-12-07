@@ -12,7 +12,7 @@ void sub_14558bf40(struct s_14558bf40_0 *a1, uint32_t a2)
     v1 = (uint16_t)a2;
     v2 = a1->f0x10_64 + ((uint64_t)(v1 >> 5) << 2);
     v3 = v1 & 0x1f;
-    if (lshr32(*(uint32_u *)v2, v3) & 1) {
+    if (__builtin_expect(!!(lshr32(*(uint32_u *)v2, v3) & 1), 0)) {
         v4 = *(uint32_u *)v2;
         *(uint32_u *)v2 = v4 & ~shl32(1, v3);
         if (lshr32(v4, v3) & 1) {

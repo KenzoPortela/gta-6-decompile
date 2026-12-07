@@ -28,10 +28,10 @@ int32_t sub_1419125a0(struct s_1419125a0_0 *a1)
 
     v1 = sub_141912620(*(uint64_u *)(*(uint64_u *)&g_14ab56e30 + 64), *(uint16_u *)((a1->f0x8_64 & 0xfffffffffffffff0) + 194));
     v2 = (rsi & 0xffffffffffffff00) | 1;
-    if ((uint8_t)v1 == 0) {
+    if (__builtin_expect(!!((uint8_t)v1 == 0), 0)) {
         return v2;
     }
-    if ((uint8_t)sub_140b956e0(a1->f0x30_64, a1->f0x40_64) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_140b956e0(a1->f0x30_64, a1->f0x40_64) != 0), 0)) {
         return 0;
     }
     v3 = (struct s_1419125a0_33 *)VCALL(&a1->f0x10_64, 1)((void *)a1 + 16, 0);

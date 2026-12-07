@@ -13,7 +13,7 @@ int8_t sub_1455c8a50(void *a1, uint16_t a2, uint16_t a3)
     v3 = *(uint32_u *)(v1 + 12);
     v4 = (uint64_t)v3 << 1;
     v5 = v2 + v4;
-    if (v3 == 0) {
+    if (__builtin_expect(!!(v3 == 0), 1)) {
         return v2 != v5;
     }
     do {

@@ -16,7 +16,7 @@ void sub_141a28700(struct s_141a28700_0 *a1, struct s_141a28700_1 *a2, struct s_
     v256_t v39, v40;
     uint8_t local_78[64];
 
-    if (a3 != NULL) {
+    if (__builtin_expect(!!(a3 != NULL), 0)) {
         v1 = a3->f0x30_8;
         v2 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)v1 << 3));
         v3 = (uint32_t)(((uint64_t)a3 - v2->f0x0_64) / v2->f0x8_32) & 0x1ffff;

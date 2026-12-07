@@ -6,7 +6,7 @@
 
 void sub_1417e9f50(struct s_1417e9f50_0 *a1)
 {
-    uint32_t v1, v3, v4;
+    int32_t v1, v3, v4;
     uint64_t v2;
 
     a1->f0x10_64 = 0xffffffffffffffff;

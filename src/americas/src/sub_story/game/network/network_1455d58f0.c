@@ -13,7 +13,7 @@ void sub_1455d58f0(void)
     v1 = 0;
     v2 = 0;
     do {
-        if (*(uint8_t *)(g_14a172cf8 + v1) == 1) {
+        if (__builtin_expect(!!(*(uint8_t *)(g_14a172cf8 + v1) == 1), 0)) {
             v3 = v2 + 1;
             *(uint32_u *)&g_14a17e2d4 = v3;
             *(uint64_u *)(g_14a17e2d8 + ((uint64_t)v2 << 3)) = v1 + 0x14a172c50;

@@ -26,7 +26,7 @@ void class_14619ce68::sub_1422d4180(void *a2)
         this->f0x208_64 = 0;
     }
     v1 = this->f0xf70_32;
-    if (v1 <= 0) {
+    if (__builtin_expect(!!(v1 <= 0), 1)) {
         return;
     }
     v2 = (void *)this->f0xf68_64;

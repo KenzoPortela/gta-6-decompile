@@ -21,7 +21,7 @@ struct s_14593fb70_0 *sub_14593fb70(struct s_14593fb70_0 *a1, uint64_t a2)
     sub_14593fc40(&local_40, insert128(xmm0, as_u32(v3 * 0.33333334f), 0, 32), 256.0f);
     v4 = local_40;
     a1->f0x10_64 = v4;
-    if ((int32_t)((uint32_t)v4 * (uint32_t)(v4 >> 32) * 6) > v2 << 1) {
+    if (__builtin_expect(!!((int32_t)((uint32_t)v4 * (uint32_t)(v4 >> 32) * 6) > v2 << 1), 0)) {
         a1->f0x8_64 = 0x18000000200;
         v5 = 384;
         v6 = 512;

@@ -9,7 +9,7 @@ void sub_14553e5c0(struct s_14553e5c0_0 *a1)
     void *v2;
     int64_t v3;
 
-    if (a1->f0x3e_8 == 1) {
+    if (__builtin_expect(!!(a1->f0x3e_8 == 1), 0)) {
         a1->f0x3e_8 = 0;
         v1 = a1->f0x10_32 == 0;
         v2 = *(ptr_u *)(v1 ? (uint64_t)a1 + 8 : (uint64_t)a1 + 24);

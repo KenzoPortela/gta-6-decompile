@@ -19,13 +19,13 @@ void class_1465e2430::dtor()
     uint64_t v1, v2;
 
     this->vt = ((struct class_1465e2430_vtbl *)((void *)&g_1465e2430));
-    if (this->f0x4a_16 != 0) {
+    if (__builtin_expect(!!(this->f0x4a_16 != 0), 0)) {
         v1 = this->f0x40_64;
         if (v1 != 0) {
             sub_144d9c130(v1);
         }
     }
-    if (this->f0x3a_16 != 0) {
+    if (__builtin_expect(!!(this->f0x3a_16 != 0), 0)) {
         v2 = this->f0x30_64;
         if (v2 != 0) {
             sub_144d9c130(v2); return;

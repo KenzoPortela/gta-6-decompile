@@ -8,7 +8,7 @@ void sub_1414f3840(struct s_1414f3840_0 *a1, uint8_t a2)
 {
     uint32_t v1;
 
-    if (a2 == 0) {
+    if (__builtin_expect(!!(a2 == 0), 0)) {
         if (a1->f0x1c_32 == 3) {
             return;
         }

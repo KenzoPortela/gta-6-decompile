@@ -8,7 +8,7 @@ void sub_140a0e7e0(void)
     void *v1, *v3;
     uint64_t v2;
 
-    if (*(uint8_t *)&g_149a62ee8 == 0 && *(uint8_t *)&g_149a62ee9 != 1) {
+    if (__builtin_expect(!!(*(uint8_t *)&g_149a62ee8 == 0 && *(uint8_t *)&g_149a62ee9 != 1), 1)) {
         return;
     }
     if (*(uint32_u *)&g_147bde6b0 != 0) {

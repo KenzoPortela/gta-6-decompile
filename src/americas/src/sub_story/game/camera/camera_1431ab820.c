@@ -39,7 +39,7 @@ void sub_1431ab870(struct s_144d9e2f0_0 *a1)
 
 uint64_t sub_1431ab8b0(uint128_t a1, uint128_t a2, uint128_t a3)
 {
-    uint32_t v1;
+    int32_t v1;
 
     v1 = v_fcmp_ole32x4(a2, a1) & v_fcmp_ole32x4(a1, a3);
     return ((uint64_t)v1 & 0xffffffffffffff00) | ((uint8_t)v1 & 1);
@@ -100,8 +100,8 @@ int8_t sub_1431aba00(struct s_1431ab810_0 *a1, struct s_1431aba00_1 *a2, uint128
 
     sub_1431ab810(a1);
     *(uint64_u *)local_68 = a2->f0x40_64;
-    *(uint64_u *)&local_68[8] = 0xffffffff;
     *(uint64_u *)&local_68[16] = 0xffffffffffffffff;
+    *(uint64_u *)&local_68[8] = 0xffffffff;
     *(uint64_u *)&local_68[24] = 0;
     *(uint64_u *)&local_68[32] = 0x3f80000000000000;
     *(uint32_u *)&local_68[40] = 0x8d4febaf;

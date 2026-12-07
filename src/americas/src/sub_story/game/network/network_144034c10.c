@@ -8,8 +8,8 @@ int8_t sub_144034c10(struct s_144034c10_0 *a1, void *a2, struct s_144034c10_2 *a
     uint32_t v1, v2;
     struct s_144034c10_32 *v3;
 
-    v1 = *(uint32_u *)a2;
     v2 = a1->f0x0_32;
+    v1 = *(uint32_u *)a2;
     if (v1 == v2) {
         v3 = (struct s_144034c10_32 *)a1->f0x8_64;
         v3->f0x10_64 = a3->f0x10_64;

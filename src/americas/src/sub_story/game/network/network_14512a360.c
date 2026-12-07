@@ -9,7 +9,7 @@ uint64_t sub_14512a360(uint32_t a1, uint128_t a2, uint128_t a3)
     bool v4;
     uint32_t v7;
 
-    if (a1 <= 5) {
+    if (__builtin_expect(!!(a1 <= 5), 1)) {
         v1 = a1;
         v2 = *(int32_u *)(g_14674f440 + (v1 << 2)) + (uint64_t)g_14674f440;
         switch (v1) {

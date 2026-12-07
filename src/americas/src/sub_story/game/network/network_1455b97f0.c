@@ -6,7 +6,7 @@ int8_t sub_1455b97f0(void *a1)
 {
     uint64_t rax;
 
-    if (a1 != NULL) {
+    if (__builtin_expect(!!(a1 != NULL), 0)) {
         rax = VCALL(a1, 2)(a1);
         if ((uint8_t)rax == 0) {
             return 0;

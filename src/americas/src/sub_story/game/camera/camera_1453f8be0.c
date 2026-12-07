@@ -13,7 +13,7 @@ uint64_t sub_1453f8be0(struct s_1453f8be0_0 *a1)
     uint16_t v4;
 
     v1 = a1->f0x64_32 - 1;
-    if (v1 < 4) {
+    if (__builtin_expect(!!(v1 < 4), 0)) {
         v2 = *(int32_u *)(g_14675a8f4 + ((uint64_t)v1 << 2)) + (uint64_t)g_14675a8f4;
         switch ((uint64_t)v1) {
         case 0:

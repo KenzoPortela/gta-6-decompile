@@ -19,7 +19,7 @@ void sub_1441acb80(uint32_t a1, void *a2, void *a3, uint32_t a4, uint64_t a5, ui
         v5 = 0;
         do {
             v6 = a2 + v5;
-            if (*(uint32_u *)(v6 + 8) == v2 || *(uint32_u *)(v6 + 12) == v2) {
+            if (__builtin_expect(!!(*(uint32_u *)(v6 + 8) == v2 || *(uint32_u *)(v6 + 12) == v2), 0)) {
                 v7 = v2;
                 *(uint32_u *)a3 = v7;
                 return;
@@ -27,7 +27,7 @@ void sub_1441acb80(uint32_t a1, void *a2, void *a3, uint32_t a4, uint64_t a5, ui
             v5 = v5 + 48;
         } while (v4 != v5);
     }
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 1)) {
         v7 = 0;
         *(uint32_u *)a3 = v7;
         return;

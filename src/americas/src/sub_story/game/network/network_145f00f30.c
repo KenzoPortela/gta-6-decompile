@@ -12,7 +12,7 @@ void class_1465903d0__vf1(struct class_1465903d0 *self, uint32_t a2)
         v1 = (uint64_t)self->vt->vf4;
         v2 = (uint64_t)sub_145955790;
     } else {
-        if (a2 != 7) {
+        if (__builtin_expect(!!(a2 != 7), 0)) {
             if (a2 == 1) {
                 v1 = (uint64_t)self->vt->vf6;
                 ((fn_t)v1)(self); return;
@@ -22,7 +22,7 @@ void class_1465903d0__vf1(struct class_1465903d0 *self, uint32_t a2)
         v1 = (uint64_t)self->vt->vf5;
         v2 = (uint64_t)sub_145955790;
     }
-    if (v1 == v2) {
+    if (__builtin_expect(!!(v1 == v2), 1)) {
         return;
     }
     ((fn_t)v1)(self); return;

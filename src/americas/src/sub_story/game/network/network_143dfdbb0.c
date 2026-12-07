@@ -19,7 +19,7 @@ uint64_t sub_143dfdbb0(struct s_143dfdbb0_0 *a1, uint32_t a2, void *a3)
         v3 = (uint64_t)a1 + ((uint64_t)a2 << 3) + 40;
         *(ptr_u *)v3 = a3;
         v4 = *(uint64_u *)&g_14abce178;
-        if (((v4 + 0x1fffff >= (uint64_t)a3) & (v4 <= (uint64_t)a3)) == 1) {
+        if (__builtin_expect(!!(((v4 + 0x1fffff >= (uint64_t)a3) & (v4 <= (uint64_t)a3)) == 1), 1)) {
             v5 = *(uint64_u *)&g_14abce1e8;
             a1 = (struct s_143dfdbb0_0 *)(v3 - v5);
             if ((((uint64_t)a1 > 0xffffff) | (v3 < v5)) == 0) {

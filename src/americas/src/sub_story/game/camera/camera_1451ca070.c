@@ -185,8 +185,8 @@ void sub_1451ca070(struct s_1451ca070_0 *a1)
             *(uint128_t *)&local_688[64] = v_fmuladd32x4((uint128_t)*(uint64_u *)local_688, *(uint128_u *)&local_688[16], *(uint128_t *)&local_688[64]);
             sub_1451cab60(a1, local_688, 15, (uint32_t)v51);
             v49 = v_fmuladd32x4((uint128_t)*(uint64_u *)local_688, *(uint128_u *)&local_688[16], *(uint128_t *)&local_688[368]);
-            v50 = v50 + 16;
             v51 = v51 + 1;
+            v50 = v50 + 16;
         } while (v51 != 4);
         v77 = *(v256_u *)&local_688[400];
         *(uint64_u *)v10 = v16;
@@ -244,7 +244,7 @@ void sub_1451cab60(void *a1, struct s_1451cab60_1 *a2, uint32_t a3, uint32_t a4)
 {
     uint64_t v1;
 
-    if (a4 > 3) {
+    if (__builtin_expect(!!(a4 > 3), 0)) {
         a2->f0x0_64 = 0;
         a2->f0x8_32 = 0;
         return;

@@ -531,7 +531,7 @@ void sub_14237ed50(struct s_14237ed50_0 *a1, struct s_14237ee00_0 *a2)
 
 uint64_t class_1461c9960::vf22()
 {
-    int32_t v1;
+    uint32_t v1;
     uint64_t v2;
 
     sub_14588ccc0(((struct s_14173cb00_0 *)(((char *)((void *)this)) + 88)));
@@ -569,7 +569,10 @@ void sub_14237ee00(struct s_14237ee00_0 *a1, void *a2, void *a3)
     uint64_t local_48;
 
     v1 = a1->f0x8_32;
-    if (v1 == 0) {
+    if (!(v1 == 0)) {
+        v7 = v1;
+        v8 = a1->f0x17_8 == 0;
+    } else {
         v2 = (uint32_t)sub_1400f6200(10);
         a1->f0x8_32 = v2;
         v3 = (int64_t)v2 << 3;
@@ -588,9 +591,6 @@ void sub_14237ee00(struct s_14237ee00_0 *a1, void *a2, void *a3)
         a1->f0x17_8 = 1;
         v7 = v5;
         v8 = 0;
-    } else {
-        v7 = v1;
-        v8 = a1->f0x17_8 == 0;
     }
     v9 = a1->f0x10_32 + 1;
     a1->f0x10_32 = v9;

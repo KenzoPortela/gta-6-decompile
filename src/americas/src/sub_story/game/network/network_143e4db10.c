@@ -17,7 +17,7 @@ uint64_t sub_143e4db20(void *a1, struct s_143e4db20_1 *a2)
     uint32_t v3;
 
     v1 = sub_143e4db70(a1, *(uint64_u *)a2->f0x8_64);
-    if ((uint8_t)v1 != 0) {
+    if (__builtin_expect(!!((uint8_t)v1 != 0), 0)) {
         return v1;
     }
     v1 = a2->f0x8_64;
@@ -26,7 +26,7 @@ uint64_t sub_143e4db20(void *a1, struct s_143e4db20_1 *a2)
         v3 = 0;
     } else {
         v1 = VCALL(v2, 1)(v2, *(uint32_u *)&g_1498d4ab8);
-        if (v1 == 0) {
+        if (__builtin_expect(!!(v1 == 0), 1)) {
             v3 = 0;
         } else {
             v3 = *(uint32_u *)v1;

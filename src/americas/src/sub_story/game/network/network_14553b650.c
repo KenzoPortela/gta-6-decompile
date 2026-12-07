@@ -52,7 +52,7 @@ void sub_14553b650(struct s_14553b650_0 *a1, uint64_t a2)
         if (v15 >= v3) goto continue_b13;
         v18 = (uint32_t)((v10 << 1) + 1);
         v19 = v17;
-        if (*(uint32_u *)(v1 + v18 * 24) >= *(uint32_u *)(v1 + v19 * 24)) {
+        if (__builtin_expect(!!(*(uint32_u *)(v1 + v18 * 24) >= *(uint32_u *)(v1 + v19 * 24)), 0)) {
             v18 = v19;
         }
         v17 = v18;

@@ -4,7 +4,7 @@
 
 void sub_145efc850(void *a1, void *a2)
 {
-    if (a1 != NULL) {
+    if (__builtin_expect(!!(a1 != NULL), 0)) {
         *(uint128_t *)a2 = *(uint128_t *)(a1 + 16);
         return;
     }

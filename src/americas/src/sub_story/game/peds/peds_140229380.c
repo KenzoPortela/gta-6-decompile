@@ -30,14 +30,14 @@ int32_t sub_1402293d0(struct s_1402293d0_0 *a1, void *a2)
 
     v1 = *(uint128_t *)a2;
     v2 = a1->f0xac_32;
-    if (as_f32((uint32_t)v1) > 0.0f) {
+    if (__builtin_expect(!!(as_f32((uint32_t)v1) > 0.0f), 0)) {
         v3 = v2 | 1;
     } else {
         v3 = v2 & 0xfffffffe;
     }
     a1->f0xac_32 = v3;
     v4 = a1->f0x108_32;
-    if (((uint8_t)(v_fcmp_olt32x4(0, v1) >> 32) & 1) != 0) {
+    if (__builtin_expect(!!(((uint8_t)(v_fcmp_olt32x4(0, v1) >> 32) & 1) != 0), 0)) {
         v5 = v4 | 1;
     } else {
         v5 = v4 & 0xfffffffe;

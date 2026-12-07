@@ -32,7 +32,7 @@ uint64_t sub_1406fe750(struct s_1406fe750_0 *a1, uint64_t a2, void *a3)
 
 uint64_t sub_1406fe770(struct s_1406fe770_0 *a1, uint32_t a2, uint64_t a3, uint64_t a4)
 {
-    uint32_t v1, v2;
+    int32_t v1, v2;
 
     if (a1->f0x20c_32 != a2 || a1->f0x210_8 != (uint8_t)a3 || a1->f0x211_8 != (uint8_t)a4) {
         v1 = a2 < 20 ? a2 : 0;
@@ -66,7 +66,7 @@ void *sub_1406fe800(struct s_1406fe800_0 *a1, void *a2)
     v4 = a1->f0x198_64;
     v5 = a1->f0x1a0_64;
     v6 = v4 + 1;
-    if (v4 != -1) {
+    if (__builtin_expect(!!(v4 != -1), 0)) {
         if (v5 < v6) {
             sub_1456d2c70((void *)a1 + 400, (void *)a1 + 400, (v6 >> 2) + v6);
         }
@@ -74,12 +74,12 @@ void *sub_1406fe800(struct s_1406fe800_0 *a1, void *a2)
         v7 = v5 >> 1 <= v6;
         if (((v5 >= v6) | v7) == 0) {
             v8 = a1->f0x190_64;
-            if (v8 != 0) {
+            if (__builtin_expect(!!(v8 != 0), 0)) {
                 v9 = *(ptr_u *)&g_14abcc310;
                 v10 = v9->vt->vf11__purecall(v9, v8, 0, v7);
             } else {
-                v11 = *(ptr_u *)&g_14abcc310;
                 local_1c = 2;
+                v11 = *(ptr_u *)&g_14abcc310;
                 v10 = v11->vt->vf14__purecall(v11, (void *)a1 + 400, 0, &local_1c);
             }
             a1->f0x190_64 = v10;
@@ -115,7 +115,7 @@ void *sub_1406fe930(struct s_1406fe930_0 *a1, void *a2)
     v4 = a1->f0x1e0_64;
     v5 = a1->f0x1e8_64;
     v6 = v4 + 1;
-    if (v4 != -1) {
+    if (__builtin_expect(!!(v4 != -1), 0)) {
         if (v5 < v6) {
             sub_1456d2d50((void *)a1 + 472, (void *)a1 + 472, (v6 >> 2) + v6);
         }
@@ -123,12 +123,12 @@ void *sub_1406fe930(struct s_1406fe930_0 *a1, void *a2)
         v7 = v5 >> 1 <= v6;
         if (((v5 >= v6) | v7) == 0) {
             v8 = a1->f0x1d8_64;
-            if (v8 != 0) {
+            if (__builtin_expect(!!(v8 != 0), 0)) {
                 v9 = *(ptr_u *)&g_14abcc310;
                 v10 = v9->vt->vf11__purecall(v9, v8, 0, v7);
             } else {
-                v11 = *(ptr_u *)&g_14abcc310;
                 local_1c = 2;
+                v11 = *(ptr_u *)&g_14abcc310;
                 v10 = v11->vt->vf14__purecall(v11, (void *)a1 + 472, 0, &local_1c);
             }
             a1->f0x1d8_64 = v10;

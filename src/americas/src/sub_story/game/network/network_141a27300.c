@@ -4,7 +4,7 @@
 
 void sub_141a27300(uint32_t a1)
 {
-    uint32_t v1, v3, v4, v9, v10, v11, v12, v18, v23, v24;
+    int32_t v1, v3, v4, v9, v10, v11, v12, v18, v23, v24;
     void *v2, *v7, *v13, *v21;
     uint64_t v5, v6, v14, v15, v16, v17, v19, v20, v25;
     uint128_t v8, v22;
@@ -20,7 +20,7 @@ void sub_141a27300(uint32_t a1)
         v8 = *(uint128_t *)v7;
         v9 = movemask8x16(v_select8x16(v8, v_neg8x16(v8), v8) & v_ne8x16(v8, 0));
         v10 = v9 == 0 ? 16 : ctz32(v9);
-        if (v1 != v3) {
+        if (__builtin_expect(!!(v1 != v3), 1)) {
             if (v10 == 0) break;
             v11 = *(uint32_u *)&g_14a9522a0;
             v12 = v11 - 1;

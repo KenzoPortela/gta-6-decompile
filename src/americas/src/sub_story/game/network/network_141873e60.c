@@ -85,9 +85,9 @@ int8_t sub_141873e60(struct s_141873e60_0 *a1, struct s_141873e60_1 *a2, void *a
     v47 = v_shuffle32x4(v46, v_shuffle32x4(v44, v45, 0, 5, 2, 3), 4, 5, 2, 3);
     v48 = v_shuffle32x4(v45, v_shuffle32x4(v46, v44, 0, 5, 2, 3), 4, 5, 2, 3);
     v49 = v_shuffle32x4(v44, v_shuffle32x4(v45, v46, 0, 5, 2, 3), 4, 5, 2, 3);
-    if (v5 != 0) {
-        v50 = *(uint128_t *)v38;
+    if (__builtin_expect(!!(v5 != 0), 0)) {
         local_158 = v8;
+        v50 = *(uint128_t *)v38;
         local_148 = v50;
         sub_14518c0a0(&local_e8, &local_148, &local_158);
         v51 = v_fsub32x4(v50, local_e8);

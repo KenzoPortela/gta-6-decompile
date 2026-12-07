@@ -41,7 +41,7 @@ void sub_1409ed8c0(struct s_1409ed8c0_0 *a1)
         v7 = (uint64_t)a1 + (v6 << 3) + 8;
         v8 = *(ptr_u *)v7;
         if (v8 == NULL) goto continue_b10;
-        if (((uint8_t (*)(FD_ANYARGS))VCALL(v8, 22))(v8)   != 0) {
+        if (__builtin_expect(!!(((uint8_t (*)(FD_ANYARGS))VCALL(v8, 22))(v8)   != 0), 0)) {
             v9 = *(ptr_u *)v7;
             VCALL(v9, 7)(v9, v1);
         }

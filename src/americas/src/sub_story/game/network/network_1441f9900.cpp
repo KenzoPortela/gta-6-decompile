@@ -272,11 +272,11 @@ int32_t sub_1441f9d70(uint64_t a1, void *a2)
         return 0;
     }
     v2 = a1 != 0;
-    if (((a2 != NULL) & v2) != 1) {
+    if (__builtin_expect(!!(((a2 != NULL) & v2) != 1), 0)) {
         v3 = (__clobbered_rcx & 0xffffffffffffff00) | v2;
     } else {
         v3 = (__clobbered_rcx & 0xffffffffffffff00) | 1;
-        if (*(uint8_t *)a2 != 0) {
+        if (__builtin_expect(!!(*(uint8_t *)a2 != 0), 0)) {
             return v3;
         }
     }

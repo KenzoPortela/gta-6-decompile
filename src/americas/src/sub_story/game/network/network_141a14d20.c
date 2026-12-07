@@ -29,11 +29,11 @@ __regs_t sub_141a14d40(struct s_141a14d40_0 *a1, uint8_t a2)
     uint32_t local_28;
     uint32_t local_24;
 
-    if (a1->f0x13_8 == a2) {
+    if (__builtin_expect(!!(a1->f0x13_8 == a2), 1)) {
         return __regs(  (uint64_t)rax,   xmm0);
     }
     a1->f0x13_8 = a2;
-    if (a2 == 0) {
+    if (__builtin_expect(!!(a2 == 0), 0)) {
         sub_144fde940(&local_28);
         v1 = local_28;
         if ((uint8_t)sub_144d9e3f0(v1, a1->f0x14_32) != 0) {

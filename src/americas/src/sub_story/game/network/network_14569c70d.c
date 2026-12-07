@@ -6,7 +6,7 @@
 
 void sub_14569c70d(struct s_14569c70d_0 *a1, struct s_14569c70d_1 *a2, struct s_14569c70d_2 *a3)
 {
-    uint64_t v1, v2, v3, v4, v6, v8, v9;
+    int64_t v1, v2, v3, v4, v6, v8, v9;
     bool v5, v7;
 
     v1 = a2->f0x0_64;

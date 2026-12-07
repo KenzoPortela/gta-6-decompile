@@ -9,7 +9,7 @@
 
 void sub_1452a2760(struct s_1452a27b0_0 *a1, struct s_1452a2870_1 *a2, uint32_t a3)
 {
-    if (a2 != NULL) {
+    if (__builtin_expect(!!(a2 != NULL), 0)) {
         sub_1452a27b0(a1, a3);
         sub_1452a2870(a1, a2); return;
     }
@@ -30,7 +30,7 @@ void sub_1452a27b0(struct s_1452a27b0_0 *a1, int32_t a2)
         return;
     }
     v1 = a1->f0xc_32;
-    if (v1 == 0x1ffff) {
+    if (__builtin_expect(!!(v1 == 0x1ffff), 1)) {
         a1->f0x0_32 = a2;
         return;
     }
@@ -177,7 +177,7 @@ int8_t sub_1452a29d0(struct s_1452a29d0_0 *a1, uint8_t a2)
     v11 = v10 + 577;
     if (a2 == 0) {
         v12 = atomic_add8((uint64_t)v11, 255);
-        if (v12 != 1) {
+        if (__builtin_expect(!!(v12 != 1), 1)) {
             v4 = (a1->f0x18_8 & 0xfd) | (a2 << 1);
             a1->f0x18_8 = v4;
             return v4;

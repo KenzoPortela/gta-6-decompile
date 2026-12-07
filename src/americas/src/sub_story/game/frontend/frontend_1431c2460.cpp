@@ -226,7 +226,7 @@ void sub_1431c2800(uint16_t a1, uint64_t a2, struct s_1431c2800_2 *a3)
 {
     uint32_t v1;
 
-    if (a1 == 0) {
+    if (__builtin_expect(!!(a1 == 0), 0)) {
         a3->f0x8_64 = 0;
         a2 = 0;
         v1 = 0;
@@ -245,7 +245,7 @@ void class_1463d5e20::sub_1431c2820(struct s_1401851d0_32 *a2)
     uint32_t v3;
 
     v1 = this->f0x12_16;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         a2->f0x8_64 = 0;
         v2 = 0;
         v3 = 0;
@@ -265,7 +265,7 @@ void class_1463d5e20::sub_1431c2860(struct s_1401851d0_32 *a2)
     uint32_t v3;
 
     v1 = this->f0x14_16;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         a2->f0x8_64 = 0;
         v2 = 0;
         v3 = 0;

@@ -9,7 +9,7 @@
 uint64_t class_146401f40::vf18()
 {
     void *v1;
-    uint64_t v2;
+    int64_t v2;
 
     v1 = *(ptr_u *)(*(uint64_u *)(this->f0x28_64 + 56) + 152);
     v2 = sub_144f62f30(((void *)(*(uint64_u *)(*(uint64_u *)(((char *)(v1)) + ((uint64_t)*(uint8_t *)(((char *)(v1)) + *(uint8_t *)&g_14a952378 + 192) << 3) + 16) + 48))));

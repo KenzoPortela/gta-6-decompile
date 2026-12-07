@@ -15,7 +15,7 @@ void sub_1419242b0(uint64_t a1, struct s_1419242b0_1 *a2, struct s_1419242b0_2 *
     struct s_1419242b0_33 *v1;
 
     v1 = (struct s_1419242b0_33 *)a6;
-    if (a2->f0xb8_8 != 0) {
+    if (__builtin_expect(!!(a2->f0xb8_8 != 0), 0)) {
         return;
     }
     sub_1419242e0(*(uint64_u *)(a3->f0x10_64 + 40), v1->f0x10_64, v1->f0x30_32); return;
@@ -29,7 +29,7 @@ uint64_t sub_1419242e0(struct s_1419242e0_0 *a1, struct s_1419242e0_1 *a2, uint3
     uint32_t v4;
     uint8_t local_20[16];
 
-    if (a2 == NULL) {
+    if (__builtin_expect(!!(a2 == NULL), 0)) {
         v1 = (struct s_1419242e0_34 *)a1->f0x98_64;
         sub_1417f52e0(local_20, 1507, *(uint64_u *)(v1->f0x10_64 + 536));
         v2 = (struct s_1419242e0_33 *)sub_1445daf30(v1, local_20);

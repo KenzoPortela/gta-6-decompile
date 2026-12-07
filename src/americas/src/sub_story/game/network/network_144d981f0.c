@@ -60,8 +60,8 @@ void sub_144d981f0(void *a1, uint32_t a2, uint32_t a3, int32_t a4, uint32_t a5, 
     v19 = v18 / (int32_t)v17;
     v20 = v18 % (int32_t)v17;
     v21 = v20 < 1;
-    v22 = v2 - 1;
     v23 = (v21 ? v17 : 0) + v20;
+    v22 = v2 - 1;
     local_7c = v23;
     local_78 = v19 - (uint32_t)v21;
     v24 = (v16 << 7) / v17;
@@ -92,7 +92,7 @@ void sub_144d981f0(void *a1, uint32_t a2, uint32_t a3, int32_t a4, uint32_t a5, 
         for (;;) {
             v40 = *(uint32_u *)(v29 + (v38 << 2));
             if (v40 <= -1) goto continue_144d983b1;
-            if ((int32_t)v38 < (int32_t)local_90) {
+            if (__builtin_expect(!!((int32_t)v38 < (int32_t)local_90), 0)) {
                 v38 = (uint32_t)v38;
                 for (;;) {
                     v41 = *(uint32_u *)(v29 + (v38 << 2));
@@ -104,9 +104,9 @@ void sub_144d981f0(void *a1, uint32_t a2, uint32_t a3, int32_t a4, uint32_t a5, 
                     v29 = (void *)local_88;
                     v46 = (int32_t)(v42 * v43);
                     v47 = (int32_t)((v42 + 1) * v43);
+                    v50 = v35 * v44;
                     v48 = v35 * v45;
                     v49 = v45 * v30;
-                    v50 = v35 * v44;
                     v51 = v44 * v30;
                     *(uint32_u *)a1 = pshufb(v_add32x4(v_add32x4(v_add32x4(v_mul32x4(v_shuffle32x4(v48, v48, 0, 0, 0, 0), v_zext8to32x4(*(uint32_u *)(v34 + v46))), v_mul32x4(v_shuffle32x4(v49, v49, 0, 0, 0, 0), v_zext8to32x4(*(uint32_u *)(v36 + v46)))), v_mul32x4(v_shuffle32x4(v50, v50, 0, 0, 0, 0), v_zext8to32x4(*(uint32_u *)(v34 + v47)))), v_add32x4(v_mul32x4(v_shuffle32x4(v51, v51, 0, 0, 0, 0), v_zext8to32x4(*(uint32_u *)(v36 + v47))), u128(0x800000008000, 0x800000008000))), 0xe0a0602);
                     if (v39 == 1) goto break_b15;

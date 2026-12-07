@@ -9,7 +9,7 @@
 
 int32_t class_1463b57f0::vf131()
 {
-    if ((this->f0x2948_64 & 0x8c0000000) == 0x840000000) {
+    if (__builtin_expect(!!((this->f0x2948_64 & 0x8c0000000) == 0x840000000), 1)) {
         return ((struct class_1463b4f30 *)((struct class_1463b4f30 *)this))->vf131((uint64_t)(0));
     }
     return 0;
@@ -21,17 +21,17 @@ int8_t class_1463b4f30::vf131(uint64_t x1)
     struct s_14109c820_0 *v2;
     uint64_t v3;
 
-    if (this->f0x2238_64 == 0) {
+    if (__builtin_expect(!!(this->f0x2238_64 == 0), 0)) {
         return 0;
     }
     v1 = this->f0x18_64;
-    if (!(((uint64_t)v1 >> 29) & 1)) {
+    if (__builtin_expect(!!(!(((uint64_t)v1 >> 29) & 1)), 0)) {
         return 0;
     }
-    if (((v1 > -1) | ((uint8_t)sub_145862ce0(v1) ^ 1)) != 0) {
+    if (__builtin_expect(!!(((v1 > -1) | ((uint8_t)sub_145862ce0(v1) ^ 1)) != 0), 0)) {
         return 0;
     }
-    if ((this->f0x10_8 & 1) == 0) {
+    if (__builtin_expect(!!((this->f0x10_8 & 1) == 0), 0)) {
         v2 = (struct s_14109c820_0 *)sub_14134d000(this);
     } else {
         v2 = (struct s_14109c820_0 *)this->f0x28_64;

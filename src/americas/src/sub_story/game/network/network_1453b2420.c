@@ -5,7 +5,7 @@
 
 int8_t sub_1453b2420(void)
 {
-    if ((uint8_t)sub_1451180d0(0) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_1451180d0(0) == 0), 0)) {
         if ((uint8_t)sub_1451180d0(1) == 0) {
             if ((uint8_t)sub_1451180d0(2) == 0) {
                 return sub_1451180d0(3);

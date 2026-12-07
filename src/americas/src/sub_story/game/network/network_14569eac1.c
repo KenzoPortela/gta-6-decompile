@@ -48,7 +48,7 @@ void sub_14569eac1(struct s_14569eac1_0 *a1, struct s_14569eac1_1 *a2, struct s_
         v16 = (uint64_t)((((uint128_t)v15 << 64) | v16) >> 1);
         v15 = v15 >> 1;
         v23 = concat256_128(v19, v18);
-        if (ne1_256(and256(v23, v9), v256(0, 0, 0, 0))) {
+        if (__builtin_expect(!!(ne1_256(and256(v23, v9), v256(0, 0, 0, 0))), 0)) {
             v24 = v_add32x8(v23, v7);
             v25 = v_add32x8(concat256_128(v21, v20), v8);
             v18 = trunc128_256(v24);
@@ -121,7 +121,7 @@ void sub_14569eac1(struct s_14569eac1_0 *a1, struct s_14569eac1_1 *a2, struct s_
                 __unknown("unlifted vpermd",   trunc128_256(v54),   trunc128_256(v12),   extract128_256(v54, 128),   extract128_256(v12, 128),   &v57);
                 v58 = v_add32x8(v_ashr32x8(v53, 1), v_shl32x8(v56, 25));
                 v59 = v_add32x8(v_ashr32x8(v55, 1), zext256_128(v_shl32x4(v57, 25)));
-                if (((uint8_t)(v37 >> 1) & 1) == 0) {
+                if (__builtin_expect(!!(((uint8_t)(v37 >> 1) & 1) == 0), 1)) {
                     v37 = v5;
                     v44 = trunc128_256(v58);
                     v45 = extract128_256(v58, 128);
@@ -131,7 +131,7 @@ void sub_14569eac1(struct s_14569eac1_0 *a1, struct s_14569eac1_1 *a2, struct s_
                     break;
                 }
             }
-            if (v5 != 1) {
+            if (__builtin_expect(!!(v5 != 1), 0)) {
                 v18 = trunc128_256(v58);
                 v19 = extract128_256(v58, 128);
                 v20 = trunc128_256(v59);
@@ -139,7 +139,7 @@ void sub_14569eac1(struct s_14569eac1_0 *a1, struct s_14569eac1_1 *a2, struct s_
                 continue;
             }
             v60 = v17 | v16;
-            if (v60 == 0 && (v60 | v15) == 0) {
+            if (__builtin_expect(!!(v60 == 0 && (v60 | v15) == 0), 0)) {
                 v61 = trunc32_256(v58);
                 v62 = trunc32_256(v59);
                 v63 = extract32_256(v58, 32);
@@ -213,7 +213,7 @@ void sub_14569eac1(struct s_14569eac1_0 *a1, struct s_14569eac1_1 *a2, struct s_
                     break;
                 }
             }
-            if (v1 != 1) {
+            if (__builtin_expect(!!(v1 != 1), 0)) {
                 v33 = trunc128_256(v92);
                 v34 = extract128_256(v92, 128);
                 v35 = trunc128_256(v93);
@@ -279,8 +279,8 @@ void sub_14569eac1(struct s_14569eac1_0 *a1, struct s_14569eac1_1 *a2, struct s_
         v109 = v122 & 0xfffffffffffff;
     }
     v126 = v112 << 52;
-    v127 = v112 >> 12;
     v128 = v115 << 40;
+    v127 = v112 >> 12;
     v129 = v115 >> 24;
     v130 = v118 << 28;
     v131 = add_carry_u64(v109, v126);

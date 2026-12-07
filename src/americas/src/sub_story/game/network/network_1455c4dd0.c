@@ -16,7 +16,7 @@ void *sub_1455c4dd0(void)
     uint32_t v38;
 
     v1 = *(uint64_u *)&g_14ab83ef0 + 31;
-    if ((uint32_t)(v1 >> 5) == 0) {
+    if (__builtin_expect(!!((uint32_t)(v1 >> 5) == 0), 0)) {
         v2 = NULL;
     } else {
         v3 = *(uint64_u *)&g_14ab83ed8;

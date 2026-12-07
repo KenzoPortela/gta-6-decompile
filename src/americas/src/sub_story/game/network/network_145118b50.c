@@ -38,7 +38,7 @@ void sub_145118b50(struct s_145118b50_0 *a1, void *a2, float a3, void *a4, uint6
     v9 = (void *)a5;
     *(float_u *)a4 = v8;
     v10 = *(uint32_u *)&g_14ab5cc14;
-    if (v10 != 0) {
+    if (__builtin_expect(!!(v10 != 0), 0)) {
         v11 = (void *)a6;
         v12 = (void *)&g_14ab5cc30;
         v13 = *(float_u *)v9;
@@ -52,8 +52,8 @@ void sub_145118b50(struct s_145118b50_0 *a1, void *a2, float a3, void *a4, uint6
             v20 = as_f32(rsqrtss(as_u32(v19)));
             v13 = f32_min_x86(as_f32(as_u32(f32_fma(f32_fma(-0.5f, v20 * v20 * v19, 0.5f), v20, v20) * v19) & (uint32_t)-(int32_t)(1.1754944e-38f <= v19)), v13);
             *(float_u *)v9 = v13;
-            if (v6 > v13) {
-                if (*(uint32_u *)v12 != -1) {
+            if (__builtin_expect(!!(v6 > v13), 0)) {
+                if (__builtin_expect(!!(*(uint32_u *)v12 != -1), 0)) {
                     v21 = v15 + 1;
                 } else {
                     v21 = 0;
@@ -91,7 +91,7 @@ void sub_145118d60(void *a1)
     if (v1 == 1) {
         sub_144f2b0e0(a1); return;
     }
-    if (v1 == 2) {
+    if (__builtin_expect(!!(v1 == 2), 1)) {
         sub_144f93c60(a1); return;
     }
     if (v1 != 0) {

@@ -32,7 +32,7 @@ void sub_1414727d0(void *a1, int32_t a2, void *a3, void *a4)
         v5 = (int32_t)v3;
         do {
             v3 = v5 + 1;
-            if (v3 >= v2) {
+            if (__builtin_expect(!!(v3 >= v2), 1)) {
                 v1 = 0;
                 *(uint32_u *)a3 = v1;
                 return;

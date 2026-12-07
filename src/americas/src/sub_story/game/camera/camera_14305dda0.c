@@ -18,7 +18,7 @@ int32_t sub_14305dda0(void *a1, uint32_t a2)
             v4 = v1;
         } else {
             v5 = shl32(lshr32(v1, (uint8_t)v3), (uint8_t)v3);
-            if (v5 == 0) {
+            if (__builtin_expect(!!(v5 == 0), 1)) {
                 return 0xffffffff;
             }
             v4 = v5;

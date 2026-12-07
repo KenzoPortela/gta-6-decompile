@@ -12,10 +12,10 @@ int32_t sub_145118560(struct s_145118560_0 *a1)
     struct s_145118560_32 *v4;
 
     v1 = a1->f0x28_32;
-    v2 = (uint64_t)v1 & 0x1ffff;
     a1->f0x10_32 = (a1->f0x10_32 & 0xffffff80) | 5;
     *(uint128_t *)a1 = 0;
-    if (v2 == 0x1ffff) {
+    v2 = (uint64_t)v1 & 0x1ffff;
+    if (__builtin_expect(!!(v2 == 0x1ffff), 1)) {
         v3 = v1;
         a1->f0x30_64 = 0;
         return v3;

@@ -12,7 +12,7 @@ void class_1461a3e80::sub_14597f1c0()
     this->f0x1a4_32 = v1;
     this->f0x1a8_32 = v2;
     this->f0x1ac_32 = v1;
-    if (this->f0x22a_8 == 1 && this->f0x231_8 == 1 && this->f0x214_32 == 0) {
+    if (__builtin_expect(!!(this->f0x22a_8 == 1 && this->f0x231_8 == 1 && this->f0x214_32 == 0), 0)) {
         v3 = this->f0x194_32;
         this->f0x1a4_32 = v3;
         this->f0x1a8_32 = v3;

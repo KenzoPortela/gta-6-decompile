@@ -17,7 +17,7 @@ struct s_1417f48d0_0 *sub_1417f48d0(struct s_1417f48d0_0 *a1, uint8_t a2)
     *(uint64_u *)((void *)a1 + 136) = 0x3f8000003f800000;
     *(uint128_t *)((void *)a1 + 80) = 0;
     a1->f0x128_8 = 0;
-    if (a2 != 0) {
+    if (__builtin_expect(!!(a2 != 0), 0)) {
         sub_1417f4970(a1);
     } else {
         sub_1417f4940(a1);

@@ -23,7 +23,7 @@ void sub_145b1e9f0(uint32_t a1)
     uint8_t local_78[15];
     uint8_t local_69[89];
 
-    if (a1 == 32) {
+    if (__builtin_expect(!!(a1 == 32), 1)) {
         sub_141edf030();
         sub_145b1ead0(); return;
     }
@@ -71,7 +71,7 @@ uint64_t sub_145b1eb10(struct s_145b1eb10_0 *a1)
         return v2 ? 0 : v1;
     }
     v3 = (struct s_145b1eb10_32 *)a1->f0x160_64;
-    if (v3 != NULL) {
+    if (__builtin_expect(!!(v3 != NULL), 0)) {
         v3->f0x10_64 = (uint64_t)&g_149e25018;
         v4 = a1->f0x160_64;
         *(uint64_u *)&g_149e25030 = v4;

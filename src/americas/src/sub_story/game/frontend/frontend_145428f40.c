@@ -20,27 +20,27 @@ uint64_t sub_145428f40(struct s_145428f40_0 *a1, void *a2, void *a3)
     v2 = a1->f0x38_64;
     *(uint64_u *)local_48 = v2;
     a1->f0x38_64 = (uint64_t)local_48;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         a1->f0x38_64 = v2;
         return (uint64_t)v1;
     }
     for (;;) {
         v3 = v1->f0x0_64;
         v4 = v1->f0x8_64;
-        if (v3 != 0) {
+        if (__builtin_expect(!!(v3 != 0), 0)) {
             ((fn_t)v4)(v3);
         } else {
             ((fn_t)v4)(a2, a3);
         }
         v5 = *(uint8_t *)&local_48[40];
-        if ((v5 & 1) == 0) {
+        if (__builtin_expect(!!((v5 & 1) == 0), 0)) {
             *(uint8_t *)&local_48[40] = v5 | 1;
             v1 = *(ptr_u *)&local_48[8];
         } else {
             v6 = *(ptr_u *)&local_48[8];
-            if (v6 == NULL) {
+            if (__builtin_expect(!!(v6 == NULL), 0)) {
                 v7 = *(uint64_u *)&local_48[16];
-                if (((((uint8_t)v7 & 1) == 0) | (v7 < 2)) != 0) {
+                if (__builtin_expect(!!(((((uint8_t)v7 & 1) == 0) | (v7 < 2)) != 0), 0)) {
                     v1 = NULL;
                 } else {
                     v8 = v7 & 0xfffffffffffffffe;

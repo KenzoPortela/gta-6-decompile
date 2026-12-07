@@ -13,7 +13,7 @@ uint64_t sub_1433f2b70(void *a1, uint32_t a2)
     uint64_t v6;
 
     v1 = *(uint32_u *)a1;
-    if (v1 == 0x1ffff) {
+    if (__builtin_expect(!!(v1 == 0x1ffff), 1)) {
         return 0;
     }
     v2 = *(ptr_u *)&g_14ab7f648;

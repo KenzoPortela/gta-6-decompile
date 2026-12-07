@@ -13,7 +13,7 @@ void sub_1416f47d0(struct s_1416f47d0_0 *a1)
     if (a1 != NULL) {
         if ((uint8_t)sub_144da4370(((uint64_t)a1 & 0xffffffffffffff00) | a1->f0x50_8) != 0) {
             v1 = *(ptr_u *)(sub_144e7b570(a1) + 56);
-            if (v1 != NULL) {
+            if (__builtin_expect(!!(v1 != NULL), 0)) {
                 sub_1416f4810(v1); return;
             }
         }

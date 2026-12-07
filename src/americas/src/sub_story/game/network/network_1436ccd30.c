@@ -156,7 +156,7 @@ struct class_14659e650 *sub_1436ccee0(void)
 
 void sub_1436ccef0(uint64_t a1, void *a2)
 {
-    if (a2 != NULL) {
+    if (__builtin_expect(!!(a2 != NULL), 0)) {
         sub_1457b8010(a2); return;
     }
     return;
@@ -252,7 +252,7 @@ struct s_145861cb0_0 *sub_1436cd020(void)
     struct s_145861cb0_0 *v1;
 
     v1 = (struct s_145861cb0_0 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(32, 8);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_145861cb0(v1);
     }
     return v1;

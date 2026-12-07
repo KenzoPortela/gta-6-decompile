@@ -10,7 +10,7 @@ void sub_145f0a050(struct s_145f0a050_0 *a1)
     uint32_t v2;
 
     v1 = *(ptr_u *)(a1->f0x0_64 + (uint64_t)(a1->f0x8_32 % a1->f0x10_32) * 368 + 32);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v2 = atomic_add32((uint64_t)&v1->f0x10_32, 0xffffffff);
         if (v2 == 1) {
             VCALL(v1, 0)(v1, 1);

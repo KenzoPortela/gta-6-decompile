@@ -4,7 +4,7 @@
 
 int8_t sub_140d56b20(struct s_140d56b20_0 *a1, struct s_140d56b20_1 *a2)
 {
-    uint32_t v1, v2;
+    int32_t v1, v2;
     bool v3;
 
     v1 = a2->f0x6c_32;

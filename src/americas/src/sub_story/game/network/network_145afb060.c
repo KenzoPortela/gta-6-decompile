@@ -11,7 +11,7 @@ uint64_t sub_145afb060(struct s_145afb060_0 *a1)
     uint32_t v5, v6, v7, v8, v12, v13;
 
     v1 = *(uint64_u *)&g_14ab83f20 + 31;
-    if ((uint32_t)(v1 >> 5) == 0) {
+    if (__builtin_expect(!!((uint32_t)(v1 >> 5) == 0), 1)) {
         return v1;
     }
     v2 = (v1 >> 5) & 0xffffffff;
@@ -28,7 +28,7 @@ uint64_t sub_145afb060(struct s_145afb060_0 *a1)
             v9 = a1->f0x8_64;
             v10 = (uint64_t)(v7 | v6) * 304 + *(uint64_u *)&g_14ab83f00;
             v11 = a1->f0x0_64;
-            if (v11 == 0) {
+            if (__builtin_expect(!!(v11 == 0), 0)) {
                 ((fn_t)v9)(v10);
             } else {
                 ((fn_t)v9)(v11, v10);

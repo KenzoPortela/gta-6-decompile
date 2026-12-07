@@ -31,7 +31,7 @@ void sub_140a530b0(struct s_140a530b0_0 *a1, uint64_t a2)
     uint32_t v4;
 
     v1 = (struct class_14633ab30 *)a1->f0x1f8_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = (struct class_14633ab30 *)sub_1401379f0(128);
         ((struct class_14633ab30 *)(v2))->ctor();
         a1->f0x1f8_64 = (uint64_t)v2;

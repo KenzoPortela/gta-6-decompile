@@ -26,7 +26,7 @@ int32_t class_1465cadd0::vf4(struct s_14002dec0_36 *a2)
     struct s_1442ea500_34 *v10;
 
     v1 = (struct s_1442ea500_32 *)sub_144f96a30(a2->f0x80_64);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         return 0;
     }
     v2 = (struct s_1442ea500_33 *)v1->f0x18_64;
@@ -51,7 +51,7 @@ int32_t class_1465cadd0::vf4(struct s_14002dec0_36 *a2)
                     } while (v8 != v9);
                 }
                 v5 = (struct s_1442ea500_37 *)v5->f0x28_64;
-                if (v5 == NULL) {
+                if (__builtin_expect(!!(v5 == NULL), 1)) {
                     v4 = NULL;
                     break;
                 }
@@ -74,7 +74,7 @@ int32_t class_1465cadd0::vf4(struct s_14002dec0_36 *a2)
                 } while (v13 != v14);
             }
             v10 = (struct s_1442ea500_34 *)v10->f0x28_64;
-            if (v10 == NULL) {
+            if (__builtin_expect(!!(v10 == NULL), 1)) {
                 v4 = NULL;
                 break;
             }
@@ -133,7 +133,7 @@ struct class_1465cad70 *sub_1442ea710(void)
     struct class_1465cad70 *v1;
 
     v1 = (struct class_1465cad70 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(24, 8);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         ((struct class_1465cad70 *)(v1))->ctor();
     }
     return v1;
@@ -163,7 +163,7 @@ int32_t class_1465cad70::vf4(struct s_14002dec0_36 *a2)
     struct s_1442ea770_37 *v10;
 
     v1 = (struct s_1442ea770_32 *)sub_144f96a30(a2->f0x80_64);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         return 0;
     }
     v2 = (struct s_1442ea770_33 *)v1->f0x18_64;

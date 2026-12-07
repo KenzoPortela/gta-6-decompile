@@ -7,13 +7,13 @@
 void sub_145efc440(struct s_145efc440_0 *a1, struct s_145efc440_1 *a2, void *a3)
 {
     void *v1, *v11;
-    uint32_t v2, v3, v4, v5, v6, v8, v9, v10, v13;
+    int32_t v2, v3, v4, v5, v6, v8, v9, v10, v13;
     uint64_t v7;
     uint8_t v12;
 
     v1 = (void *)a1 + 8;
     v2 = a1->f0x0_32;
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 1)) {
         __trap("bp");
     }
     v3 = *(uint32_u *)a3;

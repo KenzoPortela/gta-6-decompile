@@ -24,7 +24,7 @@ void *sub_1452a1500(void *a1, uint16_t a2, uint32_t a3)
         }
         v4 = v2;
     } while (v4 >= 1);
-    if ((uint64_t)v3 != (uint64_t)a1 + ((uint32_t)(v1 * 5) << 5) && *(uint32_u *)v3 == a3) {
+    if (__builtin_expect(!!((uint64_t)v3 != (uint64_t)a1 + ((uint32_t)(v1 * 5) << 5) && *(uint32_u *)v3 == a3), 0)) {
         return v3 + 8;
     }
     return NULL;

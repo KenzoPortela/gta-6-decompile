@@ -29,7 +29,7 @@ int8_t sub_141a50640(struct class_1466988f0 *a1, struct s_141a50640_1 *a2, uint3
         }
         if (v1->f0x88_8 == 1) {
             v2 = ~*(uint32_u *)a4;
-            if ((v2 & 0x108) == 0) {
+            if (__builtin_expect(!!((v2 & 0x108) == 0), 0)) {
                 v3 = 1;
                 if (a1->f0x208_f32 > v1->f0x74_f32) {
                     return v3;
@@ -41,7 +41,7 @@ int8_t sub_141a50640(struct class_1466988f0 *a1, struct s_141a50640_1 *a2, uint3
         }
         v4 = *(uint32_u *)a4;
         v5 = sub_14526cbc0(a2->f0x3b50_64);
-        if ((uint8_t)sub_141a50890((uint16_t)a1->f0x1e8_32, a3, (uint8_t)v5, v4) == 0) {
+        if (__builtin_expect(!!((uint8_t)sub_141a50890((uint16_t)a1->f0x1e8_32, a3, (uint8_t)v5, v4) == 0), 1)) {
             return 0;
         }
         if (!(a1->f0x204_f32 > v1->f0x5c_f32)) {
@@ -51,7 +51,7 @@ int8_t sub_141a50640(struct class_1466988f0 *a1, struct s_141a50640_1 *a2, uint3
         v7 = *(float_u *)(a1->f0x20_64 + 84);
         v8 = (uint128_t)as_u32(v7 * v7);
         VCALL(v6, 22)(v6, &local_c8, (uint32_t)v5);
-        if (*(uint8_t *)(sub_144f62370(*(uint64_u *)(v6->f0x3b30_64 + 8)) + 123) != 1) {
+        if (__builtin_expect(!!(*(uint8_t *)(sub_144f62370(*(uint64_u *)(v6->f0x3b30_64 + 8)) + 123) != 1), 0)) {
             v9 = local_c8;
         } else {
             v10 = (struct s_141a50640_38 *)sub_144f62370(*(uint64_u *)(v6->f0x3b30_64 + 8));
@@ -82,8 +82,8 @@ int32_t sub_141a50890(uint16_t a1, uint32_t a2, uint8_t a3, uint32_t a4)
 {
     uint64_t rax;
 
-    if (a3 == 0) {
-        if (a2 == 0xae577260) {
+    if (__builtin_expect(!!(a3 == 0), 0)) {
+        if (__builtin_expect(!!(a2 == 0xae577260), 1)) {
             if ((a1 >> 9) & 1) {
                 rax = (a4 & 0x40) >> 6;
             } else {
@@ -93,7 +93,7 @@ int32_t sub_141a50890(uint16_t a1, uint32_t a2, uint8_t a3, uint32_t a4)
             rax = 0;
         }
     } else {
-        if (a2 == 0x8d727699) {
+        if (__builtin_expect(!!(a2 == 0x8d727699), 0)) {
             rax = (rax & 0xffffffffffffff00) | 1;
             if (!((a1 >> 9) & 1)) {
                 return rax;

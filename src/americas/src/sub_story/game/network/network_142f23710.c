@@ -33,7 +33,7 @@ uint64_t sub_142f23710(struct s_142f23710_0 *a1, uint64_t a2)
                 v6 = (((v4 >> 22) ^ ((v8 >> 17) & 0x3ff)) | ((v8 & v9) ^ v9)) != 0 ? 0 : v7->f0x8_32 * (uint32_t)v5 + v7->f0x0_64;
             }
         }
-        if (v6 == a2) {
+        if (__builtin_expect(!!(v6 == a2), 1)) {
             return (uint64_t)v2;
         }
         v2 = v2 + 120;

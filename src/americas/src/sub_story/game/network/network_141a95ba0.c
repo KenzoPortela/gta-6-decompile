@@ -16,7 +16,7 @@ void sub_141a95ba0(void *a1, uint32_t a2)
         *(uint32_u *)(v4 + 28) = 0;
         v5 = v4 + 32;
         v6 = *(uint64_u *)v5;
-        if (v6 != 0) {
+        if (__builtin_expect(!!(v6 != 0), 0)) {
             sub_144d9c130(v6);
         }
         *(uint32_u *)(v4 + 24) = 0;
@@ -24,7 +24,7 @@ void sub_141a95ba0(void *a1, uint32_t a2)
         *(uint32_u *)(v4 + 12) = 0;
         v7 = v4 + 16;
         v8 = *(uint64_u *)v7;
-        if (v8 != 0) {
+        if (__builtin_expect(!!(v8 != 0), 0)) {
             sub_144d9c130(v8);
         }
         *(uint32_u *)(v4 + 8) = 0;

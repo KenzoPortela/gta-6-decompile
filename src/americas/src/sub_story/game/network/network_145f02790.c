@@ -10,7 +10,7 @@ void sub_145f02790(struct s_145f02790_0 *a1)
     if (a1->f0x18_64 == 0) {
         a1->f0x18_64 = *(uint64_u *)&g_149f361d0;
     }
-    if (a1->f0x20_64 == 0) {
+    if (__builtin_expect(!!(a1->f0x20_64 == 0), 1)) {
         a1->f0x20_64 = *(uint64_u *)&g_14a958678;
     }
     return;

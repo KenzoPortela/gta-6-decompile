@@ -11,13 +11,13 @@ void sub_1455c8760(void *a1, void *a2, uint32_t a3, uint32_t a4)
     uint16_t v17;
     v256_t v22, v23;
 
-    if (a4 < 8) {
+    if (__builtin_expect(!!(a4 < 8), 0)) {
         return;
     }
     v1 = *(uint64_u *)a2;
     v2 = a4 >> 3;
     v3 = a3 - 2;
-    if (a3 == 2) {
+    if (__builtin_expect(!!(a3 == 2), 0)) {
         v4 = v2 << 4;
         v5 = 0;
         for (;;) {

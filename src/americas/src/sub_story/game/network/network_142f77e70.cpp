@@ -30,7 +30,7 @@ void sub_142f77e70(void)
 
     *(ptr_u *)&g_147f005d0 = (void *)&g_1463aeee0;
     v1 = *(uint16_u *)&g_147f005f2;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         sub_1459733c0(((void *)(*(uint64_u *)&g_147f005e8)), v1);
     }
     ((struct class_146727710 *)((struct class_146727710 *)&g_147f005d0))->dtor(); return;

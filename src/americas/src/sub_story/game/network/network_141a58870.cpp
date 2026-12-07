@@ -12,7 +12,7 @@ uint64_t class_146639100::vf1(struct s_141a58870_1 *a2)
 
     v1 = (struct s_141a58870_32 *)a2->f0x20_64;
     v2 = (struct s_141a58870_33 *)v1->f0x10_64;
-    if ((v2->f0x52d2_8 & 2) != 0) {
+    if (__builtin_expect(!!((v2->f0x52d2_8 & 2) != 0), 1)) {
         return (uint64_t)v1;
     }
     v3 = as_f32(((uint32_t (*)(FD_ANYARGS))VCALL(v2, 33))(v2)) * 255.0f;

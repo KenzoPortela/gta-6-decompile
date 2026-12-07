@@ -33,7 +33,7 @@ uint64_t sub_1453bdff0(struct s_1453bdff0_0 *a1, void *a2)
     v11 = *(uint128_t *)((void *)a1 + 48);
     v12 = v9 / v8;
     v13 = (uint32_t)v_fcmp_une32x4(insert128(v6, as_u32(v9), 0, 32), 0) & (uint32_t)v_fcmp_une32x4((uint128_t)as_u32(v8), 0);
-    if (v12 > 1.0f || 0.0f > v12 || (v13 & 1) == 0) {
+    if (__builtin_expect(!!(v12 > 1.0f || 0.0f > v12 || (v13 & 1) == 0), 0)) {
         if ((v13 & 1) == 0) {
             v14 = 0.0f;
         } else {

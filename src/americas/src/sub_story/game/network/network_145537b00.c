@@ -11,12 +11,12 @@ void sub_145537b00(struct s_145537b00_0 *a1, struct s_145537b00_1 *a2)
     struct s_145537b00_33 *v2;
     uint64_t v3, v10, v11, v14, v15, v23, v24, v30, v32, v34;
     int32_t v4, v5, v21;
-    uint32_t v6, v9, v19, v20;
+    int32_t v6, v9, v19, v20;
     struct s_145537b00_34 *v7, *v22;
     struct s_145537b00_35 *v8;
     void *v12, *v16, *v17, *v18, *v25, *v26, *v29, *v31, *v33;
     uint8_t v13, v27;
-    uint16_t v28;
+    int16_t v28;
 
     v1 = (struct s_145537b00_32 *)a1->f0x8_64;
     if (v1 == NULL) {
@@ -28,8 +28,8 @@ void sub_145537b00(struct s_145537b00_0 *a1, struct s_145537b00_1 *a2)
     }
     v3 = a1->f0x28_64;
     if (v3 == 0 || v3 != a2->f0x28_64) {
-        v4 = v1->f0x30_32;
         v5 = v2->f0x30_32;
+        v4 = v1->f0x30_32;
         if (((v5 < 1) | (v4 < 1)) != 0) {
             return;
         }
@@ -42,7 +42,7 @@ void sub_145537b00(struct s_145537b00_0 *a1, struct s_145537b00_1 *a2)
             v10 = v7->f0x0_64;
             for (;;) {
                 v11 = v8->f0x0_64;
-                if (v11 == v10) {
+                if (__builtin_expect(!!(v11 == v10), 1)) {
                     v12 = (void *)a2->f0x0_64;
                     if (*(uint32_u *)(v12 + ((uint64_t)*(uint16_u *)(*(uint64_u *)a2->f0x8_64 + (uint64_t)v6 * 12 + 10) << 2)) != -1) {
                         v13 = v7->f0x8_8;
@@ -52,7 +52,7 @@ void sub_145537b00(struct s_145537b00_0 *a1, struct s_145537b00_1 *a2)
                             switch ((uint64_t)v13) {
                             case 0: case 1: case 2:
                                 v16 = (void *)a1->f0x0_64;
-                                if (*(uint32_u *)(v16 + ((uint64_t)*(uint16_u *)(*(uint64_u *)a1->f0x8_64 + (uint64_t)(uint16_t)v9 * 12 + 10) << 2)) == -1) {
+                                if (__builtin_expect(!!(*(uint32_u *)(v16 + ((uint64_t)*(uint16_u *)(*(uint64_u *)a1->f0x8_64 + (uint64_t)(uint16_t)v9 * 12 + 10) << 2)) == -1), 1)) {
                                     *(uint128_t *)(v16 + (v15 << 2)) = *(uint128_t *)(v12 + (v14 << 2));
                                 }
                                 break;

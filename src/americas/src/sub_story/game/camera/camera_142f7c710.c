@@ -30,8 +30,8 @@ void sub_142f7c710(void)
         if (((v9 >> 17) & 0x3ff) != v6 >> 22 || (v10 = v8->f0x30_32, (v9 & v10) != v10) || v8->f0x0_64 == 0) goto continue_b10;
         if (v3 != v4) {
             *(uint32_u *)v5 = *(uint32_u *)(v2 + ((uint64_t)(v4 - 1) << 2));
-            v4 = *(uint32_u *)&g_147f00c1c;
             v2 = *(ptr_u *)&g_147f00c20;
+            v4 = *(uint32_u *)&g_147f00c1c;
         }
         v11 = v4 - 1;
         *(uint32_u *)&g_147f00c1c = v11;

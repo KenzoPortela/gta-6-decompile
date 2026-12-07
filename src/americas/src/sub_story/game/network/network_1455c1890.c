@@ -41,7 +41,7 @@ int8_t sub_1455c1890(uint32_t a1, void *a2, uint32_t a3)
         }
         v10 = (void *)v3 + ((uint64_t)v4 << 3);
         if (v5 != v10 && v5->f0x0_32 == a3 && v5->f0x4_8 == 0) {
-            if (v5->f0x5_8 != 0) {
+            if (__builtin_expect(!!(v5->f0x5_8 != 0), 1)) {
                 return 1;
             }
         }

@@ -111,8 +111,8 @@ struct class_1462f3930 *class_1461b6090::vf19(struct class_1462f3930 *a2)
     sub_1423402d0(v1, &local_68);
     if (a2 != NULL) {
         v3 = local_68;
-        v4 = this->f0x90_64;
         v5 = this->f0x98_32;
+        v4 = this->f0x90_64;
         v6 = this->f0x9c_32;
         v7 = this->f0xa4_32;
         v8 = local_6c;
@@ -247,7 +247,7 @@ void sub_142340470(struct class_1462f3930 *a1)
     }
     v1 = (struct s_142340470_33 *)((struct class_1461b47f0 *)(a1))->sub_142340ba0();
     v2 = ((struct class_1461b47f0 *)(a1))->sub_142340c80();
-    if (v1 == NULL || v2 == 0) {
+    if (__builtin_expect(!!(v1 == NULL || v2 == 0), 0)) {
         return;
     }
     local_1f8 = v2;
@@ -617,7 +617,7 @@ void sub_142340e30(struct class_1461b6090 *a1)
     if (a1->f0xa8_8 != 1) {
         return;
     }
-    if (a1->f0xa0_8 != 1) {
+    if (__builtin_expect(!!(a1->f0xa0_8 != 1), 0)) {
         sub_14572a810(((struct class_1461b4740 *)(a1)));
     } else {
         sub_1422db460(((struct class_1461b4740 *)(a1)));

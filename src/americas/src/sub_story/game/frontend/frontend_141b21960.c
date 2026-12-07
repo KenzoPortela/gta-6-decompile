@@ -17,10 +17,10 @@ void sub_141b21960(uint8_t a1)
     uint32_t local_c;
 
     v1 = atomic_xchg8((uint64_t)&g_147128740, a1);
-    if (((v1 == 0) | (a1 != 0)) != 0) {
+    if (__builtin_expect(!!(((v1 == 0) | (a1 != 0)) != 0), 0)) {
         return;
     }
-    if (*(uint8_t *)&g_14712879c == 1) {
+    if (__builtin_expect(!!(*(uint8_t *)&g_14712879c == 1), 0)) {
         v2 = (struct s_141bd1eb0_0 *)sub_140c89430();
         if (v2 != NULL) {
             if ((uint8_t)sub_1421c4460(v2, 0, 0) != 0) {
@@ -28,7 +28,7 @@ void sub_141b21960(uint8_t a1)
             }
             v3 = *(uint8_t *)&g_14712878b;
             v4 = v3;
-            if (v3 != 0 || *(uint8_t *)&g_14712878c == 1) {
+            if (__builtin_expect(!!(v3 != 0 || *(uint8_t *)&g_14712878c == 1), 0)) {
                 if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
                     sub_1455db994();
                     v4 = *(uint8_t *)&g_14712878b;

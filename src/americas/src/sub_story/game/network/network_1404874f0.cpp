@@ -19,7 +19,7 @@ void class_14663e220::vf0(uint64_t a2, uint64_t a3)
 
     sub_1404875a0(((struct s_1400b2080_37 *)(this)), a2, a3);
     v1 = this->f0xe8_64;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = 0;
         for (;;) {
             sub_140487630(((struct s_140487630_0 *)(this->f0xe0_64 + v2)), a2, a3);
@@ -67,14 +67,14 @@ void sub_140487600(struct s_140487600_0 *a1, struct s_140487600_1 *a2)
 
 void sub_140487630(struct s_140487630_0 *a1, uint64_t a2, uint64_t a3)
 {
-    uint32_t v1;
+    int32_t v1;
     void *v2;
 
     if (a1->f0x8_64 != 0) {
         ((fn_t)a3)(a2, ((char *)((void *)a1)) + 8);
     }
     v1 = a1->f0x10_32 & 0x1f;
-    if (v1 - 13 < 2) {
+    if (__builtin_expect(!!(v1 - 13 < 2), 0)) {
         if (a1->f0x28_64 == 0) {
             return;
         }

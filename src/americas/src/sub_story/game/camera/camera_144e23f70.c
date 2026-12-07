@@ -53,7 +53,7 @@ void sub_144e23f70(struct s_144e23f70_0 *a1)
                     v14 = (void *)(a1->f0x98_64 + ((v13 % v12) << 3));
                     v15 = *(ptr_u *)v14;
                     if (v15 != NULL) {
-                        if (v13 != v15->f0x0_64) {
+                        if (__builtin_expect(!!(v13 != v15->f0x0_64), 0)) {
                             for (;;) {
                                 v16 = (struct s_144e23f70_33 *)v15->f0x10_64;
                                 if (v16 == NULL) goto L_144e240a6;
@@ -126,19 +126,19 @@ int8_t sub_144e241a0(uint32_t a1, uint32_t a2)
 
     v1 = *(uint64_u *)&g_14ab7f638;
     v2 = (a1 >> 28) & 3;
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 0)) {
         v3 = 280;
         v4 = a2 & 0x3fffff;
         v5 = v4 != 0x3fffff ? v4 : 0xffffffff;
         return (*(uint32_u *)(*(uint64_u *)(v1 + v3) + ((uint64_t)(v5 >> 5) << 2)) >> (v5 & 0x1f)) & 1;
     }
-    if (v2 != 1) {
+    if (__builtin_expect(!!(!(v2 != 1)), 1)) {
+        v3 = 296;
+    } else {
         if (v2 != 2) {
             return 0;
         }
         v3 = 312;
-    } else {
-        v3 = 296;
     }
     v4 = a2 & 0x3fffff;
     v5 = v4 != 0x3fffff ? v4 : 0xffffffff;

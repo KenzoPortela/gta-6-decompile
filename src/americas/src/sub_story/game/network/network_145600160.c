@@ -52,7 +52,7 @@ int8_t sub_1456001a0(struct s_1456001a0_0 *a1, void *a2, void *a3)
         } while (v2 != 0);
         *(uint64_u *)v3 = *(uint64_u *)v4;
     }
-    if ((uint32_t)ResetEvent(a1->f0x48_64) != 0) {
+    if (__builtin_expect(!!((uint32_t)ResetEvent(a1->f0x48_64) != 0), 0)) {
         if ((uint32_t)SetEvent(a1->f0x40_64) != 0) {
             *(uint64_u *)local_18 = a1->f0x48_64;
             *(uint64_u *)&local_18[8] = a1->f0x50_64;
@@ -77,12 +77,12 @@ void *sub_1456002c0(struct s_1456002c0_0 *a1)
         v1 = (struct s_1456002c0_0 *)a1->f0x0_64;
     }
     v2 = (void *)a1->f0x20_64;
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 1)) {
         v3 = 0;
         for (;;) {
             v2 = (void *)CreateFileW(v1, 259, 0, 0, 3, 0x110000, 0);
             if ((uint64_t)v2 != 0xffffffffffffffff) break;
-            if ((uint32_t)GetLastError() != 231) {
+            if (__builtin_expect(!!((uint32_t)GetLastError() != 231), 1)) {
                 return NULL;
             }
             if ((uint32_t)WaitNamedPipeW(v1, 2000) == 0) {

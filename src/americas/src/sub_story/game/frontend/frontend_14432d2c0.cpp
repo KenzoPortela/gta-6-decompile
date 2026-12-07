@@ -22,7 +22,7 @@ int32_t class_1465c4e20::vf4(struct s_14002dec0_36 *a2)
     struct s_14432d2c0_36 *v9;
 
     v1 = (struct s_14432d2c0_32 *)sub_144f96a30(a2->f0x80_64);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         return 0;
     }
     if (this->f0x10_32 == 0) {
@@ -59,7 +59,7 @@ int32_t class_1465c4e20::vf4(struct s_14002dec0_36 *a2)
 
 int8_t sub_14432d390(uint32_t a1, void *a2, uint32_t a3, uint32_t a4)
 {
-    uint32_t v1, v3, v4, v7, v9, v10, v11, v13, v14;
+    int32_t v1, v3, v4, v7, v9, v10, v11, v13, v14;
     uint128_t v2, v6;
     void *v5, *v8;
     uint64_t v12;
@@ -85,11 +85,11 @@ int8_t sub_14432d390(uint32_t a1, void *a2, uint32_t a3, uint32_t a4)
                 if (v11 == -1) {
                     return 0;
                 }
-                if (a4 == -1) {
+                if (__builtin_expect(!!(a4 == -1), 1)) {
                     return 1;
                 }
                 v12 = ((v10 & 0xf) << 4) + ((uint64_t)a2 + (uint64_t)(v11 >> 4) * 272);
-                if (a4 != 0) {
+                if (__builtin_expect(!!(a4 != 0), 0)) {
                     return *(uint32_u *)&g_14a943768 - *(uint32_u *)(v12 + 28) < a4;
                 }
                 v13 = *(uint32_u *)(v12 + 24);

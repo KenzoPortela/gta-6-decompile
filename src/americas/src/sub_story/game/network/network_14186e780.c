@@ -26,7 +26,7 @@ int8_t sub_14186e780(struct s_14186e780_0 *a1, void *a2, uint64_t a3)
     *(v256_u *)&local_248[32] = v256(0, 0, 0, 0);
     *(v256_u *)local_248 = v256(0, 0, 0, 0);
     strncpy(local_148, a2, 256);
-    if (sub_14003bd50(local_148, &g_146789c21) != 0) {
+    if (__builtin_expect(!!(sub_14003bd50(local_148, &g_146789c21) != 0), 0)) {
         sub_140643cd0();
         *(uint8_t *)(local_278 + ((uint64_t)((sub_1454524e0(a2) - (uint64_t)a2))) + 304) = 0;
     }
@@ -34,8 +34,8 @@ int8_t sub_14186e780(struct s_14186e780_0 *a1, void *a2, uint64_t a3)
     if (a1->f0xc_32 == 0) {
         return 0;
     }
-    *(uint64_u *)&local_278[40] = a3;
     v1 = *(uint64_u *)_stricmp;
+    *(uint64_u *)&local_278[40] = a3;
     v2 = 408;
     v3 = 0;
     do {
@@ -43,7 +43,7 @@ int8_t sub_14186e780(struct s_14186e780_0 *a1, void *a2, uint64_t a3)
         v5 = *(uint64_u *)v4;
         v6 = (void *)(*(int8_t *)(v4 + 15) < 0 ? v4 : (v5 == 0 ? (uint64_t)&g_14678d1bb : v5));
         strncpy(local_248, v6, 256);
-        if (sub_14003bd50(local_248, &g_146789c21) != 0) {
+        if (__builtin_expect(!!(sub_14003bd50(local_248, &g_146789c21) != 0), 0)) {
             sub_140643cd0();
             *(uint8_t *)(local_278 + ((uint64_t)((sub_1454524e0(v6) - (uint64_t)v6))) + 48) = 0;
         }
@@ -76,7 +76,7 @@ void sub_14186e920(void *a1)
         v4 = *(uint8_t *)v1;
         if (v4 != 47) {
             if (v4 == 0) {
-                if (((((uint64_t)v2 <= (uint64_t)a1) | v3) & 1) == 0 && *(uint8_t *)(v2 - 1) != 47) {
+                if (__builtin_expect(!!(((((uint64_t)v2 <= (uint64_t)a1) | v3) & 1) == 0 && *(uint8_t *)(v2 - 1) != 47), 0)) {
                     *(uint8_t *)v2 = 47;
                     v2 = v2 + 1;
                 }
@@ -84,9 +84,9 @@ void sub_14186e920(void *a1)
                 return;
             }
             if (v4 != 92) {
+                v3 = v3 | (v4 == 46);
                 *(uint8_t *)v2 = v4;
                 v1 = v1 + 1;
-                v3 = v3 | (v4 == 46);
                 goto continue_b5;
             }
         }

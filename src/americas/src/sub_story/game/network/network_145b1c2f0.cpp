@@ -67,7 +67,7 @@ void class_1462e7bc0::sub_145b1c3b0(uint32_t a2)
 
     this->f0x152_8 = this->f0x152_8 & 0xfb;
     this->f0x150_8 = this->f0x150_8 & 0xf8;
-    if (a2 != 32) {
+    if (__builtin_expect(!!(a2 != 32), 0)) {
         if (a2 == 2) {
             sub_144f1fb10(((char *)((void *)this)) + 312);
             this->f0x148_64 = 0xffffffff;

@@ -10,7 +10,7 @@
 
 void sub_1453587f0(struct s_1453587f0_0 *a1, uint32_t a2)
 {
-    uint32_t v1;
+    int32_t v1;
     uint64_t v2;
     uint8_t v3;
     uint64_t local_28;
@@ -44,7 +44,7 @@ uint64_t sub_1453588a0(struct s_1453588a0_0 *a1, void *a2)
 {
     uint64_t v1;
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 0)) {
         *(uint64_u *)a2 = 0;
         return 0;
     }
@@ -58,7 +58,7 @@ void sub_1453588c0(struct class_146703e10 *a1, struct s_140241990_0 *a2, uint64_
     uint64_t v1;
 
     v1 = (uint64_t)a1->vt->vf41;
-    if (v1 != (uint64_t)class_146703e10__vf41) {
+    if (__builtin_expect(!!(v1 != (uint64_t)class_146703e10__vf41), 0)) {
         ((fn_t)v1)(a1, a2, a3, class_146703e10__vf41); return;
     }
     ((void (*)(FD_ANYARGS))class_146703e10__vf41)(a1, a2, a3, class_146703e10__vf41); return;

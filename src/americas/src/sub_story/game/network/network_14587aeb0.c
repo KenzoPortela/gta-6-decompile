@@ -64,7 +64,7 @@ void sub_14587b0f0(uint64_t a1, uint16_t a2)
 
 void sub_14587b100(uint64_t a1, uint16_t a2)
 {
-    if (a2 == 0 || a1 == 0) {
+    if (__builtin_expect(!!(a2 == 0 || a1 == 0), 0)) {
         return;
     }
     sub_144d9c130(a1); return;

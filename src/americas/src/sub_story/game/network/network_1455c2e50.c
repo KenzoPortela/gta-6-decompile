@@ -8,12 +8,12 @@
 int32_t sub_1455c2e50(struct s_1455c2e50_0 *a1, uint64_t a2, uint64_t a3)
 {
     uint32_t v1, v4, v7;
-    uint64_t v2, v3;
+    int64_t v2, v3;
     uint8_t v5;
     struct s_1455c2e50_32 *v6;
 
     v1 = *(uint32_u *)&g_14a49c294;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = 0;
         v3 = (a3 & 0xffffffffffffff00) | 1;
         for (;;) {

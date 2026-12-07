@@ -6,10 +6,10 @@
 
 void sub_145865830(struct s_145865830_0 *a1)
 {
-    if (a1->f0x32_16 != 0) {
+    if (__builtin_expect(!!(a1->f0x32_16 != 0), 0)) {
         sub_145507240(a1->f0x28_64);
     }
-    if (a1->f0x22_16 != 0) {
+    if (__builtin_expect(!!(a1->f0x22_16 != 0), 0)) {
         sub_145507240(a1->f0x18_64); return;
     }
     return;

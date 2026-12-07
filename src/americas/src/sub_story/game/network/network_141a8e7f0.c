@@ -8,7 +8,7 @@ int32_t sub_141a8e7f0(uint64_t a1)
 {
     uint32_t v1;
 
-    if (a1 == 0) {
+    if (__builtin_expect(!!(a1 == 0), 0)) {
         v1 = 0;
     } else {
         v1 = (uint8_t)sub_141a8e820(*(uint64_u *)&g_14a4bbff8, a1);

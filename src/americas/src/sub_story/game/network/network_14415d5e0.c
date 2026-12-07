@@ -9,8 +9,8 @@ void sub_14415d5e0(void *a1, struct s_14415d5e0_1 *a2, struct s_14415d5e0_2 *a3)
     uint128_t v1, v2, v3, v4, v5, v6, v8, v9;
     float v7;
 
-    *(uint128_t *)a2 = 0;
     v1 = a3->f0x4_32;
+    *(uint128_t *)a2 = 0;
     v2 = a3->f0x0_32;
     v3 = a3->f0x8_32;
     v4 = v_fmuladd32x4(v_shuffle32x4(v3, v3, 0, 0, 0, 0), *(uint128_u *)(a1 + 96), v_fmuladd32x4(v_shuffle32x4(v2, v2, 0, 0, 0, 0), *(uint128_u *)(a1 + 64), v_fmuladd32x4(*(uint128_t *)(a1 + 80), v_shuffle32x4(v1, v1, 0, 0, 0, 0), u128(0x3f80000000000000, 0x0))));

@@ -14,8 +14,8 @@ int32_t sub_141a21870(uint32_t a1, uint8_t a2, void *a3, uint64_t a4)
     uint8_t local_40[24];
     uint8_t local_28[32];
 
-    *(ptr_u *)local_40 = a3;
     *(ptr_u *)local_58 = &local_60;
+    *(ptr_u *)local_40 = a3;
     *(uint64_u *)&local_58[8] = a4;
     *(ptr_u *)&local_40[8] = &local_60;
     *(ptr_u *)&local_40[16] = &local_64;

@@ -11,7 +11,7 @@ int32_t sub_14497dd30(struct s_14497dd30_0 *a1, void *a2, void *a3, uint64_t a4,
 
     v1 = a5;
     v2 = a1->f0x30_32;
-    if (((v2 == 0) | (v1 < 1)) != 0) {
+    if (__builtin_expect(!!(((v2 == 0) | (v1 < 1)) != 0), 0)) {
         return (uint64_t)(uint32_t)v1;
     }
     v3 = *(ptr_u *)(a1->f0x1c8_64 + 16);
@@ -27,8 +27,8 @@ int32_t sub_14497dd30(struct s_14497dd30_0 *a1, void *a2, void *a3, uint64_t a4,
         } while (v2 != v7);
         v8 = (uint32_t)(v4 - 1);
         if ((int32_t)v4 > 1) {
-            a4 = (uint32_t)a4 + 1;
             a2 = a2 + 8;
+            a4 = (uint32_t)a4 + 1;
             v4 = v8;
         } else {
             break;

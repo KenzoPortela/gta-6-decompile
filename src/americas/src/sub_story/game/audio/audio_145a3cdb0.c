@@ -5,7 +5,7 @@
 
 struct s_145a3cdb0_0 *sub_145a3cdb0(struct s_145a3cdb0_0 *a1)
 {
-    a1->f0x0_64 = 0xbf800000bf800000;
     a1->f0x8_32 = 0;
+    a1->f0x0_64 = 0xbf800000bf800000;
     return a1;
 }

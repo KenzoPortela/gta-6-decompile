@@ -10,7 +10,7 @@ void sub_1423ae2d0(int32_t a1, void *a2, uint8_t a3, uint32_t a4)
 
     v1 = sub_1423adf90(a4);
     if ((int32_t)v1 < a1) {
-        if ((uint8_t)sub_1423ae320(a2, (uint32_t)v1) != a3) {
+        if (__builtin_expect(!!((uint8_t)sub_1423ae320(a2, (uint32_t)v1) != a3), 1)) {
             sub_1423ae330(a2, a3, (uint32_t)v1); return;
         }
     }

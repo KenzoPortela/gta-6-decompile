@@ -220,7 +220,7 @@ void class_146195790::sub_1423a6680()
 
     sub_144ec8b40();
     v1 = (struct s_1423a6680_32 *)sub_144ec8b50();
-    if ((uint8_t)sub_14006e5d0(((struct s_1400262f0_0 *)(v1->f0x20_64)), v1->f0x28_16, 0xbaab6434) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_14006e5d0(((struct s_1400262f0_0 *)(v1->f0x20_64)), v1->f0x28_16, 0xbaab6434) == 0), 0)) {
         this->vt->vf14(this, 0); return;
     }
     return;
@@ -434,8 +434,8 @@ void sub_1423a6f10(struct s_1423a6f10_0 *a1)
 
     *(ptr_u *)local_28 = &local_30;
     *(ptr_u *)&local_28[8] = (void *)sub_1423a6f90;
-    *(ptr_u *)&local_28[16] = (void *)sub_1401167b0;
     local_30 = (uint64_t)local_31;
+    *(ptr_u *)&local_28[16] = (void *)sub_1401167b0;
     *(ptr_u *)&local_28[24] = (void *)sub_140004380;
     sub_14239afe0(a1->f0x1224_32, a1->f0x1228_64, ((uint64_t)(local_28)));
     sub_1423a66d0(((struct s_1423a66d0_0 *)(a1)));
@@ -509,8 +509,8 @@ void sub_1423a70b0(struct s_1423a70b0_0 *a1)
     *(ptr_u *)&local_30[8] = (void *)sub_1423a7130;
     *(ptr_u *)&local_30[16] = (void *)sub_1401167b0;
     local_38 = 0;
-    local_40 = (uint64_t)&local_38;
     *(ptr_u *)&local_30[24] = (void *)sub_140004380;
+    local_40 = (uint64_t)&local_38;
     sub_14239ad40(((struct s_1423036c0_0 *)(((char *)((void *)a1)) + 4104)), a1->f0x1b70_32, ((uint64_t)(local_30)));
     v1 = (struct s_142320120_0 *)local_38;
     if (v1 != NULL) {
@@ -735,8 +735,8 @@ void sub_1423a7250(struct s_1423a7250_0 *a1)
     *(uint32_u *)&local_c8[120] = v2->f0x6e0_32;
     *(ptr_u *)&local_c8[112] = (void *)&g_146558608;
     *(uint32_u *)&local_c8[128] = v2->f0x6e8_32;
-    *(uint32_u *)&local_c8[136] = v2->f0x6f0_32;
     *(uint8_t *)&local_730[1136] = a1->f0x480_8;
+    *(uint32_u *)&local_c8[136] = v2->f0x6f0_32;
     ((struct class_146195790 *)(v1))->sub_1423a5b40(((struct s_1423a5b40_1 *)(local_730)), ((struct s_1423a5b40_1 *)(v2)));
     *(ptr_u *)local_730 = (void *)&g_14655b9a0;
     *(ptr_u *)&local_730[1104] = (void *)&g_14655b9b0;
@@ -1705,7 +1705,7 @@ void sub_1423a7a20(struct s_1423a7a20_0 *a1, void *a2)
             v39 = (uint64_t)local_d0;
             v40 = (uint64_t)&g_14655b9b0;
         } else {
-            if ((uint64_t)a1 + 880 == (uint64_t)a2) {
+            if (__builtin_expect(!!((uint64_t)a1 + 880 == (uint64_t)a2), 0)) {
                 sub_14239b880(a1);
                 goto L_b59;
             }

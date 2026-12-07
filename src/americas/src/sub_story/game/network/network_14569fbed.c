@@ -14,8 +14,8 @@ void sub_14569fbed(struct s_14569fbed_0 *a1, struct s_14569fbed_1 *a2, struct s_
     v1 = a3->f0x0_64 & a4;
     v2 = a3->f0x8_64 & a4;
     v3 = a3->f0x10_64 & a4;
-    v4 = a3->f0x18_64 & a4;
     v5 = a3->f0x20_64 & a4;
+    v4 = a3->f0x18_64 & a4;
     v6 = a3->f0x28_64 & a4;
     v7 = a2->f0x0_64;
     v8 = v7 < v1;
@@ -24,8 +24,8 @@ void sub_14569fbed(struct s_14569fbed_0 *a1, struct s_14569fbed_1 *a2, struct s_
     a1->f0x0_64 = v7 - v1;
     v11 = a2->f0x10_64;
     v12 = sbb_borrow_u64(v11, v3, v10);
-    a1->f0x8_64 = v9 - v2 - v8;
     v13 = a2->f0x18_64;
+    a1->f0x8_64 = v9 - v2 - v8;
     v14 = sbb_borrow_u64(v13, v4, v12);
     a1->f0x10_64 = v11 - v3 - v10;
     v15 = a2->f0x20_64;

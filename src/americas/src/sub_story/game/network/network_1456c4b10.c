@@ -12,7 +12,7 @@ int32_t sub_1456c4b10(struct s_1404e37a0_0 *a1, uint8_t a2)
 
     if (a2 != 92) {
         v1 = (uint64_t)a2 - 8;
-        if (v1 < 6) {
+        if (__builtin_expect(!!(v1 < 6), 1)) {
             switch ((uint64_t)v1) {
             case 0:
                 v2 = sub_1404e37a0(a1, 92);
@@ -40,7 +40,7 @@ int32_t sub_1456c4b10(struct s_1404e37a0_0 *a1, uint8_t a2)
                 __unreachable();
             }
         } else {
-            if (a2 != 34) {
+            if (__builtin_expect(!!(a2 != 34), 1)) {
                 return 0;
             }
             v2 = sub_1404e37a0(a1, 92);

@@ -268,7 +268,7 @@ uint64_t class_146481390::vf23(struct s_14006be10_32 *a2)
     ((struct class_14647c600 *)((struct class_14647c600 *)this))->vf23(((struct s_1402432d0_32 *)(local_98)));
 L_b7:
     v8 = a2->f0x60_64;
-    if (v8 != 0) {
+    if (__builtin_expect(!!(v8 != 0), 1)) {
         v8 = ((fn_t)v8)(((uint64_t)a2 + 15) & 0xfffffffffffffff0);
     }
     return v8;
@@ -413,7 +413,7 @@ uint64_t class_146482390::vf5(struct s_140558c40_1 *a2)
                     } else {
                         v16 = (void *)sub_144d9c140(8, (uint64_t)v14 << 3);
                         v17 = this->f0xdc_32;
-                        if (v17 != 0) {
+                        if (__builtin_expect(!!(v17 != 0), 0)) {
                             v18 = (void *)this->f0xe0_64;
                             if (v17 != 1) {
                                 memcpy(v16, v18, (uint64_t)v17 << 3);
@@ -422,7 +422,7 @@ uint64_t class_146482390::vf5(struct s_140558c40_1 *a2)
                             }
                         }
                         v19 = this->f0xe0_64;
-                        if (v19 != 0) {
+                        if (__builtin_expect(!!(v19 != 0), 0)) {
                             sub_144d9c130(v19);
                         }
                         this->f0xe0_64 = (uint64_t)v16;
@@ -550,7 +550,7 @@ int8_t sub_14363cf10(struct s_14363cf10_0 *a1, struct s_1408e1a40_1 *a2)
                             do {
                                 v16 = ((struct s_1402169a0_33 *)(*(ptr_u *)(((char *)(v13)) + v15)));
                                 if (v16 == NULL) goto continue_b16;
-                                if (((uint8_t (*)(FD_ANYARGS))VCALL(v16, 0))(v16, 0x24e7293a)   != 0) {
+                                if (__builtin_expect(!!(((uint8_t (*)(FD_ANYARGS))VCALL(v16, 0))(v16, 0x24e7293a)   != 0), 1)) {
                                     v9 = (uint32_t)sub_14519fae0(((struct class_146600350 *)(*(uint64_u *)(v7->f0xb0_64 + 24))), ((struct s_1400704c0_1 *)(v16->f0x20_64)));
                                     goto L_b20;
                                 }

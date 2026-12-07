@@ -8,7 +8,7 @@
 
 void sub_14569cbc0(struct s_14569cbc0_0 *a1, struct s_14569cbc0_1 *a2, struct s_14569cbc0_2 *a3, uint64_t a4)
 {
-    uint64_t v1, v2, v3, v4, v5, v6, v9;
+    int64_t v1, v2, v3, v4, v5, v6, v9;
     bool v7, v8;
 
     v1 = a3->f0x0_64 & a4;

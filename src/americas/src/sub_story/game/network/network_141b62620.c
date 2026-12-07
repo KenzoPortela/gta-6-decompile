@@ -15,7 +15,7 @@ void sub_141b62620(struct s_141b62620_0 *a1, struct s_141b62620_1 *a2, void *a3)
 
     v1 = (void *)a1 + 16;
     v2 = a1->f0x0_32;
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 1)) {
         __trap("bp");
     }
     v3 = *(uint64_u *)a3;

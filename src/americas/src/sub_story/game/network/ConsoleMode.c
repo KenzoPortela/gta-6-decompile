@@ -26,7 +26,7 @@ int32_t sub_1455deb88(void)
     }
     v3 = shadow_0;
     v4 = v3 == 64;
-    if (v3 > 64) {
+    if (__builtin_expect(!!(v3 > 64), 0)) {
         if (v3 == 80) {
             return 4;
         }
@@ -44,7 +44,7 @@ int32_t sub_1455deb88(void)
     if (v4) {
         return 3;
     }
-    if (v3 == 16 || v3 == 32 || v3 == 33 || v3 == 48 || v3 == 49) {
+    if (__builtin_expect(!!(v3 == 16 || v3 == 32 || v3 == 33 || v3 == 48 || v3 == 49), 1)) {
         return 2;
     }
     return 0;

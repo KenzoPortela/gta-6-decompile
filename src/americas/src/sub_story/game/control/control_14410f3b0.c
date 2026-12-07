@@ -8,7 +8,7 @@
 uint64_t sub_14410f3b0(struct s_14410f3b0_0 *a1)
 {
     uint32_t v1;
-    uint16_t v2;
+    int16_t v2;
     struct s_14410f3b0_32 *v3;
     uint64_t v4;
     void *v5;

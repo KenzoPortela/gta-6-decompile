@@ -22,7 +22,7 @@ uint64_t class_1465d0b40::vf4()
     struct s_141a74d40_36 *v14;
 
     v1 = (struct s_141a74d40_32 *)this->f0x10_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         return (uint64_t)v1;
     }
     v2 = (struct s_141a74d40_33 *)v1->f0x20_64;
@@ -42,7 +42,7 @@ uint64_t class_1465d0b40::vf4()
         }
     L_b6:
         v1 = (struct s_141a74d40_32 *)this->f0x10_64;
-        if (v1 == NULL) {
+        if (__builtin_expect(!!(v1 == NULL), 0)) {
             return (uint64_t)v1;
         }
         v8 = (struct s_141a74d40_33 *)v1->f0x20_64;

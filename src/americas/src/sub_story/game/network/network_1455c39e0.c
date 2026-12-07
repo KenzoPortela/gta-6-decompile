@@ -13,21 +13,21 @@ int8_t sub_1455c39e0(uint32_t a1, void *a2, void *a3, void *a4, uint64_t a5, uin
     v1 = (void *)a5;
     v2 = (void *)a6;
     *(uint16_u *)a3 = 0x7fff;
-    *(uint16_u *)v1 = 0x7fff;
     *(uint16_u *)a4 = 0;
+    *(uint16_u *)v1 = 0x7fff;
     *(uint16_u *)v2 = 0;
     v3 = *(uint32_u *)a2;
     if (v3 < 1) {
         return (0 >= *(int16_u *)v1) & (*(int16_u *)a4 >= *(int16_u *)a3);
     }
     v4 = a2 + 4;
-    if (a1 != 3) {
+    if (__builtin_expect(!!(a1 != 3), 0)) {
         v5 = 0;
         v6 = 0;
         for (;;) {
             v7 = v4->f0xc_32;
             v4 = (void *)v4 + 20;
-            if (v7 >= 1) {
+            if (__builtin_expect(!!(v7 >= 1), 0)) {
                 v8 = v7;
                 for (;;) {
                     v9 = *(uint16_u *)a3;

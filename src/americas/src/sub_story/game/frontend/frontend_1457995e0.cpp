@@ -19,7 +19,7 @@ void class_1462ea3d0::dtor()
 
     this->vt = ((struct class_1462ea3d0_vtbl *)((void *)&g_1462ea3d0));
     v1 = (void *)this->f0x10_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         VCALL(v1, 0)(v1, 1); return;
     }
     return;

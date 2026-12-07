@@ -31,7 +31,7 @@ void sub_14198c780(struct s_14198c7f0_0 *a1)
     v2 = *(ptr_u *)&g_149e24db8;
     sub_14047e790(v2, &local_18, v1->f0x8_32);
     v3 = v1->f0x14_32;
-    if (v3 != 0) {
+    if (__builtin_expect(!!(v3 != 0), 0)) {
         sub_14047e790(v2, &local_14, v3);
         v4 = local_14;
     } else {

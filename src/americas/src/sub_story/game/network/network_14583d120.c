@@ -23,7 +23,7 @@ void sub_14583d120(struct s_14583d120_0 *a1)
     v2 = *(uint32_u *)&g_14a958358;
     v1->f0x4_32 = v2;
     v1->f0x8_32 = v2;
-    if (a1->f0x27_8 == 1) {
+    if (__builtin_expect(!!(a1->f0x27_8 == 1), 0)) {
         v1->f0xe_8 = 1;
     }
     v3 = v1->f0xf_8;
@@ -51,7 +51,7 @@ void sub_14583d180(struct s_14583d180_0 *a1, struct s_14583d180_1 *a2)
 
     v1 = a2->f0x10_32;
     v2 = a2->f0x14_32;
-    if ((uint8_t)sub_141b10bc0(v1, v2) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_141b10bc0(v1, v2) == 0), 1)) {
         return;
     }
     v3 = a1->f0x6c_32;

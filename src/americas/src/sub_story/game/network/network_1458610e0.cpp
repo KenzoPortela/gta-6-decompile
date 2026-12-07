@@ -25,7 +25,7 @@ uint64_t class_1463b57f0::vf14()
     ((struct class_1463b4f30 *)((struct class_1463b4f30 *)this))->vf14();
     v1 = this->f0x2940_8;
     v2 = sub_1412ea4e0(this->f0x10_32, v1);
-    if ((((v1 & 0x20) >> 5) & (uint8_t)v2) != 1) {
+    if (__builtin_expect(!!((((v1 & 0x20) >> 5) & (uint8_t)v2) != 1), 1)) {
         return v2;
     }
     v3 = (struct s_1458610e0_32 *)sub_14177cea0(this);

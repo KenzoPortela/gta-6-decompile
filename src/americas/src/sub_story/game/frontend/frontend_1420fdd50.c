@@ -14,7 +14,7 @@ uint64_t sub_1420fdd50(void *a1, uint8_t a2)
         return 0;
     }
     v1 = (struct s_1404cc440_0 *)VCALL(a1, 44)(a1);
-    if (a2 == 0) {
+    if (__builtin_expect(!!(a2 == 0), 0)) {
         return sub_144dd9c70(v1, 0xac411d57);
     }
     return sub_1452cd000(v1, 0xac411d57);

@@ -18,7 +18,7 @@ void sub_14571d960(struct s_14571d960_0 *a1, struct s_14571d960_1 *a2, uint32_t 
         *(ptr_u *)(v1 + 8) = a4;
         *(ptr_u *)(v1 + 16) = a4;
     } else {
-        if (a3 != 0) {
+        if (__builtin_expect(!!(a3 != 0), 0)) {
             a2->f0x0_64 = (uint64_t)a4;
             if (*(uint64_u *)v1 == (uint64_t)a2) {
                 v2 = v1;
@@ -54,8 +54,8 @@ void sub_14571d960(struct s_14571d960_0 *a1, struct s_14571d960_1 *a2, uint32_t 
                         v10 = (struct s_14571d960_1 *)v9->f0x0_64;
                         a2->f0x10_64 = (uint64_t)v10;
                         if (v10->f0x19_8 == 0) {
-                            v10->f0x8_64 = (uint64_t)a2;
                             v6 = (struct s_14571d960_1 *)a2->f0x8_64;
+                            v10->f0x8_64 = (uint64_t)a2;
                         }
                         v9->f0x8_64 = (uint64_t)v6;
                         if (v4->f0x0_64 == (uint64_t)a2) {

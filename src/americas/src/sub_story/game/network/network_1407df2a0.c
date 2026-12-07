@@ -16,7 +16,7 @@ float sub_1407df2a0(struct s_1407df2a0_0 *a1, struct s_1407df300_0 *a2, uint128_
         return as_f32((uint32_t)v1);
     }
     v2 = a1->f0x19ad4_32;
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 1)) {
         return as_f32((uint32_t)v1);
     }
     v3 = (void *)a1->f0x19ad8_64;
@@ -40,8 +40,8 @@ float sub_1407df300(struct s_1407df300_0 *a1, uint128_t a2)
 
     v1 = a1->f0x0_f32;
     v2 = a1->f0x8_f32;
-    v3 = a1->f0x4_f32 - v1;
     v4 = a1->f0xc_f32;
+    v3 = a1->f0x4_f32 - v1;
     v5 = v4 - v2;
     if (v3 != 0.0f) {
         v6 = (as_f32((uint32_t)a2) - v1) / v3;
@@ -50,7 +50,7 @@ float sub_1407df300(struct s_1407df300_0 *a1, uint128_t a2)
         v7 = as_f32((uint32_t)-(int32_t)(v1 <= as_f32((uint32_t)a2)) & 0x3f800000);
     }
     v8 = f32_unordered(v5, 0.0f);
-    if (f32_lessgreater(v5, 0.0f) || v8) {
+    if (__builtin_expect(!!(f32_lessgreater(v5, 0.0f) || v8), 0)) {
         v9 = (as_f32((uint32_t)a2) - v2) / v5;
         v10 = as_f32((uint32_t)v_select32x4(insert128(a2, (uint32_t)-(int32_t)(v9 < 0.0f), 0, 32), u128(0x3f8000003f800000, 0x3f8000003f800000), insert128(0x3f800000, as_u32(1.0f - f32_min_x86(1.0f, v9)), 0, 32)));
     } else {

@@ -484,7 +484,7 @@ void sub_14300e780(struct s_14300e780_0 *a1)
         v3 = 0;
         do {
             v4 = ((struct s_1412db420_34 *)(*(ptr_u *)(a1->f0x20_64 + v3 + 8)));
-            if (v4 != NULL) {
+            if (__builtin_expect(!!(v4 != NULL), 0)) {
                 sub_1459e60c0(((void *)(v4->f0x8_64)), v4->f0x12_16);
                 ((void (*)(FD_ANYARGS))sub_144d9c130)(v4, 24);
             }

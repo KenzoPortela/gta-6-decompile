@@ -214,7 +214,7 @@ void sub_143dfce20(int64_t a1, void *a2)
     v6 = (int64_t)v5 * -60000 + v4;
     v7 = v6 / 1000;
     v8 = (int64_t)v7 * -1000 + v6;
-    if ((int32_t)v1 < 1) {
+    if (__builtin_expect(!!((int32_t)v1 < 1), 0)) {
         local_50 = v7;
         local_58 = v5;
         v9 = 256;

@@ -33,18 +33,18 @@ void *sub_1417e1430(uint64_t a1, uint64_t a2, uint128_t a3)
             return (void *)((v6 & 0xffffffffffffff00) | ((uint8_t)v6 & 1));
         }
         v7 = *(ptr_u *)v5;
-        if (v7 == NULL) {
+        if (__builtin_expect(!!(v7 == NULL), 0)) {
             v6 = 0;
             return (void *)((v6 & 0xffffffffffffff00) | ((uint8_t)v6 & 1));
         }
         v8 = v4->f0x156_8;
-        if (v8 == 1) {
+        if (__builtin_expect(!!(v8 == 1), 0)) {
             v9 = as_f32(((uint32_t (*)(FD_ANYARGS))VCALL(v4, 8))(v4, a1, 1, 0));
         } else {
             *(ptr_u *)local_60 = v7;
             *(uint64_u *)&local_60[8] = a2;
             *(uint16_u *)&local_60[16] = 1;
-            if (v8 != 3) {
+            if (__builtin_expect(!!(v8 != 3), 0)) {
                 if ((v4->f0x18_8 & 0x20) != 0) {
                     v9 = 0.0f;
                 } else {

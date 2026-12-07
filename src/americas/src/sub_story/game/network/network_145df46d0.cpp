@@ -16,7 +16,7 @@ uint64_t class_1465bc570::vf3()
     v3 = (v1 & 0xfd) | ((v2 != 0) << 1);
     v4 = v3;
     this->f0x50_8 = v3;
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 0)) {
         v5 = 0;
     } else {
         v6 = this->vt->vf7(this);
@@ -32,7 +32,7 @@ uint64_t class_1465bc570::vf3()
     this->f0x4c_32 = 0x3f800000;
     this->f0x50_8 = this->f0x50_8 & 0x8e;
     v8 = this->f0x14_32;
-    if (v8 != 0) {
+    if (__builtin_expect(!!(v8 != 0), 0)) {
         v9 = (void *)this->f0x18_64;
         v10 = (uint64_t)v8 << 3;
         v11 = 0;

@@ -89,7 +89,7 @@ int32_t sub_1423c27c0(uint32_t a1, struct s_1423c27c0_1 *a2)
     local_28 = v1;
     v2 = VCALL(a2, 0)(a2, &local_28);
     v3 = ((uint64_t)&local_24 & 0xffffffffffffff00) | 1;
-    if ((uint8_t)v2 != 0) {
+    if (__builtin_expect(!!((uint8_t)v2 != 0), 0)) {
         return v3;
     }
     sub_142a299a0(local_2c);
@@ -160,7 +160,7 @@ void sub_1423c2920(struct s_1423c2920_0 *a1, void *a2)
 
     v1 = sub_1423c2960(a2);
     v2 = a1->f0x8_32;
-    if (((v2 != -1) & ((uint32_t)v1 == v2)) == 1) {
+    if (__builtin_expect(!!(((v2 != -1) & ((uint32_t)v1 == v2)) == 1), 1)) {
         VCALL(a1, 1)(a1, v2);
     }
     return;

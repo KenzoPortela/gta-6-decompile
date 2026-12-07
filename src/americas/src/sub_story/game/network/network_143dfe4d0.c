@@ -12,7 +12,7 @@ int32_t sub_143dfe4d0(struct s_143dfe4d0_0 *a1)
     if (a1 == NULL || a1->f0x8_32 == 0) {
         v1 = 0;
     } else {
-        if ((a1->f0x14_8 & 4) != 0) {
+        if (__builtin_expect(!!((a1->f0x14_8 & 4) != 0), 0)) {
             v2 = (void *)a1->f0x28_64;
         } else {
             v2 = (void *)a1 + 40;

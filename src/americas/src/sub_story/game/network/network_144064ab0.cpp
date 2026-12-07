@@ -114,7 +114,7 @@ int32_t sub_144064ba0(struct s_144064ba0_0 *a1, struct s_144064ba0_1 *a2, uint64
     } else if (v2 == 14) {
         sub_144064ee0(a2, ((void *)(a3)), sub_141d275c0(v1, local_128, 256, 0, 0));
     } else {
-        if (v2 == 11) {
+        if (__builtin_expect(!!(v2 == 11), 0)) {
             v3 = (void *)sub_141d275c0(v1, local_128, 256, 0, 0);
             sub_140c3eef0(a2, a3, v3);
             v4 = sub_14515f6a0(*(uint8_t *)(a2->f0x8_64 + 29));
@@ -126,7 +126,7 @@ int32_t sub_144064ba0(struct s_144064ba0_0 *a1, struct s_144064ba0_1 *a2, uint64
             sub_144064ea0(((struct s_14004bc60_32 *)(a2->f0x8_64)), a3, v7);
             return v5;
         }
-        if (v2 > 40 || !(((uint64_t)0x3f60000ff >> ((uint64_t)v2 & 0x3f)) & 1)) {
+        if (__builtin_expect(!!(v2 > 40 || !(((uint64_t)0x3f60000ff >> ((uint64_t)v2 & 0x3f)) & 1)), 0)) {
             return 0;
         }
         sub_144064f30(a2, a3, sub_141d275c0(v1, local_128, 256, 0, 0));
@@ -199,10 +199,10 @@ void sub_144064d70(struct s_144064d70_0 *a1, uint64_t a2, uint32_t a3, void *a4,
 
 void sub_144064ea0(struct s_144064ea0_0 *a1, uint64_t a2, uint64_t a3)
 {
-    uint32_t v1;
+    int32_t v1;
 
     v1 = (uint32_t)a1->f0x1d_8 - 7;
-    if (v1 > 8) {
+    if (__builtin_expect(!!(v1 > 8), 0)) {
         return;
     }
     switch ((uint64_t)v1) {
@@ -242,7 +242,7 @@ void sub_144064f30(struct s_144064f30_0 *a1, uint64_t a2, void *a3)
     uint64_t v6, v7, v9, v10, v12, v13, v15, v21, v22, v23, v28;
     uint128_t v14, v16, v17, v19, v24, v26, v29;
 
-    if (a3 == NULL) {
+    if (__builtin_expect(!!(a3 == NULL), 1)) {
         return;
     }
     v1 = (struct s_144064f30_32 *)a1->f0x8_64;
@@ -253,7 +253,7 @@ void sub_144064f30(struct s_144064f30_0 *a1, uint64_t a2, void *a3)
     switch ((uint64_t)v2) {
     case 0:
         v3 = (uint32_t)*(uint8_t *)a3 - 48;
-        if (v3 > 54 || !(((uint64_t)0x40000000400001 >> ((uint64_t)v3 & 0x3f)) & 1)) {
+        if (__builtin_expect(!!(v3 > 54 || !(((uint64_t)0x40000000400001 >> ((uint64_t)v3 & 0x3f)) & 1)), 0)) {
             v4 = 1;
         } else {
             v4 = 0;

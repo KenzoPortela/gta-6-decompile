@@ -21,7 +21,7 @@ void sub_14588b7a0(struct s_14588b7a0_0 *a1, uint64_t a2)
     uint64_t v2, v3;
 
     v1 = a1->f0x14_32;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = v1;
         for (;;) {
             sub_144865390(*(uint64_u *)(a1->f0x18_64 + (v2 << 3) - 8), a2);

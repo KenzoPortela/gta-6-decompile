@@ -19,8 +19,8 @@ int32_t class_1463be4b0::vf27(int32_t a2, uint32_t a3)
 
     if (a2 >= 0) {
         v1 = (struct s_14304cbb0_1 *)this->f0x10_64;
-        if (a2 == 1) {
-            if (a3 == 2) {
+        if (__builtin_expect(!!(a2 == 1), 0)) {
+            if (__builtin_expect(!!(a3 == 2), 1)) {
                 v2 = 0;
                 this->f0xc4_8 = this->f0xc4_8 | 0x20;
                 return v2;
@@ -30,7 +30,7 @@ int32_t class_1463be4b0::vf27(int32_t a2, uint32_t a3)
             }
             return sub_14304cc00(this->f0x128_32, v1);
         }
-        if (a2 != 0) {
+        if (__builtin_expect(!!(a2 != 0), 1)) {
             return 1;
         }
         if (a3 == 1) {

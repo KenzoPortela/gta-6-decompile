@@ -1,12 +1,12 @@
 # Progress
 
 ```
-Covered: 441667/441667 functions (100.00%), exact: 163817, avg similarity: 73.35%
+Covered: 441667/441667 functions (100.00%), exact: 164786, avg similarity: 73.70%
 Source tree: 27 files in original paths, 206523 at guessed paths, 0 in unsorted/, 807 names confirmed, 340 inferred
-Since last: tuner round 1: 5,500 of 126,914 files, 25,399 functions tuned, +119,559 points
+Since last: tuner round 1 continuing, see log numbers
 Decompiler: none
 Blocked: nothing
-Next: keep tuning; about 18h left at the current rate
+Next: keep tuning
 ```
 
 Target: `executable/game_scarlett_master.exe`, built with clang 19.1.7 (RSG-LLVM 0.0.105, GDK April 2026 Update 5) and lld.
@@ -27,7 +27,7 @@ Scores: normalized instruction similarity with relocations masked (`tools/fdc/di
 | Original names and naming conventions | partial: RTTI, import and library names used; placeholder names do not follow the original conventions yet |
 | C vs C++, classes, templates, header layout | partial: 61858 C++ files; methods of recovered classes are member functions declared inside their class (`tools/cpp.py`), C++ casts repaired from clang diagnostics (`tools/cppfix.py`); templates not recovered yet |
 | Every function compiles | 100.00% |
-| Every function below 100% tuned, leftovers logged as toolchain-caused | in progress: 25454 of 277850 tuned (24985 until no move improves, 67 could not be tuned alone), total gain 121840 points; accepted edits: expect0 17415, expect1 6950, order 4107, sign 2206, unexpect 1118, swap 490 |
+| Every function below 100% tuned, leftovers logged as toolchain-caused | in progress: 52754 of 276881 tuned (51885 until no move improves, 95 could not be tuned alone), total gain 273350 points; accepted edits: expect0 35727, expect1 13840, order 8167, sign 4038, unexpect 2085, swap 828 |
 | Work order: leaves, then library code, then outward through the call graph | the tuner orders files by call-graph layer: leaves, then library matches, then outward |
 | Recurring decompiler errors fixed with regression tests in separate commits | ongoing, see changelog |
 
@@ -35,34 +35,34 @@ Scores: normalized instruction similarity with relocations masked (`tools/fdc/di
 
 |  | functions | compiling | coverage | exact | avg similarity | avg (compiling) |
 |---|---|---|---|---|---|---|
-| .text | 441667 | 441667 | 100.00% | 163817 | 73.35% | 73.35% |
+| .text | 441667 | 441667 | 100.00% | 164786 | 73.70% | 73.70% |
 
 ## Subsystems
 
 |  | functions | compiling | coverage | exact | avg similarity | avg (compiling) |
 |---|---|---|---|---|---|---|
-| game | 342742 | 342742 | 100.00% | 120737 | 71.85% | 71.85% |
-| game-virtual | 98346 | 98346 | 100.00% | 42805 | 78.62% | 78.62% |
-| crt | 230 | 230 | 100.00% | 205 | 92.58% | 92.58% |
-| xbox-services | 186 | 186 | 100.00% | 11 | 33.60% | 33.60% |
-| std | 163 | 163 | 100.00% | 59 | 63.92% | 63.92% |
+| game | 342742 | 342742 | 100.00% | 121598 | 72.25% | 72.25% |
+| game-virtual | 98346 | 98346 | 100.00% | 42913 | 78.82% | 78.82% |
+| crt | 230 | 230 | 100.00% | 205 | 92.62% | 92.62% |
+| xbox-services | 186 | 186 | 100.00% | 11 | 33.62% | 33.62% |
+| std | 163 | 163 | 100.00% | 59 | 64.03% | 64.03% |
 
 ## Score distribution
 
 | bucket | functions |
 |---|---|
-|   0-9% | 3310 |
-|  10-19% | 11448 |
-|  20-29% | 23135 |
-|  30-39% | 30966 |
-|  40-49% | 35712 |
-|  50-59% | 37382 |
-|  60-69% | 42054 |
-|  70-79% | 36755 |
-|  80-89% | 33965 |
-|  90-99% | 22839 |
+|   0-9% | 3190 |
+|  10-19% | 10980 |
+|  20-29% | 22555 |
+|  30-39% | 30320 |
+|  40-49% | 35350 |
+|  50-59% | 37271 |
+|  60-69% | 41811 |
+|  70-79% | 36717 |
+|  80-89% | 34844 |
+|  90-99% | 23559 |
 | 100-109% | 284 |
-| exact | 163817 |
+| exact | 164786 |
 
 ## Not compiling yet
 
@@ -114,29 +114,29 @@ What stays different after tuning. The original build used Rockstar's clang fork
 
 | main remaining difference | functions |
 |---|---|
-| register allocation | 14882 |
-| instruction selection | 4033 |
-| block layout | 2890 |
-| vector and float code | 2815 |
-| calls and tail calls | 155 |
+| register allocation | 30651 |
+| instruction selection | 8260 |
+| block layout | 6547 |
+| vector and float code | 5388 |
+| calls and tail calls | 269 |
 
 | instruction difference left after tuning (- original, + ours) | functions |
 |---|---|
-| +mov | 17668 |
-| -mov | 15713 |
-| -je | 6950 |
-| +je | 6341 |
-| +lea | 5744 |
-| -lea | 5364 |
-| -cmp | 5318 |
-| +cmp | 4822 |
-| -jne | 3287 |
-| -jmp | 3115 |
-| -vmovaps | 3046 |
-| +jne | 2886 |
-| +call | 2111 |
-| -add | 2101 |
-| +sub | 2016 |
+| +mov | 36458 |
+| -mov | 32541 |
+| -je | 15126 |
+| +je | 13678 |
+| +lea | 11596 |
+| -lea | 10946 |
+| -cmp | 10597 |
+| +cmp | 9598 |
+| -jne | 7104 |
+| -jmp | 6402 |
+| +jne | 6285 |
+| -vmovaps | 6000 |
+| -add | 4291 |
+| +call | 3982 |
+| +sub | 3918 |
 
 ## Deferred functions
 

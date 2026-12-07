@@ -8,7 +8,7 @@ void class_14656b7a0__vf1(struct class_14656b7a0 *self, uint32_t a2)
 {
     uint64_t v1;
 
-    if (a2 != 6) {
+    if (__builtin_expect(!!(a2 != 6), 1)) {
         return;
     }
     v1 = (uint64_t)self->vt->vf4;

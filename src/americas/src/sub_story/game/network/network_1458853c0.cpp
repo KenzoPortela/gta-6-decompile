@@ -15,7 +15,7 @@ void *sub_1458853c0(struct s_1458853c0_0 *a1)
 
     v1 = (struct s_1458853c0_32 *)a1->f0x38_64;
     v2 = v1->f0x18_64;
-    if (v2 > 15) {
+    if (__builtin_expect(!!(v2 > 15), 0)) {
         v3 = (struct class_146639100 *)v1->f0x10_64;
         v1->f0x10_64 = (uint64_t)v3 + 16;
         v1->f0x18_64 = v2 - 16;

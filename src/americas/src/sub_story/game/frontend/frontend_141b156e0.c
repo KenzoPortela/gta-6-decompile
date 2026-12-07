@@ -4,7 +4,7 @@
 
 void sub_141b156e0(struct s_141b156e0_0 *a1)
 {
-    int32_t v1;
+    uint32_t v1;
     uint64_t v2;
     void *v3, *v4, *v5;
 
@@ -16,7 +16,7 @@ void sub_141b156e0(struct s_141b156e0_0 *a1)
     a1->f0x84_32 = 0;
     a1->f0x17cb8_8 = 0;
     v1 = a1->f0x0_32;
-    if (v1 > 0) {
+    if (__builtin_expect(!!(v1 > 0), 0)) {
         v2 = 0;
         v3 = (void *)a1 + 144;
         for (;;) {

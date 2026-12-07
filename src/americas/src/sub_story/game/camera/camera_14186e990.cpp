@@ -19,7 +19,7 @@ uint64_t class_1465bcc70::vf2()
     v2 = ((~v1 << 1) & 2) | v1;
     v3 = v2;
     this->f0x50_8 = v2;
-    if ((v2 & 2) == 0) {
+    if (__builtin_expect(!!((v2 & 2) == 0), 0)) {
         v4 = 0;
     } else {
         v5 = this->vt->vf7(this);
@@ -37,7 +37,7 @@ uint64_t class_1465bcc70::vf2()
     this->f0x50_8 = (v7 & 0x86) | 0x21;
     this->sub_14186eaa0((uint64_t)(&v8));
     v9 = this->f0x14_32;
-    if (v9 != 0) {
+    if (__builtin_expect(!!(v9 != 0), 0)) {
         v10 = (void *)this->f0x18_64;
         v11 = (uint64_t)v9 << 3;
         v12 = 0;

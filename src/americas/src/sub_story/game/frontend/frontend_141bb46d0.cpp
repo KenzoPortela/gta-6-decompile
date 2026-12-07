@@ -21,7 +21,7 @@ int32_t class_1464022f0::vf8(struct s_1403e9ea0_1 *a2, void *a3)
     v1 = a2->f0x394_8;
     v2 = ~v1;
     v3 = ((uint64_t)(uint32_t)((rax & 0xffffffffffffff00) | v1) & 0xffffffffffffff00) | v2;
-    if (((((v1 & 2) == 0) | v2) & 1) == 0) {
+    if (__builtin_expect(!!(((((v1 & 2) == 0) | v2) & 1) == 0), 0)) {
         v4 = a2->f0x114_32;
         if (!((v4 >> 13) & 1) && (((v1 & 4) == 0) | !((v4 >> 14) & 1)) != 0) {
             return 0;

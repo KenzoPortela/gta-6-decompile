@@ -21,7 +21,7 @@ int8_t sub_143e41f10(struct s_143e41f10_0 *a1, struct s_143e41f10_1 *a2)
     v3 = a2->f0x80_8;
     rax = (rax & 0xffffffffffffff00) | 1;
     v4 = a1->f0x80_8;
-    if (v4 < v3) {
+    if (__builtin_expect(!!(v4 < v3), 1)) {
         return rax;
     }
     if (v4 == v3 && a1->f0x78_64 > a2->f0x78_64) {

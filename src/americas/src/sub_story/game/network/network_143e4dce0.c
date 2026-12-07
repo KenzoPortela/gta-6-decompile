@@ -22,7 +22,7 @@ int32_t class_14655a290__vf16_off1(uint64_t a1, void *a2, struct s_143e4dce0_2 *
         v4 = v3;
     } else {
         v5 = VCALL(v1, 1)(v1, *(uint32_u *)&g_1498d4ac8);
-        if (v5 == 0) {
+        if (__builtin_expect(!!(v5 == 0), 1)) {
             v6 = *(ptr_u *)a3->f0x8_64;
             if (v6 == NULL) {
                 v7 = 0x800000;
