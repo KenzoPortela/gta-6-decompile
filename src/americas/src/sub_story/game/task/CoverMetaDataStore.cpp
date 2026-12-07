@@ -203,7 +203,7 @@ uint64_t sub_145920ce0(void)
     *(uint64_u *)&g_14924f640 = 0;
     ((struct class_1465283b0 *)((struct class_1465283b0 *)&g_14924f460))->vf2();
     *(uint8_t *)&g_14924f630 = *(uint8_t *)&g_14924f630 & 0xfe;
-    sub_1450bc1b0(&g_14924f638, 0);
+    sub_1450bc1b0(((struct s_140030be0_0 *)(&g_14924f638)), 0);
     atexit(sub_143a92af0);
     v2 = *(uint64_u *)&g_14abce390;
     *(uint64_u *)&g_14924f650 = 0;
@@ -271,7 +271,7 @@ uint64_t sub_145920ce0(void)
     *(ptr_u *)&g_14924f808 = (void *)&g_14924f7f0;
     *(ptr_u *)&g_14924f828 = (void *)&g_14924f810;
     *(ptr_u *)&g_14924f848 = (void *)&g_14924f830;
-    ((struct class_1461cf6b0 *)((struct class_1461cf6b0 *)&g_14924f850))->ctor("CoverMetaDataStore", 115);
+    ((struct class_1461cf6b0 *)((struct class_1461cf6b0 *)&g_14924f850))->ctor(((void *)("CoverMetaDataStore")), 115);
     atexit(sub_143a92b90);
     *(uint64_u *)&g_14924fa30 = 0;
     *(uint64_u *)&g_14924fa70 = 0;
@@ -522,7 +522,7 @@ uint64_t sub_145920ce0(void)
     *(uint32_u *)&g_149250fc0 = 0;
     *(uint64_u *)&g_149250fcc = 0x1ffff000003e8;
     *(uint32_u *)&g_149250fd4 = 0;
-    sub_144f66800(5, "caddy",   &v7);
+    ((uint64_t (*)(FD_ANYARGS))sub_144f66800)(5, "caddy",   &v7);
     *(uint64_u *)&g_149251010 = v7;
     *(uint32_u *)&g_149251018 = 1;
     *(uint64_u *)&g_14924f948 = 0;

@@ -37,7 +37,7 @@ uint64_t sub_145918580(void *a1, uint64_t a2, uint32_t a3, struct class_14653567
     }
     v5 = *(uint8_t *)(g_14abbf417 + v1);
     if (v5 != 255) {
-        v6 = *(ptr_u *)&g_1499ab008;
+        v6 = ((struct s_14001b020_1 *)(*(ptr_u *)&g_1499ab008));
         *(uint16_u *)(*(uint64_u *)(g_14abbf3d0 + v1) + ((uint64_t)((a3 & 0x1ffff) * *(uint32_u *)v2 + v5) << 1)) = ((uint64_t)a4 - v6->f0x0_64) / v6->f0x8_32;
     }
     VCALL(a1, 4)(a1, a2, a4);

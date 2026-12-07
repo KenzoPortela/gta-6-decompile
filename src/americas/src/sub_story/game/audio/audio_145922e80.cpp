@@ -15,5 +15,5 @@ void class_1461a2c90::vf24()
     if (v1 != NULL) {
         sub_1422b9220(v1);
     }
-    sub_141c38fe0(this); return;
+    sub_141c38fe0(((struct class_14630f060 *)(this))); return;
 }

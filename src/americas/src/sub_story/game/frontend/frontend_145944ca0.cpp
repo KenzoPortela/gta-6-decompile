@@ -17,7 +17,7 @@ int32_t class_1464ed6f0::vf6(struct s_14004dc20_0 *a2, void *a3)
     uint32_t v4;
     struct class_1466c9c30 *v5;
 
-    v1 = sub_144e6ea00(a2, 0);
+    v1 = ((uint64_t)(sub_144e6ea00(a2, 0)));
     v2 = (struct s_1450caf90_0 *)sub_144e6ea00(a2, this->f0x10_32);
     v3 = (v2 != NULL) & (v1 != 0);
     v4 = ((uint64_t)this & 0xffffffffffffff00) | v3;

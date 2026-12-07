@@ -13,7 +13,7 @@ uint64_t sub_14593fca0(struct s_1405f0ff0_0 *a1, void *a2, struct s_14593fcd0_2 
     uint8_t local_20[16];
 
     sub_14593fcd0(local_20, a2, a3);
-    return sub_1405f0ff0(a1, *(uint64_u *)&local_20[8], *(uint64_u *)local_20);
+    return ((uint64_t (*)(FD_ANYARGS))sub_1405f0ff0)(a1, *(uint64_u *)&local_20[8], *(uint64_u *)local_20);
 }
 
 void sub_14593fcd0(struct s_14593fcd0_0 *a1, void *a2, struct s_14593fcd0_2 *a3)

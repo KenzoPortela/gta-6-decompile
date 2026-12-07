@@ -67,7 +67,7 @@ int32_t sub_1459079c0(struct class_146522430 *a1, struct s_141aa8c20_1 *a2, stru
                 rbp = 0;
             }
         }
-        sub_145908390(v3, a2, v8, v6 > 63,   &v14);
+        ((void (*)(FD_ANYARGS))sub_145908390)(v3, a2, v8, v6 > 63,   &v14);
         if (as_f32((uint32_t)v14) > v4) {
             return 0;
         }

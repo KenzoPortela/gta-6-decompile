@@ -11,7 +11,7 @@ struct class_1461b4a60 *sub_145946410(void)
 {
     struct class_1461b4a60 *v1;
 
-    v1 = (struct class_1461b4a60 *)sub_144d9c160(80, 8);
+    v1 = (struct class_1461b4a60 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(80, 8);
     if (v1 != NULL) {
         ((struct class_1461b4a60 *)(v1))->ctor();
     }
@@ -21,7 +21,7 @@ struct class_1461b4a60 *sub_145946410(void)
 struct class_1461b4a60 *class_1461b4a60::ctor()
 {
     ((struct class_1461a9ca0 *)((struct class_1461a9ca0 *)this))->ctor();
-    this->vt = (void *)&g_1461b4a60;
+    this->vt = ((struct class_1461b4a60_vtbl *)((void *)&g_1461b4a60));
     this->f0x8_64 = (uint64_t)&g_1461b4af8;
     this->f0x10_64 = (uint64_t)&g_1461b4b08;
     this->f0x18_64 = (uint64_t)&g_1461b4b18;

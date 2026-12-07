@@ -35,7 +35,7 @@ int32_t sub_1459125c0(struct s_1459125c0_0 *a1, uint64_t a2, uint64_t a3, uint32
     uint128_t local_f8;
     uint8_t local_e8[92];
 
-    v1 = sub_145912880(a1->f0x30_64, a1->f0x38_64, __noarg, a4);
+    v1 = sub_145912880(((struct s_1400016d0_33 *)(a1->f0x30_64)), ((struct s_1459125c0_33 *)(a1->f0x38_64)), __noarg, a4);
     v2 = (rsi & 0xffffffffffffff00) | 1;
     if ((uint8_t)v1 != 0) {
         return v2;
@@ -68,30 +68,30 @@ int32_t sub_1459125c0(struct s_1459125c0_0 *a1, uint64_t a2, uint64_t a3, uint32
                 if (v12->f0x24a0_8 != 1) {
                     return v2;
                 }
-                sub_14022bfc0((void *)v12 + 9104, &local_f8);
+                sub_14022bfc0(((char *)((void *)v12)) + 9104, &local_f8);
                 v13 = (uint64_t)v4 & 0x1ffff;
                 if (v13 != 0x1ffff) {
-                    v14 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v4 >> 17) & 0x1f) << 3));
+                    v14 = ((struct s_14000b5b0_33 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v4 >> 17) & 0x1f) << 3))));
                     if (v14 == NULL) {
-                        local_108 = *(uint128_t *)((void *)v3 + 48);
+                        local_108 = *(uint128_t *)(((char *)((void *)v3)) + 48);
                     } else {
                         v15 = *(uint32_u *)(v14->f0x28_64 + (v13 << 2));
                         if (((v15 >> 17) & 0x3ff) != v4 >> 22) {
-                            local_108 = *(uint128_t *)((void *)v3 + 48);
+                            local_108 = *(uint128_t *)(((char *)((void *)v3)) + 48);
                         } else {
                             v16 = v14->f0x30_32;
                             if ((v15 & v16) != v16) {
-                                local_108 = *(uint128_t *)((void *)v3 + 48);
+                                local_108 = *(uint128_t *)(((char *)((void *)v3)) + 48);
                             } else if (v14->f0x0_64 == 0) {
-                                local_108 = *(uint128_t *)((void *)v3 + 48);
+                                local_108 = *(uint128_t *)(((char *)((void *)v3)) + 48);
                             } else {
-                                *(uint128_t *)local_e8 = *(uint128_t *)((void *)v3 + 96);
-                                sub_1417b1710(v4, v3->f0x330_64, &local_108, local_e8);
+                                *(uint128_t *)local_e8 = *(uint128_t *)(((char *)((void *)v3)) + 96);
+                                sub_1417b1710(v4, v3->f0x330_64, ((struct s_140005a50_0 *)(&local_108)), local_e8);
                             }
                         }
                     }
                 } else {
-                    local_108 = *(uint128_t *)((void *)v3 + 48);
+                    local_108 = *(uint128_t *)(((char *)((void *)v3)) + 48);
                 }
                 v17 = v_fsub32x4(local_f8, local_108);
                 v18 = v_fmul32x4(v17, v17);
@@ -106,7 +106,7 @@ int32_t sub_1459125c0(struct s_1459125c0_0 *a1, uint64_t a2, uint64_t a3, uint32
     }
     if (a1->f0x44_f32 >= *(float_u *)&g_149aa4098) {
         if (*(float_u *)&g_149aa409c >= v8) {
-            sub_14147d0f0(v10,   &v21);
+            ((void (*)(FD_ANYARGS))sub_14147d0f0)(v10,   &v21);
             if (as_f32((uint32_t)v21) > v9) {
                 return v2;
             }
@@ -126,14 +126,14 @@ int32_t sub_145912880(struct s_14026a8d0_0 *a1, struct s_145912880_1 *a2, uint64
     uint32_t v2, v3, v5, v6;
     struct s_145912880_32 *v4;
 
-    v1 = sub_14026a8d0(a1, 0, 0, (a4 & 0xffffffffffffff00) | 1);
+    v1 = ((uint64_t)(sub_14026a8d0(a1, 0, 0, (a4 & 0xffffffffffffff00) | 1)));
     v2 = a2->f0x328_32;
     if ((uint8_t)sub_141b41080(v2) == 0) {
         return 0;
     }
     v3 = v2 & 0x1ffff;
     if (v3 != 0x1ffff) {
-        v4 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v2 >> 17) & 0x1f) << 3));
+        v4 = ((struct s_140002320_36 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v2 >> 17) & 0x1f) << 3))));
         if (v4 != NULL) {
             v5 = v4->f0x30_32;
             v6 = *(uint32_u *)(v4->f0x28_64 + ((uint64_t)v3 << 2));

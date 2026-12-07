@@ -12,8 +12,8 @@ void class_1466736f0::sub_145919210()
 
     v1 = this->f0x10_64;
     if ((this->f0x148_8 & 8) == 0) {
-        if (sub_1451dc190(this->f0x320_64) != 0) {
-            if ((uint32_t)sub_140ad9f20((void *)this + 800) == 0) goto L_b3;
+        if (sub_1451dc190(((struct s_1403222f0_0 *)(this->f0x320_64))) != 0) {
+            if ((uint32_t)sub_140ad9f20(((char *)((void *)this)) + 800) == 0) goto L_b3;
         }
         v2 = this->f0x130_16;
         if (((uint8_t)v2 & 0x40) != 0) {

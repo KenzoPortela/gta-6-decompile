@@ -21,7 +21,7 @@ uint64_t class_146674170::vf145()
         if ((v2 & 1) == 0) {
             this->f0x148_8 = v2 | 1;
         }
-        this->f0x4d0_32 = (uint32_t)sub_1410a9b10(this->f0x508_64);
+        this->f0x4d0_32 = (uint32_t)sub_1410a9b10(((struct s_1400016d0_33 *)(this->f0x508_64)));
     }
     return ((struct class_1466736f0 *)((struct class_1466736f0 *)this))->vf145();
 }

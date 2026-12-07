@@ -19,7 +19,7 @@ uint64_t class_14652eac0::vf15(struct s_14593f7b0_1 *a2, struct s_140001440_32 *
     struct s_14593f7b0_32 *v2;
     uint64_t v3, v4;
 
-    v1 = (struct s_14593f940_0 *)((struct class_14652e780 *)((struct class_14652e780 *)this))->vf15(a2, a3, a4);
+    v1 = (struct s_14593f940_0 *)((struct class_14652e780 *)((struct class_14652e780 *)this))->vf15(((struct s_14593f860_1 *)(a2)), a3, a4);
     if (a2 == NULL) {
         return (uint64_t)v1;
     }
@@ -44,13 +44,13 @@ uint64_t class_14652eac0::vf15(struct s_14593f7b0_1 *a2, struct s_140001440_32 *
         if ((v2->f0xb242_8 & 0x20) == 0) {
             if ((v2->f0xb274_8 & 4) != 0) {
                 v4 = 103;
-                return sub_14195f600(*(uint32_u *)((void *)v1 + 20), v4, 0);
+                return sub_14195f600(*(uint32_u *)(((char *)((void *)v1)) + 20), v4, 0);
             }
         }
     }
     if ((v2->f0xb274_8 & 2) != 0) {
         v4 = 104;
-        return sub_14195f600(*(uint32_u *)((void *)v1 + 20), v4, 0);
+        return sub_14195f600(*(uint32_u *)(((char *)((void *)v1)) + 20), v4, 0);
     }
     return (uint64_t)v1;
 }
@@ -59,7 +59,7 @@ uint64_t class_14652e780::vf15(struct s_14593f860_1 *a2, struct s_140001440_32 *
 {
     struct s_14593f860_32 *v1;
 
-    ((struct class_14652e5e0 *)((struct class_14652e5e0 *)this))->vf15(a2, a3, a4);
+    ((struct class_14652e5e0 *)((struct class_14652e5e0 *)this))->vf15(((struct s_143b91190_1 *)(a2)), a3, a4);
     if (a2 != NULL) {
         v1 = (struct s_14593f860_32 *)a2->f0x6120_64;
         if (v1 != NULL && (v1->f0x60_8 & 4) != 0) {

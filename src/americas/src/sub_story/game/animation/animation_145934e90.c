@@ -87,7 +87,7 @@ struct s_145935320_0 *sub_145934e90(void)
     *(uint32_u *)&g_149e4e9d4 = 1000;
     *(v256_u *)&g_149e4e9d8 = v256(0, 0, 0, 0);
     *(v256_u *)&g_149e4e9e8 = v256(0, 0, 0, 0);
-    atexit(sub_1447a8cf0, 13, 176, 224);
+    ((int32_t (*)(FD_ANYARGS))atexit)(sub_1447a8cf0, 13, 176, 224);
     *(uint128_u *)&g_149e4ea10 = 0;
     *(uint64_u *)&g_149e4ea20 = 0;
     *(ptr_u *)&g_149e4ea08 = (void *)&g_149e4ea08;
@@ -103,7 +103,7 @@ struct s_145935320_0 *sub_145934e90(void)
     *(uint64_u *)&g_149e4eab0 = 0;
     *(uint8_t *)&g_149e4eab8 = 0;
     *(uint8_t *)&g_149e4eac0 = 0;
-    atexit(sub_1447a8e10, 14, 224, 0);
+    ((int32_t (*)(FD_ANYARGS))atexit)(sub_1447a8e10, 14, 224, 0);
     sub_141c45c40(&g_149e4eac8);
     atexit(sub_1447a8e30);
     sub_145935320(&g_14abc3ac0, 11);

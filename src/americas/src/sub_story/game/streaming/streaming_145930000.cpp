@@ -39,7 +39,7 @@ void sub_145930040(struct class_1465bffb0 *a1)
                 v4 = (void *)((struct class_1466c7160 *)(a1))->sub_141bd9130(v1);
                 v5 = (struct s_145930040_32 *)a1->f0x58_64;
                 a1->f0x68_32 = *(uint32_u *)(a1->f0x48_64 + 24);
-                sub_140bd14b0(v5->f0x1dc_32, v5->f0x1e0_64, 33, (void *)a1 + 96, v4);
+                sub_140bd14b0(v5->f0x1dc_32, ((void *)(v5->f0x1e0_64)), 33, ((char *)((void *)a1)) + 96, ((uint64_t)(v4)));
                 a1->f0x30_32 = 0;
             }
         }

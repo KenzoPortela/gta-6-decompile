@@ -7,13 +7,13 @@
 struct class_1463cf660 *class_1463cf660::ctor()
 {
     ((struct class_1463cf640 *)((struct class_1463cf640 *)this))->ctor();
-    this->vt = (void *)&g_1463cf660;
+    this->vt = ((struct class_1463cf660_vtbl *)((void *)&g_1463cf660));
     this->f0x8_32 = 0;
     return this;
 }
 
 struct class_1463cf640 *class_1463cf640::ctor()
 {
-    this->vt = (void *)&g_1463cf640;
+    this->vt = ((struct class_1463cf640_vtbl *)((void *)&g_1463cf640));
     return this;
 }

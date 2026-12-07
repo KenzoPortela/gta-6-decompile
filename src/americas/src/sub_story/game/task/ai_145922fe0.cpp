@@ -39,7 +39,7 @@ int32_t sub_145922fe0(uint32_t a1, struct s_145922fe0_1 *a2)
     } else {
         ((struct class_1463e2020 *)((struct class_1463e2020 *)local_68))->ctor_122();
         do {
-            if ((uint8_t)sub_144e68240(v2, local_68) == 0) {
+            if ((uint8_t)sub_144e68240(v2, ((struct s_144e68240_1 *)(local_68))) == 0) {
                 return 0;
             }
             v5 = *(ptr_u *)&local_68[32];
@@ -69,10 +69,10 @@ int32_t sub_145922fe0(uint32_t a1, struct s_145922fe0_1 *a2)
 struct class_1463e2020 *class_1463e2020::ctor_122()
 {
     this->f0x8_64 = 0;
-    *(uint128_u *)((void *)this + 24) = 0;
+    *(uint128_u *)(((char *)((void *)this)) + 24) = 0;
     this->f0x28_64 = 0;
     this->f0x30_32 = 0xb2d29eb0;
-    this->vt = (void *)&g_1463e2020;
+    this->vt = ((struct class_1463e2020_vtbl *)((void *)&g_1463e2020));
     this->f0x10_32 = 124;
     return this;
 }

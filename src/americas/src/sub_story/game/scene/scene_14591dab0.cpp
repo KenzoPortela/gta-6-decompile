@@ -12,11 +12,11 @@ struct class_146187d60 *sub_14591dab0(void *a1, struct s_14591db00_2 *a2)
 {
     struct class_146187d60 *v1, *v2;
 
-    v1 = (struct class_146187d60 *)sub_144d9c160(64, 8);
+    v1 = (struct class_146187d60 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(64, 8);
     if (v1 == NULL) {
         v2 = NULL;
     } else {
-        ((struct class_146187d60 *)(v1))->ctor(*(uint64_u *)a1, a2);
+        ((struct class_146187d60 *)(v1))->ctor(((void *)(*(uint64_u *)a1)), a2);
         v2 = v1;
     }
     sub_141cff250(v2);
@@ -29,7 +29,7 @@ struct class_146187d60 *class_146187d60::ctor(void *a2, struct s_14591db00_2 *a3
 
     ((struct class_146187c20 *)((struct class_146187c20 *)this))->ctor();
     this->f0x20_64 = (uint64_t)a2;
-    this->vt = (void *)&g_146187d60;
+    this->vt = ((struct class_146187d60_vtbl *)((void *)&g_146187d60));
     v1 = a3->f0x0_64;
     if (v1 <= VCALL(a2, 28)(a2)) {
         v2 = a3->f0x0_64;

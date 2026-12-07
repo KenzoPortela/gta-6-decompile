@@ -159,7 +159,7 @@ struct class_1461ddc20 *sub_14592d210(uint32_t a1, uint64_t a2, uint32_t a3, uin
         v3 = v2;
     } else {
         v4 = v2 >> 1;
-        sub_14592d380((v2 > 1 ? v4 : 1) + v2, (uint8_t)v4);
+        ((void (*)(FD_ANYARGS))sub_14592d380)((v2 > 1 ? v4 : 1) + v2, (uint8_t)v4);
         v3 = *(uint32_u *)&g_1475a016c;
     }
     v5 = *(ptr_u *)&g_1475a0170;
@@ -251,7 +251,7 @@ void sub_14592d4e0(void)
 
     v1 = *(ptr_u *)&g_14abbeef0;
     v2 = sub_1450cef40(v1->f0x8_64, v1->f0x10_32, 0xcc4850ab, 1);
-    sub_144fd9dd0(&local_18, sub_144fc99c0(0, 5, 171), 171);
+    ((void * (*)(FD_ANYARGS))sub_144fd9dd0)(&local_18, ((void * (*)(FD_ANYARGS))sub_144fc99c0)(0, 5, 171), 171);
     v3 = (struct s_14592d4e0_33 *)sub_144f97130(56);
     if (v3 != NULL) {
         v3->f0x20_64 = 0;

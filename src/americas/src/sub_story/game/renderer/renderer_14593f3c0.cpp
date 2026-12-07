@@ -14,14 +14,14 @@ struct class_14673a110 *class_14673a110::vf2(uint32_t a2)
 {
     struct class_14663bde0 *v1;
 
-    this->vt = (void *)&g_14673a110;
-    sub_14593f430((void *)this + 160);
-    sub_140bd6970((void *)this + 152);
-    sub_141a49260((void *)this + 144);
-    sub_140ea94a0((void *)this + 136);
+    this->vt = ((struct class_14673a110_vtbl *)((void *)&g_14673a110));
+    sub_14593f430(((char *)((void *)this)) + 160);
+    sub_140bd6970(((char *)((void *)this)) + 152);
+    sub_141a49260(((char *)((void *)this)) + 144);
+    sub_140ea94a0(((char *)((void *)this)) + 136);
     ((struct class_14672a950 *)((struct class_14672a950 *)this))->ctor();
     if (a2 != 0) {
-        v1 = *(ptr_u *)&g_14abcc310;
+        v1 = ((struct class_14663bde0 *)(*(ptr_u *)&g_14abcc310));
         v1->vt->vf12__purecall(v1, this);
     }
     return this;

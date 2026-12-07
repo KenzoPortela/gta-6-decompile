@@ -27,11 +27,11 @@ int8_t class_1465d6470::vf4(struct s_140a7ba40_1 *a2)
     if (v2 == NULL) {
         return 0;
     }
-    v3 = (struct s_1459179c0_33 *)sub_140a7bac0(a2->f0x90_64);
+    v3 = (struct s_1459179c0_33 *)sub_140a7bac0(((struct s_140a7bac0_0 *)(a2->f0x90_64)));
     if (v3 != NULL) {
         v4 = v3->f0x18_64 == v1;
     } else {
-        v5 = (struct s_1459179c0_34 *)sub_1404f17e0(a2);
+        v5 = (struct s_1459179c0_34 *)sub_1404f17e0(((struct s_14002dec0_36 *)(a2)));
         if (v5 == NULL) {
             return 0;
         }
@@ -85,11 +85,11 @@ int8_t sub_145917aa0(uint64_t a1, void *a2)
     }
     v2 = *(ptr_u *)&g_149aa3a10;
     v3 = (uint64_t)v1 << 5;
-    while (*(uint64_u *)(v2 + 16) != a1) {
+    while (*(uint64_u *)(((char *)(v2)) + 16) != a1) {
         if (v3 == 32) {
             return 0;
         }
-        v2 = v2 + 32;
+        v2 = ((char *)(v2)) + 32;
         v3 = v3 - 32;
     }
     *(ptr_u *)a2 = v2;

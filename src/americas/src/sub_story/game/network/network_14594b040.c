@@ -39,7 +39,7 @@ int32_t sub_14594b040(struct s_141c729d0_1 *a1, uint64_t a2)
     v5 = *(uint32_u *)&g_14a4b9c2c;
     if (v5 == *(uint32_u *)&g_14a4b9c28) {
         v6 = v5 >> 1;
-        sub_14594b170((v5 > 1 ? v6 : 1) + v5, (uint8_t)v6);
+        ((void (*)(FD_ANYARGS))sub_14594b170)((v5 > 1 ? v6 : 1) + v5, (uint8_t)v6);
         v7 = *(uint32_u *)&g_14a4b9c2c;
     } else {
         v7 = v5;

@@ -36,11 +36,11 @@ struct class_1465a29d0 *sub_14591dfb0(void)
         }
         v8 = *(ptr_u *)&g_149e4ff08;
         *(uint32_u *)&g_149e4ff10 = v7 + 1;
-        v9 = v8 + (uint64_t)(uint32_t)v7 * 24;
+        v9 = ((char *)(v8)) + (uint64_t)(uint32_t)v7 * 24;
         *(ptr_u *)v9 = v4;
-        *(uint64_u *)(v9 + 8) = v6;
-        *(uint8_t *)(v9 + 16) = 1;
-        sub_144ec6670(__noarg);
+        *(uint64_u *)(((char *)(v9)) + 8) = v6;
+        *(uint8_t *)(((char *)(v9)) + 16) = 1;
+        ((uint64_t (*)(FD_ANYARGS))sub_144ec6670)(__noarg);
         *(uint64_u *)&g_149e4ff20 = *(uint64_u *)&g_149e4ff20 + v6;
     } else {
         v4 = (struct class_1465a29d0 *)sub_144d9c140(8, 32);

@@ -13,7 +13,7 @@ void sub_14591b3e0(uint64_t a1, struct class_146351b70 *a2)
 
 struct class_146351b70 *class_146351b70::ctor()
 {
-    this->vt = (void *)&g_146351b70;
+    this->vt = ((struct class_146351b70_vtbl *)((void *)&g_146351b70));
     this->f0x8_8 = 1;
     return this;
 }

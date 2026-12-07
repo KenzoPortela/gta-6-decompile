@@ -137,7 +137,7 @@ L_b7:
         v29 = (struct s_145911ac0_34 *)sub_144d9f7c0(*(uint32_u *)(v20 + 156));
         v30 = v29->f0x1550_32;
         local_f8 = *(uint128_t *)((void *)v29 + 5440);
-        sub_144edcc50(&local_f8, v30, 1,   &v31);
+        ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_f8, v30, 1,   &v31);
         v32 = (struct s_144e2d5a0_0 *)sub_144edcaf0(v29);
         sub_141083180(v29->f0x8_64, local_4f8, v32, v31);
         v33 = *(float_u *)&local_4f8[4];

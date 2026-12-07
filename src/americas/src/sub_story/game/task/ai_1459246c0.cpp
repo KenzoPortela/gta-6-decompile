@@ -30,7 +30,7 @@ void *class_1466bde30::vf138()
     if (v2 == NULL || v6 == NULL) {
         return v6;
     }
-    return sub_144dc4620(v6 + 0x3c04, v2->f0x9c_32);
+    return ((void *)(sub_144dc4620(((struct s_140005030_32 *)(((char *)(v6)) + 0x3c04)), v2->f0x9c_32)));
 }
 
 void sub_145924730(struct s_145924730_0 *a1)

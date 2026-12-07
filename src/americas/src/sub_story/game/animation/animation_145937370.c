@@ -33,7 +33,7 @@ int8_t sub_145937380(struct s_145937380_0 *a1, struct s_144d9e2f0_0 *a2)
     v7 = v6 + (~*(uint32_u *)v6 & 1) * 320;
     v8 = *(uint8_t *)(v7 + 16) == 0 ? 0 : (uint64_t)v7 + 24;
     *(ptr_u *)(v8 + 8) = a2;
-    v9 = sub_1403c67d0(a2, 0xe6bf9f60, 19);
+    v9 = ((int8_t (*)(FD_ANYARGS))sub_1403c67d0)(a2, 0xe6bf9f60, 19);
     *(uint8_t *)(v8 + 16) = v9;
     return v9;
 }

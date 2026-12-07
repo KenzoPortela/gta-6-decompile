@@ -35,7 +35,7 @@ uint64_t class_1463c0030::sub_145917f70(struct s_1400016d0_33 *a2)
     if (v1 != NULL) {
         v2 = v1->f0x48_32;
         if (v2 != 0) {
-            v3 = sub_1400ff260(this->f0x58_64, this->f0x60_16, v2);
+            v3 = ((uint64_t)(sub_1400ff260(((struct s_1400262f0_0 *)(this->f0x58_64)), this->f0x60_16, v2)));
             if (v3 != 0) {
                 return v3;
             }
@@ -54,7 +54,7 @@ uint64_t class_1463c0030::sub_145917f70(struct s_1400016d0_33 *a2)
         if (v6 != NULL) {
             v7 = *(uint32_u *)(v6->f0x10_64 + 772);
             if (v7 != 0) {
-                v3 = sub_1400ff260(this->f0x58_64, this->f0x60_16, v7);
+                v3 = ((uint64_t)(sub_1400ff260(((struct s_1400262f0_0 *)(this->f0x58_64)), this->f0x60_16, v7)));
                 if (v3 != 0) {
                     return v3;
                 }

@@ -7,5 +7,5 @@
 
 void class_1466246c0::sub_1459151a0()
 {
-    sub_141b19f00(sub_140787a40(), this); return;
+    sub_141b19f00(((struct s_140787a70_0 *)(sub_140787a40())), ((struct s_141b19f00_1 *)(this))); return;
 }

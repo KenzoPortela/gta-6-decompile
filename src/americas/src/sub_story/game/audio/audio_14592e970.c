@@ -8,7 +8,7 @@
 uint64_t sub_14592e970(struct s_141e761e0_0 *a1)
 {
     sub_141e761e0(a1);
-    return sub_14592e990(a1);
+    return ((uint64_t (*)(FD_ANYARGS))sub_14592e990)(a1);
 }
 
 void sub_14592e990(struct s_14592e990_0 *a1)

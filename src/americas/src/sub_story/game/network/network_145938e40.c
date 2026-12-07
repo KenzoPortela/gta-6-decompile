@@ -33,5 +33,5 @@ uint64_t sub_145938e70(struct s_145938e70_0 *a1, uint128_t a2, uint128_t a3)
     v3 = insert128(v2, as_u32((float)as_f64((uint64_t)v2)), 0, 32);
     sub_14534a100(a2);
     sub_140eab220(v1, __noarg, v3);
-    return sub_141483430(a1->f0x48_64);
+    return ((uint64_t (*)(FD_ANYARGS))sub_141483430)(a1->f0x48_64);
 }
