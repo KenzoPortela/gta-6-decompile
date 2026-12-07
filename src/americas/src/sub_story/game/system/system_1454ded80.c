@@ -9,10 +9,10 @@ int8_t sub_1454ded80(uint32_t a1, void *a2, struct s_1454ded80_2 *a3, void *a4, 
     uint8_t v2;
     uint32_t v3;
     uint64_t v4, v6;
-    int8_t v7, v8;
+    uint8_t v7, v8;
 
     v1 = (void *)a5;
-    if (a1 == 0) {
+    if (__builtin_expect(!!(a1 == 0), 0)) {
         v2 = 0;
     } else {
         v3 = a3->f0x4_32;

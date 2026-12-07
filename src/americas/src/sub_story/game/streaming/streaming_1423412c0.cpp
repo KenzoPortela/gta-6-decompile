@@ -77,7 +77,7 @@ uint64_t sub_142341380(struct class_1461b5e20 *a1)
 
     v1 = (struct s_142341380_32 *)sub_14530dc70(((struct s_140669d40_32 *)(a1->f0x30_64)));
     v2 = (struct s_142341380_33 *)sub_14225b0f0(((void *)(v1->f0xf8_64)));
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 0)) {
         return (uint64_t)v2;
     }
     v3 = a1->f0x40_32;
@@ -85,14 +85,14 @@ uint64_t sub_142341380(struct class_1461b5e20 *a1)
     v4 = sub_142341440(v3, &local_28, local_30);
     v5 = v2->f0x18_f32;
     v6 = *(float_u *)local_30;
-    if (!(v6 >= v5 + -0.01f)) {
+    if (__builtin_expect(!!(!(v6 >= v5 + -0.01f)), 0)) {
         v7 = *(uint32_u *)&local_30[4];
     } else if (!(v5 + 0.01f >= v6)) {
         v7 = *(uint32_u *)&local_30[4];
     } else {
         v8 = v2->f0x1c_f32;
         v9 = *(float_u *)&local_30[4];
-        if (!(v9 >= v8 + -0.01f)) {
+        if (__builtin_expect(!!(!(v9 >= v8 + -0.01f)), 0)) {
             v7 = as_u32(v9);
         } else {
             if (v8 + 0.01f >= v9) {

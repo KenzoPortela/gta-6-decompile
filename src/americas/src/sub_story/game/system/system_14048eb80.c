@@ -11,7 +11,7 @@ void sub_14048eb80(void)
 
     v1 = (uint8_t)sub_14048ebc0();
     v2 = v1 >> 1;
-    if (v2 != (uint8_t)sub_14048ebd0()) {
+    if (__builtin_expect(!!(v2 != (uint8_t)sub_14048ebd0()), 0)) {
         if (v1 < 2) {
             v3 = 0;
         } else {

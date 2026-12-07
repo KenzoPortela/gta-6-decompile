@@ -106,8 +106,8 @@ void sub_142ee0d80(void *a1, void *a2)
     }
     v3 = v1 - 1;
     *(uint64_u *)&local_70[40] = v3;
-    v4 = v3 >> 1;
     *(ptr_u *)&local_70[32] = a1 + v3 * 24;
+    v4 = v3 >> 1;
     *(ptr_u *)&local_70[24] = a1 + ((v4 + (v3 & 0xfffffffffffffffe)) << 3);
     for (;;) {
         v5 = v2 - 1;
@@ -180,7 +180,7 @@ void sub_142ee0f30(struct s_1414bd0a0_1 *a1, void *a2)
     void *v1, *v6, *v17;
     uint32_t v2;
     uint16_t v3;
-    uint64_t v4, v5, v7, v8, v13, v15;
+    int64_t v4, v5, v7, v8, v13, v15;
     int64_t v9, v10, v11, v12, v14, v16;
     uint8_t local_48[20];
 

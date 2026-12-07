@@ -18,8 +18,8 @@ void sub_141281f70(void)
         do {
             sub_141281fd0(*(uint64_u *)&g_1487ba5e0 + v2, *(uint64_u *)&g_1487ba5d0 + v1);
             v3 = v3 + 1;
-            v1 = v1 + 16;
             v2 = v2 + 24;
+            v1 = v1 + 16;
         } while (v3 < *(uint32_u *)&g_1487ba5cc);
     }
     return;
@@ -33,18 +33,18 @@ void sub_141281fd0(struct s_141281fd0_0 *a1, struct s_141281fd0_1 *a2)
 
     v1 = a2->f0x4_32;
     v2 = a1->f0x4_32;
-    if (v2 < v1) {
-        if (a1->f0x0_32 >= v1) {
+    if (__builtin_expect(!!(v2 < v1), 0)) {
+        if (__builtin_expect(!!(a1->f0x0_32 >= v1), 0)) {
             v3 = v2;
             v4 = (void *)a1->f0x8_64;
         } else {
             v4 = (void *)sub_144d9c140(4, (uint64_t)v1 << 5);
             v5 = a1->f0x4_32;
-            if (v5 != 0) {
+            if (__builtin_expect(!!(v5 != 0), 0)) {
                 memcpy(v4, a1->f0x8_64, (uint64_t)v5 << 5);
             }
             v6 = a1->f0x8_64;
-            if (v6 != 0) {
+            if (__builtin_expect(!!(v6 != 0), 0)) {
                 sub_144d9c130(v6);
             }
             a1->f0x8_64 = (uint64_t)v4;
@@ -106,15 +106,15 @@ void sub_141282120(uint32_t a1)
     void *v7, *v13, *v15;
 
     v1 = *(uint32_u *)&g_1487ba5dc;
-    if (v1 >= a1) {
+    if (__builtin_expect(!!(v1 >= a1), 0)) {
         if (v1 <= a1) {
             *(uint32_u *)&g_1487ba5dc = a1;
             return;
         }
         v2 = *(uint64_u *)&g_1487ba5e0;
         v3 = a1;
-        v4 = ((uint64_t)v1 << 3) + ((uint64_t)v1 << 4);
         v5 = (v3 << 3) + (v3 << 4);
+        v4 = ((uint64_t)v1 << 3) + ((uint64_t)v1 << 4);
         do {
             v6 = v2 + v5;
             *(uint32_u *)(v6 + 4) = 0;

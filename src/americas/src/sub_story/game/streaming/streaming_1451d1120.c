@@ -15,7 +15,7 @@ void sub_1451d1120(void)
     uint64_t rsi;
     uint64_t rdi;
     uint64_t rbx;
-    uint16_t v1;
+    int16_t v1;
     uint64_t v2, v3, v5, v6, v9, v10, v11, v12;
     void *v4;
     struct s_1451d1120_32 *v7;
@@ -53,7 +53,7 @@ void sub_1451d1120(void)
         v9 = 0;
         v10 = v3;
         do {
-            if (v9 >= *(uint32_u *)(*(uint64_u *)&g_14875b648 + 12) || *(uint32_u *)(v10 + 8) > 0x7a11f) {
+            if (__builtin_expect(!!(v9 >= *(uint32_u *)(*(uint64_u *)&g_14875b648 + 12) || *(uint32_u *)(v10 + 8) > 0x7a11f), 0)) {
                 v11 = (v9 << 4) + v3;
                 v12 = (__clobbered_rdx & 0xffffffffffffff00) | 1;
             } else {

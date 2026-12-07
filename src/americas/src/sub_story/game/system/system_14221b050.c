@@ -8,7 +8,7 @@ uint64_t sub_14221b050(struct s_14221b050_0 *a1, uint64_t a2)
     void *v1, *v2;
 
     v1 = *(ptr_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 1320);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return 0;
     }
     if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 25))(v1)   == 0) {

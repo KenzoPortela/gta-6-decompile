@@ -15,7 +15,7 @@ int32_t sub_1452a2e50(void *a1, uint32_t a2)
     v1 = a2 >> 5;
     v2 = (uint64_t)a1 + (v1 << 2) + 8;
     v3 = *(uint32_u *)v2;
-    if ((v3 >> (a2 & 0x1f)) & 1) {
+    if (__builtin_expect(!!((v3 >> (a2 & 0x1f)) & 1), 0)) {
         return v1;
     }
     *(uint32_u *)v2 = ((uint32_t)1 << ((uint8_t)a2 & 0x1f)) | v3;
@@ -33,8 +33,8 @@ int32_t sub_1452a2e50(void *a1, uint32_t a2)
         if (v9 == NULL) {
             v1 = v6;
         } else {
-            v10 = v9 + v6 * v5->f0x8_32;
             v1 = (int32_t)a2;
+            v10 = v9 + v6 * v5->f0x8_32;
             v11 = (uint64_t)v10 + v1 + 540;
             v12 = atomic_add8(v11, 1);
             if (v12 == 0) {

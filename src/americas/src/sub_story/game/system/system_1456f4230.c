@@ -12,7 +12,7 @@ void sub_1456f4230(uint64_t a1)
     struct s_140054d50_0 *v1;
 
     v1 = *(ptr_u *)(*(uint64_u *)(*(uint64_u *)&g_14ab760a0 + 1088) + 88);
-    if ((uint8_t)sub_1456f4280(v1, a1) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_1456f4280(v1, a1) != 0), 0)) {
         return;
     }
     sub_1459bb930(v1, a1); return;
@@ -23,7 +23,7 @@ int8_t sub_1456f4280(struct s_1456f4280_0 *a1, uint64_t a2)
     struct s_1456f4280_32 *v1;
     uint32_t v2;
 
-    if (a1->f0x197_8 != 1) {
+    if (__builtin_expect(!!(a1->f0x197_8 != 1), 0)) {
         return 1;
     }
     v1 = *(ptr_u *)&g_1499aae40;

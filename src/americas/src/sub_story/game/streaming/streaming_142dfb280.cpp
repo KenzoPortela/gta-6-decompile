@@ -98,7 +98,7 @@ void sub_142dfb280(struct s_142dfb280_0 *a1, struct s_142dfb280_1 *a2)
                             v14 = v13->f0x2a4_32;
                         }
                         v15 = a2->f0x9c_32;
-                        if ((uint8_t)sub_145002480(v15) != 0) {
+                        if (__builtin_expect(!!((uint8_t)sub_145002480(v15) != 0), 0)) {
                             v16 = (struct s_143beb2c0_0 *)sub_145ecc0b0(v15);
                             v17 = sub_142dfb680(v12);
                             if (v17 != 0) {

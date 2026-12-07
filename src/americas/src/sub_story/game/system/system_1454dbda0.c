@@ -32,10 +32,10 @@ void sub_1454dbda0(struct s_1454dbda0_0 *a1, struct s_1454dbda0_1 *a2, struct s_
     v8 = a3->f0x19_8;
     v9 = a1->f0x3e_8;
     v10 = v9;
-    if (v8 == 0) {
+    if (__builtin_expect(!!(v8 == 0), 0)) {
         v11 = 1;
         if (v9 != 1 && v9 != 0) {
-            if (v9 == 2) {
+            if (__builtin_expect(!!(v9 == 2), 1)) {
                 v12 = a1->f0x3c_16;
                 v10 = 2;
                 goto L_b22;
@@ -48,7 +48,7 @@ void sub_1454dbda0(struct s_1454dbda0_0 *a1, struct s_1454dbda0_1 *a2, struct s_
         v12 = a1->f0x3c_16;
         goto L_b6;
     }
-    if (v8 == 11) {
+    if (__builtin_expect(!!(v8 == 11), 0)) {
         v13 = v9 == 3 ? (uint32_t)a1->f0x3c_16 : 1;
         goto L_b7;
     }

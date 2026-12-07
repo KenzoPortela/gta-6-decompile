@@ -27,8 +27,8 @@ void sub_145030dd0(struct s_145030dd0_0 *a1, struct s_145030dd0_1 *a2, struct s_
     a1->f0x0_64 = a3->f0x0_64;
     a1->f0x8_32 = v1;
     a1->f0x10_64 = 0;
-    a1->f0x18_32 = 0;
     v2 = a4->f0x8_32;
+    a1->f0x18_32 = 0;
     a1->f0x10_64 = a4->f0x0_64;
     a1->f0x18_32 = v2;
     a1->f0x20_8 = 0;
@@ -62,8 +62,8 @@ void sub_145030dd0(struct s_145030dd0_0 *a1, struct s_145030dd0_1 *a2, struct s_
                 v12 = *(float_u *)(v11 + 156);
                 if (!(0.0f > v12)) {
                     v13 = v12;
-                    v14 = v8->f0x5_8;
                     v3 = (v3 & 0xffffffffffffff00) | v8->f0x4_8;
+                    v14 = v8->f0x5_8;
                 } else {
                     v15 = v8->f0x5_8;
                     v16 = v8->f0x4_8;

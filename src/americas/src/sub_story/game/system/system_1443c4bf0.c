@@ -13,8 +13,8 @@ void sub_1443c4bf0(struct s_1443c4bf0_0 *a1, struct s_1443c4bf0_1 *a2)
     void *v1, *v2, *v16, *v20;
     struct s_1443c4bf0_32 *v3;
     uint64_t v4, v6, v7, v10, v14, v18, v24;
-    uint8_t v5, v17, v22, v23;
-    uint32_t v8, v9, v11, v12, v13, v15, v19, v21;
+    int8_t v5, v17, v22, v23;
+    int32_t v8, v9, v11, v12, v13, v15, v19, v21;
 
     v1 = *(ptr_u *)&g_149c3e108;
     v2 = v1 + ((uint32_t)a1->f0x6_16 << 4);
@@ -32,7 +32,7 @@ void sub_1443c4bf0(struct s_1443c4bf0_0 *a1, struct s_1443c4bf0_1 *a2)
         if (v9 >= v5) {
             v10 = v3->f0x18_64;
             v11 = v4 >> 61;
-            if (v9 >= v11) {
+            if (__builtin_expect(!!(v9 >= v11), 0)) {
                 v12 = (uint32_t)*(uint16_u *)(v7 + ((uint64_t)((v8 & 7) - v11 + 1 - (*(uint32_u *)v7 < 0x10000000)) << 1) + 32) << 12;
             } else {
                 v12 = *(uint32_u *)(g_149c3e1fc + v6) - *(uint16_u *)(g_149c3e200 + v6);

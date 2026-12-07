@@ -33,13 +33,13 @@ uint64_t class_1465b87f0::vf3()
     v3 = *(uint128_t *)v2;
     v4 = movemask32x4(v_fcmp_ole32x4(v_fadd32x4(v1, u128(0xb58637bdb58637bd, 0xb58637bdb58637bd)), v3) & v_fcmp_ole32x4(v3, v_fadd32x4(v1, u128(0x358637bd358637bd, 0x358637bd358637bd))));
     v5 = ~(uint8_t)v4;
-    if ((v5 & 7) == 0) {
+    if (__builtin_expect(!!((v5 & 7) == 0), 1)) {
         return ((uint64_t)v4 & 0xffffffffffffff00) | v5;
     }
     v6 = this->f0x18_f32;
     v7 = atan2f(v3 ^ u128(0x8000000080000000, 0x8000000080000000), v_shuffle32x4(v3, v3, 1, 1, 3, 3));
     v8 = -(int32_t)(0.0f <= f32_max_x86(as_f32(as_u32(v6) ^ 0x80000000), v6) + -1.0f);
-    if (!(v6 > -1.0f)) {
+    if (__builtin_expect(!!(!(v6 > -1.0f)), 0)) {
         v9 = 0xbfc90fdb;
     } else if (!(1.0f > v6)) {
         v9 = 0x3fc90fdb;
@@ -97,7 +97,7 @@ void sub_140ed4e90(struct class_1465b87f0 *a1)
     uint128_t v2, v3, v4, v5, v6, v7;
 
     v1 = (void *)a1->f0x60_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = *(uint128_t *)(a1->f0x30_64 + 32);
         v3 = v_shuffle32x4(v_fmul32x4(v2, v2), 0, 0, 1, 2, 7);
         v4 = v_fadd32x4(v_shuffle32x4(v3, v3, 0, 2, 4, 6), v_shuffle32x4(v3, v3, 1, 3, 5, 7));
@@ -120,7 +120,7 @@ void class_1465c0a50::vf10(uint8_t a2)
     void *v2;
     uint64_t v3, v4, v5, v9;
     bool v8, v11, v16, v20;
-    int64_t v13, v15, v17, v18, v19;
+    uint64_t v13, v15, v17, v18, v19;
     uint64_t local_48;
 
     v1 = self->f0xc_32;
@@ -130,7 +130,7 @@ void class_1465c0a50::vf10(uint8_t a2)
         v4 = 0;
         do {
             v5 = *(uint64_u *)(((char *)(v2)) + v4);
-            if (((uint8_t (*)(FD_ANYARGS))self->vt->vf5)(self, v5)   == 0) {
+            if (__builtin_expect(!!(((uint8_t (*)(FD_ANYARGS))self->vt->vf5)(self, v5)   == 0), 0)) {
                 self->vt->vf4(self, v5);
             }
             v4 = v4 + 8;
@@ -159,7 +159,7 @@ void class_1465c0a50::vf10(uint8_t a2)
                 v13 = self->f0x28_64;
                 v14 = v12;
                 for (;;) {
-                    if (v13 < 4294967296) {
+                    if (__builtin_expect(!!(v13 < 4294967296), 0)) {
                         pause();
                         v13 = self->f0x28_64;
                     } else {

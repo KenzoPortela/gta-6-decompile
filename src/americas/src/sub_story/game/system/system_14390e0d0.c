@@ -24,8 +24,8 @@ void sub_14390e0d0(int32_t a1, int32_t a2)
     v3 = v1->f0x14_32;
     v4 = v3 / a1;
     v5 = v3 % a1;
-    v6 = (v5 > a2) + (uint32_t)v4;
     v7 = (v5 < a2 ? v5 : a2) + v4 * a2;
+    v6 = (v5 > a2) + (uint32_t)v4;
     if (v7 >= (int32_t)(v7 + v6)) {
         return;
     }
@@ -38,8 +38,8 @@ void sub_14390e0d0(int32_t a1, int32_t a2)
         if (*(uint16_u *)(v12 + 8) != (uint16_t)(v11 >> 16)) goto continue_b6;
         v13 = *(ptr_u *)v12;
         if (v13 == NULL) goto continue_b6;
-        v14 = (void *)v13->f0x48_64;
         v15 = (v13->f0x154_8 & 1) == 0;
+        v14 = (void *)v13->f0x48_64;
         v16 = (v14 == NULL) | v15;
         if (v16 == 0) {
             VCALL(v14, 52)(v14, v15, v16);

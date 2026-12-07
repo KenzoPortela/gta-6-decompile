@@ -18,7 +18,7 @@ void sub_1408b76c0(struct s_1408b76c0_0 *a1, struct s_1408b76c0_1 *a2)
 
 void sub_1408b7710(struct s_1408b7710_0 *a1, struct s_1408b7710_1 *a2)
 {
-    if (a1->f0x0_64 == (uint64_t)a2) {
+    if (__builtin_expect(!!(a1->f0x0_64 == (uint64_t)a2), 0)) {
         a1->f0x0_64 = a2->f0x50_64;
     }
     if (a1->f0x8_64 == (uint64_t)a2) {

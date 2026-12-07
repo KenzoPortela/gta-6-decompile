@@ -35,7 +35,7 @@ void class_14633baa0::vf3(uint8_t a2, uint32_t a3, void *a4)
     struct s_142ba8a80_36 *v34;
     uint8_t local_48[48];
 
-    if (a2 > 18) {
+    if (__builtin_expect(!!(a2 > 18), 1)) {
         return;
     }
     switch ((uint64_t)a2) {

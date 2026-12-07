@@ -4,7 +4,7 @@
 
 uint64_t sub_141b51600(struct s_141b51600_0 *a1)
 {
-    uint32_t v1, v4, v10, v11;
+    int32_t v1, v4, v10, v11;
     uint64_t v2, v3, v5, v6, v8, v9, v14;
     bool v7, v16;
     void *v12;
@@ -14,7 +14,7 @@ uint64_t sub_141b51600(struct s_141b51600_0 *a1)
     v1 = *(uint32_u *)&g_14a9b05a4;
     v2 = *(uint64_u *)&g_14a9b0598;
     v3 = *(uint64_u *)&g_14a9b0590;
-    if ((~v3 & 0xffff00000000) == 0) {
+    if (__builtin_expect(!!((~v3 & 0xffff00000000) == 0), 0)) {
         return v3;
     }
     for (;;) {

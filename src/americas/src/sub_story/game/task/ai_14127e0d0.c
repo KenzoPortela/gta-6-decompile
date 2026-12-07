@@ -18,7 +18,7 @@ int8_t sub_14127e100(uint32_t a1)
 {
     uint64_t v1, v2;
 
-    if (*(uint32_u *)&g_1491cc970 == a1) {
+    if (__builtin_expect(!!(*(uint32_u *)&g_1491cc970 == a1), 0)) {
         return 1;
     }
     v1 = 0xffffffffffffffff;

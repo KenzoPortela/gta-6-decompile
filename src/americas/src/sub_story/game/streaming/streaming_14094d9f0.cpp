@@ -13,7 +13,7 @@
 
 void class_1466762d0::vf2(struct s_140014c20_0 *a2)
 {
-    if (a2->f0x8_32 == 0x10009) {
+    if (__builtin_expect(!!(a2->f0x8_32 == 0x10009), 0)) {
         sub_14094da30(((struct class_1466784a0 *)(this->f0x20_64)), this->f0x28_64);
         sub_144ea36a0(((struct class_146675d60 *)(this))); return;
     }
@@ -41,7 +41,7 @@ void sub_14094da30(struct class_1466784a0 *a1, uint64_t a2)
         return;
     }
     v4 = (uint32_t)sub_14094db00(v2, v3);
-    if (((v4 >= (int32_t)(v1 - 1)) | (v1 == 0)) == 0) {
+    if (__builtin_expect(!!(((v4 >= (int32_t)(v1 - 1)) | (v1 == 0)) == 0), 0)) {
         v5 = ((char *)(v2)) + (uint64_t)(uint32_t)(v4 + 1) * 72;
         if ((*(uint64_u *)(((char *)(v5)) + 24) | *(uint64_u *)(((char *)(v5)) + 16)) != 0 || *(uint32_u *)(((char *)(v5)) + 40) != 0) {
             sub_14094db40(((struct s_14094db40_0 *)(v5)), ((struct s_140118cb0_49 *)(v3->f0x8_64)));
@@ -96,7 +96,7 @@ void sub_14094db40(struct s_14094db40_0 *a1, struct s_144ea3130_1 *a2)
     uint8_t local_40[12];
     uint8_t local_30[8];
 
-    if (a1->f0x28_32 != 0) {
+    if (__builtin_expect(!!(a1->f0x28_32 != 0), 0)) {
         v1 = (struct s_14094db40_36 *)a1->f0x8_64;
         sub_140b56a70(v1->f0xa4_32, v1->f0xa8_64, ((struct s_14001b020_1 *)(local_40)));
         v2 = *(uint32_u *)&local_40[8];
@@ -111,7 +111,7 @@ void sub_14094db40(struct s_14094db40_0 *a1, struct s_144ea3130_1 *a2)
         }
     }
     v6 = (struct s_14094dca0_0 *)a1->f0x10_64;
-    if (v6 != NULL) {
+    if (__builtin_expect(!!(v6 != NULL), 0)) {
         sub_144ea3120(sub_14094dca0(v6, 0), a2);
         if (a1->f0x18_64 != 0) {
             sub_140092750(local_30, ((uint64_t)(a2)));
@@ -162,7 +162,7 @@ void *sub_14094dca0(struct s_14094dca0_0 *a1, uint64_t a2)
 
 void class_146676300::vf2(struct s_140014c20_0 *a2)
 {
-    if (a2->f0x8_32 == 0x10009) {
+    if (__builtin_expect(!!(a2->f0x8_32 == 0x10009), 0)) {
         sub_14094dd30(((struct class_1466784a0 *)(this->f0x20_64)), this->f0x28_64);
         sub_144ea36a0(((struct class_146675d60 *)(this))); return;
     }

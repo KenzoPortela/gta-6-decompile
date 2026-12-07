@@ -8,7 +8,7 @@
 void sub_144e968c0(struct s_144e968c0_0 *a1, void *a2)
 {
     uint64_t v1, v3, v6, v8, v11, v13;
-    int32_t v2;
+    uint32_t v2;
     struct s_144e968c0_33 *v4;
     float v5, v7, v10, v12;
     struct s_144e968c0_37 *v9;
@@ -20,16 +20,16 @@ void sub_144e968c0(struct s_144e968c0_0 *a1, void *a2)
     } else {
         v2 = a1->f0x1a_16;
     }
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 1)) {
         return;
     }
     v3 = *(uint64_u *)(a1->f0x0_64 + 24);
-    if (v3 != (uint64_t)class_1465e6020__vf3) {
+    if (__builtin_expect(!!(v3 != (uint64_t)class_1465e6020__vf3), 0)) {
         v4 = (struct s_144e968c0_33 *)((fn_t)v3)(a1, 0);
     } else {
         v4 = *(ptr_u *)(*(uint64_u *)(a1->f0x10_64 + 8) + ((uint64_t)a1->f0x18_16 << 3));
     }
-    if (*(uint32_u *)(v4->f0x8_64 + 20) != 0) {
+    if (__builtin_expect(!!(*(uint32_u *)(v4->f0x8_64 + 20) != 0), 0)) {
         if (v2 < 1) {
             v5 = 0.0f;
             *(float_u *)a2 = v5;
@@ -40,7 +40,7 @@ void sub_144e968c0(struct s_144e968c0_0 *a1, void *a2)
         v5 = 0.0f;
         for (;;) {
             v8 = *(uint64_u *)(a1->f0x0_64 + 24);
-            if (v8 != (uint64_t)class_1465e6020__vf3) {
+            if (__builtin_expect(!!(v8 != (uint64_t)class_1465e6020__vf3), 0)) {
                 v9 = (struct s_144e968c0_37 *)((fn_t)v8)(a1, (uint32_t)v6);
             } else {
                 v9 = *(ptr_u *)(*(uint64_u *)(a1->f0x10_64 + 8) + ((a1->f0x18_16 + v6) << 3));
@@ -75,7 +75,7 @@ void sub_144e968c0(struct s_144e968c0_0 *a1, void *a2)
         } while ((uint32_t)v2 != (uint32_t)v11);
         v10 = v12;
     }
-    if (v10 >= 1.0f) {
+    if (__builtin_expect(!!(v10 >= 1.0f), 0)) {
         v5 = 0.0f;
     }
     *(float_u *)a2 = v5;
@@ -88,7 +88,7 @@ int8_t sub_144e96a80(struct s_144e96a80_0 *a1)
     uint128_t v2;
 
     v1 = *(uint64_u *)(a1->f0x0_64 + 112);
-    if (v1 != (uint64_t)sub_1401da2a0) {
+    if (__builtin_expect(!!(v1 != (uint64_t)sub_1401da2a0), 0)) {
         if (v1 != (uint64_t)class_1465e68c0__vf14) {
             v2 = ((fn_t)v1)(a1, class_1465e68c0__vf14);
         } else {

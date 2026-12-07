@@ -7,7 +7,7 @@
 void sub_143ef29a0(uint64_t a1, void *a2, uint64_t a3, struct s_143ef29a0_3 *a4)
 {
     uint64_t rax;
-    uint32_t v1, v2, v3, v4, v6, v11, v16, v17, v23, v24, v26, v28, v35;
+    int32_t v1, v2, v3, v4, v6, v11, v16, v17, v23, v24, v26, v28, v35;
     uint64_t v5, v7, v8, v18, v19, v20, v25, v29;
     uint128_t v9, v10, v21, v22, v27, v30, v31, v32;
     v256_t v12, v13, v14, v15, v33, v34;

@@ -39,12 +39,12 @@ uint64_t sub_14544c9f0(void *a1, uint64_t a2, uint32_t a3)
     v5 = ~(~((uint64_t)0xffffffffffffffff << ((uint8_t)(v2 + (a3 >> 6)) & 0x3f)) << ((uint8_t)(((uint32_t)a2 - (uint32_t)v3) >> 6) & 0x3f));
     v6 = v4->f0x8_64 & v5;
     v4->f0x8_64 = v6;
-    if (v6 != 0) {
+    if (__builtin_expect(!!(v6 != 0), 1)) {
         return v5;
     }
     *(uint64_u *)(v1 == NULL ? (uint64_t)a1 : (uint64_t)&v1->f0x18_64) = v4->f0x18_64;
     v7 = v4->f0x10_8;
-    if (v7 != 255) {
+    if (__builtin_expect(!!(v7 != 255), 0)) {
         return sub_1438a37e0(g_14908f0c0 + (uint64_t)v7 * 72, v4);
     }
     v8 = *(uint64_u *)&g_14908f090 + (uint32_t)((int64_t)((uint64_t)v4 - *(uint64_u *)&g_14908f098) / *(uint32_u *)&g_14908f0a8);

@@ -12,7 +12,7 @@ uint64_t class_1463fe010::vf4(struct s_140f149e0_1 *a2)
     uint64_t v5;
 
     v1 = (struct s_140f149e0_32 *)a2->f0x58_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         return 0;
     }
     v2 = (struct s_140f149e0_33 *)a2->f0x50_64;
@@ -21,7 +21,7 @@ uint64_t class_1463fe010::vf4(struct s_140f149e0_1 *a2)
     }
     if ((v1->f0xd0_32 & 0x7ff) == 114) {
         v3 = this->f0x14_32;
-        if (v2->f0x10_32 == 10) {
+        if (__builtin_expect(!!(v2->f0x10_32 == 10), 0)) {
             v4 = (struct s_140f149e0_34 *)v2->f0xa8_64;
             if (v4 != NULL) {
                 v5 = (uint32_t)((int32_t)(v4->f0xd0_32 << 21) >> 21);

@@ -11,17 +11,17 @@ int8_t sub_1454de210(struct s_1454de210_0 *a1)
     uint8_t v3;
     void *v4;
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 0)) {
         v1 = 0;
     } else {
         v1 = a1->f0x60_64;
     }
     v2 = *(uint16_u *)&g_14a02db00;
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 0)) {
         v3 = 0;
     } else {
         v4 = *(ptr_u *)&g_14a02daf8;
-        if (*(uint64_u *)(*(uint64_u *)v4 + 8) == v1) {
+        if (__builtin_expect(!!(*(uint64_u *)(*(uint64_u *)v4 + 8) == v1), 0)) {
             v3 = 1;
         } else {
             v5 = (uint64_t)v2 - 1;

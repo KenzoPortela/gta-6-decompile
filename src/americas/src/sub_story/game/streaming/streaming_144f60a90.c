@@ -4,7 +4,7 @@
 
 void *sub_144f60a90(uint32_t a1, uint64_t a2, void *a3)
 {
-    if (a1 != -1) {
+    if (__builtin_expect(!!(a1 != -1), 0)) {
         a2 = *(uint64_u *)(a3 + ((uint64_t)a1 << 3));
     }
     return (void *)a2;

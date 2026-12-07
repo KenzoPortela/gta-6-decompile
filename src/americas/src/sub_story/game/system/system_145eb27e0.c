@@ -19,7 +19,7 @@ void sub_145eb27e0(uint32_t a1, uint32_t a2, struct s_145eb27e0_2 *a3)
     v8 = (uint32_t)v7;
     v9 = (uint32_t)(v7 >> 32);
     a3->f0x0_64 = (uint64_t)v_shuffle32x4(v4, v6, 0, 4, 1, 5) | v7 | (uint64_t)v_shuffle32x4(v_shuffle32x4(v4, v4, 1, 1, 1, 1), v6, 0, 5, 2, 3) | 0xff000000ff000000;
-    if ((uint16_t)a1 <= (uint16_t)a2) {
+    if (__builtin_expect(!!((uint16_t)a1 <= (uint16_t)a2), 0)) {
         v10 = v_add32x4(v_shlv32x4(v_add32x4(v_lshrv32x4(v6, u128(0x800000010, 0x800000010)), v_lshrv32x4(v4, u128(0x800000010, 0x800000010))), 0x70000000f), 0x8000008000) & 0xff0000ff0000;
         v11 = (uint32_t)(v10 >> 32) | ((uint32_t)v10 | (((uint32_t)(v8 + v9 + 1) >> 1) & 0xff));
         v12 = 0;

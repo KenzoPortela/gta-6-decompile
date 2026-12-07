@@ -40,11 +40,11 @@ void sub_14173cde0(struct s_14173cde0_0 *a1, uint32_t a2)
     uint128_t local_28;
 
     v1 = a1->f0x0_32;
-    if (v1 == a2) {
+    if (__builtin_expect(!!(v1 == a2), 0)) {
         return;
     }
     sub_142b29470(a1, a2);
-    if (((a2 ^ 1) | v1) == 0) {
+    if (__builtin_expect(!!(((a2 ^ 1) | v1) == 0), 1)) {
         sub_1418a2d80(a1, 0); return;
     }
     if (a2 != 2) {
@@ -70,7 +70,7 @@ void sub_14173cde0(struct s_14173cde0_0 *a1, uint32_t a2)
                     v4 = v4 - 8;
                 } while (v4 != 0);
             }
-            if (a1->f0x4c_32 != 0) {
+            if (__builtin_expect(!!(a1->f0x4c_32 != 0), 0)) {
                 a1->f0x4c_32 = 0;
             }
         }
@@ -88,7 +88,7 @@ void sub_14173cde0(struct s_14173cde0_0 *a1, uint32_t a2)
         local_38 = *(uint128_u *)((void *)a1 + 8);
         sub_145ced5e0(&local_38, 1);
         v11 = *(uint32_u *)&g_14a922d4c;
-        if (v11 == *(uint32_u *)&g_14a922d48) {
+        if (__builtin_expect(!!(v11 == *(uint32_u *)&g_14a922d48), 0)) {
             v12 = v11 >> 1;
             ((void (*)(FD_ANYARGS))sub_145ced810)((v11 > 1 ? v12 : 1) + v11, (uint8_t)v12);
             v13 = *(uint32_u *)&g_14a922d4c;

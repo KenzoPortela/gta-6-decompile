@@ -141,7 +141,7 @@ struct s_143b54360_0 *sub_143b54360(struct s_143b54360_0 *a1)
     uint64_t v3, v5, v12, v13, v16, v18, v23, v24, v27, v29;
 
     v1 = a1->f0x0_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         a1->f0x4_32 = 0;
         return a1;
     }

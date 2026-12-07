@@ -57,7 +57,7 @@ void sub_1414f5660(struct s_1414f5660_0 *a1)
     struct s_1414f5660_32 *v1;
 
     v1 = (struct s_1414f5660_32 *)a1->f0x10_64;
-    if ((*(uint8_t *)(sub_144e59150(v1->f0x9c_32) + 16) & 4) == 0) {
+    if (__builtin_expect(!!((*(uint8_t *)(sub_144e59150(v1->f0x9c_32) + 16) & 4) == 0), 0)) {
         sub_140533bc0(v1, a1->f0xb0_32);
     }
     sub_1414f56c0(a1);
@@ -75,7 +75,7 @@ uint64_t sub_1414f56d0(struct s_1414f56d0_0 *a1)
     uint64_t v1;
 
     v1 = sub_1414f5710(a1->f0x0_32);
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v1 = sub_1414f5780(v1 + 9264, a1);
     }
     a1->f0xc_32 = 0;
@@ -90,7 +90,7 @@ void *sub_1414f5710(uint32_t a1)
     void *v4;
     uint64_t v5;
 
-    if (a1 == 0x1ffff) {
+    if (__builtin_expect(!!(a1 == 0x1ffff), 1)) {
         return NULL;
     }
     v1 = *(ptr_u *)&g_14abb6918;
@@ -157,13 +157,13 @@ void sub_1414f57c0(struct s_1414f57c0_0 *a1)
             v9 = (v8 & 0x7f000000) != 0 ? v8 : (v7 & 0xffffff) | 0x1000000;
             v10 = v6->f0x20_64;
             v11 = atomic_add32((uint64_t)&v6->f0x10_32, 0xffffffff);
-            v12 = v9 & 0xffffff;
             v13 = v9 & 0x7f000000;
+            v12 = v9 & 0xffffff;
             for (;;) {
                 *(uint32_u *)(v6->f0x28_64 + (v12 << 2)) = ((uint32_t)v10 & 0xffffff) | v13;
                 v14 = atomic_cas64((uint64_t)&v6->f0x20_64, v10, ((v10 & 0xffffffff00000000) | v12) + 0x100000000);
                 v15 = v10 == v14;
-                if (v10 != v14) {
+                if (__builtin_expect(!!(v10 != v14), 0)) {
                     v10 = v15 ? v10 : v14;
                 } else {
                     break;
@@ -208,7 +208,7 @@ void sub_1414f5940(struct s_1414f5940_0 *a1)
 uint64_t sub_1414f5970(struct s_1414f5970_0 *a1, uint32_t a2)
 {
     void *v1, *v2;
-    uint32_t v3, v4;
+    int32_t v3, v4;
     uint8_t v5;
     uint64_t v6;
 
@@ -228,7 +228,7 @@ uint64_t sub_1414f5970(struct s_1414f5970_0 *a1, uint32_t a2)
         v4 = a1->f0xe0_32;
         v5 = (v4 == a2) | (v4 == 0);
         v6 = ((uint64_t)v4 & 0xffffffffffffff00) | v5;
-        if (v5 == 0) {
+        if (__builtin_expect(!!(v5 == 0), 1)) {
             return v6;
         }
     }
@@ -317,7 +317,7 @@ void sub_1414f5a10(struct s_1414f5a10_0 *a1)
             }
         }
     L_b17:
-        if ((v2->f0xb4_32 & 0x3e) == 10) {
+        if (__builtin_expect(!!((v2->f0xb4_32 & 0x3e) == 10), 0)) {
             v17 = 1;
         } else {
             v17 = (v2->f0xb0_8 & 0xc) != 0;
@@ -360,8 +360,8 @@ void sub_1414f5a10(struct s_1414f5a10_0 *a1)
             *(ptr_u *)local_68 = v2;
             *(ptr_u *)local_58 = local_68;
             *(ptr_u *)&local_68[8] = v27;
-            *(ptr_u *)&local_58[8] = (void *)sub_14253bdf0;
             *(ptr_u *)&local_58[16] = (void *)sub_1408d04c0;
+            *(ptr_u *)&local_58[8] = (void *)sub_14253bdf0;
             v28 = (uint64_t)sub_140004380;
             v29 = (uint64_t)local_58;
         } else {
@@ -458,7 +458,7 @@ uint64_t sub_1414f5dc0(struct s_1414f5dc0_0 *a1, uint32_t a2)
     }
 L_b6:
     v21 = (uint64_t)(v4 >> 4) * 144 + ((uint64_t)(v4 & 0xf) << 3);
-    if (v21 == (uint64_t)(v1 << 4) * 9) {
+    if (__builtin_expect(!!(v21 == (uint64_t)(v1 << 4) * 9), 1)) {
         return (uint64_t)v2;
     }
     v22 = (uint64_t)v2 + (v21 + 16) + 4;
@@ -495,7 +495,7 @@ L_b6:
         v32 = *(uint128_t *)v31;
         v33 = movemask8x16(v_select8x16(v32, v_neg8x16(v32), v32) & v_ne8x16(v32, 0));
         v34 = v33 == 0 ? 16 : ctz32(v33);
-        if (v24 != v25) {
+        if (__builtin_expect(!!(v24 != v25), 0)) {
             if (v34 == 0) break;
             v35 = a1->f0x0_32;
             v36 = v35 - 1;
@@ -527,7 +527,7 @@ L_b6:
             v37 = v26;
         }
         v48 = v43 - 1;
-        if (v48 != (uint32_t)v37) {
+        if (__builtin_expect(!!(v48 != (uint32_t)v37), 0)) {
             v49 = (uint32_t)v37;
             *(uint8_t *)(v31 + v49) = *(uint8_t *)(v31 + v48);
             *(uint64_u *)(v31 + (v49 << 3) + 16) = *(uint64_u *)(v31 + ((uint64_t)v48 << 3) + 16);

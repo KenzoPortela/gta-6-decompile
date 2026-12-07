@@ -35,7 +35,7 @@ void sub_1405e5d00(struct class_1463cdb30 *a1)
     void *v1;
 
     v1 = *(ptr_u *)(a1->f0x8_64 + 16);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         a1->f0x40_64 = VCALL(v1, 3)(v1, rdx);
         a1->f0x48_8 = 1;
     }

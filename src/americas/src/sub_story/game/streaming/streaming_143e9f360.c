@@ -23,7 +23,7 @@ int32_t sub_143e9f360(void *a1, struct s_143e9f360_1 *a2, void *a3, uint32_t a4,
     uint8_t local_78[48];
 
     v1 = (uint32_t)sub_143e9f430();
-    if (((a3 == NULL) | (v1 == -1)) != 0) {
+    if (__builtin_expect(!!(((a3 == NULL) | (v1 == -1)) != 0), 0)) {
         v2 = 0xffffffff;
     } else {
         local_8c = v1;

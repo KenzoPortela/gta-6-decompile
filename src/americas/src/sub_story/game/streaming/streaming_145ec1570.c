@@ -13,8 +13,8 @@ int8_t class_146325830__vf3(struct class_146325830 *self, uint32_t a2)
 
     v1 = self->f0x18_16;
     if (v1 != 0) {
-        v2 = (void *)self->f0x10_64;
         v3 = ((uint64_t)v1 << 2) - 4;
+        v2 = (void *)self->f0x10_64;
         v4 = 0;
         v5 = v1;
         for (;;) {

@@ -134,7 +134,7 @@ void sub_1417c8070(struct class_1465ba3d0 *a1)
         v7 = VCALL(v6, 1)(v6, a1);
         if (v7 == 0) goto continue_b12;
         v8 = a1->f0x64_32;
-        if (v8 != a1->f0x60_32) {
+        if (__builtin_expect(!!(v8 != a1->f0x60_32), 0)) {
             v9 = v8;
             v10 = (void *)a1->f0x68_64;
         } else {
@@ -175,7 +175,7 @@ int8_t sub_1417c81a0(uint64_t a1)
     uint32_t v1;
 
     v1 = a1 - 59;
-    if (v1 > 70) {
+    if (__builtin_expect(!!(v1 > 70), 0)) {
         if ((uint32_t)a1 > 27 || !(((uint32_t)0xe002800 >> ((uint32_t)a1 & 0x1f)) & 1)) {
             return 0;
         }
@@ -228,7 +228,7 @@ struct class_1465c0790 *class_1465c0790::ctor(struct class_1466500b0 *a2, uint64
     v2->f0x8_32 = v1->f0x10_32;
     v2->f0x10_64 = v1->f0x58_64;
     v3 = v1->f0x60_64;
-    if (v3 != 0) {
+    if (__builtin_expect(!!(v3 != 0), 0)) {
         sub_1417c84e0(((struct s_1417c84e0_0 *)(this->f0x20_64)), v3, v1->f0x68_32);
     }
     return this;
@@ -250,7 +250,7 @@ struct s_1417c8300_0 *sub_1417c8300(struct s_1417c8300_0 *a1, struct class_14665
     *(uint128_u *)a1 = 0;
     sub_1407674c0(((struct s_1407674c0_0 *)(&local_28)), ((struct s_140481920_32 *)(a2->f0x78_64)));
     v1 = (struct s_1417c8300_32 *)a1->f0x8_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v2 = atomic_add32((uint64_t)&v1->f0x8_32, 0xffffffff);
         if (v2 == 1) {
             VCALL(v1, 1)(v1);
@@ -276,13 +276,13 @@ int8_t sub_1417c8360(struct s_1417c8360_0 *a1)
                     return 0;
                 }
                 v1 = (struct s_1417c8360_33 *)a1->f0x80_64;
-                if (v1 == NULL || v1->f0x28_16 == 0) {
+                if (__builtin_expect(!!(v1 == NULL || v1->f0x28_16 == 0), 1)) {
                     return 0;
                 }
                 v2 = (struct s_1417c8360_32 *)a1->f0x90_64;
             } else {
                 v3 = (struct s_1417c8360_32 *)a1->f0x78_64;
-                if (v3 == NULL || v3->f0x28_16 == 0) {
+                if (__builtin_expect(!!(v3 == NULL || v3->f0x28_16 == 0), 1)) {
                     return 0;
                 }
                 v2 = (struct s_1417c8360_32 *)a1->f0x88_64;

@@ -6,13 +6,13 @@ int32_t sub_1458276d0(uint64_t a1, uint8_t a2)
 {
     uint32_t v1;
 
-    if ((uint32_t)(a1 - 2) < 4) {
+    if (__builtin_expect(!!((uint32_t)(a1 - 2) < 4), 0)) {
         return (a2 >> 3) & 1;
     }
-    if ((uint32_t)a1 == 6) {
+    if (__builtin_expect(!!((uint32_t)a1 == 6), 0)) {
         v1 = 2;
     } else {
-        if ((uint32_t)a1 == 7) {
+        if (__builtin_expect(!!((uint32_t)a1 == 7), 0)) {
             return 4 - (uint32_t)((a2 & 0x10) == 0);
         }
         v1 = 0;

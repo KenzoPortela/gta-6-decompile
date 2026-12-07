@@ -28,7 +28,7 @@ void *sub_1458d6c50(struct s_1458d6c50_0 *a1)
 
     v1 = a1->f0x0_32;
     v2 = (uint32_t)sub_1416a3d20(v1);
-    if (v2 != 0x20cda4a9) {
+    if (__builtin_expect(!!(v2 != 0x20cda4a9), 0)) {
         if (v2 != 0x38db99ac) {
             if (v2 != 0x2e90c5d5) {
                 return NULL;
@@ -65,7 +65,7 @@ void *sub_1458d6c50(struct s_1458d6c50_0 *a1)
         *(uint64_u *)local_e8 = 0x7f7fffff3f800000;
         *(uint64_u *)&local_e8[8] = 0xbf800000;
         *(uint64_u *)&local_e8[16] = 0xffffffff;
-        if ((uint8_t)sub_141bee2f0(a1, ((struct s_140001830_35 *)(local_e8))) != 0) {
+        if (__builtin_expect(!!((uint8_t)sub_141bee2f0(a1, ((struct s_140001830_35 *)(local_e8))) != 0), 1)) {
             v3 = (struct class_1465a5220 *)sub_1458d6da0(((struct s_140001830_35 *)(local_e8)));
             return (void *)v3;
         }

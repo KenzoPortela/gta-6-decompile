@@ -20,7 +20,7 @@ uint128_t class_1465e36a0::vf16()
     *(uint128_u *)v7 = v_fmul32x4(v4, *(uint128_u *)v7);
     this->f0x8c_64 = v_fmul32x4((uint128_t)this->f0x8c_64, v4);
     this->f0x94_f32 = as_f32((uint32_t)v4) * this->f0x94_f32;
-    if (!f32_lessgreater(as_f32((uint32_t)v4), 0.0f) && !f32_unordered(as_f32((uint32_t)v4), 0.0f)) {
+    if (__builtin_expect(!!(!f32_lessgreater(as_f32((uint32_t)v4), 0.0f) && !f32_unordered(as_f32((uint32_t)v4), 0.0f)), 0)) {
         this->f0x9c_32 = 0;
     }
     this->f0x30_32 = 0x3f800000;

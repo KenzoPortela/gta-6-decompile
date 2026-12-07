@@ -11,7 +11,7 @@ void sub_145eb4c70(struct s_145eb4c70_0 *a1, void *a2)
     uint64_t v5, v6, v7;
 
     v1 = a1->f0x4_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return;
     }
     v2 = *(uint128_t *)a2;

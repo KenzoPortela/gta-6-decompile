@@ -102,7 +102,7 @@ void sub_145b5d2d0(struct class_1462041e0 *a1, struct s_145b5d2d0_1 *a2)
         return;
     }
     v1 = a1->f0x90_64;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         ((fn_t)v1)(((uint64_t)a1 + 63) & 0xfffffffffffffff0);
     }
     v2 = a2->f0x58_64;
@@ -123,7 +123,7 @@ void sub_145b5d350(struct class_1462041e0 *a1, struct s_145b5d350_1 *a2)
         return;
     }
     v1 = a1->f0xf8_64;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         ((fn_t)v1)(((uint64_t)a1 + 167) & 0xfffffffffffffff0);
     }
     v2 = a2->f0x58_64;
@@ -139,10 +139,10 @@ void sub_145b5d350(struct class_1462041e0 *a1, struct s_145b5d350_1 *a2)
 void sub_145b5d3d0(uint32_t a1, uint64_t a2)
 {
     bool v1, v2;
-    uint32_t v3, v4, v5, v6;
+    int32_t v3, v4, v5, v6;
 
     v1 = a1 != 0;
-    if ((v1 & ((uint32_t)a2 != 0)) != 0) {
+    if (__builtin_expect(!!((v1 & ((uint32_t)a2 != 0)) != 0), 1)) {
         return;
     }
     v2 = a1 == 0;

@@ -33,7 +33,7 @@ void sub_1413da440(struct class_1461d7020 *a1, void *a2, void *a3)
         *(uint32_u *)(local_40 + ((uint64_t)v1 << 2) + 44) = 4;
         v1 = v1 + 1;
     }
-    if (v1 != 1) {
+    if (__builtin_expect(!!(v1 != 1), 0)) {
         if (v1 == 0) {
             return;
         }

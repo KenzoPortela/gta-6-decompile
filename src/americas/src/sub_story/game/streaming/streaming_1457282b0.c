@@ -12,7 +12,7 @@ void sub_1457282b0(struct s_1457282b0_0 *a1)
         return;
     }
     v1 = a1->f0x10_64;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         sub_144d9c130(v1);
     }
     ((void (*)(FD_ANYARGS))sub_144d9c130)(a1, 128); return;

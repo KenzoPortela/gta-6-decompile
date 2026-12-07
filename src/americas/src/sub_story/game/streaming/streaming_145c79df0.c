@@ -9,8 +9,8 @@ void sub_145c79df0(void *a1, void *a2, void *a3, void *a4, uint64_t a5)
     bool v13;
 
     v1 = *(uint128_t *)a2;
-    v2 = *(uint128_t *)a3;
     v3 = *(uint128_t *)a4;
+    v2 = *(uint128_t *)a3;
     v4 = v_shuffle32x4(v_fmul32x4(v1, v1), 0, 0, 1, 2, 7);
     v5 = v_shuffle32x4(v_fmul32x4(v2, v2), 0, 0, 1, 2, 7);
     v6 = v_shuffle32x4(v_fmul32x4(v3, v3), 0, 0, 1, 2, 7);

@@ -20,13 +20,13 @@ int32_t sub_1416a3280(struct s_1416a3280_0 *a1, struct s_1416a3280_1 *a2)
     struct s_1416a3280_32 *v39;
 
     v1 = a1->f0x998_32;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = a2->f0x8_32;
         v3 = v1 - 1;
         v4 = ((v2 >> 16) ^ v2) * 0x85ebca6b;
         v5 = ((v4 >> 13) ^ v4) * 0xc2b2ae35;
-        v6 = (v5 >> 16) ^ v5;
         v7 = (void *)a1->f0x9a0_64;
+        v6 = (v5 >> 16) ^ v5;
         v8 = v6 >> 7;
         v9 = (uint8_t)v6 & 0x7f;
         v10 = v_shuffle8x16(v9, v9, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0);
@@ -67,7 +67,7 @@ int32_t sub_1416a3280(struct s_1416a3280_0 *a1, struct s_1416a3280_1 *a2)
                                     v34 = *(uint128_t *)v33;
                                     v35 = movemask8x16(v_select8x16(v34, v_neg8x16(v34), v34) & v_ne8x16(v34, 0));
                                     v36 = v35 == 0 ? 16 : ctz32(v35);
-                                    if (v27 != v28) {
+                                    if (__builtin_expect(!!(v27 != v28), 0)) {
                                         if (v36 == 0) break;
                                         v37 = v30 - 1;
                                         v38 = 0;
@@ -148,12 +148,12 @@ int32_t sub_1416a35c0(struct s_1416a35c0_0 *a1)
     uint32_t v1, v3, v4, v5, v11, v13, v14, v16;
     void *v2;
     uint64_t v6, v7, v8, v9, v15;
-    uint8_t v10, v12;
+    int8_t v10, v12;
 
     v1 = a1->f0x998_32;
     v2 = (void *)a1->f0x9a0_64;
     v3 = v1 << 4;
-    if (v3 == 0) {
+    if (__builtin_expect(!!(v3 == 0), 0)) {
         v4 = 0;
     } else {
         v4 = 0;
@@ -181,7 +181,7 @@ int32_t sub_1416a35c0(struct s_1416a35c0_0 *a1)
             v11 = v4 + 1;
             for (;;) {
                 if (v11 >= v3) {
-                    if (v11 == v3) {
+                    if (__builtin_expect(!!(v11 == v3), 1)) {
                         v11 = v3;
                         break;
                     }

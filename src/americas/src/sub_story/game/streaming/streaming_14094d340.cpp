@@ -46,8 +46,8 @@ uint64_t sub_14094d340(struct s_14094d340_0 *a1, uint32_t a2, struct s_14094d540
     v5 = ((struct class_146628a10 *)(*(ptr_u *)&g_149974c88));
     v6 = ((uint64_t)a3 - v5->f0x0_64) / v5->f0x8_32;
     v7 = (*(uint32_u *)(v5->f0x28_64 + ((uint64_t)v6 << 2)) & 0xfffe0000) | v6;
-    v8 = v7 < 0xfffe0000 ? v7 + 0x20000 : (v6 & 0x1ffff) | 0x20000;
     v9 = v5->f0x20_64;
+    v8 = v7 < 0xfffe0000 ? v7 + 0x20000 : (v6 & 0x1ffff) | 0x20000;
     v10 = atomic_add32((uint64_t)&v5->f0x10_32, 0xffffffff);
     v11 = v8 & 0x1ffff;
     v12 = v8 & 0xfffe0000;
@@ -112,7 +112,7 @@ void sub_14094d540(struct s_14094d540_0 *a1)
 
     sub_14094d5c0(((struct s_14094d5c0_0 *)(a1)), 0);
     v1 = (struct s_1450cb0e0_0 *)a1->f0x168_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_1450cb0e0(v1, ((char *)((void *)a1)) + 360);
     }
     a1->f0x168_64 = 0;
@@ -129,7 +129,7 @@ void sub_14094d540(struct s_14094d540_0 *a1)
 
 void sub_14094d5c0(struct s_14094d5c0_0 *a1, uint8_t a2)
 {
-    if (a1->f0x15a_8 != a2) {
+    if (__builtin_expect(!!(a1->f0x15a_8 != a2), 0)) {
         a1->f0x15a_8 = a2;
         *(uint32_u *)&g_14926abe0 = *(uint32_u *)&g_14926abe0 + (((uint32_t)a2 - 1) | 1);
     }

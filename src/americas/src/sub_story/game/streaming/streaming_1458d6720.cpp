@@ -23,7 +23,7 @@ int8_t class_1463b4f30::vf129()
 {
     struct s_1458d6750_32 *rax;
 
-    if ((this->f0x10_8 & 1) == 0) {
+    if (__builtin_expect(!!((this->f0x10_8 & 1) == 0), 0)) {
         rax = (struct s_1458d6750_32 *)this->f0x2238_64;
         if (rax == NULL || (rax->f0x102_8 & 4) == 0) {
             return 0;

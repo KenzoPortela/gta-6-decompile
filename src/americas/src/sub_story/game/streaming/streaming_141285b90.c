@@ -13,7 +13,7 @@ int32_t sub_141285b90(struct s_141285b90_0 *a1, void *a2)
     uint8_t local_24[12];
 
     v1 = (struct s_141285b90_32 *)sub_141285c30(a2, a1->f0x38_32);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return 0;
     }
     v2 = v1->f0x4_32;
@@ -46,7 +46,7 @@ void *sub_141285c30(void *a1, uint32_t a2)
     void *v2;
     uint64_t v3;
 
-    if (!((*(uint32_u *)(a1 + ((uint64_t)(a2 >> 5) << 2) + 4) >> (a2 & 0x1f)) & 1)) {
+    if (__builtin_expect(!!(!((*(uint32_u *)(a1 + ((uint64_t)(a2 >> 5) << 2) + 4) >> (a2 & 0x1f)) & 1)), 1)) {
         return NULL;
     }
     v1 = *(uint32_u *)(a1 + 12);

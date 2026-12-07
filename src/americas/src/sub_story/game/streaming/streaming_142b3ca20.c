@@ -22,8 +22,8 @@ void sub_142b3ca20(uint32_t a1)
         v3 = v1 << 4;
         v4 = v3;
     } else {
-        v2 = *(ptr_u *)&g_147bdb968;
         v5 = v1 - 1;
+        v2 = *(ptr_u *)&g_147bdb968;
         v6 = (uint8_t)a1 & 0x7f;
         v7 = a1 >> 7;
         for (;;) {
@@ -108,7 +108,7 @@ L_b12:
         v27 = *(uint128_t *)v26;
         v28 = movemask8x16(v_select8x16(v27, v_neg8x16(v27), v27) & v_ne8x16(v27, 0));
         v29 = v28 == 0 ? 16 : ctz32(v28);
-        if (v18 != v19) {
+        if (__builtin_expect(!!(v18 != v19), 0)) {
             if (v29 == 0) break;
             v30 = v21 + 0x1ffffff;
             v31 = 0;

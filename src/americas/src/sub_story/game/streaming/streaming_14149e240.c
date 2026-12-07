@@ -31,7 +31,7 @@ void sub_14149e290(struct s_14149e290_0 *a1, uint32_t a2)
 {
     uint8_t v1;
 
-    if (a2 != 0x19408eca) {
+    if (__builtin_expect(!!(a2 != 0x19408eca), 0)) {
         if (a2 != 0x80088597) {
             if (a2 != 0xe6e18ee3) {
                 if (a2 != 0x5326c5d0) {

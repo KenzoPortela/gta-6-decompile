@@ -34,7 +34,7 @@ int8_t sub_1454f4db0(void *a1, void *a2, void *a3, void *a4)
     v13 = v_shuffle32x4(v_fmul32x4(v12, v12), 0, 0, 1, 2, 7);
     v14 = v_fadd32x4(v_shuffle32x4(v13, v13, 0, 2, 4, 6), v_shuffle32x4(v13, v13, 1, 3, 5, 7));
     v15 = v_fadd32x4(v_shuffle32x4(v14, v14, 0, 2, 4, 6), v_shuffle32x4(v14, v14, 1, 3, 5, 7));
-    if (!(as_f32((uint32_t)v15) > 0.0025000002f)) {
+    if (__builtin_expect(!!(!(as_f32((uint32_t)v15) > 0.0025000002f)), 0)) {
         v16 = *(uint64_u *)&g_14ab4e7c0;
         v17 = (uint64_t)(uint32_t)v16 * 0x5cdcfaa7 + (v16 >> 32);
         v18 = (uint64_t)(uint32_t)v17 * 0x5cdcfaa7 + (v17 >> 32);

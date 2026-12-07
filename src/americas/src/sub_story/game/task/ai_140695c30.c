@@ -10,13 +10,13 @@ int8_t sub_140695c30(uint32_t a1, void *a2)
 {
     uint64_t v1, v5, v6;
     uint32_t v2, v8;
-    uint8_t v3;
+    int8_t v3;
     uint16_t v4;
     struct s_140695c30_32 *v7;
 
     v1 = (uint64_t)((a1 >> 17) & 0x1f) * 568;
     v2 = *(uint32_u *)(g_14abbf3c4 + v1);
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 1)) {
         return 0;
     }
     v3 = *(uint8_t *)(g_14abbf3fb + v1);

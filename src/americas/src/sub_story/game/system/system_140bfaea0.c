@@ -56,7 +56,7 @@ void sub_140bfaea0(uint32_t a1)
     L_b9:
         v14 = *(ptr_u *)(v7 + 24);
         if (v14 != NULL) {
-            if ((uint8_t)sub_140bfb060(v14) == 0) {
+            if (__builtin_expect(!!((uint8_t)sub_140bfb060(v14) == 0), 0)) {
                 sub_142489340(v14);
             }
         }

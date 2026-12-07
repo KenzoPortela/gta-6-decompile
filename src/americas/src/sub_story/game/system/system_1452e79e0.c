@@ -7,7 +7,7 @@ int16_t sub_1452e79e0(struct s_1452e79e0_0 *a1)
 {
     uint16_t v1;
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 1)) {
         v1 = 1;
     } else {
         v1 = *(uint16_u *)(a1->f0xa8_64 + 80);

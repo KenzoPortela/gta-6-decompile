@@ -10,7 +10,7 @@ int32_t class_14634ddf0::vf16()
     void *v3;
     int32_t v4;
 
-    if (this->f0x10_16 != 0) {
+    if (__builtin_expect(!!(this->f0x10_16 != 0), 1)) {
         v1 = 0;
         v2 = 0xffffffff;
         for (;;) {

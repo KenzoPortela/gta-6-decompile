@@ -21,7 +21,7 @@ uint64_t sub_1456a9710(struct s_1456a9710_0 *a1, uint64_t a2, struct s_1456a97e0
     uint64_t v3, v4;
 
     v1 = a1->f0x12c_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return sub_1456a9780(a1, a2, a3);
     }
     v2 = (void *)a1->f0x130_64;

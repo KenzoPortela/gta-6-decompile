@@ -37,7 +37,7 @@ uint64_t class_14651c7e0::vf4(uint64_t a2)
         v4 = v5 >= (uint16_t)a2 ? v3 : v4;
         v3 = ((struct s_144fc5330_32 *)(*(ptr_u *)(((char *)((void *)v3)) + ((uint32_t)(v5 < (uint16_t)a2) << 4))));
     }
-    if (v4->f0x19_8 == 0 && v4->f0x1a_16 <= (uint16_t)a2 && v4 != v2) {
+    if (__builtin_expect(!!(v4->f0x19_8 == 0 && v4->f0x1a_16 <= (uint16_t)a2 && v4 != v2), 1)) {
         v1 = v1 | v4->f0x1c_16;
     }
     return v1;

@@ -9,7 +9,7 @@ void sub_141936dd0(struct s_141936dd0_0 *a1)
     void *v2;
 
     v1 = a1->f0x24_32;
-    if (v1 != 100) {
+    if (__builtin_expect(!!(v1 != 100), 0)) {
         v2 = (void *)a1->f0x0_64;
         *(uint32_u *)(v2 + 40) = 20;
         *(uint32_u *)(v2 + 44) = v1;
@@ -198,7 +198,7 @@ void sub_141937170(struct s_141937170_0 *a1, uint64_t a2, void *a3, uint32_t a4)
         v44, v45, v46, v47, v48, v49, v50, v51, v52, v53, v54;
 
     v1 = a1->f0x24_32;
-    if (v1 != 100) {
+    if (__builtin_expect(!!(v1 != 100), 0)) {
         v2 = (void *)a1->f0x0_64;
         *(uint32_u *)(v2 + 40) = 20;
         *(uint32_u *)(v2 + 44) = v1;
@@ -301,7 +301,7 @@ __regs_t sub_1419375a0(struct s_1419375a0_0 *a1, uint64_t a2)
     local_8 = rsi;
     local_10 = rdi;
     v1 = a1->f0x24_32;
-    if (v1 != 100) {
+    if (__builtin_expect(!!(v1 != 100), 0)) {
         v2 = (void *)a1->f0x0_64;
         *(uint32_u *)(v2 + 40) = 20;
         *(uint32_u *)(v2 + 44) = v1;
@@ -316,7 +316,7 @@ __regs_t sub_1419375a0(struct s_1419375a0_0 *a1, uint64_t a2)
     a1->f0x50_32 = a2;
     a1->f0x114_8 = 0;
     a1->f0x11c_8 = 0;
-    if ((uint32_t)a2 != 3) {
+    if (__builtin_expect(!!((uint32_t)a2 != 3), 0)) {
         v3 = (uint32_t)a2;
         v4 = *(int32_u *)(g_14676f26c + (v3 << 2)) + (uint64_t)g_14676f26c;
         switch (v3) {
@@ -402,8 +402,8 @@ __regs_t sub_1419375a0(struct s_1419375a0_0 *a1, uint64_t a2)
             break;
         case 5:
             a1->f0x11c_8 = 1;
-            a1->f0x4c_32 = 4;
             v13 = (void *)a1->f0x58_64;
+            a1->f0x4c_32 = 4;
             *(uint32_u *)v13 = 1;
             *(uint64_u *)(v13 + 8) = 0x200000002;
             *(uint64_u *)(v13 + 16) = 0;
@@ -428,9 +428,9 @@ __regs_t sub_1419375a0(struct s_1419375a0_0 *a1, uint64_t a2)
         }
     } else {
         a1->f0x114_8 = 1;
-        a1->f0x4c_32 = 3;
         v14 = (void *)a1->f0x58_64;
         *(uint32_u *)v14 = 1;
+        a1->f0x4c_32 = 3;
         *(uint64_u *)(v14 + 8) = 0x200000002;
         *(uint64_u *)(v14 + 16) = 0;
         *(uint32_u *)(v14 + 24) = 0;

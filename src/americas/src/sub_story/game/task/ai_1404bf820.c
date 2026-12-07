@@ -11,7 +11,7 @@ void sub_1404bf820(struct s_1404bf820_0 *a1, void *a2)
     *(uint128_u *)((void *)a1 + 8) = 0;
     a1->f0x18_64 = (uint64_t)a2;
     v2 = (uint64_t)(uint32_t)v1 * 0x5cdcfaa7 + (v1 >> 32);
-    *(uint64_u *)&g_146df5b88 = v2;
     a1->f0x0_32 = (uint32_t)v2 & 0x7fff;
+    *(uint64_u *)&g_146df5b88 = v2;
     return;
 }

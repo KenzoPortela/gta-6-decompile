@@ -4,7 +4,7 @@
 
 int32_t sub_144de6360(uint64_t a1)
 {
-    uint32_t v1, v2, v3, v4, v5, v6, v7;
+    int32_t v1, v2, v3, v4, v5, v6, v7;
 
     v1 = (int8_t)a1;
     v2 = (int8_t)(uint8_t)(a1 >> 8) + ((((v1 >> 24) & 0xfffffff0) ^ v1) << 4);

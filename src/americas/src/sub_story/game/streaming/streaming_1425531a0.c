@@ -29,11 +29,11 @@ int32_t sub_1425531a0(struct s_1425531a0_0 *a1, void *a2, uint8_t a3, struct s_1
     struct s_143743070_0 *v3;
     struct s_1425531a0_33 *v4;
     float v5;
-    uint32_t v6, v8;
+    int32_t v6, v8;
     struct s_143743070_0 *v7;
 
     v1 = (struct s_1432ee4c0_0 *)a1->f0x28_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return 0;
     }
     if (a1->f0x38_64 != (uint64_t)a2 || (a3 != 0 && a1->f0x64_8 != 1)) {

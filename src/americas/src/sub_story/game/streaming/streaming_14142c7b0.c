@@ -17,7 +17,7 @@ void sub_14142c7b0(void *a1, struct s_14142c7b0_1 *a2, void *a3)
     struct s_140847700_0 *v4;
 
     v1 = a2->f0x8_32;
-    if (v1 <= 0) {
+    if (__builtin_expect(!!(v1 <= 0), 1)) {
         return;
     }
     v2 = v1 + 1;
@@ -40,7 +40,7 @@ void sub_14142c7b0(void *a1, struct s_14142c7b0_1 *a2, void *a3)
 
 void sub_14142c840(struct s_14142c840_0 *a1, struct s_14142c840_1 *a2)
 {
-    if (a1->f0x2c_8 == 2) {
+    if (__builtin_expect(!!(a1->f0x2c_8 == 2), 0)) {
         if (a1->f0x2d_8 != 0) {
             a1->f0x2c_8 = 3;
             ((uint64_t (*)(FD_ANYARGS))sub_1404719c0)(a2->f0xb0_64, a1->f0x28_32); return;

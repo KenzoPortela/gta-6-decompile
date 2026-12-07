@@ -9,14 +9,14 @@ uint64_t sub_140d2abf0(struct s_140d2abf0_0 *a1)
     uint64_t v2;
 
     v1 = a1->f0x458_32;
-    if (v1 - 3 <= 3) {
+    if (__builtin_expect(!!(v1 - 3 <= 3), 1)) {
         return 1;
     }
     if (v1 != 2) {
         return 2;
     }
     v2 = VCALL(a1, 24)(a1, v1);
-    if ((uint32_t)v2 == 0) {
+    if (__builtin_expect(!!((uint32_t)v2 == 0), 0)) {
         return v2;
     }
     if ((uint32_t)v2 == 2) {

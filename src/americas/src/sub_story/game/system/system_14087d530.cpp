@@ -18,7 +18,7 @@ void class_14633ab30::dtor()
     sub_14087d620(this);
     v1 = (void *)this->f0x68_64;
     v2 = this->f0x64_32;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         v3 = ((uint64_t)v2 << 4) + ((uint64_t)v2 << 6);
         v4 = 0;
         do {
@@ -72,7 +72,7 @@ uint64_t sub_14087d620(struct class_14633ab30 *a1)
     *(uint64_u *)local_8 = rax;
     v1 = atomic_cas32((uint64_t)&a1->f0x4c_32, 0, 1);
     v2 = v1 == 0;
-    if ((uint32_t)(v2 ? 0 : (uint64_t)v1) == 1) {
+    if (__builtin_expect(!!((uint32_t)(v2 ? 0 : (uint64_t)v1) == 1), 0)) {
         v3 = 8;
         for (;;) {
             *(uint32_u *)local_8 = 0;
@@ -100,7 +100,7 @@ uint64_t sub_14087d620(struct class_14633ab30 *a1)
     a1->f0x4c_32 = 0;
     v8 = atomic_cas32((uint64_t)&a1->f0x7c_32, 0, 1);
     v9 = v8 == 0;
-    if ((uint32_t)(v9 ? 0 : (uint64_t)v8) == 1) {
+    if (__builtin_expect(!!((uint32_t)(v9 ? 0 : (uint64_t)v8) == 1), 0)) {
         v10 = 8;
         for (;;) {
             *(uint32_u *)&local_8[4] = 0;

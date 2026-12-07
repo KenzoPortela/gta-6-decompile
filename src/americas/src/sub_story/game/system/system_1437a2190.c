@@ -26,8 +26,8 @@ uint64_t sub_1437a2190(uint32_t a1)
             v4 = v4 >> 1;
             v7 = v4 * 432;
             if (*(uint32_u *)(v5 + v7) <= 0xcc56d7a9) {
-                v4 = ~v4 + v6;
                 v5 = v5 + 432 + v7;
+                v4 = ~v4 + v6;
             }
             v6 = v4;
         } while (v6 > 0);
@@ -46,8 +46,8 @@ uint64_t sub_1437a2190(uint32_t a1)
             v9 = v9 >> 1;
             v11 = v9 * 432;
             if (*(uint32_u *)(v5 + v11) < a1) {
-                v9 = ~v9 + v10;
                 v5 = v5 + 432 + v11;
+                v9 = ~v9 + v10;
             }
             v10 = v9;
         } while (v10 > 0);

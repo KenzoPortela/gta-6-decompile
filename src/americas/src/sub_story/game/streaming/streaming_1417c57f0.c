@@ -22,15 +22,15 @@ void sub_1417c57f0(struct s_1417c57f0_0 *a1)
     do {
         v3 = a1->f0x488_64 + (v2 << 3);
         v4 = *(uint16_u *)v3;
-        if (a1->f0x6f4_8 == 0) {
+        if (__builtin_expect(!!(a1->f0x6f4_8 == 0), 1)) {
             v5 = (struct s_1417c57f0_33 *)sub_1417c5910(a1->f0x670_32, a1->f0x678_64, *(uint32_u *)(v3 + 4));
             if (v5 != NULL) {
                 if (v5->f0x12_16 != 0) {
                     sub_1417c5a00(v1->f0x1aa0_64, (uint32_t)*(int16_u *)(*(uint64_u *)(a1->f0x40_64 + (v4 << 3)) + 206), a1->f0x6b0_64, a1->f0x6ac_32, v5->f0x8_64);
                     goto continue_b6;
                 }
-                v6 = a1->f0x6ac_32;
                 v7 = (void *)a1->f0x6b0_64;
+                v6 = a1->f0x6ac_32;
                 v8 = (void *)v1->f0x1aa0_64;
                 v9 = (uint32_t)*(int16_u *)(*(uint64_u *)(a1->f0x40_64 + (v4 << 3)) + 206);
                 *(uint8_t *)local_28 = 0;
@@ -142,7 +142,7 @@ void sub_1417c5a00(void *a1, uint32_t a2, void *a3, int32_t a4, uint64_t a5)
         v12 = (uint32_t)v11;
         v13 = (uint32_t)v11 >> 6;
         v14 = (uint64_t)1 << (~(uint8_t)v11 & 0x3f);
-        if (((uint8_t)v10 & 1) != 0) {
+        if (__builtin_expect(!!(((uint8_t)v10 & 1) != 0), 0)) {
             v15 = (void *)(v5 + (v13 << 3));
             *(uint64_u *)v15 = *(uint64_u *)v15 | v14;
             v16 = v2 + v12 * 544;
@@ -155,8 +155,8 @@ void sub_1417c5a00(void *a1, uint32_t a2, void *a3, int32_t a4, uint64_t a5)
         }
         *(uint64_u *)v16 = v17;
     continue_1417c5a9a:
-        v9 = v9 + 1;
         v7 = v7 - 1;
+        v9 = v9 + 1;
         v10 = v10 >> 1;
     } while ((uint32_t)a4 != v9);
     return;
@@ -173,8 +173,8 @@ void sub_1417c5af0(void *a1, uint32_t a2, void *a3, int32_t a4, uint8_t a5)
     if (a4 < 1) {
         return;
     }
-    v2 = (uint32_t)a4;
     v3 = (uint64_t)a2 * 544 + (uint64_t)a1;
+    v2 = (uint32_t)a4;
     v4 = a1 + ((uint64_t)(a2 >> 6) << 3);
     v5 = ~(uint8_t)a2 & 0x3f;
     v6 = rol64(0xfffffffffffffffe, v5);

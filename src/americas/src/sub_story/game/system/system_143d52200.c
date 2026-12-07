@@ -22,7 +22,7 @@ void sub_143d52200(struct s_143d52200_0 *a1, uint8_t a2)
     struct s_143d522e0_0 *v5;
     uint128_t v6;
 
-    if (a1->f0x298_8 == a2) {
+    if (__builtin_expect(!!(a1->f0x298_8 == a2), 1)) {
         return;
     }
     a1->f0x298_8 = a2;

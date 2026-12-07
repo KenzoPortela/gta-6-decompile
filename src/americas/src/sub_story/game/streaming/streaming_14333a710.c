@@ -49,7 +49,7 @@ uint64_t sub_14333a770(struct s_14333a770_0 *a1, uint32_t a2)
         v2 = (void *)a1->f0x18_64;
         v3 = (uint64_t)v1 << 5;
         do {
-            if (*(uint32_u *)v2 == a2) {
+            if (__builtin_expect(!!(*(uint32_u *)v2 == a2), 0)) {
                 return (uint64_t)v2;
             }
             v2 = v2 + 32;

@@ -168,7 +168,7 @@ void *sub_143170f20(void *a1, uint16_t a2, uint32_t a3)
 {
     void *v1;
 
-    if ((int32_t)a3 < 0 || a2 <= a3) {
+    if (__builtin_expect(!!((int32_t)a3 < 0 || a2 <= a3), 0)) {
         v1 = NULL;
     } else {
         v1 = *(ptr_u *)(((char *)(a1)) + ((uint64_t)a3 << 4) + 8);
@@ -434,7 +434,7 @@ int8_t class_1463d0cb0::vf2(struct s_1431713c0_1 *a2, struct s_143171450_2 *a3, 
     struct s_1431713c0_32 *v1;
     struct s_143171450_0 *v2;
 
-    if (a2 == NULL || a3 == NULL) {
+    if (__builtin_expect(!!(a2 == NULL || a3 == NULL), 0)) {
         return 0;
     }
     v1 = (struct s_1431713c0_32 *)a2->f0x10_64;
@@ -956,7 +956,7 @@ int32_t class_1463d0c50::vf2(uint64_t a2, struct s_143171e40_2 *a3, struct s_143
     uint8_t local_e8[16];
     uint8_t local_d8[115];
 
-    if (a3 == NULL) {
+    if (__builtin_expect(!!(a3 == NULL), 0)) {
         return 0;
     }
     if (sub_overflow_s8(0, self->f0x27_8)) {

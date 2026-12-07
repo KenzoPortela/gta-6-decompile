@@ -110,8 +110,8 @@ void sub_140ac5ba0(struct s_140ac5ba0_0 *a1)
 
     local_18 = *(uint128_t *)((void *)a1 + 240);
     ((uint64_t (*)(FD_ANYARGS))sub_144ea5f40)(&local_18,   &v1);
-    a1->f0x15c_32 = v1;
     a1->f0x17c_32 = *(uint32_u *)&g_14aa31c34;
+    a1->f0x15c_32 = v1;
     v2 = as_f32((uint32_t)v1) / *(float_u *)(g_149e2fed0 + ((uint64_t)*(uint8_t *)&g_149e2fedc << 2));
     a1->f0x160_f32 = as_f32((uint32_t)v_select32x4(insert128(v1, (uint32_t)-(int32_t)(v2 < 0.0f), 0, 32), u128(0x3f8000003f800000, 0x3f8000003f800000), insert128(0x3f800000, as_u32(1.0f - f32_min_x86(1.0f, v2)), 0, 32))) * a1->f0x154_f32;
     return;
@@ -221,7 +221,7 @@ void sub_140ac5c30(void)
             v8 = *(uint64_u *)&g_14ab45cb8;
             v9 = v7;
             for (;;) {
-                if (v8 < 4294967296) {
+                if (__builtin_expect(!!(v8 < 4294967296), 0)) {
                     pause();
                     v8 = *(uint64_u *)&g_14ab45cb8;
                 } else {
@@ -353,14 +353,14 @@ L_b25:
         return;
     }
     v21 = (struct s_144db5c70_0 *)local_c8;
-    if (v21 == NULL) {
+    if (__builtin_expect(!!(v21 == NULL), 1)) {
         return;
     }
     ((void (*)(FD_ANYARGS))sub_144db33a0)(v20, 0x68e24ea6,   &v22);
     ((void (*)(FD_ANYARGS))sub_144f1a840)(0, 0,   &v23);
     v24 = as_f32((uint32_t)v23) * as_f32((uint32_t)v22);
     v25 = insert128(v23, as_u32(v24), 0, 32);
-    if (v24 != 0.0f) {
+    if (__builtin_expect(!!(v24 != 0.0f), 1)) {
         ((void (*)(FD_ANYARGS))sub_144db33a0)(v21, 0x68e24ea6,   &v26);
         ((void (*)(FD_ANYARGS))sub_144f1a8a0)(0, 0,   &v27);
         v28 = as_f32((uint32_t)v27) * as_f32((uint32_t)v26);
@@ -377,7 +377,7 @@ L_b25:
     ((void (*)(FD_ANYARGS))sub_144f1a840)(1, 0,   &v33);
     v34 = as_f32((uint32_t)v33) * as_f32((uint32_t)v32);
     v35 = insert128(v33, as_u32(v34), 0, 32);
-    if (v34 != 0.0f) {
+    if (__builtin_expect(!!(v34 != 0.0f), 1)) {
         ((void (*)(FD_ANYARGS))sub_144db33a0)(v21, 0x6436c92b,   &v36);
         ((void (*)(FD_ANYARGS))sub_144f1a8a0)(1, 0,   &v37);
         v38 = *(float_u *)&g_14abbef4c;

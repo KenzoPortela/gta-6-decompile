@@ -6,8 +6,8 @@
 
 void sub_141b5a870(struct class_14666e750 *a1, uint64_t a2)
 {
-    if ((uint32_t)(a2 - 6) > 10) {
-        if ((uint32_t)a2 > 4 || (uint32_t)a2 == 3) {
+    if (__builtin_expect(!!((uint32_t)(a2 - 6) > 10), 0)) {
+        if (__builtin_expect(!!((uint32_t)a2 > 4 || (uint32_t)a2 == 3), 0)) {
             a1->f0xc4_8 = a1->f0xc4_8 & 0x7f;
             sub_14546c910(a1, (uint32_t)a2); return;
         }

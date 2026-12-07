@@ -12,7 +12,7 @@ uint64_t class_1461ecb50::vf0(uint64_t a2, uint64_t a3)
         v2 = a2 > 4 ? (a2 > 8 ? a3 : 8) : 4;
         v3 = -v2 & (v2 + (this->f0x30_64 + v1) - 1);
         v4 = v3 - v1 + a2;
-        if (v4 <= this->f0x28_64) {
+        if (__builtin_expect(!!(v4 <= this->f0x28_64), 1)) {
             this->f0x30_64 = v4;
             return v3;
         }

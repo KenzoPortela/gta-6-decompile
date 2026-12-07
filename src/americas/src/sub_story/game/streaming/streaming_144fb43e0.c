@@ -15,7 +15,7 @@ void *sub_144fb43e0(struct s_144fb43e0_0 *a1, struct s_144fb43e0_1 *a2, void *a3
     uint128_t v22, v26, v40, v44;
 
     v1 = (void *)a1 + 20;
-    if (a1->f0x8_32 == 0x8451f94f) {
+    if (__builtin_expect(!!(a1->f0x8_32 == 0x8451f94f), 0)) {
         return v1;
     }
     if (a3 == NULL) {
@@ -71,7 +71,7 @@ void *sub_144fb43e0(struct s_144fb43e0_0 *a1, struct s_144fb43e0_1 *a2, void *a3
                 v29 = (uint16_t)v27;
                 for (;;) {
                     v30 = ctz32(v29);
-                    if (*(uint64_u *)(v28 + (uint64_t)v30 * 24) == v18) {
+                    if (__builtin_expect(!!(*(uint64_u *)(v28 + (uint64_t)v30 * 24) == v18), 0)) {
                         v31 = v30 | (v24 << 4);
                         if (v31 == -1) {
                             v16 = v13 << 4;

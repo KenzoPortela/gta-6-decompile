@@ -29,18 +29,18 @@ int32_t sub_1413b6440(struct s_1413b6440_0 *a1, void *a2)
 
     v1 = *(uint128_t *)a2;
     v2 = a1->f0x90_32;
-    if (as_f32((uint32_t)v1) > 0.0f) {
+    if (__builtin_expect(!!(as_f32((uint32_t)v1) > 0.0f), 0)) {
         v3 = v2 | 0x80000;
     } else {
         v3 = v2 & 0xfff7ffff;
     }
     v4 = v_fcmp_olt32x4(0, v1);
-    if (((uint8_t)(v4 >> 32) & 1) != 0) {
+    if (__builtin_expect(!!(((uint8_t)(v4 >> 32) & 1) != 0), 0)) {
         v5 = v3 | 0x100000;
     } else {
         v5 = v3 & 0xffefffff;
     }
-    if (((uint8_t)(v4 >> 64) & 1) != 0) {
+    if (__builtin_expect(!!(((uint8_t)(v4 >> 64) & 1) != 0), 0)) {
         v6 = v5 | 0x800000;
     } else {
         v6 = v5 & 0xff7fffff;

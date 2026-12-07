@@ -79,7 +79,7 @@ void sub_145bb57a0(struct s_145bb57a0_0 *a1, void *a2)
         v11 = sub_14006bb80(((void *)(v6->f0x20_64)), v6->f0x34_16, v9);
         if ((uint16_t)v11 == 0xffff) goto continue_b12;
         *(uint32_u *)local_1ac = 0;
-        if ((uint8_t)sub_145bdafa0(v6, v7, (uint16_t)v11, local_1ac) != 0) {
+        if (__builtin_expect(!!((uint8_t)sub_145bdafa0(v6, v7, (uint16_t)v11, local_1ac) != 0), 0)) {
             v12 = atan2f(a1->f0x44_32, a1->f0x54_32);
             v13 = as_f32((uint32_t)v12) + *(float_u *)local_1ac;
             v14 = *(ptr_u *)&local_1ac[4];
@@ -163,7 +163,7 @@ void *sub_145bb5cc0(uint32_t a1)
 {
     uint64_t v1, v5;
     uint32_t v2;
-    uint8_t v3;
+    int8_t v3;
     uint16_t v4;
 
     v1 = (uint64_t)((a1 >> 17) & 0x1f) * 568;

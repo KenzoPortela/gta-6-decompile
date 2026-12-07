@@ -15,7 +15,7 @@ void sub_145eaa0d0(struct s_145eaa0d0_0 *a1)
     v2 = (void *)a1->f0x8_64;
     v3 = v1;
     do {
-        if (*(uint32_u *)v2 != 0 || *(uint32_u *)(v2 + 4) != 0 || *(uint32_u *)(v2 + 8) != 0 || *(uint32_u *)(v2 + 12) != 0) {
+        if (__builtin_expect(!!(*(uint32_u *)v2 != 0 || *(uint32_u *)(v2 + 4) != 0 || *(uint32_u *)(v2 + 8) != 0 || *(uint32_u *)(v2 + 12) != 0), 0)) {
             *(uint128_u *)v2 = 0;
             v4 = a1->f0x4_32 - 1;
             a1->f0x4_32 = v4;

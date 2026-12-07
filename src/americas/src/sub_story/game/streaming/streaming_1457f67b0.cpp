@@ -11,7 +11,7 @@ uint64_t class_14632dd50::vf4(struct s_1401ca7b0_33 *a2, uint32_t a3)
     void *v4;
     uint32_t v5;
 
-    if (((uint8_t (*)(FD_ANYARGS))VCALL(a2, 5))(a2, 3)   == 0 || a2->f0x8_64 != this->f0x8_64) {
+    if (__builtin_expect(!!(((uint8_t (*)(FD_ANYARGS))VCALL(a2, 5))(a2, 3)   == 0 || a2->f0x8_64 != this->f0x8_64), 0)) {
         v1 = 0;
     } else {
         v2 = this->f0x10_64;

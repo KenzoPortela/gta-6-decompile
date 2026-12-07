@@ -16,7 +16,7 @@ uint64_t sub_142b21c80(struct s_142b21c80_0 *a1, struct s_142b21c80_1 *a2)
     struct s_142b21c80_34 *v9;
 
     v1 = a2->f0x4_32;
-    if (v1 != a1->f0x0_32) {
+    if (__builtin_expect(!!(v1 != a1->f0x0_32), 0)) {
         return ((uint64_t)v1 & 0xffffffffffffff00) | 1;
     }
     v2 = *(ptr_u *)a1->f0x8_64;

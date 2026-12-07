@@ -27,7 +27,7 @@ void sub_1452e70c0(struct class_1462f8a10 *a1)
     void *v10, *v11;
 
     v1 = a1->f0x104_32;
-    if (!((v1 >> 11) & 1)) {
+    if (__builtin_expect(!!(!((v1 >> 11) & 1)), 1)) {
         return;
     }
     a1->f0x104_32 = v1 & 0xfffff7ff;
@@ -86,7 +86,7 @@ int8_t sub_1452e71e0(struct s_1452e71e0_0 *a1, uint8_t a2)
 
     v1 = a1->f0x9c_32;
     v2 = a1->f0x88_32;
-    if (v2 <= v1) {
+    if (__builtin_expect(!!(v2 <= v1), 0)) {
         v3 = 0;
     } else {
         v4 = *(ptr_u *)&g_14a9e88c0;

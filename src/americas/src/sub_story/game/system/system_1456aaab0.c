@@ -31,7 +31,7 @@ __regs_t sub_1456aaab0(struct s_1456aaab0_0 *a1, struct s_1456aaab0_1 *a2, void 
         if (*(uint32_u *)a4 != v8->f0x2c_32) break;
         v9 = (void *)v8->f0x8_64;
         v10 = VCALL(v9, 21)(v9,   &xmm0);
-        if (v5 != (uint32_t)v10) {
+        if (__builtin_expect(!!(v5 != (uint32_t)v10), 0)) {
             sub_1456aab90((uint64_t)v5 * 80 + a1->f0x8_64, v6, (uint16_t)v7);
             v11 = *(uint16_u *)a3;
             v7 = 0;

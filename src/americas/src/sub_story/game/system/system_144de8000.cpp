@@ -154,7 +154,7 @@ void sub_144de82a0(struct s_144de82a0_0 *a1)
     }
     a1->f0x1e8_64 = 0;
     v4 = (struct s_144de82a0_33 *)a1->f0x1f8_64;
-    if (v4 != NULL) {
+    if (__builtin_expect(!!(v4 != NULL), 0)) {
         v5 = atomic_add32((uint64_t)&v4->f0x8_32, 0xffffffff);
         if (v5 == 1) {
             VCALL(v4, 0)(v4, 1);

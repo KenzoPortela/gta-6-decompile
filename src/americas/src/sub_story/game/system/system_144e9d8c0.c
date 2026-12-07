@@ -77,7 +77,7 @@ void sub_144e9d8c0(struct s_144e9d8c0_0 *a1, struct s_144e9d8c0_1 *a2, struct s_
                         a3->f0x2d4_64 = local_70;
                     }
                 }
-                if ((v4->f0x27_8 & 0x20) != 0) {
+                if (__builtin_expect(!!((v4->f0x27_8 & 0x20) != 0), 0)) {
                     sub_1400603b0(v4, &local_48);
                     a3->f0x2d4_64 = local_48;
                 }
@@ -94,9 +94,9 @@ void sub_144e9d8c0(struct s_144e9d8c0_0 *a1, struct s_144e9d8c0_1 *a2, struct s_
     local_7c = 0;
     local_7d = 0;
     v10 = (struct s_144e9d8c0_39 *)sub_1400601e0(a1, local_78, &local_7c, &local_7d);
-    if (v10 != NULL) {
-        if (v10->f0x50_64 != 0) {
-            if (local_7d == 1) {
+    if (__builtin_expect(!!(v10 != NULL), 0)) {
+        if (__builtin_expect(!!(v10->f0x50_64 != 0), 1)) {
+            if (__builtin_expect(!!(local_7d == 1), 0)) {
                 a3->f0x2b8_32 = local_7c;
                 return;
             }
@@ -210,7 +210,7 @@ void sub_144e9dca0(struct s_144e9dca0_0 *a1, struct s_144dd4860_0 *a2, void *a3)
     uint8_t v9;
     uint128_t local_78;
 
-    if ((a1->f0x27_8 & 2) == 0) {
+    if (__builtin_expect(!!((a1->f0x27_8 & 2) == 0), 1)) {
         v1 = a1->f0x8_64;
     } else if ((uint8_t)sub_144dd4820() != 0) {
         local_78 = *(uint128_t *)a3;
@@ -261,7 +261,7 @@ uint128_t sub_144e9de00(struct s_144e9de00_0 *a1, float a2)
     __unknown("unlifted vcvtph2ps",   (uint16_t)as_u32(a2),   &v2);
     v3 = f32_fma(3.0f - as_f32((uint32_t)v1), as_f32((uint32_t)v2), as_f32((uint32_t)v1));
     v4 = insert128(v2, as_u32(v3), 0, 32);
-    if (v3 > 3.0f || 0.0f > v3) {
+    if (__builtin_expect(!!(v3 > 3.0f || 0.0f > v3), 0)) {
         v4 = insert128(v2, (uint32_t)-(int32_t)!(v3 < 0.0f), 0, 32) & insert128(0x40400000, as_u32(f32_min_x86(3.0f, v3)), 0, 32);
     }
     return v4;
@@ -279,7 +279,7 @@ void sub_144e9de50(struct s_144e9de50_0 *a1, struct s_144e9de50_1 *a2)
 
     v1 = as_f32((uint32_t)sub_144e9de00(a1->f0x0_64, insert128(xmm0, a1->f0x24_16, 0, 16)));
     v2 = f32_unordered(v1, 0.0f);
-    if (f32_lessgreater(v1, 0.0f) || v2) {
+    if (__builtin_expect(!!(f32_lessgreater(v1, 0.0f) || v2), 0)) {
         v3 = a1->f0x10_32;
         v4 = (float)(int64_t)(uint64_t)*(uint32_u *)&g_14abbef40 * 0.001f;
         v5 = sub_1435a6020();

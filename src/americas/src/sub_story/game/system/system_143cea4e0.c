@@ -43,7 +43,7 @@ void sub_143cea4e0(uint32_t a1)
                     v20 = *(uint128_t *)v19;
                     v21 = movemask8x16(v_select8x16(v20, v_neg8x16(v20), v20) & v_ne8x16(v20, 0));
                     v22 = v21 == 0 ? 16 : ctz32(v21);
-                    if (v13 != v14) {
+                    if (__builtin_expect(!!(v13 != v14), 1)) {
                         if (v22 == 0) break;
                         v23 = v16 + 0x1ffffff;
                         v24 = 0;

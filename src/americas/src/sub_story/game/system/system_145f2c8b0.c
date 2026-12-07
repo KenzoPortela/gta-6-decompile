@@ -5,7 +5,7 @@
 
 int8_t class_14668a800__vf5(struct class_14668a800 *self)
 {
-    if ((self->f0x14_8 & 0x20) == 0) {
+    if (__builtin_expect(!!((self->f0x14_8 & 0x20) == 0), 0)) {
         return 0;
     }
     return self->f0xa0_8 & self->f0xa2_8;

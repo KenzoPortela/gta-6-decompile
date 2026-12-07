@@ -12,8 +12,8 @@ uint32_t sub_145eb5070(struct s_145eb5070_0 *a1)
     if (v1 == 0) {
         return 0xffffffff;
     }
-    v2 = (void *)a1->f0x90_64;
     v3 = a1->f0x28_32;
+    v2 = (void *)a1->f0x90_64;
     v4 = v1;
     do {
         if (v1 <= v3) goto continue_145eb509f;

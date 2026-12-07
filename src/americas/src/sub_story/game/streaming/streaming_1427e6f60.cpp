@@ -97,7 +97,7 @@ uint64_t class_1462ed920::dtor()
     }
     v3 = (struct s_1427e6ff0_32 *)atomic_cas64((uint64_t)&self->f0x40_64, (uint64_t)v2, 0);
     v4 = v2 == v3;
-    if ((uint64_t)v2 != (v4 ? (uint64_t)v2 : (uint64_t)v3)) {
+    if (__builtin_expect(!!((uint64_t)v2 != (v4 ? (uint64_t)v2 : (uint64_t)v3)), 1)) {
         return ((struct class_146209118 *)((struct class_146209118 *)self))->dtor();
     }
     v5 = (struct s_1427e6ff0_33 *)v2->f0x18_64;
@@ -190,7 +190,7 @@ uint64_t sub_1427e71c0(uint64_t a1, uint64_t a2)
 {
     uint64_t v1;
 
-    if (*(int32_u *)&g_1478af140 <= *(int32_u *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 4)) {
+    if (__builtin_expect(!!(*(int32_u *)&g_1478af140 <= *(int32_u *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 4)), 1)) {
         return *(uint32_u *)&g_14999ac10 == (uint32_t)a2 ? (uint64_t)&g_1478af130 : 0;
     }
     sub_1455db8cc(&g_1478af140);

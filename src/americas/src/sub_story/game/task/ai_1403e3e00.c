@@ -49,10 +49,10 @@ void sub_1403e3ef0(void)
 
     v1 = sub_145254c50(9);
     v2 = *(uint8_t *)&g_149e52420;
-    if ((uint8_t)v1 != 0) {
+    if (__builtin_expect(!!((uint8_t)v1 != 0), 0)) {
         if ((v2 & 1) == 0) {
-            v3 = *(uint8_t *)&g_149e523cc;
             v4 = *(uint32_u *)&g_149f13f40;
+            v3 = *(uint8_t *)&g_149e523cc;
             *(uint8_t *)&g_149e52420 = 1;
             v5 = zext256_32(*(uint32_u *)(g_149e523c0 + (v3 << 2)));
             v6 = v_shuffle32x8(v5, v5, 0, 0, 0, 0, 0, 0, 0, 0);
@@ -122,7 +122,7 @@ void sub_1403e3f90(uint32_t a1, int32_t a2, uint8_t a3)
     local_124 = 0x3dcccccd;
     v9 = (float)v8;
     local_120 = as_u32(v9);
-    if (v3 == *(uint32_u *)&g_149e52418 && *(uint8_t *)&g_149e52420 == 1) {
+    if (__builtin_expect(!!(v3 == *(uint32_u *)&g_149e52418 && *(uint8_t *)&g_149e52420 == 1), 0)) {
         v10 = sub_144849270(v5, (uint32_t)a2, &local_11c, &local_120, &local_124);
         v11 = local_124;
         v12 = local_11c;
@@ -185,7 +185,7 @@ void sub_1403e3f90(uint32_t a1, int32_t a2, uint8_t a3)
         L_b13:
             v29 = *(float_u *)(v25 + 8);
             v30 = *(float_u *)(v20 + 8);
-            if (v30 > v29) {
+            if (__builtin_expect(!!(v30 > v29), 0)) {
                 v31 = v29 + v1;
                 v32 = v30;
                 v29 = v31;
@@ -223,8 +223,8 @@ void sub_1403e3f90(uint32_t a1, int32_t a2, uint8_t a3)
             v45 = (uint128_t)(uint32_t)-(int32_t)(0.0f < v42) & insert128(0xbfd6633d, as_u32(f32_fma(0.08685557f, f32_fma(-v44, f32_fma(v44, 0.34484765f, -2.024681f), -1.6749035f + (float)(int32_t)((as_u32(v43) >> 23) - 127)), 1.0f)), 0, 32);
             v46 = as_f32((uint32_t)v45) * v36;
             v47 = insert128(v45, as_u32(v46), 0, 32);
-            if ((v21 & *(uint8_t *)local_138) == 1) {
-                if (!(v46 > as_f32((uint32_t)v41))) {
+            if (__builtin_expect(!!((v21 & *(uint8_t *)local_138) == 1), 1)) {
+                if (__builtin_expect(!!(!(v46 > as_f32((uint32_t)v41))), 0)) {
                     if (as_f32((uint32_t)v41) > v46) {
                         v48 = f32_fma(-v1, v37, as_f32((uint32_t)v41));
                         if (!(v46 > v48)) {

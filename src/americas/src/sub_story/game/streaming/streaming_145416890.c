@@ -15,7 +15,7 @@ int8_t sub_145416890(struct s_145416890_0 *a1)
     if (a1->f0x84_16 == 0xffff) {
         return 0;
     }
-    if ((a1->f0x86_8 & 1) == 0) {
+    if (__builtin_expect(!!((a1->f0x86_8 & 1) == 0), 1)) {
         return 1;
     }
     v1 = a1->f0x80_32;

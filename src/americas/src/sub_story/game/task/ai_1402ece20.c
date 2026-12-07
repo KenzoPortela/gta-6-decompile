@@ -11,7 +11,7 @@ void sub_1402ece20(struct s_1402ece20_0 *a1, float a2)
     void *v8;
     uint32_t v42;
 
-    if (a1->f0xeac_32 == 0) {
+    if (__builtin_expect(!!(a1->f0xeac_32 == 0), 1)) {
         return;
     }
     v1 = a1->f0x8_64 & 0xfffffffffffffff0;

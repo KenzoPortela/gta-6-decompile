@@ -17,7 +17,7 @@ void sub_14193b1a0(uint32_t a1, void *a2)
 void sub_14193b1e0(uint32_t a1, void *a2)
 {
     struct s_14193b1e0_32 *v1;
-    uint32_t v2, v3, v5, v6, v11;
+    int32_t v2, v3, v5, v6, v11;
     struct s_14193b1e0_33 *v4;
     uint16_t v7;
     void *v8, *v12;
@@ -33,7 +33,7 @@ void sub_14193b1e0(uint32_t a1, void *a2)
         v5 = v4->f0x18_32;
         if (v5 == -1) goto continue_b3;
         v6 = v4->f0x14_32;
-        if (v2 == -1 || v6 > v2) {
+        if (__builtin_expect(!!(v2 == -1 || v6 > v2), 0)) {
             v2 = v6;
             v3 = v5;
         }
@@ -41,7 +41,7 @@ void sub_14193b1e0(uint32_t a1, void *a2)
         v1 = (struct s_14193b1e0_32 *)v1->f0x8_64;
     }
     v7 = *(uint16_u *)&g_14a9f72e8;
-    if (v7 != 0) {
+    if (__builtin_expect(!!(v7 != 0), 0)) {
         v8 = *(ptr_u *)&g_14a9f72e0;
         v9 = 0;
         for (;;) {

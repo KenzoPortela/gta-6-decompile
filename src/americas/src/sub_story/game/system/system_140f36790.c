@@ -12,7 +12,7 @@ void sub_140f36790(struct s_140f36790_0 *a1, struct s_140f36790_1 *a2)
         return;
     }
     v1 = (struct s_140f36790_32 *)a1->f0x28_64;
-    if ((uint64_t)v1 == a2->f0x28_64) {
+    if (__builtin_expect(!!((uint64_t)v1 == a2->f0x28_64), 0)) {
         if (v1 == NULL) {
             return;
         }

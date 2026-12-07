@@ -13,7 +13,7 @@ void sub_141d6ba10(struct s_141d6ba10_0 *a1, void *a2)
     uint128_t v8;
 
     v1 = *(uint32_u *)g_149fee010;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         __trap("bp");
     }
     v2 = *(uint32_u *)a2;
@@ -30,8 +30,8 @@ void sub_141d6ba10(struct s_141d6ba10_0 *a1, void *a2)
             do {
                 v11 = ctz32(v10);
                 if (*(uint32_u *)(v7 + ((uint64_t)v11 << 3) + 16) != v2) goto continue_141d6baa6;
-                v12 = v1 << 4;
                 v13 = v11 | (v6 << 4);
+                v12 = v1 << 4;
                 if (v13 == v12) {
                     v14 = v12;
                 } else {

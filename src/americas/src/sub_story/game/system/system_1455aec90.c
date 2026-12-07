@@ -5,7 +5,7 @@
 
 void *sub_1455aec90(int32_t a1)
 {
-    if (a1 == 255) {
+    if (__builtin_expect(!!(a1 == 255), 0)) {
         return NULL;
     }
     return *(ptr_u *)(g_14764aa10 + ((int64_t)a1 << 3));

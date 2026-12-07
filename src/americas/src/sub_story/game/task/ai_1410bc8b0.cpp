@@ -30,7 +30,7 @@ void class_1465375a0::dtor()
     this->vt = ((struct class_1465375a0_vtbl *)((void *)&g_1465375a0));
     this->sub_1410bc960();
     v1 = (struct s_1450cb0e0_0 *)this->f0x1f0_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_1450cb0e0(v1, ((char *)((void *)this)) + 496);
     }
     this->f0x1f0_64 = 0;
@@ -42,7 +42,7 @@ void class_1465375a0::sub_1410bc960()
     struct class_1465f6180 *v1;
 
     v1 = (struct class_1465f6180 *)this->f0x1e8_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v1->vt->vf0(v1, 1);
         this->f0x1e8_64 = 0;
     }

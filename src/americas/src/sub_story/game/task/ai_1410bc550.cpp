@@ -44,7 +44,7 @@ struct class_146354460 *class_146354460::vf0(uint32_t a2)
             break;
         }
     }
-    if (v1->f0x18_64 != 0) {
+    if (__builtin_expect(!!(v1->f0x18_64 != 0), 0)) {
         sub_140189080(v1, this);
     }
     return this;
@@ -117,7 +117,7 @@ uint64_t sub_1410bc800(struct s_1410bc800_0 *a1)
     void *v1;
 
     v1 = (void *)a1->f0xb0_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v1 = (void *)VCALL(v1, 0)(v1, 1);
         a1->f0xb0_64 = 0;
     }

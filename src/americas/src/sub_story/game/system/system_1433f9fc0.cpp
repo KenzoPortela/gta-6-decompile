@@ -15,11 +15,11 @@ void class_146401770::vf1(uint64_t a2, struct s_140005030_32 *a3)
     uint32_t v1;
     int64_t v2;
 
-    if ((uint32_t)a2 != 2) {
+    if (__builtin_expect(!!((uint32_t)a2 != 2), 1)) {
         return;
     }
     v1 = a3->f0x0_32;
-    if (v1 == 2) {
+    if (__builtin_expect(!!(v1 == 2), 1)) {
         if (a3->f0x4_32 != 3) {
             return;
         }
@@ -57,7 +57,7 @@ uint64_t class_146401770::sub_1433fa030(int8_t a2)
     uint64_t v3, v5, v10, v12, v14;
     uint8_t v4;
     struct s_1433fa030_32 *v6;
-    uint32_t v7, v8, v9, v11, v13;
+    int32_t v7, v8, v9, v11, v13;
 
     v1 = a2 == 0;
     v2 = (struct s_1419389d0_16 *)sub_1419389d0(((void *)(this->f0x8_64)), (uint8_t)a2, 2);
@@ -76,8 +76,8 @@ uint64_t class_146401770::sub_1433fa030(int8_t a2)
         v6 = ((struct class_146628a10 *)(*(ptr_u *)&g_14abbcf50));
         v7 = (v3 - v6->f0x0_64) / v6->f0x8_32;
         v8 = (*(uint32_u *)(v6->f0x28_64 + ((uint64_t)v7 << 2)) & 0xfffe0000) | v7;
-        v9 = v8 < 0xfffe0000 ? v8 + 0x20000 : (v7 & 0x1ffff) | 0x20000;
         v10 = v6->f0x20_64;
+        v9 = v8 < 0xfffe0000 ? v8 + 0x20000 : (v7 & 0x1ffff) | 0x20000;
         v11 = atomic_add32((uint64_t)&v6->f0x10_32, 0xffffffff);
         v12 = v9 & 0x1ffff;
         v13 = v9 & 0xfffe0000;

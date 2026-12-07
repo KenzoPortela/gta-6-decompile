@@ -131,7 +131,7 @@ void sub_1423fc950(struct s_1423fc950_0 *a1, struct s_1423fc950_1 *a2, void *a3)
     for (;;) {
         v1 = a1->f0x0_32;
         v2 = (void *)a1->f0x8_64;
-        if (v1 == 0) {
+        if (__builtin_expect(!!(v1 == 0), 0)) {
             v3 = 0;
             v4 = 0;
         } else {
@@ -143,7 +143,7 @@ void sub_1423fc950(struct s_1423fc950_0 *a1, struct s_1423fc950_1 *a2, void *a3)
                 v9 = v2 + (uint64_t)v8 * 528;
                 v10 = *(uint128_t *)v9;
                 v11 = movemask8x16(v_eq8x16(v10, v_shuffle8x16((uint128_t)v7, (uint128_t)v7, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
-                if (v11 != 0) {
+                if (__builtin_expect(!!(v11 != 0), 1)) {
                     v12 = v9 + 16;
                     v13 = (uint16_t)v11;
                     do {
@@ -186,8 +186,8 @@ void sub_1423fc950(struct s_1423fc950_0 *a1, struct s_1423fc950_1 *a2, void *a3)
                 *(uint8_t *)(v9 + v23) = v7;
                 a1->f0x4_32 = a1->f0x4_32 + 1;
                 v24 = (v8 << 4) | v23;
-                v25 = (void *)a1->f0x8_64;
                 v26 = a1->f0x0_32 << 4;
+                v25 = (void *)a1->f0x8_64;
                 if (v24 == v26) {
                     v27 = v24;
                 } else {
@@ -237,8 +237,8 @@ void sub_1423fc950(struct s_1423fc950_0 *a1, struct s_1423fc950_1 *a2, void *a3)
                 do {
                     v43 = v40 + v42;
                     if (sub_overflow_s8(0, *(uint8_t *)v43)) goto continue_b20;
-                    v44 = (void *)a1->f0x8_64;
                     v45 = v41 + (v42 << 5);
+                    v44 = (void *)a1->f0x8_64;
                     v46 = *(uint32_u *)v45;
                     v47 = a1->f0x0_32 - 1;
                     v48 = (v46 >> 7) & v47;
@@ -323,7 +323,7 @@ void sub_1423fccd0(uint32_t a1)
                     v16 = v2 + (uint64_t)v15 * 208;
                     v17 = *(uint128_t *)v16;
                     v18 = movemask8x16(v_eq8x16(v17, v6));
-                    if (v18 != 0) {
+                    if (__builtin_expect(!!(v18 != 0), 0)) {
                         v19 = v16 + 16;
                         v20 = (uint16_t)v18;
                         do {

@@ -26,13 +26,13 @@ void *sub_14240d0d0(void *a1, int32_t a2, void *a3)
         *(uint32_u *)a3 = v2;
         return a1 + v1;
     }
-    if (a2 == -1742792357) {
+    if (__builtin_expect(!!(a2 == -1742792357), 1)) {
         v1 = 20;
         v2 = 9;
         *(uint32_u *)a3 = v2;
         return a1 + v1;
     }
-    if (a2 == -1522586026) {
+    if (__builtin_expect(!!(a2 == -1522586026), 0)) {
         v1 = 4;
         v2 = 9;
         *(uint32_u *)a3 = v2;

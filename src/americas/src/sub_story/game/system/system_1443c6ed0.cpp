@@ -34,7 +34,7 @@ void class_1465f6d90::dtor()
     uint32_t v1;
 
     this->vt = ((struct class_1465f6d90_vtbl *)((void *)&g_1465f6d90));
-    if (*(uint64_u *)&g_149c4e1e0 == (uint64_t)this) {
+    if (__builtin_expect(!!(*(uint64_u *)&g_149c4e1e0 == (uint64_t)this), 0)) {
         v1 = *(uint32_u *)&g_149c4e1d8;
         *(uint64_u *)&g_149c4e1e0 = 0;
         if (v1 != 0) {

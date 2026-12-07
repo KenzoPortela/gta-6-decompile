@@ -299,7 +299,7 @@ struct class_1463a7c80 *class_1463a7c80::ctor_3(uint32_t a2, struct s_142f126e0_
 
 void sub_142f12880(struct s_142f12880_0 *a1)
 {
-    uint32_t v1, v10, v11;
+    int32_t v1, v10, v11;
     uint64_t v2, v4, v5, v7, v8, v13, v16, v20;
     void *v3, *v6, *v17, *v19, *v21, *v22;
     struct s_142f12880_32 *v9, *v14;
@@ -353,10 +353,10 @@ L_b9:
             v15 = ((struct s_142f12880_34 *)(((char *)((void *)v12)) + 136));
             v16 = v13;
             do {
-                if (v14 != NULL) {
+                if (__builtin_expect(!!(v14 != NULL), 1)) {
                     ((struct class_146209118 *)((struct class_146209118 *)v14))->ctor_14();
-                    v14->f0x0_64 = (uint64_t)&g_1466259a0;
                     v14->f0x10_64 = (uint64_t)&g_1466259f8;
+                    v14->f0x0_64 = (uint64_t)&g_1466259a0;
                     v17 = ((char *)((void *)v15)) - 112;
                     v14->f0x18_64 = *(uint64_u *)v17;
                     v14->f0x20_32 = *(uint32_u *)(((char *)((void *)v15)) - 104);
@@ -374,8 +374,8 @@ L_b9:
                     sub_1451fb610(((char *)((void *)v14)) + 136, v15);
                     v14->f0x8c_32 = v15->f0x4_32;
                     v14->f0x90_32 = v15->f0x8_32;
-                    v14->f0x98_64 = v15->f0x10_64;
                     v15->f0x10_64 = 0;
+                    v14->f0x98_64 = v15->f0x10_64;
                     v14->f0xa0_32 = v15->f0x18_32;
                     v14->f0xa8_64 = v15->f0x20_64;
                     v15->f0x20_64 = 0;
@@ -524,8 +524,8 @@ void *sub_142f12d30(void *a1)
             *(uint64_u *)(((char *)((void *)v3)) - 12) = v3->f0xcc_64;
             v3 = ((struct s_142f12d30_32 *)(((char *)((void *)v3)) + 216));
         } while ((uint64_t)v3 != v4);
-        v1 = *(uint32_u *)&g_147efccb4;
         v2 = *(ptr_u *)&g_147efccb8;
+        v1 = *(uint32_u *)&g_147efccb4;
     }
     v11 = (uint32_t)v1 - 1;
     *(uint32_u *)&g_147efccb4 = v11;
@@ -594,7 +594,7 @@ int8_t sub_142f13000(struct s_142f13000_0 *a1, struct s_1400947e0_0 *a2)
     uint64_t v6;
 
     v1 = a1->f0x4_32;
-    if (v1 == 2) {
+    if (__builtin_expect(!!(v1 == 2), 0)) {
         v2 = as_f32(a1->f0x0_32);
         ((int32_t (*)(FD_ANYARGS))sub_1400947e0)(a2,   &v3);
         v4 = as_f32((uint32_t)v3) > v2;

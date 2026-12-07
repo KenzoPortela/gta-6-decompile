@@ -170,14 +170,14 @@ void sub_1421a499e(struct s_1421a499e_0 *a1, struct s_1421a499e_1 *a2)
     v86 = ror32((uint32_t)(((~v83 | v85) ^ v84) + (uint64_t)(v82 + v6) + 0x2ad7d2bb), 17) + v85;
     a1->f0x4c_32 = v84 + v4;
     a1->f0x50_32 = v2 + v86 + ror32((uint32_t)(((~v84 | v86) ^ v85) + (uint64_t)(v83 + v25) + 0xffffffffeb86d391), 11);
-    a1->f0x54_32 = v86 + v1;
     a1->f0x58_32 = v85 + v3;
+    a1->f0x54_32 = v86 + v1;
     return;
 }
 
 int32_t sub_1421a5271(struct s_1421a5271_0 *a1, void *a2)
 {
-    uint32_t v1, v4, v5, v6;
+    int32_t v1, v4, v5, v6;
     uint64_t v2;
     void *v3, *v7;
 

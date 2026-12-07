@@ -15,10 +15,10 @@ int8_t sub_142549490(struct s_142549490_0 *a1, uint8_t a2)
 
     v1 = a1->f0x7c_16;
     if (a2 != 0) {
-        if (!((v1 >> 14) & 1)) {
+        if (__builtin_expect(!!(!((v1 >> 14) & 1)), 0)) {
             return 1;
         }
-        if (*(int32_u *)&g_149095b0c > 2) {
+        if (__builtin_expect(!!(*(int32_u *)&g_149095b0c > 2), 0)) {
             return 0;
         }
         v2 = *(ptr_u *)*(uint64_t __seg_gs *)0x58;

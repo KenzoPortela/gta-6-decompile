@@ -48,7 +48,7 @@ __regs_t sub_141754780(struct s_141754780_0 *a1, struct s_141754780_1 *a2)
 
     if (*(uint32_u *)sub_142ec0b80(a1) == 0) {
         v1 = ((char *)((void *)a1)) + 24;
-        if ((uint8_t)sub_141fe5ad0(((struct s_1408f7fa0_0 *)(v1)), a1, a2, 0) == 0) {
+        if (__builtin_expect(!!((uint8_t)sub_141fe5ad0(((struct s_1408f7fa0_0 *)(v1)), a1, a2, 0) == 0), 0)) {
             v2 = 0x96f4a931;
         } else {
             if ((uint8_t)sub_142eb5f20(a1->f0x14_8, a1->f0x10_32) == 0) {
@@ -138,7 +138,7 @@ __regs_t sub_141754780(struct s_141754780_0 *a1, struct s_141754780_1 *a2)
     v20 = ((uint64_t)(((void * (*)(FD_ANYARGS))sub_142ec0b80)(a1,   &v6)));
     sub_142eb5c00(a2, *(uint32_u *)v20);
     v21 = a2->f0x0_32;
-    if (v21 != *(uint32_u *)&g_1498f70b0) {
+    if (__builtin_expect(!!(v21 != *(uint32_u *)&g_1498f70b0), 0)) {
         return __tailcall(sub_142ec0b80(a1));
     }
     return __regs(  v21,   v6);

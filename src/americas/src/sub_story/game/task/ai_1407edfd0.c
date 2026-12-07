@@ -130,7 +130,7 @@ void sub_1407ee120(void *a1)
             v16 = *(uint64_u *)&g_1476b8738;
             v17 = v15;
             for (;;) {
-                if (v16 < 4294967296) {
+                if (__builtin_expect(!!(v16 < 4294967296), 0)) {
                     pause();
                     v16 = *(uint64_u *)&g_1476b8738;
                 } else {

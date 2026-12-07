@@ -13,7 +13,7 @@ int32_t sub_141493560(uint64_t a1, uint8_t a2)
         v2 = 0;
     } else {
         v3 = a2 != 0;
-        if (v3 || *(uint32_u *)&g_1478b22a8 > (uint32_t)a1) {
+        if (__builtin_expect(!!(v3 || *(uint32_u *)&g_1478b22a8 > (uint32_t)a1), 0)) {
             v2 = a1 + (v3 ? 0 : v1) + 1;
         } else {
             v2 = 0;

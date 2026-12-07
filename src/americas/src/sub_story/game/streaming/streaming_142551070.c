@@ -11,13 +11,13 @@ void sub_142551070(struct s_1454e5ef0_1 *a1, uint32_t a2)
 {
     struct s_142551070_32 *v1;
     struct s_142551070_33 *v2, *v10;
-    int32_t v3;
+    uint32_t v3;
     void *v4, *v5, *v13, *v14;
     uint64_t v6, v7, v15, v16;
     uint32_t v8, v9, v11, v12, v17;
 
     v1 = *(ptr_u *)&g_14a922f88;
-    if (((a2 == 0) | (v1 == NULL)) != 0) {
+    if (__builtin_expect(!!(((a2 == 0) | (v1 == NULL)) != 0), 0)) {
         v2 = NULL;
         sub_141017e80(a1, v2); return;
     }

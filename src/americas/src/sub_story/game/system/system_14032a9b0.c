@@ -17,7 +17,7 @@ struct s_14032a9c0_0 *sub_14032a9c0(struct s_14032a9c0_0 *a1, struct s_14032a9c0
 
 void sub_14032a9e0(struct s_14032a9e0_0 *a1, void *a2)
 {
-    uint8_t v1;
+    int8_t v1;
     uint8_t local_10[16];
 
     v1 = a1->f0x30_8;

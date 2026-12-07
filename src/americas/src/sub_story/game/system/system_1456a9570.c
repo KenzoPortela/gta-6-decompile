@@ -20,7 +20,7 @@ uint64_t sub_1456a9570(struct s_1456a9570_0 *a1, uint32_t a2, uint64_t a3)
     uint64_t v3, v4;
 
     v1 = a1->f0x12c_32;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = (void *)a1->f0x130_64;
         v3 = ((uint64_t)v1 << 4) + (uint64_t)v2;
         for (;;) {
@@ -52,7 +52,7 @@ void sub_1456a9600(struct s_1456a9600_0 *a1, struct s_1456a9600_1 *a2)
             v2 = v2 + 16;
         } while ((uint64_t)v2 != v3);
     }
-    if ((a2->f0x8_8 & 1) == 0) {
+    if (__builtin_expect(!!((a2->f0x8_8 & 1) == 0), 0)) {
         VCALL(a2, 4)(a2);
     }
     a2->f0x8_64 = 0;

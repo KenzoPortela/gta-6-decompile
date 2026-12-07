@@ -10,7 +10,7 @@ int32_t class_14632f020::vf6(struct s_1400668b0_32 *a2)
 
     v1 = this->f0x10_32;
     v2 = a2->f0x34_32;
-    if (v1 != 0 && (v2 & v1) == 0) {
+    if (__builtin_expect(!!(v1 != 0 && (v2 & v1) == 0), 1)) {
         return 0;
     }
     return (this->f0x14_32 & v2) == 0;

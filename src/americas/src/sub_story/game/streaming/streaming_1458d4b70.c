@@ -20,7 +20,7 @@ void sub_1458d4b70(struct s_1458d4b70_0 *a1, void *a2, struct s_1458d4b70_2 *a3)
     v3 = a1->f0x2ea_8 | 2;
     a1->f0x2ea_8 = v3;
     a1->f0x2e9_8 = v1 & 0xdf;
-    if (a2 == NULL) {
+    if (__builtin_expect(!!(a2 == NULL), 0)) {
         a1->f0x270_32 = 0x1ffff;
         v4 = 0;
     } else {
@@ -65,7 +65,7 @@ void sub_1458d4ce0(struct s_1458d4ce0_0 *a1, struct s_1458d4ce0_1 *a2)
 
     v1 = (struct s_1458d4ce0_1 *)a1->f0x8_64;
     a1->f0x8_64 = (uint64_t)a2;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v1->f0x8_64 = (uint64_t)a2;
     }
     if (a1->f0x0_64 == 0) {

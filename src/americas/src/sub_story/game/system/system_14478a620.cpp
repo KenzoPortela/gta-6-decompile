@@ -22,7 +22,7 @@ int8_t class_1466770e0::sub_14478a640(uint32_t a2, uint8_t a3, void *a4)
     if (v1 == 0) {
         if (this->f0x24_32 == 0) goto L_14478a73d;
         v2 = this->f0x10_32;
-        if (((a2 == 0) | (v2 == 0)) != 0) {
+        if (__builtin_expect(!!(((a2 == 0) | (v2 == 0)) != 0), 0)) {
             return 0;
         }
         v3 = this->f0x18_64;
@@ -31,7 +31,7 @@ int8_t class_1466770e0::sub_14478a640(uint32_t a2, uint8_t a3, void *a4)
         v6 = *(uint32_u *)(v3 + (v5 << 2));
         v7 = v6 != 0;
         v8 = v7;
-        if (((v6 != a2) & v7) == 1) {
+        if (__builtin_expect(!!(((v6 != a2) & v7) == 1), 1)) {
             v9 = (void *)(v3 + 4);
             do {
                 v5 = (uint32_t)(((uint64_t)v9 + (v5 << 2) - v3) >> 2) & v4;
@@ -45,7 +45,7 @@ int8_t class_1466770e0::sub_14478a640(uint32_t a2, uint8_t a3, void *a4)
         }
         if (this->f0x24_32 == 0) goto L_14478a73d;
         v11 = this->f0x10_32;
-        if (((a2 == 0) | (v11 == 0)) != 0) {
+        if (__builtin_expect(!!(((a2 == 0) | (v11 == 0)) != 0), 0)) {
             return 0;
         }
         v12 = this->f0x18_64;

@@ -9,7 +9,7 @@ void sub_14019c0f0(struct s_14019c0f0_0 *a1)
     uint32_t v1;
 
     v1 = a1->f0x4_32;
-    if (v1 <= 2) {
+    if (__builtin_expect(!!(v1 <= 2), 1)) {
         return;
     }
     sub_144dec770(a1->f0x8_64 + 160);

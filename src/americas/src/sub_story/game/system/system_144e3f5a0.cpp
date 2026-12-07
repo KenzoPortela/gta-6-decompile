@@ -14,10 +14,10 @@ uint64_t class_1464ed130::vf4(struct s_14004dc20_0 *a2)
     uint8_t local_120[128];
 
     v1 = (struct class_146600350 *)this->f0x20_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = 0;
     } else {
-        if ((uint8_t)this->sub_144e3f670() == 0) {
+        if (__builtin_expect(!!((uint8_t)this->sub_144e3f670() == 0), 1)) {
             return sub_144e6e530(v1, ((struct s_1400704c0_1 *)(a2)));
         }
         memcpy(local_120, a2, 264);
@@ -34,7 +34,7 @@ int8_t class_1464ed130::sub_144e3f670()
 {
     uint8_t v1;
 
-    if (this->f0x14_32 != 0) {
+    if (__builtin_expect(!!(this->f0x14_32 != 0), 1)) {
         v1 = 0;
     } else {
         v1 = this->f0x18_32 == 1;

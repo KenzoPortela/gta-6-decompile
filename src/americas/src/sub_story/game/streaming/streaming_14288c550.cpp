@@ -236,7 +236,7 @@ L_b22:
                     v72 = 0;
                     do {
                         v73 = ((char *)(v69)) + v72;
-                        if (v73 != NULL) {
+                        if (__builtin_expect(!!(v73 != NULL), 1)) {
                             *(ptr_u *)v73 = (void *)&g_1462fbf98;
                             *(uint64_u *)(((char *)(v73)) + 8) = *(uint64_u *)(((char *)(v67)) + v72 + 8);
                         }
@@ -359,7 +359,7 @@ void class_1462fad20::vf2()
 {
     uint32_t v1, v10, v13;
     struct s_14288ce20_32 *v2;
-    uint16_t v3, v8, v16;
+    int16_t v3, v8, v16;
     void *v4, *v5, *v17, *v18, *v21, *v22;
     struct s_14288ce20_33 *v6, *v15;
     struct s_14288ce20_34 *v7;
@@ -503,12 +503,12 @@ void class_1462fad20::sub_14288d000(struct s_14288ad90_32 *a2, struct s_1407bab1
         }
     }
     v4 = (void *)VCALL(a3, 13)(a3);
-    if (v4 == NULL) {
+    if (__builtin_expect(!!(v4 == NULL), 1)) {
         return;
     }
     if (((uint8_t (*)(FD_ANYARGS))VCALL(v4, 1))(v4, a3)   != 0) {
-        v5 = this->f0x18_16;
         v6 = (void *)this->f0x10_64;
+        v5 = this->f0x18_16;
         this->f0x18_16 = v5 + 1;
         *(ptr_u *)(((char *)(v6)) + (v5 << 3)) = v4;
         v7 = a3->f0x10_16;

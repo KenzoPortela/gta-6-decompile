@@ -125,7 +125,7 @@ void sub_141dc1fd0(struct s_141dc1fd0_0 *a1, struct s_141dc1fd0_1 *a2, struct s_
     local_ca = 0;
     local_cb = 0;
     v4 = a1->f0x84_32;
-    if (v4 == 0) {
+    if (__builtin_expect(!!(v4 == 0), 0)) {
         return;
     }
     v5 = (void *)a1->f0x88_64;

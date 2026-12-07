@@ -18,15 +18,15 @@ void sub_145227510(struct s_145227510_0 *a1, void *a2, void *a3)
     struct class_14667ed10 *v1;
     uint32_t v2;
     struct s_1452275e0_1 *v3;
-    uint64_t v4, v5;
+    int64_t v4, v5;
     uint8_t local_78[64];
 
     v1 = (struct class_14667ed10 *)a1->f0x18_64;
     v2 = a1->f0x198_32;
     v3 = (struct s_1452275e0_1 *)a1->f0xc0_64;
     v4 = (uint64_t)v1->vt->vf4__purecall;
-    if (v4 != (uint64_t)class_14667ed10__vf4) {
-        if (v4 != (uint64_t)sub_140c152c0) {
+    if (__builtin_expect(!!(v4 != (uint64_t)class_14667ed10__vf4), 0)) {
+        if (__builtin_expect(!!(v4 != (uint64_t)sub_140c152c0), 1)) {
             v5 = ((fn_t)v4)(v1, v3);
             v1 = (struct class_14667ed10 *)a1->f0x18_64;
         } else {
@@ -68,10 +68,10 @@ void sub_145227660(struct class_14667eea8 *a1, void *a2)
     uint64_t local_18;
     uint64_t local_10;
 
-    local_10 = (uint64_t)a2;
     local_18 = (uint64_t)a2;
+    local_10 = (uint64_t)a2;
     v1 = (struct s_145227660_32 *)a1->f0x28_64;
-    if (v1->f0xb0_8 == 0) {
+    if (__builtin_expect(!!(v1->f0xb0_8 == 0), 0)) {
         sub_14037f390(a1);
         v1 = (struct s_145227660_32 *)a1->f0x28_64;
         v1->f0xb0_8 = 1;
@@ -90,8 +90,8 @@ struct class_14655f360 *class_14655f360::ctor(uint64_t a2, uint64_t a3, uint64_t
     v2 = a8;
     ((struct class_1465602f8 *)((struct class_1465602f8 *)this))->ctor(a2, a3, a4, a5, a6);
     this->vt = ((struct class_14655f360_vtbl *)((void *)&g_14655f360));
-    this->f0x30_64 = v1;
     this->f0x38_32 = v2;
+    this->f0x30_64 = v1;
     return this;
 }
 

@@ -10,11 +10,11 @@ uint64_t sub_14544f210(struct s_14544f210_0 *a1)
     int64_t v3;
 
     v1 = a1->f0x48_64;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v1 = VCALL(v1, 0)(v1, 1);
         a1->f0x48_64 = 0;
     }
-    if ((int32_t)a1->f0x8c_32 > 0) {
+    if (__builtin_expect(!!((int32_t)a1->f0x8c_32 > 0), 0)) {
         v2 = (void *)a1 + 272;
         v3 = 0;
         for (;;) {

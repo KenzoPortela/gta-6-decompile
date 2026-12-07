@@ -16,8 +16,8 @@ int32_t sub_142dfb840(struct s_142dfb840_0 *a1)
     if (v1 == 0) {
         v2 = 0;
     } else {
-        v3 = *(ptr_u *)&g_14abbe2e8;
         v4 = ((uint64_t)v1 << 3) + ((uint64_t)v1 << 5);
+        v3 = *(ptr_u *)&g_14abbe2e8;
         v5 = 0;
         v2 = 0;
         do {

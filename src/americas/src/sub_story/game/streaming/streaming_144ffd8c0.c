@@ -27,7 +27,7 @@ uint64_t sub_144ffd900(uint32_t a1)
     uint64_t v1;
 
     v1 = (uint64_t)a1 << 3;
-    if (*(int64_u *)(*(uint64_u *)&g_1471bfb08 + v1) > -1) {
+    if (__builtin_expect(!!(*(int64_u *)(*(uint64_u *)&g_1471bfb08 + v1) > -1), 1)) {
         return 0;
     }
     return v1 + *(uint64_u *)&g_1471bfb10;

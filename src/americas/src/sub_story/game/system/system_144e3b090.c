@@ -28,7 +28,7 @@ void sub_144e3b090(struct s_144e3b090_0 *a1)
 
     v1 = (struct s_144e3b090_32 *)a1->f0x8_64;
     v2 = *(ptr_u *)&g_1475defe8;
-    if (*(uint16_u *)(*(uint64_u *)(*(uint64_u *)&g_14a943ac0 + ((uint64_t)v1->f0x12_16 << 3) - 8) + 128) != 1) {
+    if (__builtin_expect(!!(*(uint16_u *)(*(uint64_u *)(*(uint64_u *)&g_14a943ac0 + ((uint64_t)v1->f0x12_16 << 3) - 8) + 128) != 1), 0)) {
         *(uint32_u *)local_78 = 0xffffffff;
         *(uint16_u *)&local_78[4] = 0xffff;
         sub_144dbe210(local_78, local_52, v1);
@@ -38,10 +38,10 @@ void sub_144e3b090(struct s_144e3b090_0 *a1)
         v5 = (uint32_t)v3 & 0xf;
         v6 = v4 & 0xf;
         *(uint32_u *)&local_6c[12] = v6;
-        *(uint32_u *)&local_6c[16] = v5 + v6;
         *(uint32_u *)&local_6c[8] = ((uint32_t)v3 >> 5) + (v4 >> 5);
+        *(uint32_u *)&local_6c[16] = v5 + v6;
         v7 = v3 < 32;
-        if (!v7) {
+        if (__builtin_expect(!!(!v7), 0)) {
             if ((uint16_t)v5 != 0) {
                 v8 = (uint16_t)(v4 >> 5) * *(uint32_u *)&local_72[2];
                 v9 = (uint16_t)(v4 >> 5);
@@ -54,7 +54,7 @@ void sub_144e3b090(struct s_144e3b090_0 *a1)
                         if (v12 == 0) goto continue_b11;
                         sub_144da9b70(local_78, v1, v11);
                         v13 = local_79;
-                        if (*(uint8_t *)&g_1475deff0 != 1) {
+                        if (__builtin_expect(!!(*(uint8_t *)&g_1475deff0 != 1), 0)) {
                             *(uint16_u *)&local_58[4] = *(uint16_u *)&local_78[4];
                             *(uint32_u *)local_58 = *(uint32_u *)local_78;
                             if ((uint8_t)sub_144dbd6c0(v2, v13 & 1, v1, local_58, v12, 1)   == 0) goto continue_b11;
@@ -112,7 +112,7 @@ void sub_144e3b090(struct s_144e3b090_0 *a1)
         if (*(uint8_t *)&g_1475deff0 != 1) {
             *(uint32_u *)local_46 = 0xffffffff;
             *(uint16_u *)&local_46[4] = 0xffff;
-            if ((uint8_t)sub_144dbd6c0(v2, v25 & 1, v1, local_46, v24, 1)   == 0) {
+            if (__builtin_expect(!!((uint8_t)sub_144dbd6c0(v2, v25 & 1, v1, local_46, v24, 1)   == 0), 1)) {
                 return;
             }
             sub_140036bc0(v2);

@@ -16,10 +16,10 @@ uint64_t sub_145ba9a20(struct s_145ba9a20_0 *a1)
     a1->f0x120_32 = a1->f0x118_32;
     v1 = sub_145ba9a80(a1);
     sub_145ba9ab0(((struct s_140003fc0_0 *)(((char *)((void *)a1)) + 256)), (uint32_t)v1);
-    v2 = a1->f0x118_32;
     v3 = a1->f0x11c_32;
+    v2 = a1->f0x118_32;
     v4 = v2 | v3;
-    if (v4 != 0) {
+    if (__builtin_expect(!!(v4 != 0), 0)) {
         return VCALL(a1, 4)(a1, v2, v3);
     }
     return v4;
@@ -49,7 +49,7 @@ void sub_145ba9ab0(struct s_145ba9ab0_0 *a1, uint64_t a2)
     void *v10;
 
     v1 = a1->f0x4_32;
-    if (v1 < (uint32_t)a2) {
+    if (__builtin_expect(!!(v1 < (uint32_t)a2), 0)) {
         if (a1->f0x0_32 >= (uint32_t)a2) {
             v2 = v1;
         } else {

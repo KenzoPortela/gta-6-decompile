@@ -67,7 +67,7 @@ uint64_t sub_144defc80(struct s_144defc80_0 *a1, float a2, uint128_t a3)
     float v7, v9, v10;
 
     v1 = a1->f0x4_32;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 1)) {
         v2 = (void *)a1 + 16;
         v3 = v1 - 1;
         v4 = (void *)a1 + 20;
@@ -79,7 +79,7 @@ uint64_t sub_144defc80(struct s_144defc80_0 *a1, float a2, uint128_t a3)
             v9 = *(float_u *)(v8 + 4);
             if (((uint8_t)((uint32_t)v_fcmp_olt32x4(a3, (uint128_t)as_u32(v7)) ^ (uint32_t)v_fcmp_uge32x4(a3, (uint128_t)as_u32(v9))) & 1) != 0) goto continue_b3;
             v10 = *(float_u *)(v4 - 4);
-            if ((*(float_u *)v8 - v10) * (as_f32((uint32_t)a3) - v7) / (v9 - v7) + v10 > a2) {
+            if (__builtin_expect(!!((*(float_u *)v8 - v10) * (as_f32((uint32_t)a3) - v7) / (v9 - v7) + v10 > a2), 0)) {
                 v5 = (v5 & 0xffffffffffffff00) | ((uint8_t)v5 ^ 1);
             }
         continue_b3:

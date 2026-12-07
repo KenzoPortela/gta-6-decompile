@@ -11,7 +11,7 @@ uint64_t sub_145949a80(struct s_1400ff260_0 *a1, uint16_t a2, struct s_145949ae0
     uint64_t v1;
 
     v1 = sub_145949ae0(a1, a2, a3, a5);
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         return v1;
     }
     return sub_145949ac0(a1, a2, a4);

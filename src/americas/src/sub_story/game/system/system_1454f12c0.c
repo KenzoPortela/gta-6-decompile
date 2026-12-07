@@ -6,7 +6,7 @@
 void sub_1454f12c0(struct s_1454f12c0_0 *a1, uint32_t a2)
 {
     uint64_t v1, v3, v5, v8, v9, v12, v14, v17, v18, v20;
-    uint16_t v2, v19, v21;
+    int16_t v2, v19, v21;
     uint32_t v4, v6, v10, v13, v15;
     bool v7, v16;
     void *v11;
@@ -45,7 +45,7 @@ void sub_1454f12c0(struct s_1454f12c0_0 *a1, uint32_t a2)
     v11 = (void *)a1->f0x18_64;
     v12 = (uint64_t)v11 + (v9 << 2);
     v13 = (uint32_t)v12 - (uint32_t)v3;
-    if (v2 == (uint16_t)(v13 >> 2)) {
+    if (__builtin_expect(!!(v2 == (uint16_t)(v13 >> 2)), 0)) {
         v14 = a1->f0x14_32;
         for (;;) {
             if ((uint32_t)v14 == v10) {

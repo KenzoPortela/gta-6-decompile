@@ -4,7 +4,7 @@
 
 void *sub_145121f70(void)
 {
-    uint32_t v1;
+    int32_t v1;
 
     v1 = *(uint32_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 3988);
     if (v1 == 0) {

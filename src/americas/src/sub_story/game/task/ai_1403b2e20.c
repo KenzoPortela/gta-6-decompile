@@ -6,7 +6,7 @@ void sub_1403b2e20(void *a1, uint16_t a2)
 {
     uint128_t xmm4;
     uint128_t v1, v5, v7, v9, v10, v11, v16;
-    uint64_t v2, v8, v12, v13, v18, v19, v20;
+    int64_t v2, v8, v12, v13, v18, v19, v20;
     v256_t v3, v4, v6, v14, v15, v17, v21, v22, v23, v24;
 
     if (a2 == 0) {

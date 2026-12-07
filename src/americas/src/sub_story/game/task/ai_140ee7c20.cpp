@@ -19,17 +19,17 @@ uint64_t sub_140ee7c20(struct s_140ee7c20_0 *a1)
     void *v8, *v17;
 
     v1 = a1->f0x74_f32;
-    if (v1 > *(float_u *)&g_147c2f510) {
+    if (__builtin_expect(!!(v1 > *(float_u *)&g_147c2f510), 0)) {
         *(float_u *)&g_147c2f510 = v1;
     }
     v2 = a1->f0x28_16;
     v3 = a1->f0x38_16;
-    if (v3 == v2 || a1->f0x3a_16 == 0) {
+    if (__builtin_expect(!!(v3 == v2 || a1->f0x3a_16 == 0), 0)) {
         v4 = v3;
         v5 = v2;
     } else {
         v6 = a1->f0x30_64;
-        if (v6 == 0) {
+        if (__builtin_expect(!!(v6 == 0), 1)) {
             v4 = v3;
             v5 = v2;
         } else {
@@ -38,12 +38,12 @@ uint64_t sub_140ee7c20(struct s_140ee7c20_0 *a1)
             v5 = a1->f0x28_16;
         }
     }
-    if (v4 == v5) {
+    if (__builtin_expect(!!(v4 == v5), 0)) {
         v7 = a1->f0x30_64;
     } else {
         a1->f0x38_16 = v5;
         a1->f0x3a_16 = v5;
-        if (v5 == 0) {
+        if (__builtin_expect(!!(v5 == 0), 0)) {
             a1->f0x30_64 = 0;
             goto L_b9;
         }
@@ -63,12 +63,12 @@ uint64_t sub_140ee7c20(struct s_140ee7c20_0 *a1)
 L_b9:
     v11 = a1->f0x48_16;
     v12 = a1->f0x58_16;
-    if (v12 == v11 || a1->f0x5a_16 == 0) {
+    if (__builtin_expect(!!(v12 == v11 || a1->f0x5a_16 == 0), 0)) {
         v13 = v12;
         v14 = v11;
     } else {
         v15 = a1->f0x50_64;
-        if (v15 == 0) {
+        if (__builtin_expect(!!(v15 == 0), 1)) {
             v13 = v12;
             v14 = v11;
         } else {
@@ -77,12 +77,12 @@ L_b9:
             v14 = a1->f0x48_16;
         }
     }
-    if (v13 == v14) {
+    if (__builtin_expect(!!(v13 == v14), 0)) {
         v16 = a1->f0x50_64;
     } else {
         a1->f0x58_16 = v14;
         a1->f0x5a_16 = v14;
-        if (v14 == 0) {
+        if (__builtin_expect(!!(v14 == 0), 0)) {
             a1->f0x50_64 = 0;
             sub_140ee7da0(((void *)(a1->f0x30_64)), a1->f0x38_16);
             return sub_140ee7db0(a1);
@@ -165,7 +165,7 @@ int32_t class_146353ac0::vf9()
 
 void sub_140ee7ea0(void *a1, void *a2, uint64_t a3)
 {
-    uint64_t v1, v5, v6, v17, v23, v30;
+    int64_t v1, v5, v6, v17, v23, v30;
     void *v2, *v3, *v4, *v9, *v12, *v14, *v15, *v22, *v25, *v26, *v27, *v28, *v29, *v31, *v32, *v33;
     int64_t v7, v8, v10, v11, v13, v16, v18, v19, v20, v21, v24;
     uint64_t local_68;
@@ -174,7 +174,7 @@ void sub_140ee7ea0(void *a1, void *a2, uint64_t a3)
     uint8_t local_50[16];
 
     v1 = (uint64_t)a2 - (uint64_t)a1;
-    if ((int64_t)v1 > 256) {
+    if (__builtin_expect(!!((int64_t)v1 > 256), 0)) {
         if ((int64_t)a3 >= 1) {
             v2 = a2;
             do {
@@ -182,14 +182,14 @@ void sub_140ee7ea0(void *a1, void *a2, uint64_t a3)
                 v3 = *(ptr_u *)local_50;
                 v4 = *(ptr_u *)&local_50[8];
                 a3 = (a3 >> 2) + (a3 >> 1);
-                if ((int64_t)((uint64_t)v3 - (uint64_t)a1) >= (int64_t)((uint64_t)v2 - (uint64_t)v4)) {
-                    sub_140ee7ea0(v4, a2, a3);
-                    v2 = v3;
-                    a2 = v3;
-                } else {
+                if (!((int64_t)((uint64_t)v3 - (uint64_t)a1) >= (int64_t)((uint64_t)v2 - (uint64_t)v4))) {
                     sub_140ee7ea0(a1, v3, a3);
                     v2 = a2;
                     a1 = v4;
+                } else {
+                    sub_140ee7ea0(v4, a2, a3);
+                    v2 = v3;
+                    a2 = v3;
                 }
                 v1 = (uint64_t)v2 - (uint64_t)a1;
                 if ((int64_t)v1 < 257) goto L_b1;
@@ -229,7 +229,7 @@ void sub_140ee7ea0(void *a1, void *a2, uint64_t a3)
                     v14 = ((char *)(a1)) + (v13 << 3);
                     if ((uint8_t)sub_140ee81a0(((void *)(*(uint64_u *)v14)), v9) == 0) break;
                     *(uint64_u *)(((char *)(a1)) + (v10 << 3)) = *(uint64_u *)v14;
-                    if (v13 < v8) {
+                    if (__builtin_expect(!!(v13 < v8), 0)) {
                         v10 = v13;
                         goto continue_b30;
                     }

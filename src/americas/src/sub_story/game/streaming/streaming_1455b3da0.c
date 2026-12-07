@@ -22,7 +22,7 @@ void sub_1455b3da0(struct s_1455b3da0_0 *a1, struct s_1455b3da0_1 *a2)
         v4 = *(ptr_u *)(v2 + (v3 << 3));
         if (v4 != NULL) break;
         v3 = v3 + 1;
-        if ((uint64_t)v1 == v3) {
+        if (__builtin_expect(!!((uint64_t)v1 == v3), 1)) {
             return;
         }
     }

@@ -26,7 +26,7 @@ void sub_145874140(struct s_145874140_0 *a1, uint64_t a2, void *a3, void *a4, ui
     *(uint32_u *)v1 = 0;
     v2 = *(ptr_u *)&g_14a4acaa8;
     v3 = (struct s_145874140_33 *)v2->f0x0_64;
-    if (v3->f0x28_16 == 0) {
+    if (__builtin_expect(!!(v3->f0x28_16 == 0), 0)) {
         v4 = 0;
     } else {
         v4 = v3->f0x20_64;
@@ -56,7 +56,7 @@ void sub_145874210(struct s_145874210_0 *a1, void *a2, void *a3, void *a4, uint6
     bool v5;
 
     v1 = (void *)a5;
-    if (a6 == 0) {
+    if (__builtin_expect(!!(a6 == 0), 0)) {
         v2 = (uint64_t)a1 + 36;
         v3 = v_fmul32x4((uint128_t)a1->f0x10_64, *(uint128_u *)a2);
         v4 = (uint64_t)a1 + 37;
@@ -83,7 +83,7 @@ void sub_145874260(struct s_145874260_0 *a1, uint8_t a2, void *a3)
 
     v1 = *(uint128_t *)((void *)a1 + 80);
     v2 = a1->f0x9c_32;
-    if ((a2 & 2) != 0) {
+    if (__builtin_expect(!!((a2 & 2) != 0), 0)) {
         local_38 = v1;
         sub_140a06b20(&local_38, v2, &local_28);
         *(uint128_t *)a3 = local_28 ^ u128(0x8000000080000000, 0x8000000080000000);

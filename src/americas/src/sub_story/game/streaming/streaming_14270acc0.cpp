@@ -50,8 +50,8 @@ struct class_1462dd770 *class_1462dd770::vf1()
         ((struct class_146209880 *)((struct class_146209880 *)v1))->ctor();
         v1->vt = ((struct class_1462dd770_vtbl *)((void *)&g_1462dd770));
         v1->f0xa0_64 = this->f0xa0_64;
-        v1->f0xa8_32 = this->f0xa8_32;
         v1->f0x10_32 = 532;
+        v1->f0xa8_32 = this->f0xa8_32;
     }
     return v1;
 }

@@ -17,7 +17,7 @@ int32_t sub_1417883c0(uint32_t a1)
     if (v1 == NULL) {
         return 0;
     }
-    if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 1))(v1, 0x6a590873)   != 0) {
+    if (__builtin_expect(!!(((uint8_t (*)(FD_ANYARGS))VCALL(v1, 1))(v1, 0x6a590873)   != 0), 0)) {
         v2 = sub_142cef710(v1);
     } else {
         if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 1))(v1, 0xf9c09f8b)   == 0) {
@@ -38,7 +38,7 @@ int8_t sub_141788430(int32_t a1)
     uint64_t v3, v4;
 
     v1 = (uint32_t)a1 & 0x7fffffff;
-    if (v1 > 39) {
+    if (__builtin_expect(!!(v1 > 39), 0)) {
         v2 = 0;
     } else if (a1 > -1) {
         v3 = (uint64_t)v1 * 80;

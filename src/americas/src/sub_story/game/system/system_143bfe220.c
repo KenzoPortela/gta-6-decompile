@@ -7,7 +7,7 @@ void sub_143bfe220(struct s_143bfe220_0 *a1, void *a2)
 {
     uint32_t v1;
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 0)) {
         v1 = 0;
     } else {
         v1 = a1->f0x10_32;

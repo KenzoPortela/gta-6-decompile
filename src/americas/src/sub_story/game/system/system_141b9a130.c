@@ -6,7 +6,7 @@
 
 uint64_t sub_141b9a130(struct s_141b9a130_0 *a1, uint32_t a2)
 {
-    if (a1->f0x0_64 == 0 || a1->f0x8_64 == 0) {
+    if (__builtin_expect(!!(a1->f0x0_64 == 0 || a1->f0x8_64 == 0), 1)) {
         return 0;
     }
     return sub_140c59a30(a2, a1);

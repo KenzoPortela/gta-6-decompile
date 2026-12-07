@@ -4,7 +4,7 @@
 
 float sub_1454e4b30(uint128_t a1, void *a2)
 {
-    uint32_t v1, v3;
+    int32_t v1, v3;
     int64_t v2, v12;
     void *v4, *v5, *v13;
     uint64_t v6, v11;

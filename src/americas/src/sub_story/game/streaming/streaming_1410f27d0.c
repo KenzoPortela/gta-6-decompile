@@ -18,7 +18,7 @@ void sub_1410f27d0(struct s_1410f27d0_0 *a1, void *a2, struct s_1410f27d0_2 *a3)
     a3->f0x0_32 = 0x3f800000;
     a3->f0x14_32 = 0x3f800000;
     a3->f0x28_32 = 0x3f800000;
-    if (a2 != NULL) {
+    if (__builtin_expect(!!(a2 != NULL), 0)) {
         v2 = *(v256_u *)(a2 + 64);
         *(v256_u *)((void *)a3 + 16) = *(v256_u *)(a2 + 80);
         *(v256_u *)a3 = v2;

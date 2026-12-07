@@ -54,7 +54,7 @@ void sub_1422101f0(void)
     struct s_1458fb770_0 *v1;
 
     v1 = *(ptr_u *)&g_1471b6328;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_1458fb770(v1, &g_1471b6308); return;
     }
     return;

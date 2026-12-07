@@ -6,7 +6,7 @@
 
 int8_t sub_144decb80(uint16_t a1)
 {
-    if (a1 != 0xffff) {
+    if (__builtin_expect(!!(a1 != 0xffff), 0)) {
         return sub_144decba0(*(uint64_u *)(*(uint64_u *)&g_14ab5d000 + 0x2938), a1);
     }
     return 1;

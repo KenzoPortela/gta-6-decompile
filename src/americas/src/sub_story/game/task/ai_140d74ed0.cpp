@@ -39,7 +39,7 @@ void *class_1466d1480::vf5(void *a2, struct s_145273380_1 *a3, uint32_t a4, uint
     *(uint64_u *)local_88 = 0;
     *(uint64_u *)&local_88[8] = 0x3f800000;
     v11 = (struct s_140d74ed0_32 *)sub_1452fb930(this->f0x1a8_8, this->f0x1b8_64, a3);
-    if (v11 == NULL) {
+    if (__builtin_expect(!!(v11 == NULL), 0)) {
         v12 = 0;
     } else {
         v13 = this->f0x1ab_8;
@@ -86,7 +86,7 @@ void sub_140d750e0(struct s_140d750e0_0 *a1, void *a2, uint32_t a3, void *a4, ui
     *(uint64_u *)a4 = 0x3f800000;
     *(uint64_u *)(((char *)(a4)) + 8) = 0;
     *(uint128_t *)v1 = 0;
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 0)) {
         v3 = *(uint128_t *)&g_149e1da00;
         v4 = v_lshr32x4(v3, 11) ^ v3;
         v5 = (v_shl32x4(v4, 13) ^ v4) & u128(0x7fffffff7fffffff, 0x7fffffff7fffffff);

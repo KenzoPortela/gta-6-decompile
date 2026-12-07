@@ -9,7 +9,7 @@ int8_t sub_145ed9e90(void *a1, uint64_t a2)
     uint64_t v1, v2;
 
     v1 = *(uint64_u *)(*(uint64_u *)a1 + 224);
-    if (v1 != (uint64_t)sub_145ea8880) {
+    if (__builtin_expect(!!(v1 != (uint64_t)sub_145ea8880), 0)) {
         if (v1 == (uint64_t)sub_14576a800) {
             v2 = 4;
         } else {

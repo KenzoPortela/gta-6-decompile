@@ -19,7 +19,7 @@ int8_t sub_14299f8d0(struct s_14299f8d0_0 *a1, uint64_t a2)
     v4 = v2 & (uint32_t)a2;
     v5 = *(uint64_u *)(v3 + (v4 << 4));
     v6 = v5 != 0;
-    if (((v5 != a2) & v6) != 1) {
+    if (__builtin_expect(!!(((v5 != a2) & v6) != 1), 0)) {
         v7 = v6;
     } else {
         v8 = (void *)(v3 + 16);

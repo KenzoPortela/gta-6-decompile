@@ -10,7 +10,7 @@ uint64_t sub_14240abb0(void *a1, int32_t a2, void *a3)
     if (a2 > 37515240) {
         if (a2 > 1111237903) {
             if (a2 < 1800321105) {
-                if (a2 == 1111237904) {
+                if (__builtin_expect(!!(a2 == 1111237904), 0)) {
                     v1 = 68;
                     v2 = 13;
                 } else {

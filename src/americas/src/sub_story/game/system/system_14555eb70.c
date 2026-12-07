@@ -19,7 +19,7 @@ void sub_14555eb70(struct s_14555eb70_0 *a1, uint32_t a2, uint32_t a3)
     v2 = *(ptr_u *)&g_148759d00;
     v3 = *(ptr_u *)(g_1475e7540 + ((uint64_t)a1->f0x3e_8 << 3));
     v4 = (void *)v1->f0x18_64;
-    if (v2->f0x18_8 != 0) {
+    if (__builtin_expect(!!(v2->f0x18_8 != 0), 0)) {
         VCALL(v2, 24)(v2, 1, v4, v3, 0);
     } else {
         *(uint128_u *)v4 = *(uint128_u *)v3;

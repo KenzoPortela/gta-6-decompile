@@ -17,12 +17,12 @@ void sub_145bb2910(struct s_145bb2910_0 *a1, struct s_145bb2910_1 *a2, struct s_
     struct s_145bb2910_1 *v4;
     void *v5, *v6;
 
-    if ((void *)a2 == a3) {
+    if (__builtin_expect(!!((void *)a2 == a3), 0)) {
         return;
     }
     v1 = a1->f0x8_16;
     v2 = v1 * 112 + a1->f0x0_64;
-    if (v2 == (uint64_t)a3) {
+    if (__builtin_expect(!!(v2 == (uint64_t)a3), 1)) {
         a1->f0x8_16 = (uint32_t)v1 + (((uint32_t)(uint64_t)a3 - (uint32_t)(uint64_t)a2) >> 4) * 0xffff9249;
         return;
     }

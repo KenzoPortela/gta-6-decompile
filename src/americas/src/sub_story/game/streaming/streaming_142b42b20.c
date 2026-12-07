@@ -72,8 +72,8 @@ struct s_142b42bf0_0 *sub_142b42bf0(struct s_142b42bf0_0 *a1)
     a1->f0x48_8 = 1;
     a1->f0x68_64 = 0;
     a1->f0x70_32 = 0;
-    a1->f0x60_8 = 1;
     a1->f0x0_64 = 0xf27ab9493c6e0d05;
+    a1->f0x60_8 = 1;
     a1->f0x8_32 = 0x6d178493;
     *(uint64_u *)((void *)a1 + 16) = 0xf874a4c7ec60363e;
     *(uint64_u *)((void *)a1 + 24) = 0xf874a4c7e04af11c;

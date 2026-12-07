@@ -17,7 +17,7 @@ uint32_t sub_145eb2d70(struct s_145eb2d70_0 *a1)
     v7 = v6 - 1;
     v8 = 1024;
     for (;;) {
-        if (v8 < 3) {
+        if (__builtin_expect(!!(v8 < 3), 0)) {
             v9 = v6;
             v10 = v8;
             break;

@@ -7,7 +7,7 @@ int8_t sub_144fc6390(struct s_144fc6390_0 *a1)
 {
     float v1, v2;
 
-    if ((a1->f0x234_8 & 0x20) != 0) {
+    if (__builtin_expect(!!((a1->f0x234_8 & 0x20) != 0), 1)) {
         return 1;
     }
     v1 = a1->f0x9b0_f32;

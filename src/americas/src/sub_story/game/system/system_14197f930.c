@@ -12,7 +12,7 @@ int8_t sub_14197f930(void *a1, void *a2)
     local_20 = 0;
     v1 = strtod(a1, &local_20);
     v2 = (void *)local_20;
-    if (v2 != a1 && *(uint8_t *)v2 == 0) {
+    if (__builtin_expect(!!(v2 != a1 && *(uint8_t *)v2 == 0), 0)) {
         *(uint64_u *)a2 = v1;
         v3 = 1;
     } else {

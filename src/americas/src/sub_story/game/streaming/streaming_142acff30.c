@@ -28,7 +28,7 @@ void sub_142acff30(void)
             *(uint8_t *)v8 = 128;
             v9 = (uint64_t)v5 + v6 * 3056 + 16;
             v10 = *(uint32_u *)v9;
-            if (v10 != 0) {
+            if (__builtin_expect(!!(v10 != 0), 0)) {
                 v11 = (uint64_t)v10 * 3024;
                 v12 = 0;
                 do {

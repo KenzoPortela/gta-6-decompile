@@ -74,7 +74,7 @@ int8_t sub_1422137e0(void *a1)
         return v4;
     }
     v7 = (uint64_t)v1 - 74;
-    if (v7 > 12) {
+    if (__builtin_expect(!!(v7 > 12), 1)) {
         if (v1 != 67) goto L_14221385c;
     } else {
         switch ((uint64_t)v7) {
@@ -97,7 +97,7 @@ int8_t sub_1422137e0(void *a1)
             }
             return 0;
         case 10:
-            if (*(uint8_t *)(a1 + 1) == 87 && *(uint8_t *)(a1 + 2) == 0) {
+            if (__builtin_expect(!!(*(uint8_t *)(a1 + 1) == 87 && *(uint8_t *)(a1 + 2) == 0), 1)) {
                 return v4;
             }
         case 6:
@@ -123,7 +123,7 @@ int8_t sub_1422137e0(void *a1)
         }
     }
     if (*(uint8_t *)(a1 + 1) == 78) {
-        if (*(uint8_t *)(a1 + 2) != 0) {
+        if (__builtin_expect(!!(*(uint8_t *)(a1 + 2) != 0), 0)) {
             v4 = 0;
         }
     } else {

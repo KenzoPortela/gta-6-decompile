@@ -28,8 +28,8 @@ void sub_145bbace0(void)
     if (v1 == NULL) {
         return;
     }
-    v2 = v1->f0x310_32;
     v3 = (void *)v1 + 768;
+    v2 = v1->f0x310_32;
     if (v2 == 0) {
         v1->f0x314_32 = 0;
         sub_1455032d0((void *)v1 + 784, v3); return;

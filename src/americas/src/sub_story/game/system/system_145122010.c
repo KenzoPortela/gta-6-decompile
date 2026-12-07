@@ -75,7 +75,7 @@ void sub_145122010(struct s_145122010_0 *a1, int32_t a2, uint64_t a3, void *a4)
     if (*(uint32_u *)&local_ae8[44] == 0) {
         return;
     }
-    if ((a1->f0xbc_8 & 1) != 0) {
+    if (__builtin_expect(!!((a1->f0xbc_8 & 1) != 0), 0)) {
         sub_140471680(a1->f0x0_64, a1->f0x8_16, v14, local_aa8);
         a1 = *(ptr_u *)&local_ae8[32];
     }
@@ -85,7 +85,7 @@ void sub_145122010(struct s_145122010_0 *a1, int32_t a2, uint64_t a3, void *a4)
     v16 = v15 > 1 ? v15 : 1;
     v17 = 0;
     do {
-        if ((a1->f0xbc_8 & 1) != 0) {
+        if (__builtin_expect(!!((a1->f0xbc_8 & 1) != 0), 0)) {
             v18 = (uint32_t)((int32_t (*)(FD_ANYARGS))sub_14025f510)(*(uint8_t *)(*(uint64_u *)&local_ae8[32] + 236), local_aa8, 255);
         } else {
             v18 = 0xffffffff;
@@ -179,7 +179,7 @@ void sub_145122010(struct s_145122010_0 *a1, int32_t a2, uint64_t a3, void *a4)
             if (v50 == 1) {
                 v51 = *(uint32_u *)&local_ae8[44];
                 *(uint32_u *)&local_ae8[44] = v51 - 1;
-                if (v51 == 1) {
+                if (__builtin_expect(!!(v51 == 1), 1)) {
                     return;
                 }
                 a1 = *(ptr_u *)&local_ae8[32];
@@ -189,7 +189,7 @@ void sub_145122010(struct s_145122010_0 *a1, int32_t a2, uint64_t a3, void *a4)
                 a1 = *(ptr_u *)&local_ae8[32];
                 *(uint32_u *)v45 = v52;
             }
-            if ((a1->f0xbc_8 & 1) != 0) {
+            if (__builtin_expect(!!((a1->f0xbc_8 & 1) != 0), 0)) {
                 v53 = (uint64_t)local_ae8 + (int64_t)*(int32_u *)(v14 + ((int64_t)v47 << 2)) * 12 + 64;
                 *(uint32_u *)v53 = *(uint32_u *)v53 - 1;
             }
@@ -284,7 +284,7 @@ int32_t sub_1451224f0(struct s_1451224f0_0 *a1)
         v5 = v1;
         do {
             v6 = (void *)(a1->f0x8_64 + v3);
-            if ((*(uint8_t *)(v6 + 24) & 0xfe) == 2) {
+            if (__builtin_expect(!!((*(uint8_t *)(v6 + 24) & 0xfe) == 2), 0)) {
                 v2 = v2 + ((uint8_t)sub_145122560(v6) ^ 1);
                 v5 = a1->f0x10_16;
             }

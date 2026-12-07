@@ -7,10 +7,10 @@ int32_t sub_145122740(int32_t a1)
     uint32_t v1;
 
     if (a1 > -1095021767) {
-        if (a1 == -1095021766) {
+        if (__builtin_expect(!!(a1 == -1095021766), 0)) {
             return 4;
         }
-        if (a1 == 477800003) {
+        if (__builtin_expect(!!(a1 == 477800003), 0)) {
             return 2;
         }
         v1 = 0;

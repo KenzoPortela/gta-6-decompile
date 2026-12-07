@@ -25,7 +25,7 @@ int32_t sub_14550d270(uint64_t a1)
     int32_t v4;
     uint32_t v5, v6, v9, v11, v13, v20, v24, v27, v30, v31;
     bool v7, v10, v15, v19, v28;
-    int64_t v12, v14, v16, v17, v18;
+    uint64_t v12, v14, v16, v17, v18;
     void *v21, *v25;
     struct s_14550d270_36 *v23;
     struct s_14550d270_33 *v29;
@@ -40,7 +40,7 @@ int32_t sub_14550d270(uint64_t a1)
     if (v1 == NULL) {
         a1 = (a1 & 0xffffffffffffff00) | 1;
     } else {
-        if (v1->f0x108_32 != 0) {
+        if (__builtin_expect(!!(v1->f0x108_32 != 0), 0)) {
             *(ptr_u *)&local_d8[8] = v1;
             *(uint64_u *)local_c8 = 32;
             sub_1402029f0(a1, local_c8);
@@ -51,7 +51,7 @@ int32_t sub_14550d270(uint64_t a1)
                     v4 = *(uint32_u *)(local_f8 + (v2 << 2) + 56);
                     v5 = v3->f0x0_32;
                     for (;;) {
-                        if ((v5 & 0x1ff0000) == 0) {
+                        if (__builtin_expect(!!((v5 & 0x1ff0000) == 0), 1)) {
                             v6 = atomic_cas32((uint64_t)v3, v5, v5 + 1);
                             v7 = v5 == v6;
                             if (v5 == v6) break;
@@ -159,7 +159,7 @@ int8_t sub_14550d510(struct s_14550d510_0 *a1)
 {
     uint32_t v1, v2;
 
-    if (a1->f0x120_8 != 0) {
+    if (__builtin_expect(!!(a1->f0x120_8 != 0), 0)) {
         return 1;
     }
     v1 = a1->f0x38_32;

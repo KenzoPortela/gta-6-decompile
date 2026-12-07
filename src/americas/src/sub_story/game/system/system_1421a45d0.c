@@ -34,7 +34,7 @@ int32_t sub_1421a45d0(void *a1, uint32_t a2, struct s_1421a45d0_2 *a3, uint32_t 
 
 int32_t sub_1421a4630(void *a1, uint32_t a2, uint32_t a3)
 {
-    uint32_t v1, v3, v8;
+    int32_t v1, v3, v8;
     int8_t v2, v6;
     bool v4;
     uint64_t v5, v7;
@@ -77,7 +77,7 @@ int32_t sub_1421a4630(void *a1, uint32_t a2, uint32_t a3)
         v5 = 0;
         for (;;) {
             if (*(uint8_t *)(a1 + v5) != 0) break;
-            if (v5 == 30) {
+            if (__builtin_expect(!!(v5 == 30), 0)) {
                 if (*(uint8_t *)(a1 + 31) >= 2) break;
                 return 0xffffff56;
             }

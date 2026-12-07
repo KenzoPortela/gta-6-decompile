@@ -5,7 +5,7 @@
 
 void *sub_1455b5ca0(struct s_1455b5ca0_0 *a1, uint64_t a2, void *a3)
 {
-    uint32_t v1, v2, v3, v8, v9;
+    int32_t v1, v2, v3, v8, v9;
     uint64_t v4, v5;
     bool v6, v7;
 

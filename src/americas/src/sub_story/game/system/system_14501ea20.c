@@ -109,7 +109,7 @@ void sub_14501ec70(struct s_14501ec70_0 *a1)
 
     v1 = a1->f0x140c_32;
     v2 = v1 & 0x1ffff;
-    if (v2 == 0x1ffff) {
+    if (__builtin_expect(!!(v2 == 0x1ffff), 1)) {
         return;
     }
     v3 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v1 >> 17) & 0x1f) << 3));
@@ -183,7 +183,7 @@ uint64_t sub_14501edd0(uint32_t a1)
     void *v5;
 
     v1 = a1 & 0x1ffff;
-    if (v1 == 0x1ffff) {
+    if (__builtin_expect(!!(v1 == 0x1ffff), 1)) {
         return 0;
     }
     v2 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((a1 >> 17) & 0x1f) << 3));

@@ -21,7 +21,7 @@ uint64_t class_14635dab0__vf19(uint64_t a1, struct s_145b37e00_1 *a2)
         return   (uint64_t)v2;
     }
     v2 = (struct s_145b37e00_33 *)sub_144fce000(v2->f0x14_32);
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 1)) {
         v2 = (struct s_145b37e00_33 *)sub_140f371e0(*(uint32_u *)((void *)v2 + 136));
         if (v2 != NULL && *(uint32_u *)((void *)v2 + 0x2b58) == 1) {
             return ((uint64_t (*)(FD_ANYARGS))sub_145b37e70)(v2);
@@ -32,7 +32,7 @@ uint64_t class_14635dab0__vf19(uint64_t a1, struct s_145b37e00_1 *a2)
 
 void sub_145b37e70(struct s_145b37e70_0 *a1)
 {
-    if ((int32_t)a1->f0xb258_32 <= 0) {
+    if (__builtin_expect(!!((int32_t)a1->f0xb258_32 <= 0), 1)) {
         a1->f0xb258_32 = 1;
     }
     return;

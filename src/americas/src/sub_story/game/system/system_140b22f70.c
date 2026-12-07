@@ -36,12 +36,12 @@ void sub_140b22f70(struct s_140b22f70_0 *a1, struct s_140b22f70_1 *a2, struct s_
     v2 = a6;
     *(uint128_t *)((void *)a1 + 352) = *(uint128_t *)a2;
     v3 = a2->f0x10_32;
-    if (v3 != 0) {
+    if (__builtin_expect(!!(v3 != 0), 0)) {
         if (v3 != 1) {
             if (v3 == 2) {
                 local_48 = (uint64_t)a3;
                 if (v1 != 0) {
-                    if (a1->f0x1f0_64 == 0) {
+                    if (__builtin_expect(!!(a1->f0x1f0_64 == 0), 0)) {
                         v4 = (struct s_140b22f70_34 *)class_1463ce850__vf13((struct class_1463ce850 *)__noarg, a3->f0x0_32, a3->f0x4_32);
                         if (v4 == NULL) {
                             v5 = NULL;
@@ -77,7 +77,7 @@ void sub_140b22f70(struct s_140b22f70_0 *a1, struct s_140b22f70_1 *a2, struct s_
                             v17 = (uint32_t)v13 == -1 ? 0 : (v14 << 4) + (uint64_t)v10;
                             v18 = (uint32_t)sub_1411ace50(v15, v9, v10);
                             v19 = v18 == -1 ? 0 : (uint64_t)v18 * 144 + (uint64_t)v10;
-                            if (v11 == -1) {
+                            if (__builtin_expect(!!(v11 == -1), 0)) {
                                 a1->f0x50_64 = 0;
                             } else {
                                 v20 = (uint64_t)v11 * 144 + (uint64_t)v10;
@@ -98,8 +98,8 @@ void sub_140b22f70(struct s_140b22f70_0 *a1, struct s_140b22f70_1 *a2, struct s_
                                                 v27 = v24 + v26;
                                                 v28 = v23 + v26;
                                                 *(uint32_u *)(v28 + 8) = *(uint32_u *)(v27 + 8);
-                                                *(uint64_u *)v28 = *(uint64_u *)v27;
                                                 v26 = v26 + 12;
+                                                *(uint64_u *)v28 = *(uint64_u *)v27;
                                             } while (v25 != v26);
                                         }
                                     }
@@ -182,7 +182,7 @@ void sub_140b22f70(struct s_140b22f70_0 *a1, struct s_140b22f70_1 *a2, struct s_
                     } else {
                         v5 = NULL;
                     }
-                    if (a1->f0x1f8_64 != 0) {
+                    if (__builtin_expect(!!(a1->f0x1f8_64 != 0), 0)) {
                         v53 = NULL;
                         goto L_b27;
                     }

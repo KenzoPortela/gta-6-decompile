@@ -9,7 +9,7 @@ int8_t sub_144ebbed0(struct s_144ebbed0_0 *a1)
 {
     uint8_t v1;
     struct s_144ebbed0_32 *v2;
-    uint32_t v3;
+    int32_t v3;
 
     v1 = a1->f0x30_8;
     v2 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)v1 << 3));

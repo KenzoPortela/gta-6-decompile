@@ -22,7 +22,7 @@ void sub_140fe5840(void)
     uint64_t r8;
     uint16_t v1, v7, v8, v11, v13;
     uint64_t v2, v16, v17, v18, v19, v26, v27;
-    uint32_t v3, v6, v9, v14, v15, v21, v23, v24, v28, v33;
+    int32_t v3, v6, v9, v14, v15, v21, v23, v24, v28, v33;
     uint128_t v4, v5, v29;
     void *v10, *v12, *v25, *v30, *v35;
     bool v20;
@@ -39,7 +39,7 @@ void sub_140fe5840(void)
 
     for (;;) {
         v1 = *(uint16_u *)&g_14958752a;
-        if (v1 != 0xffff) {
+        if (__builtin_expect(!!(v1 != 0xffff), 0)) {
             v2 = *(uint64_u *)&g_149587518 + v1 * *(uint32_u *)&g_149587524;
             v3 = *(uint32_u *)v2;
             *(uint128_t *)&local_f9[1] = *(uint128_u *)(v2 + 4);
@@ -57,8 +57,8 @@ void sub_140fe5840(void)
             v11 = 0xffff;
             for (;;) {
                 v12 = v10 + ((uint64_t)(uint16_t)v9 << 1);
-                v13 = *(uint16_u *)v12;
                 *(uint16_u *)v12 = v11;
+                v13 = *(uint16_u *)v12;
                 if (v13 != 0xffff) {
                     v11 = v9;
                     v9 = v13;
@@ -83,7 +83,7 @@ void sub_140fe5840(void)
                 *(uint16_u *)v16 = (uint16_t)(v18 >> 32);
                 v19 = atomic_cas64((uint64_t)&g_149587510, v18, (uint32_t)(v18 + 1) | (((v18 & 0xffff000000000000) | v17) + 0x1000000000000));
                 v20 = v18 == v19;
-                if (v18 != v19) {
+                if (__builtin_expect(!!(v18 != v19), 0)) {
                     v18 = v20 ? v18 : v19;
                 } else {
                     break;
@@ -143,7 +143,7 @@ void sub_140fe5840(void)
 
 void *sub_140fe5bc0(void)
 {
-    uint16_t v1;
+    int16_t v1;
     struct s_140fe5bc0_32 *v2, *v4;
     uint64_t v3, v5;
     void *v6;

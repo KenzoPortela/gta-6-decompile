@@ -5,7 +5,7 @@
 
 void sub_14011c8f0(struct s_14011c8f0_0 *a1)
 {
-    uint16_t v1;
+    int16_t v1;
     struct s_14011c8f0_32 *v2, *v5;
     uint32_t v3;
     uint64_t v4;
@@ -48,8 +48,8 @@ void sub_14011c8f0(struct s_14011c8f0_0 *a1)
     *(uint64_u *)((void *)a1 + 96) = 0x42700000c2700000;
     *(uint64_u *)((void *)a1 + 104) = 0x42700000c2700000;
     a1->f0x24c_32 = 1;
-    a1->f0x1d8_64 = 0;
     a1->f0x1e0_32 = 0;
+    a1->f0x1d8_64 = 0;
     return;
 }
 

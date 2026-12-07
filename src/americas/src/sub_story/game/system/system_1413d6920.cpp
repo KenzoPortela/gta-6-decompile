@@ -39,7 +39,7 @@ void sub_1413d6920(struct s_1413d6920_0 *a1, uint32_t a2, uint32_t a3)
                 sub_1413d6a20(((struct s_1413d6a20_0 *)(v2)));
             }
         }
-        if ((uint8_t)a3 != 0) {
+        if (__builtin_expect(!!((uint8_t)a3 != 0), 0)) {
             v2->f0x94_8 = v2->f0x94_8 | 0x80;
             v2->f0x90_8 = 255;
         }

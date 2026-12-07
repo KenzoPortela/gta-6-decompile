@@ -6,7 +6,7 @@
 
 int32_t sub_142723f40(uint64_t a1, struct s_142723f40_1 *a2)
 {
-    if (a2->f0x90_32 == 419) {
+    if (__builtin_expect(!!(a2->f0x90_32 == 419), 0)) {
         return sub_145c09660(a2);
     }
     return 0;

@@ -16,7 +16,7 @@ int8_t sub_1423cfe30(uint32_t a1)
         return 0;
     }
     v2 = a1 & 0x3fffff;
-    if (v2 == 0x3fffff) {
+    if (__builtin_expect(!!(v2 == 0x3fffff), 0)) {
         return 0;
     }
     v3 = v1 - 1;

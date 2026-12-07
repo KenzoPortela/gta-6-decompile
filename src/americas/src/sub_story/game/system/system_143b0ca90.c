@@ -43,7 +43,7 @@ void sub_143b0ca90(struct s_143b0ca90_0 *a1, void *a2)
     struct s_143b0ca90_35 *v13;
     float v20, v25, v29, v30, v31, v62;
     void *v32, *v39, *v40;
-    uint32_t v34, v37, v38, v42, v61;
+    int32_t v34, v37, v38, v42, v61;
     struct s_143b0ca90_36 *v36;
     uint32_t local_f0;
     uint32_t local_ec;
@@ -66,7 +66,7 @@ void sub_143b0ca90(struct s_143b0ca90_0 *a1, void *a2)
     } else {
         v11 = v9->f0x30_8;
         if (v11 != 3) {
-            if (v11 != 2) {
+            if (__builtin_expect(!!(v11 != 2), 0)) {
                 v10 = 0x3f800000;
                 goto L_b5;
             }
@@ -106,7 +106,7 @@ L_b5:
     v30 = as_f32(rsqrtss(as_u32(v29)));
     v31 = 0.034906585f / as_f32((uint32_t)-(int32_t)(1.1754944e-38f <= v29) & as_u32(f32_fma(f32_fma(-0.5f, v30 * v30 * v29, 0.5f), v30, v30) * v29));
     v32 = (void *)sub_140b7d930(v4->f0x16c_32);
-    if (v32 == NULL) {
+    if (__builtin_expect(!!(v32 == NULL), 1)) {
         v33 = 0x3f800000;
     } else if ((uint8_t)sub_1450e1330(v32, 107) == 0) {
         v33 = 0x3f800000;
@@ -135,7 +135,7 @@ L_b5:
                                 v33 = 0x3f800000;
                             } else {
                                 v41 = *(uint8_t *)(v40 + 250);
-                                if (v41 == 5) {
+                                if (__builtin_expect(!!(v41 == 5), 0)) {
                                     v33 = 0x40400000;
                                 } else if (v41 != 1) {
                                     v33 = 0x3f800000;
@@ -342,14 +342,14 @@ void sub_143b0d010(struct s_143b0d010_0 *a1, void *a2, uint128_t a3)
     v75 = a1->f0x40_64;
     v76 = a1->f0x48_f32;
     v77 = f32_unordered(as_f32((uint32_t)v75), 0.0f);
-    if (!f32_lessgreater(as_f32((uint32_t)v75), 0.0f) && !v77) {
+    if (__builtin_expect(!!(!f32_lessgreater(as_f32((uint32_t)v75), 0.0f) && !v77), 1)) {
         v78 = f32_unordered(as_f32((uint32_t)(v75 >> 32)), 0.0f);
         if (!f32_lessgreater(as_f32((uint32_t)(v75 >> 32)), 0.0f) && !v78 && v76 == 0.0f) {
             return;
         }
     }
-    v79 = *(uint128_t *)&local_228[80];
     v80 = *(uint128_t *)&local_228[128];
+    v79 = *(uint128_t *)&local_228[80];
     v81 = v76 * v17;
     v82 = *(uint128_t *)&local_228[144];
     v83 = v_fmuladd32x4(v82, *(uint128_t *)&local_228[256], v_fmuladd32x4(v80, *(uint128_t *)&local_228[240], v_fmul32x4(v79, *(uint128_u *)&local_228[208])));

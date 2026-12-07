@@ -17,7 +17,7 @@ uint64_t class_1461884e0::vf9(void *a2)
     void *v6;
 
     v1 = this->f0x24_32;
-    if (v1 < 1) {
+    if (__builtin_expect(!!(v1 < 1), 0)) {
         return 0;
     }
     v2 = 0;
@@ -51,11 +51,11 @@ uint64_t class_1462fc060__vf9(struct class_1462fc060 *self, void *a2)
 {
     uint64_t v1;
 
-    if ((uint8_t)class_146187fe0__vf24((struct class_146187fe0 *)self, ((uint64_t)(a2))) == 0) {
+    if (__builtin_expect(!!((uint8_t)class_146187fe0__vf24((struct class_146187fe0 *)self, ((uint64_t)(a2))) == 0), 0)) {
         v1 = 0;
     } else {
         v1 = sub_144f01090(self->f0x1290_64, ((void *)(self->f0x1298_64)), a2);
-        if (v1 == 0) {
+        if (__builtin_expect(!!(v1 == 0), 1)) {
             return ((struct class_146187fe0 *)((struct class_146187fe0 *)self))->vf9(a2);
         }
     }

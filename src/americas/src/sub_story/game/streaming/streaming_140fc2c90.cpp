@@ -48,7 +48,7 @@ void sub_140fc2ce0(struct s_140fc2ce0_0 *a1, uint32_t a2)
     v5 = v2;
     do {
         v6 = ((struct s_140fc2ce0_32 *)(((char *)((void *)v2)) + 52));
-        if (v2->f0x10_32 == a2) {
+        if (__builtin_expect(!!(v2->f0x10_32 == a2), 0)) {
             if ((uint64_t)v6 != v3) {
                 do {
                     v7 = *(uint128_u *)&v6->f0x10_32;
@@ -159,7 +159,7 @@ uint64_t sub_140fc2d80(struct class_1465cf020 *a1)
                 return (uint64_t)v1;
             }
             v16 = a1->f0x24_32;
-            if (v16 != a1->f0x20_32) {
+            if (__builtin_expect(!!(v16 != a1->f0x20_32), 0)) {
                 v17 = v16;
                 v18 = (void *)a1->f0x28_64;
             } else {

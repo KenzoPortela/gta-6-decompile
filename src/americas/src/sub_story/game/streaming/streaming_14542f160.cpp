@@ -23,7 +23,7 @@ void sub_14542f160(void)
     uint32_t v1, v4, v7, v8, v11;
     void *v2, *v5;
     uint64_t v3, v6, v9, v13, v15, v16;
-    int32_t v10;
+    uint32_t v10;
     struct class_1461b4f60 *v12;
     struct class_1461b4fa0 *v14;
 
@@ -36,7 +36,7 @@ void sub_14542f160(void)
         do {
             v5 = *(ptr_u *)(((char *)(v2)) + (v3 << 3));
             v6 = *(uint64_u *)(*(uint64_u *)v5 + 160);
-            if (v6 != (uint64_t)class_1461b4fa0__vf20) {
+            if (__builtin_expect(!!(v6 != (uint64_t)class_1461b4fa0__vf20), 0)) {
                 ((fn_t)v6)(v5, v2);
                 v4 = *(uint32_u *)&g_1474f76ac;
                 v2 = *(ptr_u *)&g_1474f76b0;
@@ -58,7 +58,7 @@ void sub_14542f160(void)
             v14 = ((struct class_1461b4fa0 *)(*(ptr_u *)(*(uint64_u *)&g_1474f76b0 + (v13 << 3))));
             sub_14542f280(v14, v12);
             v15 = (uint64_t)v14->vt->vf20__purecall;
-            if (v15 != (uint64_t)class_1461b4fa0__vf20) {
+            if (__builtin_expect(!!(v15 != (uint64_t)class_1461b4fa0__vf20), 0)) {
                 v16 = ((fn_t)v15)(v14);
             } else {
                 v16 = 48;
@@ -118,10 +118,10 @@ struct class_1461b4f60 *class_1461b4fa0__vf19(struct class_1461b4fa0 *self, stru
     v1 = (struct class_146568900 *)self->f0x78_64;
     v2 = (struct class_146597d80 *)self->f0x80_64;
     v3 = v2 == NULL;
-    if (!v3) {
+    if (__builtin_expect(!!(!v3), 0)) {
         v4 = atomic_add32((uint64_t)&v2->f0x8_32, 1);
     }
-    if (self->f0xcf_8 != 0) {
+    if (__builtin_expect(!!(self->f0xcf_8 != 0), 0)) {
         if (a2 != NULL) {
             ((struct class_1461b4f60 *)(a2))->ctor_2(((struct class_146568df0 *)(v1->f0xc0_64)), ((char *)((void *)self)) + 192, self->f0xc8_32);
         }
@@ -131,7 +131,7 @@ struct class_1461b4f60 *class_1461b4fa0__vf19(struct class_1461b4fa0 *self, stru
             ((struct class_1461b4f60 *)(a2))->ctor(((struct class_146568df0 *)(v1->f0xc0_64)), v5, self->f0xc8_32);
         }
     }
-    if (!v3) {
+    if (__builtin_expect(!!(!v3), 0)) {
         v6 = atomic_add32((uint64_t)&v2->f0x8_32, 0xffffffff);
         if (v6 == 1) {
             v2->vt->vf1(v2);

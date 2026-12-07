@@ -10,7 +10,7 @@ void sub_140ee1760(uint64_t a1, uint64_t a2, struct s_140ee1760_2 *a3)
 {
     void *v1;
 
-    if (a3->f0x30_32 != 0) {
+    if (__builtin_expect(!!(a3->f0x30_32 != 0), 0)) {
         return;
     }
     v1 = (void *)a3 + 72;
@@ -75,11 +75,11 @@ uint64_t sub_140ee17c0(struct s_140ee17c0_0 *a1, struct s_140ee17c0_1 *a2, struc
         v6 = a1->f0x10_64 + 1;
         a1->f0x10_64 = v6;
     }
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 0)) {
         v6 = v6 - 1;
         a1->f0x10_64 = v6;
     } else {
-        if (a1->f0x18_32 != 0) {
+        if (__builtin_expect(!!(a1->f0x18_32 != 0), 0)) {
             v6 = VCALL(a2, 54)(a2);
             a1->f0x18_32 = 0;
         }

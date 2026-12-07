@@ -45,7 +45,7 @@ int32_t class_146354be0__vf4(uint64_t a1, struct s_14004dc20_0 *a2)
     sub_140133280(local_3a, 1, 1);
     v2 = (struct s_144f01450_0 *)(v3 + 16);
     v5 = sub_145456240(v2);
-    if (v5 == 0) {
+    if (__builtin_expect(!!(v5 == 0), 0)) {
         sub_140133500(*(uint8_t *)local_3a, *(uint8_t *)&local_3a[1]);
     } else {
         sub_145324580(local_38, v5);
@@ -94,7 +94,7 @@ void *sub_1410931b0(struct s_144f01450_0 *a1)
     void *v2;
 
     v1 = (struct s_1410931b0_32 *)sub_144f01450(a1);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = NULL;
     } else {
         v2 = (void *)v1->f0x1018_64;

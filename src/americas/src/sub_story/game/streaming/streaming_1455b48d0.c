@@ -18,7 +18,7 @@ void sub_1455b48d0(void *a1, struct s_1455b48d0_1 *a2, uint8_t a3)
     struct s_1455b48d0_33 *v14;
 
     a2->f0x0_64 = 3;
-    if (a3 < 4) {
+    if (__builtin_expect(!!(a3 < 4), 0)) {
         if (a3 == 3) {
             v1 = (uint64_t)((uint32_t)*(uint8_t *)&g_14abbe908 << 1) * 3;
             v2 = 0;

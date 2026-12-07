@@ -51,15 +51,7 @@ void sub_140548df0(void *a1, struct s_140548df0_1 *a2)
     void *v3;
 
     v1 = a2->f0x30_8;
-    if (v1 == 2) {
-        v2 = sub_14525a3b0(a2);
-        if (v2 == 0) {
-            v3 = (void *)&g_1499a7f20;
-            *(uint32_u *)a1 = *(uint32_u *)v3;
-            return;
-        }
-        v3 = (void *)(v2 + 72);
-    } else {
+    if (!(v1 == 2)) {
         if (v1 != 3) {
             v3 = (void *)&g_1499a7f20;
             *(uint32_u *)a1 = *(uint32_u *)v3;
@@ -78,6 +70,14 @@ void sub_140548df0(void *a1, struct s_140548df0_1 *a2)
             return;
         }
         v3 = (void *)(v5 + 4);
+    } else {
+        v2 = sub_14525a3b0(a2);
+        if (v2 == 0) {
+            v3 = (void *)&g_1499a7f20;
+            *(uint32_u *)a1 = *(uint32_u *)v3;
+            return;
+        }
+        v3 = (void *)(v2 + 72);
     }
     *(uint32_u *)a1 = *(uint32_u *)v3;
     return;

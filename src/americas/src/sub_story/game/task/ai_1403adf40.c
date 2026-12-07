@@ -12,7 +12,7 @@ void *sub_1403adf40(struct s_1403adf40_0 *a1, uint32_t a2)
     if (v1 <= 63) {
         v2 = a1->f0x108_32;
         v3 = (a2 + 15) & 0xfffffff0;
-        if (v2 + v3 <= a1->f0x10c_32) {
+        if (__builtin_expect(!!(v2 + v3 <= a1->f0x10c_32), 1)) {
             a1->f0x110_16 = v1 + 1;
             *(uint32_u *)((void *)a1 + ((uint64_t)v1 << 2) + 8) = v2;
             a1->f0x108_32 = a1->f0x108_32 + v3;

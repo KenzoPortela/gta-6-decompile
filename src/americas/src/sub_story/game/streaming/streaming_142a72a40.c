@@ -10,8 +10,8 @@ void sub_142a72a40(struct s_142a72a40_0 *a1, struct s_142a72a40_1 *a2)
     void *v2, *v3;
 
     if (a2->f0xc_32 != 0) {
-        v1 = (struct s_142a72a40_32 *)a1->f0x0_64;
         v2 = (void *)a2->f0x10_64;
+        v1 = (struct s_142a72a40_32 *)a1->f0x0_64;
         do {
             v3 = *(ptr_u *)v2;
             VCALL(v3, 19)(v3, a1->f0x8_64, v1->f0x218_32);

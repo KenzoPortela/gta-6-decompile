@@ -6,7 +6,7 @@
 
 uint64_t class_146526470::vf4(uint64_t a2, uint64_t a3, uint64_t a4)
 {
-    uint32_t v1;
+    int32_t v1;
     void *v2, *v6, *v7;
     int32_t v3, v9;
     uint64_t v4, v5;
@@ -22,7 +22,7 @@ uint64_t class_146526470::vf4(uint64_t a2, uint64_t a3, uint64_t a4)
         v6 = ((char *)(v2)) + (int64_t)(int32_t)v4 * 1600;
         v7 = ((char *)(v6)) + 205;
         v8 = atomic_cas8((uint64_t)v7, 0, 1);
-        if ((uint8_t)-v8 == 0) {
+        if (__builtin_expect(!!((uint8_t)-v8 == 0), 1)) {
             this->f0xc_32 = *(uint32_u *)&g_14abbef40;
             VCALL(v6, 1)(v6, v4, v5, 1);
             *(uint32_u *)(((char *)(v6)) + 12) = 1;

@@ -34,7 +34,7 @@ int32_t sub_14221f200(void *a1, void *a2, uint8_t a3)
     void *v12, *v13, *v17, *v18;
 
     v1 = a3 == 0;
-    if (v1) {
+    if (__builtin_expect(!!(v1), 0)) {
         for (;;) {
             v2 = *(uint8_t *)a2;
             v3 = (rax & 0xffffffffffffff00) | v2;
@@ -60,7 +60,7 @@ int32_t sub_14221f200(void *a1, void *a2, uint8_t a3)
             v9 = v3 - 65;
             v10 = (uint8_t)(v8 - 65) > 25 ? (uint32_t)v7 : (uint32_t)(v7 | 0x20);
             v11 = (v10 == 63) | (v10 == (uint8_t)((uint8_t)v9 > 25 ? (uint32_t)v6 : (uint32_t)(v6 | 0x20)));
-            if (v11 == 0) {
+            if (__builtin_expect(!!(v11 == 0), 0)) {
                 return 1;
             }
             a2 = a2 + v11;
@@ -97,7 +97,7 @@ int32_t sub_14221f200(void *a1, void *a2, uint8_t a3)
         do {
             v19 = *(uint8_t *)a1;
             r10 = (void *)(((uint64_t)r10 & 0xffffffffffffff00) | v19);
-            if (v19 == 42) {
+            if (__builtin_expect(!!(v19 == 42), 0)) {
                 a1 = a1 + 1;
                 if (*(uint8_t *)a1 == 0) {
                     return 0;
@@ -111,11 +111,11 @@ int32_t sub_14221f200(void *a1, void *a2, uint8_t a3)
                     r10 = v17;
                     a1 = v18;
                 } else {
-                    r10 = a2 + 1;
                     a1 = a1 + 1;
+                    r10 = a2 + 1;
                 }
-                v3 = *(uint8_t *)r10;
                 v17 = v17 + v21;
+                v3 = *(uint8_t *)r10;
                 a2 = r10;
             }
         } while ((uint8_t)v3 != 0);

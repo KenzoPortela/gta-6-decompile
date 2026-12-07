@@ -7,14 +7,14 @@
 
 void class_146678dd0::vf2(struct s_140014c20_0 *a2)
 {
-    uint32_t v1, v2, v8;
+    int32_t v1, v2, v8;
     uint8_t v3, v6, v7, v11, v12;
     struct s_144da70a0_32 *v4;
     struct s_144da70a0_33 *v5;
     uint64_t v9, v10;
 
     v1 = a2->f0x8_32;
-    if (v1 != 0x10004) {
+    if (__builtin_expect(!!(v1 != 0x10004), 0)) {
         if (v1 != 0x10003) {
             v2 = v1 + 0xff000000;
             if (v2 > 4) {
@@ -36,10 +36,10 @@ void class_146678dd0::vf2(struct s_140014c20_0 *a2)
             }
         }
         v3 = this->f0x28_8;
-        if ((v3 & 9) == 0) {
+        if (__builtin_expect(!!((v3 & 9) == 0), 1)) {
             return;
         }
-        if ((v3 & 1) == 0) {
+        if (__builtin_expect(!!((v3 & 1) == 0), 1)) {
             return;
         }
         v4 = (struct s_144da70a0_32 *)this->f0x8_64;
@@ -54,13 +54,13 @@ void class_146678dd0::vf2(struct s_140014c20_0 *a2)
         v10 = this->f0x40_64;
     } else {
         v11 = this->f0x28_8;
-        if ((v11 & 1) != 0) {
+        if (__builtin_expect(!!((v11 & 1) != 0), 1)) {
             return;
         }
         v4 = (struct s_144da70a0_32 *)this->f0x8_64;
         v5 = (struct s_144da70a0_33 *)v4->f0x28_64;
         v12 = v5->f0x18_8;
-        if ((v11 & 2) != 0) {
+        if (__builtin_expect(!!((v11 & 2) != 0), 0)) {
             v5->f0x18_8 = v12 & 0xfd;
         }
         v8 = (v11 & 8) == 0 ? (uint32_t)((v11 >> 2) & 1) : 2;

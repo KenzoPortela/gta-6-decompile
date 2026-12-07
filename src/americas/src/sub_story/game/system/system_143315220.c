@@ -9,7 +9,7 @@ void sub_143315220(void *a1, struct s_143315220_1 *a2)
     uint32_t v1;
 
     v1 = a2->f0x10_32 - 1;
-    if (v1 > 3) {
+    if (__builtin_expect(!!(v1 > 3), 0)) {
         return;
     }
     sub_1409620b0(a1 + (v1 << 4) + 48, 1); return;

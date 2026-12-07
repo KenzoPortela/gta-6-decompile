@@ -18,7 +18,7 @@ void sub_145d27e30(void *a1)
     }
     if (v1->f0x12_16 != 0) {
         v2 = v1->f0x8_64;
-        if (v2 != 0) {
+        if (__builtin_expect(!!(v2 != 0), 0)) {
             sub_144d9c130(v2);
         }
     }

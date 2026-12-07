@@ -55,7 +55,7 @@ uint32_t sub_141426220(struct s_141426220_0 *a1)
     L_b15:
         a1->f0x70_64 = (uint64_t)v11;
     }
-    if ((int8_t)a1->f0x3c_8 < 0) {
+    if (__builtin_expect(!!((int8_t)a1->f0x3c_8 < 0), 0)) {
         a1->f0x3c_8 = 0;
     }
     return v3;
@@ -66,10 +66,10 @@ void sub_1414262f0(struct s_1414262f0_0 *a1)
     if (a1->f0x40_32 == 0) {
         a1->f0x40_32 = 1;
     }
-    if (a1->f0x44_32 == 0) {
+    if (__builtin_expect(!!(a1->f0x44_32 == 0), 0)) {
         a1->f0x44_32 = 2;
     }
-    if (a1->f0x4c_32 == 0) {
+    if (__builtin_expect(!!(a1->f0x4c_32 == 0), 0)) {
         a1->f0x4c_32 = 2;
     }
     if (a1->f0x48_32 == 0) {

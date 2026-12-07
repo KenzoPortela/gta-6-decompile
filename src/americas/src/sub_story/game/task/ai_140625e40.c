@@ -16,7 +16,7 @@
 
 void sub_140625e40(struct s_140625e40_0 *a1, uint32_t a2)
 {
-    if (a1->f0x1133_8 != 0) {
+    if (__builtin_expect(!!(a1->f0x1133_8 != 0), 0)) {
         return;
     }
     sub_140625e60(a1, a2, (void *)a1 + 4560, (void *)a1 + 5112); return;
@@ -88,8 +88,8 @@ void sub_140625e60(struct s_140625e60_0 *a1, uint32_t a2, struct s_140625e60_2 *
             *(ptr_u *)local_e8 = a1;
             *(uint64_u *)&local_e8[8] = v14;
             *(uint128_t *)&local_e8[16] = v2;
-            *(ptr_u *)local_108 = local_e8;
             *(uint64_u *)&local_e8[32] = v15;
+            *(ptr_u *)local_108 = local_e8;
             *(ptr_u *)&local_108[8] = (void *)sub_142540370;
             *(ptr_u *)&local_108[16] = (void *)sub_1405591b0;
             *(ptr_u *)&local_108[24] = (void *)sub_140004380;

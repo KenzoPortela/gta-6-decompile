@@ -8,7 +8,7 @@ uint128_t class_1466774f0::vf19(int32_t a2)
     uint8_t v1;
     uint128_t v2, v3;
 
-    if (a2 == 0) {
+    if (__builtin_expect(!!(a2 == 0), 1)) {
         if ((this->f0xd0_8 & 1) == 0) {
             return 0x3f800000;
         }

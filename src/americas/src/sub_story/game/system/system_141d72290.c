@@ -16,7 +16,7 @@ int8_t sub_141d72290(void *a1, uint16_t a2)
         v1 = 1;
         do {
             v3 = *(uint64_u *)(a1 + (v2 << 3));
-            if (v3 == -1 || ((v3 & 0xff00080000) == 0xff00000000 && (v4 = ((uint32_t)v3 >> 8) & 0xff, ((uint8_t)*(uint16_u *)(*(uint64_u *)(g_14abc3cd8 + ((v4 << 7) + ((uint64_t)v4 << 3))) + (((uint32_t)v3 & 0xff) << 5) + 16) & 0x20) != 0))) {
+            if (__builtin_expect(!!(v3 == -1 || ((v3 & 0xff00080000) == 0xff00000000 && (v4 = ((uint32_t)v3 >> 8) & 0xff, ((uint8_t)*(uint16_u *)(*(uint64_u *)(g_14abc3cd8 + ((v4 << 7) + ((uint64_t)v4 << 3))) + (((uint32_t)v3 & 0xff) << 5) + 16) & 0x20) != 0))), 1)) {
                 v1 = 0;
             }
             v2 = v2 + 1;

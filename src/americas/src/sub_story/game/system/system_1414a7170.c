@@ -10,7 +10,7 @@ void sub_1414a7170(void)
     void *v3;
 
     v1 = atomic_xchg8((uint64_t)&g_1476d57c9, 1);
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 1)) {
         return;
     }
     if (*(uint32_u *)&g_1476d57d4 != 0) {

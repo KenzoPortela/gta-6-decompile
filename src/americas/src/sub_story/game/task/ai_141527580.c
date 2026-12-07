@@ -53,10 +53,10 @@ int8_t sub_141527600(struct s_141527600_0 *a1, void *a2, uint32_t a3)
     }
     v2 = a1->f0x120_f32;
     v3 = f32_unordered(v2, 0.0f);
-    if (f32_lessgreater(v2, 0.0f) || v3) {
+    if (__builtin_expect(!!(f32_lessgreater(v2, 0.0f) || v3), 0)) {
         v4 = (struct s_141527600_32 *)sub_1415276d0(a1, local_2c);
         v5 = v4->f0x1c_32;
-        if (v5 == 0 || v5 != a3) {
+        if (__builtin_expect(!!(v5 == 0 || v5 != a3), 0)) {
             v6 = sub_144fd53c0();
             v7 = (uint32_t)v6 - v4->f0x18_32;
             if (v7 >= (int32_t)f32_to_i32_trunc(v2 * 1000.0f)) {
@@ -138,12 +138,12 @@ void sub_141527770(struct s_141527770_0 *a1, struct s_141527870_1 *a2, uint64_t 
         v2 = 0;
     } else {
         v3 = sub_144fd53c0();
-        if ((int32_t)((uint32_t)v3 - v1) > (int32_t)f32_to_i32_trunc(a1->f0x11c_f32 * 1000.0f)) {
+        if (__builtin_expect(!!((int32_t)((uint32_t)v3 - v1) > (int32_t)f32_to_i32_trunc(a1->f0x11c_f32 * 1000.0f)), 0)) {
             sub_140433170(a1);
             a1->f0x108_64 = 0;
         }
         local_24 = 0xffffffff;
-        if (a1->f0x120_f32 > 0.0f) {
+        if (__builtin_expect(!!(a1->f0x120_f32 > 0.0f), 0)) {
             if ((uint8_t)sub_141527680(a1, a2, &local_24) != 0) {
                 v4 = (struct s_141527770_32 *)sub_145767df0(a1, local_24);
                 v5 = v4->f0x1c_32;
@@ -176,7 +176,7 @@ void sub_141527870(struct s_141527870_0 *a1, struct s_141527870_1 *a2, uint32_t 
     if (a2 == NULL) {
         return;
     }
-    if (a4 == 0) {
+    if (__builtin_expect(!!(a4 == 0), 1)) {
         if ((uint8_t)sub_141527680(a1, a2, 0) != 0) {
             return;
         }
@@ -184,7 +184,7 @@ void sub_141527870(struct s_141527870_0 *a1, struct s_141527870_1 *a2, uint32_t 
     v1 = (struct s_141527870_32 *)sub_1415279a0(a1);
     v2 = v1->f0x10_32;
     v3 = (uint64_t)v2 & 0x1ffff;
-    if (v3 != 0x1ffff) {
+    if (__builtin_expect(!!(v3 != 0x1ffff), 0)) {
         v4 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v2 >> 17) & 0x1f) << 3));
         if (v4 == NULL) {
             v5 = 0;

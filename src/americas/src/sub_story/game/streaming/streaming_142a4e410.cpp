@@ -28,7 +28,7 @@
 int8_t class_14630df00::vf1(void *a2)
 {
     struct class_14630df00 *self = this;
-    uint32_t v1, v5, v6, v7, v9;
+    int32_t v1, v5, v6, v7, v9;
     void *v2, *v4, *v11;
     uint64_t v3, v10;
     struct s_140787a70_0 *v8;
@@ -37,7 +37,7 @@ int8_t class_14630df00::vf1(void *a2)
     v1 = self->f0x1c_32;
     v2 = (void *)self->f0x20_64;
     v3 = sub_142a4e510(v1, v2, *(uint32_u *)a2);
-    if ((uint32_t)v3 == -1) {
+    if (__builtin_expect(!!((uint32_t)v3 == -1), 0)) {
         return (uint32_t)v3 != -1;
     }
     v4 = ((char *)((void *)self)) + 24;
@@ -182,7 +182,7 @@ struct class_146315800 *sub_142a4e720(void)
     struct class_146315800 *v1;
 
     v1 = (struct class_146315800 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(448, 16);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         memset(v1, 0, 432);
         ((struct class_14630df00 *)((struct class_14630df00 *)v1))->ctor();
         v1->f0x1b0_64 = 0xffffffffffffffff;
@@ -195,7 +195,7 @@ struct class_146315800 *sub_142a4e720(void)
 
 void sub_142a4e790(uint64_t a1, struct class_146315800 *a2)
 {
-    if (a2 != NULL) {
+    if (__builtin_expect(!!(a2 != NULL), 0)) {
         memset(a2, 0, 432);
         ((struct class_14630df00 *)((struct class_14630df00 *)a2))->ctor();
         a2->f0x1b0_64 = 0xffffffffffffffff;
@@ -401,7 +401,7 @@ uint64_t sub_142a4ec10(struct s_142a4ec10_0 *a1)
     uint64_t v1;
 
     v1 = sub_142a4ec50(a1->f0x1c_32, ((void *)(a1->f0x20_64)));
-    if ((uint8_t)v1 == 0) {
+    if (__builtin_expect(!!((uint8_t)v1 == 0), 0)) {
         return sub_142a4ec90(((struct s_142a4ec90_0 *)(sub_141c02680())), ((char *)((void *)a1)) + 416);
     }
     return v1;
@@ -409,7 +409,7 @@ uint64_t sub_142a4ec10(struct s_142a4ec10_0 *a1)
 
 uint64_t sub_142a4ec50(uint32_t a1, void *a2)
 {
-    uint64_t v1, v4;
+    int64_t v1, v4;
     void *v2, *v3;
 
     v1 = (uint64_t)a1 << 7;

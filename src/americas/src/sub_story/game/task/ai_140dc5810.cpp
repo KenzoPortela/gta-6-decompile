@@ -57,7 +57,7 @@ void sub_140dc58a0(struct class_146306b10 *a1, void *a2, void *a3)
     }
     v5 = a1->f0xc_f32;
     v6 = f32_unordered(v5, 0.0f);
-    if (f32_lessgreater(v5, 0.0f) || v6) {
+    if (__builtin_expect(!!(f32_lessgreater(v5, 0.0f) || v6), 0)) {
         v7 = *(uint64_u *)&g_14a92da40;
         v8 = ((struct s_14000b830_32 *)(*(ptr_u *)&g_146b16378));
         local_78 = *(uint128_t *)a3;

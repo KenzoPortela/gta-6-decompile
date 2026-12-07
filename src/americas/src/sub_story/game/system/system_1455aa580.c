@@ -11,7 +11,7 @@ uint64_t sub_1455aa580(struct class_146187fe0 *a1, int32_t a2, void *a3, void *a
     bool v10, v11;
 
     v1 = *(ptr_u *)((void *)a1 + ((int64_t)a2 << 3) + 48);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v2 = a4 - 1;
         v3 = -(uint64_t)a4;
         v4 = a3 + 16;

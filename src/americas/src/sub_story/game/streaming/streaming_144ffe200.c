@@ -45,7 +45,7 @@ void sub_144ffe2b0(struct s_144ffe2b0_0 *a1, struct s_144ffe2b0_1 *a2)
     v1 = (void *)a1 + 16;
     v2 = a1->f0xc_32;
     a2->f0x0_64 = (uint64_t)v1;
-    a2->f0x8_32 = v2;
     a2->f0x18_64 = (v2 == 0 ? (uint64_t)v1 : (uint64_t)a1 + ((uint64_t)v2 << 3) + 16) - (uint64_t)a1;
+    a2->f0x8_32 = v2;
     return;
 }

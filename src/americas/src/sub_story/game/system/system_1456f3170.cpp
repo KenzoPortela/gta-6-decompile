@@ -101,7 +101,7 @@ int8_t sub_1456f3230(void *a1, uint64_t a2, struct s_141517f60_0 *a3)
     uint32_t v1;
 
     v1 = *(uint32_u *)a1;
-    if (v1 != (uint32_t)a2) {
+    if (__builtin_expect(!!(v1 != (uint32_t)a2), 0)) {
         sub_1422c6630(a1, (uint32_t)a2, a3);
         a2 = (uint32_t)a2;
     }
@@ -275,7 +275,7 @@ int32_t sub_1456f35b0(void *a1)
     uint32_t v2, v3, v4;
 
     v1 = ((struct s_140004ce0_1 *)(*(ptr_u *)a1));
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v2 = atomic_add32((uint64_t)&v1->f0x8_32, 0xffffffff);
         v3 = v2 - 1;
         if (v2 == 1) {
@@ -330,7 +330,7 @@ void sub_1456f36b0(void *a1, void *a2)
     uint64_t local_28;
 
     v1 = *(uint64_u *)a2;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         if ((uint32_t)sub_1456f35b0(a2) == 2) {
             ((struct class_14630ec90 *)((struct class_14630ec90 *)&local_28))->ctor(v1);
             sub_1406699b0(((struct s_1406699b0_0 *)(((char *)(a1)) + 408)), &local_28, VCALL(&local_28, 3)(&local_28, v1));
@@ -345,7 +345,7 @@ void *sub_1456f3710(void *a1, uint16_t a2, uint32_t a3)
     void *v4;
     uint32_t v5;
 
-    if (a3 == 0) {
+    if (__builtin_expect(!!(a3 == 0), 1)) {
         return NULL;
     }
     if (a2 == 0) {
@@ -377,7 +377,7 @@ int32_t sub_1456f3770(struct s_1456f3770_0 *a1, uint32_t a2)
     v1 = ((char *)((void *)a1)) + 352;
     sub_140c75480(((struct s_140c75480_0 *)(v1)));
     v2 = a1->f0x158_32;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         v3 = (int64_t)v2 << 3;
         v4 = 0;
         for (;;) {
@@ -415,12 +415,12 @@ void sub_1456f37e0(struct s_1456f37e0_0 *a1, uint32_t a2)
     sub_1456f39a0(a1);
     sub_14501f4a0(((struct s_1403441f0_0 *)(local_80)), 87, 1, 1, 1, 0, 255, 1, 1);
     v1 = (struct class_1461ecb10 *)sub_140b860c0(((struct s_140317be0_1 *)(local_80)));
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return;
     }
     v2 = v1->f0x24_32;
     v3 = v1->f0x18_64;
-    if (v2 < 4) {
+    if (__builtin_expect(!!(v2 < 4), 0)) {
         v4 = v2;
     } else {
         v5 = v2 >> 2;
@@ -458,7 +458,7 @@ void sub_1456f39a0(struct s_1456f39a0_0 *a1)
     uint64_t v1;
 
     v1 = a1->f0x778_64;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         sub_140bfb010(((void *)(v1)));
         a1->f0x778_64 = 0;
     }

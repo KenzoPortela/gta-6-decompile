@@ -19,7 +19,7 @@ void sub_144e34110(struct s_144e34110_0 *a1, uint64_t a2)
     struct s_144e34110_32 *v2;
 
     v1 = *(uint64_u *)(a1->f0x0_64 + 168);
-    if (v1 != (uint64_t)sub_14528ec20) {
+    if (__builtin_expect(!!(v1 != (uint64_t)sub_14528ec20), 0)) {
         if (v1 != (uint64_t)sub_140536a10) {
             ((fn_t)v1)(a1, a2, sub_140536a10); return;
         }

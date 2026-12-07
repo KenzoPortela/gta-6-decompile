@@ -16,10 +16,10 @@ void sub_1413df490(struct s_1413df490_0 *a1)
 {
     uint64_t v1, v2, v5, v9, v11;
     struct s_1413df490_32 *v3;
-    uint32_t v4, v6, v7, v8, v10;
+    int32_t v4, v6, v7, v8, v10;
     bool v12;
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 1)) {
         return;
     }
     sub_1413df5b0(a1->f0x0_64);
@@ -43,8 +43,8 @@ void sub_1413df490(struct s_1413df490_0 *a1)
     v6 = ((*(uint32_u *)(v3->f0x28_64 + ((uint64_t)v4 << 2)) & 0x7f000000) | v4) + 0x1000000;
     v7 = (v6 & 0x7f000000) != 0 ? v6 : (v4 & 0xffffff) | 0x1000000;
     v8 = atomic_add32((uint64_t)&v3->f0x10_32, 0xffffffff);
-    v9 = v7 & 0xffffff;
     v10 = v7 & 0x7f000000;
+    v9 = v7 & 0xffffff;
     for (;;) {
         *(uint32_u *)(v3->f0x28_64 + (v9 << 2)) = ((uint32_t)v5 & 0xffffff) | v10;
         v11 = atomic_cas64((uint64_t)&v3->f0x20_64, v5, ((v5 & 0xffffffff00000000) | v9) + 0x100000000);

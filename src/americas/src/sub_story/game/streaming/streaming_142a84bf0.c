@@ -108,7 +108,7 @@ void sub_142a84d40(struct s_142a84d40_0 *a1)
     void *v2, *v5, *v6, *v7, *v8, *v9, *v10, *v11, *v12, *v13, *v14, *v15, *v16, *v17, *v18, *v19, *v20;
     uint64_t v3, v4;
 
-    if (a1->f0x4_32 != 0) {
+    if (__builtin_expect(!!(a1->f0x4_32 != 0), 0)) {
         return;
     }
     v1 = a1->f0x0_32;

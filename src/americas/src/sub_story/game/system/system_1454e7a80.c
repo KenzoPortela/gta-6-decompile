@@ -22,7 +22,7 @@ void sub_1454e7a80(void *a1, uint16_t a2, void *a3)
             *(uint8_t *)a3 = 1;
             v5 = v5 & 0xffffffffffffffed;
         }
-        if ((v5 >> 60) & 1 && v1 - *(uint32_u *)(v4 + 8) >= 501) {
+        if (__builtin_expect(!!((v5 >> 60) & 1 && v1 - *(uint32_u *)(v4 + 8) >= 501), 0)) {
             v5 = (v5 & 0xcffffffffffffffb) | 4;
         }
         if ((v5 >> 61) & 1 && v1 - *(uint32_u *)(v4 + 8) >= 2001) {

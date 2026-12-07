@@ -16,7 +16,7 @@ int8_t sub_145751180(struct s_1422fec20_0 *a1, struct s_145751180_1 *a2)
     uint8_t local_1c[4];
 
     sub_14131dd20(local_1c);
-    if (((uint8_t (*)(FD_ANYARGS))VCALL(a2, 0))(a2, local_1c)   == 0) {
+    if (__builtin_expect(!!(((uint8_t (*)(FD_ANYARGS))VCALL(a2, 0))(a2, local_1c)   == 0), 0)) {
         sub_141d675f0(local_20);
         if (((uint8_t (*)(FD_ANYARGS))VCALL(a2, 0))(a2, local_20)   == 0) {
             return 0;
@@ -37,7 +37,7 @@ void sub_1457511f0(struct s_1457511f0_0 *a1, struct s_1457512b0_0 *a2)
 
     v1 = (struct s_1457511f0_32 *)a1->f0x8_64;
     v2 = v1->f0x4_32;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         sub_1405730a0(*(uint64_u *)(v1->f0x8_64 + ((uint64_t)(v2 - 1) << 3)));
         v3 = v1->f0x4_32;
     } else {

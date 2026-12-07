@@ -8,7 +8,7 @@ void sub_142355a90(uint64_t a1, struct class_1461bc4d0 *a2)
 {
     void *v1;
 
-    if (a2 != NULL) {
+    if (__builtin_expect(!!(a2 != NULL), 0)) {
         *(uint128_u *)(((char *)((void *)a2)) + 8) = 0;
         a2->vt = ((struct class_1461bc4d0_vtbl *)((void *)&g_1461bc4d0));
         v1 = ((char *)((void *)a2)) + 24;

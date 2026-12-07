@@ -13,7 +13,7 @@ void sub_1458ee4c0(void *a1, void *a2, void *a3)
 {
     uint128_t local_18;
 
-    if (a3 == NULL) {
+    if (__builtin_expect(!!(a3 == NULL), 0)) {
         VCALL(a2, 39)(a2, &local_18);
     } else {
         local_18 = *(uint128_t *)(a3 + 112);

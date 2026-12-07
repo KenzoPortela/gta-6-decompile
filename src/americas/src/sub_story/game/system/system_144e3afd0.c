@@ -12,7 +12,7 @@ void sub_144e3afd0(void *a1, uint8_t a2, uint8_t a3)
     }
     v1 = *(uint64_u *)a1;
     v2 = a2;
-    if (a3 == 4) {
+    if (__builtin_expect(!!(a3 == 4), 0)) {
         for (;;) {
             if (a2 == 4) {
                 v3 = v1;

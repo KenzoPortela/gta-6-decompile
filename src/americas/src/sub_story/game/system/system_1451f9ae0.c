@@ -21,8 +21,8 @@ int32_t sub_1451f9ae0(struct s_1451f9ae0_0 *a1, uint32_t a2, uint32_t a3, void *
         v6 = a3;
         v7 = (void *)v1->f0x8_64;
         v8 = (void *)v1->f0x18_64;
-        v9 = (void *)v1->f0x28_64;
         v10 = (void *)v1->f0x38_64;
+        v9 = (void *)v1->f0x28_64;
         v11 = 0;
         v12 = u128(0x300000002, 0x100000000);
         v13 = 0;

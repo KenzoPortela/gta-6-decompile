@@ -86,7 +86,7 @@ void *class_14647d260::vf4(void *a2, struct s_14364a350_3 *a3, uint32_t a4)
     uint8_t local_48[9];
 
     v1 = this->f0x24_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         *(uint64_u *)local_48 = 0;
         *(uint8_t *)&local_48[8] = 0;
         sub_14027f860(((struct s_140018d40_0 *)(local_48)), a4);
@@ -178,15 +178,15 @@ int8_t sub_14364a350(struct class_14647d260 *a1, void *a2, struct s_14024c4a0_0 
     uint32_t local_44;
 
     v1 = sub_140434c00(a3, a2, 1);
-    if ((uint8_t)v1 == 0) {
+    if (__builtin_expect(!!((uint8_t)v1 == 0), 0)) {
         return v1;
     }
     v2 = (struct s_14364a350_32 *)a4->f0x40_64;
     local_51 = v1;
     local_50 = (uint64_t)a4;
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 1)) {
         v3 = (struct s_14364a350_35 *)a4->f0x38_64;
-        if (v3 == NULL) {
+        if (__builtin_expect(!!(v3 == NULL), 0)) {
             return v1;
         }
         v4 = (struct s_14364a350_36 *)v3->f0x20_64;

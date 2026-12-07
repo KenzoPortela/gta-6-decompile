@@ -6,7 +6,7 @@
 
 uint64_t sub_140d75a60(uint32_t a1)
 {
-    uint16_t v1;
+    int16_t v1;
     struct s_140d75a60_32 *v2;
     uint64_t v3;
     void *v4;

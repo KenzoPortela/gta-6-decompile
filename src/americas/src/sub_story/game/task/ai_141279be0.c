@@ -23,7 +23,7 @@ uint64_t sub_141279be0(struct s_141279be0_0 *a1, uint8_t a2)
     struct s_141279d30_0 *v3;
     struct s_141279be0_34 *v4;
     uint32_t v5;
-    uint16_t v6, v8, v10;
+    int16_t v6, v8, v10;
     uint128_t v7;
     void *v9;
     uint16_t local_22;
@@ -31,21 +31,21 @@ uint64_t sub_141279be0(struct s_141279be0_0 *a1, uint8_t a2)
     v1 = (struct s_141279be0_32 *)sub_145310cd0(a1->f0x8_64);
     v2 = (struct s_141279be0_33 *)sub_144ed8740(v1->f0x9c_32);
     if (v2 != NULL) {
-        if ((uint8_t)sub_144ffea40(v2->f0x54_32) == 0 || a2 == 0) {
+        if (__builtin_expect(!!((uint8_t)sub_144ffea40(v2->f0x54_32) == 0 || a2 == 0), 0)) {
             if ((v2->f0x5c_8 & 2) != 0) {
                 sub_145461e90(v1, 1, 0);
             }
         } else {
             sub_140a9ae40(v1, 1, 0, 0);
             v3 = (struct s_141279d30_0 *)sub_1451041e0(v1->f0x9c_32);
-            if (v3 != NULL) {
+            if (__builtin_expect(!!(v3 != NULL), 0)) {
                 sub_141279d30(v3, __noarg, __noarg);
             }
         }
     }
     v4 = (struct s_141279be0_34 *)a1->f0x40_64;
     v5 = v4->f0x34_32;
-    if ((((v5 & 0x280000) == 0x80000) | (((uint8_t)v5 & 1) == 0)) == 0) {
+    if (__builtin_expect(!!((((v5 & 0x280000) == 0x80000) | (((uint8_t)v5 & 1) == 0)) == 0), 0)) {
         v6 = v4->f0xe4_16;
         __unknown("unlifted vcvtph2ps",   v6,   &v7);
         if (0.0f > as_f32((uint32_t)v7)) {
@@ -65,7 +65,7 @@ uint64_t sub_141279be0(struct s_141279be0_0 *a1, uint8_t a2)
         }
         v9 = (void *)a1 + 116;
     } else {
-        if (a1->f0x74_16 <= 2047) {
+        if (__builtin_expect(!!(a1->f0x74_16 <= 2047), 1)) {
             return (uint64_t)v4;
         }
         v9 = (void *)a1 + 116;
@@ -92,7 +92,7 @@ void sub_141279d40(struct s_141279d40_0 *a1, struct s_141279d40_1 *a2, uint64_t 
     int32_t v2;
 
     if (sub_1451042b0(a1->f0x9c_32) != 0) {
-        if (a2->f0xed_8 == 0) {
+        if (__builtin_expect(!!(a2->f0xed_8 == 0), 1)) {
             v1 = *(uint32_u *)&g_14abbef40;
             v2 = v1 - a2->f0x90_32;
             a2->f0x90_32 = v1;

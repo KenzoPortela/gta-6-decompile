@@ -45,7 +45,7 @@ void sub_1455b30d0(struct s_1455b30d0_0 *a1, float a2, float a3, float a4, uint6
     }
 L_1455b313f:
     v9 = v4 + 200.0f;
-    if (v4 - v2 > a4) {
+    if (__builtin_expect(!!(v4 - v2 > a4), 0)) {
         if (a4 > v9) {
             return;
         }

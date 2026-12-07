@@ -19,7 +19,7 @@ void sub_1414f4a60(struct class_146370c50 *a1)
     uint32_t v1;
 
     v1 = a1->f0x34_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         sub_1414f4a80(a1); return;
     }
     if (v1 == 1) {
@@ -30,7 +30,7 @@ void sub_1414f4a60(struct class_146370c50 *a1)
 
 void sub_1414f4a80(struct class_146370c50 *a1)
 {
-    uint32_t v1, v2, v6, v7, v10, v13, v17, v18;
+    int32_t v1, v2, v6, v7, v10, v13, v17, v18;
     v256_t v3, v4, v5;
     void *v8, *v19;
     uint64_t v9, v11, v12, v15;
@@ -109,8 +109,8 @@ void sub_1414f4a80(struct class_146370c50 *a1)
                     } while (v9 != v11);
                 }
             }
-            a1->f0xc70_32 = 0;
             a1->f0x50_32 = 2;
+            a1->f0xc70_32 = 0;
         } else if (v2 == 2) {
             a1->f0xc70_32 = 0;
             a1->f0x50_32 = 0;

@@ -34,7 +34,7 @@ void sub_143031c20(struct s_143031c20_0 *a1)
     uint8_t local_a8[60];
     uint8_t local_68[60];
 
-    if (*(int32_u *)&g_14ab767b8 > *(int32_u *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 4)) {
+    if (__builtin_expect(!!(*(int32_u *)&g_14ab767b8 > *(int32_u *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 4)), 0)) {
         sub_1455db8cc(&g_14ab767b8);
         if (*(uint32_u *)&g_14ab767b8 == -1) {
             *(uint64_u *)&g_14ab767a0 = 0;
@@ -56,7 +56,7 @@ void sub_143031c20(struct s_143031c20_0 *a1)
     if (v2 == NULL || (v2->f0xc7_8 & 8) == 0) {
         sub_140332520(((struct class_1462e6510 *)(a1->f0x0_64)), ((struct s_1403315c0_1 *)(local_a8)));
     } else {
-        if (*(int32_u *)&g_14ab767b8 > *(int32_u *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 4)) {
+        if (__builtin_expect(!!(*(int32_u *)&g_14ab767b8 > *(int32_u *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 4)), 0)) {
             sub_1455db8cc(&g_14ab767b8);
             if (*(uint32_u *)&g_14ab767b8 == -1) {
                 *(uint64_u *)&g_14ab767a0 = 0;
@@ -75,8 +75,8 @@ void sub_143031c20(struct s_143031c20_0 *a1)
         *(uint32_u *)&local_68[56] = 0;
         sub_1451eda70(((struct s_1403315c0_1 *)(local_68)));
         v4 = *(uint64_u *)&local_68[48];
-        v5 = *(uint128_u *)&local_68[32];
         *(v256_u *)local_a8 = *(v256_u *)local_68;
+        v5 = *(uint128_u *)&local_68[32];
         *(uint64_u *)&local_a8[48] = v4;
         v6 = *(uint32_u *)&local_68[56];
         *(uint128_u *)&local_a8[32] = v5;
@@ -111,7 +111,7 @@ void sub_143031e80(struct s_143031e80_0 *a1)
         v2 = ((struct s_140001440_34 *)(*(ptr_u *)&g_14ab56668));
         v3 = v1 & 0x1ffff;
         v4 = *(uint32_u *)(v2->f0x28_64 + ((uint64_t)v3 << 2));
-        if ((v1 ^ v4) > 0x1ffff || (v5 = v2->f0x30_32, (v4 & v5) != v5)) {
+        if (__builtin_expect(!!((v1 ^ v4) > 0x1ffff || (v5 = v2->f0x30_32, (v4 & v5) != v5)), 0)) {
             v6 = NULL;
         } else {
             v6 = (void *)(v3 * v2->f0x8_32 + v2->f0x0_64);

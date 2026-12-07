@@ -9,8 +9,8 @@ struct s_144ec8270_0 *sub_144ec8270(struct s_144ec8270_0 *a1, struct s_144ec8270
 
     a1->f0x0_64 = 0;
     a1->f0x8_32 = 0;
-    v1 = a2->f0x8_32;
     a1->f0x0_64 = a2->f0x0_64;
+    v1 = a2->f0x8_32;
     a1->f0x8_32 = v1;
     a1->f0x10_64 = (uint64_t)a3;
     a1->f0x18_64 = (uint64_t)a4;

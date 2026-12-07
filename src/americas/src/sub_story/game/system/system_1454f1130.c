@@ -15,7 +15,7 @@ void sub_1454f1130(struct s_1454f1130_0 *a1, struct s_1454f1130_1 *a2)
     struct s_1454f1130_32 *v5, *v11;
 
     v1 = a2->f0x4_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return;
     }
     v2 = (void *)a2->f0x8_64;

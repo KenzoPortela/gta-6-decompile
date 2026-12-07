@@ -11,7 +11,7 @@ int8_t class_146495c20::sub_14143a5d0()
     uint32_t v3;
 
     v1 = this->vt->vf163(this);
-    if ((uint8_t)v1 == 0) {
+    if (__builtin_expect(!!((uint8_t)v1 == 0), 0)) {
         v2 = 0;
     } else {
         v2 = 1;

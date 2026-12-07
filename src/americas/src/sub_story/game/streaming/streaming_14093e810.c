@@ -5,7 +5,7 @@
 
 int8_t sub_14093e810(struct s_14093e810_0 *a1)
 {
-    if (a1 != NULL) {
+    if (__builtin_expect(!!(a1 != NULL), 0)) {
         return a1->f0x4e6_8 & 1;
     }
     return 0;

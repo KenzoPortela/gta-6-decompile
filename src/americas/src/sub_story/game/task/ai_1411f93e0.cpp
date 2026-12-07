@@ -21,7 +21,7 @@ void sub_1411f93e0(void)
     struct s_1411f93e0_32 *v3;
     float v4, v7;
     uint128_t v5;
-    uint32_t v6;
+    int32_t v6;
     int32_t v8;
     uint128_t local_38;
 

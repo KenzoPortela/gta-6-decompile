@@ -16,7 +16,7 @@ void class_1466792b0::vf2(struct s_140014c20_0 *a2)
     void *v9, *v13, *v20;
 
     v1 = a2->f0x8_32;
-    if (v1 == 0x10004) {
+    if (__builtin_expect(!!(v1 == 0x10004), 0)) {
         v2 = this->f0x28_8;
         if ((v2 & 0xb) != 0) {
             if ((v2 & 1) != 0) {
@@ -26,7 +26,7 @@ void class_1466792b0::vf2(struct s_140014c20_0 *a2)
             v4 = (struct s_145122590_33 *)v3->f0x28_64;
             v5 = v4->f0x18_8;
             v6 = v5;
-            if ((v2 & 2) != 0) {
+            if (__builtin_expect(!!((v2 & 2) != 0), 0)) {
                 v4->f0x18_8 = v5 & 0xfd;
             }
             v7 = (v2 & 8) == 0 ? (uint32_t)((v2 >> 2) & 1) : 2;
@@ -77,7 +77,7 @@ void class_1466792b0::vf2(struct s_140014c20_0 *a2)
         v4 = (struct s_145122590_33 *)v16->f0x28_64;
         v17 = v4->f0x18_8;
         v6 = v17;
-        if ((v15 & 2) != 0) {
+        if (__builtin_expect(!!((v15 & 2) != 0), 0)) {
             v4->f0x18_8 = v17 & 0xfd;
         }
         v18 = (v15 & 8) == 0 ? (uint32_t)((v15 >> 2) & 1) : 2;

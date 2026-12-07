@@ -11,7 +11,7 @@ void *sub_145eaf440(struct s_145eaf440_0 *a1, void *a2, struct s_145eaf440_2 *a3
 
     v1 = a3->f0x8_32;
     v2 = *(uint32_u *)(a1->f0x90_64 + ((uint64_t)(v1 % a1->f0x98_32) << 2));
-    if (v2 == -1) {
+    if (__builtin_expect(!!(v2 == -1), 1)) {
         v3 = 0x3fffff;
         *(uint32_u *)a2 = v3;
         return a2;
@@ -22,7 +22,7 @@ void *sub_145eaf440(struct s_145eaf440_0 *a1, void *a2, struct s_145eaf440_2 *a3
         v6 = v4 + (uint64_t)v5 * 12;
         if (*(uint32_u *)v6 == v1) break;
         v7 = *(uint32_u *)(v6 + 8);
-        if (v7 == -1) {
+        if (__builtin_expect(!!(v7 == -1), 1)) {
             v3 = 0x3fffff;
             *(uint32_u *)a2 = v3;
             return a2;

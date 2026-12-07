@@ -84,8 +84,8 @@ struct s_145bbb740_0 *sub_145bbb740(struct s_145bbb740_0 *a1)
     *(v256_u *)&a1->f0x10_64 = v256(0, 0, 0, 0);
     v2 = (void *)a1 + 64;
     *(v256_u *)v2 = v256(0, 0, 0, 0);
-    a1->f0x60_64 = 0x1ffff0001ffff;
     a1->f0x68_32 = 0x1ffff;
+    a1->f0x60_64 = 0x1ffff0001ffff;
     a1->f0x70_64 = 0;
     *(v256_u *)((void *)a1 + 128) = v256(0, 0, 0, 0);
     *(v256_u *)((void *)a1 + 148) = v256(0, 0, 0, 0);
@@ -202,8 +202,8 @@ struct s_145bbb740_0 *sub_145bbb740(struct s_145bbb740_0 *a1)
     a1->f0x10_64 = (uint64_t)v4;
     a1->f0x18_64 = (uint64_t)&a1->f0x60_64;
     *(v256_u *)v4 = v1;
-    *(v256_u *)v2 = v3;
     a1->f0x4_32 = 0;
+    *(v256_u *)v2 = v3;
     a1->f0x8_32 = 0;
     return a1;
 }

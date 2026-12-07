@@ -397,7 +397,7 @@ void sub_1423fb810(void)
     sub_1423fb890();
     *(ptr_u *)&g_149e711e0 = (void *)&g_146187b70;
     v1 = *(uint16_u *)&g_149e711f2;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return;
     }
     v2 = *(ptr_u *)&g_149e711e8;
@@ -440,7 +440,7 @@ struct class_146187b70 *class_146187b70::deleting_dtor_2(uint64_t a2)
             v5 = ((char *)(v2)) + v4;
             if (*(uint16_u *)(((char *)(v5)) + 10) == 0) goto continue_b3;
             v6 = *(uint64_u *)v5;
-            if (v6 != 0) {
+            if (__builtin_expect(!!(v6 != 0), 0)) {
                 sub_144d9c130(v6);
                 a2 = (uint32_t)a2;
             }

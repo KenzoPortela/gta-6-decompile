@@ -23,7 +23,7 @@ uint64_t class_14632de90::vf4(struct s_140095400_0 *a2, uint32_t a3)
         v5 = *(uint64_u *)(a2->f0x8_64 + ((uint64_t)a3 << 3));
         v6 = (uint32_t)v3 << 3;
         do {
-            if ((~v_sext32to64x2((uint64_t)v_eq32x4((uint128_t)*(uint64_u *)v2, v5)) & v_eq32x4(__clobbered_xmm1, __clobbered_xmm1) & u128(0x8000000000000000, 0x8000000000000000)) == 0) {
+            if (__builtin_expect(!!((~v_sext32to64x2((uint64_t)v_eq32x4((uint128_t)*(uint64_u *)v2, v5)) & v_eq32x4(__clobbered_xmm1, __clobbered_xmm1) & u128(0x8000000000000000, 0x8000000000000000)) == 0), 0)) {
                 return (v2 & 0xffffffffffffff00) | (uint8_t)(v2 != (uint64_t)v4);
             }
             v2 = v2 + 8;

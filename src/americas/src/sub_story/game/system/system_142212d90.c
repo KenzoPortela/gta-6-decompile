@@ -67,7 +67,7 @@ int8_t sub_142212d90(struct s_142212d90_0 *a1, uint128_t a2, uint8_t a3)
         }
     } else {
         v15 = a1->f0x20_f32;
-        if (a1->f0x4c_32 != 0) {
+        if (__builtin_expect(!!(a1->f0x4c_32 != 0), 0)) {
             v8 = (uint128_t)as_u32(v15);
         } else {
             v8 = v_select32x4((uint128_t)(uint32_t)-(int32_t)(v15 != 0.0f), (uint128_t)as_u32(v15), insert128(0x3f800000, as_u32(1.0f / a1->f0x1c_f32), 0, 32));

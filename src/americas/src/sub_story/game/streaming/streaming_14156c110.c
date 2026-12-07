@@ -15,7 +15,7 @@ void sub_14156c110(struct class_14667a960 *a1)
     a1->f0x38_8 = v1 & 0xfe;
     v2 = a1->f0x30_16;
     v3 = (void *)a1->f0x28_64;
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 1)) {
         a1->f0x38_8 = v1 | 1;
         ((void (*)(FD_ANYARGS))sub_14156c170)(v3, v2, __noarg); return;
     }

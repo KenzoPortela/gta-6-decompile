@@ -13,7 +13,7 @@ struct s_142fcecc0_16 *sub_142fcecc0(struct s_142fcecc0_0 *a1)
         v1->f0x54_8 = 1;
     }
     v2 = (struct s_142fcecc0_16 *)a1->f0x2f8_64;
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 0)) {
         v2->f0x54_8 = 0;
     }
     return v2;

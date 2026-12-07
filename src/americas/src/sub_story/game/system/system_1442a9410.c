@@ -15,7 +15,7 @@ int8_t sub_1442a9410(void *a1, uint8_t a2)
         v4 = (v2 & 0xef) | (a2 << 4);
         v3 = v4;
         *(uint8_t *)v1 = v4;
-        if (a2 != 0) {
+        if (__builtin_expect(!!(a2 != 0), 0)) {
             v5 = a1 + 516;
             *(uint8_t *)v5 = *(uint8_t *)v5 | 0x20;
         }

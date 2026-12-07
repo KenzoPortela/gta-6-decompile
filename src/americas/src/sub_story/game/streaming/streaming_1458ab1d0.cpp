@@ -11,7 +11,7 @@ uint64_t class_1465bc570::vf1()
 
     v1 = this->sub_1458ab210();
     v2 = this->f0x14_32;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         v3 = (void *)this->f0x18_64;
         v4 = (uint64_t)v2 << 3;
         v5 = 0;

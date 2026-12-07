@@ -28,7 +28,7 @@ void class_1462fd890::sub_1456dd530()
         this->f0xc_16 = 0xffff;
     }
     v2 = (void *)this->f0x10_64;
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 0)) {
         v3 = this->f0x18_64;
         if (v3 != -1) {
             VCALL(v2, 18)(v2, v3);
@@ -66,7 +66,7 @@ void sub_1456dd5f0(struct s_1456dd5f0_0 *a1, uint16_t a2)
     uint64_t v2;
 
     v1 = atomic_add16((uint64_t)&a1->f0x2_16, 0xffff);
-    if (a2 < 1000) {
+    if (__builtin_expect(!!(a2 < 1000), 0)) {
         v2 = ((uint32_t)a2 << 3) + a1->f0x10_64;
     } else {
         v2 = ((uint64_t)((uint32_t)a2 - 1000) << 3) + a1->f0x20_64;

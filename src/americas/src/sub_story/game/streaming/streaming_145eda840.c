@@ -7,7 +7,7 @@ int8_t sub_145eda840(uint64_t a1)
     uint8_t v1;
 
     v1 = 1;
-    if ((uint32_t)(a1 - 332) >= 2) {
+    if (__builtin_expect(!!((uint32_t)(a1 - 332) >= 2), 0)) {
         if ((uint32_t)a1 != 574 && (uint32_t)a1 != 670) {
             v1 = 0;
         }

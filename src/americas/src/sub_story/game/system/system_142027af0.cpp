@@ -7,7 +7,7 @@ uint64_t class_14641a9b0::vf1()
     uint64_t v1, v2;
     void *v3;
 
-    if (this->f0x14_32 == 0) {
+    if (__builtin_expect(!!(this->f0x14_32 == 0), 0)) {
         v1 = 0;
     } else {
         v2 = 0;

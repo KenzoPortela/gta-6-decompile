@@ -42,7 +42,7 @@ void *sub_142b31490(uint32_t a1, uint8_t a2)
                 v15 = (uint64_t)(v13 & 0xf) * 112 + ((uint64_t)v3 + (uint64_t)(v14 >> 4) * 1808);
                 v16 = (uint64_t)*(uint32_u *)(v15 + 108) - 1;
                 do {
-                    if ((int32_t)v16 < 0) {
+                    if (__builtin_expect(!!((int32_t)v16 < 0), 1)) {
                         return NULL;
                     }
                     v17 = (void *)(*(uint64_u *)(v15 + 112) + (uint64_t)((uint32_t)v16 & 0x7fffffff) * 12);

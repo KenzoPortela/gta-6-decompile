@@ -12,7 +12,7 @@ void sub_143064f90(struct s_143064f90_0 *a1, struct s_143064f90_1 *a2)
 
     v1 = a2->f0x0_64;
     v2 = a2->f0x8_64;
-    if (((v2 != 0) & (v1 != 0)) != 1) {
+    if (__builtin_expect(!!(((v2 != 0) & (v1 != 0)) != 1), 0)) {
         return;
     }
     v3 = a1->f0x4_32;

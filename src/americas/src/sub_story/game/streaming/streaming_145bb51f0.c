@@ -10,8 +10,8 @@ void sub_145bb51f0(struct s_145bb51f0_0 *a1, struct s_145bb51f0_1 *a2, struct s_
     void *v5;
 
     v1 = a2->f0x4_32;
-    if (v1 < 8192) {
-        if (a1 != NULL) {
+    if (__builtin_expect(!!(v1 < 8192), 0)) {
+        if (__builtin_expect(!!(a1 != NULL), 0)) {
             a1->f0x4_32 = a1->f0x4_32 & 0x1fff;
             v2 = sub_145bb5270(a2);
         } else {
@@ -41,7 +41,7 @@ int32_t sub_145bb5270(void *a1)
     for (;;) {
         v2 = *(uint32_u *)(a1 + 4);
         v3 = (uint32_t)v1 + 8;
-        if (v2 <= 8191) {
+        if (__builtin_expect(!!(v2 <= 8191), 0)) {
             v4 = (uint64_t)((v2 >> 5) & 0x3f) << 2;
             v5 = (uint64_t)(v2 & 0x1f) << 2;
             v1 = (uint32_t)((uint32_t)(v3 + v4) + v5);

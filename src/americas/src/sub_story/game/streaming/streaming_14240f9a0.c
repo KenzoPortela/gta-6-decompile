@@ -7,14 +7,14 @@ uint64_t sub_14240f9a0(void *a1, uint32_t a2, void *a3)
 {
     uint64_t v1;
 
-    if (a2 == 0x528d1c36) {
+    if (__builtin_expect(!!(a2 == 0x528d1c36), 0)) {
         *(uint32_u *)a3 = 13;
         v1 = (uint64_t)a1 + 24;
     } else if (a2 == 0xcfb4c9fe) {
         *(uint32_u *)a3 = 13;
         v1 = (uint64_t)a1 + 16;
     } else {
-        if (a2 != 0x812d3ec0) {
+        if (__builtin_expect(!!(a2 != 0x812d3ec0), 0)) {
             return sub_14240a0d0(a1, a2, a3);
         }
         *(uint32_u *)a3 = 3;

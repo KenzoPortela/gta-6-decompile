@@ -22,7 +22,7 @@ void class_1465b8210::sub_1456e1cd0(uint32_t a2)
     v4 = (void *)(v3 + 4);
     *(uint8_t *)v4 = 0;
     v5 = *(uint16_u *)(v2 + 30);
-    if (v5 == 0) {
+    if (__builtin_expect(!!(v5 == 0), 1)) {
         return;
     }
     v6 = *(ptr_u *)v2;
@@ -33,7 +33,7 @@ void class_1465b8210::sub_1456e1cd0(uint32_t a2)
         v10 = (uint64_t)v5 - 1;
         for (;;) {
             v11 = *(float_u *)v9;
-            if (as_f32((uint32_t)v8) > v11) {
+            if (__builtin_expect(!!(as_f32((uint32_t)v8) > v11), 0)) {
                 v8 = (uint128_t)as_u32(v11);
                 v7 = *(uint128_t *)(((char *)(v9)) - 28);
             }

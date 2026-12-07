@@ -27,7 +27,7 @@ uint64_t sub_145849df0(void *a1, uint64_t a2, uint32_t a3, struct class_146561a8
     v1 = (uint64_t)((a3 >> 17) & 0x1f) * 568;
     v2 = v1 + (uint64_t)g_14abbf3c4;
     v3 = *(uint32_u *)v2;
-    if (v3 != 0) {
+    if (__builtin_expect(!!(v3 != 0), 0)) {
         v4 = *(uint8_t *)(g_14abbf414 + v1);
         if (v4 != 255) {
             if (*(uint16_u *)(*(uint64_u *)(g_14abbf3d0 + v1) + ((uint64_t)(v3 * (a3 & 0x1ffff) + v4) << 1)) != 0xffff) {

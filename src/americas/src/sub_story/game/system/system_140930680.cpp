@@ -23,11 +23,11 @@ int32_t sub_140930690(struct s_140930690_0 *a1)
 
     v1 = (struct s_140930690_32 *)a1->f0x0_64;
     v2 = v1->f0x0_32;
-    if (v2 > 0) {
+    if (__builtin_expect(!!(v2 > 0), 0)) {
         v3 = 0;
         v4 = v2;
         for (;;) {
-            if ((uint8_t)sub_144da9e30(v1->f0x8_64, a1->f0x8_32, v3) == 0) {
+            if (__builtin_expect(!!((uint8_t)sub_144da9e30(v1->f0x8_64, a1->f0x8_32, v3) == 0), 0)) {
                 v5 = (struct s_140930820_0 *)a1->f0x10_64;
                 sub_140930820(v5, ((void *)(sub_144e3f0d0(a1, v3))));
                 v1 = (struct s_140930690_32 *)a1->f0x0_64;
@@ -39,7 +39,7 @@ int32_t sub_140930690(struct s_140930690_0 *a1)
         }
     }
     v7 = v1->f0x8_64;
-    if (v7 != 0) {
+    if (__builtin_expect(!!(v7 != 0), 0)) {
         sub_144d9c130(v7);
         v1 = (struct s_140930690_32 *)a1->f0x0_64;
     }

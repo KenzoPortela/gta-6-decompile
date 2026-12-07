@@ -26,11 +26,11 @@ void sub_141b37710(struct s_141b37710_0 *a1, struct s_141b37710_1 *a2)
     if ((uint8_t)sub_141b37940(v1, v2, a2) != 0) {
         return;
     }
-    if (v1 == a1->f0x18_32) {
+    if (__builtin_expect(!!(v1 == a1->f0x18_32), 0)) {
         v3 = (v1 > 1 ? v1 >> 1 : 1) + v1;
         v2 = (struct s_141b37710_32 *)sub_144d9c140(8, ((uint64_t)v3 << 4) + ((uint64_t)v3 << 5));
         v4 = a1->f0x1c_32;
-        if (v4 != 0) {
+        if (__builtin_expect(!!(v4 != 0), 0)) {
             v5 = (struct s_141b37710_32 *)a1->f0x20_64;
             v6 = (uint64_t)v4 * 48 + (uint64_t)v5;
             v7 = v2;
@@ -44,7 +44,7 @@ void sub_141b37710(struct s_141b37710_0 *a1, struct s_141b37710_1 *a2)
                 *(uint128_u *)&v7->f0x20_32 = 0;
                 v9 = v8->f0x24_32;
                 v10 = v8->f0x20_32;
-                if ((((v10 & 0xfffffff) == 0) & (v9 != 0)) == 1) {
+                if (__builtin_expect(!!((((v10 & 0xfffffff) == 0) & (v9 != 0)) == 1), 0)) {
                     local_68 = v6;
                     local_60 = v4;
                     local_70 = (uint64_t)&v7->f0x20_32;
@@ -149,7 +149,7 @@ int8_t sub_141b37940(uint32_t a1, void *a2, struct s_141b37940_2 *a3)
         v17 = 1;
         v18 = *(float_u *)(v5 + 12);
         v19 = f32_unordered(v16, v18);
-        if (!f32_lessgreater(v16, v18) && !v19) {
+        if (__builtin_expect(!!(!f32_lessgreater(v16, v18) && !v19), 1)) {
             return v17;
         }
     continue_141b37976:

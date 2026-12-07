@@ -11,7 +11,7 @@ int8_t sub_1455b3d10(struct s_1455b3d10_0 *a1)
 
     v1 = a1->f0xa8_8;
     v2 = v1;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return v2;
     }
     v3 = a1->f0x24_32;

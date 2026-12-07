@@ -6,7 +6,7 @@
 
 int8_t class_1463100a0::vf20()
 {
-    if (this->f0x1e3_8 == 1) {
+    if (__builtin_expect(!!(this->f0x1e3_8 == 1), 0)) {
         return sub_144f82050((uint16_t)this->f0x148_32);
     }
     return 1;

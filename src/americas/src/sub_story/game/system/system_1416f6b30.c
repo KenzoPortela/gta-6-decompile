@@ -21,7 +21,7 @@ void sub_1416f6b30(struct s_145091e40_0 *a1, struct s_1416f6b30_1 *a2)
 
 void sub_1416f6b80(void *a1)
 {
-    if ((*(uint8_t *)(a1 + 344) & 2) != 0) {
+    if (__builtin_expect(!!((*(uint8_t *)(a1 + 344) & 2) != 0), 1)) {
         if (*(uint8_t *)(a1 + 277) != 1 || (*(uint8_t *)(a1 + 278) & 1) != 0) {
             sub_140a04d20(a1 + 208); return;
         }

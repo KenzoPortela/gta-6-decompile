@@ -11,7 +11,7 @@ int32_t sub_14147b960(struct s_14147b960_0 *a1, uint32_t a2)
     uint32_t v9;
 
     v1 = a1->f0x10_16;
-    if (a1->f0x0_8 == 0) {
+    if (__builtin_expect(!!(a1->f0x0_8 == 0), 0)) {
         if (v1 == 0) {
             return 0xffffffff;
         }

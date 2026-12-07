@@ -12,7 +12,7 @@ uint64_t sub_1455aa5f0(uint64_t a1, void *a2)
     v3 = (a1 + (uint64_t)v1 - 1) & v2;
     v4 = ((uint64_t)v1 + 7) & v2;
     v5 = (v3 > v4 ? v3 : v4) - 1;
-    if (v5 < 32) {
+    if (__builtin_expect(!!(v5 < 32), 0)) {
         return v5 >> 3;
     }
     v6 = ((uint64_t)v1 + 47) & v2;

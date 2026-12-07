@@ -15,7 +15,7 @@ void sub_141ba7a80(void *a1, uint16_t a2)
     v2 = 0;
     do {
         v3 = a1 + v2;
-        if (*(uint16_u *)(v3 + 18) != 0) {
+        if (__builtin_expect(!!(*(uint16_u *)(v3 + 18) != 0), 0)) {
             sub_145507240(*(uint64_u *)(v3 + 8));
         }
         v2 = v2 + 24;

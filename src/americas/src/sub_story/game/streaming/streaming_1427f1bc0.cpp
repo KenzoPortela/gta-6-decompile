@@ -86,7 +86,7 @@ void sub_1427f1c00(struct s_1427f1c00_0 *a1)
     }
     v13 = (struct s_1427f1c00_39 *)atomic_cas64((uint64_t)&a1->f0xbf0_64, (uint64_t)v12, 0);
     v14 = v12 == v13;
-    if ((uint64_t)v12 != (v14 ? (uint64_t)v12 : (uint64_t)v13)) {
+    if (__builtin_expect(!!((uint64_t)v12 != (v14 ? (uint64_t)v12 : (uint64_t)v13)), 1)) {
         ((struct class_1463153c0 *)((struct class_1463153c0 *)a1))->dtor(); return;
     }
     v15 = ((char *)((void *)a1)) + 3024;

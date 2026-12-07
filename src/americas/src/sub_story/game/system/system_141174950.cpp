@@ -258,7 +258,7 @@ void class_1465441a0::sub_141174950()
         *(ptr_u *)&local_f1[81] = (void *)sub_140004380;
         sub_141175850(v16, ((struct s_14006be10_32 *)(local_100)));
     } else {
-        if (v5 != NULL) {
+        if (__builtin_expect(!!(v5 != NULL), 0)) {
             if ((uint8_t)sub_1409014c0(v5, 0) != 0) {
                 this->f0x4d7_8 = 1;
                 this->f0x4cb_8 = (uint8_t)sub_141175780(*(uint32_u *)(v5->f0x10_64 + 44), v5->f0xfc_32);
@@ -376,7 +376,7 @@ void *sub_1411756d0(uint32_t a1, uint32_t a2)
     void *v2;
 
     v1 = sub_141175710(a1, a2);
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         v2 = NULL;
     } else {
         v2 = (void *)(((uint8_t (*)(FD_ANYARGS))VCALL(v1, 8))(v1, 0x4e711233)   != 0 ? v1 : 0);
@@ -389,7 +389,7 @@ uint64_t sub_141175710(uint32_t a1, uint32_t a2)
     struct s_141175750_0 *v1;
 
     v1 = (struct s_141175750_0 *)sub_144fcff50(a1);
-    if (((a2 == 0) | (v1 == NULL)) != 0) {
+    if (__builtin_expect(!!(((a2 == 0) | (v1 == NULL)) != 0), 0)) {
         return 0;
     }
     return sub_141175750(v1, a2);
@@ -429,7 +429,7 @@ uint64_t sub_1411757b0(struct s_1411757b0_0 *a1, struct s_1411757b0_1 *a2, uint6
 {
     uint64_t v1, v2, v3;
 
-    if ((uint64_t)a1 + 136 == (uint64_t)a2) {
+    if (__builtin_expect(!!((uint64_t)a1 + 136 == (uint64_t)a2), 0)) {
         v1 = a2->f0x60_64;
     } else {
         v2 = a1->f0xe8_64;
@@ -445,7 +445,7 @@ uint64_t sub_1411757b0(struct s_1411757b0_0 *a1, struct s_1411757b0_1 *a2, uint6
         v1 = a2->f0x60_64;
         a1->f0xe8_64 = v1;
     }
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         return v1;
     }
     return ((fn_t)v1)(((uint64_t)a2 + 15) & 0xfffffffffffffff0);
@@ -455,7 +455,7 @@ void sub_141175850(struct s_141175850_0 *a1, struct s_141175850_1 *a2)
 {
     uint64_t v1, v2, v3;
 
-    if ((uint64_t)a1 + 32 == (uint64_t)a2) {
+    if (__builtin_expect(!!((uint64_t)a1 + 32 == (uint64_t)a2), 0)) {
         v1 = a2->f0x60_64;
     } else {
         v2 = a1->f0x80_64;

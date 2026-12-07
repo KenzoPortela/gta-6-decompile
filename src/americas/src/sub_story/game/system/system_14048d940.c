@@ -11,7 +11,7 @@ struct s_14048d940_16 *sub_14048d940(struct s_14048d940_0 *a1, uint32_t a2)
     uint16_t v2;
     uint128_t v3, v8;
     uint32_t v4;
-    uint64_t v5, v6, v10, v13, v14, v16, v18, v19;
+    int64_t v5, v6, v10, v13, v14, v16, v18, v19;
     v256_t v7, v9, v11, v12, v15, v17, v20, v21;
 
     v1 = *(ptr_u *)(*(uint64_u *)&g_14a943ac0 + ((uint64_t)a1->f0x12_16 << 3) - 8);

@@ -12,7 +12,7 @@ void sub_14131a270(struct s_14131a270_0 *a1, struct s_14006dc20_1 *a2)
     uint64_t v2;
 
     v1 = (uint32_t)a1->f0x10_16 & 0x1f80;
-    if (v1 != 2432) {
+    if (__builtin_expect(!!(v1 != 2432), 0)) {
         if (v1 == 5632) {
             v2 = sub_144ec54f0(a1, a2);
         } else {

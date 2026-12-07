@@ -7,7 +7,7 @@
 uint64_t class_146325880::vf5(struct s_140007b80_0 *a2)
 {
     uint64_t v1, v2, v3, v4, v5, v6, v7, v8, v9, v10, v16, v17, v18, v19, v20, v23, v24;
-    uint32_t v11, v13, v14, v15;
+    int32_t v11, v13, v14, v15;
     void *v12, *v21;
     int32_t v22;
     bool v25;

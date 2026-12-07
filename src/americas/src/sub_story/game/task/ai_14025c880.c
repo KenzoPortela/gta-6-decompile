@@ -9,7 +9,7 @@ float sub_14025c880(struct s_14025c880_0 *a1)
 {
     struct s_14025c880_32 *v1;
 
-    if (a1 != NULL) {
+    if (__builtin_expect(!!(a1 != NULL), 0)) {
         v1 = (struct s_14025c880_32 *)a1->f0x28_64;
         if (v1 != NULL) {
             return sub_144e552d0((uint8_t)v1->f0xc4_32);

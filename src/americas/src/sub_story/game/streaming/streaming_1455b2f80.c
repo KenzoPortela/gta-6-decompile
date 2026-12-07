@@ -7,11 +7,11 @@ void sub_1455b2f80(struct s_1455b2f80_0 *a1)
 {
     uint32_t v1, v3;
     uint64_t v2, v5, v7, v12, v13, v14, v15, v16;
-    uint16_t v4, v9;
+    int16_t v4, v9;
     void *v6, *v8, *v10, *v11;
 
     v1 = a1->f0x328_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         a1->f0x328_32 = 0;
         return;
     }
@@ -19,7 +19,7 @@ void sub_1455b2f80(struct s_1455b2f80_0 *a1)
     v3 = v1;
     for (;;) {
         v4 = a1->f0x18_16;
-        if (v4 != 0) {
+        if (__builtin_expect(!!(v4 != 0), 0)) {
             v5 = *(uint64_u *)((void *)a1 + (v2 << 3) + 552);
             v6 = (void *)a1->f0x10_64;
             v7 = 0;

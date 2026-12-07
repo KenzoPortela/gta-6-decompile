@@ -10,7 +10,7 @@ void sub_141f795b0(struct s_141f795b0_0 *a1, uint64_t a2, uint64_t a3, uint32_t 
     struct s_141f795b0_32 *v2;
 
     v1 = a5;
-    if (a2 == 0 || a3 == 0) {
+    if (__builtin_expect(!!(a2 == 0 || a3 == 0), 0)) {
         return;
     }
     v2 = (struct s_141f795b0_32 *)a1->f0x8_64;

@@ -9,7 +9,7 @@
 
 uint64_t sub_1451d0d80(struct s_1451d0d80_0 *a1, uint8_t a2)
 {
-    if (a1 == NULL || a1->f0x30_8 != 4) {
+    if (__builtin_expect(!!(a1 == NULL || a1->f0x30_8 != 4), 1)) {
         return 0;
     }
     return sub_1451d0dd0(sub_144fa4cb0(*(uint64_u *)&g_14ab7f650, a1, 0), a2);

@@ -30,13 +30,13 @@ void sub_141fc5960(struct s_141fc5960_0 *a1, uint32_t a2, void *a3, void *a4, ui
         v7 = (uint32_t)1 << ((uint8_t)a2 & 0x1f);
         for (;;) {
             v8 = *(ptr_u *)v4;
-            if ((*(uint32_u *)((void *)v8 + (v5 << 2) + 8) & v7) != 0) {
+            if (__builtin_expect(!!((*(uint32_u *)((void *)v8 + (v5 << 2) + 8) & v7) != 0), 0)) {
                 v9 = *(uint32_u *)(VCALL(v8, 5)(v8)   + 104);
                 if (v9 == 0x1e674152) {
                     *(ptr_u *)v2 = v8;
                     return;
                 }
-                if (v9 == 0x4fc99593) {
+                if (__builtin_expect(!!(v9 == 0x4fc99593), 1)) {
                     v1 = a4;
                     *(ptr_u *)v1 = v8;
                     return;

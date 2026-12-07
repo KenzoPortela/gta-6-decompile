@@ -20,13 +20,13 @@ uint64_t sub_145b5f290(void *a1)
     if ((uint32_t)_stricmp(a1, "console") == 0) {
         return v2;
     }
-    if ((uint32_t)_stricmp(a1, "tool") == 0) {
+    if (__builtin_expect(!!((uint32_t)_stricmp(a1, "tool") == 0), 0)) {
         v2 = 0;
     } else {
-        if ((uint32_t)_stricmp(a1, "64bit") == 0) {
+        if (__builtin_expect(!!((uint32_t)_stricmp(a1, "64bit") == 0), 0)) {
             return sub_14528fa50(122);
         }
-        if ((uint32_t)_stricmp(a1, "32bit") == 0) {
+        if (__builtin_expect(!!((uint32_t)_stricmp(a1, "32bit") == 0), 0)) {
             v3 = sub_14528fa50(122);
             v2 = ((uint64_t)(uint32_t)v3 & 0xffffffffffffff00) | ((uint8_t)v3 ^ 1);
         } else {

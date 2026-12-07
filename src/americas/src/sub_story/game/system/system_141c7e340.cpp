@@ -24,7 +24,7 @@ void class_1465e8530::dtor()
         VCALL(v1, 0)(v1, 1);
     }
     v2 = (void *)this->f0x58_64;
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 0)) {
         VCALL(v2, 0)(v2, 1);
     }
     v3 = (void *)this->f0x60_64;

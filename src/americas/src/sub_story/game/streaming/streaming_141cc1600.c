@@ -7,7 +7,7 @@ void sub_141cc1600(struct s_141cc1600_0 *a1)
 {
     uint64_t v1, v2;
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 1)) {
         return;
     }
     v1 = a1->f0x2c8_64;

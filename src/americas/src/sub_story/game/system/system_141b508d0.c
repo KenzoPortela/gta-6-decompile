@@ -34,13 +34,13 @@ void sub_141b508d0(struct s_141b508d0_0 *a1, uint32_t a2)
         }
         v5 = *(uint8_t *)&local_40[40];
         if ((v5 & 1) == 0) {
-            *(uint8_t *)&local_40[40] = v5 | 1;
             v1 = *(ptr_u *)&local_40[8];
+            *(uint8_t *)&local_40[40] = v5 | 1;
         } else {
             v6 = *(ptr_u *)&local_40[8];
             if (v6 == NULL) {
                 v7 = *(uint64_u *)&local_40[16];
-                if (((((uint8_t)v7 & 1) == 0) | (v7 < 2)) != 0) {
+                if (__builtin_expect(!!(((((uint8_t)v7 & 1) == 0) | (v7 < 2)) != 0), 0)) {
                     v1 = NULL;
                     continue;
                 }

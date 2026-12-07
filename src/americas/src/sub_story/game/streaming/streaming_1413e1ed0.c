@@ -70,7 +70,7 @@ uint64_t sub_1413e1f80(struct s_1413e1f80_0 *a1, uint32_t a2, struct s_1413e1f80
     local_28 = rbx;
     local_58 = a4;
     sub_144f61f00(&local_78);
-    if (local_78 == a1->f0x348_32) {
+    if (__builtin_expect(!!(local_78 == a1->f0x348_32), 0)) {
         if (a1->f0x344_8 == 3) {
             __chkstk();
             if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) != 0) {
@@ -80,7 +80,7 @@ uint64_t sub_1413e1f80(struct s_1413e1f80_0 *a1, uint32_t a2, struct s_1413e1f80
                 v1 = (struct s_1413e1f80_2 *)__clobbered_r8;
                 a4 = __clobbered_r9;
             }
-            if ((int32_t)a2 < 0) {
+            if (__builtin_expect(!!((int32_t)a2 < 0), 0)) {
                 v2 = *(uint64_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5232) + ((a2 & 0xf) << 6);
                 v1 = (struct s_1413e1f80_2 *)(uint64_t)(((a2 >> 4) & 0xffff) * *(uint32_u *)(v2 + 5532));
                 v3 = *(uint64_u *)((void *)v1 + *(uint64_u *)(v2 + 5520)) & 0xffffffffffffff;
@@ -90,8 +90,8 @@ uint64_t sub_1413e1f80(struct s_1413e1f80_0 *a1, uint32_t a2, struct s_1413e1f80
             v4 = local_58;
             *(ptr_u *)local_40 = local_f8;
             *(ptr_u *)&local_40[8] = &local_78;
-            *(uint64_u *)&local_40[16] = 0x400000002;
             v5 = a3->f0x50_64;
+            *(uint64_u *)&local_40[16] = 0x400000002;
             if (v5 != 0) {
                 ((fn_t)v5)(((uint64_t)a3 + 15) & 0xfffffffffffffff0, local_40, v1, a4, v3, v4);
             }
@@ -100,7 +100,7 @@ uint64_t sub_1413e1f80(struct s_1413e1f80_0 *a1, uint32_t a2, struct s_1413e1f80
         }
     }
     v6 = a3->f0x58_64;
-    if (v6 != 0) {
+    if (__builtin_expect(!!(v6 != 0), 0)) {
         ((fn_t)v6)((uint64_t)local_d1 & 0xfffffffffffffff0, ((uint64_t)a3 + 15) & 0xfffffffffffffff0);
     }
     *(uint64_u *)&local_d1[65] = a3->f0x50_64;
@@ -109,7 +109,7 @@ uint64_t sub_1413e1f80(struct s_1413e1f80_0 *a1, uint32_t a2, struct s_1413e1f80
     sub_140aec460(a1, a2, &local_58, 1, 0, local_e0);
 L_b3:
     v7 = a3->f0x60_64;
-    if (v7 != 0) {
+    if (__builtin_expect(!!(v7 != 0), 0)) {
         v7 = ((fn_t)v7)(((uint64_t)a3 + 15) & 0xfffffffffffffff0);
     }
     return v7;

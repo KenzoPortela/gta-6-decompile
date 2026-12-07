@@ -155,7 +155,7 @@ uint64_t class_1465c74d0::vf4()
     uint64_t local_38;
 
     v1 = (struct s_14430ba70_32 *)this->f0x10_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         this->f0x38_64 = 0;
         return (uint64_t)v1;
     }
@@ -228,8 +228,8 @@ uint64_t sub_14430bbb0(struct class_1465c74d0 *a1, uint8_t a2)
             *(ptr_u *)local_40 = v1;
             *(ptr_u *)local_30 = local_40;
             *(uint8_t *)&local_40[8] = a2;
-            *(ptr_u *)&local_30[8] = (void *)sub_14430bc30;
             *(ptr_u *)&local_30[16] = (void *)sub_1408d04c0;
+            *(ptr_u *)&local_30[8] = (void *)sub_14430bc30;
             *(ptr_u *)&local_30[24] = (void *)sub_140004380;
             sub_1402e5b80(8, ((struct s_140007b80_0 *)(local_30)));
             v1 = (struct s_14254ac20_0 *)sub_14254ac20(v1, a2);

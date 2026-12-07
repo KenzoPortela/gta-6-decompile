@@ -9,7 +9,7 @@ void sub_1437edf80(struct s_1437edf80_0 *a1)
     uint16_t v1;
     void *v2;
     uint128_t v3, v7, v9, v11, v12, v13, v18;
-    uint64_t v4, v10, v14, v15, v20, v21, v22;
+    int64_t v4, v10, v14, v15, v20, v21, v22;
     v256_t v5, v6, v8, v16, v17, v19, v23, v24, v25, v26;
 
     if (a1 == NULL) {

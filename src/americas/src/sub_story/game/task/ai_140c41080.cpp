@@ -7,14 +7,14 @@
 
 void class_146679250::vf2(struct s_140014c20_0 *a2)
 {
-    uint32_t v1, v7, v10;
+    int32_t v1, v7, v10;
     uint8_t v2, v5, v6, v11, v12;
     struct s_140c41080_32 *v3;
     struct s_140c41080_33 *v4;
     uint64_t v8, v9;
 
     v1 = a2->f0x8_32;
-    if (v1 == 0x10004) {
+    if (__builtin_expect(!!(v1 == 0x10004), 0)) {
         v2 = this->f0x28_8;
         if ((v2 & 1) != 0) {
             return;

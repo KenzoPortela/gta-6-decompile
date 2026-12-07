@@ -46,7 +46,7 @@ void *sub_142b326f0(struct s_142b326f0_0 *a1, int32_t a2, uint32_t a3)
         v10 = v14 >= a3 ? v12 : ~v12 + v10;
         v11 = v14 < a3 ? (uint64_t)v13 + 24 : v11;
     } while ((int64_t)v10 > 0);
-    if (v11 != (uint64_t)v9 + (uint64_t)v8 * 24 && *(uint32_u *)v11 == a3) {
+    if (__builtin_expect(!!(v11 != (uint64_t)v9 + (uint64_t)v8 * 24 && *(uint32_u *)v11 == a3), 0)) {
         return (void *)(v11 + 8);
     }
     return NULL;

@@ -55,7 +55,7 @@ void sub_1448dd510(struct s_1448dd510_0 *a1, struct s_1448dd510_1 *a2, uint32_t 
     struct s_1448dd510_32 *v1;
     struct s_1455d52d0_0 *v2;
     uint8_t v3;
-    int8_t v4;
+    uint8_t v4;
     uint32_t v5;
 
     v1 = (struct s_1448dd510_32 *)a2->f0x50_64;

@@ -11,8 +11,8 @@ void sub_14254b210(void *a1, void *a2, float a3, float a4, uint32_t a5, uint32_t
     v3 = *(float_u *)a1 - v1;
     v4 = as_f32(as_u32(a3) ^ 0x80000000) * a4;
     v5 = f32_sqrt(f32_fma(a4, a4, -1.0f)) * a3;
-    v6 = v4 - v5;
     v7 = v5 + v4;
+    v6 = v4 - v5;
     v8 = f32_fma(v3, v7, -*(float_u *)a2) / (v5 + v5);
     v9 = v6 * v2;
     v10 = v7 * v2;

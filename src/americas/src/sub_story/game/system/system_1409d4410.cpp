@@ -65,7 +65,7 @@ uint64_t class_1465a9710::vf4()
         v3 = (uint8_t)v5 | (uint8_t)v1;
         v2 = (struct s_1409d4410_41 *)((v5 & 0xffffffffffffff00) | v3);
     }
-    if (v3 == 0) {
+    if (__builtin_expect(!!(v3 == 0), 1)) {
         return (uint64_t)v2;
     }
     v6 = (struct s_1409d4410_33 *)class_1462e6510__vf36((struct class_1462e6510 *)sub_144da3240(((struct class_1465fb480 *)(this->f0x40_64))));

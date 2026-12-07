@@ -10,7 +10,7 @@
 void sub_141a23240(struct s_141a23240_0 *a1)
 {
     uint32_t v1, v3;
-    int32_t v2;
+    uint32_t v2;
     void *v4;
     uint64_t v5;
 
@@ -20,7 +20,7 @@ void sub_141a23240(struct s_141a23240_0 *a1)
         sub_1402a1be0(*(uint64_u *)&g_14a95ddf0, 1);
         v3 = atomic_add32((uint64_t)&g_14a95ddec, 0xffffffff);
     }
-    if ((a1->f0x20bac_8 & 2) != 0) {
+    if (__builtin_expect(!!((a1->f0x20bac_8 & 2) != 0), 1)) {
         return;
     }
     sub_1406cc2a0((void *)a1 + 0x20b50);
@@ -39,7 +39,7 @@ void sub_141a23240(struct s_141a23240_0 *a1)
 
 void sub_141a232d0(uint64_t a1, uint8_t a2)
 {
-    if ((a2 & 1) == 0 || a1 == 0) {
+    if (__builtin_expect(!!((a2 & 1) == 0 || a1 == 0), 0)) {
         return;
     }
     sub_144d9c130(a1); return;

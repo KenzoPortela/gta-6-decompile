@@ -14,7 +14,7 @@ void sub_141c98e30(void *a1, void *a2, void *a3, void *a4)
     v5 = v_fadd32x4(v_shuffle32x4(v4, v4, 0, 2, 4, 6), v_shuffle32x4(v4, v4, 1, 3, 5, 7));
     v6 = v_fadd32x4(v_shuffle32x4(v5, v5, 0, 2, 4, 6), v_shuffle32x4(v5, v5, 1, 3, 5, 7));
     v7 = (v_fcmp_uge32x4(0, v6) & u128(0x8000000080000000, 0x8000000080000000)) == 0;
-    if (!v7) {
+    if (__builtin_expect(!!(!v7), 0)) {
         v6 = 0;
     }
     v8 = *(uint128_t *)a4;
@@ -23,7 +23,7 @@ void sub_141c98e30(void *a1, void *a2, void *a3, void *a4)
     v11 = v_fadd32x4(v_shuffle32x4(v10, v10, 0, 2, 4, 6), v_shuffle32x4(v10, v10, 1, 3, 5, 7));
     v12 = v_fadd32x4(v_shuffle32x4(v11, v11, 0, 2, 4, 6), v_shuffle32x4(v11, v11, 1, 3, 5, 7));
     v13 = v_fcmp_uge32x4(v6, v12) & u128(0x8000000080000000, 0x8000000080000000);
-    if (v13 != 0) {
+    if (__builtin_expect(!!(v13 != 0), 0)) {
         v12 = v6;
     }
     v14 = v_shuffle32x4(v_fmul32x4(v_fsub32x4(v9, v1), v2), 0, 0, 1, 2, 7);

@@ -19,10 +19,10 @@ int8_t class_1463daa60::vf56(struct class_1463d8f38 *a2, struct s_1412fdfc0_2 *a
     bool v1;
 
     v1 = a2 == NULL;
-    if (!v1) {
+    if (__builtin_expect(!!(!v1), 0)) {
         if (*(uint32_u *)(*(uint64_u *)(a3->f0x8_64 + 36) + 104) == *(uint32_u *)(*(uint64_u *)&g_146d32ed0 + 104)) {
             if ((uint8_t)sub_1412fe0c0(a2) != 0) {
-                if (this->f0x28_8 != 1) {
+                if (__builtin_expect(!!(this->f0x28_8 != 1), 0)) {
                     sub_1416a5010(((struct class_1463d8f28 *)(a2)));
                 } else {
                     sub_1412fe250(((struct s_1412fe250_0 *)(a2)));
@@ -32,7 +32,7 @@ int8_t class_1463daa60::vf56(struct class_1463d8f38 *a2, struct s_1412fdfc0_2 *a
     }
     if (!v1) {
         if (*(uint32_u *)(*(uint64_u *)(a3->f0x8_64 + 36) + 104) == *(uint32_u *)(*(uint64_u *)&g_146ada100 + 104)) {
-            if (this->f0x28_8 != 1) {
+            if (__builtin_expect(!!(this->f0x28_8 != 1), 0)) {
                 sub_1416a4d90(a2);
             } else {
                 sub_1412fe110(a2);

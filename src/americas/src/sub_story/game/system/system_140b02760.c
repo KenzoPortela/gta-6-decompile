@@ -158,7 +158,7 @@ void sub_140b02b60(struct s_140b02b60_0 *a1, int32_t a2, uint8_t a3, struct s_14
     struct s_140ec7fc0_0 *v1;
 
     *(uint8_t *)((void *)a1 + a2 + 4) = a3;
-    if (((a2 != 66) | (a4 == NULL)) == 0) {
+    if (__builtin_expect(!!(((a2 != 66) | (a4 == NULL)) == 0), 0)) {
         v1 = (struct s_140ec7fc0_0 *)sub_1450f21c0(a4->f0x9c_32);
         sub_140ec7fc0(v1, a1->f0x46_8, 66); return;
     }
@@ -171,7 +171,7 @@ void sub_140b02bb0(void *a1, int32_t a2, float a3, struct s_140b02bb0_3 *a4)
     uint64_t v2;
 
     *(float_u *)(a1 + ((int64_t)a2 << 2) + 124) = a3;
-    if (a4 != NULL && a2 == 6) {
+    if (__builtin_expect(!!(a4 != NULL && a2 == 6), 0)) {
         if (a3 > 0.0f) {
             v1 = *(ptr_u *)&g_14ab760a0;
             v2 = sub_144fab120(a4->f0x9c_32);

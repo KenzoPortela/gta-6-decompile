@@ -7,7 +7,7 @@ void sub_144e35050(uint32_t a1, void *a2, uint32_t a3, void *a4)
     void *v1, *v4;
     uint128_t v2, v3, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18;
 
-    if (a1 > a3) {
+    if (__builtin_expect(!!(a1 > a3), 0)) {
         v1 = a4 + 16;
         v2 = *(uint128_t *)v1;
         v3 = *(uint128_t *)a4;

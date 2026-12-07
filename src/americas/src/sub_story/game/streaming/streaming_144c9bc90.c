@@ -8,7 +8,7 @@ void sub_144c9bc90(struct s_144c9bc90_0 *a1, uint8_t a2)
     uint64_t v1, v2;
 
     v1 = a1->f0x88_64;
-    if (a2 == 0) {
+    if (__builtin_expect(!!(a2 == 0), 0)) {
         v2 = v1 & 0xfffffffffeffffff;
     } else {
         v2 = v1 | 0x1000000;

@@ -95,12 +95,12 @@ int32_t sub_140549150(void *a1, int32_t a2, float a3, uint8_t a4, uint64_t a5, u
     }
     v5 = (struct s_140549150_33 *)a11;
     v6 = a10;
+    v7 = a2 < 32 ? a2 : 32;
     v4->f0x8_32 = v3;
     v4->f0x28_32 = 0;
-    v7 = a2 < 32 ? a2 : 32;
     v4->f0x1c_32 = *(uint32_u *)&g_14abbef40;
     v4->f0x5ec_32 = v7;
-    if (v5 != NULL) {
+    if (__builtin_expect(!!(v5 != NULL), 0)) {
         if (v5->f0x8_32 != 0) {
             v4->f0x5e8_32 = v5->f0x8_32;
             v4->f0x5e0_64 = v5->f0x0_64;

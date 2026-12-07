@@ -12,13 +12,13 @@ struct class_1461f5e00 *class_1461f5e00::ctor_2(struct class_1461f6980 *a2)
     this->f0x28_32 = a2->f0x28_32;
     this->f0x2c_32 = a2->f0x2c_32;
     this->f0x30_32 = a2->f0x30_32;
-    this->f0x34_8 = a2->f0x34_8;
     a2->f0x10_64 = 0;
+    this->f0x34_8 = a2->f0x34_8;
     *(uint128_t *)(((char *)((void *)this)) + 64) = *(uint128_t *)(((char *)((void *)a2)) + 64);
     *(uint128_t *)(((char *)((void *)this)) + 80) = *(uint128_t *)(((char *)((void *)a2)) + 80);
     *(uint128_t *)(((char *)((void *)this)) + 96) = *(uint128_t *)(((char *)((void *)a2)) + 96);
     *(uint128_t *)(((char *)((void *)this)) + 112) = *(uint128_t *)(((char *)((void *)a2)) + 112);
-    this->f0x80_32 = a2->f0x80_32;
     this->f0x88_64 = 0xffffffff00000000;
+    this->f0x80_32 = a2->f0x80_32;
     return this;
 }

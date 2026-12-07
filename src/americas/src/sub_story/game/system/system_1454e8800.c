@@ -10,7 +10,7 @@ int8_t sub_1454e8800(uint64_t a1, void *a2, uint64_t a3, void *a4)
     void *v10, *v13, *v16, *v23;
     uint8_t v24;
 
-    if ((uint32_t)a1 == 0) {
+    if (__builtin_expect(!!((uint32_t)a1 == 0), 1)) {
         v1 = (uint32_t)a1 << 4;
     } else {
         v2 = a3 >> 32;
@@ -31,7 +31,7 @@ int8_t sub_1454e8800(uint64_t a1, void *a2, uint64_t a3, void *a4)
                 for (;;) {
                     v15 = ctz32(v14);
                     v16 = v13 + (v15 << 4);
-                    if (*(uint32_u *)(v16 + 4) == (uint32_t)(a3 >> 32) && *(uint32_u *)v16 == (uint32_t)a3) {
+                    if (__builtin_expect(!!(*(uint32_u *)(v16 + 4) == (uint32_t)(a3 >> 32) && *(uint32_u *)v16 == (uint32_t)a3), 1)) {
                         v17 = v15 | (v9 << 4);
                         if (v17 == -1) {
                             v1 = (uint32_t)a1 << 4;
@@ -68,7 +68,7 @@ L_b5:
     v22 = v21 + (uint8_t)(v1 << 4);
     if (v22 != (uint64_t)((uint32_t)a1 & 0xfffffff) * 272) {
         v23 = a2 + (v22 + 16);
-        if (*(uint16_u *)(v23 + 14) != 0) {
+        if (__builtin_expect(!!(*(uint16_u *)(v23 + 14) != 0), 0)) {
             v24 = 1;
             if (a4 == NULL) {
                 return v24;

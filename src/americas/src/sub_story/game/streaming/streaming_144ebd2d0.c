@@ -20,7 +20,7 @@ int8_t sub_144ebd2d0(void *a1, void *a2, void *a3, void *a4, uint64_t a5, uint64
     *(uint128_t *)v1 = local_78;
     v2 = *(uint128_t *)v1;
     v3 = *(uint128_t *)a4;
-    if ((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(v3, v2)) & 7) == 0) {
+    if (__builtin_expect(!!((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(v3, v2)) & 7) == 0), 0)) {
         v4 = 0;
     } else {
         v5 = v_fsub32x4(v2, v3);
@@ -30,8 +30,8 @@ int8_t sub_144ebd2d0(void *a1, void *a2, void *a3, void *a4, uint64_t a5, uint64
         v9 = rsqrtps(v_fadd32x4(v_shuffle32x4(v8, v8, 0, 2, 4, 6), v_shuffle32x4(v8, v8, 1, 3, 5, 7)));
         v10 = v_fmul32x4(v9, v5);
         v11 = rcpps(v10);
-        *(uint128_t *)v6 = v10;
         v12 = *(uint128_t *)a4;
+        *(uint128_t *)v6 = v10;
         v13 = v_fcmp_oeq32x4(v10, v_fmuladd32x4(v_fneg32x4(v9), v5, u128(0x8000000080000000, 0x8000000080000000)));
         v14 = v_fmuladd32x4(v_fneg32x4(v_fmuladd32x4(v10, v11, u128(0xbf800000bf800000, 0xbf800000bf800000))), v11, v11);
         v15 = v_fmul32x4(v14, v_fsub32x4(*(uint128_t *)a3, v12));

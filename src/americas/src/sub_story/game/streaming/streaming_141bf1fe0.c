@@ -10,7 +10,7 @@ uint64_t sub_141bf1fe0(uint32_t a1)
 
 uint64_t sub_141bf1ff0(uint32_t a1)
 {
-    uint16_t v1;
+    int16_t v1;
     struct s_141bf1ff0_32 *v2, *v4;
     uint64_t v3, v5;
     void *v6;

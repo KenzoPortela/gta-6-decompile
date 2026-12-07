@@ -6,14 +6,14 @@
 
 int32_t sub_14193af00(struct s_14193af00_0 *a1)
 {
-    uint32_t v1, v3, v4, v5, v6, v7, v13, v18, v23;
+    int32_t v1, v3, v4, v5, v6, v7, v13, v18, v23;
     void *v2, *v12, *v14, *v21;
     uint64_t v8, v9, v10, v11, v15, v16, v17, v20, v22, v24;
     uint16_t v19;
 
     v1 = a1->f0x0_32;
-    v2 = (void *)a1->f0x8_64;
     v3 = v1 << 4;
+    v2 = (void *)a1->f0x8_64;
     if (v3 == 0) {
         v4 = 0;
     } else {
@@ -116,7 +116,7 @@ int8_t sub_14193b100(struct s_14193b100_0 *a1, uint32_t a2)
     }
     v2 = a2 == 0;
     v3 = v2;
-    if (((v1 > -1) | v2) != 0) {
+    if (__builtin_expect(!!(((v1 > -1) | v2) != 0), 0)) {
         return 0;
     }
     v4 = a1->f0x10_16;
@@ -153,7 +153,7 @@ int8_t sub_14193b150(struct s_14193b150_0 *a1, uint32_t a2)
     }
     v2 = a2 == 0;
     v3 = v2;
-    if ((((int8_t)v1 > -1) | v2) != 0) {
+    if (__builtin_expect(!!((((int8_t)v1 > -1) | v2) != 0), 0)) {
         return 0;
     }
     v4 = a1->f0x20_16;

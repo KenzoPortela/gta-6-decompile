@@ -22,14 +22,14 @@ void class_146488b80::vf4(struct s_14002dec0_36 *a2)
         v2 = NULL;
     } else {
         v3 = (struct s_1417c7ba0_33 *)sub_144d9f7c0(v1->f0x9c_32);
-        if (v3 == NULL) {
+        if (__builtin_expect(!!(v3 == NULL), 0)) {
             v2 = NULL;
         } else {
             v2 = (struct s_1417c7ba0_34 *)v3->f0x6e70_64;
         }
     }
     v4 = ((uint64_t)(sub_144f96a30(a2->f0x80_64)));
-    if (v2 != NULL && v4 != 0) {
+    if (__builtin_expect(!!(v2 != NULL && v4 != 0), 1)) {
         v5 = (void *)(v4 + 16);
         v6 = *(uint128_u *)v5;
         sub_1417c7c40(((void *)(v2->f0x48_64)));

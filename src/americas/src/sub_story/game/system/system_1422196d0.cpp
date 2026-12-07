@@ -184,7 +184,7 @@ void class_146187d60::dtor()
         ((struct class_146187c20 *)((struct class_146187c20 *)this))->dtor();
         return;
     }
-    if ((v1 & 2) == 0) {
+    if (__builtin_expect(!!((v1 & 2) == 0), 0)) {
         sub_144fd9dd0(&local_18, ((uint64_t)(sub_14005a070(this, this->f0x20_64))));
         sub_1458367a0(((struct class_146187d60 *)(this->f0x20_64)));
         sub_144fd9d80(local_18);

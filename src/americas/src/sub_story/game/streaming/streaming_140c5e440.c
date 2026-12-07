@@ -53,9 +53,9 @@ void sub_140c5e440(struct s_140c5e440_0 *a1)
     *(v256_u *)((void *)a1 + 80) = v256(0, 0, 0, 0);
     *(uint128_t *)((void *)a1 + 432) = 0;
     a1->f0x1c0_8 = 0;
+    a1->f0x258_64 = 0xbf800000;
     a1->f0x1c4_64 = 0;
     a1->f0x1c9_64 = 0;
-    a1->f0x258_64 = 0xbf800000;
     a1->f0x3d0_64 = 0;
     a1->f0x3d8_32 = 0;
     return;
@@ -124,7 +124,7 @@ void sub_140c5e5f0(struct s_140c5e5f0_0 *a1, uint8_t a2)
         }
     }
     v13 = a1->f0x88_32;
-    if (v13 == 0x1ffff) {
+    if (__builtin_expect(!!(v13 == 0x1ffff), 1)) {
         return;
     }
     v14 = *(ptr_u *)&g_14abb6918;

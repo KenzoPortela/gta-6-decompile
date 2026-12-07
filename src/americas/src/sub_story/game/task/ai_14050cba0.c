@@ -35,7 +35,7 @@ void *sub_14050cba0(struct class_146519440 *a1)
         }
         v6 = v5->f0x68_32;
         v3 = v3 - 1;
-        if (v6 > 0) {
+        if (__builtin_expect(!!(v6 > 0), 0)) {
             v7 = (int64_t)v6 + 1;
             for (;;) {
                 v8 = *(uint64_u *)((void *)v5 + (v7 << 3) + 16);

@@ -112,8 +112,8 @@ int32_t sub_144d8b1e0(struct s_144d8b1e0_0 *a1, struct s_144d8b1e0_1 *a2, void *
         v48 = *(uint32_u *)(v34 + 16);
         v49 = v46 - v47;
         v50 = v36 * 8697 + v48 * 0xfffff93e + (v40 * 0xffffba79 + v45 * 0x2e75);
-        v51 = v46 + 0x40000 + v47;
         v52 = v36 * 0x5203 + v48 * 0xffffefb0 + (v40 * 7373 + v45 * 0xffffecc2);
+        v51 = v46 + 0x40000 + v47;
         *(uint8_t *)v38 = *(uint8_t *)(v1 + (((v51 + v52) >> 19) & 0x3ff) + 128);
         *(uint8_t *)(v38 + 3) = *(uint8_t *)(v1 + (((v51 - v52) >> 19) & 0x3ff) + 128);
         *(uint8_t *)(v38 + 1) = *(uint8_t *)(v1 + (((uint32_t)(v49 + (uint64_t)v50 + 0x40000) >> 19) & 0x3ff) + 128);

@@ -6,7 +6,7 @@
 uint64_t sub_1412ec0c0(struct s_1412ec0c0_0 *a1, struct s_1412ec0c0_1 *a2)
 {
     uint16_t v1;
-    int32_t v2, v4;
+    uint32_t v2, v4;
     uint64_t v3;
     uint32_t v5;
     uint8_t v6;
@@ -24,7 +24,7 @@ uint64_t sub_1412ec0c0(struct s_1412ec0c0_0 *a1, struct s_1412ec0c0_1 *a2)
             a1->f0x6_8 = 16;
             return   v3;
         }
-        if (((uint8_t)v1 & 0x18) == 0) {
+        if (__builtin_expect(!!(((uint8_t)v1 & 0x18) == 0), 1)) {
             a1->f0x6_8 = 12;
             return   v3;
         }

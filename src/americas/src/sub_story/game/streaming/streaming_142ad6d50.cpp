@@ -35,7 +35,7 @@ void class_14632a1a0::ctor()
 
 void class_14632a1a0::vf1()
 {
-    uint16_t v1;
+    int16_t v1;
     void *v2;
     uint64_t v3;
 

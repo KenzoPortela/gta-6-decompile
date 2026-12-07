@@ -23,7 +23,7 @@ int8_t sub_1455b36c0(struct s_1455b36c0_0 *a1, uint8_t a2)
     } else {
         v4 = *(ptr_u *)&g_14a9e88c0;
         v5 = (void *)a1->f0x68_64;
-        if (a2 != 0) {
+        if (__builtin_expect(!!(a2 != 0), 1)) {
             v6 = (int64_t)v1 + 1;
             v3 = 1;
             v7 = v2 - v1;

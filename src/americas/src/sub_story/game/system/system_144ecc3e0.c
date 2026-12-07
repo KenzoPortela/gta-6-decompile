@@ -23,12 +23,12 @@ void sub_144ecc3e0(struct s_144e2ac90_0 *a1, void *a2, struct s_144ecc3e0_2 *a3,
     v3 = (struct s_144ecc480_2 *)a5;
     v4 = sub_144ecc480(v1, v2, v3);
     v5 = *(ptr_u *)a2;
-    if (v5 == NULL) {
+    if (__builtin_expect(!!(v5 == NULL), 0)) {
         v6 = 0;
     } else {
         v6 = *(uint64_u *)v5;
     }
-    if (v4 != v6) {
+    if (__builtin_expect(!!(v4 != v6), 0)) {
         v7 = a6;
         *(ptr_u *)local_48 = a3;
         *(ptr_u *)&local_48[8] = a4;
@@ -43,7 +43,7 @@ uint64_t sub_144ecc480(uint64_t a1, uint64_t a2, struct s_144ecc480_2 *a3)
 {
     uint64_t v1, v2, v3, v4, v5;
 
-    if (a3 != NULL) {
+    if (__builtin_expect(!!(a3 != NULL), 0)) {
         v1 = a3->f0xc_32;
         v2 = ((a2 + 0x651e95c4d06fbfb1) ^ v1) * 0x9ddfea08eb382d69;
         v3 = ((v2 >> 47) ^ (v1 ^ v2)) * 0x9ddfea08eb382d69;

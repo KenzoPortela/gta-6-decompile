@@ -7,7 +7,7 @@ void *sub_145edb8d0(uint64_t a1, void *a2, struct s_145edb8d0_2 *a3)
 {
     uint32_t v1;
 
-    if (a3 == NULL) {
+    if (__builtin_expect(!!(a3 == NULL), 0)) {
         v1 = 0xfffcffff;
     } else {
         v1 = a3->f0xa0_32;

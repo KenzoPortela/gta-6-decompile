@@ -83,7 +83,7 @@ int8_t sub_14182a270(struct s_14182a450_0 *a1)
                     v21 = v5 + (uint64_t)v20 * 272;
                     v22 = *(uint128_t *)v21;
                     v23 = movemask8x16(v_eq8x16(v22, v_shuffle8x16(v18, v18, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
-                    if (v23 != 0) {
+                    if (__builtin_expect(!!(v23 != 0), 0)) {
                         v24 = v21 + 16;
                         v25 = (uint16_t)v23;
                         do {
@@ -96,7 +96,7 @@ int8_t sub_14182a270(struct s_14182a450_0 *a1)
                             v25 = v28;
                         } while (v25 != 0);
                     }
-                    if (movemask8x16(v_select8x16(v22, v_neg8x16(v22), v22) & v_ne8x16(v22, 0)) != 0) {
+                    if (__builtin_expect(!!(movemask8x16(v_select8x16(v22, v_neg8x16(v22), v22) & v_ne8x16(v22, 0)) != 0), 1)) {
                         v27 = 0xffffffff;
                         break;
                     }
@@ -123,7 +123,7 @@ int8_t sub_14182a270(struct s_14182a450_0 *a1)
 int8_t sub_14182a450(struct s_14182a450_0 *a1, struct s_141a35900_0 *a2, void *a3)
 {
     void *v1, *v8, *v11;
-    uint32_t v2, v4, v6, v7, v10, v12, v13, v14, v16, v21;
+    int32_t v2, v4, v6, v7, v10, v12, v13, v14, v16, v21;
     uint64_t v3, v15, v18;
     uint128_t v5, v9;
     uint8_t v17, v19, v20;
@@ -148,7 +148,7 @@ int8_t sub_14182a450(struct s_14182a450_0 *a1, struct s_141a35900_0 *a2, void *a
         v8 = v1 + (uint64_t)v7 * 272;
         v9 = *(uint128_t *)v8;
         v10 = movemask8x16(v_eq8x16(v9, v_shuffle8x16(v5, v5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
-        if (v10 != 0) {
+        if (__builtin_expect(!!(v10 != 0), 0)) {
             v11 = v8 + 16;
             v12 = (uint16_t)v10;
             do {

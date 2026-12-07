@@ -14,7 +14,7 @@ int8_t sub_1455b23e0(uint64_t a1, struct s_1455b23e0_1 *a2, uint64_t a3, uint64_
     v1 = (void *)a5;
     v2 = (void *)a6;
     v3 = (struct s_1455b23e0_32 *)a2->f0x20_64;
-    if (v3 != NULL) {
+    if (__builtin_expect(!!(v3 != NULL), 1)) {
         v4 = a3 >> 12;
         v5 = (uint64_t)a2->f0x28_32 << 3;
         v6 = (uint64_t)v3 + v5 - 8;
@@ -43,7 +43,7 @@ int8_t sub_1455b23e0(uint64_t a1, struct s_1455b23e0_1 *a2, uint64_t a3, uint64_
         v13 = v3->f0x0_64;
         v14 = v3->f0x8_64;
         v15 = (int32_t)(((uint32_t)(v14 >> 30) - (uint32_t)(v13 >> 30)) << 12);
-        if (v15 < a4) {
+        if (__builtin_expect(!!(v15 < a4), 0)) {
             v16 = (void *)v3 + 16;
             for (;;) {
                 a4 = a4 - v15;

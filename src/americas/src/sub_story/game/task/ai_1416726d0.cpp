@@ -85,7 +85,7 @@ void sub_141672870(struct class_1465bfbc0 *a1, uint32_t a2)
 
     v1 = (struct class_146650170 *)a1->f0x48_64;
     if ((uint8_t)a2 == 0) {
-        if (v1->f0x40_8 != 0) {
+        if (__builtin_expect(!!(v1->f0x40_8 != 0), 0)) {
             return;
         }
         ((__regs_t (*)(FD_ANYARGS))sub_141672a70)(v1, a1->f0x58_64, v1->f0x44_32, &local_48,   &v2);
@@ -96,7 +96,7 @@ void sub_141672870(struct class_1465bfbc0 *a1, uint32_t a2)
         v3 = *(float_u *)(a1->f0x48_64 + 72);
     } else {
         ((__regs_t (*)(FD_ANYARGS))sub_141672a70)(v1, a1->f0x58_64, v1->f0x44_32, &local_48,   &v4);
-        if ((uint8_t)v4 == 0) {
+        if (__builtin_expect(!!((uint8_t)v4 == 0), 0)) {
             ((struct class_1465bfbc0 *)(a1))->vf9();
             return;
         }
@@ -109,7 +109,7 @@ void sub_141672870(struct class_1465bfbc0 *a1, uint32_t a2)
     a1->f0xd0_f32 = v3;
     v5 = local_48;
     *(uint128_t *)(((char *)((void *)a1)) + 176) = v5;
-    if (!(1e-6f >= f32_max_x86(as_f32(as_u32(v3) ^ 0x80000000), v3))) {
+    if (__builtin_expect(!!(!(1e-6f >= f32_max_x86(as_f32(as_u32(v3) ^ 0x80000000), v3))), 0)) {
         v6 = *(uint32_u *)&g_14a958364;
         v7 = v_shuffle32x4(v6, v6, 0, 0, 0, 0);
         v8 = ((char *)((void *)a1)) + 160;
@@ -134,7 +134,7 @@ void sub_141672870(struct class_1465bfbc0 *a1, uint32_t a2)
     v21 = rsqrtps(v20);
     v22 = v_select32x4(v_fcmp_olt32x4(u128(0x2b8cbccc2b8cbccc, 0x2b8cbccc2b8cbccc), v20), v_fmul32x4(v_fmuladd32x4(v_fmuladd32x4(v_fmul32x4(v_fmul32x4(v21, v21), v20), u128(0xbf000000bf000000, 0xbf000000bf000000), u128(0x3f0000003f000000, 0x3f0000003f000000)), v21, v21), v16), v5);
     v23 = v_shuffle64x2(v22, v22, 1, 2);
-    if (v17->f0x38_64 != 0) {
+    if (__builtin_expect(!!(v17->f0x38_64 != 0), 0)) {
         local_4c = (uint32_t)sub_144283800(v17, v23);
         sub_144283860(a1, &local_4c);
         v24 = local_4c;
@@ -151,7 +151,7 @@ __regs_t sub_141672a70(struct class_146647d40 *a1, uint64_t a2, int32_t a3, uint
     uint128_t xmm0;
     uint64_t v1;
 
-    if (a2 == 0) {
+    if (__builtin_expect(!!(a2 == 0), 0)) {
         return __regs(  0,   xmm0);
     }
     v1 = a3;

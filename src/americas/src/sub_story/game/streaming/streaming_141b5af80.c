@@ -10,7 +10,7 @@
 
 void *sub_141b5af80(void *a1, struct s_141b5af80_1 *a2, struct s_141b5b000_2 *a3)
 {
-    int32_t v1;
+    uint32_t v1;
     uint64_t v2, v3;
     void *v4;
 
@@ -36,14 +36,14 @@ void *sub_141b5af80(void *a1, struct s_141b5af80_1 *a2, struct s_141b5b000_2 *a3
 
 uint64_t sub_141b5b000(void *a1, struct s_141b5b000_1 *a2, struct s_141b5b000_2 *a3)
 {
-    int32_t v1;
+    uint32_t v1;
     void *v2, *v4, *v8, *v11, *v14, *v18, *v21;
     uint64_t v3, v7, v10, v15, v17, v22;
     struct class_14667d150 *v5;
     uint32_t v6, v9, v12, v13, v16, v19, v20;
 
     v1 = a2->f0x4_32;
-    if (v1 > 0) {
+    if (__builtin_expect(!!(v1 > 0), 0)) {
         v2 = (void *)a2->f0x8_64;
         v3 = 0;
         for (;;) {
@@ -67,8 +67,8 @@ uint64_t sub_141b5b000(void *a1, struct s_141b5b000_1 *a2, struct s_141b5b000_2 
                     sub_1456eaa90(a3, (v6 > 1 ? v6 >> 1 : 1) + v6);
                     v7 = a3->f0x4_32;
                 }
-                v8 = (void *)a3->f0x8_64;
                 a3->f0x4_32 = v7 + 1;
+                v8 = (void *)a3->f0x8_64;
                 *(ptr_u *)(v8 + ((uint64_t)(uint32_t)v7 << 3)) = v5;
                 return (uint64_t)v5;
             }

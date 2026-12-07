@@ -21,7 +21,7 @@ float sub_14031fe50(uint32_t a1)
 {
     uint64_t v1;
 
-    if (a1 > 10) {
+    if (__builtin_expect(!!(a1 > 10), 0)) {
         return 0.0f;
     }
     v1 = (uint64_t)a1 << 5;

@@ -14,7 +14,7 @@ void *sub_14031ff10(struct s_14031ff10_0 *a1)
     v2 = (void *)VCALL(v1, 2)(v1, 1, a1->f0x28_64);
     if (v2 != NULL) {
         v3 = (void *)a1->f0x10_64;
-        if (v3 != NULL) {
+        if (__builtin_expect(!!(v3 != NULL), 0)) {
             VCALL(v3, 6)(v3, v1);
         } else {
             a1->f0x8_64 = (uint64_t)v1;

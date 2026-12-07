@@ -27,7 +27,7 @@ uint64_t sub_144e3f050(uint32_t a1, uint8_t a2)
     void *v3, *v4;
 
     v1 = a1 & 0x3fffff;
-    if (a2 != 0) {
+    if (__builtin_expect(!!(a2 != 0), 1)) {
         if (v1 == 0x3fffff) {
             return 0;
         }
@@ -41,7 +41,7 @@ uint64_t sub_144e3f050(uint32_t a1, uint8_t a2)
         }
         v4 = v3 + 24;
     } else {
-        if (v1 == 0x3fffff) {
+        if (__builtin_expect(!!(v1 == 0x3fffff), 1)) {
             return 0;
         }
         v4 = (void *)sub_14003b530(&g_14a92e7d0, a1);

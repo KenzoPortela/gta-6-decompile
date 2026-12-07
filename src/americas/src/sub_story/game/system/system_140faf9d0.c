@@ -4,7 +4,7 @@
 
 void sub_140faf9d0(void *a1, void *a2)
 {
-    uint8_t v1, v2, v14;
+    int8_t v1, v2, v14;
     uint64_t v3, v4, v8, v9, v10, v13;
     uint32_t v5, v7;
     void *v6, *v12;
@@ -12,7 +12,7 @@ void sub_140faf9d0(void *a1, void *a2)
 
     v1 = *(uint8_t *)a2;
     v2 = v1;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return;
     }
     v3 = 0;

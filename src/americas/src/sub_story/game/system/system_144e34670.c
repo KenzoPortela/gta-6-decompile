@@ -25,7 +25,7 @@ void *sub_144e34680(uint32_t a1)
 {
     uint64_t v1, v5;
     uint32_t v2;
-    uint8_t v3;
+    int8_t v3;
     uint16_t v4;
 
     v1 = (uint64_t)((a1 >> 17) & 0x1f) * 568;
@@ -137,10 +137,10 @@ uint64_t sub_144e346f0(struct s_144e346f0_0 *a1)
     v6 = (struct s_144e346f0_33 *)a1->f0x468_64;
     *(uint64_u *)&local_138[56] = v2;
     v7 = (struct s_144e346f0_34 *)v5->f0x1a0_64;
-    if (v7 == NULL) {
+    if (__builtin_expect(!!(v7 == NULL), 1)) {
         if (v6 == NULL) {
-            v5 = (struct s_144e346f0_32 *)a1->f0x4a0_64;
             *(uint128_t *)&local_138[64] = 0;
+            v5 = (struct s_144e346f0_32 *)a1->f0x4a0_64;
             if (v5 == NULL) {
                 v8 = u128(0x3f80000000000000, 0x0);
                 v7 = NULL;
@@ -262,7 +262,7 @@ L_b5:
         v92 = *(uint16_u *)(v90 - 2);
         v5 = (struct s_144e346f0_32 *)a1->f0x1d8_64;
         v93 = (void *)v5 + v92 * 10;
-        if (v86 == (uint32_t)*(int16_u *)(v93 + 6)) {
+        if (__builtin_expect(!!(v86 == (uint32_t)*(int16_u *)(v93 + 6)), 0)) {
             v94 = v7->f0x1d8_32;
             v95 = (void *)v7->f0x0_64;
             v96 = v86 << 1;
@@ -285,7 +285,7 @@ L_b5:
             }
             if (v86 == 0 || (uint32_t)v89 == -1) goto continue_b14;
             v109 = (struct s_144e346f0_0 *)a1->f0x4a0_64;
-            if (v109 == NULL) {
+            if (__builtin_expect(!!(v109 == NULL), 0)) {
                 v109 = a1;
             }
             sub_144e34f50(v109, local_138, 0, v93);
@@ -303,7 +303,7 @@ L_b5:
             v113 = v7->f0x1d8_32;
             v5 = (struct s_144e346f0_32 *)v7->f0x0_64;
             v114 = *(uint16_u *)((void *)v5 + (int64_t)v113 * 96 + ((int64_t)(int32_t)v89 << 1) + 48);
-            if (v114 != -1) {
+            if (__builtin_expect(!!(v114 != -1), 0)) {
                 v115 = (int64_t)v114 * 48 + ((uint64_t)(uint32_t)v113 * 48 + (uint64_t)v5);
                 v116 = *(v256_u *)(v115 + 48);
                 *(v256_u *)&local_138[16] = *(v256_u *)(v115 + 64);
@@ -317,7 +317,7 @@ L_b5:
                 v5 = (struct s_144e346f0_32 *)v7->f0x0_64;
             }
             v119 = *(uint16_u *)((void *)v5 + v117 * 48 + (v86 << 1) + 48);
-            if (v119 != -1) {
+            if (__builtin_expect(!!(v119 != -1), 1)) {
                 v120 = *(uint128_t *)local_138;
                 v121 = *(uint128_t *)local_198;
                 v122 = *(uint128_t *)&local_138[32];

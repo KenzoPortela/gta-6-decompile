@@ -12,7 +12,7 @@ void *sub_1451ee110(uint32_t a1)
     struct s_1451ee110_34 *v4;
 
     v1 = *(uint64_u *)(*(uint64_u *)&g_14abbf348 + 40) + ((uint32_t)(uint16_t)a1 << 4);
-    if (*(uint16_u *)(v1 + 8) != (uint16_t)(a1 >> 16)) {
+    if (__builtin_expect(!!(*(uint16_u *)(v1 + 8) != (uint16_t)(a1 >> 16)), 1)) {
         return NULL;
     }
     v2 = *(ptr_u *)v1;

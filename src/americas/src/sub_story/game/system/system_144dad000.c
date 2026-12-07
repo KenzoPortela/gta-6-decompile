@@ -13,7 +13,7 @@ int32_t sub_144dad000(uint64_t a1)
     struct s_144dad040_0 *v2;
 
     v1 = a1 >> 56;
-    if ((uint32_t)(v1 - 11) > 0xfffffff9) {
+    if (__builtin_expect(!!((uint32_t)(v1 - 11) > 0xfffffff9), 0)) {
         return sub_142474880(*(uint64_u *)&g_1475e7088, a1);
     }
     v2 = *(ptr_u *)(g_1468929d0 + (v1 << 3));
@@ -28,7 +28,7 @@ int8_t sub_144dad040(struct s_144dad040_0 *a1, uint64_t a2)
     uint64_t v1, v2;
     uint8_t v3;
 
-    if (((a1->f0x18_64 - a2) >> 55) & 1) {
+    if (__builtin_expect(!!(((a1->f0x18_64 - a2) >> 55) & 1), 0)) {
         v1 = sub_144dad090(a1->f0x10_64);
         a1->f0x18_64 = v1;
         v2 = v1 - a2;
@@ -44,7 +44,7 @@ uint64_t sub_144dad090(void *a1)
     uint64_t v1;
 
     v1 = VCALL(a1, 8)(a1);
-    if (v1 == -1) {
+    if (__builtin_expect(!!(v1 == -1), 0)) {
         sub_142474870();
     }
     return v1;

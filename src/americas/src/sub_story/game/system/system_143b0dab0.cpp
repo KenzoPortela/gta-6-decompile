@@ -77,7 +77,7 @@ uint64_t sub_143b0dae0(void *a1, uint32_t a2, uint32_t a3)
             if (a3 == 1) {
                 return ((uint64_t)(sub_143b0df20(((struct s_143b0df20_0 *)(v2)))).reg[0]);
             }
-            if (a3 != 0) {
+            if (__builtin_expect(!!(a3 != 0), 0)) {
                 return 0;
             }
             sub_143b0de70(((struct s_143b0de70_0 *)(v2)));
@@ -92,7 +92,7 @@ uint64_t sub_143b0dae0(void *a1, uint32_t a2, uint32_t a3)
             sub_143b0dfb0(((struct s_14029c7e0_0 *)(v2)));
             break;
         case 4:
-            if (a3 == 1) {
+            if (__builtin_expect(!!(a3 == 1), 1)) {
                 return ((uint64_t)(sub_143b0e180(((struct s_143b0e520_0 *)(v2)))).reg[0]);
             }
             if (a3 != 0) {
@@ -162,7 +162,7 @@ void sub_143b0dc60(struct s_143b0dc60_0 *a1)
 int32_t sub_143b0dc70(struct s_143b0dc70_0 *a1)
 {
     uint64_t v1, v7, v10, v11, v12, v17, v18;
-    uint16_t v2;
+    int16_t v2;
     uint8_t v3, v4, v13, v14;
     struct s_143b0dc70_32 *v5;
     struct s_145309ff0_0 *v6;
@@ -198,7 +198,7 @@ int32_t sub_143b0dc70(struct s_143b0dc70_0 *a1)
                 if (v8 != 6) {
                     v9 = v8;
                 } else {
-                    if (sub_140e93e80(((struct s_140e69ee0_32 *)(v5->f0x88_64)), v5->f0x19a_8) != 0) {
+                    if (__builtin_expect(!!(sub_140e93e80(((struct s_140e69ee0_32 *)(v5->f0x88_64)), v5->f0x19a_8) != 0), 1)) {
                         v6 = ((struct s_14012eab0_0 *)(((char *)((void *)a1)) + 16));
                         v7 = 5;
                         sub_145309ff0(v6, v7);
@@ -224,7 +224,7 @@ int32_t sub_143b0dc70(struct s_143b0dc70_0 *a1)
             if ((uint32_t)v10 > f32_to_i32_trunc((float)(int32_t)((uint32_t)v12 & 0x7fff) * 0.18310547f) + 6000) {
                 v13 = a1->f0x67_8;
                 v6 = ((struct s_14012eab0_0 *)(((char *)((void *)a1)) + 16));
-                if ((v13 & 6) != 2) {
+                if (__builtin_expect(!!((v13 & 6) != 2), 0)) {
                     v14 = v13 | 2;
                     v7 = 2;
                 } else {

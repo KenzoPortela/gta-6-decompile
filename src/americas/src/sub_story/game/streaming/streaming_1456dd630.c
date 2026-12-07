@@ -32,7 +32,7 @@ void sub_1456dd690(uint64_t a1)
     uint32_t v6;
     void *v7;
 
-    if (a1 == 0) {
+    if (__builtin_expect(!!(a1 == 0), 1)) {
         return;
     }
     v1 = *(uint64_u *)&g_149e4ff18;
@@ -70,7 +70,7 @@ void sub_1456dd730(struct s_1456dd730_0 *a1, struct s_1456dd730_1 *a2)
     uint64_t v1, v2, v3, v4;
 
     v1 = a2->f0x0_64;
-    if ((((uint32_t)v1 != 0) | ((uint32_t)(v1 >> 32) == 0)) == 0) {
+    if (__builtin_expect(!!((((uint32_t)v1 != 0) | ((uint32_t)(v1 >> 32) == 0)) == 0), 0)) {
         sub_1402a7e40(a1, (uint32_t)(v1 >> 32));
         v2 = a1->f0x8_64;
         v3 = a2->f0x8_64;

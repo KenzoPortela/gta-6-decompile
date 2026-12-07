@@ -13,8 +13,8 @@ uint64_t sub_1459b8480(uint32_t a1)
     uint32_t v7;
     uint8_t local_38[12];
 
-    v1 = *(ptr_u *)&g_14a922f98;
     *(uint32_u *)&local_38[8] = *(uint32_u *)&g_148568778;
+    v1 = *(ptr_u *)&g_14a922f98;
     v2 = v1 + 8;
     *(uint64_u *)local_38 = *(uint64_u *)&g_148568770;
     v3 = sub_140aa4f70(v2, local_38);

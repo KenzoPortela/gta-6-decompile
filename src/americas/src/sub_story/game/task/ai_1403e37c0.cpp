@@ -19,7 +19,7 @@ void class_146309280::vf18(void *a2)
     uint128_t local_48;
     uint128_t local_38;
 
-    if (((uint16_t (*)(FD_ANYARGS))VCALL(a2, 1))(a2)   != 2) {
+    if (__builtin_expect(!!(((uint16_t (*)(FD_ANYARGS))VCALL(a2, 1))(a2)   != 2), 0)) {
         v1 = NULL;
     } else {
         v1 = (struct s_1403e3a00_0 *)VCALL(a2, 16)(a2);
@@ -45,7 +45,7 @@ void class_146309280::vf18(void *a2)
             }
         }
     }
-    if (this->f0x48_64 != 0) {
+    if (__builtin_expect(!!(this->f0x48_64 != 0), 1)) {
         if (v1 == NULL) {
             return;
         }
@@ -90,7 +90,7 @@ uint64_t class_14618c2a0::vf18(void *a2)
 
     v1 = ((char *)((void *)this)) + 88;
     sub_140004b40(((struct s_140004b40_0 *)(v1)));
-    if (VCALL(a2, 5)(a2)   != 0) {
+    if (__builtin_expect(!!(VCALL(a2, 5)(a2)   != 0), 1)) {
         v2 = (void *)VCALL(a2, 5)(a2);
         v3 = (void *)VCALL(v2, 2)(v2);
         v4 = this->vt->vf5__purecall(this);

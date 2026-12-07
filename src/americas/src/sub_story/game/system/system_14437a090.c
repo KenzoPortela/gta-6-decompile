@@ -51,7 +51,7 @@ uint64_t sub_14437a090(uint32_t a1, void *a2, uint32_t a3, uint8_t a4, uint32_t 
     v17 = v15 & v1;
     v18 = *(uint32_u *)(v16 + (v17 << 4));
     v19 = v18 != 0;
-    if (((v18 != v1) & v19) != 1) {
+    if (__builtin_expect(!!(((v18 != v1) & v19) != 1), 0)) {
         v20 = v19;
     } else {
         v21 = (void *)(v16 + 16);

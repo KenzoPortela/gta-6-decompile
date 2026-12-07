@@ -27,8 +27,8 @@ int32_t sub_14221f0c0(void *a1, uint8_t a2)
     v8 = v3 + 1;
     do {
         v9 = (int8_t)((uint8_t)(v5 - 65) > 25 ? ((uint8_t)v5 == 92 ? 47 : (uint32_t)(uint8_t)v5) : (uint32_t)((uint8_t)v5 | 0x20)) + v7;
-        v10 = v9 * 1025;
         v11 = *(uint8_t *)v8;
+        v10 = v9 * 1025;
         v5 = ((uint64_t)v9 & 0xffffffffffffff00) | v11;
         v7 = (v10 >> 6) ^ v10;
         v12 = (v11 ^ 0x22) | v6;

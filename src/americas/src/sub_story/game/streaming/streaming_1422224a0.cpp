@@ -13,7 +13,7 @@ int8_t class_14618dfa0::vf1(uint32_t a2)
     v2 = this->f0xc_32;
     v3 = (uint64_t)v2 << 2;
     v4 = ((char *)(v1)) + v3;
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 1)) {
         return v1 != v4;
     }
     do {

@@ -12,9 +12,9 @@
 
 uint64_t sub_144ebd500(struct s_144ebd560_0 *a1, struct s_140673090_2 *a2, uint128_t a3, uint8_t a4)
 {
-    uint64_t v1;
+    int64_t v1;
 
-    if (a4 != 0) {
+    if (__builtin_expect(!!(a4 != 0), 0)) {
         v1 = 0;
     } else {
         v1 = (uint32_t)sub_144ebd560(a1, a2, a3);
@@ -43,7 +43,7 @@ int32_t sub_144ebd560(struct s_144ebd560_0 *a1, struct s_140673090_2 *a2, uint12
     int32_t v7, v8, v9;
 
     v1 = *(uint8_t *)(a1->f0x90_64 + 1041) == 2;
-    if ((a1->f0x74_8 & 1) == 0) {
+    if (__builtin_expect(!!((a1->f0x74_8 & 1) == 0), 1)) {
         return (uint32_t)v1;
     }
     v2 = (struct s_144ebd560_33 *)sub_144fd37b0(a1);
@@ -58,7 +58,7 @@ int32_t sub_144ebd560(struct s_144ebd560_0 *a1, struct s_140673090_2 *a2, uint12
     sub_140673090(a1, (void *)a1 + 940, a2, a3, v4->f0x29530_32, v5, v6);
     v7 = a1->f0x3ac_32;
     v8 = a1->f0x3b0_32;
-    if (v8 > 0) {
+    if (__builtin_expect(!!(v8 > 0), 0)) {
         v9 = v7 >= v8 ? v8 : v7;
         a1->f0x3ac_32 = v9;
         v10 = v9;

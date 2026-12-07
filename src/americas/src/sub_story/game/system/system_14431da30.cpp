@@ -370,8 +370,8 @@ void sub_14431e330(struct s_14431e330_0 *a1, struct s_14431e330_1 *a2, void *a3)
                 *(uint8_t *)(((char *)(v9)) + v23) = v7;
                 a1->f0x4_32 = a1->f0x4_32 + 1;
                 v24 = (v8 << 4) | v23;
-                v25 = (void *)a1->f0x8_64;
                 v26 = a1->f0x0_32 << 4;
+                v25 = (void *)a1->f0x8_64;
                 if (v24 == v26) {
                     v27 = v24;
                 } else {
@@ -640,8 +640,8 @@ void sub_14431e950(struct s_14431e950_0 *a1, struct s_14431e950_1 *a2, void *a3)
                 *(uint8_t *)(((char *)(v9)) + v23) = v7;
                 a1->f0x4_32 = a1->f0x4_32 + 1;
                 v24 = (v8 << 4) | v23;
-                v25 = (void *)a1->f0x8_64;
                 v26 = a1->f0x0_32 << 4;
+                v25 = (void *)a1->f0x8_64;
                 if (v24 == v26) {
                     v27 = v24;
                 } else {
@@ -773,8 +773,8 @@ void class_1465c5790::sub_14431ec90()
                     v9 = (struct s_14431ec90_35 *)sub_14523f890(((void *)(this->f0x10_64)));
                     sub_141317e70(((struct s_1401ef860_0 *)(*(uint64_u *)v8)), ((struct class_14633aab0 *)(v9->f0x50_64)));
                     v10 = *(uint32_u *)local_58;
-                    v11 = *(ptr_u *)&local_58[8];
                     v12 = v10 << 4;
+                    v11 = *(ptr_u *)&local_58[8];
                     if (v12 == 0) {
                         v13 = 0;
                     } else {
@@ -820,8 +820,8 @@ void class_1465c5790::sub_14431ec90()
                         } while (v21 != (uint64_t)(*(uint32_u *)local_58 & 0xfffffff) * 272 + *(uint64_u *)&local_58[8]);
                     }
                     v22 = *(uint32_u *)local_68;
-                    v23 = *(ptr_u *)&local_68[8];
                     v24 = v22 << 4;
+                    v23 = *(ptr_u *)&local_68[8];
                     if (v24 == 0) {
                         v25 = 0;
                     } else {
@@ -1168,7 +1168,7 @@ int32_t sub_14431f7b0(struct s_14431f7b0_0 *a1)
             if (v7 == NULL) goto continue_b6;
             if (((uint8_t (*)(FD_ANYARGS))VCALL(v7, 0))(v7, 0x9515e90a)   == 0) goto continue_b6;
             v8 = (void *)v7->f0x40_64;
-            if (v8 == NULL) {
+            if (__builtin_expect(!!(v8 == NULL), 0)) {
                 return 0;
             }
             *(uint128_t *)local_48 = 0;

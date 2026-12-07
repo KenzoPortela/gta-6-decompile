@@ -26,7 +26,7 @@ void sub_1454e1c70(void)
     v5 = *(ptr_u *)&g_1487a1150;
     v6 = *(uint32_u *)&g_1487b2a8c;
     v7 = v4 - 1;
-    if (v4 != 0) {
+    if (__builtin_expect(!!(v4 != 0), 1)) {
         v8 = 0;
         v9 = 0;
         for (;;) {
@@ -38,13 +38,13 @@ void sub_1454e1c70(void)
                 *(uint32_u *)&g_1487b2a88 = v13;
                 v9 = v13;
             }
-            if (v9 > v6) {
+            if (__builtin_expect(!!(v9 > v6), 1)) {
                 *(uint32_u *)&g_1487b2a8c = v9;
                 v6 = v9;
             }
             v14 = *(uint32_u *)(v11 + 12);
             v15 = *(uint32_u *)(v11 + 8);
-            if (v15 != -1) {
+            if (__builtin_expect(!!(v15 != -1), 1)) {
                 v16 = 1;
             } else {
                 v16 = v14 != -1;

@@ -35,7 +35,7 @@ void *sub_1410fa1d0(uint32_t a1)
     void *v4, *v5, *v13, *v14;
     uint64_t v6, v7, v15, v16;
     struct s_1410fa1d0_33 *v9;
-    int32_t v12;
+    uint32_t v12;
 
     v1 = *(ptr_u *)&g_14a922f70;
     if (v1 == NULL) {

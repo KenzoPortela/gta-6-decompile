@@ -35,7 +35,7 @@ void sub_140fbe2a0(struct class_1465f7790 *a1, struct s_144ddfe30_1 *a2, void *a
         sub_144dd3330(((void *)(v5->f0x0_32)), local_54);
         v7 = sub_140fbe420(a1, *(uint32_u *)local_54);
         v8 = v5->f0x4_8;
-        if ((uint8_t)v7 != 0) {
+        if (__builtin_expect(!!((uint8_t)v7 != 0), 0)) {
             v9 = ((struct s_140fbe2a0_32 *)(((char *)((void *)v5)) + 5));
             if (v8 == 0) {
                 v5 = v9;
@@ -90,7 +90,7 @@ int32_t sub_140fbe420(struct class_1465f7790 *a1, uint32_t a2)
     }
     *(uint32_u *)&local_58[12] = 0;
     v2 = *(uint64_u *)&local_58[16];
-    if (((v2 == 0) | ((uint64_t)local_40 == v2)) == 0) {
+    if (__builtin_expect(!!(((v2 == 0) | ((uint64_t)local_40 == v2)) == 0), 0)) {
         sub_144d9c130(v2);
     }
     return v1;

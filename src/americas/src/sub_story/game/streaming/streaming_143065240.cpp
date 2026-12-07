@@ -25,7 +25,7 @@ void class_146333980::sub_143065240()
     struct s_143065240_32 *v5;
     struct s_1430652c0_0 *v8;
 
-    if (this->f0x48_32 == 0) {
+    if (__builtin_expect(!!(this->f0x48_32 == 0), 1)) {
         return;
     }
     v1 = this->f0xa8_32;

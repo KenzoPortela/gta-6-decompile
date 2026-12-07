@@ -10,7 +10,7 @@ float sub_144e3c060(float a1, uint8_t a2)
 {
     float v1, v2, v3;
 
-    if (a2 != 0) {
+    if (__builtin_expect(!!(a2 != 0), 1)) {
         v1 = 7.0f;
     } else {
         if (*(uint8_t *)&g_1498d781d == 1 && *(float_u *)&g_1498d7810 >= *(float_u *)&g_1498d7830) {

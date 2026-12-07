@@ -7,7 +7,7 @@
 
 void sub_141477df0(void *a1, void *a2, uint64_t a3)
 {
-    uint64_t v1, v5, v6, v12, v18, v23, v25, v32;
+    int64_t v1, v5, v6, v12, v18, v23, v25, v32;
     void *v2, *v3, *v4, *v13, *v15, *v24, *v27, *v28, *v29, *v31, *v33, *v35;
     int64_t v7, v8, v10, v11, v14, v17, v19, v20, v21, v22, v26;
     struct s_1414780f0_1 *v9;
@@ -20,7 +20,7 @@ void sub_141477df0(void *a1, void *a2, uint64_t a3)
     uint8_t local_50[16];
 
     v1 = (uint64_t)a2 - (uint64_t)a1;
-    if ((int64_t)v1 > 256) {
+    if (__builtin_expect(!!((int64_t)v1 > 256), 0)) {
         if ((int64_t)a3 >= 1) {
             v2 = a2;
             do {
@@ -28,14 +28,14 @@ void sub_141477df0(void *a1, void *a2, uint64_t a3)
                 v3 = *(ptr_u *)local_50;
                 v4 = *(ptr_u *)&local_50[8];
                 a3 = (a3 >> 2) + (a3 >> 1);
-                if ((int64_t)((uint64_t)v3 - (uint64_t)a1) >= (int64_t)((uint64_t)v2 - (uint64_t)v4)) {
-                    sub_141477df0(v4, a2, a3);
-                    v2 = v3;
-                    a2 = v3;
-                } else {
+                if (!((int64_t)((uint64_t)v3 - (uint64_t)a1) >= (int64_t)((uint64_t)v2 - (uint64_t)v4))) {
                     sub_141477df0(a1, v3, a3);
                     v2 = a2;
                     a1 = v4;
+                } else {
+                    sub_141477df0(v4, a2, a3);
+                    v2 = v3;
+                    a2 = v3;
                 }
                 v1 = (uint64_t)v2 - (uint64_t)a1;
                 if ((int64_t)v1 < 257) goto L_b1;
@@ -76,7 +76,7 @@ void sub_141477df0(void *a1, void *a2, uint64_t a3)
                     v15 = a1 + (v14 << 3);
                     if ((uint8_t)sub_1414780f0(*(uint64_u *)v15, v9) == 0) break;
                     *(uint64_u *)(a1 + (v10 << 3)) = *(uint64_u *)v15;
-                    if (v14 < v8) {
+                    if (__builtin_expect(!!(v14 < v8), 0)) {
                         v10 = v14;
                         goto continue_b30;
                     }
@@ -162,8 +162,8 @@ L_b1:
                 v33 = v31;
             }
         }
-        v35 = v28 + 8;
         *(ptr_u *)v31 = v30;
+        v35 = v28 + 8;
         if (v35 == a2) {
             return;
         }

@@ -64,7 +64,7 @@ void sub_1456d1210(struct s_1456d1210_0 *a1)
     v3 = (void *)(a1->f0x8_64 & 0xfffffffffffffff0);
     if (v3 != NULL) {
         v4 = *(uint32_u *)(*(uint64_u *)(v3 + 32) + 92);
-        if ((uint8_t)sub_144fc6490(v4) == 0) {
+        if (__builtin_expect(!!((uint8_t)sub_144fc6490(v4) == 0), 0)) {
             if ((uint8_t)sub_144fc64b0(v4) != 0) {
                 sub_140b09af0(*(uint64_u *)&g_14ab5d000, v3, 0, 0);
             }
@@ -96,7 +96,7 @@ void sub_1456d12b0(struct s_1456d12b0_0 *a1, uint32_t a2)
         v8 = *(uint128_t *)v7;
         v9 = movemask8x16(v_select8x16(v8, v_neg8x16(v8), v8) & v_ne8x16(v8, 0));
         v10 = v9 == 0 ? 16 : ctz32(v9);
-        if (v1 != v2) {
+        if (__builtin_expect(!!(v1 != v2), 0)) {
             if (v10 == 0) break;
             v11 = a1->f0x0_32;
             v12 = v11 - 1;

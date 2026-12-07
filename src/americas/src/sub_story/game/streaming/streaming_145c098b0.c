@@ -124,8 +124,8 @@ void sub_145c09930(struct s_145c09930_0 *a1, struct s_145c09930_1 *a2, float a3,
     }
     v39 = a1->f0x60_f32;
     v40 = a1->f0xd0_f32;
-    v41 = a1->f0x140_f32;
     v42 = a1->f0x1b0_f32;
+    v41 = a1->f0x140_f32;
     v43 = a1->f0x220_f32;
     v44 = 900.0f - (v43 + (v42 + v41 + (v40 + v39)) + a1->f0x290_f32);
     if (1e-6f > v44) {
@@ -173,7 +173,7 @@ void sub_145c09930(struct s_145c09930_0 *a1, struct s_145c09930_1 *a2, float a3,
     v62 = v_shuffle32x4(v_shuffle32x4(v_shuffle32x4(*(uint128_t *)&a1->f0x290_32, (uint128_t)as_u32(v43), 0, 4, 2, 3), (uint128_t)as_u32(v42), 0, 1, 4, 3), (uint128_t)as_u32(v41), 0, 1, 2, 4);
     v63 = v_fmuladd32x4(v_fmul32x4(v_shuffle32x4((uint128_t)as_u32(v3), (uint128_t)as_u32(v3), 0, 0, 0, 0), v_fsub32x4(u128(0x4316000043160000, 0x4316000043160000), v62)), v_shuffle32x4((uint128_t)as_u32(v51), (uint128_t)as_u32(v51), 0, 0, 0, 0), v62);
     v64 = movemask32x4(v_fcmp_olt32x4(v63, u128(0x4316000043160000, 0x4316000043160000)));
-    if ((v64 & 8) != 0) {
+    if (__builtin_expect(!!((v64 & 8) != 0), 0)) {
         v65 = v_shuffle32x4(v63, v63, 3, 3, 7, 7);
     } else {
         v65 = 0x43160000;
@@ -209,7 +209,7 @@ void sub_145c09930(struct s_145c09930_0 *a1, struct s_145c09930_1 *a2, float a3,
 void *sub_145c09f20(void *a1, struct s_145c09f20_1 *a2, void *a3, float a4, uint32_t a5)
 {
     uint128_t v1, v2;
-    uint32_t v3;
+    int32_t v3;
 
     v1 = *(uint128_t *)a2;
     v2 = v_fsub32x4(*(uint128_t *)a3, v1);

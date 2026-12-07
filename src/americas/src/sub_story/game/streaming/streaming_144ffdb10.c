@@ -233,11 +233,11 @@ void sub_144ffdfe0(struct s_144ffdfe0_0 *a1)
     uint32_t v1;
     uint64_t v2, v3, v4, v8, v10, v13, v14, v16;
     void *v5, *v6, *v9, *v11, *v15, *v17;
-    int32_t v7, v12;
+    uint32_t v7, v12;
 
     qsort(a1, (int64_t)(int32_t)a1->f0x700_32, 112, sub_1455d4080);
     v1 = a1->f0x700_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return;
     }
     v2 = 0;
@@ -256,7 +256,7 @@ void sub_144ffdfe0(struct s_144ffdfe0_0 *a1)
             v11 = (void *)a1 + v10 * 112;
             v12 = *(uint32_u *)(v11 + 80);
             if (v7 <= v12) goto continue_144ffe0c9;
-            if (v12 != 0) {
+            if (__builtin_expect(!!(v12 != 0), 0)) {
                 v13 = 0;
                 do {
                     v14 = *(uint64_u *)(v11 + (v13 << 3));

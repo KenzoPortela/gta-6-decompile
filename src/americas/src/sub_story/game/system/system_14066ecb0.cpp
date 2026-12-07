@@ -20,7 +20,7 @@ float class_1465bc570::vf5(uint64_t a2, uint8_t a3)
     this->f0x40_f32 = v2;
     v3 = this->f0x48_f32;
     v4 = v2 - v3;
-    if (!(1e-6f >= f32_max_x86(as_f32(as_u32(v4) ^ 0x80000000), v4))) {
+    if (__builtin_expect(!!(!(1e-6f >= f32_max_x86(as_f32(as_u32(v4) ^ 0x80000000), v4))), 0)) {
         this->f0x50_8 = (this->f0x50_8 & 0xdf) | ((v2 > v3) << 5);
     }
     return v2;
@@ -33,7 +33,7 @@ float sub_14066ed40(uint32_t a1, void *a2, void *a3)
     void *v4;
     uint128_t v5;
 
-    if (a1 != 0) {
+    if (__builtin_expect(!!(a1 != 0), 0)) {
         v1 = (uint64_t)a1 << 3;
         v2 = 0;
         v3 = 0x3f800000;
@@ -43,7 +43,7 @@ float sub_14066ed40(uint32_t a1, void *a2, void *a3)
             v5 = VCALL(v4, 5)(v4);
             v3 = as_u32(as_f32((uint32_t)v5) * as_f32(v3));
             v2 = v2 + 8;
-            if (v1 == v2) {
+            if (__builtin_expect(!!(v1 == v2), 1)) {
                 return as_f32(v3);
             }
         }
@@ -63,7 +63,7 @@ void class_1465bc570::sub_14066edc0(uint8_t a2)
     }
     this->f0x60_f32 = v1;
     v2 = this->f0x68_f32;
-    if (!(1e-6f >= f32_max_x86(as_f32(as_u32(v2) ^ 0x80000000), v2))) {
+    if (__builtin_expect(!!(!(1e-6f >= f32_max_x86(as_f32(as_u32(v2) ^ 0x80000000), v2))), 0)) {
         v3 = *(float_u *)&g_14a958364;
         v4 = this->f0x5c_f32;
         v5 = f32_fma(v2 * (v3 + v3), this->f0x6c_f32, 1.0f);
@@ -110,13 +110,13 @@ uint128_t class_146641560::sub_14066ef80(uint64_t a2, void *a3, uint64_t a4, uin
     if (a7 != 0) {
         return 0;
     }
-    if (v4 == 0) {
+    if (__builtin_expect(!!(v4 == 0), 0)) {
         if (!(v2 > -1e-6f)) {
             return ((uint128_t)(((uint128_t (*)(FD_ANYARGS))sub_14066eff0)(a4, v1, ((struct s_14002b5a0_0 *)(this->f0x38_64)))));
         }
         v5 = (uint128_t)as_u32(v2);
     } else {
-        if (!(v3 > -1e-6f)) {
+        if (__builtin_expect(!!(!(v3 > -1e-6f)), 1)) {
             v6 = (struct s_14066eff0_2 *)this->f0x30_64;
             return ((uint128_t)(((uint128_t (*)(FD_ANYARGS))sub_14066eff0)(a2, a3, v6)));
         }

@@ -28,7 +28,7 @@ uint64_t class_146325880::vf6(void *a2, struct s_140007b80_0 *a3)
     struct s_142ad4c20_33 *v11;
     uint16_t v12, v31, v52;
     void *v13, *v32, *v44, *v47, *v53;
-    uint32_t v38, v39, v40, v42, v43, v46, v48, v49, v50, v59;
+    int32_t v38, v39, v40, v42, v43, v46, v48, v49, v50, v59;
     uint128_t v41, v45;
     uint8_t local_48[20];
 
@@ -256,11 +256,11 @@ int32_t class_146325880::vf7(void *a2, void *a3, struct s_1418d2ff0_0 *a4, uint6
             return 8;
         }
     }
-    if (*(uint32_u *)a2 == 0) {
+    if (__builtin_expect(!!(*(uint32_u *)a2 == 0), 0)) {
         return 0;
     }
     if (*(uint32_u *)a3 == 0x9c783318) {
-        if ((uint8_t)sub_141fc2a00() == 0) {
+        if (__builtin_expect(!!((uint8_t)sub_141fc2a00() == 0), 0)) {
             if ((uint8_t)sub_142ad5220(*(uint32_u *)a2) != 0) {
                 if ((uint32_t)sub_142ad5250(a4) < 1000) {
                     return 7;

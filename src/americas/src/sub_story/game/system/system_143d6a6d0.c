@@ -13,7 +13,7 @@ uint64_t sub_143d6a6d0(struct s_143d6a6d0_0 *a1)
 
     v1 = a1->f0x6f0_f32;
     v2 = f32_unordered(v1, 3.4028235e38f);
-    if (f32_lessgreater(v1, 3.4028235e38f) || v2) {
+    if (__builtin_expect(!!(f32_lessgreater(v1, 3.4028235e38f) || v2), 0)) {
         v3 = (void *)(a1->f0x8_64 & 0xfffffffffffffff0);
         v4 = VCALL(v3, 67)(v3, &local_28,   &v5);
         v6 = v_fsub32x4(local_28, *(uint128_u *)&a1->f0x6f0_32);

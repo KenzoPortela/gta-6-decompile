@@ -14,8 +14,8 @@ uint64_t class_146187c20__vf25(struct class_146187c20 *self, uint64_t a2)
     bool v4;
 
     v1 = (uint64_t)self->vt->vf24__purecall;
-    if (v1 != (uint64_t)class_1461dcb80__vf24) {
-        if (v1 != (uint64_t)class_1466e2290__vf24) {
+    if (__builtin_expect(!!(v1 != (uint64_t)class_1461dcb80__vf24), 0)) {
+        if (__builtin_expect(!!(v1 != (uint64_t)class_1466e2290__vf24), 0)) {
             if (v1 == (uint64_t)class_1461883a0__vf24) {
                 return ((int8_t (*)(FD_ANYARGS))class_1461883a0__vf24)((struct class_1461883a0 *)self, a2, 0);
             }

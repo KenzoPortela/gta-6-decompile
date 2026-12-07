@@ -22,7 +22,7 @@ void *sub_14254a410(struct s_14254a410_0 *a1, uint32_t a2)
     } else {
         v1 = (void *)a1->f0x10_64;
     }
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         v1 = (void *)a1->f0x8_64;
     }
     return v1;

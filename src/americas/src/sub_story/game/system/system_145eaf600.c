@@ -7,7 +7,7 @@ void *sub_145eaf600(uint32_t a1, void *a2, uint32_t a3)
     uint32_t v1, v2, v3, v4, v6, v7, v8;
     void *v5;
 
-    if (a1 == 0) {
+    if (__builtin_expect(!!(a1 == 0), 1)) {
         return NULL;
     }
     v1 = a3 & 0x3fffff;

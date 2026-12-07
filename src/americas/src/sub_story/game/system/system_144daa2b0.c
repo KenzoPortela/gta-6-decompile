@@ -21,7 +21,7 @@ void sub_144daa2e0(void)
     float v2;
     uint64_t local_10;
 
-    if ((*(uint32_u *)&g_149e4f5c0 & 0x7fffffff) == 0) {
+    if (__builtin_expect(!!((*(uint32_u *)&g_149e4f5c0 & 0x7fffffff) == 0), 0)) {
         QueryPerformanceFrequency(&local_10);
         v1 = local_10;
         v2 = 1.0f / (float)v1;

@@ -4,7 +4,7 @@
 
 void *sub_145ecc000(uint32_t a1, void *a2, uint32_t a3)
 {
-    uint32_t v1, v2, v3, v6, v9;
+    int32_t v1, v2, v3, v6, v9;
     uint64_t v4;
     void *v5, *v8;
     uint8_t v7, v10;

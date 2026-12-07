@@ -7,7 +7,7 @@ void sub_141ca1e80(struct s_141ca1e80_0 *a1, uint64_t a2, fn_t a3)
 {
     uint64_t v1, v2, v3;
     void *v4, *v5;
-    uint32_t v6;
+    int32_t v6;
 
     v1 = a1->f0x20_64;
     if (v1 == 0) {

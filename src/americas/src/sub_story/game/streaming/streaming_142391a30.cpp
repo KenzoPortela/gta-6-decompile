@@ -14,7 +14,7 @@
 
 void sub_142391a30(struct s_142391a50_0 *a1, uint32_t a2)
 {
-    if (a2 == 8) {
+    if (__builtin_expect(!!(a2 == 8), 1)) {
         sub_142391ae0(a1); return;
     }
     if (a2 == 1) {

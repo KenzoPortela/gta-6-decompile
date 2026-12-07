@@ -62,8 +62,8 @@ struct class_1461d7b50 *class_1461d7b50::ctor(uint64_t a2)
 
 struct s_141279050_0 *sub_141279050(struct s_141279050_0 *a1, uint64_t a2)
 {
-    a1->f0x0_64 = 0;
     a1->f0x8_64 = 0xffffffff00000000;
+    a1->f0x0_64 = 0;
     a1->f0x10_32 = 0;
     a1->f0x18_32 = 0;
     a1->f0x1c_8 = 255;

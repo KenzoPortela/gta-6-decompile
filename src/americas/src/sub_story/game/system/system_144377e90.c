@@ -7,7 +7,7 @@
 
 uint64_t sub_144377e90(struct s_144975c20_0 *a1, struct class_1462feb60 *a2, uint32_t a3)
 {
-    if (a3 <= 34) {
+    if (__builtin_expect(!!(a3 <= 34), 1)) {
         switch ((uint64_t)a3) {
         case 0: case 12: case 24:
             return ((int8_t (*)(FD_ANYARGS))sub_144975c20)(a1, a2, 0, &g_146766408);

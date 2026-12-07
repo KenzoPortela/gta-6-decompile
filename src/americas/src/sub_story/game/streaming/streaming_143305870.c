@@ -8,8 +8,8 @@ void sub_143305870(uint64_t a1, struct class_1463f5290 *a2)
 {
     if (a2 != NULL) {
         a2->f0x8_64 = 0;
-        a2->f0x10_32 = 0;
         a2->vt = (void *)&g_1463f5290;
+        a2->f0x10_32 = 0;
         a2->f0x18_32 = 0;
     }
     return;

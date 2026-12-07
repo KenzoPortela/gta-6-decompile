@@ -16,8 +16,8 @@ struct s_141b351d0_1 *class_1461d8dd0::vf12()
     struct s_144dd9ac0_16 *v2;
 
     v1 = (uint64_t)this->vt->vf6;
-    if (v1 != (uint64_t)class_1461d96f0__vf6) {
-        if (v1 != (uint64_t)class_1461d9dc0__vf6) {
+    if (__builtin_expect(!!(v1 != (uint64_t)class_1461d96f0__vf6), 0)) {
+        if (__builtin_expect(!!(v1 != (uint64_t)class_1461d9dc0__vf6), 0)) {
             v2 = (struct s_144dd9ac0_16 *)((fn_t)v1)(this, class_1461d9dc0__vf6);
         } else {
             v2 = (struct s_144dd9ac0_16 *)((void * (*)(FD_ANYARGS))class_1461d9dc0__vf6)((struct class_1461d9dc0 *)this, 16);
@@ -49,7 +49,7 @@ uint64_t class_1461d96f0__vf6(struct class_1461d96f0 *self)
         return 0;
     }
     v2 = *(uint64_u *)(v1->f0x0_64 + 160);
-    if (v2 != (uint64_t)class_1465fb190__vf20) {
+    if (__builtin_expect(!!(v2 != (uint64_t)class_1465fb190__vf20), 0)) {
         return ((fn_t)v2)(v1, 0);
     }
     return class_1465fb190__vf20((struct class_1465fb190 *)v1, 0);

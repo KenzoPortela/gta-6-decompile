@@ -19,7 +19,7 @@ int8_t sub_14550da40(uint64_t a1, void *a2)
     v4 = 0;
     v5 = v1;
     do {
-        if ((uint32_t)v1 != -1) {
+        if (__builtin_expect(!!((uint32_t)v1 != -1), 0)) {
             if ((int32_t)v1 < 0) goto continue_b8;
             if ((*(uint32_u *)(v2 + ((uint64_t)(v4 >> 5) << 2)) >> (v4 & 0x1f)) & 1) {
                 *(uint32_u *)a2 = 0xffffffff;
@@ -31,7 +31,7 @@ int8_t sub_14550da40(uint64_t a1, void *a2)
             *(uint32_u *)a2 = v4;
             v5 = v4;
         }
-        if ((int32_t)v5 < 0) {
+        if (__builtin_expect(!!((int32_t)v5 < 0), 0)) {
             v1 = (uint32_t)v5;
         } else {
             if (v4 != (uint32_t)(v3 + v5)) {

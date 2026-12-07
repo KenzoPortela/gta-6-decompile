@@ -28,7 +28,7 @@ void sub_141b7be00(struct s_141b7be00_0 *a1)
     struct s_141b7be00_33 *v5;
 
     v1 = *(ptr_u *)&g_14ab7eb48;
-    if ((void *)v1 != a1) {
+    if (__builtin_expect(!!((void *)v1 != a1), 0)) {
         v2 = *(ptr_u *)&g_14ab7eb50;
         if ((void *)v2 == a1) {
             v3 = (struct s_141b7be00_37 *)v2->f0x140_64;
@@ -47,7 +47,7 @@ void sub_141b7be00(struct s_141b7be00_0 *a1)
         v5 = (struct s_141b7be00_33 *)v1->f0x138_64;
         *(ptr_u *)&g_14ab7eb48 = v5;
         a1->f0x138_64 = 0;
-        if (v5 == NULL) {
+        if (__builtin_expect(!!(v5 == NULL), 0)) {
             *(uint64_u *)&g_14ab7eb50 = 0;
         } else {
             v5->f0x140_64 = 0;

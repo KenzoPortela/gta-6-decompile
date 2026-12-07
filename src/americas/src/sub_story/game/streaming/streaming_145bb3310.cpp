@@ -20,7 +20,7 @@
 uint64_t class_1465facf0::vf2()
 {
     v256_t v1;
-    uint32_t v2;
+    int32_t v2;
 
     ((struct class_1465fb480 *)((struct class_1465fb480 *)this))->vf2();
     this->f0x6e2_8 = 0;

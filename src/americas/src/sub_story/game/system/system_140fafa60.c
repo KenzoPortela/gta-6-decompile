@@ -12,7 +12,7 @@ void sub_140fafa60(void *a1, void *a2)
 
     v1 = *(uint8_t *)a2;
     v2 = v1;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return;
     }
     v3 = 0;

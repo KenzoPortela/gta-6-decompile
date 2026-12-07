@@ -8,7 +8,7 @@ void *sub_142553100(struct s_142553100_0 *a1)
     uint32_t v1, v6, v13, v14, v15;
     void *v2, *v3, *v7, *v9, *v10;
     uint64_t v4, v5, v11, v12;
-    int32_t v8;
+    uint32_t v8;
 
     if (a1->f0x20_8 != 1 || a1->f0x21_8 == 1) {
         v1 = a1->f0x14_32;

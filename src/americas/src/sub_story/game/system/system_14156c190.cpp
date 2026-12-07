@@ -55,7 +55,7 @@ void sub_14156c240(struct s_14156c240_0 *a1, void *a2, uint64_t a3, uint64_t a4)
     for (;;) {
         v6 = (v2 + v5) & v3;
         v7 = v6 + v4;
-        if (v7 > v1) {
+        if (__builtin_expect(!!(v7 > v1), 0)) {
             v6 = 0;
             break;
         }

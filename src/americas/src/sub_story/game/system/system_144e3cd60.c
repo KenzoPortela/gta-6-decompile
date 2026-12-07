@@ -13,7 +13,7 @@ int32_t sub_144e3cd60(struct s_144e3cd60_0 *a1)
     struct s_144e3cd60_32 *v2;
     uint32_t v3, v4, v5;
 
-    if ((a1->f0x37_8 & 1) != 0) {
+    if (__builtin_expect(!!((a1->f0x37_8 & 1) != 0), 0)) {
         v1 = a1->f0x30_8 == 4;
     } else {
         v1 = 0;

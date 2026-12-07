@@ -6,14 +6,14 @@
 
 uint64_t class_14632df10::vf5(struct s_140007b80_0 *a2)
 {
-    uint32_t v1, v3, v4, v5;
+    int32_t v1, v3, v4, v5;
     void *v2, *v13;
     uint64_t v6, v7, v8, v9, v10, v11, v12;
     bool v14;
 
     v1 = this->f0x30_32;
-    v2 = (void *)this->f0x38_64;
     v3 = v1 << 4;
+    v2 = (void *)this->f0x38_64;
     if (v3 == 0) {
         v4 = 0;
     } else {

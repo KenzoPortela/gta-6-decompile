@@ -183,7 +183,7 @@ void sub_1412f18d0(void *a1, struct s_1412f18d0_1 *a2, uint64_t a3, int32_t a4)
     *(v256_u *)(v2 + 688) = *(v256_u *)((void *)a2 + 544);
     *(v256_u *)(v2 + 720) = v20;
     memcpy(v2 + 752, (void *)a2 + 608, 228);
-    if (!v7) {
+    if (__builtin_expect(!!(!v7), 0)) {
         v21 = a2->f0x36c_32;
         *(uint32_u *)(v2 + 1020) = v21;
         if (v21 != 0) {

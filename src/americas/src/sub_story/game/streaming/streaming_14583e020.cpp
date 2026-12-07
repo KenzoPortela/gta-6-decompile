@@ -8,7 +8,7 @@ int8_t class_1465b2120::vf11()
     void *v1;
 
     v1 = (void *)this->f0x28_64;
-    if (((v1 != NULL) & (this->f0x20_64 != 0)) == 1) {
+    if (__builtin_expect(!!(((v1 != NULL) & (this->f0x20_64 != 0)) == 1), 0)) {
         return *(uint8_t *)v1;
     }
     return 0;

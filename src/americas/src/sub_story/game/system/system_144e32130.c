@@ -6,7 +6,7 @@
 
 void *sub_144e32130(struct s_144e32130_0 *a1)
 {
-    if (a1->f0x48_8 == 0) {
+    if (__builtin_expect(!!(a1->f0x48_8 == 0), 1)) {
         a1 = *(ptr_u *)(a1->f0x40_64 + 8);
     }
     return (void *)a1;

@@ -12,7 +12,7 @@ void *class_14639b880::vf57(uint32_t a2)
         VCALL(v1, 57)(v1, a2);
     }
     v2 = (void *)this->vt->vf67__purecall(this);
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 0)) {
         return v2;
     }
     return ((void *)(VCALL(v2, 57)(v2, a2)));

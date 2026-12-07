@@ -6,7 +6,7 @@
 
 void class_14632df10::vf6(void *a2, struct s_140007b80_0 *a3)
 {
-    uint32_t v1, v2, v4, v6, v7, v10, v12, v13, v14, v23;
+    int32_t v1, v2, v4, v6, v7, v10, v12, v13, v14, v23;
     void *v3, *v8, *v11, *v17;
     uint128_t v5, v9;
     uint64_t v15, v18, v19, v20, v21, v22;

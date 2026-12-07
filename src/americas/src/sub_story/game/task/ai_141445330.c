@@ -20,7 +20,7 @@
 uint64_t sub_141445330(struct s_141445370_0 *a1, struct s_141445330_1 *a2)
 {
     if (a2->f0x22_8 == 1) {
-        if ((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(0, *(uint128_u *)a2)) & 7) != 0) {
+        if (__builtin_expect(!!((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(0, *(uint128_u *)a2)) & 7) != 0), 1)) {
             return sub_141445370(a1, sub_141535ec0, a2);
         }
     }

@@ -30,7 +30,7 @@ void sub_141679170(struct s_141679170_0 *a1, uint128_t a2)
 
     a1->f0x6c_32 = a2;
     v1 = (struct s_141727400_0 *)a1->f0x50_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_141727400(v1, a2); return;
     }
     return;

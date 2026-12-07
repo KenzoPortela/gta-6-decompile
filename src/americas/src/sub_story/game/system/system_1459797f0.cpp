@@ -29,7 +29,7 @@ struct class_14647aaa0 *class_14647aaa0::ctor(uint64_t a2, struct s_1459797f0_2 
     this->f0xdd_8 = v1;
     this->f0xde_8 = 1;
     v2 = a3->f0x3c_f32;
-    if (!(1e-6f > f32_max_x86(as_f32(as_u32(v2) ^ 0x80000000), v2))) {
+    if (__builtin_expect(!!(!(1e-6f > f32_max_x86(as_f32(as_u32(v2) ^ 0x80000000), v2))), 0)) {
         this->f0xc0_f32 = f32_fma(v2, 0.017453292f, a4);
     }
     v3 = atomic_add32((uint64_t)&g_148ef9ac0, 1);
@@ -57,16 +57,16 @@ void class_14647aaa0::sub_145979930()
         return;
     }
     v2 = v1->f0x30_f32;
-    if (1e-6f > f32_max_x86(as_f32((uint32_t)((uint128_t)as_u32(v2) ^ u128(0x8000000080000000, 0x8000000080000000))), v2)) {
+    if (__builtin_expect(!!(1e-6f > f32_max_x86(as_f32((uint32_t)((uint128_t)as_u32(v2) ^ u128(0x8000000080000000, 0x8000000080000000))), v2)), 0)) {
         this->f0xc4_32 = 0;
         return;
     }
-    if (v1->f0x5a_8 == 1) {
-        if (v1->f0x5b_8 == 1) {
+    if (__builtin_expect(!!(v1->f0x5a_8 == 1), 1)) {
+        if (__builtin_expect(!!(v1->f0x5b_8 == 1), 0)) {
             this->f0xc4_32 = 1;
             return;
         }
-        if (v1->f0x5c_8 != 1) {
+        if (__builtin_expect(!!(v1->f0x5c_8 != 1), 1)) {
             if (v1->f0x60_32 == 0) {
                 if (!(v1->f0x40_f32 > 0.0f)) {
                     this->f0xc4_32 = 2;

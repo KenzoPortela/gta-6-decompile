@@ -20,7 +20,7 @@ float sub_145413120(uint32_t a1, void *a2)
         do {
             v6 = a2 + v4;
             v7 = rol8(*(uint8_t *)(v6 + 63), 1);
-            if ((rol8(*(uint8_t *)(v6 + 62) ^ v7, (uint8_t)((v7 & 3) + 1)) & 0x10) == 0) {
+            if (__builtin_expect(!!((rol8(*(uint8_t *)(v6 + 62) ^ v7, (uint8_t)((v7 & 3) + 1)) & 0x10) == 0), 0)) {
                 v8 = ror32(*(uint32_u *)(v6 + 24), 17);
                 v9 = as_f32(~rol32(ror32(*(uint32_u *)(v6 + 20) ^ v8, 16), (uint8_t)(((uint8_t)v8 & 0xf) + 4)));
             } else {

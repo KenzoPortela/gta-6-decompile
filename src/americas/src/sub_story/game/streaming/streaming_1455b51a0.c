@@ -54,7 +54,7 @@ void sub_1455b51a0(struct class_14633bdc0 *a1, struct s_1455b51a0_1 *a2)
 L_b3:
     v11 = *(uint8_t *)(v5 + 232);
     v12 = *(uint8_t *)(v5 + 152);
-    if ((v11 & 0xf) == 0) {
+    if (__builtin_expect(!!((v11 & 0xf) == 0), 0)) {
         if (a1->f0x100_32 == v12) {
             v13 = 5;
             v14 = 1;

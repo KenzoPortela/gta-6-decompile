@@ -26,7 +26,7 @@ void sub_140159120(struct s_140159120_0 *a1, struct s_140159120_1 *a2)
 
 void class_14650f4e0::vf2()
 {
-    if ((this->f0x8_8 & 1) == 0) {
+    if (__builtin_expect(!!((this->f0x8_8 & 1) == 0), 0)) {
         this->vt->vf4(this);
     }
     sub_14015bd30(((struct s_14015bd30_0 *)(((char *)((void *)this)) + 16)), 1); return;

@@ -58,7 +58,7 @@ uint64_t sub_1422ad500(struct s_1422ad500_0 *a1, struct s_1422ad500_1 *a2, struc
     uint64_t v6, v9, v10, v11;
 
     v1 = a3->f0x4_32;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = (struct s_1401d6340_0 *)sub_1456f3710(a1->f0x180_64, a1->f0x188_16, v1);
         if (v2 != NULL) {
             if ((uint8_t)sub_142a72c70(a2->f0x44_32, a2->f0x48_64, v2) == 0) {

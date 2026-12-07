@@ -13,7 +13,7 @@ int8_t sub_1452e6fc0(struct s_1452e6fc0_0 *a1, void *a2)
     void *v7;
 
     v1 = a1->f0x300_32;
-    if (v1 < 1) {
+    if (__builtin_expect(!!(v1 < 1), 0)) {
         return 0;
     }
     v2 = *(ptr_u *)&g_14abb6918;

@@ -175,8 +175,8 @@ void sub_144554af0(struct s_1420fd9a0_0 *a1, int32_t a2, uint128_t a3)
 {
     uint32_t v1;
 
-    if (a2 < 1540408273) {
-        if (a2 == -873335416) {
+    if (__builtin_expect(!!(a2 < 1540408273), 0)) {
+        if (__builtin_expect(!!(a2 == -873335416), 1)) {
             v1 = 2;
             sub_1420fd9a0(a1, v1, a3); return;
         }
@@ -201,7 +201,7 @@ void sub_144554af0(struct s_1420fd9a0_0 *a1, int32_t a2, uint128_t a3)
         v1 = 3;
         sub_1420fd9a0(a1, v1, a3); return;
     }
-    if (a2 == 1540408273) {
+    if (__builtin_expect(!!(a2 == 1540408273), 1)) {
         v1 = 0;
         sub_1420fd9a0(a1, v1, a3); return;
     }

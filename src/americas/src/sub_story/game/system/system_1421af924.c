@@ -6,7 +6,7 @@ int32_t sub_1421af924(int32_t a1)
 {
     uint32_t v1;
 
-    if (a1 > -304) {
+    if (__builtin_expect(!!(a1 > -304), 0)) {
         if (a1 > -183) {
             if (a1 == -182 || a1 == -125) {
                 return 0;

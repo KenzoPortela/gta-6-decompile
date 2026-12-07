@@ -28,7 +28,7 @@ void sub_140ac5280(struct s_140ac5280_0 *a1)
     v7 = v_shuffle32x4((uint128_t)as_u32(v4), (uint128_t)v1->f0x0_32, 0, 4, 2, 3);
     *(uint128_u *)&a1->f0x30_64 = v_shuffle32x4(v7, v7, 0, 0, 4, 5);
     *(uint128_u *)a1 = v_shuffle32x4(v2, v2, 0, 0, 4, 5);
-    if ((uint8_t)sub_144fd22c0() != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_144fd22c0() != 0), 0)) {
         v8 = 1.0f / (float)(int32_t)v1->f0x34_32;
         a1->f0x0_64 = v_fdiv32x4(u128(0x3f8000003f800000, 0x3f8000003f800000), v_sitof32x4((uint128_t)v1->f0x2c_64));
         a1->f0x8_f32 = v8;

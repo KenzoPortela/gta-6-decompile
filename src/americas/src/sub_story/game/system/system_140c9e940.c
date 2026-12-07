@@ -12,7 +12,7 @@ struct s_140c9e940_16 *sub_140c9e940(struct s_140c9e940_0 *a1)
     void *v3;
 
     v1 = a1->f0x9c_32;
-    if (*(uint16_u *)(*(uint64_u *)&g_14abbeed8 + ((uint64_t)((v1 & 0x1ffff) * *(uint32_u *)&g_14abbeecc + 37) << 1)) != 0xffff) {
+    if (__builtin_expect(!!(*(uint16_u *)(*(uint64_u *)&g_14abbeed8 + ((uint64_t)((v1 & 0x1ffff) * *(uint32_u *)&g_14abbeecc + 37) << 1)) != 0xffff), 0)) {
         v2 = *(ptr_u *)&g_14abbeee8;
         if (v2->f0x250_64 != 0) {
             return v2;

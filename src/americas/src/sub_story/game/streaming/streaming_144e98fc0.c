@@ -12,7 +12,7 @@ int8_t sub_144e98fc0(struct s_144e98fc0_0 *a1)
     struct s_144e98fc0_32 *v2;
 
     v1 = a1->f0x30_8 - 2;
-    if (v1 > 2) {
+    if (__builtin_expect(!!(v1 > 2), 0)) {
         return 0;
     }
     v2 = *(ptr_u *)*(uint64_u *)(g_146566fd8 + ((uint64_t)v1 << 3));

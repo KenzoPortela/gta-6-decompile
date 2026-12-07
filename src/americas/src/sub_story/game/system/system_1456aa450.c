@@ -14,15 +14,15 @@ void sub_1456aa450(struct s_1456aa450_0 *a1, void *a2, uint64_t a3)
     uint8_t local_1c[4];
 
     v1 = a1->f0x10_64;
-    if (a1->f0x8_64 > a3) {
-        if (((v1 >= a3) | (v1 >> 1 <= a3)) != 0) {
+    if (__builtin_expect(!!(a1->f0x8_64 > a3), 1)) {
+        if (__builtin_expect(!!(((v1 >= a3) | (v1 >> 1 <= a3)) != 0), 0)) {
             a1->f0x8_64 = a3;
             return;
         }
         v2 = a1->f0x0_64;
         v3 = (a3 + 7) & 0xfffffffffffffff8;
         v4 = v3 << 3;
-        if (v2 != 0) {
+        if (__builtin_expect(!!(v2 != 0), 0)) {
             v5 = *(ptr_u *)&g_14abcc310;
             v6 = v5->vt->vf11__purecall(v5, v2, v4);
             goto L_b10;
@@ -41,7 +41,7 @@ void sub_1456aa450(struct s_1456aa450_0 *a1, void *a2, uint64_t a3)
         v9 = a1->f0x0_64;
         v3 = (v8 + 7) & 0xfffffffffffffff8;
         v4 = v3 << 3;
-        if (v9 != 0) {
+        if (__builtin_expect(!!(v9 != 0), 0)) {
             v10 = *(ptr_u *)&g_14abcc310;
             v6 = v10->vt->vf11__purecall(v10, v9, v4);
             goto L_b10;

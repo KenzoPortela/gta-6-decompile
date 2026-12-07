@@ -29,7 +29,7 @@ void sub_14501f390(void *a1, uint32_t a2, struct s_14501f390_2 *a3)
         v1->f0x68_64 = 0;
         v1->f0x50_64 = (uint64_t)&g_1461ecda0;
     }
-    if ((uint8_t)sub_144ec5500(a2) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_144ec5500(a2) != 0), 0)) {
         sub_14048d790(v1, a3->f0xa_8, a3->f0x6_8 != 3 ? (uint32_t)a3->f0x4_16 : 1, a2);
     }
     *(ptr_u *)a1 = v1;

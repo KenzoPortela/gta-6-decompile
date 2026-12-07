@@ -34,8 +34,8 @@ void sub_1414d48c0(struct s_1414d48c0_0 *a1, struct s_1414d48c0_1 *a2)
     a1->f0x224_32 = 0;
     a1->f0x254_32 = 0;
     a1->f0x284_32 = 0;
-    local_464 = 0;
     *(uint64_u *)local_438 = 126;
+    local_464 = 0;
     local_470 = (uint64_t)local_438;
     local_440 = (uint64_t)&local_464;
     v1 = a2->f0xc_32;
@@ -69,7 +69,7 @@ void sub_1414d48c0(struct s_1414d48c0_0 *a1, struct s_1414d48c0_1 *a2)
         v9 = v5 + (int64_t)v6 * 48;
         v10 = v9 + 4;
         v11 = *(uint32_u *)v10;
-        if (v11 == *(uint32_u *)v9) {
+        if (__builtin_expect(!!(v11 == *(uint32_u *)v9), 0)) {
             v12 = (v11 < 2 ? 1 : v11 >> 1) + v11;
             if (v12 < 5) {
                 v13 = v11;
@@ -98,7 +98,7 @@ void sub_1414d48c0(struct s_1414d48c0_0 *a1, struct s_1414d48c0_1 *a2)
         }
         *(uint32_u *)v10 = v18 + 1;
         *(uint64_u *)(v14 + ((uint64_t)(uint32_t)v18 << 3)) = *(uint64_u *)(local_498 + (v7 << 3) + 104);
-        if ((~v8 | v6) == 0 || ((v8 ^ 1) | ((uint32_t)v6 ^ 7)) == 0) {
+        if (__builtin_expect(!!((~v8 | v6) == 0 || ((v8 ^ 1) | ((uint32_t)v6 ^ 7)) == 0), 0)) {
             v8 = -v8;
         } else {
             v6 = v6 + v8;
@@ -121,7 +121,7 @@ void sub_1414d4b10(void *a1, uint16_t a2, struct s_1414d4b10_2 *a3)
         v3 = *(uint64_u *)(a1 + v2);
         v4 = a3->f0x0_64;
         v5 = a3->f0x8_64;
-        if (v4 == 0) {
+        if (__builtin_expect(!!(v4 == 0), 0)) {
             ((fn_t)v5)(v3);
         } else {
             ((fn_t)v5)(v4, v3);
@@ -175,7 +175,7 @@ void sub_1414d4be0(struct s_1414d4be0_0 *a1, struct s_1414d4be0_1 *a2, uint8_t a
             v5 = *(uint64_u *)(v2 + v4);
             v6 = a2->f0x0_64;
             v7 = a2->f0x8_64;
-            if (v6 == 0) {
+            if (__builtin_expect(!!(v6 == 0), 0)) {
                 ((fn_t)v7)(v5);
             } else {
                 ((fn_t)v7)(v6, v5);
@@ -183,7 +183,7 @@ void sub_1414d4be0(struct s_1414d4be0_0 *a1, struct s_1414d4be0_1 *a2, uint8_t a
             v4 = v4 + 8;
         } while (v3 != v4);
     }
-    if (a3 == 0) {
+    if (__builtin_expect(!!(a3 == 0), 1)) {
         return;
     }
     v8 = a1->f0x28_16;

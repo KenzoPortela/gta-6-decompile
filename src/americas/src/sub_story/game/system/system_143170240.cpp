@@ -78,14 +78,14 @@ struct class_14659e650 *class_1463d0e90__vf7(void)
 
 void class_1463d0e90::vf8()
 {
-    int32_t v1, v2;
+    uint32_t v1, v2;
     uint64_t v3, v4, v5;
     uint32_t v6, v7, v10;
     int64_t v8, v9, v11, v12;
 
     v1 = this->f0x30_32;
     v2 = this->f0x34_32;
-    if (v2 == v1) {
+    if (__builtin_expect(!!(v2 == v1), 1)) {
         this->f0x28_32 = v1;
         return;
     }

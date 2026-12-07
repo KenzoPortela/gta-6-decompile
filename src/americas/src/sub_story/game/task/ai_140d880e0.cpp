@@ -18,7 +18,7 @@ int32_t class_14652ba50::vf11(struct s_140d880e0_1 *a2, struct s_1400016d0_33 *a
 
     v1 = a5;
     v2 = class_14652b870__vf11(((uint64_t)((struct class_14652b870 *)__noarg)), a2, a3, a4);
-    if ((uint8_t)v2 == 0) {
+    if (__builtin_expect(!!((uint8_t)v2 == 0), 1)) {
         return v2;
     }
     if (a2->f0xa9_8 == 1) {

@@ -14,7 +14,7 @@ void sub_145eaff50(struct s_145eaff50_0 *a1, struct s_145eaff50_1 *a2, void *a3)
         v26, v27, v28, v29, v30, v31, v32, v33, v34, v35, v36, v37, v38, v39, v40, v41, v42, v43, v44,
         v45, v46, v47, v48, v49, v50, v51, v52, v53, v54, v55, v56, v57, v58, v59;
     uint32_t v2, v5, v6, v60, v61, v63, v64;
-    uint8_t v4, v7, v9, v62;
+    int8_t v4, v7, v9, v62;
     float v8;
     v256_t v65;
 

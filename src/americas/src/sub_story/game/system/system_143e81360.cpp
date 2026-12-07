@@ -19,8 +19,8 @@ void *class_14655cec0::vf3(void *a2)
     v5 = *(ptr_u *)(*(uint64_u *)a2 + 6816);
     v6 = (uint64_t)1 << (~(uint8_t)v3 & 0x3f);
     v7 = (uint64_t)(uint32_t)v3 * 544 + (uint64_t)v5;
-    v8 = (uint32_t)v4 >> 6 << 3;
     v9 = (uint64_t)1 << (~(uint8_t)v4 & 0x3f);
+    v8 = (uint32_t)v4 >> 6 << 3;
     v10 = (uint64_t)(uint32_t)v4 * 544 + (uint64_t)v5;
     v11 = (uint64_t)((uint32_t)v3 >> 6) << 3;
     v12 = (void *)(v10 + v11);

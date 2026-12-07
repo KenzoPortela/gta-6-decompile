@@ -27,13 +27,13 @@ void sub_14175bae0(void *a1, struct s_14175bae0_1 *a2)
 {
     uint32_t v1, v2, v3, v4, v5;
     uint64_t v6, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20;
-    uint8_t v7, v8, v9, v10;
+    int8_t v7, v8, v9, v10;
 
-    v1 = a2->f0x0_32;
     v2 = a2->f0x4_32;
+    v1 = a2->f0x0_32;
     v3 = a2->f0x8_32;
     v4 = v1 | v2 | v3;
-    if (v4 == 0) {
+    if (__builtin_expect(!!(v4 == 0), 0)) {
         v5 = a2->f0xc_32;
         if (v5 == 0) {
             v6 = 0;
@@ -55,8 +55,8 @@ void sub_14175bae0(void *a1, struct s_14175bae0_1 *a2)
     v13 = ror64((((v12 * 0x87c37b91114253d5) >> 33) | (v12 * 0x88a129ea80000000)) * 0x4cf5ad432745937f, 37) * 5;
     v14 = ((ror64((((v11 * 0x4cf5ad432745937f) >> 31) | (v11 * 0x4e8b26fe00000000)) * 0x87c37b91114253d5, 33) + v13 + 0x52dce729) * 5 + 0x38495ab5) ^ 0x10;
     v15 = ((v13 + 0x52dce729) ^ 0x10) + v14;
-    v16 = v14 + v15;
     v17 = ((v15 >> 33) ^ v15) * 0xff51afd7ed558ccd;
+    v16 = v14 + v15;
     v18 = ((v16 >> 33) ^ v16) * 0xff51afd7ed558ccd;
     v19 = ((v17 >> 33) ^ v17) * 0xc4ceb9fe1a85ec53;
     v20 = ((v18 >> 33) ^ v18) * 0xc4ceb9fe1a85ec53;

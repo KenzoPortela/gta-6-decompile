@@ -53,7 +53,7 @@ void *class_146484790::vf7(uint64_t a2, uint64_t a3)
     void *v1;
 
     v1 = (void *)this->sub_143681b90();
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         return v1;
     }
     return ((void *)(VCALL(v1, 7)(v1, a2, a3)));

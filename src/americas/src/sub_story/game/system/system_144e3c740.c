@@ -29,7 +29,7 @@ void sub_144e3c790(struct s_144e3c790_0 *a1)
     uint8_t v1, v2;
 
     v1 = a1->f0x34_8;
-    if (a1->f0x30_32 == 0) {
+    if (__builtin_expect(!!(a1->f0x30_32 == 0), 0)) {
         if (v1 != 0) {
             sub_140037830(a1);
         }
@@ -37,7 +37,7 @@ void sub_144e3c790(struct s_144e3c790_0 *a1)
         sub_140037790(a1);
     }
     v2 = a1->f0x29_8;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 1)) {
         a1->f0x29_8 = v2 - 1;
         return;
     }
@@ -57,7 +57,7 @@ void sub_144e3c800(struct s_144e3c800_0 *a1)
     uint8_t v3;
 
     v1 = a1->f0x18_32;
-    if ((v1 & 0x1fffffff) != 0) {
+    if (__builtin_expect(!!((v1 & 0x1fffffff) != 0), 0)) {
         v2 = sub_144e3c840(v1);
         v3 = a1->f0x28_8;
         if ((uint8_t)v2 != v3) {
@@ -76,7 +76,7 @@ int8_t sub_144e3c840(uint32_t a1)
 
     v1 = *(ptr_u *)&g_1498cc2c8;
     v2 = a1 & 0x1fffffff;
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 1)) {
         v3 = 1;
     } else {
         v3 = v1 == NULL;
@@ -89,7 +89,7 @@ int8_t sub_144e3c840(uint32_t a1)
 
 void sub_144e3c870(struct s_144e3c870_0 *a1)
 {
-    if ((a1->f0x18_32 & 0x1fffffff) != 0) {
+    if (__builtin_expect(!!((a1->f0x18_32 & 0x1fffffff) != 0), 0)) {
         a1->f0x28_8 = 4;
         sub_144e3af50((void *)a1 + 24);
         a1->f0x29_8 = 2;

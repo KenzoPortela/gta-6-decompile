@@ -40,10 +40,10 @@ uint64_t sub_14240f1a0(void *a1, int32_t a2, void *a3)
             v1 = 20;
         }
     } else if (a2 > 1164885899) {
-        if (a2 == 1164885900) {
+        if (__builtin_expect(!!(a2 == 1164885900), 0)) {
             v1 = 12;
         } else {
-            if (a2 != 1439605128) {
+            if (__builtin_expect(!!(a2 != 1439605128), 0)) {
                 return 0;
             }
             v1 = 24;

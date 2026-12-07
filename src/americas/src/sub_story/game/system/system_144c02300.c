@@ -11,8 +11,8 @@ uint64_t sub_144c02300(struct s_144c02300_0 *a1)
     uint64_t local_8;
 
     local_8 = rax;
-    v1 = *(uint64_u *)&g_14abce178;
     v2 = *(uint64_u *)a1->f0x0_64;
+    v1 = *(uint64_u *)&g_14abce178;
     if (((v1 + 0x1fffff >= v2) & (v1 <= v2)) == 1) {
         v3 = *(uint64_u *)&g_14abce1e8;
         v4 = (uint64_t)&local_8 - v3;

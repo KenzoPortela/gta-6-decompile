@@ -101,8 +101,8 @@ int32_t sub_142ee3c10(struct s_142ee3c10_0 *a1, uint32_t a2, uint32_t a3, uint32
     if (((v3 == 0) | (v2 == 0)) != 0) {
         return v4;
     }
-    v5 = a1->f0x10_16;
     v6 = (void *)a1->f0x8_64;
+    v5 = a1->f0x10_16;
     if (v3 >= 1) {
         if ((int64_t)sub_142ee3bb0(v6, v5, a3) >= v3) {
             return 0;
@@ -195,8 +195,8 @@ void sub_142ee3d80(struct s_142ee3d80_0 *a1, void *a2, uint32_t a3, uint32_t a4,
         return;
     }
     v7 = v4->f0x30_16;
-    v8 = (void *)v4->f0x28_64;
     v3 = (void *)v5->f0x18_64;
+    v8 = (void *)v4->f0x28_64;
     v9 = v6;
     do {
         v10 = *(uint32_u *)v3;

@@ -40,7 +40,7 @@ void sub_1412a8bb0(void *a1, struct s_1412a8bb0_1 *a2, struct s_1412a8bb0_2 *a3)
         sub_1412a9090(a2, v7);
         v8 = *(float_u *)(v7 + 44);
         v9 = f32_unordered(v8, -1.0f);
-        if (f32_lessgreater(v8, -1.0f) || v9) {
+        if (__builtin_expect(!!(f32_lessgreater(v8, -1.0f) || v9), 0)) {
             local_5a = f32_to_i32_trunc(v8);
             sub_1412a8ca0(a3, &local_5a);
         }
@@ -110,7 +110,7 @@ void sub_1412a8d20(void *a1, struct s_1412a8d20_1 *a2, struct s_1412a8d20_2 *a3,
         local_78 = *(uint128_t *)(v8 + 32);
         local_68 = v10;
         local_88 = v_shuffle32x4(v9, v9, 0, 1, 2, 0);
-        if ((uint8_t)sub_145207de0(&local_68, &local_78, &local_88) != 0) {
+        if (__builtin_expect(!!((uint8_t)sub_145207de0(&local_68, &local_78, &local_88) != 0), 0)) {
             sub_1412a9090(a2, v7);
         } else {
             sub_1412a8ec0(a2, v7);
@@ -144,7 +144,7 @@ void sub_1412a8ec0(struct s_1412a8ec0_0 *a1, struct s_1412a8ec0_1 *a2)
     float v1;
     uint32_t v2, v4, v8;
     struct s_1412a8ec0_32 *v3;
-    uint16_t v5;
+    int16_t v5;
     void *v6, *v14;
     uint64_t v7, v11, v15, v16;
     uint128_t v9, v10, v12, v13;
@@ -161,7 +161,7 @@ void sub_1412a8ec0(struct s_1412a8ec0_0 *a1, struct s_1412a8ec0_1 *a2)
     local_d8 = (uint64_t)a2;
     v4 = v3->f0x0_32;
     v5 = f32_to_i32_trunc(v1);
-    if ((uint16_t)sub_1412a9020(v4, v3->f0x4_32, v1, v2) <= v5) {
+    if (__builtin_expect(!!((uint16_t)sub_1412a9020(v4, v3->f0x4_32, v1, v2) <= v5), 0)) {
         return;
     }
     v6 = (void *)a1->f0x0_64;
@@ -177,7 +177,7 @@ void sub_1412a8ec0(struct s_1412a8ec0_0 *a1, struct s_1412a8ec0_1 *a2)
         local_98 = *(uint128_t *)(v6 + 32);
         local_88 = v13;
         local_a8 = v12;
-        if ((uint8_t)sub_1412a9050(&local_88, &local_98, &local_a8, v14) == 0) {
+        if (__builtin_expect(!!((uint8_t)sub_1412a9050(&local_88, &local_98, &local_a8, v14) == 0), 0)) {
             v15 = a1->f0x8_64;
             v16 = a1->f0x30_64;
             *(ptr_u *)local_d0 = v14;
@@ -224,8 +224,8 @@ int8_t sub_1412a9050(void *a1, void *a2, uint64_t a3, void *a4)
 
     v1 = *(uint128_t *)a1;
     v2 = *(uint128_u *)(a4 + 56);
-    local_28 = *(uint128_t *)a2;
     local_18 = v1;
+    local_28 = *(uint128_t *)a2;
     local_38 = v2;
     v3 = (uint8_t)sub_145207da0(&local_18, &local_28, &local_38) ^ 1;
     return v3;

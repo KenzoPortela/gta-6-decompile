@@ -13,7 +13,7 @@ int32_t sub_14172f600(struct s_14172f600_0 *a1)
     v2 = a1->f0x4_32;
     v3 = sub_14172f660(v2, v1);
     v4 = a1->f0x14_32;
-    if (((v4 == 0) | ((uint32_t)v3 >= v2)) == 0) {
+    if (__builtin_expect(!!(((v4 == 0) | ((uint32_t)v3 >= v2)) == 0), 0)) {
         return sub_1401eaba0(a1, v1 + (uint64_t)(uint32_t)v3 * 72);
     }
     return v4;

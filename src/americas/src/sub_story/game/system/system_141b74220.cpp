@@ -38,8 +38,8 @@ void sub_141b74230(uint64_t a1, uint64_t a2, uint64_t a3, uint64_t a4)
 
     v1 = *(uint32_u *)&g_1492df774;
     if (v1 != 0) {
-        v2 = ((uint64_t)v1 << 4) + ((uint64_t)v1 << 5);
         v3 = *(uint64_u *)&g_1492df780 + 36;
+        v2 = ((uint64_t)v1 << 4) + ((uint64_t)v1 << 5);
         v4 = 0;
         do {
             v5 = (void *)(v3 + v4);
@@ -97,7 +97,7 @@ void sub_141b74350(struct s_141b74350_0 *a1, void *a2, uint128_t a3, uint32_t a4
     if (sub_1407ba630(((struct s_1404372d0_0 *)(local_78))) != 0) {
         v3 = a6;
         v4 = a5;
-        if ((uint8_t)sub_141b74420(a3) == 0) {
+        if (__builtin_expect(!!((uint8_t)sub_141b74420(a3) == 0), 0)) {
             a3 = 0x7f7fffff;
         }
         local_58 = *(uint128_t *)a2;

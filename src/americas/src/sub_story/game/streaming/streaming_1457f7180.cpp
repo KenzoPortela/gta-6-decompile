@@ -109,7 +109,7 @@ struct class_146568d90 *class_146568d90::ctor()
 
 void sub_1457f73c0(struct class_1466315c0 *a1, struct s_1457f73c0_1 *a2)
 {
-    if (a2 != NULL) {
+    if (__builtin_expect(!!(a2 != NULL), 0)) {
         if (a2->f0x8_64 == 0 || a2->f0x10_64 == 0) {
             a2->f0x8_64 = a1->f0x150_64;
             a2->f0x10_64 = (uint64_t)a1 + 328;
@@ -289,8 +289,8 @@ struct class_1466315c0 *class_1466315c0::ctor_2(struct class_14658fcd0 *a2)
 
     v1 = *(v256_t *)&g_14617a080;
     self->f0x8_32 = 1;
-    self->f0x20_32 = 1;
     self->f0x18_64 = (uint64_t)&g_146633ce0;
+    self->f0x20_32 = 1;
     self->f0x28_64 = (uint64_t)&self->f0x10_64;
     self->f0x30_64 = (uint64_t)&self->f0x30_64;
     self->f0x38_64 = (uint64_t)&self->f0x30_64;
@@ -300,8 +300,8 @@ struct class_1466315c0 *class_1466315c0::ctor_2(struct class_14658fcd0 *a2)
     self->f0x10_64 = (uint64_t)&g_1466318e0;
     v3 = (uint64_t)self + 304;
     v4 = ((struct class_14663bde0 *)(*(ptr_u *)&g_14abcc310));
-    self->f0x48_64 = (uint64_t)v4;
     self->f0x50_64 = 0;
+    self->f0x48_64 = (uint64_t)v4;
     self->f0x58_32 = 0;
     self->f0x5c_32 = 0;
     self->f0x60_32 = 2;
@@ -341,7 +341,7 @@ struct class_1466315c0 *class_1466315c0::ctor_2(struct class_14658fcd0 *a2)
     self->f0x218_64 = (uint64_t)&g_146633cf0;
     self->f0x228_64 = (uint64_t)v4;
     *(uint128_t *)(((char *)((void *)self)) + 560) = 0;
-    if (v4 == NULL) {
+    if (__builtin_expect(!!(v4 == NULL), 0)) {
         self->f0x228_64 = 0;
     }
     v6 = (struct class_146633cf8 *)v4->vt->vf10__purecall(v4, 88, 0, ((char *)((void *)self)) + 48);

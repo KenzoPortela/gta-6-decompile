@@ -14,10 +14,10 @@ void sub_14390e170(int32_t a1, int32_t a2)
     struct s_14390e170_32 *v11;
 
     v1 = *(uint32_u *)&g_1490905dc;
-    v2 = v1 / a1;
     v3 = v1 % a1;
-    v4 = (v3 > a2) + (uint32_t)v2;
+    v2 = v1 / a1;
     v5 = (v3 < a2 ? v3 : a2) + v2 * a2;
+    v4 = (v3 > a2) + (uint32_t)v2;
     if (v5 >= (int32_t)(v5 + v4)) {
         return;
     }

@@ -7,14 +7,14 @@
 
 void sub_145eb1b50(struct s_145eb1b50_0 *a1, uint64_t a2)
 {
-    uint32_t v1, v5, v9, v10, v11;
+    int32_t v1, v5, v9, v10, v11;
     struct s_145eb1b50_32 *v2, *v3;
     uint64_t v4, v6, v8;
     struct s_145eb1b50_33 *v7;
     void *v12;
 
     v1 = a1->f0xf34_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return;
     }
     v2 = (struct s_145eb1b50_32 *)a1->f0xf38_64;
@@ -23,7 +23,7 @@ void sub_145eb1b50(struct s_145eb1b50_0 *a1, uint64_t a2)
     for (;;) {
         v5 = v3->f0x0_32;
         v6 = (uint64_t)v5 & 0x1ffff;
-        if (v6 != 0x1ffff) {
+        if (__builtin_expect(!!(v6 != 0x1ffff), 0)) {
             v7 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v5 >> 17) & 0x1f) << 3));
             if (v7 == NULL) {
                 v8 = 0;

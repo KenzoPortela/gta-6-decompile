@@ -26,10 +26,10 @@ void sub_1455b53d0(struct s_1455b53d0_0 *a1, void *a2, struct s_1455b53d0_2 *a3)
     }
     a3->f0x90_64 = a1->f0x90_64;
     v1 = (a3->f0xcb_8 & 0xdf) | (a1->f0xcb_8 & 0x20);
-    a3->f0xcb_8 = v1;
     v2 = (v1 & 0xbf) | (a1->f0xcb_8 & 0x40);
-    a3->f0xcb_8 = v2;
+    a3->f0xcb_8 = v1;
     v3 = (v2 & 0x7f) | (a1->f0xcb_8 & 0x80);
+    a3->f0xcb_8 = v2;
     a3->f0xcb_8 = v3;
     a3->f0xcc_8 = (a3->f0xcc_8 & 0xfe) | (a1->f0xcc_8 & 1);
     a3->f0xc8_8 = a1->f0xc8_8;

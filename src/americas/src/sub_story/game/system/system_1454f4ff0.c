@@ -9,7 +9,7 @@ void sub_1454f4ff0(uint32_t a1, void *a2, struct s_1454f4ff0_2 *a3)
     void *v2;
     uint32_t v6;
 
-    if (a1 == 0) {
+    if (__builtin_expect(!!(a1 == 0), 0)) {
         v1 = 0;
     } else {
         v2 = a2;
@@ -22,7 +22,7 @@ void sub_1454f4ff0(uint32_t a1, void *a2, struct s_1454f4ff0_2 *a3)
             v2 = v2 + 16;
         }
     }
-    if ((uint32_t)v1 == a1) {
+    if (__builtin_expect(!!((uint32_t)v1 == a1), 0)) {
         return;
     }
     for (;;) {
@@ -30,7 +30,7 @@ void sub_1454f4ff0(uint32_t a1, void *a2, struct s_1454f4ff0_2 *a3)
         if (v3 != 0) {
             v4 = a3->f0x0_64;
             v5 = a3->f0x8_64;
-            if (v4 == 0) {
+            if (__builtin_expect(!!(v4 == 0), 0)) {
                 ((fn_t)v5)(v3);
             } else {
                 ((fn_t)v5)(v4, v3);

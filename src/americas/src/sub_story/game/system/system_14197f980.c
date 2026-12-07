@@ -11,7 +11,7 @@ int32_t sub_14197f980(void *a1, void *a2)
 
     v1 = _stricmp(a1, "true");
     v2 = (rdi & 0xffffffffffffff00) | 1;
-    if ((uint32_t)v1 != 0) {
+    if (__builtin_expect(!!((uint32_t)v1 != 0), 0)) {
         if ((uint32_t)_stricmp(a1, "false") != 0) {
             return 0;
         }

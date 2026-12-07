@@ -49,12 +49,12 @@ void *sub_140f31970(struct s_140f31970_0 *a1, uint32_t a2)
     struct s_141633d80_1 *v5;
 
     v1 = a1->f0x4_32;
-    if (v1 >= 1) {
+    if (__builtin_expect(!!(v1 >= 1), 1)) {
         v2 = (void *)a1->f0x8_64;
         v3 = 0;
         do {
             v4 = ((struct s_140739230_32 *)(*(ptr_u *)(((char *)(v2)) + (v3 << 3))));
-            if (v4 != NULL && v4->f0x40_32 == a2) {
+            if (__builtin_expect(!!(v4 != NULL && v4->f0x40_32 == a2), 1)) {
                 v4->f0x60_32 = v4->f0x60_32 + 1;
                 return (void *)v4;
             }
@@ -75,7 +75,7 @@ void sub_140f319d0(struct class_1466c8510 *a1, uint64_t a2, uint128_t a3)
     uint128_t v5;
 
     v1 = a1->f0x20_f32;
-    if (0.0f > v1) {
+    if (__builtin_expect(!!(0.0f > v1), 0)) {
         v2 = *(float_u *)(a1->f0x18_64 + 36);
         if (v2 > -0.125f) {
             v3 = *(uint64_u *)&g_146df5b88;

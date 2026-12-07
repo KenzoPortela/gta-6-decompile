@@ -19,7 +19,7 @@ int32_t sub_1457277b0(uint32_t a1, void *a2, struct s_1457277b0_2 *a3)
     struct s_1457277b0_32 *v5;
     void *v6;
 
-    if (a1 != 0) {
+    if (__builtin_expect(!!(a1 != 0), 1)) {
         v1 = (uint64_t)a1 << 3;
         v2 = 0;
         v3 = 0;
@@ -32,7 +32,7 @@ int32_t sub_1457277b0(uint32_t a1, void *a2, struct s_1457277b0_2 *a3)
             if ((uint8_t)sub_145727890(v6) == 0) goto continue_b8;
             v7 = a3->f0x0_64;
             v8 = a3->f0x8_64;
-            if (v7 == 0) {
+            if (__builtin_expect(!!(v7 == 0), 0)) {
                 ((fn_t)v8)(v6);
             } else {
                 ((fn_t)v8)(v7, v6);

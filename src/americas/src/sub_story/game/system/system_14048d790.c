@@ -10,7 +10,7 @@ uint64_t sub_14048d790(struct s_14048d790_0 *a1, uint32_t a2, uint32_t a3, uint3
 {
     uint64_t v1, v2, v3, v4, v5, v6, v8, v11, v12;
     bool v7;
-    uint32_t v9, v14;
+    int32_t v9, v14;
     uint16_t v10;
     struct s_14048d790_32 *v13;
 
@@ -61,7 +61,7 @@ uint64_t sub_14048d8d0(uint32_t a1)
     } else if ((int8_t)a1 < 0) {
         v1 = (rax & 0xffffffffffff0000) | 5;
     } else if (((uint8_t)a1 & 8) == 0) {
-        if (((uint8_t)a1 & 0x20) != 0) {
+        if (__builtin_expect(!!(((uint8_t)a1 & 0x20) != 0), 1)) {
             v1 = (rax & 0xffffffffffff0000) | 14;
         } else {
             v2 = a1 & 0x40;

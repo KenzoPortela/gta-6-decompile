@@ -32,15 +32,15 @@ void sub_142018820(void *a1, struct s_142018820_1 *a2, uint8_t a3, uint64_t a4, 
     *(uint64_u *)&local_50[48] = v7;
     *(uint32_u *)&local_50[56] = (uint32_t)(v7 >> 64);
     *(uint32_u *)&local_50[12] = v1->f0x180_16;
-    v8 = *(uint32_u *)&g_14abbef40;
     *(uint32_u *)&local_50[28] = v2;
+    v8 = *(uint32_u *)&g_14abbef40;
     *(uint32_u *)&local_50[44] = v8;
     if (a4 == 0) {
         VCALL(a1, 23)(a1, *(uint16_u *)&g_14958860a, local_50, 80);
         return;
     }
-    if (a3 != 2) {
-        if (a3 != 1) {
+    if (__builtin_expect(!!(a3 != 2), 0)) {
+        if (__builtin_expect(!!(a3 != 1), 1)) {
             VCALL(a1, 23)(a1, *(uint16_u *)&g_14958860a, local_50, 80);
             return;
         }

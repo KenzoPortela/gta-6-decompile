@@ -7,11 +7,11 @@ uint64_t sub_14584ba90(void *a1)
 {
     uint64_t v1, v2;
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 0)) {
         v1 = 0;
     } else {
         v2 = VCALL(a1, 1)(a1);
-        if (((v2 == (uint64_t)&g_146c57550) | (v2 == 0)) == 0) {
+        if (__builtin_expect(!!(((v2 == (uint64_t)&g_146c57550) | (v2 == 0)) == 0), 0)) {
             for (;;) {
                 v2 = *(uint64_u *)v2;
                 if (((v2 != 0) & (v2 != (uint64_t)&g_146c57550)) == 0) break;

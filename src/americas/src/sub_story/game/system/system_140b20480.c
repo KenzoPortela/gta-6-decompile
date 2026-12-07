@@ -8,7 +8,7 @@ uint128_t sub_140b20480(struct s_140b20480_0 *a1, void *a2)
     uint128_t v1, v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12;
 
     v1 = *(uint128_t *)a2;
-    if (!(a1->f0x40_f32 > 0.0f)) {
+    if (__builtin_expect(!!(!(a1->f0x40_f32 > 0.0f)), 0)) {
         v2 = v_fsub32x4(v1, *(uint128_u *)((void *)a1 + 16));
     } else {
         v3 = *(uint128_t *)((void *)a1 + 32);

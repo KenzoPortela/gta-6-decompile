@@ -22,7 +22,7 @@ struct s_140f435f0_16 *sub_140f435f0(uint64_t a1, void *a2)
     }
     v1->f0x10_64 = sub_140f43800(v2);
     v3 = (struct s_140f435f0_32 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(4096, 4096);
-    if ((uint32_t)ReadFile(v2, v3, 4096, &local_3c, 0) == 0 || local_3c < 16 || v3->f0x0_32 != 0x35534452) {
+    if (__builtin_expect(!!((uint32_t)ReadFile(v2, v3, 4096, &local_3c, 0) == 0 || local_3c < 16 || v3->f0x0_32 != 0x35534452), 1)) {
         v1->f0x20_64 = 0;
         v1->f0x28_32 = 0;
         v1->f0x8_64 = sub_140f437d0(v2);

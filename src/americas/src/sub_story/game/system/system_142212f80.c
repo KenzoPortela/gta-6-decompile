@@ -51,7 +51,7 @@ uint64_t sub_142213030(uint32_t a1)
     uint128_t local_28;
 
     *(uint32_u *)&g_147453dbc = a1 | 0x1000;
-    if ((uint8_t)sub_145ea68c0() == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_145ea68c0() == 0), 0)) {
         if ((uint8_t)sub_145ea68d0() == 0) {
             if ((uint8_t)sub_145a7eaa0() == 0) {
                 if ((uint8_t)sub_142213350() == 0) {

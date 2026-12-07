@@ -22,11 +22,11 @@ void *sub_144e34fb0(struct s_144e34fb0_0 *a1, uint8_t a2, struct s_144e34fb0_2 *
     }
     v3 = (struct s_144e34fb0_32 *)a1->f0x100_64;
     v4 = (int16_t)a3->f0x6_16;
-    if (v3->f0x1a0_64 != 0) {
+    if (__builtin_expect(!!(v3->f0x1a0_64 != 0), 1)) {
         return sub_144e35030(v3->f0x178_64, v4);
     }
     v5 = (struct s_144e34fb0_33 *)a1->f0x468_64;
-    if (v5 == NULL) {
+    if (__builtin_expect(!!(v5 == NULL), 0)) {
         v5 = (struct s_144e34fb0_33 *)a1->f0x4a0_64;
     }
     return sub_144e35030(*(uint64_u *)(v5->f0x100_64 + 376), v4);

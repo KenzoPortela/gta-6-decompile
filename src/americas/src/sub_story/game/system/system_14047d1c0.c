@@ -35,7 +35,7 @@ void sub_14047d1c0(struct s_144db62b0_0 *a1, struct s_14047d350_1 *a2)
     if (v1 == NULL) {
         return;
     }
-    if ((uint8_t)sub_14047d350(v1, a2) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_14047d350(v1, a2) != 0), 0)) {
         return;
     }
     v2 = 0;
@@ -90,7 +90,7 @@ void sub_14047d1c0(struct s_144db62b0_0 *a1, struct s_14047d350_1 *a2)
         v17 = (struct s_14047d1c0_35 *)sub_1450e1610(v12, v14, v10);
         if (v17 == NULL) goto continue_b25;
         v18 = (struct s_14529c190_0 *)v17->f0x28_64;
-        if (v18 != NULL) {
+        if (__builtin_expect(!!(v18 != NULL), 0)) {
             if ((uint8_t)sub_14529c190(v18, a2) != 0) break;
         }
     continue_b25:
@@ -105,7 +105,7 @@ int32_t sub_14047d310(int32_t a1, uint64_t a2, int32_t a3)
     uint32_t v2;
 
     v1 = (struct s_14047d310_32 *)sub_1451ede80((uint32_t)a1, a2, (uint32_t)a3);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = 0;
     } else {
         v2 = v1->f0x1c_32;
@@ -119,7 +119,7 @@ void *sub_14047d330(int32_t a1, uint64_t a2, int32_t a3, uint32_t a4)
     void *v2;
 
     v1 = (struct s_14047d330_32 *)sub_14078ce80((uint32_t)a1, a2, (uint32_t)a3, a4);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = NULL;
     } else {
         v2 = (void *)v1->f0x8_64;
@@ -140,7 +140,7 @@ int8_t sub_14047d350(struct s_14047d350_0 *a1, struct s_14047d350_1 *a2)
     bool v14;
     uint8_t v16;
 
-    if (a1->f0x58_16 == 0) {
+    if (__builtin_expect(!!(a1->f0x58_16 == 0), 1)) {
         return 0;
     }
     v1 = (void *)a1 + 72;
@@ -150,7 +150,7 @@ int8_t sub_14047d350(struct s_14047d350_0 *a1, struct s_14047d350_1 *a2)
         if (v3 != NULL) {
             v4 = (struct s_14047d350_34 *)v3->f0x10_64;
             v5 = v4->f0x18_16;
-            if (v5 != 0) {
+            if (__builtin_expect(!!(v5 != 0), 0)) {
                 v6 = (void *)v4->f0x10_64;
                 v7 = (uint32_t)v5 << 3;
                 v8 = 0;
@@ -164,7 +164,7 @@ int8_t sub_14047d350(struct s_14047d350_0 *a1, struct s_14047d350_1 *a2)
                     } else {
                         v12 = ((fn_t)v11)(v10, v9);
                     }
-                    if ((uint8_t)v12 != 0) {
+                    if (__builtin_expect(!!((uint8_t)v12 != 0), 1)) {
                         return 1;
                     }
                 continue_b10:

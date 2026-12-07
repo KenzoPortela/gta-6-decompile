@@ -18,7 +18,7 @@ void sub_14194bf30(struct s_14194bf30_0 *a1, uint32_t a2, uint8_t a3)
 {
     uint32_t v1;
 
-    if (a3 != 0) {
+    if (__builtin_expect(!!(a3 != 0), 0)) {
         v1 = a2 | a1->f0x12e8_32;
     } else {
         v1 = ~a2 & a1->f0x12e8_32;

@@ -8,7 +8,7 @@ void *sub_145cda670(void *a1)
     void *v1;
     uint64_t v2;
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 0)) {
         v1 = NULL;
     } else {
         v2 = VCALL(a1, 5)(a1);

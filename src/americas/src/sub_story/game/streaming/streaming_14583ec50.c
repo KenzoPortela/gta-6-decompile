@@ -8,7 +8,7 @@ void sub_14583ec50(struct s_14583ec50_0 *a1, struct s_14583ec50_1 *a2, uint8_t a
 {
     struct s_14583ec50_32 *v1;
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 1)) {
         v1 = (struct s_14583ec50_32 *)a2->f0x10_64;
         sub_14583ec80(v1->f0x6c_32, v1->f0x70_64, a3); return;
     }

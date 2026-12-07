@@ -15,8 +15,8 @@ void sub_140b06840(struct class_146721410 *a1, uint32_t a2, void *a3, void *a4, 
 
     v1 = *(uint128_t *)a3;
     v2 = (void *)a5;
-    local_e8 = *(uint128_t *)a4;
     local_d8 = v1;
+    local_e8 = *(uint128_t *)a4;
     sub_140b06ba0(a1, a2, &local_d8, &local_e8, local_c8);
     v3 = *(float_u *)&local_c8[8];
     v4 = (void *)a1->f0x310_64;

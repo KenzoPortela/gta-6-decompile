@@ -52,7 +52,7 @@ int32_t sub_144deb640(struct s_144deb640_0 *a1, void *a2)
 
     *(uint64_u *)local_40 = rax;
     v1 = a1->f0x24_32;
-    if (v1 < 5) {
+    if (__builtin_expect(!!(v1 < 5), 0)) {
         v2 = *(uint32_u *)(g_149c3d7f0 + ((uint64_t)v1 << 2));
     } else {
         v2 = 0;
@@ -85,7 +85,7 @@ int32_t sub_144deb640(struct s_144deb640_0 *a1, void *a2)
     v18 = v8 <= v4;
     v19 = (uint32_t)v17 == 0;
     v20 = (v17 & 0xffffffffffffff00) | v19;
-    if (v3 >= 0x10000000) {
+    if (__builtin_expect(!!(v3 >= 0x10000000), 0)) {
         if ((v18 & v19) == 0) {
             return sub_140019ce0((void *)a1 + 40);
         }

@@ -24,7 +24,7 @@ void sub_143ef1070(void *a1, uint16_t a2, void *a3, void *a4, uint64_t a5, uint3
 
 void sub_143ef10a0(uint64_t a1, void *a2, uint64_t a3, struct s_143ef10a0_3 *a4)
 {
-    uint32_t v1, v2, v3, v4, v16, v21, v25, v26, v30, v32;
+    int32_t v1, v2, v3, v4, v16, v21, v25, v26, v30, v32;
     uint64_t v5, v6, v9, v12, v14, v15, v17, v20, v27, v33, v39;
     uint128_t v7, v10, v11, v18, v22, v23, v28, v29, v31, v34, v35, v36;
     v256_t v8, v13, v19, v24, v37, v38;
@@ -204,7 +204,7 @@ void sub_143ef11f0(void *a1, uint64_t a2, void *a3, struct s_143ef11f0_3 *a4, ui
     } else {
         v11 = a9;
         *(uint64_u *)&local_148[120] = v4;
-        if (v11 == 0) {
+        if (__builtin_expect(!!(v11 == 0), 0)) {
             v12 = *(ptr_u *)&local_148[128];
             v13 = 0;
             v14 = 0;
@@ -224,7 +224,7 @@ void sub_143ef11f0(void *a1, uint64_t a2, void *a3, struct s_143ef11f0_3 *a4, ui
                         __unknown("unlifted vcvtph2ps",   *(uint16_u *)(v12 + ((uint64_t)v21 << 1)),   &v26);
                         v27 = zext256_32((uint32_t)v26);
                         v28 = v_fmuladd32x8(concat256_128(v19, v20), v_shuffle32x8(v27, v27, 0, 0, 0, 0, 0, 0, 0, 0), concat256_128(v23, v22));
-                        if (v18 != 1) {
+                        if (__builtin_expect(!!(v18 != 1), 0)) {
                             v21 = v24;
                             v18 = v25;
                             v22 = trunc128_256(v28);
@@ -257,8 +257,8 @@ void sub_143ef11f0(void *a1, uint64_t a2, void *a3, struct s_143ef11f0_3 *a4, ui
         v39 = xor256(v_shuffle64x4(v38, v38, 0, 0, 0, 0), v256(0x8000000000000000, 0x8000000000000000, 0x8000000000000000, 0x8000000000000000));
         v40 = 0;
         do {
-            v41 = (uint32_t)v40 * *(uint32_u *)&local_148[88];
             *(uint64_u *)&local_148[136] = v40;
+            v41 = (uint32_t)v40 * *(uint32_u *)&local_148[88];
             v42 = (uint32_t)v40 * *(uint32_u *)&local_148[80];
             *(uint64_u *)&local_148[168] = v41;
             *(uint64_u *)&local_148[152] = v42;
@@ -604,7 +604,7 @@ void sub_143ef11f0(void *a1, uint64_t a2, void *a3, struct s_143ef11f0_3 *a4, ui
 void sub_143ef1ba0(uint64_t a1, void *a2, void *a3, uint64_t a4, uint64_t a5)
 {
     struct s_143ef1ba0_32 *v1;
-    uint32_t v2, v3, v4, v5, v17, v22, v26, v27, v31, v33;
+    int32_t v2, v3, v4, v5, v17, v22, v26, v27, v31, v33;
     uint64_t v6, v7, v10, v13, v15, v16, v18, v21, v28, v34, v40;
     uint128_t v8, v11, v12, v19, v23, v24, v29, v30, v32, v35, v36, v37;
     v256_t v9, v14, v20, v25, v38, v39;
@@ -664,7 +664,7 @@ void sub_143ef1ba0(uint64_t a1, void *a2, void *a3, uint64_t a4, uint64_t a5)
                 __unknown("unlifted vcvtph2ps",   v32,   &v37);
                 v38 = zext256_32((uint32_t)v37);
                 v39 = v_fmuladd32x8(v_shuffle32x8(v38, v38, 0, 0, 0, 0, 0, 0, 0, 0), concat256_128(v35, v36), concat256_128(v30, v29));
-                if (v28 != 1) {
+                if (__builtin_expect(!!(v28 != 1), 1)) {
                     v26 = v31;
                     v27 = v33;
                     v28 = v34;
@@ -689,7 +689,7 @@ void sub_143ef1d10(uint64_t a1, uint64_t a2, void *a3, void *a4, uint64_t a5, ui
 {
     uint64_t v1, v7, v9, v10, v16, v17, v18, v23, v27;
     struct s_143ef1d10_32 *v2;
-    uint32_t v3, v4, v5, v6, v8, v13, v14, v15, v21, v22, v24, v26, v33;
+    int32_t v3, v4, v5, v6, v8, v13, v14, v15, v21, v22, v24, v26, v33;
     uint128_t v11, v12, v19, v20, v25, v28, v29, v30;
     v256_t v31, v32;
 
@@ -771,7 +771,7 @@ void sub_143ef1e50(uint64_t a1, void *a2, uint64_t a3, struct s_143ef1e50_3 *a4)
     v1 = a4->f0x0_32;
     v2 = a4->f0x8_32;
     v3 = (v2 + 7) & 0xfffffff8;
-    if (((v3 == 0) | (v1 == 0)) != 0) {
+    if (__builtin_expect(!!(((v3 == 0) | (v1 == 0)) != 0), 0)) {
         return;
     }
     v4 = a4->f0x4_32;
@@ -825,7 +825,7 @@ void sub_143ef1e50(uint64_t a1, void *a2, uint64_t a3, struct s_143ef1e50_3 *a4)
                 v39 = zext256_32((uint32_t)v38);
                 v40 = v_fsub32x8(v_shuffle32x8(v39, v39, 0, 0, 0, 0, 0, 0, 0, 0), concat256_128(v36, v37));
                 v41 = v_fmuladd32x8(v40, v40, concat256_128(v31, v30));
-                if (v29 != 1) {
+                if (__builtin_expect(!!(v29 != 1), 1)) {
                     v27 = v32;
                     v28 = v34;
                     v29 = v35;
@@ -849,7 +849,7 @@ void sub_143ef1e50(uint64_t a1, void *a2, uint64_t a3, struct s_143ef1e50_3 *a4)
 void sub_143ef1fb0(uint64_t a1, void *a2, void *a3, uint64_t a4, uint64_t a5)
 {
     struct s_143ef1fb0_32 *v1;
-    uint32_t v2, v3, v4, v5, v18, v23, v28, v29, v33, v35;
+    int32_t v2, v3, v4, v5, v18, v23, v28, v29, v33, v35;
     uint64_t v6, v7, v10, v13, v16, v17, v19, v22, v30, v36, v43;
     uint128_t v8, v11, v12, v20, v24, v25, v31, v32, v34, v37, v38, v39;
     v256_t v9, v14, v15, v21, v26, v27, v40, v41, v42;
@@ -982,8 +982,8 @@ void sub_143ef2130(void *a1, void *a2, void *a3, uint32_t a4, uint32_t a5, uint3
             v4 = v4 + v11;
             v7 = v7 + 1;
         } while (v7 != a4);
-        v21 = v6 + 1;
         v5 = v5 + v1;
+        v21 = v6 + 1;
         v6 = v21;
     } while (v6 != v3);
     return;

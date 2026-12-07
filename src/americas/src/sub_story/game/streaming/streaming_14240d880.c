@@ -7,9 +7,9 @@ uint64_t sub_14240d880(void *a1, int32_t a2, void *a3)
     uint64_t v1;
     uint32_t v2;
 
-    if (a2 > -136653019) {
-        if (a2 > 1268248507) {
-            if (a2 == 1869082956) {
+    if (__builtin_expect(!!(a2 > -136653019), 0)) {
+        if (__builtin_expect(!!(a2 > 1268248507), 0)) {
+            if (__builtin_expect(!!(a2 == 1869082956), 1)) {
                 v1 = 16;
                 v2 = 9;
             } else {
@@ -23,14 +23,14 @@ uint64_t sub_14240d880(void *a1, int32_t a2, void *a3)
             v1 = 20;
             v2 = 9;
         } else {
-            if (a2 != 456112299) {
+            if (__builtin_expect(!!(a2 != 456112299), 0)) {
                 return 0;
             }
             v1 = 32;
             v2 = 9;
         }
     } else if (a2 > -642311930) {
-        if (a2 == -642311929) {
+        if (__builtin_expect(!!(a2 == -642311929), 1)) {
             v1 = 8;
             v2 = 9;
         } else {

@@ -24,7 +24,7 @@ void sub_142356180(uint64_t a1, struct s_142356180_1 *a2)
     }
     v2 = (struct s_142356180_32 *)atomic_cas64((uint64_t)&a2->f0xa0_64, (uint64_t)v1, 0);
     v3 = v1 == v2;
-    if ((uint64_t)v1 != (v3 ? (uint64_t)v1 : (uint64_t)v2)) {
+    if (__builtin_expect(!!((uint64_t)v1 != (v3 ? (uint64_t)v1 : (uint64_t)v2)), 1)) {
         ((struct class_1461b2890 *)((struct class_1461b2890 *)a2))->dtor(); return;
     }
     v4 = ((char *)((void *)a2)) + 128;

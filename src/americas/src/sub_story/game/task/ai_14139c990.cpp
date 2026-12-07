@@ -29,7 +29,7 @@ int8_t class_1463ac560::vf4(struct s_14139c990_1 *a2)
         return (uint8_t)(uint64_t)v1 & 0;
     }
     v2 = this->f0x10_32;
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 1)) {
         v3 = v1->f0x0_32;
         v1 = (struct s_14139c990_32 *)sub_14139ca50(v3);
         return (uint8_t)(uint64_t)v1 & 1;

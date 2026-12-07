@@ -7,7 +7,7 @@
 
 void sub_1456dcc10(struct s_1456dcc10_0 *a1, uint32_t a2)
 {
-    uint32_t v1, v2, v3, v9, v10, v11, v12, v18, v27, v28;
+    int32_t v1, v2, v3, v9, v10, v11, v12, v18, v27, v28;
     uint64_t v4, v6, v14, v15, v16, v17, v19, v20, v29, v30, v37, v38;
     void *v5, *v7, *v21, *v22, *v23, *v24, *v25, *v31, *v32, *v33, *v34, *v35, *v36, *v39;
     uint128_t v8, v26;
@@ -26,7 +26,7 @@ void sub_1456dcc10(struct s_1456dcc10_0 *a1, uint32_t a2)
         v8 = *(uint128_t *)v7;
         v9 = movemask8x16(v_select8x16(v8, v_neg8x16(v8), v8) & v_ne8x16(v8, 0));
         v10 = v9 == 0 ? 16 : ctz32(v9);
-        if (v1 != v2) {
+        if (__builtin_expect(!!(v1 != v2), 0)) {
             if (v10 == 0) break;
             v11 = a1->f0x0_32;
             v12 = v11 - 1;
@@ -41,7 +41,7 @@ void sub_1456dcc10(struct s_1456dcc10_0 *a1, uint32_t a2)
                 v18 = ((((uint32_t)(v17 >> 47) ^ (uint32_t)v17) * 0xeb382d69) >> 7) & v12;
                 if ((v2 < v18 ? v11 : 0) + (v2 - v18) <= (v1 < v18 ? v11 : 0) + (v1 - v18)) break;
                 v14 = v14 + 1;
-                if (v10 == v14) {
+                if (__builtin_expect(!!(v10 == v14), 1)) {
                     v19 = v10;
                     goto L_b9;
                 }
@@ -76,8 +76,8 @@ void sub_1456dcc10(struct s_1456dcc10_0 *a1, uint32_t a2)
             v29 = (uint32_t)v14;
             *(uint8_t *)(v7 + v29) = *(uint8_t *)(v7 + v28);
             v30 = v29 * 3;
-            v31 = v7 + (uint64_t)v28 * 24;
             v32 = v7 + v29 * 24;
+            v31 = v7 + (uint64_t)v28 * 24;
             *(uint64_u *)(v32 + 16) = *(uint64_u *)(v31 + 16);
             *(uint32_u *)(v32 + 24) = *(uint32_u *)(v31 + 24);
             v33 = v32 + 32;
@@ -104,8 +104,8 @@ void sub_1456dcc10(struct s_1456dcc10_0 *a1, uint32_t a2)
         }
         v1 = (v1 + 1) & (a1->f0x0_32 - 1);
     }
-    v37 = v3;
     v38 = (uint64_t)v2 * 400 + (uint64_t)v5;
+    v37 = v3;
     *(uint8_t *)(v37 + v38) = 128;
     v39 = *(ptr_u *)(v38 + v37 * 24 + 32);
     if (v39 != NULL) {

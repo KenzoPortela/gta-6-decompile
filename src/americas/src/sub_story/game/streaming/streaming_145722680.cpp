@@ -11,7 +11,7 @@ void *class_1466c7160::sub_145722680()
 
     v1 = (void *)this->f0x18_64;
     v2 = this->f0x14_32;
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 0)) {
         v3 = 0;
         v4 = v1;
     } else {

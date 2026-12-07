@@ -10,7 +10,7 @@ uint64_t class_1461abc90::vf12(uint32_t a2)
     uint128_t v9, v13;
     bool v18;
 
-    if (this->f0x2ec_32 == a2) {
+    if (__builtin_expect(!!(this->f0x2ec_32 == a2), 0)) {
         v1 = (uint64_t)this + 616;
     } else {
         v2 = this->f0x20_32;

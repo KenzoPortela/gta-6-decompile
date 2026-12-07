@@ -34,7 +34,7 @@ int8_t sub_1454e8bd0(void *a1, int8_t a2, uint32_t a3)
             return 0;
         }
     }
-    if (*(uint8_t *)(a1 + 5) == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(a1 + 5) == 0), 0)) {
         v4 = (a2 & 4) == 0;
     } else {
         v4 = 1;

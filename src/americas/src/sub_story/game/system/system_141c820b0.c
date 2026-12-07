@@ -8,7 +8,7 @@ void sub_141c820b0(struct s_141c820b0_0 *a1)
     struct s_141c820b0_32 *v1;
     uint32_t v2, v3;
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 1)) {
         return;
     }
     v1 = (struct s_141c820b0_32 *)a1->f0x18_64;

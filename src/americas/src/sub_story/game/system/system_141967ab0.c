@@ -17,9 +17,9 @@
 uint64_t sub_141967ab0(struct s_141967ab0_0 *a1, struct s_141967ab0_1 *a2)
 {
     struct s_141967ab0_33 *v1;
-    uint32_t v2, v3, v4, v6;
+    int32_t v2, v3, v4, v6;
     uint64_t v5, v8, v9, v11, v12, v13, v16, v17, v20, v21;
-    int32_t v7;
+    uint32_t v7;
     void *v10, *v14, *v15, *v18, *v19;
 
     sub_140004b40(&g_1499a80c8);
@@ -40,20 +40,20 @@ uint64_t sub_141967ab0(struct s_141967ab0_0 *a1, struct s_141967ab0_1 *a2)
         if (v1 == NULL) goto L_b6;
         if ((uint8_t)sub_144e238f0(v1->f0x9c_32) != 0) {
             a1->f0xe0_32 = v4 | 2;
-            if ((a1->f0xf8_64 | a1->f0xe8_64) != 0) {
+            if (__builtin_expect(!!((a1->f0xf8_64 | a1->f0xe8_64) != 0), 0)) {
                 ((fn_t)a1->f0x100_64)((void *)a1 + 232, 1);
             }
         }
     }
     if (v1 != NULL && (a2->f0x24_8 & 4) != 0) {
         v5 = sub_144f3aef0(v1->f0x9c_32);
-        if (v5 != 0) {
+        if (__builtin_expect(!!(v5 != 0), 0)) {
             sub_145478af0(v5 + 16, 196, *(uint32_u *)&g_14abbef40);
         }
     }
 L_b6:
     v6 = a1->f0x14_32;
-    if (v6 != 0) {
+    if (__builtin_expect(!!(v6 != 0), 0)) {
         v7 = v6 - 1;
         if (v7 < 0) {
             v8 = v6;
@@ -69,7 +69,7 @@ L_b6:
                 *(uint8_t *)(v10 + 38) = 1;
                 return sub_144d9dab0(&g_1499a80c8);
             }
-            if (v6 == 1) {
+            if (__builtin_expect(!!(v6 == 1), 0)) {
                 v8 = 1;
             } else {
                 v12 = v9 - 48;
@@ -110,7 +110,7 @@ L_b6:
     v19 = v18 + (uint64_t)(uint32_t)v8 * 48;
     *(uint32_u *)(v19 + 16) = 0x1ffff;
     *(uint32_u *)(v19 + 32) = 0;
-    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
         sub_1455db994();
     }
     v20 = *(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5192;
@@ -134,10 +134,10 @@ uint64_t sub_141967dc0(uint8_t a1)
     if ((a1 & 1) != 0) {
         return 0;
     }
-    if ((a1 & 2) != 0) {
+    if (__builtin_expect(!!((a1 & 2) != 0), 0)) {
         return 1;
     }
-    if ((a1 & 4) != 0) {
+    if (__builtin_expect(!!((a1 & 4) != 0), 0)) {
         return 2;
     }
     return (uint64_t)((a1 & 8) >> 3) * 3;

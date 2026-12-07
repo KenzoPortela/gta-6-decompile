@@ -25,7 +25,7 @@ int8_t sub_142bf46a0(void *a1)
     if (*(uint8_t *)(a1 + 65) == 1) {
         if (*(uint8_t *)(a1 + 67) == 1) {
             v1 = 3;
-            if (*(uint8_t *)(a1 + 68) != 1) {
+            if (__builtin_expect(!!(*(uint8_t *)(a1 + 68) != 1), 1)) {
                 return v1;
             }
         }

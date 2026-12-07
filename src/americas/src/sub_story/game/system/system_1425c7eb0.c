@@ -13,7 +13,7 @@ int32_t sub_1425c7eb0(struct s_1425c7eb0_0 *a1)
     uint128_t v5, v9;
     uint8_t v15, v16;
 
-    if (a1->f0x6c_8 == 1 && a1->f0x72_16 == 0xffff) {
+    if (__builtin_expect(!!(a1->f0x6c_8 == 1 && a1->f0x72_16 == 0xffff), 1)) {
         v1 = *(uint32_u *)&g_1476611b8;
         if (v1 == 0) {
             return v1;

@@ -105,7 +105,7 @@ int8_t sub_142ef0fc0(struct s_142ef0fc0_0 *a1, uint32_t a2)
     struct s_142ef0fc0_32 *v35;
 
     v1 = a1->f0x30_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         v2 = (void *)a1->f0x38_64;
         v3 = v1 << 4;
         v4 = v3;
@@ -119,7 +119,7 @@ int8_t sub_142ef0fc0(struct s_142ef0fc0_0 *a1, uint32_t a2)
             v9 = ((char *)(v2)) + (uint64_t)v8 * 400;
             v10 = *(uint128_t *)v9;
             v11 = movemask8x16(v_eq8x16(v10, v_shuffle8x16(v6, v6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
-            if (v11 != 0) {
+            if (__builtin_expect(!!(v11 != 0), 0)) {
                 v12 = ((char *)(v9)) + 16;
                 v13 = (uint16_t)v11;
                 do {
@@ -164,7 +164,7 @@ int8_t sub_142ef0fc0(struct s_142ef0fc0_0 *a1, uint32_t a2)
     }
 L_b11:
     v19 = (uint64_t)(v4 >> 4) * 400 + (v4 & 0xf) * 24;
-    if (v19 == (uint64_t)(v1 & 0xfffffff) * 400) {
+    if (__builtin_expect(!!(v19 == (uint64_t)(v1 & 0xfffffff) * 400), 1)) {
         return 0;
     }
     v20 = (uint64_t)v2 + (v19 + 16) + 16;
@@ -211,7 +211,7 @@ L_b11:
             v36 = 0;
             while ((v37 = (v35->f0x0_32 >> 7) & v34, (v23 < v37 ? v33 : 0) + (v23 - v37) > v22 - v37 + (v22 < v37 ? v33 : 0))) {
                 v36 = v36 + 1;
-                if (v32 == v36) {
+                if (__builtin_expect(!!(v32 == v36), 0)) {
                     v38 = v32;
                     goto L_b41;
                 }
@@ -284,7 +284,7 @@ int32_t sub_142ef1350(struct s_142ef1350_0 *a1, uint32_t a2)
 {
     uint64_t rdi;
     uint64_t v1, v3, v9, v10;
-    uint32_t v2, v5;
+    int32_t v2, v5;
     struct s_142ef1350_32 *v4;
     struct s_142ef1350_34 *v6;
     uint16_t v7;
@@ -332,7 +332,7 @@ int32_t sub_142ef1350(struct s_142ef1350_0 *a1, uint32_t a2)
 
 uint64_t sub_142ef1410(uint64_t a1, void *a2, uint32_t a3)
 {
-    uint32_t v1, v2, v4, v5, v8, v10, v11, v12, v15, v16, v17;
+    int32_t v1, v2, v4, v5, v8, v10, v11, v12, v15, v16, v17;
     uint128_t v3, v7;
     void *v6, *v9;
     uint64_t v13, v14;
@@ -366,7 +366,7 @@ uint64_t sub_142ef1410(uint64_t a1, void *a2, uint32_t a3)
                         return v14;
                     }
                     v15 = (uint32_t)a1 << 4;
-                    if (v12 == v15) {
+                    if (__builtin_expect(!!(v12 == v15), 0)) {
                         v1 = v12;
                         v13 = (uint64_t)(v1 >> 4) * 400 + (v1 & 0xf) * 24;
                         if (v13 != (uint64_t)((uint32_t)a1 & 0xfffffff) * 400) {

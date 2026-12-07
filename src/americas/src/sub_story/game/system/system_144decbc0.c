@@ -18,7 +18,7 @@ int32_t sub_144decbc0(void *a1, uint16_t a2, uint16_t a3)
 
     v1 = a1 + ((uint32_t)((uint64_t)a2 * 5) << 4);
     v2 = a1 + ((uint32_t)((uint64_t)a3 * 5) << 4);
-    if ((uint8_t)sub_144decca0(v1, v2) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_144decca0(v1, v2) == 0), 0)) {
         v3 = 0;
     } else {
         v4 = *(uint128_t *)(v2 + 64);
@@ -58,8 +58,8 @@ int8_t sub_144deccf0(void *a1, void *a2, void *a3, void *a4, uint64_t a5, uint64
 {
     uint128_t v1, v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13;
 
-    v1 = *(uint128_t *)a1;
     v2 = *(uint128_t *)a4;
+    v1 = *(uint128_t *)a1;
     v3 = v_fsub32x4(*(uint128_t *)a3, *(uint128_u *)a6);
     v4 = v_fadd32x4(*(uint128_t *)a2, *(uint128_u *)a5);
     v5 = v_shuffle32x4(v_fmul32x4(v3, v3), 0, 0, 1, 2, 7);

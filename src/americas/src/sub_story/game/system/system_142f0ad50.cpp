@@ -252,7 +252,7 @@ uint64_t class_1463a01e0::vf12(uint32_t a2, uint32_t a3)
     struct s_142f0b080_32 *v4;
     int64_t v10;
 
-    if (a2 == 0) {
+    if (__builtin_expect(!!(a2 == 0), 1)) {
         return 0;
     }
     v1 = this->f0x10_32;
@@ -335,7 +335,7 @@ int32_t class_1463a01e0::vf15(uint32_t a2)
         v12 = (int32_t)v3;
         do {
             v3 = v12 + 1;
-            if (v3 >= v10) {
+            if (__builtin_expect(!!(v3 >= v10), 0)) {
                 return 0xffffffff;
             }
             v4 = ((struct s_142f0b130_32 *)(*(ptr_u *)(((char *)(v11)) + (v12 << 3) + 8)));

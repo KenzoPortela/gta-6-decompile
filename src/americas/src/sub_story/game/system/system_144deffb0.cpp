@@ -31,7 +31,7 @@ __regs_t class_146385f90::vf7(void *a2, struct s_140004ce0_1 *a3)
             v13 = v_fsub32x4(*(uint128_t *)(((char *)(v5)) + v11), v3);
             if (as_f32((uint32_t)v4 ^ 0x80000000) > as_f32((uint32_t)v13) || as_f32((uint32_t)v13) > v8) goto continue_b4;
             v14 = as_f32((uint32_t)v_shuffle32x4(v13, v13, 1, 1, 3, 3));
-            if (!(as_f32((uint32_t)(v4 >> 32) ^ 0x80000000) > v14) && !(v14 > v9)) {
+            if (__builtin_expect(!!(!(as_f32((uint32_t)(v4 >> 32) ^ 0x80000000) > v14) && !(v14 > v9)), 0)) {
                 v12 = v_sub32x4(v12, v_eq32x4(v_ftosi_rtz32x4(v_fmul32x4(v13, v_fdiv32x4(u128(0x3f8000003f800000, 0x3f8000003f800000), (uint128_t)v4))), v10));
             }
         continue_b4:

@@ -7,9 +7,9 @@ uint64_t sub_142410e60(void *a1, uint32_t a2, void *a3)
 {
     uint64_t v1;
 
-    if (a2 == 0x95520ef9) {
-        *(uint32_u *)a3 = 13;
+    if (__builtin_expect(!!(a2 == 0x95520ef9), 0)) {
         v1 = (uint64_t)a1 + 20;
+        *(uint32_u *)a3 = 13;
     } else {
         if (a2 != 0xcd4c74c5) {
             return sub_14240a0d0(a1, a2, a3);

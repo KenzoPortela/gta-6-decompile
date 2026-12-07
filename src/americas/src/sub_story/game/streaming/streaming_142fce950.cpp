@@ -18,11 +18,11 @@ int32_t class_1463b45c0::vf9(uint8_t a2, uint8_t a3)
     struct s_142fce950_32 *v1;
     uint32_t v2;
 
-    if ((uint8_t)((struct class_1463b4560 *)((struct class_1463b4560 *)this))->vf9(0, a3) == 0) {
+    if (__builtin_expect(!!((uint8_t)((struct class_1463b4560 *)((struct class_1463b4560 *)this))->vf9(0, a3) == 0), 0)) {
         return 0;
     }
     v1 = ((struct s_14012e780_1 *)(*(ptr_u *)(((char *)((void *)this)) + ((uint64_t)(a2 ^ 1) << 3) + 752)));
-    if (v1 == NULL || (v1->f0x50_8 & 0x10) != 0) {
+    if (__builtin_expect(!!(v1 == NULL || (v1->f0x50_8 & 0x10) != 0), 0)) {
         v2 = 1;
     } else {
         v2 = 0;
@@ -117,7 +117,7 @@ struct s_142fcead0_16 *sub_142fcead0(struct s_142fcead0_0 *a1)
         v1->f0x8_8 = 1;
     }
     v2 = (struct s_142fcead0_16 *)a1->f0x2f8_64;
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 0)) {
         v2->f0x8_8 = 0;
     }
     return v2;

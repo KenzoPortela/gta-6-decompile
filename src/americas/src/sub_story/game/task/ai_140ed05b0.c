@@ -27,7 +27,7 @@ uint64_t sub_140ed05c0(struct s_1406393e0_0 *a1, struct s_140ed05c0_1 *a2)
         sub_140ed06e0(a2, local_68);
         local_38 = *(uint128_t *)((uint64_t)a1 + 0x220780);
         sub_140639530(&local_38, local_78);
-        if (*(float_u *)local_78 > *(float_u *)&local_68[8]) {
+        if (__builtin_expect(!!(*(float_u *)local_78 > *(float_u *)&local_68[8]), 1)) {
             v1 = 0;
             return sub_140ed0890((void *)a1 + v1 * 0x220760, a2);
         }
@@ -60,12 +60,12 @@ uint64_t sub_140ed05c0(struct s_1406393e0_0 *a1, struct s_140ed05c0_1 *a2)
 
 void sub_140ed06e0(struct s_140ed06e0_0 *a1, struct s_140ed06e0_1 *a2)
 {
-    uint32_t v1, v2;
+    int32_t v1, v2;
     uint128_t v3, v4, v5, v6, v7, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18;
     float v8, v19, v20, v21, v22;
 
     v1 = a1->f0x0_32;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = v1 - 1;
         if (v2 > 10) {
             return;
@@ -96,8 +96,8 @@ void sub_140ed06e0(struct s_140ed06e0_0 *a1, struct s_140ed06e0_1 *a2)
         case 1: case 2: case 4: case 6: case 8: case 9: case 10:
             break;
         case 3: case 7:
-            v20 = a1->f0x60_f32;
             v21 = a1->f0x64_f32;
+            v20 = a1->f0x60_f32;
             a2->f0x0_f32 = f32_min_x86(a1->f0x40_f32 - v20, a1->f0x50_f32 - v21);
             a2->f0x8_f32 = f32_max_x86(v20 + a1->f0x40_f32, v21 + a1->f0x50_f32);
             a2->f0x4_f32 = f32_min_x86(a1->f0x44_f32 - v20, a1->f0x54_f32 - v21);
@@ -121,7 +121,7 @@ uint64_t sub_140ed0890(struct s_140ed0890_0 *a1, struct s_140ed0890_1 *a2)
 {
     void *v1, *v2, *v3, *v4, *v58;
     uint8_t v5, v10, v50;
-    uint32_t v6, v7, v15, v16, v18, v31, v56, v60;
+    int32_t v6, v7, v15, v16, v18, v31, v56, v60;
     uint128_t v8, v9, v11, v12, v17, v20, v21, v22, v23, v24, v25, v26, v27, v28, v29, v30, v33, v34,
         v35, v36, v37, v38, v39, v40, v41, v43, v44, v45, v46, v47, v48, v49, v51, v52, v53, v54, v55,
         v59, v61;
@@ -146,9 +146,9 @@ uint64_t sub_140ed0890(struct s_140ed0890_0 *a1, struct s_140ed0890_1 *a2)
     *(v256_u *)&local_128[16] = v256(0, 0, 0, 0);
     v5 = a2->f0x34_8;
     v6 = a2->f0x0_32;
-    if (v6 != 0) {
+    if (__builtin_expect(!!(v6 != 0), 0)) {
         v7 = v6 - 1;
-        if (v7 > 10) {
+        if (__builtin_expect(!!(v7 > 10), 0)) {
             local_148 = 0;
             local_15c = 0;
             local_158 = 0;
@@ -386,7 +386,7 @@ L_b5:
     v51 = (uint128_t)as_u32(as_f32((uint32_t)v8) + as_f32((uint32_t)v8));
     v52 = v_shuffle32x4(v51, v51, 0, 0, 0, 0);
     v53 = v_shuffle32x4(v_fsub32x4(v_shuffle64x2(v49, v49, 0, 0), v52), v_fadd32x4(v9, v52), 4, 5, 2, 3);
-    if (v5 == 0 || v50 != 0) {
+    if (__builtin_expect(!!(v5 == 0 || v50 != 0), 0)) {
         local_e8 = *(uint128_t *)((void *)a1 + 32);
         sub_140639530(&local_e8, local_128);
     } else {

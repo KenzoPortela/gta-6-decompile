@@ -20,7 +20,7 @@ void sub_1452e7790(void *a1, uint32_t a2, void *a3, void *a4, uint32_t a5)
     v8 = v_shuffle32x4(v7, v7, 0, 0, 0, 0);
     v9 = v_shuffle32x4((uint128_t)as_u32(v6), (uint128_t)as_u32(v6), 0, 0, 0, 0);
     v10 = (uint128_t)as_u32(v6 + v4);
-    if ((v_fcmp_uge32x4(v_shuffle32x4(v10, v10, 0, 0, 0, 0), v8) & u128(0x8000000080000000, 0x8000000080000000)) == 0) {
+    if (__builtin_expect(!!((v_fcmp_uge32x4(v_shuffle32x4(v10, v10, 0, 0, 0, 0), v8) & u128(0x8000000080000000, 0x8000000080000000)) == 0), 0)) {
         v11 = (uint128_t)as_u32(as_f32((uint32_t)v8) * 0.5f);
         v12 = v_shuffle32x4(v11, v11, 0, 0, 0, 0);
         if ((v_fcmp_uge32x4(v12, v5) & u128(0x8000000080000000, 0x8000000080000000)) == 0) {

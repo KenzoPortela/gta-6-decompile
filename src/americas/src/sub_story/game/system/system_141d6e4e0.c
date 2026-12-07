@@ -7,7 +7,7 @@
 
 int8_t sub_141d6e4e0(struct s_141d6e4e0_0 *a1, uint32_t a2, uint8_t a3)
 {
-    uint16_t v1;
+    int16_t v1;
     void *v2, *v12;
     uint64_t v3, v4, v8, v9, v11;
     struct s_141d6e4e0_33 *v5;
@@ -21,7 +21,7 @@ int8_t sub_141d6e4e0(struct s_141d6e4e0_0 *a1, uint32_t a2, uint8_t a3)
     }
     if ((int32_t)a2 <= -1) {
         v1 = a1->f0xb8_16;
-        if (v1 == 0) {
+        if (__builtin_expect(!!(v1 == 0), 1)) {
             return 0;
         }
         v2 = (void *)a1->f0xb0_64;

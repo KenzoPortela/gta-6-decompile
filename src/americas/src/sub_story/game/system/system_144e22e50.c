@@ -46,7 +46,7 @@ void *class_1465e67d0__vf11(struct class_1465e67d0 *self, void *a2)
     v1 = (struct s_144e22ef0_32 *)self->f0x28_64;
     v2 = *(uint32_u *)sub_144e46d50((void *)self + 48);
     v3 = *(uint64_u *)(v1->f0x0_64 + 152);
-    if (v3 == (uint64_t)class_1465ea650__vf19) {
+    if (__builtin_expect(!!(v3 == (uint64_t)class_1465ea650__vf19), 0)) {
         v1 = (struct s_144e22ef0_32 *)v1->f0x40_64;
         v3 = *(uint64_u *)(v1->f0x0_64 + 152);
         if (v3 == (uint64_t)class_1465e6e10__vf19) {

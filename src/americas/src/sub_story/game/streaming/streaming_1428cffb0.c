@@ -18,8 +18,8 @@ struct s_1428cffb0_0 *sub_1428cffb0(struct s_1428cffb0_0 *a1, struct s_1428cffb0
     v1 = a5;
     a1->f0x0_64 = 0;
     a1->f0x8_32 = 0;
-    v2 = a2->f0x8_32;
     a1->f0x0_64 = a2->f0x0_64;
+    v2 = a2->f0x8_32;
     a1->f0x8_32 = v2;
     a1->f0x10_64 = (uint64_t)a4;
     a1->f0x18_64 = v1;
@@ -91,8 +91,8 @@ void sub_1428d0090(struct s_1428d0090_0 *a1, void *a2)
             v9 = (uint64_t)&local_38;
             v10 = 0;
         } else {
-            v11 = v3->f0x8_16 * v6;
             v12 = *(uint32_u *)v5 + (uint64_t)v4;
+            v11 = v3->f0x8_16 * v6;
             local_48 = a1->f0x18_64;
             *(uint64_u *)local_28 = v12;
             *(uint32_u *)&local_28[8] = v11;

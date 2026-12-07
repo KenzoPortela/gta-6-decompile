@@ -56,7 +56,7 @@ void class_1463f1cd0::vf1(uint64_t a2, uint32_t a3)
     struct s_143305240_33 *v32;
     uint64_t local_a0;
 
-    if (this->f0x20_16 < 2) {
+    if (__builtin_expect(!!(this->f0x20_16 < 2), 0)) {
         return;
     }
     v1 = 0;
@@ -80,7 +80,7 @@ void class_1463f1cd0::vf1(uint64_t a2, uint32_t a3)
         v10 = (uint64_t)v6 << 2;
         local_a0 = (uint64_t)v9;
         memcpy(v9, v7, v10);
-        if (v6 != v4) {
+        if (__builtin_expect(!!(v6 != v4), 0)) {
             v11 = concat256_128(__clobbered_ymm4h, __clobbered_xmm4);
             v12 = v_eq32x8(v11, v11);
             v13 = v8 - v10 - 4;
@@ -117,7 +117,7 @@ void class_1463f1cd0::vf1(uint64_t a2, uint32_t a3)
     do {
         v28 = *(uint32_u *)v26;
         v29 = this->f0x20_16;
-        if (v29 < 2) {
+        if (__builtin_expect(!!(v29 < 2), 0)) {
             ((struct class_1463f1c90 *)(this))->sub_143304f50(v28);
         } else {
             v30 = (void *)this->f0x18_64;

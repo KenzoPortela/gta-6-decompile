@@ -38,7 +38,7 @@ int32_t sub_140a1b210(struct class_1463d2470 *a1, struct s_140a1b210_1 *a2, stru
 
     local_b5 = 0;
     sub_144e62330(a2, 0x999fc3ad, 0, &local_b5);
-    if (local_b5 != 0) {
+    if (__builtin_expect(!!(local_b5 != 0), 1)) {
         return 0;
     }
     sub_1450c0ef0(local_70, 1);
@@ -56,7 +56,7 @@ int32_t sub_140a1b210(struct class_1463d2470 *a1, struct s_140a1b210_1 *a2, stru
             *(uint64_u *)local_a8 = 0;
             sub_140a1b410(local_70, v4, local_a8);
             v5 = a3->f0x4_32;
-            if (v5 == a3->f0x0_32) {
+            if (__builtin_expect(!!(v5 == a3->f0x0_32), 0)) {
                 v6 = (v5 < 2 ? 1 : v5 >> 1) + v5;
                 *(uint64_u *)&local_a8[8] = v6;
                 v7 = (void *)sub_144d9c140(8, (v6 << 3) + (v6 << 5));

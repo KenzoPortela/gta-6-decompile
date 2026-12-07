@@ -45,8 +45,8 @@ struct class_1465a8b30 *class_1465a8b30::ctor(uint32_t a2)
     this->f0xc30_64 = 360;
     this->f0xf08_32 = 0;
     this->f0xf10_64 = 127;
-    this->f0xf18_64 = 127;
     this->f0xf20_32 = 0;
+    this->f0xf18_64 = 127;
     this->f0xf24_64 = 0xffffffffffffffff;
     this->f0xf2c_32 = 0xffffffff;
     *(v256_u *)(((char *)((void *)this)) + 3888) = v256(0, 0, 0, 0);
@@ -79,13 +79,13 @@ void sub_145bb8660(struct s_145bb8660_0 *a1, uint32_t a2)
     void *v7, *v13;
 
     v1 = a1->f0x4_32;
-    if (v1 >= a2) {
+    if (__builtin_expect(!!(v1 >= a2), 0)) {
         if (v1 <= a2) {
             a1->f0x4_32 = a2;
             return;
         }
-        v2 = a1->f0x8_64;
         v3 = a2;
+        v2 = a1->f0x8_64;
         v4 = ((uint64_t)v1 << 3) + ((uint64_t)v1 << 4);
         v5 = (v3 << 3) + (v3 << 4);
         do {
@@ -182,7 +182,7 @@ void sub_145bb8810(struct s_145bb8810_0 *a1, uint32_t a2)
     v1 = a2;
     v2 = sub_144d9c140(8, (v1 << 3) + (v1 << 4));
     v3 = a1->f0x4_32;
-    if (v3 != 0) {
+    if (__builtin_expect(!!(v3 != 0), 0)) {
         v4 = (void *)a1->f0x8_64;
         v5 = ((uint64_t)v3 << 3) + ((uint64_t)v3 << 4);
         v6 = (struct s_1441165a0_0 *)(v2 + 8);
@@ -213,7 +213,7 @@ void sub_145bb8810(struct s_145bb8810_0 *a1, uint32_t a2)
         } while (v5 != v9);
     }
     v13 = a1->f0x8_64;
-    if (v13 != 0) {
+    if (__builtin_expect(!!(v13 != 0), 0)) {
         sub_144d9c130(v13);
     }
     a1->f0x8_64 = v2;

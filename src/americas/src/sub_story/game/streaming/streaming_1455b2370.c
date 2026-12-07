@@ -8,7 +8,7 @@ int32_t sub_1455b2370(void *a1, void *a2, uint32_t a3)
     uint64_t v3;
     uint8_t v4, v6;
 
-    if (a3 == 0) {
+    if (__builtin_expect(!!(a3 == 0), 0)) {
         v1 = 0;
     } else {
         v2 = a3 - 1;

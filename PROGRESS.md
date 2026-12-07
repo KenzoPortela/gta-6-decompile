@@ -1,9 +1,9 @@
 # Progress
 
 ```
-Covered: 441667/441667 functions (100.00%), exact: 166581, avg similarity: 74.41%
+Covered: 441667/441667 functions (100.00%), exact: 167308, avg similarity: 74.66%
 Source tree: 27 files in original paths, 206523 at guessed paths, 0 in unsorted/, 807 names confirmed, 340 inferred
-Since last: tuner round 1 at 26500/126914 files, 112907 functions tuned
+Since last: tuner round 1 at 31000/126914 files, 131166 functions tuned
 Decompiler: none
 Blocked: nothing
 Next: keep tuning
@@ -27,7 +27,7 @@ Scores: normalized instruction similarity with relocations masked (`tools/fdc/di
 | Original names and naming conventions | partial: RTTI, import and library names used; placeholder names do not follow the original conventions yet |
 | C vs C++, classes, templates, header layout | partial: 61858 C++ files; methods of recovered classes are member functions declared inside their class (`tools/cpp.py`), C++ casts repaired from clang diagnostics (`tools/cppfix.py`); templates not recovered yet |
 | Every function compiles | 100.00% |
-| Every function below 100% tuned, leftovers logged as toolchain-caused | in progress: 112837 of 275086 tuned (110601 until no move improves, 126 could not be tuned alone), total gain 584569 points; accepted edits: expect0 80399, expect1 31275, order 18992, sign 9046, unexpect 4740, swap 1816 |
+| Every function below 100% tuned, leftovers logged as toolchain-caused | in progress: 131084 of 274359 tuned (128470 until no move improves, 138 could not be tuned alone), total gain 693535 points; accepted edits: expect0 94533, expect1 36537, order 22446, sign 10575, unexpect 5604, swap 2148 |
 | Work order: leaves, then library code, then outward through the call graph | the tuner orders files by call-graph layer: leaves, then library matches, then outward |
 | Recurring decompiler errors fixed with regression tests in separate commits | ongoing, see changelog |
 
@@ -35,14 +35,14 @@ Scores: normalized instruction similarity with relocations masked (`tools/fdc/di
 
 |  | functions | compiling | coverage | exact | avg similarity | avg (compiling) |
 |---|---|---|---|---|---|---|
-| .text | 441667 | 441667 | 100.00% | 166581 | 74.41% | 74.41% |
+| .text | 441667 | 441667 | 100.00% | 167308 | 74.66% | 74.66% |
 
 ## Subsystems
 
 |  | functions | compiling | coverage | exact | avg similarity | avg (compiling) |
 |---|---|---|---|---|---|---|
-| game | 342742 | 342742 | 100.00% | 123203 | 73.05% | 73.05% |
-| game-virtual | 98346 | 98346 | 100.00% | 43103 | 79.18% | 79.18% |
+| game | 342742 | 342742 | 100.00% | 123849 | 73.34% | 73.34% |
+| game-virtual | 98346 | 98346 | 100.00% | 43184 | 79.31% | 79.31% |
 | crt | 230 | 230 | 100.00% | 205 | 92.62% | 92.62% |
 | xbox-services | 186 | 186 | 100.00% | 11 | 33.62% | 33.62% |
 | std | 163 | 163 | 100.00% | 59 | 64.03% | 64.03% |
@@ -51,18 +51,18 @@ Scores: normalized instruction similarity with relocations masked (`tools/fdc/di
 
 | bucket | functions |
 |---|---|
-|   0-9% | 2927 |
-|  10-19% | 9930 |
-|  20-29% | 20948 |
-|  30-39% | 29206 |
-|  40-49% | 34691 |
+|   0-9% | 2863 |
+|  10-19% | 9582 |
+|  20-29% | 20368 |
+|  30-39% | 28844 |
+|  40-49% | 34464 |
 |  50-59% | 37377 |
-|  60-69% | 41532 |
-|  70-79% | 37010 |
-|  80-89% | 36252 |
-|  90-99% | 24920 |
-| 100-109% | 293 |
-| exact | 166581 |
+|  60-69% | 41330 |
+|  70-79% | 37125 |
+|  80-89% | 36756 |
+|  90-99% | 25356 |
+| 100-109% | 294 |
+| exact | 167308 |
 
 ## Not compiling yet
 
@@ -114,29 +114,29 @@ What stays different after tuning. The original build used Rockstar's clang fork
 
 | main remaining difference | functions |
 |---|---|
-| register allocation | 65472 |
-| instruction selection | 16996 |
-| block layout | 13719 |
-| vector and float code | 12703 |
-| calls and tail calls | 501 |
+| register allocation | 75897 |
+| instruction selection | 19863 |
+| block layout | 16063 |
+| vector and float code | 14477 |
+| calls and tail calls | 611 |
 
 | instruction difference left after tuning (- original, + ours) | functions |
 |---|---|
-| +mov | 79060 |
-| -mov | 69956 |
-| -je | 32789 |
-| +je | 29853 |
-| +lea | 24901 |
-| -lea | 22909 |
-| -cmp | 22188 |
-| +cmp | 19679 |
-| -jne | 15565 |
-| -vmovaps | 14643 |
-| +jne | 13434 |
-| -jmp | 12788 |
-| +vmovaps | 9149 |
-| -add | 9110 |
-| -and | 8190 |
+| +mov | 91829 |
+| -mov | 81158 |
+| -je | 37992 |
+| +je | 34850 |
+| +lea | 28717 |
+| -lea | 26540 |
+| -cmp | 25650 |
+| +cmp | 22688 |
+| -jne | 18241 |
+| -vmovaps | 16877 |
+| +jne | 15728 |
+| -jmp | 14988 |
+| -add | 10829 |
+| +vmovaps | 10455 |
+| -and | 9698 |
 
 ## Deferred functions
 

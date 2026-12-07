@@ -4,11 +4,11 @@
 
 int32_t class_1463d10e0__vf5(uint64_t a1, int32_t a2, uint32_t a3)
 {
-    if (a2 > -141448866) {
+    if (__builtin_expect(!!(a2 > -141448866), 0)) {
         if (a2 == 1468863960 || a2 == 911031259) {
             return 0;
         }
-        if (a2 != -141448865) {
+        if (__builtin_expect(!!(a2 != -141448865), 0)) {
             return 1;
         }
     } else if (a2 != -1730054900) {

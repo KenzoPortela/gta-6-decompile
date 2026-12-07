@@ -19,9 +19,9 @@ int8_t class_146326fa0::vf6()
     v3 = v1 - 1;
     v4 = ((uint64_t)v2 << 32) | this->f0x14_32;
     v5 = ((v2 >> 1) ^ v4) * 0xff51afd7ed558ccd;
-    v6 = *(ptr_u *)&g_14a922ec0;
     v7 = ((v5 >> 33) ^ v5) * 0xc4ceb9fe1a85ec53;
     v8 = (v7 >> 33) ^ v7;
+    v6 = *(ptr_u *)&g_14a922ec0;
     v9 = (uint8_t)v8 & 0x7f;
     v10 = v8 >> 7;
     for (;;) {

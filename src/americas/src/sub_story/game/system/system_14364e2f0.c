@@ -10,7 +10,7 @@ int8_t sub_14364e2f0(uint32_t a1, void *a2, uint64_t a3, struct class_146483530 
 
     v1 = (uint64_t)a1 << 4;
     v2 = a2 + v1;
-    if (a1 == 0) {
+    if (__builtin_expect(!!(a1 == 0), 1)) {
         return a2 != v2;
     }
     do {

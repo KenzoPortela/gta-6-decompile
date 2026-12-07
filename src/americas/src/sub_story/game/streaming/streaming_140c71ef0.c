@@ -33,7 +33,7 @@ int8_t sub_140c71f60(uint32_t a1)
     v4 = v2 & a1;
     v5 = *(uint32_u *)(v3 + v4 * 56);
     v6 = v5 != 0;
-    if (((v5 != a1) & v6) != 1) {
+    if (__builtin_expect(!!(((v5 != a1) & v6) != 1), 0)) {
         v7 = v6;
     } else {
         v8 = (void *)(v3 + 56);
@@ -66,7 +66,7 @@ int8_t sub_140c71ff0(uint32_t a1)
     v4 = v2 & a1;
     v5 = *(uint32_u *)(v3 + v4 * 56);
     v6 = v5 != 0;
-    if (((v5 != a1) & v6) != 1) {
+    if (__builtin_expect(!!(((v5 != a1) & v6) != 1), 0)) {
         v7 = v6;
     } else {
         v8 = (void *)(v3 + 56);
@@ -99,7 +99,7 @@ int8_t sub_140c72080(uint32_t a1)
     v4 = v2 & a1;
     v5 = *(uint32_u *)(v3 + v4 * 56);
     v6 = v5 != 0;
-    if (((v5 != a1) & v6) != 1) {
+    if (__builtin_expect(!!(((v5 != a1) & v6) != 1), 0)) {
         v7 = v6;
     } else {
         v8 = (void *)(v3 + 56);

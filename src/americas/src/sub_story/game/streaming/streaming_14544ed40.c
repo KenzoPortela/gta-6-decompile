@@ -6,7 +6,7 @@
 void sub_14544ed40(uint32_t a1)
 {
     struct s_14544ed40_32 *v1;
-    uint8_t v2;
+    int8_t v2;
     uint32_t v3;
 
     v1 = (struct s_14544ed40_32 *)sub_144d9f7c0(a1);

@@ -7,7 +7,7 @@ void sub_143645be0(struct s_143645be0_0 *a1, void *a2)
     struct s_143645be0_0 *v1, *v2;
 
     v1 = *(ptr_u *)a2;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         for (;;) {
             v2 = (struct s_143645be0_0 *)v1->f0x10_64;
             if (v2 != NULL) {

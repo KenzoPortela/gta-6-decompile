@@ -9,7 +9,7 @@ void sub_141e19c20(struct s_141e19c20_0 *a1, struct s_141e19c20_1 *a2)
     uint64_t v2, v3;
 
     v1 = (struct s_141e19c20_32 *)a1->f0x8_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         v2 = a1->f0x10_64;
         if (((((uint8_t)v2 & 1) == 0) | (v2 < 2)) != 0) goto L_141e19c44;
         v3 = v2 & 0xfffffffffffffffe;

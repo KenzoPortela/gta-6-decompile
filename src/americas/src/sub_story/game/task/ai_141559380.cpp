@@ -36,7 +36,7 @@ struct s_14062a410_0 *class_1466ff390::vf16()
     }
     this->sub_1415594b0(0, 0);
     v2 = this->f0xa0_64;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         local_48 = v2;
         *(ptr_u *)local_38 = &local_48;
         *(ptr_u *)&local_38[8] = (void *)sub_144c8d8a0;
@@ -46,7 +46,7 @@ struct s_14062a410_0 *class_1466ff390::vf16()
         sub_140242550(local_38);
     }
     v3 = ((char *)((void *)this)) + 80;
-    if ((uint8_t)sub_14503fa60(((struct s_1403805c0_0 *)(v3)), 2) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_14503fa60(((struct s_1403805c0_0 *)(v3)), 2) == 0), 0)) {
         v4 = NULL;
     } else {
         sub_145100600(((struct s_1403805c0_0 *)(v3)), &local_48);
@@ -68,7 +68,7 @@ void class_1466ff2f0::vf3()
     struct s_1416b0c40_0 *v1;
 
     v1 = (struct s_1416b0c40_0 *)this->f0x8_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_1416b0c40(v1);
         this->f0x8_64 = 0;
     }
@@ -86,7 +86,7 @@ void class_1466ff390::sub_1415594b0(uint8_t a2, uint64_t a3)
     struct s_141559590_0 *v5;
     uint64_t local_30;
 
-    if ((this->f0xa8_8 & 1) != 0) {
+    if (__builtin_expect(!!((this->f0xa8_8 & 1) != 0), 0)) {
         v1 = ((char *)((void *)this)) + 80;
         if ((uint8_t)sub_14503fa60(((struct s_1403805c0_0 *)(v1)), 2) == 0) {
             v2 = NULL;
@@ -103,7 +103,7 @@ void class_1466ff390::sub_1415594b0(uint8_t a2, uint64_t a3)
     this->f0xa8_32 = v3 & 0xfffffffe;
     if (((uint8_t)v3 & 2) != 0 && (uint8_t)a3 == 0) {
         v4 = (struct s_1415594b0_32 *)sub_14503fa30(((struct s_1403805c0_0 *)(((char *)((void *)this)) + 80)));
-        if (v4 != NULL) {
+        if (__builtin_expect(!!(v4 != NULL), 0)) {
             v5 = (struct s_141559590_0 *)sub_144fdf400(v4->f0x9c_32);
             if (v5 != NULL) {
                 sub_141559590(v5);
@@ -111,7 +111,7 @@ void class_1466ff390::sub_1415594b0(uint8_t a2, uint64_t a3)
         }
     }
     this->f0xa8_8 = this->f0xa8_8 & 0xfd;
-    if (this->f0xac_32 != 0x1ffff) {
+    if (__builtin_expect(!!(this->f0xac_32 != 0x1ffff), 0)) {
         sub_141307ff0(((char *)((void *)this)) + 172); return;
     }
     return;

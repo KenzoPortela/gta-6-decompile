@@ -13,7 +13,7 @@ void sub_144962810(struct s_144962810_0 *a1, float a2)
     a1->f0x34_f32 = v1;
     v2 = a1->f0x20_f32;
     v3 = f32_unordered(v2, 0.0f);
-    if (!f32_lessgreater(v2, 0.0f) && !v3) {
+    if (__builtin_expect(!!(!f32_lessgreater(v2, 0.0f) && !v3), 1)) {
         a1->f0x30_f32 = v1;
     }
     return;
@@ -30,7 +30,7 @@ struct s_144962840_16 *sub_144962840(void *a1)
     v2 = *(uint64_u *)&g_14abce178;
     v3 = (struct s_144962840_16 *)v1->f0x0_64;
     local_8 = (uint64_t)v3;
-    if (((v2 + 0x1fffff >= (uint64_t)v3) & (v2 <= (uint64_t)v3)) == 1) {
+    if (__builtin_expect(!!(((v2 + 0x1fffff >= (uint64_t)v3) & (v2 <= (uint64_t)v3)) == 1), 1)) {
         v4 = *(uint64_u *)&g_14abce1e8;
         v5 = (uint64_t)&local_8 - v4;
         if (((v5 > 0xffffff) | ((uint64_t)&local_8 < v4)) == 0) {

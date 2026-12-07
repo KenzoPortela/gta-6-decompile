@@ -28,7 +28,7 @@ void sub_140c69310(struct s_140c69450_0 *a1, void *a2)
     *(ptr_u *)&local_f0[40] = &local_c0;
     *(uint64_u *)&local_f0[32] = 16;
     v1 = *(ptr_u *)a2;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         *(uint32_u *)&local_f0[36] = 0;
         return;
     }
@@ -66,7 +66,7 @@ void sub_140c69310(struct s_140c69450_0 *a1, void *a2)
     sub_140c69440(v4);
     v10 = *(uint64_u *)&local_f0[40];
     *(uint32_u *)&local_f0[36] = 0;
-    if ((uint64_t)&local_c0 == v10 || v10 == 0) {
+    if (__builtin_expect(!!((uint64_t)&local_c0 == v10 || v10 == 0), 0)) {
         return;
     }
     sub_144d9c130(v10);
@@ -99,7 +99,7 @@ void *sub_140c69450(struct s_140c69450_0 *a1)
         v5 = atomic_cas32((uint64_t)v4, 0, 1);
         if (-v5 == 0) break;
         v2 = v2 + 1;
-        if (v2 >= (int32_t)a1->f0x4_32) {
+        if (__builtin_expect(!!(v2 >= (int32_t)a1->f0x4_32), 1)) {
             __trap("bp");
         }
         v1 = v1 + 24;

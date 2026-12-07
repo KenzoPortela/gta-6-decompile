@@ -19,8 +19,8 @@ uint64_t class_14632dfd0::vf6(void *a2, struct s_140007b80_0 *a3)
             return v1;
         }
         *(ptr_u *)local_18 = (void *)&g_146329620;
-        *(uint64_u *)&local_18[8] = this->f0x28_64;
         *(uint8_t *)&local_18[16] = 1;
+        *(uint64_u *)&local_18[8] = this->f0x28_64;
     }
     v2 = a3->f0x0_64;
     v3 = a3->f0x8_64;

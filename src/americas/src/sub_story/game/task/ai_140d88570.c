@@ -9,7 +9,7 @@ int32_t sub_140d88570(uint32_t a1, void *a2, void *a3)
     struct s_140d88570_32 *v2;
     uint64_t v4;
 
-    if (a3 == NULL) {
+    if (__builtin_expect(!!(a3 == NULL), 0)) {
         v1 = 0x1ffff;
     } else {
         v2 = *(ptr_u *)&g_14abb6918;

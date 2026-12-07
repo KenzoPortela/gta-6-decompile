@@ -14,7 +14,7 @@ int32_t sub_140324ed0(struct s_140324ed0_0 *a1)
     uint8_t v1;
 
     v1 = a1->f0x14_8;
-    if (v1 == 1) {
+    if (__builtin_expect(!!(v1 == 1), 1)) {
         return sub_1451e7ff0(((struct s_1404dfad0_0 *)(((char *)((void *)a1)) + 16)));
     }
     if (v1 == 2) {

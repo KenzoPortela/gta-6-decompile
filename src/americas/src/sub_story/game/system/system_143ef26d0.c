@@ -36,7 +36,7 @@ void sub_143ef26d0(void *a1, uint64_t a2, uint64_t a3, uint32_t a4)
         v17 = 0;
     }
     v18 = a4 & 7;
-    if (v18 != 0) {
+    if (__builtin_expect(!!(v18 != 0), 0)) {
         v19 = a2 + v17;
         *(v256_t *)v1 = v256(0, 0, 0, 0);
         v20 = 0;

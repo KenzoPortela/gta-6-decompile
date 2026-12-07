@@ -7,7 +7,7 @@ void *sub_14240f130(void *a1, int32_t a2, void *a3)
     uint64_t v1;
     uint32_t v2;
 
-    if (a2 < 855425620) {
+    if (__builtin_expect(!!(a2 < 855425620), 0)) {
         if (a2 == -2143710028) {
             v1 = 8;
             v2 = 12;
@@ -33,7 +33,7 @@ void *sub_14240f130(void *a1, int32_t a2, void *a3)
             *(uint32_u *)a3 = v2;
             return a1 + v1;
         }
-        if (a2 == 1360144291) {
+        if (__builtin_expect(!!(a2 == 1360144291), 1)) {
             v1 = 4;
             v2 = 12;
             *(uint32_u *)a3 = v2;

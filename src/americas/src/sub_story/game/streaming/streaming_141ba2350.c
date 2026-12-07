@@ -58,7 +58,7 @@ void sub_141ba2350(struct s_141ba2350_0 *a1)
     sub_141923e80(local_60);
     v10 = *(ptr_u *)&local_60[24];
     v11 = *(uint32_u *)&local_60[16];
-    if (v11 != 0) {
+    if (__builtin_expect(!!(v11 != 0), 0)) {
         v12 = (uint64_t)v11 * 272;
         v13 = 0;
         do {
@@ -131,12 +131,12 @@ void sub_141ba2350(struct s_141ba2350_0 *a1)
         v10 = *(ptr_u *)&local_60[24];
     }
     *(uint32_u *)&local_60[20] = 0;
-    if (v10 != NULL) {
+    if (__builtin_expect(!!(v10 != NULL), 0)) {
         sub_144d9c130(v10);
     }
     *(uint32_u *)&local_60[16] = 0;
     *(uint64_u *)&local_60[24] = 0;
-    if (*(uint16_u *)&local_60[10] != 0) {
+    if (__builtin_expect(!!(*(uint16_u *)&local_60[10] != 0), 0)) {
         v30 = *(uint64_u *)local_60;
         if (v30 != 0) {
             sub_144d9c130(v30);
@@ -223,8 +223,8 @@ void sub_141ba2590(void *a1)
         if (v12->f0x94_32 == -1) break;
         sub_141cecbb0(v12);
         v13 = *(ptr_u *)&g_14abcd238;
-        v14 = v13->f0x4_32;
         v15 = v12->f0x94_32 + 1;
+        v14 = v13->f0x4_32;
         for (;;) {
             if (v15 >= v14) break;
             v16 = (struct s_141ba2590_35 *)(v13->f0x8_64 + (uint64_t)v15 * 192);

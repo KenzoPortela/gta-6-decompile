@@ -15,8 +15,8 @@ void sub_141b4f1d0(void *a1, struct s_141b4f1d0_1 *a2, uint32_t a3)
         v146, v147, v148, v149;
     float v10;
 
-    if (a3 != 2) {
-        if (a3 > 5) {
+    if (__builtin_expect(!!(a3 != 2), 0)) {
+        if (__builtin_expect(!!(a3 > 5), 0)) {
             v1 = 0;
             *(uint128_t *)a1 = v1;
             return;

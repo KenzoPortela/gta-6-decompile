@@ -10,10 +10,10 @@ int32_t sub_1416a37a0(struct s_1416a37a0_0 *a1)
 
     v1 = a1->f0x570_32;
     v2 = (rax & 0xffffffffffffff00) | 1;
-    if ((v1 & 0x220) != 0) {
+    if (__builtin_expect(!!((v1 & 0x220) != 0), 0)) {
         return v2;
     }
-    if ((v1 & 0x110) != 0) {
+    if (__builtin_expect(!!((v1 & 0x110) != 0), 0)) {
         v2 = 0;
     } else {
         v3 = a1->f0x55c_32;

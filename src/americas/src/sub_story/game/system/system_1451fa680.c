@@ -10,7 +10,7 @@ void *sub_1451fa680(struct s_1451fa680_0 *a1)
     struct class_14663bde0 *v2;
 
     v1 = a1->f0x0_32 & 3;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return *(ptr_u *)&g_14abcc310;
     }
     if (v1 == 2) {

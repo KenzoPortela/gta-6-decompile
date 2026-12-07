@@ -6,12 +6,12 @@
 
 void sub_1454f58d0(struct s_1454f58d0_0 *a1, struct s_1454f58d0_1 *a2, struct s_1454f58d0_2 *a3)
 {
-    uint32_t v1, v2;
+    int32_t v1, v2;
     uint128_t v3, v7, v8, v9, v12, v13, v14;
     void *v4, *v5, *v6, *v10, *v11;
 
     v1 = a1->f0x80_32;
-    if (v1 != 4) {
+    if (__builtin_expect(!!(v1 != 4), 0)) {
         v2 = v1 + 1;
         if (v2 > 10) {
             return;

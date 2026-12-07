@@ -27,13 +27,13 @@ void sub_144dd8df0(struct s_144dd8df0_0 *a1, struct s_144dd8df0_1 *a2, int32_t a
         v9 = v3;
         v10 = *(uint16_u *)((void *)a2 + (v4 << 2) + 6);
         v11 = v5 + 1;
-        if (v11 >= v6 || v3 != v10) {
-            if (v11 >= v8) {
+        if (__builtin_expect(!!(v11 >= v6 || v3 != v10), 0)) {
+            if (__builtin_expect(!!(v11 >= v8), 0)) {
                 if (v3 == 0) {
-                    if ((int32_t)v5 > 9) {
-                        a1->f0xaec_16 = a1->f0xaec_16 + 1;
-                    } else {
+                    if (!((int32_t)v5 > 9)) {
                         a1->f0xae8_16 = a1->f0xae8_16 + 1;
+                    } else {
+                        a1->f0xaec_16 = a1->f0xaec_16 + 1;
                     }
                 } else {
                     if (v3 != v7) {
@@ -46,7 +46,7 @@ void sub_144dd8df0(struct s_144dd8df0_0 *a1, struct s_144dd8df0_1 *a2, int32_t a
                 v13 = (uint64_t)a1 + (v9 << 2) + 2724;
                 *(uint16_u *)v13 = *(uint16_u *)v13 + (uint16_t)v11;
             }
-            if (v10 == 0) {
+            if (__builtin_expect(!!(v10 == 0), 0)) {
                 v14 = 0;
                 v6 = 138;
                 v8 = 3;

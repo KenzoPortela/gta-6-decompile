@@ -31,7 +31,7 @@ uint64_t sub_140f9c890(struct s_140f9c890_0 *a1, struct s_140f9c890_1 *a2)
     uint64_t v3;
 
     v1 = (struct s_140f9c890_1 *)a1->f0x100_64;
-    if (v1 == a2) {
+    if (__builtin_expect(!!(v1 == a2), 1)) {
         return (uint64_t)a1;
     }
     if (a2 != NULL) {
@@ -76,7 +76,7 @@ void class_14668baa0::ctor()
         }
     }
     v3 = (struct s_140f9c8e0_33 *)this->f0xf0_64;
-    if (v3 != NULL) {
+    if (__builtin_expect(!!(v3 != NULL), 0)) {
         v4 = atomic_add32((uint64_t)&v3->f0x8_32, 0xffffffff);
         if (v4 == 1) {
             VCALL(v3, 0)(v3, 1);

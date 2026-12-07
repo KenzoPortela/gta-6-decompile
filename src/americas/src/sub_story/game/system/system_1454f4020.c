@@ -12,7 +12,7 @@ void sub_1454f4020(struct s_1454f4020_0 *a1, uint64_t a2)
     struct s_1454f4020_32 *v1;
     uint64_t v2, v3, v4, v7, v8, v11, v15;
     void *v5, *v6, *v12;
-    int64_t v9;
+    uint64_t v9;
     uint32_t v10, v16, v18, v19;
     struct s_1454f4020_33 *v13, *v21;
     struct s_1454f4020_34 *v14;
@@ -22,7 +22,7 @@ void sub_1454f4020(struct s_1454f4020_0 *a1, uint64_t a2)
     *(uint64_u *)local_38 = rax;
     v1 = (struct s_1454f4020_32 *)a1->f0x12e8_64;
     for (;;) {
-        if (v1 != NULL) {
+        if (__builtin_expect(!!(v1 != NULL), 0)) {
             if (v1->f0x8_16 != 0 || v1->f0x4_32 < a2) goto continue_1454f4100;
         } else {
             v2 = a1->f0x1308_64;

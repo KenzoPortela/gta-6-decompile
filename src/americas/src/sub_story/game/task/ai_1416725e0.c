@@ -25,7 +25,7 @@ int32_t sub_1416725f0(struct s_1416725f0_0 *a1, uint128_t a2)
 
     v1 = a1->f0x8_64 & 0xfffffffffffffff0;
     v2 = (struct s_1416725f0_32 *)sub_144dd1230(*(uint32_u *)(v1 + 156));
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 1)) {
         return 0;
     }
     v3 = v2->f0x10_8;

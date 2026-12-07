@@ -115,7 +115,7 @@ void sub_1448e5d10(void *a1, struct s_1448e5d10_1 *a2, uint32_t a3, uint32_t a4)
     VCALL(v1, 4)(v1, local_238);
     v9 = ((struct s_14001bfc0_32 *)(*(ptr_u *)local_238));
     v10 = *(uint32_u *)&local_238[8];
-    if (v10 == (uint32_t)sub_144e05fa0(((struct class_146699e40 *)(v9->f0x8_64)))) {
+    if (__builtin_expect(!!(v10 == (uint32_t)sub_144e05fa0(((struct class_146699e40 *)(v9->f0x8_64)))), 0)) {
         v11 = 0;
     } else {
         v12 = VCALL(v9, 30)(v9, v10);

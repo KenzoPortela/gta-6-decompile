@@ -17,8 +17,8 @@ void sub_1428d4c10(void *a1, struct s_1428d4c10_1 *a2, struct s_1428d4c10_2 *a3)
             v2 = a3->f0x4_32;
             v3 = v1 + 1;
             v4 = *(uint64_u *)(*(uint64_u *)a1 + ((uint64_t)*(uint32_u *)(a2->f0x0_64 + (v1 << 2)) << 3));
-            v5 = (void *)a3->f0x8_64;
             a3->f0x4_32 = v2 + 1;
+            v5 = (void *)a3->f0x8_64;
             *(uint64_u *)(v5 + ((uint64_t)v2 << 3)) = v4;
             v1 = v3;
         } while (v1 < a2->f0x8_32);

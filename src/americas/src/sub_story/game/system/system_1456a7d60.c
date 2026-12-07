@@ -6,7 +6,7 @@
 
 void sub_1456a7d60(struct s_1456a7d60_0 *a1, uint32_t a2, float a3, float a4)
 {
-    uint32_t v1, v3, v5;
+    int32_t v1, v3, v5;
     struct s_1456a7d60_32 *v2;
     uint64_t v4;
     bool v6;

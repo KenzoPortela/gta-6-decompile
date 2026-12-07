@@ -28,7 +28,7 @@ void sub_1411e13f0(uint8_t a1, void *a2, void *a3)
 
     v1 = *(uint8_t *)a3;
     v2 = (-(int32_t)(a1 == 0) | a1) & v1;
-    *(uint8_t *)a2 = v2;
     *(uint8_t *)a3 = v2 ^ v1;
+    *(uint8_t *)a2 = v2;
     return;
 }

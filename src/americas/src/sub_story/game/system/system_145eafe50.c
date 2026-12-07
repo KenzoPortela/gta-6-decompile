@@ -11,7 +11,7 @@ int32_t sub_145eafe50(uint32_t a1)
     uint128_t v10, v14;
 
     v1 = *(uint32_u *)&g_14aad4010;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         return 0xffffffff;
     }
     v2 = a1 & 0x3fffff;

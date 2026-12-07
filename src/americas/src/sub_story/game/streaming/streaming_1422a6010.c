@@ -68,7 +68,7 @@ void sub_1422a60b0(struct s_1422a60b0_0 *a1, uint64_t a2, uint64_t a3)
     for (;;) {
         v1 = a1->f0x0_32;
         v2 = (void *)a1->f0x8_64;
-        if (v1 == 0) {
+        if (__builtin_expect(!!(v1 == 0), 1)) {
             v3 = 0;
             v4 = 0;
         } else {
@@ -126,8 +126,8 @@ void sub_1422a60b0(struct s_1422a60b0_0 *a1, uint64_t a2, uint64_t a3)
                 *(uint8_t *)(v12 + v26) = v10;
                 a1->f0x4_32 = a1->f0x4_32 + 1;
                 v27 = (v11 << 4) | v26;
-                v28 = (void *)a1->f0x8_64;
                 v29 = a1->f0x0_32 << 4;
+                v28 = (void *)a1->f0x8_64;
                 if (v27 == v29) {
                     v30 = v27;
                 } else {
@@ -231,7 +231,7 @@ void *sub_1422a6420(struct s_1422a6420_0 *a1, uint32_t a2)
         v8 = *(uint128_t *)v7;
         v9 = movemask8x16(v_select8x16(v8, v_neg8x16(v8), v8) & v_ne8x16(v8, 0));
         v10 = v9 == 0 ? 16 : ctz32(v9);
-        if (v1 != v2) {
+        if (__builtin_expect(!!(v1 != v2), 1)) {
             if (v10 == 0) break;
             v11 = a1->f0x0_32;
             v12 = v11 - 1;
@@ -273,7 +273,7 @@ void *sub_1422a6420(struct s_1422a6420_0 *a1, uint32_t a2)
             v3 = v13;
         }
     L_b12:
-        if ((uint32_t)v19 != 16) {
+        if (__builtin_expect(!!((uint32_t)v19 != 16), 1)) {
             v4 = (void *)a1->f0x8_64;
             break;
         }

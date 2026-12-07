@@ -8,7 +8,7 @@ uint64_t sub_14240b190(void *a1, int32_t a2, void *a3)
     uint32_t v2;
 
     if (a2 > -42977997) {
-        if (a2 == -42977996) {
+        if (__builtin_expect(!!(a2 == -42977996), 0)) {
             v1 = 24;
             v2 = 12;
             *(uint32_u *)a3 = v2;
@@ -27,7 +27,7 @@ uint64_t sub_14240b190(void *a1, int32_t a2, void *a3)
     } else if (a2 == -2092032319) {
         v1 = 13;
     } else {
-        if (a2 != -1295662262) {
+        if (__builtin_expect(!!(a2 != -1295662262), 0)) {
             if (a2 != -246221675) {
                 return 0;
             }

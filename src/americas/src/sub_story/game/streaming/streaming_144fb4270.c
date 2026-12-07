@@ -6,7 +6,7 @@
 
 void sub_144fb4270(struct s_144fb4270_0 *a1, uint32_t a2)
 {
-    uint64_t v1;
+    int64_t v1;
 
     if (a1 != NULL) {
         v1 = sub_144ec34b0(a1->f0x9c_32);

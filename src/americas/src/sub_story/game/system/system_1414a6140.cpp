@@ -24,7 +24,7 @@ uint64_t sub_1414a6140(uint32_t a1, void *a2, struct class_1461e0810 *a3, struct
     v1 = a5;
     v2 = (((uint32_t)a4->f0xd_8 & 0x10) << 3) | a7 | 0x48;
     sub_140cc2680(((struct s_140004550_1 *)(local_48)), a1, a6);
-    if (*(uint8_t *)&local_48[8] == 1) {
+    if (__builtin_expect(!!(*(uint8_t *)&local_48[8] == 1), 0)) {
         v3 = sub_142496f90((uint16_t)a1, a1 >> 16, *(uint64_u *)a2, a3, ((uint64_t)(a4)), v1, v2);
     } else {
         v3 = sub_1414a61f0(*(uint64_u *)a2, a3, ((struct s_140164db0_1 *)(a4)), v1, *(uint64_u *)local_48, v2);
@@ -91,7 +91,7 @@ void class_1461e0810::sub_1414a62e0(void *a2, struct class_1461e0810 *a3, struct
     if (a4->f0xa_8 != 1) {
         return;
     }
-    if (a3 != NULL) {
+    if (__builtin_expect(!!(a3 != NULL), 0)) {
         sub_142474430(this);
         v4 = a3->f0x8_64;
     } else {
@@ -117,10 +117,10 @@ void sub_1414a63a0(struct s_1414a63a0_0 *a1, struct s_1414a63a0_1 *a2, void *a3,
     uint8_t local_70[18];
     uint8_t local_5c[28];
 
-    if (a2 == NULL) {
+    if (__builtin_expect(!!(a2 == NULL), 1)) {
         __trap("bp");
     }
-    if (a3 != NULL) {
+    if (__builtin_expect(!!(a3 != NULL), 0)) {
         sub_142474430(a1);
         a1->f0x34_32 = 0;
         v1 = a1->f0x38_64;
@@ -143,11 +143,11 @@ void sub_1414a63a0(struct s_1414a63a0_0 *a1, struct s_1414a63a0_1 *a2, void *a3,
         if (v4 != 0) {
             v5 = (void *)sub_144d9c140(8, v4 << 3);
             v6 = a1->f0x34_32;
-            if (v6 != 0) {
+            if (__builtin_expect(!!(v6 != 0), 0)) {
                 memcpy(v5, ((void *)(a1->f0x38_64)), (uint64_t)v6 << 3);
             }
             v7 = a1->f0x38_64;
-            if (v7 != 0) {
+            if (__builtin_expect(!!(v7 != 0), 0)) {
                 sub_144d9c130(v7);
             }
             a1->f0x38_64 = (uint64_t)v5;
@@ -180,7 +180,7 @@ void sub_1414a63a0(struct s_1414a63a0_0 *a1, struct s_1414a63a0_1 *a2, void *a3,
     *(uint32_u *)&local_5c[16] = 1;
     v14 = v11 == 3 ? 1 : v12;
     *(uint8_t *)&local_5c[25] = (a2->f0x41_8 == 0) ^ 7;
-    if (v13 == 0 || v14 == 0) {
+    if (__builtin_expect(!!(v13 == 0 || v14 == 0), 0)) {
         a1->f0x8_64 = (uint64_t)a2;
         return;
     }

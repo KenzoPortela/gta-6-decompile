@@ -18,7 +18,7 @@ void sub_14220ed60(struct s_14220ed60_0 *a1)
     struct s_14220ed60_39 *v8;
     struct s_14220ed60_36 *v9;
 
-    if (a1->f0x20_64 == 0) {
+    if (__builtin_expect(!!(a1->f0x20_64 == 0), 1)) {
         return;
     }
     v1 = atomic_cas64((uint64_t)&a1->f0x20_64, (uint64_t)&g_147133f88, 0);

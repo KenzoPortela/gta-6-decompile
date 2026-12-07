@@ -38,7 +38,7 @@ void class_14637d720::sub_141947fe0()
     } else {
         v5 = (void *)sub_144d9c140(4, v2 << 2);
         v6 = self->f0x3e4_32;
-        if (v6 != 0) {
+        if (__builtin_expect(!!(v6 != 0), 0)) {
             memcpy(v5, ((void *)(self->f0x3e8_64)), (uint64_t)v6 << 2);
         }
         v7 = self->f0x3e8_64;

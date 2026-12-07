@@ -16,7 +16,7 @@ void sub_1403b3860(struct s_1403b3860_0 *a1, void *a2)
     v2 = *(uint128_t *)(a2 + 16);
     v3 = *(uint128_t *)(a2 + 32);
     v4 = (void *)a1->f0x10_64;
-    if ((a1->f0xc_8 & 0xfe) != 0) {
+    if (__builtin_expect(!!((a1->f0xc_8 & 0xfe) != 0), 0)) {
         v5 = *(uint128_t *)(v4 + 32);
         v6 = *(uint128_t *)v4;
         v7 = *(uint128_t *)(v4 + 16);

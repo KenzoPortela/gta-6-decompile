@@ -12,7 +12,7 @@ uint64_t sub_1423cd4a0(struct s_1423cd4a0_0 *a1)
     uint64_t rdx;
     uint64_t r8;
     uint16_t v1, v4, v9, v12, v14;
-    uint32_t v2, v5, v10, v15, v17;
+    int32_t v2, v5, v10, v15, v17;
     void *v3, *v11, *v13, *v16;
     uint64_t v6, v7, v18, v19;
     bool v8, v20;

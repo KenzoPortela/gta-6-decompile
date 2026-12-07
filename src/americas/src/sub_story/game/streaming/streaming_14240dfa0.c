@@ -7,16 +7,16 @@ uint64_t sub_14240dfa0(void *a1, int32_t a2, void *a3)
 {
     uint64_t v1;
 
-    if (a2 > -335556674) {
-        if (a2 > 143114436) {
+    if (__builtin_expect(!!(a2 > -335556674), 0)) {
+        if (__builtin_expect(!!(a2 > 143114436), 0)) {
             if (a2 == 143114437) {
-                *(uint32_u *)a3 = 13;
                 v1 = (uint64_t)a1 + 68;
+                *(uint32_u *)a3 = 13;
             } else if (a2 == 1247403743) {
                 *(uint32_u *)a3 = 9;
                 v1 = (uint64_t)a1 + 28;
             } else {
-                if (a2 != 1297580509) {
+                if (__builtin_expect(!!(a2 != 1297580509), 1)) {
                     return sub_14240a0d0(a1, (uint32_t)a2, a3);
                 }
                 *(uint32_u *)a3 = 9;

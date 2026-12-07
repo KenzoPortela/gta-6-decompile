@@ -10,7 +10,7 @@ void sub_14152de20(uint32_t a1)
 
 void sub_14152de30(uint32_t a1)
 {
-    uint32_t v1, v2, v3, v4, v5, v8, v9, v12, v14, v15, v16, v17, v20, v26;
+    int32_t v1, v2, v3, v4, v5, v8, v9, v12, v14, v15, v16, v17, v20, v26;
     void *v6, *v10, *v13;
     uint128_t v7, v11;
     uint64_t v18, v19, v21, v22, v24, v25, v28;

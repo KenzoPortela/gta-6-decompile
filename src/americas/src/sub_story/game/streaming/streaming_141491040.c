@@ -27,13 +27,13 @@ void sub_141491040(void *a1, uint8_t a2, uint64_t a3, uint128_t a4)
 
 void sub_141491050(uint64_t a1, uint64_t a2, uint64_t a3, uint128_t a4)
 {
-    uint32_t v1, v6, v15, v16, v17, v18, v21, v23, v25, v32, v35, v38, v40, v45, v46, v49, v52, v65, v66;
+    int32_t v1, v6, v15, v16, v17, v18, v21, v23, v25, v32, v35, v38, v40, v45, v46, v49, v52, v65, v66;
     uint64_t v2, v3, v4, v10, v11, v12, v20, v37, v41, v47, v51, v53, v54, v55, v56, v58, v59, v60, v64,
         v67, v68;
     void *v5, *v7, *v8, *v13, *v14, *v39, *v48, *v61, *v63;
     struct s_141491050_32 *v9;
     bool v19, v22, v27, v31;
-    int64_t v24, v26, v28, v29, v30;
+    uint64_t v24, v26, v28, v29, v30;
     uint128_t v33, v34, v44;
     struct s_141491050_33 *v36;
     v256_t v42, v43;
@@ -163,7 +163,7 @@ void sub_141491050(uint64_t a1, uint64_t a2, uint64_t a3, uint128_t a4)
                         v24 = *(uint64_u *)&g_147bb4868;
                         v25 = v23;
                         for (;;) {
-                            if (v24 < 4294967296) {
+                            if (__builtin_expect(!!(v24 < 4294967296), 0)) {
                                 pause();
                                 v24 = *(uint64_u *)&g_147bb4868;
                             } else {
@@ -203,7 +203,7 @@ void sub_141491050(uint64_t a1, uint64_t a2, uint64_t a3, uint128_t a4)
                 do {
                     if ((int32_t)v36->f0x14_32 >= 2) goto continue_b28;
                     v39 = (void *)v36 - 80;
-                    if ((~(uint8_t)movemask32x4(v_fcmp_ole32x4(v33, *(uint128_u *)((void *)v36 - 64)) & v_fcmp_ole32x4(*(uint128_t *)v39, v34)) & 3) == 0) {
+                    if (__builtin_expect(!!((~(uint8_t)movemask32x4(v_fcmp_ole32x4(v33, *(uint128_u *)((void *)v36 - 64)) & v_fcmp_ole32x4(*(uint128_t *)v39, v34)) & 3) == 0), 1)) {
                         v40 = *(uint32_u *)&local_16c88[4];
                         *(uint32_u *)&local_190b8[44] = v35;
                         *(uint32_u *)&local_16c88[4] = v40 + 1;
@@ -279,11 +279,11 @@ void sub_141491050(uint64_t a1, uint64_t a2, uint64_t a3, uint128_t a4)
                 *(uint128_u *)&local_18fc8[512] = 0;
                 *(uint128_u *)&local_18fc8[500] = 0;
                 v52 = *(uint32_u *)&g_147665d64;
-                *(uint32_u *)&local_18fc8[8] = v46;
                 *(uint64_u *)local_18fc8 = v51;
+                *(uint32_u *)&local_18fc8[8] = v46;
                 *(uint32_u *)&local_18fc8[16] = v52;
-                v53 = *(uint64_u *)&g_14a943aa8;
                 v54 = (v46 > 15 ? 16 : v46) << 5;
+                v53 = *(uint64_u *)&g_14a943aa8;
                 *(float_u *)&local_18fc8[12] = v50 / (float)(int64_t)(uint64_t)v52;
                 v55 = (uint64_t)local_18d68;
                 v56 = 0;

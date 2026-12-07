@@ -20,7 +20,7 @@ uint64_t sub_144e3cc00(struct s_144e3cc00_0 *a1, uint32_t a2)
     v4 = ((v1 - (a2 + v2)) & 0xfffffffffffffff0) + v2;
     v5 = (uint32_t)v1 - (uint32_t)v4;
     v6 = v3 - v5;
-    if (v3 < v5) {
+    if (__builtin_expect(!!(v3 < v5), 0)) {
         return 0;
     }
     a1->f0x90_64 = v4;

@@ -34,7 +34,7 @@ struct s_14134b0f0_16 *sub_14134b0f0(struct s_14134b0f0_0 *a1)
     void *v3;
 
     v1 = (struct s_14134b0f0_16 *)a1->f0x18_64;
-    if ((int16_t)v1->f0x10_16 < 1) {
+    if (__builtin_expect(!!((int16_t)v1->f0x10_16 < 1), 0)) {
         return ((struct class_1461dd630 *)(VCALL(a1, 5)(a1)));
     }
     v2 = a1->f0x20_32;
@@ -74,7 +74,7 @@ uint64_t sub_14134b150(struct class_1461dccc0 *a1)
 
     v1 = ((char *)((void *)a1)) + 392;
     v2 = sub_144da31b0(((struct s_140837590_37 *)(v1)));
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 1)) {
         return v2;
     }
     v3 = ((char *)((void *)a1)) + 400;

@@ -24,7 +24,7 @@ void class_1465ce900::dtor()
     v1 = (struct s_1458ab260_32 *)this->f0x28_64;
     if (v1 != NULL) {
         v2 = atomic_add32((uint64_t)&v1->f0x8_32, 0xffffffff);
-        if (v2 == 1) {
+        if (__builtin_expect(!!(v2 == 1), 0)) {
             VCALL(v1, 1)(v1);
             v3 = atomic_add32((uint64_t)&v1->f0xc_32, 0xffffffff);
             if (v3 == 1) {
@@ -33,7 +33,7 @@ void class_1465ce900::dtor()
         }
     }
     v4 = (struct s_1458ab260_33 *)this->f0x18_64;
-    if (v4 != NULL) {
+    if (__builtin_expect(!!(v4 != NULL), 0)) {
         v5 = atomic_add32((uint64_t)&v4->f0x8_32, 0xffffffff);
         if (v5 == 1) {
             VCALL(v4, 1)(v4);

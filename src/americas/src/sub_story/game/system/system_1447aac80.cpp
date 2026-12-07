@@ -104,7 +104,7 @@ struct class_14667a5b0 *class_14667a5b0::vf2()
     v1->f0x38_64 = 0;
     v1->f0x40_32 = 0;
     v11 = self->f0x40_16;
-    if (v11 != 0) {
+    if (__builtin_expect(!!(v11 != 0), 0)) {
         v1->f0x40_16 = v11;
         v1->f0x42_16 = v11;
         v12 = (uint32_t)v11 << 2;
@@ -185,7 +185,7 @@ int32_t class_14667a5b0::vf17()
 int8_t sub_1447aaf80(void *a1, uint16_t a2, uint32_t a3, void *a4)
 {
     uint64_t v1, v2;
-    uint32_t v3, v4, v8;
+    int32_t v3, v4, v8;
     bool v5;
     int32_t v6, v7;
 

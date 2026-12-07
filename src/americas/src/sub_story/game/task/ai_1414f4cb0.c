@@ -107,14 +107,14 @@ int32_t sub_1414f4cc0(uint32_t a1, struct s_1414f4cc0_1 *a2)
     } else if (v1->f0x5fd48_32 == a1) {
         v2 = (void *)v1 + 0x5fd40;
     } else {
-        if (v1->f0x642f8_32 != a1) {
+        if (__builtin_expect(!!(v1->f0x642f8_32 != a1), 1)) {
             return 19;
         }
         v2 = (void *)v1 + 0x642f0;
     }
     v3 = atomic_cas8((uint64_t)&v2->f0xcd_8, 5, 6);
     v4 = v3 == 5;
-    if ((uint8_t)((uint8_t)(v4 ? 5 : (uint64_t)v3) - 5) > 1) {
+    if (__builtin_expect(!!((uint8_t)((uint8_t)(v4 ? 5 : (uint64_t)v3) - 5) > 1), 1)) {
         v5 = 21;
     } else {
         v6 = v2->f0x18_32;
@@ -124,7 +124,7 @@ int32_t sub_1414f4cc0(uint32_t a1, struct s_1414f4cc0_1 *a2)
             v9 = v7 < 64 ? v7 : 64;
             v10 = v8 == 0 ? v9 : (v8 < v9 ? v8 : v9);
             a2->f0x900_32 = v10;
-            if (v10 != 0) {
+            if (__builtin_expect(!!(v10 != 0), 0)) {
                 if (a2->f0x90f_8 == 1) {
                     v11 = concat256_128(ymm5h, xmm5);
                     v12 = ((uint64_t)v10 + 7) >> 3 << 5;

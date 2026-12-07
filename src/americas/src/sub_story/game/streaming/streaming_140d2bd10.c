@@ -11,10 +11,10 @@ int8_t sub_140d2bd10(struct s_140d2bd10_0 *a1, uint32_t a2)
     bool v3;
     uint8_t v5, v7;
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 1)) {
         return 0;
     }
-    if (a2 > 7) {
+    if (__builtin_expect(!!(a2 > 7), 1)) {
         return 0;
     }
     v1 = a2;

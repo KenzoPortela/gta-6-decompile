@@ -7,7 +7,7 @@ int32_t sub_1440ce670(struct s_1440ce670_0 *a1)
 {
     uint32_t v1;
 
-    if (a1 != NULL) {
+    if (__builtin_expect(!!(a1 != NULL), 0)) {
         v1 = a1->f0xb24_32;
     } else {
         v1 = 0;

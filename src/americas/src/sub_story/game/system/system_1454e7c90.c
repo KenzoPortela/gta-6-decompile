@@ -8,7 +8,7 @@
 void sub_1454e7c90(void)
 {
     uint32_t v1, v5, v6, v8, v10, v12, v14;
-    int32_t v2, v3, v4, v7, v13;
+    uint32_t v2, v3, v4, v7, v13;
     uint128_t v9;
     uint64_t v11;
     float v15, v16;

@@ -14,7 +14,7 @@ void sub_144e9e1f0(struct s_144e9e1f0_0 *a1)
     v256_t v26;
 
     v1 = a1->f0x14cf0_32;
-    if (v1 < 3) {
+    if (__builtin_expect(!!(v1 < 3), 0)) {
         return;
     }
     v2 = (void *)a1 + 0x128f0;
@@ -34,11 +34,11 @@ void sub_144e9e1f0(struct s_144e9e1f0_0 *a1)
         v15 = (*(float_u *)(v13 + 32) - v10) / (*(float_u *)(v11 + 32) - v10);
         v16 = f32_fma(v15, *(float_u *)(v11 + 36) - v12, v12);
         v17 = v16 - v14;
-        if (2.0f >= f32_max_x86(as_f32(as_u32(v17) ^ 0x80000000), v17)) {
+        if (__builtin_expect(!!(2.0f >= f32_max_x86(as_f32(as_u32(v17) ^ 0x80000000), v17)), 1)) {
             v18 = *(float_u *)(v9 + 40);
             v19 = f32_fma(*(float_u *)(v11 + 40) - v18, v15, v18);
             v20 = *(float_u *)(v13 + 40);
-            if (v20 > v19 + -0.1f && v14 > v16 + -0.1f && (v21 = v19 - v20, 2.0f >= f32_max_x86(as_f32(as_u32(v21) ^ 0x80000000), v21))) {
+            if (__builtin_expect(!!(v20 > v19 + -0.1f && v14 > v16 + -0.1f && (v21 = v19 - v20, 2.0f >= f32_max_x86(as_f32(as_u32(v21) ^ 0x80000000), v21))), 1)) {
                 v22 = (uint32_t)v6 - 1;
                 if (v8 >= v22) {
                     v6 = (uint32_t)v22;

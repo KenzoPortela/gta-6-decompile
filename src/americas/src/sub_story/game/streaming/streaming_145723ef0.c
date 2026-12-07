@@ -13,11 +13,11 @@ int8_t sub_145723ef0(struct class_146399310 *a1)
     uint64_t v1, v2, v3, v4;
     uint128_t local_28;
 
-    if ((uint8_t)sub_145723fa0(a1->f0xb220_32) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_145723fa0(a1->f0xb220_32) == 0), 1)) {
         return 0;
     }
     v1 = a1->f0xb240_64;
-    if ((v1 >> 33) & 1) {
+    if (__builtin_expect(!!((v1 >> 33) & 1), 0)) {
         if ((a1->f0xb272_8 & 0x40) != 0) {
             return 0;
         }
@@ -28,7 +28,7 @@ int8_t sub_145723ef0(struct class_146399310 *a1)
         }
         local_28 = *(uint128_t *)((void *)a1 + 0x2ad0);
         v4 = sub_142af63c0(a1->f0x2b50_32, &local_28);
-        if ((uint8_t)v4 == 0) {
+        if (__builtin_expect(!!((uint8_t)v4 == 0), 1)) {
             return 0;
         }
     } else {

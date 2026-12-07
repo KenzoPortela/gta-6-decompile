@@ -5,7 +5,7 @@
 
 void sub_1421af720(void)
 {
-    uint32_t v1, v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v19, v20, v21, v25, v26, v27;
+    int32_t v1, v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v19, v20, v21, v25, v26, v27;
     uint8_t v15, v16, v17, v18;
     bool v22, v24;
     uint64_t v23;
@@ -33,8 +33,8 @@ void sub_1421af720(void)
         xgetbv(0, &v14, (void *)0);
         v15 = ~v14;
         v16 = v15 & 6;
-        v17 = (v15 & 0xe6) == 0;
         v5 = (v7 & 0x10000000) == 0 ? v13 : (v16 != 0 ? v13 : v13 + 4);
+        v17 = (v15 & 0xe6) == 0;
         v18 = v16 == 0;
     } else {
         v17 = 0;

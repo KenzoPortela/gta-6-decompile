@@ -64,8 +64,8 @@ void sub_142394f40(struct s_142394f40_0 *a1)
     local_89 = 0;
     *(uint32_u *)local_74 = 0;
     local_78 = 0;
-    local_7c = 0;
     local_80 = 0;
+    local_7c = 0;
     local_84 = 0;
     local_88 = 0;
     v1 = a1->f0x0_32;

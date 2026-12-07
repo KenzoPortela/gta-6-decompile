@@ -11,15 +11,15 @@ uint64_t sub_142414d20(void *a1, int32_t a2, void *a3)
         if (a2 < -1080453146) {
             if (a2 > -1485137585) {
                 if (a2 > -1452079005) {
-                    if (a2 == -1452079004) {
-                        *(uint32_u *)a3 = 6;
-                        v1 = (uint64_t)a1 + 476;
-                    } else {
+                    if (!(a2 == -1452079004)) {
                         if (a2 != -1091964124) {
                             return sub_142414090(a1, (uint32_t)a2, a3);
                         }
                         *(uint32_u *)a3 = 9;
                         v1 = (uint64_t)a1 + 532;
+                    } else {
+                        *(uint32_u *)a3 = 6;
+                        v1 = (uint64_t)a1 + 476;
                     }
                 } else if (a2 == -1485137584) {
                     *(uint32_u *)a3 = 4;
@@ -32,15 +32,15 @@ uint64_t sub_142414d20(void *a1, int32_t a2, void *a3)
                     v1 = (uint64_t)a1 + 528;
                 }
             } else if (a2 > -1612468252) {
-                if (a2 == -1612468251) {
-                    *(uint32_u *)a3 = 9;
-                    v1 = (uint64_t)a1 + 492;
-                } else {
+                if (!(a2 == -1612468251)) {
                     if (a2 != -1518912349) {
                         return sub_142414090(a1, (uint32_t)a2, a3);
                     }
                     *(uint32_u *)a3 = 3;
                     v1 = (uint64_t)a1 + 456;
+                } else {
+                    *(uint32_u *)a3 = 9;
+                    v1 = (uint64_t)a1 + 492;
                 }
             } else if (a2 == -1814657207) {
                 *(uint32_u *)a3 = 12;
@@ -54,19 +54,19 @@ uint64_t sub_142414d20(void *a1, int32_t a2, void *a3)
             }
         } else if (a2 < -593466978) {
             if (a2 > -1011715469) {
-                if (a2 == -1011715468) {
-                    *(uint32_u *)a3 = 3;
-                    v1 = (uint64_t)a1 + 448;
-                } else {
+                if (!(a2 == -1011715468)) {
                     if (a2 != -813856277) {
                         return sub_142414090(a1, (uint32_t)a2, a3);
                     }
                     *(uint32_u *)a3 = 9;
                     v1 = (uint64_t)a1 + 404;
+                } else {
+                    *(uint32_u *)a3 = 3;
+                    v1 = (uint64_t)a1 + 448;
                 }
             } else if (a2 == -1080453146) {
-                *(uint32_u *)a3 = 3;
                 v1 = (uint64_t)a1 + 452;
+                *(uint32_u *)a3 = 3;
             } else {
                 if (a2 != -1032681596) {
                     return sub_142414090(a1, (uint32_t)a2, a3);
@@ -147,15 +147,15 @@ uint64_t sub_142414d20(void *a1, int32_t a2, void *a3)
         }
     } else if (a2 < 426670530) {
         if (a2 > 152816098) {
-            if (a2 == 152816099) {
-                *(uint32_u *)a3 = 9;
-                v1 = (uint64_t)a1 + 524;
-            } else {
+            if (!(a2 == 152816099)) {
                 if (a2 != 337584443) {
                     return sub_142414090(a1, (uint32_t)a2, a3);
                 }
                 *(uint32_u *)a3 = 3;
                 v1 = (uint64_t)a1 + 472;
+            } else {
+                *(uint32_u *)a3 = 9;
+                v1 = (uint64_t)a1 + 524;
             }
         } else if (a2 == -228962605) {
             *(uint32_u *)a3 = 3;

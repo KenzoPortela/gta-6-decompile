@@ -21,7 +21,7 @@ int32_t class_14634ddf0::vf10()
     do {
         v5 = *(ptr_u *)(this->f0x8_64 + (v3 << 3));
         if (v5 == NULL) goto continue_b5;
-        if (((uint8_t (*)(FD_ANYARGS))VCALL(v5, 10))(v5)   == 0) {
+        if (__builtin_expect(!!(((uint8_t (*)(FD_ANYARGS))VCALL(v5, 10))(v5)   == 0), 0)) {
             v2 = 0;
             break;
         }

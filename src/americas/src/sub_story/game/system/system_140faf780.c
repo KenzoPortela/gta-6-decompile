@@ -31,7 +31,7 @@ void *sub_140faf780(struct s_140faf780_0 *a1, uint8_t a2, uint32_t a3, uint32_t 
     v6 = (struct s_140faf780_32 *)(v3 + v5);
     v7 = *(uint32_u *)v6;
     v8 = v7 != 0;
-    if (((v7 == a3) | (v7 == 0)) == 0) {
+    if (__builtin_expect(!!(((v7 == a3) | (v7 == 0)) == 0), 0)) {
         v5 = v3 + 32;
         for (;;) {
             v4 = (uint32_t)(((v4 << 5) + v5 - v3) >> 5) & v2;
@@ -54,7 +54,7 @@ void *sub_140faf780(struct s_140faf780_0 *a1, uint8_t a2, uint32_t a3, uint32_t 
     v14 = v12 & a4;
     v15 = *(uint32_u *)(v13 + (v14 << 4));
     v16 = v15 != 0;
-    if (((v15 != a4) & v16) == 1) {
+    if (__builtin_expect(!!(((v15 != a4) & v16) == 1), 0)) {
         v17 = (void *)(v13 + 16);
         for (;;) {
             v14 = (uint32_t)(((v14 << 4) + (uint64_t)v17 - v13) >> 4) & v12;

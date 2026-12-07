@@ -16,7 +16,7 @@ float sub_144dee390(struct s_144dee390_0 *a1, struct s_144dee390_1 *a2, struct s
     uint32_t local_58;
 
     v1 = a1->f0x230_32;
-    if (a1->f0xa0_8 == 1) {
+    if (__builtin_expect(!!(a1->f0xa0_8 == 1), 0)) {
         v2 = a1->f0x8_64;
         v3 = *(uint128_t *)a2;
         v4 = *(uint128_u *)a3;

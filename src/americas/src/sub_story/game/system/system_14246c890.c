@@ -45,13 +45,7 @@ void sub_14246c930(void *a1, int32_t a2)
 {
     uint32_t v1;
 
-    if (a2 > -20282007) {
-        if (a2 == -20282006) {
-            v1 = 0x5bf5e9b4;
-            *(uint32_u *)a1 = v1;
-            return;
-        }
-    } else {
+    if (!(a2 > -20282007)) {
         if (a2 == -1044294104) {
             v1 = 0x14bf3fca;
             *(uint32_u *)a1 = v1;
@@ -59,6 +53,12 @@ void sub_14246c930(void *a1, int32_t a2)
         }
         if (a2 == -809638226) {
             v1 = 0xf2711b94;
+            *(uint32_u *)a1 = v1;
+            return;
+        }
+    } else {
+        if (a2 == -20282006) {
+            v1 = 0x5bf5e9b4;
             *(uint32_u *)a1 = v1;
             return;
         }

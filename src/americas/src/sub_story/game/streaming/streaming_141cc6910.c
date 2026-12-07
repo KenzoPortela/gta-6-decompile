@@ -4,7 +4,7 @@
 
 void *sub_141cc6910(void *a1)
 {
-    uint32_t v1;
+    int32_t v1;
     uint8_t v2;
     uint64_t v3, v4;
     void *v5, *v6, *v7, *v8, *v9, *v10;

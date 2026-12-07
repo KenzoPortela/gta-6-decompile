@@ -43,21 +43,21 @@ int32_t sub_1456f1600(void)
 
     v1 = *(uint32_u *)&g_1471b9560;
     v2 = *(uint32_u *)&g_1471b9564;
+    v5 = v2 + 1907;
     v3 = *(uint32_u *)&g_1471b9568;
     v4 = v1 + 7;
-    v5 = v2 + 1907;
     v6 = v3 + 0x120d3;
     *(uint32_u *)&g_1471b9560 = v4;
     *(uint32_u *)&g_1471b9564 = v5;
     *(uint32_u *)&g_1471b9568 = v6;
-    if (v4 > 9972) {
+    if (__builtin_expect(!!(v4 > 9972), 0)) {
         v7 = v1 - 9864;
         *(uint32_u *)&g_1471b9560 = v7;
         v8 = v7;
     } else {
         v8 = v4;
     }
-    if (v5 > 0x18696) {
+    if (__builtin_expect(!!(v5 > 0x18696), 0)) {
         v9 = v2 + 0xfffea7ee;
         *(uint32_u *)&g_1471b9564 = v9;
         v10 = v9;

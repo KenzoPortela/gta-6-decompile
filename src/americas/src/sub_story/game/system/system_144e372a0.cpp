@@ -82,7 +82,7 @@ void sub_144e37320(struct class_146676c40 *a1)
     struct s_144e37320_36 *v6;
     struct s_144e37320_34 *v7;
     uint8_t v10, v17;
-    int32_t v11, v14, v16, v20;
+    uint32_t v11, v14, v16, v20;
     struct s_144e37320_35 *v12;
     uint32_t v13, v15, v19;
     struct s_144e37320_37 *v18;
@@ -101,7 +101,7 @@ void sub_144e37320(struct class_146676c40 *a1)
         v4 = (struct class_146675ab0 *)a1->f0x78_64;
     }
     v5 = *(uint64_u *)(v3->f0x0_64 + 8);
-    if (v5 != (uint64_t)class_14633ce90__vf1) {
+    if (__builtin_expect(!!(v5 != (uint64_t)class_14633ce90__vf1), 0)) {
         v6 = (struct s_144e37320_36 *)((fn_t)v5)(v3, class_14633ce90__vf1);
     } else {
         v7 = (struct s_144e37320_34 *)v3->f0x710_64;
@@ -111,7 +111,7 @@ void sub_144e37320(struct class_146676c40 *a1)
         v10 = v7->f0x15_8;
         v11 = v7->f0x18_32;
         v12 = (struct s_144e37320_35 *)((v11 < 0 ? v9 : v8) + ((uint32_t)v11 & 0x7fffffff));
-        if (v10 != 0) {
+        if (__builtin_expect(!!(v10 != 0), 0)) {
             v13 = v10;
             for (;;) {
                 v14 = v12->f0x1c_32;
@@ -191,9 +191,9 @@ void sub_144e37540(struct class_146675ab0 *a1, void *a2, struct s_144e376f0_1 *a
 
     local_21 = 0;
     v1 = (uint64_t)a1->vt->vf2__purecall;
-    if (v1 != (uint64_t)class_146675af0__vf2) {
-        if (v1 != (uint64_t)sub_144e37630) {
-            if (v1 != (uint64_t)class_1466762b0__vf2) {
+    if (__builtin_expect(!!(v1 != (uint64_t)class_146675af0__vf2), 0)) {
+        if (__builtin_expect(!!(v1 != (uint64_t)sub_144e37630), 0)) {
+            if (__builtin_expect(!!(v1 != (uint64_t)class_1466762b0__vf2), 0)) {
                 ((fn_t)v1)(a1, &local_20, a3, &local_21);
             } else {
                 class_1466762b0__vf2((struct class_1466762b0 *)a1, ((struct s_1400feec0_32 *)(&local_20)), a3, &local_21);
@@ -272,10 +272,10 @@ int8_t class_1466770e0::sub_144e37710(uint32_t a2, uint8_t a3, void *a4)
     uint64_t local_20;
 
     v1 = this->f0x20_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         if (this->f0x24_32 != 0) {
             v2 = this->f0x10_32;
-            if (((a2 == 0) | (v2 == 0)) != 0) {
+            if (__builtin_expect(!!(((a2 == 0) | (v2 == 0)) != 0), 0)) {
                 return 0;
             }
             v3 = this->f0x18_64;
@@ -284,7 +284,7 @@ int8_t class_1466770e0::sub_144e37710(uint32_t a2, uint8_t a3, void *a4)
             v6 = *(uint32_u *)(v3 + (v5 << 2));
             v7 = v6 != 0;
             v8 = v7;
-            if (((v6 != a2) & v7) == 1) {
+            if (__builtin_expect(!!(((v6 != a2) & v7) == 1), 1)) {
                 v9 = (void *)(v3 + 4);
                 do {
                     v5 = (uint32_t)(((uint64_t)v9 + (v5 << 2) - v3) >> 2) & v4;
@@ -300,12 +300,12 @@ int8_t class_1466770e0::sub_144e37710(uint32_t a2, uint8_t a3, void *a4)
         v12 = (uint64_t)&local_20;
         v13 = this->f0x8_32;
     } else {
-        if (v1 != a3) {
+        if (__builtin_expect(!!(v1 != a3), 1)) {
             return 0;
         }
-        if (this->f0x24_32 != 0) {
+        if (__builtin_expect(!!(this->f0x24_32 != 0), 0)) {
             v14 = this->f0x10_32;
-            if (v14 == 0) {
+            if (__builtin_expect(!!(v14 == 0), 1)) {
                 v15 = 1;
             } else {
                 v15 = a2 == 0;
@@ -365,8 +365,8 @@ void sub_144e37870(uint32_t a1, struct s_144e37870_1 *a2, struct s_144e37870_2 *
     }
     v2 = a1;
     v3 = a4->f0x1c_8;
-    v4 = a4->f0x18_32;
     v5 = (v2 << 2) + (v2 << 4);
+    v4 = a4->f0x18_32;
     for (;;) {
         v6 = a2->f0x0_32;
         if ((v6 == 0 || v6 == v3) && (a2->f0x4_32 == 0 || a2->f0x8_32 == v4)) break;
@@ -388,7 +388,7 @@ struct s_144e378e0_1 *class_1466762b0__vf2(struct class_1466762b0 *self, struct 
     uint64_t v2;
     uint8_t v3;
 
-    if (a3->f0x1c_8 == 13) {
+    if (__builtin_expect(!!(a3->f0x1c_8 == 13), 0)) {
         v1 = (void *)(((uint64_t)self + 55) & 0xfffffffffffffff0);
         v2 = ((fn_t)self->f0x78_64)(v1, a3->f0x18_32);
         v3 = 1;
@@ -415,9 +415,9 @@ void sub_144e37940(struct s_144e37940_0 *a1, struct s_140034d40_0 *a2, uint128_t
     uint128_t local_18;
 
     v1 = a1->f0x1c_8;
-    if (v1 != 26) {
+    if (__builtin_expect(!!(v1 != 26), 0)) {
         v2 = (uint32_t)v1 - 1;
-        if (v2 > 35) {
+        if (__builtin_expect(!!(v2 > 35), 1)) {
             return;
         }
         switch ((uint64_t)v2) {

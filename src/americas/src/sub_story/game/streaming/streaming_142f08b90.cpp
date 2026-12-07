@@ -25,7 +25,7 @@ int8_t class_1463ac980::vf4(struct s_142f08b90_1 *a2)
     if (v3 != NULL) {
         v4 = v3->f0x18_32;
         v3 = (struct s_142f08b90_33 *)(((uint64_t)v3 & 0xffffffffffffff00) | 1);
-        if (v4 == this->f0x10_32) {
+        if (__builtin_expect(!!(v4 == this->f0x10_32), 0)) {
             return 1 & (uint8_t)(uint64_t)v3;
         }
         if (v4 != 0) {
@@ -35,7 +35,7 @@ int8_t class_1463ac980::vf4(struct s_142f08b90_1 *a2)
     v1 = (struct s_142f08b90_32 *)v1->f0x128_64;
     if (v1 != NULL) {
         v1 = (struct s_142f08b90_32 *)v1->f0x0_64;
-        if (v1 != NULL) {
+        if (__builtin_expect(!!(v1 != NULL), 0)) {
             v2 = 1;
             if (v1->f0x8_32 == this->f0x10_32) {
                 return v2 & (uint8_t)(((uint64_t)v3 & 0xffffffffffffff00) | 1);

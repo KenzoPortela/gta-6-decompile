@@ -5,7 +5,7 @@
 
 void sub_14209fb30(void *a1, int64_t a2)
 {
-    if ((uint32_t)a2 != 0) {
+    if (__builtin_expect(!!((uint32_t)a2 != 0), 0)) {
         sub_14014f380(a1, a2, 36); return;
     }
     return;

@@ -15,7 +15,7 @@ int32_t sub_145eb4e10(void *a1, uint32_t a2, uint32_t a3)
         return 0xffffffff;
     }
     v5 = *(uint32_u *)(a1 + ((uint64_t)v3 << 2));
-    if (v5 == 0) {
+    if (__builtin_expect(!!(v5 == 0), 0)) {
         v6 = v3;
     } else {
         v7 = v1 & 0x1f;

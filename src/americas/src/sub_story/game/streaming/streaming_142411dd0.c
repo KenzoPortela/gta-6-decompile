@@ -8,9 +8,9 @@ uint64_t sub_142411dd0(void *a1, int32_t a2, void *a3)
     uint64_t v1;
 
     if (a2 > -745712585) {
-        if (a2 == -745712584) {
-            *(uint32_u *)a3 = 13;
+        if (__builtin_expect(!!(a2 == -745712584), 0)) {
             v1 = (uint64_t)a1 + 44;
+            *(uint32_u *)a3 = 13;
         } else if (a2 == 570672504) {
             *(uint32_u *)a3 = 13;
             v1 = (uint64_t)a1 + 20;

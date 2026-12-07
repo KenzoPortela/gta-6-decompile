@@ -13,7 +13,7 @@ struct class_14659e650 *sub_144fc5d10(uint64_t a1, void *a2)
     if (v1 == (uint64_t)class_1463ff400__vf8) {
         return *(ptr_u *)&g_146b20f80;
     }
-    if (v1 == (uint64_t)class_1463ff360__vf8) {
+    if (__builtin_expect(!!(v1 == (uint64_t)class_1463ff360__vf8), 1)) {
         return *(ptr_u *)&g_146b20c58;
     }
     return ((fn_t)v1)(a2, a2);

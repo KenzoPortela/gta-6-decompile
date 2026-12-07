@@ -17,7 +17,7 @@ uint64_t sub_141b50880(void *a1, uint32_t a2, uint128_t a3)
     v3 = (v2 << 7) + (v2 << 2);
     v4 = (uint64_t)a1 + v3 + 88;
     v5 = *(float_u *)v4;
-    if (!(v5 > 0.0f) || v5 > as_f32((uint32_t)a3)) {
+    if (__builtin_expect(!!(!(v5 > 0.0f) || v5 > as_f32((uint32_t)a3)), 1)) {
         *(uint32_u *)v4 = a3;
         v3 = v4;
     } else {

@@ -32,7 +32,7 @@ void sub_1407ee3c0(struct s_1407ee3c0_0 *a1, uint64_t a2)
     *(uint32_u *)&g_1476b4e00 = 0;
     v2 = a1->f0xe0_32;
     v3 = v_fdiv32x4(u128(0x3f8000003f800000, 0x3f8000003f800000), v_sitof32x4((uint128_t)v1));
-    if (v2 < 1) {
+    if (__builtin_expect(!!(v2 < 1), 1)) {
         v4 = v1 >> 32;
         v5 = 0;
     } else {
@@ -80,7 +80,7 @@ void sub_1407ee3c0(struct s_1407ee3c0_0 *a1, uint64_t a2)
             v29 = v6 - 36;
             v30 = *(uint64_u *)v29;
             v31 = v_fmuladd32x4(v25, v_shuffle32x4(v_shuffle32x4(v_shuffle32x4(v28, insert128(__clobbered_xmm5, as_u32((float)(int32_t)(*(uint32_u *)&g_1476b4c34 - v13)), 0, 32), 0, 4, 2, 3), 0x3f800000, 0, 1, 4, 3), v28, 0, 1, 2, 4), v19);
-            if (v30 != 0) {
+            if (__builtin_expect(!!(v30 != 0), 0)) {
                 v32 = *(uint32_u *)(v6 - 4);
                 v33 = *(uint128_u *)v15;
                 v34 = local_138;
@@ -123,7 +123,7 @@ void sub_1407ee3c0(struct s_1407ee3c0_0 *a1, uint64_t a2)
             *(uint128_u *)(g_1476b4e54 + v44) = insert128(v19, (uint64_t)v_fdiv32x4(u128(0x3f0000003f000000, 0x3f0000003f000000), v43), 64, 64);
             *(uint32_u *)(g_1476b4e68 + v44) = v38;
             *(float_u *)(g_1476b4e6c + v44) = v45 + v45;
-            if (*(uint64_u *)v29 != 0) {
+            if (__builtin_expect(!!(*(uint64_u *)v29 != 0), 0)) {
                 v46 = 0;
                 v47 = *(uint32_u *)(v6 - 4);
             } else {
@@ -135,14 +135,14 @@ void sub_1407ee3c0(struct s_1407ee3c0_0 *a1, uint64_t a2)
                     v46 = 0;
                 } else {
                     v49 = v48->f0x610_8;
-                    if ((v49 & 2) == 0) {
+                    if (__builtin_expect(!!((v49 & 2) == 0), 0)) {
                         v46 = 0;
                     } else {
-                        if ((v49 & 1) != 0) {
+                        if (__builtin_expect(!!((v49 & 1) != 0), 0)) {
                             *(uint8_t *)(g_1476b4c70 + v21) = 1;
                         }
                         v50 = v48->f0x514_f32;
-                        if (v50 > 0.0f) {
+                        if (__builtin_expect(!!(v50 > 0.0f), 0)) {
                             *(uint8_t *)(g_1476b4c70 + v21) = 0;
                             ((void (*)(FD_ANYARGS))sub_145a67e10)(v10->f0x9c_32, 0,   &v51);
                             v46 = (uint128_t)as_u32(v50);

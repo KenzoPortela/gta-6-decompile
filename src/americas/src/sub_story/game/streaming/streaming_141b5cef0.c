@@ -16,11 +16,11 @@ uint64_t sub_141b5cef0(struct s_141858be0_0 *a1, struct s_141b5cef0_1 *a2)
     struct s_141b5cef0_32 *v2;
     uint64_t v3, v5;
     uint32_t v4;
-    int16_t v6;
+    uint16_t v6;
     uint8_t local_28[8];
 
     v1 = (struct s_141858be0_1 *)sub_144de7c70(a2->f0x90_32);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return (uint64_t)v1;
     }
     v2 = (struct s_141b5cef0_32 *)sub_141858be0(a1, v1);

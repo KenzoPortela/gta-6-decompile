@@ -15,22 +15,22 @@ int8_t sub_14006d100(uint32_t a1)
     struct s_145270d90_0 *v4;
 
     v1 = (struct s_14006d100_32 *)sub_144dc1e80(a1);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = *(uint32_u *)(sub_144dc1e60(a1) + 4);
         v3 = sub_14006d170(v2);
-        if ((uint8_t)v3 != 0) {
+        if (__builtin_expect(!!((uint8_t)v3 != 0), 0)) {
             return 1;
         }
     } else {
         v3 = sub_14006d180(v1->f0xc4_32, v1->f0xc8_64);
-        if ((uint32_t)v3 > 1) {
+        if (__builtin_expect(!!((uint32_t)v3 > 1), 0)) {
             return 1;
         }
     }
     v4 = (struct s_145270d90_0 *)sub_144eb3780(a1);
     if (v4 != NULL) {
         v3 = sub_145270d90(v4, 0);
-        if ((int32_t)v3 > 0) {
+        if (__builtin_expect(!!((int32_t)v3 > 0), 0)) {
             return 1;
         }
     }

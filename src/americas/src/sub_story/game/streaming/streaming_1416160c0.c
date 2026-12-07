@@ -6,11 +6,11 @@
 uint64_t sub_1416160c0(struct s_1416160c0_0 *a1)
 {
     uint32_t v1;
-    uint8_t v2;
+    int8_t v2;
     uint64_t v3;
 
     v1 = a1->f0xa0_32;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         if (v1 == 1) {
             v2 = a1->f0xa4_8;
             if (a1->f0x90_64 != a1->f0x98_64) {
@@ -27,7 +27,7 @@ uint64_t sub_1416160c0(struct s_1416160c0_0 *a1)
             v3 = 1;
         }
     } else {
-        if (a1->f0xa4_8 != 0) {
+        if (__builtin_expect(!!(a1->f0xa4_8 != 0), 0)) {
             return 2;
         }
         v3 = (uint64_t)((uint32_t)a1->f0xa5_8 ^ 1) * 3 + 1;

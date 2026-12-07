@@ -19,7 +19,7 @@ uint64_t sub_144c993b0(uint64_t a1, void *a2, float a3, float a4)
     }
     v1 = *(float_u *)(a2 + 12);
     if (a4 >= a3) {
-        if (v1 > a4) {
+        if (__builtin_expect(!!(v1 > a4), 0)) {
             a2 = NULL;
             return (uint64_t)a2;
         }

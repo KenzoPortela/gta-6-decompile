@@ -17,7 +17,7 @@ void sub_145cd63d0(void)
     struct class_146194cc0 *v6;
 
     v1 = *(uint32_u *)&g_147b984a4;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = *(ptr_u *)&g_147b984a8;
         v3 = v1;
         for (;;) {
@@ -31,12 +31,12 @@ void sub_145cd63d0(void)
             if (v3 == 0) break;
         }
     }
-    if (*(uint64_u *)&g_147b984b8 != 0) {
+    if (__builtin_expect(!!(*(uint64_u *)&g_147b984b8 != 0), 0)) {
         return;
     }
     v5 = *(ptr_u *)&g_14aad3ce0;
     *(uint64_u *)&g_147b984b0 = 0;
-    *(ptr_u *)&g_147b984b8 = (void *)sub_145ebe6a0;
     v6 = (struct class_146194cc0 *)v5->f0x8_64;
+    *(ptr_u *)&g_147b984b8 = (void *)sub_145ebe6a0;
     v6->vt->vf27(v6, &g_147b984b0); return;
 }

@@ -4,7 +4,7 @@
 
 uint64_t sub_1455b3070(float a1)
 {
-    int32_t v1, v2;
+    uint32_t v1, v2;
 
     v1 = f32_to_i32_trunc(f32_round_floor(a1));
     v2 = v1 + 51219456;

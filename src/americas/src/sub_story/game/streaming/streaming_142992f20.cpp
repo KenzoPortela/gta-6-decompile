@@ -59,7 +59,7 @@ struct class_14630a8c0 *sub_142992fa0(void)
     struct class_14630a8c0 *v1;
 
     v1 = (struct class_14630a8c0 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(608, 8);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         ((struct class_14630a8c0 *)(v1))->ctor();
     }
     return v1;
@@ -329,7 +329,7 @@ struct class_14630a880 *sub_142993380(void)
     struct class_14630a880 *v1;
 
     v1 = (struct class_14630a880 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(16, 8);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         ((struct class_14630a880 *)(v1))->ctor();
     }
     return v1;
@@ -393,7 +393,7 @@ struct class_14630a840 *sub_142993490(void)
     struct class_14630a840 *v1;
 
     v1 = (struct class_14630a840 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(32, 8);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         ((struct class_14630a840 *)(v1))->ctor();
     }
     return v1;
@@ -513,7 +513,7 @@ struct class_14630a7e0 *sub_142993680(void)
     struct class_14630a7e0 *v1;
 
     v1 = (struct class_14630a7e0 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(16, 8);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         ((struct class_14630a7e0 *)(v1))->ctor();
     }
     return v1;
@@ -612,7 +612,7 @@ struct class_14630a7a0 *sub_142993810(void)
     struct class_14630a7a0 *v1;
 
     v1 = (struct class_14630a7a0 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(16, 8);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         ((struct class_14630a7a0 *)(v1))->ctor();
     }
     return v1;
@@ -633,7 +633,7 @@ struct class_14630a780 *sub_142993870(void)
     struct class_14630a780 *v1;
 
     v1 = (struct class_14630a780 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(80, 8);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         ((struct class_14630a780 *)(v1))->ctor();
     }
     return v1;
@@ -734,7 +734,7 @@ struct class_14630a760 *sub_142993a10(void)
     struct class_14630a760 *v1;
 
     v1 = (struct class_14630a760 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(32, 8);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         ((struct class_14630a760 *)(v1))->ctor();
     }
     return v1;
@@ -750,7 +750,7 @@ struct class_14630a740 *sub_142993a60(void)
     struct class_14630a740 *v1;
 
     v1 = (struct class_14630a740 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(16, 8);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         ((struct class_14630a740 *)(v1))->ctor();
     }
     return v1;

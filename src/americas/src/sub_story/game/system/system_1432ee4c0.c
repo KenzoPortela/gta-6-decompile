@@ -12,7 +12,7 @@ void *sub_1432ee4c0(struct s_1432ee4c0_0 *a1, void *a2)
     struct s_1432ee4c0_32 *v9;
 
     v1 = a1->f0x34_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return NULL;
     }
     if (v1 != 1) {

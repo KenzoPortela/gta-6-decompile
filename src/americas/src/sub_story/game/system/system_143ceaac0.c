@@ -20,8 +20,8 @@ void sub_143ceaad0(uint32_t a1, float a2)
     sub_1401807d0(local_24, a1, 0, 0);
     v1 = *(ptr_u *)&g_1492e0470;
     v2 = *(uint32_u *)&local_24[8];
-    *(uint64_u *)local_30 = *(uint64_u *)local_24;
     *(uint32_u *)&local_30[8] = v2;
+    *(uint64_u *)local_30 = *(uint64_u *)local_24;
     sub_145458010(v1 + 80, local_30, 2, (uint64_t)as_u32(a2) | 0x200000000);
     return;
 }

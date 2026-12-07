@@ -4,11 +4,11 @@
 
 uint64_t sub_14230ee70(uint64_t a1, void *a2)
 {
-    int32_t v1;
+    uint32_t v1;
 
     v1 = *(uint32_u *)a2;
-    if (v1 > -721661908) {
-        if (v1 == -721661907) {
+    if (__builtin_expect(!!(v1 > -721661908), 0)) {
+        if (__builtin_expect(!!(v1 == -721661907), 1)) {
             return a1 + 48;
         }
         if (v1 == -14019920) {

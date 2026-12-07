@@ -18,7 +18,7 @@ void sub_1456a9a20(struct s_1456a9a20_0 *a1, uint64_t a2, struct s_1456a9af0_0 *
     uint64_t v3;
 
     v1 = a1->f0x12c_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         sub_1456a9a90(a1, a2, a3); return;
     }
     v2 = (void *)a1->f0x130_64;
@@ -52,7 +52,7 @@ void sub_1456a9af0(struct s_1456a9af0_0 *a1)
 {
     struct s_1456a9af0_32 *v1;
 
-    if (a1 != NULL) {
+    if (__builtin_expect(!!(a1 != NULL), 0)) {
         a1->f0x1a8_16 = 0;
         sub_144e510e0((void *)a1 + 120);
         v1 = *(ptr_u *)&g_1499ab008;

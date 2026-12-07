@@ -7,7 +7,7 @@ uint64_t class_14654d200::vf7()
 {
     uint64_t rdx;
 
-    if (((uint8_t (*)(FD_ANYARGS))this->vt->vf5)(this, rdx)   != 0) {
+    if (__builtin_expect(!!(((uint8_t (*)(FD_ANYARGS))this->vt->vf5)(this, rdx)   != 0), 0)) {
         return this->vt->vf6(this);
     }
     return 0;

@@ -5,7 +5,7 @@
 void sub_143ef27b0(void *a1, void *a2, uint64_t a3, uint64_t a4, uint32_t a5)
 {
     uint64_t v1, v7, v9, v10, v11, v12, v13, v14, v15, v16, v17, v19, v30, v40, v42;
-    uint32_t v2, v4, v5, v6, v8, v18, v20, v39, v41, v43;
+    int32_t v2, v4, v5, v6, v8, v18, v20, v39, v41, v43;
     uint128_t v3, v22, v23, v24, v25, v26, v27, v28, v29, v31, v32, v33, v34, v36, v37, v38, v44, v45,
         v46, v48, v49, v50, v51;
     void *v21;
@@ -64,7 +64,7 @@ void sub_143ef27b0(void *a1, void *a2, uint64_t a3, uint64_t a4, uint32_t a5)
         a1 = *(ptr_u *)v7;
     }
     v39 = v4 & 7;
-    if (v39 != 0) {
+    if (__builtin_expect(!!(v39 != 0), 1)) {
         v40 = v1 + 32;
         *(v256_t *)v40 = v256(0, 0, 0, 0);
         v41 = (v5 * (uint32_t)a4) << 3;

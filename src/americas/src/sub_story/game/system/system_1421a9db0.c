@@ -30,7 +30,7 @@ int32_t sub_1421a9db0(void *a1, uint32_t a2, void *a3, uint32_t a4)
     }
     if (v2 == a2) {
         v4 = a2 - 1;
-        if (a2 != 1) {
+        if (__builtin_expect(!!(a2 != 1), 1)) {
             v5 = 0;
             do {
                 if (*(uint8_t *)(v3 + v5) != *(uint8_t *)(a1 + v5)) {
@@ -66,7 +66,7 @@ int32_t sub_1421a9db0(void *a1, uint32_t a2, void *a3, uint32_t a4)
         }
         v8 = *(uint8_t *)(v3 + v4);
         v9 = *(uint8_t *)(a1 + v4);
-        if (v8 == v9 || (uint32_t)v9 - 1 == v8) {
+        if (__builtin_expect(!!(v8 == v9 || (uint32_t)v9 - 1 == v8), 0)) {
             return 0xffffff9e;
         }
         v7 = v6;

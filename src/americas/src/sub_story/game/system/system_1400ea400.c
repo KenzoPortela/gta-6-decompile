@@ -8,8 +8,8 @@ void sub_1400ea400(struct s_1400ea400_0 *a1)
 {
     uint32_t v1;
 
-    v1 = *(uint32_u *)&g_1488cd814;
     a1->f0x0_64 = *(uint64_u *)&g_146b52050;
+    v1 = *(uint32_u *)&g_1488cd814;
     a1->f0x8_32 = v1;
     return;
 }

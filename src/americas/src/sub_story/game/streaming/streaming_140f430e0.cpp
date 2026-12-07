@@ -17,7 +17,7 @@ int8_t class_1465113e0::vf6(uint128_t a2)
 int8_t class_14634d450::vf6(float a2)
 {
     int16_t v1;
-    uint32_t v2, v3, v4;
+    int32_t v2, v3, v4;
     uint64_t v5, v9;
     struct s_140f430f0_32 *v6;
     struct s_144fdb1c0_0 *v7;
@@ -25,7 +25,7 @@ int8_t class_14634d450::vf6(float a2)
 
     v1 = this->f0x3c_16;
     v2 = (uint32_t)v1 >> 1;
-    if ((int16_t)(uint16_t)((uint32_t)v1 >> 1) > 0) {
+    if (__builtin_expect(!!((int16_t)(uint16_t)((uint32_t)v1 >> 1) > 0), 0)) {
         v3 = v2 - (uint32_t)f32_to_i64_trunc(a2 * 1000.0f);
         v4 = ((uint32_t)(uint16_t)v1 & 1) + ((uint64_t)v3 << 1);
         this->f0x3c_16 = (int16_t)(v3 << 1) > 1 ? v4 : 0;
@@ -34,7 +34,7 @@ int8_t class_14634d450::vf6(float a2)
         v5 = (uint32_t)v1;
     }
     v6 = (struct s_140f430f0_32 *)this->f0x20_64;
-    if (v6 != NULL) {
+    if (__builtin_expect(!!(v6 != NULL), 0)) {
         v7 = ((struct s_140c8d450_0 *)(((char *)((void *)this)) + 24));
         this->f0x38_32 = *(uint32_u *)&g_14abbef40;
         if (this->f0x10_64 == 0) {

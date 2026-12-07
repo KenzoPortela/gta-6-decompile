@@ -13,7 +13,7 @@ uint64_t class_146324a90::sub_141b59cb0(uint64_t a2, uint64_t a3, uint64_t a4, u
         return (v2 & 0xffffffffffffff00) | 1;
     }
     v2 = this->vt->vf8(this, a3);
-    if ((uint8_t)v2 != 0) {
+    if (__builtin_expect(!!((uint8_t)v2 != 0), 1)) {
         return (v2 & 0xffffffffffffff00) | 1;
     }
     v2 = this->vt->vf8(this, a4);

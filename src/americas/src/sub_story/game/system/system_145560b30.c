@@ -14,7 +14,7 @@ void sub_145560b30(void *a1, uint32_t a2)
     v3 = v2 + 72;
     v4 = atomic_cas32((uint64_t)v3, 2, 1);
     v5 = v4 == 2;
-    if (!v5) {
+    if (__builtin_expect(!!(!v5), 1)) {
         return;
     }
     v6 = v2 + 48;

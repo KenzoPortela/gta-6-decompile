@@ -12,8 +12,8 @@ void sub_140f16580(struct s_140f16580_0 *a1, void *a2, void *a3, uint32_t a4)
         v1 = a1->f0x0_64;
         v2 = a1->f0x8_64;
         for (;;) {
-            *(uint64_u *)a3 = v2;
             v3 = *(uint128_t *)a1;
+            *(uint64_u *)a3 = v2;
             v4 = v3 == (((uint128_t)v2 << 64) | v1);
             *(uint128_t *)a1 = v4 ? ((uint128_t)(uint64_t)a2 << 64) | (((uint64_t)((uint32_t)(v1 >> 32) + a4) << 32) | (uint32_t)(v1 + 1)) : v3;
             v5 = v4 ? v1 : (uint64_t)v3;

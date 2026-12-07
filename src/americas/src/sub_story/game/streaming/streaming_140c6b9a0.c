@@ -13,8 +13,8 @@ void sub_140c6b9a0(struct s_140c6b9a0_0 *a1, struct s_140c6b9a0_1 *a2)
     a2->f0x20_64 = 8;
     v1 = a1->f0x8_8;
     v2 = v1 == 0 ? (uint64_t)a1 + 9 : (uint64_t)a1 + (uint64_t)v1 * 20 + 12;
-    v3 = *(uint8_t *)v2;
     a2->f0x0_64 = (uint64_t)a1 + 12;
+    v3 = *(uint8_t *)v2;
     a2->f0x8_32 = v1;
     v4 = (v2 + 4) & 0xfffffffffffffffc;
     v5 = *(uint8_t *)v2;

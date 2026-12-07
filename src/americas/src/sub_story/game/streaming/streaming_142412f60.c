@@ -7,9 +7,9 @@ uint64_t sub_142412f60(void *a1, int32_t a2, void *a3)
 {
     uint64_t v1;
 
-    if (a2 > -54149288) {
-        if (a2 > 740297457) {
-            if (a2 > 1083135154) {
+    if (__builtin_expect(!!(a2 > -54149288), 0)) {
+        if (__builtin_expect(!!(a2 > 740297457), 1)) {
+            if (__builtin_expect(!!(a2 > 1083135154), 1)) {
                 if (a2 == 1083135155) {
                     *(uint32_u *)a3 = 12;
                     v1 = (uint64_t)a1 + 68;
@@ -17,15 +17,15 @@ uint64_t sub_142412f60(void *a1, int32_t a2, void *a3)
                     *(uint32_u *)a3 = 13;
                     v1 = (uint64_t)a1 + 92;
                 } else {
-                    if (a2 != 1620798370) {
+                    if (__builtin_expect(!!(a2 != 1620798370), 1)) {
                         return sub_14240a0d0(a1, (uint32_t)a2, a3);
                     }
-                    *(uint32_u *)a3 = 13;
                     v1 = (uint64_t)a1 + 36;
+                    *(uint32_u *)a3 = 13;
                 }
             } else if (a2 == 740297458) {
-                *(uint32_u *)a3 = 13;
                 v1 = (uint64_t)a1 + 52;
+                *(uint32_u *)a3 = 13;
             } else if (a2 == 1016671467) {
                 *(uint32_u *)a3 = 9;
                 v1 = (uint64_t)a1 + 104;
@@ -37,7 +37,7 @@ uint64_t sub_142412f60(void *a1, int32_t a2, void *a3)
                 v1 = (uint64_t)a1 + 120;
             }
         } else if (a2 > 326854043) {
-            if (a2 == 326854044) {
+            if (__builtin_expect(!!(a2 == 326854044), 1)) {
                 *(uint32_u *)a3 = 13;
                 v1 = (uint64_t)a1 + 28;
             } else if (a2 == 393769731) {
@@ -92,7 +92,7 @@ uint64_t sub_142412f60(void *a1, int32_t a2, void *a3)
             v1 = (uint64_t)a1 + 172;
         }
     } else if (a2 > -1135705656) {
-        if (a2 == -1135705655) {
+        if (__builtin_expect(!!(a2 == -1135705655), 0)) {
             *(uint32_u *)a3 = 13;
             v1 = (uint64_t)a1 + 112;
         } else if (a2 == -1069676201) {

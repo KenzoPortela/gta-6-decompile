@@ -24,8 +24,8 @@ void sub_145ba94b0(struct s_145ba94b0_0 *a1)
     a1->f0x70_64 = (uint64_t)sub_142b1c750;
     a1->f0x10_64 = (uint64_t)sub_142b1c7f0;
     a1->f0x48_64 = (uint64_t)sub_142b1c7f0;
-    a1->f0x18_64 = (uint64_t)sub_142b1c950;
     a1->f0x50_64 = (uint64_t)sub_142b1c9c0;
+    a1->f0x18_64 = (uint64_t)sub_142b1c950;
     a1->f0x20_64 = (uint64_t)sub_142b1ca30;
     a1->f0x58_64 = (uint64_t)sub_142b1ca30;
     a1->f0x28_64 = (uint64_t)sub_142b1cb20;

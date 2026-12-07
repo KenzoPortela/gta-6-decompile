@@ -13,14 +13,14 @@ int32_t class_146526770::vf2(uint64_t a2)
     bool v7, v10, v12, v24, v27, v29;
 
     self->f0x8a20_8 = 1;
-    if ((uint8_t)(self->f0xed_8 - 3) < 2) {
+    if (__builtin_expect(!!((uint8_t)(self->f0xed_8 - 3) < 2), 0)) {
         self->f0x28_32 = 0;
         self->f0xed_8 = 0;
         self->f0xee_8 = 0;
         self->f0xd8_64 = 0x1ffff0001ffff;
     }
     v1 = atomic_cas8((uint64_t)&self->f0xed_8, 0, 1);
-    if ((uint8_t)-v1 != 0) {
+    if (__builtin_expect(!!((uint8_t)-v1 != 0), 0)) {
         v2 = self->f0xed_8;
         if (v2 == 0) {
             v3 = v2;
@@ -66,14 +66,14 @@ L_b2:
     self->f0xed_8 = 0;
     self->f0xee_8 = 0;
     self->f0xd8_64 = 0x1ffff0001ffff;
-    if ((uint8_t)(self->f0x45ed_8 - 3) < 2) {
+    if (__builtin_expect(!!((uint8_t)(self->f0x45ed_8 - 3) < 2), 0)) {
         self->f0x4528_32 = 0;
         self->f0x45ed_8 = 0;
         self->f0x45ee_8 = 0;
         self->f0x45d8_64 = 0x1ffff0001ffff;
     }
     v17 = atomic_cas8((uint64_t)&self->f0x45ed_8, 0, 1);
-    if ((uint8_t)-v17 != 0) {
+    if (__builtin_expect(!!((uint8_t)-v17 != 0), 0)) {
         v18 = self->f0x45ed_8;
         if (v18 == 0) {
             v19 = v18;

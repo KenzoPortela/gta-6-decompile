@@ -8,7 +8,7 @@ void *sub_1454f8a70(void *a1, void *a2)
     void *v2;
     uint8_t v4;
 
-    if ((uint32_t)_strnicmp(a2, "xg:", 3) == 0) {
+    if (__builtin_expect(!!((uint32_t)_strnicmp(a2, "xg:", 3) == 0), 0)) {
         v1 = 1;
     } else {
         v1 = (uint32_t)_strnicmp(a2, "xd:", 3) == 0;

@@ -24,11 +24,11 @@ int8_t sub_1422e4a60(struct s_1422e4a60_0 *a1, struct s_1422e4a60_1 *a2)
     VCALL(v3, 3)(v3, local_1c8);
     v4 = *(uint64_u *)&local_f0[8];
     v5 = *(uint64_u *)&local_1c8[8];
-    if (((v5 == 0) | (v4 != v5)) != 0) {
+    if (__builtin_expect(!!(((v5 == 0) | (v4 != v5)) != 0), 0)) {
         v6 = v4 == v5;
     } else {
-        v7 = *(ptr_u *)local_f0;
         v8 = *(ptr_u *)local_1c8;
+        v7 = *(ptr_u *)local_f0;
         v9 = 1;
         for (;;) {
             v10 = v9 << 2;

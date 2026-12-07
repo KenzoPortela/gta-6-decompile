@@ -36,10 +36,10 @@ int8_t sub_14112e750(uint32_t a1, struct s_14112e750_1 *a2)
 
     v1 = (int32_t)(a1 << 7) >> 25;
     v2 = v1 - 10;
-    if (v2 < 3) {
+    if (__builtin_expect(!!(v2 < 3), 0)) {
         v3 = 1;
     } else {
-        if (v1 == 15 && a2 != NULL) {
+        if (__builtin_expect(!!(v1 == 15 && a2 != NULL), 0)) {
             return sub_1454c57f0(a2->f0x90_32, a2->f0x284_8);
         }
         v3 = 0;

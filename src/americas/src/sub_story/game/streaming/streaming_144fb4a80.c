@@ -32,7 +32,7 @@ void sub_144fb4a80(uint32_t a1, void *a2, struct s_144fb4b70_1 *a3, struct s_140
     struct s_144fb4a80_33 *v6;
     uint8_t local_4c[12];
 
-    if (a1 == 0) {
+    if (__builtin_expect(!!(a1 == 0), 1)) {
         return;
     }
     *(ptr_u *)&local_4c[4] = a2 + ((uint64_t)a1 << 3);
@@ -45,7 +45,7 @@ void sub_144fb4a80(uint32_t a1, void *a2, struct s_144fb4b70_1 *a3, struct s_140
             v5 = v2;
             do {
                 v6 = (struct s_144fb4a80_33 *)sub_144fdebb0(v1->f0xe4_32, v1->f0xe8_64, (uint32_t)v3);
-                if ((uint8_t)sub_14509f520(v6->f0xf0_32) != 0) {
+                if (__builtin_expect(!!((uint8_t)sub_14509f520(v6->f0xf0_32) != 0), 0)) {
                     v7 = v1->f0xf8_64 + v4;
                     sub_145108360(*(uint32_u *)v7, local_4c);
                     sub_144fb4b70(a4, a3, v6, *(uint32_u *)(v7 - 16), *(uint32_u *)local_4c, 0xffffffff);
@@ -82,7 +82,7 @@ void sub_144fb4b70(struct s_14010e4d0_0 *a1, struct s_144fb4b70_1 *a2, struct s_
     }
     local_8c = 0xffffffff;
     v1 = *(uint64_u *)(a2->f0x0_64 + 168);
-    if (v1 != (uint64_t)class_1462e6510__vf21) {
+    if (__builtin_expect(!!(v1 != (uint64_t)class_1462e6510__vf21), 0)) {
         v2 = (struct s_1400746e0_0 *)((fn_t)v1)(a2);
     } else {
         v2 = (struct s_1400746e0_0 *)class_1462e6510__vf21((struct class_1462e6510 *)a2);
@@ -103,7 +103,7 @@ void sub_144fb4b70(struct s_14010e4d0_0 *a1, struct s_144fb4b70_1 *a2, struct s_
     }
     v7 = a6;
     v8 = a5;
-    if (v7 > 383) {
+    if (__builtin_expect(!!(v7 > 383), 0)) {
         v9 = (struct s_144fb4b70_33 *)sub_14509f480(a2->f0x9c_32);
         if (v9 == NULL) {
             v10 = (uint32_t)sub_145200ef0();
@@ -178,7 +178,7 @@ void sub_144fb4e00(struct s_144fb4e00_0 *a1, uint32_t a2, uint128_t a3, uint32_t
     uint16_t v1;
     uint128_t v2;
     float v3, v4;
-    uint64_t v5;
+    int64_t v5;
 
     v1 = (uint16_t)sub_144fb4ea0(a1->f0x3c_32, a1->f0x40_64, a4);
     if (v1 == 0xffff) {
@@ -202,7 +202,7 @@ void sub_144fb4e00(struct s_144fb4e00_0 *a1, uint32_t a2, uint128_t a3, uint32_t
 
 int16_t sub_144fb4ea0(uint32_t a1, void *a2, uint32_t a3)
 {
-    if (a1 <= a3) {
+    if (__builtin_expect(!!(a1 <= a3), 0)) {
         return 0xffff;
     }
     return *(uint16_u *)(a2 + ((uint64_t)a3 << 1));

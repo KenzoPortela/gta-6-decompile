@@ -14,8 +14,8 @@ void *sub_1455b38f0(uint32_t a1)
         return NULL;
     }
     v1 = *(ptr_u *)&g_14abbe8c8;
-    v2 = a1 & 0xfffe0000;
     v3 = a1 & 0x1ffff;
+    v2 = a1 & 0xfffe0000;
     v4 = *(uint32_u *)(v1->f0x28_64 + ((uint64_t)v3 << 2));
     v5 = ~v4 & v1->f0x30_32;
     v6 = v4 & 0x7fe0000;

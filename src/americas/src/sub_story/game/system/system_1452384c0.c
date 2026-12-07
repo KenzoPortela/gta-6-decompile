@@ -18,7 +18,7 @@ uint64_t sub_1452384c0(struct s_14221bad0_0 *a1, uint16_t a2, uint8_t a3)
     v1 = (uint32_t)a2 + 4095;
     v2 = v1 >> 12;
     v3 = (uint32_t)sub_145238590(v2, a3);
-    if (v3 == -1) {
+    if (__builtin_expect(!!(v3 == -1), 0)) {
         if (*(uint64_u *)&g_1498d26d8 != *(uint64_u *)&g_149c3e060) {
             v4 = sub_145238780(1);
             if ((uint32_t)v4 != 0x1fffff) {
@@ -52,7 +52,7 @@ int32_t sub_145238590(uint32_t a1, uint8_t a2)
     }
     v1 = *(ptr_u *)&g_1471bfb08;
     v2 = a1;
-    if (a2 != 0) {
+    if (__builtin_expect(!!(a2 != 0), 0)) {
         for (;;) {
             v3 = *(uint32_u *)(g_1471bfb7c + (v2 << 2));
             if (v3 == 0x1fffff) goto continue_1452386f7;
@@ -100,14 +100,14 @@ L_b8:
     v12 = *(uint64_u *)&g_1471bfb08 + (v5 << 3);
     v13 = *(uint64_u *)v12;
     v14 = (~(uint32_t)v13 & 0xc0000) != 0;
-    if (v14) {
+    if (__builtin_expect(!!(v14), 0)) {
         v15 = v13 << 49 == 0 ? (uint32_t)0 : 0xffff;
     } else {
         v15 = ((uint32_t)v13 >> 2) & 0xffff;
     }
     v16 = (uint8_t)sub_144f8f2a0((uint16_t)v15) >> 4;
     v17 = shl32(~v11, v16) | v15;
-    if (v14) {
+    if (__builtin_expect(!!(v14), 0)) {
         v18 = (v13 & 0xffffffffffff8000) | ((uint16_t)v17 != 0);
     } else {
         v19 = v17 << 2;
@@ -130,7 +130,7 @@ int32_t sub_145238780(uint32_t a1)
         return 0x1fffff;
     }
     v2 = sub_145238830(v1);
-    if ((uint32_t)v2 == 0x1fffff) {
+    if (__builtin_expect(!!((uint32_t)v2 == 0x1fffff), 0)) {
         if (v1 >= *(uint32_u *)&g_1471bfb1c) {
             v3 = 0x1fffff;
         } else {
@@ -143,7 +143,7 @@ int32_t sub_145238780(uint32_t a1)
         for (;;) {
             v6 = *(uint64_u *)&g_1471bfb08 + ((uint64_t)(uint32_t)(v2 + v5 - 1) << 3);
             v7 = *(uint64_u *)v6;
-            if ((~(uint32_t)v7 & 0xc0000) == 0) {
+            if (__builtin_expect(!!((~(uint32_t)v7 & 0xc0000) == 0), 0)) {
                 v8 = (v7 & 0xfffffffffffc0003) | 4;
             } else {
                 v8 = 1;
@@ -169,7 +169,7 @@ int32_t sub_145238830(uint32_t a1)
 
     v1 = ((uint64_t)a1 << 2) + (uint64_t)g_1471bfb24;
     v2 = *(uint32_u *)v1;
-    if (v2 == 0x1fffff) {
+    if (__builtin_expect(!!(v2 == 0x1fffff), 0)) {
         if (*(uint32_u *)&g_1471bfb1c <= a1) {
             v3 = 0x1fffff;
         } else {
@@ -179,8 +179,8 @@ int32_t sub_145238830(uint32_t a1)
             } else {
                 v5 = a1 & 0x1f;
                 *(uint32_u *)&g_1471bfb20 = *(uint32_u *)&g_1471bfb20 - ((uint32_t)1 << ((uint8_t)a1 & 0x1f));
-                v6 = v5 << 15;
                 v7 = *(uint64_u *)&g_1471bfb08 + ((uint64_t)v4 << 3);
+                v6 = v5 << 15;
                 *(uint64_u *)v7 = (*(uint64_u *)v7 & 0xfffffffffff07fff) | v6;
                 v8 = v4 ^ shl32(1, v5);
                 v9 = *(uint64_u *)&g_1471bfb08 + ((uint64_t)v8 << 3);
@@ -220,21 +220,21 @@ void sub_145238960(uint32_t a1)
     v4 = *(uint64_u *)v3;
     v5 = ((uint32_t)v4 >> 15) & 0x1f;
     v6 = (uint32_t)v4 & 0xc0000;
-    if (v5 > 23 || v6 == 0xc0000) {
+    if (__builtin_expect(!!(v5 > 23 || v6 == 0xc0000), 0)) {
         v7 = v5 < 24 ? v5 : 0;
         *(uint64_u *)v3 = v4 & (v6 == 0xc0000 ? (uint64_t)0xfffffffffffc0003 : 0xffffffffffff8000);
         v8 = *(uint64_u *)&g_1471bfb08 + v2;
         *(uint64_u *)v8 = *(uint64_u *)v8 | 0x1fffff00000;
         v9 = (v7 << 2) + (uint64_t)g_1471bfb24;
-        v10 = *(uint32_u *)v9;
         v11 = *(uint64_u *)&g_1471bfb08 + v2;
+        v10 = *(uint32_u *)v9;
         *(uint64_u *)v11 = (*(uint64_u *)v11 & 0xc00001ffffffffff) | ((v10 << 41) & 0x3ffffe0000000000);
         v12 = v7;
     } else {
         *(uint64_u *)v3 = v4 & 0xffffffffffff8000;
         v13 = *(uint64_u *)&g_1471bfb08 + v2;
-        *(uint64_u *)v13 = *(uint64_u *)v13 | 0x1fffff00000;
         v9 = ((uint64_t)v5 << 2) + (uint64_t)g_1471bfb24;
+        *(uint64_u *)v13 = *(uint64_u *)v13 | 0x1fffff00000;
         v10 = *(uint32_u *)v9;
         v14 = *(uint64_u *)&g_1471bfb08 + v2;
         *(uint64_u *)v14 = (*(uint64_u *)v14 & 0xc00001ffffffffff) | ((v10 << 41) & 0x3ffffe0000000000);

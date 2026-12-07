@@ -4,11 +4,11 @@
 
 void sub_141452410(struct s_141452460_0 *a1, uint64_t a2, uint8_t a3)
 {
-    if (a3 != 0) {
+    if (__builtin_expect(!!(a3 != 0), 0)) {
         sub_141452460(a1, &g_146bf4714);
         a2 = (uint32_t)a2;
     }
-    if ((uint8_t)a2 != 0) {
+    if (__builtin_expect(!!((uint8_t)a2 != 0), 0)) {
         sub_141452460(a1, &g_146bf4738); return;
     }
     return;

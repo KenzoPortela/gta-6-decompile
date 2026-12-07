@@ -38,7 +38,7 @@ void sub_144fb5100(struct s_144fb5100_0 *a1)
     uint64_t v9;
 
     v1 = (struct s_144fb5100_32 *)sub_144ef6280(*(uint32_u *)((a1->f0x8_64 & 0xfffffffffffffff0) + 156));
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return;
     }
     v2 = v1->f0x234_32;

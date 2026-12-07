@@ -9,7 +9,7 @@ void sub_143be5980(void)
     uint64_t v2, v3, v4;
 
     v1 = *(uint32_u *)&g_1492a7ffc;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         (void)(atomic_xchg32((uint64_t)&g_1492a7ffc, 0));
         return;
     }

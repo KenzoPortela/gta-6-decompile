@@ -6,7 +6,7 @@
 
 void sub_145728420(struct s_145728420_0 *a1, uint32_t a2)
 {
-    if (a1->f0x10_32 == a2) {
+    if (__builtin_expect(!!(a1->f0x10_32 == a2), 0)) {
         return;
     }
     a1->f0x10_32 = a2;

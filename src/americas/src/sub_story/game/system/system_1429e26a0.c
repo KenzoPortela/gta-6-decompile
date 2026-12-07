@@ -10,7 +10,7 @@ void sub_1429e26a0(uint32_t a1, float a2, uint32_t a3, uint8_t a4, uint8_t a5, u
 {
     uint64_t v1;
     struct s_1429e26a0_32 *v2;
-    uint8_t v3, v4;
+    int8_t v3, v4;
     uint128_t v5;
     uint32_t v6;
     uint128_t local_68;
@@ -143,7 +143,7 @@ void sub_1429e2a10(uint32_t a1)
     if (*(uint32_u *)&g_14a4a7fd0 == a1) {
         *(uint8_t *)&g_14a4a7ffc = 0;
     }
-    if (*(uint32_u *)&g_14a4a8010 == a1) {
+    if (__builtin_expect(!!(*(uint32_u *)&g_14a4a8010 == a1), 0)) {
         *(uint8_t *)&g_14a4a803c = 0;
     }
     if (*(uint32_u *)&g_14a4a8050 == a1) {

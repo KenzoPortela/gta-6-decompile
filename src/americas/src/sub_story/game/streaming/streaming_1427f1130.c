@@ -69,7 +69,7 @@ uint64_t sub_1427f1130(struct s_1427f1130_0 *a1)
     v12 = atomic_cas64((uint64_t)&a1->f0x3e8_64, (uint64_t)&g_1478aeea8, 0);
     v13 = v12 == (uint64_t)&g_1478aeea8;
     v14 = v13 ? (uint64_t)&g_1478aeea8 : v12;
-    if (v14 != (uint64_t)&g_1478aeea8) {
+    if (__builtin_expect(!!(v14 != (uint64_t)&g_1478aeea8), 1)) {
         return v14;
     }
     v15 = *(ptr_u *)&g_1478aeec0;

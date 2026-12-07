@@ -8,7 +8,7 @@ uint64_t sub_14240b980(void *a1, int32_t a2, void *a3)
     uint32_t v2;
 
     if (a2 < -242322150) {
-        if (a2 > -1162453492) {
+        if (__builtin_expect(!!(a2 > -1162453492), 1)) {
             if (a2 == -1162453491) {
                 v1 = 8;
                 v2 = 6;

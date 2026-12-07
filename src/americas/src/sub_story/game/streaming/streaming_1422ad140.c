@@ -8,7 +8,7 @@ int8_t sub_1422ad140(uint64_t a1, uint32_t a2)
     uint32_t v1;
     uint64_t v2, v3;
 
-    if (a2 == 0) {
+    if (__builtin_expect(!!(a2 == 0), 1)) {
         return 0;
     }
     v1 = *(uint32_u *)&g_14a922bac;

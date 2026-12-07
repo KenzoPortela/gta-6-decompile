@@ -15,8 +15,8 @@ struct class_1464eddf0 *class_1464eddf0::ctor()
 {
     this->f0x8_64 = 0xffffffff;
     this->vt = ((struct class_1464eddf0_vtbl *)((void *)&g_1464eddf0));
-    this->f0x3c_64 = 0;
     this->f0x44_32 = 0xffffffff;
+    this->f0x3c_64 = 0;
     this->f0x5c_16 = 0;
     *(uint128_u *)(((char *)((void *)this)) + 72) = 0;
     this->f0x60_32 = 0xffffffff;

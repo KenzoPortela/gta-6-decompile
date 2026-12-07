@@ -499,8 +499,8 @@ void sub_1436188c0(uint64_t a1, struct s_1436188d0_0 *a2)
 
 struct s_1436188d0_0 *sub_1436188d0(struct s_1436188d0_0 *a1)
 {
-    a1->f0x0_64 = 0x3f66666642ec0000;
     a1->f0x8_32 = 0x3f8ccccd;
+    a1->f0x0_64 = 0x3f66666642ec0000;
     return a1;
 }
 

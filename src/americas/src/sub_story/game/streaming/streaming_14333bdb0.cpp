@@ -8,7 +8,7 @@ int8_t class_1463f9620::vf9(struct s_1401af780_32 *a2, uint64_t a3)
 {
     uint64_t rax;
 
-    if (a2 == NULL) {
+    if (__builtin_expect(!!(a2 == NULL), 1)) {
         if (a3 == 0) {
             return 0;
         }

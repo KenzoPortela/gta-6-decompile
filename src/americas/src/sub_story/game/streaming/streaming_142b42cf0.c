@@ -25,8 +25,8 @@ void sub_142b42d20(uint64_t a1, struct s_142b42d30_0 *a2)
 struct s_142b42d30_0 *sub_142b42d30(struct s_142b42d30_0 *a1)
 {
     a1->f0x0_16 = 1;
-    a1->f0x4_64 = 0x3e8000003f800000;
     a1->f0xc_8 = 0;
     a1->f0x10_32 = 0;
+    a1->f0x4_64 = 0x3e8000003f800000;
     return a1;
 }

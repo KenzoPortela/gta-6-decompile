@@ -15,7 +15,7 @@ void sub_141935b20(uint64_t a1, struct s_141935b20_1 *a2, struct s_141935b20_2 *
     struct s_141935b20_33 *v1;
 
     v1 = (struct s_141935b20_33 *)a6;
-    if (a2->f0xb8_8 != 0) {
+    if (__builtin_expect(!!(a2->f0xb8_8 != 0), 0)) {
         return;
     }
     sub_141935b50(*(uint64_u *)(a3->f0x10_64 + 40), v1->f0x10_64, v1->f0x30_64); return;
@@ -29,7 +29,7 @@ uint64_t sub_141935b50(struct s_141935b50_0 *a1, struct s_141935b50_1 *a2, doubl
     uint32_t v4;
     uint8_t local_20[16];
 
-    if (a2 == NULL) {
+    if (__builtin_expect(!!(a2 == NULL), 0)) {
         v1 = (struct s_141935b50_34 *)a1->f0x98_64;
         sub_1417f52e0(local_20, 1507, *(uint64_u *)(v1->f0x10_64 + 536));
         v2 = (struct s_141935b50_33 *)sub_1445daf30(v1, local_20);

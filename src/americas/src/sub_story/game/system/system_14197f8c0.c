@@ -11,7 +11,7 @@ int8_t sub_14197f8c0(void *a1, void *a2)
     uint64_t local_20;
 
     local_20 = 0;
-    if (*(uint8_t *)a1 == 48) {
+    if (__builtin_expect(!!(*(uint8_t *)a1 == 48), 0)) {
         v1 = ((*(uint8_t *)(a1 + 1) - 88) & 0xdf) == 0 ? (uint32_t)16 : 10;
     } else {
         v1 = 10;

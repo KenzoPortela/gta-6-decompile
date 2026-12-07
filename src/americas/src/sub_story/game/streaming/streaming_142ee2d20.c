@@ -25,11 +25,11 @@ void sub_142ee2d20(struct s_142ee2d20_0 *a1, struct s_142ee2d20_1 *a2)
             if (v5->f0x10_16 != 0) {
                 v6 = (uint64_t)local_79 & 0xfffffffffffffff0;
                 *(ptr_u *)v6 = (void *)sub_145220bb0;
-                *(ptr_u *)&local_79[65] = (void *)sub_141210280;
                 *(ptr_u *)&local_79[73] = (void *)sub_145220e00;
+                *(ptr_u *)&local_79[65] = (void *)sub_141210280;
                 a1->f0x10_64 = (uint64_t)a2;
-                *(uint64_u *)&local_79[81] = 0;
                 a1->f0x18_64 = (uint64_t)v5;
+                *(uint64_u *)&local_79[81] = 0;
                 v7 = (uint64_t)local_79;
                 v8 = (uint64_t)sub_145220e00;
                 goto L_b6;

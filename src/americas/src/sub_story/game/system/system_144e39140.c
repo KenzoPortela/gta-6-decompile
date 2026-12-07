@@ -60,8 +60,8 @@ uint64_t sub_144e39140(struct s_144e39140_0 *a1, void *a2, void *a3)
     v2 = *(int32_u *)(g_146767d5c + ((uint64_t)v1 << 2)) + (uint64_t)g_146767d5c;
     switch ((uint64_t)v1) {
     case 0:
-        v3 = *(uint128_t *)a3;
         v4 = *(uint128_t *)a2;
+        v3 = *(uint128_t *)a3;
         v5 = *(uint128_t *)((void *)a1 + 16);
         v6 = *(uint128_t *)a1;
         v7 = v_fsub32x4(v_fmin_x86_32x4(v_fmax_x86_32x4(v6, v_fsub32x4(v4, v3)), v_fadd32x4(v4, v3)), v6);
@@ -131,7 +131,7 @@ uint64_t sub_144e39140(struct s_144e39140_0 *a1, void *a2, void *a3)
         v47 = v_fadd32x4(v_shuffle32x4(v46, v46, 0, 2, 4, 6), v_shuffle32x4(v46, v46, 1, 3, 5, 7));
         v48 = v44 ^ u128(0x8000000080000000, 0x8000000080000000);
         local_1f8 = v44;
-        if (as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f < as_f32((uint32_t)v44)), v44, v48)) > as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v47, v47, 0, 2, 4, 6), v_shuffle32x4(v47, v47, 1, 3, 5, 7))) + as_f32((uint32_t)v41)) {
+        if (__builtin_expect(!!(as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f < as_f32((uint32_t)v44)), v44, v48)) > as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v47, v47, 0, 2, 4, 6), v_shuffle32x4(v47, v47, 1, 3, 5, 7))) + as_f32((uint32_t)v41)), 0)) {
             return 0;
         }
         v49 = *(uint128_t *)((void *)a1 + 32);
@@ -147,7 +147,7 @@ uint64_t sub_144e39140(struct s_144e39140_0 *a1, void *a2, void *a3)
         }
         v57 = *(uint128_t *)local_2a8;
         v58 = f32_fma(as_f32((uint32_t)v57), as_f32((uint32_t)v48), -f32_fma(as_f32((uint32_t)v53), as_f32((uint32_t)v49), as_f32((uint32_t)v38) * as_f32((uint32_t)v29)));
-        if (f32_max_x86(as_f32(as_u32(v58) ^ 0x80000000), v58) > f32_fma(v56, as_f32((uint32_t)v50), f32_fma(as_f32((uint32_t)v32), as_f32((uint32_t)v33), f32_fma(as_f32((uint32_t)v41), as_f32((uint32_t)v45), as_f32((uint32_t)v30))))) {
+        if (__builtin_expect(!!(f32_max_x86(as_f32(as_u32(v58) ^ 0x80000000), v58) > f32_fma(v56, as_f32((uint32_t)v50), f32_fma(as_f32((uint32_t)v32), as_f32((uint32_t)v33), f32_fma(as_f32((uint32_t)v41), as_f32((uint32_t)v45), as_f32((uint32_t)v30))))), 1)) {
             return 0;
         }
         v59 = v_shuffle32x4(v49, v49, 1, 1, 3, 3);

@@ -12,7 +12,7 @@ void sub_145ca73d0(struct s_145ca73d0_0 *a1, uint64_t a2, void *a3)
         v2 = *(uint8_t *)(a3 + 883);
     } else {
         v3 = *(uint8_t *)(a3 + 883);
-        if (a1->f0xad_8 == v3) {
+        if (__builtin_expect(!!(a1->f0xad_8 == v3), 0)) {
             return;
         }
         v2 = v3;

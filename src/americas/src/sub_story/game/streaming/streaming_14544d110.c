@@ -13,7 +13,7 @@ void sub_14544d110(void *a1, void *a2, int32_t a3, struct s_14544d110_3 *a4)
     bool v16, v18;
 
     v1 = *(uint128_t *)a4;
-    if (a3 < 2) {
+    if (__builtin_expect(!!(a3 < 2), 0)) {
         v2 = 0;
         v3 = 0;
     } else {
@@ -80,7 +80,7 @@ void sub_14544d110(void *a1, void *a2, int32_t a3, struct s_14544d110_3 *a4)
     } while (v24 != v25);
 L_b17:
     memcpy(a2 + ((int64_t)v23 << 4), a1 + ((int64_t)(int32_t)v2 << 4), ((uint64_t)(v3 - (uint32_t)v2) << 4) + 16);
-    if (v3 >= a3) {
+    if (__builtin_expect(!!(v3 >= a3), 1)) {
         return;
     }
     v26 = v3;

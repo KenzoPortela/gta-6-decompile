@@ -22,7 +22,7 @@ uint64_t sub_1456a9b50(struct s_1456a9b50_0 *a1, uint32_t a2, struct s_1456a9d00
     uint64_t v3, v4;
 
     v1 = a1->f0x12c_32;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = (void *)a1->f0x130_64;
         v3 = ((uint64_t)v1 << 4) + (uint64_t)v2;
         for (;;) {
@@ -61,7 +61,7 @@ void sub_1456a9be0(struct s_1456a9be0_0 *a1, struct s_1456a9be0_1 *a2)
 
 void class_146529090::vf2()
 {
-    if ((this->f0x8_8 & 1) == 0) {
+    if (__builtin_expect(!!((this->f0x8_8 & 1) == 0), 0)) {
         this->vt->vf4(this); return;
     }
     return;

@@ -18,7 +18,7 @@ int8_t sub_14501d3a0(uint32_t a1)
 {
     uint64_t v1;
     uint32_t v2;
-    uint8_t v3;
+    int8_t v3;
 
     v1 = (uint64_t)((a1 >> 17) & 0x1f) * 568;
     v2 = *(uint32_u *)(g_14abbf3c4 + v1);

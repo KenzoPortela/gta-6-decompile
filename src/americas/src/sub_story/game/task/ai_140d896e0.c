@@ -31,8 +31,8 @@ void sub_140d89740(struct s_140d89740_0 *a1, uint32_t a2)
     v2 = (v1 << 4) + (v1 << 6);
     *(uint32_u *)(a1->f0xf8_64 + v2 + 64) = 0x1ffff;
     v3 = a1->f0xf8_64 + v2 + 68;
-    *(uint8_t *)v3 = *(uint8_t *)v3 & 0xf7;
     v4 = a1->f0xf8_64 + v2 + 68;
+    *(uint8_t *)v3 = *(uint8_t *)v3 & 0xf7;
     *(uint8_t *)v4 = *(uint8_t *)v4 & 0xef;
     return;
 }

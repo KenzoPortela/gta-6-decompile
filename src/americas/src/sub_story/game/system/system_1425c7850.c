@@ -76,7 +76,7 @@ void sub_1425c7850(uint64_t a1, struct s_1425c7850_1 *a2)
 L_b16:
     v19 = v4 & 0xf;
     v20 = (v19 << 7) + ((uint64_t)v19 << 3) + (uint64_t)(v4 >> 4) * 2192;
-    if (v20 == (uint64_t)(v2 & 0xfffffff) * 2192) {
+    if (__builtin_expect(!!(v20 == (uint64_t)(v2 & 0xfffffff) * 2192), 1)) {
         return;
     }
     v21 = v3 + v20;
@@ -139,14 +139,14 @@ void sub_1425c7a50(struct s_1425c7a50_0 *a1)
     if (((v2 == 0) | (v1 == 0)) != 0) {
         return;
     }
-    v3 = *(ptr_u *)&g_1476611b0;
     v4 = v2 - 1;
+    v3 = *(ptr_u *)&g_1476611b0;
     v5 = v2;
     v6 = 0;
     v7 = v1;
     v8 = *(uint32_u *)&g_1476611ac;
     do {
-        if ((uint32_t)v5 == 0) {
+        if (__builtin_expect(!!((uint32_t)v5 == 0), 1)) {
             v5 = 0;
         } else {
             v9 = v5 - 1;

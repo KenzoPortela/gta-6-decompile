@@ -18,7 +18,7 @@ void sub_1454e64e0(float a1, float a2, float a3, float a4, uint64_t a5, uint64_t
     v1 = (struct s_1454e64e0_33 *)a5;
     v2 = (struct s_1454e64e0_32 *)a6;
     v3 = v2->f0x8_16;
-    if (v3 == 0) {
+    if (__builtin_expect(!!(v3 == 0), 1)) {
         return;
     }
     v4 = (void *)v2->f0x0_64;

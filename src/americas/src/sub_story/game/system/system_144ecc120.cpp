@@ -75,12 +75,12 @@ float sub_144ecc180(uint64_t a1, uint8_t a2, struct s_144ecc180_2 *a3, struct s_
     if (v11 != 0) {
         a4->f0x8a_8 = a4->f0x8a_8 | 0x20;
     }
-    if (!(as_f32(v8) > 1.0f)) {
+    if (__builtin_expect(!!(!(as_f32(v8) > 1.0f)), 1)) {
         a4->f0x1c_32 = v8;
         return as_f32(v8);
     }
     v12 = a4->f0x8a_16;
-    if (((uint8_t)v12 & 0x40) != 0 && v7->f0x70_32 == 1) {
+    if (__builtin_expect(!!(((uint8_t)v12 & 0x40) != 0 && v7->f0x70_32 == 1), 0)) {
         v8 = as_u32(as_f32(v8) - f32_round_floor(as_f32(v8)));
     } else if ((int8_t)v12 < 0) {
         a4->f0x8a_16 = (uint32_t)v12 | 0x1000;
@@ -97,7 +97,7 @@ void sub_144ecc2d0(uint8_t a1, struct s_144ecc2d0_1 *a2, void *a3, void *a4)
     uint32_t v1, v2, v3, v4;
     float v5;
 
-    if (a1 != 0) {
+    if (__builtin_expect(!!(a1 != 0), 0)) {
         a2->f0x8a_8 = a2->f0x8a_8 | 0x40;
         if (a1 == 2) {
             v1 = a2->f0x8c_32;

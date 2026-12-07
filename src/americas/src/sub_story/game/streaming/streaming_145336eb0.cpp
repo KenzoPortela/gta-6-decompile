@@ -207,8 +207,8 @@ void sub_145337180(struct class_1465f71a0 *a1, void *a2, void *a3)
             v83 = ((char *)(v82)) + 1240;
             v84 = v_fmul32x4(u128(0x3800000038000000, 0x3800000038000000), *(uint128_u *)(((char *)(v82)) + 1216));
             v85 = *(uint64_u *)(((char *)(v82)) + 1232) + ((int64_t)*(int32_u *)v83 << 4);
-            v86 = *(uint128_t *)v85;
             *(uint128_t *)v85 = v75;
+            v86 = *(uint128_t *)v85;
             v87 = *(uint32_u *)v83;
             if ((int32_t)(v87 - *(uint32_u *)(((char *)(v82)) + 1244)) > -2) {
                 v88 = 0;
@@ -266,8 +266,8 @@ void sub_145337180(struct class_1465f71a0 *a1, void *a2, void *a3)
             } else {
                 v124 = v123 + 1;
             }
-            *(uint32_u *)v118 = v124;
             v125 = *(uint128_t *)v79;
+            *(uint32_u *)v118 = v124;
             v126 = *(uint128_t *)(((char *)(v79)) - 64);
             v127 = *(uint128_t *)(((char *)(v79)) - 48);
             v128 = ((char *)(v79)) - 32;

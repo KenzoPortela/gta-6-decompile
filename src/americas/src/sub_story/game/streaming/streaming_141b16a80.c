@@ -7,15 +7,15 @@
 
 uint64_t sub_141b16a80(struct s_141b16a80_0 *a1, struct s_141b16a80_1 *a2)
 {
-    uint32_t v1, v3, v4, v5;
+    int32_t v1, v3, v4, v5;
     void *v2;
     uint64_t v6, v7, v9, v10, v11, v12;
     struct s_141b16a80_32 *v8;
 
     v1 = a1->f0x0_32;
-    v2 = (void *)a1->f0x8_64;
     v3 = v1 << 4;
-    if (v3 == 0) {
+    v2 = (void *)a1->f0x8_64;
+    if (__builtin_expect(!!(v3 == 0), 0)) {
         v4 = 0;
     } else {
         v4 = 0;
@@ -53,7 +53,7 @@ uint64_t sub_141b16a80(struct s_141b16a80_0 *a1, struct s_141b16a80_1 *a2)
         v6 = v4 + 1;
         for (;;) {
             if ((uint32_t)v6 >= v3) {
-                if ((uint32_t)v6 == v3) {
+                if (__builtin_expect(!!((uint32_t)v6 == v3), 1)) {
                     v6 = v3;
                     break;
                 }

@@ -39,7 +39,7 @@ int32_t sub_1458b35a0(struct class_14653ad30 *a1)
 {
     uint32_t v1;
 
-    if ((uint8_t)sub_1458b3620(a1) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_1458b3620(a1) != 0), 0)) {
         v1 = 4;
     } else if ((uint8_t)sub_1458b35f0(a1) == 0) {
         v1 = ((uint32_t)(uint8_t)sub_143c73250(a1) - 1) | 2;
@@ -104,7 +104,7 @@ int8_t sub_1458b3720(struct class_14653ad30 *a1)
     }
     v1 = *(uint32_u *)(a1->f0x10_64 + 156);
     v2 = (struct s_1458b3720_33 *)sub_144dd7510(v1);
-    if (v2 == NULL || v2->f0xfa_8 != 7) {
+    if (__builtin_expect(!!(v2 == NULL || v2->f0xfa_8 != 7), 1)) {
         return 0;
     }
     if ((uint8_t)sub_144edb730(sub_144fa1860(v1), 20) != 0) {

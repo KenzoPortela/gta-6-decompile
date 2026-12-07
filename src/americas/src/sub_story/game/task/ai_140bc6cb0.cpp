@@ -33,7 +33,7 @@ void class_1463ce850::vf1(void *a2, struct s_140bc6cb0_2 *a3, struct s_140003c30
     }
     v2 = ((uint64_t)(((char *)(sub_144f12500(v1->f0x9c_32))) + 532));
     *(uint32_u *)v2 = *(uint32_u *)v2 & 0xfffffbdf;
-    if ((uint8_t)(a4->f0x10_8 - 1) < 3) {
+    if (__builtin_expect(!!((uint8_t)(a4->f0x10_8 - 1) < 3), 0)) {
         *(ptr_u *)local_50 = (void *)&g_1465c1168;
         *(ptr_u *)&local_50[8] = a2;
         *(uint32_u *)&local_50[16] = 3;

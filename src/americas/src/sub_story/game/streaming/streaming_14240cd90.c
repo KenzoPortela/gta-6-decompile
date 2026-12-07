@@ -87,7 +87,7 @@ uint64_t sub_14240cd90(void *a1, int32_t a2, void *a3)
     }
     if (a2 > 320018893) {
         if (a2 > 874792707) {
-            if (a2 == 874792708) {
+            if (__builtin_expect(!!(a2 == 874792708), 1)) {
                 v1 = 90;
                 v2 = 4;
                 *(uint32_u *)a3 = v2;
@@ -128,7 +128,7 @@ uint64_t sub_14240cd90(void *a1, int32_t a2, void *a3)
         return (uint64_t)a1 + v1;
     }
     if (a2 > -36193182) {
-        if (a2 == -36193181) {
+        if (__builtin_expect(!!(a2 == -36193181), 1)) {
             v1 = 56;
             v2 = 12;
             *(uint32_u *)a3 = v2;

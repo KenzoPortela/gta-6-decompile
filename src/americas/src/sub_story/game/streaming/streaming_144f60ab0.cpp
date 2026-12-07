@@ -9,7 +9,7 @@ int32_t class_1462fd480::sub_144f60ab0(uint32_t a2)
     uint32_t v2;
 
     v1 = this->vt->vf127(this, 0xcbb68ff7b7078db7, a2);
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = *(uint32_u *)v1;
     } else {
         v2 = 0xffffffff;

@@ -10,7 +10,7 @@ uint64_t class_1465b2120::vf14()
     uint64_t v2;
 
     v1 = (struct s_14583dcb0_32 *)this->vt->vf18(this);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v2 = v1->f0x18_64;
     } else {
         v2 = 0;

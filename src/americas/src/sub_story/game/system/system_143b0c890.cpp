@@ -60,10 +60,10 @@ void sub_143b0c8d0(struct s_143b0c8d0_0 *a1, struct s_144ef3fe0_0 *a2)
             ((struct class_146237050 *)(v2))->ctor(((struct s_1400016d0_33 *)(v1)), v8, a2);
         }
     }
-    *(ptr_u *)local_40 = &local_48;
     *(ptr_u *)&local_40[8] = (void *)sub_142f885b0;
-    *(ptr_u *)&local_40[16] = (void *)sub_1401167b0;
+    *(ptr_u *)local_40 = &local_48;
     local_48 = (uint64_t)v2;
+    *(ptr_u *)&local_40[16] = (void *)sub_1401167b0;
     *(ptr_u *)&local_40[24] = (void *)sub_140004380;
     sub_1402e5b80(4, ((struct s_140007b80_0 *)(local_40)));
     return;

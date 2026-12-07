@@ -18,8 +18,8 @@ int32_t class_14667a8e0::vf2()
         local_14 = 0x3f800000;
         if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 5))(v2, 0x7e58c0a0, v1, ((char *)((void *)this)) + 24, &local_14)   != 0) {
             v3 = (struct s_145f294b0_32 *)this->f0x8_64;
-            v4 = v3->f0x30_32;
             v5 = (void *)v3->f0x0_64;
+            v4 = v3->f0x30_32;
             v3->f0x30_32 = v4 + 1;
             v6 = ((char *)(v5)) + (uint64_t)v4 * 12;
             *(uint32_u *)(((char *)(v6)) + 4) = 0x7e58c0a0;
@@ -42,8 +42,8 @@ int32_t class_14667a8e0::vf2()
         local_14 = 0x3f800000;
         if (((uint8_t (*)(FD_ANYARGS))VCALL(v12, 5))(v12, 0x103ca38a, v11, ((char *)((void *)this)) + 24, &local_14)   != 0) {
             v13 = (struct s_145f294b0_32 *)this->f0x8_64;
-            v14 = v13->f0x30_32;
             v15 = (void *)v13->f0x0_64;
+            v14 = v13->f0x30_32;
             v13->f0x30_32 = v14 + 1;
             v16 = ((char *)(v15)) + (uint64_t)v14 * 12;
             *(uint32_u *)(((char *)(v16)) + 4) = 0x103ca38a;
@@ -66,8 +66,8 @@ int32_t class_14667a8e0::vf2()
         local_14 = 0x3f800000;
         if (((uint8_t (*)(FD_ANYARGS))VCALL(v22, 5))(v22, 0x70977dd5, v21, ((char *)((void *)this)) + 24, &local_14)   != 0) {
             v23 = (struct s_145f294b0_32 *)this->f0x8_64;
-            v24 = v23->f0x30_32;
             v25 = (void *)v23->f0x0_64;
+            v24 = v23->f0x30_32;
             v23->f0x30_32 = v24 + 1;
             v26 = ((char *)(v25)) + (uint64_t)v24 * 12;
             *(uint32_u *)(((char *)(v26)) + 4) = 0x70977dd5;

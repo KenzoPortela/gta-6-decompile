@@ -15,8 +15,8 @@ int32_t sub_141bcf310(uint32_t a1)
     v2 = v1 - 1;
     v3 = ((a1 >> 16) ^ a1) * 0x85ebca6b;
     v4 = ((v3 >> 13) ^ v3) * 0xc2b2ae35;
-    v5 = *(ptr_u *)&g_147eff288;
     v6 = (v4 >> 16) ^ v4;
+    v5 = *(ptr_u *)&g_147eff288;
     v7 = (uint8_t)v6 & 0x7f;
     v8 = v6 >> 7;
     for (;;) {

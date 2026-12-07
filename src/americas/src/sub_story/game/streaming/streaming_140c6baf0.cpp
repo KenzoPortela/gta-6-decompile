@@ -30,7 +30,7 @@ void class_146324550::vf2()
 
 void sub_140c6bb80(struct class_146324550 *a1)
 {
-    if (a1->f0x20_64 != 0 || a1->f0x18_64 != 0 || *(uint64_u *)&g_14ab6c850 == (uint64_t)a1) {
+    if (__builtin_expect(!!(a1->f0x20_64 != 0 || a1->f0x18_64 != 0 || *(uint64_u *)&g_14ab6c850 == (uint64_t)a1), 0)) {
         sub_141580d60(((struct s_141580d60_0 *)(&g_14ab6c850)), ((struct class_1461d20e0 *)(a1))); return;
     }
     return;

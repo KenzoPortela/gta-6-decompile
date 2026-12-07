@@ -18,7 +18,7 @@ int32_t sub_14142e6b0(struct s_14142e6b0_0 *a1, uint64_t a2)
     v2 = 0;
     while (*(uint64_u *)((void *)a1 + (v2 << 3) + 0x60d0) != a2) {
         v2 = v2 + 1;
-        if (v1 == v2) {
+        if (__builtin_expect(!!(v1 == v2), 0)) {
             return 0xffffffff;
         }
     }

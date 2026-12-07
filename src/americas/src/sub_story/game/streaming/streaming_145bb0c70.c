@@ -16,7 +16,7 @@ void sub_145bb0c70(struct s_145bb0c70_0 *a1, uint32_t a2, struct s_145bb0c70_2 *
     a1->f0x4_32 = a2;
     a1->f0x8_32 = 0;
     a1->f0x1c_16 = 256;
-    if (a3 != NULL) {
+    if (__builtin_expect(!!(a3 != NULL), 0)) {
         v1 = a3->f0x30_8;
         v2 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)v1 << 3));
         v3 = (uint32_t)(((uint64_t)a3 - v2->f0x0_64) / v2->f0x8_32) & 0x1ffff;

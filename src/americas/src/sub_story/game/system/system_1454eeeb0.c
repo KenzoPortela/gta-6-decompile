@@ -10,10 +10,10 @@ int32_t sub_1454eeeb0(int8_t a1, uint32_t a2)
         return 0;
     }
     v1 = a2 & 0x1f;
-    if (lshr32(0xa0e0c, v1) & 1) {
+    if (__builtin_expect(!!(lshr32(0xa0e0c, v1) & 1), 0)) {
         v2 = 1;
     } else {
-        if (lshr32(0x501c3, v1) & 1) {
+        if (__builtin_expect(!!(lshr32(0x501c3, v1) & 1), 1)) {
             return 0xffffffff;
         }
         if (a2 == 5) {

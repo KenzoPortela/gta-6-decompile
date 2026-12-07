@@ -10,14 +10,14 @@ void sub_1452e6ac0(struct s_1452e6ac0_0 *a1, void *a2, struct s_1452e6ac0_2 *a3)
         v50, v51, v52, v53;
     float v2, v3, v6, v25, v49;
     int32_t v4;
-    uint16_t v7, v27;
-    uint32_t v18, v39, v41;
+    int16_t v7, v27;
+    int32_t v18, v39, v41;
 
-    v1 = *(uint128_t *)a3;
     v2 = a3->f0x8_f32;
-    v3 = a3->f0x4_f32;
+    v1 = *(uint128_t *)a3;
     *(uint128_t *)a1 = *(uint128_t *)a2;
-    if ((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(v1, u128(0x3f8000003f800000, 0x3f8000003f800000))) & 7) == 0) {
+    v3 = a3->f0x4_f32;
+    if (__builtin_expect(!!((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(v1, u128(0x3f8000003f800000, 0x3f8000003f800000))) & 7) == 0), 1)) {
         return;
     }
     v4 = (uint32_t)a1->f0xc_8 & 0x3f;

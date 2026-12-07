@@ -84,7 +84,7 @@ void sub_142539320(struct class_1461fb860 *a1)
 
     v1 = a1->f0x2c_f32;
     v2 = a1->f0x30_f32;
-    if (v1 == v2) {
+    if (__builtin_expect(!!(v1 == v2), 0)) {
         return;
     }
     v3 = (struct s_142539320_32 *)a1->f0x20_64;
@@ -102,8 +102,8 @@ void sub_142539320(struct class_1461fb860 *a1)
         v6 = a1->f0x30_f32;
         a1->f0x2c_f32 = v6;
     } else {
-        v6 = a1->f0x2c_f32;
         v7 = a1->f0x30_f32;
+        v6 = a1->f0x2c_f32;
         v8 = *(float_u *)&g_14abbef4c;
         if (!(v7 > v6)) {
             if (!(v6 > v7)) goto L_b12;
@@ -114,7 +114,7 @@ void sub_142539320(struct class_1461fb860 *a1)
             v9 = !(v6 > v7);
         }
         a1->f0x2c_f32 = v6;
-        if (!v9) {
+        if (__builtin_expect(!!(!v9), 0)) {
             a1->f0x2c_f32 = v7;
             v6 = v7;
         }

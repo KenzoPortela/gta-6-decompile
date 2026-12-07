@@ -13,8 +13,8 @@ void sub_1457f6930(void)
 {
     uint8_t v1;
 
-    v1 = *(uint8_t *)&g_147453db8;
     *(uint8_t *)&g_147134ac1 = 0;
+    v1 = *(uint8_t *)&g_147453db8;
     if (v1 == 1) {
         sub_140267410(); return;
     }

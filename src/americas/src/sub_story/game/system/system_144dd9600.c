@@ -12,7 +12,7 @@ void sub_144dd9600(struct s_144dd9600_0 *a1, struct s_144dd9600_1 *a2, void *a3)
         v76, v79;
     uint64_t v3, v19, v21, v48;
     uint16_t v4, v9, v11, v24, v26, v51, v71, v72;
-    uint8_t v5, v15, v31, v42, v47, v56, v66, v77;
+    int8_t v5, v15, v31, v42, v47, v56, v66, v77;
     void *v7, *v13, *v16, *v22, *v29, *v32, *v40, *v43, *v49, *v54, *v57, *v64, *v67, *v75, *v78;
 
     if (a1->f0x16f4_32 == 0) {
@@ -32,11 +32,11 @@ void sub_144dd9600(struct s_144dd9600_0 *a1, struct s_144dd9600_1 *a2, void *a3)
                 v11 = (uint16_t)v10 | a1->f0x1710_16;
                 v2 = ((uint64_t)v10 & 0xffffffffffff0000) | v11;
                 a1->f0x1710_16 = v11;
-                if (v6 <= (int32_t)(16 - (uint32_t)v9)) {
+                if (__builtin_expect(!!(v6 <= (int32_t)(16 - (uint32_t)v9)), 0)) {
                     v1 = v6 + (uint32_t)v9;
                 } else {
-                    v12 = a1->f0x28_32;
                     v13 = (void *)a1->f0x10_64;
+                    v12 = a1->f0x28_32;
                     a1->f0x28_32 = v12 + 1;
                     *(uint8_t *)(v13 + v12) = v11;
                     v14 = a1->f0x28_32;
@@ -139,7 +139,10 @@ void sub_144dd9600(struct s_144dd9600_0 *a1, struct s_144dd9600_1 *a2, void *a3)
                 v61 = *(uint32_u *)(g_14618c0b0 + v48);
                 v62 = v2 | (v60 << ((uint8_t)v1 & 0x1f));
                 a1->f0x1710_16 = v62;
-                if (v1 > (int32_t)(16 - v61)) {
+                if (!(v1 > (int32_t)(16 - v61))) {
+                    v1 = v61 + v1;
+                    v2 = v62;
+                } else {
                     v63 = a1->f0x28_32;
                     v64 = (void *)a1->f0x10_64;
                     a1->f0x28_32 = v63 + 1;
@@ -154,9 +157,6 @@ void sub_144dd9600(struct s_144dd9600_0 *a1, struct s_144dd9600_1 *a2, void *a3)
                     a1->f0x1710_16 = v69;
                     v1 = v61 + (uint64_t)v68 - 16;
                     v2 = v69;
-                } else {
-                    v1 = v61 + v1;
-                    v2 = v62;
                 }
             }
             a1->f0x1714_32 = v1;
@@ -171,8 +171,8 @@ void sub_144dd9600(struct s_144dd9600_0 *a1, struct s_144dd9600_1 *a2, void *a3)
     if (v1 <= (int32_t)(16 - (uint32_t)v71)) {
         v73 = v1 + (uint32_t)v71;
     } else {
-        v74 = a1->f0x28_32;
         v75 = (void *)a1->f0x10_64;
+        v74 = a1->f0x28_32;
         a1->f0x28_32 = v74 + 1;
         *(uint8_t *)(v75 + v74) = v72;
         v76 = a1->f0x28_32;

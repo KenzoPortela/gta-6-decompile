@@ -228,14 +228,14 @@ int32_t sub_14497bee0(struct s_14497bee0_0 *a1)
 void sub_14497c000(struct s_14497c000_0 *a1)
 {
     uint32_t v1, v2, v3, v5, v6;
-    int32_t v4;
+    uint32_t v4;
     void *v7, *v8;
 
     v1 = a1->f0x54_32;
     if (v1 == 0) {
         return;
     }
-    if (v1 == 1) {
+    if (__builtin_expect(!!(v1 == 1), 0)) {
         v2 = 0;
     } else {
         v3 = 0xffffffff;

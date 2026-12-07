@@ -6,7 +6,7 @@
 
 void sub_1454dfdb0(void *a1, uint64_t a2)
 {
-    if (*(uint64_u *)&g_149296e70 == 0) {
+    if (__builtin_expect(!!(*(uint64_u *)&g_149296e70 == 0), 0)) {
         a2 = *(uint16_u *)&g_1478a9638;
     }
     *(uint16_u *)a1 = a2;

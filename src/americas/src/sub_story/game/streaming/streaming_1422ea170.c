@@ -16,8 +16,8 @@ uint64_t sub_1422ea170(struct s_1422ea170_0 *a1, void *a2)
     v2 = *(uint64_u *)a1->f0x8_64;
     VCALL(a2, 14)(a2, &local_48);
     VCALL(v1, 14)(v1, &local_50);
-    v3 = local_48;
     local_40 = local_50;
+    v3 = local_48;
     local_38 = v3;
     v4 = VCALL(a2, 23)(a2, v1, 6, &local_40, &local_38, v2);
     if ((uint32_t)v4 == 2) {

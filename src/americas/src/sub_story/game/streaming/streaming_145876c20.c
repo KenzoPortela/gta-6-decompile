@@ -44,10 +44,10 @@ void sub_145876c80(struct s_145876c80_0 *a1, uint64_t a2)
     if (v4 == NULL) {
         return;
     }
-    if (a2 != v4->f0x0_64) {
+    if (__builtin_expect(!!(a2 != v4->f0x0_64), 0)) {
         for (;;) {
             v5 = (struct s_145876c80_32 *)v4->f0x10_64;
-            if (v5 == NULL) {
+            if (__builtin_expect(!!(v5 == NULL), 0)) {
                 return;
             }
             if (a2 != v5->f0x0_64) {

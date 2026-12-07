@@ -16,13 +16,13 @@ void sub_1455b2de0(struct s_1455b2de0_0 *a1, struct s_1455b2de0_1 *a2)
     struct s_1455b2de0_34 *v25;
 
     v1 = a1->f0xc8_32;
-    if (v1 > 7) {
+    if (__builtin_expect(!!(v1 > 7), 0)) {
         return;
     }
     v2 = (void *)a1 + (uint64_t)v1 * 24;
     v3 = v2 + 16;
     v4 = *(uint32_u *)v3;
-    if (v4 - 2049 > 0xfffffffc) {
+    if (__builtin_expect(!!(v4 - 2049 > 0xfffffffc), 0)) {
         v5 = v1 + 1;
         a1->f0xc8_32 = v5;
         if (v1 == 7) {
@@ -32,7 +32,7 @@ void sub_1455b2de0(struct s_1455b2de0_0 *a1, struct s_1455b2de0_1 *a2)
         *(uint32_u *)v6 = *(uint32_u *)v6 + 3;
         v3 = v6 + 16;
         v7 = *(uint32_u *)v3;
-        if (v7 - 2049 > 0xfffffffc) {
+        if (__builtin_expect(!!(v7 - 2049 > 0xfffffffc), 1)) {
             return;
         }
         if (v7 > 2047) {
@@ -41,8 +41,8 @@ void sub_1455b2de0(struct s_1455b2de0_0 *a1, struct s_1455b2de0_1 *a2)
         v8 = v6 + 8;
         v9 = *(ptr_u *)v8;
         v10 = v9->f0x6000_32;
-        v9->f0x6000_32 = v10 + 1;
         v11 = (void *)v9 + (int64_t)v10 * 12;
+        v9->f0x6000_32 = v10 + 1;
         *(uint32_u *)(v11 + 8) = a2->f0x8_32;
         *(uint64_u *)v11 = a2->f0x0_64;
         v12 = *(uint32_u *)v3 + 1;
@@ -55,8 +55,8 @@ void sub_1455b2de0(struct s_1455b2de0_0 *a1, struct s_1455b2de0_1 *a2)
         v13->f0x6000_32 = v14 + 1;
         v15 = (void *)v13 + (int64_t)v14 * 12;
         *(uint32_u *)(v15 + 8) = a2->f0x14_32;
-        *(uint64_u *)v15 = a2->f0xc_64;
         v16 = *(uint32_u *)v3 + 1;
+        *(uint64_u *)v15 = a2->f0xc_64;
         *(uint32_u *)v3 = v16;
         if (v16 >= 2048) {
             return;
@@ -69,8 +69,8 @@ void sub_1455b2de0(struct s_1455b2de0_0 *a1, struct s_1455b2de0_1 *a2)
         v8 = v2 + 8;
         v17 = *(ptr_u *)v8;
         v18 = v17->f0x6000_32;
-        v17->f0x6000_32 = v18 + 1;
         v19 = (void *)v17 + (int64_t)v18 * 12;
+        v17->f0x6000_32 = v18 + 1;
         *(uint32_u *)(v19 + 8) = a2->f0x8_32;
         *(uint64_u *)v19 = a2->f0x0_64;
         v20 = *(uint32_u *)v3 + 1;

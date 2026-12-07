@@ -15,8 +15,8 @@ void sub_14092c190(void *a1, void *a2, void *a3, void *a4, uint64_t a5, uint64_t
     v1 = *(uint128_t *)a3;
     v2 = *(uint128_t *)a4;
     v3 = *(uint128_t *)a7;
-    v4 = *(uint128_t *)a9;
     v5 = *(uint128_t *)a8;
+    v4 = *(uint128_t *)a9;
     v6 = v_fmax_x86_32x4(*(uint128_t *)a11, *(uint128_u *)a6);
     local_a8 = v_fmin_x86_32x4(*(uint128_t *)a10, *(uint128_u *)a5);
     local_98 = v4;

@@ -20,10 +20,10 @@ int32_t class_1463d0f20__vf2(uint64_t a1, uint32_t a2)
 void class_146488030::vf2()
 {
     uint64_t v1, v6, v8, v9, v10;
-    uint32_t v2, v3, v14;
+    int32_t v2, v3, v14;
     void *v4, *v5, *v7, *v11, *v12, *v13;
 
-    if (this->f0xac_32 == 0) {
+    if (__builtin_expect(!!(this->f0xac_32 == 0), 1)) {
         return;
     }
     v1 = 0;
@@ -128,7 +128,7 @@ int32_t sub_140471b80(struct s_140471b80_0 *a1, uint64_t a2)
             v6 = v6 - 12;
         } while (v6 != 0);
     }
-    if (v2 == a1->f0xe0_32) {
+    if (__builtin_expect(!!(v2 == a1->f0xe0_32), 0)) {
         v8 = v2 >> 1;
         v9 = (v2 > 1 ? v8 : 1) + v2;
         v1 = (void *)((uint64_t (*)(FD_ANYARGS))sub_144d9c140)(4, ((uint64_t)v9 << 2) + ((uint64_t)v9 << 3), (uint8_t)v8);

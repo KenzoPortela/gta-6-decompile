@@ -21,7 +21,7 @@ void sub_1455b31f0(struct s_1455b31f0_0 *a1)
         do {
             v4 = a1->f0x0_64 + v3;
             v5 = *(int16_u *)(v4 + 4) - (int32_t)*(int16_u *)v4;
-            if (v5 > 149) {
+            if (__builtin_expect(!!(v5 > 149), 0)) {
                 v6 = 4;
             } else {
                 v7 = *(int16_u *)(v4 + 6) - (int32_t)*(int16_u *)(v4 + 2);

@@ -8,7 +8,7 @@
 uint64_t sub_14147a0f0(uint32_t a1)
 {
     struct s_14147a0f0_32 *v1;
-    int32_t v2;
+    uint32_t v2;
     void *v3, *v4, *v12, *v13;
     uint64_t v5, v6, v14, v15;
     uint32_t v7, v8, v10, v11, v16;
@@ -21,7 +21,7 @@ uint64_t sub_14147a0f0(uint32_t a1)
     if (v1 == NULL) {
         return 0;
     }
-    if (v1->f0x20_8 == 1 && v1->f0x21_8 != 1) {
+    if (__builtin_expect(!!(v1->f0x20_8 == 1 && v1->f0x21_8 != 1), 0)) {
         v2 = v1->f0x14_32 - 1;
         if (v2 < 0) {
             return 0;

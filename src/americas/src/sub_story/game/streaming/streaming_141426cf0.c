@@ -17,9 +17,9 @@ void sub_141426d00(void *a1, void *a2)
     uint32_t v2, v3, v4, v8;
     uint64_t v5, v6;
 
-    v1 = *(ptr_u *)&g_147bd5698;
     v2 = *(uint32_u *)&g_147bd5690 << 4;
-    if (v2 == 0) {
+    v1 = *(ptr_u *)&g_147bd5698;
+    if (__builtin_expect(!!(v2 == 0), 0)) {
         v3 = 0;
     } else {
         v3 = 0;
@@ -48,7 +48,7 @@ void sub_141426d00(void *a1, void *a2)
         v8 = v3 + 1;
         for (;;) {
             if (v8 >= v2) {
-                if (v8 == v2) {
+                if (__builtin_expect(!!(v8 == v2), 1)) {
                     v8 = v2;
                     break;
                 }

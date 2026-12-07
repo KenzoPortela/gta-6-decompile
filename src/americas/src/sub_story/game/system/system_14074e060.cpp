@@ -42,7 +42,7 @@ void sub_14074e120(struct s_14074e120_0 *a1, struct class_1466755f0 *a2)
     v1 = a1->f0x90_64;
     v2 = (struct class_146676980 *)sub_14074e160(a2);
     a1->f0x90_64 = (uint64_t)v2;
-    if (v1 == 0 && v2 != NULL) {
+    if (__builtin_expect(!!(v1 == 0 && v2 != NULL), 1)) {
         v2->f0xa_16 = v2->f0xa_16 + 1;
     }
     return;
@@ -53,7 +53,7 @@ struct class_146676980 *sub_14074e160(struct class_1466755f0 *a1)
     struct class_146676980 *v1;
 
     v1 = (struct class_146676980 *)a1->vt->vf2__purecall(a1);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         ((struct class_14668c020 *)((struct class_14668c020 *)a1))->vf1();
     } else {
         sub_144ea31c0(((struct class_146676680 *)(v1)), ((struct class_146675d60 *)(((char *)((void *)a1)) + 8)));

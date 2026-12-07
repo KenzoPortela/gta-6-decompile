@@ -75,11 +75,11 @@ uint64_t class_1465f52e0::vf9(void *a2)
 {
     uint64_t v1;
 
-    if ((uint8_t)class_146187fe0__vf24((struct class_146187fe0 *)this, ((uint64_t)(a2))) == 0) {
+    if (__builtin_expect(!!((uint8_t)class_146187fe0__vf24((struct class_146187fe0 *)this, ((uint64_t)(a2))) == 0), 0)) {
         v1 = 0;
     } else {
         v1 = sub_144f01090(this->f0x1290_64, ((void *)(this->f0x1298_64)), a2);
-        if (v1 == 0) {
+        if (__builtin_expect(!!(v1 == 0), 1)) {
             return ((struct class_146187fe0 *)((struct class_146187fe0 *)this))->vf9(a2);
         }
     }
@@ -149,11 +149,11 @@ uint64_t class_1465f52e0::vf27(void *a2)
 {
     uint64_t v1;
 
-    if ((uint8_t)class_146187fe0__vf24((struct class_146187fe0 *)this, ((uint64_t)(a2))) == 0) {
+    if (__builtin_expect(!!((uint8_t)class_146187fe0__vf24((struct class_146187fe0 *)this, ((uint64_t)(a2))) == 0), 0)) {
         v1 = 0;
     } else {
         v1 = sub_144f01080(this->f0x1290_64, ((void *)(this->f0x1298_64)), a2);
-        if (v1 == 0) {
+        if (__builtin_expect(!!(v1 == 0), 1)) {
             return ((struct class_146187fe0 *)((struct class_146187fe0 *)this))->vf27(a2);
         }
     }
@@ -424,7 +424,7 @@ uint64_t class_146187ea0::vf9(uint64_t a2)
 {
     void *v1;
 
-    if ((uint8_t)sub_144dd1a10(((void *)(this->f0x28_64)), this->f0x30_64, a2) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_144dd1a10(((void *)(this->f0x28_64)), this->f0x30_64, a2) == 0), 0)) {
         v1 = (void *)this->f0x20_64;
         return VCALL(v1, 9)(v1, a2);
     }
@@ -461,7 +461,7 @@ uint64_t class_146187ea0::vf24(uint64_t a2)
     void *v2;
 
     v1 = sub_144dd1a10(((void *)(this->f0x28_64)), this->f0x30_64, a2);
-    if ((uint8_t)v1 == 0) {
+    if (__builtin_expect(!!((uint8_t)v1 == 0), 0)) {
         v2 = (void *)this->f0x20_64;
         return VCALL(v2, 24)(v2, a2);
     }
@@ -472,7 +472,7 @@ uint64_t class_146187ea0::vf27(uint64_t a2)
 {
     void *v1;
 
-    if ((uint8_t)sub_144dd1a10(((void *)(this->f0x28_64)), this->f0x30_64, a2) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_144dd1a10(((void *)(this->f0x28_64)), this->f0x30_64, a2) == 0), 0)) {
         v1 = (void *)this->f0x20_64;
         return VCALL(v1, 27)(v1, a2);
     }
@@ -726,7 +726,7 @@ uint64_t class_1461889f0::ctor()
         v2 = (uint64_t)&g_1461889f0;
     } else {
         v2 = VirtualFree(v1, 0, 0x8000);
-        if ((uint32_t)v2 == 0) {
+        if (__builtin_expect(!!((uint32_t)v2 == 0), 1)) {
             __trap("bp");
         }
         *(uint128_u *)&self->f0x8_64 = 0;

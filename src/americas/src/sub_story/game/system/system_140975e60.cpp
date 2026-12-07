@@ -50,7 +50,7 @@ uint64_t class_1465b8df0::vf3()
     v9 = movemask32x4(v_fcmp_ole32x4(v_fadd32x4(v7, u128(0xb58637bdb58637bd, 0xb58637bdb58637bd)), v8) & v_fcmp_ole32x4(v8, v_fadd32x4(v7, u128(0x358637bd358637bd, 0x358637bd358637bd))));
     v10 = ~(uint8_t)v9;
     v11 = ((uint64_t)v9 & 0xffffffffffffff00) | v10;
-    if ((v10 & 7) == 0) {
+    if (__builtin_expect(!!((v10 & 7) == 0), 1)) {
         return v11;
     }
     v12 = this->f0x18_f32;
@@ -128,7 +128,7 @@ void class_1465c0f60::vf10(uint32_t a2)
     void *v2;
     uint64_t v3, v4, v5, v7;
     bool v9, v11, v16, v20;
-    int64_t v13, v15, v17, v18, v19;
+    uint64_t v13, v15, v17, v18, v19;
     uint64_t local_48;
 
     v1 = self->f0xc_32;
@@ -138,7 +138,7 @@ void class_1465c0f60::vf10(uint32_t a2)
         v4 = 0;
         do {
             v5 = *(uint64_u *)(((char *)(v2)) + v4);
-            if (((uint8_t (*)(FD_ANYARGS))self->vt->vf5)(self, v5)   == 0) {
+            if (__builtin_expect(!!(((uint8_t (*)(FD_ANYARGS))self->vt->vf5)(self, v5)   == 0), 0)) {
                 self->vt->vf4(self, v5);
             }
             v4 = v4 + 8;
@@ -167,7 +167,7 @@ void class_1465c0f60::vf10(uint32_t a2)
                 v13 = self->f0x28_64;
                 v14 = v12;
                 for (;;) {
-                    if (v13 < 4294967296) {
+                    if (__builtin_expect(!!(v13 < 4294967296), 0)) {
                         pause();
                         v13 = self->f0x28_64;
                     } else {
@@ -204,7 +204,7 @@ void class_1465c0ba0::vf10(uint8_t a2)
     void *v2;
     uint64_t v3, v4, v5, v9;
     bool v8, v11, v16, v20;
-    int64_t v13, v15, v17, v18, v19;
+    uint64_t v13, v15, v17, v18, v19;
     uint64_t local_48;
 
     v1 = self->f0xc_32;
@@ -214,7 +214,7 @@ void class_1465c0ba0::vf10(uint8_t a2)
         v4 = 0;
         do {
             v5 = *(uint64_u *)(((char *)(v2)) + v4);
-            if (((uint8_t (*)(FD_ANYARGS))self->vt->vf5)(self, v5)   == 0) {
+            if (__builtin_expect(!!(((uint8_t (*)(FD_ANYARGS))self->vt->vf5)(self, v5)   == 0), 0)) {
                 self->vt->vf4(self, v5);
             }
             v4 = v4 + 8;
@@ -243,7 +243,7 @@ void class_1465c0ba0::vf10(uint8_t a2)
                 v13 = self->f0x28_64;
                 v14 = v12;
                 for (;;) {
-                    if (v13 < 4294967296) {
+                    if (__builtin_expect(!!(v13 < 4294967296), 0)) {
                         pause();
                         v13 = self->f0x28_64;
                     } else {

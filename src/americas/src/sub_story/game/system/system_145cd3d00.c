@@ -17,7 +17,7 @@ void sub_145cd3d00(uint64_t a1, struct s_145cd3d00_1 *a2)
         CloseHandle(v1);
     }
     v2 = a2->f0x20_64;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         sub_144d9c130(v2);
     }
     ((void (*)(FD_ANYARGS))sub_144d9c130)(a2, 72); return;

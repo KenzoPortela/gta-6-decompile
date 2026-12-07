@@ -7,7 +7,7 @@ void sub_14550db40(uint64_t a1, uint8_t a2, struct s_14550db40_2 *a3)
     uint32_t v1, v2, v3, v4, v5, v7, v8, v9;
     uint8_t v6;
 
-    if (a2 == 2) {
+    if (__builtin_expect(!!(a2 == 2), 1)) {
         v1 = (uint32_t)(a1 >> 58) & 0xf;
         v2 = (uint32_t)(a1 >> 28) & 0xffffff0;
         a3->f0x4_32 = v1;
@@ -17,7 +17,7 @@ void sub_14550db40(uint64_t a1, uint8_t a2, struct s_14550db40_2 *a3)
         a3->f0x10_8 = a1 >> 62;
         return;
     }
-    if (a2 != 3) {
+    if (__builtin_expect(!!(a2 != 3), 0)) {
         if (a2 != 4) {
             a3->f0x10_32 = 0;
             *(uint128_u *)a3 = 0;

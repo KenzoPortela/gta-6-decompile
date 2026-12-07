@@ -14,7 +14,7 @@ void sub_145f31400(struct s_145f31400_0 *a1, struct s_145f31400_1 *a2, void *a3)
     uint128_t v12;
 
     v1 = a1->f0x0_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         __trap("bp");
     }
     v2 = *(uint64_u *)a3;
@@ -30,7 +30,7 @@ void sub_145f31400(struct s_145f31400_0 *a1, struct s_145f31400_1 *a2, void *a3)
         v11 = v5 + (uint64_t)v10 * 1040;
         v12 = *(uint128_t *)v11;
         v13 = movemask8x16(v_eq8x16(v12, v_shuffle8x16((uint128_t)v8, (uint128_t)v8, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
-        if (v13 != 0) {
+        if (__builtin_expect(!!(v13 != 0), 0)) {
             v14 = v11 + 16;
             v15 = (uint16_t)v13;
             for (;;) {
@@ -38,7 +38,7 @@ void sub_145f31400(struct s_145f31400_0 *a1, struct s_145f31400_1 *a2, void *a3)
                 v17 = *(uint64_u *)(v14 + (v16 << 6));
                 v18 = ((v17 >> 33) ^ v17) * 0xff51afd7ed558ccd;
                 v19 = ((v18 >> 33) ^ v18) * 0xc4ceb9fe1a85ec53;
-                if (((v19 >> 33) ^ v19) == v7) {
+                if (__builtin_expect(!!(((v19 >> 33) ^ v19) == v7), 0)) {
                     v20 = v1 << 4;
                     v21 = v16 | (v10 << 4);
                     if (v21 != v20) {
@@ -76,9 +76,9 @@ void sub_145f31400(struct s_145f31400_0 *a1, struct s_145f31400_1 *a2, void *a3)
         *(uint8_t *)(v11 + v27) = v8;
         a1->f0x4_32 = a1->f0x4_32 + 1;
         v28 = (v10 << 4) | v27;
-        v29 = (void *)a1->f0x8_64;
         v30 = a1->f0x0_32 << 4;
-        if (v28 == v30) {
+        v29 = (void *)a1->f0x8_64;
+        if (__builtin_expect(!!(v28 == v30), 1)) {
             v31 = v28;
         } else {
             v31 = v28;

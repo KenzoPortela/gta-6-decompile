@@ -37,7 +37,7 @@ int32_t class_146326fe0::vf6()
             v16 = ((char *)(v6)) + (uint64_t)v15 * 144;
             v17 = *(uint128_t *)v16;
             v18 = movemask8x16(v_eq8x16(v17, v_shuffle8x16(v13, v13, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
-            if (v18 != 0) {
+            if (__builtin_expect(!!(v18 != 0), 0)) {
                 v19 = (uint16_t)v18;
                 for (;;) {
                     v20 = ctz32(v19);

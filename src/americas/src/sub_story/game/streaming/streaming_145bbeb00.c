@@ -145,8 +145,8 @@ void sub_145bbeec0(void)
     *(uint64_u *)&g_14a922960 = 0xffffffff00000000;
     *(uint64_u *)((void *)&g_14a922960 + 8) = 0xffffffff;
     *(uint64_u *)&g_14a922970 = 0xffffffffffffffff;
-    *(uint128_u *)&g_14a922978 = 0;
     *(v256_u *)&g_14a922988 = v1;
+    *(uint128_u *)&g_14a922978 = 0;
     *(uint64_u *)&g_14a9229a8 = 0x300000000;
     *(uint64_u *)((void *)&g_14a9229a8 + 8) = 0;
     *(uint64_u *)&g_14a9229b8 = 3;

@@ -5,7 +5,7 @@
 
 int8_t sub_141a61f30(struct s_141a61f30_0 *a1)
 {
-    int32_t v1, v3, v6;
+    uint32_t v1, v3, v6;
     uint64_t v2, v4, v7, v8;
     struct s_141a61f30_32 *v5;
     uint8_t local_108[264];

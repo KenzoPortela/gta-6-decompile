@@ -26,8 +26,8 @@ void sub_145eb1860(struct s_145eb1860_0 *a1, uint8_t a2)
         if (!(v4 > 0.0f)) {
             a1->f0x20_32 = v2;
         } else {
-            a1->f0x20_32 = (a2 != 0 ? 250 : (uint32_t)v3) + v2;
             a1->f0x10_f32 = v4;
+            a1->f0x20_32 = (a2 != 0 ? 250 : (uint32_t)v3) + v2;
         }
     }
     a1->f0x28_8 = 1;

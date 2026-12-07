@@ -30,7 +30,7 @@ void sub_144fc67a0(struct s_144fc67a0_0 *a1)
         if (v4 != NULL) {
             v7 = (void *)v4->f0x0_64;
             v8 = *(uint64_u *)(v7 + 48);
-            if (v8 != (uint64_t)sub_145eaa680) {
+            if (__builtin_expect(!!(v8 != (uint64_t)sub_145eaa680), 0)) {
                 v9 = ((fn_t)v8)(v4);
             } else {
                 v10 = *(uint64_u *)(v7 + 24);
@@ -47,7 +47,7 @@ void sub_144fc67a0(struct s_144fc67a0_0 *a1)
             } else {
                 v13 = ((fn_t)v12)(v11, v4);
             }
-            if ((uint8_t)v13 != 0) {
+            if (__builtin_expect(!!((uint8_t)v13 != 0), 0)) {
                 v14 = *(uint64_u *)(v4->f0x0_64 + 40);
                 if (v14 != (uint64_t)class_1461b4f60__vf5) {
                     ((fn_t)v14)(v4);
@@ -75,12 +75,12 @@ void class_1461b4f60__vf5(struct class_1461b4f60 *self)
     if (self->f0x18_64 == 0) {
         return;
     }
-    if (self->f0x2c_8 != 0) {
+    if (__builtin_expect(!!(self->f0x2c_8 != 0), 0)) {
         v1 = (void *)self->f0x20_64;
         QueryPerformanceCounter(&local_30);
         v2 = local_30;
-        v3 = *(uint64_u *)v1;
         *(uint64_u *)v1 = v2;
+        v3 = *(uint64_u *)v1;
         v4 = (float)(int64_t)(v2 - v3) * *(float_u *)&g_149e4f5c0;
         v5 = (void *)self->f0x18_64;
         v6 = (void *)VCALL(v5, 1)(v5);

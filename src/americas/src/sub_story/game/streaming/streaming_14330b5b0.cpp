@@ -151,7 +151,7 @@ struct class_1463eb860 *class_1463eb860::ctor(struct s_1400016d0_33 *a2, struct 
 L_b26:
     v31 = (void *)a6;
     if (!(v1 > 0.0f)) {
-        if (!(1e-6f >= f32_max_x86(as_f32((uint32_t)((uint128_t)as_u32(v1) ^ u128(0x8000000080000000, 0x8000000080000000))), v1))) {
+        if (__builtin_expect(!!(!(1e-6f >= f32_max_x86(as_f32((uint32_t)((uint128_t)as_u32(v1) ^ u128(0x8000000080000000, 0x8000000080000000))), v1))), 1)) {
             return this;
         }
         if ((uint8_t)sub_14330b940(v14, *(uint64_u *)v31) == 0) {
@@ -176,7 +176,7 @@ L_b26:
                 }
             }
             v39 = (struct s_14330b5c0_33 *)v32->f0x10_64;
-            if ((int8_t)v39->f0x351_8 <= -1) {
+            if (__builtin_expect(!!((int8_t)v39->f0x351_8 <= -1), 1)) {
                 v39 = (struct s_14330b5c0_33 *)sub_144edcc30(a2, 0);
                 if (v39 != NULL && *(int8_t *)(v39->f0x10_64 + 849) >= 0) {
                     this->f0x10_64 = (uint64_t)v39;
@@ -208,7 +208,7 @@ int8_t sub_14330b940(struct s_14330b940_0 *a1, uint32_t a2)
 {
     uint64_t v1;
 
-    if ((a2 >> 30) & 1) {
+    if (__builtin_expect(!!((a2 >> 30) & 1), 1)) {
         if (((a1 == NULL) | (uint8_t)((a2 & 2) >> 1)) == 0) {
             v1 = sub_1453d8230(a1->f0x9c_32);
             return (uint8_t)v1 ^ 1;
@@ -226,7 +226,7 @@ int8_t sub_14330b970(struct s_14330b970_0 *a1, uint32_t a2)
         rax = ((struct s_14330b970_32 *)(*(ptr_u *)a1->f0x110_64));
         if (rax != NULL) {
             v1 = *(uint32_u *)(rax->f0x10_64 + 28) & 0xfffffffe;
-            if (v1 == 2) {
+            if (__builtin_expect(!!(v1 == 2), 0)) {
                 return 1;
             }
             rax = (struct s_14330b970_32 *)(uint64_t)v1;
@@ -291,8 +291,8 @@ struct class_1463eb8c0 *class_1463eb8c0::ctor(struct s_140051d40_34 *a2, uint64_
     this->f0x10_64 = a3;
     this->f0x18_64 = a4;
     this->f0x20_32 = 0x1ffff;
-    this->f0x24_32 = v2;
     v3 = (this->f0x28_8 & 0xfc) | v1;
+    this->f0x24_32 = v2;
     this->f0x28_8 = v3;
     if (a2 != NULL) {
         this->f0x20_32 = a2->f0x9c_32;

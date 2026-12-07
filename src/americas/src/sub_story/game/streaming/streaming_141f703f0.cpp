@@ -12,7 +12,7 @@ void class_1461dd150::vf10(struct s_140057810_32 *a2)
     uint32_t v1;
 
     v1 = a2->f0xc_32;
-    if (v1 == 19) {
+    if (__builtin_expect(!!(v1 == 19), 1)) {
         ((struct class_1461dd1f0 *)(this))->sub_14041b110(a2); return;
     }
     if (v1 == 13) {

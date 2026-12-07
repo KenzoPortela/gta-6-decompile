@@ -392,7 +392,7 @@ int32_t sub_14369ba10(struct s_14369ba10_0 *a1, void *a2)
 
 void *sub_14369ba80(uint64_t a1, struct s_14369ba80_1 *a2)
 {
-    if (a1 == 0) {
+    if (__builtin_expect(!!(a1 == 0), 1)) {
         if (a2 == NULL) {
             return NULL;
         }

@@ -13,7 +13,7 @@ void sub_141b514e0(void *a1, struct s_141b514e0_1 *a2, void *a3, uint16_t a4)
     if (a2->f0x8_32 == 0) {
         return;
     }
-    if (a2->f0x34_32 - 15 < 8) {
+    if (__builtin_expect(!!(a2->f0x34_32 - 15 < 8), 0)) {
         sub_141b51600(a2); return;
     }
     if (a4 == 0) {

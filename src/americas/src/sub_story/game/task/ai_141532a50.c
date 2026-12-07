@@ -51,7 +51,7 @@ uint64_t sub_141532b00(struct s_141532b00_0 *a1, struct s_141532b00_1 *a2, struc
     }
     v1 = VCALL(a2, 2)(a2, a2, a3->f0x18_32);
     v2 = a1->f0xba4_32;
-    if (v2 == 0 || (uint8_t)v1 == 0) {
+    if (__builtin_expect(!!(v2 == 0 || (uint8_t)v1 == 0), 1)) {
         return v1;
     }
     v3 = 1;

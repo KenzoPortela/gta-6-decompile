@@ -64,7 +64,7 @@ int8_t sub_143e9c100(uint32_t a1, struct s_143e9c3d0_2 *a2, void *a3)
         }
     }
     v11 = (struct s_1451a42f0_0 *)sub_140c275f0(v1->f0x270_64, 0x75ce946a9cd108ad);
-    if (v11 == NULL) {
+    if (__builtin_expect(!!(v11 == NULL), 0)) {
         return 0;
     }
     sub_140c27880((void *)v1 + 584, local_50, &local_60);
@@ -146,9 +146,9 @@ L_b16:
         if (v26 >= v12->f0xc_32) {
             return v19;
         }
+        v30 = (void *)v24 + v24->f0x10_32 * (uint32_t)v26;
         v28 = v12->f0x10_64 + v27;
         v29 = v26 + 1;
-        v30 = (void *)v24 + v24->f0x10_32 * (uint32_t)v26;
         *(uint64_u *)(v30 + 40) = *(uint64_u *)v28;
         *(uint8_t *)(v30 + 48) = *(uint8_t *)(v28 + 8);
         *(uint32_u *)(v30 + 52) = *(uint32_u *)(v28 + 36);

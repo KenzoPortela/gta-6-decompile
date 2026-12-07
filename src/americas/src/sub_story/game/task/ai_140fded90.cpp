@@ -21,8 +21,8 @@ struct class_1466b03a0 *class_1466b03a0::ctor(struct s_140fdecc0_1 *a2, uint32_t
     sub_140fdeea0(((struct s_140fdeea0_0 *)(((char *)((void *)this)) + 648)));
     this->f0x2c8_64 = 0;
     this->f0x2cd_64 = 0;
-    this->f0x2f0_64 = 0x3ecccccdbf800000;
     this->f0x2f8_32 = 0xbf800000;
+    this->f0x2f0_64 = 0x3ecccccdbf800000;
     this->f0x2fc_8 = this->f0x2fc_8 & 0x80;
     this->f0x300_64 = 0x3ecccccdbf800000;
     this->f0x308_32 = 0xbf800000;
@@ -35,7 +35,7 @@ struct class_1466b03a0 *class_1466b03a0::ctor(struct s_140fdecc0_1 *a2, uint32_t
     if ((*(uint8_t *)&g_14a955050 & 4) == 0) {
         v1 = atomic_or64((uint64_t)&g_14a955050, 4);
     }
-    if ((*(uint8_t *)&g_14a9550d0 & 4) == 0) {
+    if (__builtin_expect(!!((*(uint8_t *)&g_14a9550d0 & 4) == 0), 0)) {
         v2 = atomic_or64((uint64_t)&g_14a9550d0, 4);
     }
     return this;

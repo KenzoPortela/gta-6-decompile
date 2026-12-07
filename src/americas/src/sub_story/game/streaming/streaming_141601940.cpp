@@ -25,7 +25,7 @@ void class_1461b6df0::vf19(uint32_t a2)
 {
     uint64_t v1, v2, v3;
 
-    if (a2 > 8) {
+    if (__builtin_expect(!!(a2 > 8), 1)) {
         this->f0x80_32 = a2;
         return;
     }

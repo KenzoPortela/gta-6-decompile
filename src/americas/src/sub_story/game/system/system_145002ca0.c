@@ -10,14 +10,14 @@ int32_t sub_145002ca0(struct s_145002ca0_0 *a1)
     uint32_t v1, v2, v3;
 
     v1 = a1->f0x48_32;
-    if ((v1 & 0x1fffffff) != 0) {
+    if (__builtin_expect(!!((v1 & 0x1fffffff) != 0), 1)) {
         rax = sub_144e3ee00(v1);
         if ((uint8_t)rax == 0) {
             return 0;
         }
     }
     v2 = a1->f0x4c_32;
-    if ((v2 & 0x1fffffff) != 0) {
+    if (__builtin_expect(!!((v2 & 0x1fffffff) != 0), 1)) {
         rax = sub_144e3ee00(v2);
         if ((uint8_t)rax == 0) {
             return 0;

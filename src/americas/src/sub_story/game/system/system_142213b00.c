@@ -16,7 +16,7 @@ void sub_142213b00(struct s_142213b00_0 *a1)
 uint64_t sub_142213b10(struct s_142213b10_0 *a1, uint64_t a2)
 {
     if (a1->f0x10_64 != 0) {
-        if (a1->f0x28_64 == 0) {
+        if (__builtin_expect(!!(a1->f0x28_64 == 0), 0)) {
             a1->f0x28_64 = a2;
             return sub_1455ddd30();
         }
@@ -50,7 +50,7 @@ void sub_142213b60(struct s_142213b60_0 *a1)
     }
     v2 = v1->f0x8_64;
     v3 = sub_142213bc0(v1, 0);
-    if (a1->f0x10_64 != 0) {
+    if (__builtin_expect(!!(a1->f0x10_64 != 0), 1)) {
         sub_142213b00(a1);
         if ((uint32_t)v3 == 0x8000000a || v2 != 0) {
             sub_1455ddcd4(a1->f0x10_64);

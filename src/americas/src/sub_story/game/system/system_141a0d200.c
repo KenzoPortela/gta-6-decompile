@@ -15,7 +15,7 @@ int32_t sub_141a0d200(struct s_141a0d200_0 *a1)
     v2 = *(uint64_u *)&g_14abce178;
     v3 = (struct s_141a0d200_33 *)v1->f0x0_64;
     local_10 = (uint64_t)v3;
-    if (((v2 + 0x1fffff >= (uint64_t)v3) & (v2 <= (uint64_t)v3)) == 1) {
+    if (__builtin_expect(!!(((v2 + 0x1fffff >= (uint64_t)v3) & (v2 <= (uint64_t)v3)) == 1), 0)) {
         v4 = *(uint64_u *)&g_14abce1e8;
         v5 = (uint64_t)&local_10 - v4;
         if (((v5 > 0xffffff) | ((uint64_t)&local_10 < v4)) == 0) {
@@ -38,7 +38,7 @@ int32_t sub_141a0d290(void *a1, uint32_t a2)
 
     v1 = a2 == -1 ? NULL : a1;
     v2 = VCALL(v1, 49)(v1);
-    if ((uint8_t)v2 == 255) {
+    if (__builtin_expect(!!((uint8_t)v2 == 255), 0)) {
         v3 = 255;
     } else {
         VCALL(v1, 9)(v1, local_28, (uint32_t)v2);

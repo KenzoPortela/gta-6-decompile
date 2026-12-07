@@ -12,7 +12,7 @@ uint64_t class_1462fd890::vf12()
 
     v1 = self->f0x47_8;
     v2 = self->f0x38_64;
-    if (v2 == 0 || v1 < 0) {
+    if (__builtin_expect(!!(v2 == 0 || v1 < 0), 0)) {
         v2 = v1 < 0 ? (uint64_t)&self->f0x38_64 : (v2 != 0 ? v2 : (uint64_t)&g_14678d1bb);
     }
     return v2;

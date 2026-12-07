@@ -13,7 +13,7 @@ int32_t sub_1412f1610(struct s_1412f1610_0 *a1, uint32_t a2)
 
     v1 = a1->f0x14c_32;
     v2 = v1 - 1;
-    if (v2 < 0) {
+    if (__builtin_expect(!!(v2 < 0), 1)) {
         return v1;
     }
     if (a2 == 0) {

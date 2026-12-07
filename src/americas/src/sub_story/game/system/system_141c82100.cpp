@@ -23,7 +23,7 @@ void class_1467305e0::dtor()
     v4 = ((char *)((void *)v1)) + 16;
     v5 = v3 + (v2 == -1);
     do {
-        if (*(uint64_u *)v4 != -2) {
+        if (__builtin_expect(!!(*(uint64_u *)v4 != -2), 0)) {
             *(uint64_u *)v4 = 0xfffffffffffffffe;
         }
         v4 = ((char *)(v4)) + 16;

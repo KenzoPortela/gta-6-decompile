@@ -5,7 +5,7 @@
 
 void *sub_14240b2e0(void *a1, int32_t a2, void *a3)
 {
-    if (a2 != 1204175240) {
+    if (__builtin_expect(!!(a2 != 1204175240), 0)) {
         return sub_140ca69e0(a1, (uint32_t)a2, a3);
     }
     *(uint32_u *)a3 = 12;

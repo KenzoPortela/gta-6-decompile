@@ -23,7 +23,7 @@ uint64_t sub_1414906f0(void *a1, uint64_t a2, uint32_t a3, struct class_14650fd5
 {
     uint64_t v1, v2, v6, v7, v8, v9, v12;
     uint32_t v3, v11;
-    uint8_t v4, v14;
+    int8_t v4, v14;
     struct s_1414906f0_32 *v5;
     bool v10;
     void *v13;
@@ -35,7 +35,7 @@ uint64_t sub_1414906f0(void *a1, uint64_t a2, uint32_t a3, struct class_14650fd5
     if (v3 != 0) {
         v4 = *(uint8_t *)(g_14abbf3ff + v1);
         if (v4 != 255) {
-            if (*(uint16_u *)(*(uint64_u *)(g_14abbf3d0 + v1) + ((uint64_t)(v3 * (a3 & 0x1ffff) + v4) << 1)) != 0xffff) {
+            if (__builtin_expect(!!(*(uint16_u *)(*(uint64_u *)(g_14abbf3d0 + v1) + ((uint64_t)(v3 * (a3 & 0x1ffff) + v4) << 1)) != 0xffff), 0)) {
                 if (*(uint64_u *)(*(uint64_u *)(g_14abbf3e0 + v1) + ((uint32_t)v4 << 4)) != 0) {
                     a4 = NULL;
                     return (uint64_t)a4;
@@ -52,7 +52,7 @@ uint64_t sub_1414906f0(void *a1, uint64_t a2, uint32_t a3, struct class_14650fd5
             v8 = (*(uint32_u *)(v5->f0x28_64 + v7) & 0x1ffff) | (v6 & 0xffffffff00000000);
             v9 = atomic_cas64((uint64_t)&v5->f0x20_64, v6, v8);
             v10 = v6 == v9;
-            if (v6 == v9) {
+            if (__builtin_expect(!!(v6 == v9), 0)) {
                 v11 = atomic_add32((uint64_t)&v5->f0x10_32, 1);
                 v12 = v5->f0x28_64 + v7;
                 *(uint32_u *)v12 = *(uint32_u *)v12 | v5->f0x30_32;
@@ -136,7 +136,7 @@ uint64_t class_14650fd50::vf1()
         v5 = sub_141490970(this, *(uint64_u *)(*(uint64_u *)(v1 + 32) + 96));
         v4 = (v5 & 0xffffffffffffff00) | *(uint8_t *)v2;
     }
-    if ((uint8_t)v4 != 3) {
+    if (__builtin_expect(!!((uint8_t)v4 != 3), 1)) {
         return v4;
     }
     v4 = *(uint64_u *)(sub_144e59150(*(uint32_u *)(v1 + 156)) + 88);
@@ -154,7 +154,7 @@ int32_t sub_141490970(struct s_1403dd960_0 *a1, uint64_t a2)
     uint64_t v2;
 
     v1 = (struct s_141490970_32 *)sub_140233a50(a2);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = 0;
     } else {
         v2 = (__clobbered_r8 & 0xffffffffffffff00) | v1->f0x13a_8;

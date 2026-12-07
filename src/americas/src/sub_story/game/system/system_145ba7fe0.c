@@ -49,8 +49,8 @@ void sub_145ba7fe0(void)
             v3 = (uint64_t)v2 * 284;
             v4 = (v3 + 15) & 0xfffffffffffffff0;
             __chkstk();
-            v1 = (uint64_t)local_68 - v4;
             v5 = *(ptr_u *)&g_14aaf41c8;
+            v1 = (uint64_t)local_68 - v4;
             v6 = 0;
             v7 = v1;
             do {
@@ -77,8 +77,8 @@ void sub_145ba7fe0(void)
             v10 = ((uint64_t)v9 << 3) + ((uint64_t)v9 << 5);
             v11 = (v10 + 15) & 0xfffffffffffffff0;
             __chkstk();
-            v1 = v1 - v11;
             v12 = *(ptr_u *)&g_14aaf41d8;
+            v1 = v1 - v11;
             v13 = 0;
             v14 = v1;
             do {
@@ -165,7 +165,7 @@ int32_t sub_145ba82f0(uint32_t a1)
     v3 = 0;
     while (*(uint32_u *)*(uint64_u *)(v2 + (v3 << 3)) != a1) {
         v3 = v3 + 1;
-        if (v1 == v3) {
+        if (__builtin_expect(!!(v1 == v3), 0)) {
             return 0xffffffff;
         }
     }
@@ -206,8 +206,8 @@ void sub_145ba8430(struct s_145ba8430_0 *a1, struct s_145ba8430_1 *a2)
 {
     float v1, v2;
 
-    v1 = a2->f0x1c_f32;
     *(v256_u *)a1 = *(v256_u *)a2;
+    v1 = a2->f0x1c_f32;
     a1->f0x20_f32 = f32_max_x86(0.0f, a2->f0x20_f32 - v1);
     v2 = a2->f0x24_f32;
     a1->f0x24_f32 = v2;

@@ -12,7 +12,7 @@ uint64_t class_146719230__vf63(uint64_t a1, uint64_t a2, void *a3)
     uint32_t v8, v15;
 
     v1 = (struct s_144fc5b90_32 *)VCALL(a3, 1)(a3);
-    if (a2 == 0) {
+    if (__builtin_expect(!!(a2 == 0), 0)) {
         v2 = (struct s_144fc5b90_33 *)v1;
     } else {
         v2 = (struct s_144fc5b90_33 *)v1;
@@ -59,7 +59,7 @@ uint64_t class_146719230__vf63(uint64_t a1, uint64_t a2, void *a3)
         v17 = (void *)v11 + v16;
         if (v2 == v17 || v2->f0x0_32 != 0xa5434114) goto continue_b17;
         v2 = (struct s_144fc5b90_33 *)v2->f0x8_64;
-        if (v2 != NULL) {
+        if (__builtin_expect(!!(v2 != NULL), 0)) {
             v2 = (struct s_144fc5b90_33 *)((fn_t)v2->f0x8_64)(v16, v17, v12, v13);
         }
     continue_b17:

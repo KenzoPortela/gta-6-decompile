@@ -37,7 +37,7 @@ int32_t class_14650b8f0__vf5(uint64_t a1, struct s_141534b50_1 *a2)
     v5 = *(uint32_u *)(sub_140a22d30(v1, v2) + 156);
     v6 = sub_144e71090(v5);
     v7 = (rbx & 0xffffffffffffff00) | 1;
-    if ((uint8_t)v6 != 0) {
+    if (__builtin_expect(!!((uint8_t)v6 != 0), 0)) {
         return v7;
     }
     v8 = *(uint32_u *)(sub_140a22d30(v1, v2) + 156);
@@ -50,7 +50,7 @@ int32_t class_14650b8f0__vf5(uint64_t a1, struct s_141534b50_1 *a2)
     v9 = (void *)v4 + 768;
     sub_140004b40(v9);
     v10 = v4->f0x2fc_32;
-    if (v10 < 1) {
+    if (__builtin_expect(!!(v10 < 1), 0)) {
         sub_144d9dab0(v9);
     } else {
         v11 = (void *)v4 + 440;

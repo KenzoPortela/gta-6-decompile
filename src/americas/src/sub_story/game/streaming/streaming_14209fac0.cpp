@@ -7,7 +7,7 @@
 
 void class_14655ce30::vf15()
 {
-    int32_t v1;
+    uint32_t v1;
     uint64_t v2, v3;
     struct s_14209fac0_32 *v4;
 
@@ -23,7 +23,7 @@ void class_14655ce30::vf15()
         if (v2 >= this->f0x10_32) goto continue_b6;
         v3 = v2 << 3;
         v4 = ((struct s_14003d350_38 *)(*(ptr_u *)(this->f0x8_64 + v3)));
-        if (v4 != NULL && v4->f0x30_8 == 6) {
+        if (__builtin_expect(!!(v4 != NULL && v4->f0x30_8 == 6), 0)) {
             this->vt->vf17__purecall(this, v4);
             *(uint64_u *)(this->f0x8_64 + v3) = 0;
             *(uint8_t *)&g_1498f14c8 = 0;

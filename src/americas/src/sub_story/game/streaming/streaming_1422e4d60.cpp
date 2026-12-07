@@ -45,8 +45,8 @@ int32_t sub_1422e4d80(void *a1, void *a2)
             ((struct class_1461ab4b0 *)((struct class_1461ab4b0 *)local_128))->ctor(v3, ((uint64_t)(&local_154)), ((struct s_140063cc0_0 *)(local_130)));
             VCALL(a2, 14)(a2, &local_148);
             VCALL(local_128, 14)(local_128, &local_150);
-            v5 = local_148;
             local_140 = local_150;
+            v5 = local_148;
             local_138 = v5;
             v2 = ((uint32_t (*)(FD_ANYARGS))VCALL(a2, 23))(a2, local_128, 2, &local_140, &local_138, 0);
         }

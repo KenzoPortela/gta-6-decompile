@@ -12,7 +12,7 @@ void sub_14013d370(void *a1, struct s_142571130_0 *a2)
 
     v1 = a1 + 96;
     sub_1410a54f0(v1, &local_28);
-    if ((~(uint8_t)movemask32x4(v_fcmp_olt32x4(local_28 & u128(0x7fffffff7fffffff, 0x7fffffff7fffffff), u128(0x7f8000007f800000, 0x7f8000007f800000))) & 7) == 0) {
+    if (__builtin_expect(!!((~(uint8_t)movemask32x4(v_fcmp_olt32x4(local_28 & u128(0x7fffffff7fffffff, 0x7fffffff7fffffff), u128(0x7f8000007f800000, 0x7f8000007f800000))) & 7) == 0), 0)) {
         sub_1410a54f0(v1, a2); return;
     }
     *(uint128_t *)a2 = 0;

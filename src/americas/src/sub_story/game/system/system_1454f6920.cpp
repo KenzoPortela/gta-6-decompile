@@ -11,7 +11,7 @@ void class_1465b8540::vf5()
 
     v1 = this->f0x78_32;
     v2 = (void *)this->f0x80_64;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         v3 = 0;
     } else {
         v4 = v2;

@@ -15,7 +15,7 @@ void *sub_1432ee8d0(struct s_1432ee8d0_0 *a1, uint32_t a2, void *a3)
     struct s_1432ee8d0_32 *v23;
 
     v1 = a1->f0x30_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return (void *)a1->f0x28_64;
     }
     v2 = (void *)a1->f0x38_64;

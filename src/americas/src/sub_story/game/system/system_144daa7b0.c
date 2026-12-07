@@ -38,7 +38,7 @@ int8_t sub_144daa840(uint32_t a1, void *a2, uint64_t a3)
     void *v2;
     uint64_t v3;
 
-    if (((a1 == 0) | (a3 == 0)) != 0) {
+    if (__builtin_expect(!!(((a1 == 0) | (a3 == 0)) != 0), 1)) {
         return 0;
     }
     v1 = 0;

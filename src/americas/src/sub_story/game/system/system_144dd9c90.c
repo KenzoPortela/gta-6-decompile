@@ -33,9 +33,9 @@ void *sub_144dd9c90(struct s_144dd9c90_0 *a1, uint32_t a2)
         v4 = (struct s_144dd9c90_32 *)(v7 ? (uint64_t)v4 : (uint64_t)v6 + 8);
     } while ((int64_t)v3 > 0);
     if ((uint64_t)v4 != (uint64_t)v2 + ((uint64_t)v1 << 3) && v4->f0x0_32 == a2) {
-        v8 = *(ptr_u *)&g_14758fc30;
         v9 = v4->f0x4_16;
-        if ((~*(uint32_u *)(v8->f0x28_64 + ((uint64_t)v9 << 2)) & v8->f0x30_32) == 0) {
+        v8 = *(ptr_u *)&g_14758fc30;
+        if (__builtin_expect(!!((~*(uint32_u *)(v8->f0x28_64 + ((uint64_t)v9 << 2)) & v8->f0x30_32) == 0), 1)) {
             return (void *)(v9 * v8->f0x8_32 + v8->f0x0_64);
         }
     }

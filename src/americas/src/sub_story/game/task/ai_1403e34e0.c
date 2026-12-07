@@ -5,7 +5,7 @@
 
 uint64_t sub_1403e34e0(struct s_1403e34e0_0 *a1, uint32_t a2)
 {
-    uint32_t v1, v4, v10;
+    int32_t v1, v4, v10;
     uint64_t v2, v3, v5, v6, v8, v9, v12;
     bool v7, v14;
     uint16_t v11, v13;
@@ -31,7 +31,7 @@ uint64_t sub_1403e34e0(struct s_1403e34e0_0 *a1, uint32_t a2)
     v9 = a1->f0xc0_64;
     v10 = a1->f0xcc_32;
     v11 = ((uint32_t)v2 + v4 - (uint32_t)v9) / v10;
-    if (v11 == 0xffff) {
+    if (__builtin_expect(!!(v11 == 0xffff), 0)) {
         __trap("bp");
     }
     if (v9 != 0) {

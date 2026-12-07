@@ -222,7 +222,7 @@ struct s_1401bd1f0_0 *sub_142c1f740(void)
     struct s_1401bd1f0_0 *v1;
 
     v1 = (struct s_1401bd1f0_0 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(288, 8);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_1401bd1f0(v1, 0, 0);
         *(uint128_u *)(((char *)((void *)v1)) + 16) = 0;
         sub_145aab440(((struct s_145aab440_0 *)(((char *)((void *)v1)) + 32)));
@@ -232,7 +232,7 @@ struct s_1401bd1f0_0 *sub_142c1f740(void)
 
 void sub_142c1f790(uint64_t a1, struct s_1401bd1f0_0 *a2)
 {
-    if (a2 != NULL) {
+    if (__builtin_expect(!!(a2 != NULL), 0)) {
         sub_1401bd1f0(a2, 0, 0);
         *(uint128_u *)(((char *)((void *)a2)) + 16) = 0;
         sub_145aab440(((struct s_145aab440_0 *)(((char *)((void *)a2)) + 32))); return;

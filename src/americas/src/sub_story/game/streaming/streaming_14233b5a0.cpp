@@ -104,12 +104,12 @@ uint64_t class_1461b6a70::vf8(struct class_1463178b0 *a2)
 
     a2->vt->vf1(a2, local_130);
     v1 = *(uint32_u *)local_130;
-    if (v1 == this->f0x40_32) {
+    if (__builtin_expect(!!(v1 == this->f0x40_32), 0)) {
         v2 = sub_1458c3d80((__clobbered_rcx & 0xffffffffffffff00) | this->f0x50_8, this->f0x51_8);
         if ((uint8_t)v2 != 0) {
             *(ptr_u *)local_160 = (void *)&g_1461cbe70;
-            *(uint32_u *)&local_150[24] = 0;
             *(ptr_u *)&local_160[8] = a2;
+            *(uint32_u *)&local_150[24] = 0;
             sub_145414e30(((struct s_140003730_35 *)(local_150)), local_160);
             v3 = *(uint64_u *)&g_14ab56e38;
             *(uint16_u *)local_128 = 0;

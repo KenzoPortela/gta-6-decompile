@@ -6,7 +6,7 @@ void sub_142b320b0(void *a1, void *a2)
 {
     uint32_t v1;
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 0)) {
         v1 = 0;
     } else {
         v1 = *(uint32_u *)a1;

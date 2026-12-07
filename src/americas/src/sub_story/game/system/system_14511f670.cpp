@@ -52,7 +52,7 @@ int8_t sub_14511f6e0(uint64_t a1, void *a2, uint32_t a3)
             v9 = ((char *)(a2)) + (uint64_t)v8 * 144;
             v10 = *(uint128_t *)v9;
             v11 = movemask8x16(v_eq8x16(v10, v_shuffle8x16(v6, v6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
-            if (v11 != 0) {
+            if (__builtin_expect(!!(v11 != 0), 0)) {
                 v12 = (uint16_t)v11;
                 for (;;) {
                     v13 = ctz32(v12);
@@ -119,7 +119,7 @@ int8_t sub_14511f6e0(uint64_t a1, void *a2, uint32_t a3)
         }
     }
     v15 = (uint64_t)(v1 >> 4) * 144 + ((uint64_t)(v1 & 0xf) << 3);
-    if (v15 != (uint64_t)((uint32_t)a1 << 4) * 9) {
+    if (__builtin_expect(!!(v15 != (uint64_t)((uint32_t)a1 << 4) * 9), 0)) {
         v16 = v15 + 16;
         v17 = *(uint16_u *)(((char *)(a2)) + v16 + 4) != 0;
     } else {
