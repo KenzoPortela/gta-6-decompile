@@ -108,14 +108,14 @@ def score_tu(path, addrs, flags):
     tag = f"t{addrs[0]:x}"
     t0 = time.time()
     data = None
-    for rnd in range(10):
+    for rnd in range(40):
         cur = list(lines)
         for name in failed:
             if name in spans:
                 s, e = spans[name]
                 for i in range(s, e):
                     cur[i] = ""
-        data, err = compile_text("\n".join(cur), tmp, tag, flags, is_cpp(path))
+        data, err = compile_text("\n".join(cur), tmp, tag, flags + ["-ferror-limit=0"], is_cpp(path))
         if data is not None:
             break
         new = False
@@ -135,6 +135,9 @@ def score_tu(path, addrs, flags):
             failed[owner] = err_snippet(err, m)
             new = True
         if header_err or not new:
+            if changed:
+                with open(os.path.join(SRC, path), "w") as f:
+                    f.write("\n".join(lines))
             out = []
             for a in addrs:
                 n = meta[a][0]
@@ -146,7 +149,7 @@ def score_tu(path, addrs, flags):
             f.write("\n".join(lines))
     if data is None:
         return [{"addr": a, "ok": False, "score": 0.0, "exact": False, "tu": path,
-                 "error": failed.get(meta[a][0]) or "still failing after 10 repair rounds: " + err[-1200:]} for a in addrs]
+                 "error": failed.get(meta[a][0]) or "still failing after 40 repair rounds: " + err[-1200:]} for a in addrs]
     obj = coff.Coff(data)
     out = []
     for a in addrs:
