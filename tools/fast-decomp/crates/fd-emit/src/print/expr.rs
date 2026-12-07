@@ -2078,6 +2078,16 @@ impl Printer<'_> {
                 self.float_literal(imm, bits);
                 continue;
             }
+            // The low 32 or 64 bits of a vector argument register a callee reads as a `float`
+            // or `double`: the same bits as one (never a numeric conversion of an integer).
+            if arg.reg != NO_REG
+                && self.input.abi.vec_args.contains(&arg.reg)
+                && matches!(ast.ty(arg.value).bits(), 32 | 64)
+                && self.repr(arg.value) != Repr::F
+            {
+                self.expr(arg.value, Want::F, Ctx::NONE);
+                continue;
+            }
             // A zero extension needs no cast: the operand's exact value is the same (a `double`
             // in the low lane of a vector register is passed as a `double`).
             match ast.expr(arg.value) {
