@@ -11,7 +11,7 @@ struct class_1463e9660 *sub_1432ca1f0(void)
     struct class_1463e9660 *v1;
 
     v1 = (struct class_1463e9660 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(112, 16);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v1->vt = (void *)&g_1463e9660;
         v1->f0x8_32 = 0;
         sub_145a2e760((void *)v1 + 16);

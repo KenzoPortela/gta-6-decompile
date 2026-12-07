@@ -32,7 +32,7 @@ void sub_145ab5220(struct s_145ab5220_0 *a1, uint128_t a2, uint32_t a3)
 
     v1 = *(float_u *)(sub_140388c40(a1) + 60) > 0.0f;
     v2 = sub_140388c40(a1);
-    if (((uint8_t)a3 & 0x20) != 0) {
+    if (__builtin_expect(!!(((uint8_t)a3 & 0x20) != 0), 1)) {
         v3 = (void *)(v2 + 56);
     } else {
         v3 = (void *)(v2 + ((uint64_t)v1 << 2) + 56);

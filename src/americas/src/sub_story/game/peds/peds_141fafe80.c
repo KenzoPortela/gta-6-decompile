@@ -13,7 +13,7 @@ void *sub_141fafe80(struct class_1462f89e0 *a1)
     struct s_141fafe80_33 *v2;
 
     v1 = (struct s_141fafe80_32 *)sub_144fdec90(a1);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v2 = (struct s_141fafe80_33 *)sub_144dd7540(v1->f0x9c_32);
         if (v2 != NULL) {
             return (void *)v2->f0x898_64;

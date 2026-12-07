@@ -17,14 +17,14 @@ int8_t sub_142071660(struct s_142071660_0 *a1, struct s_144e9fea0_0 *a2, void *a
     float v7;
     uint128_t local_38;
 
-    if ((a1->f0x1b_8 & 8) == 0) {
+    if (__builtin_expect(!!((a1->f0x1b_8 & 8) == 0), 1)) {
         return 0;
     }
     v1 = a5;
     sub_144e9fea0(a2, a1, &local_38);
     v2 = *(ptr_u *)a3;
     v3 = (void *)v2 + 352;
-    if ((v1 & 1) == 0 || (a1->f0x18_32 & 0x10000000) == 0) {
+    if (__builtin_expect(!!((v1 & 1) == 0 || (a1->f0x18_32 & 0x10000000) == 0), 1)) {
         v4 = local_38;
         v5 = v2->f0x660_32;
         if (v5 < 1) {

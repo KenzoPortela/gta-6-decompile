@@ -14,7 +14,7 @@ int32_t sub_14060ab30(struct s_14060ab30_0 *a1, uint128_t a2)
     float v5, v6, v7, v8;
 
     v1 = a1->f0x14_32;
-    if (v1 < 1) {
+    if (__builtin_expect(!!(v1 < 1), 1)) {
         return v1;
     }
     v2 = (void *)a1 + 79;

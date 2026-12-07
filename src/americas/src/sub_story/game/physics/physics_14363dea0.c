@@ -16,7 +16,7 @@ uint64_t sub_14363dea0(void *a1, struct s_14363dea0_1 *a2, uint32_t a3, uint32_t
 
     v1 = a5;
     v2 = (struct s_14363dea0_32 *)sub_144f96a30(a2->f0x80_64);
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 0)) {
         return (uint64_t)v2;
     }
     v3 = (struct s_14363dea0_33 *)v2->f0x18_64;

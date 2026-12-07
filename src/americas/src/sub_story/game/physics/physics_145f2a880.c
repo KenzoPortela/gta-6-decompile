@@ -23,7 +23,7 @@ void sub_145f2a880(struct s_145f2a880_0 *a1, uint32_t a2, uint32_t a3)
             if (v3 == v4) break;
         }
     }
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_144d9c130(v1);
     }
     a1->f0xa_16 = a2;

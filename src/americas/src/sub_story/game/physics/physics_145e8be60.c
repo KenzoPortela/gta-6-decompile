@@ -14,7 +14,7 @@ int32_t sub_145e8be60(uint64_t a1)
     uint32_t v4;
 
     v1 = (struct s_145e8be60_32 *)sub_1400bf810(a1, 0, 0);
-    if (v1 == NULL || (v1->f0x99_8 & 7) != 5) {
+    if (__builtin_expect(!!(v1 == NULL || (v1->f0x99_8 & 7) != 5), 1)) {
         return 0;
     }
     v2 = (struct s_145e8be60_33 *)v1->f0xf8_64;

@@ -27,7 +27,7 @@ void *sub_144ed8850(void *a1, uint128_t a2, uint8_t a3)
             v9 = v_fadd32x4(v_shuffle32x4(v8, v8, 0, 2, 4, 6), v_shuffle32x4(v8, v8, 1, 3, 5, 7));
             v10 = (uint8_t)((uint32_t)v_fcmp_olt32x4(v9, a2) & (uint32_t)v_fcmp_olt32x4(v9, v2)) & 1;
             v3 = v10 != 0 ? (uint32_t)v4 : (uint32_t)v3;
-            if (v10 != 0) {
+            if (__builtin_expect(!!(v10 != 0), 0)) {
                 v2 = v9;
             }
         continue_b14:
@@ -53,12 +53,12 @@ void *sub_144ed8850(void *a1, uint128_t a2, uint8_t a3)
         v18 = v_fadd32x4(v_shuffle32x4(v17, v17, 0, 2, 4, 6), v_shuffle32x4(v17, v17, 1, 3, 5, 7));
         v19 = (uint8_t)((uint32_t)v_fcmp_olt32x4(v18, a2) & (uint32_t)v_fcmp_olt32x4(v18, v12)) & 1;
         v3 = v19 != 0 ? (uint32_t)v13 : (uint32_t)v3;
-        if (v19 != 0) {
+        if (__builtin_expect(!!(v19 != 0), 0)) {
             v12 = v18;
         }
     continue_b3:
-        v11 = v11 + 3184;
         v13 = v13 + 1;
+        v11 = v11 + 3184;
     } while (v13 != 128);
     return (void *)(uint64_t)(v3 != -1 ? (int64_t)v3 * 3184 + 5538070592 : 0);
 }

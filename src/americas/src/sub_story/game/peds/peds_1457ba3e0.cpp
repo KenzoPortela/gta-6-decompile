@@ -18,7 +18,7 @@ uint64_t class_146638320::vf2(uint32_t a2, struct class_146568df0 *a3)
 
     v1 = ((char *)((void *)self)) + 32;
     sub_14515adb0(((struct s_140004b40_0 *)(v1)));
-    if (a3 == NULL) {
+    if (__builtin_expect(!!(a3 == NULL), 0)) {
         v2 = atomic_add32((uint64_t)&self->f0x40_32, 0xffffffff);
         sub_1457ba460(((char *)((void *)self)) + 24, a2);
     } else {
@@ -42,7 +42,7 @@ void sub_1457ba460(void *a1, int32_t a2)
     struct s_14503e5b0_0 *v12;
 
     v1 = ((struct s_140007b80_0 *)(*(ptr_u *)a1));
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return;
     }
     v2 = a2 & v1->f0x8_64;
@@ -56,11 +56,11 @@ void sub_1457ba460(void *a1, int32_t a2)
     v7 = v2;
     v8 = 0xffffffffffffffff;
     for (;;) {
-        if (v7 != v2) {
+        if (__builtin_expect(!!(v7 != v2), 1)) {
             v9 = v4->f0x0_64;
         } else {
-            v9 = v4->f0x0_64;
             v10 = (struct s_1457ba460_34 *)v4->f0x10_64;
+            v9 = v4->f0x0_64;
             if (v10->f0x10_32 == (uint32_t)a2) {
                 if (v2 != v6) {
                     *(uint64_u *)(((char *)(v5)) + v8 * 24) = v9;
@@ -75,7 +75,7 @@ void sub_1457ba460(void *a1, int32_t a2)
                     v4->f0x0_64 = 0xfffffffffffffffe;
                     *(uint128_u *)v4 = *(uint128_u *)v11;
                     v12 = (struct s_14503e5b0_0 *)v11->f0x10_64;
-                    if (v12 == NULL) {
+                    if (__builtin_expect(!!(v12 == NULL), 0)) {
                         v13 = 0;
                     } else {
                         sub_14503e5b0(v12);

@@ -13,7 +13,7 @@ uint64_t class_1465cea00::vf3(struct s_140210fd0_1 *a2, struct s_1442bbb30_2 *a3
     uint8_t v1, v4;
     uint16_t v2;
     struct s_1442bbb30_32 *v3;
-    uint32_t v5, v7, v9, v11, v14, v15, v18;
+    int32_t v5, v7, v9, v11, v14, v15, v18;
     struct s_1442bbb30_33 *v6;
     int32_t v8;
     void *v10, *v13, *v16, *v17, *v19, *v22;
@@ -28,7 +28,7 @@ uint64_t class_1465cea00::vf3(struct s_140210fd0_1 *a2, struct s_1442bbb30_2 *a3
         v6 = NULL;
     } else {
         v6 = (struct s_1442bbb30_33 *)sub_1403e2080(v3->f0x9c_32);
-        if (v6 == NULL) {
+        if (__builtin_expect(!!(v6 == NULL), 0)) {
             v5 = 0;
             v3 = (struct s_1442bbb30_32 *)v6;
             v6 = NULL;
@@ -100,7 +100,7 @@ uint64_t class_1465cea00::vf3(struct s_140210fd0_1 *a2, struct s_1442bbb30_2 *a3
         return (uint64_t)v3;
     }
     v3 = (struct s_1442bbb30_32 *)v6->f0x28_64;
-    if (v3 != NULL && *(uint32_u *)v3 != 0) {
+    if (__builtin_expect(!!(v3 != NULL && *(uint32_u *)v3 != 0), 1)) {
         if (*(uint32_u *)(((char *)((void *)v3)) + 4) != 0) {
             a3->f0x200_32 = 1;
             a3->f0x1d0_32 = *(uint32_u *)v3;

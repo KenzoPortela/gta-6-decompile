@@ -19,15 +19,15 @@ int8_t sub_141900f40(struct s_141900f40_0 *a1, struct s_141900f40_1 *a2)
     void *v2, *v3;
     uint64_t v4;
 
-    if (a2->f0x0_64 != a1->f0x0_64) {
+    if (__builtin_expect(!!(a2->f0x0_64 != a1->f0x0_64), 0)) {
         v1 = 0;
     } else {
-        if ((a2->f0x14_8 & 4) != 0) {
+        if (__builtin_expect(!!((a2->f0x14_8 & 4) != 0), 0)) {
             v2 = (void *)a2->f0x28_64;
         } else {
             v2 = (void *)a2 + 40;
         }
-        if ((a1->f0x14_8 & 4) != 0) {
+        if (__builtin_expect(!!((a1->f0x14_8 & 4) != 0), 0)) {
             v3 = (void *)a1->f0x28_64;
         } else {
             v3 = (void *)a1 + 40;

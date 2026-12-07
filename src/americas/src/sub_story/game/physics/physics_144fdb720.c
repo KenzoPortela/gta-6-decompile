@@ -15,7 +15,7 @@ void sub_144fdb720(struct s_144fdb720_0 *a1, uint32_t a2)
     uint8_t v7;
 
     v1 = a1->f0x60_32;
-    if ((uint8_t)sub_14501bbd0(v1, a1->f0xb0_8) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_14501bbd0(v1, a1->f0xb0_8) == 0), 1)) {
         return;
     }
     v2 = (uint64_t)v1 & 0x1ffff;

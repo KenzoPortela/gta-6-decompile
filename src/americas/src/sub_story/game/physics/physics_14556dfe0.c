@@ -16,7 +16,7 @@ void sub_14556dfe0(void *a1)
     struct s_14556dfe0_32 *v10;
     struct s_14556dfe0_33 *v11;
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 0)) {
         return;
     }
     v1 = a1 + 432;
@@ -55,7 +55,7 @@ void sub_14556dfe0(void *a1)
             v5 = *(ptr_u *)v4;
         }
         *(uint32_u *)v6 = 0;
-        if (((v5 == NULL) | ((uint64_t)v1 - 56 == (uint64_t)v5)) == 0) {
+        if (__builtin_expect(!!(((v5 == NULL) | ((uint64_t)v1 - 56 == (uint64_t)v5)) == 0), 0)) {
             sub_144d9c130(v5);
         }
         v1 = v1 - 72;

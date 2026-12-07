@@ -11,7 +11,7 @@ int32_t sub_142dbebc0(struct s_142dbebc0_0 *a1)
     uint64_t v2;
 
     v1 = *(uint32_u *)((a1->f0x8_64 & 0xfffffffffffffff0) + 156);
-    if ((uint8_t)sub_144e52850(v1) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_144e52850(v1) != 0), 1)) {
         return 0;
     }
     if ((uint8_t)sub_144e725b0(v1) != 0) {

@@ -52,7 +52,7 @@ void sub_1454ba260(struct s_1454ba260_0 *a1)
     do {
         if (v7 != NULL) {
             v7 = (struct s_1454ba260_32 *)v7->f0x38_64;
-            if (v7 == NULL) {
+            if (__builtin_expect(!!(v7 == NULL), 0)) {
                 v9 = a1->f0x1a18_32;
                 v10 = v8 + 1;
                 if (v10 < v9) {
@@ -72,7 +72,7 @@ void sub_1454ba260(struct s_1454ba260_0 *a1)
             }
         }
         v13 = v5->f0xc_32;
-        if (v13 != 0) {
+        if (__builtin_expect(!!(v13 != 0), 0)) {
             v14 = 0;
             v15 = v13;
             do {
@@ -150,7 +150,7 @@ int32_t sub_1454ba460(void *a1)
     }
     if (*(uint8_t *)(a1 + 333) != 1 || (*(uint8_t *)(a1 + 328) & 0x20) != 0) {
         if ((*(uint8_t *)(a1 + 48) & 0x7c) == 0) {
-            if ((uint8_t)sub_145311e80(a1 + 32) == 0) {
+            if (__builtin_expect(!!((uint8_t)sub_145311e80(a1 + 32) == 0), 1)) {
                 return v1;
             }
         }

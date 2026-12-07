@@ -74,11 +74,11 @@ uint64_t sub_140d7fce0(struct s_140d7fce0_0 *a1)
     if (a1->f0x8_32 == 0) {
         return 0;
     }
-    if (a1->f0xc_32 == 0) {
+    if (__builtin_expect(!!(a1->f0xc_32 == 0), 1)) {
         return 0;
     }
     v1 = (void *)sub_140d7fe10(a1);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         return (uint64_t)v1;
     }
     sub_140004b40(&g_148968198);
@@ -97,7 +97,7 @@ uint64_t sub_140d7fce0(struct s_140d7fce0_0 *a1)
             v6 = v4 + (uint64_t)v5 * 12;
             if (*(uint32_u *)v6 == v2) break;
             v7 = *(uint32_u *)(v6 + 8);
-            if (v7 == -1) {
+            if (__builtin_expect(!!(v7 == -1), 0)) {
                 v1 = NULL;
                 sub_144d9dab0(&g_148968198);
                 return (uint64_t)v1;
@@ -127,19 +127,19 @@ uint64_t sub_140d7fce0(struct s_140d7fce0_0 *a1)
 
 uint64_t sub_140d7fe10(struct s_140d7fe10_0 *a1)
 {
-    uint32_t v1, v3;
+    int32_t v1, v3;
     uint64_t v2, v5;
     void *v4;
 
     v1 = *(uint32_u *)&g_1499a9fa4;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         v2 = 0;
     } else {
         v3 = a1->f0xc_32;
         v4 = *(ptr_u *)&g_1499a9fa8;
         v5 = v1;
         do {
-            if (*(uint32_u *)v4 == v3) {
+            if (__builtin_expect(!!(*(uint32_u *)v4 == v3), 1)) {
                 *(uint32_u *)(v4 + 4) = (uint32_t)sub_144db65a0() + 3;
                 return (uint64_t)v4 + 8;
             }
@@ -177,7 +177,7 @@ void sub_140d7fe60(struct s_140d7fe60_0 *a1, void *a2, uint128_t a3, float a4, u
         v11 = sub_144e8f130(a3, 0.0f, a1->f0x1c_32);
         v12 = *(uint64_u *)v4;
         v13 = *(uint64_u *)(v4 + 8);
-        if (v12 == 0) {
+        if (__builtin_expect(!!(v12 == 0), 0)) {
             local_68 = v8;
             ((fn_t)v13)(&local_68, v5, v9, v11, v10);
         } else {
@@ -193,7 +193,7 @@ int8_t sub_140d7ffa0(void *a1)
     uint32_t local_14;
 
     sub_144f16940(a1, &local_14);
-    if ((~local_14 & 0xfffffff) == 0) {
+    if (__builtin_expect(!!((~local_14 & 0xfffffff) == 0), 0)) {
         return 1;
     }
     return sub_144e7ac10(a1);
@@ -210,7 +210,7 @@ void sub_140d7ffe0(struct s_140d7ffe0_0 *a1, void *a2)
         return;
     }
     sub_144f16940(a2, &local_20);
-    if ((~local_20 & 0xfffffff) != 0) {
+    if (__builtin_expect(!!((~local_20 & 0xfffffff) != 0), 1)) {
         return;
     }
     v1 = a1->f0xc_32;

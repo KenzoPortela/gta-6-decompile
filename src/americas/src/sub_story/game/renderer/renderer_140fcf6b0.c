@@ -136,7 +136,7 @@ void *sub_140fcf960(void *a1, uint64_t a2)
 void sub_140fcf970(uint32_t a1)
 {
     struct s_140fcf970_32 *v1, *v27;
-    uint32_t v2, v3, v24, v28, v29, v30;
+    int32_t v2, v3, v24, v28, v29, v30;
     uint64_t v4, v6, v11, v15, v16, v18, v20, v21, v26, v31;
     uint128_t v5, v9;
     v256_t v7, v8, v10, v13, v14, v17, v19, v22, v23;
@@ -213,7 +213,7 @@ void sub_140fcf970(uint32_t a1)
         v30 = ((v29 >> 13) ^ v29) * 0xc2b2ae35;
         v31 = ((v30 >> 16) ^ v30) & v24;
         v32 = (struct s_140fcf970_33 *)(v4 + (v31 << 4));
-        if (v32->f0x0_32 != 0) {
+        if (__builtin_expect(!!(v32->f0x0_32 != 0), 0)) {
             for (;;) {
                 v31 = (uint32_t)(((v31 << 4) + (uint64_t)v25 - v4) >> 4) & v24;
                 v32 = (struct s_140fcf970_33 *)(v4 + (v31 << 4));

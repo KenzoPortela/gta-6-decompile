@@ -11,7 +11,7 @@ int8_t sub_141fc29b0(uint32_t a1)
 {
     struct s_141fc29b0_32 *v1;
 
-    if (a1 == 0) {
+    if (__builtin_expect(!!(a1 == 0), 1)) {
         return 1;
     }
     v1 = *(ptr_u *)&g_14a922f90;

@@ -31,7 +31,7 @@ void sub_141ab0690(struct s_141ab0690_0 *a1, struct s_141ab0690_1 *a2, uint8_t a
     if (v1 == NULL) {
         return;
     }
-    if (a3 != 0) {
+    if (__builtin_expect(!!(a3 != 0), 0)) {
         v2 = v1->f0x0_32;
         v3 = v1->f0x4_32 + 1;
         v1->f0x4_32 = v3;
@@ -72,7 +72,7 @@ uint64_t sub_141ab0790(struct s_141ab0790_0 *a1)
         if (v4 == NULL) {
             v3 = 0;
         } else {
-            if (((uint8_t (*)(FD_ANYARGS))VCALL(v4, 23))(v4)   != 0) {
+            if (__builtin_expect(!!(((uint8_t (*)(FD_ANYARGS))VCALL(v4, 23))(v4)   != 0), 0)) {
                 return VCALL(v4, 24)(v4);
             }
             v3 = 0;
@@ -146,7 +146,7 @@ void *sub_141ab0950(void *a1, uint32_t a2, struct s_141ab0950_2 *a3)
         local_3c = v3;
         v6 = ((struct s_141ab0950_32 *)(*(ptr_u *)(((char *)(a1)) + ((uint64_t)((uint32_t)sub_144dd1900(&local_3c, 4, (uint32_t)v5) % a2) << 3))));
         for (;;) {
-            if (v6 == NULL) {
+            if (__builtin_expect(!!(v6 == NULL), 1)) {
                 v1 = NULL;
                 break;
             }

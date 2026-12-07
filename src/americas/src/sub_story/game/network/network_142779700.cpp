@@ -15,7 +15,7 @@ void class_1462eb300::vf2(struct s_1400f9670_36 *a2)
     uint128_t v6, v10, v23, v33;
 
     v1 = a2->f0x90_32;
-    if (v1 == 496) {
+    if (__builtin_expect(!!(v1 == 496), 1)) {
         sub_143e45490();
     } else {
         if (v1 != 459) {
@@ -29,8 +29,8 @@ void class_1462eb300::vf2(struct s_1400f9670_36 *a2)
             return;
         }
         v4 = *(ptr_u *)&g_14ab56a10;
-        v5 = v3 - 1;
         v6 = (uint8_t)v2 & 0x7f;
+        v5 = v3 - 1;
         v7 = (uint32_t)v2 >> 7;
         for (;;) {
             v8 = v7 & v5;
@@ -59,7 +59,7 @@ void class_1462eb300::vf2(struct s_1400f9670_36 *a2)
                         v23 = *(uint128_t *)v22;
                         v24 = movemask8x16(v_select8x16(v23, v_neg8x16(v23), v23) & v_ne8x16(v23, 0));
                         v25 = v24 == 0 ? 16 : ctz32(v24);
-                        if (v16 != v17) {
+                        if (__builtin_expect(!!(v16 != v17), 1)) {
                             if (v25 == 0) break;
                             v26 = v19 + 0x1ffffff;
                             v27 = ((char *)(v22)) + 16;

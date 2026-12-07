@@ -17,7 +17,7 @@ uint128_t class_1462a9160::vf75(void *a2, uint8_t a3, uint8_t a4)
         *(uint128_t *)local_38 = v_shuffle32x4(0, *(uint128_u *)local_38, 0, 1, 6, 7);
         v1 = v_shuffle32x4(v1, 0, 4, 5, 2, 3);
     }
-    if (a3 != 0) {
+    if (__builtin_expect(!!(a3 != 0), 0)) {
         *(uint32_u *)&local_38[8] = 0;
         v1 = v_shuffle32x4(v1, 0, 0, 1, 6, 3);
     }

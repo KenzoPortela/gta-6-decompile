@@ -158,7 +158,7 @@ void sub_144895e00(struct s_144895e00_0 *a1, void *a2, uint64_t a3, uint128_t a4
         v4 = *(ptr_u *)(a1->f0x8_64 + 104);
         if (v4 != NULL) {
             sub_140d858d0(v4, v3);
-            if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 66))(a1)   == 0) {
+            if (__builtin_expect(!!(((uint8_t (*)(FD_ANYARGS))VCALL(a1, 66))(a1)   == 0), 0)) {
                 sub_145bdf1a0(a1, (void *)v2 + 24); return;
             }
         }

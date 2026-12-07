@@ -25,10 +25,10 @@ void sub_1430c7b80(struct s_1430c7b80_0 *a1)
     v1 = *(ptr_u *)local_38;
     v2 = *(uint32_u *)&local_38[8];
     v3 = v1->f0x1c_32 & 0x7fffffff;
-    if (((v2 >= *(int32_u *)&local_38[16]) & (v2 < v3)) != 0) {
+    if (__builtin_expect(!!(((v2 >= *(int32_u *)&local_38[16]) & (v2 < v3)) != 0), 1)) {
         v4 = v1->f0x20_64;
         v5 = (uint64_t)&v1->f0x20_64 + v4;
-        if (((v5 == 0) | (v4 == 1)) == 0) {
+        if (__builtin_expect(!!(((v5 == 0) | (v4 == 1)) == 0), 0)) {
             v6 = (int32_t)(v2 + *(uint32_u *)&local_38[12]);
             v7 = v6 / (uint32_t)v3;
             if ((int32_t)v7 != v7) __trap("de");

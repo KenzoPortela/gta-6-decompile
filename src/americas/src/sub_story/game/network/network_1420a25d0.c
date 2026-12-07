@@ -19,7 +19,7 @@ void sub_1420a25d0(struct s_1420a25d0_0 *a1, struct s_1420a25d0_1 *a2)
         v4 = (v1 > 1 ? v1 >> 1 : 1) + v1;
         v3 = sub_144d9c140(8, ((uint64_t)v4 << 3) + ((uint64_t)v4 << 4));
         v5 = a1->f0x4c_32;
-        if (v5 != 0) {
+        if (__builtin_expect(!!(v5 != 0), 0)) {
             v6 = (void *)a1->f0x50_64;
             v7 = ((uint64_t)v5 << 3) + ((uint64_t)v5 << 4);
             v8 = v6 + 16;
@@ -44,7 +44,7 @@ void sub_1420a25d0(struct s_1420a25d0_0 *a1, struct s_1420a25d0_1 *a2)
             } while (v7 != v12);
         }
         v14 = a1->f0x50_64;
-        if (v14 != 0) {
+        if (__builtin_expect(!!(v14 != 0), 0)) {
             sub_144d9c130(v14);
         }
         a1->f0x50_64 = v3;
@@ -54,7 +54,7 @@ void sub_1420a25d0(struct s_1420a25d0_0 *a1, struct s_1420a25d0_1 *a2)
     v15 = v2 + 1;
     a1->f0x4c_32 = v15;
     v16 = (void *)(v3 + (uint64_t)(uint32_t)v2 * 24);
-    if (v3 == 0) {
+    if (__builtin_expect(!!(v3 == 0), 0)) {
         v17 = *(ptr_u *)(v16 + 16);
     } else {
         *(uint64_u *)(v16 + 16) = 0;
@@ -70,7 +70,7 @@ void sub_1420a25d0(struct s_1420a25d0_0 *a1, struct s_1420a25d0_1 *a2)
         VCALL(v18, 1)(v18, v15);
         v17 = *(ptr_u *)(v16 + 16);
     }
-    if (v17 != NULL) {
+    if (__builtin_expect(!!(v17 != NULL), 0)) {
         VCALL(v17, 2)(v17);
     }
     *(ptr_u *)(v16 + 16) = v18;

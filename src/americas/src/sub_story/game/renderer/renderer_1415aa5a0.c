@@ -25,13 +25,13 @@ int32_t sub_1415aa5a0(struct s_1415aa5a0_0 *a1, uint8_t a2)
 
 void sub_1415aa600(struct s_1415aa600_0 *a1)
 {
-    uint32_t v1, v5;
+    int32_t v1, v5;
     struct s_1415aa600_32 *v2;
     uint64_t v3, v4, v7;
     void *v6, *v8;
 
     v1 = a1->f0xdc_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return;
     }
     v2 = (struct s_1415aa600_32 *)a1->f0xe0_64;

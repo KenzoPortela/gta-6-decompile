@@ -18,7 +18,7 @@ void class_1465e3740__vf13(uint64_t a1, void *a2)
     if (v2 != NULL) {
         v2->f0x144_32 = 0;
         v3 = v2->f0x148_64;
-        if (v3 != 0) {
+        if (__builtin_expect(!!(v3 != 0), 0)) {
             sub_144d9c130(v3);
         }
         v2->f0x148_64 = 0;

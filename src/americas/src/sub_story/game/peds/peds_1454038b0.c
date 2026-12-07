@@ -10,7 +10,7 @@ int32_t sub_1454038b0(void *a1, int32_t a2)
     uint32_t v2;
 
     v1 = (struct s_1454038b0_32 *)sub_14509acd0(a1, (uint32_t)a2);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = 1;
     } else {
         v2 = v1->f0x1b_8;

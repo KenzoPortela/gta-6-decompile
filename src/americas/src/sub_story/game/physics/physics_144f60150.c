@@ -16,7 +16,7 @@ int32_t sub_144f60150(struct s_144f60150_0 *a1)
         return (v1 & 0xffffffffffffff00) | 1;
     }
     v2 = (struct s_144f60150_32 *)a1->f0x20_64;
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 0)) {
         v3 = 0;
     } else {
         v3 = v2->f0x60_64;

@@ -10,7 +10,7 @@
 void sub_1453c2680(uint32_t a1)
 {
     struct s_1453c2680_32 *v1;
-    int16_t v2;
+    uint16_t v2;
     uint32_t v3, v12;
     int64_t v4;
     void *v5, *v6, *v8, *v11;
@@ -19,7 +19,7 @@ void sub_1453c2680(uint32_t a1)
     struct s_1453c2680_33 *v10;
 
     v1 = (struct s_1453c2680_32 *)sub_145162130(a1);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return;
     }
     v2 = v1->f0x54_16;

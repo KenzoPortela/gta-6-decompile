@@ -106,8 +106,8 @@ struct class_1463df640 *class_1463df640::ctor()
     this->f0x460_32 = 0;
     this->f0x470_32 = 0;
     *(uint128_t *)(((char *)((void *)this)) + 1056) = 0;
-    this->f0x430_64 = 0;
     this->f0x100_32 = 0x589d7b2f;
+    this->f0x430_64 = 0;
     this->f0x148_32 = 0x13416fdd;
     this->f0x158_64 = 0x412da64517c4679b;
     *(uint128_t *)(((char *)((void *)this)) + 448) = 0;

@@ -11,7 +11,7 @@ struct class_14671a100 *sub_144ca1b20(void)
     struct class_14671a100 *v1;
 
     v1 = (struct class_14671a100 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(32, 8);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         ((struct class_146719ff0 *)((struct class_146719ff0 *)v1))->ctor();
         v1->vt = ((struct class_14671a100_vtbl *)((void *)&g_14671a100));
     }
@@ -20,7 +20,7 @@ struct class_14671a100 *sub_144ca1b20(void)
 
 void sub_144ca1b60(uint64_t a1, struct class_14671a100 *a2)
 {
-    if (a2 != NULL) {
+    if (__builtin_expect(!!(a2 != NULL), 0)) {
         ((struct class_146719ff0 *)((struct class_146719ff0 *)a2))->ctor();
         a2->vt = ((struct class_14671a100_vtbl *)((void *)&g_14671a100));
     }

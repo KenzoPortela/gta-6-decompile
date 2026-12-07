@@ -86,7 +86,7 @@ void sub_1422afb40(struct s_1422afb40_0 *a1, uint32_t a2)
         sub_140cab230((void *)a1 + 0xa0770);
         sub_1427f90a0((void *)a1 + 0xa0830);
     }
-    if (((uint8_t)a2 & 4) != 0) {
+    if (__builtin_expect(!!(((uint8_t)a2 & 4) != 0), 0)) {
         sub_1422afd10();
         sub_140cab5f0((void *)a1 + 0x89b38);
         sub_1423971e0((void *)a1 + 0x89f20);

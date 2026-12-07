@@ -13,8 +13,8 @@ void *sub_14496e310(struct s_14496e310_0 *a1)
     void *v5;
     uint8_t local_30[24];
 
-    v1 = *(uint64_u *)&g_14abce178;
     v2 = *(ptr_u *)a1->f0x0_64;
+    v1 = *(uint64_u *)&g_14abce178;
     *(ptr_u *)local_30 = v2;
     if (((v1 + 0x1fffff >= (uint64_t)v2) & (v1 <= (uint64_t)v2)) == 1) {
         v3 = *(uint64_u *)&g_14abce1e8;

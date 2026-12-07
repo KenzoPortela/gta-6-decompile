@@ -54,7 +54,7 @@ void *sub_1432c1540(uint32_t a1)
         v10 = *(uint32_u *)v9;
         if ((v10 == 0 ? (uint64_t)v10 : (uint64_t)v5 + v10) == (uint64_t)v1) break;
         v8 = v8 + 4;
-        if (v6 == v8) {
+        if (__builtin_expect(!!(v6 == v8), 1)) {
             return ((void *)(VCALL(v1, 0)(v1, 1)));
         }
     }

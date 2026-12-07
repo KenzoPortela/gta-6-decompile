@@ -39,7 +39,7 @@ void sub_1423e6e70(struct s_1423e6e70_0 *a1, struct s_1423e6e70_1 *a2, void *a3,
 
     v1 = (struct s_1423e6e70_33 *)a6;
     v2 = (struct s_1423e6e70_32 *)a5;
-    if (*(int32_u *)a4 < 1) {
+    if (__builtin_expect(!!(*(int32_u *)a4 < 1), 0)) {
         v3 = 0;
     } else {
         v4 = v2->f0x760_32;
@@ -101,7 +101,7 @@ void sub_1423e6e70(struct s_1423e6e70_0 *a1, struct s_1423e6e70_1 *a2, void *a3,
             __unknown("unlifted vpermd",   u128(0x100000001, 0x0),   v_eq32x4(v37 & v8, 0) | v_eq32x4(v14 & v36, 0) | (v_sgt32x4(v36, v31) | v_eq32x4(v13 & v36, 0)) | (v_eq32x4(v36 & u128(0x4000000040000000, 0x4000000040000000), 0) & v40),   u128(0x300000003, 0x200000002),   0,   &v41,   &v42);
             v43 = v38 + (v34 << 3);
             v44 = or256(and256(v6, concat256_128(v41, v42)), *(v256_u *)v43);
-            if (eq1_256(and256(not256(v44), v6), v256(0, 0, 0, 0))) {
+            if (__builtin_expect(!!(eq1_256(and256(not256(v44), v6), v256(0, 0, 0, 0))), 1)) {
                 v45 = trunc128_256(v44);
                 v46 = extract128_256(v44, 128);
             } else {
@@ -132,7 +132,7 @@ void sub_1423e6e70(struct s_1423e6e70_0 *a1, struct s_1423e6e70_1 *a2, void *a3,
                     v31 = v_eq32x4(v58, v58);
                     v48 = v47 & ((v_eq32x4(v55, 0) | v_eq32x4(v55, u128(0x50000000500000, 0x50000000500000)) | (v31 ^ v40)) & v_eq32x4(*(uint128_u *)(a2->f0x30_64 + v49) & u128(0x400000004000, 0x400000004000), 0)) & (v_fcmp_ugt32x4(v_fmuladd32x4(v65, v65, v_fmuladd32x4(v60, v60, v_fmul32x4(v62, v62))), v_fmul32x4(v67, v67)) | (v_fcmp_ugt32x4(0, v59) | v_fcmp_ugt32x4(0, v58)) | (v_fcmp_ole32x4(v_fmuladd32x4(v64, v64, v_fmuladd32x4(v61, v61, v_fmul32x4(v63, v63))), v_fmul32x4(v66, v66)) & v_fcmp_ole32x4(0, v66)));
                 }
-                if (v48 == 0) {
+                if (__builtin_expect(!!(v48 == 0), 0)) {
                     v45 = trunc128_256(v44);
                     v46 = extract128_256(v44, 128);
                 } else {
@@ -144,7 +144,7 @@ void sub_1423e6e70(struct s_1423e6e70_0 *a1, struct s_1423e6e70_1 *a2, void *a3,
             }
             v71 = concat256_128(v46, v45);
             *(v256_t *)v43 = v71;
-            if (ne1_256(and256(not256(v71), v6), v256(0, 0, 0, 0))) {
+            if (__builtin_expect(!!(ne1_256(and256(not256(v71), v6), v256(0, 0, 0, 0))), 0)) {
                 v72 = (uint32_t)v3;
                 v73 = *(uint32_u *)a3;
                 v74 = v72 << 2;
@@ -182,8 +182,8 @@ void sub_1423e6e70(struct s_1423e6e70_0 *a1, struct s_1423e6e70_1 *a2, void *a3,
     }
     *(uint32_u *)a3 = v3;
     v82 = (uint32_t)v3 + 3;
-    *(uint32_u *)a4 = v82 >> 2;
     v83 = (uint32_t)v82 & 0xfffffffc;
+    *(uint32_u *)a4 = v82 >> 2;
     v84 = *(uint32_u *)a3;
     if (v84 < v83) {
         v85 = ~v84;

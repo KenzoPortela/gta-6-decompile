@@ -71,7 +71,7 @@ int8_t sub_140a6e550(void)
 {
     uint32_t v1;
 
-    if ((uint8_t)sub_1451ed070() == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_1451ed070() == 0), 1)) {
         return 0;
     }
     v1 = *(uint32_u *)&g_1476d4a40;

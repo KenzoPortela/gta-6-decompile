@@ -63,7 +63,7 @@ void sub_141fcf220(struct s_141fcf220_0 *a1, uint32_t a2)
         v21 = a1->f0x0_32 - 1;
         v22 = (uint32_t)v19 & v21;
         v23 = (void *)v20 + v22 * 24;
-        if (v23->f0x0_64 != 0) {
+        if (__builtin_expect(!!(v23->f0x0_64 != 0), 0)) {
             v24 = (void *)v20 + 24;
             for (;;) {
                 v22 = ((uint32_t)(((uint64_t)v24 + v22 * 24 - (uint64_t)v20) >> 3) * 0xaaaaaaab) & v21;

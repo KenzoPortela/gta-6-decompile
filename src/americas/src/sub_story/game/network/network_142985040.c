@@ -57,8 +57,8 @@ int32_t sub_142985040(uint32_t a1, struct s_144e90590_1 *a2, uint32_t a3, void *
             if (a2 == NULL) {
                 *(uint64_u *)local_98 = 0x3f800000;
                 *(uint64_u *)&local_98[8] = 0;
-                *(uint64_u *)&local_98[16] = 0x3f80000000000000;
                 *(uint64_u *)&local_98[24] = 0;
+                *(uint64_u *)&local_98[16] = 0x3f80000000000000;
                 *(uint64_u *)&local_98[32] = 0;
                 *(uint64_u *)&local_98[40] = 0x3f800000;
                 *(uint128_t *)&local_98[48] = 0;
@@ -97,7 +97,7 @@ void *sub_142985260(void)
     uint8_t v9;
     bool v10;
 
-    if (*(uint8_t *)&g_147bbccc8 != 1) {
+    if (__builtin_expect(!!(*(uint8_t *)&g_147bbccc8 != 1), 0)) {
         return NULL;
     }
     v1 = *(ptr_u *)&g_147bbccc0;

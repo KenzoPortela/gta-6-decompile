@@ -52,7 +52,7 @@ void sub_1420b0dd0(struct s_1420b0dd0_0 *a1, uint32_t a2, uint64_t a3)
     if (v15 != 0) {
         sub_144d9c130(v15);
     }
-    a1->f0x8_64 = v2;
     a1->f0x0_32 = a2;
+    a1->f0x8_64 = v2;
     return;
 }

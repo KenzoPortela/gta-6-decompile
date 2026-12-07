@@ -18,7 +18,7 @@ void sub_14249e1a0(void)
         }
     }
     v2 = *(uint16_u *)&g_147612c92;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         sub_145bb9000(*(uint64_u *)&g_147612c88, v2); return;
     }
     return;

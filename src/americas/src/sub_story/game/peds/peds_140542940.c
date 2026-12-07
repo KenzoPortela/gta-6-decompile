@@ -25,7 +25,7 @@ uint64_t sub_140542940(struct s_140542940_0 *a1)
         v4 = (struct s_140542940_34 *)v3->f0x13b0_64;
     }
     v5 = (struct s_140542940_35 *)v1->f0x1d98_64;
-    if ((v5 != NULL && v5->f0x20_32 == 0x2312ac07) || v4 == NULL) {
+    if (__builtin_expect(!!((v5 != NULL && v5->f0x20_32 == 0x2312ac07) || v4 == NULL), 1)) {
         return 0;
     }
     if (v1->f0x62be_8 < 2) {

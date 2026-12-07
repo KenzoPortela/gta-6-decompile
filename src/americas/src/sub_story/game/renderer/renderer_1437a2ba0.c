@@ -26,7 +26,7 @@ void sub_1437a2ba0(void)
 
     sub_1437a2c70();
     v1 = *(ptr_u *)&g_148fe3c70;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         *(uint64_u *)&g_148fe3c70 = 0;
         return;
     }

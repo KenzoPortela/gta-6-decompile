@@ -18,10 +18,10 @@ uint64_t sub_14205d8c0(struct s_14205d8c0_0 *a1)
     v2 = *(uint32_u *)(v1 + 156);
     v3 = (struct s_14205d8c0_32 *)sub_144dd1230(v2);
     v4 = (struct s_14205d8c0_33 *)sub_144f80af0(v2);
-    if (v3 == NULL || v4 == NULL) {
+    if (__builtin_expect(!!(v3 == NULL || v4 == NULL), 0)) {
         return 0;
     }
-    if ((v3->f0x10_8 & 1) == 0) {
+    if (__builtin_expect(!!((v3->f0x10_8 & 1) == 0), 1)) {
         return 0;
     }
     if (v4->f0x688_f32 > 0.0f && *(uint8_t *)(v1 + 250) != 10 && (int8_t)v4->f0x7e8_8 >= 0) {

@@ -27,7 +27,7 @@ void sub_144da60c0(struct s_144da60c0_0 *a1, uint8_t a2, uint32_t a3)
         v2 = *(uint64_u *)(a1->f0x0_64 + 24);
         v1 = (v2 & 0xffffffffffffff00) | (uint8_t)!((v2 >> ((uint64_t)a2 & 0x3f)) & 1);
     }
-    if (a3 == 0) {
+    if (__builtin_expect(!!(a3 == 0), 1)) {
         v3 = v1;
         v4 = 0;
     } else {

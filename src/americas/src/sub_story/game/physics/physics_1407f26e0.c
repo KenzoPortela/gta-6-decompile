@@ -13,7 +13,7 @@ void *sub_1407f26e0(uint8_t a1, uint32_t a2)
     uint128_t v11, v15;
     struct s_1407f26e0_34 *v20;
 
-    if (a1 != 2) {
+    if (__builtin_expect(!!(a1 != 2), 1)) {
         return NULL;
     }
     v1 = (struct s_1407f26e0_32 *)sub_144fe37f0(a2);

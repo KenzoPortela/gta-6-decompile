@@ -12,15 +12,15 @@ void sub_144e6c030(void *a1, void *a2, void *a3, void *a4, uint64_t a5)
     uint128_t v7, v8, v9, v10, v12, v13, v14, v15, v16, v19, v23;
 
     v1 = (struct s_144e6c030_35 *)a5;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v2 = v1;
     } else {
-        if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+        if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
             sub_1455db994();
         }
         v3 = *(uint64_u *)*(uint64_t __seg_gs *)0x58 + 4792;
         v1 = *(ptr_u *)v3;
-        if (v1 == NULL) {
+        if (__builtin_expect(!!(v1 == NULL), 0)) {
             if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
                 sub_1455db994();
                 v1 = *(ptr_u *)v3;
@@ -35,7 +35,7 @@ void sub_144e6c030(void *a1, void *a2, void *a3, void *a4, uint64_t a5)
     v4 = v1->f0x6d0_f32;
     v5 = v1->f0x6d4_f32;
     v6 = v5 - v4;
-    if (v1->f0x714_8 != 1) {
+    if (__builtin_expect(!!(v1->f0x714_8 != 1), 0)) {
         v7 = *(uint128_t *)((void *)v1 + 1360);
         v8 = v_fmul32x4(v_fsub32x4(v_shuffle32x4(v7, v7, 1, 2, 6, 7), v_shuffle32x4(v7, v7, 0, 3, 6, 7)), u128(0x3f0000003f000000, 0x3f0000003f000000));
         v9 = (uint128_t)as_u32(v4);

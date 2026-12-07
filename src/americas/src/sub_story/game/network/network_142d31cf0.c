@@ -21,7 +21,7 @@ void sub_142d31cf0(struct s_142d31cf0_0 *a1, uint32_t a2, uint32_t a3)
         v7 = 0;
         do {
             v8 = v4 + v7;
-            if (v8 != NULL) {
+            if (__builtin_expect(!!(v8 != NULL), 0)) {
                 v9 = v2 + v7;
                 v10 = *(v256_u *)v9;
                 v11 = *(v256_u *)(v9 + 32);

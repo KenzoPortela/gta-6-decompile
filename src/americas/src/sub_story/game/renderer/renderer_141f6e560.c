@@ -8,7 +8,7 @@ void sub_141f6e560(struct s_141f6e560_0 *a1, uint32_t a2)
 {
     uint64_t v1, v2;
 
-    if (a1->f0x0_32 >= a2) {
+    if (__builtin_expect(!!(a1->f0x0_32 >= a2), 1)) {
         return;
     }
     v1 = a1->f0x8_64;

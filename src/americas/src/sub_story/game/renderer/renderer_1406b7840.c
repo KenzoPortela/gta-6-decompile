@@ -12,7 +12,7 @@ void sub_1406b7840(struct s_1406b7840_0 *a1)
 
     v1 = (void *)a1->f0x10_64;
     v2 = a1->f0xc_32;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         v3 = (uint64_t)v2 << 3;
         v4 = 0;
         do {

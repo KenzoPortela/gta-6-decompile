@@ -163,8 +163,8 @@ void sub_1440d4a60(struct s_1440d4a60_0 *a1, uint128_t a2, uint64_t a3, uint32_t
             v57 = *(v256_u *)a3;
             v58 = *(v256_u *)(a3 + 16);
             *(ptr_u *)local_1c8 = local_1a8;
-            *(ptr_u *)&local_1c8[8] = (void *)sub_1440d5500;
             *(ptr_u *)&local_1c8[16] = (void *)sub_1424eb140;
+            *(ptr_u *)&local_1c8[8] = (void *)sub_1440d5500;
             *(v256_u *)&local_1a8[16] = v57;
             *(v256_u *)&local_1a8[32] = v58;
             *(uint8_t *)&local_1a8[64] = a4;
@@ -175,7 +175,7 @@ void sub_1440d4a60(struct s_1440d4a60_0 *a1, uint128_t a2, uint64_t a3, uint32_t
     }
     v61 = v1 + 156;
     v62 = (struct s_1440d4a60_34 *)sub_144da0df0(*(uint32_u *)v61);
-    if (v62 == NULL || (v62->f0x28_8 & 4) == 0) {
+    if (__builtin_expect(!!(v62 == NULL || (v62->f0x28_8 & 4) == 0), 1)) {
         v63 = (uint8_t)a4 | a5;
         sub_14506dc10(a1->f0x8_64, a1->f0xb5_8, local_1a8, a3);
         VCALL(v1, 46)(v1, local_1a8, v63, 0, (uint8_t)a4);
@@ -303,9 +303,9 @@ void sub_1440d4a60(struct s_1440d4a60_0 *a1, uint128_t a2, uint64_t a3, uint32_t
             if (v124 != NULL) {
                 if ((uint8_t)sub_144ff8b20(v124->f0x9c_32) != 0) {
                     *(ptr_u *)local_1a8 = local_1c8;
+                    *(ptr_u *)local_1c8 = v124;
                     *(ptr_u *)&local_1a8[8] = (void *)sub_1440d5660;
                     *(ptr_u *)&local_1a8[16] = (void *)sub_1401167b0;
-                    *(ptr_u *)local_1c8 = v124;
                     *(ptr_u *)&local_1a8[24] = (void *)sub_140004380;
                     sub_1402e5b80(6, local_1a8);
                     v121 = *(uint32_u *)v61;
@@ -360,7 +360,7 @@ uint64_t sub_1440d5500(struct s_1440d5500_0 *a1)
 
     v1 = (struct s_1440d5500_32 *)a1->f0x0_64;
     v2 = (struct s_140bdda10_0 *)sub_144faf160(v1->f0x9c_32);
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 1)) {
         v2 = (struct s_140bdda10_0 *)sub_140bdda10(v2, v1, (void *)a1 + 16, 0, a1->f0x40_8);
     }
     return (uint64_t)v2;
@@ -548,7 +548,7 @@ void sub_1440d56d0(uint64_t a1, uint8_t a2, struct s_1440d56d0_2 *a3, struct s_1
     v59 = v_shuffle32x4(v_fmul32x4(v58, v58), 0, 0, 1, 2, 7);
     v60 = v_fadd32x4(v_shuffle32x4(v59, v59, 0, 2, 4, 6), v_shuffle32x4(v59, v59, 1, 3, 5, 7));
     v61 = v_fadd32x4(v_shuffle32x4(v60, v60, 0, 2, 4, 6), v_shuffle32x4(v60, v60, 1, 3, 5, 7));
-    if ((v_fcmp_uge32x4(u128(0x421de9e7421de9e7, 0x421de9e7421de9e7), v61) & u128(0x8000000080000000, 0x8000000080000000)) == 0) {
+    if (__builtin_expect(!!((v_fcmp_uge32x4(u128(0x421de9e7421de9e7, 0x421de9e7421de9e7), v61) & u128(0x8000000080000000, 0x8000000080000000)) == 0), 0)) {
         v62 = rsqrtps(v61);
         v63 = v_fcmp_ole32x4(u128(0x80000000800000, 0x80000000800000), v61) & v_fmul32x4(v_fmuladd32x4(v_fmuladd32x4(v_fmul32x4(v_fmul32x4(v62, v62), v61), u128(0xbf000000bf000000, 0xbf000000bf000000), u128(0x3f0000003f000000, 0x3f0000003f000000)), v62, v62), v61);
         v64 = rcpps(v63);

@@ -19,7 +19,7 @@ void sub_1423ecb60(struct s_1423ecb60_0 *a1, struct s_1423ecb60_1 *a2, void *a3,
     uint32_t v10, v29, v83, v87;
     int64_t v36;
     void *v41, *v47, *v53, *v60, *v88, *v94, *v95;
-    int32_t v96, v97, v98;
+    uint32_t v96, v97, v98;
     uint128_t local_278;
     uint128_t local_268;
     uint128_t local_258;
@@ -47,7 +47,7 @@ void sub_1423ecb60(struct s_1423ecb60_0 *a1, struct s_1423ecb60_1 *a2, void *a3,
 
     v1 = (struct s_1423ecb60_33 *)a6;
     v2 = (struct s_1423ecb60_32 *)a5;
-    if (*(int32_u *)a4 < 1) {
+    if (__builtin_expect(!!(*(int32_u *)a4 < 1), 0)) {
         v3 = 0;
     } else {
         v4 = v2->f0x760_32;
@@ -123,7 +123,7 @@ void sub_1423ecb60(struct s_1423ecb60_0 *a1, struct s_1423ecb60_1 *a2, void *a3,
                 v50 = extract128_256(v48, 128);
             } else {
                 v51 = (v_eq32x4(v42, u128(0x9000000090000, 0x9000000090000)) ^ v34) | v32;
-                if (v51 == 0) {
+                if (__builtin_expect(!!(v51 == 0), 0)) {
                     v52 = 0;
                 } else {
                     v53 = (void *)a2->f0x68_64;
@@ -217,8 +217,8 @@ void sub_1423ecb60(struct s_1423ecb60_0 *a1, struct s_1423ecb60_1 *a2, void *a3,
     }
     *(uint32_u *)a3 = v3;
     v96 = (uint32_t)v3 + 3;
-    *(uint32_u *)a4 = v96 >> 2;
     v97 = (uint32_t)v96 & 0xfffffffc;
+    *(uint32_u *)a4 = v96 >> 2;
     v98 = *(uint32_u *)a3;
     if (v98 < v97) {
         memset(((int64_t)v98 << 3) + a1->f0xb0_64, ((uint64_t)a2 & 0xffffffffffffff00) | 255, ((uint64_t)(uint32_t)(~v98 + v97) << 3) + 8);

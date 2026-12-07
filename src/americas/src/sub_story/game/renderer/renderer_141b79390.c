@@ -9,7 +9,7 @@ void sub_141b79390(struct s_141b79390_0 *a1, uint32_t a2, uint32_t a3)
     struct s_141b79390_32 *v1, *v3, *v5, *v6;
     uint64_t v2, v4, v7, v12, v13, v15;
     uint16_t v8, v10;
-    uint32_t v9, v11;
+    int32_t v9, v11;
     struct s_141b79390_33 *v14;
     uint32_t local_74;
     uint64_t local_70;
@@ -20,12 +20,12 @@ void sub_141b79390(struct s_141b79390_0 *a1, uint32_t a2, uint32_t a3)
     v2 = (uint64_t)a2 * 3128;
     v3 = (struct s_141b79390_32 *)sub_144d9c140(8, v2);
     v4 = a3;
-    if (a3 != 0) {
+    if (__builtin_expect(!!(a3 != 0), 0)) {
         v5 = v3;
         v6 = v1;
         v7 = v4 * 3128;
         for (;;) {
-            if (v5 != NULL) {
+            if (__builtin_expect(!!(v5 != NULL), 1)) {
                 *(uint128_u *)v5 = *(uint128_u *)v6;
                 *(uint128_u *)((void *)v5 + 16) = *(uint128_u *)((void *)v6 + 16);
                 v5->f0x20_16 = 0;
@@ -70,7 +70,7 @@ void sub_141b79390(struct s_141b79390_0 *a1, uint32_t a2, uint32_t a3)
             v15 = v15 - 3128;
         } while (v15 != 0);
     }
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_144d9c130(v1);
     }
     a1->f0xa_16 = a2;

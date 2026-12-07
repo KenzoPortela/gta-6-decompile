@@ -48,14 +48,14 @@ void sub_140cba030(struct s_140cba030_0 *a1, void *a2, void *a3, void *a4, uint6
     v16 = v3->f0x0_32;
     v17 = *(uint128_t *)a2;
     v18 = *(uint64_u *)(*(uint64_u *)&g_14abbf348 + 40) + ((uint32_t)(uint16_t)v16 << 4);
-    if (*(uint16_u *)(v18 + 8) != (uint16_t)(v16 >> 16)) {
+    if (__builtin_expect(!!(*(uint16_u *)(v18 + 8) != (uint16_t)(v16 >> 16)), 0)) {
         v19 = 0;
         v20 = 0x3f800000;
         v21 = u128(0x3f800000, 0x0);
         v22 = 0x3f80000000000000;
     } else {
         v23 = *(ptr_u *)v18;
-        if (v23 == NULL) {
+        if (__builtin_expect(!!(v23 == NULL), 1)) {
             v19 = 0;
             v20 = 0x3f800000;
             v21 = u128(0x3f800000, 0x0);
@@ -74,9 +74,9 @@ void sub_140cba030(struct s_140cba030_0 *a1, void *a2, void *a3, void *a4, uint6
                 v28 = 0;
             } else {
                 v29 = v3->f0x4_16;
-                if (v29 != 0xfffe) {
+                if (__builtin_expect(!!(v29 != 0xfffe), 1)) {
                     v30 = (uint16_t)sub_1403dc2f0(v23, v29);
-                    if (v30 == 0xffff) {
+                    if (__builtin_expect(!!(v30 == 0xffff), 0)) {
                         v25 = 0x3f800000;
                         v26 = 0x3f80000000000000;
                         v27 = u128(0x3f800000, 0x0);

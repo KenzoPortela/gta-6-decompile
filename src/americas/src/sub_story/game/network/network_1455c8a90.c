@@ -14,8 +14,8 @@ void sub_1455c8a90(struct s_1455c8a90_0 *a1, uint16_t a2, void *a3, int32_t a4)
     v1 = (uint32_t)a4;
     v2 = (int64_t)a4 << 1;
     v3 = ((uint32_t)((uint64_t)a2 * 5) << 2) + a1->f0x3828_64;
-    v4 = a1->f0x3850_32;
     v5 = a1->f0x3854_32;
+    v4 = a1->f0x3850_32;
     for (;;) {
         v6 = v5 + v1;
         if (v6 > v4) {
@@ -30,7 +30,7 @@ void sub_1455c8a90(struct s_1455c8a90_0 *a1, uint16_t a2, void *a3, int32_t a4)
         if ((uint32_t)v5 == v10) {
             v13 = (uint64_t)(uint32_t)v12 << 1;
             v14 = (void *)(v13 + a1->f0x3858_64);
-            if (a4 != 1) {
+            if (__builtin_expect(!!(a4 != 1), 0)) {
                 if (a4 != 2) {
                     if (a4 != 4) {
                         memcpy(v14, a3, v2);

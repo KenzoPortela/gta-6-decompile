@@ -18,13 +18,13 @@ uint64_t sub_143989f30(struct s_143989f30_0 *a1, struct s_143989f30_1 *a2)
         return 0;
     }
     v1 = a2->f0xc_8;
-    if (v1 == 2) {
+    if (__builtin_expect(!!(v1 == 2), 1)) {
         return 0x3dd6477a;
     }
     if (v1 == 4) {
         v2 = a1->f0x1c8_32;
         v3 = v2 - 5 < 0xfffffffe ? (uint32_t)0x8969fe06 : 0xdd01e97e;
-        if (v2 <= 4 && v2 != 2) {
+        if (__builtin_expect(!!(v2 <= 4 && v2 != 2), 1)) {
             return v3;
         }
     }

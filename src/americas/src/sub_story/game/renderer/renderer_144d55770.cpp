@@ -33,7 +33,7 @@ void class_146747f10::vf11(uint32_t a2, struct s_140aa0d40_1 *a3)
         return;
     }
     v2 = as_f64(local_30);
-    if (v2 != 0.0) {
+    if (__builtin_expect(!!(v2 != 0.0), 0)) {
         this->f0x48_f64 = v2;
     }
     if (a2 < 3) {

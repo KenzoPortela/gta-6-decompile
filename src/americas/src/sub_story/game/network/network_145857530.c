@@ -36,7 +36,7 @@ void sub_145857580(uint32_t a1, struct s_144dc2c90_1 *a2)
     struct s_1402f1ec0_0 *v1;
 
     v1 = (struct s_1402f1ec0_0 *)sub_144dc2c90(a1, a2);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_1402f1ec0(v1); return;
     }
     return;
@@ -54,7 +54,7 @@ int8_t sub_1458575a0(struct class_1466cd260 *a1)
     uint8_t local_c8[56];
 
     v1 = (struct s_1458575a0_32 *)sub_141ba8f50(a1->f0x30_32, a1->f0x38_64);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return 0;
     }
     v2 = (struct s_1458575a0_33 *)sub_1406864e0(v1->f0x106_8);

@@ -16,7 +16,7 @@ void sub_1413b6320(struct s_1413b6320_0 *a1, struct class_14632faf0 *a2)
     if (a2 == NULL) {
         return;
     }
-    if ((a2->f0x231_8 & 2) != 0) {
+    if (__builtin_expect(!!((a2->f0x231_8 & 2) != 0), 0)) {
         a1->f0x248_8 = a1->f0x248_8 | 1;
     }
     v1 = sub_1413b63b0(a2);

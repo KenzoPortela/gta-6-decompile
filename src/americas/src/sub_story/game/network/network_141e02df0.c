@@ -25,8 +25,8 @@ void sub_141e02df0(struct class_146521850 *a1, void *a2)
             v6 = ((v5 >> 13) ^ v5) * 0xc2b2ae35;
             v7 = (v6 >> 16) ^ v6;
             v8 = *(ptr_u *)&g_149165b88;
-            v9 = (uint8_t)v7 & 0x7f;
             v10 = (v7 >> 7) & v4;
+            v9 = (uint8_t)v7 & 0x7f;
             for (;;) {
                 v11 = v8 + (uint64_t)v10 * 912;
                 v12 = *(uint128_t *)v11;
@@ -39,7 +39,7 @@ void sub_141e02df0(struct class_146521850 *a1, void *a2)
                         if (*(uint32_u *)(v14 + (uint64_t)v16 * 56) != v3) goto continue_141e02e96;
                         v17 = v1 << 4;
                         v18 = v16 | (v10 << 4);
-                        if (v18 == v17) {
+                        if (__builtin_expect(!!(v18 == v17), 1)) {
                             v19 = v17;
                         } else {
                             v20 = v18;

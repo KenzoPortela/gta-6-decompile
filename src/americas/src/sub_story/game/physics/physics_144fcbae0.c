@@ -63,7 +63,7 @@ uint64_t sub_144fcbc20(uint64_t a1, uint64_t a2, int32_t a3, uint64_t a4)
 
 int32_t sub_144fcbc40(struct s_144fcbc40_0 *a1, uint16_t a2, uint32_t a3)
 {
-    if ((uint8_t)sub_144eeb4c0(a1) == 0 || (~a1->f0xcc_32 & 0x3fffff) == 0 || (((uint16_t)a3 > 0xfffb) | (((uint8_t)a3 & 1) == 0)) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_144eeb4c0(a1) == 0 || (~a1->f0xcc_32 & 0x3fffff) == 0 || (((uint16_t)a3 > 0xfffb) | (((uint8_t)a3 & 1) == 0)) == 0), 1)) {
         return sub_144d9d7a0(a2, a3);
     }
     return 0;

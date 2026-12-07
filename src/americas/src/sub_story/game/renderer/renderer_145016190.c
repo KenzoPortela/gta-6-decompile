@@ -14,7 +14,7 @@ int8_t sub_145016190(void *a1)
     v2 = *(uint8_t *)(a1 + 25);
     v3 = *(uint8_t *)(a1 + 43);
     v4 = v1 | v2 | v3;
-    if (v4 == 0) {
+    if (__builtin_expect(!!(v4 == 0), 1)) {
         return v4 != 0;
     }
     v5 = a1 + 1600;
@@ -42,7 +42,7 @@ void sub_145016210(struct s_145016210_0 *a1)
 
     v1 = a1->f0x10_32;
     a1->f0x14_32 = v1;
-    if (v1 < 0) {
+    if (__builtin_expect(!!(v1 < 0), 0)) {
         v2 = NULL;
     } else {
         v2 = *(ptr_u *)((void *)a1 + ((int64_t)v1 << 3) + 32);

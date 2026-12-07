@@ -18,7 +18,7 @@ int32_t sub_142be7980(void)
         v3 = v1;
         do {
             v4 = *(ptr_u *)(*(uint64_u *)&g_147c228a8 + (v2 << 3));
-            if (v4 != NULL) {
+            if (__builtin_expect(!!(v4 != NULL), 0)) {
                 do {
                     v5 = (void *)v4->f0x10_64;
                     v6 = (struct s_142be7980_32 *)v4->f0x20_64;

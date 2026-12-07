@@ -12,7 +12,7 @@ int8_t sub_1452d4fd0(struct s_1452d4fd0_0 *a1, void *a2)
     uint8_t v6;
 
     v1 = a1->f0x24_32;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 1)) {
         v2 = ((uint64_t)v1 << 3) - 8;
         v3 = 0;
         for (;;) {

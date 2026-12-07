@@ -26,7 +26,7 @@ void sub_14049bfc0(struct s_14049bfc0_0 *a1, float a2, uint64_t a3, uint64_t a4)
 
     v1 = a1->f0x258_f32;
     v2 = f32_unordered(v1, a2);
-    if (!f32_lessgreater(v1, a2) && !v2) {
+    if (__builtin_expect(!!(!f32_lessgreater(v1, a2) && !v2), 1)) {
         return;
     }
     a1->f0x258_f32 = a2;

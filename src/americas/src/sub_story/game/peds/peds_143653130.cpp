@@ -45,7 +45,7 @@ struct s_140001440_32 *class_14647de40::vf4()
 
     sub_140bdc940(this);
     v1 = (struct s_143653130_16 *)sub_144db7a60(((struct s_140214df0_32 *)(this->f0x10_64)));
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         return v1;
     }
     v2 = (struct s_143653130_32 *)sub_144d9f7c0(v1->f0x9c_32);
@@ -136,8 +136,8 @@ int8_t class_14647de40::vf18(uint32_t a2)
         }
     } else {
         v7 = v4->f0x14_32;
-        v8 = v3->f0x44_32;
         v9 = (void *)v3->f0x48_64;
+        v8 = v3->f0x44_32;
         if ((uint8_t)sub_1409c4860(v8, v9, v7) == 0) {
             if ((uint8_t)sub_140315760(v8, v9, v7) == 0) {
                 sub_140315990(v3, v7, 0);

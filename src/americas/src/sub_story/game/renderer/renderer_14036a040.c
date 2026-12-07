@@ -29,7 +29,7 @@ void sub_14036a040(struct s_14036a040_0 *a1)
         v6 = (uint32_t)v5 >> 2;
         v7 = *(ptr_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 4776);
         v8 = (uint64_t)v7 + (v6 << 3) + 0x5540;
-        if (*(uint64_u *)v8 != (uint64_t)&g_1475e8ef0) {
+        if (__builtin_expect(!!(*(uint64_u *)v8 != (uint64_t)&g_1475e8ef0), 0)) {
             *(ptr_u *)v8 = (void *)&g_1475e8ef0;
             v7->f0x20_64 = v7->f0x20_64 | ((uint64_t)4096 << ((uint8_t)v5 & 3));
             sub_144da8e20(v7, v5, 0);

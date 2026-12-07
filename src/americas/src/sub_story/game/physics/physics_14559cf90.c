@@ -11,7 +11,7 @@ int8_t class_14664a8f0__vf4(void)
     struct s_14559cf90_33 *v3;
 
     v1 = (struct s_14559cf90_32 *)sub_145073c10();
-    if (v1->f0xbfc_16 == 5) {
+    if (__builtin_expect(!!(v1->f0xbfc_16 == 5), 0)) {
         v2 = 1;
     } else {
         v3 = (struct s_14559cf90_33 *)sub_145073c10();

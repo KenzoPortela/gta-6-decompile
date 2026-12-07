@@ -22,7 +22,7 @@ void sub_1416d4ed0(struct s_1416d4ed0_0 *a1)
     v1 = (void *)a1->f0x68_64;
     v2 = (void *)a1 + 112;
     a1->f0x64_32 = 0;
-    if (v2 != v1 && v1 != NULL) {
+    if (__builtin_expect(!!(v2 != v1 && v1 != NULL), 1)) {
         sub_144d9c130(v1);
     }
     a1->f0x68_64 = (uint64_t)v2;
@@ -35,17 +35,17 @@ void sub_1416d4ed0(struct s_1416d4ed0_0 *a1)
         a1->f0x8_64 = 0;
     }
     v4 = (struct s_1416d4ed0_32 *)a1->f0x0_64;
-    if (v4 != NULL) {
+    if (__builtin_expect(!!(v4 != NULL), 0)) {
         v4->f0x9c_32 = 0;
         v5 = v4->f0xa0_64;
-        if (v5 != 0) {
+        if (__builtin_expect(!!(v5 != 0), 0)) {
             sub_144d9c130(v5);
         }
         v4->f0x98_32 = 0;
         v4->f0xa0_64 = 0;
         v4->f0x8c_32 = 0;
         v6 = v4->f0x90_64;
-        if (v6 != 0) {
+        if (__builtin_expect(!!(v6 != 0), 0)) {
             sub_144d9c130(v6);
         }
         v4->f0x88_32 = 0;
@@ -66,7 +66,7 @@ void sub_1416d4ed0(struct s_1416d4ed0_0 *a1)
         v4->f0x70_64 = 0;
         v4->f0x5c_32 = 0;
         v9 = v4->f0x60_64;
-        if (v9 != 0) {
+        if (__builtin_expect(!!(v9 != 0), 0)) {
             sub_144d9c130(v9);
         }
         v4->f0x58_32 = 0;
@@ -109,21 +109,21 @@ void sub_1416d4ed0(struct s_1416d4ed0_0 *a1)
     }
     v15 = a1->f0xb8_64;
     a1->f0xb4_32 = 0;
-    if (v15 != 0) {
+    if (__builtin_expect(!!(v15 != 0), 0)) {
         sub_144d9c130(v15);
     }
     a1->f0xb0_32 = 0;
     a1->f0xb8_64 = 0;
     a1->f0xa4_32 = 0;
     v16 = a1->f0xa8_64;
-    if (v16 != 0) {
+    if (__builtin_expect(!!(v16 != 0), 0)) {
         sub_144d9c130(v16);
     }
     a1->f0xa0_32 = 0;
     a1->f0xa8_64 = 0;
     v17 = (void *)a1->f0x68_64;
     a1->f0x64_32 = 0;
-    if (v2 != v17 && v17 != NULL) {
+    if (__builtin_expect(!!(v2 != v17 && v17 != NULL), 0)) {
         sub_144d9c130(v17);
     }
     a1->f0x60_32 = 1;
@@ -139,9 +139,9 @@ void sub_1416d5190(void *a1)
     uint64_t v4, v7;
 
     v1 = *(uint32_u *)&g_14a9f3e9c;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         v2 = *(ptr_u *)&g_14a9f48e8;
-        if (v2 == NULL) {
+        if (__builtin_expect(!!(v2 == NULL), 1)) {
             return;
         }
         sub_14552b240(v2, a1); return;

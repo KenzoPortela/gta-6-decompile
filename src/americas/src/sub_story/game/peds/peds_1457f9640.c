@@ -20,7 +20,7 @@ void sub_1457f9640(struct s_1457f9640_0 *a1, uint8_t a2, uint128_t a3)
         return;
     }
     sub_14025cea0(v2->f0x50_64, v1, a2);
-    if (a2 == 0) {
+    if (__builtin_expect(!!(a2 == 0), 0)) {
         v3 = a1->f0x0_32;
         if (!((v3 >> 10) & 1)) {
             v4 = v3;

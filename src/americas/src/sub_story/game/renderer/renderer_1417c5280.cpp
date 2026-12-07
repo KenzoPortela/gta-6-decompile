@@ -21,9 +21,9 @@ int32_t class_1463d7040::vf1(void *a2)
     v3 = ((char *)(v2)) + 2648;
     if ((void *)v3 != &self->f0x10_64) {
         v4 = ((char *)(v2)) + 2656;
-        v5 = *(uint16_u *)v4;
         v6 = self->f0x18_16;
-        if (v5 == v6 || *(uint16_u *)(((char *)(v2)) + 2658) == 0) {
+        v5 = *(uint16_u *)v4;
+        if (__builtin_expect(!!(v5 == v6 || *(uint16_u *)(((char *)(v2)) + 2658) == 0), 0)) {
             v7 = v5;
             v8 = v6;
         } else {
@@ -37,12 +37,12 @@ int32_t class_1463d7040::vf1(void *a2)
                 v8 = self->f0x18_16;
             }
         }
-        if (v7 == v8) {
+        if (__builtin_expect(!!(v7 == v8), 0)) {
             v10 = *(uint64_u *)v3;
         } else {
             *(uint16_u *)v4 = v8;
             *(uint16_u *)(((char *)(v2)) + 2658) = v8;
-            if (v8 == 0) {
+            if (__builtin_expect(!!(v8 == 0), 0)) {
                 *(uint64_u *)v3 = 0;
                 goto L_b16;
             }

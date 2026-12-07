@@ -17,7 +17,7 @@ void sub_141dfe640(struct s_141dfe640_0 *a1, void *a2)
 
     for (;;) {
         v1 = *(uint32_u *)&g_147bd6130;
-        if (v1 == 0) {
+        if (__builtin_expect(!!(v1 == 0), 0)) {
             v2 = 0;
         } else {
             v3 = *(uint64_u *)a2;
@@ -38,9 +38,9 @@ void sub_141dfe640(struct s_141dfe640_0 *a1, void *a2)
                     do {
                         v16 = ctz32(v15);
                         if (*(uint64_u *)(v14 + (v16 << 4)) != v3) goto continue_141dfe750;
-                        v17 = v1 << 4;
                         v18 = v16 | (v10 << 4);
-                        if (v18 == v17) {
+                        v17 = v1 << 4;
+                        if (__builtin_expect(!!(v18 == v17), 1)) {
                             v19 = v17;
                         } else {
                             v20 = v18;

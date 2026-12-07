@@ -32,7 +32,7 @@ uint64_t class_1463638f0::vf19(struct s_14055b390_1 *a2)
         return (uint64_t)v1;
     }
     v1 = (void *)sub_144eb7510(((struct class_146628a10 *)(*(uint64_u *)(sub_144da10f0(*(uint32_u *)(((char *)(v5)) + v3 * *(uint32_u *)(((char *)(v1)) + 8) + 156)) + 1616))), 366);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         return (uint64_t)v1;
     }
     v6 = *(uint64_u *)(((char *)(v1)) + 752);

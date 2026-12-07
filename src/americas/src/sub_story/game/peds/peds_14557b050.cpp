@@ -13,12 +13,12 @@ void *class_14646fe50::vf50(void *a2)
     uint128_t local_18;
 
     v1 = (void *)this->f0xe8_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         local_18 = *(uint128_t *)(((char *)((void *)this)) + 112);
         v2 = (uint64_t)&local_18;
     } else {
         v3 = *(uint64_u *)(*(uint64_u *)v1 + 400);
-        if (v3 != (uint64_t)sub_14555f510) {
+        if (__builtin_expect(!!(v3 != (uint64_t)sub_14555f510), 0)) {
             ((fn_t)v3)(v1);
             return a2;
         }

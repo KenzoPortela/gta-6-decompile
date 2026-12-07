@@ -7,7 +7,7 @@ float sub_141ff39d0(uint32_t a1, float a2)
 {
     float v1;
 
-    if (a1 == 0) {
+    if (__builtin_expect(!!(a1 == 0), 0)) {
         v1 = 0.0f;
     } else {
         v1 = (float)(int64_t)(uint64_t)(uint32_t)sub_144dc06c0(a1) * 0.001f;

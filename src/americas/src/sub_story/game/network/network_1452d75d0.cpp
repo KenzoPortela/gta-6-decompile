@@ -24,9 +24,9 @@ void *class_146376da0::sub_1452d75d0(struct s_1400682f0_33 *a2, struct class_146
     uint128_t local_38;
 
     v1 = *(uint64_u *)(a3->f0x0_64 + 8);
-    if (v1 != (uint64_t)sub_1452ff150) {
+    if (__builtin_expect(!!(v1 != (uint64_t)sub_1452ff150), 0)) {
         if (((uint32_t (*)(FD_ANYARGS))((fn_t)v1))(a3, sub_1452ff150)   != 2) {
-            if (((uint32_t (*)(FD_ANYARGS))VCALL(a3, 1))(a3)   != 1) {
+            if (__builtin_expect(!!(((uint32_t (*)(FD_ANYARGS))VCALL(a3, 1))(a3)   != 1), 1)) {
                 return NULL;
             }
             v2 = this->f0x40_f32;
@@ -34,8 +34,8 @@ void *class_146376da0::sub_1452d75d0(struct s_1400682f0_33 *a2, struct class_146
             if (a2->f0x10_16 == 0) {
                 return NULL;
             }
-            v3 = local_38;
             v4 = v2 * v2;
+            v3 = local_38;
             v5 = 0;
             for (;;) {
                 v6 = (void *)(a2->f0x8_64 + ((uint64_t)v5 << 6) + 16);
@@ -79,7 +79,7 @@ void *class_146376da0::sub_1452d75d0(struct s_1400682f0_33 *a2, struct class_146
         v18 = v22 >= v15 ? v20 : ~v20 + v18;
         v19 = v22 < v15 ? (uint64_t)v21 + 64 : v19;
     } while ((int64_t)v18 > 0);
-    if (v19 == (uint64_t)v17 + ((uint32_t)v16 << 6) || *(uint32_u *)v19 != v15) {
+    if (__builtin_expect(!!(v19 == (uint64_t)v17 + ((uint32_t)v16 << 6) || *(uint32_u *)v19 != v15), 1)) {
         return NULL;
     }
     return (void *)(v19 + 16);

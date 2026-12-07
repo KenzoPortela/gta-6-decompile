@@ -13,7 +13,7 @@ void sub_140c05c30(void *a1, void *a2, uint64_t a3)
     uint8_t local_58[16];
 
     v1 = (uint64_t)a2 - (uint64_t)a1;
-    if ((int64_t)v1 > 128) {
+    if (__builtin_expect(!!((int64_t)v1 > 128), 0)) {
         if ((int64_t)a3 >= 1) {
             v2 = a2;
             do {
@@ -35,8 +35,8 @@ void sub_140c05c30(void *a1, void *a2, uint64_t a3)
             } while (a3 != 0);
         }
         v5 = (v1 >> 2) - 1;
-        v6 = v5 >> 1;
         v7 = v1 >> 3;
+        v6 = v5 >> 1;
         for (;;) {
             v8 = v7 - 1;
             v9 = *(float_u *)(a1 + (v7 << 2) - 4);
@@ -59,7 +59,7 @@ void sub_140c05c30(void *a1, void *a2, uint64_t a3)
                 *(uint32_u *)(a1 + (v6 << 2)) = *(uint32_u *)(a1 + (v1 & 0xfffffffffffffffc) - 4);
                 v10 = v5;
             }
-            if (v10 >= v7) {
+            if (__builtin_expect(!!(v10 >= v7), 0)) {
                 for (;;) {
                     v13 = (v10 - 1) >> 1;
                     v14 = *(float_u *)(a1 + (v13 << 2));
@@ -85,13 +85,13 @@ void sub_140c05c30(void *a1, void *a2, uint64_t a3)
         }
         do {
             a2 = a2 - 4;
-            v15 = *(float_u *)a2;
             *(uint32_u *)a2 = *(uint32_u *)a1;
+            v15 = *(float_u *)a2;
             v16 = (uint64_t)a2 - (uint64_t)a1;
             v17 = v16 >> 2;
             v18 = v17 - 1;
             v19 = v18 >> 1;
-            if (v19 < 1) {
+            if (__builtin_expect(!!(v19 < 1), 0)) {
                 v20 = 0;
             } else {
                 v21 = 0;
@@ -139,7 +139,7 @@ L_b1:
     v27 = a1;
     for (;;) {
         v28 = *(float_u *)(v27 + 4);
-        if (*(float_u *)a1 > v28) {
+        if (__builtin_expect(!!(*(float_u *)a1 > v28), 1)) {
             sub_140301860(a1, v26, v27 + 8);
             v29 = a1;
         } else {

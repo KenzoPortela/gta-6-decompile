@@ -14,7 +14,7 @@ int8_t sub_14067e470(struct s_14067e470_0 *a1)
 {
     void *rax;
 
-    if (a1->f0x30_8 != 3) {
+    if (__builtin_expect(!!(a1->f0x30_8 != 3), 1)) {
         return 1;
     }
     rax = (void *)sub_14501d0a0(a1->f0x9c_32);

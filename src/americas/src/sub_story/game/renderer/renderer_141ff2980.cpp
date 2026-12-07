@@ -12,7 +12,7 @@ void class_1463c0040::sub_141ff2980(uint32_t a2, struct s_1408a6810_49 *a3)
     uint64_t v1;
     uint32_t v2;
 
-    if (a3 == NULL) {
+    if (__builtin_expect(!!(a3 == NULL), 1)) {
         return;
     }
     if ((uint8_t)sub_144da28f0(a2) != 0 && this != NULL && this->f0x18_64 != 0 && (this->f0x5a6_8 & 1) == 0) {

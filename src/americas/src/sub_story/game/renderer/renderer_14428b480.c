@@ -11,7 +11,7 @@ uint64_t sub_14428b480(struct s_14428b480_0 *a1, void *a2)
     uint32_t v3;
     uint8_t local_38[32];
 
-    if (a1->f0x80_64 == 0) {
+    if (__builtin_expect(!!(a1->f0x80_64 == 0), 0)) {
         v1 = 0;
     } else if (a1->f0x88_32 == 0) {
         v1 = 0;

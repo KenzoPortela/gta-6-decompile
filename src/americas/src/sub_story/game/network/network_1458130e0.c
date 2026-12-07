@@ -11,13 +11,13 @@ uint64_t sub_1458130e0(struct s_140d0edd0_0 *a1, uint8_t a2, uint8_t a3, uint8_t
 
     sub_140d0edd0(a1, 2);
     v1 = sub_145353900(a1, 32);
-    if (a2 != 0) {
+    if (__builtin_expect(!!(a2 != 0), 0)) {
         v1 = sub_140d0edd0(a1, 3);
     }
-    if (a3 != 0) {
+    if (__builtin_expect(!!(a3 != 0), 0)) {
         v1 = sub_140d0edd0(a1, 4);
     }
-    if (a4 != 0) {
+    if (__builtin_expect(!!(a4 != 0), 0)) {
         return sub_140d0edd0(a1, 5);
     }
     return v1;

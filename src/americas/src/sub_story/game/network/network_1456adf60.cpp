@@ -39,7 +39,7 @@ struct s_1456adf90_0 *sub_1456adf90(struct s_1456adf90_0 *a1, uint32_t a2)
     a1->f0x8_64 = (uint64_t)v2;
     *(uint128_u *)(((char *)((void *)a1)) + 16) = *(uint128_u *)&g_149e31270;
     if ((v1 & 0x1e) >= 10) {
-        if ((v1 >> 9) & 1) {
+        if (__builtin_expect(!!((v1 >> 9) & 1), 0)) {
             sub_140d069b0(v2);
         } else {
             sub_145490100(((struct s_14041fc70_0 *)(&g_149e31260)));

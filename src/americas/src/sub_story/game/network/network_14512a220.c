@@ -17,13 +17,13 @@ uint64_t sub_14512a220(struct s_14512a220_0 *a1, struct class_1465f9120 *a2, uin
     uint8_t v6, v7;
 
     v1 = a1->f0xc_32;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 1)) {
         v2 = (struct s_14512a2a0_0 *)a1->f0x10_64;
         v3 = (uint64_t)v1 << 5;
         for (;;) {
             v4 = (struct s_14512a220_32 *)sub_14512a2a0(v2, a2, a3, a4);
             v5 = (struct s_14512a220_32 *)a1->f0x0_64;
-            if (v5 == NULL) {
+            if (__builtin_expect(!!(v5 == NULL), 1)) {
                 return (uint64_t)v4;
             }
             v6 = v5->f0x5_8;
@@ -46,7 +46,7 @@ uint64_t sub_14512a220(struct s_14512a220_0 *a1, struct class_1465f9120 *a2, uin
         return 0;
     }
     v4 = (struct s_14512a220_32 *)a1->f0x0_64;
-    if (v4 == NULL) {
+    if (__builtin_expect(!!(v4 == NULL), 1)) {
         return ((uint64_t)v4 & 0xffffffffffffff00) | 1;
     }
     v7 = v4->f0x5_8;
@@ -67,7 +67,7 @@ uint64_t sub_14512a2a0(struct s_14512a2a0_0 *a1, struct class_1465f9120 *a2, uin
         a4 = __clobbered_xmm3;
     }
     v3 = (void *)a1->f0x8_64;
-    if (v3 != NULL) {
+    if (__builtin_expect(!!(v3 != NULL), 0)) {
         v4 = sub_144ddfdc0(a2, v3, a3, a4);
     } else {
         v4 = a1->f0x10_32;

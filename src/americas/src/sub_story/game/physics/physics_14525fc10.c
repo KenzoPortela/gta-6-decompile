@@ -12,7 +12,7 @@ void sub_14525fc10(struct s_14525fc10_0 *a1)
     struct s_14503e5b0_0 *v3;
 
     v1 = atomic_add32((uint64_t)&a1->f0x8_32, 0xffffffff);
-    if (v1 != 1) {
+    if (__builtin_expect(!!(v1 != 1), 0)) {
         return;
     }
     v2 = (void *)a1->f0x18_64;

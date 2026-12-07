@@ -72,7 +72,7 @@ void sub_145885170(struct s_145885170_0 *a1)
 
     v1 = (void *)a1->f0x0_64;
     v2 = a1->f0x8_64;
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 1)) {
         v3 = ((struct class_14663bde0 *)(*(ptr_u *)&g_14abcc310));
         v3->vt->vf12__purecall(v3, v1); return;
     }

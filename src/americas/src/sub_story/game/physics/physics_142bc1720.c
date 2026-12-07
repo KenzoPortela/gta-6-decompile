@@ -14,7 +14,7 @@ void sub_142bc1720(uint32_t a1)
     struct s_142bc1720_32 *v4;
     struct s_142bc1720_33 *v5, *v6;
 
-    if (a1 != 4) {
+    if (__builtin_expect(!!(a1 != 4), 0)) {
         return;
     }
     v1 = *(uint32_u *)&g_14abcd880;

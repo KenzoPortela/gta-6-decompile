@@ -19,7 +19,7 @@ void sub_1423eb750(struct s_1423eb750_0 *a1, struct s_1423eb750_1 *a2, void *a3,
     uint32_t v27, v79, v82;
     int64_t v33;
     void *v38, *v43, *v49, *v50, *v51, *v83, *v89, *v90;
-    int32_t v91, v92, v93;
+    uint32_t v91, v92, v93;
     uint128_t local_218;
     uint128_t local_208;
     uint128_t local_1f8;
@@ -105,12 +105,12 @@ void sub_1423eb750(struct s_1423eb750_0 *a1, struct s_1423eb750_1 *a2, void *a3,
             v42 = v34 << 3;
             v43 = v38 + v42;
             v44 = or256(and256(v6, concat256_128(v40, v41)), *(v256_u *)v43);
-            if (eq1_256(and256(not256(v44), v6), v256(0, 0, 0, 0))) {
+            if (__builtin_expect(!!(eq1_256(and256(not256(v44), v6), v256(0, 0, 0, 0))), 0)) {
                 v45 = trunc128_256(v44);
                 v46 = extract128_256(v44, 128);
             } else {
                 v47 = v29 | (v_eq32x4(v39, u128(0x9000000090000, 0x9000000090000)) ^ v31);
-                if (v47 == 0) {
+                if (__builtin_expect(!!(v47 == 0), 1)) {
                     v48 = 0;
                 } else {
                     v49 = (void *)a2->f0x40_64;
@@ -138,7 +138,7 @@ void sub_1423eb750(struct s_1423eb750_0 *a1, struct s_1423eb750_1 *a2, void *a3,
                     v48 = (v_fcmp_ugt32x4(v_fmuladd32x4(v68, v68, v_fmuladd32x4(v64, v64, v_fmul32x4(v65, v65))), v_fmul32x4(v60, v60)) | (v_fcmp_ugt32x4(0, v59) | v_fcmp_ugt32x4(0, v60) | v_fcmp_ole32x4(v_fmuladd32x4(v69, v69, v_fmuladd32x4(v63, v63, v_fmul32x4(v66, v66))), v_fmul32x4(v59, v59)))) & v47;
                     v31 = v_eq32x4(v63, v63);
                 }
-                if (v48 == 0) {
+                if (__builtin_expect(!!(v48 == 0), 0)) {
                     v45 = trunc128_256(v44);
                     v46 = extract128_256(v44, 128);
                 } else {
@@ -201,8 +201,8 @@ void sub_1423eb750(struct s_1423eb750_0 *a1, struct s_1423eb750_1 *a2, void *a3,
     }
     *(uint32_u *)a3 = v3;
     v91 = (uint32_t)v3 + 3;
-    *(uint32_u *)a4 = v91 >> 2;
     v92 = (uint32_t)v91 & 0xfffffffc;
+    *(uint32_u *)a4 = v91 >> 2;
     v93 = *(uint32_u *)a3;
     if (v93 < v92) {
         memset(((int64_t)v93 << 3) + a1->f0xb0_64, ((uint64_t)a2 & 0xffffffffffffff00) | 255, ((uint64_t)(uint32_t)(~v93 + v92) << 3) + 8);

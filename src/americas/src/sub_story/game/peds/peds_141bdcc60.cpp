@@ -21,9 +21,9 @@ uint64_t class_14651c7e0::vf3(void *a2)
         v4 = v5 >= (uint16_t)v1 ? v3 : v4;
         v3 = ((struct s_141bdcc60_32 *)(*(ptr_u *)(((char *)((void *)v3)) + ((uint32_t)(v5 < (uint16_t)v1) << 4))));
     }
-    if (v4->f0x19_8 == 0 && (uint16_t)v1 >= v4->f0x1a_16 && v4 != v2) {
+    if (__builtin_expect(!!(v4->f0x19_8 == 0 && (uint16_t)v1 >= v4->f0x1a_16 && v4 != v2), 1)) {
         v6 = v4->f0x1c_16;
-        if (this->f0x18_32 > v6) {
+        if (__builtin_expect(!!(this->f0x18_32 > v6), 1)) {
             return ((uint32_t)((uint64_t)v6 * 9) << 4) + this->f0x388_64;
         }
     }

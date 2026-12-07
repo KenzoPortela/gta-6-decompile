@@ -29,8 +29,8 @@ uint64_t sub_144da54f0(struct s_144da54f0_0 *a1, struct s_144da54f0_1 *a2, void 
                 return memcpy(a1->f0x0_64, a2->f0x0_64, v1->f0x34_32);
             }
         } else {
-            local_38 = (uint64_t)a1;
             v2 = (struct s_144da54f0_32 *)a1->f0x8_64;
+            local_38 = (uint64_t)a1;
             if (v2 == NULL) {
                 return (uint64_t)v1;
             }
@@ -60,8 +60,8 @@ uint64_t sub_144da54f0(struct s_144da54f0_0 *a1, struct s_144da54f0_1 *a2, void 
                             break;
                         }
                         v13 = v8->f0xa_16;
-                        v14 = v7->f0xa_16;
                         v15 = v7->f0x8_8;
+                        v14 = v7->f0xa_16;
                         if (v15 == 0) {
                             *(uint128_t *)(a1->f0x0_64 + (v14 << 2)) = *(uint128_t *)(v12 + (v13 << 2));
                         } else {

@@ -73,7 +73,7 @@ struct class_146378a10 *class_146378a10::ctor(uint32_t a2, uint64_t a3, uint8_t 
     this->f0x10_32 = 362;
     this->vt = ((struct class_146378a10_vtbl *)((void *)&g_146378a10));
     this->f0xb8_32 = 0x1ffff;
-    if (a3 == 0) {
+    if (__builtin_expect(!!(a3 == 0), 0)) {
         v1 = 0x1ffff;
     } else {
         v2 = ((struct s_1400019e0_34 *)(*(ptr_u *)&g_14abb6918));
@@ -92,7 +92,7 @@ void sub_1458a97d0(struct s_1458a97d0_0 *a1)
 
     a1->f0x1a4_32 = 0;
     v1 = a1->f0x1a8_64;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         sub_144d9c130(v1);
     }
     a1->f0x1a8_64 = 0;

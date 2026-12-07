@@ -10,7 +10,7 @@ float class_146727850::vf3(uint32_t a2)
     uint8_t v1;
     float v2;
     uint64_t v3;
-    uint32_t v4, v5, v6;
+    int32_t v4, v5, v6;
 
     v1 = this->f0x5dc_8;
     if (v1 == 0) {
@@ -22,14 +22,14 @@ float class_146727850::vf3(uint32_t a2)
         v3 = v1;
     } else {
         v4 = (uint32_t)sub_1400c4600(this->f0x5dd_8);
-        if (v4 != 7) {
+        if (__builtin_expect(!!(v4 != 7), 1)) {
             v3 = v4;
         } else {
             v3 = ((uint64_t)(this->f0xa9d_8 >> 7) << 2) + 1;
         }
     }
-    if (a2 == 1) {
-        if ((uint32_t)v3 != 1) {
+    if (__builtin_expect(!!(a2 == 1), 0)) {
+        if (__builtin_expect(!!((uint32_t)v3 != 1), 0)) {
             v5 = (uint32_t)v3 - 2;
             if (v5 > 4) {
                 return 1.0f;
@@ -46,13 +46,13 @@ float class_146727850::vf3(uint32_t a2)
             }
         }
     } else {
-        if (a2 == 2) {
+        if (__builtin_expect(!!(a2 == 2), 1)) {
             return 0.0f;
         }
         if (a2 != 0) {
             return 1.0f;
         }
-        if ((uint32_t)(v3 - 1) <= 1) {
+        if (__builtin_expect(!!((uint32_t)(v3 - 1) <= 1), 1)) {
             return 1.0f;
         }
         v6 = (uint32_t)v3 - 3;

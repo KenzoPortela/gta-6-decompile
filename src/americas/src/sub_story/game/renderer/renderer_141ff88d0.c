@@ -19,7 +19,7 @@ __regs_t sub_141ff88d0(struct s_141ff88d0_0 *a1, uint32_t a2, uint128_t a3)
         return __regs(  (uint64_t)rax,   a3);
     }
     rax = (void *)sub_144e24670(a2);
-    if (rax == NULL) {
+    if (__builtin_expect(!!(rax == NULL), 1)) {
         return __regs(  (uint64_t)rax,   a3);
     }
     if (a1->f0x30d_8 != 1 || a1->f0x30f_8 != 1 || a1->f0x311_8 != 1) {
@@ -27,14 +27,14 @@ __regs_t sub_141ff88d0(struct s_141ff88d0_0 *a1, uint32_t a2, uint128_t a3)
     }
     v1 = *(float_u *)(rax + 3612) * a1->f0x2d8_f32;
     v2 = (a1->f0x30c_8 & 8) != 0;
-    if (v2) {
+    if (__builtin_expect(!!(v2), 0)) {
         v3 = a1->f0x14_32;
         if (v3 == 0) {
             return __regs(  (uint64_t)rax,   a3);
         }
         v4 = rax + 3684;
         v5 = f32_to_i64_trunc(*(float_u *)(rax + 3620) * 1000.0f);
-        if (v5 != 0) {
+        if (__builtin_expect(!!(v5 != 0), 1)) {
             v6 = (void *)a1 + 123;
             v7 = 0;
             v8 = 0;

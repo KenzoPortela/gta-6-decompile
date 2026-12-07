@@ -14,14 +14,14 @@ void sub_1457b7cf0(void)
     uint64_t v6, v9;
 
     v1 = *(uint32_u *)&g_147676700;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return;
     }
     v2 = *(uint32_u *)&g_147676704;
     if (v1 <= v2) {
         return;
     }
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 1)) {
         v3 = (void *)sub_144d9c140(4, (uint64_t)v2 << 2);
         v4 = *(ptr_u *)&g_147676708;
         v5 = *(uint32_u *)&g_147676704;

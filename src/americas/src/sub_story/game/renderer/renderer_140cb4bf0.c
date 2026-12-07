@@ -16,14 +16,14 @@ struct s_140cb4bf0_16 *sub_140cb4bf0(struct s_140cb4bf0_0 *a1)
         return sub_140cb4c50(a1, 0xffeeade4);
     }
     v2 = v1->f0x163c_32;
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 1)) {
         return sub_140cb4c50(a1, 0xffeeade4);
     }
     v3 = (uint64_t)v2 << 2;
     v4 = 0;
     while (*(uint32_u *)((void *)v1 + v4 + 5696) != 0xffeeade4) {
         v4 = v4 + 4;
-        if (v3 == v4) {
+        if (__builtin_expect(!!(v3 == v4), 1)) {
             return sub_140cb4c50(a1, 0xffeeade4);
         }
     }

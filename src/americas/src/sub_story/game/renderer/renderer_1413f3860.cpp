@@ -22,7 +22,7 @@ void class_14670cba0::vf40(struct s_1400580f0_0 *a2, uint32_t a3)
         return;
     }
     v2 = VCALL(v1, 1)(v1);
-    if (v2 == *(uint64_u *)&g_146dd62a0) {
+    if (__builtin_expect(!!(v2 == *(uint64_u *)&g_146dd62a0), 0)) {
         if (*(uint32_u *)(*(uint64_u *)(this->f0x8_64 + 56) + 20) == 0) {
             return;
         }

@@ -13,9 +13,9 @@ struct s_1420ad190_16 *sub_1420ad190(struct s_14408f020_0 *a1, uint128_t a2)
     bool v2, v3;
 
     v1 = (struct s_1420ad190_16 *)sub_144d9e2e0(a1, 0x2df920a);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 1)) {
         v2 = f32_unordered(as_f32((uint32_t)a2), 0.0f);
-        if (!f32_lessgreater(as_f32((uint32_t)a2), 0.0f) && !v2) {
+        if (__builtin_expect(!!(!f32_lessgreater(as_f32((uint32_t)a2), 0.0f) && !v2), 0)) {
             return sub_14408f020(a1, 0x2df920a);
         }
         v1->f0x8_32 = a2;

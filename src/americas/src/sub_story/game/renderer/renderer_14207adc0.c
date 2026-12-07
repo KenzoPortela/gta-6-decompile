@@ -12,7 +12,7 @@ void sub_14207adc0(uint32_t a1)
     uint32_t v2;
     uint64_t v4, v7, v10, v11, v12, v14, v15, v16;
 
-    if (a1 < 17) {
+    if (__builtin_expect(!!(a1 < 17), 0)) {
         v1 = (void *)&g_14926acd0;
     } else {
         v1 = (void *)sub_144d9c140(16, (uint64_t)a1 * 944);
@@ -36,14 +36,14 @@ void sub_14207adc0(uint32_t a1)
             *(uint64_u *)(v8 + 280) = v10;
             *(uint64_u *)(v8 + 288) = *(uint64_u *)(v9 + 288);
             v11 = *(uint64_u *)(v9 + 576);
-            if (v11 != 0) {
+            if (__builtin_expect(!!(v11 != 0), 0)) {
                 ((fn_t)v11)(((uint64_t)v6 + v7) & 0xfffffffffffffff0, ((uint64_t)v5 + v7) & 0xfffffffffffffff0);
             }
             *(uint64_u *)(v8 + 568) = *(uint64_u *)(v9 + 568);
             *(uint64_u *)(v8 + 576) = v11;
             *(uint64_u *)(v8 + 584) = *(uint64_u *)(v9 + 584);
             v12 = *(uint64_u *)(v9 + 872);
-            if (v12 != 0) {
+            if (__builtin_expect(!!(v12 != 0), 0)) {
                 ((fn_t)v12)(v8 + 592, v9 + 592);
             }
             *(uint64_u *)(v8 + 864) = *(uint64_u *)(v9 + 864);

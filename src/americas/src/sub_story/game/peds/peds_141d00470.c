@@ -20,7 +20,7 @@ struct s_141d00470_0 *sub_141d00470(struct s_141d00470_0 *a1, struct class_14671
     if (v2 == 0) {
         return a1;
     }
-    if (v2 > 4) {
+    if (__builtin_expect(!!(v2 > 4), 0)) {
         v3 = (void *)sub_144d9c140(8, (uint64_t)v2 * 56);
         if (v3 == NULL) {
             v3 = v1;

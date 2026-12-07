@@ -28,8 +28,8 @@ struct s_14599d380_0 *sub_14599d380(struct s_14599d380_0 *a1)
     void *v1;
 
     a1->f0x8_64 = 127;
-    a1->f0x0_64 = 0xffffffff00000000;
     a1->f0x10_32 = 0;
+    a1->f0x0_64 = 0xffffffff00000000;
     a1->f0x1c_32 = 1000;
     sub_14599d430(((struct s_14599d430_0 *)(((char *)((void *)a1)) + 32)));
     sub_14599d430(((struct s_14599d430_0 *)(((char *)((void *)a1)) + 3872)));
@@ -161,7 +161,7 @@ void sub_14599d6a0(struct s_14599d6a0_0 *a1, int32_t a2, int32_t a3)
     uint32_t v1;
 
     v1 = a3 - a2;
-    if (a3 < a2) {
+    if (__builtin_expect(!!(a3 < a2), 0)) {
         sub_1457d1ec0(((struct s_1400554e0_0 *)(&g_146cb4908)), 1, 460, 0x972b45c3); return;
     }
     a1->f0xc_32 = a2;

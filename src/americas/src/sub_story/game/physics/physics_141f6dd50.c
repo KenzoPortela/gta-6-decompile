@@ -9,7 +9,7 @@ uint64_t sub_141f6dd50(uint64_t a1, struct s_141f6dd50_1 *a2)
     uint64_t v1;
 
     v1 = sub_14017dc60(a2, 1);
-    if ((uint32_t)v1 != 0) {
+    if (__builtin_expect(!!((uint32_t)v1 != 0), 0)) {
         return VCALL(a2, 0)(a2, 1);
     }
     return v1;

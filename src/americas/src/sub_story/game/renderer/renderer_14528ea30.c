@@ -70,7 +70,7 @@ float sub_14528ea30(uint32_t a1, uint8_t a2)
                             v25 = v28;
                         } while (v25 != 0);
                     }
-                    if (movemask8x16(v_select8x16(v23, v_neg8x16(v23), v23) & v_ne8x16(v23, 0)) != 0) {
+                    if (__builtin_expect(!!(movemask8x16(v_select8x16(v23, v_neg8x16(v23), v23) & v_ne8x16(v23, 0)) != 0), 1)) {
                         v27 = 0xffffffff;
                         break;
                     }
@@ -78,7 +78,7 @@ float sub_14528ea30(uint32_t a1, uint8_t a2)
                 }
             break_b18:
                 v29 = *(float_u *)(*(uint64_u *)(v20 + ((uint64_t)*(uint32_u *)(v8 + (uint64_t)(v27 >> 4) * 144 + ((uint64_t)(v27 & 0xf) << 3) + 20) << 3)) + 84);
-                if (a2 == 0) {
+                if (__builtin_expect(!!(a2 == 0), 1)) {
                     return v29;
                 }
                 v30 = (struct s_14528ea30_35 *)sub_145048680(a1);

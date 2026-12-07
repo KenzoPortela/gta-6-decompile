@@ -17,11 +17,11 @@ void sub_141dff300(struct s_141dff300_0 *a1)
     v1 = a1->f0x0_32;
     v2 = a1->f0x10_64;
     if (v1 <= 255) {
-        if (v2 != 0) {
+        if (__builtin_expect(!!(v2 != 0), 0)) {
             sub_144d9c130(v2);
         }
         v3 = a1->f0x18_64;
-        if (v3 != 0) {
+        if (__builtin_expect(!!(v3 != 0), 0)) {
             sub_144d9c130(v3);
         }
         v2 = sub_144f97130(1024);

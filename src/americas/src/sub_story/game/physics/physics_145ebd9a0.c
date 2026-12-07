@@ -5,7 +5,7 @@
 
 void sub_145ebd9a0(struct s_145ebd9a0_0 *a1)
 {
-    if (a1->f0x24_32 == 0 && a1->f0x20_32 != 0) {
+    if (__builtin_expect(!!(a1->f0x24_32 == 0 && a1->f0x20_32 != 0), 0)) {
         sub_140006410(a1);
     }
     a1->f0x8_64 = 0xffffffffffffffff;

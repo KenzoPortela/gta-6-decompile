@@ -14,7 +14,7 @@ int8_t class_1463e22d0::vf4()
     uint64_t v3, v7, v8, v14, v15, v18;
     uint32_t v4, v9, v16, v17;
     void *v5, *v6, *v12, *v13;
-    int32_t v11;
+    uint32_t v11;
 
     v1 = ((struct s_140049890_33 *)(*(ptr_u *)&g_149a631e8));
     if (v1 == NULL) {
@@ -79,7 +79,7 @@ int8_t class_1463e22d0::vf4()
             }
         }
     }
-    if (v10 != NULL) {
+    if (__builtin_expect(!!(v10 != NULL), 0)) {
         v2 = v10->f0x19_8 != 0 ? v10 : NULL;
         this->f0x28_64 = (uint64_t)v2;
         return 1;

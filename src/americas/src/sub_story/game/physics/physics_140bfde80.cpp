@@ -14,7 +14,7 @@ uint64_t class_146393bb0::sub_140bfde80()
     uint64_t v4;
 
     v1 = this->f0xec_32 - 5;
-    if (v1 > 1) {
+    if (__builtin_expect(!!(v1 > 1), 1)) {
         return v1;
     }
     v2 = this->f0x14d_8;
@@ -34,12 +34,12 @@ uint64_t class_146393bb0::sub_140bfde80()
 
 uint64_t sub_140bfdef0(struct s_140bfdef0_0 *a1, struct class_146393bb0 *a2)
 {
-    int32_t v1, v7;
+    uint32_t v1, v7;
     int64_t v2, v8;
     uint64_t v3, v9;
     void *v4, *v5, *v6, *v10, *v11, *v12, *v13;
 
-    if (*(uint32_u *)(((char *)(sub_14001cef0(a2))) + 44) != 0) {
+    if (__builtin_expect(!!(*(uint32_u *)(((char *)(sub_14001cef0(a2))) + 44) != 0), 0)) {
         v1 = a1->f0x7c_32 - 1;
         if (v1 >= 0) {
             v2 = (uint64_t)(uint32_t)v1 + 1;
@@ -80,8 +80,8 @@ uint64_t sub_140bfdef0(struct s_140bfdef0_0 *a1, struct class_146393bb0 *a2)
             v13 = (void *)VCALL(v12, 6)(v12);
         }
         if (v8 > 1) {
-            v8 = v8 - 1;
             v9 = v9 + 8;
+            v8 = v8 - 1;
         } else {
             break;
         }

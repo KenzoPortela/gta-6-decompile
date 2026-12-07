@@ -32,7 +32,7 @@ void sub_14587dfb0(void *a1)
     struct class_14663bde0 *v8;
 
     v1 = ((struct s_140007210_32 *)(*(ptr_u *)a1));
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return;
     }
     v2 = v1->f0x8_64;
@@ -42,7 +42,7 @@ void sub_14587dfb0(void *a1)
         v5 = *(uint64_u *)a1 + v3;
         if (*(uint64_u *)v5 == -2) goto continue_b4;
         v6 = ((struct class_146568df0 *)(*(ptr_u *)(v5 + 16)));
-        if (v6 != NULL) {
+        if (__builtin_expect(!!(v6 != NULL), 0)) {
             sub_14503e5c0(v6);
         }
         *(uint64_u *)v5 = 0xfffffffffffffffe;

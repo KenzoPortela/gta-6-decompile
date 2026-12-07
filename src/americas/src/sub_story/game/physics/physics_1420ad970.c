@@ -10,7 +10,7 @@ int8_t sub_1420ad970(uint32_t a1)
     uint8_t v2;
 
     v1 = (struct s_1420ad970_32 *)sub_144eb3780(a1);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = 0;
     } else {
         v2 = (v1->f0x14_8 & 0x20) >> 5;

@@ -14,7 +14,7 @@ int8_t sub_14206a5f0(uint16_t a1)
     v1 = *(ptr_u *)&g_14ab83d78;
     v2 = (struct s_14206a5f0_33 *)sub_144f1ba00(v1->f0xc_32, v1->f0x10_64, a1);
     if (v2 != NULL) {
-        if ((v2->f0x2e_8 & 1) != 0) {
+        if (__builtin_expect(!!((v2->f0x2e_8 & 1) != 0), 0)) {
             return 1;
         }
     }

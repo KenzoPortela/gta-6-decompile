@@ -15,12 +15,12 @@ int32_t sub_1451d2260(struct s_1451d2260_0 *a1, void *a2, uint64_t a3)
     v1 = a1->f0x20_32;
     v2 = a1->f0x24_32;
     v3 = (rax & 0xffffffffffffff00) | (uint8_t)(v1 == 0);
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 0)) {
         v4 = v3;
     } else {
         v4 = 1;
     }
-    if (v4 == 0) {
+    if (__builtin_expect(!!(v4 == 0), 0)) {
         if ((int32_t)sub_140006410(a1) < 0) {
             return 0xffffffff;
         }
@@ -32,12 +32,12 @@ int32_t sub_1451d2260(struct s_1451d2260_0 *a1, void *a2, uint64_t a3)
         v6 = v1;
     }
     v7 = v5 - v6;
-    if (v7 < (int32_t)a3) {
-        if (v5 != (uint32_t)v6) {
+    if (__builtin_expect(!!(v7 < (int32_t)a3), 0)) {
+        if (__builtin_expect(!!(v5 != (uint32_t)v6), 0)) {
             memcpy(a2, v6 + a1->f0x10_64, (int64_t)v7);
             v8 = a1->f0x24_32;
-            v9 = (int32_t)a1->f0x20_32;
             a1->f0x20_32 = v8;
+            v9 = (int32_t)a1->f0x20_32;
             v10 = v8 - v9;
             v6 = v8;
             a2 = a2 + v10;
@@ -50,12 +50,12 @@ int32_t sub_1451d2260(struct s_1451d2260_0 *a1, void *a2, uint64_t a3)
         v12 = (void *)a1->f0x0_64;
         if ((int32_t)a3 >= v11) {
             v13 = ((uint32_t (*)(FD_ANYARGS))VCALL(v12, 10))(v12, a1->f0x8_64, a2, (uint32_t)a3);
-            if (v13 < 0) {
+            if (__builtin_expect(!!(v13 < 0), 0)) {
                 a1->f0x20_64 = 0;
                 return 0xffffffff;
             }
-            a1->f0x18_64 = a1->f0x18_64 + (uint32_t)v13;
             a1->f0x20_64 = 0;
+            a1->f0x18_64 = a1->f0x18_64 + (uint32_t)v13;
             return (uint32_t)v10 + v13;
         }
         v14 = ((uint32_t (*)(FD_ANYARGS))VCALL(v12, 10))(v12, a1->f0x8_64, a1->f0x10_64, (uint32_t)v11);

@@ -8,7 +8,7 @@
 int32_t sub_1451613f0(struct s_1451613f0_0 *a1)
 {
     struct s_1451613f0_32 *v1;
-    uint32_t v2, v3;
+    int32_t v2, v3;
     uint64_t v4, v6;
     struct s_1451613f0_35 *v5;
     uint8_t v7;
@@ -16,7 +16,7 @@ int32_t sub_1451613f0(struct s_1451613f0_0 *a1)
 
     v1 = (struct s_1451613f0_32 *)a1->f0x0_64;
     v2 = (uint32_t)v1->f0x8_8 - 80;
-    if (v2 > 14) {
+    if (__builtin_expect(!!(v2 > 14), 1)) {
         return 0;
     }
     switch ((uint64_t)v2) {
@@ -48,7 +48,7 @@ int32_t sub_1451613f0(struct s_1451613f0_0 *a1)
         v5 = (struct s_1451613f0_35 *)local_18;
         v6 = v5->f0x4_32;
         v7 = v5->f0x8_8;
-        if (v7 == 21) {
+        if (__builtin_expect(!!(v7 == 21), 0)) {
             v3 = *(uint32_u *)(v4 + v6);
         } else if (v7 == 19) {
             v3 = *(uint16_u *)(v4 + v6);

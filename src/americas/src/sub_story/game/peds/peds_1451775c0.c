@@ -18,7 +18,7 @@ void sub_1451775c0(struct s_1451775c0_0 *a1)
     v4 = v1;
     do {
         v5 = a1->f0x28_64 + v2;
-        if ((*(uint8_t *)v5 & 4) != 0) {
+        if (__builtin_expect(!!((*(uint8_t *)v5 & 4) != 0), 0)) {
             sub_1402a8720(*(uint64_u *)(v5 - 10));
             v4 = a1->f0x24_32;
         }

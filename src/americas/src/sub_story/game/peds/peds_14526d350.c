@@ -19,7 +19,7 @@ int8_t sub_14526d350(struct s_14526d350_0 *a1, uint32_t a2)
     }
     v1 = (void *)sub_144e3bfa0(a1);
     v2 = (struct s_14526d350_32 *)sub_144e8f430(v1, *(uint32_u *)&g_1499f7794);
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 1)) {
         v3 = (void *)a1->f0x20_64;
         if (v3 == NULL) {
             return 0;

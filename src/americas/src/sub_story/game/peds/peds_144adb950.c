@@ -38,8 +38,8 @@ struct class_1466d0d18 *sub_144adb950(void)
         }
         v5 = v5 + 16;
     } while (v3 != v5);
-    v7 = *(ptr_u *)&g_14a924d78;
     v1->f0x8_64 = v4;
+    v7 = *(ptr_u *)&g_14a924d78;
     v8 = 0;
     do {
         *(uint64_u *)(v4 + v8 + 8) = *(uint64_u *)(v7 + v8 + 8);

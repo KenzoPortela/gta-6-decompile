@@ -32,7 +32,7 @@ int8_t sub_141c3aa10(uint32_t a1, struct s_141c3aa10_1 *a2)
             v4 = v8 >= a1 ? v6 : ~v6 + v4;
             v5 = (struct s_141c3aa10_32 *)(v8 < a1 ? (uint64_t)v7 + 16 : (uint64_t)v5);
         } while ((int64_t)v4 > 0);
-        if ((uint64_t)v5 != (uint64_t)v3 + ((uint32_t)v1 << 4) && v5->f0x0_32 == a1) {
+        if (__builtin_expect(!!((uint64_t)v5 != (uint64_t)v3 + ((uint32_t)v1 << 4) && v5->f0x0_32 == a1), 0)) {
             v9 = (struct s_141c3aae0_0 *)v5->f0x8_64;
             if (v9 != NULL) {
                 sub_141c3aae0(v9, v2);

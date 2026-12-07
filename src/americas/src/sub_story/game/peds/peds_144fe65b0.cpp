@@ -23,7 +23,7 @@ struct class_1465a1bc0 *class_1465a1bc0::ctor_7(struct s_1400ebd90_0 *a2, uint32
     }
     v2 = v1->f0x28_64;
     v3 = *(uint64_u *)(v1->f0x0_64 + 16);
-    if (v3 != (uint64_t)sub_144f73280) {
+    if (__builtin_expect(!!(v3 != (uint64_t)sub_144f73280), 0)) {
         v4 = ((fn_t)v3)(v1);
     } else {
         v4 = *(uint32_u *)(v1->f0x68_64 + 20);

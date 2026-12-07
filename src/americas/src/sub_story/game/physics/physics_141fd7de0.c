@@ -18,7 +18,7 @@ void sub_141fd7de0(struct s_141fd7de0_0 *a1)
     if (0.0f > a1->f0x4b4_f32) {
         a1->f0x4b4_32 = 0;
     }
-    if (*(uint8_t *)(a1->f0x28_64 + 342) != 1) {
+    if (__builtin_expect(!!(*(uint8_t *)(a1->f0x28_64 + 342) != 1), 1)) {
         return;
     }
     v3 = (struct s_141fd7de0_33 *)sub_144dd1230(*(uint32_u *)((a1->f0x8_64 & 0xfffffffffffffff0) + 156));
@@ -41,7 +41,7 @@ void sub_141fd7de0(struct s_141fd7de0_0 *a1)
 L_b7:
     v7 = a1->f0x10_32 | 0x8000;
     a1->f0x10_32 = v7;
-    if ((v2 >> 11) & 1) {
+    if (__builtin_expect(!!((v2 >> 11) & 1), 1)) {
         v6 = v7;
     } else {
         v8 = *(uint32_u *)&g_14abbef40;

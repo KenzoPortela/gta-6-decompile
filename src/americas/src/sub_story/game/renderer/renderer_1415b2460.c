@@ -17,12 +17,12 @@ void sub_1415b2460(uint16_t a1, struct s_1415b2460_1 *a2, struct class_1463e2020
     void *v9, *v13, *v23, *v31;
     uint128_t v10, v14, v28, v32;
     uint8_t v18;
-    uint16_t v19;
+    int16_t v19;
     struct s_1415b2460_33 *v20;
 
     v1 = (struct s_1415b2460_32 *)sub_1415b26c0(a3, a1);
     v2 = v1 == NULL;
-    if (!v2) {
+    if (__builtin_expect(!!(!v2), 0)) {
         if (a4 != NULL) {
             v3 = v1->f0x18_32;
             if (v3 != 0) {
@@ -68,7 +68,7 @@ L_b2:
         v19 = a2->f0x1c_16;
         if (a1 != v19) {
             v20 = (struct s_1415b2460_33 *)sub_1415b26c0(a3, v19);
-            if (v20 != NULL) {
+            if (__builtin_expect(!!(v20 != NULL), 0)) {
                 if (a4 == NULL) {
                     v18 = 0;
                 } else {

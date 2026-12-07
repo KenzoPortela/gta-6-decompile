@@ -59,7 +59,7 @@ void sub_140e44240(struct s_140e44240_0 *a1)
         }
     }
     v8 = a1->f0x44_32;
-    if ((~v8 & 0x3fffff) != 0) {
+    if (__builtin_expect(!!((~v8 & 0x3fffff) != 0), 0)) {
         v9 = (struct s_1429e2d90_0 *)sub_144e929d0(v8);
         if (v9 != NULL) {
             sub_1429e2d90(v9, a1, a1->f0x48_8); return;

@@ -40,11 +40,11 @@ int8_t sub_1438043f0(struct s_1438043f0_0 *a1, void *a2, int32_t a3, uint8_t a4)
         v9 = (v6 > 1 ? v6 >> 1 : 1) + v6;
         v8 = (void *)sub_144d9c140(4, (uint64_t)v9 << 2);
         v10 = a1->f0x8c_32;
-        if (v10 != 0) {
+        if (__builtin_expect(!!(v10 != 0), 0)) {
             memcpy(v8, a1->f0x90_64, (uint64_t)v10 << 2);
         }
         v11 = a1->f0x90_64;
-        if (v11 != 0) {
+        if (__builtin_expect(!!(v11 != 0), 0)) {
             sub_144d9c130(v11);
         }
         a1->f0x90_64 = (uint64_t)v8;

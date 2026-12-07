@@ -15,7 +15,7 @@ void sub_141fcbfe0(void *a1, struct s_141fcbfe0_1 *a2)
     struct s_141fcbfe0_35 *v10;
 
     v1 = (struct s_141fcbfe0_32 *)sub_14074b200(a2->f0x4_32);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v1 = (struct s_141fcbfe0_32 *)&g_147bdfc00;
     }
     v2 = zext256_32(as_u32(v1->f0x4_f32 * 0.003921569f));
@@ -23,7 +23,7 @@ void sub_141fcbfe0(void *a1, struct s_141fcbfe0_1 *a2)
     *(v256_u *)a1 = v_fmin_x86_32x8(v_fmax_x86_32x8(v_fmul32x8(v3, v_sitof32x8(v_lshr32x8(*(v256_u *)((void *)v1 + 340), 24))), v256(0x358637bd358637bd, 0x358637bd358637bd, 0x358637bd358637bd, 0x358637bd358637bd)), v256(0x3cd0e5603cd0e560, 0x3cd0e5603cd0e560, 0x3cd0e5603cd0e560, 0x3cd0e5603cd0e560));
     *(v256_u *)(a1 + 32) = v_fmin_x86_32x8(v_fmax_x86_32x8(v_fmul32x8(v3, v_sitof32x8(v_lshr32x8(*(v256_u *)((void *)v1 + 372), 24))), v256(0x358637bd358637bd, 0x358637bd358637bd, 0x358637bd358637bd, 0x358637bd358637bd)), v256(0x3cd0e5603cd0e560, 0x3cd0e5603cd0e560, 0x3cd0e5603cd0e560, 0x3cd0e5603cd0e560));
     v4 = (struct s_141fcbfe0_33 *)sub_14074b200(a2->f0x8_32);
-    if (v4 == NULL) {
+    if (__builtin_expect(!!(v4 == NULL), 0)) {
         v4 = (struct s_141fcbfe0_33 *)&g_147bdfc00;
     }
     v5 = zext256_32(as_u32(v4->f0x4_f32 * 0.003921569f));
@@ -31,7 +31,7 @@ void sub_141fcbfe0(void *a1, struct s_141fcbfe0_1 *a2)
     *(v256_u *)(a1 + 64) = v_fmin_x86_32x8(v_fmax_x86_32x8(v_fmul32x8(v6, v_sitof32x8(v_lshr32x8(*(v256_u *)((void *)v4 + 340), 24))), v256(0x358637bd358637bd, 0x358637bd358637bd, 0x358637bd358637bd, 0x358637bd358637bd)), v256(0x3cd0e5603cd0e560, 0x3cd0e5603cd0e560, 0x3cd0e5603cd0e560, 0x3cd0e5603cd0e560));
     *(v256_u *)(a1 + 96) = v_fmin_x86_32x8(v_fmax_x86_32x8(v_fmul32x8(v6, v_sitof32x8(v_lshr32x8(*(v256_u *)((void *)v4 + 372), 24))), v256(0x358637bd358637bd, 0x358637bd358637bd, 0x358637bd358637bd, 0x358637bd358637bd)), v256(0x3cd0e5603cd0e560, 0x3cd0e5603cd0e560, 0x3cd0e5603cd0e560, 0x3cd0e5603cd0e560));
     v7 = (struct s_141fcbfe0_34 *)sub_14074b200(a2->f0xc_32);
-    if (v7 == NULL) {
+    if (__builtin_expect(!!(v7 == NULL), 0)) {
         v7 = (struct s_141fcbfe0_34 *)&g_147bdfc00;
     }
     v8 = zext256_32(as_u32(v7->f0x4_f32 * 0.003921569f));
@@ -39,7 +39,7 @@ void sub_141fcbfe0(void *a1, struct s_141fcbfe0_1 *a2)
     *(v256_u *)(a1 + 128) = v_fmin_x86_32x8(v_fmax_x86_32x8(v_fmul32x8(v9, v_sitof32x8(v_lshr32x8(*(v256_u *)((void *)v7 + 340), 24))), v256(0x358637bd358637bd, 0x358637bd358637bd, 0x358637bd358637bd, 0x358637bd358637bd)), v256(0x3cd0e5603cd0e560, 0x3cd0e5603cd0e560, 0x3cd0e5603cd0e560, 0x3cd0e5603cd0e560));
     *(v256_u *)(a1 + 160) = v_fmin_x86_32x8(v_fmax_x86_32x8(v_fmul32x8(v9, v_sitof32x8(v_lshr32x8(*(v256_u *)((void *)v7 + 372), 24))), v256(0x358637bd358637bd, 0x358637bd358637bd, 0x358637bd358637bd, 0x358637bd358637bd)), v256(0x3cd0e5603cd0e560, 0x3cd0e5603cd0e560, 0x3cd0e5603cd0e560, 0x3cd0e5603cd0e560));
     v10 = (struct s_141fcbfe0_35 *)sub_14074b200(a2->f0x10_32);
-    if (v10 == NULL) {
+    if (__builtin_expect(!!(v10 == NULL), 0)) {
         v10 = (struct s_141fcbfe0_35 *)&g_147bdfc00;
     }
     v11 = zext256_32(as_u32(v10->f0x4_f32 * 0.003921569f));

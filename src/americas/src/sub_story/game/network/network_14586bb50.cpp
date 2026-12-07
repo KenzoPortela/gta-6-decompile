@@ -35,7 +35,7 @@ void sub_14586bbd0(struct class_146527990 *a1)
     uint16_t v1;
 
     v1 = a1->f0x244_16;
-    if (v1 < 2048) {
+    if (__builtin_expect(!!(v1 < 2048), 0)) {
         sub_140c3b8f0(v1);
         a1->f0x244_16 = 0xffff;
     }

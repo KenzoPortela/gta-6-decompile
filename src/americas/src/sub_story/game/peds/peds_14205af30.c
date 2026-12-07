@@ -17,7 +17,7 @@ void sub_14205af30(struct s_14205af30_0 *a1, uint64_t a2, uint64_t a3, uint64_t 
     struct s_14205af30_32 *v18;
 
     v1 = (void *)(a1->f0x8_64 & 0xfffffffffffffff0);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return;
     }
     if (a1->f0xfd_8 != 0) {
@@ -59,13 +59,13 @@ void sub_14205af30(struct s_14205af30_0 *a1, uint64_t a2, uint64_t a3, uint64_t 
         if ((v11 & 4) == 0) {
             a1->f0x102_8 = v11 | 4;
             v12 = *(uint8_t *)(v1 + 48);
-            if (v12 != 3) {
+            if (__builtin_expect(!!(v12 != 3), 0)) {
                 if (v12 == 2) {
                     v13 = sub_14502b780(*(uint32_u *)(v1 + 156));
                     if (v13 != 0) {
                         v14 = (void *)(v13 + 600);
-                        a1->f0x103_8 = (a1->f0x103_8 & 0xf7) | (*(uint8_t *)v14 << 3);
                         *(uint8_t *)v14 = 1;
+                        a1->f0x103_8 = (a1->f0x103_8 & 0xf7) | (*(uint8_t *)v14 << 3);
                     }
                 }
             } else {

@@ -11,7 +11,7 @@ struct class_146720630 *sub_144cb1440(void)
     struct class_146720630 *v1;
 
     v1 = (struct class_146720630 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(176, 16);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         ((struct class_14671ebd0 *)((struct class_14671ebd0 *)v1))->ctor();
         v1->vt = ((struct class_146720630_vtbl *)((void *)&g_146720630));
         v1->f0xa0_64 = 0;
@@ -22,7 +22,7 @@ struct class_146720630 *sub_144cb1440(void)
 
 void sub_144cb1490(uint64_t a1, struct class_146720630 *a2)
 {
-    if (a2 != NULL) {
+    if (__builtin_expect(!!(a2 != NULL), 0)) {
         ((struct class_14671ebd0 *)((struct class_14671ebd0 *)a2))->ctor();
         a2->vt = ((struct class_146720630_vtbl *)((void *)&g_146720630));
         a2->f0xa0_64 = 0;

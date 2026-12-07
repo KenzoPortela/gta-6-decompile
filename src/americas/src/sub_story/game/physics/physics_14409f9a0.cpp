@@ -24,12 +24,12 @@ int32_t class_1465a33a0::vf4(struct s_140014650_34 *a2)
         return (v1 & 0xffffffffffffff00) | ((uint8_t)v1 & 1);
     }
     v3 = (uint64_t)v2 & 0x7fffffff;
-    if (v3 == 0) {
+    if (__builtin_expect(!!(v3 == 0), 1)) {
         v1 = ((uint64_t)a2 & 0xffffffffffffff00) | 1;
         return (v1 & 0xffffffffffffff00) | ((uint8_t)v1 & 1);
     }
-    v4 = this->f0x20_64;
     v5 = a2->f0x20_64;
+    v4 = this->f0x20_64;
     v6 = (void *)(v4 == 1 ? 0 : v4 + (uint64_t)this + 32);
     v7 = (void *)(v5 == 1 ? 0 : v5 + (uint64_t)a2 + 32);
     v8 = 1;

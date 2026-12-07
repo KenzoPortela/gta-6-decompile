@@ -24,13 +24,13 @@ void sub_142144740(struct s_142144740_0 *a1, uint32_t a2, uint8_t a3)
     }
     v2 = a2 & 0x7ff;
     v3 = *(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8);
-    if (a3 == 0) {
-        if (v3 == 0) {
+    if (__builtin_expect(!!(a3 == 0), 0)) {
+        if (__builtin_expect(!!(v3 == 0), 0)) {
             sub_1455db994();
         }
         v4 = (v2 ^ 0x7ff) & v1->f0x1580_32;
     } else {
-        if (v3 == 0) {
+        if (__builtin_expect(!!(v3 == 0), 0)) {
             sub_1455db994();
         }
         v4 = v2 | v1->f0x1580_32;

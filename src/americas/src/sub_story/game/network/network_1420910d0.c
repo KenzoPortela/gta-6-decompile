@@ -11,7 +11,7 @@ int32_t sub_1420910d0(uint64_t a1, float a2)
     uint32_t v2, v3, v4, v5, v6, v7, v10, v11, v14, v15, v16, v17, v20;
     void *v8, *v12;
     uint128_t v9, v13;
-    int32_t v18, v19;
+    uint32_t v18, v19;
 
     v1 = (struct s_1420910d0_32 *)sub_144fe37f0(*(uint32_u *)((a1 & 0xfffffffffffffff0) + 156));
     v2 = v1->f0x30_32;
@@ -22,8 +22,8 @@ int32_t sub_1420910d0(uint64_t a1, float a2)
     v4 = *(uint32_u *)(*(uint64_u *)&g_146c481c0 + 104);
     v5 = ((v4 >> 16) ^ v4) * 0x85ebca6b;
     v6 = ((v5 >> 13) ^ v5) * 0xc2b2ae35;
-    v7 = (v6 >> 16) ^ v6;
     v8 = (void *)v1->f0x38_64;
+    v7 = (v6 >> 16) ^ v6;
     v9 = (uint8_t)v7 & 0x7f;
     v10 = v7 >> 7;
     for (;;) {
@@ -31,7 +31,7 @@ int32_t sub_1420910d0(uint64_t a1, float a2)
         v12 = v8 + (uint64_t)v11 * 144;
         v13 = *(uint128_t *)v12;
         v14 = movemask8x16(v_eq8x16(v13, v_shuffle8x16(v9, v9, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
-        if (v14 != 0) {
+        if (__builtin_expect(!!(v14 != 0), 0)) {
             v15 = (uint16_t)v14;
             do {
                 v16 = ctz32(v15);

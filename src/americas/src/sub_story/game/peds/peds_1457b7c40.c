@@ -23,7 +23,7 @@ int32_t sub_1457b7c40(struct s_1457b7c40_0 *a1)
 
     v1 = (struct s_1457b7c40_32 *)a1->f0x0_64;
     v2 = (struct s_1457b7c40_33 *)sub_144fab120(v1->f0x9c_32);
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 1)) {
         return 0;
     }
     v3 = (struct s_1457b7c40_34 *)sub_144f1f810(v2->f0x1b0_32);

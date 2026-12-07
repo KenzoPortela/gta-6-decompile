@@ -11,7 +11,7 @@ int8_t class_1465ee8a0__vf4(uint64_t a1, struct s_143740a70_1 *a2)
     uint8_t v2;
 
     v1 = (struct s_143740a70_32 *)sub_1451f5350(a2->f0xc0_64);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = 0;
     } else {
         v2 = v1->f0x5d_8;

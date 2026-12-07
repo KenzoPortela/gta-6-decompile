@@ -18,7 +18,7 @@ int8_t class_14664f3f0__vf4(void)
         v2 = (struct s_142102d70_33 *)sub_144da10f0(v1->f0x9c_32);
         if (v2 != NULL) {
             v3 = sub_144f3ea40(v2->f0x650_64, 192);
-            if (v3 != 0) {
+            if (__builtin_expect(!!(v3 != 0), 0)) {
                 return 1;
             }
         }

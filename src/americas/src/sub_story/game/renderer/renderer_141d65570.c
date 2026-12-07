@@ -12,7 +12,7 @@ void sub_141d65570(struct s_141d65570_0 *a1, uint32_t a2)
         return;
     }
     v1 = a1->f0x8_64;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         sub_144d9c130(v1);
     }
     v2 = a2;

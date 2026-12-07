@@ -47,8 +47,8 @@ uint64_t sub_1401612d0(struct s_1401612d0_0 *a1, uint32_t a2, struct s_140161450
     v7 = *(ptr_u *)&g_1499aaed8;
     v8 = ((uint64_t)a3 - v7->f0x0_64) / v7->f0x8_32;
     v9 = (*(uint32_u *)(v7->f0x28_64 + ((uint64_t)v8 << 2)) & 0xfffe0000) | v8;
-    v10 = v9 < 0xfffe0000 ? v9 + 0x20000 : (v8 & 0x1ffff) | 0x20000;
     v11 = v7->f0x20_64;
+    v10 = v9 < 0xfffe0000 ? v9 + 0x20000 : (v8 & 0x1ffff) | 0x20000;
     v12 = atomic_add32((uint64_t)&v7->f0x10_32, 0xffffffff);
     v13 = v10 & 0x1ffff;
     v14 = v10 & 0xfffe0000;

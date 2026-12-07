@@ -30,7 +30,7 @@ void sub_14141de50(void *a1, uint64_t a2)
 
     v1 = *(ptr_u *)&g_14ab5d000;
     v2 = sub_14513c8c0(v1->f0x0_32, v1->f0x8_64, a2);
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 1)) {
         v3 = 0;
         *(uint64_u *)a1 = v3;
         return;

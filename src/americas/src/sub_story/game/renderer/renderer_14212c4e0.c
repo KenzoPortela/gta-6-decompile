@@ -9,7 +9,7 @@ uint64_t sub_14212c4e0(struct class_1466985d0 *a1)
 {
     uint128_t v1;
 
-    if (*(uint8_t *)(a1->f0x20_64 + 53) == 1 && (a1->f0x9d_8 & 1) == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(a1->f0x20_64 + 53) == 1 && (a1->f0x9d_8 & 1) == 0), 0)) {
         v1 = (uint128_t)as_u32(f32_min_x86(f32_max_x86((a1->f0x40_f32 + a1->f0x48_f32) * 2.5f, 0.0f), 1.0f));
     } else {
         v1 = 0;

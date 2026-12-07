@@ -16,8 +16,8 @@ void sub_1401cc900(struct s_1401cc900_0 *a1)
     struct s_1401cc900_38 *v11;
 
     v1 = (struct s_1401cc900_32 *)a1->f0x0_64;
-    a1->f0x28_32 = 0;
     a1->f0x2c_32 = v1->f0x10_32;
+    a1->f0x28_32 = 0;
     a1->f0x70_64 = (uint64_t)&v1->f0x8_64;
     v2 = (struct s_1401cc900_33 *)v1->f0x8_64;
     if ((uint8_t)sub_144db7900(v2, (void *)a1 + 48) != 0) {

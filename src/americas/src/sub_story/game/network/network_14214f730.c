@@ -11,7 +11,7 @@ void sub_14214f730(struct s_14214f730_0 *a1, struct s_14214f730_1 *a2)
     struct s_14214f730_32 *v2;
 
     v1 = a1->f0x320_64;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 224);
         a1->f0x320_64 = 0;
     }

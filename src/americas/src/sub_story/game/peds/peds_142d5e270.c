@@ -35,8 +35,8 @@ int8_t sub_142d5e270(struct s_142d5e270_0 *a1, uint32_t a2)
                     sub_141e49eb0(a1, local_28, &local_2c);
                     v12 = *(uint32_u *)&local_28[12];
                     if (*(uint8_t *)&local_28[16] == 0) {
-                        v13 = v12 >> 4;
                         v14 = *(ptr_u *)local_28;
+                        v13 = v12 >> 4;
                         v15 = v12 & 0xf;
                     } else {
                         v14 = *(ptr_u *)local_28;
@@ -57,7 +57,7 @@ int8_t sub_142d5e270(struct s_142d5e270_0 *a1, uint32_t a2)
         }
     }
 break_b11:
-    if (a1->f0x4_32 == v1 * 1392 / 100) {
+    if (__builtin_expect(!!(a1->f0x4_32 == v1 * 1392 / 100), 0)) {
         return 0;
     }
     ((void (*)(FD_ANYARGS))sub_141e49eb0)(a1, local_28, &local_2c,   &v15);

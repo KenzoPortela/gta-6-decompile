@@ -14,7 +14,7 @@ uint64_t sub_142111190(struct s_144ede720_0 *a1, struct s_142111190_1 *a2, uint3
     uint32_t local_14;
 
     v1 = sub_144da6210(a1, a3, a5, &local_14);
-    if ((uint8_t)v1 != 0) {
+    if (__builtin_expect(!!((uint8_t)v1 != 0), 0)) {
         return sub_140e61470(a2->f0x40_64, a4, local_14);
     }
     return v1;

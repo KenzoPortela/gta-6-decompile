@@ -56,7 +56,7 @@ uint64_t sub_141e04150(uint32_t a1, uint64_t a2)
                         goto L_b13;
                     }
                     v15 = v1 << 4;
-                    if (v14 == v15) {
+                    if (__builtin_expect(!!(v14 == v15), 0)) {
                         v3 = v14;
                         v2 = v14;
                         goto L_b13;
@@ -146,7 +146,7 @@ L_b13:
         v35 = *(uint128_t *)v34;
         v36 = movemask8x16(v_select8x16(v35, v_neg8x16(v35), v35) & v_ne8x16(v35, 0));
         v37 = v36 == 0 ? 16 : ctz32(v36);
-        if (v26 != v27) {
+        if (__builtin_expect(!!(v26 != v27), 0)) {
             if (v37 == 0) break;
             v38 = *(uint32_u *)g_149283b90;
             v39 = v38 - 1;
@@ -160,8 +160,8 @@ L_b13:
                 }
                 v40 = (void *)v40 + 32;
             }
-            v44 = v28;
             v45 = (uint64_t)v27 * 528 + (uint64_t)g_149283b90;
+            v44 = v28;
             *(uint8_t *)(v44 + v45 + 16) = *(uint8_t *)(v34 + v41);
             v46 = (v44 << 5) + v45;
             v47 = (void *)(v46 + 32);

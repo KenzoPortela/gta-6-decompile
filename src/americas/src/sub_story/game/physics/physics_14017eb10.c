@@ -5,7 +5,7 @@
 
 uint64_t sub_14017eb10(uint64_t a1, uint8_t a2)
 {
-    uint8_t v1;
+    int8_t v1;
     uint64_t v2;
 
     if ((uint8_t)sub_144da4370((a1 & 0xffffffffffffff00) | *(uint8_t *)(*(uint64_u *)&g_14aae3b70 + 256)) == 0 && (a2 & 1) != 0) {

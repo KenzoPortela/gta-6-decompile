@@ -68,7 +68,7 @@ void sub_14585f6c0(uint32_t a1)
         v13 = 0;
         do {
             v14 = *(ptr_u *)(v4 + v13 + 40);
-            if (v14 != NULL) {
+            if (__builtin_expect(!!(v14 != NULL), 0)) {
                 VCALL(v14, 3)(v14, 1);
             }
             v13 = v13 + 48;

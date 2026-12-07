@@ -6,14 +6,14 @@
 
 int8_t sub_141a037f0(struct s_141a037f0_0 *a1, struct s_141a037f0_1 *a2, struct s_141a037f0_2 *a3, uint64_t a4)
 {
-    uint16_t v1;
+    int16_t v1;
     float v2, v3;
-    uint32_t v4;
+    int32_t v4;
     void *v5;
     uint128_t local_38;
 
     v1 = a1->f0x8_16;
-    if (v1 == 0 || v1 != a2->f0x8_16) {
+    if (__builtin_expect(!!(v1 == 0 || v1 != a2->f0x8_16), 0)) {
         return 0;
     }
     v2 = a1->f0x40_f32;
@@ -45,10 +45,10 @@ void sub_141a03890(struct s_141a03890_0 *a1, void *a2, void *a3, float a4, uint6
     v1 = (void *)a5;
     v2 = *(uint128_t *)a3;
     v3 = a1->f0x8_16;
-    v4 = 1.0f / a1->f0x40_f32;
     v5 = *(float_u *)v1;
+    v4 = 1.0f / a1->f0x40_f32;
     v6 = -3.1415927f > a4;
-    if (v6) {
+    if (__builtin_expect(!!(v6), 0)) {
         v7 = fmodf(-3.1415927f + a4, 6.2831855f);
         v8 = as_f32((uint32_t)v7) + 3.1415927f;
         v9 = v_select32x4(insert128(v7, (uint32_t)-(int32_t)(v8 <= -3.1415927f), 0, 32), u128(0x40490fdb40490fdb, 0x40490fdb40490fdb), insert128(v7, as_u32(v8), 0, 32));
@@ -61,7 +61,7 @@ void sub_141a03890(struct s_141a03890_0 *a1, void *a2, void *a3, float a4, uint6
     } else {
         v10 = a4;
     }
-    if (v10 == 0.0f) {
+    if (__builtin_expect(!!(v10 == 0.0f), 1)) {
         if ((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(v2, 0)) & 7) == 0) {
             if (v3 == 0 || !(v5 > 0.0f)) {
                 v14 = 0;
@@ -91,7 +91,7 @@ void sub_141a03890(struct s_141a03890_0 *a1, void *a2, void *a3, float a4, uint6
             return;
         }
     }
-    if (v6) {
+    if (__builtin_expect(!!(v6), 0)) {
         v24 = fmodf(-3.1415927f + a4, 6.2831855f);
         v25 = as_f32((uint32_t)v24) + 3.1415927f;
         v26 = v_select32x4(insert128(v24, (uint32_t)-(int32_t)(v25 <= -3.1415927f), 0, 32), u128(0x40490fdb40490fdb, 0x40490fdb40490fdb), insert128(v24, as_u32(v25), 0, 32));

@@ -12,7 +12,7 @@ void *sub_141bbae40(struct s_141bbae40_0 *a1)
     void *v3;
 
     v1 = a1->f0x8_16;
-    if (v1 == a1->f0xa_16) {
+    if (__builtin_expect(!!(v1 == a1->f0xa_16), 0)) {
         sub_141bbaea0(a1, (uint64_t)v1 + 32, v1);
         v2 = a1->f0x8_16;
     } else {

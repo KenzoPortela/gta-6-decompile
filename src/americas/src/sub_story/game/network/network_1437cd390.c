@@ -7,7 +7,7 @@
 void sub_1437cd390(void *a1, void *a2, float a3, struct s_1437cd390_3 *a4)
 {
     float v1;
-    uint16_t v2;
+    int16_t v2;
     void *v3, *v6;
     uint128_t v4;
     uint64_t v5;
@@ -28,10 +28,10 @@ void sub_1437cd390(void *a1, void *a2, float a3, struct s_1437cd390_3 *a4)
         } else {
             v7 = (uint64_t)v2 + 16;
             v6 = (void *)sub_144d9c140(16, v7 << 4);
-            if (v2 != 0) {
+            if (__builtin_expect(!!(v2 != 0), 0)) {
                 memcpy(v6, v3, (uint32_t)v2 << 4);
             }
-            if (v3 != NULL) {
+            if (__builtin_expect(!!(v3 != NULL), 0)) {
                 sub_144d9c130(v3);
             }
             a4->f0xa_16 = v7;

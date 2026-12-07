@@ -9,7 +9,7 @@ void *class_1463ca700::vf33()
     void *v1;
 
     v1 = (void *)sub_144eda700(*(uint32_u *)(this->f0x10_64 + 156));
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         if ((*(uint8_t *)(((char *)(v1)) + 18) & 0x40) != 0) {
             *(uint8_t *)(((char *)(v1)) + 0xfa88) = 0;
         }

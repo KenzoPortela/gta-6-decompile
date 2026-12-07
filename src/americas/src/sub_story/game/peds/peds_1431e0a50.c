@@ -33,7 +33,7 @@ void sub_1431e0a50(struct s_1431e0a50_0 *a1, uint128_t a2, float a3, float a4, u
             v5 = 0.5f;
         } else {
             v8 = f32_min_x86(1.0f, v7);
-            if (!(v8 > 0.0f)) {
+            if (__builtin_expect(!!(!(v8 > 0.0f)), 1)) {
                 v5 = 0.5f;
             } else if (1.0f > v8) {
                 v5 = as_f32((uint32_t)as_u128(cosf(v8 * 3.1415927f))) * 0.5f;

@@ -7,15 +7,15 @@ void sub_141fcfff0(void *a1, struct s_141fcfff0_1 *a2, uint8_t a3)
 {
     uint64_t v1;
     float v2, v3, v5, v6, v9, v10;
-    uint8_t v4;
+    int8_t v4;
     uint128_t v7, v8, v11, v12, v13;
 
     v1 = sub_1450879e0(a3);
     v2 = a2->f0x14_f32;
     v3 = a2->f0x18_f32;
     v4 = (uint8_t)v1 & 0xfb;
-    if (v4 != 0) {
-        if (v4 == 1) {
+    if (__builtin_expect(!!(v4 != 0), 0)) {
+        if (__builtin_expect(!!(v4 == 1), 0)) {
             v5 = v3 + -1e-6f;
             if (!(1e-6f >= f32_max_x86(as_f32(as_u32(v5) ^ 0x80000000), v5)) || (v6 = v2 + -1e-6f, !(1e-6f >= f32_max_x86(as_f32(as_u32(v6) ^ 0x80000000), v6)))) {
                 v7 = (uint128_t)as_u32(v3);

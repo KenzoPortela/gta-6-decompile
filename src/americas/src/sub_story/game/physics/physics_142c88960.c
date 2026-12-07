@@ -42,7 +42,7 @@ void *sub_142c88960(struct s_142c88960_0 *a1, struct s_142c88960_1 *a2, struct s
     do {
         v8 = v8 >> 1;
         v11 = (void *)v9 + v8 * 56;
-        if (*(uint64_u *)v11 < v5) {
+        if (__builtin_expect(!!(*(uint64_u *)v11 < v5), 0)) {
             v8 = ~v8 + v10;
             v9 = v11 + 56;
         }
@@ -84,7 +84,7 @@ void *sub_142c88960(struct s_142c88960_0 *a1, struct s_142c88960_1 *a2, struct s
     v23 = v9->f0x18_32;
     if (v23 != 0) {
         v22 = sub_1400ff260(v2, v1, v23);
-        if (v22 != 0) {
+        if (__builtin_expect(!!(v22 != 0), 0)) {
             v3 = (void *)v22;
         }
     }

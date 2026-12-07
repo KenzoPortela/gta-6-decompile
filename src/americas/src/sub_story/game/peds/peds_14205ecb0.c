@@ -21,7 +21,7 @@ void sub_14205ecb0(struct s_14205ecb0_0 *a1, struct s_14205ecb0_1 *a2)
     struct s_14205ecb0_34 *v8;
     struct s_14205ecb0_35 *v9;
 
-    if (sub_144dd7540(a1->f0x9c_32) == 0) {
+    if (__builtin_expect(!!(sub_144dd7540(a1->f0x9c_32) == 0), 1)) {
         return;
     }
     v1 = a2->f0x30_8;

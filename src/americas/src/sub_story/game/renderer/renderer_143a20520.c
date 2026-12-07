@@ -13,8 +13,8 @@ void sub_143a20520(struct s_143a20520_0 *a1, struct s_143a20520_1 *a2)
     uint128_t v5, v7, v8, v9, v10, v11;
 
     v1 = *(uint32_u *)&g_14abb3348;
-    v2 = a1->f0x78_32;
     v3 = a1->f0x98_f32 * *(float_u *)&g_14abb3344;
+    v2 = a1->f0x78_32;
     if (v2 != 0) {
         v4 = (struct s_143a20520_32 *)sub_1410cc6e0(v2);
         if (v4 != NULL) {

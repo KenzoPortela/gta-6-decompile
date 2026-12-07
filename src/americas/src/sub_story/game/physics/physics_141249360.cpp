@@ -31,7 +31,7 @@ void sub_141249360(void *a1, uint32_t a2, uint8_t a3, float a4, uint64_t a5)
     }
     v4 = sub_144e7b570(v1) + 56;
     v5 = *(ptr_u *)v4;
-    if (v5 == NULL) {
+    if (__builtin_expect(!!(v5 == NULL), 0)) {
         v5 = (void *)sub_144f97130(112);
         if (v5 != NULL) {
             v6 = ((char *)(v5)) + 32;
@@ -53,7 +53,7 @@ void sub_141249360(void *a1, uint32_t a2, uint8_t a3, float a4, uint64_t a5)
 
 void sub_141249470(void *a1, uint32_t a2, uint8_t a3, void *a4, uint32_t a5, uint64_t a6)
 {
-    uint32_t v1;
+    int32_t v1;
     uint128_t v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21,
         v22, v23, v24, v25, v26, v27, v28, v29, v30, v31, v32, v33, v34, v35, v36, v37, v38, v39, v40,
         v41, v42, v43, v44, v45, v46, v47, v48, v49, v50, v51, v52, v53, v54, v55, v56, v57, v58, v59,

@@ -8,7 +8,7 @@ void sub_141117ac0(struct s_141117ac0_0 *a1, uint8_t a2)
 {
     struct s_141117ac0_33 *v1;
 
-    if (a2 == 0) {
+    if (__builtin_expect(!!(a2 == 0), 1)) {
         v1 = (struct s_141117ac0_33 *)sub_144edb7b0(*(uint32_u *)(a1->f0x10_64 + 156));
         if (v1 != NULL && v1->f0x1c8c_32 == 3) {
             return;

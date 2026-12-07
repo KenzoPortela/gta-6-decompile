@@ -12,7 +12,7 @@ int32_t class_14664c570__vf4(void)
     void *v5, *v6;
 
     v1 = *(uint32_u *)(sub_144ed2680() + 604);
-    if (v1 == 0x1ffff) {
+    if (__builtin_expect(!!(v1 == 0x1ffff), 1)) {
         return 0;
     }
     v2 = *(ptr_u *)&g_14abb6918;

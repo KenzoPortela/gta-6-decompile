@@ -22,7 +22,7 @@ struct class_1465f4440 *class_1465f4440::ctor(struct s_14098c0e0_32 *a2)
     self->f0x1b0_64 = 0;
     self->f0x1b8_8 = 0;
     self->f0x1a8_32 = a2 != NULL;
-    if (((uint8_t)~a2->f0x10_32 & 3) == 0) {
+    if (__builtin_expect(!!(((uint8_t)~a2->f0x10_32 & 3) == 0), 0)) {
         self->f0x1a8_32 = 9;
     }
     self->f0x168_64 = a2->f0x18_64;
@@ -45,7 +45,7 @@ void sub_1415db960(void *a1)
         v5 = (uint64_t)a1 + v4 + 276;
         *(uint32_u *)v5 = 0;
         v6 = *(uint8_t *)(v1 + v2 + 312);
-        if (v6 != 0) {
+        if (__builtin_expect(!!(v6 != 0), 0)) {
             *(uint8_t *)v3 = (uint8_t)(sub_144d9f3c0(v6) >> 3);
             *(uint32_u *)v5 = *(uint32_u *)(v1 + v4 + 208);
         }

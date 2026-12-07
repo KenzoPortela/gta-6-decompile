@@ -19,7 +19,7 @@ void sub_1458c5350(uint32_t a1, struct s_1458c5350_1 *a2)
     struct s_1458c5350_32 *v1;
     uint32_t v2, v4;
     struct s_1458c5350_33 *v3;
-    uint8_t v5;
+    int8_t v5;
     uint64_t v6;
 
     v1 = (struct s_1458c5350_32 *)sub_144dd7540(a1);
@@ -39,7 +39,7 @@ void sub_1458c5350(uint32_t a1, struct s_1458c5350_1 *a2)
         return;
     }
     v5 = a2->f0xfa_8;
-    if ((uint32_t)((uint64_t)v5 - 9) > 2) {
+    if (__builtin_expect(!!((uint32_t)((uint64_t)v5 - 9) > 2), 0)) {
         if (v5 != 0) {
             if (v5 == 8) {
                 return;

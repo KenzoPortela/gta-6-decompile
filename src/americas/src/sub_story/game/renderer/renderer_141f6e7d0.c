@@ -15,7 +15,7 @@ int32_t sub_141f6e7d0(struct s_14003b530_0 *a1, uint32_t a2)
     struct s_141f6e7d0_34 *v7;
 
     v1 = *(ptr_u *)sub_14003b530(a1, a2);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         v2 = 0;
     } else {
         v3 = (struct s_141f6e7d0_33 *)v1->f0x18_64;

@@ -28,7 +28,7 @@ int8_t sub_141806320(struct s_141806320_0 *a1, uint16_t a2, void *a3)
     v1 = (uint32_t)a2 << 4;
     v2 = *(uint8_t *)(*(uint64_u *)(a1->f0x8_64 + 8) + v1 + 12);
     if (v2 != 2) {
-        if (v2 != 3) {
+        if (__builtin_expect(!!(v2 != 3), 1)) {
             return 0;
         }
         v3 = (float)*(int32_u *)(*(uint64_u *)(a1->f0x8_64 + 8) + v1 + 8);

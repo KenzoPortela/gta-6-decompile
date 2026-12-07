@@ -18,7 +18,7 @@ uint64_t sub_141f77f70(void)
     sub_144e8a460(*(uint64_u *)v1);
     v2 = *(ptr_u *)v1;
     v3 = (void *)v2 + 0x12350;
-    if (*(uint128_u *)v3 != u128(0x3fff00003fff, 0x0)) {
+    if (__builtin_expect(!!(*(uint128_u *)v3 != u128(0x3fff00003fff, 0x0)), 0)) {
         *(uint64_u *)v3 = 0;
         *(uint64_u *)(v3 + 8) = 0x3fff00003fff;
         v2->f0x12520_64 = ((uint32_t)(*(uint128_u *)v3 != *(uint128_u *)((void *)v2 + 0x123d0)) << 28) | (v2->f0x12520_64 & 0xffffffffefffffff);

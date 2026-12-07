@@ -16,7 +16,7 @@ int8_t sub_1413ded20(struct s_1413ded20_0 *a1, struct s_1413ded20_1 *a2, uint32_
 
     v1 = (void *)a5;
     v2 = a2->f0x14_32;
-    if (v2 < 2) {
+    if (__builtin_expect(!!(v2 < 2), 1)) {
         return 0;
     }
     if ((int32_t)(a3 + 1) < v2 - 1) {

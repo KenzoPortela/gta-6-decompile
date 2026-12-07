@@ -29,7 +29,7 @@ void sub_14355cf60(void)
     if (v3->f0x1236c_8 != v4) {
         v3->f0x1236c_8 = v4;
         v5 = v3->f0x12520_64;
-        if (v3->f0x123ec_8 == v4) {
+        if (__builtin_expect(!!(v3->f0x123ec_8 == v4), 0)) {
             v6 = v5 & 0xfffffffffff7ffff;
         } else {
             v6 = v5 | 0x80000;
@@ -37,7 +37,7 @@ void sub_14355cf60(void)
         v3->f0x12520_64 = v6;
     }
     v7 = *(uint16_u *)&g_148769c8a;
-    if (v3->f0x12378_16 != v7) {
+    if (__builtin_expect(!!(v3->f0x12378_16 != v7), 0)) {
         v3->f0x12378_16 = v7;
         v3->f0x12522_8 = v3->f0x12522_8 | 0x20;
     }

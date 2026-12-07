@@ -13,7 +13,7 @@ uint64_t class_1465ff240::vf1(void *a2)
     uint64_t v5, v7;
 
     v1 = this->f0x8_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         v2 = *(uint32_u *)&g_14a9b3f50;
         return sub_1452d2920(((struct s_140a04c00_0 *)(sub_14501bc50(((struct s_140250010_38 *)(*(uint64_u *)a2))))), 0, 0.5f, v2);
     }

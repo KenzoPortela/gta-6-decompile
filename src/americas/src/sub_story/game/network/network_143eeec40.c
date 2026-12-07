@@ -52,7 +52,7 @@ void sub_143eeec40(void *a1, void *a2, uint64_t a3, struct s_143eeec40_3 *a4, ui
             do {
                 v25 = v7 == 0;
                 v26 = v15 - v3->f0x0_32 * v19 + v2->f0x0_32;
-                if ((((v24 | v19) != 0) | v25) == 0) {
+                if (__builtin_expect(!!((((v24 | v19) != 0) | v25) == 0), 0)) {
                     v27 = v5->f0x4_32 * v5->f0x0_32;
                     v28 = v10;
                     v29 = v7;
@@ -79,8 +79,8 @@ void sub_143eeec40(void *a1, void *a2, uint64_t a3, struct s_143eeec40_3 *a4, ui
                             v35 = v37;
                         } while (v7 != v35);
                         v22 = v3->f0x4_32;
-                        v20 = v2->f0x4_32;
                         v21 = v4->f0x4_32;
+                        v20 = v2->f0x4_32;
                         goto continue_b13;
                     }
                 }

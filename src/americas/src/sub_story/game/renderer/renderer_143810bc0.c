@@ -21,8 +21,8 @@ void sub_143810bc0(struct s_143810bc0_0 *a1, uint32_t a2)
         if (v1->f0x20_8 != 1 || v1->f0x21_8 == 1) {
             v2 = v1->f0x14_32;
             if (v2 == 0) goto L_143810c9c;
-            v3 = (void *)v1->f0x18_64;
             v4 = *(ptr_u *)&g_14ab83ec0;
+            v3 = (void *)v1->f0x18_64;
             v5 = (uint64_t)v2 << 2;
             v6 = 0;
             for (;;) {

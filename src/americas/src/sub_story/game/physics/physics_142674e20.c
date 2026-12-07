@@ -24,8 +24,8 @@ void sub_142674e20(void *a1, float a2, float a3, float a4, uint32_t a5)
 
     v1 = *(uint128_t *)&g_1476d5af0;
     v2 = as_f32(a5);
-    v3 = *(uint32_u *)&g_1476d5b30;
     v4 = *(uint32_u *)&g_1476d5b34;
+    v3 = *(uint32_u *)&g_1476d5b30;
     *(ptr_u *)&local_cc[4] = a1;
     v5 = 1.0f / *(float_u *)&g_1476d5b10;
     v6 = 1.0f / *(float_u *)&g_1476d5b14;
@@ -53,18 +53,18 @@ void sub_142674e20(void *a1, float a2, float a3, float a4, uint32_t a5)
     v22 = as_f32((uint32_t)v_shuffle64x2(v1, v1, 1, 2));
     v17 = u128(0x7fc000007fc00000, 0x7fc000007fc00000);
     for (;;) {
-        if (v3 > (uint32_t)v19 && v4 > v20) {
+        if (__builtin_expect(!!(v3 > (uint32_t)v19 && v4 > v20), 1)) {
             v23 = *(uint32_u *)(v18 + ((uint64_t)(uint32_t)(v21 + v19) << 2));
             if ((~v23 & 0x3fffff) != 0) {
                 v24 = sub_144da24a0(&g_148002788, v23);
-                if (v24 != 0) {
+                if (__builtin_expect(!!(v24 != 0), 0)) {
                     v25 = *(ptr_u *)v24;
-                    if (v25 != NULL) {
+                    if (__builtin_expect(!!(v25 != NULL), 1)) {
                         v26 = (struct s_142674e20_33 *)v25->f0x10_64;
                         if (v26 != NULL) {
                             sub_1426750d0(v26, local_cc, &local_d0, &local_d4, a2, a3, a4, v2);
                             v27 = as_f32(local_d4);
-                            if (v27 > v22) {
+                            if (__builtin_expect(!!(v27 > v22), 0)) {
                                 v28 = local_d0;
                                 if (v26->f0x4_32 <= v28) {
                                     v22 = v27;
@@ -114,12 +114,12 @@ void sub_1426750d0(struct s_1426750d0_0 *a1, void *a2, void *a3, void *a4, uint3
     v3 = as_f32(a8);
     v4 = as_f32(a5);
     *(uint32_u *)a2 = 0xffffffff;
-    *(uint32_u *)a3 = 0xffffffff;
     v5 = a1->f0x10_f32;
+    *(uint32_u *)a3 = 0xffffffff;
     v6 = a1->f0x40_f32;
     v7 = a1->f0x44_f32;
-    v8 = a1->f0x0_32;
     v9 = a1->f0x4_32;
+    v8 = a1->f0x0_32;
     v10 = v8 - 1;
     v11 = f32_to_i32_trunc(f32_round_floor((v4 - v5) * v6));
     v12 = a1->f0x14_f32;
@@ -133,7 +133,7 @@ void sub_1426750d0(struct s_1426750d0_0 *a1, void *a2, void *a3, void *a4, uint3
     v20 = v16 < 1 ? 0 : (v18 < v10 ? v18 : v10);
     v21 = v19 - 1;
     v22 = v19 < 1 ? 0 : (v21 < v13 ? v21 : v13);
-    if (v14 > v20) {
+    if (__builtin_expect(!!(v14 > v20), 0)) {
         v23 = 0;
     } else if (((v8 > 0) & (v9 > 0) & (v17 <= v22)) != 1) {
         v23 = 0;

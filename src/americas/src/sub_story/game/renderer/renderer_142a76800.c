@@ -17,10 +17,10 @@ struct s_142a76800_0 *sub_142a76800(struct s_142a76800_0 *a1, struct s_142a76800
     *(uint128_u *)&a1->f0x20_32 = 0;
     v1 = a2->f0x24_32;
     v2 = a2->f0x20_32;
-    if (((v2 != 0) | (v1 == 0)) != 1) {
+    if (__builtin_expect(!!(((v2 != 0) | (v1 == 0)) != 1), 1)) {
         v3 = (void *)sub_144d9c140(2, (uint64_t)v1 << 1);
         a1->f0x28_64 = (uint64_t)v3;
-        if (v3 == NULL) {
+        if (__builtin_expect(!!(v3 == NULL), 0)) {
             __trap("bp");
         }
         a1->f0x20_32 = v1;
@@ -36,14 +36,14 @@ struct s_142a76800_0 *sub_142a76800(struct s_142a76800_0 *a1, struct s_142a76800
         a1->f0x24_32 = v1;
         a2->f0x24_32 = 0;
     }
-    a1->f0x28_64 = 0;
     a1->f0x28_64 = a2->f0x28_64;
+    a1->f0x28_64 = 0;
     a2->f0x28_64 = 0;
     a2->f0x20_32 = 0;
     *(uint128_u *)&a1->f0x30_32 = 0;
     v5 = a2->f0x34_32;
     v6 = a2->f0x30_32;
-    if (((v6 != 0) | (v5 == 0)) != 1) {
+    if (__builtin_expect(!!(((v6 != 0) | (v5 == 0)) != 1), 1)) {
         v7 = (void *)sub_144d9c140(4, (uint64_t)v5 << 3);
         a1->f0x38_64 = (uint64_t)v7;
         v8 = v7 == NULL;
@@ -53,8 +53,8 @@ struct s_142a76800_0 *sub_142a76800(struct s_142a76800_0 *a1, struct s_142a76800
         a1->f0x30_32 = v5;
         v9 = a2->f0x34_32;
         if (v9 != 0) {
-            v10 = (void *)a2->f0x38_64;
             v11 = (uint64_t)v9 << 3;
+            v10 = (void *)a2->f0x38_64;
             v12 = 0;
             do {
                 v13 = v7 + v12;
@@ -64,8 +64,8 @@ struct s_142a76800_0 *sub_142a76800(struct s_142a76800_0 *a1, struct s_142a76800
                 v12 = v12 + 8;
             } while (v11 != v12);
         }
-        a1->f0x30_32 = a2->f0x30_32;
         a2->f0x30_32 = 0;
+        a1->f0x30_32 = a2->f0x30_32;
         a1->f0x34_32 = v9;
         a2->f0x34_32 = 0;
         if (!v8) {
@@ -76,8 +76,8 @@ struct s_142a76800_0 *sub_142a76800(struct s_142a76800_0 *a1, struct s_142a76800
         a1->f0x34_32 = v5;
         a2->f0x34_32 = 0;
     }
-    a1->f0x38_64 = 0;
     a1->f0x38_64 = a2->f0x38_64;
+    a1->f0x38_64 = 0;
     a2->f0x38_64 = 0;
     a2->f0x30_32 = 0;
     return a1;

@@ -15,7 +15,7 @@ uint64_t sub_14428b390(struct s_14428b390_0 *a1, struct s_14428b390_1 *a2)
     if (a1->f0x80_64 == 0) {
         return 0;
     }
-    if (a1->f0x88_32 == 0) {
+    if (__builtin_expect(!!(a1->f0x88_32 == 0), 1)) {
         return 0;
     }
     if (((uint32_t)a1->f0x1c0_16 & 1) == 0 || a2->f0x80_64 == 0 || a2->f0x88_32 == 0) {

@@ -20,7 +20,7 @@ void sub_141f6e960(uint64_t a1, struct s_141f6e960_1 *a2, uint64_t a3, int32_t a
     uint8_t local_99[89];
 
     v1 = f32_to_i32_trunc(f32_round_ceil((float)(int32_t)(uint32_t)a2->f0x8_16 / (float)a4));
-    if (v1 <= 0) {
+    if (__builtin_expect(!!(v1 <= 0), 1)) {
         return;
     }
     v2 = (uint64_t)local_99 & 0xfffffffffffffff0;
@@ -55,7 +55,7 @@ void sub_141f6e960(uint64_t a1, struct s_141f6e960_1 *a2, uint64_t a3, int32_t a
     for (;;) {
         v10 = *(uint64_u *)(a5 + 8);
         v11 = (uint16_t)v10 != 0;
-        if (v11) {
+        if (__builtin_expect(!!(v11), 0)) {
             v12 = (uint32_t)(uint16_t)v10 << 2;
             local_b0 = v12;
             v13 = (void *)sub_144f97130(v12);
@@ -71,7 +71,7 @@ void sub_141f6e960(uint64_t a1, struct s_141f6e960_1 *a2, uint64_t a3, int32_t a
         *(uint8_t *)(v2 + 24) = 12;
         *(uint32_u *)(v2 + 28) = a3;
         *(uint32_u *)(v2 + 40) = v10;
-        if (v11) {
+        if (__builtin_expect(!!(v11), 0)) {
             v14 = (uint32_t)(uint16_t)v10 << 2;
             v15 = (void *)sub_144f97130(v14);
             *(ptr_u *)(v2 + 32) = v15;
@@ -84,7 +84,7 @@ void sub_141f6e960(uint64_t a1, struct s_141f6e960_1 *a2, uint64_t a3, int32_t a
         *(ptr_u *)&local_99[73] = (void *)sub_1423d1220;
         *(ptr_u *)&local_99[81] = (void *)class_14667f6f0__vf1;
         VCALL(v16, 1)(v16, local_a8);
-        if (v13 != NULL) {
+        if (__builtin_expect(!!(v13 != NULL), 0)) {
             sub_144d9c130(v13);
         }
         a3 = local_b4;

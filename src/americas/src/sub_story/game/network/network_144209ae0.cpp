@@ -36,7 +36,7 @@ uint64_t class_1465c0cf0::vf2(void *a2)
             v6 = v3;
             v7 = atomic_cas32((uint64_t)&self->f0x20_32, v3, v3 + 0x10000);
             v8 = v3 == v7;
-            if (v3 != v7) {
+            if (__builtin_expect(!!(v3 != v7), 1)) {
                 v3 = v8 ? v6 : (uint64_t)v7;
                 continue;
             }
@@ -45,7 +45,7 @@ uint64_t class_1465c0cf0::vf2(void *a2)
                 v10 = self->f0x30_64;
                 v11 = v9;
                 for (;;) {
-                    if (v10 < 4294967296) {
+                    if (__builtin_expect(!!(v10 < 4294967296), 0)) {
                         pause();
                         v10 = self->f0x30_64;
                     } else {
@@ -102,7 +102,7 @@ uint64_t class_1465c0cf0::vf3(void *a2)
             v5 = v2;
             v6 = atomic_cas32((uint64_t)&self->f0x20_32, v2, v2 + 0x10000);
             v7 = v2 == v6;
-            if (v2 != v6) {
+            if (__builtin_expect(!!(v2 != v6), 1)) {
                 v2 = v7 ? v5 : (uint64_t)v6;
                 continue;
             }
@@ -111,7 +111,7 @@ uint64_t class_1465c0cf0::vf3(void *a2)
                 v9 = self->f0x30_64;
                 v10 = v8;
                 for (;;) {
-                    if (v9 < 4294967296) {
+                    if (__builtin_expect(!!(v9 < 4294967296), 0)) {
                         pause();
                         v9 = self->f0x30_64;
                     } else {

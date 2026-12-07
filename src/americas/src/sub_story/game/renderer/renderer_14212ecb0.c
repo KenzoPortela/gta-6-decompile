@@ -60,12 +60,12 @@ void sub_14212ecb0(struct s_14212ecb0_0 *a1, struct s_14212ecb0_1 *a2)
     v32 = v_fmuladd32x4(0x4200000042000000, v_shuffle64x2(v31, v31, 1, 3), v30);
     v33 = (void *)a2 + 48;
     *(uint128_t *)v33 = v32;
-    if (a2->f0xdc_8 != 0) {
+    if (__builtin_expect(!!(a2->f0xdc_8 != 0), 0)) {
         v34 = sub_144f62e80(*(uint64_u *)(*(uint64_u *)(a1->f0x8_64 + 0x3b30) + 8));
         v35 = VCALL(a1, 1)(a1);
         v36 = (struct s_14212ecb0_32 *)a1->f0x8_64;
         v37 = *(uint32_u *)(v34 + ((int64_t)(int32_t)v35 << 2) + 108);
-        if (v37 == (uint32_t)sub_144e05fa0(v36->f0x8_64)) {
+        if (__builtin_expect(!!(v37 == (uint32_t)sub_144e05fa0(v36->f0x8_64)), 0)) {
             v38 = 0;
         } else {
             v39 = VCALL(v36, 30)(v36, v37);

@@ -42,7 +42,7 @@ struct class_14668e1f0 *class_14668e1f0::deleting_dtor(uint64_t a2)
     this->f0x10_64 = (uint64_t)&g_14671def8;
     v1 = (void *)this->f0x20_64;
     v2 = this->f0x1c_32;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         v3 = ((uint64_t)v2 << 3) + ((uint64_t)v2 << 4);
         do {
             VCALL(v1, 0)(v1, 0);
@@ -53,7 +53,7 @@ struct class_14668e1f0 *class_14668e1f0::deleting_dtor(uint64_t a2)
         a2 = (uint32_t)a2;
     }
     this->f0x1c_32 = 0;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_144d9c130(((uint64_t)(v1)));
         a2 = (uint32_t)a2;
     }

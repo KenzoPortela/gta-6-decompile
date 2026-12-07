@@ -34,7 +34,7 @@ int8_t class_146609bf0::vf4(struct s_14004dc20_0 *a2)
         return 0;
     }
     v3 = this->f0x18_32;
-    if (v3 == 0) {
+    if (__builtin_expect(!!(v3 == 0), 0)) {
         return 1;
     }
     *(uint64_u *)local_30 = 0x200000002;
@@ -65,7 +65,7 @@ int8_t class_146609bf0::vf4(struct s_14004dc20_0 *a2)
     if ((uint32_t)v10 == 3) {
         return v3 == 1;
     }
-    if ((((uint32_t)v10 == 1) | (v3 != 1)) == 0) {
+    if (__builtin_expect(!!((((uint32_t)v10 == 1) | (v3 != 1)) == 0), 0)) {
         return 0;
     }
     v11 = v3 == 2;

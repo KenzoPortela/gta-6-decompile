@@ -15,11 +15,11 @@ void sub_1441aeeb0(struct s_1441aeeb0_0 *a1, struct s_1441aeeb0_1 *a2)
         a1->f0x14_32 = 0;
         v1 = a2->f0x14_32;
         if (v1 != 0) {
-            v2 = (void *)a2->f0x18_64;
             v3 = (uint64_t)v1 << 3;
+            v2 = (void *)a2->f0x18_64;
             if (a1->f0x10_32 < v1) {
                 v4 = a1->f0x18_64;
-                if (v4 != 0) {
+                if (__builtin_expect(!!(v4 != 0), 0)) {
                     sub_144d9c130(v4);
                 }
                 a1->f0x18_64 = 0;
@@ -37,11 +37,11 @@ void sub_1441aeeb0(struct s_1441aeeb0_0 *a1, struct s_1441aeeb0_1 *a2)
         a1->f0x24_32 = 0;
         v6 = a2->f0x24_32;
         if (v6 != 0) {
-            v7 = (void *)a2->f0x28_64;
             v8 = ((uint64_t)v6 << 3) + ((uint64_t)v6 << 4);
+            v7 = (void *)a2->f0x28_64;
             if (a1->f0x20_32 < v6) {
                 v9 = a1->f0x28_64;
-                if (v9 != 0) {
+                if (__builtin_expect(!!(v9 != 0), 0)) {
                     sub_144d9c130(v9);
                 }
                 a1->f0x28_64 = 0;

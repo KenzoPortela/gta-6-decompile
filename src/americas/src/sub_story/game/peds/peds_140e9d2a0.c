@@ -23,7 +23,7 @@ int32_t sub_140e9d2a0(struct s_140e9d2a0_0 *a1)
     if (a1 == NULL) {
         return 1;
     }
-    if (*(uint64_u *)&g_14ab56e38 == (uint64_t)a1) {
+    if (__builtin_expect(!!(*(uint64_u *)&g_14ab56e38 == (uint64_t)a1), 0)) {
         v1 = 7;
     } else if ((uint8_t)sub_144fe66a0(a1->f0x9c_32) == 0) {
         v1 = 1;
@@ -37,7 +37,7 @@ int32_t sub_140e9d2a0(struct s_140e9d2a0_0 *a1)
         v5 = v_fadd32x4(v_shuffle32x4(v4, v4, 0, 2, 4, 6), v_shuffle32x4(v4, v4, 1, 3, 5, 7));
         v6 = as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v5, v5, 0, 2, 4, 6), v_shuffle32x4(v5, v5, 1, 3, 5, 7)));
         v7 = as_f32(rsqrtss(as_u32(v6)));
-        if (4.0f > as_f32((uint32_t)(insert128(0x800000, (uint32_t)-(int32_t)(1.1754944e-38f <= v6), 0, 32) & insert128(0xbf000000, as_u32(f32_fma(f32_fma(v7 * v7 * v6, -0.5f, 0.5f), v7, v7) * v6), 0, 32)))) {
+        if (__builtin_expect(!!(4.0f > as_f32((uint32_t)(insert128(0x800000, (uint32_t)-(int32_t)(1.1754944e-38f <= v6), 0, 32) & insert128(0xbf000000, as_u32(f32_fma(f32_fma(v7 * v7 * v6, -0.5f, 0.5f), v7, v7) * v6), 0, 32)))), 0)) {
             local_88 = v2;
             sub_144dc3790(&local_88, &local_98);
             sub_144f2b0e0(&local_58);

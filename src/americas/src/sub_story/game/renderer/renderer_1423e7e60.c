@@ -97,7 +97,7 @@ void sub_1423e7e60(struct s_1423e7e60_0 *a1, struct s_1423e7e60_1 *a2, void *a3,
                 } else {
                     v46 = *(uint32_u *)((void *)v2 + ((uint64_t)v45 << 2) + 1892);
                 }
-                if (v42 > 14) {
+                if (__builtin_expect(!!(v42 > 14), 1)) {
                     v47 = 0x7f7fffff;
                 } else {
                     v47 = *(uint32_u *)((void *)v2 + ((uint64_t)v42 << 2) + 1892);
@@ -169,8 +169,8 @@ void sub_1423e7e60(struct s_1423e7e60_0 *a1, struct s_1423e7e60_1 *a2, void *a3,
     }
     *(uint32_u *)a3 = v3;
     v72 = (uint32_t)v3 + 3;
-    *(uint32_u *)a4 = v72 >> 2;
     v73 = (uint32_t)v72 & 0xfffffffc;
+    *(uint32_u *)a4 = v72 >> 2;
     v74 = *(uint32_u *)a3;
     if (v74 < v73) {
         v75 = ~v74;

@@ -9,7 +9,7 @@ uint64_t sub_140e04e60(uint32_t a1, struct s_145309310_1 *a2)
     struct s_140e04e60_32 *v1;
 
     v1 = (struct s_140e04e60_32 *)sub_145309310(a1, a2);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 1)) {
         v1 = (struct s_140e04e60_32 *)v1->f0x8_64;
     }
     return (uint64_t)v1;

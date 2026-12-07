@@ -69,7 +69,7 @@ uint32_t sub_1452d8930(void *a1, uint16_t a2, uint32_t a3, uint32_t a4, uint32_t
         v14 = 0;
         return a4 < v14 ? a4 : v14;
     }
-    if (a3 < 16) {
+    if (__builtin_expect(!!(a3 < 16), 0)) {
         v15 = 0;
         v14 = 0;
     } else {

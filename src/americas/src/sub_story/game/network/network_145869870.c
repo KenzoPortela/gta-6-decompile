@@ -12,8 +12,8 @@ uint128_t sub_145869870(void *a1, void *a2)
     uint128_t local_a8;
     uint8_t local_98[36];
 
-    v1 = *(uint128_t *)a1;
     local_b8 = *(uint128_t *)a2;
+    v1 = *(uint128_t *)a1;
     local_a8 = v1;
     sub_145116f90(&local_a8, &local_b8, local_98);
     v2 = *(uint32_u *)local_98;

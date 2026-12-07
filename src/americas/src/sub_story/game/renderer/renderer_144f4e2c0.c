@@ -11,7 +11,7 @@ void sub_144f4e2c0(struct s_144f4e2c0_0 *a1, struct s_144f4e2c0_1 *a2, uint32_t 
     void *v3;
     uint64_t v4, v5;
 
-    if (((uint8_t)a3 & 0xa) != 0) {
+    if (__builtin_expect(!!(((uint8_t)a3 & 0xa) != 0), 0)) {
         v1 = (uint8_t)sub_1400bd6a0(a1, a3);
         a1->f0x4_32 = a3;
     } else {
@@ -27,7 +27,7 @@ void sub_144f4e2c0(struct s_144f4e2c0_0 *a1, struct s_144f4e2c0_1 *a2, uint32_t 
             v5 = v5 + 8;
         } while (v4 != v5);
     }
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         sub_1400bd6b0(a1, a2->f0x8_64); return;
     }
     return;

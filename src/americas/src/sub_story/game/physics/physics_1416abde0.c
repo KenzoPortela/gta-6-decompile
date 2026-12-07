@@ -30,7 +30,7 @@ struct s_1416abde0_0 *sub_1416abde0(struct s_1416abde0_0 *a1)
             v9 = *(ptr_u *)v8;
             v10 = v7 + 8;
             v11 = *(uint32_u *)v10;
-            if (v11 != 0) {
+            if (__builtin_expect(!!(v11 != 0), 0)) {
                 v12 = (uint64_t)v11 * 272;
                 v13 = 0;
                 do {
@@ -103,7 +103,7 @@ struct s_1416abde0_0 *sub_1416abde0(struct s_1416abde0_0 *a1)
                 v9 = *(ptr_u *)v8;
             }
             *(uint32_u *)(v7 + 12) = 0;
-            if (v9 != NULL) {
+            if (__builtin_expect(!!(v9 != NULL), 0)) {
                 sub_144d9c130(v9);
             }
             *(uint32_u *)v10 = 0;

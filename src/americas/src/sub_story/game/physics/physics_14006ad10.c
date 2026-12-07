@@ -24,13 +24,13 @@ void sub_14006ad10(struct s_14006ad10_0 *a1, struct s_14006ad10_1 *a2)
     } else {
         v6 = (struct s_14006ad10_32 *)a1->f0x0_64;
         v7 = a1->f0x8_32;
-        if (v7 == (uint32_t)sub_144e05fa0(v6->f0x8_64)) {
+        if (__builtin_expect(!!(v7 == (uint32_t)sub_144e05fa0(v6->f0x8_64)), 0)) {
             v4 = 0;
             v5 = 0xffffffff;
         } else {
             v8 = VCALL(v6, 30)(v6, v7);
             v9 = sub_144da5a50(v2, (uint32_t)v8);
-            if ((uint32_t)v9 == -1) {
+            if (__builtin_expect(!!((uint32_t)v9 == -1), 0)) {
                 v4 = 0;
                 v5 = 0xffffffff;
             } else {

@@ -33,7 +33,7 @@ void *sub_145764420(struct s_145764420_0 *a1, void *a2)
     uint128_t local_a8;
 
     v1 = a1->f0x2ec0_32;
-    if (v1 < 1) {
+    if (__builtin_expect(!!(v1 < 1), 0)) {
         v2 = 0;
     } else {
         v3 = *(uint64_u *)&g_14ab83ef0;
@@ -61,7 +61,7 @@ void *sub_145764420(struct s_145764420_0 *a1, void *a2)
             if (v14 == 0x3fff) goto continue_b21;
             if ((v13 & 0xc000) != 0) goto continue_b21;
             local_100 = v2;
-            if (local_d0 <= v14) {
+            if (__builtin_expect(!!(local_d0 <= v14), 1)) {
                 v2 = local_100;
             } else if (v13 >> 16 != *(uint16_u *)(local_d8 + (v14 << 1))) {
                 v2 = local_100;

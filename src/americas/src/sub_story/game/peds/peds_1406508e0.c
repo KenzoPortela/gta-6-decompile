@@ -47,7 +47,7 @@ uint64_t sub_1406508e0(struct s_1406508e0_0 *a1, struct s_1406508e0_1 *a2)
             continue_b9:
                 v5 = (struct s_1406508e0_32 *)(v7 - v3 + 1);
                 v6 = v7 < v3;
-                if (v7 != v3) {
+                if (__builtin_expect(!!(v7 != v3), 0)) {
                     v7 = v7 + 1;
                 } else {
                     break;
@@ -100,7 +100,7 @@ int8_t sub_140650a30(struct s_140650a30_0 *a1, struct s_140650a30_1 *a2)
                 v6 = v6 + 1;
             } while (v6 < (uint64_t)v5);
         }
-        if (v1->f0x5e_8 == 1) {
+        if (__builtin_expect(!!(v1->f0x5e_8 == 1), 0)) {
             v8 = (struct class_146600350 *)a1->f0x100_64;
             if (v8 == NULL) {
                 v2 = 1;

@@ -12,11 +12,11 @@
 void class_146187b70::ctor_15()
 {
     struct s_14553e950_32 *v1;
-    uint16_t v2;
+    int16_t v2;
     uint64_t v3, v4;
 
     this->vt = ((struct class_146187b70_vtbl *)((void *)&g_1466dff70));
-    if (this->f0x18_64 != 0) {
+    if (__builtin_expect(!!(this->f0x18_64 != 0), 0)) {
         v1 = (struct s_14553e950_32 *)sub_1453b9a20(((struct class_1466dff70 *)(this)));
         if (v1 != NULL) {
             v2 = this->f0x10_16;
@@ -32,7 +32,7 @@ void class_146187b70::ctor_15()
     this->f0x10_16 = 0;
     this->f0x20_64 = 0;
     this->vt = ((struct class_146187b70_vtbl *)((void *)&g_146187b70));
-    if (this->f0x12_16 != 0) {
+    if (__builtin_expect(!!(this->f0x12_16 != 0), 0)) {
         v4 = this->f0x8_64;
         if (v4 != 0) {
             sub_144d9c130(v4); return;

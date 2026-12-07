@@ -40,19 +40,19 @@ void sub_1423d9f10(void *a1, uint64_t a2, void *a3, uint32_t a4)
             v11 = local_58;
             if ((uint16_t)v11 == 0xffff || (uint16_t)v3 != (uint16_t)(v11 >> 16)) goto continue_b10;
             v12 = v5;
-            if (v5 != (uint32_t)v6) {
+            if (__builtin_expect(!!(v5 != (uint32_t)v6), 0)) {
                 *(uint32_u *)(v7 + (v12 << 2)) = v10;
                 v9 = *(uint32_u *)&g_14abcc5c0;
                 v5 = v5 + 1;
             } else {
                 v6 = (v5 < 2 ? 1 : v5 >> 1) + v5;
                 v13 = (void *)sub_144d9c140(4, v6 << 2);
-                if (v5 != 0) {
+                if (__builtin_expect(!!(v5 != 0), 0)) {
                     *(ptr_u *)&local_54[4] = v13;
                     memcpy(v13, v7, v12 << 2);
                     v13 = *(ptr_u *)&local_54[4];
                 }
-                if (v7 != NULL) {
+                if (__builtin_expect(!!(v7 != NULL), 0)) {
                     sub_144d9c130(v7);
                 }
                 *(uint32_u *)(v13 + (v12 << 2)) = v10;

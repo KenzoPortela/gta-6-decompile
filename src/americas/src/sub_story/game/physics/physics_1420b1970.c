@@ -10,7 +10,7 @@ int8_t sub_1420b1970(struct class_1465a8b10 *a1, uint32_t a2)
     uint8_t v2;
 
     v1 = sub_144dacd70();
-    if ((uint8_t)v1 != 0) {
+    if (__builtin_expect(!!((uint8_t)v1 != 0), 0)) {
         v2 = a2 == 0;
     } else {
         v3 = a2;

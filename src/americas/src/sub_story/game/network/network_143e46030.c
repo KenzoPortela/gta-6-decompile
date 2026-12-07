@@ -14,7 +14,7 @@ int32_t sub_143e46030(uint8_t a1, uint32_t a2, struct s_143e46030_2 *a3)
     uint64_t v2, v3, v8, v9, v10, v11;
     void *v5, *v7, *v13;
 
-    if (sub_140065fb0(a1, a2) == 0) {
+    if (__builtin_expect(!!(sub_140065fb0(a1, a2) == 0), 0)) {
         v1 = 0;
     } else {
         v2 = sub_143e46150(a1, a2, 0x1c65c1aa, a3);
@@ -161,7 +161,7 @@ int32_t sub_143e46150(uint8_t a1, uint32_t a2, uint32_t a3, struct s_143e46150_3
                     }
                     v28 = (void *)v7->f0x10_64;
                     v29 = (uint64_t)v27 << 2;
-                    if (a4->f0x0_32 >= v27) {
+                    if (__builtin_expect(!!(a4->f0x0_32 >= v27), 0)) {
                         v30 = (void *)a4->f0x8_64;
                     } else {
                         a4->f0x8_64 = 0;
@@ -257,7 +257,7 @@ void sub_143e46410(uint64_t a1, uint64_t a2, struct s_143e46410_2 *a3)
             do {
                 v6 = (void *)a3->f0x8_64;
                 v7 = a3->f0x4_32;
-                if (v7 != 0) {
+                if (__builtin_expect(!!(v7 != 0), 1)) {
                     v8 = *(uint32_u *)v4;
                     v9 = (uint64_t)v7 << 2;
                     v10 = 0;

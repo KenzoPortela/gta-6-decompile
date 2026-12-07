@@ -14,7 +14,7 @@ void sub_141775370(struct class_1463b0070 *a1)
     struct s_141775370_32 *v3;
 
     v1 = sub_141778ed0(a1->f0x158_64, a1->f0x3a4_32);
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         v2 = 0x1ffff;
     } else {
         v3 = *(ptr_u *)&g_1499a9fe0;

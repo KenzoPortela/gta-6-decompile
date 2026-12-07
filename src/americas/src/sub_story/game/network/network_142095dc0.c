@@ -26,18 +26,18 @@ int32_t sub_142095dc0(struct s_142095dc0_0 *a1, void *a2, uint32_t a3, void *a4)
     if ((a1->f0x298_8 & 4) != 0) {
         return v1;
     }
-    v2 = *(uint128_t *)a4;
     local_68 = *(uint128_t *)a2;
+    v2 = *(uint128_t *)a4;
     sub_144dc3790(&local_68, &local_48);
     local_78 = v2;
     sub_144dc3790(&local_78, &local_58);
-    v3 = local_48;
     v4 = local_58;
+    v3 = local_48;
     v1 = ((uint64_t)&local_48 & 0xffffffffffffff00) | 1;
     v5 = v_fsub32x4(v3, v4);
     v6 = v_shuffle32x4(v_fmul32x4(v5, v5), 0, 0, 1, 2, 7);
     v7 = v_fadd32x4(v_shuffle32x4(v6, v6, 0, 2, 4, 6), v_shuffle32x4(v6, v6, 1, 3, 5, 7));
-    if (as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v7, v7, 0, 2, 4, 6), v_shuffle32x4(v7, v7, 1, 3, 5, 7))) > 900.0f) {
+    if (__builtin_expect(!!(as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v7, v7, 0, 2, 4, 6), v_shuffle32x4(v7, v7, 1, 3, 5, 7))) > 900.0f), 1)) {
         return v1;
     }
     v8 = v_fsub32x4(v4, v3);

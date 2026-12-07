@@ -18,7 +18,7 @@ int32_t sub_14213f3b0(uint32_t a1)
     v1 = *(ptr_u *)(sub_144dd79f0(a1) + 4584);
     v2 = (struct s_140079270_0 *)sub_144d9f7c0(a1);
     v3 = ((uint64_t)a1 & 0xffffffffffffff00) | 1;
-    if ((uint8_t)sub_144eea730(v2, 1, 0) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_144eea730(v2, 1, 0) != 0), 0)) {
         return v3;
     }
     if (v1 == NULL) {

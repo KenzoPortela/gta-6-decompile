@@ -15,8 +15,8 @@ void sub_14010a3c0(void *a1, void *a2, uint32_t a3)
     if (a3 == 0) {
         return;
     }
-    v1 = *(ptr_u *)&g_148566280;
     v2 = (uint64_t)a3 << 2;
+    v1 = *(ptr_u *)&g_148566280;
     v3 = (struct s_14010a3c0_33 *)v1->f0x10_64;
     v4 = (void *)v3->f0x18_64;
     v5 = 0;

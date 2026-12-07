@@ -14,10 +14,10 @@ int32_t class_14632efa0::vf6(struct s_1400f0f10_33 *a2)
     uint128_t v11, v15;
 
     v1 = (uint8_t)sub_14019b9f0(this->f0x14_32);
-    if (v1 == 1) {
+    if (__builtin_expect(!!(v1 == 1), 0)) {
         v2 = 1;
     } else {
-        if ((a2->f0x29_8 & 0x10) != 0) {
+        if (__builtin_expect(!!((a2->f0x29_8 & 0x10) != 0), 0)) {
             return 0;
         }
         v3 = *(uint32_u *)&g_14a922eb8;
@@ -27,8 +27,8 @@ int32_t class_14632efa0::vf6(struct s_1400f0f10_33 *a2)
         v4 = this->f0x10_32;
         v5 = v3 - 1;
         v6 = v4 + 0x916888f500000000;
-        v7 = *(ptr_u *)&g_14a922ec0;
         v8 = (v4 ^ 0x916888f548b4447a) * 0xff51afd7ed558ccd;
+        v7 = *(ptr_u *)&g_14a922ec0;
         v9 = ((v8 >> 33) ^ v8) * 0xc4ceb9fe1a85ec53;
         v10 = (v9 >> 33) ^ v9;
         v11 = (uint8_t)v10 & 0x7f;
@@ -43,7 +43,7 @@ int32_t class_14632efa0::vf6(struct s_1400f0f10_33 *a2)
                 for (;;) {
                     v18 = ctz32(v17);
                     if (*(uint64_u *)(((char *)(v14)) + ((uint64_t)v18 << 3) + 16) == v6) {
-                        if ((v18 | (v13 << 4)) != -1) {
+                        if (__builtin_expect(!!((v18 | (v13 << 4)) != -1), 1)) {
                             return 0;
                         }
                         return (uint32_t)(v1 == 0);

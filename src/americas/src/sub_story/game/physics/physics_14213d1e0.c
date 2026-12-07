@@ -14,17 +14,17 @@ int8_t sub_14213d1e0(uint64_t a1, struct s_14213d1e0_1 *a2)
     void *v3, *v4, *v10, *v11, *v21, *v23, *v25;
     uint64_t v5, v6, v12, v13, v16, v22, v24, v27;
     struct s_14213d1e0_33 *v8;
-    int32_t v9;
+    uint32_t v9;
     struct s_14213d1e0_34 *v19;
     uint8_t v28, v29;
 
     v1 = *(ptr_u *)&g_14a922f30;
-    if (((a1 == 0) | (v1 == NULL)) != 0) {
+    if (__builtin_expect(!!(((a1 == 0) | (v1 == NULL)) != 0), 0)) {
         return 0;
     }
     if (v1->f0x20_8 != 1 || v1->f0x21_8 == 1) {
         v2 = v1->f0x14_32;
-        if (v2 == 0) {
+        if (__builtin_expect(!!(v2 == 0), 1)) {
             return 0;
         }
         v3 = (void *)v1->f0x18_64;
@@ -74,13 +74,13 @@ int8_t sub_14213d1e0(uint64_t a1, struct s_14213d1e0_1 *a2)
     }
     v18 = a2->f0x10_32;
     v19 = (struct s_14213d1e0_34 *)sub_1401ec9a0(v8->f0x10_64);
-    v20 = v19->f0x4_32;
     v21 = (void *)v19->f0x8_64;
+    v20 = v19->f0x4_32;
     v22 = (uint64_t)v20 << 2;
     v23 = v21 + v22;
     v24 = 0;
     do {
-        if (v20 == 0) {
+        if (__builtin_expect(!!(v20 == 0), 0)) {
             v25 = v21;
             goto continue_b25;
         }
@@ -88,7 +88,7 @@ int8_t sub_14213d1e0(uint64_t a1, struct s_14213d1e0_1 *a2)
         v25 = v21;
         v27 = v22;
         while (*(uint32_u *)v25 != v26) {
-            if (v27 == 4) {
+            if (__builtin_expect(!!(v27 == 4), 0)) {
                 v25 = v23;
                 break;
             }

@@ -15,10 +15,10 @@ void class_14659e650::sub_1420ac0b0(uint32_t a2)
     v1 = this->f0x28_16;
     v2 = (void *)this->f0x20_64;
     v3 = (void *)sub_144d9c140(8, (uint64_t)a2 << 3);
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         memcpy(v3, v2, (uint32_t)v1 << 3);
     }
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 0)) {
         sub_144d9c130(((uint64_t)(v2)));
     }
     this->f0x2a_16 = a2;

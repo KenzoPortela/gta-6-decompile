@@ -75,11 +75,11 @@ void sub_143d43720(struct s_143d43720_0 *a1, uint32_t a2, void *a3, uint32_t a4)
             v15 = (v12 < 2 ? 1 : v12 >> 1) + v12;
             v14 = (void *)sub_144d9c140(4, (uint64_t)v15 << 2);
             v16 = a1->f0x334_32;
-            if (v16 != 0) {
+            if (__builtin_expect(!!(v16 != 0), 0)) {
                 memcpy(v14, a1->f0x338_64, (uint64_t)v16 << 2);
             }
             v17 = a1->f0x338_64;
-            if (v17 != 0) {
+            if (__builtin_expect(!!(v17 != 0), 0)) {
                 sub_144d9c130(v17);
             }
             a1->f0x338_64 = (uint64_t)v14;

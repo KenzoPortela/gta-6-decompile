@@ -39,14 +39,14 @@ int32_t sub_141819290(struct s_141819290_0 *a1)
     v3 = ((v1 >> 33) ^ v1) * 0xff51afd7ed558ccd;
     v4 = ((v3 >> 33) ^ v3) * 0xc4ceb9fe1a85ec53;
     v5 = (uint32_t)(v4 >> 33) ^ (uint32_t)v4;
-    if (v1 != 0 && v2 != 0) {
+    if (__builtin_expect(!!(v1 != 0 && v2 != 0), 1)) {
         v6 = v2 - 1;
         v7 = *(uint64_u *)&g_1475a7ed8;
         v8 = v6 & v5;
         v9 = (void *)(v7 + (v8 << 4));
         v10 = *(uint64_u *)v9;
         v11 = v10 != 0;
-        if (v10 != 0 && v10 != v1) {
+        if (__builtin_expect(!!(v10 != 0 && v10 != v1), 1)) {
             v12 = (void *)(v7 + 16);
             do {
                 v8 = (uint32_t)(((v8 << 4) + (uint64_t)v12 - v7) >> 4) & v6;
@@ -110,7 +110,7 @@ int32_t sub_141819290(struct s_141819290_0 *a1)
         L_b30:
             if ((uint32_t)v22 == (uint32_t)v25) break;
             v31 = (uint32_t)v25;
-            if (*(uint64_u *)(v24 + (v31 << 4)) != 0) {
+            if (__builtin_expect(!!(*(uint64_u *)(v24 + (v31 << 4)) != 0), 1)) {
                 v22 = v31;
                 goto break_b26;
             }

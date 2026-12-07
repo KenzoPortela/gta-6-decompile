@@ -63,7 +63,7 @@ void sub_140654290(struct s_140654290_0 *a1, uint16_t a2)
     v2 = sub_140654310(v1, a1->f0x58_16, a2);
     v3 = (uint32_t)a2 << 4;
     v4 = sub_140654320(*(uint64_u *)(v1 + v3));
-    if ((uint8_t)v2 != 0) {
+    if (__builtin_expect(!!((uint8_t)v2 != 0), 0)) {
         if ((uint8_t)v4 == 0) {
             sub_1406543d0(a1, a2);
         }
@@ -92,7 +92,7 @@ int8_t sub_140654320(struct s_140654320_0 *a1)
     if ((a1->f0x15_8 & 0x40) != 0) {
         return 0;
     }
-    if ((a1->f0x14_8 & 0x1f) == 17) {
+    if (__builtin_expect(!!((a1->f0x14_8 & 0x1f) == 17), 1)) {
         v1 = a1->f0x24_32;
         if (v1 == 0) {
             return 0;

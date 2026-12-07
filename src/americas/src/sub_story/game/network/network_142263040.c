@@ -42,12 +42,12 @@ void sub_1422630b0(struct s_1422630b0_0 *a1)
     struct s_141dee6c0_0 *v2;
     void *v3;
     uint64_t v4, v8;
-    int8_t v6;
+    uint8_t v6;
     bool v7;
     uint32_t local_12c;
     uint8_t local_128[256];
 
-    if ((~a1->f0x54_32 & 0x3fffff) == 0) {
+    if (__builtin_expect(!!((~a1->f0x54_32 & 0x3fffff) == 0), 0)) {
         v1 = a1->f0x50_32;
         v2 = *(ptr_u *)&g_148fdce30;
         if ((~v1 & 0x3fffff) != 0) {
@@ -60,7 +60,7 @@ void sub_1422630b0(struct s_1422630b0_0 *a1)
         sub_14599a510(v2, &local_12c);
         v5 = local_12c;
         a1->f0x54_32 = v5;
-        if ((~v5 & 0x3fffff) != 0) {
+        if (__builtin_expect(!!((~v5 & 0x3fffff) != 0), 0)) {
             a1->f0x58_8 = 4;
             return;
         }

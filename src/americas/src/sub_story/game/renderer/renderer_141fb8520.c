@@ -45,7 +45,7 @@ void sub_141fb8520(struct s_141fb8520_0 *a1, void *a2, void *a3, void *a4)
         if (v4 == NULL) goto continue_b5;
         if ((uint8_t)sub_14519fae0(v4, local_130) == 0) goto continue_b5;
         v5 = *(ptr_u *)(v2 + 8);
-        if (v5 == NULL) {
+        if (__builtin_expect(!!(v5 == NULL), 1)) {
             return;
         }
         v6 = v5->f0x0_f32;

@@ -8,13 +8,13 @@
 int8_t sub_144db64d0(struct s_144db64d0_0 *a1)
 {
     uint8_t v1;
-    int32_t v2;
+    uint32_t v2;
     uint64_t v3, v4;
-    uint32_t v5, v7, v8, v9;
+    int32_t v5, v7, v8, v9;
     bool v6;
 
     v1 = 1;
-    if ((a1->f0xc_16 | a1->f0x14_16) != 0 || (a1->f0x19_8 & 0xf1) != 0) {
+    if (__builtin_expect(!!((a1->f0xc_16 | a1->f0x14_16) != 0 || (a1->f0x19_8 & 0xf1) != 0), 1)) {
         return v1;
     }
     if (a1->f0xe_16 != 0) {
@@ -30,7 +30,7 @@ int8_t sub_144db64d0(struct s_144db64d0_0 *a1)
     v4 = sub_144d9eda0();
     v5 = a1->f0x0_32 & 0xfffffff;
     v6 = v5 == 0xfffffff;
-    if (v6) {
+    if (__builtin_expect(!!(v6), 0)) {
         v7 = 189;
     } else {
         v7 = v5 - (uint32_t)(((uint64_t)v5 * 0x104949cd) >> 37) * 503;

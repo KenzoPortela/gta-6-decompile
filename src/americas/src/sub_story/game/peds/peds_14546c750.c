@@ -43,8 +43,8 @@ void sub_14546c750(void *a1, void *a2)
                 v7 = as_f32(v8->f0xc_32);
             }
         }
-        if ((v6 & v1) == 0) {
-            if (!(*(float_u *)&g_1488cd910 > *(float_u *)(v3 - 24)) && !(v7 > *(float_u *)&g_146b520a4)) {
+        if (__builtin_expect(!!((v6 & v1) == 0), 1)) {
+            if (__builtin_expect(!!(!(*(float_u *)&g_1488cd910 > *(float_u *)(v3 - 24)) && !(v7 > *(float_u *)&g_146b520a4)), 0)) {
                 v9 = v3 - 20;
                 *(uint8_t *)v9 = *(uint8_t *)v9 & 0xfe;
                 goto continue_b4;
@@ -77,7 +77,7 @@ void sub_14546c750(void *a1, void *a2)
         v18 = v3 - 20;
         *(uint8_t *)v18 = *(uint8_t *)v18 & 0xfe;
     continue_b4:
-        if (v3 == a2) {
+        if (__builtin_expect(!!(v3 == a2), 1)) {
             break;
         } else {
             v3 = v3 + 32;

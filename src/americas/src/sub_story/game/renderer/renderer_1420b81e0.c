@@ -20,9 +20,9 @@ void sub_1420b81e0(struct class_1465b6020 *a1)
     v2 = sub_140d9b440(a1);
     v3 = *(uint8_t *)&g_14ab83d32;
     v4 = v2 != 0;
-    if (((v3 ^ 1) | v4) == 0) {
+    if (__builtin_expect(!!(((v3 ^ 1) | v4) == 0), 1)) {
         a1->f0xc2b_16 = 0;
-        if (a1->f0xbee_8 == 0) {
+        if (__builtin_expect(!!(a1->f0xbee_8 == 0), 1)) {
             v5 = 0;
             a1->f0xc2d_8 = v5;
             v6 = 0;
@@ -34,7 +34,7 @@ void sub_1420b81e0(struct class_1465b6020 *a1)
         v8 = v7;
         if (v4) {
             v9 = a1->f0xc2b_8 & a1->f0xbef_8;
-            if ((v4 & v3) == 0) {
+            if (__builtin_expect(!!((v4 & v3) == 0), 0)) {
                 v10 = (v7 | v9) & 1;
                 v1 = (struct s_1420b81e0_32 *)(((uint64_t)v1 & 0xffffffffffffff00) | v10);
                 a1->f0xc2b_8 = v10;

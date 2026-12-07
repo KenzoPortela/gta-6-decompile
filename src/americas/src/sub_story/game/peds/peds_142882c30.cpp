@@ -17,7 +17,7 @@ struct s_1412da940_0 *class_1462fafd0::vf2()
     if (v1 == NULL) {
         return v1;
     }
-    if (this->f0x18_8 != 1) {
+    if (__builtin_expect(!!(this->f0x18_8 != 1), 0)) {
         sub_142844d60(v1);
     } else {
         sub_142847340(v1, 0);

@@ -14,7 +14,7 @@ void class_1463e2ce0::vf6()
     struct s_1432d58a0_33 *v4, *v11;
     void *v6, *v7, *v14, *v15, *v21, *v22, *v26;
     uint64_t v8, v9, v16, v17, v23, v24, v25, v28;
-    int32_t v13;
+    uint32_t v13;
 
     v1 = ((struct s_140ed14d0_32 *)(*(ptr_u *)&g_148fe1198));
     if (v1 != NULL) {
@@ -33,7 +33,7 @@ void class_1463e2ce0::vf6()
                 for (;;) {
                     v10 = *(uint32_u *)(((char *)(v6)) + v9);
                     v11 = ((struct s_140ed14d0_33 *)(((char *)(v7)) + v10));
-                    if (*(uint32_u *)((v10 != 0 ? (uint64_t)v11 : (uint64_t)v10) + 32) == v2) {
+                    if (__builtin_expect(!!(*(uint32_u *)((v10 != 0 ? (uint64_t)v11 : (uint64_t)v10) + 32) == v2), 1)) {
                         v3 = v5;
                         break;
                     }

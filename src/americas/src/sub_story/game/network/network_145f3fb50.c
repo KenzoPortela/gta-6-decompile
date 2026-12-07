@@ -10,7 +10,7 @@ void sub_145f3fb50(void)
     uint32_t v2, v3;
 
     v1 = *(ptr_u *)&g_146e08bb0;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return;
     }
     v2 = atomic_add32((uint64_t)&v1->f0x8_32, 0xffffffff);

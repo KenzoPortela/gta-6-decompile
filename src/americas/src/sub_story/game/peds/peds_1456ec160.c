@@ -14,7 +14,7 @@ void sub_1456ec160(struct s_1456ec160_0 *a1, uint32_t a2, uint64_t a3)
 
     v1 = sub_144d9c140(16, (uint64_t)a2 << 6);
     v2 = a1->f0x4_32;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         v3 = (void *)a1->f0x8_64;
         v4 = (uint64_t)v2 << 6;
         v5 = v3 + 48;
@@ -38,7 +38,7 @@ void sub_1456ec160(struct s_1456ec160_0 *a1, uint32_t a2, uint64_t a3)
         } while (v4 != 0);
     }
     v9 = a1->f0x8_64;
-    if (v9 != 0) {
+    if (__builtin_expect(!!(v9 != 0), 0)) {
         sub_144d9c130(v9);
     }
     a1->f0x8_64 = v1;

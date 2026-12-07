@@ -14,14 +14,14 @@ void sub_143ed7bd0(struct s_143ed7bd0_0 *a1, uint64_t a2, uint64_t a3, uint128_t
 
     v1 = (void *)a1->f0x8_64;
     v2 = a1->f0x0_32;
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 0)) {
         v3 = 0;
     } else {
         v4 = (uint64_t)v2 << 3;
         v5 = 0;
         do {
             v6 = *(ptr_u *)(v1 + v5);
-            if (v6 != NULL) {
+            if (__builtin_expect(!!(v6 != NULL), 0)) {
                 VCALL(v6, 2)(v6);
                 a2 = (uint32_t)a2;
                 a4 = __clobbered_xmm3;
@@ -32,7 +32,7 @@ void sub_143ed7bd0(struct s_143ed7bd0_0 *a1, uint64_t a2, uint64_t a3, uint128_t
         v3 = a1->f0x0_32;
         v1 = (void *)a1->f0x8_64;
     }
-    if (v3 < (uint32_t)a2) {
+    if (__builtin_expect(!!(v3 < (uint32_t)a2), 0)) {
         v7 = (void *)a1 + 16;
         if (((v1 == NULL) | (v7 == v1)) == 0) {
             sub_144d9c130(v1);

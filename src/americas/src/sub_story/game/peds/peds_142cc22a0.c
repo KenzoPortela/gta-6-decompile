@@ -27,7 +27,7 @@ uint64_t class_1463675c0__vf19(uint64_t a1, struct s_142cc22a0_1 *a2)
     v5 = *(ptr_u *)v1;
     if (v5 != NULL) {
         v1 = (void *)sub_14100fa50(*(uint32_u *)(v5 + v3 * *(uint32_u *)(v1 + 8) + 156));
-        if (v1 != NULL) {
+        if (__builtin_expect(!!(v1 != NULL), 1)) {
             if (*(uint8_t *)(v1 + 352) == 0) {
                 *(uint8_t *)(v1 + 352) = 1;
             }

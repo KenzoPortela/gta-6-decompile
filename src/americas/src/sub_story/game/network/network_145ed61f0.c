@@ -9,7 +9,7 @@ float sub_145ed61f0(uint128_t a1)
     uint128_t v2, v6;
 
     v1 = f32_max_x86(as_f32((uint32_t)(a1 ^ u128(0x8000000080000000, 0x8000000080000000))), as_f32((uint32_t)a1));
-    if (!(1.1920929e-7f >= v1)) {
+    if (__builtin_expect(!!(!(1.1920929e-7f >= v1)), 0)) {
         v2 = powf(v1, *(uint32_u *)&g_1480126e0);
         v3 = as_f32((uint32_t)v2) * *(float_u *)&g_1480126ec;
         v4 = *(float_u *)g_1480126e4;
@@ -33,7 +33,7 @@ float sub_145ed62c0(uint128_t a1)
     uint32_t v7;
 
     v1 = f32_max_x86(as_f32((uint32_t)(a1 ^ u128(0x8000000080000000, 0x8000000080000000))), as_f32((uint32_t)a1));
-    if (!(1.1920929e-7f >= v1)) {
+    if (__builtin_expect(!!(!(1.1920929e-7f >= v1)), 0)) {
         v2 = powf(v1, *(uint32_u *)&g_1480126c0);
         v3 = as_f32((uint32_t)v2) * *(float_u *)&g_1480126cc;
         v4 = *(float_u *)g_1480126c4;

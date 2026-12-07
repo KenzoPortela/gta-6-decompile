@@ -20,7 +20,7 @@ void sub_1451c4580(void *a1)
         v6 = *(v256_u *)(v1 + 60);
         *(v256_u *)&local_68[20] = *(v256_u *)(v1 + 80);
         *(v256_u *)local_68 = v6;
-        if (v5 >= *(int32_u *)a1) {
+        if (__builtin_expect(!!(v5 >= *(int32_u *)a1), 0)) {
             if (v5 >= *(int32_u *)(v4 - 56)) {
                 v7 = v4;
                 goto continue_b3;

@@ -50,7 +50,7 @@ void sub_141bb67b0(struct class_1461fd4e0 *a1)
         sub_144eaa760(local_38);
         v6 = *(ptr_u *)local_38;
         v9 = *(uint32_u *)&local_38[8];
-        if (((v9 != -1) | (v6 != NULL)) == 0) {
+        if (__builtin_expect(!!(((v9 != -1) | (v6 != NULL)) == 0), 1)) {
             return;
         }
         v8 = v9;

@@ -22,7 +22,7 @@ void sub_140e427c0(struct class_1465b2740 *a1, void *a2, struct s_140e427c0_2 *a
     uint32_t local_44;
 
     v1 = a5;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         v2 = 0;
         *(uint32_u *)a2 = v2;
         return;
@@ -108,7 +108,7 @@ void sub_140e427c0(struct class_1465b2740 *a1, void *a2, struct s_140e427c0_2 *a
 L_b11:
     if (v12 != 0) {
         v22 = (struct s_140e427c0_34 *)sub_140521fa0(a1->f0x2fc_32, a1->f0x300_64, local_48);
-        if (v22 == NULL || v22->f0x8_32 == v12) {
+        if (__builtin_expect(!!(v22 == NULL || v22->f0x8_32 == v12), 0)) {
             v2 = v12;
         } else {
             v2 = 0;

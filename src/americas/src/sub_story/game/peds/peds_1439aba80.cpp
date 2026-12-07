@@ -39,8 +39,8 @@ void sub_1439aba80(struct s_1439aba80_0 *a1, struct s_1439aba80_1 *a2, struct s_
     v4 = a1->f0xa0_8;
     a1->f0xa0_8 = v4 & 0xf7;
     v5 = (v4 & 0xf5) | ((a3->f0x3c_32 == 2) << 1);
-    a1->f0xa0_8 = v5;
     v6 = (v5 & 0xc7) | ((a3->f0x13_8 == 2) << 4);
+    a1->f0xa0_8 = v5;
     a1->f0xa0_8 = v6;
     a1->f0xa0_8 = (v6 & 0x57) | (a3->f0x3d8_8 << 7);
     a1->f0x9c_32 = 0;

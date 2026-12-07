@@ -20,7 +20,7 @@ uint64_t class_1461fb7d0::vf16(struct s_140001550_33 *a2, struct s_140001550_33 
     sub_14505b690(((struct class_1465eac40 *)(local_40)), ((void *)(*(uint64_u *)(this->f0x10_64 + 16))));
     v1 = (struct s_141f84480_33 *)sub_1403744e0(((void *)(*(uint64_u *)&local_40[8])));
     v2 = v1->f0x4_32;
-    if (v2 != 3) {
+    if (__builtin_expect(!!(v2 != 3), 0)) {
         if (v2 != 2) {
             if (v2 != 1) {
                 return (uint64_t)v1;

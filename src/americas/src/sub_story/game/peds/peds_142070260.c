@@ -35,14 +35,14 @@ void sub_142070260(struct s_142070260_0 *a1)
         v4 = *(ptr_u *)(v2 + (v3 << 3));
         if (v4 != NULL) break;
         v3 = v3 + 1;
-        if ((uint32_t)v1 == v3) {
+        if (__builtin_expect(!!((uint32_t)v1 == v3), 1)) {
             return;
         }
     }
     v5 = *(uint32_u *)&g_1491ad8c8;
     v6 = v1;
     do {
-        if (v5 != 0) {
+        if (__builtin_expect(!!(v5 != 0), 0)) {
             v7 = v4->f0x0_64;
             v8 = *(ptr_u *)(*(uint64_u *)&g_1491ad8c0 + ((v7 % v5) << 3));
             if (v8 != NULL) {

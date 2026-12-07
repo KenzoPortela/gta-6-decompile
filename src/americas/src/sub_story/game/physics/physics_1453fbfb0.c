@@ -21,13 +21,13 @@ void sub_1453fbfb0(struct s_1453fbfb0_0 *a1)
     if (v1 <= 0xffffffef) {
         if (a1->f0x0_32 >= v2) {
             v3 = v1;
-            v4 = (void *)a1->f0x8_64;
             v5 = (uint64_t)v2 << 3;
+            v4 = (void *)a1->f0x8_64;
         } else {
             v5 = (uint64_t)v2 << 3;
             v4 = (void *)sub_144d9c140(2, v5);
             v6 = a1->f0x4_32;
-            if (v6 != 0) {
+            if (__builtin_expect(!!(v6 != 0), 0)) {
                 memcpy(v4, a1->f0x8_64, (uint64_t)v6 << 3);
             }
             v7 = a1->f0x8_64;

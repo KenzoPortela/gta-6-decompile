@@ -10,7 +10,7 @@ void sub_142787490(uint32_t a1, float a2, float a3, uint128_t a4)
     uint64_t v1;
     uint32_t v2;
 
-    if (1.0f > a2 && f32_min_x86(as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f < a3), insert128(a4, as_u32(as_f32((uint32_t)a4) / a3), 0, 32), u128(0x3f8000003f800000, 0x3f8000003f800000))) + a2, 1.0f) >= 1.0f) {
+    if (__builtin_expect(!!(1.0f > a2 && f32_min_x86(as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f < a3), insert128(a4, as_u32(as_f32((uint32_t)a4) / a3), 0, 32), u128(0x3f8000003f800000, 0x3f8000003f800000))) + a2, 1.0f) >= 1.0f), 1)) {
         v1 = sub_144fd53c0();
         v2 = (uint32_t)sub_144dc06d0(a1, (uint32_t)v1);
     }

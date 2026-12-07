@@ -8,10 +8,10 @@ int32_t sub_1455a08a0(struct s_144da2980_0 *a1, void *a2, uint32_t a3, void *a4)
     struct s_1455a08a0_32 *v1;
     uint16_t v2;
     uint64_t v3, v4, v5, v6, v7, v10, v12;
-    uint32_t v8, v9, v11;
+    int32_t v8, v9, v11;
 
     v1 = (struct s_1455a08a0_32 *)sub_144da2980(a1);
-    if (a3 == 0) {
+    if (__builtin_expect(!!(a3 == 0), 0)) {
         return 0;
     }
     v2 = v1->f0x7e_16;

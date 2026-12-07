@@ -48,7 +48,7 @@ void sub_142bc3200(void *a1, uint32_t a2, uint64_t a3)
                 v15 = *(uint32_u *)(v14 + 24);
                 v16 = *(ptr_u *)(v14 + 32);
                 v17 = v15 << 4;
-                if (v17 == 0) {
+                if (__builtin_expect(!!(v17 == 0), 1)) {
                     v18 = 0;
                 } else {
                     v18 = 0;
@@ -101,7 +101,7 @@ void sub_142bc3200(void *a1, uint32_t a2, uint64_t a3)
                                 memcpy(v31, v34, (uint64_t)v33 << 2);
                                 v34 = (void *)local_60;
                             }
-                            if (((v34 == NULL) | ((void *)local_58 == v34)) == 0) {
+                            if (__builtin_expect(!!(((v34 == NULL) | ((void *)local_58 == v34)) == 0), 0)) {
                                 sub_144d9c130(v34);
                             }
                             local_60 = v31;

@@ -16,7 +16,7 @@ int8_t sub_144eb6bb0(struct s_144eb6c10_0 *a1, void *a2, int32_t a3, void *a4)
     }
     v1 = (uint32_t)sub_144eb6c10(a1);
     v2 = v1 - a3;
-    if (v1 <= a3) {
+    if (__builtin_expect(!!(v1 <= a3), 1)) {
         return 0;
     }
     v3 = *(uint32_u *)a2;

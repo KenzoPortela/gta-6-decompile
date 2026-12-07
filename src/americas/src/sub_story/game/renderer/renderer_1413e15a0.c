@@ -13,8 +13,8 @@ void sub_1413e15a0(struct s_1413e15a0_0 *a1, struct s_1413e15a0_1 *a2)
     uint64_t v6, v7, v8, v10, v11, v22, v23;
     uint128_t v18;
 
-    v1 = a1->f0x8_16;
     v2 = a2->f0x8_16;
+    v1 = a1->f0x8_16;
     if (v1 != v2) {
         a1->f0x8_16 = v2;
         a1->f0xa_16 = v2;

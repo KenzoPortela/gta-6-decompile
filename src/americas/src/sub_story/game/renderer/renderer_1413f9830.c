@@ -10,7 +10,7 @@ void *sub_1413f9830(struct s_140a7bac0_0 *a1)
     void *v2;
 
     v1 = (struct s_1413f9830_32 *)sub_140a7bac0(a1);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = NULL;
     } else {
         v2 = (void *)v1->f0x38_64;

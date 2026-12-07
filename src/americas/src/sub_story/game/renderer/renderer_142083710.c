@@ -11,7 +11,7 @@ void sub_142083710(struct s_142083710_0 *a1)
     uint32_t v1;
     struct s_140dfcea0_0 *v2;
 
-    if (a1 != NULL) {
+    if (__builtin_expect(!!(a1 != NULL), 0)) {
         v1 = a1->f0x9c_32;
         if ((uint8_t)sub_144e238f0(v1) == 0) {
             v2 = (struct s_140dfcea0_0 *)sub_144fdf400(v1);

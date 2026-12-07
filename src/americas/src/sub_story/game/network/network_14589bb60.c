@@ -15,7 +15,7 @@ void sub_14589bb60(struct s_14589bb60_0 *a1)
     a1->f0x8_64 = 0;
     sub_141a2fbc0(a1->f0x28_64);
     v1 = (struct s_14589bb60_32 *)a1->f0x20_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v2 = atomic_add32((uint64_t)&v1->f0x8_32, 0xffffffff);
         if (v2 == 1) {
             VCALL(v1, 1)(v1);

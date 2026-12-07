@@ -11,7 +11,7 @@ int8_t class_1464770c0::vf5()
     struct s_142038030_32 *v1, *v2, *v3;
 
     v1 = (struct s_142038030_32 *)this->f0xd0_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = (struct s_142038030_32 *)this->f0x10_64;
         if (v2 == NULL) {
             return 1;

@@ -20,7 +20,7 @@ void sub_14202be60(uint32_t a1, void *a2)
     if (v2 == NULL) {
         return;
     }
-    if ((uint8_t)sub_144eada70(v2->f0x14_32, v2->f0x40_8, 1) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_144eada70(v2->f0x14_32, v2->f0x40_8, 1) != 0), 1)) {
         return;
     }
     if ((uint8_t)movemask32x4(v_fcmp_une32x4(v1, u128(0xbf800000bf800000, 0xbf800000bf800000))) == 0) {

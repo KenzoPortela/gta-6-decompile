@@ -65,7 +65,7 @@ int32_t sub_143eec860(struct s_143eec860_0 *a1)
         if ((a1->f0x14_8 & 7) == 0) break;
     continue_b29:
         a1 = (struct s_143eec860_0 *)sub_144e892f0(a1);
-        if (a1 == NULL) {
+        if (__builtin_expect(!!(a1 == NULL), 0)) {
             return v1;
         }
     }

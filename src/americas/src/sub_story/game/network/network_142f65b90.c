@@ -16,12 +16,12 @@ __regs_t sub_142f65b90(struct class_1463a0480 *a1, uint64_t a2)
     void *rax;
     uint128_t xmm0;
     struct s_142f65b90_32 *v1;
-    uint32_t v2, v4, v6;
+    int32_t v2, v4, v6;
     uint64_t v3;
     struct s_142f65b90_33 *v5;
     uint64_t local_18;
 
-    if (a2 == 0) {
+    if (__builtin_expect(!!(a2 == 0), 0)) {
         return __regs(  (uint64_t)rax,   xmm0);
     }
     v1 = *(ptr_u *)&g_14ab5d000;
@@ -38,7 +38,7 @@ __regs_t sub_142f65b90(struct class_1463a0480 *a1, uint64_t a2)
         v4 = *(uint32_u *)(rax + (v3 << 2) + 40);
         if ((v4 & 0x3f8000) == 0x58000) break;
         v3 = v3 + 1;
-        if (v2 == v3) {
+        if (__builtin_expect(!!(v2 == v3), 1)) {
             return __regs(  (uint64_t)rax,   xmm0);
         }
     }

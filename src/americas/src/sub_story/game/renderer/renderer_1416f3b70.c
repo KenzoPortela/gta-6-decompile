@@ -27,7 +27,7 @@ uint64_t sub_1416f3b70(struct s_140cb95f0_0 *a1, struct s_1416f3b70_1 *a2, struc
         v3 = sub_140905200(v1);
         if ((uint8_t)v3 == 0 && (uint8_t)v2 != 0) break;
         v4 = (struct s_1416f3b70_34 *)sub_144fa1860(a2->f0x9c_32);
-        if (v4 != NULL) {
+        if (__builtin_expect(!!(v4 != NULL), 0)) {
             v5 = (struct s_1416f3b70_1 *)v4->f0xfd8_64;
             if (v5 != NULL) {
                 v1 = (struct s_1416f3b70_32 *)sub_144fab120(v5->f0x9c_32);
@@ -51,7 +51,7 @@ int8_t sub_1416f3c30(uint32_t a1)
     v1 = sub_144f3aef0(a1);
     if (v1 != 0) {
         v2 = sub_1450e52e0(v1 + 16, 76);
-        if ((uint32_t)v2 != 0) {
+        if (__builtin_expect(!!((uint32_t)v2 != 0), 0)) {
             v3 = ((int32_t (*)(FD_ANYARGS))sub_144dc06c0)((uint32_t)v2, 76);
             v4 = 1;
             if ((uint32_t)v3 <= 2999) {

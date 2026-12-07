@@ -28,7 +28,7 @@ void sub_142032b10(uint32_t a1, uint32_t a2)
             v6 = v6 - 32;
         } while (v6 != 0);
     }
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_144d9c130(v1);
     }
     *(uint16_u *)&g_1487a0148 = a1;

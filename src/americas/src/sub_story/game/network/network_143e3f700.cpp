@@ -95,7 +95,7 @@ uint64_t class_14655a710::vf3(uint64_t a2, void *a3)
     uint64_t v2, v6;
     uint32_t v3, v4, v7, v9, v11;
     bool v5, v8, v13, v17;
-    int64_t v10, v12, v14, v15, v16;
+    uint64_t v10, v12, v14, v15, v16;
     uint32_t local_5c;
     uint8_t local_58[17];
 
@@ -104,7 +104,7 @@ uint64_t class_14655a710::vf3(uint64_t a2, void *a3)
     v2 = self->vt->vf34(self, a2, v1->f0x8_64, v1->f0x20_64);
     v3 = self->f0xb0_32;
     for (;;) {
-        if ((v3 & 0x10000ff) == 0) {
+        if (__builtin_expect(!!((v3 & 0x10000ff) == 0), 1)) {
             v4 = atomic_cas32((uint64_t)&self->f0xb0_32, v3, v3 | 0x1000000);
             v5 = v3 == v4;
             if (v3 != v4) {
@@ -128,7 +128,7 @@ uint64_t class_14655a710::vf3(uint64_t a2, void *a3)
         v10 = self->f0xc0_64;
         v11 = v9;
         while (v11 != 0) {
-            if (v10 < 4294967296) {
+            if (__builtin_expect(!!(v10 < 4294967296), 0)) {
                 pause();
                 v10 = self->f0xc0_64;
             } else {
@@ -162,23 +162,23 @@ uint64_t class_14655a710::vf6(uint32_t a2)
     bool v3, v8, v14, v19, v23;
     void *v5, *v9;
     uint64_t v6, v10, v12;
-    int64_t v16, v18, v20, v21, v22;
+    uint64_t v16, v18, v20, v21, v22;
     uint8_t local_50[16];
 
     *(uint64_u *)&local_50[8] = ((uint64_u)(sub_145728270(((struct class_14655a830 *)(self)), a2)));
     v1 = self->f0xb0_32;
     for (;;) {
-        if ((v1 & 0x10000ff) == 0) {
+        if (__builtin_expect(!!((v1 & 0x10000ff) == 0), 1)) {
             v2 = atomic_cas32((uint64_t)&self->f0xb0_32, v1, v1 | 0x1000000);
             v3 = v1 == v2;
             if (v1 != v2) {
                 v1 = v3 ? (uint64_t)v1 : (uint64_t)v2;
                 continue;
             }
-            v4 = self->f0xc8_32;
             v5 = (void *)self->f0xd0_64;
+            v4 = self->f0xc8_32;
             v6 = ((uint64_t)(sub_145efe9d0(v4, v5, a2)));
-            if (v6 != 0) {
+            if (__builtin_expect(!!(v6 != 0), 0)) {
                 v7 = (v6 - (uint64_t)v5) >> 4;
                 for (;;) {
                     v8 = v4 == v7;
@@ -224,7 +224,7 @@ uint64_t class_14655a710::vf6(uint32_t a2)
         v16 = self->f0xc0_64;
         v17 = v15;
         while (v17 != 0) {
-            if (v16 < 4294967296) {
+            if (__builtin_expect(!!(v16 < 4294967296), 0)) {
                 pause();
                 v16 = self->f0xc0_64;
             } else {

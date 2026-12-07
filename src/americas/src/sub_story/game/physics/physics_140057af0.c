@@ -17,7 +17,7 @@ int32_t sub_140057af0(void *a1, uint32_t a2, uint32_t a3)
     v1 = (struct s_140057af0_32 *)sub_145162130(a2);
     v2 = *(uint8_t *)(a1 + 208);
     v3 = (__clobbered_r8 & 0xffffffffffffff00) | v2;
-    if (((v1 == NULL) | (v2 ^ 1)) != 0) {
+    if (__builtin_expect(!!(((v1 == NULL) | (v2 ^ 1)) != 0), 0)) {
         return (v3 & 0xffffffffffffff00) | ((~(uint8_t)v3 | *(uint8_t *)(a1 + 112) | 0) & 1);
     }
     v4 = v1->f0x3c_32;
@@ -42,7 +42,7 @@ int32_t sub_140057af0(void *a1, uint32_t a2, uint32_t a3)
                 v7 = v7 + *(float_u *)v13;
             }
             v14 = v12 + 1;
-            if (v9 != v14) {
+            if (__builtin_expect(!!(v9 != v14), 0)) {
                 v12 = v14;
                 v13 = v13 + 80;
             } else {

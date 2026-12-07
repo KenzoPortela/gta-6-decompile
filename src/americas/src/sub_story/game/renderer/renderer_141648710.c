@@ -10,12 +10,12 @@
 void sub_141648710(struct class_1461ac310 *a1, struct s_141648710_1 *a2)
 {
     uint16_t v1, v4;
-    uint64_t v2, v3, v7, v8;
+    int64_t v2, v3, v7, v8;
     struct s_141648710_32 *v5;
     uint32_t v6, v9;
 
     v1 = a2->f0x28_16;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = 0;
         for (;;) {
             if (v2 < a2->f0x28_16) {

@@ -12,7 +12,7 @@ int32_t sub_14012c1f0(struct s_14012c1f0_0 *a1, uint64_t a2)
     uint64_t v2, v3, v4, v6, v9;
     struct s_14012c1f0_33 *v7;
     struct s_14012c1f0_35 *v8;
-    uint16_t v10;
+    int16_t v10;
 
     v1 = a1->f0x7c_32;
     if (v1 != 0) {

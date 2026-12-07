@@ -41,7 +41,7 @@ void sub_1451a34b0(struct s_1451a34b0_0 *a1, void *a2, void *a3, void *a4)
         if (*(uint8_t *)&g_14a49ec77 != 1 || (*(uint8_t *)(g_14a226e49 + v8) & 2) == 0) {
             v10 = a1->f0x0_64;
             v11 = a1->f0x8_64;
-            if (v10 == 0) {
+            if (__builtin_expect(!!(v10 == 0), 0)) {
                 v12 = ((fn_t)v11)(v9);
             } else {
                 if (v11 == (uint64_t)sub_145ef5c40) {

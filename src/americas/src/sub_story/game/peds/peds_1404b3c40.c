@@ -13,7 +13,7 @@ uint64_t sub_1404b3c40(struct class_1465f9ee0 *a1, float a2, float a3, void *a4)
     uint64_t v4, v5;
 
     v1 = a1->f0x1e2_16;
-    if (v1 != 0xffff) {
+    if (__builtin_expect(!!(v1 != 0xffff), 0)) {
         v2 = *(ptr_u *)&g_14ab73aa0;
         if (v2 == NULL) {
             return 0;
@@ -29,7 +29,7 @@ uint64_t sub_1404b3c40(struct class_1465f9ee0 *a1, float a2, float a3, void *a4)
         v5 = *(uint32_u *)&g_14ab73a88;
         a1->f0x1e2_16 = (v4 - *(uint64_u *)(*(uint64_u *)&g_14ab73aa0 + (uint64_t)a1->f0x7e_8 * 0x8ad0 + 0x8ab8)) / v5;
     }
-    if (v4 == 0) {
+    if (__builtin_expect(!!(v4 == 0), 0)) {
         return 0;
     }
     v6 = a1->f0x1dc_32;

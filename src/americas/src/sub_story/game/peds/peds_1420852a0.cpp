@@ -7,7 +7,7 @@
 struct class_146712160 *class_146712160::deleting_dtor(uint32_t a2)
 {
     sub_140487090(((struct class_14671af50 *)(this)));
-    if (a2 != 0) {
+    if (__builtin_expect(!!(a2 != 0), 0)) {
         ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 32);
     }
     return this;

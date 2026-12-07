@@ -31,7 +31,7 @@ void sub_14127f110(struct s_14127f110_0 *a1)
         v5->f0x50_64 = v8;
         v5->f0x58_64 = v7 + a1->f0x180_64;
         v5->f0x60_64 = (v6 << 2) + a1->f0x190_64;
-        if (((uint8_t (*)(FD_ANYARGS))VCALL(v5, 0))(v5, v8)   != 0) {
+        if (__builtin_expect(!!(((uint8_t (*)(FD_ANYARGS))VCALL(v5, 0))(v5, v8)   != 0), 0)) {
             sub_1404610e0(&local_2c, v5->f0xf8_32);
             v9 = (struct s_14127f110_34 *)sub_140ef85a0(a1->f0x108_64, *(uint64_u *)(a1->f0x2f8_64 + 8), local_2c);
             v10 = (uint64_t)v9->f0x114_32 << 5;

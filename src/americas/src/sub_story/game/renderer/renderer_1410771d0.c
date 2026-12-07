@@ -10,7 +10,7 @@ void sub_1410771d0(struct s_1410771d0_0 *a1, struct s_1410771d0_1 *a2)
     void *v2;
 
     v1 = a2->f0x0_64;
-    if ((((uint32_t)v1 != 0) | ((uint32_t)(v1 >> 32) == 0)) == 0) {
+    if (__builtin_expect(!!((((uint32_t)v1 != 0) | ((uint32_t)(v1 >> 32) == 0)) == 0), 0)) {
         if (a1->f0x0_32 >= (uint32_t)(v1 >> 32)) {
             v2 = (void *)a1->f0x8_64;
         } else {

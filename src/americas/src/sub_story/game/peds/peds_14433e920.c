@@ -16,8 +16,8 @@ int8_t sub_14433e920(void *a1, void *a2, float a3, void *a4, uint64_t a5)
 
     v1 = *(uint128_t *)a4;
     v2 = *(uint128_t *)a1;
-    v3 = *(uint128_t *)a5;
     local_58 = *(uint128_t *)a2;
+    v3 = *(uint128_t *)a5;
     local_48 = v2;
     local_68 = v1;
     local_78 = v3;

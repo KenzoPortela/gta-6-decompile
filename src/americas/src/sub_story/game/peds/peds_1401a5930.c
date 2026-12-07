@@ -8,7 +8,7 @@
 void sub_1401a5930(struct class_1465a8b10 *a1, void *a2, uint32_t a3)
 {
     uint32_t v1, v5, v7, v10, v17;
-    int16_t v2, v6, v13;
+    uint16_t v2, v6, v13;
     struct s_1401a5930_32 *v3;
     uint64_t v4, v8, v12, v14, v15, v16, v18;
     bool v9;
@@ -20,7 +20,7 @@ void sub_1401a5930(struct class_1465a8b10 *a1, void *a2, uint32_t a3)
     uint8_t local_648[1544];
 
     v1 = *(uint32_u *)(*(uint64_u *)(a1->f0x40_64 + (uint64_t)(uint32_t)(int8_t)(uint8_t)(a3 >> 16) * 72 + 16) + (uint64_t)(uint32_t)(int16_t)a3 * 336 + 304);
-    if (a1->f0xf6c_32 <= v1) {
+    if (__builtin_expect(!!(a1->f0xf6c_32 <= v1), 0)) {
         v2 = 0xffff;
     } else {
         v2 = *(uint16_u *)(a1->f0xf70_64 + ((uint64_t)v1 << 1));

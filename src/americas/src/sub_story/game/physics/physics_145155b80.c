@@ -45,7 +45,7 @@ void sub_145155b80(struct s_145155b80_0 *a1)
     a1->f0x180_32 = 0;
     v4 = (struct s_145155d60_0 *)a1->f0x148_64;
     v5 = a1->f0x144_32;
-    if (v5 != 0) {
+    if (__builtin_expect(!!(v5 != 0), 0)) {
         v6 = (uint64_t)v5 * 120;
         do {
             sub_145155d60(v4);
@@ -74,7 +74,7 @@ void sub_145155b80(struct s_145155b80_0 *a1)
         }
     }
     a1->f0x144_32 = 0;
-    if (v4 != NULL) {
+    if (__builtin_expect(!!(v4 != NULL), 0)) {
         sub_144d9c130(v4);
     }
     a1->f0x148_64 = 0;

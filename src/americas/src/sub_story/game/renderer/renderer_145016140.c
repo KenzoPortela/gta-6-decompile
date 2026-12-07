@@ -11,7 +11,7 @@ int8_t sub_145016140(uint64_t a1, struct s_145016140_1 *a2)
     uint64_t v4;
     uint8_t local_10[12];
 
-    if (a2 == NULL) {
+    if (__builtin_expect(!!(a2 == NULL), 0)) {
         v1 = 0;
     } else {
         v2 = a1 * 9;

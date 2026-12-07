@@ -26,7 +26,7 @@ struct class_14666b770 *class_14666b770::ctor()
     *(uint128_t *)(((char *)((void *)this)) + 144) = 0;
     this->f0xa0_32 = 0xffffffff;
     *(uint128_u *)(((char *)((void *)this)) + 168) = 0;
-    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
         sub_1455db994();
     }
     v1 = ((char *)((void *)this)) + 224;

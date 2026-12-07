@@ -12,9 +12,9 @@ void sub_141ffbb40(struct s_141ffbb40_0 *a1, void *a2, void *a3, void *a4, uint6
 
     v1 = (void *)a5;
     v2 = a1->f0x0_32;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         *(uint64_u *)a2 = 0;
-        if (v2 == 2) {
+        if (__builtin_expect(!!(v2 == 2), 0)) {
             *(uint64_u *)a3 = 0;
             *(uint64_u *)a4 = sub_1452b6870(a1->f0x4_32);
             v3 = sub_1452b6870(a1->f0x8_32);

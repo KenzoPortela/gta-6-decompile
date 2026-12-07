@@ -19,10 +19,10 @@ void sub_145f2b610(struct s_145f2b610_0 *a1, uint32_t a2)
     if (v3 == NULL) {
         return;
     }
-    if (v3->f0x0_32 != a2) {
+    if (__builtin_expect(!!(v3->f0x0_32 != a2), 0)) {
         for (;;) {
             v4 = (struct s_145f2b610_32 *)v3->f0x510_64;
-            if (v4 == NULL) {
+            if (__builtin_expect(!!(v4 == NULL), 0)) {
                 return;
             }
             if (v4->f0x0_32 != a2) {

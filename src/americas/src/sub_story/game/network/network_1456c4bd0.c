@@ -9,7 +9,7 @@ uint64_t sub_1456c4bd0(void *a1)
     uint64_t v2, v4;
 
     v1 = *(uint8_t *)(a1 + 28);
-    if (v1 == 13) {
+    if (__builtin_expect(!!(v1 == 13), 1)) {
         v2 = 1;
         a1 = (void *)(((uint64_t)a1 & 0xffffffffffffff00) | (uint8_t)(*(uint8_t *)(a1 + 29) == 12));
     } else if (v1 == 12) {

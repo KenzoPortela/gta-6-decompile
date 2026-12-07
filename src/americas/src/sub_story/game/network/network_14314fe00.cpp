@@ -21,7 +21,7 @@ int8_t class_14671a9a0::vf2()
     }
     v3 = sub_143ecb3b0(v2 + this->f0x18_32);
     v4 = this->f0x10_32;
-    if (v4 > 4) {
+    if (__builtin_expect(!!(v4 > 4), 0)) {
         v5 = 0;
     } else {
         v6 = this->f0x20_64;

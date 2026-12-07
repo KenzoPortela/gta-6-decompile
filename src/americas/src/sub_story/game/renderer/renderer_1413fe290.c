@@ -19,7 +19,7 @@ uint64_t sub_1413fe290(struct s_1413fe290_0 *a1)
     if (v2 <= v3 && v2 + 0x1fffff >= v3) {
         v4 = *(uint64_u *)&g_14abce1e8;
         v5 = (uint64_t)&local_18 - v4;
-        if (((v5 > 0xffffff) | ((uint64_t)&local_18 < v4)) == 0) {
+        if (__builtin_expect(!!(((v5 > 0xffffff) | ((uint64_t)&local_18 < v4)) == 0), 1)) {
             *(uint8_t *)(*(uint64_u *)&g_14abce1f8 + (v5 >> 9)) = 1;
             v1 = (struct s_1413fe290_32 *)a1->f0x0_64;
             v2 = *(uint64_u *)&g_14abce178;
@@ -28,7 +28,7 @@ uint64_t sub_1413fe290(struct s_1413fe290_0 *a1)
     }
     v6 = v1->f0x8_64;
     local_10 = v6;
-    if (((v2 + 0x1fffff >= v6) & (v2 <= v6)) == 1) {
+    if (__builtin_expect(!!(((v2 + 0x1fffff >= v6) & (v2 <= v6)) == 1), 0)) {
         v7 = *(uint64_u *)&g_14abce1e8;
         v8 = (uint64_t)&local_10 - v7;
         if (((v8 > 0xffffff) | ((uint64_t)&local_10 < v7)) == 0) {

@@ -43,7 +43,7 @@ uint64_t class_146363790::vf19(struct s_14055b390_1 *a2)
     } else {
         v1 = (void *)sub_144eb7510(v7, 133);
     }
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         return (uint64_t)v1;
     }
     v8 = *(uint32_u *)(((char *)(v1)) + 2400);

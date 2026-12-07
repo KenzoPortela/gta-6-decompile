@@ -25,7 +25,7 @@ void class_146530c88::sub_143b98cf0(void *a2, uint64_t a3)
 
 void sub_143b98d20(void *a1, struct s_143b98d20_1 *a2)
 {
-    uint16_t v1;
+    int16_t v1;
     void *v2, *v4, *v7;
     uint64_t v3, v5, v6;
     uint32_t v8;

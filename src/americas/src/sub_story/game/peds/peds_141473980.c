@@ -10,7 +10,7 @@ int8_t sub_141473980(uint32_t a1, uint32_t a2)
     uint64_t v2;
     uint32_t local_c;
 
-    if (a2 != 0) {
+    if (__builtin_expect(!!(a2 != 0), 0)) {
         v1 = 1;
     } else {
         sub_140019da0(a1, &local_c);

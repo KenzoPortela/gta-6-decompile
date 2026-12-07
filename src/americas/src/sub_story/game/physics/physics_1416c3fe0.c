@@ -9,10 +9,10 @@ void sub_1416c3fe0(struct s_1416c3fe0_0 *a1, uint32_t a2)
 {
     struct s_1416c3fe0_32 *v1;
     void *v2;
-    uint16_t v3;
+    int16_t v3;
     uint64_t v4;
 
-    if (a1->f0x1a0_8 == (uint8_t)a2) {
+    if (__builtin_expect(!!(a1->f0x1a0_8 == (uint8_t)a2), 1)) {
         return;
     }
     a1->f0x1a0_8 = a2;

@@ -21,7 +21,7 @@
 
 void class_1463093a0::vf1()
 {
-    if (this->f0x8_8 != 0) {
+    if (__builtin_expect(!!(this->f0x8_8 != 0), 0)) {
         return;
     }
     sub_145b49e70();
@@ -62,10 +62,10 @@ void sub_145b49c80(uint32_t a1)
     v1 = (void *)sub_144d9c140(8, (uint64_t)a1 << 3);
     v2 = *(uint32_u *)&g_147612db4;
     v3 = *(ptr_u *)&g_147612db8;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         memcpy(v1, v3, (uint64_t)v2 << 3);
     }
-    if (v3 != NULL) {
+    if (__builtin_expect(!!(v3 != NULL), 0)) {
         sub_144d9c130(((uint64_t)(v3)));
     }
     *(ptr_u *)&g_147612db8 = v1;

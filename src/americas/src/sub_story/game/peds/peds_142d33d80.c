@@ -9,8 +9,8 @@ struct class_146369f90 *sub_142d33d80(void)
 
     v1 = (struct class_146369f90 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(56, 8);
     if (v1 != NULL) {
-        v1->f0xc_64 = 0;
         v1->vt = (void *)&g_146369f90;
+        v1->f0xc_64 = 0;
         v1->f0x28_64 = 0;
         v1->f0x30_32 = 0;
     }

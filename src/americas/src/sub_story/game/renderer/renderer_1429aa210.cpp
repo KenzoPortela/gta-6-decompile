@@ -132,7 +132,7 @@ uint64_t sub_1429aa390(uint64_t a1, struct s_1429aa390_1 *a2, struct s_1429aa390
         v5 = v3 & (uint32_t)a1;
         v6 = *(uint64_u *)(((char *)(v4)) + (v5 << 4));
         v7 = v6 != 0;
-        if (((v6 != a1) & v7) != 1) {
+        if (__builtin_expect(!!(((v6 != a1) & v7) != 1), 0)) {
             v8 = v7;
         } else {
             v9 = ((char *)(v4)) + 16;
@@ -194,7 +194,7 @@ uint64_t sub_1429aa390(uint64_t a1, struct s_1429aa390_1 *a2, struct s_1429aa390
         }
     }
     v4 = (void *)sub_140c27880(a3, ((struct s_1400155c0_1 *)(local_58)), &local_60);
-    if (*(uint8_t *)&local_58[16] != 1) {
+    if (__builtin_expect(!!(*(uint8_t *)&local_58[16] != 1), 0)) {
         return (uint64_t)v4;
     }
     v4 = *(ptr_u *)local_58;
@@ -244,7 +244,7 @@ void sub_1429aa570(void *a1, uint64_t a2, struct s_1429aa570_2 *a3)
     } while (v8 != v11);
     a3->f0x1a_16 = a2;
     a3->f0x10_64 = (uint64_t)v3;
-    if (v3 == NULL) {
+    if (__builtin_expect(!!(v3 == NULL), 1)) {
         return;
     }
     v20 = v2 - 1;
@@ -320,7 +320,7 @@ uint64_t sub_1429aa960(uint64_t a1, struct s_1429aa960_1 *a2, struct s_1429aa960
         v5 = v3 & (uint32_t)a1;
         v6 = *(uint64_u *)(((char *)(v4)) + (v5 << 4));
         v7 = v6 != 0;
-        if (((v6 != a1) & v7) != 1) {
+        if (__builtin_expect(!!(((v6 != a1) & v7) != 1), 0)) {
             v8 = v7;
         } else {
             v9 = ((char *)(v4)) + 16;
@@ -382,7 +382,7 @@ uint64_t sub_1429aa960(uint64_t a1, struct s_1429aa960_1 *a2, struct s_1429aa960
         }
     }
     v4 = (void *)sub_140c27880(a3, ((struct s_1400155c0_1 *)(local_58)), &local_60);
-    if (*(uint8_t *)&local_58[16] != 1) {
+    if (__builtin_expect(!!(*(uint8_t *)&local_58[16] != 1), 0)) {
         return (uint64_t)v4;
     }
     v4 = *(ptr_u *)local_58;
@@ -432,7 +432,7 @@ void sub_1429aab40(void *a1, uint64_t a2, struct s_1429aab40_2 *a3)
     } while (v8 != v11);
     a3->f0x2a_16 = a2;
     a3->f0x20_64 = (uint64_t)v3;
-    if (v3 == NULL) {
+    if (__builtin_expect(!!(v3 == NULL), 1)) {
         return;
     }
     v20 = v2 - 1;

@@ -27,7 +27,7 @@ struct class_1465cec70 *class_1465d83d0__vf4(uint64_t a1, uint64_t a2)
         v4 = (*(uint32_u *)(v1->f0x28_64 + v3) & 0x1ffff) | (v2 & 0xffffffff00000000);
         v5 = atomic_cas64((uint64_t)&v1->f0x20_64, v2, v4);
         v6 = v2 == v5;
-        if (v2 == v5) {
+        if (__builtin_expect(!!(v2 == v5), 0)) {
             v7 = atomic_add32((uint64_t)&v1->f0x10_32, 1);
             v8 = v1->f0x28_64 + v3;
             *(uint32_u *)v8 = *(uint32_u *)v8 | v1->f0x30_32;

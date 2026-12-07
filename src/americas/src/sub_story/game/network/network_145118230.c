@@ -19,7 +19,7 @@ int8_t sub_145118230(struct s_145118230_0 *a1, uint32_t a2)
         return (v1 >> (a2 & 0x1f)) & 1;
     }
     v2 = *(uint32_u *)((void *)a1 + ((uint64_t)(a2 >> 5) << 2) + 1072);
-    if ((v2 >> (a2 & 0x1f)) & 1) {
+    if (__builtin_expect(!!((v2 >> (a2 & 0x1f)) & 1), 1)) {
         return (int8_t)a1->f0x430_8 > -1;
     }
     return 0;

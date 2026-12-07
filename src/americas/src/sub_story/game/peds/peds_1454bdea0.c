@@ -46,11 +46,11 @@ void sub_1454bdea0(void *a1, struct s_1454bdea0_1 *a2, uint64_t a3)
     v1 = ((uint64_t)a2->f0x4_32 * 36 + 15) & 0xfffffffffffffff0;
     __chkstk();
     v2 = (uint64_t)&local_48 - v1;
-    if (a2->f0x4_32 == 0) {
+    if (__builtin_expect(!!(a2->f0x4_32 == 0), 0)) {
         v3 = 0;
     } else {
         v4 = *(uint16_u *)&g_148420e28;
-        if (v4 == 0) {
+        if (__builtin_expect(!!(v4 == 0), 0)) {
             v5 = (void *)a2 + 496;
             v3 = 0;
             v6 = v2 + 32;

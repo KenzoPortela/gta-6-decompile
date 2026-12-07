@@ -20,7 +20,7 @@ void sub_1419b09a0(struct s_1419b09a0_0 *a1, uint32_t a2)
     void *v6;
 
     v1 = (struct s_1419b09a0_32 *)sub_144f1f810(a2);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         v2 = NULL;
         a1->f0x4_32 = a2;
         sub_140872980((void *)a1 + 16, v2); return;

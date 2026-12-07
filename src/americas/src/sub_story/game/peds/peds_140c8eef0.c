@@ -53,7 +53,7 @@ void sub_140c8eef0(void *a1, uint32_t a2, uint64_t a3, uint128_t a4)
     }
     v10 = (float)(int32_t)(uint32_t)(uint8_t)v2;
     v11 = v10 * 0.003921569f;
-    if (0.0f >= v11) {
+    if (__builtin_expect(!!(0.0f >= v11), 0)) {
         v12 = 0.0f;
         v13 = f32_to_i32_trunc(f32_fma(v12, 255.0f, 0.5f));
         v14 = v13 < 255 ? v13 : 255;

@@ -19,7 +19,7 @@ void sub_1423edd10(struct s_1423edd10_0 *a1, struct s_1423edd10_1 *a2, void *a3,
     uint32_t v10, v27, v80, v84;
     int64_t v33;
     void *v38, *v43, *v49, *v50, *v51, *v56, *v85, *v91, *v93;
-    int32_t v94, v95, v96;
+    uint32_t v94, v95, v96;
     uint128_t local_228;
     uint128_t local_218;
     uint128_t local_208;
@@ -107,7 +107,7 @@ void sub_1423edd10(struct s_1423edd10_0 *a1, struct s_1423edd10_1 *a2, void *a3,
             v42 = v34 << 3;
             v43 = v38 + v42;
             v44 = or256(and256(v6, concat256_128(v40, v41)), *(v256_u *)v43);
-            if (eq1_256(and256(not256(v44), v6), v256(0, 0, 0, 0))) {
+            if (__builtin_expect(!!(eq1_256(and256(not256(v44), v6), v256(0, 0, 0, 0))), 0)) {
                 v45 = trunc128_256(v44);
                 v46 = extract128_256(v44, 128);
             } else {
@@ -141,7 +141,7 @@ void sub_1423edd10(struct s_1423edd10_0 *a1, struct s_1423edd10_1 *a2, void *a3,
                     v48 = (v_fcmp_ugt32x4(v_fmuladd32x4(v69, v69, v_fmuladd32x4(v66, v66, v_fmul32x4(v67, v67))), v_fmul32x4(v61, v61)) | (v_fcmp_ugt32x4(0, v60) | v_fcmp_ugt32x4(0, v61) | v_fcmp_ole32x4(v_fmuladd32x4(v70, v70, v_fmuladd32x4(v64, v64, v_fmul32x4(v65, v65))), v_fmul32x4(v60, v60)))) & v47;
                     v31 = v_eq32x4(v64, v64);
                 }
-                if (v48 == 0) {
+                if (__builtin_expect(!!(v48 == 0), 1)) {
                     v45 = trunc128_256(v44);
                     v46 = extract128_256(v44, 128);
                 } else {

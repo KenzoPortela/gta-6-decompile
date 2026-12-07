@@ -11,7 +11,7 @@ void sub_145070000(struct s_145070000_0 *a1, struct s_145070000_1 *a2, uint128_t
     float v2;
     uint128_t v4, v5, v6, v7;
 
-    if (a2 == NULL) {
+    if (__builtin_expect(!!(a2 == NULL), 1)) {
         v1 = 0;
         v2 = 0.0f;
     } else if (as_f32((uint32_t)a3) > 0.0f) {

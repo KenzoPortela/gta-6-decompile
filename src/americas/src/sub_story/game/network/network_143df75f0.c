@@ -41,13 +41,13 @@ int32_t sub_143df7620(struct s_143df7620_0 *a1)
     v2 = *(uint64_u *)&g_14abce178;
     v3 = v1->f0x0_64;
     local_10 = v3;
-    if (((v2 + 0x1fffff >= v3) & (v2 <= v3)) == 1) {
+    if (__builtin_expect(!!(((v2 + 0x1fffff >= v3) & (v2 <= v3)) == 1), 1)) {
         v4 = *(uint64_u *)&g_14abce1e8;
         v5 = (uint64_t)&local_10 - v4;
         if (((v5 > 0xffffff) | ((uint64_t)&local_10 < v4)) == 0) {
             *(uint8_t *)(*(uint64_u *)&g_14abce1f8 + (v5 >> 9)) = 1;
-            v1 = (struct s_143df7620_32 *)a1->f0x0_64;
             v3 = local_10;
+            v1 = (struct s_143df7620_32 *)a1->f0x0_64;
         }
     }
     v6 = sub_143df75f0(v3 + 8, v1->f0x8_64);
@@ -230,13 +230,13 @@ int32_t sub_143df7a50(struct s_143df7a50_0 *a1)
     v2 = *(uint64_u *)&g_14abce178;
     v3 = (struct s_143df7a50_33 *)v1->f0x0_64;
     local_10 = (uint64_t)v3;
-    if (((v2 + 0x1fffff >= (uint64_t)v3) & (v2 <= (uint64_t)v3)) == 1) {
+    if (__builtin_expect(!!(((v2 + 0x1fffff >= (uint64_t)v3) & (v2 <= (uint64_t)v3)) == 1), 1)) {
         v4 = *(uint64_u *)&g_14abce1e8;
         v5 = (uint64_t)&local_10 - v4;
         if (((v5 > 0xffffff) | ((uint64_t)&local_10 < v4)) == 0) {
             *(uint8_t *)(*(uint64_u *)&g_14abce1f8 + (v5 >> 9)) = 1;
-            v1 = (struct s_143df7a50_32 *)a1->f0x0_64;
             v3 = (struct s_143df7a50_33 *)local_10;
+            v1 = (struct s_143df7a50_32 *)a1->f0x0_64;
         }
     }
     v6 = sub_143df7920(v3->f0x10_64, v1->f0x8_64);
@@ -275,13 +275,13 @@ struct s_143df7ae0_16 *sub_143df7b30(void *a1)
     v2 = *(uint64_u *)&g_14abce178;
     v3 = v1->f0x0_64;
     local_8 = v3;
-    if (((v2 + 0x1fffff >= v3) & (v2 <= v3)) == 1) {
+    if (__builtin_expect(!!(((v2 + 0x1fffff >= v3) & (v2 <= v3)) == 1), 1)) {
         v4 = *(uint64_u *)&g_14abce1e8;
         v5 = (uint64_t)&local_8 - v4;
         if (((v5 > 0xffffff) | ((uint64_t)&local_8 < v4)) == 0) {
             *(uint8_t *)(*(uint64_u *)&g_14abce1f8 + (v5 >> 9)) = 1;
-            v1 = *(ptr_u *)a1;
             v3 = local_8;
+            v1 = *(ptr_u *)a1;
         }
     }
     return (struct s_143df7ae0_16 *)sub_143df7ae0(v3 + 8, v1->f0x8_32, v1->f0x10_64);

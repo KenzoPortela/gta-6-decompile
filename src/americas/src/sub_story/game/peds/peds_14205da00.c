@@ -24,7 +24,7 @@ int32_t sub_14205da00(uint32_t a1, uint64_t a2, uint8_t a3)
     }
     v2 = (uint32_t)(uint16_t)a2 << 4;
     v3 = *(uint64_u *)(*(uint64_u *)&g_14abbf348 + 40) + v2;
-    if (*(uint16_u *)(v3 + 8) == (uint16_t)(a2 >> 16)) {
+    if (__builtin_expect(!!(*(uint16_u *)(v3 + 8) == (uint16_t)(a2 >> 16)), 0)) {
         v4 = *(ptr_u *)v3;
         if (v4 != NULL) {
             v5 = v4->f0xf8_64;

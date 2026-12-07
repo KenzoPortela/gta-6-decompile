@@ -97,7 +97,7 @@ uint64_t sub_14330df90(struct s_14330df90_0 *a1)
     v1 = a1->f0x10_32;
     v2 = (void *)a1->f0x18_64;
     v3 = v1 << 4;
-    if (v3 == 0) {
+    if (__builtin_expect(!!(v3 == 0), 0)) {
         v4 = 0;
     } else {
         v4 = 0;
@@ -407,7 +407,7 @@ void sub_14330e3e0(struct s_14330e3e0_0 *a1)
     a1->f0x3c0_32 = 0;
     v6 = a1->f0x370_32;
     v7 = (void *)a1->f0x378_64;
-    if (v6 == 0) {
+    if (__builtin_expect(!!(v6 == 0), 0)) {
         v8 = 0;
     } else {
         v9 = v7;

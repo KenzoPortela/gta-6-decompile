@@ -12,8 +12,8 @@ void sub_1441cd690(struct s_1441cd690_0 *a1)
     uint64_t v3;
 
     v1 = a1->f0x10_32;
-    v2 = a1->f0x0_64 != 0;
     a1->f0x10_32 = v1 - 1;
+    v2 = a1->f0x0_64 != 0;
     if (((v1 == 1) & v2) == 1) {
         v3 = a1->f0x8_64;
         if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {

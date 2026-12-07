@@ -13,7 +13,7 @@ void sub_1451a1110(void *a1)
     *(uint32_u *)a1 = 0xfffcffff;
     sub_144e3af40(a1);
     v1 = *(uint64_u *)&g_149f148d8;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         sub_145051b80(&local_14, v1, *(uint32_u *)&g_149e5813c);
         *(uint32_u *)a1 = local_14;
     }

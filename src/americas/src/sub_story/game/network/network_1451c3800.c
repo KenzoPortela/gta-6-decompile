@@ -25,7 +25,7 @@ uint64_t sub_1451c3800(uint32_t a1, void *a2, uint64_t a3, uint32_t a4)
             v10 = a2 + (uint64_t)v9 * 400;
             v11 = *(uint128_t *)v10;
             v12 = movemask8x16(v_eq8x16(v11, v_shuffle8x16(v7, v7, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
-            if (v12 != 0) {
+            if (__builtin_expect(!!(v12 != 0), 1)) {
                 v13 = v10 + 16;
                 v14 = (uint16_t)v12;
                 do {
@@ -44,7 +44,7 @@ uint64_t sub_1451c3800(uint32_t a1, void *a2, uint64_t a3, uint32_t a4)
                         return v19;
                     }
                     v20 = a1 << 4;
-                    if (v17 == v20) {
+                    if (__builtin_expect(!!(v17 == v20), 1)) {
                         v1 = v17;
                         v18 = (uint64_t)(v1 >> 4) * 400 + (v1 & 0xf) * 24;
                         if (v18 != (uint64_t)(a1 & 0xfffffff) * 400) {
@@ -81,7 +81,7 @@ uint64_t sub_1451c3800(uint32_t a1, void *a2, uint64_t a3, uint32_t a4)
                     v14 = v22;
                 } while (v14 != 0);
             }
-            if (movemask8x16(v_select8x16(v11, v_neg8x16(v11), v11) & v_ne8x16(v11, 0)) != 0) {
+            if (__builtin_expect(!!(movemask8x16(v_select8x16(v11, v_neg8x16(v11), v11) & v_ne8x16(v11, 0)) != 0), 1)) {
                 v1 = a1 << 4;
                 break;
             }

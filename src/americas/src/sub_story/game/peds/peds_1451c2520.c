@@ -28,7 +28,7 @@ int32_t sub_1451c2520(struct class_1466be710 *a1, uint8_t a2, uint8_t a3)
         if (v4 == NULL) goto continue_1451c25a1;
         v5 = v4->f0x30_32;
         v6 = *(uint8_t *)(a1->f0x270_64 + 678);
-        if ((v6 & 4) == 0 && (v6 & 1) == 0) {
+        if (__builtin_expect(!!((v6 & 4) == 0 && (v6 & 1) == 0), 1)) {
             v7 = (int8_t)v5 < 0;
             if (((uint8_t)v5 & 0x40) != 0 || (v7 & a2) != 0) break;
         }

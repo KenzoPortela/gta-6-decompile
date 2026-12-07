@@ -32,12 +32,12 @@ struct s_141408c00_0 *sub_141408c00(struct s_141408c00_0 *a1, struct s_141408c00
         return a1;
     }
     v4 = *(ptr_u *)a2->f0x8_64;
-    if (v4 == NULL) {
+    if (__builtin_expect(!!(v4 == NULL), 0)) {
         a1->f0x14_32 = 0;
         v5 = 0;
     } else {
         v6 = (struct s_141408c00_33 *)VCALL(v4, 1)(v4, *(uint32_u *)&g_1498d5380);
-        if (v6 != NULL) {
+        if (__builtin_expect(!!(v6 != NULL), 0)) {
             a1->f0x14_32 = v6->f0x0_32;
             v5 = v6->f0x4_32;
         } else {
@@ -58,13 +58,13 @@ struct s_141408c00_0 *sub_141408c00(struct s_141408c00_0 *a1, struct s_141408c00
         }
     }
     a1->f0x8_32 = v8;
-    if (a3 == NULL) {
+    if (__builtin_expect(!!(a3 == NULL), 0)) {
         a1->f0xc_32 = 0;
         v10 = 0;
     } else {
         a1->f0xc_32 = a3->f0x68_32;
         v11 = (void *)a3->f0x10_64;
-        if (v11 != NULL) {
+        if (__builtin_expect(!!(v11 != NULL), 0)) {
             v12 = VCALL(v11, 1)(v11, *(uint32_u *)&g_1498d5374);
             if (v12 == 0) {
                 v10 = 0;

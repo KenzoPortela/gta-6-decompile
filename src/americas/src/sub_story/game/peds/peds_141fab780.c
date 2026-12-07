@@ -16,7 +16,7 @@ uint64_t sub_141fab780(struct s_141fab780_0 *a1, struct s_141fab780_1 *a2)
     v1 = (struct s_141fab780_32 *)a1->f0x0_64;
     sub_140591110(a2, a1->f0x8_64);
     v2 = (void *)a1->f0x10_64;
-    if (*(uint8_t *)v2 != 1) {
+    if (__builtin_expect(!!(*(uint8_t *)v2 != 1), 1)) {
         return (uint64_t)v2;
     }
     if (v1->f0x30_64 == 0) {

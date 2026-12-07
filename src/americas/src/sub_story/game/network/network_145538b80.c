@@ -13,7 +13,7 @@ int32_t sub_145538b80(struct s_145538b80_0 *a1)
     struct s_145538b80_32 *v4;
 
     v1 = (uint32_t)sub_144e92640(a1, 157);
-    if (v1 == -1) {
+    if (__builtin_expect(!!(v1 == -1), 1)) {
         v2 = 0;
         return (v2 & 0xffffffffffffff00) | ((uint8_t)v2 & 1);
     }
@@ -28,7 +28,7 @@ int32_t sub_145538b80(struct s_145538b80_0 *a1)
         if ((v4->f0x0_32 ^ v1) >= 256) goto continue_145538bc3;
         v6 = v4->f0x4_32;
         if (((uint32_t)v6 & 0x7fffffff) != 0x402c5ba2) goto continue_145538bc3;
-        if (v6 < 0) {
+        if (__builtin_expect(!!(v6 < 0), 1)) {
             v2 = 0;
             return (v2 & 0xffffffffffffff00) | ((uint8_t)v2 & 1);
         }

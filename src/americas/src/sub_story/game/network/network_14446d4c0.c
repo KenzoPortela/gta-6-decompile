@@ -8,7 +8,7 @@
 
 int8_t sub_14446d4c0(uint32_t a1)
 {
-    uint16_t v1;
+    int16_t v1;
     struct s_14446d4c0_32 *v2, *v4;
     uint64_t v3, v5;
     void *v6;
@@ -30,7 +30,7 @@ int8_t sub_14446d4c0(uint32_t a1)
         v3 = v7 >= a1 ? v5 : ~v5 + v3;
         v4 = (struct s_14446d4c0_32 *)(v7 < a1 ? (uint64_t)v6 + 16 : (uint64_t)v4);
     } while ((int64_t)v3 > 0);
-    if ((uint64_t)v4 != (uint64_t)v2 + ((uint32_t)v1 << 4) && v4->f0x0_32 == a1) {
+    if (__builtin_expect(!!((uint64_t)v4 != (uint64_t)v2 + ((uint32_t)v1 << 4) && v4->f0x0_32 == a1), 0)) {
         v8 = (struct s_14446d4c0_33 *)v4->f0x8_64;
         if (v8 != NULL) {
             v9 = (struct s_14446d4c0_34 *)sub_140698610(v8->f0x294_32);

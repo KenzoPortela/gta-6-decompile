@@ -26,7 +26,7 @@ int32_t class_14661a8f0::vf4(struct s_14004dc20_0 *a2)
 void *sub_140487b30(uint32_t a1, uint32_t a2, uint32_t a3)
 {
     uint64_t v1;
-    uint32_t v2;
+    int32_t v2;
     void *v3;
 
     v1 = ((uint64_t)(sub_144d9f7c0(a1)));
@@ -35,7 +35,7 @@ void *sub_140487b30(uint32_t a1, uint32_t a2, uint32_t a3)
     }
     if (a3 != 0) {
         v2 = a3 - 1;
-        if (v2 > 4) {
+        if (__builtin_expect(!!(v2 > 4), 0)) {
             return NULL;
         }
         switch ((uint64_t)v2) {

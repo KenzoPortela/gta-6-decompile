@@ -20,12 +20,12 @@ void sub_141e05db0(uint32_t a1, uint32_t a2)
     v2 = (uint64_t)a1 * 3096;
     v3 = (void *)sub_144d9c140(8, v2);
     v4 = a2;
-    if (a2 != 0) {
+    if (__builtin_expect(!!(a2 != 0), 0)) {
         v5 = v3;
         v6 = v1;
         v7 = v4 * 3096;
         for (;;) {
-            if (v5 != NULL) {
+            if (__builtin_expect(!!(v5 != NULL), 0)) {
                 *(uint128_u *)v5 = *(uint128_u *)v6;
                 v8 = v5 + 16;
                 *(uint16_u *)v8 = 0;
@@ -65,7 +65,7 @@ void sub_141e05db0(uint32_t a1, uint32_t a2)
             v17 = v17 - 3096;
         } while (v17 != 0);
     }
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_144d9c130(v1);
     }
     *(uint16_u *)&g_14abb9ad2 = a1;

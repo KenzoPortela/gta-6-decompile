@@ -21,7 +21,7 @@ void sub_1416b07b0(struct s_1416b07b0_0 *a1)
         return;
     }
     v2 = (struct s_1416b07b0_32 *)sub_144f3a0f0(v1, 0, 0);
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 1)) {
         return;
     }
     *(uint128_t *)local_28 = 0;

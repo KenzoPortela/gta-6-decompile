@@ -8,7 +8,7 @@ uint64_t sub_142006fd0(uint32_t a1, void *a2)
     uint64_t rax;
     uint64_t v1, v2, v3;
 
-    if (a1 != 0) {
+    if (__builtin_expect(!!(a1 != 0), 1)) {
         v1 = ((uint64_t)a1 << 3) - 8;
         v2 = 0;
         for (;;) {

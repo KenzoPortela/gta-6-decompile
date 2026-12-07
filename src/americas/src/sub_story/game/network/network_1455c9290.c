@@ -6,12 +6,12 @@
 int8_t sub_1455c9290(struct s_1455c9290_0 *a1, uint64_t a2)
 {
     uint8_t v1;
-    uint32_t v2, v5;
+    int32_t v2, v5;
     uint64_t v3, v4;
     bool v6;
 
     v1 = *(uint8_t *)(a1->f0x0_64 + 8);
-    if (v1 != 101) {
+    if (__builtin_expect(!!(v1 != 101), 0)) {
         v2 = (uint32_t)v1 - 99;
         if (v2 > 5) {
             return 0;

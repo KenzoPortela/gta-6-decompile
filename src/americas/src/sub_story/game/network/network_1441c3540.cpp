@@ -17,9 +17,9 @@ void sub_1441c3540(struct class_1465b4e00 *a1, uint8_t a2, struct class_1465b506
 
     v1 = a1->f0x6c_8;
     if ((uint8_t)sub_1441c38a0(((struct s_140eea0e0_0 *)(((char *)((void *)a1)) + 72)), ((struct s_1400095e0_32 *)(((char *)((void *)a3)) + 16)), a5) == 0) {
-        if (v1 != 0) {
-            v2 = ((a2 & 4) == 0) | a1->f0x70_8;
+        if (__builtin_expect(!!(v1 != 0), 0)) {
             a1->f0x1c_32 = 7;
+            v2 = ((a2 & 4) == 0) | a1->f0x70_8;
             if (v2 != 0) {
                 return;
             }
@@ -59,7 +59,7 @@ void sub_1441c3600(struct class_1465b4e00 *a1, uint8_t a2, struct class_1465b506
     } else {
         v2 = a1->f0x68_16;
         if (a3->f0x14_32 > v2) {
-            if (*(uint16_u *)(a3->f0x18_64 + ((uint32_t)((uint64_t)v2 * 3) << 4) + 40) != 0) {
+            if (__builtin_expect(!!(*(uint16_u *)(a3->f0x18_64 + ((uint32_t)((uint64_t)v2 * 3) << 4) + 40) != 0), 1)) {
                 v1 = 6;
                 a1->f0x1c_32 = v1;
                 return;

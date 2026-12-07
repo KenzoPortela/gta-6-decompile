@@ -9,7 +9,7 @@ void class_1465f7020::vf10(void *a2)
     uint128_t v3, v4, v11, v12, v13, v15, v18, v19, v20, v25, v57;
     float v5, v22, v28, v29, v30, v31, v33, v37, v39, v40, v51, v52, v54, v56, v58, v59;
     void *v6, *v8, *v9, *v10, *v14, *v17, *v27, *v46, *v47, *v48, *v49, *v53, *v55;
-    uint64_t v7, v16, v21, v23, v24, v26, v34, v35, v36, v38, v44, v50;
+    int64_t v7, v16, v21, v23, v24, v26, v34, v35, v36, v38, v44, v50;
     bool v32;
     v256_t v41, v42;
     uint32_t v45;
@@ -17,7 +17,7 @@ void class_1465f7020::vf10(void *a2)
     if (this->f0x12_8 != 0) {
         return;
     }
-    if (this->f0x648_8 != 0) {
+    if (__builtin_expect(!!(this->f0x648_8 != 0), 0)) {
         v1 = this->f0x10_8;
         v2 = v1;
         if (v1 == 0) {
@@ -95,7 +95,7 @@ void class_1465f7020::vf10(void *a2)
                 v39 = f32_fma(as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= v30 - as_f32((uint32_t)v25)), v3, v4)), v37 - as_f32((uint32_t)v25), as_f32((uint32_t)v25));
                 v25 = insert128(v25, as_u32(v39), 0, 32);
                 v40 = v5 / as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= -0.0001f + v39), v25, 0x3f800000));
-                if (((uint8_t)((uint32_t)v_fcmp_ole32x4(0, (uint128_t)as_u32(v5 - v39)) | (uint32_t)v_fcmp_olt32x4(0x3f800000, (uint128_t)as_u32(v40))) & 1) != 0) {
+                if (__builtin_expect(!!(((uint8_t)((uint32_t)v_fcmp_ole32x4(0, (uint128_t)as_u32(v5 - v39)) | (uint32_t)v_fcmp_olt32x4(0x3f800000, (uint128_t)as_u32(v40))) & 1) != 0), 0)) {
                     v40 = 1.0f;
                 }
                 *(float_u *)(g_149c4e220 + v26) = v40 * v33 * v22;

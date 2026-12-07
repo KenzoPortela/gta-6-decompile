@@ -12,12 +12,12 @@ int8_t sub_145b84800(uint32_t a1, uint32_t a2)
     uint64_t v4, v5;
 
     v1 = (uint32_t)sub_145547480(a1);
-    if (v1 == -1) {
+    if (__builtin_expect(!!(v1 == -1), 0)) {
         v2 = 0;
     } else {
         v3 = *(ptr_u *)&g_147f035c0;
         v4 = sub_145547480(a2);
-        if ((uint32_t)v4 == -1) {
+        if (__builtin_expect(!!((uint32_t)v4 == -1), 0)) {
             v2 = 1;
         } else {
             v5 = (uint64_t)((uint32_t)v4 >> 4) * 1360 + (uint64_t)v3;

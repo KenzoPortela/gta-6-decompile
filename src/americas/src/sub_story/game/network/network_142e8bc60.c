@@ -13,7 +13,7 @@ void sub_142e8bc60(struct s_142e8bc60_0 *a1, struct s_142e8bc60_1 *a2)
     void *v3;
 
     v1 = a1->f0xb4_32;
-    if (v1 == a1->f0xb0_32) {
+    if (__builtin_expect(!!(v1 == a1->f0xb0_32), 0)) {
         return;
     }
     v2 = *(uint32_u *)&g_14abbef40;

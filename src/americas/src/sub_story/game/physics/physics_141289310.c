@@ -33,7 +33,7 @@ void sub_141289310(struct s_141289310_0 *a1, void *a2)
         v5 = a1->f0x9c_32;
         v4 = 1;
     }
-    if ((uint8_t)sub_144fe66a0(v5) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_144fe66a0(v5) == 0), 0)) {
         v7 = v2->f0x582_8 == 0 ? (uint32_t)v4 : 3;
     } else {
         v7 = 2;

@@ -18,7 +18,7 @@ void sub_144fbcd30(struct s_144fbcd30_0 *a1, void *a2)
     struct s_144fbcd30_34 *v29;
     uint8_t local_178[224];
 
-    if ((int32_t)a1->f0x94_32 < 1) {
+    if (__builtin_expect(!!((int32_t)a1->f0x94_32 < 1), 0)) {
         *(uint128_t *)a2 = *(uint128_t *)((a1->f0x8_64 & 0xfffffffffffffff0) + 96);
         return;
     }
@@ -72,7 +72,7 @@ void sub_144fbcd30(struct s_144fbcd30_0 *a1, void *a2)
     continue_b12:
         v1 = v1 + 1;
     } while (v1 < (int32_t)v10);
-    if (v2 == 0.0f) {
+    if (__builtin_expect(!!(v2 == 0.0f), 0)) {
         *(uint128_t *)a2 = *(uint128_t *)((a1->f0x8_64 & 0xfffffffffffffff0) + 96);
         return;
     }
@@ -91,7 +91,7 @@ void sub_144fbcd30(struct s_144fbcd30_0 *a1, void *a2)
         v29 = *(ptr_u *)(a1->f0x98_64 + (v26 << 3));
         if ((uint8_t)sub_144fbcfc0(v29->f0xa0_32, v29->f0x110_64, 0) == 0) goto continue_b21;
         v30 = (uint64_t)local_178 + (v26 << 2);
-        if (!(v24 > *(float_u *)(v30 + 32)) && !(v25 > *(float_u *)(v30 + 128))) {
+        if (__builtin_expect(!!(!(v24 > *(float_u *)(v30 + 32)) && !(v25 > *(float_u *)(v30 + 128))), 0)) {
             v27 = v_fadd32x4(v27, *(uint128_u *)((void *)v29 + 240));
             v28 = as_u32(as_f32(v28) + 1.0f);
         }

@@ -21,7 +21,7 @@ int32_t sub_1453c4830(struct s_1453c4830_0 *a1, uint32_t a2, int32_t a3, uint8_t
     uint64_t local_48;
 
     v1 = a1->f0x40c_32;
-    if (v1 >= a1->f0x408_32) {
+    if (__builtin_expect(!!(v1 >= a1->f0x408_32), 0)) {
         return 0;
     }
     v2 = (struct s_1453c4830_32 *)sub_14078c500(a1, a2);
@@ -33,7 +33,7 @@ int32_t sub_1453c4830(struct s_1453c4830_0 *a1, uint32_t a2, int32_t a3, uint8_t
     }
     v3 = (struct s_1453c4830_33 *)v2->f0x0_64;
     v4 = v3->f0x44_32;
-    if ((int32_t)v4 <= a3) {
+    if (__builtin_expect(!!((int32_t)v4 <= a3), 0)) {
         return 0;
     }
     v5 = (void *)v3->f0x48_64;
@@ -43,7 +43,7 @@ int32_t sub_1453c4830(struct s_1453c4830_0 *a1, uint32_t a2, int32_t a3, uint8_t
         v8 = v6;
         v9 = (uint64_t)v1 << 3;
         do {
-            if (*(uint64_u *)v8 == (uint64_t)v7) {
+            if (__builtin_expect(!!(*(uint64_u *)v8 == (uint64_t)v7), 1)) {
                 v10 = ((uint64_t)v8 - (uint64_t)v6) >> 3;
                 v11 = 0;
                 goto L_b32;
@@ -129,7 +129,7 @@ int32_t sub_1453c4830(struct s_1453c4830_0 *a1, uint32_t a2, int32_t a3, uint8_t
             v33 = (void *)a1 + v32;
             v34 = v33 + 20;
             v35 = *(uint32_u *)v34;
-            if (v35 >= (int32_t)v10) {
+            if (__builtin_expect(!!(v35 >= (int32_t)v10), 0)) {
                 *(uint32_u *)v34 = v35 + 1;
             }
             v36 = v33 + 28;

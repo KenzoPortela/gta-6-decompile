@@ -27,7 +27,7 @@ int32_t class_14650dbc0::vf5(struct s_140086830_43 *a2)
     }
     v4 = this->f0x14_32;
     v5 = sub_1450e52e0(((void *)(v3 + 16)), this->f0x10_32);
-    if (v4 == 0) {
+    if (__builtin_expect(!!(v4 == 0), 0)) {
         v6 = (uint32_t)v5 == 0;
     } else {
         v6 = this->f0x14_32 < (uint32_t)v5;

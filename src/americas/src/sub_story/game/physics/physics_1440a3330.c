@@ -7,7 +7,7 @@
 
 uint64_t sub_1440a3330(uint64_t a1, void *a2)
 {
-    uint64_t v1, v2, v3, v7;
+    int64_t v1, v2, v3, v7;
     int32_t v4;
     struct s_1440a3330_32 *v5, *v6;
     uint32_t v8;
@@ -15,11 +15,11 @@ uint64_t sub_1440a3330(uint64_t a1, void *a2)
 
     v1 = *(uint64_u *)a2;
     v2 = v1 + (uint64_t)a2;
-    if (((v2 == 0) | (v1 == 1)) != 0) {
+    if (__builtin_expect(!!(((v2 == 0) | (v1 == 1)) != 0), 0)) {
         return sub_140194af0(a2);
     }
     v3 = *(uint64_u *)&g_149e4ff18;
-    if (((v3 <= v2) & (v3 != 0) & (v3 + 0x1000000 > v2)) == 0) {
+    if (__builtin_expect(!!(((v3 <= v2) & (v3 != 0) & (v3 + 0x1000000 > v2)) == 0), 1)) {
         sub_144d9c130(v2);
     } else {
         v4 = *(uint32_u *)&g_149e4ff10;

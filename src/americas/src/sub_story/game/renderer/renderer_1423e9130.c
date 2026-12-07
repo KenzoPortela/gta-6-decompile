@@ -38,7 +38,7 @@ void sub_1423e9130(struct s_1423e9130_0 *a1, struct s_1423e9130_1 *a2, void *a3,
             v19 = v13 + (v12 << 3);
             v20 = or256(and256(v4, concat256_128(v17, v18)), *(v256_u *)v19);
             *(v256_t *)v19 = v20;
-            if (ne1_256(and256(not256(v20), v4), v256(0, 0, 0, 0))) {
+            if (__builtin_expect(!!(ne1_256(and256(not256(v20), v4), v256(0, 0, 0, 0))), 0)) {
                 v21 = (uint32_t)v2;
                 v22 = *(uint32_u *)a3;
                 v23 = v21 << 2;
@@ -75,9 +75,9 @@ void sub_1423e9130(struct s_1423e9130_0 *a1, struct s_1423e9130_1 *a2, void *a3,
     }
     *(uint32_u *)a3 = v2;
     v31 = (uint32_t)v2 + 3;
-    *(uint32_u *)a4 = v31 >> 2;
     v32 = (uint32_t)v31 & 0xfffffffc;
     v33 = *(uint32_u *)a3;
+    *(uint32_u *)a4 = v31 >> 2;
     if (v33 < v32) {
         v34 = ~v33;
         memset(((int64_t)v33 << 3) + a1->f0xb0_64, ((uint64_t)v34 & 0xffffffffffffff00) | 255, ((uint64_t)(v32 + v34) << 3) + 8);

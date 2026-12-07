@@ -84,7 +84,7 @@ int8_t sub_142cc3fb0(uint32_t a1)
     uint64_t v1;
 
     v1 = sub_144e52860(a1);
-    if ((uint8_t)v1 == 0) {
+    if (__builtin_expect(!!((uint8_t)v1 == 0), 1)) {
         v1 = sub_144e725b0(a1);
         if ((uint8_t)v1 == 0) {
             return 0;
@@ -167,9 +167,9 @@ void sub_142cc4130(void *a1)
     }
     if (*(uint8_t *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 4265) != 1) {
         *(ptr_u *)local_28 = &local_2a;
+        local_2a = v2;
         *(ptr_u *)&local_28[8] = (void *)sub_142cc4350;
         *(ptr_u *)&local_28[16] = (void *)sub_1425158b0;
-        local_2a = v2;
         *(ptr_u *)&local_28[24] = (void *)sub_140004380;
         sub_1402e5b80(4, local_28);
         return;
@@ -254,9 +254,9 @@ uint64_t sub_142cc4360(struct s_142cc4360_0 *a1)
     if (v1->f0xa03_8 != 1) {
         return (uint64_t)v1;
     }
-    v2 = a1->f0xc_32;
     v3 = a1->f0x8_32;
-    if ((uint32_t)v2 != v3) {
+    v2 = a1->f0xc_32;
+    if (__builtin_expect(!!((uint32_t)v2 != v3), 0)) {
         if (v3 != -1) {
             sub_14054b480(a1);
         }

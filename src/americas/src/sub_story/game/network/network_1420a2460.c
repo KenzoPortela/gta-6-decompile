@@ -12,7 +12,7 @@ void *sub_1420a2460(struct s_1420a2460_0 *a1)
     uint64_t v7;
 
     v1 = a1->f0x4_32;
-    if ((uint32_t)v1 == a1->f0x0_32) {
+    if (__builtin_expect(!!((uint32_t)v1 == a1->f0x0_32), 0)) {
         v2 = v1 / 2;
         v3 = ((uint32_t)(v1 + 1) > 2 ? v2 : 1) + v1;
         if (v3 < 5) {

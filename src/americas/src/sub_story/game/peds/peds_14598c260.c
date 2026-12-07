@@ -17,7 +17,7 @@ void sub_14598c260(struct s_14598c360_0 *a1, struct s_14598c260_1 *a2, void *a3,
     uint32_t local_1c;
 
     v1 = *(uint64_u *)a3;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         v2 = 0x1ffff;
     } else {
         v3 = *(ptr_u *)&g_14abb6918;
@@ -78,7 +78,7 @@ void sub_14598c360(struct s_14598c360_0 *a1, struct s_14598c360_1 *a2, void *a3)
                         if (*(uint32_u *)(v10 + (v14 << 4) + 16) == v2) {
                             v15 = v1 << 4;
                             v16 = v14 | (v9 << 4);
-                            if (v16 != v15) {
+                            if (__builtin_expect(!!(v16 != v15), 0)) {
                                 v17 = v16;
                                 do {
                                     if (!sub_overflow_s8(0, *(uint8_t *)(v7 + (uint64_t)(v17 >> 4) * 272 + (v17 & 0xf)))) {
@@ -169,7 +169,7 @@ void sub_14598c530(struct s_14598c530_0 *a1, uint32_t a2)
         } while (v4 != v6);
     }
     if (v2 == 0) {
-        if (v1 != NULL) {
+        if (__builtin_expect(!!(v1 != NULL), 0)) {
             sub_144d9c130(v1); return;
         }
         return;

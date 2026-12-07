@@ -12,7 +12,7 @@ void sub_1458628d0(struct s_1458628d0_0 *a1)
     uint32_t v1;
 
     v1 = a1->f0x10_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         sub_140eefd00((void *)a1 + 32);
     } else if (v1 == 1) {
         sub_141331130((void *)a1 + 32);

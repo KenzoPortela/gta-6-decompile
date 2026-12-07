@@ -15,12 +15,12 @@ struct s_1402653d0_0 *sub_1402653d0(struct s_1402653d0_0 *a1)
         v27, v28, v29, v30, v31, v32, v33, v34, v35, v36, v37, v38;
     uint128_t local_58;
 
-    if (a1->f0x34_8 != 1) {
+    if (__builtin_expect(!!(a1->f0x34_8 != 1), 1)) {
         return a1;
     }
     v1 = a1->f0x30_32;
     v2 = (uint64_t)v1 & 0x1ffff;
-    if (v2 == 0x1ffff) {
+    if (__builtin_expect(!!(v2 == 0x1ffff), 1)) {
         a1->f0x34_8 = 0;
         return a1;
     }

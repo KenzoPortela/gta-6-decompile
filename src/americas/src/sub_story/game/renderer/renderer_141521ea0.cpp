@@ -41,7 +41,7 @@ int8_t sub_141521f50(struct class_14625e700 *a1)
     struct s_141521f50_33 *v4;
 
     v1 = (struct s_141521f50_32 *)((struct class_14625e170 *)((struct class_14625e170 *)a1))->vf58();
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v2 = sub_144e238f0(v1->f0x9c_32);
         v3 = 1;
         if ((uint8_t)v2 != 0) {
@@ -49,9 +49,9 @@ int8_t sub_141521f50(struct class_14625e700 *a1)
         }
     }
     v4 = (struct s_141521f50_33 *)((struct class_14625e170 *)(a1))->sub_1411883f0();
-    if (v4 != NULL) {
+    if (__builtin_expect(!!(v4 != NULL), 0)) {
         v5 = sub_144e238f0(v4->f0x9c_32);
-        if ((uint8_t)v5 != 0) {
+        if (__builtin_expect(!!((uint8_t)v5 != 0), 0)) {
             return 1;
         }
     }

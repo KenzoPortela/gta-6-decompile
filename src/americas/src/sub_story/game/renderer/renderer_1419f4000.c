@@ -8,7 +8,7 @@ void *sub_1419f4000(void *a1, void *a2, uint64_t a3)
     uint8_t v2, v3, v8;
     void *v4;
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 0)) {
         v1 = 0;
     } else {
         v1 = (int32_t)strlen(a1);
@@ -16,7 +16,7 @@ void *sub_1419f4000(void *a1, void *a2, uint64_t a3)
     v2 = *(uint8_t *)a2;
     v3 = v2;
     v4 = a1 + v1;
-    if (v2 == 0 || ~v1 + a3 == 0) {
+    if (__builtin_expect(!!(v2 == 0 || ~v1 + a3 == 0), 0)) {
         *(uint8_t *)v4 = 0;
         return a1;
     }

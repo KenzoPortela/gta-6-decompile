@@ -15,7 +15,7 @@ int8_t sub_1408033e0(struct s_1408033e0_0 *a1)
     uint8_t v2;
 
     v1 = (struct s_1408033e0_32 *)sub_14501d0a0(a1->f0x9c_32);
-    if (v1 == NULL || v1->f0x6d5_8 == 0) {
+    if (__builtin_expect(!!(v1 == NULL || v1->f0x6d5_8 == 0), 1)) {
         v2 = 2 - ((uint8_t)(a1->f0xfa_8 - 12) < 3);
     } else {
         v2 = 3;

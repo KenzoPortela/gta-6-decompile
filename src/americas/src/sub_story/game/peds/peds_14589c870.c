@@ -29,7 +29,7 @@ void sub_14589c8a0(struct s_14589c960_0 *a1, struct s_14589c960_0 *a2, uint32_t 
     uint64_t v4;
     struct class_1463d1380 *v5;
 
-    if (a2 == NULL) {
+    if (__builtin_expect(!!(a2 == NULL), 1)) {
         return;
     }
     v1 = *(ptr_u *)&g_14ab7ef10;
@@ -65,7 +65,7 @@ uint64_t sub_14589c960(struct s_14589c960_0 *a1)
         return 0;
     }
     v2 = (struct s_14589c960_33 *)v1->f0x88_64;
-    if (((v2 == NULL) | (uint8_t)sub_141bae510(v2, v1->f0x90_64)) != 0) {
+    if (__builtin_expect(!!(((v2 == NULL) | (uint8_t)sub_141bae510(v2, v1->f0x90_64)) != 0), 1)) {
         return 0;
     }
     v3 = v2->f0x18_32;

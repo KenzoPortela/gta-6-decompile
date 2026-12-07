@@ -11,7 +11,7 @@ void sub_1425f3220(struct s_1425f3220_0 *a1)
 {
     uint32_t v1;
 
-    if ((uint8_t)sub_1425f32b0() == 0 || *(uint8_t *)&g_147659990 != 1 || *(uint64_u *)&g_148fcfc48 == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_1425f32b0() == 0 || *(uint8_t *)&g_147659990 != 1 || *(uint64_u *)&g_148fcfc48 == 0), 0)) {
         v1 = 0;
     } else {
         v1 = 0x3f800000;

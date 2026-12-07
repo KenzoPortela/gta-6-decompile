@@ -11,8 +11,8 @@ struct class_1466e1730 *sub_1430c7d40(void)
 
     v1 = (struct class_1466e1730 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(24, 8);
     if (v1 != NULL) {
-        v1->f0x8_32 = 0;
         v1->vt = (void *)&g_1466e1730;
+        v1->f0x8_32 = 0;
         v1->f0x10_32 = 0;
     }
     return v1;

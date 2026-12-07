@@ -9,12 +9,12 @@ void sub_141a09220(struct s_141a09220_0 *a1, void *a2, int32_t a3)
     uint64_t v1, v11, v18;
     v256_t v2, v3, v12, v13;
     uint128_t v4, v5, v6, v7, v14, v16, v17, v19, v20, v21, v22, v23, v24, v25, v26, v27, v28, v29;
-    int32_t v8;
+    uint32_t v8;
     void *v9, *v15;
     int16_t v10;
     uint8_t local_58[48];
 
-    if (a3 == -1) {
+    if (__builtin_expect(!!(a3 == -1), 1)) {
         v1 = a1->f0x0_64 + (uint64_t)a1->f0x1d8_32 * 48;
         v2 = *(v256_u *)v1;
         v3 = *(v256_u *)(v1 + 16);
@@ -23,8 +23,8 @@ void sub_141a09220(struct s_141a09220_0 *a1, void *a2, int32_t a3)
         v6 = trunc128_256(v2);
         v7 = extract128_256(v2, 128);
     } else {
-        v8 = a1->f0x1d8_32;
         v9 = (void *)a1->f0x0_64;
+        v8 = a1->f0x1d8_32;
         v10 = *(uint16_u *)(v9 + (int64_t)v8 * 96 + ((int64_t)a3 << 1) + 48);
         if (v10 == -1) {
             sub_144da5ae0(a1, local_58, (uint32_t)a3);

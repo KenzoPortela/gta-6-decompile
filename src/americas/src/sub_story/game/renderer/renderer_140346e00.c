@@ -10,7 +10,7 @@ struct class_1462feb60 *sub_140346e00(struct s_140346e00_0 *a1, struct class_146
     struct s_140346e00_32 *v2;
     uint64_t v3, v4;
 
-    if (a3 > 5) {
+    if (__builtin_expect(!!(a3 > 5), 0)) {
         v1 = 255;
         if (a3 > 30) {
             v2 = NULL;

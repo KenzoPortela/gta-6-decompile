@@ -22,7 +22,7 @@ void sub_1414a7de0(uint32_t a1, uint32_t a2)
     }
     v2 = *(ptr_u *)&g_149dc5c20;
     v3 = v2->f0x8_32;
-    if (v3 == 0) {
+    if (__builtin_expect(!!(v3 == 0), 1)) {
         return;
     }
     v4 = *(ptr_u *)(v2->f0x0_64 + ((uint64_t)(a2 % v3) << 3));

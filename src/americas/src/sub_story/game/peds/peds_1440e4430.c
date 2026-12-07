@@ -15,7 +15,7 @@ int8_t sub_1440e4430(uint32_t a1, uint32_t a2)
         v2 = 1;
     } else {
         v3 = v1->f0xe40_64;
-        if (((uint8_t)v3 & 2) != 0) {
+        if (__builtin_expect(!!(((uint8_t)v3 & 2) != 0), 0)) {
             v1 = (struct s_1440e4430_32 *)((v3 & 0xffffffffffffff00) | 1);
             v2 = 0;
         } else {

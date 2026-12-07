@@ -11,7 +11,7 @@ void sub_1456cc0c0(struct s_1456cc0c0_0 *a1, struct s_1456cc0c0_1 *a2)
     uint16_t v1;
     uint64_t v2;
 
-    if (a2 != NULL && (a2->f0xd0_32 & 0x7ff) == 401) {
+    if (__builtin_expect(!!(a2 != NULL && (a2->f0xd0_32 & 0x7ff) == 401), 0)) {
         v1 = a2->f0x610_16;
         if (((uint8_t)v1 & 4) == 0) {
             a2->f0x610_16 = v1 | 4;

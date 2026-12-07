@@ -12,7 +12,7 @@ int32_t class_1465eaf10__vf9(uint64_t a1, struct s_1413a66f0_1 *a2)
     struct s_1413a66f0_33 *v5;
 
     v1 = (struct s_1413a66f0_32 *)a2->f0x28_64;
-    if ((v1->f0x123_8 & 0x10) != 0) {
+    if (__builtin_expect(!!((v1->f0x123_8 & 0x10) != 0), 0)) {
         v2 = 0xffffffff;
     } else {
         v3 = (void *)a2->f0x30_64;

@@ -15,7 +15,7 @@ int8_t sub_145d0ea30(struct s_1451d0260_0 *a1, void *a2, void *a3)
         return v1 != NULL;
     }
     v2 = (struct s_145d0ea30_32 *)v1->f0x0_64;
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 0)) {
         v3 = 0;
     } else {
         v4 = (struct s_145d0ea30_32 *)sub_144ed0b20(v2->f0xc_32);

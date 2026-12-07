@@ -24,7 +24,7 @@ int32_t class_14648ffe0__vf50(void)
     uint32_t v1;
     void *v2;
 
-    if ((uint8_t)sub_1407bc970(sub_145047900()) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_1407bc970(sub_145047900()) == 0), 0)) {
         v1 = 426;
     } else if ((uint8_t)sub_14045f4a0(__noarg) != 0) {
         v1 = 428;

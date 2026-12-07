@@ -15,7 +15,7 @@ void sub_14575b130(struct s_14575b130_0 *a1, uint32_t a2)
     sub_14575b170(a1, a2);
     a1->f0x285_16 = 0;
     v1 = (struct s_141408600_1 *)sub_144efb2c0(a1->f0x13c_32);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_141408600(a1, v1); return;
     }
     return;

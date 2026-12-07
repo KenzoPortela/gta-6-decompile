@@ -14,7 +14,7 @@ struct class_14633bd60 *class_14633bd60::vf0(uint32_t a2)
 {
     sub_1407645f0(this);
     if (a2 != 0) {
-        if ((uint8_t)sub_144eca830(((struct s_140435860_1 *)(&g_147c17e88)), ((uint64_t)(this))) == 0) {
+        if (__builtin_expect(!!((uint8_t)sub_144eca830(((struct s_140435860_1 *)(&g_147c17e88)), ((uint64_t)(this))) == 0), 0)) {
             sub_140093420(sub_144fc99c0(0, 0), ((uint64_t)(this)));
         } else {
             sub_144eca860(((struct s_14033ded0_1 *)(&g_147c17e88)), this);
@@ -52,14 +52,14 @@ void sub_1407645f0(struct class_14633bd60 *a1)
         }
     }
     v5 = (struct s_1407645f0_33 *)a1->f0x350_64;
-    if (v5 != NULL) {
+    if (__builtin_expect(!!(v5 != NULL), 0)) {
         v6 = atomic_add16((uint64_t)&v5->f0x38_16, 0xffff);
         if (v6 == 1) {
             VCALL(v5, 0)(v5, 1);
         }
     }
     v7 = (struct s_1407645f0_34 *)a1->f0x348_64;
-    if (v7 != NULL) {
+    if (__builtin_expect(!!(v7 != NULL), 0)) {
         v8 = atomic_add16((uint64_t)&v7->f0x38_16, 0xffff);
         if (v8 == 1) {
             VCALL(v7, 0)(v7, 1);
@@ -69,7 +69,7 @@ void sub_1407645f0(struct class_14633bd60 *a1)
     sub_144e2aa90(((char *)((void *)a1)) + 784);
     a1->f0x2cc_32 = 0;
     v9 = a1->f0x2d0_64;
-    if (v9 != 0) {
+    if (__builtin_expect(!!(v9 != 0), 0)) {
         sub_144d9c130(v9);
     }
     a1->f0x2c8_32 = 0;
@@ -81,7 +81,7 @@ void sub_1407645f0(struct class_14633bd60 *a1)
         v13 = 0;
         for (;;) {
             v14 = *(ptr_u *)(((char *)(v10)) + v13 + 24);
-            if (v14 != NULL) {
+            if (__builtin_expect(!!(v14 != NULL), 0)) {
                 VCALL(v14, 2)(v14);
             }
             v13 = v13 + 32;
@@ -90,7 +90,7 @@ void sub_1407645f0(struct class_14633bd60 *a1)
         v10 = (void *)a1->f0xc0_64;
     }
     a1->f0xbc_32 = 0;
-    if ((uint64_t)a1 + 200 != (uint64_t)v10 && v10 != NULL) {
+    if (__builtin_expect(!!((uint64_t)a1 + 200 != (uint64_t)v10 && v10 != NULL), 0)) {
         sub_144d9c130(((uint64_t)(v10)));
     }
     a1->f0xb8_32 = 16;

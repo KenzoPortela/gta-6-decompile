@@ -17,7 +17,7 @@ void sub_140435660(struct s_140435660_0 *a1)
     void *v5;
 
     v1 = a1->f0xb04_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return;
     }
     v2 = 12;
@@ -45,7 +45,7 @@ void sub_1404356d0(struct s_1404356d0_0 *a1)
     void *v5;
 
     v1 = a1->f0xb04_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return;
     }
     v2 = 4;

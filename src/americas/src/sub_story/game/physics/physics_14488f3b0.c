@@ -69,7 +69,7 @@ void sub_14488f470(struct s_14488f470_0 *a1)
     int32_t v3;
     struct s_1414ea9b0_0 *v4;
 
-    if (a1->f0x178_32 + 2 <= 2) {
+    if (__builtin_expect(!!(a1->f0x178_32 + 2 <= 2), 1)) {
         return;
     }
     v1 = (struct s_14488f470_32 *)a1->f0x48_64;
@@ -129,13 +129,13 @@ int32_t sub_14488f500(struct s_140cb5280_1 *a1, struct s_14488f500_1 *a2, void *
             } else {
                 v5 = *(uint32_u *)a3;
                 v6 = v3 - 1;
-                if (v5 != 0) {
+                if (__builtin_expect(!!(v5 != 0), 0)) {
                     v7 = 0;
                     for (;;) {
                         v8 = (uint32_t)(v7 + v6) >> 1;
                         if (v3 > v8) {
                             v9 = *(uint32_u *)((void *)v2 + ((uint64_t)v8 << 3) + 17);
-                            if (v9 >= v5) {
+                            if (__builtin_expect(!!(v9 >= v5), 1)) {
                                 if (v9 <= v5) {
                                     v10 = v8;
                                     break;

@@ -46,7 +46,7 @@ struct class_14668c0b0 *class_14668c0b0::deleting_dtor(uint32_t a2)
     this->vt = ((struct class_14668c0b0_vtbl *)((void *)&g_14668c040));
     this->f0x1fc_32 = 0;
     v8 = (void *)this->f0x200_64;
-    if ((uint64_t)this + 520 != (uint64_t)v8) {
+    if (__builtin_expect(!!((uint64_t)this + 520 != (uint64_t)v8), 0)) {
         sub_144f5d9a0(v8);
     }
     this->f0x1f8_32 = 8;
@@ -55,7 +55,7 @@ struct class_14668c0b0 *class_14668c0b0::deleting_dtor(uint32_t a2)
     this->f0x200_64 = 0;
     this->f0x1cc_32 = 0;
     v9 = (void *)this->f0x1d0_64;
-    if ((uint64_t)this + 472 != (uint64_t)v9) {
+    if (__builtin_expect(!!((uint64_t)this + 472 != (uint64_t)v9), 0)) {
         sub_144f5d9a0(v9);
     }
     this->f0x1c8_32 = 8;
@@ -64,7 +64,7 @@ struct class_14668c0b0 *class_14668c0b0::deleting_dtor(uint32_t a2)
     this->f0x1d0_64 = 0;
     this->f0x19c_32 = 0;
     v10 = (void *)this->f0x1a0_64;
-    if ((uint64_t)this + 424 != (uint64_t)v10) {
+    if (__builtin_expect(!!((uint64_t)this + 424 != (uint64_t)v10), 0)) {
         sub_144f5d9a0(v10);
     }
     this->f0x198_32 = 8;
@@ -73,7 +73,7 @@ struct class_14668c0b0 *class_14668c0b0::deleting_dtor(uint32_t a2)
     this->f0x1a0_64 = 0;
     this->f0x16c_32 = 0;
     v11 = (void *)this->f0x170_64;
-    if ((uint64_t)this + 376 != (uint64_t)v11) {
+    if (__builtin_expect(!!((uint64_t)this + 376 != (uint64_t)v11), 0)) {
         sub_144f5d9a0(v11);
     }
     this->f0x168_32 = 8;
@@ -89,7 +89,7 @@ struct class_14668c0b0 *class_14668c0b0::deleting_dtor(uint32_t a2)
             v16 = ((struct s_1400c3e00_32 *)(*(ptr_u *)(((char *)(v12)) + v15)));
             if (v16 == NULL) goto continue_b16;
             v17 = atomic_add32((uint64_t)&v16->f0x18_32, 0xffffffff);
-            if (v17 == 1) {
+            if (__builtin_expect(!!(v17 == 1), 0)) {
                 VCALL(v16, 0)(v16, 1);
             }
         continue_b16:
@@ -98,7 +98,7 @@ struct class_14668c0b0 *class_14668c0b0::deleting_dtor(uint32_t a2)
         v12 = (void *)this->f0xa0_64;
     }
     this->f0x9c_32 = 0;
-    if ((uint64_t)this + 168 != (uint64_t)v12) {
+    if (__builtin_expect(!!((uint64_t)this + 168 != (uint64_t)v12), 0)) {
         sub_144f5d9a0(v12);
     }
     this->f0x98_32 = 8;
@@ -107,7 +107,7 @@ struct class_14668c0b0 *class_14668c0b0::deleting_dtor(uint32_t a2)
     this->f0xa0_64 = 0;
     this->f0x84_32 = 0;
     v18 = (void *)this->f0x88_64;
-    if ((uint64_t)this + 144 != (uint64_t)v18) {
+    if (__builtin_expect(!!((uint64_t)this + 144 != (uint64_t)v18), 0)) {
         sub_144f5d9a0(v18);
     }
     this->f0x80_32 = 8;
@@ -123,7 +123,7 @@ struct class_14668c0b0 *class_14668c0b0::deleting_dtor(uint32_t a2)
             v23 = ((struct s_1400c3e00_32 *)(*(ptr_u *)(((char *)(v19)) + v22)));
             if (v23 == NULL) goto continue_b24;
             v24 = atomic_add32((uint64_t)&v23->f0x18_32, 0xffffffff);
-            if (v24 == 1) {
+            if (__builtin_expect(!!(v24 == 1), 0)) {
                 VCALL(v23, 0)(v23, 1);
             }
         continue_b24:
@@ -132,7 +132,7 @@ struct class_14668c0b0 *class_14668c0b0::deleting_dtor(uint32_t a2)
         v19 = (void *)this->f0x38_64;
     }
     this->f0x34_32 = 0;
-    if ((uint64_t)this + 64 != (uint64_t)v19) {
+    if (__builtin_expect(!!((uint64_t)this + 64 != (uint64_t)v19), 0)) {
         sub_144f5d9a0(v19);
     }
     this->f0x30_32 = 8;

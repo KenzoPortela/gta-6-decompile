@@ -10,7 +10,7 @@ int32_t class_14670e970::vf45()
     uint64_t v2;
 
     v1 = this->f0x9c_32;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = sub_1439d60b0(v1);
         this->f0x9c_32 = 0;
     } else {

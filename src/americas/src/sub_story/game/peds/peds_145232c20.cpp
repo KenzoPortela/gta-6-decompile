@@ -45,14 +45,14 @@ uint64_t sub_145232c20(struct s_145232c20_0 *a1, void *a2, void *a3)
     }
     local_58 = *(uint128_t *)a2;
     v2 = *(uint64_u *)(a1->f0x0_64 + 328);
-    if (v2 != (uint64_t)class_146545240__vf41) {
+    if (__builtin_expect(!!(v2 != (uint64_t)class_146545240__vf41), 0)) {
         ((fn_t)v2)(a1, &local_58);
     } else {
         class_146545240__vf41((struct class_146545240 *)a1, &local_58);
     }
     local_48 = *(uint128_t *)a3;
     v3 = *(uint64_u *)(a1->f0x0_64 + 336);
-    if (v3 != (uint64_t)class_146545240__vf42) {
+    if (__builtin_expect(!!(v3 != (uint64_t)class_146545240__vf42), 0)) {
         v3 = ((fn_t)v3)(a1, &local_48);
     } else {
         class_146545240__vf42((struct class_146545240 *)a1);
@@ -84,7 +84,7 @@ uint64_t class_146545240__vf41(struct class_146545240 *self, void *a2)
     uint8_t local_59;
 
     v1 = self->f0x8_64 & 0xfffffffffffffff0;
-    if ((self->f0x222_8 & 8) != 0) {
+    if (__builtin_expect(!!((self->f0x222_8 & 8) != 0), 0)) {
         if ((uint8_t)(*(uint8_t *)(v1 + 250) - 5) <= 1 && (v2 = *(uint128_t *)a2, (~(uint8_t)movemask32x4(v_fcmp_ole32x4(v_fadd32x4(v2, u128(0xba83126fba83126f, 0xba83126fba83126f)), 0) & v_fcmp_ole32x4(0, v_fadd32x4(v2, u128(0x3a83126f3a83126f, 0x3a83126f3a83126f)))) & 7) != 0)) {
             v3 = (struct s_145232cf0_37 *)sub_1450572a0(*(uint32_u *)(v1 + 156));
             if (v3 != NULL) {
@@ -96,7 +96,7 @@ uint64_t class_146545240__vf41(struct class_146545240 *self, void *a2)
     } else {
         v4 = *(uint32_u *)(v1 + 156);
         v5 = (struct s_145232cf0_32 *)sub_144da0df0(v4);
-        if (v5 != NULL && (v5->f0x28_8 & 4) != 0) {
+        if (__builtin_expect(!!(v5 != NULL && (v5->f0x28_8 & 4) != 0), 0)) {
             self->f0x229_8 = self->f0x229_8 | 4;
             return ((struct class_146535450 *)((struct class_146535450 *)self))->vf41();
         }
@@ -140,7 +140,7 @@ uint64_t class_146545240__vf41(struct class_146545240 *self, void *a2)
             self->f0x229_8 = self->f0x229_8 | 4;
             return ((struct class_146535450 *)((struct class_146535450 *)self))->vf41();
         }
-        if (v17 == NULL) {
+        if (__builtin_expect(!!(v17 == NULL), 0)) {
             v19 = 0;
         } else {
             v19 = (uint32_t)sub_144ec2d60(v17);
@@ -150,7 +150,7 @@ uint64_t class_146545240__vf41(struct class_146545240 *self, void *a2)
         v21 = (struct s_145232cf0_35 *)v15->f0xf0_64;
         v22 = as_f32((uint32_t)v18) * v16->f0x94_f32;
         v23 = v21->f0x70_f32;
-        if (v21->f0xec_8 == 0) {
+        if (__builtin_expect(!!(v21->f0xec_8 == 0), 0)) {
             v24 = 0;
         } else {
             v24 = v21->f0x74_32;

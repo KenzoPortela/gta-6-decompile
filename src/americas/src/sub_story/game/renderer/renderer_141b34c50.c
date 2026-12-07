@@ -21,13 +21,13 @@ void sub_141b34c50(struct s_141b34c50_0 *a1, struct s_141b34c50_0 *a2, uint64_t 
                 v3 = (void *)a2 - 8;
                 v4 = (void *)a1 + ((int64_t)((uint64_t)a2 - (uint64_t)a1) >> 4 << 3);
                 v5 = (int64_t)((uint64_t)v3 - (uint64_t)a1) >> 3;
-                if (v5 < 41) {
+                if (__builtin_expect(!!(v5 < 41), 0)) {
                     v6 = v4->f0x0_32;
-                    if (v6 < a1->f0x0_32) {
+                    if (__builtin_expect(!!(v6 < a1->f0x0_32), 0)) {
                         v7 = v4->f0x0_64;
                         v4->f0x0_64 = a1->f0x0_64;
-                        a1->f0x0_64 = v7;
                         v8 = v4->f0x0_32;
+                        a1->f0x0_64 = v7;
                     } else {
                         v8 = v6;
                     }
@@ -40,8 +40,8 @@ void sub_141b34c50(struct s_141b34c50_0 *a1, struct s_141b34c50_0 *a2, uint64_t 
                         if (a1->f0x0_32 <= (uint32_t)v10) {
                             v9 = v4;
                         } else {
-                            v4->f0x0_64 = a1->f0x0_64;
                             a1->f0x0_64 = v10;
+                            v4->f0x0_64 = a1->f0x0_64;
                             v9 = v4;
                         }
                     }
@@ -78,19 +78,19 @@ void sub_141b34c50(struct s_141b34c50_0 *a1, struct s_141b34c50_0 *a2, uint64_t 
                     } else {
                         v25 = v4->f0x0_64;
                         v26 = (void *)v4 + (v23 << 3);
-                        v4->f0x0_64 = *(uint64_u *)v26;
                         *(uint64_u *)v26 = v25;
+                        v4->f0x0_64 = *(uint64_u *)v26;
                         v24 = v4->f0x0_32;
                     }
                     v27 = (void *)v4 + v12;
                     if (*(uint32_u *)v27 < v24) {
-                        v28 = *(uint64_u *)v27;
                         *(uint64_u *)v27 = v4->f0x0_64;
+                        v28 = *(uint64_u *)v27;
                         v4->f0x0_64 = v28;
                         v29 = (void *)v4 + (v23 << 3);
                         if (*(uint32_u *)v29 > (uint32_t)v28) {
-                            v4->f0x0_64 = *(uint64_u *)v29;
                             *(uint64_u *)v29 = v28;
+                            v4->f0x0_64 = *(uint64_u *)v29;
                         }
                     }
                     v30 = v3 + (v23 << 3);
@@ -101,14 +101,14 @@ void sub_141b34c50(struct s_141b34c50_0 *a1, struct s_141b34c50_0 *a2, uint64_t 
                     } else {
                         v34 = *(uint64_u *)v30;
                         v35 = v3 + (v32 << 3);
-                        *(uint64_u *)v30 = *(uint64_u *)v35;
                         *(uint64_u *)v35 = v34;
+                        *(uint64_u *)v30 = *(uint64_u *)v35;
                         v33 = *(uint32_u *)v30;
                     }
                     if (*(uint32_u *)v3 < v33) {
                         v36 = *(uint64_u *)v3;
-                        *(uint64_u *)v3 = *(uint64_u *)v30;
                         *(uint64_u *)v30 = v36;
+                        *(uint64_u *)v3 = *(uint64_u *)v30;
                         v37 = v3 + (v32 << 3);
                         if (*(uint32_u *)v37 > (uint32_t)v36) {
                             *(uint64_u *)v30 = *(uint64_u *)v37;
@@ -152,14 +152,14 @@ void sub_141b34c50(struct s_141b34c50_0 *a1, struct s_141b34c50_0 *a2, uint64_t 
                 v44 = v43;
                 v45 = v9;
                 for (;;) {
-                    if ((uint64_t)v43 < (uint64_t)a2) {
+                    if (__builtin_expect(!!((uint64_t)v43 < (uint64_t)a2), 0)) {
                         v46 = v9->f0x0_32;
                         v47 = v43->f0x0_32;
                         if (v46 >= v47) {
                             if (v46 > v47) goto L_141b34e1e;
                             if (v43 != v44) {
-                                v48 = v44->f0x0_64;
                                 v44->f0x0_64 = v43->f0x0_64;
+                                v48 = v44->f0x0_64;
                                 v43->f0x0_64 = v48;
                             }
                             v44 = (void *)v44 + 8;
@@ -173,7 +173,7 @@ void sub_141b34c50(struct s_141b34c50_0 *a1, struct s_141b34c50_0 *a2, uint64_t 
                             v49 = v9->f0x0_32;
                             v50 = (void *)v45 - 8;
                             v51 = v50->f0x0_32;
-                            if (v51 >= v49) {
+                            if (__builtin_expect(!!(v51 >= v49), 0)) {
                                 if (v51 > v49) break;
                                 v52 = (void *)v9 - 8;
                                 if (v45 == v9) {
@@ -267,7 +267,7 @@ void sub_141b34c50(struct s_141b34c50_0 *a1, struct s_141b34c50_0 *a2, uint64_t 
                 *(uint64_u *)((void *)a1 + (v61 << 3)) = *(uint64_u *)((void *)a1 + (v1 & 0xfffffffffffffff8) - 8);
                 v65 = v60;
             }
-            if (v65 >= v62) {
+            if (__builtin_expect(!!(v65 >= v62), 0)) {
                 for (;;) {
                     v68 = (v65 - 1) >> 1;
                     v69 = (void *)a1 + (v68 << 3);
@@ -347,7 +347,7 @@ L_b61:
     v82 = (void *)a1 + 8;
     for (;;) {
         v83 = v81->f0x8_64;
-        if (a1->f0x0_32 > (uint32_t)v83) {
+        if (__builtin_expect(!!(a1->f0x0_32 > (uint32_t)v83), 0)) {
             sub_140301860(a1, v82, (void *)v81 + 16);
             v84 = a1;
         } else if (*(uint32_u *)((void *)v82 - 8) <= (uint32_t)v83) {

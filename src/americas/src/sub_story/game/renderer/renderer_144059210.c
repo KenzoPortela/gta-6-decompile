@@ -35,8 +35,8 @@ void *sub_144059210(struct s_144059210_0 *a1)
         }
         v4 = v2;
     }
-    v5 = v4->f0xa0_32;
     v6 = *(uint16_u *)&g_1499a41c8;
+    v5 = v4->f0xa0_32;
     v7 = v5 != 0 ? v5 : 0xcfeb88c2;
     if (v6 == 0) {
         return NULL;

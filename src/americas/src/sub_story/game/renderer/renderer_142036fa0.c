@@ -12,7 +12,7 @@ int8_t sub_142036fa0(void)
     if (*(uint32_u *)&g_14a1e78c4 != 0) {
         if (*(uint8_t *)&g_14abbe2e0 == 0) {
             v1 = sub_144f7b6a0();
-            if ((uint8_t)v1 == 0) {
+            if (__builtin_expect(!!((uint8_t)v1 == 0), 1)) {
                 return *(uint8_t *)&g_14abbe2e1 ^ 1;
             }
         }

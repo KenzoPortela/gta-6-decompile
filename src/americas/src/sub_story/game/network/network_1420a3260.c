@@ -10,12 +10,12 @@ int32_t sub_1420a3260(void *a1, struct s_1420a3260_1 *a2, int16_t a3, uint8_t a4
     int32_t v2, v12, v17, v18, v19;
     uint64_t v5, v7, v9, v13, v14;
     uint32_t v6, v10, v15;
-    int16_t v8;
-    uint16_t v11, v16;
+    uint16_t v8;
+    int16_t v11, v16;
 
     v1 = a1 + (uint64_t)(uint32_t)a3 * 40;
     v2 = *(uint32_u *)(v1 + 28);
-    if (v2 >= 1) {
+    if (__builtin_expect(!!(v2 >= 1), 0)) {
         v3 = v1 + 32;
         v4 = *(ptr_u *)v3;
         if (a4 != 0) {

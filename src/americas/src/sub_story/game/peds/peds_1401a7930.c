@@ -11,15 +11,15 @@ void sub_1401a7930(uint32_t a1, void *a2, void *a3)
     uint32_t v2, v4;
     float v5, v7;
 
-    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
         sub_1455db994();
     }
     v1 = *(uint64_u *)*(uint64_t __seg_gs *)0x58 + 4824;
     v2 = *(uint32_u *)v1;
-    if (((uint8_t)v2 & 6) != 0) {
+    if (__builtin_expect(!!(((uint8_t)v2 & 6) != 0), 0)) {
         v3 = 256;
     } else {
-        if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+        if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
             sub_1455db994();
             v4 = *(uint32_u *)v1;
         } else {
@@ -29,7 +29,7 @@ void sub_1401a7930(uint32_t a1, void *a2, void *a3)
     }
     v5 = *(float_u *)(g_14a15e080 + v3);
     *(float_u *)a2 = v5;
-    if (a1 <= 48) {
+    if (__builtin_expect(!!(a1 <= 48), 1)) {
         v6 = (uint64_t)a1 & 0x3f;
         if (lshr64(0x100001fc00000, v6) & 1) {
             v7 = f32_min_x86(*(float_u *)&g_1468bd190, 1.0f);

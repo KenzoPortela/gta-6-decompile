@@ -26,7 +26,7 @@ uint64_t class_14667c750::vf9(void *a2)
     v7 = 0;
     do {
         v8 = this->f0x28_64 + v7;
-        if ((*(uint8_t *)v8 & 4) != 0) {
+        if (__builtin_expect(!!((*(uint8_t *)v8 & 4) != 0), 1)) {
             v9 = (void *)(v8 + 16);
             *(uint128_t *)v9 = v_fmul32x4(u128(0x3f6666663f666666, 0x3f6666663f666666), *(uint128_u *)v9);
             v10 = (void *)(v8 + 32);

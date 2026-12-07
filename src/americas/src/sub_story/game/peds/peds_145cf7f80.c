@@ -13,7 +13,7 @@ void sub_145cf7f80(void *a1, void *a2)
     uint128_t local_38;
 
     v1 = a1 + 16;
-    if ((uint8_t)sub_145311e60(v1) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_145311e60(v1) != 0), 0)) {
         sub_144ff9ee0(v1, &local_48, 0);
         v2 = *(uint128_t *)a2;
         if ((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(v2, local_48)) & 7) == 0) {

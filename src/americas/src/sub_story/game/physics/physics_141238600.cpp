@@ -10,7 +10,7 @@ int8_t class_1463163c0::vf17()
 {
     struct s_1422fd830_0 *v1;
 
-    if (this->f0x14_8 != 0) {
+    if (__builtin_expect(!!(this->f0x14_8 != 0), 0)) {
         return 1;
     }
     v1 = (struct s_1422fd830_0 *)sub_140c65b00();

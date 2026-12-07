@@ -20,8 +20,8 @@ int8_t sub_142dcedf0(struct s_142dcedf0_0 *a1)
         }
     }
     v2 = a1->f0x70_32;
-    v3 = (void *)a1->f0x78_64;
     v4 = v2 << 4;
+    v3 = (void *)a1->f0x78_64;
     if (v4 == 0) {
         v5 = 0;
     } else {

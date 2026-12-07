@@ -16,7 +16,7 @@ void sub_1455c6b50(struct s_1455c6b50_0 *a1, uint64_t a2)
     void *v9;
 
     v1 = a1->f0x20_64;
-    if (v1 == -1) {
+    if (__builtin_expect(!!(v1 == -1), 1)) {
         v2 = NULL;
     } else if ((int32_t)v1 > -1) {
         v3 = (struct s_1455c6b50_33 *)a1->f0x50_64;

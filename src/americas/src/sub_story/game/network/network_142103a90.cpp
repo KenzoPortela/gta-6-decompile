@@ -9,7 +9,7 @@ int8_t class_1466441e0::vf4()
     uint8_t v2;
 
     v1 = (struct s_142103a90_32 *)sub_144fce550();
-    if (v1->f0x192_8 == 1) {
+    if (__builtin_expect(!!(v1->f0x192_8 == 1), 0)) {
         v2 = this->f0x10_32 == (v1->f0xb8_64 == 0);
     } else {
         v2 = 0;

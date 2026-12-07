@@ -17,7 +17,7 @@ void sub_14208d450(struct s_14208d450_0 *a1, struct s_14208d450_1 *a2)
 
     v1 = a1->f0x100_32;
     if (v1 == 0x1ffff) {
-        if (a2 == NULL) {
+        if (__builtin_expect(!!(a2 == NULL), 1)) {
             return;
         }
         v2 = 0;
@@ -48,7 +48,7 @@ void sub_14208d450(struct s_14208d450_0 *a1, struct s_14208d450_1 *a2)
             v2 = 0;
         }
     }
-    if (v2 != (uint64_t)a2) {
+    if (__builtin_expect(!!(v2 != (uint64_t)a2), 0)) {
         if (a2 == NULL) {
             v10 = 0x1ffff;
         } else {

@@ -11,9 +11,9 @@ uint64_t sub_141fd3d10(void *a1, void *a2, uint64_t a3, struct s_14004dc20_0 *a4
     uint64_t v1;
     uint8_t local_128[258];
 
-    if (*(uint64_u *)a1 != 0) {
-        if (a4 != NULL) {
-            if (sub_144e6ea20(a4, 0) == (uint64_t)a2) {
+    if (__builtin_expect(!!(*(uint64_u *)a1 != 0), 0)) {
+        if (__builtin_expect(!!(a4 != NULL), 0)) {
+            if (__builtin_expect(!!(sub_144e6ea20(a4, 0) == (uint64_t)a2), 0)) {
                 if (sub_144e6ea20(a4, 1) == a3) {
                     return sub_14519fae0(*(uint64_u *)a1, a4);
                 }

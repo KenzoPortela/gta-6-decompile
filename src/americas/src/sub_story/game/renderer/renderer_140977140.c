@@ -38,7 +38,7 @@ struct s_140977140_0 *sub_140977140(struct s_140977140_0 *a1, uint64_t a2, uint3
         v6 = (void *)v5->f0x1590_64;
         v7 = v5->f0x159c_32;
         v8 = v5->f0x1588_64;
-        if ((~v8 & 0xffff00000000) == 0) {
+        if (__builtin_expect(!!((~v8 & 0xffff00000000) == 0), 1)) {
             __trap("bp");
         }
         for (;;) {
@@ -55,8 +55,8 @@ struct s_140977140_0 *sub_140977140(struct s_140977140_0 *a1, uint64_t a2, uint3
         v13 = ((uint32_t)(uint64_t)v9 - v5->f0x1590_32) / v5->f0x159c_32;
         *(uint64_u *)v9 = (v4 & 0xffffffffffffff) + 0x100000000000000;
         v14 = v13;
-        v15 = (uint8_t)v13 & 0x1f;
         v16 = v14 >> 5 << 2;
+        v15 = (uint8_t)v13 & 0x1f;
         v17 = v5->f0x15a0_64 + v16;
         v18 = atomic_or32(v17, shl32(1, v15));
         v19 = v5->f0x15b0_64 + v16;

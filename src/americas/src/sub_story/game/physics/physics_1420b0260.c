@@ -6,14 +6,14 @@
 uint64_t sub_1420b0260(void *a1, void *a2)
 {
     uint128_t v1, v2, v3, v4, v5, v6, v7, v8, v9, v10;
-    uint32_t v11;
+    int32_t v11;
     uint128_t local_68;
     uint128_t local_58;
     uint128_t local_48;
     uint128_t local_38;
 
-    v1 = *(uint128_t *)a1;
     local_58 = *(uint128_t *)a2;
+    v1 = *(uint128_t *)a1;
     sub_144dc3790(&local_58, &local_38);
     local_68 = v1;
     sub_144dc3790(&local_68, &local_48);

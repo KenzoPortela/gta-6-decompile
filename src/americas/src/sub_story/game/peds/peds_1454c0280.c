@@ -15,9 +15,9 @@ void sub_1454c0280(void)
     struct s_1454c0280_33 *v8;
 
     v1 = *(uint32_u *)&g_1477ae3e8;
-    v2 = *(ptr_u *)&g_1477ae3f0;
     v3 = v1 << 4;
-    if (v3 == 0) {
+    v2 = *(ptr_u *)&g_1477ae3f0;
+    if (__builtin_expect(!!(v3 == 0), 0)) {
         v4 = 0;
     } else {
         v4 = 0;
@@ -32,23 +32,23 @@ void sub_1454c0280(void)
         }
     }
     v6 = (uint64_t)(v4 >> 4) * 272 + (uint8_t)(v4 << 4);
-    if (v6 == (uint64_t)(v1 & 0xfffffff) * 272) {
+    if (__builtin_expect(!!(v6 == (uint64_t)(v1 & 0xfffffff) * 272), 1)) {
         return;
     }
     v7 = v2 + (v6 + 16);
     for (;;) {
         v8 = (struct s_1454c0280_33 *)v7->f0x0_64;
-        if ((uint32_t)sub_140d9ffa0(v8) == -1) {
+        if (__builtin_expect(!!((uint32_t)sub_140d9ffa0(v8) == -1), 0)) {
             v9 = (void *)v8->f0x28_64;
             VCALL(v9, 8)(v9, v7->f0x8_64);
             VCALL(v9, 9)(v9, v8);
         }
-        if (v4 == v3) {
+        if (__builtin_expect(!!(v4 == v3), 0)) {
             v10 = v3;
         } else {
             v10 = v4 + 1;
             for (;;) {
-                if (v10 >= v3) {
+                if (__builtin_expect(!!(v10 >= v3), 0)) {
                     if (v10 == v3) {
                         v10 = v3;
                         break;

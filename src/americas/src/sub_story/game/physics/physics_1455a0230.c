@@ -11,7 +11,7 @@ int32_t sub_1455a0230(struct s_1455a0230_0 *a1, void *a2, void *a3, void *a4)
     void *v5, *v8, *v13, *v19, *v25;
 
     v1 = a1->f0xc_32;
-    if (v1 == a1->f0x8_32) {
+    if (__builtin_expect(!!(v1 == a1->f0x8_32), 0)) {
         v2 = (v1 > 1 ? v1 >> 1 : 1) + v1;
         v3 = sub_144d9c140(16, (uint64_t)v2 << 4);
         v4 = a1->f0xc_32;

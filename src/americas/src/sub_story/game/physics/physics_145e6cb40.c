@@ -7,13 +7,13 @@
 
 int8_t sub_145e6cb40(struct s_145e6cb40_0 *a1, uint32_t a2, struct s_145e6cb40_2 *a3)
 {
-    uint32_t v1, v2, v3;
+    int32_t v1, v2, v3;
     uint8_t v4;
 
     if (a1 == NULL) {
         return 0;
     }
-    if ((uint8_t)sub_144da28f0(a1->f0x9c_32) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_144da28f0(a1->f0x9c_32) != 0), 0)) {
         return 0;
     }
     v1 = a1->f0xb4_32 & 0x3e;
@@ -24,7 +24,7 @@ int8_t sub_145e6cb40(struct s_145e6cb40_0 *a1, uint32_t a2, struct s_145e6cb40_2
     if (v2 == 36 || v2 == 34) {
         v3 = a3->f0x10_32;
         v4 = 1;
-        if (v3 - 259 < 2 || v3 == 32 || v3 == 47) {
+        if (__builtin_expect(!!(v3 - 259 < 2 || v3 == 32 || v3 == 47), 0)) {
             return v4;
         }
     }

@@ -17,7 +17,7 @@ void sub_143eef140(void *a1, void *a2, void *a3, uint64_t a4, uint64_t a5, uint6
     uint32_t v7, v8, v13, v14, v15, v16, v18, v20, v21, v22, v23, v26, v27, v28, v29, v30, v31, v32, v33,
         v34, v35, v36, v37, v42, v43, v44;
     uint64_t v9, v10, v11, v12, v38, v40, v41;
-    int32_t v17, v19, v24, v25;
+    uint32_t v17, v19, v24, v25;
     void *v39;
 
     v1 = (struct s_143eef140_37 *)a9;

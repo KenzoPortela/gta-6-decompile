@@ -33,7 +33,7 @@ void sub_140b39840(struct s_140b39840_0 *a1, uint32_t a2, struct s_140b39840_2 *
     uint32_t local_70;
     uint32_t local_6c;
 
-    if (a2 > 13 || !(((uint32_t)0x3401 >> (a2 & 0x1f)) & 1)) {
+    if (__builtin_expect(!!(a2 > 13 || !(((uint32_t)0x3401 >> (a2 & 0x1f)) & 1)), 0)) {
         if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
             sub_1455db994();
         }
@@ -52,7 +52,7 @@ void sub_140b39840(struct s_140b39840_0 *a1, uint32_t a2, struct s_140b39840_2 *
     }
     v5 = a2 - 2;
     v6 = *(uint8_t *)(g_1476667c0 + a2);
-    if (v5 <= 24) {
+    if (__builtin_expect(!!(v5 <= 24), 0)) {
         switch ((uint64_t)v5) {
         case 0: case 7: case 19: case 20: case 21: case 22: case 24:
             if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
@@ -62,7 +62,7 @@ void sub_140b39840(struct s_140b39840_0 *a1, uint32_t a2, struct s_140b39840_2 *
             break;
         case 1: case 2: case 3:
             v8 = *(ptr_u *)&g_149aae570;
-            if (v8 == NULL) {
+            if (__builtin_expect(!!(v8 == NULL), 0)) {
                 v9 = 0.0f;
                 v10 = 0;
                 v11 = 0;

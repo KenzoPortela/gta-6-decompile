@@ -35,14 +35,14 @@ void sub_145b13a00(void)
     v1 = *(ptr_u *)&g_1498cc208;
     v2 = *(ptr_u *)&g_1498d26a0;
     v3 = *(ptr_u *)&g_1498cc210;
-    *(uint64_u *)&g_1498cc2c8 = v1->f0x0_64;
     *(uint64_u *)&g_1498cc2d0 = *(uint64_u *)v2;
+    *(uint64_u *)&g_1498cc2c8 = v1->f0x0_64;
     *(uint64_u *)&g_1498cc2d8 = *(uint64_u *)v3;
     v4 = v1->f0xc_32;
     if (*(uint32_u *)&g_1498cc228 < v4) {
         sub_145b13a90(v4);
     }
-    if (*(uint16_u *)&g_1498cc268 != 0) {
+    if (__builtin_expect(!!(*(uint16_u *)&g_1498cc268 != 0), 0)) {
         return;
     }
     sub_145b13b80(*(uint16_u *)(*(uint64_u *)&g_1498cc208 + 12)); return;
@@ -62,10 +62,10 @@ void sub_145b13a90(uint32_t a1)
     v1 = (void *)sub_144d9c140(8, (uint64_t)a1 << 3);
     v2 = *(uint32_u *)&g_1498cc22c;
     v3 = *(ptr_u *)&g_1498cc230;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         memcpy(v1, v3, (uint64_t)v2 << 3);
     }
-    if (v3 != NULL) {
+    if (__builtin_expect(!!(v3 != NULL), 0)) {
         sub_144d9c130(v3);
     }
     *(ptr_u *)&g_1498cc230 = v1;

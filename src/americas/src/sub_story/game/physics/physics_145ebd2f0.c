@@ -12,7 +12,7 @@ void sub_145ebd2f0(struct s_145ebd2f0_0 *a1, uint64_t a2)
     struct s_145ebd2f0_32 *v2;
 
     v1 = a1->f0x184_32;
-    if (v1 != 0x1ffff) {
+    if (__builtin_expect(!!(v1 != 0x1ffff), 0)) {
         sub_140e95450(v1);
         a1->f0x184_32 = 0x1ffff;
     }

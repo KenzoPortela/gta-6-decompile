@@ -25,7 +25,7 @@ void *sub_1455a20d0(uint32_t a1, uint8_t a2)
     sub_145448150(local_30);
     v1 = *(ptr_u *)&local_30[16];
     v2 = v1->f0x8_32;
-    if (v2 < 1) {
+    if (__builtin_expect(!!(v2 < 1), 0)) {
         v3 = *(ptr_u *)&local_30[8];
         if (v3 == NULL) {
             v4 = 0;

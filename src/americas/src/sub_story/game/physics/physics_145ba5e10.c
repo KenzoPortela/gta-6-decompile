@@ -26,7 +26,7 @@ void sub_145ba5e10(struct s_145ba5e10_0 *a1)
                 *(uint8_t *)v6 = 128;
             }
             v7 = v5 + 2;
-            if (!sub_overflow_s8(0, *(uint8_t *)v7)) {
+            if (__builtin_expect(!!(!sub_overflow_s8(0, *(uint8_t *)v7)), 0)) {
                 *(uint8_t *)v7 = 128;
             }
             v8 = v5 + 3;

@@ -73,8 +73,8 @@ void sub_1437e5f10(struct s_1437e5f10_0 *a1, struct s_1437e5f10_1 *a2, void *a3)
                 *(uint8_t *)(v9 + v23) = v7;
                 a1->f0x4_32 = a1->f0x4_32 + 1;
                 v24 = (v8 << 4) | v23;
-                v25 = (void *)a1->f0x8_64;
                 v26 = a1->f0x0_32 << 4;
+                v25 = (void *)a1->f0x8_64;
                 if (v24 == v26) {
                     v27 = v24;
                 } else {

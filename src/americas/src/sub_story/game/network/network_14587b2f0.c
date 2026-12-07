@@ -14,7 +14,7 @@ int8_t sub_14587b300(void)
     uint8_t v1;
     struct s_14587b300_32 *v2;
 
-    if ((uint8_t)sub_14587b330() == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_14587b330() == 0), 0)) {
         v1 = 0;
     } else {
         v2 = *(ptr_u *)&g_14875b5a0;

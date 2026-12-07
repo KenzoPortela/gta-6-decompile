@@ -837,8 +837,8 @@ void sub_144390950(struct s_144d9e2f0_0 *a1, struct s_144390950_1 *a2)
     if (v1 == NULL) {
         *(ptr_u *)local_38 = &local_58;
         *(ptr_u *)&local_38[8] = (void *)sub_144390a10;
-        *(ptr_u *)&local_38[16] = (void *)sub_1401167b0;
         local_58 = (uint64_t)a2;
+        *(ptr_u *)&local_38[16] = (void *)sub_1401167b0;
         *(ptr_u *)&local_38[24] = (void *)sub_140004380;
         sub_14039a840(a1, ((struct s_140007b80_0 *)(local_38)));
     } else {

@@ -14,7 +14,7 @@ int32_t sub_140a2deb0(uint64_t a1, uint64_t a2, uint8_t a3, void *a4, uint64_t a
     float v1, v8, v9, v29;
     struct s_140a2deb0_32 *v2;
     uint32_t v3, v23, v24;
-    uint64_t v4, v6, v14, v20, v25, v26;
+    int64_t v4, v6, v14, v20, v25, v26;
     int32_t v5, v11, v15, v19, v22;
     uint128_t v7, v12, v27, v28;
     int64_t v10, v16, v17, v21;
@@ -25,9 +25,9 @@ int32_t sub_140a2deb0(uint64_t a1, uint64_t a2, uint8_t a3, void *a4, uint64_t a
     v1 = *(float_u *)a4;
     v2 = (struct s_140a2deb0_32 *)a5;
     if (a3 != 7) {
-        if (a3 > 14) {
+        if (__builtin_expect(!!(a3 > 14), 0)) {
             v3 = (uint32_t)a3 - 28;
-            if (v3 > 5) {
+            if (__builtin_expect(!!(v3 > 5), 1)) {
                 return 0;
             }
             switch ((uint64_t)v3) {
@@ -167,7 +167,7 @@ int32_t sub_140a2deb0(uint64_t a1, uint64_t a2, uint8_t a3, void *a4, uint64_t a
                 return 0;
             case 14:
                 v26 = a2 - 1;
-                if (v26 > 7) {
+                if (__builtin_expect(!!(v26 > 7), 1)) {
                     v8 = v1;
                     v9 = v1 - v8;
                     return (uint32_t)!(f32_max_x86(f32_max_x86(1.0f, f32_max_x86(as_f32(as_u32(v1) ^ 0x80000000), v1)), f32_max_x86(as_f32(as_u32(v8) ^ 0x80000000), v8)) * 1e-12f >= f32_max_x86(as_f32(as_u32(v9) ^ 0x80000000), v9)) + 1;

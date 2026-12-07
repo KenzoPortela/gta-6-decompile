@@ -17,11 +17,11 @@ uint64_t sub_141dcd6e0(uint32_t a1, uint64_t a2, uint32_t a3)
     uint128_t v14, v15;
 
     v1 = (struct s_141dcd6e0_32 *)sub_1450ed6c0(a1);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return (uint64_t)v1;
     }
     v2 = (struct s_141dcd6e0_33 *)v1->f0x18_64;
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 1)) {
         return (uint64_t)v1;
     }
     v3 = a3;
@@ -29,7 +29,7 @@ uint64_t sub_141dcd6e0(uint32_t a1, uint64_t a2, uint32_t a3)
     for (;;) {
         v5 = v2->f0x9c_32;
         v6 = (struct s_141dcd6e0_34 *)sub_1450ed6c0(v5);
-        if ((v6->f0x151_8 & 4) == 0) {
+        if (__builtin_expect(!!((v6->f0x151_8 & 4) == 0), 1)) {
             v1 = (struct s_141dcd6e0_32 *)v6;
         } else {
             if (a3 == 0) {

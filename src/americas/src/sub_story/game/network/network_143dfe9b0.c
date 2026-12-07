@@ -10,9 +10,9 @@ int32_t sub_143dfe9b0(void *a1, struct s_143dfe9b0_1 *a2)
     uint128_t xmm0;
     struct s_143dfe9b0_32 *v1;
     uint64_t v2;
-    uint32_t v3;
+    int32_t v3;
     uint128_t v4, v6;
-    int32_t v5;
+    uint32_t v5;
 
     if (a2 == NULL) {
         return 1;
@@ -85,13 +85,13 @@ int32_t sub_143dfeac0(uint128_t a1, uint128_t a2)
 {
     uint32_t v1;
 
-    if (as_f64((uint64_t)a2) > as_f64((uint64_t)a1)) {
+    if (__builtin_expect(!!(as_f64((uint64_t)a2) > as_f64((uint64_t)a1)), 1)) {
         return 0xffffffff;
     }
     if (as_f64((uint64_t)a1) > as_f64((uint64_t)a2)) {
         return 1;
     }
-    if (f64_lessgreater(as_f64((uint64_t)a1), as_f64((uint64_t)a2)) || f64_unordered(as_f64((uint64_t)a1), as_f64((uint64_t)a2))) {
+    if (__builtin_expect(!!(f64_lessgreater(as_f64((uint64_t)a1), as_f64((uint64_t)a2)) || f64_unordered(as_f64((uint64_t)a1), as_f64((uint64_t)a2))), 0)) {
         if ((uint8_t)sub_143dfeb50(a1) == 0) {
             v1 = 1;
         } else {

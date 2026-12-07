@@ -25,7 +25,7 @@ void sub_141883df0(struct s_141883df0_0 *a1, void *a2)
         v3 = v2;
         v4 = (uint64_t)v1 << 3;
         for (;;) {
-            if (*(uint64_u *)v3 == (uint64_t)a2) {
+            if (__builtin_expect(!!(*(uint64_u *)v3 == (uint64_t)a2), 1)) {
                 if ((uint32_t)(~((uint64_t)v3 - (uint64_t)v2) >> 3) == 0) break;
                 return;
             }
@@ -42,7 +42,7 @@ void sub_141883df0(struct s_141883df0_0 *a1, void *a2)
         v8 = (v1 > 1 ? v1 >> 1 : 1) + v1;
         v7 = (void *)sub_144d9c140(8, (uint64_t)v8 << 3);
         v9 = a1->f0xba4_32;
-        if (v9 != 0) {
+        if (__builtin_expect(!!(v9 != 0), 0)) {
             memcpy(v7, a1->f0xba8_64, (uint64_t)v9 << 3);
         }
         v10 = a1->f0xba8_64;

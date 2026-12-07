@@ -13,7 +13,7 @@ int32_t class_1465a13c0__vf4(struct class_1465a13c0 *self)
 
     v1 = (struct s_144e69940_32 *)self->f0x8_64;
     v2 = v1->f0x1d_8;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         if ((uint32_t)v2 - 1 < 6) {
             v3 = 8;
         } else {

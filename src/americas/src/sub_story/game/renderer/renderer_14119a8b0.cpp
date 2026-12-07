@@ -38,7 +38,7 @@ struct class_1465cf020 *class_1465cf020::vf3(uint32_t a2)
             break;
         }
     }
-    if (v1->f0x18_64 != 0) {
+    if (__builtin_expect(!!(v1->f0x18_64 != 0), 0)) {
         sub_140189080(v1, this);
     }
     return this;
@@ -51,7 +51,7 @@ void class_1465cf020::ctor()
     this->vt = ((struct class_1465cf020_vtbl *)((void *)&g_1465cf020));
     this->f0x24_32 = 0;
     v1 = this->f0x28_64;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         sub_144d9c130(v1);
     }
     this->f0x20_32 = 0;

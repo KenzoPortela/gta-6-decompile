@@ -15,7 +15,7 @@ void *sub_145293720(void *a1, uint32_t a2)
 
     sub_140469a20(a1, &local_14, a2);
     v1 = local_14;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = *(ptr_u *)&g_148d47538;
         v3 = v2->f0x20_32;
         if (v3 == 0) {
@@ -43,7 +43,7 @@ void *sub_145293720(void *a1, uint32_t a2)
                             return (void *)(v17 != (uint64_t)(v3 & 0xfffffff) * 912 ? (uint64_t)v4 + v17 + 24 : 0);
                         }
                         v18 = v3 << 4;
-                        if (v15 == v18) {
+                        if (__builtin_expect(!!(v15 == v18), 1)) {
                             v16 = v15;
                             v17 = (v16 & 0xf) * 56 + (uint64_t)(v16 >> 4) * 912;
                             return (void *)(v17 != (uint64_t)(v3 & 0xfffffff) * 912 ? (uint64_t)v4 + v17 + 24 : 0);

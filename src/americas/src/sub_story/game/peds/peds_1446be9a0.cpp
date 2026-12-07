@@ -49,7 +49,7 @@ void sub_1446be9a0(struct class_14666aed0 *a1)
 
     v1 = (struct s_14167d380_0 *)a1->f0x10_64;
     sub_145b97a60(((struct class_1463fa7c0 *)(a1)));
-    if (a1->f0xd4_f32 > 8.0f) {
+    if (__builtin_expect(!!(a1->f0xd4_f32 > 8.0f), 1)) {
         v2 = 10;
         ((struct class_14666a240 *)((struct class_14666a240 *)a1))->vf132(v2); return;
     }
@@ -77,7 +77,7 @@ void sub_1446be9a0(struct class_14666aed0 *a1)
     v13 = ((uint64_t)(sub_1400f7490(*(uint32_u *)(((((v8 >> 22) ^ ((v12 >> 17) & 0x3ff)) | ((v12 & v11) ^ v11)) == 0 ? v10 * v9->f0x8_32 + v9->f0x0_64 : 0) + 156))));
     v14 = (struct s_141495290_1 *)sub_14528e880(((struct class_1465a9410 *)(v13 + 280)), a1->f0x158_32);
     v15 = (uint8_t)sub_141495290(a1->f0x10_64, v14);
-    if (v15 == 0) {
+    if (__builtin_expect(!!(v15 == 0), 1)) {
         return;
     }
     v2 = 6;
@@ -98,7 +98,7 @@ void sub_1446beae0(struct class_14666aed0 *a1)
 
     v1 = a1->f0x128_32;
     v2 = (uint64_t)v1 & 0x1ffff;
-    if (v2 == 0x1ffff) {
+    if (__builtin_expect(!!(v2 == 0x1ffff), 1)) {
         return;
     }
     v3 = ((struct s_140001440_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v1 >> 17) & 0x1f) << 3))));
@@ -174,7 +174,7 @@ void sub_1446beae0(struct class_14666aed0 *a1)
 
 void sub_1446becd0(struct class_14666a240 *a1)
 {
-    if ((uint8_t)sub_1453e5f20(((struct class_1463ca1c0 *)(a1)), 188) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_1453e5f20(((struct class_1463ca1c0 *)(a1)), 188) != 0), 0)) {
         ((struct class_14666a240 *)(a1))->vf132(10); return;
     }
     return;
@@ -283,7 +283,7 @@ int32_t sub_1446beed0(struct class_14666aed0 *a1, struct s_14167d380_0 *a2, stru
             v11 = ((struct s_140001440_34 *)(*(ptr_u *)v3));
             v12 = v11->f0x30_32;
             v13 = *(uint32_u *)(v11->f0x28_64 + v6);
-            if (*(uint8_t *)((((v10 ^ ((v13 >> 17) & 0x3ff)) | ((v13 & v12) ^ v12)) == 0 ? v11->f0x8_32 * v5 + v11->f0x0_64 : 0) + 48) != 2) {
+            if (__builtin_expect(!!(*(uint8_t *)((((v10 ^ ((v13 >> 17) & 0x3ff)) | ((v13 & v12) ^ v12)) == 0 ? v11->f0x8_32 * v5 + v11->f0x0_64 : 0) + 48) != 2), 0)) {
                 v1 = 1;
             } else {
                 v14 = ((struct s_140001440_34 *)(*(ptr_u *)v3));

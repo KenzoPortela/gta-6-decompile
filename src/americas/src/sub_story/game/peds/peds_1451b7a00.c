@@ -9,15 +9,15 @@ uint128_t sub_1451b7a00(struct s_1451b7a00_0 *a1, float a2, uint8_t a3)
 {
     float v1, v2, v11, v14, v19;
     bool v3;
-    uint64_t v4, v12;
+    int64_t v4, v12;
     uint128_t v5, v6, v7, v8, v9, v10, v13, v15;
     double v16, v17, v18;
 
-    if (a2 > as_f32((uint32_t)sub_14515d830(a1->f0x1c_32, a1->f0x20_32, a3))) {
+    if (__builtin_expect(!!(a2 > as_f32((uint32_t)sub_14515d830(a1->f0x1c_32, a1->f0x20_32, a3))), 0)) {
         return sub_14515d830(a1->f0xc_32, a1->f0x10_32, a3);
     }
     v1 = f32_max_x86(1.0f, a2);
-    if (a3 == 0) {
+    if (__builtin_expect(!!(a3 == 0), 0)) {
         v2 = as_f32((uint32_t)sub_14515d880());
         v3 = f32_unordered(v2, 0.0f);
         if (f32_lessgreater(v2, 0.0f) || v3) {

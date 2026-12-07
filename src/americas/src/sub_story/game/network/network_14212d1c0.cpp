@@ -42,7 +42,7 @@ int32_t class_146697e90::vf1()
     *(uint64_u *)(((char *)((void *)this)) + 1332) = 0x80000000;
     *(uint128_t *)(((char *)((void *)this)) + 1216) = 0;
     v3 = this->f0x3a0_f32;
-    if (v3 >= 0.0f) {
+    if (__builtin_expect(!!(v3 >= 0.0f), 0)) {
         v4 = (void *)this->f0x398_64;
         if (v4 != NULL) {
             v3 = as_f32(((uint32_t (*)(FD_ANYARGS))VCALL(v4, 1))(v4, (uint32_t)v2));

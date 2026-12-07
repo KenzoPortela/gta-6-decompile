@@ -17,7 +17,7 @@ int32_t sub_1459fc730(struct class_14666e300 *a1)
     struct s_1459fc730_33 *v2;
 
     sub_1451ba480(a1, 4);
-    if (sub_141cc1a20(a1) == 0) {
+    if (__builtin_expect(!!(sub_141cc1a20(a1) == 0), 0)) {
         v1 = 1;
     } else {
         sub_14546c910(a1, 1);

@@ -13,7 +13,7 @@ int32_t sub_1420783f0(struct s_1420783f0_0 *a1, uint8_t a2)
     uint16_t v3;
     struct s_1420783f0_0 *v4;
 
-    if ((a2 & 4) == 0) {
+    if (__builtin_expect(!!((a2 & 4) == 0), 1)) {
         v1 = (uint32_t)(uint8_t)((int8_t (*)(FD_ANYARGS))sub_144ebbed0)(a1, 0)   + 1;
         return v1;
     }
@@ -24,7 +24,7 @@ int32_t sub_1420783f0(struct s_1420783f0_0 *a1, uint8_t a2)
     }
     v3 = v2->f0x10_32;
     v4 = (struct s_1420783f0_0 *)v2->f0x898_64;
-    if ((((uint8_t)v3 >> 5) & (v4 != NULL)) == 0) {
+    if (__builtin_expect(!!((((uint8_t)v3 >> 5) & (v4 != NULL)) == 0), 0)) {
         if (!((v3 >> 11) & 1)) {
             v1 = (uint32_t)(uint8_t)((int8_t (*)(FD_ANYARGS))sub_144ebbed0)(a1, 0)   + 1;
             return v1;

@@ -83,7 +83,7 @@ void sub_14546e2b0(void)
             } while (v21 != v16);
         }
     }
-    if (*(uint8_t *)&g_149feffb3 != 0) {
+    if (__builtin_expect(!!(*(uint8_t *)&g_149feffb3 != 0), 0)) {
         *(uint64_u *)&g_149feffd4 = 0;
         *(uint128_t *)&g_149feffc0 = 0;
     }

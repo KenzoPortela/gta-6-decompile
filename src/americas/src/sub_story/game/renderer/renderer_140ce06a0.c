@@ -22,7 +22,7 @@ int32_t sub_140ce06a0(struct s_140ce06a0_0 *a1)
     do {
         v5 = (struct s_140ce06a0_33 *)sub_144dd0bd0(*(uint32_u *)(*(uint64_u *)((void *)a1 + v4 + 40) + 16));
         if (v5 != NULL) {
-            if (v5->f0x30_8 != 2) {
+            if (__builtin_expect(!!(v5->f0x30_8 != 2), 1)) {
                 v2 = 0;
                 return (v2 & 0xffffffffffffff00) | ((uint8_t)v2 & 1);
             }

@@ -66,8 +66,8 @@ int32_t class_1466e17f0::vf4(struct s_1402018a0_1 *a2, struct s_1412eab00_33 *a3
     *(uint32_u *)&local_98[8] = 0;
     *(uint128_t *)&local_98[16] = 0;
     local_c0 = 0x3f000000;
-    *(uint64_u *)local_b8 = 3;
     *(uint64_u *)&local_98[32] = 0;
+    *(uint64_u *)local_b8 = 3;
     *(uint64_u *)&local_98[40] = 0x3f80000000000000;
     *(uint64_u *)&local_98[48] = 0;
     *(uint128_t *)&local_98[64] = 0;
@@ -221,7 +221,7 @@ int32_t class_1466e14f0::vf5(struct s_14008e810_0 *a2, struct s_1412eab00_33 *a3
     uint8_t local_88[79];
 
     v1 = (struct s_140c7cc90_1 *)a3->f0x10_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return 0;
     }
     *(uint64_u *)local_88 = 0;
@@ -239,7 +239,7 @@ int32_t class_1466e14f0::vf5(struct s_14008e810_0 *a2, struct s_1412eab00_33 *a3
     }
     v2 = (rbx & 0xffffffffffffff00) | 1;
     v3 = this->vt->vf11(this, a3, 1);
-    if (v3 != 0) {
+    if (__builtin_expect(!!(v3 != 0), 1)) {
         *(uint32_u *)&local_d8[8] = 0;
         *(ptr_u *)local_d8 = (void *)&g_1466e1700;
         *(uint64_u *)&local_d8[16] = v3;
@@ -292,7 +292,7 @@ int8_t class_1466e14f0::vf7(struct s_1412eab00_33 *a2)
     uint8_t local_58[31];
 
     v1 = (struct s_144b83620_32 *)a2->f0x10_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return 0;
     }
     *(uint64_u *)local_88 = 0;
@@ -353,7 +353,7 @@ int8_t class_1466e14f0::vf7(struct s_1412eab00_33 *a2)
     sub_145404590(v1->f0x9c_32, &local_278);
     v7 = local_27c;
     *(uint128_t *)&local_138[112] = local_278;
-    if (v7 == 0) {
+    if (__builtin_expect(!!(v7 == 0), 1)) {
         v8 = 0;
     } else {
         v9 = ((struct s_140019090_34 *)(*(ptr_u *)&g_14ab73ae8));
@@ -506,7 +506,7 @@ uint64_t class_1466e14f0::vf10(uint64_t a2, uint64_t a3)
                     return 0;
                 }
                 v18 = ((uint64_t)(sub_1403854c0(((struct s_140018d40_32 *)(v17)), &local_10)));
-                if (v18 != 0) {
+                if (__builtin_expect(!!(v18 != 0), 0)) {
                     return v18;
                 }
                 return 0;
@@ -524,7 +524,7 @@ uint64_t class_1466e14f0::vf10(uint64_t a2, uint64_t a3)
 void *class_1466e14f0::vf12(void *a2, struct s_1412eab00_33 *a3)
 {
     uint64_t v1;
-    uint32_t v2, v4, v6, v8, v9, v12, v14, v15, v16, v17, v20, v21;
+    int32_t v2, v4, v6, v8, v9, v12, v14, v15, v16, v17, v20, v21;
     struct s_144b83b90_34 *v3;
     void *v5, *v10, *v13;
     uint128_t v7, v11;

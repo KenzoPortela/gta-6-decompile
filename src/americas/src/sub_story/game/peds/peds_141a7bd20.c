@@ -32,18 +32,18 @@ void sub_141a7bd20(struct s_141a7bd20_0 *a1, struct class_14636a2d0 *a2)
         v4 = sub_141a7be30(&local_48);
         if (v4 == 0) goto continue_b11;
         v5 = a2->f0x1c_32;
-        if (v5 != a2->f0x18_32) {
+        if (__builtin_expect(!!(v5 != a2->f0x18_32), 0)) {
             v6 = v5;
             v7 = (void *)a2->f0x20_64;
         } else {
             v8 = (v5 < 2 ? 1 : v5 >> 1) + v5;
             v7 = (void *)sub_144d9c140(8, (uint64_t)v8 << 3);
             v9 = a2->f0x1c_32;
-            if (v9 != 0) {
+            if (__builtin_expect(!!(v9 != 0), 0)) {
                 memcpy(v7, a2->f0x20_64, (uint64_t)v9 << 3);
             }
             v10 = a2->f0x20_64;
-            if (v10 != 0) {
+            if (__builtin_expect(!!(v10 != 0), 0)) {
                 sub_144d9c130(v10);
             }
             a2->f0x20_64 = (uint64_t)v7;

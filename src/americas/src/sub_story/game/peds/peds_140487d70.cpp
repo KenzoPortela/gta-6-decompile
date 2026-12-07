@@ -23,7 +23,7 @@ uint64_t class_146644600::vf4()
     }
     v3 = *(float_u *)*(uint64_u *)(((char *)(sub_145162240(((struct s_1405cb100_0 *)(((char *)(v2)) + 408))))) + 6920);
     v4 = *(float_u *)(VCALL(v2, 6)(v2)   + 8);
-    if (!(v4 > -1.0f)) {
+    if (__builtin_expect(!!(!(v4 > -1.0f)), 0)) {
         v5 = -1.5707964f;
     } else if (!(1.0f > v4)) {
         v5 = 1.5707964f;

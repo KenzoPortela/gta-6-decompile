@@ -11,7 +11,7 @@ int8_t sub_1401eb9f0(struct s_1401eb9f0_0 *a1)
     struct s_1401eb9f0_33 *v2;
     uint8_t v3, v4;
 
-    if (a1->f0x4_32 != 1) {
+    if (__builtin_expect(!!(a1->f0x4_32 != 1), 0)) {
         return 0;
     }
     v1 = (struct s_1401eb9f0_32 *)a1->f0x8_64;

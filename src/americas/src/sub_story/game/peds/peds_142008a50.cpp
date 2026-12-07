@@ -20,7 +20,7 @@ uint64_t class_1463d9c70::vf14()
     v2 = v1->f0x258_32;
     v3 = v1->f0x25e_8;
     v4 = ((uint64_t)(sub_140d9b440(((struct class_1465b6020 *)(sub_145073c10())))));
-    if ((v3 == 0 && v2 != 3) || (v4 != 0 && this->f0x2c9_8 == 0)) {
+    if (__builtin_expect(!!((v3 == 0 && v2 != 3) || (v4 != 0 && this->f0x2c9_8 == 0)), 0)) {
         v5 = this->f0x258_32;
         if (v5 == 0) {
             v6 = 1;

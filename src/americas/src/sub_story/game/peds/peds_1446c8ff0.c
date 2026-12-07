@@ -15,7 +15,7 @@ uint64_t sub_1446c8ff0(struct s_1446c8ff0_0 *a1)
     uint16_t v10;
 
     v1 = (struct s_1446c8ff0_33 *)sub_144da0df0(*(uint32_u *)(a1->f0x10_64 + 156));
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return (uint64_t)v1;
     }
     v2 = a1->f0x8_32;

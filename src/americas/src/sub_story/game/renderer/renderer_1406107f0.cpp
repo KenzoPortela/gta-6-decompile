@@ -29,7 +29,7 @@ struct s_140610840_16 *class_1463c1d50::vf134(struct s_1406107f0_1 *a2)
     v1 = (struct s_140610840_33 *)sub_144d9f7c0(*(uint32_u *)(this->f0x10_64 + 156));
     *(uint128_u *)a2 = 0;
     v2 = (struct s_140610840_16 *)v1->f0x28d8_64;
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 0)) {
         a2->f0x0_64 = 0x409d70a43ff5c28f;
         a2->f0x8_32 = 0x409d70a4;
         v3 = 0x4141999a;

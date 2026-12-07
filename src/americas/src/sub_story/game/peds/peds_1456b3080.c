@@ -65,7 +65,7 @@ void sub_1456b3110(void *a1, void *a2, uint32_t a3, struct s_1456b3110_3 *a4)
     sub_14068de80(local_d8, *(uint32_u *)&g_146b55c74, 4);
     *(uint128_t *)&local_d8[48] = v1;
     v2 = (struct s_1416e7f10_0 *)sub_140343680(local_d8);
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 0)) {
         v3 = 0x1ffff;
     } else {
         v4 = (struct class_146504940 *)sub_1403436c0();
@@ -111,7 +111,7 @@ void *sub_1456b3280(struct s_1456b3280_0 *a1, int32_t a2, int32_t a3)
 {
     void *v1, *v10, *v12, *v14, *v15, *v16, *v17, *v18;
     uint64_t v2, v4, v6, v7, v8, v9, v11;
-    uint16_t v3;
+    int16_t v3;
     uint32_t v5, v13;
 
     v1 = (void *)a1->f0x0_64;
@@ -147,7 +147,7 @@ void *sub_1456b3280(struct s_1456b3280_0 *a1, int32_t a2, int32_t a3)
             v10 = (void *)sub_144d9c140(8, v13 << 3);
             v1 = (void *)a1->f0x0_64;
         }
-        if (v1 != v12) {
+        if (__builtin_expect(!!(v1 != v12), 0)) {
             v14 = v10;
             do {
                 v15 = v1 + 8;
@@ -159,7 +159,7 @@ void *sub_1456b3280(struct s_1456b3280_0 *a1, int32_t a2, int32_t a3)
         }
         v9 = a1->f0x8_16;
         v16 = v1 + (v9 << 3);
-        if (v12 != v16) {
+        if (__builtin_expect(!!(v12 != v16), 0)) {
             v17 = v10 + v11 + (v4 << 3);
             do {
                 v18 = v12 + 8;

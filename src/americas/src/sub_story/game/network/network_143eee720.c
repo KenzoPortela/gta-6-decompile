@@ -37,7 +37,7 @@ void sub_143eee720(void *a1, void *a2, uint64_t a3, struct s_143eee720_3 *a4, ui
     *(uint64_u *)&local_64[4] = v2->f0x8_64;
     v4 = v2->f0x4_32 * v2->f0x0_32;
     local_68 = v3;
-    if (v4 == 0 || local_68 == 0) {
+    if (__builtin_expect(!!(v4 == 0 || local_68 == 0), 0)) {
         return;
     }
     v5 = (struct s_143eee720_34 *)a9;
@@ -84,8 +84,8 @@ void sub_143eee720(void *a1, void *a2, uint64_t a3, struct s_143eee720_3 *a4, ui
             if (v21 >= *(uint32_u *)a5) goto continue_b15;
             if (v28 >= v12) goto continue_b15;
             v31 = (struct s_143eee720_39 *)a5;
-            v32 = v31->f0x8_32;
             v33 = v31->f0xc_32;
+            v32 = v31->f0x8_32;
             v34 = v8 * v33 + *(uint64_u *)&local_64[12];
             v35 = (void *)((((v30 * v20 + v27) * v32) << 1) + *(uint64_u *)&local_64[20]);
             v36 = ((v33 * v32 * (v28 + v21 * v12)) << 1) + *(uint64_u *)&local_64[28];

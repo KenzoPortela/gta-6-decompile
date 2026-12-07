@@ -32,7 +32,7 @@ uint64_t sub_1431f72b0(struct s_1431f72b0_0 *a1, uint32_t a2)
             v3 = 0;
             do {
                 v8 = v5 + v7;
-                if (*(uint32_u *)(v8 + 8) == a2) {
+                if (__builtin_expect(!!(*(uint32_u *)(v8 + 8) == a2), 0)) {
                     v2 = (v2 & 0xffffffffffffff00) | ((uint8_t)v2 | *(uint8_t *)(v8 + 13));
                     v3 = v3 | *(uint8_t *)(v8 + 14);
                 }
@@ -67,7 +67,7 @@ uint64_t sub_1431f72b0(struct s_1431f72b0_0 *a1, uint32_t a2)
     if (((uint8_t)v2 & 1) != 0) {
         sub_140a00ca0(a1);
     }
-    if ((v3 & 1) == 0) {
+    if (__builtin_expect(!!((v3 & 1) == 0), 0)) {
         return   v2;
     }
     return ((uint64_t (*)(FD_ANYARGS))sub_140fc8c50)(a1);

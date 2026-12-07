@@ -57,7 +57,7 @@ void sub_142c85900(void *a1, struct s_1404b52b0_0 *a2, uint32_t a3, uint64_t a4)
         return;
     }
     v7 = (uint16_t)(a4 >> 32) == 0xfffe;
-    if ((v7 | (v6->f0x10_8 != 6)) == 0) {
+    if (__builtin_expect(!!((v7 | (v6->f0x10_8 != 6)) == 0), 1)) {
         v8 = (uint16_t)sub_1403dc2f0(v5, (uint16_t)(uint32_t)(a4 >> 32));
         if (v8 == 0xffff || v8 >= v6->f0x9a_16 || *(uint64_u *)(v6->f0x70_64 + ((uint64_t)v8 << 3)) == 0) {
             sub_1404b52b0(a2, *(uint32_u *)&g_149a62944, &local_e8, 2);

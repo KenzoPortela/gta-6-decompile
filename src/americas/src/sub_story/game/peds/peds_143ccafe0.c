@@ -45,7 +45,7 @@ void sub_143ccafe0(struct s_143ccafe0_0 *a1, struct class_1462fb020 *a2)
         if ((void *)v4 == v5) goto continue_b21;
         v6 = v4->f0x8_16;
         v7 = v5->f0x8_16;
-        if (v6 == v7 || v4->f0xa_16 == 0) {
+        if (__builtin_expect(!!(v6 == v7 || v4->f0xa_16 == 0), 0)) {
             v8 = v6;
             v9 = v7;
         } else {

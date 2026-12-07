@@ -9,14 +9,14 @@ int32_t sub_141ff9390(struct s_141ff9390_0 *a1, void *a2, void *a3)
     uint64_t v2;
 
     v1 = a1->f0x3de4_32;
-    if ((~v1 & 0x1ffff) == 0) {
+    if (__builtin_expect(!!((~v1 & 0x1ffff) == 0), 1)) {
         return 0;
     }
     v2 = sub_144dc3fb0(v1);
     if (v2 == 0) {
         return 0;
     }
-    if (a1->f0x3de0_32 == v1) {
+    if (__builtin_expect(!!(a1->f0x3de0_32 == v1), 0)) {
         v3 = a1->f0x1344_32;
     } else {
         if (a1->f0x3dd0_32 != v1) {
@@ -27,7 +27,7 @@ int32_t sub_141ff9390(struct s_141ff9390_0 *a1, void *a2, void *a3)
         }
         v3 = a1->f0x12f8_32;
     }
-    if (v3 == 0) {
+    if (__builtin_expect(!!(v3 == 0), 1)) {
         v4 = 0;
         v5 = 0;
         *(uint32_u *)a3 = v4;

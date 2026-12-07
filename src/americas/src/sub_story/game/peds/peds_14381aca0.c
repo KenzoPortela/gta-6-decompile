@@ -22,7 +22,7 @@ uint64_t sub_14381aca0(struct s_14381aca0_0 *a1, uint64_t a2, struct s_14381aca0
         return (uint64_t)v2;
     }
     v3 = sub_1450487d0(a3->f0x0_32, a3->f0x4_32);
-    if ((uint32_t)v3 == 1) {
+    if (__builtin_expect(!!((uint32_t)v3 == 1), 0)) {
         v4 = v2->f0x10_32;
         if (((uint8_t)v4 & 0x40) == 0) {
             v5 = v4;

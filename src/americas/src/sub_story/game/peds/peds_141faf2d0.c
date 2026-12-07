@@ -11,11 +11,11 @@ int8_t sub_141faf2d0(uint32_t a1, uint64_t a2, uint32_t a3)
     struct s_141faf2d0_32 *v2;
     uint64_t v3;
 
-    if (a1 == a3) {
+    if (__builtin_expect(!!(a1 == a3), 0)) {
         v1 = 1;
     } else {
         v2 = (struct s_141faf2d0_32 *)sub_141110fb0(a3);
-        if (v2 == NULL) {
+        if (__builtin_expect(!!(v2 == NULL), 0)) {
             v1 = 0;
         } else {
             v3 = sub_144fdec90(v2->f0x38_64);

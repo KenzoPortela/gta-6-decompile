@@ -23,7 +23,7 @@ void sub_1431bb7a0(struct s_1431bb7a0_0 *a1, uint32_t a2)
     v9 = (v8 >> 16) | v8;
     v10 = v9 + 1;
     v11 = v10 >> 4;
-    if (v9 < 47) {
+    if (__builtin_expect(!!(v9 < 47), 0)) {
         v12 = (void *)a1 + 32;
     } else {
         v12 = (void *)sub_144d9c140(16, v11 * 272);
@@ -39,7 +39,7 @@ void sub_1431bb7a0(struct s_1431bb7a0_0 *a1, uint32_t a2)
         v15 = v15 + 272;
     } while (v14 != v15);
     if (v1 == 0) {
-        if (((v2 == NULL) | ((uint64_t)a1 + 32 == (uint64_t)v2)) == 0) {
+        if (__builtin_expect(!!(((v2 == NULL) | ((uint64_t)a1 + 32 == (uint64_t)v2)) == 0), 1)) {
             sub_144d9c130(v2); return;
         }
         return;

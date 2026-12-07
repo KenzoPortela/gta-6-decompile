@@ -84,7 +84,7 @@ void sub_141278300(uint8_t a1, void *a2, void *a3, void *a4, uint64_t a5, uint64
         v50 = v_shuffle32x4(v_fmul32x4(v49, v47), 0, 0, 1, 2, 7);
         v51 = v_fadd32x4(v_shuffle32x4(v50, v50, 0, 2, 4, 6), v_shuffle32x4(v50, v50, 1, 3, 5, 7));
         v52 = v_fadd32x4(v_shuffle32x4(v51, v51, 0, 2, 4, 6), v_shuffle32x4(v51, v51, 1, 3, 5, 7));
-        if ((v_fcmp_uge32x4(v_fadd32x4(v52, u128(0xbf800000bf800000, 0xbf800000bf800000)) & u128(0x7fffffff7fffffff, 0x7fffffff7fffffff), u128(0x358637bd358637bd, 0x358637bd358637bd)) & u128(0x8000000080000000, 0x8000000080000000)) == 0) {
+        if (__builtin_expect(!!((v_fcmp_uge32x4(v_fadd32x4(v52, u128(0xbf800000bf800000, 0xbf800000bf800000)) & u128(0x7fffffff7fffffff, 0x7fffffff7fffffff), u128(0x358637bd358637bd, 0x358637bd358637bd)) & u128(0x8000000080000000, 0x8000000080000000)) == 0), 0)) {
             v53 = u128(0x3f80000000000000, 0x0);
         } else {
             v54 = v42 & u128(0x7fffffff7fffffff, 0x7fffffff7fffffff);

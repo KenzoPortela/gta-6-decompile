@@ -30,15 +30,15 @@ void sub_14286f490(struct s_14286f490_0 *a1, uint32_t a2)
         v3 = v3 >> 1;
         v6 = v3 * 464;
         if (*(uint32_u *)((void *)v4 + v6) < a2) {
-            v3 = ~v3 + v5;
             v4 = (void *)v4 + 464 + v6;
+            v3 = ~v3 + v5;
         }
         v5 = v3;
     } while (v5 > 0);
     if ((uint64_t)v4 == (uint64_t)v2 + (uint64_t)v1 * 464 || v4->f0x0_32 != a2) {
         return;
     }
-    if (v4->f0x130_32 != 0 || v4->f0x144_8 != 0) {
+    if (__builtin_expect(!!(v4->f0x130_32 != 0 || v4->f0x144_8 != 0), 0)) {
         return;
     }
     v7 = (struct s_14286f490_33 *)sub_144da6540(a1->f0x9c_32);

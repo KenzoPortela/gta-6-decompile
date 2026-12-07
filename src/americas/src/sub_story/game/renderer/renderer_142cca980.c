@@ -29,7 +29,7 @@ uint64_t class_146363840__vf19(uint64_t a1, struct s_142cca980_1 *a2)
     v5 = *(ptr_u *)v1;
     if (v5 != NULL) {
         v1 = (void *)sub_144eb7510(*(uint64_u *)(sub_144da10f0(*(uint32_u *)(v5 + v3 * *(uint32_u *)(v1 + 8) + 156)) + 1616), 366);
-        if (v1 != NULL) {
+        if (__builtin_expect(!!(v1 != NULL), 1)) {
             v6 = *(uint64_u *)(v1 + 752);
             if ((int16_t)v6 >= 0) {
                 *(uint64_u *)(v1 + 752) = v6 | 0x8000;

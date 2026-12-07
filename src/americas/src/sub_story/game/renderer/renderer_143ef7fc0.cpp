@@ -41,7 +41,7 @@ void sub_143ef8020(struct class_14655e520 *a1)
     v2 = v1;
     do {
         v3 = ((struct s_143ef8020_32 *)(*(ptr_u *)v2));
-        if (*(uint32_u *)(v3->f0x8_64 + 28) != 0x80000014) {
+        if (__builtin_expect(!!(*(uint32_u *)(v3->f0x8_64 + 28) != 0x80000014), 1)) {
             v4 = 16;
         } else {
             if ((v3->f0x1c_8 & 1) == 0) {

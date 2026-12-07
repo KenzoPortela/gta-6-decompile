@@ -24,8 +24,8 @@ void sub_1420784e0(struct s_1420784e0_0 *a1, struct s_1420784e0_1 *a2, uint64_t 
     if (v5 != 0) {
         ((fn_t)v5)(((uint64_t)v1 + 1943) & 0xfffffffffffffff0, v3);
     }
-    if (v3 == 0) {
-        if (v4 == 0) {
+    if (__builtin_expect(!!(v3 == 0), 0)) {
+        if (__builtin_expect(!!(v4 == 0), 0)) {
             *(uint128_u *)&v1->f0x818_64 = 0;
         } else {
             *(uint64_u *)(((uint64_t)v1 + 1943) & 0xfffffffffffffff0) = v4;

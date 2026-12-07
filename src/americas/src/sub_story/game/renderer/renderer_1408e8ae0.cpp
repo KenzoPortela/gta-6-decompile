@@ -12,7 +12,7 @@ int32_t class_14639d600::vf6(uint64_t a2)
     uint64_t v3;
 
     v1 = this->f0x10_32;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         if ((int32_t)(*(uint32_u *)&g_14a943768 - v1) >= (int32_t)this->f0x14_32) {
             this->f0x10_32 = 0;
             this->vt->vf57__purecall(this, 1);

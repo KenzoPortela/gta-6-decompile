@@ -11,8 +11,8 @@ void *sub_144381eb0(void *a1, struct s_144381eb0_1 *a2, void *a3)
 
     *(uint64_u *)a1 = 0;
     sub_144381f10(&local_24);
-    a2->f0x10_32 = local_24;
     a2->f0xc_32 = 0x275822c4;
+    a2->f0x10_32 = local_24;
     *(uint128_t *)((void *)a2 + 32) = *(uint128_t *)a3;
     v1 = *(ptr_u *)a1;
     if (v1 != NULL) {

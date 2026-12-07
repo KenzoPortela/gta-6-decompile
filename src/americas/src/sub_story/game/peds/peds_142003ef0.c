@@ -15,12 +15,12 @@ void sub_142003ef0(struct s_142003ef0_0 *a1, struct s_142003ef0_1 *a2, struct cl
 
     v1 = (void *)a5;
     v2 = (void *)a6;
-    if (a1->f0x114_32 == 0 || a1->f0x118_32 == 0) {
+    if (__builtin_expect(!!(a1->f0x114_32 == 0 || a1->f0x118_32 == 0), 0)) {
         return;
     }
     sub_144e6d7b0(a2, (void *)a1 + 276);
     a2->f0x50_32 = a4;
-    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
         sub_1455db994();
         v3 = *(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8);
         a2->f0x54_32 = *(uint32_u *)v1;

@@ -12,7 +12,7 @@ uint64_t sub_144d9f8a0(uint32_t a1, uint8_t a2)
 
     v1 = ((float (*)(FD_ANYARGS))sub_144d9f8d0)(a1,   &v2);
     v3 = f32_unordered(as_f32((uint32_t)v1), 0.0f);
-    if (f32_lessgreater(as_f32((uint32_t)v1), 0.0f) || v3) {
+    if (__builtin_expect(!!(f32_lessgreater(as_f32((uint32_t)v1), 0.0f) || v3), 0)) {
         return sub_1425d1bc0(a2);
     }
     return v2;

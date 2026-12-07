@@ -26,7 +26,7 @@ void sub_141adc2c0(struct s_141adc2c0_0 *a1, uint32_t a2, struct s_141adc2c0_2 *
         v4 = *(uint64_u *)v3;
         v5 = a3->f0x0_64;
         v6 = a3->f0x8_64;
-        if (v5 == 0) {
+        if (__builtin_expect(!!(v5 == 0), 0)) {
             v7 = ((fn_t)v6)(local_58, 0, v4);
         } else {
             v7 = ((fn_t)v6)(v5, local_58, 0, v4);
@@ -35,7 +35,7 @@ void sub_141adc2c0(struct s_141adc2c0_0 *a1, uint32_t a2, struct s_141adc2c0_2 *
         *(uint8_t *)&local_58[33] = *(uint8_t *)&local_58[33] + 1;
         v2 = v2 + 1;
     } while (v1 != v2);
-    if (v1 != 3) {
+    if (__builtin_expect(!!(v1 != 3), 0)) {
         memset((void *)a1 + ((uint64_t)v1 << 3), 0, (uint64_t)(16 - (v1 << 3)) + 8);
     }
     sub_141adc380(a1);

@@ -21,7 +21,7 @@ void sub_145495770(struct s_145495770_0 *a1)
         v3 = (uint64_t)v2 * 88 + (uint64_t)v1;
         do {
             v4 = v1->f0x52_16;
-            if (v4 != 0) {
+            if (__builtin_expect(!!(v4 != 0), 0)) {
                 v5 = (void *)v1->f0x48_64;
                 v6 = (uint64_t)((uint32_t)v4 << 3) * 3;
                 v7 = 0;
@@ -30,7 +30,7 @@ void sub_145495770(struct s_145495770_0 *a1)
                     *(uint32_u *)(v8 + 12) = 0;
                     v9 = v8 + 16;
                     v10 = *(uint64_u *)v9;
-                    if (v10 != 0) {
+                    if (__builtin_expect(!!(v10 != 0), 0)) {
                         sub_144d9c130(v10);
                     }
                     *(uint32_u *)(v8 + 8) = 0;
@@ -51,7 +51,7 @@ void sub_145495770(struct s_145495770_0 *a1)
                     *(uint32_u *)(v15 + 12) = 0;
                     v16 = v15 + 16;
                     v17 = *(uint64_u *)v16;
-                    if (v17 != 0) {
+                    if (__builtin_expect(!!(v17 != 0), 0)) {
                         sub_144d9c130(v17);
                     }
                     *(uint32_u *)(v15 + 8) = 0;

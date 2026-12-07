@@ -11,7 +11,7 @@ uint64_t sub_1452d98a0(struct s_1452d98a0_0 *a1)
 {
     uint32_t v1;
     void *v2;
-    uint8_t v3;
+    int8_t v3;
 
     if (a1->f0x598_8 == 0) {
         v1 = a1->f0x628_32;

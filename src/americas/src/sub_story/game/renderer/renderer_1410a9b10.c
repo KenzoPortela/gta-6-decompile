@@ -12,12 +12,12 @@ int32_t sub_1410a9b10(struct s_1410a9b10_0 *a1)
     uint32_t v1, v2;
 
     v1 = (uint32_t)sub_1410a9b70();
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         if (v1 == 1) {
             v2 = (uint8_t)sub_144da28f0(a1->f0x9c_32) ^ 1;
             return v2;
         }
-        if (v1 == 2) {
+        if (__builtin_expect(!!(v1 == 2), 0)) {
             return 0;
         }
         if (v1 != 3) {

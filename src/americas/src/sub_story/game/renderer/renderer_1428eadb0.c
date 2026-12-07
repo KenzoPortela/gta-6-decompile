@@ -13,7 +13,7 @@ void sub_1428eadb0(uint8_t a1)
 void sub_1428eadc0(void *a1, uint8_t a2)
 {
     if (a2 == 0) {
-        if (*(uint8_t *)(a1 + 379) != 0) {
+        if (__builtin_expect(!!(*(uint8_t *)(a1 + 379) != 0), 0)) {
             *(uint8_t *)(a1 + 378) = a2;
             return;
         }

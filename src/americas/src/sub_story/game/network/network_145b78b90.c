@@ -16,7 +16,7 @@ int32_t sub_145b78b90(struct class_1466bf460 *a1, struct s_145b78b90_1 *a2)
     void *v9, *v14;
     uint64_t v12;
 
-    if ((a1->f0x2d6_8 & 8) != 0) {
+    if (__builtin_expect(!!((a1->f0x2d6_8 & 8) != 0), 0)) {
         v1 = (struct s_145b78b90_32 *)a1->f0x298_64;
         if (v1->f0x430_32 == 1) {
             v2 = *(uint128_t *)((void *)a2 + 80);

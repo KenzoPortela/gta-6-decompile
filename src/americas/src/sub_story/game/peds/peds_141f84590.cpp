@@ -37,7 +37,7 @@ void class_1461fb740::vf17(uint32_t a2)
         return;
     }
     v5 = (struct s_141f84590_35 *)v4->f0x88_64;
-    if (v5 != NULL) {
+    if (__builtin_expect(!!(v5 != NULL), 0)) {
         v6 = sub_14553bf20(v5->f0x18_32);
     } else {
         v6 = 0;

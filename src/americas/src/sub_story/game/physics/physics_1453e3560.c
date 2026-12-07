@@ -13,7 +13,7 @@ void sub_1453e3560(struct s_1453e3560_0 *a1)
 
     v1 = (struct s_1453e3560_32 *)sub_145120140(a1->f0x0_32);
     a1->f0x25_8 = 0;
-    if (a1->f0x24_8 != 0) {
+    if (__builtin_expect(!!(a1->f0x24_8 != 0), 0)) {
         v2 = 4096;
     } else {
         v2 = a1->f0x10_32;

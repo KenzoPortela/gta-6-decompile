@@ -36,7 +36,7 @@ void sub_1455708a0(void *a1, uint128_t a2)
                 v10 = v_sitof32x4(v_sext16to32x4(v9));
                 v11 = v_shuffle64x2(v10, v10, 1, 2);
                 if ((~v_shuffle32x4(v_fcmp_ugt32x4(v3, v11), v_fcmp_ugt32x4(v11, v3), 4, 5, 2, 3) & v_eq32x4(a2, a2) & u128(0x8000000080000000, 0x8000000080000000)) != 0) goto continue_b4;
-                if (v5 != 256) {
+                if (__builtin_expect(!!(v5 != 256), 0)) {
                     v12 = *(uint32_u *)(v8 - 16);
                     v13 = *(uint32_u *)(v8 - 8);
                     v14 = *(uint32_u *)(v8 - 4);
@@ -60,7 +60,7 @@ void sub_1455708a0(void *a1, uint128_t a2)
     }
     v18 = *(ptr_u *)((uint64_t)a1 + 0x4416e8);
     *(uint64_u *)((uint64_t)a1 + 0x442f40) = 256;
-    if (v18 != NULL) {
+    if (__builtin_expect(!!(v18 != NULL), 0)) {
         v19 = v18->f0x8_16;
         if (v19 != 0) {
             v20 = *(float_u *)local_68;

@@ -19,24 +19,24 @@ uint64_t sub_1454a3220(struct s_1454a3220_0 *a1, uint32_t a2)
     if (a2 != 0) {
         if (a1->f0x8_32 >= a2) {
             v1 = 0;
-            v2 = a2;
             v3 = (void *)a1->f0x10_64;
+            v2 = a2;
         } else {
             v2 = a2;
             v3 = (void *)sub_144d9c140(8, v2 << 7);
             v4 = a1->f0xc_32;
-            if (v4 != 0) {
+            if (__builtin_expect(!!(v4 != 0), 0)) {
                 memcpy(v3, a1->f0x10_64, (uint64_t)v4 << 7);
             }
             v5 = a1->f0x10_64;
-            if (v5 != 0) {
+            if (__builtin_expect(!!(v5 != 0), 0)) {
                 sub_144d9c130(v5);
             }
             a1->f0x10_64 = (uint64_t)v3;
             a1->f0x8_32 = a2;
             v1 = a1->f0xc_32;
         }
-        if (v1 != a2) {
+        if (__builtin_expect(!!(v1 != a2), 1)) {
             v6 = *(uint64_u *)&g_148f02a70;
             v7 = *(uint64_u *)&g_1487703c8;
             v8 = (uint64_t)v1 << 7;

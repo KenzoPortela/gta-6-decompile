@@ -17,7 +17,7 @@ void class_146698670::vf4()
     sub_140c2e1d0(((struct s_140c2e1d0_0 *)(((char *)((void *)this)) + 264)));
     sub_140c2e1d0(((struct s_140c2e1d0_0 *)(((char *)((void *)this)) + 296)));
     v1 = (struct s_145e835a0_32 *)this->f0xf0_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v2 = atomic_add32((uint64_t)&v1->f0x30_32, 0xffffffff);
         if (v2 == 1) {
             sub_144e3f350(v1);

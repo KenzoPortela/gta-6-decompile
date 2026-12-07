@@ -22,7 +22,7 @@ void sub_1413b7290(struct class_1463fc300 *a1)
         return;
     }
     v1 = (struct s_1413b7290_32 *)((struct class_1463fc300 *)(a1))->vf132();
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return;
     }
     v2 = (struct s_1413b7360_0 *)sub_144e63d10(*(uint32_u *)(a1->f0x10_64 + 156));

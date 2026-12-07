@@ -8,7 +8,7 @@
 uint64_t sub_1404ffe10(uint32_t a1, uint32_t a2)
 {
     struct s_1404ffe10_32 *v1;
-    uint32_t v2, v4, v6, v7, v10, v12, v13, v14, v16;
+    int32_t v2, v4, v6, v7, v10, v12, v13, v14, v16;
     void *v3, *v8, *v11;
     uint128_t v5, v9;
     uint64_t v15;
@@ -33,7 +33,7 @@ uint64_t sub_1404ffe10(uint32_t a1, uint32_t a2)
         v8 = v3 + (uint64_t)v7 * 272;
         v9 = *(uint128_t *)v8;
         v10 = movemask8x16(v_eq8x16(v9, v_shuffle8x16(v5, v5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
-        if (v10 != 0) {
+        if (__builtin_expect(!!(v10 != 0), 0)) {
             v11 = v8 + 16;
             v12 = (uint16_t)v10;
             for (;;) {

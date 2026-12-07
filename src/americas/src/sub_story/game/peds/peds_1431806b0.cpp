@@ -192,8 +192,8 @@ void class_1463cf1c0::vf7(struct s_143180830_1 *a2, uint64_t a3, uint64_t a4, ui
             v41 = *(uint64_u *)&g_14a02dbf0;
             local_88 = v_select32x4(v_shuffle32x4(v29, v29, 0, 0, 0, 0), v_fmul32x4(v_shuffle32x4(v18, v18, 3, 3, 7, 7), v_shuffle32x4(v17, v11, 0, 1, 2, 7)), v28);
             local_98 = v_fmuladd32x4(v_shuffle64x2(v7, v7, 1, 3), 0x4200000042000000, v3);
-            local_b8 = 4;
             local_a0 = v40;
+            local_b8 = 4;
             local_b0 = v41;
             local_a8 = 512;
             v42 = v2->f0x30_32;

@@ -16,15 +16,15 @@ struct s_14554dbb0_0 *sub_14554dbb0(struct s_14554dbb0_0 *a1, struct s_14554dbb0
     if ((void *)a1 == a2) {
         return a1;
     }
-    v1 = a1->f0x8_16;
     v2 = a2->f0x8_16;
+    v1 = a1->f0x8_16;
     v3 = ((uint64_t)a1 & 0xffffffffffffff00) | (uint8_t)(a1->f0xa_16 == 0);
     if (v1 != v2) {
         v4 = v3;
     } else {
         v4 = 1;
     }
-    if (v4 == 0) {
+    if (__builtin_expect(!!(v4 == 0), 0)) {
         v5 = a1->f0x0_64;
         if (v5 == 0) {
             v6 = v1;

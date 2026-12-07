@@ -35,7 +35,7 @@ uint64_t sub_1454bf620(void *a1, struct class_14647da00 *a2, uint32_t a3)
     }
     v10 = v1 + 4;
     v11 = *(uint32_u *)v10;
-    if (v11 == 0) {
+    if (__builtin_expect(!!(v11 == 0), 0)) {
         *(uint32_u *)v2 = 0;
         return (uint64_t)v5;
     }

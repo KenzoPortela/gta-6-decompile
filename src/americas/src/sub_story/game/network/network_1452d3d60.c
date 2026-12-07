@@ -15,7 +15,7 @@ int8_t sub_1452d3d60(struct s_1452d3d60_0 *a1)
     } else {
         v1 = a1->f0x8_32 == 682;
     }
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = 0;
     } else {
         if (a1->f0x10_16 == 0) {

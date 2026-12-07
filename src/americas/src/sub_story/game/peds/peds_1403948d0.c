@@ -18,7 +18,7 @@ int32_t sub_1403948d0(struct s_1403948d0_0 *a1, void *a2)
         v2 = (struct s_1403948d0_33 *)v1->f0x10_64;
         if (v2 != NULL) {
             v3 = (void *)v2->f0x70_64;
-            if (v3 != NULL) {
+            if (__builtin_expect(!!(v3 != NULL), 0)) {
                 v4 = *(uint32_u *)v3;
                 *(uint32_u *)a2 = v4;
                 return v4;

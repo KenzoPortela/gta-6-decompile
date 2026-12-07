@@ -14,14 +14,14 @@ void sub_145055e20(struct s_145055e20_0 *a1, struct s_145055e20_1 *a2, struct s_
     void *v1;
     uint8_t v2;
     uint64_t v3, v4, v5, v7, v9;
-    uint32_t v6, v8;
+    int32_t v6, v8;
 
     a3->f0x0_32 = 0;
     a3->f0x4_16 = 0xff00;
     if (a1 != NULL) {
         v1 = (void *)a1->f0x8_64;
         v2 = *(uint8_t *)(v1 + 28);
-        if (v2 <= 40) {
+        if (__builtin_expect(!!(v2 <= 40), 0)) {
             if (((uint64_t)0x3f60000ff >> ((uint64_t)v2 & 0x3f)) & 1) {
                 v3 = (uint32_t)((int8_t (*)(FD_ANYARGS))sub_144ed9290)(*(uint8_t *)(v1 + 29), 255);
                 v4 = 255;

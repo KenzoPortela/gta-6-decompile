@@ -21,7 +21,7 @@ int32_t class_14669b930::vf2(struct s_1413a5c70_1 *a2, uint32_t a3)
     v2 = (struct s_1413a5c70_32 *)VCALL(v1, 1)(v1, a3);
     v3 = VCALL(v2, 1)(v2);
     v4 = (rsi & 0xffffffffffffff00) | 1;
-    if ((uint32_t)v3 != 0) {
+    if (__builtin_expect(!!((uint32_t)v3 != 0), 1)) {
         return v4;
     }
     v5 = (struct s_1413a5c70_33 *)a2->f0x48_64;

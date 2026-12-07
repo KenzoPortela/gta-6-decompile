@@ -12,7 +12,7 @@ void sub_141ff3a80(uint64_t a1, struct s_1452bf940_0 *a2, struct s_141ff3a80_2 *
     struct s_1450a3ad0_0 *v1;
 
     v1 = (struct s_1450a3ad0_0 *)a3->f0x48_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         if (sub_1450a3ad0(v1) != 0) {
             sub_1452bf940(a2, a3, 9); return;
         }

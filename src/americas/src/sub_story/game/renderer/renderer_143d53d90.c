@@ -12,7 +12,7 @@ int32_t sub_143d53d90(struct s_143d53d90_0 *a1, void *a2)
     uint32_t v1;
     void *v2;
     struct s_143d53d90_32 *v3;
-    int32_t v4;
+    uint32_t v4;
     uint64_t v5;
     struct s_143d53d90_33 *v6;
 

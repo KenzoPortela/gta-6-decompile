@@ -8,14 +8,14 @@
 
 void sub_145861590(struct s_145861590_0 *a1)
 {
-    uint64_t v1, v3, v4, v5, v6, v11, v20;
+    int64_t v1, v3, v4, v5, v6, v11, v20;
     uint32_t v2, v13, v15, v17, v19;
     void *v7, *v8, *v12, *v14, *v16, *v18;
     v256_t v9, v10;
 
     v1 = sub_144d9c140(8, 0x2800);
     v2 = a1->f0x4_32;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         v3 = a1->f0x8_64 + 147;
         v4 = ((uint64_t)v2 << 5) + ((uint64_t)v2 << 7);
         v5 = *(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5192;
@@ -90,7 +90,7 @@ void sub_145861590(struct s_145861590_0 *a1)
         } while (v4 != v6);
     }
     v20 = a1->f0x8_64;
-    if (v20 != 0) {
+    if (__builtin_expect(!!(v20 != 0), 0)) {
         sub_144d9c130(v20);
     }
     a1->f0x8_64 = v1;

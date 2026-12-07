@@ -24,14 +24,14 @@ uint64_t sub_1456f7130(struct s_1456f7130_0 *a1, void *a2, void *a3, uint32_t a4
 
     v1 = a1->f0x84_32;
     local_1bc = a4;
-    if (v1 >= 1) {
+    if (__builtin_expect(!!(v1 >= 1), 1)) {
         v2 = (void *)a1 + 312;
         v3 = 3.4028235e38f;
         v4 = 0;
         v5 = 0;
         for (;;) {
             v6 = sub_144dd0bd0(*(uint32_u *)v2);
-            if (v6 != 0) {
+            if (__builtin_expect(!!(v6 != 0), 1)) {
                 local_1a8 = *(uint128_t *)(v6 + 112);
                 sub_144dc3790(&local_1a8, &local_188);
                 local_1b8 = *(uint128_t *)(a2 + 112);
@@ -61,7 +61,7 @@ uint64_t sub_1456f7130(struct s_1456f7130_0 *a1, void *a2, void *a3, uint32_t a4
             }
             v5 = v5 + 1;
             v2 = v2 + 208;
-            if (v5 >= (int32_t)a1->f0x84_32) {
+            if (__builtin_expect(!!(v5 >= (int32_t)a1->f0x84_32), 1)) {
                 return v4;
             }
         }

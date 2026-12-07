@@ -8,8 +8,8 @@ struct s_141a0a560_0 *sub_141a0a560(struct s_141a0a560_0 *a1, void *a2, uint128_
     float v1, v3;
     uint128_t v2, v4;
 
-    *(uint128_t *)a1 = *(uint128_t *)a2;
     a1->f0x14_64 = a4->f0x0_64;
+    *(uint128_t *)a1 = *(uint128_t *)a2;
     a1->f0x1c_64 = a4->f0x8_64;
     *(uint64_u *)((void *)a1 + 36) = 0;
     *(uint64_u *)((void *)a1 + 44) = 0xbf800000bf800000;

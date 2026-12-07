@@ -11,7 +11,7 @@ void sub_143e55490(void *a1, void *a2, struct s_143e55490_2 *a3, float a4, uint3
     float v1, v7, v8, v9, v10, v11, v15, v16, v17;
     uint32_t v2, v4, v6, v12, v14;
     uint64_t v3, v5;
-    int32_t v13;
+    uint32_t v13;
 
     v1 = as_f32(a6);
     v2 = a5;
@@ -24,7 +24,7 @@ void sub_143e55490(void *a1, void *a2, struct s_143e55490_2 *a3, float a4, uint3
     }
     v3 = *(uint64_u *)*(uint64_t __seg_gs *)0x58 + 4824;
     v4 = *(uint32_u *)v3;
-    if (((uint8_t)v4 & 6) != 0) {
+    if (__builtin_expect(!!(((uint8_t)v4 & 6) != 0), 1)) {
         v5 = 296;
     } else {
         if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {

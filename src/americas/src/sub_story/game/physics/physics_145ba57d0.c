@@ -39,7 +39,7 @@ void sub_145ba5810(void *a1, void *a2)
     }
     v3 = *(uint32_u *)&g_1475285a0 + 1;
     *(uint32_u *)&g_1475285a0 = v3;
-    if (v3 == (uint32_t)v2 && *(uint8_t *)&g_1475285a7 != 0) {
+    if (__builtin_expect(!!(v3 == (uint32_t)v2 && *(uint8_t *)&g_1475285a7 != 0), 0)) {
         v4 = sub_1400f6200(v2);
         sub_1423cf7a0((uint32_t)v4);
         v2 = *(uint32_u *)&g_147528598;

@@ -12,7 +12,7 @@ void sub_141ffc610(struct class_1463cd5f0 *a1, struct s_141ffc610_1 *a2)
     void *v3, *v4, *v15;
     uint64_t v5, v7, v9;
     int16_t v6;
-    uint32_t v8, v12, v16;
+    int32_t v8, v12, v16;
     struct s_141ffc610_33 *v10;
     uint16_t v11;
 

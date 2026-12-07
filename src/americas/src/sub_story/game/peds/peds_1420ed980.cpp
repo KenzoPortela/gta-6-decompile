@@ -22,7 +22,7 @@ int8_t class_146601310::vf4(struct s_14004dc20_0 *a2)
         if (v2 != NULL) {
             v3 = sub_144fd53c0();
             v4 = v2->f0x154_32;
-            if ((uint32_t)sub_144dc06d0(v4, (uint32_t)v3) < 0x240c8400) {
+            if (__builtin_expect(!!((uint32_t)sub_144dc06d0(v4, (uint32_t)v3) < 0x240c8400), 0)) {
                 v5 = sub_144fd53c0();
                 v6 = sub_144dc06d0(v4, (uint32_t)v5);
                 return (uint32_t)v6 > 999;

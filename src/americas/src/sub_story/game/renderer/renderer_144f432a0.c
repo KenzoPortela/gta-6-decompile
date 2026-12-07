@@ -11,7 +11,7 @@ int8_t sub_144f432a0(void *a1)
 
     if (a1 != NULL) {
         v1 = (struct s_144f432a0_32 *)sub_144e8f430(a1 + 16, *(uint32_u *)&g_14999ec44);
-        if (v1 != NULL) {
+        if (__builtin_expect(!!(v1 != NULL), 0)) {
             return v1->f0x8_8 & 1;
         }
     }

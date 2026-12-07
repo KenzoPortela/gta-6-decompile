@@ -133,7 +133,7 @@ struct class_1465005f0 *class_1465005f0::ctor(struct s_140fec760_1 *a2, uint64_t
             }
         L_b19:
             v19 = a2->f0x28_64;
-            if ((a2->f0xb0_8 & 0x10) != 0) {
+            if (__builtin_expect(!!((a2->f0xb0_8 & 0x10) != 0), 0)) {
                 sub_14583eca0(((struct s_140003a10_33 *)(v1)), v19);
             } else {
                 sub_1437472c0(((struct s_140003a10_33 *)(v1)), v19);

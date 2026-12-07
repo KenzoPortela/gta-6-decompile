@@ -13,7 +13,7 @@ uint64_t sub_141fa7250(void *a1)
 
     v1 = (void *)sub_144e3bfa0(a1);
     v2 = (struct s_141fa7250_32 *)sub_144e8f430(v1, *(uint32_u *)&g_14aae383c);
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 0)) {
         if (VCALL(&v2->f0x8_64, 7)((void *)v2 + 8)   != 0) {
             v3 = (void *)VCALL(&v2->f0x8_64, 7)((void *)v2 + 8);
             return VCALL(v3, 5)(v3);

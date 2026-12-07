@@ -18,7 +18,7 @@ float sub_14302a850(uint128_t a1)
 
 int32_t sub_14302a8f0(float a1, uint32_t a2)
 {
-    uint32_t v1, v3, v5, v6;
+    int32_t v1, v3, v5, v6;
     float v2, v4;
     bool v7;
 

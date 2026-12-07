@@ -12,8 +12,8 @@ void *sub_14517b920(uint32_t a1)
     uint32_t local_2c;
     uint8_t local_28[17];
 
-    v1 = *(uint32_u *)&g_1487a3980;
     local_2c = a1;
+    v1 = *(uint32_u *)&g_1487a3980;
     if (v1 == 0) {
         return NULL;
     }
@@ -34,12 +34,12 @@ void *sub_14517b920(uint32_t a1)
             for (;;) {
                 v14 = ctz32(v13);
                 if (*(uint32_u *)(v12 + (v14 << 4)) == a1) {
-                    if ((v14 | (v8 << 4)) == -1) {
+                    if (__builtin_expect(!!((v14 | (v8 << 4)) == -1), 1)) {
                         return NULL;
                     }
                     sub_1402ab5e0(local_28, &local_2c);
                     v15 = *(uint32_u *)&local_28[12];
-                    if (*(uint8_t *)&local_28[16] != 0) {
+                    if (__builtin_expect(!!(*(uint8_t *)&local_28[16] != 0), 0)) {
                         v16 = *(ptr_u *)local_28;
                         v17 = v15 & 0xf;
                         v18 = v15 >> 4;

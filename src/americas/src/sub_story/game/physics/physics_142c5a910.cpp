@@ -12,7 +12,7 @@
 struct class_1466dff70 *class_1466dff70::deleting_dtor(uint32_t a2)
 {
     struct s_142c5a910_32 *v1;
-    uint16_t v2;
+    int16_t v2;
     uint64_t v3, v4;
 
     this->vt = ((struct class_1466dff70_vtbl *)((void *)&g_1466dff70));

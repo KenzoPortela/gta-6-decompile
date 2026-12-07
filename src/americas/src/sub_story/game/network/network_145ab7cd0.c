@@ -488,8 +488,8 @@ void sub_145ab7cd0(uint32_t a1)
     v2 = *(uint64_u *)&g_14999ae28;
     v3 = *(uint64_u *)&g_14999ad28;
     *(uint64_u *)&g_148fdcf10 = *(uint64_u *)&g_148fe0e70;
-    *(uint64_u *)&g_148fdcf20 = v2;
     v4 = *(uint64_u *)&g_14999b048;
+    *(uint64_u *)&g_148fdcf20 = v2;
     v5 = *(uint64_u *)&g_14999afb8;
     *(uint64_u *)&g_148fdcf00 = v3;
     *(uint64_u *)&g_148fdcf40 = v4;
@@ -631,7 +631,7 @@ void sub_145ab8fc0(uint32_t a1)
     v1 = *(ptr_u *)&g_14999ef40;
     v2 = (void *)sub_144d9c140(8, 296);
     memcpy(v2, v1, (uint64_t)a1 << 3);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_144d9c130(v1);
     }
     *(uint16_u *)&g_14999ef4a = 37;

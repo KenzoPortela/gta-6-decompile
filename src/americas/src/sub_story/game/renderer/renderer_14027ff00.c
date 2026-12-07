@@ -17,8 +17,8 @@ void sub_14027ff00(void)
     struct s_140006b10_0 *v8;
     uint8_t local_38[32];
 
-    v1 = *(uint8_t *)&g_1489681f2;
     *(v256_u *)local_38 = *(v256_u *)&g_148968200;
+    v1 = *(uint8_t *)&g_1489681f2;
     if (v1 == 1) {
         v2 = *(float_u *)&g_148968204;
         v3 = as_f32(as_u32(v2) ^ 0x80000000);

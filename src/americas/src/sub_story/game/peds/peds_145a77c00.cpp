@@ -51,8 +51,8 @@ struct class_1464705a8 *class_1464705a8::ctor()
     self->f0x48_32 = v7;
     self->f0x4c_32 = 0x3f800000;
     v8 = (float)(int64_t)(uint64_t)v7;
-    v9 = self->f0x64_32;
     self->f0x68_32 = 0;
+    v9 = self->f0x64_32;
     self->f0x50_32 = v9 - 1;
     self->f0x70_f32 = f32_fma(v8, 45.0f, -45.0f) / v8;
     self->f0x74_64 = 0x43f800000;
@@ -69,7 +69,7 @@ void sub_145a77d30(struct s_145a77d30_0 *a1, int32_t a2, uint32_t a3)
     v1 = (void *)a1->f0x0_64;
     v2 = (void *)sub_144d9c140(16, (int64_t)a2 << 4);
     memcpy(v2, v1, (uint64_t)a3 << 4);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_144d9c130(((uint64_t)(v1)));
     }
     a1->f0xa_16 = a2;
@@ -84,7 +84,7 @@ void sub_145a77d90(struct s_145a77d90_0 *a1, int32_t a2, uint32_t a3)
     v1 = (void *)a1->f0x0_64;
     v2 = (void *)sub_144d9c140(16, (int64_t)a2 << 6);
     memcpy(v2, v1, (uint64_t)a3 << 6);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_144d9c130(((uint64_t)(v1)));
     }
     a1->f0xa_16 = a2;

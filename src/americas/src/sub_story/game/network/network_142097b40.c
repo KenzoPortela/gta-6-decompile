@@ -17,7 +17,7 @@ void sub_142097b40(struct s_142097b40_0 *a1)
             a1->f0x38_64 = 0;
         }
     }
-    if (a1->f0x60_32 != 0) {
+    if (__builtin_expect(!!(a1->f0x60_32 != 0), 0)) {
         a1->f0x58_64 = 0;
         *(uint128_u *)((void *)a1 + 72) = 0;
     }

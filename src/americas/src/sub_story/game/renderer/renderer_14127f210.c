@@ -24,7 +24,7 @@ uint64_t sub_14127f240(struct s_14127f240_0 *a1)
     uint64_t v1;
 
     v1 = sub_1403e34d0(sub_144fdf400(*(uint32_u *)((a1->f0x8_64 & 0xfffffffffffffff0) + 156)) + 0x6860, 11);
-    if ((uint32_t)v1 != 0) {
+    if (__builtin_expect(!!((uint32_t)v1 != 0), 0)) {
         return v1;
     }
     return ((uint64_t (*)(FD_ANYARGS))sub_14121bd50)(a1, 11);

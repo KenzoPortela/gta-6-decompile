@@ -9,7 +9,7 @@ void sub_140ddcbd0(struct s_140ddcbd0_0 *a1)
     struct s_140ddcc00_0 *v1;
 
     v1 = (struct s_140ddcc00_0 *)atomic_xchg64((uint64_t)a1, 0);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_140ddcc00(v1, a1);
         sub_14503e5c0(v1); return;
     }

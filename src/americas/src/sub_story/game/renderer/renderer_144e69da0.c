@@ -20,13 +20,13 @@ void sub_144e69da0(void *a1, void *a2)
     if (*(uint8_t *)&g_149df735c != 0 || a1 == a2) {
         return;
     }
-    v1 = *(uint64_u *)&g_1498e6420;
     v2 = *(uint8_t *)&g_1498d7814;
+    v1 = *(uint64_u *)&g_1498e6420;
     v3 = *(uint32_u *)&g_14ab44324;
     v4 = a1;
     v5 = a1 + 32;
     do {
-        if (a1 == v4) {
+        if (__builtin_expect(!!(a1 == v4), 0)) {
             v6 = (uint32_t)(((uint64_t)a2 - (uint64_t)a1) >> 5);
             v7 = v6 - 1;
             if (v6 != 1) {
@@ -52,7 +52,7 @@ void sub_144e69da0(void *a1, void *a2)
 
 void sub_144e69e70(struct s_144e69e70_0 *a1, struct s_144e69e70_1 *a2, uint64_t a3, uint64_t a4, uint8_t a5)
 {
-    uint8_t v1, v4, v5, v6, v8, v10, v11, v29, v30, v31, v34;
+    int8_t v1, v4, v5, v6, v8, v10, v11, v29, v30, v31, v34;
     struct s_144e69e70_32 *v2;
     bool v3, v7;
     uint64_t v9, v15, v19, v23, v25, v26, v28;
@@ -66,9 +66,9 @@ void sub_144e69e70(struct s_144e69e70_0 *a1, struct s_144e69e70_1 *a2, uint64_t 
     v1 = a5;
     v2 = (struct s_144e69e70_32 *)a1->f0x80_64;
     v3 = v2 == NULL;
-    if (!v3) {
+    if (__builtin_expect(!!(!v3), 1)) {
         v4 = v2->f0x91_8;
-        if (v4 != 0 && a2->f0x0_8 != 0 && ((a1->f0x92_16 != 0xffff) | v1) == 0) {
+        if (__builtin_expect(!!(v4 != 0 && a2->f0x0_8 != 0 && ((a1->f0x92_16 != 0xffff) | v1) == 0), 0)) {
             a1->f0x90_8 = v4;
         }
     }
@@ -76,7 +76,7 @@ void sub_144e69e70(struct s_144e69e70_0 *a1, struct s_144e69e70_1 *a2, uint64_t 
     a1->f0x95_8 = v5 & 0x7f;
     v6 = a2->f0x0_8;
     v7 = a1->f0x8e_16 == a1->f0x8c_16;
-    if (a1->f0x8c_16 != 0) {
+    if (__builtin_expect(!!(a1->f0x8c_16 != 0), 0)) {
         if ((v7 | v1) != 0) {
             v8 = a1->f0x94_8;
             v9 = a2->f0x8_64;
@@ -93,7 +93,7 @@ void sub_144e69e70(struct s_144e69e70_0 *a1, struct s_144e69e70_1 *a2, uint64_t 
                 v12 = a1->f0x96_16;
                 if ((v12 & 0x70) == 80) {
                     if ((uint16_t)(((uint32_t)v12 & 0xf) - 1) <= 2) {
-                        if (v3 || v2->f0x30_8 != 1) {
+                        if (__builtin_expect(!!(v3 || v2->f0x30_8 != 1), 1)) {
                             v13 = 1;
                         } else {
                             v13 = (uint32_t)((v2->f0x94_8 & 0x20) == 0) + 1;
@@ -105,13 +105,13 @@ void sub_144e69e70(struct s_144e69e70_0 *a1, struct s_144e69e70_1 *a2, uint64_t 
             }
         }
     }
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 1)) {
         return;
     }
 L_b13:
-    if ((a1->f0x95_8 & 1) != 0 && (a1->f0x90_8 != 0 || (int8_t)a1->f0x96_8 <= -1)) {
+    if (__builtin_expect(!!((a1->f0x95_8 & 1) != 0 && (a1->f0x90_8 != 0 || (int8_t)a1->f0x96_8 <= -1)), 0)) {
         v14 = a1->f0x92_16;
-        if (v14 != -1) {
+        if (__builtin_expect(!!(v14 != -1), 1)) {
             if ((int32_t)v2->f0x13c_32 > v14) {
                 v15 = v2->f0x130_64 + ((uint64_t)((uint32_t)v14 >> 5) << 2);
                 *(uint32_u *)v15 = *(uint32_u *)v15 | ((uint32_t)1 << ((uint8_t)v14 & 0x1f));
@@ -119,7 +119,7 @@ L_b13:
                 goto L_b21;
             }
         } else if ((a1->f0x97_8 & 8) != 0) {
-            if (v2->f0x13c_32 != 0) {
+            if (__builtin_expect(!!(v2->f0x13c_32 != 0), 0)) {
                 v16 = v2->f0x138_32;
                 v17 = (void *)v2->f0x130_64;
                 if (v16 != 1) {
@@ -136,7 +136,7 @@ L_b13:
     }
     if (v2->f0x30_8 == 12) {
     L_b18:
-        if ((a1->f0x95_8 & 1) != 0 && a1->f0x90_8 != 0 && (a1->f0x94_8 & 1) != 0) {
+        if (__builtin_expect(!!((a1->f0x95_8 & 1) != 0 && a1->f0x90_8 != 0 && (a1->f0x94_8 & 1) != 0), 0)) {
             v20 = (struct s_144e69e70_33 *)a1->f0x110_64;
             v21 = v20->f0x88_16;
             if (v21 == 0) {
@@ -166,7 +166,7 @@ L_b13:
     }
 L_b21:
     v29 = a1->f0x95_8;
-    if ((v29 & 8) != 0) {
+    if (__builtin_expect(!!((v29 & 8) != 0), 0)) {
         v30 = a1->f0x90_8;
         if (v30 != 0 && (a2->f0x8_64 & 0x1e00000000) != 0xc00000000 && v1 == 0) {
             if (((v30 == 255) | (v6 != 255)) == 0) {

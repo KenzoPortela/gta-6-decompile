@@ -12,7 +12,7 @@ int8_t sub_141c68120(struct s_141c68120_0 *a1)
     uint64_t v3;
 
     v1 = (struct s_141c68120_32 *)a1->f0x10_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return 0;
     }
     if (v1->f0x30_8 != 3) {

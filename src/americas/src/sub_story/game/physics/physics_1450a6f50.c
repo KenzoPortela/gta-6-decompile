@@ -23,7 +23,7 @@ void sub_1450a6f50(void)
         v3 = *(ptr_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 4776);
         v4 = *(uint64_u *)(*(uint64_u *)&g_149f361d0 + 40);
         v5 = (uint64_t)v3 + (v2 << 3) + 64;
-        if (*(uint64_u *)v5 != v4) {
+        if (__builtin_expect(!!(*(uint64_u *)v5 != v4), 0)) {
             *(uint64_u *)v5 = v4;
             v3->f0x20_64 = v3->f0x20_64 | ((uint64_t)1 << ((uint8_t)v1 & 3));
             sub_144d9dcb0(v3, v1, 0);

@@ -63,7 +63,7 @@ void sub_141ff6d60(struct s_141ff6d60_0 *a1, uint32_t a2, uint32_t a3)
         } while (v15 != 0);
     }
     v16 = a1->f0xa_16;
-    if (v16 != 0) {
+    if (__builtin_expect(!!(v16 != 0), 0)) {
         v17 = (uint64_t)((uint32_t)v16 << 5) * 3;
         v18 = 0;
         for (;;) {

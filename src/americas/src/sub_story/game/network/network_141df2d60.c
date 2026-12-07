@@ -9,7 +9,7 @@ uint64_t sub_141df2d60(struct s_141df2d60_0 *a1)
     void *v1;
     uint64_t v2, v3;
 
-    if (a1->f0x54_8 != 0) {
+    if (__builtin_expect(!!(a1->f0x54_8 != 0), 0)) {
         return 0;
     }
     if (a1->f0x1c_32 == 0) {

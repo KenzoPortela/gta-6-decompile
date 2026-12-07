@@ -18,7 +18,7 @@ void *sub_144e40400(uint64_t a1)
 
     local_a = 0;
     local_c = 0;
-    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
         sub_1455db994();
         a1 = (uint32_t)a1;
     }
@@ -41,7 +41,7 @@ void *sub_144e40400(uint64_t a1)
     } else {
         v8 = 0;
     }
-    if (v8 != 0) {
+    if (__builtin_expect(!!(v8 != 0), 1)) {
         return (void *)((uint64_t)v4 * 4256 + *(uint64_u *)&g_14a92ea38);
     }
     return NULL;

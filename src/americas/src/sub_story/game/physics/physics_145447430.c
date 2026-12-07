@@ -19,7 +19,7 @@ void sub_145447430(struct s_145447430_0 *a1, struct s_145447430_1 *a2)
     void *v14, *v17, *v18;
 
     v1 = a1->f0x2c_32;
-    if (v1 < 1) {
+    if (__builtin_expect(!!(v1 < 1), 1)) {
         return;
     }
     v2 = 0;
@@ -36,7 +36,7 @@ void sub_145447430(struct s_145447430_0 *a1, struct s_145447430_1 *a2)
             v10 = v8 & 0x7fe0000;
             v11 = v10 == v6;
             v12 = v9 == 0;
-            if (v9 != 0 || v10 != v6) {
+            if (__builtin_expect(!!(v9 != 0 || v10 != v6), 1)) {
                 if ((v12 & v11) == 1) {
                     v4 = v7 * v5->f0x8_32 + v5->f0x0_64;
                 } else {
@@ -61,7 +61,7 @@ void sub_145447430(struct s_145447430_0 *a1, struct s_145447430_1 *a2)
                 memcpy(v17, a2->f0x8_64, (uint64_t)v16 << 3);
             }
             v18 = (void *)a2->f0x8_64;
-            if (((v18 == NULL) | (v14 == v18)) == 0) {
+            if (__builtin_expect(!!(((v18 == NULL) | (v14 == v18)) == 0), 1)) {
                 sub_144d9c130(v18);
             }
             a2->f0x8_64 = (uint64_t)v17;

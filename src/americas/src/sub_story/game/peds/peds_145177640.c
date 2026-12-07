@@ -23,7 +23,7 @@ int8_t sub_145177640(void *a1, uint32_t a2, struct s_145177640_2 *a3, uint8_t a4
     if (v3 != 0) {
         return 3;
     }
-    if ((v1 & 0x10) == 0 || local_21 != 0) {
+    if (__builtin_expect(!!((v1 & 0x10) == 0 || local_21 != 0), 1)) {
         v4 = local_22;
     } else {
         v4 = local_22 + 1;

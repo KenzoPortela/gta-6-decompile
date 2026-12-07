@@ -7,7 +7,7 @@
 
 int32_t sub_144aa9400(uint32_t a1)
 {
-    uint8_t v1;
+    int8_t v1;
 
     v1 = (uint8_t)sub_1407957a0(a1);
     if (v1 == 255) {

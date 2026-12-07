@@ -21,8 +21,8 @@ void sub_140e06820(struct class_1465f8e30 *a1, uint64_t a2, uint64_t a3, void *a
     v2 = a6;
     v3 = a1->f0x20a_8;
     v4 = (void *)a1->f0x1e0_64;
-    if (v3 == 2) {
-        if (v4 != NULL) {
+    if (__builtin_expect(!!(v3 == 2), 0)) {
+        if (__builtin_expect(!!(v4 != NULL), 0)) {
             v5 = as_f32((uint32_t)sub_144ddfdc0(a1, v4, a3, xmm3));
             a3 = (uint32_t)a3;
             a2 = (uint32_t)a2;
@@ -32,7 +32,7 @@ void sub_140e06820(struct class_1465f8e30 *a1, uint64_t a2, uint64_t a3, void *a
         v6 = f32_to_i32_trunc((float)(int32_t)a3 * 0.01f * v5);
         v7 = ~(v6 >> 31) & v6;
     } else if (v3 == 3) {
-        if (v4 != NULL) {
+        if (__builtin_expect(!!(v4 != NULL), 0)) {
             v8 = f32_to_i64_trunc(as_f32((uint32_t)sub_144ddfdc0(a1, v4, a3, xmm3)) * 1000.0f);
             a3 = (uint32_t)a3;
             a2 = (uint32_t)a2;

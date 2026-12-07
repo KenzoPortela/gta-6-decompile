@@ -33,7 +33,7 @@ void sub_14200d230(struct s_14200d230_0 *a1, uint32_t a2)
                 sub_1455db994();
             }
             v10 = *(uint64_u *)v6;
-            if (v10 == 0) {
+            if (__builtin_expect(!!(v10 == 0), 0)) {
                 *(v256_u *)(v9 + 32) = v256(0, 0, 0, 0);
                 *(v256_u *)v9 = v256(0, 0, 0, 0);
             }
@@ -68,7 +68,7 @@ void sub_14200d230(struct s_14200d230_0 *a1, uint32_t a2)
             *(uint64_u *)(v9 + 320) = v16;
             *(uint64_u *)(v9 + 328) = *(uint64_u *)(v11 - 104);
             v17 = *(uint64_u *)(v11 - 8);
-            if (v17 != 0) {
+            if (__builtin_expect(!!(v17 != 0), 1)) {
                 ((fn_t)v17)(((uint64_t)v9 + 351) & 0xfffffffffffffff0, ((uint64_t)v5 + v8 + 351) & 0xfffffffffffffff0);
             }
             *(uint64_u *)(v9 + 416) = *(uint64_u *)(v11 - 16);
@@ -77,8 +77,8 @@ void sub_14200d230(struct s_14200d230_0 *a1, uint32_t a2)
         continue_b16:
             v8 = v8 + 440;
         } while (v4 != v8);
-        v18 = v5 + 143;
         v19 = v5 + 247;
+        v18 = v5 + 143;
         v20 = v5 + 351;
         v21 = 0;
         do {

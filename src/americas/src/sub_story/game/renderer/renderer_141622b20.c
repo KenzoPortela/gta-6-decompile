@@ -10,7 +10,7 @@ void sub_141622b20(void *a1, uint16_t a2)
     struct s_141622b40_0 *v1;
 
     v1 = (struct s_141622b40_0 *)sub_141045590(a1, a2);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_141622b40(v1); return;
     }
     return;

@@ -14,14 +14,14 @@ int32_t sub_143768640(struct s_143768640_0 *a1)
     uint8_t v8;
 
     v1 = a1->f0x1ac_32;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         return v1;
     }
     if ((uint8_t)sub_144ead9f0(a1->f0x264_32) == 0) {
         return 2;
     }
     v2 = a1->f0x1a8_32;
-    if (v2 == 3) {
+    if (__builtin_expect(!!(v2 == 3), 0)) {
         v3 = a1->f0x22c_32;
         if (v3 == 0) {
             v4 = a1->f0x1c8_32;
@@ -54,7 +54,7 @@ int32_t sub_143768640(struct s_143768640_0 *a1)
             v6 = (struct s_143768640_32 *)v6->f0x10_64;
         }
     } else {
-        if (v2 == 1) {
+        if (__builtin_expect(!!(v2 == 1), 0)) {
             return v2;
         }
         if (v2 == 0) {
@@ -62,7 +62,7 @@ int32_t sub_143768640(struct s_143768640_0 *a1)
         }
     }
     v4 = a1->f0x1c8_32;
-    if (v4 == 0) {
+    if (__builtin_expect(!!(v4 == 0), 1)) {
         v9 = 1;
     } else {
         v9 = (uint32_t)(v4 - 3 < 2) + 2;

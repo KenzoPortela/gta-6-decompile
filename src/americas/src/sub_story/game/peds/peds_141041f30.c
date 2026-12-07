@@ -27,10 +27,10 @@ int8_t sub_141041f30(struct s_141041f30_0 *a1, struct s_141041f30_1 *a2, void *a
     uint128_t local_a8;
     uint128_t local_98;
 
-    if ((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(0, *(uint128_u *)a4)) & 7) == 0) {
+    if (__builtin_expect(!!((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(0, *(uint128_u *)a4)) & 7) == 0), 0)) {
         return 0;
     }
-    if (a5 != 0) {
+    if (__builtin_expect(!!(a5 != 0), 0)) {
         local_128 = *(uint128_t *)a4;
         v1 = (void *)a2->f0x18_64;
         if (v1 == NULL) goto L_b5;
@@ -50,7 +50,7 @@ int8_t sub_141041f30(struct s_141041f30_0 *a1, struct s_141041f30_1 *a2, void *a
         v4 = *(ptr_u *)v1;
         v5 = (uint64_t)&local_118;
     }
-    if (((uint8_t (*)(FD_ANYARGS))((fn_t)v4->f0x40_64))(v1, v5)   != 0) {
+    if (__builtin_expect(!!(((uint8_t (*)(FD_ANYARGS))((fn_t)v4->f0x40_64))(v1, v5)   != 0), 0)) {
         return 0;
     }
 L_b5:

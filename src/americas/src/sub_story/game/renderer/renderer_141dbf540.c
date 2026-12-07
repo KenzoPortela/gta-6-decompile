@@ -80,7 +80,7 @@ void sub_141dbf540(uint64_t a1, uint64_t a2, uint8_t a3)
                 v27 = (v11 << 4) | v25;
                 *(uint8_t *)(v12 + v25) = v6;
                 *(uint32_u *)&g_148fc72ac = v24 + 1;
-                if (v27 == v26) {
+                if (__builtin_expect(!!(v27 == v26), 1)) {
                     v28 = v26;
                 } else {
                     v29 = v27;

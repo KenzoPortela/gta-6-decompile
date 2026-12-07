@@ -36,8 +36,8 @@ struct class_1461d8dd0 *class_1461d8dd0::ctor(uint64_t x1)
     this->f0x330_64 = 127;
     this->f0x338_32 = 0;
     this->f0x33c_16 = this->f0x33c_16 | 0x7ff;
-    v1 = (this->f0x346_8 & 0xe0) | 0xf;
     this->f0x33e_8 = (this->f0x33e_8 & 0xe0) | 0xf;
+    v1 = (this->f0x346_8 & 0xe0) | 0xf;
     this->f0x340_32 = 0;
     this->f0x344_16 = this->f0x344_16 | 0x7ff;
     this->f0x346_8 = v1;

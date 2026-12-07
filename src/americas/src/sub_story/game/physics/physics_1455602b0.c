@@ -13,7 +13,7 @@ void sub_1455602b0(struct s_1455602b0_0 *a1)
     float v2;
 
     v1 = (struct s_1455602b0_33 *)sub_14517ef70(*(uint64_u *)(*(uint64_u *)&g_14a95dee0 + 0x20bb0), a1->f0x9f0_32);
-    if (v1 == NULL || a1->f0x20_32 == 0) {
+    if (__builtin_expect(!!(v1 == NULL || a1->f0x20_32 == 0), 1)) {
         v2 = 0.0f;
     } else {
         v2 = v1->f0xc0_f32 / *(float_u *)&g_14abbef4c;

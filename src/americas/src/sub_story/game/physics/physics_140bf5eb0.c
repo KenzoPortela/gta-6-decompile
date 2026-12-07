@@ -11,7 +11,7 @@ void *sub_140bf5eb0(struct s_14066b190_0 *a1)
     void *v1;
     uint8_t local_14[4];
 
-    if ((uint8_t)sub_140299090(a1) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_140299090(a1) == 0), 0)) {
         v1 = NULL;
     } else {
         sub_140bf5ef0(local_14);

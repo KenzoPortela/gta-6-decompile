@@ -12,7 +12,7 @@ void sub_141fb34f0(void)
 
     if (*(uint64_u *)(sub_145073c10() + 2320) != 0) {
         v1 = *(ptr_u *)(sub_145073c10() + 2320);
-        if ((*(uint8_t *)(((v1->f0x29c_8 & 2) == 0 ? (uint64_t)v1 + 32 : (uint64_t)v1 + 208) + 164) & 0xc) != 0) {
+        if (__builtin_expect(!!((*(uint8_t *)(((v1->f0x29c_8 & 2) == 0 ? (uint64_t)v1 + 32 : (uint64_t)v1 + 208) + 164) & 0xc) != 0), 0)) {
             *(uint32_u *)&g_147b942c8 = *(uint32_u *)&g_14abbef44;
         }
     }

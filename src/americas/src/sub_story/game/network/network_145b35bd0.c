@@ -24,7 +24,7 @@ void sub_145b35bf0(struct s_145b35bf0_0 *a1)
 
     v1 = a1->f0xa_16;
     v2 = (struct s_1458f49c0_0 *)a1->f0x0_64;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v3 = v2;
         v4 = (uint64_t)v1 * 216;
         for (;;) {
@@ -35,7 +35,7 @@ void sub_145b35bf0(struct s_145b35bf0_0 *a1)
             v4 = v5;
         }
     }
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 0)) {
         sub_144d9c130(v2);
     }
     a1->f0x0_64 = 0;

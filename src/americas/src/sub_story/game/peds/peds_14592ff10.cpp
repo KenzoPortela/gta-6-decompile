@@ -15,9 +15,9 @@ int32_t class_1464f2630::vf11(uint64_t a2, struct s_14592ff10_2 *a3)
         return 0;
     }
     v2 = (uint8_t)sub_141c41390(v1, this->f0x20_32);
-    if (v2 >= (int8_t)this->f0x24_8) {
+    if (__builtin_expect(!!(v2 >= (int8_t)this->f0x24_8), 0)) {
         v3 = this->f0x25_8;
-        if (v3 == -1) {
+        if (__builtin_expect(!!(v3 == -1), 1)) {
             return 1;
         }
         return (uint32_t)(v2 <= v3);

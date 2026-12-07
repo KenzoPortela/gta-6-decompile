@@ -19,7 +19,7 @@ void sub_145406c30(void)
     struct s_14089b8f0_1 *v9;
 
     v1 = *(uint16_u *)&g_148012938;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         sub_14089b8f0(&g_1498c1578, 0); return;
     }
     v2 = (uint32_t)((uint64_t)v1 - 1);
@@ -28,13 +28,13 @@ void sub_145406c30(void)
         sub_14089b8f0(&g_1498c1578, *(uint64_u *)v3);
     }
     v4 = *(ptr_u *)&g_1498c1578;
-    if (v4 == NULL) {
+    if (__builtin_expect(!!(v4 == NULL), 0)) {
         v5 = 0.0f;
     } else {
         ((uint64_t (*)(FD_ANYARGS))sub_145406d30)(v4,   &v6);
         v5 = as_f32((uint32_t)v6);
     }
-    if (v1 == 1) {
+    if (__builtin_expect(!!(v1 == 1), 0)) {
         return;
     }
     v7 = *(ptr_u *)&g_148012930;

@@ -6,7 +6,7 @@ uint32_t sub_144f6a7c0(struct s_144f6a7c0_0 *a1, void *a2)
 {
     uint128_t v1, v2, v3, v8, v9, v10, v12, v13;
     float v4, v5, v6, v7, v11, v14, v15, v16;
-    uint32_t v17, v18;
+    int32_t v17, v18;
 
     v1 = *(uint128_t *)a2;
     v2 = v_shuffle32x4(v_fmul32x4(v1, v1), 0, 0, 1, 2, 7);
@@ -31,7 +31,7 @@ uint32_t sub_144f6a7c0(struct s_144f6a7c0_0 *a1, void *a2)
     }
     v15 = a1->f0x144_f32;
     v16 = f32_fma(-f32_min_x86(v11, 1.0f), v14, v15) / (v15 - a1->f0x148_f32);
-    if (0.0f > v16) {
+    if (__builtin_expect(!!(0.0f > v16), 0)) {
         v16 = 0.0f;
     }
     v17 = f32_to_i32_trunc(as_f32((uint32_t)as_u128(log2f(f32_round_floor(v6 * a1->f0x130_f32 * f32_fma(f32_min_x86(v16, 1.0f), a1->f0x14c_f32, 1.0f))))));

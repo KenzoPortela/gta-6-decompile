@@ -32,10 +32,10 @@ int32_t sub_140435310(uint32_t a1, struct s_140435310_1 *a2, uint8_t a3)
             return 0;
         }
     }
-    if (a3 != 0 && v3->f0x8_32 == 0) {
+    if (__builtin_expect(!!(a3 != 0 && v3->f0x8_32 == 0), 1)) {
         return 0;
     }
-    if (v3->f0xc_8 != 0) {
+    if (__builtin_expect(!!(v3->f0xc_8 != 0), 0)) {
         return 1;
     }
     if (a2 == NULL || a2->f0x30_32 != a1) {
@@ -58,7 +58,7 @@ int32_t sub_140435310(uint32_t a1, struct s_140435310_1 *a2, uint8_t a3)
         } while (v4 != v5);
     }
     v7 = a2->f0x40_32;
-    if (v7 == 0) {
+    if (__builtin_expect(!!(v7 == 0), 0)) {
         v8 = v4;
     } else {
         if ((uint8_t)sub_140435310(v7, 0, 1)   == 0) {

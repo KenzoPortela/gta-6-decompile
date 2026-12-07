@@ -28,7 +28,7 @@ void sub_141761b40(struct s_141761b40_0 *a1)
     struct s_141761b40_32 *v1;
     uint64_t v2;
 
-    if (a1->f0x32c_32 != 0) {
+    if (__builtin_expect(!!(a1->f0x32c_32 != 0), 0)) {
         v1 = (struct s_141761b40_32 *)sub_144f3a220(a1->f0x58_32);
         if (v1 != NULL) {
             v2 = sub_144edb7b0(v1->f0x9c_32);

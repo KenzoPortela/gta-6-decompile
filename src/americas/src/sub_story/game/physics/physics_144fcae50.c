@@ -12,7 +12,7 @@ void *sub_144fcae50(struct s_144fcae50_0 *a1)
     struct s_144fcae50_32 *v3;
     uint8_t v6;
 
-    if (a1->f0x38_8 != 1) {
+    if (__builtin_expect(!!(a1->f0x38_8 != 1), 0)) {
         return sub_144f8c2c0(sub_14507deb0(a1->f0x30_64));
     }
     v1 = a1->f0x5c_32;

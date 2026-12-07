@@ -32,12 +32,12 @@ int32_t sub_14204ea90(struct s_14204ea90_0 *a1, struct s_14204ea90_1 *a2, uint64
     if (v2 != 0) {
         v3 = *(ptr_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 4760);
         v4 = (uint32_t)a3;
-        if (v1 == 0) {
+        if (__builtin_expect(!!(v1 == 0), 1)) {
             v5 = *(uint32_u *)(g_146501280 + (v4 << 2));
             v6 = 0;
             v7 = 0;
             for (;;) {
-                if (v3 != NULL) {
+                if (__builtin_expect(!!(v3 != NULL), 0)) {
                     v8 = v3;
                 } else {
                     v8 = *(ptr_u *)(a2->f0x10_64 + ((uint64_t)*(uint16_u *)(a1->f0x20_64 + (v6 << 1)) << 3));
@@ -84,7 +84,7 @@ int32_t sub_14204ea90(struct s_14204ea90_0 *a1, struct s_14204ea90_1 *a2, uint64
                 v7 = v7 | ((uint32_t)1 << (v15 & 0x1f));
             continue_b26:
                 v21 = v15 + 1;
-                if (v2 == v21) {
+                if (__builtin_expect(!!(v2 == v21), 1)) {
                     return v7;
                 }
                 v15 = v21;

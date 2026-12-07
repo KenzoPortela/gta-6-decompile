@@ -42,7 +42,7 @@ int32_t sub_1437933f0(uint32_t a1)
     uint64_t v5;
 
     v1 = (struct s_1437933f0_32 *)sub_144d9f7c0(a1);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return 5;
     }
     v2 = 3.1415927f - v1->f0x1318_f32;

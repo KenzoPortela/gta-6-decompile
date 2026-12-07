@@ -19,7 +19,7 @@ int32_t sub_1409fdd00(struct s_1409fdd00_0 *a1)
     uint8_t local_60[69];
 
     v1 = (struct s_1409fdd00_32 *)sub_144db7b80(a1->f0x9c_32);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v2 = (struct s_1409fdd00_33 *)v1->f0x20_64;
         v3 = (struct s_1409fdd00_34 *)v2->f0x68_64;
         return sub_1409fddb0(v3->f0x8_64, v3->f0x44_8, v2->f0xa8_32);
@@ -48,7 +48,7 @@ int32_t sub_1409fddb0(uint64_t a1, uint8_t a2, uint32_t a3)
     v3 = (void *)(a1 + (((uint32_t)a2 << 6) + (v1 << 2)) - 68);
     do {
         v4 = v2 - 1;
-        if (v2 < 2) {
+        if (__builtin_expect(!!(v2 < 2), 0)) {
             v5 = 6;
             break;
         }

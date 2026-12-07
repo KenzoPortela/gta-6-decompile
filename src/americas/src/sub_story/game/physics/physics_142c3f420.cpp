@@ -12,9 +12,9 @@ int8_t class_146345ef0::vf150(struct s_140007b80_0 *a2)
     uint64_t v1, v2;
     struct s_142c3f420_32 *v3;
 
-    v1 = a2->f0x0_64;
     v2 = a2->f0x8_64;
-    if (((v2 != 0) & (v1 != 0)) != 1) {
+    v1 = a2->f0x0_64;
+    if (__builtin_expect(!!(((v2 != 0) & (v1 != 0)) != 1), 0)) {
         return ((struct class_146342a00 *)((struct class_146342a00 *)this))->vf150(a2);
     }
     v3 = (struct s_142c3f420_32 *)sub_142c46820(((struct s_142c20a40_0 *)(this)), this->f0x57c_32);

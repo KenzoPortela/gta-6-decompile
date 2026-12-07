@@ -72,7 +72,7 @@ void sub_144fcbd10(struct class_1466d2250 *a1, struct s_144fcbd10_1 *a2, struct 
     *(uint128_t *)local_d8 = v3;
     local_f8 = v5;
     sub_144fcc170(v8, &local_118, local_d8, &local_e8, ((uint64_t)(&local_f8)), v7);
-    if (a4->f0x50_8 == 1) {
+    if (__builtin_expect(!!(a4->f0x50_8 == 1), 0)) {
         v9 = *(uint128_t *)(((char *)((void *)a4)) + 32);
     } else if (a1->f0x4c_32 == 3) {
         v10 = a3->f0x9c_32;
@@ -86,9 +86,9 @@ void sub_144fcbd10(struct class_1466d2250 *a1, struct s_144fcbd10_1 *a2, struct 
     v14 = (void *)a2->f0x0_64;
     v15 = (struct s_144fcbd10_33 *)sub_144e36e50(((struct s_14052fd70_32 *)(v11->f0x98_64)));
     v16 = a1->f0x18_16;
-    if (v16 == 0) {
+    if (__builtin_expect(!!(v16 == 0), 0)) {
         v17 = (void *)a1->f0x28_64;
-        if (v17 == NULL) {
+        if (__builtin_expect(!!(v17 == NULL), 0)) {
             v18 = 0;
         } else {
             v18 = *(uint128_t *)v17;
@@ -176,10 +176,10 @@ void sub_144fcc0a0(uint32_t a1, struct s_144fcc0a0_1 *a2, void *a3, struct s_144
     uint8_t local_98[64];
     uint8_t local_58[48];
 
-    if (a1 == 0) {
+    if (__builtin_expect(!!(a1 == 0), 1)) {
         return;
     }
-    if (a1 != 2) {
+    if (__builtin_expect(!!(a1 != 2), 0)) {
         if (a1 != 1) {
             v1 = 0x3f80000000000000;
             v2 = 0x3f800000;
@@ -195,8 +195,8 @@ void sub_144fcc0a0(uint32_t a1, struct s_144fcc0a0_1 *a2, void *a3, struct s_144
         *(v256_u *)local_98 = v4;
         sub_144e36710(a4, local_58, local_98);
         v1 = *(uint128_t *)&local_58[16];
-        v2 = *(uint128_t *)local_58;
         v3 = *(uint128_t *)&local_58[32];
+        v2 = *(uint128_t *)local_58;
     }
     v5 = a2->f0x4_32;
     v6 = a2->f0x0_32;
@@ -219,7 +219,7 @@ void sub_144fcc170(uint8_t a1, void *a2, void *a3, void *a4, uint64_t a5, uint32
         v2 = *(uint128_t *)a4;
         v3 = rcpps(v2);
         v4 = v_fadd32x4(v_fmul32x4(v_fmuladd32x4(v_fneg32x4(v_fmuladd32x4(v3, v2, u128(0xbf800000bf800000, 0xbf800000bf800000))), v3, v3), *(uint128_u *)a3) & u128(0x7fffffff7fffffff, 0x7fffffff7fffffff), *(uint128_u *)a5);
-        if (a1 == 3) {
+        if (__builtin_expect(!!(a1 == 3), 0)) {
             sub_14011bf80(&local_48, a6);
             v4 = v_fadd32x4(v4, local_48);
         }

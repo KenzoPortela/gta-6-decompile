@@ -7,7 +7,7 @@
 
 void sub_1431bb470(struct s_1431bb470_0 *a1, uint32_t a2)
 {
-    uint32_t v1, v23, v26, v30;
+    int32_t v1, v23, v26, v30;
     void *v2, *v12, *v16, *v17, *v19, *v20, *v21, *v28, *v32;
     uint64_t v3, v4, v5, v6, v7, v8, v9, v10, v11, v13, v14, v15, v18, v22, v24, v25, v27, v31;
     uint128_t v29;
@@ -39,7 +39,7 @@ void sub_1431bb470(struct s_1431bb470_0 *a1, uint32_t a2)
         v15 = v15 + 208;
     } while (v14 != v15);
     if (v1 == 0) {
-        if (((v2 == NULL) | ((uint64_t)a1 + 32 == (uint64_t)v2)) == 0) {
+        if (__builtin_expect(!!(((v2 == NULL) | ((uint64_t)a1 + 32 == (uint64_t)v2)) == 0), 1)) {
             sub_144d9c130(v2); return;
         }
         return;
@@ -77,7 +77,7 @@ void sub_1431bb470(struct s_1431bb470_0 *a1, uint32_t a2)
         } while (v18 != 16);
         v16 = v16 + 208;
     } while ((uint64_t)v16 != v13);
-    if (((v2 == NULL) | ((uint64_t)a1 + 32 == (uint64_t)v2)) == 0) {
+    if (__builtin_expect(!!(((v2 == NULL) | ((uint64_t)a1 + 32 == (uint64_t)v2)) == 0), 1)) {
         sub_144d9c130(v2); return;
     }
     return;

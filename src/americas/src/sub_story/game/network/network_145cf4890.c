@@ -8,7 +8,7 @@
 void sub_145cf4890(uint32_t a1, uint32_t a2)
 {
     void *v1, *v3;
-    uint64_t v2, v4, v6, v7, v9, v10, v13;
+    int64_t v2, v4, v6, v7, v9, v10, v13;
     v256_t v5, v8, v11, v12;
 
     v1 = *(ptr_u *)&g_149eddcb0;
@@ -43,7 +43,7 @@ void sub_145cf4890(uint32_t a1, uint32_t a2)
             v10 = v10 + 64;
         } while (v7 != v9);
     }
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_144d9c130(v1);
     }
     *(uint16_u *)&g_149eddcba = a1;

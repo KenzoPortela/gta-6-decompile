@@ -38,7 +38,7 @@ void sub_14528d9d0(struct s_144e4f4f0_0 *a1, uint32_t a2, uint32_t a3)
         v3 = (void *)sub_144e4f4e0(v2);
         sub_144e4f4b0(v1->f0x0_32, v2, &local_30);
         v4 = *(uint64_u *)(*(uint64_u *)v3 + 144);
-        if (v4 != (uint64_t)sub_144e89130) {
+        if (__builtin_expect(!!(v4 != (uint64_t)sub_144e89130), 0)) {
             ((fn_t)v4)(v3, local_30, a3);
         }
     }

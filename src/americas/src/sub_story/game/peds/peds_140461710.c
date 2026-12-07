@@ -32,7 +32,7 @@ float sub_140461710(struct s_140461710_0 *a1)
     v4 = v2 + ((uint32_t)(uint16_t)v1 << 4);
     if (*(uint16_u *)(v4 + 8) == (uint16_t)(v1 >> 16)) {
         v5 = *(ptr_u *)v4;
-        if (v5 != NULL) {
+        if (__builtin_expect(!!(v5 != NULL), 0)) {
             v6 = *(ptr_u *)(v5->f0x8_64 + 32);
             if (v6 != NULL) {
                 if (v6->f0x10_8 != 6) {

@@ -12,7 +12,7 @@ void sub_144da4020(struct s_144da4020_0 *a1, void *a2)
     uint64_t rdi;
     uint64_t rbx;
     uint64_t rax;
-    uint32_t v1;
+    int32_t v1;
     uint64_t v2, v3, v6;
     uint8_t v4;
     void *v5;

@@ -10,7 +10,7 @@ int32_t class_1463ff360__vf7(void)
     uint32_t v2;
 
     v1 = *(ptr_u *)&g_14875e3b0;
-    if (v1->f0xc_32 == v1->f0x10_32) {
+    if (__builtin_expect(!!(v1->f0xc_32 == v1->f0x10_32), 0)) {
         v2 = 41;
     } else {
         v2 = (uint8_t)sub_140264200() != 0 ? (uint32_t)0 : 56;

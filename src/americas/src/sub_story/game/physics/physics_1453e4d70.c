@@ -18,7 +18,7 @@ void *sub_1453e4d70(void *a1, int32_t a2)
 
     v1 = *(ptr_u *)(a1 + ((int64_t)a2 << 3) + 80);
     v2 = v1->f0x8_16;
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 0)) {
         v3 = NULL;
     } else {
         v4 = (void *)v1->f0x0_64;
@@ -33,7 +33,7 @@ void *sub_1453e4d70(void *a1, int32_t a2)
             do {
                 v3 = *(ptr_u *)(v9 + ((uint64_t)*(uint16_u *)(v8 + (v10 << 1)) << 3));
                 if ((uint32_t)sub_1453e4e20(*(uint32_u *)(v3->f0x0_64 + 3344)) != 6) {
-                    if ((uint8_t)sub_144ec8110(v3) == 0) {
+                    if (__builtin_expect(!!((uint8_t)sub_144ec8110(v3) == 0), 1)) {
                         return (void *)v3;
                     }
                 }

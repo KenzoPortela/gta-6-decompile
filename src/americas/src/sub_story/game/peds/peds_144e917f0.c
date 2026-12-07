@@ -37,8 +37,8 @@ void sub_144e917f0(struct s_144e917f0_0 *a1, struct s_144e917f0_1 *a2, void *a3)
                     do {
                         v15 = ctz32(v14);
                         if (*(uint32_u *)(v11 + ((uint64_t)v15 << 2) + 16) != v4) goto continue_144e9190c;
-                        v16 = v1 << 4;
                         v17 = v15 | (v10 << 4);
+                        v16 = v1 << 4;
                         if (v17 == v16) {
                             v18 = v16;
                         } else {

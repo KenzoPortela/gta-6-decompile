@@ -39,7 +39,7 @@ void *sub_145b77ad0(struct s_1412b2e90_0 *a1)
 
     v1 = ((uint64_t)(((char *)(sub_1412b2e90(a1, 37))) + 16));
     v2 = ((struct s_14001b020_1 *)(*(ptr_u *)v1));
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 1)) {
         return (void *)v2;
     }
     v2 = (struct s_145b77ad0_33 *)sub_144f97130(32);

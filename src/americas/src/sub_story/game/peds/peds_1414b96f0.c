@@ -31,7 +31,7 @@ uint64_t sub_1414b96f0(struct s_1414b96f0_0 *a1)
             v1 = VCALL(v6, 1)(v6);
             if ((uint8_t)v1 != 0) {
                 if (a1->f0x79_8 == 0) {
-                    if (v5->f0x10_f32 > 0.0f) {
+                    if (__builtin_expect(!!(v5->f0x10_f32 > 0.0f), 0)) {
                         a1->f0x79_8 = 1;
                     }
                 }

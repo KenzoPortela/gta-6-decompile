@@ -38,7 +38,7 @@ uint64_t sub_1426afe60(struct s_1426afe60_0 *a1, struct s_1426afe60_1 *a2, struc
                 if (((uint8_t (*)(FD_ANYARGS))VCALL(a3, 40))(a3, a2, v3)   == 0) {
                     return 0;
                 }
-                if (a1->f0x710_32 == 0) {
+                if (__builtin_expect(!!(a1->f0x710_32 == 0), 1)) {
                     return v2;
                 }
                 v3 = (void *)a1 + 1744;

@@ -18,7 +18,7 @@ uint64_t sub_1427875a0(struct s_1427875a0_0 *a1, struct s_145118560_0 *a2)
     struct s_145224ba0_1 *v8;
 
     v1 = (void *)sub_144ed0b20(a1->f0xc_32);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         if ((a1->f0x18_8 & 1) == 0) {
             sub_145118560(a2);
             return sub_145311e80(a2);

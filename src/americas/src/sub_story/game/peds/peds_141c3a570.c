@@ -24,7 +24,7 @@ void sub_141c3a570(void *a1, struct s_141c3a570_1 *a2, void *a3)
     }
     v3 = (struct s_141c3a570_32 *)sub_14100b750(a3, v2, v1 >> 32);
     if (v3 != NULL) {
-        if ((v3->f0x14_8 & 4) != 0) {
+        if (__builtin_expect(!!((v3->f0x14_8 & 4) != 0), 0)) {
             v4 = (void *)v3->f0x28_64;
         } else {
             v4 = (void *)v3 + 40;

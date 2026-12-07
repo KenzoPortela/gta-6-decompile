@@ -17,12 +17,12 @@ void sub_141dc8f20(struct s_141dc8f20_0 *a1, uint16_t a2)
     v1 = a1->f0x8_16;
     v2 = (uint32_t)a2 + 31;
     v3 = v2 >> 5;
-    if (v3 <= v1) {
+    if (__builtin_expect(!!(v3 <= v1), 1)) {
         a1->f0xa_16 = a2;
         return;
     }
     v4 = (void *)sub_144f97130(v3 << 2);
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v5 = (void *)a1->f0x0_64;
         memcpy(v4, v5, (uint32_t)v1 << 2);
         if (v5 == NULL) {

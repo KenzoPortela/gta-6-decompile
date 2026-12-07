@@ -19,7 +19,7 @@ void sub_1423ec010(struct s_1423ec010_0 *a1, struct s_1423ec010_1 *a2, void *a3,
     int64_t v34;
     void *v35, *v37, *v45, *v51, *v111, *v117, *v118;
     uint32_t v75, v76, v77, v78, v79, v80, v81, v82, v83, v87, v106, v110;
-    int32_t v119, v120, v121;
+    uint32_t v119, v120, v121;
     uint64_t local_270;
     uint8_t local_268[16];
     uint128_t local_258;
@@ -116,12 +116,12 @@ void sub_1423ec010(struct s_1423ec010_0 *a1, struct s_1423ec010_1 *a2, void *a3,
             v44 = v36 << 3;
             v45 = v37 + v44;
             v46 = or256(and256(v6, concat256_128(v42, v43)), *(v256_u *)v45);
-            if (eq1_256(and256(not256(v46), v6), v256(0, 0, 0, 0))) {
+            if (__builtin_expect(!!(eq1_256(and256(not256(v46), v6), v256(0, 0, 0, 0))), 1)) {
                 v47 = trunc128_256(v46);
                 v48 = extract128_256(v46, 128);
             } else {
                 v49 = (v_eq32x4(v41, u128(0x9000000090000, 0x9000000090000)) ^ v32) | v30;
-                if (v49 == 0) {
+                if (__builtin_expect(!!(v49 == 0), 1)) {
                     v50 = 0;
                 } else {
                     v51 = (void *)a2->f0x68_64;

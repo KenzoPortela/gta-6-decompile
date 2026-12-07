@@ -19,7 +19,7 @@ void sub_140c0dc70(uint32_t a1)
 
 void sub_140c0dc90(struct s_140c0dc90_0 *a1)
 {
-    if ((uint8_t)sub_144ffea40(a1->f0x54_32) == 0 && (a1->f0x5c_8 & 8) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_144ffea40(a1->f0x54_32) == 0 && (a1->f0x5c_8 & 8) == 0), 0)) {
         return;
     }
     sub_1451f2f80(a1->f0x8_64 & 0xfffffffffffffff0); return;

@@ -50,13 +50,13 @@ void sub_144ae0d90(struct s_144ae0d90_0 *a1, void *a2, void *a3)
                 v24 = v20 + 1;
                 v20 = v24;
             } while (v13 != (uint32_t)v20);
-            if ((uint32_t)v17 != (uint32_t)v10) {
+            if (__builtin_expect(!!((uint32_t)v17 != (uint32_t)v10), 0)) {
                 v17 = (uint32_t)(v17 + 1);
             } else {
                 break;
             }
         }
-        if ((uint32_t)v15 != (uint32_t)(v7 >> 32)) {
+        if (__builtin_expect(!!((uint32_t)v15 != (uint32_t)(v7 >> 32)), 1)) {
             v15 = (uint32_t)(v15 + 1);
         } else {
             break;

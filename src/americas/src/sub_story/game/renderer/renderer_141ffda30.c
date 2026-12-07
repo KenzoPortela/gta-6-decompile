@@ -10,7 +10,7 @@ void sub_141ffda30(struct s_141ffda30_0 *a1, struct class_1463cd830 *a2)
     void *v2, *v8;
     uint64_t v4, v5, v9;
 
-    if (a2 == NULL) {
+    if (__builtin_expect(!!(a2 == NULL), 1)) {
         return;
     }
     v1 = a2->f0x60_32;
@@ -40,7 +40,7 @@ void sub_141ffda30(struct s_141ffda30_0 *a1, struct class_1463cd830 *a2)
             memcpy(v8, v2, (uint64_t)v7 << 2);
             v2 = (void *)a1->f0x918_64;
         }
-        if (((v2 == NULL) | ((uint64_t)a1 + 2336 == (uint64_t)v2)) == 0) {
+        if (__builtin_expect(!!(((v2 == NULL) | ((uint64_t)a1 + 2336 == (uint64_t)v2)) == 0), 1)) {
             sub_144d9c130(v2);
         }
         a1->f0x918_64 = (uint64_t)v8;

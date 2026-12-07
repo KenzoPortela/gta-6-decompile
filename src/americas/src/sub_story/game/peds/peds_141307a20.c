@@ -20,7 +20,7 @@ void sub_141307a30(void *a1)
 
     v1 = sub_144db7870(a1);
     v2 = *(uint8_t *)(v1 + *(uint8_t *)&g_149fee6b8 + 192);
-    if (v2 != 255) {
+    if (__builtin_expect(!!(v2 != 255), 0)) {
         v3 = *(ptr_u *)(v1 + ((uint64_t)v2 << 3) + 16);
         if (v3 != NULL) {
             if ((uint8_t)sub_144ffb390(v3, 0, 0x7dac06da) != 0) {

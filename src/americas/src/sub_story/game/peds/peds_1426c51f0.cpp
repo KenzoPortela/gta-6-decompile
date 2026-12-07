@@ -22,7 +22,7 @@ void class_14626f1a0::vf56(struct class_1463b7370 *a2, struct s_140886cc0_0 *a3)
     }
     v2 = a2->f0x118_32;
     v3 = (uint64_t)v2 & 0x1ffff;
-    if (v3 != 0x1ffff) {
+    if (__builtin_expect(!!(v3 != 0x1ffff), 0)) {
         v4 = ((struct s_140001440_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v2 >> 17) & 0x1f) << 3))));
         if (v4 == NULL) {
             v5 = 0;

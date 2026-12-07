@@ -19,7 +19,7 @@ void class_1466a2230::vf2(void *a2)
     v2 = local_c8;
     if (v1 >= 0.0f) {
         v3 = (void *)this->f0x30_64;
-        if (v3 != NULL) {
+        if (__builtin_expect(!!(v3 != NULL), 0)) {
             v1 = as_f32(((uint32_t (*)(FD_ANYARGS))VCALL(v3, 1))(v3, &local_d8));
         }
         v4 = ((char *)((void *)this)) + 16;

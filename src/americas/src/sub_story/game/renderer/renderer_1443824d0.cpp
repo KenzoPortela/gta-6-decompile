@@ -14,7 +14,7 @@ uint64_t class_1465e61e0::vf4(void *a2)
 
     local_38 = *(uint128_t *)(((char *)((void *)this)) + 48);
     v1 = sub_144e09620(&local_38);
-    if ((uint8_t)v1 == 0) {
+    if (__builtin_expect(!!((uint8_t)v1 == 0), 1)) {
         v2 = (void *)this->f0x20_64;
         return VCALL(v2, 4)(v2, a2);
     }

@@ -13,14 +13,14 @@ struct s_1456cc1d0_0 *sub_1456cc1d0(struct s_1456cc1d0_0 *a1, struct class_14641
     uint64_t v3;
 
     v1 = (void *)a1 + 16;
-    if (a4->f0xe_8 == 1) {
+    if (__builtin_expect(!!(a4->f0xe_8 == 1), 0)) {
         sub_1405c3ca0(a2, v1);
     } else {
         *(uint128_t *)v1 = 0;
     }
     v2 = a4->f0x4_f32;
     a1->f0x20_32 = v2 > 0.0f ? (uint32_t)f32_to_i64_trunc(v2 * 1000.0f) + *(uint32_u *)&g_14abbef40 : 0xffffffff;
-    if (a3 != NULL) {
+    if (__builtin_expect(!!(a3 != NULL), 0)) {
         v3 = sub_145310f90(a3->f0x108_64, a3->f0x110_64);
     } else {
         v3 = 0xffffffffffffffff;

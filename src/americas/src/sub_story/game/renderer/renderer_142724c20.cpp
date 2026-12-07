@@ -37,7 +37,7 @@ struct class_1462e3f50 *class_1462e3f50::ctor()
         v2 = v2 + 168;
     } while (v2 != 0xa890);
     v4 = self->f0x592_16;
-    if (v4 != 0) {
+    if (__builtin_expect(!!(v4 != 0), 0)) {
         v5 = (uint64_t)v4 * 168;
         v6 = 0;
         for (;;) {
@@ -108,7 +108,7 @@ void class_1462e3f50::sub_142724ee0()
 {
     struct class_146194cc0 *v1;
 
-    if (this->f0x10f0_64 == 0) {
+    if (__builtin_expect(!!(this->f0x10f0_64 == 0), 0)) {
         this->f0x10f0_64 = 0;
         sub_145ebaf70(this, ((char *)((void *)this)) + 4336);
         this->f0x10e8_64 = (uint64_t)this;

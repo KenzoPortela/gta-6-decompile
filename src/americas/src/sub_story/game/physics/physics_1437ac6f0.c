@@ -18,7 +18,7 @@ __regs_t sub_1437ac6f0(uint32_t a1)
     void *v5;
 
     v1 = (struct s_1437ac6f0_32 *)sub_144d9f7c0(a1);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         return __regs(  (uint64_t)v1,   xmm0);
     }
     v2 = (struct s_1437ac6f0_33 *)v1->f0x6e68_64;

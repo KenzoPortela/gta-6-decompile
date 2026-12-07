@@ -30,14 +30,14 @@ struct class_146401f40 *class_146401f40::deleting_dtor(uint32_t a2)
 
     this->vt = ((struct class_146401f40_vtbl *)((void *)&g_146401f40));
     v1 = (struct s_145974510_32 *)this->f0x128_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v2 = atomic_add32((uint64_t)&v1->f0x10_32, 0xffffffff);
         if (v2 == 1) {
             VCALL(v1, 0)(v1, 1);
         }
     }
     v3 = (struct s_145974510_33 *)this->f0x120_64;
-    if (v3 != NULL) {
+    if (__builtin_expect(!!(v3 != NULL), 0)) {
         v4 = atomic_add32((uint64_t)&v3->f0x10_32, 0xffffffff);
         if (v4 == 1) {
             VCALL(v3, 0)(v3, 1);
@@ -65,13 +65,13 @@ void class_146698410::dtor()
     uint64_t v1, v2;
 
     this->vt = ((struct class_146698410_vtbl *)((void *)&g_146698410));
-    if (this->f0xa2_16 != 0) {
+    if (__builtin_expect(!!(this->f0xa2_16 != 0), 0)) {
         v1 = this->f0x98_64;
         if (v1 != 0) {
             sub_144d9c130(v1);
         }
     }
-    if (this->f0x92_16 != 0) {
+    if (__builtin_expect(!!(this->f0x92_16 != 0), 0)) {
         v2 = this->f0x88_64;
         if (v2 != 0) {
             sub_144d9c130(v2);

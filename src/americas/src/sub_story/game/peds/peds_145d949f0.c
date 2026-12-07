@@ -19,7 +19,7 @@ uint64_t sub_145d949f0(uint32_t a1)
         }
     }
     v3 = (struct s_145d949f0_34 *)sub_144eda700(*(uint32_u *)(*(uint64_u *)&g_14ab56e38 + 156));
-    if (v3 == NULL) {
+    if (__builtin_expect(!!(v3 == NULL), 0)) {
         return 0;
     }
     return v3->f0x10868_64;

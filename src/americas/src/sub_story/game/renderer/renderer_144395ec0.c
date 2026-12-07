@@ -32,7 +32,7 @@ void sub_144395ec0(struct s_144395ec0_0 *a1)
     struct s_144395ec0_37 *v47;
 
     v1 = a1->f0x4c_32;
-    if (a1->f0x5c_32 >= v1) {
+    if (__builtin_expect(!!(a1->f0x5c_32 >= v1), 1)) {
         v2 = v1;
     } else if (a1->f0x58_32 < v1) {
         sub_145791040((void *)a1 + 88, v1);
@@ -60,7 +60,7 @@ void sub_144395ec0(struct s_144395ec0_0 *a1)
             *(ptr_u *)(a1->f0x60_64 + v8) = v7;
             v6 = v6 + 1;
         } while (v6 < a1->f0x4c_32);
-        if (a1->f0x3c_32 < v3) {
+        if (__builtin_expect(!!(a1->f0x3c_32 < v3), 0)) {
             if (a1->f0x38_32 < v3) {
                 sub_145791040((void *)a1 + 56, v3);
             }
@@ -89,7 +89,7 @@ void sub_144395ec0(struct s_144395ec0_0 *a1)
     }
     sub_1443962c0(a1);
     v15 = a1->f0x1c_32;
-    if (a1->f0x2c_32 >= v15) {
+    if (__builtin_expect(!!(a1->f0x2c_32 >= v15), 1)) {
         v16 = v15;
     } else if (a1->f0x28_32 < v15) {
         sub_145791040((void *)a1 + 40, v15);
@@ -117,7 +117,7 @@ void sub_144395ec0(struct s_144395ec0_0 *a1)
             *(ptr_u *)(a1->f0x30_64 + v22) = v21;
             v20 = v20 + 1;
         } while (v20 < a1->f0x1c_32);
-        if (a1->f0xc_32 < v17) {
+        if (__builtin_expect(!!(a1->f0xc_32 < v17), 0)) {
             if (a1->f0x8_32 < v17) {
                 sub_145791040((void *)a1 + 8, v17);
             }
@@ -160,7 +160,7 @@ void sub_144395ec0(struct s_144395ec0_0 *a1)
     if (v17 > v29) {
         v31 = a1->f0xb0_64;
         v32 = sub_144d9c140(4, (int64_t)(int32_t)v17 << 3);
-        if (v31 != 0) {
+        if (__builtin_expect(!!(v31 != 0), 0)) {
             sub_144d9c130(v31);
         }
         a1->f0xba_16 = v17;
@@ -249,7 +249,7 @@ void sub_1443962c0(struct s_1443962c0_0 *a1)
     uint64_t local_70;
 
     v1 = a1->f0x6c_32;
-    if (a1->f0x7c_32 >= v1) {
+    if (__builtin_expect(!!(a1->f0x7c_32 >= v1), 1)) {
         v2 = v1;
     } else if (a1->f0x78_32 < v1) {
         sub_145791040((void *)a1 + 120, v1);
@@ -273,8 +273,8 @@ void sub_1443962c0(struct s_1443962c0_0 *a1)
         if ((uint8_t)sub_145b26c40(*(uint64_u *)(v5 + v6), v4) == 0) goto continue_b56;
         *(ptr_u *)(a1->f0x80_64 + v6) = v4;
         v7 = v4->f0x0_32;
-        v8 = (void *)v4->f0x8_64;
         v9 = v7 << 4;
+        v8 = (void *)v4->f0x8_64;
         if (v9 == 0) {
             v10 = 0;
         } else {

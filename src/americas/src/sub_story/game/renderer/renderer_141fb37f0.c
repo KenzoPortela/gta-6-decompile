@@ -24,7 +24,7 @@ int8_t sub_141fb37f0(void *a1, void *a2)
     sub_144dc3790(&local_98, &local_58);
     v3 = v_fsub32x4(local_48, local_58);
     v4 = v_fmul32x4(v3, v3);
-    if (156.25f > as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v4, v4, 0, 2, 4, 6), v_shuffle32x4(v4, v4, 1, 3, 5, 7)))) {
+    if (__builtin_expect(!!(156.25f > as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v4, v4, 0, 2, 4, 6), v_shuffle32x4(v4, v4, 1, 3, 5, 7)))), 0)) {
         local_a8 = v1;
         sub_144dc3790(&local_a8, local_68);
         v5 = *(float_u *)&local_68[8];

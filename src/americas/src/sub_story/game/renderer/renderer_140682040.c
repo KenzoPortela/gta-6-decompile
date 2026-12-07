@@ -6,7 +6,7 @@
 int32_t sub_140682040(struct s_140682040_0 *a1, uint32_t a2)
 {
     uint64_t v1, v5;
-    uint16_t v2;
+    int16_t v2;
     void *v3, *v4;
 
     v1 = sub_140494d20(a1, a2);

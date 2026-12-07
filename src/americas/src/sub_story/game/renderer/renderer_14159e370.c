@@ -11,7 +11,7 @@ int8_t sub_14159e370(struct s_14159e370_0 *a1, struct s_14159e370_1 *a2)
     uint8_t v2;
     struct s_14159e370_32 *v3;
 
-    if ((a1->f0x10_8 & 8) != 0) {
+    if (__builtin_expect(!!((a1->f0x10_8 & 8) != 0), 0)) {
         v1 = a1->f0x2298_64;
         v2 = (v1 == a1->f0x2290_64) & (v1 != 0);
     } else {

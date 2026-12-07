@@ -92,7 +92,7 @@ struct s_1455eafc0_0 *sub_1455eafc0(struct s_1455eafc0_0 *a1)
         if (v5 == 1) {
             VCALL(v4, 0)(v4, v2, v3);
             v6 = atomic_add32((uint64_t)&v4->f0xc_32, 0xffffffff);
-            if (v6 == 1) {
+            if (__builtin_expect(!!(v6 == 1), 0)) {
                 VCALL(v4, 1)(v4);
             }
         }
@@ -103,7 +103,7 @@ struct s_1455eafc0_0 *sub_1455eafc0(struct s_1455eafc0_0 *a1)
         if (v8 == 1) {
             v7->vt->vf0(v7);
             v9 = atomic_add32((uint64_t)&v7->f0xc_32, 0xffffffff);
-            if (v9 == 1) {
+            if (__builtin_expect(!!(v9 == 1), 0)) {
                 v7->vt->vf1(v7);
             }
         }

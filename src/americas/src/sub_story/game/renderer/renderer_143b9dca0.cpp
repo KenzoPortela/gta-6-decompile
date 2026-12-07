@@ -28,7 +28,7 @@ int32_t class_146533dc0::vf4()
         return 0;
     }
     v4 = v3->f0x15c_f32;
-    if (v4 != -1.0f && v4 >= this->f0x8_f32) {
+    if (__builtin_expect(!!(v4 != -1.0f && v4 >= this->f0x8_f32), 0)) {
         v5 = this->f0xc_f32 >= v4;
     } else {
         v5 = 0;

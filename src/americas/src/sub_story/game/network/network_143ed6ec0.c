@@ -9,7 +9,7 @@ void *sub_143ed6ec0(struct s_143ed6ec0_0 *a1)
     void *v2;
     uint64_t local_18;
 
-    if ((int32_t)a1->f0x10_32 < 0) {
+    if (__builtin_expect(!!((int32_t)a1->f0x10_32 < 0), 0)) {
         *(uint64_u *)a1->f0x0_64 = 0x972f65b47fa3c102;
     }
     v1 = (struct s_143ed6ec0_32 *)a1->f0x0_64;

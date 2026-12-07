@@ -31,7 +31,7 @@ uint64_t sub_1414bc2f0(struct s_1414bc2f0_0 *a1)
     a1->f0xc_64 = 0xbf80000000000000;
     sub_140c41c80((void *)a1 + 20);
     v1 = a1->f0x28_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         v2 = v1;
         a1->f0x2c_32 = 0;
         return v2;

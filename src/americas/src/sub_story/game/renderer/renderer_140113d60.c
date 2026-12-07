@@ -6,10 +6,10 @@
 
 int8_t sub_140113d60(struct s_140113d60_0 *a1, uint64_t a2, void *a3, uint32_t a4)
 {
-    uint16_t v1, v7, v10;
+    int16_t v1, v7, v10;
     uint32_t v2;
     uint64_t v3, v8, v9, v12;
-    int32_t v4;
+    uint32_t v4;
     void *v5, *v11;
     struct s_140113d60_32 *v6;
     uint8_t v13;

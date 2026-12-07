@@ -27,7 +27,7 @@ void sub_14546d7b0(void)
     v1 = *(uint32_u *)&g_14a1f22a0;
     v2 = *(ptr_u *)&g_14a1f22a8;
     v3 = v1 << 4;
-    if (v3 == 0) {
+    if (__builtin_expect(!!(v3 == 0), 0)) {
         v4 = 0;
     } else {
         v4 = 0;
@@ -65,8 +65,8 @@ void sub_14546d7b0(void)
                     v17 = (uint32_t)sub_145024890(v11, *(uint64_u *)&g_14a1e9db0, v15->f0x0_32) != -1;
                     v15->f0x4_8 = v17;
                     v15->f0x5_8 = 1;
-                    v15 = (void *)v15 + 8;
                     v18 = (uint8_t)r15 & v17;
+                    v15 = (void *)v15 + 8;
                     r15 = (r15 & 0xffffffffffffff00) | v18;
                     *(uint8_t *)v13 = v18;
                 } while (v15 != v16);
@@ -118,7 +118,7 @@ void sub_14546d7b0(void)
                     v35 = v22 + 1;
                     for (;;) {
                         if (v35 >= v21) {
-                            if (v35 == v21) {
+                            if (__builtin_expect(!!(v35 == v21), 1)) {
                                 v35 = v21;
                                 break;
                             }
@@ -132,13 +132,13 @@ void sub_14546d7b0(void)
             }
             v36 = *(uint32_u *)local_60;
             v11 = *(uint32_u *)local_70;
-            if (v36 == v3) {
+            if (__builtin_expect(!!(v36 == v3), 0)) {
                 v37 = v3;
                 goto continue_b31;
             }
             v37 = v36 + 1;
             for (;;) {
-                if (v37 >= v3) {
+                if (__builtin_expect(!!(v37 >= v3), 0)) {
                     if (v37 == v3) {
                         v37 = v3;
                         break;
@@ -154,7 +154,7 @@ void sub_14546d7b0(void)
     v38 = *(uint32_u *)&g_14a1f2290;
     v39 = *(ptr_u *)&g_14a1f2298;
     v40 = v38 << 4;
-    if (v40 == 0) {
+    if (__builtin_expect(!!(v40 == 0), 1)) {
         v41 = 0;
     } else {
         v41 = 0;
@@ -192,8 +192,8 @@ void sub_14546d7b0(void)
                 v52 = (uint32_t)sub_145024890(v45, *(uint64_u *)&g_14a1e9db0, v50->f0x0_32) != -1;
                 v50->f0x4_8 = v52;
                 v50->f0x5_8 = 1;
-                v50 = (void *)v50 + 8;
                 v53 = (uint8_t)r15 & v52;
+                v50 = (void *)v50 + 8;
                 r15 = (r15 & 0xffffffffffffff00) | v53;
                 *(uint8_t *)v48 = v53;
             } while (v50 != v51);

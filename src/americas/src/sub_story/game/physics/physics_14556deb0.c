@@ -32,7 +32,7 @@ void sub_14556deb0(struct s_14556deb0_0 *a1)
         if (v4 != 0) {
             v5 = 0;
             do {
-                if ((*(uint8_t *)((void *)v1 + (v5 << 2) + 445) & 2) != 0) {
+                if (__builtin_expect(!!((*(uint8_t *)((void *)v1 + (v5 << 2) + 445) & 2) != 0), 0)) {
                     sub_144e74b90(*(uint64_u *)((void *)v1 + (v5 << 3) + 160), (rdx & 0xffffffffffffff00) | 9, (r8 & 0xffffffffffffff00) | 255);
                     rdx = __clobbered_rdx;
                     r8 = __clobbered_r8;
@@ -57,7 +57,7 @@ void sub_14556deb0(struct s_14556deb0_0 *a1)
         }
     }
     v9 = (struct s_14556deb0_33 *)a1->f0x118_64;
-    if (v9 == NULL) {
+    if (__builtin_expect(!!(v9 == NULL), 1)) {
         return;
     }
     for (;;) {

@@ -14,7 +14,7 @@ uint64_t sub_1419f2290(void *a1)
     v1 = *(uint64_u *)&g_14abce178;
     v2 = *(ptr_u *)*(uint64_u *)a1;
     local_8 = (uint64_t)v2;
-    if (((v1 + 0x1fffff >= (uint64_t)v2) & (v1 <= (uint64_t)v2)) == 1) {
+    if (__builtin_expect(!!(((v1 + 0x1fffff >= (uint64_t)v2) & (v1 <= (uint64_t)v2)) == 1), 0)) {
         v3 = *(uint64_u *)&g_14abce1e8;
         v4 = (uint64_t)&local_8 - v3;
         if (((v4 > 0xffffff) | ((uint64_t)&local_8 < v3)) == 0) {

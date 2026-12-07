@@ -15,7 +15,7 @@ void class_1465c8b40::vf6()
     struct s_140509850_0 *v7;
 
     v1 = this->f0x30_32;
-    if (v1 == 0x1ffff) {
+    if (__builtin_expect(!!(v1 == 0x1ffff), 1)) {
         return;
     }
     v2 = ((struct s_140001440_34 *)(*(ptr_u *)&g_14a9b3f48));

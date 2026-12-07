@@ -40,7 +40,7 @@ void sub_1443729d0(struct s_1443729d0_0 *a1, struct s_1443729d0_1 *a2)
     struct s_1443729d0_32 *v16;
 
     v1 = a1->f0x7c_32;
-    if (v1 != a1->f0x78_32) {
+    if (__builtin_expect(!!(v1 != a1->f0x78_32), 1)) {
         v2 = v1;
         v3 = a1->f0x80_64;
     } else {
@@ -65,7 +65,7 @@ void sub_1443729d0(struct s_1443729d0_0 *a1, struct s_1443729d0_1 *a2)
                 v12 = *(ptr_u *)(v6 + v11);
                 if (v12 == NULL) goto continue_b22;
                 v13 = atomic_add32((uint64_t)&v12->f0x10_32, 0xffffffff);
-                if (v13 == 1) {
+                if (__builtin_expect(!!(v13 == 1), 0)) {
                     VCALL(v12, 0)(v12, 1);
                 }
             continue_b22:

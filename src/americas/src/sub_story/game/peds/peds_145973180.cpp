@@ -17,7 +17,7 @@ uint64_t sub_145973190(struct class_146310820 *a1)
     struct class_14630fc60 *v1;
 
     v1 = (struct class_14630fc60 *)a1->f0xf0_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v1 = (struct class_14630fc60 *)sub_144f97130(64);
         if (v1 != NULL) {
             ((struct class_14630fc60 *)(v1))->ctor();

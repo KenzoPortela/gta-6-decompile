@@ -9,7 +9,7 @@ void sub_1416ae6c0(struct s_1416ae6c0_0 *a1)
     uint64_t v2, v3, v4;
 
     v1 = (struct s_1416ae6c0_32 *)a1->f0x18_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v1->f0x1c_32 = 0;
         v2 = v1->f0x20_64;
         if (v2 != 0) {

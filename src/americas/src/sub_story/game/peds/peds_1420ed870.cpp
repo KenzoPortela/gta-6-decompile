@@ -16,7 +16,7 @@ int32_t class_146601970::vf4(struct s_14004dc20_0 *a2)
     struct s_1420ed870_33 *v3, *v4;
 
     v1 = (struct s_1420ed870_32 *)sub_144e6ea20(a2, this->f0x10_32);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = 0;
     } else {
         v3 = (struct s_1420ed870_33 *)sub_1454b9f30(v1->f0x9c_32);

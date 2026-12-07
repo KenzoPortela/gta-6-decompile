@@ -38,7 +38,7 @@ int32_t sub_141c294f0(uint64_t a1, void *a2)
     v5 = *(ptr_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5232);
     local_20 = local_28 | 0x100000000000000;
     v6 = (uint32_t)sub_1418681e0((void *)v5 + 5512, &local_20, 1);
-    if (v6 == v5->f0x1598_32) {
+    if (__builtin_expect(!!(v6 == v5->f0x1598_32), 1)) {
         __trap("bp");
     }
     return (v6 << 4) | (v5->f0x17d0_32 << 28) | 0x80000000;

@@ -18,7 +18,7 @@ void sub_141832460(void *a1, uint32_t a2, void *a3, void *a4, uint64_t a5)
         return;
     }
     v4 = v3->f0x16f0_32;
-    if (v4 > -668482598) {
+    if (__builtin_expect(!!(v4 > -668482598), 0)) {
         if (v4 != -530524 && v4 != -668482597) {
             return;
         }

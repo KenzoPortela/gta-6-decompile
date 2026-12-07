@@ -14,7 +14,7 @@ void sub_144352300(uint64_t a1, struct s_144352300_1 *a2)
     ((struct class_1465e5a20 *)((struct class_1465e5a20 *)((uint64_t)a2 + 32)))->dtor();
     v1 = (void *)a2->f0x18_64;
     v2 = a2->f0x14_32;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         v3 = (uint64_t)v2 * 48;
         do {
             VCALL(v1, 0)(v1, 0);
@@ -24,7 +24,7 @@ void sub_144352300(uint64_t a1, struct s_144352300_1 *a2)
         v1 = (void *)a2->f0x18_64;
     }
     a2->f0x14_32 = 0;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_144d9c130(((uint64_t)(v1)));
     }
     a2->f0x10_32 = 0;

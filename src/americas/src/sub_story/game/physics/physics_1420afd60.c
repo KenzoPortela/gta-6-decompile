@@ -15,7 +15,7 @@ void sub_1420afd60(uint64_t a1, void *a2)
         return;
     }
     v1 = sub_144fca250(sub_145073c10());
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         v1 = sub_140d9b440(sub_145073c10());
         if (v1 == 0) {
             return;

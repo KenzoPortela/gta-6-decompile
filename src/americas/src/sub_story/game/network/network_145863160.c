@@ -17,7 +17,7 @@ int32_t sub_145863170(struct s_145863170_0 *a1)
 
     v1 = a1->f0x8_32;
     v2 = (uint32_t)sub_1456c3500(v1);
-    if (v2 != 2) {
+    if (__builtin_expect(!!(v2 != 2), 0)) {
         if (v2 != 1) {
             v3 = 12;
         } else {

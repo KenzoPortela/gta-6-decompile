@@ -45,7 +45,7 @@ void sub_14572cdc0(struct s_14572cdc0_0 *a1)
 
     v1 = ((struct s_1401bd830_32 *)(*(ptr_u *)&g_14a9b33c0));
     v2 = v1->f0x10_64 & a1->f0x70_64;
-    if (v2 >= v1->f0x18_32) {
+    if (__builtin_expect(!!(v2 >= v1->f0x18_32), 0)) {
         v2 = 0;
     }
     v3 = (struct s_14572cdc0_33 *)sub_14572ce90(*(uint32_u *)(v1->f0x20_64 + v1->f0x1c_32 * v2 + 64));

@@ -41,10 +41,10 @@ uint64_t sub_1412e5060(struct s_1412e5060_0 *a1, struct class_146622660 *a2)
     ((struct class_146622660 *)(a2))->sub_1412e5860(v1);
     *(uint32_u *)local_58 = 0xffffffff;
     *(uint8_t *)&local_58[4] = 1;
-    if (*(uint16_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 4840) == 0) {
+    if (__builtin_expect(!!(*(uint16_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 4840) == 0), 0)) {
         v2 = *(uint64_u *)*(uint64_t __seg_gs *)0x58 + 4976;
         v3 = *(uint16_u *)v2;
-        if (v3 == 0) {
+        if (__builtin_expect(!!(v3 == 0), 0)) {
             sub_1400716e0(((struct s_1400716e0_0 *)(&g_14a95deb8)));
             v4 = *(uint16_u *)v2;
         } else {
@@ -52,7 +52,7 @@ uint64_t sub_1412e5060(struct s_1412e5060_0 *a1, struct class_146622660 *a2)
         }
         *(uint16_u *)v2 = v4 + 1;
         v5 = (struct s_1412e5060_34 *)a1->f0x38_64;
-        if (v5 != NULL) {
+        if (__builtin_expect(!!(v5 != NULL), 0)) {
             v6 = (void *)*(uint64_t __seg_gs *)0x58;
             v7 = *(uint64_u *)v6 + 4842;
             v8 = ((struct s_140003a10_33 *)(*(ptr_u *)(((char *)(v6)) + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3))));
@@ -145,7 +145,7 @@ uint64_t sub_1412e5280(void *a1)
 struct class_146622660 *class_146622660::deleting_dtor(uint32_t a2)
 {
     this->dtor();
-    if (a2 != 0) {
+    if (__builtin_expect(!!(a2 != 0), 0)) {
         ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 0);
     }
     return this;
@@ -154,7 +154,7 @@ struct class_146622660 *class_146622660::deleting_dtor(uint32_t a2)
 struct class_14667ad00 *class_14667ad00::deleting_dtor(uint32_t a2)
 {
     this->dtor();
-    if (a2 != 0) {
+    if (__builtin_expect(!!(a2 != 0), 0)) {
         ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 112);
     }
     return this;
@@ -258,7 +258,7 @@ void class_14667ad00::dtor()
             if (v22 == 2) {
                 v23 = (uint32_t)(uint64_t)v21 - v18->f0x278_32;
                 v24 = v18->f0x284_32;
-                if ((v18->f0x280_32 - 1) * v24 < v23) {
+                if (__builtin_expect(!!((v18->f0x280_32 - 1) * v24 < v23), 1)) {
                     VCALL(v21, 0)(v21, 1);
                 } else if (v23 % v24 != 0) {
                     VCALL(v21, 0)(v21, 1);
@@ -408,7 +408,7 @@ void class_146622660::sub_1412e5860(struct class_146622660 *a2)
     *(v256_u *)v8 = v9;
     *(v256_u *)v6 = v7;
     v10 = a2->f0x26e_8;
-    if (v5 != 0) {
+    if (__builtin_expect(!!(v5 != 0), 0)) {
         if ((v10 & 2) == 0) {
             this->vt->vf25(this, trunc128_256(v9));
             v11 = (void *)this->f0x310_64;

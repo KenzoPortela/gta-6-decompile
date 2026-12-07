@@ -7,7 +7,7 @@
 uint128_t class_14667cf40::vf16(void *a2)
 {
     uint128_t v1, v4, v6, v8, v10, v13, v15, v17;
-    uint32_t v2;
+    int32_t v2;
     void *v3, *v5, *v7, *v9, *v11, *v12, *v14, *v16;
     uint128_t local_38;
     uint128_t local_28;

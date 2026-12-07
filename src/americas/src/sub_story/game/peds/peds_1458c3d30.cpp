@@ -38,7 +38,7 @@ uint64_t class_1461b6a70::sub_1458c3d90(uint64_t x1)
     uint64_t v2;
 
     v1 = (struct s_144dda200_0 *)this->f0x48_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v2 = sub_144dda200(v1);
         if ((uint8_t)v2 == 0) {
             return v2;

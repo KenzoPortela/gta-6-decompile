@@ -44,7 +44,7 @@ uint64_t sub_144372bb0(struct class_1463d19b0 *a1, struct s_144372cd0_1 *a2, uin
     }
     v6 = ((char *)((void *)a1)) + 24;
     v7 = (struct class_1465e3ff8 *)sub_144e96700(((struct s_141035750_0 *)(&g_149aaef60)));
-    if (v7 == NULL) {
+    if (__builtin_expect(!!(v7 == NULL), 0)) {
         v7 = (struct class_1465e3ff8 *)sub_144fac3c0(((struct class_1461ecb50 *)(sub_144fc99c0(0, 0))), 96, 16);
         if (v7 != NULL) {
             ((struct class_1465e3ff8 *)(v7))->ctor(a2, a3, a4);
@@ -83,7 +83,7 @@ struct class_1465e3ff8 *class_1465e3ff8::ctor(struct s_140003340_34 *a2, uint32_
     *(uint128_t *)(((char *)((void *)this)) + 48) = *(uint128_t *)&g_149aaefa0;
     this->f0x40_64 = 0;
     v2 = (struct s_144372d80_0 *)sub_144e96700(((struct s_141035750_0 *)(&g_149aaef78)));
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 0)) {
         v2 = (struct s_144372d80_0 *)sub_144fac3c0(((struct class_1461ecb50 *)(sub_144fc99c0(0, 0))), 80, 16);
         if (v2 != NULL) {
             sub_144372d80(v2, a3, a4);
@@ -99,7 +99,7 @@ struct class_1465e3ff8 *class_1465e3ff8::ctor(struct s_140003340_34 *a2, uint32_
 struct s_144372d80_0 *sub_144372d80(struct s_144372d80_0 *a1, uint32_t a2, struct s_144372d80_2 *a3)
 {
     void *v1, *v3, *v4;
-    uint32_t v2;
+    int32_t v2;
     uint64_t v5;
 
     v1 = ((char *)((void *)a1)) + 16;

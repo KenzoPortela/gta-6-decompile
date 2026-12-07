@@ -18,8 +18,8 @@ struct s_141def900_0 *sub_141def900(struct s_141def900_0 *a1, void *a2)
         v2 = *(uint32_u *)a2;
         v3 = v1 - 1;
         v4 = ((v2 >> 16) ^ v2) * 0x85ebca6b;
-        v5 = ((v4 >> 13) ^ v4) * 0xc2b2ae35;
         v6 = *(uint64_u *)&g_149df7270;
+        v5 = ((v4 >> 13) ^ v4) * 0xc2b2ae35;
         v7 = ((v5 >> 16) ^ v5) & v3;
         v8 = (void *)(v6 + (v7 << 3));
         v9 = *(uint32_u *)v8;
@@ -59,7 +59,7 @@ struct s_141def900_0 *sub_141def900(struct s_141def900_0 *a1, void *a2)
             }
         }
     L_b12:
-        if (v1 == (uint32_t)v7) {
+        if (__builtin_expect(!!(v1 == (uint32_t)v7), 1)) {
             v15 = v1;
             v12 = 0;
             v7 = v15;
@@ -92,7 +92,7 @@ break_b10:
 void sub_141defa40(uint32_t a1)
 {
     void *v1, *v23, *v24, *v31, *v32;
-    uint32_t v2, v3, v25, v27, v28, v29;
+    int32_t v2, v3, v25, v27, v28, v29;
     uint64_t v4, v6, v11, v14, v15, v17, v19, v20, v26, v30;
     uint128_t v5, v9;
     v256_t v7, v8, v10, v12, v13, v16, v18, v21, v22;

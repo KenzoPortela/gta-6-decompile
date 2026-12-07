@@ -7,7 +7,7 @@
 
 uint64_t sub_1441c3f60(void)
 {
-    if (*(int32_u *)&g_1499ff968 > *(int32_u *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 4)) {
+    if (__builtin_expect(!!(*(int32_u *)&g_1499ff968 > *(int32_u *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 4)), 0)) {
         sub_1455db8cc(&g_1499ff968);
         if (*(uint32_u *)&g_1499ff968 == -1) {
             *(ptr_u *)&g_1499ff958 = (void *)&g_1499ff960;

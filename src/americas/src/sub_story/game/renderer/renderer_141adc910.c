@@ -9,10 +9,10 @@ struct s_141adc910_0 *sub_141adc910(struct s_141adc910_0 *a1, uint32_t a2)
     uint64_t v3;
     uint32_t v4;
 
-    *(uint128_u *)&a1->f0x8_64 = 0;
     a1->f0x0_32 = 0;
-    a1->f0x4_16 = 0xffff;
+    *(uint128_u *)&a1->f0x8_64 = 0;
     a1->f0x6_16 = 0;
+    a1->f0x4_16 = 0xffff;
     v1 = (void *)sub_144d9c140(16, (uint64_t)a2 * 688);
     a1->f0x8_64 = (uint64_t)v1;
     a1->f0x10_32 = a2;
@@ -20,7 +20,7 @@ struct s_141adc910_0 *sub_141adc910(struct s_141adc910_0 *a1, uint32_t a2)
     a1->f0x0_32 = 0;
     a1->f0x4_16 = 0;
     a1->f0x6_16 = a2;
-    if (a2 < 2) {
+    if (__builtin_expect(!!(a2 < 2), 0)) {
         v2 = v1;
     } else {
         v3 = (__clobbered_rdx & 0xffffffffffff0000) | 2;

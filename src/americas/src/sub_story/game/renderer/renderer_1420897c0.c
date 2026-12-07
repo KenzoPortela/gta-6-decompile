@@ -14,7 +14,7 @@ int8_t sub_1420897c0(uint64_t a1)
     uint64_t v4, v5;
 
     v1 = (struct s_1420897c0_32 *)sub_144da10f0(*(uint32_u *)((a1 & 0xfffffffffffffff0) + 156));
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = 0;
     } else {
         v3 = (struct s_144f3ea40_0 *)v1->f0x668_64;

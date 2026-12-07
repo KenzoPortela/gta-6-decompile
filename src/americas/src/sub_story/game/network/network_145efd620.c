@@ -13,7 +13,7 @@ void sub_145efd620(struct s_145efd620_0 *a1, struct s_145efd620_1 *a2)
 
     v1 = a1->f0x8_16;
     v2 = a2->f0x8_16;
-    if (v1 != v2) {
+    if (__builtin_expect(!!(v1 != v2), 0)) {
         a1->f0x8_16 = v2;
         a1->f0xa_16 = v2;
         if (v2 == 0) {

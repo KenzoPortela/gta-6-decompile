@@ -20,7 +20,7 @@ struct class_1465b9bf0 *class_1465b9bf0::deleting_dtor(uint32_t a2)
     if (a2 != 0) {
         v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_149e38458));
         sub_1455060a0(v1, this);
-        if (v1->f0x18_64 != 0) {
+        if (__builtin_expect(!!(v1->f0x18_64 != 0), 0)) {
             sub_140189080(v1, this);
         }
     }

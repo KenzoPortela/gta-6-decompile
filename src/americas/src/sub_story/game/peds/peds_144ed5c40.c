@@ -10,7 +10,7 @@ void *sub_144ed5c40(int32_t a1, uint64_t a2, int32_t a3)
     void *v2;
 
     v1 = (struct s_144ed5c40_32 *)sub_144ed5c60((uint32_t)a1, a2, (uint32_t)a3);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = NULL;
     } else {
         v2 = (void *)v1->f0x8_64;

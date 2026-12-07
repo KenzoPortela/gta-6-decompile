@@ -18,7 +18,7 @@ void *sub_14202a5f0(uint32_t a1)
         return NULL;
     }
     v2 = (struct s_14202a5f0_33 *)v1->f0x10c8_64;
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 0)) {
         v3 = v2->f0x14f0_32;
         v4 = (uint64_t)v3 & 0x1ffff;
         if (v4 != 0x1ffff) {

@@ -13,7 +13,7 @@ struct class_14632c970 *sub_142ae5320(void)
     struct class_14632c970 *v1;
 
     v1 = (struct class_14632c970 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(112, 16);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         ((struct class_146323eb0 *)((struct class_146323eb0 *)v1))->ctor();
         v1->vt = ((struct class_14632c970_vtbl *)((void *)&g_14632c970));
         ((struct class_146323190 *)((struct class_146323190 *)((uint64_t)v1 + 48)))->ctor();
@@ -23,7 +23,7 @@ struct class_14632c970 *sub_142ae5320(void)
 
 void sub_142ae5370(uint64_t a1, struct class_14632c970 *a2)
 {
-    if (a2 != NULL) {
+    if (__builtin_expect(!!(a2 != NULL), 0)) {
         ((struct class_146323eb0 *)((struct class_146323eb0 *)a2))->ctor();
         a2->vt = ((struct class_14632c970_vtbl *)((void *)&g_14632c970));
         ((struct class_146323190 *)((struct class_146323190 *)((uint64_t)a2 + 48)))->ctor(); return;

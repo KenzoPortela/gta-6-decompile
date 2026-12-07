@@ -24,7 +24,7 @@ int8_t sub_14526e570(struct s_14526e570_0 *a1)
     v3 = sub_144fb79a0(a1);
     if ((uint8_t)v3 != 0 && (~a1->f0x255_8 & 0x22) == 0) {
         v4 = a1->f0x256_8;
-        if ((v4 & 1) != 0) {
+        if (__builtin_expect(!!((v4 & 1) != 0), 1)) {
             return (v4 & 2) >> 1;
         }
     }

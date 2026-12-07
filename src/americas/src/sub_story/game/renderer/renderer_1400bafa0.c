@@ -70,8 +70,8 @@ void sub_1400bafa0(uint32_t a1)
             v27 = v20 + (v26 << 4);
             *(uint32_u *)(v27 + 16) = *(uint32_u *)v13;
             v28 = v13 + 8;
-            v29 = *(uint64_u *)v28;
             *(uint64_u *)v28 = 0;
+            v29 = *(uint64_u *)v28;
             *(uint64_u *)(v27 + 24) = v29;
             *(uint8_t *)v11 = 128;
             v30 = *(uint64_u *)v28;

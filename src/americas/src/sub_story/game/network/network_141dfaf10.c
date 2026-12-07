@@ -23,7 +23,7 @@ void sub_141dfaf10(int32_t a1, uint32_t a2)
     v3 = (v1 << 5) + (v1 << 6);
     v4 = sub_144d9c140(16, v3);
     v5 = a2;
-    if (a2 != 0) {
+    if (__builtin_expect(!!(a2 != 0), 0)) {
         v6 = v2 + 92;
         v7 = (void *)(v4 + 92);
         v8 = (void *)(v4 + 16);
@@ -36,7 +36,7 @@ void sub_141dfaf10(int32_t a1, uint32_t a2)
         local_48 = v10;
         v11 = 0;
         for (;;) {
-            if (v4 + v11 != 0) {
+            if (__builtin_expect(!!(v4 + v11 != 0), 1)) {
                 v12 = v6 + v11;
                 v13 = v7 + v11;
                 *(uint32_u *)(v13 - 92) = *(uint32_u *)(v12 - 92);
@@ -69,7 +69,7 @@ void sub_141dfaf10(int32_t a1, uint32_t a2)
             v17 = v17 - 96;
         } while (v17 != 0);
     }
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 0)) {
         sub_144d9c130(v2);
     }
     *(uint16_u *)&g_1476471d8 = a1;

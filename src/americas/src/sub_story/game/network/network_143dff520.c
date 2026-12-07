@@ -8,7 +8,7 @@ int32_t sub_143dff520(void *a1, struct s_143dff520_1 *a2)
 {
     struct s_143dff520_32 *v1;
     uint64_t v2;
-    uint32_t v3;
+    int32_t v3;
     int64_t v4;
 
     if (a2 == NULL) {

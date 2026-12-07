@@ -24,7 +24,7 @@ int32_t sub_144990bd0(struct s_144990bd0_0 *a1, uint128_t a2, uint128_t a3, floa
     v9 = v_fcmp_olt32x4(v8, 0);
     v10 = v_select32x4(v9, u128(0xbf800000bf800000, 0xbf800000bf800000), v_fcmp_une32x4(v8, 0) & u128(0x3f8000003f800000, 0x3f8000003f800000));
     v11 = as_f32((uint32_t)v_shuffle32x4(v10, v10, 1, 1, 3, 3));
-    if (!f32_lessgreater(as_f32((uint32_t)v10), v11)) {
+    if (__builtin_expect(!!(!f32_lessgreater(as_f32((uint32_t)v10), v11)), 0)) {
         if (!f32_unordered(as_f32((uint32_t)v10), v11)) {
             v12 = as_f32((uint32_t)v8);
             v13 = 0;
@@ -51,7 +51,7 @@ int32_t sub_144990bd0(struct s_144990bd0_0 *a1, uint128_t a2, uint128_t a3, floa
         return v13;
     }
     v26 = (uint32_t)v_fcmp_ole32x4(v14, v8) & (uint32_t)v_fcmp_ole32x4(v8, v15);
-    if (((uint8_t)(v9 >> 32) & 1) != 0) {
+    if (__builtin_expect(!!(((uint8_t)(v9 >> 32) & 1) != 0), 0)) {
         v27 = as_f32((uint32_t)v16 ^ 0x80000000);
     } else {
         v27 = as_f32((uint32_t)v16);

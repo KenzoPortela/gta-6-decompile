@@ -61,7 +61,7 @@ int32_t sub_144eb6f00(struct s_144eb6c10_0 *a1, void *a2, void *a3, int32_t a4, 
     if ((v_fcmp_uge32x4(v_shuffle32x4(v19, v19, 0, 0, 0, 0), 0) & u128(0x8000000080000000, 0x8000000080000000)) != 0) {
         return v11;
     }
-    if (v12 == 0 || v12 == v13) {
+    if (__builtin_expect(!!(v12 == 0 || v12 == v13), 0)) {
         return 0;
     }
     *(uint32_u *)a3 = v12 - 1;

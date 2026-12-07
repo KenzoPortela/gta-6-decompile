@@ -6,7 +6,7 @@
 
 void sub_14529e560(uint64_t a1, uint64_t a2, uint64_t a3, void *a4, uint64_t a5, uint64_t a6, uint32_t a7, uint32_t a8, uint32_t a9, uint32_t a10, uint32_t a11, uint32_t a12)
 {
-    uint32_t v1, v2, v6, v7, v11, v13, v14, v18, v23, v25;
+    int32_t v1, v2, v6, v7, v11, v13, v14, v18, v23, v25;
     uint64_t v3, v4, v5, v8, v9, v10, v12, v15, v16, v17, v19, v20, v21, v22, v24, v26, v27, v28, v31,
         v32, v33, v34;
     uint128_t v29, v30;
@@ -109,7 +109,7 @@ void sub_14529e560(uint64_t a1, uint64_t a2, uint64_t a3, void *a4, uint64_t a5,
             } while (v32 < v31);
         } else {
             v31 = *(uint64_u *)&local_128[48];
-            if (v23 != 0) {
+            if (__builtin_expect(!!(v23 != 0), 0)) {
                 v34 = v31;
                 do {
                     *(uint16_u *)(*(uint64_u *)&local_128[32] + ((uint64_t)v7 << 1)) = *(uint16_u *)(*(uint64_u *)&local_128[40] + ((uint64_t)(uint32_t)v22 << 1));

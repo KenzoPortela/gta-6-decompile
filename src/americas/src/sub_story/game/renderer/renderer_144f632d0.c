@@ -18,7 +18,7 @@ void sub_144f632d0(struct s_144f632d0_0 *a1, void *a2)
     if (v2 == NULL) {
         v2 = (struct s_144f632d0_33 *)v1->f0x12d0_64;
     }
-    if (v2->f0x21_8 == 0) {
+    if (__builtin_expect(!!(v2->f0x21_8 == 0), 1)) {
         *(uint128_t *)a2 = *(uint128_t *)((void *)v1 + 4000);
         return;
     }

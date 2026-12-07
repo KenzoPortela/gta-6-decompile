@@ -309,8 +309,8 @@ void sub_142b3baa0(void *a1, uint32_t a2)
                         do {
                             v82 = ctz32(v81);
                             if (*(uint64_u *)(((char *)(v80)) + (v82 << 5)) != v74) goto continue_142b3bef4;
-                            v83 = v69 << 4;
                             v84 = v82 | (v76 << 4);
+                            v83 = v69 << 4;
                             if (v84 != v83) {
                                 v63 = local_b0;
                                 v85 = v84;
@@ -341,7 +341,7 @@ void sub_142b3baa0(void *a1, uint32_t a2)
                     v76 = (v76 + 1) & v73;
                 }
                 v92 = *(uint32_u *)&g_147bd87f4;
-                if (v92 != v69 * 1392 / 100) {
+                if (__builtin_expect(!!(v92 != v69 * 1392 / 100), 1)) {
                     v93 = ctz32(v91);
                     *(uint8_t *)(((char *)(v77)) + v93) = v75;
                     *(uint32_u *)&g_147bd87f4 = *(uint32_u *)&g_147bd87f4 + 1;
@@ -549,7 +549,7 @@ void sub_142b3c3b0(void)
     uint64_t v3, v4, v23, v24, v42, v43, v44, v45, v46, v47, v48, v49, v50, v51, v52, v53, v54, v55, v56,
         v57, v58, v59;
 
-    if ((uint8_t)sub_142b3ba90() != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_142b3ba90() != 0), 0)) {
         return;
     }
     v1 = *(uint32_u *)&g_147bd87e0;

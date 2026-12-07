@@ -15,7 +15,7 @@ void sub_1457e4a80(struct s_1457e4a80_0 *a1, struct s_1457e4a80_1 *a2)
         return;
     }
     v1 = (struct s_1457e4a80_32 *)local_18;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         if (!(v1->f0x4_f32 > a2->f0x4_f32)) {
             v1->f0x18_64 = (uint64_t)a2;
         } else {

@@ -10,7 +10,7 @@ int8_t sub_142115730(struct s_142115730_0 *a1)
     uint8_t v2;
 
     v1 = (struct s_142115730_33 *)sub_14515d910(*(uint32_u *)(a1->f0x18_64 + 156));
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = 0;
     } else {
         v2 = (int32_t)v1->f0x94_32 > 0;

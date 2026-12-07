@@ -59,7 +59,7 @@ int32_t sub_141bb5640(struct s_141bb5640_0 *a1, struct s_141bb5640_1 *a2, void *
     *(uint64_u *)&local_101[81] = 0;
     *(uint128_u *)&local_101[65] = 0;
     v15 = (void *)a1->f0x30_64;
-    if (v15 != NULL) {
+    if (__builtin_expect(!!(v15 != NULL), 0)) {
         VCALL(v15, 1)(v15, v6, local_110);
         v16 = *(uint64_u *)&local_101[73];
         if (v16 != 0) {

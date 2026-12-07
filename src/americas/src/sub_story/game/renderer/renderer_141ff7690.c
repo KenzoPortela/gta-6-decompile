@@ -17,7 +17,7 @@ void sub_141ff7690(struct s_141ff7690_0 *a1)
     a1->f0x10_32 = 0;
     v1 = a1->f0xa_16;
     v2 = (void *)a1->f0x0_64;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v3 = (uint64_t)((uint32_t)v1 << 5) * 3;
         v4 = 0;
         for (;;) {
@@ -25,7 +25,7 @@ void sub_141ff7690(struct s_141ff7690_0 *a1)
             if (v5 != NULL) {
                 v6 = (struct s_141ff7690_33 *)v5->f0x18_64;
                 v7 = atomic_add32((uint64_t)&v5->f0x10_32, 0xffffffff);
-                if (v7 == 1) {
+                if (__builtin_expect(!!(v7 == 1), 0)) {
                     VCALL(v5, 0)(v5, 1);
                 }
                 if (v6 != NULL) {
@@ -39,7 +39,7 @@ void sub_141ff7690(struct s_141ff7690_0 *a1)
             if (v3 == v4) break;
         }
     }
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 0)) {
         sub_144d9c130(v2);
     }
     a1->f0x0_64 = 0;

@@ -20,8 +20,8 @@ void *class_1465e5a50::vf3()
         local_18 = v_fmuladd32x4(v_shuffle64x2(v4, v4, 1, 3), 0x4200000042000000, v3);
         v2 = as_f32((uint32_t)sub_140899340(this->f0x8_32, ((struct s_140005a50_0 *)(&local_18))));
     }
-    v5 = this->f0x20_f32 - v2;
     this->f0x28_f32 = this->f0x28_f32 - v2;
+    v5 = this->f0x20_f32 - v2;
     this->f0x20_f32 = v5;
     return v1;
 }

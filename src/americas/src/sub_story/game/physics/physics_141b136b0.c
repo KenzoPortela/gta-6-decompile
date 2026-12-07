@@ -11,7 +11,7 @@ void sub_141b136b0(struct s_141b136b0_0 *a1, uint32_t a2)
     void *v3, *v6, *v9;
 
     v1 = a2 + a1->f0xc_32;
-    if (v1 <= a1->f0x8_32) {
+    if (__builtin_expect(!!(v1 <= a1->f0x8_32), 1)) {
         return;
     }
     v2 = (uint64_t)v1 << 5;

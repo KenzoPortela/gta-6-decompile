@@ -29,7 +29,7 @@ int8_t sub_143a12490(struct s_143a12490_0 *a1, struct s_143a12490_1 *a2)
         return 0;
     }
     v4 = v3->f0x20_64 + 31;
-    if ((uint32_t)(v4 >> 5) == 0) {
+    if (__builtin_expect(!!((uint32_t)(v4 >> 5) == 0), 0)) {
         sub_145aa2b90(a2);
         return 0;
     }

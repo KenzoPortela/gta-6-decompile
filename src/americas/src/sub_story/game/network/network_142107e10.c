@@ -10,7 +10,7 @@ int8_t class_146660100__vf74(uint64_t a1, struct s_142107e10_1 *a2)
     uint8_t v1;
     struct s_142107e10_32 *v2;
 
-    if (a2 == NULL) {
+    if (__builtin_expect(!!(a2 == NULL), 0)) {
         v1 = 0;
     } else {
         v2 = (struct s_142107e10_32 *)sub_144fa1860(a2->f0x9c_32);

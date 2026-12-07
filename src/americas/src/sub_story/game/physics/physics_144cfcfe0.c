@@ -67,9 +67,9 @@ void sub_144cfcfe0(struct s_144cfcfe0_0 *a1, struct s_144cfcfe0_1 *a2)
     v16 = v1->f0x88_32;
     *(uint128_t *)&local_238[144] = v10;
     *(uint128_t *)&local_238[240] = v6;
+    v17 = v1->f0x90_32;
     *(uint128_t *)&local_238[208] = v4;
     *(uint128_t *)&local_238[224] = v8;
-    v17 = v1->f0x90_32;
     *(uint128_t *)&local_238[128] = v13;
     v18 = (void *)a1 + 48;
     v19 = *(uint128_t *)v18;
@@ -177,7 +177,7 @@ void sub_144cfcfe0(struct s_144cfcfe0_0 *a1, struct s_144cfcfe0_1 *a2)
     v107 = v_fadd32x4(v_shuffle32x4(v106, v106, 0, 2, 4, 6), v_shuffle32x4(v106, v106, 1, 3, 5, 7));
     v108 = v1->f0x2c_32;
     *(uint128_t *)&local_238[112] = v_shuffle32x4(v108, v108, 0, 0, 0, 0);
-    if ((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(v90, v89)) & 7) == 0) {
+    if (__builtin_expect(!!((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(v90, v89)) & 7) == 0), 1)) {
         v109 = u128(0x500000005, 0x500000005);
     } else {
         v109 = v_select32x4(v99, u128(0x400000004, 0x400000004), u128(0x100000001, 0x100000001));
@@ -283,7 +283,7 @@ void sub_144cfcfe0(struct s_144cfcfe0_0 *a1, struct s_144cfcfe0_1 *a2)
     v194 = v_fcmp_ole32x4(u128(0x80000000800000, 0x80000000800000), v192) & v_fmul32x4(v_fmuladd32x4(v_fmuladd32x4(u128(0xbf000000bf000000, 0xbf000000bf000000), v_fmul32x4(v_fmul32x4(v193, v193), v192), u128(0x3f0000003f000000, 0x3f0000003f000000)), v193, v193), v192);
     v195 = (uint128_t)as_u32(as_f32((uint32_t)*(uint128_t *)&local_238[112]) + *(float_u *)&local_238[128]);
     v196 = v_shuffle32x4(v195, v195, 0, 0, 0, 0);
-    if ((v_fcmp_ugt32x4(v194, u128(0x3727c5ac3727c5ac, 0x3727c5ac3727c5ac)) & u128(0x8000000080000000, 0x8000000080000000)) != 0) {
+    if (__builtin_expect(!!((v_fcmp_ugt32x4(v194, u128(0x3727c5ac3727c5ac, 0x3727c5ac3727c5ac)) & u128(0x8000000080000000, 0x8000000080000000)) != 0), 1)) {
         v197 = v1->f0xa0_32;
         v198 = v1->f0xa4_32;
         v199 = v1->f0xa8_32;
@@ -301,7 +301,7 @@ void sub_144cfcfe0(struct s_144cfcfe0_0 *a1, struct s_144cfcfe0_1 *a2)
     v207 = local_288;
     local_298 = v196;
     v208 = v207 ^ local_248;
-    if ((uint8_t)sub_14029acd0(a1, &local_108, &local_118) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_14029acd0(a1, &local_108, &local_118) == 0), 1)) {
         sub_1451676d0(a1->f0x90_64, a1->f0x98_64, a1, v3, a1->f0xa8_8, &local_108, &local_118);
     }
     v209 = local_118;

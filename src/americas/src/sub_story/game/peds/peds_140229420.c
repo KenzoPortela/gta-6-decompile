@@ -16,9 +16,9 @@ int8_t sub_140229430(struct s_144ecb080_0 *a1)
     uint32_t v2;
 
     v1 = (struct s_140229430_32 *)sub_144ecb080(a1);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v2 = ~v1->f0x44_32;
-        if ((v2 & 0x3fffff) != 0) {
+        if (__builtin_expect(!!((v2 & 0x3fffff) != 0), 0)) {
             return 3;
         }
         v1 = (struct s_140229430_32 *)(uint64_t)v2;

@@ -42,7 +42,7 @@ void sub_1423e7640(struct s_1423e7640_0 *a1, struct s_1423e7640_1 *a2, void *a3,
 
     v1 = (struct s_1423e7640_33 *)a6;
     v2 = (struct s_1423e7640_32 *)a5;
-    if (*(int32_u *)a4 < 1) {
+    if (__builtin_expect(!!(*(int32_u *)a4 < 1), 0)) {
         v3 = 0;
     } else {
         v4 = v2->f0x760_32;
@@ -106,7 +106,7 @@ void sub_1423e7640(struct s_1423e7640_0 *a1, struct s_1423e7640_1 *a2, void *a3,
             __unknown("unlifted vpermd",   v_ashr32x4(v_shl32x4(v_eq32x4(v38 & v9, 0) | (v_eq32x4(v13 & v37, 0) | v_eq32x4(v11 & v37, 0) | v_sgt32x4(v37, v32)), 31), 31) | (v_eq32x4(v37 & u128(0x7fff00007fff000, 0x7fff00007fff000), u128(0x4000000040000, 0x4000000040000)) & v_select32x4(v_eq32x4(v37 & u128(0x3800000038000000, 0x3800000038000000), u128(0x1800000018000000, 0x1800000018000000)) | v_eq32x4(v40, u128(0xc0000000c0000, 0xc0000000c0000)), v29, v32)),   u128(0x100000001, 0x0),   0,   u128(0x300000003, 0x200000002),   &v41,   &v42);
             v43 = v39 + (v35 << 3);
             v44 = or256(and256(v6, concat256_128(v41, v42)), *(v256_u *)v43);
-            if (eq1_256(and256(not256(v44), v6), v256(0, 0, 0, 0))) {
+            if (__builtin_expect(!!(eq1_256(and256(not256(v44), v6), v256(0, 0, 0, 0))), 0)) {
                 v45 = trunc128_256(v44);
                 v46 = extract128_256(v44, 128);
             } else {
@@ -138,7 +138,7 @@ void sub_1423e7640(struct s_1423e7640_0 *a1, struct s_1423e7640_1 *a2, void *a3,
                     v69 = v_fadd32x4(v67, v53);
                     v48 = (v_fcmp_ugt32x4(v_fmuladd32x4(v68, v68, v_fmuladd32x4(v66, v66, v_fmul32x4(v65, v65))), v_fmul32x4(v61, v61)) | (v_fcmp_ugt32x4(0, v59) | v_fcmp_ugt32x4(0, v61) | v_fcmp_ole32x4(v_fmuladd32x4(v69, v69, v_fmuladd32x4(v64, v64, v_fmul32x4(v63, v63))), v_fmul32x4(v59, v59)))) & v47;
                 }
-                if (v48 == 0) {
+                if (__builtin_expect(!!(v48 == 0), 1)) {
                     v45 = trunc128_256(v44);
                     v46 = extract128_256(v44, 128);
                 } else {
@@ -188,9 +188,9 @@ void sub_1423e7640(struct s_1423e7640_0 *a1, struct s_1423e7640_1 *a2, void *a3,
     }
     *(uint32_u *)a3 = v3;
     v84 = (uint32_t)v3 + 3;
-    *(uint32_u *)a4 = v84 >> 2;
     v85 = (uint32_t)v84 & 0xfffffffc;
     v86 = *(uint32_u *)a3;
+    *(uint32_u *)a4 = v84 >> 2;
     if (v86 < v85) {
         v87 = ~v86;
         memset(((int64_t)v86 << 3) + a1->f0xb0_64, ((uint64_t)v87 & 0xffffffffffffff00) | 255, ((uint64_t)(v85 + v87) << 3) + 8);

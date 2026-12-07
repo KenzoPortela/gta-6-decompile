@@ -12,8 +12,8 @@ float sub_14249dee0(void *a1)
     uint128_t local_58;
     uint128_t local_48;
 
-    v1 = *(uint128_t *)a1;
     v2 = *(uint64_u *)*(uint64_t __seg_gs *)0x58 + 1952;
+    v1 = *(uint128_t *)a1;
     v3 = *(uint32_u *)v2;
     local_48 = v1;
     v4 = sub_140f56460(&local_48);

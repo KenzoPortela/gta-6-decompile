@@ -26,7 +26,7 @@ uint64_t class_1465b4ec0::vf8(struct s_1400095e0_32 *a2)
         v4 = ((struct s_1400095e0_32 *)(*(ptr_u *)(*(uint64_u *)v2 + 16)));
         sub_1452467c0(v4->f0x4_32, ((void *)(v4->f0x8_64)), ((struct s_140001550_33 *)(local_a8)));
         v5 = *(uint32_u *)&local_a8[4];
-        if (v5 == 0) {
+        if (__builtin_expect(!!(v5 == 0), 0)) {
             v6 = v5;
             goto continue_b9;
         }

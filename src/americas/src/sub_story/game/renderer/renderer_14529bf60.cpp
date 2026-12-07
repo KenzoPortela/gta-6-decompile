@@ -21,12 +21,12 @@ void sub_14529bf60(struct s_14529bf60_0 *a1)
     struct s_14503e5c0_0 *v7;
 
     v1 = atomic_add32((uint64_t)&a1->f0x8_32, 0xffffffff);
-    if (v1 != 1) {
+    if (__builtin_expect(!!(v1 != 1), 1)) {
         return;
     }
     v2 = *(uint64_u *)a1->f0x0_64;
     if (v2 != (uint64_t)class_146632ec0__deleting_dtor) {
-        if (v2 != (uint64_t)class_14656a520__vf0) {
+        if (__builtin_expect(!!(v2 != (uint64_t)class_14656a520__vf0), 0)) {
             ((fn_t)v2)(a1, 1); return;
         }
         v3 = (struct s_14503e5c0_0 *)a1->f0x40_64;

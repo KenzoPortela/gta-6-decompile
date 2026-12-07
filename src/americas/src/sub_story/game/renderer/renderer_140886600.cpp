@@ -10,7 +10,7 @@ void *class_14626b050::vf58()
     struct s_140886600_32 *v1;
 
     v1 = (struct s_140886600_32 *)this->vf57();
-    if (v1 == NULL || v1->f0x30_8 != 3) {
+    if (__builtin_expect(!!(v1 == NULL || v1->f0x30_8 != 3), 0)) {
         v1 = NULL;
     }
     return (void *)v1;

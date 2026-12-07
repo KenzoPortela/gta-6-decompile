@@ -19,7 +19,7 @@ void sub_14515bfa0(struct s_14515bfa0_0 *a1)
     struct class_14663bde0 *v10;
 
     v1 = a1->f0x0_64;
-    if (((uint8_t)v1 & 1) != 0) {
+    if (__builtin_expect(!!(((uint8_t)v1 & 1) != 0), 0)) {
         v2 = (void *)(v1 & 0xfffffffffffffffe);
         VCALL(v2, 2)(v2, a1->f0x8_64, 1);
     } else {

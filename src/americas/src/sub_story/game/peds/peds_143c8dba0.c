@@ -14,7 +14,7 @@ int32_t sub_143c8dba0(struct s_143c8dba0_0 *a1)
     struct s_143c8dba0_32 *v5;
 
     v1 = sub_144ef6280(*(uint32_u *)((a1->f0x8_64 & 0xfffffffffffffff0) + 156));
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 1)) {
         v2 = (v1 & 0xffffffffffffff00) | 1;
         if ((*(uint8_t *)(v1 + 89) & 0x20) != 0 || (*(uint8_t *)(v1 + 229) & 0x20) != 0) {
             return v2;
@@ -26,7 +26,7 @@ int32_t sub_143c8dba0(struct s_143c8dba0_0 *a1)
         return (v1 & 0xffffffffffffff00) | ((v3 & 4) >> 2);
     }
     v4 = a1->f0xb78_8;
-    if ((((v4 & 2) >> 1) & v4) != 0) {
+    if (__builtin_expect(!!((((v4 & 2) >> 1) & v4) != 0), 0)) {
         return (v1 & 0xffffffffffffff00) | 1;
     }
     v5 = (struct s_143c8dba0_32 *)a1->f0x928_64;

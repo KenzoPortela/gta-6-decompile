@@ -13,7 +13,7 @@ void *sub_144f38920(struct s_144f38960_0 *a1, uint8_t a2)
 
     sub_144f38960(a1, local_18);
     v1 = *(uint32_u *)&local_18[8];
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         v2 = NULL;
     } else {
         v3 = v1 - 1;

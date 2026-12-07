@@ -49,7 +49,7 @@ void sub_14143e1c0(struct s_14143e1c0_0 *a1, uint8_t a2, uint64_t a3)
         v11 = (uint64_t)((uint32_t)*(uint8_t *)&g_149099b10 << 1) * 3;
         v12 = (void *)(v10 + v11);
         v13 = *(uint8_t *)(v12 + 24);
-        if (v13 == 30) {
+        if (__builtin_expect(!!(v13 == 30), 0)) {
             v14 = *(uint8_t *)(v12 + 25);
             if (v14 != 30) {
                 v15 = v14;
@@ -95,11 +95,11 @@ void sub_14143e300(struct s_14143e300_0 *a1, void *a2, int8_t a3, uint64_t a4)
     int32_t v5, v8, v12;
     uint32_t v16;
 
-    if (a1->f0xa4_8 != (uint8_t)a3) {
+    if (__builtin_expect(!!(a1->f0xa4_8 != (uint8_t)a3), 1)) {
         return;
     }
     v1 = *(uint8_t *)(a2 + (a3 + (uint64_t)*(uint8_t *)&g_149e40e88 * 6) + 25);
-    if (v1 == 30) {
+    if (__builtin_expect(!!(v1 == 30), 0)) {
         v2 = NULL;
     } else {
         v2 = *(ptr_u *)(a2 + ((uint64_t)v1 << 3) + 160);

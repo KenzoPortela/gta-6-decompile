@@ -11,14 +11,14 @@ void sub_1420a42a0(struct s_1413deb60_0 *a1, uint32_t a2, uint64_t a3)
 {
     uint64_t v1;
 
-    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
         sub_1455db994();
         a3 = (uint32_t)a3;
     }
-    if (*(uint8_t *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 4265) != 1) {
+    if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 4265) != 1), 0)) {
         sub_1413deb60(a1, a2, a3); return;
     }
-    if ((uint32_t)a3 != 1) {
+    if (__builtin_expect(!!((uint32_t)a3 != 1), 0)) {
         if ((uint32_t)a3 != 2) {
             return;
         }

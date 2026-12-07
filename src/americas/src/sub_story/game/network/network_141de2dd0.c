@@ -16,7 +16,7 @@ struct s_141de2dd0_0 *sub_141de2dd0(struct s_141de2dd0_0 *a1, struct s_141de2dd0
     v1 = a2->f0x4_32;
     if (v1 != 0) {
         if (a2->f0x0_32 <= 16) {
-            if (v1 > 16) {
+            if (__builtin_expect(!!(v1 > 16), 0)) {
                 a1->f0x0_32 = v1;
                 v2 = (void *)a2 + 8;
                 v3 = (void *)a1 + 8;

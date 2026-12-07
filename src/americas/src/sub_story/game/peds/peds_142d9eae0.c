@@ -224,7 +224,7 @@ int32_t sub_142d9efc0(struct s_142d9efc0_0 *a1)
     uint64_t v2;
 
     v1 = a1->f0x138_32;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = sub_140c8aa30(v1, 0);
         a1->f0x138_32 = 0;
     } else {

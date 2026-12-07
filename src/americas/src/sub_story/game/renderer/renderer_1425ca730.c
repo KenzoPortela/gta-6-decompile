@@ -107,7 +107,7 @@ void sub_1425ca730(struct s_1425ca730_0 *a1)
     a1->f0x560_32 = 0;
     a1->f0x568_64 = 0;
     v12 = a1->f0x46a_16;
-    if (v12 != 0) {
+    if (__builtin_expect(!!(v12 != 0), 0)) {
         sub_145765f60(a1->f0x460_64, v12);
     }
     a1->f0x454_32 = 0;
@@ -124,7 +124,7 @@ void sub_1425ca730(struct s_1425ca730_0 *a1)
         v17 = 0;
         for (;;) {
             v18 = *(ptr_u *)(v14 + v17 + 8);
-            if (v18 != NULL) {
+            if (__builtin_expect(!!(v18 != NULL), 0)) {
                 v19 = atomic_add32((uint64_t)&v18->f0x8_32, 0xffffffff);
                 if (v19 == 1) {
                     VCALL(v18, 1)(v18);
@@ -251,7 +251,7 @@ void sub_1425ca730(struct s_1425ca730_0 *a1)
             v43->f0x120_64 = 0;
             v50 = (void *)v43->f0x10_64;
             v51 = v43->f0xc_32;
-            if (v51 != 0) {
+            if (__builtin_expect(!!(v51 != 0), 0)) {
                 v52 = (uint64_t)v51 << 4;
                 v53 = 0;
                 do {
@@ -270,7 +270,7 @@ void sub_1425ca730(struct s_1425ca730_0 *a1)
                 v50 = (void *)v43->f0x10_64;
             }
             v43->f0xc_32 = 0;
-            if ((uint64_t)v43 + 24 != (uint64_t)v50 && v50 != NULL) {
+            if (__builtin_expect(!!((uint64_t)v43 + 24 != (uint64_t)v50 && v50 != NULL), 0)) {
                 sub_144d9c130(v50);
             }
             v43->f0x8_32 = 16;
@@ -357,7 +357,7 @@ void sub_1425caf10(struct s_1425caf10_0 *a1)
                 v8 = 0;
                 for (;;) {
                     v9 = *(ptr_u *)(v5 + v8 + 8);
-                    if (v9 != NULL) {
+                    if (__builtin_expect(!!(v9 != NULL), 0)) {
                         v10 = atomic_add32((uint64_t)&v9->f0x8_32, 0xffffffff);
                         if (v10 == 1) {
                             VCALL(v9, 1)(v9);
@@ -439,7 +439,7 @@ void sub_1425cb100(void *a1)
     struct class_146197d60 *v1;
 
     v1 = *(ptr_u *)a1;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_1456c2e70(v1);
         *(uint64_u *)a1 = 0;
     }

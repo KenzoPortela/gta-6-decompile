@@ -163,7 +163,7 @@ L_b21:
     sub_145585bb0(local_a8);
     v29 = *(uint32_u *)&g_14ab54e80;
     v30 = *(ptr_u *)&g_14ab54e88;
-    if (v29 == 0) {
+    if (__builtin_expect(!!(v29 == 0), 0)) {
         v31 = 0;
     } else {
         v32 = v30;
@@ -217,7 +217,7 @@ void sub_143a20930(struct s_143a20930_0 *a1, uint64_t a2)
     uint128_t v1, v2, v3, v4, v5;
     int32_t v6, v7, v8, v9;
     uint64_t v10, v11;
-    uint32_t v12, v13, v14, v17, v19, v20, v21, v22;
+    int32_t v12, v13, v14, v17, v19, v20, v21, v22;
     uint8_t v15, v16;
     void *v18;
     uint32_t local_58;
@@ -300,11 +300,11 @@ void sub_143a20ad0(uint32_t a1)
 
     sub_143a20d00(a1);
     *(uint16_u *)&g_14ab54e50 = 0;
-    if (a1 == 8) {
+    if (__builtin_expect(!!(a1 == 8), 0)) {
         sub_143a20620();
         sub_143a20d70(); return;
     }
-    if (a1 != 1) {
+    if (__builtin_expect(!!(a1 != 1), 0)) {
         return;
     }
     sub_1435ddaf0(&g_14ab56020);

@@ -16,7 +16,7 @@ uint64_t class_14670fb80::vf19()
     void *v7;
     struct s_14081ce30_33 *v8;
     bool v9;
-    uint8_t v10;
+    int8_t v10;
 
     v1 = this->f0x18_32;
     v2 = (rax & 0xffffffffffffff00) | 1;

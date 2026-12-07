@@ -26,7 +26,7 @@ uint64_t class_1465046a0::vf3(struct s_1420a90f0_1 *a2)
     v4 = (uint64_t)v2 << 2;
     if (self->f0x10_32 < v2) {
         v5 = self->f0x18_64;
-        if (v5 != 0) {
+        if (__builtin_expect(!!(v5 != 0), 0)) {
             sub_144d9c130(v5);
         }
         self->f0x18_64 = 0;

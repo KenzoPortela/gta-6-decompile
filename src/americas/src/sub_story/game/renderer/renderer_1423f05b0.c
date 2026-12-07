@@ -97,7 +97,7 @@ void sub_1423f05b0(struct s_1423f05b0_0 *a1, struct s_1423f05b0_1 *a2, void *a3,
                 v43 = *(uint32_u *)(v23 + ((uint64_t)(uint32_t)(v19 + 3) << 2));
                 v44 = v43 & 0x7fff000;
                 v45 = v44 == 0 ? v44 : 31 - clz32((v43 >> 12) & 0x7fff);
-                if (v45 > 14) {
+                if (__builtin_expect(!!(v45 > 14), 0)) {
                     v46 = 0x7f7fffff;
                 } else {
                     v46 = *(uint32_u *)((void *)v2 + ((uint64_t)v45 << 2) + 1892);

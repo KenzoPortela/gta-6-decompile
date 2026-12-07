@@ -121,8 +121,8 @@ void class_1465c0a50::sub_144200b40()
     v78 = *(uint128_t *)&local_14c[52];
     v79 = v_select32x4(v_eq32x4(v_sub32x4(0, v75) & u128(0x200000002, 0x200000002), 0), u128(0x3f8000003f800000, 0x3f8000003f800000), u128(0xbf800000bf800000, 0xbf800000bf800000));
     v80 = v_fmuladd32x4(v_fneg32x4(v77), 0, v_fmul32x4(v59, v79));
-    v81 = *(uint32_u *)&local_14c[4];
     *(uint128_t *)v19 = v80;
+    v81 = *(uint32_u *)&local_14c[4];
     v82 = v_shuffle32x4(v_fmuladd32x4(v74, u128(0x3f800000, 0x0), v_fmul32x4(v60, v76)), *(uint128_u *)v26, 0, 1, 2, 7);
     *(uint128_t *)v26 = v82;
     v83 = v_shuffle32x4(v_fmuladd32x4(0, v59, v_fmul32x4(v77, v79)), *(uint128_u *)v5, 0, 1, 2, 7);

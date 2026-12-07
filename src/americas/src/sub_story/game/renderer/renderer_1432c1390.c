@@ -9,14 +9,14 @@ void sub_1432c1390(void)
 
     *(uint32_u *)&g_148efea4c = 0;
     v1 = *(uint64_u *)&g_148efea50;
-    if (v1 != (uint64_t)&g_148efea58 && v1 != 0) {
+    if (__builtin_expect(!!(v1 != (uint64_t)&g_148efea58 && v1 != 0), 0)) {
         sub_144d9c130(v1);
     }
     *(uint32_u *)&g_148efea48 = 6;
     *(uint64_u *)&g_148efea50 = 0;
     *(uint32_u *)&g_148efe9ac = 0;
     v2 = *(uint64_u *)&g_148efe9b0;
-    if (v2 != (uint64_t)&g_148efe9b8 && v2 != 0) {
+    if (__builtin_expect(!!(v2 != (uint64_t)&g_148efe9b8 && v2 != 0), 0)) {
         sub_144d9c130(v2);
     }
     *(uint32_u *)&g_148efe9a8 = 6;

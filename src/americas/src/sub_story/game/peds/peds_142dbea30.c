@@ -16,8 +16,8 @@ void sub_142dbea30(struct s_142dbea30_0 *a1, struct s_142dbea30_1 *a2)
     *(uint128_u *)a1 = 0;
     v1 = a2->f0x4_32;
     if (v1 != 0) {
-        v2 = (void *)a2->f0x8_64;
         v3 = ((uint64_t)v1 << 5) + ((uint64_t)v1 << 6);
+        v2 = (void *)a2->f0x8_64;
         v4 = (void *)sub_144d9c140(16, v3);
         a1->f0x8_64 = (uint64_t)v4;
         if (v4 == NULL) {

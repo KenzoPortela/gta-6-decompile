@@ -62,7 +62,7 @@ void class_146705a30::sub_144c541c0()
         return;
     }
     v14 = *(uint64_u *)&g_14abbb900;
-    if (v14 == 0) {
+    if (__builtin_expect(!!(v14 == 0), 0)) {
         v14 = sub_143134c90(*(uint32_u *)(*(uint64_u *)&g_146de5988 + 104));
         *(uint64_u *)&g_14abbb900 = v14;
         if (v14 == 0) {

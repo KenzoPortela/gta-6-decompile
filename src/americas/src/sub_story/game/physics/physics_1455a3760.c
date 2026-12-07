@@ -15,12 +15,12 @@ int32_t sub_1455a3760(void *a1, uint32_t a2, void *a3, void *a4)
     void *v9, *v11, *v12, *v13, *v17, *v18, *v22, *v23;
 
     v1 = (struct s_1455a3760_32 *)sub_144eb7050(a1, a2 - 1);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = __clobbered_rcx;
         v3 = (r10 & 0xffffffffffff0000) | 0xffff;
     } else {
         v4 = v1->f0x2c_8;
-        if (v4 == 1) {
+        if (__builtin_expect(!!(v4 == 1), 0)) {
             v2 = *(uint64_u *)(*(uint64_u *)(*(uint64_u *)&g_14a9e88c0 + ((uint64_t)v1->f0x14_16 << 3) + 3120) + 16);
             v5 = (uint64_t)(uint32_t)(int16_t)v1->f0x26_16 << 5;
             v3 = 0;
@@ -29,7 +29,7 @@ int32_t sub_1455a3760(void *a1, uint32_t a2, void *a3, void *a4)
         } else {
             v7 = *(uint32_u *)(a1 + ((uint64_t)(a2 - 2) << 3));
             if (v4 != 2) {
-                if (v4 != 3 || (int32_t)v1->f0xc_32 > -1) {
+                if (__builtin_expect(!!(v4 != 3 || (int32_t)v1->f0xc_32 > -1), 0)) {
                     return 0;
                 }
                 v2 = *(uint64_u *)&g_14a9e88c0;
@@ -93,7 +93,7 @@ int32_t sub_1455a3760(void *a1, uint32_t a2, void *a3, void *a4)
             v26 = (int16_t)v1->f0x26_16;
             v2 = *(uint64_u *)(*(uint64_u *)(*(uint64_u *)&g_14a9e88c0 + ((uint64_t)v1->f0x14_16 << 3) + 3120) + 16);
             v27 = *(uint32_u *)(v2 + ((uint64_t)v26 << 5) + 4);
-            if (v27 != v7) {
+            if (__builtin_expect(!!(v27 != v7), 0)) {
                 v28 = v27;
                 v3 = 0;
                 *(uint32_u *)a4 = v28;

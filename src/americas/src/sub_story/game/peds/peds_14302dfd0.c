@@ -61,7 +61,7 @@ void sub_14302dfd0(struct s_14302dfd0_0 *a1, void *a2, int32_t a3, uint64_t a4)
                 if (v3 != 0) {
                     memcpy(v9, v4, (uint64_t)v3 << 3);
                 }
-                if (v4 != NULL) {
+                if (__builtin_expect(!!(v4 != NULL), 0)) {
                     sub_144d9c130(v4);
                 }
                 v2 = local_154;
@@ -73,7 +73,7 @@ void sub_14302dfd0(struct s_14302dfd0_0 *a1, void *a2, int32_t a3, uint64_t a4)
         continue_b16:
             v1 = v1 + 1;
         } while (v1 < a1->f0x108_16);
-        if (v2 == 0) {
+        if (__builtin_expect(!!(v2 == 0), 0)) {
             *(uint64_u *)local_150 = 0;
             if (v4 == NULL) {
                 return;

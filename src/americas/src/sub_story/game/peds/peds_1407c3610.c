@@ -17,10 +17,10 @@ int32_t sub_1407c3610(struct s_1407c3610_0 *a1, void *a2)
 
     v1 = a1->f0x8_32;
     v2 = *(uint32_u *)a2;
-    if (v1 == v2) {
+    if (__builtin_expect(!!(v1 == v2), 1)) {
         return (uint64_t)v1;
     }
-    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
         sub_1455db994();
         v3 = *(uint32_u *)a2;
         v4 = a1->f0x8_32;

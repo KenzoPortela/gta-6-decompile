@@ -8,7 +8,7 @@ int32_t sub_143dfffe0(void *a1, struct s_143dfffe0_1 *a2)
 {
     struct s_143dfffe0_32 *v1;
     uint64_t v2;
-    uint32_t v3;
+    int32_t v3;
     int64_t v4;
 
     if (a2 == NULL) {
@@ -21,7 +21,7 @@ int32_t sub_143dfffe0(void *a1, struct s_143dfffe0_1 *a2)
         v2 = v1->f0x1c_32;
     }
     v3 = (uint32_t)v2 + 0x7ffffff9;
-    if (v3 > 11) {
+    if (__builtin_expect(!!(v3 > 11), 0)) {
         v4 = 0;
     } else {
         switch ((uint64_t)v3) {

@@ -19,12 +19,12 @@ void sub_14521b7f0(struct s_14521b7f0_0 *a1, void *a2)
     struct s_14521b7f0_33 *v5;
 
     v1 = *(uint64_u *)(a1->f0x0_64 + 1392);
-    if (v1 != (uint64_t)class_146535930__vf174) {
+    if (__builtin_expect(!!(v1 != (uint64_t)class_146535930__vf174), 0)) {
         v2 = ((fn_t)v1)(a1);
     } else {
         v2 = class_146535930__vf174((struct class_146535930 *)a1);
     }
-    if ((uint8_t)v2 == 0) {
+    if (__builtin_expect(!!((uint8_t)v2 == 0), 0)) {
         v3 = sub_144f485a0(a1);
         v4 = *(uint128_t *)((void *)a1 + 128);
         v5 = *(ptr_u *)(*(uint64_u *)v3 + 8);
@@ -125,7 +125,7 @@ int32_t class_146535930__vf174(struct class_146535930 *self)
     v2 = (struct s_14521bbf0_32 *)self->f0x48_64;
     if (v2 != NULL && v2->f0x30_8 == 3) {
         v3 = (struct s_14521bbf0_33 *)sub_1450f21c0(v2->f0x9c_32);
-        if (v3 != NULL && (v3->f0x4ac_32 & 0xf) == 3) {
+        if (__builtin_expect(!!(v3 != NULL && (v3->f0x4ac_32 & 0xf) == 3), 0)) {
             v1 = 0;
         }
     }

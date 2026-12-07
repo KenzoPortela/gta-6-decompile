@@ -19,7 +19,7 @@ int32_t sub_140b7ab20(struct s_140b7ab20_0 *a1, uint64_t a2)
         a1->f0x4d0_32 = v1;
     }
     a1->f0x4cc_32 = a2;
-    if ((uint32_t)a2 == 1) {
+    if (__builtin_expect(!!((uint32_t)a2 == 1), 0)) {
         sub_1407b2540(a1, &local_18);
         v2 = sub_140b7b470(&local_14, local_18);
         if (local_14 == 0) {
@@ -31,7 +31,7 @@ int32_t sub_140b7ab20(struct s_140b7ab20_0 *a1, uint64_t a2)
     } else {
         v2 = v1;
     }
-    if ((uint32_t)a2 == 2) {
+    if (__builtin_expect(!!((uint32_t)a2 == 2), 0)) {
         a1->f0x8fc_32 = 0;
     }
     return v2;

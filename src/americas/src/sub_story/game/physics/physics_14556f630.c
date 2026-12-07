@@ -28,7 +28,7 @@ int8_t sub_14556f630(struct s_14556f630_0 *a1, struct s_14556f630_1 *a2)
                 if (v7 == NULL) goto continue_b6;
                 if (((uint8_t (*)(FD_ANYARGS))VCALL(v7, 0))(v7, 0x29432610)   == 0) goto continue_b6;
                 v8 = a1->f0x0_32;
-                if (v8 == 0) {
+                if (__builtin_expect(!!(v8 == 0), 0)) {
                     *(ptr_u *)a1->f0x8_64 = v7;
                     return 0;
                 }

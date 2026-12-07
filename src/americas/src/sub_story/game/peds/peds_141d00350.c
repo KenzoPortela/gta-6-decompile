@@ -23,7 +23,7 @@ struct s_141d00350_0 *sub_141d00350(struct s_141d00350_0 *a1, struct s_141d00350
         return a1;
     }
     v3 = (void *)a2->f0x8_64;
-    if (v2 > 4) {
+    if (__builtin_expect(!!(v2 > 4), 0)) {
         v4 = (void *)sub_144d9c140(8, (uint64_t)v2 * 56);
         if (v4 == NULL) {
             v4 = v1;

@@ -13,7 +13,7 @@ int8_t sub_144f47580(uint32_t a1, uint8_t a2, uint8_t a3)
     uint32_t v3;
 
     v1 = (struct s_144f47580_32 *)sub_144da10f0(a1);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return 0;
     }
     if (a2 != 0) {

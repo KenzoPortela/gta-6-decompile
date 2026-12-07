@@ -11,7 +11,7 @@ int8_t class_1465ab680::vf8()
     uint64_t v3;
 
     v1 = (void *)this->f0x28_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = 1;
     } else {
         v3 = sub_144da31b0(((struct s_140837590_37 *)(((char *)(v1)) + ((int64_t)(int32_t)this->f0x30_32 << 3) + 692)));

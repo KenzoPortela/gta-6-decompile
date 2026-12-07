@@ -12,7 +12,7 @@ int32_t sub_1420896c0(struct s_1420896c0_0 *a1, uint32_t a2)
 
     v1 = a2 + *(uint32_u *)&g_14abbef40;
     v2 = a1->f0xecc_32;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         v3 = sub_144e3f250(v2, v1);
         if ((uint8_t)v3 == 0) {
             return v3;

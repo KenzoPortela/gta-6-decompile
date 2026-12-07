@@ -31,8 +31,8 @@ void sub_14140b5f0(struct s_14140b5f0_0 *a1, uint32_t a2, struct s_14140b5f0_2 *
     v3 = (void *)a1 + 72;
     if (a1->f0x0_32 == a2) {
         sub_140004b40(v1);
-        v4 = a3->f0x8_32;
         *(uint64_u *)local_48 = a3->f0x0_64;
+        v4 = a3->f0x8_32;
         *(uint32_u *)&local_48[8] = v4;
         sub_14140b770(v2, 0, local_48);
         v5 = a3->f0x8_32;
@@ -42,7 +42,7 @@ void sub_14140b5f0(struct s_14140b5f0_0 *a1, uint32_t a2, struct s_14140b5f0_2 *
         sub_14140b820(v3, v6, 1, local_58);
         sub_144d9dab0(v1);
         v7 = a1->f0x5c_16;
-        if (v7 != 0xffff) {
+        if (__builtin_expect(!!(v7 != 0xffff), 0)) {
             v8 = (struct s_14140b5f0_32 *)sub_1401bd7d0();
             v9 = (void *)(v8->f0x8_64 + v7 * v8->f0x14_32);
             if (*(int32_u *)(v9 + 28) >= 0) {
@@ -56,8 +56,8 @@ void sub_14140b5f0(struct s_14140b5f0_0 *a1, uint32_t a2, struct s_14140b5f0_2 *
         return;
     }
     sub_140004b40(v1);
-    v10 = a3->f0x8_32;
     *(uint64_u *)local_48 = a3->f0x0_64;
+    v10 = a3->f0x8_32;
     *(uint32_u *)&local_48[8] = v10;
     sub_14140b770(v2, 1, local_48);
     v11 = a3->f0x8_32;
@@ -67,7 +67,7 @@ void sub_14140b5f0(struct s_14140b5f0_0 *a1, uint32_t a2, struct s_14140b5f0_2 *
     sub_14140b820(v3, v12, 0, local_58);
     sub_144d9dab0(v1);
     v13 = a1->f0x5c_16;
-    if (v13 != 0xffff) {
+    if (__builtin_expect(!!(v13 != 0xffff), 0)) {
         v14 = (struct s_14140b5f0_33 *)sub_1401bd7d0();
         v15 = (void *)(v14->f0x8_64 + v13 * v14->f0x14_32);
         if (*(int32_u *)(v15 + 28) <= -1) {
@@ -92,7 +92,7 @@ void sub_14140b770(void *a1, uint32_t a2, struct s_14140b770_2 *a3)
     *(ptr_u *)&local_2d8[8] = local_2c8;
     *(uint32_u *)local_2d8 = 84;
     v1 = *(ptr_u *)a1;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v2 = 0;
         for (;;) {
             v3 = (void *)v1 + ((uint64_t)a2 << 1);
@@ -135,7 +135,7 @@ void sub_14140b820(struct s_14140b820_0 *a1, struct s_14140b820_1 *a2, uint64_t 
     v1 = (void *)a2->f0x8_64;
     a1->f0x0_16 = 0xffff;
     v2 = a1->f0x2_16;
-    if (v2 == 0xffff) {
+    if (__builtin_expect(!!(v2 == 0xffff), 1)) {
         return;
     }
     v3 = v2;

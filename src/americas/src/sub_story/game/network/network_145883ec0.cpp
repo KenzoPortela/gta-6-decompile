@@ -28,8 +28,8 @@ int8_t sub_145883ed0(struct s_145883ed0_0 *a1, struct s_145883ed0_1 *a2)
     }
     if (v2 != 0) {
         v3 = (void *)a2->f0x20_64;
-        v4 = (void *)a1->f0x0_64;
         v5 = (uint32_t)v2 << 2;
+        v4 = (void *)a1->f0x0_64;
         v6 = 0;
         v7 = a1->f0x8_16;
         do {
@@ -51,13 +51,13 @@ void sub_145883f40(struct s_145883f40_0 *a1, uint32_t a2, uint32_t a3)
     void *v1, *v2;
 
     v1 = (void *)a1->f0x0_64;
-    if (a2 == 0) {
+    if (__builtin_expect(!!(a2 == 0), 0)) {
         v2 = NULL;
     } else {
         v2 = (void *)sub_144d9c140(2, (uint64_t)a2 << 2);
     }
     memcpy(v2, v1, (uint64_t)a3 << 2);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_144d9c130(((uint64_t)(v1)));
     }
     a1->f0xa_16 = a2;

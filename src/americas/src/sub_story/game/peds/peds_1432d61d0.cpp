@@ -9,7 +9,7 @@ struct class_1463e2bb0 *sub_1432d61d0(void)
     struct class_1463e2bb0 *v1;
 
     v1 = (struct class_1463e2bb0 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(96, 16);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         ((struct class_1463e2bb0 *)(v1))->ctor();
     }
     return v1;

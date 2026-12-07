@@ -16,14 +16,14 @@ void sub_1441cd570(struct s_1441cd570_0 *a1)
     struct s_1441cd570_37 *v9;
 
     v1 = a1->f0x10_32;
-    if (((v1 == 0) & (a1->f0x0_64 != 0)) != 1) {
+    if (__builtin_expect(!!(((v1 == 0) & (a1->f0x0_64 != 0)) != 1), 1)) {
         v2 = v1;
         a1->f0x10_32 = v2 + 1;
         return;
     }
     v3 = *(ptr_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3));
     v4 = v3->f0x8_8;
-    if (v4 == 0) {
+    if (__builtin_expect(!!(v4 == 0), 0)) {
         sub_1455db994();
         v5 = *(ptr_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3));
         v6 = v5->f0x8_8;

@@ -34,7 +34,7 @@ void sub_142141570(struct s_142141570_0 *a1, void *a2, uint8_t a3, uint128_t a4)
         v14 = v_fadd32x4(v_shuffle32x4(v13, v13, 0, 2, 4, 6), v_shuffle32x4(v13, v13, 1, 3, 5, 7));
         v7 = as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v14, v14, 0, 2, 4, 6), v_shuffle32x4(v14, v14, 1, 3, 5, 7)));
     }
-    if ((uint8_t)v1 == 0) {
+    if (__builtin_expect(!!((uint8_t)v1 == 0), 0)) {
         v2 = v4;
     }
     v15 = (struct s_142141570_32 *)a1->f0x10_64;

@@ -22,7 +22,7 @@ int8_t sub_14571b7f0(void *a1)
     sub_14571b8d0(*(uint64_u *)&local_40[16], local_78);
     v1 = *(uint128_t *)local_78;
     v2 = movemask32x4(v_fcmp_oeq32x4(v1, u128(0x477a0000477a0000, 0x477a0000477a0000)));
-    if ((~(uint8_t)v2 & 7) != 0) {
+    if (__builtin_expect(!!((~(uint8_t)v2 & 7) != 0), 0)) {
         local_58 = *(uint128_t *)(a1 + 112);
         sub_144dc3790(&local_58, local_88);
         v3 = v_fsub32x4(*(uint128_t *)local_88, v1);

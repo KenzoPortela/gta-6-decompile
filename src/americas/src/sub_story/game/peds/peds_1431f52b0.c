@@ -19,8 +19,8 @@ void sub_1431f52b0(struct s_1431f52b0_0 *a1, uint32_t a2)
     v2 = a1->f0x4_32;
     if (v2 != 0) {
         v3 = (void *)a1->f0x8_64;
-        v4 = (uint64_t)v2 * 104;
         v5 = v1 + 15;
+        v4 = (uint64_t)v2 * 104;
         local_44 = a2;
         v6 = v3 + 15;
         v7 = 0;

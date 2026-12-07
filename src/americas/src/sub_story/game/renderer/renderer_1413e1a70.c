@@ -10,7 +10,7 @@ void *sub_1413e1a70(uint32_t a1, void *a2)
     void *v8, *v9, *v10;
 
     v1 = a1 << 4;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         v2 = 0;
     } else {
         v2 = 0;
@@ -26,13 +26,13 @@ void *sub_1413e1a70(uint32_t a1, void *a2)
     }
     v4 = (uint64_t)(a1 & 0xfffffff) * 400;
     v5 = (uint64_t)(v2 >> 4) * 400 + (v2 & 0xf) * 24;
-    if (v5 != v4) {
+    if (__builtin_expect(!!(v5 != v4), 0)) {
         v6 = v4 + 16;
         v7 = v5 + 16;
         v8 = NULL;
         for (;;) {
             v9 = a2 + v7;
-            if (v8 != NULL) {
+            if (__builtin_expect(!!(v8 != NULL), 1)) {
                 v10 = v8 + 4;
                 if ((uint8_t)sub_142e854a0(v9 + 4, v10) != 0) {
                     v8 = v9;

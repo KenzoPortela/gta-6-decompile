@@ -63,7 +63,7 @@ int32_t sub_14513b330(struct s_14513b330_0 *a1, struct s_14513b330_1 *a2)
     uint8_t local_68[16];
 
     v1 = a2->f0xfa_8;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         if (v1 > 14) {
             v2 = 0;
         } else {
@@ -98,7 +98,7 @@ int32_t sub_14513b330(struct s_14513b330_0 *a1, struct s_14513b330_1 *a2)
         v8 = 150.0f;
     } else {
         v9 = (struct s_14513b330_33 *)sub_1451a56d0(v7->f0x78_64);
-        if (v9 == NULL || (v9->f0xd0_32 & 0x7ff) != 466) {
+        if (__builtin_expect(!!(v9 == NULL || (v9->f0xd0_32 & 0x7ff) != 466), 1)) {
             v8 = 150.0f;
         } else if ((uint8_t)sub_140272050(v9->f0x270_32, v9->f0x2b4_8) != 0) {
             v8 = 50.0f;
@@ -126,18 +126,18 @@ int32_t sub_14513b330(struct s_14513b330_0 *a1, struct s_14513b330_1 *a2)
         v16 = v5;
         v17 = 0;
     } else {
-        if ((uint8_t)sub_14513b880(v15->f0x14_32, v15->f0x30_8) != 0) {
+        if (__builtin_expect(!!((uint8_t)sub_14513b880(v15->f0x14_32, v15->f0x30_8) != 0), 0)) {
             v17 = 1;
         } else {
             v17 = sub_14513b8b0(v15->f0x18_32) != 0;
         }
-        if (sub_14513b810(v15->f0x2c_32) != 0) {
+        if (__builtin_expect(!!(sub_14513b810(v15->f0x2c_32) != 0), 0)) {
             return sub_140272070((void *)v14 + 1488, 0, 11);
         }
         v16 = a2->f0x9c_32;
     }
     v18 = (struct s_14513b330_36 *)sub_144f85630(v16);
-    if (v18 != NULL) {
+    if (__builtin_expect(!!(v18 != NULL), 0)) {
         if ((uint8_t)sub_144eb5740(v18->f0x0_16, v18->f0x8_16) != 0) {
             v19 = *(ptr_u *)(sub_144e24670(a1->f0x9c_32) + 1792);
             v20 = v14->f0x6e8_32;
@@ -197,7 +197,7 @@ uint64_t sub_14513b810(uint32_t a1)
 
 int8_t sub_14513b820(uint32_t a1)
 {
-    if ((uint8_t)sub_14513b850(a1) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_14513b850(a1) != 0), 0)) {
         return 1;
     }
     return sub_144e24610(a1, 67);
@@ -210,7 +210,7 @@ int8_t sub_14513b850(uint32_t a1)
     uint32_t v3;
 
     v1 = (struct s_14513b850_32 *)sub_144ec34b0(a1);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = __clobbered_rcx;
     } else {
         v3 = v1->f0x1c_32;

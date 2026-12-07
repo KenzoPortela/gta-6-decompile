@@ -13,11 +13,11 @@
 
 uint64_t sub_144adb020(struct s_144adb020_0 *a1)
 {
-    uint32_t v1;
+    int32_t v1;
 
     v1 = (uint32_t)sub_1455d99a0();
     a1->f0x60a8_32 = v1;
-    if (v1 > 511) {
+    if (__builtin_expect(!!(v1 > 511), 0)) {
         return ((uint64_t (*)(FD_ANYARGS))sub_144ed1420)(a1);
     }
     return ((uint64_t (*)(FD_ANYARGS))sub_144adb280)(g_14a924d98 + (uint64_t)v1 * 3);

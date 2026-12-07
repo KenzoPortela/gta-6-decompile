@@ -7,7 +7,7 @@ int32_t class_14620dfe0::vf7(void *a2, uint32_t a3)
 {
     uint32_t v1;
 
-    if (a2 == NULL) {
+    if (__builtin_expect(!!(a2 == NULL), 0)) {
         v1 = 1;
     } else if (a3 > 432) {
         v1 = 2;

@@ -11,7 +11,7 @@ float sub_14522e190(void *a1, struct s_14522e190_1 *a2)
     uint128_t local_38;
     uint8_t local_28[12];
 
-    if ((a2->f0x10_8 & 1) != 0 && a2->f0x14_32 != 0) {
+    if (__builtin_expect(!!((a2->f0x10_8 & 1) != 0 && a2->f0x14_32 != 0), 0)) {
         v1 = a2->f0x18_f32;
         if (!(v1 > -100000000.0f)) {
             v2 = 0xccbebc20;

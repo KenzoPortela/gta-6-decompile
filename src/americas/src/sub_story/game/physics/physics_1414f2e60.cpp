@@ -17,7 +17,7 @@ uint64_t class_146481c70::vf22(struct s_140007b80_0 *a2)
 
     v1 = (struct s_1414f2e60_32 *)this->f0x58_64;
     v2 = v1->f0x8c_32;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         v3 = (void *)v1->f0x90_64;
         v4 = (uint64_t)v2 << 3;
         v5 = 0;

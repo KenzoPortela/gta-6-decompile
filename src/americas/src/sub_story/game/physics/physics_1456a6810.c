@@ -9,7 +9,7 @@ void sub_1456a6810(struct s_1456a6810_0 *a1, uint32_t a2)
     void *v1, *v3;
     uint32_t v2;
 
-    if (a2 < 3) {
+    if (__builtin_expect(!!(a2 < 3), 0)) {
         v1 = (void *)a1 + 16;
     } else {
         v1 = (void *)sub_144d9c140(8, (uint64_t)a2 << 3);
@@ -19,7 +19,7 @@ void sub_1456a6810(struct s_1456a6810_0 *a1, uint32_t a2)
         memcpy(v1, a1->f0x8_64, (uint64_t)v2 << 3);
     }
     v3 = (void *)a1->f0x8_64;
-    if ((uint64_t)a1 + 16 != (uint64_t)v3 && v3 != NULL) {
+    if (__builtin_expect(!!((uint64_t)a1 + 16 != (uint64_t)v3 && v3 != NULL), 1)) {
         sub_144d9c130(v3);
     }
     a1->f0x8_64 = (uint64_t)v1;

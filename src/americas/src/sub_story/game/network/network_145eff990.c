@@ -12,7 +12,7 @@ void sub_145eff990(struct s_145eff990_0 *a1)
     struct s_145eff990_33 *v6;
 
     v1 = a1->f0x8_32;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = 0;
         v3 = v1;
         for (;;) {
@@ -41,7 +41,7 @@ void sub_145eff990(struct s_145eff990_0 *a1)
         }
     }
     v8 = a1->f0x0_64;
-    if (v8 != 0) {
+    if (__builtin_expect(!!(v8 != 0), 0)) {
         sub_144d9c130(v8);
     }
     a1->f0x0_64 = 0;

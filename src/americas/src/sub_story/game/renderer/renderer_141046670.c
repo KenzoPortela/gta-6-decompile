@@ -25,7 +25,7 @@ void sub_141046670(void *a1, uint32_t a2, uint32_t a3)
         return;
     }
     v4 = v1->f0x8_64;
-    if ((~a2 & 0x7fff) == 0) {
+    if (__builtin_expect(!!((~a2 & 0x7fff) == 0), 0)) {
         v2 = *(uint32_u *)v4;
         *(uint32_u *)a1 = v2;
         return;
@@ -44,12 +44,12 @@ void sub_141046670(void *a1, uint32_t a2, uint32_t a3)
         }
     }
     v10 = v9 == a2 ? (uint32_t)(((uint64_t)v8 - v4) >> 2) : 0xffffffff;
-    if ((uint32_t)v10 == v3 - 1) {
+    if (__builtin_expect(!!((uint32_t)v10 == v3 - 1), 1)) {
         v2 = 0x7fff;
         *(uint32_u *)a1 = v2;
         return;
     }
-    if (v10 > -1) {
+    if (__builtin_expect(!!(v10 > -1), 0)) {
         v4 = v4 + ((uint64_t)(uint32_t)v10 << 2) + 4;
     }
     v2 = *(uint32_u *)v4;

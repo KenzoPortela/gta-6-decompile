@@ -46,15 +46,15 @@ struct class_1463feaa0 *class_1463feaa0::ctor(struct class_1463feaa0 *a2, uint8_
     if (v4 == 0) {
         __trap("bp");
     }
-    self->f0x8_32 = v1;
     v5 = *(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5192;
+    self->f0x8_32 = v1;
     v6 = 0;
     do {
         v7 = (void *)(v4 + v6);
         if (v7 == NULL) goto continue_b10;
         v8 = ((char *)(v2)) + v6;
         *(uint64_u *)v7 = *(uint64_u *)v8;
-        if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+        if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
             sub_1455db994();
         }
         if (*(uint64_u *)v5 == 0) {

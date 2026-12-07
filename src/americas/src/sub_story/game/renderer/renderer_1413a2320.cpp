@@ -17,7 +17,7 @@ void class_1463feaa0::vf5(struct s_14001cf20_0 *a2)
     uint32_t v7, v12, v13, v14, v17, v22;
     void *v9, *v10;
     struct s_1413a2320_33 *v11;
-    int32_t v19, v20;
+    uint32_t v19, v20;
 
     if (this->f0xc_32 == 0) {
         return;
@@ -92,15 +92,15 @@ struct s_1413a2450_0 *sub_1413a2450(struct s_1413a2450_0 *a1, struct class_1463f
     if (v4 == 0) {
         __trap("bp");
     }
-    a1->f0x0_32 = v1;
     v5 = *(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5192;
+    a1->f0x0_32 = v1;
     v6 = 0;
     do {
         v7 = (void *)(v4 + v6);
         if (v7 == NULL) goto continue_b8;
         v8 = ((char *)(v2)) + v6;
         *(uint64_u *)v7 = *(uint64_u *)v8;
-        if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+        if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
             sub_1455db994();
         }
         if (*(uint64_u *)v5 == 0) {

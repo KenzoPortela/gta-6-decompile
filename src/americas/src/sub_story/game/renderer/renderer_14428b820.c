@@ -12,7 +12,7 @@ uint64_t sub_14428b820(struct s_14428b820_0 *a1, struct s_14428b820_1 *a2)
     uint32_t v3;
     uint8_t local_38[32];
 
-    if ((uint8_t)sub_1450903f0(a1->f0x5c_32) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_1450903f0(a1->f0x5c_32) == 0), 1)) {
         v1 = 0;
     } else if (a2->f0x80_64 == 0) {
         v1 = 0;

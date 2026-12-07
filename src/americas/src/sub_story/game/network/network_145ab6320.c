@@ -17,7 +17,7 @@ __regs_t sub_145ab6320(struct s_145ab6320_0 *a1)
     if (v1 == NULL || v1->f0x20_8 != 1) {
         return __regs(  (uint64_t)v1,   xmm0);
     }
-    if (a1->f0x2dc8_8 != 0) {
+    if (__builtin_expect(!!(a1->f0x2dc8_8 != 0), 0)) {
         v2 = 4;
     } else {
         v1 = (struct s_145ab6320_32 *)((int32_t (*)(FD_ANYARGS))sub_145ab6390)(1, 0,   &xmm0);

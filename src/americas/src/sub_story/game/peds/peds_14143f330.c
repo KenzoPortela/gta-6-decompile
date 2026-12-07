@@ -15,17 +15,17 @@ uint64_t sub_14143f330(struct s_14143f330_0 *a1)
     uint8_t local_28[16];
 
     v1 = sub_1451cada0(*(uint32_u *)((a1->f0x8_64 & 0xfffffffffffffff0) + 156));
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         return v1;
     }
     v1 = sub_144f3a0f0(v1, 0, 1);
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return v1;
     }
     *(uint128_t *)local_28 = 0;
     sub_14143f3e0(a1, &local_28[8]);
     v2 = *(uint16_u *)(v1 + 312);
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 1)) {
         return v2;
     }
     v3 = *(ptr_u *)(v1 + 304);

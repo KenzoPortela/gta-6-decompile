@@ -93,8 +93,8 @@ uint64_t sub_14428a7d0(struct s_14428a7d0_0 *a1)
     local_81d8 = v8;
     local_8138 = v15;
     v16 = *(uint128_t *)(v14 + 16);
-    local_8148 = v16;
     v17 = *(uint128_t *)v13;
+    local_8148 = v16;
     local_8158 = v17;
     v18 = *(uint128_t *)(v13 + 16);
     local_8168 = v18;
@@ -175,7 +175,7 @@ uint64_t sub_14428aad0(struct s_14428aad0_0 *a1)
         v10 = ((uint64_t)(sub_14541eed0(v9, v7)));
         v11 = movemask32x4(v_fcmp_ole32x4(*(uint128_t *)v10, *(uint128_u *)(v6 + 16)) & v_fcmp_ole32x4(*(uint128_t *)v6, *(uint128_u *)(v10 + 16)));
         v12 = ~(uint8_t)v11;
-        if ((v12 & 7) != 0) {
+        if (__builtin_expect(!!((v12 & 7) != 0), 0)) {
             v4 = ((uint64_t)v11 & 0xffffffffffffff00) | v12;
             goto continue_b6;
         }

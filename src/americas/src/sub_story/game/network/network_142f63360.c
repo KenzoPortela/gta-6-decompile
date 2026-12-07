@@ -21,7 +21,7 @@ void sub_142f63360(uint8_t a1, uint64_t a2)
         for (;;) {
             if (*(uint32_u *)(v2 + (v3 << 2)) == (uint32_t)a2) break;
             v3 = v3 + 1;
-            if (v1 == v3) {
+            if (__builtin_expect(!!(v1 == v3), 1)) {
                 return;
             }
         }
@@ -36,7 +36,7 @@ void sub_142f63360(uint8_t a1, uint64_t a2)
         } else {
             v7 = (void *)sub_144d9c140(4, ((uint64_t)v1 << 2) + 64);
             memcpy(v7, v5, (uint32_t)v1 << 2);
-            if (v5 != NULL) {
+            if (__builtin_expect(!!(v5 != NULL), 0)) {
                 sub_144d9c130(v5);
             }
             v6 = *(uint16_u *)&g_147efccc8;

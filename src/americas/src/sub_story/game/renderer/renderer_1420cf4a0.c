@@ -14,10 +14,10 @@ void sub_1420cf4a0(void *a1)
     uint64_t v4;
     struct s_1420cf4a0_35 *v5;
 
-    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
         sub_1455db994();
-        v1 = (void *)*(uint64_t __seg_gs *)0x58;
         v2 = *(uint128_t *)a1;
+        v1 = (void *)*(uint64_t __seg_gs *)0x58;
         v3 = *(uint8_t *)(*(uint64_u *)(v1 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8);
         v4 = *(uint64_u *)v1 + 4792;
         v5 = *(ptr_u *)v4;

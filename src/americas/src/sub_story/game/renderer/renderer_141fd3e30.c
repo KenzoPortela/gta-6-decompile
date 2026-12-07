@@ -10,7 +10,7 @@ uint64_t sub_141fd3e30(struct s_141fd3e30_0 *a1, uint64_t a2, uint64_t a3, uint6
     uint64_t v1;
     uint8_t local_128[258];
 
-    if (a1->f0x8_64 == 0) {
+    if (__builtin_expect(!!(a1->f0x8_64 == 0), 0)) {
         v1 = 0;
     } else {
         *(uint16_u *)local_128 = 0;

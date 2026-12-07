@@ -17,7 +17,7 @@ void class_14667dc00::vf3()
     void *v6, *v11, *v16;
 
     v1 = this->f0x10_16;
-    if (this->f0x12_16 > v1) {
+    if (__builtin_expect(!!(this->f0x12_16 > v1), 0)) {
         if (v1 == 0) {
             v2 = this->f0x8_64;
             if (v2 != 0) {
@@ -30,7 +30,7 @@ void class_14667dc00::vf3()
         }
     }
     v3 = this->f0x20_32;
-    if (v3 != 0) {
+    if (__builtin_expect(!!(v3 != 0), 0)) {
         v4 = this->f0x24_32;
         if (v3 > v4) {
             if (v4 == 0) {
@@ -52,7 +52,7 @@ void class_14667dc00::vf3()
         }
     }
     v8 = this->f0x30_32;
-    if (v8 != 0) {
+    if (__builtin_expect(!!(v8 != 0), 0)) {
         v9 = this->f0x34_32;
         if (v8 > v9) {
             if (v9 == 0) {
@@ -74,7 +74,7 @@ void class_14667dc00::vf3()
         }
     }
     v13 = this->f0x40_32;
-    if (v13 == 0) {
+    if (__builtin_expect(!!(v13 == 0), 1)) {
         return;
     }
     v14 = this->f0x44_32;
@@ -116,14 +116,14 @@ uint64_t class_14667dc00::vf10()
             this->f0x20_32 = v4;
             this->f0x30_32 = v2;
             this->f0x24_32 = v3;
-            this->f0x34_32 = v1;
             v5 = this->f0x28_64;
+            this->f0x34_32 = v1;
             this->f0x28_64 = this->f0x38_64;
             this->f0x38_64 = v5;
             return v5;
         }
     }
-    if (v1 <= v3) {
+    if (__builtin_expect(!!(v1 <= v3), 0)) {
         if (v1 >= v3) {
             v6 = v1;
             goto L_b13;
@@ -153,21 +153,21 @@ uint64_t class_14667dc00::vf10()
     v11 = v6 << 4;
     memcpy(((void *)(v8->f0x8_64 + v11)), ((void *)(v11 + v10->f0x8_64)), (v7 - v6) << 4);
 L_b13:
-    if ((uint32_t)v6 != 0) {
+    if (__builtin_expect(!!((uint32_t)v6 != 0), 0)) {
         v12 = (uint64_t)(uint32_t)v6 << 4;
         v13 = 0;
         do {
             v14 = this->f0x28_64 + v13;
             v15 = *(uint128_t *)v14;
             v16 = this->f0x38_64 + v13;
-            *(uint128_t *)v14 = *(uint128_t *)v16;
             *(uint128_t *)v16 = v15;
+            *(uint128_t *)v14 = *(uint128_t *)v16;
             v13 = v13 + 16;
         } while (v12 != v13);
     }
     v5 = this->f0x30_64;
-    v17 = this->f0x20_64;
     this->f0x20_64 = v5;
+    v17 = this->f0x20_64;
     this->f0x30_64 = v17;
     return v5;
 }

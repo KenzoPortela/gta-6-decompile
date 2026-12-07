@@ -10,7 +10,7 @@ void sub_141702310(struct s_141508a80_0 *a1, void *a2)
     void *v2, *v3;
 
     v1 = *(uint32_u *)a2;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = (void *)a1 + ((v1 & 7) << 4);
         v3 = v2 + 8;
         if (*(uint32_u *)v3 == v1) {

@@ -22,7 +22,7 @@ void sub_14517e900(uint32_t a1, uint32_t a2, uint32_t a3, uint32_t a4)
     uint64_t v1;
 
     v1 = (uint64_t)a1 * 0x24cd0;
-    if ((uint8_t)sub_145211da0(*(uint32_u *)(g_149eb2ed0 + v1)) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_145211da0(*(uint32_u *)(g_149eb2ed0 + v1)) != 0), 0)) {
         sub_1402b1570(g_149e8e210 + v1, a2, a3, a4); return;
     }
     return;

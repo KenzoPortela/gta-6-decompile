@@ -11,7 +11,7 @@ void sub_145810f40(struct s_141a4ef10_0 *a1)
 {
     struct s_145810f40_32 *v1;
 
-    if (a1 != NULL) {
+    if (__builtin_expect(!!(a1 != NULL), 0)) {
         sub_145810f90(a1);
         v1 = *(ptr_u *)&g_14875e368;
         sub_141a4ee70(v1, a1);

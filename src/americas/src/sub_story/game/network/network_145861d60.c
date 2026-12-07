@@ -16,7 +16,7 @@ void sub_145861d60(struct s_145861d60_0 *a1, void *a2)
 
     for (;;) {
         v1 = *(uint32_u *)&g_14a9522b0;
-        if (v1 == 0) {
+        if (__builtin_expect(!!(v1 == 0), 1)) {
             v2 = 0;
             goto continue_b2;
         }
@@ -34,10 +34,10 @@ void sub_145861d60(struct s_145861d60_0 *a1, void *a2)
                 for (;;) {
                     v12 = ctz32(v11);
                     v13 = *(uint32_u *)(v8 + ((uint64_t)v12 << 2) + 16);
-                    if (((v13 == v3) & (v13 != -1)) == 1) {
+                    if (__builtin_expect(!!(((v13 == v3) & (v13 != -1)) == 1), 1)) {
                         v14 = v1 << 4;
                         v15 = v12 | (v7 << 4);
-                        if (v15 != v14) {
+                        if (__builtin_expect(!!(v15 != v14), 0)) {
                             v16 = v15;
                             do {
                                 if (!sub_overflow_s8(0, *(uint8_t *)(v4 + (uint64_t)(v16 >> 4) * 80 + (v16 & 0xf)))) {
@@ -76,8 +76,8 @@ void sub_145861d60(struct s_145861d60_0 *a1, void *a2)
         *(uint8_t *)(v8 + v22) = v6;
         *(uint32_u *)&g_14a9522b4 = *(uint32_u *)&g_14a9522b4 + 1;
         v23 = (v7 << 4) | v22;
-        v24 = *(ptr_u *)&g_14a9522b8;
         v25 = *(uint32_u *)&g_14a9522b0 << 4;
+        v24 = *(ptr_u *)&g_14a9522b8;
         if (v23 == v25) {
             v26 = v23;
         } else {
@@ -126,7 +126,7 @@ void sub_145861f00(uint32_t a1)
         } while (v4 != v6);
     }
     if (v2 == 0) {
-        if (v1 != NULL) {
+        if (__builtin_expect(!!(v1 != NULL), 0)) {
             sub_144d9c130(v1); return;
         }
         return;
@@ -140,8 +140,8 @@ void sub_145861f00(uint32_t a1)
             if (sub_overflow_s8(0, *(uint8_t *)v10)) goto continue_b13;
             v11 = (uint64_t)v8 + (v9 << 2) + 16;
             v12 = *(uint32_u *)v11;
-            v13 = *(ptr_u *)&g_14a9522b8;
             v14 = *(uint32_u *)&g_14a9522b0 - 1;
+            v13 = *(ptr_u *)&g_14a9522b8;
             v15 = (v12 >> 7) & v14;
             v16 = v15 * 80;
             v17 = v15;

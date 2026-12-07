@@ -33,7 +33,7 @@ int32_t sub_145d29710(struct class_1463c9130 *a1, uint32_t a2)
                 v2 = 0;
             } else {
                 v7 = (struct s_145d29710_33 *)sub_144fbbe70(*(uint32_u *)(v6 + v4 * v3->f0x8_32 + 156));
-                if (v7 == NULL) {
+                if (__builtin_expect(!!(v7 == NULL), 1)) {
                     v2 = 0;
                 } else if (*(uint8_t *)(v7->f0x50_64 + 13) != 1) {
                     v2 = 0;

@@ -19,7 +19,7 @@ __regs_t sub_144891f70(uint32_t a1, uint128_t a2, uint128_t a3)
         return __regs(  (uint64_t)v1,   xmm0);
     }
     v1 = (struct s_144891f70_32 *)sub_144e726b0(v1->f0x9c_32);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return __regs(  (uint64_t)v1,   xmm0);
     }
     v2 = f32_unordered(as_f32((uint32_t)a2), 0.0f);

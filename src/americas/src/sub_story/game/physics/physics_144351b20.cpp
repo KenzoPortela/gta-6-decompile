@@ -69,7 +69,7 @@ void *class_1465e5b70::vf5(void *a2, void *a3)
     uint8_t local_a8[60];
 
     v1 = (struct s_1444560b0_0 *)VCALL(a3, 11)(a3);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         *(uint64_u *)a2 = 0x3f800000;
         *(uint64_u *)(((char *)(a2)) + 8) = 0;
         *(uint64_u *)(((char *)(a2)) + 16) = 0x3f80000000000000;

@@ -19,8 +19,8 @@ void sub_143e4ec80(struct s_143e4ec80_0 *a1)
 
     v1 = *(ptr_u *)&g_1498d56f0;
     if ((uint8_t)sub_143e4ed00(v1->f0x70_64, v1->f0x78_32, a1, &local_20, &local_24)   != 0) {
-        v2 = local_24;
         *(uint64_u *)local_18 = local_20;
+        v2 = local_24;
         *(uint32_u *)&local_18[8] = v2;
         *(uint32_u *)&local_18[12] = 0;
         v3 = (struct s_143e4ec80_33 *)a1->f0x718_64;

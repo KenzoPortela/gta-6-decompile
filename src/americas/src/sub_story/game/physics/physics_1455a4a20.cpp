@@ -15,21 +15,21 @@ int32_t class_1466d1b60::vf7(uint64_t a2, struct s_1455a4a20_2 *a3, uint64_t a4,
 
     v1 = (struct s_1455a4a20_33 *)a5;
     v2 = (struct s_1455a4a20_32 *)a3->f0x90_64;
-    if (this->f0x54_8 == 1) {
+    if (__builtin_expect(!!(this->f0x54_8 == 1), 0)) {
         sub_144f8f9e0(v1, 3);
     }
     v3 = this->f0x74_32;
-    if (v3 == 1) {
+    if (__builtin_expect(!!(v3 == 1), 1)) {
         v4 = 30;
         sub_144f8f9e0(v1, v4);
     } else if (v3 == 2) {
         v5 = 4;
         sub_144f8f9e0(v1, v5);
     }
-    if (this->f0x56_8 == 1) {
+    if (__builtin_expect(!!(this->f0x56_8 == 1), 0)) {
         sub_144f8f9e0(v1, 6);
     }
-    if (this->f0x55_8 != 0) {
+    if (__builtin_expect(!!(this->f0x55_8 != 0), 0)) {
         sub_144f8f9e0(v1, 5);
     }
     v1->f0x84_64 = this->f0x48_64;

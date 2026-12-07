@@ -26,7 +26,7 @@ void sub_141cebb80(struct s_141cebb80_0 *a1, struct s_141cebb80_1 *a2)
     if (v3 == 0) {
         return;
     }
-    if (a1->f0x14_32 != v3 || a1->f0x18_32 != 0) {
+    if (__builtin_expect(!!(a1->f0x14_32 != v3 || a1->f0x18_32 != 0), 0)) {
         sub_141cebc00((void *)a1 + 16, a1->f0x10_32, v3, 0);
         a1->f0x1c_64 = 0;
     }

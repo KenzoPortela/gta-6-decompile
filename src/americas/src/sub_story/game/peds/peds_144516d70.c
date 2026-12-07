@@ -10,7 +10,7 @@ void sub_144516d70(void *a1, uint32_t a2)
     uint32_t v2;
 
     v1 = (struct s_144516d70_32 *)sub_140c18350(a2);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = 0;
     } else {
         v2 = v1->f0x4_32;

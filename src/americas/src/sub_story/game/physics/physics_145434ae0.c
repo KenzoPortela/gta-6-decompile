@@ -17,7 +17,7 @@ void sub_145434ae0(struct s_145434ae0_0 *a1, struct s_142447560_1 *a2, uint32_t 
     v3 = (uint32_t)v2 & 0xf;
     v4 = v1 + v2;
     a1->f0x10_8 = v4;
-    if (v3 + a3 > 15) {
+    if (__builtin_expect(!!(v3 + a3 > 15), 0)) {
         v5 = (uint8_t)v3 != 0 ? 16 - v3 : 0;
         if ((uint8_t)v3 != 0) {
             v6 = v3 < 8 ? v3 : 8;

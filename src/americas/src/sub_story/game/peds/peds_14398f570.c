@@ -27,7 +27,7 @@ int8_t sub_14398f570(struct s_14398f570_0 *a1, struct s_14398f570_1 *a2, struct 
     }
     v1 = a1->f0x4d0_32;
     v2 = ((int64_t)v1 << 3) + ((int64_t)v1 << 6);
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 1)) {
         v3 = a2->f0x1c_8;
         v4 = 0;
         do {
@@ -74,7 +74,7 @@ int8_t sub_14398f570(struct s_14398f570_0 *a1, struct s_14398f570_1 *a2, struct 
     *(v256_u *)v9 = v13;
     v14 = (struct s_14398f570_2 *)v9->f0x30_64;
     v9->f0x30_64 = (uint64_t)a3;
-    if (v14 != NULL) {
+    if (__builtin_expect(!!(v14 != NULL), 0)) {
         v15 = (struct s_14398f570_34 *)v14->f0x18_64;
         v16 = atomic_add32((uint64_t)&v14->f0x10_32, 0xffffffff);
         if (v16 == 1) {

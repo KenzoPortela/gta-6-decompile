@@ -63,7 +63,7 @@ void sub_14256d3a0(uint64_t a1, struct s_14256d3a0_1 *a2)
                     *(uint32_u *)(v16 + 12) = 0;
                     v17 = v16 + 16;
                     v18 = *(uint64_u *)v17;
-                    if (v18 != 0) {
+                    if (__builtin_expect(!!(v18 != 0), 0)) {
                         sub_144d9c130(v18);
                     }
                     *(uint32_u *)(v16 + 8) = 0;
@@ -97,7 +97,7 @@ struct s_14256d510_0 *sub_14256d510(struct s_14256d510_0 *a1)
     uint16_t v9, v16;
 
     v1 = a1->f0x0_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         a1->f0x4_32 = 0;
         return a1;
     }

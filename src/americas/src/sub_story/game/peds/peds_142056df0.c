@@ -15,7 +15,7 @@ int32_t class_14650ec00__vf5(uint64_t a1, struct s_142056df0_1 *a2)
 
     v1 = (struct s_142056df0_32 *)sub_140a22d30(*(uint64_u *)a2->f0x0_64, a2->f0x8_8);
     v2 = (rsi & 0xffffffffffffff00) | 2;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v3 = (struct s_142056df0_33 *)sub_144eda700(v1->f0x9c_32);
         if (v3 != NULL) {
             v2 = (uint8_t)((v3->f0xf888_32 < *(uint32_u *)&g_14abbef40) + 1);

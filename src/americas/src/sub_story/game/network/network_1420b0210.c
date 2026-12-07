@@ -15,7 +15,7 @@ int32_t sub_1420b0210(struct s_1420b0210_0 *a1)
     uint64_t v2;
     uint32_t v3;
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 1)) {
         return 0;
     }
     v1 = (struct s_1420b0210_32 *)sub_144fab120(a1->f0x9c_32);

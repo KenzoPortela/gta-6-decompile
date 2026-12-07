@@ -12,7 +12,7 @@
 uint64_t class_146306c50::vf7(struct s_140c9ef60_32 *a2, struct s_140dda4f0_34 *a3, uint64_t a4, uint64_t a5)
 {
     struct s_141fb8cd0_32 *v1;
-    uint32_t v2, v3, v4;
+    int32_t v2, v3, v4;
     uint64_t v5, v7;
     uint128_t v6;
     struct s_141fb8cd0_33 *v8;

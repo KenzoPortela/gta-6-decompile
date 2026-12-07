@@ -17,11 +17,11 @@ void sub_145168680(struct s_145168680_0 *a1, uint32_t a2)
     uint64_t v5;
     struct s_145168680_34 *v6;
 
-    if (a2 == 0) {
+    if (__builtin_expect(!!(a2 == 0), 1)) {
         return;
     }
     v1 = a1->f0x1c_32;
-    if (v1 != 0x1ffff) {
+    if (__builtin_expect(!!(v1 != 0x1ffff), 0)) {
         v2 = *(ptr_u *)&g_14abb6918;
         v3 = *(uint32_u *)(v2->f0x28_64 + ((uint64_t)(v1 & 0x1ffff) << 2));
         if ((~v3 & v2->f0x30_32) == 0) {
@@ -35,7 +35,7 @@ void sub_145168680(struct s_145168680_0 *a1, uint32_t a2)
     v4 = (struct s_145168680_32 *)sub_145168730(a2);
     if (v4 != NULL) {
         v5 = sub_144fdec90(v4->f0x38_64);
-        if (v5 != 0) {
+        if (__builtin_expect(!!(v5 != 0), 0)) {
             v6 = *(ptr_u *)&g_14abb6918;
             v7 = (uint32_t)((v5 - v6->f0x0_64) / v6->f0x8_32) & 0x1ffff;
             v8 = (*(uint32_u *)(v6->f0x28_64 + ((uint64_t)v7 << 2)) & 0xfffe0000) | v7;

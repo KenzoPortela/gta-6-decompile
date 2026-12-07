@@ -21,7 +21,7 @@ float sub_145d28f30(uint32_t a1, struct s_145d28f30_1 *a2)
         v1 = 0.2f;
     }
     v2 = (struct s_14522cf70_0 *)sub_144e726b0(a1);
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 0)) {
         v3 = 0x3f800000;
     } else {
         ((uint64_t (*)(FD_ANYARGS))sub_14522cf70)(v2,   &v3);

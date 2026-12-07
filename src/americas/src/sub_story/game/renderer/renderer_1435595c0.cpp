@@ -8,13 +8,13 @@
 int8_t class_146471d70::vf6(void *a2)
 {
     struct s_1435595c0_32 *v1;
-    uint32_t v2, v3;
+    int32_t v2, v3;
     void *v4;
     struct s_1435595c0_33 *v5, *v6, *v7;
 
     v1 = (struct s_1435595c0_32 *)this->f0x8_64;
     v2 = v1->f0x8_32;
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 0)) {
         return 0;
     }
     v3 = *(uint32_u *)a2;

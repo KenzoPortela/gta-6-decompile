@@ -19,7 +19,7 @@ void sub_1459119e0(struct s_1459119e0_0 *a1, void *a2)
     *(uint128_t *)v1 = *(uint128_t *)a2;
     v2 = a1->f0x328_32;
     v3 = (uint64_t)v2 & 0x1ffff;
-    if (v3 == 0x1ffff) {
+    if (__builtin_expect(!!(v3 == 0x1ffff), 1)) {
         return;
     }
     v4 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v2 >> 17) & 0x1f) << 3));

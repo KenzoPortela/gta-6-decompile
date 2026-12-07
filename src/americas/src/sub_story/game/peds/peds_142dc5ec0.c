@@ -30,9 +30,9 @@ void sub_142dc5ec0(struct s_142dc5ec0_0 *a1, struct s_142dc5ec0_1 *a2)
         sub_1421c2490(v3, &local_18);
     }
     v4 = (struct s_142dc5ec0_32 *)a1->f0x0_64;
-    if ((void *)v4 != a2) {
+    if (__builtin_expect(!!((void *)v4 != a2), 0)) {
         v5 = (struct s_142dc5ec0_33 *)a1->f0x8_64;
-        if ((void *)v5 != a2) {
+        if (__builtin_expect(!!((void *)v5 != a2), 0)) {
             v6 = (struct s_142dc5ec0_34 *)a2->f0x10_64;
             *(ptr_u *)(a2->f0x18_64 + 16) = v6;
             v6->f0x18_64 = a2->f0x18_64;
@@ -49,7 +49,7 @@ void sub_142dc5ec0(struct s_142dc5ec0_0 *a1, struct s_142dc5ec0_1 *a2)
         a1->f0x0_64 = v4->f0x10_64;
         a2->f0x10_64 = 0;
         v8 = (struct s_142dc5ec0_32 *)a1->f0x0_64;
-        if (v8 != NULL) {
+        if (__builtin_expect(!!(v8 != NULL), 0)) {
             v8->f0x18_64 = 0;
         } else {
             a1->f0x8_64 = 0;

@@ -22,7 +22,7 @@ uint64_t sub_143e955c0(uint32_t a1, uint32_t a2)
         rax = *(ptr_u *)&g_149e407b0;
         v3 = v2 & a2;
         v4 = *(uint32_u *)(rax + v3 * 56);
-        if (((v4 == a2) | (v4 == 0)) != 0) {
+        if (__builtin_expect(!!(((v4 == a2) | (v4 == 0)) != 0), 0)) {
             v5 = v4 != 0;
         } else {
             v6 = rax + 56;

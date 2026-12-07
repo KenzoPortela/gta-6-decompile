@@ -20,10 +20,13 @@ struct s_1430d90b0_0 *sub_1430d90b0(struct s_1430d90b0_0 *a1, struct s_1430d90b0
     a1->f0x8_64 = 0;
     a1->f0x0_32 = 0;
     v2 = a2->f0x0_64;
-    if ((((uint32_t)v2 != 0) | ((uint32_t)(v2 >> 32) == 0)) != 1) {
+    if (!((((uint32_t)v2 != 0) | ((uint32_t)(v2 >> 32) == 0)) != 1)) {
+        a1->f0x0_64 = v2;
+        a2->f0x0_64 = 0;
+    } else {
         v3 = (uint32_t)(v2 >> 32);
-        a1->f0x8_64 = 0;
         a1->f0x0_32 = 0;
+        a1->f0x8_64 = 0;
         v4 = (void *)sub_144d9c140(8, (v3 << 3) + (v3 << 5));
         a1->f0x8_64 = (uint64_t)v4;
         if (v4 == NULL) {
@@ -38,9 +41,6 @@ struct s_1430d90b0_0 *sub_1430d90b0(struct s_1430d90b0_0 *a1, struct s_1430d90b0
         if (v6 != 0) {
             sub_144d9c130(v6);
         }
-    } else {
-        a1->f0x0_64 = v2;
-        a2->f0x0_64 = 0;
     }
     a1->f0x8_64 = 0;
     a1->f0x8_64 = a2->f0x8_64;

@@ -13,7 +13,7 @@ int8_t sub_141fb2600(void *a1, void *a2, uint64_t a3, void *a4, uint64_t a5, uin
     uint8_t local_a8[48];
     uint8_t local_78[16];
 
-    if (a4 == NULL) {
+    if (__builtin_expect(!!(a4 == NULL), 0)) {
         v1 = (void *)a8;
         v2 = a7;
         v3 = a6;

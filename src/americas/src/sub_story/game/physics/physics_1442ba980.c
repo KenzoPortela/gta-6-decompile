@@ -10,7 +10,7 @@ int8_t sub_1442ba980(uint32_t a1, uint32_t a2, uint32_t a3)
     void *v1;
     uint64_t v2, v3;
 
-    if (((a2 != 0x981f195b) | (uint8_t)sub_144e238f0(a1)) == 0) {
+    if (__builtin_expect(!!(((a2 != 0x981f195b) | (uint8_t)sub_144e238f0(a1)) == 0), 1)) {
         v1 = (void *)sub_144f3a1d0(a1);
         if (v1 != NULL) {
             v2 = sub_1452da600(v1, 1);

@@ -81,7 +81,7 @@ struct s_1437e58d0_0 *sub_1437e58d0(struct s_1437e58d0_0 *a1, uint64_t a2, uint6
     }
     v4 = (void *)sub_144d9c140(8, 512);
     v5 = a1->f0xc_32;
-    if (v5 != 0) {
+    if (__builtin_expect(!!(v5 != 0), 0)) {
         memcpy(v4, a1->f0x10_64, (uint64_t)v5 << 3);
     }
     v6 = a1->f0x10_64;

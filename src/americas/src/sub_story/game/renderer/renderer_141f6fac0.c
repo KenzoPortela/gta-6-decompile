@@ -14,7 +14,7 @@ void sub_141f6fac0(struct s_141f6fac0_0 *a1, struct s_141f6fac0_1 *a2)
 
     a2->f0x4_32 = 0;
     v1 = a2->f0x8_64;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         sub_144d9c130(v1);
         v2 = a2->f0x4_32;
     } else {
@@ -23,7 +23,7 @@ void sub_141f6fac0(struct s_141f6fac0_0 *a1, struct s_141f6fac0_1 *a2)
     a2->f0x8_64 = 0;
     a2->f0x0_32 = 0;
     v3 = a1->f0x4c_16;
-    if (v2 < v3) {
+    if (__builtin_expect(!!(v2 < v3), 0)) {
         v4 = (void *)sub_144d9c140(8, (uint64_t)v3 << 3);
         v5 = a2->f0x4_32;
         if (v5 != 0) {

@@ -43,8 +43,8 @@ int32_t sub_142f534f0(struct s_142f534f0_0 *a1, void *a2, void *a3)
     if (v8 == 0) {
         return v7;
     }
-    v9 = *(uint128_t *)v1;
     v10 = (void *)a1->f0x18_64;
+    v9 = *(uint128_t *)v1;
     v11 = *(ptr_u *)&g_14abb6918;
     v12 = 0;
     do {
@@ -64,7 +64,7 @@ int32_t sub_142f534f0(struct s_142f534f0_0 *a1, void *a2, void *a3)
         v19 = v_fsub32x4(v9, local_a8);
         v20 = v_shuffle32x4(v_fmul32x4(v19, v19), 0, 0, 1, 2, 7);
         v21 = v_fadd32x4(v_shuffle32x4(v20, v20, 0, 2, 4, 6), v_shuffle32x4(v20, v20, 1, 3, 5, 7));
-        if (v6 > as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v21, v21, 0, 2, 4, 6), v_shuffle32x4(v21, v21, 1, 3, 5, 7)))) {
+        if (__builtin_expect(!!(v6 > as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v21, v21, 0, 2, 4, 6), v_shuffle32x4(v21, v21, 1, 3, 5, 7)))), 1)) {
             v7 = 0;
             break;
         }

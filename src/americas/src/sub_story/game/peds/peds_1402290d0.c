@@ -10,7 +10,7 @@ int8_t sub_1402290d0(void)
     uint8_t v1;
     uint64_t v2;
 
-    if ((uint8_t)sub_140229100() == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_140229100() == 0), 0)) {
         v1 = 0;
     } else {
         v2 = sub_144ed5040();

@@ -12,14 +12,14 @@ void sub_1401638e0(struct s_1401638e0_0 *a1)
     sub_1401639e0(a1);
     a1->f0x6c_32 = 0;
     v1 = a1->f0x70_64;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         sub_144d9c130(v1);
     }
     a1->f0x68_32 = 0;
     a1->f0x70_64 = 0;
     a1->f0x5c_32 = 0;
     v2 = a1->f0x60_64;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         sub_144d9c130(v2);
     }
     a1->f0x58_32 = 0;
@@ -76,7 +76,7 @@ void sub_1401639e0(struct s_1401639e0_0 *a1)
     a1->f0x84_8 = 0;
     a1->f0x2c_32 = 0;
     v1 = a1->f0x4c_32;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = (void *)a1->f0x50_64;
         v3 = (uint64_t)v1 << 3;
         v4 = 0;
@@ -139,7 +139,7 @@ void sub_140163ad0(struct s_140163ad0_0 *a1)
                 *(uint8_t *)v5 = 128;
             }
             v6 = v5 + 1;
-            if (!sub_overflow_s8(0, *(uint8_t *)v6)) {
+            if (__builtin_expect(!!(!sub_overflow_s8(0, *(uint8_t *)v6)), 0)) {
                 *(uint8_t *)v6 = 128;
             }
             v7 = v5 + 2;

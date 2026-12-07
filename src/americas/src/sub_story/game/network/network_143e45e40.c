@@ -37,7 +37,7 @@ struct s_143e45e40_16 *sub_143e45e40(void *a1, uint32_t a2, uint32_t a3, uint32_
                 v9 = (uint32_t)v7 << 4;
                 v10 = 0;
                 do {
-                    if (*(uint32_u *)((void *)v8 + v10) == a4) {
+                    if (__builtin_expect(!!(*(uint32_u *)((void *)v8 + v10) == a4), 0)) {
                         return sub_143e45f40(v8, v7, a1, a4);
                     }
                     v10 = v10 + 16;

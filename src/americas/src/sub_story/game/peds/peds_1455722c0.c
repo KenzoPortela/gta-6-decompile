@@ -16,7 +16,7 @@ void sub_1455722c0(struct s_1455722c0_0 *a1)
 
     v1 = a1->f0x4_32;
     v2 = v1 - 1;
-    if (v2 < 0) {
+    if (__builtin_expect(!!(v2 < 0), 1)) {
         return;
     }
     v3 = *(uint32_u *)&g_14abbef40;

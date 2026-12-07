@@ -11,7 +11,7 @@ int32_t sub_1444817f0(void)
 
     if ((uint8_t)sub_144481830() == 0) {
         v1 = *(ptr_u *)(*(uint64_u *)&g_14aad3ce0 + 8);
-        if (*(uint8_t *)(v1->vt->vf9(v1)   + 1040) == 1 && *(uint8_t *)&g_149df77c0 == 0) {
+        if (__builtin_expect(!!(*(uint8_t *)(v1->vt->vf9(v1)   + 1040) == 1 && *(uint8_t *)&g_149df77c0 == 0), 0)) {
             return sub_1428bb500();
         }
     }

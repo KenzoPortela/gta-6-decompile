@@ -15,8 +15,8 @@ uint64_t sub_14496fbb0(uint64_t a1, uint8_t a2, void *a3, void *a4)
 
     *(uint64_u *)&local_18[8] = a1;
     *(uint8_t *)&local_18[16] = a2;
-    *(ptr_u *)local_18 = (void *)&g_14669b1c0;
     v1 = *(uint128_t *)a3;
+    *(ptr_u *)local_18 = (void *)&g_14669b1c0;
     local_38 = *(uint128_t *)a4;
     local_28 = v1;
     return ((struct class_14669b1c0 *)(local_18))->sub_141715c50(&local_28, &local_38);
@@ -35,7 +35,7 @@ uint64_t sub_14496fc00(void *a1)
     v2 = *(uint64_u *)&g_14abce178;
     v3 = (struct s_14496fc00_33 *)v1->f0x0_64;
     local_30 = (uint64_t)v3;
-    if (((v2 + 0x1fffff >= (uint64_t)v3) & (v2 <= (uint64_t)v3)) == 1) {
+    if (__builtin_expect(!!(((v2 + 0x1fffff >= (uint64_t)v3) & (v2 <= (uint64_t)v3)) == 1), 1)) {
         v4 = *(uint64_u *)&g_14abce1e8;
         v5 = (uint64_t)&local_30 - v4;
         if (((v5 > 0xffffff) | ((uint64_t)&local_30 < v4)) == 0) {

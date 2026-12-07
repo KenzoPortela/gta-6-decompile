@@ -70,10 +70,10 @@ void *sub_143e42110(struct s_143e42110_0 *a1)
         *(uint32_u *)&g_1498cc160 = v4;
         v2 = *(uint32_u *)&g_1498cc164;
     }
-    v19 = (uint32_t)v2;
     *(uint32_u *)&g_1498cc164 = v2 + 1;
+    v19 = (uint32_t)v2;
     v20 = (void *)((v19 << 7) + (v19 << 3) + v3);
-    if (v3 == 0) {
+    if (__builtin_expect(!!(v3 == 0), 0)) {
         return v20;
     }
     v21 = a1->f0x58_64;

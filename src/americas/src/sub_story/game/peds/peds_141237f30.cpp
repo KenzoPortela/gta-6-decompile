@@ -24,7 +24,7 @@ int32_t class_1465d8c30::vf4(struct s_141237f30_1 *a2)
     if (v3 != NULL) {
         v4 = (void *)sub_140de5ee0(v3->f0x9c_32);
         if (v4 != NULL) {
-            if ((uint8_t)sub_141237f90(v4, this->f0x10_32, v1->f0x18_32) != 0) {
+            if (__builtin_expect(!!((uint8_t)sub_141237f90(v4, this->f0x10_32, v1->f0x18_32) != 0), 1)) {
                 return v2;
             }
         }

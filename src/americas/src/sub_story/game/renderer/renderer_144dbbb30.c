@@ -21,7 +21,7 @@ int32_t sub_144dbbb30(void *a1, struct s_144dbbb30_1 *a2, uint32_t a3)
     } else {
         v5 = a2->f0x3c_16;
         v6 = ((uint64_t)a1 + (v2 << 3) + 19) & 0xfffffffffffffff0;
-        if (v5 == 0) {
+        if (__builtin_expect(!!(v5 == 0), 0)) {
             v4 = 0;
         } else {
             v7 = v3 - 1;
@@ -57,7 +57,7 @@ int32_t sub_144dbbb30(void *a1, struct s_144dbbb30_1 *a2, uint32_t a3)
             v15 = *(uint16_u *)&local_34[2];
             v16 = 0;
             do {
-                if (*(float_u *)(v6 + ((uint64_t)(uint16_t)v15 << 2)) > 0.0f) {
+                if (__builtin_expect(!!(*(float_u *)(v6 + ((uint64_t)(uint16_t)v15 << 2)) > 0.0f), 1)) {
                     a1 = (void *)(((uint64_t)a1 & 0xffffffffffffff00) | 1);
                 } else {
                     v17 = 0;
@@ -85,7 +85,7 @@ int32_t sub_144dbbb30(void *a1, struct s_144dbbb30_1 *a2, uint32_t a3)
             v22 = *(uint16_u *)&local_34[4];
             v23 = 0;
             do {
-                if (*(float_u *)(v6 + ((uint64_t)(uint16_t)v22 << 2)) > 0.0f) {
+                if (__builtin_expect(!!(*(float_u *)(v6 + ((uint64_t)(uint16_t)v22 << 2)) > 0.0f), 1)) {
                     a1 = (void *)(((uint64_t)a1 & 0xffffffffffffff00) | 1);
                 } else {
                     v24 = 0;
@@ -113,7 +113,7 @@ int32_t sub_144dbbb30(void *a1, struct s_144dbbb30_1 *a2, uint32_t a3)
             v29 = *(uint16_u *)&local_34[6];
             v30 = 0;
             do {
-                if (*(float_u *)(v6 + ((uint64_t)(uint16_t)v29 << 2)) > 0.0f) {
+                if (__builtin_expect(!!(*(float_u *)(v6 + ((uint64_t)(uint16_t)v29 << 2)) > 0.0f), 1)) {
                     a1 = (void *)(((uint64_t)a1 & 0xffffffffffffff00) | 1);
                 } else {
                     v31 = 0;
@@ -143,7 +143,7 @@ int32_t sub_144dbbb30(void *a1, struct s_144dbbb30_1 *a2, uint32_t a3)
         v36 = *(uint16_u *)&local_34[8];
         v37 = 0;
         do {
-            if (*(float_u *)(v6 + ((uint64_t)(uint16_t)v36 << 2)) > 0.0f) {
+            if (__builtin_expect(!!(*(float_u *)(v6 + ((uint64_t)(uint16_t)v36 << 2)) > 0.0f), 0)) {
                 a1 = (void *)(((uint64_t)a1 & 0xffffffffffffff00) | 1);
             } else {
                 v38 = 0;

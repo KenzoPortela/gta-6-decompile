@@ -51,7 +51,7 @@ void sub_14210ce80(struct class_146669e00 *a1, void *a2)
     v25 = f32_max_x86(as_f32(as_u32(v24) ^ 0x80000000), v24);
     v26 = f32_fma(v25, 0.0050251256f, -0.0050251256f);
     v27 = f32_min_x86(as_f32((uint32_t)v_select32x4(insert128(0x3ba4a9cf, (uint32_t)-(int32_t)(v26 < 0.0f), 0, 32), u128(0x4080000040800000, 0x4080000040800000), insert128(0x41300000, as_u32(f32_fma(f32_min_x86(1.0f, v26), 11.0f, 4.0f)), 0, 32))), 1.0f / *(float_u *)&g_14abbef4c);
-    if (!(v25 > v27)) {
+    if (__builtin_expect(!!(!(v25 > v27)), 1)) {
         return;
     }
     v28 = v_shuffle32x4(v_fmul32x4(v16, v16), 0, 0, 1, 2, 7);

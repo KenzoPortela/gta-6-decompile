@@ -28,7 +28,7 @@ struct class_1463e32e0 *class_1463e32e0::deleting_dtor(uint32_t a2)
     this->vt = ((struct class_1463e32e0_vtbl *)((void *)&g_1463e32e0));
     this->f0x34_32 = 0;
     v1 = this->f0x38_64;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         sub_144d9c130(v1);
     }
     this->f0x30_32 = 0;

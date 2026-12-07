@@ -33,8 +33,8 @@ void class_1465bca70::sub_1413f60b0()
     uint8_t local_20[32];
 
     *(ptr_u *)local_20 = local_21;
-    *(ptr_u *)&local_20[8] = (void *)sub_140a64340;
     *(ptr_u *)&local_20[16] = (void *)sub_140004380;
+    *(ptr_u *)&local_20[8] = (void *)sub_140a64340;
     *(ptr_u *)&local_20[24] = (void *)sub_140004380;
     this->sub_140ecc5b0(((struct s_140007b80_0 *)(local_20)));
     return;

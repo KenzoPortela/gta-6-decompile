@@ -5,13 +5,13 @@
 
 uint64_t sub_1452d3e40(uint32_t a1, void *a2)
 {
-    uint32_t v1, v2, v3, v11, v15;
+    int32_t v1, v2, v3, v11, v15;
     uint64_t v4, v5, v6, v7, v8, v16, v17, v20;
     void *v9, *v10, *v12, *v14, *v19;
     struct s_1452d3e40_32 *v13, *v18;
 
     v1 = a1 << 4;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         v2 = 0;
     } else {
         v2 = 0;
@@ -44,7 +44,7 @@ uint64_t sub_1452d3e40(uint32_t a1, void *a2)
             v15 = *(uint32_u *)&g_14abbef40;
             v16 = ((uint64_t)v11 << 3) + ((uint64_t)v11 << 5);
             for (;;) {
-                if (v13->f0x14_8 == 0) {
+                if (__builtin_expect(!!(v13->f0x14_8 == 0), 0)) {
                     if (v13->f0x18_32 + v13->f0x20_32 < v15) {
                         if ((uint64_t)v13 + 40 == (uint64_t)v14) break;
                         v17 = 40;
@@ -69,7 +69,7 @@ uint64_t sub_1452d3e40(uint32_t a1, void *a2)
         }
         v18 = v13;
     L_b32:
-        if (v18 != v14) {
+        if (__builtin_expect(!!(v18 != v14), 1)) {
             memmove(v18, v14, (uint64_t)*(uint32_u *)v10 * 40 + *(uint64_u *)v12 - (uint64_t)v14);
             *(uint32_u *)v10 = *(uint32_u *)v10 + (uint32_t)(((uint64_t)v14 - (uint64_t)v18) >> 3) * 0x33333333;
         }
@@ -81,7 +81,7 @@ uint64_t sub_1452d3e40(uint32_t a1, void *a2)
         v5 = v2 + 1;
         for (;;) {
             if ((uint32_t)v5 >= v1) {
-                if ((uint32_t)v5 == v1) {
+                if (__builtin_expect(!!((uint32_t)v5 == v1), 1)) {
                     v5 = v1;
                     break;
                 }

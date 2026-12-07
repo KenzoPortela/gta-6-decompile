@@ -11,7 +11,7 @@ void sub_1455b7970(struct s_1455b7970_0 *a1)
 
     v1 = a1->f0x14_32 & *(uint32_u *)&g_147c32c74;
     a1->f0x14_32 = v1;
-    if (((uint8_t)v1 & 0x20) != 0) {
+    if (__builtin_expect(!!(((uint8_t)v1 & 0x20) != 0), 0)) {
         v2 = a1->f0x8_64;
         if ((uint8_t)sub_144ead4e0(v2, a1->f0x28_64) == 0) {
             a1->f0x14_32 = v1 & 0xffffffdf;

@@ -25,7 +25,7 @@ int8_t sub_141ffa640(uint32_t a1, uint32_t a2)
         for (;;) {
             v7 = *(uint32_u *)(v3 + v5) == a2;
             v6 = v7;
-            if (v7) {
+            if (__builtin_expect(!!(v7), 1)) {
                 return v6;
             }
             if (v4 == v5) {

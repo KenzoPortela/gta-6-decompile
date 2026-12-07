@@ -10,7 +10,7 @@
 struct class_146559680 *class_146559680::vf3()
 {
     struct class_146559680 *v1;
-    uint16_t v2, v7, v28, v36, v45;
+    int16_t v2, v7, v28, v36, v45;
     uint64_t v3, v4, v6, v11, v12, v13, v15, v16, v25, v27, v29, v30, v31, v33, v35, v37, v38, v39, v41,
         v43, v46, v47, v48, v51;
     void *v5, *v8, *v17, *v26, *v32, *v34, *v40, *v42, *v49, *v50, *v52, *v54;
@@ -18,7 +18,7 @@ struct class_146559680 *class_146559680::vf3()
     uint128_t v23;
 
     v1 = (struct class_146559680 *)sub_144f97130(144);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return v1;
     }
     v1->vt = ((struct class_146559680_vtbl *)((void *)&g_146559680));
@@ -79,7 +79,7 @@ struct class_146559680 *class_146559680::vf3()
     v1->f0x30_64 = 0;
     v1->f0x38_32 = 0;
     v28 = this->f0x38_16;
-    if (v28 != 0) {
+    if (__builtin_expect(!!(v28 != 0), 1)) {
         v29 = (uint64_t)v28 << 3;
         v1->f0x38_16 = v28;
         v1->f0x3a_16 = v28;
@@ -104,7 +104,7 @@ struct class_146559680 *class_146559680::vf3()
     v1->f0x40_64 = 0;
     v1->f0x48_32 = 0;
     v36 = this->f0x48_16;
-    if (v36 != 0) {
+    if (__builtin_expect(!!(v36 != 0), 1)) {
         v37 = (uint64_t)v36 << 3;
         v1->f0x48_16 = v36;
         v1->f0x4a_16 = v36;

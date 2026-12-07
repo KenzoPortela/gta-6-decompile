@@ -12,7 +12,7 @@ struct class_1465b4e30 *class_1465b4e30::deleting_dtor(uint64_t a2)
     this->vt = ((struct class_1465b4e30_vtbl *)((void *)&g_1465b4cb0));
     this->f0x2c_32 = 0;
     v1 = (void *)this->f0x30_64;
-    if ((uint64_t)this + 56 != (uint64_t)v1 && v1 != NULL) {
+    if (__builtin_expect(!!((uint64_t)this + 56 != (uint64_t)v1 && v1 != NULL), 0)) {
         sub_144d9c130(((uint64_t)(v1)));
         a2 = (uint32_t)a2;
     }

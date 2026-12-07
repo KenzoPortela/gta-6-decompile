@@ -14,7 +14,7 @@ void sub_1420a1790(void *a1, uint32_t a2, uint32_t a3, uint32_t a4)
     struct s_1420a1790_34 *v4;
     uint64_t v5;
 
-    if (a3 > 2) {
+    if (__builtin_expect(!!(a3 > 2), 0)) {
         *(uint128_t *)a1 = 0;
         return;
     }
@@ -43,7 +43,7 @@ void sub_1420a1790(void *a1, uint32_t a2, uint32_t a3, uint32_t a4)
         v4 = (void *)v4 + 24;
         v5 = v5 - 1;
     }
-    if ((int32_t)a4 >= 0 && v4->f0xc_32 > a4) {
+    if (__builtin_expect(!!((int32_t)a4 >= 0 && v4->f0xc_32 > a4), 1)) {
         *(uint128_t *)a1 = *(uint128_t *)(v4->f0x10_64 + (uint64_t)a4 * 48 + 16);
         return;
     }

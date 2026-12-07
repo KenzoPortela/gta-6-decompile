@@ -7,7 +7,7 @@
 
 void sub_1459fba10(struct s_1459fba10_0 *a1, uint32_t a2)
 {
-    uint32_t v1, v2, v3, v9, v10, v11, v12, v15, v16, v17, v18, v27, v28;
+    int32_t v1, v2, v3, v9, v10, v11, v12, v15, v16, v17, v18, v27, v28;
     uint64_t v4, v6, v14, v19, v21, v22, v29, v36, v37;
     void *v5, *v7, *v20, *v23, *v25, *v30, *v31, *v32, *v34, *v35;
     uint128_t v8, v26;
@@ -98,8 +98,8 @@ void sub_1459fba10(struct s_1459fba10_0 *a1, uint32_t a2)
         }
         v1 = (v1 + 1) & (a1->f0x0_32 - 1);
     }
-    v36 = v3;
     v37 = (uint64_t)v2 * 272 + (uint64_t)v5;
+    v36 = v3;
     *(uint8_t *)(v36 + v37) = 128;
     sub_141cc1600(*(uint64_u *)((v36 << 4) + v37 + 24));
     a1->f0x4_32 = a1->f0x4_32 - 1;

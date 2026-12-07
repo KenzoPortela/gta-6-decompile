@@ -22,11 +22,11 @@ void sub_1418f76f0(struct s_1418f76f0_0 *a1, struct s_1418f76f0_1 *a2)
     uint16_t v8;
 
     v1 = *(uint32_u *)&g_14a226be4;
-    if (v1 == *(uint32_u *)&g_14a226be0) {
+    if (__builtin_expect(!!(v1 == *(uint32_u *)&g_14a226be0), 0)) {
         a2->f0xa0_32 = a2->f0xa0_32 - 1;
     } else {
-        v2 = (uint64_t)v1 * 656;
         *(uint32_u *)&g_14a226be4 = v1 + 1;
+        v2 = (uint64_t)v1 * 656;
         v3 = (void *)g_14a226bf0 + v2;
         *(v256_u *)v3 = v256(0, 0, 0, 0);
         *(uint64_u *)(g_14a226c10 + v2) = 0;
@@ -87,7 +87,7 @@ void sub_1418f7850(struct s_1418f7850_0 *a1, struct s_1418f7850_1 *a2, void *a3)
     *(uint128_t *)((void *)a1 + 416) = *(uint128_t *)((void *)a2 + 416);
     *(uint128_t *)((void *)a1 + 432) = *(uint128_t *)((void *)a2 + 432);
     *(uint128_t *)((void *)a1 + 448) = *(uint128_t *)((void *)a2 + 448);
-    if ((void *)a2 == a1) {
+    if (__builtin_expect(!!((void *)a2 == a1), 0)) {
         a1->f0x258_64 = a2->f0x258_64;
     } else {
         a1->f0x1d4_32 = 0;
@@ -95,7 +95,7 @@ void sub_1418f7850(struct s_1418f7850_0 *a1, struct s_1418f7850_1 *a2, void *a3)
         if (v1 != 0) {
             v2 = (void *)a2 + 472;
             v3 = (uint64_t)v1 << 2;
-            if (a1->f0x1d0_32 < v1) {
+            if (__builtin_expect(!!(a1->f0x1d0_32 < v1), 0)) {
                 a1->f0x1d0_32 = v1;
             }
             memcpy((void *)a1 + 472, v2, v3);
@@ -103,13 +103,13 @@ void sub_1418f7850(struct s_1418f7850_0 *a1, struct s_1418f7850_1 *a2, void *a3)
         }
         a1->f0x258_64 = a2->f0x258_64;
         v4 = a2->f0x260_16;
-        if (v4 < 8964) {
+        if (__builtin_expect(!!(v4 < 8964), 0)) {
             v5 = ((uint64_t)v4 << 1) + (uint64_t)g_149e4a210;
             v6 = atomic_add16(v5, 1);
         }
         v7 = (struct s_1400b2470_0 *)sub_144fab510();
         v8 = a1->f0x260_16;
-        if (v8 < 8964) {
+        if (__builtin_expect(!!(v8 < 8964), 0)) {
             v9 = ((uint64_t)v8 << 1) + (uint64_t)g_149e4a210;
             v10 = atomic_add16(v9, 0xffff);
             if (v10 == 1) {

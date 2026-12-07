@@ -10,7 +10,7 @@ struct s_1422afdb0_0 *sub_1422afdb0(struct s_1422afdb0_0 *a1, uint64_t a2)
 
     a1->f0xc_32 = 0;
     v1 = (void *)a1->f0x10_64;
-    if ((uint64_t)a1 + 24 != (uint64_t)v1 && v1 != NULL) {
+    if (__builtin_expect(!!((uint64_t)a1 + 24 != (uint64_t)v1 && v1 != NULL), 0)) {
         sub_144d9c130(v1);
         a2 = (uint32_t)a2;
     }

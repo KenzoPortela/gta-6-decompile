@@ -32,7 +32,7 @@ uint64_t class_14639b1f0::vf6()
         sub_144ed0120(local_120, 0, ((void *)(v3)));
         v4 = (uint8_t)sub_14519fae0(((struct class_146600350 *)(sub_144e25a00(((struct class_146568df0 *)(this->f0x10_64))))), ((struct s_1400704c0_1 *)(local_120)));
         this->f0x19_8 = v4;
-        if (v1 != v4) {
+        if (__builtin_expect(!!(v1 != v4), 0)) {
             this->vt->vf57__purecall(this, this->f0x18_8);
             v2 = this->f0x19_8;
         }

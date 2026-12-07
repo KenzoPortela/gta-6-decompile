@@ -24,7 +24,7 @@ void class_1462a9160::vf95(struct s_140001440_32 *a2)
     v4 = v_fadd32x4(v_shuffle32x4(v3, v3, 0, 2, 4, 6), v_shuffle32x4(v3, v3, 1, 3, 5, 7));
     v5 = v_fadd32x4(v_shuffle32x4(v4, v4, 0, 2, 4, 6), v_shuffle32x4(v4, v4, 1, 3, 5, 7));
     this->f0x130_32 = v5;
-    if (!(100.0f > as_f32((uint32_t)v5))) {
+    if (__builtin_expect(!!(!(100.0f > as_f32((uint32_t)v5))), 1)) {
         return;
     }
     v6 = (struct s_141fa4c20_32 *)sub_14501d140(a2->f0x9c_32);

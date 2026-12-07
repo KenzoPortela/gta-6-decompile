@@ -31,11 +31,11 @@ void class_1466ff1b0::dtor()
     void *v1;
 
     this->vt = ((struct class_1466ff1b0_vtbl *)((void *)&g_1466ff1b0));
-    if (this->f0x110_32 != 0x1ffff) {
+    if (__builtin_expect(!!(this->f0x110_32 != 0x1ffff), 0)) {
         sub_141307ff0(((char *)((void *)this)) + 272);
     }
     v1 = (void *)this->f0xa0_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         VCALL(v1, 2)(v1);
     }
     sub_140c41c40(((struct s_140a16ed0_0 *)(((char *)((void *)this)) + 136)));

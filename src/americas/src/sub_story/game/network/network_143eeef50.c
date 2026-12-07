@@ -68,13 +68,13 @@ void sub_143eeef50(void *a1, void *a2, void *a3, uint64_t a4, uint64_t a5, uint6
             if (v30 < 1) goto continue_b8;
             *(uint32_u *)local_6c = 1;
             v31 = v4->f0xc_32 * v30;
-            *(uint32_u *)&local_6c[4] = v6 < v31 ? v6 : v31;
             v32 = v1->f0xc_32;
             v33 = v1->f0x8_32;
+            *(uint32_u *)&local_6c[4] = v6 < v31 ? v6 : v31;
             v34 = v32 * v33;
             v35 = v30 * v34;
-            v36 = v32 * v9 + *(uint64_u *)&local_6c[20];
             *(uint32_u *)&local_6c[8] = v32 < v35 ? v32 : v35;
+            v36 = v32 * v9 + *(uint64_u *)&local_6c[20];
             v37 = ((v22 * v34) << 1) + *(uint64_u *)&local_6c[36];
             v38 = (void *)(((v23 * v33) << 1) + *(uint64_u *)&local_6c[28]);
             if (v7 == 0) {

@@ -6,7 +6,7 @@
 
 int8_t sub_1452cbad0(uint32_t a1)
 {
-    if ((uint8_t)sub_144e238f0(a1) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_144e238f0(a1) != 0), 0)) {
         return 1;
     }
     return sub_145226d60(a1);

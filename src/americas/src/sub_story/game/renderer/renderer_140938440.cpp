@@ -13,14 +13,14 @@ void class_1465e2b80::ctor()
     this->vt = ((struct class_1465e2b80_vtbl *)((void *)&g_1465e2b80));
     this->f0x44_32 = 0;
     v1 = this->f0x48_64;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         sub_144d9c130(v1);
     }
     this->f0x40_32 = 0;
     this->f0x48_64 = 0;
     this->f0x34_32 = 0;
     v2 = this->f0x38_64;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         sub_144d9c130(v2);
     }
     this->f0x30_32 = 0;

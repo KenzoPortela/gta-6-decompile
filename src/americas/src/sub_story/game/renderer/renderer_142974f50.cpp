@@ -13,7 +13,7 @@ struct class_146563820 *class_146563820::deleting_dtor(uint64_t a2)
     this->vt = ((struct class_146563820_vtbl *)((void *)&g_146563820));
     v1 = (void *)this->f0x38_64;
     v2 = this->f0x34_32;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         v3 = ((uint64_t)v2 << 5) + ((uint64_t)v2 << 6);
         do {
             VCALL(v1, 0)(v1, 0);

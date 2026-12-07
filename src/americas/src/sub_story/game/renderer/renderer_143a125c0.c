@@ -21,9 +21,9 @@ uint64_t sub_143a125c0(uint32_t a1)
     local_44 = a1;
     v2 = v1 + 31;
     if ((uint32_t)(v2 >> 5) != 0) {
-        v3 = *(ptr_u *)&g_14ab83ed0;
         v4 = (v2 >> 5) & 0xffffffff;
         v5 = *(ptr_u *)&g_14ab83ed8;
+        v3 = *(ptr_u *)&g_14ab83ed0;
         v6 = 0;
         do {
             v7 = v5 + (v6 << 2);

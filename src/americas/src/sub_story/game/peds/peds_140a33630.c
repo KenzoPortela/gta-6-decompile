@@ -15,7 +15,7 @@ void sub_140a33640(void)
     uint64_t rsi;
     uint64_t rdi;
     uint64_t rbx;
-    uint16_t v1;
+    int16_t v1;
     uint64_t v2, v3, v4;
     uint32_t v5, v10, v12;
     void *v6, *v9, *v11;
@@ -33,7 +33,7 @@ void sub_140a33640(void)
     local_20 = rdi;
     local_28 = rbx;
     v1 = *(uint16_u *)&g_148013648;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return;
     }
     v2 = (uint32_t)(((uint64_t)v1 << 2) + 15) & 0xfffffff0;

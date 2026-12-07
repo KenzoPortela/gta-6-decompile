@@ -23,13 +23,13 @@ int32_t class_146405110::vf27(int32_t a2, uint32_t a3)
 {
     uint32_t v1;
 
-    if (a2 >= 0) {
-        if (a2 == 1) {
-            if (a3 == 1) {
+    if (__builtin_expect(!!(a2 >= 0), 0)) {
+        if (__builtin_expect(!!(a2 == 1), 0)) {
+            if (__builtin_expect(!!(a3 == 1), 1)) {
                 sub_1417c46b0(this);
                 return 0;
             }
-            if (a3 == 0) {
+            if (__builtin_expect(!!(a3 == 0), 1)) {
                 sub_1417c4700(this);
                 return 0;
             }
@@ -40,9 +40,9 @@ int32_t class_146405110::vf27(int32_t a2, uint32_t a3)
             }
             return 0;
         }
-        if (a2 != 0) {
-            if (a2 == 2) {
-                if (a3 == 2) {
+        if (__builtin_expect(!!(a2 != 0), 0)) {
+            if (__builtin_expect(!!(a2 == 2), 0)) {
+                if (__builtin_expect(!!(a3 == 2), 0)) {
                     v1 = 0;
                     this->f0xc4_8 = this->f0xc4_8 | 0x20;
                     return v1;
@@ -51,7 +51,7 @@ int32_t class_146405110::vf27(int32_t a2, uint32_t a3)
                     sub_143437a90(this);
                     return 0;
                 }
-                if (a3 != 0) {
+                if (__builtin_expect(!!(a3 != 0), 1)) {
                     return 0;
                 }
                 sub_1434379d0(this);
@@ -80,7 +80,7 @@ void sub_1417c46b0(struct class_146405110 *a1)
     sub_144ecf9d0(((struct class_1463ca1c0 *)(a1)));
     v1 = (struct s_14529f360_0 *)sub_144dd79f0(*(uint32_u *)(a1->f0x10_64 + 156));
     if (v1 != NULL) {
-        if ((uint8_t)sub_1407fb410(v1, ((struct class_1461bf888 *)(((char *)((void *)a1)) + 408))) != 0) {
+        if (__builtin_expect(!!((uint8_t)sub_1407fb410(v1, ((struct class_1461bf888 *)(((char *)((void *)a1)) + 408))) != 0), 0)) {
             a1->f0xc4_8 = a1->f0xc4_8 | 1;
         }
     }
@@ -171,7 +171,7 @@ void sub_1417c48c0(struct class_146405110 *a1)
     uint128_t local_38;
 
     sub_144ecf9d0(((struct class_1463ca1c0 *)(a1)));
-    if ((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(0, *(uint128_u *)(((char *)((void *)a1)) + 384))) & 7) != 0) {
+    if (__builtin_expect(!!((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(0, *(uint128_u *)(((char *)((void *)a1)) + 384))) & 7) != 0), 1)) {
         v1 = 2;
     } else {
         v2 = ((char *)((void *)a1)) + 368;

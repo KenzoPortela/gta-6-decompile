@@ -11,7 +11,7 @@ int8_t class_146642de0::vf4()
     uint64_t v2;
 
     v1 = (struct s_14559cf00_32 *)sub_145073c10();
-    if (v1->f0xb8b_8 == 1) {
+    if (__builtin_expect(!!(v1->f0xb8b_8 == 1), 0)) {
         if (this->f0x10_8 != 0) {
             return 1;
         }

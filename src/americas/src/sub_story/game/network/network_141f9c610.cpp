@@ -36,7 +36,7 @@ int8_t class_146273850::vf163(struct s_1400189b0_35 *a2)
     if (v3 == NULL) {
         return 0;
     }
-    if ((uint8_t)sub_144e52850(v3->f0x9c_32) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_144e52850(v3->f0x9c_32) != 0), 0)) {
         return 0;
     }
     v4 = (struct s_141f9c610_33 *)VCALL(a2, 62)(a2);

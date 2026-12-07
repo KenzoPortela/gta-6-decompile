@@ -13,7 +13,7 @@ int32_t sub_14205aeb0(void *a1)
 
     v1 = *(ptr_u *)(*(uint64_u *)(*(uint64_u *)&g_14ab760a0 + 1088) + 128);
     v2 = sub_1409c7380(v1, a1);
-    if ((uint8_t)v2 != 0) {
+    if (__builtin_expect(!!((uint8_t)v2 != 0), 0)) {
         return v2;
     }
     return sub_140424c70(v1, a1);

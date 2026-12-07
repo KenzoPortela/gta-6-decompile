@@ -13,7 +13,7 @@ int16_t sub_144ae2570(struct s_144ae2570_0 *a1, void *a2)
     v1 = VCALL(a2, 1)(a2);
     v2 = a1->f0x18_16;
     v3 = (void *)a1->f0x10_64;
-    if (v2 != a1->f0x1a_16) {
+    if (__builtin_expect(!!(v2 != a1->f0x1a_16), 0)) {
         v4 = v2;
         v5 = v3;
     } else {

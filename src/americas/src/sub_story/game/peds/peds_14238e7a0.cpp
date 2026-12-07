@@ -15,11 +15,11 @@ int32_t class_1461cbfa0::vf1(uint32_t a2)
     uint64_t v3;
 
     v1 = (struct s_143600590_0 *)sub_14161fd90();
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = 0;
     } else {
         v3 = sub_142846f70(v1, a2);
-        if ((uint8_t)v3 == 0) {
+        if (__builtin_expect(!!((uint8_t)v3 == 0), 1)) {
             return sub_14332f620(((struct s_1400c69e0_33 *)(sub_140203e00() + 512)), v1, a2);
         }
         v2 = (v3 & 0xffffffffffffff00) | 1;

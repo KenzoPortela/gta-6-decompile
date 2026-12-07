@@ -16,7 +16,7 @@ int8_t sub_141fea6d0(uint32_t a1, uint8_t a2)
     v1 = (struct s_141fea6d0_32 *)sub_1451ad2b0(a1);
     if (v1 != NULL) {
         v2 = sub_144f68b80(v1->f0x9c_32);
-        if (v2 != 0 && *(uint8_t *)(v2 + 0x5ed8) == 0) {
+        if (__builtin_expect(!!(v2 != 0 && *(uint8_t *)(v2 + 0x5ed8) == 0), 1)) {
             return (*(uint8_t *)(v2 + 0x5f20) & 2) == 0;
         }
     }

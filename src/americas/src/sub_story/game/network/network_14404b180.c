@@ -10,7 +10,7 @@ uint64_t class_14659d3e0__vf5(uint64_t a1, void *a2)
     uint64_t v1;
 
     v1 = sub_144e8f430(a2 + 16, *(uint32_u *)&g_14999b21c);
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         return sub_143768250(a2);
     }
     return v1;

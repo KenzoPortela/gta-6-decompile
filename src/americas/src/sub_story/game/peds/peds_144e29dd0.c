@@ -14,7 +14,7 @@ int8_t sub_144e29dd0(struct s_144e29dd0_0 *a1)
     struct s_144e29dd0_33 *v8;
 
     v1 = a1->f0xa0_32;
-    if (((v1 > 0xfffbffff) | ((v1 & 0x10000) == 0)) != 0) {
+    if (__builtin_expect(!!(((v1 > 0xfffbffff) | ((v1 & 0x10000) == 0)) != 0), 1)) {
         return 0;
     }
     v2 = a1->f0xa4_32;

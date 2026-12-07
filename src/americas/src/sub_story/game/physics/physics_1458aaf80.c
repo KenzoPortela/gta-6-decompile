@@ -14,7 +14,7 @@ uint64_t sub_1458aaf80(void *a1, uint64_t a2)
     v1 = ((fn_t)*(uint64_u *)&g_146793d60)(2, 1, 6);
     if (v1 != -1) {
         if (((int32_t (*)(FD_ANYARGS))((fn_t)*(uint64_u *)&g_146793cd0))(v1, local_20, 16)   >= 0) {
-            if ((uint8_t)sub_1458ab000() != 0) {
+            if (__builtin_expect(!!((uint8_t)sub_1458ab000() != 0), 0)) {
                 return v1;
             }
         }
@@ -43,13 +43,13 @@ int8_t sub_1458ab040(uint64_t a1, uint32_t a2, struct s_1458ab040_2 *a3)
     uint8_t local_118[256];
 
     *(uint128_u *)a3 = 0;
-    if (a1 == 0) {
+    if (__builtin_expect(!!(a1 == 0), 0)) {
         ((fn_t)*(uint64_u *)&g_146793cf0)(local_118, 256);
         a1 = (uint64_t)local_118;
     }
     v1 = ((uint32_t (*)(FD_ANYARGS))((fn_t)*(uint64_u *)&g_146793d10))();
     a3->f0x4_32 = v1;
-    if (v1 == -1) {
+    if (__builtin_expect(!!(v1 == -1), 0)) {
         v2 = (struct s_1458ab040_32 *)((fn_t)*(uint64_u *)&g_146793ce8)(a1);
         if (v2 == NULL) {
             return 0;

@@ -9,8 +9,8 @@
 
 struct s_1418bd790_0 *sub_1418bd790(struct s_1418bd790_0 *a1)
 {
-    a1->f0x0_64 = 0;
     a1->f0x8_32 = 0xffffffff;
+    a1->f0x0_64 = 0;
     a1->f0x10_64 = 4;
     a1->f0x58_64 = (uint64_t)&g_14651fb48;
     a1->f0x60_32 = 0;

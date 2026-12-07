@@ -9,7 +9,7 @@ void class_14639aa60::sub_142f62d90()
     uint32_t v1, v2, v3, v5, v6;
     void *v4;
 
-    if (this->f0x100_8 != 1) {
+    if (__builtin_expect(!!(this->f0x100_8 != 1), 1)) {
         return;
     }
     this->f0x100_8 = 0;

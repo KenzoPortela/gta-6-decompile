@@ -20,7 +20,7 @@
 struct class_1466861c0 *class_1466861c0::deleting_dtor(uint32_t a2)
 {
     this->dtor();
-    if (a2 != 0) {
+    if (__builtin_expect(!!(a2 != 0), 0)) {
         ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 96);
     }
     return this;
@@ -59,7 +59,7 @@ void class_146688960::dtor()
 {
     struct s_14537bff0_0 *v1;
     struct s_1414347a0_32 *v2;
-    uint32_t v3, v4, v5, v7, v9, v14, v15, v16, v18, v20;
+    int32_t v3, v4, v5, v7, v9, v14, v15, v16, v18, v20;
     uint64_t v6, v8, v10, v17, v19, v21;
     bool v11, v22;
     struct s_14537bff0_0 *v12;
@@ -87,7 +87,7 @@ void class_146688960::dtor()
                 break;
             }
         }
-        if (v2->f0x18_64 != 0) {
+        if (__builtin_expect(!!(v2->f0x18_64 != 0), 0)) {
             sub_140189080(v2, v1);
         }
     }
@@ -113,7 +113,7 @@ void class_146688960::dtor()
                 break;
             }
         }
-        if (v13->f0x18_64 != 0) {
+        if (__builtin_expect(!!(v13->f0x18_64 != 0), 0)) {
             sub_140189080(v13, v12);
         }
     }

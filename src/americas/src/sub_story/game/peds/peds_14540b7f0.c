@@ -34,7 +34,7 @@ void sub_14540b7f0(struct s_14540b7f0_0 *a1)
         }
         v6 = *(uint32_u *)v3;
         v7 = (uint64_t)v6 & 0x1ffff;
-        if (v7 != 0x1ffff) {
+        if (__builtin_expect(!!(v7 != 0x1ffff), 0)) {
             v8 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v6 >> 17) & 0x1f) << 3));
             if (v8 == NULL) {
                 v9 = 0;

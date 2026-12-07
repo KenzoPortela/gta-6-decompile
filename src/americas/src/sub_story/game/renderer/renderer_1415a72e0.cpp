@@ -35,7 +35,7 @@ void sub_1415a7340(struct s_1415a7340_0 *a1)
 {
     int64_t v1;
 
-    if ((int32_t)a1->f0x21c_32 > 0) {
+    if (__builtin_expect(!!((int32_t)a1->f0x21c_32 > 0), 0)) {
         v1 = 0;
         for (;;) {
             sub_144fe1540(((struct class_14668ad08 *)(*(uint64_u *)&g_14a95dee0 + 0x20ba0)), *(uint32_u *)(((char *)((void *)a1)) + (v1 << 2) + 532));

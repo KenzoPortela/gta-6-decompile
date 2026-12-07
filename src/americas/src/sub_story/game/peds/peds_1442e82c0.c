@@ -19,7 +19,7 @@ int8_t class_1465d6590__vf4(uint64_t a1, struct s_1442e82c0_1 *a2)
         return 0 & 1;
     }
     v2 = (struct s_1442e82c0_33 *)v1->f0x18_64;
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 0)) {
         v2 = (struct s_1442e82c0_33 *)v1->f0x10_64;
         if (v2 == NULL) {
             return 0 & 1;
@@ -36,7 +36,7 @@ int8_t class_1465d6590__vf4(uint64_t a1, struct s_1442e82c0_1 *a2)
             v8 = *(ptr_u *)(v5 + v7);
             if (v8 == NULL) goto continue_b7;
             v9 = VCALL(v8, 0)(v8, 0xadc84bc3);
-            if ((uint8_t)v9 != 0) {
+            if (__builtin_expect(!!((uint8_t)v9 != 0), 0)) {
                 return v8->f0x44_8 & 1;
             }
         continue_b7:

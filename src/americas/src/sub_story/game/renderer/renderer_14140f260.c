@@ -7,13 +7,13 @@
 void sub_14140f260(struct s_14140f260_0 *a1, struct s_14140f260_1 *a2)
 {
     struct s_14140f260_32 *v1;
-    uint8_t v2;
+    int8_t v2;
     uint32_t v3, v4;
     uint64_t v5;
     void *v6;
     uint8_t local_40[32];
 
-    if (a2 == NULL) {
+    if (__builtin_expect(!!(a2 == NULL), 1)) {
         return;
     }
     v1 = (struct s_14140f260_32 *)a1->f0x0_64;

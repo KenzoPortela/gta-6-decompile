@@ -10,7 +10,7 @@ struct s_1403b4e90_1 *sub_14432f970(struct s_14432f970_0 *a1, struct s_14432f970
     struct s_1403b4e90_1 *v1;
 
     v1 = (struct s_1403b4e90_1 *)sub_144db7a60(a1->f0x10_64);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         return v1;
     }
     return sub_1403b4e90(a2->f0x8_64, v1, 0);

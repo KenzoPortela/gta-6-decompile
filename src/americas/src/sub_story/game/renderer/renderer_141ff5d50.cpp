@@ -15,7 +15,7 @@ int32_t class_1463c6360::vf28()
 
     sub_144ecf9d0(((struct class_1463ca1c0 *)(this)));
     v1 = (struct s_141ff5d50_32 *)this->f0x290_64;
-    if (v1 != NULL && v1->f0x30_32 == 256) {
+    if (__builtin_expect(!!(v1 != NULL && v1->f0x30_32 == 256), 0)) {
         v2 = (struct s_141ff5d50_34 *)sub_144fa1860(*(uint32_u *)(this->f0x10_64 + 156));
         if (v2 != NULL) {
             v3 = atomic_or8((uint64_t)&v2->f0xfec_8, 1);

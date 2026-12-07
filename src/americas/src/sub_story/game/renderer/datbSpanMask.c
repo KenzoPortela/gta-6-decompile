@@ -7,7 +7,7 @@
 
 uint64_t sub_1444897a0(uint64_t a1, struct s_1444897a0_1 *a2)
 {
-    uint32_t v1, v7;
+    int32_t v1, v7;
     void *v2, *v4, *v5;
     uint64_t v3, v6;
     uint64_t local_10;
@@ -42,8 +42,8 @@ uint64_t sub_1444897a0(uint64_t a1, struct s_1444897a0_1 *a2)
     case 4:
         v7 = a2->f0x20_32 << 3;
         a2->f0x28_32 = v7;
-        a2->f0x2c_16 = 0;
         v4 = (void *)a2->f0x8_64;
+        a2->f0x2c_16 = 0;
         v5 = (void *)a2->f0x10_64;
         v6 = v7;
         break;

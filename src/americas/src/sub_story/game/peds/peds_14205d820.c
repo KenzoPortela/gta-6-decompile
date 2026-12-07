@@ -14,7 +14,7 @@ struct s_14205d820_0 *sub_14205d820(struct s_14205d820_0 *a1, struct s_14205d820
     uint64_t v2;
 
     v1 = (struct s_14205d820_32 *)sub_1450572a0(*(uint32_u *)((a2->f0x8_64 & 0xfffffffffffffff0) + 156));
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = 0;
     } else if ((v1->f0x10_8 & 4) == 0) {
         v2 = 0;

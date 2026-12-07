@@ -14,7 +14,7 @@ void *sub_1453e5d50(struct s_144db7a60_0 *a1, uint32_t a2, void *a3)
 
     v1 = *(uint32_u *)(sub_144db7a60(a1) + 156);
     v2 = *(ptr_u *)(sub_144d9f7c0(v1) + 7856);
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 0)) {
         *(uint32_u *)a3 = 0x3e000000;
         v3 = NULL;
     } else {

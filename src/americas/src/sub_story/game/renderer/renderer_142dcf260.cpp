@@ -21,8 +21,8 @@ int8_t class_146380340::vf4()
         }
     }
     v2 = this->f0x78_32;
-    v3 = (void *)this->f0x80_64;
     v4 = v2 << 4;
+    v3 = (void *)this->f0x80_64;
     if (v4 == 0) {
         v5 = 0;
     } else {

@@ -16,7 +16,7 @@ void sub_1407c5a40(struct s_1407c5a40_0 *a1, void *a2, uint8_t a3)
     uint64_t v6;
 
     v1 = (struct s_1407c5a40_32 *)sub_144f4a070(0);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         *(uint128_t *)a1 = *(uint128_t *)a2;
         return;
     }

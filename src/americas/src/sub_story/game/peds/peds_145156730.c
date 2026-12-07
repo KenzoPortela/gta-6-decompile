@@ -28,11 +28,11 @@ int32_t sub_145156730(void *a1, void *a2, void *a3, uint32_t a4, uint64_t a5, ui
     v5 = v_fadd32x4(v_shuffle32x4(v4, v4, 0, 2, 4, 6), v_shuffle32x4(v4, v4, 1, 3, 5, 7));
     local_88 = v_fadd32x4(v_shuffle32x4(v5, v5, 0, 2, 4, 6), v_shuffle32x4(v5, v5, 1, 3, 5, 7));
     v6 = (uint32_t)sub_1451569b0(&local_88, local_78, &local_a8, a4, v2, v1);
-    if (v6 != v1) {
+    if (__builtin_expect(!!(v6 != v1), 0)) {
         local_a8 = *(uint128_t *)a1;
         v7 = *(uint128_t *)a2;
         local_98 = v_fmul32x4(v7, v7);
-        if ((uint32_t)sub_140282da0(&local_98, &local_a8, v2, v1, v6) != v1) {
+        if (__builtin_expect(!!((uint32_t)sub_140282da0(&local_98, &local_a8, v2, v1, v6) != v1), 0)) {
             v8 = 0;
             v9 = 0;
         } else {
@@ -51,7 +51,7 @@ int32_t sub_145156730(void *a1, void *a2, void *a3, uint32_t a4, uint64_t a5, ui
         }
         *(uint128_t *)a3 = v8;
     } else {
-        if (a4 == 1) {
+        if (__builtin_expect(!!(a4 == 1), 0)) {
             v20 = *(uint128_t *)a1;
             v21 = v_shuffle32x4(v_fmul32x4(v20, v20), 0, 0, 1, 2, 7);
             v22 = v_fadd32x4(v_shuffle32x4(v21, v21, 0, 2, 4, 6), v_shuffle32x4(v21, v21, 1, 3, 5, 7));
@@ -133,7 +133,7 @@ int32_t sub_1451569b0(uint64_t a1, uint64_t a2, void *a3, uint32_t a4, uint64_t 
             sub_1402816f0(&local_138, &local_148, &local_f8, &local_198, &local_1a8);
             v14 = local_198;
             v15 = local_1a8;
-            if (v4 != 0) {
+            if (__builtin_expect(!!(v4 != 0), 1)) {
                 v16 = 0;
                 for (;;) {
                     v17 = v3 + v16;
@@ -153,7 +153,7 @@ int32_t sub_1451569b0(uint64_t a1, uint64_t a2, void *a3, uint32_t a4, uint64_t 
                     } else {
                         v23 = rcpps(v19);
                         v24 = v_fmul32x4(v_fmuladd32x4(v_fneg32x4(v_fmuladd32x4(v19, v23, u128(0xbf800000bf800000, 0xbf800000bf800000))), v23, v23), local_1b8);
-                        if ((v_fcmp_olt32x4(v19 ^ u128(0x8000000080000000, 0x8000000080000000), v19) & u128(0x8000000080000000, 0x8000000080000000)) == 0) {
+                        if (__builtin_expect(!!((v_fcmp_olt32x4(v19 ^ u128(0x8000000080000000, 0x8000000080000000), v19) & u128(0x8000000080000000, 0x8000000080000000)) == 0), 0)) {
                             v15 = v_fmin_x86_32x4(v15, v24);
                         } else {
                             v14 = v_fmax_x86_32x4(v14, v24);

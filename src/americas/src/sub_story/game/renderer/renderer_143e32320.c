@@ -9,7 +9,7 @@ void *sub_143e32320(void)
     void *v1;
 
     v1 = (void *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(32, 4);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_145a2fbb0(v1);
     }
     return v1;

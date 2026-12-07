@@ -15,11 +15,11 @@ void sub_1420b5860(struct s_1420b5860_0 *a1, struct s_1420b5860_1 *a2)
         a1->f0xc_32 = 0;
         v1 = a2->f0xc_32;
         if (v1 != 0) {
-            v2 = (void *)a2->f0x10_64;
             v3 = (uint64_t)v1 << 3;
+            v2 = (void *)a2->f0x10_64;
             if (a1->f0x8_32 < v1) {
                 v4 = a1->f0x10_64;
-                if (v4 != 0) {
+                if (__builtin_expect(!!(v4 != 0), 0)) {
                     sub_144d9c130(v4);
                 }
                 a1->f0x10_64 = 0;

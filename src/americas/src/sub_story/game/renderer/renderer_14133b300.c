@@ -17,7 +17,7 @@ int32_t sub_14133b300(uint32_t a1, struct s_14133b300_1 *a2)
 
     v1 = *(ptr_u *)&g_1492d7da8;
     v2 = (void *)sub_14133b390(v1->f0x28_64, v1->f0x30_32, a1);
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 0)) {
         v3 = 0;
     } else {
         VCALL(v2, 3)(v2, &local_20);

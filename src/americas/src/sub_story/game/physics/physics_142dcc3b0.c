@@ -18,8 +18,8 @@ void sub_142dcc3b0(struct s_142dcc3b0_0 *a1)
     if (v1 == 0x1ffff) {
         return;
     }
-    v2 = *(ptr_u *)&g_14abb6918;
     v3 = v1 & 0x1ffff;
+    v2 = *(ptr_u *)&g_14abb6918;
     v4 = (void *)v2->f0x28_64;
     v5 = v2->f0x30_32;
     v6 = *(uint32_u *)(v4 + ((uint64_t)v3 << 2));

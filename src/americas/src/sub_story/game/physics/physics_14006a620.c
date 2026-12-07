@@ -8,7 +8,7 @@
 int32_t sub_14006a620(void *a1, struct s_14006a620_1 *a2, struct s_14006a620_2 *a3, struct s_14006a620_3 *a4, uint8_t a5, uint8_t a6)
 {
     uint64_t rbx;
-    uint8_t v1, v2, v6, v7, v8, v35;
+    int8_t v1, v2, v6, v7, v8, v35;
     uint32_t v3, v10, v11, v30, v34, v47;
     struct s_14006a620_32 *v4;
     struct s_14006a620_33 *v5;
@@ -29,7 +29,7 @@ int32_t sub_14006a620(void *a1, struct s_14006a620_1 *a2, struct s_14006a620_2 *
     }
     v4 = (struct s_14006a620_32 *)sub_144eb5520(a1, a2, a3);
     v5 = (struct s_14006a620_33 *)sub_144eb5520(a1, a3, a4);
-    if (v4 == NULL || v5 == NULL) {
+    if (__builtin_expect(!!(v4 == NULL || v5 == NULL), 0)) {
         return v3;
     }
     v6 = v5->f0x1b_8;

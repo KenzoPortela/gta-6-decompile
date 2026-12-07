@@ -8,7 +8,7 @@
 void sub_142a71ca0(struct s_142a71ca0_0 *a1, struct s_142a71ca0_1 *a2)
 {
     uint16_t v1, v2, v16;
-    uint64_t v3, v5, v6, v7, v10, v15, v18, v19;
+    int64_t v3, v5, v6, v7, v10, v15, v18, v19;
     v256_t v4, v8, v14;
     void *v9, *v11, *v12, *v13, *v17;
 

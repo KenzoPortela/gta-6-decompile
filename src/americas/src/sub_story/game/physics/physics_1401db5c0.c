@@ -12,7 +12,7 @@ int32_t sub_1401db5c0(struct s_1401db5c0_0 *a1, uint128_t a2, void *a3, uint8_t 
     v2 = a1->f0x144_f32 > as_f32((uint32_t)a2);
     v3 = v1 & 2;
     if ((((v3 == 0) & v2) | a5) != 1) {
-        if (((uint8_t)v1 & 2) == 0 || v2) {
+        if (__builtin_expect(!!(((uint8_t)v1 & 2) == 0 || v2), 1)) {
             if ((v2 | (uint8_t)(v3 >> 1)) == 0) {
                 v4 = a4 == 0;
                 v5 = 0xf932ca6;

@@ -23,7 +23,7 @@ uint64_t sub_143df6ae0(struct s_143df6ae0_0 *a1)
     v3 = v1->f0x8_32;
     v4 = (struct s_143df6ae0_33 *)v1->f0x0_64;
     local_10 = (uint64_t)v4;
-    if (((v2 + 0x1fffff >= (uint64_t)v4) & (v2 <= (uint64_t)v4)) == 1) {
+    if (__builtin_expect(!!(((v2 + 0x1fffff >= (uint64_t)v4) & (v2 <= (uint64_t)v4)) == 1), 1)) {
         v5 = *(uint64_u *)&g_14abce1e8;
         v6 = (uint64_t)&local_10 - v5;
         if (((v6 > 0xffffff) | ((uint64_t)&local_10 < v5)) == 0) {

@@ -18,7 +18,7 @@ int8_t class_14660e4b0::vf4(struct s_14004dc20_0 *a2)
         v2 = (struct s_14175c9b0_33 *)sub_140de5ee0(v1->f0x9c_32);
         if (v2 != NULL) {
             v3 = sub_14175ca00(v2->f0x8_64, v2->f0x1640_8);
-            if ((uint8_t)v3 != 0) {
+            if (__builtin_expect(!!((uint8_t)v3 != 0), 0)) {
                 return 1;
             }
         }

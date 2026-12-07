@@ -16,12 +16,12 @@ struct class_146632ec0 *class_146632ec0__deleting_dtor(struct class_146632ec0 *s
 
     self->vt = ((struct class_146632ec0_vtbl *)((void *)&g_146632ec0));
     v1 = (struct s_14503e5c0_0 *)self->f0x30_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_14503e5c0(v1);
     }
     self->vt = ((struct class_146632ec0_vtbl *)((void *)&g_146632e80));
     v2 = (void *)self->f0x20_64;
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 0)) {
         VCALL(v2, 0)(v2, 1);
         self->f0x20_64 = 0;
     }

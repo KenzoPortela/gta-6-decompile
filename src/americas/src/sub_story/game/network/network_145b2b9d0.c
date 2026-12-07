@@ -16,7 +16,7 @@ int32_t sub_145b2b9d0(uint32_t a1, struct s_145b2ba20_0 *a2, struct s_145b2ba20_
         v3 = (v2 << 7) + (v2 << 8);
         do {
             v1 = sub_145b2ba20(a2, a3);
-            if ((uint8_t)v1 != 0) {
+            if (__builtin_expect(!!((uint8_t)v1 != 0), 0)) {
                 return v1;
             }
             a2 = (void *)a2 + 384;

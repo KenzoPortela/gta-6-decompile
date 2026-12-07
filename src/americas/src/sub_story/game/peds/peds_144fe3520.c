@@ -16,7 +16,7 @@ uint64_t sub_144fe3520(uint32_t a1, uint8_t a2)
     uint128_t v9, v13, v23, v27, v37, v41;
 
     v1 = (struct s_144fe3520_32 *)sub_144fe37f0(a1);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         return (uint64_t)v1;
     }
     v2 = v1->f0x30_32;
@@ -104,7 +104,7 @@ break_144fe369d:
                     return (uint64_t)v1;
                 }
                 v1 = *(ptr_u *)(v1->f0x28_64 + ((uint64_t)*(uint32_u *)(v8 + (uint64_t)(v45 >> 4) * 144 + ((uint64_t)(v44 & 0xf) << 3) + 20) << 3));
-                if (v1 == NULL) {
+                if (__builtin_expect(!!(v1 == NULL), 1)) {
                     return (uint64_t)v1;
                 }
                 return (uint64_t)v1;

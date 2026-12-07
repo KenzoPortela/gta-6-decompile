@@ -37,12 +37,12 @@ void sub_144d99320(struct s_144d99320_0 *a1)
     }
     a1->f0x3160_32 = 0;
     a1->f0x3164_8 = 0;
-    if (a1->f0x3168_64 == 0) {
+    if (__builtin_expect(!!(a1->f0x3168_64 == 0), 1)) {
         return;
     }
     sub_140004b40(&g_14abbf350);
     v5 = (struct s_1452dfd90_0 *)a1->f0x3168_64;
-    if (v5 != NULL) {
+    if (__builtin_expect(!!(v5 != NULL), 0)) {
         sub_1452dfd90(v5, (void *)a1 + 0x3168);
     }
     a1->f0x3168_64 = 0;

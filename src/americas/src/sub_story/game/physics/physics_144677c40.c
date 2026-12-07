@@ -37,8 +37,8 @@ int8_t sub_144677c40(struct class_14665a9a0 *a1)
         v11 = *(float_u *)(g_149e4471c + (v10 << 2));
     } else {
         v12 = v2 | 0x40000;
-        a1->f0x128_32 = v12;
         v11 = *(float_u *)&g_149e44720;
+        a1->f0x128_32 = v12;
         v10 = v12;
     }
     v13 = (uint128_t)as_u32(v11 * v11);
@@ -54,7 +54,7 @@ uint64_t sub_144677d20(uint32_t a1)
     struct s_144677d20_34 *v5;
     void *v8;
     struct s_144677d20_35 *v9;
-    uint16_t v10;
+    int16_t v10;
     uint8_t local_38[48];
 
     v1 = (struct s_144677d20_32 *)sub_144dd79f0(a1);

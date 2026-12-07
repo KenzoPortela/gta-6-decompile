@@ -10,10 +10,10 @@ void sub_143e95370(uint32_t a1, uint32_t a2, uint8_t a3)
     struct s_143e95370_32 *v1;
 
     v1 = (struct s_143e95370_32 *)sub_141397390(a1);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return;
     }
-    if (a3 == 0) {
+    if (__builtin_expect(!!(a3 == 0), 1)) {
         if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 17))(v1)   != 0) {
             return;
         }

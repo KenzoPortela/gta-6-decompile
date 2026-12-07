@@ -77,7 +77,7 @@ uint64_t sub_1404e1ac0(struct s_1404e1ac0_0 *a1)
     }
     v4 = local_28;
     v5 = (struct s_1406b8d70_0 *)sub_144fab120(a1->f0x9c_32);
-    if (v5 != NULL) {
+    if (__builtin_expect(!!(v5 != NULL), 0)) {
         v5 = (struct s_1406b8d70_0 *)sub_1406b8d70(v5);
         if (v4 != 0 || *(uint8_t *)(((char *)((void *)v5)) + 117) == 0) {
             v6 = v4;

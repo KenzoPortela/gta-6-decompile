@@ -175,7 +175,7 @@ void class_1466d3210::vf45()
                     }
                 }
                 v48 = v_fadd32x4(v65, v68);
-                if ((uint8_t)v7 == 0) {
+                if (__builtin_expect(!!((uint8_t)v7 == 0), 1)) {
                     *(uint128_t *)v54 = v_fadd32x4(v67, v68);
                 }
             continue_b26:

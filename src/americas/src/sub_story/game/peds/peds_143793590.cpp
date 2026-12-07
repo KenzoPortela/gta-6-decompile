@@ -42,7 +42,7 @@ int8_t sub_1437935f0(void *a1, struct s_1437935f0_1 *a2, uint32_t a3)
     uint128_t local_78;
     uint128_t local_68;
 
-    if (((uint8_t)((a3 & 0x20) >> 5) | (a3 == 0)) == 0) {
+    if (__builtin_expect(!!(((uint8_t)((a3 & 0x20) >> 5) | (a3 == 0)) == 0), 0)) {
         v1 = atan2f(*(uint128_u *)(((char *)((void *)a2)) + 80) ^ u128(0x8000000080000000, 0x8000000080000000), a2->f0x54_32);
         v2 = as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= as_f32((uint32_t)v1)), 0x40490fdb, u128(0xc0490fdbc0490fdb, 0xc0490fdbc0490fdb)));
         v3 = fmodf(v2 + as_f32((uint32_t)v1), 6.2831855f);

@@ -16,7 +16,7 @@ void sub_144985170(struct s_144db7a60_0 *a1, struct s_144985170_1 *a2)
     float v8;
 
     v1 = a2->f0x0_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return;
     }
     v2 = *(uint32_u *)(sub_144db7a60(a1) + 156);
@@ -37,7 +37,7 @@ void sub_144985170(struct s_144db7a60_0 *a1, struct s_144985170_1 *a2)
         case 1: case 4:
             v8 = v4->f0x58c_f32 - *(float_u *)&g_14abbef4c;
             v4->f0x58c_f32 = v8;
-            if (v8 > 0.0f) {
+            if (__builtin_expect(!!(v8 > 0.0f), 1)) {
                 v6 = 0;
             }
             break;
@@ -51,7 +51,7 @@ void sub_144985170(struct s_144db7a60_0 *a1, struct s_144985170_1 *a2)
             __unreachable();
         }
     }
-    if (v1 - 4 >= 3) {
+    if (__builtin_expect(!!(v1 - 4 >= 3), 1)) {
         if (v1 - 2 < 2) {
             a2->f0x19_8 = 0;
             goto L_b18;
@@ -59,8 +59,8 @@ void sub_144985170(struct s_144db7a60_0 *a1, struct s_144985170_1 *a2)
         if (v1 != 1) goto L_b18;
     L_b12:
         if ((a2->f0x4_32 | 2) != 3) {
-            a2->f0x1a_8 = 1;
             a2->f0x18_16 = 1;
+            a2->f0x1a_8 = 1;
             goto L_b20;
         }
         a2->f0x1a_8 = 1;
@@ -74,7 +74,7 @@ L_b15:
         a2->f0x19_8 = 1;
     }
 L_b18:
-    if (v7) {
+    if (__builtin_expect(!!(v7), 0)) {
         if (v1 != 6) {
             a2->f0x18_8 = 1;
         } else {

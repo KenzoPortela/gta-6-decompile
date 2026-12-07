@@ -31,7 +31,7 @@ uint64_t sub_1403c94d0(struct s_1403c94d0_0 *a1)
     uint32_t v2;
 
     v1 = sub_144ddb170(a1->f0x0_16);
-    if ((uint8_t)v1 != 0) {
+    if (__builtin_expect(!!((uint8_t)v1 != 0), 0)) {
         v2 = *(uint32_u *)&g_14abbef40 - a1->f0x4_32;
         if (v2 >= 2001) {
             return sub_144ea5480(a1);

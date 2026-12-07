@@ -15,7 +15,7 @@ int32_t sub_143c93080(int32_t a1, struct s_140394fb0_0 *a2)
     if (a1 < 834330132) {
         if (a1 > -590717634) {
             if (a1 == -590717633) goto L_143c930e4;
-            if (a1 == 147004056) {
+            if (__builtin_expect(!!(a1 == 147004056), 1)) {
                 return (rsi & 0xffffffffffffff00) | (uint8_t)(*(uint32_u *)(*(uint64_u *)(*(uint64_u *)&g_14abbeef0 + 32) + 1280) != 0);
             }
             return v1;

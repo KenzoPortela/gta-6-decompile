@@ -116,7 +116,7 @@ uint64_t sub_145a6f150(struct s_142f24090_1 *a1, struct s_141cffd40_2 *a2)
         v1->f0x114_8 = 0;
         sub_141cffd40(((struct s_141cffd40_0 *)(v1)), a1, a2);
     }
-    if ((uint8_t)sub_145a6f280(v1, a1) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_145a6f280(v1, a1) == 0), 0)) {
         sub_145c321f0(v1);
         v2 = ((struct class_146628a10 *)(*(ptr_u *)&g_147ed5f68));
         sub_14551cc70(v2, v1);

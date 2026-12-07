@@ -20,14 +20,14 @@ int32_t sub_142137b90(struct s_142137b90_0 *a1, struct s_142137b90_1 *a2)
     if ((void *)&a1->f0xae8_64 == &a2->f0x10_64) {
         return (uint64_t)v1;
     }
-    v2 = a1->f0xaf0_16;
     v3 = a2->f0x18_16;
-    if (v2 == v3 || a1->f0xaf2_16 == 0) {
+    v2 = a1->f0xaf0_16;
+    if (__builtin_expect(!!(v2 == v3 || a1->f0xaf2_16 == 0), 0)) {
         v4 = v2;
         v5 = v3;
     } else {
         v6 = a1->f0xae8_64;
-        if (v6 == 0) {
+        if (__builtin_expect(!!(v6 == 0), 1)) {
             v4 = v2;
             v5 = v3;
         } else {

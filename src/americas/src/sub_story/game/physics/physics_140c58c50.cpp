@@ -32,7 +32,7 @@ uint64_t sub_140c58c70(struct class_14647bb40 *a1)
     uint8_t local_40[12];
 
     v1 = (struct s_140c58c70_32 *)a1->f0x10_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         return (uint64_t)v1;
     }
     v2 = (struct s_140c58c70_33 *)v1->f0x20_64;
@@ -48,10 +48,10 @@ uint64_t sub_140c58c70(struct class_14647bb40 *a1)
             v1 = (struct s_140c58c70_32 *)VCALL(v7, 0)(v7, 0xa89cbb7d);
             if ((uint8_t)(uint64_t)v1 != 0) {
                 v8 = (struct s_140c58c70_35 *)a1->f0x8_64;
-                v9 = v8->f0x24_32;
                 *(uint64_u *)local_40 = v8->f0x28_64;
-                *(uint32_u *)&local_40[8] = v9;
+                v9 = v8->f0x24_32;
                 v10 = v8->f0x14_32;
+                *(uint32_u *)&local_40[8] = v9;
                 *(uint64_u *)local_50 = v8->f0x18_64;
                 *(uint32_u *)&local_50[8] = v10;
                 v1 = (struct s_140c58c70_32 *)sub_140c58e40(((struct s_140558840_0 *)(v7)), ((struct s_140004ce0_1 *)(local_50)), ((struct s_140004ce0_1 *)(local_40)), a1);
@@ -92,7 +92,7 @@ void sub_140c58d20(struct s_140c58d20_0 *a1)
         v5 = (v2 > 1 ? v2 >> 1 : 1) + v2;
         v4 = (void *)sub_144d9c140(8, (uint64_t)v5 << 4);
         v6 = v1->f0xb4_32;
-        if (v6 != 0) {
+        if (__builtin_expect(!!(v6 != 0), 0)) {
             v7 = (void *)v1->f0xb8_64;
             if (v6 != 1) {
                 memcpy(v4, v7, (uint64_t)v6 << 4);
@@ -101,7 +101,7 @@ void sub_140c58d20(struct s_140c58d20_0 *a1)
             }
         }
         v8 = v1->f0xb8_64;
-        if (v8 != 0) {
+        if (__builtin_expect(!!(v8 != 0), 0)) {
             sub_144d9c130(v8);
         }
         v1->f0xb8_64 = (uint64_t)v4;
@@ -129,7 +129,7 @@ uint64_t sub_140c58e40(struct s_140c58e40_0 *a1, struct s_140c58e40_1 *a2, struc
     uint64_t rsi;
     uint64_t rdi;
     uint64_t rbx;
-    uint32_t v1, v2, v16, v17, v22;
+    int32_t v1, v2, v16, v17, v22;
     uint64_t v3, v4, v5, v8, v9, v11, v12, v13, v14, v15, v19, v20, v24, v25;
     void *v6, *v7, *v10, *v18, *v23;
     struct s_140c58e40_32 *v21;

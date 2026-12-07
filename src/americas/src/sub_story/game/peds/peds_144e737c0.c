@@ -11,7 +11,7 @@ int8_t sub_144e737c0(struct s_144e737f0_0 *a1, struct s_144e737f0_1 *a2, uint32_
     uint8_t v2;
 
     v1 = (struct s_144e737c0_32 *)sub_144e737f0(a1, a2, a3);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v2 = (v1->f0xa9_8 & 2) >> 1;
     } else {
         v2 = 0;

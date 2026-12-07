@@ -9,7 +9,7 @@ void sub_1415a7dc0(uint32_t a1)
 
     v1 = (struct s_1415a7dc0_32 *)sub_144eda700(a1);
     if (v1 != NULL) {
-        if ((uint8_t)sub_1415a7e00(a1, 1, 0.0, *(uint32_u *)&g_14a4a0184) != 0) {
+        if (__builtin_expect(!!((uint8_t)sub_1415a7e00(a1, 1, 0.0, *(uint32_u *)&g_14a4a0184) != 0), 0)) {
             v1->f0x61f_8 = v1->f0x61f_8 | 8;
         }
     }

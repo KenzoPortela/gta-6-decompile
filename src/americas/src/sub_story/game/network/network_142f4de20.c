@@ -16,7 +16,7 @@ int32_t sub_142f4de20(struct class_146399310 *a1)
     uint128_t local_38;
     uint128_t local_28;
 
-    if ((uint8_t)sub_1405281e0(a1->f0xb240_64) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_1405281e0(a1->f0xb240_64) == 0), 1)) {
         v1 = 0;
     } else {
         v2 = a1->f0x2a78_32;

@@ -13,7 +13,7 @@ int32_t sub_143df6d20(uint8_t a1, struct s_143df6d20_1 *a2)
     if (v1 == 0) {
         v3 = 0;
     } else {
-        if (*(uint8_t *)v2 == a1) {
+        if (__builtin_expect(!!(*(uint8_t *)v2 == a1), 0)) {
             return (__clobbered_rcx & 0xffffffffffffff00) | 1;
         }
         v4 = (uint64_t)v1 - 1;

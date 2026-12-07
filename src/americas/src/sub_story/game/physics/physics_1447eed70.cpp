@@ -89,14 +89,14 @@ void class_14667cb90::vf9(void *a2, void *a3)
             sub_1447f0790(((struct s_1447f0790_0 *)(v3)), a3, a2, ((struct s_14019fcc0_41 *)(local_58)));
             v8 = *(float_u *)local_58;
             v9 = ((char *)(v5)) + v7;
-            *(float_u *)v9 = v8;
             v10 = v3->f0x50_f32;
+            *(float_u *)v9 = v8;
             v11 = (uint128_t)as_u32(v10) ^ u128(0x8000000080000000, 0x8000000080000000);
             *(uint32_u *)v9 = v_select32x4((uint128_t)(uint32_t)-(int32_t)(v8 < as_f32((uint32_t)v11)), v11, (uint128_t)as_u32(f32_min_x86(v10, v8)));
             v12 = *(float_u *)&local_58[4];
             v13 = ((char *)(v9)) + 4;
-            *(float_u *)v13 = v12;
             v14 = v3->f0x54_f32;
+            *(float_u *)v13 = v12;
             v15 = (uint128_t)as_u32(v14) ^ u128(0x8000000080000000, 0x8000000080000000);
             *(uint32_u *)v13 = v_select32x4((uint128_t)(uint32_t)-(int32_t)(v12 < as_f32((uint32_t)v15)), v15, (uint128_t)as_u32(f32_min_x86(v14, v12)));
             v16 = *(float_u *)&local_58[8];
@@ -195,8 +195,8 @@ void sub_1447ef190(int32_t a1, void *a2, void *a3, void *a4, uint64_t a5, uint64
     v5 = (struct s_1447ef190_32 *)a5;
     if (a1 >= 1) {
         v6 = v5->f0xc_f32;
-        v7 = v5->f0x18_f32;
         v8 = v5->f0x0_32;
+        v7 = v5->f0x18_f32;
         v9 = ((char *)(v4)) + 8;
         v10 = (uint64_t)(uint32_t)a1 * 112;
         v11 = 0;

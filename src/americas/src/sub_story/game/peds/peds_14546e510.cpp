@@ -9,7 +9,7 @@ void class_146674da0::vf2(uint128_t a2)
     int64_t v2;
     void *v3;
 
-    if ((int32_t)this->f0x1c_32 < 1) {
+    if (__builtin_expect(!!((int32_t)this->f0x1c_32 < 1), 1)) {
         return;
     }
     v1 = 0;

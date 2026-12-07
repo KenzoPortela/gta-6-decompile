@@ -22,7 +22,7 @@ void sub_140930870(void *a1)
     if (*(uint64_u *)(*(uint64_u *)(*(uint64_u *)&g_146be92e0 + 8) + ((int64_t)(int32_t)v1 << 3)) == 0) {
         v2 = (int32_t)v1;
     } else {
-        if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+        if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
             sub_1455db994();
         }
         sub_144e8abe0(*(uint64_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 2736));

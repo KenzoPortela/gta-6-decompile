@@ -152,7 +152,7 @@ void sub_145037ae0(struct s_145037ae0_0 *a1, uint16_t a2, struct s_145037ae0_2 *
                 }
             }
             v37 = local_a0 + 4;
-            if (v37 == local_88) {
+            if (__builtin_expect(!!(v37 == local_88), 0)) {
                 v1 = local_80;
                 break;
             }

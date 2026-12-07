@@ -12,7 +12,7 @@ uint64_t sub_1438d9730(struct s_1438d9730_0 *a1)
     sub_142158e00(a1->f0x8_64, 0x24000000);
     ((void (*)(FD_ANYARGS))sub_144456120)(a1->f0x8_64, 0);
     v1 = (struct s_1438d9730_32 *)a1->f0x168_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         if ((v1->f0x154_8 & 1) != 0) {
             v1 = (struct s_1438d9730_32 *)v1->f0x48_64;
             a1->f0x48_64 = (uint64_t)v1;

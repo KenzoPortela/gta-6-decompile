@@ -13,7 +13,7 @@ void class_146710950::vf17(struct s_14148cf00_2 *a2, uint32_t a3)
 {
     uint8_t local_18[8];
 
-    if (a3 == 0) {
+    if (__builtin_expect(!!(a3 == 0), 0)) {
         sub_1453588a0(((struct class_1463cda20 *)(a2->f0x48_64)), local_18);
         sub_144c7af70(this, a2); return;
     }

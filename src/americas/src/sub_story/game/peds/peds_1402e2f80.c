@@ -20,9 +20,9 @@ int32_t sub_1402e2f90(struct s_1402e2f90_0 *a1)
     if (a1->f0x30_8 != 4) {
         return v1;
     }
-    if ((uint8_t)sub_1451f9a70(*(uint64_u *)(a1->f0x20_64 + 80)) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_1451f9a70(*(uint64_u *)(a1->f0x20_64 + 80)) == 0), 1)) {
         v2 = (struct s_1402e2f90_33 *)sub_1451a30d0(a1->f0x9c_32);
-        if (v2 == NULL || (v3 = v2->f0x18_32, ((v3 > 0xfffbffff) | !((v3 >> 16) & 1)) != 0)) {
+        if (__builtin_expect(!!(v2 == NULL || (v3 = v2->f0x18_32, ((v3 > 0xfffbffff) | !((v3 >> 16) & 1)) != 0)), 1)) {
             return v1;
         }
     }

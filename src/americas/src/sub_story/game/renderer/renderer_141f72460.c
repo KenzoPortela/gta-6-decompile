@@ -14,7 +14,7 @@ void sub_141f72460(struct s_141f72460_0 *a1, uint64_t a2)
     void *v3;
 
     v1 = (struct s_141f72460_32 *)sub_144f3a1d0(a1->f0x9c_32);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v2 = v1->f0x14c0_32;
         if (v2 > -1) {
             v3 = (void *)sub_144f3f430(v1->f0x1420_64, (uint32_t)v2);

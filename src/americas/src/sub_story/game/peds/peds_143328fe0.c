@@ -7,7 +7,7 @@
 int16_t sub_143328fe0(void *a1, void *a2)
 {
     struct s_143328fe0_32 *v1;
-    uint16_t v2;
+    int16_t v2;
     void *v3, *v5, *v7, *v8, *v10, *v11;
     uint64_t v4, v6;
     uint128_t v9, v16, v17, v18, v19, v23;

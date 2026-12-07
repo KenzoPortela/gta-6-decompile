@@ -20,8 +20,8 @@ uint64_t sub_145b97b30(void)
     *(ptr_u *)&local_28[8] = (void *)sub_142200390;
     *(ptr_u *)&local_28[16] = (void *)sub_1401167b0;
     local_30 = 0;
-    local_38 = (uint64_t)&local_30;
     *(ptr_u *)&local_28[24] = (void *)sub_140004380;
+    local_38 = (uint64_t)&local_30;
     sub_1455508b0(v1, local_28);
     return local_30;
 }

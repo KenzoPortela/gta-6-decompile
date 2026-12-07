@@ -10,7 +10,7 @@ void *sub_14546c500(void)
     struct s_140aee160_0 *v1;
 
     v1 = *(ptr_u *)&g_147bc51d0;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v1 = (struct s_140aee160_0 *)sub_144f97130(0x24b10);
         if (v1 != NULL) {
             sub_140aee160(v1);

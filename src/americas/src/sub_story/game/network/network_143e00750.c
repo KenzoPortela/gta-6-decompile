@@ -12,12 +12,12 @@ int8_t sub_143e00750(struct s_143e00750_0 *a1, struct s_143e00750_1 *a2)
     if (((a2 == NULL) | (a1 == NULL)) != 0) {
         return v1 == 0;
     }
-    if ((a2->f0x14_8 & 4) != 0) {
+    if (__builtin_expect(!!((a2->f0x14_8 & 4) != 0), 0)) {
         v2 = (void *)a2->f0x28_64;
     } else {
         v2 = (void *)a2 + 40;
     }
-    if ((a1->f0x14_8 & 4) != 0) {
+    if (__builtin_expect(!!((a1->f0x14_8 & 4) != 0), 0)) {
         v3 = (void *)a1->f0x28_64;
     } else {
         v3 = (void *)a1 + 40;

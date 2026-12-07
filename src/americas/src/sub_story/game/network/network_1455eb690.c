@@ -9,7 +9,7 @@ void sub_1455eb690(struct s_1455eb690_0 *a1)
     uint32_t v2, v3;
 
     v1 = (struct s_1455eb690_32 *)a1->f0x8_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return;
     }
     v2 = atomic_add32((uint64_t)&v1->f0x8_32, 0xffffffff);

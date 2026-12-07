@@ -30,7 +30,7 @@ int32_t sub_1458674d0(struct s_1458674d0_0 *a1)
     v2 = local_4c;
     v3 = a1->f0x100_32;
     v4 = (struct s_1458674d0_32 *)VCALL(v1, 23)(v1, &local_4c);
-    if (v4 == NULL) {
+    if (__builtin_expect(!!(v4 == NULL), 0)) {
         *(uint128_t *)local_48 = 0;
         v5 = (void *)a1->f0xb0_64;
         if (((uint8_t (*)(FD_ANYARGS))VCALL(v5, 5))(v5, local_48)   == 0) {

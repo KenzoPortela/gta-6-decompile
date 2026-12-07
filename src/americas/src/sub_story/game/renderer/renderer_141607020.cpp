@@ -15,7 +15,7 @@ int8_t class_1463e2ca0::vf4()
     void *v4, *v5, *v11, *v12;
     uint64_t v6, v7, v13, v14;
     struct s_141607020_34 *v9;
-    int32_t v10;
+    uint32_t v10;
     uint32_t local_1c;
     uint64_t local_18;
 
@@ -86,7 +86,7 @@ void sub_141607130(struct s_141607130_0 *a1, struct class_1463e2ca0 *a2)
     void *v3;
 
     v1 = a1->f0x2c_32;
-    if (v1 != a1->f0x28_32) {
+    if (__builtin_expect(!!(v1 != a1->f0x28_32), 0)) {
         v2 = v1;
         v3 = (void *)a1->f0x30_64;
     } else {

@@ -16,7 +16,7 @@ int32_t sub_1407b76c0(struct s_1407b76c0_0 *a1, void *a2)
     uint128_t local_28;
 
     v1 = a1->f0x14_8;
-    if (v1 != 2) {
+    if (__builtin_expect(!!(v1 != 2), 0)) {
         if (v1 == 1) {
             v2 = (rsi & 0xffffffffffffff00) | 1;
             v3 = sub_143bdb090(a1->f0x10_32, 1);

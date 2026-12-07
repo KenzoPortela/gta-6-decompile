@@ -39,7 +39,7 @@ void sub_142074e80(void *a1, uint32_t a2, struct s_142074e80_2 *a3, uint32_t a4)
         v9 = *(uint32_u *)(v8 + 152) & v5;
         if (((v7 > 1) | (v9 != 0)) != 0) break;
         v10 = *(uint16_u *)(v8 + v2 + 144);
-        if (v10 >= a2) {
+        if (__builtin_expect(!!(v10 >= a2), 0)) {
             return;
         }
         v6 = v10;
@@ -110,7 +110,7 @@ void sub_142074e80(void *a1, uint32_t a2, struct s_142074e80_2 *a3, uint32_t a4)
             v52 = v_fmul32x4(v51, v51);
             v53 = as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v52, v52, 0, 2, 4, 6), v_shuffle32x4(v52, v52, 1, 3, 5, 7)));
             v54 = as_f32(rsqrtss(as_u32(v53)));
-            if (v47 > as_f32((uint32_t)(insert128(0x800000, (uint32_t)-(int32_t)(1.1754944e-38f <= v53), 0, 32) & insert128(0xbf000000, as_u32(f32_fma(f32_fma(v54 * v54 * v53, -0.5f, 0.5f), v54, v54) * v53), 0, 32)))) {
+            if (__builtin_expect(!!(v47 > as_f32((uint32_t)(insert128(0x800000, (uint32_t)-(int32_t)(1.1754944e-38f <= v53), 0, 32) & insert128(0xbf000000, as_u32(f32_fma(f32_fma(v54 * v54 * v53, -0.5f, 0.5f), v54, v54) * v53), 0, 32)))), 0)) {
                 *(uint128_t *)v13 = v50;
                 *(uint128_t *)v11 = v50;
             }

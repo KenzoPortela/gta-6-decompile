@@ -17,7 +17,7 @@ void sub_1403c9760(uint32_t a1)
     if ((uint8_t)sub_1403c97d0(v1->f0x10_8) == 0) {
         return;
     }
-    if (*(uint8_t *)&g_149feffb1 == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)&g_149feffb1 == 0), 0)) {
         if (!(*(float_u *)(v1->f0x0_64 + 500) > 0.0f)) {
             v2 = (struct s_1403c9760_34 *)v1->f0x8_64;
             if (v2 == NULL) {

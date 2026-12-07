@@ -50,7 +50,7 @@ void sub_141fcf4d0(uint32_t a1)
         v12 = v12 + 64;
     } while (v6 != v11);
     if (v2 == 0) {
-        if (v1 != NULL) {
+        if (__builtin_expect(!!(v1 != NULL), 0)) {
             sub_144d9c130(v1); return;
         }
         return;
@@ -64,7 +64,7 @@ void sub_141fcf4d0(uint32_t a1)
         v22 = *(uint32_u *)&g_149eddce0 - 1;
         v23 = (uint32_t)v20 & v22;
         v24 = (struct s_141fcf4d0_32 *)(v21 + (v23 << 4));
-        if (v24->f0x0_64 != 0) {
+        if (__builtin_expect(!!(v24->f0x0_64 != 0), 0)) {
             v25 = (void *)(v21 + 16);
             for (;;) {
                 v23 = (uint32_t)(((v23 << 4) + (uint64_t)v25 - v21) >> 4) & v22;

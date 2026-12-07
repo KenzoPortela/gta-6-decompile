@@ -14,7 +14,7 @@ int8_t sub_140dde1e0(void)
 
 void sub_140dde1f0(void)
 {
-    uint32_t v1, v2, v3, v4, v5, v9, v10, v11, v12, v13, v14, v16, v28;
+    int32_t v1, v2, v3, v4, v5, v9, v10, v11, v12, v13, v14, v16, v28;
     int32_t v6;
     uint64_t v7, v8, v17, v18, v20, v22;
     bool v15;
@@ -24,7 +24,7 @@ void sub_140dde1f0(void)
     v256_t v25, v26, v27;
 
     v1 = atomic_add32((uint64_t)&g_1491886b8, 1);
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 1)) {
         __trap("bp");
     }
     v2 = *(uint32_u *)&g_14abbef44;
@@ -62,7 +62,7 @@ void sub_140dde1f0(void)
                     v19 = (struct s_1400b2470_0 *)sub_144fab510();
                     v20 = v7 + (uint64_t)g_14a3c3394;
                     v21 = *(uint16_u *)v20;
-                    if (v21 < 8964) {
+                    if (__builtin_expect(!!(v21 < 8964), 0)) {
                         v22 = ((uint64_t)v21 << 1) + (uint64_t)g_149e4a210;
                         v23 = atomic_add16(v22, 0xffff);
                         if (v23 == 1) {

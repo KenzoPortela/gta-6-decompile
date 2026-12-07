@@ -18,8 +18,8 @@ void sub_14405c760(void *a1, void *a2)
         return;
     }
     v3 = v1 - 1;
-    v4 = v3 >> 1;
     v5 = a1 + v3 * 24;
+    v4 = v3 >> 1;
     v6 = a1 + ((v4 + (v3 & 0xfffffffffffffffe)) << 3);
     for (;;) {
         v7 = v2 - 1;

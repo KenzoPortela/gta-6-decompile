@@ -10,7 +10,7 @@ float sub_141fd7250(struct s_141fd7250_0 *a1, void *a2)
     uint128_t v2;
     uint32_t local_14;
 
-    if ((a1->f0xa0_8 & 1) == 0) {
+    if (__builtin_expect(!!((a1->f0xa0_8 & 1) == 0), 0)) {
         v1 = 0;
     } else {
         v2 = *(uint128_t *)a2;

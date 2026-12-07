@@ -10,7 +10,7 @@ void sub_140ce4750(struct s_140ce4750_0 *a1, uint64_t a2)
     void *v2, *v4, *v6, *v9;
     uint64_t v3, v8, v11;
 
-    if ((int32_t)a2 < 0 || (int32_t)a1->f0x50_32 <= (int32_t)a2) {
+    if (__builtin_expect(!!((int32_t)a2 < 0 || (int32_t)a1->f0x50_32 <= (int32_t)a2), 1)) {
         return;
     }
     v1 = a1->f0x2c_32;

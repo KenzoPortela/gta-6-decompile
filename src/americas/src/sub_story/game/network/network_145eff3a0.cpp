@@ -13,7 +13,7 @@ int8_t sub_145eff3a0(struct class_14655d1a0 *a1, struct s_145eff3a0_1 *a2)
     struct class_146396800 *v2;
 
     v1 = *(uint64_u *)(a2->f0x0_64 + 16) == 0x352d510bccdee26d;
-    if (v1) {
+    if (__builtin_expect(!!(v1), 0)) {
         v2 = (struct class_146396800 *)sub_144f97130(16);
         ((struct class_146396800 *)(v2))->ctor();
         a1->f0x28_64 = (uint64_t)v2;

@@ -28,7 +28,7 @@ int8_t sub_144ae1a40(struct s_144ae1a40_0 *a1, void *a2)
     for (;;) {
         v7 = *(uint32_u *)(v3 + v5) == v2;
         v6 = v7;
-        if (v7) {
+        if (__builtin_expect(!!(v7), 1)) {
             return v6;
         }
         if (v4 != v5) {

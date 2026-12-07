@@ -25,12 +25,12 @@ void sub_145903270(struct s_145903270_0 *a1, void *a2, void *a3, void *a4)
     if (v3 == NULL) {
         return;
     }
-    v4 = *(uint128_u *)a3;
     v5 = *(uint32_u *)a4;
+    v4 = *(uint128_u *)a3;
     v6 = v3 + (uint64_t)(uint32_t)v2 * 24;
     v7 = *(uint64_u *)a2;
     *(uint32_u *)v6 = 0x1ffff;
-    if (v7 == 0) {
+    if (__builtin_expect(!!(v7 == 0), 0)) {
         v8 = 0x1ffff;
     } else {
         v9 = *(ptr_u *)&g_14abb6918;
@@ -52,7 +52,7 @@ void sub_145903330(struct s_145903330_0 *a1, uint32_t a2)
     v1 = a2;
     v2 = sub_144d9c140(4, (v1 << 3) + (v1 << 4));
     v3 = a1->f0x4_32;
-    if (v3 != 0) {
+    if (__builtin_expect(!!(v3 != 0), 0)) {
         v4 = ((uint64_t)v3 << 3) + ((uint64_t)v3 << 4);
         v5 = a1->f0x8_64 + 4;
         v6 = 0;
@@ -68,7 +68,7 @@ void sub_145903330(struct s_145903330_0 *a1, uint32_t a2)
         } while (v4 != v6);
     }
     v9 = a1->f0x8_64;
-    if (v9 != 0) {
+    if (__builtin_expect(!!(v9 != 0), 0)) {
         sub_144d9c130(v9);
     }
     a1->f0x8_64 = v2;

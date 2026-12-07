@@ -13,7 +13,7 @@ int8_t sub_141fcd250(void)
     void *v8, *v9;
 
     v1 = *(uint32_u *)&g_1498f6ae4;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = *(ptr_u *)&g_1498f6af0;
         v3 = v1 < 4 ? v1 : 4;
         v4 = sub_140b961d0(v2->f0x70_32);
@@ -25,7 +25,7 @@ int8_t sub_141fcd250(void)
         v7 = 0;
         v8 = (void *)v2 + 404;
         for (;;) {
-            if (v6 == v7) {
+            if (__builtin_expect(!!(v6 == v7), 1)) {
                 v7 = v3;
                 break;
             }

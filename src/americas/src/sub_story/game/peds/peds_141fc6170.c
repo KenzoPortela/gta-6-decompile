@@ -12,7 +12,7 @@ void sub_141fc6170(struct class_14632faf0 *a1, uint128_t a2)
     float v1;
 
     sub_14025cea0(a1->f0x2b8_64, 0x545bd8a4, 1);
-    if ((uint8_t)sub_140c39da0((uint32_t)((int32_t)a1->f0xd0_32 >> 25)) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_140c39da0((uint32_t)((int32_t)a1->f0xd0_32 >> 25)) != 0), 0)) {
         sub_1402f0750(a1->f0x2b8_64, 0xddf1460c);
     }
     v1 = f32_max_x86(as_f32((uint32_t)a2), 0.0f);

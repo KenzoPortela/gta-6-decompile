@@ -7,7 +7,7 @@
 int32_t sub_14006a390(void *a1, struct s_14006a390_1 *a2, struct s_14006a390_2 *a3, struct s_14006a390_3 *a4, uint8_t a5, uint8_t a6)
 {
     uint64_t rbx;
-    uint8_t v1, v2, v6, v7, v8, v35;
+    int8_t v1, v2, v6, v7, v8, v35;
     uint32_t v3, v10, v11, v30, v34, v47;
     struct s_14006a390_32 *v4;
     struct s_14006a390_33 *v5;

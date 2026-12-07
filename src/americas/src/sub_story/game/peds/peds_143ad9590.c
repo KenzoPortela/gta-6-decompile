@@ -8,7 +8,7 @@ void sub_143ad9590(struct s_143ad9590_0 *a1, uint32_t a2)
 {
     uint32_t v1, v19, v20, v21, v22, v23, v25, v30;
     void *v2, *v11, *v15, *v17, *v24, *v28;
-    uint64_t v3, v4, v5, v6, v7, v8, v9, v10, v12, v13, v14, v16, v18, v26, v27, v31;
+    int64_t v3, v4, v5, v6, v7, v8, v9, v10, v12, v13, v14, v16, v18, v26, v27, v31;
     uint128_t v29;
 
     v1 = a1->f0x0_32;
@@ -37,7 +37,7 @@ void sub_143ad9590(struct s_143ad9590_0 *a1, uint32_t a2)
         v14 = v14 + 80;
     } while (v13 != v14);
     if (v1 == 0) {
-        if (((v2 == NULL) | ((uint64_t)a1 + 32 == (uint64_t)v2)) == 0) {
+        if (__builtin_expect(!!(((v2 == NULL) | ((uint64_t)a1 + 32 == (uint64_t)v2)) == 0), 1)) {
             sub_144d9c130(v2); return;
         }
         return;

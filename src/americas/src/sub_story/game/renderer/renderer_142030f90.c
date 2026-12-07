@@ -16,7 +16,7 @@ void sub_142030f90(uint32_t a1)
     v1 = *(ptr_u *)&g_1492aef88;
     v2 = sub_144d9c140(16, 0x4800);
     v3 = a1;
-    if (a1 != 0) {
+    if (__builtin_expect(!!(a1 != 0), 0)) {
         v4 = v1 + 16;
         v5 = (v3 << 4) + (v3 << 7);
         v6 = 0;
@@ -62,7 +62,7 @@ void sub_142030f90(uint32_t a1)
     } while (v13 != 0x4800);
 L_b5:
     v15 = *(uint16_u *)&g_1492aef92;
-    if (v15 != 0) {
+    if (__builtin_expect(!!(v15 != 0), 0)) {
         v16 = v1;
         v17 = (uint64_t)((uint32_t)v15 << 4) * 9;
         for (;;) {
@@ -73,7 +73,7 @@ L_b5:
             v17 = v18;
         }
     }
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_144d9c130(v1);
     }
     *(uint16_u *)&g_1492aef92 = 128;

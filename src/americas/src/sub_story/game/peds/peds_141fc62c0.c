@@ -23,7 +23,7 @@ void sub_141fc62c0(struct class_14632faf0 *a1)
         if (v2 != NULL) {
             v3 = v2->f0x180_32 & 0x400000;
             sub_14025cea0(a1->f0x2b8_64, 0xe58705e5, (uint8_t)(v3 >> 22));
-            if (v3 != 0) {
+            if (__builtin_expect(!!(v3 != 0), 0)) {
                 v4 = a1->f0x230_64 | 0x1000000000;
                 a1->f0x230_64 = v4;
                 return;

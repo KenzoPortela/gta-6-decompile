@@ -46,7 +46,7 @@ void class_14670f9f0::vf40(struct class_1463cd830 *a2)
     v6 = sub_144d9f880(v5, ((void *)(*(uint64_u *)&g_146dd9a40)));
     v7 = (struct s_141babda0_33 *)this->f0x8_64;
     v8 = (struct s_141babda0_34 *)v7->f0x40_64;
-    if ((uint8_t)v6 != 0) {
+    if (__builtin_expect(!!((uint8_t)v6 != 0), 0)) {
         v9 = (uint64_t)v8 + 8;
     } else {
         sub_140240750(a2, local_40, v8->f0x10_32, 1, 0);
@@ -69,7 +69,7 @@ void class_14670f9f0::vf40(struct class_1463cd830 *a2)
         v9 = (uint64_t)&local_34;
     }
     v12 = *(uint32_u *)v9;
-    if (v7->f0x38_8 == 1) {
+    if (__builtin_expect(!!(v7->f0x38_8 == 1), 0)) {
         v13 = (((((v4 >> 24) * (v12 >> 24) + 128) & 0xffff) * 0x8081) >> 23 << 24) + (((((((v4 >> 16) & 0xff) * ((v12 >> 16) & 0xff) + 128) & 0xffff) * 0x8081) >> 23 << 16) + (((((v4 & 0xff) * (v12 & 0xff) + 128) & 0xffff) * 0x8081) >> 23) + ((((((v4 >> 8) & 0xff) * ((v12 >> 8) & 0xff) + 128) & 0xffff) * 0x8081) >> 23 << 8));
     } else {
         v13 = v12;
@@ -81,7 +81,7 @@ void class_14670f9f0::vf40(struct class_1463cd830 *a2)
 int8_t sub_141babfa0(struct s_141babfa0_0 *a1, void *a2, uint32_t a3, uint32_t a4)
 {
     struct s_141babfa0_32 *v1;
-    uint32_t v2, v4, v5, v7, v8, v11, v13, v14, v15, v18;
+    int32_t v2, v4, v5, v7, v8, v11, v13, v14, v15, v18;
     uint8_t v3;
     uint128_t v6, v10;
     void *v9, *v12;

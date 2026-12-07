@@ -7,13 +7,13 @@
 int8_t sub_144678b30(struct class_14665a4f0 *a1)
 {
     uint32_t v1, v10;
-    int32_t v2, v7;
+    uint32_t v2, v7;
     uint64_t v3, v4, v5, v8, v9;
     struct s_144678b30_32 *v6;
     uint8_t local_128[296];
 
     v1 = a1->f0x9f4_32 & 0x400400;
-    if (v1 != 1024) {
+    if (__builtin_expect(!!(v1 != 1024), 1)) {
         return 0;
     }
     v2 = a1->f0x68_32;

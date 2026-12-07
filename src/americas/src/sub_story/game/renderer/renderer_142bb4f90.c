@@ -73,7 +73,7 @@ void sub_142bb5000(void)
     v1->f0x90_64 = 0;
     v5 = (void *)v1->f0x80_64;
     v6 = v1->f0x7c_32;
-    if (v6 != 0) {
+    if (__builtin_expect(!!(v6 != 0), 0)) {
         v7 = v5;
         v8 = v6;
         for (;;) {

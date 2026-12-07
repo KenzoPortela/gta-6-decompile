@@ -13,8 +13,8 @@ void sub_144b11c10(struct s_144b11c10_0 *a1, uint32_t a2, float a3, float a4)
     if (v1 == NULL) {
         *(uint128_t *)a1 = 0;
     } else {
-        v2 = v1->f0x628_64;
         a1->f0x0_64 = v1->f0x620_64;
+        v2 = v1->f0x628_64;
         a1->f0x8_64 = v2;
         if (as_f32((uint32_t)v2) > 0.0f) {
             a1->f0x8_32 = 0;

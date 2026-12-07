@@ -15,7 +15,7 @@ void class_14667df60__vf13(struct class_14667df60 *self, uint64_t a2, struct s_1
 
     v1 = a5;
     v2 = self->f0x10_16;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         v3 = (struct s_145f2a2f0_32 *)self->f0x30_64;
         v4 = self->f0x28_64;
         v5 = (void *)v3->f0x30_64;

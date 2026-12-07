@@ -25,7 +25,7 @@ int8_t class_1465d0c00::vf5()
         return 1;
     }
     v1 = (struct s_1442af240_33 *)this->f0x8_64;
-    if (this->f0x24_8 != 1) {
+    if (__builtin_expect(!!(this->f0x24_8 != 1), 1)) {
         v2 = 0;
     } else {
         v2 = sub_141a71e00(*(uint32_u *)(this->f0x18_64 + 156), 0);

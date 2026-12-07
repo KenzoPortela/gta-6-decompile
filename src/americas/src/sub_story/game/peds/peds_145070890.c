@@ -10,7 +10,7 @@ int8_t sub_145070890(void)
 
     if (*(uint32_u *)&g_1468b91b0 != 0) {
         v1 = (struct s_145070890_32 *)sub_1450708c0();
-        if (v1->f0x58_64 != -1) {
+        if (__builtin_expect(!!(v1->f0x58_64 != -1), 0)) {
             return v1->f0xf0_8;
         }
     }

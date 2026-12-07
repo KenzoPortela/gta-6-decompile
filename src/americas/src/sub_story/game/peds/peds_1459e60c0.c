@@ -7,7 +7,7 @@ void sub_1459e60c0(void *a1, uint16_t a2)
 {
     uint64_t v1, v2;
 
-    if (a2 == 0) {
+    if (__builtin_expect(!!(a2 == 0), 1)) {
         return;
     }
     v1 = (uint32_t)a2 << 4;

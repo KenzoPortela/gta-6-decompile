@@ -14,7 +14,7 @@ void sub_140101040(void *a1, struct s_140101040_1 *a2, void *a3)
     uint8_t local_48[16];
     uint128_t local_38;
 
-    if (a2->f0x20_64 == 0) {
+    if (__builtin_expect(!!(a2->f0x20_64 == 0), 0)) {
         local_38 = *(uint128_t *)((void *)a2 + 112);
         sub_144dc3790(&local_38, local_48);
         v1 = (uint64_t)local_48;
@@ -23,8 +23,8 @@ void sub_140101040(void *a1, struct s_140101040_1 *a2, void *a3)
         v1 = (uint64_t)local_48;
     }
     v2 = a1 + 112;
-    *(uint128_t *)a3 = *(uint128_t *)v1;
     v3 = *(uint128_t *)v2;
+    *(uint128_t *)a3 = *(uint128_t *)v1;
     v4 = v3 == 0;
     *(uint128_t *)v2 = v4 ? 0 : v3;
     v5 = a1 + 96;

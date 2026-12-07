@@ -140,7 +140,7 @@ void *class_1465e85b0::vf5(void *a2, uint32_t a3, uint32_t a4)
         v24 = ((struct s_140005d90_0 *)(*(ptr_u *)&local_40[8]));
         if ((uint8_t)sub_14505bd10(v23, v24) != 0) {
             v25 = sub_1401b5910(v23, v24);
-            if ((uint32_t)v25 != -1) {
+            if (__builtin_expect(!!((uint32_t)v25 != -1), 0)) {
                 *(uint32_u *)a2 = *(uint32_u *)(((char *)(sub_144da1090(v4, (uint32_t)v25, local_44))) + 28);
             }
         }
@@ -159,7 +159,7 @@ uint64_t class_1465e85b0::vf6(uint32_t a2)
     v1 = (struct s_14436fd40_32 *)sub_14436fe90(&local_c, ((struct s_1401ef860_0 *)(this->f0x10_64)), ((struct s_1401ef860_0 *)(this->f0x18_64)));
     if (v1 != NULL) {
         v2 = (struct s_14436fd40_33 *)v1->f0x8_64;
-        if ((uint32_t)sub_144db6ef0(v2->f0x20_32) == 0) {
+        if (__builtin_expect(!!((uint32_t)sub_144db6ef0(v2->f0x20_32) == 0), 0)) {
             v3 = (void *)v2->f0x18_64;
             return VCALL(v3, 8)(v3);
         }

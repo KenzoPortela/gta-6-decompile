@@ -14,7 +14,7 @@ void sub_1421134b0(struct s_1412cc0e0_1 *a1)
     struct s_1421134b0_35 *v2;
     uint64_t v3;
 
-    if (*(uint64_u *)(sub_145105480(a1) + 8) == 0) {
+    if (__builtin_expect(!!(*(uint64_u *)(sub_145105480(a1) + 8) == 0), 1)) {
         sub_1412cc0e0(*(uint64_u *)&g_149e488b0, a1);
         sub_1412cc0e0(*(uint64_u *)&g_149e488b8, a1);
         sub_1412cc0e0(*(uint64_u *)&g_149e488d0, a1);

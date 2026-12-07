@@ -11,7 +11,7 @@ void class_1464838f0::vf3(struct s_1402018a0_1 *a2, struct s_14004d4a0_0 *a3)
     uint8_t local_11;
 
     local_11 = 0;
-    if ((uint8_t)sub_1406570e0(a3, this->f0x8_32, this->f0xc_32, &local_11) != 0 || this->f0x10_8 == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_1406570e0(a3, this->f0x8_32, this->f0xc_32, &local_11) != 0 || this->f0x10_8 == 0), 0)) {
         sub_140210930(((struct class_14633aab0 *)(a2->f0x50_64)), this->f0x18_32, local_11); return;
     }
     return;

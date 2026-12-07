@@ -18,7 +18,7 @@ void sub_1452ffde0(struct class_14640af60 *a1)
     v1 = ((struct s_1400262f0_0 *)(*(ptr_u *)(((char *)(((struct class_14640af60 *)(a1))->vf6())) + 16)));
     v2 = v1->f0x0_32;
     v3 = (void *)v1->f0x8_64;
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 0)) {
         v4 = 0;
     } else {
         v5 = v3;
@@ -38,7 +38,7 @@ void sub_1452ffde0(struct class_14640af60 *a1)
             v8 = *(uint32_u *)v7;
             v9 = ((char *)(v6)) + 24;
             v10 = *(ptr_u *)v9;
-            if (v8 == 0) {
+            if (__builtin_expect(!!(v8 == 0), 0)) {
                 v11 = 0;
             } else {
                 v12 = v10;

@@ -30,7 +30,7 @@ int8_t class_14650de40::vf5(void *a2)
     v8 = 0;
     while (*(uint32_u *)(((char *)(v6)) + v8) != v3) {
         v8 = v8 + 4;
-        if (v7 == v8) {
+        if (__builtin_expect(!!(v7 == v8), 1)) {
             return v4;
         }
     }

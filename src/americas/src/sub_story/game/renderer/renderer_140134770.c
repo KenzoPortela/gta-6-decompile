@@ -36,8 +36,8 @@ void *sub_140134770(uint64_t a1, void *a2)
     v10 = v9 - 1;
     v11 = ((a1 >> 33) ^ a1) * 0xff51afd7ed558ccd;
     v12 = ((v11 >> 33) ^ v11) * 0xc4ceb9fe1a85ec53;
-    v13 = (v12 >> 33) ^ v12;
     v14 = *(ptr_u *)&g_14856f1a8;
+    v13 = (v12 >> 33) ^ v12;
     v15 = (uint8_t)v13 & 0x7f;
     v16 = v13 >> 7;
     for (;;) {

@@ -19,7 +19,7 @@ uint64_t class_14647a620::vf4(struct s_1420372c0_1 *a2, struct s_140213a60_2 *a3
 
     ((struct class_14647d1b0 *)((struct class_14647d1b0 *)((uint64_t)this + 64)))->vf2(a2, a3);
     v1 = (struct s_1420372c0_33 *)sub_144f96a30(*(uint64_u *)(a2->f0x20_64 + 136));
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 1)) {
         v2 = (void *)v1->f0x10_64;
         if (v2 != NULL) {
             *(ptr_u *)local_28 = &local_30;

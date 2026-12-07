@@ -83,8 +83,8 @@ void sub_1453f3d10(struct s_1453f3d10_0 *a1, void *a2, void *a3)
         v19 = ~(v18 >> 31) & v18;
         v20 = f32_to_i32_trunc(v15);
         *(uint64_u *)local_3a8 = (uint32_t)v19;
-        v21 = ~(v20 >> 31) & v20;
         v22 = v17 + 1;
+        v21 = ~(v20 >> 31) & v20;
         v23 = v22 < v7 ? v22 : v7;
         v24 = v19 + 1;
         v25 = v6 - 1;
@@ -92,8 +92,8 @@ void sub_1453f3d10(struct s_1453f3d10_0 *a1, void *a2, void *a3)
         v27 = v15 - (float)v21;
         v28 = v26 < v25 ? v26 : v25;
         v29 = v5 * v4;
-        v30 = (v24 < v8 ? v24 : v8) * v4;
         v31 = v21 * v29;
+        v30 = (v24 < v8 ? v24 : v8) * v4;
         v32 = v30 + v23;
         *(uint64_u *)local_3b8 = v32;
         v33 = v14 - (float)v19;
@@ -106,8 +106,8 @@ void sub_1453f3d10(struct s_1453f3d10_0 *a1, void *a2, void *a3)
             v39 = v30 + v38;
             v40 = (uint32_t)*(uint64_u *)local_3a8 * v4;
             v41 = *(uint32_u *)(v1 + ((int64_t)(int32_t)(v39 + v31) << 2));
-            v42 = v23 + v40;
             v43 = v40 + v38;
+            v42 = v23 + v40;
             v44 = insert128(xmm4, as_u32((float)(int32_t)(v34 & 0xff) * 0.003921569f), 0, 32);
             v45 = v_fmuladd32x4(u128(0x4000000040000000, 0x4000000040000000), v_shuffle32x4(v_shuffle32x4(v44, insert128(xmm4, as_u32((float)(int32_t)((v34 >> 8) & 0xff) * 0.003921569f), 0, 32), 0, 4, -1, -1), v44, 0, 1, -1, 4), u128(0xbf800000bf800000, 0xbf800000bf800000));
             v46 = (uint32_t)v45;

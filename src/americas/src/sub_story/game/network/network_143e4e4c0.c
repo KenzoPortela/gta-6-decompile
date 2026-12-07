@@ -26,7 +26,7 @@ uint64_t sub_143e4e4d0(void *a1, struct s_143e4e4d0_1 *a2)
         v3 = 0xffffffff;
     } else {
         v1 = VCALL(v2, 1)(v2, *(uint32_u *)&g_1498d4abc);
-        if (v1 == 0) {
+        if (__builtin_expect(!!(v1 == 0), 0)) {
             v3 = 0xffffffff;
         } else {
             v3 = *(uint32_u *)v1;

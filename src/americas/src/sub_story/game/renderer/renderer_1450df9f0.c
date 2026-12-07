@@ -37,7 +37,7 @@ void *sub_1450dfa40(uint32_t a1)
     void *v2;
 
     v1 = (struct s_1450dfa40_32 *)sub_144eaa5c0(a1);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = NULL;
     } else {
         v2 = (void *)v1->f0x1fe8_64;

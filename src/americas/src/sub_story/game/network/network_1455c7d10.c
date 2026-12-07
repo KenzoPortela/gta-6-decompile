@@ -16,7 +16,7 @@ void *sub_1455c7d10(struct s_1455c7d10_0 *a1)
     v2 = *(uint64_u *)&g_14abce178;
     v3 = v1->f0x0_64;
     *(uint64_u *)local_40 = v3;
-    if (((v2 + 0x1fffff >= v3) & (v2 <= v3)) == 1) {
+    if (__builtin_expect(!!(((v2 + 0x1fffff >= v3) & (v2 <= v3)) == 1), 0)) {
         v4 = *(uint64_u *)&g_14abce1e8;
         v5 = (uint64_t)local_40 - v4;
         if (((v5 > 0xffffff) | ((uint64_t)local_40 < v4)) == 0) {

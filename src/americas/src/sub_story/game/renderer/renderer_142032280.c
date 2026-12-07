@@ -14,7 +14,7 @@ void sub_142032280(struct s_142032280_0 *a1, struct s_142032280_1 *a2)
     struct s_142032280_32 *v3;
     struct s_144e51960_0 *v4;
     int16_t v5;
-    uint16_t v8;
+    int16_t v8;
 
     if (a2->f0x14_32 == 0) {
         return;
@@ -24,7 +24,7 @@ void sub_142032280(struct s_142032280_0 *a1, struct s_142032280_1 *a2)
         v2 = *(ptr_u *)((void *)a2 + (v1 << 3) + 24);
         if (v2 != NULL) {
             v3 = (struct s_142032280_32 *)VCALL(v2, 16)(v2);
-            if (v3 != NULL) {
+            if (__builtin_expect(!!(v3 != NULL), 0)) {
                 v4 = (struct s_144e51960_0 *)v3->f0x18_64;
                 if ((uint8_t)sub_144e51960(v4) == 0) {
                     v5 = v3->f0x34_16;

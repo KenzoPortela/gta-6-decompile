@@ -61,8 +61,8 @@ void sub_14302ade0(void)
         if (v5->f0x94_32 == -1) break;
         sub_14302af00(v5);
         v8 = *(ptr_u *)&g_14abcd238;
-        v9 = v8->f0x4_32;
         v10 = v5->f0x94_32 + 1;
+        v9 = v8->f0x4_32;
         for (;;) {
             if (v10 >= v9) break;
             v11 = (struct s_14302ade0_33 *)(v8->f0x8_64 + (uint64_t)v10 * 192);
@@ -177,8 +177,8 @@ void sub_14302af00(void *a1)
         if (v2 != NULL) {
             sub_144d9c130(v2);
         }
-        v3 = *(uint16_u *)&g_147f035a8;
         *(uint16_u *)&g_147f035b0 = v1 + 16;
+        v3 = *(uint16_u *)&g_147f035a8;
         *(ptr_u *)&g_147f035a0 = v4;
     }
     *(uint16_u *)&g_147f035a8 = v3 + 1;

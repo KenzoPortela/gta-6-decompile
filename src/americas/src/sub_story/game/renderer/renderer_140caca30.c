@@ -9,7 +9,7 @@ void sub_140caca30(uint8_t a1)
 {
     uint64_t v1;
 
-    if (*(uint64_u *)&g_1478b27d8 == 0) {
+    if (__builtin_expect(!!(*(uint64_u *)&g_1478b27d8 == 0), 1)) {
         return;
     }
     v1 = sub_1458e7890();

@@ -12,7 +12,7 @@ int32_t sub_141622c90(struct s_141622c90_0 *a1)
 
     v1 = (rsi & 0xffffffffffffff00) | 1;
     if (a1->f0xc4_8 == 0) {
-        if ((uint8_t)sub_141622cd0(a1) == 0) {
+        if (__builtin_expect(!!((uint8_t)sub_141622cd0(a1) == 0), 0)) {
             v1 = 0;
         } else {
             a1->f0xc4_8 = 1;
@@ -26,7 +26,7 @@ uint64_t sub_141622cd0(struct s_141622cd0_0 *a1)
     void *v1;
     uint64_t v2, v3;
 
-    if (a1->f0xb4_8 != 0) {
+    if (__builtin_expect(!!(a1->f0xb4_8 != 0), 0)) {
         return 0;
     }
     if (a1->f0x2c_32 == 0) {

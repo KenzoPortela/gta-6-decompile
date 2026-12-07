@@ -11,7 +11,7 @@ void *sub_1419238c0(void *a1)
     struct s_1419238c0_32 *v1;
 
     v1 = (struct s_1419238c0_32 *)sub_141923900(a1);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         if ((uint8_t)sub_144ddb170(v1->f0xa0_16) != 0) {
             return (void *)v1;
         }

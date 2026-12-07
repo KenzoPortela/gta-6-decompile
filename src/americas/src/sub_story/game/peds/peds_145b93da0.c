@@ -47,8 +47,8 @@ void sub_145b93e20(struct s_145b93e20_0 *a1, void *a2)
         if (v1 == 0) {
             v2 = 0;
         } else {
-            v3 = *(uint32_u *)a2;
             v4 = v1 - 1;
+            v3 = *(uint32_u *)a2;
             v5 = ((v3 >> 16) ^ v3) * 0x85ebca6b;
             v6 = ((v5 >> 13) ^ v5) * 0xc2b2ae35;
             v7 = (v6 >> 16) ^ v6;
@@ -59,14 +59,14 @@ void sub_145b93e20(struct s_145b93e20_0 *a1, void *a2)
                 v11 = v8 + (uint64_t)v10 * 1296;
                 v12 = *(uint128_t *)v11;
                 v13 = movemask8x16(v_eq8x16(v12, v_shuffle8x16((uint128_t)v9, (uint128_t)v9, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
-                if (v13 != 0) {
+                if (__builtin_expect(!!(v13 != 0), 0)) {
                     v14 = (uint16_t)v13;
                     for (;;) {
                         v15 = ctz32(v14);
-                        if (*(uint32_u *)(v11 + v15 * 80 + 16) == v3) {
+                        if (__builtin_expect(!!(*(uint32_u *)(v11 + v15 * 80 + 16) == v3), 0)) {
                             v16 = v1 << 4;
                             v17 = v15 | (v10 << 4);
-                            if (v17 != v16) {
+                            if (__builtin_expect(!!(v17 != v16), 0)) {
                                 v18 = v17;
                                 do {
                                     if (!sub_overflow_s8(0, *(uint8_t *)(v8 + (uint64_t)(v18 >> 4) * 1296 + (v18 & 0xf)))) {
@@ -97,13 +97,13 @@ void sub_145b93e20(struct s_145b93e20_0 *a1, void *a2)
                 v10 = (v10 + 1) & v4;
             }
             v23 = *(uint32_u *)&g_14ab76ae4;
-            if (v23 != v1 * 1392 / 100) {
+            if (__builtin_expect(!!(v23 != v1 * 1392 / 100), 1)) {
                 v24 = ctz32(v22);
                 *(uint8_t *)(v11 + v24) = v9;
                 *(uint32_u *)&g_14ab76ae4 = *(uint32_u *)&g_14ab76ae4 + 1;
                 v25 = (v10 << 4) | v24;
-                v26 = *(ptr_u *)&g_14ab76ae8;
                 v27 = *(uint32_u *)&g_14ab76ae0 << 4;
+                v26 = *(ptr_u *)&g_14ab76ae8;
                 if (v25 == v27) {
                     v28 = v25;
                 } else {
@@ -155,7 +155,7 @@ void sub_145b93fd0(uint32_t a1)
         } while (v4 != v6);
     }
     if (v2 == 0) {
-        if (v1 != NULL) {
+        if (__builtin_expect(!!(v1 != NULL), 0)) {
             sub_144d9c130(v1); return;
         }
         return;

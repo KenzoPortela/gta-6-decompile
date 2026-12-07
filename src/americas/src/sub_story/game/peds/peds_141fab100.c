@@ -6,7 +6,7 @@
 
 void sub_141fab100(uint32_t a1)
 {
-    uint32_t v1, v3, v4, v9, v10, v11, v12, v18, v28, v29;
+    int32_t v1, v3, v4, v9, v10, v11, v12, v18, v28, v29;
     void *v2, *v7, *v13, *v21, *v22, *v23, *v25, *v31, *v32, *v33, *v35;
     uint64_t v5, v6, v14, v15, v16, v17, v19, v20, v24, v26, v30, v34, v36, v37, v38, v39;
     uint128_t v8, v27;
@@ -34,7 +34,7 @@ void sub_141fab100(uint32_t a1)
             v14 = 0;
             while ((v15 = *(uint64_u *)v13, v16 = ((v15 >> 33) ^ v15) * 0xff51afd7ed558ccd, v17 = ((v16 >> 33) ^ v16) * 0xc4ceb9fe1a85ec53, v18 = (((uint32_t)(v17 >> 33) ^ (uint32_t)v17) >> 7) & v12, v3 - v18 + (v3 < v18 ? v11 : 0) > (v1 < v18 ? v11 : 0) + (v1 - v18))) {
                 v14 = v14 + 1;
-                if (v10 == v14) {
+                if (__builtin_expect(!!(v10 == v14), 0)) {
                     v19 = v10;
                     goto L_b8;
                 }
@@ -96,8 +96,8 @@ void sub_141fab100(uint32_t a1)
         if ((uint32_t)v19 != 16) break;
         v1 = (v1 + 1) & (*(uint32_u *)&g_1478a9988 - 1);
     }
-    v37 = v4;
     v38 = (uint64_t)v3 * 400 + *(uint64_u *)&g_1478a9990;
+    v37 = v4;
     *(uint8_t *)(v37 + v38) = 128;
     v39 = *(uint64_u *)(v38 + v37 * 24 + 32);
     if (v39 != 0) {

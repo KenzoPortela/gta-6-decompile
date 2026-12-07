@@ -24,7 +24,7 @@ void sub_14214d290(struct class_146721410 *a1)
         v4 = v2;
     }
     v5 = sub_144da4370(v4);
-    if ((uint8_t)v5 != 0 && (int8_t)v1->f0x14c_8 < 0) {
+    if (__builtin_expect(!!((uint8_t)v5 != 0 && (int8_t)v1->f0x14c_8 < 0), 0)) {
         v6 = a1->f0x303_8;
         if (v3) {
             v7 = v6;

@@ -85,7 +85,7 @@ uint64_t sub_144f5baf0(struct s_144f5baf0_0 *a1, uint32_t a2, struct s_144f5baf0
             *(ptr_u *)&local_b8[16] = (void *)sub_144375890;
             *(ptr_u *)&local_b8[24] = (void *)sub_144375920;
             v6 = *(uint64_u *)(a3->f0x0_64 + 8);
-            if (v6 != (uint64_t)class_1465e7510__vf1) {
+            if (__builtin_expect(!!(v6 != (uint64_t)class_1465e7510__vf1), 1)) {
                 if (v6 != (uint64_t)class_1465e7580__vf1) {
                     v7 = (uint64_t)local_b8;
                     ((fn_t)v6)(a3, v7);
@@ -277,7 +277,7 @@ uint64_t class_1465e7310__vf1(struct class_1465e7310 *self, struct s_144f5c0c0_1
         v4 = sub_144f5baf0(v2, 5, v1);
     }
     v5 = self->f0x20_64;
-    if (v5 == 0) {
+    if (__builtin_expect(!!(v5 == 0), 1)) {
         return v4;
     }
     v6 = a2->f0x0_64;

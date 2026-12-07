@@ -19,7 +19,7 @@ int8_t sub_14206d7f0(struct class_146522430 *a1, struct s_14206d7f0_1 *a2)
     struct s_14206d7f0_35 *v7;
     uint8_t v8;
 
-    if (sub_140aaaec0(a2->f0x20_32) == 0) {
+    if (__builtin_expect(!!(sub_140aaaec0(a2->f0x20_32) == 0), 1)) {
         return 0;
     }
     if (*(uint8_t *)(sub_140aaaec0(a2->f0x20_32) + 48) != 2) {
@@ -47,7 +47,7 @@ int8_t sub_14206d7f0(struct class_146522430 *a1, struct s_14206d7f0_1 *a2)
     v7 = *(ptr_u *)v6;
     if (v7 != NULL && v7->f0x10_32 != 0) {
         v8 = 1;
-        if ((v7->f0xfb_8 & 0x40) != 0) {
+        if (__builtin_expect(!!((v7->f0xfb_8 & 0x40) != 0), 1)) {
             return v8;
         }
     }

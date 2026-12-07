@@ -13,8 +13,8 @@ struct s_1420f22f0_0 *sub_1420f22f0(struct s_1420f22f0_0 *a1, uint32_t a2)
     v1 = a2;
     *(uint128_u *)&a1->f0x8_64 = 0;
     a1->f0x0_32 = 0;
-    a1->f0x4_16 = 0xffff;
     a1->f0x6_16 = 0;
+    a1->f0x4_16 = 0xffff;
     v2 = (void *)sub_144d9c140(16, (v1 << 4) + (v1 << 5));
     a1->f0x8_64 = (uint64_t)v2;
     a1->f0x10_32 = a2;
@@ -22,7 +22,7 @@ struct s_1420f22f0_0 *sub_1420f22f0(struct s_1420f22f0_0 *a1, uint32_t a2)
     a1->f0x0_32 = 0;
     a1->f0x4_16 = 0;
     a1->f0x6_16 = a2;
-    if (a2 < 2) {
+    if (__builtin_expect(!!(a2 < 2), 0)) {
         v3 = v2;
     } else {
         v4 = (__clobbered_rcx & 0xffffffffffff0000) | 2;

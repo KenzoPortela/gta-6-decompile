@@ -10,7 +10,7 @@
 void sub_142a7ff90(struct s_142a7ff90_0 *a1)
 {
     uint64_t v1, v3, v4;
-    uint32_t v2;
+    int32_t v2;
     uint8_t local_55;
     uint32_t local_54;
     uint8_t local_50[24];

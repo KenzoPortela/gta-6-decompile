@@ -23,7 +23,7 @@ struct s_145b775a0_0 *sub_145b775a0(struct s_145b775a0_0 *a1)
     a1->f0x14_64 = 0x3f800000;
     *(uint128_u *)((void *)a1 + 32) = 0;
     a1->f0x30_64 = 0xffffffff;
-    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
         sub_1455db994();
     }
     if (*(uint64_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5192) == 0) {

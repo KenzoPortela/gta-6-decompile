@@ -12,21 +12,21 @@ void sub_1455a0620(void *a1, uint16_t a2, struct s_1455a0620_2 *a3, void *a4)
     uint64_t v6, v10, v11, v12;
     struct s_1455a0620_34 *v7;
 
-    if (a2 == 0) {
+    if (__builtin_expect(!!(a2 == 0), 1)) {
         return;
     }
     v1 = (void *)a3->f0x18_64;
     v2 = *(ptr_u *)(a3->f0x20_64 + 8);
-    v3 = (void *)v2->f0x0_64;
     v4 = v2->f0x30_32;
+    v3 = (void *)v2->f0x0_64;
     v5 = a1 + 12;
     v6 = a2;
     for (;;) {
         v7 = (struct s_1455a0620_34 *)sub_1401cfe60(v3, v4, *(uint32_u *)(v5 - 4), *(uint32_u *)v5);
         if (v7 != NULL) {
-            v8 = v7->f0x4_32;
             v9 = v1 + ((uint64_t)v7->f0xa_16 << 2);
-            if (v8 != 0x98e1750c) {
+            v8 = v7->f0x4_32;
+            if (__builtin_expect(!!(v8 != 0x98e1750c), 0)) {
                 if (v8 != 0xf791a95f && v8 != 0x7aaa9f60) goto L_b7;
                 *(uint32_u *)a4 = *(uint32_u *)v9;
                 v10 = 4;

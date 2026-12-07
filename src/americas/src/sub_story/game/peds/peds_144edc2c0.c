@@ -47,16 +47,16 @@ void sub_144edc2c0(struct class_1465a8b10 *a1)
         v9 = v8 + 156;
         v10 = *(uint32_u *)v9;
         v11 = v10 & 0x1ffff;
-        if (v11 == 0x1ffff) {
+        if (__builtin_expect(!!(v11 == 0x1ffff), 1)) {
             v12 = (void *)a1->f0x10b0_64;
         } else {
             v12 = (void *)a1->f0x10b0_64;
             v13 = (v10 >> 17) & 0x1f;
             v14 = v13 * 3;
             v15 = (uint64_t)v11 << 1;
-            if (*(uint16_u *)(*(uint64_u *)(a1->f0x1060_64 + v13 * 24 + 8) + v15) != 0xffff) {
+            if (__builtin_expect(!!(*(uint16_u *)(*(uint64_u *)(a1->f0x1060_64 + v13 * 24 + 8) + v15) != 0xffff), 0)) {
                 v16 = v12 + v3;
-                if (*(uint8_t *)v16 == 1) {
+                if (__builtin_expect(!!(*(uint8_t *)v16 == 1), 0)) {
                     v17 = sub_140073f60(*(uint64_u *)(v8 + 32), v10);
                     *(uint32_u *)(a1->f0x10d0_64 + (v3 << 2)) = v17;
                     *(uint8_t *)v16 = 0;
@@ -98,7 +98,7 @@ int8_t sub_144edc4e0(uint32_t a1)
     uint8_t v2;
 
     v1 = (struct s_144edc4e0_32 *)sub_144ef6310(a1);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v2 = v1->f0x31_8;
     } else {
         v2 = 0;
@@ -109,7 +109,7 @@ int8_t sub_144edc4e0(uint32_t a1)
 void sub_144edc500(float a1, struct s_144edc500_1 *a2, void *a3, void *a4, uint64_t a5)
 {
     void *v1, *v7;
-    uint32_t v2, v8, v10;
+    int32_t v2, v8, v10;
     uint8_t v3, v4, v5;
     struct s_144edc500_32 *v6;
     struct s_144edc500_33 *v9;
@@ -125,11 +125,11 @@ void sub_144edc500(float a1, struct s_144edc500_1 *a2, void *a3, void *a4, uint6
         v7 = (void *)a2 - v6->f0x0_64;
         v4 = 1;
         v8 = (uint32_t)((uint64_t)v7 / v6->f0x8_32) << 2;
-        if ((*(uint32_u *)(*(uint64_u *)(g_14ab75fb0 + ((uint32_t)v5 << 4)) + ((uint64_t)(v8 >> 5) << 2)) >> (v8 & 0x1f)) & 1) {
+        if (__builtin_expect(!!((*(uint32_u *)(*(uint64_u *)(g_14ab75fb0 + ((uint32_t)v5 << 4)) + ((uint64_t)(v8 >> 5) << 2)) >> (v8 & 0x1f)) & 1), 0)) {
             v3 = 1;
         } else {
             v9 = (struct s_144edc500_33 *)sub_144edc640(v2);
-            if (v9 == NULL) {
+            if (__builtin_expect(!!(v9 == NULL), 1)) {
                 v3 = 0;
                 v4 = 0;
             } else {

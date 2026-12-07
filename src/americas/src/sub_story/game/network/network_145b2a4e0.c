@@ -48,7 +48,7 @@ void sub_145b2a560(struct s_145b2a560_0 *a1, void *a2, void *a3)
     }
     v3 = a1->f0x10_32 + 1;
     a1->f0x10_32 = v3;
-    if (v3 == (uint32_t)v2 && a1->f0x17_8 != 0) {
+    if (__builtin_expect(!!(v3 == (uint32_t)v2 && a1->f0x17_8 != 0), 0)) {
         v4 = sub_1400f6200(v2);
         sub_141b0f0f0(a1, (uint32_t)v4);
         v2 = a1->f0x8_32;

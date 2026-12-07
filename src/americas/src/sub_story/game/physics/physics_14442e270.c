@@ -15,7 +15,7 @@ uint64_t sub_14442e270(void *a1, struct s_144e6e530_1 *a2, struct s_14442e270_2 
 
     *(uint64_u *)a1 = a3->f0x0_64;
     v1 = a3->f0x10_16;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         return v1;
     }
     v2 = 0;

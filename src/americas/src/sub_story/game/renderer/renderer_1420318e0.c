@@ -32,7 +32,7 @@ int32_t class_14646ee70__vf12(uint64_t a1, struct s_1420318e0_1 *a2, uint64_t a3
         return v2;
     }
     v4 = (struct s_1420318e0_34 *)v3->f0x18_64;
-    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
         sub_1455db994();
     }
     v5 = *(uint64_u *)*(uint64_t __seg_gs *)0x58 + 4824;

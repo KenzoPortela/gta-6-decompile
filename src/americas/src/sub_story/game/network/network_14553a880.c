@@ -19,7 +19,7 @@ void *sub_14553a880(uint32_t a1, uint8_t a2)
     struct s_14553a880_33 *v12;
 
     v1 = (struct s_14553a880_32 *)sub_145162130(a1);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return NULL;
     }
     v2 = v1->f0x3c_32;

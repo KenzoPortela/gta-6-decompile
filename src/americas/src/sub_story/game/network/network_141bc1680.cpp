@@ -31,7 +31,7 @@ int32_t class_146535930::vf2(struct s_141bc1680_1 *a2)
 
     v1 = this->f0x155_8;
     v2 = (rsi & 0xffffffffffffff00) | 1;
-    if ((uint32_t)((uint64_t)v1 - 3) < 2) {
+    if (__builtin_expect(!!((uint32_t)((uint64_t)v1 - 3) < 2), 1)) {
         return v2;
     }
     if ((this->f0x154_8 & 1) == 0) {
@@ -102,7 +102,7 @@ int32_t class_146535930::vf2(struct s_141bc1680_1 *a2)
     v17 = v13->f0x9c_32;
     if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_141bc1860)(v17, 28)   == 0) {
         if ((uint8_t)sub_145405fa0(v3, v17) != 0) {
-            if ((uint8_t)sub_1438849a0(v3) != 0) {
+            if (__builtin_expect(!!((uint8_t)sub_1438849a0(v3) != 0), 0)) {
                 v2 = 0;
             }
         }
@@ -116,7 +116,7 @@ int8_t sub_141bc1860(uint32_t a1)
     uint8_t v2;
 
     v1 = (struct s_141bc1860_32 *)sub_145406060(a1);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v2 = v1->f0x98b_8;
     } else {
         v2 = 0;

@@ -9,22 +9,22 @@ void sub_1420551b0(struct s_1420551b0_0 *a1)
     uint64_t v1, v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15;
 
     v1 = a1->f0x238_64;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 12);
     }
-    if (a1->f0x29a_16 != 0) {
+    if (__builtin_expect(!!(a1->f0x29a_16 != 0), 0)) {
         v2 = a1->f0x290_64;
         if (v2 != 0) {
             sub_144d9c130(v2);
         }
     }
-    if (a1->f0x282_16 != 0) {
+    if (__builtin_expect(!!(a1->f0x282_16 != 0), 0)) {
         v3 = a1->f0x278_64;
         if (v3 != 0) {
             sub_144d9c130(v3);
         }
     }
-    if (a1->f0x212_16 != 0) {
+    if (__builtin_expect(!!(a1->f0x212_16 != 0), 0)) {
         v4 = a1->f0x208_64;
         if (v4 != 0) {
             sub_144d9c130(v4);

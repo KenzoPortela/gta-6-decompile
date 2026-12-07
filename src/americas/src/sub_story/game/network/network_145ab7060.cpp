@@ -13,7 +13,7 @@ int8_t sub_145ab7060(uint64_t a1, void *a2, struct s_145ab7150_1 *a3)
     struct class_1465a0700 *v1;
 
     v1 = (struct class_1465a0700 *)sub_144f97130(72);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         sub_145ab7150(0, a3);
     } else {
         ((struct class_1465a0700 *)(v1))->ctor(a1, a2);

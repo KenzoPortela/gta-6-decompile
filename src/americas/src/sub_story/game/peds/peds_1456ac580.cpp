@@ -28,7 +28,7 @@ void class_146536fc0::vf3()
             goto L_b2;
         }
     }
-    if ((v1->f0x496_8 & 0x40) != 0) {
+    if (__builtin_expect(!!((v1->f0x496_8 & 0x40) != 0), 1)) {
         v3 = 0x15c1fcd7;
     } else if (v1->f0xe68_32 == 2) {
         v3 = 0x5904b4e;
@@ -117,7 +117,7 @@ struct class_146203e40 *class_146203e40::ctor(void *a2, uint32_t a3, uint32_t a4
     this->f0x68_32 = v6;
     this->f0x80_32 = 0;
     this->f0x84_32 = v2;
-    if (a3 != 0) {
+    if (__builtin_expect(!!(a3 != 0), 0)) {
         v8 = a3 < 5 ? (uint64_t)a3 : 5;
         v9 = 0;
         for (;;) {
@@ -128,7 +128,7 @@ struct class_146203e40 *class_146203e40::ctor(void *a2, uint32_t a3, uint32_t a4
             if (v8 == v9) break;
         }
     }
-    if (v7 != 0) {
+    if (__builtin_expect(!!(v7 != 0), 1)) {
         v11 = v7 < 5 ? v7 : 5;
         v12 = 0;
         do {

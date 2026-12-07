@@ -17,7 +17,7 @@ void sub_142081ec0(struct s_142081ec0_0 *a1)
     struct s_142081ec0_34 *v4;
 
     v1 = (struct s_142081ec0_32 *)sub_1403503d0(a1->f0x8_64);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return;
     }
     v2 = v1->f0x9c_32;

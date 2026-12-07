@@ -53,8 +53,8 @@ void sub_143eee2b0(void *a1, void *a2, uint64_t a3, struct s_143eee2b0_3 *a4, ui
             v18 = v17 - v11;
             v19 = v11 - v17;
             v20 = a4->f0x8_32;
-            v21 = ((~(v19 >> 31) & v19) + v6) * v16 + (~(v15 >> 31) & v15);
             v22 = ((~(v18 >> 31) & v18) + v6) * v20 + (~(v14 >> 31) & v14);
+            v21 = ((~(v19 >> 31) & v19) + v6) * v16 + (~(v15 >> 31) & v15);
             v23 = v20 - v22 % v20;
             v24 = v20 * a4->f0x4_32 - v22;
             v25 = v24 >= v23 ? v23 : v24;
@@ -65,13 +65,13 @@ void sub_143eee2b0(void *a1, void *a2, uint64_t a3, struct s_143eee2b0_3 *a4, ui
             if (v29 < 1) goto continue_b8;
             *(uint32_u *)local_64 = 1;
             v30 = a4->f0xc_32 * v29;
-            *(uint32_u *)&local_64[4] = v5 < v30 ? v5 : v30;
             v31 = v1->f0xc_32;
+            *(uint32_u *)&local_64[4] = v5 < v30 ? v5 : v30;
             v32 = v1->f0x8_32;
             v33 = v31 * v32;
             v34 = v29 * v33;
-            v35 = v31 * v8 + *(uint64_u *)&local_64[12];
             *(uint32_u *)&local_64[8] = v31 < v34 ? v31 : v34;
+            v35 = v31 * v8 + *(uint64_u *)&local_64[12];
             v36 = (void *)(((v22 * v32) << 1) + *(uint64_u *)&local_64[20]);
             v37 = ((v21 * v33) << 1) + *(uint64_u *)&local_64[28];
             if (v6 == 0) {

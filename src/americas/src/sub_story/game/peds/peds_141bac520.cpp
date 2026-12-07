@@ -27,7 +27,7 @@ void sub_141bac520(struct s_141bac520_0 *a1, struct s_140dcf790_0 *a2, struct s_
         if (a1->f0x2b0_64 != v1) {
             v2 = (struct s_141bac520_32 *)a3->f0x8_64;
             v3 = (struct s_141bac520_32 *)a1->f0x2b8_64;
-            if (v3 != NULL) {
+            if (__builtin_expect(!!(v3 != NULL), 0)) {
                 v4 = atomic_add32((uint64_t)&v3->f0x8_32, 0xffffffff);
                 if (v4 == 1) {
                     VCALL(v3, 1)(v3);
@@ -54,7 +54,7 @@ void sub_141bac520(struct s_141bac520_0 *a1, struct s_140dcf790_0 *a2, struct s_
     v9 = (struct s_141bac520_32 *)a3->f0x8_64;
     if (v9 != NULL) {
         v10 = atomic_add32((uint64_t)&v9->f0x8_32, 0xffffffff);
-        if (v10 == 1) {
+        if (__builtin_expect(!!(v10 == 1), 0)) {
             VCALL(v9, 1)(v9);
             v11 = atomic_add32((uint64_t)&v9->f0xc_32, 0xffffffff);
             if (v11 == 1) {

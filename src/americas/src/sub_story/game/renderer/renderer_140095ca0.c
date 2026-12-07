@@ -19,33 +19,33 @@ void sub_140095ca0(struct s_140095ca0_0 *a1, struct s_140095ca0_1 *a2, void *a3)
 
     for (;;) {
         v1 = a1->f0x0_32;
-        if (v1 != 0) {
-            v2 = *(uint64_u *)a3;
+        if (__builtin_expect(!!(v1 != 0), 1)) {
             v3 = v1 - 1;
+            v2 = *(uint64_u *)a3;
             v4 = ((v2 >> 33) ^ v2) * 0xff51afd7ed558ccd;
             v5 = (void *)a1->f0x8_64;
             v6 = ((v4 >> 33) ^ v4) * 0xc4ceb9fe1a85ec53;
             v7 = (v6 >> 33) ^ v6;
-            v8 = (uint8_t)v7 & 0x7f;
             v9 = (v7 >> 7) & v3;
+            v8 = (uint8_t)v7 & 0x7f;
             for (;;) {
                 v10 = v5 + (uint64_t)v9 * 272;
                 v11 = *(uint128_t *)v10;
                 v12 = movemask8x16(v_eq8x16(v11, v_shuffle8x16((uint128_t)v8, (uint128_t)v8, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
-                if (v12 != 0) {
+                if (__builtin_expect(!!(v12 != 0), 1)) {
                     v13 = v10 + 16;
                     local_48 = (uint64_t)v13;
                     v14 = (uint16_t)v12;
                     for (;;) {
                         v15 = ctz32(v14);
                         local_4c = v15;
-                        if (*(uint64_u *)(v13 + (v15 << 4)) == v2) {
-                            v16 = v1 << 4;
+                        if (__builtin_expect(!!(*(uint64_u *)(v13 + (v15 << 4)) == v2), 0)) {
                             v17 = v15 | (v9 << 4);
+                            v16 = v1 << 4;
                             if (v17 != v16) {
                                 v18 = v17;
                                 do {
-                                    if (!sub_overflow_s8(0, *(uint8_t *)(v5 + (uint64_t)(v18 >> 4) * 272 + (v18 & 0xf)))) {
+                                    if (__builtin_expect(!!(!sub_overflow_s8(0, *(uint8_t *)(v5 + (uint64_t)(v18 >> 4) * 272 + (v18 & 0xf)))), 1)) {
                                         v19 = v18;
                                         goto L_b21;
                                     }

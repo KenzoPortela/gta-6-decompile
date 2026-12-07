@@ -10,7 +10,7 @@ void sub_144897dd0(struct s_144897dd0_0 *a1, uint64_t a2, void *a3)
         v26, v27, v28, v29, v30, v31, v32, v33, v34, v35, v36, v37, v38, v39, v40, v41, v42, v43;
     struct s_144897dd0_33 *v5;
     uint64_t v10, v12, v20;
-    uint16_t v11;
+    int16_t v11;
 
     if (a1 == NULL) {
         v1 = 0;

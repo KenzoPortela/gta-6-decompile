@@ -164,7 +164,7 @@ void sub_1437521b0(void)
             }
             v37->f0x20_64 = v37->f0x20_64 | 0x10000000000;
         }
-        if (v34 == 0) {
+        if (__builtin_expect(!!(v34 == 0), 0)) {
             sub_1455db994();
             v39 = *(ptr_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3));
             v34 = v39->f0x8_8;

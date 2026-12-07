@@ -72,8 +72,8 @@ __regs_t class_146636e50__vf9(struct class_146636e50 *self, struct s_1453bf950_1
         }
         *(uint32_u *)&local_70[24] = v6;
         *(uint64_u *)&local_70[16] = v7;
-        a2->f0x20_32 = v8;
         a2->f0xc_64 = 0;
+        a2->f0x20_32 = v8;
         a2->f0x2c_32 = 0;
         a2->f0x24_64 = 0;
         a2->f0x34_8 = 1;
@@ -88,7 +88,7 @@ __regs_t class_146636e50__vf9(struct class_146636e50 *self, struct s_1453bf950_1
     v10 = v1 + v7;
     v11 = *(uint8_t *)v10;
     v12 = (v3 & 0xffffffffffffff00) | v11;
-    if (((uint32_t)v11 >> ((uint32_t)((uint8_t)v6 ^ 7) & 0x1f)) & 1) {
+    if (__builtin_expect(!!(((uint32_t)v11 >> ((uint32_t)((uint8_t)v6 ^ 7) & 0x1f)) & 1), 0)) {
         if ((uint32_t)v6 > 6) {
             v7 = v7 + 1;
             *(uint64_u *)&local_70[16] = v7;
@@ -307,8 +307,8 @@ __regs_t class_146636e50__vf9(struct class_146636e50 *self, struct s_1453bf950_1
             v96 = ((v92 != 0 ? v82 : v92) | (uint32_t)v91) + v94;
             v57->f0xc_32 = v95;
             v57->f0x10_32 = v96;
-            a3->f0x0_f32 = (float)v93 * a2->f0x30_f32;
             a3->f0x4_f32 = (float)v94 * a2->f0x30_f32;
+            a3->f0x0_f32 = (float)v93 * a2->f0x30_f32;
             a3->f0x8_f32 = (float)v95 * a2->f0x30_f32;
             v60 = v96;
             v61 = (void *)a2 + 48;

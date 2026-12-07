@@ -53,7 +53,7 @@ void sub_1414c01a0(struct s_1414c01a0_0 *a1, struct s_1414c01a0_1 *a2)
     }
     v5 = a1->f0x18_64;
     v6 = a2->f0x9c_32;
-    if (*(uint8_t *)((v5 == 0 ? v5 : v5 + 28) + 5) == 1) {
+    if (__builtin_expect(!!(*(uint8_t *)((v5 == 0 ? v5 : v5 + 28) + 5) == 1), 0)) {
         v7 = (struct s_1414c01a0_33 *)sub_144d9f7c0(v6);
         if (v7 != NULL && v7->f0x62f9_8 == 1) {
             if ((uint8_t)sub_145126e40((void *)v7 + 8144) != 0) goto L_b6;

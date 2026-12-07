@@ -15,7 +15,7 @@ void sub_141de3b80(uint32_t a1, uint32_t a2)
     v2 = (uint64_t)a1 << 5;
     v3 = sub_144d9c140(8, v2);
     v4 = a2;
-    if (a2 != 0) {
+    if (__builtin_expect(!!(a2 != 0), 0)) {
         v5 = v4 << 5;
         v6 = 0;
         for (;;) {

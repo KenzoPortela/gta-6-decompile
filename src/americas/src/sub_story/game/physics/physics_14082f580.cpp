@@ -23,7 +23,7 @@ int32_t class_1463dd9c0::vf22(struct s_14082f580_1 *a2)
         a2->f0x74c_32 = 0;
         a2->f0x750_32 = v2;
     }
-    if (((uint8_t)v1 & 0x40) != 0) {
+    if (__builtin_expect(!!(((uint8_t)v1 & 0x40) != 0), 0)) {
         a2->f0x75c_32 = 0;
         a2->f0x760_32 = v2;
     }

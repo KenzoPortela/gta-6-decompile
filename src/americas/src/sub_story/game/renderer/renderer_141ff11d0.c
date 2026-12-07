@@ -18,7 +18,7 @@ void sub_141ff11d0(struct class_1463bf710 *a1)
         a1->f0x150_16 = v1->f0x8_16;
         if ((v1->f0xc_8 & 2) != 0) {
             v2 = a1->f0x148_16;
-            if (((uint8_t)v2 & 4) == 0) {
+            if (__builtin_expect(!!(((uint8_t)v2 & 4) == 0), 0)) {
                 a1->f0x148_16 = (uint32_t)v2 | 4;
             }
         }

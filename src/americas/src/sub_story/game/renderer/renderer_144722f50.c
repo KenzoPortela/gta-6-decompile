@@ -19,7 +19,7 @@ void sub_144722f50(void *a1)
         sub_141dbf200(VCALL(v2, 40)(v2));
     }
     v3 = *(ptr_u *)a1;
-    if ((uint8_t)sub_141462ae0(v3->f0x2aa8_64) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_141462ae0(v3->f0x2aa8_64) == 0), 1)) {
         if (VCALL(v3, 44)(v3)   != 0) {
             v4 = *(ptr_u *)a1;
             v5 = (struct s_1450bc1b0_1 *)sub_1451ad2b0(v4->f0x2a78_32);

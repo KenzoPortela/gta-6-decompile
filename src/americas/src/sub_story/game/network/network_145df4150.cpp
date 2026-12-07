@@ -30,7 +30,7 @@ void class_1465ba2f0::vf13()
     if (v4 != NULL) {
         VCALL(v4, 4)(v4, ((char *)((void *)this)) + 208);
     }
-    if (*(uint32_u *)(this->f0x48_64 + 56) != 0) {
+    if (__builtin_expect(!!(*(uint32_u *)(this->f0x48_64 + 56) != 0), 0)) {
         sub_141484fb0(v1->f0x1dc_32, ((void *)(v1->f0x1e0_64)), &local_20, 54);
         v5 = (void *)local_20;
         if (v5 != NULL) {

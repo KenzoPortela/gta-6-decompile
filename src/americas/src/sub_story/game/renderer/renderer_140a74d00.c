@@ -141,7 +141,7 @@ void sub_140a74fc0(struct s_140a74fc0_0 *a1, uint8_t a2)
     uint16_t v58, v64, v84, v91;
     struct s_140a74fc0_39 *v60;
     struct s_140a74fc0_40 *v63;
-    int32_t v80;
+    uint32_t v80;
     struct s_140a74fc0_36 *v86;
     struct s_140a74fc0_37 *v90;
     uint8_t local_16a[98];
@@ -158,8 +158,8 @@ void sub_140a74fc0(struct s_140a74fc0_0 *a1, uint8_t a2)
         v3 = (struct s_140a74fc0_35 *)a1->f0x8_64;
         v4 = v3->f0x42_8;
         v5 = (uint32_t)v3->f0x3c_16 << 5;
-        v6 = v3->f0x3e_8;
         *(uint16_u *)local_9e = 1;
+        v6 = v3->f0x3e_8;
         v7 = (v6 != 3 ? v5 : 32) | ((v4 - 1) & 0xf);
         *(uint16_u *)&local_9e[2] = v7;
         *(uint16_u *)&local_9e[4] = (uint32_t)v4 << 12;
@@ -238,8 +238,8 @@ void sub_140a74fc0(struct s_140a74fc0_0 *a1, uint8_t a2)
         *(uint32_u *)&local_16a[30] = (uint64_t)v26 * 5 + 1;
         v38 = v_zext16to32x4((uint64_t)v12);
         if ((v15 & v16) == 0) {
-            v39 = v37 << 3;
             *(ptr_u *)&local_16a[90] = (void *)a1 + 40;
+            v39 = v37 << 3;
             *(ptr_u *)&local_16a[82] = (void *)a1 + 104;
             *(uint64_u *)&local_16a[42] = *(uint32_u *)&local_16a[42];
             v40 = v23;
@@ -303,8 +303,8 @@ void sub_140a74fc0(struct s_140a74fc0_0 *a1, uint8_t a2)
                     v52 = v52 + 1;
                 } while (v52 != *(uint64_u *)&local_16a[42]);
                 v63 = *(ptr_u *)&local_16a[34];
-                v64 = (v47 & 0xf) | *(uint32_u *)&local_16a[50];
                 v65 = v63->f0x42_8;
+                v64 = (v47 & 0xf) | *(uint32_u *)&local_16a[50];
                 *(uint16_u *)local_16a = v44 & 0xf;
                 *(uint16_u *)&local_16a[2] = v64;
                 *(uint16_u *)&local_16a[4] = v65 << 12;
@@ -374,8 +374,8 @@ void sub_140a74fc0(struct s_140a74fc0_0 *a1, uint8_t a2)
                 v80 = v89;
             } while ((uint32_t)v80 != *(uint32_u *)&local_16a[42]);
             v90 = *(ptr_u *)&local_16a[34];
-            v91 = (v77 & 0xf) | *(uint32_u *)&local_16a[50];
             v92 = v90->f0x42_8;
+            v91 = (v77 & 0xf) | *(uint32_u *)&local_16a[50];
             *(uint16_u *)local_16a = v72 & 0xf;
             *(uint16_u *)&local_16a[2] = v91;
             *(uint16_u *)&local_16a[4] = v92 << 12;

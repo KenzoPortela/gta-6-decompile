@@ -16,7 +16,7 @@ void *sub_145d28ad0(uint32_t a1, uint64_t a2)
         return NULL;
     }
     v2 = (void *)v1->f0xb48_64;
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 0)) {
         if ((uint8_t)sub_140c7b560(v2 + 24, a2) != 0) {
             return v2;
         }

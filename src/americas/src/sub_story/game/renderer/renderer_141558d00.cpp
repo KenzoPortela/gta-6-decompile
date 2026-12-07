@@ -12,7 +12,7 @@ void class_1461d2230::dtor()
     this->vt = ((struct class_1461d2230_vtbl *)((void *)&g_1461d2230));
     this->f0x6c_32 = 0;
     v1 = this->f0x70_64;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         sub_144d9c130(v1);
     }
     this->f0x68_32 = 0;

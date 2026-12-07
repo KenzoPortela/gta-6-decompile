@@ -13,12 +13,12 @@ int8_t sub_145098090(struct s_145098110_0 *a1, struct s_145098090_1 *a2)
     struct s_145098110_1 *v7;
 
     v1 = a2->f0x4_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         v2 = 0;
     } else {
         v3 = (struct s_145098110_1 *)a2->f0x8_64;
         v4 = sub_145098110(a1, v3);
-        if ((uint8_t)v4 != 0) {
+        if (__builtin_expect(!!((uint8_t)v4 != 0), 0)) {
             v2 = 1;
         } else {
             v5 = (uint64_t)v1 - 1;

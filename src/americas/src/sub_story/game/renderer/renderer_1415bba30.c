@@ -23,7 +23,7 @@ int8_t sub_1415bba30(uint32_t a1)
     v3 = (struct s_1415bba30_34 *)v2->f0x20_64;
     if (v3 != NULL) {
         v4 = (struct s_1415bba30_35 *)v3->f0x28_64;
-        if (v4 != NULL) {
+        if (__builtin_expect(!!(v4 != NULL), 0)) {
             v5 = (struct s_1415bba30_36 *)v4->f0x10_64;
             if ((v5->f0x361_8 & 0x20) != 0) {
                 return 1;

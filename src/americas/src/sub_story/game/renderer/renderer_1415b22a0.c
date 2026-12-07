@@ -30,7 +30,7 @@ int8_t sub_1415b22a0(struct s_1415b22a0_0 *a1, uint32_t a2, uint64_t a3)
     if (v4 == (uint8_t)v1) {
         return sub_1409e9e00(v7, 80);
     }
-    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
         sub_1455db994();
         v6 = a1->f0x0_8;
     }

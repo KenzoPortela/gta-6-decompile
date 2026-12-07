@@ -20,12 +20,12 @@ void sub_141fb3ee0(struct s_141fb3ee0_0 *a1, void *a2, void *a3, void *a4, uint6
     v1 = (void *)a5;
     v2 = *(ptr_u *)&g_148fdc570;
     v3 = sub_144fd1a30(v2->f0x8_32, v2->f0x248_64);
-    if ((uint8_t)v3 != 0) {
+    if (__builtin_expect(!!((uint8_t)v3 != 0), 1)) {
         v4 = 1;
     } else {
         v4 = *(uint8_t *)&g_148d59c29 | *(uint8_t *)&g_148d59c28;
     }
-    if (a1 != NULL) {
+    if (__builtin_expect(!!(a1 != NULL), 0)) {
         if ((v4 & 1) != 0) {
             v5 = (struct s_1428eae00_0 *)sub_1401ec990(a2);
             *(uint32_u *)a3 = 0;

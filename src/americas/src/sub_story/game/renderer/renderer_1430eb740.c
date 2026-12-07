@@ -53,7 +53,7 @@ void sub_1430eb740(struct s_1430eb740_0 *a1)
                             *(uint8_t *)v18 = 128;
                         }
                         v19 = v14 + 5;
-                        if (!sub_overflow_s8(0, *(uint8_t *)v19)) {
+                        if (__builtin_expect(!!(!sub_overflow_s8(0, *(uint8_t *)v19)), 0)) {
                             *(uint8_t *)v19 = 128;
                         }
                         v20 = v14 + 6;
@@ -114,7 +114,7 @@ void sub_1430eb740(struct s_1430eb740_0 *a1)
         v1 = (void *)a1->f0x10_64;
     }
     a1->f0x4_32 = 0;
-    if (((v1 == NULL) | ((uint64_t)a1 + 32 == (uint64_t)v1)) == 0) {
+    if (__builtin_expect(!!(((v1 == NULL) | ((uint64_t)a1 + 32 == (uint64_t)v1)) == 0), 1)) {
         sub_144d9c130(v1);
     }
     a1->f0x0_32 = 8;

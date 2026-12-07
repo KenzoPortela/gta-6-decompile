@@ -10,16 +10,16 @@ void sub_14522f660(struct s_14522f660_0 *a1, uint8_t a2, float a3)
     uint128_t v4, v5, v6, v7, v8, v9, v10, v11;
     int32_t v13;
 
-    if (a1->f0x14_8 != 1) {
+    if (__builtin_expect(!!(a1->f0x14_8 != 1), 0)) {
         a1->f0x14_8 = 1;
         sub_14522f7f0(a1, a2); return;
     }
     v1 = *(float_u *)(*(uint64_u *)&g_14ab7ef10 + 40);
-    if ((uint8_t)sub_14522f7e0(v1) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_14522f7e0(v1) == 0), 0)) {
         a1->f0x14_8 = 1;
         sub_14522f7f0(a1, a2); return;
     }
-    if (!(1.1920929e-7f > a3)) {
+    if (__builtin_expect(!!(!(1.1920929e-7f > a3)), 1)) {
         v2 = (float)(int32_t)(uint32_t)a2;
         a1->f0xc_f32 = v2;
         v3 = v2 - a1->f0x8_f32;

@@ -6,7 +6,7 @@
 
 void sub_141e12480(struct s_141e12480_0 *a1, void *a2, void *a3)
 {
-    uint16_t v1;
+    int16_t v1;
     void *v2, *v5, *v10, *v12, *v14, *v16, *v17, *v18, *v19, *v20, *v21, *v22, *v23, *v43, *v44, *v45,
         *v46, *v47, *v48, *v49, *v50, *v70;
     uint32_t v3, v6, v11;

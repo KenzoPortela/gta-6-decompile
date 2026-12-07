@@ -17,7 +17,7 @@ int8_t sub_1420c68f0(uint32_t a1)
     struct s_1420c68f0_35 *v13;
 
     v1 = (struct s_1420c68f0_32 *)sub_144d9f7c0(a1);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return 0;
     }
     v2 = (struct s_1420c68f0_33 *)v1->f0x1eb0_64;

@@ -15,14 +15,14 @@ void sub_1455d9800(struct s_1455d9800_0 *a1)
     void *v4, *v7;
     uint64_t v5, v8;
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 1)) {
         return;
     }
     for (;;) {
         v1 = a1->f0x4_16;
-        if (v1 != 0) {
+        if (__builtin_expect(!!(v1 != 0), 0)) {
             v2 = a1->f0x0_8;
-            if (v2 != 3) {
+            if (__builtin_expect(!!(v2 != 3), 0)) {
                 if (v2 != 2) {
                     if (v2 != 1) {
                         if (v2 == 0) {

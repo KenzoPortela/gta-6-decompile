@@ -37,7 +37,7 @@ void sub_14012aa80(struct s_14012aa80_0 *a1, struct s_14012afe0_1 *a2, uint8_t a
     v5 = v4->f0x9c_32;
     local_51 = v3;
     v6 = (struct s_14012aa80_33 *)sub_144da6540(v5);
-    if (v6 == NULL) {
+    if (__builtin_expect(!!(v6 == NULL), 0)) {
         local_50 = 0;
         v7 = NULL;
     } else {
@@ -45,14 +45,14 @@ void sub_14012aa80(struct s_14012aa80_0 *a1, struct s_14012afe0_1 *a2, uint8_t a
         local_50 = (uint64_t)v7;
     }
     v8 = (struct s_14012aa80_34 *)sub_144da6540(v5);
-    if (v8 == NULL) {
+    if (__builtin_expect(!!(v8 == NULL), 0)) {
         v9 = NULL;
     } else {
         v9 = (struct s_14012aa80_35 *)v8->f0x10d0_64;
     }
-    if (a3 != 0) {
+    if (__builtin_expect(!!(a3 != 0), 0)) {
         v10 = (struct s_14012aa80_36 *)sub_144da6540(v5);
-        if (v10 == NULL) {
+        if (__builtin_expect(!!(v10 == NULL), 0)) {
             v11 = NULL;
         } else {
             v11 = (struct s_14103fa80_0 *)v10->f0x10b0_64;
@@ -63,7 +63,7 @@ void sub_14012aa80(struct s_14012aa80_0 *a1, struct s_14012afe0_1 *a2, uint8_t a
     if (a4 != 0) {
         sub_1407c89b0(a1, v3);
     }
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         return;
     }
     if ((v9->f0x10_8 & 2) != 0) {
@@ -71,10 +71,10 @@ void sub_14012aa80(struct s_14012aa80_0 *a1, struct s_14012afe0_1 *a2, uint8_t a
     } else if ((uint8_t)sub_14012abe0(a1) != 0) {
         a1->f0x15ba_8 = 1;
     }
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 0)) {
         sub_14012afe0(a1, a2); return;
     }
-    if (v7 != NULL) {
+    if (__builtin_expect(!!(v7 != NULL), 0)) {
         if ((uint8_t)sub_14576c8f0(v4, sub_144de7c70(a1->f0x14f0_32), 0) != 0) {
             sub_142866cf0(v7, 1);
         }
@@ -89,7 +89,7 @@ int8_t sub_14012abe0(struct s_14012abe0_0 *a1)
     uint8_t v2;
 
     sub_144ec8b40();
-    if ((uint8_t)sub_14012ac20() != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_14012ac20() != 0), 0)) {
         v1 = sub_144de7c70(a1->f0xfc0_32);
         v2 = v1 == 0;
     } else {

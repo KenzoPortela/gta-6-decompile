@@ -10,7 +10,7 @@ void sub_145d3fc60(struct s_145d3fc60_0 *a1, uint32_t a2)
     uint64_t v2;
     uint32_t v3;
 
-    if (a2 < 33) {
+    if (__builtin_expect(!!(a2 < 33), 0)) {
         v1 = (void *)a1 + 16;
     } else {
         v2 = a2;
@@ -21,7 +21,7 @@ void sub_145d3fc60(struct s_145d3fc60_0 *a1, uint32_t a2)
         memcpy(v1, a1->f0x8_64, ((uint64_t)v3 << 2) + ((uint64_t)v3 << 3));
     }
     v4 = (void *)a1->f0x8_64;
-    if (((v4 == NULL) | ((uint64_t)a1 + 16 == (uint64_t)v4)) == 0) {
+    if (__builtin_expect(!!(((v4 == NULL) | ((uint64_t)a1 + 16 == (uint64_t)v4)) == 0), 0)) {
         sub_144d9c130(v4);
     }
     a1->f0x8_64 = (uint64_t)v1;

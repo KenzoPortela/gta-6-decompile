@@ -10,7 +10,7 @@
 
 int32_t sub_142ca8be0(struct s_142ca8be0_0 *a1)
 {
-    uint32_t v1, v5;
+    int32_t v1, v5;
     void *v2, *v17;
     uint64_t v3, v4, v15, v18, v19, v20;
     uint128_t v6, v7, v8, v9, v10, v11, v12;

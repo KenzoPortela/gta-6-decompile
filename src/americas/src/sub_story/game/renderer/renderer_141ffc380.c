@@ -7,7 +7,7 @@ void sub_141ffc380(uint8_t a1, void *a2, void *a3)
 {
     uint128_t local_18;
 
-    if (a1 == 2) {
+    if (__builtin_expect(!!(a1 == 2), 0)) {
         local_18 = *(uint128_t *)(a3 + 112);
         sub_144dc3790(&local_18, a2);
         return;

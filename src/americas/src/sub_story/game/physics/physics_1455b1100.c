@@ -12,7 +12,7 @@ int8_t sub_1455b1100(struct s_1455b1100_0 *a1)
     uint8_t v6;
 
     v1 = a1->f0x4b4_32;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = (uint64_t)v1 << 2;
         v3 = 0;
         for (;;) {
@@ -25,7 +25,7 @@ int8_t sub_1455b1100(struct s_1455b1100_0 *a1)
                 }
             }
             v3 = v3 + 4;
-            if (v2 == v3) {
+            if (__builtin_expect(!!(v2 == v3), 1)) {
                 v6 = 0;
                 break;
             }

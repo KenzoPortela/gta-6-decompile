@@ -21,7 +21,7 @@ int32_t sub_140e1f540(struct s_140e1f540_0 *a1)
 
     v1 = a1->f0x9c_32;
     v2 = (struct s_140e1f540_32 *)sub_1450e1520(v1);
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 0)) {
         v3 = (struct s_140e1f540_33 *)v2->f0x90_64;
         if (v3 != NULL) {
             v4 = (struct s_140e1f540_34 *)v3->f0x20_64;
@@ -41,11 +41,11 @@ int32_t sub_140e1f540(struct s_140e1f540_0 *a1)
     }
     v7 = sub_1451a5a90(a1);
     v8 = ((uint64_t)a1 & 0xffffffffffffff00) | 1;
-    if ((uint8_t)v7 == 0) {
+    if (__builtin_expect(!!((uint8_t)v7 == 0), 1)) {
         return v8;
     }
     v9 = sub_144eda700(v1);
-    if (v9 == 0 || (*(uint8_t *)(v9 + 1580) & 1) != 0 || (*(uint8_t *)(v9 + 1588) & 1) != 0) {
+    if (__builtin_expect(!!(v9 == 0 || (*(uint8_t *)(v9 + 1580) & 1) != 0 || (*(uint8_t *)(v9 + 1588) & 1) != 0), 1)) {
         return v8;
     }
     return 0;

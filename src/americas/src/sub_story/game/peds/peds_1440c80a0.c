@@ -65,7 +65,7 @@ uint64_t sub_1440c80a0(struct s_1440c80a0_0 *a1, struct s_1440c80a0_1 *a2)
 
     v1 = a1->f0x8_64;
     v2 = (struct s_1440c80a0_32 *)sub_1412fece0(v1);
-    if ((uint8_t)(uint64_t)v2 == 0) {
+    if (__builtin_expect(!!((uint8_t)(uint64_t)v2 == 0), 1)) {
         return (uint64_t)v2;
     }
     v3 = (void *)(v1 & 0xfffffffffffffff0);
@@ -112,8 +112,8 @@ uint64_t sub_1440c80a0(struct s_1440c80a0_0 *a1, struct s_1440c80a0_1 *a2)
         sub_1440b7fd0((void *)a1 + 4820);
     L_1440c82c2:
         *(ptr_u *)local_98 = local_fc;
-        *(ptr_u *)&local_98[8] = (void *)sub_1440c84c0;
         *(ptr_u *)&local_98[16] = (void *)sub_1408d04c0;
+        *(ptr_u *)&local_98[8] = (void *)sub_1440c84c0;
         *(ptr_u *)&local_98[24] = (void *)sub_140004380;
         *(ptr_u *)local_b8 = local_ec;
         *(ptr_u *)&local_b8[8] = (void *)sub_1440c8550;
@@ -123,7 +123,7 @@ uint64_t sub_1440c80a0(struct s_1440c80a0_0 *a1, struct s_1440c80a0_1 *a2)
         *(uint32_u *)&local_d8[8] = a1->f0x12dc_32;
         sub_1419e4e60(a2, local_d8, 1, 0, local_b8, local_98);
     } else {
-        if (v19 == 0) {
+        if (__builtin_expect(!!(v19 == 0), 0)) {
             v20 = v17;
         } else {
             v21 = sub_1419e4dd0((void *)a1 + 4820);
@@ -316,19 +316,19 @@ void sub_1440c8630(struct s_1440c8630_0 *a1, struct s_1440c8630_1 *a2, struct s_
         v6 = (((uint32_t)v2 & 0x1f) << 17) | v5 | ((*(uint32_u *)(v3->f0x28_64 + ((uint64_t)v5 << 2)) << 5) & 0xffc00000);
         v7 = (uint32_t)(((uint64_t)a2 - v4->f0x0_64) / v4->f0x8_32) & 0x1ffff;
         v8 = *(uint32_u *)(v4->f0x28_64 + ((uint64_t)v7 << 2)) & 0xfffe0000;
-        *(uint32_u *)local_64 = v6;
         v9 = *(uint64_u *)local_a0;
-        v10 = *(uint32_u *)&local_a0[8];
+        *(uint32_u *)local_64 = v6;
         *(uint32_u *)&local_64[4] = v8 | v7;
+        v10 = *(uint32_u *)&local_a0[8];
         *(uint64_u *)&local_64[8] = *(uint64_u *)local_a0;
         *(uint32_u *)&local_64[16] = *(uint32_u *)&local_a0[8];
         *(uint32_u *)local_74 = v6;
         *(uint64_u *)&local_74[4] = v9;
         *(uint32_u *)&local_74[12] = v10;
         *(ptr_u *)local_30 = local_74;
+        *(ptr_u *)&local_30[24] = (void *)sub_140004380;
         *(ptr_u *)&local_30[8] = (void *)sub_1440c87d0;
         *(ptr_u *)&local_30[16] = (void *)sub_1408d04c0;
-        *(ptr_u *)&local_30[24] = (void *)sub_140004380;
         *(ptr_u *)local_50 = local_64;
         *(ptr_u *)&local_50[8] = (void *)sub_1440c8860;
         *(ptr_u *)&local_50[16] = (void *)sub_142784d80;

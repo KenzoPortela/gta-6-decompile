@@ -15,7 +15,7 @@ void sub_144912aa0(struct s_144912aa0_0 *a1, struct s_144912aa0_1 *a2)
         v27, v28, v29, v30, v31, v32;
     struct s_144912aa0_33 *v9;
     struct s_144912aa0_35 *v10;
-    uint16_t v14, v15;
+    int16_t v14, v15;
 
     *(uint128_t *)a2 = *(uint128_t *)((void *)a1 + 64);
     v1 = a1->f0x50_32;

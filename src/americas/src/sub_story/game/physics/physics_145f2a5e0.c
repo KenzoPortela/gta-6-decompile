@@ -14,7 +14,7 @@ void *class_14667dae0__vf9(struct class_14667dae0 *self, void *a2)
     v2 = (void *)self->f0x48_64;
     v3 = (void *)self->f0x28_64;
     v4 = (uint64_t)self->vt->vf2;
-    if (v4 != (uint64_t)sub_144f73280) {
+    if (__builtin_expect(!!(v4 != (uint64_t)sub_144f73280), 0)) {
         v5 = ((fn_t)v4)(self);
     } else {
         v5 = *(uint32_u *)(self->f0x68_64 + 20);

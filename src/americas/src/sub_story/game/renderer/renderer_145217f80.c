@@ -39,7 +39,7 @@ void sub_145217f80(struct s_145217f80_0 *a1, struct s_145217f80_1 *a2)
         } while (v4 != v5);
     }
     v11 = (struct s_145217f80_32 *)a1->f0x10_64;
-    if (v11 == NULL) {
+    if (__builtin_expect(!!(v11 == NULL), 1)) {
         return;
     }
     if (v11->f0x40_8 == 0) {

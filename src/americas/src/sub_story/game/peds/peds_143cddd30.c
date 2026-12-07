@@ -26,7 +26,7 @@ void sub_143cddd30(uint32_t a1)
         v6 = 0;
         do {
             v7 = v1 + v6;
-            if (v7 != NULL) {
+            if (__builtin_expect(!!(v7 != NULL), 0)) {
                 v8 = v4 + v6;
                 v9 = *(v256_u *)v8;
                 *(v256_u *)(v7 + 16) = *(v256_u *)(v8 + 16);

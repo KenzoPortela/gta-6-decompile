@@ -19,15 +19,15 @@ void sub_140cf9900(void *a1, void *a2, void *a3)
     uint64_t local_88;
     uint32_t local_7c;
 
-    if (a3 == NULL) {
+    if (__builtin_expect(!!(a3 == NULL), 0)) {
         v1 = *(ptr_u *)a1;
         if (v1 == NULL) {
             return;
         }
         v2 = v1->f0x8_64;
         v3 = v2 + 1;
-        v4 = (void *)v1 + 16;
         v5 = v3 + (v2 == -1);
+        v4 = (void *)v1 + 16;
         do {
             if (*(uint64_u *)v4 != -2) {
                 *(uint64_u *)v4 = 0xfffffffffffffffe;
@@ -39,13 +39,13 @@ void sub_140cf9900(void *a1, void *a2, void *a3)
         v6->vt->vf12__purecall(v6, v1, v3);
         *(uint64_u *)a1 = 0;
     } else {
-        if ((uint64_t)a3 < 8) {
+        if (__builtin_expect(!!((uint64_t)a3 < 8), 0)) {
             v7 = 8;
         } else {
             v8 = (uint64_t)a3 - 1;
-            if ((uint64_t)a3 > 0x100000000) {
-                if ((uint64_t)a3 > 0x1000000000000) {
-                    if ((uint64_t)a3 > 0x100000000000000) {
+            if (__builtin_expect(!!((uint64_t)a3 > 0x100000000), 0)) {
+                if (__builtin_expect(!!((uint64_t)a3 > 0x1000000000000), 1)) {
+                    if (__builtin_expect(!!((uint64_t)a3 > 0x100000000000000), 0)) {
                         v9 = *(uint8_t *)(g_14674a6f0 + (v8 >> 56)) + 56;
                     } else {
                         v10 = v8 >> 48;
@@ -59,7 +59,7 @@ void sub_140cf9900(void *a1, void *a2, void *a3)
                     v9 = *(uint8_t *)(g_14674a6f0 + v12) + 32;
                 }
             } else if ((uint64_t)a3 > 0x10000) {
-                if ((uint64_t)a3 > 0x1000000) {
+                if (__builtin_expect(!!((uint64_t)a3 > 0x1000000), 0)) {
                     v13 = v8 >> 24;
                     v9 = *(uint8_t *)(g_14674a6f0 + v13) + 24;
                 } else {

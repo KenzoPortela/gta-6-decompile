@@ -16,7 +16,7 @@ int8_t sub_143a56ba0(struct s_143a56ba0_0 *a1)
         return 0;
     }
     v1 = a1->f0xd0_32;
-    if ((v1 & 0x1fc0000) == 0x40000) {
+    if (__builtin_expect(!!((v1 & 0x1fc0000) == 0x40000), 1)) {
         return 0;
     }
     v2 = (struct s_143a56ba0_32 *)a1->f0x498_64;

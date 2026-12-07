@@ -27,7 +27,7 @@ int8_t sub_1414aa310(struct s_1414aa310_0 *a1)
     struct s_1414aa310_32 *v2;
 
     v1 = *(uint32_u *)((a1->f0x8_64 & 0xfffffffffffffff0) + 156);
-    if ((uint8_t)sub_144e52850(v1) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_144e52850(v1) != 0), 1)) {
         return 0;
     }
     if ((uint8_t)sub_144ed25d0(v1) == 0) {

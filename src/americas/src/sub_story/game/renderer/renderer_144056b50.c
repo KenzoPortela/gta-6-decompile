@@ -32,7 +32,7 @@ void *sub_144056b50(struct s_144056b50_0 *a1)
             if (v9 == NULL) goto continue_b9;
             if ((uint8_t)sub_140c34df0(((uint64_t)v8 & 0xffffffffffffff00) | v9->f0x20_8) == 0) goto continue_b9;
             v10 = (uint16_t)v4;
-            if ((uint16_t)v4 == v5) {
+            if (__builtin_expect(!!((uint16_t)v4 == v5), 1)) {
                 v11 = v10 << 3;
                 v12 = (void *)sub_144d9c140(8, v11 + 128);
                 memcpy(v12, v6, v11);

@@ -12,11 +12,11 @@ void sub_141fab6e0(uint32_t a1)
 
     v1 = (void *)sub_144d9c140(8, (uint64_t)a1 << 3);
     v2 = *(uint32_u *)&g_14a9d6174;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         memcpy(v1, *(uint64_u *)&g_14a9d6178, (uint64_t)v2 << 3);
     }
     v3 = *(uint64_u *)&g_14a9d6178;
-    if (v3 != 0) {
+    if (__builtin_expect(!!(v3 != 0), 0)) {
         sub_144d9c130(v3);
     }
     *(ptr_u *)&g_14a9d6178 = v1;

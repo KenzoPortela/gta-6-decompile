@@ -52,7 +52,7 @@ __regs_t sub_140c06cd0(struct s_140c06cd0_0 *a1, uint32_t a2, void *a3)
     }
     v10 = v3->f0x2c_8;
     v11 = v10;
-    if (v10 != 2) {
+    if (__builtin_expect(!!(v10 != 2), 0)) {
         if (v10 < 3) {
             return __tailcall(sub_140c07180(a1));
         }

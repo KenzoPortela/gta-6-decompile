@@ -13,7 +13,7 @@ int32_t sub_14111b4e0(struct s_14111b4e0_0 *a1)
 
     v1 = *(uint64_u *)*(uint64_t __seg_gs *)0x58 + 4652;
     v2 = *(uint32_u *)v1;
-    if (v2 == 0x7ffffff) {
+    if (__builtin_expect(!!(v2 == 0x7ffffff), 0)) {
         local_18 = 0;
         local_10 = (uint64_t)&local_18;
         v3 = a1->f0x10_32;

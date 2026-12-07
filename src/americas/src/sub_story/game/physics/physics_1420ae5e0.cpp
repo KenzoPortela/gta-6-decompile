@@ -10,7 +10,7 @@ void class_1465a42f0::sub_1420ae5e0()
     uint128_t v2, v3;
     void *v4, *v5, *v6, *v7;
 
-    if (this->f0xb8_8 != 1) {
+    if (__builtin_expect(!!(this->f0xb8_8 != 1), 1)) {
         return;
     }
     v1 = sub_144efd450(*(uint32_u *)((this->f0x8_64 & 0xfffffffffffffff0) + 156));

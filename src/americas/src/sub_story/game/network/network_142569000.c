@@ -23,8 +23,8 @@ void *sub_142569000(void *a1, void *a2, uint64_t a3)
     }
     v3 = *(uint128_t *)a2;
     v4 = *(uint128_t *)a1;
-    v5 = (void *)v1->f0x28_64;
     v6 = v1->f0x30_32;
+    v5 = (void *)v1->f0x28_64;
     v7 = (void *)v1->f0x0_64;
     v8 = v1->f0x8_32;
     if ((uint32_t)a3 == 0) {
@@ -66,7 +66,7 @@ void *sub_142569000(void *a1, void *a2, uint64_t a3)
         v21 = local_98;
         a3 = (uint32_t)a3;
         v17 = local_9c;
-        if ((~(uint8_t)movemask32x4(v_fcmp_ole32x4(v21, v3) & v_fcmp_ole32x4(v4, v21)) & 7) == 0 && (v20 & 1) != 0) {
+        if (__builtin_expect(!!((~(uint8_t)movemask32x4(v_fcmp_ole32x4(v21, v3) & v_fcmp_ole32x4(v4, v21)) & 7) == 0 && (v20 & 1) != 0), 0)) {
             return v13;
         }
     continue_b8:

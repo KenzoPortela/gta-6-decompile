@@ -29,7 +29,7 @@ void sub_141ffa540(struct s_141ffa540_0 *a1, void *a2)
             return;
         case 3:
             v3 = (struct s_141ffa540_33 *)sub_144f1f810(a1->f0x58_32);
-            if (v3 == NULL) {
+            if (__builtin_expect(!!(v3 == NULL), 1)) {
                 *(uint128_t *)a2 = 0;
                 return;
             }

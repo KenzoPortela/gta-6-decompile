@@ -9,7 +9,7 @@ void *sub_1406437b0(void)
 {
     void *v1;
 
-    if ((uint8_t)sub_145352030() == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_145352030() == 0), 0)) {
         v1 = (void *)&g_14a958670;
     } else {
         v1 = (void *)(*(uint64_u *)(g_14849b700 + ((uint64_t)*(uint32_u *)&g_14849bb90 << 3)) + 8);

@@ -9,11 +9,11 @@ void sub_141f6d020(void)
 {
     float v1;
     void *v2;
-    uint32_t v3, v5;
+    int32_t v3, v5;
     uint128_t v4, v6;
 
     v1 = *(float_u *)&g_14ab46408;
-    if (v1 >= 0.0f) {
+    if (__builtin_expect(!!(v1 >= 0.0f), 0)) {
         *(float_u *)&g_14ab46208 = v1;
     } else {
         v2 = *(ptr_u *)&g_14ab45eb8;

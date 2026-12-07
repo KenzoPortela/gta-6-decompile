@@ -10,7 +10,7 @@ void sub_141fea820(struct s_141fea820_0 *a1)
 
     a1->f0xb271_8 = a1->f0xb271_8 | 0x40;
     v1 = sub_144fd53c0();
-    if ((uint32_t)sub_144dc06d0(a1->f0xb170_32, (uint32_t)v1) > 0x240c83ff) {
+    if (__builtin_expect(!!((uint32_t)sub_144dc06d0(a1->f0xb170_32, (uint32_t)v1) > 0x240c83ff), 0)) {
         a1->f0xb170_32 = (uint32_t)sub_144fd53c0();
     }
     return;

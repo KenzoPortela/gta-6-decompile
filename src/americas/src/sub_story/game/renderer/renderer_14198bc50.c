@@ -17,7 +17,7 @@ int8_t sub_14198bc50(uint32_t a1)
     uint8_t v1;
     uint64_t v2;
 
-    if ((uint8_t)sub_14198bc70(a1) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_14198bc70(a1) == 0), 0)) {
         v1 = 0;
     } else {
         v2 = sub_14198bdb0();
@@ -65,8 +65,8 @@ int8_t sub_14198bc70(uint32_t a1)
     if (v5 == 0) {
         return 0;
     }
-    v6 = local_20;
     v7 = *(ptr_u *)&g_14a922c10;
+    v6 = local_20;
     v8 = v5 - 1;
     v9 = (uint8_t)v6 & 0x7f;
     v10 = (uint32_t)v6 >> 7;
@@ -115,8 +115,8 @@ int32_t sub_14198bdb0(void)
 
     *(uint128_t *)local_58 = 0;
     sub_14198bf00(local_58);
-    v1 = *(ptr_u *)&local_58[8];
     v2 = *(uint32_u *)&local_58[4];
+    v1 = *(ptr_u *)&local_58[8];
     if (v2 == 0) {
         v3 = 0;
     } else {

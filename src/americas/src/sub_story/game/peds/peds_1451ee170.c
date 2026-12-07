@@ -20,7 +20,7 @@ uint64_t sub_1451ee170(uint64_t a1, struct s_1451ee170_1 *a2)
 {
     uint64_t v1, v2;
 
-    if (a2->f0xc_32 == 0) {
+    if (__builtin_expect(!!(a2->f0xc_32 == 0), 1)) {
         v1 = 0;
     } else {
         v2 = a2->f0x10_64;
@@ -83,8 +83,8 @@ uint64_t sub_1451ee2d0(struct s_1451ee2d0_0 *a1, struct class_1463d2b50 *a2)
     struct class_146600350 *v2;
 
     v1 = (uint64_t)a2->vt->vf2__purecall;
-    if (v1 != (uint64_t)sub_140333b90) {
-        if (v1 != (uint64_t)class_1463d2b50__vf2) {
+    if (__builtin_expect(!!(v1 != (uint64_t)sub_140333b90), 0)) {
+        if (__builtin_expect(!!(v1 != (uint64_t)class_1463d2b50__vf2), 0)) {
             v2 = (struct class_146600350 *)((fn_t)v1)(a2);
         } else {
             v2 = (struct class_146600350 *)class_1463d2b50__vf2(a2);

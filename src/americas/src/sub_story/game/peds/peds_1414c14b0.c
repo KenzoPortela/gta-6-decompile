@@ -41,8 +41,8 @@ uint64_t sub_1414c1540(void *a1, uint64_t a2, uint64_t a3, void *a4)
     if (v1 != NULL) {
         *(uint64_u *)local_20 = 0xffff0000000000;
         sub_1412ec0c0(local_20, v1);
-        v2 = *(uint8_t *)&local_20[4];
         v3 = v1->f0x18_32;
+        v2 = *(uint8_t *)&local_20[4];
         *(uint8_t *)&local_20[5] = 255;
         *(uint8_t *)&local_20[4] = (v2 & 0x80) | 3;
         *(uint32_u *)local_20 = v3;

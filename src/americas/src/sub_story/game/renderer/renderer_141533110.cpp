@@ -14,7 +14,7 @@ void sub_141533110(uint64_t a1, uint8_t a2)
         return;
     }
     v1 = (void *)(a1 & 0xfffffffffffffff0);
-    if ((*(uint32_u *)(((char *)(v1)) + 232) & 0x3c0000) == 0xc0000) {
+    if (__builtin_expect(!!((*(uint32_u *)(((char *)(v1)) + 232) & 0x3c0000) == 0xc0000), 0)) {
         ((struct class_1462f7170 *)((struct class_1462f7170 *)v1))->vf98(5);
     }
     sub_141533160(*(uint32_u *)(((char *)(v1)) + 156)); return;

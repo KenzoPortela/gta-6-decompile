@@ -32,7 +32,7 @@ void sub_144306390(void *a1, uint16_t a2, struct s_140562f00_0 *a3, struct s_144
         v4 = *(ptr_u *)(a1 + v3);
         if (v4 == NULL) goto continue_b10;
         v5 = (struct class_146600350 *)v4->f0x18_64;
-        if (v5 != NULL) {
+        if (__builtin_expect(!!(v5 != NULL), 0)) {
             if ((uint8_t)sub_14519fae0(v5, a4) == 0) goto continue_b10;
         }
         v6 = v4->f0x8_32;

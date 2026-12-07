@@ -14,7 +14,7 @@ void sub_1417465d0(void *a1, void *a2, uint64_t a3)
         v73, v74, v84, v87, v88;
 
     v1 = (uint64_t)a2 - (uint64_t)a1;
-    if ((int64_t)v1 > 128) {
+    if (__builtin_expect(!!((int64_t)v1 > 128), 0)) {
         if ((int64_t)a3 >= 1) {
             v2 = a2;
             do {
@@ -22,13 +22,13 @@ void sub_1417465d0(void *a1, void *a2, uint64_t a3)
                 v4 = a1 + ((int64_t)((uint64_t)a2 - (uint64_t)a1) >> 3 << 2);
                 v5 = (int64_t)((uint64_t)v3 - (uint64_t)a1) >> 2;
                 if (v5 < 41) {
-                    v6 = *(uint32_u *)v4;
                     v7 = *(uint32_u *)a1;
+                    v6 = *(uint32_u *)v4;
                     if (v6 >= v7) {
                         v8 = v6;
                     } else {
-                        *(uint32_u *)v4 = v7;
                         *(uint32_u *)a1 = v6;
+                        *(uint32_u *)v4 = v7;
                         v8 = *(uint32_u *)v4;
                     }
                     v9 = *(uint32_u *)v3;
@@ -85,7 +85,7 @@ void sub_1417465d0(void *a1, void *a2, uint64_t a3)
                     }
                     v28 = v4 + v15;
                     v29 = *(uint32_u *)v28;
-                    if (v29 < v27) {
+                    if (__builtin_expect(!!(v29 < v27), 1)) {
                         *(uint32_u *)v28 = v27;
                         *(uint32_u *)v4 = v29;
                         v30 = v4 + (v25 << 2);
@@ -113,8 +113,8 @@ void sub_1417465d0(void *a1, void *a2, uint64_t a3)
                         v38 = v3 + (v34 << 2);
                         v39 = *(uint32_u *)v38;
                         if (v37 < v39) {
-                            *(uint32_u *)v32 = v39;
                             *(uint32_u *)v38 = v37;
+                            *(uint32_u *)v32 = v39;
                         }
                     }
                     v40 = *(uint32_u *)v4;
@@ -358,7 +358,7 @@ L_b1:
     v86 = a1;
     do {
         v87 = *(uint32_u *)(v86 + 4);
-        if (v87 >= *(uint32_u *)a1) {
+        if (__builtin_expect(!!(v87 >= *(uint32_u *)a1), 0)) {
             v88 = *(uint32_u *)(v85 - 4);
             v89 = v85;
             for (;;) {
@@ -371,8 +371,8 @@ L_b1:
             sub_140301860(a1, v85, v86 + 8);
             v89 = a1;
         }
-        *(uint32_u *)v89 = v87;
         v90 = v85 + 4;
+        *(uint32_u *)v89 = v87;
         v86 = v85;
         v85 = v90;
     } while (v85 != a2);

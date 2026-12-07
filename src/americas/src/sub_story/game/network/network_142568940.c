@@ -45,7 +45,7 @@ void *sub_142568940(uint64_t a1, uint32_t a2, float a3, uint64_t a4)
             v12 = v8 & 0x1ffff;
             if ((((~*(uint32_u *)(v3 + ((uint64_t)v12 << 2)) & v4) != 0) | (v5 == NULL)) != 0) goto continue_b13;
             v13 = v12 * local_c4;
-            if ((uint8_t)v9 != 0) {
+            if (__builtin_expect(!!((uint8_t)v9 != 0), 1)) {
                 v14 = sub_1407b2900(*(uint32_u *)(v5 + v13 + 44));
                 if (v14 != local_c0) goto continue_b13;
             }

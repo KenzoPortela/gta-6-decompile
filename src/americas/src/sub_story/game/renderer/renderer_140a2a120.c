@@ -72,7 +72,7 @@ uint64_t sub_140a2a240(struct s_140a2a240_0 *a1)
     *(uint128_t *)v2 = *(uint128_t *)local_68;
     local_78 = v1;
     v3 = sub_145045040(&local_78);
-    if (v3 == 0) {
+    if (__builtin_expect(!!(v3 == 0), 0)) {
         v4 = v1;
     } else {
         v5 = *(uint128_t *)(v3 + 656);
@@ -84,7 +84,7 @@ uint64_t sub_140a2a240(struct s_140a2a240_0 *a1)
             v4 = v1;
         } else {
             v10 = v_shuffle32x4(v5, v5, 0, 1, -1, 4);
-            if ((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(v10, 0)) & 7) == 0) {
+            if (__builtin_expect(!!((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(v10, 0)) & 7) == 0), 0)) {
                 v4 = v1;
             } else {
                 v11 = v_shuffle32x4(v_fmul32x4(v10, v10), 0, 0, 1, 2, 7);
@@ -112,7 +112,7 @@ uint64_t sub_140a2a410(struct s_140a2a410_0 *a1)
     uint32_t v1;
 
     a1->f0x28_32 = (uint32_t)sub_140a2a460(a1);
-    if (a1->f0x20_8 == 1) {
+    if (__builtin_expect(!!(a1->f0x20_8 == 1), 0)) {
         v1 = a1->f0x8_32;
         a1->f0xc_64 = 0;
         a1->f0x14_32 = 0;

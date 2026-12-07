@@ -9,7 +9,7 @@
 
 void *sub_141b135a0(struct s_141b135a0_0 *a1)
 {
-    int32_t v1;
+    uint32_t v1;
     uint64_t v2, v3, v7, v11;
     void *v4, *v8;
     struct class_14667dc90 *v5;
@@ -41,11 +41,11 @@ void *sub_141b135a0(struct s_141b135a0_0 *a1)
         v9 = (v6 > 1 ? v6 >> 1 : 1) + v6;
         v8 = (void *)sub_144d9c140(8, (uint64_t)v9 << 3);
         v10 = a1->f0x4_32;
-        if (v10 != 0) {
+        if (__builtin_expect(!!(v10 != 0), 0)) {
             memcpy(v8, a1->f0x8_64, (uint64_t)v10 << 3);
         }
         v11 = a1->f0x8_64;
-        if (v11 != 0) {
+        if (__builtin_expect(!!(v11 != 0), 0)) {
             sub_144d9c130(v11);
         }
         a1->f0x8_64 = (uint64_t)v8;

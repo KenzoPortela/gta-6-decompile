@@ -6,7 +6,7 @@
 
 uint128_t sub_141ffa450(struct s_141ffa450_0 *a1)
 {
-    uint32_t v1;
+    int32_t v1;
     uint128_t v2, v3, v4, v5, v8;
     float v6, v7;
     struct s_141ffa450_32 *v9;

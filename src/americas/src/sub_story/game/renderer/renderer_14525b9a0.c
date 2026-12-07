@@ -18,7 +18,7 @@ void sub_14525b9a0(void)
         if (v4 == v5) goto continue_b4;
         v6 = v4;
         for (;;) {
-            if (v6 == 0) {
+            if (__builtin_expect(!!(v6 == 0), 0)) {
                 v7 = atomic_cas32(v3, 0, v5);
                 if (-v7 == 0) break;
             }

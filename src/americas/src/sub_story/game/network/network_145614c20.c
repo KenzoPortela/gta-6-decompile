@@ -15,7 +15,7 @@ void sub_145614c20(struct s_145614c20_0 *a1)
     uint8_t local_18[16];
 
     v1 = atomic_add32((uint64_t)&a1->f0x8_32, 1);
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         return;
     }
     v2 = (struct s_145614c20_32 *)VCALL(a1, 1)(a1, local_18);
@@ -37,7 +37,7 @@ void sub_145614c20(struct s_145614c20_0 *a1)
         }
     }
     v8 = *(ptr_u *)&local_18[8];
-    if (v8 != NULL) {
+    if (__builtin_expect(!!(v8 != NULL), 0)) {
         v9 = atomic_add32((uint64_t)&v8->f0x8_32, 0xffffffff);
         if (v9 == 1) {
             VCALL(v8, 0)(v8);

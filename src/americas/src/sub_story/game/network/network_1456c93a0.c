@@ -11,7 +11,7 @@ void sub_1456c93a0(struct s_1456c93a0_0 *a1, uint64_t a2, float a3)
     void *v2;
     uint64_t v3;
 
-    if (!(0.0f > a3)) {
+    if (__builtin_expect(!!(!(0.0f > a3)), 1)) {
         v1 = a3;
         *(float_u *)((void *)a1 + (int64_t)(int32_t)a2 * 336 + 32) = v1;
         return;

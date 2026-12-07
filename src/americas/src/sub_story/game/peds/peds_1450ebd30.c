@@ -11,7 +11,7 @@ uint64_t sub_1450ebd30(void *a1)
 {
     struct s_1450ebd30_32 *v1;
     uint64_t v2, v3, v4, v5;
-    uint32_t v6;
+    int32_t v6;
     uint64_t local_20;
     uint128_t local_18;
 
@@ -19,13 +19,13 @@ uint64_t sub_1450ebd30(void *a1)
     v2 = *(uint64_u *)&g_14abce178;
     v3 = v1->f0x0_64;
     local_20 = v3;
-    if (((v2 + 0x1fffff >= v3) & (v2 <= v3)) == 1) {
+    if (__builtin_expect(!!(((v2 + 0x1fffff >= v3) & (v2 <= v3)) == 1), 0)) {
         v4 = *(uint64_u *)&g_14abce1e8;
         v5 = (uint64_t)&local_20 - v4;
         if (((v5 > 0xffffff) | ((uint64_t)&local_20 < v4)) == 0) {
             *(uint8_t *)(*(uint64_u *)&g_14abce1f8 + (v5 >> 9)) = 1;
-            v1 = *(ptr_u *)a1;
             v3 = local_20;
+            v1 = *(ptr_u *)a1;
         }
     }
     v6 = v1->f0x20_32;
@@ -49,7 +49,7 @@ uint64_t sub_1450ebdd0(struct s_1450ebdd0_0 *a1, uint32_t a2, void *a3, float a4
     }
     v2 = f32_unordered(a4, 1.0f);
     v3 = *(uint128_t *)(v1 + 32);
-    if (f32_lessgreater(a4, 1.0f) || v2) {
+    if (__builtin_expect(!!(f32_lessgreater(a4, 1.0f) || v2), 0)) {
         v4 = (uint128_t)as_u32(a4);
         local_48 = v_fmuladd32x4(v_shuffle32x4(v4, v4, 0, 0, 0, 0), *(uint128_u *)a3, v3);
         v5 = (uint64_t)&local_48;

@@ -15,7 +15,7 @@ uint64_t class_1465e3950__vf13(uint64_t a1, void *a2)
     v1 = *(uint64_u *)a2 + 40;
     v2 = sub_144efb7e0(*(uint64_u *)v1, 1);
     v3 = *(ptr_u *)v1;
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 0)) {
         v4 = (struct s_140219020_34 *)sub_144efb7e0(v3, 2);
         if (v4 == NULL) {
             return (uint64_t)v4;
@@ -30,7 +30,7 @@ uint64_t class_1465e3950__vf13(uint64_t a1, void *a2)
         v4 = (void *)v4 + 184;
     } else {
         v4 = *(ptr_u *)(sub_1415cab80(v3) + 48);
-        if (v4 == NULL) {
+        if (__builtin_expect(!!(v4 == NULL), 0)) {
             return (uint64_t)v4;
         }
         v4->f0x108_8 = 0;

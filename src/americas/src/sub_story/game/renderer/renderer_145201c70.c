@@ -16,7 +16,7 @@ void sub_145201c70(struct s_145201c70_0 *a1, struct s_145201c70_1 *a2)
     int32_t v12, v14;
     bool v13;
 
-    if (a2 == NULL || a2->f0x18_16 == 0) {
+    if (__builtin_expect(!!(a2 == NULL || a2->f0x18_16 == 0), 1)) {
         return;
     }
     v1 = (void *)a1 + 208;
@@ -27,7 +27,7 @@ void sub_145201c70(struct s_145201c70_0 *a1, struct s_145201c70_1 *a2)
         v5 = (void *)a1->f0xc8_64;
         v6 = v2->f0x8_64 + ((uint64_t)v3 << 4);
         if (sub_1403495a0(v4, v5, *(uint32_u *)v6) == 0) {
-            if (v4 != a1->f0xc0_32) {
+            if (__builtin_expect(!!(v4 != a1->f0xc0_32), 0)) {
                 v7 = v4;
                 v8 = v5;
             } else {

@@ -18,7 +18,7 @@ uint64_t class_1466227b0::vf2(struct s_1402bc310_32 *a2, struct s_14002eb40_35 *
     struct s_144454be0_32 *v1, *v4, *v7;
     float v2, v5, v6, v15;
     uint128_t v3, v10, v11, v12, v13, v14, v16, v17, v18, v20;
-    uint32_t v8;
+    int32_t v8;
     void *v9;
     uint64_t v19;
     uint128_t local_58;
@@ -69,8 +69,8 @@ uint64_t class_1466227b0::vf2(struct s_1402bc310_32 *a2, struct s_14002eb40_35 *
             goto L_b14;
         }
         VCALL(a2, 10)(a2, &local_58, 1);
-        v14 = local_58;
         v15 = this->f0x4c_f32 * 0.083333336f;
+        v14 = local_58;
         v16 = v_fmul32x4(v14, v14);
         v17 = v_fadd32x4(v_shuffle32x4(v16, v16, 0, 2, 4, 6), v_shuffle32x4(v16, v16, 1, 3, 5, 7));
         v18 = v_shuffle32x4(v_fmul32x4(v_fadd32x4(v_shuffle32x4(v16, v16, 1, 0, 6, 7), v_shuffle32x4(v16, v16, 2, 2, 6, 6)), v_shuffle32x4((uint128_t)as_u32(v15), (uint128_t)as_u32(v15), 0, 0, 0, 0)), insert128(v17, as_u32(as_f32((uint32_t)v17) * v15), 0, 32), 0, 1, 4, 3);
@@ -96,7 +96,7 @@ L_b14:
 
 uint64_t class_1466227b0::sub_144454e10(uint64_t a2, uint64_t a3)
 {
-    uint32_t v1;
+    int32_t v1;
     uint128_t local_38;
     uint8_t local_28[24];
 
@@ -117,7 +117,7 @@ uint64_t class_1466e1f70::vf2(struct s_1402bc310_32 *a2, struct s_14002eb40_35 *
         } else {
             VCALL(a2, 2)(a2, local_98, 128);
             if ((uint32_t)_stricmp(local_98, ((void *)("file"))) != 0) {
-                if ((uint32_t)_stricmp(local_98, ((void *)("local"))) == 0) {
+                if (__builtin_expect(!!((uint32_t)_stricmp(local_98, ((void *)("local"))) == 0), 0)) {
                     VCALL(a2, 12)(a2, &g_1467783cf);
                     a3 = (struct s_14542c750_1 *)sub_1447ccc70(a2);
                     VCALL(a2, 12)(a2, &g_1467783bc);
@@ -176,7 +176,7 @@ uint64_t class_146622850::vf2(struct s_1402bc310_32 *a2, struct s_14002eb40_35 *
 
     ((struct class_1466227b0 *)((struct class_1466227b0 *)this))->vf2(a2, a3);
     v1 = sub_1428ca730(a2, ((void *)("damping")), 1);
-    if ((uint8_t)v1 == 0) {
+    if (__builtin_expect(!!((uint8_t)v1 == 0), 0)) {
         return v1;
     }
     VCALL(a2, 12)(a2, &g_1467783cf);

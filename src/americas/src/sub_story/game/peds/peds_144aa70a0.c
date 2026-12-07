@@ -12,11 +12,11 @@ int8_t sub_144aa70a0(uint64_t a1, uint32_t a2)
     void *v3, *v4, *v10, *v11;
     uint64_t v5, v6, v12, v13, v17;
     struct s_144aa70a0_33 *v8;
-    int32_t v9;
+    uint32_t v9;
     uint64_t local_18;
 
     v1 = *(ptr_u *)&g_14a922f28;
-    if (((a2 == 0) | (v1 == NULL)) != 0) {
+    if (__builtin_expect(!!(((a2 == 0) | (v1 == NULL)) != 0), 0)) {
         return 0;
     }
     if (v1->f0x20_8 != 1 || v1->f0x21_8 == 1) {

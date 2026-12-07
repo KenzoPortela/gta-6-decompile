@@ -19,13 +19,13 @@ void sub_145002750(struct s_145002750_0 *a1, uint32_t a2)
         return;
     }
     v2 = a1->f0x8_32;
-    if ((uint32_t)(int8_t)v2 == a2) {
+    if (__builtin_expect(!!((uint32_t)(int8_t)v2 == a2), 1)) {
         return;
     }
     v3 = (v2 & 0xffffff00) | (uint8_t)a2;
     a1->f0x8_32 = v3;
     sub_14013ff40(v1, &local_2c);
-    if (a2 == -1) {
+    if (__builtin_expect(!!(a2 == -1), 0)) {
         v4 = sub_142bc8a80(local_2c);
         if (v4 == 0) {
             v5 = 3;

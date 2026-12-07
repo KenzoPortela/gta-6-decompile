@@ -46,7 +46,7 @@ void *sub_1413a8320(uint32_t a1, uint8_t a2)
     struct s_1413a8320_32 *v1;
 
     v1 = (struct s_1413a8320_32 *)sub_1413a8340(a1, a2);
-    if (v1 == NULL || v1->f0x30_8 != 3) {
+    if (__builtin_expect(!!(v1 == NULL || v1->f0x30_8 != 3), 0)) {
         v1 = NULL;
     }
     return (void *)v1;
@@ -57,7 +57,7 @@ void *sub_1413a8340(uint32_t a1, uint8_t a2)
     uint32_t v1, v3, v4;
     struct s_1413a8340_32 *v2;
 
-    if ((uint8_t)sub_14501bbd0(a1, a2) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_14501bbd0(a1, a2) != 0), 0)) {
         v1 = a1 & 0x1ffff;
         if (v1 != 0x1ffff) {
             v2 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((a1 >> 17) & 0x1f) << 3));

@@ -14,7 +14,7 @@ int8_t sub_14556ddf0(void *a1, uint8_t a2, uint8_t a3)
     struct s_14556ddf0_32 *v12;
 
     v1 = 1;
-    if (a3 == 0) {
+    if (__builtin_expect(!!(a3 == 0), 1)) {
         return v1;
     }
     v2 = (uint64_t)((uint32_t)*(uint8_t *)&g_14ab83b10 << 1) * 3;
@@ -54,7 +54,7 @@ int8_t sub_14556ddf0(void *a1, uint8_t a2, uint8_t a3)
         }
     }
     v12 = *(ptr_u *)(a1 + ((uint64_t)v5 << 3) + 160);
-    if (v12 == NULL) {
+    if (__builtin_expect(!!(v12 == NULL), 0)) {
         if ((a2 & 2) == 0) {
             v11 = *(ptr_u *)a1;
             v1 = ((v11->f0x30_8 - 2) & 0xfd) == 0;

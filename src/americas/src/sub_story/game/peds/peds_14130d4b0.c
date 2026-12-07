@@ -11,7 +11,7 @@ uint64_t sub_14130d4b0(uint32_t a1, void *a2)
     struct s_14130d4b0_32 *v1;
 
     v1 = (struct s_14130d4b0_32 *)sub_1450e1520(a1);
-    if (a2 == NULL || v1 == NULL) {
+    if (__builtin_expect(!!(a2 == NULL || v1 == NULL), 0)) {
         return (uint64_t)&g_14abb6900;
     }
     return sub_14130d4f0(v1->f0x17c_32, v1->f0x180_64, a2);

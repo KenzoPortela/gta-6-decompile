@@ -60,7 +60,7 @@ int8_t sub_141436f60(uint64_t a1, float a2, float a3)
         }
     }
     v11 = v3 & v1->f0x10_64;
-    if (v11 >= v1->f0x18_32) {
+    if (__builtin_expect(!!(v11 >= v1->f0x18_32), 0)) {
         v11 = 0;
     }
     v12 = v1->f0x20_64 + v1->f0x1c_32 * v11;
@@ -91,7 +91,7 @@ int8_t sub_141436f60(uint64_t a1, float a2, float a3)
     do {
         v22 = *(uint32_u *)(v13 + v20);
         v23 = 1;
-        if (v22 < 379347673) {
+        if (__builtin_expect(!!(v22 < 379347673), 0)) {
             if (v22 == -555719009 || v22 == -170936567) {
                 return v23;
             }

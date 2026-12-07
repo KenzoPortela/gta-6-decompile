@@ -23,7 +23,7 @@ uint64_t sub_1456ad430(void *a1, struct class_14663bde0 *a2)
 struct class_14663bde0 *class_14663bde0::deleting_dtor(uint32_t a2)
 {
     this->vt = ((struct class_14663bde0_vtbl *)((void *)&g_1466395f0));
-    if (a2 != 0) {
+    if (__builtin_expect(!!(a2 != 0), 0)) {
         ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 184, &g_1466395f0);
     }
     return this;
@@ -37,7 +37,7 @@ void sub_1456ad4c0(struct s_1456ad4c0_0 *a1)
 
     v1 = (struct s_1456ad4c0_32 *)a1->f0x228_64;
     v2 = ((char *)((void *)a1)) + 544;
-    if (v1 != v2) {
+    if (__builtin_expect(!!(v1 != v2), 0)) {
         for (;;) {
             v3 = (void *)v1->f0x8_64;
             *(ptr_u *)(v1->f0x0_64 + 8) = v3;

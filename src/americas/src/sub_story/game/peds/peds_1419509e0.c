@@ -4,7 +4,7 @@
 
 int32_t sub_1419509e0(uint64_t a1, uint64_t a2)
 {
-    if (*(uint8_t *)&g_149e50469 == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)&g_149e50469 == 0), 0)) {
         *(uint8_t *)&g_149e50469 = 1;
         memset(g_149e502a0, 0, 376);
         a1 = (uint32_t)a1;

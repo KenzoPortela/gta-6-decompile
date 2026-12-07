@@ -35,7 +35,7 @@ int8_t sub_140831aa0(struct s_140831aa0_0 *a1, uint16_t a2, uint8_t a3)
 
     v1 = a1->f0x8_64 & 0xfffffffffffffff0;
     v2 = sub_140180b50(*(uint64_u *)(*(uint64_u *)&g_14ab56e30 + 64), *(uint16_u *)(v1 + 194));
-    if ((uint8_t)v2 == 0) {
+    if (__builtin_expect(!!((uint8_t)v2 == 0), 0)) {
         return 1;
     }
     if (a1->f0x5d0_8 != 0) {

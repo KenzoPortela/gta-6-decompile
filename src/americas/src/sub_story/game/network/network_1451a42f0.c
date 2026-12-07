@@ -14,7 +14,7 @@ struct s_1451a4400_0 *sub_1451a42f0(struct s_1451a42f0_0 *a1, uint32_t a2)
     uint64_t v3, v4;
 
     v1 = a1->f0x6c_32;
-    if ((v1 & 0x1c) == 0) {
+    if (__builtin_expect(!!((v1 & 0x1c) == 0), 0)) {
         v2 = (struct s_1451a4400_0 *)sub_14068f130(*(uint64_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5232), &g_14abc4750, ((uint64_t)a2 << 3) + 40, 8, 40, 1, 0, 0);
         v3 = 8;
     } else {
@@ -42,7 +42,7 @@ struct s_1451a4400_0 *sub_1451a4400(struct s_1451a4400_0 *a1, struct s_1451a4400
     a1->f0x20_64 = (uint64_t)a2;
     v2 = (a2->f0x6c_8 & 0x1c) == 0;
     a1->f0x14_8 = (a1->f0x14_8 & 0xfe) | v2;
-    if (v2) {
+    if (__builtin_expect(!!(v2), 0)) {
         v3 = 10;
     } else {
         v3 = a2->f0x8_64;

@@ -34,7 +34,7 @@ int32_t sub_1439a8540(struct s_1439a8540_0 *a1, uint32_t a2)
             } else {
                 v10 = *(uint8_t *)(v8 + 55);
             }
-            if (((uint8_t)v6 & 1) == 0) {
+            if (__builtin_expect(!!(((uint8_t)v6 & 1) == 0), 1)) {
                 v11 = (v9 & 0xffffffffffffff00) | 1;
                 if (*(uint32_u *)(v8 + 28) != 0 && *(uint32_u *)(v8 + 32) != 0) {
                     v11 = *(uint32_u *)(v8 + 36) == 0 ? 1 : (uint32_t)(uint8_t)v6;

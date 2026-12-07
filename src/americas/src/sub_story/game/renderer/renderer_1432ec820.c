@@ -22,8 +22,8 @@ void sub_1432ec820(struct s_1432ec820_0 *a1, struct s_1432ec820_1 *a2)
         a2->f0x4_32 = 0;
         v2 = v1->f0x2c_32;
         if (v2 != 0) {
-            v3 = (void *)v1->f0x30_64;
             v4 = (uint64_t)v2 << 2;
+            v3 = (void *)v1->f0x30_64;
             if (a2->f0x0_32 < v2) {
                 v5 = a2->f0x8_64;
                 if (v5 != 0) {
@@ -46,8 +46,8 @@ void sub_1432ec820(struct s_1432ec820_0 *a1, struct s_1432ec820_1 *a2)
     if (v7 == 0) {
         v8 = NULL;
     } else {
-        v9 = (void *)a1->f0x60_64;
         v10 = (uint64_t)v7 << 3;
+        v9 = (void *)a1->f0x60_64;
         v8 = (void *)sub_144d9c140(8, v10);
         if (v8 == NULL) {
             __trap("bp");
@@ -135,11 +135,11 @@ void sub_1432ec820(struct s_1432ec820_0 *a1, struct s_1432ec820_1 *a2)
                 v38 = (v34 < 2 ? 1 : v34 >> 1) + v34;
                 v33 = (void *)sub_144d9c140(4, (uint64_t)v38 << 2);
                 v39 = a2->f0x4_32;
-                if (v39 != 0) {
+                if (__builtin_expect(!!(v39 != 0), 0)) {
                     memcpy(v33, a2->f0x8_64, (uint64_t)v39 << 2);
                 }
                 v40 = a2->f0x8_64;
-                if (v40 != 0) {
+                if (__builtin_expect(!!(v40 != 0), 0)) {
                     sub_144d9c130(v40);
                 }
                 a2->f0x8_64 = (uint64_t)v33;

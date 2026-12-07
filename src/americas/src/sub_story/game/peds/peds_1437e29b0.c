@@ -5,12 +5,12 @@
 
 void sub_1437e29b0(struct s_1437e29b0_0 *a1, uint32_t a2)
 {
-    uint32_t v1, v6, v9, v10;
+    int32_t v1, v6, v9, v10;
     void *v2, *v3, *v4, *v7, *v8;
     uint64_t v5, v11;
 
     v1 = a1->f0x134_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return;
     }
     v2 = (void *)a1->f0x138_64;

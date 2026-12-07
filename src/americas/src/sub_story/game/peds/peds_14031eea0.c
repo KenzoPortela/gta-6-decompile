@@ -12,11 +12,11 @@ void *sub_14031eea0(struct s_14031eea0_0 *a1)
     void *v5, *v8, *v9, *v13;
 
     v1 = a1->f0x4_32;
-    if (v1 == a1->f0x0_32) {
+    if (__builtin_expect(!!(v1 == a1->f0x0_32), 0)) {
         v2 = (v1 > 1 ? v1 >> 1 : 1) + v1;
         v3 = sub_144d9c140(8, (uint64_t)v2 << 4);
         v4 = a1->f0x4_32;
-        if (v4 != 0) {
+        if (__builtin_expect(!!(v4 != 0), 0)) {
             v5 = (void *)a1->f0x8_64;
             v6 = (uint64_t)v4 << 4;
             v7 = 0;

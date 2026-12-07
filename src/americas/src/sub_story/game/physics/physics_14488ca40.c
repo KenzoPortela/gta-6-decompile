@@ -27,7 +27,7 @@ int8_t sub_14488ca40(struct s_14488ca40_0 *a1, uint32_t a2)
             v4 = sub_14488ca40(*(uint64_u *)(a1->f0x10_64 + (v3 << 3)), a2);
             if ((uint8_t)v4 != 0) break;
             v3 = v3 + 1;
-            if (v3 >= a1->f0xc_32) {
+            if (__builtin_expect(!!(v3 >= a1->f0xc_32), 0)) {
                 return 0;
             }
         }

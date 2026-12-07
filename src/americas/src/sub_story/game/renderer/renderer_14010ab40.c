@@ -54,7 +54,7 @@ void *sub_14010ac60(void *a1)
 
     v1 = *(ptr_u *)(a1 + ((uint64_t)*(uint8_t *)(a1 + *(uint8_t *)&g_14a952378 + 192) << 3) + 16);
     v2 = (void *)sub_14010acb0(v1->f0x8_64);
-    if (v2 == NULL || (v1->f0x90_32 & 1) == 0) {
+    if (__builtin_expect(!!(v2 == NULL || (v1->f0x90_32 & 1) == 0), 0)) {
         return sub_1400c7c00(v1);
     }
     return v2;
@@ -62,7 +62,7 @@ void *sub_14010ac60(void *a1)
 
 uint64_t sub_14010acb0(void *a1)
 {
-    uint8_t v1;
+    int8_t v1;
     struct s_14010acb0_32 *v2;
 
     v1 = *(uint8_t *)(a1 + *(uint8_t *)&g_149fee6b8 + 192);
@@ -102,7 +102,7 @@ uint64_t sub_14010ad20(void *a1)
 
 uint64_t sub_14010ad90(uint32_t a1, void *a2)
 {
-    uint32_t v1, v3, v4, v5, v8, v10, v11, v12;
+    int32_t v1, v3, v4, v5, v8, v10, v11, v12;
     bool v2;
     void *v6, *v9;
     uint128_t v7;

@@ -28,19 +28,19 @@ void sub_141b46e90(struct s_141b46e90_0 *a1)
     v1 = a1->f0x30_64;
     v2 = a1->f0x28_64;
     v3 = (struct s_140993770_0 *)sub_140dcf860(v2, v1, 0);
-    if (v3 != NULL) {
+    if (__builtin_expect(!!(v3 != NULL), 0)) {
         sub_140993770(v3);
         v2 = a1->f0x28_64;
         v1 = a1->f0x30_64;
     }
     v4 = (struct s_140993770_0 *)sub_140dcf860(v2, v1, 1);
-    if (v4 != NULL) {
+    if (__builtin_expect(!!(v4 != NULL), 0)) {
         sub_140993770(v4);
         v2 = a1->f0x28_64;
         v1 = a1->f0x30_64;
     }
     v5 = (struct s_140993770_0 *)sub_140dcf860(v2, v1, 2);
-    if (v5 != NULL) {
+    if (__builtin_expect(!!(v5 != NULL), 0)) {
         sub_140993770(v5); return;
     }
     return;

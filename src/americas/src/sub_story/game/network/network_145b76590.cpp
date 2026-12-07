@@ -20,7 +20,7 @@ void *sub_145b76590(struct s_1412b2e90_0 *a1)
 
     v1 = ((uint64_t)(((char *)(sub_1412b2e90(a1, 57))) + 24));
     v2 = ((struct class_1465100c0 *)(*(ptr_u *)v1));
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 0)) {
         v2 = (struct class_1465100c0 *)sub_144f97130(128);
         if (v2 != NULL) {
             ((struct class_1465100c0 *)(v2))->ctor_10(sub_145b765f0(a1));

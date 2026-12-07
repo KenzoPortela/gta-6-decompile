@@ -23,7 +23,7 @@ void sub_1420efb50(struct s_1420efb50_0 *a1, void *a2)
     memcpy(a2, (void *)a1 + 48, 144);
     local_30 = sub_1453c1f50(a2);
     v1 = a1->f0xd0_32;
-    if (v1 != 12) {
+    if (__builtin_expect(!!(v1 != 12), 0)) {
         if (v1 > 11) {
             return;
         }
@@ -141,8 +141,8 @@ void sub_1420efb50(struct s_1420efb50_0 *a1, void *a2)
         case 7:
             v47 = a1->f0xe8_8;
             if (v47 != 0) {
-                v48 = (uint64_t)v47 * 112;
                 v49 = a1->f0xc0_64 + 48;
+                v48 = (uint64_t)v47 * 112;
                 v50 = 0;
                 do {
                     v51 = sub_1407815d0(&local_30);

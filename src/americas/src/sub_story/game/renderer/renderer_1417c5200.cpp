@@ -13,7 +13,7 @@ struct s_1417c5200_16 *class_1463d71a0::vf1(uint64_t a2)
         return v1;
     }
     v2 = this->f0xc_32;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         if (v2 != 1) {
             if (v2 != 2) {
                 if (v2 != 3) {

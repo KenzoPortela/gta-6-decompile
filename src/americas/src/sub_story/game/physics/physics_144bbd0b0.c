@@ -11,7 +11,7 @@ uint64_t sub_144bbd0b0(struct s_143ba3970_0 *a1, uint64_t a2)
     uint64_t v1, v2, v5;
     struct s_144bbd0b0_33 *v3;
     struct s_144bbd0b0_35 *v4;
-    uint16_t v6;
+    int16_t v6;
     uint32_t v7;
 
     if (a1 != NULL) {

@@ -105,7 +105,7 @@ void sub_142db0d50(struct s_142db0d50_0 *a1, uint8_t a2)
 
     sub_142daa3b0(a1);
     v1 = a1->f0x21c8_32;
-    if (v1 != 0x1ffff) {
+    if (__builtin_expect(!!(v1 != 0x1ffff), 0)) {
         v2 = *(ptr_u *)&g_14abbe8c8;
         v3 = *(uint32_u *)(v2->f0x28_64 + ((uint64_t)(v1 & 0x1ffff) << 2));
         if ((~v3 & v2->f0x30_32) == 0) {

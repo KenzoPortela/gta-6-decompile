@@ -48,7 +48,7 @@ struct s_141e0e210_0 *sub_141e0e210(struct s_141e0e210_0 *a1, void *a2)
             }
         }
     L_b13:
-        if (v1 == (uint32_t)v7) {
+        if (__builtin_expect(!!(v1 == (uint32_t)v7), 1)) {
             v13 = 0;
             v7 = v1;
             break;
@@ -79,7 +79,7 @@ void sub_141e0e340(uint32_t a1)
 {
     void *v1, *v23, *v25, *v26, *v32;
     uint32_t v2, v3, v24, v27, v28, v29;
-    uint64_t v4, v6, v11, v14, v15, v17, v19, v20, v30, v31;
+    int64_t v4, v6, v11, v14, v15, v17, v19, v20, v30, v31;
     uint128_t v5, v9;
     v256_t v7, v8, v10, v12, v13, v16, v18, v21, v22;
 
@@ -135,7 +135,7 @@ void sub_141e0e340(uint32_t a1)
         v11 = v11 + 8;
     } while (v6 != v11);
     if (v2 == 0) {
-        if (v1 != NULL) {
+        if (__builtin_expect(!!(v1 != NULL), 0)) {
             sub_144d9c130(v1); return;
         }
         return;

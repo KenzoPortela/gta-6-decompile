@@ -13,7 +13,7 @@ void class_1467127f0::vf16()
 
     v1 = ((char *)((void *)this)) + 152;
     sub_144f16940(v1, &local_1c);
-    if ((~local_1c & 0xfffffff) != 0) {
+    if (__builtin_expect(!!((~local_1c & 0xfffffff) != 0), 0)) {
         sub_144fefc30(v1);
         sub_14586f4b0(((struct class_146568950 *)(((char *)((void *)this)) + 160))); return;
     }

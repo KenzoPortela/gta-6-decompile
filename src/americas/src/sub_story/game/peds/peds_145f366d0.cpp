@@ -12,7 +12,7 @@ struct class_14670e010 *class_14670e010::ctor(uint64_t a2)
 {
     ((struct class_1463cd890 *)((struct class_1463cd890 *)this))->ctor(((void *)(a2)));
     this->vt = ((struct class_14670e010_vtbl *)((void *)&g_14670e010));
-    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
         sub_1455db994();
     }
     if (*(uint64_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5192) == 0) {

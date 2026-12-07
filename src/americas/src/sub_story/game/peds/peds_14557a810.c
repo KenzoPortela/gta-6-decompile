@@ -19,7 +19,7 @@ float sub_14557a810(struct class_14646e7e0 *a1, struct s_144f412b0_0 *a2)
     *(uint64_u *)&local_28[24] = 0xff7fffffff7fffff;
     sub_144f412b0(a2, local_28);
     v1 = (uint64_t)a1->vt->vf27;
-    if (v1 != (uint64_t)class_14646e990__vf27) {
+    if (__builtin_expect(!!(v1 != (uint64_t)class_14646e990__vf27), 0)) {
         v2 = (struct s_14557a810_32 *)((fn_t)v1)(a1, local_28);
     } else {
         v2 = (void *)a1 + 352;

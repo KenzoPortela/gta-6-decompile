@@ -28,8 +28,8 @@ void sub_1423e8c10(struct s_1423e8c10_0 *a1, struct s_1423e8c10_1 *a2, void *a3,
         v2 = 0;
     } else {
         v3 = v_eq32x4(xmm10, xmm10);
-        v4 = v1->f0x722_8;
         v5 = (uint64_t)1 << (v1->f0x718_8 & 0x3f);
+        v4 = v1->f0x722_8;
         v6 = v_shuffle64x4(zext256_64(v5), zext256_64(v5), 0, 0, 0, 0);
         v7 = v_shuffle64x2((uint128_t)v5, (uint128_t)v5, 0, 0);
         v8 = (uint32_t)v1->f0x726_8 << 23;
@@ -63,7 +63,7 @@ void sub_1423e8c10(struct s_1423e8c10_0 *a1, struct s_1423e8c10_1 *a2, void *a3,
             v28 = v24 + (v20 << 3);
             v29 = or256(and256(v6, concat256_128(v26, v27)), *(v256_u *)v28);
             *(v256_t *)v28 = v29;
-            if (ne1_256(and256(not256(v29), v6), v256(0, 0, 0, 0))) {
+            if (__builtin_expect(!!(ne1_256(and256(not256(v29), v6), v256(0, 0, 0, 0))), 0)) {
                 v30 = (uint32_t)v2;
                 v31 = *(uint32_u *)a3;
                 v32 = v30 << 2;
@@ -100,8 +100,8 @@ void sub_1423e8c10(struct s_1423e8c10_0 *a1, struct s_1423e8c10_1 *a2, void *a3,
     }
     *(uint32_u *)a3 = v2;
     v40 = (uint32_t)v2 + 3;
-    *(uint32_u *)a4 = v40 >> 2;
     v41 = (uint32_t)v40 & 0xfffffffc;
+    *(uint32_u *)a4 = v40 >> 2;
     v42 = *(uint32_u *)a3;
     if (v42 < v41) {
         v43 = ~v42;

@@ -20,7 +20,7 @@ void sub_140c8dd20(struct s_140c8dd20_0 *a1, void *a2)
     struct s_140c8dd20_33 *v11;
 
     v1 = *(uint16_u *)&g_149e42210;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         return;
     }
     v2 = (void *)sub_140c8de20(v1);

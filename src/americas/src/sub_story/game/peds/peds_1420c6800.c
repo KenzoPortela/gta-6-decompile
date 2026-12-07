@@ -8,10 +8,10 @@ uint64_t sub_1420c6800(uint32_t a1)
 {
     struct s_1420c6800_32 *v1;
     uint64_t v2;
-    uint32_t v3;
+    int32_t v3;
 
     v1 = (struct s_1420c6800_32 *)sub_144f3a1d0(a1);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = 0x8451f94f;
     } else {
         v3 = v1->f0x17fc_32;

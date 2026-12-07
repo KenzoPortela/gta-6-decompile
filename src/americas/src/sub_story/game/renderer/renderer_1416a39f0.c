@@ -25,10 +25,10 @@ int32_t sub_1416a39f0(struct s_1416a39f0_0 *a1, uint32_t a2)
         v4 = (struct s_1416a39f0_33 *)sub_14552acc0(v2, 31);
         v5 = (struct s_1416a39f0_34 *)sub_14552acc0(v2, 32);
         v6 = (struct s_1416a39f0_34 *)sub_14552acc0(v2, 33);
-        if (v3 == NULL || v4 == NULL || v5 == NULL || v6 == NULL) {
+        if (__builtin_expect(!!(v3 == NULL || v4 == NULL || v5 == NULL || v6 == NULL), 0)) {
             return 0;
         }
-        if (((uint8_t)a2 & 2) != 0) {
+        if (__builtin_expect(!!(((uint8_t)a2 & 2) != 0), 0)) {
             if ((uint8_t)sub_144fbcfc0(v3->f0xa0_32, v3->f0x110_64, 0) != 0) {
                 return 0;
             }

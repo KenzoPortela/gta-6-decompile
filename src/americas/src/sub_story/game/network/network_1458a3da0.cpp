@@ -19,7 +19,7 @@ struct class_1465c0970 *class_1465c0970::deleting_dtor(uint32_t a2)
     if (a2 != 0) {
         v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_149e38458));
         sub_1455060a0(v1, this);
-        if (v1->f0x18_64 != 0) {
+        if (__builtin_expect(!!(v1->f0x18_64 != 0), 0)) {
             sub_140189080(v1, this);
         }
     }
@@ -41,7 +41,7 @@ void sub_1458a3e20(struct class_1465c0970 *a1)
     uint64_t local_18;
 
     v1 = (struct s_1458a3e20_32 *)a1->f0x58_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_141484fb0(v1->f0x1dc_32, ((void *)(v1->f0x1e0_64)), &local_18, 81);
         v2 = (void *)local_18;
         if (v2 != NULL) {

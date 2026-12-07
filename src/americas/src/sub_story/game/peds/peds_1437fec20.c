@@ -62,7 +62,7 @@ int32_t sub_1437fec20(uint64_t a1)
             }
         }
         v13 = v4 & v2->f0x10_64;
-        if (v13 >= v2->f0x18_32) {
+        if (__builtin_expect(!!(v13 >= v2->f0x18_32), 0)) {
             v13 = 0;
         }
         v14 = v2->f0x20_64 + v2->f0x1c_32 * v13;

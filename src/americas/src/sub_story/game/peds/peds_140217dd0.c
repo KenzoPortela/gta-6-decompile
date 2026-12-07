@@ -17,7 +17,7 @@ int8_t sub_140217de0(struct s_140217de0_0 *a1)
     if (a1->f0x30_8 == 4) {
         v1 = (struct s_140129c40_0 *)a1->f0x20_64;
         rax = sub_144fdad50(v1, a1->f0xc2_16);
-        if ((uint8_t)rax != 0) {
+        if (__builtin_expect(!!((uint8_t)rax != 0), 0)) {
             return 3;
         }
     }

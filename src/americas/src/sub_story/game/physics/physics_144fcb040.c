@@ -16,7 +16,7 @@ void sub_144fcb040(struct s_144fcb040_0 *a1, void *a2, struct s_144fcb040_2 *a3)
     uint8_t local_c8[64];
 
     v1 = a1->f0x4a_16;
-    if (v1 == 0xffff) {
+    if (__builtin_expect(!!(v1 == 0xffff), 0)) {
         v2 = *(uint128_t *)a1;
         v3 = a1->f0xc_32;
         v4 = v_shuffle32x4(v3, v3, 0, 0, 0, 0);

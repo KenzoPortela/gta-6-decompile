@@ -11,7 +11,7 @@ void sub_142db06d0(struct s_142db06d0_0 *a1, struct s_142db06d0_1 *a2, void *a3)
 
     a1->f0x20_64 = (uint64_t)a3;
     *(uint128_u *)a2 = *(uint128_u *)a1;
-    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
         sub_1455db994();
         v1 = *(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8);
         a2->f0x10_64 = a1->f0x10_64;

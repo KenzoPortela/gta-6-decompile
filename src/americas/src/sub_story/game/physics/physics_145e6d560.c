@@ -40,7 +40,7 @@ int32_t sub_145e6d560(struct s_145e6d560_0 *a1)
             sub_144dc3790(&local_48, local_28);
             local_58 = *(uint128_t *)(v4 + 112);
             sub_144dc3790(&local_58, local_38);
-            if (!(*(float_u *)&g_149e446d0 > *(float_u *)&local_28[8] - *(float_u *)&local_38[8])) {
+            if (__builtin_expect(!!(!(*(float_u *)&g_149e446d0 > *(float_u *)&local_28[8] - *(float_u *)&local_38[8])), 0)) {
                 return sub_140fabcf0(a1);
             }
         }

@@ -22,7 +22,7 @@ int8_t sub_14210db20(struct s_14210db20_0 *a1, uint32_t a2)
     struct s_14210db20_34 *v7;
 
     v1 = (struct s_14210db20_32 *)sub_140d761f0(a2);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return 0;
     }
     v2 = v1->f0x9c_32;

@@ -14,7 +14,7 @@ int8_t sub_144f9f700(void *a1, uint8_t a2, uint32_t a3)
     void *v2;
     uint64_t v3;
 
-    if ((a2 & 1) == 0 || a1 == NULL) {
+    if (__builtin_expect(!!((a2 & 1) == 0 || a1 == NULL), 0)) {
         v1 = 0;
     } else {
         v2 = a1 + 848;
@@ -32,7 +32,7 @@ void sub_144f9f740(struct s_144f9f740_0 *a1)
 
     sub_145122cc0(a1);
     v1 = *(uint64_u *)(a1->f0x0_64 + 360);
-    if (v1 != (uint64_t)class_1465fb960__vf45) {
+    if (__builtin_expect(!!(v1 != (uint64_t)class_1465fb960__vf45), 0)) {
         v2 = (struct s_144f3cc90_0 *)((fn_t)v1)(a1, class_1465fb960__vf45);
     } else {
         v2 = (void *)a1 + 336;

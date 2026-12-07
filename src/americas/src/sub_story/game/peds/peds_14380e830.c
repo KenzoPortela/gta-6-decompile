@@ -8,7 +8,7 @@ void sub_14380e830(struct s_14380e830_0 *a1, struct s_14380e830_1 *a2)
     float v1, v9, v11, v20;
     uint128_t v2, v3, v4, v5, v6, v7, v8, v10, v12, v13, v14, v15, v16, v17, v18, v19;
 
-    if ((a1->f0x4a0_8 & 0x10) == 0) {
+    if (__builtin_expect(!!((a1->f0x4a0_8 & 0x10) == 0), 1)) {
         *(uint128_t *)&a1->f0x3e0_64 = 0;
         return;
     }

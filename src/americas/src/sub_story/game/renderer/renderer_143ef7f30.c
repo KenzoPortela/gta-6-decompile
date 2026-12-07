@@ -29,13 +29,13 @@ int8_t sub_143ef7f30(struct s_143ef7f30_0 *a1, struct s_1454f11f0_0 *a2)
         v2 = (uint64_t)&g_14abc3fe0;
     }
     v4 = a1->f0x28_32;
-    if (v4 - 6 > 12) {
+    if (!(v4 - 6 > 12)) {
+        v5 = (void *)&g_14abc3cb0 + (((uint64_t)v4 << 7) + ((uint64_t)v4 << 3));
+    } else {
         v5 = (struct s_143ef7f30_32 *)sub_14107c780(a2, v4);
         if (v5 == NULL) {
             return 0;
         }
-    } else {
-        v5 = (void *)&g_14abc3cb0 + (((uint64_t)v4 << 7) + ((uint64_t)v4 << 3));
     }
     a1->f0x28_64 = (uint64_t)v5;
     v3 = v5->f0x8_64;

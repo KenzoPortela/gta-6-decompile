@@ -12,8 +12,8 @@ int8_t sub_14204d1e0(uint32_t a1, void *a2, void *a3, uint32_t a4)
     uint128_t local_58;
     uint128_t local_48;
 
-    if (a1 == a4) {
-        if (a1 != 0) {
+    if (__builtin_expect(!!(a1 == a4), 0)) {
+        if (__builtin_expect(!!(a1 != 0), 0)) {
             v1 = ((uint64_t)a1 << 4) + (uint64_t)a2;
             v2 = 0;
             for (;;) {

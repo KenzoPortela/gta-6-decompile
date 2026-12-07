@@ -35,7 +35,7 @@ int8_t sub_14301c790(struct s_14301c790_0 *a1, uint32_t a2, uint32_t a3)
     }
     v1 = a1->f0x50_32;
     v2 = a1->f0x5c_32;
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 0)) {
         v3 = 0;
         v4 = NULL;
     } else {
@@ -172,8 +172,8 @@ int8_t sub_14301c790(struct s_14301c790_0 *a1, uint32_t a2, uint32_t a3)
                 v50 = v32 - 1;
                 if (!v33) {
                     v51 = *(uint64_u *)(v48 + 64);
-                    v52 = (void *)a1->f0x60_64;
                     v53 = v51 + ((uint64_t)v49 << 2);
+                    v52 = (void *)a1->f0x60_64;
                     do {
                         v54 = *(uint32_u *)v51;
                         v55 = (uint8_t)v54 & 0x7f;
@@ -326,8 +326,8 @@ int32_t sub_14301ccb0(struct s_14301ccb0_0 *a1, void *a2, uint32_t a3, uint32_t 
     do {
         v7 = (struct s_14301ccb0_32 *)sub_144f1f810(*(uint32_u *)((void *)a1 + v5 + 8));
         if (v7 == NULL) goto continue_b13;
-        local_b8 = *(uint128_t *)a2;
         v8 = (void *)v7->f0x18_64;
+        local_b8 = *(uint128_t *)a2;
         if (v8 == NULL) goto continue_b13;
         v9 = *(uint128_t *)((void *)v7 + 144);
         v10 = local_b8;

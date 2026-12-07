@@ -77,7 +77,7 @@ void *sub_1415251f0(struct s_1415251f0_0 *a1, uint64_t a2, void *a3)
             }
             v4 = (struct s_1415251f0_32 *)sub_1402764b0(v3);
             v5 = v4 == NULL;
-            if (v5) {
+            if (__builtin_expect(!!(v5), 0)) {
                 if (v2 != NULL) {
                     v4 = NULL;
                     break;
@@ -135,7 +135,7 @@ void sub_1415252c0(struct s_1415252c0_0 *a1, void *a2)
         v7 = local_28 + 8;
         v8 = (struct s_1415252c0_32 *)atomic_cas64(v7, (uint64_t)v1, (uint64_t)v2);
         v9 = v1 == v8;
-        if ((uint64_t)v1 != (v9 ? (uint64_t)v1 : (uint64_t)v8)) {
+        if (__builtin_expect(!!((uint64_t)v1 != (v9 ? (uint64_t)v1 : (uint64_t)v8)), 1)) {
             sub_1415251f0(a1, a2, &local_28);
             return;
         }

@@ -35,7 +35,7 @@ void *sub_1416dc9e0(struct s_1416dc9e0_0 *a1, int32_t a2, int32_t a3)
 
     v1 = (void *)a1->f0x0_64;
     v2 = a2;
-    if (a3 < 1) {
+    if (__builtin_expect(!!(a3 < 1), 1)) {
         return v1 + (v2 << 2);
     }
     v3 = a1->f0x8_16;

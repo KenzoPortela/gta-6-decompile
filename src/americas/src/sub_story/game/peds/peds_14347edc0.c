@@ -51,7 +51,7 @@ int32_t sub_14347edc0(uint32_t a1)
         if (!v3) {
             v10 = (struct s_14347edc0_34 *)v2->f0x20_64;
             if (v10 != NULL && *(int8_t *)(*(uint64_u *)(v10->f0x28_64 + 16) + 849) >= 0) {
-                if (v4 != NULL) {
+                if (__builtin_expect(!!(v4 != NULL), 0)) {
                     v11 = v4->f0x10_64;
                     v12 = (v11 & 0xffffffffffffff00) | ((*(uint8_t *)(v11 + 840) & 0x10) >> 4);
                     goto L_b20;

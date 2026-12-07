@@ -11,11 +11,11 @@ int8_t sub_141ff0ca0(struct s_141ff0ca0_0 *a1, struct class_1462e6510 *a2)
     struct s_141ff0ca0_32 *v1;
     uint8_t v2;
 
-    if (a1 == NULL || a2 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL || a2 == NULL), 0)) {
         return 0;
     }
     v1 = (struct s_141ff0ca0_32 *)sub_144eda820(a1->f0x9c_32);
-    if (v1 == NULL || v1->f0x38_8 == 0) {
+    if (__builtin_expect(!!(v1 == NULL || v1->f0x38_8 == 0), 1)) {
         v2 = 0;
     } else {
         v2 = 1;

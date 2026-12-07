@@ -12,7 +12,7 @@ void sub_142057bb0(struct s_142057bb0_0 *a1, struct s_142057bb0_1 *a2)
     uint128_t xmm9;
     uint16_t v1, v2, v3, v11, v12, v13, v14;
     struct s_142057bb0_33 *v4;
-    uint64_t v5, v6, v9, v15, v16, v18, v21, v23, v24, v35, v36;
+    int64_t v5, v6, v9, v15, v16, v18, v21, v23, v24, v35, v36;
     void *v7, *v17, *v25, *v26, *v34;
     struct s_142057bb0_36 *v8;
     uint8_t v10;

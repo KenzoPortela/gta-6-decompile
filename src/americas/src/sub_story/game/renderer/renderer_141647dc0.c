@@ -29,7 +29,7 @@ void sub_141647dc0(struct s_141647dc0_0 *a1)
         v9 = (void *)a1->f0x578_64;
         v10 = v9 + ((uint64_t)v8 << 2);
         v11 = (*(float_u *)(v9 + ((uint64_t)(v8 >> 1) << 2)) + *(float_u *)(v9 + ((uint64_t)((v8 - 1) >> 1) << 2))) * 0.5f;
-        if (v8 != 0) {
+        if (__builtin_expect(!!(v8 != 0), 0)) {
             v12 = concat256_128(__clobbered_ymm5h, __clobbered_xmm5);
             v13 = (uint64_t)v8 + 0x3fffffffffffffff;
             v14 = v13 & 0x3fffffffffffffff;
@@ -54,8 +54,8 @@ void sub_141647dc0(struct s_141647dc0_0 *a1)
         if (v27 == 0) {
             return;
         }
-        v28 = a1->f0x574_32;
         v29 = (void *)a1->f0x578_64;
+        v28 = a1->f0x574_32;
         v4 = (void *)a1->f0x568_64;
         v3 = (uint64_t)v27 << 7;
         v30 = 1.0f / (*(float_u *)(v29 + ((uint64_t)(v28 >> 1) << 2)) + *(float_u *)(v29 + ((uint64_t)((v28 - 1) >> 1) << 2)));
@@ -67,7 +67,7 @@ void sub_141647dc0(struct s_141647dc0_0 *a1)
             v33 = *(float_u *)(v4 + v32 + 100);
             if (!(2.0f > (v33 - v11) * v31)) goto continue_b8;
             v6 = f32_min_x86(v33, v6);
-            if (v33 > v5) {
+            if (__builtin_expect(!!(v33 > v5), 0)) {
                 v5 = v33;
             }
         continue_b8:
@@ -76,7 +76,7 @@ void sub_141647dc0(struct s_141647dc0_0 *a1)
     }
     v34 = v3 + (uint64_t)v4;
     v35 = v5 - v6;
-    if (v35 >= 1e-6f) {
+    if (__builtin_expect(!!(v35 >= 1e-6f), 1)) {
         v36 = 1.0f / v35;
         for (;;) {
             v37 = (*(float_u *)(v4 + 100) - v6) * v36;
@@ -99,7 +99,7 @@ void sub_141648080(void *a1, void *a2, uint64_t a3)
     uint64_t v1, v4, v6, v15, v21, v33, v35, v36, v39, v40, v45, v53;
     void *v2, *v10, *v20, *v24, *v25, *v31, *v37, *v41, *v47, *v49, *v51, *v56, *v63, *v64, *v65, *v66,
         *v70, *v73, *v77, *v82, *v83, *v86, *v87;
-    int64_t v3, v5, v8, v9, v11, v14, v16, v17, v18, v19, v22, v26;
+    uint64_t v3, v5, v8, v9, v11, v14, v16, v17, v18, v19, v22, v26;
     float v7, v12, v13, v23, v27, v28, v29, v30, v32, v34, v38, v42, v43, v44, v46, v48, v50, v52, v54,
         v55, v57, v58, v59, v60, v61, v62, v67, v68, v71, v72, v84, v85;
     uint32_t v69, v74, v75, v76, v78, v79, v80, v81;
@@ -208,13 +208,13 @@ void sub_141648080(void *a1, void *a2, uint64_t a3)
             v25 = a1 + (v3 << 2);
             v26 = (int64_t)((uint64_t)v24 - (uint64_t)a1) >> 2;
             if (v26 < 41) {
-                v27 = *(float_u *)v25;
                 v28 = *(float_u *)a1;
+                v27 = *(float_u *)v25;
                 if (!(v28 > v27)) {
                     v29 = v27;
                 } else {
-                    *(float_u *)v25 = v28;
                     *(float_u *)a1 = v27;
+                    *(float_u *)v25 = v28;
                     v29 = *(float_u *)v25;
                 }
                 v30 = *(float_u *)v24;
@@ -267,7 +267,7 @@ void sub_141648080(void *a1, void *a2, uint64_t a3)
                 }
                 v47 = v25 + v36;
                 v48 = *(float_u *)v47;
-                if (v44 > v48) {
+                if (__builtin_expect(!!(v44 > v48), 1)) {
                     *(float_u *)v47 = v44;
                     *(float_u *)v25 = v48;
                     v49 = v25 + (v45 << 2);
@@ -419,15 +419,15 @@ void sub_141648080(void *a1, void *a2, uint64_t a3)
                 }
             }
             a3 = (a3 >> 2) + (a3 >> 1);
-            if ((int64_t)((uint64_t)v31 - (uint64_t)a1) >= (int64_t)((uint64_t)v2 - (uint64_t)v65)) {
+            if (!((int64_t)((uint64_t)v31 - (uint64_t)a1) >= (int64_t)((uint64_t)v2 - (uint64_t)v65))) {
+                sub_141648080(a1, v31, a3);
+                v2 = a2;
+                a1 = v65;
+            } else {
                 sub_141648080(v65, a2, a3);
                 v2 = v31;
                 a2 = v31;
                 v65 = a1;
-            } else {
-                sub_141648080(a1, v31, a3);
-                v2 = a2;
-                a1 = v65;
             }
             v1 = (uint64_t)v2 - (uint64_t)a1;
         } while ((int64_t)v1 > 128);

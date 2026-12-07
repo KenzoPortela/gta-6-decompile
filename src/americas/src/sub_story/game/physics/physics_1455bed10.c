@@ -9,7 +9,7 @@ void sub_1455bed10(void *a1, void *a2, uint8_t a3)
     uint128_t local_38;
     uint128_t local_28;
 
-    if (a3 != 0) {
+    if (__builtin_expect(!!(a3 != 0), 0)) {
         v1 = a1 + 16;
         local_28 = *(uint128_u *)a2;
         sub_143561090(a1, &local_28);

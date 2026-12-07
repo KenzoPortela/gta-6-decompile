@@ -29,11 +29,11 @@ void sub_14121c8e0(struct s_14121c8e0_0 *a1)
         a1->f0x15d3_8 = a1->f0x15d3_8 | 2;
     }
     v2 = (struct s_14121c9b0_2 *)sub_14121c970(v1->f0x128_32);
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 1)) {
         return;
     }
     v3 = (struct s_14121c8e0_34 *)a1->f0x1ba0_64;
-    if (v3 != NULL) {
+    if (__builtin_expect(!!(v3 != NULL), 0)) {
         v4 = (struct s_14121c8e0_35 *)a1->f0x1be8_64;
         if (v4 != NULL && v3->f0x14_32 == v4->f0xc0_32) {
             return;

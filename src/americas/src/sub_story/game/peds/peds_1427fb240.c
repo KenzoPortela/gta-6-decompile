@@ -32,8 +32,8 @@ void sub_1427fb240(struct s_1427fb240_0 *a1, void *a2)
                     if (v6 != NULL) {
                         v7 = v6 + v3->f0x8_32 * (uint32_t)v2;
                         if ((uint8_t)sub_144ef4040(v7) != 0) {
-                            a1->f0x28_32 = 0x1ffff;
                             a1->f0x50_32 = 0;
+                            a1->f0x28_32 = 0x1ffff;
                             return;
                         }
                     }

@@ -9,13 +9,13 @@ void sub_1407c74d0(uint32_t a1)
     uint32_t v2;
 
     *(uint32_u *)&g_14758a01c = 0;
-    if (*(uint32_u *)&g_14758a018 >= a1) {
+    if (__builtin_expect(!!(*(uint32_u *)&g_14758a018 >= a1), 1)) {
         return;
     }
     v1 = (void *)sub_144d9c140(8, (uint64_t)a1 << 3);
     v2 = *(uint32_u *)&g_14758a01c;
     v3 = *(ptr_u *)&g_14758a020;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         memcpy(v1, v3, (uint64_t)v2 << 3);
     }
     if (v3 != NULL) {

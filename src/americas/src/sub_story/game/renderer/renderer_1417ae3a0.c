@@ -96,7 +96,7 @@ void sub_1417ae520(struct s_1417ae520_0 *a1, uint32_t a2)
     uint8_t v12, v24;
     uint128_t v13, v19, v30;
 
-    if (*(uint8_t *)&g_147eff159 == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)&g_147eff159 == 0), 0)) {
         v1 = *(uint32_u *)&g_147efe954;
         if (v1 == 0) {
             return;
@@ -123,11 +123,11 @@ void sub_1417ae520(struct s_1417ae520_0 *a1, uint32_t a2)
         v10 = (v8 >> 33) ^ v8;
         v11 = v10 >> 7;
         v12 = (uint8_t)v10 & 0x7f;
-        if (v9 == 0) {
+        if (__builtin_expect(!!(v9 == 0), 0)) {
             v13 = v_shuffle8x16((uint128_t)v12, (uint128_t)v12, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0);
         } else {
-            v14 = *(ptr_u *)&g_147efeaa8;
             v15 = v9 - 1;
+            v14 = *(ptr_u *)&g_147efeaa8;
             v13 = v_shuffle8x16((uint128_t)v12, (uint128_t)v12, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0);
             v16 = v11;
             for (;;) {
@@ -171,7 +171,7 @@ void sub_1417ae520(struct s_1417ae520_0 *a1, uint32_t a2)
                             if (*(uint64_u *)(v29 + (v33 << 4) + 16) == (uint64_t)a1) {
                                 v34 = (uint32_t)v25 << 4;
                                 v35 = v33 | (v28 << 4);
-                                if (v35 == v34) {
+                                if (__builtin_expect(!!(v35 == v34), 1)) {
                                     v36 = v34;
                                     v37 = v36 >> 4;
                                     v38 = v36 & 0xf;
@@ -223,7 +223,7 @@ void sub_1417ae520(struct s_1417ae520_0 *a1, uint32_t a2)
                     for (;;) {
                         if (!sub_overflow_s8(0, *(uint8_t *)(v26 + (uint64_t)(v48 >> 4) * 272 + (v48 & 0xf)))) break;
                         v49 = v48 + 1;
-                        if (v47 == v49) {
+                        if (__builtin_expect(!!(v47 == v49), 0)) {
                             v48 = v47;
                             break;
                         }

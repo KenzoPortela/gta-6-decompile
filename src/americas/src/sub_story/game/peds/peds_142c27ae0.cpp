@@ -36,7 +36,7 @@ uint64_t class_14634cc30::vf16(struct s_142c27ae0_1 *a2)
     v10 = this->f0x78_32;
     v11 = this->f0x90_32;
     v12 = a2->f0xd4_32;
-    if (v12 != a2->f0xd0_32) {
+    if (__builtin_expect(!!(v12 != a2->f0xd0_32), 0)) {
         v13 = v12;
         v14 = (void *)a2->f0xd8_64;
     } else {
@@ -70,7 +70,7 @@ uint64_t class_14634cc30::vf16(struct s_142c27ae0_1 *a2)
     v19 = this->f0x78_32;
     v20 = this->f0x90_32;
     v21 = a2->f0xd4_32;
-    if (v21 != a2->f0xd0_32) {
+    if (__builtin_expect(!!(v21 != a2->f0xd0_32), 0)) {
         v22 = v21;
         v23 = (void *)a2->f0xd8_64;
     } else {
@@ -154,8 +154,8 @@ uint64_t class_14634cc30::vf16(struct s_142c27ae0_1 *a2)
         a2->f0x170_32 = v40;
         v38 = a2->f0x174_32;
     }
-    v43 = (uint32_t)v38;
     a2->f0x174_32 = v38 + 1;
+    v43 = (uint32_t)v38;
     v44 = ((char *)(v39)) + v43 * 12;
     *(uint64_u *)v44 = 0x3f0000000793b782;
     *(uint8_t *)(((char *)(v44)) + 8) = 1;

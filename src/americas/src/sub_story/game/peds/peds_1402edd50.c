@@ -15,7 +15,7 @@ int8_t sub_1402edd50(void *a1, uint32_t a2, uint128_t a3)
     uint128_t v9, v16;
 
     v1 = a2 - 1;
-    if (v1 <= 33) {
+    if (__builtin_expect(!!(v1 <= 33), 1)) {
         v2 = (struct s_1402edd50_32 *)sub_14509acd0(a1, v1);
         v3 = (struct s_1402edd50_33 *)sub_14509acd0(a1, a2);
         v4 = (float)(int32_t)*(int8_t *)(a1 + ((uint64_t)v1 << 3) + 6);
@@ -24,7 +24,7 @@ int8_t sub_1402edd50(void *a1, uint32_t a2, uint128_t a3)
         } else {
             v6 = v2->f0x1a_8;
             v7 = v2->f0x1b_8;
-            if (v7 == 0) {
+            if (__builtin_expect(!!(v7 == 0), 1)) {
                 v8 = v6;
             } else {
                 if (v6 != 0) {
@@ -45,7 +45,7 @@ int8_t sub_1402edd50(void *a1, uint32_t a2, uint128_t a3)
         }
         v13 = v3->f0x1a_8;
         v14 = v3->f0x1b_8;
-        if (v14 == 0) {
+        if (__builtin_expect(!!(v14 == 0), 1)) {
             v15 = v13;
         } else {
             if (v13 != 0) {

@@ -15,7 +15,7 @@ int8_t class_146726e60::vf10(uint64_t a2, uint16_t a3)
         v1 = 1;
     } else {
         v2 = (struct s_142154610_32 *)this->f0x68_64;
-        if (v2 == NULL || (v2->f0x58_8 & 2) == 0) {
+        if (__builtin_expect(!!(v2 == NULL || (v2->f0x58_8 & 2) == 0), 1)) {
             if (this->f0x209_8 != 1 || this->f0x208_8 == 255) {
                 v1 = 0;
             } else {

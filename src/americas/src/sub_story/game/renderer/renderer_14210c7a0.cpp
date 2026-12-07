@@ -11,7 +11,7 @@ int32_t class_14666a670::vf28()
     uint32_t v2;
 
     v1 = (struct s_14210c7a0_32 *)this->f0x100_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = 1;
     } else {
         v2 = (*(uint32_u *)(((char *)(sub_144db6340(v1->f0x9c_32))) + 1696) >> 2) & 1;

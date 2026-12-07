@@ -10,7 +10,7 @@ uint64_t class_146283270::vf94()
     struct s_14161fe40_32 *v1;
 
     v1 = (struct s_14161fe40_32 *)sub_1404e2c40(this->f0xf4_32);
-    if (v1 == NULL || v1->f0x30_8 != 3) {
+    if (__builtin_expect(!!(v1 == NULL || v1->f0x30_8 != 3), 0)) {
         v1 = NULL;
     }
     return (uint64_t)v1;

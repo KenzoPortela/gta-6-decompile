@@ -23,20 +23,20 @@ void sub_141aaed90(struct s_141aaed90_0 *a1)
     uint8_t local_3d;
     uint32_t local_3c;
 
-    if (a1->f0x1c_8 == 1 && a1->f0x18_32 != 0) {
+    if (__builtin_expect(!!(a1->f0x1c_8 == 1 && a1->f0x18_32 != 0), 0)) {
         sub_1427898c0(a1);
     }
-    if (a1->f0x28_f32 > 0.0f) {
+    if (__builtin_expect(!!(a1->f0x28_f32 > 0.0f), 0)) {
         if ((uint8_t)sub_140313300(*(uint32_u *)&g_1492de820) != 0) {
             sub_142789ac0(a1);
         }
     }
-    if (a1->f0x2c_f32 > 0.0f) {
+    if (__builtin_expect(!!(a1->f0x2c_f32 > 0.0f), 0)) {
         if ((uint8_t)sub_140313300(*(uint32_u *)&g_1492de824) != 0) {
             sub_142789a20(a1);
         }
     }
-    if (a1->f0x30_f32 > 0.0f) {
+    if (__builtin_expect(!!(a1->f0x30_f32 > 0.0f), 0)) {
         if ((uint8_t)sub_140313300(*(uint32_u *)&g_1492de828) != 0) {
             sub_142789a40(a1);
         }

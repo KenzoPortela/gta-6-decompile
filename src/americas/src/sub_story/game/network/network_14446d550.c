@@ -31,7 +31,7 @@ int8_t sub_14446d550(uint32_t a1)
         v4 = v6;
     }
     v7 = *(uint32_u *)(v5 + 4);
-    if (v7 != -1) {
+    if (__builtin_expect(!!(v7 != -1), 0)) {
         if ((~v7 & 0x3fffff) != 0) {
             return 1;
         }

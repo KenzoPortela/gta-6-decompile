@@ -7,7 +7,7 @@
 
 void sub_142102000(void *a1, struct s_142102000_1 *a2, struct s_142102000_2 *a3)
 {
-    uint32_t v1, v2;
+    int32_t v1, v2;
     uint64_t v3, v6;
     uint8_t v4;
     uint128_t v5;

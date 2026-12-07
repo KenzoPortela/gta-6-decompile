@@ -44,8 +44,8 @@ int32_t class_146534410::vf4()
             if (v6 == 0) {
                 return 0;
             }
-            v7 = this->f0x1c_32;
             v8 = ((uint64_t)v6 << 2) + ((uint64_t)v6 << 4);
+            v7 = this->f0x1c_32;
             v9 = 0;
             while (*(uint32_u *)(local_548 + v9 + 48) != v7) {
                 v9 = v9 + 20;
@@ -76,7 +76,7 @@ int32_t class_146534410::vf4()
         v17 = this->f0x1c_32;
         if (v17 == 0 || *(uint32_u *)&local_528[8] == v17) {
             v18 = this->f0x10_32;
-            if (v18 == 0) {
+            if (__builtin_expect(!!(v18 == 0), 0)) {
                 v15 = v17;
                 v14 = (struct s_1427a9410_0 *)(((uint64_t)v14 & 0xffffffffffffff00) | 1);
             } else {

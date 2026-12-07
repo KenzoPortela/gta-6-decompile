@@ -48,7 +48,7 @@ void sub_140dc0ec0(void)
             sub_140dc1300();
         }
     }
-    if ((uint8_t)sub_140004810() == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_140004810() == 0), 1)) {
         sub_144d9dab0(&g_148759fc8);
         return;
     }
@@ -66,7 +66,7 @@ void sub_140dc0ec0(void)
     } else {
         v3 = *(ptr_u *)&g_148759fc0;
     }
-    if (v3 == NULL) {
+    if (__builtin_expect(!!(v3 == NULL), 0)) {
     L_b17:
         v4 = *(uint32_u *)&g_148759fa0;
         if (v4 == 0) {
@@ -79,8 +79,8 @@ void sub_140dc0ec0(void)
                 if (v3 == NULL || v3->f0x30_32 == 0) goto continue_b25;
                 if (v3->f0x40_32 - 4 > 0xfffffffd) goto continue_b25;
                 if ((uint8_t)sub_1433a6a20() == 0) goto continue_b25;
-                v3->f0x40_32 = 1;
                 v7 = v3->f0x20_64;
+                v3->f0x40_32 = 1;
                 v8 = (uint32_t)sub_1433a7600((int8_t)v3->f0x2f_8 < 0 ? (uint64_t)&v3->f0x20_64 : (v7 == 0 ? (uint64_t)&g_14678d1bb : v7));
                 *(uint32_u *)&g_146b199f0 = v8;
                 if (v8 == 0) {
@@ -151,7 +151,7 @@ L_b8:
             }
             *(uint8_t *)(*(uint64_u *)v14 + 0x1237c) = 0;
             v20 = *(ptr_u *)&g_148759fc0;
-            if (v12 != NULL) {
+            if (__builtin_expect(!!(v12 != NULL), 0)) {
                 *(uint32_u *)local_788 = v20->f0x30_32;
                 sub_145c06150(v20, local_788, v12);
                 v21 = 2;
@@ -191,7 +191,7 @@ int8_t sub_140dc12c0(uint32_t a1)
     uint64_t v1;
     uint8_t v2;
 
-    if (a1 == 0) {
+    if (__builtin_expect(!!(a1 == 0), 0)) {
         v1 = sub_1433a68f0();
         v2 = (*(int64_u *)&g_148759ef8 > -1) & (uint8_t)v1 & ((*(uint32_u *)&g_148759f28 & 0xfffffffe) == 2);
     } else {
@@ -208,7 +208,7 @@ int32_t sub_140dc1300(void)
     uint64_t local_18;
 
     v1 = *(uint32_u *)&g_148759fb8;
-    if (v1 > 0) {
+    if (__builtin_expect(!!(v1 > 0), 0)) {
         v2 = v1;
         for (;;) {
             v3 = v2 - 1;
@@ -218,7 +218,7 @@ int32_t sub_140dc1300(void)
             sub_1433a7840(&local_18);
             v5 = *(uint32_u *)&g_148759fb8;
             *(uint64_u *)&g_148759fc0 = 0;
-            if (v5 < 1) {
+            if (__builtin_expect(!!(v5 < 1), 1)) {
                 v6 = v5;
                 break;
             }

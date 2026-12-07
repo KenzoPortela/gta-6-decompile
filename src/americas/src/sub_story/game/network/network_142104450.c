@@ -9,7 +9,7 @@ int8_t class_14664bc10__vf4(void)
     uint8_t v1;
     struct s_142104450_32 *v2;
 
-    if (sub_145073c10() == 0) {
+    if (__builtin_expect(!!(sub_145073c10() == 0), 0)) {
         v1 = 0;
     } else {
         v2 = (struct s_142104450_32 *)sub_145073c10();

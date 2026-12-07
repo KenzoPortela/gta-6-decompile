@@ -9,10 +9,10 @@ void sub_1402e8f90(struct s_1402e8f90_0 *a1, uint128_t a2)
 {
     uint128_t v1;
     struct s_1402e8f90_32 *v2, *v4, *v11;
-    int32_t v3, v8;
+    uint32_t v3, v8;
     uint64_t v5, v9, v12, v13, v14, v15, v19;
     uint16_t v6, v10;
-    uint32_t v7, v16, v18, v20;
+    int32_t v7, v16, v18, v20;
     void *v17;
 
     if (a1->f0x10_16 == 0) {

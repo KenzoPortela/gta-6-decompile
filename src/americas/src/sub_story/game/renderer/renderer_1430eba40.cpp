@@ -10,7 +10,7 @@ void *sub_1430eba40(void)
     void *v1;
 
     v1 = (void *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(56, 8);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         *(uint64_u *)v1 = 0;
         ((struct class_1463ff400 *)((struct class_1463ff400 *)((uint64_t)v1 + 16)))->ctor_2();
     }

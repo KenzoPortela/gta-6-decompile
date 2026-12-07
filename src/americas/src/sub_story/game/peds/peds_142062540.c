@@ -11,7 +11,7 @@ int8_t sub_142062540(struct class_14651ad40 *a1)
     uint128_t local_48;
     uint128_t local_38;
 
-    if (a1->f0x2a0_8 == 1) {
+    if (__builtin_expect(!!(a1->f0x2a0_8 == 1), 0)) {
         v1 = *(uint128_t *)((void *)a1 + 464);
         if ((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(v1, 0)) & 7) != 0) {
             v2 = (void *)a1->f0x10_64;

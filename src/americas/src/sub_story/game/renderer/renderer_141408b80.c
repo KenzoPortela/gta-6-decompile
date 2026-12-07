@@ -12,12 +12,12 @@ int8_t sub_141408b80(struct s_141408b80_0 *a1)
     uint32_t v6;
 
     v1 = a1->f0x18_16;
-    if ((uint8_t)sub_141408be0(a1->f0x8_16, v1) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_141408be0(a1->f0x8_16, v1) == 0), 0)) {
         v2 = 0;
     } else {
-        if (v1 != 0) {
-            v3 = (void *)a1->f0x10_64;
+        if (__builtin_expect(!!(v1 != 0), 1)) {
             v4 = (uint64_t)v1 * 40 - 40;
+            v3 = (void *)a1->f0x10_64;
             v5 = 0;
             v2 = (uint64_t)v1 * 5;
             for (;;) {

@@ -63,22 +63,22 @@ int8_t sub_140e1fea0(struct s_140e1fea0_0 *a1)
     }
     if ((uint8_t)sub_144fc2ca0(a1->f0x40_32) != 0 && (a1->f0x8_64 == 0 || a1->f0x10_64 == 0)) {
         v3 = sub_144fc2ca0(a1->f0x18_32);
-        if ((uint8_t)v3 != 0) {
+        if (__builtin_expect(!!((uint8_t)v3 != 0), 1)) {
             return 1;
         }
     }
 L_b8:
     v4 = a1->f0x40_32;
     v5 = sub_144fc2ca0(v4);
-    if ((uint8_t)v5 == 0) {
-        if (v4 == a1->f0x18_32) {
+    if (__builtin_expect(!!((uint8_t)v5 == 0), 0)) {
+        if (__builtin_expect(!!(v4 == a1->f0x18_32), 1)) {
             return 1;
         }
     }
     v6 = (struct s_140e1fea0_32 *)a1->f0x0_64;
     if (v6 != NULL) {
         v7 = v6->f0x9c_32;
-        if ((uint8_t)sub_140e1ff50(v7, (void *)a1 + 48) != 0) {
+        if (__builtin_expect(!!((uint8_t)sub_140e1ff50(v7, (void *)a1 + 48) != 0), 0)) {
             return sub_140e1ff50(v7, (void *)a1 + 8);
         }
     }

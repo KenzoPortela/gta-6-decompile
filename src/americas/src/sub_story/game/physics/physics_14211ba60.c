@@ -29,7 +29,7 @@ void sub_14211ba60(struct class_1466802c0 *a1, void *a2, void *a3, void *a4, uin
     v5 = (struct s_14211ba60_32 *)a6;
     v6 = *(uint128_t *)v1;
     v7 = v_fmuladd32x4(v4, v_shuffle32x4(v3, v3, 0, 0, 0, 0), v_fmul32x4(v_shuffle32x4(v2, v2, 0, 0, 0, 0), v6));
-    if ((uint8_t)sub_140005970((uint8_t)(*(uint128_u *)&a1->f0x18_32 >> 64)) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_140005970((uint8_t)(*(uint128_u *)&a1->f0x18_32 >> 64)) != 0), 0)) {
         VCALL(a3, 5)(a3, &local_c8);
         v8 = local_c8;
         v9 = *(uint128_t *)((void *)v5 + 16);

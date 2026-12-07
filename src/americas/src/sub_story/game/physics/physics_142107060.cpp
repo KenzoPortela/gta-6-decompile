@@ -17,7 +17,7 @@ void class_146659830::sub_142107060(void *a2)
 
     v1 = this->f0xf8_32;
     v2 = (uint64_t)v1 & 0x1ffff;
-    if (v2 == 0x1ffff) {
+    if (__builtin_expect(!!(v2 == 0x1ffff), 1)) {
         *(uint64_u *)a2 = 0xffffffff00000000;
         return;
     }

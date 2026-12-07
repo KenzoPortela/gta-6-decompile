@@ -26,7 +26,7 @@ uint64_t sub_1432c2c50(uint64_t a1)
     void *v4, *v5, *v21;
     uint64_t v6, v7, v13, v14, v17, v18, v19, v20;
     struct s_1432c2c50_33 *v9;
-    int32_t v12;
+    uint32_t v12;
 
     v1 = ((struct s_140ed14d0_32 *)(*(ptr_u *)&g_1485683d8));
     if (((a1 == 0) | (v1 == NULL)) != 0) {

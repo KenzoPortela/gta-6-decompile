@@ -29,11 +29,11 @@ void sub_145270a40(struct s_145270a40_0 *a1, struct s_145270a40_1 *a2)
     } else {
         v3 = (void *)sub_144d9c140(8, (uint64_t)v1 << 3);
         v4 = a1->f0x44_32;
-        if (v4 != 0) {
+        if (__builtin_expect(!!(v4 != 0), 0)) {
             memcpy(v3, ((void *)(a1->f0x48_64)), (uint64_t)v4 << 3);
         }
         v5 = a1->f0x48_64;
-        if (v5 != 0) {
+        if (__builtin_expect(!!(v5 != 0), 0)) {
             sub_144d9c130(v5);
         }
         a1->f0x48_64 = (uint64_t)v3;
@@ -50,7 +50,7 @@ void sub_145270a40(struct s_145270a40_0 *a1, struct s_145270a40_1 *a2)
         v9 = ((struct s_1400535c0_34 *)(*(ptr_u *)(((char *)(v6)) + v8)));
         if (v9 != NULL) {
             v10 = *(uint64_u *)(v9->f0x0_64 + 48);
-            if (v10 == (uint64_t)class_1463ff400__vf6) {
+            if (__builtin_expect(!!(v10 == (uint64_t)class_1463ff400__vf6), 0)) {
                 v11 = (struct class_1463ff400 *)sub_144f97130(40);
                 if (v11 != NULL) {
                     ((struct class_1463ff400 *)(v11))->ctor(((struct class_1463ff400 *)(v9)));
@@ -58,8 +58,8 @@ void sub_145270a40(struct s_145270a40_0 *a1, struct s_145270a40_1 *a2)
             } else {
                 v11 = (struct class_1463ff400 *)((fn_t)v10)(v9, 1);
             }
-            v12 = a1->f0x44_32;
             v13 = (void *)a1->f0x48_64;
+            v12 = a1->f0x44_32;
             a1->f0x44_32 = v12 + 1;
             *(ptr_u *)(((char *)(v13)) + ((uint64_t)v12 << 3)) = v11;
         }
@@ -77,7 +77,7 @@ void sub_145270b80(struct s_145270b80_0 *a1)
 
     v1 = (void *)a1->f0x48_64;
     v2 = a1->f0x44_32;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         v3 = (uint64_t)v2 << 3;
         v4 = 0;
         do {
@@ -139,7 +139,7 @@ struct class_1463ff400 *class_1463ff400::ctor(struct class_1463ff400 *a2)
                     __trap("bp");
                 }
                 *(uint32_u *)v10 = v11;
-                if (v11 != 4) {
+                if (__builtin_expect(!!(v11 != 4), 0)) {
                     memcpy(v14, v12, v13);
                 } else {
                     v15 = *(v256_u *)v12;

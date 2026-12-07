@@ -31,7 +31,7 @@ void *sub_14206a330(uint32_t a1, uint32_t a2)
         v2 = v4 + (v8 << 5);
         v9 = *(uint32_u *)v2;
         v10 = v9 != 0;
-        if (v9 != 0 && v9 != a2) {
+        if (__builtin_expect(!!(v9 != 0 && v9 != a2), 1)) {
             v11 = (void *)(v4 + 32);
             do {
                 v8 = (uint32_t)(((v8 << 5) + (uint64_t)v11 - v4) >> 5) & v5;

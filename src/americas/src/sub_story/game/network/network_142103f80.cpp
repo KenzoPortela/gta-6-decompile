@@ -13,7 +13,7 @@ uint64_t class_146643a30::vf4()
     v1 = (struct s_142103f80_32 *)sub_144ed2680();
     v2 = v1->f0x1f0_f32;
     v3 = v1->f0x29e_8;
-    if (this->f0x18_8 != (uint8_t)((v3 >> 2) & 1)) {
+    if (__builtin_expect(!!(this->f0x18_8 != (uint8_t)((v3 >> 2) & 1)), 0)) {
         v4 = v3;
         v5 = 0;
     } else if (this->f0x19_8 != 1) {

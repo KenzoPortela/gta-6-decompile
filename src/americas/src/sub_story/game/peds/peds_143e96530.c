@@ -24,7 +24,7 @@ void sub_143e96530(uint8_t a1, uint8_t a2)
     *(uint32_u *)&g_146dd59cc = v3;
     v4 = ((uint8_t)v3 >> 1) & 3;
     v5 = rol8(rol8(shl8(239, v4 ^ 7) | lshr8(119, v4), 4), (uint8_t)(v4 + 1));
-    if (a2 == 0) {
+    if (__builtin_expect(!!(a2 == 0), 0)) {
         v6 = ror8(*(uint8_t *)(v2 + 267), 1);
         v7 = (r8 & 0xffffffffffffff00) | v6;
         v8 = ((uint64_t)v7 & 0xffffffffffffff00) | (v6 & 3);

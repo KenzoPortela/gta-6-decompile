@@ -13,7 +13,7 @@ void sub_14447f600(void *a1)
     struct s_14447f600_33 *v2;
 
     v1 = *(ptr_u *)&g_14ab56e38;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v2 = (struct s_14447f600_33 *)sub_144da6540(v1->f0x9c_32);
         if (v2 != NULL) {
             sub_145efc850(v2->f0x2e40_64, a1); return;

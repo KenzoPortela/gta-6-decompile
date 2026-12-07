@@ -24,8 +24,8 @@ void sub_142d60f80(void *a1, int64_t a2, uint64_t a3, struct s_142d60f80_3 *a4, 
         v5 = a2;
         do {
             v6 = v5 << 1;
-            v7 = v6 + 2;
             v4 = v6 + 1;
+            v7 = v6 + 2;
             if (((uint8_t (*)(FD_ANYARGS))((fn_t)v1))(a1 + (v7 << 6), a1 + (v4 << 6))   == 0) {
                 v4 = v7;
             }
@@ -57,7 +57,7 @@ void sub_142d60f80(void *a1, int64_t a2, uint64_t a3, struct s_142d60f80_3 *a4, 
         *(v256_u *)v14 = *(v256_u *)v15;
         v16 = v15 + 32;
         *(uint8_t *)(v14 + 32) = *(uint8_t *)v16;
-        if (*(uint16_u *)(v14 + 50) != 0) {
+        if (__builtin_expect(!!(*(uint16_u *)(v14 + 50) != 0), 0)) {
             v17 = *(uint64_u *)(v14 + 40);
             if (v17 != 0) {
                 sub_144d9c130(v17);
@@ -83,7 +83,7 @@ void sub_142d60f80(void *a1, int64_t a2, uint64_t a3, struct s_142d60f80_3 *a4, 
         *(uint8_t *)(v22 + 32) = *(uint8_t *)v23;
         if (*(uint16_u *)(v22 + 50) == 0) goto continue_b17;
         v24 = *(uint64_u *)(v22 + 40);
-        if (v24 != 0) {
+        if (__builtin_expect(!!(v24 != 0), 0)) {
             sub_144d9c130(v24);
         }
     continue_b17:
@@ -100,7 +100,7 @@ void sub_142d60f80(void *a1, int64_t a2, uint64_t a3, struct s_142d60f80_3 *a4, 
     v27 = a1 + (v4 << 6);
     *(v256_u *)v27 = *(v256_u *)a4;
     *(uint8_t *)(v27 + 32) = a4->f0x20_8;
-    if (*(uint16_u *)(v27 + 50) != 0) {
+    if (__builtin_expect(!!(*(uint16_u *)(v27 + 50) != 0), 0)) {
         v28 = *(uint64_u *)(v27 + 40);
         if (v28 != 0) {
             sub_144d9c130(v28);

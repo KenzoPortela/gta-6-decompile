@@ -27,7 +27,7 @@ void sub_14593fcd0(struct s_14593fcd0_0 *a1, void *a2, struct s_14593fcd0_2 *a3)
     v1 = (struct class_146719cb0 *)sub_144d9c140(8, 40);
     v2 = a3->f0x0_64;
     v3 = (struct s_14593fcd0_32 *)a3->f0x8_64;
-    if (v3 != NULL) {
+    if (__builtin_expect(!!(v3 != NULL), 0)) {
         v4 = atomic_add32((uint64_t)&v3->f0x8_32, 1);
         v5 = *(uint64_u *)a2;
         v6 = v5 == 0 ? v5 : v5 + 256;
@@ -50,8 +50,8 @@ void sub_14593fcd0(struct s_14593fcd0_0 *a1, void *a2, struct s_14593fcd0_2 *a3)
         v1->f0x18_64 = v2;
         v1->f0x20_64 = 0;
     }
-    v1->f0x8_64 = 0x100000001;
     v1->vt = (void *)&g_146719cb0;
+    v1->f0x8_64 = 0x100000001;
     a1->f0x0_64 = (uint64_t)v1;
     a1->f0x8_64 = (uint64_t)&v1->f0x10_64;
     return;

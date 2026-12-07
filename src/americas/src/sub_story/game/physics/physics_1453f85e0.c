@@ -14,10 +14,10 @@ void sub_1453f85e0(struct s_1453f85e0_0 *a1, struct s_1453f85e0_1 *a2)
     uint64_t v6, v7;
     uint128_t v11;
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 1)) {
         return;
     }
-    if (a1->f0x1d0_32 != *(uint32_u *)&g_14abbef44) {
+    if (__builtin_expect(!!(a1->f0x1d0_32 != *(uint32_u *)&g_14abbef44), 0)) {
         a1->f0x14_32 = 0;
         a1->f0x1c_32 = 0;
         a1->f0x24_32 = 0;
@@ -36,7 +36,7 @@ void sub_1453f85e0(struct s_1453f85e0_0 *a1, struct s_1453f85e0_1 *a2)
         }
         v3 = *(float_u *)&g_14abbef4c;
         v4 = a1->f0x18c_32;
-        if (v4 == 0) {
+        if (__builtin_expect(!!(v4 == 0), 0)) {
             a1->f0xc_f32 = f32_min_x86(f32_fma(v3, 0.1f, a1->f0xc_f32), 2.0f);
             return;
         }
@@ -54,7 +54,7 @@ void sub_1453f85e0(struct s_1453f85e0_0 *a1, struct s_1453f85e0_1 *a2)
         continue_b9:
             v7 = v7 + 16;
         } while (v6 != v7);
-        if (!(0.0f > v8)) {
+        if (__builtin_expect(!!(!(0.0f > v8)), 1)) {
             if ((v1 & 4) == 0) {
                 a1->f0xc_f32 = v8;
                 return;

@@ -138,8 +138,8 @@ uint64_t sub_1423df480(struct s_1423df480_0 *a1, struct s_1423df480_1 *a2, void 
         v65 = *(uint128_t *)v64;
         v66 = (void *)a1 + 64;
         v67 = v_fadd32x4(*(uint128_t *)v63, *(uint128_u *)a3);
-        local_58 = *(uint128_t *)v66;
         local_48 = v65;
+        local_58 = *(uint128_t *)v66;
         local_68 = v_fmul32x4(v67, u128(0x3f0000003f000000, 0x3f0000003f000000));
         *(uint32_u *)v2 = (uint32_t)sub_145054730(&local_48, &local_58, &local_68);
         v68 = v_fmul32x4(u128(0x3f0000003f000000, 0x3f0000003f000000), *(uint128_u *)v63);

@@ -17,7 +17,7 @@ uint64_t sub_1436003e0(void *a1, uint32_t a2)
     v4 = v2 + 16;
     v5 = *(uint32_u *)v4;
     v6 = v3 != 0;
-    if (((v5 != 0) & v6) != 1) {
+    if (__builtin_expect(!!(((v5 != 0) & v6) != 1), 0)) {
         v7 = (void *)(((v1 * 3) & 0xffffffffffffff00) | v6);
         *(uint32_u *)v4 = 0;
         return (uint64_t)v7;

@@ -22,7 +22,7 @@ __regs_t sub_1455b7a10(struct s_1455b7a10_0 *a1)
     }
     v3 = a1->f0x8b4_f32;
     v4 = f32_unordered(v3, 1.0f);
-    if (!f32_lessgreater(v3, 1.0f) && !v4) {
+    if (__builtin_expect(!!(!f32_lessgreater(v3, 1.0f) && !v4), 1)) {
         return __tailcall(sub_142d7b890(a1));
     }
     if ((a1->f0x4ac_32 & 0xf) != 3) {

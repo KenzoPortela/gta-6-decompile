@@ -24,7 +24,7 @@ struct class_14652e060 *class_14652e060::deleting_dtor(uint32_t a2)
         } while (v3 != 0);
     }
     this->f0x190_64 = 4;
-    if (a2 != 0) {
+    if (__builtin_expect(!!(a2 != 0), 0)) {
         ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 208);
     }
     return this;

@@ -11,10 +11,10 @@ uint64_t sub_1452c84d0(uint64_t a1, struct s_1452c84d0_1 *a2, struct class_14633
 {
     uint64_t v1;
 
-    if (a4 == NULL) {
+    if (__builtin_expect(!!(a4 == NULL), 0)) {
         return ((uint64_t)(((struct class_146334660 *)(a3))->ctor_3(((struct s_1404184a0_37 *)(&g_147bdcb10)))));
     }
-    if (a2 == NULL) {
+    if (__builtin_expect(!!(a2 == NULL), 0)) {
         v1 = 0;
     } else {
         v1 = sub_1404bff70(a2->f0x0_32, ((void *)(a2->f0x8_64)), *(uint32_u *)a4);

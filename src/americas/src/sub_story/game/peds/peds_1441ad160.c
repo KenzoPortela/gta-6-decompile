@@ -33,7 +33,7 @@ void sub_1441ad160(uint32_t a1, void *a2, uint32_t a3, uint32_t a4, uint8_t a5)
         v8 = (v4 > 1 ? v4 >> 1 : 1) + v4;
         v3 = (void *)sub_144d9c140(4, (uint64_t)v8 << 2);
         v9 = v2->f0x24_32;
-        if (v9 != 0) {
+        if (__builtin_expect(!!(v9 != 0), 0)) {
             memcpy(v3, v2->f0x28_64, (uint64_t)v9 << 2);
         }
         v10 = v2->f0x28_64;

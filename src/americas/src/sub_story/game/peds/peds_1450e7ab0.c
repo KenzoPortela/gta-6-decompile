@@ -28,7 +28,7 @@ int8_t sub_1450e7ab0(void *a1, void *a2, void *a3, void *a4, uint64_t a5)
     *(uint64_u *)&local_e8[24] = 0xff7fffffff7fffff;
     sub_1450e8000(a1, local_e8);
     v4 = movemask32x4(v_fcmp_ole32x4(v1, *(uint128_u *)&local_e8[16]) & v_fcmp_ole32x4(*(uint128_t *)local_e8, *(uint128_u *)a3));
-    if ((~(uint8_t)v4 & 7) == 0) {
+    if (__builtin_expect(!!((~(uint8_t)v4 & 7) == 0), 0)) {
         v5 = *(uint128_t *)a1;
         v6 = *(uint128_t *)(a1 + 16);
         v7 = *(uint128_t *)(a1 + 32);

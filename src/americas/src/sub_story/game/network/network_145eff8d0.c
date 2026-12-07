@@ -13,7 +13,7 @@ void sub_145eff8d0(struct s_145eff8d0_0 *a1, struct s_145eff8d0_1 *a2)
 
     v1 = a1->f0x8_16;
     v2 = a2->f0x8_16;
-    if (v1 != v2) {
+    if (__builtin_expect(!!(v1 != v2), 0)) {
         a1->f0x8_16 = v2;
         a1->f0xa_16 = v2;
         if (v2 == 0) {
@@ -37,7 +37,7 @@ void sub_145eff8d0(struct s_145eff8d0_0 *a1, struct s_145eff8d0_1 *a2)
         v7 = v1;
         v4 = a1->f0x0_64;
     }
-    if (v7 == 0) {
+    if (__builtin_expect(!!(v7 == 0), 1)) {
         return;
     }
     v8 = (void *)a2->f0x0_64;
@@ -46,7 +46,7 @@ void sub_145eff8d0(struct s_145eff8d0_0 *a1, struct s_145eff8d0_1 *a2)
     for (;;) {
         *(v256_u *)(v4 + v10) = *(v256_u *)(v8 + v10);
         v10 = v10 + 32;
-        if (v9 == v10) {
+        if (__builtin_expect(!!(v9 == v10), 1)) {
             return;
         }
     }

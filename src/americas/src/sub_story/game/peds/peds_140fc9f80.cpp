@@ -11,7 +11,7 @@ int32_t class_14650a610::vf18(struct s_1406d2d80_0 *a2, uint32_t a3)
     uint64_t v1;
     uint32_t local_14;
 
-    if (a3 != 0) {
+    if (__builtin_expect(!!(a3 != 0), 0)) {
         if (a3 == 1) {
             return sub_140fca0d0(((struct class_146505a00 *)(this)), a2, 1);
         }

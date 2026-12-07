@@ -12,7 +12,7 @@ uint64_t class_146681970::vf7()
 
     sub_144ff4660(this);
     v1 = (struct s_1409519a0_0 *)sub_144da31b0(((struct s_140837590_37 *)(((char *)((void *)this)) + 368)));
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_1409519a0(v1, 1, 0x7585d45d);
     }
     this->sub_144ff45a0();
@@ -24,7 +24,7 @@ void class_146681970::sub_144ff45a0()
     struct s_1409519a0_0 *v1;
 
     v1 = (struct s_1409519a0_0 *)sub_144da31b0(((struct s_140837590_37 *)(((char *)((void *)this)) + 400)));
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_1409519a0(v1, 1, 0x7585d45d);
     }
     this->f0x1a0_8 = 0;
@@ -36,7 +36,7 @@ uint64_t class_146681970::sub_144ff45e0()
     uint8_t v1, v3, v4;
     uint64_t v2;
 
-    if (sub_144da31b0(((struct s_140837590_37 *)(((char *)((void *)this)) + 368))) == 0) {
+    if (__builtin_expect(!!(sub_144da31b0(((struct s_140837590_37 *)(((char *)((void *)this)) + 368))) == 0), 0)) {
         if (this->f0x1ff_8 == 1) {
             this->f0x1ff_8 = 0;
             v1 = *(uint8_t *)&g_149e50da0;
@@ -46,7 +46,7 @@ uint64_t class_146681970::sub_144ff45e0()
         }
     }
     v2 = sub_144da31b0(((struct s_140837590_37 *)(((char *)((void *)this)) + 400)));
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 0)) {
         if (this->f0x1a0_8 == 1) {
             this->f0x1a0_8 = 0;
             v3 = *(uint8_t *)&g_149e50da0;
@@ -71,17 +71,17 @@ void sub_144ff4660(struct s_144ff4660_0 *a1)
 
     local_10 = a1->f0x30_64;
     v1 = (struct s_1409519a0_0 *)sub_144da31b0(((struct s_140837590_37 *)(&local_10)));
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_1409519a0(v1, 1, 0x7585d45d);
     }
     local_10 = a1->f0x38_64;
     v2 = (struct s_1409519a0_0 *)sub_144da31b0(((struct s_140837590_37 *)(&local_10)));
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 0)) {
         sub_1409519a0(v2, 1, 0x7585d45d);
     }
     local_10 = a1->f0x40_64;
     v3 = (struct s_1409519a0_0 *)sub_144da31b0(((struct s_140837590_37 *)(&local_10)));
-    if (v3 != NULL) {
+    if (__builtin_expect(!!(v3 != NULL), 0)) {
         sub_1409519a0(v3, 1, 0x7585d45d); return;
     }
     return;

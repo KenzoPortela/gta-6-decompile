@@ -20,7 +20,7 @@ void class_1466cd5c0::dtor()
     uint64_t v1;
 
     this->vt = ((struct class_1466cd5c0_vtbl *)((void *)&g_1466cd5c0));
-    if (this->f0x72_16 != 0) {
+    if (__builtin_expect(!!(this->f0x72_16 != 0), 0)) {
         v1 = this->f0x68_64;
         if (v1 != 0) {
             sub_144d9c130(v1);

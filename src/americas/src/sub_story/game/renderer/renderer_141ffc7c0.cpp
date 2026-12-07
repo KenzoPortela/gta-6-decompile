@@ -29,7 +29,7 @@ struct class_1463cde98 *class_1463cde98::ctor(struct class_1463cd830 *a2)
     self->f0x70_64 = (uint64_t)a2;
     self->f0x78_32 = 0;
     self->f0x80_64 = 0;
-    if (*(uint64_u *)&g_14abce178 == 0) {
+    if (__builtin_expect(!!(*(uint64_u *)&g_14abce178 == 0), 0)) {
         v1 = *(uint64_u *)&g_14abce1e8;
         v2 = (uint64_t)&self->f0x80_64 - v1;
         if (((v2 > 0xffffff) | ((uint64_t)&self->f0x80_64 < v1)) == 0) {

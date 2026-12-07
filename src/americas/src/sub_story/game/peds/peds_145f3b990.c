@@ -10,7 +10,7 @@ int8_t sub_145f3b990(struct s_145f3b990_0 *a1, uint32_t a2, struct s_145f3b990_2
     uint32_t v1, v2, v6, v7, v9;
     void *v3, *v4, *v8;
     struct s_145f3b990_32 *v5;
-    int64_t v10;
+    uint64_t v10;
     uint64_t v11, v13;
     uint8_t v12;
 

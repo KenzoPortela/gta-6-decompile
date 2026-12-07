@@ -22,7 +22,7 @@ void sub_141faeab0(struct s_141faeab0_0 *a1, struct s_141faeab0_1 *a2)
         v3 = 0;
     } else {
         v3 = 1;
-        if ((uint8_t)sub_144eea720(v1, 1, 0) != 0) {
+        if (__builtin_expect(!!((uint8_t)sub_144eea720(v1, 1, 0) != 0), 0)) {
             v4 = *(uint32_u *)&g_14abbef40;
             a1->f0x68_32 = v4;
             if (a1->f0x61_8 != 0) {
@@ -38,7 +38,7 @@ void sub_141faeab0(struct s_141faeab0_0 *a1, struct s_141faeab0_1 *a2)
     }
     v5 = (uint32_t)v2 - a1->f0x64_32;
     a1->f0x61_8 = v3;
-    if ((uint32_t)sub_144dc06c0(v2) <= 7999 && v5 > 3000) {
+    if (__builtin_expect(!!((uint32_t)sub_144dc06c0(v2) <= 7999 && v5 > 3000), 0)) {
         a1->f0x60_8 = 1;
     }
     return;

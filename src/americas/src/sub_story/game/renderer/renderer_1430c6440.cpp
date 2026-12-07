@@ -15,7 +15,7 @@ uint64_t class_1463cc000::vf1()
     this->f0x50_32 = 0;
     this->f0x58_32 = 0x3f800000;
     v1 = (struct s_1430c6440_32 *)this->f0x2a0_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v2 = (struct s_1430c6440_33 *)v1->f0x18_64;
         v3 = atomic_add32((uint64_t)&v1->f0x10_32, 0xffffffff);
         if (v3 == 1) {

@@ -23,7 +23,7 @@ int8_t sub_1439a9000(struct s_1439a9000_0 *a1, struct s_1439a9000_1 *a2)
         v3 = (struct s_1439a9000_33 *)a1->f0x0_64;
         v4 = v3->f0x4_32;
         if (v4 != v3->f0x0_32) {
-            if (v4 != 0) {
+            if (__builtin_expect(!!(v4 != 0), 1)) {
                 v5 = (uint64_t)v4 << 2;
                 v6 = 0;
                 do {
@@ -50,7 +50,7 @@ L_1439a9070:
         v11 = (struct s_1439a9000_33 *)a1->f0x0_64;
         v12 = v11->f0x4_32;
         if (v12 != v11->f0x0_32) {
-            if (v12 != 0) {
+            if (__builtin_expect(!!(v12 != 0), 1)) {
                 v13 = (uint64_t)v12 << 2;
                 v14 = 0;
                 do {

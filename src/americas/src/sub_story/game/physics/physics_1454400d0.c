@@ -21,7 +21,7 @@ int32_t sub_1454400d0(struct s_1454400d0_0 *a1, void *a2, int32_t a3, int32_t a4
     }
     v2 = a1->f0x14_32;
     v3 = v2 - 1;
-    if (v3 <= a3) {
+    if (__builtin_expect(!!(v3 <= a3), 0)) {
         return 0xffffffff;
     }
     v4 = *(uint128_t *)a2;
@@ -45,11 +45,11 @@ int32_t sub_1454400d0(struct s_1454400d0_0 *a1, void *a2, int32_t a3, int32_t a4
         v21 = v_fmuladd32x4(v_fneg32x4(v18), v_shuffle32x4(v17, v17, 0, 0, 0, 0), v13);
         v22 = v_shuffle32x4(v20, v20, 1, 1, 3, 3);
         v23 = v_shuffle32x4(v21, v21, 1, 1, 3, 3);
-        if (0.0f > as_f32((uint32_t)sub_144e9caa0(v4, v8, v20, v22, (uint32_t)v21, (uint32_t)v23))) {
+        if (__builtin_expect(!!(0.0f > as_f32((uint32_t)sub_144e9caa0(v4, v8, v20, v22, (uint32_t)v21, (uint32_t)v23))), 0)) {
             v24 = (uint128_t)as_u32((float)(int32_t)(uint32_t)*(uint8_t *)(v12 + 47) * 0.0625f);
             v25 = v_fmuladd32x4(v18, v_shuffle32x4(v24, v24, 0, 0, 0, 0), v13);
             v26 = v_shuffle32x4(v25, v25, 1, 1, 3, 3);
-            if ((v1 & (v7 == (uint32_t)v9)) == 0) {
+            if (__builtin_expect(!!((v1 & (v7 == (uint32_t)v9)) == 0), 1)) {
                 if (!(0.0f > as_f32((uint32_t)sub_144e9caa0(v4, v8, v21, v23, (uint32_t)v25, (uint32_t)v26)))) goto L_b7;
             }
             v27 = (uint128_t)as_u32((float)(int32_t)(uint32_t)v14 * 0.0625f);

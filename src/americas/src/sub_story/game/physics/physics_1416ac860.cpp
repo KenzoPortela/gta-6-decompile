@@ -58,7 +58,7 @@ void class_146690ec0::dtor()
         v9 = (void *)this->f0xe0_64;
     }
     this->f0xdc_32 = 0;
-    if (v9 != NULL) {
+    if (__builtin_expect(!!(v9 != NULL), 0)) {
         sub_144d9c130(((uint64_t)(v9)));
     }
     this->f0xd8_32 = 0;

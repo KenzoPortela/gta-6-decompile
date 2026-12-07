@@ -7,7 +7,7 @@
 
 void sub_144da4e20(struct s_144da4e20_0 *a1, int32_t a2)
 {
-    int32_t v1;
+    uint32_t v1;
     void *v2, *v3, *v10, *v19, *v21;
     uint64_t v4, v5, v9, v15, v20, v46;
     uint128_t v6, v7, v8, v11, v12, v13, v16, v17, v18, v22, v23, v24, v25, v26, v27, v28, v29, v30, v31,
@@ -92,7 +92,7 @@ void sub_144da50b0(struct s_144da50b0_0 *a1, struct s_144da50b0_1 *a2, int32_t a
     v4 = (void *)a2 + 32;
     *(uint64_u *)v4 = 0x3f8000003f800000;
     *(uint64_u *)(v4 + 8) = 0x3f8000003f800000;
-    if (((v3 == v1) | v2) != 0) {
+    if (__builtin_expect(!!(((v3 == v1) | v2) != 0), 1)) {
         return;
     }
     v5 = a1->f0x1d0_32;

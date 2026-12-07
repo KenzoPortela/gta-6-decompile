@@ -8,7 +8,7 @@
 
 void class_1463f8f80::vf9(uint64_t a2, struct s_140001440_32 *a3)
 {
-    if (a3 != NULL) {
+    if (__builtin_expect(!!(a3 != NULL), 0)) {
         if ((uint8_t)sub_144da28f0(a3->f0x9c_32) != 0) {
             sub_14112d920(this->f0x14_32, this->f0x10_32, 0); return;
         }

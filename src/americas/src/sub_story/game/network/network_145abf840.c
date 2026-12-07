@@ -33,7 +33,7 @@ void sub_145abf890(struct s_145abf890_0 *a1, void *a2)
 
     for (;;) {
         v1 = *(uint32_u *)&g_1492d7c70;
-        if (v1 == 0) {
+        if (__builtin_expect(!!(v1 == 0), 0)) {
             v2 = 0;
         } else {
             v3 = *(uint64_u *)a2;
@@ -51,8 +51,8 @@ void sub_145abf890(struct s_145abf890_0 *a1, void *a2)
                     do {
                         v13 = ctz32(v12);
                         if (*(uint64_u *)(v11 + (v13 << 4)) != v3) goto continue_145abf978;
-                        v14 = v1 << 4;
                         v15 = v13 | (v7 << 4);
+                        v14 = v1 << 4;
                         if (v15 == v14) {
                             v16 = v14;
                         } else {
@@ -140,7 +140,7 @@ void sub_145abfa50(uint32_t a1)
         } while (v4 != v6);
     }
     if (v2 == 0) {
-        if (v1 != NULL) {
+        if (__builtin_expect(!!(v1 != NULL), 0)) {
             sub_144d9c130(v1); return;
         }
         return;

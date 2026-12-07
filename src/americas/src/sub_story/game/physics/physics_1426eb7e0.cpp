@@ -19,15 +19,7 @@ int8_t class_146215cb0::vf40(struct s_140001440_32 *a2, struct s_1403e32e0_2 *a3
     if (v1 == 125) {
         return 1;
     }
-    if (v1 > 32) {
-        if (v1 != 45) {
-            if (v1 == 33 && this->f0xb0_8 != 0) {
-                return 1;
-            }
-        } else if (a3->f0xd0_32 - 457 < 2) {
-            return 1;
-        }
-    } else {
+    if (!(v1 > 32)) {
         if (v1 == 10) {
             return 1;
         }
@@ -50,6 +42,14 @@ int8_t class_146215cb0::vf40(struct s_140001440_32 *a2, struct s_1403e32e0_2 *a3
             return 1;
         }
         if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 78))(v2, v4)   != 0) {
+            return 1;
+        }
+    } else {
+        if (v1 != 45) {
+            if (v1 == 33 && this->f0xb0_8 != 0) {
+                return 1;
+            }
+        } else if (a3->f0xd0_32 - 457 < 2) {
             return 1;
         }
     }

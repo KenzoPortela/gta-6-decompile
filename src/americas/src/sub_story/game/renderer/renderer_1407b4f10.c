@@ -23,7 +23,7 @@ uint64_t sub_1407b4f20(struct s_1407b4f20_0 *a1)
     a1->f0x8_64 = (uint64_t)a1;
     v1 = *(uint32_u *)(sub_140830a50(*(uint64_u *)(a1->f0x0_64 + 8)) + 156);
     v2 = (struct s_1407b4f20_35 *)sub_140890620(v1);
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 1)) {
         return (uint64_t)v2;
     }
     v3 = atomic_cas64((uint64_t)&a1->f0x28_64, 0, (uint64_t)&v2->f0x10_64);
@@ -32,11 +32,11 @@ uint64_t sub_1407b4f20(struct s_1407b4f20_0 *a1)
         return v4 ? 0 : v3;
     }
     v5 = (struct s_1407b4f20_32 *)v2->f0x18_64;
-    if (v5 != NULL) {
-        v5->f0x10_64 = (uint64_t)&a1->f0x8_64;
+    if (__builtin_expect(!!(v5 != NULL), 0)) {
         a1->f0x20_64 = v2->f0x18_64;
+        v5->f0x10_64 = (uint64_t)&a1->f0x8_64;
         v2->f0x18_64 = (uint64_t)&a1->f0x8_64;
-        if (v2->f0x10_64 != 0) {
+        if (__builtin_expect(!!(v2->f0x10_64 != 0), 0)) {
             v2->f0x20_64 = v2->f0x20_64 + 1;
             return (uint64_t)v2;
         }

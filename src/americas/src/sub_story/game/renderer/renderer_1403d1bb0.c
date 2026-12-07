@@ -31,11 +31,11 @@ int8_t sub_1403d1bf0(struct s_1403d1bf0_0 *a1)
     uint64_t v3;
 
     v1 = (struct s_1403d1bf0_32 *)sub_144fdf400(*(uint32_u *)((a1->f0x8_64 & 0xfffffffffffffff0) + 156));
-    if (v1 != NULL && ((uint8_t)v1->f0x14_16 & 0x40) != 0) {
+    if (__builtin_expect(!!(v1 != NULL && ((uint8_t)v1->f0x14_16 & 0x40) != 0), 0)) {
         v2 = a1->f0xf8_32;
         if (v2 != 0) {
             v3 = sub_144dc06c0(v2);
-            if ((uint32_t)v3 >= 5001) {
+            if (__builtin_expect(!!((uint32_t)v3 >= 5001), 0)) {
                 return 1;
             }
         }

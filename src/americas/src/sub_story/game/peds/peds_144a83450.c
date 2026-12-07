@@ -9,7 +9,7 @@ void *sub_144a83450(struct s_144a83450_0 *a1)
     void *v1;
     uint128_t local_20;
 
-    if ((int32_t)a1->f0x10_32 < 0) {
+    if (__builtin_expect(!!((int32_t)a1->f0x10_32 < 0), 0)) {
         *(uint64_u *)a1->f0x0_64 = 0x2c6b60f41c27e554;
     }
     sub_144ab2230(&local_20, *(uint32_u *)a1->f0x0_64);

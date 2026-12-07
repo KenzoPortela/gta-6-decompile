@@ -27,14 +27,14 @@ void sub_144938e00(struct s_144938e00_0 *a1, void *a2, void *a3)
     v6 = *(uint32_u *)(g_14669fed0 + ((int64_t)((int32_t (*)(FD_ANYARGS))VCALL(a1, 1))(a1)   << 2));
     v7 = sub_14001bd40(*(uint64_u *)(v5->f0x10_64 + 128), v6);
     v8 = (struct s_144938e00_32 *)a1->f0x8_64;
-    if ((uint32_t)v7 == (uint32_t)sub_144e05fa0(v8->f0x8_64)) {
+    if (__builtin_expect(!!((uint32_t)v7 == (uint32_t)sub_144e05fa0(v8->f0x8_64)), 0)) {
         v9 = 0;
     } else {
         v10 = VCALL(v8, 30)(v8, (uint32_t)v7);
         VCALL(v8, 33)(v8, (uint32_t)v10, local_a8);
         v9 = *(uint128_t *)&local_a8[16];
     }
-    if ((uint8_t)v3 == 0) {
+    if (__builtin_expect(!!((uint8_t)v3 == 0), 0)) {
         v4 = v4 ^ u128(0x8000000080000000, 0x8000000080000000);
     }
     v11 = v_fsub32x4(*(uint128_t *)a3, v9);

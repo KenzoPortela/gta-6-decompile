@@ -23,10 +23,10 @@ void sub_144ecb1e0(void *a1, struct s_144ecb1e0_1 *a2)
     v1 = a2->f0x20_32;
     v2 = *(ptr_u *)(*(uint64_u *)(sub_144e3bfa0(*(uint64_u *)a1 + 344) + 8) + (v1 << 3));
     v3 = (uint64_t)v2->vt->vf19;
-    if (v3 == (uint64_t)class_1465b86b0__vf19) {
+    if (__builtin_expect(!!(v3 == (uint64_t)class_1465b86b0__vf19), 0)) {
         ((void (*)(FD_ANYARGS))class_1465b86b0__vf19)(v2, 64); return;
     }
-    if (v3 != (uint64_t)class_1465b8750__vf19) {
+    if (__builtin_expect(!!(v3 != (uint64_t)class_1465b8750__vf19), 0)) {
         ((fn_t)v3)(v2, class_1465b8750__vf19); return;
     }
     ((void (*)(FD_ANYARGS))class_1465b8750__vf19)((struct class_1465b8750 *)v2, 96); return;
@@ -43,7 +43,7 @@ void class_1465b86b0__vf19(struct class_1465b86b0 *self)
     sub_144ecb590((void *)self + 16);
     v1 = self->f0x10_32;
     v2 = (void *)self->f0x18_64;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         v3 = 0;
     } else {
         v4 = v2;
@@ -56,7 +56,7 @@ void class_1465b86b0__vf19(struct class_1465b86b0 *self)
             v4 = v4 + 16;
         }
     }
-    if ((uint32_t)v3 == v1) {
+    if (__builtin_expect(!!((uint32_t)v3 == v1), 0)) {
         return;
     }
     for (;;) {
@@ -117,7 +117,7 @@ void sub_144ecb320(void *a1, uint8_t a2, uint8_t a3, struct s_144ecb320_3 *a4)
         *(ptr_u *)&local_470[24] = v5;
         v6 = a4->f0x0_64;
         v7 = a4->f0x8_64;
-        if (v6 == 0) {
+        if (__builtin_expect(!!(v6 == 0), 0)) {
             ((fn_t)v7)(local_490, local_470, v4);
             v8 = (uint64_t)local_490;
         } else if (v7 != (uint64_t)sub_145f058d0) {
@@ -141,7 +141,7 @@ void sub_144ecb320(void *a1, uint8_t a2, uint8_t a3, struct s_144ecb320_3 *a4)
             v10 = *(ptr_u *)&local_470[24];
             v11 = v10->f0x78_32;
             v12 = (void *)v10->f0x80_64;
-            if (v11 == 0) {
+            if (__builtin_expect(!!(v11 == 0), 1)) {
                 v13 = 0;
             } else {
                 v14 = v12;
@@ -205,7 +205,7 @@ void sub_144ecb320(void *a1, uint8_t a2, uint8_t a3, struct s_144ecb320_3 *a4)
     L_b26:
         v25 = *(uint64_u *)&local_450[8];
         *(uint32_u *)&local_450[4] = 0;
-        if ((uint64_t)local_440 != v25 && v25 != 0) {
+        if (__builtin_expect(!!((uint64_t)local_440 != v25 && v25 != 0), 1)) {
             sub_144d9c130(v25);
         }
         return;
@@ -227,8 +227,8 @@ void sub_144ecb590(struct s_144ecb590_0 *a1)
     uint64_t local_58;
     uint64_t local_50;
 
-    v1 = a1->f0x0_32;
     v2 = (void *)a1->f0x8_64;
+    v1 = a1->f0x0_32;
     if (v1 == 0) {
         v3 = 0;
     } else {
@@ -256,8 +256,8 @@ void sub_144ecb590(struct s_144ecb590_0 *a1)
             v10 = v5;
             local_58 = v10;
             v11 = v5 != (uint32_t)v6;
-            if (v11 || v5 != 0) {
-                if (v11) {
+            if (__builtin_expect(!!(v11 || v5 != 0), 0)) {
+                if (__builtin_expect(!!(v11), 0)) {
                     v12 = v7;
                     goto L_b20;
                 }
@@ -313,7 +313,7 @@ void sub_144ecb590(struct s_144ecb590_0 *a1)
                             if (!v24) {
                                 v25 = (void *)(v18 + ((uint64_t)((uint32_t)((v21 + 16) >> 4) & v19) << 4));
                                 v26 = *(uint64_u *)v25;
-                                if (v26 != 0) {
+                                if (__builtin_expect(!!(v26 != 0), 0)) {
                                     v27 = v16;
                                     for (;;) {
                                         v28 = v27 - 1;
@@ -365,7 +365,7 @@ void class_1465b8750__vf19(struct class_1465b8750 *self)
     sub_144ecb590((void *)self + 16);
     v1 = self->f0x10_32;
     v2 = (void *)self->f0x18_64;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         v3 = 0;
     } else {
         v4 = v2;
@@ -378,7 +378,7 @@ void class_1465b8750__vf19(struct class_1465b8750 *self)
             v4 = v4 + 16;
         }
     }
-    if ((uint32_t)v3 == v1) {
+    if (__builtin_expect(!!((uint32_t)v3 == v1), 0)) {
         return;
     }
     for (;;) {

@@ -14,9 +14,9 @@ void class_14668ae50::vf12(struct s_140003340_34 *a2, struct s_140005030_32 *a3)
 
     v1 = this->f0x18_32;
     v2 = a2->f0x10_32;
-    v3 = a3->f0x0_32;
     v4 = a3->f0x4_32;
-    if (v4 == v3) {
+    v3 = a3->f0x0_32;
+    if (__builtin_expect(!!(v4 == v3), 0)) {
         v5 = v4;
         v6 = v2;
         v7 = v1;
@@ -27,7 +27,7 @@ void class_14668ae50::vf12(struct s_140003340_34 *a2, struct s_140005030_32 *a3)
             v6 = v2;
             v7 = v1;
         } else {
-            if (v2 != v1) {
+            if (__builtin_expect(!!(v2 != v1), 0)) {
                 v8 = v8 ^ u128(0x8000000080000000, 0x8000000080000000);
             }
             v9 = v4 + 1;
@@ -43,7 +43,7 @@ void class_14668ae50::vf12(struct s_140003340_34 *a2, struct s_140005030_32 *a3)
     }
     v10 = *(uint128_t *)(((char *)((void *)this)) + 272);
     if ((uint8_t)sub_1405e17c0(v6 != v7, ((struct s_140003a10_33 *)(((char *)((void *)this)) + 72))) != 0) {
-        if (v6 != v7) {
+        if (__builtin_expect(!!(v6 != v7), 0)) {
             v10 = v10 ^ u128(0x8000000080000000, 0x8000000080000000);
         }
         a3->f0x4_32 = v5 + 1;

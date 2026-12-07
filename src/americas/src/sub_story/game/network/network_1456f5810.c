@@ -8,7 +8,7 @@ void sub_1456f5810(struct class_14654ceb0 *a1)
 {
     void *v1;
 
-    if (a1->f0x60_32 != 1) {
+    if (__builtin_expect(!!(a1->f0x60_32 != 1), 0)) {
         a1->f0x64_32 = 0;
         a1->f0x60_32 = 0;
         v1 = (void *)sub_1456f5a10();

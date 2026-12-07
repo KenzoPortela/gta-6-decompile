@@ -7,7 +7,7 @@
 struct s_143cafdf0_0 *sub_143989710(struct s_143989710_0 *a1)
 {
     struct s_143cafdf0_0 *v1;
-    uint32_t v2;
+    int32_t v2;
     uint128_t local_18;
 
     v1 = (struct s_143cafdf0_0 *)sub_144e63d10(*(uint32_u *)(a1->f0x0_64 + 156));

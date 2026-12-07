@@ -14,14 +14,14 @@ struct s_14554bee0_0 *sub_14554bee0(struct s_14554bee0_0 *a1, struct s_14554bee0
     if ((void *)a1 == a2) {
         return a1;
     }
-    v1 = a1->f0x8_16;
     v2 = a2->f0x8_16;
-    if (v1 == v2 || a1->f0xa_16 == 0) {
+    v1 = a1->f0x8_16;
+    if (__builtin_expect(!!(v1 == v2 || a1->f0xa_16 == 0), 0)) {
         v3 = v1;
         v4 = v2;
     } else {
         v5 = a1->f0x0_64;
-        if (v5 == 0) {
+        if (__builtin_expect(!!(v5 == 0), 1)) {
             v3 = v1;
             v4 = v2;
         } else {
@@ -30,12 +30,12 @@ struct s_14554bee0_0 *sub_14554bee0(struct s_14554bee0_0 *a1, struct s_14554bee0
             v4 = a2->f0x8_16;
         }
     }
-    if (v3 == v4) {
+    if (__builtin_expect(!!(v3 == v4), 0)) {
         v6 = a1->f0x0_64;
     } else {
         a1->f0x8_16 = v4;
         a1->f0xa_16 = v4;
-        if (v4 == 0) {
+        if (__builtin_expect(!!(v4 == 0), 0)) {
             a1->f0x0_64 = 0;
             return a1;
         }

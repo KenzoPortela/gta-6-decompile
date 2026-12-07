@@ -23,8 +23,8 @@ struct class_146535670 *class_146535670::ctor()
     this->f0x18_64 = 0;
     this->f0x28_64 = 0;
     *(uint128_t *)(((char *)((void *)this)) + 64) = 0;
-    this->f0x38_64 = (uint64_t)&g_14637af58;
     this->f0x50_64 = (uint64_t)&g_1492ab460;
+    this->f0x38_64 = (uint64_t)&g_14637af58;
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();
         v2 = *(uint64_u *)v1;

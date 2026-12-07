@@ -12,7 +12,7 @@ struct class_14667cc00 *class_14667cc00::ctor(struct s_140032130_34 *a2)
     struct class_14667cc00 *self = this;
     uint16_t v1;
     bool v2;
-    uint64_t v3, v6, v8, v10, v15, v16, v18;
+    int64_t v3, v6, v8, v10, v15, v16, v18;
     void *v4, *v13, *v17;
     uint32_t v5, v7, v11, v12, v14;
     struct s_1447ee9c0_32 *v9;

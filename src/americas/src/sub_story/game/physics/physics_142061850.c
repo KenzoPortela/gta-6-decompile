@@ -6,7 +6,7 @@
 
 int32_t sub_142061850(struct s_142061850_0 *a1, struct s_142061850_1 *a2)
 {
-    uint32_t v1, v6, v7, v9, v10, v11, v12, v13, v14, v15, v17, v27;
+    int32_t v1, v6, v7, v9, v10, v11, v12, v13, v14, v15, v17, v27;
     void *v2, *v19, *v20, *v26;
     uint64_t v3, v4, v8, v16, v18, v21, v22, v23, v24, v25;
     struct s_142061850_32 *v5;
@@ -21,7 +21,7 @@ int32_t sub_142061850(struct s_142061850_0 *a1, struct s_142061850_1 *a2)
     do {
         v5 = *(ptr_u *)((void *)a2 + v4 + 8);
         v6 = a1->f0x0_32;
-        if (v6 != 0) {
+        if (__builtin_expect(!!(v6 != 0), 0)) {
             if (v6 != v5->f0x48_32) {
                 return 0;
             }
@@ -49,7 +49,7 @@ int32_t sub_142061850(struct s_142061850_0 *a1, struct s_142061850_1 *a2)
     v12 = a2->f0x4_32;
     if (((v10 != 0) & (v11 == 16)) == 0) {
         v13 = a2->f0x0_32;
-        if (v12 == 0 || v13 != 16) {
+        if (__builtin_expect(!!(v12 == 0 || v13 != 16), 0)) {
             a1->f0x10_32 = v13;
             a2->f0x0_32 = v11;
             v14 = v12;
@@ -57,7 +57,7 @@ int32_t sub_142061850(struct s_142061850_0 *a1, struct s_142061850_1 *a2)
             goto L_b16;
         }
     }
-    if (v10 > v12) {
+    if (__builtin_expect(!!(v10 > v12), 0)) {
         v16 = (uint64_t)v12 << 3;
         memcpy(v2 + v16, (void *)a1 + v16 + 24, (v10 - (uint64_t)v12) << 3);
         v17 = v12;
@@ -68,7 +68,7 @@ int32_t sub_142061850(struct s_142061850_0 *a1, struct s_142061850_1 *a2)
         v19 = (void *)a1 + v18 + 24;
         v20 = v2 + v18;
         v21 = v12 - (uint64_t)v10;
-        if (v21 != 1) {
+        if (__builtin_expect(!!(v21 != 1), 0)) {
             if (v21 != 2) {
                 memcpy(v19, v20, v21 << 3);
                 v17 = v10;
@@ -88,8 +88,8 @@ int32_t sub_142061850(struct s_142061850_0 *a1, struct s_142061850_1 *a2)
             v24 = (uint64_t)a1 + v23 + 24;
             v25 = *(uint64_u *)v24;
             v26 = v2 + v23;
-            *(uint64_u *)v24 = *(uint64_u *)v26;
             *(uint64_u *)v26 = v25;
+            *(uint64_u *)v24 = *(uint64_u *)v26;
             v22 = v22 + 1;
             if (v17 == v22) break;
         }

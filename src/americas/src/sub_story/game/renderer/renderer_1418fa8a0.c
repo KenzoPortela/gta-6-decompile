@@ -48,7 +48,7 @@ uint64_t sub_1418fa8d0(uint32_t a1)
         v6 = (void *)v1 + (uint64_t)v5 * 400;
         v7 = *(uint128_t *)v6;
         v8 = movemask8x16(v_eq8x16(v7, u128(0x4444444444444444, 0x4444444444444444)));
-        if (v8 != 0) {
+        if (__builtin_expect(!!(v8 != 0), 0)) {
             v9 = v6 + 16;
             v10 = (uint16_t)v8;
             for (;;) {
@@ -95,8 +95,8 @@ int32_t sub_1418fa9b0(struct s_1418fa9b0_0 *a1)
     sub_1415642d0((void *)a1 + 32, local_58, (void *)a1 + 56);
     v2 = *(uint32_u *)&local_58[12];
     if (*(uint8_t *)&local_58[16] == 0) {
-        v3 = v2 >> 4;
         v4 = v2 & 0xf;
+        v3 = v2 >> 4;
         v5 = *(ptr_u *)local_58;
     } else {
         v5 = *(ptr_u *)local_58;

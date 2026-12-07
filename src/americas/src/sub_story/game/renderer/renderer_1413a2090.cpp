@@ -64,7 +64,7 @@ void class_146706dd0::sub_1413a2110(uint8_t a2)
         v4 = v1;
     }
     this->f0x194_32 = v4 & 0xfffffc7f;
-    if (this->f0x1d0_32 != 0x1ffff) {
+    if (__builtin_expect(!!(this->f0x1d0_32 != 0x1ffff), 0)) {
         sub_141307ff0(((char *)((void *)this)) + 464); return;
     }
     return;

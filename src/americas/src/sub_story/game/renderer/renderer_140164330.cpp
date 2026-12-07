@@ -43,19 +43,19 @@ struct class_1463b72c0 *class_1463b72c0::deleting_dtor(uint32_t a2)
     }
     this->f0x4e8_32 = 0;
     this->f0x4f0_64 = 0;
-    if (this->f0x4e2_16 != 0) {
+    if (__builtin_expect(!!(this->f0x4e2_16 != 0), 0)) {
         v7 = this->f0x4d8_64;
         if (v7 != 0) {
             sub_144d9c130(v7);
         }
     }
-    if (this->f0x46a_16 != 0) {
+    if (__builtin_expect(!!(this->f0x46a_16 != 0), 0)) {
         v8 = this->f0x460_64;
         if (v8 != 0) {
             sub_144d9c130(v8);
         }
     }
-    if (this->f0x45a_16 != 0) {
+    if (__builtin_expect(!!(this->f0x45a_16 != 0), 0)) {
         v9 = this->f0x450_64;
         if (v9 != 0) {
             sub_144d9c130(v9);

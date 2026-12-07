@@ -15,7 +15,7 @@ void sub_1459ba9b0(void)
 {
     uint32_t v1, v2, v3;
     struct s_145543660_0 *v4;
-    int32_t v5, v9, v10;
+    uint32_t v5, v9, v10;
     void *v6, *v11;
     uint64_t v7;
     struct s_1459ba9b0_32 *v8;
@@ -25,7 +25,7 @@ void sub_1459ba9b0(void)
 
     sub_141ca7840(&local_1c, *(uint64_u *)&g_14ab464c0);
     v1 = local_1c;
-    if ((~v1 & 0x3fffff) == 0) {
+    if (__builtin_expect(!!((~v1 & 0x3fffff) == 0), 0)) {
         sub_141c82b20(0xffff);
         sub_141ca7840(&local_20, *(uint64_u *)&g_14ab464c0);
         v2 = local_20;

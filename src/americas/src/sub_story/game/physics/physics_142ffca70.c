@@ -16,8 +16,8 @@ int8_t sub_142ffca70(struct s_142ffca70_0 *a1, void *a2, void *a3, void *a4, uin
         if (a1->f0x48_f32 > 0.0f) {
             v1 = (void *)a5;
             sub_144fa06a0(a1, &local_98);
-            *(uint128_t *)a4 = local_98;
             v2 = a1->f0x4c_32;
+            *(uint128_t *)a4 = local_98;
             v3 = (uint128_t)as_u32(a1->f0x4c_f32 * 0.63661975f);
             v4 = v_shuffle32x4(v3, v3, 0, 0, 0, 0);
             v5 = (v4 & u128(0x8000000080000000, 0x8000000080000000)) | u128(0x3f0000003f000000, 0x3f0000003f000000);

@@ -31,8 +31,8 @@ void sub_14290aa20(uint128_t a1, float a2, struct s_14290aa20_2 *a3)
         sub_1455db994();
     }
     v1 = (float)*(int32_u *)&g_1499fecfc;
-    v2 = *(ptr_u *)*(uint64_t __seg_gs *)0x58;
     *(uint64_u *)&local_88[68] = 0;
+    v2 = *(ptr_u *)*(uint64_t __seg_gs *)0x58;
     *(uint32_u *)&local_88[76] = 0;
     *(uint32_u *)local_88 = a1;
     *(float_u *)&local_88[4] = a2;
@@ -60,8 +60,8 @@ void sub_14290aa20(uint128_t a1, float a2, struct s_14290aa20_2 *a3)
         v6 = 0;
     }
     *(uint32_u *)&local_88[60] = v6;
-    v7 = *(uint16_u *)&g_149164e3a;
     *(uint32_u *)&local_88[64] = a3->f0x28_32;
+    v7 = *(uint16_u *)&g_149164e3a;
     if (v7 != 0) {
         v8 = (uint32_t)v7 >> 2;
         sub_144da8e20(v3, v7, sub_144e3d460(v3, v7, local_88, 80));

@@ -58,7 +58,7 @@ struct s_1403d2b00_16 *sub_1403d2b00(struct s_1403d2b00_0 *a1)
 {
     struct s_1403d2b00_16 *v1;
     bool v2;
-    uint32_t v3, v4, v6, v14, v17;
+    int32_t v3, v4, v6, v14, v17;
     uint64_t v5, v8, v9, v12, v15, v16;
     void *v7, *v10, *v11;
     struct s_1403d2b00_33 *v13;
@@ -69,7 +69,7 @@ struct s_1403d2b00_16 *sub_1403d2b00(struct s_1403d2b00_0 *a1)
         sub_14521d3d0(v1, *(uint64_u *)(a1->f0x18_64 + 136), 0, 0, 1);
     }
     v3 = a1->f0x24_32;
-    if (v3 == a1->f0x20_32) {
+    if (__builtin_expect(!!(v3 == a1->f0x20_32), 0)) {
         v4 = v3 + 4;
         v5 = sub_144d9c140(8, (uint64_t)v4 << 3);
         v6 = a1->f0x24_32;

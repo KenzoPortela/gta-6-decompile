@@ -13,7 +13,7 @@ void sub_145ef4d80(struct s_145ef4d80_0 *a1, uint64_t a2)
     v256_t v5, v6, v9, v13, v14, v15, v16, v17, v19;
     uint128_t v18;
 
-    if (a1->f0x4_32 < (uint32_t)a2) {
+    if (__builtin_expect(!!(a1->f0x4_32 < (uint32_t)a2), 0)) {
         if (a1->f0x0_32 >= (uint32_t)a2) {
             v1 = (void *)a1->f0x8_64;
         } else {

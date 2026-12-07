@@ -14,7 +14,7 @@ void sub_140091540(struct s_140091540_0 *a1, uint32_t a2)
     v2 = a1->f0x4_32;
     if (v2 != 0) {
         v3 = (void *)a1->f0x8_64;
-        if (v2 != 1) {
+        if (__builtin_expect(!!(v2 != 1), 0)) {
             if (v2 != 2) {
                 memcpy(v1, v3, (uint64_t)v2 << 2);
             } else {

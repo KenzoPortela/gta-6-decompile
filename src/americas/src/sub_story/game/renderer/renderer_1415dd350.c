@@ -7,7 +7,7 @@ void sub_1415dd350(uint32_t a1)
 {
     uint64_t v1;
 
-    if (a1 == 2) {
+    if (__builtin_expect(!!(a1 == 2), 0)) {
         v1 = 0;
         do {
             sub_140a29530(&g_1492c7120, (void *)&g_1492b6120 + v1);

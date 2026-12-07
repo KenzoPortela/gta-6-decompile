@@ -69,7 +69,7 @@ void sub_14497df60(struct s_14497df60_0 *a1)
         do {
             v10 = *(uint32_u *)v1;
             *(uint64_u *)&local_aa8[48] = v10;
-            if (v10 - 5 <= 0xfffffffb) {
+            if (__builtin_expect(!!(v10 - 5 <= 0xfffffffb), 1)) {
                 v11 = (void *)a1->f0x0_64;
                 v12 = *(uint64_u *)&local_aa8[48];
                 *(uint32_u *)(v11 + 40) = 26;
@@ -183,22 +183,7 @@ void sub_14497df60(struct s_14497df60_0 *a1)
                     }
                     if (v43 > *(int32_u *)&local_aa8[44]) goto continue_b55;
                     if (v25 == 0) {
-                        if (v26 != v39) {
-                            v2 = v2 + *(uint64_u *)&local_aa8[56];
-                            v46 = 0;
-                            do {
-                                v47 = v2 + (v46 << 2);
-                                if (*(int32_u *)v47 >= 0) {
-                                    v48 = (void *)a1->f0x0_64;
-                                    v49 = *(uint64_u *)&local_aa8[32];
-                                    *(uint32_u *)(v48 + 40) = 17;
-                                    *(uint32_u *)(v48 + 44) = v49;
-                                    VCALL(a1, 0)(a1);
-                                }
-                                *(uint32_u *)v47 = v26;
-                                v46 = v46 + 1;
-                            } while (v41 != (uint32_t)v46);
-                        } else {
+                        if (!(v26 != v39)) {
                             v2 = v2 + *(uint64_u *)&local_aa8[56];
                             v50 = 0;
                             do {
@@ -213,6 +198,21 @@ void sub_14497df60(struct s_14497df60_0 *a1)
                                 *(uint32_u *)v51 = v26;
                                 v50 = v50 + 1;
                             } while (v41 != (uint32_t)v50);
+                        } else {
+                            v2 = v2 + *(uint64_u *)&local_aa8[56];
+                            v46 = 0;
+                            do {
+                                v47 = v2 + (v46 << 2);
+                                if (*(int32_u *)v51 >= 1) {
+                                    v48 = (void *)a1->f0x0_64;
+                                    v49 = *(uint64_u *)&local_aa8[32];
+                                    *(uint32_u *)(v48 + 40) = 17;
+                                    *(uint32_u *)(v48 + 44) = v49;
+                                    VCALL(a1, 0)(a1);
+                                }
+                                *(uint32_u *)v47 = v26;
+                                v46 = v46 + 1;
+                            } while (v41 != (uint32_t)v46);
                         }
                     } else {
                         v2 = v2 + *(uint64_u *)&local_aa8[56];

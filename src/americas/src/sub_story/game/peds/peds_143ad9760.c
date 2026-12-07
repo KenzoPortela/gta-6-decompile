@@ -14,8 +14,8 @@ void sub_143ad9760(struct s_143ad9760_0 *a1, uint32_t a2)
         a1->f0x0_32 = a2;
         return;
     }
-    v2 = a1->f0x8_32;
     v3 = (void *)a1->f0x10_64;
+    v2 = a1->f0x8_32;
     v4 = a1->f0x0_32;
     v5 = v2 + v1;
     v6 = v3 + ((uint64_t)v2 << 1);

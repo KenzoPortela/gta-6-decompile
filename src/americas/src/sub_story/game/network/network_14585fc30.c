@@ -21,7 +21,7 @@ void sub_14585fc30(struct class_146698380 *a1)
     }
     a1->f0x1e0_8 = 1;
     v2 = (struct s_14585fc30_33 *)sub_1415fd060(a1, 1, 0);
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 1)) {
         return;
     }
     v3 = v2->f0x20_f32;

@@ -34,7 +34,7 @@ void *sub_143e45560(uint32_t a1, uint32_t a2, uint64_t a3, uint64_t a4)
         v13 = v4 + (uint64_t)v12 * 272;
         v14 = *(uint128_t *)v13;
         v15 = movemask8x16(v_eq8x16(v14, v_shuffle8x16(v10, v10, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
-        if (v15 != 0) {
+        if (__builtin_expect(!!(v15 != 0), 0)) {
             v16 = v13 + 16;
             v17 = (uint16_t)v15;
             for (;;) {
@@ -66,7 +66,7 @@ break_143e45669:
         v30 = v4 + (uint64_t)v29 * 272;
         v31 = *(uint128_t *)v30;
         v32 = movemask8x16(v_eq8x16(v31, v_shuffle8x16(v27, v27, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
-        if (v32 != 0) {
+        if (__builtin_expect(!!(v32 != 0), 0)) {
             v33 = v30 + 16;
             v34 = (uint16_t)v32;
             for (;;) {
@@ -98,7 +98,7 @@ break_143e45738:
         v46 = v4 + (uint64_t)v45 * 272;
         v47 = *(uint128_t *)v46;
         v48 = movemask8x16(v_eq8x16(v47, v_shuffle8x16(v43, v43, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
-        if (v48 != 0) {
+        if (__builtin_expect(!!(v48 != 0), 0)) {
             v49 = v46 + 16;
             v50 = (uint16_t)v48;
             for (;;) {
@@ -130,7 +130,7 @@ break_143e4580f:
         v62 = v4 + (uint64_t)v61 * 272;
         v63 = *(uint128_t *)v62;
         v64 = movemask8x16(v_eq8x16(v63, v_shuffle8x16(v59, v59, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
-        if (v64 != 0) {
+        if (__builtin_expect(!!(v64 != 0), 0)) {
             v65 = v62 + 16;
             v66 = (uint16_t)v64;
             for (;;) {
@@ -161,12 +161,12 @@ break_143e458e2:
         v77 = v4 + (uint64_t)v76 * 272;
         v78 = *(uint128_t *)v77;
         v79 = movemask8x16(v_eq8x16(v78, v_shuffle8x16(v74, v74, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
-        if (v79 != 0) {
+        if (__builtin_expect(!!(v79 != 0), 0)) {
             v80 = v77 + 16;
             v81 = (uint16_t)v79;
             for (;;) {
                 v82 = ctz32(v81);
-                if (*(uint64_u *)(v80 + (v82 << 4)) == v70) {
+                if (__builtin_expect(!!(*(uint64_u *)(v80 + (v82 << 4)) == v70), 0)) {
                     v3 = v82 | (v76 << 4);
                     v5 = v3 == -1;
                     return (void *)(v5 ? 0 : (v5 ? 0 : ((v3 & 0xf) << 4) + ((uint64_t)(v3 >> 4) * 272 + (uint64_t)v4) + 16) + 8);

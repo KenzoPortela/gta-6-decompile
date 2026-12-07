@@ -13,7 +13,7 @@ int8_t class_14652d380::vf4(struct s_1400095e0_32 *a2)
     int32_t v10;
 
     v1 = this->f0x14_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         return 0;
     }
     v2 = (void *)this->f0x18_64;
@@ -27,13 +27,13 @@ int8_t class_14652d380::vf4(struct s_1400095e0_32 *a2)
         if (v8 != 0) {
             v9 = sub_143b56eb0(v3, v4, v8);
             *(uint64_u *)(((char *)(v7)) + 16) = v9;
-            if (v9 == 0) {
+            if (__builtin_expect(!!(v9 == 0), 0)) {
                 return 0;
             }
         }
         v10 = *(uint32_u *)(((char *)(v7)) + 4);
         v11 = ((char *)(v7)) + 8;
-        if (*(int32_u *)v11 < v10) {
+        if (__builtin_expect(!!(*(int32_u *)v11 < v10), 0)) {
             *(uint32_u *)v11 = v10;
         }
         v6 = v6 + 24;

@@ -27,7 +27,7 @@ struct s_1408e0960_0 *sub_1408e0960(struct s_1408e0960_0 *a1, struct s_1408e0960
     }
     v2 = a2->f0x84_32;
     v3 = a2->f0x80_32;
-    if (((v3 > 5) | (v2 == 0)) == 0) {
+    if (__builtin_expect(!!(((v3 > 5) | (v2 == 0)) == 0), 0)) {
         if (v2 != 1) {
             v4 = (uint64_t)v2 << 3;
             memcpy(local_58, (void *)a2 + 136, v4);

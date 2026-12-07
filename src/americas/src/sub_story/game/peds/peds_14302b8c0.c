@@ -23,7 +23,7 @@ uint64_t sub_14302b8c0(struct s_14302b8c0_0 *a1)
         return (uint64_t)v1;
     }
     v3 = sub_144da28f0(v2->f0x9c_32);
-    if ((uint8_t)v3 != 0) {
+    if (__builtin_expect(!!((uint8_t)v3 != 0), 0)) {
         v1 = (struct s_14302b8c0_33 *)v3;
     } else {
         v4 = v1->f0x180_32;

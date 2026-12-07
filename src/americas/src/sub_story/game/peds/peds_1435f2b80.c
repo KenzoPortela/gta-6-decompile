@@ -8,7 +8,7 @@ void *sub_1435f2b80(void *a1)
 {
     void *v1, *v5;
     uint128_t v2, v6, v7, v8, v9;
-    int32_t v3;
+    uint32_t v3;
     uint64_t v4;
     uint8_t v10;
 
@@ -26,12 +26,12 @@ void *sub_1435f2b80(void *a1)
         v9 = v_fadd32x4(v_shuffle32x4(v8, v8, 0, 2, 4, 6), v_shuffle32x4(v8, v8, 1, 3, 5, 7));
         v10 = (uint8_t)((uint32_t)v_fcmp_olt32x4(v9, 0x451c4000) & (uint32_t)v_fcmp_olt32x4(v9, v2)) & 1;
         v3 = v10 != 0 ? (uint32_t)v4 : (uint32_t)v3;
-        if (v10 != 0) {
+        if (__builtin_expect(!!(v10 != 0), 0)) {
             v2 = v9;
         }
     continue_b6:
-        v1 = v1 + 3184;
         v4 = v4 + 1;
+        v1 = v1 + 3184;
     } while (v4 != 128);
     return (void *)(uint64_t)(v3 != -1 ? (int64_t)v3 * 3184 + 5538070592 : 0);
 }

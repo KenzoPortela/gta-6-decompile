@@ -14,7 +14,7 @@ __regs_t sub_141cd70a0(void)
 
     v1 = *(uint8_t *)&g_147453f08;
     v2 = (rax & 0xffffffffffffff00) | v1;
-    if ((v1 & 1) == 0) {
+    if (__builtin_expect(!!((v1 & 1) == 0), 0)) {
         *(uint8_t *)&g_147453f08 = 1;
         *(uint8_t *)&g_147453f09 = 1;
         sub_144ec8b40();

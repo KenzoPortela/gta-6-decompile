@@ -9,7 +9,7 @@ void sub_14546e580(struct s_14546e580_0 *a1)
     void *v1;
     uint64_t v2, v3, v4;
 
-    if (a1->f0x0_8 != 1) {
+    if (__builtin_expect(!!(a1->f0x0_8 != 1), 1)) {
         return;
     }
     sub_144e71130(a1->f0x20_32);

@@ -44,7 +44,7 @@ void sub_142962910(struct s_142962910_0 *a1, uint8_t a2)
         return;
     }
     v8 = (struct s_142962910_33 *)sub_1453c0100(*(uint32_u *)(v7 + v3 * v2->f0x8_32 + 156));
-    if (v8 == NULL) {
+    if (__builtin_expect(!!(v8 == NULL), 1)) {
         return;
     }
     v9 = (struct s_145e6dd30_0 *)v8->f0x18_64;

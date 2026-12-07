@@ -12,7 +12,7 @@ int32_t sub_142008290(struct s_142008290_0 *a1)
     void *v2;
     uint64_t v3, v4, v5;
 
-    if (a1->f0x118_32 == 4) {
+    if (__builtin_expect(!!(a1->f0x118_32 == 4), 0)) {
         v1 = (rbx & 0xffffffffffffff00) | (uint8_t)(a1->f0x116_16 != 0);
         sub_144e71130(a1->f0x110_32);
         a1->f0x116_16 = 0;

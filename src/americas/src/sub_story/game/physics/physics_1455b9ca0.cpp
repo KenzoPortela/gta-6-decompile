@@ -16,7 +16,7 @@ void class_1463cdb10::dtor()
     this->vt = ((struct class_1463cdb10_vtbl *)((void *)&g_1463cdb10));
     v1 = (void *)this->f0x148_64;
     v2 = this->f0x144_32;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         v3 = (uint64_t)v2 << 3;
         v4 = 0;
         do {
@@ -29,14 +29,14 @@ void class_1463cdb10::dtor()
         v1 = (void *)this->f0x148_64;
     }
     this->f0x144_32 = 0;
-    if ((uint64_t)this + 336 != (uint64_t)v1 && v1 != NULL) {
+    if (__builtin_expect(!!((uint64_t)this + 336 != (uint64_t)v1 && v1 != NULL), 0)) {
         sub_144d9c130(((uint64_t)(v1)));
     }
     this->f0x140_32 = 4;
     this->f0x148_64 = 0;
     v6 = (void *)this->f0x20_64;
     v7 = this->f0x10_32;
-    if (v7 != 0) {
+    if (__builtin_expect(!!(v7 != 0), 0)) {
         v8 = (uint64_t)v7 * 272 + (uint64_t)v6;
         v9 = ((char *)(v6)) + 24;
         do {
@@ -49,7 +49,7 @@ void class_1463cdb10::dtor()
                 v13 = ((struct s_1400189b0_35 *)(*(ptr_u *)v11));
                 if (v13 == NULL) goto continue_b6;
                 v14 = atomic_add32((uint64_t)&v13->f0x10_32, 0xffffffff);
-                if (v14 == 1) {
+                if (__builtin_expect(!!(v14 == 1), 0)) {
                     VCALL(v13, 0)(v13, 1);
                 }
             continue_b6:

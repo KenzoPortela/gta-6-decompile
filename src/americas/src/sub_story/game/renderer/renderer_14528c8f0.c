@@ -9,7 +9,7 @@ void sub_14528c8f0(struct s_145079060_0 *a1, uint64_t a2, void *a3)
 {
     uint128_t local_18;
 
-    if (a2 != 0) {
+    if (__builtin_expect(!!(a2 != 0), 0)) {
         sub_145079060(a1, a2); return;
     }
     local_18 = *(uint128_t *)a3;

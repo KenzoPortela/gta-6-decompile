@@ -7,7 +7,7 @@
 
 void sub_14256f520(uint64_t a1, struct s_14256f520_1 *a2)
 {
-    if (a2 != NULL) {
+    if (__builtin_expect(!!(a2 != NULL), 0)) {
         sub_145a76bc0(a2);
         sub_145a76ba0((void *)a2 + 88);
         a2->f0x70_64 = 0;

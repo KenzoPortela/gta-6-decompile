@@ -40,7 +40,7 @@ int32_t sub_140c3ab50(struct s_140c3ab50_0 *a1, void *a2)
         v6 = 0x3d4ccccd;
     }
     v7 = *(uint32_u *)&g_149162c68;
-    if (a1->f0x1a_8 != 0) {
+    if (__builtin_expect(!!(a1->f0x1a_8 != 0), 1)) {
         v8 = 0;
     } else {
         v8 = 0x3f800000;

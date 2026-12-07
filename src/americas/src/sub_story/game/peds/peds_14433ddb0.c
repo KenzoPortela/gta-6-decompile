@@ -13,7 +13,7 @@ int8_t sub_14433ddb0(uint32_t a1)
 
     v1 = sub_144ef6280(a1);
     v2 = (struct s_14433ddb0_32 *)sub_144fa1860(a1);
-    if (((v2 == NULL) | (v1 == 0)) != 0) {
+    if (__builtin_expect(!!(((v2 == NULL) | (v1 == 0)) != 0), 0)) {
         v3 = 0;
     } else {
         v3 = 1;

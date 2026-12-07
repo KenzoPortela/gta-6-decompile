@@ -24,10 +24,7 @@ int8_t class_146613f70::vf4(struct s_14004dc20_0 *a2)
         return 0;
     }
     v3 = v1->f0x30_8;
-    if (v3 == 2) {
-        VCALL(v1, 142)(v1, &local_68, 0);
-        v4 = local_68;
-    } else {
+    if (!(v3 == 2)) {
         if (v3 != 3) {
             return 0;
         }
@@ -37,6 +34,9 @@ int8_t class_146613f70::vf4(struct s_14004dc20_0 *a2)
         v8 = v_fadd32x4(v_shuffle32x4(v7, v7, 0, 2, 4, 6), v_shuffle32x4(v7, v7, 1, 3, 5, 7));
         v9 = rsqrtps(v8);
         v4 = v_fmul32x4(v_fmuladd32x4(v_fmuladd32x4(v_fmul32x4(v_fmul32x4(v9, v9), v8), u128(0xbf000000bf000000, 0xbf000000bf000000), u128(0x3f0000003f000000, 0x3f0000003f000000)), v9, v9), v5);
+    } else {
+        VCALL(v1, 142)(v1, &local_68, 0);
+        v4 = local_68;
     }
     local_48 = *(uint128_t *)(v2 + 112);
     sub_144dc3790(&local_48, &local_68);

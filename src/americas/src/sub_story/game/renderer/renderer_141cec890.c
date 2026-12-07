@@ -17,7 +17,7 @@ void sub_141cec890(struct s_141cec890_0 *a1, struct s_141cec890_1 *a2, uint8_t a
     a2->f0x4_32 = 0;
     v1 = sub_144eb37f0(a1);
     v2 = a1->f0x2_8;
-    if (v2 < 0) {
+    if (__builtin_expect(!!(v2 < 0), 1)) {
         return;
     }
     v3 = *(ptr_u *)&g_14abb6918;
@@ -44,7 +44,7 @@ void sub_141cec890(struct s_141cec890_0 *a1, struct s_141cec890_1 *a2, uint8_t a
             }
         continue_b10:
             v5 = v5 + 1;
-            if (v4 == v5) {
+            if (__builtin_expect(!!(v4 == v5), 1)) {
                 return;
             }
         }
@@ -69,7 +69,7 @@ void sub_141cec890(struct s_141cec890_0 *a1, struct s_141cec890_1 *a2, uint8_t a
                 }
             }
             v14 = v14 + 1;
-            if (v4 == v14) {
+            if (__builtin_expect(!!(v4 == v14), 1)) {
                 return;
             }
         }

@@ -20,7 +20,7 @@ void class_14667a918::dtor()
 
     this->vt = ((struct class_14667a918_vtbl *)((void *)&g_14667a918));
     this->sub_1403c90d0();
-    if (this->f0x22_16 != 0) {
+    if (__builtin_expect(!!(this->f0x22_16 != 0), 0)) {
         v1 = this->f0x18_64;
         if (v1 != 0) {
             sub_144d9c130(v1);
@@ -36,7 +36,7 @@ void class_14667a918::sub_1403c90d0()
     uint64_t v4;
 
     v1 = (int8_t)this->f0x17_8 < 0;
-    if (v1 || this->f0x12_16 != 0) {
+    if (__builtin_expect(!!(v1 || this->f0x12_16 != 0), 0)) {
         if (v1) {
             this->f0x17_8 = 128;
             v2 = ((char *)((void *)this)) + 8;

@@ -15,7 +15,7 @@ void *sub_1403cb4c0(uint32_t a1)
 {
     void *v1;
 
-    if (a1 > 10) {
+    if (__builtin_expect(!!(a1 > 10), 0)) {
         return NULL;
     }
     switch ((uint64_t)a1) {

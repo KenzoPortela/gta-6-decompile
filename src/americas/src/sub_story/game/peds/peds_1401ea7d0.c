@@ -13,7 +13,7 @@ int8_t sub_1401ea7d0(struct s_1401ea7d0_0 *a1, uint32_t a2)
     void *v3, *v5, *v9, *v10, *v19, *v20;
     uint16_t v4;
     struct s_1401ea7d0_32 *v7;
-    int32_t v8;
+    uint32_t v8;
     uint32_t v13, v14, v16, v18, v23;
     struct s_1401ea7d0_33 *v15;
     struct s_1401ea7d0_34 *v17;
@@ -25,7 +25,7 @@ int8_t sub_1401ea7d0(struct s_1401ea7d0_0 *a1, uint32_t a2)
     }
     v3 = (void *)a1->f0x290_64;
     v4 = a1->f0x298_16;
-    if (v4 == 0) {
+    if (__builtin_expect(!!(v4 == 0), 0)) {
         v5 = v3;
     } else {
         v5 = v3;
@@ -36,7 +36,7 @@ int8_t sub_1401ea7d0(struct s_1401ea7d0_0 *a1, uint32_t a2)
             v6 = v6 - 4;
         }
     }
-    if ((uint64_t)v5 != (uint64_t)v3 + ((uint64_t)v4 << 2)) {
+    if (__builtin_expect(!!((uint64_t)v5 != (uint64_t)v3 + ((uint64_t)v4 << 2)), 0)) {
         return v2;
     }
 L_1401ea82a:
@@ -49,8 +49,8 @@ L_1401ea82a:
         if (v8 < 0) {
             return 0;
         }
-        v9 = (void *)v7->f0x18_64;
         v10 = *(ptr_u *)&g_14ab83ec0;
+        v9 = (void *)v7->f0x18_64;
         v11 = 0;
         v12 = (uint32_t)v8;
         do {

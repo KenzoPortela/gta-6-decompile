@@ -21,7 +21,7 @@ int8_t class_146600a10::vf4(struct s_14004dc20_0 *a2)
 
     v1 = ((uint64_t)(sub_144e6ea20(a2, self->f0x10_32)));
     v2 = ((uint64_t)(sub_144e6ea20(a2, self->f0x14_32)));
-    if (((v2 == 0) | (v1 == 0)) != 0) {
+    if (__builtin_expect(!!(((v2 == 0) | (v1 == 0)) != 0), 0)) {
         return 0;
     }
     v3 = *(uint128_t *)(v2 + 64);

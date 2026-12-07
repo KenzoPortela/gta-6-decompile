@@ -16,7 +16,7 @@ void sub_14585ee50(struct s_14585ee50_0 *a1)
     sub_14585f210(a1, 1);
     v1 = (struct s_14585ee50_32 *)a1->f0x18_64;
     v2 = (void *)a1 + 16;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v3 = atomic_add32((uint64_t)&v1->f0x8_32, 0xffffffff);
         if (v3 == 1) {
             VCALL(v1, 1)(v1);

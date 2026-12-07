@@ -8,7 +8,7 @@
 int32_t sub_1413ea940(void *a1, struct s_1413ea940_1 *a2, struct s_1413ea940_2 *a3)
 {
     uint64_t r14;
-    uint32_t v1, v3, v8, v9, v11, v12;
+    int32_t v1, v3, v8, v9, v11, v12;
     uint64_t v2, v4, v5, v6, v7, v10;
 
     v1 = a2->f0x4_32;

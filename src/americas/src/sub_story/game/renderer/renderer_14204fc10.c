@@ -73,7 +73,7 @@ void sub_14204fc10(uint8_t a1, struct s_14204fc10_1 *a2, struct s_14204fc10_2 *a
         v14 = (uint32_t)(uint16_t)v12 >> 2;
         v15 = *(ptr_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 4776);
         v16 = (uint64_t)v15 + (v14 << 3) + 64;
-        if (*(uint64_u *)v16 != v13) {
+        if (__builtin_expect(!!(*(uint64_u *)v16 != v13), 0)) {
             *(uint64_u *)v16 = v13;
             v15->f0x20_64 = v15->f0x20_64 | ((uint64_t)1 << ((uint8_t)v12 & 3));
             sub_144d9dcb0(v15, v12, 0);

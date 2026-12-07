@@ -23,7 +23,7 @@ struct class_146661150 *class_146661150::vf0(uint32_t a2)
     ((struct class_146205370 *)((struct class_146205370 *)((uint64_t)this + 2176)))->dtor();
     this->f0x754_32 = 0;
     v1 = (void *)this->f0x760_64;
-    if ((uint64_t)this + 1904 != (uint64_t)v1 && v1 != NULL) {
+    if (__builtin_expect(!!((uint64_t)this + 1904 != (uint64_t)v1 && v1 != NULL), 0)) {
         sub_144d9c130(((uint64_t)(v1)));
     }
     this->f0x750_32 = 8;
@@ -35,7 +35,7 @@ struct class_146661150 *class_146661150::vf0(uint32_t a2)
     if (a2 != 0) {
         v2 = ((struct class_146628a10 *)(*(ptr_u *)&g_149e40588));
         sub_14551cc70(v2, this);
-        if (v2->f0x18_64 != 0) {
+        if (__builtin_expect(!!(v2->f0x18_64 != 0), 0)) {
             sub_140189080(v2, this);
         }
     }
@@ -49,7 +49,7 @@ void class_146205370::dtor()
     this->vt = ((struct class_146205370_vtbl *)((void *)&g_146205370));
     this->f0xf4_32 = 0;
     v1 = (void *)this->f0x100_64;
-    if ((uint64_t)this + 272 != (uint64_t)v1 && v1 != NULL) {
+    if (__builtin_expect(!!((uint64_t)this + 272 != (uint64_t)v1 && v1 != NULL), 0)) {
         sub_144d9c130(((uint64_t)(v1)));
     }
     this->f0xf0_32 = 64;

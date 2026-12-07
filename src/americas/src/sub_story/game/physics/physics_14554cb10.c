@@ -14,7 +14,7 @@ void sub_14554cb10(struct s_14554cb10_0 *a1, uint32_t a2)
     v1 = (void *)a1->f0x8_64;
     v2 = a1->f0x0_32;
     v3 = a2 > 32 ? a2 : 32;
-    if (a2 < 257) {
+    if (__builtin_expect(!!(a2 < 257), 0)) {
         v4 = (void *)a1 + 16;
         v5 = v3 << 3;
     } else {
@@ -25,7 +25,7 @@ void sub_14554cb10(struct s_14554cb10_0 *a1, uint32_t a2)
     a1->f0x0_32 = v3;
     memset(v4, 0, v5);
     if (v2 == 0) {
-        if (((v1 == NULL) | ((uint64_t)a1 + 16 == (uint64_t)v1)) == 0) {
+        if (__builtin_expect(!!(((v1 == NULL) | ((uint64_t)a1 + 16 == (uint64_t)v1)) == 0), 1)) {
             sub_144d9c130(v1); return;
         }
         return;
@@ -40,7 +40,7 @@ void sub_14554cb10(struct s_14554cb10_0 *a1, uint32_t a2)
         v11 = ((v10 >> 33) ^ v10) * 0xc4ceb9fe1a85ec53;
         v12 = a1->f0x0_32 - 1;
         v13 = ((uint32_t)(v11 >> 33) ^ (uint32_t)v11) & v12;
-        if (*(uint64_u *)(v9 + (v13 << 3)) != 0) {
+        if (__builtin_expect(!!(*(uint64_u *)(v9 + (v13 << 3)) != 0), 0)) {
             v14 = (void *)(v9 + 8);
             for (;;) {
                 v13 = (uint32_t)(((uint64_t)v14 + (v13 << 3) - v9) >> 3) & v12;

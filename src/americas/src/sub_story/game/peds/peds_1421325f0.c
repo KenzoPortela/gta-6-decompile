@@ -14,7 +14,7 @@ void sub_1421325f0(void *a1, uint32_t a2, struct s_1421325f0_2 *a3)
     struct s_140210950_0 *v2;
     uint64_t v3, v4;
 
-    if (a2 != 0) {
+    if (__builtin_expect(!!(a2 != 0), 0)) {
         if (a2 - 2 > 1) {
             v1 = a1 + 4;
             sub_14025cea0(a3->f0x50_64, 0x6b4c442b, *(uint32_u *)v1 != 0);

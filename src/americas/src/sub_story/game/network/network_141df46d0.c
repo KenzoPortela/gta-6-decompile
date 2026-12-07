@@ -16,7 +16,7 @@ void sub_141df46d0(uint32_t a1, uint32_t a2)
     v2 = (uint64_t)a1 << 6;
     v3 = sub_144d9c140(8, v2);
     v4 = a2;
-    if (a2 != 0) {
+    if (__builtin_expect(!!(a2 != 0), 0)) {
         v5 = v1 + 58;
         v6 = v4 << 6;
         v7 = 0;

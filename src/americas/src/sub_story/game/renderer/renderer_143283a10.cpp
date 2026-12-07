@@ -56,7 +56,7 @@ void class_1463def08::sub_143283b50()
     struct s_143283a10_0 *v1;
     uint32_t local_c;
 
-    if (*(uint64_u *)&g_1484d5f40 == 0) {
+    if (__builtin_expect(!!(*(uint64_u *)&g_1484d5f40 == 0), 0)) {
         local_c = 0x4000;
         v1 = (struct s_143283a10_0 *)sub_145b285f0(513, 513, 520, 0, 0, 1, ((uint64_t)(&local_c)));
         *(ptr_u *)&g_1484d5f40 = v1;

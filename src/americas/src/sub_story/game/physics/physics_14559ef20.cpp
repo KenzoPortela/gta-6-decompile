@@ -71,7 +71,7 @@ uint128_t class_14667ae50::vf14()
     v39 = self->f0x1b0_f32;
     v40 = f32_max_x86(f32_max_x86(f32_max_x86(0.0f, self->f0x1b4_f32), self->f0x380_f32), self->f0x384_f32);
     v41 = as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(v39 < v40), (uint128_t)as_u32(v40), insert128(0x3f7d70a4, as_u32(f32_min_x86(0.99f, v39)), 0, 32)));
-    if (v41 != 1.0f) {
+    if (__builtin_expect(!!(v41 != 1.0f), 1)) {
         v42 = (uint32_t)v36;
         v43 = (uint128_t)as_u32(1.0f - v41);
         v44 = v_shuffle32x4(v43, v43, 0, 0, 0, 0);

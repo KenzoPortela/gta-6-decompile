@@ -12,7 +12,7 @@ void *sub_14186bbc0(uint32_t a1)
     uint64_t v3;
 
     v1 = (struct s_14186bbc0_32 *)sub_144f1f810(a1);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = NULL;
     } else {
         v3 = sub_144f93d60(v1->f0x24_32, v1->f0x28_64, 155);

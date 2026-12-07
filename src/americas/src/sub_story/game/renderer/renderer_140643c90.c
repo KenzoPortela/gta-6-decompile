@@ -7,7 +7,7 @@ int8_t sub_140643c90(void *a1)
     uint8_t v1, v2;
     void *v3;
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 0)) {
         v1 = 0;
     } else {
         v2 = *(uint8_t *)a1;

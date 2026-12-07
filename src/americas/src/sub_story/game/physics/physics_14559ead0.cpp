@@ -65,7 +65,7 @@ uint128_t class_14667ae50::vf13()
     v36 = self->f0x1b0_f32;
     v37 = f32_max_x86(f32_max_x86(f32_max_x86(0.0f, self->f0x1b4_f32), self->f0x380_f32), self->f0x384_f32);
     v38 = as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(v36 < v37), (uint128_t)as_u32(v37), insert128(0x3f7d70a4, as_u32(f32_min_x86(0.99f, v36)), 0, 32)));
-    if (v38 != 1.0f) {
+    if (__builtin_expect(!!(v38 != 1.0f), 1)) {
         v39 = self->f0x5a8_32;
         v40 = v_shuffle32x4(v39, v39, 0, 0, 0, 0);
         v41 = ((char *)((void *)self)) + 1008;

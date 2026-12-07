@@ -56,7 +56,7 @@ struct class_1463d64f0 *class_1463d64f0::ctor(struct class_1463d8d90 *a2, uint64
     v1 = (struct s_14156d380_33 *)sub_144d9f7c0(*(uint32_u *)(self->f0x10_64 + 156));
     self->f0x18_32 = v1->f0x149c_32;
     self->f0x1c_32 = v1->f0x14_32;
-    self->f0x38_32 = self->f0x3c_32;
     self->f0x3c_32 = 0x3f400000;
+    self->f0x38_32 = self->f0x3c_32;
     return self;
 }

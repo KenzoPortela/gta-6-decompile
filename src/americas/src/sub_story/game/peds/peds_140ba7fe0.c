@@ -14,7 +14,7 @@ void *sub_140ba7fe0(struct s_140ba7fe0_0 *a1)
     v1 = a1->f0x10_64;
     v2 = sub_140ba8030(v1);
     v3 = *(uint32_u *)v2;
-    if ((v3 & 0x1fffffff) == 0) {
+    if (__builtin_expect(!!((v3 & 0x1fffffff) == 0), 0)) {
         v2 = sub_140bc6410(v1);
         v4 = *(uint32_u *)v2;
         if ((v4 & 0x1fffffff) == 0) {

@@ -19,7 +19,7 @@ int32_t class_1461f7d50::vf9()
     if (!f32_lessgreater(v2, 0.0f) && !v4) {
         v5 = *(float_u *)(((char *)(sub_140682120(((void *)(v1)), 1))) + 8);
         v6 = f32_unordered(v5, 0.0f);
-        if (!f32_lessgreater(v5, 0.0f) && !v6) {
+        if (__builtin_expect(!!(!f32_lessgreater(v5, 0.0f) && !v6), 0)) {
             v3 = 0;
         }
     }

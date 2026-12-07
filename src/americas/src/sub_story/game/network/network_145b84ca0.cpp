@@ -29,7 +29,7 @@ struct class_14668fb90 *class_14668fb90::ctor()
     *(uint128_u *)(((char *)((void *)this)) + 124) = 0;
     *(uint128_u *)(((char *)((void *)this)) + 133) = 0;
     this->f0x98_32 = 143;
-    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
         sub_1455db994();
     }
     if (*(uint64_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5192) == 0) {

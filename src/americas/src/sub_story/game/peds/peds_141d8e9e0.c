@@ -10,7 +10,7 @@ struct s_141d8e9e0_0 *sub_141d8e9e0(struct s_141d8e9e0_0 *a1)
     uint128_t ymm0h;
     v256_t v1, v2;
     void *v3, *v6;
-    uint32_t v4, v5;
+    int32_t v4, v5;
 
     v1 = concat256_128(ymm0h, xmm0);
     v2 = v_eq32x8(v1, v1);
@@ -19,7 +19,7 @@ struct s_141d8e9e0_0 *sub_141d8e9e0(struct s_141d8e9e0_0 *a1)
     *(v256_u *)((void *)a1 + 104) = v2;
     a1->f0xa0_32 = 0;
     a1->f0xb0_64 = 41;
-    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
         sub_1455db994();
     }
     if (*(uint64_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5192) == 0) {

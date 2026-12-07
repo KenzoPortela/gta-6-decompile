@@ -26,7 +26,7 @@ __regs_t sub_140b687f0(struct s_140b687f0_0 *a1, struct s_140b687f0_1 *a2)
         v2 = (struct s_140b687f0_33 *)v1->f0xd40_64;
         v3 = a1->f0x10_32;
         v4 = (struct s_140b687f0_34 *)sub_1452274a0(v2->f0x18_64, v2->f0x20_16, v3);
-        if ((int32_t)v4->f0x18_32 >= 2) {
+        if (__builtin_expect(!!((int32_t)v4->f0x18_32 >= 2), 1)) {
             v5 = (void *)a1->f0x0_64;
             v6 = ((uint32_t)v4->f0x1c_8 ^ 1) << 5;
             __indirect_jump(*(uint64_u *)(v5 + v6 + 456),   v6,   a1,   v5,   v3);

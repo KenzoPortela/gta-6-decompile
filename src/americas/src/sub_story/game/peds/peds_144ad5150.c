@@ -62,7 +62,7 @@ void sub_144ad5270(void *a1)
         v2 = *(uint16_u *)(g_146dcb2c9 + (v1 << 1));
         v3 = *(uint8_t *)(g_146dcb2e2 + v2);
         if (v3 > 20) {
-            if (v3 == 21) {
+            if (__builtin_expect(!!(v3 == 21), 0)) {
                 *(uint128_u *)(a1 + *(uint64_u *)(g_146dcb2d6 + v2)) = *(uint128_u *)(g_146dcb2ea + v2);
             } else if (v3 == 35) {
                 *(uint64_u *)(a1 + *(uint64_u *)(g_146dcb2d6 + v2)) = *(uint64_u *)(g_146dcb2ea + v2);

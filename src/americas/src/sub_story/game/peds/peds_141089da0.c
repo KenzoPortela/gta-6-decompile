@@ -12,7 +12,7 @@ void sub_141089da0(struct s_141089da0_0 *a1)
     sub_141089de0(a1);
     a1->f0x10_64 = 0;
     v1 = a1->f0x0_64;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         sub_144d9c130(v1);
     }
     a1->f0x0_64 = 0;
@@ -23,11 +23,11 @@ void sub_141089da0(struct s_141089da0_0 *a1)
 void sub_141089de0(struct s_141089de0_0 *a1)
 {
     struct s_141089de0_32 *v1;
-    uint16_t v2;
+    int16_t v2;
     uint64_t v3;
 
     v1 = *(ptr_u *)&g_14ab7f658;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return;
     }
     if (a1->f0x10_64 == 0) {

@@ -41,10 +41,10 @@ void sub_1450349c0(struct s_1450349c0_0 *a1, uint64_t a2, struct s_1450349c0_2 *
     v3 = (void *)a1->f0x70_64;
     v4 = (uint64_t)(uint16_t)a2 << 3;
     v5 = *(ptr_u *)(v3 + v4);
-    if (v5 == NULL) {
+    if (__builtin_expect(!!(v5 == NULL), 0)) {
         v6 = 0;
     } else {
-        if (a4 == 0) {
+        if (__builtin_expect(!!(a4 == 0), 0)) {
             v7 = 0;
         } else {
             v7 = (a2 & 0xffffffffffffff00) | (uint8_t)((a1->f0x9c_8 & 0x10) == 0);
@@ -54,7 +54,7 @@ void sub_1450349c0(struct s_1450349c0_0 *a1, uint64_t a2, struct s_1450349c0_2 *
         v3 = (void *)a1->f0x70_64;
     }
     *(ptr_u *)(v3 + v4) = a3;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         sub_14017dc90(a1, (uint16_t)a2, v6); return;
     }
     return;
@@ -77,7 +77,7 @@ void sub_145034a50(struct s_145034a50_0 *a1)
         if (v3 != NULL) {
             sub_14087d240(v3);
             v4 = v3->f0x8_64;
-            if (v4 != 0) {
+            if (__builtin_expect(!!(v4 != 0), 0)) {
                 sub_144d9c130(v4);
             }
             ((void (*)(FD_ANYARGS))sub_144d9c130)(v3, 16);

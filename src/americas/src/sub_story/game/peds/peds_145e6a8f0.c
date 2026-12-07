@@ -16,7 +16,7 @@ void sub_145e6a8f0(struct s_145e6a8f0_0 *a1, struct s_145e6a8f0_1 *a2)
     struct s_145e6a8f0_32 *v2;
     struct s_140f204e0_0 *v3;
 
-    if (a2 == NULL) {
+    if (__builtin_expect(!!(a2 == NULL), 0)) {
         if (a1 == NULL) {
             return;
         }
@@ -28,7 +28,7 @@ void sub_145e6a8f0(struct s_145e6a8f0_0 *a1, struct s_145e6a8f0_1 *a2)
     if (v2 == NULL) {
         return;
     }
-    if (sub_145203a10(v2->f0x660_64, 138) != 0) {
+    if (__builtin_expect(!!(sub_145203a10(v2->f0x660_64, 138) != 0), 0)) {
         return;
     }
     v3 = (struct s_140f204e0_0 *)sub_144dd79f0(v1);

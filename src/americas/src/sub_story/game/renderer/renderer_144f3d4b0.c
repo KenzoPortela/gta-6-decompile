@@ -15,9 +15,9 @@ int32_t sub_144f3d4b0(struct s_144f3d4b0_0 *a1, void *a2)
     uint64_t v4;
 
     v1 = (struct s_144f3d4b0_32 *)a1->f0x8_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 1)) {
         v2 = a1->f0x1e_16;
-        if ((((v1->f0x4_8 & 1) == 0) & (((uint8_t)v2 & 1) == 0)) == 0) {
+        if (__builtin_expect(!!((((v1->f0x4_8 & 1) == 0) & (((uint8_t)v2 & 1) == 0)) == 0), 1)) {
             v3 = (rsi & 0xffffffffffffff00) | 1;
             if ((v2 >> 8) & 1) {
                 return v3;

@@ -18,7 +18,7 @@ int32_t class_1464de9c0::vf165(uint8_t a2, void *a3)
         return ((struct class_1464a6520 *)((struct class_1464a6520 *)this))->vf165(a2, a3);
     }
     v1 = (struct s_140101320_32 *)this->f0xee0_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v2 = (struct s_140101320_33 *)sub_144eb3780(v1->f0x9c_32);
         if (v2 != NULL) {
             v3 = sub_140101390((uint8_t)v2->f0x18_32, v2->f0x30_32);
@@ -37,7 +37,7 @@ int32_t sub_140101390(uint8_t a1, uint32_t a2)
     uint32_t v1;
 
     v1 = (rsi & 0xffffffffffffff00) | 1;
-    if ((a1 & 2) != 0) {
+    if (__builtin_expect(!!((a1 & 2) != 0), 1)) {
         return v1;
     }
     if (a2 != 0) {

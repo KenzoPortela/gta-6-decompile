@@ -5,7 +5,7 @@
 
 void sub_14031ed20(struct s_14031ed20_0 *a1)
 {
-    if (*(uint8_t *)(a1->f0x248_64 + 44) == 1) {
+    if (__builtin_expect(!!(*(uint8_t *)(a1->f0x248_64 + 44) == 1), 0)) {
         if ((uint8_t)sub_1451d8c80() != 0) {
             return;
         }

@@ -11,7 +11,7 @@ int8_t sub_1455bddf0(struct s_1455bddf0_0 *a1)
     struct s_1455bddf0_32 *v3;
 
     v1 = a1->f0xd0_32;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = v1;
         for (;;) {
             v3 = (struct s_1455bddf0_32 *)sub_141a1fce0(*(uint64_u *)&g_14a922f28, v2);

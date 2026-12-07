@@ -13,7 +13,7 @@ uint64_t class_1462223b0::vf94()
     struct s_145cc87f0_32 *v2;
 
     v1 = this->vt->vf62(this);
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 1)) {
         return v1;
     }
     v2 = (struct s_145cc87f0_32 *)sub_14162d0b0(this);

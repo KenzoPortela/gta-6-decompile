@@ -14,14 +14,14 @@ void *sub_145037a50(void)
 
     v1 = sub_145037ab0();
     v2 = *(uint32_u *)&g_14a9246f0;
-    if (v2 == (uint32_t)v1 + 1) {
+    if (__builtin_expect(!!(v2 == (uint32_t)v1 + 1), 0)) {
         v3 = *(uint32_u *)&g_14a924824;
     } else {
         v4 = v2;
         for (;;) {
             if ((int32_t)v4 > 0) goto continue_145037a9c;
             v5 = atomic_cas32((uint64_t)&g_14a9246f0, (uint32_t)v4, (uint32_t)(v4 - 1));
-            if ((uint32_t)v4 == v5) {
+            if (__builtin_expect(!!((uint32_t)v4 == v5), 1)) {
                 v3 = *(uint32_u *)&g_14a924824;
                 v6 = atomic_add32((uint64_t)&g_14a9246f0, 1);
                 break;

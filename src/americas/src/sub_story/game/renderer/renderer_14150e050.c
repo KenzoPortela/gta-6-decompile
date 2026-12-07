@@ -22,7 +22,7 @@ void sub_14150e080(struct s_14150e080_0 *a1, struct s_144fc6090_0 *a2)
     void *v2;
 
     v1 = (struct s_14150e080_32 *)sub_144f46f20(a1->f0x0_64, a1->f0x8_16, 0);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         ((void (*)(FD_ANYARGS))sub_144fc6090)(a2, a1->f0x10_64, 0); return;
     }
     v2 = (void *)v1->f0x12d8_64;

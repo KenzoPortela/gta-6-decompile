@@ -14,7 +14,7 @@ void sub_1451b44c0(struct s_1451b44c0_0 *a1, void *a2, uint32_t a3)
     uint128_t local_48;
 
     v1 = (struct s_1451b44c0_32 *)sub_14003f3e0(a1->f0x28_64, a3, &local_4c);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = u128(0x3f80000000000000, 0x0);
     } else {
         sub_144eaada0((void *)a1 + 32, &local_48, local_4c);

@@ -136,7 +136,7 @@ void sub_144d00f30(struct s_144d00f30_0 *a1, struct s_144d00f30_1 *a2)
     v90 = v_fcmp_ole32x4(u128(0x80000000800000, 0x80000000800000), v86) & v_fmul32x4(v_fmuladd32x4(v_fmuladd32x4(u128(0xbf000000bf000000, 0xbf000000bf000000), v_fmul32x4(v_fmul32x4(v87, v87), v86), u128(0x3f0000003f000000, 0x3f0000003f000000)), v87, v87), v86);
     v91 = (uint128_t)as_u32(as_f32((uint32_t)v61) + as_f32((uint32_t)v89));
     v92 = v_shuffle32x4(v91, v91, 0, 0, 0, 0);
-    if ((v_fcmp_ugt32x4(v90, u128(0x38d1b71738d1b717, 0x38d1b71738d1b717)) & u128(0x8000000080000000, 0x8000000080000000)) == 0) {
+    if (__builtin_expect(!!((v_fcmp_ugt32x4(v90, u128(0x38d1b71738d1b717, 0x38d1b71738d1b717)) & u128(0x8000000080000000, 0x8000000080000000)) == 0), 1)) {
         local_188 = v92;
         local_178 = v89;
         local_198 = v61;

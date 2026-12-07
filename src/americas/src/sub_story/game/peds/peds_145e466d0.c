@@ -9,7 +9,7 @@ int8_t class_146622410__vf4(void)
     uint8_t v1;
     uint64_t v2;
 
-    if (!(*(float_u *)(*(uint64_u *)(*(uint64_u *)&g_14ab45eb8 + (uint64_t)*(uint32_u *)&g_14ab46194 * 56 + 40) + 4) > 0.6f)) {
+    if (__builtin_expect(!!(!(*(float_u *)(*(uint64_u *)(*(uint64_u *)&g_14ab45eb8 + (uint64_t)*(uint32_u *)&g_14ab46194 * 56 + 40) + 4) > 0.6f)), 0)) {
         v1 = 0;
     } else {
         v2 = sub_144f56660(20, 6);

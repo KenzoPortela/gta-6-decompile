@@ -14,8 +14,8 @@ void sub_143747170(struct s_143747170_0 *a1, struct s_143747170_1 *a2, struct s_
     if ((uint8_t)sub_140d56b20(v2, v1) != 0) {
         v3 = a2->f0x10_64;
         a2->f0x0_64 = (uint64_t)v1;
-        v4 = a1->f0x8_64;
         a2->f0x10_64 = a1->f0x10_64;
+        v4 = a1->f0x8_64;
         a1->f0x0_64 = (uint64_t)v2;
         v5 = a2->f0x8_64;
         a2->f0x8_64 = v4;
@@ -27,8 +27,8 @@ void sub_143747170(struct s_143747170_0 *a1, struct s_143747170_1 *a2, struct s_
     if ((uint8_t)sub_140d56b20(v6, v2) != 0) {
         v7 = a3->f0x10_64;
         a3->f0x0_64 = (uint64_t)v2;
-        v8 = a2->f0x8_64;
         a3->f0x10_64 = a2->f0x10_64;
+        v8 = a2->f0x8_64;
         a2->f0x0_64 = (uint64_t)v6;
         v9 = a3->f0x8_64;
         a3->f0x8_64 = v8;
@@ -37,8 +37,8 @@ void sub_143747170(struct s_143747170_0 *a1, struct s_143747170_1 *a2, struct s_
         v10 = (struct s_140d56b20_0 *)a1->f0x0_64;
         if ((uint8_t)sub_140d56b20(v6, v10) != 0) {
             a2->f0x0_64 = (uint64_t)v10;
-            v11 = a1->f0x8_64;
             a2->f0x10_64 = a1->f0x10_64;
+            v11 = a1->f0x8_64;
             a1->f0x0_64 = (uint64_t)v6;
             a2->f0x8_64 = v11;
             a1->f0x8_64 = v9;

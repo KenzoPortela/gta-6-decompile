@@ -22,7 +22,7 @@ void sub_1400c3b90(uint32_t a1, void *a2, struct s_1400c3b90_2 *a3)
         sub_1400c3f20(v2, a3, (uint8_t)*(uint32_u *)(v1 + 12)); return;
     }
     v5 = *(uint32_u *)(v1 + 12);
-    if ((void *)v4 != a3 || v4->f0x24_32 != a3->f0x24_32) {
+    if (__builtin_expect(!!((void *)v4 != a3 || v4->f0x24_32 != a3->f0x24_32), 0)) {
         sub_1400c4090(v2, a3, v3, (uint8_t)v5); return;
     }
     sub_1400c3c20(v2->f0x88_64, v3, (uint8_t)v5); return;

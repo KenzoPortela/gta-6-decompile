@@ -35,7 +35,7 @@ uint64_t class_14625cbb0::vf56(struct class_1463b7370 *a2, struct s_14045dc30_0 
     v3 = (struct s_1426cb780_32 *)sub_1404e2c40(this->f0xf4_32);
     v4 = a2->f0x130_32;
     v5 = (uint64_t)v4 & 0x1ffff;
-    if (v5 != 0x1ffff) {
+    if (__builtin_expect(!!(v5 != 0x1ffff), 0)) {
         v6 = ((struct s_140001440_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v4 >> 17) & 0x1f) << 3))));
         if (v6 == NULL) {
             v7 = 0;

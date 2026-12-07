@@ -6,7 +6,7 @@
 
 int8_t sub_14044d880(uint32_t a1, uint32_t a2)
 {
-    if ((uint8_t)sub_140005970(a1) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_140005970(a1) != 0), 0)) {
         return 1;
     }
     return sub_14044d8b0(a2);

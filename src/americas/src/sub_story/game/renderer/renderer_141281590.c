@@ -28,13 +28,13 @@ int8_t sub_141281590(struct s_141281590_0 *a1, void *a2, uint64_t a3)
     *(v256_u *)&local_88[80] = v256(0, 0, 0, 0);
     *(uint128_t *)local_88 = v1;
     *(uint32_u *)&local_88[44] = 0;
-    *(uint16_u *)&local_88[33] = 0;
     v2 = a1->f0x15f4_32;
+    *(uint16_u *)&local_88[33] = 0;
     v3 = v2 + 3;
     *(uint32_u *)&local_88[36] = (v2 > 3 ? v2 : 3) - 3;
     v4 = a1->f0x15f0_32 - 1;
     *(uint32_u *)&local_88[40] = v3 >= v4 ? v4 : v3;
-    if ((uint8_t)sub_1451bc060(a1, local_88, 1) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_1451bc060(a1, local_88, 1) == 0), 0)) {
         local_a8 = *(uint128_t *)a2;
         if ((uint8_t)sub_141281740(&local_a8, a1, &local_bc, &local_b8, local_98, local_bd, local_be) == 0) {
             return 0;
@@ -44,8 +44,8 @@ int8_t sub_141281590(struct s_141281590_0 *a1, void *a2, uint64_t a3)
         v5 = (*(float_u *)&local_88[64] > 0.5f) + *(uint32_u *)&local_88[52];
     }
     v6 = a1->f0x15f0_32;
-    v7 = v5 > 1 ? v5 : 1;
     v8 = (v5 < v6 - 1) & (v5 > 0);
+    v7 = v5 > 1 ? v5 : 1;
     v9 = v8 + (uint64_t)(uint32_t)v7 + 1;
     sub_14028edd0((void *)a1 + (uint64_t)(uint32_t)(v7 - 1) * 160 + 16, (uint32_t)v8 | 2, v5 < 2 ? 0 : (uint64_t)a1 + (int64_t)(v7 - 2) * 160 + 16, v9 >= v6 ? 0 : (uint64_t)a1 + (uint64_t)(uint32_t)v9 * 160 + 16, a3);
     return 1;
@@ -96,15 +96,15 @@ int32_t sub_141281740(void *a1, struct s_141281740_1 *a2, void *a3, void *a4, ui
                 if ((uint8_t)sub_14515f3a0(*(uint32_u *)(v8 - 232), *(uint8_t *)(v8 - 162)) != 0) goto continue_b14;
                 v29 = *(uint128_t *)a4;
                 if ((v_fcmp_uge32x4(u128(0x3c23d70a3c23d70a, 0x3c23d70a3c23d70a), v29) & u128(0x8000000080000000, 0x8000000080000000)) != 0) goto continue_b14;
-                if ((v_fcmp_uge32x4(u128(0x3eaaaaab3eaaaaab, 0x3eaaaaab3eaaaaab), v22) & u128(0x8000000080000000, 0x8000000080000000)) == 0) {
+                if (__builtin_expect(!!((v_fcmp_uge32x4(u128(0x3eaaaaab3eaaaaab, 0x3eaaaaab3eaaaaab), v22) & u128(0x8000000080000000, 0x8000000080000000)) == 0), 1)) {
                     v11 = v10;
                 } else {
                     if ((uint8_t)movemask32x4(v_fcmp_uge32x4(v29, v22)) != 0) goto continue_b14;
                     v11 = v10;
                 }
             }
-            *(uint32_u *)a3 = v13 + 1;
             *(uint128_t *)a4 = v22;
+            *(uint32_u *)a3 = v13 + 1;
             *(uint128_t *)v1 = v23;
             v9 = *(uint128_t *)a1;
             v10 = v27;

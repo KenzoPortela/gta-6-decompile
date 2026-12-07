@@ -14,13 +14,13 @@ void sub_141fc6850(struct s_141fc6850_0 *a1, struct s_141fc6850_1 *a2, uint32_t 
     float v3, v8, v9, v10;
 
     v1 = sub_1450bd950(a2->f0x9c_32);
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         v2 = (struct s_141fc6850_32 *)sub_142b67550(a3);
         a1->f0x0_64 = v2->f0x0_64;
         a1->f0x8_32 = v2->f0x8_32;
         v3 = as_f32(v2->f0xc_32);
     } else {
-        if (a3 != 1) {
+        if (__builtin_expect(!!(a3 != 1), 0)) {
             if (a3 != 2) {
                 v4 = 1700;
                 v5 = 1704;

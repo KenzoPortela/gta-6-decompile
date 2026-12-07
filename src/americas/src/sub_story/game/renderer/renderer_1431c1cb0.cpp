@@ -33,7 +33,7 @@ uint64_t class_1463d5fc0::vf2()
     struct s_1400b25e0_0 *v2;
 
     v1 = sub_1409c7420(*(uint32_u *)(this->f0x10_64 + 156), 0x2000c);
-    if ((uint8_t)v1 == 0) {
+    if (__builtin_expect(!!((uint8_t)v1 == 0), 1)) {
         v1 = sub_144e6ea40(*(uint32_u *)(this->f0x10_64 + 156));
         if (v1 != 0) {
             v2 = (struct s_1400b25e0_0 *)sub_144e6e9f0(((void *)(v1)));
@@ -104,8 +104,8 @@ void sub_1431c1ee0(struct s_1431c1ee0_0 *a1, float a2)
     v1 = a1->f0x8_f32;
     v2 = sub_140f16fb0(a1->f0x10_32);
     v3 = a1->f0xc_f32;
-    v4 = a1->f0x4_f32;
     v5 = v3 * a2;
+    v4 = a1->f0x4_f32;
     v6 = f32_fma(as_f32((uint32_t)v2), v5 + v5, 1.0f);
     v7 = v3 * v3 * a2;
     v8 = v7 * a2;

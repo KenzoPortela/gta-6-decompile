@@ -39,9 +39,9 @@ void class_1463254c0::vf1(uint64_t a2)
         } while (v7 != v8);
     }
     *(ptr_u *)local_48 = &local_50;
+    local_50 = (uint64_t)this;
     *(ptr_u *)&local_48[8] = (void *)sub_142ad7fa0;
     *(ptr_u *)&local_48[16] = (void *)sub_1401167b0;
-    local_50 = (uint64_t)this;
     *(ptr_u *)&local_48[24] = (void *)sub_140004380;
     sub_1413f4d30(this->f0x38_32, this->f0x3c_32, this->f0x30_16, ((void *)(a2)), ((uint64_t)(local_48)));
     return;

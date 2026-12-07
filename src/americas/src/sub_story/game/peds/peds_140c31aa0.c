@@ -14,7 +14,7 @@ void sub_140c31aa0(uint32_t a1)
     struct s_140c31b00_0 *v1;
 
     v1 = (struct s_140c31b00_0 *)sub_141169b70(a1);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_140c31ac0(v1); return;
     }
     return;
@@ -27,7 +27,7 @@ void sub_140c31ac0(struct s_140c31b00_0 *a1)
 
 void sub_140c31ad0(struct s_140c31b00_0 *a1)
 {
-    if ((uint8_t)sub_140c31b00(a1) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_140c31b00(a1) != 0), 0)) {
         sub_142dca270(a1); return;
     }
     return;
@@ -38,7 +38,7 @@ int8_t sub_140c31b00(struct s_140c31b00_0 *a1)
     struct s_140c31b00_32 *rax;
     void *v1;
 
-    if ((a1->f0x18_8 & 0x20) == 0) {
+    if (__builtin_expect(!!((a1->f0x18_8 & 0x20) == 0), 1)) {
         return 0 & 1;
     }
     v1 = *(ptr_u *)&g_14ab56e38;

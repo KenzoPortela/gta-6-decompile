@@ -30,7 +30,7 @@ int8_t sub_140c18ac0(struct class_1461dd890 *a1)
     }
     if ((uint8_t)sub_144f7b6a0() == 0 && *(uint8_t *)&g_14abbe2e1 == 0) {
         v1 = *(uint32_u *)&g_14abbef40;
-        if ((uint32_t)f32_to_i64_trunc(*(float_u *)(g_14758fc20 + ((uint64_t)*(uint8_t *)&g_14758fc2c << 2))) + a1->f0x54_32 < v1) {
+        if (__builtin_expect(!!((uint32_t)f32_to_i64_trunc(*(float_u *)(g_14758fc20 + ((uint64_t)*(uint8_t *)&g_14758fc2c << 2))) + a1->f0x54_32 < v1), 0)) {
             a1->f0x5c_8 = 1;
             a1->f0x54_32 = v1;
             return 1 & 1;

@@ -15,7 +15,7 @@ int32_t sub_1407c9200(struct s_1407c9200_0 *a1)
 
     v1 = a1->f0x6c_32;
     v2 = (rsi & 0xffffffffffffff00) | 1;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return v2;
     }
     v3 = (void *)a1->f0x70_64;
@@ -26,7 +26,7 @@ int32_t sub_1407c9200(struct s_1407c9200_0 *a1)
         if (v6 == NULL) break;
         if ((uint8_t)sub_1452b2e40(v6->f0x10_64, v6->f0x1c_32) == 0) break;
         v5 = v5 + 8;
-        if (v4 == v5) {
+        if (__builtin_expect(!!(v4 == v5), 1)) {
             return v2;
         }
     }

@@ -12,7 +12,7 @@ void sub_14359a8b0(void)
     uint64_t v1, v5;
     struct s_14359a8b0_35 *v2, *v7;
     void *v3;
-    uint16_t v4;
+    int16_t v4;
     uint8_t v6;
 
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
@@ -49,7 +49,7 @@ void sub_14359a8b0(void)
     }
     v5 = sub_140004810();
     v6 = *(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8);
-    if ((int32_t)v5 < 0) {
+    if (__builtin_expect(!!((int32_t)v5 < 0), 0)) {
         if (v6 == 0) {
             ((void (*)(FD_ANYARGS))sub_1455db994)(  &v5);
         }

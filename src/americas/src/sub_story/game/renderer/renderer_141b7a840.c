@@ -7,7 +7,7 @@
 int32_t sub_141b7a840(struct s_141b7a840_0 *a1, void *a2, int32_t a3)
 {
     int32_t v1;
-    int8_t v2;
+    uint8_t v2;
     bool v3;
     uint32_t v4;
     struct s_141b7a840_0 *v5, *v6;

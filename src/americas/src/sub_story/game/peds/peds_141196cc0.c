@@ -24,7 +24,7 @@ uint64_t sub_141196cc0(struct s_141196cc0_0 *a1)
         sub_1455db994();
     }
     v2 = (struct s_141196cc0_36 *)sub_1450e1520(v1->f0x9c_32);
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 1)) {
         v3 = 0;
     } else {
         v4 = (struct s_145315c50_0 *)v2->f0x88_64;

@@ -29,11 +29,11 @@ __regs_t sub_14330d790(void)
     uint32_t local_4c;
     uint8_t local_48[12];
 
-    if ((uint8_t)sub_144edd480() == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_144edd480() == 0), 0)) {
         return __tailcall(sub_14330d8e0(((struct class_1463f1b30 *)(*(uint64_u *)&g_14a922f98))));
     }
     v1 = ((uint64_t)(sub_14161fd90()));
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 1)) {
         local_4c = (uint32_t)sub_14330d8f0(0x91c8c012, 1);
         local_50 = (uint32_t)sub_14330d8f0(0x8a03340d, 1);
         local_54 = (uint32_t)sub_14330d8f0(0xd02e61f3, 3);
@@ -113,7 +113,7 @@ void sub_14330d9c0(uint32_t a1, struct s_14330d9c0_1 *a2)
     struct s_14330d9c0_33 *v3;
     uint64_t v4, v9, v11, v12, v15, v17;
     struct s_14330d9c0_34 *v5;
-    uint32_t v6;
+    int32_t v6;
     struct s_14330d9c0_35 *v7;
     uint16_t v8, v13;
 
@@ -123,7 +123,7 @@ void sub_14330d9c0(uint32_t a1, struct s_14330d9c0_1 *a2)
     }
     v2 = (struct s_14330d9c0_32 *)sub_140203e00();
     v3 = (struct s_14330d9c0_33 *)sub_143307f40(((struct s_140057970_32 *)(v2->f0x2c8_64)), v2->f0x2d0_16, a1);
-    if (v3 == NULL) {
+    if (__builtin_expect(!!(v3 == NULL), 1)) {
         return;
     }
     if (v3->f0x18_16 == 0) {
@@ -292,7 +292,7 @@ struct class_1463ee960 *class_1463ee960::vf1(uint32_t a2)
 {
     uint64_t v1, v4, v8, v10;
     struct s_14330dd80_32 *v2;
-    uint32_t v3, v5, v6, v7, v9;
+    int32_t v3, v5, v6, v7, v9;
     bool v11;
 
     this->vt = ((struct class_1463ee960_vtbl *)((void *)&g_1463ee960));
@@ -311,8 +311,8 @@ struct class_1463ee960 *class_1463ee960::vf1(uint32_t a2)
     v5 = ((*(uint32_u *)(v2->f0x28_64 + ((uint64_t)v3 << 2)) & 0x7f000000) | v3) + 0x1000000;
     v6 = (v5 & 0x7f000000) != 0 ? v5 : (v3 & 0xffffff) | 0x1000000;
     v7 = atomic_add32((uint64_t)&v2->f0x10_32, 0xffffffff);
-    v8 = v6 & 0xffffff;
     v9 = v6 & 0x7f000000;
+    v8 = v6 & 0xffffff;
     for (;;) {
         *(uint32_u *)(v2->f0x28_64 + (v8 << 2)) = ((uint32_t)v4 & 0xffffff) | v9;
         v10 = atomic_cas64((uint64_t)&v2->f0x20_64, v4, ((v4 & 0xffffffff00000000) | v8) + 0x100000000);

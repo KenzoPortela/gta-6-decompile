@@ -50,7 +50,7 @@ void sub_140862790(struct s_140862790_0 *a1)
     if ((*(uint32_u *)v2->f0x12198_64 & 0xc000000) != 0) {
         return;
     }
-    if ((uint8_t)sub_144e88f60(v2) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_144e88f60(v2) == 0), 1)) {
         return;
     }
     v7 = (void *)v2->f0x12198_64;

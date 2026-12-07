@@ -10,7 +10,7 @@
 void sub_140432f60(void)
 {
     uint32_t v1;
-    int32_t v2, v11;
+    uint32_t v2, v11;
     float v3, v4, v5, v6, v10;
     struct s_140432f60_33 *v7;
     int64_t v8, v13;
@@ -20,7 +20,7 @@ void sub_140432f60(void)
     uint8_t v16, v17;
 
     v1 = *(uint32_u *)&g_14abbef40;
-    if (v1 - *(uint32_u *)&g_147c73e10 <= 150) {
+    if (__builtin_expect(!!(v1 - *(uint32_u *)&g_147c73e10 <= 150), 1)) {
         return;
     }
     v2 = *(uint32_u *)&g_14a01fe38;
@@ -29,7 +29,7 @@ void sub_140432f60(void)
         v3 = (*(float_u *)&g_14ab49ebc + *(float_u *)&g_14ab49eb8) * 0.5f;
         v4 = *(float_u *)&g_14ab49ec8;
         v5 = f32_fma(*(float_u *)&g_14ab49ec4 + *(float_u *)&g_14ab49ec0, 0.5f, -v3);
-        if (!(v4 > 0.0f)) {
+        if (__builtin_expect(!!(!(v4 > 0.0f)), 0)) {
             v6 = f32_fma(v5, 0.0f, v3);
             v7 = (struct s_140432f60_33 *)&g_14a01f2f8;
             v8 = 0;

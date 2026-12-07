@@ -12,21 +12,21 @@ void sub_1455c3030(uint64_t a1)
     uint8_t v3, v5;
     void *v4, *v6;
 
-    if ((uint32_t)(a1 - 12) < 3) {
+    if (__builtin_expect(!!((uint32_t)(a1 - 12) < 3), 0)) {
         v1 = *(uint64_u *)*(uint64_t __seg_gs *)0x58 + 2728;
         v2 = *(uint32_u *)v1;
         if (v2 == -1) {
             return;
         }
         v3 = *(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8);
-        if (v2 < 0) {
+        if (__builtin_expect(!!(v2 < 0), 0)) {
             if (v3 == 0) {
                 sub_1455db994();
             }
             v4 = (void *)*(uint64_t __seg_gs *)0x58;
             v5 = 2;
         } else {
-            if (v3 == 0) {
+            if (__builtin_expect(!!(v3 == 0), 0)) {
                 sub_1455db994();
             }
             v4 = (void *)*(uint64_t __seg_gs *)0x58;

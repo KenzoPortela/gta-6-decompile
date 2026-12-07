@@ -55,8 +55,8 @@ int32_t sub_144e70940(struct s_144e70940_0 *a1, uint64_t a2)
     v28 = v_fadd32x4(v24, v26);
     v29 = v_fadd32x4(v_shuffle32x4(v_shuffle32x4(v_fsub32x4(v25, v22), v27, 0, 4, 1, 5), v_shuffle32x4(v2, v27, 2, 1, 5, 7), 2, 1, 4, 6), *(uint128_u *)a1);
     v30 = v_shuffle32x4(v_shuffle32x4(v_fsub32x4(v26, v24), v28, 0, 4, 1, 5), v_shuffle32x4(v3, v28, 2, 1, 5, 7), 2, 1, 4, 6) & u128(0x7fffffff7fffffff, 0x7fffffff7fffffff);
-    if (!(v8 > 1.0f)) {
-        if (v8 > 0.001f) {
+    if (__builtin_expect(!!(!(v8 > 1.0f)), 0)) {
+        if (__builtin_expect(!!(v8 > 0.001f), 0)) {
             v31 = 0x40800000;
         } else {
             if ((a1->f0xf80_8 & 1) != 0) {
@@ -64,7 +64,7 @@ int32_t sub_144e70940(struct s_144e70940_0 *a1, uint64_t a2)
             } else {
                 v31 = 0x3f800000;
             }
-            if (a1->f0xf75_8 != 0) {
+            if (__builtin_expect(!!(a1->f0xf75_8 != 0), 0)) {
                 v31 = 0x3f800000;
             }
         }
@@ -88,11 +88,11 @@ int32_t sub_144e70940(struct s_144e70940_0 *a1, uint64_t a2)
     *(uint64_u *)&local_e8[40] = 0x2000000000;
     *(uint8_t *)&local_e8[48] = v35;
     *(uint8_t *)&local_e8[49] = v36;
-    if (v34 == 0) {
+    if (__builtin_expect(!!(v34 == 0), 0)) {
         v41 = 0;
     } else {
-        v42 = *(ptr_u *)&g_14800a2a0;
         local_98 = v39;
+        v42 = *(ptr_u *)&g_14800a2a0;
         local_a8 = v40;
         sub_144e70d80(v42, &local_a8, &local_98, local_e8);
         v41 = *(uint32_u *)&local_e8[40];
@@ -104,11 +104,11 @@ void sub_144e70cc0(void)
 {
     uint32_t v1;
 
-    if (*(uint8_t *)&g_14800a338 == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)&g_14800a338 == 0), 1)) {
         return;
     }
     sub_140004b40(&g_14800a360);
-    if (*(uint8_t *)&g_14800a338 == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)&g_14800a338 == 0), 1)) {
         sub_144d9dab0(&g_14800a360); return;
     }
     if (*(uint32_u *)&g_14800a328 != 0) {
@@ -132,7 +132,7 @@ float sub_144e70d40(void *a1)
 
 void sub_144e70d80(struct s_144e70d80_0 *a1, void *a2, void *a3, struct s_144e70d80_3 *a4)
 {
-    int32_t v1, v10;
+    uint32_t v1, v10;
     uint64_t v2, v5, v7, v8, v9, v15, v16;
     uint32_t v3, v4, v12;
     uint8_t v6;
@@ -151,7 +151,7 @@ void sub_144e70d80(struct s_144e70d80_0 *a1, void *a2, void *a3, struct s_144e70
     do {
         v2 = a1->f0x0_64;
         v3 = (uint32_t)v2 & 3;
-        if (v3 == 3) {
+        if (__builtin_expect(!!(v3 == 3), 0)) {
             v4 = a1->f0x8_32;
             if (v4 != 0) {
                 if ((int32_t)a4->f0x28_32 < (int32_t)a4->f0x2c_32) {
@@ -170,7 +170,7 @@ void sub_144e70d80(struct s_144e70d80_0 *a1, void *a2, void *a3, struct s_144e70
                         if ((uint8_t)sub_144e70f20(v12, v6) == 0) goto continue_b16;
                         if ((uint8_t)sub_144e70f50(v12, *(uint8_t *)&local_888[47]) != 0) goto continue_b16;
                         v13 = *(uint128_t *)v11;
-                        if ((~(uint8_t)movemask32x4(v_fcmp_uge32x4(*(uint128_t *)((void *)a4 + 16), v13) & v_fcmp_uge32x4(*(uint128_t *)(v11 + 16), *(uint128_u *)a4)) & 7) == 0) {
+                        if (__builtin_expect(!!((~(uint8_t)movemask32x4(v_fcmp_uge32x4(*(uint128_t *)((void *)a4 + 16), v13) & v_fcmp_uge32x4(*(uint128_t *)(v11 + 16), *(uint128_u *)a4)) & 7) == 0), 0)) {
                             v14 = *(ptr_u *)&local_888[48];
                             a4->f0x28_32 = v10 + 1;
                             *(uint32_u *)(v14 + ((int64_t)v10 << 2)) = (uint32_t)(v13 >> 96);
@@ -187,7 +187,7 @@ void sub_144e70d80(struct s_144e70d80_0 *a1, void *a2, void *a3, struct s_144e70
             v16 = v3 << 2;
             v17 = a1->f0x8_f32;
             v18 = *(float_u *)(a3 + v16);
-            if (a1->f0xc_f32 >= *(float_u *)(a2 + v16)) {
+            if (__builtin_expect(!!(a1->f0xc_f32 >= *(float_u *)(a2 + v16)), 1)) {
                 a1 = (struct s_144e70d80_0 *)(v2 & 0xfffffffffffffffc);
                 if (!(v18 >= v17)) continue;
                 *(ptr_u *)(local_888 + ((int64_t)v1 << 3) + 72) = (void *)a1 + 16;

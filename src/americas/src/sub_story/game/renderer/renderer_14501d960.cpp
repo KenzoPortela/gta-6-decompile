@@ -17,8 +17,8 @@ void class_1462064c0::vf1(void *a2)
         local_48 = *(uint128_t *)(((char *)(a2)) + 112);
         sub_144dc3790(&local_48, &local_28);
         v1 = ((char *)((void *)this)) + 32;
-        *(uint128_t *)v1 = local_28;
         local_38 = *(uint128_t *)v1;
+        *(uint128_t *)v1 = local_28;
         sub_14509eac0(this, &local_38);
     }
     return;

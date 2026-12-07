@@ -23,7 +23,7 @@ uint128_t class_14667f460::vf6(struct s_140001140_32 *a2, struct s_140001140_32 
     v10 = this->f0x68_32;
     v11 = this->f0x6c_32;
     v12 = this->f0x70_32;
-    if (a3 != NULL) {
+    if (__builtin_expect(!!(a3 != NULL), 0)) {
         v13 = (void *)a3->f0x8_64;
         ((uint64_t (*)(FD_ANYARGS))sub_14512ae40)(v3, v1, v13, 0,   &v14);
         ((uint64_t (*)(FD_ANYARGS))sub_14512ae40)(v3, v1, v13, 1,   &v15);

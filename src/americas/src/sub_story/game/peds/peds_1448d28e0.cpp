@@ -38,8 +38,8 @@ struct class_14668da70 *class_14668da70::ctor()
         *(uint128_u *)(((char *)((void *)this)) + 32) = 0;
         this->f0x30_64 = 0;
     }
-    this->f0x38_64 = 0xbf80000000000000;
     this->f0x40_64 = 0xffffffff00000000;
+    this->f0x38_64 = 0xbf80000000000000;
     return this;
 }
 

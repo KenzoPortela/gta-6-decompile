@@ -7,12 +7,12 @@
 void sub_141f8eda0(struct s_141f8eda0_0 *a1, struct s_141f8eda0_1 *a2)
 {
     struct s_141f8eda0_32 *v1;
-    uint8_t v2;
+    int8_t v2;
     uint64_t v3;
     void *v4;
     uint8_t local_40[32];
 
-    if (a2 != NULL) {
+    if (__builtin_expect(!!(a2 != NULL), 0)) {
         v1 = (struct s_141f8eda0_32 *)a1->f0x0_64;
         v2 = *(uint8_t *)((void *)a2 + (uint64_t)v1->f0x65c_8 * 20 + 16);
         if (v2 != 255) {

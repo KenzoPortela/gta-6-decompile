@@ -22,7 +22,7 @@ uint64_t class_1465c2a30::vf5()
     *(v256_u *)local_48 = v3;
     *(v256_u *)local_68 = v2;
     v4 = this->f0x64_32;
-    if (v4 != 0) {
+    if (__builtin_expect(!!(v4 != 0), 0)) {
         v5 = (void *)this->f0x68_64;
         v6 = (uint64_t)v4 << 3;
         v7 = 0;
@@ -77,7 +77,7 @@ void sub_1407b7350(struct s_1407b7350_0 *a1)
 
     v1 = (struct s_1407b7350_32 *)a1->f0x0_64;
     VCALL(v1, 3)(v1, local_a8);
-    if (*(uint8_t *)(a1->f0x0_64 + 96) != 1) {
+    if (__builtin_expect(!!(*(uint8_t *)(a1->f0x0_64 + 96) != 1), 0)) {
         v2 = 0;
     } else {
         v3 = (void *)a1->f0x8_64;

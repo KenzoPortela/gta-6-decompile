@@ -38,7 +38,7 @@ void sub_1453f3820(void)
         } while (v4 != -1);
         v3 = f32_to_i32_trunc((float)(int32_t)v1->f0xc_32 * 0.75f);
     }
-    if ((int32_t)v1->f0x10_32 > v3) {
+    if (__builtin_expect(!!((int32_t)v1->f0x10_32 > v3), 0)) {
         v9 = (struct s_140831a00_0 *)sub_143b67090();
         if (v9 != NULL) {
             sub_140831a00(v9); return;

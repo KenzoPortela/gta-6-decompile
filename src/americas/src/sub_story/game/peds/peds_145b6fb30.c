@@ -35,7 +35,7 @@ uint64_t sub_145b6fb90(void *a1)
     uint64_t v1;
     uint8_t local_14[4];
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 0)) {
         v1 = 0;
     } else {
         sub_14066a3d0(local_14);
@@ -80,13 +80,13 @@ void sub_145b6fc30(struct s_140593400_0 *a1, struct s_145b6fc30_1 *a2)
     *(v256_u *)&local_f8[64] = v256(0, 0, 0, 0);
     *(v256_u *)&local_f8[32] = v256(0, 0, 0, 0);
     *(v256_u *)local_f8 = v256(0, 0, 0, 0);
-    if ((void *)local_f8 == a2) {
+    if (__builtin_expect(!!((void *)local_f8 == a2), 0)) {
         v2 = 0;
         v3 = 0;
     } else {
         v4 = a2->f0xd0_32;
         *(uint32_u *)&local_f8[208] = v4;
-        if (v4 == 0) {
+        if (__builtin_expect(!!(v4 == 0), 0)) {
             v3 = 0;
         } else {
             memcpy(&local_f8[16], (void *)a2 + 16, (int64_t)v4 << 2);

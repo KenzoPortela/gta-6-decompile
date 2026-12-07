@@ -16,7 +16,7 @@ void *class_1463c1270::vf133(struct s_14002ff10_1 *a2, uint64_t a3)
 
     v1 = (void *)this->f0x20_64;
     v2 = (v1 == NULL) | (this->f0x68_32 == 0);
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 0)) {
         return ((void *)(VCALL(v1, 133)(v1, a2, v2)));
     }
     v3 = (struct s_141ff4020_32 *)this->f0x10_64;

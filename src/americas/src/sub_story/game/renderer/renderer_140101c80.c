@@ -6,7 +6,7 @@
 
 void sub_140101c80(struct s_140101c80_0 *a1, uint32_t a2, float a3, float a4)
 {
-    uint32_t v1, v5;
+    int32_t v1, v5;
     uint64_t v2, v4, v6, v8;
     void *v3, *v7;
     uint32_t local_54;
@@ -17,8 +17,8 @@ void sub_140101c80(struct s_140101c80_0 *a1, uint32_t a2, float a3, float a4)
         sub_1436cfba0((void *)a1 + 768, local_50, &local_54);
         v1 = *(uint32_u *)&local_50[12];
         if (*(uint8_t *)&local_50[16] == 0) {
-            v2 = v1 >> 4;
             v3 = *(ptr_u *)local_50;
+            v2 = v1 >> 4;
             v4 = v1 & 0xf;
         } else {
             v3 = *(ptr_u *)local_50;
@@ -34,8 +34,8 @@ void sub_140101c80(struct s_140101c80_0 *a1, uint32_t a2, float a3, float a4)
     sub_1436cfba0((void *)a1 + 928, local_50, &local_54);
     v5 = *(uint32_u *)&local_50[12];
     if (*(uint8_t *)&local_50[16] == 0) {
-        v6 = v5 >> 4;
         v7 = *(ptr_u *)local_50;
+        v6 = v5 >> 4;
         v8 = v5 & 0xf;
     } else {
         v7 = *(ptr_u *)local_50;

@@ -29,7 +29,7 @@ int8_t sub_1432084a0(void *a1, void *a2, void *a3)
     v15 = rsqrtps(v14);
     v16 = v_fmul32x4(v_fmuladd32x4(v_fmuladd32x4(u128(0xbf000000bf000000, 0xbf000000bf000000), v_fmul32x4(v_fmul32x4(v15, v15), v14), u128(0x3f0000003f000000, 0x3f0000003f000000)), v15, v15), v_fmul32x4(v10, v_fmul32x4(v_fmuladd32x4(v_fmuladd32x4(u128(0xbf000000bf000000, 0xbf000000bf000000), v_fmul32x4(v_fmul32x4(v8, v8), v7), u128(0x3f0000003f000000, 0x3f0000003f000000)), v8, v8), v2)));
     v17 = v_fadd32x4(v_shuffle32x4(v16, v16, 0, 2, 4, 6), v_shuffle32x4(v16, v16, 1, 3, 5, 7));
-    if (as_f32((uint32_t)v17) > -1.0f) {
+    if (__builtin_expect(!!(as_f32((uint32_t)v17) > -1.0f), 0)) {
         if (1.0f > as_f32((uint32_t)v17)) {
             if (!(60.0f >= as_f32((uint32_t)as_u128(acosf(v17))) * 57.295776f)) {
                 return 0;

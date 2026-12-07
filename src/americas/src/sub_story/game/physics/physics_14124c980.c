@@ -18,7 +18,7 @@ void sub_14124c9c0(void *a1, int32_t a2, uint32_t a3)
 {
     uint64_t v1, v8, v11;
     void *v2, *v3, *v4, *v5, *v7;
-    uint32_t v6, v9, v10;
+    int32_t v6, v9, v10;
 
     v1 = sub_1429ccda0((uint32_t)a2, a3);
     if (a2 > 9) {

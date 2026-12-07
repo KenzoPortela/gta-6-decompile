@@ -14,7 +14,7 @@ void *sub_144feb630(struct s_144feb630_0 *a1, uint64_t a2)
     void *v6;
 
     v1 = *(uint16_u *)((void *)a1 + ((uint64_t)(uint8_t)a2 << 1) + 34);
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 1)) {
         return (void *)(uint64_t)v1;
     }
     v2 = a1->f0x176_16;

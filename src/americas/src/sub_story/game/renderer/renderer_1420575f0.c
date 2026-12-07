@@ -16,7 +16,7 @@ int8_t class_14650c120__vf5(uint64_t a1, struct s_1420575f0_1 *a2)
 
     v1 = *(uint32_u *)(sub_140a22d30(*(uint64_u *)a2->f0x0_64, a2->f0x8_8) + 156);
     v2 = (struct s_1420575f0_33 *)sub_1450f21c0(v1);
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 0)) {
         v3 = 2;
     } else {
         v4 = sub_144ead4e0(v2->f0x8_64, v2->f0x28_64);

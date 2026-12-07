@@ -45,7 +45,7 @@ void *sub_14140f3c0(uint32_t a1)
                 return (void *)(((uint64_t)v2 & 0xffffffffffffff00) | ((v3 | v4) & 1));
             }
         }
-        if (v2->f0x1558_32 != 0) {
+        if (__builtin_expect(!!(v2->f0x1558_32 != 0), 0)) {
             v4 = 1;
         } else {
             v4 = v2->f0x155c_32 != 0;

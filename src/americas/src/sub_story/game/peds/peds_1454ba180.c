@@ -18,7 +18,7 @@ int32_t sub_1454ba180(struct s_1454ba180_0 *a1)
     uint128_t v7;
 
     v1 = a1->f0x94_32;
-    if (v1 >= 1) {
+    if (__builtin_expect(!!(v1 >= 1), 1)) {
         v2 = 1;
         v3 = 1;
         v4 = (rdi & 0xffffffffffffff00) | 1;

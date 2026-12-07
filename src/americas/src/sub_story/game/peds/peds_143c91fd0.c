@@ -24,10 +24,10 @@ int8_t sub_143c91fd0(struct s_143c91fd0_0 *a1, uint32_t a2)
             v4 = a1->f0x44_32;
             v5 = (void *)a1->f0x48_64;
             v6 = sub_140315760(v4, v5, 0xe8046e9f);
-            if ((uint8_t)v6 == 0) {
+            if (__builtin_expect(!!((uint8_t)v6 == 0), 0)) {
                 v7 = sub_1409c4860(v4, v5, 0xe8046e9f);
                 v2 = 1;
-                if ((uint8_t)v7 == 0) {
+                if (__builtin_expect(!!((uint8_t)v7 == 0), 1)) {
                     return v2;
                 }
             } else {

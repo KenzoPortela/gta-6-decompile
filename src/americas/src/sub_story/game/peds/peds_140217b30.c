@@ -18,7 +18,7 @@ void *sub_140217b30(int32_t a1, uint64_t a2, int32_t a3, uint32_t a4)
 
     v1 = (struct s_140217b30_32 *)sub_1451ede80((uint32_t)a1, a2, (uint32_t)a3);
     v2 = (struct s_140217b30_33 *)sub_1451ede80((uint32_t)a1, a2, a4);
-    if (v1 == NULL || v2 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL || v2 == NULL), 0)) {
         return NULL;
     }
     v3 = v2->f0x8_64;

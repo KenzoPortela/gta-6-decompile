@@ -15,11 +15,11 @@ uint64_t class_1466424e0::vf4()
     uint128_t v5;
 
     v1 = ((struct s_140218480_32 *)(*(ptr_u *)(((char *)(sub_145073c10())) + 568)));
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = 0;
     } else {
         v3 = ((char *)((void *)v1)) + 408;
-        if ((uint8_t)sub_1453d4780(((struct s_1405cb100_0 *)(v3))) == 0) {
+        if (__builtin_expect(!!((uint8_t)sub_1453d4780(((struct s_1405cb100_0 *)(v3))) == 0), 0)) {
             v4 = v1->f0x38_f32;
             if (!(v4 > -1.0f)) {
                 v5 = 0xbfc90fdb;

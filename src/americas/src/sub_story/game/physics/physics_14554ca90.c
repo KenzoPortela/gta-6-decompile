@@ -24,7 +24,7 @@ void sub_14554ca90(struct s_14554ca90_0 *a1)
         } while (v3 != 0);
         v1 = (void *)a1->f0x8_64;
     }
-    if (((v1 == NULL) | ((uint64_t)a1 + 16 == (uint64_t)v1)) == 0) {
+    if (__builtin_expect(!!(((v1 == NULL) | ((uint64_t)a1 + 16 == (uint64_t)v1)) == 0), 0)) {
         sub_144d9c130(v1);
     }
     a1->f0x0_32 = 256;

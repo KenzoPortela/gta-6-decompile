@@ -23,7 +23,10 @@ uint64_t class_146472110::vf3(void *a2)
     v1 = (struct s_143558810_32 *)this->f0x8_64;
     v2 = *(uint32_u *)a2;
     v3 = v1->f0x8_32;
-    if (v3 == 0) {
+    if (!(v3 == 0)) {
+        v6 = v3;
+        v7 = v1->f0x17_8 == 0;
+    } else {
         v4 = (uint32_t)sub_1400f6200(10);
         v1->f0x8_32 = v4;
         v1->f0x0_64 = sub_144f97130(v4 > -1 ? (uint64_t)(uint32_t)v4 << 3 : 0xffffffffffffffff);
@@ -37,9 +40,6 @@ uint64_t class_146472110::vf3(void *a2)
         v1->f0x17_8 = 1;
         v6 = v4;
         v7 = 0;
-    } else {
-        v6 = v3;
-        v7 = v1->f0x17_8 == 0;
     }
     v8 = v1->f0x10_32 + 1;
     v1->f0x10_32 = v8;

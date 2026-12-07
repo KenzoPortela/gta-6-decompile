@@ -9,7 +9,7 @@
 int32_t sub_1445518c0(uint32_t a1)
 {
     struct s_1445518c0_32 *v1;
-    uint16_t v2;
+    int16_t v2;
     uint64_t v3, v4, v8, v9, v10;
     void *v5, *v7;
     uint32_t v6;

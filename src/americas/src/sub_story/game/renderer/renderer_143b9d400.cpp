@@ -16,7 +16,7 @@ int32_t class_146534190::vf4(struct s_143b9d400_1 *a2)
     uint64_t v3, v4, v10, v12, v14, v15, v18;
     struct s_143b9d400_34 *v5;
     struct s_143b9d400_36 *v6;
-    uint16_t v7, v8, v9, v11;
+    int16_t v7, v8, v9, v11;
     void *v13, *v17;
 
     v1 = a2->f0x28_32;
@@ -68,7 +68,7 @@ L_b10:
         v18 = 0;
         for (;;) {
             v12 = sub_1415a6af0(v16, v17, *(uint32_u *)(((char *)(v13)) + v18));
-            if ((uint8_t)v12 != 0) {
+            if (__builtin_expect(!!((uint8_t)v12 != 0), 0)) {
                 return v12;
             }
             if (v14 != v18) {

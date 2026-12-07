@@ -7,7 +7,7 @@
 
 void sub_145d414d0(struct s_145d414d0_0 *a1)
 {
-    if (a1->f0x68_32 == 1) {
+    if (__builtin_expect(!!(a1->f0x68_32 == 1), 0)) {
         sub_143da14e0((void *)a1 + 104);
     }
     sub_141288090((void *)a1 + 112);

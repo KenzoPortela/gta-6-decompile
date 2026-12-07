@@ -10,7 +10,7 @@ uint64_t sub_140e49d70(uint32_t a1, void *a2)
     uint128_t local_18;
 
     v1 = (void *)sub_140e49db0(a1);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = 0;
     } else {
         local_18 = *(uint128_t *)a2;

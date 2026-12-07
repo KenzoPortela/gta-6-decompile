@@ -9,21 +9,21 @@ int32_t sub_1455eb230(uint64_t a1)
 
     if ((int32_t)a1 < 0) {
         v1 = (uint32_t)a1 & 0x1fff0000;
-        if (v1 != 0x190000) {
+        if (__builtin_expect(!!(v1 != 0x190000), 0)) {
             if (v1 != 0xc0000) {
-                if ((uint32_t)(a1 + 0x7822fffd) < 32 || (uint32_t)(a1 + 0x7fea2400) < 29) {
+                if (__builtin_expect(!!((uint32_t)(a1 + 0x7822fffd) < 32 || (uint32_t)(a1 + 0x7fea2400) < 29), 0)) {
                     v2 = 3;
                 } else {
                     v3 = (uint32_t)a1 == 0x8086000c;
-                    if ((int32_t)a1 > -2138701812) {
+                    if (__builtin_expect(!!((int32_t)a1 > -2138701812), 0)) {
                         if ((uint32_t)(a1 + 0x76dcadfc) < 3) {
                             return 3;
                         }
                     } else {
-                        if (v3) {
+                        if (__builtin_expect(!!(v3), 1)) {
                             return 3;
                         }
-                        if ((uint32_t)a1 == 0x8000000b) {
+                        if (__builtin_expect(!!((uint32_t)a1 == 0x8000000b), 0)) {
                             return 2;
                         }
                         if ((uint32_t)a1 == 0x800704c7 || (uint32_t)a1 == 0x80070525) {
@@ -37,7 +37,7 @@ int32_t sub_1455eb230(uint64_t a1)
             }
         } else {
             v4 = (uint32_t)a1 + 0x7fe6fed0;
-            if (v4 > 200) {
+            if (__builtin_expect(!!(v4 > 200), 0)) {
                 return 5;
             }
             switch ((int64_t)(int32_t)v4) {

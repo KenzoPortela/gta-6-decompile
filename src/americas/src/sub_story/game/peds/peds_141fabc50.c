@@ -28,7 +28,7 @@ int32_t sub_141fabc50(void *a1, uint32_t a2, void *a3)
         }
     }
     v2 = (struct s_141fabc50_32 *)sub_144da6540(a2);
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 1)) {
         return local_14;
     }
     v3 = (struct s_141fabc50_33 *)v2->f0x10c8_64;

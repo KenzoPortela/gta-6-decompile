@@ -6,7 +6,7 @@
 
 void *sub_1452a3bb0(void *a1, uint32_t a2)
 {
-    int8_t v1;
+    uint8_t v1;
     void *v2, *v3;
     uint32_t v4, v5;
 
@@ -18,7 +18,7 @@ void *sub_1452a3bb0(void *a1, uint32_t a2)
     if (*(uint32_u *)(v2 + 652) == a2) {
         v3 = v2 + 64;
         v4 = *(uint32_u *)(v2 + 480);
-        if (v4 != 0) {
+        if (__builtin_expect(!!(v4 != 0), 0)) {
             v5 = *(uint32_u *)(v2 + 488);
             if (v5 == -1) {
                 return v3;

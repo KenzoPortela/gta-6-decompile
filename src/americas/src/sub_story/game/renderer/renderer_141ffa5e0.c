@@ -18,7 +18,7 @@ void sub_141ffa5e0(void)
         *(uint32_u *)&g_1492e3148 = 0;
         *(uint32_u *)&g_147f4ab54 = 0;
         v1 = *(uint32_u *)&g_14a4b9c20;
-        if (v1 != 0) {
+        if (__builtin_expect(!!(v1 != 0), 0)) {
             *(uint32_u *)&g_14a4b9c20 = v1 - 1;
         }
         *(uint8_t *)&g_14a210ca8 = 0;

@@ -9,7 +9,7 @@ uint64_t sub_141fb6e00(uint8_t a1, uint8_t a2, struct s_141fb6e00_2 *a3)
 {
     uint64_t v1;
 
-    if ((a1 & 1) == 0) {
+    if (__builtin_expect(!!((a1 & 1) == 0), 0)) {
         v1 = 26;
     } else if ((uint8_t)sub_1451ed070() != 0) {
         v1 = 21;

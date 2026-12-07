@@ -26,7 +26,7 @@ uint64_t sub_145453850(void *a1)
         if ((((~*(uint32_u *)(v3 + ((uint64_t)v8 << 2)) & v4) != 0) | (v5 == NULL)) != 0) goto continue_b3;
         v9 = v5 + v8 * v6;
         if (*(uint8_t *)(v9 + 472) != 0) goto continue_b3;
-        if ((uint8_t)sub_140a5c950(*(uint64_u *)(v9 + 32), *(uint16_u *)(v9 + 40), a1) != 0) {
+        if (__builtin_expect(!!((uint8_t)sub_140a5c950(*(uint64_u *)(v9 + 32), *(uint16_u *)(v9 + 40), a1) != 0), 1)) {
             return (uint64_t)v9;
         }
     continue_b3:

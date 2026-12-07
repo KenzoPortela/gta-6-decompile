@@ -14,12 +14,12 @@ uint64_t sub_144975570(struct s_144975570_0 *a1, uint32_t a2, uint32_t a3)
     uint8_t v6;
 
     v1 = (struct s_144975570_32 *)a1->f0x8_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         return (uint64_t)v1;
     }
     v2 = (void *)v1->f0x0_64;
     v1 = (struct s_144975570_32 *)sub_1401cfe60(v2, v1->f0x30_32, a2, a3);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         return (uint64_t)v1;
     }
     v3 = (void *)a1->f0x0_64;

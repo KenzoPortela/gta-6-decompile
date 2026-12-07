@@ -14,7 +14,7 @@ int32_t sub_143dfe770(struct s_143dfe770_0 *a1, void *a2)
         *(uint8_t *)a2 = v1;
         return (v1 & 0xffffffffffffff00) | 1;
     }
-    if ((a1->f0x14_8 & 4) != 0) {
+    if (__builtin_expect(!!((a1->f0x14_8 & 4) != 0), 0)) {
         v2 = (void *)a1->f0x28_64;
     } else {
         v2 = (void *)a1 + 40;

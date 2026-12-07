@@ -6,7 +6,7 @@
 
 void sub_144355280(uint64_t a1, struct class_1466a26d0 *a2)
 {
-    if (a2 != NULL) {
+    if (__builtin_expect(!!(a2 != NULL), 0)) {
         a2->vt = (void *)&g_1466a26d0;
         sub_14583baf0((void *)a2 + 8);
         a2->f0x38_64 = 0;

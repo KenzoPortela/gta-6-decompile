@@ -24,7 +24,7 @@ void sub_14213ce40(struct s_1402a6520_1 *a1, struct s_14213ce40_1 *a2, int32_t a
     if (v1 == 0) {
         return;
     }
-    if (a3 < 0 || ((uint32_t)((uint64_t)1551 >> ((uint8_t)a3 & 0x3f)) & 1) == 0) {
+    if (__builtin_expect(!!(a3 < 0 || ((uint32_t)((uint64_t)1551 >> ((uint8_t)a3 & 0x3f)) & 1) == 0), 0)) {
         v2 = (void *)&g_14ab6c948;
     } else {
         v2 = (void *)(v1 + (int64_t)*(int32_u *)(g_14670ec90 + ((uint64_t)(uint32_t)a3 << 2)) * 40 + 136);

@@ -82,7 +82,7 @@ uint64_t sub_142dc60b0(struct s_142dc60b0_0 *a1, struct s_142dc60b0_1 *a2)
         v9 = (uint32_t)sub_142dc61e0(a1->f0x8_64, v8, v4);
         a1->f0x17f8_32 = v9;
         a1->f0x180c_8 = 0;
-        if (v9 == 0x8451f94f) {
+        if (__builtin_expect(!!(v9 == 0x8451f94f), 0)) {
             a1->f0x17f8_32 = 0xfe490b92;
             a1->f0x180c_8 = 1;
             v6 = v5;
@@ -122,7 +122,7 @@ uint64_t sub_142dc61e0(uint64_t a1, struct s_142dc61e0_1 *a2, struct s_142dc61e0
     uint32_t local_12c;
     uint8_t local_128[258];
 
-    if (a3 != NULL) {
+    if (__builtin_expect(!!(a3 != NULL), 1)) {
         v1 = (struct s_142dc61e0_32 *)a3->f0x20_64;
         if (v1 != NULL) {
             v2 = (struct s_142dc61e0_33 *)v1->f0x28_64;
@@ -151,8 +151,8 @@ L_b6:
         if (v8 != NULL) {
             v9 = v8->f0x1e8_16;
             if (v9 != 0) {
-                v10 = local_12c;
                 v11 = v8->f0x1e0_64;
+                v10 = local_12c;
                 v12 = (uint64_t)((uint32_t)v9 << 2) * 5;
                 do {
                     if (*(uint32_u *)v11 == v10) goto L_b17;
@@ -181,7 +181,7 @@ L_b6:
 L_b17:
     v16 = *(uint32_u *)(v2->f0x10_64 + 840);
     if ((~v16 & 0x410) == 0) {
-        if (v11 != 0) {
+        if (__builtin_expect(!!(v11 != 0), 1)) {
             return *(uint32_u *)(v11 + 4);
         }
         return 0xfe490b92;
@@ -217,7 +217,7 @@ L_b17:
                 sub_144ed0120(local_128, 0, v4);
                 v22 = (struct class_146600350 *)v21->f0x0_64;
                 if (v22 != NULL) {
-                    if ((uint8_t)sub_14519fae0(v22, local_128) != 0) {
+                    if (__builtin_expect(!!((uint8_t)sub_14519fae0(v22, local_128) != 0), 0)) {
                         return 0xfe490b92;
                     }
                 }
@@ -329,8 +329,8 @@ uint64_t sub_142dc6450(void *a1, struct s_142dc6450_1 *a2, void *a3)
         v13 = *(uint32_u *)local_138;
         if (v13 == 0xfe490b92 || v13 == 0x621cb850) {
             v14 = 2;
-            v12 = v13;
             *(uint32_u *)a3 = v14;
+            v12 = v13;
             return v12;
         }
     }

@@ -9,7 +9,7 @@ int32_t class_1464be1d0__vf48(uint64_t a1, void *a2, uint32_t a3)
     struct s_142040c90_33 *v1;
     struct s_142040c90_34 *v2;
 
-    if (a3 != 433) {
+    if (__builtin_expect(!!(a3 != 433), 1)) {
         return 1;
     }
     v1 = (struct s_142040c90_33 *)sub_144da6540(*(uint32_u *)(*(uint64_u *)a2 + 156));

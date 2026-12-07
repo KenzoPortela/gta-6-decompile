@@ -48,7 +48,7 @@ void sub_1420364a0(uint32_t a1, void *a2, void *a3, void *a4, uint64_t a5)
         return;
     }
     v11 = v3->f0xb500_32;
-    if (v11 == 0) {
+    if (__builtin_expect(!!(v11 == 0), 0)) {
         *(uint64_u *)a2 = 0;
     } else {
         v12 = *(uint32_u *)(v10 + 24);
@@ -107,7 +107,7 @@ void sub_1420364a0(uint32_t a1, void *a2, void *a3, void *a4, uint64_t a5)
                     v41 = ctz32(v40);
                     if (*(uint32_u *)(v37 + ((uint64_t)v41 << 3) + 16) != v29) goto continue_142036701;
                     v42 = (v36 << 4) | v41;
-                    if (v42 == -1) {
+                    if (__builtin_expect(!!(v42 == -1), 0)) {
                         *(uint64_u *)a3 = 0;
                         return;
                     }

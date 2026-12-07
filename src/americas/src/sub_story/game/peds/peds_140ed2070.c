@@ -8,12 +8,12 @@
 
 void sub_140ed2070(uint8_t a1, struct s_140ed2070_1 *a2)
 {
-    uint32_t v1;
+    int32_t v1;
     void *v2;
     uint8_t v3;
 
     v1 = (uint32_t)a1 - 1;
-    if (v1 < 15) {
+    if (__builtin_expect(!!(v1 < 15), 0)) {
         switch ((uint64_t)v1) {
         case 0: case 14:
             v2 = (void *)&g_1466cb1d0;

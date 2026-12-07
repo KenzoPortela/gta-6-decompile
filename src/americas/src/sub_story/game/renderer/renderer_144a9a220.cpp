@@ -102,8 +102,8 @@ struct s_144a9a410_0 *sub_144a9a410(struct s_144a9a410_0 *a1)
     a1->f0x18_64 = 0xbf800000ffffffff;
     *(uint64_u *)(((char *)((void *)a1)) + 64) = 0;
     *(uint64_u *)(((char *)((void *)a1)) + 72) = 0x3f00000000000000;
-    *(uint32_u *)local_38 = 0;
     *(uint64_u *)&local_38[8] = 0x500000000;
+    *(uint32_u *)local_38 = 0;
     sub_1409c7a60(((struct s_140341340_1 *)(local_38)), 0.0);
     a1->f0x48_32 = *(uint32_u *)local_38;
     a1->f0x4c_32 = 0x3f000000;
@@ -171,8 +171,8 @@ void sub_144a9a4e0(void *a1, struct s_144a9a4e0_1 *a2)
                     *(uint64_u *)&local_80[40] = a2->f0x50_64;
                     v14 = *(uint128_u *)(((char *)((void *)a2)) + 102);
                     *(uint128_u *)&local_80[48] = *(uint128_u *)(((char *)((void *)a2)) + 88);
-                    *(uint128_u *)&local_80[62] = v14;
                     v15 = (struct s_1450caf90_0 *)a2->f0x78_64;
+                    *(uint128_u *)&local_80[62] = v14;
                     local_30 = (uint64_t)v15;
                     if (v15 != NULL) {
                         sub_1450caf90(v15, &local_30);

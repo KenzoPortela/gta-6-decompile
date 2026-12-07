@@ -12,7 +12,7 @@ uint64_t class_14652f1c0::vf1(uint32_t a2)
     void *v7;
 
     v1 = this->f0x34_32;
-    if (v1 < a2) {
+    if (__builtin_expect(!!(v1 < a2), 0)) {
         v2 = (uint64_t)v1 * 464;
         v3 = ((struct class_14652e060 *)(((char *)((void *)this)) + v2 + 64));
         v4 = (uint64_t)a2 * 464 - v2;

@@ -72,8 +72,8 @@ struct s_142f44f20_0 *sub_142f44f20(struct s_142f44f20_0 *a1)
                         if (sub_overflow_s8(0, *(uint8_t *)(v21 + v23))) goto continue_b18;
                         v24 = (uint64_t)v21 + (v23 << 3) + 16;
                         v25 = *(uint32_u *)v24;
-                        v26 = (void *)v5->f0x10_64;
                         v27 = v5->f0x8_32 - 1;
+                        v26 = (void *)v5->f0x10_64;
                         v28 = (v25 >> 7) & v27;
                         for (;;) {
                             v29 = v26 + v28 * 144;

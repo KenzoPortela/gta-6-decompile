@@ -10,7 +10,7 @@ float sub_1453f1640(struct s_1453f1640_0 *a1, float a2, float a3)
     uint16_t v1, v4;
     uint64_t v2;
     struct s_1453f1640_32 *v3;
-    int32_t v5, v6;
+    uint32_t v5, v6;
     float v7, v8, v9;
     uint128_t v10;
     uint32_t v11, v12;
@@ -55,7 +55,7 @@ L_b8:
     v11 = v6;
     do {
         if (!(*(float_u *)((void *)v3 + ((uint64_t)v11 << 3)) - as_f32((uint32_t)v10) >= 0.0f)) goto continue_1453f16f7;
-        if ((int32_t)v11 < 1) {
+        if (__builtin_expect(!!((int32_t)v11 < 1), 1)) {
             return as_f32(v3->f0x4_32);
         }
         return sub_14082c250(v3, v1, v10, v11);

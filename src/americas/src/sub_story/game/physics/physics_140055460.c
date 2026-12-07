@@ -13,7 +13,7 @@ __regs_t sub_140055460(struct class_1461d96f0 *a1, struct s_140055460_1 *a2)
     uint64_t v2, v4;
     uint128_t v3;
 
-    if (a2 == NULL) {
+    if (__builtin_expect(!!(a2 == NULL), 0)) {
         v1 = 5;
         return __tailcall(sub_1400555d0(a1, v1));
     }

@@ -9,7 +9,7 @@ struct class_1463aada0 *sub_142f0de00(void)
     struct class_1463aada0 *v1;
 
     v1 = (struct class_1463aada0 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(80, 8);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         ((struct class_14639f3e0 *)((struct class_14639f3e0 *)v1))->ctor();
         v1->f0x20_64 = 0;
         v1->f0x28_32 = 0;
@@ -24,7 +24,7 @@ struct class_1463aada0 *sub_142f0de00(void)
 
 void sub_142f0de60(uint64_t a1, struct class_1463aada0 *a2)
 {
-    if (a2 != NULL) {
+    if (__builtin_expect(!!(a2 != NULL), 0)) {
         ((struct class_14639f3e0 *)((struct class_14639f3e0 *)a2))->ctor();
         a2->f0x20_64 = 0;
         a2->f0x28_32 = 0;

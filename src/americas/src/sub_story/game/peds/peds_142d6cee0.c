@@ -190,7 +190,7 @@ void sub_142d6d200(void *a1, void *a2, uint64_t a3)
     struct s_142d6d200_47 *v94;
 
     v1 = (uint64_t)a2 - (uint64_t)a1;
-    if ((int64_t)v1 > 256) {
+    if (__builtin_expect(!!((int64_t)v1 > 256), 0)) {
         if ((int64_t)a3 >= 1) {
             v2 = a2;
             do {
@@ -233,8 +233,8 @@ void sub_142d6d200(void *a1, void *a2, uint64_t a3)
                     if (v19 <= (int32_t)v16->f0x40_32) {
                         v20 = v19;
                     } else {
-                        *(ptr_u *)v14 = v16;
                         *(ptr_u *)a1 = v18;
+                        *(ptr_u *)v14 = v16;
                         v18 = *(ptr_u *)v14;
                         v20 = v18->f0x40_32;
                     }
@@ -268,7 +268,7 @@ void sub_142d6d200(void *a1, void *a2, uint64_t a3)
                     v33 = v4 + v17;
                     v34 = *(ptr_u *)v33;
                     v35 = v34->f0x40_32;
-                    if (v35 > v32) {
+                    if (__builtin_expect(!!(v35 > v32), 1)) {
                         *(ptr_u *)v33 = v28;
                         *(ptr_u *)v4 = v34;
                         v36 = v4 + (v29 << 3);
@@ -549,7 +549,7 @@ L_b1:
     do {
         v97 = *(ptr_u *)(v96 + 8);
         v98 = v97->f0x40_32;
-        if (v98 <= *(int32_u *)(*(uint64_u *)a1 + 64)) {
+        if (__builtin_expect(!!(v98 <= *(int32_u *)(*(uint64_u *)a1 + 64)), 0)) {
             v99 = *(ptr_u *)(v95 - 8);
             v100 = v95;
             while (v98 > (int32_t)v99->f0x40_32) {

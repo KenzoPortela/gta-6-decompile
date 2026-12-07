@@ -16,18 +16,18 @@ void sub_1425d7740(struct s_1425d7740_0 *a1, uint32_t a2)
     struct s_1425d7740_37 *v7;
 
     v1 = *(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8);
-    if (a2 != 1) {
-        if (v1 == 0) {
-            sub_1455db994();
-        }
-        v2 = (struct s_1425d7740_34 *)a1->f0x9868_64;
-        v3 = a1->f0x990c_16;
-    } else {
+    if (!(a2 != 1)) {
         if (v1 == 0) {
             sub_1455db994();
         }
         v2 = (struct s_1425d7740_34 *)a1->f0x9858_64;
         v3 = a1->f0x9908_16;
+    } else {
+        if (v1 == 0) {
+            sub_1455db994();
+        }
+        v3 = a1->f0x990c_16;
+        v2 = (struct s_1425d7740_34 *)a1->f0x9868_64;
     }
     v4 = (struct s_1425d7740_35 *)v2->f0x8_64;
     if (v4 == NULL) {

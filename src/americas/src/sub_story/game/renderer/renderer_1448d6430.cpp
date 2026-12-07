@@ -55,7 +55,7 @@ uint64_t class_14668c5b0__vf1(void)
     uint64_t v1;
 
     v1 = *(uint64_u *)&g_149fe9950;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         v1 = sub_143134c90(*(uint32_u *)(*(uint64_u *)&g_146dd5d48 + 104));
         *(uint64_u *)&g_149fe9950 = v1;
         if (v1 == 0) {
@@ -75,7 +75,7 @@ uint64_t class_14668c5b0__vf3(void)
     uint64_t v1;
 
     v1 = *(uint64_u *)&g_149fe9958;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         v1 = sub_14165d660(*(uint32_u *)(*(uint64_u *)&g_146dd5d48 + 104));
         *(uint64_u *)&g_149fe9958 = v1;
         if (v1 == 0) {
@@ -90,7 +90,7 @@ uint64_t class_14668c5b0__vf4(void)
     uint64_t v1;
 
     v1 = *(uint64_u *)&g_149fe9960;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         v1 = sub_14168dba0(*(uint32_u *)(*(uint64_u *)&g_146dd5d48 + 104));
         *(uint64_u *)&g_149fe9960 = v1;
         if (v1 == 0) {
@@ -118,7 +118,7 @@ void class_14668c5b0::dtor()
     this->f0x40_64 = (uint64_t)&g_14671def8;
     v3 = (void *)this->f0x50_64;
     v4 = this->f0x4c_32;
-    if (v4 != 0) {
+    if (__builtin_expect(!!(v4 != 0), 0)) {
         v5 = ((uint64_t)v4 << 3) + ((uint64_t)v4 << 4);
         do {
             VCALL(v3, 0)(v3, 0);
@@ -128,7 +128,7 @@ void class_14668c5b0::dtor()
         v3 = (void *)this->f0x50_64;
     }
     this->f0x4c_32 = 0;
-    if (v3 != NULL) {
+    if (__builtin_expect(!!(v3 != NULL), 0)) {
         sub_144d9c130(((uint64_t)(v3)));
     }
     this->f0x48_32 = 0;

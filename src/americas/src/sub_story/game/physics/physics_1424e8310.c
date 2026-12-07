@@ -45,8 +45,8 @@ void sub_1424e8310(struct s_1424e8310_0 *a1, uint32_t a2)
             if (sub_overflow_s8(0, *(uint8_t *)v16)) goto continue_b10;
             v17 = (uint64_t)v14 + (v15 << 3) + 16;
             v18 = *(uint32_u *)v17;
-            v19 = (void *)a1->f0x8_64;
             v20 = a1->f0x0_32 - 1;
+            v19 = (void *)a1->f0x8_64;
             v21 = (v18 >> 7) & v20;
             for (;;) {
                 v22 = v19 + v21 * 144;

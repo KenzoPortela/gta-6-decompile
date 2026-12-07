@@ -11,13 +11,13 @@ struct s_1403dd960_0 *sub_14157b6c0(struct s_14157b6c0_0 *a1, uint32_t a2, uint8
     struct s_1403dd960_0 *v1;
     uint64_t v2, v3;
 
-    if (a3 != 0) {
+    if (__builtin_expect(!!(a3 != 0), 0)) {
         v1 = (struct s_1403dd960_0 *)sub_14157b710(a1);
         v2 = a2;
         v3 = (__clobbered_r8 & 0xffffffffffffff00) | 1;
     } else {
         v1 = (struct s_1403dd960_0 *)sub_1403ddb40(a1->f0x9c_32);
-        if (v1 == NULL) {
+        if (__builtin_expect(!!(v1 == NULL), 1)) {
             return v1;
         }
         v2 = a2;

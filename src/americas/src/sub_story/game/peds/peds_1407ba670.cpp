@@ -82,7 +82,7 @@ struct s_1407ba790_0 *sub_1407ba790(struct s_1407ba790_0 *a1, struct class_1463f
     a1->f0x4_32 = v1;
     a1->f0x8_8 = a2->f0x10_8;
     v2 = a2->f0x8_32;
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 0)) {
         v3 = ((uint64_t)v1 & 0xffffffffffff0000) | 0xffff;
     } else {
         v4 = ((struct s_1403d55b0_32 *)(*(ptr_u *)&g_14ab5d000));

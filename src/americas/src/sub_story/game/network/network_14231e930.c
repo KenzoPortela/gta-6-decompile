@@ -68,7 +68,7 @@ int8_t sub_14231e960(struct s_14231e960_0 *a1, uint64_t a2, uint32_t a3, void *a
     }
     v9 = sub_1422fd8a0(a1, (uint32_t)a2, *(uint32_u *)(v2 + ((uint64_t)((uint32_t)v3 & 0x7fffffff) << 3) + 4), a4);
     v10 = 1;
-    if ((uint8_t)v9 == 0) {
+    if (__builtin_expect(!!((uint8_t)v9 == 0), 1)) {
         a2 = (uint32_t)a2;
         *(uint32_u *)a4 = *(uint32_u *)((void *)a1 + ((int64_t)(int32_t)a2 << 2));
         return 0;

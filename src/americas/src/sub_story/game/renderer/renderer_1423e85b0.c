@@ -116,7 +116,7 @@ void sub_1423e85b0(struct s_1423e85b0_0 *a1, struct s_1423e85b0_1 *a2, void *a3,
             }
             v58 = concat256_128(v33, v32);
             *(v256_t *)v30 = v58;
-            if (ne1_256(and256(not256(v58), v10), v256(0, 0, 0, 0))) {
+            if (__builtin_expect(!!(ne1_256(and256(not256(v58), v10), v256(0, 0, 0, 0))), 1)) {
                 v59 = (uint32_t)v3;
                 v60 = *(uint32_u *)a3;
                 v61 = v59 << 2;
@@ -156,7 +156,7 @@ void sub_1423e85b0(struct s_1423e85b0_0 *a1, struct s_1423e85b0_1 *a2, void *a3,
     *(uint32_u *)a4 = v69 >> 2;
     v70 = (uint32_t)v69 & 0xfffffffc;
     v71 = *(uint32_u *)a3;
-    if (v71 < v70) {
+    if (__builtin_expect(!!(v71 < v70), 1)) {
         v72 = ~v71;
         memset(((int64_t)v71 << 3) + a1->f0xb0_64, ((uint64_t)v72 & 0xffffffffffffff00) | 255, ((uint64_t)(v70 + v72) << 3) + 8);
     }

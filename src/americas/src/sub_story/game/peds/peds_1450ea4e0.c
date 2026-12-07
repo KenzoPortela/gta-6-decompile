@@ -22,7 +22,7 @@ uint64_t sub_1450ea500(void *a1)
     bool v5;
 
     v1 = *(uint64_u *)(*(uint64_u *)a1 + 64);
-    if (v1 != (uint64_t)class_1466236a0__vf8) {
+    if (__builtin_expect(!!(v1 != (uint64_t)class_1466236a0__vf8), 0)) {
         v2 = ((fn_t)v1)(a1, 0);
     } else {
         v2 = sub_144e65310(a1 + 32, 0);

@@ -17,11 +17,11 @@ void sub_1410c63b0(struct s_1410c63b0_0 *a1, uint8_t a2)
 
     v1 = (struct s_1410c63b0_32 *)a1->f0x20_64;
     v2 = (struct s_1410c63b0_33 *)sub_1407f5bc0(v1);
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 1)) {
         v3 = 0;
     } else {
         v4 = a1->f0x30_f32;
-        if (!(v4 > 0.0f)) {
+        if (__builtin_expect(!!(!(v4 > 0.0f)), 0)) {
             if (a2 != 0) {
                 v3 = v2->f0x14_32;
                 sub_142f23cf0(a1, v3); return;

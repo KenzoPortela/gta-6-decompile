@@ -50,7 +50,7 @@ void sub_142f55700(struct s_142f55700_0 *a1, uint64_t a2)
         sub_141761b00(v7); return;
     }
     v8 = (struct s_142f55700_35 *)sub_140f371e0(v7->f0x88_32);
-    if (v8 != NULL && v8->f0x2b58_32 == 1) {
+    if (__builtin_expect(!!(v8 != NULL && v8->f0x2b58_32 == 1), 0)) {
         sub_145d22850(a1->f0x4_32, v7); return;
     }
     return;

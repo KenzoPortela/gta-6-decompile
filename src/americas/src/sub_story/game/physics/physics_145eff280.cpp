@@ -17,7 +17,7 @@ struct class_14671a208 *class_14671a208::ctor(struct class_14671a208 *a2)
     this->f0x18_64 = (uint64_t)v1;
     this->f0x10_64 = 1;
     v2 = a2->f0x14_32;
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 1)) {
         return this;
     }
     v3 = (void *)a2->f0x18_64;

@@ -41,8 +41,8 @@ uint32_t sub_1455bc350(void *a1, struct s_1455bc350_1 *a2, struct s_1455bc350_2 
     a2->f0x4_32 = v5;
     v9 = a3->f0x4_32;
     v10 = (int32_t)v5 / 2;
-    if (v9 < v10 && a3->f0x0_32 < v10) {
-        if (v9 != 0) {
+    if (__builtin_expect(!!(v9 < v10 && a3->f0x0_32 < v10), 0)) {
+        if (__builtin_expect(!!(v9 != 0), 0)) {
             memcpy(0, a3->f0x8_64, (uint64_t)v9 << 2);
         }
         a3->f0x0_32 = v10;

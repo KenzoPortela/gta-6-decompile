@@ -87,7 +87,7 @@ void sub_1410bead0(struct s_1410bead0_0 *a1)
     }
     v21 = (void *)a1 + 32;
     a1->f0x4_32 = 0;
-    if (v21 != v1 && v1 != NULL) {
+    if (__builtin_expect(!!(v21 != v1 && v1 != NULL), 0)) {
         sub_144d9c130(v1);
     }
     a1->f0x10_64 = (uint64_t)v21;

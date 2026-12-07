@@ -15,7 +15,7 @@ int32_t sub_1450e61e0(struct s_1450e61e0_0 *a1, struct s_144ff4b00_0 *a2, uint16
     if (((uint32_t)v1 & 0x7fffffff) != 0) {
         return v1;
     }
-    if ((uint32_t)v1 > 0xffff) {
+    if (__builtin_expect(!!((uint32_t)v1 > 0xffff), 0)) {
         v2 = atomic_add32((uint64_t)&a1->f0x10_32, 0xffffffff);
     }
     return sub_144ff4b00(a2, a1->f0x18_32);

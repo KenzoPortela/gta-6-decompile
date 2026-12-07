@@ -36,7 +36,7 @@ uint64_t class_14658fd40::vf29(uint32_t a2)
     struct class_14658fd40 *self = this;
     void *v1, *v8;
     uint64_t v2, v6, v7, v11, v13, v15;
-    uint32_t v3, v4, v5, v9, v10, v14;
+    int32_t v3, v4, v5, v9, v10, v14;
     uint8_t v12;
     bool v16;
 
@@ -46,8 +46,8 @@ uint64_t class_14658fd40::vf29(uint32_t a2)
         v3 = self->f0x88_32;
         if (v3 != 0) {
             v4 = a2 & 0x3fffff;
-            v5 = v4 != 0x3fffff ? v4 : 0xffffffff;
             v6 = ((uint64_t)v3 << 2) + ((uint64_t)v3 << 3);
+            v5 = v4 != 0x3fffff ? v4 : 0xffffffff;
             v7 = 0;
             do {
                 v8 = (void *)(v2 + v7);

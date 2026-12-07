@@ -25,8 +25,8 @@ void sub_142032bb0(struct s_144fa32f0_0 *a1, struct s_142032bb0_1 *a2, uint128_t
     sub_144fa32f0(a1, local_58, 0);
     *(uint64_u *)local_98 = 0x3f800000;
     *(uint64_u *)&local_98[8] = 0;
-    *(uint64_u *)&local_98[16] = 0x3f80000000000000;
     *(uint64_u *)&local_98[24] = 0;
+    *(uint64_u *)&local_98[16] = 0x3f80000000000000;
     *(uint64_u *)&local_98[32] = 0;
     *(uint64_u *)&local_98[40] = 0x3f800000;
     *(uint128_t *)&local_98[48] = 0;

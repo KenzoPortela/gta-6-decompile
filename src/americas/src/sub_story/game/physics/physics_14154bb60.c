@@ -29,7 +29,7 @@ int32_t sub_14154bb60(struct s_14154bb60_0 *a1, struct s_1451d2260_0 *a2)
     local_44 = v6;
     v7 = sub_14039d770(v1);
     v8 = (void *)a1 + 24;
-    if ((uint32_t)v4 == 0) {
+    if (__builtin_expect(!!((uint32_t)v4 == 0), 0)) {
         v9 = v7;
     } else {
         v9 = sub_1451d2260(a2, v8, 4);

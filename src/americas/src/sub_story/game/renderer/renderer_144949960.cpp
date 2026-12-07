@@ -20,8 +20,8 @@ void *class_1466a2030::vf1(void *a2, uint64_t a3, int32_t a4)
     uint8_t local_18[16];
 
     if (a4 > 594352458) {
-        if (a4 < 1337865412) {
-            if (a4 == 594352459) {
+        if (__builtin_expect(!!(a4 < 1337865412), 0)) {
+            if (__builtin_expect(!!(a4 == 594352459), 0)) {
                 v1 = (this->f0x8_32 & 0x10) >> 4;
                 sub_1448fe3a0(a2, v1);
                 return a2;

@@ -25,11 +25,11 @@ int8_t sub_142d9d170(uint32_t a1, void *a2)
     uint64_t local_50;
     uint64_t local_48;
 
-    if (a1 == 0) {
+    if (__builtin_expect(!!(a1 == 0), 0)) {
         return 1;
     }
-    v1 = *(ptr_u *)&g_14abbe2e8;
     v2 = (uint64_t)a1 << 3;
+    v1 = *(ptr_u *)&g_14abbe2e8;
     local_50 = *(uint64_u *)&g_14ab7f650;
     v3 = 0;
     do {

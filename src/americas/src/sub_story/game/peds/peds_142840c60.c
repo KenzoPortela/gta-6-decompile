@@ -12,7 +12,7 @@ int32_t sub_142840c60(uint32_t a1)
 
     v1 = sub_144e72530(a1);
     v2 = (rsi & 0xffffffffffffff00) | 1;
-    if ((uint8_t)v1 != 0) {
+    if (__builtin_expect(!!((uint8_t)v1 != 0), 0)) {
         return v2;
     }
     v3 = sub_144ef6280(a1);

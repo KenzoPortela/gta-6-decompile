@@ -31,7 +31,7 @@ struct s_14563a0e0_0 *sub_14563a0e0(struct s_14563a0e0_0 *a1)
     a1->f0xe0_64 = 0;
     a1->f0xe8_64 = 0;
     v1 = (struct s_14563a0e0_32 *)((void * (*)(FD_ANYARGS))sub_1456136d0)(32);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         ((struct class_146623640 *)((struct class_146623640 *)local_28))->ctor_4();
         _CxxThrowException(local_28, &g_1467e1988);
     }
@@ -42,7 +42,7 @@ struct s_14563a0e0_0 *sub_14563a0e0(struct s_14563a0e0_0 *a1)
     a1->f0xf8_64 = 0;
     a1->f0x100_64 = 0;
     v2 = (struct s_14563a0e0_33 *)((void * (*)(FD_ANYARGS))sub_1456136d0)(40);
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 0)) {
         ((struct class_146623640 *)((struct class_146623640 *)local_28))->ctor_4();
         _CxxThrowException(local_28, &g_1467e1988);
     }
@@ -106,7 +106,7 @@ void sub_14563a350(struct s_14563a350_0 *a1, uint64_t a2)
     v2 = a2 * 104;
     v3 = (void *)sub_1456136d0();
     shadow_2 = (uint64_t)v3;
-    if (v3 == NULL) {
+    if (__builtin_expect(!!(v3 == NULL), 0)) {
         ((struct class_146623640 *)((struct class_146623640 *)local_38))->ctor_4();
         _CxxThrowException(local_38, &g_1467e1988);
     }
@@ -136,7 +136,7 @@ void sub_14563a410(struct s_14563a410_0 *a1, uint64_t a2)
     v2 = a2 << 4;
     v3 = (void *)sub_1456136d0();
     shadow_2 = (uint64_t)v3;
-    if (v3 == NULL) {
+    if (__builtin_expect(!!(v3 == NULL), 0)) {
         ((struct class_146623640 *)((struct class_146623640 *)local_38))->ctor_4();
         _CxxThrowException(local_38, &g_1467e1988);
     }
@@ -146,11 +146,11 @@ void sub_14563a410(struct s_14563a410_0 *a1, uint64_t a2)
     while (v5 != v4) {
         *(uint64_u *)v6 = 0;
         v7 = ((char *)(v6)) + 8;
-        *(uint64_u *)v7 = 0;
         *(uint64_u *)v6 = *(uint64_u *)v5;
+        *(uint64_u *)v7 = 0;
         v8 = ((char *)(v5)) + 8;
-        *(uint64_u *)v7 = *(uint64_u *)v8;
         *(uint64_u *)v5 = 0;
+        *(uint64_u *)v7 = *(uint64_u *)v8;
         *(uint64_u *)v8 = 0;
         v6 = ((char *)(v6)) + 16;
         v5 = ((char *)(v5)) + 16;

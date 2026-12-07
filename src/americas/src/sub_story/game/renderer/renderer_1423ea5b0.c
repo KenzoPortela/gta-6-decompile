@@ -19,7 +19,7 @@ void sub_1423ea5b0(struct s_1423ea5b0_0 *a1, struct s_1423ea5b0_1 *a2, void *a3,
     uint32_t v29, v83, v86;
     int64_t v36;
     void *v41, *v47, *v53, *v60, *v87, *v93, *v94;
-    int32_t v95, v96, v97;
+    uint32_t v95, v96, v97;
     uint128_t local_278;
     uint128_t local_268;
     uint128_t local_258;
@@ -47,7 +47,7 @@ void sub_1423ea5b0(struct s_1423ea5b0_0 *a1, struct s_1423ea5b0_1 *a2, void *a3,
 
     v1 = (struct s_1423ea5b0_33 *)a6;
     v2 = (struct s_1423ea5b0_32 *)a5;
-    if (*(int32_u *)a4 < 1) {
+    if (__builtin_expect(!!(*(int32_u *)a4 < 1), 0)) {
         v3 = 0;
     } else {
         v4 = v2->f0x760_32;
@@ -215,8 +215,8 @@ void sub_1423ea5b0(struct s_1423ea5b0_0 *a1, struct s_1423ea5b0_1 *a2, void *a3,
     }
     *(uint32_u *)a3 = v3;
     v95 = (uint32_t)v3 + 3;
-    *(uint32_u *)a4 = v95 >> 2;
     v96 = (uint32_t)v95 & 0xfffffffc;
+    *(uint32_u *)a4 = v95 >> 2;
     v97 = *(uint32_u *)a3;
     if (v97 < v96) {
         memset(((int64_t)v97 << 3) + a1->f0xb0_64, ((uint64_t)a2 & 0xffffffffffffff00) | 255, ((uint64_t)(uint32_t)(~v97 + v96) << 3) + 8);

@@ -18,7 +18,7 @@ int32_t sub_1454bf6c0(uint64_t a1, uint8_t a2)
 
     v1 = *(uint32_u *)((a1 & 0xfffffffffffffff0) + 156);
     v2 = (struct s_1454bf6c0_32 *)sub_144da10f0(v1);
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 1)) {
         return 0;
     }
     if ((v2->f0x3c3_8 & 0x20) == 0) {

@@ -14,8 +14,8 @@ void sub_14557af40(struct s_14557af40_0 *a1, uint32_t a2, void *a3)
     v2 = a3 + 16;
     *(uint128_t *)v2 = *(uint128_t *)(v1 + 64);
     sub_144f81250((uint64_t)a2 * 80 + a1->f0xf8_64, local_88);
-    v3 = *(uint128_t *)a3;
     v4 = *(uint128_t *)v2;
+    v3 = *(uint128_t *)a3;
     v5 = *(uint128_t *)local_88;
     v6 = *(uint128_t *)&local_88[16];
     v7 = *(uint128_t *)&local_88[32];

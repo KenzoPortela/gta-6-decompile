@@ -42,7 +42,7 @@ void sub_144e6ffd0(void *a1, uint32_t a2, struct s_144e6ffd0_2 *a3)
         v4 = ((uint64_t)v1 * 0x104949cd) >> 37;
     }
     v5 = a1 + (uint64_t)v3 * 160;
-    if (!((*(uint32_u *)(*(uint64_u *)(v5 + 120) + ((uint64_t)(v4 >> 5) << 2)) >> (v4 & 0x1f)) & 1)) {
+    if (__builtin_expect(!!(!((*(uint32_u *)(*(uint64_u *)(v5 + 120) + ((uint64_t)(v4 >> 5) << 2)) >> (v4 & 0x1f)) & 1)), 1)) {
         return;
     }
     sub_1400e8f70(local_2c, 0);

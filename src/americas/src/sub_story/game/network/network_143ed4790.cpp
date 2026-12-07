@@ -196,8 +196,8 @@ void sub_143ed49e0(struct s_143ed49e0_0 *a1, struct s_143ed49e0_1 *a2)
     }
 L_b17:
     a1->f0x0_32 = a2->f0x0_32;
-    a2->f0x0_32 = 0;
     a1->f0x4_32 = v2;
+    a2->f0x0_32 = 0;
     a2->f0x4_32 = 0;
     v11 = a1->f0x8_64;
     if (v11 != 0) {

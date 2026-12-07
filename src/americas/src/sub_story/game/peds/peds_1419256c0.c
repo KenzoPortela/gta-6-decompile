@@ -9,7 +9,7 @@ void sub_1419256c0(struct s_1419256c0_0 *a1, uint32_t a2)
 {
     struct s_1419256c0_32 *v1;
     void *v2, *v5, *v6, *v16, *v17;
-    uint16_t v3, v15, v20;
+    int16_t v3, v15, v20;
     uint64_t v4, v7, v8, v9, v10, v14, v18, v19;
     uint32_t v11, v12;
     struct s_1419256c0_33 *v13;
@@ -25,7 +25,7 @@ void sub_1419256c0(struct s_1419256c0_0 *a1, uint32_t a2)
     v3 = a1->f0x8_16;
     v4 = (uint64_t)v3 << 2;
     v5 = v2 + v4;
-    if (v3 == 0) {
+    if (__builtin_expect(!!(v3 == 0), 0)) {
         v6 = v2;
     } else {
         v7 = v4 - 4;

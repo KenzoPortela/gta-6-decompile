@@ -97,7 +97,7 @@ L_b18:
     } else {
         v30 = (void *)sub_144d9c140(2, (uint64_t)v27 << 1);
         v31 = *(uint32_u *)v25;
-        if (v31 != 0) {
+        if (__builtin_expect(!!(v31 != 0), 1)) {
             memcpy(v30, *(uint64_u *)(v22 + 40), (uint64_t)v31 << 1);
         }
         v32 = (void *)(v22 + 40);
@@ -110,16 +110,16 @@ L_b18:
         v28 = *(uint32_u *)v25;
         v29 = v27;
     }
-    if ((uint32_t)v28 == v29) {
+    if (__builtin_expect(!!((uint32_t)v28 == v29), 0)) {
         v34 = (v29 > 1 ? v29 >> 1 : 1) + v29;
         v35 = (void *)sub_144d9c140(2, (uint64_t)v34 << 1);
         v36 = *(uint32_u *)v25;
-        if (v36 != 0) {
+        if (__builtin_expect(!!(v36 != 0), 0)) {
             memcpy(v35, *(uint64_u *)(v22 + 40), (uint64_t)v36 << 1);
         }
         v37 = (void *)(v22 + 40);
         v38 = *(uint64_u *)v37;
-        if (v38 != 0) {
+        if (__builtin_expect(!!(v38 != 0), 0)) {
             sub_144d9c130(v38);
         }
         *(ptr_u *)v37 = v35;
@@ -128,8 +128,8 @@ L_b18:
     } else {
         v35 = *(ptr_u *)(v22 + 40);
     }
-    v6 = (uint32_t)v28;
     *(uint32_u *)v25 = v28 + 1;
+    v6 = (uint32_t)v28;
     *(uint16_u *)(v35 + (v6 << 1)) = a3;
     return v6;
 }

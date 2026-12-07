@@ -9,7 +9,7 @@
 struct class_146701b30 *class_146701b30::deleting_dtor(uint32_t a2)
 {
     this->dtor();
-    if (a2 != 0) {
+    if (__builtin_expect(!!(a2 != 0), 0)) {
         ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 80);
     }
     return this;
@@ -18,7 +18,7 @@ struct class_146701b30 *class_146701b30::deleting_dtor(uint32_t a2)
 void class_146701b30::dtor()
 {
     this->vt = ((struct class_146701b30_vtbl *)((void *)&g_146701b30));
-    if (this->f0x13c_32 != 0x1ffff) {
+    if (__builtin_expect(!!(this->f0x13c_32 != 0x1ffff), 0)) {
         sub_141307ff0(((char *)((void *)this)) + 316);
     }
     sub_140487090(((struct class_14671af50 *)(((char *)((void *)this)) + 208)));

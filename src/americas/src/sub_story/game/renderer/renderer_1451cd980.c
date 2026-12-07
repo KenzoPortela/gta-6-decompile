@@ -8,7 +8,7 @@ int8_t sub_1451cd980(void)
     uint8_t v1;
     struct s_1451cd980_32 *v2;
 
-    if (sub_145073c10() == 0) {
+    if (__builtin_expect(!!(sub_145073c10() == 0), 0)) {
         v1 = 0;
     } else {
         v2 = (struct s_1451cd980_32 *)sub_145073c10();

@@ -45,7 +45,7 @@ int32_t class_146720e30::vf14()
     this->f0x684_32 = 0x3f800000;
     this->f0x74a_8 = this->f0x74a_8 & 0xfc;
     this->f0x74b_8 = this->f0x74b_8 & 0xfd;
-    if (((uint8_t (*)(FD_ANYARGS))this->vt->vf1)(this, 0.0)   != 0) {
+    if (__builtin_expect(!!(((uint8_t (*)(FD_ANYARGS))this->vt->vf1)(this, 0.0)   != 0), 0)) {
         v1 = (struct s_144ee2e80_0 *)this->f0x10_64;
         v2 = (void *)this->f0x18_64;
         v3 = (struct s_141c29d90_32 *)sub_144ee2e80(v1, v2, 0);

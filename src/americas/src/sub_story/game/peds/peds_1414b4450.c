@@ -27,12 +27,12 @@ void sub_1414b4450(void *a1, struct s_1414b4450_1 *a2, float a3)
             v5 = a2->f0x8_64 + ((uint64_t)v2 << 5);
             v6 = (float)(int32_t)*(int16_u *)v5;
             v7 = as_u32(v6);
-            if (a3 >= v6 && (v3 == -1.0f || v6 > v3)) {
+            if (__builtin_expect(!!(a3 >= v6 && (v3 == -1.0f || v6 > v3)), 0)) {
                 local_38 = *(uint128_t *)(v5 + 16);
                 v3 = v6;
             }
             if (!(v6 >= a3)) goto continue_b7;
-            if (v4 == -1.0f || v4 > v6) {
+            if (__builtin_expect(!!(v4 == -1.0f || v4 > v6), 0)) {
                 local_48 = *(uint128_t *)(v5 + 16);
                 v4 = as_f32(v7);
             }

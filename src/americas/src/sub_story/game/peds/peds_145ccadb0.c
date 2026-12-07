@@ -11,17 +11,17 @@ void sub_145ccadb0(uint32_t a1)
     uint32_t v2;
     uint64_t v3;
 
-    if (a1 < 1001) {
+    if (__builtin_expect(!!(a1 < 1001), 0)) {
         v1 = (void *)&g_1477e2d10;
     } else {
         v1 = (void *)sub_144d9c140(8, (uint64_t)a1 << 3);
     }
     v2 = *(uint32_u *)&g_1477e2d04;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         memcpy(v1, *(uint64_u *)&g_1477e2d08, (uint64_t)v2 << 3);
     }
     v3 = *(uint64_u *)&g_1477e2d08;
-    if (((v3 == 0) | (v3 == (uint64_t)&g_1477e2d10)) == 0) {
+    if (__builtin_expect(!!(((v3 == 0) | (v3 == (uint64_t)&g_1477e2d10)) == 0), 0)) {
         sub_144d9c130(v3);
     }
     *(ptr_u *)&g_1477e2d08 = v1;

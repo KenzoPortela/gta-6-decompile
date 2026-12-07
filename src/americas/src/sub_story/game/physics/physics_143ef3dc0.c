@@ -46,10 +46,10 @@ void sub_143ef3dc0(uint64_t a1, void *a2, struct class_14655e4e0 *a3)
                 if (v5 == v8) goto L_b21;
             }
         }
-        if ((uint32_t)v8 != v5) {
+        if (__builtin_expect(!!((uint32_t)v8 != v5), 0)) {
             v9 = *(ptr_u *)(v6 + ((uint64_t)(uint32_t)v8 << 3));
             for (;;) {
-                if (v9 == a3) {
+                if (__builtin_expect(!!(v9 == a3), 1)) {
                     if ((uint32_t)v8 == v5) break;
                     if (*(uint8_t *)(v3 + 120) == 0) {
                         v10 = a1;
@@ -75,7 +75,7 @@ void sub_143ef3dc0(uint64_t a1, void *a2, struct class_14655e4e0 *a3)
                         for (; v12 != a3; v11 = v13) {
                             for (;;) {
                                 v13 = (uint32_t)v11 + 1;
-                                if (v13 >= v5) {
+                                if (__builtin_expect(!!(v13 >= v5), 1)) {
                                     if (v5 == v13) {
                                         sub_1404b6530(a3);
                                         a1 = v10;
@@ -98,7 +98,7 @@ void sub_143ef3dc0(uint64_t a1, void *a2, struct class_14655e4e0 *a3)
                             v14 = (uint32_t)v11;
                             if (*(uint64_u *)(v6 + (v14 << 3)) != 0) break;
                             v15 = (uint32_t)v11 + 1;
-                            if (v5 == v15) {
+                            if (__builtin_expect(!!(v5 == v15), 1)) {
                                 v14 = v5;
                                 break;
                             }

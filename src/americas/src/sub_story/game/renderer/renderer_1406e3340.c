@@ -9,9 +9,9 @@ float sub_1406e3340(int32_t a1, int32_t a2)
     float v1, v3;
     uint32_t v2, v4;
     uint128_t v5;
-    int32_t v6, v7;
+    uint32_t v6, v7;
 
-    if (a1 >= 1) {
+    if (__builtin_expect(!!(a1 >= 1), 1)) {
         v1 = 1.0f / (float)a2;
         v2 = a1;
         v3 = 1.0f;

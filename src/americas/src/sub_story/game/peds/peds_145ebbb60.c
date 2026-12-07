@@ -17,7 +17,7 @@ uint64_t sub_145ebbb60(void)
     v1 = *(uint32_u *)&g_1477e6f58;
     v2 = *(uint32_u *)&g_1477e6f60;
     v3 = v1 != 0;
-    if (((v2 != 0) & v3) != 1) {
+    if (__builtin_expect(!!(((v2 != 0) & v3) != 1), 1)) {
         v4 = (void *)((rax & 0xffffffffffffff00) | v3);
         *(uint32_u *)&g_1477e6f60 = 0;
         return (uint64_t)v4;

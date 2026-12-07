@@ -13,7 +13,7 @@ int8_t class_1465fcc30::vf4(struct s_1400704c0_1 *a2)
     uint64_t v3;
 
     v1 = (struct class_146600350 *)this->f0x10_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = 0;
     } else {
         v3 = sub_144e6e530(v1, a2);

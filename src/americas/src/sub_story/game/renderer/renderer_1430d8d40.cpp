@@ -14,8 +14,8 @@ struct s_140003fc0_0 *class_1463cc140::vf5(struct s_140003fc0_0 *a2)
     *(uint128_u *)a2 = 0;
     v1 = this->f0x74_32;
     if (v1 != 0) {
-        v2 = (void *)this->f0x78_64;
         v3 = ((uint64_t)v1 << 3) + ((uint64_t)v1 << 5);
+        v2 = (void *)this->f0x78_64;
         v4 = (void *)sub_144d9c140(8, v3);
         a2->f0x8_64 = (uint64_t)v4;
         if (v4 == NULL) {

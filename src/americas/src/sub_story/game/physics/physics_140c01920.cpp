@@ -12,7 +12,7 @@ uint64_t class_1465fccf0::vf4(struct s_14003d350_33 *a2)
     uint8_t local_9f0[128];
     uint8_t local_8e8[2264];
 
-    if (this->f0x18_64 == 0) {
+    if (__builtin_expect(!!(this->f0x18_64 == 0), 1)) {
         return 0;
     }
     memcpy(local_9f0, a2, 264);
@@ -23,7 +23,7 @@ uint64_t class_1465fccf0::vf4(struct s_14003d350_33 *a2)
     if ((uint8_t)sub_140c019b0(v1, a2, local_9f0) == 0) {
         return 0;
     }
-    if (this->f0x20_8 != 1 || a2->f0x78_64 == 0) {
+    if (__builtin_expect(!!(this->f0x20_8 != 1 || a2->f0x78_64 == 0), 1)) {
         *(uint64_u *)&local_9f0[120] = 0;
     } else {
         sub_144ed0150(local_8e8);

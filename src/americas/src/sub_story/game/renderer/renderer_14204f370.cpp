@@ -55,7 +55,7 @@ uint64_t class_146500a50::vf2(struct s_14204f370_1 *a2, uint64_t a3, uint128_t a
         a4 = __clobbered_xmm3;
     }
     v9 = (float)(int32_t)(uint32_t)a2->f0x90_8 * 0.003921569f;
-    if ((v_fcmp_une32x4(v_shuffle32x4(v_shuffle32x4(v_shuffle32x4(v8, v7, 0, 4, 2, 3), v5, 0, 1, 4, 3), insert128(a4, as_u32(v9), 0, 32), 0, 1, 2, 4), *(uint128_u *)&self->f0x20_32) & u128(0x8000000080000000, 0x8000000080000000)) != 0) {
+    if (__builtin_expect(!!((v_fcmp_une32x4(v_shuffle32x4(v_shuffle32x4(v_shuffle32x4(v8, v7, 0, 4, 2, 3), v5, 0, 1, 4, 3), insert128(a4, as_u32(v9), 0, 32), 0, 1, 2, 4), *(uint128_u *)&self->f0x20_32) & u128(0x8000000080000000, 0x8000000080000000)) != 0), 0)) {
         self->f0x20_32 = v8;
         self->f0x24_32 = v7;
         self->f0x28_32 = v5;
@@ -66,7 +66,7 @@ uint64_t class_146500a50::vf2(struct s_14204f370_1 *a2, uint64_t a3, uint128_t a
     v11 = self->f0x30_f32;
     v12 = v10->f0x54_f32;
     v13 = f32_unordered(v11, v12);
-    if (f32_lessgreater(v11, v12) || v13) {
+    if (__builtin_expect(!!(f32_lessgreater(v11, v12) || v13), 0)) {
         self->f0x30_f32 = v12;
         sub_1450b6bd0(((struct class_1465006b0 *)(self)));
         v10 = (struct s_14204f370_34 *)v2->f0x250_64;
@@ -74,7 +74,7 @@ uint64_t class_146500a50::vf2(struct s_14204f370_1 *a2, uint64_t a3, uint128_t a
     v14 = v10->f0x60_f32;
     v15 = self->f0x34_f32;
     v16 = f32_unordered(v15, v14);
-    if (f32_lessgreater(v15, v14) || v16) {
+    if (__builtin_expect(!!(f32_lessgreater(v15, v14) || v16), 0)) {
         self->f0x34_f32 = v14;
         sub_1450b6bd0(((struct class_1465006b0 *)(self)));
     }

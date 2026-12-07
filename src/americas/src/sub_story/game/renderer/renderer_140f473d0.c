@@ -62,7 +62,7 @@ void sub_140f473d0(struct s_140f473d0_0 *a1, struct s_140f473d0_1 *a2)
     for (;;) {
         v14 = (struct s_140f473d0_32 *)a1->f0x240_64;
         v15 = (uint32_t)v13 == 0;
-        if (!v15) {
+        if (__builtin_expect(!!(!v15), 1)) {
             v16 = v13 - 1;
             v17 = v16 & 0x8bb0339a;
             v18 = (void *)v14 + v17 * 112;
@@ -77,8 +77,8 @@ void sub_140f473d0(struct s_140f473d0_0 *a1, struct s_140f473d0_1 *a2)
                     v20 = v21;
                 }
                 if (a1->f0x23c_32 == (uint32_t)v13 * 75 / 100) goto L_b21;
-                *(uint32_u *)v18 = 0x8bb0339a;
                 a1->f0x23c_32 = a1->f0x23c_32 + 1;
+                *(uint32_u *)v18 = 0x8bb0339a;
                 v22 = (struct s_140f473d0_32 *)a1->f0x240_64;
                 v23 = a1->f0x238_32;
                 v24 = (uint32_t)(((uint64_t)v18 - (uint64_t)v22) >> 4) * 0xb6db6db7;
@@ -98,8 +98,8 @@ void sub_140f473d0(struct s_140f473d0_0 *a1, struct s_140f473d0_1 *a2)
                     v25 = v24;
                     v26 = v16;
                 }
-                v28 = a2->f0x0_64;
                 v29 = (void *)v22 + (uint64_t)v25 * 112;
+                v28 = a2->f0x0_64;
                 if (v28 != 0) {
                     ((fn_t)a2->f0x10_64)(((uint64_t)v29 + 23) & 0xfffffffffffffff0, v28, v26, v20);
                     *(uint64_u *)(v29 + 88) = a2->f0x8_64;
@@ -119,7 +119,7 @@ void sub_140f473d0(struct s_140f473d0_0 *a1, struct s_140f473d0_1 *a2)
                 return;
             }
         L_b56:
-            if ((uint32_t)v13 == (uint32_t)v17) {
+            if (__builtin_expect(!!((uint32_t)v13 == (uint32_t)v17), 0)) {
                 return;
             }
             for (;;) {
@@ -184,7 +184,7 @@ void sub_140f473d0(struct s_140f473d0_0 *a1, struct s_140f473d0_1 *a2)
             v39 = v39 + 8;
             v33 = (void *)v33 + 896;
         } while (v34 != v39);
-        if (!v15) {
+        if (__builtin_expect(!!(!v15), 1)) {
             v52 = (uint64_t)(uint32_t)v13 * 112 + (uint64_t)v14;
             v53 = v14;
             for (;;) {

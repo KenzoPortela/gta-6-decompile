@@ -21,7 +21,7 @@ struct s_141fb9cc0_0 *sub_141fb9cc0(struct s_141fb9cc0_0 *a1, struct s_141fb9cc0
     a1->f0xa0_32 = 0;
     v2 = a2->f0x48_32;
     a1->f0x48_32 = v2;
-    if (v2 != 1 && v2 != 2) {
+    if (__builtin_expect(!!(v2 != 1 && v2 != 2), 0)) {
         if (v2 == 0) {
             a1->f0x4c_64 = a2->f0x4c_64;
         }
@@ -39,7 +39,7 @@ struct s_141fb9cc0_0 *sub_141fb9cc0(struct s_141fb9cc0_0 *a1, struct s_141fb9cc0
         if (v3 != 0) {
             v4 = (void *)a2 + 8;
             v5 = (uint64_t)v3 << 3;
-            if (a1->f0x0_32 < v3) {
+            if (__builtin_expect(!!(a1->f0x0_32 < v3), 0)) {
                 a1->f0x0_32 = v3;
             }
             memcpy((void *)a1 + 8, v4, v5);

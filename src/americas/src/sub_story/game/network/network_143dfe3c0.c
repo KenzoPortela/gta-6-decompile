@@ -8,7 +8,7 @@ int32_t sub_143dfe3c0(void *a1, struct s_143dfe3c0_1 *a2)
 {
     struct s_143dfe3c0_32 *v1;
     uint64_t v2, v4;
-    uint32_t v3;
+    int32_t v3;
 
     if (a2 == NULL) {
         return 1;

@@ -8,21 +8,21 @@ struct class_14632c810 *class_14632c810::deleting_dtor(uint64_t a2)
     uint64_t v1, v2, v3, v4, v5;
 
     this->vt = ((struct class_14632c810_vtbl *)((void *)&g_14632c810));
-    if (this->f0x52_16 != 0) {
+    if (__builtin_expect(!!(this->f0x52_16 != 0), 0)) {
         v1 = this->f0x48_64;
         if (v1 != 0) {
             sub_144d9c130(v1);
             a2 = (uint32_t)a2;
         }
     }
-    if (this->f0x42_16 != 0) {
+    if (__builtin_expect(!!(this->f0x42_16 != 0), 0)) {
         v2 = this->f0x38_64;
         if (v2 != 0) {
             sub_144d9c130(v2);
             a2 = (uint32_t)a2;
         }
     }
-    if (this->f0x32_16 != 0) {
+    if (__builtin_expect(!!(this->f0x32_16 != 0), 0)) {
         v3 = this->f0x28_64;
         if (v3 != 0) {
             sub_144d9c130(v3);
@@ -31,7 +31,7 @@ struct class_14632c810 *class_14632c810::deleting_dtor(uint64_t a2)
     }
     if (this->f0x22_16 != 0) {
         v4 = this->f0x18_64;
-        if (v4 != 0) {
+        if (__builtin_expect(!!(v4 != 0), 0)) {
             sub_144d9c130(v4);
             a2 = (uint32_t)a2;
         }

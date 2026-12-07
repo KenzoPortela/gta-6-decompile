@@ -24,16 +24,16 @@ uint64_t class_14646fb50::vf9(uint32_t a2)
     v3 = VCALL(v2, 16)(v2, &g_148968080);
     v4 = VCALL(v2, 16)(v2, &g_1489680a0);
     v5 = VCALL(v2, 16)(v2, &g_1489680c0);
-    if ((uint8_t)v4 != 0 || (uint8_t)v3 != 0 || (uint8_t)v5 != 0) {
+    if (__builtin_expect(!!((uint8_t)v4 != 0 || (uint8_t)v3 != 0 || (uint8_t)v5 != 0), 0)) {
         this->f0x98_16 = this->f0x98_16 & 0x180;
         this->f0x32_16 = ((uint32_t)(uint8_t)v4 << 13) | (((uint32_t)(uint8_t)v3 << 12) | ((uint32_t)this->f0x32_16 & 0xffffcfff));
         v6 = v2->f0x3c_f32;
-        if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+        if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
             sub_1455db994();
         }
         v7 = *(uint64_u *)*(uint64_t __seg_gs *)0x58 + 4824;
         v8 = *(uint32_u *)v7;
-        if (((uint8_t)v8 & 6) != 0) {
+        if (__builtin_expect(!!(((uint8_t)v8 & 6) != 0), 0)) {
             v9 = 256;
         } else {
             if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {

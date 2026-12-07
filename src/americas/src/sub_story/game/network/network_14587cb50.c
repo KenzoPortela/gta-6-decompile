@@ -20,16 +20,16 @@ int32_t sub_14587cb50(struct s_14587cb50_0 *a1, uint8_t a2)
     } else {
         v2 = VTCALL(v1, 7)(a1);
     }
-    if ((uint8_t)v2 == 0) {
+    if (__builtin_expect(!!((uint8_t)v2 == 0), 0)) {
         if (((uint32_t (*)(FD_ANYARGS))VCALL(a1, 5))(a1)   != 1) {
             return 7;
         }
     }
     v3 = ((uint32_t (*)(FD_ANYARGS))VCALL(a1, 5))(a1);
-    if (v3 - 2 <= 2) {
+    if (__builtin_expect(!!(v3 - 2 <= 2), 1)) {
         return 4;
     }
-    if (v3 == 1) {
+    if (__builtin_expect(!!(v3 == 1), 1)) {
         v4 = (uint32_t)(uint8_t)sub_142f8b800(a1) ^ 7;
         return v4;
     }

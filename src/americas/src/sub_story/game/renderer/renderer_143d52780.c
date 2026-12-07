@@ -27,7 +27,7 @@ int32_t sub_143d52780(void *a1, int32_t a2, uint8_t a3)
             v5 = (rsi & 0xffffffffffffff00) | 1;
         } else {
             v6 = v4->f0x13e_8 != 7;
-            if (((a3 ^ 1) | v6) != 0) {
+            if (__builtin_expect(!!(((a3 ^ 1) | v6) != 0), 0)) {
                 v5 = (rsi & 0xffffffffffffff00) | v6;
                 rbp = (rbp & 0xffffffffffffff00) | 1;
                 return (v5 & 0xffffffffffffff00) | (((uint8_t)v5 ^ 1) & (uint8_t)rbp);

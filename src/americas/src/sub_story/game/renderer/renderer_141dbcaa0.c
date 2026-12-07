@@ -50,7 +50,7 @@ void sub_141dbcaa0(struct s_141dbcaa0_0 *a1, uint32_t a2)
         v12 = v12 + 64;
     } while (v6 != v11);
     if (v2 == 0) {
-        if (v1 != NULL) {
+        if (__builtin_expect(!!(v1 != NULL), 0)) {
             sub_144d9c130(v1); return;
         }
         return;

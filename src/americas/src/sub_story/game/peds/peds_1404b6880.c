@@ -16,7 +16,7 @@ int32_t sub_1404b6890(struct s_1404b6890_0 *a1)
 
     a1->f0x1374_32 = 0;
     v1 = (void *)a1->f0x1380_64;
-    if ((uint64_t)a1 + 5008 != (uint64_t)v1 && v1 != NULL) {
+    if (__builtin_expect(!!((uint64_t)a1 + 5008 != (uint64_t)v1 && v1 != NULL), 0)) {
         sub_144d9c130(v1);
     }
     a1->f0x1370_32 = 10;

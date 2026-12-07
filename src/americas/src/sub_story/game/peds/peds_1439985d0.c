@@ -49,7 +49,7 @@ void sub_143998620(struct s_143998620_0 *a1, uint32_t a2, struct s_143998620_2 *
                 v4 = 0;
                 do {
                     v5 = a3->f0x4_32;
-                    if (v5 == a3->f0x0_32) {
+                    if (__builtin_expect(!!(v5 == a3->f0x0_32), 0)) {
                         sub_145795050(a3, (v5 < 2 ? 1 : v5 >> 1) + v5);
                         v6 = a3->f0x4_32;
                     } else {
@@ -104,7 +104,7 @@ void sub_143998740(struct s_143998740_0 *a1, uint32_t a2, uint8_t a3, uint8_t a4
                 v5 = 0;
                 do {
                     v6 = v1->f0x4_32;
-                    if (v6 == v1->f0x0_32) {
+                    if (__builtin_expect(!!(v6 == v1->f0x0_32), 0)) {
                         sub_145795050(v1, (v6 < 2 ? 1 : v6 >> 1) + v6);
                         v7 = v1->f0x4_32;
                     } else {
@@ -158,7 +158,7 @@ void sub_143998880(struct s_143998880_0 *a1, struct s_143998880_1 *a2, uint8_t a
                 v5 = 0;
                 do {
                     v6 = a4->f0x4_32;
-                    if (v6 == a4->f0x0_32) {
+                    if (__builtin_expect(!!(v6 == a4->f0x0_32), 0)) {
                         sub_145795050(a4, (v6 < 2 ? 1 : v6 >> 1) + v6);
                         v7 = a4->f0x4_32;
                     } else {

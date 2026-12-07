@@ -27,7 +27,7 @@ int8_t sub_14204eed0(struct s_14204eed0_0 *a1, struct s_14204eed0_1 *a2, void *a
     v4 = a1->f0x8_16;
     v5 = *(uint32_u *)a3;
     local_4c = v4;
-    if (v5 >= v4) {
+    if (__builtin_expect(!!(v5 >= v4), 0)) {
         return 0;
     }
     v6 = (void *)a1->f0x0_64;

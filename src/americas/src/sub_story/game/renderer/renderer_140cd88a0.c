@@ -18,7 +18,7 @@ void sub_140cd88a0(void *a1, void *a2, uint64_t a3)
     uint64_t local_48;
 
     v1 = (uint64_t)a2 - (uint64_t)a1;
-    if ((int64_t)v1 >= 65) {
+    if (__builtin_expect(!!((int64_t)v1 >= 65), 1)) {
         v2 = a2;
         do {
             v3 = v1 >> 2;
@@ -149,8 +149,8 @@ void sub_140cd88a0(void *a1, void *a2, uint64_t a3)
                     if (v38 <= *(uint32_u *)(v33 + (uint64_t)v40 * 240 + 188)) {
                         v39 = v29;
                     } else {
-                        *(uint16_u *)v29 = v40;
                         *(uint16_u *)a1 = v37;
+                        *(uint16_u *)v29 = v40;
                         v39 = v29;
                     }
                 }
@@ -367,15 +367,15 @@ void sub_140cd88a0(void *a1, void *a2, uint64_t a3)
                 }
             }
             a3 = (a3 >> 2) + (a3 >> 1);
-            if ((int64_t)((uint64_t)v39 - (uint64_t)a1) >= (int64_t)((uint64_t)v2 - (uint64_t)v86)) {
+            if (!((int64_t)((uint64_t)v39 - (uint64_t)a1) >= (int64_t)((uint64_t)v2 - (uint64_t)v86))) {
+                sub_140cd88a0(a1, v39, a3);
+                v2 = a2;
+                a1 = v86;
+            } else {
                 sub_140cd88a0(v86, a2, a3);
                 v2 = v39;
                 a2 = v39;
                 v86 = a1;
-            } else {
-                sub_140cd88a0(a1, v39, a3);
-                v2 = a2;
-                a1 = v86;
             }
             v1 = (uint64_t)v2 - (uint64_t)a1;
         } while ((int64_t)v1 > 64);
@@ -393,7 +393,7 @@ void sub_140cd88a0(void *a1, void *a2, uint64_t a3)
         v109 = *(ptr_u *)&g_147c17738;
         v110 = *(uint16_u *)(v108 + 2);
         v111 = *(uint32_u *)(v109 + (uint64_t)v110 * 240 + 188);
-        if (v111 <= *(uint32_u *)(v109 + (uint64_t)*(uint16_u *)a1 * 240 + 188)) {
+        if (__builtin_expect(!!(v111 <= *(uint32_u *)(v109 + (uint64_t)*(uint16_u *)a1 * 240 + 188)), 0)) {
             v112 = *(uint16_u *)(v107 - 2);
             v113 = v112 * 240;
             v114 = v107;

@@ -15,7 +15,7 @@ int8_t sub_141ffc9b0(struct s_1400ff260_0 *a1, uint16_t a2)
     uint64_t v4;
 
     v1 = (struct s_141ffc9b0_32 *)sub_1400ff260(a1, a2, 0xfe5a8bd6);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v2 = (void *)v1->f0x8_64;
         v3 = (struct s_141ffc9b0_33 *)sub_140c39df0(v1->f0x4_32, v2, 0xa5fc052);
         if (v3 != NULL) {

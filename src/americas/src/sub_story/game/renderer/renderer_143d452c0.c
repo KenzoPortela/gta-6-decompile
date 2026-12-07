@@ -24,7 +24,7 @@ void sub_143d452c0(struct s_143d452c0_0 *a1, uint32_t a2)
     void *v3, *v4, *v10, *v11;
     uint64_t v5, v6, v12, v13;
     struct s_143d452c0_33 *v8;
-    int32_t v9;
+    uint32_t v9;
     struct s_143d452c0_34 *v17;
     struct s_143d452c0_35 *v18;
     struct s_140f41fc0_0 *v19;
@@ -50,7 +50,7 @@ void sub_143d452c0(struct s_143d452c0_0 *a1, uint32_t a2)
             v8 = v4 + v7;
             if (*(uint32_u *)((v7 != 0 ? (uint64_t)v8 : (uint64_t)v7) + 32) == a2) break;
             v6 = v6 + 4;
-            if (v5 == v6) {
+            if (__builtin_expect(!!(v5 == v6), 1)) {
                 return;
             }
         }

@@ -37,11 +37,11 @@ uint64_t class_1465d7ed0__vf1(uint64_t a1, struct s_1442c01b0_1 *a2)
 
     v1 = (struct s_141c22080_1 *)sub_144e6ea00(a2, 0);
     v2 = (struct s_1442c01b0_32 *)sub_144f96a30(a2->f0x80_64);
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 1)) {
         return (uint64_t)v2;
     }
     v3 = (struct s_1442c01b0_33 *)v2->f0x18_64;
-    if (v3 != NULL) {
+    if (__builtin_expect(!!(v3 != NULL), 0)) {
         v4 = (struct s_1442c01b0_35 *)v3->f0x20_64;
         for (;;) {
             v5 = v4->f0xc_32;

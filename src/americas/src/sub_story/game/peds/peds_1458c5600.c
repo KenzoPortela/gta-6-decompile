@@ -28,7 +28,7 @@ int8_t sub_1458c5650(struct s_1458c5650_0 *a1, struct s_1458c5650_1 *a2)
     uint128_t local_28;
 
     sub_141a03550(a2, &local_28);
-    if ((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(0, local_28)) & 7) == 0) {
+    if (__builtin_expect(!!((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(0, local_28)) & 7) == 0), 0)) {
         a1->f0x68_8 = a1->f0x68_8 & 0xfb;
     } else {
         sub_141a03550(a2, &local_38);

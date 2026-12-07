@@ -139,7 +139,7 @@ void sub_1445f1a40(struct s_1445f1a40_0 *a1, struct s_1445f1a40_1 *a2, uint32_t 
         sub_140d0a190(v6, __noarg);
     }
     VCALL(a4, 4)(a4, local_278, local_d8, local_2a0);
-    if (*(uint8_t *)local_278 == 1) {
+    if (__builtin_expect(!!(*(uint8_t *)local_278 == 1), 0)) {
         sub_1458f5d50(((struct s_140ea9c60_2 *)(local_2a0)), local_278, ((struct s_140596330_39 *)(a2->f0x10_64)));
         v9 = ((struct s_1402bd670_32 *)(*(ptr_u *)&local_2a0[16]));
         v9->f0x18_32 = v9->f0x18_32 + 1;
@@ -162,7 +162,7 @@ void sub_1445f1a40(struct s_1445f1a40_0 *a1, struct s_1445f1a40_1 *a2, uint32_t 
         if (v14 == 1) {
             sub_140d0a190(v9, __noarg);
         }
-        if (!v11) {
+        if (__builtin_expect(!!(!v11), 1)) {
             v15 = (struct s_1445f1a40_39 *)sub_140d3da50(((struct class_146634c98 *)(*(uint64_u *)(a2->f0x10_64 + 536))), ((void *)("image")), 5, 0);
             *(ptr_u *)local_1b0 = v15;
             v15->f0x18_32 = v15->f0x18_32 + 1;
@@ -182,7 +182,7 @@ void sub_1445f1a40(struct s_1445f1a40_0 *a1, struct s_1445f1a40_1 *a2, uint32_t 
                 sub_140d0a190(v15, __noarg);
             }
             VCALL(a4, 4)(a4, local_278, &local_108, local_2a0);
-            if (*(uint8_t *)local_278 == 1) {
+            if (__builtin_expect(!!(*(uint8_t *)local_278 == 1), 0)) {
                 if ((uint8_t)sub_145b19b70(a2, ((struct s_14110be40_32 *)(local_2a0)), ((void *)("flash.display.BitmapData")), ((struct s_1402bfcf0_34 *)(a2->f0x1c8_64))) != 0) {
                     v18 = (struct s_1445f1a40_41 *)sub_145af4db0(((struct class_1467365b0 *)(*(uint64_u *)&local_2a0[16])));
                     if (v18 == NULL) {
@@ -209,8 +209,8 @@ void sub_1445f1a40(struct s_1445f1a40_0 *a1, struct s_1445f1a40_1 *a2, uint32_t 
                                 sub_14503e5c0(v26);
                                 v27 = ((struct class_14663bde0 *)(*(ptr_u *)&g_14abcc310));
                                 v28 = v27->vt->vf15__purecall(v27, a1);
-                                *(uint32_u *)local_278 = 3;
                                 *(uint64_u *)local_270 = v28;
+                                *(uint32_u *)local_278 = 3;
                                 *(uint64_u *)local_268 = 0x100000001;
                                 *(v256_u *)&local_268[8] = v256(0, 0, 0, 0);
                                 v29 = (struct s_1445f1a40_44 *)VCALL(v25, 3)(v25, 14);
@@ -279,7 +279,7 @@ void sub_1445f1a40(struct s_1445f1a40_0 *a1, struct s_1445f1a40_1 *a2, uint32_t 
                             sub_140d0a190(v43, __noarg);
                         }
                         VCALL(a4, 4)(a4, local_1b0, local_278, local_2a0);
-                        if (*(uint8_t *)local_1b0 == 1) {
+                        if (__builtin_expect(!!(*(uint8_t *)local_1b0 == 1), 1)) {
                             sub_140d3f3e0(((struct s_140aa0d40_1 *)(local_2a0)), local_1e0, local_1b0);
                             v46 = sub_14534a100(*(uint64_u *)local_1b0);
                             v31 = insert128(v46, as_u32((float)as_f64((uint64_t)v46)), 0, 32);
@@ -406,8 +406,8 @@ void sub_1445f1a40(struct s_1445f1a40_0 *a1, struct s_1445f1a40_1 *a2, uint32_t 
                         }
                         v66->f0x30_64 = (uint64_t)v21;
                         v69 = ((struct class_14663f400 *)(*(ptr_u *)&local_140[48]));
-                        v70 = v53 * 0.05f;
                         v71 = v58 * 0.05f;
+                        v70 = v53 * 0.05f;
                         v69->f0x38_f32 = v70;
                         v69->f0x3c_f32 = v71;
                         v69->f0x40_32 = v31;
@@ -609,7 +609,7 @@ void sub_1445f2800(struct s_1445f2800_0 *a1, void *a2, struct s_1445d6a30_0 *a3)
             *(uint32_u *)local_48 = 0;
             *(uint64_u *)&local_48[8] = 0;
             sub_1445e36e0(((struct s_1445e36e0_0 *)(a1)), local_4c, ((struct class_146634c98 *)(*(uint64_u *)(*(uint64_u *)(*(uint64_u *)(v8->f0x28_64 + 152) + 16) + 536))), ((struct s_14041fc70_0 *)(local_48)), 2);
-            if (*(uint8_t *)local_4c != 1) {
+            if (__builtin_expect(!!(*(uint8_t *)local_4c != 1), 1)) {
                 *(uint8_t *)a2 = 0;
                 v9 = 0;
             } else {

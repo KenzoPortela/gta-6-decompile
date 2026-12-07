@@ -44,7 +44,7 @@ __regs_t sub_1439c19f0(struct s_1439c19f0_0 *a1, struct s_1439c19f0_1 *a2)
     sub_141fcc290(v3);
     sub_141fcc390(v3->f0x8_64);
     v4 = sub_1409d3e70(0x6421b43a, (__clobbered_rdx & 0xffffffffffffff00) | 1);
-    if ((a1->f0x5_8 & 1) != 0) {
+    if (__builtin_expect(!!((a1->f0x5_8 & 1) != 0), 0)) {
         return __tailcall(sub_140999a30(a1, 2));
     }
     v5 = ((int32_t (*)(FD_ANYARGS))sub_1439c1aa0)(v2,   &xmm0);

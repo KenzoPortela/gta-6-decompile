@@ -10,7 +10,7 @@
 struct s_143026800_0 *sub_143026800(struct s_143026800_0 *a1, uint32_t a2, uint64_t a3)
 {
     struct s_143026800_32 *v1;
-    uint16_t v2;
+    int16_t v2;
     struct s_143026800_33 *v3, *v5;
     uint64_t v4, v6;
     void *v7;

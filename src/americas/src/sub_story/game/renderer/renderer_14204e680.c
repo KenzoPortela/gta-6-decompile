@@ -8,7 +8,7 @@
 
 struct s_14204e680_0 *sub_14204e680(struct s_14204e680_0 *a1, void *a2)
 {
-    if (a1->f0x8_8 != 0) {
+    if (__builtin_expect(!!(a1->f0x8_8 != 0), 0)) {
         a1->f0x8_8 = 0;
         sub_140092750(a1, a2);
     } else {

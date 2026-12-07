@@ -30,7 +30,7 @@ struct class_14632bae0 *class_14632bae0::deleting_dtor(uint32_t a2)
             *(uint64_u *)v6 = 0;
             v4 = v4 + 64;
         } while (v3 != v4);
-        if (v2 != NULL) {
+        if (__builtin_expect(!!(v2 != NULL), 0)) {
             sub_144d9c130(((uint64_t)(v2)));
         }
     }

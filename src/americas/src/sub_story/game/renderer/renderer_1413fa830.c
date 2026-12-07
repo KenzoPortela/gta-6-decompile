@@ -17,7 +17,7 @@ void sub_1413fa830(struct s_1413fa830_0 *a1, struct s_1413fa830_1 *a2, void *a3)
     for (;;) {
         v1 = a1->f0x0_32;
         v2 = (void *)a1->f0x8_64;
-        if (v1 == 0) {
+        if (__builtin_expect(!!(v1 == 0), 0)) {
             v3 = 0;
             v4 = 0;
         } else {
@@ -38,8 +38,8 @@ void sub_1413fa830(struct s_1413fa830_0 *a1, struct s_1413fa830_1 *a2, void *a3)
                     for (;;) {
                         v17 = ctz32(v16);
                         if (*(uint64_u *)(v15 + (v17 << 5)) == v5) {
-                            v18 = v1 << 4;
                             v19 = v17 | (v11 << 4);
+                            v18 = v1 << 4;
                             if (v19 == v18) {
                                 v20 = v18;
                             } else {

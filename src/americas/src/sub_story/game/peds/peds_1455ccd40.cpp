@@ -20,7 +20,7 @@ uint64_t class_1465f7260::vf10(void *a2, uint64_t a3, uint128_t a4)
 
     __chkstk();
     v1 = (uint64_t)local_4178 & 0xffffffffffffff80;
-    if (this->f0x12_8 != 0) {
+    if (__builtin_expect(!!(this->f0x12_8 != 0), 0)) {
         return 0x4140;
     }
     v2 = this->f0x11_8;
@@ -42,7 +42,7 @@ uint64_t class_1465f7260::vf10(void *a2, uint64_t a3, uint128_t a4)
             } else {
                 v14 = *(uint64_u *)(((char *)((void *)this)) + ((uint64_t)((uint32_t)v11 >> 6) << 3) + 8);
             }
-            if (((uint8_t)((v_shuffle32x4(v13, v13, 2, 2, 2, 2) ^ v4) >> 32) & 1) == 0) {
+            if (__builtin_expect(!!(((uint8_t)((v_shuffle32x4(v13, v13, 2, 2, 2, 2) ^ v4) >> 32) & 1) == 0), 0)) {
                 v15 = 0;
             } else {
                 v16 = v_shuffle32x8(zext256_128(v14), zext256_128(insert128(v14, *(uint64_u *)(((char *)((void *)this)) + ((uint64_t)((uint32_t)v11 >> 6) << 3) + 8), 64, 64)), 8, 9, 10, 11, 4, 5, 6, 7);
@@ -88,7 +88,7 @@ uint64_t class_1465f7260::vf10(void *a2, uint64_t a3, uint128_t a4)
     v28 = this->f0x1254_32;
     v29 = 0;
     do {
-        if (v28 != 0) {
+        if (__builtin_expect(!!(v28 != 0), 0)) {
             v30 = this->f0x1250_32;
             v31 = v30 == 63 ? 0 : v30 + 1;
             if (this->f0x1020_32 == *(uint32_u *)(((char *)((void *)this)) + ((int64_t)v31 << 3) + 4176)) {
@@ -101,7 +101,7 @@ uint64_t class_1465f7260::vf10(void *a2, uint64_t a3, uint128_t a4)
             }
         }
         v33 = this->f0x1048_f32;
-        if (!(v33 > 0.0f)) {
+        if (__builtin_expect(!!(!(v33 > 0.0f)), 0)) {
             if (0.0f > v33) {
                 v34 = v33 + this->f0x1040_f32;
                 this->f0x1040_f32 = v34;
@@ -137,7 +137,7 @@ uint64_t class_1465f7260::vf10(void *a2, uint64_t a3, uint128_t a4)
                     v46 = v45;
                 }
                 v47 = as_f32(as_u32(v42) ^ 0x80000000);
-                if (v47 > v45) {
+                if (__builtin_expect(!!(v47 > v45), 0)) {
                     v46 = v47;
                 }
                 *(float_u *)v44 = v46;
@@ -189,7 +189,7 @@ uint64_t class_1465f7260::vf10(void *a2, uint64_t a3, uint128_t a4)
             this->f0x1024_f32 = v62 / v61;
             v58 = v62 / v59;
         }
-        if (v38 > v57) {
+        if (__builtin_expect(!!(v38 > v57), 0)) {
             if (v28 > 63) {
                 this->f0x1048_f32 = v58;
                 goto L_b44;
@@ -232,7 +232,7 @@ uint64_t class_1465f7260::vf10(void *a2, uint64_t a3, uint128_t a4)
             v79 = (uint32_t)v71 + 1;
             v71 = v79;
         } while ((uint32_t)v28 != v79);
-        if (v72 != v58) {
+        if (__builtin_expect(!!(v72 != v58), 0)) {
             if (v73 < 1) goto continue_b23;
             v80 = v73;
             do {

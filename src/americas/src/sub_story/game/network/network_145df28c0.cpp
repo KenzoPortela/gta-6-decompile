@@ -46,7 +46,7 @@ void sub_145df2970(struct s_1411d0540_0 *a1, void *a2, void *a3)
         sub_1451c4230(a1);
         sub_1411d04f0(a1, a2);
     }
-    if (a3 != NULL) {
+    if (__builtin_expect(!!(a3 != NULL), 0)) {
         v1 = ((char *)((void *)a1)) + 40;
         sub_1451c4230(((struct s_1408a0000_0 *)(v1)));
         sub_1411d04f0(((struct s_1408a0000_0 *)(v1)), a3); return;
@@ -72,7 +72,7 @@ struct class_1465b5c60 *class_1465b5c60::deleting_dtor(uint32_t a2)
     this->f0x140_64 = (uint64_t)"pH";
     ((struct class_1465b58a0 *)((struct class_1465b58a0 *)((uint64_t)this + 328)))->dtor();
     ((struct class_14654d990 *)((struct class_14654d990 *)this))->dtor();
-    if (a2 != 0) {
+    if (__builtin_expect(!!(a2 != 0), 0)) {
         ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 104);
     }
     return this;

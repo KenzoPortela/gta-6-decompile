@@ -136,7 +136,7 @@ uint64_t sub_1427e8d50(struct class_1462ecf60 *a1)
     uint32_t local_20;
     uint32_t local_1c;
 
-    if ((uint8_t)sub_1428bb380() == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_1428bb380() == 0), 0)) {
         v1 = ((struct class_146194cc0 *)(*(ptr_u *)(*(uint64_u *)&g_14aad3ce0 + 8)));
         v2 = v1->vt->vf18(v1);
         sub_1422de2f0(((struct s_14041e810_0 *)(*(uint64_u *)&g_1478aef18)), (uint8_t)v2);

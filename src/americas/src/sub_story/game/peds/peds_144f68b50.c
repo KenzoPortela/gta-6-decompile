@@ -9,7 +9,7 @@ int8_t sub_144f68b50(uint32_t a1)
     uint8_t v2;
 
     v1 = (struct s_144f68b50_32 *)sub_144f68b80(a1);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = 0;
     } else {
         v2 = (v1->f0xccc0_8 & 2) >> 1;

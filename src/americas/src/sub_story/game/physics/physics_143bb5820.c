@@ -13,7 +13,7 @@ void sub_143bb5820(void)
 
     sub_145b35bd0();
     v1 = *(ptr_u *)&g_14929a660;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_1458f4880(v1->f0x0_64, v1->f0xa_16);
         ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 16);
     }

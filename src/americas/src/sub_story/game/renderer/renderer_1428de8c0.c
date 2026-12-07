@@ -28,11 +28,11 @@ void sub_1428de8c0(uint64_t a1, struct s_1428de8c0_1 *a2)
         }
     }
     v4 = a2->f0x1a_16;
-    if (v4 != 0) {
+    if (__builtin_expect(!!(v4 != 0), 0)) {
         sub_145b17610(a2->f0x10_64, v4);
     }
     v5 = a2->f0xa_16;
-    if (v5 != 0) {
+    if (__builtin_expect(!!(v5 != 0), 0)) {
         sub_145b17610(a2->f0x0_64, v5); return;
     }
     return;

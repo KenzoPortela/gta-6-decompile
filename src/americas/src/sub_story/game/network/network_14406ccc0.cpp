@@ -6,7 +6,7 @@
 
 void class_1465a04e0::vf3()
 {
-    if (this->f0x4b4_32 == 0) {
+    if (__builtin_expect(!!(this->f0x4b4_32 == 0), 0)) {
         sub_145bfe210(this);
         this->f0x4b4_32 = 0xffffffff;
     }

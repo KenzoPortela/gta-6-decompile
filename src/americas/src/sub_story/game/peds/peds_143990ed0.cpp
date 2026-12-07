@@ -24,7 +24,7 @@ uint64_t sub_143990ed0(struct s_143990ed0_0 *a1, uint32_t a2)
         sub_1455db994();
     }
     v1 = *(uint32_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5208);
-    if (v1 > 1) {
+    if (__builtin_expect(!!(v1 > 1), 0)) {
         v2 = 0;
     } else {
         v3 = (void *)a1->f0x958_64;
@@ -51,7 +51,7 @@ uint64_t sub_143990ed0(struct s_143990ed0_0 *a1, uint32_t a2)
                 v13 = 0;
                 do {
                     v14 = ((char *)(v3)) + v13;
-                    if (v14 != NULL) {
+                    if (__builtin_expect(!!(v14 != NULL), 0)) {
                         v15 = ((char *)(v11)) + v13;
                         *(uint32_u *)v14 = *(uint32_u *)(((char *)(v15)) - 24);
                         v16 = ((char *)(v15)) - 16;

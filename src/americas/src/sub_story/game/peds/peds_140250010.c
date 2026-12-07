@@ -29,8 +29,8 @@ void sub_140250010(struct s_140250010_0 *a1)
     }
     *(uint64_u *)&local_78[48] = 0x7ffffffffff;
     v1 = a1->f0x4d0_32;
-    v2 = a1->f0x4e0_64;
     v3 = v1 << 4;
+    v2 = a1->f0x4e0_64;
     if (v3 == 0) {
         v4 = 0;
     } else {
@@ -76,14 +76,14 @@ void sub_140250010(struct s_140250010_0 *a1)
             v7 = v13 >> 4;
             v8 = a1->f0x4e0_64;
             v9 = (v13 & 0xf) << 4;
-            v6 = a1->f0x4d0_32 & 0xfffffff;
             v15 = v9 + (v7 * 272 + v2);
+            v6 = a1->f0x4d0_32 & 0xfffffff;
             if (v15 == v6 * 272 + v8) goto L_b26;
             v10 = (struct s_140250010_35 *)(v15 + 16);
             v4 = v13;
         }
-        v7 = v4 >> 4;
         v6 = a1->f0x4d0_32 & 0xfffffff;
+        v7 = v4 >> 4;
         v13 = v4;
         v8 = a1->f0x4e0_64;
     } else {

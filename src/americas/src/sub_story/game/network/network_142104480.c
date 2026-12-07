@@ -9,7 +9,7 @@ int32_t class_14664bb50__vf4(void)
     struct s_142104480_32 *v1;
 
     v1 = (struct s_142104480_32 *)sub_144ed2680();
-    if (v1->f0x274_32 != 0) {
+    if (__builtin_expect(!!(v1->f0x274_32 != 0), 0)) {
         if (v1->f0x1bc_32 != 0) {
             return sub_1451a42b0((void *)v1 + 444);
         }

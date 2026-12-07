@@ -15,7 +15,7 @@ void sub_1455a0700(void *a1, uint16_t a2, void *a3, struct s_1455a0700_3 *a4)
     bool v9;
     struct s_1455a0700_34 *v10;
 
-    if (a2 == 0) {
+    if (__builtin_expect(!!(a2 == 0), 1)) {
         return;
     }
     v1 = (struct s_1455a0700_32 *)a4->f0x20_64;
@@ -35,9 +35,9 @@ void sub_1455a0700(void *a1, uint16_t a2, void *a3, struct s_1455a0700_3 *a4)
         }
         v10 = (struct s_1455a0700_34 *)sub_1401cfe60(v4, v5, *(uint32_u *)(v6 - 4), *(uint32_u *)v6);
         if (v10 != NULL) {
-            v11 = v10->f0x4_32;
             v12 = v2 + ((uint64_t)v10->f0xa_16 << 2);
-            if (v11 != 0x98e1750c) {
+            v11 = v10->f0x4_32;
+            if (__builtin_expect(!!(v11 != 0x98e1750c), 0)) {
                 if (v11 != 0xf791a95f && v11 != 0x7aaa9f60) goto L_b10;
                 *(uint32_u *)v12 = *(uint32_u *)a3;
                 v13 = 4;

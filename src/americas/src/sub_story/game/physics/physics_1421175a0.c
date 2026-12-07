@@ -12,7 +12,7 @@ void sub_1421175a0(struct s_1421175a0_0 *a1)
     uint64_t v5;
     uint8_t v6;
 
-    if (a1->f0x120_8 <= 1) {
+    if (__builtin_expect(!!(a1->f0x120_8 <= 1), 1)) {
         return;
     }
     v1 = (void *)a1->f0xf0_64;
@@ -26,7 +26,7 @@ void sub_1421175a0(struct s_1421175a0_0 *a1)
     do {
         v5 = a1->f0x118_64 + v3;
         v6 = *(uint8_t *)v5;
-        if (v6 != 1) {
+        if (__builtin_expect(!!(v6 != 1), 0)) {
             r9 = (r9 & 0xffffffffffffff00) | 1;
             if (v6 != 0) goto continue_b7;
         } else {

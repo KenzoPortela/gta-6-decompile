@@ -14,7 +14,7 @@ int32_t sub_14518b7e0(uint64_t a1, uint8_t a2)
     struct s_14518b820_0 *v1, *v2;
 
     v1 = (struct s_14518b820_0 *)sub_144e3e2d0((uint32_t)a1);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = v1;
     } else {
         v2 = (struct s_14518b820_0 *)sub_14518b820(v1, a2);
@@ -25,14 +25,14 @@ int32_t sub_14518b7e0(uint64_t a1, uint8_t a2)
 
 int8_t sub_14518b820(struct s_14518b820_0 *a1, uint8_t a2)
 {
-    uint8_t v1, v2, v25;
+    int8_t v1, v2, v25;
     uint64_t v3, v4, v6, v7, v14, v19, v20, v21, v22;
-    uint32_t v5, v8, v9, v10, v11, v12, v13, v15, v16, v17, v24, v26, v27, v28, v29;
+    int32_t v5, v8, v9, v10, v11, v12, v13, v15, v16, v17, v24, v26, v27, v28, v29;
     bool v18;
     void *v23;
 
     v1 = a1->f0xab_8;
-    if (v1 == a2) {
+    if (__builtin_expect(!!(v1 == a2), 1)) {
         return v1 & 1;
     }
     a1->f0xab_8 = a2;
@@ -59,7 +59,7 @@ int8_t sub_14518b820(struct s_14518b820_0 *a1, uint8_t a2)
                 v14 = *(uint32_u *)&g_147be0308;
                 for (;;) {
                     v15 = *(uint32_u *)(*(uint64_u *)&g_147be0310 + ((uint64_t)((uint32_t)v14 & v13) << 2));
-                    if (v15 != (uint32_t)v14) {
+                    if (__builtin_expect(!!(v15 != (uint32_t)v14), 1)) {
                         v12 = *(uint32_u *)&g_147be0308;
                         if (v15 < (uint32_t)v14) break;
                         v14 = v12;

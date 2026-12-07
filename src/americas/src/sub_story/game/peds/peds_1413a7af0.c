@@ -19,7 +19,7 @@ void sub_1413a7af0(struct s_1413a7af0_0 *a1, struct s_1413a7af0_1 *a2)
         return;
     }
     v1 = a2->f0x2d0_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         v2 = 0;
     } else {
         v3 = (void *)a2->f0x2d8_64;
@@ -36,7 +36,7 @@ void sub_1413a7af0(struct s_1413a7af0_0 *a1, struct s_1413a7af0_1 *a2)
                     v11 = ctz32(v10);
                     if (*(uint32_u *)(v7 + ((uint64_t)v11 << 3) + 16) != 0xfe330559) goto continue_1413a7b61;
                     v12 = (v6 << 4) | v11;
-                    if (v12 == -1) {
+                    if (__builtin_expect(!!(v12 == -1), 1)) {
                         v2 = v1;
                         goto break_b8;
                     }

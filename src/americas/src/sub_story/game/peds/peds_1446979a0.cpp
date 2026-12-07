@@ -36,11 +36,11 @@ int32_t class_14665ef00::vf27(int32_t a2, uint32_t a3)
 {
     uint32_t v1;
 
-    if (a2 >= 0) {
+    if (__builtin_expect(!!(a2 >= 0), 0)) {
         if (a2 != 0) {
             return 1;
         }
-        if (a3 == 2) {
+        if (__builtin_expect(!!(a3 == 2), 1)) {
             v1 = 0;
             this->f0xc4_8 = this->f0xc4_8 | 0x20;
             return v1;
@@ -240,8 +240,8 @@ void sub_144697e10(struct class_14665ef00 *a1)
         *(float_u *)local_98 = f32_fma(-v19, as_f32((uint32_t)v21), *(float_u *)local_98);
         v22 = cosf(v20);
         *(float_u *)&local_98[4] = f32_fma(v19, as_f32((uint32_t)v22), *(float_u *)&local_98[4]);
-        *(uint32_u *)&local_98[8] = 0;
         v23 = *(uint128_t *)local_98;
+        *(uint32_u *)&local_98[8] = 0;
         v24 = v_shuffle32x4(v_fmul32x4(v23, v23), 0, 0, 1, 2, 7);
         v25 = v_fadd32x4(v_shuffle32x4(v24, v24, 0, 2, 4, 6), v_shuffle32x4(v24, v24, 1, 3, 5, 7));
         v26 = v_fadd32x4(v_shuffle32x4(v25, v25, 0, 2, 4, 6), v_shuffle32x4(v25, v25, 1, 3, 5, 7));

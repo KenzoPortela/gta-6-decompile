@@ -12,7 +12,7 @@ int8_t sub_142121050(int32_t a1)
     uint8_t local_38[36];
 
     v1 = (int64_t)a1 << 6;
-    if (*(uint64_u *)(g_149e72938 + v1) != 0) {
+    if (__builtin_expect(!!(*(uint64_u *)(g_149e72938 + v1) != 0), 1)) {
         return 0;
     }
     sub_144e72fd0(local_38);
@@ -29,7 +29,7 @@ int8_t sub_142121050(int32_t a1)
         v2 = *(uint64_u *)(g_149e72960 + v1);
         if (v2 == *(uint64_u *)&local_38[24]) {
             v4 = *(uint32_u *)(g_149e72968 + v1);
-            if (v4 == *(uint32_u *)&local_38[32]) {
+            if (__builtin_expect(!!(v4 == *(uint32_u *)&local_38[32]), 0)) {
                 return 1;
             }
             v2 = v4;

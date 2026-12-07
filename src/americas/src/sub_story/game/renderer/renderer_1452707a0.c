@@ -31,7 +31,7 @@ L_b5:
     v7 = a2->f0x10_f32;
     v8 = a2->f0x14_f32;
     v9 = (uint128_t)as_u32(v7) ^ u128(0x8000000080000000, 0x8000000080000000);
-    if (f32_max_x86(as_f32((uint32_t)v9), v7) > 0.05f) {
+    if (__builtin_expect(!!(f32_max_x86(as_f32((uint32_t)v9), v7) > 0.05f), 0)) {
         v10 = (uint128_t)as_u32(v8) ^ u128(0x8000000080000000, 0x8000000080000000);
     } else {
         v10 = (uint128_t)as_u32(v8) ^ u128(0x8000000080000000, 0x8000000080000000);
@@ -40,7 +40,7 @@ L_b5:
             v12 = f32_unordered(v7, 0.0f);
             if (!f32_lessgreater(v7, 0.0f) && !v12 && !(f32_max_x86(as_f32((uint32_t)v10), v8) > 0.05f)) {
                 v13 = a2->f0x1c_f32;
-                if (v13 != 1.0f) {
+                if (__builtin_expect(!!(v13 != 1.0f), 1)) {
                     v14 = acosf(v13);
                     v15 = as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(a2->f0x18_f32 < 0.0f), u128(0x4000000040000000, 0x4000000040000000), u128(0xc0000000c0000000, 0xc0000000c0000000))) * as_f32((uint32_t)v14);
                     v16 = cosf(v15);
@@ -79,9 +79,9 @@ L_b15:
     *(uint128_t *)((void *)a1 + 48) = v_shuffle32x4(v_shuffle32x4(v32, v_fmuladd32x4(v_fneg32x4(v34), u128(0x4200000042000000, 0x4200000042000000), v32), 4, 5, 2, 3), ((uint128_t)v35 << 64) | v35, 0, 1, 2, 4);
     *(uint128_t *)((void *)a1 + 16) = v_shuffle32x4(v19, 0, 0, 1, 2, 7);
     *(uint128_t *)((void *)a1 + 32) = v_shuffle32x4(v20, 0, 0, 1, 2, 7);
-    if (v5 != 0) {
-        v36 = -1.0f + a2->f0x58_f32;
+    if (__builtin_expect(!!(v5 != 0), 0)) {
         a1->f0x1c_f32 = v1 + -1.0f;
+        v36 = -1.0f + a2->f0x58_f32;
         a1->f0x2c_f32 = v36;
     }
     return;

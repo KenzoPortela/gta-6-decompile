@@ -8,7 +8,7 @@
 int32_t sub_1401dd180(void *a1, struct s_1401dd180_1 *a2, struct s_1401dd180_2 *a3, struct s_1401dd180_3 *a4, uint8_t a5, uint8_t a6)
 {
     uint64_t rbx;
-    uint8_t v1, v2, v6, v7, v27, v35;
+    int8_t v1, v2, v6, v7, v27, v35;
     uint32_t v3, v9, v10, v30, v34, v47;
     struct s_1401dd180_32 *v4;
     struct s_1401dd180_33 *v5;
@@ -26,7 +26,7 @@ int32_t sub_1401dd180(void *a1, struct s_1401dd180_1 *a2, struct s_1401dd180_2 *
     v3 = (rbx & 0xffffffffffffff00) | v2;
     v4 = (struct s_1401dd180_32 *)sub_144eb5520(a1, a2, a3);
     v5 = (struct s_1401dd180_33 *)sub_144eb5520(a1, a3, a4);
-    if (v4 == NULL || v5 == NULL) {
+    if (__builtin_expect(!!(v4 == NULL || v5 == NULL), 1)) {
         return v3;
     }
     v6 = v4->f0x1b_8;

@@ -48,7 +48,7 @@ int32_t class_146669180::vf28()
         sub_144ecf9b0();
         return v2;
     }
-    if (sub_1406ca280(((struct s_1400016d0_33 *)(((char *)(v6)) + v4 * v3->f0x8_32))) == 0) {
+    if (__builtin_expect(!!(sub_1406ca280(((struct s_1400016d0_33 *)(((char *)(v6)) + v4 * v3->f0x8_32))) == 0), 1)) {
         v2 = 1;
         sub_144ecf9b0();
         return v2;

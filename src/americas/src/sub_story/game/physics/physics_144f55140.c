@@ -34,15 +34,15 @@ int32_t sub_144f55140(struct s_144f55140_0 *a1, uint32_t a2)
         *(uint64_u *)v6 = *(uint64_u *)local_2c;
         *(uint32_u *)(v6 + 8) = *(uint32_u *)&local_2c[8];
         v7 = a1->f0x2c_32;
-        if (v7 == a1->f0x28_32) {
+        if (__builtin_expect(!!(v7 == a1->f0x28_32), 0)) {
             v8 = (v7 > 1 ? v7 >> 1 : 1) + v7;
             v9 = (void *)sub_144d9c140(2, (uint64_t)v8 << 1);
             v10 = a1->f0x2c_32;
-            if (v10 != 0) {
+            if (__builtin_expect(!!(v10 != 0), 0)) {
                 memcpy(v9, a1->f0x30_64, (uint64_t)v10 << 1);
             }
             v11 = a1->f0x30_64;
-            if (v11 != 0) {
+            if (__builtin_expect(!!(v11 != 0), 0)) {
                 sub_144d9c130(v11);
             }
             a1->f0x30_64 = (uint64_t)v9;
@@ -52,8 +52,8 @@ int32_t sub_144f55140(struct s_144f55140_0 *a1, uint32_t a2)
             v12 = v7;
             v9 = (void *)a1->f0x30_64;
         }
-        v5 = (uint32_t)v12;
         a1->f0x2c_32 = v12 + 1;
+        v5 = (uint32_t)v12;
         *(uint16_u *)(v9 + (v5 << 1)) = a2;
     }
     return v5;

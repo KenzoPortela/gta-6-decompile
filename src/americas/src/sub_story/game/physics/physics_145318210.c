@@ -24,7 +24,7 @@ int8_t sub_145318210(struct s_145318210_0 *a1, uint32_t a2)
         for (;;) {
             v6 = *(uint32_u *)(v2 + v4 + 20) == a2;
             v5 = v6;
-            if (v6) {
+            if (__builtin_expect(!!(v6), 1)) {
                 return v5;
             }
             if (v3 == v4) {

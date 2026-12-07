@@ -17,15 +17,15 @@ void sub_141fa99a0(struct s_141fa99a0_0 *a1, uint32_t a2)
     v2 = a1->f0x4_32;
     if (v2 != 0) {
         v3 = (void *)a1->f0x8_64;
-        v4 = (uint64_t)v2 * 120;
         v5 = *(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5192;
+        v4 = (uint64_t)v2 * 120;
         v6 = 0;
         do {
             v7 = (void *)(v1 + v6);
             if (v7 == NULL) goto continue_b10;
             v8 = v3 + v6;
             *(uint32_u *)v7 = *(uint32_u *)v8;
-            if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+            if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
                 sub_1455db994();
             }
             v9 = *(uint64_u *)v5;

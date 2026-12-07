@@ -21,12 +21,12 @@ int8_t sub_1420f50f0(uint32_t a1, uint32_t a2)
     if (v3 == NULL) {
         return 0 >= a2;
     }
-    if ((a1 & 3) != 1) {
+    if (__builtin_expect(!!((a1 & 3) != 1), 0)) {
         v4 = 0;
     } else {
         v4 = v3->f0x1c0_32;
     }
-    if ((a1 & 0x30) == 16) {
+    if (__builtin_expect(!!((a1 & 0x30) == 16), 0)) {
         v4 = v4 + v3->f0x1e0_32;
     }
     if ((a1 & 0xc) == 4) {

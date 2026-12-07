@@ -36,14 +36,14 @@ int8_t sub_144f16cd0(struct s_144f16cd0_0 *a1)
         return 1;
     }
     v9 = (struct s_144f16cd0_34 *)sub_144da0df0(v8);
-    if (v9 == NULL || (v9->f0x28_8 & 6) != 0) {
+    if (__builtin_expect(!!(v9 == NULL || (v9->f0x28_8 & 6) != 0), 1)) {
         return 1;
     }
     v10 = (struct s_144f16cd0_34 *)a1->f0x40_64;
     v11 = (uint64_t)((uint32_t)*(uint8_t *)&g_14abbe8d0 << 1) * 3;
     v12 = (void *)v10 + v11;
     v13 = *(uint8_t *)(v12 + 24);
-    if (v13 == 30) {
+    if (__builtin_expect(!!(v13 == 30), 0)) {
         v14 = *(uint8_t *)(v12 + 25);
         if (v14 != 30) {
             v15 = v14;

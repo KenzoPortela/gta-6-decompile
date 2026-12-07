@@ -39,7 +39,7 @@ uint64_t sub_1430a4880(struct s_1430a4880_0 *a1, uint64_t a2, uint64_t a3, uint6
     v2 = (struct s_1430a4880_33 *)sub_1450f21c0(v1->f0x9c_32);
     if (v2 != NULL) {
         v3 = sub_144ead4e0(v2->f0x8_64, v2->f0x28_64);
-        if ((uint8_t)v3 != 0) {
+        if (__builtin_expect(!!((uint8_t)v3 != 0), 0)) {
             return v3;
         }
     }

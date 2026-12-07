@@ -68,13 +68,13 @@ struct s_145973f70_0 *sub_145973f70(struct s_145973f70_0 *a1, uint64_t a2, struc
     sub_140bdbfb0((void *)a1 + 72, a1, a4);
     v3 = a3->f0x8_64;
     a1->f0x68_64 = (uint64_t)a1;
-    a1->f0x70_64 = v3;
     a1->f0x78_64 = (uint64_t)&a1->f0x78_64;
+    a1->f0x70_64 = v3;
     a1->f0x80_64 = (uint64_t)&a1->f0x78_64;
     v4 = a4->f0x8_64;
     a1->f0x88_64 = (uint64_t)a1;
-    a1->f0x90_64 = v4;
     a1->f0x98_64 = (uint64_t)&a1->f0x98_64;
+    a1->f0x90_64 = v4;
     a1->f0xa0_64 = (uint64_t)&a1->f0x98_64;
     a1->f0xa8_64 = (uint64_t)a1;
     a1->f0xb0_64 = a2 + 152;

@@ -26,11 +26,11 @@ int32_t class_146404350__vf59(uint64_t a1, struct s_145b13f00_1 *a2, struct s_14
     uint64_t v1;
 
     v1 = sub_145b13f60(a2->f0x9c_32, a3);
-    if ((uint8_t)v1 != 0) {
+    if (__builtin_expect(!!((uint8_t)v1 != 0), 0)) {
         a3->f0x98_32 = 2;
     } else {
         v1 = sub_145b14040(a2, a3);
-        if ((uint8_t)v1 != 0) {
+        if (__builtin_expect(!!((uint8_t)v1 != 0), 0)) {
             a3->f0x98_32 = 1;
         } else {
             a3->f0x98_32 = 4;
@@ -78,7 +78,7 @@ int8_t sub_145b13ff0(void *a1, float a2)
     uint8_t v4;
 
     v1 = sub_1450e52e0(a1 + 16, 25);
-    if ((uint32_t)v1 != 0) {
+    if (__builtin_expect(!!((uint32_t)v1 != 0), 0)) {
         v2 = f32_to_i64_trunc(a2 * 1000.0f);
         v3 = ((int32_t (*)(FD_ANYARGS))sub_144dc06c0)((uint32_t)v1, 25);
         v4 = (uint32_t)v3 < v2;

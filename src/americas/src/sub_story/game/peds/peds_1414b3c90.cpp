@@ -25,7 +25,7 @@ void sub_1414b3cc0(struct class_1465053a0 *a1)
     struct s_14404d6e0_0 *v1;
 
     v1 = (struct s_14404d6e0_0 *)sub_144e8f430(((char *)((void *)a1)) + 16, *(uint32_u *)&g_14999e70c);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_14404d6e0(v1); return;
     }
     return;
@@ -47,7 +47,7 @@ void sub_1414b3cf0(struct class_1465053a0 *a1)
     sub_140004b40(((struct s_140004b40_0 *)(&g_148fdf520)));
     sub_140e49810(&local_3c, a1->f0x264_32, a1->f0x294_8);
     v1 = local_3c;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = *(uint32_u *)g_148fdd490;
         if (v2 != 0) {
             v3 = v2 - 1;
@@ -216,7 +216,7 @@ void sub_1414b4030(uint32_t a1)
         v8 = *(uint128_t *)v7;
         v9 = movemask8x16(v_select8x16(v8, v_neg8x16(v8), v8) & v_ne8x16(v8, 0));
         v10 = v9 == 0 ? 16 : ctz32(v9);
-        if (v1 != v2) {
+        if (__builtin_expect(!!(v1 != v2), 1)) {
             if (v10 == 0) break;
             v11 = *(uint32_u *)g_148fdd490;
             v12 = v11 + 0x1ffffff;
@@ -226,7 +226,7 @@ void sub_1414b4030(uint32_t a1)
                 v15 = (v13->f0x0_32 >> 7) & v12;
                 if (v2 - v15 + (v2 < v15 ? v11 : 0) <= (v1 < v15 ? v11 : 0) + (v1 - v15)) break;
                 v14 = v14 + 1;
-                if (v10 == v14) {
+                if (__builtin_expect(!!(v10 == v14), 1)) {
                     v16 = v10;
                     goto L_b12;
                 }

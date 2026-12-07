@@ -38,7 +38,7 @@ void *sub_1441f92f0(struct s_1441f9390_0 *a1, uint32_t a2, uint32_t a3, uint32_t
     struct s_1441f92f0_34 *v7;
     uint64_t local_38;
 
-    if (a4 > 5) {
+    if (__builtin_expect(!!(a4 > 5), 0)) {
         return NULL;
     }
     local_38 = 0;
@@ -140,7 +140,7 @@ void sub_1441f9500(struct s_1441f9390_0 *a1, uint32_t a2, uint32_t a3, uint32_t 
     struct s_1456dab20_0 *v1;
 
     v1 = (struct s_1456dab20_0 *)sub_1441f92f0(a1, a2, a3, a4);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_1456dab20(v1); return;
     }
     return;

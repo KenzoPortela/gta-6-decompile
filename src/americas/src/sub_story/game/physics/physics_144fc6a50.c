@@ -7,7 +7,7 @@
 
 void sub_144fc6a50(struct s_144fc6a50_0 *a1, uint32_t a2, void *a3, uint8_t a4)
 {
-    uint64_t v1, v4, v5, v6, v7, v9, v10;
+    int64_t v1, v4, v5, v6, v7, v9, v10;
     bool v2, v8;
     uint8_t v3, v12;
     struct s_144fc6a50_34 *v11;
@@ -34,7 +34,7 @@ void sub_144fc6a50(struct s_144fc6a50_0 *a1, uint32_t a2, void *a3, uint8_t a4)
             }
         }
         sub_140119df0(a1, a4);
-        if (v2) {
+        if (__builtin_expect(!!(v2), 1)) {
             v3 = 0;
             break;
         }

@@ -40,7 +40,7 @@ int32_t class_1463af690::vf27(uint32_t a2, uint32_t a3)
     struct s_142fda0e0_32 *v1;
     uint32_t v2;
 
-    if ((int32_t)a2 >= 0) {
+    if (__builtin_expect(!!((int32_t)a2 >= 0), 1)) {
         if (a2 > 5) {
             return 1;
         }
@@ -53,7 +53,7 @@ int32_t class_1463af690::vf27(uint32_t a2, uint32_t a3)
             }
             break;
         case 1:
-            if (a3 == 2) {
+            if (__builtin_expect(!!(a3 == 2), 0)) {
                 v2 = 0;
                 this->f0xc4_8 = this->f0xc4_8 | 0x20;
                 return v2;
@@ -62,7 +62,7 @@ int32_t class_1463af690::vf27(uint32_t a2, uint32_t a3)
                 sub_142fda300(this, v1->f0x9c_32);
                 return 0;
             }
-            if (a3 != 0) {
+            if (__builtin_expect(!!(a3 != 0), 0)) {
                 return 0;
             }
             sub_142fda210(this, v1);
@@ -74,7 +74,7 @@ int32_t class_1463af690::vf27(uint32_t a2, uint32_t a3)
             }
             break;
         case 3:
-            if (a3 == 2) {
+            if (__builtin_expect(!!(a3 == 2), 0)) {
                 v2 = 0;
                 this->f0xc4_8 = this->f0xc4_8 | 0x20;
                 return v2;
@@ -83,13 +83,13 @@ int32_t class_1463af690::vf27(uint32_t a2, uint32_t a3)
                 sub_142fda630(this, v1->f0x9c_32);
                 return 0;
             }
-            if (a3 != 0) {
+            if (__builtin_expect(!!(a3 != 0), 0)) {
                 return 0;
             }
             sub_142fda590(v1);
             return 0;
         case 4:
-            if (a3 == 2) {
+            if (__builtin_expect(!!(a3 == 2), 0)) {
                 v2 = 0;
                 this->f0xc4_8 = this->f0xc4_8 | 0x20;
                 return v2;
@@ -98,7 +98,7 @@ int32_t class_1463af690::vf27(uint32_t a2, uint32_t a3)
                 sub_142fda7f0(((struct class_1463fa7c0 *)(this)));
                 return 0;
             }
-            if (a3 != 0) {
+            if (__builtin_expect(!!(a3 != 0), 0)) {
                 return 0;
             }
             sub_142fda690(this, v1);
@@ -112,7 +112,7 @@ int32_t class_1463af690::vf27(uint32_t a2, uint32_t a3)
             __unreachable();
         }
     }
-    if ((a3 & 0xfffffffd) != 0) {
+    if (__builtin_expect(!!((a3 & 0xfffffffd) != 0), 0)) {
         return 0;
     }
     v2 = 0;

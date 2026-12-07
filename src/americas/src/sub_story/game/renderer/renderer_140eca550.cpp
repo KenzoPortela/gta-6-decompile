@@ -51,15 +51,15 @@ void *sub_140eca610(struct s_140eca610_0 *a1)
     v3 = (void *)a1->f0x70_64;
     v4 = *(uint32_u *)(VCALL(v3, 21)(v3)   + 468);
     if (a1->f0x3c_32 < v4) {
-        if (a1->f0x38_32 < v4) {
+        if (__builtin_expect(!!(a1->f0x38_32 < v4), 1)) {
             v5 = (uint64_t)v4 << 1;
             v6 = (void *)sub_144d9c140(2, v5);
             v7 = a1->f0x3c_32;
-            if (v7 != 0) {
+            if (__builtin_expect(!!(v7 != 0), 0)) {
                 memcpy(v6, ((void *)(a1->f0x40_64)), (uint64_t)v7 << 1);
             }
             v8 = a1->f0x40_64;
-            if (v8 != 0) {
+            if (__builtin_expect(!!(v8 != 0), 0)) {
                 sub_144d9c130(v8);
             }
             a1->f0x40_64 = (uint64_t)v6;

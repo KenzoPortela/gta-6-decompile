@@ -23,7 +23,7 @@ void class_1467490d0::vf11(uint32_t a2, struct s_140aa0d40_1 *a3)
         return;
     }
     sub_140d3f3e0(((struct s_140aa0d40_1 *)(((char *)((void *)a3)) + 32)), &local_1b, ((char *)((void *)this)) + 72);
-    if (a2 >= 3 && local_1b != 0) {
+    if (__builtin_expect(!!(a2 >= 3 && local_1b != 0), 0)) {
         sub_140d3f3e0(((struct s_140aa0d40_1 *)(((char *)((void *)a3)) + 64)), &local_1c, ((char *)((void *)this)) + 80);
         if (a2 >= 4 && local_1c != 0) {
             sub_140d3f3e0(((struct s_140aa0d40_1 *)(((char *)((void *)a3)) + 96)), local_19, ((char *)((void *)this)) + 88);

@@ -18,7 +18,7 @@ void sub_145f29d90(struct s_145f29d90_0 *a1)
     if (v1 <= v2) {
         return;
     }
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 0)) {
         v3 = a1->f0x8_64;
         if (v3 != 0) {
             sub_144d9c130(v3);

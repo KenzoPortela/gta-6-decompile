@@ -11,16 +11,16 @@
 
 uint64_t sub_141521d00(struct s_144237490_0 *a1)
 {
-    if ((uint8_t)sub_1413edb20(a1) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_1413edb20(a1) != 0), 0)) {
         return sub_145767c60(a1);
     }
-    if ((uint8_t)sub_141521d80(a1) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_141521d80(a1) != 0), 0)) {
         return sub_145767d60(a1);
     }
-    if ((uint8_t)sub_141521db0(a1) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_141521db0(a1) != 0), 0)) {
         return sub_144237490(a1);
     }
-    if ((uint8_t)sub_141521de0(a1) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_141521de0(a1) != 0), 0)) {
         return sub_144237500(a1);
     }
     return 0;

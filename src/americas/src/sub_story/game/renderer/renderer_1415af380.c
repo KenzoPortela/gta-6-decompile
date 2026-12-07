@@ -26,7 +26,7 @@ void sub_1415af380(struct s_1415af380_0 *a1)
 
     v1 = a1->f0x9c_32;
     v2 = (struct s_14081be30_0 *)sub_144edb7b0(v1);
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 0)) {
         sub_1415af3e0(v2);
         v3 = a1->f0x9c_32;
     } else {
@@ -40,7 +40,7 @@ void sub_1415af3c0(uint32_t a1)
     struct s_1415af420_0 *v1;
 
     v1 = (struct s_1415af420_0 *)sub_1454dcdb0(a1);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_1415af400(v1); return;
     }
     return;
@@ -64,7 +64,7 @@ void sub_1415af420(struct s_1415af420_0 *a1)
     int32_t v2, v9, v12;
     uint64_t v4, v7, v10, v15, v16;
     struct s_1415af420_32 *v5;
-    uint32_t v6;
+    int32_t v6;
     int64_t v14;
     uint64_t local_48;
 
@@ -100,7 +100,7 @@ void sub_1415af420(struct s_1415af420_0 *a1)
                     local_48 = (uint64_t)v11;
                     memcpy(v11, v8, v10 << 2);
                 }
-                if (v8 != NULL) {
+                if (__builtin_expect(!!(v8 != NULL), 0)) {
                     sub_144d9c130(v8);
                 }
             }

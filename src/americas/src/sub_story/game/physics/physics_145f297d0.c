@@ -31,7 +31,7 @@ float class_14667c950__vf13(struct class_14667c950 *self, void *a2, uint64_t a3,
         v10 = self->f0x28_64;
         v11 = (struct s_145f297d0_32 *)self->f0x8_64;
         v12 = v11 == NULL;
-        if (v12 || self->f0x18_16 != 0) {
+        if (__builtin_expect(!!(v12 || self->f0x18_16 != 0), 0)) {
             v13 = (struct s_1447dbe40_1 *)self->f0x10_64;
             v14 = (uint64_t)self->vt->vf4;
             if (v14 != (uint64_t)sub_144f76f90) {
@@ -42,7 +42,7 @@ float class_14667c950__vf13(struct class_14667c950 *self, void *a2, uint64_t a3,
         } else {
             v13 = (struct s_1447dbe40_1 *)v11->f0x0_64;
             v16 = (uint64_t)self->vt->vf4;
-            if (v16 != (uint64_t)sub_144f76f90) {
+            if (__builtin_expect(!!(v16 != (uint64_t)sub_144f76f90), 1)) {
                 v15 = ((uint32_t (*)(FD_ANYARGS))((fn_t)v16))(self);
             } else {
                 v15 = v11->f0x8_16;

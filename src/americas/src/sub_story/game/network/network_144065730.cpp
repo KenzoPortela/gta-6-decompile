@@ -9,7 +9,7 @@ struct class_1465a0700 *sub_144065730(uint64_t a1, void *a2)
     struct class_1465a0700 *v1;
 
     v1 = (struct class_1465a0700 *)sub_144f97130(72);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         ((struct class_1465a0700 *)(v1))->ctor(a1, a2);
     }
     return v1;

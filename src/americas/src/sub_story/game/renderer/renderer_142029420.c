@@ -14,7 +14,7 @@ int8_t sub_142029420(uint32_t a1, uint32_t a2, struct s_142029420_2 *a3, struct 
     struct s_142029420_34 *v5;
 
     v1 = sub_144ef6280(a1);
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         if ((*(uint8_t *)(v1 + 17) & 2) != 0 || (*(uint8_t *)(v1 + 157) & 2) != 0) {
             v2 = sub_144e52850(a2);
             v3 = 1;
@@ -32,10 +32,10 @@ int8_t sub_142029420(uint32_t a1, uint32_t a2, struct s_142029420_2 *a3, struct 
         v4 = v3;
     }
     if (a4 != NULL) {
-        if ((a4->f0x2c_8 & 0x10) != 0) {
+        if (__builtin_expect(!!((a4->f0x2c_8 & 0x10) != 0), 0)) {
             return 1;
         }
-        if (*(uint32_u *)(a4->f0x20_64 + 300) == 7) {
+        if (__builtin_expect(!!(*(uint32_u *)(a4->f0x20_64 + 300) == 7), 1)) {
             return 0;
         }
     }

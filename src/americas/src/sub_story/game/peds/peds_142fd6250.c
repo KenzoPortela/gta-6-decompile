@@ -25,7 +25,7 @@ void sub_142fd6250(struct s_142fd6250_0 *a1, struct class_14633aab0 *a2)
             return;
         }
     }
-    if (*(uint64_u *)&g_14ab56e38 == (uint64_t)a1) {
+    if (__builtin_expect(!!(*(uint64_u *)&g_14ab56e38 == (uint64_t)a1), 0)) {
         v3 = sub_14527f5c0(a1, 1, 0, 1);
         sub_14025cea0(a2, 0x62220901, (uint8_t)v3); return;
     }

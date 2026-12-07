@@ -7,7 +7,7 @@
 void sub_140e432b0(struct s_140e432b0_0 *a1)
 {
     struct s_140e432b0_32 *v1;
-    uint32_t v2, v6, v9, v12;
+    int32_t v2, v6, v9, v12;
     struct s_140e432b0_33 *v3;
     uint64_t v4, v5, v21, v38;
     uint128_t v7, v8, v10, v11, v13, v17, v19, v20, v22, v23, v24, v25, v26, v27, v28, v29, v30, v31,
@@ -25,7 +25,7 @@ void sub_140e432b0(struct s_140e432b0_0 *a1)
     v1->f0x24_32 = 0;
     v2 = a1->f0x64_32;
     v3 = (struct s_140e432b0_33 *)a1->f0x68_64;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         v4 = ((uint64_t)v2 << 4) + ((uint64_t)v2 << 5);
         v5 = 0;
         for (;;) {

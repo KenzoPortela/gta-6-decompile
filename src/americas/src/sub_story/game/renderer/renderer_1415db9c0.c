@@ -12,53 +12,53 @@ void sub_1415db9c0(struct s_1415db9c0_0 *a1)
         v22, v23, v24, v25;
 
     v1 = VCALL(a1, 7)(a1);
-    if ((uint32_t)sub_14516db00(*(uint8_t *)(v1 + 260)) == 5) {
+    if (__builtin_expect(!!((uint32_t)sub_14516db00(*(uint8_t *)(v1 + 260)) == 5), 0)) {
         sub_1415dbd20((void *)a1 + 288, a1->f0x168_64);
     }
     v2 = *(uint8_t *)(v1 + 288);
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         if ((uint32_t)sub_14516db00(v2) == 14) {
             a1->f0x150_32 = *(uint32_u *)(a1->f0x168_64 + 124);
             return;
         }
     }
     v3 = *(uint8_t *)(v1 + 289);
-    if (v3 != 0) {
+    if (__builtin_expect(!!(v3 != 0), 0)) {
         if ((uint32_t)sub_14516db00(v3) == 14) {
             a1->f0x150_32 = *(uint32_u *)(a1->f0x168_64 + 124);
             return;
         }
     }
     v4 = *(uint8_t *)(v1 + 290);
-    if (v4 != 0) {
+    if (__builtin_expect(!!(v4 != 0), 0)) {
         if ((uint32_t)sub_14516db00(v4) == 14) {
             a1->f0x150_32 = *(uint32_u *)(a1->f0x168_64 + 124);
             return;
         }
     }
     v5 = *(uint8_t *)(v1 + 291);
-    if (v5 != 0) {
+    if (__builtin_expect(!!(v5 != 0), 0)) {
         if ((uint32_t)sub_14516db00(v5) == 14) {
             a1->f0x150_32 = *(uint32_u *)(a1->f0x168_64 + 124);
             return;
         }
     }
     v6 = *(uint8_t *)(v1 + 292);
-    if (v6 != 0) {
+    if (__builtin_expect(!!(v6 != 0), 0)) {
         if ((uint32_t)sub_14516db00(v6) == 14) {
             a1->f0x150_32 = *(uint32_u *)(a1->f0x168_64 + 124);
             return;
         }
     }
     v7 = *(uint8_t *)(v1 + 293);
-    if (v7 != 0) {
+    if (__builtin_expect(!!(v7 != 0), 0)) {
         if ((uint32_t)sub_14516db00(v7) == 14) {
             a1->f0x150_32 = *(uint32_u *)(a1->f0x168_64 + 124);
             return;
         }
     }
     v8 = *(uint8_t *)(v1 + 294);
-    if (v8 != 0) {
+    if (__builtin_expect(!!(v8 != 0), 0)) {
         if ((uint32_t)sub_14516db00(v8) == 14) {
             a1->f0x150_32 = *(uint32_u *)(a1->f0x168_64 + 124);
             return;

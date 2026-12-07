@@ -15,7 +15,7 @@ void sub_145d94960(uint32_t a1, void *a2, uint8_t a3)
     void *v7;
 
     v1 = (struct s_145d94960_32 *)sub_144eda700(a1);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return;
     }
     v2 = *(uint32_u *)((void *)v1 + (int64_t)(int32_t)v1->f0xfaa0_32 * 1744 + 0x10134);

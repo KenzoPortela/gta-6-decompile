@@ -198,7 +198,7 @@ void sub_14300a060(void *a1, struct s_14300a060_1 *a2)
         v11 = v15 >= v10 ? v13 : ~v13 + v11;
         v12 = v15 < v10 ? (uint64_t)v14 + 12 : v12;
     } while ((int64_t)v11 > 0);
-    if (v12 != (uint64_t)v9 + (uint64_t)v7 * 12) {
+    if (__builtin_expect(!!(v12 != (uint64_t)v9 + (uint64_t)v7 * 12), 1)) {
         if (*(uint32_u *)v12 != v10) {
             v1 = 0xfcd26d04;
             *(uint32_u *)a1 = v1;

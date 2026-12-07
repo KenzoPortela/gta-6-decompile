@@ -89,8 +89,8 @@ uint64_t sub_145571ac0(struct s_145571ac0_0 *a1, void *a2)
         v24 = (v_fcmp_olt32x4(v21, v9) & v22) | v18;
         v25 = v_fadd32x4(v8, *(uint128_u *)(a2 + 160));
         local_378 = v8;
-        local_248 = v25;
         local_238 = v23;
+        local_248 = v25;
         sub_1453b07e0(&local_388, &local_398, local_348, local_368, &local_378, &local_238, &local_248, v14, v15);
         v26 = v_fmul32x4(v2, local_398);
         v27 = local_388;

@@ -28,22 +28,22 @@ void sub_142dc5df0(struct s_142dc5df0_0 *a1, struct s_142dc5df0_1 *a2)
         return;
     }
     v3 = (struct s_1421c2490_0 *)a1->f0x18_64;
-    if (v3 != NULL) {
+    if (__builtin_expect(!!(v3 != NULL), 0)) {
         sub_1421c2490(v3, &local_18);
     }
     v4 = (struct s_142dc5df0_32 *)a1->f0x0_64;
-    if ((void *)v4 == a2) {
-        a1->f0x0_64 = v4->f0x10_64;
+    if (__builtin_expect(!!((void *)v4 == a2), 0)) {
         a2->f0x10_64 = 0;
+        a1->f0x0_64 = v4->f0x10_64;
         v5 = (struct s_142dc5df0_32 *)a1->f0x0_64;
-        if (v5 != NULL) {
+        if (__builtin_expect(!!(v5 != NULL), 0)) {
             v5->f0x18_64 = 0;
         } else {
             a1->f0x8_64 = 0;
         }
     } else {
         v6 = (struct s_142dc5df0_33 *)a1->f0x8_64;
-        if ((void *)v6 == a2) {
+        if (__builtin_expect(!!((void *)v6 == a2), 0)) {
             a1->f0x8_64 = v6->f0x18_64;
             a2->f0x18_64 = 0;
             v7 = (struct s_142dc5df0_33 *)a1->f0x8_64;

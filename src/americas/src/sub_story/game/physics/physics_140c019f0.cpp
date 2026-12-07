@@ -20,7 +20,7 @@ int32_t class_1464ece50::vf1(struct s_14004dc20_0 *a2, void *a3)
         v2 = (struct s_140c019f0_33 *)sub_144fc0920(v1->f0x9c_32);
         if (v2 != NULL) {
             v3 = ((uint64_t)(sub_140113b50(v2->f0x14_32, ((void *)(v2->f0x18_64)))));
-            if (v3 != 0) {
+            if (__builtin_expect(!!(v3 != 0), 0)) {
                 sub_144ed0120(a3, this->f0xc_32, ((void *)(v3)));
                 return ((uint64_t)this & 0xffffffffffffff00) | 1;
             }

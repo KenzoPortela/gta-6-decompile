@@ -29,7 +29,7 @@ int8_t sub_14433dd50(uint32_t a1)
     }
     v4 = (struct s_14433dd50_33 *)sub_1450bd950(a1);
     if (v4 != NULL) {
-        if ((int8_t)v4->f0x11_8 < 0) {
+        if (__builtin_expect(!!((int8_t)v4->f0x11_8 < 0), 1)) {
             return 1;
         }
     }

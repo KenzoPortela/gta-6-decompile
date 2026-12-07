@@ -20,10 +20,10 @@ void *sub_1454524e0(void *a1)
             }
             v3 = v1 - 1;
             v4 = *(uint8_t *)v3;
-            if (v4 == 47) {
+            if (__builtin_expect(!!(v4 == 47), 1)) {
                 return v1;
             }
-            if (v4 != 92) {
+            if (__builtin_expect(!!(v4 != 92), 1)) {
                 v1 = v3;
             } else {
                 break;

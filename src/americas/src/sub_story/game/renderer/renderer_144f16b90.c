@@ -14,7 +14,7 @@ int32_t sub_144f16b90(void *a1)
         sub_1455db994();
     }
     v1 = *(uint32_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 1128);
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         return 0;
     }
     v2 = (void *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 1056);

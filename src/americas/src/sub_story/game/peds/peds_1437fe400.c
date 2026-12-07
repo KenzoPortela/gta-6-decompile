@@ -18,8 +18,8 @@ void sub_1437fe400(struct s_1437fe400_0 *a1, uint32_t a2)
     }
     v3 = a1->f0x4_32;
     if (v3 != 0) {
-        v4 = ((uint64_t)v3 << 4) + ((uint64_t)v3 << 5);
         v5 = a1->f0x10_64 + 32;
+        v4 = ((uint64_t)v3 << 4) + ((uint64_t)v3 << 5);
         v6 = 0;
         do {
             v7 = v1 + v6;

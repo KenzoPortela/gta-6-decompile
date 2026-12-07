@@ -12,7 +12,7 @@ uint64_t sub_142b4d1b0(struct s_142b4d1b0_0 *a1)
     void *rax;
     uint8_t v1;
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 0)) {
         return   (uint64_t)rax;
     }
     v1 = a1->f0x30_8;

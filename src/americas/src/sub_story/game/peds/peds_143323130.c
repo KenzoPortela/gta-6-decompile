@@ -39,7 +39,7 @@ struct s_143323130_0 *sub_143323130(struct s_143323130_0 *a1, struct s_143323130
             }
         }
         v10 = a2->f0x8_16;
-        if (a1->f0x8_16 != v10) {
+        if (__builtin_expect(!!(a1->f0x8_16 != v10), 0)) {
             a1->f0x8_16 = v10;
             a1->f0xa_16 = v10;
             if (v10 == 0) {
@@ -75,9 +75,9 @@ struct s_143323130_0 *sub_143323130(struct s_143323130_0 *a1, struct s_143323130
         v3->f0x8_32 = v14->f0x8_32;
         v3->f0x0_64 = v14->f0x0_64;
         if ((void *)v3 == v14) goto continue_b32;
-        v16 = v3->f0x18_16;
         v17 = v14->f0x18_16;
-        if (v16 == v17 || v3->f0x1a_16 == 0) {
+        v16 = v3->f0x18_16;
+        if (__builtin_expect(!!(v16 == v17 || v3->f0x1a_16 == 0), 0)) {
             v18 = v16;
             v19 = v17;
         } else {
@@ -123,8 +123,8 @@ struct s_143323130_0 *sub_143323130(struct s_143323130_0 *a1, struct s_143323130
             v27 = v27 + 16;
         } while (v26 != v27);
     continue_b32:
-        v14 = (void *)v14 + 32;
         v3 = (void *)v3 + 32;
+        v14 = (void *)v14 + 32;
     } while ((uint64_t)v14 != v15);
     return a1;
 }

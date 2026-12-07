@@ -15,9 +15,9 @@ void *sub_142098510(void *a1)
     uint32_t v5;
 
     v1 = (struct s_142098510_32 *)sub_145118220(&g_149848c70);
-    if ((uint8_t)sub_1450903f0(v1->f0x280_32) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_1450903f0(v1->f0x280_32) == 0), 0)) {
         v2 = (struct s_142098510_33 *)sub_145118220(&g_14984a048);
-        if ((uint8_t)sub_1450903f0(v2->f0x280_32) == 0) {
+        if (__builtin_expect(!!((uint8_t)sub_1450903f0(v2->f0x280_32) == 0), 0)) {
             v3 = (struct s_142098510_34 *)sub_145118220(&g_14984b420);
             if ((uint8_t)sub_1450903f0(v3->f0x280_32) == 0) {
                 v4 = (struct s_142098510_35 *)sub_145118220(&g_14984c7f8);

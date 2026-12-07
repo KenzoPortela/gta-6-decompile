@@ -12,7 +12,7 @@ int8_t sub_144fbb7e0(struct s_144dc9cb0_0 *a1, struct s_144fbb7e0_1 *a2, uint32_
     uint32_t local_c;
 
     v1 = sub_144dc9ca0(a1, a3, a5, &local_c);
-    if ((uint8_t)v1 != 0) {
+    if (__builtin_expect(!!((uint8_t)v1 != 0), 0)) {
         a2->f0x88_32 = local_c;
     }
     return v1;

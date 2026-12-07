@@ -19,7 +19,7 @@ int8_t sub_14205fbd0(void *a1)
     if (v2 == NULL) {
         return 0;
     }
-    if ((v2->f0x10_8 & 0x20) == 0 || v2->f0x898_64 != (uint64_t)a1) {
+    if (__builtin_expect(!!((v2->f0x10_8 & 0x20) == 0 || v2->f0x898_64 != (uint64_t)a1), 1)) {
         return v2->f0x8a8_64 == (uint64_t)a1;
     }
     return 1;

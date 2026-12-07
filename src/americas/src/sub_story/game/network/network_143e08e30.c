@@ -42,8 +42,8 @@ void sub_143e08e70(void)
         v5 = *(ptr_u *)(v2 + (v3 << 3));
         if (v5 != NULL) {
             VCALL(v5, 0)(v5, 1);
-            v4 = *(uint32_u *)&g_1498c1944;
             v2 = *(ptr_u *)&g_1498c1948;
+            v4 = *(uint32_u *)&g_1498c1944;
         }
         v3 = v3 + 1;
     } while (v3 < v4);

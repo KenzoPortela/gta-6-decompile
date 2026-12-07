@@ -37,7 +37,7 @@ struct class_14667aee0 *class_14667aee0::ctor(struct s_14036e490_2 *a2)
     this->f0xb0_64 = a2->f0xa0_64;
     v9 = a2->f0x108_32;
     this->f0x118_32 = v9;
-    if (v9 != 0) {
+    if (__builtin_expect(!!(v9 != 0), 0)) {
         v10 = ((char *)((void *)a2)) + 168;
         v11 = ((char *)((void *)this)) + 184;
         v12 = ((int64_t)v9 << 2) + ((int64_t)v9 << 3);
@@ -46,8 +46,8 @@ struct class_14667aee0 *class_14667aee0::ctor(struct s_14036e490_2 *a2)
             v14 = ((char *)(v10)) + v13;
             v15 = ((char *)(v11)) + v13;
             *(uint32_u *)(((char *)(v15)) + 8) = *(uint32_u *)(((char *)(v14)) + 8);
-            *(uint64_u *)v15 = *(uint64_u *)v14;
             v13 = v13 + 12;
+            *(uint64_u *)v15 = *(uint64_u *)v14;
             if (v12 == v13) break;
         }
     }

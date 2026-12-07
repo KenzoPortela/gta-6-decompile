@@ -19,7 +19,7 @@ int32_t sub_141b76890(struct s_141b76890_0 *a1, struct s_141b76890_1 *a2, void *
     for (;;) {
         v1 = a1->f0x0_32;
         v2 = (void *)a1->f0x8_64;
-        if (v1 == 0) {
+        if (__builtin_expect(!!(v1 == 0), 0)) {
             v3 = 0;
             v4 = 0;
         } else {
@@ -34,14 +34,14 @@ int32_t sub_141b76890(struct s_141b76890_0 *a1, struct s_141b76890_1 *a2, void *
                 v12 = v2 + (uint64_t)v11 * 272;
                 v13 = *(uint128_t *)v12;
                 v14 = movemask8x16(v_eq8x16(v13, v_shuffle8x16((uint128_t)v10, (uint128_t)v10, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
-                if (v14 != 0) {
+                if (__builtin_expect(!!(v14 != 0), 1)) {
                     v15 = (uint16_t)v14;
                     for (;;) {
                         v16 = ctz32(v15);
                         if (*(uint16_u *)(v12 + (v16 << 4) + 16) == v5) {
                             v17 = v1 << 4;
                             v18 = v16 | (v11 << 4);
-                            if (v18 != v17) {
+                            if (__builtin_expect(!!(v18 != v17), 0)) {
                                 v19 = v18;
                                 do {
                                     if (!sub_overflow_s8(0, *(uint8_t *)(v2 + (uint64_t)(v19 >> 4) * 272 + (v19 & 0xf)))) {
@@ -77,9 +77,9 @@ int32_t sub_141b76890(struct s_141b76890_0 *a1, struct s_141b76890_1 *a2, void *
                 *(uint8_t *)(v12 + v25) = v10;
                 a1->f0x4_32 = a1->f0x4_32 + 1;
                 v26 = (v11 << 4) | v25;
-                v27 = (void *)a1->f0x8_64;
                 v28 = a1->f0x0_32 << 4;
-                if (v26 == v28) {
+                v27 = (void *)a1->f0x8_64;
+                if (__builtin_expect(!!(v26 == v28), 1)) {
                     v20 = v26;
                 } else {
                     v20 = v26;

@@ -11,7 +11,7 @@ void sub_145599e80(struct s_145599e80_0 *a1, struct s_145599e80_1 *a2)
 
     sub_144ed2fd0(a2, 0);
     sub_144ed2fc0(a2, 1);
-    if (a1->f0x0_64 == 0) {
+    if (__builtin_expect(!!(a1->f0x0_64 == 0), 0)) {
         a1->f0x0_64 = (uint64_t)a2;
         a1->f0x8_64 = (uint64_t)a2;
         *(uint128_u *)a2 = 0;

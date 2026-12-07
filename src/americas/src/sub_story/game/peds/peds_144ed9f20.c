@@ -16,7 +16,7 @@ void sub_144ed9f20(struct s_144ed9f20_0 *a1, struct s_144ed9f20_1 *a2)
 
     sub_144ed9ac0(a1, a2);
     v1 = (struct s_144ed9f20_1 *)a1->f0x8_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v2 = *(ptr_u *)&g_149dd71b0;
         v3 = (uint64_t)(uint16_t)(((uint32_t)(uint64_t)v1 - v2->f0x8_32) / v2->f0x14_32) << 32;
         v4 = v2->f0x0_64;

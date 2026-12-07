@@ -16,7 +16,7 @@ uint64_t sub_144da64b0(struct s_144da64b0_0 *a1, uint32_t a2)
     int64_t v6;
 
     v1 = a1->f0x28_64;
-    if (v1 == 1) {
+    if (__builtin_expect(!!(v1 == 1), 1)) {
         v2 = NULL;
     } else {
         v2 = (void *)a1 + v1 + 40;

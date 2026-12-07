@@ -9,7 +9,7 @@ uint64_t class_14671fa50__vf3(void)
     uint64_t v1;
 
     v1 = *(uint64_u *)&g_14abbcd78;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         v1 = sub_14165d660(*(uint32_u *)(*(uint64_u *)&g_146df3780 + 104));
         *(uint64_u *)&g_14abbcd78 = v1;
         if (v1 == 0) {

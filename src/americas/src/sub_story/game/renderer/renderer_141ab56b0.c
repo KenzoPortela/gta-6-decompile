@@ -32,7 +32,7 @@ uint64_t sub_141ab56b0(void *a1, uint32_t a2)
         v4 = v6;
     }
     v7 = *(uint32_u *)(v5 + 4);
-    if (v7 == -1) {
+    if (__builtin_expect(!!(v7 == -1), 1)) {
         v2 = (void *)(uint64_t)v7;
     } else {
         v8 = v7 & 0x3fffff;

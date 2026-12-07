@@ -7,7 +7,7 @@
 
 void sub_1420c6500(struct s_1420c6500_0 *a1)
 {
-    if (a1 != NULL) {
+    if (__builtin_expect(!!(a1 != NULL), 0)) {
         if ((uint8_t)sub_144da28f0(a1->f0x9c_32) != 0) {
             sub_1428383e0(a1); return;
         }

@@ -14,7 +14,7 @@ void sub_1414b3b80(struct s_1414b3c50_0 *a1)
     uint64_t v4, v7, v9;
     bool v10;
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 1)) {
         return;
     }
     sub_1414b3c50(a1);
@@ -48,7 +48,7 @@ void sub_1414b3c50(struct s_1414b3c50_0 *a1)
 
     a1->f0xc_32 = 0;
     v1 = a1->f0x10_64;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         sub_144d9c130(v1);
     }
     a1->f0x8_32 = 0;

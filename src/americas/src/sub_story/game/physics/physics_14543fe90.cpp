@@ -13,18 +13,18 @@ void sub_14543fe90(struct class_1463e32e0 *a1, struct s_14543fe90_1 *a2)
     struct class_1463e3290 *v9;
 
     v1 = a2->f0x4_32;
-    if (v1 < 256) {
+    if (__builtin_expect(!!(v1 < 256), 0)) {
         if (a2->f0x0_32 > 255) {
             v2 = v1;
             v3 = (void *)a2->f0x8_64;
         } else {
             v3 = (void *)sub_144d9c140(1, 256);
             v4 = a2->f0x4_32;
-            if (v4 != 0) {
+            if (__builtin_expect(!!(v4 != 0), 0)) {
                 memcpy(v3, ((void *)(a2->f0x8_64)), v4);
             }
             v5 = a2->f0x8_64;
-            if (v5 != 0) {
+            if (__builtin_expect(!!(v5 != 0), 0)) {
                 sub_144d9c130(v5);
             }
             a2->f0x8_64 = (uint64_t)v3;

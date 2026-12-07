@@ -9,7 +9,7 @@ struct s_142d61200_0 *sub_142d61200(struct s_142d61200_0 *a1, struct s_142d61200
     uint64_t v1;
 
     a1->f0x0_8 = a2->f0x0_8;
-    if (a1->f0x12_16 != 0) {
+    if (__builtin_expect(!!(a1->f0x12_16 != 0), 0)) {
         v1 = a1->f0x8_64;
         if (v1 != 0) {
             sub_144d9c130(v1);

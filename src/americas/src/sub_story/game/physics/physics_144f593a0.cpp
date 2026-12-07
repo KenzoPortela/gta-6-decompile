@@ -25,7 +25,7 @@ struct class_14667c190 *class_14667c190::ctor(struct s_1400ebd90_0 *a2, uint32_t
     }
     v2 = v1->f0x48_64;
     v3 = *(uint64_u *)(v1->f0x0_64 + 16);
-    if (v3 != (uint64_t)sub_144f73280) {
+    if (__builtin_expect(!!(v3 != (uint64_t)sub_144f73280), 0)) {
         v4 = ((fn_t)v3)(v1);
     } else {
         v4 = *(uint32_u *)(v1->f0x68_64 + 20);

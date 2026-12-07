@@ -13,7 +13,7 @@ void sub_145eb8c90(void)
 
     v1 = *(ptr_u *)&g_1477b10b8;
     v2 = *(uint32_u *)&g_1477b10b0;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         v3 = ((uint64_t)v2 << 4) + ((uint64_t)v2 << 7);
         v4 = 0;
         for (;;) {
@@ -86,7 +86,7 @@ void sub_145eb8c90(void)
         }
     }
     *(uint32_u *)&g_1477b10b4 = 0;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_144d9c130(v1);
     }
     *(uint64_u *)&g_1477b10b8 = 0;

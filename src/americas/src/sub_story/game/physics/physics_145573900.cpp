@@ -26,9 +26,9 @@ struct s_14004d4a0_0 *class_146546050::vf2(struct s_1406fd100_32 *a2)
     } else {
         v2 = (struct s_14027f120_0 *)sub_144e6e9f0(((void *)(v1)));
     }
-    v3 = a2->f0x0_32;
     v4 = (void *)a2->f0x8_64;
-    if (v3 == 0) {
+    v3 = a2->f0x0_32;
+    if (__builtin_expect(!!(v3 == 0), 0)) {
         v5 = 0;
     } else {
         v6 = v4;

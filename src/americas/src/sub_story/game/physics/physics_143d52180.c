@@ -11,13 +11,13 @@ void sub_143d52180(uint8_t a1)
     bool v2, v3;
     uint128_t v5;
 
-    if (*(uint8_t *)&g_1492e155c == a1) {
+    if (__builtin_expect(!!(*(uint8_t *)&g_1492e155c == a1), 1)) {
         return;
     }
     v1 = ((uint32_t)a1 - 1) | 0x20;
     v2 = a1 == 0;
     v3 = a1 != 0;
-    if (v3) {
+    if (__builtin_expect(!!(v3), 1)) {
         if (v3) {
             v4 = 0x3f800000;
             v5 = 0x40400000;

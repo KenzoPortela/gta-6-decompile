@@ -39,7 +39,7 @@ void sub_143eee930(void *a1, void *a2, uint64_t a3, struct s_143eee930_3 *a4, ui
         v15 = v5->f0x4_32;
         v16 = v13 / v15;
         v17 = v13 % v15;
-        if (v8 >= 8) {
+        if (__builtin_expect(!!(v8 >= 8), 0)) {
             v18 = v14;
             v19 = v12;
             do {
@@ -48,7 +48,7 @@ void sub_143eee930(void *a1, void *a2, uint64_t a3, struct s_143eee930_3 *a4, ui
                 v19 = v19 - 1;
             } while (v19 != 0);
         }
-        if (v11 != 0) {
+        if (__builtin_expect(!!(v11 != 0), 0)) {
             v20 = v14;
             v21 = v11;
             do {

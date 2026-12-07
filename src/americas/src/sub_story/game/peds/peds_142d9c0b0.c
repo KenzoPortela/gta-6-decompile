@@ -15,7 +15,7 @@ int8_t sub_142d9c0b0(struct s_142d9c0b0_0 *a1, struct s_142d9c0b0_1 *a2)
     void *v4, *v19, *v22;
     uint64_t v5, v6, v10, v15, v16, v20, v21;
 
-    if (a2 == NULL || a2->f0x1c_8 != 3) {
+    if (__builtin_expect(!!(a2 == NULL || a2->f0x1c_8 != 3), 0)) {
         v1 = 0;
     } else {
         v2 = a1->f0x2bc_32;

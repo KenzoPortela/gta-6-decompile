@@ -14,7 +14,7 @@ void sub_1459bc3a0(struct s_1459bc3a0_0 *a1)
 
     v1 = a1->f0xa_16;
     v2 = (void *)a1->f0x0_64;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v3 = (uint32_t)v1 << 3;
         v4 = 0;
         for (;;) {
@@ -23,7 +23,7 @@ void sub_1459bc3a0(struct s_1459bc3a0_0 *a1)
             if (v3 == v4) break;
         }
     }
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 0)) {
         sub_144d9c130(v2);
     }
     a1->f0x0_64 = 0;

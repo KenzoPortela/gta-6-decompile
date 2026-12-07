@@ -15,7 +15,7 @@
 
 void *sub_1447a6270(void *a1)
 {
-    uint32_t v1, v10, v11, v15, v17, v23, v24;
+    int32_t v1, v10, v11, v15, v17, v23, v24;
     int32_t v2;
     void *v3, *v16, *v22;
     v256_t v4, v6, v7, v9;

@@ -17,7 +17,7 @@ int32_t sub_141ff28a0(struct s_141ff28a0_0 *a1, uint32_t a2, uint8_t a3)
     if ((a1->f0x536_8 & 0x10) != 0) {
         return 0;
     }
-    if ((uint8_t)sub_1452fecb0(a2, 50) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_1452fecb0(a2, 50) != 0), 1)) {
         v1 = sub_1452fecb0(a2, 8);
         if (((a3 ^ 1) | (uint8_t)v1) != 0) {
             return v1;
@@ -39,7 +39,7 @@ int32_t sub_141ff28a0(struct s_141ff28a0_0 *a1, uint32_t a2, uint8_t a3)
     if (v3 > 20 || !(((uint32_t)0x108003 >> (v3 & 0x1f)) & 1)) {
         v4 = (struct s_141ff28a0_33 *)sub_140a09d30(a1->f0x138_64, a1->f0x140_16, 0);
         if (v4 != NULL) {
-            if (v4->f0x170_32 - 5 <= 1) {
+            if (__builtin_expect(!!(v4->f0x170_32 - 5 <= 1), 0)) {
                 return 1;
             }
         }

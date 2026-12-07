@@ -9,7 +9,7 @@ void sub_140771e10(struct s_140771e10_0 *a1)
     uint32_t v1, v4, v7, v8, v10, v12, v13, v14, v16, v17, v20, v21, v22, v23, v24, v25, v26, v30, v31,
         v32, v33, v34, v40, v41, v42, v43, v46, v51, v52;
     int32_t v2;
-    int64_t v3;
+    uint64_t v3;
     void *v5, *v6, *v9, *v11, *v18, *v35, *v38, *v49;
     uint128_t v15, v19, v39, v50;
     uint64_t v27, v28, v36, v37, v44, v45, v47, v48, v53;
@@ -44,7 +44,7 @@ void sub_140771e10(struct s_140771e10_0 *a1)
         a1->f0x4_32 = v4 - 1;
         v10 = a1->f0x880_32;
         v11 = (void *)a1->f0x890_64;
-        if (v10 == 0) {
+        if (__builtin_expect(!!(v10 == 0), 0)) {
             v12 = v10 << 4;
             v13 = v12;
         } else {
@@ -62,7 +62,7 @@ void sub_140771e10(struct s_140771e10_0 *a1)
                         v22 = ctz32(v21);
                         if (*(uint32_u *)(v18 + ((uint64_t)v22 << 3) + 16) != v8) goto continue_140771f00;
                         v23 = v22 | (v17 << 4);
-                        if (v23 == -1) {
+                        if (__builtin_expect(!!(v23 == -1), 1)) {
                             v12 = v10 << 4;
                             v13 = v12;
                             goto L_b23;
@@ -134,7 +134,7 @@ void sub_140771e10(struct s_140771e10_0 *a1)
                     v39 = *(uint128_t *)v38;
                     v40 = movemask8x16(v_select8x16(v39, v_neg8x16(v39), v39) & v_ne8x16(v39, 0));
                     v41 = v40 == 0 ? 16 : ctz32(v40);
-                    if (v30 != v31) {
+                    if (__builtin_expect(!!(v30 != v31), 1)) {
                         if (v41 == 0) break;
                         v42 = a1->f0x880_32;
                         v43 = v42 + 0x1ffffff;

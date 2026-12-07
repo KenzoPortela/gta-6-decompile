@@ -12,10 +12,10 @@ void sub_14016a240(struct s_14016a240_0 *a1, struct s_14016a240_1 *a2, void *a3)
     float v10;
 
     v1 = a2->f0x10_8;
-    if ((v1 & 1) == 0) {
+    if (__builtin_expect(!!((v1 & 1) == 0), 1)) {
         return;
     }
-    if ((v1 & 2) == 0) {
+    if (__builtin_expect(!!((v1 & 2) == 0), 0)) {
         a1->f0x34_8 = 0;
         sub_1452e4470(a1);
     }
@@ -33,8 +33,8 @@ void sub_14016a240(struct s_14016a240_0 *a1, struct s_14016a240_1 *a2, void *a3)
         v9 = v_fadd32x4(v_shuffle32x4(v7, v7, 0, 2, 4, 6), v_shuffle32x4(v7, v7, 1, 3, 5, 7));
         v10 = as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v8, v8, 0, 2, 4, 6), v_shuffle32x4(v8, v8, 1, 3, 5, 7)));
         if (v10 > as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v9, v9, 0, 2, 4, 6), v_shuffle32x4(v9, v9, 1, 3, 5, 7)))) {
-            *(uint128_t *)v3 = *(uint128_t *)a3;
             v11 = *(uint128_t *)a3;
+            *(uint128_t *)v3 = *(uint128_t *)a3;
             v12 = v_shuffle32x4(v_fmul32x4(v11, v11), 0, 0, 1, 2, 7);
             v13 = v_fadd32x4(v_shuffle32x4(v12, v12, 0, 2, 4, 6), v_shuffle32x4(v12, v12, 1, 3, 5, 7));
             v10 = as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v13, v13, 0, 2, 4, 6), v_shuffle32x4(v13, v13, 1, 3, 5, 7)));

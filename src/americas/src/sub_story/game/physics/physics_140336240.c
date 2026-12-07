@@ -13,11 +13,11 @@ int8_t sub_140336240(uint64_t a1, uint64_t a2, struct s_1451f2080_0 *a3, void *a
     uint32_t v3;
 
     v1 = (struct s_140336240_32 *)sub_1451f1f40(a1, a2, a3, a4);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = 1;
     } else {
         v3 = v1->f0x98_32;
-        if (((uint8_t)v3 & 1) != 0) {
+        if (__builtin_expect(!!(((uint8_t)v3 & 1) != 0), 0)) {
             v2 = ((uint8_t)v3 & 2) == 0;
         } else {
             v2 = 0;

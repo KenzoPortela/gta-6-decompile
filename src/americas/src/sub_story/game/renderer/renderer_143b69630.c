@@ -11,7 +11,7 @@ int8_t sub_143b69630(struct s_143b69630_0 *a1)
     void *v4;
 
     v1 = (rax & 0xffffffffffffff00) | 1;
-    if (a1->f0x172_8 != 0 || a1->f0x171_8 != 0) {
+    if (__builtin_expect(!!(a1->f0x172_8 != 0 || a1->f0x171_8 != 0), 0)) {
         return v1;
     }
     if (*(uint8_t *)&g_149283b51 == 0) {

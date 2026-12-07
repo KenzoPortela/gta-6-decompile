@@ -35,7 +35,7 @@ void *sub_143c998b0(struct s_1415059c0_0 *a1, uint32_t a2, uint32_t a3)
         v5 = v9 >= (uint32_t)v2 ? v7 : ~v7 + v5;
         v6 = (struct s_143c998b0_32 *)(v9 < (uint32_t)v2 ? (uint64_t)v8 + 16 : (uint64_t)v6);
     } while ((int64_t)v5 > 0);
-    if ((uint64_t)v6 != (uint64_t)v4 + ((uint32_t)v3 << 4) && v6->f0x0_32 == (uint32_t)v2) {
+    if (__builtin_expect(!!((uint64_t)v6 != (uint64_t)v4 + ((uint32_t)v3 << 4) && v6->f0x0_32 == (uint32_t)v2), 0)) {
         return (void *)v6->f0x8_64;
     }
     return NULL;

@@ -18,7 +18,7 @@ void sub_145d3f9a0(void)
     if (v1 <= v2) {
         return;
     }
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 0)) {
         v3 = *(ptr_u *)&g_14800a260;
         v4 = 0;
         v5 = NULL;

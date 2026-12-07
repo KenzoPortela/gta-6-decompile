@@ -69,7 +69,7 @@ uint64_t sub_1458c3c20(struct s_1458c3c20_0 *a1, struct s_1458c3c20_1 *a2)
 
     VCALL(a2, 1)(a2, &local_28);
     sub_141bdc9b0(&local_2c);
-    if (local_28 == local_2c) {
+    if (__builtin_expect(!!(local_28 == local_2c), 0)) {
         sub_141998570(local_24);
         v1 = (struct s_1458c3c20_33 *)sub_142a26980(a1, local_24);
         if (v1 != NULL) {

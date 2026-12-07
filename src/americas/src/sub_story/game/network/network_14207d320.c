@@ -10,7 +10,7 @@ int8_t sub_14207d320(void)
     uint32_t v2;
     uint64_t v3;
 
-    if (*(uint32_u *)&g_149999bb4 != 0) {
+    if (__builtin_expect(!!(*(uint32_u *)&g_149999bb4 != 0), 0)) {
         v1 = 1;
     } else if (*(uint32_u *)&g_149979da4 != 0) {
         v2 = *(uint32_u *)&g_149999bb0;

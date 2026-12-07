@@ -15,11 +15,11 @@ void *sub_14528f110(void *a1, uint32_t a2)
 
     v1 = a2;
     v2 = *(ptr_u *)(a1 + (v1 << 3) + 784);
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 1)) {
         return v2;
     }
     v3 = a1 + (v1 << 2) + 800;
-    if (*(uint32_u *)v3 != 0) {
+    if (__builtin_expect(!!(*(uint32_u *)v3 != 0), 0)) {
         v4 = *(uint32_u *)(a1 + 808);
         if (v4 != 0) {
             v5 = *(ptr_u *)&g_14ab73ae8;

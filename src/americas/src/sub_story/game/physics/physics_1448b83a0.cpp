@@ -73,7 +73,7 @@ struct class_146694640 *class_146694640::deleting_dtor(uint32_t a2)
     this->f0x1e0_64 = (uint64_t)&g_14671def8;
     v1 = (void *)this->f0x1f0_64;
     v2 = this->f0x1ec_32;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         v3 = ((uint64_t)v2 << 3) + ((uint64_t)v2 << 4);
         do {
             VCALL(v1, 0)(v1, 0);
@@ -91,7 +91,7 @@ struct class_146694640 *class_146694640::deleting_dtor(uint32_t a2)
     this->f0x1c8_64 = (uint64_t)&g_14671def8;
     v4 = (void *)this->f0x1d8_64;
     v5 = this->f0x1d4_32;
-    if (v5 != 0) {
+    if (__builtin_expect(!!(v5 != 0), 0)) {
         v6 = ((uint64_t)v5 << 3) + ((uint64_t)v5 << 4);
         do {
             VCALL(v4, 0)(v4, 0);
@@ -101,7 +101,7 @@ struct class_146694640 *class_146694640::deleting_dtor(uint32_t a2)
         v4 = (void *)this->f0x1d8_64;
     }
     this->f0x1d4_32 = 0;
-    if (v4 != NULL) {
+    if (__builtin_expect(!!(v4 != NULL), 0)) {
         sub_144d9c130(((uint64_t)(v4)));
     }
     this->f0x1d0_32 = 0;
@@ -109,7 +109,7 @@ struct class_146694640 *class_146694640::deleting_dtor(uint32_t a2)
     this->f0x1b0_64 = (uint64_t)&g_14671def8;
     v7 = (void *)this->f0x1c0_64;
     v8 = this->f0x1bc_32;
-    if (v8 != 0) {
+    if (__builtin_expect(!!(v8 != 0), 0)) {
         v9 = ((uint64_t)v8 << 3) + ((uint64_t)v8 << 4);
         do {
             VCALL(v7, 0)(v7, 0);
@@ -119,7 +119,7 @@ struct class_146694640 *class_146694640::deleting_dtor(uint32_t a2)
         v7 = (void *)this->f0x1c0_64;
     }
     this->f0x1bc_32 = 0;
-    if (v7 != NULL) {
+    if (__builtin_expect(!!(v7 != NULL), 0)) {
         sub_144d9c130(((uint64_t)(v7)));
     }
     this->f0x1b8_32 = 0;
@@ -128,7 +128,7 @@ struct class_146694640 *class_146694640::deleting_dtor(uint32_t a2)
     this->f0x190_64 = (uint64_t)&g_14671def8;
     v10 = (void *)this->f0x1a0_64;
     v11 = this->f0x19c_32;
-    if (v11 != 0) {
+    if (__builtin_expect(!!(v11 != 0), 0)) {
         v12 = ((uint64_t)v11 << 3) + ((uint64_t)v11 << 4);
         do {
             VCALL(v10, 0)(v10, 0);
@@ -138,7 +138,7 @@ struct class_146694640 *class_146694640::deleting_dtor(uint32_t a2)
         v10 = (void *)this->f0x1a0_64;
     }
     this->f0x19c_32 = 0;
-    if (v10 != NULL) {
+    if (__builtin_expect(!!(v10 != NULL), 0)) {
         sub_144d9c130(((uint64_t)(v10)));
     }
     this->f0x198_32 = 0;
@@ -146,7 +146,7 @@ struct class_146694640 *class_146694640::deleting_dtor(uint32_t a2)
     this->f0x178_64 = (uint64_t)&g_14671def8;
     v13 = (void *)this->f0x188_64;
     v14 = this->f0x184_32;
-    if (v14 != 0) {
+    if (__builtin_expect(!!(v14 != 0), 0)) {
         v15 = ((uint64_t)v14 << 3) + ((uint64_t)v14 << 4);
         do {
             VCALL(v13, 0)(v13, 0);
@@ -156,7 +156,7 @@ struct class_146694640 *class_146694640::deleting_dtor(uint32_t a2)
         v13 = (void *)this->f0x188_64;
     }
     this->f0x184_32 = 0;
-    if (v13 != NULL) {
+    if (__builtin_expect(!!(v13 != NULL), 0)) {
         sub_144d9c130(((uint64_t)(v13)));
     }
     this->f0x180_32 = 0;
@@ -164,7 +164,7 @@ struct class_146694640 *class_146694640::deleting_dtor(uint32_t a2)
     this->f0x160_64 = (uint64_t)&g_14671def8;
     v16 = (void *)this->f0x170_64;
     v17 = this->f0x16c_32;
-    if (v17 != 0) {
+    if (__builtin_expect(!!(v17 != 0), 0)) {
         v18 = ((uint64_t)v17 << 3) + ((uint64_t)v17 << 4);
         do {
             VCALL(v16, 0)(v16, 0);
@@ -174,7 +174,7 @@ struct class_146694640 *class_146694640::deleting_dtor(uint32_t a2)
         v16 = (void *)this->f0x170_64;
     }
     this->f0x16c_32 = 0;
-    if (v16 != NULL) {
+    if (__builtin_expect(!!(v16 != NULL), 0)) {
         sub_144d9c130(((uint64_t)(v16)));
     }
     this->f0x168_32 = 0;

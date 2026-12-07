@@ -14,7 +14,7 @@ void sub_1420810f0(struct s_1420810f0_0 *a1, struct s_1420810f0_1 *a2, struct s_
         v60, v61, v62, v63, v64, v65, v66, v67, v68, v69, v70, v71, v72, v73, v74, v75, v76, v77, v78,
         v79, v80, v81, v82, v83, v84, v85, v86, v87, v88, v89;
 
-    if (a3->f0x20_32 != 0) {
+    if (__builtin_expect(!!(a3->f0x20_32 != 0), 0)) {
         v1 = *(v256_u *)a3;
         *(v256_u *)((void *)a1 + 16) = *(v256_u *)((void *)a3 + 16);
         *(v256_u *)a1 = v1;

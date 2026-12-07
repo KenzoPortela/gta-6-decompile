@@ -15,7 +15,7 @@ void sub_1420a2320(struct s_1420a2320_0 *a1, void *a2)
         v3 = (void *)a1->f0x110_64;
     } else {
         v4 = (v1 > 1 ? v1 >> 1 : 1) + v1;
-        if (v4 < 2) {
+        if (__builtin_expect(!!(v4 < 2), 0)) {
             v5 = v1;
             v3 = (void *)a1 + 280;
         } else {
@@ -38,7 +38,7 @@ void sub_1420a2320(struct s_1420a2320_0 *a1, void *a2)
             v11 = 0;
             do {
                 v12 = *(ptr_u *)(v6 + v11);
-                if (v12 != NULL) {
+                if (__builtin_expect(!!(v12 != NULL), 0)) {
                     VCALL(v12, 2)(v12);
                 }
                 v11 = v11 + 8;

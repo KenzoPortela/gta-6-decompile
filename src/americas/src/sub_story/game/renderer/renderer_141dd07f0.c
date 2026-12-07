@@ -16,7 +16,7 @@ void sub_141dd07f0(struct s_141dd07f0_0 *a1, struct s_141dd07f0_1 *a2, void *a3)
 
     for (;;) {
         v1 = a1->f0x0_32;
-        if (v1 != 0) {
+        if (__builtin_expect(!!(v1 != 0), 1)) {
             v2 = *(uint32_u *)a3;
             v3 = v1 - 1;
             v4 = ((v2 >> 16) ^ v2) * 0x85ebca6b;
@@ -35,9 +35,9 @@ void sub_141dd07f0(struct s_141dd07f0_0 *a1, struct s_141dd07f0_1 *a2, void *a3)
                     for (;;) {
                         v15 = ctz32(v14);
                         if (*(uint32_u *)(v13 + (uint64_t)v15 * 12) == v2) {
-                            v16 = v1 << 4;
                             v17 = v15 | (v9 << 4);
-                            if (v17 == v16) {
+                            v16 = v1 << 4;
+                            if (__builtin_expect(!!(v17 == v16), 1)) {
                                 v18 = v16;
                             } else {
                                 v19 = v17;

@@ -59,7 +59,7 @@ void sub_1452d2eb0(void)
         *(uint8_t *)(v11 + 77) = v21;
         v22 = v11 + 76;
         v23 = *(uint8_t *)v22;
-        if (v23 != 0) {
+        if (__builtin_expect(!!(v23 != 0), 0)) {
             *(uint8_t *)v22 = v23 - 1;
         }
         if (!v21) {
@@ -81,7 +81,7 @@ void sub_1452d2eb0(void)
         v27 = v9 > v26 ? v9 : v26;
         v28 = v27 - 1;
         for (;;) {
-            if (v28 == (uint32_t)v3) {
+            if (__builtin_expect(!!(v28 == (uint32_t)v3), 0)) {
                 v3 = v27;
                 break;
             }

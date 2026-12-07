@@ -13,7 +13,7 @@ int8_t sub_141fbc560(uint64_t a1)
 
     sub_140e2a370(&local_14, a1);
     v1 = ~local_14;
-    if ((v1 & 0x3fffff) != 0) {
+    if (__builtin_expect(!!((v1 & 0x3fffff) != 0), 0)) {
         v2 = 1;
     } else {
         local_18 = 0x3fffff;

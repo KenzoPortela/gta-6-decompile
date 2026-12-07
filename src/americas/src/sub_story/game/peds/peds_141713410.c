@@ -23,7 +23,7 @@ int8_t sub_141713410(struct s_141713410_0 *a1)
         return 0;
     }
     v4 = *(uint32_u *)(v3->f0x28_64 + (v2 << 2));
-    if (((v4 >> 17) & 0x3ff) != v1 >> 22) {
+    if (__builtin_expect(!!(((v4 >> 17) & 0x3ff) != v1 >> 22), 1)) {
         return 0;
     }
     v5 = v3->f0x30_32;

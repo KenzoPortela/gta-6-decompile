@@ -56,11 +56,11 @@ void sub_142125a10(uint64_t a1, uint64_t a2, void *a3, void *a4, uint64_t a5, ui
             v3 = v3 + 8;
             v16 = (uint64_t)v12 << 2;
             v17 = (uint64_t)v13 << 2;
-            v18 = (uint64_t)v14 << 2;
             v19 = (uint64_t)v15 << 2;
+            v18 = (uint64_t)v14 << 2;
             v20 = (uint32_t)v12 << 4;
-            v21 = (uint32_t)v13 << 4;
             v22 = (uint32_t)v14 << 4;
+            v21 = (uint32_t)v13 << 4;
             v23 = (uint32_t)v15 << 4;
             v24 = v8 + v20;
             v25 = *(uint128_t *)v24;
@@ -106,11 +106,11 @@ void sub_142125a10(uint64_t a1, uint64_t a2, void *a3, void *a4, uint64_t a5, ui
             v3 = v3 + 8;
             v51 = (uint64_t)v47 << 2;
             v52 = (uint64_t)v48 << 2;
-            v53 = (uint64_t)v49 << 2;
             v54 = (uint64_t)v50 << 2;
+            v53 = (uint64_t)v49 << 2;
             v55 = (uint32_t)v47 << 4;
-            v56 = (uint32_t)v48 << 4;
             v57 = (uint32_t)v49 << 4;
+            v56 = (uint32_t)v48 << 4;
             v58 = (uint32_t)v50 << 4;
             v59 = v43 + v55;
             v60 = *(uint128_t *)v59;
@@ -156,11 +156,11 @@ void sub_142125a10(uint64_t a1, uint64_t a2, void *a3, void *a4, uint64_t a5, ui
             v3 = v3 + 8;
             v86 = (uint64_t)v82 << 2;
             v87 = (uint64_t)v83 << 2;
-            v88 = (uint64_t)v84 << 2;
             v89 = (uint64_t)v85 << 2;
+            v88 = (uint64_t)v84 << 2;
             v90 = (uint32_t)v82 << 4;
-            v91 = (uint32_t)v83 << 4;
             v92 = (uint32_t)v84 << 4;
+            v91 = (uint32_t)v83 << 4;
             v93 = (uint32_t)v85 << 4;
             v94 = v78 + v90;
             v95 = *(uint128_t *)v94;
@@ -194,8 +194,8 @@ void sub_142125a10(uint64_t a1, uint64_t a2, void *a3, void *a4, uint64_t a5, ui
         local_174 = 0;
         v113 = v112 << 2;
         local_168 = (uint64_t)a3 + v113;
-        v114 = *(uint64_u *)&local_108[24];
         *(ptr_u *)&local_15c[20] = a4 + v113;
+        v114 = *(uint64_u *)&local_108[24];
         *(uint64_u *)&local_15c[28] = v114;
         v115 = *(ptr_u *)&local_15c[28];
         local_170 = *(uint64_u *)&local_138[24];
@@ -243,12 +243,12 @@ void sub_142125a10(uint64_t a1, uint64_t a2, void *a3, void *a4, uint64_t a5, ui
         }
     }
     v148 = v1->f0xc_16;
-    if (v148 != 0) {
+    if (__builtin_expect(!!(v148 != 0), 0)) {
         v149 = *(ptr_u *)&local_138[32];
         v150 = (uint32_t)*(uint16_u *)&local_15c[8] << 2;
         v151 = a3 + v150;
-        v152 = a4 + v150;
         v153 = *(ptr_u *)&local_108[32];
+        v152 = a4 + v150;
         v154 = 0;
         for (;;) {
             v155 = v3 + (v154 << 1);

@@ -10,7 +10,7 @@ void sub_14556f950(uint32_t a1, uint8_t a2)
 
     v1 = (struct s_14556f950_32 *)sub_144dd11e0(a1);
     v2 = v1 == NULL;
-    if (v2 || a2 != 0) {
+    if (__builtin_expect(!!(v2 || a2 != 0), 0)) {
         if (!v2) {
             v1->f0x304_32 = (v1->f0x304_32 & 0xfffdffff) | ((uint32_t)a2 << 17);
         }

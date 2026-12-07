@@ -19,7 +19,7 @@ int8_t sub_141fedcd0(struct s_141fedcd0_0 *a1)
     if (v1 == 0) {
         return 0;
     }
-    if ((uint8_t)sub_144edcb30(sub_144e6e9f0(v1)) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_144edcb30(sub_144e6e9f0(v1)) != 0), 0)) {
         v2 = (struct s_141fedcd0_32 *)sub_144d9f7c0(a1->f0x9c_32);
         if (v2 != NULL) {
             v3 = (struct s_141fedcd0_33 *)v2->f0x2680_64;

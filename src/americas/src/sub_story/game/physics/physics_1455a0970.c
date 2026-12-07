@@ -14,7 +14,7 @@ void sub_1455a0970(struct s_144da2980_0 *a1, uint64_t a2, uint64_t a3, struct s_
     v3 = a3 == 0;
     a4->f0x10_64 = (v2 ? a2 : a2 + 32) - ((uint64_t)v1 << 1);
     a4->f0x18_64 = (v3 ? a3 : a3 + 32) - ((uint32_t)v1 << 4);
-    if (v2 || v3) {
+    if (__builtin_expect(!!(v2 || v3), 0)) {
         *(uint128_u *)&a4->f0x10_64 = 0;
     }
     return;

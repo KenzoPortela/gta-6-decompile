@@ -7,15 +7,15 @@
 
 void sub_14120a4f0(struct s_14120a4f0_0 *a1, struct s_14120a4f0_1 *a2, void *a3)
 {
-    int32_t v1;
+    uint32_t v1;
     uint8_t v2;
     void *v3;
     uint64_t v4;
     uint32_t v5;
     uint32_t local_1c;
 
-    if (a2 == NULL || a3 == NULL) {
-        if (a1->f0x40_32 != 0) {
+    if (__builtin_expect(!!(a2 == NULL || a3 == NULL), 0)) {
+        if (__builtin_expect(!!(a1->f0x40_32 != 0), 0)) {
             a1->f0x40_32 = 0;
         }
         if (a1->f0x58_8 != 255) {

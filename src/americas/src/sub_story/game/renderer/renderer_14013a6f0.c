@@ -13,7 +13,7 @@ uint64_t sub_14013a6f0(void)
     uint16_t v4;
     void *v5;
     struct s_14013a6f0_34 *v6;
-    int32_t v7;
+    uint32_t v7;
 
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();
@@ -63,7 +63,7 @@ uint64_t sub_14013a6f0(void)
     } else {
         v9 = v7;
     }
-    if (v8 == 0) {
+    if (__builtin_expect(!!(v8 == 0), 0)) {
         sub_1455db994();
     }
     v6 = *(ptr_u *)v2;

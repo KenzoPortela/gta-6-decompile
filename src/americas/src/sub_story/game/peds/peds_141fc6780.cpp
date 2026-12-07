@@ -14,7 +14,7 @@ int32_t class_146330ab0::vf28()
 
     sub_144ecf9d0(((struct class_1463ca1c0 *)(this)));
     v1 = (struct s_141fc6780_32 *)this->f0x10_64;
-    if (v1 != NULL && v1->f0x30_8 == 3) {
+    if (__builtin_expect(!!(v1 != NULL && v1->f0x30_8 == 3), 0)) {
         v2 = (struct s_141fc6780_33 *)sub_144e63d10(v1->f0x9c_32);
         if (v2 != NULL) {
             v2->f0x223_8 = v2->f0x223_8 | 0x20;

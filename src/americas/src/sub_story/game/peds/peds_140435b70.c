@@ -18,7 +18,7 @@ int8_t sub_140435b80(struct s_140435b80_0 *a1, struct s_140435b80_1 *a2)
     uint8_t v2;
 
     v1 = a1->f0x0_64;
-    if ((uint8_t)sub_1451181b0(v1, a1->f0x8_8) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_1451181b0(v1, a1->f0x8_8) == 0), 0)) {
         v2 = 0;
     } else {
         v3 = a2->f0x0_64;

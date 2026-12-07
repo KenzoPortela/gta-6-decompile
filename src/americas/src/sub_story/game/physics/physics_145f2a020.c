@@ -17,14 +17,14 @@ int8_t class_14667d150__vf13(struct class_14667d150 *self, uint64_t a2, struct s
     v4 = self->f0x40_64;
     v5 = self->f0x30_64;
     v6 = *(uint64_u *)(v2 + 136);
-    if (v6 != (uint64_t)sub_144f6f720) {
+    if (__builtin_expect(!!(v6 != (uint64_t)sub_144f6f720), 0)) {
         v7 = (void *)((fn_t)v6)(self);
         v2 = (void *)(uint64_t)self->vt;
     } else {
         v7 = (void *)self->f0x8_64;
     }
     v8 = *(uint64_u *)(v2 + 16);
-    if (v8 != (uint64_t)class_14667d1e0__vf2) {
+    if (__builtin_expect(!!(v8 != (uint64_t)class_14667d1e0__vf2), 0)) {
         v9 = ((uint32_t (*)(FD_ANYARGS))((fn_t)v8))(self, v7);
     } else {
         v9 = self->f0x10_16;

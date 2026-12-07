@@ -13,7 +13,7 @@ void sub_1400bc0e0(uint64_t a1)
     uint8_t v10;
 
     v1 = *(uint64_u *)*(uint64_t __seg_gs *)0x58 + 2176;
-    if (*(uint64_u *)v1 == a1) {
+    if (__builtin_expect(!!(*(uint64_u *)v1 == a1), 0)) {
         *(uint64_u *)v1 = 0;
     } else {
         v2 = (void *)sub_144fc99c0(0, 1);

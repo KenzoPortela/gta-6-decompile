@@ -12,7 +12,7 @@ void sub_141d002d0(struct s_141d002d0_0 *a1)
 
     v1 = (void *)a1->f0x8_64;
     v2 = a1->f0x4_32;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         v3 = (uint64_t)v2 * 56;
         do {
             VCALL(v1, 0)(v1, 0);
@@ -22,7 +22,7 @@ void sub_141d002d0(struct s_141d002d0_0 *a1)
         v1 = (void *)a1->f0x8_64;
     }
     a1->f0x4_32 = 0;
-    if ((uint64_t)a1 + 16 != (uint64_t)v1 && v1 != NULL) {
+    if (__builtin_expect(!!((uint64_t)a1 + 16 != (uint64_t)v1 && v1 != NULL), 0)) {
         sub_144d9c130(v1);
     }
     a1->f0x0_32 = 4;

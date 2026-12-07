@@ -17,7 +17,7 @@ void sub_140be4de0(uint32_t a1)
     v2 = (void *)(v1 + 8);
     v3 = *(ptr_u *)v2;
     if (v3 != NULL) {
-        if (v3->f0x68c_32 == a1) {
+        if (__builtin_expect(!!(v3->f0x68c_32 == a1), 0)) {
             v3->f0x68c_32 = 0xffffffff;
             v3->f0x648_32 = 0xffffffff;
             sub_1450b6bd0(v3);

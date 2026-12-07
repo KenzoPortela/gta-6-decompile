@@ -12,7 +12,7 @@ float sub_141a0fee0(uint64_t a1, float a2)
     uint8_t local_28[12];
 
     v1 = f32_unordered(a2, -3.4028235e38f);
-    if (f32_lessgreater(a2, -3.4028235e38f) || v1) {
+    if (__builtin_expect(!!(f32_lessgreater(a2, -3.4028235e38f) || v1), 0)) {
         v2 = a1 & 0xfffffffffffffff0;
         if (v2 == 0) {
             v3 = 0;

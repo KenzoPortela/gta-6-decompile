@@ -23,7 +23,7 @@ void sub_140436380(void *a1)
     v5 = *(uint32_u *)(v2->f0x28_64 + ((uint64_t)v3 << 2));
     v6 = (((v1 >> 22) ^ ((v5 >> 17) & 0x3ff)) | ((v5 & v4) ^ v4)) == 0 ? v3 * v2->f0x8_32 + v2->f0x0_64 : 0;
     v7 = *(ptr_u *)(v6 + 56);
-    if (v7 == NULL) {
+    if (__builtin_expect(!!(v7 == NULL), 0)) {
         local_38 = *(uint128_t *)(v6 + 112);
         sub_144dc3790(&local_38, &local_28);
         *(uint128_t *)(a1 + 16) = local_28;

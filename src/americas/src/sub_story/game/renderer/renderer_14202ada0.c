@@ -46,7 +46,7 @@ void sub_14202ada0(void *a1, float a2, float a3, float a4)
                     }
                 }
                 v14 = 1;
-                if (*(uint8_t *)(v15 + v17) == 0) {
+                if (__builtin_expect(!!(*(uint8_t *)(v15 + v17) == 0), 1)) {
                     *(uint8_t *)(v15 + v17) = v14;
                 }
             continue_b13:

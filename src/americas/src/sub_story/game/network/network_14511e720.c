@@ -13,7 +13,7 @@ int32_t sub_14511e720(uint8_t a1, uint32_t a2)
         v1 = 1;
     } else {
         v2 = sub_144ef6110(a2);
-        if (v2 != 0) {
+        if (__builtin_expect(!!(v2 != 0), 0)) {
             if ((*(uint8_t *)(sub_144ef6100(v2) + 14) & 0x40) == 0) {
                 v1 = 1;
             } else {

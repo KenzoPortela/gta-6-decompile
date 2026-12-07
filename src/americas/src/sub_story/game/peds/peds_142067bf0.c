@@ -8,7 +8,7 @@ uint64_t sub_142067bf0(void)
     struct s_142067bf0_32 *v1;
 
     v1 = (struct s_142067bf0_32 *)sub_140494d20(&g_14ab468c0, 0x808aa4c7);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 1)) {
         v1 = (struct s_142067bf0_32 *)v1->f0x8_64;
     }
     return (uint64_t)v1;

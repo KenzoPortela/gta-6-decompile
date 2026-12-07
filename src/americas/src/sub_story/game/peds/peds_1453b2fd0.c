@@ -9,7 +9,7 @@ int8_t sub_1453b2fd0(uint32_t a1, uint8_t a2, uint8_t a3)
 {
     struct s_1453b2fd0_32 *v1;
     uint64_t v2, v7;
-    int32_t v3, v9;
+    uint32_t v3, v9;
     uint32_t v4, v8, v10, v11;
     uint8_t v5;
     void *v6;
@@ -19,11 +19,11 @@ int8_t sub_1453b2fd0(uint32_t a1, uint8_t a2, uint8_t a3)
         return 0 & 1;
     }
     v2 = sub_144e92640((void *)v1 + 288, 2);
-    if ((uint32_t)v2 == -1) {
+    if (__builtin_expect(!!((uint32_t)v2 == -1), 1)) {
         return 0 & 1;
     }
     v3 = v1->f0x1a4_32;
-    if (v3 < 1) {
+    if (__builtin_expect(!!(v3 < 1), 0)) {
         v4 = __clobbered_r8;
         v5 = v2;
     } else {

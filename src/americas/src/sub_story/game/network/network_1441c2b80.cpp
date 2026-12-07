@@ -41,8 +41,8 @@ uint64_t class_1465b4ec0::vf4(uint32_t a2)
                 v11 = ((char *)((void *)v1)) + v10;
                 v12 = ((char *)(v11)) + 8;
                 if (a2 - *(uint32_u *)v12 <= *(uint32_u *)v11) {
-                    v3->f0x8_32 = *(uint32_u *)v12;
                     v3->f0x0_64 = *(uint64_u *)v11;
+                    v3->f0x8_32 = *(uint32_u *)v12;
                     v3 = ((struct s_14001b020_1 *)(((char *)((void *)v3)) + 12));
                 }
                 v10 = v10 + 12;

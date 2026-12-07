@@ -24,7 +24,7 @@ void sub_1400b0140(struct s_1400b0140_0 *a1, void *a2, uint64_t a3, uint64_t a4,
     v1 = (struct s_1400b0140_32 *)a6;
     v2 = (void *)a5;
     v3 = (struct s_1400b0140_33 *)a1->f0x80_64;
-    if (v3 == NULL) {
+    if (__builtin_expect(!!(v3 == NULL), 0)) {
         v4 = *(v256_u *)v1;
         v5 = *(v256_u *)((void *)v1 + 32);
         v6 = *(v256_u *)((void *)v1 + 64);
@@ -46,7 +46,7 @@ void sub_1400b0140(struct s_1400b0140_0 *a1, void *a2, uint64_t a3, uint64_t a4,
             v13 = (v10 > 1 ? v10 >> 1 : 1) + v10;
             v12 = sub_144d9c140(16, ((uint64_t)v13 << 5) + ((uint64_t)v13 << 8));
             v14 = a1->f0x74_32;
-            if (v14 != 0) {
+            if (__builtin_expect(!!(v14 != 0), 0)) {
                 v15 = a1->f0x78_64 + 224;
                 v16 = ((uint64_t)v14 << 5) + ((uint64_t)v14 << 8);
                 v17 = 0;

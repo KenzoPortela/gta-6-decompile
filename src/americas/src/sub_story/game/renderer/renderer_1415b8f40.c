@@ -32,7 +32,7 @@ int32_t sub_1415b8f50(struct s_1415b8f50_0 *a1, struct s_1451d2260_0 *a2)
         v5 = v2;
         v6 = 4;
     } else {
-        if ((uint32_t)v3 != 1) {
+        if (__builtin_expect(!!((uint32_t)v3 != 1), 1)) {
             if (((uint8_t)v1 & 0x30) != 0) {
                 return sub_1451d2260(a2, v2, 4);
             }

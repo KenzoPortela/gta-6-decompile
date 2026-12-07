@@ -13,7 +13,7 @@ int8_t class_1466a5af0::vf18()
 
     v1 = *(uint32_u *)(((char *)(sub_144db7a60(((struct s_140214df0_32 *)(this->f0x10_64))))) + 156);
     v2 = *(ptr_u *)(((char *)(sub_144d9f7c0(v1))) + 7856);
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 0)) {
         v3 = 0;
     } else {
         v4 = *(uint32_u *)&g_147c24d40;

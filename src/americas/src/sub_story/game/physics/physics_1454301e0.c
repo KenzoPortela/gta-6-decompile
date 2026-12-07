@@ -20,7 +20,7 @@ uint64_t sub_1454301e0(struct s_1454301e0_0 *a1)
 
     if (a1->f0x54_32 == 0) {
         v1 = a1->f0x58_32;
-        if (v1 != 0x1ffff) {
+        if (__builtin_expect(!!(v1 != 0x1ffff), 0)) {
             v2 = *(ptr_u *)&g_14ab7f648;
             v3 = *(uint32_u *)(v2->f0x28_64 + ((uint64_t)(v1 & 0x1ffff) << 2));
             if ((v1 ^ v3) > 0x1ffff || (v4 = v2->f0x30_32, (v3 & v4) != v4)) {

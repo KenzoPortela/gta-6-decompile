@@ -21,7 +21,7 @@ int8_t class_14661f690::sub_140e077a0(void *a2)
     uint128_t v1;
     float v2, v3;
 
-    if (a2 == NULL) {
+    if (__builtin_expect(!!(a2 == NULL), 1)) {
         return 0;
     }
     ((void (*)(FD_ANYARGS))sub_140a00230)(((char *)(a2)) + 136, this->f0x10_32,   &v1);

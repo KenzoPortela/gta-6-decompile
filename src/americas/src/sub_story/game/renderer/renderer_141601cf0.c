@@ -15,8 +15,8 @@ void sub_141601cf0(struct class_1461b6df0 *a1)
     uint64_t v6, v7, v8, v10;
 
     v1 = a1->f0x70_32;
-    v2 = (void *)a1->f0x78_64;
     v3 = v1 << 4;
+    v2 = (void *)a1->f0x78_64;
     if (v3 == 0) {
         v4 = 0;
     } else {
@@ -46,7 +46,7 @@ void sub_141601cf0(struct class_1461b6df0 *a1)
             v11 = v4 + 1;
             for (;;) {
                 if (v11 >= v3) {
-                    if (v11 == v3) {
+                    if (__builtin_expect(!!(v11 == v3), 1)) {
                         v11 = v3;
                         break;
                     }
@@ -58,7 +58,7 @@ void sub_141601cf0(struct class_1461b6df0 *a1)
             v4 = v11;
         } while (v10 != v8);
     }
-    if (a1->f0x3d_8 != 0) {
+    if (__builtin_expect(!!(a1->f0x3d_8 != 0), 0)) {
         sub_144ec8b40();
         v12 = (void *)sub_141601b80();
         sub_14059b720(v12, a1->f0x68_32);

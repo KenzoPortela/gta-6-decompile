@@ -28,10 +28,10 @@ struct s_141e37a20_0 *sub_141e37a20(struct s_141e37a20_0 *a1, uint64_t a2, uint3
     a1->f0x1c_32 = a4;
     a1->f0x20_64 = 0;
     *(uint128_u *)((void *)a1 + 40) = v6;
-    a1->f0x38_64 = v1;
     a1->f0x40_32 = v2;
-    a1->f0x44_8 = v3;
+    a1->f0x38_64 = v1;
     a1->f0x45_8 = v4;
+    a1->f0x44_8 = v3;
     a1->f0x46_8 = v5;
     return a1;
 }

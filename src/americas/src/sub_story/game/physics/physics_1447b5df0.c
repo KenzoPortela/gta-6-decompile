@@ -10,8 +10,8 @@ struct s_1447b5df0_16 *sub_1447b5df0(void)
 
     v1 = (struct s_1447b5df0_16 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(16, 16);
     if (v1 != NULL) {
-        *(uint128_t *)v1 = 0;
         v1->f0xc_32 = 0x7f7fffff;
+        *(uint128_t *)v1 = 0;
     }
     return v1;
 }

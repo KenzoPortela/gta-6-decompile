@@ -29,7 +29,7 @@ void sub_1433ea7d0(struct s_1433ea7d0_0 *a1, struct s_1433ea7d0_1 *a2, uint64_t 
         if (local_40 != a3) goto continue_1433ea833;
         sub_140198500(v2->f0x10_64, &local_48);
         if (local_48 != a4) goto continue_1433ea833;
-        if ((uint64_t)v2 + 64 == (uint64_t)a2) {
+        if (__builtin_expect(!!((uint64_t)v2 + 64 == (uint64_t)a2), 1)) {
             return;
         }
         a2->f0x4_32 = 0;
@@ -41,7 +41,7 @@ void sub_1433ea7d0(struct s_1433ea7d0_0 *a1, struct s_1433ea7d0_1 *a2, uint64_t 
         v6 = (uint64_t)v4 << 4;
         if (a2->f0x0_32 < v4) {
             v7 = a2->f0x8_64;
-            if (v7 != 0) {
+            if (__builtin_expect(!!(v7 != 0), 0)) {
                 sub_144d9c130(v7);
             }
             a2->f0x8_64 = 0;

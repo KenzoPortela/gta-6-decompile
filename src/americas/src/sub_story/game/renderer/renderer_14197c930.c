@@ -34,7 +34,7 @@ void sub_14197c930(struct s_14197c930_0 *a1, struct s_14197c930_1 *a2)
     v2 = (struct s_14197c930_32 *)a2->f0x28_64;
     v3 = sub_140c916d0(a1->f0x9c_32);
     v4 = *(ptr_u *)(v2->f0x28_64 + 104);
-    if ((uint8_t)v3 != 0) {
+    if (__builtin_expect(!!((uint8_t)v3 != 0), 0)) {
         if (*(uint8_t *)(v4 + 109) == 0) {
             sub_14197ca50(v1, a2); return;
         }
@@ -52,7 +52,7 @@ void *sub_14197c9b0(struct s_14197c9b0_0 *a1)
     struct s_14197c9b0_32 *v2;
 
     v1 = (void *)sub_14197ca00(a1->f0x9c_32);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = *(ptr_u *)&g_1499ab0e0;
         if (v2->f0xc_32 != v2->f0x10_32) {
             return sub_14282f050(*(uint64_u *)&g_14ab56e30, a1);

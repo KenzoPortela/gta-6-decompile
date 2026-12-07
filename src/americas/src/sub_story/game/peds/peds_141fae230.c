@@ -19,7 +19,7 @@ int32_t sub_141fae230(uint32_t a1)
     if (v1 != NULL) {
         v2 = v1->f0x10_32;
         if ((v2 & 3) != 0) {
-            if ((uint8_t)sub_14082c480(v2, v1->f0x210_32, 1) == 0) {
+            if (__builtin_expect(!!((uint8_t)sub_14082c480(v2, v1->f0x210_32, 1) == 0), 0)) {
                 return 0;
             }
         }
@@ -28,7 +28,7 @@ int32_t sub_141fae230(uint32_t a1)
     if (v3 == NULL) {
         v4 = a1;
     } else {
-        if ((uint8_t)sub_144f14c70(v3->f0x14_32, 0) == 0) {
+        if (__builtin_expect(!!((uint8_t)sub_144f14c70(v3->f0x14_32, 0) == 0), 1)) {
             return 0;
         }
         v4 = 0;

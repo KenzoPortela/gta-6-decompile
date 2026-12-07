@@ -14,7 +14,7 @@ struct s_143c8e7f0_0 *sub_143c8e7f0(struct s_143c8e7f0_0 *a1)
     *(v256_u *)((void *)a1 + 80) = v256(0, 0, 0, 0);
     *(uint64_u *)((void *)a1 + 112) = 0;
     *(uint64_u *)((void *)a1 + 120) = 0x3f80000000000000;
-    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
         sub_1455db994();
     }
     a1->f0x30_32 = 0;

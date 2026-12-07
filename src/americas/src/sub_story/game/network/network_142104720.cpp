@@ -11,7 +11,7 @@ int8_t class_14664b1f0::vf4()
     uint32_t local_14;
 
     v1 = *(ptr_u *)(sub_140350420() + 32);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         VCALL(v1, 13)(v1, &local_14);
         v2 = local_14;
         v3 = v2 == this->f0x10_32;

@@ -63,7 +63,7 @@
 
 void sub_1431888c0(uint32_t a1)
 {
-    if (a1 == 8) {
+    if (__builtin_expect(!!(a1 == 8), 0)) {
         sub_143400100();
         sub_143188950();
         sub_142bb6be0(); return;
@@ -71,7 +71,7 @@ void sub_1431888c0(uint32_t a1)
     if (a1 == 4) {
         sub_142be2520(); return;
     }
-    if (a1 != 1) {
+    if (__builtin_expect(!!(a1 != 1), 0)) {
         return;
     }
     sub_142750fc0();

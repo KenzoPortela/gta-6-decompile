@@ -18,7 +18,7 @@ void sub_145f03940(struct s_145f03940_0 *a1, uint32_t a2)
         v5 = a1->f0x0_32;
         v6 = v3 + v4;
         v7 = v1 + ((uint64_t)v4 << 1);
-        if (v6 > v5) {
+        if (__builtin_expect(!!(v6 > v5), 0)) {
             memcpy(v2, v7, (v5 - (uint64_t)v4) << 1);
             v8 = v2 + ((uint64_t)(a1->f0x0_32 - a1->f0x8_32) << 1);
             v7 = v1;

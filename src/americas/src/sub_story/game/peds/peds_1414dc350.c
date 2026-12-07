@@ -37,7 +37,7 @@ int8_t sub_1414dc350(uint32_t a1)
                 v16 = ctz32(v15);
                 if (*(uint32_u *)(v12 + ((uint64_t)v16 << 3) + 16) != v4) goto continue_1414dc3e3;
                 v17 = (v11 << 4) | v16;
-                if (v17 != -1) {
+                if (__builtin_expect(!!(v17 != -1), 0)) {
                     v18 = (void *)v1->f0x28_64;
                     v19 = *(uint64_u *)(v18 + ((uint64_t)*(uint32_u *)(v8 + (uint64_t)(v17 >> 4) * 144 + ((uint64_t)(v16 & 0xf) << 3) + 20) << 3)) != 0;
                     return v19;

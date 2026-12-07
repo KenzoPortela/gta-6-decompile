@@ -31,7 +31,7 @@ void sub_141606e10(struct s_141606e10_0 *a1, void *a2)
     uint128_t local_88;
     uint8_t local_78[64];
 
-    if ((int8_t)a1->f0xc33_8 < 0) {
+    if (__builtin_expect(!!((int8_t)a1->f0xc33_8 < 0), 1)) {
         return;
     }
     v1 = *(uint128_t *)a2;
@@ -51,8 +51,8 @@ void sub_141606e10(struct s_141606e10_0 *a1, void *a2)
             v11 = a1->f0x8dc_32;
             *(uint64_u *)local_78 = 0x3f800000;
             *(uint64_u *)&local_78[8] = 0;
-            *(uint64_u *)&local_78[16] = 0x3f80000000000000;
             *(uint64_u *)&local_78[24] = 0;
+            *(uint64_u *)&local_78[16] = 0x3f80000000000000;
             *(uint64_u *)&local_78[32] = 0;
             *(uint64_u *)&local_78[40] = 0x3f800000;
             *(uint128_t *)&local_78[48] = v_fadd32x4(v_fmuladd32x4(v10, v_shuffle32x4(v11, v11, 0, 0, 0, 0), v4), v_fmuladd32x4(v8, v_shuffle32x4(v10, v10, 1, 2, 4, 7), v_fmul32x4(v_shuffle32x4(v10, v10, 2, 0, 5, 7), v7)));
@@ -70,7 +70,7 @@ void sub_141606f60(void *a1, void *a2, void *a3)
     uint128_t local_48;
     uint128_t local_38;
 
-    if (a2 != NULL) {
+    if (__builtin_expect(!!(a2 != NULL), 0)) {
         v1 = *(uint128_t *)a1;
         v2 = v_sitof32x4(v_ashr32x4(v_shuffle16x8(v1, v1, 4, 12, 5, 13, 6, 14, 7, 15), 16));
         local_48 = *(uint128_t *)(a2 + 112);

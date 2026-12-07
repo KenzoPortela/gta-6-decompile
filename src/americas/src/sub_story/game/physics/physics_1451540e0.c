@@ -22,9 +22,9 @@ int8_t sub_145154110(uint32_t a1)
     struct s_145154110_33 *v2;
 
     v1 = (struct s_145154110_32 *)sub_144f3a1d0(a1);
-    if (v1 != NULL && v1->f0x644_32 != 0) {
+    if (__builtin_expect(!!(v1 != NULL && v1->f0x644_32 != 0), 0)) {
         v2 = (struct s_145154110_33 *)v1->f0x648_64;
-        if ((v2->f0x34_32 & 0xfffffffe) == 2) {
+        if (__builtin_expect(!!((v2->f0x34_32 & 0xfffffffe) == 2), 1)) {
             return 1;
         }
     }

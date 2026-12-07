@@ -54,7 +54,7 @@ void sub_1420ad210(struct s_1420ad210_0 *a1, int32_t a2, void *a3)
         v19 = v16 + v18;
         v20 = (void *)(v15 + v18);
         do {
-            if (v19 == 0) {
+            if (__builtin_expect(!!(v19 == 0), 1)) {
                 return;
             }
             v20 = v20 + 4;

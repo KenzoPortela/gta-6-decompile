@@ -34,7 +34,7 @@ void class_1465c7700::vf4()
         return;
     }
     v5 = this->f0x30_64;
-    if (v5 != 0) {
+    if (__builtin_expect(!!(v5 != 0), 0)) {
         sub_144d9c130(v5);
         v6 = v3->f0x18_16;
         this->f0x30_64 = 0;

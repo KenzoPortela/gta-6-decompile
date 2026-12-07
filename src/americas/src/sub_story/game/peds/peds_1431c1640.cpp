@@ -34,7 +34,7 @@ struct class_1463d6020 *class_1463d6250::vf2(uint64_t a2)
             v9 = (void *)v1->f0x0_64;
             if (v9 == NULL) break;
             v10 = ((struct class_1463d6020 *)(((char *)(v9)) + v1->f0x8_32 * (uint32_t)v2));
-            if (v1->f0x18_64 != 0) {
+            if (__builtin_expect(!!(v1->f0x18_64 != 0), 1)) {
                 sub_14004c030(v1, v10);
             }
             ((struct class_1463d6020 *)(v10))->ctor(this, a2);

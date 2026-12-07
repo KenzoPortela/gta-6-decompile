@@ -11,7 +11,7 @@ void sub_140bfcc10(struct s_140bfcc10_0 *a1, uint64_t a2, uint128_t a3)
     uint128_t v1, v24, v30, v32;
     void *v2, *v7, *v11, *v27, *v34, *v36;
     uint64_t v3, v4, v10, v12, v13, v15, v20, v21, v26, v33, v35, v37, v38, v40, v42;
-    uint32_t v5, v6, v8, v9, v14, v16, v17, v18, v19, v39;
+    int32_t v5, v6, v8, v9, v14, v16, v17, v18, v19, v39;
     v256_t v22, v23, v25, v28, v29, v31;
     struct s_140bfcc10_32 *v41;
     uint64_t local_b0;

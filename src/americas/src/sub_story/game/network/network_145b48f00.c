@@ -23,7 +23,7 @@ int32_t sub_145b48f00(void *a1)
         return v2;
     }
     sub_14131c580(&local_2c);
-    if (v1 != local_2c) {
+    if (__builtin_expect(!!(v1 != local_2c), 0)) {
         sub_14131c440(&local_30);
         if (v1 != local_30) {
             sub_14131c450(&local_34);

@@ -15,8 +15,8 @@ uint64_t sub_1442c9850(void *a1)
     v2 = sub_140233920(v1);
     if ((uint8_t)v2 == 0) {
         *(uint8_t *)&local_98[106] = 1;
-        *(uint64_u *)local_98 = 0;
         *(uint64_u *)&local_98[8] = 0xffffffff00000000;
+        *(uint64_u *)local_98 = 0;
         *(uint128_t *)&local_98[32] = 0;
         *(uint64_u *)&local_98[48] = 0;
         *(uint64_u *)&local_98[56] = 0x3f80000000000000;

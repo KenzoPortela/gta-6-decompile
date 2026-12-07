@@ -23,7 +23,7 @@ void sub_1441c3240(struct s_1441c3240_0 *a1, uint32_t a2)
         v3 = a2;
         v4 = sub_144d9c140(4, (v3 << 2) + (v3 << 3));
         a1->f0x8_64 = v4;
-        if (v4 == 0) {
+        if (__builtin_expect(!!(v4 == 0), 0)) {
             a1->f0x8_64 = (uint64_t)v1;
         }
     }

@@ -11,7 +11,7 @@ int8_t sub_141800b10(uint32_t a1)
 
     v1 = (struct s_141800b10_32 *)sub_141800b30(a1);
     v2 = v1 != NULL;
-    if (v2) {
+    if (__builtin_expect(!!(v2), 0)) {
         v1->f0x30_8 = 1;
     }
     return v2;

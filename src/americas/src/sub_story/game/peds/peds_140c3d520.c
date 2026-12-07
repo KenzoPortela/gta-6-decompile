@@ -17,13 +17,13 @@ int32_t sub_140c3d520(uint64_t a1, struct s_144f3ea40_0 *a2, uint32_t a3, uint8_
     struct s_1456f7be0_0 *v5;
 
     v1 = a5;
-    if (a3 == -1) {
+    if (__builtin_expect(!!(a3 == -1), 0)) {
         v2 = sub_1451a56d0(a2);
     } else {
         v2 = sub_144eb7510(a2, a3);
     }
     v3 = (v2 & 0xffffffffffffff00) | 1;
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 0)) {
         if (v1 != 0) {
             return v3;
         }

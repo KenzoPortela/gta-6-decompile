@@ -22,7 +22,7 @@ void sub_1458822a0(struct s_1458822a0_0 *a1, struct s_1458822a0_1 *a2)
     *(v256_u *)((void *)a1 + 76) = *(v256_u *)((void *)a2 + 76);
     *(v256_u *)((void *)a1 + 64) = v2;
     *(v256_u *)((void *)a1 + 32) = v1;
-    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
         sub_1455db994();
     }
     if (*(uint64_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5192) == 0) {

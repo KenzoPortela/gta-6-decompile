@@ -32,7 +32,7 @@ void *sub_142008bf0(void)
     v4 = (struct s_142008bf0_33 *)sub_144da6540(v3);
     if (v4 != NULL) {
         v5 = (struct s_142008bf0_34 *)v4->f0x1080_64;
-        if (v5 != NULL && (v5->f0xb4_8 & 2) != 0) {
+        if (__builtin_expect(!!(v5 != NULL && (v5->f0xb4_8 & 2) != 0), 0)) {
             v2 = sub_140bc0170(v5->f0xf8_32);
             if (v2 != 0) {
                 return (void *)v2;
@@ -44,7 +44,7 @@ void *sub_142008bf0(void)
         return NULL;
     }
     v7 = v6->f0x984_32;
-    if (v7 == 0x1ffff) {
+    if (__builtin_expect(!!(v7 == 0x1ffff), 1)) {
         return NULL;
     }
     v8 = *(ptr_u *)&g_14abbe8c8;

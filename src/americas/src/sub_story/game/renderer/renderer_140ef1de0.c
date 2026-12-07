@@ -11,7 +11,7 @@ void *sub_140ef1de0(struct s_140ef1de0_0 *a1, void *a2)
 {
     void *v1;
 
-    if (a1 != NULL && a1->f0x30_8 == 2) {
+    if (__builtin_expect(!!(a1 != NULL && a1->f0x30_8 == 2), 0)) {
         v1 = (void *)sub_144eb3750(a1->f0x9c_32);
         if (v1 == NULL) {
             return sub_140ef1e30(a1, a2);

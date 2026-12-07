@@ -21,7 +21,7 @@ void *sub_1451ee050(uint64_t a1)
         return NULL;
     }
     v2 = *(ptr_u *)v1;
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 1)) {
         return NULL;
     }
     v3 = (struct s_1451ee050_33 *)sub_1451ee0e0(v2);

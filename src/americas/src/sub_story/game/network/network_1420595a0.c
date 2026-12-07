@@ -21,7 +21,7 @@ int32_t sub_1420595a0(struct class_14650a060 *a1)
         }
     }
     v2 = (rsi & 0xffffffffffffff00) | 1;
-    if (*(uint8_t *)&g_148fe3b02 != 1) {
+    if (__builtin_expect(!!(*(uint8_t *)&g_148fe3b02 != 1), 1)) {
         return v2;
     }
     v3 = a1->f0x74_32;

@@ -23,7 +23,7 @@ uint64_t class_14621a440__vf86(uint64_t a1, struct s_1458c6190_1 *a2)
     uint32_t v1, v6;
     uint64_t v2, v4;
     struct s_1458c6190_32 *v3;
-    uint8_t v5;
+    int8_t v5;
     struct s_1458c6190_33 *v7;
     struct s_1458c6190_34 *v8;
     struct s_1458c6190_35 *v9;
@@ -35,11 +35,11 @@ uint64_t class_14621a440__vf86(uint64_t a1, struct s_1458c6190_1 *a2)
     uint8_t local_b8[92];
 
     v1 = a2->f0x9c_32;
-    if ((uint8_t)sub_144e23920(v1) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_144e23920(v1) != 0), 0)) {
         v2 = 9;
     } else {
         v3 = (struct s_1458c6190_32 *)sub_144dd7540(v1);
-        if (v3 != NULL) {
+        if (__builtin_expect(!!(v3 != NULL), 0)) {
             if ((int8_t)v3->f0x38_8 <= -1) {
                 return 113;
             }
@@ -49,8 +49,8 @@ uint64_t class_14621a440__vf86(uint64_t a1, struct s_1458c6190_1 *a2)
         sub_144dc3790(&local_d8, local_c8);
         v4 = sub_145362640(((struct s_1400044d0_16 *)(local_c8)), &local_dc);
         v5 = ((uint8_t)v4 ^ 1) | !(as_f32(local_dc) > 0.75f);
-        if ((uint8_t)sub_141bdf940(a2) != 0 || v5 == 0) {
-            if ((v5 & (uint8_t)sub_1458c63c0(a2)) != 0) {
+        if (__builtin_expect(!!((uint8_t)sub_141bdf940(a2) != 0 || v5 == 0), 1)) {
+            if (__builtin_expect(!!((v5 & (uint8_t)sub_1458c63c0(a2)) != 0), 1)) {
                 return 270;
             }
             v6 = a2->f0x9c_32;
@@ -80,7 +80,7 @@ uint64_t class_14621a440__vf86(uint64_t a1, struct s_1458c6190_1 *a2)
                     return 1;
                 }
                 v11 = v7->f0xc4_32;
-                if (v11 != 4) {
+                if (__builtin_expect(!!(v11 != 4), 0)) {
                     if (v11 < 3) {
                         if (v11 == 0) goto L_1458c6384;
                         goto L_1458c6368;
@@ -88,7 +88,7 @@ uint64_t class_14621a440__vf86(uint64_t a1, struct s_1458c6190_1 *a2)
                 } else if (*(uint32_u *)(((char *)(sub_1453a7e30(v7, 0))) + 96) == 4) {
                     return 268;
                 }
-                if (*(int32_u *)(((char *)(sub_1453a7e30(v7, 0))) + 96) > 2) {
+                if (__builtin_expect(!!(*(int32_u *)(((char *)(sub_1453a7e30(v7, 0))) + 96) > 2), 1)) {
                     return 267;
                 }
             L_1458c6368:

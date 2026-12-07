@@ -24,7 +24,7 @@ void sub_144791b20(struct s_144791b20_0 *a1, uint32_t a2)
     a1->f0x0_32 = v3;
     memset(v5, 0, v4);
     if (v2 == 0) {
-        if (((v1 == NULL) | ((uint64_t)a1 + 16 == (uint64_t)v1)) == 0) {
+        if (__builtin_expect(!!(((v1 == NULL) | ((uint64_t)a1 + 16 == (uint64_t)v1)) == 0), 1)) {
             sub_144d9c130(v1); return;
         }
         return;

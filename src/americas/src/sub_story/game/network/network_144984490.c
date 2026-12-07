@@ -16,7 +16,7 @@ uint32_t sub_144984490(struct s_144984490_0 *a1, uint64_t a2)
     uint64_t local_48;
 
     v1 = a1->f0x124_32;
-    if (v1 != a1->f0x120_32) {
+    if (__builtin_expect(!!(v1 != a1->f0x120_32), 0)) {
         v2 = v1;
         v3 = a1->f0x128_64;
     } else {

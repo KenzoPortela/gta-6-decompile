@@ -50,7 +50,7 @@ void sub_144adb770(uint64_t a1, uint64_t a2)
                 v13 = *(uint64_u *)(v9->f0x10_64 + (v12 << 3));
                 if (v13 >= 0) goto continue_b10;
                 v14 = (void *)((uint64_t)v13 & 0x7fffffffffffffff);
-                if (v14 != NULL) {
+                if (__builtin_expect(!!(v14 != NULL), 0)) {
                     v15 = *(uint64_u *)&g_14a92da40;
                     v16 = sub_1450e2130(v14);
                     ((fn_t)*(uint64_u *)(*(uint64_u *)&g_146b16378 + 320))(v15, v16);

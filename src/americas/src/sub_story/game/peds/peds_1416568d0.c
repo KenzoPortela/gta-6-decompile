@@ -24,7 +24,7 @@ int32_t sub_141656920(void *a1, uint32_t a2, void *a3)
     bool v1;
 
     v1 = a1 != NULL;
-    if (v1) {
+    if (__builtin_expect(!!(v1), 0)) {
         rax = sub_1440ca830(a1, a2, a3);
     }
     return ((uint64_t)a1 & 0xffffffffffffff00) | (v1 & (uint8_t)rax);

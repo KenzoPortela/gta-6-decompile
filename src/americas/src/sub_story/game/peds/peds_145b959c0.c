@@ -41,7 +41,7 @@ void sub_145b959c0(struct s_145b959c0_0 *a1, uint64_t a2)
     }
     sub_1459885c0(local_140);
     memset(local_128, 0, 260);
-    if (strchr(a2, 46) != 0) {
+    if (__builtin_expect(!!(strchr(a2, 46) != 0), 1)) {
         sub_140643cd0();
         sub_141d49b50(local_128, 260, a2);
         a2 = (uint64_t)local_128;
@@ -101,7 +101,7 @@ void sub_145b95b80(struct s_145b95b80_0 *a1)
     uint64_t v1;
 
     sub_145b95c30(a1);
-    if (a1->f0x12_16 != 0) {
+    if (__builtin_expect(!!(a1->f0x12_16 != 0), 0)) {
         v1 = a1->f0x8_64;
         if (v1 != 0) {
             sub_144d9c130(v1); return;
@@ -141,7 +141,7 @@ void sub_145b95c30(struct s_145b95c30_0 *a1)
     a1->f0x0_32 = 0;
     v1 = (void *)a1->f0x8_64;
     v2 = a1->f0x10_16;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         v3 = (uint32_t)v2 << 3;
         v4 = 0;
         do {

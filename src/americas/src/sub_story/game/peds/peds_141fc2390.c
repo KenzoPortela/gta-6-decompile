@@ -10,13 +10,13 @@ int8_t sub_141fc2390(void *a1, void *a2)
     uint128_t local_38;
     uint128_t local_28;
 
-    v1 = *(uint128_t *)a2;
     local_38 = *(uint128_t *)a1;
+    v1 = *(uint128_t *)a2;
     sub_144dc3790(&local_38, &local_28);
     v2 = local_28;
     v3 = v_fsub32x4(v1, v2);
     v4 = v_fmul32x4(v3, v3);
-    if (as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v4, v4, 0, 2, 4, 6), v_shuffle32x4(v4, v4, 1, 3, 5, 7))) > 324.0f) {
+    if (__builtin_expect(!!(as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v4, v4, 0, 2, 4, 6), v_shuffle32x4(v4, v4, 1, 3, 5, 7))) > 324.0f), 0)) {
         v5 = 0;
     } else {
         v6 = v_fsub32x4(v2, v1);

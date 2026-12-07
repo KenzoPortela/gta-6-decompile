@@ -28,7 +28,7 @@ int32_t class_14652d440::vf4(struct s_1400095e0_32 *a2)
         if (v9 == 0) goto continue_143b56e8b;
         v10 = sub_143b56eb0(v4, v5, v9);
         *(uint64_u *)(((char *)(v8)) + 16) = v10;
-        if (v10 == 0) {
+        if (__builtin_expect(!!(v10 == 0), 0)) {
             v2 = 0;
             break;
         }

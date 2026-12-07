@@ -32,7 +32,7 @@ int8_t class_146600c50::vf4(struct s_14004dc20_0 *a2)
         v4 = (struct s_14442caa0_34 *)sub_145130f70(v3, 0);
         if (v4 != NULL) {
             v5 = ((uint64_t)(sub_144f92180((__clobbered_rcx & 0xffffffffffffff00) | v4->f0x1c_8, v4->f0x20_64)));
-            if (v5 == v1) {
+            if (__builtin_expect(!!(v5 == v1), 0)) {
                 return 1;
             }
         }

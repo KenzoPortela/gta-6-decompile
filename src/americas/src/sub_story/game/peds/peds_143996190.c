@@ -41,7 +41,7 @@ void *sub_143996190(struct s_143996190_0 *a1)
                         v5 = v9;
                     } else {
                         v10 = *(uint8_t *)(v3 + 29);
-                        if (v10 == 30) {
+                        if (__builtin_expect(!!(v10 == 30), 0)) {
                             return v1;
                         }
                         v5 = v10;

@@ -15,7 +15,7 @@ int8_t sub_14364c730(struct s_14364c730_0 *a1, struct s_14364c730_1 *a2)
     v1 = VCALL(a2, 3)(a2, 0xc5b8fd08);
     v2 = *(uint64_u *)(a2->f0x0_64 + 24);
     if ((uint8_t)v1 != 0) {
-        if (((uint8_t (*)(FD_ANYARGS))((fn_t)v2))(a2, 0xc5b8fd08)   != 0) {
+        if (__builtin_expect(!!(((uint8_t (*)(FD_ANYARGS))((fn_t)v2))(a2, 0xc5b8fd08)   != 0), 0)) {
             v3 = (struct s_14364c730_32 *)a1->f0x8_64;
             v3->f0x1b0_32 = a2->f0x8_32;
             return 1;
@@ -63,7 +63,7 @@ L_b2:
         a2 = (struct s_14364c730_1 *)a2->f0x10_64;
         v9 = VCALL(a2, 3)(a2, 0x9a113595);
     }
-    if ((uint8_t)v9 == 0) {
+    if (__builtin_expect(!!((uint8_t)v9 == 0), 1)) {
         return 0;
     }
     v12 = a2->f0x8_32;

@@ -8,7 +8,7 @@
 void sub_141f6cfa0(void)
 {
     void *v1;
-    uint32_t v2, v4;
+    int32_t v2, v4;
     uint128_t v3, v5;
 
     v1 = *(ptr_u *)&g_14ab45eb8;

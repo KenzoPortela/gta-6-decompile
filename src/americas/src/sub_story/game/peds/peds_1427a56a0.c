@@ -28,7 +28,7 @@ void sub_1427a56a0(uint32_t a1, struct s_1427a56a0_1 *a2, uint32_t a3, uint32_t 
     struct s_1427a56a0_34 *v10;
     struct s_1427a56a0_35 *v12;
 
-    if (a2->f0x4_32 == 0) {
+    if (__builtin_expect(!!(a2->f0x4_32 == 0), 0)) {
         return;
     }
     sub_140004b40(&g_147895ab8);
@@ -36,7 +36,7 @@ void sub_1427a56a0(uint32_t a1, struct s_1427a56a0_1 *a2, uint32_t a3, uint32_t 
     if (v1 == 0 || *(uint8_t *)(v1 + 123) != 1) {
         sub_144d9dab0(&g_147895ab8); return;
     }
-    if (*(uint8_t *)(v1 + 124) != 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(v1 + 124) != 0), 0)) {
         sub_144d9dab0(&g_147895ab8); return;
     }
     v2 = (struct s_1427a56a0_32 *)sub_1427a57f0(a4, a3);

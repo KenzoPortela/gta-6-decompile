@@ -18,7 +18,7 @@ int32_t sub_14133e060(struct s_14133e060_0 *a1)
     uint64_t v3;
 
     v1 = (struct s_14133e060_32 *)sub_144da6540(a1->f0x9c_32);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v2 = (struct s_14014da20_0 *)v1->f0x10e8_64;
         if (v2 != NULL) {
             v3 = sub_14014da20(v2, 0, 0, 0);
@@ -41,7 +41,7 @@ int32_t sub_14133e0b0(struct s_14522cfc0_0 *a1)
     uint8_t local_58[56];
 
     v1 = (uint32_t)sub_14522cfa0(a1, local_58, 6);
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         v2 = 0;
     } else {
         v3 = 1;

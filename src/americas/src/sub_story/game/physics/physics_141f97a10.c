@@ -29,8 +29,8 @@ void sub_141f97a10(struct s_141f97a10_0 *a1, uint32_t a2)
         *(uint64_u *)((void *)(v10 + v11) + 8) = 0x8080808080808080;
         v11 = v11 + 272;
     } while (v9 != v11);
-    if (v2 == 0) {
-        if (v1 != NULL) {
+    if (__builtin_expect(!!(v2 == 0), 1)) {
+        if (__builtin_expect(!!(v1 != NULL), 0)) {
             sub_144d9c130(v1); return;
         }
         return;
@@ -68,7 +68,7 @@ void sub_141f97a10(struct s_141f97a10_0 *a1, uint32_t a2)
         v13 = v13 + 272;
         if ((uint64_t)v13 == v12) break;
     }
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_144d9c130(v1); return;
     }
     return;

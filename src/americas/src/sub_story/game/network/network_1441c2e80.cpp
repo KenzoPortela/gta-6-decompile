@@ -52,14 +52,14 @@ uint64_t class_1465b4e60::vf4(uint32_t a2)
         v7 = 0;
     }
     v14 = ((char *)((void *)v1)) + (uint64_t)v2 * 12;
-    if (v6 != v14) {
+    if (__builtin_expect(!!(v6 != v14), 0)) {
         memmove(v6, v14, (uint64_t)v7 * 12 + this->f0x28_64 - (uint64_t)v14);
         v15 = (uint32_t)(((uint64_t)v14 - (uint64_t)v6) >> 2) * 0x55555555 + this->f0x24_32;
         this->f0x24_32 = v15;
         v7 = v15;
     }
-    v8 = this->f0x14_32;
     v9 = (this->f0x78_64 != 0) | (v7 != 0);
+    v8 = this->f0x14_32;
     v10 = (v8 & 0xfffffffb) + ((uint64_t)(this->f0xa5_8 & v9) << 2);
     this->f0x14_32 = ((-(uint32_t)(v9 & this->f0xa6_8) ^ v8) & 8) ^ (uint32_t)v10;
     return v10;

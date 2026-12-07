@@ -12,7 +12,7 @@ void sub_142093940(struct s_144eb6c10_0 *a1, uint32_t a2, struct s_142093940_2 *
     uint16_t v3, v5, v9, v11;
     uint32_t v4, v21, v23;
     int32_t v6;
-    uint8_t v7, v10, v12, v14, v18, v22, v24;
+    int8_t v7, v10, v12, v14, v18, v22, v24;
     struct s_142093940_33 *v13;
     int8_t v15, v16, v19, v20;
     struct s_142093940_32 *v17;
@@ -20,14 +20,14 @@ void sub_142093940(struct s_144eb6c10_0 *a1, uint32_t a2, struct s_142093940_2 *
     v1 = (void *)a5;
     v2 = (void *)a1 + ((uint64_t)a2 << 3);
     v3 = *(uint16_u *)v2;
-    if (v3 == 0xffff) {
+    if (__builtin_expect(!!(v3 == 0xffff), 1)) {
         v4 = 0;
     } else {
         v4 = ((uint64_t)a1 & 0xffffffffffffff00) | *(uint8_t *)(v2 + 6);
     }
     v5 = *(uint16_u *)(v2 + 4);
     v6 = a2 + 1;
-    if (v6 >= (int32_t)sub_144eb6c10(a1)) {
+    if (__builtin_expect(!!(v6 >= (int32_t)sub_144eb6c10(a1)), 1)) {
         v7 = v4;
     } else {
         v8 = (void *)a1 + ((uint64_t)(uint32_t)v6 << 3);

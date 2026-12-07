@@ -14,15 +14,15 @@ void sub_14205edc0(uint32_t a1)
     struct s_14205edc0_34 *v12;
 
     v1 = (struct s_14205edc0_32 *)sub_144d9f7c0(a1);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return;
     }
     v2 = (struct s_14205edc0_33 *)v1->f0x1eb0_64;
     if (v2 == NULL) {
         return;
     }
-    v3 = (void *)v2->f0x4f8_64;
     v4 = v2->f0x4f0_32 - 1;
+    v3 = (void *)v2->f0x4f8_64;
     v5 = 0x774b77;
     for (;;) {
         v6 = v5 & v4;

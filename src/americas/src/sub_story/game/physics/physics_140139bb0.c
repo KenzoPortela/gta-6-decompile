@@ -9,11 +9,11 @@
 
 void sub_140139bb0(struct s_140139bb0_0 *a1, uint32_t a2, uint32_t a3, uint32_t a4, uint32_t a5, uint32_t a6, uint64_t a7, uint32_t a8)
 {
-    uint32_t v1, v2, v4, v6, v7, v8, v9, v12, v13, v22, v23, v24, v25, v30, v34, v37, v44, v45;
+    int32_t v1, v2, v4, v6, v7, v8, v9, v12, v13, v22, v23, v24, v25, v30, v34, v37, v44, v45;
     struct s_140139bb0_36 *v3;
     uint64_t v5, v15, v16, v17, v27, v29, v33, v46;
     int32_t v10;
-    uint16_t v11, v19, v26, v40, v41;
+    int16_t v11, v19, v26, v40, v41;
     uint8_t v14, v18, v31, v38, v39, v42;
     void *v20, *v21, *v28, *v32, *v35, *v36, *v43;
     uint8_t local_79;
@@ -38,7 +38,7 @@ void sub_140139bb0(struct s_140139bb0_0 *a1, uint32_t a2, uint32_t a3, uint32_t 
     v3->f0x1c_32 = v1;
     v3->f0x24_32 = a3;
     local_70 = v1;
-    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 1)) {
         sub_1455db994();
     }
     v6 = *(uint32_u *)(*(uint64_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 4328) + 28);
@@ -47,7 +47,7 @@ void sub_140139bb0(struct s_140139bb0_0 *a1, uint32_t a2, uint32_t a3, uint32_t 
     v3->f0x18_8 = 255;
     v3->f0x2c_32 = a4;
     v7 = v3->f0x40_32;
-    if (a2 > 7) {
+    if (__builtin_expect(!!(a2 > 7), 0)) {
         v8 = v7;
     } else {
         switch ((uint64_t)a2) {
@@ -57,7 +57,7 @@ void sub_140139bb0(struct s_140139bb0_0 *a1, uint32_t a2, uint32_t a3, uint32_t 
         case 1:
             if (v6 - 21 >= 8) {
                 v9 = v6 - 48;
-                if (v9 > 37 || !(((uint64_t)0x3000000001 >> ((uint64_t)v9 & 0x3f)) & 1)) {
+                if (__builtin_expect(!!(v9 > 37 || !(((uint64_t)0x3000000001 >> ((uint64_t)v9 & 0x3f)) & 1)), 0)) {
                     v8 = v7 | 8;
                     break;
                 }
@@ -148,7 +148,7 @@ void sub_140139bb0(struct s_140139bb0_0 *a1, uint32_t a2, uint32_t a3, uint32_t 
         }
         v33 = v3->f0x8_64;
         v34 = (uint32_t)*(uint16_u *)(v20 + v17 + 28) & 0xfffffffe;
-        if (v33 != 0) {
+        if (__builtin_expect(!!(v33 != 0), 0)) {
             if (v19 != (uint16_t)v34) {
                 ((fn_t)v33)(a2, v1, v2, v4, v19, (uint16_t)v34);
                 v20 = (void *)a1->f0x28_64;

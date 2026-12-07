@@ -11,7 +11,7 @@ void class_1463f0c80::vf3()
 
     class_1463efe40__vf3((struct class_1463efe40 *)this);
     v1 = this->f0x48_8;
-    if (((uint8_t (*)(FD_ANYARGS))this->vt->vf5)(this)   != 0) {
+    if (__builtin_expect(!!(((uint8_t (*)(FD_ANYARGS))this->vt->vf5)(this)   != 0), 0)) {
         v2 = *(uint8_t *)(((char *)(sub_1450c9710(this->f0x8_8))) + 272);
         this->f0x48_8 = v2;
         if (v2 == 1 && v1 == 0) {

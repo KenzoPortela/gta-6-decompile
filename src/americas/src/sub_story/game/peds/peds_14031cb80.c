@@ -12,7 +12,7 @@ int8_t sub_14031cb80(void *a1)
 
     v1 = *(ptr_u *)a1;
     v2 = sub_144fbbe70(v1->f0x9c_32);
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         v3 = 0;
     } else {
         v3 = v1->f0x30_8 == 2;

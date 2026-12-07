@@ -20,7 +20,7 @@ void sub_145517530(struct s_145517530_0 *a1)
     uint32_t v5, v16, v24, v26;
     uint8_t v6, v7, v14;
     uint64_t v9, v10, v11, v20, v21, v22;
-    int32_t v12, v23;
+    uint32_t v12, v23;
     bool v13;
     uint128_t v17, v18, v27, v28;
     uint8_t local_1e8[48];
@@ -56,10 +56,10 @@ void sub_145517530(struct s_145517530_0 *a1)
         return;
     }
     v4 = *(ptr_u *)(a1->f0x10_64 + 0x2980);
-    if (v4 != NULL) {
+    if (__builtin_expect(!!(v4 != NULL), 0)) {
         v5 = v4->f0xd8_32;
-        v6 = v5 == 2;
         v7 = v5 == 3;
+        v6 = v5 == 2;
     } else {
         v6 = 0;
         v7 = 0;
@@ -74,7 +74,7 @@ void sub_145517530(struct s_145517530_0 *a1)
             v12 = *(uint32_u *)(v11 + 256);
             v13 = *(uint32_u *)(v11 + 128) != 0;
             v14 = v13 ? (uint32_t)v6 : (uint32_t)v7;
-            if (v12 < 0 || v14 != 0) {
+            if (__builtin_expect(!!(v12 < 0 || v14 != 0), 1)) {
                 *(uint32_u *)((void *)v8 + v10 + 7764) = 0;
             } else {
                 v15 = (void *)v8 + v10;
@@ -288,8 +288,8 @@ int8_t sub_1455178a0(struct s_1455178a0_0 *a1, float a2, void *a3, void *a4)
             local_248 = v34;
             v56 = *(uint128_t *)&local_3a0[8];
             v57 = v_fcmp_ole32x4(0, v52);
-            local_238 = v56;
             local_258 = v54;
+            local_238 = v56;
             local_268 = v55;
             local_278 = *(uint128_t *)&local_428[112];
             local_288 = *(uint128_t *)&local_3a0[104];
@@ -311,7 +311,7 @@ int8_t sub_1455178a0(struct s_1455178a0_0 *a1, float a2, void *a3, void *a4)
             *(uint128_t *)v60 = v58 | *(uint128_u *)v60;
             v61 = v_select32x4(v57 | v58, v_select32x4(v57, v52, v_select32x4(v58, v_fmul32x4(v59, local_1f8), u128(0xbf800000bf800000, 0xbf800000bf800000))), v_select32x4(local_228, v_fmul32x4(v59, local_208), u128(0xbf800000bf800000, 0xbf800000bf800000)));
             *(uint128_t *)v51 = v61;
-            if ((v_fcmp_uge32x4(0, v61) & u128(0x8000000080000000, 0x8000000080000000)) == 0) {
+            if (__builtin_expect(!!((v_fcmp_uge32x4(0, v61) & u128(0x8000000080000000, 0x8000000080000000)) == 0), 0)) {
                 *(uint32_u *)&local_428[100] = *(uint32_u *)&local_428[100] + 1;
                 *(uint8_t *)v49 = 1;
             }

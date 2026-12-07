@@ -49,7 +49,7 @@ uint64_t class_146705f70::sub_144c67530()
         v2 = ((char *)((void *)this)) + 80;
         sub_145227d00(((struct s_1403805c0_0 *)(v2)), &local_28);
         v1 = (struct s_144c67530_32 *)sub_14119fb10(((struct s_14119fa90_32 *)(local_28)), local_20);
-        if ((uint8_t)(uint64_t)v1 != 0) {
+        if (__builtin_expect(!!((uint8_t)(uint64_t)v1 != 0), 1)) {
             v1 = (struct s_144c67530_32 *)sub_145227d00(((struct s_1403805c0_0 *)(v2)), &local_28);
             v3 = (void *)local_28;
             if (v3 != NULL) {

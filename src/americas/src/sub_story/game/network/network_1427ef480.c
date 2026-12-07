@@ -125,7 +125,7 @@ void sub_1427ef6c0(void *a1, struct s_1427ef6c0_1 *a2)
         sub_141723220(v1->f0xb0_64, &local_1c);
         v2 = local_1c & 0x3fffff;
         v3 = *(uint32_u *)*(uint64_u *)a1 & 0x3fffff;
-        if ((uint8_t)(v2 != 0x3fffff ? (uint32_t)((v3 == v2) & (v3 != 0x3fffff)) : (uint32_t)(v3 == 0x3fffff)) == 1) {
+        if (__builtin_expect(!!((uint8_t)(v2 != 0x3fffff ? (uint32_t)((v3 == v2) & (v3 != 0x3fffff)) : (uint32_t)(v3 == 0x3fffff)) == 1), 0)) {
             sub_14586f510(v1); return;
         }
     }

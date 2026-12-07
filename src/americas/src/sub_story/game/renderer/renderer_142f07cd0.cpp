@@ -49,7 +49,7 @@ uint64_t class_1463acc80::vf1(struct s_142f07cd0_1 *a2)
                         if (v8 == NULL) goto L_b16;
                     }
                     v14 = v8->f0x4_32;
-                    if (v14 != 0) {
+                    if (__builtin_expect(!!(v14 != 0), 0)) {
                         if (a2->f0x50_32 == 0) {
                             v15 = (void *)a2->f0x58_64;
                             v16 = ((char *)((void *)a2)) + 96;

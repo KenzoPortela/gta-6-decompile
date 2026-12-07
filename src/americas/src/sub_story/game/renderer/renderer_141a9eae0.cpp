@@ -39,13 +39,13 @@ void class_146632c30::dtor()
     self->vt = ((struct class_146632c30_vtbl *)((void *)&g_146632c30));
     sub_141a9ec80(self);
     v1 = (struct s_14503e5c0_0 *)self->f0x30_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_14503e5c0(v1);
     }
     self->f0x30_64 = 0;
     self->f0x153_8 = self->f0x153_8 | 2;
     v2 = (void *)self->f0x28_64;
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 0)) {
         v3 = ((struct class_14663bde0 *)(*(ptr_u *)&g_14abcc310));
         v3->vt->vf12__purecall(v3, *(uint64_u *)v2);
         v4 = ((struct class_14663bde0 *)(*(ptr_u *)&g_14abcc310));
@@ -57,17 +57,17 @@ void class_146632c30::dtor()
     }
     self->f0xd8_64 = (uint64_t)&g_146638da8;
     v6 = (struct s_14503e5c0_0 *)self->f0x120_64;
-    if (v6 != NULL) {
+    if (__builtin_expect(!!(v6 != NULL), 0)) {
         sub_14503e5c0(v6);
     }
     ((struct class_146639ac0 *)((struct class_146639ac0 *)&self->f0xd8_64))->dtor();
     v7 = (struct class_146639240 *)self->f0xd0_64;
-    if (v7 != NULL) {
+    if (__builtin_expect(!!(v7 != NULL), 0)) {
         sub_14503e5c0(((struct class_146568df0 *)(v7)));
     }
     sub_141a9ec50(((struct s_140288300_33 *)(((char *)((void *)self)) + 80)));
     v8 = (struct s_14503e5c0_0 *)self->f0x30_64;
-    if (v8 != NULL) {
+    if (__builtin_expect(!!(v8 != NULL), 0)) {
         sub_14503e5c0(v8);
     }
     v9 = (struct class_146637d70 *)self->f0x20_64;
@@ -108,12 +108,12 @@ void sub_141a9ec80(struct class_146632c30 *a1)
     sub_14503e5c0(((struct class_146568df0 *)(v1)));
     a1->f0x10_64 = 0;
     v2 = (struct class_146637d70 *)a1->f0x20_64;
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 0)) {
         sub_14503e5c0(((struct class_146568df0 *)(v2)));
     }
     a1->f0x20_64 = 0;
     v3 = (struct class_146639240 *)a1->f0xd0_64;
-    if (v3 != NULL) {
+    if (__builtin_expect(!!(v3 != NULL), 0)) {
         sub_14503e5c0(((struct class_146568df0 *)(v3)));
     }
     a1->f0xd0_64 = 0;

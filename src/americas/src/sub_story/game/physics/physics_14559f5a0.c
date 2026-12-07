@@ -81,7 +81,7 @@ void sub_14559f5a0(struct s_14559f5a0_0 *a1, void *a2)
     *(uint128_t *)v37 = v_shuffle32x4(v_fmul32x4(v_fmuladd32x4(v_fmuladd32x4(v_fneg32x4(v36), u128(0x40c0000040c00000, 0x40c0000040c00000), u128(0x3f8000003f800000, 0x3f8000003f800000)), v36, v36), v4), *(uint128_u *)v37, 4, 5, 6, 3);
     v38 = *(uint128_t *)((void *)a1 + 32);
     v39 = *(uint128_t *)((void *)a1 + 48);
-    if ((~(uint8_t)movemask32x4(v_fcmp_olt32x4(v35 & u128(0x7fffffff7fffffff, 0x7fffffff7fffffff), u128(0x7f8000007f800000, 0x7f8000007f800000))) & 7) != 0) {
+    if (__builtin_expect(!!((~(uint8_t)movemask32x4(v_fcmp_olt32x4(v35 & u128(0x7fffffff7fffffff, 0x7fffffff7fffffff), u128(0x7f8000007f800000, 0x7f8000007f800000))) & 7) != 0), 1)) {
         v35 = v_fmul32x4(v_fadd32x4(v39, v38), u128(0x3f0000003f000000, 0x3f0000003f000000));
     } else if ((~(uint8_t)movemask32x4(v_fcmp_ole32x4(v35, v38) & v_fcmp_ole32x4(v39, v35)) & 7) != 0) {
         v40 = v_shuffle32x4(v35, insert128(v38, as_u32((as_f32((uint32_t)v38) + as_f32((uint32_t)v39)) * 0.5f), 0, 32), 4, 1, 2, 3);
@@ -90,7 +90,7 @@ void sub_14559f5a0(struct s_14559f5a0_0 *a1, void *a2)
         } else {
             v41 = v35;
         }
-        if (!(as_f32((uint32_t)v39) > as_f32((uint32_t)v35))) {
+        if (__builtin_expect(!!(!(as_f32((uint32_t)v39) > as_f32((uint32_t)v35))), 1)) {
             v40 = v41;
         }
         v42 = v_shuffle32x4(v39, v39, 1, 1, 3, 3);

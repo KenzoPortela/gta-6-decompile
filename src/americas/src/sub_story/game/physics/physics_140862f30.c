@@ -21,7 +21,7 @@ uint64_t sub_140862f40(void)
         v2 = *(uint128_t *)(v1 + 112);
         v3 = sub_145073c10();
         v4 = (struct s_140862f40_32 *)sub_144fce550();
-        if (v4->f0x193_8 == 1) {
+        if (__builtin_expect(!!(v4->f0x193_8 == 1), 0)) {
             v5 = *(uint128_t *)(v3 + 80);
             v6 = *(uint128_t *)((void *)v4 + 64);
             v7 = *(uint128_t *)(v3 + 48);

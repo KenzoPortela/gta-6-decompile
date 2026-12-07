@@ -18,7 +18,7 @@ void sub_142031160(uint32_t a1, uint32_t a2)
     v3 = (v1 << 5) + (v1 << 7);
     v4 = sub_144d9c140(16, v3);
     v5 = a2;
-    if (a2 != 0) {
+    if (__builtin_expect(!!(a2 != 0), 0)) {
         v6 = v2 + 32;
         v7 = (v5 << 5) + (v5 << 7);
         v8 = 0;
@@ -66,7 +66,7 @@ void sub_142031160(uint32_t a1, uint32_t a2)
             v16 = v16 - 160;
         } while (v16 != 0);
     }
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 0)) {
         sub_144d9c130(v2);
     }
     *(uint16_u *)&g_1492aefaa = a1;

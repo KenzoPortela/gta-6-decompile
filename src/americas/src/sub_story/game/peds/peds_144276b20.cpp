@@ -157,7 +157,7 @@ void sub_144276e40(uint32_t a1)
     struct s_144276e40_32 *v1;
 
     v1 = (struct s_144276e40_32 *)sub_143ddc200();
-    if (v1 == NULL || v1->f0x25e_8 != 0 || v1->f0x258_32 == 3) {
+    if (__builtin_expect(!!(v1 == NULL || v1->f0x25e_8 != 0 || v1->f0x258_32 == 3), 0)) {
         sub_14265be20(*(uint32_u *)&g_14a958358 < a1); return;
     }
     return;
@@ -201,8 +201,8 @@ void class_1465bff40::deleting_dtor()
     this->vt = ((struct class_1465bff40_vtbl *)((void *)&g_1465bff40));
     sub_141484dd0(((struct s_140007f80_0 *)(this)));
     v1 = this->f0x20_32;
-    v2 = (void *)this->f0x28_64;
     v3 = v1 << 4;
+    v2 = (void *)this->f0x28_64;
     if (v3 == 0) {
         v4 = 0;
     } else {

@@ -63,25 +63,25 @@ void sub_141ce5bb0(struct s_141ce5bb0_0 *a1, uint32_t a2)
             }
         }
     }
-    if (a1->f0x3f38_32 != a2) {
+    if (__builtin_expect(!!(a1->f0x3f38_32 != a2), 0)) {
         if (v2 != 0) {
             v8 = *(uint128_u *)v2;
             *(v256_u *)local_238 = v256(0, 0, 0, 0);
             *(uint128_t *)&local_238[32] = v8;
             *(uint64_u *)&local_238[48] = 0;
             *(uint8_t *)&local_238[56] = 0;
-            if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+            if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
                 sub_1455db994();
             }
             v9 = *(uint64_u *)&g_14ab77214;
-            *(uint32_u *)&local_238[88] = 109;
             *(uint128_u *)&local_238[72] = 0;
+            *(uint32_u *)&local_238[88] = 109;
             *(uint128_u *)&local_238[60] = 0;
             *(uint32_u *)&local_238[72] = 128;
             *(uint32_u *)&local_238[92] = 2;
             *(uint64_u *)&local_238[96] = v9;
             v10 = (struct s_141ce5bb0_36 *)sub_140ba5010(((struct s_140004850_16 *)(local_238)));
-            if (v10 != NULL) {
+            if (__builtin_expect(!!(v10 != NULL), 1)) {
                 v11 = (struct s_141ce5bb0_37 *)sub_144f93d60(v10->f0x24_32, ((void *)(v10->f0x28_64)), 103);
                 if (v11 != NULL) {
                     a1->f0x3f58_64 = v11->f0x18_64;
@@ -130,7 +130,7 @@ void sub_141ce5bb0(struct s_141ce5bb0_0 *a1, uint32_t a2)
     }
     v15 = (struct s_144efaf60_0 *)VCALL(v14, 47)(v14);
     v16 = ((uint64_t)(sub_140f37160(a1->f0x3fac_32)));
-    if (v15 != NULL && v16 != 0) {
+    if (__builtin_expect(!!(v15 != NULL && v16 != 0), 1)) {
         v17 = (struct s_141ce5bb0_34 *)sub_144efaf60(v15, ((void *)(v16)));
         if (v17 != NULL) {
             v18 = sub_144fd53c0();
@@ -151,9 +151,9 @@ struct s_141ce5ea0_0 *sub_141ce5ea0(struct s_141ce5ea0_0 *a1, struct s_141ce5ea0
     if ((void *)a1 == a2) {
         return a1;
     }
-    v1 = a1->f0x8_16;
     v2 = a2->f0x8_16;
-    if (v1 == v2 || a1->f0xa_16 == 0) {
+    v1 = a1->f0x8_16;
+    if (__builtin_expect(!!(v1 == v2 || a1->f0xa_16 == 0), 1)) {
         v3 = v1;
         v4 = v2;
     } else {

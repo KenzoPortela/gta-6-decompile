@@ -15,7 +15,7 @@ void sub_140f6aa60(struct s_140f6aa60_0 *a1, void *a2, int32_t a3, float a4, uin
     uint8_t local_108[256];
 
     v1 = as_f32(a5);
-    if (a3 < 1) {
+    if (__builtin_expect(!!(a3 < 1), 0)) {
         v2 = 0;
     } else {
         v3 = (uint64_t)(uint32_t)a3 << 4;

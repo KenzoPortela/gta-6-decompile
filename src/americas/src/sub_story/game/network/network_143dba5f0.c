@@ -11,7 +11,7 @@ int32_t sub_143dba5f0(void)
     uint64_t v2;
 
     v1 = (rsi & 0xffffffffffffff00) | 1;
-    if (*(uint8_t *)&g_14984561c == 1) {
+    if (__builtin_expect(!!(*(uint8_t *)&g_14984561c == 1), 0)) {
         v2 = sub_145972bb0();
         if ((uint8_t)sub_145efdbe0((uint32_t)v2) == 0) {
             __trap("bp");

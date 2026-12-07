@@ -40,7 +40,7 @@ int32_t sub_14526c340(struct s_14526c340_0 *a1)
     struct s_14526c340_33 *v27, *v33;
 
     v1 = *(uint64_u *)*(uint64_t __seg_gs *)0x58 + 4840;
-    if (*(uint16_u *)v1 == 0) {
+    if (__builtin_expect(!!(*(uint16_u *)v1 == 0), 0)) {
         v2 = *(uint64_u *)*(uint64_t __seg_gs *)0x58 + 4976;
         v3 = *(uint16_u *)v2;
         if (v3 != 0) {
@@ -123,7 +123,7 @@ int32_t sub_14526c340(struct s_14526c340_0 *a1)
         return v21;
     }
     if ((int32_t)v6 >= 0) {
-        if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+        if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
             sub_1455db994();
         }
         v22 = *(uint64_u *)*(uint64_t __seg_gs *)0x58 + ((uint64_t)(uint32_t)v6 << 4);
@@ -171,14 +171,14 @@ int32_t sub_14526c340(struct s_14526c340_0 *a1)
 
 int32_t class_146535930__vf24(struct class_146535930 *self)
 {
-    uint32_t v1, v5, v8;
+    int32_t v1, v5, v8;
     struct s_14526c670_32 *v2, *v4, *v6;
     uint8_t v3;
     uint64_t v7;
     struct s_14526c670_33 *v9;
 
     v1 = (uint32_t)self->f0x155_8 - 8;
-    if (v1 > 6) {
+    if (__builtin_expect(!!(v1 > 6), 0)) {
         return (self->f0xfa_8 & 8) == 0 ? (uint32_t)128 : 512;
     }
     switch ((uint64_t)v1) {
@@ -211,11 +211,11 @@ int32_t class_146535930__vf24(struct class_146535930 *self)
         }
         v7 = sub_14526c7a0(v6);
         v8 = v6->f0x9c_32;
-        if ((uint8_t)v7 == 0) {
+        if (__builtin_expect(!!((uint8_t)v7 == 0), 0)) {
             if ((uint8_t)sub_14526c780(v8) == 0) break;
         }
         v9 = (struct s_14526c670_33 *)sub_140435e70(v8);
-        if (v9 != NULL) {
+        if (__builtin_expect(!!(v9 != NULL), 0)) {
             if (v9->f0x10_8 != 0) {
                 return 256;
             }
@@ -237,7 +237,7 @@ int8_t sub_14526c780(uint32_t a1)
     uint8_t v2;
 
     v1 = (struct s_14526c780_32 *)sub_144dc3fe0(a1);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v2 = v1->f0x190_8;
     } else {
         v2 = 0;
@@ -255,7 +255,7 @@ int32_t sub_14526c7a0(struct s_14526c7a0_0 *a1)
     struct s_14526c7a0_34 *v8;
 
     v1 = (struct s_14526c7a0_32 *)sub_144dd11e0(a1->f0x9c_32);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return 0;
     }
     v2 = v1->f0x284_32;
@@ -286,7 +286,7 @@ int32_t sub_14526c7a0(struct s_14526c7a0_0 *a1)
 
 int32_t class_14651c380__vf24(struct class_14651c380 *self)
 {
-    uint32_t v1, v5, v8;
+    int32_t v1, v5, v8;
     struct s_14526c850_32 *v2, *v4, *v6;
     uint8_t v3;
     uint64_t v7;
@@ -298,13 +298,13 @@ int32_t class_14651c380__vf24(struct class_14651c380 *self)
     }
     switch ((uint64_t)v1) {
     case 0: case 4:
-        if ((self->f0x154_8 & 1) == 0) {
-            v2 = NULL;
-        } else {
+        if (!((self->f0x154_8 & 1) == 0)) {
             v2 = (struct s_14526c850_32 *)self->f0x48_64;
+        } else {
+            v2 = NULL;
         }
         v3 = v2->f0xfa_8;
-        if ((v3 & 0xfe) == 12) {
+        if (__builtin_expect(!!((v3 & 0xfe) == 12), 0)) {
             return 32;
         }
         return (uint8_t)(v3 - 7) < 2 ? (uint32_t)64 : 16;
@@ -317,7 +317,7 @@ int32_t class_14651c380__vf24(struct class_14651c380 *self)
         v5 = (uint8_t)((int8_t (*)(FD_ANYARGS))sub_144ed25d0)(v4->f0x9c_32, 216)   != 0 ? (uint32_t)8 : 2;
         return v5;
     case 2: case 6:
-        if ((self->f0x154_8 & 1) == 0) {
+        if (__builtin_expect(!!((self->f0x154_8 & 1) == 0), 1)) {
             return (self->f0xfa_8 & 8) == 0 ? (uint32_t)128 : 512;
         }
         v6 = (struct s_14526c850_32 *)self->f0x48_64;
@@ -334,7 +334,7 @@ int32_t class_14651c380__vf24(struct class_14651c380 *self)
         }
         v9 = (struct s_14526c850_33 *)sub_140435e70(v8);
         if (v9 != NULL) {
-            if (v9->f0x10_8 != 0) {
+            if (__builtin_expect(!!(v9->f0x10_8 != 0), 0)) {
                 return 256;
             }
         }

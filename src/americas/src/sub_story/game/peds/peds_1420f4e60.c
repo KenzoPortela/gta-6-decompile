@@ -10,7 +10,7 @@ int32_t sub_1420f4e60(void)
     uint32_t v2;
 
     v1 = (struct s_1420f4e60_32 *)sub_140bf0840();
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = 0;
     } else {
         v2 = v1->f0x4_32;

@@ -20,7 +20,7 @@ void sub_1420f4db0(struct s_1402a6520_1 *a1)
 
     v1 = *(ptr_u *)&g_14a94b7a8;
     *(uint128_u *)a1 = 0;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = 0;
     } else {
         v2 = v1->f0x138_32;

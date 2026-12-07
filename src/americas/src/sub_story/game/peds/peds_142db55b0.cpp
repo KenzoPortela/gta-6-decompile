@@ -14,7 +14,7 @@ uint64_t class_14637adb0::vf1(uint32_t a2)
     void *v9;
 
     v1 = this->f0x34_32;
-    if (v1 < a2) {
+    if (__builtin_expect(!!(v1 < a2), 0)) {
         v2 = a2;
         v3 = ((uint64_t)v1 << 4) + ((uint64_t)v1 << 7);
         v4 = ((struct class_14637adc8 *)(((char *)((void *)this)) + v3 + 56));

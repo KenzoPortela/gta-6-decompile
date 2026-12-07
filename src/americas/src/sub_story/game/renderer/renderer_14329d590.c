@@ -17,14 +17,14 @@ void sub_14329d590(void)
         return;
     }
     v3 = *(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8);
-    if (v2 < 0) {
+    if (__builtin_expect(!!(v2 < 0), 0)) {
         if (v3 == 0) {
             sub_1455db994();
         }
         v4 = (void *)*(uint64_t __seg_gs *)0x58;
         v5 = 2;
     } else {
-        if (v3 == 0) {
+        if (__builtin_expect(!!(v3 == 0), 0)) {
             sub_1455db994();
         }
         v4 = (void *)*(uint64_t __seg_gs *)0x58;

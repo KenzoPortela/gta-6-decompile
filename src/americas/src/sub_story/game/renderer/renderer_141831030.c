@@ -11,7 +11,7 @@ void *sub_141831030(struct s_141831030_0 *a1)
     v1 = a1->f0xa2_16;
     a1->f0xa2_16 = v1 - 1;
     v2 = (void *)a1->f0x68_64;
-    if (v1 == 1) {
+    if (__builtin_expect(!!(v1 == 1), 0)) {
         if (v2 != NULL) {
             ((void (*)(FD_ANYARGS))sub_144d9c130)(v2, 104);
         }

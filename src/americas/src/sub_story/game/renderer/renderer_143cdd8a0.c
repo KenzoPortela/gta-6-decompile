@@ -56,10 +56,10 @@ int8_t sub_143cdd940(uint64_t a1, uint64_t a2)
             v4 = v4 + 12;
         } while (v4 != v3);
     }
-    if (v2 == *(uint32_u *)&g_1492dfae8) {
+    if (__builtin_expect(!!(v2 == *(uint32_u *)&g_1492dfae8), 0)) {
         sub_1456f8730(&g_1492dfae8, (v2 > 1 ? v2 >> 1 : 1) + v2);
-        v5 = *(uint32_u *)&g_1492dfaec;
         v1 = *(ptr_u *)&g_1492dfaf0;
+        v5 = *(uint32_u *)&g_1492dfaec;
         a1 = (uint32_t)a1;
         a2 = (uint32_t)a2;
     } else {
@@ -93,7 +93,7 @@ int8_t sub_143cdda00(uint64_t a1, uint64_t a2, void *a3)
         v2 = 0;
         do {
             if (*(uint32_u *)(v3 + 4) == (uint32_t)a2) {
-                if (*(uint32_u *)v3 == (uint32_t)a1) {
+                if (__builtin_expect(!!(*(uint32_u *)v3 == (uint32_t)a1), 0)) {
                     v5 = v3 + 12;
                     memmove(v3, v5, v4 - (uint64_t)v5);
                     v6 = *(uint32_u *)&g_1492dfaec - 1;

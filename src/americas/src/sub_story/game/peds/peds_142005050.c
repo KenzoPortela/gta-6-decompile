@@ -13,7 +13,7 @@ float sub_142005050(struct class_1463d6d70 *a1, uint128_t a2, uint128_t a3, floa
 
     v1 = as_f32((uint32_t)a2) * a4;
     v2 = insert128(a2, as_u32(v1), 0, 32);
-    if (a1->f0xb8_8 == 1) {
+    if (__builtin_expect(!!(a1->f0xb8_8 == 1), 1)) {
         v3 = as_f32((uint32_t)a3) * 1.2f;
         v4 = v_select32x4(insert128(a3, (uint32_t)-(int32_t)(v3 < 0.0f), 0, 32), insert128(0x3f99999a, as_u32(f32_fma(-as_f32((uint32_t)a3), 1.2f, -0.0f)), 0, 32), insert128(a3, as_u32(v3), 0, 32));
         v2 = insert128(v4, as_u32(f32_max_x86(as_f32((uint32_t)v4), v1)), 0, 32);

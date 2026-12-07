@@ -19,7 +19,7 @@ void sub_142094c00(uint64_t a1, uint8_t a2, struct s_142094c00_2 *a3)
     bool v21;
 
     v1 = a1 & 0xfffffffffffffff0;
-    if (v1 == 0 || a2 != 12) {
+    if (__builtin_expect(!!(v1 == 0 || a2 != 12), 0)) {
         return;
     }
     v2 = (struct s_142094c00_32 *)sub_144fe37f0(*(uint32_u *)(v1 + 156));
@@ -58,7 +58,7 @@ void sub_142094c00(uint64_t a1, uint8_t a2, struct s_142094c00_2 *a3)
                 }
                 v20 = v19->f0x10_f32;
                 v21 = f32_unordered(v20, 0.0f);
-                if (f32_lessgreater(v20, 0.0f) || v21) {
+                if (__builtin_expect(!!(f32_lessgreater(v20, 0.0f) || v21), 0)) {
                     a3->f0x20_f32 = v20;
                 }
                 return;

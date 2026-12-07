@@ -75,7 +75,7 @@ struct s_144ff0960_0 *sub_144ff0960(struct s_144ff0960_0 *a1, struct s_144ff0ab0
     a1->f0x10_64 = (uint64_t)a3;
     v1 = (struct s_144ff0960_32 *)a1->f0x0_64;
     v2 = *(uint64_u *)(v1->f0x0_64 + 32);
-    if (v2 != (uint64_t)sub_14004bc80) {
+    if (__builtin_expect(!!(v2 != (uint64_t)sub_14004bc80), 0)) {
         if (v2 != (uint64_t)sub_144eed230) {
             v3 = ((fn_t)v2)(v1, sub_144eed230);
             a3 = (struct class_14659e700 *)a1->f0x10_64;
@@ -86,8 +86,8 @@ struct s_144ff0960_0 *sub_144ff0960(struct s_144ff0960_0 *a1, struct s_144ff0ab0
         v3 = ((uint64_t (*)(FD_ANYARGS))sub_14004bc80)(v1, 128);
     }
     v4 = (uint64_t)a3->vt->vf4;
-    if (v4 != (uint64_t)class_1465a13c0__vf4) {
-        if (v4 != (uint64_t)class_14659e700__vf4) {
+    if (__builtin_expect(!!(v4 != (uint64_t)class_1465a13c0__vf4), 0)) {
+        if (__builtin_expect(!!(v4 != (uint64_t)class_14659e700__vf4), 0)) {
             v5 = ((fn_t)v4)(a3);
         } else {
             v5 = class_14659e700__vf4(a3);
@@ -97,7 +97,7 @@ struct s_144ff0960_0 *sub_144ff0960(struct s_144ff0960_0 *a1, struct s_144ff0ab0
     }
     v6 = (struct s_144ff0960_32 *)a1->f0x0_64;
     v7 = *(uint64_u *)(v6->f0x0_64 + 40);
-    if (v7 != (uint64_t)sub_14004bc60) {
+    if (__builtin_expect(!!(v7 != (uint64_t)sub_14004bc60), 0)) {
         if (v7 != (uint64_t)sub_144eed230) {
             v8 = ((fn_t)v7)(v6, sub_144eed230);
         } else {
@@ -108,8 +108,8 @@ struct s_144ff0960_0 *sub_144ff0960(struct s_144ff0960_0 *a1, struct s_144ff0ab0
     }
     v9 = (struct class_14659e700 *)a1->f0x10_64;
     v10 = (uint64_t)v9->vt->vf5;
-    if (v10 != (uint64_t)class_1465a13c0__vf5) {
-        if (v10 != (uint64_t)class_14659e700__vf5) {
+    if (__builtin_expect(!!(v10 != (uint64_t)class_1465a13c0__vf5), 0)) {
+        if (__builtin_expect(!!(v10 != (uint64_t)class_14659e700__vf5), 0)) {
             v11 = ((fn_t)v10)(v9, class_14659e700__vf5);
         } else {
             v11 = ((uint64_t (*)(FD_ANYARGS))class_14659e700__vf5)(v9, 64);

@@ -13,7 +13,7 @@ void class_146342a00::dtor()
 
     this->vt = ((struct class_146342a00_vtbl *)((void *)&g_146342a00));
     v1 = (struct s_14255c8d0_0 *)this->f0x308_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_14255c8d0(v1, ((struct s_14105c640_32 *)(((char *)((void *)this)) + 744)));
     }
     this->f0x2a8_64 = 5;

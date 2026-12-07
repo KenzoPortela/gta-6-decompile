@@ -46,7 +46,7 @@ uint64_t sub_14587a490(void *a1)
 {
     uint64_t v1;
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 0)) {
         v1 = 0;
     } else {
         v1 = (uint8_t)sub_14587a4c0(a1) != 0 ? (uint64_t)a1 + 8 : 0;

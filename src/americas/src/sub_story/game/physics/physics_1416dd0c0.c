@@ -16,7 +16,7 @@ void sub_1416dd0c0(struct s_1416dd0c0_0 *a1, void *a2)
     uint64_t v11, v12, v25, v33;
     struct s_1416dd0c0_33 *v17;
     struct s_1416dd0c0_35 *v18;
-    uint16_t v23, v24;
+    int16_t v23, v24;
 
     v1 = a1->f0x50_32;
     if (v1 == 0) {

@@ -9,7 +9,7 @@ uint64_t class_1463f52b0::vf2(struct s_140123730_33 *a2)
 {
     uint64_t v1, v5, v6, v7, v9, v10;
     void *v2, *v8, *v11, *v12, *v14, *v15;
-    uint16_t v3;
+    int16_t v3;
     uint32_t v4, v29;
     uint128_t v13, v20, v21, v22, v23, v27;
     v256_t v16, v17, v18, v19, v24, v25, v26, v28;

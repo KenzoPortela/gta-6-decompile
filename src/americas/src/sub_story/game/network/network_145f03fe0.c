@@ -22,8 +22,8 @@ int8_t sub_145f03fe0(void *a1, struct s_145f03fe0_1 *a2)
     for (;;) {
         v5 = *(ptr_u *)(v2 + v4);
         v6 = (uint64_t)v5->vt->vf4__purecall;
-        if (v6 != (uint64_t)class_1465b08e0__vf4) {
-            if (v6 != (uint64_t)sub_144ed3c10) {
+        if (__builtin_expect(!!(v6 != (uint64_t)class_1465b08e0__vf4), 0)) {
+            if (__builtin_expect(!!(v6 != (uint64_t)sub_144ed3c10), 0)) {
                 v7 = ((fn_t)v6)(v5);
             } else {
                 v7 = sub_144ed3c10(v5);
@@ -31,7 +31,7 @@ int8_t sub_145f03fe0(void *a1, struct s_145f03fe0_1 *a2)
         } else {
             v7 = class_1465b08e0__vf4(v5);
         }
-        if ((uint8_t)sub_144ed3c20(v7) != 0) {
+        if (__builtin_expect(!!((uint8_t)sub_144ed3c20(v7) != 0), 0)) {
             v8 = *(ptr_u *)a1;
             *(uint8_t *)v8 = 1;
             return 1;

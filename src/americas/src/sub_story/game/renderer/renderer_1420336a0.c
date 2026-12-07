@@ -24,7 +24,7 @@ int8_t sub_1420336a0(struct s_1420336a0_0 *a1)
         return 0;
     }
     v3 = *(ptr_u *)sub_14003b530(&g_14abcc4b8, v2);
-    if (v3 != NULL) {
+    if (__builtin_expect(!!(v3 != NULL), 0)) {
         v4 = *(ptr_u *)v3;
         if (v4 != NULL) {
             if ((v4->f0x8_8 & 1) != 0) {

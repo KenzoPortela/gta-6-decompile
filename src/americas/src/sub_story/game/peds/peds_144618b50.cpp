@@ -8,7 +8,7 @@
 
 void sub_144618b50(uint64_t a1, struct class_146648bb0 *a2)
 {
-    if (a2 != NULL) {
+    if (__builtin_expect(!!(a2 != NULL), 0)) {
         ((struct class_146640800 *)((struct class_146640800 *)a2))->ctor();
         a2->vt = ((struct class_146648bb0_vtbl *)((void *)&g_146648bb0));
     }

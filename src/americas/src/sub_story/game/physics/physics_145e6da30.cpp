@@ -12,7 +12,7 @@ int32_t class_1465304f0::class_146673230__vf1_off256(struct s_1400189b0_35 *a2)
     uint64_t v2, v3;
 
     v1 = a2->f0x10_32;
-    if (v1 != 165) {
+    if (__builtin_expect(!!(v1 != 165), 0)) {
         if (v1 == 79) {
             return sub_1430ab880(((char *)((void *)this)) + 8, a2);
         }

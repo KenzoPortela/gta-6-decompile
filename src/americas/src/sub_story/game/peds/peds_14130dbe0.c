@@ -23,7 +23,7 @@ uint64_t sub_14130dbf0(struct s_14130dbf0_0 *a1, uint32_t a2)
     sub_14130dc70(a1->f0xb8_64, &local_24, a2);
     v2 = local_24;
     v3 = ~v2;
-    if ((v3 & 0x3fffff) == 0) {
+    if (__builtin_expect(!!((v3 & 0x3fffff) == 0), 1)) {
         return v3;
     }
     v4 = *(ptr_u *)v1;

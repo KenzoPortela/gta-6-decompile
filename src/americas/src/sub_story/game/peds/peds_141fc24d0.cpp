@@ -16,7 +16,7 @@ int32_t class_14632ede0::vf6(struct s_1400ca9a0_35 *a2)
     uint8_t v8;
 
     v1 = (struct s_141fc24d0_32 *)sub_140bf0840();
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = 2;
     } else {
         v3 = this->f0x14_32;
@@ -28,7 +28,7 @@ int32_t class_14632ede0::vf6(struct s_1400ca9a0_35 *a2)
         v6 = (struct s_141fc24d0_33 *)this->f0x18_64;
         v7 = (uint64_t)v3 << 3;
         while (v5 != v6->f0x0_32) {
-            if (v7 == 8) {
+            if (__builtin_expect(!!(v7 == 8), 1)) {
                 return 0;
             }
             v6 = ((struct s_1400554e0_0 *)(((char *)((void *)v6)) + 8));

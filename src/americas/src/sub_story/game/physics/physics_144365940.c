@@ -11,7 +11,7 @@ uint64_t sub_144365940(uint32_t a1, void *a2)
     uint128_t local_18;
 
     v1 = (struct s_1421254d0_0 *)sub_1443657e0(a1);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 1)) {
         local_18 = *(uint128_t *)a2;
         v1 = (struct s_1421254d0_0 *)sub_1421254d0(v1, &local_18);
     }

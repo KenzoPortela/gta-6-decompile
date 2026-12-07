@@ -14,23 +14,23 @@ int8_t sub_141fcd2e0(void)
     uint8_t v9;
 
     v1 = *(uint32_u *)&g_1498f6ae4;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = *(ptr_u *)&g_1498f6af0;
         v3 = v1 < 4 ? v1 : 4;
         v4 = sub_140b961d0(v2->f0x70_32);
-        if (v4 == 0 || (int32_t)v2->f0x74_32 <= -1) {
+        if (__builtin_expect(!!(v4 == 0 || (int32_t)v2->f0x74_32 <= -1), 1)) {
             v5 = v3 - 1;
             v6 = 0;
             v7 = (void *)v2 + 404;
             for (;;) {
-                if (v5 == v6) {
+                if (__builtin_expect(!!(v5 == v6), 1)) {
                     v6 = v3;
                     break;
                 }
                 v4 = sub_140b961d0(*(uint32_u *)(v7 - 4));
                 v8 = v7 + 288;
                 v6 = v6 + 1;
-                if (v4 == 0) {
+                if (__builtin_expect(!!(v4 == 0), 1)) {
                     v7 = v8;
                     continue;
                 }

@@ -23,7 +23,7 @@ uint64_t class_14632da90::vf1(struct s_1419b1b30_1 *a2)
         v3 = ((char *)(v2)) + ((uint64_t)v1 << 2);
         do {
             v4 = this->f0x20_16;
-            if (v4 != 0) {
+            if (__builtin_expect(!!(v4 != 0), 1)) {
                 v5 = (void *)this->f0x18_64;
                 v6 = *(uint32_u *)v2;
                 v7 = (uint32_t)v4 << 2;
@@ -62,7 +62,7 @@ uint64_t class_14632da90::vf1(struct s_1419b1b30_1 *a2)
                         v26 = 0;
                         do {
                             v27 = this->f0x20_16;
-                            if (v27 != 0 && *(uint32_u *)(a2->f0x8_64 + 16) != 0) {
+                            if (__builtin_expect(!!(v27 != 0 && *(uint32_u *)(a2->f0x8_64 + 16) != 0), 0)) {
                                 v28 = (void *)this->f0x18_64;
                                 v29 = ((char *)(v28)) + ((uint64_t)v27 << 2);
                                 for (;;) {
@@ -137,13 +137,13 @@ uint64_t class_14632da90::vf1(struct s_1419b1b30_1 *a2)
     v53 = ((char *)(v52)) + ((uint64_t)v51 << 2);
     do {
         v54 = (struct s_1419b1b30_32 *)a2->f0x8_64;
-        v55 = *(uint32_u *)v52;
         v56 = (void *)v54->f0x18_64;
+        v55 = *(uint32_u *)v52;
         v57 = sub_141abd610(v54->f0x10_32, v56, v55);
         if ((uint32_t)v57 == -1) goto continue_b47;
         v58 = (uint64_t)((uint32_t)v57 >> 4) * 272;
         v59 = *(ptr_u *)(((char *)(v56)) + v58 + (((uint32_t)v57 & 0xf) << 4) + 24);
-        if (v59 == NULL) {
+        if (__builtin_expect(!!(v59 == NULL), 1)) {
             v57 = v58;
             goto continue_b47;
         }

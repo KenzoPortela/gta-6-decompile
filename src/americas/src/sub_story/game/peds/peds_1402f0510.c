@@ -10,7 +10,7 @@ void sub_1402f0510(struct s_1402f0510_0 *a1, struct s_1402f0510_1 *a2)
 {
     uint8_t v1, v2, v7;
     struct s_144daf0b0_0 *v3;
-    uint32_t v4, v5, v9;
+    int32_t v4, v5, v9;
     uint64_t v6, v10, v11;
     struct s_144daf0b0_0 *v8;
     uint128_t v12;
@@ -37,7 +37,7 @@ void sub_1402f0510(struct s_1402f0510_0 *a1, struct s_1402f0510_1 *a2)
         }
     }
     v7 = *(uint8_t *)&g_14ab75f2d;
-    if (v7 == 255) {
+    if (__builtin_expect(!!(v7 == 255), 1)) {
         return;
     }
     v8 = (struct s_144daf0b0_0 *)sub_144ea6020(v7);

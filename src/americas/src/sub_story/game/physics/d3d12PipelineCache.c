@@ -7,7 +7,7 @@ void *sub_14554cc50(void *a1)
     uint64_t r9;
     uint64_t v1, v4, v5, v7;
     void *v2;
-    int32_t v3;
+    uint32_t v3;
     uint8_t v6;
 
     if (a1 == NULL) {

@@ -11,7 +11,7 @@ void class_146710730::vf42(uint64_t a2, uint32_t a3)
     struct s_144887670_0 *v1;
     uint64_t local_10;
 
-    if (a3 == 0) {
+    if (__builtin_expect(!!(a3 == 0), 0)) {
         sub_145227d00(((struct s_1403805c0_0 *)(((char *)((void *)this)) + 80)), &local_10);
         v1 = (struct s_144887670_0 *)local_10;
         if (v1 != NULL) {

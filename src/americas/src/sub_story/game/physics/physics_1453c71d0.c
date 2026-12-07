@@ -18,7 +18,7 @@ uint64_t sub_1453c71d0(struct s_1453c71d0_0 *a1)
 
     a1->f0x84_16 = 0xffff;
     v1 = atomic_xchg8((uint64_t)&a1->f0x8b_8, 0);
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return v1;
     }
     v2 = *(ptr_u *)&g_14a95dee0;

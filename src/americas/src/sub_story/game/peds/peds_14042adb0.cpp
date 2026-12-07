@@ -12,7 +12,7 @@ int32_t class_1466266f0::vf17(uint64_t a2, uint128_t a3, uint64_t a4)
     uint32_t v3;
 
     v1 = (struct s_14042ad70_0 *)this->f0x4b8_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         if ((uint8_t)((uint64_t (*)(FD_ANYARGS))sub_14042ad70)(v1, a2, a3, (uint32_t)a4)   != 0) {
             return ((uint64_t)this & 0xffffffffffffff00) | 1;
         }

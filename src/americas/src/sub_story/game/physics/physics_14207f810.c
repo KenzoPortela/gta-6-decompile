@@ -18,7 +18,7 @@ void sub_14207f810(struct s_14207f810_0 *a1, struct s_14207f810_1 *a2, uint32_t 
     uint128_t local_68;
     uint8_t local_58[8];
 
-    if (a3 > 1) {
+    if (__builtin_expect(!!(a3 > 1), 0)) {
         if (a3 == 2) {
             VCALL(a1, 16)(a1, local_58);
             v1 = a1->f0x1c_16;

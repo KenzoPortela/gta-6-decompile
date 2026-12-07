@@ -10,8 +10,8 @@ uint128_t sub_141ffb690(void *a1, void *a2)
     uint128_t local_38;
     uint128_t local_28;
 
-    v1 = *(uint128_t *)a1;
     local_38 = *(uint128_t *)a2;
+    v1 = *(uint128_t *)a1;
     sub_144dc3790(&local_38, &local_28);
     v2 = v_fsub32x4(v1, local_28);
     v3 = v_shuffle32x4(v_fmul32x4(v2, v2), 0, 0, 1, 2, 7);

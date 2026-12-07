@@ -43,7 +43,7 @@ uint64_t class_1465cd6e0::vf1(struct s_14002dec0_36 *a2)
                 } while (v6 != v7);
             }
             v3 = (struct s_1442c9470_34 *)v3->f0x28_64;
-            if (v3 == NULL) {
+            if (__builtin_expect(!!(v3 == NULL), 1)) {
                 return (uint64_t)v1;
             }
         }

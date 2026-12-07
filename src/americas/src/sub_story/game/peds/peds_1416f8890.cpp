@@ -17,7 +17,7 @@ uint64_t class_146707380::vf53()
     local_28 = (uint64_t)v1;
     ((uint64_t (*)(FD_ANYARGS))sub_145227d00)(((char *)((void *)this)) + 80, &local_20, 0);
     v2 = (void *)local_20;
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 0)) {
         v3 = this->f0x9d4_32;
         if (((uint8_t)v3 & 0x40) == 0) {
             v4 = v3;

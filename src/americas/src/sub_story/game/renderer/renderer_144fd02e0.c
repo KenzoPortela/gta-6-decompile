@@ -11,11 +11,11 @@ void sub_144fd02e0(struct s_144fd02e0_0 *a1, void *a2, float a3)
     uint64_t v6, v7, v12, v13;
 
     v1 = a1->f0x4_32;
-    if (v1 == a1->f0x0_32) {
+    if (__builtin_expect(!!(v1 == a1->f0x0_32), 0)) {
         v2 = (v1 > 1 ? v1 >> 1 : 1) + v1;
         v3 = (void *)sub_144d9c140(16, (uint64_t)v2 << 4);
         v4 = a1->f0x4_32;
-        if (v4 != 0) {
+        if (__builtin_expect(!!(v4 != 0), 0)) {
             v5 = (void *)a1->f0x8_64;
             if (v4 == 1) {
                 *(uint128_t *)v3 = *(uint128_t *)v5;

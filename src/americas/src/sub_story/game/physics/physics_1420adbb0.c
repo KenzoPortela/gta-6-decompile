@@ -12,7 +12,7 @@ int8_t sub_1420adbb0(struct s_1420adbb0_0 *a1)
     if (a1 != NULL) {
         v1 = (struct s_1420adbb0_32 *)sub_144fa4e80(a1->f0x9c_32);
         if (v1 != NULL) {
-            if ((v1->f0x181_8 & 1) != 0) {
+            if (__builtin_expect(!!((v1->f0x181_8 & 1) != 0), 0)) {
                 return 1;
             }
         }

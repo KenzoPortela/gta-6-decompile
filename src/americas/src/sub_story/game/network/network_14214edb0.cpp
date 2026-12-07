@@ -26,7 +26,7 @@ int32_t class_1467232b0::vf7(void *a2)
     v2 = (struct s_14214edb0_32 *)sub_1453d8fb0(v1, 0);
     v3 = (struct s_14214edb0_33 *)sub_1453d8fb0(v1, 6);
     v4 = (struct s_14214edb0_34 *)sub_1453d8fb0(v1, 4);
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 1)) {
         v5 = this->f0x360_16;
         v6 = 0;
     } else {
@@ -65,7 +65,7 @@ int32_t class_1467232b0::vf7(void *a2)
     v18 = v17;
     v19 = v18 | v12;
     this->f0x360_16 = v19;
-    if (v16 == NULL) {
+    if (__builtin_expect(!!(v16 == NULL), 0)) {
         v20 = 0;
     } else {
         v20 = (v16->f0x12_8 & 0x20) == 0 ? 0 : v18 & 0xfffffff0;

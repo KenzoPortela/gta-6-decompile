@@ -18,7 +18,7 @@ int32_t sub_141494240(uint64_t a1)
 
     v1 = *(uint32_u *)((a1 & 0xfffffffffffffff0) + 156);
     v2 = (struct s_141494240_32 *)sub_144da10f0(v1);
-    if (v2 == NULL || (v2->f0x3c0_8 & 4) == 0) {
+    if (__builtin_expect(!!(v2 == NULL || (v2->f0x3c0_8 & 4) == 0), 1)) {
         return 0;
     }
     v3 = v2->f0x3b8_32;

@@ -119,8 +119,8 @@ struct class_1463afad0 *class_1463afad0::ctor(struct s_142fdaa70_1 *a2, void *a3
     *(v256_u *)(((char *)((void *)self)) + 704) = v256(0, 0, 0, 0);
     *(v256_u *)(((char *)((void *)self)) + 672) = v256(0, 0, 0, 0);
     *(v256_u *)(((char *)((void *)self)) + 722) = v256(0, 0, 0, 0);
-    self->f0x2f8_64 = 0;
     self->f0x300_64 = 0x4cbebc2000000000;
+    self->f0x2f8_64 = 0;
     self->f0x308_32 = 0;
     self->f0x310_32 = 0xbf800000;
     sub_1440e0960(((struct s_1440e0960_0 *)(((char *)((void *)self)) + 800)));
@@ -207,7 +207,7 @@ struct class_1463afad0 *class_1463afad0::ctor(struct s_142fdaa70_1 *a2, void *a3
     sub_1408e4be0(((struct class_1465b4690 *)(((char *)((void *)self)) + 2936)));
     sub_142fda820(self);
     v2 = a2->f0x0_64;
-    if (self->f0x448_64 != v2) {
+    if (__builtin_expect(!!(self->f0x448_64 != v2), 0)) {
         v3 = (struct class_14633d7c0 *)a2->f0x8_64;
         v4 = (struct class_14633d7c0 *)self->f0x450_64;
         if (v4 != NULL) {

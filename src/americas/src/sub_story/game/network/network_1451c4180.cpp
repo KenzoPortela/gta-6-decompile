@@ -16,7 +16,7 @@ int32_t class_14631fb70::vf1(struct s_140014c20_0 *a2)
         v1 = 0;
     } else {
         v2 = this->f0x14_32;
-        if (v2 > -1) {
+        if (__builtin_expect(!!(v2 > -1), 0)) {
             v3 = sub_140300f70(a2, (uint32_t)v2);
         } else {
             v3 = sub_140300ee0(a2, this->f0x8_32);
@@ -28,7 +28,7 @@ int32_t class_14631fb70::vf1(struct s_140014c20_0 *a2)
             v5 = sub_140300f70(a2, (uint32_t)v4);
         }
         v6 = this->f0x1c_32;
-        if (v6 > -1) {
+        if (__builtin_expect(!!(v6 > -1), 0)) {
             v7 = sub_140300f70(a2, (uint32_t)v6);
         } else {
             v7 = sub_140300ee0(a2, this->f0x10_32);

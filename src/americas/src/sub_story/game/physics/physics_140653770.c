@@ -12,7 +12,7 @@ void *sub_140653770(uint32_t a1)
 
     sub_1406537b0(&local_c, a1);
     v1 = *(ptr_u *)sub_14003b530(&g_147bdf040, local_c);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = NULL;
     } else {
         v2 = *(ptr_u *)v1;

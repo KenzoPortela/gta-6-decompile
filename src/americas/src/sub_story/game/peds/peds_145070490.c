@@ -6,7 +6,7 @@
 
 void *sub_145070490(void *a1, uint32_t a2, uint8_t a3)
 {
-    int8_t v1;
+    uint8_t v1;
     void *v2, *v3;
     uint32_t v4, v6;
     uint8_t v5;

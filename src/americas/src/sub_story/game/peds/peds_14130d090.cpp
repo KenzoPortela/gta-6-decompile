@@ -14,7 +14,7 @@ void *sub_14130d090(struct s_14130d090_0 *a1, uint64_t a2, uint64_t a3)
 
     v1 = a1->f0x78_16;
     v2 = v1 != 0;
-    if ((v2 & (v1 <= (uint32_t)a2)) == 0) {
+    if (__builtin_expect(!!((v2 & (v1 <= (uint32_t)a2)) == 0), 0)) {
         return ((void *)(VCALL(a1, 2)(a1, a2, v2)));
     }
     v3 = (struct class_1463a7e50 *)sub_144f97130(40);

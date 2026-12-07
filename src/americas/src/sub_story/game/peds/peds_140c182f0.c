@@ -22,10 +22,10 @@ int8_t sub_140c18300(uint32_t a1)
         return ((uint64_t)v1 & 0xffffffffffffff00) | 3;
     }
     v3 = v1->f0x58_64;
-    if (v3 != 0) {
+    if (__builtin_expect(!!(v3 != 0), 0)) {
         v4 = sub_140c18350(*(uint32_u *)v3);
         v3 = (v4 & 0xffffffffffffff00) | 3;
-        if (v4 != 0) {
+        if (__builtin_expect(!!(v4 != 0), 0)) {
             return v3;
         }
     }

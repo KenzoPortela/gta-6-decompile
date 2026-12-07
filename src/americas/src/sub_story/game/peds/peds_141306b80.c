@@ -40,7 +40,7 @@ void sub_141306b90(void)
 
     v1 = *(uint32_u *)&g_147c2e458 - *(uint32_u *)&g_14abbef50;
     *(uint32_u *)&g_147c2e458 = v1;
-    if (v1 > 0) {
+    if (__builtin_expect(!!(v1 > 0), 0)) {
         return;
     }
     *(uint32_u *)&g_147c2e458 = (v1 > -66 ? v1 : -66) + 33;
@@ -69,9 +69,9 @@ void sub_141306b90(void)
     v13 = f32_to_i64_trunc(v12);
     v14 = v13 > v11 ? v13 : v11;
     *(float_u *)&g_147c2e464 = f32_max_x86(v12 - (float)(int64_t)(uint64_t)v14, 0.0f);
-    if (*(uint32_u *)&g_147c2e018 - *(uint32_u *)&g_147c2e014 > v14) {
+    if (__builtin_expect(!!(*(uint32_u *)&g_147c2e018 - *(uint32_u *)&g_147c2e014 > v14), 0)) {
         *(uint64_u *)&local_838[16] = 128;
-        if (*(uint32_u *)&g_147c2e014 != *(uint32_u *)&g_147c2e018) {
+        if (__builtin_expect(!!(*(uint32_u *)&g_147c2e014 != *(uint32_u *)&g_147c2e018), 0)) {
             do {
                 v15 = *(uint32_u *)&g_147c2e010;
                 v16 = v15 - 1;
@@ -120,7 +120,7 @@ void sub_141306b90(void)
         v38 = __clobbered_rdx;
         do {
             v39 = *(ptr_u *)(local_820 + (v37 << 4));
-            if (v37 < v14) {
+            if (__builtin_expect(!!(v37 < v14), 0)) {
                 sub_141306fe0(v39->f0x9c_32, v38);
                 v38 = __clobbered_rdx;
             } else {
@@ -188,9 +188,9 @@ void sub_141306b90(void)
                 v66 = (uint64_t)(v65 & v59) << 2;
                 v67 = *(uint32_u *)(*(uint64_u *)&g_147c2e028 + v66);
                 *(uint32_u *)(*(uint64_u *)&g_147c2e020 + v66) = v60 + v58;
-                if (v67 != 0x1ffff) {
-                    v68 = *(ptr_u *)&g_14abb6918;
+                if (__builtin_expect(!!(v67 != 0x1ffff), 0)) {
                     v69 = v67 & 0x1ffff;
+                    v68 = *(ptr_u *)&g_14abb6918;
                     v70 = *(uint32_u *)(v68->f0x28_64 + ((uint64_t)v69 << 2));
                     if ((~v70 & v68->f0x30_32) == 0) {
                         if ((v70 & 0x7fe0000) == (v67 & 0xfffe0000)) {
@@ -219,7 +219,7 @@ void sub_141306fe0(uint32_t a1, uint32_t a2)
     if (v1 != NULL) {
         v2 = v1->f0x280_8;
         sub_14054b070(v1, a2);
-        if ((v2 & 1) != 0) {
+        if (__builtin_expect(!!((v2 & 1) != 0), 1)) {
             sub_141307020(v1); return;
         }
     }
@@ -259,7 +259,7 @@ float sub_1413070e0(void *a1, uint32_t a2)
 
     v1 = *(uint128_t *)a1;
     v2 = (struct s_1413070e0_32 *)sub_144f013e0(a2);
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 0)) {
         v3 = 0x7f7fffff;
     } else {
         v4 = sub_144ed07e0(v2);

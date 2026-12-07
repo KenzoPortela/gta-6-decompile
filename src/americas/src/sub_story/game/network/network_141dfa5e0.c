@@ -11,11 +11,11 @@ uint64_t sub_141dfa5e0(struct s_141dfa5e0_0 *a1, void *a2, uint64_t a3)
     void *v2, *v3, *v12, *v16, *v24, *v29;
     struct s_141dfa5e0_0 *v4, *v31, *v32, *v35, *v37;
     uint64_t v5, v8, v9, v19, v27, v33;
-    uint16_t v13, v14, v17, v25, v26, v30, v34, v36, v38;
+    int16_t v13, v14, v17, v25, v26, v30, v34, v36, v38;
     uint8_t local_50[16];
 
     v1 = (uint64_t)a2 - (uint64_t)a1;
-    if (v1 > 256) {
+    if (__builtin_expect(!!(v1 > 256), 1)) {
         if ((int64_t)a3 >= 1) {
             v2 = a2;
             do {
@@ -37,8 +37,8 @@ uint64_t sub_141dfa5e0(struct s_141dfa5e0_0 *a1, void *a2, uint64_t a3)
             } while (a3 != 0);
         }
         v5 = ((uint64_t)v1 >> 3) - 1;
-        v6 = v5 >> 1;
         v7 = (uint64_t)v1 >> 4;
+        v6 = v5 >> 1;
         for (;;) {
             v8 = v7 - 1;
             v9 = *(uint64_u *)((void *)a1 + (v7 << 3) - 8);
@@ -63,7 +63,7 @@ uint64_t sub_141dfa5e0(struct s_141dfa5e0_0 *a1, void *a2, uint64_t a3)
                 *(uint64_u *)((void *)a1 + (v6 << 3)) = *(uint64_u *)((void *)a1 + ((uint64_t)v1 & 0xfffffffffffffff8) - 8);
                 v10 = v5;
             }
-            if (v10 >= v7) {
+            if (__builtin_expect(!!(v10 >= v7), 0)) {
                 for (;;) {
                     v15 = (v10 - 1) >> 1;
                     v16 = (void *)a1 + (v15 << 3);
@@ -126,7 +126,7 @@ uint64_t sub_141dfa5e0(struct s_141dfa5e0_0 *a1, void *a2, uint64_t a3)
                 v30 = *(uint16_u *)v29;
                 if ((uint8_t)(v30 == (uint16_t)v1 ? (uint32_t)(*(uint16_u *)(v29 + 2) < (uint16_t)((uint64_t)v1 >> 16)) : (uint32_t)(v30 < (uint16_t)v1)) != 1) break;
                 *(uint64_u *)((void *)a1 + (v22 << 3)) = *(uint64_u *)v29;
-                if (v27 <= 1) {
+                if (__builtin_expect(!!(v27 <= 1), 1)) {
                     v22 = 0;
                     break;
                 }
@@ -138,7 +138,7 @@ uint64_t sub_141dfa5e0(struct s_141dfa5e0_0 *a1, void *a2, uint64_t a3)
         return v1;
     }
 L_b1:
-    if (a1 == a2) {
+    if (__builtin_expect(!!(a1 == a2), 1)) {
         return v1;
     }
     if ((void *)&a1->f0x8_64 == a2) {
@@ -223,11 +223,11 @@ void sub_141dfa950(struct s_141dfa950_0 *a1, struct s_141dfa950_1 *a2, void *a3)
             v19 = v2->f0x0_16;
             v20 = v9->f0x0_16;
             v21 = v19 == v20;
-            if ((uint8_t)(v21 ? (uint32_t)(v17 < v18) : (uint32_t)(v19 < v20)) == 0) {
+            if (__builtin_expect(!!((uint8_t)(v21 ? (uint32_t)(v17 < v18) : (uint32_t)(v19 < v20)) == 0), 0)) {
                 if ((uint8_t)(v21 ? (uint32_t)(v18 < v17) : (uint32_t)(v20 < v19)) != 0) goto L_141dfaaa5;
                 if (v9 != v15) {
-                    v22 = v15->f0x0_64;
                     v15->f0x0_64 = v9->f0x0_64;
+                    v22 = v15->f0x0_64;
                     v9->f0x0_64 = v22;
                 }
                 v15 = (void *)v15 + 8;
@@ -244,14 +244,14 @@ void sub_141dfa950(struct s_141dfa950_0 *a1, struct s_141dfa950_1 *a2, void *a3)
                 v26 = v25->f0x0_16;
                 v27 = v2->f0x0_16;
                 v28 = v26 == v27;
-                if ((uint8_t)(v28 ? (uint32_t)(v23 < v24) : (uint32_t)(v26 < v27)) == 0) {
+                if (__builtin_expect(!!((uint8_t)(v28 ? (uint32_t)(v23 < v24) : (uint32_t)(v26 < v27)) == 0), 0)) {
                     if ((uint8_t)(v28 ? (uint32_t)(v24 < v23) : (uint32_t)(v27 < v26)) != 0) break;
                     v29 = (void *)v2 - 8;
                     if (v16 == v2) {
                         v2 = v29;
                     } else {
-                        v30 = v29->f0x0_64;
                         v29->f0x0_64 = v25->f0x0_64;
+                        v30 = v29->f0x0_64;
                         v25->f0x0_64 = v30;
                         v2 = v29;
                     }
@@ -272,7 +272,7 @@ void sub_141dfa950(struct s_141dfa950_0 *a1, struct s_141dfa950_1 *a2, void *a3)
             a1->f0x8_64 = (uint64_t)v15;
             return;
         }
-        if (v25 == a2) {
+        if (__builtin_expect(!!(v25 == a2), 0)) {
             if (v15 != v9) {
                 v33 = v31->f0x0_64;
                 v31->f0x0_64 = v15->f0x0_64;

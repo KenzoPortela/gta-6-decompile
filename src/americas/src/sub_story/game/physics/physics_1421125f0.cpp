@@ -15,7 +15,7 @@ uint64_t class_146337230::vf1(struct s_1402529b0_3 *a2)
     struct s_1421125f0_34 *v3;
     struct s_1421125f0_35 *v4;
     void *v5;
-    uint32_t v6, v11, v12, v14;
+    int32_t v6, v11, v12, v14;
     uint64_t v7, v8, v9, v10, v13;
 
     v1 = (struct s_1421125f0_32 *)sub_145105480(a2);

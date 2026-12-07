@@ -19,7 +19,7 @@ int32_t sub_140bd2f00(uint64_t a1, uint32_t a2)
     struct s_140bd2f00_35 *v8;
 
     v1 = (struct s_140bd2f00_32 *)sub_144db62a0(a1);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         if (a2 == 0) {
             return (uint32_t)v1->f0x83c_8;
         }

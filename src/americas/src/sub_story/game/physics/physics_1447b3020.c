@@ -32,27 +32,7 @@ void sub_1447b3020(struct s_1447b3020_0 *a1, uint64_t a2, uint32_t a3, uint32_t 
             v4 = (struct s_1447b3020_32 *)(v8 > a3 ? (uint64_t)v7 + 40 : (uint64_t)v4);
         } while ((int64_t)v5 > 0);
     }
-    if ((uint64_t)v4 == (uint64_t)v2 + (uint64_t)v3 * 40) {
-        if (v3 != a1->f0x98_32) {
-            v9 = v3;
-        } else {
-            v10 = (v3 > 1 ? v3 >> 1 : 1) + v3;
-            v2 = (struct s_1447b3020_32 *)sub_144d9c140(8, ((uint64_t)v10 << 3) + ((uint64_t)v10 << 5));
-            v11 = a1->f0x9c_32;
-            if (v11 != 0) {
-                memcpy(v2, a1->f0xa0_64, ((uint64_t)v11 << 3) + ((uint64_t)v11 << 5));
-            }
-            v12 = a1->f0xa0_64;
-            if (v12 != 0) {
-                sub_144d9c130(v12);
-            }
-            a1->f0xa0_64 = (uint64_t)v2;
-            a1->f0x98_32 = v10;
-            v9 = a1->f0x9c_32;
-        }
-        a1->f0x9c_32 = (uint32_t)v9 + 1;
-        v13 = (void *)v2 + v9 * 40;
-    } else {
+    if (!((uint64_t)v4 == (uint64_t)v2 + (uint64_t)v3 * 40)) {
         if (v4->f0x0_64 == a2 && v4->f0x8_32 == a3 && v4->f0xc_32 == a4 && v4->f0x10_32 == v1) {
             return;
         }
@@ -82,6 +62,26 @@ void sub_1447b3020(struct s_1447b3020_0 *a1, uint64_t a2, uint32_t a3, uint32_t 
         *(v256_u *)v19 = *(v256_u *)v20;
         memmove(v19 - v21, v13, v21);
         a1->f0x9c_32 = a1->f0x9c_32 + 1;
+    } else {
+        if (v3 != a1->f0x98_32) {
+            v9 = v3;
+        } else {
+            v10 = (v3 > 1 ? v3 >> 1 : 1) + v3;
+            v2 = (struct s_1447b3020_32 *)sub_144d9c140(8, ((uint64_t)v10 << 3) + ((uint64_t)v10 << 5));
+            v11 = a1->f0x9c_32;
+            if (v11 != 0) {
+                memcpy(v2, a1->f0xa0_64, ((uint64_t)v11 << 3) + ((uint64_t)v11 << 5));
+            }
+            v12 = a1->f0xa0_64;
+            if (v12 != 0) {
+                sub_144d9c130(v12);
+            }
+            a1->f0xa0_64 = (uint64_t)v2;
+            a1->f0x98_32 = v10;
+            v9 = a1->f0x9c_32;
+        }
+        a1->f0x9c_32 = (uint32_t)v9 + 1;
+        v13 = (void *)v2 + v9 * 40;
     }
     v13->f0x0_64 = a2;
     v13->f0x8_32 = a3;

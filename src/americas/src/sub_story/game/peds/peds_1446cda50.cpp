@@ -24,7 +24,7 @@ uint64_t class_14666a240::vf95()
 
     v1 = this->f0x220_32;
     v2 = (uint64_t)v1 & 0x1ffff;
-    if (v2 != 0x1ffff) {
+    if (__builtin_expect(!!(v2 != 0x1ffff), 0)) {
         v3 = ((struct s_140001440_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v1 >> 17) & 0x1f) << 3))));
         if (v3 != NULL) {
             v4 = *(uint32_u *)(v3->f0x28_64 + (v2 << 2));
@@ -38,7 +38,7 @@ uint64_t class_14666a240::vf95()
                         if ((uint8_t)sub_145311e80(((struct s_1401013c0_1 *)(v7))) != 0) {
                             v9 = this->f0x158_32;
                             v10 = (uint64_t)v9 & 0x1ffff;
-                            if (v10 == 0x1ffff) {
+                            if (__builtin_expect(!!(v10 == 0x1ffff), 0)) {
                                 v11 = 0;
                             } else {
                                 v12 = ((struct s_140001440_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v9 >> 17) & 0x1f) << 3))));
@@ -71,7 +71,7 @@ uint64_t class_14666a240::vf95()
     }
 L_b14:
     v17 = (struct s_1446cda50_34 *)this->f0x10_64;
-    if (v17 == NULL) {
+    if (__builtin_expect(!!(v17 == NULL), 1)) {
         return (uint64_t)v17;
     }
     v17 = (struct s_1446cda50_34 *)sub_144dd7540(v17->f0x9c_32);

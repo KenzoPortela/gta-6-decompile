@@ -35,7 +35,7 @@ int8_t class_146348300::vf2(struct s_142c22c10_1 *a2, void *a3, void *a4)
         v9 = as_f32((uint32_t)-(int32_t)(v6 <= v1) & 0x3f800000);
     }
     *(float_u *)a3 = v9;
-    if (v3 > v4) {
+    if (__builtin_expect(!!(v3 > v4), 0)) {
         *(float_u *)a3 = 1.0f - v9;
     }
     return 1;

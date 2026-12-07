@@ -25,7 +25,7 @@ void sub_1456000d0(struct s_1456000d0_0 *a1)
         v5 = (void *)a1->f0x0_64;
         if ((v4 << 1) + 2 >= 4096) {
             v6 = *(ptr_u *)(v5 - 8);
-            if ((uint64_t)v5 - (uint64_t)v6 - 8 > 31) {
+            if (__builtin_expect(!!((uint64_t)v5 - (uint64_t)v6 - 8 > 31), 1)) {
                 _invalid_parameter_noinfo_noreturn();
             }
             v5 = v6;

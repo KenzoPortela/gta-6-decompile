@@ -17,7 +17,7 @@ void sub_141b748c0(void)
     bool v21;
 
     v1 = *(uint16_u *)&g_149e44808;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         v2 = 0;
     } else {
         v3 = 0;

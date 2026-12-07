@@ -15,7 +15,7 @@ int8_t sub_14556f6e0(struct s_14556f6e0_0 *a1, struct s_14556f6e0_1 *a2)
     struct s_14556f6e0_33 *v9;
 
     v1 = sub_1450903f0(a2->f0x34_32);
-    if ((uint8_t)v1 == 0) {
+    if (__builtin_expect(!!((uint8_t)v1 == 0), 0)) {
         v2 = 1;
     } else {
         do {
@@ -29,7 +29,7 @@ int8_t sub_14556f6e0(struct s_14556f6e0_0 *a1, struct s_14556f6e0_1 *a2)
                 if (v7 == NULL) goto continue_b6;
                 if (((uint8_t (*)(FD_ANYARGS))VCALL(v7, 0))(v7, 0x8d3c5cab)   == 0) goto continue_b6;
                 v8 = a1->f0x0_32;
-                if (v8 == 0) {
+                if (__builtin_expect(!!(v8 == 0), 0)) {
                     *(ptr_u *)a1->f0x8_64 = v7;
                     return 0;
                 }

@@ -15,7 +15,7 @@ int32_t class_1463d1380::vf2()
     if (v1 != NULL) {
         v1->vt->vf2(v1);
     }
-    if (*(uint8_t *)&g_14abbe2e0 == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)&g_14abbe2e0 == 0), 1)) {
         v2 = sub_144f7b6a0();
         if ((uint8_t)v2 == 0 && *(uint8_t *)&g_14abbe2e1 != 1) {
             return v2;

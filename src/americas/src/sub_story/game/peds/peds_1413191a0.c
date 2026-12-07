@@ -15,7 +15,7 @@ void sub_1413191a0(struct s_1413191a0_0 *a1, struct s_1413191a0_1 *a2)
     uint32_t v2;
     uint16_t v3;
 
-    if ((uint8_t)sub_1413191f0(a2->f0x8_64) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_1413191f0(a2->f0x8_64) != 0), 0)) {
         v1 = *(ptr_u *)&g_1499ab2c0;
         v2 = v1->f0x8_32;
         v3 = ((uint64_t)a2 - v1->f0x0_64) / v2;

@@ -31,7 +31,7 @@ int32_t sub_1439ddb00(struct s_1439ddb00_0 *a1)
     bool v25;
 
     v1 = *(uint32_u *)&g_14a226be4;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         v2 = 0;
     } else {
         v3 = *(uint128_t *)((void *)a1 + 32);
@@ -94,12 +94,12 @@ int32_t sub_1439ddb00(struct s_1439ddb00_0 *a1)
                         }
                     }
                     v24 = *(uint32_u *)(g_14a226cbc + v8);
-                    if (v9 == v24) {
+                    if (__builtin_expect(!!(v9 == v24), 0)) {
                         v2 = v2;
                     } else {
                         v25 = (a1->f0xc_32 >> (*(uint32_u *)(g_14a226cec + v8) & 0x1f)) & 1;
-                        v2 = v2 + v25;
                         v9 = v25 ? v24 : v9;
+                        v2 = v2 + v25;
                     }
                 } else {
                     v2 = v2;

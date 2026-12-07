@@ -13,15 +13,15 @@ int8_t class_1463803a0::vf4()
     uint64_t v7, v8, v9, v11, v12;
 
     v1 = (struct s_141df2640_32 *)this->f0x18_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         if (v1->f0x4_32 != 0) {
             return (rax & 0xffffffffffffff00) | 1;
         }
     }
     v2 = this->f0x70_32;
-    v3 = (void *)this->f0x78_64;
     v4 = v2 << 4;
-    if (v4 == 0) {
+    v3 = (void *)this->f0x78_64;
+    if (__builtin_expect(!!(v4 == 0), 0)) {
         v5 = 0;
     } else {
         v5 = 0;
@@ -55,7 +55,7 @@ int8_t class_1463803a0::vf4()
         v13 = v5 + 1;
         for (;;) {
             if (v13 >= v4) {
-                if (v13 == v4) {
+                if (__builtin_expect(!!(v13 == v4), 1)) {
                     v13 = v4;
                     break;
                 }
@@ -64,7 +64,7 @@ int8_t class_1463803a0::vf4()
         }
     continue_b16:
         v11 = (uint64_t)(v13 >> 4) * 1808 + (v13 & 0xf) * 112 + 16;
-        if (v11 == v9) {
+        if (__builtin_expect(!!(v11 == v9), 1)) {
             return v12;
         }
         v5 = v13;

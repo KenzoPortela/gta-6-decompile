@@ -12,7 +12,7 @@ void sub_14571d780(uint32_t a1)
 
     v1 = (void *)sub_144d9c140(16, (uint64_t)a1 << 5);
     v2 = *(uint32_u *)&g_14a9f355c;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         memcpy(v1, *(uint64_u *)&g_14a9f3560, (uint64_t)v2 << 5);
     }
     v3 = *(uint64_u *)&g_14a9f3560;

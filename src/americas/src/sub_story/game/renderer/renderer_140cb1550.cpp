@@ -14,10 +14,10 @@ int32_t class_14667fcc0::vf5(void *a2, struct s_140cb1550_2 *a3)
 
     v1 = this->f0x100_32;
     v2 = (void *)(((uint64_t)(*(uint32_u *)a2 * v1) << 5) + this->f0xf0_64);
-    if (this->f0x104_8 != 1) {
+    if (__builtin_expect(!!(this->f0x104_8 != 1), 0)) {
         sub_140963260(v2, ((char *)(v2)) + ((uint64_t)v1 << 5), ((void *)(a3->f0x20_64)));
     } else {
-        if (v1 == 0) {
+        if (__builtin_expect(!!(v1 == 0), 0)) {
             return *(uint32_u *)(this->f0x98_64 + ((uint64_t)*(uint32_u *)a2 << 2));
         }
         v3 = (void *)a3->f0x20_64;

@@ -11,7 +11,7 @@
 
 int8_t sub_140b7b250(struct s_140b7b250_0 *a1, float a2)
 {
-    int32_t v1;
+    uint32_t v1;
     struct s_140b7b250_32 *v2;
     struct s_140b7b250_33 *v3;
     struct s_140b7b250_34 *v4;
@@ -47,7 +47,7 @@ int8_t sub_140b7b250(struct s_140b7b250_0 *a1, float a2)
     v6 = (uint64_t)(uint32_t)v1 << 6;
     v7 = (void *)v4 + v6;
     v8 = f32_fma((float)(int32_t)(uint32_t)*(uint8_t *)(v7 + 79) + (float)(int32_t)(uint32_t)*(uint8_t *)(v7 + 78), 0.0625f, -(as_f32((uint32_t)v5) + v3->f0x2870_f32));
-    if (0.35f > f32_max_x86(as_f32(as_u32(v8) ^ 0x80000000), v8)) {
+    if (__builtin_expect(!!(0.35f > f32_max_x86(as_f32(as_u32(v8) ^ 0x80000000), v8)), 0)) {
         v9 = as_f32((uint32_t)v5) - as_f32((uint32_t)sub_14353fa30(a1->f0x70_64, a1->f0x218_32, (uint32_t)(int16_t)v3->f0x28f8_16));
         if (a2 > f32_max_x86(as_f32((uint32_t)(insert128(v5, as_u32(v9), 0, 32) ^ u128(0x8000000080000000, 0x8000000080000000))), v9)) {
             return 0;

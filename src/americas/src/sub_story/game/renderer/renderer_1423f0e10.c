@@ -18,7 +18,7 @@ void sub_1423f0e10(struct s_1423f0e10_0 *a1, struct s_1423f0e10_1 *a2, void *a3,
     v256_t v9, v32, v58, v59;
     int64_t v21;
     void *v22, *v24, *v31, *v70, *v76, *v78;
-    int32_t v79, v80, v81;
+    uint32_t v79, v80, v81;
     uint64_t local_150;
     uint64_t local_148;
     uint64_t local_140;
@@ -180,8 +180,8 @@ void sub_1423f0e10(struct s_1423f0e10_0 *a1, struct s_1423f0e10_1 *a2, void *a3,
     }
     *(uint32_u *)a3 = v3;
     v79 = (uint32_t)v3 + 3;
-    *(uint32_u *)a4 = v79 >> 2;
     v80 = (uint32_t)v79 & 0xfffffffc;
+    *(uint32_u *)a4 = v79 >> 2;
     v81 = *(uint32_u *)a3;
     if (v81 < v80) {
         memset(((int64_t)v81 << 3) + a1->f0xb0_64, ((uint64_t)a2 & 0xffffffffffffff00) | 255, ((uint64_t)(uint32_t)(~v81 + v80) << 3) + 8);

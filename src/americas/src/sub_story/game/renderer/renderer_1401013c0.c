@@ -43,7 +43,7 @@ void sub_1401013c0(void *a1, struct s_1401013c0_1 *a2)
         v9 = (struct s_1401013c0_33 *)sub_1401b01d0(*(uint32_u *)(v8 + (uint32_t)v2 * v3->f0x8_32 + 156));
         if (v9 != NULL) {
             v10 = (void *)v9->f0x10_64;
-            if (v10 != NULL) {
+            if (__builtin_expect(!!(v10 != NULL), 0)) {
                 VCALL(v10, 16)(v10, a1, v7, v5); return;
             }
         }

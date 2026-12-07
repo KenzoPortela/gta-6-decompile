@@ -10,7 +10,7 @@ void *class_146312440::vf90()
     void *v1;
 
     v1 = (void *)sub_142a3d1e0(this->f0x16c_32, ((void *)(this->f0x170_64)));
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         return v1;
     }
     return ((void *)(sub_142a294d0(v1)));

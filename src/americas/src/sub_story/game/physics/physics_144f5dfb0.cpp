@@ -42,7 +42,7 @@ void sub_144f5dfc0(struct class_14633bda0 *a1, uint8_t a2)
         v5 = (struct s_144e4e3b0_3 *)a1->f0x18_64;
     } else {
         if (a2 == 2) {
-            if ((uint8_t)sub_144f80ef0(a1->f0x28_32) == 0) {
+            if (__builtin_expect(!!((uint8_t)sub_144f80ef0(a1->f0x28_32) == 0), 1)) {
                 return;
             }
             v6 = (void *)a1->f0x8_64;

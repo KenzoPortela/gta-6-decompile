@@ -20,7 +20,7 @@ void sub_14143f130(uint32_t a1, uint8_t a2, uint128_t a3)
         ((uint64_t (*)(FD_ANYARGS))sub_14123a7a0)(v1, 10, a3, 0); return;
     }
     v2 = (struct s_140512970_0 *)v1->f0x1340_64;
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 0)) {
         sub_140512970(v2); return;
     }
     return;

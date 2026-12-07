@@ -8,7 +8,7 @@ void sub_141d00290(struct s_141d00290_0 *a1)
 {
     void *v1, *v2;
 
-    if (a1->f0x0_32 == 0) {
+    if (__builtin_expect(!!(a1->f0x0_32 == 0), 0)) {
         v1 = (void *)a1 + 16;
         v2 = (void *)a1->f0x8_64;
         if (((v2 == NULL) | (v1 == v2)) == 0) {

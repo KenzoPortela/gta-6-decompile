@@ -41,7 +41,7 @@ uint64_t class_14633ed90::vf1(struct s_140007b80_0 *a2)
             v1 = (void *)this->f0x18_64;
         }
     }
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v2 = VCALL(v1, 1)(v1);
     }
     return v2;

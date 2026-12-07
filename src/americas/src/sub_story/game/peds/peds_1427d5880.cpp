@@ -41,7 +41,7 @@ uint64_t class_1462f1db0::vf14()
     uint64_t v1;
 
     v1 = sub_1402e3ef0();
-    if ((uint8_t)v1 == 0) {
+    if (__builtin_expect(!!((uint8_t)v1 == 0), 0)) {
         return ((uint64_t)(((uint64_t (*)(FD_ANYARGS))sub_140864100)(((struct class_1462f1ef0 *)(this)), 0x37418674)));
     }
     return   v1;

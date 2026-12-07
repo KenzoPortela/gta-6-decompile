@@ -29,7 +29,7 @@ void sub_1407f3590(struct s_1407f3590_0 *a1, struct s_14525f1f0_1 *a2, struct cl
         v2 = a1->f0x18_16;
         if (v2 != 0xffff) {
             v3 = *(ptr_u *)&g_149f148f0;
-            if ((~*(uint32_u *)(v3->f0x28_64 + ((uint64_t)v2 << 2)) & v3->f0x30_32) == 0) {
+            if (__builtin_expect(!!((~*(uint32_u *)(v3->f0x28_64 + ((uint64_t)v2 << 2)) & v3->f0x30_32) == 0), 1)) {
                 v4 = v3->f0x0_64;
                 if (v4 != 0) {
                     v5 = v2 * v3->f0x8_32;
@@ -42,7 +42,7 @@ void sub_1407f3590(struct s_1407f3590_0 *a1, struct s_14525f1f0_1 *a2, struct cl
         v6 = a1->f0x1a_16;
         if (v6 != 0xffff) {
             v7 = *(ptr_u *)&g_149f148f0;
-            if ((~*(uint32_u *)(v7->f0x28_64 + ((uint64_t)v6 << 2)) & v7->f0x30_32) == 0) {
+            if (__builtin_expect(!!((~*(uint32_u *)(v7->f0x28_64 + ((uint64_t)v6 << 2)) & v7->f0x30_32) == 0), 1)) {
                 v8 = v7->f0x0_64;
                 if (v8 != 0) {
                     v9 = v6 * v7->f0x8_32;
@@ -55,7 +55,7 @@ void sub_1407f3590(struct s_1407f3590_0 *a1, struct s_14525f1f0_1 *a2, struct cl
         v10 = a1->f0x1c_16;
         if (v10 != 0xffff) {
             v11 = *(ptr_u *)&g_149f148f0;
-            if ((~*(uint32_u *)(v11->f0x28_64 + ((uint64_t)v10 << 2)) & v11->f0x30_32) == 0) {
+            if (__builtin_expect(!!((~*(uint32_u *)(v11->f0x28_64 + ((uint64_t)v10 << 2)) & v11->f0x30_32) == 0), 1)) {
                 v12 = v11->f0x0_64;
                 if (v12 != 0) {
                     v13 = v10 * v11->f0x8_32;

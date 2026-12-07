@@ -16,10 +16,10 @@ int8_t class_14652c620::vf11()
 
     v1 = this->f0x3c_8;
     v2 = v1;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         return v2 & 1;
     }
-    if (this->f0x40_32 == 0) {
+    if (__builtin_expect(!!(this->f0x40_32 == 0), 0)) {
         return v2 & 1;
     }
     v3 = ((char *)((void *)this)) + 16;

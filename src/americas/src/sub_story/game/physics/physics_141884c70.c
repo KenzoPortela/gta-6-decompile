@@ -15,7 +15,7 @@ void sub_141884c70(struct s_141884c70_0 *a1)
     uint128_t local_28;
 
     v1 = a1->f0x9a_16;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         v2 = 0;
         v3 = 0;
     } else {

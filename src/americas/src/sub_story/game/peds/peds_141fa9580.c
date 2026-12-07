@@ -23,11 +23,11 @@ struct s_141fa9580_0 *sub_141fa9580(struct s_141fa9580_0 *a1, uint64_t a2)
     *(uint64_u *)((void *)a1 + 128) = 0x1ffff;
     v1 = (void *)sub_144d9c140(4, 160);
     v2 = a1->f0x6c_32;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         memcpy(v1, a1->f0x70_64, ((uint64_t)v2 << 2) + ((uint64_t)v2 << 4));
     }
     v3 = a1->f0x70_64;
-    if (v3 != 0) {
+    if (__builtin_expect(!!(v3 != 0), 0)) {
         sub_144d9c130(v3);
     }
     a1->f0x70_64 = (uint64_t)v1;

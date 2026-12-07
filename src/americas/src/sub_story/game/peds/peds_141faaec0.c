@@ -29,7 +29,7 @@ void sub_141faaec0(int32_t a1, uint32_t a2)
             v6 = v6 - 8;
         } while (v6 != 0);
     }
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_144d9c130(v1);
     }
     *(uint16_u *)&g_1478a99d8 = a1;

@@ -16,12 +16,12 @@ void class_1465a3d30::sub_14554a710()
     struct s_14554a710_33 *v23, *v24;
 
     v1 = this->f0x588_32;
-    if (v1 > 0) {
+    if (__builtin_expect(!!(v1 > 0), 0)) {
         v2 = (void *)this->f0x580_64;
         v3 = NULL;
         for (;;) {
             v4 = ((struct s_14554a710_34 *)(*(ptr_u *)(((char *)(v2)) + ((uint64_t)v3 << 3))));
-            if (v4 != NULL) {
+            if (__builtin_expect(!!(v4 != NULL), 0)) {
                 for (;;) {
                     sub_14592e4a0(this, ((struct s_14592e4a0_1 *)(((char *)((void *)v4)) + 8)));
                     v5 = this->f0x588_32;
@@ -29,8 +29,8 @@ void class_1465a3d30::sub_14554a710()
                     if (v4 == NULL) {
                         v6 = (uint64_t)v3 + 1;
                         if (v6 < v5) {
-                            v7 = (void *)this->f0x580_64;
                             v8 = (int64_t)v6 + 1;
+                            v7 = (void *)this->f0x580_64;
                             for (;;) {
                                 v4 = ((struct s_14554a710_34 *)(*(ptr_u *)(((char *)(v7)) + (v8 << 3) - 8)));
                                 if (v4 != NULL) break;
@@ -43,14 +43,14 @@ void class_1465a3d30::sub_14554a710()
                             v3 = (void *)(v8 - 1);
                         }
                     }
-                    if (v4 == NULL) {
+                    if (__builtin_expect(!!(v4 == NULL), 1)) {
                         v9 = v5;
                         goto break_b1;
                     }
                 }
             }
             v3 = ((char *)(v3)) + 1;
-            if ((uint32_t)v1 == (uint64_t)v3) {
+            if (__builtin_expect(!!((uint32_t)v1 == (uint64_t)v3), 1)) {
                 v9 = v1;
                 break;
             }
@@ -60,7 +60,7 @@ void class_1465a3d30::sub_14554a710()
     }
 break_b1:
     v10 = this->f0x590_32;
-    if (((v10 != 0) & (v9 != 0)) == 1) {
+    if (__builtin_expect(!!(((v10 != 0) & (v9 != 0)) == 1), 1)) {
         v11 = 0;
         v12 = v10;
         do {

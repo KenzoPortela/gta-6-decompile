@@ -31,7 +31,7 @@ void sub_1455d8cb0(struct s_1455d8cb0_0 *a1, struct s_1455d8cb0_1 *a2, struct s_
     v11 = *(ptr_u *)&g_14a943760;
     v12 = *(uint32_u *)&g_146e08b2c;
     __unknown("unlifted vcvtph2ps",   a3->f0x66_16,   &v13);
-    if (*(uint8_t *)(*(uint64_u *)(v9 + (v12 << 3)) + 8) == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(v9 + (v12 << 3)) + 8) == 0), 0)) {
         sub_1455db994();
     }
     if (*(uint8_t *)(g_14a942f20 + *(uint8_t *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 4756)) == 1) {

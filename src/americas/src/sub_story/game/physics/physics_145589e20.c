@@ -21,7 +21,7 @@ uint64_t sub_145589e20(void)
 
     v1 = *(ptr_u *)&g_1492ab2e8;
     v2 = *(uint32_u *)&g_1492ab2e0;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         v3 = (uint64_t)v2 * 272;
         v4 = 0;
         for (;;) {
@@ -161,8 +161,8 @@ uint64_t sub_145589e20(void)
                     v55 = v55 + 272;
                 } while (v53 != v55);
                 if (!v30) {
-                    v56 = v52 + 0x1ffffff;
                     v57 = v52 - 1;
+                    v56 = v52 + 0x1ffffff;
                     v58 = (uint64_t)(uint32_t)v24 * 272 + (uint64_t)v1;
                     v59 = v1;
                     do {

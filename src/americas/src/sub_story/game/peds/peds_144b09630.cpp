@@ -20,7 +20,7 @@ uint64_t class_1466d53c0::vf12()
         return v1;
     }
     v2 = (struct s_144b09630_33 *)sub_144e63d10(*(uint32_u *)(this->f0x10_64 + 156));
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 1)) {
         v3 = (struct s_144b09630_34 *)v2->f0x928_64;
         if (v3 != NULL && (uint8_t)(v3->f0xc_8 - 1) <= 1) {
             v4 = *(float_u *)&g_14a951438;

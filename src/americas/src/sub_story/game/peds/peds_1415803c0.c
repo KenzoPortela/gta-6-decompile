@@ -20,7 +20,7 @@ int32_t sub_1415803c0(struct s_1415803c0_0 *a1)
     v6 = sub_1403117a0(v1);
     v7 = (uint32_t)sub_141109610(v1);
     v8 = ((uint64_t)((uint32_t)v4 != 0) << 2) + 12;
-    if ((uint32_t)v2 == 2) {
+    if (__builtin_expect(!!((uint32_t)v2 == 2), 1)) {
         v8 = (uint32_t)v8 + 4;
     } else if ((uint32_t)v2 == 1) {
         v8 = (uint32_t)v8 + 8;
@@ -40,7 +40,7 @@ int32_t sub_1415803c0(struct s_1415803c0_0 *a1)
         v17 = sub_140311760(v16);
         v18 = (uint32_t)sub_140311770(v16);
         v19 = (uint32_t)v17 == 0 ? v12 : v12 + 4;
-        if (v18 == 1) {
+        if (__builtin_expect(!!(v18 == 1), 1)) {
             v12 = v19 + 8;
         } else if (v18 == 2) {
             v12 = v19 + 4;

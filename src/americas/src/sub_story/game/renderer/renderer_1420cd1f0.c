@@ -28,11 +28,11 @@ void sub_1420cd1f0(struct s_1420cd1f0_0 *a1, void *a2)
         v6 = (v2 > 1 ? v2 >> 1 : 1) + v2;
         v1 = (void *)sub_144d9c140(8, (uint64_t)v6 << 3);
         v7 = a1->f0x24_32;
-        if (v7 != 0) {
+        if (__builtin_expect(!!(v7 != 0), 0)) {
             memcpy(v1, a1->f0x28_64, (uint64_t)v7 << 3);
         }
         v8 = a1->f0x28_64;
-        if (v8 != 0) {
+        if (__builtin_expect(!!(v8 != 0), 0)) {
             sub_144d9c130(v8);
         }
         a1->f0x28_64 = (uint64_t)v1;

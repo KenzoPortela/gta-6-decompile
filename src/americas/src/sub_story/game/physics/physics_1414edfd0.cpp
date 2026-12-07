@@ -27,7 +27,7 @@ int32_t class_1466cd9d0::vf1()
         v4 = 1;
     } else {
         if (this->f0x8_32 != 0) {
-            if ((uint8_t)sub_1414ee040(this->f0x26_8, this->f0x27_8) == 0) {
+            if (__builtin_expect(!!((uint8_t)sub_1414ee040(this->f0x26_8, this->f0x27_8) == 0), 1)) {
                 return 1;
             }
         }

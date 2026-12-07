@@ -17,7 +17,7 @@ int32_t class_1464b8eb0__vf48(uint64_t a1, void *a2, uint32_t a3)
     struct s_142040f40_34 *v5;
     struct s_144f476f0_0 *v8;
 
-    if (a3 != 603) {
+    if (__builtin_expect(!!(a3 != 603), 1)) {
         return 1;
     }
     v1 = *(uint32_u *)(*(uint64_u *)a2 + 156);
@@ -27,7 +27,7 @@ int32_t class_1464b8eb0__vf48(uint64_t a1, void *a2, uint32_t a3)
     }
     v3 = v2->f0xfb0_32;
     v4 = (uint64_t)v3 & 0x1ffff;
-    if (v4 != 0x1ffff) {
+    if (__builtin_expect(!!(v4 != 0x1ffff), 0)) {
         v5 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v3 >> 17) & 0x1f) << 3));
         if (v5 != NULL) {
             v6 = *(uint32_u *)(v5->f0x28_64 + (v4 << 2));

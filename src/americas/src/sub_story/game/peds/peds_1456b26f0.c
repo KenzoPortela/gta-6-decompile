@@ -21,9 +21,9 @@ void sub_1456b26f0(uint64_t a1, uint16_t a2, struct s_1456b26f0_2 *a3)
         ((fn_t)v1)(&g_1476697a0);
     }
     v2 = a3->f0x0_64;
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 0)) {
         v3 = a3->f0x8_64;
-        if (v3 == 0) {
+        if (__builtin_expect(!!(v3 == 0), 0)) {
             *(uint128_t *)&g_1476697f0 = 0;
         } else {
             *(uint64_u *)&g_1476697a0 = v3;
@@ -34,8 +34,8 @@ void sub_1456b26f0(uint64_t a1, uint16_t a2, struct s_1456b26f0_2 *a3)
     } else {
         ((fn_t)a3->f0x10_64)(&g_1476697a0, v2);
         *(uint64_u *)&g_1476697f0 = a3->f0x8_64;
-        *(uint64_u *)&g_1476697f8 = a3->f0x10_64;
         *(uint64_u *)&g_147669800 = a3->f0x18_64;
+        *(uint64_u *)&g_1476697f8 = a3->f0x10_64;
     }
     return;
 }

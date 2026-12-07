@@ -51,7 +51,7 @@ void sub_1455a1ea0(void *a1, void *a2, uint64_t a3, uint8_t a4)
         *(uint128_t *)a2 = v_fadd32x4(v13, local_58);
         break;
     continue_1455a1f14:
-        if (*(uint32_u *)(v5 + 88) == 0) {
+        if (__builtin_expect(!!(*(uint32_u *)(v5 + 88) == 0), 0)) {
             v7 = (uint64_t)local_38;
             v8 = *(ptr_u *)(v5 + 64);
             goto L_b17;

@@ -89,7 +89,7 @@ break_b19:
     v19 = v17->f0x30_32;
     if ((v18 & v19) == v19) {
         v20 = (void *)v17->f0x0_64;
-        if (v20 != NULL) {
+        if (__builtin_expect(!!(v20 != NULL), 0)) {
             v21 = v20 + (uint32_t)v16 * v17->f0x8_32;
             if (*(uint8_t *)(v21 + 48) == 2) {
                 return sub_141853600(*(uint32_u *)(v21 + 156), v20);

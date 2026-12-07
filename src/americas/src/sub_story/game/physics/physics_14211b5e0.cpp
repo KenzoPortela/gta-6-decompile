@@ -21,7 +21,7 @@ float class_14667f3f0::vf6(struct s_140001140_32 *a2, struct s_140001140_32 *a3)
     v7 = *(uint128_u *)(((char *)((void *)this)) + 148);
     v8 = *(uint128_u *)(((char *)((void *)this)) + 152);
     v9 = this->f0xa8_32;
-    if (a3 != NULL) {
+    if (__builtin_expect(!!(a3 != NULL), 0)) {
         v10 = (void *)a3->f0x8_64;
         ((uint64_t (*)(FD_ANYARGS))sub_14512ae40)(v3, v1, v10, 0,   &v11);
         ((uint64_t (*)(FD_ANYARGS))sub_14512ae40)(v3, v1, v10, 1,   &v12);

@@ -45,7 +45,7 @@ uint64_t sub_1415dbde0(struct class_1462fd480 *a1, uint16_t a2)
 
     if (a2 != 0xffff) {
         v1 = a2 | (((uint32_t (*)(FD_ANYARGS))a1->vt->vf122)(a1)   << 16);
-        if ((uint8_t)((struct class_1462fd480 *)(a1))->vf97(v1)   == 0) {
+        if (__builtin_expect(!!((uint8_t)((struct class_1462fd480 *)(a1))->vf97(v1)   == 0), 1)) {
             return ((uint64_t)(sub_1415dbea0(a1, sub_14013d470(v1))));
         }
     }
@@ -61,7 +61,7 @@ uint64_t sub_1415dbe40(struct class_1462fd480 *a1, struct s_1415dbe40_1 *a2)
     sub_1404610e0(&local_1c, a2->f0x10008_64);
     v1 = local_1c;
     v2 = class_1462fd480__vf96(a1, v1);
-    if ((uint8_t)v2 != 0) {
+    if (__builtin_expect(!!((uint8_t)v2 != 0), 0)) {
         return sub_141641ef0(((struct s_14019c380_0 *)(a2->f0x10028_64)), a1, v1, 0);
     }
     return (v2 & 0xffffffffffffff00) | 1;

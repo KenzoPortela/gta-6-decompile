@@ -9,7 +9,7 @@ void *class_1462eb320::vf1(uint64_t a2)
     void *v1;
 
     v1 = (void *)sub_142e86550(this->f0x8_32);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         return v1;
     }
     return ((void *)(VCALL(v1, 1)(v1, a2)));

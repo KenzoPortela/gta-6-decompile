@@ -12,7 +12,7 @@ void sub_142004c60(void *a1, uint32_t a2, struct s_142004c60_2 *a3, struct s_142
     v256_t v3;
     uint128_t v4, v5;
 
-    if (a3->f0x190_32 == 0) {
+    if (__builtin_expect(!!(a3->f0x190_32 == 0), 1)) {
         return;
     }
     if (*(uint8_t *)(sub_1407f4380(a1, a2) + 32) != 1) {

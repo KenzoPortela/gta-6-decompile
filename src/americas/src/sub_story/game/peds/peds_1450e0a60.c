@@ -15,7 +15,7 @@ void sub_1450e0a60(struct s_1450e0a60_0 *a1, uint8_t a2)
     int64_t v9;
     struct s_1450e0a60_32 *v11, *v12;
 
-    if (a2 == 0) {
+    if (__builtin_expect(!!(a2 == 0), 1)) {
         v1 = a1->f0x18_32;
     } else {
         v2 = a1->f0x18_32;
@@ -46,14 +46,14 @@ void sub_1450e0a60(struct s_1450e0a60_0 *a1, uint8_t a2)
                                 v4 = v9 - 1;
                             }
                         }
-                        if (v5 == NULL) {
+                        if (__builtin_expect(!!(v5 == NULL), 1)) {
                             v1 = v6;
                             goto break_b2;
                         }
                     }
                 }
                 v4 = v4 + 1;
-                if ((uint32_t)v2 == v4) {
+                if (__builtin_expect(!!((uint32_t)v2 == v4), 1)) {
                     v1 = v2;
                     break;
                 }
@@ -63,7 +63,7 @@ void sub_1450e0a60(struct s_1450e0a60_0 *a1, uint8_t a2)
         }
     }
 break_b2:
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v10 = 0;
         for (;;) {
             v11 = *(ptr_u *)(a1->f0x10_64 + (v10 << 3));

@@ -10,7 +10,7 @@
 uint64_t sub_1400c8100(struct s_1400c8100_0 *a1)
 {
     void *v1;
-    uint8_t v2;
+    int8_t v2;
     struct s_1400c8100_32 *v3;
 
     if ((a1->f0x90_8 & 1) == 0) {

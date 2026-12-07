@@ -38,8 +38,8 @@ void sub_142effba0(struct s_142effba0_0 *a1)
     uint64_t local_48;
 
     v1 = a1->f0x20_32;
-    v2 = (void *)a1->f0x28_64;
     v3 = v1 << 4;
+    v2 = (void *)a1->f0x28_64;
     if (v3 == 0) {
         v4 = 0;
     } else {
@@ -83,8 +83,8 @@ void sub_142effba0(struct s_142effba0_0 *a1)
         } while (v9 != v8);
     }
     v13 = a1->f0x30_32;
-    v14 = (void *)a1->f0x38_64;
     v15 = v13 << 4;
+    v14 = (void *)a1->f0x38_64;
     if (v15 == 0) {
         v16 = 0;
     } else {
@@ -128,8 +128,8 @@ void sub_142effba0(struct s_142effba0_0 *a1)
         } while (v21 != v20);
     }
     v25 = a1->f0x40_32;
-    v26 = (void *)a1->f0x48_64;
     v27 = v25 << 4;
+    v26 = (void *)a1->f0x48_64;
     if (v27 == 0) {
         v28 = 0;
     } else {
@@ -863,8 +863,8 @@ void sub_142f00ab0(struct s_142f00ab0_0 *a1)
     struct s_142f00c60_0 *v14;
 
     v1 = a1->f0x0_32;
-    v2 = (void *)a1->f0x8_64;
     v3 = v1 << 4;
+    v2 = (void *)a1->f0x8_64;
     if (v3 == 0) {
         v4 = 0;
     } else {

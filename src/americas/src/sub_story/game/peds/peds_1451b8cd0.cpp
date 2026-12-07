@@ -30,7 +30,7 @@ int8_t class_1466508f0::vf19(uint128_t a2)
 
 void sub_1451b8d40(struct s_1451b8d40_0 *a1)
 {
-    if (a1->f0x370_64 != 0) {
+    if (__builtin_expect(!!(a1->f0x370_64 != 0), 0)) {
         sub_1402f0750(((struct class_14633aab0 *)(a1->f0x2d0_64)), 0x83abd4d9);
         sub_1402f0770(((struct class_14633aab0 *)(a1->f0x2d0_64)), 0xcea0cb3f, ((struct s_140034e90_1 *)(a1->f0x370_64))); return;
     }

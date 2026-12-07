@@ -24,7 +24,7 @@ void sub_14186bc80(void *a1)
 
 void sub_14186bc90(struct s_14186bc90_0 *a1)
 {
-    uint16_t v1;
+    int16_t v1;
     uint64_t v2, v3;
     void *v4;
     uint32_t v5;
@@ -37,8 +37,8 @@ void sub_14186bc90(struct s_14186bc90_0 *a1)
     v3 = (uint64_t)v1 + 1;
     do {
         if ((uint8_t)sub_143c61ce0(a1->f0x0_64 + v2) == 0) {
-            v4 = (void *)a1->f0x0_64;
             v5 = a1->f0x8_32 - 1;
+            v4 = (void *)a1->f0x0_64;
             a1->f0x8_16 = v5;
             *(v256_u *)(v4 + (((uint32_t)(v3 - 2) & 0xffff) << 5)) = *(v256_u *)(v4 + ((v5 & 0xffff) << 5));
         }

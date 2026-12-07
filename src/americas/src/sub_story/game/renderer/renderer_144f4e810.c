@@ -20,7 +20,7 @@ void sub_144f4e810(struct s_144f4e810_0 *a1, struct s_144f4e810_1 *a2)
         v3 = (uint64_t)a1 + v2 + 5400;
         v4 = *(uint8_t *)v3;
         *(uint8_t *)v3 = v4 - 1;
-        if (v4 == 1) {
+        if (__builtin_expect(!!(v4 == 1), 0)) {
             a1->f0x1698_64 = a1->f0x1698_64 & ~((uint64_t)1 << ((uint8_t)v2 & 0x3f));
         }
     continue_b2:

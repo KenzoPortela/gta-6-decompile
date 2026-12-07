@@ -50,7 +50,7 @@ void sub_141e03380(void)
                     v15 = (uint8_t)v13 & 0x7f;
                     for (;;) {
                         v16 = *(uint32_u *)&g_149251b08;
-                        if (v16 != 0) {
+                        if (__builtin_expect(!!(v16 != 0), 1)) {
                             v17 = *(ptr_u *)&g_149251b10;
                             v18 = v16 - 1;
                             v19 = v18 & v14;
@@ -72,7 +72,7 @@ void sub_141e03380(void)
                                         }
                                         v29 = v27;
                                         do {
-                                            if (!sub_overflow_s8(0, *(uint8_t *)(v17 + (uint64_t)(v29 >> 4) * 400 + (v29 & 0xf)))) {
+                                            if (__builtin_expect(!!(!sub_overflow_s8(0, *(uint8_t *)(v17 + (uint64_t)(v29 >> 4) * 400 + (v29 & 0xf)))), 1)) {
                                                 v28 = v29;
                                                 goto break_b15;
                                             }

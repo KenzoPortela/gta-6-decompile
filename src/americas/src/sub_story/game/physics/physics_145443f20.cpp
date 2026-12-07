@@ -10,7 +10,7 @@ void *class_1462fd480::vf89(uint64_t a2, void *a3, int32_t a4)
 
     class_1462fd480__vf90(((uint64_t)((struct class_1462fd480 *)__noarg)), __noarg, a3, (uint32_t)a4);
     v1 = (void *)strrchr(a3, 47);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v2 = ((char *)(v1)) + 1;
         return memmove(a3, v2, strlen(v2) + 1);
     }

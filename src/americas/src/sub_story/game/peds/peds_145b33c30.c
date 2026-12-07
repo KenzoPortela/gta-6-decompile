@@ -98,7 +98,7 @@ void sub_145b33db0(struct s_145b33db0_0 *a1, uint32_t a2)
     }
     v4 = (struct s_145b33db0_35 *)a1->f0x0_64;
     v5 = *(uint32_u *)&local_98[8];
-    if (v5 == (uint32_t)sub_144e05fa0(v2->f0x8_64)) {
+    if (__builtin_expect(!!(v5 == (uint32_t)sub_144e05fa0(v2->f0x8_64)), 0)) {
         v6 = 0;
     } else {
         v7 = VCALL(v2, 30)(v2, v5);

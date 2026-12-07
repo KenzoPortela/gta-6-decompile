@@ -20,7 +20,7 @@ int32_t sub_145f01240(struct s_145f01240_0 *a1, struct s_145f01240_1 *a2, void *
     }
     v1 = (void *)a1->f0x38_64;
     v2 = ((uint32_t (*)(FD_ANYARGS))VCALL(v1, 9))(v1, a2->f0x10_32);
-    if ((int32_t)a2->f0x10_32 >= 5) {
+    if (__builtin_expect(!!((int32_t)a2->f0x10_32 >= 5), 0)) {
         v3 = (struct s_145f01240_32 *)a2->f0x20_64;
         v4 = VCALL(v3, 4)(v3);
         v5 = sub_1406fedb0((uint32_t)v4);
@@ -36,7 +36,7 @@ int32_t sub_145f01240(struct s_145f01240_0 *a1, struct s_145f01240_1 *a2, void *
         L_b32:
             v10 = (struct s_145f01240_32 *)a2->f0x20_64;
             v11 = ((uint32_t (*)(FD_ANYARGS))VCALL(v10, 4))(v10);
-            if (v11 > 200) {
+            if (__builtin_expect(!!(v11 > 200), 1)) {
                 if (v11 == 201) {
                     if (*(uint8_t *)&g_14999ac01 != 0) {
                         v12 = 0x1200000;
@@ -93,7 +93,7 @@ L_b3:
         return 0xc00000;
     }
     v29 = v2 - 3;
-    if (v29 > 9) {
+    if (__builtin_expect(!!(v29 > 9), 0)) {
         local_3c = 0x800000;
         v30 = v28 & 0xffffffb7;
         v31 = 0x800000;
@@ -175,7 +175,7 @@ L_b3:
         v39 = v_add32x4(v_shuffle32x4(v38, v38, 0, 2, 4, 6), v_shuffle32x4(v38, v38, 1, 3, 5, 7));
         return ((uint32_t)v_add32x4(v_shuffle32x4(v39, v39, 0, 2, 4, 6), v_shuffle32x4(v39, v39, 1, 3, 5, 7)) | (((uint32_t)v30 << 10) & 0x40000)) + v35;
     }
-    if (((uint8_t)~(uint32_t)v30 & 0xc) != 0) {
+    if (__builtin_expect(!!(((uint8_t)~(uint32_t)v30 & 0xc) != 0), 0)) {
         v40 = v31 + ((v30 >> 3) & 1);
     } else {
         v40 = v31 + 512;

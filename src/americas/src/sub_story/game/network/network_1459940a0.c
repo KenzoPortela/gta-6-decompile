@@ -50,10 +50,10 @@ void sub_1459940e0(void)
         *(uint32_u *)&g_149a54ee4 = v1 + 1;
         *(uint32_u *)v3 = 0x27090002;
     }
-    if ((uint32_t)sub_141cc2b70(0x27090002) != -1) {
+    if (__builtin_expect(!!((uint32_t)sub_141cc2b70(0x27090002) != -1), 0)) {
         return;
     }
-    if (*(uint32_u *)&g_149a54c54 == *(uint32_u *)&g_149a54c50 * 1392 / 100) {
+    if (__builtin_expect(!!(*(uint32_u *)&g_149a54c54 == *(uint32_u *)&g_149a54c50 * 1392 / 100), 0)) {
         sub_1457d1ec0(&g_146cb48d0, 1, 896, 0x21d2e041); return;
     }
     sub_1459941f0(local_20, &local_24);

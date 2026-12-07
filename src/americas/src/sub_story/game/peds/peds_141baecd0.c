@@ -40,10 +40,10 @@ int8_t sub_141baecd0(struct s_141baecd0_0 *a1, struct s_141baecd0_1 *a2)
             return v3;
         }
     }
-    if (a1->f0x107_8 != 1) {
+    if (__builtin_expect(!!(a1->f0x107_8 != 1), 0)) {
         return 0;
     }
-    if ((uint8_t)sub_141baef10(a1, a2) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_141baef10(a1, a2) == 0), 1)) {
         return 0;
     }
     local_58 = *(uint128_t *)((void *)a2 + 112);
@@ -83,8 +83,8 @@ int8_t sub_141baecd0(struct s_141baecd0_0 *a1, struct s_141baecd0_1 *a2)
     if (v14 == 0x1ffff) {
         return 0;
     }
-    v15 = *(ptr_u *)&g_14abb6918;
     v16 = v14 & 0x1ffff;
+    v15 = *(ptr_u *)&g_14abb6918;
     v17 = *(uint32_u *)(v15->f0x28_64 + ((uint64_t)v16 << 2));
     if ((~v17 & v15->f0x30_32) != 0) {
         return 0;

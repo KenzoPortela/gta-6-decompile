@@ -8,7 +8,7 @@ void sub_1418ed5f0(struct s_1418ed5f0_0 *a1, uint64_t a2)
 {
     uint64_t v1;
 
-    if (a2 - 1 > 0x333333333333332) {
+    if (__builtin_expect(!!(a2 - 1 > 0x333333333333332), 0)) {
         *(uint128_u *)a1 = 0;
         return;
     }

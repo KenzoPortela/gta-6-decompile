@@ -11,7 +11,7 @@ int8_t class_1461d94a0::vf7()
     uint64_t v3;
 
     v1 = (void *)sub_14506c3d0(*(uint32_u *)(this->f0x3e8_64 + 156));
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = 255;
     } else {
         v3 = VCALL(v1, 24)(v1);

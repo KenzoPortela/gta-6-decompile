@@ -10,7 +10,7 @@ void sub_142119b60(struct s_142119b60_0 *a1, uint32_t a2, uint32_t a3)
     uint64_t v3, v4, v5, v7;
 
     v1 = (void *)a1->f0x0_64;
-    if (a2 == 0) {
+    if (__builtin_expect(!!(a2 == 0), 0)) {
         v2 = NULL;
         v3 = 0;
     } else {

@@ -7,10 +7,10 @@
 void class_14647fb50::vf2()
 {
     uint64_t v1, v6, v8, v9, v10;
-    uint32_t v2, v3, v14;
+    int32_t v2, v3, v14;
     void *v4, *v5, *v7, *v11, *v12, *v13;
 
-    if (this->f0xfc_32 == 0) {
+    if (__builtin_expect(!!(this->f0xfc_32 == 0), 1)) {
         return;
     }
     v1 = 0;

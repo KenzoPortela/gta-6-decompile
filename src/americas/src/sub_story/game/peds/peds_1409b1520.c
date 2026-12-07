@@ -10,7 +10,7 @@ int32_t sub_1409b1520(uint32_t a1)
     uint32_t v2;
 
     v1 = (struct s_1409b1520_32 *)sub_140f4bce0(a1);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = 0;
     } else {
         v2 = v1->f0x2b0_32;

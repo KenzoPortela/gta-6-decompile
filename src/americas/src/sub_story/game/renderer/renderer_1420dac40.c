@@ -26,7 +26,7 @@ void sub_1420dac40(struct class_146521cc0 *a1)
 
     v1 = (void *)a1 + 284;
     v2 = (struct s_1420dac40_32 *)sub_144da31b0(v1);
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 0)) {
         __unknown("unlifted vcvtph2ps",   v2->f0x6a_16,   &v3);
         if (!(as_f32((uint32_t)v3) > 0.0f)) {
             v4 = 0;
@@ -41,7 +41,7 @@ void sub_1420dac40(struct class_146521cc0 *a1)
                 v4 = 0;
             } else {
                 v9 = *(ptr_u *)(*(uint64_u *)&g_14ab73aa0 + (uint64_t)v7->f0x7e_8 * 0x8ad0 + 0x8ac0);
-                if (v9 == NULL) {
+                if (__builtin_expect(!!(v9 == NULL), 1)) {
                     v5 = as_f32((uint32_t)v3);
                     v6 = NULL;
                     v4 = 0;
@@ -65,7 +65,7 @@ void sub_1420dac40(struct class_146521cc0 *a1)
     }
     v10 = (void *)a1 + 348;
     v11 = (struct s_1420dac40_34 *)sub_144da31b0(v10);
-    if (v11 != NULL) {
+    if (__builtin_expect(!!(v11 != NULL), 0)) {
         __unknown("unlifted vcvtph2ps",   v11->f0x6a_16,   &v12);
         if (as_f32((uint32_t)v12) > v5) {
             v13 = (struct s_1420dac40_38 *)sub_144da31b0(v10);
@@ -91,7 +91,7 @@ void sub_1420dac40(struct class_146521cc0 *a1)
     }
     v17 = (void *)a1 + 412;
     v18 = (struct s_1420dac40_35 *)sub_144da31b0(v17);
-    if (v18 != NULL) {
+    if (__builtin_expect(!!(v18 != NULL), 0)) {
         __unknown("unlifted vcvtph2ps",   v18->f0x6a_16,   &v19);
         if (as_f32((uint32_t)v19) > v5) {
             v20 = (struct s_1420dac40_39 *)sub_144da31b0(v17);
@@ -117,7 +117,7 @@ void sub_1420dac40(struct class_146521cc0 *a1)
     }
     v24 = (void *)a1 + 476;
     v25 = (struct s_1420dac40_36 *)sub_144da31b0(v24);
-    if (v25 != NULL) {
+    if (__builtin_expect(!!(v25 != NULL), 0)) {
         __unknown("unlifted vcvtph2ps",   v25->f0x6a_16,   &v26);
         if (as_f32((uint32_t)v26) > v5) {
             v27 = (struct s_1420dac40_40 *)sub_144da31b0(v24);

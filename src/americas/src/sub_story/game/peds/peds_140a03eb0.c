@@ -23,7 +23,7 @@ void sub_140a03eb0(struct s_140a03eb0_0 *a1, struct s_140a03eb0_1 *a2)
         v3 = (void *)a1->f0x30_64;
         v4 = (uint32_t)v1 << 6;
         v5 = (void *)sub_144d9c140(16, v4);
-        if (v2 != 0) {
+        if (__builtin_expect(!!(v2 != 0), 0)) {
             memcpy(v5, v3, (uint32_t)v2 << 6);
         }
         if (v2 != v1) {
@@ -38,7 +38,7 @@ void sub_140a03eb0(struct s_140a03eb0_0 *a1, struct s_140a03eb0_1 *a2)
                 v8 = v8 - 64;
             } while (v8 != 0);
         }
-        if (v3 != NULL) {
+        if (__builtin_expect(!!(v3 != NULL), 0)) {
             sub_144d9c130(v3);
         }
         a1->f0x3a_16 = v1;
@@ -47,9 +47,9 @@ void sub_140a03eb0(struct s_140a03eb0_0 *a1, struct s_140a03eb0_1 *a2)
     v9 = 0;
     v10 = v1;
     do {
-        v11 = a1->f0x38_16;
         v12 = (void *)a2->f0x20_64;
         v13 = (void *)a1->f0x30_64;
+        v11 = a1->f0x38_16;
         a1->f0x38_16 = v11 + 1;
         v14 = v12 + v9;
         v15 = *(v256_u *)v14;

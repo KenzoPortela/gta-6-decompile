@@ -15,7 +15,7 @@ void sub_1421500f0(struct s_144781ee0_0 *a1, struct s_1421500f0_1 *a2, uint32_t 
     v2 = (struct s_140b24c20_0 *)a2->f0x40_64;
     local_c = 0;
     if (v2 != NULL) {
-        if ((uint8_t)sub_1408b8a30(a1, a3, v1, &local_c) != 0) {
+        if (__builtin_expect(!!((uint8_t)sub_1408b8a30(a1, a3, v1, &local_c) != 0), 0)) {
             sub_140b24c20(v2, local_c); return;
         }
     }

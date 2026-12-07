@@ -22,7 +22,13 @@ void sub_1430d8ba0(struct s_1430d8ba0_0 *a1, struct s_1430d8ba0_1 *a2)
         v2 = v1->f0x60_64;
     } else {
         v3 = a2->f0x0_64;
-        if (v3 == 0) {
+        if (!(v3 == 0)) {
+            ((fn_t)a2->f0x10_64)(((uint64_t)v1 + 15) & 0xfffffffffffffff0, v3);
+            v1->f0x50_64 = a2->f0x8_64;
+            v1->f0x58_64 = a2->f0x10_64;
+            v2 = a2->f0x18_64;
+            v1->f0x60_64 = v2;
+        } else {
             v4 = a2->f0x8_64;
             if (v4 == 0) {
                 *(uint128_u *)&v1->f0x50_64 = 0;
@@ -33,15 +39,9 @@ void sub_1430d8ba0(struct s_1430d8ba0_0 *a1, struct s_1430d8ba0_1 *a2)
             }
             v1->f0x60_64 = 0;
             v2 = 0;
-        } else {
-            ((fn_t)a2->f0x10_64)(((uint64_t)v1 + 15) & 0xfffffffffffffff0, v3);
-            v1->f0x50_64 = a2->f0x8_64;
-            v1->f0x58_64 = a2->f0x10_64;
-            v2 = a2->f0x18_64;
-            v1->f0x60_64 = v2;
         }
         v5 = (struct s_1430d8ba0_32 *)a1->f0x130_64;
-        if (v5 != v1) {
+        if (__builtin_expect(!!(v5 != v1), 0)) {
             a1->f0x130_64 = (uint64_t)v1;
             if (v5 == NULL) {
                 return;

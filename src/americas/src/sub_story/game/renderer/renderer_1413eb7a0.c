@@ -29,7 +29,7 @@ int32_t sub_1413eb800(void *a1)
 
     v1 = (struct s_1413eb800_32 *)sub_1453d8fe0(a1, 0);
     v2 = (struct s_1413eb800_33 *)((uint64_t (*)(FD_ANYARGS))sub_1453d8fd0)(a1, 0);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v3 = 3;
     } else {
         v3 = (uint32_t)v1->f0x10_16 + 3;

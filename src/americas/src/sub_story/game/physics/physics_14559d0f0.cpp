@@ -26,7 +26,7 @@ void class_1466793d0::vf2(struct s_140004ce0_1 *a2)
     int32_t v17;
 
     v1 = a2->f0x8_32;
-    if (v1 == 0x10005) {
+    if (__builtin_expect(!!(v1 == 0x10005), 0)) {
         v2 = (struct s_14559d0f0_33 *)this->f0x8_64;
         v3 = this->f0x30_64;
         v4 = this->f0x40_32;
@@ -55,7 +55,7 @@ void class_1466793d0::vf2(struct s_140004ce0_1 *a2)
         v14 = this->f0x58_32;
         if (v13 == (uint64_t)sub_144f9e650) {
             v15 = (struct s_14559d0f0_35 *)v12->f0x40_64;
-            if (v15 == NULL) {
+            if (__builtin_expect(!!(v15 == NULL), 0)) {
                 v16 = 0;
                 sub_144f9e6d0(((struct s_140034d40_0 *)(v5->f0x10_64)), v14, v16);
                 v17 = a2->f0x8_32;
@@ -84,7 +84,7 @@ void class_1466793d0::vf2(struct s_140004ce0_1 *a2)
         if (v17 == 16777216 || v17 == 16777218) {
             sub_144ea36a0(((struct class_146675d60 *)(this))); return;
         }
-        if (v17 != 851994) {
+        if (__builtin_expect(!!(v17 != 851994), 1)) {
             return;
         }
     } else if (v17 != 786458) {

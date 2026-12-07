@@ -15,7 +15,7 @@ int8_t sub_141ffa370(struct s_141ffa370_0 *a1, void *a2)
     uint128_t local_48;
 
     v1 = a1->f0x4c_32;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = (void *)a1->f0x50_64;
         v3 = (uint64_t)v1 << 2;
         v4 = 0;
@@ -34,7 +34,7 @@ int8_t sub_141ffa370(struct s_141ffa370_0 *a1, void *a2)
         } while (v3 != v4);
     }
     v6 = a1->f0x3c_32;
-    if (v6 == 0) {
+    if (__builtin_expect(!!(v6 == 0), 1)) {
         return 1;
     }
     v7 = (void *)a1->f0x40_64;

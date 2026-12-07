@@ -105,7 +105,7 @@ void sub_141c73b70(struct s_141c73b70_0 *a1, struct s_141c73b70_1 *a2, uint32_t 
         if (a1->f0x30_32 != 0) {
             v26 = (void *)(v14 + 32);
             v27 = *(uint16_u *)v26;
-            if (v27 == *(uint16_u *)(v14 + 34)) {
+            if (__builtin_expect(!!(v27 == *(uint16_u *)(v14 + 34)), 0)) {
                 sub_141c741f0(v15, (uint64_t)v27 + 16, v27);
                 v28 = *(uint16_u *)v26;
             } else {
@@ -129,7 +129,7 @@ void sub_141c73b70(struct s_141c73b70_0 *a1, struct s_141c73b70_1 *a2, uint32_t 
         if (a1->f0x40_32 != 0) {
             v33 = (void *)(v14 + 32);
             v34 = *(uint16_u *)v33;
-            if (v34 == *(uint16_u *)(v14 + 34)) {
+            if (__builtin_expect(!!(v34 == *(uint16_u *)(v14 + 34)), 0)) {
                 sub_141c741f0(v15, (uint64_t)v34 + 16, v34);
                 v35 = *(uint16_u *)v33;
             } else {
@@ -220,7 +220,7 @@ void sub_141c73f60(struct s_141c73f60_0 *a1, int32_t a2, uint32_t a3)
     v1 = (void *)a1->f0x0_64;
     v2 = (void *)sub_144d9c140(8, (int64_t)a2 << 3);
     memcpy(v2, v1, (uint64_t)a3 << 3);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_144d9c130(v1);
     }
     a1->f0xa_16 = a2;
@@ -254,7 +254,7 @@ void sub_141c74010(struct s_141c74010_0 *a1, void *a2)
 
     for (;;) {
         v1 = *(uint32_u *)&g_149165aa0;
-        if (v1 == 0) {
+        if (__builtin_expect(!!(v1 == 0), 0)) {
             v2 = 0;
         } else {
             v3 = *(uint32_u *)a2;
@@ -275,8 +275,8 @@ void sub_141c74010(struct s_141c74010_0 *a1, void *a2)
                     do {
                         v16 = ctz32(v15);
                         if (*(uint32_u *)(v14 + (uint64_t)v16 * 24) != v3) goto continue_141c7411e;
-                        v17 = v1 << 4;
                         v18 = v16 | (v10 << 4);
+                        v17 = v1 << 4;
                         if (v18 == v17) {
                             v19 = v17;
                         } else {
@@ -355,7 +355,7 @@ void sub_141c741f0(struct s_141c741f0_0 *a1, uint32_t a2, uint32_t a3)
     v3 = (v1 << 4) + (v1 << 5);
     v4 = (void *)sub_144d9c140(8, v3);
     v5 = a3;
-    if (a3 != 0) {
+    if (__builtin_expect(!!(a3 != 0), 0)) {
         v6 = v4;
         v7 = v2 + 40;
         v8 = (v5 << 4) + (v5 << 5);

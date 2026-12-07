@@ -19,8 +19,8 @@ void sub_1413f50f0(struct s_1413f50f0_0 *a1, uint8_t a2, uint8_t a3, uint8_t a4,
     v1 = (struct s_1413f50f0_34 *)a5;
     v2 = (struct s_1413f50f0_32 *)a1->f0x10_64;
     v3 = a2;
-    v1->f0xf00_32 = v2->f0x6e_16;
     v4 = (void *)v2->f0x18_64;
+    v1->f0xf00_32 = v2->f0x6e_16;
     v5 = sub_1413f53b0(v2, *(uint32_u *)(v4 + (v3 << 6) + 52));
     v6 = v2->f0x20_16;
     v7 = v2->f0x30_16;
@@ -65,7 +65,7 @@ void sub_1413f50f0(struct s_1413f50f0_0 *a1, uint8_t a2, uint8_t a3, uint8_t a4,
         v17 = 0;
         memset((void *)v1 + 2048, v16 <= v17 ? v16 : 0, 512); return;
     }
-    if (v15->f0x20_8 == 1 && v15->f0x21_8 != 1) {
+    if (__builtin_expect(!!(v15->f0x20_8 == 1 && v15->f0x21_8 != 1), 0)) {
         v18 = v15->f0x14_32;
         v19 = (void *)v15->f0x18_64;
         v20 = *(ptr_u *)&g_14ab83ec0;

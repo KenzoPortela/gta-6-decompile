@@ -7,7 +7,7 @@ void sub_1455e2ebc(uint64_t a1, uint32_t a2)
 {
     uint64_t v1, v7;
     struct s_1455e2ebc_34 *v2, *v3;
-    int32_t v4, v6, v8;
+    uint32_t v4, v6, v8;
     void *v5;
 
     if (a2 != 3 && a2 != 0) {

@@ -25,7 +25,7 @@ struct class_1461a5260 *class_1461a5260::ctor(struct s_140148d10_103 *a2)
 {
     this->vt = ((struct class_1461a5260_vtbl *)((void *)&g_1461a4f80));
     this->f0x8_64 = (uint64_t)a2;
-    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
         sub_1455db994();
     }
     if (*(uint64_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5192) == 0) {

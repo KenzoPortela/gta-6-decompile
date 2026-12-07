@@ -19,8 +19,8 @@ void sub_144806480(struct s_144806480_0 *a1, uint32_t a2, void *a3, void *a4)
     *(uint128_t *)local_48 = *(uint128_t *)a3;
     *(uint128_t *)&local_48[16] = *(uint128_t *)a4;
     *(v256_u *)(a1->f0x1c0_64 + v4) = *(v256_u *)local_48;
-    *(uint128_t *)local_48 = *(uint128_t *)a3;
     *(uint128_t *)&local_48[16] = *(uint128_t *)a4;
+    *(uint128_t *)local_48 = *(uint128_t *)a3;
     *(v256_u *)(a1->f0x1d0_64 + v4) = *(v256_u *)local_48;
     return;
 }

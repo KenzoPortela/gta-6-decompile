@@ -9,13 +9,13 @@ void sub_144fc69b0(struct s_144fc69b0_0 *a1, struct s_144fc69b0_1 *a2, uint8_t a
 {
     uint8_t v1;
 
-    if (a1->f0x12680_64 != (uint64_t)a2 || a1->f0x12688_8 != a4) {
+    if (__builtin_expect(!!(a1->f0x12680_64 != (uint64_t)a2 || a1->f0x12688_8 != a4), 0)) {
         a1->f0x12680_64 = (uint64_t)a2;
         a1->f0x12688_8 = a4;
         a1->f0x12522_8 = a1->f0x12522_8 | 0x40;
         sub_140119df0(a1, a3);
     }
-    if (a1->f0x1237b_8 == 0) {
+    if (__builtin_expect(!!(a1->f0x1237b_8 == 0), 0)) {
         a1->f0x1237b_8 = 1;
         a1->f0x12524_8 = a1->f0x12524_8 | 1;
     }

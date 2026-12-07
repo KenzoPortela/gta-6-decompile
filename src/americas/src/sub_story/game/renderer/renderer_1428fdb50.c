@@ -11,8 +11,8 @@ void sub_1428fdb50(void *a1, void *a2, void *a3)
     uint128_t local_28;
     uint128_t local_18;
 
-    v1 = *(uint128_t *)a1;
     local_28 = *(uint128_t *)a2;
+    v1 = *(uint128_t *)a1;
     local_18 = v1;
     sub_1428fdb80(&local_18, &local_28, a3);
     return;
@@ -29,8 +29,8 @@ void sub_1428fdb80(void *a1, void *a2, void *a3)
     uint128_t local_b8;
     uint128_t local_a8;
 
-    v1 = *(uint128_t *)a1;
     v2 = *(uint128_t *)a2;
+    v1 = *(uint128_t *)a1;
     v3 = (void *)g_14a94bbb0 + (int64_t)*(int32_u *)&g_14a210d10 * 1840;
     *(uint128_t *)&local_198[32] = v_shuffle32x4(v1, v1, 0, 1, 6, 4);
     v4 = v_shuffle32x4(v1, v2, 4, 1, 2, 3);

@@ -14,7 +14,7 @@ void sub_141aafb00(struct s_141aafb00_0 *a1, void *a2)
     uint64_t v5, v7, v28, v36;
     struct s_141aafb00_33 *v20;
     struct s_141aafb00_35 *v21;
-    uint16_t v26, v27;
+    int16_t v26, v27;
 
     v1 = a1->f0x0_32;
     if (v1 == 0) {

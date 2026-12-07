@@ -89,7 +89,7 @@ void sub_1444ba8d0(void *a1, struct s_1443c69c0_2 *a2, struct s_1444ba8d0_2 *a3,
         v24 = *(ptr_u *)(v4->f0x0_64 + (v20 << 3));
         if (v24 == NULL) goto continue_b27;
         v25 = *(uint32_u *)v18;
-        if (v25 == 1) {
+        if (__builtin_expect(!!(v25 == 1), 0)) {
             v26 = v24->f0x16_16;
             if (v26 != 0) {
                 v27 = v26;
@@ -103,8 +103,8 @@ void sub_1444ba8d0(void *a1, struct s_1443c69c0_2 *a2, struct s_1444ba8d0_2 *a3,
             if (((v24->f0x14_16 != 0 ? 0 : ((v29 & 1) != 0 ? 0 : (uint32_t)v24->f0x30_8 << 7)) | ((uint32_t)v29 >> 1)) == 0) goto continue_b27;
         }
         if ((v21 & 1) == 0) {
-            v30 = (void *)a3->f0x0_64;
             v31 = (void *)a3->f0x8_64;
+            v30 = (void *)a3->f0x0_64;
             if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
                 sub_1455db994();
             }

@@ -181,7 +181,7 @@ uint64_t sub_14453c940(struct class_14662db50 *a1)
 
     v1 = *(uint32_u *)(sub_140007d70(((struct class_1465fb480 *)(a1->f0x40_64))) + 156);
     v2 = (struct s_14453c940_33 *)sub_144f80af0(v1);
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 0)) {
         return (uint64_t)v2;
     }
     v3 = v2->f0x914_f32;

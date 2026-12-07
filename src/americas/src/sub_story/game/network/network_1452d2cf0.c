@@ -27,7 +27,7 @@ uint64_t sub_1452d2cf0(struct s_1452d2cf0_0 *a1, void *a2, void *a3)
     *(float_u *)a3 = v9;
     v11 = sub_1404d8f90(a1, 1);
     v12 = v7 > 0 ? v7 - 1 : 59;
-    if (v12 == (uint32_t)v11) {
+    if (__builtin_expect(!!(v12 == (uint32_t)v11), 1)) {
         v13 = 0;
         return (v13 & 0xffffffffffffff00) | ((uint8_t)v13 & 1);
     }
@@ -39,7 +39,7 @@ uint64_t sub_1452d2cf0(struct s_1452d2cf0_0 *a1, void *a2, void *a3)
         v18 = v14 + (int64_t)(int32_t)v15 * 24;
         if (v10 - *(uint32_u *)(v18 + 20) > v16) break;
         v19 = *(float_u *)(v18 + 8);
-        if (v19 > as_f32((uint32_t)v17)) {
+        if (__builtin_expect(!!(v19 > as_f32((uint32_t)v17)), 0)) {
             *(float_u *)a3 = v19;
             *(uint32_u *)a2 = v15;
             v16 = *(uint32_u *)&g_1492d8478;

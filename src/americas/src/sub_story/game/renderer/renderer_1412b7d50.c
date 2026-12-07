@@ -25,12 +25,12 @@ int32_t sub_1412b7d80(struct s_1412b7d80_0 *a1, struct s_1412b7d80_1 *a2)
     } else if (a2 == NULL) {
         v1 = 1;
     } else {
-        if ((a2->f0x14_8 & 4) != 0) {
+        if (__builtin_expect(!!((a2->f0x14_8 & 4) != 0), 0)) {
             v2 = (void *)a2->f0x28_64;
         } else {
             v2 = (void *)a2 + 40;
         }
-        if ((a1->f0x14_8 & 4) != 0) {
+        if (__builtin_expect(!!((a1->f0x14_8 & 4) != 0), 0)) {
             v3 = (void *)a1->f0x28_64;
         } else {
             v3 = (void *)a1 + 40;

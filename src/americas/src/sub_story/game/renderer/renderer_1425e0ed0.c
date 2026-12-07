@@ -8,12 +8,12 @@ float sub_1425e0ed0(float a1)
     uint128_t v2;
     uint32_t v3;
 
-    if (a1 == 0.0f) {
+    if (__builtin_expect(!!(a1 == 0.0f), 0)) {
         return 0.0f;
     }
     if (a1 != 1.0f) {
         v1 = a1 * 20.0f;
-        if (1.0f > a1 + a1) {
+        if (__builtin_expect(!!(1.0f > a1 + a1), 0)) {
             v2 = exp2f(v1 + -10.0f);
             v3 = as_u32(as_f32((uint32_t)v2) * 0.5f);
         } else {

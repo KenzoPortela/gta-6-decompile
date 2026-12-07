@@ -13,7 +13,7 @@ void *sub_144f3aeb0(uint32_t a1)
     v1 = (struct s_144f3aeb0_32 *)sub_144f3aef0(a1);
     if (v1 != NULL) {
         v2 = v1->f0xa50_64;
-        if (v2 != 0) {
+        if (__builtin_expect(!!(v2 != 0), 0)) {
             return (void *)(v2 + 96);
         }
     }

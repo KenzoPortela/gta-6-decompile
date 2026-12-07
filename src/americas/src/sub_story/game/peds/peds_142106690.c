@@ -9,7 +9,7 @@
 uint64_t sub_142106690(struct class_1462e6510 *a1, void *a2)
 {
     uint64_t v1;
-    uint8_t v2;
+    int8_t v2;
 
     v1 = class_1462e6510__vf36(a1);
     v2 = *(uint8_t *)(v1 + *(uint8_t *)&g_14a952378 + 192);

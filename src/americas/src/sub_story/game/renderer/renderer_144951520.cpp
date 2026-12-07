@@ -104,8 +104,8 @@ struct class_1466a08d0 *class_1466a08d0::vf1()
         v1->f0x2c_8 = this->f0x2c_8;
     }
     v1->f0x2d_8 = this->f0x2d_8;
-    v9 = this->f0x2e_32;
     v1->f0x31_32 = this->f0x31_32;
+    v9 = this->f0x2e_32;
     v1->f0x2e_32 = v9;
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();

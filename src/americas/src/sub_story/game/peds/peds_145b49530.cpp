@@ -32,7 +32,7 @@ struct class_1466503a0 *class_1466503a0::class_1463ca1c0__deleting_dtor(uint32_t
     if (a2 != 0) {
         v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_14ab56668));
         sub_1455060a0(v1, this);
-        if (v1->f0x18_64 != 0) {
+        if (__builtin_expect(!!(v1->f0x18_64 != 0), 0)) {
             sub_140189080(v1, this);
         }
     }
@@ -49,17 +49,17 @@ void sub_145b49580(struct class_1466503a0 *a1)
 
     a1->f0xb50_64 = 0;
     v1 = (struct s_1437c09c0_0 *)a1->f0xb70_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_1437c09c0(v1);
         ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 64);
     }
     v2 = (struct s_144e510e0_0 *)a1->f0xb68_64;
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 0)) {
         sub_144e510e0(v2);
         ((void (*)(FD_ANYARGS))sub_144d9c130)(v2, 40);
     }
     v3 = (struct s_145b49580_32 *)a1->f0xb58_64;
-    if (v3 != NULL) {
+    if (__builtin_expect(!!(v3 != NULL), 0)) {
         v4 = atomic_add32((uint64_t)&v3->f0x10_32, 0xffffffff);
         if (v4 == 1) {
             VCALL(v3, 0)(v3, 1);
@@ -159,14 +159,14 @@ void sub_145b49a00(struct s_145b49a00_0 *a1)
 
     a1->f0xc4_32 = 0;
     v1 = a1->f0xc8_64;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         sub_144d9c130(v1);
     }
     a1->f0xc0_32 = 0;
     a1->f0xc8_64 = 0;
     ((struct class_146187b70 *)((struct class_146187b70 *)((uint64_t)a1 + 128)))->dtor_7();
     ((struct class_146187b70 *)((struct class_146187b70 *)((uint64_t)a1 + 64)))->dtor_7();
-    if (a1->f0x1a_16 != 0) {
+    if (__builtin_expect(!!(a1->f0x1a_16 != 0), 0)) {
         v2 = a1->f0x10_64;
         if (v2 != 0) {
             sub_144d9c130(v2);

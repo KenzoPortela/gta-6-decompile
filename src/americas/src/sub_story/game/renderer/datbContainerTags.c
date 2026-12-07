@@ -6,7 +6,7 @@
 
 uint64_t sub_144489440(uint64_t a1, struct s_144489440_1 *a2)
 {
-    uint32_t v1, v8;
+    int32_t v1, v8;
     void *v2, *v5, *v6;
     uint64_t v3, v4, v7;
 
@@ -43,9 +43,9 @@ uint64_t sub_144489440(uint64_t a1, struct s_144489440_1 *a2)
     case 4:
         v8 = a2->f0x20_32 << 5;
         a2->f0x28_32 = v8;
-        a2->f0x2c_16 = 0;
         v5 = (void *)a2->f0x8_64;
         v6 = (void *)a2->f0x10_64;
+        a2->f0x2c_16 = 0;
         v7 = v8;
         break;
     default:

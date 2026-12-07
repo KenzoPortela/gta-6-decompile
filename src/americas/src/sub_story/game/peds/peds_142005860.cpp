@@ -12,7 +12,7 @@ uint64_t class_1463d75f0::vf9()
     uint64_t v3, v4, v5;
 
     v1 = this->f0x1c_32;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 1)) {
         v2 = (void *)this->f0x20_64;
         v3 = ((uint64_t)v1 << 1) - 2;
         v4 = 0;

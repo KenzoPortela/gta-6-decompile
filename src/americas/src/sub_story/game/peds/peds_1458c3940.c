@@ -54,7 +54,7 @@ void sub_1458c3970(struct s_1458c3970_0 *a1, uint32_t a2)
             }
         }
     }
-    if ((uint8_t)a2 == 0) {
+    if (__builtin_expect(!!((uint8_t)a2 == 0), 0)) {
         a1->f0x2c_32 = a1->f0x2c_32 + 1;
     } else {
         a1->f0x28_8 = 1;

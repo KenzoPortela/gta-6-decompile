@@ -10,7 +10,7 @@ void sub_141ff1650(struct class_1463c0050 *a1)
 
     sub_144ecf9d0(a1);
     v1 = a1->f0x530_64;
-    if ((v1 >> 35) & 1) {
+    if (__builtin_expect(!!((v1 >> 35) & 1), 0)) {
         a1->f0x530_64 = v1 & 0xfffffff7ffffffff;
     }
     sub_144ecf9b0(); return;

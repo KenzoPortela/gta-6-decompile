@@ -180,7 +180,7 @@ void sub_145991cc0(struct s_145991cc0_0 *a1)
     *(uint64_u *)&local_1c8[24] = v29;
     *(uint128_u *)local_1c8 = v28;
     sub_140a53050(((struct s_14020d810_34 *)(v1->f0x50_64)), ((struct s_1401bd0b0_0 *)(((char *)((void *)a1)) + 408)), 0x310701d6, local_1c8, 1, 1);
-    if (*(uint8_t *)&g_148efebed == 1 && a1->f0x1c0_8 == 1) {
+    if (__builtin_expect(!!(*(uint8_t *)&g_148efebed == 1 && a1->f0x1c0_8 == 1), 0)) {
         local_2b0 = (uint64_t)sub_1430643e0;
         sub_144dd57c0(((struct s_1401850f0_32 *)(local_2a8)), a1, 0, &local_2b0, 8);
         *(ptr_u *)&local_2a8[24] = (void *)sub_145896050;
@@ -244,7 +244,7 @@ void *sub_145992540(struct s_145992540_0 *a1, uint32_t a2)
     struct class_146187b70 *v1;
 
     v1 = (struct class_146187b70 *)sub_1459051f0(((struct class_146187b70 *)(a1->f0x220_64)), ((struct class_146187b70 *)(a1->f0x228_64)), a2);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         return (void *)v1;
     }
     if (a2 != 2) {

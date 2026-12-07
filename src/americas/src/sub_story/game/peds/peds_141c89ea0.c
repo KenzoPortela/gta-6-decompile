@@ -13,7 +13,7 @@ uint64_t sub_141c89ea0(void *a1, uint32_t a2, uint32_t a3)
     uint32_t v2, v3;
     void *v4;
 
-    if (a2 == 0) {
+    if (__builtin_expect(!!(a2 == 0), 1)) {
         if (a3 == 0x1ffff) {
             *(uint32_u *)a1 = 0x11ca4541;
             return   (uint64_t)rax;

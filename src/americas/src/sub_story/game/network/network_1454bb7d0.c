@@ -29,7 +29,7 @@ void sub_1454bb7d0(uint64_t a1, struct s_1454bb7d0_1 *a2)
         v8 = (void *)v1->f0x0_64;
         if (((v8 == NULL) | ((~*(uint32_u *)(v1->f0x28_64 + (v6 << 2)) & v4) != 0)) != 0) goto continue_b2;
         v9 = v8 + v1->f0x8_32 * (uint32_t)v6;
-        if (sub_1407b2900(*(uint32_u *)(v9 + 44)) == a1) {
+        if (__builtin_expect(!!(sub_1407b2900(*(uint32_u *)(v9 + 44)) == a1), 0)) {
             v10 = v7 + 1;
             v11 = *(uint64_u *)(v9 + 8) & 0xfffffffffffffff0;
             a2->f0x800_32 = v10;

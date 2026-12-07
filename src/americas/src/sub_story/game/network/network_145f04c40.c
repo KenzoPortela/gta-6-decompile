@@ -15,13 +15,13 @@ void sub_145f04c40(struct s_145f04c40_0 *a1, void *a2, void *a3)
     a1->f0x4_32 = v1 + 1;
     v2 = (void *)a1 + (uint64_t)v1 * 12;
     v3 = v2 + 8;
-    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
         sub_1455db994();
     }
     v4 = *(uint8_t *)a3;
     *(uint32_u *)v3 = *(uint32_u *)a2;
     *(uint32_u *)(v2 + 12) = 0xf000;
-    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
         sub_1455db994();
     }
     *(uint8_t *)(v2 + 16) = v4;

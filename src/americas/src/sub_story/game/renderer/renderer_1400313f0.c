@@ -24,7 +24,7 @@ void sub_1400313f0(uint32_t a1, struct class_14646e990 *a2, uint32_t a3)
 
     v1 = (struct s_1400313f0_33 *)a2->vt->vf38(a2);
     v2 = *(uint8_t *)(v1->f0x10_64 + ((uint64_t)a3 << 4) + 11);
-    if ((v2 & 1) == 0) {
+    if (__builtin_expect(!!((v2 & 1) == 0), 0)) {
         if ((v2 & 0x70) == 80 || v1->f0x1c_32 <= a3) {
             v3 = NULL;
         } else {

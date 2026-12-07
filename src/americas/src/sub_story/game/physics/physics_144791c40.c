@@ -8,7 +8,7 @@ void sub_144791c40(struct s_144791c40_0 *a1, uint32_t a2)
 {
     uint128_t xmm4;
     struct s_144791c40_32 *v1, *v5, *v25, *v27;
-    uint32_t v2, v3, v26, v28, v29, v30;
+    int32_t v2, v3, v26, v28, v29, v30;
     uint64_t v4, v8, v13, v16, v17, v19, v21, v22, v31;
     void *v6, *v32, *v33;
     uint128_t v7, v11;
@@ -74,7 +74,7 @@ void sub_144791c40(struct s_144791c40_0 *a1, uint32_t a2)
         v13 = v13 + 8;
     } while (v8 != v13);
     if (v2 == 0) {
-        if (((v1 == NULL) | ((uint64_t)a1 + 16 == (uint64_t)v1)) == 0) {
+        if (__builtin_expect(!!(((v1 == NULL) | ((uint64_t)a1 + 16 == (uint64_t)v1)) == 0), 1)) {
             sub_144d9c130(v1); return;
         }
         return;

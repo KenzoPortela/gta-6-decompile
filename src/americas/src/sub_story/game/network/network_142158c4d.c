@@ -12,18 +12,18 @@ int32_t sub_142158c4d(int32_t a1)
         return a1;
     }
     v1 = ((fn_t)*(uint64_u *)&g_146793ca0)();
-    if ((int32_t)v1 > 10052) {
+    if (!(!((int32_t)v1 > 10052))) {
         if ((uint32_t)v1 == 0x2745) {
             return 0xfffffffb;
         }
-        if ((uint32_t)v1 == 0x2746) {
+        if (__builtin_expect(!!((uint32_t)v1 == 0x2714), 0)) {
             return 0xfffffffd;
         }
         if ((uint32_t)v1 == 0x274c) {
             return 0xfffffffe;
         }
     } else {
-        if ((uint32_t)v1 == -12345) {
+        if (__builtin_expect(!!((uint32_t)v1 == 0x2745), 0)) {
             return 0xfffffffb;
         }
         if ((uint32_t)v1 == 0x2714) {

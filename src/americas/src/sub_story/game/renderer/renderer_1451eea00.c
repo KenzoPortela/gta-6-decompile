@@ -31,7 +31,7 @@ void sub_1451eea00(struct s_1451eea00_0 *a1, void *a2, uint8_t a3)
         do {
             v8 = *(ptr_u *)((void *)a1 + (v7 << 3) + 272);
             v9 = *(uint64_u *)(v8->f0x0_64 + 40);
-            if (v9 != (uint64_t)class_14667cf40__vf5) {
+            if (__builtin_expect(!!(v9 != (uint64_t)class_14667cf40__vf5), 0)) {
                 if (v9 != (uint64_t)sub_145955790) {
                     ((fn_t)v9)(v8, a1);
                     v8 = (struct s_1451eea00_32 *)__clobbered_rcx;
@@ -77,7 +77,7 @@ void class_14667cf40__vf5(struct class_14667cf40 *self, void *a2)
     uint128_t local_38;
     uint32_t local_28;
 
-    if ((self->f0x1bd_8 & 8) != 0) {
+    if (__builtin_expect(!!((self->f0x1bd_8 & 8) != 0), 0)) {
         v1 = self->f0x38c_8;
         v2 = self->f0x38d_8;
         local_38 = *(uint128_t *)((void *)self + 928);

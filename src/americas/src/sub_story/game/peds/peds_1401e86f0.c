@@ -32,7 +32,7 @@ int8_t sub_1401e86f0(struct s_1401e86f0_0 *a1, struct s_1401e86f0_1 *a2)
         return 0;
     }
     v6 = (void *)v3->f0x0_64;
-    if (v6 == NULL) {
+    if (__builtin_expect(!!(v6 == NULL), 1)) {
         return 0;
     }
     v7 = a1->f0xb8_f32;

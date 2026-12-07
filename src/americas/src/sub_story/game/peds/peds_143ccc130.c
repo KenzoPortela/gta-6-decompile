@@ -30,7 +30,7 @@ void sub_143ccc130(uint8_t a1, uint32_t a2, void *a3, void *a4, uint64_t a5, uin
         }
         *(uint32_u *)v1 = v5;
         v6 = v3->f0x38_16;
-        if (v6 != 0) {
+        if (__builtin_expect(!!(v6 != 0), 1)) {
             v7 = (struct s_143ccc130_33 *)v3->f0x30_64;
             v8 = v6;
             v9 = v7;
@@ -52,7 +52,7 @@ void sub_143ccc130(uint8_t a1, uint32_t a2, void *a3, void *a4, uint64_t a5, uin
                         if (v17 == 0xd7fa2e74) {
                             *(uint8_t *)a4 = 1;
                         } else {
-                            if (v17 == 0x90276800) {
+                            if (__builtin_expect(!!(v17 == 0x90276800), 1)) {
                                 *(uint8_t *)a3 = 1;
                                 return;
                             }

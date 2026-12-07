@@ -37,7 +37,7 @@ void sub_141dd0350(struct s_141dd0350_0 *a1, struct s_141dd0350_1 *a2, void *a3)
                         if (*(uint32_u *)(v13 + (v15 << 4)) == v2) {
                             v16 = v1 << 4;
                             v17 = v15 | (v9 << 4);
-                            if (v17 != v16) {
+                            if (__builtin_expect(!!(v17 != v16), 0)) {
                                 v18 = v17;
                                 do {
                                     if (!sub_overflow_s8(0, *(uint8_t *)(v7 + (uint64_t)(v18 >> 4) * 272 + (v18 & 0xf)))) {

@@ -11,10 +11,10 @@ int32_t sub_145419890(uint32_t a1, uint8_t a2)
     uint64_t v2;
 
     v1 = (struct s_145419890_32 *)sub_144d9f7c0(a1);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = 0;
     } else {
-        if (a2 == 0) {
+        if (__builtin_expect(!!(a2 == 0), 1)) {
             return sub_1454198d0(v1);
         }
         v2 = ((uint64_t)v1 & 0xffffffffffffff00) | v1->f0xf44_8;

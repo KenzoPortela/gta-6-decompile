@@ -33,7 +33,7 @@ int32_t sub_140b5b960(struct s_140b5b960_0 *a1)
 
     v1 = a1->f0x9c_32;
     v2 = (struct s_140b5b960_32 *)sub_144dd7540(v1);
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 0)) {
         v3 = v2->f0x898_64;
         if (((v3 != 0) & (v2->f0x10_8 >> 5)) == 1) {
             local_38 = *(uint128_t *)(v3 + 112);

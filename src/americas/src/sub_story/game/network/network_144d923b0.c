@@ -73,7 +73,7 @@ void sub_144d923b0(struct s_144d923b0_0 *a1)
             if (v16 || v11 << 1 != v12) {
                 v17 = v13 / v10;
                 v18 = v13 % v10;
-                if (v18 != 0) {
+                if (__builtin_expect(!!(v18 != 0), 0)) {
                     v19 = (uint32_t)v18;
                     v20 = (uint32_t)v10;
                 } else {

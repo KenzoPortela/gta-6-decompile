@@ -10,13 +10,13 @@ void sub_145f04b60(struct s_145f04b60_0 *a1, uint32_t a2)
     uint32_t v2;
     uint64_t v4, v5, v8, v9;
 
-    if (a2 < 2) {
+    if (__builtin_expect(!!(a2 < 2), 0)) {
         v1 = (void *)a1 + 16;
     } else {
         v1 = (void *)sub_144d9c140(8, (uint64_t)a2 << 3);
     }
     v2 = a1->f0x4_32;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         v3 = (void *)a1->f0x8_64;
         v4 = (uint64_t)v2 << 3;
         v5 = 0;
@@ -40,7 +40,7 @@ void sub_145f04b60(struct s_145f04b60_0 *a1, uint32_t a2)
         } while (v4 != v9);
     }
     v11 = (void *)a1->f0x8_64;
-    if (((v11 == NULL) | ((uint64_t)a1 + 16 == (uint64_t)v11)) == 0) {
+    if (__builtin_expect(!!(((v11 == NULL) | ((uint64_t)a1 + 16 == (uint64_t)v11)) == 0), 0)) {
         sub_144d9c130(v11);
     }
     a1->f0x8_64 = (uint64_t)v1;

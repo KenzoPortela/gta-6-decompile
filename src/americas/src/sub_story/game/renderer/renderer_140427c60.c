@@ -7,7 +7,7 @@ int8_t sub_140427c60(int32_t a1)
 {
     uint64_t rax;
 
-    if (a1 < -1066529936) {
+    if (__builtin_expect(!!(a1 < -1066529936), 0)) {
         if (a1 == -1500162604) {
             return 4;
         }

@@ -20,7 +20,7 @@ void sub_145451f70(struct s_145451f70_0 *a1)
         return;
     }
     v2 = local_14;
-    if ((~v2 & 0x7fff) == 0) {
+    if (__builtin_expect(!!((~v2 & 0x7fff) == 0), 1)) {
         return;
     }
     v3 = v1 - 1;

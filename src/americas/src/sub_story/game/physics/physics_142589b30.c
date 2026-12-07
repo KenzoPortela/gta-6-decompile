@@ -7,7 +7,7 @@
 void sub_142589b30(int32_t a1, uint32_t a2)
 {
     void *v1, *v3, *v5;
-    uint64_t v2, v4, v6;
+    int64_t v2, v4, v6;
 
     v1 = *(ptr_u *)&g_14a9e8c80;
     v2 = (int64_t)a1 << 3;

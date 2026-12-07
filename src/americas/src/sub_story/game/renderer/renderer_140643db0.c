@@ -31,13 +31,13 @@ uint64_t sub_140643e10(struct s_140643e10_0 *a1, uint8_t a2, uint8_t a3)
     void *v1;
     uint64_t v2;
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 1)) {
         return 0;
     }
     if ((a2 & 1) == 0) {
         return 0;
     }
-    if (a3 != 0) {
+    if (__builtin_expect(!!(a3 != 0), 0)) {
         return sub_14183b510(a1);
     }
     v1 = (void *)sub_144dd3120(a1->f0x9c_32);

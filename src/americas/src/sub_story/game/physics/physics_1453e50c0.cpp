@@ -27,7 +27,7 @@ void class_146683eb0::vf2(uint64_t a2, struct class_146683a80 *a3)
     }
     sub_1407f3730(a3, local_58);
     v1 = this->f0x10_f32;
-    if (v1 >= *(float_u *)local_58) {
+    if (__builtin_expect(!!(v1 >= *(float_u *)local_58), 0)) {
         v2 = this->f0x18_f32;
         if (*(float_u *)&local_58[8] >= v2 && this->f0x1c_f32 >= *(float_u *)&local_58[12]) {
             if (*(float_u *)&local_58[4] >= this->f0x14_f32) goto L_b9;
@@ -59,7 +59,7 @@ L_b9:
             v7 = v7 + 1;
         } while (v4 != v7);
     }
-    if (v4 == v3->f0x0_32) {
+    if (__builtin_expect(!!(v4 == v3->f0x0_32), 0)) {
         v8 = (v4 > 1 ? v4 >> 1 : 1) + v4;
         v9 = (void *)sub_144d9c140(8, (uint64_t)v8 << 3);
         v10 = v3->f0x4_32;

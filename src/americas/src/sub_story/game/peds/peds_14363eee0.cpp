@@ -27,7 +27,7 @@ void class_14647e7d0::vf1(struct s_14002dec0_36 *a2)
         return;
     }
     v2 = (struct s_14363eee0_33 *)v1->f0x18_64;
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 0)) {
         v3 = (struct s_14363eee0_34 *)v2->f0x20_64;
         for (;;) {
             v4 = v3->f0xc_32;
@@ -50,7 +50,7 @@ void class_14647e7d0::vf1(struct s_14002dec0_36 *a2)
             } while (v6 != v7);
         continue_b8:
             v3 = (struct s_14363eee0_34 *)v3->f0x28_64;
-            if (v3 == NULL) {
+            if (__builtin_expect(!!(v3 == NULL), 1)) {
                 return;
             }
         }

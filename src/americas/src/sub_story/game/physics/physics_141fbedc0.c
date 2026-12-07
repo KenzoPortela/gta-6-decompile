@@ -30,7 +30,7 @@ void sub_141fbedc0(struct s_141fbedc0_0 *a1, uint32_t a2, uint32_t a3)
             v8 = v8 - 52;
         } while (v8 != 0);
     }
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_144d9c130(v1);
     }
     a1->f0xa_16 = a2;

@@ -23,7 +23,7 @@ int32_t sub_144e89be0(uint32_t a1)
     v3 = v2;
     v4 = *(uint64_u *)&g_1477accc8 + (v3 << 1);
     v5 = atomic_add16(v4, 0xffff);
-    if (v5 == 1) {
+    if (__builtin_expect(!!(v5 == 1), 0)) {
         v6 = (struct s_144e89be0_32 *)sub_144e929d0(a1);
         v7 = v6->f0x60_64 % *(uint32_u *)&g_1476d5cd4;
         v8 = (uint32_t)1 << ((uint8_t)v7 & 0x1f);

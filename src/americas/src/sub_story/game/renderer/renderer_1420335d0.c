@@ -19,10 +19,10 @@ void sub_1420335d0(uint32_t a1)
     if (v3 == NULL) {
         return;
     }
-    if (v3->f0x0_32 != a1) {
+    if (__builtin_expect(!!(v3->f0x0_32 != a1), 0)) {
         for (;;) {
             v4 = (struct s_1420335d0_32 *)v3->f0x8_64;
-            if (v4 == NULL) {
+            if (__builtin_expect(!!(v4 == NULL), 0)) {
                 return;
             }
             if (v4->f0x0_32 != a1) {

@@ -55,7 +55,7 @@ int8_t sub_14497a790(struct s_14497a790_0 *a1, void *a2)
         local_188 = v9;
         if ((int32_t)v12 >= 1) {
             v17 = v12;
-            if ((int32_t)v16 < 1) {
+            if (__builtin_expect(!!((int32_t)v16 < 1), 0)) {
                 v18 = v17 << 3;
                 v19 = 0;
                 do {
@@ -63,8 +63,8 @@ int8_t sub_14497a790(struct s_14497a790_0 *a1, void *a2)
                     v19 = v19 + 8;
                 } while (v18 != v19);
             } else {
-                v20 = (uint64_t)v13 << 7;
                 v21 = (uint64_t)v16 << 7;
+                v20 = (uint64_t)v13 << 7;
                 v22 = (uint64_t)((v16 + 15) >> 4) << 11;
                 v23 = zext256_64((uint64_t)v16 - 1);
                 v24 = v_shuffle64x4(v23, v23, 0, 0, 0, 0);
@@ -374,7 +374,7 @@ int8_t sub_14497b300(struct s_14497b300_0 *a1)
     uint64_t v3, v19, v21, v25, v26, v28, v31, v33, v34, v35;
     struct s_14497b300_33 *v4;
     uint32_t v5, v8, v9, v40, v41;
-    int32_t v6, v7, v17, v18, v20, v23, v24;
+    uint32_t v6, v7, v17, v18, v20, v23, v24;
     void *v10, *v32;
     v256_t v11, v12, v27, v29, v30, v36, v37, v39, v42, v43;
     uint128_t v13, v14, v15, v16;
@@ -398,10 +398,10 @@ int8_t sub_14497b300(struct s_14497b300_0 *a1)
     v6 = v1->f0x18_32;
     v7 = v1->f0x1c_32;
     *(uint64_u *)&local_d8[40] = v6;
-    if (v6 < v7) {
+    if (__builtin_expect(!!(v6 < v7), 0)) {
         v8 = v1->f0x14_32;
-        v9 = a1->f0x158_32;
         v10 = (void *)v1 + 32;
+        v9 = a1->f0x158_32;
         v11 = concat256_128(ymm6h, xmm6);
         v12 = v_eq32x8(v11, v11);
         *(ptr_u *)&local_d8[48] = v1;

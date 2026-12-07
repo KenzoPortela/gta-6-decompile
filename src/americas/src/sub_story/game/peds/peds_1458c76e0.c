@@ -30,7 +30,7 @@ int8_t sub_1458c7720(struct s_1458c7720_0 *a1)
     uint64_t v1, v2, v3;
     uint8_t v4;
 
-    if (a1->f0x1e_16 != 0) {
+    if (__builtin_expect(!!(a1->f0x1e_16 != 0), 0)) {
         v1 = 32;
         v2 = 0;
         do {

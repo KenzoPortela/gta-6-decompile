@@ -15,7 +15,7 @@ struct class_14655ce00 *class_14655ce00::deleting_dtor(uint32_t a2)
     }
     this->f0x20_64 = 0;
     this->f0x28_32 = 0;
-    if (a2 != 0) {
+    if (__builtin_expect(!!(a2 != 0), 0)) {
         ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 48);
     }
     return this;

@@ -9,7 +9,7 @@ int8_t sub_140b9cf20(uint32_t a1)
     uint8_t v2;
 
     v1 = (struct s_140b9cf20_32 *)sub_144f91750(a1);
-    if (v1 == NULL || (v1->f0x5b_8 & 0x20) == 0) {
+    if (__builtin_expect(!!(v1 == NULL || (v1->f0x5b_8 & 0x20) == 0), 0)) {
         v2 = 0;
     } else {
         v2 = 1;

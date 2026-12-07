@@ -13,7 +13,7 @@ uint64_t sub_14478b160(struct s_144e98c80_0 *a1, struct s_14478b160_1 *a2, uint3
     uint64_t local_18;
 
     v1 = sub_144e98c70(a1, a3, a5, &local_18);
-    if ((uint8_t)v1 == 0) {
+    if (__builtin_expect(!!((uint8_t)v1 == 0), 0)) {
         return v1;
     }
     v2 = (struct s_14478b160_32 *)local_18;

@@ -7,7 +7,7 @@
 
 int8_t sub_141fa9630(struct s_140051b90_0 *a1, uint32_t a2)
 {
-    if ((uint8_t)sub_144e238f0(a2) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_144e238f0(a2) != 0), 0)) {
         return 1;
     }
     return sub_140051b90(a1);

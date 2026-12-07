@@ -11,7 +11,7 @@ void sub_1456abe50(void)
 
     v1 = *(uint8_t *)&g_1498c1104;
     v2 = v1;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v3 = *(uint8_t *)&g_1498c1105;
         v4 = *(uint8_t *)&g_1498c1106;
         v5 = *(uint8_t *)&g_1498c1107;
@@ -33,8 +33,8 @@ void sub_1456abe50(void)
         v6 = (uint32_t)v9 >> 24;
         v7 = (uint32_t)v9 >> 16;
     }
-    *(uint8_t *)&g_149848c49 = v2;
     *(uint8_t *)&g_149848c4a = v3;
+    *(uint8_t *)&g_149848c49 = v2;
     *(uint8_t *)&g_149848c4b = v4;
     *(uint8_t *)&g_149848c4c = v5;
     *(uint8_t *)&g_149848c4d = v6;

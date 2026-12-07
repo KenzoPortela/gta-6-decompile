@@ -14,7 +14,7 @@ int32_t class_146319b90::vf12(struct s_140dc1420_1 *a2, void *a3)
     uint64_t v5;
     int32_t v6, v7;
     uint8_t v9, v14, v19, v21, v22;
-    uint16_t v10, v11;
+    int16_t v10, v11;
     uint32_t v12, v13;
 
     v1 = ((struct s_140dc1420_32 *)(*(ptr_u *)a3));
@@ -26,7 +26,7 @@ int32_t class_146319b90::vf12(struct s_140dc1420_1 *a2, void *a3)
     if (v6 >= 0) {
         v7 = f32_to_i32_trunc((float)(int32_t)v5 / v3);
         if (v6 <= v7) {
-            if ((v1->f0xe_8 & 1) == 0) {
+            if (__builtin_expect(!!((v1->f0xe_8 & 1) == 0), 0)) {
                 v8 = v4->f0xc_f32;
                 v9 = v4->f0x1d_8;
                 if ((v9 & 1) != 0) {

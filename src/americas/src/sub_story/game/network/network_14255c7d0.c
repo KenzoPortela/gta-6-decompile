@@ -49,7 +49,7 @@ void sub_14255c870(struct s_14255c870_0 *a1)
     uint64_t v4;
 
     v1 = (struct s_14255c8d0_0 *)a1->f0xe8_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v2 = (void *)a1 + 200;
         v3 = *(uint32_u *)(sub_145310cd0(*(uint64_u *)(a1->f0x28_64 + 8)) + 156);
         v4 = sub_144d9f7c0(v3);

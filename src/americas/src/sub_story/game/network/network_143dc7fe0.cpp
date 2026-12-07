@@ -10,7 +10,7 @@ uint64_t class_146547000::sub_143dc7fe0()
     uint64_t v1;
 
     v1 = sub_1408a62e0(this->f0x18_32);
-    if ((uint8_t)v1 != 0) {
+    if (__builtin_expect(!!((uint8_t)v1 != 0), 0)) {
         return this->sub_145870880();
     }
     return v1;

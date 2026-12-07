@@ -14,7 +14,7 @@ int32_t sub_145857370(uint8_t a1, uint64_t a2)
     struct s_145857370_34 *v3;
 
     v1 = (struct s_145857370_32 *)sub_1404b0330(a1);
-    if (a2 != 0 && v1 != NULL) {
+    if (__builtin_expect(!!(a2 != 0 && v1 != NULL), 1)) {
         v2 = (struct s_145857370_33 *)sub_144da6540(v1->f0x9c_32);
         if (v2 != NULL) {
             v3 = (struct s_145857370_34 *)v2->f0x10e8_64;

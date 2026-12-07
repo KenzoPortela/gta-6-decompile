@@ -43,7 +43,7 @@ uint64_t sub_14585dfe0(struct class_146712de0 *a1, struct s_14585dfe0_1 *a2)
     if (((uint8_t)v3 & 1) != 0) {
         return sub_14585e130(a1, a2, a1->f0x40_32);
     }
-    if ((uint8_t)sub_1450fdf70(v3) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_1450fdf70(v3) != 0), 0)) {
         return sub_14585e130(a1, a2, a1->f0x40_32);
     }
     v4 = v2->f0x244_32;
@@ -53,7 +53,7 @@ uint64_t sub_14585dfe0(struct class_146712de0 *a1, struct s_14585dfe0_1 *a2)
         }
         v5 = (void *)v2->f0x250_64;
         v6 = v2->f0x240_32 << 4;
-        if (v6 == 0) {
+        if (__builtin_expect(!!(v6 == 0), 0)) {
             v7 = 0;
         } else {
             v7 = 0;
@@ -103,14 +103,14 @@ uint64_t sub_14585e130(struct s_14585e130_0 *a1, struct s_14585e130_1 *a2, uint1
     ((uint64_t (*)(FD_ANYARGS))sub_145100b00)(a1,   &v2);
     ((int32_t (*)(FD_ANYARGS))sub_141b45d00)(a1, insert128(v1, as_u32(as_f32((uint32_t)v1) - as_f32((uint32_t)v2)), 0, 32),   &v3);
     ((uint64_t (*)(FD_ANYARGS))sub_141b45e70)(a1,   &v4);
-    if ((~a1->f0x88_32 & 0x20004) == 0) {
+    if (__builtin_expect(!!((~a1->f0x88_32 & 0x20004) == 0), 0)) {
         v5 = as_f32((uint32_t)v4) + as_f32((uint32_t)v3);
         ((int32_t (*)(FD_ANYARGS))sub_141b45d00)(a1, 0.0,   &v6);
         ((int32_t (*)(FD_ANYARGS))sub_141b45d00)(a1, a3,   &v7);
         v8 = a1->f0xec_32;
         v9 = a2->f0x4b8_64;
         sub_145100c20(a1->f0x48_64, &local_88);
-        if (v9 == local_88) {
+        if (__builtin_expect(!!(v9 == local_88), 0)) {
             v10 = sub_145100b40(a1);
             ((uint64_t (*)(FD_ANYARGS))sub_145100b00)(a1,   &v11);
             v12 = as_f32((uint32_t)v10) - as_f32((uint32_t)v11);
@@ -118,7 +118,7 @@ uint64_t sub_14585e130(struct s_14585e130_0 *a1, struct s_14585e130_1 *a2, uint1
             v13 = (struct s_14585e130_32 *)local_80;
             v14 = 1;
             v15 = (float)v13->f0x20_f64;
-            if (v12 != v15) {
+            if (__builtin_expect(!!(v12 != v15), 0)) {
                 v16 = sub_140a22eb0(a1);
                 v17 = (struct s_14585e130_33 *)a1->f0x8_64;
                 v18 = v17->f0x30_f32;

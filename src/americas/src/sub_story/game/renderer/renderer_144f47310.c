@@ -10,7 +10,7 @@ int8_t sub_144f47310(uint32_t a1, uint32_t a2)
     uint32_t v3, v4;
 
     v1 = sub_1450bd950(a1);
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         v2 = 0;
     } else {
         v3 = a2 + 7;

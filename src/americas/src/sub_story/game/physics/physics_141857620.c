@@ -57,8 +57,8 @@ void sub_141857620(struct s_141857620_0 *a1)
             v20 = *(uint32_u *)v19;
             v21 = (void *)(v3 + 124);
             v1 = v1 + 1;
-            *(uint32_u *)v19 = *(uint32_u *)v21;
             *(uint32_u *)v21 = v20;
+            *(uint32_u *)v19 = *(uint32_u *)v21;
         } while (v1 < a1->f0x8b_8);
     }
     sub_1406544c0((void *)a1 + 40, (void *)a1 + 42);

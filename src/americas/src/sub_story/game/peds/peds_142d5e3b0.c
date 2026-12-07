@@ -20,7 +20,7 @@ int8_t sub_142d5e3b0(struct s_142d5e3b0_0 *a1, uint32_t a2)
 
     *(uint32_u *)local_7c = a2;
     v1 = a1->f0x0_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         return 0;
     }
     v2 = v1 - 1;
@@ -39,7 +39,7 @@ int8_t sub_142d5e3b0(struct s_142d5e3b0_0 *a1, uint32_t a2)
             do {
                 v13 = ctz32(v12);
                 if (*(uint32_u *)(v9 + ((uint64_t)v13 << 3) + 16) != a2) goto continue_142d5e426;
-                if ((v13 | (v8 << 4)) == -1) {
+                if (__builtin_expect(!!((v13 | (v8 << 4)) == -1), 0)) {
                     return 0;
                 }
                 sub_141e49eb0(a1, local_70, local_7c);
@@ -59,8 +59,8 @@ int8_t sub_142d5e3b0(struct s_142d5e3b0_0 *a1, uint32_t a2)
                 sub_141e49eb0(a1, local_70, local_7c);
                 v19 = *(uint32_u *)&local_70[12];
                 if (*(uint8_t *)&local_70[16] == 0) {
-                    v20 = v19 >> 4;
                     v21 = *(ptr_u *)local_70;
+                    v20 = v19 >> 4;
                     v22 = v19 & 0xf;
                 } else {
                     v21 = *(ptr_u *)local_70;
@@ -102,7 +102,7 @@ int8_t sub_142d5e3b0(struct s_142d5e3b0_0 *a1, uint32_t a2)
                                 v39 = *(uint128_t *)v38;
                                 v40 = movemask8x16(v_select8x16(v39, v_neg8x16(v39), v39) & v_ne8x16(v39, 0));
                                 v41 = v40 == 0 ? 16 : ctz32(v40);
-                                if (v33 != v35) {
+                                if (__builtin_expect(!!(v33 != v35), 0)) {
                                     if (v41 == 0) break;
                                     v42 = 0;
                                     for (;;) {
@@ -110,13 +110,13 @@ int8_t sub_142d5e3b0(struct s_142d5e3b0_0 *a1, uint32_t a2)
                                         v44 = (*(uint32_u *)v43 >> 7) & v34;
                                         if ((v35 < v44 ? v24 : 0) + (v35 - v44) <= v33 - v44 + (v33 < v44 ? v24 : 0)) break;
                                         v42 = v42 + 1;
-                                        if (v41 == v42) {
+                                        if (__builtin_expect(!!(v41 == v42), 1)) {
                                             v45 = v41;
                                             goto L_b37;
                                         }
                                     }
-                                    v46 = v36;
                                     v47 = (uint64_t)v35 * 144 + (uint64_t)v3;
+                                    v46 = v36;
                                     *(uint8_t *)(v46 + v47) = *(uint8_t *)(v38 + v42);
                                     *(uint64_u *)(v47 + (v46 << 3) + 16) = *(uint64_u *)v43;
                                     v48 = *(uint128_t *)v38;

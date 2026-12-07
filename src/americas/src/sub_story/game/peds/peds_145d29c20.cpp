@@ -14,7 +14,7 @@ struct s_14004d0d0_32 *class_1466503a0::class_1463ca1c0__vf133_off1(struct s_140
 
     v1 = (struct s_145d29c20_32 *)this->f0x10_64;
     v2 = (struct s_145d29c20_16 *)sub_144d9f7c0(v1->f0x9c_32);
-    if (v2 == NULL || v2->f0x62f9_8 != 1) {
+    if (__builtin_expect(!!(v2 == NULL || v2->f0x62f9_8 != 1), 0)) {
         return v2;
     }
     return ((struct s_14004d0d0_32 *)(sub_140030310(v1, a2)));

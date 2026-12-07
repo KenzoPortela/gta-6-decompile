@@ -25,7 +25,7 @@ uint64_t class_146530160::vf17(struct class_14667b360 *a2, uint32_t a3, float a4
     v5 = local_58;
     v6 = v_fsub32x4(v4, *(uint128_u *)(((char *)(v3)) + 48));
     v7 = v_fmin_x86_32x4(v5, v6);
-    if (a3 != 1) {
+    if (__builtin_expect(!!(a3 != 1), 0)) {
         if (a3 != 2) {
             if (a3 == 0) {
                 v7 = v6;
@@ -52,7 +52,7 @@ uint64_t class_146530160::vf17(struct class_14667b360 *a2, uint32_t a3, float a4
     v20 = (uint32_t)v19;
     v21 = v_fmin_x86_32x4(v_shuffle32x4(v4, v4, 3, 3, 7, 7), v_fmin_x86_32x4(v_fmin_x86_32x4(v_shuffle32x4(v20, v20, 0, 0, 0, 0), v_shuffle32x4(v19, v19, 1, 1, 5, 5)), v_shuffle32x4(v19, v19, 2, 2, 6, 6)));
     ((void (*)(FD_ANYARGS))sub_144fda6a0)(v2, &local_68,   &v22);
-    if (v_fcmp_ole32x4(0, v21) == 0) {
+    if (__builtin_expect(!!(v_fcmp_ole32x4(0, v21) == 0), 0)) {
         v2->f0x2c_32 = 0x3d23d70a;
     } else {
         v23 = ((char *)((void *)v2)) + 32;

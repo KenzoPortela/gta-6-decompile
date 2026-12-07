@@ -27,7 +27,7 @@ int8_t sub_1413fe190(struct s_1413fe190_0 *a1, uint64_t a2)
         v6 = (v2 > 1 ? v2 >> 1 : 1) + v2;
         v1 = (void *)sub_144d9c140(4, (uint64_t)v6 << 2);
         v7 = a1->f0xc4_32;
-        if (v7 != 0) {
+        if (__builtin_expect(!!(v7 != 0), 0)) {
             memcpy(v1, a1->f0xc8_64, (uint64_t)v7 << 2);
         }
         v8 = a1->f0xc8_64;

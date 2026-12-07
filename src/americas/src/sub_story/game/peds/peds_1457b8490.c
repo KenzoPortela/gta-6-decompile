@@ -8,7 +8,7 @@
 void sub_1457b8490(struct class_14651ad40 *a1)
 {
     sub_144ecf9d0(a1);
-    if ((a1->f0xca_8 & 1) != 0) {
+    if (__builtin_expect(!!((a1->f0xca_8 & 1) != 0), 0)) {
         sub_14546c910(a1, 0);
     }
     sub_144ecf9b0(); return;

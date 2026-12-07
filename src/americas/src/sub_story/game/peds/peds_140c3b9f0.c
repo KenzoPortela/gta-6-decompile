@@ -10,7 +10,7 @@ uint64_t sub_140c3b9f0(struct s_140c3b9f0_0 *a1)
     struct s_140c3b9f0_32 *v1, *v2;
 
     v1 = (struct s_140c3b9f0_32 *)a1->f0x628_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v1 = (struct s_140c3b9f0_32 *)sub_140e36bb0(v1);
         v2 = (struct s_140c3b9f0_32 *)a1->f0x628_64;
         if (v2 != NULL) {

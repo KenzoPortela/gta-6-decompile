@@ -98,7 +98,7 @@ void sub_1404cfb40(struct class_14634d3f0 *a1, struct s_1404cfb40_1 *a2, void *a
     }
     v3 = a2->f0x9c_32;
     v4 = (struct s_1404cfb40_32 *)sub_14025e1d0(v3);
-    if (v4 != NULL && (v4->f0x10_8 & 1) != 0) {
+    if (__builtin_expect(!!(v4 != NULL && (v4->f0x10_8 & 1) != 0), 0)) {
         v5 = *(uint128_t *)(((char *)((void *)a2)) + 80);
         v6 = v_shuffle32x4(v_fmul32x4(v5, v5), 0, 0, 1, 2, 7);
         v7 = v_fadd32x4(v_shuffle32x4(v6, v6, 0, 2, 4, 6), v_shuffle32x4(v6, v6, 1, 3, 5, 7));

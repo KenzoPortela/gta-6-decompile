@@ -11,7 +11,7 @@ void sub_145d42a40(struct s_145d42a40_0 *a1)
     uint32_t v3;
 
     v1 = sub_144d9c140(16, 0x8000);
-    if (a1->f0x4_32 != 0) {
+    if (__builtin_expect(!!(a1->f0x4_32 != 0), 0)) {
         v2 = (void *)a1->f0x8_64;
         v3 = a1->f0x4_32;
         if (v3 != 0) {
@@ -30,7 +30,7 @@ void sub_145d42a40(struct s_145d42a40_0 *a1)
         }
     }
     v9 = a1->f0x8_64;
-    if (v9 != 0) {
+    if (__builtin_expect(!!(v9 != 0), 0)) {
         sub_144d9c130(v9);
     }
     a1->f0x8_64 = v1;

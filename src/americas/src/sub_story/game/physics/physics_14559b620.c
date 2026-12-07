@@ -17,7 +17,7 @@ void sub_14559b620(struct s_14559b620_0 *a1, void *a2)
     struct s_14559b620_35 *v19;
     uint16_t v24;
 
-    if (a1->f0x88_64 == 0) {
+    if (__builtin_expect(!!(a1->f0x88_64 == 0), 0)) {
         v1 = (void *)a1->f0x80_64;
         v2 = *(uint128_t *)(v1 + 128);
         v3 = v_sitof32x4(v_ashr32x4(v_shuffle16x8(v2, v2, 4, 12, 5, 13, 6, 14, 7, 15), 16));
@@ -63,7 +63,7 @@ void sub_14559b620(struct s_14559b620_0 *a1, void *a2)
                     v23 = 0;
                 } else {
                     v24 = (uint16_t)sub_1403dc2f0(v18, (uint16_t)(uint32_t)(v12 >> 32));
-                    if (v24 == 0xffff) {
+                    if (__builtin_expect(!!(v24 == 0xffff), 0)) {
                         v20 = 0x3f800000;
                         v21 = 0x3f80000000000000;
                         v22 = u128(0x3f800000, 0x0);

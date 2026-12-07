@@ -15,7 +15,7 @@ uint64_t sub_141bdca40(struct s_141bdca40_0 *a1, uint64_t a2)
 
     v1 = (struct s_14066b190_0 *)a1->f0x88_64;
     v2 = sub_140299090(v1);
-    if ((uint8_t)v2 != 0) {
+    if (__builtin_expect(!!((uint8_t)v2 != 0), 0)) {
         sub_14066b470(local_24);
         v2 = sub_14066b190(v1, local_24);
         if (v2 != 0) {

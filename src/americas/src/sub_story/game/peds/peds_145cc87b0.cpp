@@ -11,7 +11,7 @@ void *class_1462223b0::vf59(void *a2)
     uint128_t local_18;
 
     v1 = ((uint64_t)(sub_14162d0b0(this)));
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         *(uint128_t *)a2 = 0;
     } else {
         local_18 = *(uint128_t *)(v1 + 112);

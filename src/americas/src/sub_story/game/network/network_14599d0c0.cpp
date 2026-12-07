@@ -34,7 +34,7 @@ void class_146630f70::dtor()
     self->vt = ((struct class_146630f70_vtbl *)((void *)&g_146630f70));
     v1 = (void *)(self->f0x20_64 + 16);
     ((uint64_t (*)(FD_ANYARGS))sub_14515adb0)(v1,   &v2);
-    if (*(uint64_u *)(self->f0x20_64 + 48) != 0) {
+    if (__builtin_expect(!!(*(uint64_u *)(self->f0x20_64 + 48) != 0), 0)) {
         v3 = (struct s_14599d0f0_33 *)self->f0x30_64;
         if (v3 != NULL) {
             v3->f0x20_8 = 0;

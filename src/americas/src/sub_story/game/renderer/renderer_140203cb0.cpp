@@ -6,7 +6,7 @@
 
 void class_1463f03c0::vf3()
 {
-    if (((uint8_t (*)(FD_ANYARGS))this->vt->vf5)(this)   != 0) {
+    if (__builtin_expect(!!(((uint8_t (*)(FD_ANYARGS))this->vt->vf5)(this)   != 0), 0)) {
         if (((uint8_t (*)(FD_ANYARGS))this->vt->vf6)(this)   != 0) {
             sub_140203d60(((struct s_1401807d0_0 *)(((char *)((void *)this)) + 56)), (uint32_t)sub_140203d00()); return;
         }

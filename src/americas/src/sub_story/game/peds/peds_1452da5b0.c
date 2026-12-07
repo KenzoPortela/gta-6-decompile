@@ -9,7 +9,7 @@ float sub_1452da5b0(uint32_t a1, uint32_t a2)
     uint64_t v1;
     float v2;
 
-    if ((uint8_t)sub_144e3f250(a1, a2) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_144e3f250(a1, a2) != 0), 0)) {
         v1 = sub_144dc06d0(a1, a2);
         v2 = -0.001f;
     } else {

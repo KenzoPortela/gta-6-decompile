@@ -28,7 +28,7 @@ int8_t sub_1459d4210(struct s_1459d4210_0 *a1, uint8_t a2)
     v5 = *(uint32_u *)&local_a8[8];
     VCALL(a1, 17)(a1, local_98);
     v6 = v_fmuladd32x4(v_shuffle32x4(v5, v5, 0, 0, 0, 0), *(uint128_u *)&local_98[32], v_fmuladd32x4(v_shuffle32x4(v4, v4, 0, 0, 0, 0), *(uint128_u *)&local_98[16], v_fmul32x4(v_shuffle32x4(v3, v3, 0, 0, 0, 0), *(uint128_u *)local_98)));
-    if (a2 == 0) {
+    if (__builtin_expect(!!(a2 == 0), 0)) {
         v6 = v6 ^ u128(0x8000000080000000, 0x8000000080000000);
     }
     v7 = 1;

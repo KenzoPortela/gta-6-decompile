@@ -13,8 +13,8 @@ int32_t sub_1420356a0(void)
     uint64_t v4, v7, v11, v12, v16;
     struct s_1420356a0_33 *v8;
 
-    *(uint32_u *)&g_148d3bbe8 = 0;
     v1 = *(ptr_u *)&g_148d3b7e8;
+    *(uint32_u *)&g_148d3bbe8 = 0;
     v2 = *(uint32_u *)&g_148d3b7e4;
     if (v2 != 0) {
         v3 = (void *)v1 + (uint64_t)v2 * 24;
@@ -30,14 +30,14 @@ int32_t sub_1420356a0(void)
     }
     *(uint32_u *)&g_148d3b7e4 = 0;
     v5 = *(uint32_u *)&g_148d3b7d4;
-    if (*(uint32_u *)&g_148d3b7e0 >= v5) {
+    if (__builtin_expect(!!(*(uint32_u *)&g_148d3b7e0 >= v5), 1)) {
         v6 = *(uint32_u *)&g_148d3b80c;
         *(uint32_u *)&g_148d3b80c = 0;
         return v6;
     }
     v7 = sub_144d9c140(8, ((uint64_t)v5 << 3) + ((uint64_t)v5 << 4));
     v8 = *(ptr_u *)&g_148d3b7e8;
-    if (*(uint32_u *)&g_148d3b7e4 != 0) {
+    if (__builtin_expect(!!(*(uint32_u *)&g_148d3b7e4 != 0), 0)) {
         v9 = *(uint32_u *)&g_148d3b7e4;
         if (v9 != 0) {
             v10 = (void *)v8 + (uint64_t)v9 * 24;

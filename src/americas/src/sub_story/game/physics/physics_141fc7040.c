@@ -25,13 +25,13 @@ void sub_141fc7040(struct s_144fb4770_1 *a1, struct s_141fc7040_1 *a2)
     }
     v2 = (struct s_144fb4770_0 *)sub_1451053d0(v1);
     v3 = (void *)a2->f0x28_64;
-    if (v3 == NULL) {
+    if (__builtin_expect(!!(v3 == NULL), 0)) {
         v4 = 0;
     } else {
         v4 = *(uint32_u *)*(uint64_u *)v3;
     }
     v5 = (struct s_141fc7040_32 *)sub_144fb4770(v2, a1, v4);
-    if (v5 != NULL) {
+    if (__builtin_expect(!!(v5 != NULL), 0)) {
         v5->f0x8_8 = v5->f0x8_8 & 0xfd;
     }
     return;

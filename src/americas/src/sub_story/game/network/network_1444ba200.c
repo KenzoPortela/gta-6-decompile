@@ -13,7 +13,7 @@
 
 uint64_t sub_1444ba200(void *a1, uint64_t a2, void *a3, void *a4, uint32_t a5, uint32_t a6)
 {
-    uint32_t v1, v3, v8, v11, v15, v27, v29, v33;
+    int32_t v1, v3, v8, v11, v15, v27, v29, v33;
     int32_t v2;
     struct s_1444ba200_33 *v4;
     uint64_t v5, v6, v14, v16, v17, v18, v19, v23, v25, v32, v34, v35, v36, v37, v38, v39, v40;
@@ -31,7 +31,7 @@ uint64_t sub_1444ba200(void *a1, uint64_t a2, void *a3, void *a4, uint32_t a5, u
     local_50 = (uint64_t)a4;
     local_58 = (uint64_t)a3;
     v3 = *(uint32_u *)(a1 + ((int64_t)v2 << 2) + 96) & v1;
-    if ((((uint8_t)v3 == 0) | (v3 < 256)) != 0) {
+    if (__builtin_expect(!!((((uint8_t)v3 == 0) | (v3 < 256)) != 0), 1)) {
         return v2;
     }
     v4 = *(ptr_u *)(a1 + ((int64_t)v2 << 3) + 48);

@@ -18,7 +18,7 @@ void sub_1423ed4a0(struct s_1423ed4a0_0 *a1, struct s_1423ed4a0_1 *a2, void *a3,
     uint32_t v11, v77, v81;
     int64_t v33;
     void *v38, *v44, *v82, *v88, *v89;
-    int32_t v90, v91, v92;
+    uint32_t v90, v91, v92;
     uint128_t local_218;
     uint128_t local_208;
     uint128_t local_1f8;
@@ -40,7 +40,7 @@ void sub_1423ed4a0(struct s_1423ed4a0_0 *a1, struct s_1423ed4a0_1 *a2, void *a3,
 
     v1 = (struct s_1423ed4a0_33 *)a6;
     v2 = (struct s_1423ed4a0_32 *)a5;
-    if (*(int32_u *)a4 < 1) {
+    if (__builtin_expect(!!(*(int32_u *)a4 < 1), 0)) {
         v3 = 0;
     } else {
         v4 = v2->f0x760_32;

@@ -18,7 +18,7 @@ void *sub_14045ecc0(uint32_t a1, uint32_t a2)
         return NULL;
     }
     v1 = *(ptr_u *)sub_14003b530(&g_14ab42e88, a1);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         return NULL;
     }
     for (;;) {
@@ -30,7 +30,7 @@ void *sub_14045ecc0(uint32_t a1, uint32_t a2)
         do {
             v6 = (uint32_t)(v4 + v5) >> 1;
             v7 = *(uint32_u *)(v3 + ((uint64_t)v6 << 2));
-            if (v7 == a2) {
+            if (__builtin_expect(!!(v7 == a2), 1)) {
                 v8 = v6;
                 return *(ptr_u *)(v1->f0x30_64 + (v8 << 3));
             }

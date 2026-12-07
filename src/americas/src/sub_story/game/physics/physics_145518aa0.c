@@ -14,7 +14,7 @@ int8_t sub_145518aa0(struct s_145518aa0_0 *a1)
     struct s_145518aa0_33 *v2;
     uint64_t v3;
 
-    if (a1->f0x30_8 != 4) {
+    if (__builtin_expect(!!(a1->f0x30_8 != 4), 1)) {
         return 0;
     }
     if ((a1->f0x101_8 & 1) == 0) {
@@ -25,9 +25,9 @@ int8_t sub_145518aa0(struct s_145518aa0_0 *a1)
         return 0;
     }
     v2 = (struct s_145518aa0_33 *)sub_144f3ea60(v1->f0x70_64, 348, 0);
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 0)) {
         v2 = (struct s_145518aa0_33 *)sub_144f3ea60(v1->f0x78_64, 348, 0);
-        if (v2 == NULL) {
+        if (__builtin_expect(!!(v2 == NULL), 1)) {
             return 0;
         }
     }

@@ -9,7 +9,7 @@
 void sub_141dcd980(struct s_141dcd980_0 *a1)
 {
     uint128_t xmm6;
-    uint32_t v1, v2;
+    int32_t v1, v2;
     uint64_t v3, v4, v9, v10;
     struct s_141dcd980_32 *v5, *v7, *v8;
     void *v6;

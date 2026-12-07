@@ -24,7 +24,7 @@ uint64_t sub_143dfbd60(struct s_143dfbd60_0 *a1)
     v4 = v1->f0x0_64;
     local_10 = v4;
     v5 = v2 <= v4;
-    if (((v2 + 0x1fffff >= v4) & v5) != 1) {
+    if (__builtin_expect(!!(((v2 + 0x1fffff >= v4) & v5) != 1), 0)) {
         v6 = (v2 & 0xffffffffffffff00) | v5;
     } else {
         v7 = *(uint64_u *)&g_14abce1e8;

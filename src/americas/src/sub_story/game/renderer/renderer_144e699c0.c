@@ -171,7 +171,7 @@ uint64_t sub_144e699c0(void)
     v51 = *(ptr_u *)local_380b0;
     *(uint32_u *)&local_1c060[4] = v3;
     *(uint32_u *)&local_38068[4] = (uint32_t)(uint64_t)v51;
-    if ((uint32_t)(uint64_t)v51 != 0) {
+    if (__builtin_expect(!!((uint32_t)(uint64_t)v51 != 0), 0)) {
         v52 = *(uint32_u *)&g_148b37aa8;
         v53 = (uint64_t)(uint32_t)(uint64_t)v51 << 4;
         v51 = (void *)(uint64_t)*(uint32_u *)&g_148b37aac;
@@ -189,7 +189,7 @@ uint64_t sub_144e699c0(void)
         }
         *(uint32_u *)&local_38068[4] = 0;
     }
-    if ((uint32_t)v3 == 0) {
+    if (__builtin_expect(!!((uint32_t)v3 == 0), 1)) {
         return (uint64_t)v51;
     }
     v58 = *(uint32_u *)&g_148b37ab8;

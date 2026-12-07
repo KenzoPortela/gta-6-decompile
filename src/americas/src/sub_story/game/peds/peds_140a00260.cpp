@@ -17,20 +17,20 @@ uint128_t class_1463935a0::vf4(struct s_140a00260_1 *a2)
 
     v1 = (struct s_140a00260_32 *)a2->f0x20_64;
     v2 = (void *)v1->f0x28_64;
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 0)) {
         v3 = 0;
     } else {
         local_28 = *(uint128_t *)(v1->f0x10_64 + 112);
         sub_144dc3790(&local_28, local_48);
         local_38 = *(uint128_t *)(((char *)(v2)) + 112);
         sub_144dc3790(&local_38, local_58);
-        if (this->f0x8_8 == 1) {
-            *(uint64_u *)local_48 = 0;
+        if (__builtin_expect(!!(this->f0x8_8 == 1), 0)) {
             *(uint64_u *)local_58 = 0;
+            *(uint64_u *)local_48 = 0;
         }
-        if (this->f0x9_8 == 1) {
-            *(uint32_u *)&local_48[8] = 0;
+        if (__builtin_expect(!!(this->f0x9_8 == 1), 0)) {
             *(uint32_u *)&local_58[8] = 0;
+            *(uint32_u *)&local_48[8] = 0;
         }
         v4 = v_fsub32x4(*(uint128_t *)local_48, *(uint128_u *)local_58);
         v5 = v_shuffle32x4(v_fmul32x4(v4, v4), 0, 0, 1, 2, 7);

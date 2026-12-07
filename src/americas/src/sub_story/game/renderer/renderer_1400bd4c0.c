@@ -15,7 +15,7 @@ uint64_t sub_1400bd4c0(struct s_1400bd4c0_0 *a1, struct s_1400bd4c0_1 *a2)
     uint128_t local_48;
 
     v1 = a1->f0x4_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return v1;
     }
     v2 = (void *)a1->f0x8_64;
@@ -34,7 +34,7 @@ uint64_t sub_1400bd4c0(struct s_1400bd4c0_0 *a1, struct s_1400bd4c0_1 *a2)
                 if ((uint8_t)v5 != 0) {
                     v8 = a1->f0x4_32 - 1;
                     v9 = v2 + (v8 << 3);
-                    if (v9 != v4) {
+                    if (__builtin_expect(!!(v9 != v4), 0)) {
                         *(uint64_u *)v4 = *(uint64_u *)v9;
                         v8 = a1->f0x4_32 - 1;
                     }

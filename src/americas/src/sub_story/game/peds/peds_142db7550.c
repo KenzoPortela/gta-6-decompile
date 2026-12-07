@@ -37,7 +37,7 @@ uint64_t sub_142db7550(struct s_142db7550_0 *a1)
     }
     v2 = (struct s_142db7550_33 *)sub_1450da490(*(uint32_u *)(v6 + (uint32_t)(uint64_t)v2 * v3->f0x8_32 + 156));
     if (v2 != NULL) {
-        if (a1->f0x8_8 != 0 || v2->f0x1269_8 == 0) {
+        if (__builtin_expect(!!(a1->f0x8_8 != 0 || v2->f0x1269_8 == 0), 0)) {
             sub_1440c9cd0(v2, a1->f0x4_32, 0);
             v2->f0x1269_8 = 1;
         }

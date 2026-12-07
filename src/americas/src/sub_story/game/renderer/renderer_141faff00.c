@@ -8,7 +8,7 @@
 void sub_141faff00(uint32_t a1)
 {
     void *v1, *v10, *v11, *v13, *v14, *v17;
-    uint32_t v2, v7, v8, v15, v19, v20;
+    int32_t v2, v7, v8, v15, v19, v20;
     uint64_t v3, v4, v5, v6, v9, v12, v16;
     uint128_t v18;
 
@@ -28,7 +28,7 @@ void sub_141faff00(uint32_t a1)
         } while (v4 != v6);
     }
     if (v2 == 0) {
-        if (v1 != NULL) {
+        if (__builtin_expect(!!(v1 != NULL), 0)) {
             sub_144d9c130(v1); return;
         }
         return;

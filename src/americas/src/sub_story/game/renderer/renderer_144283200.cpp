@@ -78,8 +78,8 @@ void class_1465bfb50::deleting_dtor_2()
     this->vt = ((struct class_1465bfb50_vtbl *)((void *)&g_1465bfb50));
     sub_141484dd0(((struct s_140007f80_0 *)(this)));
     v1 = this->f0x20_32;
-    v2 = (void *)this->f0x28_64;
     v3 = v1 << 4;
+    v2 = (void *)this->f0x28_64;
     if (v3 == 0) {
         v4 = 0;
     } else {
@@ -385,8 +385,8 @@ void class_1465bfc30::deleting_dtor_2()
     this->vt = ((struct class_1465bfc30_vtbl *)((void *)&g_1465bfc30));
     sub_141484dd0(((struct s_140007f80_0 *)(this)));
     v1 = this->f0x20_32;
-    v2 = (void *)this->f0x28_64;
     v3 = v1 << 4;
+    v2 = (void *)this->f0x28_64;
     if (v3 == 0) {
         v4 = 0;
     } else {
@@ -495,8 +495,8 @@ void class_1465c01e0::deleting_dtor_2()
     this->vt = ((struct class_1465c01e0_vtbl *)((void *)&g_1465c01e0));
     sub_141484dd0(((struct s_140007f80_0 *)(this)));
     v1 = this->f0x20_32;
-    v2 = (void *)this->f0x28_64;
     v3 = v1 << 4;
+    v2 = (void *)this->f0x28_64;
     if (v3 == 0) {
         v4 = 0;
     } else {

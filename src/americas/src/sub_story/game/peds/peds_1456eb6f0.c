@@ -10,7 +10,7 @@
 void sub_1456eb6f0(struct s_1456eb6f0_0 *a1, void *a2, float a3)
 {
     struct s_1456eb6f0_32 *v1;
-    uint32_t v2, v3, v4;
+    int32_t v2, v3, v4;
     uint64_t v5, v7;
     void *v6;
 
@@ -42,7 +42,7 @@ void sub_1456eb6f0(struct s_1456eb6f0_0 *a1, void *a2, float a3)
             v7 = v7 + 1;
         } while (v4 != v7);
     }
-    if ((int32_t)v5 >= 0) {
+    if (__builtin_expect(!!((int32_t)v5 >= 0), 0)) {
         if ((int32_t)v5 < a1->f0xa8_16) {
             if ((int32_t)v5 < a1->f0xb8_16) {
                 sub_1424ca090(a1, a2, v5); return;

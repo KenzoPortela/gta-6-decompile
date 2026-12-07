@@ -35,7 +35,7 @@ void sub_145495610(struct s_145495610_0 *a1)
                     *(uint32_u *)(v9 + 12) = 0;
                     v10 = v9 + 16;
                     v11 = *(uint64_u *)v10;
-                    if (v11 != 0) {
+                    if (__builtin_expect(!!(v11 != 0), 0)) {
                         sub_144d9c130(v11);
                     }
                     *(uint32_u *)(v9 + 8) = 0;
@@ -56,7 +56,7 @@ void sub_145495610(struct s_145495610_0 *a1)
                 *(uint32_u *)(v16 + 12) = 0;
                 v17 = v16 + 16;
                 v18 = *(uint64_u *)v17;
-                if (v18 != 0) {
+                if (__builtin_expect(!!(v18 != 0), 0)) {
                     sub_144d9c130(v18);
                 }
                 *(uint32_u *)(v16 + 8) = 0;

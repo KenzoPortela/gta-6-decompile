@@ -15,7 +15,7 @@ uint64_t class_14667d810::vf12(int32_t a2)
 
     v1 = ((uint32_t (*)(FD_ANYARGS))this->vt->vf2)(this)   - 1;
     v2 = (uint16_t)v1;
-    if (v2 <= a2) {
+    if (__builtin_expect(!!(v2 <= a2), 0)) {
         v3 = (void *)(uint64_t)v1;
     } else {
         v4 = (uint32_t)a2;

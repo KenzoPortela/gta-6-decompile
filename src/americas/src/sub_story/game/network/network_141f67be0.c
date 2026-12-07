@@ -32,15 +32,15 @@ void sub_141f67be0(uint32_t a1)
             v6 = v6 + 400;
         } while (v4 != v6);
     }
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 0)) {
         if (v1 != NULL) {
             sub_144d9c130(v1); return;
         }
         return;
     }
+    local_5c = v3 + 0x1ffffff;
     v7 = (uint32_t)v3 - 1;
     local_58 = (uint64_t)v2 * 400 + (uint64_t)v1;
-    local_5c = v3 + 0x1ffffff;
     v8 = v1;
     for (;;) {
         v9 = v8 + 16;

@@ -29,7 +29,7 @@ uint64_t sub_14282e870(struct s_14282e870_0 *a1, float a2, void *a3, uint64_t a4
         v3 = (struct s_14282e870_33 *)sub_1450f21c0(v1);
         if (v3 != NULL) {
             v2 = (struct s_14282e870_32 *)sub_144ead4e0(v3->f0x8_64, v3->f0x28_64);
-            if ((uint8_t)(uint64_t)v2 != 0) {
+            if (__builtin_expect(!!((uint8_t)(uint64_t)v2 != 0), 0)) {
                 return (uint64_t)v2;
             }
         }

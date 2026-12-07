@@ -8,7 +8,7 @@ int8_t sub_140037ee0(uint32_t a1, void *a2, uint32_t a3)
     uint64_t v1, v2, v5;
     void *v3, *v4;
 
-    if (a1 == 0) {
+    if (__builtin_expect(!!(a1 == 0), 0)) {
         return 0;
     }
     v1 = (uint64_t)a1 * 104;

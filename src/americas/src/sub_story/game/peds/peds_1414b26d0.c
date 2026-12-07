@@ -59,7 +59,7 @@ int32_t sub_1414b26d0(struct s_1414b26d0_0 *a1, int32_t a2)
         v11 = v4 + 1;
         for (;;) {
             if (v11 >= v3) {
-                if (v11 == v3) {
+                if (__builtin_expect(!!(v11 == v3), 1)) {
                     v11 = v3;
                     break;
                 }
@@ -79,7 +79,7 @@ void *sub_1414b2840(uint32_t a1)
     void *v1, *v2;
 
     v1 = *(ptr_u *)sub_14003b530(&g_14abcc4b8, a1);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = NULL;
     } else {
         v2 = *(ptr_u *)v1;

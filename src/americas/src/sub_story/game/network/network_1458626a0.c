@@ -12,8 +12,8 @@ void sub_1458626a0(int32_t a1, uint32_t a2)
     void *v2;
 
     v1 = *(uint32_u *)&g_1475a0760;
-    *(uint32_u *)&g_1475a0760 = v1 + 1;
     v2 = (void *)g_1475a01c0 + (int64_t)v1 * 144;
+    *(uint32_u *)&g_1475a0760 = v1 + 1;
     sub_145862700(v2, sub_144ddb100((uint32_t)a1));
     sub_141b37510(a2, v2, 1); return;
 }

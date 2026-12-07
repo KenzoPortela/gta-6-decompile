@@ -40,7 +40,7 @@ void sub_144431fa0(struct s_144431fa0_0 *a1, struct s_144431fa0_1 *a2, struct s_
         }
     }
     v3 = *(ptr_u *)(a1->f0x8_64 + 32);
-    if (v3->f0x10_8 != 6) {
+    if (__builtin_expect(!!(v3->f0x10_8 != 6), 0)) {
         v4 = 0;
     } else {
         v4 = v3->f0x98_16;

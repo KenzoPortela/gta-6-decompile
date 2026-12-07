@@ -20,7 +20,7 @@ void sub_141dffee0(struct s_141dffee0_0 *a1, struct class_1463dd760 *a2)
     v5 = v4 + 16;
     v6 = v4 + 20;
     v7 = *(uint32_u *)v6;
-    if (v7 == *(uint32_u *)v5) {
+    if (__builtin_expect(!!(v7 == *(uint32_u *)v5), 0)) {
         v8 = (v7 > 1 ? v7 >> 1 : 1) + v7;
         v9 = (void *)sub_144d9c140(8, (uint64_t)v8 << 3);
         v10 = *(uint32_u *)v6;

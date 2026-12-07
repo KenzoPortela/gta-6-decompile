@@ -18,7 +18,7 @@ void sub_140031700(uint32_t a1, uint8_t a2, uint32_t a3)
     *(uint32_u *)local_24 = a1;
     *(uint32_u *)&local_24[4] = a2;
     *(uint32_u *)&local_24[8] = a3;
-    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
         sub_1455db994();
     }
     v1 = *(uint16_u *)&g_14ab1a4de;

@@ -20,7 +20,7 @@ void sub_1403a9fb0(uint32_t a1)
     sub_144ed1670(a1, &local_e, &local_10, &local_c);
     v1 = local_c;
     if (v1 != 0) {
-        if (v1 != 1) {
+        if (__builtin_expect(!!(v1 != 1), 1)) {
             return;
         }
         v2 = local_10;
@@ -45,7 +45,7 @@ void sub_1403a9fb0(uint32_t a1)
         do {
             v9 = *(uint64_u *)v6;
             v10 = atomic_cas64((uint64_t)v6, v9, v9 | v7);
-            if (v9 == v10) {
+            if (__builtin_expect(!!(v9 == v10), 1)) {
                 return;
             }
             v8 = v8 - 1;
@@ -74,7 +74,7 @@ void sub_1403a9fb0(uint32_t a1)
             v18 = *(uint64_u *)v15;
             v19 = atomic_cas64((uint64_t)v15, v18, v18 | v16);
             v20 = v18 == v19;
-            if (v20) {
+            if (__builtin_expect(!!(v20), 1)) {
                 return;
             }
             v17 = v17 - 1;

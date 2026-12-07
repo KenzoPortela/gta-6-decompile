@@ -26,7 +26,7 @@ void sub_1416cff10(struct s_1416cff10_0 *a1)
     }
     a1->f0x204_32 = 0;
     v3 = a1->f0x208_64;
-    if (v3 != 0) {
+    if (__builtin_expect(!!(v3 != 0), 0)) {
         sub_144d9c130(v3);
     }
     a1->f0x200_32 = 0;
@@ -60,7 +60,7 @@ void sub_1416cff10(struct s_1416cff10_0 *a1)
         do {
             v11 = v7 + v10;
             v12 = *(ptr_u *)(v11 + 64);
-            if (v12 != NULL) {
+            if (__builtin_expect(!!(v12 != NULL), 0)) {
                 v13 = atomic_add32((uint64_t)&v12->f0x8_32, 0xffffffff);
                 if (v13 == 1) {
                     VCALL(v12, 1)(v12);

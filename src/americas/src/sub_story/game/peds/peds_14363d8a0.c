@@ -39,11 +39,11 @@ void class_146484250__vf4(uint64_t a1, struct s_14363d8a0_1 *a2, uint64_t a3, st
     v5 = v3->f0x114_f32;
     v6 = v3->f0x10c_32;
     v7 = v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f < v5), (uint128_t)as_u32(v5), u128(0x3e0000003e000000, 0x3e0000003e000000));
-    if (v6 == 2) {
+    if (__builtin_expect(!!(v6 == 2), 0)) {
         v8 = (struct s_140a8fa00_0 *)sub_144f124c0(v2->f0x30_64, 0);
         sub_140a8fa00(v8, a4->f0x50_64, v7); return;
     }
-    if (v6 == 1) {
+    if (__builtin_expect(!!(v6 == 1), 1)) {
         v9 = (struct s_1431b0830_0 *)sub_144f124c0(v2->f0x30_64, 0);
         sub_1431b0830(v9, a4->f0x50_64, v7); return;
     }

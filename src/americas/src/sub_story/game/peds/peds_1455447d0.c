@@ -11,7 +11,7 @@ void *sub_1455447d0(void *a1, struct s_1455447d0_1 *a2)
     uint32_t v2, v3;
 
     v1 = *(ptr_u *)a1;
-    if (v1 == a2) {
+    if (__builtin_expect(!!(v1 == a2), 1)) {
         return a1;
     }
     if (a2 != NULL) {

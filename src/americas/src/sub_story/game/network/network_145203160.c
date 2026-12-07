@@ -23,10 +23,10 @@ int32_t sub_145203160(struct s_145203160_0 *a1)
     uint8_t local_19[1];
 
     a1->f0x120_8 = 0;
-    v1 = a1->f0x18_32;
     v2 = *(ptr_u *)&g_14a94d9f0;
+    v1 = a1->f0x18_32;
     v3 = (uint64_t)v1 & 0x1ffff;
-    if (v3 != 0x1ffff) {
+    if (__builtin_expect(!!(v3 != 0x1ffff), 0)) {
         v4 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v1 >> 17) & 0x1f) << 3));
         if (v4 == NULL) {
             v5 = NULL;
@@ -48,12 +48,12 @@ int32_t sub_145203160(struct s_145203160_0 *a1)
     v9 = (void *)sub_144e3bfa0(v2);
     v10 = (void *)a1 + 32;
     v11 = *(uint64_u *)(v8->f0x0_64 + 56);
-    if (v11 != (uint64_t)class_1466236a0__vf7) {
+    if (__builtin_expect(!!(v11 != (uint64_t)class_1466236a0__vf7), 0)) {
         v12 = ((fn_t)v11)(v8, v10, v9, local_19, 0);
     } else {
         v12 = class_1466236a0__vf7((struct class_1466236a0 *)v8, v10, v9, local_19, 0);
     }
-    if (v5 != NULL && (v5->f0x34_8 & 1) != 0) {
+    if (__builtin_expect(!!(v5 != NULL && (v5->f0x34_8 & 1) != 0), 1)) {
         v13 = 0;
     } else {
         v13 = a1->f0x122_8 ^ 1;
@@ -86,12 +86,12 @@ int32_t class_1466236a0__vf7(struct class_1466236a0 *self, void *a2, void *a3, v
     } else {
         v10 = as_f32(local_3c) - as_f32((uint32_t)v_shuffle32x4(v6, v6, 3, 3, 7, 7));
         if (!(v10 > self->f0x70_f32)) {
-            if (self->f0x50_64 != 0) {
+            if (__builtin_expect(!!(self->f0x50_64 != 0), 0)) {
                 v9 = 0;
                 goto L_b6;
             }
         }
-        if (v10 > self->f0x74_f32 || self->f0x58_64 == 0) {
+        if (__builtin_expect(!!(v10 > self->f0x74_f32 || self->f0x58_64 == 0), 1)) {
             v9 = (self->f0x60_64 == 0) | (v10 > self->f0x78_f32) | 2;
         } else {
             v9 = 1;
@@ -99,7 +99,7 @@ int32_t class_1466236a0__vf7(struct class_1466236a0 *self, void *a2, void *a3, v
     }
 L_b6:
     *(uint8_t *)a4 = v9;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         *(float_u *)v1 = f32_max_x86(0.0f, as_f32(local_3c) - v5);
     }
     return v8;

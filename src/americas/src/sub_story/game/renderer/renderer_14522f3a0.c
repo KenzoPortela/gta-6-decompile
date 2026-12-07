@@ -59,7 +59,7 @@ int8_t sub_14522f470(void *a1, uint32_t a2)
     uint64_t v2;
     uint32_t local_c;
 
-    if (a2 > 4799 || *(uint64_u *)(a1 + ((uint64_t)a2 << 3) + 32) == 0) {
+    if (__builtin_expect(!!(a2 > 4799 || *(uint64_u *)(a1 + ((uint64_t)a2 << 3) + 32) == 0), 0)) {
         v1 = *(uint32_u *)(a1 + ((int64_t)(int32_t)a2 << 2) + 0x9620);
         if ((~v1 & 0x3fffff) != 0) {
             sub_144d9edb0(*(uint32_u *)&g_14abcc4c0, &local_c, v1);

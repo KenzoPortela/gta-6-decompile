@@ -68,10 +68,10 @@ void sub_143eee490(void *a1, void *a2, uint64_t a3, struct s_143eee490_3 *a4, ui
                 }
                 v28 = v5->f0x4_32;
                 v29 = v5->f0x0_32 - v20;
-                v30 = a4->f0xc_32;
                 v31 = (~v19 + a4->f0x8_32) / v13 + 1;
-                v32 = v28 - v26;
+                v30 = a4->f0xc_32;
                 v33 = (~v25 + v30) / v22 + 1;
+                v32 = v28 - v26;
                 v34 = v33 >= v32 ? v32 : v33;
                 if ((v31 >= v29 ? v29 : v31) == 0 || v34 == 0) goto continue_b17;
                 v35 = v20 * v5->f0xc_32;
@@ -81,9 +81,9 @@ void sub_143eee490(void *a1, void *a2, uint64_t a3, struct s_143eee490_3 *a4, ui
                     *(uint16_u *)(a1 + (v37 << 1)) = 0;
                 }
                 if (v36 == 0) goto continue_b17;
+                v40 = v30 * v19 + v25;
                 v38 = a1 + (v37 << 1);
                 v39 = v36 * v28 * (v35 + v9) + v26;
-                v40 = v30 * v19 + v25;
                 v41 = 0;
                 do {
                     sub_143ef27b0(v38, a2 + (uint32_t)(v40 << 1), (uint32_t)(v39 << 1) + a3, v3->f0x4_32, v34);

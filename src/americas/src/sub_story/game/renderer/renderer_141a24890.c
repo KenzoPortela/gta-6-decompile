@@ -22,7 +22,7 @@ uint64_t sub_141a24890(struct s_141a24890_0 *a1, struct s_141a24890_1 *a2, void 
 
     for (;;) {
         v1 = a1->f0x0_32;
-        if (v1 != 0) {
+        if (__builtin_expect(!!(v1 != 0), 1)) {
             v2 = v1 - 1;
             v3 = *(uint32_u *)a3 & 0x3fffff;
             v4 = v3 == 0x3fffff;
@@ -31,8 +31,8 @@ uint64_t sub_141a24890(struct s_141a24890_0 *a1, struct s_141a24890_1 *a2, void 
             v7 = ((v6 >> 13) ^ v6) * 0xc2b2ae35;
             v8 = (v7 >> 16) ^ v7;
             v9 = (void *)a1->f0x8_64;
-            v10 = (uint8_t)v8 & 0x7f;
             v11 = (v8 >> 7) & v2;
+            v10 = (uint8_t)v8 & 0x7f;
             for (;;) {
                 v12 = v9 + (uint64_t)v11 * 144;
                 v13 = *(uint128_t *)v12;
@@ -46,9 +46,9 @@ uint64_t sub_141a24890(struct s_141a24890_0 *a1, struct s_141a24890_1 *a2, void 
                         v18 = *(uint32_u *)(v12 + ((uint64_t)v17 << 3) + 16);
                         local_48 = v17;
                         v19 = v18 & 0x3fffff;
-                        if ((uint8_t)(v19 != 0x3fffff ? (uint32_t)((v3 == v19) & v15) : (uint32_t)v4) == 1) {
-                            v20 = v1 << 4;
+                        if (__builtin_expect(!!((uint8_t)(v19 != 0x3fffff ? (uint32_t)((v3 == v19) & v15) : (uint32_t)v4) == 1), 0)) {
                             v21 = v17 | (v11 << 4);
+                            v20 = v1 << 4;
                             if (v21 != v20) {
                                 v22 = v21;
                                 do {

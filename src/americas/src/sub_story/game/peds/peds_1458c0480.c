@@ -17,7 +17,7 @@ struct s_1458c0560_0 *sub_1458c0480(struct s_1458c0480_0 *a1, void *a2, void *a3
     v3 = (void *)a7;
     v4 = (void *)a5;
     v5 = a1->f0x4_32;
-    if (v5 == a1->f0x0_32) {
+    if (__builtin_expect(!!(v5 == a1->f0x0_32), 0)) {
         sub_145caada0(a1, (v5 > 1 ? v5 >> 1 : 1) + v5);
         v6 = a1->f0x4_32;
     } else {

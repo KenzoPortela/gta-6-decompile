@@ -7,7 +7,7 @@
 
 int64_t sub_1456ec330(struct s_1456ec330_0 *a1, float a2, float a3)
 {
-    uint16_t v1, v4;
+    int16_t v1, v4;
     int32_t v2, v6, v7;
     struct s_1456ec330_32 *v3;
     uint64_t v5, v13;
@@ -16,7 +16,7 @@ int64_t sub_1456ec330(struct s_1456ec330_0 *a1, float a2, float a3)
     uint128_t v12;
 
     v1 = a1->f0x8_16;
-    if (!(a2 >= 0.0f)) {
+    if (__builtin_expect(!!(!(a2 >= 0.0f)), 0)) {
         v2 = 0;
         v3 = (struct s_1456ec330_32 *)a1->f0x0_64;
         v4 = v1;

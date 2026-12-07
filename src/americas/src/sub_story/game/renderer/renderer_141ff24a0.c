@@ -13,7 +13,7 @@ void sub_141ff24a0(struct s_141ff24a0_0 *a1)
 
     v1 = (struct s_141ff24a0_32 *)a1->f0x10_64;
     if (v1 != NULL) {
-        if ((uint8_t)sub_144e725b0(v1->f0x9c_32) != 0) {
+        if (__builtin_expect(!!((uint8_t)sub_144e725b0(v1->f0x9c_32) != 0), 0)) {
             v2 = *(uint64_u *)&g_146df5b88;
             v3 = *(uint32_u *)&g_14abbef40;
             v4 = (uint64_t)(uint32_t)v2 * 0x5cdcfaa7 + (v2 >> 32);

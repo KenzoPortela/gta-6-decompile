@@ -14,7 +14,7 @@ int32_t class_1465a13c0__vf5(struct class_1465a13c0 *self)
 
     v1 = (struct s_144e69970_32 *)self->f0x8_64;
     v2 = v1->f0x1d_8;
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 1)) {
         return sub_14004bcd0(sub_144e699b0(v1));
     }
     if ((uint32_t)v2 - 1 > 5) {

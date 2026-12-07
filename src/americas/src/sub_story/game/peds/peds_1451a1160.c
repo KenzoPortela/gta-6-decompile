@@ -24,10 +24,10 @@ int8_t sub_1451a1160(struct s_1451a1160_0 *a1, uint32_t a2)
     v1 = a2;
     sub_1451a1280(*(uint64_u *)(a1->f0x20_64 + 224), &local_24, a2);
     v2 = local_24;
-    if ((v2 & 0x40) == 0) {
+    if (__builtin_expect(!!((v2 & 0x40) == 0), 1)) {
         return 0;
     }
-    if ((v2 & 2) != 0) {
+    if (__builtin_expect(!!((v2 & 2) != 0), 0)) {
         v3 = (struct s_1400c0ec0_0 *)sub_144f57960(a1, a2);
         if (v3 != NULL) {
             local_20 = 0;
@@ -38,7 +38,7 @@ int8_t sub_1451a1160(struct s_1451a1160_0 *a1, uint32_t a2)
                 v5 = *(uint32_u *)(*(uint64_u *)(v4->f0x118_64 + 48) + ((uint64_t)local_28 << 2));
                 if (v5 <= 255 && (int32_t)v4->f0x134_32 > (int32_t)v5) {
                     v6 = *(ptr_u *)(v4->f0x138_64 + ((uint64_t)v5 << 3));
-                    if (v6 != NULL && (*(uint8_t *)(v6 + 124) & 4) == 0 && (*(uint8_t *)(v6 + 44) & 8) != 0) {
+                    if (__builtin_expect(!!(v6 != NULL && (*(uint8_t *)(v6 + 124) & 4) == 0 && (*(uint8_t *)(v6 + 44) & 8) != 0), 0)) {
                         return 1;
                     }
                 }
@@ -49,7 +49,7 @@ int8_t sub_1451a1160(struct s_1451a1160_0 *a1, uint32_t a2)
         v7 = (void *)a1->f0x138_64;
         v8 = *(ptr_u *)(v7 + (v1 << 3));
         if (v8 != NULL && (*(uint8_t *)(v8 + 124) & 4) == 0) {
-            if ((*(uint8_t *)(v8 + 44) & 8) != 0) {
+            if (__builtin_expect(!!((*(uint8_t *)(v8 + 44) & 8) != 0), 1)) {
                 return 1;
             }
         }

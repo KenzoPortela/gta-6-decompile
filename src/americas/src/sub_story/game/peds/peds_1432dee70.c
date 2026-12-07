@@ -9,8 +9,8 @@ struct class_1463e7820 *sub_1432dee70(void)
 
     v1 = (struct class_1463e7820 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(40, 8);
     if (v1 != NULL) {
-        v1->f0x8_32 = 0;
         v1->vt = (void *)&g_1463e7820;
+        v1->f0x8_32 = 0;
         v1->f0x10_32 = 0;
         *(uint128_u *)((void *)v1 + 24) = 0;
     }

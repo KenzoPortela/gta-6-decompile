@@ -12,7 +12,7 @@ void sub_141cd5ad0(struct s_141cd5ad0_0 *a1)
     uint8_t local_58[32];
 
     v1 = a1->f0x0_64;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         sub_144d9c130(v1);
     }
     a1->f0x0_64 = 0;

@@ -29,7 +29,7 @@ void *sub_141fb8840(uint64_t a1, uint64_t a2, struct s_141fb8840_2 *a3)
     sub_144ed0120(local_128, 0, a1);
     sub_144ed0120(local_128, 1, a2);
     v1 = a3->f0x8_16;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return NULL;
     }
     v2 = (void *)a3->f0x0_64;

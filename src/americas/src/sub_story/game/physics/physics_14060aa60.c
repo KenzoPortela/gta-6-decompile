@@ -16,7 +16,7 @@ int32_t sub_14060aa60(struct s_14060aa60_0 *a1, struct s_14060aa60_1 *a2)
     void *v8;
     uint8_t v9, v10;
 
-    if (a2 == NULL) {
+    if (__builtin_expect(!!(a2 == NULL), 1)) {
         return 0;
     }
     v1 = a1->f0x14_32;

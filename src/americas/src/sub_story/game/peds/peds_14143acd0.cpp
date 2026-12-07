@@ -22,7 +22,7 @@ void class_14667af70::sub_14143acd0(uint128_t a2, uint128_t a3, uint128_t a4)
     v6 = f32_min_x86(f32_min_x86(as_f32((uint32_t)a2), as_f32((uint32_t)a3)), as_f32((uint32_t)a4) * 0.5f) * 0.25f;
     v7 = insert128(a2, as_u32(v6), 0, 32);
     v8 = v_shuffle32x4((uint128_t)as_u32(v6), (uint128_t)as_u32(v6), 0, 0, 0, 0);
-    if (v_fcmp_ole32x4(0, v8) == 0) {
+    if (__builtin_expect(!!(v_fcmp_ole32x4(0, v8) == 0), 0)) {
         this->f0x2c_32 = 0x3d23d70a;
     } else {
         v9 = ((char *)((void *)this)) + 32;

@@ -82,8 +82,8 @@ void sub_143eef930(void *a1, void *a2, void *a3, uint64_t a4, uint64_t a5, uint6
                             v37 = v39;
                         } while (v9 != v37);
                         v22 = v4->f0x4_32;
-                        v21 = v5->f0x4_32;
                         v23 = v3->f0x4_32;
+                        v21 = v5->f0x4_32;
                         goto continue_b17;
                     }
                 }

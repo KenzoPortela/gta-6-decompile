@@ -18,7 +18,7 @@ __regs_t class_1465a0110::vf19(void *a2, void *a3, struct s_140095400_0 *a4)
     v1 = (void *)a4->f0x8_64;
     v2 = *(uint8_t *)(((char *)(v1)) + 28);
     v3 = (uint64_t)v2 - 11;
-    if (v3 > 10) {
+    if (__builtin_expect(!!(v3 > 10), 1)) {
         if (v2 == 38) {
             return __regs(  (uint64_t)v1,   xmm0);
         }
@@ -27,7 +27,7 @@ __regs_t class_1465a0110::vf19(void *a2, void *a3, struct s_140095400_0 *a4)
         switch ((uint64_t)v3) {
         case 0:
             v1 = (void *)((int8_t (*)(FD_ANYARGS))sub_1418fb9c0)(*(uint8_t *)(((char *)(v1)) + 29), 228);
-            if ((uint8_t)(uint64_t)v1 == 0) {
+            if (__builtin_expect(!!((uint8_t)(uint64_t)v1 == 0), 0)) {
                 return __regs(  (uint64_t)v1,   xmm0);
             }
             v4 = (uint64_t)g_1467627e4;

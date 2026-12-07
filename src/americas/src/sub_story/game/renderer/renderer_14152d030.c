@@ -11,13 +11,13 @@ int32_t sub_14152d030(uint32_t a1)
     uint64_t rsi;
     struct s_14152d030_32 *v1;
     uint32_t v2, v3;
-    uint8_t v4;
+    int8_t v4;
     uint64_t v5, v7, v9;
     void *v6;
     struct s_14152d030_33 *v8;
 
     v1 = (struct s_14152d030_32 *)sub_144f3a1d0(a1);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = 0;
     } else {
         v3 = v1->f0x644_32;

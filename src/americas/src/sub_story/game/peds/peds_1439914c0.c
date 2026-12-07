@@ -55,8 +55,8 @@ uint64_t sub_1439914c0(struct s_1439914c0_0 *a1, void *a2)
         }
         v1 = v1 | ((uint32_t)1 << ((uint32_t)v6 & 0x1f));
     continue_b12:
-        v5 = v5 + 4;
         v6 = v6 + 1;
+        v5 = v5 + 4;
     } while (v6 != 21);
     *(uint32_u *)a2 = v1;
     return (uint64_t)v2;

@@ -128,7 +128,7 @@ float sub_143a26100(struct s_143a26100_0 *a1)
             v30 = (void *)sub_144f97130(v34 < 0 ? 0xffffffffffffffff : (uint64_t)(uint32_t)v34 << 3);
             v32 = ((uint64_t)v30 & 0xffffffffffffff00) | 1;
             local_c8 = v32;
-            if (v34 != 0) {
+            if (__builtin_expect(!!(v34 != 0), 0)) {
                 v35 = concat256_128(__clobbered_ymm4h, __clobbered_xmm4);
                 v36 = ((uint64_t)(uint32_t)v34 + 3) & 0xfffffffffffffffc;
                 v37 = zext256_64((uint64_t)(uint32_t)v34 - 1);
@@ -146,7 +146,7 @@ float sub_143a26100(struct s_143a26100_0 *a1)
             v41 = (uint8_t)v32 == 0;
         }
         v42 = v29 + 1;
-        if ((((v42 != v28) | v41) & 1) == 0) {
+        if (__builtin_expect(!!((((v42 != v28) | v41) & 1) == 0), 1)) {
             v43 = (uint32_t)sub_1400f6200(v28);
             v44 = (uint64_t)v43 << 3;
             v45 = (void *)sub_144f97130((int32_t)v43 < 0 ? 0xffffffffffffffff : v44);

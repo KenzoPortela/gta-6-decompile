@@ -15,13 +15,13 @@ void sub_141704e90(struct s_141704e90_0 *a1, uint32_t a2)
     if ((int32_t)v1 >= (int32_t)a2) {
         return;
     }
-    if (v1 >= a2) {
+    if (__builtin_expect(!!(v1 >= a2), 0)) {
         v2 = (void *)a1->f0x8_64;
     } else {
-        if (a1->f0x0_32 >= a2) {
+        if (__builtin_expect(!!(a1->f0x0_32 >= a2), 0)) {
             v3 = v1;
-            v4 = a2;
             v2 = (void *)a1->f0x8_64;
+            v4 = a2;
         } else {
             v4 = a2;
             v2 = (void *)sub_144d9c140(1, v4 << 1);

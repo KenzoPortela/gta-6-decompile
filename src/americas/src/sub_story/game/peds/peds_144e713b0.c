@@ -24,7 +24,7 @@ int8_t sub_144e713e0(struct s_144e713e0_0 *a1)
 
     v1 = (void *)a1->f0x8_64;
     v2 = 1;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return v2;
     }
     v3 = (void *)a1->f0x8_64;
@@ -33,7 +33,7 @@ int8_t sub_144e713e0(struct s_144e713e0_0 *a1)
     if (v3 != NULL && a1->f0x5f2_8 == 1) {
         v6 = a1->f0x8ae_8;
         v5 = v4 | v6;
-        if (!v4 && v6 != 0) {
+        if (__builtin_expect(!!(!v4 && v6 != 0), 1)) {
             if (*(uint8_t *)(v3 + 452) == 6) goto L_b6;
             return v2;
         }

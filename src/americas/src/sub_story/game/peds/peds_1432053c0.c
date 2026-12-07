@@ -13,7 +13,7 @@ void sub_1432053c0(struct s_1432053c0_0 *a1, void *a2, struct s_1432053c0_2 *a3,
     uint32_t v2, v4, v8, v11;
     struct s_1432053c0_33 *v6;
     struct s_1432053c0_35 *v7;
-    uint16_t v9, v10, v20, v21;
+    int16_t v9, v10, v20, v21;
     uint64_t v12, v22, v30;
     struct s_1432053c0_36 *v13;
     struct s_1432053c0_38 *v14;

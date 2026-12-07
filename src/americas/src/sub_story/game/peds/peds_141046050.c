@@ -11,7 +11,7 @@ int8_t sub_141046050(struct s_141046050_0 *a1)
     struct s_141046050_33 *v1;
 
     v1 = (struct s_141046050_33 *)sub_1450f21c0(*(uint32_u *)(a1->f0x10_64 + 156));
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 1)) {
         if ((uint8_t)sub_144ead4e0(v1->f0x8_64, v1->f0x28_64) != 0) {
             return 0;
         }

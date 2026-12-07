@@ -12,13 +12,13 @@ int32_t class_1461f7650::vf105()
     uint32_t v1, v3;
     uint64_t v2, v4;
 
-    if ((this->f0xec_8 & 0x20) != 0) {
+    if (__builtin_expect(!!((this->f0xec_8 & 0x20) != 0), 1)) {
         return 0;
     }
     v1 = this->f0x9c_32;
     v2 = sub_1407ba480(v1);
     v3 = (rsi & 0xffffffffffffff00) | 1;
-    if ((uint8_t)v2 != 0) {
+    if (__builtin_expect(!!((uint8_t)v2 != 0), 0)) {
         return v3;
     }
     v4 = ((uint64_t)(sub_144da0df0(v1)));
@@ -37,7 +37,7 @@ int8_t sub_1407ba480(uint32_t a1)
     uint8_t v2;
 
     v1 = (struct s_1407ba480_32 *)sub_144db7b80(a1);
-    if (v1 != NULL && (v1->f0x2b0_8 & 0x20) != 0) {
+    if (__builtin_expect(!!(v1 != NULL && (v1->f0x2b0_8 & 0x20) != 0), 0)) {
         v2 = 1;
     } else {
         v2 = 0;

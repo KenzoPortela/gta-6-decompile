@@ -15,8 +15,8 @@ struct class_146720838 *sub_144cae480(void)
         return v1;
     }
     v1->vt = (void *)&g_146720838;
-    v1->f0x8_64 = (uint64_t)&g_146720420;
     v1->f0x10_32 = 0;
+    v1->f0x8_64 = (uint64_t)&g_146720420;
     v1->f0x18_32 = 0;
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();

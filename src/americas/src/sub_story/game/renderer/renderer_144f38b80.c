@@ -7,7 +7,7 @@
 
 void sub_144f38b80(struct s_144f38b80_0 *a1, uint32_t a2)
 {
-    uint32_t v1, v2, v4, v5, v6, v8, v9;
+    int32_t v1, v2, v4, v5, v6, v8, v9;
     void *v3;
     struct s_144f38b80_0 *v7;
 

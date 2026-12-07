@@ -29,7 +29,7 @@ void sub_14211a730(struct s_14211a730_0 *a1)
     if (v5 == 0) {
         return;
     }
-    if (a1->f0x494_32 < v5) {
+    if (__builtin_expect(!!(a1->f0x494_32 < v5), 0)) {
         if (a1->f0x490_32 < v5) {
             v6 = (void *)sub_144d9c140(16, (uint64_t)v5 << 4);
             v7 = a1->f0x494_32;
@@ -45,7 +45,7 @@ void sub_14211a730(struct s_14211a730_0 *a1)
         }
     }
     a1->f0x494_32 = v5;
-    if (a1->f0x4a4_32 >= v5) {
+    if (__builtin_expect(!!(a1->f0x4a4_32 >= v5), 1)) {
         v9 = v5;
     } else if (a1->f0x4a0_32 < v5) {
         v10 = (void *)sub_144d9c140(16, (uint64_t)v5 << 4);

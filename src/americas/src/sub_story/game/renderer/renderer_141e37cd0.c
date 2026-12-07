@@ -62,7 +62,7 @@ void sub_141e37cd0(struct s_141e37cd0_0 *a1, struct s_141e37cd0_1 *a2)
             }
         L_b15:
             a1->f0x0_8 = 0;
-            if (v6 != a1->f0x12_16) {
+            if (__builtin_expect(!!(v6 != a1->f0x12_16), 0)) {
                 v18 = v6;
                 v19 = v7;
             } else {
@@ -73,7 +73,7 @@ void sub_141e37cd0(struct s_141e37cd0_0 *a1, struct s_141e37cd0_1 *a2)
                     v21 = 0;
                     do {
                         v22 = (void *)v19 + v21;
-                        if (v22 != NULL) {
+                        if (__builtin_expect(!!(v22 != NULL), 0)) {
                             v23 = (void *)v7 + v21;
                             *(uint32_u *)v22 = *(uint32_u *)v23;
                             *(uint32_u *)(v22 + 4) = *(uint32_u *)(v23 + 4);
@@ -107,8 +107,8 @@ void sub_141e37cd0(struct s_141e37cd0_0 *a1, struct s_141e37cd0_1 *a2)
             }
             a1->f0x10_16 = v18 + 1;
             v28 = (void *)v19 + ((uint64_t)(uint16_t)v18 << 3);
-            *(uint32_u *)v28 = *(uint32_u *)v9;
             v5 = (void *)v3->f0x8_64;
+            *(uint32_u *)v28 = *(uint32_u *)v9;
             v17 = v28 + 4;
         continue_b33:
             *(uint32_u *)v17 = *(uint32_u *)(v5 + v8 + 4);

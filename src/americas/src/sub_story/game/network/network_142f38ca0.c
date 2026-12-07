@@ -18,7 +18,7 @@ int8_t sub_142f38ca0(uint32_t a1, void *a2)
 
     v1 = (struct s_142f38ca0_32 *)sub_144ef6310(a1);
     v2 = (struct s_142f38ca0_33 *)sub_144e591d0(a1);
-    if (((v2 == NULL) | (v1 == NULL)) != 0) {
+    if (__builtin_expect(!!(((v2 == NULL) | (v1 == NULL)) != 0), 0)) {
         return 0;
     }
     if ((*(uint8_t *)(sub_144e59150(a1) + 60) & 1) == 0) {

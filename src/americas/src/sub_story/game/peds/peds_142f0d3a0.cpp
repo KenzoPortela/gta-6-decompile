@@ -10,7 +10,7 @@ struct s_14114d230_0 *class_1463ac0c0::vf18(struct s_14114d230_0 *a2, uint32_t a
 {
     uint64_t v1, v2;
 
-    if ((int32_t)a3 < 0 || this->f0x18_16 <= a3) {
+    if (__builtin_expect(!!((int32_t)a3 < 0 || this->f0x18_16 <= a3), 0)) {
         *(uint128_u *)a2 = 0;
     } else {
         v1 = this->f0x10_64 + ((uint64_t)a3 << 4);

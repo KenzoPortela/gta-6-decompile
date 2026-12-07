@@ -35,8 +35,8 @@ void sub_143df67e0(struct s_143df67e0_0 *a1, uint64_t a2)
         }
         v5 = local_30;
         v6 = *(ptr_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5232);
-        v7 = (void *)v6->f0x1590_64;
         v8 = v6->f0x159c_32;
+        v7 = (void *)v6->f0x1590_64;
         v9 = v6->f0x1588_64;
         if ((~v9 & 0xffff00000000) == 0) {
             __trap("bp");
@@ -55,8 +55,8 @@ void sub_143df67e0(struct s_143df67e0_0 *a1, uint64_t a2)
         v14 = ((uint32_t)(uint64_t)v10 - v6->f0x1590_32) / v6->f0x159c_32;
         *(uint64_u *)v10 = (v5 & 0xffffffffffffff) + 0x100000000000000;
         v15 = v14;
-        v16 = (uint8_t)v14 & 0x1f;
         v17 = v15 >> 5 << 2;
+        v16 = (uint8_t)v14 & 0x1f;
         v18 = v6->f0x15a0_64 + v17;
         v19 = atomic_or32(v18, shl32(1, v16));
         v20 = v6->f0x15b0_64 + v17;
@@ -101,13 +101,13 @@ void sub_143df6a40(void *a1)
     v2 = *(uint64_u *)&g_14abce178;
     v3 = v1->f0x0_64;
     local_8 = v3;
-    if (((v2 + 0x1fffff >= v3) & (v2 <= v3)) == 1) {
+    if (__builtin_expect(!!(((v2 + 0x1fffff >= v3) & (v2 <= v3)) == 1), 1)) {
         v4 = *(uint64_u *)&g_14abce1e8;
         v5 = (uint64_t)&local_8 - v4;
         if (((v5 > 0xffffff) | ((uint64_t)&local_8 < v4)) == 0) {
             *(uint8_t *)(*(uint64_u *)&g_14abce1f8 + (v5 >> 9)) = 1;
-            v1 = *(ptr_u *)a1;
             v3 = local_8;
+            v1 = *(ptr_u *)a1;
         }
     }
     sub_143df67e0(v3 + 8, v1->f0x8_64);

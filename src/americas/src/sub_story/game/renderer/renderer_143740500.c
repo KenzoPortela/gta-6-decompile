@@ -26,7 +26,7 @@ int32_t class_1465ee1e0__vf4(uint64_t a1, struct s_14004dc20_0 *a2)
     }
     v2 = v1->f0x9c_32;
     v3 = (void *)sub_1450e1520(v2);
-    if (v3 != NULL) {
+    if (__builtin_expect(!!(v3 != NULL), 1)) {
         sub_1406ecfd0(&local_24, v3, 0);
         if ((~local_24 & 0x3fffff) != 0) {
             return 0;

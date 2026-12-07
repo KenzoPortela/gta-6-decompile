@@ -10,7 +10,7 @@ void *sub_142030a10(void)
 {
     struct s_142030a10_32 *v1;
 
-    if (*(uint8_t *)&g_14876e144 == 1) {
+    if (__builtin_expect(!!(*(uint8_t *)&g_14876e144 == 1), 0)) {
         v1 = *(ptr_u *)&g_148d7a998;
     } else {
         v1 = (struct s_142030a10_32 *)sub_145098370();

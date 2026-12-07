@@ -10,7 +10,7 @@ void sub_141ffdf30(struct s_141ffdf30_0 *a1, void *a2)
     uint64_t v6;
 
     v1 = a1->f0x894_32;
-    if (v1 == a1->f0x890_32) {
+    if (__builtin_expect(!!(v1 == a1->f0x890_32), 0)) {
         v2 = (v1 > 1 ? v1 >> 1 : 1) + v1;
         if (v2 < 3) {
             v3 = v1;
@@ -23,7 +23,7 @@ void sub_141ffdf30(struct s_141ffdf30_0 *a1, void *a2)
             memcpy(v4, a1->f0x898_64, (uint64_t)v3 << 3);
         }
         v5 = (void *)a1->f0x898_64;
-        if ((uint64_t)a1 + 2208 != (uint64_t)v5 && v5 != NULL) {
+        if (__builtin_expect(!!((uint64_t)a1 + 2208 != (uint64_t)v5 && v5 != NULL), 1)) {
             sub_144d9c130(v5);
         }
         a1->f0x898_64 = (uint64_t)v4;

@@ -25,7 +25,7 @@ int8_t sub_1402652e0(uint32_t a1)
     uint8_t v3;
 
     v1 = *(ptr_u *)(sub_144d9f7c0(a1) + 5696);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = (struct s_1402652e0_34 *)sub_144e63d10(a1);
         if (v2 == NULL) {
             v3 = 0;
@@ -43,8 +43,8 @@ int8_t sub_140265320(struct s_140265320_0 *a1, struct s_140265320_1 *a2)
     struct s_140265320_1 *v1;
 
     v1 = (struct s_140265320_1 *)sub_14527f5b0(a1);
-    if ((uint8_t)(uint64_t)v1 != 0) {
-        if (a2 == NULL) {
+    if (__builtin_expect(!!((uint8_t)(uint64_t)v1 != 0), 0)) {
+        if (__builtin_expect(!!(a2 == NULL), 0)) {
             a2 = (struct s_140265320_1 *)sub_144d9f7c0(a1->f0x9c_32);
             if (a2 == NULL) {
                 return 0;

@@ -13,7 +13,7 @@ uint128_t sub_14208a020(struct class_14653e240 *a1, uint128_t a2)
     v1 = a1->f0x8_64 & 0xfffffffffffffff0;
     v2 = sub_144ef6280(*(uint32_u *)(v1 + 156));
     if (v2 != 0) {
-        if ((*(uint8_t *)(v2 + 87) & 4) != 0 || (*(uint8_t *)(v2 + 227) & 4) != 0) {
+        if (__builtin_expect(!!((*(uint8_t *)(v2 + 87) & 4) != 0 || (*(uint8_t *)(v2 + 227) & 4) != 0), 0)) {
             a2 = (uint128_t)as_u32(f32_max_x86(0.0f, as_f32((uint32_t)a2) + *(float_u *)(a1->f0x928_64 + 72)));
         }
     }

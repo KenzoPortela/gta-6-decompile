@@ -9,7 +9,7 @@ struct s_141dfd6e0_0 *sub_141dfd6e0(struct s_141dfd6e0_0 *a1)
 {
     void *v1, *v2, *v12;
     uint16_t v3;
-    uint32_t v4, v11;
+    int32_t v4, v11;
     uint128_t v5, v6;
     uint64_t v7, v10;
     v256_t v8, v9;
@@ -21,20 +21,20 @@ struct s_141dfd6e0_0 *sub_141dfd6e0(struct s_141dfd6e0_0 *a1)
     a1->f0x840_32 = 0;
     a1->f0x84c_32 = 1000;
     a1->f0x858_64 = 127;
-    a1->f0x850_64 = 0xffffffff00000000;
     a1->f0x860_32 = 0;
+    a1->f0x850_64 = 0xffffffff00000000;
     a1->f0x86c_32 = 1000;
     a1->f0x20_32 = 512;
     a1->f0x0_64 = sub_144d9c140(4, 0x13800);
     a1->f0x8_64 = sub_144d9c140(4, 0x4800);
     v1 = (void *)a1->f0x10_64;
-    if (a1->f0x1a_16 > 511) {
+    if (__builtin_expect(!!(a1->f0x1a_16 > 511), 0)) {
         v2 = v1;
     } else {
         v3 = a1->f0x18_16;
         v2 = (void *)sub_144d9c140(4, 2048);
         memcpy(v2, v1, (uint32_t)v3 << 2);
-        if (v1 != NULL) {
+        if (__builtin_expect(!!(v1 != NULL), 0)) {
             sub_144d9c130(v1);
         }
         a1->f0x1a_16 = 512;

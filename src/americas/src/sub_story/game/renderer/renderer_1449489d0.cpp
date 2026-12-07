@@ -38,8 +38,8 @@ struct class_14669dd20 *class_1466a2110::vf1()
             v13 = v_select32x4(v_sub32x4(0, v10), v9, v11);
             v14 = v_select32x4(v_eq32x4(v_sub32x4(v5, v_eq32x4(v4, v4)) & u128(0x200000002, 0x200000002), 0), v13, v13 ^ u128(0x8000000080000000, 0x8000000080000000));
             v15 = v_select32x4(v_eq32x4(v5 & u128(0x200000002, 0x200000002), 0), v12, v12 ^ u128(0x8000000080000000, 0x8000000080000000));
-            v16 = (uint32_t)v14;
             v17 = (uint32_t)v15;
+            v16 = (uint32_t)v14;
             v18 = v_shuffle32x4(v15, v14, 2, 2, 6, 6);
             v19 = v_shuffle32x4(v14, v15, 2, 2, 6, 6);
             v20 = v_fmul32x4(v_fmul32x4(v_shuffle32x4(v15, v14, 1, 1, 5, 5), v_shuffle32x4(v16, v16, 0, 0, 0, 0)), v_shuffle32x4(v18, v18, 0, 2, 5, 7)) ^ 0x80000000;

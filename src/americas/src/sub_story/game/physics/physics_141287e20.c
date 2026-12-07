@@ -16,7 +16,7 @@ void sub_141287e20(struct s_141287e20_0 *a1, struct s_141287e20_1 *a2, struct s_
     if (a3 == NULL) {
         VCALL(a1, 3)(a1, a2, a3); return;
     }
-    if (a1->f0x8_32 == 1 || a3->f0x8_64 == 0) {
+    if (__builtin_expect(!!(a1->f0x8_32 == 1 || a3->f0x8_64 == 0), 1)) {
         VCALL(a1, 3)(a1, a2, a3); return;
     }
     VCALL(a1, 3)(a1, local_f8);
@@ -31,7 +31,7 @@ void sub_141287e20(struct s_141287e20_0 *a1, struct s_141287e20_1 *a2, struct s_
     if ((void *)a3 != a2) {
         v2 = a3->f0xd0_32;
         a2->f0xd0_32 = v2;
-        if (v2 == 0) {
+        if (__builtin_expect(!!(v2 == 0), 0)) {
             v3 = 0;
         } else {
             memcpy(v1, (void *)a3 + 16, (int64_t)v2 << 2);
@@ -40,9 +40,9 @@ void sub_141287e20(struct s_141287e20_0 *a1, struct s_141287e20_1 *a2, struct s_
         a2->f0x0_64 = (uint64_t)v1;
         a2->f0x8_64 = v3;
     }
-    if ((void *)local_f8 == a2) {
-        v4 = *(uint64_u *)&local_f8[8];
+    if (__builtin_expect(!!((void *)local_f8 == a2), 0)) {
         v5 = *(ptr_u *)local_f8;
+        v4 = *(uint64_u *)&local_f8[8];
         v6 = 0;
         while (v4 != v6) {
             v7 = *(uint32_u *)(v5 + (v6 << 2));

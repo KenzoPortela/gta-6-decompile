@@ -29,7 +29,7 @@ int8_t sub_141ff10d0(uint32_t a1, uint32_t a2)
         return 0;
     }
     v6 = v1->f0x0_64;
-    if (v6 == 0) {
+    if (__builtin_expect(!!(v6 == 0), 1)) {
         return 0;
     }
     v7 = v1->f0x8_32;

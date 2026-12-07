@@ -24,7 +24,7 @@ void sub_145177af0(void)
         if (*(uint16_u *)v4 == 0 || *(uint64_u *)(v4 + 8) == 0) goto continue_b2;
         v5 = *(ptr_u *)(v3 + v2);
         v6 = *(uint64_u *)(v5->f0x0_64 + 24);
-        if (v6 != (uint64_t)sub_14503f490) {
+        if (__builtin_expect(!!(v6 != (uint64_t)sub_14503f490), 0)) {
             if (((uint32_t (*)(FD_ANYARGS))((fn_t)v6))(v5)   != 0) goto continue_b2;
             v5 = *(ptr_u *)(*(uint64_u *)&g_147bdf010 + v2);
         }

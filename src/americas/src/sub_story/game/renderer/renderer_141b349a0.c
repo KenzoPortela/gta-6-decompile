@@ -80,7 +80,7 @@ void sub_141b34ac0(struct s_141b34ac0_0 *a1)
     v2 = *(ptr_u *)&g_14a943ce0;
     v3 = v1 & 0x1ffff;
     v4 = *(uint32_u *)(v2->f0x28_64 + ((uint64_t)v3 << 2));
-    if ((~v4 & v2->f0x30_32) != 0) {
+    if (__builtin_expect(!!((~v4 & v2->f0x30_32) != 0), 1)) {
         return;
     }
     if ((v4 & 0x7fe0000) != (v1 & 0xfffe0000)) {
@@ -92,8 +92,8 @@ void sub_141b34ac0(struct s_141b34ac0_0 *a1)
     }
     v6 = a1->f0xc10_32;
     if (v6 > 0) {
-        v7 = v5 + v3 * v2->f0x8_32;
         v8 = (void *)a1 + 16;
+        v7 = v5 + v3 * v2->f0x8_32;
         v9 = (uint32_t)v6;
         for (;;) {
             sub_140faad90(v8, v7);

@@ -10,7 +10,7 @@ void *sub_145884790(uint32_t a1)
     void *v1, *v2;
 
     v1 = *(ptr_u *)&g_1498f86c0;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = NULL;
     } else {
         v2 = (void *)((uint64_t (*)(FD_ANYARGS))sub_140104070)(v1, a1, 16);

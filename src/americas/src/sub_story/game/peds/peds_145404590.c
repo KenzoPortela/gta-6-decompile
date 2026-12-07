@@ -16,10 +16,10 @@ struct s_145404590_16 *sub_145404590(uint32_t a1, void *a2)
         return v1;
     }
     v2 = *(uint64_u *)(v1->f0x0_64 + 88);
-    if (v2 != (uint64_t)class_14651e490__vf11) {
+    if (__builtin_expect(!!(v2 != (uint64_t)class_14651e490__vf11), 0)) {
         return ((fn_t)v2)(v1, a2);
     }
-    if ((v1->f0x216_8 & 8) == 0) {
+    if (__builtin_expect(!!((v1->f0x216_8 & 8) == 0), 1)) {
         *(uint128_t *)a2 = *(uint128_t *)((void *)v1 + 16);
         return v1;
     }

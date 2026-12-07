@@ -28,7 +28,7 @@ void *sub_1424d4150(struct s_1424d4150_0 *a1, struct s_1424d4150_1 *a2)
             v4 = (struct s_1424d4150_34 *)sub_14552d120(v2->f0xc4_32, v2->f0xc8_64, v3);
             if (v4 != NULL) {
                 v5 = (struct s_1424d4150_35 *)sub_144e929d0(v4->f0x74_32);
-                if (v5 != NULL && (v5->f0x99_8 & 7) == 6) {
+                if (__builtin_expect(!!(v5 != NULL && (v5->f0x99_8 & 7) == 6), 1)) {
                     return (void *)v5;
                 }
             }

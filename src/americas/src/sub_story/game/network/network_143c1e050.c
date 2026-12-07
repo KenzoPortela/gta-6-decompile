@@ -11,7 +11,7 @@ int32_t sub_143c1e050(struct s_143c1e050_0 *a1, struct s_143c1e050_1 *a2)
 {
     struct s_143c1e050_32 *v1;
     struct s_143c1e050_33 *v2;
-    uint16_t v3;
+    int16_t v3;
     void *v4, *v6;
     uint64_t v5;
     uint32_t v7;

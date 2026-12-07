@@ -10,7 +10,7 @@ int32_t sub_1452e3b40(void)
     uint32_t v2;
 
     v1 = (uint32_t)sub_14502fd60();
-    if (v1 == -1) {
+    if (__builtin_expect(!!(v1 == -1), 0)) {
         v2 = 3;
     } else {
         v2 = *(uint32_u *)(g_1487668a0 + ((int64_t)v1 << 2));

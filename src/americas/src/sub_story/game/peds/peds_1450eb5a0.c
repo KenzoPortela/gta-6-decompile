@@ -36,7 +36,7 @@ int32_t sub_1450eb610(void *a1, uint16_t a2, uint32_t a3, uint8_t a4)
     uint64_t v7;
     uint8_t local_118[258];
 
-    if (a2 <= a3) {
+    if (__builtin_expect(!!(a2 <= a3), 0)) {
         v1 = 523;
     } else {
         v2 = a1 + ((uint64_t)a3 << 7);
@@ -44,21 +44,21 @@ int32_t sub_1450eb610(void *a1, uint16_t a2, uint32_t a3, uint8_t a4)
         if ((v3 & 2) != 0) {
             return 525;
         }
-        if (a4 == 0) {
+        if (__builtin_expect(!!(a4 == 0), 1)) {
             return 1;
         }
         if ((v3 & 4) != 0) {
             return 525;
         }
         v4 = *(uint32_u *)(v2 + 100);
-        if (v4 != 0) {
-            if ((uint8_t)sub_1400fce80(v4) == 0) {
+        if (__builtin_expect(!!(v4 != 0), 0)) {
+            if (__builtin_expect(!!((uint8_t)sub_1400fce80(v4) == 0), 1)) {
                 return 526;
             }
         }
         v5 = *(uint32_u *)(v2 + 96);
-        if (v5 != 0) {
-            if ((uint8_t)sub_1400fce80(v5) != 0) {
+        if (__builtin_expect(!!(v5 != 0), 0)) {
+            if (__builtin_expect(!!((uint8_t)sub_1400fce80(v5) != 0), 0)) {
                 return 526;
             }
         }

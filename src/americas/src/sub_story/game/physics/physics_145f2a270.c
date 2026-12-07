@@ -11,14 +11,14 @@ void sub_145f2a270(struct s_145f2a270_0 *a1)
     void *v5;
 
     v1 = a1->f0x0_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         return;
     }
     v2 = a1->f0x4_32;
     if (v1 <= v2) {
         return;
     }
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 0)) {
         v3 = a1->f0x8_64;
         if (v3 != 0) {
             sub_144d9c130(v3);

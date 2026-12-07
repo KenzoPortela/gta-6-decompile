@@ -20,7 +20,7 @@ int32_t class_1464a90c0::vf174(struct s_1400016d0_33 *a2, struct s_140102410_32 
     *(uint64_u *)local_148 = 64;
     *(uint8_t *)&local_178[47] = a4;
     v1 = (struct s_142e06e50_0 *)this->f0xee0_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         return sub_1416ce570(((struct class_1464a6520 *)(this)), a2, a3, *(uint8_t *)&local_178[47]);
     }
     sub_142e06e50(v1, ((struct s_140001550_33 *)(local_148)), a2, 0);
@@ -37,7 +37,7 @@ int32_t class_1464a90c0::vf174(struct s_1400016d0_33 *a2, struct s_140102410_32 
         if (v6 == NULL) goto continue_b10;
         v7 = v6->f0x30_32;
         v8 = *(uint32_u *)(v6->f0x28_64 + (v5 << 2));
-        if ((((v4 >> 22) ^ ((v8 >> 17) & 0x3ff)) | ((v8 & v7) ^ v7)) == 0) {
+        if (__builtin_expect(!!((((v4 >> 22) ^ ((v8 >> 17) & 0x3ff)) | ((v8 & v7) ^ v7)) == 0), 1)) {
             v9 = (struct s_1416ce570_1 *)((uint32_t)v5 * v6->f0x8_32 + v6->f0x0_64);
         } else {
             v9 = NULL;

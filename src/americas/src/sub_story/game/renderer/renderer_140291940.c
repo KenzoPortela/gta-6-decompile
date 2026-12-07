@@ -24,7 +24,7 @@ void sub_140291940(struct s_1402919a0_0 *a1, uint32_t a2, uint32_t a3, uint32_t 
 
 struct s_1402919a0_0 *sub_1402919a0(struct s_1402919a0_0 *a1, void *a2)
 {
-    if (a1->f0x10_8 == 1) {
+    if (__builtin_expect(!!(a1->f0x10_8 == 1), 0)) {
         sub_1402919f0(a1, a2);
     } else {
         sub_145206190(a1);

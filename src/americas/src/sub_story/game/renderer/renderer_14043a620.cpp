@@ -33,7 +33,7 @@ uint64_t sub_14043a630(struct class_1466d21b0 *a1, void *a2, struct s_14526f7b0_
         v1 = (struct s_14043a630_32 *)v1->f0x8_64;
     }
     v4 = *(uint32_u *)&g_14a938ae0;
-    if (v4 <= 0) {
+    if (__builtin_expect(!!(v4 <= 0), 1)) {
         return v4;
     }
     v5 = ((struct s_140082520_32 *)(((char *)((void *)&g_14a938ae0)) - ((int64_t)v4 << 7)));

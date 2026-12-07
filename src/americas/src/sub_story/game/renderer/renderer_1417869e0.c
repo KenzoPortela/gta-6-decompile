@@ -26,9 +26,9 @@ void sub_1417869e0(struct s_1417869e0_0 *a1, uint128_t a2, uint8_t a3)
         return;
     }
     v1 = (struct s_1417869e0_32 *)a1->f0x18_64;
-    if (v1 == NULL) {
-        v2 = a1->f0x19c_f32;
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         a1->f0x19c_32 = a2;
+        v2 = a1->f0x19c_f32;
         v3 = a1->f0x7c_32;
         v4 = as_f32((uint32_t)~(int32_t)-(int32_t)(as_f32((uint32_t)a2) < 0.0f) & as_u32(f32_min_x86(1.0f, as_f32((uint32_t)a2))));
         if (v3 != 0) {
@@ -36,7 +36,7 @@ void sub_1417869e0(struct s_1417869e0_0 *a1, uint128_t a2, uint8_t a3)
         }
     } else {
         v2 = a1->f0x19c_f32;
-        if ((v1->f0x54_8 & 1) != 0) {
+        if (__builtin_expect(!!((v1->f0x54_8 & 1) != 0), 0)) {
             v4 = as_f32((uint32_t)a2) - f32_round_floor(as_f32((uint32_t)a2));
             if (!(0.0f > v4)) {
                 if (1.0f > v4) goto L_b4;
@@ -63,7 +63,7 @@ void sub_1417869e0(struct s_1417869e0_0 *a1, uint128_t a2, uint8_t a3)
     a1->f0x198_f32 = v4;
     v10 = a1->f0x1be_8;
     v11 = (struct s_1417869e0_32 *)a1->f0x18_64;
-    if ((v10 & 4) != 0) {
+    if (__builtin_expect(!!((v10 & 4) != 0), 0)) {
         v12 = a1->f0x7c_32;
         v13 = a1->f0x90_64;
         *(uint64_u *)local_88 = v13;
@@ -90,7 +90,7 @@ void sub_1417869e0(struct s_1417869e0_0 *a1, uint128_t a2, uint8_t a3)
         }
         v11 = (struct s_1417869e0_32 *)a1->f0x18_64;
     }
-    if (((v11 == NULL) | a3) != 1) {
+    if (__builtin_expect(!!(((v11 == NULL) | a3) != 1), 0)) {
         v21 = a1->f0x19c_f32 - v2;
         a1->f0x1a8_f32 = v21;
         v22 = a1->f0x90_64;
@@ -115,13 +115,13 @@ void sub_1417869e0(struct s_1417869e0_0 *a1, uint128_t a2, uint8_t a3)
         sub_14516e760(v26, v27 + ((int64_t)v28 << 4), v27 + ((int64_t)v28 << 2));
         a1->f0x1a0_32 = a1->f0x198_32;
     }
-    if (a3 == 0) {
+    if (__builtin_expect(!!(a3 == 0), 0)) {
         if (a1->f0x18_64 == 0) {
             a1->f0x1a4_32 = a1->f0x19c_32;
         }
     } else {
-        a1->f0x1a4_32 = a1->f0x19c_32;
         a1->f0x1be_8 = a1->f0x1be_8 | 2;
+        a1->f0x1a4_32 = a1->f0x19c_32;
     }
     return;
 }

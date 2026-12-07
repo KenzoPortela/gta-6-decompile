@@ -29,7 +29,7 @@
 int32_t sub_1458005b0(struct s_1458005b0_0 *a1)
 {
     uint64_t rsi;
-    uint32_t v1, v4, v6;
+    int32_t v1, v4, v6;
     uint64_t v2, v5;
     void *v3;
     struct s_1458005b0_32 *v7;
@@ -38,7 +38,7 @@ int32_t sub_1458005b0(struct s_1458005b0_0 *a1)
     uint8_t local_50[48];
 
     local_59 = 0;
-    if ((uint8_t)sub_141465930(a1, 5, &local_59) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_141465930(a1, 5, &local_59) == 0), 1)) {
         return 0;
     }
     v1 = (rsi & 0xffffffffffffff00) | 1;
@@ -99,7 +99,7 @@ int8_t sub_1458006e0(struct s_1458006e0_0 *a1, void *a2)
             if (v4 == NULL) goto continue_b6;
             v5 = (void *)v4->f0x18_64;
             v6 = VCALL(v5, 8)(v5, a2);
-            if ((uint8_t)v6 != 0) {
+            if (__builtin_expect(!!((uint8_t)v6 != 0), 1)) {
                 return 1;
             }
             v3 = a1->f0x8cc_32;

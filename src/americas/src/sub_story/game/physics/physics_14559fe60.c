@@ -14,10 +14,10 @@ void *sub_14559fe60(struct s_14559fe60_0 *a1)
     int32_t v1;
     uint64_t v2, v3, v5, v7, v11;
     void *v4, *v8;
-    uint32_t v6, v9, v10;
+    int32_t v6, v9, v10;
 
     v1 = a1->f0x4_32;
-    if (v1 >= 1) {
+    if (__builtin_expect(!!(v1 >= 1), 0)) {
         v2 = 0;
         do {
             v3 = v2 << 3;
@@ -37,7 +37,7 @@ void *sub_14559fe60(struct s_14559fe60_0 *a1)
         *(v256_u *)(v4 + 40) = v256(0, 0, 0, 0);
         *(v256_u *)(v4 + 8) = v256(0, 0, 0, 0);
         *(ptr_u *)v4 = (void *)&g_14667dce0;
-        if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+        if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
             sub_1455db994();
         }
         *(uint64_u *)(v4 + 72) = 0;

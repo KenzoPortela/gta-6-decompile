@@ -9,7 +9,7 @@ void sub_145efcc00(void)
     uint64_t v1;
 
     v1 = *(uint64_u *)&g_149fefa80;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         sub_144d9c130(v1);
     }
     *(uint64_u *)&g_149fefa80 = 0;

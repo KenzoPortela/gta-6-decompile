@@ -17,8 +17,8 @@ uint64_t sub_143653ab0(struct s_143653ab0_0 *a1, void *a2, void *a3)
 
     if (a1->f0x60_64 == 0) {
         sub_143653b70(local_38, a2, a1->f0x20_64, a3);
-        v1 = (struct s_1436313d0_0 *)a1->f0x60_64;
         v2 = *(ptr_u *)local_38;
+        v1 = (struct s_1436313d0_0 *)a1->f0x60_64;
         if (v1 == v2) {
             if (v2 != NULL) {
                 sub_143631620(v2);
@@ -33,7 +33,7 @@ uint64_t sub_143653ab0(struct s_143653ab0_0 *a1, void *a2, void *a3)
         }
     }
     v3 = a1->f0x10_64;
-    if (v3 == 0) {
+    if (__builtin_expect(!!(v3 == 0), 0)) {
         return v3;
     }
     *(uint64_u *)&local_38[24] = 0;

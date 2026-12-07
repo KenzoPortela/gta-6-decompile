@@ -90,10 +90,10 @@ void sub_1401137e0(struct s_1401137e0_0 *a1, int32_t a2, void *a3)
     uint128_t v4, v5, v6, v7, v14, v15, v16, v17, v18, v19, v20, v21, v22, v23, v24, v25;
     int32_t v8;
     void *v9;
-    int16_t v10;
+    uint16_t v10;
     uint8_t local_68[48];
 
-    if (a2 == -1) {
+    if (__builtin_expect(!!(a2 == -1), 1)) {
         v1 = a1->f0x0_64 + (uint64_t)a1->f0x1d8_32 * 48;
         v2 = *(v256_u *)v1;
         v3 = *(v256_u *)(v1 + 16);

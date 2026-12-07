@@ -18,8 +18,8 @@ void sub_142565870(struct s_142565870_0 *a1, uint32_t a2)
     }
     v3 = a1->f0x4_32;
     if (v3 != 0) {
-        v4 = ((uint64_t)v3 << 3) + ((uint64_t)v3 << 4);
         v5 = a1->f0x8_64 + 16;
+        v4 = ((uint64_t)v3 << 3) + ((uint64_t)v3 << 4);
         v6 = 0;
         do {
             v7 = v1 + v6;

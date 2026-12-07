@@ -9,7 +9,7 @@ struct s_140001830_35 *class_1461d8dd0::vf50(struct s_140001830_35 *a2)
 {
     struct s_141f73c40_32 *v1;
 
-    if (this->f0x2d4_32 != 0) {
+    if (__builtin_expect(!!(this->f0x2d4_32 != 0), 0)) {
         v1 = (struct s_141f73c40_32 *)this->f0x2d8_64;
         a2->f0x10_64 = v1->f0x10_64;
         *(uint128_u *)a2 = *(uint128_u *)v1;

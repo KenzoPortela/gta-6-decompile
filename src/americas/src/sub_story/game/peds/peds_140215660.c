@@ -11,7 +11,7 @@ void sub_140215660(struct s_140215660_0 *a1)
         sub_140c31030((void *)a1 + 88);
     }
     v1 = a1->f0x40_64;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         ((fn_t)v1)(((uint64_t)a1 + 39) & 0xfffffffffffffff0); return;
     }
     return;

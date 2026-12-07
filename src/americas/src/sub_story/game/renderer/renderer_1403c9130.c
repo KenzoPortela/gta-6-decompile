@@ -18,12 +18,12 @@ float sub_1403c9130(uint32_t a1)
     float v8;
 
     v1 = (struct s_1403c9130_32 *)sub_144db7b80(a1);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         if ((*(uint8_t *)(sub_144e59150(a1) + 43) & 2) != 0) {
             return -1.0f;
         }
         v2 = (struct s_1403c9130_35 *)sub_145226dc0(a1);
-        if (v2 == NULL) {
+        if (__builtin_expect(!!(v2 == NULL), 1)) {
             return 180.0f;
         }
         v3 = v2->f0x664_32;
@@ -34,7 +34,7 @@ float sub_1403c9130(uint32_t a1)
         v5 = *(uint32_u *)(v4->f0x28_64 + ((uint64_t)(v3 & 0x1ffff) << 2));
         if ((~v5 & v4->f0x30_32) == 0) {
             if ((v5 & 0x7fe0000) == (v3 & 0xfffe0000)) {
-                if (v4->f0x0_64 != 0) {
+                if (__builtin_expect(!!(v4->f0x0_64 != 0), 1)) {
                     return -1.0f;
                 }
             }

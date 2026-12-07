@@ -13,7 +13,7 @@ int8_t sub_144e3fa30(uint32_t a1)
 
     v1 = (struct s_144e3fa30_32 *)sub_144db7b80(a1);
     v2 = v1 != NULL;
-    if (v2) {
+    if (__builtin_expect(!!(v2), 0)) {
         v3 = (uint8_t)sub_144e3fa60(v1->f0x20_64);
     } else {
         v3 = __clobbered_rcx;

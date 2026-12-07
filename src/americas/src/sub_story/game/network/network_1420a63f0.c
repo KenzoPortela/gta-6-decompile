@@ -26,7 +26,7 @@ int8_t sub_1420a63f0(void)
     v1->f0x5c4_32 = 0;
     v4 = (void *)v1 + 1488;
     v5 = (void *)v1->f0x5c8_64;
-    if (v4 != v5 && v5 != NULL) {
+    if (__builtin_expect(!!(v4 != v5 && v5 != NULL), 0)) {
         sub_144d9c130(v5);
     }
     v1->f0x5c8_64 = (uint64_t)v4;

@@ -12,11 +12,11 @@ void sub_145078170(void *a1, uint8_t a2, struct s_145078170_2 *a3)
 {
     uint64_t v1, v7, v10, v11, v14, v18, v19;
     void *v2, *v3, *v4, *v9, *v12, *v13, *v17;
-    uint32_t v5, v6, v8, v16, v20;
+    int32_t v5, v6, v8, v16, v20;
     struct s_145078170_32 *v15;
 
     v1 = *(uint64_u *)(a3->f0x0_64 + 24);
-    if (v1 == (uint64_t)sub_1450b1cc0) {
+    if (__builtin_expect(!!(v1 == (uint64_t)sub_1450b1cc0), 0)) {
         sub_1450b1cc0(a3, a1);
     } else if (v1 == (uint64_t)class_1465ea210__vf3) {
         class_1465ea210__vf3((struct class_1465ea210 *)a3, a1);
@@ -29,7 +29,7 @@ void sub_145078170(void *a1, uint8_t a2, struct s_145078170_2 *a3)
     v3 = v2 + 96;
     v4 = v2 + 100;
     v5 = *(uint32_u *)v4;
-    if (v5 == *(uint32_u *)v3) {
+    if (__builtin_expect(!!(v5 == *(uint32_u *)v3), 0)) {
         v6 = (v5 > 1 ? v5 >> 1 : 1) + v5;
         v7 = sub_144d9c140(8, (uint64_t)v6 << 3);
         v8 = *(uint32_u *)v4;

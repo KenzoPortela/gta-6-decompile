@@ -19,8 +19,8 @@ struct s_142036dd0_0 *sub_142036dd0(struct s_142036dd0_0 *a1, struct s_142036dd0
     if (v1 == 0) {
         return a1;
     }
-    v2 = (uint64_t)v1 * 176;
     v3 = (struct s_142036dd0_32 *)a2->f0x8_64;
+    v2 = (uint64_t)v1 * 176;
     v4 = (struct s_142036dd0_33 *)sub_144d9c140(16, v2);
     a1->f0x8_64 = (uint64_t)v4;
     if (v4 == NULL) {
@@ -33,7 +33,7 @@ struct s_142036dd0_0 *sub_142036dd0(struct s_142036dd0_0 *a1, struct s_142036dd0
         v4->f0x50_64 = v3->f0x50_64;
         *(uint128_u *)&v4->f0x58_32 = 0;
         v5 = v3->f0x5c_32;
-        if (v5 != 0) {
+        if (__builtin_expect(!!(v5 != 0), 0)) {
             v6 = (void *)v3->f0x60_64;
             v7 = (uint64_t)v5 << 6;
             local_60 = (uint64_t)v6;

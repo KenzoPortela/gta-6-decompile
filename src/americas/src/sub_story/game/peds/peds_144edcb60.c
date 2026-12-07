@@ -14,7 +14,7 @@ int8_t sub_144edcb60(uint32_t a1)
     v1 = (struct s_144edcb60_32 *)sub_144da10f0(a1);
     if (v1 != NULL) {
         v2 = (struct s_144edcb60_33 *)sub_144f3ea40(v1->f0x668_64, 306);
-        if (v2 != NULL) {
+        if (__builtin_expect(!!(v2 != NULL), 0)) {
             return (v2->f0x4dc_8 & 8) >> 3;
         }
     }

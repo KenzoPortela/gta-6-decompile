@@ -11,12 +11,12 @@ void sub_1401d73b0(struct class_14646f330 *a1, struct s_1401d73b0_1 *a2, struct 
     struct s_144e51960_0 *v1;
     int16_t v2;
     uint64_t v3, v4, v8, v13;
-    uint32_t v5, v9, v10, v11;
+    int32_t v5, v9, v10, v11;
     void *v6;
-    uint16_t v7, v12;
+    int16_t v7, v12;
 
     v1 = (struct s_144e51960_0 *)a2->f0x18_64;
-    if ((uint8_t)sub_144e51960(v1) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_144e51960(v1) == 0), 0)) {
         v2 = a2->f0x34_16;
         if (v2 < 1) {
             return;
@@ -46,7 +46,7 @@ void sub_1401d73b0(struct class_14646f330 *a1, struct s_1401d73b0_1 *a2, struct 
         v11 = v10 + 1;
         a3->f0x4_32 = v11;
         *(ptr_u *)((void *)a3 + ((uint64_t)v10 << 3) + 8) = v1;
-        if (a4 != 0) {
+        if (__builtin_expect(!!(a4 != 0), 0)) {
             v12 = a2->f0xd8_16;
             v13 = a2->f0x18_64;
             if (((v13 == 0) | (v12 == 0xffff)) == 0) {

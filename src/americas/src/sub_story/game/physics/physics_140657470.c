@@ -25,7 +25,7 @@ void sub_140657470(struct s_140657470_0 *a1, void *a2)
     v5 = v_shuffle32x4(v_fmul32x4(v4, v4), 0, 0, 1, 2, 7);
     v6 = v_fadd32x4(v_shuffle32x4(v5, v5, 0, 2, 4, 6), v_shuffle32x4(v5, v5, 1, 3, 5, 7));
     v7 = v_fadd32x4(v_shuffle32x4(v6, v6, 0, 2, 4, 6), v_shuffle32x4(v6, v6, 1, 3, 5, 7));
-    if (v3 == 1024) {
+    if (__builtin_expect(!!(v3 == 1024), 0)) {
         if (a1->f0x54_f32 > as_f32((uint32_t)v7)) {
             v8 = (void *)v2 + ((uint64_t)a1->f0x50_32 << 4);
             *(uint32_u *)(v8 + 8) = v7;

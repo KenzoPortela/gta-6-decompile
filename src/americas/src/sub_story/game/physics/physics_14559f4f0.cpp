@@ -14,7 +14,7 @@ void *class_14667ad00::vf24(void *a2, uint64_t a3, void *a4)
     uint128_t local_28;
 
     v1 = (uint8_t)sub_145022fb0(this, a3);
-    if (v1 == 255) {
+    if (__builtin_expect(!!(v1 == 255), 0)) {
         local_28 = *(uint128_t *)a4;
         ((struct class_146622660 *)((struct class_146622660 *)this))->vf24(a2, __noarg, &local_28);
     } else {

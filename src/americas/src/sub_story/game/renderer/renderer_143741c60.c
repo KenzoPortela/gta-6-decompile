@@ -20,8 +20,8 @@ int32_t sub_143741c60(uint64_t a1, void *a2, uint16_t a3)
         v2 = 0;
         do {
             v4 = sub_140e40160(v1, *(uint32_u *)(a2 + (v3 << 2)));
-            v5 = v3 + 1;
             v2 = v2 | ((uint8_t)v4 == 0 ? 0 : (uint32_t)1 << ((uint8_t)v3 & 0x1f));
+            v5 = v3 + 1;
             v3 = v5;
         } while (a3 != v3);
     }

@@ -14,11 +14,11 @@ int32_t class_1461ecef0::vf5(void *a2, uint64_t a3)
 
     v1 = this->f0x10_32;
     v2 = this->f0x20_32;
-    if (v2 != v1) {
+    if (__builtin_expect(!!(v2 != v1), 1)) {
         v3 = this->f0x40_64;
     } else {
-        v4 = this->f0x24_32;
         v3 = this->f0x40_64;
+        v4 = this->f0x24_32;
         if (v3 == v4) {
             v5 = (void *)this->f0x8_64;
             v6 = ((uint64_t)v1 & 0xffffffffffffff00) | (uint8_t)(((int32_t (*)(FD_ANYARGS))VCALL(v5, 9))(v5, a2, 0, this->f0x18_32, 0, a3, v2, v4)   > -1);

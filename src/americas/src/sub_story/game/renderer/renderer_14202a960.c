@@ -20,13 +20,13 @@ void *sub_14202a960(uint32_t a1, uint32_t a2)
 
     v1 = *(ptr_u *)&g_148766ad0;
     v2 = a1;
-    if (a1 == 0) {
+    if (__builtin_expect(!!(a1 == 0), 0)) {
         v3 = NULL;
     } else {
         v3 = (void *)sub_144d9c140(8, v2 * 168);
     }
     v4 = a2;
-    if (a2 != 0) {
+    if (__builtin_expect(!!(a2 != 0), 0)) {
         v5 = v4 * 168;
         v6 = v1 + 164;
         local_50 = (uint64_t)v6;
@@ -51,8 +51,8 @@ void *sub_14202a960(uint32_t a1, uint32_t a2)
     }
     if (a2 != a1) {
         v10 = v4 * 168;
-        v11 = *(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5192;
         v12 = v3 + v10;
+        v11 = *(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5192;
         v13 = v2 * 168 - v10;
         do {
             if (v12 == NULL) goto continue_b13;

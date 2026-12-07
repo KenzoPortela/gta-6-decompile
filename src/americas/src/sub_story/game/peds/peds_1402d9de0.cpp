@@ -14,7 +14,7 @@ int32_t class_146523ca0::vf154()
     uint32_t v3;
 
     v1 = (struct s_140d8a700_0 *)this->f0x6d8_64;
-    if ((uint8_t)sub_140299090(v1) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_140299090(v1) != 0), 0)) {
         if ((uint8_t)sub_140d8a6f0(v1) == 0) {
             return 0;
         }

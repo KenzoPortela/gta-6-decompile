@@ -59,7 +59,7 @@ int32_t sub_140fa1440(struct s_140fa1440_0 *a1, uint32_t a2, struct s_140fa1440_
     local_58 = a2;
     v1 = (uint32_t)sub_14006a9c0(a2);
     local_54 = v1;
-    if (v1 == 2) {
+    if (__builtin_expect(!!(v1 == 2), 0)) {
         v2 = 0;
     } else {
         __chkstk();
@@ -158,9 +158,9 @@ void sub_140fa1680(struct s_140fa1680_0 *a1, uint32_t a2, uint8_t a3, struct s_1
     uint64_t local_60;
 
     local_61 = a3;
-    if ((a3 & 1) != 0) {
+    if (__builtin_expect(!!((a3 & 1) != 0), 1)) {
         v1 = a1->f0x1fc_32;
-        if (v1 != 0) {
+        if (__builtin_expect(!!(v1 != 0), 1)) {
             v2 = (void *)a1->f0x200_64;
             v3 = v2 + ((uint64_t)v1 << 3);
             do {
@@ -230,7 +230,7 @@ void sub_140fa1680(struct s_140fa1680_0 *a1, uint32_t a2, uint8_t a3, struct s_1
                             v29 = v33 >= a2 ? v31 : ~v31 + v29;
                             v30 = (struct s_140fa1680_35 *)(v33 < a2 ? (uint64_t)v32 + 24 : (uint64_t)v30);
                         } while ((int64_t)v29 > 0);
-                        if ((uint64_t)v30 != (uint64_t)v28 + (uint64_t)v27 * 24 && v30->f0x0_32 == a2) {
+                        if (__builtin_expect(!!((uint64_t)v30 != (uint64_t)v28 + (uint64_t)v27 * 24 && v30->f0x0_32 == a2), 1)) {
                             v34 = v30->f0xc_32;
                             if (v34 != 0) {
                                 v35 = a4->f0x4_32;
@@ -319,8 +319,8 @@ void sub_140fa1680(struct s_140fa1680_0 *a1, uint32_t a2, uint8_t a3, struct s_1
         v63 = v62->f0x4_32;
         if (v63 == 0) goto continue_b65;
         v64 = (void *)v62->f0x8_64;
-        v65 = a4->f0x4_32;
         v66 = (void *)a4->f0x8_64;
+        v65 = a4->f0x4_32;
         v67 = v65 + v63;
         if (v67 > a4->f0x0_32) {
             if (v65 != 0) {
@@ -354,13 +354,13 @@ void sub_140fa1b30(struct s_140fa1b30_0 *a1, struct s_140fa1b30_1 *a2, struct s_
     uint32_t local_ec;
 
     v1 = (void *)a5;
-    if (a1 != NULL) {
+    if (__builtin_expect(!!(a1 != NULL), 1)) {
         if (a2 == NULL) {
             local_ec = 0;
             v2 = 0;
         } else {
             v3 = a2->f0x4_32;
-            if (v3 == 0) {
+            if (__builtin_expect(!!(v3 == 0), 0)) {
                 local_ec = 0;
                 v2 = 0;
             } else {
@@ -374,7 +374,7 @@ void sub_140fa1b30(struct s_140fa1b30_0 *a1, struct s_140fa1b30_1 *a2, struct s_
             v6 = 0;
             v7 = v4;
             do {
-                if ((uint8_t)v2 == 0) {
+                if (__builtin_expect(!!((uint8_t)v2 == 0), 1)) {
                     v8 = 1.0f;
                 } else {
                     v9 = (float)*(int32_u *)(a2->f0x8_64 + (v6 << 2)) * 0.01f;
@@ -412,7 +412,7 @@ void sub_140fa1b30(struct s_140fa1b30_0 *a1, struct s_140fa1b30_1 *a2, struct s_
             rsi = 255;
         }
     }
-    if (a3 == NULL) {
+    if (__builtin_expect(!!(a3 == NULL), 0)) {
         return;
     }
     if (a4 == NULL) {

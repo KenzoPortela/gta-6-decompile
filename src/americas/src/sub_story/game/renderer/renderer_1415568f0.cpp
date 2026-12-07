@@ -39,7 +39,7 @@ struct class_1465cfb50 *class_1465cfb50::vf3(uint32_t a2)
             break;
         }
     }
-    if (v1->f0x18_64 != 0) {
+    if (__builtin_expect(!!(v1->f0x18_64 != 0), 0)) {
         sub_140189080(v1, this);
     }
     return this;
@@ -57,7 +57,7 @@ void class_1465cfb50::ctor_2()
     }
     this->f0xec_32 = 0;
     v2 = this->f0xf0_64;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         sub_144d9c130(v2);
     }
     this->f0xe8_32 = 0;

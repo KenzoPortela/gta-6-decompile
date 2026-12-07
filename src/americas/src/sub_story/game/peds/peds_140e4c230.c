@@ -36,7 +36,7 @@ void sub_140e4c230(struct class_14641c978 *a1, uint64_t a2, void *a3)
         v3 = *(ptr_u *)v2;
         if (v3 != NULL) {
             v4 = (struct s_140e4c230_33 *)v3->f0x48_64;
-            if (((v4 == NULL) | ((v3->f0x154_8 & 1) == 0)) == 0) {
+            if (__builtin_expect(!!(((v4 == NULL) | ((v3->f0x154_8 & 1) == 0)) == 0), 0)) {
                 VCALL(v4, 34)(v4, local_108, v3, a2);
                 v5 = *(uint16_u *)&local_108[8];
                 v6 = *(uint8_t *)&local_108[10];
@@ -102,7 +102,7 @@ void sub_140e4c230(struct class_14641c978 *a1, uint64_t a2, void *a3)
         v26 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v24 >> 17) & 0x1f) << 3));
         if (v26 != NULL) {
             v27 = *(uint32_u *)(v26->f0x28_64 + (v25 << 2));
-            if (((v27 >> 17) & 0x3ff) == v24 >> 22 && (v28 = v26->f0x30_32, (v27 & v28) == v28) && v26->f0x0_64 != 0) {
+            if (__builtin_expect(!!(((v27 >> 17) & 0x3ff) == v24 >> 22 && (v28 = v26->f0x30_32, (v27 & v28) == v28) && v26->f0x0_64 != 0), 0)) {
                 a1->f0x98_32 = 0x1ffff;
             }
         }

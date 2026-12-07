@@ -33,7 +33,7 @@ int32_t class_146522ee0::vf27(int32_t a2, uint32_t a3)
     uint32_t v1;
 
     if (a2 >= 0) {
-        if (a2 == 1) {
+        if (__builtin_expect(!!(a2 == 1), 1)) {
             if (a3 == 1) {
                 sub_1417b7f00(((struct class_1463fa7c0 *)(this)));
                 return 0;
@@ -50,7 +50,7 @@ int32_t class_146522ee0::vf27(int32_t a2, uint32_t a3)
             return 0;
         }
         if (a2 == 0) {
-            if (a3 == 1) {
+            if (__builtin_expect(!!(a3 == 1), 1)) {
                 sub_1417b7f30(this);
                 return 0;
             }
@@ -64,7 +64,7 @@ int32_t class_146522ee0::vf27(int32_t a2, uint32_t a3)
             sub_1417b8020(this);
             return 0;
         }
-        if (a2 != 2 || a3 == 1) {
+        if (__builtin_expect(!!(a2 != 2 || a3 == 1), 0)) {
             return 1;
         }
     }
@@ -78,7 +78,7 @@ int32_t class_146522ee0::vf27(int32_t a2, uint32_t a3)
 
 void sub_1417b7f00(struct class_1463fa7c0 *a1)
 {
-    if ((uint8_t)sub_140eccea0(((struct class_1463ca1c0 *)(a1)), 0) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_140eccea0(((struct class_1463ca1c0 *)(a1)), 0) != 0), 0)) {
         sub_14546c910(((struct class_1463ca1c0 *)(a1)), 2); return;
     }
     return;
@@ -121,7 +121,7 @@ void sub_1417b7f30(struct class_146522ee0 *a1)
         if (v5 != -1) {
             sub_1451ba480(((struct class_1463ca1c0 *)(a1)), 4);
             v6 = (struct s_1417b7f30_34 *)a1->f0x130_64;
-            if (v6 == NULL) {
+            if (__builtin_expect(!!(v6 == NULL), 1)) {
                 v4 = 1;
                 sub_14546c910(((struct class_1463ca1c0 *)(a1)), v4); return;
             }

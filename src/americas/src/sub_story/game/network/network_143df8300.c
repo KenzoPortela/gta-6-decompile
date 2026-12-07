@@ -9,7 +9,7 @@ int32_t sub_143df8300(void *a1, struct s_143df8300_1 *a2)
 {
     struct s_143df8300_32 *v1;
     uint64_t v2;
-    uint32_t v3;
+    int32_t v3;
     int64_t v4;
 
     if (a2 == NULL) {

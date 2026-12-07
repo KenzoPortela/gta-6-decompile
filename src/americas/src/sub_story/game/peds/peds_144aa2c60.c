@@ -39,7 +39,7 @@ int32_t sub_144aa2c60(uint32_t a1, uint8_t a2)
             }
             v5 = v5 + 1;
         } while (v3 != v5);
-        if (v6 > 49) {
+        if (__builtin_expect(!!(v6 > 49), 0)) {
             return 0;
         }
         sub_1424ef720(a1);

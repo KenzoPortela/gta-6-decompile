@@ -10,7 +10,7 @@ void sub_1428fc5b0(void *a1, struct s_1428fc5b0_1 *a2, uint64_t a3, uint64_t a4,
     v1 = a5;
     v2 = a6;
     v3 = a7;
-    if (a1 == NULL || a2 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL || a2 == NULL), 0)) {
         return;
     }
     memcpy(a2, a1, 272);
@@ -31,8 +31,8 @@ void sub_1428fc5b0(void *a1, struct s_1428fc5b0_1 *a2, uint64_t a3, uint64_t a4,
             v6 = a4;
             break;
         case 3:
-            a2->f0xa8_64 = v1;
             a2->f0xb0_64 = v2;
+            a2->f0xa8_64 = v1;
             v6 = v1;
             break;
         case 4:
@@ -67,8 +67,8 @@ void sub_1428fc5b0(void *a1, struct s_1428fc5b0_1 *a2, uint64_t a3, uint64_t a4,
             v9 = a4;
             break;
         case 3:
-            a2->f0x1b8_64 = v1;
             a2->f0x1c0_64 = v2;
+            a2->f0x1b8_64 = v1;
             v9 = v1;
             break;
         case 4:
@@ -103,8 +103,8 @@ void sub_1428fc5b0(void *a1, struct s_1428fc5b0_1 *a2, uint64_t a3, uint64_t a4,
             v12 = a4;
             break;
         case 3:
-            a2->f0x2c8_64 = v1;
             a2->f0x2d0_64 = v2;
+            a2->f0x2c8_64 = v1;
             v12 = v1;
             break;
         case 4:
@@ -139,8 +139,8 @@ void sub_1428fc5b0(void *a1, struct s_1428fc5b0_1 *a2, uint64_t a3, uint64_t a4,
             v15 = a4;
             break;
         case 3:
-            a2->f0x3d8_64 = v1;
             a2->f0x3e0_64 = v2;
+            a2->f0x3d8_64 = v1;
             v15 = v1;
             break;
         case 4:
@@ -174,8 +174,8 @@ void sub_1428fc5b0(void *a1, struct s_1428fc5b0_1 *a2, uint64_t a3, uint64_t a4,
             a3 = a4;
             break;
         case 3:
-            a2->f0x4e8_64 = v1;
             a2->f0x4f0_64 = v2;
+            a2->f0x4e8_64 = v1;
             a3 = v1;
             break;
         case 4:

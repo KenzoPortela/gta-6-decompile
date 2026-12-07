@@ -11,7 +11,7 @@ uint64_t class_146644540::vf4()
     float v4;
 
     v1 = ((struct s_142103650_33 *)(*(ptr_u *)(((char *)(sub_145073c10())) + 568)));
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = 0;
     } else {
         v3 = atan2f((uint128_t)v1->f0x28_32 ^ u128(0x8000000080000000, 0x8000000080000000), v1->f0x48_32);

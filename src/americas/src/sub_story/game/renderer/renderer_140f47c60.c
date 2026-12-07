@@ -9,7 +9,7 @@
 
 void sub_140f47c60(uint32_t a1)
 {
-    int32_t v1, v4, v18, v20, v38, v40;
+    uint32_t v1, v4, v18, v20, v38, v40;
     uint32_t v2, v3, v6, v16, v17, v19, v22, v36, v37, v39, v42, v56, v57;
     bool v5, v21, v41;
     uint64_t v7, v8, v9, v10, v11, v12, v13, v14, v15, v24, v25, v26, v27, v29, v31, v32, v33, v34, v44,
@@ -30,7 +30,7 @@ void sub_140f47c60(uint32_t a1)
         v4 = (a1 >> 24) & 1 ? (v1 < 128 ? v1 : 128) + v3 : (uint32_t)v1;
         v5 = v4 < 128;
         v6 = v5 ? v4 : 128;
-        if (v4 > 0) {
+        if (__builtin_expect(!!(v4 > 0), 0)) {
             if ((a1 >> 24) & 1) {
                 memset(g_1491aca1c, 0, ((uint64_t)(v6 - 1) << 3) + 8);
             } else {
@@ -43,12 +43,12 @@ void sub_140f47c60(uint32_t a1)
                     *(uint64_u *)v11 = 0;
                     if (v9 < v3 && (int32_t)(v8 + v9) < 128) {
                         v12 = v7 + v10;
-                        *(uint64_u *)v11 = *(uint64_u *)v12;
                         *(uint64_u *)v12 = 0;
+                        *(uint64_u *)v11 = *(uint64_u *)v12;
                     }
                     v9 = v9 + 1;
                 } while (v6 != v9);
-                if (v6 < v3) {
+                if (__builtin_expect(!!(v6 < v3), 0)) {
                     v13 = (uint64_t)v6 << 1;
                     v14 = v6;
                     while (v13 <= 127) {
@@ -63,8 +63,8 @@ void sub_140f47c60(uint32_t a1)
             }
         }
         v16 = v2 & ((a1 >> 24) & 1 ? (uint32_t)0 : 0x7fffffff);
-        *(uint32_u *)&g_1491aca18 = v16;
         *(uint32_u *)&g_1491aca14 = v16 > 127 ? 128 : v16;
+        *(uint32_u *)&g_1491aca18 = v16;
         v17 = atomic_add32((uint64_t)&g_1491aca10, 1);
     }
     if (((uint8_t)a1 & 2) != 0) {
@@ -73,8 +73,8 @@ void sub_140f47c60(uint32_t a1)
         v20 = (a1 >> 24) & 1 ? (v18 < 128 ? v18 : 128) + v19 : (uint32_t)v18;
         v21 = v20 < 128;
         v22 = v21 ? v20 : 128;
-        if (v20 > 0) {
-            if ((a1 >> 24) & 1) {
+        if (__builtin_expect(!!(v20 > 0), 0)) {
+            if (__builtin_expect(!!((a1 >> 24) & 1), 0)) {
                 v23 = (struct s_140f480d0_0 *)&g_1491886cc;
                 v24 = v22;
                 for (;;) {
@@ -129,8 +129,8 @@ void sub_140f47c60(uint32_t a1)
     v40 = (a1 >> 24) & 1 ? (v38 < 128 ? v38 : 128) + v39 : (uint32_t)v38;
     v41 = v40 < 128;
     v42 = v41 ? v40 : 128;
-    if (v40 >= 1) {
-        if ((a1 >> 24) & 1) {
+    if (__builtin_expect(!!(v40 >= 1), 0)) {
+        if (__builtin_expect(!!((a1 >> 24) & 1), 1)) {
             v43 = (struct s_140f480d0_0 *)&g_147bba4dc;
             v44 = v42;
             for (;;) {

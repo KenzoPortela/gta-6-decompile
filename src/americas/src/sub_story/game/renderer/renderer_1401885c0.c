@@ -64,7 +64,7 @@ void sub_1401885c0(struct s_1401885c0_0 *a1)
     sub_1400f25f0((void *)a1 + 1096);
     v11 = (void *)a1->f0x460_64;
     v12 = a1->f0x45c_32;
-    if (v12 != 0) {
+    if (__builtin_expect(!!(v12 != 0), 0)) {
         v13 = v11;
         v14 = v12;
         for (;;) {
@@ -78,14 +78,14 @@ void sub_1401885c0(struct s_1401885c0_0 *a1)
             if (v14 == 0) break;
         }
     }
-    if ((uint64_t)a1 + 1128 != (uint64_t)v11 && v11 != NULL) {
+    if (__builtin_expect(!!((uint64_t)a1 + 1128 != (uint64_t)v11 && v11 != NULL), 0)) {
         sub_144d9c130(v11);
     }
     a1->f0x458_32 = 8;
     a1->f0x460_64 = 0;
     a1->f0x234_32 = 0;
     v16 = (void *)a1->f0x238_64;
-    if ((uint64_t)a1 + 576 != (uint64_t)v16 && v16 != NULL) {
+    if (__builtin_expect(!!((uint64_t)a1 + 576 != (uint64_t)v16 && v16 != NULL), 0)) {
         sub_144d9c130(v16);
     }
     a1->f0x230_32 = 128;

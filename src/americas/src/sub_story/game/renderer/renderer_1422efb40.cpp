@@ -95,8 +95,8 @@ uint64_t class_1461b11d0::sub_1422efca0()
     v3 = (void *)VCALL(&self->f0x10_64, 1)(((char *)((void *)self)) + 16, local_48);
     if (((v3 == NULL) | (v2 == NULL)) == 0) {
         VCALL(v2, 2)(v2, &local_28);
-        v4 = local_28;
         *(uint64_u *)&local_48[8] = 0xffffffff00000003;
+        v4 = local_28;
         *(uint32_u *)&local_48[16] = 1;
         *(ptr_u *)local_48 = (void *)&g_146315970;
         *(uint64_u *)&local_48[24] = v4;
@@ -167,8 +167,8 @@ void class_1461b11d0::vf17(uint32_t a2)
     v7 = (void *)VCALL(&self->f0x10_64, 1)(((char *)((void *)self)) + 16, local_50);
     if (((v7 == NULL) | (v6 == NULL)) == 0) {
         VCALL(v6, 2)(v6, &local_58);
-        v8 = local_58;
         *(ptr_u *)local_50 = (void *)&g_146315970;
+        v8 = local_58;
         *(uint64_u *)&local_50[24] = v8;
         *(uint32_u *)&local_50[8] = 5;
         *(uint32_u *)&local_50[12] = a2;

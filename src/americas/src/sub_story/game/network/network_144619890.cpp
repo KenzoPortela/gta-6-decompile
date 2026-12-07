@@ -58,8 +58,8 @@ struct class_146640550 *class_146640550::ctor()
     *(uint64_u *)(((char *)((void *)this)) + 284) = 0x3c23d70a3f800000;
     *(uint64_u *)(((char *)((void *)this)) + 304) = 0x47c34ff347c34ff3;
     *(uint64_u *)(((char *)((void *)this)) + 312) = 0x47c34ff347c34ff3;
-    this->f0x140_8 = 0;
     this->f0x144_64 = 0x3dcccccd42b40000;
+    this->f0x140_8 = 0;
     return this;
 }
 

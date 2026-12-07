@@ -9,7 +9,7 @@ uint64_t sub_142bc3860(uint64_t a1, uint32_t a2, struct s_142bc3860_2 *a3)
     struct s_142bc3860_32 *v1;
     uint64_t v2, v5, v6, v7;
     void *v3, *v10;
-    uint32_t v4, v8, v9;
+    int32_t v4, v8, v9;
 
     v1 = (struct s_142bc3860_32 *)a3->f0x8_64;
     v2 = a2;
@@ -41,7 +41,7 @@ uint64_t sub_142bc3860(uint64_t a1, uint32_t a2, struct s_142bc3860_2 *a3)
             memcpy(v10, v3, (uint64_t)v9 << 2);
             v3 = (void *)v1->f0x8_64;
         }
-        if (((v3 == NULL) | ((uint64_t)v1 + 16 == (uint64_t)v3)) == 0) {
+        if (__builtin_expect(!!(((v3 == NULL) | ((uint64_t)v1 + 16 == (uint64_t)v3)) == 0), 1)) {
             sub_144d9c130(v3);
         }
         v1->f0x8_64 = (uint64_t)v10;

@@ -10,7 +10,7 @@
 int32_t class_14650b570::vf5(struct s_140086830_43 *a2)
 {
     uint64_t rbx;
-    uint32_t v1, v2, v3, v9, v13;
+    int32_t v1, v2, v3, v9, v13;
     struct s_142057900_33 *v4;
     uint8_t v5;
     struct s_144e92640_0 *v6;
@@ -78,7 +78,7 @@ int32_t class_14650b570::vf5(struct s_140086830_43 *a2)
         }
     }
     v10 = sub_144e92640(v6, v1);
-    if ((uint32_t)v10 != -1) {
+    if (__builtin_expect(!!((uint32_t)v10 != -1), 0)) {
         v2 = (rbx & 0xffffffffffffff00) | 1;
     }
     return v2;

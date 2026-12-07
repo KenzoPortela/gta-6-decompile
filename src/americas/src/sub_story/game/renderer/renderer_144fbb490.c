@@ -26,7 +26,7 @@ int8_t sub_144fbb490(struct s_144fbb490_0 *a1, void *a2, void *a3)
         return 0;
     }
     v3 = v1->f0x8_8;
-    if (v3 != 98) {
+    if (__builtin_expect(!!(v3 != 98), 0)) {
         if (v3 == 96) {
             v4 = *(uint8_t *)a1->f0x10_64;
             *(uint64_u *)a2 = v4;
@@ -96,7 +96,7 @@ int8_t sub_144fbb490(struct s_144fbb490_0 *a1, void *a2, void *a3)
         v6 = (struct s_144fbb490_34 *)v2->f0x8_64;
         v17 = v16;
         do {
-            if ((uint32_t)v15 == v6->f0x0_32) {
+            if (__builtin_expect(!!((uint32_t)v15 == v6->f0x0_32), 1)) {
                 v8 = v6->f0x8_32;
                 *(uint32_u *)a3 = v8;
                 return 1;

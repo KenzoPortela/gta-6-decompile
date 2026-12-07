@@ -21,11 +21,11 @@ int8_t class_1465a3350::vf4(struct s_140014650_34 *a2)
     }
     v1 = this->f0x1c_32;
     v2 = a2->f0x1c_32 ^ v1;
-    if ((v2 & 0x7fffffff) != 0) {
+    if (__builtin_expect(!!((v2 & 0x7fffffff) != 0), 1)) {
         return 0;
     }
     v3 = (uint64_t)v1 & 0x7fffffff;
-    if (v3 == 0) {
+    if (__builtin_expect(!!(v3 == 0), 1)) {
         return 1;
     }
     v4 = a2->f0x20_64;

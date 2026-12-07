@@ -26,7 +26,7 @@ int32_t sub_145af4e40(struct s_145af4e40_0 *a1, struct s_1451d2260_0 *a2)
     v2 = lshr8(25, v1 & 0x1f) & (v1 < 5);
     v3 = sub_1451d2260(a2, (void *)a1 + 12, 4);
     v4 = (void *)a1 + 16;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         if (v1 == 4) {
             sub_1451d2260(a2, v4, 4);
             v4 = (void *)a1 + 20;
@@ -42,7 +42,7 @@ int32_t sub_145af4e40(struct s_145af4e40_0 *a1, struct s_1451d2260_0 *a2)
             v4 = v4 + ((int64_t)v5 << 2) + 4;
         } else {
             v6 = *(uint32_u *)local_48;
-            if (v6 != 1) {
+            if (__builtin_expect(!!(v6 != 1), 0)) {
                 if (v6 != 2) {
                     v3 = v6;
                 } else {
@@ -60,7 +60,7 @@ int32_t sub_145af4e40(struct s_145af4e40_0 *a1, struct s_1451d2260_0 *a2)
         v7 = *(uint32_u *)&local_48[4];
         sub_1451d2260(a2, v4, 4);
         v8 = v4 + 4;
-        if (v7 == 1) {
+        if (__builtin_expect(!!(v7 == 1), 0)) {
             sub_1451d2260(a2, v8, 4);
             sub_1451d2260(a2, v4 + 8, 4);
             sub_1451d2260(a2, v4 + 12, 4);
@@ -69,7 +69,7 @@ int32_t sub_145af4e40(struct s_145af4e40_0 *a1, struct s_1451d2260_0 *a2)
         v9 = *(uint32_u *)&local_48[8];
         v3 = sub_1451d2260(a2, v8, 4);
         v4 = v8 + 4;
-        if (v9 == 1) {
+        if (__builtin_expect(!!(v9 == 1), 0)) {
             sub_1451d2260(a2, v4, 4);
             v3 = sub_1451d2260(a2, v8 + 8, 4);
             v4 = v8 + 12;

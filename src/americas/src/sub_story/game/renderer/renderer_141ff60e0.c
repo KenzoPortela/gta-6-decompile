@@ -24,7 +24,7 @@ int8_t sub_141ff60e0(struct class_1463c6360 *a1)
     }
     v1 = (struct s_141ff60e0_33 *)a1->f0x290_64;
     v2 = v1->f0x22c_8;
-    if (v2 == 1) {
+    if (__builtin_expect(!!(v2 == 1), 0)) {
         rax = (struct s_141ff60e0_32 *)(((uint64_t)rax & 0xffffffffffffff00) | 1);
         if ((a1->f0x422_8 & 0x40) != 0) {
             return (uint64_t)rax;
@@ -38,7 +38,7 @@ int8_t sub_141ff60e0(struct class_1463c6360 *a1)
             rax = (struct s_141ff60e0_32 *)(((uint64_t)rax & 0xffffffffffffff00) | 1);
             v5 = v_shuffle32x4(v_fmul32x4(v4, v4), 0, 0, 1, 2, 7);
             v6 = v_fadd32x4(v_shuffle32x4(v5, v5, 0, 2, 4, 6), v_shuffle32x4(v5, v5, 1, 3, 5, 7));
-            if (v3 * v3 >= as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v6, v6, 0, 2, 4, 6), v_shuffle32x4(v6, v6, 1, 3, 5, 7)))) {
+            if (__builtin_expect(!!(v3 * v3 >= as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v6, v6, 0, 2, 4, 6), v_shuffle32x4(v6, v6, 1, 3, 5, 7)))), 0)) {
                 return (uint64_t)rax;
             }
         }

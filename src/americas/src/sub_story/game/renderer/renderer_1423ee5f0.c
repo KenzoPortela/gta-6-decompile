@@ -102,7 +102,7 @@ void sub_1423ee5f0(struct s_1423ee5f0_0 *a1, struct s_1423ee5f0_1 *a2, void *a3,
                 v47 = *(uint32_u *)(v27 + ((uint64_t)(uint32_t)(v24 + 3) << 2));
                 v48 = v47 & 0x7fff000;
                 v49 = v48 == 0 ? v48 : 31 - clz32((v47 >> 12) & 0x7fff);
-                if (v49 > 14) {
+                if (__builtin_expect(!!(v49 > 14), 0)) {
                     v50 = 0x7f7fffff;
                 } else {
                     v50 = *(uint32_u *)((void *)v2 + ((uint64_t)v49 << 2) + 1892);
@@ -196,7 +196,7 @@ void sub_1423ee5f0(struct s_1423ee5f0_0 *a1, struct s_1423ee5f0_1 *a2, void *a3,
     *(uint32_u *)a4 = v83 >> 2;
     v84 = (uint32_t)v83 & 0xfffffffc;
     v85 = *(uint32_u *)a3;
-    if (v85 < v84) {
+    if (__builtin_expect(!!(v85 < v84), 1)) {
         memset(((int64_t)v85 << 3) + a1->f0xb0_64, ((uint64_t)a2 & 0xffffffffffffff00) | 255, ((uint64_t)(uint32_t)(~v85 + v84) << 3) + 8);
         v86 = v85;
         do {

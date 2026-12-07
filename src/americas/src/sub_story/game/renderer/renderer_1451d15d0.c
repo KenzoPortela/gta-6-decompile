@@ -15,7 +15,7 @@ int32_t sub_1451d15d0(struct s_1451d15d0_0 *a1, float a2, float a3, float a4, ui
     a1->f0x714_8 = 1;
     a1->f0x6d0_32 = as_u32(a4);
     a1->f0x6d4_32 = v2;
-    if (a3 != 0.0f) {
+    if (__builtin_expect(!!(a3 != 0.0f), 1)) {
         v3 = a3;
     } else {
         v3 = f32_round_trunc(f32_fma(a1->f0x200_f32, 2.0f, 0.5f)) / f32_round_trunc(f32_fma(-2.0f, a1->f0x214_f32, 0.5f));

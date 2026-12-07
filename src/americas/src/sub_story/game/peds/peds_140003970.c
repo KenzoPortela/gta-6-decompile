@@ -13,7 +13,7 @@ int32_t sub_140003970(struct s_140003970_0 *a1)
 
     a1->f0x20_32 = 3;
     v1 = a1->f0x14_32;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v2 = (struct s_144d9c190_0 *)a1->f0x18_64;
         v3 = (uint64_t)v1 << 4;
         do {

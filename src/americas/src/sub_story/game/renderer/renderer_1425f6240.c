@@ -10,7 +10,7 @@ void sub_1425f6240(struct s_1425f6240_0 *a1)
     uint64_t rdi;
     uint32_t v1, v4, v5, v20, v21, v25, v32, v34;
     uint64_t v2, v18, v33;
-    uint8_t v3, v6, v7, v19, v26;
+    int8_t v3, v6, v7, v19, v26;
     float v8, v9, v13, v14, v17, v22, v27, v31;
     uint128_t v10, v28;
     int32_t v11, v12, v15, v16, v23, v24, v29, v30;

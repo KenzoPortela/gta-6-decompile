@@ -24,7 +24,7 @@ void sub_1423d1fc0(struct s_1423d1fc0_0 *a1, struct s_1423d1fc0_1 *a2)
             a1->f0x0_32 = 0;
             v4 = sub_144d9c140(8, (uint64_t)v1 << 6);
             a1->f0x8_64 = v4;
-            if (v4 == 0) {
+            if (__builtin_expect(!!(v4 == 0), 1)) {
                 __trap("bp");
             }
             a1->f0x0_32 = v1;
@@ -50,8 +50,8 @@ void sub_1423d1fc0(struct s_1423d1fc0_0 *a1, struct s_1423d1fc0_1 *a2)
                 v8->f0x0_32 = v10;
                 memcpy(v12, v9->f0x8_64, (uint64_t)v9->f0x4_32 << 4);
                 v13 = v8->f0x8_64;
-                v8->f0x0_64 = v9->f0x0_64;
                 v9->f0x0_64 = 0;
+                v8->f0x0_64 = v9->f0x0_64;
                 if (v13 != 0) {
                     sub_144d9c130(v13);
                 }
@@ -60,8 +60,8 @@ void sub_1423d1fc0(struct s_1423d1fc0_0 *a1, struct s_1423d1fc0_1 *a2)
                 v8->f0x4_32 = v10;
                 v9->f0x4_32 = 0;
             }
-            v8->f0x8_64 = 0;
             v8->f0x8_64 = v9->f0x8_64;
+            v8->f0x8_64 = 0;
             v9->f0x8_64 = 0;
             v9->f0x0_32 = 0;
             *(uint128_u *)&v8->f0x10_32 = 0;
@@ -76,8 +76,8 @@ void sub_1423d1fc0(struct s_1423d1fc0_0 *a1, struct s_1423d1fc0_1 *a2)
                 v8->f0x10_32 = v14;
                 memcpy(v16, v9->f0x18_64, (uint64_t)v9->f0x14_32 << 5);
                 v17 = v8->f0x18_64;
-                v8->f0x10_64 = v9->f0x10_64;
                 v9->f0x10_64 = 0;
+                v8->f0x10_64 = v9->f0x10_64;
                 if (v17 != 0) {
                     sub_144d9c130(v17);
                 }
@@ -86,8 +86,8 @@ void sub_1423d1fc0(struct s_1423d1fc0_0 *a1, struct s_1423d1fc0_1 *a2)
                 v8->f0x14_32 = v14;
                 v9->f0x14_32 = 0;
             }
-            v8->f0x18_64 = 0;
             v8->f0x18_64 = v9->f0x18_64;
+            v8->f0x18_64 = 0;
             v9->f0x18_64 = 0;
             v9->f0x10_32 = 0;
             *(uint128_u *)&v8->f0x20_32 = 0;
@@ -102,8 +102,8 @@ void sub_1423d1fc0(struct s_1423d1fc0_0 *a1, struct s_1423d1fc0_1 *a2)
                 v8->f0x20_32 = v18;
                 memcpy(v20, v9->f0x28_64, (uint64_t)v9->f0x24_32 << 2);
                 v21 = v8->f0x28_64;
-                v8->f0x20_64 = v9->f0x20_64;
                 v9->f0x20_64 = 0;
+                v8->f0x20_64 = v9->f0x20_64;
                 if (v21 != 0) {
                     sub_144d9c130(v21);
                 }
@@ -112,8 +112,8 @@ void sub_1423d1fc0(struct s_1423d1fc0_0 *a1, struct s_1423d1fc0_1 *a2)
                 v8->f0x24_32 = v18;
                 v9->f0x24_32 = 0;
             }
-            v8->f0x28_64 = 0;
             v8->f0x28_64 = v9->f0x28_64;
+            v8->f0x28_64 = 0;
             v9->f0x28_64 = 0;
             v9->f0x20_32 = 0;
             v8->f0x38_8 = v9->f0x38_8;

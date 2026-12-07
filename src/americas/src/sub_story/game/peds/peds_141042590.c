@@ -125,7 +125,7 @@ void sub_1410426c0(struct s_1410426c0_0 *a1, uint8_t a2, struct s_1410426c0_2 *a
     if (v7 == 5) {
         sub_1406888d0(v5, 2); return;
     }
-    if (v7 == 4) {
+    if (__builtin_expect(!!(v7 == 4), 1)) {
         v8 = *(uint32_u *)(v5->f0x40_64 + 52);
         if ((((v8 & 0x280000) == 0x80000) | (((uint8_t)v8 & 1) == 0)) == 0) {
             sub_1430aa550(v5);
@@ -172,7 +172,7 @@ void *sub_141042870(uint32_t a1)
     void *v2, *v3;
 
     v1 = (struct s_141042870_32 *)sub_1401b01d0(a1);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v2 = (void *)v1->f0x10_64;
         if (v2 != NULL) {
             v3 = ((uint8_t (*)(FD_ANYARGS))VCALL(v2, 0))(v2, 4)   != 0 ? v2 : NULL;

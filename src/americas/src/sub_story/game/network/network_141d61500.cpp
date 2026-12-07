@@ -26,17 +26,17 @@ int32_t class_146398560::vf3(uint32_t a2, uint32_t a3)
 {
     uint64_t v1;
 
-    if (this->f0x270_64 == 0) {
+    if (__builtin_expect(!!(this->f0x270_64 == 0), 0)) {
         if (((a2 == 0) | (a3 != 1)) != 0) {
             return 0;
         }
         v1 = 3;
     } else {
-        if (this->f0x251_8 != 1) {
+        if (__builtin_expect(!!(this->f0x251_8 != 1), 1)) {
             if ((int32_t)a2 < 0) {
                 return 0;
             }
-            if (a2 > 3) {
+            if (__builtin_expect(!!(a2 > 3), 0)) {
                 return 1;
             }
             switch ((uint64_t)a2) {
@@ -55,7 +55,7 @@ int32_t class_146398560::vf3(uint32_t a2, uint32_t a3)
                     sub_141d615e0(this);
                     return 0;
                 }
-                if (a3 != 0) {
+                if (__builtin_expect(!!(a3 != 0), 0)) {
                     return 0;
                 }
                 sub_145b32be0(this);
@@ -94,7 +94,7 @@ int32_t class_146398560::vf3(uint32_t a2, uint32_t a3)
 void sub_141d615e0(struct class_146398560 *a1)
 {
     float v1, v2, v19, v29, v30;
-    int32_t v3, v16, v37;
+    uint32_t v3, v16, v37;
     uint64_t v4, v5, v22;
     uint32_t v6, v8, v11, v12, v28, v36;
     void *v7, *v13, *v21;
@@ -191,13 +191,13 @@ void sub_141d615e0(struct class_146398560 *a1)
         }
     }
     v13 = (void *)a1->f0x270_64;
-    if (v13 == NULL) {
+    if (__builtin_expect(!!(v13 == NULL), 0)) {
         v14 = 0;
     } else {
         local_4f8 = *(uint128_t *)(((char *)(v13)) + 112);
         sub_144dc3790(&local_4f8, local_4e8);
         v14 = *(uint128_t *)local_4e8;
-        if (v9 != NULL) {
+        if (__builtin_expect(!!(v9 != NULL), 1)) {
             v15 = (struct s_144ffa0a0_0 *)sub_144efaf60(v9, v13);
             if (v15 != NULL) {
                 sub_144ffa0a0(v15, local_4e8);
@@ -255,7 +255,7 @@ void sub_141d615e0(struct class_146398560 *a1)
 L_b38:
     if ((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(0, *(uint128_u *)v7)) & 7) == 0) {
         v36 = a1->f0x284_32;
-        if (v36 != 2) {
+        if (__builtin_expect(!!(v36 != 2), 0)) {
             if (v36 == 1) {
                 *(uint128_t *)v7 = v14;
                 a1->f0x250_8 = 0;

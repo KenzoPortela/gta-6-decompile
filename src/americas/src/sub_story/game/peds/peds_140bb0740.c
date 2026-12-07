@@ -23,8 +23,8 @@ void sub_140bb0740(struct s_140bb07b0_0 *a1, void *a2, struct s_140bb0740_2 *a3,
         v3 = *(uint128_t *)a3;
     }
     local_18 = *(uint128_t *)a2;
-    local_38 = v2;
     local_28 = v3;
+    local_38 = v2;
     sub_140bb07b0(a1, &local_18, &local_28, &local_48, &local_38);
     return;
 }

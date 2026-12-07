@@ -26,7 +26,7 @@ int32_t sub_144ed8b00(void)
     sub_144ed8b60();
     for (;;) {
         v1 = *(uint32_u *)&g_149aeb6d0;
-        if (v1 > 1279) {
+        if (__builtin_expect(!!(v1 > 1279), 0)) {
             v2 = 0xffffffff;
             break;
         }

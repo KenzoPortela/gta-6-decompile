@@ -14,7 +14,7 @@ void sub_140ca4d70(struct s_140ca4d70_0 *a1)
         return;
     }
     v1 = (struct s_145867320_0 *)sub_1408641a0(a1->f0x9c_32);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         if (*(uint64_u *)&g_1476d0338 != 0) {
             sub_145ef51b0(v1, &g_1476d0330);
         }

@@ -15,7 +15,7 @@ void *sub_144fe8890(struct s_144fe8890_0 *a1, uint32_t a2)
     void *v7;
 
     v1 = a2 & 0x1ffff;
-    if (v1 != 0x1ffff) {
+    if (__builtin_expect(!!(v1 != 0x1ffff), 0)) {
         v2 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((a2 >> 17) & 0x1f) << 3));
         if (v2 != NULL) {
             v3 = *(uint32_u *)(v2->f0x28_64 + ((uint64_t)v1 << 2));
@@ -28,7 +28,7 @@ void *sub_144fe8890(struct s_144fe8890_0 *a1, uint32_t a2)
         }
     }
     v5 = (struct s_144fe8890_32 *)sub_144da6540(a1->f0x9c_32);
-    if (v5 == NULL) {
+    if (__builtin_expect(!!(v5 == NULL), 0)) {
         v6 = NULL;
     } else {
         v6 = (struct s_144fe8890_33 *)v5->f0x10b0_64;

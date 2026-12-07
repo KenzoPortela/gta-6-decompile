@@ -19,7 +19,7 @@ struct class_14633b830 *class_14633b830::ctor(void *a2, struct class_14633bfc0 *
         sub_1455db994();
     }
     v1 = (void *)*(uint64_t __seg_gs *)0x58;
-    if (*(uint64_u *)(*(uint64_u *)v1 + 5192) != 0) {
+    if (__builtin_expect(!!(*(uint64_u *)(*(uint64_u *)v1 + 5192) != 0), 0)) {
         v2 = this->f0x12_8 | 2;
     } else {
         v2 = 2;

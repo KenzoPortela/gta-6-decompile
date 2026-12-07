@@ -11,7 +11,7 @@ void *sub_1437ed980(uint64_t a1)
 {
     void *v1, *v5, *v9, *v14, *v16;
     struct s_1437ed980_32 *v2;
-    uint32_t v3, v6, v7, v10, v27, v28, v29, v30;
+    int32_t v3, v6, v7, v10, v27, v28, v29, v30;
     uint64_t v4, v13;
     uint128_t v8, v17, v18, v19;
     uint8_t v11, v15;
@@ -51,8 +51,8 @@ void *sub_1437ed980(uint64_t a1)
     }
     v8 = local_128;
     v9 = (void *)v2->f0x0_64;
-    v10 = v2->f0x8_32;
     local_129 = a1;
+    v10 = v2->f0x8_32;
     v11 = a1;
     v12 = -1.0f;
     v13 = 0;
@@ -60,7 +60,7 @@ void *sub_1437ed980(uint64_t a1)
         v14 = v9 + v10 * (uint32_t)v4;
         v15 = *(uint8_t *)(v14 + 48);
         if ((v15 & 0x14) == 4) {
-            if (((v15 >> 3) & v11) == 0) {
+            if (__builtin_expect(!!(((v15 >> 3) & v11) == 0), 1)) {
                 v16 = (void *)(*(uint64_u *)(v14 + 8) & 0xfffffffffffffff0);
                 local_118 = *(uint128_t *)(v16 + 112);
                 sub_144dc3790(&local_118, &local_108);

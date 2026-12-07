@@ -49,11 +49,11 @@ void sub_1428fc980(void)
         }
     }
     v5 = v1->f0x1a_16;
-    if (v5 != 0) {
+    if (__builtin_expect(!!(v5 != 0), 0)) {
         sub_145b17610(v1->f0x10_64, v5);
     }
     v6 = v1->f0xa_16;
-    if (v6 != 0) {
+    if (__builtin_expect(!!(v6 != 0), 0)) {
         sub_145b17610(v1->f0x0_64, v6);
     }
     ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 120);
@@ -73,7 +73,7 @@ void sub_1428fca30(struct s_1428fca30_0 *a1)
     if (v1 == 0) {
         return;
     }
-    if (a1->f0x5c_32 == a1->f0x60_32) {
+    if (__builtin_expect(!!(a1->f0x5c_32 == a1->f0x60_32), 0)) {
         return;
     }
     v2 = v1;

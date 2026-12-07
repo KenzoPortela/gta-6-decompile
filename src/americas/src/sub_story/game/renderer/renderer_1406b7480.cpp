@@ -76,7 +76,7 @@ void sub_1406b7570(struct s_1406b7570_0 *a1)
 
     v1 = (struct s_1406b7570_32 *)a1->f0x0_64;
     VCALL(v1, 3)(v1, local_a8);
-    if (*(uint8_t *)(a1->f0x0_64 + 96) != 1) {
+    if (__builtin_expect(!!(*(uint8_t *)(a1->f0x0_64 + 96) != 1), 0)) {
         v2 = 0;
     } else {
         v3 = (void *)a1->f0x8_64;

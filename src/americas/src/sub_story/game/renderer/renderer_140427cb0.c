@@ -4,13 +4,13 @@
 
 uint128_t sub_140427cb0(uint128_t a1, uint32_t a2)
 {
-    uint32_t v1;
+    int32_t v1;
     uint128_t v2, v5, v7, v14, v24, v25, v26, v27, v28, v31, v32;
     float v3, v4, v6, v8, v9, v10, v11, v12, v13, v15, v16, v17, v18, v19, v20, v21, v23, v29, v30, v33;
     bool v22;
 
     v1 = a2 + 1;
-    if (v1 > 25) {
+    if (__builtin_expect(!!(v1 > 25), 0)) {
         return a1;
     }
     switch ((uint64_t)v1) {
@@ -95,7 +95,7 @@ uint128_t sub_140427cb0(uint128_t a1, uint32_t a2)
         return a1;
     case 16:
         v17 = as_f32((uint32_t)a1) + as_f32((uint32_t)a1);
-        if (!(1.0f > v17)) {
+        if (__builtin_expect(!!(!(1.0f > v17)), 0)) {
             v18 = v17 + -2.0f;
             v5 = insert128(a1, as_u32(v18 * v18 * 0.5f), 0, 32);
             v4 = f32_fma(v18, 3.5949094f, 2.5949094f);
@@ -130,7 +130,7 @@ uint128_t sub_140427cb0(uint128_t a1, uint32_t a2)
         }
         return a1;
     case 21:
-        if (f32_lessgreater(as_f32((uint32_t)a1), 1.0f) || f32_unordered(as_f32((uint32_t)a1), 1.0f)) {
+        if (__builtin_expect(!!(f32_lessgreater(as_f32((uint32_t)a1), 1.0f) || f32_unordered(as_f32((uint32_t)a1), 1.0f)), 1)) {
             v13 = as_f32((uint32_t)as_u128(exp2f(as_f32((uint32_t)a1) * -10.0f)));
             v14 = 0x3f800000;
             a1 = insert128(v14, as_u32(as_f32((uint32_t)v14) - v13), 0, 32);

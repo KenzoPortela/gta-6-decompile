@@ -11,11 +11,11 @@ int8_t sub_141ff22e0(void)
     struct s_141ff22e0_33 *v2;
     struct s_141ff22e0_34 *v3;
 
-    if ((*(uint8_t *)(sub_144eb0860() + 341) & 8) != 0) {
+    if (__builtin_expect(!!((*(uint8_t *)(sub_144eb0860() + 341) & 8) != 0), 0)) {
         v1 = 0;
     } else {
         v2 = (struct s_141ff22e0_33 *)sub_144eb0860();
-        if ((int8_t)v2->f0x154_8 < 0) {
+        if (__builtin_expect(!!((int8_t)v2->f0x154_8 < 0), 0)) {
             v1 = 1;
         } else {
             v3 = (struct s_141ff22e0_34 *)sub_144eb0860();

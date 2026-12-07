@@ -50,10 +50,13 @@ void sub_142c75b60(struct class_146344fb0 *a1, uint128_t a2, uint8_t a3, uint32_
         v5 = a1->f0x3a8_64;
         v6 = v5 & 0x10000000000;
         v7 = f32_max_x86(as_f32((uint32_t)(a2 ^ u128(0x8000000080000000, 0x8000000080000000))), as_f32((uint32_t)a2));
-        if (!(1e-6f >= v7)) {
+        if (!(!(1e-6f >= v7))) {
+            v9 = v6 >> 40;
+            v14 = 0;
+        } else {
             if (v4 == 3) {
                 if (v6 != 0) {
-                    if (v3) {
+                    if (__builtin_expect(!!(v3), 0)) {
                         v8 = 0;
                         v9 = 1;
                         goto L_b49;
@@ -175,9 +178,6 @@ void sub_142c75b60(struct class_146344fb0 *a1, uint128_t a2, uint8_t a3, uint32_
         L_b49:
             a1->f0x83c_32 = (uint32_t)as_u128(fmodf(as_f32((uint32_t)v8) + a1->f0x83c_f32, 6.2831855f));
             v14 = 1;
-        } else {
-            v9 = v6 >> 40;
-            v14 = 0;
         }
         v37 = v9 & 1;
         if (v37 != (uint8_t)(v6 != 0)) {

@@ -116,7 +116,7 @@ void sub_1423e5b60(struct s_1423e5b60_0 *a1, struct s_1423e5b60_1 *a2, void *a3,
             __unknown("unlifted vpermd",   v_ashr32x4(v_shl32x4(v_eq32x4(v41 & v9, 0) | (v_sgt32x4(v40, v33) | (v_eq32x4(v40 & v13, 0) | v_eq32x4(v40 & v12, 0))), 31), 31) | (v_select32x4(v_eq32x4(v40 & u128(0x3800000038000000, 0x3800000038000000), u128(0x1800000018000000, 0x1800000018000000)) | v_eq32x4(v42, u128(0xc0000000c0000, 0xc0000000c0000)), v30, v33) & v_eq32x4(v40 & u128(0x7fff00007fff000, 0x7fff00007fff000), u128(0x4000000040000, 0x4000000040000))),   u128(0x100000001, 0x0),   0,   u128(0x300000003, 0x200000002),   &v43,   &v44);
             v45 = v38 + (v37 << 3);
             v46 = or256(and256(v6, concat256_128(v43, v44)), *(v256_u *)v45);
-            if (eq1_256(and256(not256(v46), v6), v256(0, 0, 0, 0))) {
+            if (__builtin_expect(!!(eq1_256(and256(not256(v46), v6), v256(0, 0, 0, 0))), 1)) {
                 v47 = trunc128_256(v46);
                 v48 = extract128_256(v46, 128);
             } else {
@@ -157,7 +157,7 @@ void sub_1423e5b60(struct s_1423e5b60_0 *a1, struct s_1423e5b60_1 *a2, void *a3,
                 }
             }
             v72 = concat256_128(v48, v47);
-            if (ne1_256(and256(not256(v72), v6), v256(0, 0, 0, 0)) && (v2->f0x70d_8 & 2) != 0) {
+            if (__builtin_expect(!!(ne1_256(and256(not256(v72), v6), v256(0, 0, 0, 0)) && (v2->f0x70d_8 & 2) != 0), 0)) {
                 v73 = *(uint32_u *)(v36 + ((uint64_t)(uint32_t)(v32 + 1) << 2));
                 v74 = v73 & 0x7fff000;
                 v75 = v74 == 0 ? v74 : 31 - clz32((v73 >> 12) & 0x7fff);
@@ -242,8 +242,8 @@ void sub_1423e5b60(struct s_1423e5b60_0 *a1, struct s_1423e5b60_1 *a2, void *a3,
     }
     *(uint32_u *)a3 = v3;
     v108 = (uint32_t)v3 + 3;
-    *(uint32_u *)a4 = v108 >> 2;
     v109 = (uint32_t)v108 & 0xfffffffc;
+    *(uint32_u *)a4 = v108 >> 2;
     v110 = *(uint32_u *)a3;
     if (v110 < v109) {
         v111 = ~v110;

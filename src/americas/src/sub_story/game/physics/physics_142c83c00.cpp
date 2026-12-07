@@ -236,13 +236,13 @@ void sub_142c84070(struct s_142c84070_0 *a1)
             for (;;) {
                 v14 = v12->f0x20_f32;
                 v15 = v12->f0x24_f32;
-                if ((v14 > 0.5f && 0.5f > v15) || (0.5f > v14 && v15 > 0.5f)) {
+                if (__builtin_expect(!!((v14 > 0.5f && 0.5f > v15) || (0.5f > v14 && v15 > 0.5f)), 0)) {
                     sub_1456cda00(((struct s_140600aa0_0 *)(v8)), v12, 0.5f, &local_c8[16], ((uint64_t)(local_c8)), ((uint64_t)(&local_c8[32])), ((uint64_t)(local_d8)), ((uint64_t)(&local_158)));
                     v10 = *(uint128_t *)(((char *)((void *)v11)) + (v13 << 6) + 48);
                     break;
                 }
                 v13 = v13 + 1;
-                if (v9 == v13) {
+                if (__builtin_expect(!!(v9 == v13), 1)) {
                     v10 = 0;
                     break;
                 }
@@ -341,7 +341,7 @@ void sub_142c84490(struct s_142c84490_0 *a1)
 
     a1->f0x50_32 = 0x7f7fffff;
     v1 = (struct s_142c84490_32 *)a1->f0x0_64;
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         return;
     }
     v2 = (struct s_142c84490_33 *)sub_144febb80(((void *)(a1->f0x18_64 + 48)));
@@ -384,7 +384,7 @@ void sub_142c84490(struct s_142c84490_0 *a1)
             v30 = f32_unordered(as_f32((uint32_t)v9), -1.0f);
             if (!f32_lessgreater(as_f32((uint32_t)v9), -1.0f) && !v30) {
                 v31 = f32_unordered(as_f32((uint32_t)v10), -1.0f);
-                if (!f32_lessgreater(as_f32((uint32_t)v10), -1.0f) && !v31) {
+                if (__builtin_expect(!!(!f32_lessgreater(as_f32((uint32_t)v10), -1.0f) && !v31), 0)) {
                     v9 = local_118;
                     local_128 = v29;
                     local_138 = v25;
@@ -404,7 +404,7 @@ void sub_142c84490(struct s_142c84490_0 *a1)
             v36 = as_f32((uint32_t)v33) - as_f32((uint32_t)v10);
             local_128 = v25;
             v37 = insert128(v33, as_u32(v36), 0, 32) ^ u128(0x8000000080000000, 0x8000000080000000);
-            if (((uint8_t)((uint32_t)v_fcmp_olt32x4(v10, v33) & (uint32_t)v_fcmp_ugt32x4(insert128(v37, as_u32(f32_max_x86(as_f32((uint32_t)v37), v36)), 0, 32), 0x358637bd)) & 1) != 0) {
+            if (__builtin_expect(!!(((uint8_t)((uint32_t)v_fcmp_olt32x4(v10, v33) & (uint32_t)v_fcmp_ugt32x4(insert128(v37, as_u32(f32_max_x86(as_f32((uint32_t)v37), v36)), 0, 32), 0x358637bd)) & 1) != 0), 1)) {
                 v10 = v33;
             } else {
                 local_128 = v35;

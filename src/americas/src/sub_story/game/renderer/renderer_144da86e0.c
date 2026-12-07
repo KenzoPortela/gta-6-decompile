@@ -12,7 +12,7 @@ void sub_144da86e0(uint32_t a1, void *a2)
     uint32_t v4, v9, v10;
     struct s_144da86e0_32 *v8;
 
-    if (a1 == 0) {
+    if (__builtin_expect(!!(a1 == 0), 0)) {
         v1 = 0;
     } else {
         v2 = a2;
@@ -32,7 +32,7 @@ void sub_144da86e0(uint32_t a1, void *a2)
         v3 = a2 + ((uint64_t)(uint32_t)v1 << 5);
         v4 = *(uint32_u *)(v3 + 16);
         v5 = *(ptr_u *)(v3 + 24);
-        if (v4 == 0) {
+        if (__builtin_expect(!!(v4 == 0), 0)) {
             v6 = 0;
         } else {
             v7 = v5;

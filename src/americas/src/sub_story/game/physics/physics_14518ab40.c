@@ -14,13 +14,13 @@ void sub_14518ab40(struct s_14518ab40_0 *a1)
     struct s_14518ab40_0 *v5, *v6, *v8;
 
     v1 = a1->f0xb8_32;
-    if ((v1 >> 21) & 1) {
+    if (__builtin_expect(!!((v1 >> 21) & 1), 1)) {
         v2 = v1;
         a1->f0xb8_32 = v2 & 0xffbfffff;
         return;
     }
     v3 = *(ptr_u *)(a1->f0x20_64 + 16);
-    if ((v3->f0x52d2_8 & 8) != 0) {
+    if (__builtin_expect(!!((v3->f0x52d2_8 & 8) != 0), 1)) {
         v2 = v1;
         a1->f0xb8_32 = v2 & 0xffbfffff;
         return;

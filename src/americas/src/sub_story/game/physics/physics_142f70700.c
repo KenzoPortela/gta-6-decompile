@@ -21,7 +21,7 @@ void sub_142f70700(void *a1, void *a2, struct s_142f70700_2 *a3)
     uint8_t local_138[256];
 
     v1 = *(ptr_u *)a1;
-    if (v1->f0x89_8 != 0) {
+    if (__builtin_expect(!!(v1->f0x89_8 != 0), 1)) {
         return;
     }
     *(v256_u *)&local_138[224] = v256(0, 0, 0, 0);

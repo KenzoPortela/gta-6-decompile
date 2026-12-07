@@ -7,7 +7,7 @@
 struct class_14654cbf0 *class_14654cbf0::deleting_dtor(uint32_t a2)
 {
     this->vt = ((struct class_14654cbf0_vtbl *)((void *)&g_14654cbf0));
-    if (a2 != 0) {
+    if (__builtin_expect(!!(a2 != 0), 0)) {
         ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 16, &g_14654cbf0);
     }
     return this;

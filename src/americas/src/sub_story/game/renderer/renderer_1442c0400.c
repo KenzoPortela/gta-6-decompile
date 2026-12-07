@@ -13,8 +13,8 @@ uint64_t sub_1442c0400(struct s_1442c0400_0 *a1)
     if (v1 == 0) {
         *(uint8_t *)&local_98[106] = 1;
         *(uint64_u *)local_98 = 0;
-        *(uint64_u *)&local_98[8] = 0xffffffff00000000;
         *(uint128_t *)&local_98[32] = 0;
+        *(uint64_u *)&local_98[8] = 0xffffffff00000000;
         *(uint64_u *)&local_98[48] = 0;
         *(uint64_u *)&local_98[56] = 0x3f80000000000000;
         *(uint64_u *)&local_98[16] = 0xffffffffffffffff;

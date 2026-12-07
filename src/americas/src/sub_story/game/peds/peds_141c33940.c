@@ -18,11 +18,11 @@ void sub_141c33940(void)
     v1 = *(uint32_u *)&g_147895690;
     v2 = *(uint64_u *)&g_1478956a0;
     if (v1 <= 2047) {
-        if (v2 != 0) {
+        if (__builtin_expect(!!(v2 != 0), 0)) {
             sub_144d9c130(v2);
         }
         v3 = *(uint64_u *)&g_1478956a8;
-        if (v3 != 0) {
+        if (__builtin_expect(!!(v3 != 0), 0)) {
             sub_144d9c130(v3);
         }
         v2 = sub_144f97130(8192);

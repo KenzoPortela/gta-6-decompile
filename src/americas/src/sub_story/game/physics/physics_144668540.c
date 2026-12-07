@@ -10,7 +10,7 @@ uint64_t sub_144668540(void *a1)
     uint8_t local_30[48];
 
     v1 = sub_1450e1520(*(uint32_u *)(*(uint64_u *)a1 + 156));
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         *(uint32_u *)&local_30[8] = 0;
         *(uint8_t *)&local_30[12] = 0;
         *(uint16_u *)&local_30[13] = 257;

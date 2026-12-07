@@ -26,7 +26,7 @@ uint64_t class_1464c1510::vf46(void *a2)
         return (uint64_t)v1;
     }
     v2 = this->f0x980_32;
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 0)) {
         v3 = *(uint32_u *)&g_14abbef40;
         this->f0x980_32 = v3;
         v4 = v3;

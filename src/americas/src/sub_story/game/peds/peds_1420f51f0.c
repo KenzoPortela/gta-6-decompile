@@ -17,12 +17,12 @@ int8_t sub_1420f51f0(struct s_1420f51f0_0 *a1)
     v1 = (struct s_1420f51f0_33 *)sub_144fd45a0(*(uint64_u *)(*(uint64_u *)&g_14ab5cdf8 + 3984));
     v2 = *(ptr_u *)&g_14ab5cdf8;
     v3 = (struct s_1420f51f0_35 *)sub_144fd45b0(v2->f0xfa0_32, v2->f0xfa8_64);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         v4 = v1->f0x3d7_8 ^ 1;
     } else {
         v4 = 1;
     }
-    if (v3 == NULL) {
+    if (__builtin_expect(!!(v3 == NULL), 0)) {
         v5 = 0;
     } else {
         v5 = v3->f0x3d7_8;

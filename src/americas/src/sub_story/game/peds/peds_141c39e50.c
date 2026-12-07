@@ -32,8 +32,8 @@ void sub_141c39e50(struct s_141c39e50_0 *a1, uint32_t a2)
                 *(uint64_u *)(v8 + 8) = *(uint64_u *)v12;
                 *(uint64_u *)v12 = 0;
                 v13 = v10 - 8;
-                *(uint64_u *)v9 = *(uint64_u *)v13;
                 *(uint64_u *)v13 = 0;
+                *(uint64_u *)v9 = *(uint64_u *)v13;
                 *(uint32_u *)v11 = 0;
                 v14 = v10 + 8;
                 *(uint16_u *)(v8 + 32) = *(uint16_u *)v14;

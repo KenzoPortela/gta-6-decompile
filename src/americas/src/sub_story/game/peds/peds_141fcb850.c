@@ -27,8 +27,8 @@ void sub_141fcb850(struct s_141fcb850_0 *a1, uint32_t a2)
             v6 = v6 + 272;
         } while (v4 != v6);
     }
-    if (v2 == 0) {
-        if (v1 != NULL) {
+    if (__builtin_expect(!!(v2 == 0), 1)) {
+        if (__builtin_expect(!!(v1 != NULL), 0)) {
             sub_144d9c130(v1); return;
         }
         return;
@@ -66,7 +66,7 @@ void sub_141fcb850(struct s_141fcb850_0 *a1, uint32_t a2)
         v8 = v8 + 272;
         if ((uint64_t)v8 == v7) break;
     }
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_144d9c130(v1); return;
     }
     return;

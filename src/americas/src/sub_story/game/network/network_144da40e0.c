@@ -26,7 +26,7 @@ void sub_144da4110(struct s_144da4110_0 *a1, void *a2, uint32_t a3)
         v2 = v1 + 1024;
         v3 = v2 >= a3 ? a3 : v2;
         v4 = v3 - (uint32_t)v1;
-        if (v3 <= (uint32_t)v1) {
+        if (__builtin_expect(!!(v3 <= (uint32_t)v1), 0)) {
             v5 = 0;
         } else {
             v6 = a2 + ((uint64_t)(uint32_t)v1 << 3);

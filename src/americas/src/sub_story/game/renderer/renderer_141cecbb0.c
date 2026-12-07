@@ -46,9 +46,9 @@ void sub_141cecbb0(void *a1)
             *(uint32_u *)v8 = v2->f0x0_32;
             if (v8 == v2) goto continue_b14;
             v9 = v8 + 16;
-            v10 = *(uint16_u *)v9;
             v11 = v2->f0x10_16;
-            if (v10 == v11 || *(uint16_u *)(v8 + 18) == 0) {
+            v10 = *(uint16_u *)v9;
+            if (__builtin_expect(!!(v10 == v11 || *(uint16_u *)(v8 + 18) == 0), 0)) {
                 v12 = v10;
                 v13 = v11;
             } else {
@@ -67,7 +67,7 @@ void sub_141cecbb0(void *a1)
             } else {
                 *(uint16_u *)v9 = v13;
                 *(uint16_u *)(v8 + 18) = v13;
-                if (v13 == 0) {
+                if (__builtin_expect(!!(v13 == 0), 0)) {
                     *(uint64_u *)(v8 + 8) = 0;
                     goto continue_b14;
                 }

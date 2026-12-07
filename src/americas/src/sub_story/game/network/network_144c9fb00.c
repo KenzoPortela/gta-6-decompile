@@ -140,7 +140,7 @@ void sub_144c9fcb0(struct s_144c9fcb0_0 *a1, uint64_t a2, struct s_144c9fcb0_2 *
     v1 = (struct s_140057c80_1 *)sub_145228e00((void *)a1 + 80);
     v2 = (struct s_144c9fcb0_32 *)a1->f0x8_64;
     if (v2->f0x76_8 == 1) {
-        if ((uint8_t)sub_1408bd070(v1) != 0) {
+        if (__builtin_expect(!!((uint8_t)sub_1408bd070(v1) != 0), 1)) {
             return;
         }
     }
@@ -404,7 +404,7 @@ void sub_144ca04d0(struct s_144ca04d0_0 *a1, uint64_t a2)
     v33 = v_fmuladd32x4(v_fneg32x4(v29), v32, v_fmul32x4(v28, v27));
     v34 = v_fmuladd32x4(v30, v27, v_fmul32x4(v31, v29));
     v35 = v_fmuladd32x4(v_fneg32x4(v32), v30, v_fneg32x4(v_fmuladd32x4(v28, v31, u128(0xbf800000bf800000, 0xbf800000bf800000))));
-    if (v3) {
+    if (__builtin_expect(!!(v3), 1)) {
         if (a2 == 0 || *(uint8_t *)(a1->f0x8_64 + 96) != 1) {
             *(uint128_t *)local_1f8 = v_shuffle32x4(v33, v_shuffle32x4(v35, v34, 0, 5, 2, 3), 4, 5, 2, 3);
             *(uint128_t *)&local_1f8[16] = v_shuffle32x4(v34, v_shuffle32x4(v33, v35, 0, 5, 2, 3), 4, 5, 2, 3);
@@ -458,7 +458,7 @@ void sub_144ca04d0(struct s_144ca04d0_0 *a1, uint64_t a2)
     local_148 = v36;
     ((uint64_t (*)(FD_ANYARGS))sub_144e75ec0)(&local_148, 0,   &v66);
     v67 = v5->f0xa8_f32;
-    if (!(v67 * v67 >= as_f32((uint32_t)v66))) {
+    if (__builtin_expect(!!(!(v67 * v67 >= as_f32((uint32_t)v66))), 0)) {
         if (v67 != 0.0f && v5->f0x8c_8 != 0) {
             return;
         }
@@ -474,8 +474,8 @@ void sub_144ca04d0(struct s_144ca04d0_0 *a1, uint64_t a2)
     }
     v73 = (struct s_144ca04d0_33 *)a1->f0x8_64;
     v74 = v73->f0x38_32;
-    v75 = v73->f0x94_32;
     *(uint32_u *)local_e0 = v69;
+    v75 = v73->f0x94_32;
     *(uint32_u *)&local_e0[4] = 0;
     *(ptr_u *)&local_e0[8] = a1;
     *(uint64_u *)&local_e0[16] = v68;
@@ -568,9 +568,9 @@ void sub_144ca0db0(struct s_144ca0db0_0 *a1, void *a2, void *a3)
                     sub_145467f40(v5->f0x16c_32, v5->f0x170_64, v4, local_68);
                     sub_145467f40(v5->f0x184_32, v5->f0x188_64, v4, &local_68[4]);
                     sub_145467f40(v5->f0x19c_32, v5->f0x1a0_64, v4, &local_68[8]);
+                    local_54 = 0;
                     local_4c = 0;
                     local_50 = 0;
-                    local_54 = 0;
                     sub_145467f40(v5->f0x1bc_32, v5->f0x1c0_64, v4, &local_4c);
                     sub_145467f40(v5->f0x1d4_32, v5->f0x1d8_64, v4, &local_50);
                     sub_145467f40(v5->f0x1ec_32, v5->f0x1f0_64, v4, &local_54);

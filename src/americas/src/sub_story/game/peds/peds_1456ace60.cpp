@@ -6,7 +6,7 @@
 
 struct class_14654d548 *class_14654d548::vf0(uint32_t a2)
 {
-    if (a2 != 0) {
+    if (__builtin_expect(!!(a2 != 0), 0)) {
         ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 80);
     }
     return this;

@@ -18,12 +18,12 @@ void sub_140c32260(struct s_140c32260_0 *a1, struct s_140c32260_1 *a2, void *a3)
     for (;;) {
         v2 = a1->f0x0_32;
         v3 = (void *)a1->f0x10_64;
-        if (v2 == 0) {
+        if (__builtin_expect(!!(v2 == 0), 0)) {
             v4 = 0;
             v5 = 0;
         } else {
-            v6 = v2 - 1;
             v7 = *(uint64_u *)a3;
+            v6 = v2 - 1;
             v8 = (uint8_t)v7 & 0x7f;
             v9 = ((uint32_t)v7 >> 7) & v6;
             for (;;) {
@@ -73,8 +73,8 @@ void sub_140c32260(struct s_140c32260_0 *a1, struct s_140c32260_1 *a2, void *a3)
                 *(uint8_t *)(v10 + v24) = v8;
                 a1->f0x4_32 = a1->f0x4_32 + 1;
                 v25 = (v9 << 4) | v24;
-                v26 = (void *)a1->f0x10_64;
                 v27 = a1->f0x0_32 << 4;
+                v26 = (void *)a1->f0x10_64;
                 if (v25 == v27) {
                     v28 = v25;
                 } else {

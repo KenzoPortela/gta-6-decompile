@@ -39,7 +39,7 @@ struct s_1412bb5a0_0 *sub_1412bb5a0(struct s_1412bb5a0_0 *a1, uint64_t a2)
     if (a2 == 0) {
         sub_1455db800();
     } else {
-        if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+        if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
             sub_1455db994();
             v1 = (void *)*(uint64_t __seg_gs *)0x58;
             v2 = ((struct s_1412bb5a0_34 *)(*(ptr_u *)v1));

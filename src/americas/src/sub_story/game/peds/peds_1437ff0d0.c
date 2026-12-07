@@ -6,7 +6,7 @@
 
 int32_t sub_1437ff0d0(struct s_1437ff0d0_0 *a1, void *a2)
 {
-    int32_t v1;
+    uint32_t v1;
     uint64_t v2;
     void *v3;
     uint32_t v4;

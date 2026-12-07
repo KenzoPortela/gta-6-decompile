@@ -8,7 +8,7 @@ void sub_1455c52e0(struct s_1455c52e0_0 *a1)
     uint16_t v1;
 
     v1 = a1->f0x172_16;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         if (v1 != 1) {
             if (v1 != 2) {
                 memset((void *)a1 + 376, 0, (uint32_t)v1 << 3);

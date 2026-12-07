@@ -18,8 +18,8 @@ void sub_140dde140(struct s_140dde140_0 *a1)
             sub_14128acf0((void *)v1 + 16, 0);
             v2 = v1->f0x78_64;
             v3 = v1->f0x8_64;
-            v1->f0x78_64 = v2 & 0xffffffffffffff7f;
             v4 = (uint32_t)v2 & 0x80;
+            v1->f0x78_64 = v2 & 0xffffffffffffff7f;
             sub_140dde1d0(v3, v1->f0x84_8, local_38);
             VCALL(&v1->f0x10_64, 2)((void *)v1 + 16, local_38);
             v1->f0x78_64 = (v1->f0x78_64 & 0xffffffffffffff7f) | v4;

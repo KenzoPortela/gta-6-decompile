@@ -16,7 +16,7 @@ uint64_t sub_145614d00(struct s_145614d00_0 *a1)
     v2 = (struct s_145614d00_32 *)a1->f0x18_64;
     a1->f0x10_64 = 0;
     a1->f0x18_64 = 0;
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 1)) {
         v3 = 0;
     } else {
         v4 = atomic_add32((uint64_t)&v2->f0x8_32, 0xffffffff);

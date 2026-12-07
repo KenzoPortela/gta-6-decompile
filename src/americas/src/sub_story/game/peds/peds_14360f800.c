@@ -39,7 +39,7 @@ uint64_t class_146479440__vf1(uint64_t a1, struct s_14360f800_1 *a2)
         }
     }
     v1 = (struct s_14360f800_32 *)sub_141445a90(v6->f0xc0_32, v6->f0xc4_32);
-    if ((uint8_t)(uint64_t)v1 != 0) {
+    if (__builtin_expect(!!((uint8_t)(uint64_t)v1 != 0), 0)) {
         return sub_1457c1ae0((void *)v6 + 144);
     }
     return (uint64_t)v1;

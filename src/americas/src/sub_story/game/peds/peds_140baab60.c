@@ -8,7 +8,7 @@
 
 void sub_140baab60(struct s_140baab60_0 *a1)
 {
-    if (a1 != NULL) {
+    if (__builtin_expect(!!(a1 != NULL), 0)) {
         sub_140ba38e0(a1);
         a1->f0x48_64 = 0;
         a1->f0x50_32 = 0;

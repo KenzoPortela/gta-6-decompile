@@ -11,7 +11,7 @@ void *sub_1453486d0(struct s_1453486d0_0 *a1, uint32_t a2)
     uint64_t v4, v5, v7;
     uint32_t v6;
 
-    if (a1->f0x548c_32 != 1) {
+    if (__builtin_expect(!!(a1->f0x548c_32 != 1), 1)) {
         v1 = NULL;
     } else {
         v2 = a1->f0x5410_32;

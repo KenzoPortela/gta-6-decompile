@@ -13,7 +13,7 @@ int8_t class_146613370::vf4()
     uint32_t local_14;
 
     v1 = this->f0x10_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         v2 = 0;
     } else {
         v3 = ((struct s_1400df830_33 *)(*(ptr_u *)&g_14aae3b70));

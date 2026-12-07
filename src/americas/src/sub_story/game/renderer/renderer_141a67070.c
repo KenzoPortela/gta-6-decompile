@@ -7,7 +7,7 @@
 void sub_141a67070(struct s_141a67070_0 *a1, uint32_t a2)
 {
     uint32_t v1, v8, v10, v33, v35;
-    uint64_t v2, v3, v4, v5, v6, v7, v13, v18, v22, v23, v25, v27, v28, v31, v36;
+    int64_t v2, v3, v4, v5, v6, v7, v13, v18, v22, v23, v25, v27, v28, v31, v36;
     struct s_141a67070_32 *v9, *v11, *v32, *v34;
     uint128_t v12, v16;
     v256_t v14, v15, v17, v20, v21, v24, v26, v29, v30;

@@ -77,11 +77,11 @@ int8_t sub_144fbfa70(struct class_1465f8b60 *a1, struct s_144fbfa70_1 *a2, uint8
     uint32_t v3;
 
     v1 = sub_144fbfad0(a1);
-    if ((int8_t)v1 < 1) {
+    if (__builtin_expect(!!((int8_t)v1 < 1), 0)) {
         v2 = 0;
     } else {
         v3 = a3;
-        if ((uint32_t)(int8_t)a2->f0x7_8 == v3) {
+        if (__builtin_expect(!!((uint32_t)(int8_t)a2->f0x7_8 == v3), 0)) {
             v2 = 1;
         } else {
             v4 = (uint8_t)v1;

@@ -16,7 +16,7 @@ int8_t sub_145ab6b10(void)
 
 void sub_145ab6b30(uint32_t a1)
 {
-    if (a1 == 2) {
+    if (__builtin_expect(!!(a1 == 2), 0)) {
         *(ptr_u *)&g_1498d4650 = (void *)sub_140004380;
         sub_141b37510(66, &g_148fdf540, 3);
         sub_141b37510(46, &g_148fdf540, 3);

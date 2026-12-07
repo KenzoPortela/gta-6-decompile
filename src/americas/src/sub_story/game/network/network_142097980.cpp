@@ -13,9 +13,9 @@
 
 void class_146546bd0::sub_142097980()
 {
-    this->f0x4f0_64 = (uint64_t)sub_143d95ad0;
     this->f0x4f8_32 = 0;
     this->f0x4fc_16 = 4101;
+    this->f0x4f0_64 = (uint64_t)sub_143d95ad0;
     this->f0x4fb_8 = 1;
     this->f0x480_64 = (uint64_t)sub_143d95af0;
     this->f0x488_32 = 0;
@@ -29,8 +29,8 @@ void class_146546bd0::sub_142097980()
     this->f0x568_32 = 0;
     this->f0x56c_16 = 4101;
     this->f0x56b_8 = 1;
-    this->f0x5d0_64 = (uint64_t)sub_143d95b50;
     this->f0x5d8_32 = 0;
+    this->f0x5d0_64 = (uint64_t)sub_143d95b50;
     this->f0x5dc_16 = 4101;
     this->f0x5db_8 = 1;
     *(uint8_t *)&g_14999b0f8 = 0;

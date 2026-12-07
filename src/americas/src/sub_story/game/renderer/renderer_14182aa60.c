@@ -9,7 +9,7 @@ void sub_14182aa60(uint32_t a1, struct s_14182aa60_1 *a2)
     void *v1;
 
     v1 = (void *)sub_1401611e0(a1);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         a2->f0x1c_32 = 2;
         a2->f0x17_16 = 257;
         VCALL(v1, 1)(v1, a2); return;

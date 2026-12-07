@@ -17,8 +17,8 @@ void sub_14261f050(void *a1, uint32_t a2)
     if (a2 == 0) {
         return;
     }
-    v1 = *(ptr_u *)&g_1476765e8;
     v2 = (uint64_t)a2 << 3;
+    v1 = *(ptr_u *)&g_1476765e8;
     v3 = 0;
     do {
         v4 = *(uint64_u *)(a1 + v3);

@@ -19,7 +19,7 @@ void class_1465294b0::sub_141308460(struct s_1400548c0_2 *a2, struct s_1400548c0
         ((fn_t)v1)(((uint64_t)self + 1503) & 0xfffffffffffffff0);
     }
     v2 = a2->f0x0_64;
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 0)) {
         v3 = a2->f0x8_64;
         if (v3 == 0) {
             *(uint128_u *)&self->f0x620_64 = 0;
@@ -32,15 +32,15 @@ void class_1465294b0::sub_141308460(struct s_1400548c0_2 *a2, struct s_1400548c0
     } else {
         ((fn_t)a2->f0x10_64)(((uint64_t)self + 1503) & 0xfffffffffffffff0, v2);
         self->f0x620_64 = a2->f0x8_64;
-        self->f0x628_64 = a2->f0x10_64;
         self->f0x630_64 = a2->f0x18_64;
+        self->f0x628_64 = a2->f0x10_64;
     }
     v4 = self->f0x698_64;
     if (v4 != 0) {
         ((fn_t)v4)(((uint64_t)self + 1607) & 0xfffffffffffffff0);
     }
     v5 = a3->f0x0_64;
-    if (v5 == 0) {
+    if (__builtin_expect(!!(v5 == 0), 0)) {
         v6 = a3->f0x8_64;
         if (v6 == 0) {
             *(uint128_u *)&self->f0x688_64 = 0;
@@ -53,17 +53,17 @@ void class_1465294b0::sub_141308460(struct s_1400548c0_2 *a2, struct s_1400548c0
     } else {
         ((fn_t)a3->f0x10_64)(((uint64_t)self + 1607) & 0xfffffffffffffff0, v5);
         self->f0x688_64 = a3->f0x8_64;
-        self->f0x690_64 = a3->f0x10_64;
         self->f0x698_64 = a3->f0x18_64;
+        self->f0x690_64 = a3->f0x10_64;
     }
     v7 = self->f0x700_64;
     if (v7 != 0) {
         ((fn_t)v7)(((uint64_t)self + 1711) & 0xfffffffffffffff0);
     }
     v8 = a4->f0x0_64;
-    if (v8 == 0) {
+    if (__builtin_expect(!!(v8 == 0), 0)) {
         v9 = a4->f0x8_64;
-        if (v9 == 0) {
+        if (__builtin_expect(!!(v9 == 0), 0)) {
             *(uint128_u *)&self->f0x6f0_64 = 0;
         } else {
             *(uint64_u *)(((uint64_t)self + 1711) & 0xfffffffffffffff0) = v9;
@@ -74,13 +74,13 @@ void class_1465294b0::sub_141308460(struct s_1400548c0_2 *a2, struct s_1400548c0
     } else {
         ((fn_t)a4->f0x10_64)(((uint64_t)self + 1711) & 0xfffffffffffffff0, v8);
         self->f0x6f0_64 = a4->f0x8_64;
-        self->f0x6f8_64 = a4->f0x10_64;
         self->f0x700_64 = a4->f0x18_64;
+        self->f0x6f8_64 = a4->f0x10_64;
     }
     self->f0x70c_32 = 0;
     v10 = ((char *)((void *)self)) + 1816;
     v11 = (void *)self->f0x710_64;
-    if (v10 != v11 && v11 != NULL) {
+    if (__builtin_expect(!!(v10 != v11 && v11 != NULL), 0)) {
         sub_144d9c130(((uint64_t)(v11)));
     }
     self->f0x710_64 = (uint64_t)v10;

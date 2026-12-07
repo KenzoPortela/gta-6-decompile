@@ -14,7 +14,7 @@ int8_t class_146544f20::vf15(uint8_t a2, uint32_t a3)
 
     v1 = this->f0x30_32;
     v2 = (struct s_144e25680_0 *)this->f0x40_64;
-    if (a2 != 0) {
+    if (__builtin_expect(!!(a2 != 0), 0)) {
         sub_140488dd0(v2, v1, a3);
         v3 = 2;
     } else {

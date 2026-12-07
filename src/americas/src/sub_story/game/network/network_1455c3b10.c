@@ -33,7 +33,7 @@ uint64_t sub_1455c3b10(uint64_t a1, void *a2)
     }
     if (*(uint8_t *)(v2->f0x48_64 + (uint32_t)a1) != 0) {
         v4 = (uint32_t)v2->f0xc_16 & 0xfff;
-        if ((uint16_t)v4 >= 8) {
+        if (__builtin_expect(!!((uint16_t)v4 >= 8), 0)) {
             v5 = *(uint64_u *)(v2->f0x50_64 + v4 * (uint32_t)a1);
             *(uint64_u *)a2 = v5;
             return (v5 & 0xffffffffffffff00) | 1;

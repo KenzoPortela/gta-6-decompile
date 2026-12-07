@@ -13,7 +13,7 @@ void sub_145177280(void *a1, struct s_145177280_1 *a2, uint8_t a3)
 
     v1 = a2->f0x20_32;
     v2 = (uint64_t)(uint32_t)v1 & 0x7fffffff;
-    if (v2 == 0) {
+    if (__builtin_expect(!!(v2 == 0), 1)) {
         return;
     }
     if (v2 + *(uint64_u *)(v1 > -1 ? (uint64_t)&g_149fe5f78 : (uint64_t)&g_149fe64f0) != (uint64_t)a1) {

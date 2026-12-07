@@ -14,7 +14,7 @@ int8_t sub_141621a30(uint32_t a1)
 
     v1 = *(ptr_u *)&g_14abb6918;
     v2 = (struct s_141621a30_33 *)sub_144e23bb0(*(uint32_u *)(v1->f0x0_64 + (a1 & 0x1ffff) * v1->f0x8_32 + 156));
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 0)) {
         v3 = v2->f0x10_8 & 1;
     } else {
         v3 = 0;

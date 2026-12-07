@@ -16,7 +16,7 @@ int16_t sub_1414e8df0(void)
 int16_t sub_1414e8e00(void)
 {
     struct s_1414e8e00_32 *v1;
-    uint32_t v2, v5, v6, v10, v11, v12, v13, v14;
+    int32_t v2, v5, v6, v10, v11, v12, v13, v14;
     uint64_t v3, v8;
     void *v4;
     struct s_1414e8e00_33 *v7;
@@ -45,8 +45,8 @@ int16_t sub_1414e8e00(void)
         if ((uint32_t)v3 == v2) {
             return sub_143e58440();
         }
-        v7 = *(ptr_u *)&g_1498d79a8;
         v8 = v1->f0x0_64 + v1->f0x8_32 * (uint32_t)v3;
+        v7 = *(ptr_u *)&g_1498d79a8;
         v9 = (v8 - v7->f0x0_64) / v7->f0x8_32;
         sub_1455c77f0(*(uint16_u *)(v8 + 56), v9);
         v10 = v1->f0xc_32;

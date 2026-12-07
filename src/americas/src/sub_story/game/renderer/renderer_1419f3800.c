@@ -9,7 +9,7 @@ int32_t sub_1419f3800(void *a1, uint32_t a2, uint32_t a3)
     void *v3;
 
     v1 = sub_1419f3840(a2, a3);
-    if ((uint8_t)v1 != 0) {
+    if (__builtin_expect(!!((uint8_t)v1 != 0), 0)) {
         v2 = (uint32_t)1 << ((uint8_t)a2 & 0x1f);
         v3 = a1 + ((uint64_t)(a2 >> 5) << 2);
         *(uint32_u *)v3 = *(uint32_u *)v3 | v2;

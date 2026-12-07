@@ -11,7 +11,7 @@ int32_t sub_14571b760(void *a1)
     uint32_t v3;
 
     v1 = *(uint8_t *)(a1 + 48);
-    if (v1 != 2) {
+    if (__builtin_expect(!!(v1 != 2), 0)) {
         if (v1 != 3) {
             return 0;
         }
@@ -23,7 +23,7 @@ int32_t sub_14571b760(void *a1)
         v4 = 12;
     } else {
         v5 = *(uint8_t *)(a1 + 250);
-        if ((uint32_t)((uint64_t)v5 - 10) < 2) {
+        if (__builtin_expect(!!((uint32_t)((uint64_t)v5 - 10) < 2), 0)) {
             v6 = sub_1452e9060(11);
             v3 = (rsi & 0xffffffffffffff00) | 1;
             if ((uint8_t)v6 == 0) {
@@ -31,7 +31,7 @@ int32_t sub_14571b760(void *a1)
             }
             return v3;
         }
-        if (v5 != 3) {
+        if (__builtin_expect(!!(v5 != 3), 1)) {
             if ((uint8_t)sub_1452e9060(11) != 0) {
                 return (rsi & 0xffffffffffffff00) | 1;
             }

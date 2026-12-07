@@ -28,7 +28,7 @@ int8_t sub_145863980(void *a1, void *a2, uint16_t a3)
         v4 = *(ptr_u *)(*(uint64_u *)(a2 + v3) + 24);
         if (v4 == NULL) goto continue_b4;
         v5 = VCALL(v4, 16)(v4, local_a8, local_68);
-        if ((uint8_t)v5 != 0) {
+        if (__builtin_expect(!!((uint8_t)v5 != 0), 0)) {
             return 1;
         }
     continue_b4:

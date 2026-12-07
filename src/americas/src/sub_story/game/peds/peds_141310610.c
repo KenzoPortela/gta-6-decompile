@@ -29,13 +29,13 @@ void sub_141310610(void *a1, void *a2, void *a3, void *a4, uint64_t a5, uint64_t
 void sub_1413106b0(void *a1, void *a2, void *a3, uint64_t a4, uint32_t a5)
 {
     uint64_t v1, v4, v5, v6, v9, v10, v54, v55, v90;
-    uint32_t v2, v3, v20, v53, v91, v94;
+    int32_t v2, v3, v20, v53, v91, v94;
     uint128_t v7, v8, v12, v14, v15, v16, v18, v19, v21, v22, v23, v24, v26, v27, v29, v30, v31, v32,
         v34, v35, v37, v38, v39, v40, v42, v43, v44, v45, v46, v47, v50, v51, v52, v57, v59, v60, v61,
         v62, v63, v64, v65, v66, v67, v68, v69, v70, v71, v72, v73, v74, v75, v76, v77, v78, v79, v80,
         v81, v82, v83, v84, v85, v86, v87, v88, v93, v95;
     void *v11, *v13, *v56, *v58;
-    uint16_t v17, v25, v28, v33, v36, v41;
+    int16_t v17, v25, v28, v33, v36, v41;
     v256_t v48, v49, v89;
     float v92;
     uint8_t local_f8[144];
@@ -43,7 +43,7 @@ void sub_1413106b0(void *a1, void *a2, void *a3, uint64_t a4, uint32_t a5)
     v1 = (uint64_t)local_f8 & 0xffffffffffffffe0;
     v2 = a5;
     v3 = v2 >> 3;
-    if (v2 > 7) {
+    if (__builtin_expect(!!(v2 > 7), 0)) {
         v4 = v1 + 56;
         *(ptr_u *)v4 = a1;
         v5 = v1 + 48;
@@ -100,7 +100,7 @@ void sub_1413106b0(void *a1, void *a2, void *a3, uint64_t a4, uint32_t a5)
             }
             __unknown("unlifted vcvtph2ps",   v_shuffle8x16(v12, v12, 10, 11, 12, 13, 14, 15, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1),   &v34);
             __unknown("unlifted vcvtph2ps",   v_shuffle8x16(v14, v14, 10, 11, 12, 13, 14, 15, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1),   &v35);
-            if (as_f32((uint32_t)v35) >= as_f32((uint32_t)v34)) {
+            if (__builtin_expect(!!(as_f32((uint32_t)v35) >= as_f32((uint32_t)v34)), 1)) {
                 v36 = 0xffff;
             } else {
                 v36 = 0;
@@ -135,7 +135,7 @@ void sub_1413106b0(void *a1, void *a2, void *a3, uint64_t a4, uint32_t a5)
         v52 = 0;
     }
     v53 = v2 & 7;
-    if (v53 != 0) {
+    if (__builtin_expect(!!(v53 != 0), 1)) {
         v54 = v3 << 4;
         v55 = v1 + 96;
         v56 = a2 + v54;

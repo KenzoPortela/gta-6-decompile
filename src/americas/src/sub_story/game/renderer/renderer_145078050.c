@@ -14,7 +14,7 @@ void sub_145078050(struct s_145078050_0 *a1, struct s_145078050_1 *a2)
     struct s_145078050_32 *v12;
 
     v1 = a1->f0xe4_32;
-    if (v1 == a1->f0xe0_32) {
+    if (__builtin_expect(!!(v1 == a1->f0xe0_32), 0)) {
         v2 = v1 >> 1;
         v3 = (v1 > 1 ? v2 : 1) + v1;
         v4 = ((uint64_t (*)(FD_ANYARGS))sub_144d9c140)(8, (uint64_t)v3 << 3, (uint8_t)v2);

@@ -60,7 +60,7 @@ int32_t sub_142e35160(struct s_142e35160_0 *a1)
             v18 = as_f32(rsqrtss((uint32_t)v17));
             v19 = as_f32((uint32_t)(insert128(0x800000, (uint32_t)-(int32_t)(1.1754944e-38f <= as_f32((uint32_t)v17)), 0, 32) & insert128(v17, as_u32(f32_fma(f32_fma(-0.5f, v18 * v18 * as_f32((uint32_t)v17), 0.5f), v18, v18) * as_f32((uint32_t)v17)), 0, 32)));
             v20 = v13 + 1 - !(12.0f >= v19);
-            if (v19 > 22.0f || v20 > 3) {
+            if (__builtin_expect(!!(v19 > 22.0f || v20 > 3), 0)) {
                 return v20;
             }
             v21 = (void *)local_100;

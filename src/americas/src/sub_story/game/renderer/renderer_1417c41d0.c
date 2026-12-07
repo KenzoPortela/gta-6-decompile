@@ -11,7 +11,7 @@ uint64_t sub_1417c41d0(struct s_144db7a60_0 *a1)
     struct s_1417c41d0_32 *v1;
 
     v1 = (struct s_1417c41d0_32 *)sub_144db7a60(a1);
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 1)) {
         v1 = (struct s_1417c41d0_32 *)sub_144dd7540(v1->f0x9c_32);
         if (v1 != NULL) {
             *(uint32_u *)((void *)v1 + 2116) = 0;

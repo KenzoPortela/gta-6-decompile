@@ -10,7 +10,7 @@ void sub_1401d71f0(struct s_1401d71f0_0 *a1, uint32_t a2, float a3)
     uint8_t v2;
 
     v1 = (struct s_1401d71f0_32 *)sub_1401d7260(a1->f0xc_32, a1->f0x10_64, a2);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return;
     }
     v2 = v1->f0x26_8;

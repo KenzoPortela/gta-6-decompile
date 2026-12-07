@@ -12,7 +12,7 @@ uint64_t sub_144fcdf80(struct s_144fcdf80_0 *a1)
 
     if (a1 != NULL) {
         v1 = (struct s_144fcdf80_32 *)sub_144ef6310(a1->f0x9c_32);
-        if (v1 != NULL) {
+        if (__builtin_expect(!!(v1 != NULL), 0)) {
             return sub_144fce000(v1->f0x14_32);
         }
     }

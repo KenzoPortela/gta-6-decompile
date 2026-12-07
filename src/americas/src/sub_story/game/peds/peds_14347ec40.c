@@ -34,8 +34,8 @@ int32_t sub_14347ec40(struct s_14347ec40_0 *a1)
     } else {
         v4 = (struct s_14347ec40_34 *)v3->f0x10a8_64;
     }
-    if (v2 != NULL) {
-        if ((v2->f0xe4e_8 & 0x10) != 0) {
+    if (__builtin_expect(!!(v2 != NULL), 0)) {
+        if (__builtin_expect(!!((v2->f0xe4e_8 & 0x10) != 0), 0)) {
             v5 = 1;
             if (v4 == NULL) {
                 v6 = 0;
@@ -62,7 +62,7 @@ int32_t sub_14347ec40(struct s_14347ec40_0 *a1)
         goto L_b12;
     }
     v11 = (struct s_14347ec40_35 *)sub_14504fd40(a1);
-    if (v11 == NULL) {
+    if (__builtin_expect(!!(v11 == NULL), 0)) {
         v12 = 0x10000000000000;
         v5 = 1;
         v2->f0xe48_64 = (v2->f0xe48_64 & 0xffefffffffffffff) | v12;

@@ -43,7 +43,7 @@ int32_t sub_145b32020(struct s_145b32020_0 *a1, uint32_t a2)
         return v2;
     }
     sub_140019da0(a2, &local_24);
-    if (local_24 == 0) {
+    if (__builtin_expect(!!(local_24 == 0), 0)) {
         return 0;
     }
     if (((uint8_t)v1 & 1) == 0) {
@@ -68,11 +68,11 @@ void sub_145b320b0(struct s_141d609e0_0 *a1, uint128_t a2, void *a3, struct s_14
     v1 = (struct s_141d609e0_3 *)a5;
     *(uint64_u *)&local_48[16] = a4->f0x10_64;
     *(uint128_t *)local_48 = *(uint128_u *)a4;
-    if ((uint8_t)sub_141d609e0(a1, a3, local_48, v1) == 0) {
+    if (__builtin_expect(!!((uint8_t)sub_141d609e0(a1, a3, local_48, v1) == 0), 1)) {
         return;
     }
     local_58 = *(uint128_t *)a3;
-    if ((uint8_t)sub_143ae7d70(a1, &local_58) != 0) {
+    if (__builtin_expect(!!((uint8_t)sub_143ae7d70(a1, &local_58) != 0), 0)) {
         a2 = a2 ^ u128(0x8000000080000000, 0x8000000080000000);
     }
     sub_143ae8080(a1, a2); return;

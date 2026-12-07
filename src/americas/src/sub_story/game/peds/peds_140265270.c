@@ -9,7 +9,7 @@ void *sub_140265270(struct s_140265270_0 *a1)
     void *v1, *v3;
     uint64_t v2;
 
-    if (a1->f0x3c_8 != 0) {
+    if (__builtin_expect(!!(a1->f0x3c_8 != 0), 0)) {
         return NULL;
     }
     if (a1->f0x14_32 == 0) {

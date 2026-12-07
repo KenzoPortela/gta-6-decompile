@@ -17,7 +17,7 @@ uint64_t class_1461fa450__vf27(uint64_t a1, struct s_1456c4c30_1 *a2)
         v3 = *(uint32_u *)&g_14abbef40;
         if (v2 != v3) {
             v1 = sub_144db7780(v2, v3);
-            if ((uint8_t)v1 == 0) {
+            if (__builtin_expect(!!((uint8_t)v1 == 0), 0)) {
                 return sub_1452da5b0(v2, v3);
             }
         }

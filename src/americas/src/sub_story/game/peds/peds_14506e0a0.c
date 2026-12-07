@@ -11,7 +11,7 @@ struct s_14506e0a0_16 *sub_14506e0a0(struct s_14506e0a0_0 *a1, void *a2)
         v25, v26, v27;
     void *v3, *v6, *v21;
     struct s_14506e0a0_16 *v15;
-    uint32_t v17;
+    int32_t v17;
     uint8_t local_68[12];
     uint128_t local_58;
     uint128_t local_48;

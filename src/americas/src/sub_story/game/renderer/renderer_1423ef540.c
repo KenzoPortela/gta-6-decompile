@@ -15,7 +15,7 @@ void sub_1423ef540(struct s_1423ef540_0 *a1, struct s_1423ef540_1 *a2, void *a3,
     uint32_t v7, v8, v33, v36;
     int64_t v16;
     void *v21, *v26, *v37, *v43, *v44;
-    int32_t v45, v46, v47;
+    uint32_t v45, v46, v47;
     uint128_t local_158;
     uint128_t local_148;
     uint128_t local_138;
@@ -28,8 +28,8 @@ void sub_1423ef540(struct s_1423ef540_0 *a1, struct s_1423ef540_1 *a2, void *a3,
     if (*(int32_u *)a4 < 1) {
         v2 = 0;
     } else {
-        v3 = v1->f0x722_8;
         v4 = (uint64_t)1 << (v1->f0x718_8 & 0x3f);
+        v3 = v1->f0x722_8;
         local_f8 = u128(0xf0000000f0000, 0xf0000000f0000);
         v5 = v_shuffle64x4(zext256_64(v4), zext256_64(v4), 0, 0, 0, 0);
         v6 = v_shuffle64x2((uint128_t)v4, (uint128_t)v4, 0, 0);
@@ -113,8 +113,8 @@ void sub_1423ef540(struct s_1423ef540_0 *a1, struct s_1423ef540_1 *a2, void *a3,
     }
     *(uint32_u *)a3 = v2;
     v45 = (uint32_t)v2 + 3;
-    *(uint32_u *)a4 = v45 >> 2;
     v46 = (uint32_t)v45 & 0xfffffffc;
+    *(uint32_u *)a4 = v45 >> 2;
     v47 = *(uint32_u *)a3;
     if (v47 < v46) {
         memset(((int64_t)v47 << 3) + a1->f0xb0_64, ((uint64_t)a2 & 0xffffffffffffff00) | 255, ((uint64_t)(uint32_t)(~v47 + v46) << 3) + 8);

@@ -17,7 +17,7 @@ void sub_1407f9310(void)
     uint8_t local_58[61];
 
     v1 = (struct s_1407f9310_33 *)sub_1407f9410();
-    if (v1->f0x0_8 != 1) {
+    if (__builtin_expect(!!(v1->f0x0_8 != 1), 1)) {
         return;
     }
     v2 = *(ptr_u *)&g_148562468;

@@ -21,7 +21,7 @@ int32_t sub_1421194a0(void *a1, struct s_1421194a0_1 *a2, struct s_1421194a0_2 *
     v2 = (void *)a2 + 80;
     *(uint8_t *)v1 = (*(uint8_t *)v1 & 0xf8) + 1;
     *(uint8_t *)(a1 + 2) = a4;
-    if ((a3->f0x26e_8 & 2) != 0) {
+    if (__builtin_expect(!!((a3->f0x26e_8 & 2) != 0), 0)) {
         v3 = *(uint128_t *)((void *)a3 + 192);
         v4 = *(ptr_u *)((void *)a3 + ((uint64_t)a4 << 3) + 784);
         v5 = v_sitof32x4(v_ashr32x4(v_shuffle16x8(v3, v3, 4, 12, 5, 13, 6, 14, 7, 15), 16));
@@ -38,7 +38,7 @@ int32_t sub_1421194a0(void *a1, struct s_1421194a0_1 *a2, struct s_1421194a0_2 *
     *(v256_u *)v2 = v9;
     a2->f0x78_64 = v10;
     *(uint128_t *)((void *)a2 + 128) = v6;
-    if ((a3->f0x26e_8 & 2) != 0) {
+    if (__builtin_expect(!!((a3->f0x26e_8 & 2) != 0), 0)) {
         v11 = *(ptr_u *)((void *)a3 + ((uint64_t)a4 << 3) + 784);
         v12 = *(uint128_t *)(v11 + 48);
         v13 = v11 + 224;
@@ -50,7 +50,7 @@ int32_t sub_1421194a0(void *a1, struct s_1421194a0_1 *a2, struct s_1421194a0_2 *
     }
     *(uint128_t *)((void *)a2 + 144) = v15;
     *(uint128_t *)((void *)a2 + 160) = *(uint128_t *)v13;
-    if ((a3->f0x26e_8 & 2) != 0) {
+    if (__builtin_expect(!!((a3->f0x26e_8 & 2) != 0), 0)) {
         v16 = *(ptr_u *)((void *)a3 + ((uint64_t)a4 << 3) + 784);
         v17 = *(uint128_t *)v16;
         v18 = *(uint128_t *)&v16->f0x10_32;

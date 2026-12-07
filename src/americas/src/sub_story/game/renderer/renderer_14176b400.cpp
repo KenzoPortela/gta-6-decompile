@@ -18,7 +18,7 @@ uint64_t class_146519440::vf31()
     if ((uint8_t)sub_14176b440(this) != 0) {
         sub_14176b4a0(this);
     }
-    if (this->f0x344_32 != 0) {
+    if (__builtin_expect(!!(this->f0x344_32 != 0), 0)) {
         sub_140255b70();
     }
     return ((uint64_t)(sub_144ecf9b0()));

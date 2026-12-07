@@ -56,7 +56,7 @@ void sub_140e75cc0(struct s_140e75cc0_0 *a1)
 
 int32_t sub_140e75d10(struct s_140e75d10_0 *a1)
 {
-    int32_t v1, v5, v6;
+    uint32_t v1, v5, v6;
     void *v2, *v7;
     uint64_t v3, v12, v14, v15;
     struct s_140e75d10_32 *v4;
@@ -70,7 +70,7 @@ int32_t sub_140e75d10(struct s_140e75d10_0 *a1)
     a1->f0x288_32 = 0x7fffffff;
     a1->f0x290_64 = 32;
     v1 = a1->f0x3a0_32;
-    if (v1 > 0) {
+    if (__builtin_expect(!!(v1 > 0), 0)) {
         v2 = (void *)a1->f0x398_64;
         v3 = 0;
         for (;;) {
@@ -102,7 +102,7 @@ int32_t sub_140e75d10(struct s_140e75d10_0 *a1)
                 }
             }
             v3 = v3 + 1;
-            if ((uint32_t)v1 == v3) {
+            if (__builtin_expect(!!((uint32_t)v1 == v3), 1)) {
                 v10 = v1;
                 break;
             }
@@ -112,7 +112,7 @@ int32_t sub_140e75d10(struct s_140e75d10_0 *a1)
     }
 break_b1:
     v11 = a1->f0x3a8_32;
-    if (((v11 != 0) & (v10 != 0)) != 1) {
+    if (__builtin_expect(!!(((v11 != 0) & (v10 != 0)) != 1), 0)) {
         a1->f0x3a8_32 = 0;
         return v10;
     }

@@ -8,7 +8,7 @@ int32_t sub_143ad65a0(struct s_143ad65a0_0 *a1, uint64_t a2)
 {
     uint64_t v1, v2;
     struct s_143ad65a0_33 *v3;
-    uint16_t v4;
+    int16_t v4;
 
     v1 = a2 >> 32;
     v2 = a1->f0xf8_64;

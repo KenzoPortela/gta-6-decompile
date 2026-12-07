@@ -17,15 +17,15 @@ void sub_143533ff0(struct s_143533ff0_0 *a1)
     uint64_t v4, v5, v6;
 
     v1 = a1->f0x5a_16;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         sub_145b2f9b0(a1->f0x50_64, v1);
     }
     v2 = a1->f0x4a_16;
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         sub_145b2f9b0(a1->f0x40_64, v2);
     }
     v3 = a1->f0x3a_16;
-    if (v3 != 0) {
+    if (__builtin_expect(!!(v3 != 0), 0)) {
         sub_145b2f9b0(a1->f0x30_64, v3);
     }
     if (a1->f0x2a_16 != 0) {

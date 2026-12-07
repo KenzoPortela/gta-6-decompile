@@ -15,8 +15,8 @@ int32_t sub_1408e7220(struct s_1408e7220_0 *a1)
     uint64_t v4;
     void *v5, *v6, *v7;
 
-    v1 = a1->f0x22_8;
     v2 = a1->f0x1c_8;
+    v1 = a1->f0x22_8;
     v3 = a1->f0x2e_8;
     if ((v1 | v2 | v3) == 0) {
         v4 = 0;
@@ -34,14 +34,14 @@ int32_t sub_1408e7220(struct s_1408e7220_0 *a1)
         }
         if (v1 != 0) {
             v6 = (void *)sub_144eb7510(a1->f0x658_64, 338);
-            if (v6 != NULL) {
+            if (__builtin_expect(!!(v6 != NULL), 0)) {
                 VCALL(v6, 18)(v6);
                 v4 = (v4 & 0xffffffffffffff00) | 1;
             }
         }
         if (v3 != 0) {
             v7 = (void *)sub_144eb7510(a1->f0x668_64, 338);
-            if (v7 != NULL) {
+            if (__builtin_expect(!!(v7 != NULL), 0)) {
                 VCALL(v7, 18)(v7);
                 v4 = (v4 & 0xffffffffffffff00) | 1;
             }

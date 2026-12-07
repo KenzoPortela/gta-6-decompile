@@ -21,13 +21,13 @@ int32_t sub_1447694d0(uint32_t a1, void *a2)
         v5 = (struct s_1447694d0_32 *)sub_14184df00(*(uint32_u *)(a2 + v3));
         if (v5 == NULL) goto continue_b4;
         v4 = (uint32_t)v4 + 1;
-        if ((v5->f0x50_8 & 1) == 0) {
+        if (__builtin_expect(!!((v5->f0x50_8 & 1) == 0), 1)) {
             v6 = 0;
             break;
         }
     continue_b4:
         v3 = v3 + 36;
-        if (v2 == v3) {
+        if (__builtin_expect(!!(v2 == v3), 1)) {
             v6 = 1;
             break;
         }

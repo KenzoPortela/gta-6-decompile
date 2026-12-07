@@ -14,7 +14,7 @@ void sub_144ed9c70(struct s_144ed9c70_0 *a1, struct s_144ed9c70_1 *a2, struct s_
     struct s_144ed9c70_1 *v11;
 
     a3->f0x28_8 = 1;
-    if (a1->f0x0_64 == 0) {
+    if (__builtin_expect(!!(a1->f0x0_64 == 0), 0)) {
         a1->f0x0_64 = (uint64_t)a3;
         a3->f0x20_64 = 0;
     } else {
@@ -31,7 +31,7 @@ void sub_144ed9c70(struct s_144ed9c70_0 *a1, struct s_144ed9c70_1 *a2, struct s_
         }
         v8 = (struct s_144ed9c70_2 *)a2->f0x20_64;
         v9 = (struct s_144ed9c70_2 *)a1->f0x8_64;
-        if (v9 == NULL) {
+        if (__builtin_expect(!!(v9 == NULL), 0)) {
             v9 = (struct s_144ed9c70_2 *)sub_1402ac110(*(uint64_u *)&g_149dd71b0);
             if (v9 != NULL) {
                 *(v256_u *)&v9->f0x20_64 = v256(0, 0, 0, 0);
@@ -45,7 +45,7 @@ void sub_144ed9c70(struct s_144ed9c70_0 *a1, struct s_144ed9c70_1 *a2, struct s_
         v9->f0x28_16 = 1;
         *(uint128_t *)v9 = v_fmin_x86_32x4(*(uint128_t *)a3, *(uint128_u *)a2);
         *(uint128_t *)((void *)v9 + 16) = v_fmax_x86_32x4(*(uint128_t *)((void *)a3 + 16), *(uint128_u *)((void *)a2 + 16));
-        if (v8 != NULL) {
+        if (__builtin_expect(!!(v8 != NULL), 1)) {
             *(ptr_u *)((void *)v8 + ((uint64_t)(*(uint64_u *)(a2->f0x20_64 + 56) == (uint64_t)a2) << 3) + 48) = v9;
             v9->f0x30_64 = (uint64_t)a2;
             a2->f0x20_64 = (uint64_t)v9;

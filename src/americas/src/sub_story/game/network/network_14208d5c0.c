@@ -12,7 +12,7 @@ int8_t sub_14208d5c0(uint64_t a1)
     uint64_t v3;
 
     v1 = (struct s_14208d5c0_32 *)sub_144e63d10(*(uint32_u *)((a1 & 0xfffffffffffffff0) + 156));
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = 0;
     } else {
         v3 = sub_1450021f0(v1->f0x234_32, v1->f0xb30_32);

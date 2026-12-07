@@ -11,7 +11,7 @@ void sub_1455a2e40(struct s_1455a2e40_0 *a1)
     uint64_t v8, v9, v14;
 
     v1 = a1->f0x19c_32;
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 1)) {
         a1->f0x19c_32 = 0;
         return;
     }
@@ -41,7 +41,7 @@ void sub_1455a2e40(struct s_1455a2e40_0 *a1)
             }
             if (v11 != 0) {
                 v12 = (void *)a1->f0x170_64;
-                if (v11 != 8) {
+                if (__builtin_expect(!!(v11 != 8), 0)) {
                     memcpy(v6, v12, (uint64_t)v11 << 2);
                 } else {
                     *(v256_u *)v6 = *(v256_u *)v12;

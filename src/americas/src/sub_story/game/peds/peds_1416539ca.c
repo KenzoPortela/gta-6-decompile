@@ -17,7 +17,7 @@ int32_t sub_1416539ca(struct s_1416539ca_0 *a1)
         return 1;
     }
     v1 = a1->f0xffe_16;
-    if (((uint8_t)v1 & 0x58) == 0) {
+    if (__builtin_expect(!!(((uint8_t)v1 & 0x58) == 0), 0)) {
         v2 = (uint32_t)sub_14218303c(a1, 1, 0);
         a1->f0xe58_32 = v2;
         if (v2 < 0) {
@@ -40,7 +40,7 @@ int32_t sub_1416539ca(struct s_1416539ca_0 *a1)
         return v6;
     }
     v7 = (uint32_t)sub_142188093(a1);
-    if (v7 != -343) {
+    if (__builtin_expect(!!(v7 != -343), 0)) {
         if (v7 == -125) {
             return 0xffffffff;
         }

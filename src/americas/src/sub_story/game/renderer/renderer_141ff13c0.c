@@ -13,7 +13,7 @@ int32_t sub_141ff13c0(struct s_141ff13c0_0 *a1)
     struct s_141ff13c0_32 *v2;
 
     v1 = (rsi & 0xffffffffffffff00) | 1;
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 1)) {
         return v1;
     }
     v2 = (struct s_141ff13c0_32 *)a1->f0x48_64;

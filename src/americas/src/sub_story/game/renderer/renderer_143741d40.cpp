@@ -62,7 +62,7 @@ int32_t class_1465ef320::vf4(struct s_14004dc20_0 *a2)
         return 0;
     }
     v10 = (void *)v4->f0x470_64;
-    if (v10 == NULL) {
+    if (__builtin_expect(!!(v10 == NULL), 0)) {
         v11 = (void *)v8->f0xe0_64;
     } else {
         v12 = *(uint16_u *)&g_14ab72ec0;

@@ -14,7 +14,7 @@ void sub_1430a8980(struct s_1430a8980_0 *a1, void *a2)
     v4 = fmodf(v3 + v2, 6.2831855f);
     v5 = as_f32((uint32_t)v4) - v3;
     v6 = v_select32x4(insert128(v4, (uint32_t)-(int32_t)(v5 <= -3.1415927f), 0, 32), 0x40490fdb, insert128(v4, as_u32(v5), 0, 32));
-    if (v1 == 3) {
+    if (__builtin_expect(!!(v1 == 3), 1)) {
         v6 = v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= as_f32((uint32_t)v6)), v6, insert128(v6, as_u32(as_f32((uint32_t)v6) + 6.2831855f), 0, 32));
     } else if (v1 == 2) {
         v6 = v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= as_f32((uint32_t)v6)), insert128(v6, as_u32(as_f32((uint32_t)v6) + -6.2831855f), 0, 32), v6);
@@ -28,7 +28,7 @@ void sub_1430a8980(struct s_1430a8980_0 *a1, void *a2)
     v11 = fmodf(v10 + v9, 6.2831855f);
     v12 = as_f32((uint32_t)v11) - v10;
     v13 = v_select32x4(insert128(v11, (uint32_t)-(int32_t)(v12 <= -3.1415927f), 0, 32), 0x40490fdb, insert128(v11, as_u32(v12), 0, 32));
-    if (v8 == 3) {
+    if (__builtin_expect(!!(v8 == 3), 1)) {
         v13 = v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= as_f32((uint32_t)v13)), v13, insert128(v13, as_u32(as_f32((uint32_t)v13) + 6.2831855f), 0, 32));
     } else if (v8 == 2) {
         v13 = v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= as_f32((uint32_t)v13)), insert128(v13, as_u32(as_f32((uint32_t)v13) + -6.2831855f), 0, 32), v13);
@@ -41,7 +41,7 @@ void sub_1430a8980(struct s_1430a8980_0 *a1, void *a2)
     v17 = fmodf(v16 + v15, 6.2831855f);
     v18 = as_f32((uint32_t)v17) - v16;
     v19 = v_select32x4(insert128(v17, (uint32_t)-(int32_t)(v18 <= -3.1415927f), 0, 32), 0x40490fdb, insert128(v17, as_u32(v18), 0, 32));
-    if (v14 == 3) {
+    if (__builtin_expect(!!(v14 == 3), 1)) {
         v19 = v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= as_f32((uint32_t)v19)), v19, insert128(v19, as_u32(as_f32((uint32_t)v19) + 6.2831855f), 0, 32));
     } else if (v14 == 2) {
         v19 = v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= as_f32((uint32_t)v19)), insert128(v19, as_u32(as_f32((uint32_t)v19) + -6.2831855f), 0, 32), v19);

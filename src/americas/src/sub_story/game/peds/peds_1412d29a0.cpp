@@ -38,8 +38,8 @@ int32_t class_1464f1c50::vf1(struct s_140096f50_37 *a2, void *a3)
             }
         }
     }
-    v7 = this->f0x10_32;
     v8 = ((uint64_t)this & 0xffffffffffffff00) | 1;
+    v7 = this->f0x10_32;
     if (v7 == 0) {
         return v8;
     }

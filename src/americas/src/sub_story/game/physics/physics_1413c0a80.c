@@ -55,9 +55,9 @@ void *sub_1413c0a80(struct s_1413c0a80_0 *a1, uint64_t a2, uint32_t a3, uint32_t
     if (v15 == NULL) {
         return NULL;
     }
-    if (v5 != 0) {
+    if (__builtin_expect(!!(v5 != 0), 0)) {
         v16 = v5 - 1;
-        if (v16 >= 4) {
+        if (__builtin_expect(!!(v16 >= 4), 1)) {
             return NULL;
         }
         switch ((uint64_t)v16) {

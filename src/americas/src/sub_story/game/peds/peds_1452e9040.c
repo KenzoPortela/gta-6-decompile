@@ -7,7 +7,7 @@ int8_t sub_1452e9040(uint32_t a1)
 {
     uint64_t rax;
 
-    if (a1 != 0) {
+    if (__builtin_expect(!!(a1 != 0), 0)) {
         rax = sub_144f982f0(a1);
         if ((uint8_t)rax != 0) {
             return 0;

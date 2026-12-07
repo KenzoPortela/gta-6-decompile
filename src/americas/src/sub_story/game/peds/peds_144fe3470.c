@@ -20,7 +20,7 @@ void sub_144fe3470(void *a1, struct s_144fe3470_1 *a2, uint8_t a3)
     uint32_t local_1c;
 
     v1 = a2->f0x9c_32;
-    if (a2->f0x38_64 != 0) {
+    if (__builtin_expect(!!(a2->f0x38_64 != 0), 0)) {
         if (a3 != 0) {
             if ((uint8_t)sub_144e67180(v1) != 0) {
                 v2 = a2->f0x30_8;

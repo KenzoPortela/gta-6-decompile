@@ -16,7 +16,7 @@ int32_t sub_141fa8910(struct s_141fa8910_0 *a1, struct s_141fa8910_1 *a2)
 
     v1 = sub_144fbbe40(a1->f0xb4_32, a1->f0xcc_32);
     v2 = (rdi & 0xffffffffffffff00) | 1;
-    if ((uint8_t)v1 != 0) {
+    if (__builtin_expect(!!((uint8_t)v1 != 0), 0)) {
         VCALL(a1, 15)(a1, &local_38);
         v3 = local_38;
         if (v3 != 0) {

@@ -35,9 +35,9 @@ uint64_t class_146504c60::vf3(struct s_140080e00_33 *a2, struct s_140026960_0 *a
                 if (v6 == 0) {
                     v5 = NULL;
                 } else {
-                    v7 = v4 - 1;
                     v8 = ((v6 >> 16) ^ v6) * 0x85ebca6b;
                     v9 = ((v8 >> 13) ^ v8) * 0xc2b2ae35;
+                    v7 = v4 - 1;
                     v10 = *(uint64_u *)&g_14999e790;
                     v11 = ((v9 >> 16) ^ v9) & v7;
                     v5 = (void *)(v10 + v11 * 48);
@@ -53,7 +53,7 @@ uint64_t class_146504c60::vf3(struct s_140080e00_33 *a2, struct s_140026960_0 *a
                             rbp = (rbp & 0xffffffffffffff00) | v15;
                         } while ((v15 & (v14 != v6)) != 0);
                     }
-                    if ((uint8_t)rbp == 0) {
+                    if (__builtin_expect(!!((uint8_t)rbp == 0), 0)) {
                         v5 = NULL;
                     }
                 }

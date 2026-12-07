@@ -15,11 +15,11 @@ int8_t sub_144f16960(void *a1)
         sub_1455db994();
     }
     v1 = *(uint32_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 1128);
-    if (v1 == 0) {
+    if (__builtin_expect(!!(v1 == 0), 0)) {
         v2 = 0;
     } else {
         v3 = (void *)*(uint64_t __seg_gs *)0x58;
-        if (*(uint64_u *)(*(uint64_u *)v3 + 1056) == (uint64_t)a1) {
+        if (__builtin_expect(!!(*(uint64_u *)(*(uint64_u *)v3 + 1056) == (uint64_t)a1), 1)) {
             return 1;
         }
         v4 = (uint64_t)v1 - 1;

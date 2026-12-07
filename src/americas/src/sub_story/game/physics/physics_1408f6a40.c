@@ -10,7 +10,7 @@
 
 struct s_1408f6a40_0 *sub_1408f6a40(struct s_1408f6a40_0 *a1, struct s_1408f6a90_1 *a2)
 {
-    if (a1->f0x10_8 != 0) {
+    if (__builtin_expect(!!(a1->f0x10_8 != 0), 0)) {
         sub_145206190(a1);
         a1->f0x10_8 = 0;
         sub_1437e6470(a1, a2);

@@ -16,7 +16,7 @@ int32_t sub_1416214d0(struct s_1416214d0_0 *a1, struct s_1416214d0_1 *a2)
     uint64_t rbx;
     void *v1, *v2;
     bool v3;
-    uint8_t v4, v15;
+    int8_t v4, v15;
     uint128_t v5;
     uint32_t v6, v7, v10, v11, v14;
     uint64_t v8, v12, v13;
@@ -52,7 +52,7 @@ int32_t sub_1416214d0(struct s_1416214d0_0 *a1, struct s_1416214d0_1 *a2)
     *(v256_u *)&local_148[152] = v256(0, 0, 0, 0);
     *(v256_u *)&local_148[184] = v256(0, 0, 0, 0);
     *(v256_u *)&local_148[226] = v256(0, 0, 0, 0);
-    if (a1->f0x8_64 == 0) {
+    if (__builtin_expect(!!(a1->f0x8_64 == 0), 1)) {
         return v6;
     }
     sub_144ed0120(local_148, 0, v1);
@@ -73,7 +73,7 @@ int32_t sub_1416214d0(struct s_1416214d0_0 *a1, struct s_1416214d0_1 *a2)
     sub_144ed0120(local_148, 2, v8);
     v12 = sub_14519fae0(a1->f0x8_64, local_148);
     v13 = (uint32_t)v12;
-    if (v3) {
+    if (__builtin_expect(!!(v3), 0)) {
         v14 = (v13 & 0xffffffffffffff00) | ((uint8_t)v12 | (v4 ^ 1));
     } else {
         sub_144ed0120(local_148, 0, v2);

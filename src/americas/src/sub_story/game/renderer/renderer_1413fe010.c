@@ -83,7 +83,7 @@ void *sub_1413fe110(uint64_t a1)
     v3 = (uint64_t)((uint32_t)*(uint8_t *)&g_14ab83d38 << 1) * 3;
     v4 = (void *)(v2 + v3);
     v5 = *(uint8_t *)(v4 + 24);
-    if (v5 != 30) {
+    if (__builtin_expect(!!(v5 != 30), 1)) {
         v6 = v5;
         return *(ptr_u *)(v2 + ((uint64_t)v6 << 3) + 160);
     }

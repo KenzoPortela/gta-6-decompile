@@ -12,7 +12,7 @@ void sub_143e96610(struct s_143e96670_0 *a1, uint8_t a2)
     uint64_t v1;
     void *v2;
 
-    if (a1 == NULL) {
+    if (__builtin_expect(!!(a1 == NULL), 0)) {
         return;
     }
     v1 = sub_1451ccaf0(a1);

@@ -9,7 +9,7 @@
 void sub_141fa8c10(uint32_t a1)
 {
     struct s_141fa8c10_33 *v1, *v25;
-    uint32_t v2, v3, v26, v28, v29, v30;
+    int32_t v2, v3, v26, v28, v29, v30;
     void *v4, *v33, *v34;
     uint128_t v5, v9;
     uint64_t v6, v11, v14, v15, v17, v19, v20, v23, v24, v27, v31;
@@ -99,7 +99,7 @@ void sub_141fa8c10(uint32_t a1)
             sub_1455db994();
         }
         v34 = (void *)v32 + 16;
-        if (*(uint64_u *)v24 == 0) {
+        if (__builtin_expect(!!(*(uint64_u *)v24 == 0), 0)) {
             *(uint128_t *)v34 = 0;
             v32->f0x20_64 = 0;
         }

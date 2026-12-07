@@ -22,7 +22,7 @@ uint64_t sub_141804d80(void *a1, uint64_t a2, uint32_t a3, struct class_1465447b
     void *v9;
     struct s_141804d80_33 *v10;
 
-    if ((a3 & 0x3e0000) == 0x40000 && *(uint16_u *)(*(uint64_u *)&g_14abbdff0 + ((uint64_t)((a3 & 0x1ffff) * *(uint32_u *)&g_14abbdfe4 + 19) << 1)) != 0xffff) {
+    if (__builtin_expect(!!((a3 & 0x3e0000) == 0x40000 && *(uint16_u *)(*(uint64_u *)&g_14abbdff0 + ((uint64_t)((a3 & 0x1ffff) * *(uint32_u *)&g_14abbdfe4 + 19) << 1)) != 0xffff), 0)) {
         if (*(uint64_u *)(*(uint64_u *)&g_14abbe000 + 304) != 0) {
             a4 = NULL;
             return (uint64_t)a4;
@@ -37,7 +37,7 @@ uint64_t sub_141804d80(void *a1, uint64_t a2, uint32_t a3, struct class_1465447b
             v4 = (*(uint32_u *)(v1->f0x28_64 + v3) & 0x1ffff) | (v2 & 0xffffffff00000000);
             v5 = atomic_cas64((uint64_t)&v1->f0x20_64, v2, v4);
             v6 = v2 == v5;
-            if (v2 == v5) {
+            if (__builtin_expect(!!(v2 == v5), 0)) {
                 v7 = atomic_add32((uint64_t)&v1->f0x10_32, 1);
                 v8 = v1->f0x28_64 + v3;
                 *(uint32_u *)v8 = *(uint32_u *)v8 | v1->f0x30_32;
@@ -67,7 +67,7 @@ struct class_1465447b0 *class_1465447b0::ctor()
 
     this->f0x8_64 = 0;
     this->vt = ((struct class_1465447b0_vtbl *)((void *)&g_1465447b0));
-    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
         sub_1455db994();
     }
     v1 = *(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5192;
@@ -78,9 +78,9 @@ struct class_1465447b0 *class_1465447b0::ctor()
     this->f0x18_64 = 0;
     this->f0x28_64 = 0;
     *(uint128_t *)(((char *)((void *)this)) + 64) = 0;
-    this->f0x38_64 = (uint64_t)&g_14637af58;
     this->f0x50_64 = (uint64_t)&g_1492e1c58;
-    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+    this->f0x38_64 = (uint64_t)&g_14637af58;
+    if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
         sub_1455db994();
         v2 = *(uint64_u *)v1;
     }

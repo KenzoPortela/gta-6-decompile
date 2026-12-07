@@ -20,7 +20,7 @@ void sub_14544edc0(uint64_t a1, struct class_14667af70 *a2)
         v3 = atomic_add32((uint64_t)&a2->f0x3c_32, 1);
         v2 = *(ptr_u *)v1;
     }
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 0)) {
         sub_14017dc60(v2, 1);
     }
     *(ptr_u *)v1 = a2;

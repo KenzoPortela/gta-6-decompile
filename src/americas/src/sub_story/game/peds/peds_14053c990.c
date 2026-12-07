@@ -33,11 +33,11 @@ void sub_14053c990(struct s_14053c990_0 *a1)
     }
     v4 = (struct s_144f3ea40_0 *)v3->f0x650_64;
     v5 = (struct s_14053c990_34 *)sub_144f3ea40(v4, 105);
-    if (v5 != NULL && (v5->f0xd0_32 & 0x1fc0000) == 0x180000) {
+    if (__builtin_expect(!!(v5 != NULL && (v5->f0xd0_32 & 0x1fc0000) == 0x180000), 0)) {
         a1->f0xc0_32 = v1 | 0x8000;
         return;
     }
-    if ((v3->f0x3c5_8 & 0x10) == 0) {
+    if (__builtin_expect(!!((v3->f0x3c5_8 & 0x10) == 0), 1)) {
         return;
     }
     v6 = v3->f0x3b8_32;

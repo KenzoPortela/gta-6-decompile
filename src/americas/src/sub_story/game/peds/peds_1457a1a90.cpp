@@ -9,7 +9,7 @@ struct class_1465ce940 *class_1465ce940::deleting_dtor(uint32_t a2)
 {
     this->vt = ((struct class_1465ce940_vtbl *)((void *)&g_1465ce940));
     sub_14055dec0(((void *)(this->f0x30_64)));
-    if (a2 != 0) {
+    if (__builtin_expect(!!(a2 != 0), 0)) {
         ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 64);
     }
     return this;

@@ -14,7 +14,7 @@ uint128_t sub_1455bf4c0(void *a1, uint8_t a2, uint8_t a3, uint8_t a4, uint64_t a
     float v16, v17;
 
     v1 = (void *)a5;
-    if (a3 != 0) {
+    if (__builtin_expect(!!(a3 != 0), 0)) {
         v2 = *(uint128_t *)a1;
         v3 = v_sitof32x4(v_ashr32x4(v_shuffle16x8(v2, v2, 4, 12, 5, 13, 6, 14, 7, 15), 16));
         v4 = v_fsub32x4(v_fmuladd32x4(v_shuffle64x2(v3, v3, 1, 3), 0x4200000042000000, v2), *(uint128_u *)(*(uint64_u *)&g_149fe6500 + 384));

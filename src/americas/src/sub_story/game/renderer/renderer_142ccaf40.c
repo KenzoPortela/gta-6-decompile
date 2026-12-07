@@ -37,12 +37,12 @@ void class_146350330__vf19(uint64_t a1, struct s_142ccaf40_1 *a2)
         return;
     }
     v6 = (void *)v3->f0x0_64;
-    if (v6 == NULL) {
+    if (__builtin_expect(!!(v6 == NULL), 1)) {
         return;
     }
     v7 = (struct s_142ccaf40_34 *)sub_144da10f0(*(uint32_u *)(v6 + v4 * v3->f0x8_32 + 156));
     v8 = v7->f0x3c0_64;
-    if ((v8 >> 46) & 1) {
+    if (__builtin_expect(!!((v8 >> 46) & 1), 1)) {
         v9 = v7->f0x3b8_32;
         if (v9 >= 1) {
             v10 = 0;

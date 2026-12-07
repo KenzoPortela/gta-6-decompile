@@ -45,7 +45,7 @@ void sub_140ad3b90(void *a1, int32_t a2, void *a3)
     v3 = v2 & 0x1f;
     v4 = v2 >> 5;
     v5 = (uint32_t)(v1 + v2 - 1) >> 5;
-    if (v4 != v5) {
+    if (__builtin_expect(!!(v4 != v5), 0)) {
         if (v4 >= v5) {
             return;
         }

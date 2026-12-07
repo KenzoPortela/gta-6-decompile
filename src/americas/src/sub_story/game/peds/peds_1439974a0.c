@@ -18,7 +18,7 @@ void sub_1439974a0(struct s_1439974a0_0 *a1, uint32_t a2, int32_t a3, uint32_t a
     int32_t v23;
 
     v1 = (struct s_1439974a0_32 *)sub_142bdec40(a4);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 1)) {
         return;
     }
     v2 = v1->f0x4_32;
@@ -43,7 +43,7 @@ void sub_1439974a0(struct s_1439974a0_0 *a1, uint32_t a2, int32_t a3, uint32_t a
             v16 = (void *)(v6 + v15 * 24);
             v17 = *(uint64_u *)v16;
             v18 = v17 != 0;
-            if (v17 != 0 && v17 != v10) {
+            if (__builtin_expect(!!(v17 != 0 && v17 != v10), 0)) {
                 for (;;) {
                     v15 = ((uint32_t)(((uint64_t)v5 + v15 * 24 - v6) >> 3) * 0xaaaaaaab) & v12;
                     v16 = (void *)(v6 + v15 * 24);

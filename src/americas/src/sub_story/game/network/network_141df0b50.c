@@ -48,8 +48,8 @@ void sub_141df0b50(struct s_141df0b50_0 *a1)
     if (v19 == 0) {
         return;
     }
-    v20 = *(ptr_u *)&g_14ab44400;
     v21 = ((uint64_t)v19 << 2) + ((uint64_t)v19 << 3);
+    v20 = *(ptr_u *)&g_14ab44400;
     v22 = 0;
     do {
         v23 = v20 + v22;

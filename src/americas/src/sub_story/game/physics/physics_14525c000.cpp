@@ -17,7 +17,7 @@ void class_1463def08::sub_14525c000()
     uint64_t v3, v4, v5, v8, v9, v11, v12, v14, v15, v16;
     struct s_14525c000_36 *v7;
 
-    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+    if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
         sub_1455db994();
     }
     v1 = this->f0x33c_16;

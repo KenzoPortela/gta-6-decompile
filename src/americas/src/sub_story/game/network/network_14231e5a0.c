@@ -33,7 +33,7 @@ struct s_14231e5a0_16 *sub_14231e5a0(void *a1, uint32_t a2)
             v10 = v3 + (uint64_t)v9 * 400;
             v11 = *(uint128_t *)v10;
             v12 = movemask8x16(v_eq8x16(v11, v_shuffle8x16(v7, v7, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
-            if (v12 != 0) {
+            if (__builtin_expect(!!(v12 != 0), 0)) {
                 v13 = v10 + 16;
                 v14 = (uint16_t)v12;
                 do {
@@ -98,7 +98,7 @@ L_b17:
         v28 = *(uint128_t *)v27;
         v29 = movemask8x16(v_select8x16(v28, v_neg8x16(v28), v28) & v_ne8x16(v28, 0));
         v30 = v29 == 0 ? 16 : ctz32(v29);
-        if (v21 != v22) {
+        if (__builtin_expect(!!(v21 != v22), 0)) {
             if (v30 == 0) break;
             v31 = v1->f0xa0_32;
             v32 = v31 + 0x1ffffff;
@@ -123,7 +123,7 @@ L_b17:
             v41 = *(ptr_u *)(v40 + 32);
             if (v41 != NULL) {
                 v42 = atomic_add32((uint64_t)&v41->f0x8_32, 0xffffffff);
-                if (v42 == 1) {
+                if (__builtin_expect(!!(v42 == 1), 0)) {
                     VCALL(v41, 1)(v41, v32, v30, v36);
                     v43 = atomic_add32((uint64_t)&v41->f0xc_32, 0xffffffff);
                     if (v43 == 1) {
@@ -143,7 +143,7 @@ L_b17:
             v34 = v23;
         }
         v47 = v37 - 1;
-        if (v47 != (uint32_t)v34) {
+        if (__builtin_expect(!!(v47 != (uint32_t)v34), 0)) {
             v48 = (uint32_t)v34;
             *(uint8_t *)(v27 + v48) = *(uint8_t *)(v27 + v47);
             v49 = v27 + (uint64_t)v47 * 24;
@@ -152,7 +152,7 @@ L_b17:
             v51 = *(ptr_u *)(v50 + 32);
             if (v51 != NULL) {
                 v52 = atomic_add32((uint64_t)&v51->f0x8_32, 0xffffffff);
-                if (v52 == 1) {
+                if (__builtin_expect(!!(v52 == 1), 1)) {
                     VCALL(v51, 1)(v51, v48);
                     v53 = atomic_add32((uint64_t)&v51->f0xc_32, 0xffffffff);
                     if (v53 == 1) {
@@ -170,14 +170,14 @@ L_b17:
             v23 = v34;
         }
     L_b37:
-        if ((uint32_t)v37 != 16) {
+        if (__builtin_expect(!!((uint32_t)v37 != 16), 1)) {
             v25 = (void *)v1->f0xa8_64;
             break;
         }
         v21 = (v21 + 1) & (v1->f0xa0_32 - 1);
     }
-    v55 = v23;
     v56 = (uint64_t)v22 * 400 + (uint64_t)v25;
+    v55 = v23;
     *(uint8_t *)(v55 + v56) = 128;
     v57 = *(ptr_u *)(v56 + v55 * 24 + 32);
     if (v57 != NULL) {

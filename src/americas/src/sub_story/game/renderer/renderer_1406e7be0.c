@@ -73,7 +73,7 @@ void sub_1406e7be0(struct s_1406e7be0_0 *a1, struct s_1406e7be0_1 *a2, void *a3)
                 break;
             }
             do {
-                if (*(uint32_u *)((void *)v3 + (uint64_t)(uint32_t)v8 * 48) != 0) {
+                if (__builtin_expect(!!(*(uint32_u *)((void *)v3 + (uint64_t)(uint32_t)v8 * 48) != 0), 0)) {
                     v16 = v2;
                     v14 = 0;
                     goto break_b8;

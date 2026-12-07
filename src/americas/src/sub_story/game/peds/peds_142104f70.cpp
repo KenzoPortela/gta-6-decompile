@@ -18,7 +18,7 @@ int8_t class_1466423c0::vf4()
     v3 = this->f0x10_32;
     v4 = v3 != 0;
     v5 = (uint32_t)v1 - v2->f0xb90_32 <= v3;
-    if (v3 == 0) {
+    if (__builtin_expect(!!(v3 == 0), 0)) {
         v6 = (struct s_142104f70_33 *)sub_145073c10();
         v7 = v6->f0xb8e_8;
     } else {

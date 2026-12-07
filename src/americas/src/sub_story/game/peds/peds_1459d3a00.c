@@ -16,7 +16,7 @@ void sub_1459d3a00(void *a1)
 
 void sub_1459d3a10(void *a1)
 {
-    if (*(uint16_u *)&g_1499ff430 != 0) {
+    if (__builtin_expect(!!(*(uint16_u *)&g_1499ff430 != 0), 0)) {
         return;
     }
     sub_1459d3aa0();
@@ -41,7 +41,7 @@ void sub_1459d3aa0(void)
 
     v1 = *(uint16_u *)&g_1499ff430;
     v2 = *(ptr_u *)&g_1499ff428;
-    if (v1 != 0) {
+    if (__builtin_expect(!!(v1 != 0), 0)) {
         v3 = 0;
         v4 = v1;
         for (;;) {
@@ -55,7 +55,7 @@ void sub_1459d3aa0(void)
             if (v3 >= v4) break;
         }
     }
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 0)) {
         sub_144d9c130(v2);
     }
     *(uint64_u *)&g_1499ff428 = 0;

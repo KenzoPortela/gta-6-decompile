@@ -54,7 +54,7 @@ struct class_1466366f0 *class_1466366f0::ctor(struct class_1466365e0 *a2, struct
     *(v256_u *)&self->f0x20_64 = v256(0, 0, 0, 0);
     sub_141724520(((struct s_140004b40_0 *)(((char *)((void *)self)) + 64)));
     self->f0x60_64 = 0;
-    if (v2 == NULL) {
+    if (__builtin_expect(!!(v2 == NULL), 0)) {
         sub_141723500(&local_70, ((void *)("MovieDef  \"")), sub_141723400(((void *)((*(uint64_u *)(a2->f0x40_64 + 72) & 0xfffffffffffffffc) + 12))), ((void *)(&g_14678a1d3)));
         v4 = *(v256_t *)&g_14617e240;
         v5 = ((struct class_14663bde0 *)(*(ptr_u *)&g_14abcc310));
@@ -77,19 +77,19 @@ struct class_1466366f0 *class_1466366f0::ctor(struct class_1466365e0 *a2, struct
     v12 = (struct class_146636828 *)v2->vt->vf10(v2, 240, 0);
     ((struct class_146636828 *)(v12))->ctor(v2, a2, self, v11, v1);
     v13 = (struct class_146636828 *)self->f0x60_64;
-    if (v13 != NULL) {
+    if (__builtin_expect(!!(v13 != NULL), 0)) {
         sub_14503e5c0(((struct class_146568df0 *)(v13)));
     }
     v14 = a7;
     self->f0x60_64 = (uint64_t)v12;
-    if (v14 == 0) {
+    if (__builtin_expect(!!(v14 == 0), 0)) {
         ((struct class_14639cab0 *)(v2))->vf43(v12);
     }
     if (a4 != NULL) {
         sub_14503e5b0(a4);
     }
     v15 = (struct s_14503e5b0_0 *)self->f0x28_64;
-    if (v15 != NULL) {
+    if (__builtin_expect(!!(v15 != NULL), 0)) {
         sub_14503e5c0(v15);
     }
     self->f0x28_64 = (uint64_t)a4;
@@ -98,7 +98,7 @@ struct class_1466366f0 *class_1466366f0::ctor(struct class_1466365e0 *a2, struct
     }
     v16 = (struct s_14503e5b0_0 *)a6;
     v17 = (struct class_146638538 *)self->f0x30_64;
-    if (v17 != NULL) {
+    if (__builtin_expect(!!(v17 != NULL), 0)) {
         sub_14503e5c0(((struct class_146568df0 *)(v17)));
     }
     self->f0x30_64 = (uint64_t)a3;
@@ -109,7 +109,7 @@ struct class_1466366f0 *class_1466366f0::ctor(struct class_1466365e0 *a2, struct
     v19->f0x10_64 = (uint64_t)&g_146638320;
     v19->f0x18_64 = (uint64_t)&g_146638348;
     v20 = (struct class_146638318 *)self->f0x20_64;
-    if (v20 != NULL) {
+    if (__builtin_expect(!!(v20 != NULL), 0)) {
         ((void (*)(FD_ANYARGS))sub_14503e5c0)(v20, 32);
     }
     self->f0x20_64 = (uint64_t)v19;
@@ -172,7 +172,7 @@ struct class_146636828 *class_146636828::ctor(struct class_14639cab0 *a2, struct
     this->f0xe0_32 = 0;
     this->f0xe4_32 = 0;
     this->f0xd0_32 = 0;
-    if (a3->f0x38_32 == 2) {
+    if (__builtin_expect(!!(a3->f0x38_32 == 2), 0)) {
         sub_140d074e0(&local_38, ((void *)((*(uint64_u *)(a3->f0x40_64 + 72) & 0xfffffffffffffffc) + 12)));
         v4 = sub_141a49310(&local_38, 0, 0);
         v5 = (void *)(local_38 & 0xfffffffffffffffc);
@@ -192,12 +192,12 @@ struct class_146636828 *class_146636828::ctor(struct class_14639cab0 *a2, struct
     sub_1416623c0(((char *)((void *)v10)) + 56);
     v10->f0x40_8 = 0;
     v11 = (struct class_146638d80 *)this->f0xd8_64;
-    if (v11 != NULL) {
+    if (__builtin_expect(!!(v11 != NULL), 0)) {
         sub_14503e5c0(((struct class_146568df0 *)(v11)));
     }
     this->f0xd8_64 = (uint64_t)v10;
 L_b5:
-    if (v2 != 0) {
+    if (__builtin_expect(!!(v2 != 0), 0)) {
         v12 = (struct s_145938a40_2 *)this->f0x18_64;
         this->f0xe0_32 = ((uint32_t (*)(FD_ANYARGS))VCALL(v12, 16))(v12);
         this->f0xe4_32 = *(uint32_u *)(*(uint64_u *)(this->f0x18_64 + 64) + 80);

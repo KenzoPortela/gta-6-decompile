@@ -15,7 +15,7 @@ int8_t sub_1457b75c0(uint32_t a1)
     uint8_t v2;
 
     v1 = (struct s_1457b75c0_32 *)sub_1450c0890(a1);
-    if (v1 == NULL) {
+    if (__builtin_expect(!!(v1 == NULL), 0)) {
         v2 = 0;
     } else {
         v2 = v1->f0x32c_32 != 0;

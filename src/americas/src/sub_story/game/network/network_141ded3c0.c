@@ -35,67 +35,67 @@ void sub_141ded3c0(struct s_141ded3c0_0 *a1)
                 v13 = 0;
                 do {
                     v14 = v9 + v13;
-                    if (!sub_overflow_s8(0, *(uint8_t *)v14)) {
+                    if (__builtin_expect(!!(!sub_overflow_s8(0, *(uint8_t *)v14)), 0)) {
                         *(uint8_t *)v14 = 128;
                     }
                     v15 = v14 + 1;
-                    if (!sub_overflow_s8(0, *(uint8_t *)v15)) {
+                    if (__builtin_expect(!!(!sub_overflow_s8(0, *(uint8_t *)v15)), 0)) {
                         *(uint8_t *)v15 = 128;
                     }
                     v16 = v14 + 2;
-                    if (!sub_overflow_s8(0, *(uint8_t *)v16)) {
+                    if (__builtin_expect(!!(!sub_overflow_s8(0, *(uint8_t *)v16)), 0)) {
                         *(uint8_t *)v16 = 128;
                     }
                     v17 = v14 + 3;
-                    if (!sub_overflow_s8(0, *(uint8_t *)v17)) {
+                    if (__builtin_expect(!!(!sub_overflow_s8(0, *(uint8_t *)v17)), 0)) {
                         *(uint8_t *)v17 = 128;
                     }
                     v18 = v14 + 4;
-                    if (!sub_overflow_s8(0, *(uint8_t *)v18)) {
+                    if (__builtin_expect(!!(!sub_overflow_s8(0, *(uint8_t *)v18)), 0)) {
                         *(uint8_t *)v18 = 128;
                     }
                     v19 = v14 + 5;
-                    if (!sub_overflow_s8(0, *(uint8_t *)v19)) {
+                    if (__builtin_expect(!!(!sub_overflow_s8(0, *(uint8_t *)v19)), 0)) {
                         *(uint8_t *)v19 = 128;
                     }
                     v20 = v14 + 6;
-                    if (!sub_overflow_s8(0, *(uint8_t *)v20)) {
+                    if (__builtin_expect(!!(!sub_overflow_s8(0, *(uint8_t *)v20)), 0)) {
                         *(uint8_t *)v20 = 128;
                     }
                     v21 = v14 + 7;
-                    if (!sub_overflow_s8(0, *(uint8_t *)v21)) {
+                    if (__builtin_expect(!!(!sub_overflow_s8(0, *(uint8_t *)v21)), 0)) {
                         *(uint8_t *)v21 = 128;
                     }
                     v22 = v14 + 8;
-                    if (!sub_overflow_s8(0, *(uint8_t *)v22)) {
+                    if (__builtin_expect(!!(!sub_overflow_s8(0, *(uint8_t *)v22)), 0)) {
                         *(uint8_t *)v22 = 128;
                     }
                     v23 = v14 + 9;
-                    if (!sub_overflow_s8(0, *(uint8_t *)v23)) {
+                    if (__builtin_expect(!!(!sub_overflow_s8(0, *(uint8_t *)v23)), 0)) {
                         *(uint8_t *)v23 = 128;
                     }
                     v24 = v14 + 10;
-                    if (!sub_overflow_s8(0, *(uint8_t *)v24)) {
+                    if (__builtin_expect(!!(!sub_overflow_s8(0, *(uint8_t *)v24)), 0)) {
                         *(uint8_t *)v24 = 128;
                     }
                     v25 = v14 + 11;
-                    if (!sub_overflow_s8(0, *(uint8_t *)v25)) {
+                    if (__builtin_expect(!!(!sub_overflow_s8(0, *(uint8_t *)v25)), 0)) {
                         *(uint8_t *)v25 = 128;
                     }
                     v26 = v14 + 12;
-                    if (!sub_overflow_s8(0, *(uint8_t *)v26)) {
+                    if (__builtin_expect(!!(!sub_overflow_s8(0, *(uint8_t *)v26)), 0)) {
                         *(uint8_t *)v26 = 128;
                     }
                     v27 = v14 + 13;
-                    if (!sub_overflow_s8(0, *(uint8_t *)v27)) {
+                    if (__builtin_expect(!!(!sub_overflow_s8(0, *(uint8_t *)v27)), 0)) {
                         *(uint8_t *)v27 = 128;
                     }
                     v28 = v14 + 14;
-                    if (!sub_overflow_s8(0, *(uint8_t *)v28)) {
+                    if (__builtin_expect(!!(!sub_overflow_s8(0, *(uint8_t *)v28)), 0)) {
                         *(uint8_t *)v28 = 128;
                     }
                     v29 = v14 + 15;
-                    if (!sub_overflow_s8(0, *(uint8_t *)v29)) {
+                    if (__builtin_expect(!!(!sub_overflow_s8(0, *(uint8_t *)v29)), 0)) {
                         *(uint8_t *)v29 = 128;
                     }
                     v13 = v13 + 80;

@@ -8,7 +8,7 @@ int8_t class_1465018d0::vf7(void *a2)
     uint8_t v1;
     uint64_t v2;
 
-    if (((uint8_t (*)(FD_ANYARGS))VCALL(a2, 0))(a2, 0x817788bb)   == 0) {
+    if (__builtin_expect(!!(((uint8_t (*)(FD_ANYARGS))VCALL(a2, 0))(a2, 0x817788bb)   == 0), 0)) {
         v1 = 0;
     } else {
         v2 = strcmp(((char *)((void *)this)) + 16, ((char *)(a2)) + 16);

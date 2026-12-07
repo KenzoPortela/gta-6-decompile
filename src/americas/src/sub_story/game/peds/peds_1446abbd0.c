@@ -38,7 +38,7 @@ void sub_1446abbd0(struct s_1446abbd0_0 *a1, struct s_1446abbd0_1 *a2)
     v23 = v_shuffle32x4(v22, v22, 0, 0, 0, 0);
     v24 = v_fadd32x4(v_shuffle32x4(v21, v21, 0, 2, 4, 6), v_shuffle32x4(v21, v21, 1, 3, 5, 7));
     v25 = v_fadd32x4(v_shuffle32x4(v24, v24, 0, 2, 4, 6), v_shuffle32x4(v24, v24, 1, 3, 5, 7));
-    if (a1->f0x34_8 == 0) {
+    if (__builtin_expect(!!(a1->f0x34_8 == 0), 0)) {
         v26 = v_fmax_x86_32x4(v_fadd32x4((uint128_t)a1->f0x8_64, v23), 0);
         v27 = v_fmul32x4(v26, v26);
         v28 = as_f32((uint32_t)v_fsub32x4(v_shuffle32x4(v27, v27, 0, 2, 4, 6), v_shuffle32x4(v27, v27, 1, 3, 5, 7)));
@@ -68,7 +68,7 @@ void sub_1446abbd0(struct s_1446abbd0_0 *a1, struct s_1446abbd0_1 *a2)
             v37 = 0.0f;
         }
         v38 = v37 * v31;
-        if (a1->f0x28_f32 >= v38) {
+        if (__builtin_expect(!!(a1->f0x28_f32 >= v38), 0)) {
             v39 = 0;
             v40 = 0;
             a1->f0x30_32 = v39;

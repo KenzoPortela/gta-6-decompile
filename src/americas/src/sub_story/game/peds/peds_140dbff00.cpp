@@ -15,7 +15,7 @@ uint64_t sub_140dbff00(struct class_146480a10 *a1)
 
     v1 = sub_140558e80(((struct s_14049f7d0_32 *)(a1->f0x58_64)));
     v2 = (void *)a1->f0x78_64;
-    if (v2 != NULL) {
+    if (__builtin_expect(!!(v2 != NULL), 0)) {
         v1 = VCALL(v2, 6)(v2);
         v3 = (void *)a1->f0x78_64;
         if (v3 != NULL) {
@@ -59,7 +59,7 @@ int32_t class_146480a10::vf6()
     struct s_143631350_0 *v1;
 
     v1 = (struct s_143631350_0 *)this->f0x60_64;
-    if (v1 != NULL) {
+    if (__builtin_expect(!!(v1 != NULL), 0)) {
         sub_143631350(v1);
     }
     sub_140dbff00(this);

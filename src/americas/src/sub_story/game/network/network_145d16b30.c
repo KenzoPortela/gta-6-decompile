@@ -23,7 +23,7 @@ struct s_145d16b30_16 *sub_145d16b30(void)
         v2 = v1;
     } else {
         v2 = (struct s_145d16b30_32 *)sub_144d9c140(8, 40);
-        if (v1 != NULL) {
+        if (__builtin_expect(!!(v1 != NULL), 0)) {
             sub_144d9c130(v1);
         }
         *(uint16_u *)&g_149e40d4a = 5;

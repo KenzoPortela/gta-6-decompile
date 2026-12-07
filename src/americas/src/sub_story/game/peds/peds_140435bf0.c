@@ -54,9 +54,9 @@ int8_t sub_140435bf0(struct s_140435bf0_0 *a1, uint32_t a2, uint32_t a3, uint32_
         v16 = *(ptr_u *)(local_a8 + v13 + 48);
         v17 = v16->f0x46_8 - a4;
         v18 = v17 < v14;
+        v14 = v18 ? v17 : v14;
         v15 = v18 ? v16 : v15;
         v13 = v13 + 8;
-        v14 = v18 ? v17 : v14;
     } while (v12 != v13);
     if (v15 == NULL) {
         return 0;

@@ -28,7 +28,7 @@ void *sub_145264c40(struct s_145264d00_0 *a1, int32_t a2)
         v7 = *(uint32_u *)(v2->f0x28_64 + ((uint64_t)v6 << 2));
         v8 = ((v7 & 0x7fe0000) == (v5 & 0xfffe0000)) & ((~v7 & v2->f0x30_32) == 0);
         v9 = v8 == 0;
-        if (!v9 || v8 == 1) {
+        if (__builtin_expect(!!(!v9 || v8 == 1), 1)) {
             v10 = v2->f0x0_64;
             if (v10 == 0) goto continue_b8;
             if (v4 == (uint32_t)a2) {

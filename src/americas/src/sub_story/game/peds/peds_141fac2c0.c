@@ -15,7 +15,7 @@ void sub_141fac2c0(void)
     v2 = *(float_u *)&g_1478b2290;
     v3 = *(uint32_u *)&g_14a943768;
     v4 = v1 - v2;
-    if (1.1920929e-7f >= f32_max_x86(as_f32(as_u32(v4) ^ 0x80000000), v4)) {
+    if (__builtin_expect(!!(1.1920929e-7f >= f32_max_x86(as_f32(as_u32(v4) ^ 0x80000000), v4)), 0)) {
         *(float_u *)&g_1478b2290 = v1;
         *(uint32_u *)&g_1478b2298 = v3;
         v5 = as_f32((uint32_t)-(int32_t)(f32_max_x86(as_f32(as_u32(v1) ^ 0x80000000), v1) <= 1e-6f) & 0x3f800000);

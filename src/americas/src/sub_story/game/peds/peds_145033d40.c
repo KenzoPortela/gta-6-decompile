@@ -25,7 +25,7 @@ void sub_145033d40(struct s_145033d40_0 *a1, uint8_t a2)
         return;
     }
     v4 = ((uint64_t)v3 << 3) + ((uint64_t)v3 << 4);
-    if (a2 != 0) {
+    if (__builtin_expect(!!(a2 != 0), 0)) {
         v5 = 0;
         for (;;) {
             v6 = (void *)a1 + v5;

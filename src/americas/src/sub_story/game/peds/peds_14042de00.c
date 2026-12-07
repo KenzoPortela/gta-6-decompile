@@ -13,7 +13,7 @@ void sub_14042de00(struct s_14042de00_0 *a1, uint8_t a2)
     if ((uint8_t)sub_144fbd300(v1->f0x90_64, 21) == 0) {
         return;
     }
-    if (a2 != 0 || a1->f0x20_8 == 0) {
+    if (__builtin_expect(!!(a2 != 0 || a1->f0x20_8 == 0), 1)) {
         sub_14042de50(v1, a2);
     }
     a1->f0x20_8 = a2;

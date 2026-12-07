@@ -19,7 +19,7 @@ void *sub_1415ae800(uint32_t a1, uint32_t a2, struct class_14659e650 *a3)
         return sub_1411c5ea0(a2, a3);
     }
     if (a3 != NULL) {
-        if ((uint8_t)sub_140741b20(v2, a3) == 0) {
+        if (__builtin_expect(!!((uint8_t)sub_140741b20(v2, a3) == 0), 0)) {
             v2 = NULL;
         }
     }

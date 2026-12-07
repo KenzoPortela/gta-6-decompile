@@ -24,7 +24,7 @@ void class_14667d810::vf3()
             v3 = (uint64_t)v1 * 304;
             v4 = (void *)sub_144d9c140(16, v3);
             memcpy(v4, v2, v3);
-            if (v2 != NULL) {
+            if (__builtin_expect(!!(v2 != NULL), 0)) {
                 sub_144d9c130(((uint64_t)(v2)));
             }
             this->f0x12_16 = v1;
@@ -35,7 +35,7 @@ void class_14667d810::vf3()
     if (v5 != 0) {
         v6 = this->f0x1c_32;
         if (v5 > v6) {
-            if (v6 != 0) {
+            if (__builtin_expect(!!(v6 != 0), 0)) {
                 v7 = (void *)sub_144d9c140(4, (uint64_t)v6 << 4);
                 memcpy(v7, ((void *)(this->f0x20_64)), (uint64_t)this->f0x1c_32 << 4);
                 v8 = this->f0x20_64;

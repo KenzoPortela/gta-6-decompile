@@ -21,7 +21,7 @@ void sub_14525bbe0(void)
         v2 = (uint32_t)v1 >> 2;
         v3 = *(ptr_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 4776);
         v4 = (uint64_t)v3 + (v2 << 3) + 0x5540;
-        if (*(uint64_u *)v4 != (uint64_t)&g_148617c10) {
+        if (__builtin_expect(!!(*(uint64_u *)v4 != (uint64_t)&g_148617c10), 0)) {
             *(ptr_u *)v4 = (void *)&g_148617c10;
             v3->f0x20_64 = v3->f0x20_64 | ((uint64_t)4096 << ((uint8_t)v1 & 3));
             sub_144da8e20(v3, v1, 0);

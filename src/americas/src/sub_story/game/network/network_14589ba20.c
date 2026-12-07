@@ -8,7 +8,7 @@ void sub_14589ba20(struct s_14589ba20_0 *a1)
 {
     void *v1;
 
-    if (a1->f0x0_32 > 16) {
+    if (__builtin_expect(!!(a1->f0x0_32 > 16), 0)) {
         v1 = (void *)a1->f0x10_64;
         if (((v1 == NULL) | ((void *)&a1->f0x20_32 == v1)) == 0) {
             sub_144d9c130(v1);
