@@ -9,5 +9,5 @@ uint64_t sub_141fb4e10(void *a1)
 
     v1 = *(uint32_u *)&g_147b97a78;
     *(uint32_u *)a1 = v1;
-    return ((void (*)(FD_ANYARGS))sub_1408490d0)(&g_147b97a78, (uint8_t)v1);
+    return ((uint64_t (*)(FD_ANYARGS))sub_1408490d0)(&g_147b97a78, (uint8_t)v1);
 }

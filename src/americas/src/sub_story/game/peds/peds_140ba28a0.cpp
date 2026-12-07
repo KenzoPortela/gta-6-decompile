@@ -262,12 +262,12 @@ uint64_t class_1462e6510::class_14633e180__vf60_off1(uint32_t a2, uint32_t a3, u
         v5 = (uint8_t)v4 ^ 1;
         v6 = (struct s_140ba31a0_0 *)((v4 & 0xffffffffffffff00) | v5);
         if (((v3 == NULL) | v5) != 0) {
-            v6 = (struct s_140ba31a0_0 *)((struct class_1462e68f0 *)((struct class_1462e68f0 *)this))->vf60(a2, a3, a4);
+            v6 = __tailcall_value(struct s_140b60f10_43 *, ((struct class_1462e68f0 *)((struct class_1462e68f0 *)this))->vf60(a2, a3, a4));
         } else if ((v3->f0x11c9_8 & 0x20) == 0) {
-            v6 = (struct s_140ba31a0_0 *)((struct class_1462e68f0 *)((struct class_1462e68f0 *)this))->vf60(a2, a3, a4);
+            v6 = __tailcall_value(struct s_140b60f10_43 *, ((struct class_1462e68f0 *)((struct class_1462e68f0 *)this))->vf60(a2, a3, a4));
         }
     } else {
-        v6 = (struct s_140ba31a0_0 *)((struct class_1462e68f0 *)((struct class_1462e68f0 *)this))->vf60(a2, a3, a4);
+        v6 = __tailcall_value(struct s_140b60f10_43 *, ((struct class_1462e68f0 *)((struct class_1462e68f0 *)this))->vf60(a2, a3, a4));
     }
     if ((v2 & 1) != 0) {
         return (uint64_t)v6;

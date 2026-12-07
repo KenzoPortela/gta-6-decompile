@@ -3694,7 +3694,7 @@ __regs_t sub_144db48f0(uint32_t a1, uint64_t a2, uint128_t a3, uint8_t a4)
         }
     } else if (a4 != 0) {
         v1 = as_f32((uint32_t)a3) * as_f32((uint32_t)xmm1);
-        rax = ((uint64_t)(((((uint64_t (*)(FD_ANYARGS))void) (*)(FD_ANYARGS))sub_144db5c20)(13,   &v2)));
+        rax = ((uint64_t)(((uint64_t (*)(FD_ANYARGS))sub_144db5c20)(13,   &v2)));
         xmm1 = insert128(a3, as_u32(v1 * as_f32((uint32_t)v2)), 0, 32);
     } else if (*(uint32_u *)&g_14aa3f110 == a1 || *(uint32_u *)&g_14aa3f114 == a1 || *(uint32_u *)&g_14aa3f118 == a1 || *(uint32_u *)&g_14aa3f11c == a1 || *(uint32_u *)&g_14aa3f120 == a1 || *(uint32_u *)&g_14aa3f124 == a1 || *(uint32_u *)&g_14aa3f128 == a1 || *(uint32_u *)&g_14aa3f12c == a1 || *(uint32_u *)&g_14aa3f130 == a1 || *(uint32_u *)&g_14aa3f134 == a1 || *(uint32_u *)&g_14aa3f138 == a1 || *(uint32_u *)&g_14aa3f13c == a1) {
         xmm1 = insert128(0x3f800000, as_u32((1.0f - as_f32((uint32_t)a3)) * as_f32((uint32_t)xmm1)), 0, 32);

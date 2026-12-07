@@ -297,7 +297,7 @@ uint64_t sub_1406ae930(void)
 
     v1 = *(int32_u *)&g_14a210d10;
     sub_1406ae980(((struct s_1401e9ff0_0 *)(g_1492c76f0 + v1 * 0x7d08)), 0);
-    return ((uint64_t)((((void (*)(FD_ANYARGS))sub_1406ae970)(g_1492d7100 + v1 * 1040, 0)));
+    return ((uint64_t (*)(FD_ANYARGS))sub_1406ae970)(g_1492d7100 + v1 * 1040, 0);
 }
 
 void sub_1406ae970(struct s_1406ae970_0 *a1)

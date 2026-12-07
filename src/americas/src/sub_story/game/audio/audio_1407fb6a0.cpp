@@ -664,20 +664,20 @@ uint128_t class_1465c0790::sub_1407fc240(struct s_144255f60_0 *a2, void *a3)
             break;
         case 3:
             if ((v3 & 4) != 0) {
-                return ((uint128_t)((((void (*)(FD_ANYARGS))sub_1407fd4e0)(a2, 172)));
+                return ((uint128_t (*)(FD_ANYARGS))sub_1407fd4e0)(a2, 172);
             }
-            return ((uint128_t)((((void (*)(FD_ANYARGS))sub_1407fccf0)(a2, 172)));
+            return ((uint128_t (*)(FD_ANYARGS))sub_1407fccf0)(a2, 172);
         case 4:
             if ((v3 & 4) != 0) {
-                return ((uint128_t)((((void (*)(FD_ANYARGS))sub_144254ec0)(a2, 172)));
+                return ((uint128_t (*)(FD_ANYARGS))sub_144254ec0)(a2, 172);
             }
-            return ((uint128_t)((((void (*)(FD_ANYARGS))sub_144254ea0)(a2, 172)));
+            return ((uint128_t (*)(FD_ANYARGS))sub_144254ea0)(a2, 172);
         case 5:
             return ((uint128_t)(((uint128_t (*)(FD_ANYARGS))sub_144254fd0)()));
         case 6:
             return ((uint128_t)(sub_1407fcd10()));
         case 7:
-            return ((uint128_t)((((void (*)(FD_ANYARGS))sub_144255100)(a2, g_1467655ac)));
+            return ((uint128_t (*)(FD_ANYARGS))sub_144255100)(a2, g_1467655ac);
         case 8:
             return sub_144255190();
         case 9:
@@ -687,14 +687,14 @@ uint128_t class_1465c0790::sub_1407fc240(struct s_144255f60_0 *a2, void *a3)
         case 11:
             return ((uint128_t)(((uint128_t (*)(FD_ANYARGS))sub_1442558e0)()));
         case 12:
-            return ((uint128_t)((((void (*)(FD_ANYARGS))sub_144255f60)(a2, 172)));
+            return ((uint128_t (*)(FD_ANYARGS))sub_144255f60)(a2, 172);
         case 13:
             return ((uint128_t)(((uint128_t (*)(FD_ANYARGS))sub_144255a40)()));
         case 14:
             if ((uint32_t)v2 == 1) {
                 return this->f0x98_32;
             }
-            return ((uint128_t)((((void (*)(FD_ANYARGS))sub_144255aa0)(a2, 172)));
+            return ((uint128_t (*)(FD_ANYARGS))sub_144255aa0)(a2, 172);
         case 15:
             return ((uint128_t (*)(FD_ANYARGS))sub_144255b00)(a2, g_1467655ac);
         case 16:
@@ -726,11 +726,11 @@ uint128_t class_1465c0790::sub_1407fc240(struct s_144255f60_0 *a2, void *a3)
         case 29:
             return sub_144254f90();
         case 30:
-            return ((uint128_t)((((void (*)(FD_ANYARGS))sub_1407fcd30)(a2, 172)));
+            return ((uint128_t (*)(FD_ANYARGS))sub_1407fcd30)(a2, 172);
         case 31:
             return ((float (*)(FD_ANYARGS))sub_144254d40)(a2, 172);
         case 32:
-            return ((uint128_t)((((void (*)(FD_ANYARGS))sub_1456da970)(a2, 172)));
+            return ((uint128_t (*)(FD_ANYARGS))sub_1456da970)(a2, 172);
         case 33:
             return sub_1407fccc0();
         case 34:

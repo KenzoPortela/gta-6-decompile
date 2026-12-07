@@ -16,7 +16,7 @@ uint64_t sub_14206d250(struct s_14206d250_0 *a1, uint8_t a2)
             if ((v1 & 5) == 1) {
                 v2 = (v1 & 0xffffffb8) | 2;
                 a1->f0x4f8_32 = v2;
-                return ((void (*)(FD_ANYARGS))sub_1418be980)(rax, (uint8_t)v2);
+                return ((uint64_t (*)(FD_ANYARGS))sub_1418be980)(rax, (uint8_t)v2);
             }
         }
     }

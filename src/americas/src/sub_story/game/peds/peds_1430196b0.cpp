@@ -689,7 +689,7 @@ int8_t sub_14301a270(struct s_14301a270_0 *a1)
     uint8_t v5;
 
     if (a1->f0x54_32 == 0) {
-        v1 = ((uint128_t)(((((uint128_t (*)(FD_ANYARGS))void) (*)(FD_ANYARGS))sub_142f58cc0)(a1->f0x40_32,   &v2)));
+        v1 = ((uint128_t)(((uint128_t (*)(FD_ANYARGS))sub_142f58cc0)(a1->f0x40_32,   &v2)));
         v3 = a1->f0x48_32;
         if (v3 == 0) {
             v4 = 0.0f;

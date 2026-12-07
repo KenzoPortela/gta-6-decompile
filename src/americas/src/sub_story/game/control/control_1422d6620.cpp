@@ -1752,7 +1752,7 @@ uint64_t sub_1422d8610(struct s_1422d8610_0 *a1)
 
     v1 = (uint32_t)(*(uint32_u *)(a1->f0x8_64 + 16) == 0) << 2;
     a1->f0x40_32 = v1;
-    return ((uint64_t)((((void (*)(FD_ANYARGS))sub_1422d8630)(a1, (uint8_t)v1)));
+    return ((uint64_t (*)(FD_ANYARGS))sub_1422d8630)(a1, (uint8_t)v1);
 }
 
 void sub_1422d8630(struct s_1422d8630_0 *a1)

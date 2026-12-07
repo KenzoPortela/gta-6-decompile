@@ -232,7 +232,7 @@ uint64_t sub_14246d140(uint32_t a1)
         rax = a1;
         v1 = ((struct s_14000b5b0_32 *)(*(ptr_u *)(g_14aac19d0 + (rax << 3))));
         if (v1 != NULL) {
-            return ((uint64_t)((((void (*)(FD_ANYARGS))sub_14246cd00)(v1, 208)));
+            return ((uint64_t (*)(FD_ANYARGS))sub_14246cd00)(v1, 208);
         }
     }
     return   rax;
@@ -255,7 +255,7 @@ uint64_t sub_14246d180(uint32_t a1, uint8_t a2)
         rax = a1;
         v1 = ((struct class_1461dde10 *)(*(ptr_u *)(g_14aac19d0 + (rax << 3))));
         if (v1 != NULL) {
-            return ((uint64_t)((((void (*)(FD_ANYARGS))sub_14243c4f0)(v1, a2, 208)));
+            return ((uint64_t (*)(FD_ANYARGS))sub_14243c4f0)(v1, a2, 208);
         }
     }
     return   rax;

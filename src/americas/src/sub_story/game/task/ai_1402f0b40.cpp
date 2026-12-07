@@ -8474,7 +8474,7 @@ __regs_t sub_1402fd480(struct class_1463cd2d0 *a1, struct s_1402fd480_1 *a2, flo
         *(float_u *)local_108 = f32_min_x86(f32_fma(f32_max_x86(0.0f, f32_min_x86(f32_fma(a3 - v55, v49->f0xd1c_f32, v55), v49->f0xd20_f32) - v49->f0xd2c_f32), v49->f0xd28_f32, f32_fma(*(float_u *)(a2->f0x20_64 + 544), v49->f0xd24_f32, 1.0f) * v50), v49->f0xd48_f32);
         sub_144fe3300(a2, &local_10c, local_ec);
         v56 = f32_fma(*(float_u *)local_ec, 0.4f, -1.5f);
-        rax = ((int64_t)(((struct class_1463cd210 *)(a1))->sub_1451bd5e0(((struct s_1451bd5e0_1 *)(((char *)((void *)v49)) + 3352)), local_108, (((int64_t (*)(FD_ANYARGS))v_select32x4)(insert128(0x3ecccccd, (uint32_t)-(int32_t)(v56 < 0.0f), 0, 32), u128(0x3f8000003f800000, 0x3f8000003f800000), insert128(0x3f800000, as_u32(f32_fma(f32_min_x86(1.0f, v56), -0.33999997f, 1.0f)), 0, 32)))));
+        rax = (__tailcall_value(int64_t, (((struct class_1463cd210 *)(a1))->sub_1451bd5e0(((struct s_1451bd5e0_1 *)(((char *)((void *)v49)) + 3352)), local_108, ((int64_t (*)(FD_ANYARGS))v_select32x4)(insert128(0x3ecccccd, (uint32_t)-(int32_t)(v56 < 0.0f), 0, 32), u128(0x3f8000003f800000, 0x3f8000003f800000), insert128(0x3f800000, as_u32(f32_fma(f32_min_x86(1.0f, v56), -0.33999997f, 1.0f)), 0, 32))))));
         v57 = *(float_u *)local_108;
         v58 = v49->f0xd3c_f32;
         v18 = v_select32x4((uint128_t)(uint32_t)-(int32_t)(v57 < v58), (uint128_t)as_u32(v58), (uint128_t)as_u32(f32_min_x86(v49->f0xd48_f32, v57)));

@@ -1976,7 +1976,7 @@ void sub_1443ce6e0(void *a1, uint32_t a2, uint32_t a3, void *a4, uint64_t a5, ui
 
 uint64_t sub_1443ce790(struct class_1465f74c0 *a1, uint128_t a2)
 {
-    return ((uint64_t)(((((uint64_t (*)(FD_ANYARGS))void) (*)(FD_ANYARGS))sub_1443ce7a0)(a1, a2)));
+    return ((uint64_t)(((uint64_t (*)(FD_ANYARGS))sub_1443ce7a0)(a1, a2)));
 }
 
 void sub_1443ce7a0(struct class_1465f74c0 *a1)

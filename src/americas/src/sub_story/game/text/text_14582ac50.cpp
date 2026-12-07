@@ -262,7 +262,7 @@ void sub_14582ad90(void *a1)
 uint64_t sub_14582ada0(void *a1)
 {
     sub_1458055b0(((struct s_1458055b0_0 *)(((char *)(a1)) + 16)), 0);
-    return ((uint64_t)(((((uint64_t (*)(FD_ANYARGS))void) (*)(FD_ANYARGS))sub_14582add0)(((char *)(a1)) + 0x1a4e0, 0)));
+    return ((uint64_t)(((uint64_t (*)(FD_ANYARGS))sub_14582add0)(((char *)(a1)) + 0x1a4e0, 0)));
 }
 
 void sub_14582add0(struct s_14582add0_0 *a1)

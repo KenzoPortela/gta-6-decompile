@@ -1137,7 +1137,7 @@ uint64_t sub_1459f36b0(void)
     sub_14573bc70(&g_1474db0d8);
     sub_14573bc70(&g_1474db0e0);
     *(uint128_u *)&g_1474db0e8 = 0;
-    return ((uint64_t)(((((uint64_t (*)(FD_ANYARGS))void) (*)(FD_ANYARGS))sub_1459f37a0)(224)));
+    return ((uint64_t)(((uint64_t (*)(FD_ANYARGS))sub_1459f37a0)(224)));
 }
 
 void sub_1459f3780(void)

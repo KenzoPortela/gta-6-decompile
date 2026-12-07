@@ -267,7 +267,7 @@ uint64_t sub_145a74820(void *a1)
     sub_140509ff0(((struct s_140509ff0_0 *)(v1)), 0);
     sub_140508870(v1, 0, 1);
     sub_1405088f0(((struct class_14619fa10 *)(v1)), 0);
-    return ((uint64_t)(((((uint64_t (*)(FD_ANYARGS))void) (*)(FD_ANYARGS))sub_145a74870)(v1, 0)));
+    return ((uint64_t)(((uint64_t (*)(FD_ANYARGS))sub_145a74870)(v1, 0)));
 }
 
 void sub_145a74870(struct s_145a74870_0 *a1)

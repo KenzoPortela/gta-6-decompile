@@ -2401,7 +2401,7 @@ uint64_t sub_142dad100(uint64_t a1)
     ((void (*)(FD_ANYARGS))sub_140a00ca0)(v2, 0);
     ((void (*)(FD_ANYARGS))sub_140bd3520)(v2, 0);
     ((void (*)(FD_ANYARGS))sub_140fc8c50)(v2, 0);
-    return ((uint64_t)(((((uint64_t (*)(FD_ANYARGS))void) (*)(FD_ANYARGS))sub_140437dc0)(v2, 0)));
+    return ((uint64_t)(((uint64_t (*)(FD_ANYARGS))sub_140437dc0)(v2, 0)));
 }
 
 int32_t sub_142dad160(struct s_142dad160_0 *a1, struct s_145302dc0_1 *a2)

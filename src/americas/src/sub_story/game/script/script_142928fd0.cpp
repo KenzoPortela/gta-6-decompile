@@ -440,7 +440,7 @@ uint64_t sub_142929740(struct s_142929ac0_0 *a1, struct s_142929740_1 *a2)
             rax = v1;
         } else {
             if (((uint32_t)8232 >> (v1 & 0x1f)) & 1) {
-                return ((uint64_t)(((((uint64_t (*)(FD_ANYARGS))void) (*)(FD_ANYARGS))sub_142929ac0)(a1, 40)));
+                return ((uint64_t)(((uint64_t (*)(FD_ANYARGS))sub_142929ac0)(a1, 40)));
             }
             rax = v1;
         }

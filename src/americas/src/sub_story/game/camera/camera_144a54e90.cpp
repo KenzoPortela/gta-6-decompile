@@ -3107,7 +3107,7 @@ __regs_t sub_144a58f40(void *a1, struct s_144a58f40_1 *a2)
             local_48 = *(uint128_t *)(((char *)(a1)) + 112);
             sub_144dc3790(&local_48, &local_38);
             local_58 = local_38;
-            rax = ((uint64_t)(((((uint64_t (*)(FD_ANYARGS))void) (*)(FD_ANYARGS))sub_142440ca0)(&local_58,   &v3)));
+            rax = ((uint64_t)(((uint64_t (*)(FD_ANYARGS))sub_142440ca0)(&local_58,   &v3)));
             if (!(as_f32((uint32_t)v3) > 0.1f)) {
                 v1 = 0x3f800000;
             } else {

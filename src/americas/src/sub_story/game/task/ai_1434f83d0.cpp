@@ -4485,7 +4485,7 @@ uint64_t sub_1434ff610(uint32_t a1)
     v1 = (void *)(((char *)(sub_144d9f7c0(a1))) + 8144);
     sub_140a00d80(((struct s_140030170_0 *)(v1)), 0);
     ((void (*)(FD_ANYARGS))sub_140a00ca0)(v1, 0);
-    return ((uint64_t)(((((uint64_t (*)(FD_ANYARGS))void) (*)(FD_ANYARGS))sub_140bd3520)(v1, 0)));
+    return ((uint64_t)(((uint64_t (*)(FD_ANYARGS))sub_140bd3520)(v1, 0)));
 }
 
 void sub_1434ff640(struct class_146417b70 *a1)

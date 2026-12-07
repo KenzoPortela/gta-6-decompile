@@ -7,5 +7,5 @@
 uint64_t sub_1403db250(void *a1)
 {
     *(uint8_t *)a1 = *(uint8_t *)&g_14765834d;
-    return ((void (*)(FD_ANYARGS))sub_1403db270)(&g_14765834d, __noarg);
+    return ((uint64_t (*)(FD_ANYARGS))sub_1403db270)(&g_14765834d, __noarg);
 }

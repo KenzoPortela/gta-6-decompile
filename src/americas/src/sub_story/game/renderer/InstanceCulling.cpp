@@ -599,7 +599,7 @@ uint64_t sub_1456fe250(void)
     *(uint16_u *)&g_148406206 = (uint16_t)sub_1408e8930(0x97bcf2fb, 0);
     *(uint16_u *)&g_148406208 = (uint16_t)sub_1408e8930(0x4e50e024, 0);
     *(uint16_u *)&g_14840620a = (uint16_t)sub_1408e8930(0x17c3730a, 0);
-    return ((uint64_t)(((((uint64_t (*)(FD_ANYARGS))void) (*)(FD_ANYARGS))sub_1456fe2b0)(10)));
+    return ((uint64_t)(((uint64_t (*)(FD_ANYARGS))sub_1456fe2b0)(10)));
 }
 
 void sub_1456fe2b0(void)
