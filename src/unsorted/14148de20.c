@@ -152,7 +152,7 @@ void sub_14148e130(struct s_14148e130_0 *a1)
     }
     v2 = a1->f0x8_64;
     if (v2 != 0) {
-        sub_144d9c130(v2, 4); return;
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v2, 4); return;
     }
     return;
 }

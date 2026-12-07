@@ -19,7 +19,7 @@ struct class_1466a1b00 *class_1466a1ad0::vf1(uint16_t a2, float a3, float a4, ui
         v3->f0x1c_32 = v1;
         v3->f0x20_32 = v2;
         v3->f0x24_32 = as_u32(a3);
-        v3->vt = (void *)&g_1466a1b00;
+        v3->vt = ((struct class_1466a1b00_vtbl *)((void *)&g_1466a1b00));
     }
     return v3;
 }

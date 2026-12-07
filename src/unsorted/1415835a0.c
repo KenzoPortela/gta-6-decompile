@@ -17,7 +17,7 @@ void sub_1415835a0(struct s_1415835a0_0 *a1)
     v2 = a1->f0x40_64;
     a1->f0x3c_32 = 0;
     if (v2 != 0) {
-        sub_144d9c130(v2, 0);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v2, 0);
     }
     a1->f0x40_64 = 0;
     a1->f0x38_32 = 0;

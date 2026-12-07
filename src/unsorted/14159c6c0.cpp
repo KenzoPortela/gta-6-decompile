@@ -11,7 +11,7 @@ uint64_t class_1463c1178::vf1()
     struct s_14159c6c0_32 *v1;
 
     v1 = (struct s_14159c6c0_32 *)this->f0x20_64;
-    return sub_14159c6e0(v1->f0x1b0_32, v1->f0x1b8_64);
+    return ((uint64_t)(sub_14159c6e0(v1->f0x1b0_32, ((struct s_1400016d0_33 *)(v1->f0x1b8_64)))));
 }
 
 struct s_14159c6e0_16 *sub_14159c6e0(uint32_t a1, struct s_14165dd10_0 *a2)

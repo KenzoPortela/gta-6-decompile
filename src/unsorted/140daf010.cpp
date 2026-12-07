@@ -14,5 +14,5 @@ int32_t class_1462fe540::vf1(uint64_t a2)
     if (v1 == NULL) {
         return 0;
     }
-    return sub_140b2df40((void *)this + 8, v1->f0x0_64, v1->f0x8_64);
+    return sub_140b2df40(((struct s_140001140_32 *)(((char *)((void *)this)) + 8)), v1->f0x0_64, v1->f0x8_64);
 }

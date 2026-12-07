@@ -61,7 +61,7 @@ int8_t sub_140f22c50(uint32_t a1, uint8_t a2, struct s_140f22c50_2 *a3, struct s
         }
         sub_145071840(local_98);
         sub_145430620(local_98, a3, a4, 0xffffffff, 0);
-        sub_144fa06a0(local_98, local_a8,   &v14);
+        ((int32_t (*)(FD_ANYARGS))sub_144fa06a0)(local_98, local_a8,   &v14);
         local_e8 = *(uint128_t *)v10;
         sub_144dc3790(&local_e8, local_b8);
         v15 = *(float_u *)&local_b8[8] - *(float_u *)&local_a8[8];
@@ -108,7 +108,7 @@ uint64_t sub_140f22ed0(void *a1, struct s_140af7390_0 *a2)
 
     local_58 = *(uint128_t *)a1;
     sub_144dc3790(&local_58, &local_38);
-    sub_140f22e70(a2, &local_48,   &v1);
+    ((void (*)(FD_ANYARGS))sub_140f22e70)(a2, &local_48,   &v1);
     v2 = v_fsub32x4(local_38, local_48);
     v3 = v_shuffle32x4(v_fmul32x4(v2, v2), 0, 0, 1, 2, 7);
     v4 = v_fadd32x4(v_shuffle32x4(v3, v3, 0, 2, 4, 6), v_shuffle32x4(v3, v3, 1, 3, 5, 7));

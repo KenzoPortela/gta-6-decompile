@@ -23,7 +23,7 @@ int8_t class_146619810::vf4(struct s_14004dc20_0 *a2)
     v2 = (struct s_140a60480_0 *)sub_14151ff70(v1->f0x9c_32);
     if (v2 != NULL) {
         v3 = this->f0x18_8;
-        sub_14151ff40(v2,   &v4);
+        ((struct s_14151ff40_16 * (*)(FD_ANYARGS))sub_14151ff40)(v2,   &v4);
         v5 = this->f0x14_f32;
         if (v3 == 1) {
             return v5 > as_f32((uint32_t)v4);

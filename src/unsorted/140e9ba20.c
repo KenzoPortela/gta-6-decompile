@@ -339,7 +339,7 @@ void sub_140e9ba20(struct class_1466ccae0 *a1)
         *(uint128_t *)v78 = *(uint128_t *)v70;
         *(uint128_t *)(v78 + 16) = *(uint128_t *)((void *)v69 - 160);
         *(uint32_u *)(v78 + 60) = v69->f0x8_32;
-        sub_144f8c880((void *)v69 - 1600,   &v79);
+        ((uint64_t (*)(FD_ANYARGS))sub_144f8c880)((void *)v69 - 1600,   &v79);
         *(uint32_u *)(v78 + 64) = v79;
     continue_b71:
         v68 = v68 + 1;

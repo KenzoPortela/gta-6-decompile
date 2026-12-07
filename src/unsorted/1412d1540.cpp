@@ -23,14 +23,14 @@ struct class_1463fed70 *class_1463fed70::ctor(struct class_1463fed70 *a2)
     uint32_t v2;
     uint64_t v4;
 
-    this->vt = (void *)&g_1463fed70;
+    this->vt = ((struct class_1463fed70_vtbl *)((void *)&g_1463fed70));
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();
     }
     if (*(uint64_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5192) == 0) {
         this->f0x8_32 = 0;
     }
-    v1 = (void *)this + 16;
+    v1 = ((char *)((void *)this)) + 16;
     *(uint128_u *)v1 = 0;
     this->f0x8_32 = a2->f0x8_32;
     this->f0xc_8 = a2->f0xc_8;
@@ -40,8 +40,8 @@ struct class_1463fed70 *class_1463fed70::ctor(struct class_1463fed70 *a2)
         if (v2 != 0) {
             v3 = (void *)a2->f0x18_64;
             v4 = (uint64_t)v2 << 2;
-            sub_1418d8b20(v1, v2);
-            memcpy(this->f0x18_64, v3, v4);
+            sub_1418d8b20(((struct s_1409cd730_32 *)(v1)), v2);
+            memcpy(((void *)(this->f0x18_64)), v3, v4);
             this->f0x14_32 = v2;
         }
     }

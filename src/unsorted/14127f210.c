@@ -27,5 +27,5 @@ uint64_t sub_14127f240(struct s_14127f240_0 *a1)
     if ((uint32_t)v1 != 0) {
         return v1;
     }
-    return sub_14121bd50(a1, 11);
+    return ((uint64_t (*)(FD_ANYARGS))sub_14121bd50)(a1, 11);
 }

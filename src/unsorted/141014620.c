@@ -405,14 +405,14 @@ uint64_t sub_141014770(struct s_141014770_0 *a1, int8_t a2, struct s_141014770_2
             v118 = *(uint32_u *)(sub_144da3240(a1->f0x40_64) + 156);
             v119 = sub_144da28f0(v118);
             local_108 = *(uint128_t *)a3;
-            v120 = sub_1454bc200(&local_108, (uint8_t)v119, 0.005f, v117,   &v1);
+            v120 = ((uint128_t (*)(FD_ANYARGS))sub_1454bc200)(&local_108, (uint8_t)v119, 0.005f, v117,   &v1);
             v121 = *(ptr_u *)&local_150[40];
             v122 = insert128(v117, as_u32(f32_max_x86(as_f32((uint32_t)v117), as_f32((uint32_t)v120))), 0, 32);
             v123 = 1.0f;
         } else {
             v124 = v74 * v115;
             local_118 = *(uint128_t *)a3;
-            v125 = sub_140d47120(&local_118, v113 + 5,   &v1);
+            v125 = ((float (*)(FD_ANYARGS))sub_140d47120)(&local_118, v113 + 5,   &v1);
             v121 = v114;
             v122 = insert128(v125, as_u32(f32_max_x86(as_f32((uint32_t)v125), v124)), 0, 32);
             v123 = f32_max_x86(v124, as_f32((uint32_t)v125));

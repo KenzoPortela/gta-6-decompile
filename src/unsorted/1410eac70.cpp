@@ -23,7 +23,7 @@ int32_t class_14651a0e0::vf50()
     v4 = 0;
     do {
         if (v4 >= this->f0x68_32) goto continue_b8;
-        v5 = *(ptr_u *)((void *)this + (v4 << 3) + 32);
+        v5 = *(ptr_u *)(((char *)((void *)this)) + (v4 << 3) + 32);
         if (v5 != NULL) {
             if (((uint8_t (*)(FD_ANYARGS))VCALL(v5, 50))(v5)   != 0) {
                 return v1;

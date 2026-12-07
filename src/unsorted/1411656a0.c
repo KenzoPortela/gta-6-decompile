@@ -218,7 +218,7 @@ void sub_141165770(void *a1, struct s_141165770_1 *a2, uint64_t a3, struct s_141
                             if (v33 != NULL) {
                                 v33->f0x1608_64 = 123;
                                 sub_1404b6840(v33);
-                                sub_144d9c130(v33, 48);
+                                ((void (*)(FD_ANYARGS))sub_144d9c130)(v33, 48);
                             }
                         continue_b28:
                             v29 = v29 - 8;
@@ -272,7 +272,7 @@ void sub_141165770(void *a1, struct s_141165770_1 *a2, uint64_t a3, struct s_141
                 if (!v39) {
                     v38->f0x1608_64 = 123;
                     sub_1404b6840(v38);
-                    sub_144d9c130(v38, 48);
+                    ((void (*)(FD_ANYARGS))sub_144d9c130)(v38, 48);
                 }
             } else {
                 *(ptr_u *)((void *)v43 + ((uint64_t)(uint32_t)v42 << 3)) = v38;

@@ -14,7 +14,7 @@ void *class_146680580::vf5(void *a2)
     v2 = v1->f0xe4_32;
     if (v2 == 0) {
         *(uint64_u *)a2 = 0;
-        *(uint64_u *)(a2 + 8) = 0x3f80000000000000;
+        *(uint64_u *)(((char *)(a2)) + 8) = 0x3f80000000000000;
         return a2;
     }
     v3 = (void *)v1->f0xf0_64;
@@ -22,12 +22,12 @@ void *class_146680580::vf5(void *a2)
     while (*(uint32_u *)v3 != 0x53609a92) {
         if (v4 == 80) {
             *(uint64_u *)a2 = 0;
-            *(uint64_u *)(a2 + 8) = 0x3f80000000000000;
+            *(uint64_u *)(((char *)(a2)) + 8) = 0x3f80000000000000;
             return a2;
         }
-        v3 = v3 + 80;
+        v3 = ((char *)(v3)) + 80;
         v4 = v4 - 80;
     }
-    *(uint128_t *)a2 = *(uint128_t *)(v3 + 16);
+    *(uint128_t *)a2 = *(uint128_t *)(((char *)(v3)) + 16);
     return a2;
 }

@@ -65,7 +65,7 @@ int32_t sub_141192290(struct s_141192290_0 *a1, uint8_t a2)
         v7 = sub_144f3aef0(v3);
         if (v7 != 0) {
             v8 = sub_1450e52e0(v7 + 16, 208);
-            v9 = sub_144dc06c0((uint32_t)v8, 208);
+            v9 = ((int32_t (*)(FD_ANYARGS))sub_144dc06c0)((uint32_t)v8, 208);
             if ((uint32_t)v9 < *(uint32_u *)&g_14a951c50) {
                 return 0;
             }

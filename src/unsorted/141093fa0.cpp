@@ -14,8 +14,8 @@ int8_t class_14639f230::vf10()
     uint8_t local_24[12];
 
     v1 = (struct s_14019bbb0_0 *)sub_140203e00();
-    sub_14019bbb0(v1, local_24, (void *)this + 8);
-    v2 = (struct s_141093fa0_32 *)sub_145059fd0(v1, local_24);
+    sub_14019bbb0(v1, ((struct s_1401807d0_0 *)(local_24)), ((struct s_1401807d0_0 *)(((char *)((void *)this)) + 8)));
+    v2 = (struct s_141093fa0_32 *)sub_145059fd0(v1, ((struct s_1401807d0_0 *)(local_24)));
     if (v2 == NULL) {
         v3 = 0;
     } else {

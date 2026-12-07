@@ -19,7 +19,7 @@ int32_t class_146614f30::vf4(struct s_14004dc20_0 *a2)
 
     v1 = (struct s_140d72880_32 *)sub_144e6ea20(a2, this->f0x14_32);
     if (v1 != NULL) {
-        v2 = sub_144e8f2f0(v1, &g_149dc2420);
+        v2 = sub_144e8f2f0(v1, ((struct s_140001830_35 *)(&g_149dc2420)));
         v3 = (rbx & 0xffffffffffffff00) | 1;
         if ((uint8_t)v2 != 0) {
             return v3;

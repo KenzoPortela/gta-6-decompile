@@ -382,7 +382,7 @@ void sub_140dd3370(struct s_140dd3370_0 *a1)
                         *(uint32_u *)local_4dc = 0;
                         goto L_140dd3627;
                     }
-                    *(uint32_u *)local_4dc = (uint32_t)sub_144ebbed0(local_4d8, 1);
+                    *(uint32_u *)local_4dc = (uint32_t)((int8_t (*)(FD_ANYARGS))sub_144ebbed0)(local_4d8, 1);
                 L_140dd3627:
                     v32 = *(uint128_t *)((void *)v22 + 80);
                     v33 = v_shuffle32x4(v_fmul32x4(v32, v32), 0, 0, 1, 2, 7);

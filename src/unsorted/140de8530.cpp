@@ -14,7 +14,7 @@ void class_146209118::ctor_9()
     struct s_140de8530_33 *v3;
     struct s_140de8530_34 *v5;
 
-    this->vt = (void *)&g_1465e6d20;
+    this->vt = ((struct class_146209118_vtbl *)((void *)&g_1465e6d20));
     v1 = (struct s_140de8530_32 *)this->f0x40_64;
     if (v1 != NULL) {
         v2 = atomic_add32((uint64_t)&v1->f0x10_32, 0xffffffff);
@@ -36,6 +36,6 @@ void class_146209118::ctor_9()
             VCALL(v5, 0)(v5, 1);
         }
     }
-    this->vt = (void *)&g_146209118;
+    this->vt = ((struct class_146209118_vtbl *)((void *)&g_146209118));
     sub_144faf870(this); return;
 }

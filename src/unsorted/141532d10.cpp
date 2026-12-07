@@ -15,7 +15,7 @@ int8_t class_1466851e0::vf2(void *a2, uint32_t a3)
     if (a2 != this) {
         return 1;
     }
-    if ((uint32_t)sub_140ce9b60(this) == 2 && this->f0x3ec_32 != 0) {
+    if ((uint32_t)sub_140ce9b60(((struct class_1466854c0 *)(this))) == 2 && this->f0x3ec_32 != 0) {
         return 0;
     }
     if (a3 != 0 || (int8_t)this->f0x175_8 > -1) {
@@ -26,7 +26,7 @@ int8_t class_1466851e0::vf2(void *a2, uint32_t a3)
                 v3 = (uint64_t)v1 << 3;
                 v4 = 0;
                 do {
-                    v5 = *(ptr_u *)(v2 + v4);
+                    v5 = *(ptr_u *)(((char *)(v2)) + v4);
                     if (((uint8_t (*)(FD_ANYARGS))VCALL(v5, 2))(v5, a2, a3)   == 0) {
                         return 0;
                     }

@@ -12,6 +12,7 @@
 #include "unsorted/144f25d00.h"
 #include "unsorted/145647140.h"
 #include "unsorted/1456a4940.h"
+uint64_t XboxBvhBuilder__BuildRaytracingAccelerationStructureBatched2X(FD_ANYARGS);
 
 void sub_140fe4e50(struct s_140fe4e50_0 *a1, uint64_t a2, uint64_t a3, uint64_t a4, uint32_t a5, uint64_t a6, uint64_t a7, uint8_t a8)
 {

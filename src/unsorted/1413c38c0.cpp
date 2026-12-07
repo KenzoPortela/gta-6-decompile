@@ -20,7 +20,7 @@ int32_t class_1463fed70::vf5(struct s_14001cf20_0 *a2)
     struct s_1413c38c0_33 *v11;
     int32_t v19, v20;
 
-    v1 = *(ptr_u *)&g_14875e320;
+    v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_14875e320));
     v2 = v1->f0x20_64;
     for (;;) {
         if ((uint32_t)v2 == 0x7ffe) break;
@@ -34,12 +34,12 @@ int32_t class_1463fed70::vf5(struct s_14001cf20_0 *a2)
             *(uint32_u *)v8 = *(uint32_u *)v8 | v1->f0x30_32;
             v9 = (void *)v1->f0x0_64;
             if (v9 == NULL) break;
-            v10 = v9 + v1->f0x8_32 * (uint32_t)v2;
+            v10 = ((char *)(v9)) + v1->f0x8_32 * (uint32_t)v2;
             if (v1->f0x18_64 != 0) {
                 sub_14004c030(v1, v10);
             }
-            sub_1413c39e0(v10, this);
-            v11 = *(ptr_u *)&g_14875e320;
+            sub_1413c39e0(((struct s_1413c39e0_0 *)(v10)), this);
+            v11 = ((struct s_1400019e0_34 *)(*(ptr_u *)&g_14875e320));
             v12 = ((uint64_t)v10 - v11->f0x0_64) / v11->f0x8_32;
             v13 = a2->f0x48_32;
             v14 = ((*(uint32_u *)(v11->f0x28_64 + ((uint64_t)(v12 & 0x7fff) << 2)) << 7) & 0xffc00000) | v12 | 0x150000;
@@ -87,14 +87,14 @@ struct s_1413c39e0_0 *sub_1413c39e0(struct s_1413c39e0_0 *a1, struct class_1463f
     }
     a1->f0x0_32 = a2->f0x8_32;
     a1->f0x4_8 = a2->f0xc_8;
-    v1 = (void *)a1 + 8;
+    v1 = ((char *)((void *)a1)) + 8;
     *(uint128_u *)v1 = 0;
     v2 = a2->f0x14_32;
     if (v2 != 0) {
         v3 = (void *)a2->f0x18_64;
         v4 = (uint64_t)v2 << 2;
-        sub_1418d8b20(v1, v2);
-        memcpy(a1->f0x10_64, v3, v4);
+        sub_1418d8b20(((struct s_1409cd730_32 *)(v1)), v2);
+        memcpy(((void *)(a1->f0x10_64)), v3, v4);
         a1->f0xc_32 = v2;
     }
     return a1;

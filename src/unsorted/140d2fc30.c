@@ -83,7 +83,7 @@ void sub_140d2fd10(struct class_146395130 *a1, uint32_t a2)
     }
     if (v3 == a1->f0x77f0_32) {
         v6 = v3 >> 1;
-        sub_1455350b0((void *)a1 + 0x77f0, (v3 > 1 ? v6 : 1) + v3, (uint8_t)v6);
+        ((void (*)(FD_ANYARGS))sub_1455350b0)((void *)a1 + 0x77f0, (v3 > 1 ? v6 : 1) + v3, (uint8_t)v6);
         v7 = a1->f0x77f4_32;
         v2 = (void *)a1->f0x77f8_64;
     } else {

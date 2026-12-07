@@ -41,7 +41,7 @@ int32_t sub_1414775b0(struct class_1465f8b60 *a1, uint64_t a2, uint32_t a3, void
         return 0;
     }
     v7 = a2 + 1;
-    v8 = sub_141477760(v6->f0xa8_32, (uint32_t)a2, 0xffffffff,   &v9);
+    v8 = ((int32_t (*)(FD_ANYARGS))sub_141477760)(v6->f0xa8_32, (uint32_t)a2, 0xffffffff,   &v9);
     if ((uint32_t)v8 == -1) {
         v10 = 0xbf800000;
     } else {

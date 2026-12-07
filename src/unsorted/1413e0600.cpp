@@ -61,7 +61,7 @@ void *sub_1413e06c0(void *a1, int32_t a2, int32_t a3)
     if ((int32_t)sub_145450f20(a1, (uint32_t)a3) <= a2) {
         v1 = NULL;
     } else {
-        v1 = *(ptr_u *)(*(uint64_u *)(a1 + ((int64_t)a3 << 4) + 32) + ((uint64_t)(uint32_t)a2 << 3));
+        v1 = *(ptr_u *)(*(uint64_u *)(((char *)(a1)) + ((int64_t)a3 << 4) + 32) + ((uint64_t)(uint32_t)a2 << 3));
     }
     return v1;
 }
@@ -88,7 +88,7 @@ int32_t sub_1413e0700(struct class_146651560 *a1, struct s_1413e0700_1 *a2)
     }
     v4 = (struct s_1413e0700_33 *)sub_1450f21c0(*(uint32_u *)(a1->f0x10_64 + 156));
     if (v4 != NULL) {
-        return sub_144ead4e0(v4->f0x8_64, v4->f0x28_64);
+        return sub_144ead4e0(v4->f0x8_64, ((void *)(v4->f0x28_64)));
     }
     return 0;
 }

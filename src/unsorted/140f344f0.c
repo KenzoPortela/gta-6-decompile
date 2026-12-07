@@ -49,7 +49,7 @@ int8_t sub_140f34550(struct s_140f34550_0 *a1)
     v2 = (uint32_t)v1 == 0;
     if (v2) {
         v3 = sub_1406af070(a1->f0x18_64, a1->f0x20_32);
-        if ((int32_t)v3 >= (int32_t)sub_140048a50(a1->f0x0_64, a1->f0x8_64)) {
+        if ((int32_t)v3 >= (int32_t)((uint64_t (*)(FD_ANYARGS))sub_140048a50)(a1->f0x0_64, a1->f0x8_64)) {
             return 0;
         }
         v4 = NULL;

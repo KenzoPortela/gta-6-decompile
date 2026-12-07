@@ -53,11 +53,11 @@ int32_t sub_140ed5900(struct s_140ed5900_0 *a1, struct s_140ed5900_1 *a2, struct
     v6 = v4 == 1 ? 4 : (v2 > -1 ? 0 : (v4 != 0 ? 0 : (uint32_t)(v3 & 4)));
     a1->f0x271_8 = v6 + ((rbx & 0xffffffffffffff00) | v5);
     v7 = a2->f0x8_f32 - a1->f0x260_f32;
-    v8 = (struct s_140ed5900_32 *)sub_144f820f0(v4, __noarg);
+    v8 = (struct s_140ed5900_32 *)((uint64_t (*)(FD_ANYARGS))sub_144f820f0)(v4, __noarg);
     if (*(uint8_t *)(a1->f0x0_64 + 1) != 0 || (v8->f0x33b_8 & 0x40) != 0) {
         a1->f0x271_8 = (uint8_t)(v7 >= 0.0f ? 4 : v6) | v5;
     }
-    sub_144ed0ab0((uint64_t)(uint8_t)sub_140885d90() * 3,   &v9);
+    ((__regs_t (*)(FD_ANYARGS))sub_144ed0ab0)((uint64_t)(uint8_t)sub_140885d90() * 3,   &v9);
     v10 = (struct s_140ed5900_33 *)a1->f0x0_64;
     v11 = a3->f0x30_8;
     v1 = (v9 & 0xffffffffffffff00) | v11;

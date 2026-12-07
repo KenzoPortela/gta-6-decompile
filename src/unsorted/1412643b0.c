@@ -188,7 +188,7 @@ void sub_1412645b0(struct s_1412645b0_0 *a1, uint32_t a2, uint32_t a3)
                 break;
             }
             v16 = (struct s_1412645b0_32 *)v3->f0x8_64;
-            sub_141264780(v3,   &xmm0);
+            ((void (*)(FD_ANYARGS))sub_141264780)(v3,   &xmm0);
             v3 = v16;
             v4 = a2;
             v5 = v10;

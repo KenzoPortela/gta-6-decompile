@@ -60,7 +60,7 @@ void sub_140fb65a0(void)
         *(v256_u *)&local_98[32] = v256(0, 0, 0, 0);
         *(v256_u *)local_98 = v256(0, 0, 0, 0);
         sub_145534890(local_98, "DYNAMIC_OUTFIT_%02d", v4);
-        sub_144fc2180(0, local_98,   &v5);
+        ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, local_98,   &v5);
         v6 = *(uint32_u *)&g_14ab56a2c;
         *(uint128_t *)local_118 = 0;
         *(uint32_u *)&g_14ab56a2c = v6 + 1;

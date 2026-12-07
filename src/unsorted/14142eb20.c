@@ -249,8 +249,8 @@ void sub_14142ee50(struct class_14650a3d0 *a1, void *a2, void *a3, struct s_1414
     v17 = (void *)sub_144febb80(local_8c8);
     local_dd8 = v15;
     local_dc8 = v16;
-    sub_1451ae4b0(v17, &local_dc8, &local_dd8, 0);
-    sub_1400d0320(local_8c8, a1->f0x38_64, 0, 0);
+    ((void (*)(FD_ANYARGS))sub_1451ae4b0)(v17, &local_dc8, &local_dd8, 0);
+    ((void (*)(FD_ANYARGS))sub_1400d0320)(local_8c8, a1->f0x38_64, 0, 0);
     *(uint64_u *)&local_8a0[1096] = sub_14142f190();
     *(uint64_u *)&local_8a0[1112] = 2560;
     v18 = sub_14142f180();

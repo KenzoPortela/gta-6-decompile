@@ -891,7 +891,7 @@ int32_t sub_14105ee00(struct s_14105ee00_0 *a1, void *a2, struct s_14105ee00_2 *
             }
         L_b27:
             if ((a1->f0x221_8 & 1) != 0) {
-                sub_142de4b30(a1->f0x238_32, a1->f0x294_32,   &v58);
+                ((void (*)(FD_ANYARGS))sub_142de4b30)(a1->f0x238_32, a1->f0x294_32,   &v58);
                 sub_142dda950(a1, a3, f32_to_i64_trunc(as_f32((uint32_t)v58) * 1000.0f));
             }
             sub_142de4b60(a1, a3, 1);

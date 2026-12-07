@@ -422,14 +422,14 @@ L_b79:
         if (v90 != 0) {
             sub_141f661c0(v90);
             sub_141f66180(v90);
-            sub_141f66140(v90,   &v90);
+            ((void (*)(FD_ANYARGS))sub_141f66140)(v90,   &v90);
         }
     } else {
         v91 = *(uint32_u *)&local_1080[8] == 0;
         sub_140fc5520(a1, local_1050, v91, a1->f0x4ef_8);
         sub_140d2bf10(a1, local_1050, *(uint64_u *)local_1080, (void *)a1 + 680);
         v92 = *(uint32_u *)&local_1086[2];
-        sub_14122bec0(a1, local_1050, local_848, *(uint64_u *)local_1080, local_1070, *(uint8_t *)local_108a, v91, (uint8_t)v92, *(uint8_t *)&local_108a[1],   &v90);
+        ((void (*)(FD_ANYARGS))sub_14122bec0)(a1, local_1050, local_848, *(uint64_u *)local_1080, local_1070, *(uint8_t *)local_108a, v91, (uint8_t)v92, *(uint8_t *)&local_108a[1],   &v90);
         v77 = v92;
     }
     if (((v77 ^ 1) | (*(uint8_t *)&local_108a[3] != 2)) == 0) {

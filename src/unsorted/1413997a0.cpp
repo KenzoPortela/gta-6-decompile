@@ -5,7 +5,7 @@
 
 uint64_t class_146544e10::vf12()
 {
-    this->vt->vf1__purecall(this, (void *)this + 16, (void *)this + 20);
+    this->vt->vf1__purecall(this, ((char *)((void *)this)) + 16, ((char *)((void *)this)) + 20);
     return sub_1413997d0(this);
 }
 
@@ -24,5 +24,5 @@ uint64_t sub_1413997d0(struct class_146544e10 *a1)
         }
         v3 = 0;
     }
-    return sub_140489030(a1, v3);
+    return sub_140489030(((struct class_146544f20 *)(a1)), v3);
 }

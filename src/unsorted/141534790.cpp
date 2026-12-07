@@ -11,7 +11,7 @@ void class_14663bcf0::dtor()
 {
     struct s_1445d8f80_0 *v1;
 
-    this->vt = (void *)&g_14663bcf0;
+    this->vt = ((struct class_14663bcf0_vtbl *)((void *)&g_14663bcf0));
     v1 = (struct s_1445d8f80_0 *)this->f0x10_64;
     if (v1 != NULL) {
         sub_1445d8f80(v1);

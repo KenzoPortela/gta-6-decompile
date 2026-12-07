@@ -98,10 +98,10 @@ void sub_141232b70(struct s_141232b70_0 *a1, struct s_141232b70_1 *a2)
     v27 = *(float_u *)&g_149164fcc;
     *(float_u *)&local_108[72] = v27;
     *(float_u *)&local_108[76] = 1.0f / (v26 - v27);
-    v28 = (struct s_141232b70_37 *)sub_144e9db60(176);
+    v28 = (struct s_141232b70_37 *)((void * (*)(FD_ANYARGS))sub_144e9db60)(176);
     v29 = *(uint64_u *)&g_14a943aa8;
     *(uint32_u *)&local_108[56] = (uint32_t)((*(uint64_u *)(v28->f0x28_64 + 24) - v29) >> 5);
-    v30 = (struct s_141232b70_39 *)sub_144e9db70(176);
+    v30 = (struct s_141232b70_39 *)((void * (*)(FD_ANYARGS))sub_144e9db70)(176);
     v31 = *(uint128_u *)&g_149164fe0;
     *(uint32_u *)&local_108[60] = (uint32_t)((*(uint64_u *)(v30->f0x28_64 + 24) - v29) >> 5);
     *(uint128_u *)&local_108[80] = v31;

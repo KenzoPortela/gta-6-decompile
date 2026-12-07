@@ -154,7 +154,7 @@ void sub_1411dacb0(void *a1, struct s_1411dacb0_1 *a2)
         v10 = (uint32_t)(((uint64_t)a2 - v9->f0x0_64) / v9->f0x8_32) & 0x1ffff;
         *(uint32_u *)(v6 + 4) = (*(uint32_u *)(v9->f0x28_64 + ((uint64_t)v10 << 2)) & 0xfffe0000) | v10;
         *(uint64_u *)(v6 + 8) = 0x451c4000;
-        *(uint8_t *)(v6 + 16) = (uint8_t)sub_140e66d60(a2, __noarg, __noarg);
+        *(uint8_t *)(v6 + 16) = (uint8_t)((int8_t (*)(FD_ANYARGS))sub_140e66d60)(a2, __noarg, __noarg);
         a2->f0x70_8 = a2->f0x70_8 | 4;
     }
     return;

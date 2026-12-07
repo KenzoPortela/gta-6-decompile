@@ -21,7 +21,7 @@ uint64_t class_14662b5f0::vf2()
     }
     v3 = 0;
     do {
-        v4 = (struct s_140f9c700_32 *)sub_140f9c790(this->f0x40_64, v3);
+        v4 = (struct s_140f9c700_32 *)sub_140f9c790(((void *)(this->f0x40_64)), v3);
         if (v4 == NULL) goto continue_b5;
         v5 = v4->f0x34c_16;
         v6 = (uint64_t)this + ((int64_t)(int32_t)v3 << 2) + 104;
@@ -46,9 +46,9 @@ uint64_t sub_140f9c790(void *a1, uint32_t a2)
 {
     struct s_1452cdc90_0 *v1;
 
-    v1 = (struct s_1452cdc90_0 *)sub_144dd9c70(VCALL(a1, 44)(a1), 0x2d898a9);
+    v1 = (struct s_1452cdc90_0 *)sub_144dd9c70(((struct class_146629d10 *)(VCALL(a1, 44)(a1))), 0x2d898a9);
     if (v1 == NULL) {
         return 0;
     }
-    return sub_1452cdc90(v1, a2);
+    return ((uint64_t)(sub_1452cdc90(v1, a2)));
 }

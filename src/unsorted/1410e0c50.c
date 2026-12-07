@@ -75,7 +75,7 @@ void sub_1410e0c60(void)
             if (((v11 == NULL) | ((v8->f0xc_8 & 1) == 0)) != 0 || v11->f0x30_8 != 12) goto continue_b22;
             v12 = (void *)v11->f0x20_64;
             if (((uint8_t (*)(FD_ANYARGS))VCALL(v12, 16))(v12, &g_148405590)   == 0) goto continue_b22;
-            class_1462e68f0__vf66((struct class_1462e68f0 *)v11,   &v13);
+            ((struct s_144f2b490_16 * (*)(FD_ANYARGS))class_1462e68f0__vf66)((struct class_1462e68f0 *)v11,   &v13);
             v14 = 0;
             v15 = 32;
             for (;;) {

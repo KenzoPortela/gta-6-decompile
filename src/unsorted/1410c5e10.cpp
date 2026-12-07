@@ -18,10 +18,10 @@ void *sub_1410c5e10(struct s_1410c5e10_0 *a1, void *a2, struct class_14671a1e0 *
     bool v7, v11;
     uint32_t v8;
 
-    if ((uint8_t)sub_1404dd080(a1->f0x10_64) == 0) {
+    if ((uint8_t)sub_1404dd080(((struct s_1404dd080_0 *)(a1->f0x10_64))) == 0) {
         v1 = NULL;
     } else {
-        v2 = *(ptr_u *)&g_147ed15a8;
+        v2 = ((struct class_146628a10 *)(*(ptr_u *)&g_147ed15a8));
         v3 = v2->f0x20_64;
         for (;;) {
             if ((uint32_t)v3 == 0x1fffe) {
@@ -43,7 +43,7 @@ void *sub_1410c5e10(struct s_1410c5e10_0 *a1, void *a2, struct class_14671a1e0 *
         v9 = v2->f0x28_64 + v4;
         *(uint32_u *)v9 = *(uint32_u *)v9 | v2->f0x30_32;
         v10 = (void *)v2->f0x0_64;
-        v1 = v10 + v2->f0x8_32 * (uint32_t)v3;
+        v1 = ((char *)(v10)) + v2->f0x8_32 * (uint32_t)v3;
         v11 = v10 == NULL;
         if (v11 || v2->f0x18_64 == 0) {
             if (v11) {

@@ -13,7 +13,7 @@ uint64_t class_1463cda90::vf7()
 
     v1 = this->f0x10_8;
     v2 = (rax & 0xffffffffffffff00) | v1;
-    if ((v1 & 2) == 0) {
+    if (__builtin_expect(!!((v1 & 2) == 0), 0)) {
         return this->sub_1431358b0();
     }
     if (this->f0x2c_32 != 0) {

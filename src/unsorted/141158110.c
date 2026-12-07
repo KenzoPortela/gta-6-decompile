@@ -32,7 +32,7 @@ __regs_t sub_141158110(struct s_141158110_0 *a1)
     if ((uint8_t)v2 != 0) {
         return __regs(  v2,   xmm0);
     }
-    v2 = sub_140d19740(a1->f0x10_64, (uint8_t)((a1->f0x340_32 >> 10) & 1), 0,   &xmm0);
+    v2 = ((int32_t (*)(FD_ANYARGS))sub_140d19740)(a1->f0x10_64, (uint8_t)((a1->f0x340_32 >> 10) & 1), 0,   &xmm0);
     if ((uint8_t)v2 != 0) {
         return __regs(  v2,   xmm0);
     }

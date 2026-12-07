@@ -46,7 +46,7 @@ int32_t sub_140da93b0(struct s_140da93b0_0 *a1, struct s_140da93b0_1 *a2, uint32
     if (v1 != NULL) {
         v2 = v1->f0x5f0_32;
         if (v2 != -1) {
-            sub_1419cb9f0(a1, a2, v2, 1,   &v3);
+            ((uint128_t (*)(FD_ANYARGS))sub_1419cb9f0)(a1, a2, v2, 1,   &v3);
             goto L_b5;
         }
     }
@@ -148,7 +148,7 @@ int32_t sub_140da9570(struct s_140da9570_0 *a1, struct s_140da9570_1 *a2, uint32
     if ((uint32_t)v13 == 0) {
         return 0;
     }
-    if ((uint8_t)sub_144f982f0((uint32_t)v13, 190)   == 0) {
+    if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_144f982f0)((uint32_t)v13, 190)   == 0) {
         v14 = sub_144dc06c0((uint32_t)v13);
         v5 = (v5 & 0xffffffffffffff00) | (uint8_t)((uint32_t)v14 <= (uint32_t)sub_140f5c630(a1->f0x9c_32));
         sub_145478af0(v12, 190, 0);

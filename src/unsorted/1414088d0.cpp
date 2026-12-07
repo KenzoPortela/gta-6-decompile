@@ -17,9 +17,9 @@ void sub_1414088d0(struct s_1414088d0_0 *a1)
     }
     a1->f0x88_64 = 0;
     a1->f0x90_32 = 0;
-    v2 = *(ptr_u *)&g_1492e3560;
+    v2 = ((struct s_1455181b0_0 *)(*(ptr_u *)&g_1492e3560));
     if (v2 == NULL) {
         return;
     }
-    ((struct class_146527878 *)(v2))->sub_1455181b0(a1, 0); return;
+    ((struct class_146527878 *)(v2))->sub_1455181b0(((struct s_140014c20_0 *)(a1)), 0); return;
 }

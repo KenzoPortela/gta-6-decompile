@@ -254,12 +254,12 @@ void sub_141124640(void *a1, struct s_141124640_1 *a2)
     if (v1 == NULL) {
         *(uint128_t *)a1 = local_98;
     } else {
-        sub_141124880(sub_144e2d5a0(v1 + 5264, a2, local_9c, 2, 0),   &v2);
+        ((void (*)(FD_ANYARGS))sub_141124880)(sub_144e2d5a0(v1 + 5264, a2, local_9c, 2, 0),   &v2);
         v3 = v_shuffle32x4(v2, v2, -1, 4, -1, -1);
         v4 = (struct s_141124640_32 *)sub_144edcb10(v1);
         v5 = v4->f0x10_32;
         local_88 = *(uint128_t *)v4;
-        sub_144edcc50(&local_88, v5, 1,   &v6);
+        ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_88, v5, 1,   &v6);
         v7 = (uint32_t)v6;
         v8 = (uint128_t)as_u32(as_f32((uint32_t)v6) * 0.63661975f);
         v9 = v_shuffle32x4(v8, v8, 0, 0, 0, 0);

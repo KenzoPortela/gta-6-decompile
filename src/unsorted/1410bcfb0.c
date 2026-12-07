@@ -112,7 +112,7 @@ void sub_1410bcfb0(struct class_1462e68f0 *a1)
             do {
                 v29 = v24->f0x0_64;
                 if (((uint8_t)v29 & 7) == 0) {
-                    sub_144f66800(2, (void *)v24 + 8,   &v26);
+                    ((uint64_t (*)(FD_ANYARGS))sub_144f66800)(2, (void *)v24 + 8,   &v26);
                     goto L_b13;
                 }
                 v24 = (struct s_1410bcfb0_37 *)(v29 & 0xfffffffffffffff8);

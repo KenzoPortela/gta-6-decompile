@@ -8,15 +8,15 @@
 
 struct class_14652c020 *class_14652c020::ctor(uint64_t a2, struct class_14652d200 *a3)
 {
-    ((struct class_14652bf40 *)((struct class_14652bf40 *)this))->ctor(a2, a3);
-    this->vt = (void *)&g_14652c020;
-    *(uint128_u *)((void *)this + 88) = 0;
+    ((struct class_14652bf40 *)((struct class_14652bf40 *)this))->ctor(a2, ((uint64_t)(a3)));
+    this->vt = ((struct class_14652c020_vtbl *)((void *)&g_14652c020));
+    *(uint128_u *)(((char *)((void *)this)) + 88) = 0;
     return this;
 }
 
 struct class_14652bf40 *class_14652bf40::ctor(uint64_t a2, uint64_t a3)
 {
     ((struct class_14652bd80 *)((struct class_14652bd80 *)this))->ctor(a2, a3);
-    this->vt = (void *)&g_14652bf40;
+    this->vt = ((struct class_14652bf40_vtbl *)((void *)&g_14652bf40));
     return this;
 }

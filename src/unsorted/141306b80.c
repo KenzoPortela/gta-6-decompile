@@ -103,7 +103,7 @@ void sub_141306b90(void)
                     *(ptr_u *)(v33 + 56) = v32;
                     v34 = *(uint32_u *)(v32 + 156);
                     *(uint128_t *)local_838 = *(uint128_t *)(v32 + 112);
-                    sub_1413070e0(local_838, v34, (uint8_t)v31,   &v35);
+                    ((float (*)(FD_ANYARGS))sub_1413070e0)(local_838, v34, (uint8_t)v31,   &v35);
                     *(uint32_u *)(v33 + 64) = v35;
                     break;
                 } while (v18 <= v19);

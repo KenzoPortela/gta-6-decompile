@@ -41,7 +41,7 @@ void sub_1414daf60(struct s_1414daf60_0 *a1, struct s_1414daf60_1 *a2)
             v4 = a2->f0x158_8;
             if (v1 != NULL) {
                 if (sub_1406e5ea0(a1->f0xf0_64, a1->f0xf8_16, v1, 0) != 0) {
-                    sub_142df0300(a1, v1, v4, 0);
+                    ((void (*)(FD_ANYARGS))sub_142df0300)(a1, v1, v4, 0);
                 }
             }
             if (v4 != 0) {
@@ -50,7 +50,7 @@ void sub_1414daf60(struct s_1414daf60_0 *a1, struct s_1414daf60_1 *a2)
             if ((uint8_t)sub_1414db0f0(a1->f0x214_32, a1->f0x48e_8) == 0) {
                 return;
             }
-            sub_1414db100(a1,   &v5);
+            ((void (*)(FD_ANYARGS))sub_1414db100)(a1,   &v5);
             if (!(as_f32((uint32_t)v5) >= 0.0f)) {
                 return;
             }

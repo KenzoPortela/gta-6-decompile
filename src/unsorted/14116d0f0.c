@@ -437,7 +437,7 @@ void sub_14116d100(void)
                             if (v104 != NULL) {
                                 do {
                                     v105 = (struct s_14116d100_44 *)v104->f0x20_64;
-                                    sub_144d9c130(v104, 48);
+                                    ((void (*)(FD_ANYARGS))sub_144d9c130)(v104, 48);
                                     v101 = v101 - 1;
                                     v104 = v105;
                                 } while (v104 != NULL);

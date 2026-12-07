@@ -69,7 +69,7 @@ void sub_1412cdd80(struct class_1466cd5c0 *a1, struct s_1412cdd80_1 *a2, float a
                         v17 = v15;
                         v18 = v11;
                     } else {
-                        v18 = (void *)sub_144d9c140(4, (uint64_t)v16 << 4, 1);
+                        v18 = (void *)((uint64_t (*)(FD_ANYARGS))sub_144d9c140)(4, (uint64_t)v16 << 4, 1);
                         v17 = v1->f0xc_32;
                     }
                     v19 = (void *)v1->f0x10_64;

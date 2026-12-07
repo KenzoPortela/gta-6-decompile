@@ -23,18 +23,18 @@ uint64_t class_146394710::vf5(void *a2)
         local_34 = *(uint32_u *)a2;
         ((struct class_146393bb0 *)((struct class_146393bb0 *)this))->vf5(&local_34);
         if (this->f0x16c_32 != 0) {
-            v1 = (void *)this + 264;
+            v1 = ((char *)((void *)this)) + 264;
             v2 = 0;
             do {
-                v3 = *(ptr_u *)(this->f0x170_64 + (v2 << 3));
+                v3 = ((struct s_140dab070_32 *)(*(ptr_u *)(this->f0x170_64 + (v2 << 3))));
                 v2 = v2 + 1;
-                sub_140dab060(&local_38, this->f0xa_16, (uint8_t)v2);
+                sub_140dab060(((struct s_1400bdeb0_32 *)(&local_38)), this->f0xa_16, (uint8_t)v2);
                 local_3c = local_38;
                 VCALL(v3, 5)(v3, &local_3c, (uint32_t)v2);
                 v3->f0x148_32 = this->f0x148_32;
                 v4 = *(v256_u *)v1;
-                *(v256_u *)((void *)v3 + 296) = *(v256_u *)((void *)this + 296);
-                *(v256_u *)((void *)v3 + 264) = v4;
+                *(v256_u *)(((char *)((void *)v3)) + 296) = *(v256_u *)(((char *)((void *)this)) + 296);
+                *(v256_u *)(((char *)((void *)v3)) + 264) = v4;
             } while (v2 < this->f0x16c_32);
         }
     }
@@ -50,7 +50,7 @@ uint64_t class_146394710::vf5(void *a2)
     v8 = (uint64_t)v6 << 3;
     v9 = 0;
     for (;;) {
-        v10 = *(ptr_u *)(v7 + v9);
+        v10 = *(ptr_u *)(((char *)(v7)) + v9);
         v5 = VCALL(v10, 18)(v10, 0x1d458290);
         if ((uint8_t)v5 != 0) break;
         v5 = VCALL(v10, 18)(v10, 0xf42d568a);
@@ -76,15 +76,15 @@ uint64_t class_146393bb0::vf5(void *a2)
 
     if ((uint8_t)sub_144fc2ca0(this->f0x8_32) != 0) {
         local_3c = *(uint32_u *)a2;
-        sub_141fe5280((void *)this + 8, &local_3c);
+        sub_141fe5280(((struct s_141fe5280_0 *)(((char *)((void *)this)) + 8)), &local_3c);
         local_40 = this->f0x8_32;
-        sub_141fe5280((void *)this + 104, &local_40);
+        sub_141fe5280(((struct s_141fe5280_0 *)(((char *)((void *)this)) + 104)), &local_40);
     }
-    v1 = (void *)this + 288;
+    v1 = ((char *)((void *)this)) + 288;
     this->f0x130_32 = 0;
     *(uint128_u *)v1 = 0;
-    sub_1426332d0(v1, (void *)this + 292);
-    sub_140a1ff30(local_38);
+    sub_1426332d0(v1, ((char *)((void *)this)) + 292);
+    sub_140a1ff30(((struct s_140a1ff30_0 *)(local_38)));
     this->f0x108_64 = *(uint64_u *)local_38;
     this->f0x110_32 = *(uint32_u *)&local_38[8];
     v2 = *(uint64_u *)&local_38[16];

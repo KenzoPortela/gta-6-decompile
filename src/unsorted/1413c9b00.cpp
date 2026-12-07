@@ -19,8 +19,8 @@ void sub_1413c9b00(struct class_1466d1480 *a1, void *a2)
 struct class_1466d1480 *class_1466d1480::ctor(void *a2)
 {
     ((struct class_1466d1340 *)((struct class_1466d1340 *)this))->ctor(a2);
-    this->vt = (void *)&g_1466d1480;
-    sub_1413c9b50((void *)this + 432, *(uint64_u *)a2);
+    this->vt = ((struct class_1466d1480_vtbl *)((void *)&g_1466d1480));
+    sub_1413c9b50(((struct s_14002b5a0_0 *)(((char *)((void *)this)) + 432)), ((void *)(*(uint64_u *)a2)));
     this->vt->vf2(this);
     return this;
 }

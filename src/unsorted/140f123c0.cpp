@@ -19,7 +19,7 @@ int32_t class_1463ff450::vf5(struct s_14001cf20_0 *a2)
     struct s_140f123c0_33 *v11;
     int32_t v19, v20;
 
-    v1 = *(ptr_u *)&g_14875e3c0;
+    v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_14875e3c0));
     v2 = v1->f0x20_64;
     for (;;) {
         if ((uint32_t)v2 == 0x7ffe) break;
@@ -33,12 +33,12 @@ int32_t class_1463ff450::vf5(struct s_14001cf20_0 *a2)
             *(uint32_u *)v8 = *(uint32_u *)v8 | v1->f0x30_32;
             v9 = (void *)v1->f0x0_64;
             if (v9 == NULL) break;
-            v10 = v9 + v1->f0x8_32 * (uint32_t)v2;
+            v10 = ((char *)(v9)) + v1->f0x8_32 * (uint32_t)v2;
             if (v1->f0x18_64 != 0) {
                 sub_14004c030(v1, v10);
             }
-            sub_140f124e0(v10, this);
-            v11 = *(ptr_u *)&g_14875e3c0;
+            sub_140f124e0(((struct s_140003fc0_0 *)(v10)), this);
+            v11 = ((struct s_1400019e0_34 *)(*(ptr_u *)&g_14875e3c0));
             v12 = ((uint64_t)v10 - v11->f0x0_64) / v11->f0x8_32;
             v13 = a2->f0x48_32;
             v14 = ((*(uint32_u *)(v11->f0x28_64 + ((uint64_t)(v12 & 0x7fff) << 2)) << 7) & 0xffc00000) | v12 | 0x158000;
@@ -95,16 +95,16 @@ struct s_140f124e0_0 *sub_140f124e0(struct s_140f124e0_0 *a1, struct class_1463f
     do {
         v6 = (void *)(v4 + v5);
         if (v6 == NULL) goto continue_b9;
-        v7 = v2 + v5;
+        v7 = ((char *)(v2)) + v5;
         *(uint32_u *)v6 = *(uint32_u *)v7;
-        v8 = v6 + 8;
+        v8 = ((char *)(v6)) + 8;
         *(uint128_u *)v8 = 0;
-        v9 = *(uint32_u *)(v7 + 12);
+        v9 = *(uint32_u *)(((char *)(v7)) + 12);
         if (v9 == 0) goto continue_b9;
-        v10 = *(ptr_u *)(v7 + 16);
+        v10 = *(ptr_u *)(((char *)(v7)) + 16);
         v11 = (uint64_t)v9 << 3;
         v12 = (void *)sub_144d9c140(4, v11);
-        *(ptr_u *)(v6 + 16) = v12;
+        *(ptr_u *)(((char *)(v6)) + 16) = v12;
         if (v12 == NULL) {
             __trap("bp");
         }
@@ -118,7 +118,7 @@ struct s_140f124e0_0 *sub_140f124e0(struct s_140f124e0_0 *a1, struct class_1463f
         } else {
             *(uint64_u *)v12 = *(uint64_u *)v10;
         }
-        *(uint32_u *)(v6 + 12) = v9;
+        *(uint32_u *)(((char *)(v6)) + 12) = v9;
     continue_b9:
         v5 = v5 + 24;
     } while (v3 != v5);

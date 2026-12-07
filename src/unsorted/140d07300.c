@@ -83,7 +83,7 @@ int8_t sub_140d07300(struct s_140d07300_0 *a1, struct s_140d07300_1 *a2, struct 
         v15 = v2->f0x18_32;
         v2->f0x18_32 = v15 - 1;
         if (v15 == 1) {
-            sub_140d0a190(v2, a2,   &v2);
+            ((struct s_140d0a190_0 * (*)(FD_ANYARGS))sub_140d0a190)(v2, a2,   &v2);
             a3 = (struct s_140d07300_2 *)local_88;
         }
         if (a1 == NULL) {

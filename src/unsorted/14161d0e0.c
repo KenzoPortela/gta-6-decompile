@@ -106,7 +106,7 @@ __regs_t sub_14161d140(struct s_14161d140_0 *a1, struct s_14161d140_1 *a2)
 L_b12:
     v7 = f32_unordered(as_f32((uint32_t)xmm0), 0.0f);
     if (!f32_lessgreater(as_f32((uint32_t)xmm0), 0.0f) && !v7 && (*(uint8_t *)v4 & 4) != 0) {
-        v8 = (struct s_145ebc4d0_0 *)sub_140353470(  &xmm0);
+        v8 = (struct s_145ebc4d0_0 *)((uint64_t (*)(FD_ANYARGS))sub_140353470)(  &xmm0);
         sub_145ebc4d0(v8, 16);
     }
     v9 = v1->f0x9c_32;
@@ -124,7 +124,7 @@ L_b12:
     } else if ((uint8_t)sub_14062de20(*(uint32_u *)v14->f0x1a0_64) == 0) {
         rax = 0;
     } else {
-        v15 = sub_14534c8f0(v1,   &xmm0);
+        v15 = ((int8_t (*)(FD_ANYARGS))sub_14534c8f0)(v1,   &xmm0);
         if ((((uint8_t)v15 ^ 1) | v3) != 0) {
             rax = 0;
         } else if ((*(uint8_t *)(v2 + 152) & 2) != 0) {

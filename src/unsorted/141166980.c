@@ -83,7 +83,7 @@ int32_t sub_141166980(struct s_141166980_0 *a1, struct s_141166980_1 *a2, uint8_
         if ((v7 & 0x40000000010) != 0 || (v6->f0xe49_8 & 8) != 0) {
             return 205;
         }
-        if ((uint8_t)sub_1404f5760(v1, 16)   != 0) {
+        if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_1404f5760)(v1, 16)   != 0) {
             return 768;
         }
         v3 = (struct s_141166980_1 *)__clobbered_rdx;
@@ -174,7 +174,7 @@ int32_t sub_141166980(struct s_141166980_0 *a1, struct s_141166980_1 *a2, uint8_
     if ((uint32_t)sub_144e92640(v21 + 848, 16) == -1) {
         return 65;
     }
-    v22 = (struct s_141166980_40 *)sub_144eda820(v20, 16);
+    v22 = (struct s_141166980_40 *)((void * (*)(FD_ANYARGS))sub_144eda820)(v20, 16);
     if (v22 != NULL && (v22->f0x12_8 & 0xc0) != 0) {
         return 880;
     }

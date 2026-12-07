@@ -50,7 +50,7 @@ int8_t class_1465ff2c0::vf4(struct s_14004dc20_0 *a2)
     v9 = 0;
     v10 = v6;
     for (;;) {
-        v11 = *(uint32_u *)(v7 + v9) == (uint32_t)v5;
+        v11 = *(uint32_u *)(((char *)(v7)) + v9) == (uint32_t)v5;
         v10 = v11;
         if (v11) {
             return v10;

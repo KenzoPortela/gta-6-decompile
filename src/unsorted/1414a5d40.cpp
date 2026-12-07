@@ -17,10 +17,10 @@ int32_t class_1465f9580::vf6(void *a2)
         v2 = v1;
     } else if (sub_145181df0(this->f0x7c_16) == 0) {
         v2 = 0xffffffff;
-    } else if (*(uint64_u *)(sub_145181df0(this->f0x7c_16) + 208) == 0) {
+    } else if (*(uint64_u *)(((char *)(sub_145181df0(this->f0x7c_16))) + 208) == 0) {
         v2 = 0xffffffff;
     } else {
-        v2 = (uint32_t)sub_1414a5de0(*(uint64_u *)(sub_145181df0(this->f0x7c_16) + 208));
+        v2 = (uint32_t)sub_1414a5de0(((struct s_1414a5de0_0 *)(*(uint64_u *)(((char *)(sub_145181df0(this->f0x7c_16))) + 208))));
     }
     v3 = (struct s_1414a5d40_34 *)sub_145181df0(this->f0x7c_16);
     if (v3 == NULL) {
@@ -60,8 +60,8 @@ int32_t sub_1414a5de0(struct s_1414a5de0_0 *a1)
             v5 = 0;
             v1 = 0xffffffff;
             do {
-                v6 = (void *)a1 + v5;
-                v7 = f32_to_i64_trunc(f32_round_floor((float)(int64_t)(uint64_t)*(uint32_u *)(v6 + 16) * 1000.0f / ((float)(int32_t)(uint32_t)*(uint16_u *)(v6 + 22) * v4)));
+                v6 = ((char *)((void *)a1)) + v5;
+                v7 = f32_to_i64_trunc(f32_round_floor((float)(int64_t)(uint64_t)*(uint32_u *)(((char *)(v6)) + 16) * 1000.0f / ((float)(int32_t)(uint32_t)*(uint16_u *)(((char *)(v6)) + 22) * v4)));
                 v1 = (int32_t)v1 > v7 ? v1 : (uint32_t)v7;
                 v5 = v5 + 16;
             } while (v3 != v5);

@@ -11,10 +11,10 @@ void class_146509600::vf1()
     this->f0x8_16 = 0xffff;
     v1 = this->f0x48_32;
     if (v1 != 0) {
-        this->f0x50_64 = sub_1413d7dc0(*(uint64_u *)(*(uint64_u *)&g_14abb6490 + 72), v1);
+        this->f0x50_64 = ((uint64_t)(sub_1413d7dc0(((struct s_1413d7dc0_0 *)(*(uint64_u *)(*(uint64_u *)&g_14abb6490 + 72))), v1)));
     }
     if (this->f0x38_64 == 0) {
-        this->f0x38_64 = sub_1413d7dc0(*(uint64_u *)(*(uint64_u *)&g_14abb6490 + 160), 0xd13bba93);
+        this->f0x38_64 = ((uint64_t)(sub_1413d7dc0(((struct s_1413d7dc0_0 *)(*(uint64_u *)(*(uint64_u *)&g_14abb6490 + 160))), 0xd13bba93)));
     }
     return;
 }

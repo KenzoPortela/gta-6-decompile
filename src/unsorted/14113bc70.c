@@ -103,7 +103,7 @@ int8_t sub_14113bc70(struct s_14113bc70_0 *a1, void *a2, void *a3, uint64_t a4)
         sub_14113ca60(v17, &local_128, &local_118, &local_108, &local_f8, (uint8_t)v18);
         local_138 = *(uint128_t *)a2;
         local_148 = *(uint128_t *)a3;
-        sub_14113c510(v17, &local_148, &local_138,   &v22);
+        ((void (*)(FD_ANYARGS))sub_14113c510)(v17, &local_148, &local_138,   &v22);
         if (v17->f0x10_32 != 0) {
             return 1;
         }

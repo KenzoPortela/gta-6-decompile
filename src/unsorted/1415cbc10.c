@@ -154,7 +154,7 @@ void sub_1415cbc10(struct class_1465fab90 *a1, struct s_1415cbc10_1 *a2, struct 
         v26 = 0;
     }
     if (v26 == *(uint64_u *)&g_14ab56e38) {
-        sub_1451e3ee0(0xb8284ddf,   &v29);
+        ((uint64_t (*)(FD_ANYARGS))sub_1451e3ee0)(0xb8284ddf,   &v29);
         *(uint32_u *)&local_7e[18] = v29;
         *(uint8_t *)&local_7e[29] = *(uint8_t *)&local_7e[29] | 4;
     }
@@ -162,7 +162,7 @@ void sub_1415cbc10(struct class_1465fab90 *a1, struct s_1415cbc10_1 *a2, struct 
     v31 = (struct s_1451fcd90_0 *)a2->f0x0_64;
     v32 = v30 == 2 ? (uint32_t)0x982be0dc : 0x7efc1c37;
     v33 = v30 != 1 ? v32 : 0x83b5f97b;
-    v34 = (uint32_t)sub_1451fcdb0(v31, (uint8_t)v32);
+    v34 = (uint32_t)((int32_t (*)(FD_ANYARGS))sub_1451fcdb0)(v31, (uint8_t)v32);
     if (v34 == 0) {
         local_7b8 = 0xffffffffffffffff;
     } else if (v31 == NULL) {

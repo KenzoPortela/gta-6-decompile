@@ -88,7 +88,7 @@ uint64_t sub_1410c1550(struct s_1410c1550_0 *a1, struct s_1410c1550_1 *a2)
     a1->f0xac_32 = v17 + 1;
     *(ptr_u *)(v18 + ((uint64_t)(uint32_t)v17 << 3)) = a2;
     v22 = (struct s_1410c1550_32 *)a1->f0x98_64;
-    v2 = sub_144e586e0(v22->f0x28_64, __noarg);
+    v2 = ((uint64_t (*)(FD_ANYARGS))sub_144e586e0)(v22->f0x28_64, __noarg);
     if (v2 == 0) {
         return v2;
     }

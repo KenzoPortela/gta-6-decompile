@@ -72,7 +72,7 @@ void sub_14105bfd0(struct s_14105bfd0_0 *a1, struct s_14105bfd0_1 *a2)
     if ((a1->f0x3a8_8 & 2) != 0 && a2->f0x3d_8 != 1) {
         v6 = (uint128_t)as_u32(v5);
     } else {
-        sub_140b6a2b0((void *)a1 + 36, v2, v3, *(uint32_u *)(a1->f0x0_64 + 124), 1,   &rax,   &v6);
+        ((void (*)(FD_ANYARGS))sub_140b6a2b0)((void *)a1 + 36, v2, v3, *(uint32_u *)(a1->f0x0_64 + 124), 1,   &rax,   &v6);
     }
     if (as_f32((uint32_t)v6) >= 1e-6f) {
         rax = (struct s_14105bfd0_32 *)a1->f0x0_64;

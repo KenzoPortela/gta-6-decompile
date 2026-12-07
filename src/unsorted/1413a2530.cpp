@@ -16,8 +16,8 @@ uint64_t sub_1413a2540(struct s_1413a2540_0 *a1, uint32_t a2)
     struct s_1413a2540_32 *v1;
     uint64_t v2;
 
-    v1 = *(ptr_u *)&g_14999abd0;
-    v2 = sub_141489020(v1->f0x640_32, v1->f0x648_64, a2);
+    v1 = ((struct s_1404f8bc0_32 *)(*(ptr_u *)&g_14999abd0));
+    v2 = ((uint64_t)(sub_141489020(v1->f0x640_32, ((void *)(v1->f0x648_64)), a2)));
     a1->f0x138_64 = v2;
     return v2;
 }

@@ -20,12 +20,12 @@ void class_1465f7790::dtor()
 {
     void *v1;
 
-    this->vt = (void *)&g_1465f7790;
+    this->vt = ((struct class_1465f7790_vtbl *)((void *)&g_1465f7790));
     if ((this->f0xf8_8 & 0x40) == 0 && this->f0xb4_16 != 0xffff) {
         v1 = *(ptr_u *)&g_14ab73aa0;
         if (v1 != NULL) {
-            if (*(uint64_u *)(v1 + (uint64_t)this->f0x7e_8 * 0x8ad0 + 0x8ab8) != 0) {
-                sub_1411a55c0(this, 0);
+            if (*(uint64_u *)(((char *)(v1)) + (uint64_t)this->f0x7e_8 * 0x8ad0 + 0x8ab8) != 0) {
+                sub_1411a55c0(((struct class_1465f9850 *)(this)), 0);
             }
         }
     }

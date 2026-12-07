@@ -50,33 +50,33 @@ void *sub_140ddd6d0(void *a1)
     uint8_t v3, v4, v5, v6, v7, v8, v9;
 
     v1 = (uint64_t)((uint32_t)*(uint8_t *)&g_149e40e50 << 1) * 3;
-    v2 = a1 + v1;
-    v3 = *(uint8_t *)(v2 + 24);
+    v2 = ((char *)(a1)) + v1;
+    v3 = *(uint8_t *)(((char *)(v2)) + 24);
     if (v3 != 30) {
-        return *(ptr_u *)(a1 + ((uint64_t)v3 << 3) + 160);
+        return *(ptr_u *)(((char *)(a1)) + ((uint64_t)v3 << 3) + 160);
     }
-    v4 = *(uint8_t *)(v2 + 25);
+    v4 = *(uint8_t *)(((char *)(v2)) + 25);
     if (v4 != 30) {
-        return *(ptr_u *)(a1 + ((uint64_t)v4 << 3) + 160);
+        return *(ptr_u *)(((char *)(a1)) + ((uint64_t)v4 << 3) + 160);
     }
-    v5 = *(uint8_t *)(v2 + 26);
+    v5 = *(uint8_t *)(((char *)(v2)) + 26);
     if (v5 != 30) {
-        return *(ptr_u *)(a1 + ((uint64_t)v5 << 3) + 160);
+        return *(ptr_u *)(((char *)(a1)) + ((uint64_t)v5 << 3) + 160);
     }
-    v6 = *(uint8_t *)(v2 + 27);
+    v6 = *(uint8_t *)(((char *)(v2)) + 27);
     if (v6 != 30) {
         v7 = v6;
     } else {
-        v8 = *(uint8_t *)(v2 + 28);
+        v8 = *(uint8_t *)(((char *)(v2)) + 28);
         if (v8 != 30) {
             v7 = v8;
         } else {
-            v9 = *(uint8_t *)(v2 + 29);
+            v9 = *(uint8_t *)(((char *)(v2)) + 29);
             if (v9 == 30) {
                 return NULL;
             }
             v7 = v9;
         }
     }
-    return *(ptr_u *)(a1 + ((uint64_t)v7 << 3) + 160);
+    return *(ptr_u *)(((char *)(a1)) + ((uint64_t)v7 << 3) + 160);
 }

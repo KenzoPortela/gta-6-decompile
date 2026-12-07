@@ -140,9 +140,9 @@ void sub_1415c2c80(struct s_1415c2c80_0 *a1, struct s_1415c2c80_1 *a2)
         v11 = *(ptr_u *)&local_30[8];
     }
     a1->f0x38_64 = (uint64_t)v11;
-    sub_1415c2e80(a2->f0x20_64,   &v13);
+    ((void (*)(FD_ANYARGS))sub_1415c2e80)(a2->f0x20_64,   &v13);
     a1->f0x20_32 = v13;
-    sub_1415c2ea0(a2->f0x20_64,   &v14);
+    ((void (*)(FD_ANYARGS))sub_1415c2ea0)(a2->f0x20_64,   &v14);
     a1->f0x24_32 = v14;
     a1->f0x29_8 = (uint8_t)sub_1415c2e40(a2->f0x20_64);
     a1->f0x28_8 = (uint8_t)sub_1415c2e60(a2->f0x20_64);

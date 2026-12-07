@@ -44,7 +44,7 @@ int32_t sub_1410ea7d0(struct class_146663950 *a1, uint8_t a2)
                     }
                     v6 = v4->f0x9c_32;
                     if ((uint8_t)sub_145430e70(v6, 161) != 0) {
-                        v7 = (struct s_1410ea7d0_34 *)sub_144dd7540(v6, 161);
+                        v7 = (struct s_1410ea7d0_34 *)((uint64_t (*)(FD_ANYARGS))sub_144dd7540)(v6, 161);
                         if (v7 != NULL) {
                             v8 = ((uint64_t)v5 & 0xffffffffffffff00) | 1;
                             if (v7->f0x4e4_32 == 0xac3482aa) {

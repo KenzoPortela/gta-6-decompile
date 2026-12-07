@@ -31,7 +31,7 @@ float sub_140d8c150(struct s_140d8c150_0 *a1)
     do {
         v6 = *(ptr_u *)(v2 + v4);
         local_59 = 0;
-        sub_140d8c210(v6, rdx, &local_59,   &v7);
+        ((void (*)(FD_ANYARGS))sub_140d8c210)(v6, rdx, &local_59,   &v7);
         v8 = f32_unordered(as_f32((uint32_t)v7), 0.0f);
         if (!f32_lessgreater(as_f32((uint32_t)v7), 0.0f) && !v8 && local_59 != 0) {
             return 0.0f;

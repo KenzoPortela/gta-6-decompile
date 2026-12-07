@@ -65,7 +65,7 @@ void class_1463d5e20::sub_1411a4aa0(struct s_1411a4aa0_1 *a2)
         do {
             v11 = v3->f0x0_32;
             v12 = 0;
-            while (*(uint32_u *)(v7 + v12) != v11) {
+            while (*(uint32_u *)(((char *)(v7)) + v12) != v11) {
                 v12 = v12 + 12;
                 if (v9 == v12) {
                     v13 = v6 + (uint64_t)(uint32_t)v10 * 12;
@@ -75,7 +75,7 @@ void class_1463d5e20::sub_1411a4aa0(struct s_1411a4aa0_1 *a2)
                     break;
                 }
             }
-            v3 = (void *)v3 + 12;
+            v3 = ((struct s_140214c90_1 *)(((char *)((void *)v3)) + 12));
         } while ((uint64_t)v3 != v8);
         if ((uint32_t)v10 == 0) {
             return;
@@ -88,25 +88,25 @@ void class_1463d5e20::sub_1411a4aa0(struct s_1411a4aa0_1 *a2)
             v17 = ((int64_t)v14 << 2) + ((int64_t)v14 << 3);
             do {
                 sub_1404f8e80(v16);
-                v16 = (void *)v16 + 12;
+                v16 = ((struct s_14001b020_1 *)(((char *)((void *)v16)) + 12));
                 v17 = v17 - 12;
             } while (v17 != 0);
         }
         v18 = (uint64_t)((uint32_t)v1 << 2) * 3;
         memcpy(v15, v7, v18);
         v19 = (int32_t)v10;
-        memcpy((void *)v15 + v18, v6, (v19 << 2) + (v19 << 3));
+        memcpy(((char *)((void *)v15)) + v18, ((void *)(v6)), (v19 << 2) + (v19 << 3));
         v20 = (struct s_1411a4aa0_33 *)local_48;
         v20->f0xf6_8 = (uint8_t)v10 + v1;
         v21 = v20->f0x106_8;
         if ((v21 & 2) != 0) {
             if ((v21 & 4) == 0) {
                 if (v7 != NULL) {
-                    sub_144d9c130(v7);
+                    sub_144d9c130(((uint64_t)(v7)));
                     v20 = (struct s_1411a4aa0_33 *)local_48;
                 }
             } else if (v7 != NULL) {
-                sub_144d9c130(v7 - 8, 8);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(((char *)(v7)) - 8, 8);
                 v20 = (struct s_1411a4aa0_33 *)local_48;
             }
         }

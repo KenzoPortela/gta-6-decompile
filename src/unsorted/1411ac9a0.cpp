@@ -6,7 +6,7 @@
 
 uint64_t class_1461d77f0::vf33()
 {
-    return sub_1411ac9b0(this);
+    return ((uint64_t)(sub_1411ac9b0(this)));
 }
 
 struct s_1408925f0_16 *sub_1411ac9b0(struct class_1461d77f0 *a1)

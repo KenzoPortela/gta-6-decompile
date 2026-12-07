@@ -41,10 +41,10 @@ int32_t class_1465cb2a0::vf4(struct s_14002dec0_36 *a2)
     if (sub_144f96a30(a2->f0x80_64) == 0) {
         return 0;
     }
-    if (sub_144e6ea00(a2, 0) == 0) {
+    if (sub_144e6ea00(((struct s_14004dc20_0 *)(a2)), 0) == 0) {
         return 0;
     }
-    v1 = (struct s_141333de0_32 *)sub_144e6ea00(a2, 0);
+    v1 = (struct s_141333de0_32 *)sub_144e6ea00(((struct s_14004dc20_0 *)(a2)), 0);
     if (this->f0x10_8 == 1) {
         if ((uint8_t)sub_1402d9e50() != 0) {
             return 0;
@@ -54,7 +54,7 @@ int32_t class_1465cb2a0::vf4(struct s_14002dec0_36 *a2)
         v2 = 0;
     } else if (this->f0x14_f32 > 0.0f) {
         v3 = v1->f0x9c_32;
-        sub_141334060(v3,   &v4);
+        ((void (*)(FD_ANYARGS))sub_141334060)(v3,   &v4);
         if (!(100.0f >= as_f32((uint32_t)v4))) {
             v2 = v3;
             v5 = 0.0f;
@@ -73,7 +73,7 @@ int32_t class_1465cb2a0::vf4(struct s_14002dec0_36 *a2)
         if (v7 == NULL) {
             v8 = 0.0f;
         } else {
-            v8 = *(float_u *)sub_141334030(v7->f0x1d70_64, v7->f0x1d78_16);
+            v8 = *(float_u *)sub_141334030(((void *)(v7->f0x1d70_64)), v7->f0x1d78_16);
         }
         if (this->f0x14_f32 > f32_max_x86(v5, v8)) {
             return 0;
@@ -111,7 +111,7 @@ int32_t class_1465cb2a0::vf4(struct s_14002dec0_36 *a2)
     }
     if (this->f0x20_8 == 1) {
         v11 = v1->f0x9c_32;
-        sub_141334060(v11,   &v12);
+        ((void (*)(FD_ANYARGS))sub_141334060)(v11,   &v12);
         v13 = this->f0x24_f32;
         if (as_f32((uint32_t)v12) > v13 * v13) {
             return 0;
@@ -138,7 +138,7 @@ void *sub_141334030(void *a1, uint16_t a2)
 {
     uint64_t v1;
 
-    v1 = sub_144f46f20(a1, a2, 0);
+    v1 = ((uint64_t)(sub_144f46f20(a1, a2, 0)));
     return (void *)(v1 != 0 ? v1 + 352 : (uint64_t)&g_1476142d0);
 }
 
@@ -147,7 +147,7 @@ void sub_141334060(uint32_t a1)
     uint32_t v1;
 
     if (sub_144f20050(a1) != 0) {
-        v1 = *(uint32_u *)(sub_144e371c0(a1) + 16);
+        v1 = *(uint32_u *)(((char *)(sub_144e371c0(a1))) + 16);
         (void)((uint8_t)sub_144def740(v1, 16) != 0);
     }
     return;

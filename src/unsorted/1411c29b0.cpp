@@ -19,13 +19,13 @@ int32_t class_1461b6940::vf8(struct class_1463178b0 *a2)
     }
     v2 = this->f0x48_8;
     if ((v2 & 1) != 0) {
-        sub_1411c2a30(this->f0x40_32, this->f0x44_32, a2->f0x8_64);
+        sub_1411c2a30(this->f0x40_32, this->f0x44_32, ((struct s_140196350_32 *)(a2->f0x8_64)));
         v3 = ((uint64_t)v1 & 0xffffffffffffff00) | this->f0x48_8;
     } else {
         v3 = ((uint64_t)v1 & 0xffffffffffffff00) | v2;
     }
     if (((uint8_t)v3 & 2) != 0) {
-        sub_1411c2a30(this->f0x40_32, this->f0x44_32, a2->f0x10_64);
+        sub_1411c2a30(this->f0x40_32, this->f0x44_32, ((struct s_140196350_32 *)(a2->f0x10_64)));
     }
     return v3;
 }

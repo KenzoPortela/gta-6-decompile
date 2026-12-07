@@ -27,7 +27,7 @@ void sub_140d318b0(void)
 
     if (*(uint8_t *)&g_14aa31c54 == 1) {
         sub_144e52970(&local_9, 0);
-        sub_140d318f0(*(uint32_u *)&g_149f13f40, 0);
+        ((void (*)(FD_ANYARGS))sub_140d318f0)(*(uint32_u *)&g_149f13f40, 0);
         sub_144e52950(local_9);
     }
     return;

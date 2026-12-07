@@ -24,10 +24,10 @@ int32_t class_1466263c0::vf2(struct s_141581920_1 *a2)
     v3 = (rbx & 0xffffffffffffff00) | v2;
     if (v2 == 1) {
         v4 = (struct s_141581780_0 *)a2->f0x4a0_64;
-        v5 = (void *)this + 40;
+        v5 = ((char *)((void *)this)) + 40;
         v6 = sub_141581780(v4);
-        v7 = sub_141581790(v4);
-        sub_1415817a0(v5, a2->f0x4b8_f64 - this->f0x468_f64, insert128(v7, as_u64((double)as_f32((uint32_t)v7)), 0, 64), (uint32_t)v6);
+        v7 = sub_141581790(((struct s_140006c10_32 *)(v4)));
+        sub_1415817a0(((struct s_140bf2610_0 *)(v5)), a2->f0x4b8_f64 - this->f0x468_f64, insert128(v7, as_u64((double)as_f32((uint32_t)v7)), 0, 64), (uint32_t)v6);
     }
     return v3;
 }

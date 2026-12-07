@@ -15,7 +15,7 @@ int32_t class_14665f830::vf29()
     uint64_t v2, v4;
     uint32_t v3;
 
-    sub_144ecf9d0(this);
+    sub_144ecf9d0(((struct class_1463ca1c0 *)(this)));
     v1 = (struct s_1412268a0_32 *)this->f0x10_64;
     v2 = sub_144fa1860(v1->f0x9c_32) + 3659;
     *(uint8_t *)v2 = *(uint8_t *)v2 & 0xbf;
@@ -31,7 +31,7 @@ int32_t class_14665f830::vf29()
             return 0;
         }
     }
-    v4 = sub_144e371c0(v3) + 20;
+    v4 = ((uint64_t)(((char *)(sub_144e371c0(v3))) + 20));
     *(uint8_t *)v4 = *(uint8_t *)v4 & 0xf9;
     sub_144ecf9b0();
     return 0;

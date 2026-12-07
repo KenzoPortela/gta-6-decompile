@@ -39,7 +39,7 @@ void sub_140fdbf60(struct s_140fdbf60_0 *a1, void *a2, uint64_t a3)
             }
             v6 = *(uint32_u *)*(uint64_u *)&local_60[24];
             *(uint32_u *)(v4 + (v5 << 3) + 4) = v6;
-            sub_140465670((void *)a1 + 40, (uint8_t)v6); return;
+            ((void * (*)(FD_ANYARGS))sub_140465670)((void *)a1 + 40, (uint8_t)v6); return;
         }
         v7 = v1;
         v8 = atomic_cas32((uint64_t)&a1->f0x28_32, v1, v1 + 0x10000);

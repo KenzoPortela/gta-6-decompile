@@ -21,7 +21,7 @@ struct class_14659d500 *class_14659d500::vf0(uint32_t a2)
     if (a2 == 0) {
         return this;
     }
-    v1 = *(ptr_u *)&g_14999e6b8;
+    v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_14999e6b8));
     v2 = ((uint64_t)this - v1->f0x0_64) / v1->f0x8_32;
     v3 = v1->f0x20_64;
     v4 = ((*(uint32_u *)(v1->f0x28_64 + ((uint64_t)v2 << 2)) & 0x7f000000) | v2) + 0x1000000;
@@ -47,9 +47,9 @@ struct class_14659d500 *class_14659d500::vf0(uint32_t a2)
 
 void class_14659d500::ctor_2()
 {
-    this->vt = (void *)&g_14659d500;
-    sub_14501e9e0((void *)this + 72);
-    sub_141044010((void *)this + 8); return;
+    this->vt = ((struct class_14659d500_vtbl *)((void *)&g_14659d500));
+    sub_14501e9e0(((struct s_140324ed0_0 *)(((char *)((void *)this)) + 72)));
+    sub_141044010(((struct s_14066d780_0 *)(((char *)((void *)this)) + 8))); return;
 }
 
 void sub_141044010(struct s_141044010_0 *a1)

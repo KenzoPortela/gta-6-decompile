@@ -106,7 +106,7 @@ L_b18:
             v26 = v20 + (((uint64_t)v6 - (uint64_t)v1) & 0x3fffffffc);
             v27 = (uint64_t)v25 - (uint64_t)v26 - 4;
             *(uint32_u *)v25 = *(uint32_u *)(v20 + ((uint64_t)((uint32_t)v21 - 1) << 2));
-            memmove(v25 - v27, v26, v27,   &v28);
+            ((uint64_t (*)(FD_ANYARGS))memmove)(v25 - v27, v26, v27,   &v28);
             a1->f0x4_32 = a1->f0x4_32 + 1;
             *(uint32_u *)v26 = a2;
             return 1;

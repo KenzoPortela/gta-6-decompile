@@ -163,7 +163,7 @@ int32_t sub_1411bba50(struct s_1411bba50_0 *a1)
                 *(uint32_u *)&local_410[124] = 0;
                 v23 = *(uint64_u *)&local_410[128];
                 if ((uint64_t)local_388 != v23 && v23 != 0) {
-                    sub_144d9c130(v23, 0);
+                    ((void (*)(FD_ANYARGS))sub_144d9c130)(v23, 0);
                 }
                 *(uint32_u *)&local_410[120] = 6;
                 *(uint64_u *)&local_410[128] = 0;

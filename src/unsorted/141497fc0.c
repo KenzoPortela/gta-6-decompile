@@ -52,7 +52,7 @@ void sub_141497fc0(struct s_141497fc0_0 *a1)
                 if ((~v13 & v12->f0x30_32) == 0 && (v13 & 0x7fe0000) == (v3 & 0xfffe0000)) {
                     v14 = (void *)v12->f0x0_64;
                     if (v14 != NULL) {
-                        sub_141498160(*(uint32_u *)(v14 + v7 * v12->f0x8_32 + 156),   &v15);
+                        ((int8_t (*)(FD_ANYARGS))sub_141498160)(*(uint32_u *)(v14 + v7 * v12->f0x8_32 + 156),   &v15);
                         v5 = (uint32_t)v15;
                     }
                 }

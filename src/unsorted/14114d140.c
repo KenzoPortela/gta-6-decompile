@@ -14,7 +14,7 @@ void sub_14114d140(struct s_14114d180_0 *a1, struct s_14114d140_1 *a2, uint64_t 
         return;
     }
     v1 = a2->f0x4_32;
-    sub_14114d180(a1, a3, (v1 >> 11) & 1 ? (uint64_t)a2 + ((uint64_t)(v1 & 0x1f) << 2) + ((uint64_t)((v1 >> 5) & 0x3f) << 2) + 12 : 0, (uint8_t)v1); return;
+    ((uint64_t (*)(FD_ANYARGS))sub_14114d180)(a1, a3, (v1 >> 11) & 1 ? (uint64_t)a2 + ((uint64_t)(v1 & 0x1f) << 2) + ((uint64_t)((v1 >> 5) & 0x3f) << 2) + 12 : 0, (uint8_t)v1); return;
 }
 
 uint64_t sub_14114d180(struct s_14114d180_0 *a1, uint64_t a2, void *a3)

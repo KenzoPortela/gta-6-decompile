@@ -111,7 +111,7 @@ int8_t sub_140ef4a80(struct s_140ef4a80_0 *a1)
         return 0;
     }
     v2 = sub_1450e52e0(v1 + 16, 45);
-    v3 = sub_144dc06c0((uint32_t)v2, 45);
+    v3 = ((int32_t (*)(FD_ANYARGS))sub_144dc06c0)((uint32_t)v2, 45);
     if ((uint32_t)v2 != 0 && (uint32_t)v3 >= *(uint32_u *)&g_14a94b440) {
         v4 = sub_1404c2d80(a1->f0x9c_32, 6);
         v5 = 1;

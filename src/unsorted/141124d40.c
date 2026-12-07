@@ -59,14 +59,14 @@ int8_t sub_141124d40(struct s_141124d40_0 *a1, void *a2, void *a3, uint32_t a4, 
     v2 = as_f32(a5);
     v3 = a8;
     if (!(v1 > 0.0f)) {
-        sub_141125870(sub_144e2d5a0(a2 + 5264, a1, local_1d8, 2, 0), 1.0f,   &v4);
+        ((void (*)(FD_ANYARGS))sub_141125870)(sub_144e2d5a0(a2 + 5264, a1, local_1d8, 2, 0), 1.0f,   &v4);
     } else {
         v4 = (uint128_t)as_u32(v1);
     }
     v5 = VCALL(a3, 10)(a3);
     v6 = as_f32((uint32_t)v5) - v2;
     v7 = v6;
-    sub_1411254c0(a1,   &v8);
+    ((void (*)(FD_ANYARGS))sub_1411254c0)(a1,   &v8);
     v9 = ((uint8_t (*)(FD_ANYARGS))VCALL(a3, 22))(a3, 0);
     if (((v9 ^ 1) | v3) == 1) {
         if (v9 != 0) {
@@ -110,7 +110,7 @@ int8_t sub_141124d40(struct s_141124d40_0 *a1, void *a2, void *a3, uint32_t a4, 
     v17 = v16->f0x10_32;
     local_128 = *(uint128_t *)v16;
     *(uint8_t *)local_228 = 1;
-    sub_144edcc50(&local_128, v17, 1,   &v18);
+    ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_128, v17, 1,   &v18);
     if (v13 != 0) {
         sub_141083330(&local_1e8, a1, 1);
         v19 = local_1e8;
@@ -161,7 +161,7 @@ int8_t sub_141124d40(struct s_141124d40_0 *a1, void *a2, void *a3, uint32_t a4, 
     }
     v34 = v33->f0x10_32;
     local_158 = *(uint128_t *)v33;
-    sub_144edcc50(&local_158, v34, 1,   &v35,   &v36);
+    ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_158, v34, 1,   &v35,   &v36);
     if (v30 != 0) {
         local_168 = *(uint128_t *)v12;
         local_220 = v36;
@@ -180,7 +180,7 @@ int8_t sub_141124d40(struct s_141124d40_0 *a1, void *a2, void *a3, uint32_t a4, 
         *(uint128_t *)&local_21c[4] = rsqrtps(v_fadd32x4(v_shuffle32x4(v42, v42, 0, 2, 4, 6), v_shuffle32x4(v42, v42, 1, 3, 5, 7)));
         VTCALL(v43, 13)(a3, &local_f8, &local_108);
         v44 = v_fmul32x4(v_fmul32x4(v40, (uint128_t)local_f8), *(uint128_u *)&local_21c[4]);
-        sub_1430a9390(*(uint32_u *)local_22c, v_fadd32x4(v_shuffle32x4(v44, v44, 0, 2, 4, 6), v_shuffle32x4(v44, v44, 1, 3, 5, 7)), v18, local_220,   &v45);
+        ((void (*)(FD_ANYARGS))sub_1430a9390)(*(uint32_u *)local_22c, v_fadd32x4(v_shuffle32x4(v44, v44, 0, 2, 4, 6), v_shuffle32x4(v44, v44, 1, 3, 5, 7)), v18, local_220,   &v45);
         v46 = cosf(v45);
         v47 = sinf(v45);
         v48 = local_1f0;

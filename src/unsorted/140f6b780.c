@@ -93,7 +93,7 @@ struct s_140f6b8b0_16 *sub_140f6b8b0(struct s_140f6b8b0_0 *a1, struct s_140f6b92
     v1 = (struct s_140f6b8b0_32 *)a1->f0x8_64;
     v2 = (struct s_140f6b8b0_16 *)sub_140aa0b20(v1, 56, v1->f0x0_8);
     if (v2 != NULL) {
-        v3 = sub_140f6b920(a1->f0x10_64, a2,   &v4);
+        v3 = ((uint64_t (*)(FD_ANYARGS))sub_140f6b920)(a1->f0x10_64, a2,   &v4);
         *(uint128_u *)v2 = v_eq32x4(v4, v4);
         v2->f0x10_32 = 2;
         v2->f0x18_64 = (uint64_t)v2;

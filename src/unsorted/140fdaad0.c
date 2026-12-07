@@ -168,5 +168,5 @@ uint64_t sub_140fdaae0(struct s_140fdaae0_0 *a1)
     }
     sub_144f5da20((uint32_t)v3);
     sub_145004160();
-    return sub_14249d1a0(v2, 0x944fa9d9);
+    return ((uint64_t (*)(FD_ANYARGS))sub_14249d1a0)(v2, 0x944fa9d9);
 }

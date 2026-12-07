@@ -23,7 +23,7 @@ uint64_t sub_140d6b210(struct s_140d6b210_0 *a1, struct s_140d6b210_1 *a2)
 
     v1 = (struct s_140d6b210_32 *)a2->f0x8_64;
     if (v1 == NULL) {
-        return sub_1406e9ba0();
+        return ((uint64_t (*)(FD_ANYARGS))sub_1406e9ba0)();
     }
     v2 = a1->f0x4_32;
     if (v2 != 0) {

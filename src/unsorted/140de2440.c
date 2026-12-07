@@ -158,7 +158,7 @@ void sub_140de2540(struct class_14633c280 *a1)
                     VCALL(v16, 0)(v16, 1);
                 }
             }
-            sub_144d9c130(v10, 88);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v10, 88);
             v9 = v12;
         } else if (v5 != v9) {
             for (;;) {

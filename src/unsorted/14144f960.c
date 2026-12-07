@@ -137,7 +137,7 @@ break_b29:
     v46 = a1->f0x77dc_32;
     if (v46 == a1->f0x77d8_32) {
         v47 = v46 >> 1;
-        sub_145d190c0((void *)a1 + 0x77d8, (v46 > 1 ? v47 : 1) + v46, (uint8_t)v47);
+        ((void (*)(FD_ANYARGS))sub_145d190c0)((void *)a1 + 0x77d8, (v46 > 1 ? v47 : 1) + v46, (uint8_t)v47);
     }
     *(ptr_u *)(a1->f0x77e8_64 + ((uint64_t)a1->f0x77e4_32 << 3)) = a2;
     v48 = a1->f0x77e4_32;
@@ -145,5 +145,5 @@ break_b29:
     v50 = v48 + 1;
     a1->f0x77e4_32 = v48 + (uint64_t)-(v50 >= v49 ? v49 : 0) + 1;
     a1->f0x77dc_32 = a1->f0x77dc_32 + 1;
-    sub_144d9dab0(v2, (uint8_t)v50); return;
+    ((void * (*)(FD_ANYARGS))sub_144d9dab0)(v2, (uint8_t)v50); return;
 }

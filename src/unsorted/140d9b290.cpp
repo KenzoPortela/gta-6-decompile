@@ -25,7 +25,7 @@ uint64_t class_1465b8610::sub_140d9b290(void *a2)
     v3 = this->f0x18_16;
     v4 = local_18;
     if (v3 == this->f0x1a_16) {
-        sub_1456cf170((void *)this + 16, (uint64_t)v3 + 16, v3);
+        sub_1456cf170(((struct s_1417c4350_0 *)(((char *)((void *)this)) + 16)), (uint64_t)v3 + 16, v3);
         v5 = this->f0x18_16;
     } else {
         v5 = v3;
@@ -33,7 +33,7 @@ uint64_t class_1465b8610::sub_140d9b290(void *a2)
     v6 = (void *)this->f0x10_64;
     v7 = (uint16_t)v5;
     this->f0x18_16 = v5 + 1;
-    *(uint64_u *)(v6 + (v7 << 3)) = v4;
+    *(uint64_u *)(((char *)(v6)) + (v7 << 3)) = v4;
     v8 = (struct s_1452e2b10_0 *)local_18;
     if (v8 != NULL) {
         v7 = sub_1452e2b10(v8, local_20);

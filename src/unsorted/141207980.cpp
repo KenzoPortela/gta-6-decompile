@@ -15,7 +15,7 @@ int32_t class_1464a4f80::vf50(void *a2)
 
     local_28 = *(uint128_t *)(*(uint64_u *)a2 + 112);
     v1 = sub_141323420(this, &local_28);
-    if ((uint8_t)sub_1412079e0(this->f0x980_64, this->f0x988_8, (uint8_t)v1) != 0) {
+    if ((uint8_t)sub_1412079e0(((struct s_140fed470_0 *)(this->f0x980_64)), this->f0x988_8, (uint8_t)v1) != 0) {
         return 30;
     }
     return ((struct class_1464a4a60 *)((struct class_1464a4a60 *)this))->vf50(a2);
@@ -60,7 +60,7 @@ int32_t class_1464a4a60::vf50(void *a2)
     struct s_141207a60_32 *v2;
     uint8_t local_1e8[176];
 
-    sub_1452e1b20(local_1e8);
+    sub_1452e1b20(((struct s_1452e1b20_0 *)(local_1e8)));
     this->vt->vf71(this, local_1e8, a2);
     if (*(uint8_t *)&local_1e8[175] != 0) {
         v1 = 1;
@@ -69,7 +69,7 @@ int32_t class_1464a4a60::vf50(void *a2)
     } else {
         v1 = 1;
     }
-    v2 = *(ptr_u *)&local_1e8[72];
+    v2 = ((struct s_140003fc0_36 *)(*(ptr_u *)&local_1e8[72]));
     if (v2 != NULL) {
         v3 = atomic_add32((uint64_t)&v2->f0x8_32, 0xffffffff);
         if (v3 == 1) {

@@ -61,7 +61,7 @@ void sub_1413c0e30(struct s_1413c0e30_0 *a1, void *a2)
                                 if ((int32_t)v10->f0x1c_32 >= 1) {
                                     *(uint64_u *)v9 = 0;
                                     v11 = *(float_u *)(a1->f0x20_64 + v5 + 20);
-                                    sub_145100b00(v8,   &v12);
+                                    ((uint64_t (*)(FD_ANYARGS))sub_145100b00)(v8,   &v12);
                                     v13 = a1->f0x10_32;
                                     v14 = a1->f0x1c_32;
                                     v15 = v8->f0x38_64;

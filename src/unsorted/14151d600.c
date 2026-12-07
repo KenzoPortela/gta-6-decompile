@@ -959,7 +959,7 @@ uint64_t sub_14151e840(uint32_t a1)
     if (v1 == NULL) {
         return   (uint64_t)v1;
     }
-    return sub_14151e860(v1);
+    return ((uint64_t (*)(FD_ANYARGS))sub_14151e860)(v1);
 }
 
 void sub_14151e860(struct s_14151e860_0 *a1)
@@ -976,7 +976,7 @@ uint64_t sub_14151e870(uint32_t a1, uint32_t a2)
     if (v1 == NULL) {
         return   (uint64_t)v1;
     }
-    return sub_1401a7820(v1, a2);
+    return ((uint64_t (*)(FD_ANYARGS))sub_1401a7820)(v1, a2);
 }
 
 void sub_14151e8a0(void *a1, struct s_140fc3930_1 *a2)

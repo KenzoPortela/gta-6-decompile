@@ -70,7 +70,7 @@ void sub_140f130f0(struct s_140f130f0_0 *a1, void *a2, uint128_t a3)
     local_128 = *(uint128_t *)(a1->f0x88_64 + 32);
     sub_145020110(v7, &local_128, 1);
     v8 = (struct s_140f130f0_34 *)sub_144da31b0(v2);
-    sub_14072d9a0(0,   &v9);
+    ((__regs_t (*)(FD_ANYARGS))sub_14072d9a0)(0,   &v9);
     sub_144e63040(v8->f0xd4_16 * v6 + *(uint64_u *)(v5 + (uint64_t)v8->f0x7e_8 * 0x8ad0 + 0x8ac0), v9);
     v10 = (struct s_140f130f0_32 *)a1->f0x88_64;
     v11 = (struct s_140f130f0_35 *)v10->f0x10_64;
@@ -85,7 +85,7 @@ void sub_140f130f0(struct s_140f130f0_0 *a1, void *a2, uint128_t a3)
     v17 = insert128(0x800000, (uint32_t)-(int32_t)(1.1754944e-38f <= v15), 0, 32) & insert128(0xbf000000, as_u32(f32_fma(f32_fma(v16 * v16 * v15, -0.5f, 0.5f), v16, v16) * v15), 0, 32);
     v18 = v11->f0x24_f32;
     if (v18 != -1.0f) {
-        sub_145123bd0((void *)a1 + 112, v17, *(uint32_u *)&g_14abbef40,   &v17);
+        ((int8_t (*)(FD_ANYARGS))sub_145123bd0)((void *)a1 + 112, v17, *(uint32_u *)&g_14abbef40,   &v17);
     }
     if (a1->f0x58_64 == 0) {
         v19 = as_f32((uint32_t)sub_145037990(v11->f0x2c_32, v17, 0));
@@ -103,7 +103,7 @@ void sub_140f130f0(struct s_140f130f0_0 *a1, void *a2, uint128_t a3)
         v26 = 0x4e20;
     } else {
         local_118 = *(uint128_t *)(a1->f0x88_64 + 32);
-        sub_14510b0e0(&local_118, 0,   &v27);
+        ((void (*)(FD_ANYARGS))sub_14510b0e0)(&local_118, 0,   &v27);
         v26 = f32_to_i64_trunc(as_f32((uint32_t)sub_144d9ff70(&g_149e2cff8, v27)));
     }
     v28 = (struct s_140f130f0_37 *)sub_144da31b0(v2);
@@ -220,7 +220,7 @@ void sub_140f137e0(struct s_140f137e0_0 *a1)
             v10 = (struct s_140f137e0_37 *)sub_144da31b0(v5);
             sub_145316380(v10->f0xd4_16 * v7 + *(uint64_u *)(v8 + (uint64_t)v10->f0x7e_8 * 0x8ad0 + 0x8ac0), 0);
             v11 = (struct s_140f137e0_38 *)sub_144da31b0(v5);
-            sub_14072d9a0(0,   &v12);
+            ((__regs_t (*)(FD_ANYARGS))sub_14072d9a0)(0,   &v12);
             sub_144e63040(v11->f0xd4_16 * v7 + *(uint64_u *)(v8 + (uint64_t)v11->f0x7e_8 * 0x8ad0 + 0x8ac0), v12);
         }
         sub_144de1380(local_3e);

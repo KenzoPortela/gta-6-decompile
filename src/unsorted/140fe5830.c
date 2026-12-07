@@ -126,7 +126,7 @@ void sub_140fe5840(void)
         }
         sub_144e90590(rax, v30, 0xffffffff, 0, 0);
         sub_140b6c670(rax, local_88);
-        sub_144e90390(rax, 0x8b2d8f05, v5,   &v34);
+        ((void * (*)(FD_ANYARGS))sub_144e90390)(rax, 0x8b2d8f05, v5,   &v34);
         v35 = (void *)rax + 768;
         *(uint128_t *)v35 = v_shuffle32x4(v_fmul32x4(v_sitof32x4(v_zext8to32x4(v6)), u128(0x3b8080813b808081, 0x3b8080813b808081)), *(uint128_u *)v35, 0, 1, 2, 7);
         rax->f0x30c_f32 = (float)(int32_t)(v6 >> 24) * 0.003921569f;
@@ -134,7 +134,7 @@ void sub_140fe5840(void)
             rax = v34;
             r8 = __clobbered_r8;
         } else {
-            sub_140b6c9d0(rax,   &rax);
+            ((void * (*)(FD_ANYARGS))sub_140b6c9d0)(rax,   &rax);
             r8 = __clobbered_r8;
         }
     }

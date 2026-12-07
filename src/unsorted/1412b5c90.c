@@ -69,7 +69,7 @@ int8_t sub_1412b5c90(struct s_1412b5c90_0 *a1)
     v7 = (struct s_14027f120_0 *)sub_144e6e9f0(sub_144e6ea40(v2));
     local_5c = 0;
     if ((uint8_t)sub_14027f120(v7, 0xaf65ca97, &local_5c) == 0) {
-        sub_1451ce040(v6->f0x8_64,   &v8);
+        ((void (*)(FD_ANYARGS))sub_1451ce040)(v6->f0x8_64,   &v8);
     } else {
         v8 = local_5c;
     }

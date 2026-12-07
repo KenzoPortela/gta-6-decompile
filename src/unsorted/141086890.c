@@ -109,7 +109,7 @@ void sub_141086a50(struct s_141086a50_0 *a1, uint128_t a2)
     if ((uint8_t)sub_140265270(a1->f0x58_64) == 0) {
         return;
     }
-    v1 = sub_1408d8580(a1->f0x20_64,   &v2);
+    v1 = ((int32_t (*)(FD_ANYARGS))sub_1408d8580)(a1->f0x20_64,   &v2);
     if ((uint8_t)v1 != 0) {
         v3 = *(uint64_u *)&g_146df5b88;
         v4 = (uint64_t)(uint32_t)v3 * 0x5cdcfaa7 + (v3 >> 32);

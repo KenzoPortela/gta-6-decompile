@@ -21,10 +21,10 @@ struct class_146500d10 *sub_14142cfd0(uint64_t a1, uint64_t a2, uint64_t a3, uin
 struct class_146500d10 *class_146500d10::ctor(uint64_t a2)
 {
     ((struct class_1465004b0 *)((struct class_1465004b0 *)this))->ctor(3, a2, 0);
-    this->vt = (void *)&g_146500d10;
+    this->vt = ((struct class_146500d10_vtbl *)((void *)&g_146500d10));
     this->f0x20_32 = 0xffffffff;
     this->f0x28_8 = 0;
     this->f0x30_64 = 0;
-    sub_1450b6bd0(this, 3);
+    ((int8_t (*)(FD_ANYARGS))sub_1450b6bd0)(this, 3);
     return this;
 }

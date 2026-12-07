@@ -85,7 +85,7 @@ void sub_140fb2d90(struct s_140fb2d90_0 *a1, void *a2, uint32_t a3, void *a4, ui
         }
         v33 = (struct s_140fb2d90_34 *)a1->f0x28_64;
         v34 = v3 + (v21 << 2) + 408;
-        sub_14107ff30(v33->f0x230_64, *(uint64_u *)(v33->f0x2f8_64 + 8), *(uint32_u *)v34,   &v35);
+        ((uint64_t (*)(FD_ANYARGS))sub_14107ff30)(v33->f0x230_64, *(uint64_u *)(v33->f0x2f8_64 + 8), *(uint32_u *)v34,   &v35);
         v36 = (struct s_140fb2d90_34 *)a1->f0x28_64;
         v37 = f32_max_x86(as_f32((uint32_t)v35) - v31, 0.0f);
         sub_140fb3210(v36->f0x230_64, *(uint64_u *)(v36->f0x2f8_64 + 8), *(uint32_u *)v34, insert128(v35, as_u32(v37), 0, 32));

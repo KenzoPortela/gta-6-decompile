@@ -132,7 +132,7 @@ break_b1:
             if (v15 == NULL) goto continue_b14;
             do {
                 v16 = (struct s_140ee33f0_33 *)v15->f0x10_64;
-                sub_144d9c130(v15, 24);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v15, 24);
                 v12 = v12 - 1;
                 v15 = v16;
             } while (v15 != NULL);
@@ -151,7 +151,7 @@ break_b1:
             if (v18 != NULL) {
                 do {
                     v19 = (struct s_140ee33f0_34 *)v18->f0x10_64;
-                    sub_144d9c130(v18, 24);
+                    ((void (*)(FD_ANYARGS))sub_144d9c130)(v18, 24);
                     v18 = v19;
                 } while (v18 != NULL);
                 v9 = a1->f0x58_32;
@@ -169,7 +169,7 @@ break_b1:
     a1->f0x58_32 = 0;
     v21 = a1->f0x28_64;
     if (v21 != 0) {
-        sub_144d9c130(v21, 184); return;
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v21, 184); return;
     }
     return;
 }

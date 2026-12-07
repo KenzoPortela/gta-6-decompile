@@ -197,7 +197,7 @@ struct s_1412ca540_0 *sub_1412c9a60(struct s_1412c9a60_0 *a1, struct s_1412c9a60
     *(uint32_u *)&local_1a8[64] = a1->f0x1d0_32;
     *(float_u *)&local_1a8[68] = v17;
     *(uint64_u *)&local_1a8[72] = a1->f0x130_64;
-    sub_1412ca380(a2->f0x1140_32, a1,   &v29);
+    ((void (*)(FD_ANYARGS))sub_1412ca380)(a2->f0x1140_32, a1,   &v29);
     *(uint32_u *)&local_1a8[80] = v29;
     v30 = a1->f0xd8_32;
     *(uint32_u *)&local_1a8[96] = (uint32_t)insert128(insert128(insert128((uint128_t)(uint32_t)(((uint64_t)v30 & 0xffffffffffffff00) | ((uint8_t)v30 >> 2)), (uint8_t)v30 >> 3, 8, 8), (uint8_t)(v30 >> 24), 16, 8), (uint8_t)(v30 >> 23), 24, 8) & 0x1010101;
@@ -209,7 +209,7 @@ struct s_1412ca540_0 *sub_1412c9a60(struct s_1412c9a60_0 *a1, struct s_1412c9a60
     v32 = *(uint128_t *)((void *)a1 + 320);
     local_a8 = *(uint128_t *)v28;
     local_98 = v32;
-    *(uint8_t *)&local_1a8[102] = (uint8_t)sub_1412ca040(&local_98, &local_a8, (uint8_t)(v30 >> 23));
+    *(uint8_t *)&local_1a8[102] = (uint8_t)((int8_t (*)(FD_ANYARGS))sub_1412ca040)(&local_98, &local_a8, (uint8_t)(v30 >> 23));
     v33 = a1->f0x1b0_f32;
     *(uint8_t *)&local_1a8[103] = !f32_lessgreater(0.0f, v33) & !f32_unordered(0.0f, v33);
     *(uint32_u *)&local_1a8[104] = (uint32_t)pshufb(v_lshrv32x4(v_shuffle32x4((uint128_t)v30, (uint128_t)v30, 0, 0, 0, 0), u128(0x110000000d, 0xc0000000b)), 0xc080400) & 0x1010101;
@@ -685,14 +685,14 @@ L_1412ca62d:
     a1->f0x4a0_32 = 0;
     a1->f0x4a4_8 = 0;
     v50 = *(ptr_u *)&g_14abbe940;
-    sub_140c919f0((a2->f0x80_32 & 0x1ffff) * v50->f0x8_32 + v50->f0x0_64,   &v51);
+    ((int32_t (*)(FD_ANYARGS))sub_140c919f0)((a2->f0x80_32 & 0x1ffff) * v50->f0x8_32 + v50->f0x0_64,   &v51);
     a1->f0x1f8_32 = v51;
     a1->f0x1fc_32 = a2->f0x54_32;
     v52 = *(ptr_u *)&g_14abbe940;
-    sub_141bc36c0((a2->f0x80_32 & 0x1ffff) * v52->f0x8_32 + v52->f0x0_64,   &v53);
+    ((void (*)(FD_ANYARGS))sub_141bc36c0)((a2->f0x80_32 & 0x1ffff) * v52->f0x8_32 + v52->f0x0_64,   &v53);
     a1->f0x200_32 = v53;
     v54 = *(ptr_u *)&g_14abbe940;
-    sub_141bc3750((a2->f0x80_32 & 0x1ffff) * v54->f0x8_32 + v54->f0x0_64,   &v55);
+    ((void (*)(FD_ANYARGS))sub_141bc3750)((a2->f0x80_32 & 0x1ffff) * v54->f0x8_32 + v54->f0x0_64,   &v55);
     a1->f0x204_32 = v55;
     v56 = a1->f0x3a0_32;
     a1->f0x3a0_32 = v56 + 1;

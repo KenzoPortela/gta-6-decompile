@@ -976,7 +976,7 @@ void sub_14136d2e0(struct s_14136d2e0_0 *a1)
                             v272 = 0;
                         } else {
                             v274 = v273->f0x94_32;
-                            sub_144dd13d0(v270->f0x8_64,   &v275);
+                            ((struct s_144dd13d0_16 * (*)(FD_ANYARGS))sub_144dd13d0)(v270->f0x8_64,   &v275);
                             v276 = as_f32((uint32_t)v275) * 49.0f;
                             if (v274 < 1) {
                                 v272 = 0;

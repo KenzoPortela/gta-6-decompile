@@ -126,7 +126,7 @@ break_b1:
             do {
                 v17 = (struct s_140e75d10_33 *)v16->f0x230_64;
                 sub_1419001f0((void *)v16 + 16);
-                sub_144d9c130(v16, 64);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v16, 64);
                 v13 = v13 - 1;
                 v16 = v17;
             } while (v16 != NULL);

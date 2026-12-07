@@ -28,7 +28,7 @@ void sub_140d83090(struct s_140d83150_0 *a1, uint32_t a2)
     uint32_t local_30;
     uint32_t local_2c;
 
-    sub_140200ca0((void *)a1 + 2368,   &v1);
+    ((void (*)(FD_ANYARGS))sub_140200ca0)((void *)a1 + 2368,   &v1);
     local_30 = 0;
     local_34 = 0x3f800000;
     local_38 = 0x3d4ccccd;

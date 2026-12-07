@@ -47,7 +47,7 @@ void sub_1412631d0(struct class_14640f810 *a1, uint64_t a2, uint64_t a3, uint32_
     sub_140881990(a1->f0x10_64, 0x6d6a0d2d, 1, a4);
     sub_140881990(a1->f0x10_64, 0xdfff0cc9, 1, __noarg);
     sub_140881990(a1->f0x10_64, 0x1dfbbb00, 1, __noarg);
-    sub_1454640f0(a1, 3, 1,   &v1);
+    ((int32_t (*)(FD_ANYARGS))sub_1454640f0)(a1, 3, 1,   &v1);
     v2 = a1->f0x538_8;
     v3 = (v1 & 0xffffffffffffff00) | v2;
     v4 = v2 != 2 ? (uint32_t)(((uint64_t)(v2 == 1) << 2) + 2) : 5;
@@ -55,7 +55,7 @@ void sub_1412631d0(struct class_14640f810 *a1, uint64_t a2, uint64_t a3, uint32_
         v5 = 2;
     } else {
         sub_1454640f0(a1, 16, 1);
-        sub_14125e100(a1, 16,   &v6);
+        ((int32_t (*)(FD_ANYARGS))sub_14125e100)(a1, 16,   &v6);
         v3 = (v6 & 0xffffffffffffff00) | a1->f0x538_8;
         v5 = 1;
     }

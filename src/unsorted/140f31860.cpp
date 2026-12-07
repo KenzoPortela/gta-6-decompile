@@ -14,5 +14,5 @@ struct s_140001440_32 *class_1465d7d90::vf1(struct s_14004dc20_0 *a2)
     if (v1 == NULL) {
         return v1;
     }
-    return sub_140f318a0(v1->f0x9c_32, this->f0x10_32);
+    return ((struct s_140001440_32 *)(sub_140f318a0(v1->f0x9c_32, this->f0x10_32)));
 }

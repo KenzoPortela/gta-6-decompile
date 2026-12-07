@@ -63,7 +63,7 @@ void sub_14101c9f0(struct s_14101c9f0_0 *a1, struct s_14101c9f0_1 *a2)
     v4 = sub_141cf43e0(&g_147b95ad8, 0xfa2e90f1);
     v5 = (uint8_t)v3;
     v6 = (uint8_t)v4 == 255 ? v5 : ((int32_t)a2->f0x1e4_32 > 0 ? (uint32_t)(uint8_t)v4 : v5);
-    v7 = sub_144fd22c0((uint8_t)v3);
+    v7 = ((int8_t (*)(FD_ANYARGS))sub_144fd22c0)((uint8_t)v3);
     if ((uint8_t)v6 == 255) {
         v8 = 0xffffffff;
     } else {

@@ -35,7 +35,7 @@ void sub_1411983d0(void *a1)
     *(v256_u *)local_28 = *(v256_u *)((void *)v1 + 104);
     *(v256_u *)local_48 = v6;
     *(v256_u *)local_68 = v7;
-    sub_141198490(v10, v11, v9, v8, __unset(stack_28), __unset(stack_30), __unset(stack_38), __unset(stack_40), __unset(stack_48), __unset(stack_50), __unset(stack_58), __unset(stack_60), __unset(stack_68), __unset(stack_70), __unset(stack_78), __unset(stack_80), v3);
+    ((void (*)(FD_ANYARGS))sub_141198490)(v10, v11, v9, v8, __unset(stack_28), __unset(stack_30), __unset(stack_38), __unset(stack_40), __unset(stack_48), __unset(stack_50), __unset(stack_58), __unset(stack_60), __unset(stack_68), __unset(stack_70), __unset(stack_78), __unset(stack_80), v3);
     return;
 }
 

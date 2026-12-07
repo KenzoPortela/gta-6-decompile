@@ -42,7 +42,7 @@ void class_14633ee60::vf3(struct s_14000a5e0_0 *a2)
         v5 = this->f0xd_8;
         v6 = v1->f0x9c_32;
         if ((uint8_t)sub_1451a3820(v6) == 0) {
-            v7 = (struct s_141500aa0_33 *)sub_140651480(*(uint64_u *)&g_14ab56e30, v1, 34, 0, 1, 5);
+            v7 = (struct s_141500aa0_33 *)sub_140651480(((struct class_1465a8b10 *)(*(uint64_u *)&g_14ab56e30)), v1, 34, 0, 1, 5);
             if (v7 == NULL) {
                 return;
             }
@@ -53,7 +53,7 @@ void class_14633ee60::vf3(struct s_14000a5e0_0 *a2)
             }
             if (v9 != NULL) {
                 *(uint64_u *)v9 = ((uint64_t)v5 << 32) | v3;
-                *(ptr_u *)(v9 + 8) = v1;
+                *(ptr_u *)(((char *)(v9)) + 8) = v1;
             }
             v7->f0x60_64 = (uint64_t)sub_143beb050;
             v7->f0x68_64 = (uint64_t)sub_1408d04c0;

@@ -64,11 +64,11 @@ L_b3:
     if (v7 != 0) {
         v3 = v7 + 16;
         v8 = sub_1450e52e0(v3, 54);
-        if ((uint32_t)sub_144dc06c0((uint32_t)v8, 54)   < 2500) {
+        if ((uint32_t)((int32_t (*)(FD_ANYARGS))sub_144dc06c0)((uint32_t)v8, 54)   < 2500) {
             return 0;
         }
         v9 = sub_1450e52e0(v3, 65);
-        if ((uint32_t)sub_144dc06c0((uint32_t)v9, 65)   < 2500) {
+        if ((uint32_t)((int32_t (*)(FD_ANYARGS))sub_144dc06c0)((uint32_t)v9, 65)   < 2500) {
             return 0;
         }
     }

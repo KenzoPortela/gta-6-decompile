@@ -6,6 +6,6 @@
 
 void *class_14663e7d0::vf27(void *a2)
 {
-    sub_1416450e0(*(uint64_u *)(*(uint64_u *)(*(uint64_u *)(this->f0x28_64 + 152) + 520) + 208), a2);
+    sub_1416450e0(((struct class_14663e220 *)(*(uint64_u *)(*(uint64_u *)(*(uint64_u *)(this->f0x28_64 + 152) + 520) + 208))), a2);
     return a2;
 }

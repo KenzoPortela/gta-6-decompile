@@ -182,7 +182,7 @@ uint64_t sub_14133c000(struct s_14133c000_0 *a1, uint64_t a2)
         v2 = a2 - *(uint64_u *)&g_1498c41b0;
         if (v2 <= 0xffffff) {
             if ((*(uint32_u *)(g_1498c41b8 + (v2 >> 21 << 2)) >> (((uint32_t)v2 >> 16) & 0x1f)) & 1) {
-                return sub_143e20570(a1->f0x1100_64, a1->f0x1108_64, a2, 184);
+                return ((uint64_t (*)(FD_ANYARGS))sub_143e20570)(a1->f0x1100_64, a1->f0x1108_64, a2, 184);
             }
         }
         return sub_14133c0b0((void *)a1 + 256, a2);

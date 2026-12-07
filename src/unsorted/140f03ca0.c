@@ -96,7 +96,7 @@ void sub_140f03dd0(struct s_140f03dd0_0 *a1)
             v9 = v3 + (v5 << 3);
             v10 = v9 + 4;
             if (*(uint32_u *)v10 == 0) goto continue_b18;
-            sub_145f0c450(local_1f0,   &v11);
+            ((struct s_145f0c450_0 * (*)(FD_ANYARGS))sub_145f0c450)(local_1f0,   &v11);
             v12 = *(ptr_u *)&local_298[56];
             v13 = (void *)v12 + v5;
             v14 = *(uint8_t *)(v13 + 470) & 0xf;
@@ -239,7 +239,7 @@ void sub_140f041f0(struct s_140f041f0_0 *a1, struct s_140f041f0_1 *a2, uint64_t 
     v8 = (a2->f0x25_8 & 0xe0) | (v7 & 0x1f);
     a2->f0x25_8 = v8;
     a2->f0x24_8 = v1;
-    sub_140f04880(a1, a2->f0x1c_32, v8);
+    ((void (*)(FD_ANYARGS))sub_140f04880)(a1, a2->f0x1c_32, v8);
     sub_14507bb30(a1->f0x200_16, 0xe4cf49ee, a2);
     a2->f0x8_64 = 8;
     return;
@@ -336,7 +336,7 @@ void sub_140f04290(struct s_140f04290_0 *a1, uint32_t a2, struct s_140f04290_2 *
         *(uint32_u *)&local_fc[31] = 0xffffffff;
         *(uint16_u *)&local_fc[35] = 0;
         *(uint64_u *)&local_fc[40] = 4;
-        sub_144e65ca0(local_8c, 0xffffffff,   &v21);
+        ((int32_t (*)(FD_ANYARGS))sub_144e65ca0)(local_8c, 0xffffffff,   &v21);
         v22 = a5 & 0xf;
         *(uint32_u *)local_fc = (*(uint32_u *)local_fc & 0x3fffff) | 0x1f000000;
         *(uint32_u *)&local_fc[100] = 0;
@@ -358,7 +358,7 @@ void sub_140f04290(struct s_140f04290_0 *a1, uint32_t a2, struct s_140f04290_2 *
         __unknown("unlifted vcvtph2ps",   *(uint32_u *)(v27 + 304),   &v29);
         *(uint32_u *)&local_fc[88] = v29;
         *(uint32_u *)&local_fc[108] = v19->f0x9_32;
-        sub_145367850(&local_168, v19->f0x5_32, v26);
+        ((void (*)(FD_ANYARGS))sub_145367850)(&local_168, v19->f0x5_32, v26);
         v30 = a1->f0x104_32;
         if (v30 != 0) {
             v31 = local_168;

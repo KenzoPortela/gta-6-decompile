@@ -294,7 +294,7 @@ L_b11:
             }
             *(uint32_u *)&local_3a8[208] = 6;
             *(uint64_u *)&local_3a8[216] = 0;
-            sub_144f67c80(local_8f8,   &v47);
+            ((void (*)(FD_ANYARGS))sub_144f67c80)(local_8f8,   &v47);
         }
         v81 = (a1->f0x584_8 & 0xfe) | v49;
         a1->f0x584_8 = v81;

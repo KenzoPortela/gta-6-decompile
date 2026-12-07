@@ -32,7 +32,7 @@ uint64_t sub_141170f50(void *a1, uint64_t a2, uint32_t a3, struct class_14651e2d
         }
     }
     if (a4 == NULL) {
-        v1 = *(ptr_u *)&g_1499ab148;
+        v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_1499ab148));
         v2 = v1->f0x20_64;
         for (;;) {
             if ((uint32_t)v2 == 0x1fffe) break;
@@ -46,7 +46,7 @@ uint64_t sub_141170f50(void *a1, uint64_t a2, uint32_t a3, struct class_14651e2d
                 *(uint32_u *)v8 = *(uint32_u *)v8 | v1->f0x30_32;
                 v9 = (void *)v1->f0x0_64;
                 if (v9 == NULL) break;
-                a4 = v9 + v1->f0x8_32 * (uint32_t)v2;
+                a4 = ((struct class_14651e2d0 *)(((char *)(v9)) + v1->f0x8_32 * (uint32_t)v2));
                 if (v1->f0x18_64 != 0) {
                     sub_14004c030(v1, a4);
                 }
@@ -58,7 +58,7 @@ uint64_t sub_141170f50(void *a1, uint64_t a2, uint32_t a3, struct class_14651e2d
         __trap("bp");
     }
 L_b10:
-    v10 = *(ptr_u *)&g_1499ab148;
+    v10 = ((struct s_14001b020_1 *)(*(ptr_u *)&g_1499ab148));
     *(uint16_u *)(*(uint64_u *)&g_14abbeed8 + ((uint64_t)((a3 & 0x1ffff) * *(uint32_u *)&g_14abbeecc + 4) << 1)) = ((uint64_t)a4 - v10->f0x0_64) / v10->f0x8_32;
     VCALL(a1, 4)(a1, a2, a4);
     return (uint64_t)a4;
@@ -77,8 +77,8 @@ void sub_141171080(struct s_141171080_0 *a1, uint64_t a2, struct s_141171080_2 *
         v2 = (void *)a1->f0x10_64;
         v3 = ((uint64_t)v1 << 4) + (uint64_t)v2;
         do {
-            ((fn_t)*(uint64_u *)(v2 + 8))(*(uint64_u *)v2, a3);
-            v2 = v2 + 16;
+            ((fn_t)*(uint64_u *)(((char *)(v2)) + 8))(*(uint64_u *)v2, a3);
+            v2 = ((char *)(v2)) + 16;
         } while ((uint64_t)v2 != v3);
     }
     return;
@@ -89,8 +89,8 @@ void class_14651e2d0::vf1()
     void *v1;
 
     v1 = (void *)(this->f0x8_64 & 0xfffffffffffffff0);
-    sub_143987b20((void *)this + 32, v1);
-    sub_143b2c490(v1); return;
+    sub_143987b20(((struct s_141089d00_0 *)(((char *)((void *)this)) + 32)), v1);
+    sub_143b2c490(((struct s_1400016d0_33 *)(v1))); return;
 }
 
 void sub_141171100(struct s_141171100_0 *a1, uint64_t a2)
@@ -101,11 +101,11 @@ void sub_141171100(struct s_141171100_0 *a1, uint64_t a2)
     uint32_t v4;
 
     if ((int32_t)a1->f0x4_32 >= 104) {
-        v1 = *(ptr_u *)(a1->f0x8_64 + 824);
+        v1 = ((struct s_14004cba0_33 *)(*(ptr_u *)(a1->f0x8_64 + 824)));
         if (v1 != NULL) {
             v2 = (struct s_144e98dd0_0 *)v1->f0x10_64;
             if (v2 != NULL) {
-                v3 = *(ptr_u *)&g_1499ab148;
+                v3 = ((struct s_14001b020_1 *)(*(ptr_u *)&g_1499ab148));
                 v4 = (a2 - v3->f0x0_64) / v3->f0x8_32;
                 sub_144e98dd0(v2, v4, 1); return;
             }
@@ -118,8 +118,8 @@ struct class_14651e2d0 *class_14651e2d0::ctor()
 {
     struct class_14651e2d0 *self = this;
     self->f0x8_64 = 0;
-    self->vt = (void *)&g_14651e2d0;
-    *(uint128_u *)((void *)self + 16) = 0;
+    self->vt = ((struct class_14651e2d0_vtbl *)((void *)&g_14651e2d0));
+    *(uint128_u *)(((char *)((void *)self)) + 16) = 0;
     ((struct class_1465304f0 *)((struct class_1465304f0 *)&self->f0x20_64))->ctor();
     self->f0x20_64 = (uint64_t)&g_146562c70;
     self->f0x28_64 = (uint64_t)&g_146562c88;
@@ -130,14 +130,14 @@ struct class_14651e2d0 *class_14651e2d0::ctor()
     self->f0x38_64 = (uint64_t)&g_1466dff70;
     self->f0xa7_16 = 0;
     self->f0xa9_8 = 0;
-    *(uint128_u *)((void *)self + 88) = 0;
+    *(uint128_u *)(((char *)((void *)self)) + 88) = 0;
     self->f0x68_32 = 0;
-    *(uint128_u *)((void *)self + 112) = 0;
-    *(uint128_u *)((void *)self + 124) = 0;
-    *(uint128_u *)((void *)self + 143) = 0;
+    *(uint128_u *)(((char *)((void *)self)) + 112) = 0;
+    *(uint128_u *)(((char *)((void *)self)) + 124) = 0;
+    *(uint128_u *)(((char *)((void *)self)) + 143) = 0;
     self->f0x9c_64 = 0;
     self->f0xc7_8 = 0;
-    *(uint128_u *)((void *)self + 176) = 0;
+    *(uint128_u *)(((char *)((void *)self)) + 176) = 0;
     self->f0xc0_32 = 0;
     self->f0xd0_64 = 127;
     self->f0xc8_64 = 0xffffffff00000000;

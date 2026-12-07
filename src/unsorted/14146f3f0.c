@@ -188,7 +188,7 @@ void sub_14146f3f0(struct s_14146f3f0_0 *a1, uint64_t a2, uint64_t a3)
         v20 = 0;
     } else {
         v21 = (((uint64_t)v12 << 1) + 15) & 0xfffffffffffffff0;
-        __chkstk(0);
+        ((void (*)(FD_ANYARGS))__chkstk)(0);
         v20 = v10 - v21;
         v15 = __clobbered_r11;
         v10 = v20;
@@ -600,7 +600,7 @@ void sub_14146f3f0(struct s_14146f3f0_0 *a1, uint64_t a2, uint64_t a3)
     }
 L_141470032:
     v123 = v112 << 1;
-    *(uint32_u *)&local_80[56] = (memset(0, 0, v123) & 0xffffffffffffff00) | (uint8_t)(v112 == 0);
+    *(uint32_u *)&local_80[56] = (((uint64_t)(memset(0, 0, v123))) & 0xffffffffffffff00) | (uint8_t)(v112 == 0);
     v121 = 0;
     v117 = 0;
     v120 = 0;

@@ -89,7 +89,7 @@ void sub_140d29000(struct s_140d29000_0 *a1)
     a1->f0xb34_32 = 0;
     v7 = a1->f0xb38_64;
     if (v7 != 0) {
-        sub_144d9c130(v7, 0);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v7, 0);
     }
     a1->f0xb30_32 = 0;
     a1->f0xb38_64 = 0;

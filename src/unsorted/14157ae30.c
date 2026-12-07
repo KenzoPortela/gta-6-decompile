@@ -32,7 +32,7 @@ void sub_14157ae30(struct s_14157ae30_0 *a1, struct s_14157ae30_1 *a2, void *a3,
         }
         sub_14157afd0(a2, a2, local_358, v1, 0, (uint8_t)v1, 1, 0, 0);
         sub_1451ae770(a1, &local_358[8], *(uint32_u *)&local_358[4], 0);
-        sub_144fac560(VCALL(a2, 31)(a2), 0, (__clobbered_r8 & 0xffffffffffff0000) | 0xffff,   &v3);
+        ((uint64_t (*)(FD_ANYARGS))sub_144fac560)(VCALL(a2, 31)(a2), 0, (__clobbered_r8 & 0xffffffffffff0000) | 0xffff,   &v3);
         a1->f0x488_32 = v3;
     }
     v4 = *(uint128_t *)a3;

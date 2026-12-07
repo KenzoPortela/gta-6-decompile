@@ -39,7 +39,7 @@ void sub_141525140(struct s_141525140_0 *a1, void *a2)
         if (v3 != NULL) {
             if (v3->f0x0_64 == (uint64_t)a2) {
                 if (v2) break;
-                sub_144d9c130(v1, 16); return;
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 16); return;
             }
             v4 = (struct s_141525140_33 *)local_28;
             v1->f0x8_64 = (uint64_t)v3;
@@ -97,7 +97,7 @@ void *sub_1415251f0(struct s_1415251f0_0 *a1, uint64_t a2, void *a3)
         v8 = v2 == v7;
         if ((uint64_t)v2 != (v8 ? (uint64_t)v2 : (uint64_t)v7)) continue;
         if (v2 != NULL) {
-            sub_144d9c130(v2, 16);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v2, 16);
         }
         if (v5) {
             v4 = NULL;
@@ -139,7 +139,7 @@ void sub_1415252c0(struct s_1415252c0_0 *a1, void *a2)
             sub_1415251f0(a1, a2, &local_28);
             return;
         }
-        sub_144d9c130(v1, 16); return;
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 16); return;
     continue_141525354:
         v1 = (struct s_1415252c0_32 *)sub_1415251f0(a1, a2, &local_28);
     } while (v1 != NULL);

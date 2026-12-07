@@ -535,11 +535,11 @@ void sub_1411fc180(struct s_1411fc180_0 *a1, struct s_1411fc180_1 *a2, struct s_
 {
     uint128_t v1, v2, v3;
 
-    sub_144fb8420(a1->f0x0_32, a2->f0x0_32, a3->f0x0_32,   &v1);
+    ((uint128_t (*)(FD_ANYARGS))sub_144fb8420)(a1->f0x0_32, a2->f0x0_32, a3->f0x0_32,   &v1);
     a1->f0x0_32 = v1;
-    sub_144fb8420(a1->f0x4_32, a2->f0x4_32, a3->f0x4_32,   &v2);
+    ((uint128_t (*)(FD_ANYARGS))sub_144fb8420)(a1->f0x4_32, a2->f0x4_32, a3->f0x4_32,   &v2);
     a1->f0x4_32 = v2;
-    sub_144fb8420(a1->f0x8_32, a2->f0x8_32, a3->f0x8_32,   &v3);
+    ((uint128_t (*)(FD_ANYARGS))sub_144fb8420)(a1->f0x8_32, a2->f0x8_32, a3->f0x8_32,   &v3);
     a1->f0x8_32 = v3;
     return;
 }

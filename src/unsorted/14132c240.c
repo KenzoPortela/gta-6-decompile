@@ -597,7 +597,7 @@ void sub_14132c260(struct s_14132c260_0 *a1)
         do {
             *(uint64_u *)local_278 = v173;
             for (; v173 <= 4294967295; v173 = *(uint64_u *)local_278) {
-                if ((uint8_t)sub_140006180((void *)a1 + 136, 1, local_278, 0)   != 0) goto L_b17;
+                if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_140006180)((void *)a1 + 136, 1, local_278, 0)   != 0) goto L_b17;
             }
             v174 = atomic_cas64((uint64_t)&a1->f0x88_64, (uint64_t)v173, (uint64_t)(v173 + -4294967296));
             v175 = v173 == v174;

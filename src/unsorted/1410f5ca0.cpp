@@ -72,20 +72,20 @@ void sub_1410f5ce0(struct s_1410f5ce0_0 *a1, struct s_1410f5ce0_1 *a2, struct s_
                     v12 = v9 >> 7;
                     for (;;) {
                         v13 = v12 & v5;
-                        v14 = v10 + (uint64_t)v13 * 144;
+                        v14 = ((char *)(v10)) + (uint64_t)v13 * 144;
                         v15 = *(uint128_t *)v14;
                         v16 = movemask8x16(v_eq8x16(v15, v_shuffle8x16(v11, v11, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
                         if (v16 != 0) {
                             v17 = (uint16_t)v16;
                             do {
                                 v18 = ctz32(v17);
-                                if (*(uint32_u *)(v14 + ((uint64_t)v18 << 3) + 16) != v6) goto continue_1410f5dc9;
+                                if (*(uint32_u *)(((char *)(v14)) + ((uint64_t)v18 << 3) + 16) != v6) goto continue_1410f5dc9;
                                 v19 = (v13 << 4) | v18;
                                 if (v19 == -1) {
                                     v2 = 0.0f;
                                     goto break_b12;
                                 }
-                                v20 = *(ptr_u *)(v3->f0x28_64 + ((uint64_t)*(uint32_u *)(v10 + (uint64_t)(v19 >> 4) * 144 + ((uint64_t)(v18 & 0xf) << 3) + 20) << 3));
+                                v20 = ((struct s_140004220_32 *)(*(ptr_u *)(v3->f0x28_64 + ((uint64_t)*(uint32_u *)(((char *)(v10)) + (uint64_t)(v19 >> 4) * 144 + ((uint64_t)(v18 & 0xf) << 3) + 20) << 3))));
                                 if (v20 == NULL) {
                                     v2 = 0.0f;
                                     goto break_b12;
@@ -130,7 +130,7 @@ void sub_1410f5ce0(struct s_1410f5ce0_0 *a1, struct s_1410f5ce0_1 *a2, struct s_
                     }
                 }
             }
-            if ((uint8_t)sub_144e8f2f0(v1, &g_149e714b0) != 0) {
+            if ((uint8_t)sub_144e8f2f0(v1, ((struct s_140001830_35 *)(&g_149e714b0))) != 0) {
                 v2 = f32_max_x86(v2, 0.9f);
             }
             if (!v23) {
@@ -140,7 +140,7 @@ void sub_1410f5ce0(struct s_1410f5ce0_0 *a1, struct s_1410f5ce0_1 *a2, struct s_
             }
             v28 = (struct s_140c96c20_0 *)sub_1450da530(v1->f0x9c_32);
             if (v28 != NULL) {
-                if ((uint8_t)sub_140c96c20(v28, a2) != 0) {
+                if ((uint8_t)sub_140c96c20(v28, ((struct s_14002cd70_0 *)(a2))) != 0) {
                     v2 = f32_max_x86(v2, 0.01f);
                     if (v1->f0x30_8 == 2) {
                         v29 = *(uint16_u *)(*(uint64_u *)*(uint64_u *)(v1->f0x20_64 + 248) + 2);

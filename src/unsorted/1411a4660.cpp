@@ -19,10 +19,10 @@ void *sub_1411a4660(struct class_14640af60 *a1, uint32_t a2, uint32_t a3)
     if (a3 == 0) {
         return NULL;
     }
-    if (*(uint8_t *)(((struct class_14640af60 *)(a1))->vf6() + 136) == 0) {
+    if (*(uint8_t *)(((char *)(((struct class_14640af60 *)(a1))->vf6())) + 136) == 0) {
         return NULL;
     }
-    v1 = *(ptr_u *)(((struct class_14640af60 *)(a1))->vf6() + 16);
+    v1 = ((struct s_1400262f0_0 *)(*(ptr_u *)(((char *)(((struct class_14640af60 *)(a1))->vf6())) + 16)));
     v2 = v1->f0x0_32;
     if (v2 == 0) {
         return NULL;

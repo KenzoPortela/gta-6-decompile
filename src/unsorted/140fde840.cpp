@@ -12,14 +12,14 @@ struct class_1461a2120 *class_1461a2120::deleting_dtor()
     uint32_t v1;
 
     ((struct class_14630f3c0 *)((struct class_14630f3c0 *)self))->ctor();
-    self->vt = (void *)&g_1461a2120;
+    self->vt = ((struct class_1461a2120_vtbl *)((void *)&g_1461a2120));
     self->f0x8_64 = (uint64_t)&g_1461a2320;
     self->f0x10_64 = (uint64_t)&g_1461a2330;
     self->f0x18_64 = (uint64_t)&g_1461a2340;
     self->f0x20_64 = (uint64_t)&g_1461a2350;
     self->f0x28_64 = (uint64_t)&g_1461a2360;
-    *(uint128_u *)((void *)self + 360) = 0;
-    sub_14076c100(self, 512);
+    *(uint128_u *)(((char *)((void *)self)) + 360) = 0;
+    sub_14076c100(((struct s_14050c330_0 *)(self)), 512);
     v1 = atomic_or32((uint64_t)&self->f0x148_32, 4);
     return self;
 }

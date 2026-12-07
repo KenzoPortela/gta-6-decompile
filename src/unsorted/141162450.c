@@ -94,7 +94,7 @@ void sub_141162550(struct s_141162550_0 *a1)
             v4 = v4 - 32;
         } while (v4 != 0);
     }
-    sub_144d9c130(v1, 200);
+    ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 200);
     a1->f0x170_64 = 0;
     return;
 }

@@ -624,11 +624,11 @@ int8_t sub_140dbc270(struct s_140dbc270_0 *a1, struct s_140dbc270_1 *a2)
     if (v12 > 6 || !(((uint32_t)98 >> ((uint32_t)v12 & 0x1f)) & 1)) {
         return 0;
     }
-    v13 = (struct s_1454ba180_0 *)sub_14515d910(v10->f0x9c_32, 98);
+    v13 = (struct s_1454ba180_0 *)((void * (*)(FD_ANYARGS))sub_14515d910)(v10->f0x9c_32, 98);
     if (v13 == NULL) {
         v14 = 0;
     } else {
-        v14 = (uint8_t)sub_1454ba180(v13, 98);
+        v14 = (uint8_t)((int32_t (*)(FD_ANYARGS))sub_1454ba180)(v13, 98);
     }
     v15 = a1->f0x15ac_8 != 0;
     v16 = v15 ? v10 : v4;

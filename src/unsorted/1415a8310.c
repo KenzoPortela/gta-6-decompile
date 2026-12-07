@@ -288,7 +288,7 @@ void sub_1415a8780(struct s_1415a8780_0 *a1, uint32_t a2)
             v28 = *(uint32_u *)(v27 + 16);
             v29 = v7 + v26 * 24;
             *(uint32_u *)(v29 + 16) = v28;
-            sub_1415a8990(v29 + 24, v27 + 24, __noarg, v28);
+            ((struct s_1415a8990_0 * (*)(FD_ANYARGS))sub_1415a8990)(v29 + 24, v27 + 24, __noarg, v28);
             v2 = v4;
             v3 = v25;
         } else {
@@ -398,7 +398,7 @@ void sub_1415a8a50(uint32_t a1)
             v23 = v22 + v21 * 24;
             v24 = *(uint32_u *)v13;
             *(uint32_u *)(v23 + 16) = v24;
-            sub_1415a8c60(v23 + 24, v13 + 8, v24, ((uint64_t)v11 & 0xffffffffffffff00) | v20);
+            ((struct s_1415a8c60_0 * (*)(FD_ANYARGS))sub_1415a8c60)(v23 + 24, v13 + 8, v24, ((uint64_t)v11 & 0xffffffffffffff00) | v20);
             v2 = *(ptr_u *)&g_147bc4e48;
             v7 = v2 + v6;
             v25 = *(uint128_t *)v7;

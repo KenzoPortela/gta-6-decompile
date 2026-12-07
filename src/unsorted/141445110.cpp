@@ -13,7 +13,7 @@ void class_14640aac0::vf2(uint32_t a2)
     if (this->f0x98_32 == a2) {
         v1 = this->f0xbc_32;
         this->f0xbc_32 = v1 + 1;
-        *(uint32_u *)((void *)this + ((uint64_t)v1 << 2) + 176) = 0;
+        *(uint32_u *)(((char *)((void *)this)) + ((uint64_t)v1 << 2) + 176) = 0;
         this->f0x98_64 = 0xffffffffffffffff;
         sub_144e71130(this->f0x20_32);
         this->f0x26_16 = 0;
@@ -38,7 +38,7 @@ void class_14640aac0::vf2(uint32_t a2)
     if (this->f0xa0_32 == a2) {
         v6 = this->f0xbc_32;
         this->f0xbc_32 = v6 + 1;
-        *(uint32_u *)((void *)this + ((uint64_t)v6 << 2) + 176) = 1;
+        *(uint32_u *)(((char *)((void *)this)) + ((uint64_t)v6 << 2) + 176) = 1;
         this->f0xa0_64 = 0xffffffffffffffff;
         sub_144e71130(this->f0x50_32);
         this->f0x56_16 = 0;
@@ -65,7 +65,7 @@ void class_14640aac0::vf2(uint32_t a2)
     }
     v11 = this->f0xbc_32;
     this->f0xbc_32 = v11 + 1;
-    *(uint32_u *)((void *)this + ((uint64_t)v11 << 2) + 176) = 2;
+    *(uint32_u *)(((char *)((void *)this)) + ((uint64_t)v11 << 2) + 176) = 2;
     this->f0xa8_64 = 0xffffffffffffffff;
     sub_144e71130(this->f0x80_32);
     this->f0x86_16 = 0;

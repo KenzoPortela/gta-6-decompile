@@ -20,9 +20,9 @@ struct class_1461e0738 *class_1461e0738::ctor(struct s_140032130_34 *a2)
     uint64_t v1;
     uint64_t local_18;
 
-    this->vt = (void *)&g_1461e0738;
+    this->vt = ((struct class_1461e0738_vtbl *)((void *)&g_1461e0738));
     this->sub_14156c230(a2);
-    sub_14156c220(&g_1475e7c18, &local_18, a2->f0x8_16, 128);
+    sub_14156c220(((struct s_14156c240_0 *)(&g_1475e7c18)), &local_18, a2->f0x8_16, 128);
     v1 = local_18;
     this->f0x10_64 = v1;
     if (v1 == 0) {

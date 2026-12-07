@@ -18,7 +18,7 @@ int32_t class_1463b7110::vf1()
     v3 = (uint64_t)v1 << 3;
     v4 = 0;
     do {
-        v5 = *(ptr_u *)(v2 + v4);
+        v5 = *(ptr_u *)(((char *)(v2)) + v4);
         rdi = (rdi & 0xffffffffffffff00) | 1;
         if (v5 == NULL) {
             return rdi;

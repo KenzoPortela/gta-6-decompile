@@ -44,7 +44,7 @@ void sub_141580200(void)
     v13 = v8 + 16;
     do {
         if (v11 == v12) {
-            sub_14576e9e0((v12 > 1 ? v12 >> 1 : 1) + v12, __noarg);
+            ((void (*)(FD_ANYARGS))sub_14576e9e0)((v12 > 1 ? v12 >> 1 : 1) + v12, __noarg);
             v11 = *(uint32_u *)&g_14909999c;
             v12 = *(uint32_u *)&g_149099998;
         }

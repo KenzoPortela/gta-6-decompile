@@ -35,7 +35,7 @@ void sub_141218ee0(struct s_141218ee0_0 *a1)
     v2 = v_sext32to64x2((uint64_t)v_eq32x4(v1 & u128(0x8000000080000, 0x8000000080000), u128(0x8000000080000, 0x8000000080000)));
     sub_141219100(a1, 10);
     sub_141219100(a1, 9);
-    sub_141219100(a1, 1,   &v3);
+    ((void (*)(FD_ANYARGS))sub_141219100)(a1, 1,   &v3);
     if ((~v2 & v_eq32x4(v3, v3) & u128(0x8000000000000000, 0x8000000000000000)) != 0) {
         a1->f0x22_8 = a1->f0x22_8 & 0xfe;
         return;
@@ -46,7 +46,7 @@ void sub_141218ee0(struct s_141218ee0_0 *a1)
         v4 = 0;
         v5 = 0;
     } else {
-        sub_1455db994(0);
+        ((void (*)(FD_ANYARGS))sub_1455db994)(0);
         v6 = *(ptr_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3));
         v4 = *(uint32_u *)&local_40[8] & 0xffe7ffff;
         v5 = v6->f0x8_8 == 0;

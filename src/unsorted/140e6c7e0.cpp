@@ -35,15 +35,15 @@ int32_t sub_140e6c7e0(struct s_140e6c7e0_0 *a1, struct class_1465f9120 *a2, stru
         if ((uint16_t)v3 != 0xffff) {
             v4 = *(ptr_u *)&g_14ab73aa0;
             v5 = (uint64_t)v2 * 0x8ad0;
-            v6 = *(ptr_u *)(v4 + v5 + 0x8ab8);
+            v6 = *(ptr_u *)(((char *)(v4)) + v5 + 0x8ab8);
             if (v6 == NULL) {
                 v7 = NULL;
             } else {
-                v7 = v6 + (uint16_t)v3 * *(uint32_u *)&g_14ab73a88;
+                v7 = ((struct class_1465f7e20 *)(((char *)(v6)) + (uint16_t)v3 * *(uint32_u *)&g_14ab73a88));
                 ((struct class_1465f7e20 *)(v7))->ctor();
                 v4 = *(ptr_u *)&g_14ab73aa0;
             }
-            sub_1450c1500(v4 + v5, (uint16_t)v3, 1);
+            sub_1450c1500(((struct s_1450c1500_0 *)(((char *)(v4)) + v5)), (uint16_t)v3, 1);
             sub_144dde7b0(local_3c);
             if (v7 == NULL) {
                 return 14;
@@ -68,7 +68,7 @@ int32_t sub_140e6c7e0(struct s_140e6c7e0_0 *a1, struct class_1465f9120 *a2, stru
             if (v14 == 0xffff) {
                 v15 = 1.0f;
             } else {
-                v16 = *(ptr_u *)&g_149f148e0;
+                v16 = ((struct class_14618dfd0 *)(*(ptr_u *)&g_149f148e0));
                 v17 = v16->f0x18_32;
                 v18 = v14;
                 v15 = 1.0f;
@@ -77,9 +77,9 @@ int32_t sub_140e6c7e0(struct s_140e6c7e0_0 *a1, struct class_1465f9120 *a2, stru
                     if ((int32_t)v19 >= v17 || !((*(uint32_u *)(v16->f0x40_64 + ((uint64_t)(v19 >> 5) << 2)) >> ((uint32_t)v18 & 0x1f)) & 1)) break;
                     v20 = (void *)v16->f0x10_64;
                     if (v20 == NULL) break;
-                    v21 = v20 + (int16_t)v18 * v16->f0x28_64;
-                    v15 = v15 * *(float_u *)(v21 + 4);
-                    v22 = *(uint16_u *)(v21 + 264);
+                    v21 = ((char *)(v20)) + (int16_t)v18 * v16->f0x28_64;
+                    v15 = v15 * *(float_u *)(((char *)(v21)) + 4);
+                    v22 = *(uint16_u *)(((char *)(v21)) + 264);
                     v18 = v22;
                 } while (v18 != 0xffff);
                 if (v15 == 0.0f) {

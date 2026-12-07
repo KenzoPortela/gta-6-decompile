@@ -9,7 +9,7 @@
 
 uint64_t class_146504820::vf3(uint64_t a2, struct s_1400016d0_33 *a3)
 {
-    return sub_140f21960(a2, (void *)this + 16, a3);
+    return sub_140f21960(a2, ((struct s_14404a430_0 *)(((char *)((void *)this)) + 16)), a3);
 }
 
 uint64_t sub_140f21960(uint64_t a1, struct s_14404a430_0 *a2, struct s_140f21960_2 *a3)

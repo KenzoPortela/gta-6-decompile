@@ -17,7 +17,7 @@ void *class_14620c0a0::vf57()
     if (v2 == 0x1ffff) {
         return NULL;
     }
-    v3 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v1 >> 17) & 0x1f) << 3));
+    v3 = ((struct s_140001440_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v1 >> 17) & 0x1f) << 3))));
     if (v3 == NULL) {
         return NULL;
     }
@@ -33,10 +33,10 @@ void *class_14620c0a0::vf57()
     if (v6 == NULL) {
         return NULL;
     }
-    v7 = v6 + (uint32_t)v2 * v3->f0x8_32;
-    if (*(uint8_t *)(v7 + 48) != 2) {
+    v7 = ((char *)(v6)) + (uint32_t)v2 * v3->f0x8_32;
+    if (*(uint8_t *)(((char *)(v7)) + 48) != 2) {
         return v7;
     }
-    v8 = sub_144eb3750(*(uint32_u *)(v7 + 156));
+    v8 = sub_144eb3750(*(uint32_u *)(((char *)(v7)) + 156));
     return (void *)(v8 == 0 ? (uint64_t)v7 : v8);
 }

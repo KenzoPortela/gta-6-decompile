@@ -86,9 +86,9 @@ L_b2:
     if ((v3 & 2) != 0) {
         a1->f0x0_8 = v3 & 0xfd;
         if (a2->f0x4c0_8 == 0) {
-            sub_1406d35c0((void *)a1 + 24,   &v5);
+            ((void (*)(FD_ANYARGS))sub_1406d35c0)((void *)a1 + 24,   &v5);
         } else {
-            sub_1404501d0((void *)a1 + 24, (void *)a2 + 1236,   &v5);
+            ((struct s_1404501d0_0 * (*)(FD_ANYARGS))sub_1404501d0)((void *)a1 + 24, (void *)a2 + 1236,   &v5);
         }
     }
     v14 = a1->f0x0_8;

@@ -25,7 +25,7 @@ void class_1465c0f60::sub_1411009e0(uint64_t a2)
         v4 = 0;
         v5 = 0;
         for (;;) {
-            v6 = *(ptr_u *)(v2 + v4);
+            v6 = ((struct s_1411009e0_32 *)(*(ptr_u *)(((char *)(v2)) + v4)));
             sub_1442049d0(v6, a2);
             if (v6->f0x188_8 == 1) {
                 v7 = v6->f0x78_f32;
@@ -113,31 +113,31 @@ void class_1465c0f60::sub_141100e90()
     v2 = (uint32_t)v1;
     for (;;) {
         v3 = v2 << 3;
-        v4 = *(ptr_u *)(this->f0x40_64 + v3);
+        v4 = ((struct s_141100e90_32 *)(*(ptr_u *)(this->f0x40_64 + v3)));
         if (v4->f0x189_8 == 1 && 1e-6f > v4->f0x78_f32) {
             v5 = this->f0xc_32;
             if (v5 != 0) {
                 v6 = (void *)this->f0x10_64;
                 v7 = v4->f0x0_64;
                 v8 = (uint64_t)v5 << 3;
-                v9 = v6 + v8;
+                v9 = ((char *)(v6)) + v8;
                 for (;;) {
-                    v10 = v6 + 8;
+                    v10 = ((char *)(v6)) + 8;
                     if (*(uint64_u *)v6 == v7) break;
                     if (v8 == 8) goto L_b6;
                     v6 = v10;
                     v8 = v8 - 8;
                 }
-                memmove(v6, v10, v9 - (uint64_t)v10);
+                memmove(v6, v10, ((uint64_t)(((char *)(v9)) - (uint64_t)v10)));
                 this->f0xc_32 = this->f0xc_32 - 1;
             }
         L_b6:
-            sub_1442048f0(v4);
-            sub_144d9c130(v4, 144);
+            sub_1442048f0(((struct s_1442048f0_0 *)(v4)));
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v4, 144);
             v11 = (void *)this->f0x40_64;
-            v12 = v11 + v3;
-            v13 = v12 + 8;
-            memmove(v12, v13, v11 + ((uint64_t)this->f0x3c_32 << 3) - (uint64_t)v13);
+            v12 = ((char *)(v11)) + v3;
+            v13 = ((char *)(v12)) + 8;
+            memmove(v12, v13, ((uint64_t)(((char *)(v11)) + ((uint64_t)this->f0x3c_32 << 3) - (uint64_t)v13)));
             this->f0x3c_32 = this->f0x3c_32 - 1;
         }
         v14 = v2 - 1;

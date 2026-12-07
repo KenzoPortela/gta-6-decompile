@@ -44,7 +44,7 @@ uint64_t sub_14152d600(uint32_t a1, struct s_1407e5920_0 *a2)
     v1 = a1 == 0;
     v2 = (void *)a2 + 12;
     sub_1407e5920(a2, a1 != 0);
-    return sub_1407e5920(v2, v1);
+    return ((uint64_t (*)(FD_ANYARGS))sub_1407e5920)(v2, v1);
 }
 
 int8_t sub_14152d640(uint32_t a1)

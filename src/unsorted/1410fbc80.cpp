@@ -46,7 +46,7 @@ void sub_1410fbc80(void *a1, struct s_1410fbc80_1 *a2, struct s_1410fbc80_2 *a3)
     local_30 = rdi;
     local_38 = rbx;
     v1 = a2->f0xc_32;
-    v2 = *(ptr_u *)(sub_144f70230(a3->f0x108_64, *(uint64_u *)(a3->f0x2f8_64 + 8), v1) + 24);
+    v2 = ((struct s_140040120_33 *)(*(ptr_u *)(((char *)(sub_144f70230(((void *)(a3->f0x108_64)), ((void *)(*(uint64_u *)(a3->f0x2f8_64 + 8))), v1))) + 24)));
     v3 = a2->f0x8_16;
     if (v3 == 0) {
         v4 = (uint64_t)local_a8;
@@ -60,7 +60,7 @@ void sub_1410fbc80(void *a1, struct s_1410fbc80_1 *a2, struct s_1410fbc80_2 *a3)
         v6 = v3;
     }
     v8 = v4 - 32;
-    sub_1410fbda0(v2->f0x0_64, v2->f0x8_16, v5, v6);
+    sub_1410fbda0(((void *)(v2->f0x0_64)), v2->f0x8_16, ((void *)(v5)), v6);
     ((struct class_1465a1bc0 *)((struct class_1465a1bc0 *)local_a8))->ctor_8(a3, v1, 0x7fffffff);
     ((struct class_1465a1bc0 *)((struct class_1465a1bc0 *)local_80))->ctor_10(a3, a2->f0xc_32);
     v9 = *(uint64_u *)&local_80[16];
@@ -70,7 +70,7 @@ void sub_1410fbc80(void *a1, struct s_1410fbc80_1 *a2, struct s_1410fbc80_2 *a3)
     *(uint64_u *)v8 = v9;
     *(ptr_u *)(v4 - 16) = local_58;
     *(ptr_u *)(v4 - 8) = &local_48;
-    sub_1454f7120(v11, v5, v10, 1.0f, __unset(stack_28), __unset(stack_30), __unset(stack_38), __unset(stack_40));
-    *(uint128_t *)(a1 + 48) = local_48;
+    sub_1454f7120(v11, ((void *)(v5)), v10, 1.0f, __unset(stack_28), __unset(stack_30), __unset(stack_38), __unset(stack_40));
+    *(uint128_t *)(((char *)(a1)) + 48) = local_48;
     return;
 }

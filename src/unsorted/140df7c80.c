@@ -55,7 +55,7 @@ uint64_t sub_140df7c80(struct s_140df7c80_0 *a1)
         }
     }
     *(uint128_t *)v5 = v4;
-    v7 = sub_144edcc50(v5, v6, 1);
+    v7 = ((uint64_t (*)(FD_ANYARGS))sub_144edcc50)(v5, v6, 1);
     return v7;
 }
 

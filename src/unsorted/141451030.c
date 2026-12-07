@@ -240,7 +240,7 @@ void sub_141451400(struct s_141451400_0 *a1)
             if (!((*(uint32_u *)(*(uint64_u *)(g_14ab75fb0 + ((uint32_t)v18 << 4)) + ((uint64_t)(v20 >> 5) << 2)) >> (v20 & 0x1f)) & 1)) goto L_b37;
         }
         local_a8 = *(uint128_t *)local_f8;
-        sub_144e75ec0(&local_a8, 0,   &v21);
+        ((uint64_t (*)(FD_ANYARGS))sub_144e75ec0)(&local_a8, 0,   &v21);
         v22 = *(float_u *)&g_14a9b0580;
         if (!(as_f32((uint32_t)v21) > v22 * v22)) {
             v23 = a1->f0x3c_f32;

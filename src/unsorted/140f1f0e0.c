@@ -77,7 +77,7 @@ int8_t sub_140f1f210(void *a1)
     uint32_t v1, v3;
     uint8_t v2;
 
-    v1 = (uint32_t)sub_140f1f240(__noarg);
+    v1 = (uint32_t)((uint64_t (*)(FD_ANYARGS))sub_140f1f240)(__noarg);
     if (v1 == 0) {
         v2 = 0;
     } else {

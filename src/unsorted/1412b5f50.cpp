@@ -26,7 +26,7 @@ uint64_t class_1465bffb0::vf8()
             this->sub_1412b6000();
             v3 = this->vt->vf2(this);
             if ((uint32_t)v3 == 2) {
-                return sub_141484dd0(this);
+                return sub_141484dd0(((struct s_140007f80_0 *)(this)));
             }
         }
     } else if ((uint32_t)v3 != 2) {
@@ -89,7 +89,7 @@ void class_1465bffb0::sub_1412b6000()
     if (v2 != 1) {
         return;
     }
-    if ((uint8_t)sub_145014060(this->f0x58_64 + 472, 33, (void *)this + 96) != 0) {
+    if ((uint8_t)sub_145014060(((struct s_1400095e0_32 *)(this->f0x58_64 + 472)), 33, ((char *)((void *)this)) + 96) != 0) {
         return;
     }
     this->f0x30_32 = 2;

@@ -41,7 +41,7 @@ void sub_1415ca430(struct s_1415ca430_0 *a1, void *a2, uint64_t a3, uint64_t a4,
         return;
     }
     if (*(uint8_t *)(v8 + 97) == 0) {
-        sub_140b962f0(a1->f0x10_64,   &v11);
+        ((struct s_140b962f0_16 * (*)(FD_ANYARGS))sub_140b962f0)(a1->f0x10_64,   &v11);
         v12 = (struct s_1415ca430_32 *)a1->f0x950_64;
         v13 = v_fsub32x4(*(uint128_t *)(v8 + 112), *(uint128_u *)v1);
         v14 = f32_fma(as_f32((uint32_t)v11), 2.0f, v12->f0x1d0_f32);

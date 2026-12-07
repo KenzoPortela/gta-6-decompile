@@ -493,18 +493,18 @@ void sub_14141f930(void)
                             *(uint32_u *)&local_64[32] = (uint32_t)(v27 >> 64);
                             v29 = *(ptr_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3));
                             if (v29->f0x8_8 == 0) {
-                                sub_1455db994(  &v29);
+                                ((void (*)(FD_ANYARGS))sub_1455db994)(  &v29);
                             }
                             v30 = *(uint16_u *)&g_149833c02;
                             if (v30 != 0) {
                                 v31 = *(ptr_u *)v1;
                                 v32 = (uint32_t)v30 >> 2;
-                                sub_144d9dcb0(v31, v30, sub_144e51990(v31, v30, local_64, 36, 36, 0),   &v29);
+                                ((void (*)(FD_ANYARGS))sub_144d9dcb0)(v31, v30, sub_144e51990(v31, v30, local_64, 36, 36, 0),   &v29);
                                 *(uint16_u *)((void *)v31 + (v32 << 1) + 0x6200) = 0;
                             }
                             v33 = (struct s_14141f930_54 *)v13->f0x18_64;
                             if ((*(uint8_t *)local_b0 & 1) == 0) {
-                                sub_1455648b0(  &v29);
+                                ((void (*)(FD_ANYARGS))sub_1455648b0)(  &v29);
                             }
                             *(uint64_u *)local_b0 = ((uint64_t)v29 & 0xffffffffffffff00) | 1;
                             goto L_b82;

@@ -127,8 +127,8 @@ void sub_1412e8c30(struct s_1412e8c30_0 *a1, uint64_t a2, struct s_1412e8c30_2 *
             v32 = (struct s_1412e8c30_36 *)sub_144ecfea0(v31);
             v33 = v32->f0x10_32;
             local_a8 = *(uint128_t *)v32;
-            sub_144edcc50(&local_a8, v33, 1,   &v34);
-            sub_140070620(v31,   &v35);
+            ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_a8, v33, 1,   &v34);
+            ((uint128_t (*)(FD_ANYARGS))sub_140070620)(v31,   &v35);
             v36 = as_f32((uint32_t)v35) - as_f32((uint32_t)v34);
             v37 = as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= v36), 0x40490fdb, u128(0xc0490fdbc0490fdb, 0xc0490fdbc0490fdb)));
             v38 = fmodf(v37 + v36, 6.2831855f);

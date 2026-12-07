@@ -14,7 +14,7 @@ void sub_140d6a070(struct class_1463069d0 *a1, struct s_140d6a070_1 *a2, struct 
 {
     uint8_t local_58[48];
 
-    sub_140a88110(a1, a2->f0x0_64, a2->f0x8_64, local_58);
+    sub_140a88110(a1, ((void *)(a2->f0x0_64)), ((struct class_1466d0d20 *)(a2->f0x8_64)), local_58);
     if ((v_fcmp_olt32x4(0, *(uint128_u *)&local_58[32]) & u128(0x8000000080000000, 0x8000000080000000)) != 0) {
         sub_141841a10(a1, a2, a3, local_58);
     }

@@ -152,7 +152,7 @@ void sub_1413d4180(struct s_1413d4670_0 *a1, struct s_1413d4180_1 *a2)
                 *(v256_u *)&local_218[352] = v33;
                 *(v256_u *)&local_218[364] = v34;
                 *(v256_u *)&local_218[320] = v38;
-                sub_145072400(local_88, local_2c8, (uint8_t)v31, v30);
+                ((struct s_145072400_0 * (*)(FD_ANYARGS))sub_145072400)(local_88, local_2c8, (uint8_t)v31, v30);
                 *(uint32_u *)&local_88[64] = *(uint32_u *)&local_2c8[64];
                 v39 = (struct s_1413d4180_33 *)sub_142ff2f20(v19, 0x5c1749c6, local_4f8, local_278);
                 if (v39 != NULL) {

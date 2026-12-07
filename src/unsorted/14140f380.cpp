@@ -30,7 +30,7 @@ void *sub_14140f3c0(uint32_t a1)
 
     v1 = (struct s_14140f3c0_32 *)sub_144f99170(a1);
     if (v1 != NULL) {
-        return sub_144fb7680(v1->f0x8_64, v1->f0x19d4_8);
+        return ((void *)(sub_144fb7680(v1->f0x8_64, v1->f0x19d4_8)));
     }
     v2 = (struct s_14140f3c0_33 *)sub_144fa1860(a1);
     v3 = v2 == NULL;

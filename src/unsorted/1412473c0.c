@@ -298,7 +298,7 @@ void sub_141247920(struct s_141247920_0 *a1, uint32_t a2)
             v28 = v7 + (uint64_t)v26 * 24;
             v29 = v7 + v27 * 24;
             *(uint32_u *)(v29 + 16) = *(uint32_u *)(v28 + 16);
-            sub_140af4480(v29 + 24, v28 + 24, __noarg, 0xffffffff);
+            ((struct s_140af4480_0 * (*)(FD_ANYARGS))sub_140af4480)(v29 + 24, v28 + 24, __noarg, 0xffffffff);
             v2 = v4;
             v3 = v26;
         } else {

@@ -325,17 +325,17 @@ L_b46:
     v106 = *(uint8_t *)v105;
     v107 = (struct s_140fd2100_42 *)sub_144db7a10(v104->f0x9c_32);
     if (v107 == NULL) {
-        sub_144fae500(v107, local_88,   &v108);
+        ((void (*)(FD_ANYARGS))sub_144fae500)(v107, local_88,   &v108);
         v109 = local_a1;
     } else if (v106 == 0) {
-        sub_144fae500(v107, local_88,   &v108);
+        ((void (*)(FD_ANYARGS))sub_144fae500)(v107, local_88,   &v108);
         v109 = local_a1;
     } else {
         v110 = v107->f0x214_16;
         v111 = (uint64_t)v110 & 0xff;
         if (v111 != 255) {
             if ((*(uint64_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + ((uint64_t)((uint32_t)v111 >> 6) << 3) + 5016) >> ((uint64_t)v110 & 0x3f)) & 1) {
-                sub_144fae500(v107, local_88,   &v108);
+                ((void (*)(FD_ANYARGS))sub_144fae500)(v107, local_88,   &v108);
                 v109 = local_a1;
                 goto L_b95;
             }

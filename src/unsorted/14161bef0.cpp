@@ -8,7 +8,7 @@ struct class_1466ffbe0 *sub_14161bef0(uint64_t a1, void *a2)
 {
     struct class_1466ffbe0 *v1;
 
-    v1 = *(ptr_u *)a2;
+    v1 = ((struct class_1466ffbe0 *)(*(ptr_u *)a2));
     ((struct class_1466ffbe0 *)(v1))->ctor(a1);
     v1->f0x10_8 = v1->f0x10_8 | 2;
     *(uint64_u *)a2 = *(uint64_u *)a2 + 160;
@@ -17,8 +17,8 @@ struct class_1466ffbe0 *sub_14161bef0(uint64_t a1, void *a2)
 
 struct class_1466ffbe0 *class_1466ffbe0::ctor(uint64_t a2)
 {
-    ((struct class_1463cd890 *)((struct class_1463cd890 *)this))->ctor(a2);
-    this->vt = (void *)&g_1466ffbe0;
+    ((struct class_1463cd890 *)((struct class_1463cd890 *)this))->ctor(((void *)(a2)));
+    this->vt = ((struct class_1466ffbe0_vtbl *)((void *)&g_1466ffbe0));
     this->f0x98_64 = 0;
     return this;
 }

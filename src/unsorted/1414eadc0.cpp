@@ -7,10 +7,10 @@
 
 struct class_1463a2290 *class_1463a2290::ctor()
 {
-    this->vt = (void *)&g_1463a2290;
+    this->vt = ((struct class_1463a2290_vtbl *)((void *)&g_1463a2290));
     this->f0x8_16 = 0;
-    *(uint64_u *)((void *)this + 12) = 0xffffffffffffffff;
-    *(uint64_u *)((void *)this + 20) = 0;
+    *(uint64_u *)(((char *)((void *)this)) + 12) = 0xffffffffffffffff;
+    *(uint64_u *)(((char *)((void *)this)) + 20) = 0;
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();
     }

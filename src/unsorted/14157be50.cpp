@@ -43,7 +43,7 @@ void class_1465bca70::vf2()
         v10 = (uint64_t)v8 << 3;
         v11 = 0;
         do {
-            v12 = *(ptr_u *)(v9 + v11);
+            v12 = *(ptr_u *)(((char *)(v9)) + v11);
             VCALL(v12, 1)(v12);
             v11 = v11 + 8;
         } while (v10 != v11);
@@ -61,6 +61,6 @@ void class_1465bca70::sub_14157bf30()
     *(ptr_u *)&local_20[16] = (void *)sub_1401167b0;
     local_28 = (uint64_t)this;
     *(ptr_u *)&local_20[24] = (void *)sub_140004380;
-    this->sub_140ecc5b0(local_20);
+    this->sub_140ecc5b0(((struct s_140007b80_0 *)(local_20)));
     return;
 }

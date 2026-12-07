@@ -54,7 +54,7 @@ uint64_t class_14659dbc0::vf3(struct s_140080e00_33 *a2, struct s_140026960_0 *a
             v13 = 0;
             v14 = 0;
             do {
-                v15 = v6 + v13;
+                v15 = ((char *)(v6)) + v13;
                 v13 = v13 + 32;
                 v16 = v_shuffle64x4(zext256_64(v14), zext256_64(v14), 0, 0, 0, 0);
                 v17 = concat256_128(v_truncsats32to16x8(v_eq64x4(concat256_128(v_shuffle64x2((uint128_t)((uint64_t)v15 + 24), (uint128_t)((uint64_t)v15 + 28), 0, 2), v_shuffle64x2((uint128_t)((uint64_t)v15 + 16), (uint128_t)((uint64_t)v15 + 20), 0, 2)), v256(0, 0, 0, 0))), v_truncsats32to16x8(v_eq64x4(concat256_128(v_shuffle64x2((uint128_t)((uint64_t)v15 + 8), (uint128_t)((uint64_t)v15 + 12), 0, 2), v_shuffle64x2((uint128_t)(uint64_t)v15, (uint128_t)((uint64_t)v15 + 4), 0, 2)), v256(0, 0, 0, 0))));
@@ -76,13 +76,13 @@ uint64_t class_14659dbc0::vf3(struct s_140080e00_33 *a2, struct s_140026960_0 *a
             v24 = (uint32_t)v4 << 2;
             v25 = 0;
             do {
-                *(uint32_u *)(v6 + v25) = *(uint32_u *)(v23 + v25);
+                *(uint32_u *)(((char *)(v6)) + v25) = *(uint32_u *)(((char *)(v23)) + v25);
                 v25 = v25 + 4;
             } while (v24 != v25);
         }
     }
 L_b10:
-    v26 = (struct s_1414902f0_32 *)sub_144e8f430(a3->f0x20_64 + 16, *(uint32_u *)&g_14999e85c);
+    v26 = (struct s_1414902f0_32 *)sub_144e8f430(((void *)(a3->f0x20_64 + 16)), *(uint32_u *)&g_14999e85c);
     if (v26 == NULL) {
         return (uint64_t)v26;
     }
@@ -95,7 +95,7 @@ L_b10:
         v29 = (uint32_t)v27 << 2;
         v30 = 0;
         do {
-            v31 = v28 + v30;
+            v31 = ((char *)(v28)) + v30;
             if (*(uint32_u *)v31 == 0) {
                 *(uint32_u *)v31 = *(uint32_u *)(v26->f0x30_64 + 16);
             }
@@ -105,7 +105,7 @@ L_b10:
     v32 = (void *)sub_144e3bfa0(a3);
     v26 = (struct s_1414902f0_32 *)sub_144e8f490(v32, *(uint32_u *)&g_14999af8c);
     if ((uint8_t)(uint64_t)v26 == 0) {
-        return sub_141490600(a3);
+        return ((uint64_t)(sub_141490600(a3)));
     }
     return (uint64_t)v26;
 }

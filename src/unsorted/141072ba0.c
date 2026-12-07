@@ -174,7 +174,7 @@ struct s_141072fb0_16 *sub_141072fb0(struct s_141072fb0_0 *a1, uint32_t a2, stru
 
     v1 = a6;
     v2 = a5;
-    v3 = (struct s_141072fb0_16 *)sub_140aa0b20(a1, 104, a1->f0x0_8,   &v4);
+    v3 = (struct s_141072fb0_16 *)((uint64_t (*)(FD_ANYARGS))sub_140aa0b20)(a1, 104, a1->f0x0_8,   &v4);
     if (v3 != NULL) {
         *(uint128_u *)v3 = v_eq32x4(v4, v4);
         v3->f0x10_32 = 13;

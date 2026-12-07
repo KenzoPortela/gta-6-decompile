@@ -26,7 +26,7 @@ struct class_146354460 *class_146354460::vf0(uint32_t a2)
     if (a2 == 0) {
         return this;
     }
-    v1 = *(ptr_u *)&g_149977318;
+    v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_149977318));
     v2 = ((uint64_t)this - v1->f0x0_64) / v1->f0x8_32;
     v3 = (*(uint32_u *)(v1->f0x28_64 + ((uint64_t)v2 << 2)) & 0xfffe0000) | v2;
     v4 = v3 < 0xfffe0000 ? v3 + 0x20000 : (v2 & 0x1ffff) | 0x20000;
@@ -52,7 +52,7 @@ struct class_146354460 *class_146354460::vf0(uint32_t a2)
 
 void class_146354460::ctor()
 {
-    this->vt = (void *)&g_146354460;
+    this->vt = ((struct class_146354460_vtbl *)((void *)&g_146354460));
     ((struct class_1465374c0 *)((struct class_1465374c0 *)((uint64_t)this + 992)))->dtor();
     ((struct class_146354240 *)((struct class_146354240 *)this))->ctor(); return;
 }
@@ -61,13 +61,13 @@ void class_146354240::ctor()
 {
     uint64_t v1;
 
-    this->vt = (void *)&g_146354240;
+    this->vt = ((struct class_146354240_vtbl *)((void *)&g_146354240));
     v1 = this->f0x3c8_64;
     if (v1 != 0) {
-        sub_142001cb0(*(uint64_u *)&g_148008c40, v1);
+        sub_142001cb0(((struct s_14000bb80_33 *)(*(uint64_u *)&g_148008c40)), v1);
         this->f0x3c8_64 = 0;
     }
-    sub_142d14600(*(uint64_u *)&g_149977310, this);
+    sub_142d14600(((struct s_1400095e0_32 *)(*(uint64_u *)&g_149977310)), this);
     this->f0x358_64 = 100;
     this->f0x30_64 = 100;
     return;
@@ -77,7 +77,7 @@ void class_1465374c0::dtor()
 {
     struct class_146537470 *v1;
 
-    this->vt = (void *)&g_1465374c0;
+    this->vt = ((struct class_1465374c0_vtbl *)((void *)&g_1465374c0));
     v1 = (struct class_146537470 *)this->f0xfa8_64;
     if (v1 != NULL) {
         v1->vt->vf0_deleting_dtor(v1, 1);
@@ -108,7 +108,7 @@ void class_1465374c0::dtor()
 
 void class_146537430::dtor()
 {
-    this->vt = (void *)&g_146537430;
+    this->vt = ((struct class_146537430_vtbl *)((void *)&g_146537430));
     sub_1410bc800(this); return;
 }
 
@@ -128,11 +128,11 @@ void class_146537530::dtor()
 {
     uint64_t v1;
 
-    this->vt = (void *)&g_146537530;
+    this->vt = ((struct class_146537530_vtbl *)((void *)&g_146537530));
     this->sub_1410bc880();
     v1 = this->f0x18_64;
     if (v1 == 0) {
         return;
     }
-    sub_144d9c130(v1, 16); return;
+    ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 16); return;
 }

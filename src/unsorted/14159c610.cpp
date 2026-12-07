@@ -34,5 +34,5 @@ uint64_t sub_14159c650(struct s_1440ab850_0 *a1, uint32_t a2)
     *(uint32_u *)&local_30[8] = a2;
     local_34 = a2;
     *(ptr_u *)&local_20[24] = (void *)sub_140004380;
-    return sub_14016cf50(a1, 0xaef3733c, &local_34, sub_144348e90, local_20, 0x53a83bf, 0x53a83bf);
+    return sub_14016cf50(a1, 0xaef3733c, ((uint64_t)(&local_34)), ((uint64_t)(sub_144348e90)), ((uint64_t)(local_20)), 0x53a83bf, 0x53a83bf);
 }

@@ -77,7 +77,7 @@ int32_t class_14665f830::vf32(uint32_t a2, struct s_140003340_34 *a3, void *a4)
             if (v15 >= 1) {
                 v16 = 0;
                 do {
-                    if ((uint32_t)*(uint16_u *)((void *)v13 + (v16 << 2) + 850) << 16 == 0x820000) {
+                    if ((uint32_t)*(uint16_u *)(((char *)((void *)v13)) + (v16 << 2) + 850) << 16 == 0x820000) {
                         return v2;
                     }
                     v16 = v16 + 1;
@@ -89,7 +89,7 @@ int32_t class_14665f830::vf32(uint32_t a2, struct s_140003340_34 *a3, void *a4)
             if (v17 >= 1) {
                 v18 = 0;
                 do {
-                    if ((uint32_t)*(uint16_u *)((void *)v13 + (v18 << 2) + 850) << 16 == 0x720000) {
+                    if ((uint32_t)*(uint16_u *)(((char *)((void *)v13)) + (v18 << 2) + 850) << 16 == 0x720000) {
                         return v2;
                     }
                     v18 = v18 + 1;

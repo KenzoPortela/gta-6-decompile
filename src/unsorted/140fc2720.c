@@ -37,7 +37,7 @@ void sub_140fc2720(struct s_140fc2720_0 *a1)
                     if (v8 != NULL) {
                         v8->f0x1608_64 = 123;
                         sub_1404b6840(v8);
-                        sub_144d9c130(v8, 48);
+                        ((void (*)(FD_ANYARGS))sub_144d9c130)(v8, 48);
                     }
                 continue_b10:
                     v5 = v5 + 8;
@@ -51,7 +51,7 @@ void sub_140fc2720(struct s_140fc2720_0 *a1)
             if (v11 != NULL) {
                 v11->f0x1608_64 = 123;
                 sub_1404b6840(v11);
-                sub_144d9c130(v11, 48);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v11, 48);
             }
         } else {
             v1 = v1 + 8;

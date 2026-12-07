@@ -29,7 +29,7 @@ int32_t class_1463b57f0::vf36(uint64_t a2)
             v1 = (struct s_1412ea370_32 *)this->f0x28_64;
         }
         if (v1 != NULL && v1->f0x30_8 == 3) {
-            if ((uint8_t)sub_1412ea570(this, v1) != 0) {
+            if ((uint8_t)sub_1412ea570(((struct class_1463b5c60 *)(this)), v1) != 0) {
                 return 0;
             }
         }
@@ -42,7 +42,7 @@ int32_t class_1463b57f0::vf36(uint64_t a2)
     if ((uint8_t)v3 == 0) {
         return (v3 & 0xffffffffffffff00) | (this->f0x10_8 & 1);
     }
-    v4 = (struct s_1412ea370_33 *)sub_14134d010(this->f0x2298_64);
+    v4 = (struct s_1412ea370_33 *)sub_14134d010(((void *)(this->f0x2298_64)));
     if (v4 != NULL) {
         if ((v4->f0x14d_8 & 8) != 0) {
             v5 = (struct s_1412ea370_34 *)v4->f0x200_64;

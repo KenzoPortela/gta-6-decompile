@@ -230,7 +230,7 @@ void sub_1410862f0(struct s_1410862f0_0 *a1, uint64_t a2, uint32_t a3, void *a4,
         *(uint64_u *)local_178 = 0x3f0000003f000000;
         *(uint64_u *)&local_178[8] = 0x3f0000003f000000;
         local_c8 = *(uint128_t *)v13;
-        sub_1454f1de0(local_158, &local_c8, local_178, local_b8, 10,   &v14);
+        ((void (*)(FD_ANYARGS))sub_1454f1de0)(local_158, &local_c8, local_178, local_b8, 10,   &v14);
         if (1e-6f >= as_f32((uint32_t)v14)) {
             *(uint32_u *)a8 = v9;
             *(uint128_t *)a9 = *(uint128_t *)local_178;
@@ -289,7 +289,7 @@ void sub_1410862f0(struct s_1410862f0_0 *a1, uint64_t a2, uint32_t a3, void *a4,
         *(uint64_u *)&local_178[8] = 0x3f0000003f000000;
         *(uint128_t *)&local_158[112] = v26;
         local_d8 = *(uint128_t *)v27;
-        sub_1454f1de0(local_158, &local_d8, local_178, local_b8, 10,   &v28);
+        ((void (*)(FD_ANYARGS))sub_1454f1de0)(local_158, &local_d8, local_178, local_b8, 10,   &v28);
         if (1e-6f >= as_f32((uint32_t)v28)) {
             *(uint32_u *)a8 = v22;
             *(uint128_t *)a9 = *(uint128_t *)local_178;

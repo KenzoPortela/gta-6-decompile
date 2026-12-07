@@ -31,10 +31,10 @@ uint64_t class_14633ed90::vf1(struct s_140007b80_0 *a2)
         *(v256_u *)&local_120[152] = v256(0, 0, 0, 0);
         *(v256_u *)&local_120[184] = v256(0, 0, 0, 0);
         *(v256_u *)&local_120[226] = v256(0, 0, 0, 0);
-        sub_144ed0120(local_120, 0, v3);
-        sub_144ed0120(local_120, 1, a2->f0x8_64);
-        sub_144ed0120(local_120, 2, a2->f0x0_64);
-        v2 = sub_14519fae0(this->f0x8_64, local_120);
+        sub_144ed0120(local_120, 0, ((void *)(v3)));
+        sub_144ed0120(local_120, 1, ((void *)(a2->f0x8_64)));
+        sub_144ed0120(local_120, 2, ((void *)(a2->f0x0_64)));
+        v2 = sub_14519fae0(((struct class_146600350 *)(this->f0x8_64)), ((struct s_1400704c0_1 *)(local_120)));
         if ((uint8_t)v2 != 0) {
             v1 = (void *)this->f0x10_64;
         } else {

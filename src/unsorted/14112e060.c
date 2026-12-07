@@ -237,7 +237,7 @@ void sub_14112e060(void)
             v53 = atomic_xchg64(v52, 0);
             v54 = v51 + (uint64_t)g_148d45400;
             v55 = atomic_xchg64(v54, 0);
-            sub_140465670(&g_148d45538, v55, v53); return;
+            ((void * (*)(FD_ANYARGS))sub_140465670)(&g_148d45538, v55, v53); return;
         }
         v56 = v1;
         v57 = atomic_cas32((uint64_t)&g_148d45538, v1, v1 + 0x10000);

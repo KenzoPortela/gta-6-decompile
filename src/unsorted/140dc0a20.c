@@ -13,7 +13,7 @@ int8_t sub_140dc0a20(int32_t a1, uint32_t a2)
     if (*(int32_u *)&g_147c32c40 > a1) {
         return 0;
     }
-    sub_144fb3e40(a2,   &v1);
+    ((void (*)(FD_ANYARGS))sub_144fb3e40)(a2,   &v1);
     if (!(as_f32((uint32_t)v1) > *(float_u *)&g_147c32c48)) {
         v2 = (struct s_140dc0a20_32 *)sub_144ec8c40(a2);
         if (v2 != NULL) {

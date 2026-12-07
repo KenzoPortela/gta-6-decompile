@@ -6,7 +6,7 @@
 
 struct class_14670d520 *class_14670d520::ctor_2(uint64_t x1)
 {
-    this->vt = (void *)&g_14670d520;
-    sub_14525fbb0((void *)this + 8);
+    this->vt = ((struct class_14670d520_vtbl *)((void *)&g_14670d520));
+    sub_14525fbb0(((char *)((void *)this)) + 8);
     return this;
 }

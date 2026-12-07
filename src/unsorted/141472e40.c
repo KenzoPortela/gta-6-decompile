@@ -35,7 +35,7 @@ void sub_141472e40(struct s_141472e40_0 *a1, struct s_141472e40_1 *a2, uint128_t
             v4 = (void *)a1 + 544;
             v5 = v3;
             for (;;) {
-                sub_145761940(v4, v5, a3,   &a3);
+                ((void (*)(FD_ANYARGS))sub_145761940)(v4, v5, a3,   &a3);
                 v6 = a1->f0xc14_32;
                 if (((as_f32((uint32_t)a3) > 0.0f) & (v6 != -1)) == 0) break;
                 v5 = v6;

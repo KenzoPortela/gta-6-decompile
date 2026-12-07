@@ -974,7 +974,7 @@ void sub_1415d6110(uint32_t a1, uint8_t a2, struct s_1415d6110_2 *a3, uint64_t a
                 v176 = ((~v172 & v170) << 24) | (((~(v173 >> 31) & v173) << 16) | ((uint32_t)v9 << 15)) | (~(v175 >> 31) & v175);
                 *(uint32_u *)local_18a0 = v176;
                 v177 = v11 ? 1 : (uint32_t)v9 | 2;
-                sub_142033110((uint32_t)v42, local_18a4, (uint8_t)v175, v172);
+                ((void (*)(FD_ANYARGS))sub_142033110)((uint32_t)v42, local_18a4, (uint8_t)v175, v172);
                 sub_1413a0fd0(*(uint8_t *)&g_146b4e14c, v177);
                 if (v7 != 1) {
                     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
@@ -1440,7 +1440,7 @@ void sub_1415d6110(uint32_t a1, uint8_t a2, struct s_1415d6110_2 *a3, uint64_t a
                                 goto L_b332;
                             }
                             v290 = *(uint64_u *)&local_18a0[8];
-                            sub_14119b1c0(v238, v290, local_1678, local_1868, local_18a4, local_18a0, v258 != 3, 0,   &v291);
+                            ((void (*)(FD_ANYARGS))sub_14119b1c0)(v238, v290, local_1678, local_1868, local_18a4, local_18a0, v258 != 3, 0,   &v291);
                             *(uint32_u *)&local_18a0[24] = (v291 & 0xffffffffffffff00) | 1;
                             if (v258 == 3) {
                                 v288 = a6;

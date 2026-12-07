@@ -152,7 +152,7 @@ void sub_14156a350(struct s_14156a350_0 *a1, struct s_14156a350_1 *a2)
     *(uint128_t *)&a1->f0x30_32 = v_shuffle32x4(v_shuffle32x4(v11, (uint128_t)as_u32(v10), 0, 1, 4, 3), (uint128_t)as_u32(f32_fma((float)(int32_t)((uint32_t)v9 & 0x7fffff), (v13 - v12) * 1.1920929e-7f, v12)), 0, 1, 2, 4);
     v14 = a2->f0x48_32;
     v15 = v_shuffle32x4(v14, v14, 0, 0, 0, 0);
-    sub_14156a790(a2, &local_78, &local_68,   &v16);
+    ((void (*)(FD_ANYARGS))sub_14156a790)(a2, &local_78, &local_68,   &v16);
     v17 = v_eq32x4(v16, v16);
     v18 = local_68;
     v19 = a1->f0x70_64;

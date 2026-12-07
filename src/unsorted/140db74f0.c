@@ -68,7 +68,7 @@ struct class_146677980 *sub_140db7500(struct s_140db7500_0 *a1, struct s_140db75
             v10 = (uint32_t)v9;
         } else {
             v11 = v9 / 2;
-            sub_144770b30((void *)a2 + 2488, (uint32_t)(((uint32_t)(v9 + 1) > 2 ? v11 : 1) + v9), __noarg);
+            ((void (*)(FD_ANYARGS))sub_144770b30)((void *)a2 + 2488, (uint32_t)(((uint32_t)(v9 + 1) > 2 ? v11 : 1) + v9), __noarg);
             v10 = a2->f0x9bc_32;
         }
         v12 = (void *)a2->f0x9c0_64;

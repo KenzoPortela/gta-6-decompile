@@ -154,7 +154,7 @@ void sub_140f40d40(struct s_140f40d40_0 *a1, uint8_t a2, struct s_140f40d40_2 *a
             v56 = a1->f0x7c_32;
             local_f8 = v50;
             *(uint32_u *)&local_188[92] = v56;
-            sub_140f417e0(a1, &local_f8,   &v57);
+            ((void (*)(FD_ANYARGS))sub_140f417e0)(a1, &local_f8,   &v57);
             local_108 = v50;
             v58 = sub_14543bc00(a1, &local_108);
             v59 = v_select32x4(insert128(v58, (uint32_t)-(int32_t)(as_f32((uint32_t)v58) < -3.1415927f), 0, 32), u128(0xc0490fdbc0490fdb, 0xc0490fdbc0490fdb), insert128(0x40490fdb, as_u32(f32_min_x86(3.1415927f, as_f32((uint32_t)v58))), 0, 32));

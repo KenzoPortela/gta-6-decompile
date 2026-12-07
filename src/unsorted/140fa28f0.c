@@ -56,7 +56,7 @@ struct s_140fa2ac0_0 *sub_140fa28f0(struct s_140fa28f0_0 *a1, uint64_t a2, uint6
             v13 = a1->f0x4_32;
             if (v13 == a1->f0x0_32) {
                 v14 = v13 >> 1;
-                sub_1452febe0(a1, (v13 > 1 ? v14 : 1) + v13, (uint8_t)v14);
+                ((void (*)(FD_ANYARGS))sub_1452febe0)(a1, (v13 > 1 ? v14 : 1) + v13, (uint8_t)v14);
                 v15 = a1->f0x4_32;
             } else {
                 v15 = v13;

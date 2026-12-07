@@ -14,7 +14,7 @@ void class_146309740::vf5()
     if (this->f0x38_8 == 0) {
         v1 = (struct s_140509850_1 *)sub_1409e4c30(this->f0x10_32);
         if (v1 != NULL) {
-            sub_1412e5b40(*(uint64_u *)&g_14a9b3e18, v1, 0); return;
+            sub_1412e5b40(((struct s_1405054d0_0 *)(*(uint64_u *)&g_14a9b3e18)), v1, 0); return;
         }
     }
     return;

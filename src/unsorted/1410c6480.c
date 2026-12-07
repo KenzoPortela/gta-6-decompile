@@ -342,7 +342,7 @@ void sub_1410c67d0(struct s_1410c67d0_0 *a1)
             if (a1->f0x18f8_64 == 0) {
                 sub_14572ef10(a1); return;
             }
-            v19 = as_f32((uint32_t)sub_1410c7230(204));
+            v19 = as_f32((uint32_t)((float (*)(FD_ANYARGS))sub_1410c7230)(204));
             v20 = v19 * v19;
             sub_140f44240(local_2b8);
             v21 = *(uint128_t *)local_2b8;
@@ -351,7 +351,7 @@ void sub_1410c67d0(struct s_1410c67d0_0 *a1)
             for (;;) {
                 v24 = (uint32_t)sub_1410c7130();
                 if ((v24 > 253 ? 254 : v24) <= v22) break;
-                sub_1410c7240(local_4b8, v22,   &v25);
+                ((void (*)(FD_ANYARGS))sub_1410c7240)(local_4b8, v22,   &v25);
                 v26 = *(uint128_t *)local_4b8;
                 v27 = v_fsub32x4(v26, v21);
                 v28 = v_shuffle32x4(v_fmul32x4(v27, v27), 0, 0, 1, 2, 7);
@@ -371,7 +371,7 @@ void sub_1410c67d0(struct s_1410c67d0_0 *a1)
                 if ((uint8_t)v25 == 0) {
                     *(float_u *)&local_4b8[8] = f32_max_x86(v31, as_f32((uint32_t)v_shuffle64x2(v21, v21, 1, 2)));
                     local_418 = *(uint128_t *)local_4b8;
-                    sub_1410c7d20(a1, &local_418, 0, 0, 0,   &v25);
+                    ((void (*)(FD_ANYARGS))sub_1410c7d20)(a1, &local_418, 0, 0, 0,   &v25);
                 }
             continue_b31:
                 v33 = a1->f0x18e9_8 + 1;
@@ -769,7 +769,7 @@ int8_t sub_1410c7510(struct s_1410c7510_0 *a1)
     v1 = sub_1410c7180(a1->f0x1904_8);
     if ((uint8_t)v1 == 0) {
         if (a1->f0x1844_32 != 0) {
-            sub_140f44240(&local_28,   &v1);
+            ((void (*)(FD_ANYARGS))sub_140f44240)(&local_28,   &v1);
             v2 = v_fsub32x4(*(uint128_t *)((void *)a1 + 16), local_28);
             v3 = v_shuffle32x4(v_fmul32x4(v2, v2), 0, 0, 1, 2, 7);
             v4 = *(float_u *)&g_149dc5bfc;
@@ -911,7 +911,7 @@ void sub_1410c75a0(struct s_1410c75a0_0 *a1, uint8_t a2, uint8_t a3)
                                 v59 = v58 + v57 * 24;
                                 v60 = *(uint32_u *)v50;
                                 *(uint32_u *)(v59 + 16) = v60;
-                                sub_1410772d0(v59 + 24, v50 + 8, v60, __noarg);
+                                ((struct s_1410772d0_0 * (*)(FD_ANYARGS))sub_1410772d0)(v59 + 24, v50 + 8, v60, __noarg);
                                 v28 = (void *)a1->f0x18e0_64;
                                 v45 = v28 + v44;
                                 v61 = *(uint128_t *)v45;

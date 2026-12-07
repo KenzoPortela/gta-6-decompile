@@ -84,7 +84,7 @@ void sub_141318fa0(struct s_141318fa0_0 *a1, struct s_141318fa0_1 *a2, void *a3,
     v15 = *(uint32_u *)(v13->f0x28_64 + ((uint64_t)v14 << 2));
     *(uint32_u *)local_b8 = v8;
     *(uint32_u *)&local_b8[4] = (((uint32_t)v12 & 0x1f) << 17) | v14 | ((v15 << 5) & 0xffc00000);
-    sub_145072400(local_a8, local_118, __noarg);
+    ((struct s_145072400_0 * (*)(FD_ANYARGS))sub_145072400)(local_a8, local_118, __noarg);
     *(ptr_u *)&local_a8[64] = a3;
     *(uint64_u *)&local_a8[72] = a4;
     *(uint32_u *)&local_a8[80] = v7;

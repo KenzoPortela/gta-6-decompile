@@ -64,8 +64,8 @@ void *sub_1412cc840(uint64_t a1)
 {
     void *v1;
 
-    sub_140004b40(&g_149aea4e0);
-    v1 = (void *)sub_144fac3c0(*(uint64_u *)&g_149aea4d8, a1, 16);
-    sub_144d9dab0(&g_149aea4e0);
+    sub_140004b40(((struct s_140004b40_0 *)(&g_149aea4e0)));
+    v1 = (void *)sub_144fac3c0(((struct class_1461ecb50 *)(*(uint64_u *)&g_149aea4d8)), a1, 16);
+    sub_144d9dab0(((struct s_140004b40_0 *)(&g_149aea4e0)));
     return v1;
 }

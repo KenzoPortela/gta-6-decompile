@@ -138,14 +138,14 @@ int8_t sub_141466850(struct s_141466850_0 *a1, struct s_141466850_1 *a2, void *a
                 }
             }
             if ((uint8_t)sub_1450e1330(a2, 160) != 0) {
-                if ((uint32_t)sub_144e92640(sub_144da10f0(v11, 160)   + 848, 137) != -1) {
+                if ((uint32_t)sub_144e92640(((uint64_t (*)(FD_ANYARGS))sub_144da10f0)(v11, 160)   + 848, 137) != -1) {
                     return 0;
                 }
             }
             local_f0 = (uint64_t)a1;
             if ((uint8_t)sub_1450e1330(a2, 25) == 0) {
                 if ((uint8_t)sub_1450e1330(a2, 198) == 0) {
-                    v13 = sub_144ef6280(v11, 198);
+                    v13 = ((uint64_t (*)(FD_ANYARGS))sub_144ef6280)(v11, 198);
                     if (v13 != 0) {
                         if ((*(uint8_t *)(v13 + 88) & 0x10) != 0) {
                             return 0;

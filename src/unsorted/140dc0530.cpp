@@ -22,12 +22,12 @@ int32_t class_1461fa450::vf19(void *a2, struct s_1404e9260_1 *a3, uint8_t a4)
         if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 0))(v2, 0xa77fda54)   == 0) {
             return 0;
         }
-        v3 = v2 + 24;
+        v3 = ((char *)(v2)) + 24;
     } else {
         if (a3->f0x7c_32 != 0) {
             return 0;
         }
-        v3 = (void *)this + 16;
+        v3 = ((char *)((void *)this)) + 16;
     }
     return *(uint32_u *)v3;
 }

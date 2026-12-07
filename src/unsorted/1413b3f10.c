@@ -42,7 +42,7 @@ void sub_1413b3f10(struct s_1413b3f10_0 *a1, struct s_1413b3f10_1 *a2, uint32_t 
         local_68 = a3;
         local_64 = a4;
         v7 = (v2 > 1 ? v2 >> 1 : 1) + v2;
-        v4 = sub_144d9c140(8, ((uint64_t)v7 << 8) + ((uint64_t)v7 << 3), 0);
+        v4 = ((uint64_t (*)(FD_ANYARGS))sub_144d9c140)(8, ((uint64_t)v7 << 8) + ((uint64_t)v7 << 3), 0);
         v8 = a1->f0xfc_32;
         if (v8 != 0) {
             v9 = (void *)a1->f0x100_64;

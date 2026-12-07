@@ -36,11 +36,11 @@ uint64_t sub_141208150(struct s_141208150_0 *a1, struct s_141208150_1 *a2)
             *(uint32_u *)v7 = v1;
             v8 = *(uint64_u *)(v7 + 88);
             if (v8 != 0) {
-                sub_144d9c130(v8, 0);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v8, 0);
             }
             v9 = *(uint64_u *)(v7 + 96);
             if (v9 != 0) {
-                sub_144d9c130(v9, 0);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v9, 0);
             }
             v10 = *(uint64_u *)(v7 + 8);
             if (v10 != 0) {

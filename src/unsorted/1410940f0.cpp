@@ -24,7 +24,7 @@ struct s_140094bc0_1 *class_14639afb0::vf13(struct s_140094bc0_1 *a2)
             }
         }
         local_10 = 0x100000001;
-        sub_1409e4820(a2, &local_10);
+        sub_1409e4820(((struct s_1400947e0_0 *)(a2)), ((struct s_1400947e0_0 *)(&local_10)));
     } else {
         v2 = (void *)this->f0x8_64;
         if (v2 == NULL) {

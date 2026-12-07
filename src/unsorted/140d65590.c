@@ -32,7 +32,7 @@ void sub_140d65590(struct s_140d65590_0 *a1, float a2, uint8_t a3)
     }
     v2 = (struct s_14017c310_0 *)sub_144e6e9f0(v1);
     local_2c = (uint32_t)sub_140d65680(a1);
-    sub_1406ffca0(a1,   &v3);
+    ((uint64_t (*)(FD_ANYARGS))sub_1406ffca0)(a1,   &v3);
     if (a3 != 0) {
         v4 = (struct s_140d65590_32 *)sub_1453932c0(a1);
         if (v4 == NULL) {

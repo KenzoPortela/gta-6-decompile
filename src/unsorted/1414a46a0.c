@@ -17,7 +17,7 @@ void sub_1414a46c0(struct s_1414a46c0_0 *a1, float a2)
     uint128_t v1;
 
     if (a1->f0x231_8 == 0) {
-        sub_143a176d0(  &v1);
+        ((void (*)(FD_ANYARGS))sub_143a176d0)(  &v1);
         sub_1418bea90(a1, insert128(v1, as_u32(as_f32((uint32_t)v1) + a2), 0, 32)); return;
     }
     return;

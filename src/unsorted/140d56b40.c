@@ -148,7 +148,7 @@ int8_t sub_140d56e70(struct s_140d56e70_0 *a1)
         v3 = (struct s_140d56e70_33 *)sub_1406dd810(v1, a1->f0x14_32);
         if (v3 != NULL) {
             if (((uint32_t)28 >> (v3->f0x30_32 & 0x1f)) & 1) {
-                v4 = sub_144ef4040(v3, 28);
+                v4 = ((int8_t (*)(FD_ANYARGS))sub_144ef4040)(v3, 28);
                 if ((uint8_t)v4 == 0) {
                     return 1;
                 }

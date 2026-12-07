@@ -15,12 +15,12 @@ void *sub_14130d090(struct s_14130d090_0 *a1, uint64_t a2, uint64_t a3)
     v1 = a1->f0x78_16;
     v2 = v1 != 0;
     if ((v2 & (v1 <= (uint32_t)a2)) == 0) {
-        return VCALL(a1, 2)(a1, a2, v2);
+        return ((void *)(VCALL(a1, 2)(a1, a2, v2)));
     }
     v3 = (struct class_1463a7e50 *)sub_144f97130(40);
     if (v3 != NULL) {
         ((struct class_1463a0140 *)((struct class_1463a0140 *)v3))->ctor(a1, 0);
-        v3->vt = (void *)&g_1463a7e50;
+        v3->vt = ((struct class_1463a7e50_vtbl *)((void *)&g_1463a7e50));
     }
     return (void *)v3;
 }

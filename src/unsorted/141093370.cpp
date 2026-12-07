@@ -23,7 +23,7 @@ void class_146488570::vf7(struct s_140003910_0 *a2, struct s_140003910_0 *a3)
             v4 = (uint32_t)v2 << 3;
             v5 = 0;
             do {
-                v6 = *(ptr_u *)(v3 + v5);
+                v6 = *(ptr_u *)(((char *)(v3)) + v5);
                 v7 = (struct s_144f9c190_0 *)VCALL(v6, 1)(v6);
                 sub_144f9c190(v7, a2, a3);
                 v5 = v5 + 8;
@@ -68,10 +68,10 @@ uint64_t sub_141093400(uint32_t a1, uint32_t a2)
     v6 = v2;
     do {
         v4 = v4 >> 1;
-        v7 = v5 + v4 * 56;
+        v7 = ((char *)(v5)) + v4 * 56;
         if (*(uint32_u *)v7 < a2) {
             v4 = ~v4 + v6;
-            v5 = v7 + 56;
+            v5 = ((char *)(v7)) + 56;
         }
         v6 = v4;
     } while (v6 > 0);

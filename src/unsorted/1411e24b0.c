@@ -47,7 +47,7 @@ void sub_1411e24b0(struct s_1411e24b0_0 *a1, uint8_t a2)
         *(ptr_u *)&local_30[8] = (void *)sub_143059ba0;
         *(ptr_u *)&local_30[16] = (void *)sub_1413b41f0;
         *(ptr_u *)&local_30[24] = (void *)sub_140004380;
-        sub_1402e5b80(4, local_30, 0);
+        ((void * (*)(FD_ANYARGS))sub_1402e5b80)(4, local_30, 0);
         return;
     }
     a1->f0x268_32 = 0;

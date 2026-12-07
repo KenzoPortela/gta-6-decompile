@@ -49,7 +49,7 @@ int32_t sub_1410ef180(struct s_1410ef180_0 *a1, struct s_140cb1fd0_0 *a2)
             if ((v8 ^ v6) <= (uint32_t)v4) {
                 v9 = v7->f0x30_32;
                 if ((v8 & v9) == v9 && v7->f0x0_64 != 0) {
-                    sub_140cb1fd0(a2, v6,   &v4);
+                    ((void (*)(FD_ANYARGS))sub_140cb1fd0)(a2, v6,   &v4);
                     v2 = a1->f0x4_32;
                 }
             }

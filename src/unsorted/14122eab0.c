@@ -207,7 +207,7 @@ void sub_14122eab0(struct s_14122eab0_0 *a1)
                     *(uint128_t *)local_30d8 = v_shuffle32x4(v_shuffle32x4(insert128(v41, v40, 64, 64), (uint128_t)v40, 0, 2, 5, 7), v41, 0, 1, 2, 4);
                 } else {
                     local_30a8 = *(uint128_t *)((void *)v8 + 112);
-                    sub_144dc3790(&local_30a8, local_30d8, 205);
+                    ((uint128_t (*)(FD_ANYARGS))sub_144dc3790)(&local_30a8, local_30d8, 205);
                 }
                 *(uint128_t *)(v39 + 144) = *(uint128_t *)local_30d8;
                 *(ptr_u *)(v39 + 128) = v4;

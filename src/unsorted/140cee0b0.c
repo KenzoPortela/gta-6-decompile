@@ -272,7 +272,7 @@ L_b24:
     *(uint32_u *)&local_70[24] = v33;
     *(uint64_u *)&local_70[32] = v35;
     *(uint8_t *)&local_70[40] = v30;
-    sub_140754f60(a1, local_70, v36);
+    ((void (*)(FD_ANYARGS))sub_140754f60)(a1, local_70, v36);
     sub_140cee280(a4, 2);
     return 1;
 }

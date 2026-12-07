@@ -401,7 +401,7 @@ break_b16:
             v108 = v_fadd32x4(v_shuffle32x4(v107, v107, 0, 2, 4, 6), v_shuffle32x4(v107, v107, 1, 3, 5, 7));
             v109 = as_f32(rsqrtss((uint32_t)v108));
             v110 = f32_fma(-0.5f, v109 * v109 * as_f32((uint32_t)v108), 0.5f);
-            sub_1451b1120(v90, 0.0, 1.0f, 0.0,   &v111);
+            ((uint64_t (*)(FD_ANYARGS))sub_1451b1120)(v90, 0.0, 1.0f, 0.0,   &v111);
             v112 = a1->f0x70e0_32;
             *(uint32_u *)&local_798[64] = v111;
             v113 = (struct s_14104c7b0_44 *)sub_14104e020(v112);
@@ -1024,7 +1024,7 @@ uint64_t sub_14104de60(struct s_14104de60_0 *a1, void *a2, uint8_t a3)
         v6 = (struct s_140378240_0 *)sub_14104df20(v5, a1->f0x28_32);
         if (v6 != NULL) {
             sub_144fa06a0(a1, local_38);
-            v7 = sub_140378240(v6,   &v4);
+            v7 = ((float (*)(FD_ANYARGS))sub_140378240)(v6,   &v4);
             v8 = *(uint128_t *)local_38;
             *(uint128_t *)a2 = v_shuffle32x4(v_shuffle32x4(v8, (uint128_t)as_u32(*(float_u *)&local_38[8] - as_f32((uint32_t)v7)), 0, 1, 4, 3), v8, 0, 1, 2, 4);
             return v4;
@@ -1535,7 +1535,7 @@ void sub_14104e6c0(struct s_14104e6c0_0 *a1)
             *(uint32_u *)&local_88[16] = 0x41f00000;
             *(uint32_u *)&local_88[52] = 2047;
             sub_1403fc0d0(local_88, 0);
-            v1 = (uint8_t)sub_14014cec0(local_88, 0);
+            v1 = (uint8_t)((int32_t (*)(FD_ANYARGS))sub_14014cec0)(local_88, 0);
             a1->f0x7a53_8 = v1;
             if (v1 != 0) {
                 v2 = *(uint32_u *)&local_88[96];

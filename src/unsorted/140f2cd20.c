@@ -118,7 +118,7 @@ int32_t sub_140f2ce00(struct class_1463ddb40 *a1)
     } else {
         v14 = 0.0f;
     }
-    sub_140f2d100(  &v15);
+    ((void (*)(FD_ANYARGS))sub_140f2d100)(  &v15);
     sub_144f8c5c0(local_808);
     v16 = *(uint128_t *)local_808;
     v17 = *(uint32_u *)&local_808[8];

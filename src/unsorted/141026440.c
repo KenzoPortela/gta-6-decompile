@@ -182,7 +182,7 @@ void sub_141026720(struct class_1461fd4e0 *a1)
             *(uint32_u *)(a1->f0x58_64 + ((uint64_t)(v10 == 0x3fffff ? 0xffffffff : v10) << 2)) = v9;
             if (v8 != 0) {
                 local_5c = v9;
-                v11 = sub_141026ac0(v6, 255);
+                v11 = ((uint64_t (*)(FD_ANYARGS))sub_141026ac0)(v6, 255);
                 sub_141026ae0(&local_50, v6);
                 sub_141026b10(local_50, local_5c, v7, v11);
                 v12 = a1->f0x60_32;

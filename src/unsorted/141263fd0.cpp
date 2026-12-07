@@ -17,15 +17,15 @@ void class_146632900::vf1(uint64_t a2, uint16_t a3)
     if ((a3 >> 10) & 1) {
         v1 = (void *)this->f0x98_64;
         if (v1 != NULL) {
-            VCALL(v1, 3)(v1, a2, (void *)this + 112);
+            VCALL(v1, 3)(v1, a2, ((char *)((void *)this)) + 112);
         }
-        sub_1412640e0((void *)this + 208);
+        sub_1412640e0(((struct class_1466324c0 *)(((char *)((void *)this)) + 208)));
     }
     if (((uint8_t)a3 & 0x20) == 0) {
         return;
     }
     v2 = (struct s_141263fd0_32 *)this->f0x30_64;
-    v3 = (struct s_141263fd0_33 *)sub_14503e0d0(this->f0x28_64);
+    v3 = (struct s_141263fd0_33 *)sub_14503e0d0(((void *)(this->f0x28_64)));
     if (v2 == NULL) {
         v4 = 4;
     } else {

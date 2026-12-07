@@ -243,10 +243,10 @@ __regs_t sub_140cdc1b0(uint64_t a1)
     case 1:
         return __tailcall(sub_140cdc260());
     case 2:
-        rax = sub_140548150(64, 48);
+        rax = ((int8_t (*)(FD_ANYARGS))sub_140548150)(64, 48);
         if ((uint8_t)rax == 0) {
             *(uint8_t *)&g_149283b51 = 1;
-            return __tailcall(sub_140cdc220(64));
+            return __tailcall(((void (*)(FD_ANYARGS))sub_140cdc220)(64));
         }
         break;
     case 3:

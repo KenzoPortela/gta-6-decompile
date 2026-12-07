@@ -37,7 +37,7 @@
 int8_t sub_140f6afb0(void)
 {
     sub_144fab4b0(16);
-    sub_140f6afe0(16);
+    ((void (*)(FD_ANYARGS))sub_140f6afe0)(16);
     sub_144da28d0(16);
     return 1;
 }

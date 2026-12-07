@@ -70,7 +70,7 @@ void sub_140f431d0(void)
     *(uint32_u *)&local_98[100] = 0x41200000;
     *(uint32_u *)&local_98[52] = 0x3fff;
     sub_1403fc0d0(local_98, 0);
-    if ((uint8_t)sub_14014cec0(local_98, 0)   != 0) {
+    if ((uint8_t)((int32_t (*)(FD_ANYARGS))sub_14014cec0)(local_98, 0)   != 0) {
         v9 = *(uint32_u *)&local_98[56];
         v10 = *(ptr_u *)&g_14a9e88c0;
         v11 = (uint64_t)v9 & 0xffff;

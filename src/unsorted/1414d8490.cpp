@@ -38,7 +38,7 @@ int8_t sub_1414d84d0(struct s_1414d84d0_0 *a1, uint32_t a2)
     if (v2 == NULL) {
         v4 = NULL;
     } else {
-        v4 = (struct s_1414d84d0_33 *)sub_1452e3580(v2->f0x650_64);
+        v4 = (struct s_1414d84d0_33 *)sub_1452e3580(((struct class_146628a10 *)(v2->f0x650_64)));
         if (v4 != NULL) {
             v5 = v4->f0xd0_32 & 0x1fc0000;
             if (v5 == 0x5c0000) {

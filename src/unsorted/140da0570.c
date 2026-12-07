@@ -68,7 +68,7 @@ void sub_140da05c0(struct s_140da05c0_0 *a1, uint8_t a2, uint32_t a3)
         }
         v4 = 0;
     }
-    sub_140d0ca20(v1,   &v5);
+    ((__regs_t (*)(FD_ANYARGS))sub_140d0ca20)(v1,   &v5);
     v6 = *(ptr_u *)&g_14abbe8c8;
     if (v6 == NULL) {
         return;

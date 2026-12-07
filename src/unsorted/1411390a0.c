@@ -184,7 +184,7 @@ L_b9:
                 if (v36 == 0) {
                     v33 = NULL;
                 } else {
-                    sub_144d9c130(v36,   &v33);
+                    ((void (*)(FD_ANYARGS))sub_144d9c130)(v36,   &v33);
                 }
                 if ((uint8_t)v34 != 0) goto continue_b36;
             }

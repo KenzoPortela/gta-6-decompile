@@ -128,10 +128,10 @@ void sub_1414ee080(void)
                 *(uint32_u *)&local_c1b8[88] = v11;
                 v16->f0x63_8 = v17 & 0xfd;
                 v18 = v16->f0x54_32;
-                v19 = sub_144e71070(v15->f0x9c_32, 8);
+                v19 = ((int8_t (*)(FD_ANYARGS))sub_144e71070)(v15->f0x9c_32, 8);
                 v20 = *(uint64_u *)v14;
                 *(uint8_t *)&local_c1b8[96] = v19;
-                v21 = (struct s_1414ee080_33 *)sub_14556a0d0(v20, 8);
+                v21 = (struct s_1414ee080_33 *)((void * (*)(FD_ANYARGS))sub_14556a0d0)(v20, 8);
                 v22 = v21 == NULL ? v15 : v21;
                 v23 = sub_14556a170(*(uint64_u *)v14);
                 v24 = v15->f0x9c_32;
@@ -152,7 +152,7 @@ void sub_1414ee080(void)
                     } else {
                         *(uint64_u *)&local_c1b8[144] = v30;
                         *(uint64_u *)&local_c1b8[152] = v29;
-                        if ((uint8_t)sub_144ebbed0(v15, 1)   != 0) {
+                        if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_144ebbed0)(v15, 1)   != 0) {
                             v31 = (uint32_t)*(uint64_u *)&local_c1b8[144] - *(uint32_u *)&local_c1b8[152];
                             v26 = (float)v31 * v25->f0xda8_f32;
                             v27 = 1;

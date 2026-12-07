@@ -9,7 +9,7 @@ uint64_t sub_1415835f0(uint32_t a1, uint32_t a2, uint64_t a3, uint128_t a4)
     uint64_t v2;
     float v3;
 
-    v1 = sub_141583630(a1, a2, __noarg, a4,   &v2);
+    v1 = ((uint128_t (*)(FD_ANYARGS))sub_141583630)(a1, a2, __noarg, a4,   &v2);
     v3 = as_f32((uint32_t)v1) + -1.0f;
     return (v2 & 0xffffffffffffff00) | (uint8_t)(1e-6f >= f32_max_x86(as_f32((uint32_t)(insert128(v1, as_u32(v3), 0, 32) ^ u128(0x8000000080000000, 0x8000000080000000))), v3));
 }

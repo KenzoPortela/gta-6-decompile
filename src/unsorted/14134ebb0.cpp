@@ -22,7 +22,7 @@ struct class_1465c7c40 *class_1465c7c40::vf3(uint32_t a2)
     if (a2 == 0) {
         return this;
     }
-    v1 = *(ptr_u *)&g_14a945390;
+    v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_14a945390));
     v2 = ((uint64_t)this - v1->f0x0_64) / v1->f0x8_32;
     v3 = (*(uint32_u *)(v1->f0x28_64 + ((uint64_t)v2 << 2)) & 0xfffe0000) | v2;
     v4 = v3 < 0xfffe0000 ? v3 + 0x20000 : (v2 & 0x1ffff) | 0x20000;
@@ -51,13 +51,13 @@ void class_1465c7c40::ctor()
     struct s_14134ec90_32 *v1;
     uint64_t v2;
 
-    this->vt = (void *)&g_1465c7c40;
+    this->vt = ((struct class_1465c7c40_vtbl *)((void *)&g_1465c7c40));
     this->f0x18_64 = (uint64_t)&g_146477e28;
-    v1 = (struct s_14134ec90_32 *)sub_144db7a60(this->f0x10_64);
+    v1 = (struct s_14134ec90_32 *)sub_144db7a60(((struct s_140214df0_32 *)(this->f0x10_64)));
     if (v1 != NULL) {
-        v2 = sub_144d9f7c0(v1->f0x9c_32, 40);
+        v2 = ((uint64_t)(((void * (*)(FD_ANYARGS))sub_144d9f7c0)(v1->f0x9c_32, 40)));
         if (v2 != 0) {
-            sub_1409c7640(v2 + 7536, 40);
+            ((void (*)(FD_ANYARGS))sub_1409c7640)(v2 + 7536, 40);
         }
     }
     ((struct class_14647da00 *)((struct class_14647da00 *)this))->ctor_2(); return;

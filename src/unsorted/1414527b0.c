@@ -123,7 +123,7 @@ void sub_1414527c0(struct s_1414527c0_0 *a1)
         sub_1453b60f0(v11, v10 != 0, local_118, 0, 1, 0, 0);
         v12 = *(ptr_u *)&g_147b9a090;
         *(uint64_u *)local_118 = v_sitof32x4(v_zext16to32x4((uint64_t)v_umax16x8(v_lshr16x8((uint128_t)*(uint32_u *)(v12->f0x8_64 + 56), (uint64_t)(((uint32_t)v12->f0x12_8 >> 1) & 0xf)), u128(0x1000100010001, 0x1000100010001))));
-        sub_145004770(local_118, 1);
+        ((uint64_t (*)(FD_ANYARGS))sub_145004770)(local_118, 1);
         v13 = *(uint16_u *)&g_149dd6f40;
         if (v2->f0x1236e_16 != v13) {
             v2->f0x1236e_16 = v13;

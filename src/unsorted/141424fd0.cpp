@@ -11,7 +11,7 @@ void class_1465bf450::vf9()
     sub_141425000(this);
     if (this->f0x58_64 == 0) {
         this->f0x30_32 = 2;
-        sub_141484dd0(this); return;
+        sub_141484dd0(((struct s_140007f80_0 *)(this))); return;
     }
     return;
 }
@@ -25,5 +25,5 @@ void sub_141425000(struct class_1465bf450 *a1)
     if (v1 == NULL) {
         return;
     }
-    sub_14548f140(v1->f0x1dc_32, v1->f0x1e0_64, 133, (void *)a1 + 96); return;
+    sub_14548f140(v1->f0x1dc_32, ((void *)(v1->f0x1e0_64)), 133, ((char *)((void *)a1)) + 96); return;
 }

@@ -509,7 +509,7 @@ L_14130f7df:
                 *(uint32_u *)v40 = v47;
                 *(uint32_u *)&local_b8[4] = 0;
                 if (!v46) {
-                    sub_144d9c130(v45, 0);
+                    ((void (*)(FD_ANYARGS))sub_144d9c130)(v45, 0);
                 }
             } else {
                 *(uint32_u *)v39 = v44;

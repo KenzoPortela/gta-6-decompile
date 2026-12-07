@@ -140,7 +140,7 @@ int8_t sub_1414535a0(struct class_146404bd0 *a1)
     if (v30 == NULL) {
         return 0;
     }
-    sub_141453960(v30,   &v31);
+    ((void (*)(FD_ANYARGS))sub_141453960)(v30,   &v31);
     if (!(as_f32((uint32_t)v31) > 0.5f)) {
         return 0;
     }

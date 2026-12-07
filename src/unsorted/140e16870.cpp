@@ -51,7 +51,7 @@ int32_t class_1463de370::vf11()
             v4 = 92;
         }
     }
-    memcpy((void *)this + 32, g_14a94bbb0 + (int64_t)*(int32_u *)(g_14a210cb8 + v4) * 1840, 1840);
+    memcpy(((char *)((void *)this)) + 32, g_14a94bbb0 + (int64_t)*(int32_u *)(g_14a210cb8 + v4) * 1840, 1840);
     v6 = sub_140e16980(this);
     this->f0x752_8 = v6;
     return v6;
@@ -79,15 +79,15 @@ int32_t sub_140e16980(struct class_1463de370 *a1)
     *(uint64_u *)&local_f8[16] = 0xff7fffffff7fffff;
     *(uint64_u *)&local_f8[24] = 0xff7fffffff7fffff;
     if (v1 >= 1) {
-        v2 = (void *)a1 + 32;
-        v3 = (void *)a1 + 1568;
-        v4 = (void *)a1 + 1504;
+        v2 = ((char *)((void *)a1)) + 32;
+        v3 = ((char *)((void *)a1)) + 1568;
+        v4 = ((char *)((void *)a1)) + 1504;
         v5 = (struct s_1451cbac0_0 *)&g_148871f40;
         v6 = 1;
         v7 = (rdi & 0xffffffffffffff00) | 1;
         for (;;) {
             local_88 = *(uint128_t *)v5;
-            if ((uint8_t)sub_144da2150(v2, &local_88) != 0) {
+            if ((uint8_t)sub_144da2150(v2, ((struct s_140005a50_0 *)(&local_88))) != 0) {
                 return (v7 & 0xffffffffffffff00) | ((uint8_t)v7 & 1);
             }
             local_98 = 0;
@@ -96,16 +96,16 @@ int32_t sub_140e16980(struct class_1463de370 *a1)
             v9 = *(uint128_t *)&local_f8[16];
             local_b8 = v9;
             local_a8 = v8;
-            if ((uint32_t)sub_144f87e50(&local_a8, &local_b8, v4) != 0) {
+            if ((uint32_t)sub_144f87e50(((struct s_140005a50_0 *)(&local_a8)), ((struct s_140005a50_0 *)(&local_b8)), v4) != 0) {
                 local_d8 = v9;
                 local_c8 = v8;
-                if ((uint32_t)sub_144f87e50(&local_c8, &local_d8, v3) != 0) {
+                if ((uint32_t)sub_144f87e50(((struct s_140005a50_0 *)(&local_c8)), ((struct s_140005a50_0 *)(&local_d8)), v3) != 0) {
                     return (v7 & 0xffffffffffffff00) | ((uint8_t)v7 & 1);
                 }
             }
             v7 = (v7 & 0xffffffffffffff00) | (uint8_t)(v6 < (uint32_t)v1);
             v10 = v6 + 1;
-            v5 = (void *)v5 + 976;
+            v5 = ((struct s_14005feb0_1 *)(((char *)((void *)v5)) + 976));
             if (v6 == (uint32_t)v1) {
                 return (v7 & 0xffffffffffffff00) | ((uint8_t)v7 & 1);
             }

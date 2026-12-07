@@ -60,7 +60,7 @@ void sub_1414eabb0(uint128_t a1)
     }
     sub_1450f2820(v2);
     sub_1404355a0(&g_147458418);
-    sub_1408cdc10(24);
+    ((uint64_t (*)(FD_ANYARGS))sub_1408cdc10)(24);
     ((fn_t)*(uint64_u *)(*(uint64_u *)&g_147455f40 + 232))(&g_147455f40, *(uint32_u *)&g_1474584b0);
     sub_141290700(v1);
     sub_141290f10(v1);

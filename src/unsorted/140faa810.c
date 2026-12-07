@@ -277,7 +277,7 @@ int32_t sub_140faab60(struct s_140faab60_0 *a1, struct s_140faab60_1 *a2, uint32
     if (v5 != 0) {
         v6 = sub_1450e52e0(v5 + 16, 46);
         if ((uint32_t)v6 != 0) {
-            v7 = sub_144dc06c0((uint32_t)v6, 46);
+            v7 = ((int32_t (*)(FD_ANYARGS))sub_144dc06c0)((uint32_t)v6, 46);
             if ((uint32_t)v7 < *(uint32_u *)&g_14a94b9b0) {
                 sub_144d9dab0(v1);
                 return (uint64_t)v2;
@@ -304,7 +304,7 @@ int32_t sub_140faab60(struct s_140faab60_0 *a1, struct s_140faab60_1 *a2, uint32
             sub_144d9dab0(v1);
             return (uint64_t)v2;
         }
-        if ((uint8_t)sub_144ead9e0(*(uint32_u *)(a2->f0x20_64 + 612), 130)   != 0) {
+        if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_144ead9e0)(*(uint32_u *)(a2->f0x20_64 + 612), 130)   != 0) {
             v2 = (struct s_144e92640_0 *)(((uint64_t)v2 & 0xffffffffffffff00) | 1);
             sub_144d9dab0(v1);
             return (uint64_t)v2;
@@ -919,11 +919,11 @@ void sub_140fab920(struct s_140fab920_0 *a1)
                                         } else if (*(int8_t *)(v12->f0x10_64 + 849) < 0) {
                                             v11 = 0;
                                         } else {
-                                            v13 = (struct s_1406b8d70_0 *)sub_144fab120(*(uint32_u *)v8, 45);
+                                            v13 = (struct s_1406b8d70_0 *)((void * (*)(FD_ANYARGS))sub_144fab120)(*(uint32_u *)v8, 45);
                                             if (v13 == NULL) {
                                                 v11 = 1;
                                             } else {
-                                                sub_1418048c0(sub_1406b8d70(v13, 45), v7, 0,   &v14);
+                                                ((void (*)(FD_ANYARGS))sub_1418048c0)(((void * (*)(FD_ANYARGS))sub_1406b8d70)(v13, 45), v7, 0,   &v14);
                                                 if (!(a1->f0x90_f32 > as_f32((uint32_t)v14) * as_f32((uint32_t)v14))) {
                                                     v11 = 1;
                                                 } else {

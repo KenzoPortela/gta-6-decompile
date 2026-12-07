@@ -20,15 +20,15 @@ void class_1463786a0::sub_14128a150(uint32_t a2)
 
     v1 = sub_144e6ea40(a2);
     if (v1 != 0) {
-        v2 = (struct s_1455ba040_0 *)sub_144e6e9f0(v1);
+        v2 = (struct s_1455ba040_0 *)sub_144e6e9f0(((void *)(v1)));
         local_21 = 255;
-        sub_14128a220(v2, 0xafed9921, sub_142dc5fd0, this, &local_21);
+        sub_14128a220(v2, 0xafed9921, ((uint64_t)(sub_142dc5fd0)), this, ((uint64_t)(&local_21)));
         local_22 = 255;
-        sub_14128a220(v2, 0x70fad7ec, sub_142dc5fd0, this, &local_22);
+        sub_14128a220(v2, 0x70fad7ec, ((uint64_t)(sub_142dc5fd0)), this, ((uint64_t)(&local_22)));
         local_23 = 255;
-        sub_14128a220(v2, 0x1093eba, sub_142dc6080, this, &local_23);
+        sub_14128a220(v2, 0x1093eba, ((uint64_t)(sub_142dc6080)), this, ((uint64_t)(&local_23)));
         local_24 = 255;
-        sub_14128a220(v2, 0x8cfa884c, sub_142dc5fd0, this, &local_24);
+        sub_14128a220(v2, 0x8cfa884c, ((uint64_t)(sub_142dc5fd0)), this, ((uint64_t)(&local_24)));
         this->f0x1626_8 = this->f0x1626_8 & 0xef;
     }
     return;

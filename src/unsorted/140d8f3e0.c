@@ -85,7 +85,7 @@ uint64_t sub_140d8f3e0(void *a1, uint32_t a2)
         }
     }
     if (v10 != NULL && v10->f0x19_8 == 1) {
-        return sub_140019da0(*(uint32_u *)(v10->f0x10_64 + 20), a1);
+        return ((uint64_t (*)(FD_ANYARGS))sub_140019da0)(*(uint32_u *)(v10->f0x10_64 + 20), a1);
     }
     v1 = (struct s_140d8f3e0_32 *)(uint64_t)v3;
     *(uint32_u *)a1 = 0;

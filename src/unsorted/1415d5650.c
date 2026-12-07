@@ -37,7 +37,7 @@ void sub_1415d5650(void *a1)
 
     local_58 = *(uint128_t *)(*(uint64_u *)a1 + 112);
     sub_144dc3790(&local_58, local_48);
-    sub_144e75ec0(local_48, 0,   &v1);
+    ((uint64_t (*)(FD_ANYARGS))sub_144e75ec0)(local_48, 0,   &v1);
     *(uint128_t *)local_38 = *(uint128_u *)a1;
     *(uint32_u *)&local_38[16] = v1;
     sub_1415d56a0(local_38);

@@ -56,7 +56,7 @@ void sub_140e69ee0(struct s_140e69ee0_0 *a1, void *a2, uint8_t a3)
     sub_142855100(local_c8, &local_e8, local_d8);
     v10 = (uint8_t)sub_140e8fd60(a1);
     if (v10 >= 2) {
-        sub_140e919a0(a1->f0x80_64, a1->f0x88_64,   &v11);
+        ((uint64_t (*)(FD_ANYARGS))sub_140e919a0)(a1->f0x80_64, a1->f0x88_64,   &v11);
         sub_140e93e70(local_c8, as_f32((uint32_t)v11) * ((float)(int32_t)((uint32_t)v10 - 1) + 0.5f));
         v9 = (uint64_t)local_98;
     }

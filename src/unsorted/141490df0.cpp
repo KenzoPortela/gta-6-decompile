@@ -10,21 +10,21 @@ void class_1465468e0::dtor()
     uint32_t v2;
     uint64_t v3, v4, v5;
 
-    this->vt = (void *)&g_1465468e0;
+    this->vt = ((struct class_1465468e0_vtbl *)((void *)&g_1465468e0));
     v1 = (void *)this->f0xc0_64;
     v2 = this->f0xbc_32;
     if (v2 != 0) {
         v3 = (uint64_t)v2 * 120;
         do {
             VCALL(v1, 0)(v1, 0);
-            v1 = v1 + 120;
+            v1 = ((char *)(v1)) + 120;
             v3 = v3 - 120;
         } while (v3 != 0);
         v1 = (void *)this->f0xc0_64;
     }
     this->f0xbc_32 = 0;
     if ((uint64_t)this + 200 != (uint64_t)v1 && v1 != NULL) {
-        sub_144d9c130(v1);
+        sub_144d9c130(((uint64_t)(v1)));
     }
     this->f0xb8_32 = 8;
     this->f0xc0_64 = 0;

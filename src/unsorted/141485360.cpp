@@ -14,7 +14,7 @@ struct s_140001440_32 *class_1461d94a0::vf70()
     if (v1 == NULL) {
         return v1;
     }
-    return sub_141485380(v1->f0x9c_32, this->f0x39c_32);
+    return ((struct s_140001440_32 *)(sub_141485380(v1->f0x9c_32, this->f0x39c_32)));
 }
 
 uint64_t sub_141485380(uint32_t a1, float a2)
@@ -23,9 +23,9 @@ uint64_t sub_141485380(uint32_t a1, float a2)
 
     v1 = (void *)sub_144dd3120(a1);
     if (v1 != NULL) {
-        v1 = (void *)sub_144dd9c70(VCALL(v1, 44)(v1), 0x172feb5a);
+        v1 = (void *)sub_144dd9c70(((struct class_146629d10 *)(VCALL(v1, 44)(v1))), 0x172feb5a);
         if (v1 != NULL) {
-            *(float_u *)(v1 + 136) = a2;
+            *(float_u *)(((char *)(v1)) + 136) = a2;
         }
     }
     return (uint64_t)v1;

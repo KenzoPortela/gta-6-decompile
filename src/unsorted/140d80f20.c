@@ -359,7 +359,7 @@ void sub_140d81580(struct s_140d81580_0 *a1, struct s_140d81580_1 *a2)
     v8 = (struct s_140d81580_37 *)sub_145069ef0(v7);
     if (v8 != NULL && v8->f0xd8_8 == 1) {
         if ((uint8_t)sub_145713e60(v7) != 0) {
-            sub_143622e80(v7,   &v9);
+            ((void (*)(FD_ANYARGS))sub_143622e80)(v7,   &v9);
             if (as_f32((uint32_t)v9) > v3) {
                 a2->f0x78_32 = v9;
                 v3 = as_f32((uint32_t)v9);
@@ -410,7 +410,7 @@ L_b3:
     v6 = v_fsub32x4(*(uint128_t *)local_98, xmm6);
     v7 = v_shuffle32x4(v_fmul32x4(v6, v6), 0, 0, 1, 2, 7);
     v8 = v_fadd32x4(v_shuffle32x4(v7, v7, 0, 2, 4, 6), v_shuffle32x4(v7, v7, 1, 3, 5, 7));
-    sub_1405e2e60(a1, v1, 0, 1,   &v9);
+    ((void (*)(FD_ANYARGS))sub_1405e2e60)(a1, v1, 0, 1,   &v9);
     v10 = as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v8, v8, 0, 2, 4, 6), v_shuffle32x4(v8, v8, 1, 3, 5, 7)));
     if (v10 > as_f32((uint32_t)v9) * as_f32((uint32_t)v9)) {
         if (a2->f0x7f_8 != 0 && a2->f0x74_f32 > as_f32((uint32_t)v9)) {

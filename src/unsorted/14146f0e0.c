@@ -29,11 +29,11 @@ int8_t sub_14146f0e0(struct s_14146f0e0_0 *a1, void *a2, uint32_t a3)
         return 0;
     }
     v5 = sub_1450e52e0((void *)a1 + 16, 61);
-    if ((uint32_t)sub_144dc06c0((uint32_t)v5, 61)   <= a3) {
+    if ((uint32_t)((int32_t (*)(FD_ANYARGS))sub_144dc06c0)((uint32_t)v5, 61)   <= a3) {
         v6 = (void *)a1 + 1232;
         if (sub_14525b1e0(v6, 31) == (uint64_t)a2) {
             v7 = sub_14068e100(v6, 31);
-            v8 = sub_144dc06c0((uint32_t)v7, 31);
+            v8 = ((int32_t (*)(FD_ANYARGS))sub_144dc06c0)((uint32_t)v7, 31);
             v9 = 1;
             if ((uint32_t)v8 <= a3) {
                 return v9;

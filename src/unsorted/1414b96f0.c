@@ -42,7 +42,7 @@ uint64_t sub_1414b96f0(struct s_1414b96f0_0 *a1)
             }
         }
         sub_142cb9910(v5);
-        sub_144d9c130(v5, 24);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v5, 24);
         v8 = a1->f0x60_32;
         a1->f0x60_32 = v8 - 1;
         v1 = *(uint64_u *)((void *)a1 + ((int64_t)v8 << 3) + 24);

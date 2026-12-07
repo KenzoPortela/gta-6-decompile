@@ -22,12 +22,12 @@ struct class_146472fb8 *class_146472fb8::ctor()
     uint64_t v4, v6;
     struct s_1451acd40_0 *v5;
 
-    self->vt = (void *)&g_146472fb8;
+    self->vt = ((struct class_146472fb8_vtbl *)((void *)&g_146472fb8));
     self->f0x8_64 = 0;
     self->f0x10_32 = 0;
     self->f0x18_64 = 16;
     ((struct class_146474e80 *)((struct class_146474e80 *)&self->f0x60_64))->ctor_2();
-    sub_1414a2ee0((void *)self + 208);
+    sub_1414a2ee0(((struct s_1400548c0_2 *)(((char *)((void *)self)) + 208)));
     self->f0x60_64 = (uint64_t)&g_146472fc0;
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();
@@ -37,10 +37,10 @@ struct class_146472fb8 *class_146472fb8::ctor()
     }
     self->f0xf8_64 = 0x1ffff;
     self->f0x100_8 = 1;
-    sub_1414a2ec0((void *)self + 260);
-    sub_1414a2ec0((void *)self + 280);
-    sub_1414a2ec0((void *)self + 300);
-    sub_1414a2ec0((void *)self + 320);
+    sub_1414a2ec0(((struct s_14123b2d0_0 *)(((char *)((void *)self)) + 260)));
+    sub_1414a2ec0(((struct s_14123b2d0_0 *)(((char *)((void *)self)) + 280)));
+    sub_1414a2ec0(((struct s_14123b2d0_0 *)(((char *)((void *)self)) + 300)));
+    sub_1414a2ec0(((struct s_14123b2d0_0 *)(((char *)((void *)self)) + 320)));
     if (self->f0x12_16 > 3) {
         return self;
     }
@@ -50,18 +50,18 @@ struct class_146472fb8 *class_146472fb8::ctor()
     v4 = ((uint64_t)v1 << 2) + ((uint64_t)v1 << 5);
     memcpy(v3, v2, v4);
     if (v1 != 4 && v3 != NULL) {
-        v5 = v3 + v4 + 4;
+        v5 = ((struct s_14012ea30_0 *)(((char *)(v3)) + v4 + 4));
         v6 = 144 - v4;
         do {
-            *(uint32_u *)((void *)v5 - 4) = 0;
+            *(uint32_u *)(((char *)((void *)v5)) - 4) = 0;
             sub_1451acce0(v5);
             sub_1451ace10(v5);
-            v5 = (void *)v5 + 36;
+            v5 = ((struct s_14012ea30_0 *)(((char *)((void *)v5)) + 36));
             v6 = v6 - 36;
         } while (v6 != 0);
     }
     if (v2 != NULL) {
-        sub_144d9c130(v2);
+        sub_144d9c130(((uint64_t)(v2)));
     }
     self->f0x12_16 = 4;
     self->f0x8_64 = (uint64_t)v3;

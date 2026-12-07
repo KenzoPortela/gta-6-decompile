@@ -93,7 +93,7 @@ void sub_140fe67e0(struct s_140fe67e0_0 *a1, struct s_140fe67e0_1 *a2, struct s_
             if (((a5 ^ 1) | (v9 == NULL)) != 0) {
                 sub_14050cfe0(local_2e8, a2, 0, 0);
             } else {
-                sub_140bc8240(7, v1, v9, *(uint64_u *)&local_260[200], 0, 0, 0, 0,   &v10);
+                ((__regs_t (*)(FD_ANYARGS))sub_140bc8240)(7, v1, v9, *(uint64_u *)&local_260[200], 0, 0, 0, 0,   &v10);
                 *(uint32_u *)&local_2e8[24] = v10;
                 local_2f8 = *(uint128_u *)&local_2e8[8];
                 sub_140e9fca0(local_b8, v1, v9, &local_2f8, (uint32_t)v10, (uint32_t)v10, local_2e8);

@@ -293,7 +293,7 @@ L_b17:
     *(uint64_u *)v127 = 0;
     *(uint64_u *)(v127 + 8) = 0x3f80000000000000;
     local_3c38 = v126;
-    sub_1400db0b0(&local_3c38,   &v128);
+    ((void (*)(FD_ANYARGS))sub_1400db0b0)(&local_3c38,   &v128);
     *(ptr_u *)&local_3d68[16] = a1;
     if ((uint8_t)v128 == 0) {
         v129 = (struct s_144e05fa0_0 *)a2->f0x8_64;

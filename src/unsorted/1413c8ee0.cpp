@@ -16,7 +16,7 @@ int32_t class_14662ba70::vf21()
         v3 = 0;
         v4 = (rbx & 0xffffffffffffff00) | 1;
         for (;;) {
-            v4 = (v4 & 0xffffffffffffff00) | ((uint8_t)v4 & (uint8_t)sub_1413c8f30(*(uint64_u *)((void *)this + v3 + 104)));
+            v4 = (v4 & 0xffffffffffffff00) | ((uint8_t)v4 & (uint8_t)sub_1413c8f30(((struct s_140835770_34 *)(*(uint64_u *)(((char *)((void *)this)) + v3 + 104)))));
             v3 = v3 + 8;
             if (v2 == v3) {
                 return v4;

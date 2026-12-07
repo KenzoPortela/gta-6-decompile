@@ -13,8 +13,8 @@ struct class_1466836d0 *class_1466836d0::ctor()
     void *v1;
 
     ((struct class_14631ec50 *)((struct class_14631ec50 *)this))->ctor();
-    this->vt = (void *)&g_1466836d0;
-    sub_144e65ca0((void *)this + 16, 0xffffffff);
+    this->vt = ((struct class_1466836d0_vtbl *)((void *)&g_1466836d0));
+    sub_144e65ca0(((char *)((void *)this)) + 16, 0xffffffff);
     this->f0x20_32 = 0x20001;
     v1 = (void *)sub_144f97130(4);
     this->f0x18_64 = (uint64_t)v1;

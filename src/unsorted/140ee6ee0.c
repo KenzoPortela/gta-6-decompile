@@ -100,7 +100,7 @@ void *sub_140ee6ee0(void *a1, void *a2)
                 *(uint8_t *)(v25 + 16) = 1;
                 *(uint32_u *)(v25 + 17) = v1;
                 *(uint32_u *)(v25 + 20) = (uint32_t)(v1 >> 24);
-                sub_144ec6670((uint8_t)v1, (uint8_t)(uint32_t)(v1 >> 24));
+                ((uint64_t (*)(FD_ANYARGS))sub_144ec6670)((uint8_t)v1, (uint8_t)(uint32_t)(v1 >> 24));
                 *(uint64_u *)&g_149e4ff20 = *(uint64_u *)&g_149e4ff20 + v17;
             }
             memset(v11, 0, v10);

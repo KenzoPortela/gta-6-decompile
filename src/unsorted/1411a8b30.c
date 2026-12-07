@@ -341,7 +341,7 @@ void sub_1411a9050(float a1)
         v24 = *(uint32_u *)&g_146df5b80;
     }
     *(uint32_u *)&local_158[144] = v24;
-    sub_140496fc0(  &v25);
+    ((void (*)(FD_ANYARGS))sub_140496fc0)(  &v25);
     *(uint32_u *)&local_158[156] = v25;
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();

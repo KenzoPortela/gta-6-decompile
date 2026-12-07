@@ -13,7 +13,7 @@ uint64_t class_14634ceb0::vf1(struct s_1400016d0_33 *a2)
 
     v1 = (struct s_141033d40_32 *)sub_1451e0d00(a2, 0x579ffac8, 0);
     if (v1 != NULL) {
-        v1 = (struct s_141033d40_32 *)sub_141033db0(v1->f0x10_64, a2, __noarg, xmm3, this->f0x10_32);
+        v1 = (struct s_141033d40_32 *)sub_141033db0(((struct s_142e61650_0 *)(v1->f0x10_64)), a2, __noarg, xmm3, this->f0x10_32);
     }
     return (uint64_t)v1;
 }
@@ -28,5 +28,5 @@ void *sub_141033db0(struct s_142e61650_0 *a1, void *a2, uint64_t a3, uint128_t a
         return v1;
     }
     v2 = *(uint64_u *)(*(uint64_u *)v1 + 8);
-    return ((fn_t)v2)(v1, a2, v2, a4);
+    return ((void *)(((fn_t)v2)(v1, a2, v2, a4)));
 }

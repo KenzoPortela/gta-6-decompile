@@ -358,7 +358,7 @@ int8_t sub_140f5c5d0(struct s_140f5c5d0_0 *a1)
         v2 = 0;
     } else {
         v3 = sub_1450e52e0(v1 + 16, 190);
-        v4 = sub_144f982f0((uint32_t)v3, 190);
+        v4 = ((int8_t (*)(FD_ANYARGS))sub_144f982f0)((uint32_t)v3, 190);
         if ((uint8_t)v4 != 0) {
             v2 = 1;
         } else {

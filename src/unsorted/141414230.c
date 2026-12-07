@@ -306,7 +306,7 @@ int8_t sub_141414310(struct s_141414310_0 *a1, struct s_144e258f0_0 *a2, struct 
             return 0;
         }
     }
-    sub_145166ee0(a3->f0x30_64, a3->f0x8_32,   &v14);
+    ((int32_t (*)(FD_ANYARGS))sub_145166ee0)(a3->f0x30_64, a3->f0x8_32,   &v14);
     a3->f0x8_64 = v_add32x4((uint128_t)a3->f0x8_64, v_eq32x4(__clobbered_xmm1, __clobbered_xmm1));
     a3->f0x38_64 = 0;
     return 1;
@@ -558,7 +558,7 @@ int8_t sub_141414d80(struct s_141414d80_0 *a1, struct s_141414d80_1 *a2, struct 
         v11 = a1->f0x490_8;
         local_60 = (uint64_t)v3;
         v12 = sub_144e24610(v10, 25);
-        v13 = (struct s_141414d80_32 *)sub_144e258f0(a2, 25);
+        v13 = (struct s_141414d80_32 *)((uint64_t (*)(FD_ANYARGS))sub_144e258f0)(a2, 25);
         v14 = (uint16_t)sub_140193d70(v13, a4, 1);
         if (v14 == 0xffff) {
             v15 = 0;

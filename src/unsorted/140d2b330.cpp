@@ -18,10 +18,10 @@ void class_1466263c0::vf32()
             local_28 = 0;
             local_18 = 0xffffffff00000000;
             local_10 = 0;
-            sub_1401272f0(v1);
+            sub_1401272f0(((struct class_146627d10 *)(v1)));
         }
     }
     this->f0x4b8_64 = 0;
-    sub_144ddab30((void *)this + 1120);
+    sub_144ddab30(((char *)((void *)this)) + 1120);
     return;
 }

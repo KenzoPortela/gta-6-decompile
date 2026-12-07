@@ -12,7 +12,7 @@ void class_146509620::vf1()
     if (this->f0x28_16 != 0) {
         v1 = 0;
         do {
-            sub_14129b6f0(*(uint64_u *)(this->f0x20_64 + (v1 << 3)));
+            sub_14129b6f0(((struct s_1400682f0_33 *)(*(uint64_u *)(this->f0x20_64 + (v1 << 3)))));
             v1 = v1 + 1;
         } while (v1 < this->f0x28_16);
     }
@@ -26,7 +26,7 @@ void sub_14129b6f0(struct s_14129b6f0_0 *a1)
     if (a1->f0x10_16 != 0) {
         v1 = 0;
         do {
-            sub_14129b730(*(uint64_u *)(a1->f0x8_64 + (v1 << 3)));
+            sub_14129b730(((struct s_140247060_32 *)(*(uint64_u *)(a1->f0x8_64 + (v1 << 3)))));
             v1 = v1 + 1;
         } while (v1 < a1->f0x10_16);
     }

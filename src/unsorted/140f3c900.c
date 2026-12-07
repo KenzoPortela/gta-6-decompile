@@ -478,7 +478,7 @@ int32_t sub_140f3d010(struct s_140f3d010_0 *a1, uint32_t a2, void *a3)
     }
     if (v19 == 1) {
         local_88 = 0;
-        sub_144ffa230(v1, &local_88, 0, 1);
+        ((int32_t (*)(FD_ANYARGS))sub_144ffa230)(v1, &local_88, 0, 1);
         local_68 = 0;
         sub_144ffa230(v3, &local_68, 0);
         v21 = local_88;

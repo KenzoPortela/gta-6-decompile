@@ -13,7 +13,7 @@ void class_1465be110::vf9()
     sub_141424de0(this);
     if (this->f0x58_64 == 0) {
         this->f0x30_32 = 2;
-        sub_141484dd0(this); return;
+        sub_141484dd0(((struct s_140007f80_0 *)(this))); return;
     }
     return;
 }
@@ -40,6 +40,6 @@ void sub_141424de0(struct class_1465be110 *a1)
     *(ptr_u *)&local_20[8] = (void *)sub_14030a5f0;
     *(ptr_u *)&local_20[16] = (void *)sub_1408d04c0;
     *(ptr_u *)&local_20[24] = (void *)sub_140004380;
-    sub_14030a040(a1, local_20);
+    sub_14030a040(a1, ((struct s_140007b80_0 *)(local_20)));
     return;
 }

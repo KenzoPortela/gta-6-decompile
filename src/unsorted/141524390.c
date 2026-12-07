@@ -181,7 +181,7 @@ void sub_1415245a0(struct s_1415245a0_0 *a1)
     }
     v16 = *(uint32_u *)(g_1492d7940 + ((int64_t)*(int32_u *)(g_14a210cb8 + v15) << 3));
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
-        sub_1455db994(64);
+        ((void (*)(FD_ANYARGS))sub_1455db994)(64);
         v4 = *(uint32_u *)v1;
     }
     if ((v4 & 6) != 0) {

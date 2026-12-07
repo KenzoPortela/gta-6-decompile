@@ -15,5 +15,5 @@ uint64_t class_1465f7e20::vf7()
     if ((((int16_t)this->f0x234_16 > -1) | v1) != 1 || this->f0x232_16 != 0xffff) {
         return v2;
     }
-    return sub_1454d8120(this, 0.0f);
+    return ((uint64_t)(sub_1454d8120(((struct s_14147e780_42 *)(this)), 0.0f)));
 }

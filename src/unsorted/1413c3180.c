@@ -12,7 +12,7 @@ __regs_t sub_1413c3180(uint32_t a1)
 
     v1 = (struct s_1413c3180_32 *)sub_14531ddb0(a1);
     if (v1 != NULL) {
-        v2 = sub_1413c31c0(v1->f0xb8_64,   &xmm0);
+        v2 = ((int32_t (*)(FD_ANYARGS))sub_1413c31c0)(v1->f0xb8_64,   &xmm0);
         if ((uint8_t)v2 != 0) {
             return __tailcall(sub_141868c80(v1->f0xb8_64));
         }

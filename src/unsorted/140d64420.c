@@ -188,7 +188,7 @@ L_b25:
     v39 = *(uint32_u *)local_a8;
     if ((v39 & 0x1e) > 9) {
         if ((v39 >> 9) & 1) {
-            sub_141a1bbd0(local_a8,   &v40);
+            ((uint128_t (*)(FD_ANYARGS))sub_141a1bbd0)(local_a8,   &v40);
         } else {
             v40 = sub_145282af0(local_a8);
         }

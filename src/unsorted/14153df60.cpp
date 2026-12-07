@@ -6,5 +6,5 @@
 
 int32_t class_1466374b0::vf13(void *a2, void *a3, uint8_t a4)
 {
-    return sub_141a74f10((void *)this + 40, a2, a3, a4);
+    return sub_141a74f10(((char *)((void *)this)) + 40, a2, a3, a4);
 }

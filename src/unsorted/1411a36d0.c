@@ -130,7 +130,7 @@ void sub_1411a36d0(struct s_1411a36d0_0 *a1)
         }
         local_158 = *(uint128_t *)v6;
         sub_144dc3790(&local_158, local_128);
-        sub_140d0cc10(v1, local_128, v2, 0.0,   &v11);
+        ((uint128_t (*)(FD_ANYARGS))sub_140d0cc10)(v1, local_128, v2, 0.0,   &v11);
         if ((uint8_t)v11 == 0) {
             sub_1411a3a50(a1); return;
         }

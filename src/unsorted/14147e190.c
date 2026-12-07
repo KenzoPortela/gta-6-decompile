@@ -76,12 +76,12 @@ int32_t sub_14147e190(uint64_t a1, uint64_t a2, uint8_t a3, void *a4, uint64_t a
                 if (a1 == 0) {
                     v11 = 0;
                 } else if (v1->f0x10_32 != 2) {
-                    v11 = sub_1422e3160(*(uint64_u *)a1, v1->f0x8_32, 0);
+                    v11 = ((uint128_t (*)(FD_ANYARGS))sub_1422e3160)(*(uint64_u *)a1, v1->f0x8_32, 0);
                 } else {
                     v12 = *(double_u *)a1;
                     v11 = (uint128_t)as_u64(v12 - f64_round_trunc(v12));
                 }
-                *(uint64_u *)local_20 = (uint64_t)sub_1422e31b0(v11, v1->f0x14_32, 0);
+                *(uint64_u *)local_20 = (uint64_t)((uint128_t (*)(FD_ANYARGS))sub_1422e31b0)(v11, v1->f0x14_32, 0);
                 v8 = sub_1422e33c0(local_20);
                 *(uint8_t *)a4 = v8;
                 return (uint32_t)(v2 != (uint8_t)v8) + 1;

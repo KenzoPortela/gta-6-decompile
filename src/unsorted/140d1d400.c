@@ -230,7 +230,7 @@ int32_t sub_140d1d7e0(struct s_140d1d7e0_0 *a1, uint32_t a2)
             local_98 = *(uint128_t *)(v2 + 112);
             sub_144dc3790(&local_98, local_88);
             v7 = *(float_u *)&local_88[8];
-            sub_144f46f40(*(uint32_u *)local_88, *(uint32_u *)&local_88[4], __noarg, __noarg,   &v8);
+            ((void (*)(FD_ANYARGS))sub_144f46f40)(*(uint32_u *)local_88, *(uint32_u *)&local_88[4], __noarg, __noarg,   &v8);
             if (!(f32_min_x86(v7 - as_f32((uint32_t)v8), v7) > 60.0f)) {
                 v9 = (uint32_t)sub_144dc06c0(a1->f0x88_32);
                 v10 = !((float)v9 * 0.001f > 10.0f);

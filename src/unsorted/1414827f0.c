@@ -387,7 +387,7 @@ void sub_141482e00(struct class_1465b6020 *a1, struct s_141482e00_1 *a2)
         v37 = (void *)a1->f0x330_64;
         a1->f0x338_16 = v36 + 1;
         v38 = v37 + ((uint32_t)(uint16_t)v36 << 5);
-        sub_14199c0b0(v38 + 16, v34, __noarg);
+        ((void (*)(FD_ANYARGS))sub_14199c0b0)(v38 + 16, v34, __noarg);
         *(uint64_u *)(v38 + 24) = a2->f0x14_64;
         *(uint128_t *)v38 = *(uint128_t *)a2;
     }

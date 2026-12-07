@@ -25,7 +25,7 @@ uint64_t class_14631faf0::vf3()
     }
     v3 = (int64_t)v2 << 2;
     v4 = 0;
-    while (*(uint32_u *)((void *)v1 + v4 + 648) != 0xdef18325) {
+    while (*(uint32_u *)(((char *)((void *)v1)) + v4 + 648) != 0xdef18325) {
         v4 = v4 + 4;
         if (v3 == v4) {
             return (uint64_t)v1;
@@ -33,12 +33,12 @@ uint64_t class_14631faf0::vf3()
     }
     v1 = (struct s_1415b02c0_32 *)this->vt->vf1(this);
     if (v1 != NULL) {
-        v5 = *(uint32_u *)((void *)v1 + 156);
+        v5 = *(uint32_u *)(((char *)((void *)v1)) + 156);
         v1 = (struct s_1415b02c0_32 *)sub_144da28f0(v5);
         if ((uint8_t)(uint64_t)v1 != 0) {
             v1 = (struct s_1415b02c0_32 *)sub_144f664d0(v5);
             if (v1 != NULL) {
-                *(uint8_t *)((void *)v1 + 24) = *(uint8_t *)((void *)v1 + 24) | 0x10;
+                *(uint8_t *)(((char *)((void *)v1)) + 24) = *(uint8_t *)(((char *)((void *)v1)) + 24) | 0x10;
             }
         }
     }

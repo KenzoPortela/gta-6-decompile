@@ -23,9 +23,9 @@ int32_t class_146370990::vf3(void *a2, struct s_1411a15b0_2 *a3)
         v7 = 0;
         v8 = 0;
         for (;;) {
-            v9 = v4 + v7;
-            if (*(uint32_u *)(v9 + 72) == v5) {
-                v8 = v8 + *(uint32_u *)(v9 + 48);
+            v9 = ((char *)(v4)) + v7;
+            if (*(uint32_u *)(((char *)(v9)) + 72) == v5) {
+                v8 = v8 + *(uint32_u *)(((char *)(v9)) + 48);
             }
             v7 = v7 + 80;
             if (v6 == v7) {

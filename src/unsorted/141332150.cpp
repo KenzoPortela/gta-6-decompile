@@ -15,12 +15,12 @@ struct class_14620dfe0 *class_14620dfe0::deleting_dtor(uint32_t a2)
     uint64_t v3, v7, v9;
     bool v10;
 
-    this->vt = (void *)&g_146622e80;
+    this->vt = ((struct class_14620dfe0_vtbl *)((void *)&g_146622e80));
     ((struct class_1466c7160 *)((struct class_1466c7160 *)this))->dtor();
     if (a2 == 0) {
         return this;
     }
-    v1 = *(ptr_u *)&g_14856e300;
+    v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_14856e300));
     v2 = ((uint64_t)this - v1->f0x0_64) / v1->f0x8_32;
     v3 = v1->f0x20_64;
     v4 = ((*(uint32_u *)(v1->f0x28_64 + ((uint64_t)v2 << 2)) & 0x7f000000) | v2) + 0x1000000;

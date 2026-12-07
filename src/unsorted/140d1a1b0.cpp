@@ -13,12 +13,12 @@ struct class_1461ad080 *class_1461ad080::ctor(uint32_t a2, uint64_t a3, uint32_t
     v1 = a6;
     v2 = a5;
     ((struct class_1461ad040 *)((struct class_1461ad040 *)this))->ctor(a2);
-    this->vt = (void *)&g_1461ad080;
+    this->vt = ((struct class_1461ad080_vtbl *)((void *)&g_1461ad080));
     local_30 = a3;
     if (a3 == 0) {
         this->f0x10_8 = 0;
     } else {
-        sub_144dac8f0((void *)this + 16, &local_30, 128);
+        sub_144dac8f0(((char *)((void *)this)) + 16, &local_30, 128);
     }
     this->f0x90_32 = a4;
     this->f0x94_32 = v2;

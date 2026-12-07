@@ -18,9 +18,9 @@ struct class_1461af2c0 *class_1461af2c0::vf4(uint64_t a2)
             a2 = (uint32_t)a2;
         }
     }
-    *(uint128_u *)((void *)this + 8) = 0;
+    *(uint128_u *)(((char *)((void *)this)) + 8) = 0;
     if ((uint32_t)a2 != 0) {
-        sub_144d9c130(this, 24);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 24);
     }
     return this;
 }

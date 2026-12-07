@@ -21,7 +21,7 @@ void sub_1414b0bf0(struct s_1407da290_0 *a1, struct s_1414b0bf0_1 *a2)
     uint128_t local_48;
 
     v1 = *(uint32_u *)(g_14633b6ec + ((int64_t)(int32_t)a2->f0x3c_32 << 4));
-    sub_144fd9dd0(&local_80, sub_14023cb90(224));
+    sub_144fd9dd0(&local_80, ((uint64_t (*)(FD_ANYARGS))sub_14023cb90)(224));
     local_48 = *(uint128_t *)a2;
     v2 = a2->f0x30_32;
     local_78 = 0;

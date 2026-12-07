@@ -16,19 +16,19 @@ struct class_14671a1e0 *class_14671a1e0::ctor(struct s_1408f87b0_0 *a2)
     uint64_t local_50;
     uint64_t local_48;
 
-    this->vt = (void *)&g_14655d050;
+    this->vt = ((struct class_14671a1e0_vtbl *)((void *)&g_14655d050));
     v1 = a2->f0xd_64;
     this->f0x8_64 = a2->f0x8_64;
     this->f0xd_64 = v1;
-    this->vt = (void *)&g_14671a1e0;
+    this->vt = ((struct class_14671a1e0_vtbl *)((void *)&g_14671a1e0));
     this->f0x18_64 = a2->f0x18_64;
-    *(uint128_u *)((void *)this + 32) = *(uint128_u *)((void *)a2 + 32);
+    *(uint128_u *)(((char *)((void *)this)) + 32) = *(uint128_u *)(((char *)((void *)a2)) + 32);
     this->f0x30_32 = a2->f0x30_32;
     this->f0x34_32 = a2->f0x34_32;
     this->f0x40_32 = a2->f0x40_32;
     this->f0x38_64 = (uint64_t)&g_14671a1f8;
-    sub_1409ef500((void *)this + 72, (void *)a2 + 72);
-    v2 = (void *)this + 112;
+    sub_1409ef500(((struct s_140058f30_0 *)(((char *)((void *)this)) + 72)), ((struct s_1400095e0_32 *)(((char *)((void *)a2)) + 72)));
+    v2 = ((char *)((void *)this)) + 112;
     this->f0x58_32 = a2->f0x58_32;
     this->f0x68_64 = (uint64_t)v2;
     this->f0x60_64 = 4;
@@ -46,16 +46,16 @@ struct class_14671a1e0 *class_14671a1e0::ctor(struct s_1408f87b0_0 *a2)
         }
         v6 = (uint64_t)v3 * 0xffffffffffffffc8;
         v7 = 24;
-        v8 = v2 + 32;
+        v8 = ((char *)(v2)) + 32;
         for (;;) {
-            v9 = v4 + v7;
-            *(uint32_u *)(v8 - 24) = *(uint32_u *)(v9 - 16);
-            *(ptr_u *)(v8 - 32) = (void *)&g_14671a208;
-            v10 = v8 - 8;
+            v9 = ((char *)(v4)) + v7;
+            *(uint32_u *)(((char *)(v8)) - 24) = *(uint32_u *)(((char *)(v9)) - 16);
+            *(ptr_u *)(((char *)(v8)) - 32) = (void *)&g_14671a208;
+            v10 = ((char *)(v8)) - 8;
             *(ptr_u *)v10 = v8;
-            v11 = v8 - 16;
+            v11 = ((char *)(v8)) - 16;
             *(uint64_u *)v11 = 1;
-            v12 = *(uint32_u *)(v9 - 4);
+            v12 = *(uint32_u *)(((char *)(v9)) - 4);
             if (v12 == 0) goto continue_b6;
             v13 = *(ptr_u *)v9;
             v14 = ((uint64_t)v12 << 3) + ((uint64_t)v12 << 4);
@@ -72,11 +72,11 @@ struct class_14671a1e0 *class_14671a1e0::ctor(struct s_1408f87b0_0 *a2)
                 v15 = v8;
             }
             memcpy(v15, v13, v14);
-            *(uint32_u *)(v8 - 12) = v12;
+            *(uint32_u *)(((char *)(v8)) - 12) = v12;
         continue_b6:
             if (v6 + v7 != -32) {
                 v7 = v7 + 56;
-                v8 = v8 + 56;
+                v8 = ((char *)(v8)) + 56;
             } else {
                 break;
             }
@@ -88,23 +88,23 @@ struct class_14671a1e0 *class_14671a1e0::ctor(struct s_1408f87b0_0 *a2)
     v16 = a2->f0x154_32;
     if (v16 != 0) {
         v17 = (void *)a2->f0x158_64;
-        sub_1427c8570((void *)this + 336, v16);
+        sub_1427c8570(((struct s_140253d00_0 *)(((char *)((void *)this)) + 336)), v16);
         v18 = (void *)this->f0x158_64;
         v19 = ((uint64_t)v16 << 3) + ((uint64_t)v16 << 4);
         v20 = 0;
         do {
-            v21 = v18 + v20;
+            v21 = ((char *)(v18)) + v20;
             if (v21 != NULL) {
-                v22 = v17 + v20;
-                *(uint32_u *)(v21 + 8) = *(uint32_u *)(v22 + 8);
+                v22 = ((char *)(v17)) + v20;
+                *(uint32_u *)(((char *)(v21)) + 8) = *(uint32_u *)(((char *)(v22)) + 8);
                 *(ptr_u *)v21 = (void *)&g_1462feb60;
-                *(uint32_u *)(v21 + 16) = *(uint32_u *)(v22 + 16);
+                *(uint32_u *)(((char *)(v21)) + 16) = *(uint32_u *)(((char *)(v22)) + 16);
             }
             v20 = v20 + 24;
         } while (v19 != v20);
         this->f0x154_32 = v16;
     }
-    ((struct class_14655d110 *)((struct class_14655d110 *)((uint64_t)this + 448)))->ctor((void *)a2 + 448);
+    ((struct class_14655d110 *)((struct class_14655d110 *)((uint64_t)this + 448)))->ctor(((struct s_1409ef5e0_1 *)(((char *)((void *)a2)) + 448)));
     this->f0x1e0_32 = a2->f0x1e0_32;
     this->f0x1e4_8 = a2->f0x1e4_8;
     this->f0x1e5_8 = a2->f0x1e5_8;

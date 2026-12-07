@@ -21,7 +21,7 @@ void *sub_140e4e9d0(void *a1)
 
     v1 = strlen(a1);
     if (v1 == 0 || *(uint8_t *)(a1 + v1 - 1) != 47) {
-        sub_144f66800(1, a1,   &v2);
+        ((uint64_t (*)(FD_ANYARGS))sub_144f66800)(1, a1,   &v2);
         local_50 = v2;
         v3 = *(uint32_u *)&g_1478f5e28;
         for (;;) {

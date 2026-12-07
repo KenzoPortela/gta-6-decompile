@@ -38,7 +38,7 @@ void sub_140f56c20(void)
     v4 = v1->f0x18_32;
     v5 = v1->f0x1c_32;
     v6 = v3 > v2 ? v3 : v2;
-    v7 = (uint32_t)sub_144f86280((uint8_t)v3);
+    v7 = (uint32_t)((int32_t (*)(FD_ANYARGS))sub_144f86280)((uint8_t)v3);
     v8 = v7 > 3;
     if (v8) {
         if (*(uint8_t *)&g_14a9e8acc != 1) {

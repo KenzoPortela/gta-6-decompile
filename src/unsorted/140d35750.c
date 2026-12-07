@@ -36,7 +36,7 @@ int8_t sub_140d35750(uint128_t a1)
 
 void sub_140d35760(uint128_t a1)
 {
-    sub_140d35770(a1); return;
+    ((void (*)(FD_ANYARGS))sub_140d35770)(a1); return;
 }
 
 void sub_140d35770(void)
@@ -280,7 +280,7 @@ int32_t sub_140d35af0(struct s_140d35af0_0 *a1, uint32_t a2, void *a3)
         if (v11 == NULL) {
             return 0;
         }
-        sub_143b2a480(v6->f0x14_32, v6->f0x18_32,   &v12);
+        ((void (*)(FD_ANYARGS))sub_143b2a480)(v6->f0x14_32, v6->f0x18_32,   &v12);
         v13 = (void *)a1 + 112;
         local_188 = *(uint128_t *)v13;
         sub_144dc3790(&local_188, local_168);

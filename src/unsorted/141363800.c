@@ -131,7 +131,7 @@ void sub_141363a20(struct s_141363a20_0 *a1, uint8_t a2)
                 if (v5 == NULL) {
                     v2 = 0;
                 } else {
-                    sub_145038660(v5,   &v6);
+                    ((int32_t (*)(FD_ANYARGS))sub_145038660)(v5,   &v6);
                     v1 = (struct s_141363a20_32 *)a1->f0x848_64;
                     v2 = (uint32_t)v6;
                 }

@@ -483,7 +483,7 @@ void sub_140cf9e00(struct s_140cf9e00_0 *a1)
                         v128 = ((uint64_t)v127 << 1) + (uint64_t)g_149e4a210;
                         v129 = atomic_add16(v128, 1);
                     }
-                    v130 = (struct s_1400b2470_0 *)sub_144fab510(2);
+                    v130 = (struct s_1400b2470_0 *)((struct class_1463dde30 * (*)(FD_ANYARGS))sub_144fab510)(2);
                     v131 = *(uint16_u *)&local_1a8[114];
                     if (v131 > 8963) {
                         v132 = v127;

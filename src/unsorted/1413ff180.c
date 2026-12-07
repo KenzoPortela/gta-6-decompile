@@ -58,7 +58,7 @@ struct s_140aeb590_16 *sub_1413ff180(struct s_1413ff180_0 *a1, uint64_t a2, uint
                         v9 = *(uint32_u *)(v8 + 4);
                         if ((int32_t)v9 < 0) {
                             if ((v9 >> 30) & 1) {
-                                v10 = (struct s_1413ff180_36 *)sub_1414a2270(v9, 80);
+                                v10 = (struct s_1413ff180_36 *)((void * (*)(FD_ANYARGS))sub_1414a2270)(v9, 80);
                             } else {
                                 v11 = v9 & 0x3fffffff;
                                 v10 = (void *)&g_14abc3cb0 + ((v11 << 7) + (v11 << 3));

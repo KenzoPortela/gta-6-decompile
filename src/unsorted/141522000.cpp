@@ -29,11 +29,11 @@ uint64_t sub_141522000(struct s_141522000_0 *a1, uint32_t a2, void *a3)
         v2 = (void *)a1->f0x130_64;
         v3 = ((uint64_t)v1 << 4) + (uint64_t)v2;
         for (;;) {
-            v4 = ((fn_t)*(uint64_u *)(v2 + 8))(*(uint64_u *)v2, a2);
+            v4 = ((fn_t)*(uint64_u *)(((char *)(v2)) + 8))(*(uint64_u *)v2, a2);
             if ((uint8_t)v4 != 0) {
                 return v4;
             }
-            v2 = v2 + 16;
+            v2 = ((char *)(v2)) + 16;
             if ((uint64_t)v2 == v3) break;
         }
     }
@@ -44,7 +44,7 @@ uint64_t sub_141522000(struct s_141522000_0 *a1, uint32_t a2, void *a3)
         return v4;
     }
     sub_141522160(a3);
-    v5 = *(ptr_u *)&g_1499ab1c0;
+    v5 = ((struct class_146628a10 *)(*(ptr_u *)&g_1499ab1c0));
     v6 = ((uint64_t)a3 - v5->f0x0_64) / v5->f0x8_32;
     v7 = (*(uint32_u *)(v5->f0x28_64 + ((uint64_t)v6 << 2)) & 0xfffe0000) | v6;
     v8 = v7 < 0xfffe0000 ? v7 + 0x20000 : (v6 & 0x1ffff) | 0x20000;
@@ -71,7 +71,7 @@ uint64_t sub_141522000(struct s_141522000_0 *a1, uint32_t a2, void *a3)
 
 void sub_141522160(void *a1)
 {
-    sub_141522170(a1 + 88); return;
+    sub_141522170(((struct s_140054850_0 *)(((char *)(a1)) + 88))); return;
 }
 
 void sub_141522170(struct s_141522170_0 *a1)
@@ -109,7 +109,7 @@ void sub_1415221d0(struct s_1415221d0_0 *a1)
         v3 = (uint64_t)v1 << 2;
         v4 = 0;
         for (;;) {
-            sub_1456d02e0(*(uint32_u *)(v2 + v4));
+            sub_1456d02e0(*(uint32_u *)(((char *)(v2)) + v4));
             v4 = v4 + 4;
             if (v3 == v4) break;
         }
@@ -124,17 +124,17 @@ void sub_1415221d0(struct s_1415221d0_0 *a1)
     v7 = (uint64_t)v5 << 2;
     v8 = 0;
     for (;;) {
-        v9 = *(uint32_u *)(v6 + v8);
+        v9 = *(uint32_u *)(((char *)(v6)) + v8);
         if (v9 != 0x1ffff) {
-            v10 = *(ptr_u *)&g_14abbe2e8;
+            v10 = ((struct s_140001440_34 *)(*(ptr_u *)&g_14abbe2e8));
             v11 = v9 & 0x1ffff;
             v12 = *(uint32_u *)(v10->f0x28_64 + ((uint64_t)v11 << 2));
             if ((~v12 & v10->f0x30_32) == 0) {
                 if ((v12 & 0x7fe0000) == (v9 & 0xfffe0000)) {
                     v13 = (void *)v10->f0x0_64;
                     if (v13 != NULL) {
-                        v14 = v13 + v11 * v10->f0x8_32;
-                        if ((uint8_t)sub_144f40610(*(uint32_u *)(v14 + 156)) != 0) {
+                        v14 = ((char *)(v13)) + v11 * v10->f0x8_32;
+                        if ((uint8_t)sub_144f40610(*(uint32_u *)(((char *)(v14)) + 156)) != 0) {
                             ((struct class_1462e6510 *)((struct class_1462e6510 *)v14))->class_14633e180__vf79_off1();
                         }
                     }

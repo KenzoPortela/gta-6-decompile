@@ -180,7 +180,7 @@ int8_t sub_141283170(struct s_141283170_0 *a1)
                 v37 = v35 + 1;
                 a1->f0x110_32 = v37;
                 *(ptr_u *)(v36 + ((uint64_t)v35 << 3)) = v19;
-                sub_14503e5b0(v19, (uint8_t)v37);
+                ((void (*)(FD_ANYARGS))sub_14503e5b0)(v19, (uint8_t)v37);
                 v38 = a1->f0xf8_64 + ((uint64_t)a1->f0x108_32 << 3) + 6;
                 *(uint16_u *)v38 = *(uint16_u *)v38 | 0x9000;
                 v39 = a1->f0x110_32;
@@ -695,7 +695,7 @@ L_b46:
     a1->f0x48_32 = 0;
     v86 = (struct s_14503e5c0_0 *)a1->f0x28_64;
     if (v86 != NULL) {
-        sub_14503e5c0(v86, 96);
+        ((void (*)(FD_ANYARGS))sub_14503e5c0)(v86, 96);
     }
     a1->f0x28_64 = 0;
     return;

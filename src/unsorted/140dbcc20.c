@@ -75,7 +75,7 @@ int32_t sub_140dbcc20(struct s_140dbcc20_0 *a1, struct s_140dbcc20_1 *a2, uint64
             v4 = v_fsub32x4(local_98, *(uint128_u *)local_a8);
             v5 = v_shuffle32x4(v_fmul32x4(v4, v4), 0, 0, 1, 2, 7);
             v6 = v_fadd32x4(v_shuffle32x4(v5, v5, 0, 2, 4, 6), v_shuffle32x4(v5, v5, 1, 3, 5, 7));
-            sub_140bc7f80(2, a1, a2, v3, 0, 0, 1,   &v7);
+            ((__regs_t (*)(FD_ANYARGS))sub_140bc7f80)(2, a1, a2, v3, 0, 0, 1,   &v7);
             if (as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v6, v6, 0, 2, 4, 6), v_shuffle32x4(v6, v6, 1, 3, 5, 7))) > as_f32((uint32_t)v7) * as_f32((uint32_t)v7)) {
                 return 141;
             }

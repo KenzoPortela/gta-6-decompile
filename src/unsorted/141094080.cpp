@@ -15,7 +15,7 @@ void class_14639c3d0::vf57(uint32_t a2)
         v3 = (uint32_t)v1 << 3;
         v4 = 0;
         do {
-            v5 = *(ptr_u *)(v2 + v4);
+            v5 = *(ptr_u *)(((char *)(v2)) + v4);
             VCALL(v5, 57)(v5, a2);
             v4 = v4 + 8;
         } while (v3 != v4);

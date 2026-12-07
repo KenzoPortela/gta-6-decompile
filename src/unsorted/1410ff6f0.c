@@ -61,7 +61,7 @@ uint64_t sub_1410ff7b0(struct s_1410ff7b0_0 *a1, struct s_1405f0ff0_0 *a2)
     uint32_t v1;
 
     v1 = a1->f0x8_32;
-    return sub_1405f0ff0(a2, ((uint64_t)a1->f0x0_32 << 32) | a1->f0x4_32, ((uint64_t)v1 << 32) | a1->f0xc_32, (uint64_t)v1 << 32);
+    return ((void (*)(FD_ANYARGS))sub_1405f0ff0)(a2, ((uint64_t)a1->f0x0_32 << 32) | a1->f0x4_32, ((uint64_t)v1 << 32) | a1->f0xc_32, (uint64_t)v1 << 32);
 }
 
 void *sub_1410ff7e0(uint32_t a1, void *a2, struct s_1454164a0_2 *a3)

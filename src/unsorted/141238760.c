@@ -70,7 +70,7 @@ L_b3:
         sub_144e3dcc0(a1->f0xe4_32);
     }
     if (a2->f0x0_32 - 10 <= 5) {
-        sub_144ea5700(a1,   &v5);
+        ((uint128_t (*)(FD_ANYARGS))sub_144ea5700)(a1,   &v5);
         sub_1453b3b70(v5);
     }
     sub_144efb9c0(a1, 1);

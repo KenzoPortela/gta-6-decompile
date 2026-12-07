@@ -102,7 +102,7 @@ int8_t sub_14152c210(struct s_14152c210_0 *a1, uint128_t a2)
             v10 = (uint32_t)(v8 - 1);
             v11 = v2 + (v10 << 3);
             v12 = *(ptr_u *)v11;
-            sub_14152c7e0(v12, a1->f0x28_64,   &v13);
+            ((__regs_t (*)(FD_ANYARGS))sub_14152c7e0)(v12, a1->f0x28_64,   &v13);
             v14 = *(ptr_u *)v11;
             v7 = v9 > as_f32((uint32_t)v13) ? v12 : v7;
             v15 = v14->f0x60_64;
@@ -438,7 +438,7 @@ __regs_t sub_14152c7e0(struct s_14152c7e0_0 *a1, struct s_14152c7e0_1 *a2)
             local_98 = v4;
             v25 = v_fconvert64to32x2(v_fmuladd64x2(v13, v_sitof32to64x2((uint64_t)v_sext16to32x4((uint64_t)v24)), v14));
             v26 = v_fadd32x4(v_shuffle32x4(v_shuffle32x4(insert128(v21, v25, 64, 64), (uint128_t)v25, 0, 2, 5, 7), v21, 0, 1, 2, 4), v_fconvert64to32x4(v_fmuladd64x4(v_fneg64x4(v_sitof32to64x4(v_sext16to32x4((uint64_t)v_shuffle16x8(v19, v19, 0, 1, 2, 0, 4, 5, 6, 7)))), v_shuffle64x4(v22, v22, 0, 1, 2, 0), v_fneg64x4(v_shuffle64x4(v23, v23, 0, 1, 2, 0)))));
-            rax = sub_145448630(&local_68, &local_98, &local_a8, v7, v6 + ((uint32_t)v11 << 4));
+            rax = ((uint64_t (*)(FD_ANYARGS))sub_145448630)(&local_68, &local_98, &local_a8, v7, v6 + ((uint32_t)v11 << 4));
             v27 = local_68;
             v28 = local_b8;
             v29 = v_shuffle32x4(v_fmul32x4(v26, v26), 0, 0, 1, 2, 7);

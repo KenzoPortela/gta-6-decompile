@@ -8,7 +8,7 @@
 uint64_t sub_1415b2ee0(struct s_1415b2ee0_0 *a1)
 {
     a1->f0x28c_32 = *(uint32_u *)&g_14abbef40;
-    return sub_1415b2f00((void *)a1 + 392);
+    return ((uint64_t (*)(FD_ANYARGS))sub_1415b2f00)((void *)a1 + 392);
 }
 
 void sub_1415b2f00(struct s_1415b2f00_0 *a1)

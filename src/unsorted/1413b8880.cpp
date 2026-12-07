@@ -25,21 +25,21 @@ uint64_t sub_1413b8880(struct class_14619dba0 *a1)
     uint64_t local_28;
     uint8_t local_20[8];
 
-    v1 = (void *)a1 + 368;
-    sub_1413b8950(a1->f0x88_64, a1->f0x198_64, &local_28);
-    v2 = sub_1413b89a0(v1, local_28);
-    if ((uint8_t)sub_1413b8930(a1->f0x88_64, a1->f0x198_64) == 0) {
-        if ((uint8_t)sub_1413b89f0(a1->f0x88_64, a1->f0x190_32) != 0) {
+    v1 = ((char *)((void *)a1)) + 368;
+    sub_1413b8950(((struct s_140040120_33 *)(a1->f0x88_64)), a1->f0x198_64, &local_28);
+    v2 = sub_1413b89a0(((struct s_1404f4210_37 *)(v1)), local_28);
+    if ((uint8_t)sub_1413b8930(((struct s_140040120_33 *)(a1->f0x88_64)), a1->f0x198_64) == 0) {
+        if ((uint8_t)sub_1413b89f0(((struct s_140040120_33 *)(a1->f0x88_64)), a1->f0x190_32) != 0) {
             v3 = 4;
         } else if ((uint8_t)((struct class_14619de90 *)(a1))->sub_1415be8b0() == 0) {
             v3 = 0;
         } else {
-            v3 = ((struct class_14619de90 *)(a1))->sub_1413b8c10(local_20);
+            v3 = ((struct class_14619de90 *)(a1))->sub_1413b8c10(((struct s_140196350_32 *)(local_20)));
         }
     } else if ((uint8_t)v2 == 0) {
         v3 = 2;
     } else {
-        v3 = (uint64_t)(uint8_t)sub_1413b8a20(v1) * 3 + 1;
+        v3 = (uint64_t)(uint8_t)sub_1413b8a20(((struct s_1404f4210_37 *)(v1))) * 3 + 1;
     }
     return v3;
 }
@@ -127,7 +127,7 @@ int32_t sub_1413b8a20(struct s_1413b8a20_0 *a1)
             }
             v5 = *(uint32_u *)&g_1498d4ad8;
             if (v5 == 0) {
-                sub_140323580(&g_1498d4ae8);
+                sub_140323580(((struct s_14002cd70_36 *)(&g_1498d4ae8)));
                 return 0;
             }
             v6 = *(ptr_u *)&g_1498d4ae0;
@@ -136,17 +136,17 @@ int32_t sub_1413b8a20(struct s_1413b8a20_0 *a1)
             v9 = (uint32_t)v1 >> 7;
             for (;;) {
                 v10 = v9 & v7;
-                v11 = v6 + (uint64_t)v10 * 272;
+                v11 = ((char *)(v6)) + (uint64_t)v10 * 272;
                 v12 = *(uint128_t *)v11;
                 v13 = movemask8x16(v_eq8x16(v12, v_shuffle8x16(v8, v8, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
                 if (v13 != 0) {
-                    v14 = v11 + 16;
+                    v14 = ((char *)(v11)) + 16;
                     v15 = (uint16_t)v13;
                     do {
                         v16 = ctz32(v15);
-                        if (*(uint64_u *)(v14 + (v16 << 4)) != v1) goto continue_1413b8b7f;
+                        if (*(uint64_u *)(((char *)(v14)) + (v16 << 4)) != v1) goto continue_1413b8b7f;
                         v17 = v16 | (v10 << 4);
-                        sub_140323580(&g_1498d4ae8);
+                        sub_140323580(((struct s_14002cd70_36 *)(&g_1498d4ae8)));
                         if (v17 == -1) {
                             return 0;
                         }
@@ -167,7 +167,7 @@ int32_t sub_1413b8a20(struct s_1413b8a20_0 *a1)
                 if (movemask8x16(v_select8x16(v12, v_neg8x16(v12), v12) & v_ne8x16(v12, 0)) != 0) break;
                 v9 = v10 + 1;
             }
-            sub_140323580(&g_1498d4ae8);
+            sub_140323580(((struct s_14002cd70_36 *)(&g_1498d4ae8)));
             return 0;
         }
         v21 = v2;
@@ -225,13 +225,13 @@ int32_t class_14619de90::sub_1413b8c10(struct s_140196350_32 *a2)
     local_3d = 0;
     local_3e = 0;
     a2->f0x0_64 = 0;
-    sub_1415be910(this->f0x88_64, this->f0x188_64, &local_30);
-    sub_140b85c70(this->f0x88_64, this->f0x190_32, &local_3c);
+    sub_1415be910(((struct s_140040120_33 *)(this->f0x88_64)), this->f0x188_64, &local_30);
+    sub_140b85c70(((struct s_140040120_33 *)(this->f0x88_64)), this->f0x190_32, &local_3c);
     v1 = local_30;
     if (v1 != 0) {
         v2 = local_3c;
         if (v2 != 0) {
-            sub_14076c770(&local_38, v1, v2, &local_3d, &local_3e);
+            sub_14076c770(&local_38, v1, v2, &local_3d, ((uint64_t)(&local_3e)));
             v3 = local_38;
             a2->f0x0_64 = v3;
             v4 = v_shuffle32x4((uint128_t)v3, (uint128_t)v3, 1, 1, 3, 3);

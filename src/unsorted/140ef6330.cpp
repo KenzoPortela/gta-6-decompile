@@ -10,7 +10,7 @@ uint64_t class_146641fa0::vf4()
     struct s_140ef6360_0 *v1;
 
     v1 = (struct s_140ef6360_0 *)sub_144eb0860();
-    return sub_140ef6360(v1, this->f0x10_32, (void *)this + 24);
+    return sub_140ef6360(v1, this->f0x10_32, ((struct s_140ef6360_2 *)(((char *)((void *)this)) + 24)));
 }
 
 uint64_t sub_140ef6360(struct s_140ef6360_0 *a1, uint32_t a2, struct s_140ef6360_2 *a3)

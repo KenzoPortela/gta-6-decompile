@@ -24,7 +24,7 @@ void class_1461ecf98::sub_14102d1c0(struct s_140004430_0 *a2)
         a2->f0x12320_64 = v2;
         a2->f0x12522_8 = a2->f0x12522_8 | 0x80;
     }
-    v3 = (void *)this + 16;
+    v3 = ((char *)((void *)this)) + 16;
     v4 = (uint32_t)this->f0x1c_16 & 0xfff;
     if (a2->f0x12420_64 != (uint64_t)v3 || a2->f0x12538_64 != v4) {
         a2->f0x12420_64 = (uint64_t)v3;

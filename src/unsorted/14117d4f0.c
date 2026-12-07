@@ -80,7 +80,7 @@ uint64_t sub_14117d680(void *a1, uint16_t a2, uint8_t a3)
     if (v1 == NULL) {
         return (uint64_t)&g_147614030;
     }
-    return sub_14117d6c0(v1, a3, 0);
+    return ((void * (*)(FD_ANYARGS))sub_14117d6c0)(v1, a3, 0);
 }
 
 void *sub_14117d6c0(struct s_14117d6c0_0 *a1, uint8_t a2)

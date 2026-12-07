@@ -17,8 +17,8 @@ struct class_1466e0030 *class_1466e0030::ctor(struct s_140007b80_0 *a2, struct s
 
     local_28 = 0;
     ((struct class_1466e1680 *)((struct class_1466e1680 *)this))->ctor(a2, &local_28);
-    this->vt = (void *)&g_1466e0030;
-    sub_145224aa0((void *)this + 1168, a3);
+    this->vt = ((struct class_1466e0030_vtbl *)((void *)&g_1466e0030));
+    sub_145224aa0(((struct s_1400ff690_0 *)(((char *)((void *)this)) + 1168)), a3);
     this->f0x514_64 = 0x3f00000000000000;
     this->f0x51c_64 = 0;
     this->f0x532_8 = 0;
@@ -30,9 +30,9 @@ struct class_1466e0030 *class_1466e0030::ctor(struct s_140007b80_0 *a2, struct s
 
 void sub_141611520(struct class_1466e0030 *a1)
 {
-    *(v256_u *)((void *)a1 + 1232) = v256(0, 0, 0, 0);
-    *(uint64_u *)((void *)a1 + 1264) = 0x404000003f000000;
-    *(uint64_u *)((void *)a1 + 1272) = 0x3f99999a40400000;
+    *(v256_u *)(((char *)((void *)a1)) + 1232) = v256(0, 0, 0, 0);
+    *(uint64_u *)(((char *)((void *)a1)) + 1264) = 0x404000003f000000;
+    *(uint64_u *)(((char *)((void *)a1)) + 1272) = 0x3f99999a40400000;
     a1->f0x50c_32 = *(uint32_u *)&g_14a955120;
     a1->f0x5e4_32 = 0xffffffff;
     a1->f0x500_64 = 0xbf800000;
@@ -61,7 +61,7 @@ void sub_141611520(struct class_1466e0030 *a1)
     a1->f0x544_8 = 1;
     a1->f0x545_64 = 0;
     a1->f0x54d_16 = 1;
-    memcpy((void *)a1 + 1360, &g_14a94e1c8, 140);
+    memcpy(((char *)((void *)a1)) + 1360, &g_14a94e1c8, 140);
     a1->f0x5dc_32 = 0;
     a1->f0x3d0_8 = a1->f0x3d0_8 | 0x10;
     a1->f0x3da_8 = a1->f0x3da_8 | 0x80;

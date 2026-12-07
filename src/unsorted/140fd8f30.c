@@ -27,7 +27,7 @@ uint64_t sub_140fd8f30(struct s_140fd8f30_0 *a1)
     v3 = a1->f0x88_32;
     if (v2 == NULL || (v2->f0x98_8 & 2) != 0) {
         local_28 = v1;
-        sub_144e75ec0(&local_28, 0,   &v4);
+        ((uint64_t (*)(FD_ANYARGS))sub_144e75ec0)(&local_28, 0,   &v4);
         v2 = (struct s_140fd8f30_32 *)sub_140fd90f0(v3, v4);
         if ((uint8_t)(uint64_t)v2 == 0) {
             return (uint64_t)v2;

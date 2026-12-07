@@ -14,5 +14,5 @@ void *class_146631be0::vf25(struct s_140096f50_44 *a2, uint32_t a3)
     if (v1 == v2) {
         return v2;
     }
-    return VCALL(v1, 0)(v1, 1);
+    return ((void *)(VCALL(v1, 0)(v1, 1)));
 }

@@ -88,7 +88,7 @@ void sub_141080de0(struct s_141080de0_0 *a1)
     if (v12 != 0) {
         sub_144d9c130(v12);
     }
-    sub_144d9c130(v1, 184);
+    ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 184);
     a1->f0x10_64 = 0;
     return;
 }

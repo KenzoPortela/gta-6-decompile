@@ -38,7 +38,7 @@ uint64_t sub_140dc03b0(struct s_140dc03b0_0 *a1, uint8_t a2, void *a3)
         if ((uint32_t)v5 == 0) {
             return 0;
         }
-        if ((uint32_t)sub_144dc06c0((uint32_t)v5, 45)   > 0xea5f) {
+        if ((uint32_t)((int32_t (*)(FD_ANYARGS))sub_144dc06c0)((uint32_t)v5, 45)   > 0xea5f) {
             return 0;
         }
         if (!(a1->f0x58_f32 > 0.001f)) {

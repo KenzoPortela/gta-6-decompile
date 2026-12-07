@@ -39,7 +39,7 @@ uint64_t class_14655d930::vf1(struct s_140d00eb0_1 *a2)
         } else {
             this->f0x69_8 = v4 == 404;
             sub_141d106a0(0x1069f3d4, 0);
-            v1 = *(ptr_u *)&g_1498fa218;
+            v1 = ((struct s_1401bbfd0_0 *)(*(ptr_u *)&g_1498fa218));
             if (v1->f0xe5_8 == 0) {
                 v1->f0xe5_8 = 1;
             }

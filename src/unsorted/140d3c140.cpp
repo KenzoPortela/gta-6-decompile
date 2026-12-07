@@ -6,7 +6,7 @@
 
 int8_t class_1465b60b0::vf25()
 {
-    sub_1451245b0((void *)this + 408, 1);
+    sub_1451245b0(((char *)((void *)this)) + 408, 1);
     this->vt->vf10(this, this->f0x320_64);
     return 1;
 }

@@ -45,7 +45,7 @@ int32_t sub_1415b9640(struct s_1415b9640_0 *a1, uint32_t a2)
     v11 = ((v10 >> 16) ^ v10) * 0x85ebca6b;
     v12 = ((v11 >> 13) ^ v11) * 0xc2b2ae35;
     v13 = v12 >> 16;
-    sub_140004b40(&g_147663cc0, __noarg, __noarg);
+    ((void * (*)(FD_ANYARGS))sub_140004b40)(&g_147663cc0, __noarg, __noarg);
     v14 = (struct s_1415b9640_34 *)a1->f0x20_64;
     v15 = v14 == NULL;
     if (v15) {

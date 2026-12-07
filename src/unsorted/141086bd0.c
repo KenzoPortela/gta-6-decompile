@@ -5,7 +5,7 @@
 
 uint64_t sub_141086bd0(void *a1, struct s_141086bd0_1 *a2)
 {
-    return sub_141086be0(a2->f0x40_64, *(uint8_t *)a1);
+    return ((uint64_t (*)(FD_ANYARGS))sub_141086be0)(a2->f0x40_64, *(uint8_t *)a1);
 }
 
 void sub_141086be0(struct s_141086be0_0 *a1, uint8_t a2)

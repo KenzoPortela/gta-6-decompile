@@ -38,7 +38,7 @@ int32_t sub_1412d88b0(struct s_1412d88b0_0 *a1)
             if (v8 == NULL) goto continue_b8;
             do {
                 v9 = (struct s_1412d88b0_35 *)v8->f0x40_64;
-                sub_144d9c130(v8, 72);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v8, 72);
                 v8 = v9;
             } while (v8 != NULL);
             v7 = a1->f0x20_32;
@@ -62,7 +62,7 @@ int32_t sub_1412d88b0(struct s_1412d88b0_0 *a1)
             if (v14 == NULL) goto continue_b16;
             do {
                 v15 = (struct s_1412d88b0_36 *)v14->f0x30_64;
-                sub_144d9c130(v14, 56);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v14, 56);
                 v14 = v15;
             } while (v14 != NULL);
             v13 = a1->f0x38_32;

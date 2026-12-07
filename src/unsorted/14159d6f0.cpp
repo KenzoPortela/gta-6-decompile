@@ -24,8 +24,8 @@ uint64_t class_146308290::vf10()
         if (self->f0x344_8 == v1) {
             v6 = atomic_cas8((uint64_t)&self->f0x344_8, v1, v4);
         }
-        sub_1418268c0((void *)self + 1064);
-        v3 = sub_141fbae20((void *)self + 1208);
+        sub_1418268c0(((struct s_1418268c0_0 *)(((char *)((void *)self)) + 1064)));
+        v3 = sub_141fbae20(((struct s_141fbae20_0 *)(((char *)((void *)self)) + 1208)));
         self->f0x3b0_8 = self->f0x3b0_8 | 2;
     }
     return v3;

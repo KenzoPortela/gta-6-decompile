@@ -81,7 +81,7 @@ void sub_141130590(void *a1, uint128_t a2, float a3, uint32_t a4, uint8_t a5, ui
             }
             if (v19 <= 31) {
                 if ((uint32_t)f32_to_i64_trunc(a3 * 1000.0f) + *(uint32_u *)&g_14abbef40 <= *(uint32_u *)(g_1477b11a8 + (v19 << 5))) {
-                    sub_140323580(&g_1477b15a0, 144); return;
+                    ((void (*)(FD_ANYARGS))sub_140323580)(&g_1477b15a0, 144); return;
                 }
             }
         }

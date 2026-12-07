@@ -25,7 +25,7 @@ uint64_t sub_141208cd0(struct s_141208cd0_0 *a1, uint8_t a2, uint8_t a3)
 struct class_1461ac870 *class_1461ac870::ctor(uint32_t a2, uint8_t a3)
 {
     ((struct class_1461ad5a0 *)((struct class_1461ad5a0 *)this))->ctor_2(a2);
-    this->vt = (void *)&g_1461ac870;
+    this->vt = ((struct class_1461ac870_vtbl *)((void *)&g_1461ac870));
     this->f0x18_8 = a3;
     return this;
 }
@@ -33,7 +33,7 @@ struct class_1461ac870 *class_1461ac870::ctor(uint32_t a2, uint8_t a3)
 struct class_1461ad5a0 *class_1461ad5a0::ctor_2(uint32_t a2)
 {
     ((struct class_1461ad520 *)((struct class_1461ad520 *)this))->ctor_2(a2);
-    this->vt = (void *)&g_1461ad5a0;
+    this->vt = ((struct class_1461ad5a0_vtbl *)((void *)&g_1461ad5a0));
     this->f0x10_8 = 0;
     return this;
 }

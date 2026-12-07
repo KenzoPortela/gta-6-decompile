@@ -29,7 +29,7 @@ void sub_14100d2c0(struct s_14100d2c0_0 *a1)
             v3 = *(ptr_u *)(a1->f0x10_64 + (v2 << 3));
             if (v3 != NULL) {
                 sub_14100d400(v3);
-                sub_144d9c130(v3, 168);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v3, 168);
             }
             v2 = v2 + 1;
         } while ((uint64_t)v1 != v2);

@@ -8,7 +8,7 @@
 struct class_146309740 *class_146309740::ctor(void *a2)
 {
     ((struct class_146309480 *)((struct class_146309480 *)this))->ctor(75, 0);
-    this->vt = (void *)&g_146309740;
+    this->vt = ((struct class_146309740_vtbl *)((void *)&g_146309740));
     this->f0x38_8 = 0;
     if (a2 != NULL) {
         this->f0x38_8 = ((uint8_t (*)(FD_ANYARGS))VCALL(a2, 29))(a2, __noarg, 0);

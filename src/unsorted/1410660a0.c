@@ -169,7 +169,7 @@ void *sub_141066200(struct s_141066200_0 *a1, uint64_t a2)
         return v17;
     }
     v18 = (void *)v5 + 12;
-    if ((uint8_t)sub_144e7ac10(v18, 1)   == 0) {
+    if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_144e7ac10)(v18, 1)   == 0) {
         v17 = (void *)v5->f0x18_64;
     } else {
         sub_144f16940(v18, &local_24);

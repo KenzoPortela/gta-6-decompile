@@ -9,7 +9,7 @@
 
 struct class_146187b70 *class_146187b70::ctor_3()
 {
-    this->vt = (void *)&g_146187b70;
+    this->vt = ((struct class_146187b70_vtbl *)((void *)&g_146187b70));
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();
     }

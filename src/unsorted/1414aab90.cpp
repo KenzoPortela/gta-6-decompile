@@ -26,14 +26,14 @@ void class_146308330::sub_1414aab90()
     v2 = 0;
     for (;;) {
         v3 = (void *)this->f0x10_64;
-        sub_1414aac70(v3, this->f0x18_64, &local_44, (uint16_t)v2);
-        v4 = *(ptr_u *)&g_147bc4ff0;
+        sub_1414aac70(v3, ((struct s_1406b19e0_16 *)(this->f0x18_64)), &local_44, (uint16_t)v2);
+        v4 = ((struct class_14630a370 *)(*(ptr_u *)&g_147bc4ff0));
         local_48 = 30;
-        sub_1414aadb0(v4->f0x670_32, v4->f0x678_64, local_44, &local_48);
+        sub_1414aadb0(v4->f0x670_32, ((void *)(v4->f0x678_64)), local_44, &local_48);
         v5 = local_48;
         local_4a = (v5 > 29 ? 30 : v5) * -13 + 399;
         if ((uint8_t)sub_1414aad10(&local_4a) == 0) break;
-        sub_1414aaca0(local_4a, this, (uint16_t)v2, v3 + ((uint32_t)((uint64_t)(uint16_t)v2 * 5) << 4));
+        sub_1414aaca0(local_4a, this, (uint16_t)v2, ((struct s_14008d700_34 *)(((char *)(v3)) + ((uint32_t)((uint64_t)(uint16_t)v2 * 5) << 4))));
         v6 = v2 + 1;
         if (v1 <= (uint16_t)v6) {
             return;
@@ -47,8 +47,8 @@ void sub_1414aac70(void *a1, struct s_1414aac70_1 *a2, void *a3, uint16_t a4)
 {
     void *v1;
 
-    v1 = (void *)a2 + *(uint16_u *)(a1 + ((uint32_t)((uint64_t)a4 * 5) << 4) + 72) * a2->f0x10_32;
-    *(uint32_u *)a3 = *(uint32_u *)(*(uint64_u *)*(uint64_u *)(v1 + 40) + 24);
+    v1 = ((char *)((void *)a2)) + *(uint16_u *)(((char *)(a1)) + ((uint32_t)((uint64_t)a4 * 5) << 4) + 72) * a2->f0x10_32;
+    *(uint32_u *)a3 = *(uint32_u *)(*(uint64_u *)*(uint64_u *)(((char *)(v1)) + 40) + 24);
     return;
 }
 
@@ -62,7 +62,7 @@ void sub_1414aaca0(uint16_t a1, struct class_146308330 *a2, uint16_t a3, struct 
     *(uint16_u *)(g_14696215c + v1) = a3;
     *(uint8_t *)(g_14696215e + v1) = 0;
     a4->f0x4a_16 = a1;
-    sub_1414aac70(a2->f0x10_64, a2->f0x18_64, &local_14, a3);
+    sub_1414aac70(((void *)(a2->f0x10_64)), ((struct s_1406b19e0_16 *)(a2->f0x18_64)), &local_14, a3);
     ((struct class_14630a370 *)(*(uint64_u *)&g_147bc4d70))->sub_1429d04d0(a1, local_14); return;
 }
 

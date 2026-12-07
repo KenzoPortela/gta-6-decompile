@@ -21,7 +21,7 @@ struct s_140f435f0_16 *sub_140f435f0(uint64_t a1, void *a2)
         __trap("bp");
     }
     v1->f0x10_64 = sub_140f43800(v2);
-    v3 = (struct s_140f435f0_32 *)sub_144d9c160(4096, 4096);
+    v3 = (struct s_140f435f0_32 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(4096, 4096);
     if ((uint32_t)ReadFile(v2, v3, 4096, &local_3c, 0) == 0 || local_3c < 16 || v3->f0x0_32 != 0x35534452) {
         v1->f0x20_64 = 0;
         v1->f0x28_32 = 0;
@@ -36,7 +36,7 @@ struct s_140f435f0_16 *sub_140f435f0(uint64_t a1, void *a2)
         v6 = (void *)sub_144f97130(v5);
         v1->f0x20_64 = (uint64_t)v6;
         v7 = (uint32_t)(v5 + 4127) & 0xfffff000;
-        v8 = (void *)sub_144d9c160(v7, 4096);
+        v8 = (void *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(v7, 4096);
         if (v7 >= 4097) {
             if ((uint32_t)ReadFile(v2, v8 + 4096, v7 - 4096, &local_3c, 0) == 0) {
                 __trap("bp");

@@ -16,10 +16,10 @@ struct class_1463fe820 *class_1463fe820::vf6()
 
 struct class_1463fe820 *class_1463fe820::ctor(struct class_1463fe820 *a2)
 {
-    this->vt = (void *)&g_1463fe820;
+    this->vt = ((struct class_1463fe820_vtbl *)((void *)&g_1463fe820));
     this->f0xc_32 = 0;
     this->f0x8_32 = a2->f0x8_32;
     this->f0xc_32 = a2->f0xc_32;
-    *(uint128_t *)((void *)this + 16) = *(uint128_t *)((void *)a2 + 16);
+    *(uint128_t *)(((char *)((void *)this)) + 16) = *(uint128_t *)(((char *)((void *)a2)) + 16);
     return this;
 }

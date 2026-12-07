@@ -18,8 +18,8 @@ struct class_1463e2e40 *class_1463e2e40::ctor(struct class_1463e2df0 *a2)
     this->f0x10_64 = (uint64_t)a2;
     this->f0x18_32 = 256;
     this->f0x20_32 = v1;
-    this->vt = (void *)&g_1463e2e40;
-    *(v256_u *)((void *)this + 40) = v256(0, 0, 0, 0);
+    this->vt = ((struct class_1463e2e40_vtbl *)((void *)&g_1463e2e40));
+    *(v256_u *)(((char *)((void *)this)) + 40) = v256(0, 0, 0, 0);
     this->f0x48_64 = 0;
     this->f0x58_64 = 127;
     this->f0x50_64 = 0xffffffff00000000;
@@ -52,7 +52,7 @@ void sub_140f22ad0(struct class_1463e2e40 *a1)
             v3 = (void *)sub_144d9c140(1, v2);
             v4 = a1->f0x34_32;
             if (v4 != 0) {
-                memcpy(v3, a1->f0x38_64, v4);
+                memcpy(v3, ((void *)(a1->f0x38_64)), v4);
             }
             v5 = a1->f0x38_64;
             if (v5 != 0) {
@@ -70,7 +70,7 @@ void sub_140f22ad0(struct class_1463e2e40 *a1)
             v7 = (void *)sub_144d9c140(1, v6);
             v8 = a1->f0x44_32;
             if (v8 != 0) {
-                memcpy(v7, a1->f0x48_64, v8);
+                memcpy(v7, ((void *)(a1->f0x48_64)), v8);
             }
             v9 = a1->f0x48_64;
             if (v9 != 0) {

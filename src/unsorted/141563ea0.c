@@ -67,7 +67,7 @@ int32_t sub_141563ea0(struct s_141563ea0_0 *a1)
     v11 = v_fsub32x4(local_48, local_58);
     v12 = v_shuffle32x4(v_fmul32x4(v11, v11), 0, 0, 1, 2, 7);
     v13 = v_fadd32x4(v_shuffle32x4(v12, v12, 0, 2, 4, 6), v_shuffle32x4(v12, v12, 1, 3, 5, 7));
-    if ((uint8_t)sub_144ebbed0(v4, 1)   != 0) {
+    if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_144ebbed0)(v4, 1)   != 0) {
         v14 = 2500.0f;
     } else {
         v14 = 625.0f;

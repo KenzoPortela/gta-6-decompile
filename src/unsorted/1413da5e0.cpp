@@ -21,7 +21,7 @@ uint64_t class_146495c20::sub_1413da5e0(struct s_1413da5e0_1 *a2)
     v1 = (struct s_1413da5e0_34 *)a2->f0x38_64;
     if (v1 != NULL) {
         v2 = *(uint16_u *)(sub_144e59150(v1->f0x9c_32) + 348);
-        v3 = *(uint32_u *)(sub_144ef6450(v2) + 152);
+        v3 = *(uint32_u *)(((char *)(sub_144ef6450(v2))) + 152);
         v4 = sub_140329f40(v1, 0xe4401c70);
         v5 = sub_140329f40(v1, 0x10b07abf);
         if ((v3 >> 8) & 1 || (uint8_t)v4 != 0 || (uint8_t)v5 != 0) {

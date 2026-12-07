@@ -20,18 +20,18 @@ struct class_14667f460 *class_14667f460::ctor(void *a2)
     uint64_t v1, v2;
 
     ((struct class_14667f1c0 *)((struct class_14667f1c0 *)this))->ctor(a2);
-    this->vt = (void *)&g_14667f460;
-    sub_140038160(*(uint64_u *)a2, (void *)this + 32);
+    this->vt = ((struct class_14667f460_vtbl *)((void *)&g_14667f460));
+    sub_140038160(((void *)(*(uint64_u *)a2)), ((char *)((void *)this)) + 32);
     if (this->f0x28_16 != 0) {
         v1 = 0;
         v2 = 0;
         do {
-            sub_140038160(*(uint64_u *)a2, this->f0x20_64 + v1);
+            sub_140038160(((void *)(*(uint64_u *)a2)), ((void *)(this->f0x20_64 + v1)));
             v2 = v2 + 1;
             v1 = v1 + 16;
         } while (v2 < this->f0x28_16);
     }
-    sub_140038160(*(uint64_u *)a2, (void *)this + 48);
-    sub_144da62a0(*(uint64_u *)a2, (void *)this + 64);
+    sub_140038160(((void *)(*(uint64_u *)a2)), ((char *)((void *)this)) + 48);
+    sub_144da62a0(((void *)(*(uint64_u *)a2)), ((char *)((void *)this)) + 64);
     return this;
 }

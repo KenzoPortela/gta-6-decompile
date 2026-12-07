@@ -8,5 +8,5 @@
 uint64_t sub_14157c3d0(struct class_146663950 *a1, void *a2, void *a3)
 {
     sub_14157c420(a1->f0x6d8_64, a2, a3);
-    return sub_14157c400(a1->f0x6d8_64);
+    return ((uint64_t (*)(FD_ANYARGS))sub_14157c400)(a1->f0x6d8_64);
 }

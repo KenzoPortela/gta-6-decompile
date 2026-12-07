@@ -55,5 +55,5 @@ L_b7:
     }
     a1->f0x28_16 = v8;
     sub_1453b9760(a1, v1, v3);
-    sub_144d9c130(a2, 24); return;
+    ((void (*)(FD_ANYARGS))sub_144d9c130)(a2, 24); return;
 }

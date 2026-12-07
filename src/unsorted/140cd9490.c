@@ -68,6 +68,6 @@ void sub_140cd94a0(void)
         v5->f0x12378_16 = v7;
         v5->f0x12522_8 = v5->f0x12522_8 | 0x20;
     }
-    sub_1451da8c0(1.0f, __noarg);
+    ((uint64_t (*)(FD_ANYARGS))sub_1451da8c0)(1.0f, __noarg);
     return;
 }

@@ -6,5 +6,5 @@
 
 uint64_t class_146317150::vf4()
 {
-    return sub_140c1b970((void *)this + 16, 0);
+    return sub_140c1b970(((char *)((void *)this)) + 16, 0);
 }

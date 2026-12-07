@@ -36,7 +36,7 @@ int32_t sub_1412cc4f0(struct class_1465f82f0 *a1, struct s_144fffa90_1 *a2)
     a1->f0x118_64 = (uint64_t)v2;
     a1->f0x130_32 = v2->f0x0_32;
     v3 = (v2->f0x1c_8 & 0xfe) == 2;
-    v4 = sub_144f12fc0((void *)a1 + 288, (void *)a1 + 300,   &v5);
+    v4 = ((uint64_t (*)(FD_ANYARGS))sub_144f12fc0)((void *)a1 + 288, (void *)a1 + 300,   &v5);
     *(uint64_u *)((void *)a1 + (v3 << 3) + 264) = v4;
     v6 = (struct s_1412cc4f0_32 *)a1->f0x118_64;
     v7 = (float)(int32_t)(int16_t)v6->f0xa_16;

@@ -25,7 +25,7 @@ void class_14667af70::sub_14143acd0(uint128_t a2, uint128_t a3, uint128_t a4)
     if (v_fcmp_ole32x4(0, v8) == 0) {
         this->f0x2c_32 = 0x3d23d70a;
     } else {
-        v9 = (void *)this + 32;
+        v9 = ((char *)((void *)this)) + 32;
         v8 = v_shuffle32x4(v8, *(uint128_u *)v9, 4, 5, 6, 3);
         *(uint128_t *)v9 = v8;
     }

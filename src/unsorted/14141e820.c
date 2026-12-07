@@ -36,7 +36,7 @@ void *sub_14141e820(struct s_14141e9c0_0 *a1, struct s_14141e9c0_1 *a2, struct s
             *(v256_u *)local_b8 = v256(0, 0, 0, 0);
             *(v256_u *)&local_108[32] = v256(0, 0, 0, 0);
             *(v256_u *)local_108 = v256(0, 0, 0, 0);
-            sub_14141e940(a1, a2, a4, v5, local_b8, local_108,   &v6);
+            ((void (*)(FD_ANYARGS))sub_14141e940)(a1, a2, a4, v5, local_b8, local_108,   &v6);
             if (as_f32((uint32_t)v6) > v4) {
                 *(uint32_u *)v1 = v3;
                 v4 = as_f32((uint32_t)v6);

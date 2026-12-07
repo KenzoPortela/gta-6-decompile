@@ -47,7 +47,7 @@ void sub_141267370(struct s_141267370_0 *a1, uint32_t a2, uint8_t a3)
     v5 = v4 + ((uint64_t)(a2 >> 5) << 2) + 16;
     v6 = ((uint32_t)1 << ((uint8_t)a2 & 0x1f)) & -(uint32_t)a3;
     *(uint32_u *)v5 = (*(uint32_u *)v5 & ~((uint32_t)1 << (a2 & 0x1f))) | v6;
-    sub_1412674e0(a1, a2, a3, v6); return;
+    ((void (*)(FD_ANYARGS))sub_1412674e0)(a1, a2, a3, v6); return;
 }
 
 void *sub_141267430(struct s_141267430_0 *a1)

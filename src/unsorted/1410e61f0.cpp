@@ -42,7 +42,7 @@ int32_t class_1465f8e30::vf11(uint64_t a2, struct s_140140740_2 *a3, struct s_14
         this->f0x20c_8 = (v7 & 0xef) | ((v5 & 1) << 4);
         this->f0x20b_8 = *(uint8_t *)(v2 + 6);
         if (v6 != 0) {
-            sub_1443d22c0((void *)this + 408);
+            sub_1443d22c0(((struct s_140003fc0_0 *)(((char *)((void *)this)) + 408)));
         }
         sub_140e06a40(this, 0, 0);
         this->f0x1e0_64 = this->vt->vf9(this, *(uint32_u *)(v2 + 2), 0, 0);
@@ -51,7 +51,7 @@ int32_t class_1465f8e30::vf11(uint64_t a2, struct s_140140740_2 *a3, struct s_14
         v9 = (void *)this->vt->vf9(this, *(uint32_u *)(v2 + 19), 0, 0);
         this->f0x200_64 = (uint64_t)v9;
         if (v9 != NULL) {
-            v10 = f32_to_i32_trunc(as_f32((uint32_t)sub_144ddfdc0(this, v9, __noarg, __noarg)));
+            v10 = f32_to_i32_trunc(as_f32((uint32_t)sub_144ddfdc0(((struct s_1404a5170_0 *)(this)), v9, __noarg, __noarg)));
         } else {
             v10 = *(int16_u *)(v2 + 15);
         }

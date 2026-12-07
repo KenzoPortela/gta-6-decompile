@@ -17,9 +17,9 @@ void class_1466984a0::vf4()
         v1->vt->vf0_deleting_dtor(v1, 1);
     }
     this->f0xb8_64 = 0;
-    sub_140f9db30(this->f0x128_64);
+    sub_140f9db30(((struct s_140034e90_1 *)(this->f0x128_64)));
     this->f0x128_64 = 0;
-    sub_140f9db10(this->f0x130_64);
+    sub_140f9db10(((struct class_14669aff0 *)(this->f0x130_64)));
     this->f0x130_64 = 0;
     return;
 }

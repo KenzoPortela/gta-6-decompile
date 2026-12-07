@@ -795,7 +795,7 @@ L_b25:
             a1->f0x21_8 = a1->f0x21_8 | 8;
             v219 = a2->f0x9c_32;
         }
-        v220 = (struct s_144f02e30_0 *)sub_144f02de0(v219, 1);
+        v220 = (struct s_144f02e30_0 *)((void * (*)(FD_ANYARGS))sub_144f02de0)(v219, 1);
         if (v220 != NULL) {
             v221 = (struct s_140d8e3f0_43 *)sub_144f02e30(v220, 0);
             if (v221 != NULL) {

@@ -44,7 +44,7 @@ void sub_140fda780(struct s_140fda780_0 *a1)
             if (v10 != 0) {
                 ((fn_t)v10)(((uint64_t)v9 + 15) & 0xfffffffffffffff0, v6, v7);
             }
-            sub_144d9c130(v9, 104);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v9, 104);
         }
         v8->f0x8_64 = 0;
         if (v4 == v3) {

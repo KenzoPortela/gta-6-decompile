@@ -9,7 +9,7 @@ void class_1461d2230::dtor()
 {
     uint64_t v1;
 
-    this->vt = (void *)&g_1461d2230;
+    this->vt = ((struct class_1461d2230_vtbl *)((void *)&g_1461d2230));
     this->f0x6c_32 = 0;
     v1 = this->f0x70_64;
     if (v1 != 0) {
@@ -17,5 +17,5 @@ void class_1461d2230::dtor()
     }
     this->f0x68_32 = 0;
     this->f0x70_64 = 0;
-    sub_14098eee0(this); return;
+    sub_14098eee0(((struct class_146307400 *)(this))); return;
 }

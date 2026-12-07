@@ -73,7 +73,7 @@ int8_t sub_1411c38a0(struct s_1411c38a0_0 *a1, struct s_1411c38a0_1 *a2)
                         a1->f0x1c_f32 = v18;
                     }
                 }
-                sub_1411c3a00(v17, v16,   &v19);
+                ((void (*)(FD_ANYARGS))sub_1411c3a00)(v17, v16,   &v19);
                 a1->f0x20_32 = v19;
                 v20 = VCALL(v16, 4)(v16);
                 a1->f0x24_f32 = (a1->f0x20_f32 - a1->f0x1c_f32) * as_f32((uint32_t)v20);

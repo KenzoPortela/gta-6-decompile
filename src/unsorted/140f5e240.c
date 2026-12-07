@@ -47,7 +47,7 @@ void sub_140f5e250(void)
     v4 = *(uint128_t *)&g_149e2a900;
     v5 = *(uint128_t *)&g_149e2a8f0;
     v6 = *(uint32_u *)&g_149e2abd4;
-    sub_140448070(  &v7);
+    ((void (*)(FD_ANYARGS))sub_140448070)(  &v7);
     v8 = f32_unordered(as_f32((uint32_t)v7), 0.0f);
     if (f32_lessgreater(as_f32((uint32_t)v7), 0.0f) || v8) {
         return;

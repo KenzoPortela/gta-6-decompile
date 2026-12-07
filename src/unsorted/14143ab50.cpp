@@ -43,11 +43,11 @@ int8_t class_14667bc70::vf16(struct class_14667b360 *a2, struct s_140026270_2 *a
     v25 = v_fmul32x4(v_shuffle32x4(v_shuffle32x4(v_fmuladd32x4(v20, v_shuffle32x4(v18, v18, 0, 0, 0, 0), v_shuffle32x4(v7, v7, 0, 0, 0, 0)), v_fmuladd32x4(v20, v_shuffle32x4(v21, v21, 0, 0, 0, 0), v_shuffle32x4(v22, v22, 0, 0, 0, 0)), 0, 4, 1, 5), v_shuffle32x4(v24, v24, 0, 0, 0, 0), 0, 4, 1, 5), v_shuffle64x2(v23, v23, 0, 0));
     v26 = (uint8_t)movemask32x4(v_fcmp_ole32x4(v_fadd32x4(v14, u128(0xb727c5acb727c5ac, 0xb727c5acb727c5ac)), v25) & v_fcmp_ole32x4(v25, v_fadd32x4(v14, u128(0x3727c5ac3727c5ac, 0x3727c5ac3727c5ac)))) & 7;
     if (v26 != 7) {
-        v27 = v_fmul32x4(v15, *(uint128_u *)((void *)a2 + 64));
+        v27 = v_fmul32x4(v15, *(uint128_u *)(((char *)((void *)a2)) + 64));
         local_58 = v27;
         this->vt->vf4(this, v27, &local_58);
         ((struct class_14667af70 *)(this))->sub_14143acd0(v25, v_shuffle64x2(v25, v25, 1, 2), v_shuffle32x4(v25, v25, 1, 1, 3, 3));
-        local_68 = v_fmul32x4(*(uint128_t *)((void *)a2 + 80), *(uint128_u *)a3);
+        local_68 = v_fmul32x4(*(uint128_t *)(((char *)((void *)a2)) + 80), *(uint128_u *)a3);
         sub_144ee47b0(this, &local_68);
     }
     return v26 != 7;

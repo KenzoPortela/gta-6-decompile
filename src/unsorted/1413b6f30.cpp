@@ -6,5 +6,5 @@
 
 uint64_t class_146393c80::vf23()
 {
-    return sub_1413b6f50((void *)this + 336, (void *)this + 8, 0);
+    return ((uint64_t)(sub_1413b6f50(((struct s_140ce0c50_1 *)(((char *)((void *)this)) + 336)), ((struct s_140609c80_0 *)(((char *)((void *)this)) + 8)), 0)).reg[0]);
 }

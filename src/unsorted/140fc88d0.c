@@ -39,7 +39,7 @@ uint64_t sub_140fc88d0(struct s_140fc88d0_0 *a1, struct s_140fc88d0_1 *a2)
     if (v1 == NULL) {
         return (uint64_t)v1;
     }
-    v4 = sub_1404e89c0(a1,   &v5);
+    v4 = ((uint128_t (*)(FD_ANYARGS))sub_1404e89c0)(a1,   &v5);
     v6 = v1->f0x4_32;
     if (v6 == 0) {
         return v5;

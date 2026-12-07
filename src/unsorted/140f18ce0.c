@@ -70,7 +70,7 @@ void sub_140f18d50(struct s_140f18d50_0 *a1, struct s_140f18d50_1 *a2)
         v7 = v2;
     L_b13:
         v7->f0x0_64 = v6->f0x8_64;
-        sub_144d9c130(v6, 16);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v6, 16);
         if (v2->f0x0_64 != 0) {
             sub_141b103a0(a1, v2, 0);
             sub_144d9dab0(v1); return;
@@ -84,7 +84,7 @@ void sub_140f18d50(struct s_140f18d50_0 *a1, struct s_140f18d50_1 *a2)
             sub_144d9dab0(v1); return;
         }
         sub_141b0c140(v8);
-        sub_144d9c130(v8, 40);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v8, 40);
         sub_144d9dab0(v1); return;
     continue_b11:
         v9 = (struct s_140f18d50_32 *)v2->f0x20_64;

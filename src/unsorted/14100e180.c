@@ -274,7 +274,7 @@ float sub_14100e590(struct s_14100e590_0 *a1, struct s_14100e590_1 *a2, float a3
                 v16 = as_f32((uint32_t)a4) / v14;
                 v15 = ~insert128(a4, (uint32_t)-(int32_t)(v16 < 0.0f), 0, 32) & insert128(0x3f800000, as_u32(f32_min_x86(1.0f, v16)), 0, 32);
             }
-            sub_140aca120(v15, v13,   &v17);
+            ((void (*)(FD_ANYARGS))sub_140aca120)(v15, v13,   &v17);
             v18 = as_f32((uint32_t)v17);
         } else {
             if (v8 == v5) {

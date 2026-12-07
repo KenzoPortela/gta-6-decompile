@@ -88,7 +88,7 @@ int8_t sub_141580540(uint32_t a1)
                             do {
                                 v19 = *(ptr_u *)(v16 + v18);
                                 if (v19->f0x1b8_16 != 0) {
-                                    sub_141580bd0(v19, (uint32_t)v19->f0x3c_8 ^ 0x1d,   &v13);
+                                    ((void (*)(FD_ANYARGS))sub_141580bd0)(v19, (uint32_t)v19->f0x3c_8 ^ 0x1d,   &v13);
                                 }
                                 v18 = v18 + 8;
                             } while (v17 != v18);
@@ -106,7 +106,7 @@ int8_t sub_141580540(uint32_t a1)
                                 do {
                                     v13 = *(uint64_u *)(v22 + v24);
                                     if (*(uint32_u *)(v13 + 40) == v25 && *(uint16_u *)(v13 + 440) != 0) {
-                                        sub_141580bd0(v13, (uint32_t)*(uint8_t *)(v13 + 60) ^ 0x1d,   &v13);
+                                        ((void (*)(FD_ANYARGS))sub_141580bd0)(v13, (uint32_t)*(uint8_t *)(v13 + 60) ^ 0x1d,   &v13);
                                     }
                                     v24 = v24 + 8;
                                     v25 = v25;
@@ -116,13 +116,13 @@ int8_t sub_141580540(uint32_t a1)
                             v13 = sub_141580b20(v10, v12);
                             if (v13 != 0 && *(uint16_u *)(v13 + 440) != 0) {
                                 v26 = *(uint8_t *)(v13 + 60);
-                                sub_141580bd0(v13, v26 ^ 0x1d,   &v13);
+                                ((void (*)(FD_ANYARGS))sub_141580bd0)(v13, v26 ^ 0x1d,   &v13);
                             }
                         }
                     }
                     break;
                 case 1:
-                    v13 = sub_141580b20(v10, v12, 100);
+                    v13 = ((uint64_t (*)(FD_ANYARGS))sub_141580b20)(v10, v12, 100);
                     if (v13 != 0) {
                         v27 = v13 + 432;
                         v28 = *(ptr_u *)v27;
@@ -185,7 +185,7 @@ int8_t sub_141580540(uint32_t a1)
                             v13 = v37;
                         } else {
                             v57 = *(uint8_t *)(v13 + 60);
-                            sub_141580bd0(v13, v57 ^ 0x1d,   &v13);
+                            ((void (*)(FD_ANYARGS))sub_141580bd0)(v13, v57 ^ 0x1d,   &v13);
                         }
                     }
                     break;
@@ -235,9 +235,9 @@ int8_t sub_141580540(uint32_t a1)
                                     v65 = v65 + 4;
                                     v64 = v64 - 4;
                                 }
-                                sub_141580b80((void *)v62 + 432, v67, v66,   &v13);
+                                ((void (*)(FD_ANYARGS))sub_141580b80)((void *)v62 + 432, v67, v66,   &v13);
                                 if (v62->f0x1b8_16 == 0) {
-                                    sub_141580cc0(v62,   &v13);
+                                    ((void (*)(FD_ANYARGS))sub_141580cc0)(v62,   &v13);
                                 }
                             continue_b75:
                                 v59 = v59 + 8;
@@ -273,12 +273,12 @@ int8_t sub_141580540(uint32_t a1)
                                         }
                                     }
                                 L_b29:
-                                    sub_141580b80(v73, v74, v75,   &v79);
+                                    ((void (*)(FD_ANYARGS))sub_141580b80)(v73, v74, v75,   &v79);
                                     if (*(uint16_u *)v70 != 0) {
                                         v13 = v79;
                                         break;
                                     }
-                                    sub_141580cc0(v13,   &v13);
+                                    ((void (*)(FD_ANYARGS))sub_141580cc0)(v13,   &v13);
                                     break;
                                 continue_141580682:
                                     if (v72 == 4) {
@@ -306,7 +306,7 @@ int8_t sub_141580540(uint32_t a1)
                                 v85 = v13 + 440;
                                 if (*(uint16_u *)v85 != 0) {
                                     *(uint16_u *)v85 = 0;
-                                    sub_141580cc0(v13,   &v13);
+                                    ((void (*)(FD_ANYARGS))sub_141580cc0)(v13,   &v13);
                                 }
                             continue_b49:
                                 v83 = v83 + 8;

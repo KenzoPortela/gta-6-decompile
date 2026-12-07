@@ -14,7 +14,7 @@ uint64_t class_14670d520::vf3()
     uint64_t v2;
     uint64_t local_18;
 
-    sub_140d85f20(this);
+    sub_140d85f20(((struct s_140006c10_32 *)(this)));
     v1 = this->f0x8_32;
     if (v1 != 0) {
         if ((uint8_t)sub_145171f20(v1) != 0) {

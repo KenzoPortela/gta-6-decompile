@@ -7,7 +7,7 @@
 
 uint64_t class_1465ec240::vf12()
 {
-    return sub_140fa2b10((void *)this + 8);
+    return sub_140fa2b10(((struct s_140003fc0_0 *)(((char *)((void *)this)) + 8)));
 }
 
 uint64_t sub_140fa2b10(struct s_140fa2b10_0 *a1)
@@ -25,7 +25,7 @@ uint64_t sub_140fa2b10(struct s_140fa2b10_0 *a1)
     if (v3 != 0) {
         v4 = 0;
         for (;;) {
-            if (!sub_overflow_s8(0, *(uint8_t *)(v2 + (uint64_t)(v4 >> 4) * 400 + (v4 & 0xf)))) break;
+            if (!sub_overflow_s8(0, *(uint8_t *)(((char *)(v2)) + (uint64_t)(v4 >> 4) * 400 + (v4 & 0xf)))) break;
             v5 = v4 + 1;
             if (v3 == v5) {
                 v4 = v3;
@@ -41,17 +41,17 @@ uint64_t sub_140fa2b10(struct s_140fa2b10_0 *a1)
     if (v7 == v6) {
         return v6;
     }
-    v8 = v2 + (v7 + 16);
+    v8 = ((struct s_140fa2b10_32 *)(((char *)(v2)) + (v7 + 16)));
     for (;;) {
         v9 = (struct s_140fa2b10_33 *)v8->f0x10_64;
-        sub_140f7e760(v9->f0x25c_32, v9->f0x260_64);
+        sub_140f7e760(v9->f0x25c_32, ((void *)(v9->f0x260_64)));
         if (v4 != v3) {
             v6 = v4 + 1;
             for (;;) {
                 v10 = (uint32_t)v6 == v3;
                 if ((uint32_t)v6 >= v3) {
                     if (v10) break;
-                } else if (!sub_overflow_s8(0, *(uint8_t *)(v2 + (uint64_t)((uint32_t)v6 >> 4) * 400 + ((uint32_t)v6 & 0xf)))) goto L_b9;
+                } else if (!sub_overflow_s8(0, *(uint8_t *)(((char *)(v2)) + (uint64_t)((uint32_t)v6 >> 4) * 400 + ((uint32_t)v6 & 0xf)))) goto L_b9;
                 v6 = (uint32_t)v6 + 1;
             }
             v6 = v3;

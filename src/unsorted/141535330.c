@@ -77,9 +77,9 @@ void sub_141535330(struct s_141535330_0 *a1, struct s_141535330_1 *a2, struct s_
     local_138 = v7;
     v8 = sub_141535d40(&local_138, &local_148);
     local_1e4 = (uint32_t)sub_141535b90(a1, v8, v1, (uint8_t)((a2->f0xd8_32 & 0x40) >> 6));
-    sub_141535da0(a1,   &v9);
+    ((void (*)(FD_ANYARGS))sub_141535da0)(a1,   &v9);
     local_1dc = v9;
-    sub_141535e30(a1,   &v10);
+    ((void (*)(FD_ANYARGS))sub_141535e30)(a1,   &v10);
     local_1e0 = v10;
     v11 = *(uint128_t *)v5;
     v12 = v4 - 1;
@@ -285,7 +285,7 @@ float sub_141535b90(struct s_141535bf0_0 *a1, float a2, struct s_141535b90_2 *a3
     uint32_t v4;
 
     v1 = a4 ^ 1;
-    sub_141535bf0(a1, a3,   &v2);
+    ((void (*)(FD_ANYARGS))sub_141535bf0)(a1, a3,   &v2);
     v3 = as_f32((uint32_t)v2) * a2;
     v4 = as_u32(v3);
     if (((a3 == NULL) | v1) == 0) {

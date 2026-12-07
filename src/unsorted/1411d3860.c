@@ -36,7 +36,7 @@ uint128_t sub_1411d3860(struct s_1411d3860_0 *a1, struct s_1411d3860_1 *a2)
     float v24, v25, v26, v27, v28;
 
     if (a1->f0x68_32 == -1) {
-        sub_1411d3ca0(a1,   &xmm0);
+        ((void (*)(FD_ANYARGS))sub_1411d3ca0)(a1,   &xmm0);
         r8 = __clobbered_r8;
         r9 = __clobbered_r9;
     }

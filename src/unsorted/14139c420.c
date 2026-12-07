@@ -181,7 +181,7 @@ void sub_14139c5c0(uint32_t a1)
         v20 = v2->f0x44_32;
         if (v20 == v2->f0x40_32) {
             v21 = v20 >> 1;
-            sub_140d25920((void *)v2 + 64, (v20 > 1 ? v21 : 1) + v20, (uint8_t)v21);
+            ((void (*)(FD_ANYARGS))sub_140d25920)((void *)v2 + 64, (v20 > 1 ? v21 : 1) + v20, (uint8_t)v21);
             v22 = v2->f0x44_32;
         } else {
             v22 = v20;

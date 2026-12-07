@@ -74,11 +74,11 @@ void sub_1414f4a80(struct class_146370c50 *a1)
             *(v256_u *)&local_938[1728] = v4;
             *(v256_u *)&local_938[1696] = v5;
             *(uint128_t *)&local_938[2304] = 0;
-            if ((uint32_t)sub_1414f4cb0(a1->f0xc70_32, local_938) == 0) {
+            if ((uint32_t)sub_1414f4cb0(a1->f0xc70_32, ((struct s_1414f4cc0_1 *)(local_938))) == 0) {
                 v6 = *(uint32_u *)&local_938[2304];
                 if (v6 != 0) {
                     v7 = a1->f0x60_32;
-                    v8 = (void *)a1 + 112;
+                    v8 = ((char *)((void *)a1)) + 112;
                     v9 = (uint64_t)v6 << 2;
                     v10 = a1->f0x64_32;
                     v11 = 0;
@@ -93,14 +93,14 @@ void sub_1414f4a80(struct class_146370c50 *a1)
                             v17 = *(uint32_u *)(v15 + 1824);
                             v18 = v10 + 1;
                             a1->f0x64_32 = v18;
-                            v19 = v8 + (uint64_t)v10 * 48;
+                            v19 = ((char *)(v8)) + (uint64_t)v10 * 48;
                             *(uint128_t *)v19 = v14;
-                            *(uint64_u *)(v19 + 16) = *(uint64_u *)(local_958 + v12 + 32);
-                            *(uint32_u *)(v19 + 24) = 0;
-                            *(uint32_u *)(v19 + 28) = v17;
-                            *(uint8_t *)(v19 + 32) = v16 & 1;
-                            *(uint8_t *)(v19 + 33) = (v16 & 0x18) != 0;
-                            *(uint8_t *)(v19 + 34) = (v16 >> 5) & 1;
+                            *(uint64_u *)(((char *)(v19)) + 16) = *(uint64_u *)(local_958 + v12 + 32);
+                            *(uint32_u *)(((char *)(v19)) + 24) = 0;
+                            *(uint32_u *)(((char *)(v19)) + 28) = v17;
+                            *(uint8_t *)(((char *)(v19)) + 32) = v16 & 1;
+                            *(uint8_t *)(((char *)(v19)) + 33) = (v16 & 0x18) != 0;
+                            *(uint8_t *)(((char *)(v19)) + 34) = (v16 >> 5) & 1;
                             v13 = v18;
                         }
                         v11 = v11 + 4;

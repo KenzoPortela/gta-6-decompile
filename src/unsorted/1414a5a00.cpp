@@ -18,9 +18,9 @@ uint64_t sub_1414a5a10(struct class_1466d1a20 *a1, struct s_1414a5a10_1 *a2, str
 
     v1 = (struct s_1414a5a10_32 *)a2->f0x8_64;
     if (v1->f0xb0_64 != 0) {
-        v2 = *(ptr_u *)(v1->f0x88_64 + 64);
+        v2 = ((struct class_1466d1380 *)(*(ptr_u *)(v1->f0x88_64 + 64)));
         if (v2 != NULL && v2->f0x18c_32 == 3) {
-            sub_140a08190(a2->f0x0_64, v1, local_88);
+            sub_140a08190(((void *)(a2->f0x0_64)), v1, local_88);
             v1 = (struct s_1414a5a10_32 *)sub_140a082c0(a1, a2, a3, local_88);
         }
     }

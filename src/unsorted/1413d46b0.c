@@ -485,7 +485,7 @@ void sub_1413d4fc0(struct s_1413d4fc0_0 *a1, uint32_t a2)
                     v9 = v9 + 16;
                     v10 = v10 - 1;
                 }
-                sub_1423d6f10(v9, 255);
+                ((void * (*)(FD_ANYARGS))sub_1423d6f10)(v9, 255);
             }
         }
     }

@@ -21,18 +21,18 @@ uint64_t class_14640aac0::vf1(struct s_140196350_32 *a2)
                 }
                 v4 = v3 - 1;
                 this->f0xbc_32 = v4;
-                v5 = *(uint32_u *)((void *)this + ((uint64_t)v4 << 2) + 176);
-                *(uint64_u *)((void *)this + (v5 << 3) + 152) = a2->f0x0_64;
-                v6 = (void *)this + v5 * 48;
-                v7 = v6 + 8;
-                sub_144e71130(*(uint32_u *)(v6 + 32));
-                *(uint16_u *)(v6 + 38) = 0;
-                *(uint32_u *)(v6 + 40) = 0;
+                v5 = *(uint32_u *)(((char *)((void *)this)) + ((uint64_t)v4 << 2) + 176);
+                *(uint64_u *)(((char *)((void *)this)) + (v5 << 3) + 152) = a2->f0x0_64;
+                v6 = ((char *)((void *)this)) + v5 * 48;
+                v7 = ((char *)(v6)) + 8;
+                sub_144e71130(*(uint32_u *)(((char *)(v6)) + 32));
+                *(uint16_u *)(((char *)(v6)) + 38) = 0;
+                *(uint32_u *)(((char *)(v6)) + 40) = 0;
                 v8 = *(ptr_u *)v7;
                 if (v8 == NULL) {
                     return (uint64_t)v7;
                 }
-                v9 = v6 + 36;
+                v9 = ((char *)(v6)) + 36;
                 memset(v8, 0, (uint32_t)*(uint16_u *)v9 << 6);
                 if (*(uint16_u *)v9 == 0) {
                     return (uint64_t)v7;

@@ -13,13 +13,13 @@ int8_t class_1465cb900::vf4(struct s_140a7ba40_1 *a2)
     struct s_1413f97a0_32 *v4;
     struct s_1413f97a0_33 *v5;
 
-    v1 = sub_1413f9830(a2->f0x90_64);
+    v1 = ((uint64_t)(sub_1413f9830(((struct s_140a7bac0_0 *)(a2->f0x90_64)))));
     if (v1 != 0) {
         v2 = this->f0x10_32;
         v3 = *(uint32_u *)(v1 + ((uint64_t)(v2 >> 5) << 2) + 1156);
         return (v3 >> (v2 & 0x1f)) & 1;
     }
-    v4 = (struct s_1413f97a0_32 *)sub_1404f17e0(a2);
+    v4 = (struct s_1413f97a0_32 *)sub_1404f17e0(((struct s_14002dec0_36 *)(a2)));
     if (v4 == NULL) {
         return 0;
     }

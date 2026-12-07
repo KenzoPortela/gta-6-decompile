@@ -19,13 +19,13 @@ struct class_146399910 *class_146399910::ctor(uint32_t a2, void *a3, struct clas
 
     v1 = a5;
     local_28 = *(uint128_t *)a6;
-    ((struct class_1463998b0 *)((struct class_1463998b0 *)this))->ctor(a2, a3, a4, &local_28);
-    this->vt = (void *)&g_146399910;
-    sub_140dfdc50((void *)this + 176);
-    *(v256_u *)((void *)this + 192) = v256(0, 0, 0, 0);
+    ((struct class_1463998b0 *)((struct class_1463998b0 *)this))->ctor(a2, ((uint64_t)(a3)), ((struct class_146398d60 *)(a4)), ((uint64_t)(&local_28)));
+    this->vt = ((struct class_146399910_vtbl *)((void *)&g_146399910));
+    sub_140dfdc50(((struct s_140038110_0 *)(((char *)((void *)this)) + 176)));
+    *(v256_u *)(((char *)((void *)this)) + 192) = v256(0, 0, 0, 0);
     this->f0xe0_32 = 0x1ffff;
     this->f0xe4_64 = 0;
-    sub_140438820((void *)this + 240);
+    sub_140438820(((char *)((void *)this)) + 240);
     this->f0x100_32 = v1;
     this->f0x104_32 = 16;
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
@@ -34,17 +34,17 @@ struct class_146399910 *class_146399910::ctor(uint32_t a2, void *a3, struct clas
     v2 = *(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5192;
     v3 = *(uint64_u *)v2;
     if (v3 == 0) {
-        *(uint128_u *)((void *)this + 264) = 0;
+        *(uint128_u *)(((char *)((void *)this)) + 264) = 0;
     }
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();
         v3 = *(uint64_u *)v2;
     }
     if (v3 == 0) {
-        *(uint128_u *)((void *)this + 280) = 0;
+        *(uint128_u *)(((char *)((void *)this)) + 280) = 0;
     }
-    *(uint128_u *)((void *)this + 812) = 0;
-    *(uint128_t *)((void *)this + 800) = 0;
+    *(uint128_u *)(((char *)((void *)this)) + 812) = 0;
+    *(uint128_t *)(((char *)((void *)this)) + 800) = 0;
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();
         v3 = *(uint64_u *)v2;

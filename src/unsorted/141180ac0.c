@@ -39,7 +39,7 @@ void sub_141180b30(struct s_141180b30_0 *a1)
     for (;;) {
         v1 = (struct s_140c6bac0_16 *)sub_140c6bac0(a1);
         if (v1 != NULL) {
-            sub_144d9c130(v1, 16);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 16);
         }
         if (a1->f0x0_64 == 0) break;
     }

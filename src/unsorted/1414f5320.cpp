@@ -4,6 +4,7 @@
 #include "unsorted/14000aa70.h"
 #include "unsorted/144d9a260.h"
 #include "unsorted/144da10f0.h"
+uint64_t std__Xbad_function_call(FD_ANYARGS);
 
 void sub_1414f5320(struct s_1414f5320_0 *a1)
 {
@@ -18,9 +19,9 @@ void sub_1414f5320(struct s_1414f5320_0 *a1)
     *(ptr_u *)&local_68[8] = local_e8;
     *(uint64_u *)&local_e8[56] = 0;
     *(ptr_u *)&local_68[56] = local_68;
-    ((struct class_14665a420 *)((struct class_14665a420 *)local_68))->sub_1414f54b0(local_a8);
+    ((struct class_14665a420 *)((struct class_14665a420 *)local_68))->sub_1414f54b0(((struct class_14665a420 *)(local_a8)));
     *(ptr_u *)&local_a8[56] = local_a8;
-    sub_1414f54a0(local_68, 0);
+    sub_1414f54a0(((struct class_14665a420 *)(local_68)), 0);
     v1 = *(ptr_u *)&local_e8[56];
     *(uint64_u *)&local_68[56] = 0;
     if (v1 != NULL) {
@@ -82,13 +83,13 @@ void sub_1414f54a0(struct class_14665a420 *a1, uint8_t a2)
     if (a2 == 0) {
         return;
     }
-    sub_144d9c130(a1, 16); return;
+    ((void (*)(FD_ANYARGS))sub_144d9c130)(a1, 16); return;
 }
 
 struct class_14665a420 *class_14665a420::sub_1414f54b0(struct class_14665a420 *a2)
 {
     if (a2 != NULL) {
-        a2->vt = (void *)&g_14665a420;
+        a2->vt = ((struct class_14665a420_vtbl *)((void *)&g_14665a420));
         a2->f0x8_64 = this->f0x8_64;
     }
     return a2;

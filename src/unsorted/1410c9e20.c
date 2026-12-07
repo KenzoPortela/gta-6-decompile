@@ -99,7 +99,7 @@ int32_t sub_1410c9f90(uint32_t a1, void *a2, void *a3)
 void sub_1410c9fa0(struct s_1410c9fa0_0 *a1)
 {
     if ((int32_t)a1->f0xa4_32 >= 0) {
-        sub_140255b70(a1->f0x0_32);
+        ((uint64_t (*)(FD_ANYARGS))sub_140255b70)(a1->f0x0_32);
         a1->f0xa4_32 = 0xffffffff;
     }
     return;

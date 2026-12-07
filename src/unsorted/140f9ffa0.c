@@ -91,7 +91,7 @@ void sub_140f9ffa0(void *a1)
         v25 = *(uint8_t *)(v3 + 5);
         *(uint32_u *)local_84 = v9;
         v26 = (v25 >> 6) + ((uint64_t)v24 << 2);
-        sub_140fa0580(v6, local_68, local_84, g_1461e0240);
+        ((void (*)(FD_ANYARGS))sub_140fa0580)(v6, local_68, local_84, g_1461e0240);
         v27 = *(ptr_u *)local_68;
         v28 = *(uint32_u *)&local_68[12];
         *(uint32_u *)&local_84[24] = v26;

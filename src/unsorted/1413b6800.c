@@ -107,7 +107,7 @@ int16_t sub_1413b6810(struct s_1413b6810_0 *a1, struct s_1413b6810_1 *a2)
             v21 = v19;
         }
         if (v21 == 0) {
-            sub_144fc2180(0, "OverpassMedium",   &v22);
+            ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, "OverpassMedium",   &v22);
             *(uint32_u *)&local_80[16] = v22;
         }
         v23 = a1->f0x4_32;

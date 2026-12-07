@@ -11,11 +11,11 @@ int32_t class_146330040::vf29()
 {
     uint32_t v1;
 
-    sub_144ecf9d0(this);
+    sub_144ecf9d0(((struct class_1463ca1c0 *)(this)));
     this->f0x231_8 = this->f0x231_8 & 0xdf;
     v1 = (int32_t)(this->f0xd0_32 << 7) >> 25;
     if (v1 != 1 && v1 != 7) {
-        sub_140f0a620(this->f0x10_64);
+        sub_140f0a620(((struct s_140051d40_34 *)(this->f0x10_64)));
     }
     sub_144ecf9b0();
     return 0;

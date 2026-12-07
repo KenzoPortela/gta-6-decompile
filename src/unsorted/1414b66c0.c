@@ -11,7 +11,7 @@ int8_t sub_1414b66c0(uint8_t a1, struct s_1414b66c0_1 *a2)
 
     if (((uint32_t)28 >> ((uint32_t)a1 & 0x1f)) & 1) {
         local_c = 0;
-        sub_1414b6700(*(uint64_u *)(a2->f0x8_64 + 32), &local_c, 28);
+        ((void (*)(FD_ANYARGS))sub_1414b6700)(*(uint64_u *)(a2->f0x8_64 + 32), &local_c, 28);
         v1 = local_c != 0;
     } else {
         v1 = 0;

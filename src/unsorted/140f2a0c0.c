@@ -5,6 +5,7 @@
 #include "unsorted/140f29ed0.h"
 #include "unsorted/144ec11e0.h"
 #include "unsorted/1453f62d0.h"
+uint64_t g_146dd58e4(FD_ANYARGS);
 
 int32_t sub_140f2a0c0(struct class_1461d8750 *a1, uint8_t a2)
 {

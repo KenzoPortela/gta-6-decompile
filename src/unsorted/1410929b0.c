@@ -213,7 +213,7 @@ int8_t sub_141092ef0(struct s_144f3efe0_0 *a1, uint32_t a2)
             } else {
                 *(uint128_u *)&g_1485682d8 = 0;
                 atexit(sub_1432ed5f0);
-                sub_1455db934(&g_1485682e8,   &v4);
+                ((uint64_t (*)(FD_ANYARGS))sub_1455db934)(&g_1485682e8,   &v4);
             }
         } else {
             v4 = (uint32_t)v3;

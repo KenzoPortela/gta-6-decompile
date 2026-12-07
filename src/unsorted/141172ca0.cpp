@@ -26,14 +26,14 @@ void class_146396d00::vf5(struct s_140001440_32 *a2, uint64_t a3, void *a4)
         }
     } else {
         this->f0x2be_8 = this->f0x2be_8 | 0x60;
-        v2 = *(ptr_u *)&g_14a922bd8;
+        v2 = ((struct class_146395130 *)(*(ptr_u *)&g_14a922bd8));
         v3 = v1->vt->vf1__purecall(v1);
         sub_140daacb0(v2, (uint32_t)v3);
     }
     if (a4 == NULL) {
         return;
     }
-    sub_141172d20(a4 + 400); return;
+    sub_141172d20(((struct s_141172d20_0 *)(((char *)(a4)) + 400))); return;
 }
 
 uint64_t sub_141172d20(struct s_141172d20_0 *a1)
@@ -51,7 +51,7 @@ uint64_t sub_141172d20(struct s_141172d20_0 *a1)
     }
     v2 = (struct s_141172d20_33 *)sub_144e59150(v1->f0x9c_32);
     if ((v1->f0xe8_32 & 0x380000) != 0x180000) {
-        v3 = sub_144ef62d0(v2, 0);
+        v3 = sub_144ef62d0(((struct s_14003a110_32 *)(v2)), 0);
         if ((uint8_t)v3 == 0) {
             if ((v2->f0x2b_8 & 2) != 0) goto L_141172d98;
             return v3;
@@ -74,7 +74,7 @@ L_141172d98:
     } else {
         v8 = 0;
         for (;;) {
-            if (!sub_overflow_s8(0, *(uint8_t *)(v6 + (uint64_t)(v8 >> 4) * 272 + (v8 & 0xf)))) break;
+            if (!sub_overflow_s8(0, *(uint8_t *)(((char *)(v6)) + (uint64_t)(v8 >> 4) * 272 + (v8 & 0xf)))) break;
             v9 = v8 + 1;
             if (v7 == v9) {
                 v8 = v7;
@@ -92,7 +92,7 @@ L_141172d98:
     v12 = v10 + 16;
     v13 = v11 + 16;
     do {
-        sub_142ec8410(a1, *(uint32_u *)(v6 + v13), 0);
+        sub_142ec8410(((struct s_142ec8410_0 *)(a1)), *(uint32_u *)(((char *)(v6)) + v13), 0);
         if (v8 == v7) {
             v1 = (struct s_141172d20_32 *)(uint64_t)v7;
             goto continue_b22;
@@ -102,7 +102,7 @@ L_141172d98:
             v14 = (uint32_t)(uint64_t)v1 == v7;
             if ((uint32_t)(uint64_t)v1 >= v7) {
                 if (v14) break;
-            } else if (!sub_overflow_s8(0, *(uint8_t *)(v6 + (uint64_t)((uint32_t)(uint64_t)v1 >> 4) * 272 + ((uint32_t)(uint64_t)v1 & 0xf)))) goto continue_b22;
+            } else if (!sub_overflow_s8(0, *(uint8_t *)(((char *)(v6)) + (uint64_t)((uint32_t)(uint64_t)v1 >> 4) * 272 + ((uint32_t)(uint64_t)v1 & 0xf)))) goto continue_b22;
             v1 = (struct s_141172d20_32 *)(uint64_t)((uint32_t)(uint64_t)v1 + 1);
         }
         v1 = (struct s_141172d20_32 *)(uint64_t)v7;

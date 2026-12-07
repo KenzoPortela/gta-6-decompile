@@ -25,11 +25,11 @@ uint64_t sub_14159d170(struct s_14159d170_0 *a1, uint32_t a2, struct s_14159d170
         v2 = (void *)a1->f0x130_64;
         v3 = ((uint64_t)v1 << 4) + (uint64_t)v2;
         for (;;) {
-            v4 = ((fn_t)*(uint64_u *)(v2 + 8))(*(uint64_u *)v2, a2);
+            v4 = ((fn_t)*(uint64_u *)(((char *)(v2)) + 8))(*(uint64_u *)v2, a2);
             if ((uint8_t)v4 != 0) {
                 return v4;
             }
-            v2 = v2 + 16;
+            v2 = ((char *)(v2)) + 16;
             if ((uint64_t)v2 == v3) break;
         }
     }
@@ -152,7 +152,7 @@ uint64_t sub_14159d170(struct s_14159d170_0 *a1, uint32_t a2, struct s_14159d170
     }
     a3->f0xa8_32 = 0;
     a3->f0xb0_64 = 0;
-    v21 = *(ptr_u *)&g_1499ab338;
+    v21 = ((struct class_146628a10 *)(*(ptr_u *)&g_1499ab338));
     v22 = ((uint64_t)a3 - v21->f0x0_64) / v21->f0x8_32;
     v23 = (*(uint32_u *)(v21->f0x28_64 + ((uint64_t)v22 << 2)) & 0xfffe0000) | v22;
     v24 = v23 < 0xfffe0000 ? v23 + 0x20000 : (v22 & 0x1ffff) | 0x20000;

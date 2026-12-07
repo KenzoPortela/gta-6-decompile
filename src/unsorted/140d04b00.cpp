@@ -35,9 +35,9 @@ uint64_t class_14663e7d0::vf12(struct s_14041fc70_0 *a2, void *a3, void *a4, uin
         v5 = NULL;
     }
     if (v6 == (uint64_t)v5) {
-        sub_1417f52e0(local_48, 1000, *(uint64_u *)(v3->f0x10_64 + 536));
+        sub_1417f52e0(((struct s_1400262f0_0 *)(local_48)), 1000, ((struct class_146634c98 *)(*(uint64_u *)(v3->f0x10_64 + 536))));
         sub_1445fbc10(v3, local_48);
-        v7 = *(ptr_u *)&local_48[8];
+        v7 = ((struct s_1402bd670_32 *)(*(ptr_u *)&local_48[8]));
         v8 = v7->f0x18_32;
         v7->f0x18_32 = v8 - 1;
         if (v8 == 1) {

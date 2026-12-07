@@ -13,7 +13,7 @@
 
 int8_t class_1463e5410::vf4(uint64_t x1)
 {
-    sub_141585550((void *)this + 40, (void *)this + 56, this->f0x10_64 + 48);
+    sub_141585550(((struct s_140003fc0_0 *)(((char *)((void *)this)) + 40)), ((struct s_140003fc0_0 *)(((char *)((void *)this)) + 56)), ((struct s_1400095e0_32 *)(this->f0x10_64 + 48)));
     return 1;
 }
 
@@ -41,14 +41,14 @@ void sub_141585550(struct s_141585550_0 *a1, struct s_141585550_1 *a2, struct s_
     *(ptr_u *)&local_f8[16] = (void *)sub_140004380;
     *(ptr_u *)&local_f8[24] = (void *)sub_140004380;
     *(v256_u *)local_118 = v256(0, 0, 0, 0);
-    sub_1432c1d80(a1, a3, local_118, local_f8);
+    sub_1432c1d80(a1, a3, ((struct s_140007b80_0 *)(local_118)), ((struct s_140007b80_0 *)(local_f8)));
     v1 = a1->f0x4_32;
     if (v1 == 0) {
         return;
     }
     v2 = (void *)a1->f0x8_64;
-    sub_1432c1ff0(v2, v2 + ((uint64_t)v1 << 3), v1);
-    v3 = sub_14200fee0(*(uint64_u *)(*(uint64_u *)(a1->f0x8_64 + ((uint64_t)(a1->f0x4_32 - 1) << 3)) + 16));
+    sub_1432c1ff0(v2, ((char *)(v2)) + ((uint64_t)v1 << 3), v1);
+    v3 = sub_14200fee0(((void *)(*(uint64_u *)(*(uint64_u *)(a1->f0x8_64 + ((uint64_t)(a1->f0x4_32 - 1) << 3)) + 16))));
     v4 = a2->f0x4_32;
     v5 = (uint32_t)v3 + 1;
     if (v4 <= (uint32_t)v3) {
@@ -56,7 +56,7 @@ void sub_141585550(struct s_141585550_0 *a1, struct s_141585550_1 *a2, struct s_
             v6 = (void *)sub_144d9c140(1, v5 << 1);
             v7 = a2->f0x4_32;
             if (v7 != 0) {
-                memcpy(v6, a2->f0x8_64, (uint64_t)v7 << 1);
+                memcpy(v6, ((void *)(a2->f0x8_64)), (uint64_t)v7 << 1);
             }
             v8 = a2->f0x8_64;
             if (v8 != 0) {
@@ -181,11 +181,11 @@ void sub_141585550(struct s_141585550_0 *a1, struct s_141585550_1 *a2, struct s_
     v61 = 0;
     v62 = 0xffffffff;
     do {
-        v63 = sub_14200fee0(*(uint64_u *)(*(uint64_u *)(a1->f0x8_64 + (v61 << 3)) + 16));
+        v63 = sub_14200fee0(((void *)(*(uint64_u *)(*(uint64_u *)(a1->f0x8_64 + (v61 << 3)) + 16))));
         v64 = (void *)a2->f0x8_64;
         v65 = (uint32_t)v63;
         if ((uint32_t)v63 != v62) {
-            *(uint8_t *)(v64 + (v65 << 1)) = v61;
+            *(uint8_t *)(((char *)(v64)) + (v65 << 1)) = v61;
             v62 = v65;
         }
         v66 = (uint64_t)v64 + (v65 << 1) + 1;

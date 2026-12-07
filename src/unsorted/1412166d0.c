@@ -38,7 +38,7 @@ void sub_1412166d0(struct s_1412166d0_0 *a1, uint32_t a2)
                 v14 = (uint64_t)(v12 & 0xf) * 120 + ((uint64_t)v2 + (uint64_t)(v13 >> 4) * 1936);
                 v15 = *(uint32_u *)&g_14abbef40;
                 *(uint32_u *)(v14 + 96) = v15;
-                sub_141087810((void *)a1 + 72, v14 + 24, (uint8_t)v15); return;
+                ((uint64_t (*)(FD_ANYARGS))sub_141087810)((void *)a1 + 72, v14 + 24, (uint8_t)v15); return;
             continue_141216733:
                 v16 = (v11 - 1) & v11;
                 v11 = v16;

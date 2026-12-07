@@ -20,7 +20,7 @@ int8_t class_1465b6020::vf11()
         v3 = (struct s_1415ada50_32 *)this->f0x910_64;
         if (v3 == NULL) {
             VCALL(v2, 0)(v2, 1);
-        } else if ((uint8_t)sub_140f609d0(v3->f0x190_64, v2) != 0) {
+        } else if ((uint8_t)sub_140f609d0(((struct s_14031ef90_34 *)(v3->f0x190_64)), v2) != 0) {
             v4 = sub_1415adb50(v2);
             v5 = (struct s_1415ada50_32 *)this->f0x910_64;
             if (v5 != NULL) {

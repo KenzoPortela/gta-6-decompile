@@ -46,7 +46,7 @@ void sub_141472d20(struct s_141472d20_0 *a1, struct s_141472d20_1 *a2)
         v5 = v6;
     }
     *(uint64_u *)v4 = v5->f0x10_64;
-    sub_144d9c130(v5, 24);
+    ((void (*)(FD_ANYARGS))sub_144d9c130)(v5, 24);
     a1->f0x80_32 = a1->f0x80_32 - 1;
     v2 = (void *)a1 + 48;
     VCALL(a2, 0)(a2, 0);

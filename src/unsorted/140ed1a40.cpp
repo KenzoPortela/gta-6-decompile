@@ -18,8 +18,8 @@ struct class_146678a70 *class_146678a70::vf0(uint32_t a2)
 
 void class_146678a70::ctor_2()
 {
-    this->vt = (void *)&g_146678a70;
-    sub_1403a8070(this);
-    sub_144e2aa90((void *)this + 64);
+    this->vt = ((struct class_146678a70_vtbl *)((void *)&g_146678a70));
+    sub_1403a8070(((struct class_14668b4c0 *)(this)));
+    sub_144e2aa90(((char *)((void *)this)) + 64);
     ((struct class_14668b4c0 *)((struct class_14668b4c0 *)this))->ctor(); return;
 }

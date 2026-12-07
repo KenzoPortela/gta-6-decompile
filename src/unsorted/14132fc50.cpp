@@ -74,7 +74,7 @@ int32_t class_146609950::vf4(struct s_14004dc20_0 *a2)
         v6 = (struct s_14132fc50_34 *)sub_1417896e0(v5);
         if (v6 != NULL) goto L_b10;
     }
-    sub_1440b7020(v3, &local_38, 0, v1);
+    sub_1440b7020(((struct s_141aeec50_1 *)(v3)), &local_38, 0, v1);
     v7 = local_38;
     local_3c = 0x3fffff;
     sub_1400bf810(v7, &local_3c, 0);
@@ -83,8 +83,8 @@ int32_t class_146609950::vf4(struct s_14004dc20_0 *a2)
         return 0;
     }
     v9 = (struct s_1410bf490_2 *)sub_144e929d0(v8);
-    v10 = *(ptr_u *)&g_14ab7f650;
-    v11 = (struct s_14132fc50_38 *)sub_1410bf490(v10->f0x370_64, v10->f0x378_16, v9, 0);
+    v10 = ((struct s_1401004e0_38 *)(*(ptr_u *)&g_14ab7f650));
+    v11 = (struct s_14132fc50_38 *)sub_1410bf490(((struct s_1400ff550_0 *)(v10->f0x370_64)), v10->f0x378_16, v9, 0);
     if (v11 == NULL) {
         return 0;
     }
@@ -113,7 +113,7 @@ L_b10:
                     v18 = 0;
                     goto L_b11;
                 }
-                v18 = (uint32_t)sub_14047ccb0(v17);
+                v18 = (uint32_t)sub_14047ccb0(((struct s_140003730_35 *)(v17)));
                 goto L_b11;
             }
             v16 = v6->f0x114_32;
@@ -126,7 +126,7 @@ L_b10:
     v18 = v13;
 L_b11:
     if (this->f0x40_8 == 1) {
-        if ((uint8_t)sub_1412eb4d0(*(uint64_u *)&g_14ab56e38, local_3d, v18, 0) == 0) {
+        if ((uint8_t)sub_1412eb4d0(((struct s_1400016d0_33 *)(*(uint64_u *)&g_14ab56e38)), local_3d, v18, 0) == 0) {
             return 0;
         }
     }
@@ -134,11 +134,11 @@ L_b11:
     v20 = (struct s_14132fc50_35 *)sub_1411ffe60(v18);
     v21 = v20 == NULL;
     if (!v21 && this->f0x41_8 != 0 && (*(uint8_t *)(v20->f0x10_64 + 841) & 4) != 0) {
-        if ((uint8_t)sub_14182f350(v1, *(uint64_u *)&g_14ab56e38) == 0) {
+        if ((uint8_t)sub_14182f350(((struct s_1400b2bd0_32 *)(v1)), ((void *)(*(uint64_u *)&g_14ab56e38))) == 0) {
             return 0;
         }
     }
-    v22 = *(v256_u *)((void *)this + 28);
+    v22 = *(v256_u *)(((char *)((void *)this)) + 28);
     v23 = this->f0x3c_32;
     if ((ne1_256(v22, v256(0, 0, 0, 0)) | (v23 != 0)) == 1 && !v21) {
         v24 = (struct s_14132fc50_36 *)v20->f0x10_64;

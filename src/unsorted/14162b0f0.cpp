@@ -27,7 +27,7 @@ void sub_14162b0f0(struct s_14162b0f0_0 *a1)
         if (v4 != NULL) {
             ((struct class_1461bf888 *)((struct class_1461bf888 *)local_b8))->ctor_5();
             if ((uint8_t)sub_145156580(v4->f0x26f0_32, (__clobbered_rdx & 0xffffffffffffff00) | v4->f0x2760_8, *(uint32_u *)&local_b8[64], *(uint32_u *)&local_b8[88]) != 0) {
-                v5 = *(uint128_t *)((void *)v3 + 5280);
+                v5 = *(uint128_t *)(((char *)((void *)v3)) + 5280);
                 if ((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(v5, 0)) & 7) != 0) {
                     v6 = atan2f(v5 ^ u128(0x8000000080000000, 0x8000000080000000), v_shuffle32x4(v5, v5, 1, 1, 3, 3));
                     a1->f0x15a4_32 = v6;

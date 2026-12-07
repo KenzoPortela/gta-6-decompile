@@ -197,7 +197,7 @@ L_b2:
             }
         }
         if ((uint32_t)sub_1407cdbd0(v2, v24) != 0) goto continue_b14;
-        sub_1404d7dd0(v2, v24,   &v28);
+        ((uint64_t (*)(FD_ANYARGS))sub_1404d7dd0)(v2, v24,   &v28);
         if (v23 > as_f32((uint32_t)v28)) goto continue_b14;
         v29 = as_f32((uint32_t)v28) > v23;
         v30 = v29 ? 0 : (uint32_t)v11;

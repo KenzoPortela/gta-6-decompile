@@ -45,7 +45,7 @@ void class_1465bca70::vf3()
         v9 = (uint64_t)v7 << 3;
         v10 = 0;
         do {
-            v11 = *(ptr_u *)(v8 + v10);
+            v11 = *(ptr_u *)(((char *)(v8)) + v10);
             VCALL(v11, 2)(v11);
             v10 = v10 + 8;
         } while (v9 != v10);
@@ -75,7 +75,7 @@ void class_1465bca70::sub_140ecc560(float a2)
     *(ptr_u *)&local_20[8] = (void *)sub_140ecc6a0;
     *(ptr_u *)&local_20[16] = (void *)sub_1401167b0;
     *(ptr_u *)&local_20[24] = (void *)sub_140004380;
-    this->sub_140ecc5b0(local_20);
+    this->sub_140ecc5b0(((struct s_140007b80_0 *)(local_20)));
     return;
 }
 
@@ -111,7 +111,7 @@ void class_1465bca70::sub_140ecc5b0(struct s_140007b80_0 *a2)
         v9 = (uint64_t)v7 << 3;
         v10 = 0;
         do {
-            v11 = *(uint64_u *)(v8 + v10);
+            v11 = *(uint64_u *)(((char *)(v8)) + v10);
             if (v11 == 0) goto continue_b11;
             v12 = a2->f0x0_64;
             v13 = a2->f0x8_64;
@@ -132,7 +132,7 @@ void class_1465bca70::sub_140ecc5b0(struct s_140007b80_0 *a2)
     v16 = (uint64_t)v14 << 3;
     v17 = 0;
     do {
-        v18 = *(uint64_u *)(v15 + v17);
+        v18 = *(uint64_u *)(((char *)(v15)) + v17);
         if (v18 == 0) goto continue_b17;
         v19 = a2->f0x0_64;
         v20 = a2->f0x8_64;
@@ -192,7 +192,7 @@ uint64_t class_1465bcd70::vf3()
         v10 = (uint64_t)v8 << 3;
         v11 = 0;
         do {
-            v12 = *(ptr_u *)(v9 + v11);
+            v12 = *(ptr_u *)(((char *)(v9)) + v11);
             v7 = VCALL(v12, 2)(v12);
             v11 = v11 + 8;
         } while (v10 != v11);
@@ -242,7 +242,7 @@ void class_1465bca70::sub_140ecc860()
     *(ptr_u *)&local_28[16] = (void *)sub_1401167b0;
     local_30 = (uint64_t)this;
     *(ptr_u *)&local_28[24] = (void *)sub_140004380;
-    this->sub_140ecc5b0(local_28);
-    sub_145211110(this->f0x50_8, 1, this->f0xa0_64, (void *)this + 136, (void *)this + 104, (void *)this + 176, (void *)this + 185);
+    this->sub_140ecc5b0(((struct s_140007b80_0 *)(local_28)));
+    sub_145211110(this->f0x50_8, 1, this->f0xa0_64, ((struct s_1400095e0_32 *)(((char *)((void *)this)) + 136)), ((uint64_t)(((char *)((void *)this)) + 104)), ((uint64_t)(((char *)((void *)this)) + 176)), ((uint64_t)(((char *)((void *)this)) + 185)));
     return;
 }

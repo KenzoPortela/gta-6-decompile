@@ -23,7 +23,7 @@ void sub_140d25880(struct s_140d25880_0 *a1, struct s_140d25880_1 *a2)
         v3 = a1->f0xe44_32;
         if (v3 == a1->f0xe40_32) {
             v4 = v3 >> 1;
-            sub_142d028b0((void *)a1 + 3648, (v3 > 1 ? v4 : 1) + v3, (uint8_t)v4);
+            ((void (*)(FD_ANYARGS))sub_142d028b0)((void *)a1 + 3648, (v3 > 1 ? v4 : 1) + v3, (uint8_t)v4);
             v5 = a1->f0xe44_32;
         } else {
             v5 = v3;

@@ -12,5 +12,5 @@ void *class_146309dc0::vf5()
     if (v1 == NULL) {
         return v1;
     }
-    return VCALL(v1, 0)(v1, 1);
+    return ((void *)(VCALL(v1, 0)(v1, 1)));
 }

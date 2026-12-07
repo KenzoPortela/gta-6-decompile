@@ -78,7 +78,7 @@ void sub_140f3d6e0(struct s_140f3d6e0_0 *a1, uint32_t a2, uint32_t a3, uint128_t
     if (v10 == 4) {
         v15 = v1 + 30;
         if (*(uint16_u *)v15 != 0) {
-            sub_144dd13d0(*(uint64_u *)(sub_1450bb780(*(uint32_u *)v7) + 8),   &v16);
+            ((struct s_144dd13d0_16 * (*)(FD_ANYARGS))sub_144dd13d0)(*(uint64_u *)(sub_1450bb780(*(uint32_u *)v7) + 8),   &v16);
             v17 = insert128(v16, as_u32(as_f32((uint32_t)v16) * v4), 0, 32);
             sub_143d321b0(a1->f0x8_64, local_8f8, a3, v17);
             if (*(uint16_u *)v15 != 0) {

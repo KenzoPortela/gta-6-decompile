@@ -94,7 +94,7 @@ int32_t sub_14102dad0(struct class_1462f70a0 *a1, struct s_14102dad0_1 *a2, stru
     *(uint64_u *)&local_98[24] = 0xff7fffffff7fffff;
     sub_144f412b0(a1->f0xb0_64, local_98);
     v1 = *(float_u *)&local_78[24] - *(float_u *)&local_98[8];
-    sub_1452f0250(__noarg, local_98, 0,   &v2);
+    ((uint128_t (*)(FD_ANYARGS))sub_1452f0250)(__noarg, local_98, 0,   &v2);
     if (0.0f >= as_f32((uint32_t)v2) || 0.0f >= v1) {
         return 0;
     }

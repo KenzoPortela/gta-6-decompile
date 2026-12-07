@@ -144,7 +144,7 @@ uint64_t sub_140fa09f0(uint32_t a1, void *a2, void *a3)
                     v23 = v30;
                     goto L_b70;
                 }
-                sub_1422158b0(  &v23);
+                ((void (*)(FD_ANYARGS))sub_1422158b0)(  &v23);
                 v36 = (struct s_140fa09f0_33 *)__clobbered_r8;
                 v37 = (struct s_140fa09f0_33 *)__clobbered_r10;
                 a3 = (void *)__clobbered_rcx;

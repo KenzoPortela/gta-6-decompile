@@ -39,7 +39,7 @@ uint64_t class_1465bcb70::vf3()
         v10 = (uint64_t)v8 << 3;
         v11 = 0;
         do {
-            v12 = *(ptr_u *)(v9 + v11);
+            v12 = *(ptr_u *)(((char *)(v9)) + v11);
             v7 = VCALL(v12, 2)(v12);
             v11 = v11 + 8;
         } while (v10 != v11);
@@ -51,7 +51,7 @@ void class_1465bcb70::sub_140ecca80(uint64_t x1)
 {
     this->f0x88_64 = 0;
     sub_1453e9f50();
-    *(uint128_t *)((void *)this + 96) = *(uint128_t *)&g_1498c13b0;
+    *(uint128_t *)(((char *)((void *)this)) + 96) = *(uint128_t *)&g_1498c13b0;
     this->f0x90_32 = 0;
     this->f0x94_8 = 0;
     return;

@@ -6,5 +6,5 @@
 void class_1461a5260::vf8()
 {
     this->f0x2c_32 = 0;
-    sub_14042d580(this, 0.0f); return;
+    sub_14042d580(((struct s_14042d1d0_0 *)(this)), 0.0f); return;
 }

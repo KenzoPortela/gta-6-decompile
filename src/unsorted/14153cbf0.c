@@ -338,7 +338,7 @@ L_b5:
                     local_eb0 = (uint64_t)v75;
                     *(uint32_u *)local_ebc = v16;
                     *(uint8_t *)local_eb8 = v81;
-                    sub_144ee9db0(v83,   &v84);
+                    ((__regs_t (*)(FD_ANYARGS))sub_144ee9db0)(v83,   &v84);
                     v82 = *(uint8_t *)local_eb8;
                     v16 = *(uint32_u *)local_ebc;
                     v75 = (void *)local_eb0;

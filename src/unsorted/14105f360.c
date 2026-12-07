@@ -257,11 +257,11 @@ void sub_14105f360(struct s_14105f360_0 *a1, uint64_t a2)
             if (*(uint32_u *)(local_328 + v13 * v15 + 64) != 53) {
                 v76 = 0x3f800000;
             } else {
-                sub_1450cd320(  &v76);
+                ((void (*)(FD_ANYARGS))sub_1450cd320)(  &v76);
                 v48 = (struct s_14105f360_34 *)local_358;
             }
         } else {
-            sub_1450cd320(  &v76);
+            ((void (*)(FD_ANYARGS))sub_1450cd320)(  &v76);
             v48 = (struct s_14105f360_34 *)local_358;
         }
         v77 = sub_1454ea160(v76, (float)(int32_t)(uint32_t)v48->f0x20_8, (float)(int32_t)(uint32_t)v48->f0x22_8, 1);

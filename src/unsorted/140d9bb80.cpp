@@ -13,7 +13,7 @@ uint64_t class_1465bef80::vf5()
         if (this->f0x30_32 == 2) {
             this->f0x45_8 = 1;
         }
-        sub_145714ef0(this,   &v1);
+        ((uint64_t (*)(FD_ANYARGS))sub_145714ef0)(this,   &v1);
         this->f0x44_8 = 1;
     }
     return v1;

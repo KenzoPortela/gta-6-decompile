@@ -56,7 +56,7 @@ void *sub_140f1c7d0(struct s_140f1c7d0_0 *a1, void *a2)
             v14 = a1->f0x340_32;
             a1->f0x340_32 = v14 + 1;
             *(uint16_u *)((void *)a1 + ((int64_t)v14 << 1) + 232) = v13;
-            sub_140f1c960(v3, __noarg);
+            ((int32_t (*)(FD_ANYARGS))sub_140f1c960)(v3, __noarg);
             *(uint16_u *)(v3 + 676) = v13;
             *(uint32_u *)(v3 + 668) = *(uint32_u *)&g_14abbef40;
             if (a2 != NULL) {

@@ -172,7 +172,7 @@ void sub_1411c4860(struct class_1463c0050 *a1, uint8_t a2)
         }
     }
     if ((v5->f0x2d1_8 & 8) != 0) {
-        sub_14307fcc0(v5, 255); return;
+        ((void (*)(FD_ANYARGS))sub_14307fcc0)(v5, 255); return;
     }
     return;
 }

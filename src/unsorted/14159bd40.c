@@ -12,5 +12,5 @@ void sub_14159bd40(struct s_14159bd40_0 *a1)
     *(uint8_t *)v1 = (*(uint8_t *)v1 & 0xfe) | ((a1->f0xb76_8 >> 3) & 1);
     v2 = a1->f0x678_64 + 32;
     *(uint8_t *)v2 = (*(uint8_t *)v2 & 0xfb) | ((a1->f0xb76_8 >> 2) & 4);
-    sub_1408cecd0((void *)a1 + 1648, 0, __noarg, __noarg); return;
+    ((void (*)(FD_ANYARGS))sub_1408cecd0)((void *)a1 + 1648, 0, __noarg, __noarg); return;
 }

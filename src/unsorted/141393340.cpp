@@ -36,14 +36,14 @@ struct s_1413b00a0_0 *sub_141393340(uint64_t a1, struct s_141393340_1 *a2, struc
         if (v3 != NULL) {
             *(uint16_u *)&local_58[16] = (uint16_t)sub_1450caf90(v3, local_40);
         }
-        *(uint128_u *)&local_40[8] = *(uint128_u *)((void *)a3 + 40);
+        *(uint128_u *)&local_40[8] = *(uint128_u *)(((char *)((void *)a3)) + 40);
         v4 = (struct s_1450caf90_0 *)a2->f0x0_64;
         *(ptr_u *)local_70 = v4;
         if (v4 != NULL) {
             sub_1450caf90(v4, local_70);
         }
         *(uint32_u *)&local_70[8] = a2->f0x8_32;
-        sub_1413b00a0(v1, a1, local_70, &local_60);
+        sub_1413b00a0(v1, a1, ((struct s_14012fcd0_2 *)(local_70)), ((struct s_141393340_2 *)(&local_60)));
     }
     v5 = (struct s_1450caf90_0 *)a2->f0x0_64;
     if (v5 != NULL) {
@@ -71,7 +71,7 @@ void *sub_141393460(void)
     bool v7, v11;
     uint32_t v8;
 
-    v1 = *(ptr_u *)&g_14a02ceb0;
+    v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_14a02ceb0));
     v2 = v1->f0x20_64;
     for (;;) {
         if ((uint32_t)v2 == 0x1fffe) {
@@ -87,7 +87,7 @@ void *sub_141393460(void)
             v9 = v1->f0x28_64 + v4;
             *(uint32_u *)v9 = *(uint32_u *)v9 | v1->f0x30_32;
             v10 = (void *)v1->f0x0_64;
-            v3 = v10 + v1->f0x8_32 * (uint32_t)v2;
+            v3 = ((char *)(v10)) + v1->f0x8_32 * (uint32_t)v2;
             v11 = v10 == NULL;
             if (v11 || v1->f0x18_64 == 0) {
                 if (v11) {

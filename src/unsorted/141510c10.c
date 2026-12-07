@@ -126,7 +126,7 @@ int32_t sub_141510c10(uint32_t a1, uint8_t a2, void *a3, struct s_1400d0320_1 *a
     sub_144f65500(*(uint64_u *)local_8b8, *(uint64_u *)local_dd8, *(uint16_u *)&local_dd8[28], 0);
     *(ptr_u *)(*(uint64_u *)local_8b8 + 16) = local_dd8;
     if (a4 != NULL) {
-        sub_144f64030(local_8b8, a4, 0, 0);
+        ((void (*)(FD_ANYARGS))sub_144f64030)(local_8b8, a4, 0, 0);
     }
     *(uint64_u *)local_de8 = 0;
     *(ptr_u *)&local_de8[8] = (void *)sub_1417e13b0;

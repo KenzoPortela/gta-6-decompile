@@ -54,7 +54,7 @@ int32_t sub_140d11630(void *a1, void *a2, struct s_140d11630_2 *a3)
     if (v2 == NULL || v2->f0x30_8 != 3) {
         return 0;
     }
-    sub_140d11700(  &v3);
+    ((void (*)(FD_ANYARGS))sub_140d11700)(  &v3);
     *(uint32_u *)a2 = v3;
     v4 = v3 ^ u128(0x8000000080000000, 0x8000000080000000);
     v5 = f32_max_x86(as_f32((uint32_t)v4), as_f32((uint32_t)v3));

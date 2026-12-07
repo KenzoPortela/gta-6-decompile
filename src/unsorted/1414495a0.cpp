@@ -64,7 +64,7 @@ uint64_t class_146635500::vf48(uint128_t a2)
     *(uint32_u *)&local_c8[16] = v17;
     *(uint32_u *)&local_c8[20] = v16;
     *(uint64_u *)&local_c8[24] = 0;
-    sub_14503e1d0(local_a8, local_c8);
+    sub_14503e1d0(local_a8, ((struct s_140184d90_1 *)(local_c8)));
     this->vt->vf63(this, local_c8, local_a8);
     v18 = *(float_u *)&local_c8[12] - *(float_u *)&local_c8[4];
     v19 = (float)as_f64((uint64_t)sub_14534a100(v5)) / v18;
@@ -97,10 +97,10 @@ uint64_t class_146635500::vf48(uint128_t a2)
     if ((v33 & 1) == 0) {
         v31 = v31 ^ u128(0x8000000000000000, 0x8000000000000000);
     }
-    sub_140624060(local_e8, insert128(v31, as_u32((float)as_f64((uint64_t)v31)), 0, 32), v35, v34);
+    sub_140624060(((struct s_140014c50_0 *)(local_e8)), insert128(v31, as_u32((float)as_f64((uint64_t)v31)), 0, 32), v35, v34);
     v36 = *(uint128_u *)&v22->f0x8_64;
     *(uint128_u *)&v22->f0x8_64 = v_fmax_x86_64x2(v36, v36 ^ u128(0x8000000000000000, 0x8000000000000000));
-    v37 = sub_140623b80(local_e8);
+    v37 = sub_140623b80(((struct s_1405951c0_1 *)(local_e8)));
     if ((uint8_t)v37 != 0) {
         v37 = this->vt->vf4(this, local_e8);
     }

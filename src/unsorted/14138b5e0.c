@@ -120,7 +120,7 @@ void sub_14138b640(struct s_14138b640_0 *a1, void *a2, float a3)
         if (!(as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v31, v31, 0, 2, 4, 6), v_shuffle32x4(v31, v31, 1, 3, 5, 7))) > 0.5f)) goto continue_b15;
         v32 = as_f32((uint32_t)v29) * as_f32((uint32_t)v27);
         v33 = 1.1754944e-38f <= as_f32((uint32_t)v27);
-        sub_143d13640(*(uint64_u *)&local_118[24],   &v34);
+        ((void (*)(FD_ANYARGS))sub_143d13640)(*(uint64_u *)&local_118[24],   &v34);
         v35 = f32_fma(as_f32((uint32_t)v34) * as_f32((uint32_t)v34), 0.75f, f32_fma(as_f32((uint32_t)-(int32_t)v33 & as_u32(v32)), 2.0f, -20.0f));
         if (!(v35 > 0.5f)) {
             v36 = 0.0f;

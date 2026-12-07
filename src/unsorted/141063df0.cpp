@@ -8,7 +8,7 @@
 struct class_14667ae50 *class_14667ae50::ctor(struct s_14036e490_2 *a2)
 {
     ((struct class_14667aee0 *)((struct class_14667aee0 *)this))->ctor(a2);
-    this->vt = (void *)&g_14667ae50;
-    memset((void *)this + 912, 0, 541);
+    this->vt = ((struct class_14667ae50_vtbl *)((void *)&g_14667ae50));
+    memset(((char *)((void *)this)) + 912, 0, 541);
     return this;
 }

@@ -43,7 +43,7 @@ int8_t sub_140daac10(struct s_140daac10_0 *a1, void *a2)
     sub_140daae00(a1->f0x10_64, a2, &local_19);
     v4 = VCALL(a1, 1)(a1);
     if (local_19 == 1) {
-        sub_140daacb0(*(uint64_u *)&g_14a922bd8, (uint32_t)v4,   &v4);
+        ((void (*)(FD_ANYARGS))sub_140daacb0)(*(uint64_u *)&g_14a922bd8, (uint32_t)v4,   &v4);
     }
     return 1;
 }

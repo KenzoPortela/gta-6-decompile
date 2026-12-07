@@ -20,12 +20,12 @@ __regs_t sub_14151d180(struct s_14151d180_0 *a1, struct s_14151d180_1 *a2, struc
     uint8_t v3;
     uint32_t v5, v6;
 
-    v1 = (void *)sub_14151d280(a1,   &v2);
+    v1 = (void *)((int8_t (*)(FD_ANYARGS))sub_14151d280)(a1,   &v2);
     if ((uint8_t)(uint64_t)v1 == 0) {
         return __regs(  (uint64_t)v1,   v2);
     }
     if (a3 != NULL) {
-        sub_1451ba480(a3, 4,   &v1);
+        ((void (*)(FD_ANYARGS))sub_1451ba480)(a3, 4,   &v1);
     }
     if (a2 == NULL) {
         return __regs(  (uint64_t)v1,   v2);

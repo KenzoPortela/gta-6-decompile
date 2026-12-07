@@ -12,5 +12,5 @@ uint64_t sub_14102e0c0(void *a1, void *a2)
     *(ptr_u *)local_28 = a1;
     *(ptr_u *)local_38 = local_28;
     *(uint32_u *)&local_38[8] = 1;
-    return sub_14102e1a0(local_38);
+    return ((uint64_t (*)(FD_ANYARGS))sub_14102e1a0)(local_38);
 }

@@ -65,7 +65,7 @@ void sub_141508910(struct s_141508910_0 *a1, uint32_t a2, uint32_t a3, void *a4,
     if (v6) {
         *(uint32_u *)a4 = v13;
     }
-    sub_141508a80(a1, 9); return;
+    ((void (*)(FD_ANYARGS))sub_141508a80)(a1, 9); return;
 }
 
 int32_t sub_141508a20(struct s_141508a80_0 *a1, uint32_t a2, uint32_t a3, uint32_t a4, uint32_t a5)

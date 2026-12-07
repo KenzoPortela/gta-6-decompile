@@ -5,8 +5,8 @@
 
 struct class_1461ae430 *class_1461ae430::ctor()
 {
-    *(uint128_u *)((void *)this + 8) = 0;
-    this->vt = (void *)&g_1461ae430;
+    *(uint128_u *)(((char *)((void *)this)) + 8) = 0;
+    this->vt = ((struct class_1461ae430_vtbl *)((void *)&g_1461ae430));
     this->f0x18_32 = 0;
     this->f0x1c_8 = 0;
     return this;

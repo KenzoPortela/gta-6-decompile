@@ -82,12 +82,12 @@ int32_t sub_141420540(uint64_t a1, uint64_t a2, uint8_t a3, void *a4, uint64_t a
                 if (a1 == 0) {
                     v12 = 0;
                 } else if (v3->f0x10_32 != 2) {
-                    v12 = sub_1422e3160(*(uint64_u *)a1, v3->f0x8_32, 0);
+                    v12 = ((uint128_t (*)(FD_ANYARGS))sub_1422e3160)(*(uint64_u *)a1, v3->f0x8_32, 0);
                 } else {
                     v13 = *(double_u *)a1;
                     v12 = (uint128_t)as_u64(v13 - f64_round_trunc(v13));
                 }
-                *(uint64_u *)local_20 = (uint64_t)sub_1422e31b0(v12, v3->f0x14_32, 0);
+                *(uint64_u *)local_20 = (uint64_t)((uint128_t (*)(FD_ANYARGS))sub_1422e31b0)(v12, v3->f0x14_32, 0);
                 v9 = sub_1422e3cb0(local_20);
                 *(uint8_t *)a4 = v9;
                 return (uint32_t)(v1 != (uint8_t)v9) + 1;
@@ -192,9 +192,9 @@ int32_t sub_141420540(uint64_t a1, uint64_t a2, uint8_t a3, void *a4, uint64_t a
                     v27 = *(float_u *)a1;
                     v26 = (uint128_t)as_u32(v27 - f32_round_trunc(v27));
                 } else {
-                    v26 = sub_140a2e200(*(uint32_u *)a1, v3->f0x8_32, 0);
+                    v26 = ((uint128_t (*)(FD_ANYARGS))sub_140a2e200)(*(uint32_u *)a1, v3->f0x8_32, 0);
                 }
-                *(uint32_u *)local_20 = (uint32_t)sub_140a2e1d0(v26, v3->f0x14_32, 0);
+                *(uint32_u *)local_20 = (uint32_t)((uint128_t (*)(FD_ANYARGS))sub_140a2e1d0)(v26, v3->f0x14_32, 0);
                 v9 = sub_14575c680(local_20);
                 break;
             case 7: case 8: case 9: case 10: case 11: case 12:

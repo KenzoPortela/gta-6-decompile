@@ -20,9 +20,9 @@ struct class_146262dd0 *class_146262dd0::vf140()
         v1->f0x156_8 = this->f0x156_8;
         v1->f0x157_8 = this->f0x157_8;
         v1->f0x148_64 = this->f0x148_64;
-        *(uint128_u *)((void *)v1 + 312) = *(uint128_u *)((void *)this + 312);
+        *(uint128_u *)(((char *)((void *)v1)) + 312) = *(uint128_u *)(((char *)((void *)this)) + 312);
         v1->f0x158_32 = this->f0x158_32;
-        sub_140872380(this, v1, 1);
+        sub_140872380(((struct class_14625cbb0 *)(this)), ((struct class_14625c0a0 *)(v1)), 1);
     }
     return v1;
 }

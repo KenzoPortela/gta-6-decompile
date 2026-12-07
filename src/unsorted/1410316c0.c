@@ -38,7 +38,7 @@ void sub_1410316c0(struct s_1410316c0_0 *a1, void *a2)
                 v3 = NULL;
             }
             *(uint64_u *)(v1 == v4 ? (uint64_t)&a1->f0x10_64 : (uint64_t)&v3->f0x8_64) = v4->f0x8_64;
-            sub_144d9c130(v4, 16);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v4, 16);
             break;
         continue_1410316e8:
             v2 = (struct s_1410316c0_32 *)v2->f0x8_64;

@@ -8,7 +8,7 @@
 
 uint64_t class_1463c04f0::vf30()
 {
-    sub_14133da40((void *)this + 272);
-    sub_1407481a0((void *)this + 584);
-    return sub_1408ff6b0(this);
+    sub_14133da40(((struct class_14651fb48 *)(((char *)((void *)this)) + 272)));
+    sub_1407481a0(((struct s_140747fe0_0 *)(((char *)((void *)this)) + 584)));
+    return sub_1408ff6b0(((struct class_14632f570 *)(this)));
 }

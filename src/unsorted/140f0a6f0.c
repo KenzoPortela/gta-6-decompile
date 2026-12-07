@@ -388,7 +388,7 @@ uint128_t sub_140f0b500(struct s_140f0b500_0 *a1, uint8_t a2)
     if (sub_144d9f7c0(*(uint32_u *)(a1->f0x360_64 + 156)) == 0) {
         v1 = 0;
     } else {
-        sub_1452f0250(__noarg, __noarg, 0,   &v2);
+        ((uint128_t (*)(FD_ANYARGS))sub_1452f0250)(__noarg, __noarg, 0,   &v2);
         if (f32_lessgreater(as_f32((uint32_t)v2), 0.0f) || f32_unordered(as_f32((uint32_t)v2), 0.0f)) {
             v3 = *(float_u *)((void *)a1 + ((uint64_t)(a2 ^ 1) << 2) + 940);
             if (v3 != 0.0f) {

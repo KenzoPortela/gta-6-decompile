@@ -48,8 +48,8 @@ void sub_140f08d30(struct s_140f08d30_0 *a1)
     uint8_t local_90[59];
 
     sub_1425d01b0(5);
-    if ((uint32_t)sub_1451005c0(2)   != 0) {
-        if ((uint8_t)sub_1452ed8f0(2)   != 0) {
+    if ((uint32_t)((int32_t (*)(FD_ANYARGS))sub_1451005c0)(2)   != 0) {
+        if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_1452ed8f0)(2)   != 0) {
             sub_14359aa90(76);
             sub_14359a680();
         }

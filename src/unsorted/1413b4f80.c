@@ -256,7 +256,7 @@ struct s_1413b5560_16 *sub_1413b5560(struct s_1413b5560_0 *a1, uint32_t a2, stru
     v1 = a7;
     v2 = a5;
     v3 = a6;
-    v4 = (struct s_1413b5560_16 *)sub_140aa0b20(a1, 120, a1->f0x0_8,   &v5);
+    v4 = (struct s_1413b5560_16 *)((uint64_t (*)(FD_ANYARGS))sub_140aa0b20)(a1, 120, a1->f0x0_8,   &v5);
     if (v4 != NULL) {
         *(uint128_u *)v4 = v_eq32x4(v5, v5);
         v4->f0x10_32 = 19;

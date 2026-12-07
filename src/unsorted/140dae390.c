@@ -115,12 +115,12 @@ uint64_t sub_140dae570(struct s_140dae570_0 *a1)
     sub_1450f8c10(a1);
     v1 = a1->f0x458_32;
     if (v1 == 0) {
-        return sub_1454c0ef0(a1);
+        return ((uint64_t (*)(FD_ANYARGS))sub_1454c0ef0)(a1);
     }
     v2 = *(ptr_u *)&g_14a9ecac8;
     v3 = v2->f0x8_32;
     if (v3 == 0) {
-        return sub_1454c0ef0(a1);
+        return ((uint64_t (*)(FD_ANYARGS))sub_1454c0ef0)(a1);
     }
     v4 = (void *)v2->f0x10_64;
     v5 = v3 - 1;
@@ -142,11 +142,11 @@ uint64_t sub_140dae570(struct s_140dae570_0 *a1)
                 if (*(uint32_u *)(v15 + (v17 << 4)) != v1) goto continue_140dae716;
                 v18 = (v11 << 4) | v17;
                 if (v18 == -1) {
-                    return sub_1454c0ef0(a1);
+                    return ((uint64_t (*)(FD_ANYARGS))sub_1454c0ef0)(a1);
                 }
                 v19 = *(ptr_u *)(v4 + (uint64_t)(v18 >> 4) * 272 + ((v17 & 0xf) << 4) + 24);
                 if (v19 == NULL) {
-                    return sub_1454c0ef0(a1);
+                    return ((uint64_t (*)(FD_ANYARGS))sub_1454c0ef0)(a1);
                 }
                 v20 = (void *)v19->f0x918_64;
                 v21 = v19->f0x914_32;
@@ -163,7 +163,7 @@ uint64_t sub_140dae570(struct s_140dae570_0 *a1)
                         v26 = v26 + 4;
                         if (v24 == v26) {
                             a1->f0x458_32 = 0;
-                            return sub_1454c0ef0(a1);
+                            return ((uint64_t (*)(FD_ANYARGS))sub_1454c0ef0)(a1);
                         }
                     }
                     if (v25 != v26) {
@@ -181,12 +181,12 @@ uint64_t sub_140dae570(struct s_140dae570_0 *a1)
                 v29 = v20 + ((uint64_t)v21 << 2);
                 if (v22 == v29) {
                     a1->f0x458_32 = 0;
-                    return sub_1454c0ef0(a1);
+                    return ((uint64_t (*)(FD_ANYARGS))sub_1454c0ef0)(a1);
                 }
                 memmove(v22, v29, (v19->f0x914_32 - (uint64_t)v21) << 2);
                 v19->f0x914_32 = v19->f0x914_32 - (uint32_t)(((uint64_t)v29 - (uint64_t)v22) >> 2);
                 a1->f0x458_32 = 0;
-                return sub_1454c0ef0(a1);
+                return ((uint64_t (*)(FD_ANYARGS))sub_1454c0ef0)(a1);
             continue_140dae716:
                 v30 = (v16 - 1) & v16;
                 v16 = v30;
@@ -195,7 +195,7 @@ uint64_t sub_140dae570(struct s_140dae570_0 *a1)
         if (movemask8x16(v_select8x16(v13, v_neg8x16(v13), v13) & v_ne8x16(v13, 0)) != 0) break;
         v10 = v11 + 1;
     }
-    return sub_1454c0ef0(a1);
+    return ((uint64_t (*)(FD_ANYARGS))sub_1454c0ef0)(a1);
 }
 
 void sub_140dae740(void *a1, void *a2, uint64_t a3)

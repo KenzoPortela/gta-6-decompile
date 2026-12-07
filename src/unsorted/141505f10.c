@@ -53,7 +53,7 @@ void sub_141505f10(uint8_t a1)
     v7 = v6->f0xcf8_16;
     *(uint8_t *)&g_14765a018 = (uint8_t)sub_144f28cd0(v6->f0xc80_64, v7, 0xc7bfa700);
     *(uint8_t *)&g_14765a019 = (uint8_t)sub_144f28cd0(v6->f0xc80_64, v7, 0xa1da5a4e);
-    *(uint16_u *)&g_14765a01a = (uint16_t)sub_1408e8930(0xb54c8e56, 3, 78);
+    *(uint16_u *)&g_14765a01a = (uint16_t)((int32_t (*)(FD_ANYARGS))sub_1408e8930)(0xb54c8e56, 3, 78);
     *(uint16_u *)&g_14765a01c = (uint16_t)sub_1408e8930(0x16fc4c93, 0);
     *(uint16_u *)&g_14765a01e = (uint16_t)sub_1408e8930(0x32ad776b, 0);
     *(uint16_u *)&g_14765a020 = (uint16_t)sub_1408e8930(0xbebcfe95, 0);

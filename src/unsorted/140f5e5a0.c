@@ -204,7 +204,7 @@ void sub_140f5e940(struct s_140f5e940_0 *a1, uint32_t a2)
             v27 = v18 + 8;
             v28 = v22 + v25 * 24;
             *(uint32_u *)(v28 + 16) = v26;
-            sub_140f5e5a0(v28 + 24, v27, (uint8_t)v26);
+            ((struct s_140f5e5a0_0 * (*)(FD_ANYARGS))sub_140f5e5a0)(v28 + 24, v27, (uint8_t)v26);
             *(uint8_t *)v16 = 128;
             sub_14019a120(v27);
         continue_b10:

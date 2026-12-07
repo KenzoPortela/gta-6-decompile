@@ -52,7 +52,7 @@ void sub_140d54d80(struct class_1465b6020 *a1)
         v9 = (uint128_t)(uint32_t)-(int32_t)(v5 <= v6) & 0x3f4ccccd;
     }
     v10 = (void *)v1 + ((uint64_t)((uint32_t)a1->f0x27c_8 ^ 1) << 3);
-    sub_1453e6220((void *)a1 + 2280, v9, *(uint32_u *)(v10 + 480), *(uint32_u *)(v10 + 484), 0,   &v11);
+    ((void (*)(FD_ANYARGS))sub_1453e6220)((void *)a1 + 2280, v9, *(uint32_u *)(v10 + 480), *(uint32_u *)(v10 + 484), 0,   &v11);
     v12 = sub_14195a9f0(insert128(__clobbered_xmm4, as_u32((float)(int64_t)(uint64_t)*(uint32_u *)&g_14abbef40 * 0.001f), 0, 32));
     v13 = (struct s_140738240_0 *)a1->f0x908_64;
     if (v1->f0x200_8 != 0) {

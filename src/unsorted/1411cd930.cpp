@@ -20,7 +20,7 @@ void class_14659e650::sub_1411cd950()
         v1 = this->f0x60_16;
         if (v1 != 0) {
             v2 = (struct s_140a03670_0 *)this->f0x58_64;
-            sub_140a03670(v2, (void *)v2 + ((uint32_t)v1 << 4), v1);
+            sub_140a03670(v2, ((struct s_140a03670_0 *)(((char *)((void *)v2)) + ((uint32_t)v1 << 4))), v1);
         }
         this->f0x50_8 = 1;
     }

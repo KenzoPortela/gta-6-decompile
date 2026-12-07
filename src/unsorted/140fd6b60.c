@@ -40,21 +40,21 @@ int8_t sub_140fd6b60(struct s_140fd6b60_0 *a1, uint64_t a2, uint8_t a3)
             v1 = (struct s_140fd6b60_0 *)(v2 + 16);
             v3 = sub_1450e52e0(v1, 26);
             if ((uint32_t)v3 != 0) {
-                v4 = sub_144dc06c0((uint32_t)v3, 26);
+                v4 = ((int32_t (*)(FD_ANYARGS))sub_144dc06c0)((uint32_t)v3, 26);
                 if ((uint32_t)v4 <= *(uint32_u *)&g_149e43f8c) {
                     return 1;
                 }
             }
             v5 = sub_1450e52e0(v1, 51);
             if ((uint32_t)v5 != 0) {
-                v6 = sub_144dc06c0((uint32_t)v5, 51);
+                v6 = ((int32_t (*)(FD_ANYARGS))sub_144dc06c0)((uint32_t)v5, 51);
                 if ((uint32_t)v6 <= *(uint32_u *)&g_149e43f88) {
                     return 1;
                 }
             }
             v7 = sub_1450e52e0(v1, 152);
             if ((uint32_t)v7 != 0) {
-                v8 = sub_144dc06c0((uint32_t)v7, 152);
+                v8 = ((int32_t (*)(FD_ANYARGS))sub_144dc06c0)((uint32_t)v7, 152);
                 if ((uint32_t)v8 <= *(uint32_u *)&g_149e43f88) {
                     return 1;
                 }

@@ -236,7 +236,7 @@ void sub_140dcb080(int8_t a1)
     if (a1 < 0) {
         return;
     }
-    sub_140dcb0a0(*(uint64_u *)(g_14aaf4228 + ((uint64_t)(uint8_t)a1 << 3)), 160); return;
+    ((void (*)(FD_ANYARGS))sub_140dcb0a0)(*(uint64_u *)(g_14aaf4228 + ((uint64_t)(uint8_t)a1 << 3)), 160); return;
 }
 
 void sub_140dcb0a0(struct s_140dcb0a0_0 *a1)

@@ -28,5 +28,5 @@ void sub_1415a7ec0(struct s_1415a7ec0_0 *a1, struct s_1415a7ec0_1 *a2)
     v1 = a2->f0x8_32;
     a1->f0x18_32 = v1;
     a1->f0x10_64 = a2->f0x0_64;
-    sub_1415a7f00(a1->f0x8_64 & 0xfffffffffffffff0, (void *)a1 + 16, (uint8_t)v1); return;
+    ((void (*)(FD_ANYARGS))sub_1415a7f00)(a1->f0x8_64 & 0xfffffffffffffff0, (void *)a1 + 16, (uint8_t)v1); return;
 }

@@ -52,7 +52,7 @@ void sub_140cdd9f0(struct s_140cdd9f0_0 *a1, uint8_t a2)
     *(uint8_t *)local_30 = v1;
     *(uint8_t *)&local_30[1] = v3;
     *(uint16_u *)&local_30[2] = v2;
-    sub_1406ccf10(local_30, v3, (uint8_t)v2);
+    ((int32_t (*)(FD_ANYARGS))sub_1406ccf10)(local_30, v3, (uint8_t)v2);
     a1->f0x488_32 = 0;
     if (a2 == 0) {
         a1->f0x480_32 = 0;

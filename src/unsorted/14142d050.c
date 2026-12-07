@@ -47,7 +47,7 @@ void sub_14142d050(struct class_14640f810 *a1, struct s_14142d050_1 *a2, struct 
         v4 = (struct s_14142d050_35 *)sub_140302620(v3->f0x10_32, v3->f0x18_64, a4, v2);
         if (v4 != NULL) {
             v5 = (void *)(v1 + 32);
-            sub_14142d570(v2,   &v6);
+            ((int8_t (*)(FD_ANYARGS))sub_14142d570)(v2,   &v6);
             v7 = a3->f0x40_f32;
             local_128 = *(uint128_t *)((void *)a3 + 32);
             sub_14142d4a0(local_118, &local_128, v7, v2);
@@ -164,7 +164,7 @@ int8_t sub_14142d4a0(void *a1, void *a2, uint128_t a3, uint32_t a4)
     uint8_t local_78[48];
 
     v1 = *(uint128_t *)a2;
-    sub_14142d570(a4,   &v2);
+    ((int8_t (*)(FD_ANYARGS))sub_14142d570)(a4,   &v2);
     *(uint128_t *)local_98 = 0;
     *(uint64_u *)&local_98[16] = 0x3f00000000000000;
     *(uint8_t *)&local_98[24] = 2;

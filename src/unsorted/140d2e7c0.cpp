@@ -39,7 +39,7 @@ uint64_t class_14633ce90::vf2()
         } else {
             v10 = v7;
         }
-        v6 = v10 + ((uint32_t)v9 & 0x7fffffff);
+        v6 = ((struct s_14036ec80_33 *)(((char *)(v10)) + ((uint32_t)v9 & 0x7fffffff)));
         v8 = v8 - 1;
     } while (v8 != 0);
     return v6->f0x28_64;

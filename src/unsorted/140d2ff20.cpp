@@ -15,7 +15,7 @@ struct s_1400016d0_33 *class_1465ca200::vf1(struct s_14004dc20_0 *a2)
         return v1;
     }
     if (this->f0x10_8 == 1) {
-        return sub_140d30540(v1, this->f0x11_8, 0, 8);
+        return ((struct s_1400016d0_33 *)(sub_140d30540(v1, this->f0x11_8, 0, 8)));
     }
-    return sub_140d2ff80(v1, this->f0x12_8, this->f0x13_8, 8);
+    return ((struct s_1400016d0_33 *)(sub_140d2ff80(v1, this->f0x12_8, this->f0x13_8, 8)));
 }

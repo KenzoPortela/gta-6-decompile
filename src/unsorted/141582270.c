@@ -56,7 +56,7 @@ void sub_141582270(uint8_t a1)
     if (v7 == NULL || v7->f0x40_64 == 0) {
         return;
     }
-    sub_144fc2180(0, "Default Wet Presets",   &v8);
+    ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, "Default Wet Presets",   &v8);
     v9 = (void *)sub_144d9c140(4, 128);
     if (v9 != NULL) {
         *(v256_u *)(v9 + 96) = v256(0, 0, 0, 0);

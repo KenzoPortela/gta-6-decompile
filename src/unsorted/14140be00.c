@@ -112,7 +112,7 @@ void sub_14140be00(struct s_14140be00_0 *a1, struct s_14140be00_1 *a2)
         if ((uint8_t)v6 != 0) {
             v8 = 0;
         } else {
-            sub_140881680(a1,   &v8);
+            ((void (*)(FD_ANYARGS))sub_140881680)(a1,   &v8);
         }
         v7 = 0;
     }
@@ -124,7 +124,7 @@ void sub_14140be00(struct s_14140be00_0 *a1, struct s_14140be00_1 *a2)
     sub_14140c190(v9, a2->f0x0_64);
     if (sub_144da31b0(a2) != 0) {
         v10 = (uint128_t)(uint32_t)-(int32_t)(0.0f <= as_f32((uint32_t)v8) + 99.0f) & as_u128(exp2f(as_f32((uint32_t)v8) * 0.1660964f));
-        sub_140881620(sub_1408815c0(a1->f0x30_32), v10, 0, v4,   &v11);
+        ((void (*)(FD_ANYARGS))sub_140881620)(sub_1408815c0(a1->f0x30_32), v10, 0, v4,   &v11);
         v12 = insert128(0xbeb08fdf, as_u32(f32_fma(as_f32(((uint32_t)v11 & 0x7fffff) | 0x3f800000), -0.34484765f, 2.024681f)), 0, 32);
         v13 = (void *)sub_144da31b0(a2);
         v14 = *(ptr_u *)v13;
@@ -478,7 +478,7 @@ L_b16:
             local_8c = 0x3f800000;
             local_90 = 0x4e20;
             *(uint128_t *)local_88 = *(uint128_t *)a1;
-            sub_144ea5f40(local_88,   &v26);
+            ((uint64_t (*)(FD_ANYARGS))sub_144ea5f40)(local_88,   &v26);
             v27 = *(ptr_u *)&g_14aab7e28;
             v28 = f32_sqrt(as_f32((uint32_t)v26));
             v29 = (struct s_14140c4d0_38 *)sub_140d83380(a1->f0x30_32);
@@ -619,7 +619,7 @@ void sub_14140cc00(void *a1, struct s_14140cc00_1 *a2)
         a2->f0x379_8 = 3;
         return;
     }
-    sub_142428cf0(3,   &v7);
+    ((void (*)(FD_ANYARGS))sub_142428cf0)(3,   &v7);
     if ((v6 & 4) == 0 || (*(uint8_t *)&g_1475963f8 & 1) != 0) {
         return;
     }
@@ -666,7 +666,7 @@ int8_t sub_14140cd60(struct s_14140cd60_0 *a1)
         return 0;
     }
     v2 = sub_14093de60();
-    sub_14520bce0(local_118,   &v3);
+    ((int8_t (*)(FD_ANYARGS))sub_14520bce0)(local_118,   &v3);
     v4 = *(uint128_t *)&local_118[16];
     v5 = *(uint128_t *)&local_118[48];
     v6 = *(float_u *)&g_1475a4670;

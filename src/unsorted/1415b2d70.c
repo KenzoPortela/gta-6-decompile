@@ -11,7 +11,7 @@ int8_t sub_1415b2d70(uint32_t a1, uint16_t a2)
     uint128_t v1, v2;
 
     v1 = sub_1451e9e50(a2, 0.0f, 1.0f, 0x5f2096c3);
-    sub_1415b2dc0(a1,   &v2);
+    ((void (*)(FD_ANYARGS))sub_1415b2dc0)(a1,   &v2);
     return as_f32((uint32_t)v2) > as_f32((uint32_t)v1);
 }
 

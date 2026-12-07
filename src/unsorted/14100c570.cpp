@@ -47,7 +47,7 @@ uint64_t sub_14100c600(void *a1)
 {
     void *v1;
 
-    v1 = a1 - 40;
+    v1 = ((char *)(a1)) - 40;
     return VCALL(v1, 15)(v1);
 }
 
@@ -63,14 +63,14 @@ void class_1461b1c30::sub_14100c610(void *a2)
     *(ptr_u *)&local_38[16] = (void *)sub_1401167b0;
     local_48 = (uint64_t)local_40;
     *(ptr_u *)&local_38[24] = (void *)sub_140004380;
-    sub_14100c6a0(a2, local_38);
+    sub_14100c6a0(a2, ((uint64_t)(local_38)));
     this->vt->vf6(this, a2);
     return;
 }
 
 struct class_14630dc00 *class_14630dc00::ctor()
 {
-    this->vt = (void *)&g_14630dc00;
+    this->vt = ((struct class_14630dc00_vtbl *)((void *)&g_14630dc00));
     return this;
 }
 
@@ -89,7 +89,7 @@ void sub_14100c6a0(void *a1, uint64_t a2)
     *(ptr_u *)&local_20[8] = (void *)sub_1422ac430;
     *(ptr_u *)&local_20[16] = (void *)sub_1401167b0;
     *(ptr_u *)&local_20[24] = (void *)sub_140004380;
-    sub_14100c6e0(a1, local_20);
+    sub_14100c6e0(a1, ((struct s_140007b80_0 *)(local_20)));
     return;
 }
 
@@ -118,10 +118,10 @@ void sub_14100c6e0(void *a1, struct s_14100c6e0_1 *a2)
                 v6 = ((fn_t)v5)(v4, v3);
             }
             if ((uint32_t)v6 == 0) {
-                sub_14100c6e0(v3, a2);
+                sub_14100c6e0(((void *)(v3)), a2);
             }
         }
-        v2 = v2 + 8;
+        v2 = ((char *)(v2)) + 8;
         if ((uint64_t)v2 == ((uint64_t)v1->f0x16c_32 << 3) + v1->f0x170_64) break;
     }
     return;
@@ -141,16 +141,16 @@ uint64_t sub_14100c770(struct s_14100c770_0 *a1, uint8_t a2)
     if (v1 <= 0) {
         return 0;
     }
-    v3 = (void *)a1 + 424;
+    v3 = ((char *)((void *)a1)) + 424;
     v4 = (uint64_t)v2 * 3 + 9;
     v5 = v1;
     for (;;) {
-        v6 = *(ptr_u *)(a1->f0x170_64 + (v5 << 3) - 8);
+        v6 = ((struct s_14050c330_0 *)(*(ptr_u *)(a1->f0x170_64 + (v5 << 3) - 8)));
         v7 = v5 - 1;
         local_38 = (uint64_t)v6;
         if ((uint8_t)sub_14148f720(a1, v6, (uint32_t)v7, v4) != 0) {
             v6->f0x134_32 = 0;
-            sub_14551c790(v3, &local_38);
+            sub_14551c790(((struct s_140003fc0_0 *)(v3)), &local_38);
         }
         if (v5 < 2) break;
         v5 = v7;

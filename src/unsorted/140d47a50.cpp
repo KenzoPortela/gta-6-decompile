@@ -18,7 +18,7 @@ void class_1465b7d70::sub_140d47a50()
     }
     v1 = (struct s_140d47a50_32 *)sub_144ea4d00();
     v2 = (uint32_t)sub_140d47b40();
-    v3 = *(uint32_u *)((void *)this + ((uint64_t)v2 << 2) + 188);
+    v3 = *(uint32_u *)(((char *)((void *)this)) + ((uint64_t)v2 << 2) + 188);
     if ((int32_t)v1->f0x98_32 > -1) {
         if (this->f0xbc_32 == 0) {
             if ((v1->f0x130_8 & 8) == 0 && (v1->f0x131_8 & 1) != 0) {

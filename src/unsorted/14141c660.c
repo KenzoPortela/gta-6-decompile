@@ -45,7 +45,7 @@ void sub_14141c660(struct s_14141c660_0 *a1, uint32_t a2)
         v2 = a1->f0x118_32 | v1->f0xc_32;
         a1->f0x118_32 = v2;
         a1->f0x118_32 = ~v1->f0x10_32 & v2;
-        sub_14141c720(a1, (uint8_t)v2);
+        ((void (*)(FD_ANYARGS))sub_14141c720)(a1, (uint8_t)v2);
         sub_14141c7d0(a1, sub_1403503d0(*(uint64_u *)(a1->f0x0_64 + 8)));
         sub_14141c770(a1);
         sub_14141c840(a1); return;

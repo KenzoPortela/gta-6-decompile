@@ -13,6 +13,6 @@ struct class_146401d60 *class_146401d60::ctor(uint16_t a2, uint16_t a3, uint16_t
     this->f0xc_16 = a2;
     this->f0xe_16 = a4;
     this->f0x10_16 = v1;
-    this->vt = (void *)&g_146401d60;
+    this->vt = ((struct class_146401d60_vtbl *)((void *)&g_146401d60));
     return this;
 }

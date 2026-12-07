@@ -9,7 +9,7 @@ void class_1465bf060::vf9()
     sub_141424e90(this);
     if (this->f0x58_64 == 0) {
         this->f0x30_32 = 2;
-        sub_141484dd0(this); return;
+        sub_141484dd0(((struct s_140007f80_0 *)(this))); return;
     }
     return;
 }
@@ -28,7 +28,7 @@ void sub_141424e90(struct class_1465bf060 *a1)
             v4 = (uint64_t)v2 << 3;
             v5 = 0;
             do {
-                v6 = *(ptr_u *)(v3 + v5);
+                v6 = *(ptr_u *)(((char *)(v3)) + v5);
                 VCALL(v6, 3)(v6, v1);
                 v5 = v5 + 8;
             } while (v4 != v5);

@@ -52,7 +52,7 @@ void sub_1415813a0(struct s_1415813a0_0 *a1, uint128_t a2, uint8_t a3, struct s_
     v1 = a1->f0x4_32;
     v2 = *(ptr_u *)&g_14ab46528;
     v3 = (uint64_t)*(uint32_u *)(*(uint64_u *)(*(uint64_u *)(*(uint64_u *)&g_14ab46538 + (uint64_t)a1->f0x0_32 * 24 + 8) + v1 * 40 + 8) + ((uint64_t)a1->f0x8_32 << 2)) * 80;
-    v4 = (struct s_1415813a0_32 *)sub_142370f00(a1, v1 * 5);
+    v4 = (struct s_1415813a0_32 *)((void * (*)(FD_ANYARGS))sub_142370f00)(a1, v1 * 5);
     v5 = v2 + v3;
     v6 = *(uint16_u *)(v5 + 56);
     if (v6 != 0) {

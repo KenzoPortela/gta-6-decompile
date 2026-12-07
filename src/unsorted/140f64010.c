@@ -208,7 +208,7 @@ void *sub_140f64270(struct s_140f64270_0 *a1)
             v4 = *(uint32_u *)&local_de8[4];
             if (v4 == *(uint32_u *)local_de8) {
                 v5 = v4 >> 1;
-                sub_142224bb0(local_de8, (v4 > 1 ? v5 : 1) + v4, (uint8_t)v5);
+                ((void (*)(FD_ANYARGS))sub_142224bb0)(local_de8, (v4 > 1 ? v5 : 1) + v4, (uint8_t)v5);
                 v6 = *(uint32_u *)&local_de8[4];
             } else {
                 v6 = v4;

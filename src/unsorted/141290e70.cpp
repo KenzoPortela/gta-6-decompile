@@ -15,6 +15,6 @@ uint64_t class_1461af2c0::vf6()
             v1 = (struct s_141290e70_32 *)VCALL(v1, 2)(v1);
         }
     }
-    *(uint128_u *)((void *)this + 8) = 0;
+    *(uint128_u *)(((char *)((void *)this)) + 8) = 0;
     return (uint64_t)v1;
 }

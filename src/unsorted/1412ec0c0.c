@@ -92,5 +92,5 @@ L_b14:
         a1->f0x6_8 = 12;
         return   v3;
     }
-    return sub_141542070(a1);
+    return ((uint64_t (*)(FD_ANYARGS))sub_141542070)(a1);
 }

@@ -12,7 +12,7 @@ void *sub_1414ec5c0(void *a1)
     uint64_t v2, v3, v4, v5;
     uint64_t local_8;
 
-    v1 = *(ptr_u *)a1;
+    v1 = ((struct s_140004ce0_1 *)(*(ptr_u *)a1));
     v2 = *(uint64_u *)&g_14abce178;
     v3 = v1->f0x0_64;
     local_8 = v3;
@@ -22,7 +22,7 @@ void *sub_1414ec5c0(void *a1)
             v5 = (uint64_t)&local_8 - v4;
             if (((v5 > 0xffffff) | ((uint64_t)&local_8 < v4)) == 0) {
                 *(uint8_t *)(*(uint64_u *)&g_14abce1f8 + (v5 >> 9)) = 1;
-                v1 = *(ptr_u *)a1;
+                v1 = ((struct s_140004ce0_1 *)(*(ptr_u *)a1));
                 v3 = local_8;
             }
         }

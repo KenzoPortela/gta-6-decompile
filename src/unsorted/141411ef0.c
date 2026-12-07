@@ -549,7 +549,7 @@ void sub_141411ef0(void *a1, struct s_141411ef0_1 *a2, struct s_141411ef0_2 *a3,
                             local_108 = *(uint128_t *)&local_228[160];
                             sub_142a68390(a4, &local_108, local_240, &local_118);
                         } else {
-                            sub_141413400(144);
+                            ((void (*)(FD_ANYARGS))sub_141413400)(144);
                         }
                         break;
                     case 1:

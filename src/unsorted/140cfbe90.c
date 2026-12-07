@@ -44,7 +44,7 @@ int8_t sub_140cfbe90(uint64_t a1, struct s_140cfbf70_0 *a2)
         local_2c = v3->f0x460_32;
         v4 = sub_140cfbf70(a2, v1, &local_24, &local_28, &local_20, &local_2c);
         if ((uint8_t)v4 != 0) {
-            sub_140cfbf40(v3, local_24, local_28, local_20, local_2c,   &v4);
+            ((void (*)(FD_ANYARGS))sub_140cfbf40)(v3, local_24, local_28, local_20, local_2c,   &v4);
         }
         return 1;
     }
@@ -213,7 +213,7 @@ int8_t sub_140cfc0f0(struct s_140cfc0f0_0 *a1, struct s_140cfc0f0_1 *a2, void *a
         }
         a1->f0x4_32 = v8 + 1;
         *(uint64_u *)(v9 + ((uint64_t)(uint32_t)v8 << 3)) = v6;
-        sub_140cfc260(a1, a3, __noarg);
+        ((void (*)(FD_ANYARGS))sub_140cfc260)(a1, a3, __noarg);
     continue_b15:
         if (v4 > (uint16_t)v5) {
             v5 = (uint32_t)v5 + 1;

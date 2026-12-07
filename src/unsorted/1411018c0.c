@@ -57,7 +57,7 @@ struct s_141101930_0 *sub_141101930(struct s_141101930_0 *a1)
     a1->f0x18_8 = (uint8_t)sub_144f28cd0(v1->f0xc80_64, v2, 0x6248a26d);
     a1->f0x19_8 = (uint8_t)sub_144f28cd0(v1->f0xc80_64, v2, 0xac3bae94);
     a1->f0x1a_8 = (uint8_t)sub_144f28cd0(v1->f0xc80_64, v2, 0x293ed2e2);
-    a1->f0x1c_16 = (uint16_t)sub_1408e8930(0x3595a682, 0, 226);
+    a1->f0x1c_16 = (uint16_t)((int32_t (*)(FD_ANYARGS))sub_1408e8930)(0x3595a682, 0, 226);
     return a1;
 }
 
@@ -235,7 +235,7 @@ L_b9:
     v35 = *(uint8_t *)((void *)a1 + v33 + 24);
     v36 = *(ptr_u *)(g_149ab3980 + (v33 << 3));
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
-        sub_1455db994(128);
+        ((void (*)(FD_ANYARGS))sub_1455db994)(128);
     }
     sub_14517acd0(v34->f0xc68_64, v34->f0xc70_64, *(uint64_u *)v12, v36, v35, 0);
     sub_1443a4310();

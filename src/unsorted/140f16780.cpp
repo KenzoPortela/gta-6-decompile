@@ -17,19 +17,19 @@ int8_t class_146621370::vf4(struct s_140096f50_129 *a2)
     uint32_t v5, v6;
     uint32_t local_14;
 
-    v1 = (struct s_140f16780_32 *)sub_144e6ea00(a2, this->f0x10_32);
+    v1 = (struct s_140f16780_32 *)sub_144e6ea00(((struct s_14004dc20_0 *)(a2)), this->f0x10_32);
     v2 = (void *)a2->f0xa0_64;
     if (v2 == NULL) {
         if (v1 == NULL) {
             return 0;
         }
-        v3 = sub_144f3a1d0(v1->f0x9c_32);
+        v3 = ((uint64_t)(sub_144f3a1d0(v1->f0x9c_32)));
         if (v3 == 0) {
             return 0;
         }
         v4 = (struct s_140f16810_0 *)(v3 + 1928);
     } else {
-        v4 = *(ptr_u *)v2;
+        v4 = ((struct s_140886070_0 *)(*(ptr_u *)v2));
         if (v4 == NULL) {
             return 0;
         }

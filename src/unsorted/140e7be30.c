@@ -15,7 +15,7 @@ int8_t sub_140e7be40(struct s_140d1a340_0 *a1, void *a2)
     float v2;
     bool v3;
 
-    sub_140d1a340(a1,   &v1);
+    ((void (*)(FD_ANYARGS))sub_140d1a340)(a1,   &v1);
     v2 = as_f32((uint32_t)v1) + -1.0f;
     v3 = !(1e-6f >= f32_max_x86(as_f32(as_u32(v2) ^ 0x80000000), v2));
     if (v3) {

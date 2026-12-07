@@ -148,12 +148,12 @@ void sub_140f93640(struct s_140f93640_0 *a1, void *a2, uint32_t a3, int32_t a4, 
         if (a1->f0x50_64 == 0) {
             v4 = u128(0x7f7fffff7f7fffff, 0x7f7fffff7f7fffff);
         } else {
-            sub_1429857d0(a1, a3, (uint32_t)a4,   &v5);
+            ((void (*)(FD_ANYARGS))sub_1429857d0)(a1, a3, (uint32_t)a4,   &v5);
             v6 = a3 + 1;
-            sub_1429857d0(a1, v6, (uint32_t)a4,   &v7);
+            ((void (*)(FD_ANYARGS))sub_1429857d0)(a1, v6, (uint32_t)a4,   &v7);
             v8 = a4 + 1;
-            sub_1429857d0(a1, a3, v8,   &v9);
-            sub_1429857d0(a1, v6, v8,   &v10);
+            ((void (*)(FD_ANYARGS))sub_1429857d0)(a1, a3, v8,   &v9);
+            ((void (*)(FD_ANYARGS))sub_1429857d0)(a1, v6, v8,   &v10);
             v11 = *(float_u *)v2;
             v12 = 1.0f - v11;
             v13 = f32_fma(v12, as_f32((uint32_t)v5), v11 * as_f32((uint32_t)v7));

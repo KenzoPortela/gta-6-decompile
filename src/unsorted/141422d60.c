@@ -91,27 +91,27 @@ void sub_141422f10(struct s_141422f10_0 *a1)
         sub_1403c9020(v1 + 88);
         sub_1403c9020(v1 + 32);
         sub_1403c9020(v1 + 8);
-        sub_144d9c130(v1, 104);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 104);
     }
     a1->f0xf0_64 = 0;
     v2 = a1->f0x160_64;
     if (v2 != 0) {
-        sub_144d9c130(v2, 32);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v2, 32);
     }
     a1->f0x160_64 = 0;
     v3 = a1->f0x168_64;
     if (v3 != 0) {
-        sub_144d9c130(v3, 8);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v3, 8);
     }
     a1->f0x168_64 = 0;
     v4 = a1->f0x170_64;
     if (v4 != 0) {
-        sub_144d9c130(v4, 8);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v4, 8);
     }
     a1->f0x170_64 = 0;
     v5 = a1->f0x188_64;
     if (v5 != 0) {
-        sub_144d9c130(v5, 4);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v5, 4);
     }
     a1->f0x188_64 = 0;
     return;

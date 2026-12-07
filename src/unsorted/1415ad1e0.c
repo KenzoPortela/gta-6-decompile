@@ -409,7 +409,7 @@ void sub_1415ad860(struct s_1415ad860_0 *a1, uint8_t a2)
     v17 = (uint32_t)(((uint64_t)a1 - *(uint64_u *)(g_14ab4e820 + v16) - 16) >> 5) * 0x38e38e39;
     v18 = (void *)v3 + 56;
     v19 = *(uint32_u *)(g_14ab4e840 + v16) <= v17 ? 0x7fff : v17 & 0x7fff;
-    sub_140004b40(v18, (uint8_t)v17);
+    ((void * (*)(FD_ANYARGS))sub_140004b40)(v18, (uint8_t)v17);
     v20 = v3->f0x58_8 & 0xdf;
     v21 = v20;
     v3->f0x58_8 = v20;

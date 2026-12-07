@@ -9,7 +9,7 @@ struct s_1412267b0_0 *sub_1412267b0(struct s_1412267b0_0 *a1)
 
     v1 = (struct s_1412267d0_0 *)a1->f0x0_64;
     if (v1 != NULL) {
-        return sub_1412267d0(v1, a1->f0x8_32, a1->f0xc_32);
+        return ((uint64_t (*)(FD_ANYARGS))sub_1412267d0)(v1, a1->f0x8_32, a1->f0xc_32);
     }
     return a1;
 }

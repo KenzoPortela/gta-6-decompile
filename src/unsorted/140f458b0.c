@@ -75,7 +75,7 @@ void *sub_140f458b0(struct s_140f458b0_0 *a1, int16_t a2, uint64_t a3, uint8_t a
     v6 = a7;
     v7 = (void *)a5;
     v8 = (uint64_t)((int64_t)v1 * 5 + 111) & 0xfffffffffffffff0;
-    __chkstk(0);
+    ((void (*)(FD_ANYARGS))__chkstk)(0);
     v9 = (uint64_t)local_78 - v8;
     *(uint64_u *)(v9 + 32) = 0xffffffff00000000;
     v10 = v9 + 40;

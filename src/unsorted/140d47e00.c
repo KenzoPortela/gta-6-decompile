@@ -54,5 +54,5 @@ void sub_140d47e90(struct s_140d47e90_0 *a1)
 
 void sub_140d47eb0(struct s_14015dfe0_0 *a1)
 {
-    sub_14015dfe0(a1, 0); return;
+    ((void (*)(FD_ANYARGS))sub_14015dfe0)(a1, 0); return;
 }

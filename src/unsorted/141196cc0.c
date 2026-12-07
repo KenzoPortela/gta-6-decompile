@@ -30,8 +30,8 @@ uint64_t sub_141196cc0(struct s_141196cc0_0 *a1)
         v4 = (struct s_145315c50_0 *)v2->f0x88_64;
         v5 = (struct s_145315c50_0 *)v2->f0x90_64;
         if ((void *)v4 != v5) {
-            v6 = sub_145315c50(v4, 0);
-            v3 = (uint32_t)1 << ((uint8_t)((uint8_t)sub_145315c50(v5, 0)   == 0 ? (uint32_t)((uint8_t)v6 | 6) : (uint32_t)(uint8_t)((uint8_t)((uint32_t)v6 << 1) + 6)) & 0x1f);
+            v6 = ((int8_t (*)(FD_ANYARGS))sub_145315c50)(v4, 0);
+            v3 = (uint32_t)1 << ((uint8_t)((uint8_t)((int8_t (*)(FD_ANYARGS))sub_145315c50)(v5, 0)   == 0 ? (uint32_t)((uint8_t)v6 | 6) : (uint32_t)(uint8_t)((uint8_t)((uint32_t)v6 << 1) + 6)) & 0x1f);
             v2 = (struct s_141196cc0_36 *)1;
         } else {
             v3 = 0;

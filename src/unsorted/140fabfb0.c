@@ -24,7 +24,7 @@ uint64_t sub_140fabfb0(struct s_140fabfb0_0 *a1)
     uint32_t local_40;
 
     *(uint128_t *)local_58 = *(uint128_t *)a1;
-    sub_144ea5f40(local_58,   &v1);
+    ((uint64_t (*)(FD_ANYARGS))sub_144ea5f40)(local_58,   &v1);
     v2 = *(uint32_u *)&g_14abbef40;
     v3 = *(uint32_u *)&g_14ab4344c;
     v4 = (void *)a1 + 68;

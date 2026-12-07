@@ -37,14 +37,14 @@ uint128_t class_1465ac290::vf45()
     uint128_t local_f8;
 
     v1 = (struct s_140e74460_32 *)this->f0x3d0_64;
-    v2 = sub_144f3a220(v1->f0xe80_32);
+    v2 = ((uint64_t)(sub_144f3a220(v1->f0xe80_32)));
     v3 = *(uint128_t *)(v2 + 112);
     local_158 = v2;
     local_108 = v3;
     sub_144dc3790(&local_108, &local_f8);
     v4 = local_f8;
-    v5 = (void *)v1 + 48;
-    v6 = (void *)this + 16;
+    v5 = ((char *)((void *)v1)) + 48;
+    v6 = ((char *)((void *)this)) + 16;
     local_150 = (uint64_t)v1;
     local_148 = v4;
     local_138 = u128(0x100000001, 0x100000001);
@@ -52,20 +52,20 @@ uint128_t class_1465ac290::vf45()
     v8 = 0;
     v9 = u128(0x100000001, 0x100000001);
     do {
-        v10 = *(uint32_u *)(v5 + v7 * 192 + 16);
+        v10 = *(uint32_u *)(((char *)(v5)) + v7 * 192 + 16);
         if (v10 == 0x1ffff) goto continue_b5;
-        v11 = *(ptr_u *)&g_14abb6918;
+        v11 = ((struct s_140001440_34 *)(*(ptr_u *)&g_14abb6918));
         v12 = v10 & 0x1ffff;
         v13 = *(uint32_u *)(v11->f0x28_64 + ((uint64_t)v12 << 2));
         if ((~v13 & v11->f0x30_32) != 0) goto continue_b5;
         if ((v13 & 0x7fe0000) != (v10 & 0xfffe0000)) goto continue_b5;
         v14 = (void *)v11->f0x0_64;
         if (v14 == NULL) goto continue_b5;
-        v15 = v14 + v12 * v11->f0x8_32;
-        local_128 = *(uint128_t *)(v15 + 112);
+        v15 = ((char *)(v14)) + v12 * v11->f0x8_32;
+        local_128 = *(uint128_t *)(((char *)(v15)) + 112);
         sub_144dc3790(&local_128, &local_118);
         v16 = f32_min_x86(this->f0x488_f32, 2.5f);
-        v17 = (struct s_140e74460_34 *)sub_144fa1860(*(uint32_u *)(v15 + 156));
+        v17 = (struct s_140e74460_34 *)sub_144fa1860(*(uint32_u *)(((char *)(v15)) + 156));
         v18 = (struct s_140e74460_36 *)sub_144d9f7c0(*(uint32_u *)(local_158 + 156));
         if (v17 != NULL && v18 != NULL) {
             v19 = v17->f0x10a0_f32;
@@ -90,7 +90,7 @@ uint128_t class_1465ac290::vf45()
         v26 = v16 * v16;
         v27 = v_fadd32x4(v25, v4);
         if (v7 != 0) {
-            v28 = *(ptr_u *)&g_14abb6918;
+            v28 = ((struct s_14000b5b0_33 *)(*(ptr_u *)&g_14abb6918));
             v29 = 0;
             do {
                 v30 = *(uint32_u *)(local_150 + (v29 << 2) + 64);
@@ -98,7 +98,7 @@ uint128_t class_1465ac290::vf45()
                 v31 = *(uint32_u *)(v28->f0x28_64 + ((uint64_t)(v30 & 0x1ffff) << 2));
                 if ((~v31 & v28->f0x30_32) != 0) goto continue_b22;
                 if ((v31 & 0x7fe0000) != (v30 & 0xfffe0000) || v28->f0x0_64 == 0) goto continue_b22;
-                v32 = *(uint128_t *)(v6 + v29);
+                v32 = *(uint128_t *)(((char *)(v6)) + v29);
                 v33 = v_fsub32x4(v32, v27);
                 v34 = v_shuffle32x4(v_fmul32x4(v33, v33), 0, 0, 1, 2, 7);
                 v35 = v_fadd32x4(v_shuffle32x4(v34, v34, 0, 2, 4, 6), v_shuffle32x4(v34, v34, 1, 3, 5, 7));
@@ -159,16 +159,16 @@ uint128_t class_1465ac290::vf45()
         if (!(as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v77, v77, 0, 2, 4, 6), v_shuffle32x4(v77, v77, 1, 3, 5, 7))) > 0.0f) || !(v78 > as_f32((uint32_t)v23))) {
             v79 = 0;
         } else {
-            sub_1409c7a60(v6 + v7 * 48 + 16, 0.0);
+            sub_1409c7a60(((struct s_140341340_1 *)(((char *)(v6)) + v7 * 48 + 16)), 0.0);
             v79 = 32;
         }
         v80 = v_fsub32x4(v4, v27);
-        v81 = v6 + v7 * 48;
+        v81 = ((char *)(v6)) + v7 * 48;
         *(uint128_t *)v81 = v27;
-        *(uint32_u *)(v81 + 32) = (uint32_t)as_u128(atan2f(as_f32((uint32_t)v27) - as_f32((uint32_t)v4), v_shuffle32x4(v80, v80, 1, 1, 3, 3)));
+        *(uint32_u *)(((char *)(v81)) + 32) = (uint32_t)as_u128(atan2f(as_f32((uint32_t)v27) - as_f32((uint32_t)v4), v_shuffle32x4(v80, v80, 1, 1, 3, 3)));
         v82 = this->f0x488_32;
-        *(uint32_u *)(v81 + 40) = v82;
-        *(uint32_u *)(v81 + 44) = v79;
+        *(uint32_u *)(((char *)(v81)) + 40) = v82;
+        *(uint32_u *)(((char *)(v81)) + 44) = v79;
         v9 = v82;
     continue_b5:
         v7 = v7 + 1;

@@ -6,14 +6,14 @@
 struct class_1463b0810 *class_1463b0810::ctor()
 {
     ((struct class_1463b07e0 *)((struct class_1463b07e0 *)this))->ctor();
-    this->vt = (void *)&g_1463b0810;
+    this->vt = ((struct class_1463b0810_vtbl *)((void *)&g_1463b0810));
     this->f0x10_32 = 0xbf800000;
     return this;
 }
 
 struct class_1463b07e0 *class_1463b07e0::ctor()
 {
-    this->vt = (void *)&g_1463b07e0;
+    this->vt = ((struct class_1463b07e0_vtbl *)((void *)&g_1463b07e0));
     this->f0x8_16 = 0;
     return this;
 }

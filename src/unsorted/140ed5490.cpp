@@ -19,6 +19,6 @@ void class_1465b8d20::vf3()
     v9 = rcpps(u128(0x4200000042000000, 0x4200000042000000));
     v10 = v_fround_rtz32x4(v_fmul32x4(v_fmuladd32x4(v_fmuladd32x4(v_fneg32x4(v9), u128(0x4200000042000000, 0x4200000042000000), u128(0x3f8000003f800000, 0x3f8000003f800000)), v9, v9), v8));
     v11 = (uint32_t)v_truncsats32to16x4(v_ftosi_rtz32x4(v10));
-    *(uint128_t *)((void *)this + 64) = v_shuffle32x4(v_shuffle32x4(v8, v_fmuladd32x4(v_fneg32x4(v10), u128(0x4200000042000000, 0x4200000042000000), v8), 4, 5, 2, 3), v_add16x8(v_shuffle32x4(v11, v11, 0, 0, 0, 0), v8), 0, 1, 2, 7);
+    *(uint128_t *)(((char *)((void *)this)) + 64) = v_shuffle32x4(v_shuffle32x4(v8, v_fmuladd32x4(v_fneg32x4(v10), u128(0x4200000042000000, 0x4200000042000000), v8), 4, 5, 2, 3), v_add16x8(v_shuffle32x4(v11, v11, 0, 0, 0, 0), v8), 0, 1, 2, 7);
     ((struct class_1465bbc30 *)((struct class_1465bbc30 *)((uint64_t)this + 144)))->vf10(0); return;
 }

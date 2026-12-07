@@ -64,7 +64,7 @@ void sub_140e445d0(struct s_140e445d0_0 *a1)
         sub_144e63650(&g_147594850, 0.0, *(uint32_u *)&g_14abbef4c);
     } else {
         v2 = sub_144ebf1a0(a1, 0);
-        sub_144e63650(&g_147594850, insert128(0x3f800000, as_u32(1.0f - as_f32((uint32_t)v2)), 0, 32), *(uint32_u *)&g_14abbef4c,   &v3);
+        ((void (*)(FD_ANYARGS))sub_144e63650)(&g_147594850, insert128(0x3f800000, as_u32(1.0f - as_f32((uint32_t)v2)), 0, 32), *(uint32_u *)&g_14abbef4c,   &v3);
         v4 = (struct s_140e445d0_33 *)sub_140e44980(v1);
         if (v4 == NULL) {
             sub_145320c20(24);

@@ -56,7 +56,7 @@ uint64_t sub_1413bd090(uint64_t a1, float a2, float a3, uint8_t a4)
     }
     if (v2 == *(uint32_u *)&g_147c22a60) {
         v5 = v2 >> 1;
-        sub_142c15b30((v2 > 1 ? v5 : 1) + v2, (uint8_t)v5);
+        ((void (*)(FD_ANYARGS))sub_142c15b30)((v2 > 1 ? v5 : 1) + v2, (uint8_t)v5);
         v6 = *(uint32_u *)&g_147c22a64;
         v1 = *(ptr_u *)&g_147c22a68;
     } else {

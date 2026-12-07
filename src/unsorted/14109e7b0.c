@@ -373,7 +373,7 @@ void sub_14109f1e0(struct s_14109f1e0_0 *a1)
     }
     if (v1 != 0) {
         v2 = (struct s_14109f1e0_32 *)a1->f0x20_64;
-        if ((uint8_t)sub_14572d9e0(v2->f0x3c_32, v2->f0x40_64, 48)   != 0) {
+        if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_14572d9e0)(v2->f0x3c_32, v2->f0x40_64, 48)   != 0) {
             sub_14572da40(*(uint64_u *)(a1->f0x20_64 + 8) & 0xfffffffffffffff0, 0);
         }
     }

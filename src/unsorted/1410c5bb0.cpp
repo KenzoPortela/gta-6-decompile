@@ -29,27 +29,27 @@ int8_t sub_1410c5bb0(struct s_1410c5bb0_0 *a1, struct class_14671a1e0 *a2, uint8
     *(uint64_u *)&local_218[13] = v1;
     *(ptr_u *)local_218 = (void *)&g_14671a1e0;
     *(uint64_u *)&local_218[24] = a2->f0x18_64;
-    *(uint128_u *)&local_218[32] = *(uint128_u *)((void *)a2 + 32);
+    *(uint128_u *)&local_218[32] = *(uint128_u *)(((char *)((void *)a2)) + 32);
     *(uint32_u *)&local_218[48] = a2->f0x30_32;
     *(uint32_u *)&local_218[52] = a2->f0x34_32;
     *(uint32_u *)&local_218[64] = a2->f0x40_32;
     *(ptr_u *)&local_218[56] = (void *)&g_14671a1f8;
     *(uint128_u *)local_1d0 = 0;
-    sub_1410c5fe0(local_1d0, (void *)a2 + 72);
+    sub_1410c5fe0(((struct s_140253d00_0 *)(local_1d0)), ((struct s_140058f30_0 *)(((char *)((void *)a2)) + 72)));
     *(uint32_u *)&local_1d0[16] = a2->f0x58_32;
     *(ptr_u *)&local_1b8[8] = local_1a8;
     *(uint64_u *)local_1b8 = 4;
-    sub_1410c6100(local_1b8, (void *)a2 + 96);
+    sub_1410c6100(((struct s_140058f30_0 *)(local_1b8)), ((struct s_140058f30_0 *)(((char *)((void *)a2)) + 96)));
     *(ptr_u *)&local_c8[8] = local_b8;
     *(uint64_u *)local_c8 = 4;
-    sub_1410c5ee0(local_c8, (void *)a2 + 336);
-    ((struct class_14655d110 *)((struct class_14655d110 *)local_58))->ctor_2((void *)a2 + 448);
+    sub_1410c5ee0(((struct s_140253d00_0 *)(local_c8)), ((struct s_140058f30_0 *)(((char *)((void *)a2)) + 336)));
+    ((struct class_14655d110 *)((struct class_14655d110 *)local_58))->ctor_2(((struct s_1410c5de0_1 *)(((char *)((void *)a2)) + 448)));
     *(uint32_u *)&local_58[32] = a2->f0x1e0_32;
     *(uint8_t *)&local_58[36] = a2->f0x1e4_8;
     *(uint8_t *)&local_58[37] = a2->f0x1e5_8;
     *(uint8_t *)&local_58[38] = a2->f0x1e6_8;
     *(uint8_t *)&local_58[39] = a2->f0x1e7_8;
-    v2 = (void *)sub_1410c5e10(a1->f0x50_64, &local_219, local_218);
+    v2 = (void *)sub_1410c5e10(((struct class_146393b60 *)(a1->f0x50_64)), &local_219, ((struct class_14671a1e0 *)(local_218)));
     if (v2 == NULL) {
         return v2 != NULL;
     }
@@ -80,7 +80,7 @@ int8_t sub_1410c5bb0(struct s_1410c5bb0_0 *a1, struct class_14671a1e0 *a2, uint8
         v4 = a1->f0x16c_32;
     }
     a1->f0x16c_32 = v4 + 1;
-    *(ptr_u *)(v5 + ((uint64_t)(uint32_t)v4 << 3)) = v2;
+    *(ptr_u *)(((char *)(v5)) + ((uint64_t)(uint32_t)v4 << 3)) = v2;
     a1->f0x15c_32 = *(uint32_u *)(VCALL(v2, 13)(v2)   + 12);
     return v2 != NULL;
 }

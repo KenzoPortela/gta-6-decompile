@@ -488,19 +488,19 @@ L_b47:
     v92 = *(int32_u *)(g_14675165c + v30) + (uint64_t)g_14675165c;
     switch (v13) {
     case 0:
-        sub_1428e5280(a1, v11, v33, v32, a5, local_1c8, v91,   &v93,   &v94);
+        ((void (*)(FD_ANYARGS))sub_1428e5280)(a1, v11, v33, v32, a5, local_1c8, v91,   &v93,   &v94);
         break;
     case 1:
-        sub_1428e4a30(a1, v11, v33, v32, local_1c8, v91,   &v93,   &v94);
+        ((void (*)(FD_ANYARGS))sub_1428e4a30)(a1, v11, v33, v32, local_1c8, v91,   &v93,   &v94);
         break;
     case 2:
-        sub_1428e4c00(a1, v11, v33, v32, *(uint8_t *)&local_1c8[64], *(uint8_t *)&local_1c8[128], v91,   &v93,   &v94);
+        ((void (*)(FD_ANYARGS))sub_1428e4c00)(a1, v11, v33, v32, *(uint8_t *)&local_1c8[64], *(uint8_t *)&local_1c8[128], v91,   &v93,   &v94);
         break;
     case 3:
-        sub_1428e4d60(a1, v11, v33, v32, *(uint64_u *)&local_1c8[168], v91,   &v93,   &v94);
+        ((void (*)(FD_ANYARGS))sub_1428e4d60)(a1, v11, v33, v32, *(uint64_u *)&local_1c8[168], v91,   &v93,   &v94);
         break;
     case 4:
-        sub_1428e4db0(a1, v11, v33, v32, v91,   &v93,   &v94);
+        ((void (*)(FD_ANYARGS))sub_1428e4db0)(a1, v11, v33, v32, v91,   &v93,   &v94);
         break;
     default:
         __indirect_jump(__undef64(),   v91,   g_14675165c,   v92,   v51,   v13,   v2,   v32,   v70,   v33,   a1,   v66,   v11);

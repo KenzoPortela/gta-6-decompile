@@ -40,7 +40,7 @@ int32_t class_1464830e0::vf4(struct s_14002dec0_36 *a2)
         } else if (((uint8_t (*)(FD_ANYARGS))VCALL(v5, 0))(v5, 0x299c2d7b)   == 0) {
             v3 = 0;
         } else {
-            v6 = sub_145881fc0(v5);
+            v6 = ((uint64_t)(sub_145881fc0(v5)));
             v7 = *(ptr_u *)v6;
             v3 = *(uint32_u *)(v7 == NULL ? v6 + 8 : (uint64_t)v7 + 72);
         }

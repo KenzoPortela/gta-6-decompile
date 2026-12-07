@@ -17,7 +17,7 @@ int32_t sub_141281d90(struct s_141281d90_0 *a1)
         if (v2 != a1->f0x0_64) {
             v3 = 39;
         } else {
-            sub_141281e00(a1->f0x38_64, v1, 0.0, 1, 2,   &v4);
+            ((void (*)(FD_ANYARGS))sub_141281e00)(a1->f0x38_64, v1, 0.0, 1, 2,   &v4);
             v3 = v4 == 0 ? (uint32_t)0 : 7;
         }
     } else {

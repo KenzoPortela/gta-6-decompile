@@ -45,7 +45,7 @@ void sub_140d32350(struct s_140d32350_0 *a1, uint128_t a2)
     }
     *(v256_u *)((void *)a1 + 160) = v256(0, 0, 0, 0);
     sub_140d32840(a1, a2);
-    sub_140d32dd0(a1, a2, 1,   &v1);
+    ((__regs_t (*)(FD_ANYARGS))sub_140d32dd0)(a1, a2, 1,   &v1);
     if (a1->f0xd4_f32 > 0.0f) {
         sub_140d32b00(a1, v1, __noarg, __noarg);
         sub_140d33d40(a1, a2);
@@ -668,7 +668,7 @@ __regs_t sub_140d32dd0(struct s_140d32dd0_0 *a1, uint128_t a2, uint8_t a3)
                 v144 = as_f32((uint32_t)(~insert128(v141, (uint32_t)-(int32_t)(v143 < 0.0f), 0, 32) & insert128(0x3f800000, as_u32(f32_min_x86(1.0f, v143)), 0, 32))) * *(float_u *)(v132 + 64);
                 local_fa8 = v_fsub32x4(*(uint128_t *)local_e48, *(uint128_u *)local_5d8);
                 local_f98 = v140;
-                sub_1455c29a0(a1, &local_f98, &local_fa8, v144,   &v127);
+                ((void (*)(FD_ANYARGS))sub_1455c29a0)(a1, &local_f98, &local_fa8, v144,   &v127);
                 v131 = v131 + 80;
                 v27 = (uint32_t)v27 + 1;
             } while (v130 != v131);

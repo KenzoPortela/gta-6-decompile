@@ -8,7 +8,7 @@ uint64_t sub_1411d2f10(struct s_1411d2f10_0 *a1, struct s_1411d2f10_1 *a2, struc
 {
     uint64_t v1;
 
-    sub_1411d2f40(a1, a2, a3);
+    sub_1411d2f40(a1, ((struct s_1401af510_1 *)(a2)), a3);
     v1 = VCALL(a1, 90)(a1);
     if ((uint8_t)v1 != 0) {
         a2->f0x1b6_8 = a2->f0x1b6_8 | 4;

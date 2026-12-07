@@ -27,14 +27,14 @@ void sub_141598120(struct s_141598120_0 *a1, uint64_t a2, void *a3, void *a4)
             do {
                 v8 = (void *)(v3 + v7);
                 if (v8 != NULL) {
-                    v9 = v5 + v7;
-                    sub_141598270(v8, *(uint64_u *)(v9 + 128), *(uint64_u *)(v9 + 136));
+                    v9 = ((char *)(v5)) + v7;
+                    sub_141598270(((struct class_1462f8b00 *)(v8)), *(uint64_u *)(((char *)(v9)) + 128), *(uint64_u *)(((char *)(v9)) + 136));
                 }
                 v7 = v7 + 448;
             } while (v6 != v7);
             for (;;) {
                 VCALL(v5, 0)(v5, 0);
-                v5 = v5 + 448;
+                v5 = ((char *)(v5)) + 448;
                 v10 = v6 - 448;
                 if (v6 == 448) break;
                 v6 = v10;
@@ -55,5 +55,5 @@ void sub_141598120(struct s_141598120_0 *a1, uint64_t a2, void *a3, void *a4)
     if (v3 == 0) {
         return;
     }
-    ((struct class_1462f8b00 *)((struct class_1462f8b00 *)(v3 + (uint64_t)(uint32_t)v12 * 448)))->ctor(a2, a3, ((uint64_t)a4 & 0xffffffffffffff00) | *(uint8_t *)a4); return;
+    ((struct class_1462f8b00 *)((struct class_1462f8b00 *)(v3 + (uint64_t)(uint32_t)v12 * 448)))->ctor(a2, ((uint64_t)(a3)), ((uint64_t)a4 & 0xffffffffffffff00) | *(uint8_t *)a4); return;
 }

@@ -35,7 +35,7 @@ void class_1465fb190::vf11()
         v4 = (void *)sub_144d9c140(8, (uint64_t)v3 << 3);
         v5 = this->f0x114_32;
         if (v5 != 0) {
-            memcpy(v4, this->f0x118_64, (uint64_t)v5 << 3);
+            memcpy(v4, ((void *)(this->f0x118_64)), (uint64_t)v5 << 3);
         }
         v6 = this->f0x118_64;
         if (v6 != 0) {
@@ -64,8 +64,8 @@ void class_1465fb190::vf11()
         if ((uint32_t)sub_144e66270(*(uint32_u *)v9) != 0) {
             v10 = this->f0xa8_32;
             *(uint128_t *)local_98 = 0;
-            sub_1414a5530(*(uint32_u *)v9, this->f0x118_64 + v8, local_98, v10);
-            sub_1407b0760(local_98);
+            sub_1414a5530(*(uint32_u *)v9, ((void *)(this->f0x118_64 + v8)), ((uint64_t)(local_98)), v10);
+            sub_1407b0760(((struct s_1404cd4d0_32 *)(local_98)));
             v11 = *(uint64_u *)&local_98[8];
             if (v11 != 0) {
                 sub_144d9c130(v11);

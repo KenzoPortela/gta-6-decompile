@@ -52,7 +52,7 @@ int32_t sub_140d2ed90(struct s_140d2ed90_0 *a1, void *a2)
             if ((((v8 & 4) >> 2) | v6) != 0) goto L_b10;
         }
     }
-    v10 = (struct s_140d2f470_0 *)sub_144f3e6e0(v1, 179);
+    v10 = (struct s_140d2f470_0 *)((void * (*)(FD_ANYARGS))sub_144f3e6e0)(v1, 179);
     if (v10 == NULL) {
         return 0;
     }

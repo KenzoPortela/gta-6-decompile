@@ -17,18 +17,18 @@ void sub_141522ad0(struct class_14667eec0 *a1, struct s_140508e80_0 *a2, uint32_
     a1->f0xc_32 = 0x7fffffff;
     a1->f0x4a_8 = 0;
     if (a2 != NULL) {
-        *(uint128_t *)((void *)a1 + 48) = 0;
+        *(uint128_t *)(((char *)((void *)a1)) + 48) = 0;
         a1->f0x48_16 = 0;
         v1 = (uint8_t)sub_140508e80(a2);
         a1->f0x4a_8 = v1;
         v2 = v1 - 1;
         if (v2 <= 3) {
-            v3 = *(ptr_u *)*(uint64_u *)(g_14619b3c0 + ((uint64_t)v2 << 3));
+            v3 = ((struct s_14001b020_1 *)(*(ptr_u *)*(uint64_u *)(g_14619b3c0 + ((uint64_t)v2 << 3))));
             v4 = ((uint64_t)a2 - v3->f0x0_64) / v3->f0x8_32;
             a1->f0xc_32 = v4;
             a1->f0x44_32 = a3;
             if (v4 != 0x7fffffff) {
-                ((struct class_14667eec0 *)(a1))->vf30((uint64_t)((void *)a1 + 16)); return;
+                ((struct class_14667eec0 *)(a1))->vf30((uint64_t)(((char *)((void *)a1)) + 16)); return;
             }
         }
     }

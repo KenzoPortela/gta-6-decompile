@@ -209,7 +209,7 @@ L_b17:
     } else {
         v35 = 4.0f;
     }
-    sub_144dd13d0(a1->f0x8_64,   &v36);
+    ((struct s_144dd13d0_16 * (*)(FD_ANYARGS))sub_144dd13d0)(a1->f0x8_64,   &v36);
     v2 = ((uint64_t)r12 & 0xffffffffffffff00) | ((a4 > as_f32((uint32_t)v36) * v35) | v21);
     return (v2 & 0xffffffffffffff00) | ((uint8_t)v2 & 1);
 }

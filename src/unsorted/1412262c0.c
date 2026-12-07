@@ -44,7 +44,7 @@ struct s_1412262c0_0 *sub_1412262c0(struct s_1412262c0_0 *a1, uint64_t a2, uint1
             if (v9 == NULL) break;
             v10 = v9 + v1->f0x8_32 * (uint32_t)v2;
             if (v1->f0x18_64 != 0) {
-                sub_14004c030(v1, v10, 1);
+                ((uint64_t (*)(FD_ANYARGS))sub_14004c030)(v1, v10, 1);
             }
             sub_1412263c0(v10, a1);
             a1->f0x40_64 = (uint64_t)v10;

@@ -292,7 +292,7 @@ void sub_1413c31f0(void *a1, void *a2, uint64_t a3, uint64_t a4)
                 v37 = 0.0;
                 goto L_b107;
             L_b100:
-                sub_140d41040(a4, v31, v32, v33,   &v36);
+                ((uint64_t (*)(FD_ANYARGS))sub_140d41040)(a4, v31, v32, v33,   &v36);
                 if ((*(uint8_t *)v34 & 1) == 0) {
                     v39 = 0;
                     *(uint8_t *)a1 = v39;

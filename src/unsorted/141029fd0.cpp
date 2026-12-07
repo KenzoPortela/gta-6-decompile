@@ -27,15 +27,15 @@ uint64_t class_1465fccf0::vf7(struct s_1405e0540_0 *a2)
     v2 = VCALL(v1, 7)(v1);
     local_28 = v2;
     if (v2 != 0) {
-        sub_1405e0540(a2, this->f0x18_64, v2);
+        sub_1405e0540(a2, ((struct s_1401811e0_34 *)(this->f0x18_64)), v2);
         v3 = sub_1453224c0(this);
         if (this->f0x10_64 != 0) {
             this->vt->vf2(this, local_1c);
             v4 = sub_145322500(local_1c, 4);
-            local_20 = (uint32_t)sub_14102a080(this->f0x10_64, (uint32_t)v4);
-            v3 = sub_144db9180(&local_20, 4, v3);
+            local_20 = (uint32_t)sub_14102a080(((void *)(this->f0x10_64)), (uint32_t)v4);
+            v3 = sub_144db9180(((struct s_140008d40_0 *)(&local_20)), 4, v3);
         }
-        v5 = sub_144db9180(&local_28, 8, v3);
+        v5 = sub_144db9180(((struct s_140008d40_0 *)(&local_28)), 8, v3);
         return v5;
     }
     return 0;
@@ -48,6 +48,6 @@ int32_t sub_14102a080(void *a1, uint32_t a2)
     ((struct class_14659ef10 *)((struct class_14659ef10 *)local_48))->ctor();
     *(ptr_u *)local_48 = (void *)&g_146600110;
     *(uint32_u *)&local_48[40] = a2;
-    sub_140fe4680(local_48, a1);
+    sub_140fe4680(((struct class_146307100 *)(local_48)), a1);
     return *(uint32_u *)&local_48[40];
 }

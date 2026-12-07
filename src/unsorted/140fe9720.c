@@ -23,7 +23,7 @@ uint64_t sub_140fe9720(struct s_1405f0ff0_0 *a1, void *a2, void *a3, struct s_14
         v1->f0x8_64 = 0x100000001;
         v1->vt = (void *)&g_14633db90;
     }
-    return sub_1405f0ff0(a1, v2, v1);
+    return ((uint64_t (*)(FD_ANYARGS))sub_1405f0ff0)(a1, v2, v1);
 }
 
 struct s_140fe97c0_0 *sub_140fe97c0(struct s_140fe97c0_0 *a1, struct s_140fe97c0_1 *a2, uint32_t a3, struct s_140fe97c0_3 *a4)

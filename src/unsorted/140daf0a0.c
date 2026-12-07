@@ -14,7 +14,7 @@ void sub_140daf0a0(void *a1)
         sub_140daf0d3(v1);
         v2 = *(uint64_u *)a1;
         if (v2 != 0) {
-            sub_144d9c130(v2, 176); return;
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v2, 176); return;
         }
     }
     return;

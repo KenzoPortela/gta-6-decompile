@@ -37,7 +37,7 @@ void sub_140fee2c0(void)
             break;
         }
     }
-    sub_144e9b640(&g_1478b2978, 0);
+    ((void (*)(FD_ANYARGS))sub_144e9b640)(&g_1478b2978, 0);
     v5 = *(uint32_u *)&g_1478b2994;
     *(uint32_u *)&g_1478b2994 = v5 + 1;
     if (v5 == 0) {

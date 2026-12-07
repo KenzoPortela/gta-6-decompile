@@ -26,7 +26,7 @@ uint64_t class_14630aa00::vf13(struct s_1400189b0_35 *a2, uint8_t a3)
     v2 = local_1c;
     v3 = (void *)this->f0x28_64;
     v4 = v2 % v1;
-    v5 = *(ptr_u *)(v3 + (v4 << 3));
+    v5 = ((struct s_1411ca7a0_32 *)(*(ptr_u *)(((char *)(v3)) + (v4 << 3))));
     for (;;) {
         if (v5 == NULL) break;
         if (v5->f0x0_32 != v2) goto continue_1411ca7e3;

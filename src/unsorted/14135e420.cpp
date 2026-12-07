@@ -6,5 +6,5 @@
 
 void class_14659ef10::sub_14135e420(void *a2)
 {
-    sub_144fc5a80(this, a2, VCALL(a2, 3)(a2)); return;
+    sub_144fc5a80(((struct class_146307100 *)(this)), a2, ((struct class_14659e650 *)(VCALL(a2, 3)(a2)))); return;
 }

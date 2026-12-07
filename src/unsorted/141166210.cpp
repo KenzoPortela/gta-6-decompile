@@ -44,11 +44,11 @@ int32_t sub_141166210(struct class_1463fc300 *a1)
         if ((uint8_t)v5 == 0) {
             return v5;
         }
-        v5 = sub_1411662f0(a1);
+        v5 = sub_1411662f0(((struct class_1463fbe50 *)(a1)));
         if ((uint8_t)v5 != 0) {
             return v5;
         }
-        v5 = sub_141166320(a1);
+        v5 = sub_141166320(((struct class_1463fbe50 *)(a1)));
         if ((uint8_t)v5 != 0) {
             return v5;
         }

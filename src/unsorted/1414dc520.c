@@ -88,5 +88,5 @@ void sub_1414dc670(void *a1)
     if (v1 == 0 || v1 > 96) {
         return;
     }
-    sub_141fc0270((void *)&g_14aa27210 + (int64_t)v1 * 24, a1, 8); return;
+    ((void (*)(FD_ANYARGS))sub_141fc0270)((void *)&g_14aa27210 + (int64_t)v1 * 24, a1, 8); return;
 }

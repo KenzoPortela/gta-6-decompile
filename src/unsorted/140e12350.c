@@ -185,7 +185,7 @@ int32_t sub_140e12630(struct s_140e12630_0 *a1)
     uint8_t local_21;
 
     sub_144e52970(&local_21, 0);
-    sub_140e810a0(a1, 0);
+    ((int8_t (*)(FD_ANYARGS))sub_140e810a0)(a1, 0);
     if (a1->f0x1c8_64 != 0) {
         v1 = a1->f0x214_32;
         if (v1 - 3 < 3) {

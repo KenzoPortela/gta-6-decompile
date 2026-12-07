@@ -54,7 +54,7 @@ int8_t sub_141401180(struct s_141401180_0 *a1, float a2)
     if (v2->f0x148_16 != 0xffff) {
         v6 = (struct s_144f48620_0 *)VCALL(v3, 18)(v3);
         if (v6 != NULL) {
-            sub_144f48620(v6, (uint32_t)(int16_t)v2->f0x148_16, local_78, __noarg,   &v6);
+            ((uint64_t (*)(FD_ANYARGS))sub_144f48620)(v6, (uint32_t)(int16_t)v2->f0x148_16, local_78, __noarg,   &v6);
             v8 = v_fmul32x4(v7, *(uint128_u *)&local_78[32]);
             v9 = *(uint128_t *)local_78;
             v10 = v_shuffle32x4(v9, v9, 1, 2, 4, 7);

@@ -55,7 +55,7 @@ uint64_t sub_1411673a0(struct s_1411673a0_0 *a1, struct s_1411673a0_1 *a2)
         sub_144ed0120(local_138, 0, v1);
         sub_144ed0120(local_138, 1, v2);
         sub_144ed0120(local_138, 2, v4);
-        v8 = (void *)sub_144e23bb0(v1->f0x9c_32, 2);
+        v8 = (void *)((void * (*)(FD_ANYARGS))sub_144e23bb0)(v1->f0x9c_32, 2);
         if (v8 == NULL) {
             v9 = NULL;
         } else {

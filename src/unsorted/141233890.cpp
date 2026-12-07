@@ -12,10 +12,10 @@
 uint64_t class_146337d60::vf30()
 {
     sub_1412338d0(this);
-    sub_14020f240((void *)this + 704);
-    sub_140f60d20((void *)this + 832);
-    sub_140f18640((void *)this + 1000);
-    return sub_1408ff770(this);
+    sub_14020f240(((struct s_1400196d0_0 *)(((char *)((void *)this)) + 704)));
+    sub_140f60d20(((struct s_14093d2e0_0 *)(((char *)((void *)this)) + 832)));
+    sub_140f18640(((char *)((void *)this)) + 1000);
+    return sub_1408ff770(((struct class_14632f570 *)(this)));
 }
 
 void sub_1412338d0(struct class_146337d60 *a1)

@@ -13,7 +13,7 @@ void class_1467065b0::vf40(struct s_1413f9e60_1 *a2, uint32_t a3)
     if (a3 != 1) {
         return;
     }
-    sub_1413f9e60(this->f0x98_64, a2); return;
+    sub_1413f9e60(((struct s_1403222f0_0 *)(this->f0x98_64)), a2); return;
 }
 
 uint64_t sub_1413f9e60(struct s_1451dc190_0 *a1, struct s_1413f9e60_1 *a2)

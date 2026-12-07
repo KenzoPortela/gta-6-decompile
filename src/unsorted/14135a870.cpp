@@ -32,7 +32,7 @@ void sub_14135a870(struct class_1463fc300 *a1)
         }
         v3 = (void *)((struct class_1463fbe50 *)((struct class_1463fbe50 *)a1))->vf67(0);
         if (v3 == NULL) {
-            v4 = (struct s_14135a870_32 *)sub_1454c5750(a1);
+            v4 = (struct s_14135a870_32 *)sub_1454c5750(((struct s_140321750_0 *)(a1)));
             if (v4 == NULL) {
                 v1 = 0xbf800000;
                 a1->f0x4fc_32 = v1;
@@ -45,7 +45,7 @@ void sub_14135a870(struct class_1463fc300 *a1)
             v1 = sub_14135a9e0(v3, a1->f0x110_16);
         }
         if (as_f32((uint32_t)v1) > 0.0f) {
-            if ((uint8_t)sub_140faa470(a1) != 0) {
+            if ((uint8_t)sub_140faa470(((struct s_140321750_0 *)(a1))) != 0) {
                 a1->f0x4fc_32 = v1;
             } else {
                 v5 = *(uint64_u *)&g_146df5b88;

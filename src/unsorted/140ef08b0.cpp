@@ -13,7 +13,7 @@
 uint64_t class_146480ed0::vf5(struct s_140558c40_1 *a2)
 {
     this->sub_140ef08f0(a2);
-    return sub_140ef08e0(this, a2);
+    return sub_140ef08e0(((struct class_14647f7a0 *)(this)), a2);
 }
 
 uint64_t sub_140ef08e0(struct class_14647f7a0 *a1, struct s_1408e1a40_1 *a2)
@@ -43,7 +43,7 @@ void class_146480ed0::sub_140ef08f0(struct s_140558c40_1 *a2)
             if (v3 == NULL) {
                 v2 = 0;
             } else {
-                v4 = (struct s_145304c50_0 *)sub_141bb1210(v3->f0x20_64);
+                v4 = (struct s_145304c50_0 *)sub_141bb1210(((struct s_140212fd0_33 *)(v3->f0x20_64)));
                 if (v4 == NULL) {
                     v2 = 0;
                 } else {
@@ -56,6 +56,6 @@ void class_146480ed0::sub_140ef08f0(struct s_140558c40_1 *a2)
     } else {
         v2 = 0;
     }
-    sub_1411356a0(this->f0x20_64, this->f0x128_64 + 24, a2->f0x8_64, a2->f0x10_64, v2);
+    sub_1411356a0(((struct s_140804ee0_0 *)(this->f0x20_64)), ((struct s_1400095e0_32 *)(this->f0x128_64 + 24)), a2->f0x8_64, a2->f0x10_64, v2);
     return;
 }

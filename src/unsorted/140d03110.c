@@ -650,7 +650,7 @@ int8_t sub_140d03e60(struct s_140d03e60_0 *a1, struct s_140d03e60_1 *a2)
         v20 = (void *)sub_144febb80(local_8c8);
         local_dd8 = v_fadd32x4(v19, u128(0x80000000c0a00000, 0x8000000080000000));
         local_dc8 = v_fadd32x4(v_shuffle32x4(v18, v18, -1, -1, 4, -1), v19);
-        sub_1451ae4b0(v20, &local_dc8, &local_dd8, 0);
+        ((void (*)(FD_ANYARGS))sub_1451ae4b0)(v20, &local_dc8, &local_dd8, 0);
         sub_1400d0610(local_8c8, 1);
         *(uint64_u *)&local_298[48] = 128;
         *(uint32_u *)&local_428[388] = 0;

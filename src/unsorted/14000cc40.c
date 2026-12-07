@@ -7,7 +7,7 @@ void sub_14000cc40(struct s_14000cc40_0 *a1, void *a2, uint64_t a3)
 {
     uint64_t v1, v2, v4, v5;
     uint128_t v3;
-    uint32_t v6;
+    int32_t v6;
     void *v7;
 
     v1 = a1->f0x4_32;

@@ -38,10 +38,10 @@ void sub_1414064a0(struct s_1414064a0_0 *a1, struct s_1414064a0_1 *a2, uint128_t
         return;
     }
     v2 = (struct s_1414064a0_33 *)sub_144d9f7c0(a2->f0x9c_32);
-    sub_1404f9630(a2, a3, a1->f0x1e0_32, (a4 & 0xffffffffffffff00) | a1->f0x20a_8, (void *)a1 + 512, (void *)a1 + 521,   &v3);
+    ((uint64_t (*)(FD_ANYARGS))sub_1404f9630)(a2, a3, a1->f0x1e0_32, (a4 & 0xffffffffffffff00) | a1->f0x20a_8, (void *)a1 + 512, (void *)a1 + 521,   &v3);
     a1->f0x1e0_32 = v3;
     if ((uint8_t)sub_144eada80(v2, 4) != 0) {
-        sub_1452dd900(v1->f0x340_64, 52,   &v4);
+        ((int32_t (*)(FD_ANYARGS))sub_1452dd900)(v1->f0x340_64, 52,   &v4);
         v5 = v4;
     } else {
         v5 = (uint32_t)sub_1404f8ea0(a2, a3, a1->f0x20a_8);

@@ -82,9 +82,9 @@ void sub_1412fa230(struct s_1412fa230_0 *a1, struct s_1412fa230_1 *a2, struct s_
     v38 = v_shuffle32x4(v37, v37, 1, 0, 7, 7);
     v39 = v_fadd32x4(v31, v38);
     v40 = v_fadd32x4(v_shuffle32x4(v_shuffle32x4(v_fsub32x4(v38, v31), v39, 0, 4, 1, 5), v_shuffle32x4(v29, v39, 2, 1, 5, 7), 2, 1, 4, 6), *(uint128_u *)a2);
-    sub_145245350(__noarg, v3, v4,   &v41);
+    ((void (*)(FD_ANYARGS))sub_145245350)(__noarg, v3, v4,   &v41);
     sub_1451580f0(&local_1a8, a2, 0.0f, v41);
-    sub_145245350(&local_1a8, v4, v3,   &v42);
+    ((void (*)(FD_ANYARGS))sub_145245350)(&local_1a8, v4, v3,   &v42);
     v43 = local_1a8;
     v44 = v_fmul32x4(v43, v43);
     v45 = as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v44, v44, 0, 2, 4, 6), v_shuffle32x4(v44, v44, 1, 3, 5, 7)));

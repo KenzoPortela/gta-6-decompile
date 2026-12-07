@@ -15,7 +15,7 @@ void class_146324580::vf2()
 void sub_141580d30(struct class_146324580 *a1)
 {
     if (a1->f0x20_64 != 0 || a1->f0x18_64 != 0 || *(uint64_u *)&g_14ab6c838 == (uint64_t)a1) {
-        sub_141580d60(&g_14ab6c838, a1); return;
+        sub_141580d60(((struct s_141580d60_0 *)(&g_14ab6c838)), ((struct class_1461d20e0 *)(a1))); return;
     }
     return;
 }

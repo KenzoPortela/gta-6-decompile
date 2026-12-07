@@ -7,7 +7,7 @@
 
 uint64_t class_146396800::vf3(struct s_140045f20_0 *a2)
 {
-    return this->sub_14144d2e0(a2);
+    return ((uint64_t)(this->sub_14144d2e0(a2)));
 }
 
 struct class_146396800 *class_146396800::sub_14144d2e0(struct s_140045f20_0 *a2)

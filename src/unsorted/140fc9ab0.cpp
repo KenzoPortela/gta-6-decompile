@@ -17,9 +17,9 @@ uint64_t class_146393b60::vf4(struct s_140755030_1 *a2)
     if ((uint8_t)sub_144fd5ee0(this) == 0) {
         return sub_140fc9b20(this, a2);
     }
-    sub_1408fa480(a2->f0x8_64, &local_1c);
+    sub_1408fa480(((struct s_1407bab10_1 *)(a2->f0x8_64)), &local_1c);
     v1 = local_1c;
-    if ((uint8_t)sub_141046ed0(*(uint64_u *)&g_14a922bd8, v1) == 0) {
+    if ((uint8_t)sub_141046ed0(((struct class_146395130 *)(*(uint64_u *)&g_14a922bd8)), v1) == 0) {
         return sub_140fc9b20(this, a2);
     }
     v2 = this->f0xc_32;

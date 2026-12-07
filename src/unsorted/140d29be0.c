@@ -82,7 +82,7 @@ float sub_140d29be0(struct s_140d29be0_0 *a1, struct s_140d29be0_1 *a2)
     if (sub_144ffa120(v8, v13) == 0) {
         v14 = 0;
     } else {
-        sub_140631d80(a2, v9,   &v15);
+        ((void (*)(FD_ANYARGS))sub_140631d80)(a2, v9,   &v15);
         v14 = as_u32(f32_min_x86(as_f32((uint32_t)v15), 1.0f));
     }
     return as_f32(v14);

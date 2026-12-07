@@ -12,5 +12,5 @@ uint64_t sub_1412b7e30(void)
     if (v1 == NULL) {
         return (uint64_t)&g_1498456a0;
     }
-    return ((struct class_14640af60 *)(v1))->vf6();
+    return ((uint64_t)(((struct class_14640af60 *)(v1))->vf6()));
 }

@@ -45,7 +45,7 @@ int32_t sub_141011000(struct s_141011000_0 *a1, uint32_t a2, void *a3)
     }
     v8 = *(uint32_u *)(v2 + 156);
     if ((uint8_t)sub_1410110b0(v8) != 0) {
-        sub_144e40610(v8,   &v9);
+        ((void (*)(FD_ANYARGS))sub_144e40610)(v8,   &v9);
         *(uint32_u *)a3 = v9;
         v1 = (rbp & 0xffffffffffffff00) | (uint8_t)(as_f32((uint32_t)v9) > 0.4f);
     } else {

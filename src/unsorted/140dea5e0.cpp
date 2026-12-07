@@ -25,17 +25,17 @@ void class_14652bd80::sub_140dea5e0()
     do {
         v3 = (void *)this->f0x30_64;
         v4 = v2 - 1;
-        v5 = *(ptr_u *)v3;
+        v5 = ((struct s_1400720b0_36 *)(*(ptr_u *)v3));
         if (v2 == 1) {
             v6 = 0;
         } else {
-            *(uint64_u *)v3 = *(uint64_u *)(v3 + ((uint64_t)v4 << 3));
+            *(uint64_u *)v3 = *(uint64_u *)(((char *)(v3)) + ((uint64_t)v4 << 3));
             v6 = this->f0x2c_32 - 1;
         }
         this->f0x2c_32 = v6;
         if (v5 == NULL) goto continue_b9;
         sub_14053c500(v5);
-        v7 = *(ptr_u *)&g_14926aa28;
+        v7 = ((struct class_146628a10 *)(*(ptr_u *)&g_14926aa28));
         v8 = ((uint64_t)v5 - v7->f0x0_64) / v7->f0x8_32;
         v9 = (*(uint32_u *)(v7->f0x28_64 + ((uint64_t)v8 << 2)) & 0xfffe0000) | v8;
         v10 = v7->f0x20_64;

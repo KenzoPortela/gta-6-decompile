@@ -9,5 +9,5 @@
 uint64_t class_146505580::vf26()
 {
     ((struct class_146501de0 *)((struct class_146501de0 *)this))->vf26();
-    return sub_1410e88c0(this);
+    return sub_1410e88c0(((struct s_1410e88c0_0 *)(this)));
 }

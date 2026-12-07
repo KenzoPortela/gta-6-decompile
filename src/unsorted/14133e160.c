@@ -18,9 +18,9 @@ uint128_t sub_14133e160(struct s_14133e160_0 *a1, uint128_t a2, uint128_t a3, ui
         v3 = a1->f0x4_32;
         v4 = (struct s_14133e160_32 *)a1->f0x8_64;
         if (v2 > 0.0f) {
-            return sub_144812030(v3, v4, a2, a3);
+            return ((uint64_t (*)(FD_ANYARGS))sub_144812030)(v3, v4, a2, a3);
         }
-        return sub_14133e200(v3, v4, a2, a3);
+        return ((uint64_t (*)(FD_ANYARGS))sub_14133e200)(v3, v4, a2, a3);
     }
     v5 = (struct s_14133e160_32 *)a1->f0x8_64;
     v6 = v5->f0x4_f32;

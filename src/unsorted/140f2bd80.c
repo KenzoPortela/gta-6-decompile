@@ -110,7 +110,7 @@ void sub_140f2bfb0(struct s_140f2bfb0_0 *a1)
     }
     v7 = as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v3, v3, 0, 2, 4, 6), v_shuffle32x4(v3, v3, 1, 3, 5, 7)));
     v8 = v7 - v5;
-    sub_1450cd350(  &v9);
+    ((void (*)(FD_ANYARGS))sub_1450cd350)(  &v9);
     if (!(as_f32((uint32_t)v9) > v8)) {
         return;
     }

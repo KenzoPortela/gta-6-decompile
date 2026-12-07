@@ -123,7 +123,7 @@ L_b22:
         v30 = *(uint32_u *)(g_149e393c4 + v21);
     }
     local_84 = 0;
-    sub_145362750(local_80, 40);
+    ((void (*)(FD_ANYARGS))sub_145362750)(local_80, 40);
     local_78 = *(uint128_t *)v5;
     sub_144dc3790(&local_78, local_68);
     local_b8 = 0;

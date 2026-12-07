@@ -66,7 +66,7 @@ void class_14668baa0::ctor()
     struct s_140f9c8e0_39 *v15;
     struct s_140f9c8e0_40 *v17;
 
-    this->vt = (void *)&g_14668baa0;
+    this->vt = ((struct class_14668baa0_vtbl *)((void *)&g_14668baa0));
     this->vf1();
     v1 = (struct s_140f9c8e0_32 *)this->f0x100_64;
     if (v1 != NULL) {

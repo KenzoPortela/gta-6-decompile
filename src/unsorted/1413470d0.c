@@ -124,7 +124,7 @@ int32_t sub_1413470d0(struct s_1413470d0_0 *a1, uint32_t a2)
         }
     }
     v14 = 1;
-    if ((uint8_t)sub_144ebbed0(a1, 1)   != 0) {
+    if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_144ebbed0)(a1, 1)   != 0) {
         v12 = v9;
         v13 = 1;
         rbp = v14;

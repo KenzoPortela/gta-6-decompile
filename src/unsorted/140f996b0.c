@@ -67,7 +67,7 @@ void sub_140f99700(struct s_140f99700_0 *a1, struct s_140f99700_1 *a2)
             v10 = a1->f0x1c_32;
             if (v10 == a1->f0x18_32) {
                 v11 = v10 >> 1;
-                sub_145761eb0((void *)a1 + 24, (v10 > 1 ? v11 : 1) + v10, (uint8_t)v11);
+                ((void (*)(FD_ANYARGS))sub_145761eb0)((void *)a1 + 24, (v10 > 1 ? v11 : 1) + v10, (uint8_t)v11);
                 v12 = a1->f0x1c_32;
             } else {
                 v12 = v10;

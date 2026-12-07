@@ -97,7 +97,7 @@ void sub_1412ebe20(struct s_1412ebe20_0 *a1)
         }
     } else {
         v12 = sub_1450e52e0(v4 + 16, 45);
-        v13 = sub_144dc06c0((uint32_t)v12, 45);
+        v13 = ((int32_t (*)(FD_ANYARGS))sub_144dc06c0)((uint32_t)v12, 45);
         v14 = a1->f0x9c_32;
         v15 = v13;
         v16 = (struct s_1412ebe20_35 *)sub_144da6540(v14);

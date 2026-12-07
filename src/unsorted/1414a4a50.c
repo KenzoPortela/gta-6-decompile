@@ -347,7 +347,7 @@ uint64_t sub_1414a5070(void)
         if (v8 == NULL) goto continue_b5;
         do {
             v9 = (struct s_1414a5070_32 *)v8->f0x10_64;
-            sub_144d9c130(v8, 24);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v8, 24);
             v6 = v6 - 1;
             v8 = v9;
         } while (v8 != NULL);
@@ -387,7 +387,7 @@ void sub_1414a50f0(void)
                 if ((uint64_t)v7 + 24 != (uint64_t)v8 && v8 != NULL) {
                     sub_144d9c130(v8);
                 }
-                sub_144d9c130(v7, 40);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v7, 40);
                 v5 = v5 - 1;
                 v7 = v9;
             } while (v7 != NULL);

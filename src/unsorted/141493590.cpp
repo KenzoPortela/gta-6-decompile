@@ -11,10 +11,10 @@ struct s_141493590_0 *sub_141493590(struct s_141493590_0 *a1)
     a1->f0x48_32 = 0x1ffff;
     a1->f0x50_64 = 0;
     a1->f0x58_32 = 0x1ffff;
-    *(uint128_t *)((void *)a1 + 96) = 0;
+    *(uint128_t *)(((char *)((void *)a1)) + 96) = 0;
     a1->f0x70_8 = 0;
     a1->f0x84_8 = 0;
-    *(uint128_u *)((void *)a1 + 116) = 0;
+    *(uint128_u *)(((char *)((void *)a1)) + 116) = 0;
     a1->f0x88_32 = 0x1ffff;
     *(uint128_t *)a1 = 0;
     return a1;

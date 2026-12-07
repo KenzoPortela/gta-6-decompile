@@ -25,7 +25,7 @@ __regs_t sub_141457cc0(struct s_141457cc0_0 *a1, uint128_t a2)
     if (a1->f0x14_32 != 2) {
         v1 = 0;
     } else {
-        sub_14519d430(a1, a2,   &rax,   &v2);
+        ((float (*)(FD_ANYARGS))sub_14519d430)(a1, a2,   &rax,   &v2);
         v3 = a1->f0x40_64;
         v4 = (uint64_t)v_shuffle32x4(v2, 0x3f80000000000000, 0, 5, 6, 7);
         v5 = v_fmul32x4(v_shuffle64x2(v4, v4, 0, 0), v_shuffle64x2(v3, v3, 0, 0));

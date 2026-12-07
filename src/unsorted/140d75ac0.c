@@ -51,7 +51,7 @@ uint64_t sub_140d75ac0(struct s_140d75ac0_0 *a1, uint32_t a2, struct s_140d75ac0
                     if (v9 != 0) {
                         sub_144d9c130(v9);
                     }
-                    sub_144d9c130(v8, 40);
+                    ((void (*)(FD_ANYARGS))sub_144d9c130)(v8, 40);
                     v8 = v10;
                 } while (v8 != NULL);
                 v7 = a3->f0x188_32;

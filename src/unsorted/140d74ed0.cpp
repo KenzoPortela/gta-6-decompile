@@ -22,8 +22,8 @@ void *class_1466d1480::vf5(void *a2, struct s_145273380_1 *a3, uint32_t a4, uint
     uint128_t local_58;
 
     v1 = (void *)a5;
-    v2 = *(uint128_t *)(v1 + 96);
-    v3 = *(uint128_t *)(v1 + 112);
+    v2 = *(uint128_t *)(((char *)(v1)) + 96);
+    v3 = *(uint128_t *)(((char *)(v1)) + 112);
     if ((~(uint8_t)movemask32x4(v_fcmp_ole32x4(v3, v2)) & 7) != 0) {
         v4 = 0;
     } else {
@@ -48,24 +48,24 @@ void *class_1466d1480::vf5(void *a2, struct s_145273380_1 *a3, uint32_t a4, uint
             v14 = (uint64_t)&local_78;
         } else {
             v15 = a6 % v11->f0x20_32;
-            sub_140d750e0(v11, &local_78, v15, local_88, &local_98, v13 == 2);
+            sub_140d750e0(v11, &local_78, v15, local_88, ((uint64_t)(&local_98)), v13 == 2);
             v14 = (uint64_t)&local_78;
         }
         v12 = v_fmul32x4(v4, *(uint128_u *)v14);
     }
     v16 = *(uint128_t *)v1;
     v17 = (uint32_t)v12;
-    v18 = *(uint128_t *)(v1 + 16);
-    v19 = *(uint128_t *)(v1 + 32);
+    v18 = *(uint128_t *)(((char *)(v1)) + 16);
+    v19 = *(uint128_t *)(((char *)(v1)) + 32);
     v20 = *(uint32_u *)&local_88[4];
     v21 = *(uint32_u *)&local_88[8];
-    *(uint128_t *)a2 = v_fmuladd32x4(v19, v_shuffle32x4(v12, v12, 2, 2, 6, 6), v_fmuladd32x4(v18, v_shuffle32x4(v12, v12, 1, 1, 5, 5), v_fmuladd32x4(v16, v_shuffle32x4(v17, v17, 0, 0, 0, 0), *(uint128_u *)(v1 + 48))));
+    *(uint128_t *)a2 = v_fmuladd32x4(v19, v_shuffle32x4(v12, v12, 2, 2, 6, 6), v_fmuladd32x4(v18, v_shuffle32x4(v12, v12, 1, 1, 5, 5), v_fmuladd32x4(v16, v_shuffle32x4(v17, v17, 0, 0, 0, 0), *(uint128_u *)(((char *)(v1)) + 48))));
     v22 = *(uint32_u *)local_88;
     *(uint128_t *)local_88 = v_fmuladd32x4(v19, v_shuffle32x4(v21, v21, 0, 0, 0, 0), v_fmuladd32x4(v18, v_shuffle32x4(v20, v20, 0, 0, 0, 0), v_fmul32x4(v_shuffle32x4(v22, v22, 0, 0, 0, 0), v16)));
-    v23 = *(uint128_t *)(v1 + 144);
+    v23 = *(uint128_t *)(((char *)(v1)) + 144);
     local_68 = local_98;
     local_58 = v23;
-    sub_1452e4cd0(&local_78, a4, local_88, &local_58, &local_68);
+    sub_1452e4cd0(&local_78, a4, local_88, ((struct s_140888a90_0 *)(&local_58)), ((uint64_t)(&local_68)));
     *(uint128_t *)v10 = local_78;
     return a2;
 }
@@ -84,7 +84,7 @@ void sub_140d750e0(struct s_140d750e0_0 *a1, void *a2, uint32_t a3, void *a4, ui
     v2 = a6;
     *(uint128_t *)a2 = 0;
     *(uint64_u *)a4 = 0x3f800000;
-    *(uint64_u *)(a4 + 8) = 0;
+    *(uint64_u *)(((char *)(a4)) + 8) = 0;
     *(uint128_t *)v1 = 0;
     if (v2 == 0) {
         v3 = *(uint128_t *)&g_149e1da00;
@@ -148,7 +148,7 @@ void sub_140d752a0(struct s_140d752a0_0 *a1, void *a2, void *a3, void *a4)
     v4 = v_lshr32x4(v3, 20) ^ v3;
     *(uint128_t *)&g_149e1da00 = v4;
     v5 = v_fadd32x4(v_lshr32x4(v4, 8) | u128(0x3f8000003f800000, 0x3f8000003f800000), u128(0xbf800000bf800000, 0xbf800000bf800000));
-    v6 = sub_140d753e0(a1, v5, &local_68);
+    v6 = sub_140d753e0(((struct s_140d753e0_0 *)(a1)), v5, &local_68);
     v7 = local_68;
     local_88 = v_shuffle32x4(v5, v5, 1, 1, 5, 5);
     local_78 = v7;
@@ -183,7 +183,7 @@ int32_t sub_140d753e0(struct s_140d753e0_0 *a1, float a2, void *a3)
     v2 = (void *)a1->f0x38_64;
     v3 = *(uint32_u *)(a1->f0x58_64 + ((uint64_t)f32_to_i32_trunc((float)(int32_t)a1->f0x60_32 * a2) << 2));
     for (;;) {
-        if (((a2 > *(float_u *)(v2 + ((uint64_t)v3 << 2))) & ((int32_t)v3 < v1)) != 0) {
+        if (((a2 > *(float_u *)(((char *)(v2)) + ((uint64_t)v3 << 2))) & ((int32_t)v3 < v1)) != 0) {
             v3 = v3 + 1;
         } else {
             break;
@@ -191,7 +191,7 @@ int32_t sub_140d753e0(struct s_140d753e0_0 *a1, float a2, void *a3)
     }
     v4 = (int32_t)v3 < 1 ? 0 : ((int32_t)v3 > v1 ? 0 : ((int32_t)v3 > (int32_t)a1->f0x50_32 ? 0 : v3 - 1));
     v5 = (uint64_t)v4 << 2;
-    v6 = (uint128_t)as_u32((a2 - *(float_u *)(v2 + v5)) * *(float_u *)(a1->f0x48_64 + v5));
+    v6 = (uint128_t)as_u32((a2 - *(float_u *)(((char *)(v2)) + v5)) * *(float_u *)(a1->f0x48_64 + v5));
     *(uint128_t *)a3 = v_shuffle32x4(v6, v6, 0, 0, 0, 0);
     return v4;
 }

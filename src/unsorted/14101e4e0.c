@@ -24,7 +24,7 @@ uint64_t sub_14101e4e0(struct s_14101e4e0_0 *a1)
     a1->f0x77c_32 = 0;
     v2 = a1->f0x780_64;
     if (v2 != 0) {
-        sub_144d9c130(v2, 104);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v2, 104);
     }
     a1->f0x778_32 = 0;
     a1->f0x780_64 = 0;

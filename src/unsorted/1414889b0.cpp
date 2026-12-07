@@ -16,7 +16,7 @@ uint64_t class_1463a0030::vf28()
         v3 = (uint32_t)v1 << 3;
         v4 = 0;
         do {
-            sub_141488a00(*(uint64_u *)(v2 + v4), this->f0x14_8 ^ 1);
+            sub_141488a00(((struct s_140026830_32 *)(*(uint64_u *)(((char *)(v2)) + v4))), this->f0x14_8 ^ 1);
             v4 = v4 + 8;
         } while (v3 != v4);
     }

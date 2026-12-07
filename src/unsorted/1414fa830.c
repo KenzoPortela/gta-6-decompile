@@ -23,7 +23,7 @@ void sub_1414fa830(struct s_1414fa830_0 *a1, struct s_1414fa830_1 *a2)
         v3 = atomic_add32((uint64_t)&v1->f0x30_32, 0xffffffff);
         if (v3 == 1) {
             sub_144e3f350(v1);
-            sub_144d9c130(v1, 64);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 64);
         }
     }
     a1->f0x48_64 = (uint64_t)a2;

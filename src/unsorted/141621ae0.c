@@ -73,7 +73,7 @@ uint64_t sub_141621ae0(struct s_1409dfd80_0 *a1, void *a2, void *a3, struct s_14
                     }
                 }
                 sub_144ec6720();
-                v8 = (uint32_t)sub_140048a50(v3->f0x0_64, v3->f0x8_64);
+                v8 = (uint32_t)((uint64_t (*)(FD_ANYARGS))sub_140048a50)(v3->f0x0_64, v3->f0x8_64);
                 local_150 = v8;
                 v9 = (void *)sub_144f97130((int64_t)v8);
                 local_148 = (uint64_t)v9;

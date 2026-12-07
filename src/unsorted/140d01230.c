@@ -431,7 +431,7 @@ void *sub_140d01a50(uint64_t a1)
     *(ptr_u *)v10 = v5;
     *(uint64_u *)(v10 + 8) = v7;
     *(uint8_t *)(v10 + 16) = 1;
-    sub_144ec6670(__noarg);
+    ((uint64_t (*)(FD_ANYARGS))sub_144ec6670)(__noarg);
     *(uint64_u *)&g_149e4ff20 = *(uint64_u *)&g_149e4ff20 + v7;
     return v5;
 }

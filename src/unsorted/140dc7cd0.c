@@ -91,7 +91,7 @@ void sub_140dc7d50(struct s_140dc7d50_0 *a1, struct s_140dc7d50_1 *a2)
         if (v1 >> 5 != v5) {
             v6 = (v5 << 5) | 2;
             a2->f0x10_32 = v6;
-            sub_140dc8a30(a1, a2, v6, g_14676a0c4); return;
+            ((void (*)(FD_ANYARGS))sub_140dc8a30)(a1, a2, v6, g_14676a0c4); return;
         }
         break;
     case 3:
@@ -99,7 +99,7 @@ void sub_140dc7d50(struct s_140dc7d50_0 *a1, struct s_140dc7d50_1 *a2)
         if (v1 >> 5 != v7) {
             v8 = (v7 << 5) | 3;
             a2->f0x10_32 = v8;
-            sub_145717820(a1, a2, (uint8_t)v8, g_14676a0c4); return;
+            ((void (*)(FD_ANYARGS))sub_145717820)(a1, a2, (uint8_t)v8, g_14676a0c4); return;
         }
         break;
     case 4:
@@ -115,7 +115,7 @@ void sub_140dc7d50(struct s_140dc7d50_0 *a1, struct s_140dc7d50_1 *a2)
         if (v1 >> 5 != v9) {
             v10 = (v9 << 5) | 8;
             a2->f0x10_32 = v10;
-            sub_140dc87d0(a1, a2, (uint8_t)v10, g_14676a0c4); return;
+            ((void (*)(FD_ANYARGS))sub_140dc87d0)(a1, a2, (uint8_t)v10, g_14676a0c4); return;
         }
         break;
     case 9:
@@ -123,7 +123,7 @@ void sub_140dc7d50(struct s_140dc7d50_0 *a1, struct s_140dc7d50_1 *a2)
         if (v1 >> 5 != v11) {
             v12 = (v11 << 5) | 9;
             a2->f0x10_32 = v12;
-            sub_140dca020(a1, a2, (uint8_t)v12, g_14676a0c4); return;
+            ((void (*)(FD_ANYARGS))sub_140dca020)(a1, a2, (uint8_t)v12, g_14676a0c4); return;
         }
         break;
     case 10:
@@ -131,7 +131,7 @@ void sub_140dc7d50(struct s_140dc7d50_0 *a1, struct s_140dc7d50_1 *a2)
         if (v1 >> 5 != v13) {
             v14 = (v13 << 5) | 0xa;
             a2->f0x10_32 = v14;
-            sub_140dc8310(a1, a2, (uint8_t)v14, g_14676a0c4); return;
+            ((void (*)(FD_ANYARGS))sub_140dc8310)(a1, a2, (uint8_t)v14, g_14676a0c4); return;
         }
         break;
     case 11:
@@ -146,7 +146,7 @@ void sub_140dc7d50(struct s_140dc7d50_0 *a1, struct s_140dc7d50_1 *a2)
         if (v1 >> 5 != v16) {
             v17 = (v16 << 5) | 0xc;
             a2->f0x10_32 = v17;
-            sub_140dc8230(a1, a2, (uint8_t)v17, g_14676a0c4); return;
+            ((void (*)(FD_ANYARGS))sub_140dc8230)(a1, a2, (uint8_t)v17, g_14676a0c4); return;
         }
         break;
     case 13:
@@ -154,7 +154,7 @@ void sub_140dc7d50(struct s_140dc7d50_0 *a1, struct s_140dc7d50_1 *a2)
         if (v1 >> 5 != v18) {
             v19 = (v18 << 5) | 0xd;
             a2->f0x10_32 = v19;
-            sub_140dc83b0(a1, a2, (uint8_t)v19, g_14676a0c4); return;
+            ((void (*)(FD_ANYARGS))sub_140dc83b0)(a1, a2, (uint8_t)v19, g_14676a0c4); return;
         }
         break;
     case 14:
@@ -162,14 +162,14 @@ void sub_140dc7d50(struct s_140dc7d50_0 *a1, struct s_140dc7d50_1 *a2)
         if (v1 >> 5 != v20) {
             v21 = (v20 << 5) | 0xe;
             a2->f0x10_32 = v21;
-            sub_140dc8460(a1, a2, (uint8_t)v21, g_14676a0c4); return;
+            ((void (*)(FD_ANYARGS))sub_140dc8460)(a1, a2, (uint8_t)v21, g_14676a0c4); return;
         }
         break;
     case 15:
         v22 = a1->f0x0_32;
         if (v1 >> 5 != v22) {
             a2->f0x10_32 = (v22 << 5) | 0xf;
-            sub_140dc8020(a1, a2->f0x18_32, *(uint64_u *)(a2->f0x60_64 + 8), g_14676a0c4); return;
+            ((void (*)(FD_ANYARGS))sub_140dc8020)(a1, a2->f0x18_32, *(uint64_u *)(a2->f0x60_64 + 8), g_14676a0c4); return;
         }
         break;
     case 16:
@@ -177,7 +177,7 @@ void sub_140dc7d50(struct s_140dc7d50_0 *a1, struct s_140dc7d50_1 *a2)
         if (v1 >> 5 != v23) {
             v24 = (v23 << 5) | 0x10;
             a2->f0x10_32 = v24;
-            sub_140dc85c0(a1, a2, (uint8_t)v24, g_14676a0c4); return;
+            ((void (*)(FD_ANYARGS))sub_140dc85c0)(a1, a2, (uint8_t)v24, g_14676a0c4); return;
         }
         break;
     case 17:
@@ -185,7 +185,7 @@ void sub_140dc7d50(struct s_140dc7d50_0 *a1, struct s_140dc7d50_1 *a2)
         if (v1 >> 5 != v25) {
             v26 = (v25 << 5) | 0x11;
             a2->f0x10_32 = v26;
-            sub_140dc9990(a1, a2, (uint8_t)v26, g_14676a0c4); return;
+            ((void (*)(FD_ANYARGS))sub_140dc9990)(a1, a2, (uint8_t)v26, g_14676a0c4); return;
         }
         break;
     case 18:
@@ -193,7 +193,7 @@ void sub_140dc7d50(struct s_140dc7d50_0 *a1, struct s_140dc7d50_1 *a2)
         if (v1 >> 5 != v27) {
             v28 = (v27 << 5) | 0x12;
             a2->f0x10_32 = v28;
-            sub_140dc9e10(a1, a2, (uint8_t)v28, g_14676a0c4); return;
+            ((void (*)(FD_ANYARGS))sub_140dc9e10)(a1, a2, (uint8_t)v28, g_14676a0c4); return;
         }
         break;
     case 19:
@@ -201,7 +201,7 @@ void sub_140dc7d50(struct s_140dc7d50_0 *a1, struct s_140dc7d50_1 *a2)
         if (v1 >> 5 != v29) {
             v30 = (v29 << 5) | 0x13;
             a2->f0x10_32 = v30;
-            sub_140dc88e0(a1, a2, (uint8_t)v30, g_14676a0c4); return;
+            ((void (*)(FD_ANYARGS))sub_140dc88e0)(a1, a2, (uint8_t)v30, g_14676a0c4); return;
         }
         break;
     case 20:
@@ -216,7 +216,7 @@ void sub_140dc7d50(struct s_140dc7d50_0 *a1, struct s_140dc7d50_1 *a2)
         if (v1 >> 5 != v32) {
             v33 = (v32 << 5) | 0x15;
             a2->f0x10_32 = v33;
-            sub_145717780(a1, a2, (uint8_t)v33, g_14676a0c4); return;
+            ((void (*)(FD_ANYARGS))sub_145717780)(a1, a2, (uint8_t)v33, g_14676a0c4); return;
         }
         break;
     case 22:
@@ -224,7 +224,7 @@ void sub_140dc7d50(struct s_140dc7d50_0 *a1, struct s_140dc7d50_1 *a2)
         if (v1 >> 5 != v34) {
             v35 = (v34 << 5) | 0x16;
             a2->f0x10_32 = v35;
-            sub_1445e27b0(a1, a2, (uint8_t)v35, g_14676a0c4); return;
+            ((void (*)(FD_ANYARGS))sub_1445e27b0)(a1, a2, (uint8_t)v35, g_14676a0c4); return;
         }
         break;
     case 23:
@@ -288,7 +288,7 @@ void sub_140dc8020(struct s_140dc8020_0 *a1, uint32_t a2, struct s_140dc8020_2 *
     if (a2 <= 11) {
         switch ((uint64_t)a2) {
         case 0:
-            v8 = (uint8_t)sub_140dc9de0(v3, 76)   == 0;
+            v8 = (uint8_t)((int8_t (*)(FD_ANYARGS))sub_140dc9de0)(v3, 76)   == 0;
             v9 = 34;
             break;
         case 1:

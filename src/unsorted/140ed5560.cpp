@@ -22,7 +22,7 @@ void class_1465bbc30::vf10(uint64_t a2)
         v3 = (uint64_t)v1 << 3;
         v4 = 0;
         do {
-            v5 = *(uint64_u *)(v2 + v4);
+            v5 = *(uint64_u *)(((char *)(v2)) + v4);
             if (((uint8_t (*)(FD_ANYARGS))self->vt->vf5)(self, v5)   == 0) {
                 self->vt->vf4(self, v5);
             }
@@ -36,7 +36,7 @@ void class_1465bbc30::vf10(uint64_t a2)
             v8 = v6 == v7;
             if (v6 == v7) {
                 self->sub_1403438c0();
-                sub_140323580((void *)self + 32); return;
+                sub_140323580(((struct s_14002cd70_36 *)(((char *)((void *)self)) + 32))); return;
             }
             v6 = v8 ? (uint64_t)v6 : (uint64_t)v7;
         } else {
@@ -70,7 +70,7 @@ void class_1465bbc30::vf10(uint64_t a2)
             do {
                 local_40 = v18;
                 for (; v18 <= 4294967295; v18 = local_40) {
-                    if ((uint8_t)sub_140006180((void *)self + 40, 1, &local_40) != 0) goto L_b23;
+                    if ((uint8_t)sub_140006180(((char *)((void *)self)) + 40, 1, &local_40) != 0) goto L_b23;
                 }
                 v19 = atomic_cas64((uint64_t)&self->f0x28_64, (uint64_t)v18, (uint64_t)(v18 + -4294967296));
                 v20 = v18 == v19;

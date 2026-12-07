@@ -28,9 +28,9 @@ int8_t class_1466266f0::vf2(struct s_1415816e0_1 *a2)
     }
 L_1415818b9:
     v3 = (struct s_141581780_0 *)a2->f0x4a0_64;
-    v4 = (void *)this + 40;
+    v4 = ((char *)((void *)this)) + 40;
     v5 = sub_141581780(v3);
-    v6 = sub_141581790(v3);
-    sub_1415817a0(v4, a2->f0x4b8_f64 - this->f0x468_f64, insert128(v6, as_u64((double)as_f32((uint32_t)v6)), 0, 64), (uint32_t)v5);
+    v6 = sub_141581790(((struct s_140006c10_32 *)(v3)));
+    sub_1415817a0(((struct s_140bf2610_0 *)(v4)), a2->f0x4b8_f64 - this->f0x468_f64, insert128(v6, as_u64((double)as_f32((uint32_t)v6)), 0, 64), (uint32_t)v5);
     return 1;
 }

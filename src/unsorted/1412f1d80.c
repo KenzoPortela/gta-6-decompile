@@ -160,7 +160,7 @@ L_b12:
             sub_14544b920(local_498, 0x10766234, v33, 1);
             sub_14544b920(local_498, 0x83690d25, 1.0f - v33, 1);
             *(uint8_t *)&local_11e[30] = *(uint8_t *)&local_11e[30] | 2;
-            if ((uint32_t)sub_144e66270(v29, 37)   != 0) {
+            if ((uint32_t)((int32_t (*)(FD_ANYARGS))sub_144e66270)(v29, 37)   != 0) {
                 v34 = (struct s_1412f1d80_32 *)local_4d8;
                 *(uint64_u *)&local_11e[38] = *(uint64_u *)local_4d0;
                 *(uint32_u *)&local_11e[46] = *(uint32_u *)v28;

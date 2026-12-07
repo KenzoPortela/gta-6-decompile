@@ -138,7 +138,7 @@ void sub_140fe48b0(struct s_140fe48b0_0 *a1)
 
     __chkstk();
     if ((*(uint8_t *)(g_1484e2b70 + ((uint64_t)*(int32_u *)&g_148527a90 ^ 1) * 0x3360) & 2) != 0) {
-        sub_143375fd0(192);
+        ((void (*)(FD_ANYARGS))sub_143375fd0)(192);
     }
     if (a1->f0x4a08_8 == 0 && a1->f0x4a07_8 != 1) {
         return;
@@ -188,7 +188,7 @@ void sub_140fe48b0(struct s_140fe48b0_0 *a1)
                 v18 = a1->f0xc_32;
                 v19 = *(int32_u *)&g_14a210d14;
                 v20 = (uint32_t)sub_1450e52e0(*(uint64_u *)(*(uint64_u *)&g_149c3b740 + 1312), 22);
-                sub_144ff4a70(&local_1d18, 22);
+                ((struct s_144ff4a70_0 * (*)(FD_ANYARGS))sub_144ff4a70)(&local_1d18, 22);
                 local_1d18 = (uint64_t)sub_1455bc8a0;
                 if (v16 >= 3) {
                     if ((uint8_t)sub_140688e10() != 0) {

@@ -53,7 +53,7 @@ void sub_1412753b0(struct s_1412753b0_0 *a1, struct s_1412753b0_1 *a2, struct s_
         v8 = v_select32x4((uint128_t)(uint32_t)-(int32_t)(a3->f0x8_f32 < a2->f0x8_f32), u128(0x3e860a923e860a92, 0x3e860a923e860a92), u128(0x3f060a923f060a92, 0x3f060a923f060a92));
         v9 = sub_141275620(v6->f0x9c_32, v6->f0xfa_8);
         v10 = as_f32(local_dc);
-        sub_1412755e0(v6, a1->f0xb34_8,   &v11);
+        ((__regs_t (*)(FD_ANYARGS))sub_1412755e0)(v6, a1->f0xb34_8,   &v11);
         local_a8 = *(uint128_t *)a2;
         local_b8 = *(uint128_t *)a3;
         sub_140548f10(v7, &local_b8, &local_a8, v10 + as_f32((uint32_t)v11), 1, v9, 0, v5, local_d8, (uint32_t)v8, 0, 0, v2, v2, 1, 0x3f800000);
@@ -70,7 +70,7 @@ __regs_t sub_1412755e0(struct s_14198e650_0 *a1, uint8_t a2)
     if (a2 == 2) {
         v1 = 0xbdcccccd;
     } else {
-        rax = sub_14198e650(a1,   &v2);
+        rax = ((uint64_t)(((__regs_t (*)(FD_ANYARGS))sub_14198e650)(a1,   &v2)).reg[0]);
         v1 = v_select32x4(insert128(v2, (uint32_t)-(int32_t)(as_f32((uint32_t)v2) < 0.5f), 0, 32), u128(0x3e4ccccd3e4ccccd, 0x3e4ccccd3e4ccccd), u128(0xbdcccccdbdcccccd, 0xbdcccccdbdcccccd));
     }
     return __regs(  rax,   v1);

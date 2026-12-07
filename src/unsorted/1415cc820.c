@@ -131,7 +131,7 @@ void sub_1415cc820(struct class_1465fab90 *a1, struct s_1415cc820_1 *a2, struct 
         v25 = 0;
     }
     if (v25 == *(uint64_u *)&g_14ab56e38) {
-        sub_1451e3ee0(0xb8284ddf,   &v28);
+        ((uint64_t (*)(FD_ANYARGS))sub_1451e3ee0)(0xb8284ddf,   &v28);
         *(uint32_u *)&local_7e[18] = v28;
         *(uint8_t *)&local_7e[29] = *(uint8_t *)&local_7e[29] | 4;
     }

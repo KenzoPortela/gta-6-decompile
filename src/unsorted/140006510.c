@@ -15,7 +15,7 @@ uint64_t sub_140006520(void)
     uint64_t v1;
 
     v1 = ((fn_t)*(uint64_u *)&g_146793d40)(rcx, rdx, r8, 0);
-    if ((uint32_t)v1 == -1) {
+    if (__builtin_expect(!!((uint32_t)v1 == -1), 0)) {
         v1 = (uint32_t)-(int32_t)(((uint32_t (*)(FD_ANYARGS))((fn_t)*(uint64_u *)&g_146793ca0))()   != 0x2733);
     }
     return v1;

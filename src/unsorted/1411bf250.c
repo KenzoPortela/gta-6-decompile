@@ -18,7 +18,7 @@ void sub_1411bf250(struct s_1411bf250_0 *a1, uint8_t a2, uint8_t a3)
     v4 = ((uint32_t)a1->f0x86_16 & 0x7f) << 13;
     *(uint32_u *)((void *)a1 + ((uint64_t)v2 << 2)) = ((uint32_t)v1 << 28) | v3 | v4 | v1;
     v5 = a1->f0x86_16;
-    v6 = (uint16_t)(sub_144d9f3c0(a3, v1, (uint8_t)v3, (uint8_t)v4)   >> 3);
+    v6 = (uint16_t)(((int32_t (*)(FD_ANYARGS))sub_144d9f3c0)(a3, v1, (uint8_t)v3, (uint8_t)v4)   >> 3);
     a1->f0x86_16 = v5 + v6;
     a1->f0x84_16 = a1->f0x84_16 + v6;
     return;

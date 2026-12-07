@@ -206,7 +206,7 @@ uint64_t sub_140d88730(struct s_1407d3550_0 *a1)
                                     }
                                 }
                                 if (v30->f0x18_64 != 0) {
-                                    sub_140189080(v30, v28, 0);
+                                    ((uint64_t (*)(FD_ANYARGS))sub_140189080)(v30, v28, 0);
                                 }
                             }
                             *(ptr_u *)(v13->f0x18_64 + v27) = v10;
@@ -333,7 +333,7 @@ uint64_t sub_140d88730(struct s_1407d3550_0 *a1)
             if (v67->f0x18_64 == 0) {
                 return 0;
             }
-            sub_140189080(v67, v10, 0);
+            ((uint64_t (*)(FD_ANYARGS))sub_140189080)(v67, v10, 0);
             return 0;
         }
         v2 = v6 ? v2 : v5;

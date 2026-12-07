@@ -9,11 +9,11 @@ int32_t class_14661f690::vf4(struct s_1400b6b50_32 *a2)
 {
     uint64_t v1;
 
-    v1 = sub_1450e1340(a2->f0xa0_64);
+    v1 = ((uint64_t)(sub_1450e1340(((void *)(a2->f0xa0_64)))));
     if (v1 == 0) {
         return 0;
     }
-    return this->sub_140e077a0(*(uint64_u *)(this->f0x1c_8 == 0 ? v1 + 32 : v1 + 8));
+    return this->sub_140e077a0(((void *)(*(uint64_u *)(this->f0x1c_8 == 0 ? v1 + 32 : v1 + 8))));
 }
 
 int8_t class_14661f690::sub_140e077a0(void *a2)
@@ -24,7 +24,7 @@ int8_t class_14661f690::sub_140e077a0(void *a2)
     if (a2 == NULL) {
         return 0;
     }
-    sub_140a00230(a2 + 136, this->f0x10_32,   &v1);
+    ((void (*)(FD_ANYARGS))sub_140a00230)(((char *)(a2)) + 136, this->f0x10_32,   &v1);
     if (!f32_lessgreater(as_f32((uint32_t)v1), -1.0f) && !f32_unordered(as_f32((uint32_t)v1), -1.0f)) {
         return 0;
     }

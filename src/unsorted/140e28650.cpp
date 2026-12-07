@@ -48,17 +48,17 @@ uint64_t sub_140e28650(struct s_140e28650_0 *a1, uint32_t a2, uint32_t a3)
     if (v2 == NULL) {
         return (uint64_t)v2;
     }
-    v3 = *(uint32_u *)((void *)v2 + 20);
+    v3 = *(uint32_u *)(((char *)((void *)v2)) + 20);
     if (v3 == 0) {
         return (uint64_t)v2;
     }
-    v4 = *(ptr_u *)((void *)v2 + 24);
+    v4 = *(ptr_u *)(((char *)((void *)v2)) + 24);
     local_4c = a3;
-    v5 = v4 + ((uint64_t)v3 << 3);
+    v5 = ((char *)(v4)) + ((uint64_t)v3 << 3);
     local_48 = (uint64_t)v5;
     v2 = (struct s_140e28650_33 *)v5;
     do {
-        v6 = *(ptr_u *)v4;
+        v6 = ((struct s_140e28650_35 *)(*(ptr_u *)v4));
         do {
             v7 = v6->f0xc_32;
             if (v7 == 0) goto continue_b11;
@@ -66,7 +66,7 @@ uint64_t sub_140e28650(struct s_140e28650_0 *a1, uint32_t a2, uint32_t a3)
             v9 = (uint64_t)v7 << 3;
             v10 = 0;
             do {
-                v11 = *(ptr_u *)(v8 + v10);
+                v11 = *(ptr_u *)(((char *)(v8)) + v10);
                 if (v11 == NULL) goto continue_b10;
                 v2 = (struct s_140e28650_33 *)VCALL(v11, 0)(v11, 0x74593e97);
                 if ((uint8_t)(uint64_t)v2 == 0) goto continue_b10;
@@ -84,13 +84,13 @@ uint64_t sub_140e28650(struct s_140e28650_0 *a1, uint32_t a2, uint32_t a3)
                 v13->f0x8_8 = 0;
                 v14 = (struct class_14647d560 *)sub_144f97130(16);
                 if (v14 != NULL) {
-                    v14->vt = (void *)&g_14647d560;
+                    v14->vt = ((struct class_14647d560_vtbl *)((void *)&g_14647d560));
                     v14->f0x8_16 = 1;
                 }
                 v13->f0x28_64 = (uint64_t)v14;
                 v15 = (struct class_14647d560 *)sub_144f97130(16);
                 if (v15 != NULL) {
-                    v15->vt = (void *)&g_14647d560;
+                    v15->vt = ((struct class_14647d560_vtbl *)((void *)&g_14647d560));
                     v15->f0x8_16 = 1;
                 }
                 v13->f0x20_64 = (uint64_t)v15;
@@ -118,7 +118,7 @@ uint64_t sub_140e28650(struct s_140e28650_0 *a1, uint32_t a2, uint32_t a3)
         continue_b11:
             v6 = (struct s_140e28650_35 *)v6->f0x28_64;
         } while (v6 != NULL);
-        v4 = v4 + 8;
+        v4 = ((char *)(v4)) + 8;
     } while (v4 != v5);
     return (uint64_t)v2;
 }

@@ -34,5 +34,5 @@ uint128_t class_14674aa20::vf14(struct s_140185980_3 *a2)
     a2->f0x1c_32 = v9;
     *(uint128_t *)local_48 = v_shuffle32x4(v_shuffle32x4(v_shuffle32x4((uint128_t)v2, (uint128_t)v3, 0, 4, 2, 3), (uint128_t)v4, 0, 1, 4, 3), (uint128_t)v5, 0, 1, 2, 4);
     *(uint128_t *)&local_48[16] = v_shuffle32x4(v_shuffle32x4(v_shuffle32x4((uint128_t)v6, (uint128_t)v7, 0, 4, 2, 3), (uint128_t)v8, 0, 1, 4, 3), (uint128_t)v9, 0, 1, 2, 4);
-    return sub_140283d50(a2, local_48);
+    return sub_140283d50(a2, ((struct s_140283d50_1 *)(local_48)));
 }

@@ -19,7 +19,7 @@ void class_1465bca70::vf1()
         v3 = (uint64_t)v1 << 3;
         v4 = 0;
         do {
-            v5 = *(ptr_u *)(v2 + v4);
+            v5 = *(ptr_u *)(((char *)(v2)) + v4);
             VCALL(v5, 3)(v5);
             v4 = v4 + 8;
         } while (v3 != v4);
@@ -36,6 +36,6 @@ void class_1465bca70::sub_1413f60b0()
     *(ptr_u *)&local_20[8] = (void *)sub_140a64340;
     *(ptr_u *)&local_20[16] = (void *)sub_140004380;
     *(ptr_u *)&local_20[24] = (void *)sub_140004380;
-    this->sub_140ecc5b0(local_20);
+    this->sub_140ecc5b0(((struct s_140007b80_0 *)(local_20)));
     return;
 }

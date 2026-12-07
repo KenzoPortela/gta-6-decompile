@@ -46,8 +46,8 @@ int8_t sub_140ec9f40(struct s_140ec9f40_0 *a1)
     uint64_t local_b0;
     uint8_t local_a8[16];
 
-    if ((uint32_t)sub_1451005c0(3)   != 0) {
-        if ((uint8_t)sub_1452ed8f0(3)   != 0) {
+    if ((uint32_t)((int32_t (*)(FD_ANYARGS))sub_1451005c0)(3)   != 0) {
+        if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_1452ed8f0)(3)   != 0) {
             sub_14359aa90(77);
             sub_14359a680();
         }

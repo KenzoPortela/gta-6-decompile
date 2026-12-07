@@ -28,7 +28,7 @@ int32_t class_146535930::vf182()
     if (v1->f0x514_16 == 0) {
         return sub_145351310(this);
     }
-    v2 = (struct s_140ee2760_33 *)sub_1450bb7f0(this);
+    v2 = (struct s_140ee2760_33 *)sub_1450bb7f0(((struct class_146208640 *)(this)));
     if (v2 == NULL) {
         return sub_145351310(this);
     }
@@ -41,7 +41,7 @@ int32_t class_146535930::vf182()
     v5 = v2->f0x30_8;
     v6 = v5 != 4;
     if (v5 == 2 || (v4 | v6) == 0) {
-        sub_143be31a0(this, *(uint16_u *)(this->f0x170_64 + 1300));
+        sub_143be31a0(((struct class_146208640 *)(this)), *(uint16_u *)(this->f0x170_64 + 1300));
     }
     return sub_145351310(this);
 }
@@ -57,7 +57,7 @@ void class_146208640::vf182()
     }
     v2 = (struct s_140ee2800_32 *)this->vt->vf172(this);
     if (v2 != NULL) {
-        sub_140ee2850(v2->f0xc_32, v2->f0x10_64, this); return;
+        sub_140ee2850(v2->f0xc_32, ((void *)(v2->f0x10_64)), this); return;
     }
     return;
 }

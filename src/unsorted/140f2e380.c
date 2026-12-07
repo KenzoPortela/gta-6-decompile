@@ -17,9 +17,9 @@ struct s_140f2e390_0 *sub_140f2e390(struct s_140f2e390_0 *a1)
     uint64_t v1, v2;
 
     a1->f0x0_32 = 0;
-    sub_144fc2180(0, &g_14678d1bb,   &v1);
+    ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, &g_14678d1bb,   &v1);
     a1->f0x4_32 = v1;
-    sub_144fc2180(0, &g_14678d1bb,   &v2);
+    ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, &g_14678d1bb,   &v2);
     a1->f0x8_32 = v2;
     a1->f0xc_64 = 0;
     a1->f0x18_64 = 0;

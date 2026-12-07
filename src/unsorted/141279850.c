@@ -23,7 +23,7 @@ void sub_141279850(struct s_141279850_0 *a1, void *a2, uint64_t a3)
     a1->f0x3b6_16 = 0;
     a1->f0x3ac_64 = 0;
     a1->f0x3b4_8 = 0;
-    sub_1403c9020((void *)a1 + 864, 232);
+    ((uint128_t (*)(FD_ANYARGS))sub_1403c9020)((void *)a1 + 864, 232);
     a1->f0x398_32 = 0xffffffff;
     return;
 }

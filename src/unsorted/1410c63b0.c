@@ -28,7 +28,7 @@ void sub_1410c63b0(struct s_1410c63b0_0 *a1, uint8_t a2)
             }
             if (a1->f0x47_8 == 0) {
                 if (v1 != NULL) {
-                    sub_145ed0190(v1->f0x14_32, v1->f0x18_32,   &v3);
+                    ((__regs_t (*)(FD_ANYARGS))sub_145ed0190)(v1->f0x14_32, v1->f0x18_32,   &v3);
                 } else {
                     v3 = 0;
                 }

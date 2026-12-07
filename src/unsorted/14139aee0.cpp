@@ -27,7 +27,7 @@ struct class_1461fa6d0 *class_1461fa6d0::vf0(uint32_t a2)
         v4 = (uint64_t)v3 * 112;
         v5 = 0;
         do {
-            v6 = *(ptr_u *)(v2 + v5 + 56);
+            v6 = ((struct s_140003fc0_36 *)(*(ptr_u *)(((char *)(v2)) + v5 + 56)));
             if (v6 == NULL) goto continue_b6;
             v7 = atomic_add32((uint64_t)&v6->f0x8_32, 0xffffffff);
             if (v7 != 1) goto continue_b6;
@@ -43,12 +43,12 @@ struct class_1461fa6d0 *class_1461fa6d0::vf0(uint32_t a2)
     }
     this->f0x14_32 = 0;
     if (v2 != NULL) {
-        sub_144d9c130(v2);
+        sub_144d9c130(((uint64_t)(v2)));
     }
     this->f0x10_32 = 0;
     this->f0x18_64 = 0;
     if (a2 != 0) {
-        sub_144d9c130(this, 72);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 72);
     }
     return this;
 }

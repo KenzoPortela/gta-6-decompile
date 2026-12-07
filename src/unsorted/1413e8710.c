@@ -1406,10 +1406,10 @@ void sub_1413e9ee0(struct s_1413e9ee0_0 *a1, void *a2, void *a3)
     v22 = (void *)sub_144febb80(local_8d8);
     local_de8 = v20;
     local_dd8 = v21;
-    sub_1451ae4b0(v22, &local_dd8, &local_de8, 0);
+    ((void (*)(FD_ANYARGS))sub_1451ae4b0)(v22, &local_dd8, &local_de8, 0);
     *(uint64_u *)&local_8b0[1096] = 0x2000093444;
     *(uint64_u *)&local_8b0[1104] = 0xa00000;
-    sub_144f64030(local_8d8, v5, 0, 0);
+    ((void (*)(FD_ANYARGS))sub_144f64030)(local_8d8, v5, 0, 0);
     sub_1400d0610(local_8d8, 1);
     sub_1413ea720(*(uint64_u *)(*(uint64_u *)(*(uint64_u *)&g_1499a9f80 + 1088) + 208), a1);
     *(uint64_u *)&local_2a8[48] = 128;

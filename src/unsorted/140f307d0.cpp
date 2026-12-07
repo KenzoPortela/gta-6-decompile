@@ -21,7 +21,7 @@ struct class_1464032b0 *class_1464032b0::vf0(uint32_t a2)
     if (a2 == 0) {
         return this;
     }
-    v1 = *(ptr_u *)&g_149099b08;
+    v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_149099b08));
     v2 = ((uint64_t)this - v1->f0x0_64) / v1->f0x8_32;
     v3 = (*(uint32_u *)(v1->f0x28_64 + ((uint64_t)v2 << 2)) & 0xfffe0000) | v2;
     v4 = v3 < 0xfffe0000 ? v3 + 0x20000 : (v2 & 0x1ffff) | 0x20000;
@@ -53,7 +53,7 @@ void class_1464032b0::ctor()
     void *v4, *v7, *v9, *v12, *v14;
     struct s_1450cb0e0_0 *v16;
 
-    this->vt = (void *)&g_1464032b0;
+    this->vt = ((struct class_1464032b0_vtbl *)((void *)&g_1464032b0));
     v1 = this->f0x67f4_32;
     if (v1 != 0) {
         sub_143a91a80(v1);
@@ -71,12 +71,12 @@ void class_1464032b0::ctor()
         v5 = (uint64_t)((uint32_t)v3 << 5) * 3;
         v6 = 0;
         do {
-            v7 = v4 + v6;
+            v7 = ((char *)(v4)) + v6;
             VCALL(v7, 0)(v7, 0);
             v6 = v6 + 96;
         } while (v5 != v6);
         if (v4 != NULL) {
-            sub_144d9c130(v4);
+            sub_144d9c130(((uint64_t)(v4)));
         }
     }
     v8 = this->f0x67aa_16;
@@ -85,12 +85,12 @@ void class_1464032b0::ctor()
         v10 = (uint64_t)((uint32_t)v8 << 5) * 3;
         v11 = 0;
         do {
-            v12 = v9 + v11;
+            v12 = ((char *)(v9)) + v11;
             VCALL(v12, 0)(v12, 0);
             v11 = v11 + 96;
         } while (v10 != v11);
         if (v9 != NULL) {
-            sub_144d9c130(v9);
+            sub_144d9c130(((uint64_t)(v9)));
         }
     }
     this->f0x9d0_64 = 300;
@@ -99,15 +99,15 @@ void class_1464032b0::ctor()
         this->f0x60_64 = 300;
         return;
     }
-    v14 = (void *)this + 104;
+    v14 = ((char *)((void *)this)) + 104;
     v15 = (uint64_t)v13 << 3;
     do {
-        v16 = *(ptr_u *)v14;
+        v16 = ((struct s_1400016d0_33 *)(*(ptr_u *)v14));
         if (v16 != NULL) {
             sub_1450cb0e0(v16, v14);
         }
         *(uint64_u *)v14 = 0;
-        v14 = v14 + 8;
+        v14 = ((char *)(v14)) + 8;
         v15 = v15 - 8;
     } while (v15 != 0);
     this->f0x60_64 = 300;

@@ -123,7 +123,7 @@ int32_t sub_14157bdc0(struct s_14157bdc0_0 *a1)
     v4 = ((uint64_t)rsi & 0xffffffffffffff00) | 1;
     if (a1->f0x24_8 == 1) {
         v5 = a1->f0x1c_32;
-        a1->f0x14_16 = f32_to_i32_trunc(*(float_u *)sub_141a326f0(*(uint64_u *)&g_14999abf0, v5 != 0 ? v5 : 0xe21d2ebd, (uint8_t)v5)   * 1000.0f);
+        a1->f0x14_16 = f32_to_i32_trunc(*(float_u *)((void * (*)(FD_ANYARGS))sub_141a326f0)(*(uint64_u *)&g_14999abf0, v5 != 0 ? v5 : 0xe21d2ebd, (uint8_t)v5)   * 1000.0f);
     }
     return v4;
 }

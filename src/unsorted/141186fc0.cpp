@@ -56,8 +56,8 @@ uint64_t class_1463fad18::sub_141186fc0(struct s_1400704c0_1 *a2)
         v5 = 0;
         v6 = 0;
         for (;;) {
-            v7 = *(ptr_u *)(this->f0x8_64 + (v4 << 3));
-            if ((uint8_t)sub_1411870f0(v7->f0x0_64, a2) != 0) {
+            v7 = ((struct s_141186fc0_32 *)(*(ptr_u *)(this->f0x8_64 + (v4 << 3))));
+            if ((uint8_t)sub_1411870f0(((struct class_146600350 *)(v7->f0x0_64)), a2) != 0) {
                 v8 = v5 + 1;
                 *(uint32_u *)(v3 + ((uint64_t)v5 << 2)) = v4;
                 v6 = insert128(v6, as_u32(as_f32((uint32_t)v6) + v7->f0x10_f32), 0, 32);
@@ -77,7 +77,7 @@ uint64_t class_1463fad18::sub_141186fc0(struct s_1400704c0_1 *a2)
         v10 = (void *)this->f0x8_64;
         v11 = 0;
         do {
-            v12 = *(ptr_u *)(v10 + ((uint64_t)*(uint32_u *)(v3 + (v11 << 2)) << 3));
+            v12 = ((struct s_141186fc0_33 *)(*(ptr_u *)(((char *)(v10)) + ((uint64_t)*(uint32_u *)(v3 + (v11 << 2)) << 3))));
             v13 = v12->f0x10_f32;
             if (v13 >= as_f32((uint32_t)v9)) {
                 v14 = (void *)v12->f0x8_64;

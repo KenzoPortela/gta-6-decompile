@@ -25,7 +25,7 @@ uint64_t sub_1414b6bb0(struct s_1414b6bb0_0 *a1)
             } else {
                 v2 = (struct s_1414b6bb0_33 *)sub_144da0df0(a1->f0x9c_32);
                 if (v2 != NULL && (*(uint8_t *)((void *)v2 + 40) & 0x10) != 0) {
-                    return sub_140271460(v2, 0);
+                    return ((uint64_t (*)(FD_ANYARGS))sub_140271460)(v2, 0);
                 }
             }
         } else {

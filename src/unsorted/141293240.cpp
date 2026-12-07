@@ -20,8 +20,8 @@ int32_t class_1464fcbf0::vf4(struct s_1400fabc0_1 *a2)
     uint32_t v4, v5;
     struct s_141293240_34 *v6;
 
-    v1 = (struct s_140d662a0_0 *)sub_144e6ea00(a2, this->f0x10_32);
-    v2 = (struct s_141293240_32 *)sub_14047ce60(a2, this->f0x14_32);
+    v1 = (struct s_140d662a0_0 *)sub_144e6ea00(((struct s_14004dc20_0 *)(a2)), this->f0x10_32);
+    v2 = (struct s_141293240_32 *)sub_14047ce60(((struct s_14004dc20_0 *)(a2)), this->f0x14_32);
     v3 = (struct s_141293240_33 *)sub_144f96a30(a2->f0xf8_64);
     if (v1 == NULL || v2 == NULL || v3 == NULL) {
         return 0;

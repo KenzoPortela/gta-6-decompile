@@ -16,7 +16,7 @@ int8_t sub_1415a4f20(struct s_1415a4f20_0 *a1, struct s_1415a5040_1 *a2, uint8_t
 
     local_209 = a3;
     ((struct class_14671a1e0 *)((struct class_14671a1e0 *)local_208))->ctor(a2);
-    v1 = (void *)sub_1410c5e10(a1->f0x50_64, &local_209, local_208);
+    v1 = (void *)sub_1410c5e10(((struct class_146393b60 *)(a1->f0x50_64)), &local_209, ((struct class_14671a1e0 *)(local_208)));
     if (v1 == NULL) {
         return v1 != NULL;
     }
@@ -47,7 +47,7 @@ int8_t sub_1415a4f20(struct s_1415a4f20_0 *a1, struct s_1415a5040_1 *a2, uint8_t
         v3 = a1->f0x16c_32;
     }
     a1->f0x16c_32 = v3 + 1;
-    *(ptr_u *)(v4 + ((uint64_t)(uint32_t)v3 << 3)) = v1;
+    *(ptr_u *)(((char *)(v4)) + ((uint64_t)(uint32_t)v3 << 3)) = v1;
     a1->f0x15c_32 = *(uint32_u *)(VCALL(v1, 13)(v1)   + 12);
     return v1 != NULL;
 }

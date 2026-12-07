@@ -189,7 +189,7 @@ void sub_140e5fbd0(float a1, uint32_t a2, uint64_t a3, float a4, uint32_t a5, ui
                 }
             }
         L_b45:
-            sub_143366420(v10, v9, 208);
+            ((void * (*)(FD_ANYARGS))sub_143366420)(v10, v9, 208);
             v14 = *(ptr_u *)v3;
             v15 = (struct s_140e5fbd0_33 *)v14->f0x30_64;
             if (v15 != NULL) {
@@ -658,7 +658,7 @@ void sub_140e60410(void)
                         v48 = (uint128_t)as_u32(f32_fma((float)(int32_t)((uint32_t)v40 & 0x7fffff), 1.1920929e-7f * (v44 - v45), v45));
                         v49 = v_fmuladd32x4(v21, v_shuffle32x4(v48, v48, 0, 0, 0, 0), v47);
                         local_138 = v49;
-                        sub_144f9e2b0(&local_128, &local_138, local_1a0, __noarg);
+                        ((void (*)(FD_ANYARGS))sub_144f9e2b0)(&local_128, &local_138, local_1a0, __noarg);
                         v50 = local_128;
                         v51 = *(uint64_u *)&g_14ab4e7c0;
                         v52 = v_fsub32x4(v49, v50);

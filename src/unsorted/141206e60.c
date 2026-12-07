@@ -313,7 +313,7 @@ int32_t sub_141207160(struct s_141207160_0 *a1)
             v23 = (struct s_14115d350_0 *)a1->f0x48_64;
             v24 = sub_1412d8560(v23);
             v25 = *(float_u *)&g_14abbef4c;
-            sub_14115d310(v23,   &v26);
+            ((void (*)(FD_ANYARGS))sub_14115d310)(v23,   &v26);
             v27 = a1->f0x1f0_32;
             if (v27 >= 1) {
                 v28 = as_f32((uint32_t)v26) * v25;

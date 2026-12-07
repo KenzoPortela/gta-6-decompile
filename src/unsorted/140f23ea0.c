@@ -55,7 +55,7 @@ int8_t sub_140f23eb0(struct s_140f23eb0_0 *a1)
     sub_140369a50(*(uint64_u *)v2, 12);
     v3 = sub_144ebe510();
     sub_144ed7e80(4);
-    sub_145003f00(4);
+    ((void (*)(FD_ANYARGS))sub_145003f00)(4);
     if (*(uint8_t *)(*(uint64_u *)(v1 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();
     }

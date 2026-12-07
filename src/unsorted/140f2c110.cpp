@@ -31,6 +31,6 @@ void class_1461bed90::vf8(struct class_1463178b0 *a2)
             }
         }
     }
-    sub_140f2c1d0(this, a2);
+    sub_140f2c1d0(((struct class_1461b9c20 *)(this)), a2);
     return;
 }

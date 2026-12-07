@@ -212,7 +212,7 @@ struct s_1413f6620_1 *sub_1413f6620(struct s_1413f6620_0 *a1, struct s_1413f6620
     v4 = a1->f0x70_32 - a1->f0x68_32;
     a2->f0x4_16 = (uint16_t)(v4 >> 3);
     a2->f0x6_16 = a3;
-    sub_1413f69f0(v1, v2, v3, (uint8_t)(v4 >> 3));
+    ((void (*)(FD_ANYARGS))sub_1413f69f0)(v1, v2, v3, (uint8_t)(v4 >> 3));
     v5 = (void *)a1->f0x38_64;
     v6 = (void *)a1->f0x40_64;
     v7 = a1->f0x58_64;
@@ -775,7 +775,7 @@ int32_t sub_1413f7270(struct s_1413f7270_0 *a1, void *a2)
     if (*(uint8_t *)(v11 + 25) != 0 || (uint32_t)v1 < *(uint32_u *)(v11 + 28)) {
         v9 = a1->f0x8_64;
         if (v9 == 0x666666666666666) {
-            sub_1422158b0(  &v17);
+            ((void (*)(FD_ANYARGS))sub_1422158b0)(  &v17);
             v18 = (uint32_t)v1;
             v19 = __clobbered_rdx;
             v20 = (struct s_1413f7270_0 *)__clobbered_rcx;

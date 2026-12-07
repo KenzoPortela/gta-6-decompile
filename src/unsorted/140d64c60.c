@@ -274,7 +274,7 @@ uint64_t sub_140d64f00(struct s_140d64f00_0 *a1)
             *(ptr_u *)&local_60[24] = (void *)sub_140004380;
             *(uint32_u *)&local_6c[4] = (((uint32_t)v24 & 0x1f) << 17) | v27 | ((v28 << 5) & 0xffc00000);
             *(uint32_u *)&local_6c[8] = v2;
-            v3 = sub_1402e5b80(4, local_60, __noarg);
+            v3 = ((void * (*)(FD_ANYARGS))sub_1402e5b80)(4, local_60, __noarg);
         }
     continue_b28:
         v29 = v19 + 1;

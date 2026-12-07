@@ -32,7 +32,7 @@ void sub_140efad30(void *a1, struct s_140efad30_1 *a2)
     uint8_t local_c5;
     uint8_t local_c4[44];
 
-    v1 = (struct s_140efad30_32 *)sub_144d9c160(224, 16);
+    v1 = (struct s_140efad30_32 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(224, 16);
     if (v1 != NULL) {
         sub_140efb410(v1);
     }

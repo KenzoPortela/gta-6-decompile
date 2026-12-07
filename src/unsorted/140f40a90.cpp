@@ -12,7 +12,7 @@ uint64_t class_1465f9120::sub_140f40a90()
 
     v1 = 0;
     do {
-        v2 = *(uint16_u *)((void *)this + (v1 << 1) + 180);
+        v2 = *(uint16_u *)(((char *)((void *)this)) + (v1 << 1) + 180);
         if (v2 == 0xffff) {
             v3 = v2;
             goto continue_b2;
@@ -22,11 +22,11 @@ uint64_t class_1465f9120::sub_140f40a90()
             v3 = v2;
             goto continue_b2;
         }
-        v5 = *(ptr_u *)(v4 + (uint64_t)this->f0x7e_8 * 0x8ad0 + 0x8ab8);
+        v5 = *(ptr_u *)(((char *)(v4)) + (uint64_t)this->f0x7e_8 * 0x8ad0 + 0x8ab8);
         if (v5 == NULL) {
             v3 = v2;
         } else {
-            v6 = v5 + v2 * *(uint32_u *)&g_14ab73a88;
+            v6 = ((char *)(v5)) + v2 * *(uint32_u *)&g_14ab73a88;
             v3 = VCALL(v6, 7)(v6, v5);
         }
     continue_b2:

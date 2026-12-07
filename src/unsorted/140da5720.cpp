@@ -16,7 +16,7 @@ int32_t class_14662ba70::vf25()
         v3 = 0;
         v4 = (rbx & 0xffffffffffffff00) | 1;
         for (;;) {
-            v4 = (v4 & 0xffffffffffffff00) | ((uint8_t)v4 & (uint8_t)sub_140da5770(*(uint64_u *)((void *)this + v3 + 104)));
+            v4 = (v4 & 0xffffffffffffff00) | ((uint8_t)v4 & (uint8_t)sub_140da5770(((void *)(*(uint64_u *)(((char *)((void *)this)) + v3 + 104)))));
             v3 = v3 + 8;
             if (v2 == v3) {
                 return v4;
@@ -31,8 +31,8 @@ int8_t sub_140da5770(void *a1)
     uint64_t v1;
     uint8_t v2;
 
-    if (sub_144da31b0(a1 + 472) == 0) {
-        v1 = sub_144da31b0(a1 + 480);
+    if (sub_144da31b0(((struct s_140837590_37 *)(((char *)(a1)) + 472))) == 0) {
+        v1 = sub_144da31b0(((struct s_140837590_37 *)(((char *)(a1)) + 480)));
         v2 = v1 == 0;
     } else {
         v2 = 0;

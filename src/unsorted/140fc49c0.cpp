@@ -10,12 +10,12 @@ uint64_t class_1466a5dc0::vf4()
     uint32_t v1;
     struct s_140fc49c0_33 *v2;
 
-    v1 = *(uint32_u *)(sub_144db7a60(this->f0x10_64) + 156);
+    v1 = *(uint32_u *)(((char *)(sub_144db7a60(((struct s_140214df0_32 *)(this->f0x10_64))))) + 156);
     v2 = (struct s_140fc49c0_33 *)sub_144d9f7c0(v1);
     if (v2 != NULL) {
         v2 = (struct s_140fc49c0_33 *)v2->f0x1eb0_64;
         if (v2 != NULL) {
-            *(uint32_u *)((void *)v2 + 260) = 0xffffffff;
+            *(uint32_u *)(((char *)((void *)v2)) + 260) = 0xffffffff;
         }
     }
     return (uint64_t)v2;

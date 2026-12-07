@@ -15,7 +15,7 @@ void sub_141524fd0(struct s_141524fd0_0 *a1, uint8_t a2)
     v2 = (uint32_t)a2 << 5;
     v3 = (a1->f0xec_32 & 0xffffffdf) | v2;
     a1->f0xec_32 = v3;
-    v4 = (struct s_141525020_0 *)sub_144e29d60(v1, (uint8_t)v2, (uint8_t)v3);
+    v4 = (struct s_141525020_0 *)((void * (*)(FD_ANYARGS))sub_144e29d60)(v1, (uint8_t)v2, (uint8_t)v3);
     if (v4 == NULL) {
         return;
     }

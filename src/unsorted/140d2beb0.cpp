@@ -28,7 +28,7 @@ void sub_140d2beb0(struct s_140d2beb0_0 *a1)
 
     v1 = (struct s_140d2beb0_32 *)a1->f0x2a0_64;
     if (v1 != NULL) {
-        sub_140d2bf10(a1, (void *)v1 + 2056, a1->f0x8_64 & 0xfffffffffffffff0, (void *)v1 + 4112);
+        sub_140d2bf10(a1, ((struct s_14205cf50_1 *)(((char *)((void *)v1)) + 2056)), ((struct s_1400016d0_33 *)(a1->f0x8_64 & 0xfffffffffffffff0)), ((struct s_1400095e0_32 *)(((char *)((void *)v1)) + 4112)));
         v2 = a1->f0x2a0_64 + 4129;
         v3 = atomic_add8(v2, 255);
         if (v3 == 1) {
@@ -55,7 +55,7 @@ void sub_140d2bf10(struct s_140758fc0_0 *a1, struct s_14205cf50_1 *a2, struct s_
         v1 = (struct s_140d2bf10_32 *)sub_14502b780(a3->f0x9c_32);
         if (v1 != NULL) {
             ((struct class_1463e2020 *)((struct class_1463e2020 *)local_58))->ctor_79();
-            v2 = sub_140758fc0(a1, local_58);
+            v2 = sub_140758fc0(a1, ((struct s_1400fcfb0_32 *)(local_58)));
             v1->f0x254_32 = (v1->f0x254_32 & 0xffff7fff) | ((uint32_t)(uint8_t)v2 << 15);
         }
     }

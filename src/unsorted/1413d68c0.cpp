@@ -20,7 +20,7 @@ void class_14655ce30::vf13(uint64_t a2)
     v3 = 0;
     v4 = v1;
     do {
-        v5 = *(ptr_u *)(v2 + (v3 << 3));
+        v5 = ((struct s_1413d68c0_32 *)(*(ptr_u *)(((char *)(v2)) + (v3 << 3))));
         if (v5 == NULL || v5->f0x30_8 != 6) goto continue_b4;
         v6 = (struct s_1416ccf30_0 *)v5->f0x188_64;
         if (v6 != NULL) {

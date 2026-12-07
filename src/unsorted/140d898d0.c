@@ -252,9 +252,9 @@ void sub_140d89ed0(uint32_t a1, struct s_140d89ed0_1 *a2)
 uint64_t sub_140d89ef0(struct s_140d89ef0_0 *a1, struct s_140d89ef0_1 *a2, void *a3)
 {
     if (a1 == NULL) {
-        return sub_140198500(*(uint64_u *)(a2->f0x10_64 + 64), a3);
+        return ((uint64_t (*)(FD_ANYARGS))sub_140198500)(*(uint64_u *)(a2->f0x10_64 + 64), a3);
     }
-    return sub_140198500(*(uint64_u *)(a1->f0x10_64 + 16), a3);
+    return ((uint64_t (*)(FD_ANYARGS))sub_140198500)(*(uint64_u *)(a1->f0x10_64 + 16), a3);
 }
 
 void sub_140d89f20(uint32_t a1, struct s_140d89f20_1 *a2)
@@ -268,9 +268,9 @@ void sub_140d89f20(uint32_t a1, struct s_140d89f20_1 *a2)
 uint64_t sub_140d89f40(struct s_140d89f40_0 *a1, struct s_140d89f40_1 *a2, void *a3)
 {
     if (a1 == NULL) {
-        return sub_140198500(*(uint64_u *)(a2->f0x10_64 + 80), a3);
+        return ((uint64_t (*)(FD_ANYARGS))sub_140198500)(*(uint64_u *)(a2->f0x10_64 + 80), a3);
     }
-    return sub_140198500(*(uint64_u *)(a1->f0x10_64 + 32), a3);
+    return ((uint64_t (*)(FD_ANYARGS))sub_140198500)(*(uint64_u *)(a1->f0x10_64 + 32), a3);
 }
 
 void sub_140d89f70(struct s_140d89f70_0 *a1, struct s_140d89f70_1 *a2, struct s_140d89f70_2 *a3)

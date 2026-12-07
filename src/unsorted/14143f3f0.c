@@ -199,7 +199,7 @@ void sub_14143f400(void)
                 v24->f0x11c_64 = 0;
                 v24->f0x124_8 = 2;
                 v24->f0x128_32 = 0x3f800000;
-                sub_145224f50(v34, 0);
+                ((void (*)(FD_ANYARGS))sub_145224f50)(v34, 0);
                 sub_145253c90(local_dc8, v13);
                 v37 = *(v256_u *)local_dc8;
                 *(v256_u *)((void *)v24 + 64) = *(v256_u *)&local_dc8[32];
@@ -418,7 +418,7 @@ void sub_14143f400(void)
                 v85->f0x11c_64 = 0;
                 v85->f0x124_8 = 2;
                 v85->f0x128_32 = 0x3f800000;
-                sub_145224f50(v95, 0);
+                ((void (*)(FD_ANYARGS))sub_145224f50)(v95, 0);
                 sub_145253c90(local_dc8, v13);
                 v98 = *(v256_u *)local_dc8;
                 v99 = *(ptr_u *)&local_e38[48];

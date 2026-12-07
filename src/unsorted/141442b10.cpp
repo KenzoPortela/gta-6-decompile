@@ -13,12 +13,12 @@ struct class_1462e74b8 *sub_141442b10(void *a1, uint32_t a2)
     uint64_t v4, v8, v10;
     bool v11;
 
-    v1 = a1 - 96;
+    v1 = ((struct class_1462e74b8 *)(((char *)(a1)) - 96));
     ((struct class_1462e74b8 *)(v1))->dtor();
     if (a2 == 0) {
         return v1;
     }
-    v2 = *(ptr_u *)&g_14999f110;
+    v2 = ((struct class_146628a10 *)(*(ptr_u *)&g_14999f110));
     v3 = ((uint64_t)v1 - v2->f0x0_64) / v2->f0x8_32;
     v4 = v2->f0x20_64;
     v5 = ((*(uint32_u *)(v2->f0x28_64 + ((uint64_t)v3 << 2)) & 0x7f000000) | v3) + 0x1000000;

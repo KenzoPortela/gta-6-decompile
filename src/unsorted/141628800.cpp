@@ -7,6 +7,6 @@
 
 void class_146673140::vf7()
 {
-    sub_140a0ac80((void *)this + 48);
-    sub_144fdb460((void *)this + 192); return;
+    sub_140a0ac80(((struct s_140a0ac80_0 *)(((char *)((void *)this)) + 48)));
+    sub_144fdb460(((struct s_1400028d0_0 *)(((char *)((void *)this)) + 192))); return;
 }

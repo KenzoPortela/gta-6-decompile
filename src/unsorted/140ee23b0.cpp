@@ -31,7 +31,7 @@ int8_t class_1463968e0::vf17(uint8_t a2)
         if (a2 == 0) {
             v6 = NULL;
         } else {
-            v6 = (void *)sub_140ee2440(v3->f0x8_64, v3->f0x10_16, v5);
+            v6 = (void *)sub_140ee2440(((void *)(v3->f0x8_64)), v3->f0x10_16, v5);
             if (v6 != NULL) {
                 VCALL(v6, 17)(v6, 0,   &v6);
                 v1 = (rdi & 0xffffffffffffff00) | this->f0x44_8;
@@ -56,10 +56,10 @@ void *sub_140ee2440(void *a1, uint16_t a2, uint32_t a3)
     v2 = 0;
     v3 = a1;
     do {
-        v4 = *(ptr_u *)(a1 + v2);
+        v4 = ((struct s_14019c630_33 *)(*(ptr_u *)(((char *)(a1)) + v2)));
         if (v4->f0x40_32 == a3) {
             v3 = (void *)(((uint64_t)v3 & 0xffffffffffffff00) | v4->f0x44_8);
-            if ((uint8_t)sub_144da4370(v3) != 0) {
+            if ((uint8_t)sub_144da4370(((uint8_t)(v3))) != 0) {
                 return (void *)v4;
             }
         }

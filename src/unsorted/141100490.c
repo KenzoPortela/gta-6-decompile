@@ -229,7 +229,7 @@ L_b30:
     if (a1->f0x180_64 == 0) {
         return;
     }
-    sub_144ed0ab0(2,   &v45);
+    ((__regs_t (*)(FD_ANYARGS))sub_144ed0ab0)(2,   &v45);
     if ((v37 & 8) == 0 && (a1->f0x1c4_8 & 8) != 0) {
         a1->f0x1c0_32 = v45;
     }

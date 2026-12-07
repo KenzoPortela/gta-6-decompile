@@ -8,14 +8,14 @@
 struct class_1463c30a0 *class_1463c30a0::ctor(uint64_t a2, uint64_t a3)
 {
     ((struct class_1463c2af0 *)((struct class_1463c2af0 *)this))->ctor(a2, a3, 1);
-    this->vt = (void *)&g_1463c30a0;
-    *(uint64_u *)((void *)this + 1840) = 0x3f800000;
-    *(uint64_u *)((void *)this + 1848) = 0;
-    *(uint64_u *)((void *)this + 1856) = 0x3f80000000000000;
-    *(uint64_u *)((void *)this + 1864) = 0;
-    *(uint64_u *)((void *)this + 1872) = 0;
-    *(uint64_u *)((void *)this + 1880) = 0x3f800000;
-    *(uint128_t *)((void *)this + 1888) = 0;
+    this->vt = ((struct class_1463c30a0_vtbl *)((void *)&g_1463c30a0));
+    *(uint64_u *)(((char *)((void *)this)) + 1840) = 0x3f800000;
+    *(uint64_u *)(((char *)((void *)this)) + 1848) = 0;
+    *(uint64_u *)(((char *)((void *)this)) + 1856) = 0x3f80000000000000;
+    *(uint64_u *)(((char *)((void *)this)) + 1864) = 0;
+    *(uint64_u *)(((char *)((void *)this)) + 1872) = 0;
+    *(uint64_u *)(((char *)((void *)this)) + 1880) = 0x3f800000;
+    *(uint128_t *)(((char *)((void *)this)) + 1888) = 0;
     this->f0x770_64 = 0xffffffffbf800000;
     this->f0x778_64 = 0xbf800000bf800000;
     this->f0x780_32 = 0xbf800000;

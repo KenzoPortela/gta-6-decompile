@@ -11,7 +11,7 @@ void *class_146338350::vf8(void *a2)
     v1 = (void *)this->f0x260_64;
     if (v1 == NULL) {
         v2 = *(v256_u *)&g_145fc6f18;
-        *(v256_u *)(a2 + 16) = *(v256_u *)&g_145fc6f28;
+        *(v256_u *)(((char *)(a2)) + 16) = *(v256_u *)&g_145fc6f28;
         *(v256_u *)a2 = v2;
     } else {
         VCALL(v1, 1)(v1);

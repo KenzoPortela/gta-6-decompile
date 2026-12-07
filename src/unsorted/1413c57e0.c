@@ -31,7 +31,7 @@ int32_t sub_1413c57e0(void *a1, uint128_t a2, uint128_t a3, struct s_1413c5a10_0
         if ((uint32_t)v1 == 0xffff) {
             *(uint128_t *)a1 = v_fsub32x4(*(uint128_t *)a1, pshufb(v2, u128(0x302010080808080, 0x302010003020100)));
             local_88 = *(uint128_t *)a1;
-            v1 = sub_1413c5940(a4, &local_88, a2,   &v3);
+            v1 = ((int32_t (*)(FD_ANYARGS))sub_1413c5940)(a4, &local_88, a2,   &v3);
             if ((uint32_t)v1 == 0xffff) {
                 *(uint128_t *)a1 = v_fadd32x4(v_shuffle32x4(v3, a3, -1, 4, -1, -1), *(uint128_u *)a1);
                 local_98 = *(uint128_t *)a1;

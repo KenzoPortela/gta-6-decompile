@@ -14,7 +14,7 @@ int8_t class_14662b050::vf29()
 
     v1 = this->f0x48_64 + 30;
     *(uint16_u *)v1 = *(uint16_u *)v1 | 0x200;
-    v2 = sub_141479a80(this->f0x40_64);
+    v2 = sub_141479a80(((struct class_1465fb480 *)(this->f0x40_64)));
     this->f0x78_8 = v2;
     return v2;
 }

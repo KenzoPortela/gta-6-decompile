@@ -46,7 +46,7 @@ int8_t sub_1412b8c30(void *a1)
     }
 L_b7:
     v12 = a1 + 24;
-    sub_1451d0a60(&local_18, v6, v2, 57);
+    ((uint64_t (*)(FD_ANYARGS))sub_1451d0a60)(&local_18, v6, v2, 57);
     sub_144fefc40(v12, local_18, (__clobbered_r8 & 0xffffffffffff0000) | 38);
     sub_144f16940(v12, &local_14);
     return (~local_14 & 0xfffffff) != 0;

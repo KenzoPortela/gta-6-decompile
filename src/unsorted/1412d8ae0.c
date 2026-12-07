@@ -175,7 +175,7 @@ void sub_1412d8ae0(struct s_1412d8ae0_0 *a1)
         v25 = *(ptr_u *)&g_14abcd240;
         if (v25 != NULL) {
             sub_144077740(v25);
-            sub_144d9c130(v25, 136);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v25, 136);
         }
         *(uint64_u *)&g_14abcd240 = 0;
     }
@@ -1423,7 +1423,7 @@ int32_t sub_1412da940(struct s_1412da940_0 *a1)
             if (v4 == NULL) goto continue_b5;
             do {
                 v5 = (struct s_1412da940_32 *)v4->f0x8_64;
-                sub_144d9c130(v4, 16);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v4, 16);
                 v4 = v5;
             } while (v4 != NULL);
             v3 = a1->f0x8_32;

@@ -15,7 +15,7 @@ void sub_141622710(struct s_141622710_0 *a1, uint32_t a2, uint8_t a3, uint32_t a
     v2 = (uint32_t)1 << ((uint8_t)a2 & 0x1f);
     v3 = (-(uint32_t)a3 & v2) | (~v2 & v1);
     a1->f0x10_32 = v3;
-    sub_1416228f0(a1, a2, a3, (uint8_t)v3);
+    ((void (*)(FD_ANYARGS))sub_1416228f0)(a1, a2, a3, (uint8_t)v3);
     sub_141622800(a1, a4, a2, a3);
     sub_1416227a0(a1->f0x8_64, a4, v1, a1->f0x10_32); return;
 }

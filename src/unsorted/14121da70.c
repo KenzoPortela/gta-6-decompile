@@ -53,7 +53,7 @@ uint64_t sub_14121da70(struct s_14121da70_0 *a1, uint8_t a2)
         if (v6 <= 8) {
             sub_144e523e0(local_50, *(uint16_u *)(v1 + 248));
             v7 = *(uint32_u *)v3;
-            sub_144fe3520(v7, v6,   &v8);
+            ((uint64_t (*)(FD_ANYARGS))sub_144fe3520)(v7, v6,   &v8);
             if (v4->f0x2_8 == 1) {
                 v9 = v4->f0x4_f32;
                 v10 = v8 ^ u128(0x8000000080000000, 0x8000000080000000);
@@ -135,7 +135,7 @@ uint64_t sub_14121dd20(struct s_14121dd20_0 *a1, uint128_t a2)
     uint8_t local_188[352];
 
     v1 = a1->f0x8_64 & 0xfffffffffffffff0;
-    sub_144fe3520(*(uint32_u *)(v1 + 156), *(uint8_t *)(v1 + 250),   &v2);
+    ((uint64_t (*)(FD_ANYARGS))sub_144fe3520)(*(uint32_u *)(v1 + 156), *(uint8_t *)(v1 + 250),   &v2);
     v3 = a1->f0x94_32;
     if (v3 >= 1) {
         memset(local_188, 0, (int64_t)v3 << 4);

@@ -395,7 +395,7 @@ void sub_14160c3f0(uint16_t a1, uint32_t a2, void *a3)
             v6 = *(uint32_u *)&local_170[4];
             if (v6 == *(uint32_u *)local_170) {
                 v7 = v6 >> 1;
-                sub_1441ca9d0(local_170, (v6 > 1 ? v7 : 1) + v6, (uint8_t)v7);
+                ((void (*)(FD_ANYARGS))sub_1441ca9d0)(local_170, (v6 > 1 ? v7 : 1) + v6, (uint8_t)v7);
                 v8 = *(uint32_u *)&local_170[4];
                 v5 = (uint32_t)v5;
             } else {

@@ -96,9 +96,9 @@ void sub_14112dd40(struct s_14112dd40_0 *a1, struct s_14112dd40_1 *a2, uint8_t a
     }
     a1->f0x30_32 = a4;
     sub_14112de00(local_50, a1->f0x38_64, 0x2fa32d29, a4, 2, 1, 0);
-    sub_14055a1d0(a2->f0x9c_32, local_50, 41);
+    ((void (*)(FD_ANYARGS))sub_14055a1d0)(a2->f0x9c_32, local_50, 41);
     sub_14112de00(local_70, a1->f0x40_64, 0xa4b0ff16, 0x3d5278e9, 2, 1, 0);
-    sub_14055a1d0(a2->f0x9c_32, local_70, 22, 233);
+    ((void (*)(FD_ANYARGS))sub_14055a1d0)(a2->f0x9c_32, local_70, 22, 233);
     return;
 }
 

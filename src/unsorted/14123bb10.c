@@ -52,7 +52,7 @@ int32_t sub_14123bb10(struct s_14123bb10_0 *a1)
     if (v3 == 255 || v4 == 255 || v5 == 255 || v6 == 255) {
         return 0;
     }
-    a1->f0xc4_16 = (uint16_t)sub_1408e8930(0x5db26bd0, 0, 174);
+    a1->f0xc4_16 = (uint16_t)((int32_t (*)(FD_ANYARGS))sub_1408e8930)(0x5db26bd0, 0, 174);
     a1->f0xc6_16 = (uint16_t)sub_1408e8930(0x4be62ca1, 0);
     a1->f0xc8_16 = (uint16_t)sub_1408e8930(0x93c8f379, 0);
     a1->f0xca_16 = (uint16_t)sub_1408e8930(0x9e4562cb, 0);

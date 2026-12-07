@@ -12,7 +12,7 @@ void sub_140d9b150(void)
     *(uint64_u *)&g_14aab8508 = 0;
     *(uint128_u *)&g_14aab84f8 = 0;
     sub_144e3af40(&g_14aab8510);
-    sub_140d9b190(16); return;
+    ((void (*)(FD_ANYARGS))sub_140d9b190)(16); return;
 }
 
 void sub_140d9b190(void)

@@ -594,7 +594,7 @@ void sub_1410e4630(struct s_1410e4630_0 *a1)
                         goto L_b64;
                     }
                     v129 = rsi;
-                    memcpy(rsi, v126, v127,   &v125);
+                    ((uint64_t (*)(FD_ANYARGS))memcpy)(rsi, v126, v127,   &v125);
                     rsi = v129;
                     goto L_b67;
                 L_b64:
@@ -608,7 +608,7 @@ void sub_1410e4630(struct s_1410e4630_0 *a1)
                         v132 = *(ptr_u *)&local_f8[88];
                         v133 = (v128 - v120) << 2;
                         v134 = rsi;
-                        memcpy(rsi, v132, v133,   &v125);
+                        ((uint64_t (*)(FD_ANYARGS))memcpy)(rsi, v132, v133,   &v125);
                         rsi = v134;
                     } else {
                         v135 = rsi - v127;
@@ -618,7 +618,7 @@ void sub_1410e4630(struct s_1410e4630_0 *a1)
                         v137 = v86;
                         v138 = *(ptr_u *)&local_f8[80];
                         rsi = v127;
-                        memcpy(v137, v138, v127,   &v125);
+                        ((uint64_t (*)(FD_ANYARGS))memcpy)(v137, v138, v127,   &v125);
                     }
                 }
             L_b67:

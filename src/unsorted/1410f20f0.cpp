@@ -8,7 +8,7 @@
 
 struct class_1463ea560 *class_1463ea560::ctor(struct s_14001b020_1 *a2, struct s_1410f20f0_2 *a3, uint64_t x1)
 {
-    this->vt = (void *)&g_1463ea560;
+    this->vt = ((struct class_1463ea560_vtbl *)((void *)&g_1463ea560));
     this->f0x8_64 = 0;
     this->f0x10_32 = 0;
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {

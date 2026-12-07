@@ -41,7 +41,7 @@ struct s_1411194c0_0 *sub_1411194c0(struct s_1411194c0_0 *a1)
         v22 = v11;
         v23 = v12;
         do {
-            v24 = v2 + v14;
+            v24 = ((char *)(v2)) + v14;
             if (!sub_overflow_s8(0, *(uint8_t *)v24)) {
                 *(uint8_t *)v24 = 128;
                 ((struct class_146681da0 *)((struct class_146681da0 *)((uint64_t)v2 + v15)))->dtor();
@@ -64,7 +64,7 @@ struct s_1411194c0_0 *sub_1411194c0(struct s_1411194c0_0 *a1)
             v22 = v22 + 5008;
             v23 = v23 + 5008;
         } while (v16 != 0);
-        v13 = v13 + 0x13910;
+        v13 = ((char *)(v13)) + 0x13910;
         v4 = v4 + 0x13910;
         v5 = v5 + 0x13910;
         v6 = v6 + 0x13910;

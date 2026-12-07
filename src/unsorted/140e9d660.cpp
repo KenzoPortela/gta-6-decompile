@@ -22,7 +22,7 @@ void class_146306b10::vf13(struct s_1400065c0_32 *a2, struct s_140e9d660_2 *a3)
         v4 = (int64_t)v1 * 176;
         do {
             sub_140e9d6b0(this, v3, v2);
-            v3 = (void *)v3 + 176;
+            v3 = ((struct s_14013e810_0 *)(((char *)((void *)v3)) + 176));
             v4 = v4 - 176;
         } while (v4 != 0);
     }
@@ -39,10 +39,10 @@ void sub_140e9d6b0(struct class_146306b10 *a1, struct s_144eb9160_0 *a2, void *a
     uint128_t local_48;
     uint128_t local_38;
 
-    v1 = *(uint128_t *)((void *)a2 + 16);
+    v1 = *(uint128_t *)(((char *)((void *)a2)) + 16);
     if (a1->f0x15_8 == 1) {
         v2 = *(uint64_u *)&g_14a92da40;
-        v3 = *(ptr_u *)&g_146b16378;
+        v3 = ((struct s_14005bce0_47 *)(*(ptr_u *)&g_146b16378));
         *(uint32_u *)local_68 = 0;
         local_38 = v1;
         if (((uint8_t (*)(FD_ANYARGS))((fn_t)v3->f0x50_64))(v2, &local_38, local_68)   != 0) {
@@ -56,7 +56,7 @@ void sub_140e9d6b0(struct class_146306b10 *a1, struct s_144eb9160_0 *a2, void *a
         sub_140dc58a0(a1, local_68, &local_48);
         v4 = *(uint128_t *)local_68;
     } else {
-        v4 = *(uint128_t *)(a3 + 16);
+        v4 = *(uint128_t *)(((char *)(a3)) + 16);
     }
     __unknown("unlifted vcvtph2ps mem=read",   a2,   &v5);
     local_58 = v_fmul32x4(v_fmuladd32x4(v_fneg32x4(v5), v_shuffle32x4(v5, v5, 3, 3, 7, 7), v4), *(uint128_u *)a3);

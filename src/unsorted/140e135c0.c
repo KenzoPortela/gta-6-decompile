@@ -178,7 +178,7 @@ uint64_t sub_140e135e0(struct s_140e135e0_0 *a1, uint8_t a2)
             v57 = *(ptr_u *)v54;
             if (v57 != NULL) {
                 sub_145205680(v57);
-                sub_144d9c130(v57, 240);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v57, 240);
                 v51 = a1->f0x190_16;
                 v52 = (struct s_140e135e0_33 *)a1->f0x188_64;
             }
@@ -205,7 +205,7 @@ uint64_t sub_140e135e0(struct s_140e135e0_0 *a1, uint8_t a2)
         v62 = (struct s_145205680_0 *)v61->f0x0_64;
         if (v62 != NULL) {
             sub_145205680(v62);
-            sub_144d9c130(v62, 240);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v62, 240);
             v60 = a1->f0x190_16;
             v61 = (struct s_140e135e0_33 *)a1->f0x188_64;
         }

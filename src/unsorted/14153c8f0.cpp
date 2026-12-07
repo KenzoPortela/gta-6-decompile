@@ -10,7 +10,7 @@ uint64_t class_1462fc810::vf33(void *a2)
     void *v2;
     uint8_t local_118[264];
 
-    if (sub_140643c10(this, local_118, a2) != (uint64_t)local_118) {
+    if (((uint64_t)(sub_140643c10(this, local_118, a2))) != (uint64_t)local_118) {
         v1 = 0;
     } else {
         v2 = (void *)this->f0x8_64;

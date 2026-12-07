@@ -20,7 +20,7 @@ int8_t class_1463e2ca0::vf4()
     uint64_t local_18;
 
     sub_140019da0(*(uint32_u *)(this->f0x10_64 + 16), &local_1c);
-    v1 = *(ptr_u *)&g_14a922f20;
+    v1 = ((struct s_140049890_33 *)(*(ptr_u *)&g_14a922f20));
     if (v1 == NULL) {
         return 1;
     }
@@ -38,8 +38,8 @@ int8_t class_1463e2ca0::vf4()
         v6 = (uint64_t)v3 << 2;
         v7 = 0;
         for (;;) {
-            v8 = *(uint32_u *)(v4 + v7);
-            v9 = v5 + v8;
+            v8 = *(uint32_u *)(((char *)(v4)) + v7);
+            v9 = ((struct s_141607020_34 *)(((char *)(v5)) + v8));
             if (*(uint32_u *)((v8 != 0 ? (uint64_t)v9 : (uint64_t)v8) + 32) == v2) break;
             v7 = v7 + 4;
             if (v6 == v7) {
@@ -57,8 +57,8 @@ int8_t class_1463e2ca0::vf4()
         v14 = (uint32_t)v10;
         for (;;) {
             v15 = (uint32_t)(v13 + v14) >> 1;
-            v16 = *(uint32_u *)(v11 + ((uint64_t)v15 << 2));
-            v9 = v12 + v16;
+            v16 = *(uint32_u *)(((char *)(v11)) + ((uint64_t)v15 << 2));
+            v9 = ((struct s_141607020_34 *)(((char *)(v12)) + v16));
             v17 = *(uint32_u *)((v16 != 0 ? (uint64_t)v9 : (uint64_t)v16) + 32);
             if (v17 == v2) break;
             if (v17 > v2) {
@@ -72,7 +72,7 @@ int8_t class_1463e2ca0::vf4()
         }
     }
     if (v9 != NULL && v9->f0x19_8 == 1) {
-        sub_141607130(v9, this);
+        sub_141607130(((struct s_1401ff740_32 *)(v9)), this);
         sub_140198500(*(uint64_u *)(v9->f0x10_64 + 24), &local_18);
         this->f0x28_64 = local_18;
     }
@@ -94,7 +94,7 @@ void sub_141607130(struct s_141607130_0 *a1, struct class_1463e2ca0 *a2)
         v3 = (void *)sub_144d9c140(8, (uint64_t)v4 << 3);
         v5 = a1->f0x2c_32;
         if (v5 != 0) {
-            memcpy(v3, a1->f0x30_64, (uint64_t)v5 << 3);
+            memcpy(v3, ((void *)(a1->f0x30_64)), (uint64_t)v5 << 3);
         }
         v6 = a1->f0x30_64;
         if (v6 != 0) {
@@ -105,6 +105,6 @@ void sub_141607130(struct s_141607130_0 *a1, struct class_1463e2ca0 *a2)
         v2 = a1->f0x2c_32;
     }
     a1->f0x2c_32 = v2 + 1;
-    *(ptr_u *)(v3 + ((uint64_t)(uint32_t)v2 << 3)) = a2;
+    *(ptr_u *)(((char *)(v3)) + ((uint64_t)(uint32_t)v2 << 3)) = a2;
     return;
 }

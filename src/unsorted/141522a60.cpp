@@ -18,10 +18,10 @@ struct class_14667eec0 *sub_141522a60(struct class_14667eec0 *a1, struct s_14050
 
 struct class_146197250 *class_146197250::ctor()
 {
-    this->vt = (void *)&g_146197250;
+    this->vt = ((struct class_146197250_vtbl *)((void *)&g_146197250));
     this->f0x8_64 = 0x7fffffff00000000;
-    *(v256_u *)((void *)this + 16) = v256(0, 0, 0, 0);
-    *(v256_u *)((void *)this + 43) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)this)) + 16) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)this)) + 43) = v256(0, 0, 0, 0);
     this->f0x4b_8 = 91;
     return this;
 }

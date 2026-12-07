@@ -6,7 +6,7 @@
 
 uint64_t sub_1411d8b90(struct s_1411d8ba0_0 *a1)
 {
-    return sub_1411d8ba0(a1);
+    return ((uint64_t (*)(FD_ANYARGS))sub_1411d8ba0)(a1);
 }
 
 __regs_t sub_1411d8ba0(struct s_1411d8ba0_0 *a1)

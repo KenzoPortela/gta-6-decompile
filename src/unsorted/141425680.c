@@ -76,7 +76,7 @@ int32_t sub_141425680(struct s_141425680_0 *a1, struct s_141425680_1 *a2, uint32
 
     v1 = (uint8_t)a4 == 0;
     if (!v1) {
-        if ((uint8_t)sub_140004810(a2->f0x8_64)   != 0) {
+        if ((uint8_t)((int32_t (*)(FD_ANYARGS))sub_140004810)(a2->f0x8_64)   != 0) {
             return 0;
         }
     }

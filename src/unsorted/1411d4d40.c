@@ -441,7 +441,7 @@ void sub_1411d5320(void)
                                             if (v32 != NULL) {
                                                 v32 = *(ptr_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3));
                                                 if (v32->f0x8_8 == 0) {
-                                                    sub_1455db994(  &v32);
+                                                    ((void (*)(FD_ANYARGS))sub_1455db994)(  &v32);
                                                 }
                                                 if ((v36->f0xc_8 & 0x10) == 0) {
                                                     v37 = v31->f0xe88_32;

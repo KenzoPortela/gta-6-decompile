@@ -41,7 +41,7 @@ void sub_140f2e680(struct s_140f2e680_0 *a1)
     struct s_140f2e680_32 *v7;
     int32_t v8, v10;
 
-    sub_140f2e770(a1,   &v1);
+    ((void (*)(FD_ANYARGS))sub_140f2e770)(a1,   &v1);
     sub_140f2e7a0(a1);
     v2 = (void *)a1 + 88;
     sub_140004b40(v2);
@@ -214,7 +214,7 @@ int32_t sub_140f2ea50(struct s_140f2eb70_0 *a1, struct s_140f2ea50_1 *a2)
     v8 = *(uint32_u *)&g_14abbef40;
     v9 = (v7 < v8) & (v7 != 0);
     v10 = v6 + v4 * v3->f0x8_32;
-    if (v10 == sub_140f2eb70(a1, (uint8_t)v7)) {
+    if (v10 == ((uint64_t (*)(FD_ANYARGS))sub_140f2eb70)(a1, (uint8_t)v7)) {
         v11 = a2->f0x78_32;
         if (v11 != 0) {
             v12 = v8 - v11 > 500;

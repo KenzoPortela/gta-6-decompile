@@ -65,7 +65,7 @@ uint64_t sub_14109b1e0(struct s_14109b1e0_0 *a1, uint32_t a2, void *a3, uint32_t
                 return sub_144d9dab0(v4);
             }
         }
-        sub_140876f40(a1, a3, (uint8_t)((v1 & 0x20) >> 5), 0);
+        ((uint64_t (*)(FD_ANYARGS))sub_140876f40)(a1, a3, (uint8_t)((v1 & 0x20) >> 5), 0);
         v10 = a1->f0x450_8;
     }
     a1->f0x450_8 = v10 & 0xfe;

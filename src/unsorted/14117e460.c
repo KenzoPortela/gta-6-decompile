@@ -357,7 +357,7 @@ void sub_14117e9e0(struct s_14117e9e0_0 *a1)
             v15 = v14->f0x4_f32;
             v16 = v15 * v15;
             local_88 = *(uint128_t *)&local_78[48];
-            sub_144e75ec0(&local_88, 0,   &v17);
+            ((uint64_t (*)(FD_ANYARGS))sub_144e75ec0)(&local_88, 0,   &v17);
             if (!(as_f32((uint32_t)v17) >= v16)) {
                 v18 = *(uint128_t *)local_78;
                 v19 = *(uint128_t *)&local_78[48];
@@ -645,7 +645,7 @@ void sub_14117f020(struct s_14117f020_0 *a1)
     v25 = *(uint128_t *)&local_98[48];
     v26 = v24 * v24;
     local_a8 = v25;
-    sub_144e75ec0(&local_a8, 0,   &v27);
+    ((uint64_t (*)(FD_ANYARGS))sub_144e75ec0)(&local_a8, 0,   &v27);
     if (as_f32((uint32_t)v27) >= v26) {
         return;
     }
@@ -790,7 +790,7 @@ void sub_14117f3b0(struct s_14117f3b0_0 *a1)
     v25 = *(uint128_t *)&local_98[48];
     v26 = v24 * v24;
     local_a8 = v25;
-    sub_144e75ec0(&local_a8, 0,   &v27);
+    ((uint64_t (*)(FD_ANYARGS))sub_144e75ec0)(&local_a8, 0,   &v27);
     if (as_f32((uint32_t)v27) >= v26) {
         return;
     }
@@ -1028,7 +1028,7 @@ void sub_14117f930(struct s_14117f930_0 *a1)
     v32 = *(uint128_t *)&local_128[48];
     v33 = v31 * v31;
     local_138 = v32;
-    sub_144e75ec0(&local_138, 0,   &v34);
+    ((uint64_t (*)(FD_ANYARGS))sub_144e75ec0)(&local_138, 0,   &v34);
     if (as_f32((uint32_t)v34) >= v33) {
         return;
     }
@@ -1099,7 +1099,7 @@ void sub_14117f930(struct s_14117f930_0 *a1)
     v62 = v_fadd32x4(v_shuffle32x4(v61, v61, 0, 2, 4, 6), v_shuffle32x4(v61, v61, 1, 3, 5, 7));
     v63 = v_fadd32x4(v_shuffle32x4(v62, v62, 0, 2, 4, 6), v_shuffle32x4(v62, v62, 1, 3, 5, 7));
     v64 = f32_max_x86(as_f32((uint32_t)(v63 ^ u128(0x8000000080000000, 0x8000000080000000))), as_f32((uint32_t)v63));
-    sub_141180150(*(uint64_u *)&g_14ab56e38,   &v65);
+    ((void (*)(FD_ANYARGS))sub_141180150)(*(uint64_u *)&g_14ab56e38,   &v65);
     v66 = *(uint64_u *)&g_14ab4e7c0;
     v67 = v23->f0x20_f32;
     v68 = (uint64_t)(uint32_t)v66 * 0x5cdcfaa7 + (v66 >> 32);

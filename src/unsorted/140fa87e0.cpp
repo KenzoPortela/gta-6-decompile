@@ -14,9 +14,9 @@ int8_t class_1462fd480::vf117()
     struct s_140fa87e0_32 *v3;
     uint8_t v4;
 
-    v1 = (void *)this + 40;
-    sub_14087aec0(v1, 0, this->f0x18_64, 0);
-    v2 = sub_1408ec200(v1, this->f0x8_64);
+    v1 = ((char *)((void *)this)) + 40;
+    sub_14087aec0(((struct s_140038300_0 *)(v1)), 0, ((struct s_140038300_32 *)(this->f0x18_64)), 0);
+    v2 = sub_1408ec200(((struct s_140038300_0 *)(v1)), ((struct class_1462fd890 *)(this->f0x8_64)));
     if ((uint8_t)v2 != 0) {
         v3 = (struct s_140fa87e0_32 *)this->f0x8_64;
         v4 = v3->f0x8_8;

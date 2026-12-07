@@ -13,19 +13,19 @@ uint64_t class_1465263e0::vf4(uint64_t a2, uint64_t a3, uint64_t a4)
     uint8_t v8;
 
     v1 = this->f0x18_32;
-    v2 = (void *)this + 32;
+    v2 = ((char *)((void *)this)) + 32;
     v3 = v1 + 1;
     this->f0x18_32 = v1 + (uint64_t)-((v3 > -1 ? (uint32_t)v3 : v1 + 64) & 0xffffffc0) + 1;
     v4 = v1;
     v5 = 0xffffffc0;
     for (;;) {
-        v6 = v2 + (int64_t)(int32_t)v4 * 28432;
-        v7 = v6 + 205;
+        v6 = ((char *)(v2)) + (int64_t)(int32_t)v4 * 28432;
+        v7 = ((char *)(v6)) + 205;
         v8 = atomic_cas8((uint64_t)v7, 0, 1);
         if ((uint8_t)-v8 == 0) {
             this->f0xc_32 = *(uint32_u *)&g_14abbef40;
             VCALL(v6, 1)(v6, v4, v5, 1);
-            *(uint32_u *)(v6 + 12) = 0;
+            *(uint32_u *)(((char *)(v6)) + 12) = 0;
             break;
         }
         v9 = v4 + 1;

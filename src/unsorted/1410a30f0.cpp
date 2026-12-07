@@ -13,7 +13,7 @@ int8_t class_1463245b0::vf4(struct s_1410a30f0_1 *a2, uint32_t a3)
     if (v1 != NULL && v1->f0x68_32 == 0xb00ffafc) {
         v2 = a2->f0x0_64;
         if (v2 != 0) {
-            sub_1410a3630(this, v2, a3);
+            sub_1410a3630(this, ((struct s_1410a3630_1 *)(v2)), a3);
             return 1;
         }
     }

@@ -46,7 +46,7 @@ void sub_140d60010(struct s_140d60010_0 *a1, void *a2)
         memmove(v7, v8, v6 + ((uint64_t)a1->f0x4_32 << 3) - (uint64_t)v8);
         a1->f0x4_32 = a1->f0x4_32 - 1;
         sub_140e10850(v3);
-        sub_144d9c130(v3, 72); return;
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v3, 72); return;
     }
     return;
 }

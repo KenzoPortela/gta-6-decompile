@@ -57,7 +57,7 @@ void sub_140e9c2f0(struct class_1466ccae0 *a1)
     v1 = a1->f0x54_32;
     v2 = (void *)a1 + 64;
     local_448 = *(uint128_t *)v2;
-    sub_1417e2d10(local_1d8, &local_448, v1,   &v3);
+    ((void (*)(FD_ANYARGS))sub_1417e2d10)(local_1d8, &local_448, v1,   &v3);
     if (*(uint32_u *)&local_1d8[4] == 0) {
         sub_145309ff0(a1, 1); return;
     }

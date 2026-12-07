@@ -21,7 +21,7 @@ int32_t sub_140daed40(struct s_140daed80_0 *a1, struct s_140daed40_1 *a2, uint64
     *(ptr_u *)&local_20[8] = (void *)a2 + 4;
     *(uint64_u *)&local_20[16] = 256;
     *(uint32_u *)&local_20[24] = v2;
-    return sub_140daed80(a1, local_20, v1, v2);
+    return ((int32_t (*)(FD_ANYARGS))sub_140daed80)(a1, local_20, v1, v2);
 }
 
 int32_t sub_140daed80(struct s_140daed80_0 *a1, struct s_140daed80_1 *a2, uint64_t a3)
@@ -38,7 +38,7 @@ int32_t sub_140daed80(struct s_140daed80_0 *a1, struct s_140daed80_1 *a2, uint64
 
     sub_144fd9dd0(&local_40, sub_14023cb90());
     v1 = a2->f0x4_8;
-    v2 = (void *)sub_144d9c160(8, 8);
+    v2 = (void *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(8, 8);
     if (v1 == 1) {
         if (v2 == NULL) {
             v3 = 0;
@@ -80,7 +80,7 @@ int32_t sub_140daed80(struct s_140daed80_0 *a1, struct s_140daed80_1 *a2, uint64
                     v9 = 0;
                 } else {
                     r14 = VCALL(v2, 2)(v2, local_58);
-                    v9 = sub_144d9c160(r14, 1);
+                    v9 = ((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(r14, 1);
                     if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 3))(v2, local_58, v9, r14)   == 0) {
                         if (v9 == 0) {
                             v8 = 0;
@@ -103,7 +103,7 @@ int32_t sub_140daed80(struct s_140daed80_0 *a1, struct s_140daed80_1 *a2, uint64
                     v3 = 0;
                 } else {
                     if (a2->f0x0_32 == 0) {
-                        v11 = (struct s_140daed80_33 *)sub_144d9c160(24, 8);
+                        v11 = (struct s_140daed80_33 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(24, 8);
                         if (v11 == NULL) {
                             v3 = 0;
                             goto L_b28;
@@ -113,7 +113,7 @@ int32_t sub_140daed80(struct s_140daed80_0 *a1, struct s_140daed80_1 *a2, uint64
                         v11->f0x10_64 = 0;
                         v12 = (struct s_140daed80_34 *)&g_1462fe540;
                     } else {
-                        v11 = (struct s_140daed80_33 *)sub_144d9c160(8, 8);
+                        v11 = (struct s_140daed80_33 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(8, 8);
                         if (v11 == NULL) {
                             v3 = 0;
                             goto L_b28;

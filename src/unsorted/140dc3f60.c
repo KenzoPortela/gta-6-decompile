@@ -89,7 +89,7 @@ void *sub_140dc3fb0(uint32_t a1, struct s_140b4aad0_3 *a2, struct s_140dc3fb0_2 
     *(uint32_u *)&local_50[20] = 0x3fffff;
     *(uint8_t *)&local_50[15] = v4;
     *(uint8_t *)&local_50[12] = a4->f0x164_32 != 0x1ffff;
-    v10 = sub_14076ad10(a4, (uint8_t)v7);
+    v10 = ((int8_t (*)(FD_ANYARGS))sub_14076ad10)(a4, (uint8_t)v7);
     v11 = (void *)(*(uint64_u *)&g_14ab56e30 + 5440);
     *(uint8_t *)&local_50[18] = v10;
     sub_140ecece0(v11, local_50);

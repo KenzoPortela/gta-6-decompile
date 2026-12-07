@@ -31,7 +31,7 @@ uint64_t sub_1412640e0(struct s_1412640e0_0 *a1)
         a1->f0x20_32 = v1 & 0xfffffffd;
         if (((uint8_t)v1 & 4) != 0) {
             a1->f0x20_32 = v1 & 0xfffffff9;
-            sub_140718800(a1,   &xmm0);
+            ((void (*)(FD_ANYARGS))sub_140718800)(a1,   &xmm0);
         }
         v2 = (struct s_1412640e0_33 *)a1->f0x10_64;
         *(ptr_u *)(a1->f0x8_64 + 16) = v2;

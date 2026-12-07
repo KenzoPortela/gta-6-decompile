@@ -17,7 +17,7 @@ void sub_141616c90(uint32_t a1, uint32_t a2)
     *(uint32_u *)&local_c0[164] = a2;
     *(uint32_u *)&local_c0[16] = 610;
     if ((uint8_t)sub_1423d3240(a1, a2) != 0) {
-        v1 = *(ptr_u *)&g_14ab7f658;
+        v1 = ((struct class_1462b03e0 *)(*(ptr_u *)&g_14ab7f658));
         v1->vt->vf1(v1, local_c0, 0);
     }
     ((struct class_146209880 *)((struct class_146209880 *)local_c0))->dtor();

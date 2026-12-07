@@ -26,8 +26,8 @@ void sub_14110e690(struct class_1466784a0 *a1, struct s_14110e690_1 *a2, uint64_
     v4 = a2->f0x8_32;
     *(uint64_u *)local_48 = a2->f0x0_64;
     *(uint32_u *)&local_48[8] = v4;
-    ((struct class_146676330 *)(v3))->ctor(a1, local_48, a3, a4);
-    sub_144ea3190(v3, v2);
+    ((struct class_146676330 *)(v3))->ctor(a1, ((struct s_140004ce0_1 *)(local_48)), a3, a4);
+    sub_144ea3190(((struct class_146675d60 *)(v3)), v2);
     ((struct class_1466759e0 *)(v3))->sub_1404f4cb0(v1); return;
 }
 
@@ -40,7 +40,7 @@ struct class_146676330 *class_146676330::ctor(struct class_1466784a0 *a2, struct
 
     v1 = a5;
     ((struct class_1466759e0 *)((struct class_1466759e0 *)self))->ctor(0);
-    self->vt = (void *)&g_146676330;
+    self->vt = ((struct class_146676330_vtbl *)((void *)&g_146676330));
     self->f0x40_64 = (uint64_t)a2;
     self->f0x48_64 = a4;
     *(uint128_u *)&self->f0x50_32 = 0;
@@ -53,7 +53,7 @@ struct class_146676330 *class_146676330::ctor(struct class_1466784a0 *a2, struct
     v4 = (uint64_t)v2 << 2;
     v5 = 0;
     for (;;) {
-        v6 = *(uint32_u *)(v3 + v5);
+        v6 = *(uint32_u *)(((char *)(v3)) + v5);
         v7 = self->f0x54_32;
         if (v7 != self->f0x50_32) {
             v8 = v7;
@@ -63,7 +63,7 @@ struct class_146676330 *class_146676330::ctor(struct class_1466784a0 *a2, struct
             v9 = (void *)sub_144d9c140(4, (uint64_t)v10 << 2);
             v11 = self->f0x54_32;
             if (v11 != 0) {
-                memcpy(v9, self->f0x58_64, (uint64_t)v11 << 2);
+                memcpy(v9, ((void *)(self->f0x58_64)), (uint64_t)v11 << 2);
             }
             v12 = self->f0x58_64;
             if (v12 != 0) {
@@ -75,7 +75,7 @@ struct class_146676330 *class_146676330::ctor(struct class_1466784a0 *a2, struct
         }
         v5 = v5 + 4;
         self->f0x54_32 = v8 + 1;
-        *(uint32_u *)(v9 + ((uint64_t)(uint32_t)v8 << 2)) = v6;
+        *(uint32_u *)(((char *)(v9)) + ((uint64_t)(uint32_t)v8 << 2)) = v6;
         if (v4 == v5) break;
     }
     return self;

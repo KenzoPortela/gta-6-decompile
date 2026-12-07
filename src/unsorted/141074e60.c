@@ -101,7 +101,7 @@ void sub_141074fc0(struct s_141074fc0_0 *a1, struct s_140dd2cf0_0 *a2)
     v1 = a1->f0x12_8;
     v2 = (rax & 0xffffffffffffff00) | v1;
     if ((v1 & 0xfe) == 6) {
-        sub_140dd2cf0(a2, v2,   &v3);
+        ((void (*)(FD_ANYARGS))sub_140dd2cf0)(a2, v2,   &v3);
         v2 = (v3 & 0xffffffffffffff00) | a1->f0x12_8;
     }
     if ((uint8_t)v2 == 5) {

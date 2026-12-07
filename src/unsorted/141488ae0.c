@@ -33,7 +33,7 @@ void sub_141488ae0(struct s_141488ae0_0 *a1)
         v4 = (void *)a1->f0xd8_64;
         v5 = (struct s_141488ae0_32 *)a1->f0xd0_64;
         v6 = sub_141488c40(v5, v4, *(uint32_u *)((void *)a1 + ((int64_t)(int32_t)(v3 != 15 ? v3 + 1 : 0) << 4) + 1808));
-        sub_141488c90(v5, v4, (uint32_t)v6,   &v7);
+        ((double (*)(FD_ANYARGS))sub_141488c90)(v5, v4, (uint32_t)v6,   &v7);
         a1->f0x848_64 = v7;
         v2 = v6;
     } else {
@@ -54,7 +54,7 @@ L_b4:
         v12 = v10;
     }
     if ((int32_t)v12 < (int32_t)v11) {
-        sub_141488c90(v9, a1->f0xd8_64, v12,   &v13);
+        ((double (*)(FD_ANYARGS))sub_141488c90)(v9, a1->f0xd8_64, v12,   &v13);
         if (60.0 > as_f64((uint64_t)v13) - a1->f0x848_f64) {
             sub_141488d00(a1, v12); return;
         }

@@ -13,7 +13,7 @@ uint64_t sub_140dbff00(struct class_146480a10 *a1)
     uint64_t v1;
     void *v2, *v3, *v4, *v5, *v6, *v7;
 
-    v1 = sub_140558e80(a1->f0x58_64);
+    v1 = sub_140558e80(((struct s_14049f7d0_32 *)(a1->f0x58_64)));
     v2 = (void *)a1->f0x78_64;
     if (v2 != NULL) {
         v1 = VCALL(v2, 6)(v2);
@@ -50,7 +50,7 @@ int32_t class_146481d30::vf6()
     struct s_140dbffb0_32 *v1;
 
     v1 = (struct s_140dbffb0_32 *)this->f0x98_64;
-    sub_140828ac0(this, v1->f0x8c_32, v1->f0x90_64);
+    sub_140828ac0(this, v1->f0x8c_32, ((void *)(v1->f0x90_64)));
     return ((struct class_146480a10 *)((struct class_146480a10 *)this))->vf6();
 }
 

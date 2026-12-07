@@ -31,7 +31,7 @@ void *sub_141223540(uint32_t a1, uint8_t a2)
             v3 = (struct s_14094c670_0 *)v1->f0x1f38_64;
             if (v3 != NULL) {
                 sub_14094c670(v3);
-                sub_144d9c130(v3, 216);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v3, 216);
             }
         }
         v1->f0x1f38_64 = (uint64_t)v2;

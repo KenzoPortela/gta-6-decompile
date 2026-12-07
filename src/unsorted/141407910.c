@@ -132,7 +132,7 @@ int32_t sub_141407970(struct s_141407970_0 *a1, struct s_141407970_1 *a2, struct
     *(uint128_t *)local_de8 = v_fmuladd32x4(u128(0x3f800000, 0x0), v_shuffle32x4((uint128_t)v10, (uint128_t)v10, 0, 0, 0, 0), v1);
     local_df8 = v_shuffle32x4(v21, v21, 0, 0, 0, 0);
     *(uint128_t *)&local_de8[16] = v_fmuladd32x4(u128(0x80000000bf800000, 0x8000000080000000), v_shuffle32x4((uint128_t)v11, (uint128_t)v11, 0, 0, 0, 0), v1);
-    sub_1453159b0(v22, local_de8, &local_df8, 0);
+    ((void (*)(FD_ANYARGS))sub_1453159b0)(v22, local_de8, &local_df8, 0);
     sub_141407d00(a1, local_8d8, a3, 0x80044192184);
     v23 = sub_1400d0610(local_8d8, v12);
     *(uint64_u *)&local_2a8[48] = 128;

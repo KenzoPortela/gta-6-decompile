@@ -13,8 +13,8 @@ struct class_146675ad0 *class_146675ad0::ctor(uint32_t a2, struct s_1400189b0_35
     struct s_1413a1e70_2 *v2;
 
     ((struct class_146204a50 *)((struct class_146204a50 *)this))->ctor_2(2, a2, 1);
-    this->vt = (void *)&g_146675ad0;
-    *(uint128_u *)((void *)this + 40) = 0;
+    this->vt = ((struct class_146675ad0_vtbl *)((void *)&g_146675ad0));
+    *(uint128_u *)(((char *)((void *)this)) + 40) = 0;
     this->f0x38_64 = 0;
     if (a3 == NULL) {
         return this;

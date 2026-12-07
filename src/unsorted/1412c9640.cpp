@@ -22,7 +22,7 @@ uint64_t class_1463cd210::vf10(uint64_t a2, void *a3, void *a4, uint32_t a5, uin
     this->f0x1617_8 = v1;
     this->f0x161c_8 = v2;
     v5 = (uint64_t)(uint32_t)(~(v3 >> 31) & v3) << 2;
-    v6 = (void *)this + 16;
+    v6 = ((struct s_1412c9640_32 *)(((char *)((void *)this)) + 16));
     v7 = 0;
     for (;;) {
         sub_1453b9a60(v6);
@@ -30,10 +30,10 @@ uint64_t class_1463cd210::vf10(uint64_t a2, void *a3, void *a4, uint32_t a5, uin
             v8 = this->f0x15f0_32 - 1;
             break;
         }
-        v9 = a3 + (v7 << 2);
+        v9 = ((char *)(a3)) + (v7 << 2);
         *(uint128_t *)v6 = *(uint128_t *)v9;
-        *(uint128_t *)((void *)v6 + 16) = *(uint128_t *)v9;
-        v6->f0x5c_32 = *(uint32_u *)(a4 + v7);
+        *(uint128_t *)(((char *)((void *)v6)) + 16) = *(uint128_t *)v9;
+        v6->f0x5c_32 = *(uint32_u *)(((char *)(a4)) + v7);
         v6->f0x9e_8 = v6->f0x9e_8 | 1;
         v10 = this->f0x15f0_32;
         this->f0x15f0_32 = v10 + 1;
@@ -41,11 +41,11 @@ uint64_t class_1463cd210::vf10(uint64_t a2, void *a3, void *a4, uint32_t a5, uin
             v8 = v10;
             break;
         }
-        v6 = (void *)v6 + 160;
+        v6 = ((struct s_1412c9640_32 *)(((char *)((void *)v6)) + 160));
         v7 = v7 + 4;
     }
     v11 = v8 < v4 ? v8 : v4;
-    sub_144ed2800(this, (uint16_t)(~(v11 >> 31) & v11));
+    sub_144ed2800(((struct class_1463cd390 *)(this)), (uint16_t)(~(v11 >> 31) & v11));
     this->f0x15f8_32 = this->f0x15f0_32;
     return this->vt->vf22__purecall(this, a2, 0);
 }

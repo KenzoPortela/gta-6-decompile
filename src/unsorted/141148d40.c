@@ -22,6 +22,6 @@ void sub_141148d40(struct s_141148d40_0 *a1)
     if (*(uint64_u *)v3 == 0) {
         return;
     }
-    sub_141148da0(a1,   &v4);
+    ((void (*)(FD_ANYARGS))sub_141148da0)(a1,   &v4);
     sub_14042fa70(*(uint64_u *)v3, 0xa27f482b, v4); return;
 }

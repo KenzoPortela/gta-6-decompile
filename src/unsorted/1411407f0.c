@@ -11,7 +11,7 @@ void sub_1411407f0(uint32_t a1, void *a2)
 
     local_210 = 0;
     sub_141140830(&local_210, "vehicle_instruments_%d", a1);
-    sub_144fc2180(8, &local_210,   &v1);
+    ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(8, &local_210,   &v1);
     *(uint32_u *)a2 = v1;
     return;
 }

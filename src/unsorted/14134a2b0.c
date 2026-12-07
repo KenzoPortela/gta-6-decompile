@@ -112,7 +112,7 @@ int32_t sub_14134a2d0(struct s_14134a2d0_0 *a1)
     if ((uint8_t)sub_1400ea540(v9, 0) != 0) {
         return 0;
     }
-    v10 = (uint8_t)sub_144e71070(v5, 0);
+    v10 = (uint8_t)((int8_t (*)(FD_ANYARGS))sub_144e71070)(v5, 0);
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();
     }

@@ -170,7 +170,7 @@ L_b34:
     }
     v15 = sub_14526f780(v7->f0x9c_32);
     if (v15 != 0) {
-        sub_140876f40(sub_145451dc0(v15), (void *)v1 + 48, 0, 0);
+        ((uint64_t (*)(FD_ANYARGS))sub_140876f40)(sub_145451dc0(v15), (void *)v1 + 48, 0, 0);
         v7 = (struct s_141511c00_35 *)v1->f0x0_64;
         if (v7 == NULL) {
             return;

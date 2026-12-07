@@ -337,5 +337,5 @@ uint64_t sub_141258ae0(struct s_141258ae0_0 *a1)
     sub_1404addf0(*(uint64_u *)v2);
     sub_1435984b0();
     sub_14200f610(__noarg, __noarg);
-    return sub_14249d1a0(v3, 0x2f3633ca);
+    return ((uint64_t (*)(FD_ANYARGS))sub_14249d1a0)(v3, 0x2f3633ca);
 }

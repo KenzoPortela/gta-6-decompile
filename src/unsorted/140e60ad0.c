@@ -57,13 +57,13 @@ void sub_140e60ad0(struct s_140e60ad0_0 *a1, struct s_140e60ad0_1 *a2)
     v5 = (struct s_140e60ad0_32 *)a1->f0x828_64;
     if (v5 != NULL) {
         sub_144d9c180(v5);
-        sub_144d9c130(v5, 24);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v5, 24);
     }
     a1->f0x828_64 = a1->f0x2480_64;
     v6 = (struct s_140e60ad0_33 *)a1->f0x830_64;
     if (v6 != NULL) {
         sub_140003c00(v6);
-        sub_144d9c130(v6, 24);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v6, 24);
     }
     v7 = (void *)a1 + 2128;
     a1->f0x830_64 = a1->f0x2488_64;

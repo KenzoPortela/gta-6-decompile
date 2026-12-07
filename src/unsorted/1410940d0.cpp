@@ -11,5 +11,5 @@ struct class_14639c870 *class_14639c870::vf57(uint64_t a2)
     if (v1 == NULL) {
         return this;
     }
-    return VCALL(v1, 57)(v1, (uint8_t)a2 & this->f0x21_8);
+    return ((struct class_14639c870 *)(VCALL(v1, 57)(v1, (uint8_t)a2 & this->f0x21_8)));
 }

@@ -24,7 +24,7 @@ void sub_1412d1670(struct s_1412d1670_0 *a1)
     v2 = *(uint32_u *)&g_14a15e2c0;
     v3 = (void *)(a1->f0x8_64 & 0xfffffffffffffff0);
     a1->f0xe88_32 = v2;
-    sub_1412d16b0(v3, (void *)a1 + 3720, (uint8_t)v2); return;
+    ((void (*)(FD_ANYARGS))sub_1412d16b0)(v3, (void *)a1 + 3720, (uint8_t)v2); return;
 }
 
 void sub_1412d16b0(struct s_1412d16b0_0 *a1, struct s_1412d16b0_1 *a2)

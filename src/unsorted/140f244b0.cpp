@@ -13,7 +13,7 @@ int8_t class_1465cf120::vf5()
     struct s_140f244b0_32 *v1, *v2;
     struct s_140f244b0_33 *v3;
 
-    v1 = (struct s_140f244b0_32 *)sub_144db7a60(this->f0x10_64);
+    v1 = (struct s_140f244b0_32 *)sub_144db7a60(((struct s_140214df0_32 *)(this->f0x10_64)));
     if (v1 == NULL) {
         return v1 != NULL;
     }
@@ -30,8 +30,8 @@ int8_t class_1465cf120::vf5()
     if (v3->f0x487_8 != 0 || v3->f0x488_8 != 0 || v3->f0x489_8 != 0) {
         return v1 != NULL;
     }
-    sub_140f24540(this, v1, v3, 0);
-    sub_140f24870(this, v3, this->f0xcd_8, 1);
+    sub_140f24540(this, v1, ((struct s_1404ea0d0_0 *)(v3)), 0);
+    sub_140f24870(this, ((struct s_14031ff90_0 *)(v3)), this->f0xcd_8, 1);
     this->f0xcd_8 = 0;
     return v1 != NULL;
 }

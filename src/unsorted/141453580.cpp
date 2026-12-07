@@ -10,5 +10,5 @@ uint64_t class_14630a240::vf5()
 
 uint64_t sub_141453590(uint64_t a1)
 {
-    return sub_1417ca6d0(a1, 0);
+    return ((uint64_t)(sub_1417ca6d0(a1, 0)));
 }

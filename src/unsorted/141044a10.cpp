@@ -16,8 +16,8 @@ uint64_t class_1463445a0::vf163()
     }
     v1 = (void *)sub_144f3a100(v1, 0, 0);
     if (v1 != NULL) {
-        v1 = *(ptr_u *)(v1 + 40);
-        if (v1 != NULL && *(uint32_u *)(v1 + 4) == 8) {
+        v1 = *(ptr_u *)(((char *)(v1)) + 40);
+        if (v1 != NULL && *(uint32_u *)(((char *)(v1)) + 4) == 8) {
             return sub_141044a60(this);
         }
     }

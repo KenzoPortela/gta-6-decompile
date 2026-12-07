@@ -312,7 +312,7 @@ void sub_140fb1740(struct s_140fb1740_0 *a1, uint8_t a2, uint128_t a3, float a4,
         } else {
             local_68 = *(uint128_t *)(v4 + 112);
             sub_144dc3790(&local_68, local_58);
-            sub_140fb1cd0(local_58, &local_6c,   &v7);
+            ((void (*)(FD_ANYARGS))sub_140fb1cd0)(local_58, &local_6c,   &v7);
             if (as_f32((uint32_t)v7) > 0.001f) {
                 a1->f0xb0_8 = a1->f0xb0_8 | 8;
                 v8 = local_6c;

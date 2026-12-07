@@ -12,5 +12,5 @@ uint64_t sub_141157e90(uint64_t a1)
     if (v1 == NULL) {
         return   (uint64_t)v1;
     }
-    return sub_140271460(v1, 1);
+    return ((uint64_t (*)(FD_ANYARGS))sub_140271460)(v1, 1);
 }

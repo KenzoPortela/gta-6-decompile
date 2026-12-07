@@ -78,7 +78,7 @@ int32_t sub_1414a04d0(struct s_1414a04d0_0 *a1, struct s_1414a04d0_1 *a2, uint32
                                     continue_b32:
                                         if (v11 == 0) goto L_b35;
                                     }
-                                    sub_14151ff40(v13, 255,   &v17);
+                                    ((struct s_14151ff40_16 * (*)(FD_ANYARGS))sub_14151ff40)(v13, 255,   &v17);
                                     sub_143080140(a1, v17);
                                 }
                             }

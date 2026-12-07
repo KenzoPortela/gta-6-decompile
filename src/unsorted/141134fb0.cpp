@@ -32,20 +32,20 @@ uint64_t sub_141134fc0(uint32_t a1, uint32_t a2)
     v5 = a2 >> 7;
     for (;;) {
         v6 = v5 & v3;
-        v7 = (void *)v1 + (uint64_t)v6 * 1552;
+        v7 = ((char *)((void *)v1)) + (uint64_t)v6 * 1552;
         v8 = *(uint128_t *)v7;
         v9 = movemask8x16(v_eq8x16(v8, v_shuffle8x16(v4, v4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
         if (v9 != 0) {
-            v10 = v7 + 16;
+            v10 = ((char *)(v7)) + 16;
             v11 = (uint16_t)v9;
             do {
                 v12 = ctz32(v11);
-                if (*(uint32_u *)(v10 + v12 * 96) != a2) goto continue_141135036;
+                if (*(uint32_u *)(((char *)(v10)) + v12 * 96) != a2) goto continue_141135036;
                 v13 = (v6 << 4) | v12;
                 if (v13 == -1) {
                     return (uint64_t)v1;
                 }
-                return sub_14138cbe0((void *)v1 + (uint64_t)(v13 >> 4) * 1552 + (v12 & 0xf) * 96 + 40);
+                return sub_14138cbe0(((struct s_140003fc0_0 *)(((char *)((void *)v1)) + (uint64_t)(v13 >> 4) * 1552 + (v12 & 0xf) * 96 + 40)));
             continue_141135036:
                 v14 = (v11 - 1) & v11;
                 v11 = v14;

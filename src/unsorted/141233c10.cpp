@@ -7,7 +7,7 @@
 
 void class_14630a0c0::vf5(uint64_t a2)
 {
-    sub_141233c30(*(uint64_u *)&g_14a4bbff8, (a2 & 0xffffffffffffff00) | this->f0x10_8); return;
+    sub_141233c30(((void *)(*(uint64_u *)&g_14a4bbff8)), (a2 & 0xffffffffffffff00) | this->f0x10_8); return;
 }
 
 void sub_141233c30(void *a1, uint32_t a2)

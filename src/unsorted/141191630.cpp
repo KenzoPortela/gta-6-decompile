@@ -27,7 +27,7 @@ int8_t class_1465308d0::vf4(struct s_141191630_1 *a2)
                 }
                 break;
             continue_141191660:
-                v5 = v5 + 4;
+                v5 = ((char *)(v5)) + 4;
                 v6 = v6 - 4;
             } while (v6 != 0);
         }
@@ -48,7 +48,7 @@ int8_t class_1465308d0::vf4(struct s_141191630_1 *a2)
         if (v12 == 4) {
             return 0;
         }
-        v11 = v11 + 4;
+        v11 = ((char *)(v11)) + 4;
         v12 = v12 - 4;
     }
     if ((uint32_t)(~((uint64_t)v11 - (uint64_t)v10) >> 2) != 0) {

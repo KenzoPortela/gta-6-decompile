@@ -38,19 +38,19 @@ uint64_t sub_140d55720(struct s_140d55720_0 *a1, uint32_t a2, uint32_t a3)
     v2 = as_f32((uint32_t)sub_140d55d90((void *)v1 + 24, local_70));
     a1->f0x8_f32 = v2;
     a1->f0xc_32 = (uint32_t)sub_140d55d50(v1->f0x20_32, v1->f0x24_32, local_70);
-    sub_140d55ce0(*(uint32_u *)&g_14a1e8480, *(uint32_u *)&g_14a1e8484,   &v3);
+    ((uint64_t (*)(FD_ANYARGS))sub_140d55ce0)(*(uint32_u *)&g_14a1e8480, *(uint32_u *)&g_14a1e8484,   &v3);
     a1->f0x24_8 = (a1->f0x24_8 & 0xfd) | ((v2 > as_f32((uint32_t)v3)) << 1);
     v4 = a1->f0x8_f32;
-    sub_140d55ce0(*(uint32_u *)&g_14a1e8478, *(uint32_u *)&g_14a1e847c,   &v5);
+    ((uint64_t (*)(FD_ANYARGS))sub_140d55ce0)(*(uint32_u *)&g_14a1e8478, *(uint32_u *)&g_14a1e847c,   &v5);
     a1->f0x24_8 = (a1->f0x24_8 & 0xfe) | (v4 > as_f32((uint32_t)v5));
     v6 = a1->f0x8_f32;
-    sub_140d55ce0(*(uint32_u *)&g_14a1e84ac, *(uint32_u *)&g_14a1e84b0,   &v7);
+    ((uint64_t (*)(FD_ANYARGS))sub_140d55ce0)(*(uint32_u *)&g_14a1e84ac, *(uint32_u *)&g_14a1e84b0,   &v7);
     a1->f0x24_8 = (a1->f0x24_8 & 0xfb) | ((v6 > as_f32((uint32_t)v7)) << 2);
     v8 = a1->f0x8_f32;
-    sub_140d55ce0(*(uint32_u *)&g_14a1e84c4, *(uint32_u *)&g_14a1e84c8,   &v9);
+    ((uint64_t (*)(FD_ANYARGS))sub_140d55ce0)(*(uint32_u *)&g_14a1e84c4, *(uint32_u *)&g_14a1e84c8,   &v9);
     a1->f0x24_8 = (a1->f0x24_8 & 0xf7) | ((v8 > as_f32((uint32_t)v9)) << 3);
     v10 = a1->f0x8_f32;
-    v11 = sub_140d55ce0(*(uint32_u *)&g_14a1e84dc, *(uint32_u *)&g_14a1e84e0,   &v12);
+    v11 = ((uint64_t (*)(FD_ANYARGS))sub_140d55ce0)(*(uint32_u *)&g_14a1e84dc, *(uint32_u *)&g_14a1e84e0,   &v12);
     v13 = (v10 > as_f32((uint32_t)v12)) << 4;
     a1->f0x24_8 = (a1->f0x24_8 & 0xef) | v13;
     v14 = v1->f0x228_16;
@@ -239,7 +239,7 @@ uint64_t sub_140d55ce0(uint128_t a1, uint128_t a2)
     v2 = (uint64_t)(uint32_t)v1 * 0x5cdcfaa7 + (v1 >> 32);
     *(uint64_u *)&g_146df5b88 = v2;
     sub_144e523e0(local_30, (uint32_t)v2 & 0x7fff);
-    sub_140d55d50(a1, a2, local_30,   &v3);
+    ((float (*)(FD_ANYARGS))sub_140d55d50)(a1, a2, local_30,   &v3);
     return v3;
 }
 

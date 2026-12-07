@@ -79,7 +79,7 @@ void sub_140cfd9f0(void)
     v10 = *(uint32_u *)&g_148fcfb80;
     v11 = v_shuffle32x4(v10, v10, 0, 0, 0, 0);
     *(uint128_t *)&local_2f8[256] = insert128(v_fsub32x4(v1, v11), (uint64_t)v_fadd32x4(v11, v1), 64, 64);
-    *(uint32_u *)&local_2f8[24] = *(uint32_u *)sub_140cfe140((uint8_t)v6);
+    *(uint32_u *)&local_2f8[24] = *(uint32_u *)((void * (*)(FD_ANYARGS))sub_140cfe140)((uint8_t)v6);
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();
     }

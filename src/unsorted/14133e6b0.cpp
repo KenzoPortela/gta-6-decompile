@@ -32,7 +32,7 @@ void class_14671af50::sub_14133e6b0()
             v8 = (void *)sub_144d9c140(8, (uint64_t)v9 << 3);
             v10 = this->f0x24_32;
             if (v10 != 0) {
-                memcpy(v8, this->f0x28_64, (uint64_t)v10 << 3);
+                memcpy(v8, ((void *)(this->f0x28_64)), (uint64_t)v10 << 3);
             }
             v11 = this->f0x28_64;
             if (v11 != 0) {
@@ -44,7 +44,7 @@ void class_14671af50::sub_14133e6b0()
         }
         v3 = v3 + 1;
         this->f0x24_32 = v7 + 1;
-        *(ptr_u *)(v8 + ((uint64_t)(uint32_t)v7 << 3)) = v5;
+        *(ptr_u *)(((char *)(v8)) + ((uint64_t)(uint32_t)v7 << 3)) = v5;
         v1 = (struct s_14133e6b0_32 *)this->f0x8_64;
         v2 = v2 + 32;
     } while (v3 < v1->f0x10_16);

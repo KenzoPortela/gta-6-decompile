@@ -196,7 +196,7 @@ void sub_1412b96b0(struct s_1412b96b0_0 *a1, uint32_t a2)
     v8 = (int8_t)v3 < 0 ? (uint32_t)v7 : 1;
     *(uint32_u *)&local_78[64] = v8;
     *(uint128_u *)&local_78[68] = *(uint128_u *)((void *)a1 + 12);
-    sub_1412b9800(local_78, v2 * a2 + v1, v7, v8);
+    ((void (*)(FD_ANYARGS))sub_1412b9800)(local_78, v2 * a2 + v1, v7, v8);
     return;
 }
 

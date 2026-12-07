@@ -46,7 +46,7 @@ uint64_t sub_140e79ba0(struct s_140e79ba0_0 *a1)
     if ((uint8_t)v2 != 0) {
         sub_140091b50(local_c0);
         if ((uint8_t)sub_140468000(local_a8, local_a8) == 0) {
-            sub_1402675a0(&g_146c31b38, 4, __noarg, 2048, 0xd066aec2, 8, a1->f0x48_64);
+            ((uint64_t (*)(FD_ANYARGS))sub_1402675a0)(&g_146c31b38, 4, __noarg, 2048, 0xd066aec2, 8, a1->f0x48_64);
             v2 = sub_1457d1ec0(&g_146c31b38, 1, 2048, 0xa0bb4e0b);
         } else {
             v3 = 0;

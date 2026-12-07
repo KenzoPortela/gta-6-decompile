@@ -890,7 +890,7 @@ void sub_141528eb0(struct s_141528eb0_0 *a1)
     v10 = v8 != 0;
     if (!v10 && (uint8_t)v9 != 0) {
         v11 = (struct s_141528eb0_35 *)sub_144d9f7c0(v2->f0x9c_32);
-        sub_1410af1d0(v2, 0,   &v12);
+        ((uint64_t (*)(FD_ANYARGS))sub_1410af1d0)(v2, 0,   &v12);
         if (!(0.101f > as_f32((uint32_t)v12))) {
             if (v11 == NULL) goto L_141528fd8;
             if (!(v11->f0x1630_f32 > 0.75f)) goto L_141528fd8;

@@ -20,7 +20,7 @@ void class_146639ab0::sub_1413e04a0(void *a2)
         if (this->f0x3f0_64 < 424) {
             v1 = (struct class_14663bde0 *)this->f0x1e0_64;
             if (v1 == NULL) {
-                v1 = *(ptr_u *)&g_14abcc310;
+                v1 = ((struct class_14663bde0 *)(*(ptr_u *)&g_14abcc310));
             }
             v2 = (struct class_1466399a0 *)v1->vt->vf9__purecall(v1, 424, 8, 0);
         } else {
@@ -42,11 +42,11 @@ void class_146639ab0::sub_1413e04a0(void *a2)
 struct class_1466399a0 *class_1466399a0::ctor(struct class_146639ab0 *a2, double a3)
 {
     struct class_1466399a0 *self = this;
-    self->vt = (void *)&g_14663bf00;
+    self->vt = ((struct class_1466399a0_vtbl *)((void *)&g_14663bf00));
     self->f0x8_64 = (uint64_t)a2;
     self->f0x10_8 = 0;
-    sub_140a07ae0((void *)self + 32);
-    self->vt = (void *)&g_1466399a0;
+    sub_140a07ae0(((struct s_140a07ae0_0 *)(((char *)((void *)self)) + 32)));
+    self->vt = ((struct class_1466399a0_vtbl *)((void *)&g_1466399a0));
     self->f0x18_64 = (uint64_t)&g_146639a20;
     self->f0x30_32 = 0;
     self->f0x38_64 = as_u64(a3);

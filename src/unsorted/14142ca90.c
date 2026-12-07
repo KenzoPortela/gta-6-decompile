@@ -151,7 +151,7 @@ void sub_14142cd80(struct s_14142cd80_0 *a1, void *a2, uint16_t a3, void *a4, ui
             v14 = (struct s_14142cd80_35 *)sub_144edcb10(a4);
             v15 = v14->f0x10_32;
             local_58 = *(uint128_t *)v14;
-            sub_144edcc50(&local_58, v15, 1,   &v16);
+            ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_58, v15, 1,   &v16);
             v1->f0x0_32 = (uint32_t)as_u128(sinf(v16)) ^ 0x80000000;
             v1->f0x4_32 = (uint32_t)as_u128(cosf(v16));
             v1->f0x8_32 = 0;

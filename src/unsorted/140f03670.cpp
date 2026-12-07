@@ -18,8 +18,8 @@ void sub_140f03670(struct s_140f03670_0 *a1, uint64_t a2, struct s_140f03670_2 *
         v2 = (void *)a1->f0x10_64;
         v3 = ((uint64_t)v1 << 4) + (uint64_t)v2;
         do {
-            ((fn_t)*(uint64_u *)(v2 + 8))(*(uint64_u *)v2, a3);
-            v2 = v2 + 16;
+            ((fn_t)*(uint64_u *)(((char *)(v2)) + 8))(*(uint64_u *)v2, a3);
+            v2 = ((char *)(v2)) + 16;
         } while ((uint64_t)v2 != v3);
     }
     return;
@@ -27,5 +27,5 @@ void sub_140f03670(struct s_140f03670_0 *a1, uint64_t a2, struct s_140f03670_2 *
 
 void class_14651ef90::vf1()
 {
-    sub_14364dfd0(this); return;
+    sub_14364dfd0(((struct s_14012e780_1 *)(this))); return;
 }

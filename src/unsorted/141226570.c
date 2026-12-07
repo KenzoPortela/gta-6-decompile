@@ -23,7 +23,7 @@ int32_t sub_141226570(struct s_141226570_0 *a1)
     struct s_141226600_0 *v5;
 
     v1 = (struct s_140ea5930_1 *)sub_1451c4110(a1, 1);
-    sub_140ea5930(sub_1451c4110(a1, 0), v1,   &v2);
+    ((void (*)(FD_ANYARGS))sub_140ea5930)(sub_1451c4110(a1, 0), v1,   &v2);
     if ((uint8_t)v2 == 0) {
         return 0;
     }

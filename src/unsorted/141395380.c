@@ -43,7 +43,7 @@ uint64_t sub_1413953c0(struct s_1413953c0_0 *a1)
             VCALL(v2, 4)(v2);
         }
     }
-    sub_144ed0ab0(*(uint32_u *)(a1->f0x48_64 + 40),   &v3);
+    ((__regs_t (*)(FD_ANYARGS))sub_144ed0ab0)(*(uint32_u *)(a1->f0x48_64 + 40),   &v3);
     a1->f0x6c_32 = v3;
     a1->f0x60_32 = 0;
     return sub_140309c90(a1);

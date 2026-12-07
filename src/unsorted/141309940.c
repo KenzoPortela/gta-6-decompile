@@ -107,7 +107,7 @@ void sub_141309960(uint64_t a1, uint8_t a2, uint32_t a3)
     v10->f0xa8_8 = a2;
     if ((a2 & 1) != 0) {
         v16 = ((uint64_t)v10 - v7) / v8;
-        if ((uint8_t)sub_141309bc0(v16, __noarg)   != 0) {
+        if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_141309bc0)(v16, __noarg)   != 0) {
             sub_14130b5a0(local_c0, v10); return;
         }
     }
@@ -1288,7 +1288,7 @@ void sub_14130b5a0(struct s_14130b5a0_0 *a1, void *a2)
     *(ptr_u *)&local_60[24] = a2;
     v2 = ((uint64_t)a2 - v1->f0x0_64) / v1->f0x8_32;
     *(uint64_u *)&local_60[8] = v2;
-    if ((uint8_t)sub_141309bc0((uint32_t)v2, __noarg)   == 0) {
+    if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_141309bc0)((uint32_t)v2, __noarg)   == 0) {
         return;
     }
     v3 = a1->f0x0_32;

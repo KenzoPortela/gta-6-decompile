@@ -100,7 +100,7 @@ void sub_1413f53e0(struct s_1413f53e0_0 *a1, struct s_1413f53e0_1 *a2)
                 v37 = a1->f0x158_8;
                 v38 = (v37 & 0xdf) | (uint8_t)((uint8_t)v36 != 0 ? 32 : (uint32_t)(v37 & 0x20));
                 a1->f0x158_8 = v38;
-                v39 = sub_14509f460(insert128(xmm0, *(uint16_u *)(v8->f0x10_64 + 56), 0, 16),   &xmm0);
+                v39 = ((int8_t (*)(FD_ANYARGS))sub_14509f460)(insert128(xmm0, *(uint16_u *)(v8->f0x10_64 + 56), 0, 16),   &xmm0);
                 v40 = (uint8_t)v39 != 0 ? 4 : (uint32_t)(v37 & 4);
                 v41 = (v38 & 0xfb) | (uint8_t)v40;
                 a1->f0x158_8 = v41;

@@ -97,7 +97,7 @@ void sub_140fc53b0(struct s_140fc53b0_0 *a1)
     }
     local_58 = *(uint128_t *)((void *)a1 + 112);
     sub_144dc3790(&local_58, local_48);
-    sub_144ea5f40(local_48,   &v2);
+    ((uint64_t (*)(FD_ANYARGS))sub_144ea5f40)(local_48,   &v2);
     if (!(100.0f > as_f32((uint32_t)v2))) {
         return;
     }

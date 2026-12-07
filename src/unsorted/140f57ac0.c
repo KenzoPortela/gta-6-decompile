@@ -88,7 +88,7 @@ int32_t sub_140f57ac0(struct s_140f57ac0_0 *a1, void *a2, void *a3)
                         if ((uint8_t)sub_144f47310(a1->f0x9c_32, 1) != 0) {
                             v8 = 0;
                             v5 = 0;
-                        } else if ((uint8_t)sub_144fc0700(a1, 1)   != 0) {
+                        } else if ((uint8_t)((int32_t (*)(FD_ANYARGS))sub_144fc0700)(a1, 1)   != 0) {
                             v8 = 0;
                             v5 = 0;
                         } else {
@@ -216,7 +216,7 @@ L_b16:
     if (v30 != 0) {
         v31 = sub_1450e52e0(v30 + 16, 138);
         if ((uint32_t)v31 != 0) {
-            if ((uint32_t)sub_144dc06c0((uint32_t)v31, 138)   <= 499) {
+            if ((uint32_t)((int32_t (*)(FD_ANYARGS))sub_144dc06c0)((uint32_t)v31, 138)   <= 499) {
                 *(uint8_t *)a2 = 0;
             }
         }

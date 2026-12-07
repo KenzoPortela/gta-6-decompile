@@ -18,7 +18,7 @@ uint64_t sub_14102c860(struct s_14102c860_0 *a1, struct s_14102c860_1 *a2)
         sub_1406af1c0(a2->f0x30_64);
         sub_14102cdf0(a2);
     }
-    return sub_14102c8c0(a2->f0x30_64);
+    return ((uint64_t (*)(FD_ANYARGS))sub_14102c8c0)(a2->f0x30_64);
 }
 
 void sub_14102c8c0(struct s_14102c8c0_0 *a1)

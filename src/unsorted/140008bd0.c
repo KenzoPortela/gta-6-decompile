@@ -9,20 +9,9 @@ void *sub_140008bd0(struct s_140008bd0_0 *a1, int32_t a2)
     uint32_t v2, v4, v5;
     struct s_140008bd0_32 *v3;
 
-    if (a2 > 32) {
-        if (a2 == 33) {
-            v1 = a1->f0x58_32;
-        } else if (a2 == 34) {
-            v1 = a1->f0x64_32;
-        } else {
-            if (a2 != 36) {
-                return NULL;
-            }
-            v1 = a1->f0x70_32;
-        }
-    } else {
+    if (!(a2 > 32)) {
         v2 = a2 - 9;
-        if (v2 > 11) {
+        if (__builtin_expect(!!(v2 > 11), 0)) {
             return NULL;
         }
         switch ((uint64_t)v2) {
@@ -48,6 +37,17 @@ void *sub_140008bd0(struct s_140008bd0_0 *a1, int32_t a2)
             break;
         default:
             __unreachable();
+        }
+    } else {
+        if (__builtin_expect(!!(a2 == 33), 0)) {
+            v1 = a1->f0x58_32;
+        } else if (a2 == 34) {
+            v1 = a1->f0x64_32;
+        } else {
+            if (a2 != 36) {
+                return NULL;
+            }
+            v1 = a1->f0x70_32;
         }
     }
     if (v1 == 0x1ffff) {

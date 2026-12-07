@@ -17,7 +17,7 @@ int32_t class_146319b90::vf12(struct s_140dc1420_1 *a2, void *a3)
     uint16_t v10, v11;
     uint32_t v12, v13;
 
-    v1 = *(ptr_u *)a3;
+    v1 = ((struct s_140dc1420_32 *)(*(ptr_u *)a3));
     v2 = (struct s_140dc1420_33 *)a2->f0x0_64;
     v3 = this->f0xc_f32;
     v4 = (struct s_140dc1420_34 *)v2->f0x78_64;
@@ -44,7 +44,7 @@ int32_t class_146319b90::vf12(struct s_140dc1420_1 *a2, void *a3)
                 v4->f0x8_32 = 0x3f800000;
                 v4->f0x18_32 = v4->f0x18_32 + 1;
                 v1->f0xe_8 = 1;
-                sub_145717750(v2, (uint8_t)v13);
+                ((void (*)(FD_ANYARGS))sub_145717750)(v2, (uint8_t)v13);
                 return 2;
             }
             v14 = v4->f0x1d_8;

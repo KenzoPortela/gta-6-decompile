@@ -262,7 +262,7 @@ void sub_140dc6640(struct s_140dc6640_0 *a1, struct s_140493a30_0 *a2)
     if ((uint8_t)sub_140113ab0(a2, a1, 1) != 0) {
         v3 = (struct s_140dc6640_33 *)sub_141460980(a1->f0x9c_32);
         if (v3 != NULL) {
-            sub_144735950(a2,   &v4);
+            ((uint64_t (*)(FD_ANYARGS))sub_144735950)(a2,   &v4);
             if (!(1.501f > as_f32((uint32_t)v4))) {
                 sub_14195f600(v3->f0x14_32, 15, 0); return;
             }

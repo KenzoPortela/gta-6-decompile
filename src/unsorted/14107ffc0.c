@@ -352,12 +352,12 @@ __regs_t sub_1410804b0(struct s_1410804b0_0 *a1, struct s_1410804b0_1 *a2, uint3
         v22 = (struct s_1410804b0_32 *)a1->f0x10_64;
         if (v22->f0x3c_32 < v21) {
             if (v22->f0x38_32 < v21) {
-                sub_1457ef310((void *)v22 + 56, v21,   &v19,   &v20);
+                ((void (*)(FD_ANYARGS))sub_1457ef310)((void *)v22 + 56, v21,   &v19,   &v20);
             }
         }
         v22->f0x3c_32 = v21;
         if ((int32_t)v21 >= 1) {
-            memcpy(*(uint64_u *)(a1->f0x10_64 + 64), a2->f0x118_64, (uint64_t)v21 << 5,   &v19);
+            ((uint64_t (*)(FD_ANYARGS))memcpy)(*(uint64_u *)(a1->f0x10_64 + 64), a2->f0x118_64, (uint64_t)v21 << 5,   &v19);
             v20 = __clobbered_xmm0;
         }
     }

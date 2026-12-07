@@ -27,5 +27,5 @@ uint64_t sub_1412c5510(uint64_t a1, uint32_t a2)
 
 uint64_t sub_1412c5540(uint64_t a1)
 {
-    return sub_14006d3e0(*(uint64_u *)(sub_144e2a320(*(uint32_u *)((a1 & 0xfffffffffffffff0) + 156)) + 8));
+    return ((uint64_t (*)(FD_ANYARGS))sub_14006d3e0)(*(uint64_u *)(sub_144e2a320(*(uint32_u *)((a1 & 0xfffffffffffffff0) + 156)) + 8));
 }

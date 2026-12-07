@@ -16,7 +16,7 @@ uint64_t class_1463a0480::vf1(struct s_1415a0a00_1 *a2)
     v1 = (struct s_1415a0a00_32 *)a2->f0x8_64;
     v2 = a2->f0x18_32;
     v3 = (void *)v1->f0x38_64;
-    v4 = sub_1415a0a70(this->f0xa8_64, this->f0xb0_32, v3, v2);
+    v4 = sub_1415a0a70(((void *)(this->f0xa8_64)), this->f0xb0_32, v3, v2);
     if ((uint8_t)v4 != 0) {
         v5 = sub_142f657b0(v2);
         return sub_141c2c410(this, *(uint32_u *)(v3 != NULL ? (uint64_t)v3 + 8 : (uint64_t)&g_14671a1d0), v1->f0x18_64, (uint32_t)v5);
@@ -52,7 +52,7 @@ int8_t sub_1415a0a70(void *a1, uint32_t a2, void *a3, int32_t a4)
         return 0;
     }
     v2 = *(uint32_u *)v1;
-    v3 = *(ptr_u *)(a1 + ((uint64_t)(v2 % a2) << 3));
+    v3 = ((struct s_1415a0a70_32 *)(*(ptr_u *)(((char *)(a1)) + ((uint64_t)(v2 % a2) << 3))));
     v4 = 0;
     for (;;) {
         if (v3 == NULL) {

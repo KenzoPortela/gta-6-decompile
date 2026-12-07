@@ -60,7 +60,7 @@ struct s_1410f16d0_16 *sub_1410f16d0(struct s_1410f16d0_0 *a1, uint32_t a2, stru
     uint128_t v3;
 
     v1 = a5;
-    v2 = (struct s_1410f16d0_16 *)sub_140aa0b20(a1, 72, a1->f0x0_8,   &v3);
+    v2 = (struct s_1410f16d0_16 *)((uint64_t (*)(FD_ANYARGS))sub_140aa0b20)(a1, 72, a1->f0x0_8,   &v3);
     if (v2 != NULL) {
         *(uint128_u *)v2 = v_eq32x4(v3, v3);
         v2->f0x10_32 = 12;
@@ -103,7 +103,7 @@ void sub_1410f1740(void *a1, struct s_1410f1740_1 *a2, struct s_1410f1740_2 *a3,
             v6 = (uint32_t)v5 << 5;
             sub_1445e3460(v5 ? (uint64_t)v4 : (uint64_t)v1 + 120, *(uint64_u *)((void *)v1 + v6 + 48));
             sub_1410f1ca0(a2, (void *)v1 + 24, a3, v6);
-            v7 = sub_1410f1ca0(a2, (void *)v1 + 56, __noarg, __noarg);
+            v7 = ((uint64_t (*)(FD_ANYARGS))sub_1410f1ca0)(a2, (void *)v1 + 56, __noarg, __noarg);
             v8 = (struct s_1410f1740_35 *)v1->f0x0_64;
             v9 = v1->f0x8_64;
             if (((v9 != -1) & ((uint64_t)v8 != 0xffffffffffffffff)) != 1) {
@@ -144,7 +144,7 @@ void sub_1410f1740(void *a1, struct s_1410f1740_1 *a2, struct s_1410f1740_2 *a3,
                 if (v14 == 0) {
                     local_40 = (uint64_t)a2;
                     v15 = (void *)v1 + 64;
-                    xmm0 = sub_1410f1ca0(a2, v15, a3, a4);
+                    xmm0 = ((uint64_t (*)(FD_ANYARGS))sub_1410f1ca0)(a2, v15, a3, a4);
                     goto L_b91;
                 }
                 v16 = v1->f0x30_64 + 16;
@@ -247,7 +247,7 @@ void sub_1410f1740(void *a1, struct s_1410f1740_1 *a2, struct s_1410f1740_2 *a3,
             v33 = *(int32_u *)(g_14676ab80 + ((uint64_t)v32 << 2)) + (uint64_t)g_14676ab80;
             switch ((uint64_t)v32) {
             case 0:
-                xmm0 = sub_1445e6060(&local_40, v1);
+                xmm0 = ((uint64_t (*)(FD_ANYARGS))sub_1445e6060)(&local_40, v1);
                 goto L_b19;
             case 1:
                 sub_1410f1ca0(a2, (void *)v1 + 56, v33, a4);
@@ -255,38 +255,38 @@ void sub_1410f1740(void *a1, struct s_1410f1740_1 *a2, struct s_1410f1740_2 *a3,
                 break;
             case 2: case 8:
                 v35 = (void *)v1 + 40;
-                xmm0 = sub_1410f1ca0(a2, v35, v33, a4);
+                xmm0 = ((uint64_t (*)(FD_ANYARGS))sub_1410f1ca0)(a2, v35, v33, a4);
                 goto L_b19;
             case 3:
                 v36 = (void *)v1 + 64;
-                xmm0 = sub_1410f1ca0(a2, v36, v33, a4);
+                xmm0 = ((uint64_t (*)(FD_ANYARGS))sub_1410f1ca0)(a2, v36, v33, a4);
                 goto L_b91;
             case 4:
-                xmm0 = sub_1445e60f0(&local_40, v1);
+                xmm0 = ((uint64_t (*)(FD_ANYARGS))sub_1445e60f0)(&local_40, v1);
                 goto L_b19;
             case 5:
-                xmm0 = sub_1445e6140(&local_40, v1);
+                xmm0 = ((uint64_t (*)(FD_ANYARGS))sub_1445e6140)(&local_40, v1);
                 goto L_b19;
             case 6:
-                xmm0 = sub_1445e61a0(&local_40, v1);
+                xmm0 = ((uint64_t (*)(FD_ANYARGS))sub_1445e61a0)(&local_40, v1);
                 goto L_b19;
             case 7:
-                xmm0 = sub_1445e6060(&local_40, v1);
+                xmm0 = ((uint64_t (*)(FD_ANYARGS))sub_1445e6060)(&local_40, v1);
                 goto L_b19;
             case 9: case 13: case 17:
                 sub_1410f1ca0(a2, (void *)v1 + 40, v33, a4);
                 v34 = (void *)v1 + 72;
                 break;
             case 10:
-                xmm0 = sub_1445e61f0(&local_40, v1);
+                xmm0 = ((uint64_t (*)(FD_ANYARGS))sub_1445e61f0)(&local_40, v1);
                 goto L_b19;
             case 11:
                 v37 = (void *)v1 + 72;
-                xmm0 = sub_1410f1ca0(a2, v37, v33, a4);
+                xmm0 = ((uint64_t (*)(FD_ANYARGS))sub_1410f1ca0)(a2, v37, v33, a4);
                 goto L_b19;
             case 12: case 15:
                 v38 = (void *)v1 + 56;
-                xmm0 = sub_1410f1ca0(a2, v38, v33, a4);
+                xmm0 = ((uint64_t (*)(FD_ANYARGS))sub_1410f1ca0)(a2, v38, v33, a4);
                 goto L_b19;
             case 14:
                 sub_1410f1ca0(a2, (void *)v1 + 72, v33, a4);
@@ -300,12 +300,12 @@ void sub_1410f1740(void *a1, struct s_1410f1740_1 *a2, struct s_1410f1740_2 *a3,
             case 18:
                 goto L_b19;
             case 19:
-                xmm0 = sub_1445e6060(&local_40, v1);
+                xmm0 = ((uint64_t (*)(FD_ANYARGS))sub_1445e6060)(&local_40, v1);
                 goto L_b19;
             default:
                 __unreachable();
             }
-            xmm0 = sub_1410f1ca0(a2, v34, __noarg, __noarg);
+            xmm0 = ((uint64_t (*)(FD_ANYARGS))sub_1410f1ca0)(a2, v34, __noarg, __noarg);
             goto L_b19;
         L_b91:;
         }
@@ -329,7 +329,7 @@ void sub_1410f1740(void *a1, struct s_1410f1740_1 *a2, struct s_1410f1740_2 *a3,
     v41 = (struct s_1410f1740_34 *)v3->f0x10_64;
     if ((v41->f0x10_32 & 0x1f) == 15 && v41->f0x18_32 == 11) {
         sub_1445e3460((void *)v41 + 136, a3);
-        v42 = sub_1410f1ca0(a2, (void *)v41 + 72, a3, a4);
+        v42 = ((uint64_t (*)(FD_ANYARGS))sub_1410f1ca0)(a2, (void *)v41 + 72, a3, a4);
         v43 = (struct s_1410f1740_37 *)v41->f0x0_64;
         v44 = v41->f0x8_64;
         if (((v44 != -1) & ((uint64_t)v43 != 0xffffffffffffffff)) != 1) {

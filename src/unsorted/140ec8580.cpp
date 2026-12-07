@@ -32,17 +32,17 @@ int32_t class_1465a9830::vf24()
     struct s_140ec8580_41 *v11;
     struct s_144fb8950_0 *v13;
 
-    v1 = *(uint32_u *)(sub_144da3240(this->f0x40_64) + 156);
+    v1 = *(uint32_u *)(sub_144da3240(((struct class_1465fb480 *)(this->f0x40_64))) + 156);
     v2 = (struct s_140ec8580_33 *)sub_1450f21c0(v1);
     if (v2 != NULL) {
-        if ((uint8_t)sub_144ead4e0(v2->f0x8_64, v2->f0x28_64) != 0) {
+        if ((uint8_t)sub_144ead4e0(v2->f0x8_64, ((void *)(v2->f0x28_64))) != 0) {
             return 0;
         }
     }
     if ((uint8_t)sub_140ec8710(this->f0xc4_32, *(uint32_u *)&g_14abbef40) != 0) {
         return 0;
     }
-    v3 = *(uint32_u *)(sub_144da3240(this->f0x40_64) + 156);
+    v3 = *(uint32_u *)(sub_144da3240(((struct class_1465fb480 *)(this->f0x40_64))) + 156);
     v4 = (struct s_140ec8580_35 *)sub_144dd1230(v3);
     if (v4 != NULL) {
         v5 = sub_140ec8700(v4->f0x10_8, v4->f0x108_32);
@@ -50,7 +50,7 @@ int32_t class_1465a9830::vf24()
             return (rdi & 0xffffffffffffff00) | 1;
         }
     }
-    v6 = *(uint32_u *)(sub_144da3240(this->f0x40_64) + 156);
+    v6 = *(uint32_u *)(sub_144da3240(((struct class_1465fb480 *)(this->f0x40_64))) + 156);
     v7 = (struct s_140ec8580_37 *)sub_144e63d10(v6);
     v8 = (rdi & 0xffffffffffffff00) | 1;
     if (v7 == NULL) {
@@ -58,7 +58,7 @@ int32_t class_1465a9830::vf24()
     } else {
         v9 = -1000000.0f == v7->f0x648_f32;
     }
-    v10 = *(uint32_u *)(sub_144da3240(this->f0x40_64) + 156);
+    v10 = *(uint32_u *)(sub_144da3240(((struct class_1465fb480 *)(this->f0x40_64))) + 156);
     if (sub_144dd7510(v10) != 0) {
         return v8;
     }
@@ -68,7 +68,7 @@ int32_t class_1465a9830::vf24()
         }
     }
     if ((uint8_t)sub_140ec8730(this) != 0) {
-        v11 = *(ptr_u *)(sub_144da3240(this->f0x40_64) + 56);
+        v11 = ((struct s_14002d130_34 *)(*(ptr_u *)(sub_144da3240(((struct class_1465fb480 *)(this->f0x40_64))) + 56)));
         if (v11 == NULL) {
             return v8;
         }
@@ -76,7 +76,7 @@ int32_t class_1465a9830::vf24()
             return v8;
         }
     }
-    v12 = *(uint32_u *)(sub_144da3240(this->f0x40_64) + 156);
+    v12 = *(uint32_u *)(sub_144da3240(((struct class_1465fb480 *)(this->f0x40_64))) + 156);
     v13 = (struct s_144fb8950_0 *)sub_144fab120(v12);
     if (v13 == NULL) {
         return 0;

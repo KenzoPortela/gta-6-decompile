@@ -245,7 +245,7 @@ int32_t sub_1415cb380(struct class_1465fab90 *a1, uint64_t a2, struct s_1415cb38
                 }
                 v54 = *(ptr_u *)&local_4c8[8];
                 if (v50 == *(uint64_u *)&g_14ab56e38) {
-                    sub_1451e3ee0(0xb8284ddf,   &v55);
+                    ((uint64_t (*)(FD_ANYARGS))sub_1451e3ee0)(0xb8284ddf,   &v55);
                     *(uint32_u *)&local_9e[18] = v55;
                     *(uint8_t *)&local_9e[29] = *(uint8_t *)&local_9e[29] | 4;
                 }

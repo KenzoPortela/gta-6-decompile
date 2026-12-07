@@ -14,10 +14,10 @@ void class_1461d8dd0::dtor()
     struct s_1424521a0_0 *v1;
     uint64_t v2, v3, v4, v5, v6, v7, v8, v9, v10;
 
-    this->vt = (void *)&g_1461d8dd0;
-    sub_1402629a0(this, 0xffffffff);
+    this->vt = ((struct class_1461d8dd0_vtbl *)((void *)&g_1461d8dd0));
+    sub_1402629a0(((struct class_1461d94a0 *)(this)), 0xffffffff);
     if (this->f0x3dc_8 == 0) {
-        v1 = *(ptr_u *)&g_14ab5cdf8;
+        v1 = ((struct s_1407af4e0_0 *)(*(ptr_u *)&g_14ab5cdf8));
         if (v1 != NULL) {
             sub_1424521a0(v1, this);
         }
@@ -85,6 +85,6 @@ void class_1461d8dd0::dtor()
     }
     this->f0x290_32 = 0;
     this->f0x298_64 = 0;
-    sub_141045d70((void *)this + 224);
-    sub_141045d70((void *)this + 8); return;
+    sub_141045d70(((struct s_140838910_0 *)(((char *)((void *)this)) + 224)));
+    sub_141045d70(((struct s_140838910_0 *)(((char *)((void *)this)) + 8))); return;
 }

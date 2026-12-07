@@ -21,11 +21,11 @@ int32_t class_1465c6660::vf4(struct s_1400fabc0_1 *a2)
     struct s_1410a4160_34 *v5;
     struct s_1410a4160_35 *v6;
 
-    v1 = (struct s_140217690_1 *)sub_144e6ea00(a2, 0);
+    v1 = (struct s_140217690_1 *)sub_144e6ea00(((struct s_14004dc20_0 *)(a2)), 0);
     if (v1 == NULL) {
         return 0;
     }
-    v2 = (struct s_1410a4160_32 *)sub_144e6ea20(a2, 1);
+    v2 = (struct s_1410a4160_32 *)sub_144e6ea20(((struct s_14004dc20_0 *)(a2)), 1);
     if (v2 == NULL || !(((uint32_t)28 >> (v2->f0x30_32 & 0x1f)) & 1)) {
         return 0;
     }

@@ -24,7 +24,7 @@ int32_t class_1463246b0::vf15(uint64_t a2, uint64_t a3, void *a4)
         v4 = 0;
         rbx = 0;
         do {
-            v5 = *(ptr_u *)(v2 + v4);
+            v5 = *(ptr_u *)(((char *)(v2)) + v4);
             local_44 = 0x3f800000;
             if (((uint8_t (*)(FD_ANYARGS))VCALL(v5, 15))(v5, a2, a3, &local_44)   == 0) goto continue_b10;
             v6 = as_f32(local_44);
@@ -55,7 +55,7 @@ int32_t class_1463246b0::vf15(uint64_t a2, uint64_t a3, void *a4)
         if (v10 == v11) {
             return (rbx & 0xffffffffffffff00) | ((uint8_t)rbx & 1);
         }
-        v12 = *(ptr_u *)(v8 + v11);
+        v12 = *(ptr_u *)(((char *)(v8)) + v11);
         if (((uint8_t (*)(FD_ANYARGS))VCALL(v12, 15))(v12, a2, a3, 0)   == 0) {
             v11 = v11 + 8;
         } else {

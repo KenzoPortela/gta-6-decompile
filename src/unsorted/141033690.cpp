@@ -16,19 +16,19 @@ struct class_146317120 *class_146317120::ctor()
 {
     this->f0x8_32 = 0;
     this->f0x10_64 = 0;
-    this->vt = (void *)&g_146317120;
-    *(uint32_u *)((void *)this + 32) = 0;
-    *(uint64_u *)((void *)this + 40) = 0;
-    *(ptr_u *)((void *)this + 24) = (void *)&g_1461b0b60;
-    *(uint8_t *)((void *)this + 48) = 0;
-    *(uint64_u *)((void *)this + 56) = 0;
-    *(uint32_u *)((void *)this + 64) = 0;
+    this->vt = ((struct class_146317120_vtbl *)((void *)&g_146317120));
+    *(uint32_u *)(((char *)((void *)this)) + 32) = 0;
+    *(uint64_u *)(((char *)((void *)this)) + 40) = 0;
+    *(ptr_u *)(((char *)((void *)this)) + 24) = (void *)&g_1461b0b60;
+    *(uint8_t *)(((char *)((void *)this)) + 48) = 0;
+    *(uint64_u *)(((char *)((void *)this)) + 56) = 0;
+    *(uint32_u *)(((char *)((void *)this)) + 64) = 0;
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();
     }
     if (*(uint64_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5192) == 0) {
-        *(uint32_u *)((void *)this + 68) = 0;
+        *(uint32_u *)(((char *)((void *)this)) + 68) = 0;
     }
-    *(uint32_u *)((void *)this + 72) = 0;
+    *(uint32_u *)(((char *)((void *)this)) + 72) = 0;
     return this;
 }

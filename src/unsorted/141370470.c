@@ -93,7 +93,7 @@ void sub_141370470(struct class_1463445a0 *a1)
     }
     v9 = a1->f0x290_32;
     a1->f0x290_32 = ((v9 & 1) | ((-(uint32_t)v5 ^ v9) & 0x20)) ^ ((v9 & 0xfffffffd) | v8) ^ 1;
-    v10 = (struct s_141370470_35 *)sub_1404e8910(a1, 0xffffffff, __noarg);
+    v10 = (struct s_141370470_35 *)((void * (*)(FD_ANYARGS))sub_1404e8910)(a1, 0xffffffff, __noarg);
     if (v10 == NULL) {
         return;
     }

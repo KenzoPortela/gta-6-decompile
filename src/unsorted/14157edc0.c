@@ -15,7 +15,7 @@ void sub_14157edc0(struct s_14157edc0_0 *a1, uint64_t a2, uint64_t a3)
         v1 = 0;
         v2 = 0;
         do {
-            sub_14157ee10(*(uint64_u *)&g_14ab76118 + v1, a1->f0x44_32 == 20, a3);
+            ((void (*)(FD_ANYARGS))sub_14157ee10)(*(uint64_u *)&g_14ab76118 + v1, a1->f0x44_32 == 20, a3);
             v2 = v2 + 1;
             v1 = v1 + 48;
             a3 = __clobbered_r8;

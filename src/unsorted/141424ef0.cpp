@@ -17,8 +17,8 @@ void class_1465c0790::vf3(struct s_1407fe150_1 *a2)
         v2 = this->f0x90_64;
     }
     if (v2 != 0) {
-        sub_141424f50(this->f0x20_64);
+        sub_141424f50(((struct class_1465bdf50 *)(this->f0x20_64)));
         v1 = (struct s_141424ef0_32 *)this->f0x78_64;
     }
-    sub_14548f140(a2->f0x1dc_32, a2->f0x1e0_64, *(uint32_u *)(this->f0x8_64 + 12), v1); return;
+    sub_14548f140(a2->f0x1dc_32, ((void *)(a2->f0x1e0_64)), *(uint32_u *)(this->f0x8_64 + 12), v1); return;
 }

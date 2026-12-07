@@ -45,7 +45,7 @@ void sub_140ef02b0(struct s_140ef02b0_0 *a1, struct s_140ef0520_1 *a2)
             goto L_b5;
         }
     }
-    sub_140ef0430(a1,   &v2);
+    ((void (*)(FD_ANYARGS))sub_140ef0430)(a1,   &v2);
     if ((uint8_t)v2 == 0) {
         return;
     }

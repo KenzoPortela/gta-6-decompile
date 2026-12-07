@@ -34,7 +34,7 @@ void sub_1414eb680(struct s_1414eb680_0 *a1)
     v1 = (struct s_1414eb680_32 *)a1->f0x48_64;
     sub_140309ed0(v1, a1->f0x64_32, &local_20);
     a1->f0x30_32 = (uint32_t)(local_20 == 0) + 1;
-    sub_144ed0ab0(v1->f0x28_32,   &v2);
+    ((__regs_t (*)(FD_ANYARGS))sub_144ed0ab0)(v1->f0x28_32,   &v2);
     a1->f0x70_32 = v2;
     if (*(uint8_t *)(a1->f0x48_64 + 34) == 1) {
         sub_1414eb790(a1);

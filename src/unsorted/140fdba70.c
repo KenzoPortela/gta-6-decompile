@@ -86,7 +86,7 @@ float sub_140fdba70(uint128_t a1, uint128_t a2)
     *(uint8_t *)&local_e00[36] = 0;
     sub_144f65500(v11, local_db8, 1, 0);
     *(ptr_u *)(*(uint64_u *)local_8c8 + 16) = local_e00;
-    if ((uint8_t)sub_1400d0610(local_8c8, 0, 1)   == 0) {
+    if ((uint8_t)((int32_t (*)(FD_ANYARGS))sub_1400d0610)(local_8c8, 0, 1)   == 0) {
         v12 = 0x41a00000;
     } else {
         v12 = *(uint32_u *)(*(uint64_u *)local_e00 + 8);

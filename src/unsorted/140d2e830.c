@@ -47,7 +47,7 @@ void sub_140d2e840(void)
     v5 = v2 / v4;
     v6 = v2 % v4;
     v7 = atomic_add32((uint64_t)&g_14800a318, v4);
-    sub_142004070((uint8_t)v3, __noarg);
+    ((void (*)(FD_ANYARGS))sub_142004070)((uint8_t)v3, __noarg);
     v8 = *(ptr_u *)&g_14800a290;
     v9 = v8->f0xc_32;
     if (v9 == 0) {

@@ -46,11 +46,11 @@ void sub_141400c40(struct class_1463c5db0 *a1)
         v3 = (struct s_141400c40_34 *)sub_144e2c880(v2);
         v4 = v3->f0x10_32;
         local_68 = *(uint128_t *)v3;
-        sub_144edcc50(&local_68, v4, 1,   &v5);
+        ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_68, v4, 1,   &v5);
         v6 = (struct s_141400c40_35 *)sub_144edcb10(v2);
         v7 = v6->f0x10_32;
         local_78 = *(uint128_t *)v6;
-        sub_144edcc50(&local_78, v7, 1,   &v8);
+        ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_78, v7, 1,   &v8);
         v9 = as_f32((uint32_t)v8) - as_f32((uint32_t)v5);
         v10 = as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= v9), 0x40490fdb, u128(0xc0490fdbc0490fdb, 0xc0490fdbc0490fdb)));
         v11 = fmodf(v10 + v9, 6.2831855f);
@@ -58,7 +58,7 @@ void sub_141400c40(struct class_1463c5db0 *a1)
         v13 = (struct s_1411cbe80_0 *)a1->f0x290_64;
         v14 = as_f32((uint32_t)v_select32x4(insert128(v11, (uint32_t)-(int32_t)(v12 <= -3.1415927f), 0, 32), 0x40490fdb, insert128(v11, as_u32(v12), 0, 32)));
         v15 = f32_max_x86(as_f32(as_u32(v14) ^ 0x80000000), v14);
-        if ((uint8_t)sub_1411cbe90(v13) != 0) {
+        if ((uint8_t)sub_1411cbe90(((struct s_1400aee10_35 *)(v13))) != 0) {
             v16 = 1.0471976f;
         } else {
             v16 = 0.4886922f;
@@ -80,11 +80,11 @@ void sub_141400c40(struct class_1463c5db0 *a1)
                 v18 = (struct s_141400c40_36 *)sub_145033e90(v2);
                 v19 = v18->f0x10_32;
                 local_88 = *(uint128_t *)v18;
-                sub_144edcc50(&local_88, v19, 1,   &v20);
+                ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_88, v19, 1,   &v20);
                 v21 = (struct s_141400c40_37 *)sub_144ecfea0(v2);
                 v22 = v21->f0x10_32;
                 local_98 = *(uint128_t *)v21;
-                sub_144edcc50(&local_98, v22, 1,   &v23);
+                ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_98, v22, 1,   &v23);
                 v24 = as_f32((uint32_t)v23) - as_f32((uint32_t)v20);
                 v25 = as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= v24), 0x40490fdb, u128(0xc0490fdbc0490fdb, 0xc0490fdbc0490fdb)));
                 v26 = fmodf(v25 + v24, 6.2831855f);

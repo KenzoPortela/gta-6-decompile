@@ -29,7 +29,7 @@ void class_1463df010::vf5()
     v3 = (uint64_t)v1 << 3;
     v4 = 0;
     do {
-        v5 = *(ptr_u *)(v2 + v4);
+        v5 = *(ptr_u *)(((char *)(v2)) + v4);
         if (v5 != NULL) {
             VCALL(v5, 5)(v5);
         }
@@ -43,7 +43,7 @@ void class_1463df010::vf5()
     v8 = (uint64_t)v6 << 3;
     v9 = 0;
     do {
-        v10 = *(ptr_u *)(v7 + v9);
+        v10 = *(ptr_u *)(((char *)(v7)) + v9);
         if (v10 != NULL) {
             VCALL(v10, 6)(v10);
         }

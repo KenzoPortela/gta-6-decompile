@@ -48,7 +48,7 @@ float sub_1416023b0(struct s_140830a10_0 *a1)
     v1 = (struct s_1416023b0_32 *)sub_140830a10(a1);
     v2 = 0.0f;
     do {
-        sub_141602400(v1,   &v3);
+        ((__regs_t (*)(FD_ANYARGS))sub_141602400)(v1,   &v3);
         v2 = as_f32((uint32_t)v3) + v2;
         v1 = *(ptr_u *)(sub_144e2a320(v1->f0x9c_32) + 40);
     } while (v1 != NULL);

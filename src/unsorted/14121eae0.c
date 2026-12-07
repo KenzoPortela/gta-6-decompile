@@ -80,7 +80,7 @@ void sub_14121eae0(struct s_14121eae0_0 *a1)
         v15 = (uint64_t)(uint32_t)v14 * 0x5cdcfaa7 + (v14 >> 32);
         *(uint64_u *)&g_146df5b88 = v15;
         a1->f0x180_32 = v8 - (uint32_t)f32_to_i64_trunc(v13 * 0.9090909f * f32_round_trunc((float)(int32_t)((uint32_t)v15 & 0x7fff) * 0.0030517578f));
-        v16 = sub_140830a90(a1->f0x3c_32, (uint8_t)v15);
+        v16 = ((uint64_t (*)(FD_ANYARGS))sub_140830a90)(a1->f0x3c_32, (uint8_t)v15);
         v17 = (struct s_14121eae0_32 *)sub_140c45dd0(v1);
         v18 = insert128(v5, as_u32(f32_fma(0.5f, as_f32((uint32_t)v5), 10.0f)), 0, 32);
         local_20c = 128;

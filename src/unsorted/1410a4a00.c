@@ -142,10 +142,10 @@ void sub_1410a4a10(void)
     }
     sub_144f2b0e0(local_108);
     v26 = *(float_u *)&local_108[8] - v14;
-    if ((uint8_t)sub_145073ad0(1, 1, 0, g_1476af25c)   == 0) {
-        sub_140203c30(  &v27);
+    if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_145073ad0)(1, 1, 0, g_1476af25c)   == 0) {
+        ((int32_t (*)(FD_ANYARGS))sub_140203c30)(  &v27);
     } else {
-        sub_142914e00(  &v27);
+        ((int32_t (*)(FD_ANYARGS))sub_142914e00)(  &v27);
     }
     v28 = ((uint64_t)g_1476af200 & 0xffffffffffffff00) | (uint8_t)(as_f32((uint32_t)v27) >= v26);
     v29 = sub_141de01d0();

@@ -9,7 +9,7 @@
 
 uint64_t class_1463445a0::vf132(struct s_140001440_32 *a2)
 {
-    return class_146342a00__vf132((struct class_146342a00 *)__noarg, a2);
+    return ((uint64_t)(class_146342a00__vf132(((uint64_t)((struct class_146342a00 *)__noarg)), a2)).reg[0]);
 }
 
 __regs_t class_146342a00__vf132(uint64_t a1, struct s_1412b2f50_1 *a2)
@@ -32,7 +32,7 @@ __regs_t class_146342a00__vf132(uint64_t a1, struct s_1412b2f50_1 *a2)
 
 double sub_1412b2f90(void *a1)
 {
-    return sub_1412b2fa0(a1 + 204);
+    return sub_1412b2fa0(((struct s_14020bbd0_32 *)(((char *)(a1)) + 204)));
 }
 
 double sub_1412b2fa0(struct s_1412b2fa0_0 *a1)

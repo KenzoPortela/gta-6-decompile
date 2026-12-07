@@ -17,13 +17,13 @@ void sub_14161c210(struct class_146306770 *a1, void *a2)
 
 uint64_t sub_14161c220(struct class_146306770 *a1, void *a2)
 {
-    return ((struct class_146306770 *)(a1))->ctor(a2);
+    return ((uint64_t)(((struct class_146306770 *)(a1))->ctor(a2)));
 }
 
 struct class_146306770 *class_146306770::ctor(void *a2)
 {
     ((struct class_1466d1700 *)((struct class_1466d1700 *)this))->ctor();
-    this->vt = (void *)&g_146306770;
+    this->vt = ((struct class_146306770_vtbl *)((void *)&g_146306770));
     ((struct class_1466d0fd0 *)((struct class_1466d0fd0 *)((uint64_t)this + 8)))->ctor(a2);
     ((struct class_1466d0fd0 *)((struct class_1466d0fd0 *)((uint64_t)this + 72)))->ctor(a2);
     ((struct class_1466d0fd0 *)((struct class_1466d0fd0 *)((uint64_t)this + 136)))->ctor(a2);

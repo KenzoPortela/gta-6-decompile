@@ -13,7 +13,7 @@ uint64_t sub_141517cc0(struct s_141517cc0_0 *a1)
 
     v1 = sub_14530d6f0(a1);
     if ((uint8_t)v1 != 0) {
-        sub_141517d00(local_50, *(uint32_u *)(a1->f0x8_64 + 20));
+        sub_141517d00(((struct class_1461ad750 *)(local_50)), *(uint32_u *)(a1->f0x8_64 + 20));
         v1 = sub_1406c5270(a1);
     }
     return v1;
@@ -33,6 +33,6 @@ struct class_1461ad750 *sub_141517d30(struct class_1461ad750 *a1, uint32_t a2, v
     uint64_t local_10;
 
     local_10 = *(uint64_u *)a3;
-    ((struct class_1461ad750 *)(a1))->ctor(a2, 0, 0, &local_10, 0, 0);
+    ((struct class_1461ad750 *)(a1))->ctor(a2, 0, 0, ((uint64_t)(&local_10)), 0, 0);
     return a1;
 }

@@ -18,6 +18,6 @@ void sub_1411fc960(void *a1, void *a2)
     ((struct class_14659fc90 *)((struct class_14659fc90 *)local_450))->ctor();
     sub_14231ca80(a2);
     *(ptr_u *)&local_450[40] = a2;
-    sub_140fe4680(local_450, a1);
+    sub_140fe4680(((struct class_146307100 *)(local_450)), a1);
     return;
 }

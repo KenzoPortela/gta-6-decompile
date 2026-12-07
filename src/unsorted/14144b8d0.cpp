@@ -15,7 +15,7 @@ void sub_14144b8d0(struct s_14144b8d0_0 *a1, struct s_14144b8d0_1 *a2)
         if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 22))(a1)   != 0) {
             v1 = a1->f0x24_16;
             v2 = sub_14144b960(a1->f0x20_32, v1);
-            sub_14144b970(((uint32_t (*)(FD_ANYARGS))VCALL(a1, 23))(a1, v1)   + v2, (void *)a1 + 32, (void *)a1 + 36); return;
+            sub_14144b970(((uint32_t (*)(FD_ANYARGS))VCALL(a1, 23))(a1, v1)   + v2, ((char *)((void *)a1)) + 32, ((char *)((void *)a1)) + 36); return;
         }
     }
     return;

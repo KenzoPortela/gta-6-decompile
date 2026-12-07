@@ -28,7 +28,7 @@ uint64_t sub_140ec9e50(struct s_140ec9e50_0 *a1, uint8_t a2)
             v6 = as_f32(rsqrtss(as_u32(v5)));
             v7 = insert128(0x800000, (uint32_t)-(int32_t)(1.1754944e-38f <= v5), 0, 32) & insert128(0xbf000000, as_u32(f32_fma(f32_fma(v6 * v6 * v5, -0.5f, 0.5f), v6, v6) * v5), 0, 32);
             v8 = sub_14515d8c0(a1);
-            v1 = (struct s_1451b12d0_0 *)sub_1451afee0(v1, v7, 0.0, (uint8_t)v8);
+            v1 = (struct s_1451b12d0_0 *)((uint64_t)(sub_1451afee0(v1, v7, 0.0, (uint8_t)v8)).reg[0]);
         }
     }
     return (uint64_t)v1;

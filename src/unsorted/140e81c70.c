@@ -35,7 +35,7 @@ void sub_140e81c80(void)
             sub_1455b2f80(&g_1476b23a8);
             *(uint32_u *)&g_1476b25c8 = 0;
             if (*(uint8_t *)&g_1476b26f0 == 0) {
-                if ((uint8_t)sub_144dacd70(168)   == 0) {
+                if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_144dacd70)(168)   == 0) {
                     v4 = *(uint16_u *)&g_1476b23c0;
                     if (v4 == 0) {
                         sub_140465670(&g_1476b26d8); return;

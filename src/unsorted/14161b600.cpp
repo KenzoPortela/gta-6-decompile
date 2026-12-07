@@ -34,16 +34,16 @@ struct class_1463ebb10 *class_1463ebb10::ctor(uint64_t a2, struct s_1400016d0_33
     uint128_t local_58;
 
     self->f0x8_8 = 0;
-    self->vt = (void *)&g_1463ebb10;
+    self->vt = ((struct class_1463ebb10_vtbl *)((void *)&g_1463ebb10));
     self->f0x10_64 = 0;
     *(uint64_u *)&self->f0x18_32 = 0x1ffff;
-    *(uint64_u *)((void *)self + 32) = 0xffffffff00000000;
+    *(uint64_u *)(((char *)((void *)self)) + 32) = 0xffffffff00000000;
     v1 = self->f0x28_8 & 0xc0;
     self->f0x28_8 = v1;
     if (a3->f0xfa_8 == 6) {
         return self;
     }
-    local_68 = *(uint128_t *)((void *)a3 + 112);
+    local_68 = *(uint128_t *)(((char *)((void *)a3)) + 112);
     sub_144dc3790(&local_68, &local_58);
     v2 = v_fsub32x4(local_58, *(uint128_u *)a4);
     v3 = v_shuffle32x4(v_fmul32x4(v2, v2), 0, 0, 1, 2, 7);
@@ -60,7 +60,7 @@ struct class_1463ebb10 *class_1463ebb10::ctor(uint64_t a2, struct s_1400016d0_33
     if (v9) {
         v10 = 0;
     } else {
-        v10 = sub_144eb37f0((void *)v8 + 64);
+        v10 = ((uint64_t)(sub_144eb37f0(((char *)((void *)v8)) + 64)));
     }
     self->f0x28_8 = v1 | (v10 == a2);
     v11 = (struct s_144e409c0_0 *)sub_144db7a10(a3->f0x9c_32);
@@ -112,7 +112,7 @@ struct class_1463ebb10 *class_1463ebb10::ctor(uint64_t a2, struct s_1400016d0_33
                 if ((((uint8_t)sub_1453b0630(v25) ^ 1) | v27) != 0) {
                     v28 = 0;
                 } else {
-                    v29 = sub_1450e5570(v26 + 64);
+                    v29 = sub_1450e5570(((struct s_1404e0980_0 *)(v26 + 64)));
                     v28 = (uint8_t)v29 << 5;
                 }
                 self->f0x28_8 = (self->f0x28_8 & 0xdf) | v28;

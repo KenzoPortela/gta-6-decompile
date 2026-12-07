@@ -35,7 +35,7 @@ uint64_t sub_140cf0240(struct s_140cf0240_0 *a1)
     a1->f0x54_64 = 0;
     a1->f0x5c_32 = 0;
     a1->f0x63_8 = (a1->f0x63_8 & 0xbe) + 1;
-    return sub_140cf02a0();
+    return ((uint64_t (*)(FD_ANYARGS))sub_140cf02a0)();
 }
 
 void sub_140cf02a0(void)

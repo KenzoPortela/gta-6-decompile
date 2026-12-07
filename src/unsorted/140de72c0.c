@@ -5,5 +5,5 @@
 
 uint64_t sub_140de72c0(uint64_t a1)
 {
-    return sub_144d9c160(a1 << 3, 8);
+    return ((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(a1 << 3, 8);
 }

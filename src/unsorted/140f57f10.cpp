@@ -18,9 +18,9 @@ int8_t sub_140f57f10(struct s_14550c740_0 *a1)
 
     if (a1 != NULL) {
         ((struct class_146300e48 *)((struct class_146300e48 *)local_30))->ctor_6();
-        v1 = sub_14550c740(a1, local_30);
+        v1 = sub_14550c740(a1, ((struct s_140050480_35 *)(local_30)));
         if ((uint8_t)v1 != 0) {
-            v2 = *(ptr_u *)&local_30[8];
+            v2 = ((struct s_14000c2f0_35 *)(*(ptr_u *)&local_30[8]));
             sub_140019da0(v2->f0x20_32, &local_34);
             if (local_34 != 0) {
                 sub_140019da0(v2->f0x24_32, &local_38);

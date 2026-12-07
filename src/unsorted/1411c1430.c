@@ -76,7 +76,7 @@ void *sub_1411c1430(uint64_t a1, struct s_1411c1430_1 *a2, struct s_1411c1430_2 
     *(uint8_t *)&local_138[88] = 0;
     v1 = local_140;
     sub_1411c1f20(local_138, v1);
-    sub_1411c1980(&local_144, v1, a3, a2,   &v2);
+    ((void (*)(FD_ANYARGS))sub_1411c1980)(&local_144, v1, a3, a2,   &v2);
     v3 = a3->f0x391_8;
     v4 = a3->f0x396_8;
     v5 = (r12 & 0xffffffffffffff00) | v4;
@@ -147,7 +147,7 @@ void *sub_1411c1430(uint64_t a1, struct s_1411c1430_1 *a2, struct s_1411c1430_2 
     v25 = *(uint8_t *)&local_bc[16] & 0x7f;
     *(uint8_t *)&local_bc[20] = (*(uint8_t *)&local_bc[20] & 0xef) | ((v24 << 4) & 0x10);
     *(uint8_t *)&local_bc[16] = v25 | (a3->f0x386_8 << 7);
-    sub_1404679c0(local_a0, __noarg);
+    ((struct s_1404679c0_0 * (*)(FD_ANYARGS))sub_1404679c0)(local_a0, __noarg);
     *(ptr_u *)local_a0 = a2;
     *(uint64_u *)&local_a0[8] = a3->f0x2a8_64;
     *(uint128_u *)&local_a0[64] = *(uint128_u *)((void *)a3 + 48);

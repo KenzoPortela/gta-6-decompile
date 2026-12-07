@@ -67,7 +67,7 @@ void sub_140f1cd40(struct s_140f1cd40_0 *a1)
         v10 = 0xfffcffff;
     } else {
         local_b8 = local_d8;
-        sub_140f1cf80(v8, &local_b8,   &v11);
+        ((void (*)(FD_ANYARGS))sub_140f1cf80)(v8, &local_b8,   &v11);
         v12 = exp2f(as_f32((uint32_t)v11) * 0.1660964f);
         v13 = (uint32_t)-(int32_t)(0.0f <= as_f32((uint32_t)v11) + 99.0f);
         a1->f0x1050_32 = v13 & v12;
@@ -358,7 +358,7 @@ L_b32:
     v38 = 0.0f;
     v1 = NULL;
     do {
-        sub_14245f290(*(uint64_u *)((void *)a1 + (v35 << 3) + 64), local_78, a2,   &v39);
+        ((void (*)(FD_ANYARGS))sub_14245f290)(*(uint64_u *)((void *)a1 + (v35 << 3) + 64), local_78, a2,   &v39);
         if (a2->f0x2f_8 == 1) {
             v40 = (v36 & 1) == 0;
             if (!v40 && *(uint8_t *)&local_78[13] != 1) goto continue_b46;

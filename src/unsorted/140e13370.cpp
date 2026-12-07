@@ -53,7 +53,7 @@ void class_146679460::vf2(struct s_140004ce0_1 *a2)
             ((fn_t)v9)(*(uint64_u *)(*(uint64_u *)a2->f0x0_64 + 40), this->f0x8_64, this->f0xa0_32, this->f0x98_64); return;
         }
     } else if (v2 == 16777216 || v2 == 16777218) {
-        sub_144ea36a0(this); return;
+        sub_144ea36a0(((struct class_146675d60 *)(this))); return;
     }
     return;
 }

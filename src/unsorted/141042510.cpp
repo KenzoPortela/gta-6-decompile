@@ -17,7 +17,7 @@ uint64_t class_146635100::vf13(uint64_t a2, uint64_t a3, uint128_t a4)
     v3 = 0;
     do {
         v1 = (void *)this->f0xd8_64;
-        v4 = *(ptr_u *)(v1 + v3);
+        v4 = *(ptr_u *)(((char *)(v1)) + v3);
         if (v4 != NULL) {
             v1 = (void *)VCALL(v4, 13)(v4);
         }

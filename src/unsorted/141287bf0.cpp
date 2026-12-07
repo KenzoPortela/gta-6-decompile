@@ -27,19 +27,19 @@ struct class_14626b050 *class_14626b050::ctor_2(struct s_1400016d0_33 *a2, struc
     v4 = a9;
     v5 = a6;
     ((struct class_1467149b0 *)((struct class_1467149b0 *)this))->ctor();
-    this->vt = (void *)&g_14626b050;
+    this->vt = ((struct class_14626b050_vtbl *)((void *)&g_14626b050));
     this->f0x130_32 = 0x1ffff;
     if (v2 == 0) {
         v6 = 0x1ffff;
     } else {
-        v7 = *(ptr_u *)&g_14abbe940;
+        v7 = ((struct s_1400019e0_34 *)(*(ptr_u *)&g_14abbe940));
         v8 = (uint32_t)((v2 - v7->f0x0_64) / v7->f0x8_32) & 0x1ffff;
         v6 = (*(uint32_u *)(v7->f0x28_64 + ((uint64_t)v8 << 2)) & 0xfffe0000) | v8;
     }
     this->f0x130_32 = v6;
     v9 = a10;
     v10 = a11;
-    *(uint128_t *)((void *)this + 320) = *(uint128_t *)v3;
+    *(uint128_t *)(((char *)((void *)this)) + 320) = *(uint128_t *)v3;
     this->f0x150_32 = v1;
     this->f0x158_8 = v5;
     this->f0x159_8 = 1;
@@ -47,16 +47,16 @@ struct class_14626b050 *class_14626b050::ctor_2(struct s_1400016d0_33 *a2, struc
     this->f0x15b_8 = v9;
     this->f0x15c_8 = v10;
     this->f0x10_32 = 165;
-    sub_141287e10(__noarg);
+    ((void (*)(FD_ANYARGS))sub_141287e10)(__noarg);
     local_68 = *(uint128_t *)a4;
-    sub_140872830(this, &local_68, a2, a3);
+    sub_140872830(((struct class_14625c0a0 *)(this)), &local_68, a2, a3);
     this->f0x154_32 = 323;
     v11 = 1;
     v12 = this->f0x130_32;
     if (v12 == 0x1ffff) {
         v13 = NULL;
     } else {
-        v14 = *(ptr_u *)&g_14abbe940;
+        v14 = ((struct s_140001440_34 *)(*(ptr_u *)&g_14abbe940));
         v15 = v12 & 0x1ffff;
         v16 = *(uint32_u *)(v14->f0x28_64 + ((uint64_t)v15 << 2));
         if ((v12 ^ v16) > 0x1ffff) {
@@ -70,7 +70,7 @@ struct class_14626b050 *class_14626b050::ctor_2(struct s_1400016d0_33 *a2, struc
                 if (v18 == NULL) {
                     v13 = NULL;
                 } else {
-                    v19 = *(ptr_u *)(v18 + v15 * v14->f0x8_32 + 40);
+                    v19 = ((struct s_141287bf0_34 *)(*(ptr_u *)(((char *)(v18)) + v15 * v14->f0x8_32 + 40)));
                     if (v19 == NULL) {
                         v13 = NULL;
                     } else {

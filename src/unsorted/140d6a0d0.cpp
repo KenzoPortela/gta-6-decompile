@@ -69,31 +69,31 @@ void *sub_140d6a0d0(void *a1, uint32_t a2)
         v7 = 0;
         v8 = v5 + 8;
         do {
-            v9 = a1 + v7;
+            v9 = ((char *)(a1)) + v7;
             *(uint64_u *)(v8 - 8) = ror64(*(uint64_u *)v9, 32);
             v7 = v7 + 16;
-            *(uint8_t *)v8 = *(uint8_t *)(v9 + 8);
+            *(uint8_t *)v8 = *(uint8_t *)(((char *)(v9)) + 8);
             v8 = v8 + 12;
         } while (v6 != v7);
     }
-    ((struct class_146727740 *)((struct class_146727740 *)local_78))->ctor_2((uint32_t)v1, v5, 0);
+    ((struct class_146727740 *)((struct class_146727740 *)local_78))->ctor_2((uint32_t)v1, ((void *)(v5)), 0);
     v10 = (struct s_140d6a0d0_32 *)local_30;
-    sub_144db8f30(local_78, v10);
+    sub_144db8f30(((struct class_14667a880 *)(local_78)), v10);
     *(uint8_t *)(v5 - 16) = 1;
     sub_14521d420(v2, v10, 0, 0, __unset(stack_28));
-    sub_1402a5ca0(&local_38, &g_1498fa550);
+    sub_1402a5ca0(&local_38, ((struct s_1400bd5f0_0 *)(&g_1498fa550)));
     v11 = (void *)local_38;
     if (v11 == NULL) {
         ((struct class_14655e328 *)((struct class_14655e328 *)8))->ctor(v2, 1);
     } else {
-        v12 = sub_145171ec0(v11);
+        v12 = sub_145171ec0(((uint64_t)(v11)));
         ((struct class_14655e328 *)((struct class_14655e328 *)((uint64_t)v11 + 8)))->ctor(v2, 1);
         sub_145171ef0((uint32_t)v12);
     }
     v13 = atomic_add32((uint64_t)&v10->f0x20_32, 0xffffffff);
     if (v13 == 1) {
-        sub_14521d280(v10);
-        sub_144d9c130(v10, 72);
+        sub_14521d280(((struct s_140b0ad20_0 *)(v10)));
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v10, 72);
     }
     return v11;
 }

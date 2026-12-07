@@ -132,7 +132,7 @@ void sub_14131e640(void)
     }
     v14 = *(ptr_u *)(*(uint64_u *)v1 + 0x12640);
     *(uint64_u *)local_18 = v_sitof32x4(v_zext16to32x4((uint64_t)v_umax16x8(v_lshr16x8((uint128_t)*(uint32_u *)(v14->f0x8_64 + 56), (uint64_t)(((uint32_t)v14->f0x12_8 >> 1) & 0xf)), u128(0x1000100010001, 0x1000100010001))));
-    sub_145004770(local_18, 1);
+    ((uint64_t (*)(FD_ANYARGS))sub_145004770)(local_18, 1);
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();
     }

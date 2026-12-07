@@ -10,7 +10,7 @@
 uint64_t sub_14154bae0(struct s_14154bae0_0 *a1)
 {
     ((struct class_1462e6510 *)((struct class_1462e6510 *)sub_145310cd0(a1->f0x8_64)))->class_14633e180__vf79_off1();
-    return sub_14154bb10(a1);
+    return sub_14154bb10(((struct s_14154bb10_0 *)(a1)));
 }
 
 uint128_t sub_14154bb10(struct s_14154bb10_0 *a1)
@@ -29,6 +29,6 @@ uint128_t sub_14154bb10(struct s_14154bb10_0 *a1)
             }
         }
     }
-    *(uint128_t *)((void *)a1 + 400) = 0;
+    *(uint128_t *)(((char *)((void *)a1)) + 400) = 0;
     return 0;
 }

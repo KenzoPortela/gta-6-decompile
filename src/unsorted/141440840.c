@@ -45,7 +45,7 @@ int8_t sub_141440840(struct s_141440840_0 *a1, struct s_141440840_1 *a2)
             *(uint64_u *)&g_146df5b88 = v3;
             v4 = f32_to_i32_trunc(v1 * 3.0517578e-5f * (float)(int32_t)((uint32_t)v3 & 0x7fff));
             a1->f0x16d_8 = v4;
-            sub_140126b20(a1, v4, __noarg, __noarg,   &v5);
+            ((void (*)(FD_ANYARGS))sub_140126b20)(a1, v4, __noarg, __noarg,   &v5);
             v6 = *(uint64_u *)&g_146df5b88;
             v7 = v6 >> 32;
             v8 = (uint64_t)(uint32_t)v6 * 0x5cdcfaa7 + v7;
@@ -263,7 +263,7 @@ int8_t sub_141440e90(struct s_141440e90_0 *a1, struct s_141440e90_1 *a2)
     uint8_t local_d8[64];
 
     v1 = *(ptr_u *)&g_14a9e88c0;
-    v2 = sub_144f4a800(a2->f0x660_32,   &v3);
+    v2 = ((uint64_t (*)(FD_ANYARGS))sub_144f4a800)(a2->f0x660_32,   &v3);
     *(uint64_u *)&local_218[56] = v2;
     if (v2 == 0) {
         v4 = *(uint32_u *)&g_14a1e78d0;

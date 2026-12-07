@@ -14,20 +14,20 @@ uint64_t class_1463fc780::vf30()
 {
     struct s_140482540_0 *v1;
 
-    sub_140ee7be0(this->f0x10_64, this->f0x130_64);
+    sub_140ee7be0(((struct s_1400016d0_33 *)(this->f0x10_64)), ((struct s_1400016d0_33 *)(this->f0x130_64)));
     v1 = (struct s_140482540_0 *)this->f0x130_64;
     if (v1 != NULL) {
         ((struct class_1463dbfc0 *)((struct class_1463dbfc0 *)((uint64_t)this + 280)))->vf1(0);
         sub_140482540(v1);
     }
-    return sub_1408ff6b0(this);
+    return sub_1408ff6b0(((struct class_14632f570 *)(this)));
 }
 
 void sub_140ee7be0(struct s_140c3b3d0_1 *a1, struct s_140ee7be0_1 *a2)
 {
     if (((a2 == NULL) | (a1 == NULL)) == 0) {
         if ((a2->f0xd0_32 & 0x7ff) == 114) {
-            sub_140c3b3d0(a2, a1); return;
+            sub_140c3b3d0(((struct s_140c3b3d0_0 *)(a2)), a1); return;
         }
     }
     return;

@@ -278,7 +278,7 @@ void sub_1413c5a70(struct class_146660100 *a1, struct s_1413c5a70_1 *a2, struct 
                                         v69 = sub_144e92640(v67, 133);
                                         a2 = (struct s_1413c5a70_1 *)local_158;
                                         if (((uint32_t)v69 & (uint32_t)v68) != -1) {
-                                            *(uint8_t *)(sub_144e371c0(v58, 133)   + 98) = 1;
+                                            *(uint8_t *)(((void * (*)(FD_ANYARGS))sub_144e371c0)(v58, 133)   + 98) = 1;
                                             v56 = *(uint64_u *)&g_14a954e50;
                                             v57 = *(uint64_u *)&g_14a954e58;
                                             goto L_b48;

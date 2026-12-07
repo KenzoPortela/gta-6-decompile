@@ -27,14 +27,14 @@ uint64_t class_1463b66a0::vf7(struct s_1412eb4f0_1 *a2)
     if (a2 == NULL) {
         v1 = NULL;
     } else {
-        v1 = (struct s_14177d580_2 *)sub_14159e730(a2->f0x2298_64, a2->f0x22a0_8, this->f0x54_8);
+        v1 = (struct s_14177d580_2 *)sub_14159e730(((struct s_140852bc0_43 *)(a2->f0x2298_64)), a2->f0x22a0_8, this->f0x54_8);
     }
     sub_1412eb670(&local_24, this, v1);
     v2 = local_24;
     if (v2 == 0) {
         return 0;
     }
-    v3 = *(ptr_u *)&g_14ab73ae8;
+    v3 = ((struct s_140019090_34 *)(*(ptr_u *)&g_14ab73ae8));
     v4 = v3->f0x20_32;
     if (v4 == 0) {
         return 0;
@@ -45,15 +45,15 @@ uint64_t class_1463b66a0::vf7(struct s_1412eb4f0_1 *a2)
     v8 = v2 >> 7;
     for (;;) {
         v9 = v8 & v6;
-        v10 = v5 + (uint64_t)v9 * 272;
+        v10 = ((char *)(v5)) + (uint64_t)v9 * 272;
         v11 = *(uint128_t *)v10;
         v12 = movemask8x16(v_eq8x16(v11, v_shuffle8x16(v7, v7, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
         if (v12 != 0) {
-            v13 = v10 + 16;
+            v13 = ((char *)(v10)) + 16;
             v14 = (uint16_t)v12;
             do {
                 v15 = ctz32(v14);
-                if (*(uint32_u *)(v13 + (v15 << 4)) != v2) goto continue_1412eb5ab;
+                if (*(uint32_u *)(((char *)(v13)) + (v15 << 4)) != v2) goto continue_1412eb5ab;
                 v16 = (v9 << 4) | v15;
                 v17 = v16 == -1;
                 v18 = v17 ? 0 : ((v15 & 0xf) << 4) + ((uint64_t)v5 + (uint64_t)(v16 >> 4) * 272) + 16;
@@ -63,16 +63,16 @@ uint64_t class_1463b66a0::vf7(struct s_1412eb4f0_1 *a2)
                 v19 = (void *)(v18 + 4);
                 sub_14177d580(&local_28, this, v1);
                 if (local_28 != 0) {
-                    v20 = sub_1403854c0(v19, &local_28);
+                    v20 = ((uint64_t)(sub_1403854c0(((struct s_140018d40_32 *)(v19)), &local_28)));
                     if (v20 != 0) {
                         return v20;
                     }
                 }
                 local_2c = 0;
-                if ((uint8_t)sub_140434c00(v19, &local_2c, 0) == 0) {
+                if ((uint8_t)sub_140434c00(((struct s_140018d40_32 *)(v19)), &local_2c, 0) == 0) {
                     return 0;
                 }
-                v20 = sub_1403854c0(v19, &local_2c);
+                v20 = ((uint64_t)(sub_1403854c0(((struct s_140018d40_32 *)(v19)), &local_2c)));
                 return v20;
             continue_1412eb5ab:
                 v21 = (v14 - 1) & v14;

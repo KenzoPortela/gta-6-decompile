@@ -13,5 +13,5 @@ uint64_t class_1465cb600::vf4(struct s_14004dc20_0 *a2)
     if (v1 == 0) {
         return 0;
     }
-    return sub_1412a94d0(*(uint32_u *)v1, this->f0x10_32, this->f0x14_32, this->f0x18_8);
+    return ((uint64_t)(sub_1412a94d0(*(uint32_u *)v1, this->f0x10_32, this->f0x14_32, this->f0x18_8)));
 }

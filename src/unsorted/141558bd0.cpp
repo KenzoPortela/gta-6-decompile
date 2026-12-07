@@ -15,11 +15,11 @@ struct class_14662e450 *class_14662e450::vf0(uint32_t a2)
     uint64_t v4, v8, v10;
     bool v11;
 
-    this->vt = (void *)&g_14662e450;
+    this->vt = ((struct class_14662e450_vtbl *)((void *)&g_14662e450));
     this->f0x12c_32 = 0;
     v1 = (void *)this->f0x130_64;
     if ((uint64_t)this + 312 != (uint64_t)v1 && v1 != NULL) {
-        sub_144d9c130(v1);
+        sub_144d9c130(((uint64_t)(v1)));
     }
     this->f0x128_32 = 4;
     this->f0x130_64 = 0;
@@ -27,7 +27,7 @@ struct class_14662e450 *class_14662e450::vf0(uint32_t a2)
     if (a2 == 0) {
         return this;
     }
-    v2 = *(ptr_u *)&g_149e2f650;
+    v2 = ((struct class_146628a10 *)(*(ptr_u *)&g_149e2f650));
     v3 = ((uint64_t)this - v2->f0x0_64) / v2->f0x8_32;
     v4 = v2->f0x20_64;
     v5 = ((*(uint32_u *)(v2->f0x28_64 + ((uint64_t)v3 << 2)) & 0x7f000000) | v3) + 0x1000000;

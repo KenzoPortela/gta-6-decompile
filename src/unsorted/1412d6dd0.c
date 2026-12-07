@@ -337,7 +337,7 @@ void sub_1412d6df0(struct s_1412d6df0_0 *a1)
                                         v110 = v93->f0x12_16;
                                         v111 = (v107 & 0xf) * 48 + ((uint64_t)v97 + (uint64_t)(v108 >> 4) * 784);
                                         v112 = *(uint16_u *)(*(uint64_u *)(v111 + 56) + 18) * (uint32_t)v109 + v110;
-                                        v113 = (void *)sub_1407abda0(*(uint64_u *)(v111 + 24), v112, (uint8_t)v110);
+                                        v113 = (void *)((void * (*)(FD_ANYARGS))sub_1407abda0)(*(uint64_u *)(v111 + 24), v112, (uint8_t)v110);
                                         v114 = *(ptr_u *)v113;
                                         if (((uint8_t (*)(FD_ANYARGS))VTCALL(v114, 4))(v113, v93->f0x8_64, v114, v109)   == 0) goto break_b113;
                                         v115 = (struct s_1412d6df0_34 *)local_b8;

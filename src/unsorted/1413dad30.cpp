@@ -28,7 +28,7 @@ int32_t class_146619870::vf4(struct s_14004dc20_0 *a2)
     if (v4 == NULL) {
         return 0;
     }
-    v5 = sub_1413dadb0(v4->f0x138_64, v4->f0x140_16);
+    v5 = sub_1413dadb0(((void *)(v4->f0x138_64)), v4->f0x140_16);
     if (v2 < 0 || (int32_t)v5 >= v2) {
         return (uint32_t)(((int32_t)v5 < v3) | (v3 < 0));
     }

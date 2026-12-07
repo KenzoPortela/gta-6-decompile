@@ -22,10 +22,10 @@ int32_t class_146404350::vf29()
 
     v1 = this->f0x594_f32;
     if (v1 > 0.0f) {
-        v2 = *(ptr_u *)&g_14abb6918;
+        v2 = ((struct s_140004ce0_1 *)(*(ptr_u *)&g_14abb6918));
         local_48 = *(uint128_t *)(v2->f0x0_64 + (this->f0x418_32 & 0x1ffff) * v2->f0x8_32 + 112);
         sub_144dc3790(&local_48, &local_38);
-        v3 = v_fsub32x4(local_38, *(uint128_u *)((void *)this + 400));
+        v3 = v_fsub32x4(local_38, *(uint128_u *)(((char *)((void *)this)) + 400));
         v4 = v_shuffle32x4(v_fmul32x4(v3, v3), 0, 0, 1, 2, 7);
         v5 = v_fadd32x4(v_shuffle32x4(v4, v4, 0, 2, 4, 6), v_shuffle32x4(v4, v4, 1, 3, 5, 7));
         v6 = as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v5, v5, 0, 2, 4, 6), v_shuffle32x4(v5, v5, 1, 3, 5, 7)));

@@ -576,7 +576,7 @@ int32_t sub_1412ba500(struct s_1412ba500_0 *a1, uint64_t a2, uint32_t a3, void *
                         if (v28->f0x18_64 == 0) {
                             return 0xffffffff;
                         }
-                        sub_140189080(v28, v10, 0);
+                        ((uint64_t (*)(FD_ANYARGS))sub_140189080)(v28, v10, 0);
                         return 0xffffffff;
                     }
                     *(uint8_t *)v27 = *(uint8_t *)v27 | 1;

@@ -41,13 +41,13 @@ void class_146401850::sub_1411f9050(int8_t a2)
         return;
     }
     v1 = a2 == 0;
-    v2 = (struct s_1411f9050_32 *)sub_1419389d0(this->f0x8_64, (uint8_t)a2, 3);
+    v2 = (struct s_1411f9050_32 *)sub_1419389d0(((void *)(this->f0x8_64)), (uint8_t)a2, 3);
     if (v2 != NULL) {
         v3 = (void *)v2->f0x50_64;
         if (v3 != NULL) {
             v4 = sub_144cc2000(v3);
             if (v4 != 0) {
-                sub_1433fc040((void *)this + 240, v4, (uint64_t)v1 * 3); return;
+                sub_1433fc040(((struct s_1408d8770_0 *)(((char *)((void *)this)) + 240)), v4, (uint64_t)v1 * 3); return;
             }
         }
     }

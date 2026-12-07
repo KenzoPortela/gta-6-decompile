@@ -30,7 +30,7 @@ void sub_1414e3a90(void *a1, void *a2, struct s_1414e3a90_2 *a3, uint32_t a4, ui
     } else {
         v4 = v3->f0x60_64;
     }
-    sub_14096f760(v2->f0x10_64, v4,   &v5);
+    ((void (*)(FD_ANYARGS))sub_14096f760)(v2->f0x10_64, v4,   &v5);
     if (!(0.0f >= as_f32((uint32_t)v5))) {
         v6 = *(uint128_t *)a2;
         v7 = (uint32_t)v5;

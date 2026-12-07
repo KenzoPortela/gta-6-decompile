@@ -184,7 +184,7 @@ L_b19:
 break_b29:
     v51 = v34 != -1;
     v52 = *(uint32_u *)(v51 ? (v51 ? (uint64_t)(v34 >> 4) * 208 + (uint64_t)v35 + (uint64_t)(v34 & 0xf) * 12 + 16 : 0) + 8 : (uint64_t)&g_147bc51c8);
-    sub_144d9dab0(&g_149df78b0, __noarg);
+    ((void * (*)(FD_ANYARGS))sub_144d9dab0)(&g_149df78b0, __noarg);
     if (v52 == -1) {
         sub_144d9dab0(&g_149df78b0); return;
     }

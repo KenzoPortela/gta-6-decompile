@@ -9,14 +9,14 @@ struct class_1466261a0 *class_1466261a0::ctor()
 {
     void *v1;
 
-    this->vt = (void *)&g_1466261a0;
-    v1 = (void *)this + 40;
-    memset((void *)this + 8, 0, 1076);
-    sub_140bf2610(v1);
+    this->vt = ((struct class_1466261a0_vtbl *)((void *)&g_1466261a0));
+    v1 = ((char *)((void *)this)) + 40;
+    memset(((char *)((void *)this)) + 8, 0, 1076);
+    sub_140bf2610(((struct s_140bf2610_0 *)(v1)));
     this->f0x458_64 = 0x400000000;
-    sub_144ddb0d0((void *)this + 1120);
-    *(uint128_u *)((void *)this + 1128) = 0;
-    *(uint128_u *)((void *)this + 1138) = 0;
+    sub_144ddb0d0(((char *)((void *)this)) + 1120);
+    *(uint128_u *)(((char *)((void *)this)) + 1128) = 0;
+    *(uint128_u *)(((char *)((void *)this)) + 1138) = 0;
     this->f0x484_32 = 0xffffffff;
     this->f0x488_8 = 0;
     this->f0x490_64 = 0xbff0000000000000;

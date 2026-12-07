@@ -78,13 +78,13 @@ uint64_t class_14653d680::vf3(uint64_t a2)
     if ((uint8_t)v1 != 0) {
         v2 = (struct s_140003970_0 *)sub_14056e4e0(this, (uint32_t)a2);
         sub_140003970(v2);
-        sub_140003970((void *)v2 + 40);
-        sub_140003970((void *)v2 + 80);
-        sub_140003970((void *)v2 + 120);
-        sub_140003970((void *)v2 + 160);
-        sub_140003970((void *)v2 + 200);
-        sub_140003970((void *)v2 + 240);
-        sub_140003970((void *)v2 + 280);
+        sub_140003970(((struct s_140003910_0 *)(((char *)((void *)v2)) + 40)));
+        sub_140003970(((struct s_140003910_0 *)(((char *)((void *)v2)) + 80)));
+        sub_140003970(((struct s_140003910_0 *)(((char *)((void *)v2)) + 120)));
+        sub_140003970(((struct s_140003910_0 *)(((char *)((void *)v2)) + 160)));
+        sub_140003970(((struct s_140003910_0 *)(((char *)((void *)v2)) + 200)));
+        sub_140003970(((struct s_140003910_0 *)(((char *)((void *)v2)) + 240)));
+        sub_140003970(((struct s_140003910_0 *)(((char *)((void *)v2)) + 280)));
         v3 = rol32(0xfffffffe, (uint8_t)a2 & 0x1f);
         v4 = (uint64_t)this + ((uint64_t)((uint32_t)a2 >> 5) << 2) + 24;
         *(uint32_u *)v4 = *(uint32_u *)v4 & v3;
@@ -103,7 +103,7 @@ void sub_140e61870(struct s_140e61870_0 *a1, uint32_t a2, uint32_t a3)
         v2 = (uint8_t)a3 & 0x1f;
         a1->f0x1c_32 = a1->f0x1c_32 | shl32(1, v2);
         a1->f0x20_32 = a1->f0x20_32 & rol32(0xfffffffe, v2);
-        *(uint32_u *)((void *)a1 + (v1 << 2) + 36) = a2;
+        *(uint32_u *)(((char *)((void *)a1)) + (v1 << 2) + 36) = a2;
     }
     return;
 }

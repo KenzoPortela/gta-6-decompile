@@ -78,7 +78,7 @@ L_141212b10:
     *(uint32_u *)&local_288[64] = 0x104883;
     if ((uint8_t)(v1 - 9) < 3) {
         *(uint32_u *)&local_288[64] = 0x104987;
-        sub_143d672a0(a1,   &v3);
+        ((__regs_t (*)(FD_ANYARGS))sub_143d672a0)(a1,   &v3);
         *(uint32_u *)&local_288[212] = v3;
     }
     v4 = a1->f0x9c_32;

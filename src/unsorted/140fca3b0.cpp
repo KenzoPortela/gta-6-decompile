@@ -42,14 +42,14 @@ int32_t sub_140fca410(struct s_140fca410_0 *a1, uint32_t a2, uint32_t a3)
     }
     v2 = v1 - 1;
     v3 = (a3 < v2 ? a3 : v2) + 1;
-    v4 = (void *)a1 + 48;
+    v4 = ((char *)((void *)a1)) + 48;
     v5 = 0;
     while (*(uint32_u *)v4 != a2) {
         v5 = v5 + 1;
         if (v3 == v5) {
             return (int32_t)-(int32_t)(v1 > (int32_t)a3);
         }
-        v4 = v4 + 48;
+        v4 = ((char *)(v4)) + 48;
     }
     return (uint32_t)v5 != a3;
 }

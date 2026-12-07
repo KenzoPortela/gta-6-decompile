@@ -26,7 +26,7 @@ int8_t class_1465cee40::vf5()
 {
     struct s_140f400a0_0 *v1;
 
-    v1 = (struct s_140f400a0_0 *)sub_144db7a60(this->f0x10_64);
+    v1 = (struct s_140f400a0_0 *)sub_144db7a60(((struct s_140214df0_32 *)(this->f0x10_64)));
     if (v1 != NULL) {
         sub_140f400a0(v1, 0);
     }
@@ -192,7 +192,7 @@ L_b12:
         }
     }
     if (v4 != NULL) {
-        sub_140f40380(v4, v3, 0);
+        sub_140f40380(v4, ((struct s_140f40380_1 *)(v3)), 0);
     }
     return;
 }

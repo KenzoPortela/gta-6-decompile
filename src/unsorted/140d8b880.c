@@ -165,7 +165,7 @@ void sub_140d8bb60(void *a1)
 
     v1 = *(uint64_u *)a1;
     if (v1 != 0) {
-        sub_144d9c130(v1, 64);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 64);
     }
     v2 = (struct s_140d8bb60_32 *)sub_144f97130(576);
     if (v2 != NULL) {

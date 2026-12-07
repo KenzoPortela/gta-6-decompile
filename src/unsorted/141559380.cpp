@@ -42,14 +42,14 @@ struct s_14062a410_0 *class_1466ff390::vf16()
         *(ptr_u *)&local_38[8] = (void *)sub_144c8d8a0;
         *(ptr_u *)&local_38[16] = (void *)sub_1401167b0;
         *(ptr_u *)&local_38[24] = (void *)sub_140004380;
-        sub_1453588a0(this->f0x48_64, local_40);
+        sub_1453588a0(((struct class_1463cda20 *)(this->f0x48_64)), local_40);
         sub_140242550(local_38);
     }
-    v3 = (void *)this + 80;
-    if ((uint8_t)sub_14503fa60(v3, 2) == 0) {
+    v3 = ((char *)((void *)this)) + 80;
+    if ((uint8_t)sub_14503fa60(((struct s_1403805c0_0 *)(v3)), 2) == 0) {
         v4 = NULL;
     } else {
-        sub_145100600(v3, &local_48);
+        sub_145100600(((struct s_1403805c0_0 *)(v3)), &local_48);
         v4 = (struct s_14062a410_0 *)local_48;
     }
     v5 = (struct s_14062a410_0 *)sub_14062a3f0(this, v4);
@@ -87,11 +87,11 @@ void class_1466ff390::sub_1415594b0(uint8_t a2, uint64_t a3)
     uint64_t local_30;
 
     if ((this->f0xa8_8 & 1) != 0) {
-        v1 = (void *)this + 80;
-        if ((uint8_t)sub_14503fa60(v1, 2) == 0) {
+        v1 = ((char *)((void *)this)) + 80;
+        if ((uint8_t)sub_14503fa60(((struct s_1403805c0_0 *)(v1)), 2) == 0) {
             v2 = NULL;
         } else {
-            sub_145100600(v1, &local_30);
+            sub_145100600(((struct s_1403805c0_0 *)(v1)), &local_30);
             v2 = (struct s_141191450_0 *)local_30;
         }
         a3 = (uint32_t)a3;
@@ -102,7 +102,7 @@ void class_1466ff390::sub_1415594b0(uint8_t a2, uint64_t a3)
     v3 = this->f0xa8_32;
     this->f0xa8_32 = v3 & 0xfffffffe;
     if (((uint8_t)v3 & 2) != 0 && (uint8_t)a3 == 0) {
-        v4 = (struct s_1415594b0_32 *)sub_14503fa30((void *)this + 80);
+        v4 = (struct s_1415594b0_32 *)sub_14503fa30(((struct s_1403805c0_0 *)(((char *)((void *)this)) + 80)));
         if (v4 != NULL) {
             v5 = (struct s_141559590_0 *)sub_144fdf400(v4->f0x9c_32);
             if (v5 != NULL) {
@@ -112,7 +112,7 @@ void class_1466ff390::sub_1415594b0(uint8_t a2, uint64_t a3)
     }
     this->f0xa8_8 = this->f0xa8_8 & 0xfd;
     if (this->f0xac_32 != 0x1ffff) {
-        sub_141307ff0((void *)this + 172); return;
+        sub_141307ff0(((char *)((void *)this)) + 172); return;
     }
     return;
 }

@@ -25,7 +25,7 @@ void sub_14112e650(struct s_14112e650_0 *a1, uint64_t a2)
         v2 = sub_144f260b0(local_28);
         sub_1412d0510(v1, (uint32_t)v2);
     } else {
-        sub_1400947e0(local_28,   &v3);
+        ((int32_t (*)(FD_ANYARGS))sub_1400947e0)(local_28,   &v3);
         sub_14112e6c0(v1, v3);
     }
     return;

@@ -12,7 +12,7 @@ void *sub_141093ff0(struct s_141093ff0_0 *a1)
     if (v2 == NULL) {
         return v1;
     }
-    return VCALL(v2, 57)(v2, 0);
+    return ((void *)(VCALL(v2, 57)(v2, 0)));
 }
 
 void *class_14639b880::vf1()
@@ -28,5 +28,5 @@ void *class_14639b880::vf1()
         return v2;
     }
     VCALL(v2, 1)(v2);
-    return VCALL(v2, 5)(v2);
+    return ((void *)(VCALL(v2, 5)(v2)));
 }

@@ -38,7 +38,7 @@ void sub_140d89650(void *a1, uint32_t a2)
     v1 = (uint64_t)a2 << 3;
     v2 = 0;
     do {
-        v3 = *(uint64_u *)(a1 + v2);
+        v3 = *(uint64_u *)(((char *)(a1)) + v2);
         local_2c = 0x3fffff;
         sub_1400bf810(v3, &local_2c, 0);
         v4 = local_2c;
@@ -48,7 +48,7 @@ void sub_140d89650(void *a1, uint32_t a2)
         v6 = atomic_add32((uint64_t)&v5->f0xc8_32, 0xffffffff);
         v7 = v5->f0x8c_32;
         if (v7 != -1) {
-            sub_1403d5df0((uint64_t)v7 * 56 + *(uint64_u *)&g_1476765e8);
+            sub_1403d5df0(((struct s_140052c00_37 *)((uint64_t)v7 * 56 + *(uint64_u *)&g_1476765e8)));
         }
     continue_b6:
         v2 = v2 + 8;

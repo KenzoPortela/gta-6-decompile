@@ -99,7 +99,7 @@ void sub_140d66900(struct s_140d66900_0 *a1)
             }
         }
         *(uint64_u *)(v7 == v8 ? (uint64_t)&a1->f0x78_64 : (uint64_t)&v9->f0x8_64) = v8->f0x8_64;
-        sub_144d9c130(v8, 16);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v8, 16);
     continue_b19:;
     } while (v1 != NULL);
     return;

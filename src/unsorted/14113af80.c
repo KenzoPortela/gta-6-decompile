@@ -195,7 +195,7 @@ int32_t sub_14113af80(struct s_14113af80_0 *a1, struct s_14113af80_1 *a2)
         v38 = as_f32(rsqrtss(as_u32(v37)));
         v39 = f32_fma(f32_fma(v38 * v38 * v37, -0.5f, 0.5f), v38, v38) * v37;
         v40 = 1.1754944e-38f <= v37;
-        sub_14000b050(v21, &local_b8, 0,   &v41);
+        ((uint64_t (*)(FD_ANYARGS))sub_14000b050)(v21, &local_b8, 0,   &v41);
         if (a1->f0x8_f32 >= f32_max_x86(as_f32((uint32_t)v41), as_f32((uint32_t)-(int32_t)v40 & as_u32(v39)))) {
             return 0;
         }

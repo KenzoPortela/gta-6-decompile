@@ -8,5 +8,5 @@ void sub_14142f1f0(uint64_t a1)
     if (a1 == 0) {
         return;
     }
-    sub_144d9c130(a1, 16); return;
+    ((void (*)(FD_ANYARGS))sub_144d9c130)(a1, 16); return;
 }

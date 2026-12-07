@@ -15,7 +15,7 @@ uint64_t class_14635e240__vf19(uint64_t a1, struct s_14004dc20_0 *a2)
     if (v1 != NULL) {
         v1 = (struct s_1416226c0_32 *)sub_1407e55b0(v1->f0x9c_32);
         if (v1 != NULL) {
-            return sub_141622700(v1);
+            return ((uint64_t (*)(FD_ANYARGS))sub_141622700)(v1);
         }
     }
     return   (uint64_t)v1;

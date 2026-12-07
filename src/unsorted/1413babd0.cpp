@@ -37,15 +37,15 @@ void class_1463a9328::vf0(struct s_1413babd0_1 *a2)
     v9 = v7 >> 7;
     for (;;) {
         v10 = v9 & v4;
-        v11 = v3 + (uint64_t)v10 * 336;
+        v11 = ((char *)(v3)) + (uint64_t)v10 * 336;
         v12 = *(uint128_t *)v11;
         v13 = movemask8x16(v_eq8x16(v12, v_shuffle8x16(v8, v8, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
         if (v13 != 0) {
-            v14 = v11 + 16;
+            v14 = ((char *)(v11)) + 16;
             v15 = (uint16_t)v13;
             do {
                 v16 = ctz32(v15);
-                if (*(uint32_u *)(v14 + (uint64_t)v16 * 20) != v1) goto continue_1413bad99;
+                if (*(uint32_u *)(((char *)(v14)) + (uint64_t)v16 * 20) != v1) goto continue_1413bad99;
                 v17 = (v10 << 4) | v16;
                 v18 = v16 & 0xf;
                 v19 = (uint64_t)v3 + (uint64_t)(v17 >> 4) * 336 + v18 * 20;
@@ -61,7 +61,7 @@ void class_1463a9328::vf0(struct s_1413babd0_1 *a2)
                     v22 = 0x1ffff;
                 } else {
                     v23 = v21->f0x30_8;
-                    v24 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)v23 << 3));
+                    v24 = ((struct s_1400019e0_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)v23 << 3))));
                     v25 = (uint32_t)(((uint64_t)v21 - v24->f0x0_64) / v24->f0x8_32) & 0x1ffff;
                     v22 = (((uint32_t)v23 & 0x1f) << 17) | v25 | ((*(uint32_u *)(v24->f0x28_64 + ((uint64_t)v25 << 2)) << 5) & 0xffc00000);
                 }
@@ -71,7 +71,7 @@ void class_1463a9328::vf0(struct s_1413babd0_1 *a2)
                     v27 = 0x1ffff;
                 } else {
                     v28 = v26->f0x30_8;
-                    v29 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)v28 << 3));
+                    v29 = ((struct s_1400019e0_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)v28 << 3))));
                     v30 = (uint32_t)(((uint64_t)v26 - v29->f0x0_64) / v29->f0x8_32) & 0x1ffff;
                     v27 = (((uint32_t)v28 & 0x1f) << 17) | v30 | ((*(uint32_u *)(v29->f0x28_64 + ((uint64_t)v30 << 2)) << 5) & 0xffc00000);
                 }

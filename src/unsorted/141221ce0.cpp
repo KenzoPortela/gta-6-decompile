@@ -13,5 +13,5 @@ uint64_t class_14625e170::vf58()
     if (v1 == NULL) {
         return 0;
     }
-    return sub_145299800(v1, 0, 0);
+    return ((uint64_t)(sub_145299800(v1, 0, 0)));
 }

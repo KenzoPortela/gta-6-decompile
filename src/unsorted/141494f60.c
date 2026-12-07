@@ -7,7 +7,7 @@
 
 uint64_t sub_141494f60(uint32_t a1)
 {
-    return sub_141494f90(sub_141494f80(a1), __noarg);
+    return ((uint64_t (*)(FD_ANYARGS))sub_141494f90)(sub_141494f80(a1), __noarg);
 }
 
 uint64_t sub_141494f80(uint32_t a1)

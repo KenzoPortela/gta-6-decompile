@@ -16,7 +16,7 @@ __regs_t sub_140e0f5a0(struct s_140e0f5a0_0 *a1)
     if (v1 == NULL) {
         v2 = 0;
     } else {
-        sub_144e409c0(v1, &local_38,   &v1);
+        ((void (*)(FD_ANYARGS))sub_144e409c0)(v1, &local_38,   &v1);
         v2 = local_38;
     }
     v3 = v_shuffle32x4(v_fmul32x4(v2, *(uint128_u *)((void *)a1 + 80)), 0, 0, 1, 2, 7);

@@ -150,12 +150,12 @@ void sub_141303fe0(struct s_141303fe0_0 *a1, struct s_141303fe0_1 *a2, void *a3)
         return;
     }
     v2 = a2->f0x9c_32;
-    if (sub_144dd7510(v2, 112)   != 0) {
+    if (((uint64_t (*)(FD_ANYARGS))sub_144dd7510)(v2, 112)   != 0) {
         return;
     }
-    v3 = sub_144edb7b0(v2, 112);
+    v3 = ((void * (*)(FD_ANYARGS))sub_144edb7b0)(v2, 112);
     if (v3 != 0) {
-        v4 = (struct s_141303fe0_32 *)sub_145451d80(v3, 112);
+        v4 = (struct s_141303fe0_32 *)((void * (*)(FD_ANYARGS))sub_145451d80)(v3, 112);
         if (v4 != NULL && (v4->f0x39_8 & 0x10) != 0) {
             return;
         }

@@ -34,7 +34,7 @@ void sub_140ea5930(struct s_140ea5930_0 *a1, struct s_140ea5930_1 *a2)
         v5 = as_f32((uint32_t)sub_1407e5250(a2->f0x9c_32));
     }
     v6 = f32_min_x86(as_f32((uint32_t)v4), v5);
-    sub_140ea5a00(  &v7);
+    ((void (*)(FD_ANYARGS))sub_140ea5a00)(  &v7);
     v8 = v6 * as_f32((uint32_t)v7);
     if (v8 > 0.0f) {
         if ((uint32_t)v3 != 0) {

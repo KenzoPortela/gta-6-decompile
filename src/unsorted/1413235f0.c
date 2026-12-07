@@ -49,7 +49,7 @@ void *sub_1413235f0(struct s_141323730_0 *a1, uint32_t a2, void *a3)
     v1 = *(uint64_t __seg_gs *)0x58;
     v2 = *(ptr_u *)(v1 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3));
     if (v2->f0x8_8 == 0) {
-        sub_1455db994(  &v2);
+        ((void (*)(FD_ANYARGS))sub_1455db994)(  &v2);
         v1 = __clobbered_rcx;
     }
     *(uint32_u *)&local_54[24] = 1;
@@ -126,7 +126,7 @@ uint64_t sub_141323730(struct s_141323730_0 *a1, struct s_141323950_1 *a2)
         return sub_141323920(a1, a2);
     }
     v4 = a1->f0x9c_32;
-    v5 = (struct s_141323730_32 *)sub_144da10f0(v4, 112);
+    v5 = (struct s_141323730_32 *)((uint64_t (*)(FD_ANYARGS))sub_144da10f0)(v4, 112);
     if (v5 != NULL) {
         v6 = (struct s_145311de0_0 *)sub_144f3ea40(v5->f0x650_64, 398);
         if (v6 == NULL) {

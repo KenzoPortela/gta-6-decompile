@@ -29,7 +29,7 @@ uint64_t class_1461fa450::vf26(struct s_1404e9260_1 *a2)
         a2->f0x7c_32 = *(uint32_u *)&g_14abbef40;
     }
     v2 = (void *)this->f0x38_64;
-    v3 = sub_1404e92f0(this->f0x30_32, v2, a2,   &v1);
+    v3 = ((float (*)(FD_ANYARGS))sub_1404e92f0)(this->f0x30_32, v2, a2,   &v1);
     v4 = this->f0x40_16;
     if (v4 == 0) {
         return v1;
@@ -44,7 +44,7 @@ uint64_t class_1461fa450::vf26(struct s_1404e9260_1 *a2)
             goto continue_b10;
         }
         v9 = v5 << 3;
-        v10 = *(ptr_u *)(v2 + v9);
+        v10 = ((struct s_140327650_32 *)(*(ptr_u *)(((char *)(v2)) + v9)));
         if (!(as_f32((uint32_t)v3) >= v10->f0xc_f32)) {
             v1 = v8;
             goto continue_b10;
@@ -82,7 +82,7 @@ uint64_t class_1461fa450::vf26(struct s_1404e9260_1 *a2)
         if (v1 != 0) {
             sub_142514c40(this, (uint32_t)v5, *(uint32_u *)(v1 + 156), (uint8_t)rbp);
             v2 = (void *)this->f0x38_64;
-            v1 = *(uint64_u *)(v2 + v9);
+            v1 = *(uint64_u *)(((char *)(v2)) + v9);
             v12 = *(uint8_t *)(v1 + 20);
         }
         if (v12 == 1) {

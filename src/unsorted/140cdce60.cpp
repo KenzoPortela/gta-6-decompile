@@ -8,10 +8,10 @@
 void class_1461a2c90::vf55(uint32_t a2)
 {
     if ((a2 & 0x600) != 0) {
-        sub_140cdceb0(this);
+        sub_140cdceb0(((struct s_14050c330_0 *)(this)));
     }
     if (((uint8_t)a2 & 0x10) == 0 || this->f0x1df_8 == 0) {
         return;
     }
-    sub_14076c100(this, 1536); return;
+    sub_14076c100(((struct s_14050c330_0 *)(this)), 1536); return;
 }

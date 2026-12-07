@@ -192,7 +192,7 @@ int8_t sub_140e16cb0(struct s_140e16cb0_0 *a1, struct s_140e16cb0_1 *a2)
     v9 = sub_140140130(v5, 0x86451650, &local_34);
     a1->f0x8_8 = (v7 == 0) | (v8 == 0) | (((local_34 != -1) & (uint8_t)v9) | (v6 == 0));
     a1->f0x9_8 = (v7 - 1 < 2) | (v6 - 1 < 2) | (v8 - 1 < 2);
-    v10 = sub_140e16e20(a1->f0x0_64, __noarg);
+    v10 = ((int32_t (*)(FD_ANYARGS))sub_140e16e20)(a1->f0x0_64, __noarg);
     a1->f0x19_8 = v10;
     return 1;
 }
@@ -729,7 +729,7 @@ void sub_140e179a0(struct s_140e179a0_0 *a1, struct s_140e179a0_1 *a2)
         v25 = *(uint32_u *)v18;
         local_be4 = v24;
         if ((uint8_t)sub_140e18500(v25, a2) != 0) {
-            v26 = sub_140e1c510(v10, (void *)a1 + 48, a2->f0x17_8, (uint8_t)local_be4, local_bfe, 0x3f800000, 0xffffffff,   &v23);
+            v26 = ((uint64_t)(((__regs_t (*)(FD_ANYARGS))sub_140e1c510)(v10, (void *)a1 + 48, a2->f0x17_8, (uint8_t)local_be4, local_bfe, 0x3f800000, 0xffffffff,   &v23)).reg[0]);
             local_be8 = (v26 & 0xffffffffffffff00) | 1;
         } else {
             local_be8 = 0;
@@ -759,7 +759,7 @@ void sub_140e179a0(struct s_140e179a0_0 *a1, struct s_140e179a0_1 *a2)
     if (!v22) {
         v30 = (uint32_t)v23;
         local_ba8 = v_fmuladd32x4(v17, v_shuffle32x4(v30, v30, 0, 0, 0, 0), *(uint128_u *)((void *)a1 + 96));
-        sub_140e1a180(v10, &local_ba8, &local_ad8, 0.0,   &v31);
+        ((uint128_t (*)(FD_ANYARGS))sub_140e1a180)(v10, &local_ba8, &local_ad8, 0.0,   &v31);
         local_bd4 = v31;
     }
     sub_14017c310(v7, *(uint32_u *)&g_149a629f8, &local_bd4, 2);
@@ -1147,7 +1147,7 @@ uint64_t sub_140e18790(struct s_140e18790_0 *a1, struct s_140e18790_1 *a2, void 
     v10 = (struct s_140066b50_0 *)sub_144e6e9f0(sub_144e6ea40(a4->f0x9c_32));
     v11 = sub_1401ff510(v10, *(uint32_u *)&g_149a629f8);
     if (v4 != 0) {
-        sub_140e1c510(a4, (void *)a1 + 48, v3->f0x17_8, v2, v5, 0x3f800000, 0xffffffff,   &v12);
+        ((__regs_t (*)(FD_ANYARGS))sub_140e1c510)(a4, (void *)a1 + 48, v3->f0x17_8, v2, v5, 0x3f800000, 0xffffffff,   &v12);
     } else {
         v12 = 0;
     }

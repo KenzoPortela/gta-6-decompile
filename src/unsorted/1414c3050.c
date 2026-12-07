@@ -401,7 +401,7 @@ L_b13:
             v28 = v27->f0x308_32;
             v30 = f32_unordered(v29, -1.0f);
             if (!f32_lessgreater(v29, -1.0f) && !v30) {
-                sub_1440eedd0(a1->f0x8_64, __noarg, v27->f0x30c_32,   &v28);
+                ((__regs_t (*)(FD_ANYARGS))sub_1440eedd0)(a1->f0x8_64, __noarg, v27->f0x30c_32,   &v28);
             }
         }
         v31 = as_f32((uint32_t)sub_1440eee50(a1, v10));
@@ -825,10 +825,10 @@ void sub_1414c3a70(struct s_1414c3a70_0 *a1)
                                 v68 = v67->f0x300_32;
                                 v70 = f32_unordered(v69, -1.0f);
                                 if (!f32_lessgreater(v69, -1.0f) && !v70) {
-                                    sub_1440efcb0(__noarg, v67->f0x304_32,   &v68);
+                                    ((__regs_t (*)(FD_ANYARGS))sub_1440efcb0)(__noarg, v67->f0x304_32,   &v68);
                                 }
                             }
-                            sub_1440efd00(a1, v33, local_10c, v13,   &v71);
+                            ((void (*)(FD_ANYARGS))sub_1440efd00)(a1, v33, local_10c, v13,   &v71);
                             v72 = v42 == 0;
                             if (!v72) {
                                 v71 = insert128(v71, as_u32(as_f32((uint32_t)v71) * *(float_u *)&g_14a9ad7fc), 0, 32);

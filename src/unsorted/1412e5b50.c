@@ -322,7 +322,7 @@ int32_t sub_1412e6040(struct s_1412e6040_0 *a1)
                 }
             }
             v12 = (struct s_1412e6040_32 *)sub_144da31b0(a1);
-            sub_14526a630(v12->f0xd4_16 * *(uint32_u *)&g_14ab73a8c + *(uint64_u *)(*(uint64_u *)&g_14ab73aa0 + (uint64_t)v12->f0x7e_8 * 0x8ad0 + 0x8ac0),   &v13);
+            ((void (*)(FD_ANYARGS))sub_14526a630)(v12->f0xd4_16 * *(uint32_u *)&g_14ab73a8c + *(uint64_u *)(*(uint64_u *)&g_14ab73aa0 + (uint64_t)v12->f0x7e_8 * 0x8ad0 + 0x8ac0),   &v13);
             a1->f0x88_32 = v13;
             sub_1412e5d30(a1);
             v14 = (struct s_1412e6040_33 *)sub_144da31b0(a1);

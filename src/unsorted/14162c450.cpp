@@ -22,7 +22,7 @@ uint64_t sub_14162c450(uint64_t a1, uint64_t a2)
         if (((v2 != 0) | ((uint32_t)v1 != (uint32_t)a1)) == 0) {
             return (v2 & 0xffffffffffffff00) | 1;
         }
-        sub_141ffe090(local_28, local_30);
+        sub_141ffe090(((struct s_140014c20_0 *)(local_28)), ((struct s_140005030_32 *)(local_30)));
         if (*(uint32_u *)local_30 != 0) {
             v3 = sub_14162c450(a1, *(uint64_u *)local_30);
             return v3;

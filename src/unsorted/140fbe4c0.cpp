@@ -18,7 +18,7 @@ void class_146368070::vf19(struct s_140fbe4c0_1 *a2)
     uint32_t v5;
     int32_t v6;
 
-    v1 = (struct s_140fbe4c0_32 *)sub_144e6ea00(a2, this->f0x8_32);
+    v1 = (struct s_140fbe4c0_32 *)sub_144e6ea00(((struct s_14004dc20_0 *)(a2)), this->f0x8_32);
     if (v1 == NULL) {
         return;
     }
@@ -36,7 +36,7 @@ void class_146368070::vf19(struct s_140fbe4c0_1 *a2)
         v6 = this->f0x10_32 - v5;
         v7 = (uint64_t)(uint32_t)v4 * 0x5cdcfaa7 + (v4 >> 32);
         *(uint64_u *)&g_146df5b88 = v7;
-        sub_140fbe570(v2, f32_to_i32_trunc((float)v6 * 3.0517578e-5f * (float)(int32_t)((uint32_t)v7 & 0x7fff)) + v5, (uint8_t)v7); return;
+        ((void (*)(FD_ANYARGS))sub_140fbe570)(v2, f32_to_i32_trunc((float)v6 * 3.0517578e-5f * (float)(int32_t)((uint32_t)v7 & 0x7fff)) + v5, (uint8_t)v7); return;
     }
     return;
 }

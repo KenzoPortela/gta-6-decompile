@@ -48,7 +48,7 @@ void sub_140e9d410(struct class_1466a5a40 *a1)
     }
     v8 = (uint8_t)sub_14527f5c0(v2, 0, 0, 1);
     v9 = v4 & v8;
-    sub_140f2f4f0(v5, v9 ^ 1, 0);
+    ((void (*)(FD_ANYARGS))sub_140f2f4f0)(v5, v9 ^ 1, 0);
     if (v9 != 0) {
         return;
     }
@@ -57,7 +57,7 @@ void sub_140e9d410(struct class_1466a5a40 *a1)
     *(uint8_t *)v11 = (*(uint8_t *)v11 & 0xef) | (((~(uint8_t)v10 | v4) & 1) << 4);
     v12 = a1->f0x158_64 + 164;
     *(uint8_t *)v12 = (*(uint8_t *)v12 & 0xbf) | (v8 << 6);
-    sub_140e9d550(a1->f0x158_64, (uint8_t)v10, __noarg); return;
+    ((void (*)(FD_ANYARGS))sub_140e9d550)(a1->f0x158_64, (uint8_t)v10, __noarg); return;
 }
 
 void sub_140e9d550(struct s_140e9d550_0 *a1, uint8_t a2)

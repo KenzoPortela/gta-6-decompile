@@ -16,7 +16,7 @@ int8_t class_146627e80::vf32()
         v2 = 0;
     } else {
         v3 = (void *)this->f0x648_64;
-        v4 = sub_140db62b0(*(uint64_u *)v3);
+        v4 = sub_140db62b0(((struct s_140db62b0_0 *)(*(uint64_u *)v3)));
         if ((uint8_t)v4 != 0) {
             v2 = 1;
         } else {
@@ -27,7 +27,7 @@ int8_t class_146627e80::vf32()
                     v6 = v1;
                     break;
                 }
-                v4 = sub_140db62b0(*(uint64_u *)(v3 + (v6 << 3) + 8));
+                v4 = sub_140db62b0(((struct s_140db62b0_0 *)(*(uint64_u *)(((char *)(v3)) + (v6 << 3) + 8))));
                 v6 = v6 + 1;
                 if ((uint8_t)v4 != 0) break;
             }

@@ -17,15 +17,15 @@ float class_14667bc70::vf24()
     v5 = f32_max_x86(as_f32((uint32_t)v3), as_f32((uint32_t)v4));
     v6 = insert128(v3, as_u32(v5), 0, 32);
     this->f0x14_f32 = f32_sqrt(f32_fma(v5, v5, v2 * v2));
-    v7 = *(uint128_t *)((void *)this + 64);
+    v7 = *(uint128_t *)(((char *)((void *)this)) + 64);
     v8 = v_shuffle32x4(v6, (uint128_t)as_u32(v2 * 0.5f), 0, 4, 2, 3);
     v9 = v_fsub32x4(v7, v_shuffle32x4(v8, v6, 0, 1, 4, 4));
     this->f0x30_64 = v9;
     this->f0x38_32 = (uint32_t)(v9 >> 64);
-    v10 = (void *)this + 32;
+    v10 = ((char *)((void *)this)) + 32;
     *(uint128_t *)v10 = v_shuffle32x4(v_fadd32x4(v_shuffle32x4(v8, v6, 0, 1, 4, 3), v7), *(uint128_u *)v10, 0, 1, 2, 7);
     sub_14143aef0(v3, v4, v2, &local_58);
-    v11 = (void *)this + 96;
+    v11 = ((char *)((void *)this)) + 96;
     *(uint128_t *)v11 = v_shuffle32x4(local_58, *(uint128_u *)v11, 0, 1, 2, 7);
     v12 = as_f32((uint32_t)v4) + as_f32((uint32_t)v3);
     v13 = f32_fma(-v12, v12, as_f32((uint32_t)v4) * as_f32((uint32_t)v3)) * -1.0471976f * v2;

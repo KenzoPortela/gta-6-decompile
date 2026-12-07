@@ -239,6 +239,6 @@ int32_t sub_1413199d0(struct s_1413199d0_0 *a1, struct s_1413199d0_1 *a2, struct
     *(uint32_u *)&local_d8[28] = v46;
     *(uint64_u *)&local_d8[32] = v50;
     *(uint32_u *)&local_d8[40] = v51;
-    v52 = sub_144f3f090(local_d8, (uint8_t)v51);
+    v52 = ((void * (*)(FD_ANYARGS))sub_144f3f090)(local_d8, (uint8_t)v51);
     return (uint64_t)(*(uint64_u *)v52 == 0 ? *(uint32_u *)&local_e6[10] : 1);
 }

@@ -13,5 +13,5 @@ struct s_1400535c0_34 *class_146395230::vf4(uint64_t a2, uint64_t a3, uint64_t a
     if (v1 == NULL) {
         return v1;
     }
-    return sub_141011b00(v1, a2, a3, a4);
+    return ((struct s_1400535c0_34 *)(sub_141011b00(v1, ((void *)(a2)), a3, ((void *)(a4)))));
 }

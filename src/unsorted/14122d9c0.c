@@ -95,11 +95,11 @@ int8_t sub_14122d9d0(struct s_14122d9d0_0 *a1)
         v7->f0x12522_8 = v7->f0x12522_8 | 0x20;
     }
     sub_1426038c0(0);
-    sub_14200dc70(0);
+    ((void (*)(FD_ANYARGS))sub_14200dc70)(0);
     v12 = a1->f0xc_32;
     v13 = *(int32_u *)&g_14a210d14;
     v14 = sub_1450e52e0(*(uint64_u *)(*(uint64_u *)&g_149c3b740 + 1312), 42);
-    sub_144ff4a70(local_98, 42);
+    ((struct s_144ff4a70_0 * (*)(FD_ANYARGS))sub_144ff4a70)(local_98, 42);
     *(ptr_u *)local_98 = (void *)sub_1455bc880;
     *(ptr_u *)&local_98[8] = (void *)sub_145383100;
     sub_144fc6c00();

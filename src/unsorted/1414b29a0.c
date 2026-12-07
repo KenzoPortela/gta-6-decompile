@@ -58,7 +58,7 @@ void sub_1414b2a40(struct s_144e4f4f0_0 *a1, struct s_1414b2a40_1 *a2)
         return;
     }
     v2 = a2->f0x17_8;
-    sub_144e700f0(&local_43c, a2->f0x0_32, 5);
+    ((void (*)(FD_ANYARGS))sub_144e700f0)(&local_43c, a2->f0x0_32, 5);
     v3 = local_43c;
     if ((~v3 & 0xfffffff) != 0) {
         v4 = (struct s_1414b2b20_0 *)sub_144e4f4f0(a1, v3);

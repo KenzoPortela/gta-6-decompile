@@ -216,7 +216,7 @@ int32_t sub_1414a00d0(struct class_1463c0050 *a1, struct s_1414a00d0_1 *a2)
     if ((uint8_t)sub_140d8aa30(a1, 0) != 0) {
         return 0;
     }
-    if ((uint8_t)sub_1414a0460(a2->f0x9c_32, 0)   == 0) {
+    if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_1414a0460)(a2->f0x9c_32, 0)   == 0) {
         return 0;
     }
     v1 = a2->f0x9c_32;

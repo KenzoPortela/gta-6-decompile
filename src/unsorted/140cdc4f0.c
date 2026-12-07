@@ -41,7 +41,7 @@ int8_t sub_140cdc4f0(uint64_t a1, uint64_t a2, uint128_t a3)
     sub_1450ce8f0(*(uint64_u *)v3);
     v4 = *(ptr_u *)&g_149188b50;
     local_18 = v_sitof32x4(v_zext16to32x4((uint64_t)v_umax16x8(v_lshr16x8((uint128_t)*(uint32_u *)(v4->f0x8_64 + 56), (uint64_t)(((uint32_t)v4->f0x12_8 >> 1) & 0xf)), u128(0x1000100010001, 0x1000100010001))));
-    sub_145004770(&local_18, 1);
+    ((uint64_t (*)(FD_ANYARGS))sub_145004770)(&local_18, 1);
     sub_145338ca0(1);
     sub_1450cc930();
     sub_1450ccb70();

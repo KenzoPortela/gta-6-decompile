@@ -60,7 +60,7 @@ int8_t sub_14135b690(struct s_14135b690_0 *a1, struct s_14135b690_1 *a2, struct 
         v17 = *(uint32_u *)v16;
         v18 = (struct s_14135b690_33 *)sub_14087c1d0(a1->f0x4_32, a1->f0x8_64, v17, 0);
         if (v18 == NULL) {
-            v19 = (struct s_14135b690_35 *)sub_14087c1f0(a1, v17, 0, 0);
+            v19 = (struct s_14135b690_35 *)((void * (*)(FD_ANYARGS))sub_14087c1f0)(a1, v17, 0, 0);
             v19->f0x8_8 = v19->f0x8_8 | 2;
             v19->f0x6_16 = v19->f0x6_16 | (uint16_t)v14;
             v2 = ((uint64_t)v19 & 0xffffffffffffff00) | 1;
@@ -72,7 +72,7 @@ int8_t sub_14135b690(struct s_14135b690_0 *a1, struct s_14135b690_1 *a2, struct 
             if (*(uint32_u *)(v16 + 8) != -1) {
                 v23 = (struct s_14135b690_34 *)(uint64_t)v21;
             } else {
-                v23 = (struct s_14135b690_34 *)sub_14135b870(a3->f0x0_64, a3->f0x8_32, v17, 0);
+                v23 = (struct s_14135b690_34 *)((void * (*)(FD_ANYARGS))sub_14135b870)(a3->f0x0_64, a3->f0x8_32, v17, 0);
                 if (v23 != NULL && v17 == v23->f0x0_32 && *(uint8_t *)(v16 + 4) == v23->f0x4_8) {
                     v24 = v23->f0x8_32;
                     v25 = v24 == -1;

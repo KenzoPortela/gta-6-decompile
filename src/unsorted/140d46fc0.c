@@ -40,7 +40,7 @@ void sub_140d46fc0(struct s_140d46fc0_0 *a1)
         v7 = a1->f0xa74_f32;
         v8 = (void *)a1 + 2536;
         sub_144ef0d70(v8, f32_min_x86(v7, 1.0f), f32_min_x86(v7 * 0.1f, 1.0f) * 0.001f);
-        sub_145123bd0(v8, v5, *(uint32_u *)&g_14abbef40,   &v9);
+        ((int8_t (*)(FD_ANYARGS))sub_145123bd0)(v8, v5, *(uint32_u *)&g_14abbef40,   &v9);
         v6 = v9;
     }
     v10 = (struct s_140d46fc0_32 *)a1->f0x8_64;

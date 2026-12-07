@@ -48,7 +48,7 @@ void class_1463d2f20::vf4()
                     do {
                         v9 = (void *)(v6 + v8);
                         if (v9 != NULL) {
-                            sub_14138ce90(v9);
+                            sub_14138ce90(((struct s_1402150f0_33 *)(v9)));
                         }
                         v8 = v8 + 12;
                     } while (v7 != v8);
@@ -60,9 +60,9 @@ void class_1463d2f20::vf4()
                     v11 = (uint64_t)((uint32_t)v4 << 2) * 3;
                     v12 = 0;
                     do {
-                        v13 = v10 + v12;
+                        v13 = ((char *)(v10)) + v12;
                         v14 = (void *)(v6 + v12);
-                        *(uint32_u *)(v14 + 8) = *(uint32_u *)(v13 + 8);
+                        *(uint32_u *)(((char *)(v14)) + 8) = *(uint32_u *)(((char *)(v13)) + 8);
                         *(uint64_u *)v14 = *(uint64_u *)v13;
                         v12 = v12 + 12;
                     } while (v11 != v12);

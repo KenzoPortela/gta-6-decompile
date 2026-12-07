@@ -17,7 +17,7 @@ struct class_1466a5770 *class_146542e70__vf4(uint64_t a1, uint64_t a2)
     void *v9;
     struct class_1466a5770 *v10;
 
-    v1 = *(ptr_u *)&g_149feefc0;
+    v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_149feefc0));
     v2 = v1->f0x20_64;
     for (;;) {
         if ((uint32_t)v2 == 0x1fffe) break;
@@ -31,7 +31,7 @@ struct class_1466a5770 *class_146542e70__vf4(uint64_t a1, uint64_t a2)
             *(uint32_u *)v8 = *(uint32_u *)v8 | v1->f0x30_32;
             v9 = (void *)v1->f0x0_64;
             if (v9 == NULL) break;
-            v10 = v9 + v1->f0x8_32 * (uint32_t)v2;
+            v10 = ((struct class_1466a5770 *)(((char *)(v9)) + v1->f0x8_32 * (uint32_t)v2));
             if (v1->f0x18_64 != 0) {
                 sub_14004c030(v1, v10);
             }
@@ -52,23 +52,23 @@ struct class_1466a5770 *class_1466a5770::ctor(uint64_t a2)
     uint32_t v7;
     void *v9, *v10;
 
-    ((struct class_14647b600 *)((struct class_14647b600 *)self))->ctor(a2);
-    self->vt = (void *)&g_1466a5770;
-    *(uint64_u *)((void *)self + 32) = 0;
-    *(uint64_u *)((void *)self + 40) = 0x3f80000000000000;
-    *(uint128_t *)((void *)self + 48) = 0;
-    *(uint64_u *)((void *)self + 64) = 0x3f8000003f800000;
-    *(uint64_u *)((void *)self + 72) = 0x3f8000003f800000;
-    *(uint64_u *)((void *)self + 80) = 0;
-    *(uint64_u *)((void *)self + 88) = 0x3f80000000000000;
-    *(uint128_t *)((void *)self + 96) = 0;
-    *(uint64_u *)((void *)self + 112) = 0x3f8000003f800000;
-    *(uint64_u *)((void *)self + 120) = 0x3f8000003f800000;
+    ((struct class_14647b600 *)((struct class_14647b600 *)self))->ctor(((void *)(a2)));
+    self->vt = ((struct class_1466a5770_vtbl *)((void *)&g_1466a5770));
+    *(uint64_u *)(((char *)((void *)self)) + 32) = 0;
+    *(uint64_u *)(((char *)((void *)self)) + 40) = 0x3f80000000000000;
+    *(uint128_t *)(((char *)((void *)self)) + 48) = 0;
+    *(uint64_u *)(((char *)((void *)self)) + 64) = 0x3f8000003f800000;
+    *(uint64_u *)(((char *)((void *)self)) + 72) = 0x3f8000003f800000;
+    *(uint64_u *)(((char *)((void *)self)) + 80) = 0;
+    *(uint64_u *)(((char *)((void *)self)) + 88) = 0x3f80000000000000;
+    *(uint128_t *)(((char *)((void *)self)) + 96) = 0;
+    *(uint64_u *)(((char *)((void *)self)) + 112) = 0x3f8000003f800000;
+    *(uint64_u *)(((char *)((void *)self)) + 120) = 0x3f8000003f800000;
     self->f0xa0_32 = 0;
-    *(v256_u *)((void *)self + 128) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)self)) + 128) = v256(0, 0, 0, 0);
     *(v256_u *)&self->f0xb8_64 = v256(0, 0, 0, 0);
-    *(v256_u *)((void *)self + 196) = v256(0, 0, 0, 0);
-    v1 = *(ptr_u *)&g_149feef08;
+    *(v256_u *)(((char *)((void *)self)) + 196) = v256(0, 0, 0, 0);
+    v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_149feef08));
     if (v1->f0xc_32 == v1->f0x10_32) {
         return self;
     }
@@ -85,7 +85,7 @@ struct class_1466a5770 *class_1466a5770::ctor(uint64_t a2)
             *(uint32_u *)v8 = *(uint32_u *)v8 | v1->f0x30_32;
             v9 = (void *)v1->f0x0_64;
             if (v9 == NULL) break;
-            v10 = v9 + v1->f0x8_32 * (uint32_t)v2;
+            v10 = ((char *)(v9)) + v1->f0x8_32 * (uint32_t)v2;
             if (v1->f0x18_64 != 0) {
                 sub_14004c030(v1, v10);
             }
@@ -100,12 +100,12 @@ struct class_1466a5770 *class_1466a5770::ctor(uint64_t a2)
 
 void *sub_1414c5720(void *a1)
 {
-    *(v256_u *)(a1 + 96) = v256(0, 0, 0, 0);
-    *(v256_u *)(a1 + 64) = v256(0, 0, 0, 0);
-    *(v256_u *)(a1 + 32) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)(a1)) + 96) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)(a1)) + 64) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)(a1)) + 32) = v256(0, 0, 0, 0);
     *(v256_u *)a1 = v256(0, 0, 0, 0);
-    *(v256_u *)(a1 + 132) = v256(0, 0, 0, 0);
-    *(v256_u *)(a1 + 164) = v256(0, 0, 0, 0);
-    *(v256_u *)(a1 + 196) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)(a1)) + 132) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)(a1)) + 164) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)(a1)) + 196) = v256(0, 0, 0, 0);
     return a1;
 }

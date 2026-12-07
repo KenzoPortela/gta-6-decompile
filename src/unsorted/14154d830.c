@@ -105,7 +105,7 @@ L_b21:
         *(uint32_u *)&local_3d8[768] = (uint32_t)sub_140638fe0((uint8_t)a1->f0xa28_32, 22, 1);
         *(uint8_t *)&local_5e[28] = *(uint8_t *)&local_5e[28] | 2;
         *(uint8_t *)&local_5e[22] = 0;
-        sub_1451e3e90(0x9b32e42a, (*(uint8_t *)(*(uint64_u *)(a1->f0x8_64 + 64) + 1664) & 0x10) >> 4,   &v14);
+        ((void (*)(FD_ANYARGS))sub_1451e3e90)(0x9b32e42a, (*(uint8_t *)(*(uint64_u *)(a1->f0x8_64 + 64) + 1664) & 0x10) >> 4,   &v14);
         *(uint32_u *)&local_5e[18] = v14;
         *(uint8_t *)&local_5e[30] = *(uint8_t *)&local_5e[30] | 2;
         sub_1404a7310(a1->f0x8_64, local_3f8, 0, local_3d8, 1);

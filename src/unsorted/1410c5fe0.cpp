@@ -30,19 +30,19 @@ void sub_1410c5fe0(struct s_1410c5fe0_0 *a1, struct s_1410c5fe0_1 *a2)
             do {
                 v8 = (void *)(v5 - 72);
                 if (v5 != 72) {
-                    sub_1409ef710(v8, (void *)v6 - 72);
-                    *(uint128_u *)(v5 - 16) = *(uint128_u *)((void *)v6 - 16);
+                    sub_1409ef710(((struct s_1409ef5a0_0 *)(v8)), ((struct s_1409ef5a0_0 *)(((char *)((void *)v6)) - 72)));
+                    *(uint128_u *)(v5 - 16) = *(uint128_u *)(((char *)((void *)v6)) - 16);
                     *(uint128_u *)v5 = 0;
-                    sub_1410c5fe0(v5, v6);
+                    sub_1410c5fe0(((struct s_140253d00_0 *)(v5)), v6);
                 }
                 v5 = v5 + 88;
-                v6 = (void *)v6 + 88;
+                v6 = ((struct s_140058f30_0 *)(((char *)((void *)v6)) + 88));
                 v7 = v7 - 88;
             } while (v7 != 0);
             do {
                 sub_140bfec60(v4);
                 ((struct class_14655d110 *)((struct class_14655d110 *)((uint64_t)v4 - 48)))->dtor();
-                v4 = (void *)v4 + 88;
+                v4 = ((struct s_140058f30_0 *)(((char *)((void *)v4)) + 88));
                 v3 = v3 - 88;
             } while (v3 != 0);
         }

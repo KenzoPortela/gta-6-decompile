@@ -295,7 +295,7 @@ void sub_1413fca50(struct class_1465a8b10 *a1)
                 v81 = (void *)(v25 + 144);
                 if (v80 == *(uint32_u *)v81) {
                     v82 = v80 >> 1;
-                    sub_1413fd7f0(v81, (v80 > 1 ? v82 : 1) + v80, (uint8_t)v82);
+                    ((void (*)(FD_ANYARGS))sub_1413fd7f0)(v81, (v80 > 1 ? v82 : 1) + v80, (uint8_t)v82);
                     v83 = *(uint32_u *)v79;
                 } else {
                     v83 = v80;
@@ -308,7 +308,7 @@ void sub_1413fca50(struct class_1465a8b10 *a1)
                 v87 = (void *)(v25 + 176);
                 if (v86 == *(uint32_u *)v87) {
                     v88 = v86 >> 1;
-                    sub_1413fd7f0(v87, (v86 > 1 ? v88 : 1) + v86, (uint8_t)v88);
+                    ((void (*)(FD_ANYARGS))sub_1413fd7f0)(v87, (v86 > 1 ? v88 : 1) + v86, (uint8_t)v88);
                     v89 = *(uint32_u *)v85;
                 } else {
                     v89 = v86;
@@ -321,7 +321,7 @@ void sub_1413fca50(struct class_1465a8b10 *a1)
                 v93 = (void *)(v25 + 208);
                 if (v92 == *(uint32_u *)v93) {
                     v94 = v92 >> 1;
-                    sub_1413fd7f0(v93, (v92 > 1 ? v94 : 1) + v92, (uint8_t)v94);
+                    ((void (*)(FD_ANYARGS))sub_1413fd7f0)(v93, (v92 > 1 ? v94 : 1) + v92, (uint8_t)v94);
                     v95 = *(uint32_u *)v91;
                 } else {
                     v95 = v92;

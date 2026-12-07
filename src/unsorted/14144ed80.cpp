@@ -15,7 +15,7 @@ uint64_t class_14637cc70::vf40(struct s_140001440_32 *a2)
     struct s_141279be0_0 *v1;
     uint64_t v2;
 
-    sub_14144ee00(this);
+    sub_14144ee00(((struct class_14637e0e0 *)(this)));
     v1 = (struct s_141279be0_0 *)sub_144fbbe70(a2->f0x9c_32);
     if (v1 == NULL) {
         return (uint64_t)v1;
@@ -27,9 +27,9 @@ uint64_t class_14637cc70::vf40(struct s_140001440_32 *a2)
     }
     v1 = (struct s_141279be0_0 *)sub_140686700(v2);
     if (v1 != NULL) {
-        v1 = (struct s_141279be0_0 *)sub_1454aa3e0(*(uint32_u *)((void *)v1 + 44));
+        v1 = (struct s_141279be0_0 *)sub_1454aa3e0(*(uint32_u *)(((char *)((void *)v1)) + 44));
         if (v1 != NULL) {
-            v1 = (struct s_141279be0_0 *)sub_144fbbe70(*(uint32_u *)((void *)v1 + 156));
+            v1 = (struct s_141279be0_0 *)sub_144fbbe70(*(uint32_u *)(((char *)((void *)v1)) + 156));
             if (v1 != NULL) {
                 return sub_141279be0(v1, 1);
             }

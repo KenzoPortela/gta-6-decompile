@@ -62,7 +62,7 @@ int8_t sub_140d817e0(struct class_1465fb960 *a1, struct s_140d817e0_1 *a2, struc
         *(uint64_u *)local_58 = 0;
         *(uint64_u *)&local_58[8] = 0xffffffff00000000;
         *(uint32_u *)&local_58[16] = 0;
-        sub_1453c08a0(local_58, a2->f0x34_64,   &v3);
+        ((int32_t (*)(FD_ANYARGS))sub_1453c08a0)(local_58, a2->f0x34_64,   &v3);
         v5 = *(ptr_u *)local_58;
         if (v5 == NULL) {
             return 1;
@@ -98,7 +98,7 @@ int8_t sub_140d817e0(struct class_1465fb960 *a1, struct s_140d817e0_1 *a2, struc
         *(uint64_u *)local_80 = v12 | 0xffffffff00000000;
         sub_145213ee0(local_80, local_70);
         v14 = *(uint32_u *)local_70;
-        sub_145213ee0(&local_78, &local_60,   &v3);
+        ((uint64_t (*)(FD_ANYARGS))sub_145213ee0)(&local_78, &local_60,   &v3);
         if (v14 == local_60) {
             return 1;
         }

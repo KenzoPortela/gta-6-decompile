@@ -14,8 +14,8 @@ uint64_t class_1466861c0::vf43()
 
 uint64_t class_146688960::vf5()
 {
-    sub_141347ce0(*(uint64_u *)(this->f0x8_64 + 688), (void *)this + 416, (void *)this + 596);
-    return sub_140a21bd0((void *)this + 832, __noarg);
+    sub_141347ce0(*(uint64_u *)(this->f0x8_64 + 688), ((char *)((void *)this)) + 416, ((char *)((void *)this)) + 596);
+    return ((uint64_t (*)(FD_ANYARGS))sub_140a21bd0)(((char *)((void *)this)) + 832, __noarg);
 }
 
 void class_146685fb0::vf43()
@@ -61,7 +61,7 @@ uint64_t class_1465372b0::vf5(uint64_t a2)
 {
     uint64_t v1;
 
-    v1 = sub_140a21bd0((void *)this + 32);
+    v1 = sub_140a21bd0(((char *)((void *)this)) + 32);
     this->f0x18_64 = a2;
     return v1;
 }

@@ -29,7 +29,7 @@ int32_t class_14669b930::vf2(struct s_1413a5c70_1 *a2, uint32_t a3)
         return 0;
     }
     v6 = (struct s_1413a5c70_34 *)this->f0x8_64;
-    v7 = *(uint32_u *)(sub_1412eed20(v6, v6->f0x1c_32 - 1) + 332);
+    v7 = *(uint32_u *)(((char *)(sub_1412eed20(v6, v6->f0x1c_32 - 1))) + 332);
     if (((uint8_t)v7 & 0xe0) != 0) {
         return (v7 >> 8) & 1;
     }

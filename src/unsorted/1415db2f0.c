@@ -59,7 +59,7 @@ uint64_t class_14634d3a0__vf6(uint64_t a1, void *a2, struct s_1415db2f0_2 *a3)
     v3 = (int64_t)v2 << 4;
     __chkstk();
     v4 = (uint64_t)local_a8 - v3;
-    sub_1415db7b0(  &v5);
+    ((void (*)(FD_ANYARGS))sub_1415db7b0)(  &v5);
     *(uint32_u *)(v4 - 16) = v2;
     *(uint8_t *)(v4 - 8) = 0;
     v6 = sub_144f8d270(v1, local_a8, v5, v4, __unset(stack_28), __unset(stack_30));

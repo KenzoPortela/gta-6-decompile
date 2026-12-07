@@ -18,8 +18,8 @@ int32_t class_14660ffb0::vf4(struct s_14004dc20_0 *a2)
         v2 = 0;
     } else {
         v3 = v1->f0x9c_32;
-        local_18 = *(uint128_t *)((void *)v1 + 112);
-        v2 = sub_141564f20(&local_18, v3, (void *)this + 16, (void *)this + 20, 0);
+        local_18 = *(uint128_t *)(((char *)((void *)v1)) + 112);
+        v2 = sub_141564f20(&local_18, v3, ((char *)((void *)this)) + 16, ((char *)((void *)this)) + 20, 0);
     }
     return v2;
 }

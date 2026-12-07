@@ -20,8 +20,8 @@ void class_1465fb190::vf12()
     v3 = (uint64_t)v1 << 3;
     v4 = 0;
     for (;;) {
-        v5 = v2 + v4;
-        v6 = *(ptr_u *)v5;
+        v5 = ((char *)(v2)) + v4;
+        v6 = ((struct s_1404cd4d0_32 *)(*(ptr_u *)v5));
         if (v6 != NULL) {
             sub_1414ea9b0(v6, 0);
             *(uint64_u *)v5 = 0;

@@ -25,7 +25,7 @@ void sub_1414faaa0(void)
     v1 = sub_1414faae0();
     v2 = (uint8_t)sub_140458340() != 0;
     v3 = v2 ? (uint32_t)175 : 200;
-    sub_1414fab00((uint8_t)v1 != 0 ? v3 : (v2 ? (uint32_t)75 : 100), (uint8_t)v3); return;
+    ((void (*)(FD_ANYARGS))sub_1414fab00)((uint8_t)v1 != 0 ? v3 : (v2 ? (uint32_t)75 : 100), (uint8_t)v3); return;
 }
 
 int8_t sub_1414faae0(void)

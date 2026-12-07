@@ -6,5 +6,5 @@
 
 int32_t class_1465f7a60::vf23(struct s_14045f6e0_48 *a2)
 {
-    return sub_144fb99d0(a2, (void *)this + 304);
+    return sub_144fb99d0(a2, ((struct s_140c3ccd0_3 *)(((char *)((void *)this)) + 304)));
 }

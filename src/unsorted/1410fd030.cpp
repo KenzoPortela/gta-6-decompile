@@ -36,9 +36,9 @@ void class_146197250::vf32(void *a2)
     if ((this->f0x4b_8 & 4) == 0) {
         return;
     }
-    v2 = this->vf23();
+    v2 = ((uint64_t)(this->vf23()));
     if (v2 != 0) {
-        v3 = (void *)this + 32;
+        v3 = ((char *)((void *)this)) + 32;
         v4 = *(uint128_t *)v3;
         v5 = *(uint128_t *)a2;
         if ((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(v4, 0)) & 7) != 0) {
@@ -128,7 +128,7 @@ void class_146197370::vf32(struct s_1400044d0_16 *a2)
         ((struct class_146197250 *)((struct class_146197250 *)this))->vf32(a2); return;
     }
     v2 = this->f0x44_32;
-    local_98 = *(uint128_t *)((void *)this + 48);
+    local_98 = *(uint128_t *)(((char *)((void *)this)) + 48);
     if ((uint8_t)sub_14226d360(&local_98, v2) != 0) {
         ((struct class_146197250 *)((struct class_146197250 *)this))->vf32(a2); return;
     }
@@ -161,7 +161,7 @@ void class_146197370::vf32(struct s_1400044d0_16 *a2)
             } else {
                 v11 = *(ptr_u *)&g_14a9e88f0;
                 v12 = v9 % v10;
-                v13 = *(ptr_u *)(v11 + (v12 << 3));
+                v13 = ((struct s_1410fd2a0_35 *)(*(ptr_u *)(((char *)(v11)) + (v12 << 3))));
                 for (;;) {
                     if (v13 == NULL) {
                         v8 = 0x3f000000;

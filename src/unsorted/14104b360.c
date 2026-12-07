@@ -31,7 +31,7 @@ struct s_14104b360_16 *sub_14104b360(struct s_14104b360_0 *a1, void *a2)
     }
     v5 = (uint32_t)(((uint64_t)a2 - v2->f0x0_64) / v2->f0x8_32) & 0x1ffff;
     a1->f0x38_32 = (*(uint32_u *)(v3 + ((uint64_t)v5 << 2)) & 0xfffe0000) | v5;
-    return sub_14104b3e0(a1, __noarg);
+    return ((uint64_t (*)(FD_ANYARGS))sub_14104b3e0)(a1, __noarg);
 }
 
 uint64_t sub_14104b3e0(struct s_14104b3e0_0 *a1)

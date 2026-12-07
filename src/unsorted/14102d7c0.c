@@ -24,7 +24,7 @@ uint64_t sub_14102d7c0(struct class_1461b4740 *a1, uint8_t a2)
         v4 = v3;
     } else {
         v5 = v3 >> 1;
-        sub_14572a840((v3 > 1 ? v5 : 1) + v3, (uint8_t)v5);
+        ((void (*)(FD_ANYARGS))sub_14572a840)((v3 > 1 ? v5 : 1) + v3, (uint8_t)v5);
         v4 = *(uint32_u *)&g_1474f76ac;
     }
     v6 = *(ptr_u *)&g_1474f76b0;

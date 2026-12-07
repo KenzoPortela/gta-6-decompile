@@ -26,7 +26,7 @@ uint64_t class_1466546c0::vf193()
     if (v3 != 0) {
         v4 = *(uint32_u *)&g_14a9e88f8;
         if (v4 != 0) {
-            v5 = *(ptr_u *)(*(uint64_u *)&g_14a9e88f0 + ((uint64_t)(v3 % v4) << 3));
+            v5 = ((struct s_1413e0800_34 *)(*(ptr_u *)(*(uint64_u *)&g_14a9e88f0 + ((uint64_t)(v3 % v4) << 3))));
             for (;;) {
                 if (v5 == NULL) break;
                 if (v5->f0x0_32 != v3) goto continue_1413e0853;

@@ -336,7 +336,7 @@ void sub_140da1b00(struct s_140da1b00_0 *a1, int32_t a2, uint8_t a3, void *a4, u
         *(uint8_t *)&local_98[50] = (v13 >> 2) & 1;
         *(uint8_t *)&local_98[51] = (v13 >> 3) & 1;
         *(uint8_t *)&local_98[52] = (v13 >> 4) & 1;
-        v16 = (struct s_144fdb1c0_1 *)sub_140da1fb0(local_98, __noarg, __noarg);
+        v16 = (struct s_144fdb1c0_1 *)((void * (*)(FD_ANYARGS))sub_140da1fb0)(local_98, __noarg, __noarg);
         sub_140da1ef0(v2, v16);
         *(uint8_t *)(v1 + 920) = *(uint8_t *)&local_98[48];
         *(uint8_t *)(v1 + 921) = *(uint8_t *)&local_98[49];
@@ -813,7 +813,7 @@ void *sub_140da1fb0(struct s_140da1fb0_0 *a1)
             }
             if ((v78->f0x34_8 & 1) == 0) goto continue_b48;
             if ((uint8_t)sub_145264770(v78->f0x9c_32, 3) == 0) goto continue_b48;
-            if ((uint8_t)sub_144f54fe0(v78, 3)   != 0) goto continue_b48;
+            if ((uint8_t)((int32_t (*)(FD_ANYARGS))sub_144f54fe0)(v78, 3)   != 0) goto continue_b48;
             if ((uint8_t)sub_140da2da0(v42, v78) == 0) goto continue_b48;
             if ((v76 & 1) == 0) {
                 v80 = v78->f0x9c_32;

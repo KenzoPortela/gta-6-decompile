@@ -26,13 +26,13 @@ int8_t class_146698b60::vf63()
     } else {
         v2 = (struct s_141209190_32 *)this->f0x3b30_64;
         v3 = (struct s_141209190_33 *)v2->f0x0_64;
-        v4 = *(float_u *)(sub_141209310(v3->f0x68_64, v3->f0x78_8) + 28);
-        v5 = (struct s_141209190_35 *)sub_144f62370(v2->f0x8_64);
+        v4 = *(float_u *)(((char *)(sub_141209310(((void *)(v3->f0x68_64)), v3->f0x78_8))) + 28);
+        v5 = (struct s_141209190_35 *)sub_144f62370(((struct class_146696f80 *)(v2->f0x8_64)));
         if (v5->f0x7b_8 != 1) {
             v6 = 3.4028235e38f;
         } else {
-            v7 = *(uint128_t *)(sub_144f62370(*(uint64_u *)(this->f0x3b30_64 + 8)) + 48);
-            if ((uint32_t)sub_144e05fa0(this->f0x8_64) == 0) {
+            v7 = *(uint128_t *)(sub_144f62370(((struct class_146696f80 *)(*(uint64_u *)(this->f0x3b30_64 + 8)))) + 48);
+            if ((uint32_t)sub_144e05fa0(((struct class_146699e40 *)(this->f0x8_64))) == 0) {
                 v8 = 0;
             } else {
                 v9 = this->vt->vf30(this, 0);

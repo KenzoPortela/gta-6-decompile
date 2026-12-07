@@ -19,7 +19,7 @@ int32_t sub_140df7ac0(struct s_140df7ac0_0 *a1, float a2, uint8_t a3)
     a1->f0x64_8 = 0;
     a1->f0x68_16 = 0xffff;
     a1->f0x26_8 = 0;
-    sub_140df7c80(a1,   &v1);
+    ((uint64_t (*)(FD_ANYARGS))sub_140df7c80)(a1,   &v1);
     v2 = as_f32((uint32_t)v1) + a1->f0xa0_f32;
     v3 = as_f32((uint32_t)v1) - a1->f0x9c_f32;
     v4 = v_select32x4(v_fcmp_ole32x4(0, v_shuffle32x4(insert128(v1, as_u32(v3), 0, 32), insert128(v1, as_u32(v2), 0, 32), 0, 4, 2, 3)), u128(0x40490fdb40490fdb, 0x40490fdb40490fdb), u128(0xc0490fdbc0490fdb, 0xc0490fdbc0490fdb));

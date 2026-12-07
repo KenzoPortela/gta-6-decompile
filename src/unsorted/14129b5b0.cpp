@@ -18,10 +18,10 @@ uint64_t class_146506310::vf6()
     v3 = v1;
     do {
         v4 = (void *)this->f0x8_64;
-        if (*(uint64_u *)(v4 + ((uint64_t)v2 << 3)) == 0) {
+        if (*(uint64_u *)(((char *)(v4)) + ((uint64_t)v2 << 3)) == 0) {
             v5 = (uint32_t)v3 - 1;
             this->f0x10_16 = v5;
-            *(uint64_u *)(v4 + ((uint64_t)(v2 & 0xffff) << 3)) = *(uint64_u *)(v4 + ((uint64_t)(v5 & 0xffff) << 3));
+            *(uint64_u *)(((char *)(v4)) + ((uint64_t)(v2 & 0xffff) << 3)) = *(uint64_u *)(((char *)(v4)) + ((uint64_t)(v5 & 0xffff) << 3));
             v2 = v2 - 1;
             v3 = v5;
         }
@@ -34,7 +34,7 @@ uint64_t class_146506310::vf6()
         v9 = (uint32_t)(v7 << 3);
         v10 = 0;
         do {
-            v11 = *(ptr_u *)(v8 + v10);
+            v11 = *(ptr_u *)(((char *)(v8)) + v10);
             v3 = VCALL(v11, 6)(v11);
             v10 = v10 + 8;
         } while (v9 != v10);

@@ -99,7 +99,7 @@ break_b14:
     v37 = (v36 ? 0 : (v36 ? 0 : (uint64_t)v4 + (uint64_t)(v21 >> 4) * 400 + (uint64_t)(v21 & 0xf) * 24 + 16) + 8) + 8;
     v38 = *(uint64_u *)v37;
     if (v38 != 0) {
-        sub_144d9c130(v38, 72);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v38, 72);
         *(uint64_u *)v37 = 0;
     }
     v20 = (struct s_14133cc10_32 *)sub_144f97130(72);

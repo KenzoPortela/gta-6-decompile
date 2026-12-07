@@ -31,7 +31,7 @@ int32_t sub_14149e640(uint32_t a1, uint32_t a2, uint32_t a3, uint8_t a4)
     if (a3 == -1) {
         return 0;
     }
-    v1 = sub_144d9f7c0(a1);
+    v1 = ((uint64_t)(sub_144d9f7c0(a1)));
     if (v1 == 0) {
         return 0;
     }

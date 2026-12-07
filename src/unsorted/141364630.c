@@ -162,7 +162,7 @@ void sub_141364630(struct s_141364630_0 *a1)
                                                                     v31 = v37 ? v31 : NULL;
                                                                     v32 = 0;
                                                                 } else {
-                                                                    v32 = sub_142841580(v31,   &v25,   &v26);
+                                                                    v32 = ((int8_t (*)(FD_ANYARGS))sub_142841580)(v31,   &v25,   &v26);
                                                                     v27 = *(ptr_u *)&local_1018[64];
                                                                     v30 = 1;
                                                                 }
@@ -281,11 +281,11 @@ void sub_141364630(struct s_141364630_0 *a1)
                                                                     *(uint32_u *)(v63 + 304) = 2;
                                                                     v31 = v15;
                                                                 } else if ((uint8_t)v32 == 0) {
-                                                                    sub_140eda200(a1->f0x8_64, v63, -1.0f,   &v69);
+                                                                    ((void (*)(FD_ANYARGS))sub_140eda200)(a1->f0x8_64, v63, -1.0f,   &v69);
                                                                     *(uint64_u *)&local_1018[80] = (v69 & 0xffffffffffffff00) | 1;
                                                                     v31 = v15;
                                                                 } else {
-                                                                    sub_14544ed40(*(uint32_u *)(*(uint64_u *)&local_1018[88] + 156),   &v70);
+                                                                    ((void (*)(FD_ANYARGS))sub_14544ed40)(*(uint32_u *)(*(uint64_u *)&local_1018[88] + 156),   &v70);
                                                                     sub_140eda200(a1->f0x8_64, *(uint64_u *)&local_1018[64], v70);
                                                                     v71 = *(uint32_u *)&g_14abbef40;
                                                                     v72 = *(ptr_u *)&local_1018[64];

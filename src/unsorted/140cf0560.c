@@ -43,7 +43,7 @@ void sub_140cf0560(struct s_140cf0560_0 *a1, void *a2, void *a3)
         v13 = as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= v12), 0x40490fdb, 0xc0490fdb));
         v14 = fmodf(v13 + v12, 6.2831855f);
         v15 = as_f32((uint32_t)v14) - v13;
-        sub_144fb8420(v_select32x4(insert128(v14, (uint32_t)-(int32_t)(v15 <= -3.1415927f), 0, 32), 0x40490fdb, insert128(v14, as_u32(v15), 0, 32)), -1.5707964f, 1.5707964f,   &v16);
+        ((uint128_t (*)(FD_ANYARGS))sub_144fb8420)(v_select32x4(insert128(v14, (uint32_t)-(int32_t)(v15 <= -3.1415927f), 0, 32), 0x40490fdb, insert128(v14, as_u32(v15), 0, 32)), -1.5707964f, 1.5707964f,   &v16);
         v17 = as_f32((uint32_t)v16) + v11;
         v18 = as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= v17), 0x40490fdb, 0xc0490fdb));
         v19 = fmodf(v18 + v17, 6.2831855f);

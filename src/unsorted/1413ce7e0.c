@@ -29,13 +29,13 @@ void sub_1413ce7e0(struct class_1465cf020 *a1, void *a2, struct s_1413ce7e0_2 *a
     v9 = as_f32(rsqrtss(as_u32(v8)));
     v10 = f32_fma(f32_fma(v9 * v9 * v8, -0.5f, 0.5f), v9, v9) * v8;
     v11 = 1.1754944e-38f <= v8;
-    sub_1413ce9c0(v3, 1,   &v12);
+    ((void (*)(FD_ANYARGS))sub_1413ce9c0)(v3, 1,   &v12);
     a3->f0x4_32 = v12;
-    sub_1413ce9d0(v3, 1,   &v13);
+    ((void (*)(FD_ANYARGS))sub_1413ce9d0)(v3, 1,   &v13);
     a3->f0x0_32 = v13;
-    sub_1413ce9c0(v3, 0,   &v14);
+    ((void (*)(FD_ANYARGS))sub_1413ce9c0)(v3, 0,   &v14);
     a3->f0xc_32 = v14;
-    sub_1413ce9d0(v3, 0,   &v15);
+    ((void (*)(FD_ANYARGS))sub_1413ce9d0)(v3, 0,   &v15);
     v16 = as_f32((uint32_t)-(int32_t)v11 & as_u32(v10));
     a3->f0x8_32 = v15;
     a3->f0x10_32 = 0;

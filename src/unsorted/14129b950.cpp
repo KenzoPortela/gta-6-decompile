@@ -32,17 +32,17 @@ void class_1465061e0::vf1()
         return;
     }
     v5 = (void *)this->f0x18_64;
-    v6 = *(ptr_u *)&g_14abb6490;
+    v6 = ((struct s_14129b950_32 *)(*(ptr_u *)&g_14abb6490));
     v7 = (uint32_t)v4 << 2;
     v8 = 0;
     v9 = this->f0x30_16;
     do {
-        v10 = sub_145509880(v6->f0x60_64, *(uint32_u *)(v5 + v8));
+        v10 = ((uint64_t)(sub_145509880(((struct s_145509880_0 *)(v6->f0x60_64)), *(uint32_u *)(((char *)(v5)) + v8))));
         if (v10 != 0) {
             v11 = (void *)this->f0x28_64;
             v12 = v9 + 1;
             this->f0x30_16 = v12;
-            *(uint64_u *)(v11 + ((uint64_t)(uint16_t)v9 << 3)) = v10;
+            *(uint64_u *)(((char *)(v11)) + ((uint64_t)(uint16_t)v9 << 3)) = v10;
             v9 = v12;
         }
         v8 = v8 + 4;

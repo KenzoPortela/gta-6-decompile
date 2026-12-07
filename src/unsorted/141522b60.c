@@ -106,7 +106,7 @@ void sub_141522b60(struct s_141522b60_0 *a1, void *a2, uint8_t a3, uint8_t a4)
                     v28 = v27;
                 } else {
                     v29 = v27 >> 1;
-                    sub_14166a740((void *)v19 + 16, (v27 > 1 ? v29 : 1) + v27, (uint8_t)v29);
+                    ((void * (*)(FD_ANYARGS))sub_14166a740)((void *)v19 + 16, (v27 > 1 ? v29 : 1) + v27, (uint8_t)v29);
                     v28 = v19->f0x14_32;
                 }
                 v30 = (void *)v19->f0x18_64;

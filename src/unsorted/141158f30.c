@@ -122,7 +122,7 @@ void sub_141158f30(struct s_141158f30_0 *a1)
     }
     v22 = *(uint128_t *)a1;
     v23 = *(uint128_t *)((void *)a1 + 32);
-    sub_144fc2180(0, *(uint64_u *)(v20->f0x20_64 + v20->f0x1c_32 * v21 + 24),   &v24);
+    ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, *(uint64_u *)(v20->f0x20_64 + v20->f0x1c_32 * v21 + 24),   &v24);
     v25 = (struct s_141158f30_40 *)sub_141159350((uint32_t)v24);
     if (v25 != NULL) {
         sub_14524a900(local_98);

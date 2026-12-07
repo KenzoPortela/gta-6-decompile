@@ -6,12 +6,12 @@
 
 struct class_14647d5e0 *class_14647d5e0::ctor()
 {
-    this->vt = (void *)&g_14647d5e0;
+    this->vt = ((struct class_14647d5e0_vtbl *)((void *)&g_14647d5e0));
     this->f0x8_8 = 0;
     this->f0x34_64 = 0;
     this->f0x10_64 = 0;
     this->f0x18_32 = 0;
-    *(uint128_u *)((void *)this + 32) = 0;
+    *(uint128_u *)(((char *)((void *)this)) + 32) = 0;
     this->f0x30_16 = 0;
     this->f0x3c_8 = 1;
     this->f0xc_32 = 0xe0c02e41;

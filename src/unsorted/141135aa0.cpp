@@ -19,7 +19,7 @@ struct class_1463fe780 *class_1463fe780::ctor(struct class_1463fe780 *a2)
 {
     void *v1;
 
-    this->vt = (void *)&g_1463fe780;
+    this->vt = ((struct class_1463fe780_vtbl *)((void *)&g_1463fe780));
     this->f0x8_64 = 0;
     v1 = (void *)a2->f0x8_64;
     if (v1 != NULL) {

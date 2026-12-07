@@ -32,7 +32,7 @@ int32_t sub_1414f0f10(struct s_1414f1030_0 *a1, void *a2, void *a3, void *a4, ui
     *(ptr_u *)local_e8 = (void *)&g_14667c280;
     *(uint8_t *)&local_e8[16] = 7;
     v2 = *(uint128_t *)a3;
-    v3 = *(v256_u *)(a3 + 16);
+    v3 = *(v256_u *)(((char *)(a3)) + 16);
     *(uint128_t *)&local_e8[112] = v2;
     *(v256_u *)&local_e8[128] = v3;
     v4 = v1->f0x60_64;
@@ -45,5 +45,5 @@ int32_t sub_1414f0f10(struct s_1414f1030_0 *a1, void *a2, void *a3, void *a4, ui
     } else {
         *(uint128_t *)&local_e8[32] = v_shuffle32x4(0, v5, 0, 1, 2, 7);
     }
-    return sub_1414f1030(a1, a2, local_e8, v1);
+    return sub_1414f1030(a1, a2, ((uint64_t)(local_e8)), v1);
 }

@@ -5,6 +5,6 @@
 
 void class_1465357f0::ctor()
 {
-    this->vt = (void *)&g_1465357f0;
+    this->vt = ((struct class_1465357f0_vtbl *)((void *)&g_1465357f0));
     return;
 }

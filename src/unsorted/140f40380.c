@@ -215,7 +215,7 @@ uint64_t sub_140f40380(struct s_140f40380_0 *a1, struct s_140f40380_1 *a2, uint3
                     v44 = *(uint32_u *)(local_58 + 20);
                     *(uint32_u *)local_70 = (uint32_t)sub_144f14c70(v44, 1);
                     local_75 = (uint8_t)sub_144f14c70(v44, 0);
-                    v45 = sub_145268800(v1, 0);
+                    v45 = ((int8_t (*)(FD_ANYARGS))sub_145268800)(v1, 0);
                     v46 = sub_140bcf210(*(uint32_u *)v2, 1);
                     v47 = v23->f0xf_8;
                     *(uint64_u *)&local_4c[4] = v46;

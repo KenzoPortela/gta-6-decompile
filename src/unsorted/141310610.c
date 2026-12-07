@@ -176,7 +176,7 @@ void sub_1413106b0(void *a1, void *a2, void *a3, uint64_t a4, uint32_t a5)
         v92 = as_f32((uint32_t)v52);
         do {
             *(v256_t *)v55 = *(v256_t *)v90;
-            sub_144dcdfc0(v55, v91,   &v93);
+            ((void (*)(FD_ANYARGS))sub_144dcdfc0)(v55, v91,   &v93);
             v92 = as_f32((uint32_t)v93) + v92;
             v94 = v91 + 1;
             v91 = v94;

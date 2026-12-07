@@ -43,7 +43,7 @@ int8_t sub_140f31100(struct s_140f31100_0 *a1, struct s_140f31100_1 *a2)
         if (v5 == NULL) {
             return 0;
         }
-        sub_1400f1800(v5->f0x128_32, &local_20,   &v2);
+        ((void * (*)(FD_ANYARGS))sub_1400f1800)(v5->f0x128_32, &local_20,   &v2);
         if (local_20 != v4) {
             return 0;
         }

@@ -74,7 +74,7 @@ void sub_1415618b0(struct s_1415618b0_0 *a1, uint8_t a2, struct s_1415618b0_2 *a
     v18 = (uint32_t)(((uint64_t)a1 - *(uint64_u *)(g_14ab4e820 + v17) - 16) >> 5) * 0x38e38e39;
     v19 = (void *)v3 + 56;
     v20 = (*(uint32_u *)(g_14ab4e840 + v17) <= v18 ? 0x7fff : v18 & 0x7fff) | (v16 << 15);
-    sub_140004b40(v19, 208, (uint8_t)v18);
+    ((void * (*)(FD_ANYARGS))sub_140004b40)(v19, 208, (uint8_t)v18);
     v21 = v3->f0x58_8;
     v3->f0x58_8 = (v21 & 0xdf) | (uint8_t)(a2 != 0 ? (uint32_t)(v21 & 0x20) : 32);
     if (a3 != NULL) {

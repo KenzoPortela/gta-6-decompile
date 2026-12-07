@@ -27,7 +27,7 @@ uint64_t class_146535930::vf164(int16_t a2, uint8_t a3)
 
 uint64_t sub_1410e60f0(struct class_146535930 *a1, uint16_t a2)
 {
-    return sub_1410e6100(a1, a2);
+    return ((uint64_t)(((uint64_t (*)(FD_ANYARGS))sub_1410e6100)(a1, a2)));
 }
 
 void sub_1410e6100(struct class_146535930 *a1, uint16_t a2)

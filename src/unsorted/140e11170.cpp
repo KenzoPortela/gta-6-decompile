@@ -19,11 +19,11 @@ int32_t class_14667f6a0::vf7(struct s_140001140_32 *a2, uint32_t a3, void *a4)
     uint32_t local_7c;
 
     if (this->f0x40_8 != 0) {
-        sub_140e11350(this->f0x10_64, this->f0x18_16, &local_7c, a2->f0x8_64);
+        sub_140e11350(((struct s_140001550_33 *)(this->f0x10_64)), this->f0x18_16, &local_7c, ((void *)(a2->f0x8_64)));
         v1 = (void *)this->f0x20_64;
         v2 = a3;
-        v3 = v1 + (v2 << 4);
-        v4 = *(uint16_u *)(v3 + 8);
+        v3 = ((char *)(v1)) + (v2 << 4);
+        v4 = *(uint16_u *)(((char *)(v3)) + 8);
         if (v4 != 0) {
             v5 = local_7c;
             v6 = *(ptr_u *)v3;
@@ -31,7 +31,7 @@ int32_t class_14667f6a0::vf7(struct s_140001140_32 *a2, uint32_t a3, void *a4)
             v8 = (uint32_t)v4 - 1;
             do {
                 v9 = (uint32_t)(v7 + v8) >> 1;
-                v10 = *(uint32_u *)(v6 + ((uint64_t)v9 << 2));
+                v10 = *(uint32_u *)(((char *)(v6)) + ((uint64_t)v9 << 2));
                 if (v10 == v5) {
                     *(uint32_u *)a4 = v9 + *(uint32_u *)(this->f0x30_64 + (v2 << 2));
                     return 1;
@@ -47,7 +47,7 @@ int32_t class_14667f6a0::vf7(struct s_140001140_32 *a2, uint32_t a3, void *a4)
         v2 = a3;
         v1 = (void *)this->f0x20_64;
     }
-    v14 = *(uint16_u *)(v1 + (v2 << 4) + 8);
+    v14 = *(uint16_u *)(((char *)(v1)) + (v2 << 4) + 8);
     if (v14 == 0) {
         return 0;
     }
@@ -108,7 +108,7 @@ void sub_140e11350(struct s_140e11350_0 *a1, uint16_t a2, void *a3, void *a4)
             *(uint32_u *)a3 = v3;
             return;
         }
-        a4 = a4 + ((uint32_t)v2 << 4) + ((uint64_t)v4 << 2);
+        a4 = ((char *)(a4)) + ((uint32_t)v2 << 4) + ((uint64_t)v4 << 2);
     }
     v3 = *(uint32_u *)a4;
     *(uint32_u *)a3 = v3;

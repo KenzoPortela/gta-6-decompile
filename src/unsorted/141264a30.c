@@ -277,7 +277,7 @@ L_141264bd5:
                 if (v79 == 0) goto L_b46;
                 v80 = (struct s_1405fb340_0 *)sub_145097680(v79 + 5136, 0);
                 if (v80 == NULL) goto L_b46;
-                v81 = (struct s_141264ab0_44 *)sub_1406c11e0(v80, 0);
+                v81 = (struct s_141264ab0_44 *)((uint64_t (*)(FD_ANYARGS))sub_1406c11e0)(v80, 0);
                 if (v81 == NULL) goto L_b46;
                 v82 = sub_14125b720(v81, 0xffffffff);
                 sub_14254fd50(&local_2e0);

@@ -12,7 +12,7 @@ uint64_t class_1461d87f0::vf2(struct s_14003eee0_32 *a2)
     uint32_t v2;
     uint64_t v4, v5, v6;
 
-    v1 = (void *)a2 + 16;
+    v1 = ((char *)((void *)a2)) + 16;
     if ((void *)v1 == &self->f0x20_32) {
         return (uint64_t)v1;
     }

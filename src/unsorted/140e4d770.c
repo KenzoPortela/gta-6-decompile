@@ -79,7 +79,7 @@ void sub_140e4d8d0(struct s_140e4d8d0_0 *a1)
     v1 = (struct s_140e4da50_0 *)a1->f0x648_64;
     if (v1 != NULL) {
         sub_140e4da50(v1);
-        sub_144d9c130(v1, 40);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 40);
     }
     a1->f0x648_64 = 0;
     a1->f0x2f0_64 = 22;
@@ -123,7 +123,7 @@ void sub_140e4d9d0(struct s_140e4d9d0_0 *a1)
     if (v3 != 0) {
         sub_144d9c130(v3);
     }
-    sub_144d9c130(v1, 96);
+    ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 96);
     a1->f0x10_64 = 0;
     return;
 }

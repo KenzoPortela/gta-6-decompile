@@ -59,10 +59,10 @@ int8_t sub_140fd2d90(struct s_140fd2d90_0 *a1)
     uint64_t local_98;
     uint8_t local_90[16];
 
-    v1 = (uint32_t)sub_1451005c0(0);
+    v1 = (uint32_t)((int32_t (*)(FD_ANYARGS))sub_1451005c0)(0);
     local_9c = v1;
     if (v1 != 0) {
-        if ((uint8_t)sub_1452ed8f0(0)   != 0) {
+        if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_1452ed8f0)(0)   != 0) {
             sub_14359aa90(67);
             sub_14359a680();
         }

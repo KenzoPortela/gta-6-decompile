@@ -32,7 +32,7 @@ void *class_14663c750::vf63(void *a2, void *a3)
     } else {
         v4 = (void *)v1->f0x18_64;
         VCALL(v4, 6)(v4, local_118);
-        sub_14538eaf0(local_98);
+        sub_14538eaf0(((struct s_140185980_3 *)(local_98)));
         v5 = *(ptr_u *)(this->f0xd0_64 + 24);
         v6 = (void *)VCALL(v5, 9)(v5,   &v7);
         if (v6 == NULL) {
@@ -61,7 +61,7 @@ void *class_14663c750::vf63(void *a2, void *a3)
         v3 = insert128(v8, as_u32(as_f32((uint32_t)v8) - v10), 0, 32);
     }
     v18 = *(uint128_t *)a3;
-    local_e8 = *(uint128_t *)(a3 + 16);
+    local_e8 = *(uint128_t *)(((char *)(a3)) + 16);
     local_d8 = v18;
     local_f8 = insert128(0, (uint64_t)v_shuffle32x4(v2, v3, 0, 4, -1, -1), 64, 64);
     sub_145183200(&local_d8, &local_e8, a2, &local_f8);

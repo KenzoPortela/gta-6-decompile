@@ -35,7 +35,7 @@ struct s_141181050_16 *sub_141181050(struct s_141181050_0 *a1, uint128_t a2)
     v1 = (struct s_141181050_32 *)a1->f0x8_64;
     v2 = (struct s_141181050_16 *)sub_140aa0b20(v1, 56, v1->f0x0_8);
     if (v2 != NULL) {
-        v3 = sub_1411810c0(a1->f0x10_64, a2,   &v4);
+        v3 = ((uint64_t (*)(FD_ANYARGS))sub_1411810c0)(a1->f0x10_64, a2,   &v4);
         *(uint128_u *)v2 = v_eq32x4(v4, v4);
         v2->f0x10_32 = 2;
         v2->f0x18_64 = (uint64_t)v2;

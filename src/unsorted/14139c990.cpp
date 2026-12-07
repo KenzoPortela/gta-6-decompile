@@ -77,13 +77,13 @@ int8_t sub_14139ca50(uint32_t a1)
     if (v1 == 0) {
         return 0;
     }
-    v2 = *(ptr_u *)&g_149e250a8;
+    v2 = ((struct s_14139ca50_32 *)(*(ptr_u *)&g_149e250a8));
     v3 = (uint64_t)v1 * 112;
     while (v2->f0x30_32 != a1) {
         if (v3 == 112) {
             return 0;
         }
-        v2 = (void *)v2 + 112;
+        v2 = ((struct s_14139ca50_32 *)(((char *)((void *)v2)) + 112));
         v3 = v3 - 112;
     }
     return v2->f0x60_64 != 0;

@@ -51,7 +51,7 @@ uint64_t sub_1412e65a0(struct s_1412e65a0_0 *a1, uint32_t a2)
             v7 = v5->f0x5c_f32;
             if (v7 != 1.0f && v7 != 0.0f && (v5->f0x50_8 != 0 || v5->f0x51_8 == 1)) {
                 v8 = (void *)v5 + 64;
-                v9 = sub_1400fac80(v8, v7,   &v5);
+                v9 = ((uint128_t (*)(FD_ANYARGS))sub_1400fac80)(v8, v7,   &v5);
             } else {
                 v9 = (uint128_t)as_u32(v7);
             }

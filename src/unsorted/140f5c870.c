@@ -242,7 +242,7 @@ int32_t sub_140f5c870(struct s_140f5c870_0 *a1, uint32_t a2)
         }
         if (v50 != NULL) {
             sub_140f5d9d0(a1, *(uint64_u *)((void *)a1 + 9760 + *(uint64_u *)&local_68[32] + 8), v22);
-            sub_140f5d870((void *)a1 + 0x46d0, v50, a1->f0x0_64);
+            ((void (*)(FD_ANYARGS))sub_140f5d870)((void *)a1 + 0x46d0, v50, a1->f0x0_64);
             if ((v50->f0x106_8 & 1) != 0) {
                 v54 = (void *)v50->f0x168_64;
                 v55 = local_74;

@@ -288,7 +288,7 @@ L_b29:
                 if (v73 == *(uint32_u *)&g_1498d79f8) {
                     v74 = (v73 < 2 ? 1 : v73 >> 1) + v73;
                     *(uint64_u *)&local_f8[24] = v74;
-                    v75 = sub_144d9c140(4, (v74 << 2) + (v74 << 4), 0);
+                    v75 = ((uint64_t (*)(FD_ANYARGS))sub_144d9c140)(4, (v74 << 2) + (v74 << 4), 0);
                     v76 = *(uint32_u *)&g_1498d79fc;
                     v77 = *(ptr_u *)&g_1498d7a00;
                     if (v76 != 0) {
@@ -399,7 +399,7 @@ L_b29:
                 v86 = v86 + 20;
                 if (v86 == v60) break;
             }
-            sub_143e5ab20(v6, v60, *(uint64_u *)&local_f8[32], 0);
+            ((void (*)(FD_ANYARGS))sub_143e5ab20)(v6, v60, *(uint64_u *)&local_f8[32], 0);
             do {
                 if (*(float_u *)(v6 + 16) >= 6.0f) goto continue_b96;
                 v106 = *(uint32_u *)v6;

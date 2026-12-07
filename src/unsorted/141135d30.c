@@ -194,7 +194,7 @@ void sub_141135f50(uint32_t a1)
         v16 = (struct s_142aedb00_0 *)v9->f0x8_64;
         if (v16 != NULL) {
             sub_142aedb00(v16);
-            sub_144d9c130(v16, 16);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v16, 16);
         }
         v9->f0x8_64 = 0;
         if (v6 != v10) {

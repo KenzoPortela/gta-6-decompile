@@ -120,7 +120,7 @@ void sub_140e1ed70(struct s_140e1ed70_0 *a1, uint8_t a2)
     if ((uint8_t)(v1 > -1) == a2) {
         v2 = a2 << 7;
         a1->f0x1f1_8 = (v1 & 0x7f) | v2;
-        sub_144fc3ce0(local_34, 5, v2);
+        ((struct s_144fc3ce0_0 * (*)(FD_ANYARGS))sub_144fc3ce0)(local_34, 5, v2);
         *(uint8_t *)&local_34[3] = a2;
         sub_144fc3c00(local_34);
         sub_140117760(*(uint64_u *)&g_14ab83db8, &local_30, a1->f0xd4_32, 4, (void *)a1 + 208);

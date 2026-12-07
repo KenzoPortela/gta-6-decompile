@@ -56,7 +56,7 @@ int8_t sub_1412359e0(struct s_1412359e0_0 *a1, struct s_1412359e0_1 *a2, struct 
         v3 = (void *)(v2 + 1232);
         v4 = sub_14068e100(v3, 10);
         if ((uint32_t)v4 != 0) {
-            if ((uint32_t)sub_144dc06c0((uint32_t)v4, 10)   <= 0x752f) {
+            if ((uint32_t)((int32_t (*)(FD_ANYARGS))sub_144dc06c0)((uint32_t)v4, 10)   <= 0x752f) {
                 v5 = (struct s_1412359e0_2 *)sub_14525b1e0(v3, 10);
                 if (v5 == NULL || v5->f0x30_8 != 3) {
                     a4 = __clobbered_r9;
@@ -70,7 +70,7 @@ int8_t sub_1412359e0(struct s_1412359e0_0 *a1, struct s_1412359e0_1 *a2, struct 
         }
         v6 = sub_14068e100(v3, 40);
         if ((uint32_t)v6 != 0) {
-            if ((uint32_t)sub_144dc06c0((uint32_t)v6, 40)   <= 0x752f) {
+            if ((uint32_t)((int32_t (*)(FD_ANYARGS))sub_144dc06c0)((uint32_t)v6, 40)   <= 0x752f) {
                 v7 = (struct s_1412359e0_2 *)sub_14525b1e0(v3, 40);
                 if (v7 == NULL || v7->f0x30_8 != 3) {
                     a4 = __clobbered_r9;

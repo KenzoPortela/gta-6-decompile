@@ -49,14 +49,14 @@ uint64_t sub_140d7b120(struct s_140d7b120_0 *a1, struct s_140d7b120_1 *a2)
     uint128_t local_78;
 
     if (a2 == NULL) {
-        return sub_140d7b590(a1, a2);
+        return ((uint64_t (*)(FD_ANYARGS))sub_140d7b590)(a1, a2);
     }
     v1 = a2->f0x9c_32;
     if ((uint8_t)sub_144e52850(v1) == 0) {
-        return sub_140d7b590(a1, a2);
+        return ((uint64_t (*)(FD_ANYARGS))sub_140d7b590)(a1, a2);
     }
     if ((uint8_t)sub_140d7b640(v1) == 0) {
-        return sub_140d7b590(a1, a2);
+        return ((uint64_t (*)(FD_ANYARGS))sub_140d7b590)(a1, a2);
     }
     local_88 = *(uint128_t *)((void *)a2 + 112);
     sub_144dc3790(&local_88, &local_e8);
@@ -75,10 +75,10 @@ uint64_t sub_140d7b120(struct s_140d7b120_0 *a1, struct s_140d7b120_1 *a2)
             if (a1->f0x8_64 != 0) {
                 v7 = a1->f0x14_f32;
                 if (v7 > 0.0f && a1->f0x10_f32 > v7) {
-                    return sub_140d7b940(a1);
+                    return ((uint64_t (*)(FD_ANYARGS))sub_140d7b940)(a1);
                 }
             }
-            return sub_140d7b920(a1);
+            return ((uint64_t (*)(FD_ANYARGS))sub_140d7b920)(a1);
         }
     }
     v8 = (struct s_145454950_0 *)sub_144f20050(a2->f0x9c_32);
@@ -87,10 +87,10 @@ uint64_t sub_140d7b120(struct s_140d7b120_0 *a1, struct s_140d7b120_1 *a2)
         if (a1->f0x8_64 != 0) {
             v7 = a1->f0x14_f32;
             if (v7 > 0.0f && a1->f0x10_f32 > v7) {
-                return sub_140d7b940(a1);
+                return ((uint64_t (*)(FD_ANYARGS))sub_140d7b940)(a1);
             }
         }
-        return sub_140d7b920(a1);
+        return ((uint64_t (*)(FD_ANYARGS))sub_140d7b920)(a1);
     }
     sub_145454950(v8, local_c0);
     v9 = *(ptr_u *)&local_c0[8];
@@ -100,10 +100,10 @@ uint64_t sub_140d7b120(struct s_140d7b120_0 *a1, struct s_140d7b120_1 *a2)
         if (a1->f0x8_64 != 0) {
             v7 = a1->f0x14_f32;
             if (v7 > 0.0f && a1->f0x10_f32 > v7) {
-                return sub_140d7b940(a1);
+                return ((uint64_t (*)(FD_ANYARGS))sub_140d7b940)(a1);
             }
         }
-        return sub_140d7b920(a1);
+        return ((uint64_t (*)(FD_ANYARGS))sub_140d7b920)(a1);
     }
     do {
         v11 = *(uint32_u *)v9;
@@ -131,10 +131,10 @@ uint64_t sub_140d7b120(struct s_140d7b120_0 *a1, struct s_140d7b120_1 *a2)
                     if (a1->f0x8_64 != 0) {
                         v7 = a1->f0x14_f32;
                         if (v7 > 0.0f && a1->f0x10_f32 > v7) {
-                            return sub_140d7b940(a1);
+                            return ((uint64_t (*)(FD_ANYARGS))sub_140d7b940)(a1);
                         }
                     }
-                    return sub_140d7b920(a1);
+                    return ((uint64_t (*)(FD_ANYARGS))sub_140d7b920)(a1);
                 }
                 local_a8 = *(uint128_t *)((void *)v18 + 112);
                 sub_144dc3790(&local_a8, &local_d8);
@@ -188,19 +188,19 @@ uint64_t sub_140d7b120(struct s_140d7b120_0 *a1, struct s_140d7b120_1 *a2)
                     if (a1->f0x8_64 != 0) {
                         v7 = a1->f0x14_f32;
                         if (v7 > 0.0f && a1->f0x10_f32 > v7) {
-                            return sub_140d7b940(a1);
+                            return ((uint64_t (*)(FD_ANYARGS))sub_140d7b940)(a1);
                         }
                     }
-                    return sub_140d7b920(a1);
+                    return ((uint64_t (*)(FD_ANYARGS))sub_140d7b920)(a1);
                 }
                 sub_140d7b590(a1, a2);
                 if (a1->f0x8_64 != 0) {
                     v7 = a1->f0x14_f32;
                     if (v7 > 0.0f && a1->f0x10_f32 > v7) {
-                        return sub_140d7b940(a1);
+                        return ((uint64_t (*)(FD_ANYARGS))sub_140d7b940)(a1);
                     }
                 }
-                return sub_140d7b920(a1);
+                return ((uint64_t (*)(FD_ANYARGS))sub_140d7b920)(a1);
             continue_b22:
                 if (v31 == 0) {
                     v9 = v9 + 4;
@@ -226,10 +226,10 @@ uint64_t sub_140d7b120(struct s_140d7b120_0 *a1, struct s_140d7b120_1 *a2)
     if (a1->f0x8_64 != 0) {
         v7 = a1->f0x14_f32;
         if (v7 > 0.0f && a1->f0x10_f32 > v7) {
-            return sub_140d7b940(a1);
+            return ((uint64_t (*)(FD_ANYARGS))sub_140d7b940)(a1);
         }
     }
-    return sub_140d7b920(a1);
+    return ((uint64_t (*)(FD_ANYARGS))sub_140d7b920)(a1);
 }
 
 void sub_140d7b590(struct s_140d7b590_0 *a1, struct s_140d7b590_1 *a2)

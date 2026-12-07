@@ -30,9 +30,9 @@ void sub_141046840(struct class_1465f82f0 *a1)
     v1 = a1->f0x1d0_32;
     local_1c = 0;
     v2 = v1 * 48;
-    sub_140004b40(&g_149ce0e80);
-    v3 = (void *)a1 + v2;
-    v4 = sub_141046980(a1, *(uint64_u *)(v3 + 272), *(uint32_u *)(v3 + 304), &local_1c);
+    sub_140004b40(((struct s_140004b40_0 *)(&g_149ce0e80)));
+    v3 = ((char *)((void *)a1)) + v2;
+    v4 = sub_141046980(a1, ((void *)(*(uint64_u *)(((char *)(v3)) + 272))), *(uint32_u *)(((char *)(v3)) + 304), &local_1c);
     v5 = local_1c;
     if (v4 != 0 && v5 != 0) {
         v6 = (void *)a1->f0x1c8_64;
@@ -52,7 +52,7 @@ void sub_141046840(struct class_1465f82f0 *a1)
     } else {
         a1->f0x1e0_32 = a1->f0x1e0_32 + v5;
     }
-    sub_144d9dab0(&g_149ce0e80); return;
+    sub_144d9dab0(((struct s_140004b40_0 *)(&g_149ce0e80))); return;
 }
 
 void class_146682400::vf7()
@@ -70,7 +70,7 @@ uint64_t class_146682400::vf9(void *a2, uint32_t a3)
     if (v1 != NULL) {
         v2 = this->f0x58_32;
         if ((uint64_t)(v2 + a3) << 2 <= this->f0x5c_32) {
-            v1 = (void *)memcpy(v1 + ((int64_t)v2 << 2), a2, (uint64_t)a3 << 2);
+            v1 = (void *)memcpy(((char *)(v1)) + ((int64_t)v2 << 2), a2, (uint64_t)a3 << 2);
             this->f0x58_32 = this->f0x58_32 + a3;
         }
     }
@@ -98,7 +98,7 @@ uint64_t sub_141046980(struct class_1465f82f0 *a1, void *a2, uint32_t a3, void *
     *(uint32_u *)a4 = v4;
     __chkstk();
     v5 = v4 << 2;
-    memcpy(local_10038, a2 + ((uint64_t)a1->f0x1e0_32 << 2), v5);
+    memcpy(local_10038, ((char *)(a2)) + ((uint64_t)a1->f0x1e0_32 << 2), v5);
     if (v3) {
         memset(local_10038 + ((uint64_t)v4 << 2), 0, 0x10000 - v5);
     }
@@ -120,7 +120,7 @@ uint64_t sub_141046980(struct class_1465f82f0 *a1, void *a2, uint32_t a3, void *
             v14 = v13 & v7;
             v15 = *(uint16_u *)(*(uint64_u *)&g_149ce0e78 + (v14 << 1));
             *(uint32_u *)(*(uint64_u *)&g_149ce0e70 + (v14 << 2)) = v8 + v6;
-            v16 = (void *)g_149c60e60 + ((uint32_t)v15 << 16);
+            v16 = ((char *)((void *)g_149c60e60)) + ((uint32_t)v15 << 16);
             memset(v16, 0, 0x10000);
             memcpy(v16, local_10038, (uint64_t)*(uint32_u *)a4 << 2);
             v17 = *(uint32_u *)&g_149ce0e60;

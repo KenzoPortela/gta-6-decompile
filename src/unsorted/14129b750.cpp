@@ -16,7 +16,7 @@ void class_1466c7160::class_1465061c0__vf1_off1()
     if (v1 != 0) {
         v2 = 0;
         do {
-            sub_14129b790(*(uint64_u *)(this->f0x20_64 + (v2 << 3)));
+            sub_14129b790(((struct s_14000c2f0_34 *)(*(uint64_u *)(this->f0x20_64 + (v2 << 3)))));
             v2 = v2 + 1;
         } while (v1 != v2);
     }
@@ -26,7 +26,7 @@ void class_1466c7160::class_1465061c0__vf1_off1()
 void sub_14129b790(struct s_14129b790_0 *a1)
 {
     if (a1->f0x38_64 == 0) {
-        a1->f0x38_64 = sub_14162c060(*(uint64_u *)(*(uint64_u *)&g_14abb6490 + 192), 0x6de060c7);
+        a1->f0x38_64 = ((uint64_t)(sub_14162c060(((struct s_14162c060_0 *)(*(uint64_u *)(*(uint64_u *)&g_14abb6490 + 192))), 0x6de060c7)));
     }
     return;
 }

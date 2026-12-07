@@ -125,7 +125,7 @@ break_b9:
         v26 = 0;
         v27 = (uint64_t)v23;
     } else {
-        v27 = sub_141070ab0(v21,   &v28);
+        v27 = ((uint64_t (*)(FD_ANYARGS))sub_141070ab0)(v21,   &v28);
         v25 = (rbx & 0xffffffffffffff00) | 1;
         v24 = 1.0f;
         v26 = v28;

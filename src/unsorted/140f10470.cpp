@@ -22,7 +22,7 @@ uint64_t class_1463fc780::vf33(uint64_t a2, struct s_140f10540_0 *a3)
     v3 = (int64_t)v2 + 1;
     v1 = 0;
     do {
-        v4 = *(uint64_u *)((void *)this + (v3 << 3) + 16);
+        v4 = *(uint64_u *)(((char *)((void *)this)) + (v3 << 3) + 16);
         if (v4 != 0) {
             *(uint64_u *)(local_138 + ((int64_t)(int32_t)v1 << 3) + 40) = v4;
             v1 = (uint32_t)v1 + 1;
@@ -33,14 +33,14 @@ uint64_t class_1463fc780::vf33(uint64_t a2, struct s_140f10540_0 *a3)
         return v1;
     }
     for (;;) {
-        v5 = *(ptr_u *)(local_138 + ((int64_t)(int32_t)v1 << 3) + 32);
+        v5 = ((struct s_140f10470_32 *)(*(ptr_u *)(local_138 + ((int64_t)(int32_t)v1 << 3) + 32)));
         if ((v5->f0xd0_32 & 0x7ff) == 114) break;
         v6 = v5->f0x68_32;
         v1 = (uint32_t)v1 - 1;
         if (v6 < 1) goto continue_b15;
         v7 = (int64_t)v6 + 1;
         do {
-            v8 = *(uint64_u *)((void *)v5 + (v7 << 3) + 16);
+            v8 = *(uint64_u *)(((char *)((void *)v5)) + (v7 << 3) + 16);
             if (v8 != 0) {
                 *(uint64_u *)(local_138 + ((int64_t)(int32_t)v1 << 3) + 40) = v8;
                 v1 = (uint32_t)v1 + 1;

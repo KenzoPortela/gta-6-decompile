@@ -550,7 +550,7 @@ void sub_141161530(struct s_141161530_0 *a1)
     v12 = (void *)v10->f0x28_64;
     if (v12 != NULL) {
         if ((uint8_t)sub_1450e1330(v12, 1) != 0) {
-            v13 = (struct s_141161530_37 *)sub_144da6540(v2, 1);
+            v13 = (struct s_141161530_37 *)((void * (*)(FD_ANYARGS))sub_144da6540)(v2, 1);
             if (v13 == NULL) {
                 sub_141cbb5f0(a1); return;
             }
@@ -569,7 +569,7 @@ void sub_141161530(struct s_141161530_0 *a1)
     if ((uint32_t)v16 == 0) {
         sub_141cbb5f0(a1); return;
     }
-    if ((uint32_t)sub_144dc06c0((uint32_t)v16, 45)   >= 751) {
+    if ((uint32_t)((int32_t (*)(FD_ANYARGS))sub_144dc06c0)((uint32_t)v16, 45)   >= 751) {
         sub_141cbb5f0(a1); return;
     }
 L_b24:

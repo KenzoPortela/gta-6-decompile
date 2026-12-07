@@ -5,11 +5,11 @@
 
 struct class_1463b4280 *class_1463b4280::ctor()
 {
-    this->vt = (void *)&g_1463b4280;
+    this->vt = ((struct class_1463b4280_vtbl *)((void *)&g_1463b4280));
     this->f0x8_32 = 0;
     this->f0x10_64 = 0;
     this->f0x18_16 = 2;
-    *(uint128_u *)((void *)this + 28) = 0;
+    *(uint128_u *)(((char *)((void *)this)) + 28) = 0;
     this->f0x2c_64 = 0;
     return this;
 }

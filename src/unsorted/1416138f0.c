@@ -75,7 +75,7 @@ int32_t sub_1416139c0(int32_t a1, void *a2, uint32_t a3)
         v7 = a2 + v6;
         v8 = *(uint16_u *)(v7 + 2);
         if ((uint8_t)sub_144f1ba10(v4, v5, v8, 0, 0) == 0) goto continue_141613a13;
-        if ((uint8_t)sub_144f56670(a3, *(uint8_t *)v7, *(uint8_t *)(v7 + 1), 0)   != 0) {
+        if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_144f56670)(a3, *(uint8_t *)v7, *(uint8_t *)(v7 + 1), 0)   != 0) {
             return (uint32_t)v8;
         }
     continue_141613a13:

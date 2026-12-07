@@ -49,7 +49,7 @@ int8_t class_1462fd480::sub_14141d8a0(struct s_140314330_1 *a2, uint32_t a3)
                         v10 = v7->f0x0_32;
                         v13 = v7->f0x7_8;
                         v12 = v13;
-                        sub_14550db40(*(uint64_u *)((void *)v7 + v10 + ((uint64_t)v8 << 3)), v13, local_54);
+                        sub_14550db40(*(uint64_u *)(((char *)((void *)v7)) + v10 + ((uint64_t)v8 << 3)), v13, ((struct s_14550db40_2 *)(local_54)));
                         v14 = *(uint32_u *)&local_54[8];
                         v15 = v6->f0x68_64;
                         if (v14 - v15 > v2) {
@@ -62,7 +62,7 @@ int8_t class_1462fd480::sub_14141d8a0(struct s_140314330_1 *a2, uint32_t a3)
                         v11 = v16;
                         v2 = a3 - v14 + (uint32_t)v15;
                     }
-                    sub_14550db40(*(uint64_u *)((void *)v7 + v10 + ((uint64_t)v11 << 3)), v12, local_54);
+                    sub_14550db40(*(uint64_u *)(((char *)((void *)v7)) + v10 + ((uint64_t)v11 << 3)), v12, ((struct s_14550db40_2 *)(local_54)));
                     v1 = (uint32_t)v2 >= *(uint32_u *)&local_54[8];
                 }
             }

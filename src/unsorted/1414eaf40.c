@@ -63,7 +63,7 @@ void sub_1414eaf60(struct s_1414eaf60_0 *a1)
                     sub_140e07f40(a1, v10);
                     v13 = sub_140f35580(*(uint32_u *)v11);
                 } else {
-                    sub_141f72800(a1, v10,   &v14);
+                    ((void (*)(FD_ANYARGS))sub_141f72800)(a1, v10,   &v14);
                     v13 = (v14 & 0xffffffffffffff00) | 255;
                 }
                 a1->f0x7580_8 = v13;

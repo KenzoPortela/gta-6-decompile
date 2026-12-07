@@ -219,7 +219,7 @@ uint64_t sub_141567e40(struct s_141567e40_0 *a1, struct s_141567e40_1 *a2, uint3
             }
         }
     }
-    v10 = (struct s_14296a260_0 *)sub_140adf130(v2, a2, 0);
+    v10 = (struct s_14296a260_0 *)((uint64_t (*)(FD_ANYARGS))sub_140adf130)(v2, a2, 0);
     if (a4 == 0 && v1->f0x30_8 == 3) {
         v10 = (struct s_14296a260_0 *)sub_1403fe0d0(v1->f0x9c_32);
         if (v10 != NULL) {

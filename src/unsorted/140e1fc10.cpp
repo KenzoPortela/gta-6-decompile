@@ -16,8 +16,8 @@ uint64_t sub_140e1fc10(struct s_140e1fc10_0 *a1, struct s_140e1fc10_1 *a2)
         v2 = (void *)a1->f0xa0_64;
         v3 = ((uint64_t)v1 << 4) + (uint64_t)v2;
         do {
-            ((fn_t)*(uint64_u *)(v2 + 8))(*(uint64_u *)v2);
-            v2 = v2 + 16;
+            ((fn_t)*(uint64_u *)(((char *)(v2)) + 8))(*(uint64_u *)v2);
+            v2 = ((char *)(v2)) + 16;
         } while ((uint64_t)v2 != v3);
     }
     v4 = *(uint32_u *)&g_14993674c;
@@ -25,8 +25,8 @@ uint64_t sub_140e1fc10(struct s_140e1fc10_0 *a1, struct s_140e1fc10_1 *a2)
         v5 = *(ptr_u *)&g_149936750;
         v6 = ((uint64_t)v4 << 4) + (uint64_t)v5;
         do {
-            ((fn_t)*(uint64_u *)(v5 + 8))(*(uint64_u *)v5);
-            v5 = v5 + 16;
+            ((fn_t)*(uint64_u *)(((char *)(v5)) + 8))(*(uint64_u *)v5);
+            v5 = ((char *)(v5)) + 16;
         } while ((uint64_t)v5 != v6);
     }
     v7 = ((struct class_14650f590 *)((struct class_14650f590 *)a2))->vf2();

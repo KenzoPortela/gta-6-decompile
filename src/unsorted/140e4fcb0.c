@@ -7,7 +7,7 @@ float sub_140e4fcb0(uint8_t a1)
 {
     float v1;
 
-    v1 = (float)(int32_t)sub_140e4fcd0(a1) * 1.6666667e-5f;
+    v1 = (float)(int32_t)((uint64_t (*)(FD_ANYARGS))sub_140e4fcd0)(a1) * 1.6666667e-5f;
     return v1;
 }
 

@@ -189,7 +189,7 @@ void sub_1412f4a30(uint64_t a1, uint64_t a2, uint64_t a3, uint64_t a4, uint8_t a
     v11 = *(uint32_u *)(*(uint64_u *)&g_1487a01a0 + 12);
     v12 = (int64_t)*(int32_u *)&g_14a210d14 * 1352 + 5527961696;
     v13 = (uint32_t)sub_1450e52e0(*(uint64_u *)(*(uint64_u *)&g_149c3b740 + 1312), 44);
-    sub_144ff4a70(local_a8, 44);
+    ((struct s_144ff4a70_0 * (*)(FD_ANYARGS))sub_144ff4a70)(local_a8, 44);
     sub_145059a00(3, 3, 2);
     v14 = *(uint64_t __seg_gs *)0x58;
     if (*(int32_u *)&g_14855f4e8 > *(int32_u *)(*(uint64_u *)(v14 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 4)) {

@@ -20,15 +20,15 @@ void class_1461ecd90::sub_141043e20()
         v4 = (uint32_t)v1 << 2;
         v5 = 0;
         do {
-            v6 = v3 + v5;
+            v6 = ((char *)(v3)) + v5;
             v7 = sub_141043ee0(*(uint8_t *)v6 & 7);
             v8 = (void *)(v2 + (v5 << 3));
             *(uint64_u *)v8 = v7;
-            *(uint32_u *)(v8 + 8) = (*(uint32_u *)v6 >> 3) & 0xf;
-            *(uint32_u *)(v8 + 12) = (uint32_t)sub_14083e670((uint8_t)(*(uint32_u *)v6 >> 7) & 0x3f);
-            *(uint32_u *)(v8 + 16) = (*(uint32_u *)v6 >> 20) & 0xf;
-            *(uint32_u *)(v8 + 20) = (*(uint32_u *)v6 >> 13) & 0x7f;
-            *(uint64_u *)(v8 + 24) = 0;
+            *(uint32_u *)(((char *)(v8)) + 8) = (*(uint32_u *)v6 >> 3) & 0xf;
+            *(uint32_u *)(((char *)(v8)) + 12) = (uint32_t)sub_14083e670((uint8_t)(*(uint32_u *)v6 >> 7) & 0x3f);
+            *(uint32_u *)(((char *)(v8)) + 16) = (*(uint32_u *)v6 >> 20) & 0xf;
+            *(uint32_u *)(((char *)(v8)) + 20) = (*(uint32_u *)v6 >> 13) & 0x7f;
+            *(uint64_u *)(((char *)(v8)) + 24) = 0;
             v5 = v5 + 4;
         } while (v4 != v5);
     }

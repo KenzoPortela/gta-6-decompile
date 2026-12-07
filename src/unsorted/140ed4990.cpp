@@ -15,7 +15,7 @@ float class_146535930::vf150(int16_t a2)
     uint128_t v1, v2;
 
     __unknown("unlifted vcvtph2ps",   *(uint16_u *)(*(uint64_u *)(this->f0x1a8_64 + 32) + (int64_t)a2 * 112 + 76),   &v1);
-    sub_140ed49d0(this, (uint16_t)a2,   &v2);
+    ((void (*)(FD_ANYARGS))sub_140ed49d0)(this, (uint16_t)a2,   &v2);
     return as_f32((uint32_t)v2) * as_f32((uint32_t)v1);
 }
 

@@ -20,7 +20,7 @@ void class_14632d9b0::vf1(void *a2)
         v3 = (uint32_t)v1 << 3;
         do {
             sub_1413087c0(v2, 2, a2);
-            v2 = v2 + 8;
+            v2 = ((char *)(v2)) + 8;
             v3 = v3 - 8;
         } while (v3 != 0);
     }
@@ -30,7 +30,7 @@ void class_14632d9b0::vf1(void *a2)
         v6 = (uint32_t)v4 << 3;
         for (;;) {
             sub_1413087c0(v5, 1, a2);
-            v5 = v5 + 8;
+            v5 = ((char *)(v5)) + 8;
             v7 = v6 - 8;
             if (v6 == 8) break;
             v6 = v7;
@@ -42,7 +42,7 @@ void class_14632d9b0::vf1(void *a2)
         v10 = (uint32_t)v8 << 3;
         do {
             sub_1413087c0(v9, 0, a2);
-            v9 = v9 + 8;
+            v9 = ((char *)(v9)) + 8;
             v10 = v10 - 8;
         } while (v10 != 0);
     }

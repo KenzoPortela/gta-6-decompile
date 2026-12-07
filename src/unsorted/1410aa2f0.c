@@ -575,7 +575,7 @@ void sub_1410aac60(struct s_1410aac60_0 *a1, struct s_1410aac60_1 *a2, struct s_
     }
     v18 = sub_145254c50(0);
     a1->f0xa0_32 = (v9 & 0x1000) ^ (((uint32_t)*(uint8_t *)&g_149e2ff10 << 11) | ((v9 & 0xffffd7ff) | ((uint32_t)(uint8_t)v18 << 13)));
-    sub_1410aaf20(local_4c, __noarg);
+    ((void (*)(FD_ANYARGS))sub_1410aaf20)(local_4c, __noarg);
     a1->f0xa4_32 = *(uint32_u *)local_4c;
     v19 = (struct s_1410aac60_42 *)sub_144dd9c70(VCALL(&a2->f0x350_64, 44)((void *)a2 + 848), 0x9218d2f8);
     if (v19 == NULL) {

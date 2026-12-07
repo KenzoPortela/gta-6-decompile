@@ -12,7 +12,7 @@ uint64_t class_14652cbc0::vf2(void *a2, uint8_t a3, uint128_t a4)
     uint64_t v3;
     uint128_t local_28;
 
-    v1 = (void *)this + 80;
+    v1 = ((char *)((void *)this)) + 80;
     v2 = this->f0x80_8;
     local_28 = *(uint128_t *)v1;
     v3 = sub_14100efb0(&local_28, v2, a3, a4);
@@ -41,7 +41,7 @@ uint64_t sub_14100efb0(void *a1, uint8_t a2, uint64_t a3, uint128_t a4)
     v1 = *(uint128_t *)a1;
     if ((a2 & 1) == 0) {
         local_28 = v1;
-        sub_14529ffa0(&local_28, __noarg, __noarg, a4,   &v2);
+        ((void (*)(FD_ANYARGS))sub_14529ffa0)(&local_28, __noarg, __noarg, a4,   &v2);
         if (as_f32((uint32_t)v2) > as_f32((uint32_t)v_shuffle64x2(v1, v1, 1, 2))) {
             return 0;
         }

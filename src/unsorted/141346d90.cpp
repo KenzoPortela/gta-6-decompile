@@ -18,7 +18,7 @@ uint64_t class_14647cea0::vf3(uint64_t a2, struct s_140061300_0 *a3)
     v4 = (uint64_t)v2 << 3;
     v5 = 0;
     do {
-        v6 = *(ptr_u *)(v3 + v5);
+        v6 = *(ptr_u *)(((char *)(v3)) + v5);
         if (v6 != NULL) {
             v1 = VCALL(v6, 1)(v6, a2, a3, this->f0x28_32);
         }
@@ -36,8 +36,8 @@ uint64_t class_14647ce50::vf3(uint64_t a2, struct s_140061300_0 *a3)
     v1 = a3->f0x94_32;
     v2 = this->f0x28_64;
     a3->f0x94_32 = v1 + 1;
-    v3 = (void *)a3 + (int64_t)v1 * 12;
-    *(uint64_u *)(v3 + 100) = v2;
-    *(uint8_t *)(v3 + 108) = 0;
+    v3 = ((char *)((void *)a3)) + (int64_t)v1 * 12;
+    *(uint64_u *)(((char *)(v3)) + 100) = v2;
+    *(uint8_t *)(((char *)(v3)) + 108) = 0;
     return (int64_t)v1 * 3;
 }

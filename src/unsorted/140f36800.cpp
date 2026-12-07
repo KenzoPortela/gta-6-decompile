@@ -37,7 +37,7 @@ uint64_t class_14669e990::vf2(struct s_140f36800_1 *a2, uint8_t a3, uint8_t a4)
         this->f0x28_64 = (uint64_t)a2;
     }
     v8 = (uint64_t)a2->f0x78_16 + 16;
-    v9 = sub_144dd5cf0(v8, 16);
+    v9 = ((uint64_t)(sub_144dd5cf0(v8, 16)));
     this->f0x30_64 = v9;
     v10 = (uint32_t)v9 & 0x1f;
     v11 = v10 == 0 ? (uint64_t)v10 : 32 - (uint64_t)v10;
@@ -50,12 +50,12 @@ uint64_t class_14669e990::vf2(struct s_140f36800_1 *a2, uint8_t a3, uint8_t a4)
         return v9;
     }
     v13 = (struct s_140f36800_1 *)this->f0x28_64;
-    return sub_140f36940(this->f0x20_64, v13->f0x78_16, v13->f0x7a_16);
+    return sub_140f36940(((void *)(this->f0x20_64)), v13->f0x78_16, v13->f0x7a_16);
 }
 
 uint64_t sub_140f36930(void *a1, uint64_t a2)
 {
-    return memset(a1, (a2 & 0xffffffffffffff00) | 255, (uint16_t)a2);
+    return ((uint64_t)(memset(a1, (a2 & 0xffffffffffffff00) | 255, (uint16_t)a2)));
 }
 
 uint64_t sub_140f36940(void *a1, uint16_t a2, uint16_t a3)
@@ -65,7 +65,7 @@ uint64_t sub_140f36940(void *a1, uint16_t a2, uint16_t a3)
 
     v1 = a3;
     v2 = a2 - v1;
-    v3 = a1 + v1;
+    v3 = ((char *)(a1)) + v1;
     if ((uint32_t)v2 == 16) {
         *(uint128_u *)v3 = 0;
         return v2;
@@ -75,7 +75,7 @@ uint64_t sub_140f36940(void *a1, uint16_t a2, uint16_t a3)
         return v2;
     }
     if ((uint32_t)v2 != 4) {
-        return memset(v3, 0, (uint32_t)v2);
+        return ((uint64_t)(memset(v3, 0, (uint32_t)v2)));
     }
     *(uint32_u *)v3 = 0;
     return v2;
@@ -159,5 +159,5 @@ uint64_t class_14668c160::vf2(struct s_140f369f0_1 *a2, uint8_t a3, uint8_t a4)
         return v9;
     }
     v13 = (struct s_140f369f0_1 *)this->f0x28_64;
-    return sub_140f36940(this->f0x20_64, v13->f0x78_16, v13->f0x7a_16);
+    return sub_140f36940(((void *)(this->f0x20_64)), v13->f0x78_16, v13->f0x7a_16);
 }

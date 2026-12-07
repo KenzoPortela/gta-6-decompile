@@ -35,14 +35,14 @@ int32_t class_146478800::vf1(struct s_14002dec0_36 *a2, uint64_t a3)
         v6 = (uint64_t)v4 << 3;
         v7 = 0;
         do {
-            v8 = *(ptr_u *)(v5 + v7);
+            v8 = *(ptr_u *)(((char *)(v5)) + v7);
             if (v8 == NULL) goto continue_b8;
             if (((uint8_t (*)(FD_ANYARGS))VCALL(v8, 0))(v8, 0x74593e97)   == 0) goto continue_b8;
-            v9 = sub_14147b5e0(v8, this->f0x8_32);
+            v9 = ((uint64_t)(sub_14147b5e0(v8, this->f0x8_32)));
             if (v9 == 0) {
                 return 0;
             }
-            sub_1402106a0(v9, a3);
+            sub_1402106a0(((void *)(v9)), ((void *)(a3)));
             v10 = (a3 & 0xffffffffffffff00) | 1;
             if (this->f0xc_8 == 1) {
                 sub_140e10c00(v8, this->f0x8_32);

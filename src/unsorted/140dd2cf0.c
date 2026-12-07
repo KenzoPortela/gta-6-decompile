@@ -38,7 +38,7 @@ void sub_140dd2cf0(struct s_140dd2cf0_0 *a1, uint64_t a2)
             v5 = (struct s_140dd2cf0_33 *)a1->f0x0_64;
             v6 = v5->f0x72_8;
             v7 = (uint64_t)a1 + (v6 == 3 ? 16 : (uint64_t)(uint8_t)((uint64_t)1 << (v6 & 0x3f))) + 24;
-            sub_140bccb60(v4, v7, (uint16_t)(v5->f0x70_32 - v5->f0x73_8) + ((uint32_t)((uint64_t)a1 + 24) - (uint32_t)v7), __noarg);
+            ((void (*)(FD_ANYARGS))sub_140bccb60)(v4, v7, (uint16_t)(v5->f0x70_32 - v5->f0x73_8) + ((uint32_t)((uint64_t)a1 + 24) - (uint32_t)v7), __noarg);
             v4->f0x12_8 = a2;
             v8 = v4->f0x13_8;
             if ((v8 & 1) == 0) {

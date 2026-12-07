@@ -12,7 +12,7 @@ int8_t class_1463b57f0::vf29(uint64_t a2)
     if (a2 == 0) {
         v1 = 1;
     } else {
-        v2 = sub_14134cfa0(this, 1);
+        v2 = ((uint64_t)(sub_14134cfa0(((struct class_1463b5c60 *)(this)), 1)));
         v1 = v2 != a2;
     }
     return v1;

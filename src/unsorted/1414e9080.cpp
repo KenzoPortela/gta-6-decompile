@@ -36,10 +36,10 @@ int8_t class_1465fe340::vf4(struct s_14004dc20_0 *a2)
         v4 = *(uint64_u *)local_28;
         v5 = *(uint32_u *)&local_28[8];
     }
-    v6 = *(uint128_u *)((void *)this + 36);
+    v6 = *(uint128_u *)(((char *)((void *)this)) + 36);
     v7 = v_shuffle32x4(v4, v5, 0, 1, 4, 3);
     v8 = v_shuffle32x4(v7, v7, 0, 1, 6, 4);
-    v9 = v_shuffle32x4(v_shuffle32x4(v_shuffle64x2(v6, *(uint128_u *)((void *)this + 32), 0, 2), v6, 2, 0, 5, 7), v6, 0, 1, 2, 7);
+    v9 = v_shuffle32x4(v_shuffle32x4(v_shuffle64x2(v6, *(uint128_u *)(((char *)((void *)this)) + 32), 0, 2), v6, 2, 0, 5, 7), v6, 0, 1, 2, 7);
     v10 = v_eq32x4(v8, v8);
     return ((this->f0x45_8 ^ 1) | (this->f0x38_f32 >= as_f32((uint32_t)v5))) & ((this->f0x44_8 ^ 1) | (this->f0x34_f32 >= as_f32((uint32_t)v_shuffle32x4(v4, v4, 1, 1, 3, 3)))) & ((~v_shl32x4((v_zext8to32x4(this->f0x40_32) ^ v10) | v_shuffle32x4(v_fcmp_ole32x4(v9, v8), v_fcmp_ole32x4(v8, v9), 0, 1, 2, 7), 31) & v10 & u128(0x8000000080000000, 0x8000000080000000)) == 0);
 }

@@ -596,7 +596,7 @@ void sub_140de0f50(struct s_140de0f50_0 *a1, struct s_140de0f50_1 *a2, int32_t a
                         } else {
                             v37 = sub_1447f2db0(v35, (uint16_t)v31);
                             if ((uint32_t)v37 != 0xffff) {
-                                v38 = (uint32_t)sub_1447f6220(v36->f0x0_64, v36->f0x38_64, (uint32_t)v37, 0);
+                                v38 = (uint32_t)((int32_t (*)(FD_ANYARGS))sub_1447f6220)(v36->f0x0_64, v36->f0x38_64, (uint32_t)v37, 0);
                                 if (v38 == 0) {
                                     v39 = 4;
                                 } else {

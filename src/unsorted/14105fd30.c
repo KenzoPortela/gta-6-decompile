@@ -12,7 +12,7 @@ void *sub_14105fd30(uint64_t a1, uint64_t a2, int64_t a3)
     struct s_14105fd30_32 *v4, *v6;
     uint64_t v5, v7;
 
-    sub_14405b7e0(a1, a2, a3,   &v1);
+    ((__regs_t (*)(FD_ANYARGS))sub_14405b7e0)(a1, a2, a3,   &v1);
     if (v1 == NULL) {
         return NULL;
     }

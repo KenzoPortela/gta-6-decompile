@@ -74,7 +74,7 @@ void sub_141031da0(struct class_1462f8ca0 *a1, struct s_141031da0_1 *a2)
         }
         sub_141031f10(a1, a2); return;
     }
-    v9 = (struct s_141031da0_34 *)sub_1450f21c0(v7, 2);
+    v9 = (struct s_141031da0_34 *)((void * (*)(FD_ANYARGS))sub_1450f21c0)(v7, 2);
     if (v9 == NULL) {
         v10 = 0;
     } else {

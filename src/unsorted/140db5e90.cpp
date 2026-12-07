@@ -17,7 +17,7 @@ struct class_1463d7670 *class_1463d7670::vf3(uint32_t a2)
     if (a2 == 0) {
         return this;
     }
-    v1 = *(ptr_u *)&g_148012738;
+    v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_148012738));
     v2 = ((uint64_t)this - v1->f0x0_64) / v1->f0x8_32;
     v3 = (*(uint32_u *)(v1->f0x28_64 + ((uint64_t)v2 << 2)) & 0xfffe0000) | v2;
     v4 = v3 < 0xfffe0000 ? v3 + 0x20000 : (v2 & 0x1ffff) | 0x20000;
@@ -53,7 +53,7 @@ void sub_140db5f70(struct class_1463d7670 *a1)
         v3 = (uint64_t)v2 << 3;
         v4 = 0;
         do {
-            v5 = *(ptr_u *)(v1 + v4);
+            v5 = *(ptr_u *)(((char *)(v1)) + v4);
             if (v5 != NULL) {
                 VCALL(v5, 3)(v5, 1);
             }
@@ -63,7 +63,7 @@ void sub_140db5f70(struct class_1463d7670 *a1)
     }
     a1->f0x1c_32 = 0;
     if ((uint64_t)a1 + 40 != (uint64_t)v1 && v1 != NULL) {
-        sub_144d9c130(v1);
+        sub_144d9c130(((uint64_t)(v1)));
     }
     a1->f0x18_32 = 4;
     a1->f0x20_64 = 0;

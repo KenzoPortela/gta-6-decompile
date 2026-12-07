@@ -119,7 +119,7 @@ void sub_140f64a40(void)
             v23 = v_fsub32x4(local_70a8, v13);
             v24 = v_shuffle32x4(v_fmul32x4(v23, v23), 0, 0, 1, 2, 7);
             v25 = v_fadd32x4(v_shuffle32x4(v24, v24, 0, 2, 4, 6), v_shuffle32x4(v24, v24, 1, 3, 5, 7));
-            sub_14509c710(*(uint8_t *)(v22 + 256),   &v26);
+            ((void (*)(FD_ANYARGS))sub_14509c710)(*(uint8_t *)(v22 + 256),   &v26);
             if (!(as_f32((uint32_t)v26) * as_f32((uint32_t)v26) > as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v25, v25, 0, 2, 4, 6), v_shuffle32x4(v25, v25, 1, 3, 5, 7))))) goto continue_b18;
             if ((int32_t)sub_1411dabf0(*(uint64_u *)&g_14ab5d000, v22) < 0) goto continue_b18;
             sub_14520eee0(&g_147c1cc48, *(uint32_u *)(v22 + 156));

@@ -26,16 +26,16 @@ void sub_1410a2fa0(struct class_146324550 *a1, struct s_1410a2fa0_1 *a2, uint32_
                     v5 = (uint64_t)v4 * 224;
                     do {
                         VCALL(v3, 0)(v3, 0);
-                        v3 = v3 + 224;
+                        v3 = ((char *)(v3)) + 224;
                         v5 = v5 - 224;
                     } while (v5 != 0);
                     v3 = (void *)v2->f0x18_64;
                 }
                 v2->f0x14_32 = 0;
                 if (v3 != NULL) {
-                    sub_144d9c130(v3);
+                    sub_144d9c130(((uint64_t)(v3)));
                 }
-                sub_144d9c130(v2, 32);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v2, 32);
             }
         }
     }
@@ -52,10 +52,10 @@ void sub_1410a2fa0(struct class_146324550 *a1, struct s_1410a2fa0_1 *a2, uint32_
         v9 = ((uint64_t)(a1->f0x148_32 != 0) << 2) + 5;
         v10 = 0;
         do {
-            v11 = v7 + v10;
-            v12 = v11 + 64;
+            v11 = ((char *)(v7)) + v10;
+            v12 = ((char *)(v11)) + 64;
             *(uint32_u *)v12 = *(uint32_u *)v12 | v9;
-            *(ptr_u *)(v11 + 200) = a4;
+            *(ptr_u *)(((char *)(v11)) + 200) = a4;
             v10 = v10 + 224;
         } while (v8 != v10);
     }

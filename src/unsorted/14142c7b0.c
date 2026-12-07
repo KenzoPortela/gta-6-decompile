@@ -43,7 +43,7 @@ void sub_14142c840(struct s_14142c840_0 *a1, struct s_14142c840_1 *a2)
     if (a1->f0x2c_8 == 2) {
         if (a1->f0x2d_8 != 0) {
             a1->f0x2c_8 = 3;
-            sub_1404719c0(a2->f0xb0_64, a1->f0x28_32); return;
+            ((uint64_t (*)(FD_ANYARGS))sub_1404719c0)(a2->f0xb0_64, a1->f0x28_32); return;
         }
     }
     return;

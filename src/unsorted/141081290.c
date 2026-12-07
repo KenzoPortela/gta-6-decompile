@@ -148,7 +148,7 @@ break_b10:
     v29 = a1->f0xc_32;
     if (v29 != 0) {
         v30 = v29;
-    } else if ((uint8_t)sub_144ead9f0(*(uint32_u *)(v2->f0x20_64 + 612), 1)   == 0) {
+    } else if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_144ead9f0)(*(uint32_u *)(v2->f0x20_64 + 612), 1)   == 0) {
         v30 = 0;
     } else {
         a1->f0xc_32 = 1;

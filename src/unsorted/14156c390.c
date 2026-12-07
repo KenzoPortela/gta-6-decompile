@@ -119,7 +119,7 @@ void sub_14156c390(struct s_14156c390_0 *a1, void *a2, uint32_t a3, struct s_141
                 v10->f0x40_32 = v23;
                 v28 = 31 - clz32(-v14 & v14);
                 v29 = -(int32_t)v16 | v28;
-                v30 = sub_14156cc80(v10->f0x0_64, (uint8_t)v28);
+                v30 = ((int32_t (*)(FD_ANYARGS))sub_14156cc80)(v10->f0x0_64, (uint8_t)v28);
                 v31 = (uint64_t)a1 + ((uint64_t)((uint32_t)v30 >> 6) << 3) + 320;
                 *(uint64_u *)v31 = *(uint64_u *)v31 | ((uint64_t)1 << ((uint8_t)v30 & 0x3f));
                 if (v29 != -1) {

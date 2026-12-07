@@ -65,14 +65,14 @@ int8_t class_146620fb0::vf4(struct s_14004dc20_0 *a2)
     }
     if (this->f0x21_8 == 1) {
         sub_140d154f0(v3, &local_44);
-        if ((uint8_t)sub_1412eb4d0(*(uint64_u *)&g_14ab56e38, local_45, local_44, v1) == 0) {
+        if ((uint8_t)sub_1412eb4d0(((struct s_1400016d0_33 *)(*(uint64_u *)&g_14ab56e38)), local_45, local_44, v1) == 0) {
             return 0;
         }
     }
     v7 = v5 == NULL;
     if (!v7) {
         if (this->f0x22_8 != 0 && (*(uint8_t *)(v5->f0x10_64 + 841) & 4) != 0) {
-            if ((uint8_t)sub_14182f350(v6, *(uint64_u *)&g_14ab56e38) == 0) {
+            if ((uint8_t)sub_14182f350(((struct s_1400b2bd0_32 *)(v6)), ((void *)(*(uint64_u *)&g_14ab56e38))) == 0) {
                 return 0;
             }
         }

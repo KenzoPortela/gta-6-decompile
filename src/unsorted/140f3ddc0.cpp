@@ -16,13 +16,13 @@ uint64_t class_1466379a0::vf46(uint128_t a2)
     uint8_t local_28[16];
 
     v1 = (float)as_f64((uint64_t)sub_14534a100(a2));
-    v2 = (struct s_140f3ddc0_32 *)sub_14053c1d0(this->f0xe0_64);
+    v2 = (struct s_140f3ddc0_32 *)sub_14053c1d0(((struct s_140285030_32 *)(this->f0xe0_64)));
     v3 = v2->f0x0_64;
     v4 = v2->f0xc_32;
     *(uint64_u *)local_28 = v3;
     *(uint32_u *)&local_28[12] = v4;
     *(float_u *)&local_28[8] = as_f32((uint32_t)v3) + v1;
-    sub_140eb1860(this->f0xe0_64, local_28, 1);
+    sub_140eb1860(((struct s_140285030_32 *)(this->f0xe0_64)), ((struct s_140303700_1 *)(local_28)), 1);
     this->f0xfd_8 = this->f0xfd_8 | 0x20;
-    return sub_140eb5080(this);
+    return sub_140eb5080(((struct class_14663d2d0 *)(this)));
 }

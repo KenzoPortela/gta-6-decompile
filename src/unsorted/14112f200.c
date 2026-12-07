@@ -109,7 +109,7 @@ int8_t sub_14112f230(struct s_14112f230_0 *a1, struct s_145234a80_0 *a2, void *a
             v15 = (struct s_14112f230_39 *)a1->f0x30_64;
             if (v15->f0x60_8 == 1) {
                 sub_14112f4d0(a1);
-                sub_14112f420(a1->f0x8_64, *(uint32_u *)(a1->f0x30_64 + 80), *(uint64_u *)a3,   &v15);
+                ((void (*)(FD_ANYARGS))sub_14112f420)(a1->f0x8_64, *(uint32_u *)(a1->f0x30_64 + 80), *(uint64_u *)a3,   &v15);
             }
             sub_1403b75c0(*(uint64_u *)&local_a28[2528]);
             return 1;
