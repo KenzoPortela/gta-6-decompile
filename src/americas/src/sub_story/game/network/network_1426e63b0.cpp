@@ -15,6 +15,6 @@ int32_t class_14620c9c0::vf97(struct s_1400016d0_33 *a2)
     if (v1 != NULL) {
         sub_14182aef0(v1, this);
     }
-    sub_140d27cf0(this, a2);
+    sub_140d27cf0(((struct class_14626b050 *)(this)), a2);
     return 7;
 }

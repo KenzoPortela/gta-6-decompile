@@ -882,7 +882,7 @@ uint64_t sub_141769b70(struct class_14640b970 *a1)
     ((void (*)(FD_ANYARGS))sub_140a00ca0)(v1, 0);
     ((void (*)(FD_ANYARGS))sub_140bd3520)(v1, 0);
     if ((a1->f0x209_8 & 1) != 0) {
-        return ((uint64_t)(((((uint64_t (*)(FD_ANYARGS))void) (*)(FD_ANYARGS))sub_1402651e0)(v1, 0)));
+        return ((uint64_t)((((void (*)(FD_ANYARGS))sub_1402651e0)(v1, 0)));
     }
     return   v2;
 }

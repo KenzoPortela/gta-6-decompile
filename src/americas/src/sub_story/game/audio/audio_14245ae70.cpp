@@ -14,16 +14,16 @@ int32_t class_1461da120::vf10()
     struct s_1404a7a60_0 *v2;
     struct s_1404a7a60_0 *v3;
 
-    v1 = (void *)this + 720;
-    sub_140004b40(v1);
-    v2 = (struct s_1404a7a60_0 *)sub_144da31b0((void *)this + 832);
+    v1 = ((char *)((void *)this)) + 720;
+    sub_140004b40(((struct s_140004b40_0 *)(v1)));
+    v2 = (struct s_1404a7a60_0 *)sub_144da31b0(((struct s_140837590_37 *)(((char *)((void *)this)) + 832)));
     if (v2 != NULL) {
         sub_1404a7a60(v2);
     }
-    v3 = (struct s_1404a7a60_0 *)sub_144da31b0((void *)this + 840);
+    v3 = (struct s_1404a7a60_0 *)sub_144da31b0(((struct s_140837590_37 *)(((char *)((void *)this)) + 840)));
     if (v3 != NULL) {
         sub_1404a7a60(v3);
     }
-    sub_144d9dab0(v1);
+    sub_144d9dab0(((struct s_140004b40_0 *)(v1)));
     return 2;
 }

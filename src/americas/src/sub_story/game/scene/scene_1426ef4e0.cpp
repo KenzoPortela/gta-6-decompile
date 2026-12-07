@@ -18,7 +18,7 @@ int32_t class_14621b5e0::vf55(void *a2)
     } else if (v1 == a2) {
         v2 = 69;
     } else {
-        v3 = sub_1406033b0(v1, sub_145245780(this));
+        v3 = sub_1406033b0(v1, sub_145245780(((struct class_14626b050 *)(this))));
         v2 = (uint8_t)v3 == 0 ? ((uint32_t)this->f0xb3_8 >> 1) & 1 : 53;
     }
     return v2;

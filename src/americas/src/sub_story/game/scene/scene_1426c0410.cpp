@@ -17,22 +17,22 @@ int32_t class_14627f130::vf86(struct s_1400016d0_33 *a2)
     uint32_t v1, v3, v4;
     struct s_144fe0ba0_0 *v2;
 
-    if (sub_145245780(this) == (uint64_t)a2) {
+    if (((uint64_t)(sub_145245780(((struct class_14626b050 *)(this))))) == (uint64_t)a2) {
         v1 = 197;
     } else {
-        if (sub_1408866d0(this) != (uint64_t)a2) {
+        if (((uint64_t)(sub_1408866d0(this))) != (uint64_t)a2) {
             v2 = (struct s_144fe0ba0_0 *)sub_144f02de0(a2->f0x9c_32);
             if (v2 == NULL) {
                 return ((struct class_1467149b0 *)((struct class_1467149b0 *)this))->vf86(a2);
             }
-            if (sub_145245780(this) != 0) {
-                v3 = *(uint32_u *)(sub_145245780(this) + 156);
+            if (sub_145245780(((struct class_14626b050 *)(this))) != 0) {
+                v3 = *(uint32_u *)(((char *)(sub_145245780(((struct class_14626b050 *)(this))))) + 156);
                 if ((uint8_t)sub_144fe0ba0(v2, v3) != 0) {
                     return 182;
                 }
             }
             if (sub_1408866d0(this) != 0) {
-                v4 = *(uint32_u *)(sub_1408866d0(this) + 156);
+                v4 = *(uint32_u *)(((char *)(sub_1408866d0(this))) + 156);
                 if ((uint8_t)sub_144fe0ba0(v2, v4) != 0) {
                     return 182;
                 }

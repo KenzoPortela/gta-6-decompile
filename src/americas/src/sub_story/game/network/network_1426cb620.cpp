@@ -22,9 +22,9 @@ int32_t class_14626a000::vf86(struct s_1400016d0_33 *a2)
     if (v2 == 0) {
         v1 = 1;
     } else {
-        v3 = sub_1450e52e0(v2 + 16, 66);
+        v3 = sub_1450e52e0(((void *)(v2 + 16)), 66);
         if ((uint32_t)v3 != 0) {
-            v4 = sub_144dc06c0((uint32_t)v3, 66);
+            v4 = ((int32_t (*)(FD_ANYARGS))sub_144dc06c0)((uint32_t)v3, 66);
             if ((uint32_t)v4 < *(uint32_u *)&g_1477b3134) {
                 return 350;
             }
@@ -42,7 +42,7 @@ void *class_14626a000__vf99(uint64_t a1, struct s_1426cb680_1 *a2)
     if (v1 == NULL) {
         return v1;
     }
-    return sub_145478af0(v1 + 16, 66, *(uint32_u *)&g_14abbef40);
+    return ((void *)(sub_145478af0(((char *)(v1)) + 16, 66, *(uint32_u *)&g_14abbef40)));
 }
 
 int8_t class_14626a000__vf115(uint64_t a1, uint64_t a2, void *a3, void *a4)

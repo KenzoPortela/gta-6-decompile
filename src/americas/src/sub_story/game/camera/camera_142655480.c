@@ -1417,7 +1417,7 @@ void sub_142656f00(void)
                                                         }
                                                         *(float_u *)(*(uint64_u *)local_a8 + 4) = v65;
                                                     }
-                                                    sub_145219530(v23, local_9c,   &v66);
+                                                    ((void (*)(FD_ANYARGS))sub_145219530)(v23, local_9c,   &v66);
                                                     v67 = (local_a9 != 0) & (0.025f >= as_f32((uint32_t)(v66 & u128(0x7fffffff7fffffff, 0x7fffffff7fffffff))));
                                                     local_a9 = v67;
                                                 }

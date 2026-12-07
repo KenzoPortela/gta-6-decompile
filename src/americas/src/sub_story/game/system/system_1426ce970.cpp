@@ -31,13 +31,13 @@ int32_t class_1462837e0::vf8()
     if (v3 == 0) {
         return v2;
     }
-    v4 = *(ptr_u *)&g_14ab76980;
+    v4 = ((struct s_14061d090_53 *)(*(ptr_u *)&g_14ab76980));
     v5 = this->f0x134_32;
     v6 = v3;
     v7 = v4;
     do {
         v8 = v6 >> 1;
-        v9 = (void *)v7 + (v8 << 4);
+        v9 = ((char *)((void *)v7)) + (v8 << 4);
         v10 = *(uint32_u *)v9;
         v6 = v10 >= v5 ? v8 : ~v8 + v6;
         v7 = (struct s_1426ce970_32 *)(v10 < v5 ? (uint64_t)v9 + 16 : (uint64_t)v7);

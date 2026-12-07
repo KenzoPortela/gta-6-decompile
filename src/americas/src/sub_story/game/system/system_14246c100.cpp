@@ -15,7 +15,7 @@ void sub_14246c100(struct class_1466e56c0 *a1, uint32_t a2, struct s_1410a9e60_3
 
     ((struct class_1466e56c0 *)(a1))->ctor_2(a2, 327, a3);
     sub_142463170(a1, a3);
-    local_38 = *(uint128_t *)((void *)a3 + 112);
+    local_38 = *(uint128_t *)(((char *)((void *)a3)) + 112);
     sub_144dc3790(&local_38, local_28);
     sub_141cc4c10(a1, local_28, 0);
     return;

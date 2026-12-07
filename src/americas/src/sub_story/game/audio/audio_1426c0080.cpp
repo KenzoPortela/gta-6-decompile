@@ -31,7 +31,7 @@ int32_t class_14628ba60::vf8()
     if ((uint8_t)v1 != 0) {
         return v2;
     }
-    v3 = (struct s_1426c0080_32 *)sub_14060e450(this);
+    v3 = (struct s_1426c0080_32 *)sub_14060e450(((struct class_14625ec90 *)(this)));
     if (v3 == NULL) {
         return v2;
     }
@@ -39,7 +39,7 @@ int32_t class_14628ba60::vf8()
     if (v4 == NULL || (v4->f0xe49_8 & 0x20) == 0) {
         return v2;
     }
-    v5 = (struct s_1426c0080_34 *)sub_140886620(this);
+    v5 = (struct s_1426c0080_34 *)sub_140886620(((struct class_1467149b0 *)(this)));
     if (v5 == NULL) {
         return 0;
     }

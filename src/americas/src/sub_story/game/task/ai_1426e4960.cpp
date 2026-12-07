@@ -22,7 +22,7 @@ int32_t class_146532ad0__vf50(uint64_t a1, struct s_1426e4960_1 *a2, struct s_14
     void *v10, *v11;
     uint8_t local_3c8[652];
 
-    v1 = sub_1450e1520(a2->f0x9c_32);
+    v1 = ((uint64_t)(sub_1450e1520(a2->f0x9c_32)));
     if (v1 != 0) {
         *(uint64_u *)local_3c8 = 0x300000002;
         *(uint32_u *)&local_3c8[8] = 0;
@@ -32,7 +32,7 @@ int32_t class_146532ad0__vf50(uint64_t a1, struct s_1426e4960_1 *a2, struct s_14
         *(uint16_u *)&local_3c8[19] = 0;
         *(uint128_u *)&local_3c8[24] = 0;
         *(uint64_u *)&local_3c8[40] = 0;
-        if ((uint8_t)sub_141463af0(v1 + 16, 1, local_3c8) == 0) {
+        if ((uint8_t)sub_141463af0(((void *)(v1 + 16)), 1, ((struct s_1405332f0_3 *)(local_3c8))) == 0) {
             return 0;
         }
         ((struct class_14670bfe8 *)((struct class_14670bfe8 *)local_3c8))->ctor();
@@ -42,7 +42,7 @@ int32_t class_146532ad0__vf50(uint64_t a1, struct s_1426e4960_1 *a2, struct s_14
         if (*(uint32_u *)&local_3c8[648] != 2) {
             *(uint32_u *)&local_3c8[648] = 2;
         }
-        v2 = *(ptr_u *)&g_14ab56668;
+        v2 = ((struct class_146628a10 *)(*(ptr_u *)&g_14ab56668));
         v3 = v2->f0x20_64;
         for (;;) {
             if ((uint32_t)v3 == 0x1fffe) break;
@@ -56,12 +56,12 @@ int32_t class_146532ad0__vf50(uint64_t a1, struct s_1426e4960_1 *a2, struct s_14
                 *(uint32_u *)v9 = *(uint32_u *)v9 | v2->f0x30_32;
                 v10 = (void *)v2->f0x0_64;
                 if (v10 == NULL) break;
-                v11 = v10 + v2->f0x8_32 * (uint32_t)v3;
+                v11 = ((char *)(v10)) + v2->f0x8_32 * (uint32_t)v3;
                 if (v2->f0x18_64 != 0) {
                     sub_14004c030(v2, v11);
                 }
-                ((struct class_1463425e0 *)((struct class_1463425e0 *)v11))->ctor(local_3c8);
-                sub_1452dfc40(a3, v11);
+                ((struct class_1463425e0 *)((struct class_1463425e0 *)v11))->ctor(((struct s_141416500_1 *)(local_3c8)));
+                sub_1452dfc40(a3, ((struct class_1463ca1c0 *)(v11)));
                 a3->f0x15_8 = 0;
                 a3->f0x10_32 = 370;
                 return ((uint64_t)v11 & 0xffffffffffffff00) | 1;

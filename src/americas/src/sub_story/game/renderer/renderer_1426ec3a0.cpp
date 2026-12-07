@@ -34,13 +34,13 @@ uint64_t class_146217320::vf95(struct s_140001440_32 *a2)
     if ((int32_t)(v5 | v2) < 0) {
         v6 = v5;
     } else {
-        v6 = sub_141121d40(*(uint64_u *)((void *)v4 + ((uint64_t)v5 << 3) + 1616), v2);
+        v6 = sub_141121d40(((void *)(*(uint64_u *)(((char *)((void *)v4)) + ((uint64_t)v5 << 3) + 1616))), v2);
     }
     if (this->f0xac_8 != 1) {
         return v6;
     }
-    v7 = sub_14044cb70(v4);
+    v7 = ((uint64_t)(sub_14044cb70(v4)));
     v8 = (void *)v4->f0x650_64;
     VCALL(v8, 8)(v8, v7, 5);
-    return VCALL(&v4->f0x640_64, 5)((void *)v4 + 1600);
+    return VCALL(&v4->f0x640_64, 5)(((char *)((void *)v4)) + 1600);
 }

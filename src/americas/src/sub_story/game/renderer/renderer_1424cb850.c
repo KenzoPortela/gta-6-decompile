@@ -305,7 +305,7 @@ void sub_1424cbe00(struct s_1424cbe00_0 *a1, void *a2)
 
     v1 = (struct s_1424cb850_0 *)sub_144f46f20(a1->f0x0_64, a1->f0x8_16, 0);
     if (v1 != NULL) {
-        sub_1424cb850(v1, a2, 0); return;
+        ((void (*)(FD_ANYARGS))sub_1424cb850)(v1, a2, 0); return;
     }
     v2 = (void *)a1->f0x10_64;
     if (v2 == NULL) {

@@ -45,7 +45,7 @@ struct s_14256d9e0_16 *sub_14256d9e0(void)
 {
     struct s_14256d9e0_16 *v1;
 
-    v1 = (struct s_14256d9e0_16 *)sub_144d9c160(32, 16);
+    v1 = (struct s_14256d9e0_16 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(32, 16);
     if (v1 != NULL) {
         *(uint128_t *)v1 = 0;
         v1->f0x10_16 = 255;
@@ -72,7 +72,7 @@ void *sub_14256da40(void)
 {
     void *v1;
 
-    v1 = (void *)sub_144d9c160(96, 16);
+    v1 = (void *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(96, 16);
     if (v1 != NULL) {
         sub_14002fc20(v1);
     }

@@ -19,13 +19,13 @@ void sub_1425158c0(uint32_t a1)
     v1 = *(ptr_u *)&g_1495871d0;
     if (v1 != NULL) {
         sub_14591efb0(v1);
-        sub_144d9c130(v1, 56);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 56);
     }
     v2 = *(ptr_u *)&g_148759ae0;
     *(uint64_u *)&g_1495871d0 = 0;
     if (v2 != NULL) {
         sub_1421b9400(v2);
-        sub_144d9c130(v2, 56);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v2, 56);
     }
     *(uint64_u *)&g_148759ae0 = 0;
     return;

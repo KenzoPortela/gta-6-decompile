@@ -20,27 +20,27 @@ void sub_14246b650(struct class_1466e56c0 *a1, uint32_t a2, void *a3, struct s_1
     uint8_t local_278[88];
     uint8_t local_220[16];
 
-    ((struct class_1466e56c0 *)((struct class_1466e56c0 *)local_278))->ctor_2(a2, 179, a5);
+    ((struct class_1466e56c0 *)((struct class_1466e56c0 *)local_278))->ctor_2(a2, 179, ((struct s_1400016d0_33 *)(a5)));
     local_288 = *(uint128_t *)a3;
-    sub_141cc4c10(local_278, &local_288, 0);
-    sub_145866e70(local_278, a4);
+    sub_141cc4c10(((struct class_1466e56c0 *)(local_278)), &local_288, 0);
+    sub_145866e70(((struct class_1466e56c0 *)(local_278)), a4);
     v1 = *(uint32_u *)local_220;
     if (v1 != 0) {
         v2 = *(ptr_u *)&local_220[8];
         v3 = v1 - 1;
         v4 = v3 & 0xdd8dff;
         for (;;) {
-            v5 = v2 + (uint64_t)v4 * 528;
+            v5 = ((char *)(v2)) + (uint64_t)v4 * 528;
             v6 = *(uint128_t *)v5;
             v7 = movemask8x16(v_eq8x16(v6, u128(0x6565656565656565, 0x6565656565656565)));
             if (v7 != 0) {
-                v8 = v5 + 16;
+                v8 = ((char *)(v5)) + 16;
                 v9 = (uint16_t)v7;
                 do {
                     v10 = ctz32(v9);
-                    if (*(uint32_u *)(v8 + (v10 << 5)) != 0x6ec6ffe5) goto continue_14246b70d;
+                    if (*(uint32_u *)(((char *)(v8)) + (v10 << 5)) != 0x6ec6ffe5) goto continue_14246b70d;
                     if ((v10 | (v4 << 4)) == -1) goto break_b9;
-                    ((struct class_1466e56c0 *)(a1))->ctor_7(local_278);
+                    ((struct class_1466e56c0 *)(a1))->ctor_7(((struct class_1466e56c0 *)(local_278)));
                     ((struct class_1466e56b8 *)((struct class_1466e56b8 *)local_278))->dtor();
                     return;
                 continue_14246b70d:
@@ -54,7 +54,7 @@ void sub_14246b650(struct class_1466e56c0 *a1, uint32_t a2, void *a3, struct s_1
     }
 break_b9:
     ((struct class_1466e56c0 *)(a1))->ctor_2(a2, 173, 0);
-    sub_14106a4a0((void *)a1 + 88, local_220);
+    sub_14106a4a0(((struct s_140003fc0_0 *)(((char *)((void *)a1)) + 88)), ((struct s_1400095e0_32 *)(local_220)));
     ((struct class_1466e56b8 *)((struct class_1466e56b8 *)local_278))->dtor();
     return;
 }

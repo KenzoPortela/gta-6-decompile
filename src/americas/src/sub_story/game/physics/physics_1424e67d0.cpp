@@ -37,15 +37,15 @@ int8_t class_1461f7b18::sub_1424e67d0(struct s_1400016d0_33 *a2, uint8_t a3)
     if (v7 == NULL) {
         __trap("bp");
     }
-    v11 = sub_144db6340(a2->f0x9c_32) + 1696;
+    v11 = ((uint64_t)(((char *)(sub_144db6340(a2->f0x9c_32))) + 1696));
     *(uint8_t *)v11 = *(uint8_t *)v11 | 8;
     if (a3 == 0) {
         sub_1423640a0(a2);
     } else {
         sub_140ddd320(a2);
     }
-    v12 = *(ptr_u *)&g_14abbe8c8;
+    v12 = ((struct s_1400019e0_34 *)(*(ptr_u *)&g_14abbe8c8));
     v13 = (uint32_t)(((uint64_t)a2 - v12->f0x0_64) / v12->f0x8_32) & 0x1ffff;
-    *(uint32_u *)(v7 + (v10 << 2)) = (*(uint32_u *)(v12->f0x28_64 + ((uint64_t)v13 << 2)) & 0xfffe0000) | v13;
+    *(uint32_u *)(((char *)(v7)) + (v10 << 2)) = (*(uint32_u *)(v12->f0x28_64 + ((uint64_t)v13 << 2)) & 0xfffe0000) | v13;
     return v7 != NULL;
 }

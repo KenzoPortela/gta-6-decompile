@@ -20,7 +20,7 @@ void class_146672cc0::vf56(struct class_1463b7370 *a2, struct s_1400554e0_0 *a3)
     if (v1 == 0x1ffff) {
         return;
     }
-    v2 = *(ptr_u *)&g_14abb6918;
+    v2 = ((struct s_140001440_34 *)(*(ptr_u *)&g_14abb6918));
     v3 = v1 & 0x1ffff;
     v4 = *(uint32_u *)(v2->f0x28_64 + ((uint64_t)v3 << 2));
     if ((~v4 & v2->f0x30_32) != 0) {
@@ -34,7 +34,7 @@ void class_146672cc0::vf56(struct class_1463b7370 *a2, struct s_1400554e0_0 *a3)
     if (v6 == NULL) {
         return;
     }
-    v7 = (struct s_1426eb390_33 *)sub_144f68b80(*(uint32_u *)(v6 + v3 * v2->f0x8_32 + 156));
+    v7 = (struct s_1426eb390_33 *)sub_144f68b80(*(uint32_u *)(((char *)(v6)) + v3 * v2->f0x8_32 + 156));
     if (v7 == NULL) {
         return;
     }

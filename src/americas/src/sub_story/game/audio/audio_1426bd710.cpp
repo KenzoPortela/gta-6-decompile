@@ -24,7 +24,7 @@ int8_t class_14628aa10::vf55(struct s_140001440_32 *a2)
     if ((uint8_t)sub_144ef62d0(v2, 0) == 0) {
         return 63;
     }
-    v3 = (struct s_1426bd710_32 *)sub_145245780(this);
+    v3 = (struct s_1426bd710_32 *)sub_145245780(((struct class_14626b050 *)(this)));
     if (v3 == NULL) {
         v1 = __clobbered_rcx;
     } else {

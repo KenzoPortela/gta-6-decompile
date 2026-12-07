@@ -25,7 +25,7 @@ uint64_t class_1461fed88::vf1(struct s_140110880_33 *a2)
             v4 = v2 + ((uint64_t)v3 + v1 * *(uint32_u *)&g_14ab73a8c);
             v5 = *(uint64_u *)(v4 + 924);
             v6 = *(uint32_u *)(v4 + 920);
-            *(uint128_t *)((void *)this + 16) = v_shuffle32x4(v_shuffle32x4(insert128(v6, v5, 64, 64), (uint128_t)v5, 0, 2, 5, 7), v6, 0, 1, 2, 4);
+            *(uint128_t *)(((char *)((void *)this)) + 16) = v_shuffle32x4(v_shuffle32x4(insert128(v6, v5, 64, 64), (uint128_t)v5, 0, 2, 5, 7), v6, 0, 1, 2, 4);
         }
     }
     return v2;

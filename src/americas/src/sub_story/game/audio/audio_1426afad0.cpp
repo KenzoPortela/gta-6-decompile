@@ -16,11 +16,11 @@ int32_t class_14651fbb0::vf2()
     if (v1 < 1) {
         v2 = v1;
     } else {
-        v3 = (void *)this + 8;
+        v3 = ((char *)((void *)this)) + 8;
         v4 = 0;
         v2 = v1;
         do {
-            v5 = *(ptr_u *)(v3 + ((uint32_t)*(uint16_u *)((void *)this + (v4 << 1) + 300) << 4) + 8);
+            v5 = *(ptr_u *)(((char *)(v3)) + ((uint32_t)*(uint16_u *)(((char *)((void *)this)) + (v4 << 1) + 300) << 4) + 8);
             if (v5 != NULL) {
                 VCALL(v5, 0)(v5, 1);
                 v2 = this->f0x14c_32;
@@ -30,7 +30,7 @@ int32_t class_14651fbb0::vf2()
     }
     v6 = *(v256_t *)&g_14615c000;
     this->f0x14c_32 = 0;
-    *(v256_u *)((void *)this + 264) = v6;
+    *(v256_u *)(((char *)((void *)this)) + 264) = v6;
     this->f0x128_16 = 16;
     return v2;
 }

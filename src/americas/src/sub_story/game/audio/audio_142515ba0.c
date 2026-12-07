@@ -202,7 +202,7 @@ void sub_142515c30(struct s_142515c30_0 *a1, struct s_142515c30_1 *a2)
     v25 = (void *)sub_144febb80(local_df8);
     local_e28 = v24;
     local_e18 = v22;
-    sub_1451ae4b0(v25, &local_e18, &local_e28, 0);
+    ((void (*)(FD_ANYARGS))sub_1451ae4b0)(v25, &local_e18, &local_e28, 0);
     sub_1400d0610(local_df8, 0);
     if (*(uint16_u *)&local_e68[30] != 0) {
         v26 = 0;

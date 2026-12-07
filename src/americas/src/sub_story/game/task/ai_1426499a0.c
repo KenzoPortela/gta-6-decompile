@@ -65,7 +65,7 @@ int8_t class_146205220__vf9(uint64_t a1, struct s_1426499a0_1 *a2)
                 if ((uint8_t)v9 == 0) {
                     a2->f0x0_32 = 0xbf800000;
                 } else {
-                    sub_144ff9ee0(v11, &local_38, 0,   &v9);
+                    ((int32_t (*)(FD_ANYARGS))sub_144ff9ee0)(v11, &local_38, 0,   &v9);
                     local_58 = *(uint128_t *)(v6 + 112);
                     sub_144dc3790(&local_58, &local_48);
                     v12 = v_fsub32x4(local_48, local_38);

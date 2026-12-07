@@ -26,6 +26,6 @@ int32_t class_14628af80::vf97(struct s_1400016d0_33 *a2)
             }
         }
     }
-    sub_140d27cf0(this, a2);
+    sub_140d27cf0(((struct class_14626b050 *)(this)), a2);
     return 7;
 }

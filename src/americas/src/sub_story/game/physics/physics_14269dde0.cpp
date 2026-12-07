@@ -31,7 +31,7 @@ uint64_t sub_14269dde0(struct s_14269dde0_0 *a1, struct s_14269dde0_1 *a2, struc
     if (v1 == NULL || v1->f0x118_64 == 0) {
         return 0;
     }
-    sub_140004b40(a1);
+    sub_140004b40(((struct s_140004b40_0 *)(a1)));
     sub_14532d530();
     v2 = a1->f0x15c_32;
     if (v2 == 0) {
@@ -41,7 +41,7 @@ uint64_t sub_14269dde0(struct s_14269dde0_0 *a1, struct s_14269dde0_1 *a2, struc
         }
     } else {
         v4 = v2 - 1;
-        v3 = *(ptr_u *)((void *)a1 + ((uint64_t)v4 << 3) + 352);
+        v3 = ((struct class_146209270 *)(*(ptr_u *)(((char *)((void *)a1)) + ((uint64_t)v4 << 3) + 352)));
         a1->f0x15c_32 = v4;
     }
     if ((uint8_t)sub_14269df40(v3, a2, a3, (uint16_t)a4) == 0) {
@@ -57,7 +57,7 @@ uint64_t sub_14269dde0(struct s_14269dde0_0 *a1, struct s_14269dde0_1 *a2, struc
             v7 = (void *)sub_144d9c140(8, (uint64_t)v8 << 3);
             v9 = a1->f0x14c_32;
             if (v9 != 0) {
-                memcpy(v7, a1->f0x150_64, (uint64_t)v9 << 3);
+                memcpy(v7, ((void *)(a1->f0x150_64)), (uint64_t)v9 << 3);
             }
             v10 = a1->f0x150_64;
             if (v10 != 0) {
@@ -68,10 +68,10 @@ uint64_t sub_14269dde0(struct s_14269dde0_0 *a1, struct s_14269dde0_1 *a2, struc
             v6 = a1->f0x14c_32;
         }
         a1->f0x14c_32 = v6 + 1;
-        *(ptr_u *)(v7 + ((uint64_t)(uint32_t)v6 << 3)) = v3;
+        *(ptr_u *)(((char *)(v7)) + ((uint64_t)(uint32_t)v6 << 3)) = v3;
     }
     sub_14532d4c0();
-    sub_144d9dab0(a1);
+    sub_144d9dab0(((struct s_140004b40_0 *)(a1)));
     return (uint64_t)v3;
 }
 
@@ -116,7 +116,7 @@ int8_t sub_14269df40(struct class_146209270 *a1, struct s_14269df40_1 *a2, struc
             a1->f0x24_16 = a4;
             ((struct class_146209260 *)(a1))->sub_141f97620(v7->f0x6c_16);
             local_28 = 0;
-            sub_142699360(a1, 0, a2, &local_28);
+            sub_142699360(a1, 0, a2, ((uint64_t)(&local_28)));
             return 1;
         }
         ((struct class_146209270 *)(a1))->vf0();

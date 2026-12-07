@@ -150,7 +150,7 @@ void sub_1426b6930(struct s_1426b6930_0 *a1)
             *(uint128_t *)local_98 = *(uint128_t *)a1;
             *(uint128_t *)&local_98[16] = *(uint128_t *)v22;
             *(uint32_u *)&local_98[36] = v22->f0x14_32;
-            sub_143386430(local_98, (uint8_t)v23);
+            ((void (*)(FD_ANYARGS))sub_143386430)(local_98, (uint8_t)v23);
         }
     }
     return;

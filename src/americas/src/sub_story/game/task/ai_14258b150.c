@@ -343,7 +343,7 @@ uint64_t sub_14258b150(struct s_14258b150_0 *a1, struct s_14258b150_1 *a2, int32
                 v83 = *(ptr_u *)(v79 + 8);
             } else {
                 v84 = (v81 < 2 ? 1 : v81 >> 1) + v81;
-                v83 = (void *)sub_144d9c140(4, (uint64_t)v84 * 9 + (uint64_t)v84 * 18 + v84, 78);
+                v83 = (void *)((uint64_t (*)(FD_ANYARGS))sub_144d9c140)(4, (uint64_t)v84 * 9 + (uint64_t)v84 * 18 + v84, 78);
                 v85 = *(uint32_u *)v80;
                 if (v85 != 0) {
                     memcpy(v83, *(uint64_u *)(v79 + 8), (uint64_t)v85 * 9 + (uint64_t)v85 * 18 + v85);

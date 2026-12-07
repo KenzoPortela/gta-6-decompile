@@ -12,7 +12,7 @@ uint64_t class_14621d5c0::vf109(struct s_1400016d0_33 *a2, struct s_1426a3a90_2 
     uint64_t v1, v4, v5;
     float v2, v3;
 
-    sub_141187ca0(this, a2, a3);
+    sub_141187ca0(((struct class_146209880 *)(this)), a2, ((struct s_141187ca0_2 *)(a3)));
     a3->f0xb4_32 = *(uint32_u *)&g_149c3a954;
     v1 = *(uint64_u *)&g_146df5b88;
     v2 = *(float_u *)&g_149c3a95c;

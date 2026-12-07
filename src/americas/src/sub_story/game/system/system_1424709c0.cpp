@@ -70,7 +70,7 @@ int32_t sub_1424709c0(void)
     *(ptr_u *)&g_148fcf918 = (void *)sub_140004380;
     *(uint32_u *)&g_1475a4828 = 0;
     *(uint32_u *)&g_1475a482c = 0;
-    sub_145eb1c60(&g_14a9437b8);
+    sub_145eb1c60(((struct s_141de4030_0 *)(&g_14a9437b8)));
     *(uint64_u *)&g_1475a4830 = 127;
     *(uint32_u *)&g_1475a4838 = 0;
     sub_142471420();
@@ -252,7 +252,7 @@ int32_t sub_1424709c0(void)
     *(ptr_u *)&g_1475df250 = (void *)&g_1461ece58;
     sub_145eb1e50();
     atexit(sub_142472550);
-    sub_142472560(&g_1475e0e98);
+    sub_142472560(((struct s_1401f6130_0 *)(&g_1475e0e98)));
     atexit(sub_142472590);
     sub_141f758a0();
     atexit(sub_1424725a0);

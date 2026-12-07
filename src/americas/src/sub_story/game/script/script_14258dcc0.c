@@ -21,19 +21,19 @@ void sub_14258dcc0(void)
     v1 = *(ptr_u *)&g_14a210cb0;
     if (v1 != NULL) {
         sub_14258dd50(v1);
-        sub_144d9c130(v1, 32);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 32);
     }
     v2 = *(ptr_u *)&g_1498f14e8;
     *(uint64_u *)&g_14a210cb0 = 0;
     if (v2 != NULL) {
         sub_1421b9400(v2);
-        sub_144d9c130(v2, 56);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v2, 56);
     }
     v3 = *(ptr_u *)&g_14764a8f0;
     *(uint64_u *)&g_1498f14e8 = 0;
     if (v3 != NULL) {
         sub_1421b9400(v3);
-        sub_144d9c130(v3, 56);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v3, 56);
     }
     *(uint64_u *)&g_14764a8f0 = 0;
     return;

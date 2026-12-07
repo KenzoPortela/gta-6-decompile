@@ -2167,7 +2167,7 @@ void sub_142586780(struct s_142586780_0 *a1, struct s_142586780_1 *a2, int64_t a
                                 v16->f0x1c_32 = 0;
                                 v35 = v16->f0x20_64;
                                 if (v35 != 0) {
-                                    sub_144d9c130(v35, 0);
+                                    ((void (*)(FD_ANYARGS))sub_144d9c130)(v35, 0);
                                 }
                                 if (((v26 != 0) | (v27 == 0)) != 1) {
                                     v16->f0x20_64 = 0;
@@ -2294,7 +2294,7 @@ void sub_142586780(struct s_142586780_0 *a1, struct s_142586780_1 *a2, int64_t a
                                 *(uint32_u *)v60 = 0;
                                 v69 = *(uint64_u *)v66;
                                 if (v69 != 0) {
-                                    sub_144d9c130(v69, 0);
+                                    ((void (*)(FD_ANYARGS))sub_144d9c130)(v69, 0);
                                 }
                                 if (((v53 != 0) | (v54 == 0)) != 1) {
                                     *(uint64_u *)v66 = 0;

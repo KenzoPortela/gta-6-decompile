@@ -80,7 +80,7 @@ L_b9:
             v17 = (uint32_t)1 << ((uint8_t)v16 & 0x1f);
             v18 = (int32_t)v1->f0x988_32 / v17;
             v19 = (int32_t)v1->f0x98c_32 / v17;
-            if ((uint8_t)sub_1425c9890(v14, v18, v19, __noarg)   != 0) break;
+            if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_1425c9890)(v14, v18, v19, __noarg)   != 0) break;
             v20 = (struct class_146197d60 *)v1->f0x1e8_64;
             if (v20 != NULL) {
                 sub_14529c130(v20);

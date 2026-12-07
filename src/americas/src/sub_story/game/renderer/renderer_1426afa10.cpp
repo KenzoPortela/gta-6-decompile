@@ -22,8 +22,8 @@ uint64_t class_146209560::vf6(struct class_14626b050 *a2, void *a3, uint8_t a4)
         if (v2 != NULL) {
             *(uint64_u *)local_3c = 0;
             *(uint32_u *)&local_3c[8] = 0;
-            sub_14068a4d0(a2, v1, local_3c);
-            v3 = sub_140dbd340(v2, a3, local_3c, a2, a4);
+            sub_14068a4d0(a2, v1, ((struct s_140005a50_0 *)(local_3c)));
+            v3 = ((uint64_t)(sub_140dbd340(v2, a3, ((struct s_140005a50_0 *)(local_3c)), a2, a4)));
             return v3;
         }
     }

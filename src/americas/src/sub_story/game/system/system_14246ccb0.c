@@ -18,7 +18,7 @@ void sub_14246ccb0(struct s_14246ccb0_0 *a1, struct s_1450caf90_0 *a2)
             v4 = v3 + 120;
             a1->f0x6c_32 = v2;
             *(ptr_u *)v4 = a2;
-            *(uint16_u *)(v3 + 112) = (uint16_t)sub_1450caf90(a2, v4, (uint8_t)v2);
+            *(uint16_u *)(v3 + 112) = (uint16_t)((int32_t (*)(FD_ANYARGS))sub_1450caf90)(a2, v4, (uint8_t)v2);
         }
     }
     return;

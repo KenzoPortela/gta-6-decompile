@@ -29,7 +29,7 @@ int32_t sub_1425f5f90(int32_t a1, int32_t a2)
         *(uint32_u *)&local_10[8] = (v4 > a2) + (uint32_t)v3;
         v7 = *(uint32_u *)&g_14957f18c;
         *(uint32_u *)&local_30[8] = v7;
-        v2 = sub_144ed3dd0(local_30, local_20, local_10, v7);
+        v2 = ((int32_t (*)(FD_ANYARGS))sub_144ed3dd0)(local_30, local_20, local_10, v7);
     }
     return v2;
 }

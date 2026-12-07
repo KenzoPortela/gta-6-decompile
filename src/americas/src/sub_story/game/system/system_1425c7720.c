@@ -29,7 +29,7 @@ int32_t sub_1425c7720(uint64_t a1, struct s_1425c7720_1 *a2)
     if ((uint8_t)v1 == 0) {
         return v2;
     }
-    sub_144fc2180(0, a2,   &v3);
+    ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, a2,   &v3);
     local_c4 = v3;
     sub_142581760(&g_14ab42dd0, local_c0, &local_c4);
     v4 = *(uint32_u *)&local_c0[12];

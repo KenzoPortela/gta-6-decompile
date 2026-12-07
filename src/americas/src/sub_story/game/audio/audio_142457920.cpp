@@ -14,7 +14,7 @@ int32_t class_1461d8660::vf6(struct s_140001550_33 *a2)
     uint32_t v2, v3;
     uint64_t v4;
 
-    v1 = (struct s_140e81040_0 *)sub_1451dc190(this->f0x1f0_64);
+    v1 = (struct s_140e81040_0 *)sub_1451dc190(((struct s_1403222f0_0 *)(this->f0x1f0_64)));
     if (v1 == NULL) {
         v2 = 0;
     } else {

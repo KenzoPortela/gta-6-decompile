@@ -15,5 +15,5 @@ int32_t class_14628f0c0::vf22(struct s_140001440_32 *a2)
             }
         }
     }
-    return sub_144f98280(this);
+    return sub_144f98280(((struct class_146209ce0 *)(this)));
 }

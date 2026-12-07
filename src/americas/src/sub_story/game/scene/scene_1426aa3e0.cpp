@@ -12,14 +12,14 @@ uint64_t class_1462b0740::vf2()
     void *v2, *v5, *v6, *v8, *v11;
     int64_t v3, v9;
 
-    sub_140004b40(&g_14ab7f9a0);
+    sub_140004b40(((struct s_140004b40_0 *)(&g_14ab7f9a0)));
     v1 = this->f0x5c_32;
     if (v1 >= 1) {
-        v2 = (void *)this + 8;
+        v2 = ((char *)((void *)this)) + 8;
         v3 = 0;
         v4 = v1;
         do {
-            v5 = *(ptr_u *)(v2 + ((uint32_t)*(uint16_u *)((void *)this + (v3 << 1) + 84) << 4) + 8);
+            v5 = *(ptr_u *)(((char *)(v2)) + ((uint32_t)*(uint16_u *)(((char *)((void *)this)) + (v3 << 1) + 84) << 4) + 8);
             if (v5 != NULL) {
                 VCALL(v5, 0)(v5, 1);
                 v4 = this->f0x5c_32;
@@ -30,17 +30,17 @@ uint64_t class_1462b0740::vf2()
     this->f0x5c_32 = 0;
     this->f0x48_64 = 0x3000200010000;
     this->f0x50_16 = 4;
-    sub_144d9dab0(&g_14ab7f9a0);
-    v6 = (void *)this + 216;
-    sub_140004b40(v6);
-    sub_140004b40(&g_14ab7f9a0);
+    sub_144d9dab0(((struct s_140004b40_0 *)(&g_14ab7f9a0)));
+    v6 = ((char *)((void *)this)) + 216;
+    sub_140004b40(((struct s_140004b40_0 *)(v6)));
+    sub_140004b40(((struct s_140004b40_0 *)(&g_14ab7f9a0)));
     v7 = this->f0xd4_32;
     if (v7 >= 1) {
-        v8 = (void *)this + 128;
+        v8 = ((char *)((void *)this)) + 128;
         v9 = 0;
         v10 = v7;
         do {
-            v11 = *(ptr_u *)(v8 + ((uint32_t)*(uint16_u *)((void *)this + (v9 << 1) + 204) << 4) + 8);
+            v11 = *(ptr_u *)(((char *)(v8)) + ((uint32_t)*(uint16_u *)(((char *)((void *)this)) + (v9 << 1) + 204) << 4) + 8);
             if (v11 != NULL) {
                 VCALL(v11, 0)(v11, 1);
                 v10 = this->f0xd4_32;
@@ -51,6 +51,6 @@ uint64_t class_1462b0740::vf2()
     this->f0xd4_32 = 0;
     this->f0xc0_64 = 0x3000200010000;
     this->f0xc8_16 = 4;
-    sub_144d9dab0(&g_14ab7f9a0);
-    return sub_144d9dab0(v6);
+    sub_144d9dab0(((struct s_140004b40_0 *)(&g_14ab7f9a0)));
+    return ((uint64_t)(sub_144d9dab0(((struct s_140004b40_0 *)(v6)))));
 }

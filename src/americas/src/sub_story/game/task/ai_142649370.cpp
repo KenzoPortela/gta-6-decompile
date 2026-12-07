@@ -23,7 +23,7 @@ int8_t class_146662050::vf5(uint64_t a2, int32_t a3)
     if (((a3 < 1) | (v1 == 0)) != 0) {
         return 0;
     }
-    v2 = *(ptr_u *)&g_14abb6918;
+    v2 = ((struct s_1400019e0_34 *)(*(ptr_u *)&g_14abb6918));
     v3 = (void *)this->f0x28_64;
     v4 = v1 - 1;
     v5 = a3 - 1;
@@ -34,7 +34,7 @@ int8_t class_146662050::vf5(uint64_t a2, int32_t a3)
     v10 = 0;
     v11 = v8 * 3;
     for (;;) {
-        v12 = *(uint32_u *)(v3 + v10 + 8) == v7;
+        v12 = *(uint32_u *)(((char *)(v3)) + v10 + 8) == v7;
         v11 = v12;
         if (v12) {
             return v11;

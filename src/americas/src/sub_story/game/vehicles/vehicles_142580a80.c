@@ -58,7 +58,7 @@ int8_t sub_142580a80(void *a1, void *a2, void *a3)
     local_1a0 = *(uint64_u *)a1;
     sub_140643cd0();
     sub_141d49b50(local_178, 256, *(uint64_u *)a2);
-    sub_144fc2180(0, local_178,   &v1);
+    ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, local_178,   &v1);
     v2 = (uint32_t)v1;
     local_194 = v1;
     local_1a8 = *(uint64_u *)a3;

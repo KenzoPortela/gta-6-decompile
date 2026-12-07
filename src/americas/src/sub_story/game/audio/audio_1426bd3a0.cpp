@@ -28,7 +28,7 @@ int8_t class_14628b4f0::vf8()
     if (v4 == 0x1ffff) {
         return v2;
     }
-    v5 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v3 >> 17) & 0x1f) << 3));
+    v5 = ((struct s_140001440_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v3 >> 17) & 0x1f) << 3))));
     if (v5 == NULL) {
         return v2;
     }
@@ -44,11 +44,11 @@ int8_t class_14628b4f0::vf8()
     if (v8 == NULL) {
         return v2;
     }
-    v9 = v8 + (uint32_t)v4 * v5->f0x8_32;
-    if (*(uint8_t *)(v9 + 48) != 3) {
+    v9 = ((char *)(v8)) + (uint32_t)v4 * v5->f0x8_32;
+    if (*(uint8_t *)(((char *)(v9)) + 48) != 3) {
         return v2;
     }
-    v10 = *(uint32_u *)(v9 + 156);
+    v10 = *(uint32_u *)(((char *)(v9)) + 156);
     v11 = sub_144e23920(v10);
     if ((uint8_t)v11 == 0) {
         v12 = (struct s_1426bd3a0_33 *)sub_144ef6380(v10);

@@ -27,7 +27,7 @@ uint64_t class_1461f7650::vf101(uint32_t a2, uint128_t a3, uint32_t a4, uint32_t
             local_50 = (uint64_t)v1;
             *(ptr_u *)&local_48[16] = (void *)sub_1401167b0;
             *(ptr_u *)&local_48[24] = (void *)sub_140004380;
-            v1 = (struct s_1424e2520_32 *)sub_1402e5b80(6, local_48);
+            v1 = (struct s_1424e2520_32 *)sub_1402e5b80(6, ((struct s_140007b80_0 *)(local_48)));
         }
     }
     return (uint64_t)v1;

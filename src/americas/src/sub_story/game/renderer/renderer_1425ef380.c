@@ -209,7 +209,7 @@ void sub_1425ef6d0(void *a1)
     v1 = *(ptr_u *)a1;
     if (v1 != NULL) {
         sub_1425c5d80(v1);
-        sub_144d9c130(v1, 160);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 160);
         *(uint64_u *)a1 = 0;
     }
     return;

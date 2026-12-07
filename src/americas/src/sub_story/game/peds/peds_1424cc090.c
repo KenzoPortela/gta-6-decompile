@@ -22,7 +22,7 @@ uint64_t sub_1424cc090(void)
         if (v2 != NULL) {
             sub_1424cc0e0((void *)v2 + 16);
             sub_1424cc120(v2);
-            sub_144d9c130(v2, 80);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v2, 80);
             v1 = *(ptr_u *)&g_1492defb8;
         }
         *(uint64_u *)v1 = 0;

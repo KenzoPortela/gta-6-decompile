@@ -83,7 +83,7 @@ void sub_1424dbd30(void)
         v5 = *(ptr_u *)(v2 + v4);
         if (v5 != NULL) {
             sub_145cae330(v5);
-            sub_144d9c130(v5, 224);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v5, 224);
         }
         v4 = v4 + 8;
     } while (v3 != v4);

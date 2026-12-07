@@ -28,7 +28,7 @@ int32_t class_146214eb0::class_1462adee0__vf86_off1(struct s_1400016d0_33 *a2)
     if (v2 == 0x1ffff) {
         v3 = NULL;
     } else {
-        v4 = *(ptr_u *)&g_14abb6918;
+        v4 = ((struct s_140001440_34 *)(*(ptr_u *)&g_14abb6918));
         v5 = v2 & 0x1ffff;
         v6 = *(uint32_u *)(v4->f0x28_64 + ((uint64_t)v5 << 2));
         if ((~v6 & v4->f0x30_32) != 0) {
@@ -42,9 +42,9 @@ int32_t class_146214eb0::class_1462adee0__vf86_off1(struct s_1400016d0_33 *a2)
     if ((uint8_t)sub_144fe0120(a2, v3, 1, (__clobbered_r9 & 0xffffffffffffff00) | 1, 1, 1) != 0) {
         v1 = 91;
     } else {
-        local_48 = *(uint128_t *)((void *)a2 + 112);
+        local_48 = *(uint128_t *)(((char *)((void *)a2)) + 112);
         sub_144dc3790(&local_48, &local_28);
-        local_58 = *(uint128_t *)((void *)v3 + 112);
+        local_58 = *(uint128_t *)(((char *)((void *)v3)) + 112);
         sub_144dc3790(&local_58, &local_38);
         v7 = v_fsub32x4(local_28, local_38);
         v8 = v_shuffle32x4(v_fmul32x4(v7, v7), 0, 0, 1, 2, 7);

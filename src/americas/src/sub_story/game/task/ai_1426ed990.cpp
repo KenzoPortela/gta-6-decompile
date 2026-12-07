@@ -11,13 +11,13 @@ struct class_1462184c0 *class_1462184c0::ctor(struct s_140001830_35 *a2, uint32_
 {
     struct class_1462184c0 *self = this;
     ((struct class_146209880 *)((struct class_146209880 *)self))->ctor();
-    self->vt = (void *)&g_1462184c0;
-    *(uint128_u *)((void *)self + 160) = *(uint128_u *)a2;
+    self->vt = ((struct class_1462184c0_vtbl *)((void *)&g_1462184c0));
+    *(uint128_u *)(((char *)((void *)self)) + 160) = *(uint128_u *)a2;
     self->f0xb0_64 = a2->f0x10_64;
     self->f0xb8_32 = a3;
     *(v256_u *)&self->f0xc0_64 = *(v256_u *)a4;
     self->f0xf0_64 = a4->f0x30_64;
-    *(uint128_u *)((void *)self + 224) = *(uint128_u *)((void *)a4 + 32);
+    *(uint128_u *)(((char *)((void *)self)) + 224) = *(uint128_u *)(((char *)((void *)a4)) + 32);
     self->f0xf8_32 = a4->f0x38_32;
     self->f0xc0_64 = (uint64_t)&self->f0xc0_64;
     self->f0x10_32 = 75;

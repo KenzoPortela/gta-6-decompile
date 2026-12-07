@@ -59,8 +59,8 @@ int32_t sub_142648db0(struct s_142648db0_0 *a1, void *a2, void *a3, uint16_t a4,
         return (v7 & 0xffffffffffffff00) | ((uint8_t)v7 & v6);
     }
     local_88 = *(uint128_t *)a2;
-    sub_140cfd620(a1, &local_88,   &v14);
+    ((int8_t (*)(FD_ANYARGS))sub_140cfd620)(a1, &local_88,   &v14);
     local_98 = *(uint128_t *)v12;
-    sub_140cfd620(a1, &local_98,   &v15);
+    ((int8_t (*)(FD_ANYARGS))sub_140cfd620)(a1, &local_98,   &v15);
     return (v7 & 0xffffffffffffff00) | ((uint8_t)v7 & (v13 > as_f32((uint32_t)v15) - as_f32((uint32_t)v14)));
 }

@@ -27,7 +27,7 @@ int32_t sub_14249e030(void)
                     sub_144e510e0((void *)v4 + 184);
                     sub_144e510e0((void *)v4 + 144);
                     if ((uint8_t)v6 == 0) {
-                        sub_144d9c130(v4, 64);
+                        ((void (*)(FD_ANYARGS))sub_144d9c130)(v4, 64);
                     } else {
                         sub_1403e31f0(*(uint64_u *)&g_14760e898, v4);
                     }

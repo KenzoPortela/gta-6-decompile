@@ -1037,7 +1037,7 @@ void sub_1425cd400(void)
                 if (*(uint64_u *)v129 != (uint64_t)v124) {
                     *(ptr_u *)v129 = v124;
                     v9->f0x20_64 = v9->f0x20_64 | ((uint64_t)1 << ((uint8_t)v127 & 3));
-                    sub_144d9dcb0(v9, v127, 0,   &v124);
+                    ((void (*)(FD_ANYARGS))sub_144d9dcb0)(v9, v127, 0,   &v124);
                     *(uint16_u *)((void *)v9 + (v128 << 1) + 0x6200) = 0;
                 }
             }
@@ -1168,7 +1168,7 @@ void sub_1425cd400(void)
                 if (*(uint64_u *)v168 != (uint64_t)v163) {
                     *(ptr_u *)v168 = v163;
                     v9->f0x20_64 = v9->f0x20_64 | ((uint64_t)1 << ((uint8_t)v166 & 3));
-                    sub_144d9dcb0(v9, v166, 0,   &v163);
+                    ((void (*)(FD_ANYARGS))sub_144d9dcb0)(v9, v166, 0,   &v163);
                     *(uint16_u *)((void *)v9 + (v167 << 1) + 0x6200) = 0;
                 }
             }
@@ -1326,7 +1326,7 @@ void sub_1425cd400(void)
                     if (*(uint64_u *)v217 != (uint64_t)v213) {
                         *(ptr_u *)v217 = v213;
                         v9->f0x20_64 = v9->f0x20_64 | ((uint64_t)1 << ((uint8_t)v214 & 3));
-                        sub_144d9dcb0(v9, v214, 0,   &v213);
+                        ((void (*)(FD_ANYARGS))sub_144d9dcb0)(v9, v214, 0,   &v213);
                         *(uint16_u *)((void *)v9 + (v216 << 1) + 0x6200) = 0;
                     }
                 }
@@ -2811,7 +2811,7 @@ void sub_1425d0e30(void)
             if (*(uint64_u *)v29 != (uint64_t)v25) {
                 *(ptr_u *)v29 = v25;
                 v4->f0x20_64 = v4->f0x20_64 | ((uint64_t)1 << ((uint8_t)v26 & 3));
-                sub_144d9dcb0(v4, v26, 0,   &v25);
+                ((void (*)(FD_ANYARGS))sub_144d9dcb0)(v4, v26, 0,   &v25);
                 *(uint16_u *)((void *)v4 + (v28 << 1) + 0x6200) = 0;
             }
         }
@@ -3952,7 +3952,7 @@ void sub_1425d21f0(uint32_t a1)
                     if (*(uint64_u *)v125 != (uint64_t)v120) {
                         *(ptr_u *)v125 = v120;
                         v3->f0x20_64 = v3->f0x20_64 | ((uint64_t)1 << ((uint8_t)v122 & 3));
-                        sub_144d9dcb0(v3, v122, 0,   &v120);
+                        ((void (*)(FD_ANYARGS))sub_144d9dcb0)(v3, v122, 0,   &v120);
                         *(uint16_u *)((void *)v3 + (v124 << 1) + 0x6200) = 0;
                     }
                 }

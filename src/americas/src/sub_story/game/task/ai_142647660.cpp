@@ -42,7 +42,7 @@ uint64_t class_1462059e0::vf5(struct s_140007210_32 *a2)
     if (v3 == NULL) {
         v4 = (struct s_144f01450_0 *)sub_144f013e0(v2);
     } else {
-        v5 = (struct s_142647660_34 *)sub_141fdae10(v3->f0x650_64, v3->f0x660_64);
+        v5 = (struct s_142647660_34 *)sub_141fdae10(((void *)(v3->f0x650_64)), ((void *)(v3->f0x660_64)));
         v4 = (struct s_144f01450_0 *)sub_144f013e0(v2);
         if (v5 != NULL && v5->f0x1e0_8 != 0) goto L_1426476dd;
     }
@@ -56,7 +56,7 @@ uint64_t class_1462059e0::vf5(struct s_140007210_32 *a2)
 L_1426476dd:
     v7 = (struct s_1419f9140_0 *)sub_140c7ff90(v2);
     if (v7 == NULL) {
-        sub_14052a0c0(*(uint64_u *)&g_14ab56e30, v1, v1->f0xc0_16, 53, 1, 1, 1, 1, 5);
+        sub_14052a0c0(((struct class_1465a8b10 *)(*(uint64_u *)&g_14ab56e30)), v1, v1->f0xc0_16, 53, 1, 1, 1, 1, 5);
         v7 = (struct s_1419f9140_0 *)sub_140c7ff90(v1->f0x9c_32);
         if (v7 == NULL) {
             return (uint64_t)v7;

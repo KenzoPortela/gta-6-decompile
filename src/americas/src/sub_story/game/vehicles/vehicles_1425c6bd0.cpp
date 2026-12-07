@@ -10,7 +10,7 @@ void class_146202400::dtor()
     uint64_t v2, v5;
     void *v4;
 
-    this->vt = (void *)&g_146202400;
+    this->vt = ((struct class_146202400_vtbl *)((void *)&g_146202400));
     v1 = this->f0xc_32;
     if (v1 != 0) {
         v2 = 0;

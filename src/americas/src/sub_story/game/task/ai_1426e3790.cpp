@@ -22,7 +22,7 @@ int8_t class_14620a5d0::vf50(uint64_t a2, struct s_140f1f540_32 *a3)
     struct s_1426e3790_33 *v14;
     uint8_t local_38[24];
 
-    v1 = *(ptr_u *)&g_14ab56668;
+    v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_14ab56668));
     v2 = v1->f0x20_64;
     for (;;) {
         if ((uint32_t)v2 == 0x1fffe) break;
@@ -36,18 +36,18 @@ int8_t class_14620a5d0::vf50(uint64_t a2, struct s_140f1f540_32 *a3)
             *(uint32_u *)v8 = *(uint32_u *)v8 | v1->f0x30_32;
             v9 = (void *)v1->f0x0_64;
             if (v9 == NULL) break;
-            v10 = v9 + v1->f0x8_32 * (uint32_t)v2;
+            v10 = ((char *)(v9)) + v1->f0x8_32 * (uint32_t)v2;
             if (v1->f0x18_64 != 0) {
                 sub_14004c030(v1, v10);
             }
             *(uint64_u *)&local_38[16] = this->f0xb8_64;
-            *(uint128_t *)local_38 = *(uint128_u *)((void *)this + 168);
+            *(uint128_t *)local_38 = *(uint128_u *)(((char *)((void *)this)) + 168);
             v11 = this->f0xa0_32;
             v12 = (uint64_t)v11 & 0x1ffff;
             if (v12 == 0x1ffff) {
                 v13 = NULL;
             } else {
-                v14 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v11 >> 17) & 0x1f) << 3));
+                v14 = ((struct s_140001440_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v11 >> 17) & 0x1f) << 3))));
                 if (v14 == NULL) {
                     v13 = NULL;
                 } else {
@@ -56,8 +56,8 @@ int8_t class_14620a5d0::vf50(uint64_t a2, struct s_140f1f540_32 *a3)
                     v13 = (struct s_145d98150_1 *)((((v11 >> 22) ^ ((v16 >> 17) & 0x3ff)) | ((v16 & v15) ^ v15)) == 0 ? v14->f0x8_32 * (uint32_t)v12 + v14->f0x0_64 : 0);
                 }
             }
-            ((struct class_146516590 *)((struct class_146516590 *)v10))->ctor(v13, local_38);
-            sub_1452dfc40(a3, v10);
+            ((struct class_146516590 *)((struct class_146516590 *)v10))->ctor(v13, ((struct s_140001830_35 *)(local_38)));
+            sub_1452dfc40(a3, ((struct class_1463ca1c0 *)(v10)));
             a3->f0x15_8 = 0;
             a3->f0x10_32 = 461;
             return 1;

@@ -25,21 +25,21 @@ int32_t class_14629c4d0::vf7(struct s_1406046d0_16 *a2, uint32_t a3)
             return 2;
         }
         *(uint128_t *)local_58 = 0;
-        v2 = (struct s_144ef3fe0_0 *)sub_145245780(this);
+        v2 = (struct s_144ef3fe0_0 *)sub_145245780(((struct class_14626b050 *)(this)));
         if (v2 != NULL) {
-            sub_1402a6520(v2, local_58, 2);
+            sub_1402a6520(v2, ((struct s_14007c4d0_32 *)(local_58)), 2);
         }
         local_68 = 0;
-        v3 = (struct s_144ef3fe0_0 *)sub_145403e20(this);
+        v3 = (struct s_144ef3fe0_0 *)sub_145403e20(((struct class_14625ec90 *)(this)));
         if (v3 != NULL) {
-            sub_1402a6520(v3, &local_68, 2);
+            sub_1402a6520(v3, ((struct s_14007c4d0_32 *)(&local_68)), 2);
         }
         *(uint128_t *)&local_58[16] = *(uint128_t *)local_58;
         *(uint128_t *)&local_58[32] = local_68;
         v4 = this->f0x130_32;
         v5 = this->f0x134_8;
         *(uint128_u *)a2 = *(uint128_u *)&local_58[16];
-        *(uint128_u *)((void *)a2 + 16) = *(uint128_u *)&local_58[32];
+        *(uint128_u *)(((char *)((void *)a2)) + 16) = *(uint128_u *)&local_58[32];
         a2->f0x20_32 = v4;
         a2->f0x24_8 = v5;
         v1 = 0;

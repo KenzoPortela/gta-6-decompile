@@ -153,7 +153,7 @@ void sub_1425c5d80(struct s_1425c5d80_0 *a1)
         v20->f0x10_64 = 0;
     }
     sub_142495980(v20);
-    sub_144d9c130(v20, 64);
+    ((void (*)(FD_ANYARGS))sub_144d9c130)(v20, 64);
     a1->f0x98_64 = 0;
     return;
 }

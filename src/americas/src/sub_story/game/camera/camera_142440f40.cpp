@@ -3185,7 +3185,7 @@ void sub_142444b00(struct s_142444b00_0 *a1, double a2, double a3, double a4, ui
     local_70 = as_u64(a2);
     *(uint8_t *)local_75 = v3;
     sub_140004b40(((struct s_140004b40_0 *)(&g_14ab45c50)));
-    v4 = (struct s_142401ca0_1 *)sub_1458c0480(((struct s_1458c0480_0 *)(((char *)((void *)a1)) + 56)), &local_70, &local_68, &local_60, ((uint64_t)(&a5)), &a6, local_75, &a9);
+    v4 = (struct s_142401ca0_1 *)sub_1458c0480(((struct s_1458c0480_0 *)(((char *)((void *)a1)) + 56)), &local_70, &local_68, &local_60, ((uint64_t)(&a5)), ((uint64_t)(&a6)), ((uint64_t)(local_75)), ((uint64_t)(&a9)));
     if (0.0 > a1->f0x10_f64) {
         a1->f0x10_f64 = a2;
     }

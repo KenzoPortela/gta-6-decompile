@@ -663,7 +663,7 @@ void sub_1425e2010(struct s_1425e2010_0 *a1, struct s_1425e2010_1 *a2)
             v7 = v8;
         }
         *(uint64_u *)v6 = v7->f0x20_64;
-        sub_144d9c130(v7, 40);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v7, 40);
         a1->f0x10_32 = a1->f0x10_32 - 1;
         break;
     continue_1425e2057:
@@ -779,7 +779,7 @@ L_b12:
         if (v15 == NULL) goto continue_b17;
         do {
             v16 = (struct s_1425e2180_33 *)v15->f0x20_64;
-            sub_144d9c130(v15, 40);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v15, 40);
             v12 = v12 - 1;
             v15 = v16;
         } while (v15 != NULL);
@@ -934,7 +934,7 @@ void sub_1425e2330(struct s_1425e2330_0 *a1, struct s_1425e2330_1 *a2)
                 v9 = v10;
             }
             *(uint64_u *)v8 = v9->f0x20_64;
-            sub_144d9c130(v9, 40);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v9, 40);
             a1->f0x10_32 = a1->f0x10_32 - 1;
             break;
         continue_1425e236b:
@@ -1066,7 +1066,7 @@ void sub_1425e2580(struct s_1425e2580_0 *a1, struct s_1425e2580_1 *a2)
                 v9 = v10;
             }
             *(uint64_u *)v8 = v9->f0x20_64;
-            sub_144d9c130(v9, 40);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v9, 40);
             a1->f0x10_32 = a1->f0x10_32 - 1;
             break;
         continue_1425e25c1:
@@ -1147,7 +1147,7 @@ uint64_t sub_1425e27a0(struct s_1425e27a0_0 *a1)
     sub_1425e14b0(a1);
     sub_1425e2150();
     a1->f0x1260_32 = 0;
-    return sub_1425e2690((void *)a1 + 4720);
+    return ((uint64_t (*)(FD_ANYARGS))sub_1425e2690)((void *)a1 + 4720);
 }
 
 void sub_1425e27d0(struct s_1425e27d0_0 *a1)
@@ -1261,7 +1261,7 @@ void sub_1425e28e0(void)
             if (v8 == NULL) goto continue_b14;
             do {
                 v9 = (struct s_1425e28e0_33 *)v8->f0x20_64;
-                sub_144d9c130(v8, 40);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v8, 40);
                 v8 = v9;
             } while (v8 != NULL);
             v7 = v1->f0x48_32;
@@ -1296,7 +1296,7 @@ void sub_1425e28e0(void)
             sub_144d9c130(v13);
         }
     }
-    sub_144d9c130(v1, 112);
+    ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 112);
     *(uint64_u *)&g_14ab730b8 = 0;
     sub_1428ed610(); return;
 }

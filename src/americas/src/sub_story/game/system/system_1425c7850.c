@@ -23,7 +23,7 @@ void sub_1425c7850(uint64_t a1, struct s_1425c7850_1 *a2)
     if (a2->f0x90_32 != 600) {
         return;
     }
-    sub_144fc2180(0, a2,   &v1);
+    ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, a2,   &v1);
     v2 = *(uint32_u *)&g_14ab42dd0;
     v3 = *(ptr_u *)&g_14ab42dd8;
     if (v2 == 0) {

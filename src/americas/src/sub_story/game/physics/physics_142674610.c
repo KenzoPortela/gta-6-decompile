@@ -98,7 +98,7 @@ void sub_142674610(uint128_t a1, uint128_t a2, uint128_t a3, uint128_t a4, uint3
                                     v43 = 0.0f;
                                     v44 = 0x800000;
                                 } else {
-                                    sub_142674a20(v48, a1, a2, a3, (uint32_t)a4, (uint32_t)v3, v5, &local_ec, &local_f0, local_fc,   &v44);
+                                    ((void (*)(FD_ANYARGS))sub_142674a20)(v48, a1, a2, a3, (uint32_t)a4, (uint32_t)v3, v5, &local_ec, &local_f0, local_fc,   &v44);
                                     v43 = *(float_u *)local_fc;
                                 }
                             }

@@ -93,7 +93,7 @@ L_b17:
     }
     rax = (struct s_142671ef0_32 *)sub_144d9fa40(*(uint32_u *)(v3 + 156));
     if (rax != NULL) {
-        sub_144f97b70(rax, &local_31,   &rax);
+        ((int8_t (*)(FD_ANYARGS))sub_144f97b70)(rax, &local_31,   &rax);
         if (local_31 <= 1) {
             rax = (struct s_142671ef0_32 *)sub_140b024a0(v3);
             if ((uint8_t)(uint64_t)rax != 0) {

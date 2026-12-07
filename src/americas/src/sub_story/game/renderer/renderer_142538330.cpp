@@ -32,9 +32,9 @@ void class_1461fb4c0::vf13(uint32_t a2)
     v6 = (uint64_t)v3 * 9 + (uint64_t)v3 * 18 + v3;
     v7 = 0;
     do {
-        v8 = *(uint32_u *)(v5 + v7 + 16);
+        v8 = *(uint32_u *)(((char *)(v5)) + v7 + 16);
         if (v8 != 0) {
-            sub_1400b09a0(*(uint64_u *)(this->f0x20_64 + 832), v8, v4);
+            sub_1400b09a0(((struct class_1462e6510 *)(*(uint64_u *)(this->f0x20_64 + 832))), v8, v4);
         }
         v7 = v7 + 28;
     } while (v6 != v7);

@@ -12,7 +12,7 @@ int32_t class_1462b6970::vf7(void *a2, uint32_t a3)
     if (a3 != 32) {
         v1 = 2;
     } else {
-        *(v256_u *)a2 = *(v256_u *)((void *)this + 40);
+        *(v256_u *)a2 = *(v256_u *)(((char *)((void *)this)) + 40);
         v1 = 0;
     }
     return v1;

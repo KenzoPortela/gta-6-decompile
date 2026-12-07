@@ -16,9 +16,9 @@ float class_1465e1e90::vf2(void *a2, uint32_t a3, uint32_t a4, uint32_t a5)
 
     v1 = *(uint128_t *)a2;
     v2 = this->f0x10_32;
-    v3 = *(uint128_t *)((void *)this + 64);
+    v3 = *(uint128_t *)(((char *)((void *)this)) + 64);
     v4 = this->f0x90_8 & 1;
-    local_58 = *(uint128_t *)((void *)this + 48);
+    local_58 = *(uint128_t *)(((char *)((void *)this)) + 48);
     local_48 = v1;
     local_68 = v3;
     v5 = as_f32((uint32_t)sub_142597410(&local_48, &local_58, &local_68, v2, v4));

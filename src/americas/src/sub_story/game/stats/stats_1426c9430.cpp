@@ -27,7 +27,7 @@ int32_t class_1462638b0::vf97(struct s_1400016d0_33 *a2)
     struct s_1452b35c0_0 *v5;
     struct s_1426c9430_32 *v6;
 
-    sub_140d27cf0(this, a2);
+    sub_140d27cf0(((struct class_14626b050 *)(this)), a2);
     v1 = a2->f0x9c_32;
     if ((uint8_t)sub_144e238f0(v1) == 0) {
         if ((uint8_t)sub_144e725b0(v1) != 0) {
@@ -43,11 +43,11 @@ int32_t class_1462638b0::vf97(struct s_1400016d0_33 *a2)
     if ((uint8_t)sub_144ef6160(a2) == 0) {
         return 7;
     }
-    v4 = sub_145245780(this);
+    v4 = ((uint64_t)(sub_145245780(((struct class_14626b050 *)(this)))));
     if (v4 != 0) {
         v5 = (struct s_1452b35c0_0 *)sub_144f20050(a2->f0x9c_32);
         if (v5 != NULL) {
-            v6 = (struct s_1426c9430_32 *)sub_1452b35c0(v5, v4);
+            v6 = (struct s_1426c9430_32 *)sub_1452b35c0(v5, ((void *)(v4)));
             if (v6 != NULL) {
                 v6->f0x1b8_32 = *(uint32_u *)&g_14abbef40;
             }

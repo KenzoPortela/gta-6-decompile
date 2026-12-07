@@ -319,7 +319,7 @@ void sub_142566ba0(void *a1, struct s_142566ba0_1 *a2, void *a3, void *a4, uint3
         *(uint128_t *)&local_11f8[16] = v_fadd32x4(v65, v12);
         *(uint64_u *)local_1248 = 0x3c23d70a3c23d70a;
         *(uint64_u *)&local_1248[8] = 0x3c23d70a3c23d70a;
-        sub_1453159b0(v66, local_11f8, local_1248, 0);
+        ((void (*)(FD_ANYARGS))sub_1453159b0)(v66, local_11f8, local_1248, 0);
         if ((uint8_t)sub_1400d0610(local_958, 0) == 0) goto continue_b27;
         v67 = *(uint16_u *)&local_1188[30];
         if (v67 != 0) {

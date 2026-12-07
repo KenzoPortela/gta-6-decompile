@@ -247,7 +247,7 @@ int8_t sub_14255ae40(struct s_14255ae40_0 *a1)
                 a1->f0xc0_32 = 18;
                 return 0;
             }
-            if ((uint8_t)sub_140a3f400(v1, 26)   == 0) {
+            if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_140a3f400)(v1, 26)   == 0) {
                 a1->f0xc0_32 = 0;
                 return 0;
             }
@@ -1026,7 +1026,7 @@ void sub_14255bfb0(void *a1, struct s_14255bfb0_1 *a2, uint32_t a3)
             if (v5 == -958870975 || v5 == -369323422) goto continue_b12;
         } else if (v5 == -1519711758 || v5 == -1131150392) goto continue_b12;
         v6 = a2->f0x28_32;
-        sub_144fc2180(0, 0,   &v7);
+        ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, 0,   &v7);
         if (v6 != (uint32_t)v7) {
             v8 = sub_14255c070((uint32_t)v5);
             v9 = a2->f0x28_32;

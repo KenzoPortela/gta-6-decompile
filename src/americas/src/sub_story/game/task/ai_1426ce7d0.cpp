@@ -19,11 +19,11 @@ int32_t class_146283d50::vf55(struct s_140001440_32 *a2)
     }
     v1 = (struct s_144ef62d0_0 *)sub_144e59150(a2->f0x9c_32);
     if ((uint8_t)sub_144ef62d0(v1, 0) == 0) {
-        v2 = sub_144ef6110(a2->f0x9c_32);
+        v2 = ((uint64_t)(sub_144ef6110(a2->f0x9c_32)));
         if (v2 == 0) {
             return 63;
         }
-        if ((*(uint8_t *)(sub_144ef6100(v2) + 9) & 8) != 0) {
+        if ((*(uint8_t *)(((char *)(sub_144ef6100(((void *)(v2))))) + 9) & 8) != 0) {
             return 71;
         }
     }

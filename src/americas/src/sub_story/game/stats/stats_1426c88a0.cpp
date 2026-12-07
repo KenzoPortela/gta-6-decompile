@@ -26,7 +26,7 @@ int32_t class_14628bfd0::vf86(struct s_1400016d0_33 *a2)
     if (v2 == 0x1ffff) {
         v3 = 0;
     } else {
-        v4 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v1 >> 17) & 0x1f) << 3));
+        v4 = ((struct s_140001440_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v1 >> 17) & 0x1f) << 3))));
         if (v4 == NULL) {
             v3 = 0;
         } else {
@@ -41,7 +41,7 @@ int32_t class_14628bfd0::vf86(struct s_1400016d0_33 *a2)
 L_b11:
     v7 = ((struct class_1467149b0 *)((struct class_1467149b0 *)this))->vf86(a2);
     if ((uint32_t)v7 <= 7) {
-        v8 = (struct s_144fe0120_0 *)sub_145245780(this);
+        v8 = (struct s_144fe0120_0 *)sub_145245780(((struct class_14626b050 *)(this)));
         if (v8 == NULL) {
             v7 = 333;
         } else {

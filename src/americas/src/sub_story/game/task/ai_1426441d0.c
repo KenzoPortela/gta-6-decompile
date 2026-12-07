@@ -92,7 +92,7 @@ int32_t sub_142644290(struct s_142644290_0 *a1)
                                 sub_144d9c130(v11);
                             }
                         continue_b9:
-                            sub_144d9c130(v9, 40);
+                            ((void (*)(FD_ANYARGS))sub_144d9c130)(v9, 40);
                             v9 = v10;
                         } while (v9 != NULL);
                         v8 = v4->f0x28_32;
@@ -113,7 +113,7 @@ int32_t sub_142644290(struct s_142644290_0 *a1)
                     sub_144d9c130(v13);
                 }
             continue_b17:
-                sub_144d9c130(v4, 72);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v4, 72);
                 v4 = v5;
             } while (v4 != NULL);
             v3 = a1->f0x8_32;

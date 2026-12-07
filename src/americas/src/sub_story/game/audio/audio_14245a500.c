@@ -29,7 +29,7 @@ void sub_14245a500(struct s_14245abe0_0 *a1, struct s_14245a500_1 *a2)
 
     v1 = (struct s_140bb1390_1 *)sub_145086440(a2->f0x8_32, local_70, 28);
     if (v1 != NULL) {
-        sub_14245abe0(a1, v1,   &v2);
+        ((void (*)(FD_ANYARGS))sub_14245abe0)(a1, v1,   &v2);
         sub_144f86dc0(local_70);
         sub_144dd3330(a2->f0xc_32, &local_74);
         if ((uint8_t)sub_144f86e10(local_70, local_74) != 0) {

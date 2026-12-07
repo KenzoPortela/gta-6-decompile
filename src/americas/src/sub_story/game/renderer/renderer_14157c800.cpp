@@ -47,7 +47,7 @@ uint128_t class_1461fd2b0::vf3(uint32_t a2, struct s_14157c990_0 *a3)
                 if (v1 == v11) {
                     v12 = *(uint32_u *)(this->f0x88_64 + ((uint64_t)v1 << 2));
                     v2->f0x10_32 = v2->f0x10_32 | 4;
-                    return ((uint128_t)(((((uint128_t (*)(FD_ANYARGS))void) (*)(FD_ANYARGS))sub_145521470)(v2, v12, 255)));
+                    return ((uint128_t)((((void (*)(FD_ANYARGS))sub_145521470)(v2, v12, 255)));
                 }
                 v13 = ((char *)(v8)) + 4;
                 v8 = (void *)(v13 == v10 ? v5 : (uint64_t)v13);

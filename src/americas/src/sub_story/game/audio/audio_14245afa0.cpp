@@ -21,8 +21,8 @@ void class_1461da120::vf25()
     this->f0x3a9_8 = 0;
     this->f0x3ab_8 = 0;
     this->f0xac_32 = 0;
-    *(uint128_t *)((void *)this + 800) = 0;
-    *(uint128_t *)((void *)this + 864) = 0;
+    *(uint128_t *)(((char *)((void *)this)) + 800) = 0;
+    *(uint128_t *)(((char *)((void *)this)) + 864) = 0;
     this->f0x370_32 = 0;
     v1 = this->f0xb0_64;
     if (v1 != 0) {
@@ -51,7 +51,7 @@ void class_1461da120::vf25()
     }
     this->f0xe0_64 = 0;
     this->f0xd8_32 = 0;
-    sub_140c7bd70((void *)this + 248);
+    sub_140c7bd70(((struct s_140054850_0 *)(((char *)((void *)this)) + 248)));
     v5 = this->f0x100_64;
     if (v5 != 0) {
         sub_144d9c130(v5);

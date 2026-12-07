@@ -12,5 +12,5 @@ int32_t class_1461f7650::vf79()
     if (v1 == 0x180000) {
         return v1;
     }
-    return sub_1409ea7e0(this, 0);
+    return sub_1409ea7e0(((struct s_1400016d0_33 *)(this)), 0);
 }

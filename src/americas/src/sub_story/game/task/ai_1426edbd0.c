@@ -64,7 +64,7 @@ int32_t class_1462184c0__vf86(uint64_t a1, struct s_1426edbd0_1 *a2)
         if (v8 != 0) {
             v9 = sub_1450e52e0(v8 + 16, 117);
             if ((uint32_t)v9 != 0) {
-                if ((uint32_t)sub_144dc06c0((uint32_t)v9, 117)   < 1000) {
+                if ((uint32_t)((int32_t (*)(FD_ANYARGS))sub_144dc06c0)((uint32_t)v9, 117)   < 1000) {
                     return 238;
                 }
             }

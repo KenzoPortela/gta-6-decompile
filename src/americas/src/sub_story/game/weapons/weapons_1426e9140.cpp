@@ -19,8 +19,8 @@ struct class_146212630 *class_146212630::vf1()
         v2 = this->f0xe0_32;
         v3 = this->f0xa0_64;
         v4 = this->f0xac_32;
-        local_28 = *(uint128_t *)((void *)this + 208);
-        local_38 = *(uint128_t *)((void *)this + 192);
+        local_28 = *(uint128_t *)(((char *)((void *)this)) + 208);
+        local_38 = *(uint128_t *)(((char *)((void *)this)) + 192);
         local_3c = this->f0xb0_32;
         ((struct class_146212630 *)((struct class_146212630 *)v1))->ctor(&local_3c, &local_38, &local_28, v4, v3, v2);
         if (this->f0xe9_8 == 1) {

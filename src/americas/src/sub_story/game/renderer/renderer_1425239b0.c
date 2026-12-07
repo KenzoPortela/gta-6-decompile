@@ -162,7 +162,7 @@ void *sub_1425239b0(struct s_1425239b0_0 *a1, uint8_t a2, uint32_t a3)
         sub_142524180(v7, *(uint32_u *)(a1->f0x0_64 + 156), v8);
         return (void *)v8;
     }
-    v16 = (struct s_1425239b0_41 *)sub_1406bc060(v9, 225);
+    v16 = (struct s_1425239b0_41 *)((void * (*)(FD_ANYARGS))sub_1406bc060)(v9, 225);
     if (v16 == NULL) {
         sub_142524180(v7, *(uint32_u *)(a1->f0x0_64 + 156), v8);
         return (void *)v8;

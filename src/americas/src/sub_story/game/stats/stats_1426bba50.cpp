@@ -20,7 +20,7 @@ int32_t class_14627e0e0::vf8()
     uint64_t v5;
     struct s_1426bba50_34 *v6;
 
-    v1 = (struct s_1426bba50_32 *)sub_145245780(this);
+    v1 = (struct s_1426bba50_32 *)sub_145245780(((struct class_14626b050 *)(this)));
     if (v1 == NULL) {
         return ((struct class_1467149b0 *)((struct class_1467149b0 *)this))->vf8();
     }
@@ -38,7 +38,7 @@ int32_t class_14627e0e0::vf8()
     }
     v5 = 0;
     for (;;) {
-        if ((uint32_t)*(uint16_u *)((void *)v3 + (v5 << 2) + 290) << 16 == 0x9d0000) break;
+        if ((uint32_t)*(uint16_u *)(((char *)((void *)v3)) + (v5 << 2) + 290) << 16 == 0x9d0000) break;
         v5 = v5 + 1;
         if ((uint64_t)v4 == v5) {
             return ((struct class_1467149b0 *)((struct class_1467149b0 *)this))->vf8();

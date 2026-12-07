@@ -32,7 +32,7 @@ void sub_1425f55f0(void)
     v1 = atomic_add32((uint64_t)&g_14765b158, 1);
     *(ptr_u *)&g_14765b168 = (void *)sub_1425f56e0;
     *(ptr_u *)&g_14765b170 = (void *)sub_1455af960;
-    sub_142751240(__noarg);
+    ((void (*)(FD_ANYARGS))sub_142751240)(__noarg);
     sub_145386ed0();
     sub_1406edae0(); return;
 }

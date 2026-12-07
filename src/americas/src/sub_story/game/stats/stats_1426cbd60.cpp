@@ -30,7 +30,7 @@ int32_t class_14625fce0::vf86(struct s_1400016d0_33 *a2)
     v4 = this->f0xf4_32;
     v5 = (uint64_t)v4 & 0x1ffff;
     if (v5 != 0x1ffff) {
-        v6 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v4 >> 17) & 0x1f) << 3));
+        v6 = ((struct s_140002320_36 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v4 >> 17) & 0x1f) << 3))));
         if (v6 != NULL) {
             v7 = v6->f0x30_32;
             v8 = *(uint32_u *)(v6->f0x28_64 + (v5 << 2));

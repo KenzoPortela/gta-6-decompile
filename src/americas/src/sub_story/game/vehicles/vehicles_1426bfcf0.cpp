@@ -30,7 +30,7 @@ uint64_t class_14627fc10::vf120(struct s_14005feb0_0 *a2)
     uint128_t local_78;
     uint128_t local_68;
 
-    v1 = (struct s_1426bfcf0_32 *)sub_145245780(this);
+    v1 = (struct s_1426bfcf0_32 *)sub_145245780(((struct class_14626b050 *)(this)));
     v2 = sub_14523d110(a2, v1);
     if ((uint8_t)v2 != 0) {
         return v2;
@@ -69,10 +69,10 @@ uint64_t class_14627fc10::vf120(struct s_14005feb0_0 *a2)
     v12 = this->f0x14b_8;
     v13 = (v2 & 0xffffffffffffff00) | (uint8_t)v4;
     if ((v5 | (v12 ^ 1)) == 0) {
-        local_68 = *(uint128_t *)((void *)v1 + 112);
+        local_68 = *(uint128_t *)(((char *)((void *)v1)) + 112);
         sub_144dc3790(&local_68, local_88);
         v14 = *(float_u *)&local_88[8];
-        local_78 = *(uint128_t *)((void *)a2 + 112);
+        local_78 = *(uint128_t *)(((char *)((void *)a2)) + 112);
         sub_144dc3790(&local_78, local_88);
         if (as_f32(as_u32(*(float_u *)&local_88[8] - v14) & 0x7fffffff) > 1.5f) {
             return v13;
@@ -84,21 +84,21 @@ uint64_t class_14627fc10::vf120(struct s_14005feb0_0 *a2)
         return (v2 & 0xffffffffffffff00) | v16;
     }
     if (v4) {
-        return sub_14060d320(this);
+        return ((uint64_t)(sub_14060d320(((struct class_14626b050 *)(this)))));
     }
-    v17 = (struct s_1426bfcf0_33 *)sub_140da3560(this);
+    v17 = (struct s_1426bfcf0_33 *)sub_140da3560(((struct class_1467149b0 *)(this)));
     if (v17 == NULL) {
-        return sub_14060d320(this);
+        return ((uint64_t)(sub_14060d320(((struct class_14626b050 *)(this)))));
     }
     v18 = v17->f0x30_8;
     if (v18 == 4 || v18 == 2) {
         v19 = (struct s_1426bfcf0_34 *)sub_1451e6790(v17->f0x9c_32);
         if (v19 != NULL) {
-            v2 = sub_1418e02c0(v19->f0x10_64, v1, 1000, 0.0);
+            v2 = ((uint64_t)(sub_1418e02c0(((struct s_1418e0280_0 *)(v19->f0x10_64)), v1, 1000, 0.0)));
             if ((uint8_t)v2 != 0) {
                 return v2;
             }
         }
     }
-    return sub_14060d320(this);
+    return ((uint64_t)(sub_14060d320(((struct class_14626b050 *)(this)))));
 }

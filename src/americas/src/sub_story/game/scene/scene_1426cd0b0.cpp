@@ -34,7 +34,7 @@ int32_t class_1462811d0::vf86(struct s_1400016d0_33 *a2)
             return 364;
         }
     }
-    v4 = (struct s_1426cd0b0_33 *)sub_145245810(this);
+    v4 = (struct s_1426cd0b0_33 *)sub_145245810(((struct class_14626b050 *)(this)));
     if (v4 == NULL) {
         v1 = 365;
     } else {

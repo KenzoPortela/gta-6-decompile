@@ -10,7 +10,7 @@ struct class_14665a270 *sub_1426462c0(void)
 {
     struct class_14665a270 *v1;
 
-    v1 = (struct class_14665a270 *)sub_144d9c160(208, 8);
+    v1 = (struct class_14665a270 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(208, 8);
     if (v1 != NULL) {
         ((struct class_14665a270 *)(v1))->ctor();
     }
@@ -30,24 +30,24 @@ struct class_14665a270 *class_14665a270::ctor()
     this->f0x20_8 = 0;
     this->f0x28_64 = (uint64_t)&g_146659790;
     this->f0x30_16 = 0;
-    *(uint128_u *)((void *)this + 52) = 0;
+    *(uint128_u *)(((char *)((void *)this)) + 52) = 0;
     this->f0x44_64 = 0xffffffff00000000;
     this->f0x4c_16 = 0;
     this->f0x50_64 = (uint64_t)&g_146659790;
     this->f0x58_16 = 0;
-    *(uint128_u *)((void *)this + 92) = 0;
+    *(uint128_u *)(((char *)((void *)this)) + 92) = 0;
     this->f0x6c_64 = 0xffffffff00000000;
     this->f0x74_16 = 0;
     this->f0x78_64 = (uint64_t)&g_146659790;
     this->f0x80_16 = 0;
-    *(uint128_u *)((void *)this + 132) = 0;
+    *(uint128_u *)(((char *)((void *)this)) + 132) = 0;
     this->f0x94_64 = 0xffffffff00000000;
     this->f0x9c_16 = 0;
     this->f0xa0_64 = (uint64_t)&g_146659790;
     this->f0xa8_16 = 0;
     this->f0xbc_64 = 0xffffffff00000000;
-    *(uint128_u *)((void *)this + 172) = 0;
+    *(uint128_u *)(((char *)((void *)this)) + 172) = 0;
     this->f0xc4_16 = 0;
-    this->vt = (void *)&g_14665a270;
+    this->vt = ((struct class_14665a270_vtbl *)((void *)&g_14665a270));
     return this;
 }

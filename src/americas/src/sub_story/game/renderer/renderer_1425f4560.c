@@ -106,7 +106,7 @@ void sub_1425f46d0(struct s_1425f46d0_0 *a1)
     v7 = *(uint32_u *)&g_148770390 == 0;
     v8 = lshr32(v5 + (v5 == 0), (uint8_t)v7);
     v9 = lshr32(v6, (uint8_t)v7);
-    v10 = *(uint64_u *)(sub_144e6b070(v7, (uint8_t)v6)   + 8);
+    v10 = *(uint64_u *)(((void * (*)(FD_ANYARGS))sub_144e6b070)(v7, (uint8_t)v6)   + 8);
     *(uint32_u *)local_26 = 0xffffffff;
     *(uint16_u *)&local_26[4] = 0xffff;
     VCALL(a1, 85)(a1, v10, local_26);

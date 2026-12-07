@@ -36,7 +36,7 @@ void sub_1424a05a0(struct s_1424a05a0_0 *a1)
             v5 = *(ptr_u *)(v2 + v4);
             if (v5 != NULL) {
                 sub_144fefc30(v5);
-                sub_144d9c130(v5, 4);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v5, 4);
             }
             v4 = v4 + 8;
         } while (v3 != v4);
@@ -197,7 +197,7 @@ struct s_145badb30_0 *sub_1424a08f0(void)
 {
     struct s_145badb30_0 *v1;
 
-    v1 = (struct s_145badb30_0 *)sub_144d9c160(136, 8);
+    v1 = (struct s_145badb30_0 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(136, 8);
     if (v1 != NULL) {
         sub_145badb30(v1);
     }

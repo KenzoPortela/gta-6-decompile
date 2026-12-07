@@ -18,58 +18,58 @@ void sub_1424a4ae0(struct s_1424a4ae0_0 *a1)
 
     v1 = a1->f0x18_64;
     if (v1 != 0) {
-        sub_144d9c130(v1, 8);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 8);
     }
     v2 = a1->f0x20_64;
     if (v2 != 0) {
-        sub_144d9c130(v2, 176);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v2, 176);
     }
     v3 = a1->f0x28_64;
     if (v3 != 0) {
-        sub_144d9c130(v3, 176);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v3, 176);
     }
     v4 = a1->f0x30_64;
     if (v4 != 0) {
-        sub_144d9c130(v4, 176);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v4, 176);
     }
     v5 = (struct s_1424a4c10_0 *)a1->f0x38_64;
     if (v5 != NULL) {
         sub_1424a4c10(v5);
-        sub_144d9c130(v5, 56);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v5, 56);
     }
     v6 = (struct s_1424a4da0_0 *)a1->f0x40_64;
     if (v6 != NULL) {
         sub_1424a4da0(v6);
-        sub_144d9c130(v6, 128);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v6, 128);
     }
     v7 = (struct s_1424a4e80_0 *)a1->f0x48_64;
     if (v7 != NULL) {
         sub_1424a4e80(v7);
-        sub_144d9c130(v7, 192);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v7, 192);
     }
     v8 = a1->f0x50_64;
     if (v8 != 0) {
-        sub_144d9c130(v8, 1);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v8, 1);
     }
     v9 = a1->f0x58_64;
     if (v9 != 0) {
-        sub_144d9c130(v9, 20);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v9, 20);
     }
     v10 = a1->f0x60_64;
     if (v10 != 0) {
-        sub_144d9c130(v10, 4);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v10, 4);
     }
     v11 = a1->f0x68_64;
     if (v11 != 0) {
-        sub_144d9c130(v11, 32);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v11, 32);
     }
     v12 = a1->f0x70_64;
     if (v12 != 0) {
-        sub_144d9c130(v12, 32);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v12, 32);
     }
     v13 = a1->f0x78_64;
     if (v13 == 0) {
         return;
     }
-    sub_144d9c130(v13, 12); return;
+    ((void (*)(FD_ANYARGS))sub_144d9c130)(v13, 12); return;
 }

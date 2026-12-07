@@ -6,6 +6,6 @@
 
 void sub_142459ca0(struct class_146307460 *a1)
 {
-    sub_140128430((void *)a1 - 16);
+    sub_140128430(((struct s_140128430_0 *)(((char *)((void *)a1)) - 16)));
     ((struct class_146307460 *)(a1))->vf12(); return;
 }

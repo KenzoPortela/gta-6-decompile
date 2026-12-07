@@ -63,7 +63,7 @@ uint64_t sub_142617c40(uint32_t a1, uint32_t a2)
         v12 = *(uint32_u *)v9;
         if (v12 != 0) {
             local_34 = v12;
-            sub_1454d3420(&g_147663c58, local_30, &local_34, 0);
+            ((void (*)(FD_ANYARGS))sub_1454d3420)(&g_147663c58, local_30, &local_34, 0);
             v13 = *(uint32_u *)&local_30[12];
             if (*(uint8_t *)&local_30[16] == 0) {
                 v14 = v13;

@@ -10,7 +10,7 @@ void class_1461d8660::vf8()
 {
     struct s_140d87a10_0 *v1;
 
-    v1 = (struct s_140d87a10_0 *)sub_1451dc190(this->f0x1f0_64);
+    v1 = (struct s_140d87a10_0 *)sub_1451dc190(((struct s_1403222f0_0 *)(this->f0x1f0_64)));
     if (v1 == NULL) {
         return;
     }

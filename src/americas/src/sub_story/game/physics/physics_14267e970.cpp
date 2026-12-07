@@ -7,7 +7,7 @@
 
 struct class_1462084f8 *class_1462084f8::ctor_2(uint32_t a2)
 {
-    this->vt = (void *)&g_1462084f8;
+    this->vt = ((struct class_1462084f8_vtbl *)((void *)&g_1462084f8));
     this->f0x8_64 = 0;
     this->f0x10_32 = 0;
     this->f0x14_8 = 0;

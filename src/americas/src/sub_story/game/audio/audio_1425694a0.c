@@ -934,7 +934,7 @@ int32_t sub_1425694a0(void)
     *(uint128_u *)&g_14764a760 = 0;
     atexit(sub_14256bed0);
     *(uint128_u *)&g_14764a770 = 0;
-    atexit(sub_14256bfc0,   &v10);
+    ((int32_t (*)(FD_ANYARGS))atexit)(sub_14256bfc0,   &v10);
     v11 = *(uint64_u *)&g_14abce390;
     *(uint64_u *)&g_14764a7e0 = 0;
     *(uint64_u *)&g_14764a7f8 = 0;
@@ -996,7 +996,7 @@ int32_t sub_1425694a0(void)
     *(uint64_u *)&g_14764a9d0 = 0;
     *(uint16_u *)&g_14764a9d8 = 0;
     *(uint8_t *)&g_14764a9e0 = 0;
-    atexit(sub_14256c000, 168, 0);
+    ((int32_t (*)(FD_ANYARGS))atexit)(sub_14256c000, 168, 0);
     *(uint32_u *)&g_14764a9e8 = 0;
     *(uint64_u *)&g_14764a9f0 = sub_1419ecd00();
     atexit(sub_14256c020);

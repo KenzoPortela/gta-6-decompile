@@ -8,7 +8,7 @@ uint64_t sub_1425ca4e0(void)
 {
     uint64_t v1, v2;
 
-    v1 = sub_144d9c160(320, 4);
+    v1 = ((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(320, 4);
     if (v1 != 0) {
         v2 = 0;
         do {

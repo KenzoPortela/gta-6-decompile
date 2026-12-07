@@ -8,8 +8,8 @@
 
 struct class_1461f5e20 *class_1461f5e20::ctor_2(struct s_1401180c0_34 *a2)
 {
-    ((struct class_1461f5e00 *)((struct class_1461f5e00 *)this))->ctor_2(a2);
-    this->vt = (void *)&g_1461f5e20;
+    ((struct class_1461f5e00 *)((struct class_1461f5e00 *)this))->ctor_2(((struct class_1461f6980 *)(a2)));
+    this->vt = ((struct class_1461f5e20_vtbl *)((void *)&g_1461f5e20));
     this->f0x90_64 = a2->f0x90_64;
     a2->f0x90_64 = 0;
     return this;

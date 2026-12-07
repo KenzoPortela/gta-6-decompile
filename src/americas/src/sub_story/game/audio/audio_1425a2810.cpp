@@ -20,15 +20,15 @@ void *sub_1425a2810(uint32_t a1)
     } else {
         v3 = *(ptr_u *)&g_14ab73aa0;
         v4 = (uint64_t)a1 * 0x8ad0;
-        v5 = *(ptr_u *)(v3 + v4 + 0x8ab8);
+        v5 = *(ptr_u *)(((char *)(v3)) + v4 + 0x8ab8);
         if (v5 == NULL) {
             v2 = NULL;
         } else {
-            v2 = v5 + (uint16_t)v1 * *(uint32_u *)&g_14ab73a88;
+            v2 = ((char *)(v5)) + (uint16_t)v1 * *(uint32_u *)&g_14ab73a88;
             ((struct class_1465f75b0 *)((struct class_1465f75b0 *)v2))->ctor();
             v3 = *(ptr_u *)&g_14ab73aa0;
         }
-        sub_1450c1500(v3 + v4, (uint16_t)v1, 0);
+        sub_1450c1500(((struct s_1450c1500_0 *)(((char *)(v3)) + v4)), (uint16_t)v1, 0);
     }
     sub_144dde7b0(local_1c);
     return v2;

@@ -1206,9 +1206,9 @@ int32_t sub_1424b3e60(uint64_t a1, uint64_t a2, struct s_1424b3e60_2 *a3, uint8_
         *(uint128_t *)&local_dc8[16] = v24;
         *(uint64_u *)local_1678 = 0x3eb333333eb33333;
         *(uint64_u *)&local_1678[8] = 0x3eb333333eb33333;
-        sub_1453159b0(v25, local_dc8, local_1678, 0);
+        ((void (*)(FD_ANYARGS))sub_1453159b0)(v25, local_dc8, local_1678, 0);
         *(uint32_u *)&local_1198[368] = 1;
-        sub_140ea2430(local_1638, a3, 0, 0);
+        ((void (*)(FD_ANYARGS))sub_140ea2430)(local_1638, a3, 0, 0);
         v25->f0x60_8 = 1;
         v26 = sub_1400d0610(local_1638, 0);
         *(uint64_u *)&local_1008[48] = 128;
@@ -1322,10 +1322,10 @@ int32_t sub_1424b3e60(uint64_t a1, uint64_t a2, struct s_1424b3e60_2 *a3, uint8_
             *(uint128_t *)local_dc8 = v31;
             local_1648 = u128(0x3eb333333eb33333, 0x3eb333333eb33333);
             *(uint128_t *)&local_dc8[16] = v32;
-            sub_1453159b0(v51, local_dc8, &local_1648, 0);
+            ((void (*)(FD_ANYARGS))sub_1453159b0)(v51, local_dc8, &local_1648, 0);
             v52 = *(ptr_u *)&local_16b8[56];
             *(uint32_u *)&local_1198[368] = 1;
-            sub_140ea2430(local_1638, v52, 0, 0);
+            ((void (*)(FD_ANYARGS))sub_140ea2430)(local_1638, v52, 0, 0);
             v53 = sub_1400d0610(local_1638, 0);
             *(uint64_u *)&local_1008[48] = 128;
             *(uint32_u *)&local_1198[388] = 0;
@@ -1806,7 +1806,7 @@ int32_t sub_1424b4ad0(uint64_t a1, struct s_1424b3e60_2 *a2, void *a3, void *a4,
                     *(uint128_t *)local_5a8 = v52;
                     local_17b8 = u128(0x3e19999a3e19999a, 0x3e19999a3e19999a);
                     *(uint128_t *)&local_5a8[16] = v77;
-                    sub_1453159b0(v78, local_5a8, &local_17b8, 0);
+                    ((void (*)(FD_ANYARGS))sub_1453159b0)(v78, local_5a8, &local_17b8, 0);
                     *(uint64_u *)&local_1220[72] = *(uint64_u *)&local_1858[72];
                     *(uint64_u *)&local_1220[80] = 0x800000;
                     sub_1400d0610(local_1648, 0);
@@ -1988,10 +1988,10 @@ int32_t sub_1424b4ad0(uint64_t a1, struct s_1424b3e60_2 *a2, void *a3, void *a4,
                     *(uint128_t *)local_5a8 = v90;
                     local_17b8 = u128(0x3e19999a3e19999a, 0x3e19999a3e19999a);
                     *(uint128_t *)&local_5a8[16] = v121;
-                    sub_1453159b0(v122, local_5a8, &local_17b8, 0);
+                    ((void (*)(FD_ANYARGS))sub_1453159b0)(v122, local_5a8, &local_17b8, 0);
                     v123 = *(ptr_u *)&local_1858[120];
                     *(uint64_u *)&local_1220[72] = *(uint64_u *)&local_1858[72];
-                    sub_144f64030(local_1648, v123, 0, 0);
+                    ((void (*)(FD_ANYARGS))sub_144f64030)(local_1648, v123, 0, 0);
                     *(uint64_u *)&local_1220[80] = 0x800000;
                     sub_1400d0610(local_1648, 0);
                     v124 = *(uint32_u *)(*(uint64_u *)local_dd8 + 32);

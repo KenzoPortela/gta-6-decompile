@@ -129,12 +129,12 @@ void sub_1425d8590(struct s_1425d8590_0 *a1, struct s_14025ecc0_1 *a2, uint32_t 
                             if (v27 == 0) {
                                 sub_1455db994();
                             }
-                            sub_1435e4d20(*(uint64_u *)v16, a2, __noarg,   &v23);
+                            ((void (*)(FD_ANYARGS))sub_1435e4d20)(*(uint64_u *)v16, a2, __noarg,   &v23);
                         } else {
                             if (v27 == 0) {
                                 sub_1455db994();
                             }
-                            sub_1420361b0(*(uint64_u *)v17, a2, __noarg,   &v23);
+                            ((void (*)(FD_ANYARGS))sub_1420361b0)(*(uint64_u *)v17, a2, __noarg,   &v23);
                         }
                     }
                     if ((uint32_t)v24 >= *(uint32_u *)v21) {

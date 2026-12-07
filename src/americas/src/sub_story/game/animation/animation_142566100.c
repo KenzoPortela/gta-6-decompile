@@ -303,7 +303,7 @@ L_b26:
                     if (v60 == v63) {
                         return 0;
                     }
-                    sub_14553f3e0(v59, &local_88,   &v64);
+                    ((int8_t (*)(FD_ANYARGS))sub_14553f3e0)(v59, &local_88,   &v64);
                     v65 = v_shuffle32x4(local_88, v64, 0, 1, 2, 4);
                     v66 = v_fsub32x4(v49, v65);
                     v67 = v_fadd32x4(v65, v49);

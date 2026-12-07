@@ -55,17 +55,17 @@ void sub_1424ca4d0(struct s_1424ca4d0_0 *a1)
             do {
                 if (v5 != NULL) {
                     ((struct class_1461f5e00 *)((struct class_1461f5e00 *)v5))->ctor_2(v9);
-                    v5->vt = (void *)&g_1461f6980;
+                    v5->vt = ((struct class_1461f6980_vtbl *)((void *)&g_1461f6980));
                 }
-                v5 = (void *)v5 + 144;
-                v9 = (void *)v9 + 144;
+                v5 = ((struct class_1461f6980 *)(((char *)((void *)v5)) + 144));
+                v9 = ((struct class_1461f6980 *)(((char *)((void *)v9)) + 144));
                 v10 = v10 - 144;
             } while (v10 != 0);
             a1 = (struct s_1424ca4d0_0 *)local_130;
             v5 = (struct class_1461f6980 *)local_138;
             do {
                 v7->vt->vf0_deleting_dtor(v7, 0);
-                v7 = (void *)v7 + 144;
+                v7 = ((struct class_1461f6980 *)(((char *)((void *)v7)) + 144));
                 v8 = v8 - 144;
             } while (v8 != 0);
         }
@@ -88,8 +88,8 @@ void sub_1424ca4d0(struct s_1424ca4d0_0 *a1)
         v16 = (void *)a1->f0xc0_64;
         v17 = v14 + 1;
         v18 = v14 << 4;
-        v19 = *(uint128_t *)(v16 + v18);
-        v20 = v_shuffle32x4(v_fsub32x4(*(uint128_t *)(v16 + (v17 << 4)), v19), 0, 0, 1, 6, 3);
+        v19 = *(uint128_t *)(((char *)(v16)) + v18);
+        v20 = v_shuffle32x4(v_fsub32x4(*(uint128_t *)(((char *)(v16)) + (v17 << 4)), v19), 0, 0, 1, 6, 3);
         v21 = v_shuffle32x4(v_fmul32x4(v20, v20), 0, 0, 1, 2, 7);
         v22 = v_fadd32x4(v_shuffle32x4(v21, v21, 0, 2, 4, 6), v_shuffle32x4(v21, v21, 1, 3, 5, 7));
         v23 = v_fadd32x4(v_shuffle32x4(v22, v22, 0, 2, 4, 6), v_shuffle32x4(v22, v22, 1, 3, 5, 7));
@@ -130,10 +130,10 @@ void sub_1424ca4d0(struct s_1424ca4d0_0 *a1)
                 do {
                     if (v39 != NULL) {
                         ((struct class_1461f5e00 *)((struct class_1461f5e00 *)v39))->ctor_2(v40);
-                        v39->vt = (void *)&g_1461f6980;
+                        v39->vt = ((struct class_1461f6980_vtbl *)((void *)&g_1461f6980));
                     }
-                    v39 = (void *)v39 + 144;
-                    v40 = (void *)v40 + 144;
+                    v39 = ((struct class_1461f6980 *)(((char *)((void *)v39)) + 144));
+                    v40 = ((struct class_1461f6980 *)(((char *)((void *)v40)) + 144));
                     v41 = v41 - 144;
                 } while (v41 != 0);
                 a1 = (struct s_1424ca4d0_0 *)local_130;
@@ -141,7 +141,7 @@ void sub_1424ca4d0(struct s_1424ca4d0_0 *a1)
                 v17 = *(uint64_u *)&local_128[24];
                 do {
                     v37->vt->vf0_deleting_dtor(v37, 0);
-                    v37 = (void *)v37 + 144;
+                    v37 = ((struct class_1461f6980 *)(((char *)((void *)v37)) + 144));
                     v38 = v38 - 144;
                 } while (v38 != 0);
             }
@@ -155,7 +155,7 @@ void sub_1424ca4d0(struct s_1424ca4d0_0 *a1)
             v14 = v17;
         }
         a1->f0x254_32 = v33 + 1;
-        v43 = (void *)v34 + (uint64_t)(uint32_t)v33 * 144;
+        v43 = ((char *)((void *)v34)) + (uint64_t)(uint32_t)v33 * 144;
         if (v34 != NULL) {
             ((struct class_1461f5e00 *)((struct class_1461f5e00 *)v43))->ctor();
             *(ptr_u *)v43 = (void *)&g_1461f6980;
@@ -167,13 +167,13 @@ void sub_1424ca4d0(struct s_1424ca4d0_0 *a1)
         v48 = v_fmul32x4(v_shuffle32x4(v31, v31, 0, 0, 0, 0), v_shuffle32x4(v_shuffle32x4(v_fsub32x4(v46, v45), v47, 0, 4, 1, 5), v_shuffle32x4(v26, v47, 2, 1, 5, 7), 2, 1, 4, 6));
         local_f8 = v_fadd32x4(v48, v19);
         local_108 = v_fsub32x4(v19, v48);
-        sub_140ab3180(a1, v43, &local_108, &local_f8, f32_max_x86(0.1f, v30));
+        sub_140ab3180(a1, ((struct class_1461f5e00 *)(v43)), &local_108, &local_f8, f32_max_x86(0.1f, v30));
         v49 = a1->f0xc0_64;
         sub_144f7ac60(local_128);
-        sub_140ab0400(a1,   &v50);
+        ((uint64_t (*)(FD_ANYARGS))sub_140ab0400)(a1,   &v50);
         v51 = (uint32_t)v50;
-        *(uint128_t *)(v43 + 96) = v_fmuladd32x4(v_fneg32x4(v_shuffle32x4(v51, v51, 0, 0, 0, 0)), *(uint128_t *)local_128, *(uint128_u *)(v49 + local_138));
-        *(float_u *)(v43 + 112) = v15;
+        *(uint128_t *)(((char *)(v43)) + 96) = v_fmuladd32x4(v_fneg32x4(v_shuffle32x4(v51, v51, 0, 0, 0, 0)), *(uint128_t *)local_128, *(uint128_u *)(v49 + local_138));
+        *(float_u *)(((char *)(v43)) + 112) = v15;
         v15 = v15 + a1->f0x12f4_f32;
     } while (v14 != v12);
     return;

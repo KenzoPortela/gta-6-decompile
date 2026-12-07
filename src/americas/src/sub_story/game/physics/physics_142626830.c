@@ -51,7 +51,7 @@ int8_t sub_142626830(uint16_t a1, uint32_t a2)
         *(uint16_u *)v4 = v16;
         v17 = (uint32_t)v16;
         *(uint16_u *)(v1 + v17 * 20 + 2) = a1;
-        sub_1426268f0((uint16_t)v5, v17 * 5,   &v5);
+        ((void (*)(FD_ANYARGS))sub_1426268f0)((uint16_t)v5, v17 * 5,   &v5);
     }
     return 1;
 }
@@ -114,7 +114,7 @@ int8_t sub_142626930(uint16_t a1, uint32_t a2)
         *(uint16_u *)(v4 + 2) = v13;
         v14 = (uint32_t)v13;
         *(uint16_u *)(v1 + v14 * 20) = a1;
-        sub_1426268f0((uint16_t)v5, v14 * 5,   &v5);
+        ((void (*)(FD_ANYARGS))sub_1426268f0)((uint16_t)v5, v14 * 5,   &v5);
     }
     return 1;
 }

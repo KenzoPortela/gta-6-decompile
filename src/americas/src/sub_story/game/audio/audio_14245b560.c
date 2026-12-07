@@ -238,9 +238,9 @@ L_b18:
     v13 = (struct s_14245b830_35 *)a1->f0x0_64;
     v13->f0x3b0_f64 = (double)as_f32((uint32_t)sub_142989080(v2->f0x2c_32, v2->f0x5c_32));
 L_b22:
-    sub_1401272f0(v2, 0);
+    ((uint64_t (*)(FD_ANYARGS))sub_1401272f0)(v2, 0);
     if (!v9) {
-        sub_1401272f0((void *)v8 + 16, 0);
+        ((uint64_t (*)(FD_ANYARGS))sub_1401272f0)((void *)v8 + 16, 0);
     }
     if (a1->f0x14_32 == 0) {
         sub_144d9dab0(v11); return;
@@ -258,7 +258,7 @@ L_b22:
             v18 = v16->f0x54_32;
         }
         if (v18 - 2 > 3 || v16->f0x62_8 == 0) {
-            sub_1401272f0(*(uint64_u *)(a1->f0x18_64 + v15), 0);
+            ((uint64_t (*)(FD_ANYARGS))sub_1401272f0)(*(uint64_u *)(a1->f0x18_64 + v15), 0);
         }
     continue_b33:
         v14 = v14 + 1;

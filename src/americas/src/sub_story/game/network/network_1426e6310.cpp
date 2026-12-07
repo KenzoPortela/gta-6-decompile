@@ -19,7 +19,7 @@ void *class_14620c9c0::vf59(void *a2)
         *(uint128_t *)a2 = 0;
         return a2;
     }
-    v3 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v1 >> 17) & 0x1f) << 3));
+    v3 = ((struct s_140001440_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v1 >> 17) & 0x1f) << 3))));
     if (v3 == NULL) {
         *(uint128_t *)a2 = 0;
         return a2;
@@ -30,7 +30,7 @@ void *class_14620c9c0::vf59(void *a2)
         if ((v4 & v5) == v5) {
             v6 = (void *)v3->f0x0_64;
             if (v6 != NULL) {
-                local_18 = *(uint128_t *)(v6 + (uint32_t)v2 * v3->f0x8_32 + 112);
+                local_18 = *(uint128_t *)(((char *)(v6)) + (uint32_t)v2 * v3->f0x8_32 + 112);
                 sub_144dc3790(&local_18, a2);
                 return a2;
             }

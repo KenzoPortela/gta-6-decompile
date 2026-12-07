@@ -7,10 +7,10 @@
 uint64_t sub_142645a40(struct s_142645a40_0 *a1)
 {
     a1->f0xc0_8 = 0;
-    return sub_142645a50(a1);
+    return sub_142645a50(((struct class_1466594f0 *)(a1)));
 }
 
 uint64_t sub_142645a50(struct class_1466594f0 *a1)
 {
-    return ((struct class_1466594f0 *)(a1))->ctor_2();
+    return ((uint64_t)(((struct class_1466594f0 *)(a1))->ctor_2()));
 }

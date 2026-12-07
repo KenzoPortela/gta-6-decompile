@@ -14,7 +14,7 @@ uint64_t sub_1426507d0(struct s_1426507d0_0 *a1, void *a2)
     if (v1 > 16) {
         v2 = v1;
     } else if (((uint32_t)0x12910 >> (v1 & 0x1f)) & 1) {
-        v3 = sub_14045f460(0x12910,   &v2);
+        v3 = ((float (*)(FD_ANYARGS))sub_14045f460)(0x12910,   &v2);
         *(uint32_u *)a2 = v3;
     } else {
         v2 = v1;

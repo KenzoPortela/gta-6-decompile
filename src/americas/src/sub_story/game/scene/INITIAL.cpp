@@ -19,12 +19,12 @@ struct class_14625c0a0 *class_14625c0a0::ctor(void *a2, uint32_t a3, float a4, u
     v2 = a6;
     v3 = a5;
     ((struct class_1467149b0 *)((struct class_1467149b0 *)this))->ctor();
-    v4 = (void *)this + 304;
+    v4 = ((char *)((void *)this)) + 304;
     ((struct class_1465283f0 *)((struct class_1465283f0 *)v4))->ctor_5();
-    this->vt = (void *)&g_14625c0a0;
+    this->vt = ((struct class_14625c0a0_vtbl *)((void *)&g_14625c0a0));
     *(ptr_u *)v4 = (void *)&g_14625c610;
     this->f0x150_32 = a3;
-    sub_144fc2180(0, "INITIAL",   &v5);
+    ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, "INITIAL",   &v5);
     this->f0x154_32 = v5;
     this->f0x158_32 = as_u32(a4);
     this->f0x15c_32 = v3;

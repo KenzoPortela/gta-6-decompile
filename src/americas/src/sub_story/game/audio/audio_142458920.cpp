@@ -18,7 +18,7 @@ int8_t class_1461da040::vf22()
     uint64_t v4, v5;
     uint64_t local_38;
 
-    v1 = *(ptr_u *)&g_14ab5cdf8;
+    v1 = ((struct s_140055c30_32 *)(*(ptr_u *)&g_14ab5cdf8));
     v2 = (struct s_1451fcd90_0 *)v1->f0xc70_64;
     v3 = (uint32_t)sub_1451fcdb0(v2);
     if (v3 != 0) {
@@ -32,7 +32,7 @@ int8_t class_1461da040::vf22()
                     v4 = v6 + 1;
                 } else {
                     if (v7 == 0x2e5ecbda) {
-                        sub_145213f90(&local_38, v2, v1->f0xc7c_32, v6);
+                        sub_145213f90(((struct s_140196350_32 *)(&local_38)), v2, v1->f0xc7c_32, v6);
                         goto L_b10;
                     }
                     v5 = v6 - 1;

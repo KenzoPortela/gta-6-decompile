@@ -18,7 +18,7 @@ struct class_14651fb98 *class_14651fb98::deleting_dtor(uint32_t a2)
     struct s_1426affe0_32 *v1, *v3, *v4;
     uint64_t v2;
 
-    this->vt = (void *)&g_14651fb98;
+    this->vt = ((struct class_14651fb98_vtbl *)((void *)&g_14651fb98));
     v1 = (struct s_1426affe0_32 *)this->f0x8a0_64;
     if (v1 != NULL) {
         v2 = this->f0x8a8_64;
@@ -29,18 +29,18 @@ struct class_14651fb98 *class_14651fb98::deleting_dtor(uint32_t a2)
         }
         VCALL(v1, 0)(v1, 1);
         if (this->f0x8a0_64 != 0) {
-            sub_140004b40(&g_14abbf350);
+            sub_140004b40(((struct s_140004b40_0 *)(&g_14abbf350)));
             v3 = (struct s_1426affe0_32 *)this->f0x8a0_64;
             if (v3 != NULL) {
-                sub_1452dfd90(v3, (void *)this + 2208);
+                sub_1452dfd90(v3, ((char *)((void *)this)) + 2208);
             }
             this->f0x8a0_64 = 0;
-            sub_144d9dab0(&g_14abbf350);
+            sub_144d9dab0(((struct s_140004b40_0 *)(&g_14abbf350)));
             v4 = (struct s_1426affe0_32 *)this->f0x8a0_64;
             this->f0x8b0_64 = 0;
             this->f0x8b8_8 = 0;
             if (v4 == NULL) goto L_b2;
-            sub_1450cb0e0(v4, (void *)this + 2208);
+            sub_1450cb0e0(v4, ((char *)((void *)this)) + 2208);
             goto L_b2;
         }
     }
@@ -51,7 +51,7 @@ L_b2:
     this->f0x8a0_64 = 0;
     ((struct class_14651fba0 *)((struct class_14651fba0 *)((uint64_t)this + 64)))->dtor();
     if (a2 != 0) {
-        sub_144d9c130(this, 192);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 192);
     }
     return this;
 }

@@ -22,7 +22,7 @@ int8_t class_146212630::vf2(struct s_1418e4a30_0 *a2)
         v3 = (struct s_1426e9200_32 *)(uint64_t)v1;
         v4 = 0;
     } else {
-        v3 = *(ptr_u *)&g_14abbe8c8;
+        v3 = ((struct s_140002320_36 *)(*(ptr_u *)&g_14abbe8c8));
         v5 = v2 & 0x1ffff;
         v6 = *(uint32_u *)(v3->f0x28_64 + ((uint64_t)v5 << 2));
         if ((~v6 & v3->f0x30_32) != 0) {
@@ -35,7 +35,7 @@ int8_t class_146212630::vf2(struct s_1418e4a30_0 *a2)
     }
     v7 = this->f0xb0_32;
     if (v7 != 0x1ffff) {
-        v3 = *(ptr_u *)&g_14abbe8c8;
+        v3 = ((struct s_140002320_36 *)(*(ptr_u *)&g_14abbe8c8));
         v8 = v7 & 0x1ffff;
         v9 = *(uint32_u *)(v3->f0x28_64 + ((uint64_t)v8 << 2));
         if ((~v9 & v3->f0x30_32) == 0 && (v9 & 0x7fe0000) == (v7 & 0xfffe0000)) {

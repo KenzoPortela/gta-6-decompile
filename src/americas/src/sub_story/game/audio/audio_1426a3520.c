@@ -44,7 +44,7 @@ void sub_1426a3520(struct s_1426a3520_0 *a1, struct s_140080650_2 *a2, struct s_
         *(ptr_u *)(v5 + 24) = a4;
         *(uint8_t *)(v5 + 69) = 0;
         *(uint32_u *)(v5 + 32) = 4;
-        sub_144fdf4b0(v3->f0x9c_32, a2, a3, a4->f0x50_32,   &v6);
+        ((void (*)(FD_ANYARGS))sub_144fdf4b0)(v3->f0x9c_32, a2, a3, a4->f0x50_32,   &v6);
         *(uint32_u *)(v5 + 40) = v6;
         local_58 = *(uint128_t *)((void *)v3 + 112);
         sub_144dc3790(&local_58, &local_48);

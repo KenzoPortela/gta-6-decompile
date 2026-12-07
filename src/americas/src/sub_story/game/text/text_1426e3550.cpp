@@ -25,16 +25,16 @@ void sub_1426e3550(struct s_1426e3550_0 *a1)
         a1->f0xf8_64 = 0;
         ((struct class_146209880 *)((struct class_146209880 *)a1))->dtor(); return;
     }
-    sub_140004b40(&g_14abbf350);
+    sub_140004b40(((struct s_140004b40_0 *)(&g_14abbf350)));
     v2 = (struct s_1426e3550_32 *)a1->f0xf8_64;
     if (v2 != NULL) {
-        sub_1452dfd90(v2, (void *)a1 + 248);
+        sub_1452dfd90(v2, ((char *)((void *)a1)) + 248);
     }
     a1->f0xf8_64 = 0;
-    sub_144d9dab0(&g_14abbf350);
+    sub_144d9dab0(((struct s_140004b40_0 *)(&g_14abbf350)));
     v3 = (struct s_1426e3550_32 *)a1->f0xf8_64;
     if (v3 != NULL) {
-        sub_1450cb0e0(v3, (void *)a1 + 248);
+        sub_1450cb0e0(v3, ((char *)((void *)a1)) + 248);
     }
     a1->f0xf8_64 = 0;
     ((struct class_146209880 *)((struct class_146209880 *)a1))->dtor(); return;

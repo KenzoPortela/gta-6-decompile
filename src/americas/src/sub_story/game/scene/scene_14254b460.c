@@ -32,7 +32,7 @@ __regs_t sub_14254b460(struct s_14254b460_0 *a1)
         if ((v3 | v6) != 0) {
             v2 = (struct s_14254b460_33 *)((v5 & 0xffffffffffffff00) | v6);
         } else {
-            v2 = (struct s_14254b460_33 *)sub_142527ea0(v4, v1,   &xmm0);
+            v2 = (struct s_14254b460_33 *)((void * (*)(FD_ANYARGS))sub_142527ea0)(v4, v1,   &xmm0);
             if (v2 != NULL) {
                 sub_14254b510(a1);
                 v7 = *(uint32_u *)((void *)v2 + 44);

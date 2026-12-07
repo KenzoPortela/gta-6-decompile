@@ -32,7 +32,7 @@ void sub_142554410(struct s_142554410_0 *a1)
         sub_142535c60(a1, &local_28);
         *(uint128_t *)((void *)a1 + 176) = local_28;
     }
-    sub_142535450(a1, 0, 0,   &v1);
+    ((void (*)(FD_ANYARGS))sub_142535450)(a1, 0, 0,   &v1);
     a1->f0xc0_32 = v1;
     return;
 }

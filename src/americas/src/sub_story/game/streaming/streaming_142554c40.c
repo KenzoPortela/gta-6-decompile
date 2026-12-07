@@ -793,7 +793,7 @@ int32_t sub_1425556d0(struct s_1425556d0_0 *a1, void *a2, void *a3)
     v25 = (void *)sub_144febb80(local_8c8);
     local_dd8 = v10;
     local_dc8 = v11;
-    sub_1451ae4b0(v25, &local_dc8, &local_dd8, 0);
+    ((void (*)(FD_ANYARGS))sub_1451ae4b0)(v25, &local_dc8, &local_dd8, 0);
     *(uint64_u *)local_df8 = a1->f0x88_64;
     v26 = a1->f0x4c_32;
     if (v26 == 0x1ffff) {

@@ -15,14 +15,14 @@ void class_1462b0790::dtor()
     struct s_1452e2b10_0 *v8;
     struct s_1452e2b10_0 *v9;
 
-    this->vt = (void *)&g_1462b0790;
+    this->vt = ((struct class_1462b0790_vtbl *)((void *)&g_1462b0790));
     v1 = this->f0x5c_32;
     if (v1 >= 1) {
-        v2 = (void *)this + 8;
+        v2 = ((char *)((void *)this)) + 8;
         v3 = 0;
         v4 = v1;
         do {
-            v5 = *(ptr_u *)(v2 + ((uint32_t)*(uint16_u *)((void *)this + (v3 << 1) + 84) << 4) + 8);
+            v5 = *(ptr_u *)(((char *)(v2)) + ((uint32_t)*(uint16_u *)(((char *)((void *)this)) + (v3 << 1) + 84) << 4) + 8);
             if (v5 != NULL) {
                 VCALL(v5, 0)(v5, 1);
                 v4 = this->f0x5c_32;

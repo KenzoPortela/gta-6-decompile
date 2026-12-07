@@ -22,13 +22,13 @@ void sub_1425d9fd0(uint32_t a1)
     v1 = *(ptr_u *)&g_148f05d50;
     if (v1 != NULL) {
         sub_1425ca730(v1);
-        sub_144d9c130(v1, 152);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 152);
         *(uint64_u *)&g_148f05d50 = 0;
     }
     v2 = *(ptr_u *)&g_148f05d40;
     if (v2 != NULL) {
         sub_1425ca5d0(v2);
-        sub_144d9c130(v2, 224);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v2, 224);
         *(uint64_u *)&g_148f05d40 = 0;
     }
     v3 = *(ptr_u *)&g_148f02dd8;

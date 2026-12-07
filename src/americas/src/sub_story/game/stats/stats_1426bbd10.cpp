@@ -14,11 +14,11 @@ uint64_t class_14627e0e0::vf122(struct s_140001440_32 *a2)
     uint64_t v1, v2;
 
     if (a2 == NULL) {
-        return sub_14060d540(this);
+        return sub_14060d540(((struct class_1467149b0 *)(this)));
     }
     v1 = sub_142db63d0(a2->f0x9c_32, 1);
     if ((uint8_t)v1 == 0) {
-        v2 = sub_144f20050(a2->f0x9c_32);
+        v2 = ((uint64_t)(sub_144f20050(a2->f0x9c_32)));
         if (v2 != 0) {
             v1 = sub_144fcdf20((__clobbered_rcx & 0xffffffffffffff00) | *(uint8_t *)(v2 + 648), *(uint8_t *)(v2 + 672));
             if ((uint8_t)v1 != 0) {
@@ -29,7 +29,7 @@ uint64_t class_14627e0e0::vf122(struct s_140001440_32 *a2)
                 return v1;
             }
         }
-        return sub_14060d540(this);
+        return sub_14060d540(((struct class_1467149b0 *)(this)));
     }
     return v1;
 }

@@ -304,7 +304,7 @@ void sub_14254a0d0(struct s_14254a0d0_0 *a1)
     sub_14125d510(v1->f0x1790_64, v1->f0x17a8_64, 0);
     sub_1412f7050((void *)v1 + 6016);
     v1->f0x17e8_8 = v1->f0x17e8_8 | 1;
-    sub_140da1f40(*(uint64_u *)(*(uint64_u *)(*(uint64_u *)&g_14ab760a0 + 1088) + 1656), v4, 0);
+    ((int32_t (*)(FD_ANYARGS))sub_140da1f40)(*(uint64_u *)(*(uint64_u *)(*(uint64_u *)&g_14ab760a0 + 1088) + 1656), v4, 0);
     return;
 }
 

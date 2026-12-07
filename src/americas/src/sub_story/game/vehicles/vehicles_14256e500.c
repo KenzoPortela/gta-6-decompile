@@ -25,7 +25,7 @@ void sub_14256e500(uint64_t a1, struct s_14256e500_1 *a2)
                     sub_144d9c130(v6);
                 }
             continue_b6:
-                sub_144d9c130(v4, 40);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v4, 40);
                 v4 = v5;
             } while (v4 != NULL);
             v3 = a2->f0x8_32;

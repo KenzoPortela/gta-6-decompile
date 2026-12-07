@@ -12,7 +12,7 @@ int32_t class_1462b6890::vf7(void *a2, uint32_t a3)
     } else if (a3 != 432) {
         v1 = 2;
     } else {
-        memcpy(a2, (void *)this + 40, 432);
+        memcpy(a2, ((char *)((void *)this)) + 40, 432);
         v1 = 0;
     }
     return v1;

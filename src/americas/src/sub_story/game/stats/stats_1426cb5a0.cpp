@@ -14,7 +14,7 @@ struct class_14626a570 *class_14626a570::vf140()
         v1->f0x130_8 = this->f0x130_8;
         v1->f0x131_8 = this->f0x131_8;
         v1->f0x132_8 = this->f0x132_8;
-        sub_140872380(this, v1, 1);
+        sub_140872380(((struct class_14625cbb0 *)(this)), ((struct class_14625c0a0 *)(v1)), 1);
     }
     return v1;
 }

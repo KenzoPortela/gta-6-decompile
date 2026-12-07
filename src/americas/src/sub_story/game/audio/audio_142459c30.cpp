@@ -11,12 +11,12 @@ uint64_t class_1461d8910::vf4()
     void *v1;
     struct s_140128430_0 *v2;
 
-    v1 = (void *)this + 24;
-    sub_140004b40(v1);
+    v1 = ((char *)((void *)this)) + 24;
+    sub_140004b40(((struct s_140004b40_0 *)(v1)));
     v2 = (struct s_140128430_0 *)this->f0x10_64;
     if (v2 != NULL) {
         sub_140128430(v2);
         this->f0x10_64 = 0;
     }
-    return sub_144d9dab0(v1);
+    return ((uint64_t)(sub_144d9dab0(((struct s_140004b40_0 *)(v1)))));
 }

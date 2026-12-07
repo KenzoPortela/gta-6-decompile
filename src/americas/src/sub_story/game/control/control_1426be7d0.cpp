@@ -14,7 +14,7 @@ int32_t class_1462899c0::vf86(struct s_1400016d0_33 *a2)
     struct s_140074070_0 *v1;
     uint32_t v2, v3;
 
-    v1 = (struct s_140074070_0 *)sub_145245780(this);
+    v1 = (struct s_140074070_0 *)sub_145245780(((struct class_14626b050 *)(this)));
     if (v1 == NULL) {
         v2 = 24;
     } else if ((uint8_t)sub_144edcbf0(v1) == 0) {

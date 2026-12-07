@@ -15,7 +15,7 @@ int32_t class_14629c4d0::vf86(struct s_1400016d0_33 *a2)
 
     v1 = ((struct class_1467149b0 *)((struct class_1467149b0 *)this))->vf86(a2);
     if ((uint32_t)v1 <= 7) {
-        v2 = (struct s_144fe0120_0 *)sub_145245780(this);
+        v2 = (struct s_144fe0120_0 *)sub_145245780(((struct class_14626b050 *)(this)));
         if (v2 == NULL) {
             v1 = 333;
         } else {

@@ -11,14 +11,14 @@ int8_t class_146203620::vf10(int32_t a2, void *a3)
 
     if (a2 > -1837014590) {
         if (a2 == 2050104567) {
-            v1 = (void *)this + 116;
+            v1 = ((char *)((void *)this)) + 116;
         } else if (a2 == 505011462) {
-            v1 = (void *)this + 100;
+            v1 = ((char *)((void *)this)) + 100;
         } else {
             if (a2 != -1837014589) {
                 return 0;
             }
-            v1 = (void *)this + 32;
+            v1 = ((char *)((void *)this)) + 32;
         }
     } else {
         if (a2 == -1956066882) {
@@ -36,7 +36,7 @@ int8_t class_146203620::vf10(int32_t a2, void *a3)
         if (a2 != -1840875474) {
             return 0;
         }
-        v1 = (void *)this + 68;
+        v1 = ((char *)((void *)this)) + 68;
     }
     v2 = sub_144fc21d0(v1, 0);
     v3 = (uint32_t)v2;

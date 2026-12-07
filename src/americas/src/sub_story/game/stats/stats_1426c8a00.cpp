@@ -13,8 +13,8 @@ float class_14628bfd0::vf122(struct s_1400016d0_33 *a2)
     float v3;
     uint32_t v4;
 
-    v1 = sub_14060d540(this);
-    sub_1453388c0(this,   &v2);
+    v1 = sub_14060d540(((struct class_1467149b0 *)(this)));
+    ((uint64_t (*)(FD_ANYARGS))sub_1453388c0)(this,   &v2);
     v3 = as_f32((uint32_t)v2) * 20.0f;
     v4 = as_u32(v3);
     if (a2 == NULL) {

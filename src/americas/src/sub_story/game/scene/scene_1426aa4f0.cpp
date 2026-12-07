@@ -14,20 +14,20 @@ uint64_t class_1462b0740::vf5(float a2)
     uint64_t v3;
     struct s_1426aa4f0_32 *v4;
 
-    sub_140004b40(&g_14ab7f9a0);
+    sub_140004b40(((struct s_140004b40_0 *)(&g_14ab7f9a0)));
     v1 = this->f0x5c_32;
     if (v1 < 1) {
-        return sub_144d9dab0(&g_14ab7f9a0);
+        return ((uint64_t)(sub_144d9dab0(((struct s_140004b40_0 *)(&g_14ab7f9a0)))));
     }
-    v2 = (void *)this + 8;
+    v2 = ((char *)((void *)this)) + 8;
     v3 = 0;
     do {
-        v4 = *(ptr_u *)(v2 + ((uint32_t)*(uint16_u *)((void *)this + (v3 << 1) + 84) << 4) + 8);
+        v4 = ((struct s_140257190_3 *)(*(ptr_u *)(((char *)(v2)) + ((uint32_t)*(uint16_u *)(((char *)((void *)this)) + (v3 << 1) + 84) << 4) + 8)));
         if (v4 != NULL) {
             v4->f0x14_f32 = a2 + v4->f0x14_f32;
             v4->f0x18_f32 = a2;
         }
         v3 = v3 + 1;
     } while ((uint64_t)v1 != v3);
-    return sub_144d9dab0(&g_14ab7f9a0);
+    return ((uint64_t)(sub_144d9dab0(((struct s_140004b40_0 *)(&g_14ab7f9a0)))));
 }

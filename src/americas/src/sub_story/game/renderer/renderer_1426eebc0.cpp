@@ -18,7 +18,7 @@ void *class_14621ad00::vf59(void *a2)
         *(uint128_t *)a2 = v2;
         return a2;
     }
-    v3 = *(ptr_u *)&g_14abbe8c8;
+    v3 = ((struct s_140001440_34 *)(*(ptr_u *)&g_14abbe8c8));
     v4 = v1 & 0x1ffff;
     v5 = *(uint32_u *)(v3->f0x28_64 + ((uint64_t)v4 << 2));
     if ((~v5 & v3->f0x30_32) != 0 || (v5 & 0x7fe0000) != (v1 & 0xfffe0000)) {
@@ -31,9 +31,9 @@ void *class_14621ad00::vf59(void *a2)
             v7 = this->f0xe0_32;
             v8 = this->f0xe4_32;
             v9 = this->f0xe8_32;
-            v10 = v6 + v4 * v3->f0x8_32;
-            v11 = *(uint128_t *)(v10 + 112);
-            v12 = v_fmuladd32x4(v_shuffle32x4(v9, v9, 0, 0, 0, 0), *(uint128_u *)(v10 + 96), v_fmuladd32x4(v_shuffle32x4(v8, v8, 0, 0, 0, 0), *(uint128_u *)(v10 + 80), v_fmuladd32x4(v_shuffle32x4(v7, v7, 0, 0, 0, 0), *(uint128_u *)(v10 + 64), v11)));
+            v10 = ((char *)(v6)) + v4 * v3->f0x8_32;
+            v11 = *(uint128_t *)(((char *)(v10)) + 112);
+            v12 = v_fmuladd32x4(v_shuffle32x4(v9, v9, 0, 0, 0, 0), *(uint128_u *)(((char *)(v10)) + 96), v_fmuladd32x4(v_shuffle32x4(v8, v8, 0, 0, 0, 0), *(uint128_u *)(((char *)(v10)) + 80), v_fmuladd32x4(v_shuffle32x4(v7, v7, 0, 0, 0, 0), *(uint128_u *)(((char *)(v10)) + 64), v11)));
             v13 = rcpps(u128(0x4200000042000000, 0x4200000042000000));
             v14 = v_shuffle32x4(v12, v11, 0, 1, 2, 7);
             v15 = v_fround_rtz32x4(v_fmul32x4(v_fmuladd32x4(v_fmuladd32x4(v_fneg32x4(v13), u128(0x4200000042000000, 0x4200000042000000), u128(0x3f8000003f800000, 0x3f8000003f800000)), v13, v13), v14));

@@ -206,7 +206,7 @@ void sub_142675290(void *a1, float a2, float a3, float a4)
     sub_1426750d0(&g_1476d58d0, &local_6c, &local_70, local_74, v2, v4, v3, v5);
     v6 = local_70;
     v7 = local_6c;
-    sub_144e7a5d0(&g_1476d58d0, v7, v6,   &v8);
+    ((uint64_t (*)(FD_ANYARGS))sub_144e7a5d0)(&g_1476d58d0, v7, v6,   &v8);
     if (*(uint32_u *)&g_1476d58d4 <= v6 || *(uint32_u *)&g_1476d58d0 <= v7) {
         v9 = 0;
     } else {

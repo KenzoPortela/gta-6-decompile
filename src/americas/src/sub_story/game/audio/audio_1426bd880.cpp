@@ -6,5 +6,5 @@
 
 uint64_t class_14628aa10::vf95()
 {
-    return sub_140dbd6d0(this);
+    return sub_140dbd6d0(((struct class_1467149b0 *)(this)));
 }

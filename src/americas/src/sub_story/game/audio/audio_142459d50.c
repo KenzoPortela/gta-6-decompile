@@ -290,7 +290,7 @@ void sub_14245a1a0(struct s_14245a1a0_0 *a1, void *a2, struct s_14245a1a0_2 *a3,
                         }
                         sub_1453c8340(local_30, v11, v12, v10);
                         v13 = *(uint64_u *)local_30;
-                        sub_144fc2180(18, *(int8_t *)&local_30[15] < 0 ? (uint64_t)local_30 : (v13 != 0 ? v13 : (uint64_t)&g_14678d1bb),   &v14);
+                        ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(18, *(int8_t *)&local_30[15] < 0 ? (uint64_t)local_30 : (v13 != 0 ? v13 : (uint64_t)&g_14678d1bb),   &v14);
                         *(uint32_u *)a2 = v14;
                         sub_1403c9020(local_30);
                     }

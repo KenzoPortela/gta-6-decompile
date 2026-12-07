@@ -12,7 +12,7 @@ int8_t class_146294250::vf8()
     uint8_t v2;
     uint64_t v3;
 
-    v1 = (struct s_1426c4a60_32 *)sub_145245780(this);
+    v1 = (struct s_1426c4a60_32 *)sub_145245780(((struct class_14626b050 *)(this)));
     if (v1 == NULL) {
         v2 = 1;
     } else {

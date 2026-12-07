@@ -15,13 +15,13 @@ void sub_142670270(void)
     v1 = *(ptr_u *)&g_1476d5578;
     if (v1 != NULL) {
         sub_1421b9400(v1);
-        sub_144d9c130(v1, 56);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 56);
     }
     v2 = *(ptr_u *)&g_1476d5580;
     *(uint64_u *)&g_1476d5578 = 0;
     if (v2 != NULL) {
         sub_1421b9400(v2);
-        sub_144d9c130(v2, 56);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v2, 56);
     }
     *(uint64_u *)&g_1476d5580 = 0;
     return;

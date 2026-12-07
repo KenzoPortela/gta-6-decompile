@@ -12,7 +12,7 @@ void sub_1425f28c0(void)
     v1 = *(ptr_u *)&g_1492d7930;
     if (v1 != NULL) {
         sub_1425c93a0(v1);
-        sub_144d9c130(v1, 160);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 160);
         *(uint64_u *)&g_1492d7930 = 0;
     }
     return;

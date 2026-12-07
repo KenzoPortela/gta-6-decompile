@@ -74,7 +74,7 @@ uint64_t sub_1425d4320(struct s_1425d4320_0 *a1, void *a2, void *a3, void *a4, u
     *(uint32_u *)(v8 + 148) = v10;
     *(uint8_t *)(v8 + 157) = v9 & v5;
     a1->f0x4c_32 = v7 + 1;
-    return sub_1425d3e90(a1, __noarg);
+    return ((uint64_t (*)(FD_ANYARGS))sub_1425d3e90)(a1, __noarg);
 }
 
 uint64_t sub_1425d43e0(struct s_1425d43e0_0 *a1, void *a2, void *a3, void *a4, uint32_t a5, uint32_t a6, uint32_t a7, uint8_t a8)
@@ -111,7 +111,7 @@ uint64_t sub_1425d43e0(struct s_1425d43e0_0 *a1, void *a2, void *a3, void *a4, u
     *(uint32_u *)(v6 + 800) = v8;
     *(uint8_t *)(v6 + 808) = v7 & v3;
     a1->f0x2d0_32 = v5 + 1;
-    return sub_1425d3e90(a1, __noarg);
+    return ((uint64_t (*)(FD_ANYARGS))sub_1425d3e90)(a1, __noarg);
 }
 
 uint64_t sub_1425d4490(struct s_1425d4490_0 *a1, void *a2, void *a3, float a4, uint32_t a5, uint32_t a6, uint32_t a7, uint8_t a8)
@@ -148,7 +148,7 @@ uint64_t sub_1425d4490(struct s_1425d4490_0 *a1, void *a2, void *a3, float a4, u
     *(uint32_u *)(v6 + 1444) = v8;
     *(uint8_t *)(v6 + 1452) = v7 & v3;
     a1->f0x560_32 = v5 + 1;
-    return sub_1425d3e90(a1, __noarg);
+    return ((uint64_t (*)(FD_ANYARGS))sub_1425d3e90)(a1, __noarg);
 }
 
 void sub_1425d4540(struct s_1425d4270_0 *a1, void *a2, uint128_t a3, uint128_t a4, uint32_t a5)

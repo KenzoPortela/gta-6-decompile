@@ -38,7 +38,7 @@ uint64_t sub_14256e7d0(struct s_14256e7d0_0 *a1)
                 sub_144d9c130(v11);
             }
         continue_b6:
-            sub_144d9c130(v9, 40);
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v9, 40);
             v7 = v7 - 1;
             v9 = v10;
         } while (v9 != NULL);

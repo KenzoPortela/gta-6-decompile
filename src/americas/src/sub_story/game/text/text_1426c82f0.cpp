@@ -27,14 +27,14 @@ int32_t class_14628bfd0::vf7(void *a2, uint32_t a3)
         }
         *(v256_u *)&local_48[16] = v256(0, 0, 0, 0);
         *(v256_u *)local_48 = v256(0, 0, 0, 0);
-        v2 = (struct s_144ef3fe0_0 *)sub_145245780(this);
+        v2 = (struct s_144ef3fe0_0 *)sub_145245780(((struct class_14626b050 *)(this)));
         if (v2 != NULL) {
-            sub_1402a6520(v2, local_48, 2);
+            sub_1402a6520(v2, ((struct s_14007c4d0_32 *)(local_48)), 2);
         }
         v3 = this->f0x130_32;
         v4 = (uint64_t)v3 & 0x1ffff;
         if (v4 != 0x1ffff) {
-            v5 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v3 >> 17) & 0x1f) << 3));
+            v5 = ((struct s_140001440_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v3 >> 17) & 0x1f) << 3))));
             if (v5 != NULL) {
                 v6 = *(uint32_u *)(v5->f0x28_64 + (v4 << 2));
                 if (((v6 >> 17) & 0x3ff) == v3 >> 22) {
@@ -42,19 +42,19 @@ int32_t class_14628bfd0::vf7(void *a2, uint32_t a3)
                     if ((v6 & v7) == v7) {
                         v8 = (void *)v5->f0x0_64;
                         if (v8 != NULL) {
-                            v9 = v8 + (uint32_t)v4 * v5->f0x8_32;
-                            sub_1402a6520(v9, &local_48[16], 2);
+                            v9 = ((char *)(v8)) + (uint32_t)v4 * v5->f0x8_32;
+                            sub_1402a6520(((struct s_1400016d0_33 *)(v9)), ((struct s_14007c4d0_32 *)(&local_48[16])), 2);
                         }
                     }
                 }
             }
         }
-        v10 = (struct s_144ef3fe0_0 *)sub_145403e20(this);
+        v10 = (struct s_144ef3fe0_0 *)sub_145403e20(((struct class_14625ec90 *)(this)));
         if (v10 != NULL) {
-            sub_1402a6520(v10, &local_48[32], 2);
+            sub_1402a6520(v10, ((struct s_14007c4d0_32 *)(&local_48[32])), 2);
         }
         v11 = *(v256_u *)local_48;
-        *(v256_u *)(a2 + 16) = *(v256_u *)&local_48[16];
+        *(v256_u *)(((char *)(a2)) + 16) = *(v256_u *)&local_48[16];
         *(v256_u *)a2 = v11;
         v1 = 0;
     }

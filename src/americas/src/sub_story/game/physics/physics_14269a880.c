@@ -16,7 +16,7 @@ void sub_14269a880(struct s_14269a880_0 *a1)
     }
     v2 = a1->f0x8_64;
     if (v2 != 0) {
-        sub_144d9c130(v2, 4);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v2, 4);
     }
     sub_144fb0750(a1->f0x18_64); return;
 }

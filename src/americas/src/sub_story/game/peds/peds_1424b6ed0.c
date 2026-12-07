@@ -81,7 +81,7 @@ void sub_1424b6ed0(void)
     v18 = *(ptr_u *)&g_147612d88;
     if (v18 != NULL) {
         sub_14591efb0(v18);
-        sub_144d9c130(v18, 56);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v18, 56);
     }
     *(uint64_u *)&g_147612d88 = 0;
     return;

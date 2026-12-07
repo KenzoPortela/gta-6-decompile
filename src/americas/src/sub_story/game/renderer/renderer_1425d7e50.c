@@ -250,7 +250,7 @@ void sub_1425d8030(struct s_1425d8030_0 *a1)
     a1->f0xac_32 = 0;
     v51 = (v50 + 29) / 30 + (v49 + 29) / 30;
     if (a1->f0xa8_32 < v51) {
-        v52 = (struct s_1452718b0_0 *)sub_144d9c140(8, (uint64_t)v51 * 112, 48);
+        v52 = (struct s_1452718b0_0 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c140)(8, (uint64_t)v51 * 112, 48);
         v53 = a1->f0xac_32;
         if (v53 != 0) {
             memcpy(v52, a1->f0xb0_64, (uint64_t)v53 * 112);

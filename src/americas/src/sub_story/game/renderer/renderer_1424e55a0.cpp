@@ -44,13 +44,13 @@ void sub_1424e55a0(struct s_1424e55a0_0 *a1, float a2, float a3, float a4, uint3
         v15 = a1->f0xe4_32;
         if (v15 != -1) {
             v16 = (void *)a1->f0x28_64;
-            v17 = v16 + ((uint64_t)v15 << 2);
+            v17 = ((char *)(v16)) + ((uint64_t)v15 << 2);
             goto L_b5;
         }
     }
     v18 = (void *)a1->f0x28_64;
-    v17 = v18 + ((uint64_t)a1->f0xe8_32 << 2);
-    v16 = v18 + ((uint64_t)(a1->f0xd4_32 - 1) << 2);
+    v17 = ((char *)(v18)) + ((uint64_t)a1->f0xe8_32 << 2);
+    v16 = ((char *)(v18)) + ((uint64_t)(a1->f0xd4_32 - 1) << 2);
 L_b5:
     v19 = f32_fma(-v11, v14, v12);
     v20 = *(float_u *)v17;
@@ -86,7 +86,7 @@ L_b5:
 L_b19:
     v30 = f32_fma(v27, v21 - v20, v20) * v8;
     a1->f0x84_f32 = v30;
-    v31 = *(uint32_u *)((void *)a1 + ((uint64_t)(v30 >= 0.0f) << 2) + 228);
+    v31 = *(uint32_u *)(((char *)((void *)a1)) + ((uint64_t)(v30 >= 0.0f) << 2) + 228);
     a1->f0xc4_32 = v31;
     a1->f0xcc_32 = v31;
     a1->f0x60_32 = 0x3f800000;

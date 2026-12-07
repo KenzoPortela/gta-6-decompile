@@ -9,7 +9,7 @@ struct s_14256dd50_16 *sub_14256dd50(void)
 {
     struct s_14256dd50_16 *v1;
 
-    v1 = (struct s_14256dd50_16 *)sub_144d9c160(32, 4);
+    v1 = (struct s_14256dd50_16 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(32, 4);
     if (v1 != NULL) {
         v1->f0x0_64 = 0xffffffffffffffff;
         if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {

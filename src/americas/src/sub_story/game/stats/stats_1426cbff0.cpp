@@ -19,7 +19,7 @@ int32_t class_14625f200::vf55()
     uint128_t local_38;
     uint128_t local_28;
 
-    v1 = (struct s_1426cbff0_33 *)sub_145245780(this);
+    v1 = (struct s_1426cbff0_33 *)sub_145245780(((struct class_14626b050 *)(this)));
     if (v1 == NULL || (~v1->f0xa4_32 & 0x7ffe) == 0) {
         if (this->f0x131_8 != 1) {
             return 2;
@@ -37,10 +37,10 @@ int32_t class_14625f200::vf55()
         sub_1455db994();
     }
     local_4c = 32;
-    local_38 = *(uint128_t *)((void *)v1 + 112);
+    local_38 = *(uint128_t *)(((char *)((void *)v1)) + 112);
     sub_144dc3790(&local_38, &local_28);
     local_48 = local_28;
-    if (sub_145438460(&local_48, &local_4c) == 0) {
+    if (sub_145438460(&local_48, ((uint64_t)(&local_4c))) == 0) {
         return 97;
     }
     if (this->f0x131_8 != 1) {

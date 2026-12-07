@@ -14,7 +14,7 @@ struct s_141ba6220_0 *sub_1424a54c0(void)
     uint32_t local_18;
     uint32_t local_14;
 
-    v1 = (struct s_141ba6220_0 *)sub_144d9c160(120, 8);
+    v1 = (struct s_141ba6220_0 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(120, 8);
     if (v1 == NULL) {
         return v1;
     }

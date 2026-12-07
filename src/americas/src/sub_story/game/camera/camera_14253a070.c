@@ -90,7 +90,7 @@ int32_t sub_14253a100(uint32_t a1, struct s_1452fbe00_1 *a2, uint64_t a3, void *
     *(uint32_u *)&local_a8[28] = v4;
     *(uint64_u *)&local_a8[32] = v8;
     *(uint32_u *)&local_a8[40] = v9;
-    sub_14522d530(local_a8, local_e0, (uint8_t)v9);
+    ((void (*)(FD_ANYARGS))sub_14522d530)(local_a8, local_e0, (uint8_t)v9);
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();
         if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {

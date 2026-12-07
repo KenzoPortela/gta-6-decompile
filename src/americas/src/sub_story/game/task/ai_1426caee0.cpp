@@ -27,7 +27,7 @@ int32_t class_146261d80::vf8()
     if ((uint8_t)v1 != 0) {
         return v2;
     }
-    v3 = (struct s_1426caee0_32 *)sub_145245780(this);
+    v3 = (struct s_1426caee0_32 *)sub_145245780(((struct class_14626b050 *)(this)));
     if (v3 == NULL) {
         return v2;
     }

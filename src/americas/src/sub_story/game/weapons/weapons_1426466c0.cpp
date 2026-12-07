@@ -10,10 +10,10 @@ struct class_146659800 *sub_1426466c0(void)
 {
     struct class_146659800 *v1;
 
-    v1 = (struct class_146659800 *)sub_144d9c160(336, 16);
+    v1 = (struct class_146659800 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(336, 16);
     if (v1 != NULL) {
         ((struct class_1466597d0 *)((struct class_1466597d0 *)v1))->ctor();
-        v1->vt = (void *)&g_146659800;
+        v1->vt = ((struct class_146659800_vtbl *)((void *)&g_146659800));
     }
     return v1;
 }

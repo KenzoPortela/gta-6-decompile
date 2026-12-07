@@ -70,7 +70,7 @@ void class_146209258::sub_14269a0d0()
         v3 = 0;
     } else {
         v4 = (uint64_t)v2 << 4;
-        __chkstk(0);
+        ((void (*)(FD_ANYARGS))__chkstk)(0);
         v3 = (uint64_t)local_98 - v4;
     }
     v5 = this->f0x48_64;
@@ -80,7 +80,7 @@ void class_146209258::sub_14269a0d0()
         v7 = 0;
         v8 = 0;
     } else {
-        v9 = *(ptr_u *)v5;
+        v9 = ((struct s_140007c20_0 *)(*(ptr_u *)v5));
         v10 = (uint64_t)v6 << 3;
         *(uint64_u *)&local_98[16] = v5;
         v7 = 0;
@@ -106,8 +106,8 @@ void class_146209258::sub_14269a0d0()
                         v1 = *(uint64_u *)&local_98[32];
                     } else {
                         v16 = *(uint32_u *)(*(uint64_u *)(v14->f0x8_64 + 32) + 20);
-                        *(uint128_t *)local_98 = *(uint128_t *)((void *)v14 + 128);
-                        v17 = sub_14268d320(v16, local_98, *(uint64_u *)&local_98[24]);
+                        *(uint128_t *)local_98 = *(uint128_t *)(((char *)((void *)v14)) + 128);
+                        v17 = sub_14268d320(v16, local_98, ((void *)(*(uint64_u *)&local_98[24])));
                         v18 = v3 + ((uint64_t)v8 << 4);
                         *(ptr_u *)v18 = v9;
                         *(uint32_u *)(v18 + 8) = v17;
@@ -118,7 +118,7 @@ void class_146209258::sub_14269a0d0()
                     v1 = *(uint64_u *)&local_98[32];
                 }
             }
-            v9 = *(ptr_u *)(*(uint64_u *)&local_98[16] + v11);
+            v9 = ((struct s_140007c20_0 *)(*(ptr_u *)(*(uint64_u *)&local_98[16] + v11)));
             if (v9 == NULL) {
                 v7 = *(uint32_u *)&local_98[40];
                 break;
@@ -393,7 +393,7 @@ void class_146209258::sub_14269a0d0()
                         }
                         *(uint64_u *)v72 = v70;
                     } else {
-                        sub_140301860(v25, v67, v68 + 32);
+                        sub_140301860(((void *)(v25)), ((void *)(v67)), ((void *)(v68 + 32)));
                         *(uint64_u *)v25 = v70;
                         v72 = v25;
                     }
@@ -409,7 +409,7 @@ void class_146209258::sub_14269a0d0()
     }
     do {
     L_b98:
-        v75 = *(ptr_u *)v3;
+        v75 = ((struct s_140007c20_0 *)(*(ptr_u *)v3));
         v76 = v75->f0x518_8;
         if ((v76 & 1) == 0) {
             v75->f0x518_8 = v76 | 1;

@@ -25,7 +25,7 @@ int32_t sub_14249eba0(void)
                     sub_144d9c130(v6);
                 }
             continue_b6:
-                sub_144d9c130(v4, 56);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v4, 56);
                 v4 = v5;
             } while (v4 != NULL);
             v3 = *(uint32_u *)&g_14763a9c0;

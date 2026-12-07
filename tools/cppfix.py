@@ -160,6 +160,13 @@ def offsets(lines):
     return out
 
 
+DOUBLE_CAST_RE = re.compile(r"\(\(\(([\w ]+?) \(\*\)\(FD_ANYARGS\)\)([\w ]+?)\) \(\*\)\(FD_ANYARGS\)\)")
+
+
+def undouble(text):
+    return DOUBLE_CAST_RE.sub(lambda m: f"(({m.group(2)} (*)(FD_ANYARGS))", text)
+
+
 def repair(path, src_root, rounds=40, cpp=True):
     with open(path) as f:
         text = f.read()
@@ -378,6 +385,7 @@ def repair(path, src_root, rounds=40, cpp=True):
                 dm = re.search(rf"^(?![ #])([^\n;]*\b{n}\([^\n;]*\))\n\{{", text, re.M) if cpp else None
                 protos.append(f'extern "C" {dm.group(1)};\n' if dm else f"uint64_t {n}(FD_ANYARGS);\n")
             text = text[:cut] + "".join(protos) + text[cut:]
+        text = undouble(text)
         with open(path, "w") as f:
             f.write(text)
     return False, rounds

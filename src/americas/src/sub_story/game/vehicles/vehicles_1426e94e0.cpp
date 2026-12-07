@@ -16,8 +16,8 @@ struct class_146213390 *class_146213390::vf1()
     v1 = (struct class_146213390 *)sub_140871a00();
     if (v1 != NULL) {
         v2 = this->f0xa0_32;
-        local_18 = *(uint128_t *)((void *)this + 192);
-        local_28 = *(uint128_t *)((void *)this + 176);
+        local_18 = *(uint128_t *)(((char *)((void *)this)) + 192);
+        local_28 = *(uint128_t *)(((char *)((void *)this)) + 176);
         local_2c = this->f0xa4_32;
         ((struct class_146213390 *)(v1))->ctor(&local_2c, &local_28, &local_18, v2);
     }
