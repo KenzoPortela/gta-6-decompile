@@ -19,6 +19,10 @@ NOTE_RE = re.compile(r"note: '(\w+)' declared here")
 VOID_RE = re.compile(r"incompatible type 'void'|returning 'void'|void value not ignored|initializing .* with an expression of incompatible type 'void'|operand of type 'void'")
 RESULT_RE = re.compile(r"returning '([^']+)'(?: \(aka '[^']+'\))? from a function with incompatible result type '([^']+)'|initializing '([^']+)'(?: \(aka '[^']+'\))? with an expression of incompatible type '([^']+)'|assigning to '([^']+)'(?: \(aka '[^']+'\))? from incompatible type '([^']+)'")
 SCALAR_RE = re.compile(r"^(?:u?int(?:8|16|32|64)_t|uint128_t|float|double|v256_t|struct \w+ \*|void \*|u?int(?:8|16|32|64)_t \*)$")
+PASS_RE = re.compile(r"passing '([^']+)'.*? to parameter of incompatible type '([^']+)'")
+NOT_VIABLE_RE = re.compile(r"no known conversion from '([^']+)'.*? to '([^']+)'.*? for (\d+)(?:st|nd|rd|th) argument")
+CONVERT = {"v128_t": "as_v128", "uint128_t": "fd_bits128", "float": "low_f32", "double": "low_f64",
+           "uint64_t": "low_u64", "uint32_t": "low_u32"}
 ARGS_RE = re.compile(r"too (?:many|few) arguments to function call")
 
 MEMBER_DEF_RE = re.compile(r"\b([A-Za-z_]\w*)::([A-Za-z_]\w*)\s*\(")
@@ -120,6 +124,7 @@ def score_tu(path, addrs, flags):
             break
         new = False
         header_err = None
+        touched = set()
         for m in ERR_RE.finditer(err):
             fpath, ln, msg = m.group(1), int(m.group(2)) - 1, m.group(3)
             if not fpath.endswith((tag + ".c", tag + ".cpp")):
@@ -128,7 +133,12 @@ def score_tu(path, addrs, flags):
             owner = next((name for name, (s, e) in spans.items() if s <= ln < e), None)
             if owner is None or owner in failed:
                 continue
-            if fix_line(lines, ln, msg, err_snippet(err, m, None), _w["rets"], is_cpp(path)):
+            if ln in touched:
+                new = True
+                continue
+            col = int(re.match(r"^.*?:\d+:(\d+): error:", m.group(0)).group(1))
+            if fix_line(lines, ln, msg, err_snippet(err, m, None), _w["rets"], is_cpp(path), col):
+                touched.add(ln)
                 changed = True
                 new = True
                 continue
@@ -203,8 +213,63 @@ def drop_args(line, name, keep):
     return line[: cuts[keep - 1]] + line[i:]
 
 
-def fix_line(lines, ln, msg, snippet, rets, cpp=False):
+def arg_end(line, start):
+    depth = 0
+    i = start
+    while i < len(line):
+        c = line[i]
+        if c in "([{":
+            depth += 1
+        elif c in ")]}":
+            if depth == 0:
+                return i
+            depth -= 1
+        elif c == "," and depth == 0:
+            return i
+        i += 1
+    return None
+
+
+def nth_arg(line, start, n):
+    i = line.find("(", start)
+    if i < 0:
+        return None
+    pos = i + 1
+    for _ in range(n - 1):
+        end = arg_end(line, pos)
+        if end is None or line[end] != ",":
+            return None
+        pos = end + 1
+    while pos < len(line) and line[pos] == " ":
+        pos += 1
+    return pos
+
+
+def wrap_arg(lines, ln, start, want, got):
+    conv = CONVERT.get(want.strip())
+    if "[" in got or "*" in got:
+        return False
     line = lines[ln]
+    if conv is None or start is None or start >= len(line):
+        return False
+    end = arg_end(line, start)
+    if end is None or end <= start:
+        return False
+    arg = line[start:end]
+    if arg.startswith(conv + "("):
+        return False
+    lines[ln] = line[:start] + conv + "(" + arg + ")" + line[end:]
+    return True
+
+
+def fix_line(lines, ln, msg, snippet, rets, cpp=False, col=None):
+    line = lines[ln]
+    m = PASS_RE.search(msg)
+    if m and col is not None:
+        return wrap_arg(lines, ln, col - 1, m.group(2), m.group(1))
+    m = NOT_VIABLE_RE.search(snippet) if msg.startswith("no matching function") else None
+    if m and col is not None:
+        return wrap_arg(lines, ln, nth_arg(line, col - 1, int(m.group(3))), m.group(2), m.group(1))
     names = []
     ret = None
     if ARGS_RE.search(msg):
@@ -260,7 +325,7 @@ def main():
     for f in funcs.values():
         head = re.sub(r"/\*.*?\*/", "", f["sig"]).split("(", 1)[0]
         r = head.rsplit(f["c_name"], 1)[0].strip()
-        rets[f["c_name"]] = re.sub(r"\s+", " ", r) or "uint64_t"
+        rets[f["c_name"]] = re.sub(r"\s+", " ", r.replace("__vectorcall", "")).strip() or "uint64_t"
     del funcs
     tus = []
     with open(os.path.join(SRC, "srctree.tsv") if os.environ.get("FD_SRC") else os.path.join(pipeline.ROOT, "build", "srctree.tsv")) as f:

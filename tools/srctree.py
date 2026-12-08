@@ -69,7 +69,7 @@ def cast_calls(body, overrides, me):
     for name, decl in overrides.items():
         if name == me:
             continue
-        ret = decl.split("(", 1)[0].rsplit(name, 1)[0].strip() or "uint64_t"
+        ret = decl.split("(", 1)[0].rsplit(name, 1)[0].replace("__vectorcall", "").strip() or "uint64_t"
         body = re.sub(r"(?<![\w.>&])" + re.escape(name) + r"\s*\(", f"(({ret} (*)()){name})(", body)
     return body
 

@@ -7,6 +7,12 @@ REL_NAMES = {0x1: "ADDR64", 0x2: "ADDR32", 0x3: "ADDR32NB", 0x4: "REL32", 0x5: "
 
 
 MEMBER_RE = re.compile(r"^\?([A-Za-z_]\w*)@([A-Za-z_]\w*)@@")
+VECTORCALL_RE = re.compile(r"^([A-Za-z_]\w*)@@\d+$")
+
+
+def plain_name(sym):
+    m = VECTORCALL_RE.match(sym)
+    return m.group(1) if m else sym
 
 
 def member_key(sym, name):
@@ -60,6 +66,8 @@ class Coff:
         cands = [s for s in self.symbols if s and s["name"] == name and s["sec"] > 0 and (s["type"] >> 4) == 2]
         if not cands:
             cands = [s for s in self.symbols if s and s["name"] == name and s["sec"] > 0]
+        if not cands:
+            cands = [s for s in self.symbols if s and s["sec"] > 0 and (s["type"] >> 4) == 2 and plain_name(s["name"]) == name]
         if not cands:
             cands = [s for s in self.symbols if s and s["sec"] > 0 and s["name"].startswith("?") and member_key(s["name"], name)]
         if not cands:

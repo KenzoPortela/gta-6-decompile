@@ -59,7 +59,14 @@ def split_args(text, start):
 _LANG = {"cpp": True}
 
 
-def wrap(text, a, b, to):
+VEC_CONVERT = {"v128_t": "as_v128", "float": "low_f32", "double": "low_f64"}
+
+
+def wrap(text, a, b, to, got=""):
+    conv = VEC_CONVERT.get(to.strip())
+    if conv and "*" not in got and (conv == "as_v128" or "v128" in got or text.startswith("as_v128(", a)):
+        if not text.startswith(conv + "(", a):
+            return (a, b, conv + "(", ")")
     if text.startswith(f"(({to})(", a) and _LANG["cpp"]:
         return (a, b, "FD_ANY(", ")")
     return (a, b, f"(({to})(", "))")
@@ -368,7 +375,7 @@ def repair(path, src_root, rounds=40, cpp=True):
                         try:
                             with open(note.group("file")) as hf:
                                 decl = hf.read().split("\n")[int(note.group("line")) - 1]
-                            head = decl.split(name + "(", 1)[0].replace('extern "C"', "").strip()
+                            head = decl.split(name + "(", 1)[0].replace('extern "C"', "").replace("__vectorcall", "").strip()
                             if head:
                                 ret = head
                         except (OSError, IndexError):
@@ -386,7 +393,8 @@ def repair(path, src_root, rounds=40, cpp=True):
                         a, b = args[idx]
                         while a < b and text[a] == " ":
                             a += 1
-                        edits.append(wrap(text, a, b, to))
+                        got = re.search(r"no known conversion from '([^']+)'", note.group("msg"))
+                        edits.append(wrap(text, a, b, to, got.group(1) if got else ""))
                     break
                 continue
             m = re.match(r"use of undeclared identifier '([A-Za-z_]\w*)'", msg)

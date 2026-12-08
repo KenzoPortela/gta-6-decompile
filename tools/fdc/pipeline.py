@@ -134,6 +134,7 @@ def compiled_resolver(res, obj):
     def resolve(name, sym, addend, op=""):
         if name.startswith(("__real@", "__xmm@", "__ymm@")):
             return "C:" + name.split("@", 1)[1].lower()
+        name = coff.plain_name(name)
         a = res.name2addr.get(name)
         if a is None and name.startswith("?"):
             mm = coff.MEMBER_RE.match(name)
