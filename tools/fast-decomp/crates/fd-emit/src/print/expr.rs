@@ -2020,6 +2020,17 @@ impl Printer<'_> {
         }
     }
 
+    /// A direct call of a function of the program, declared from its own signature: a whole
+    /// vector register parameter or result of it is a `v128_t`.
+    pub(crate) fn vector_callee(&self, effect: &Effect) -> bool {
+        let names = self.input.names;
+        effect.direct.is_some_and(|va| {
+            let va = names.forwards_to(va).unwrap_or(va);
+            names.import_name(va).is_none()
+        }) && names.import_at(effect.va).is_none()
+            && effect.vcall.is_none()
+    }
+
     fn untyped_callee(&self, effect: &Effect) -> bool {
         let names = self.input.names;
         if effect.direct.is_some() || names.import_at(effect.va).is_some() {
@@ -2156,6 +2167,20 @@ impl Printer<'_> {
                 self.expr(arg.value, Want::F, Ctx::NONE);
                 continue;
             }
+            // A float in the low lane passes as a float: the callee may declare one.
+            let low_float = matches!(ast.expr(arg.value), Expr::Op { op: Op::ZExt, args, .. }
+                if ast.ty(args[0]).bits() <= 64 && self.repr(args[0]) == Repr::F);
+            let vector = arg.reg != NO_REG
+                && self.input.abi.vec_args.contains(&arg.reg)
+                && ast.ty(arg.value).bits() == 128
+                && !low_float
+                && self.vector_callee(effect);
+            if vector {
+                self.out.push_str("as_v128(");
+                self.expr(arg.value, Want::Int, Ctx::NONE);
+                self.out.push(')');
+                continue;
+            }
             // A zero extension needs no cast: the operand's exact value is the same (a `double`
             // in the low lane of a vector register is passed as a `double`).
             match ast.expr(arg.value) {
@@ -2163,14 +2188,6 @@ impl Printer<'_> {
                     if sub.lane().is_scalar() && ast.ty(args[0]).bits() <= 64 =>
                 {
                     let float = self.repr(args[0]) == Repr::F && ast.ty(arg.value).bits() == 128;
-                    if float && effect.direct.is_some() && !self.untyped_callee(effect) {
-                        // A typed callee reads the whole vector register: its parameter is
-                        // `uint128_t`, which takes the float's bits.
-                        self.out.push_str("as_u128(");
-                        self.expr(args[0], Want::F, Ctx::NONE);
-                        self.out.push(')');
-                        continue;
-                    }
                     self.expr(args[0], if float { Want::Arg } else { Want::Z }, Ctx::NONE)
                 }
                 _ if self.is_pointer_offset(arg.value) => self.pointer_offset(arg.value, Ctx::NONE),

@@ -144,11 +144,12 @@ FD_INLINE double as_f64(uint64_t bits) { double f; __builtin_memcpy(&f, &bits, 8
 FD_INLINE uint32_t as_u32(float f) { uint32_t bits; __builtin_memcpy(&bits, &f, 4); return bits; }
 FD_INLINE uint64_t as_u64(double f) { uint64_t bits; __builtin_memcpy(&bits, &f, 8); return bits; }
 #define as_u128(x) _Generic((x), float: (uint128_t)as_u32((float)(x)), double: (uint128_t)as_u64((double)(x)), default: (uint128_t)(x))
-#define as_v128(x) ((v128_t)(uint128_t)(x))
-#define low_u32(x) _Generic((x), float: as_u32((float)(x)), double: (uint32_t)as_u64((double)(x)), default: (uint32_t)(x))
-#define low_u64(x) _Generic((x), float: (uint64_t)as_u32((float)(x)), double: as_u64((double)(x)), default: (uint64_t)(x))
-#define low_f32(x) _Generic((x), float: (float)(x), default: as_f32(low_u32(x)))
-#define low_f64(x) _Generic((x), double: (double)(x), default: as_f64(low_u64(x)))
+#define fd_bits128(x) ({ __typeof__(x) fd_b_ = (x); uint128_t fd_r_ = 0; __builtin_memcpy(&fd_r_, &fd_b_, sizeof(fd_b_) < 16 ? sizeof(fd_b_) : 16); fd_r_; })
+#define as_v128(x) ((v128_t)fd_bits128(x))
+#define low_u32(x) ((uint32_t)fd_bits128(x))
+#define low_u64(x) ((uint64_t)fd_bits128(x))
+#define low_f32(x) as_f32(low_u32(x))
+#define low_f64(x) as_f64(low_u64(x))
 
 /* ---- widths without a C type ---- */
 

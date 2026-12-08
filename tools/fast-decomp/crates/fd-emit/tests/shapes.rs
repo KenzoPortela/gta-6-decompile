@@ -525,8 +525,10 @@ b0:
   return [r0=v12, v0=v8]
 }"#,
         r#"// 0x1d00 sub_1d00
-__regs_t sub_1d00(uint128_t v0_, uint128_t v1_)
+__regs_t __vectorcall sub_1d00(v128_t v0__v, v128_t v1__v)
 {
+    uint128_t v0_ = (uint128_t)v0__v;
+    uint128_t v1_ = (uint128_t)v1__v;
     uint128_t v1, v2;
 
     v1 = v_shuffle32x4(v_add32x4(v0_, v1_), v0_, 3, 2, 1, -1);

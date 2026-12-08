@@ -534,6 +534,24 @@ impl Printer<'_> {
         if !self.out.ends_with('*') {
             self.out.push(' ');
         }
+        // A vector register parameter the body reads whole: passed in its register, as
+        // `__vectorcall` passes vectors, and read into an integer of the same bits.
+        let vector_param = |var: VarId| {
+            let data = &ast.vars[var];
+            matches!(data.kind, VarKind::Input(reg) if abi.vec_args.contains(&reg))
+                && data.ty.bits() == 128
+                && data.class == VarClass::Unsigned
+        };
+        let mut vector_params: Vec<VarId> = Vec::new();
+        let signature_vars: Vec<VarId> = match self.facts.params {
+            Some(params) => (0..params.len())
+                .filter_map(|index| ast.inputs.iter().copied().find(|&var| ast.vars[var].param == Some(index as u32)))
+                .collect(),
+            None => ast.inputs.iter().copied().filter(|&var| self.s.number[var.index()] != 0).collect(),
+        };
+        if !self.facts.variadic && signature_vars.iter().any(|&var| vector_param(var)) {
+            self.out.push_str("__vectorcall ");
+        }
         self.function_name();
         self.out.push('(');
         let mut any = false;
@@ -548,6 +566,12 @@ impl Printer<'_> {
                         ast.inputs.iter().copied().find(|&var| ast.vars[var].param == Some(index as u32));
                     let object = ast.frame.iter().find(|object| object.param == Some(index as u32)).copied();
                     match (input, object, param.loc) {
+                        (Some(var), _, _) if !self.facts.variadic && vector_param(var) => {
+                            self.out.push_str("v128_t ");
+                            self.var_name(var);
+                            self.out.push_str("_v");
+                            vector_params.push(var);
+                        }
                         (Some(var), _, _) => {
                             self.var_type(&ast.vars[var]);
                             self.var_name(var);
@@ -592,8 +616,15 @@ impl Printer<'_> {
                     if core::mem::replace(&mut any, true) {
                         self.out.push_str(", ");
                     }
-                    self.var_type(&ast.vars[var]);
-                    self.var_name(var);
+                    if !self.facts.variadic && vector_param(var) {
+                        self.out.push_str("v128_t ");
+                        self.var_name(var);
+                        self.out.push_str("_v");
+                        vector_params.push(var);
+                    } else {
+                        self.var_type(&ast.vars[var]);
+                        self.var_name(var);
+                    }
                     if reg.index() < RegSet::CAPACITY {
                         in_signature.insert(reg);
                     }
@@ -610,8 +641,17 @@ impl Printer<'_> {
         }
         self.out.push_str(")\n{\n");
 
-        // Registers read at entry that are no parameter.
         let mut declared = false;
+        for &var in &vector_params {
+            self.out.push_str(INDENT);
+            self.out.push_str("uint128_t ");
+            self.var_name(var);
+            self.out.push_str(" = (uint128_t)");
+            self.var_name(var);
+            self.out.push_str("_v;\n");
+            declared = true;
+        }
+        // Registers read at entry that are no parameter.
         for &var in &ast.inputs {
             let data = ast.vars[var];
             let VarKind::Input(reg) = data.kind else { continue };

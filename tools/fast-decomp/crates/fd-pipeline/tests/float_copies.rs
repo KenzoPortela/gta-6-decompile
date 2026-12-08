@@ -23,12 +23,15 @@ fn a_call_result_read_in_its_low_lane_keeps_its_bits() {
 }
 
 #[test]
-fn a_float_passed_in_a_whole_vector_register_keeps_its_bits() {
+fn a_whole_vector_register_parameter_is_passed_as_a_vector() {
     let path = concat!(env!("CARGO_MANIFEST_DIR"), "/tests/fixtures/lane_args.dll");
     let session = fd_pipeline::open(path, &Options { jobs: 2, ..Options::default() }).expect("open");
     let mut sink = MemorySink::default();
     session.run(&RunOptions::default(), &mut sink).expect("run");
     let id = session.select(Selector::Name("check")).expect("check");
     let text = sink.text(id).expect("a text").to_string();
-    assert!(text.contains("as_u128("), "{text}");
+    assert!(text.contains("keep(a1, "), "{text}");
+    let id = session.select(Selector::Name("keep")).expect("keep");
+    let text = sink.text(id).expect("a text").to_string();
+    assert!(text.contains("__vectorcall keep(") && text.contains("v128_t a2_v"), "{text}");
 }
