@@ -85,6 +85,8 @@ def tokens_compiled(code, relocs, resolve_reloc):
         if hit is not None:
             k, (typ, name, sym) = hit
             addend = struct.unpack_from("<i", code, k)[0] if k + 4 <= len(code) else 0
+            if typ == 4:
+                addend += ins.address + ins.size - (k + 4)
             if typ == 4 or 5 <= typ <= 9:
                 masked[k:k + 4] = b"\0\0\0\0"
                 target = resolve_reloc(name, sym, addend, op)
