@@ -21,3 +21,14 @@ fn a_call_result_read_in_its_low_lane_keeps_its_bits() {
     let text = sink.text(id).expect("a text").to_string();
     assert!(text.contains("low_f32(lanescale("), "{text}");
 }
+
+#[test]
+fn a_float_passed_in_a_whole_vector_register_keeps_its_bits() {
+    let path = concat!(env!("CARGO_MANIFEST_DIR"), "/tests/fixtures/lane_args.dll");
+    let session = fd_pipeline::open(path, &Options { jobs: 2, ..Options::default() }).expect("open");
+    let mut sink = MemorySink::default();
+    session.run(&RunOptions::default(), &mut sink).expect("run");
+    let id = session.select(Selector::Name("check")).expect("check");
+    let text = sink.text(id).expect("a text").to_string();
+    assert!(text.contains("as_u128("), "{text}");
+}

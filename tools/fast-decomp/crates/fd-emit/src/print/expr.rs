@@ -2163,6 +2163,14 @@ impl Printer<'_> {
                     if sub.lane().is_scalar() && ast.ty(args[0]).bits() <= 64 =>
                 {
                     let float = self.repr(args[0]) == Repr::F && ast.ty(arg.value).bits() == 128;
+                    if float && effect.direct.is_some() && !self.untyped_callee(effect) {
+                        // A typed callee reads the whole vector register: its parameter is
+                        // `uint128_t`, which takes the float's bits.
+                        self.out.push_str("as_u128(");
+                        self.expr(args[0], Want::F, Ctx::NONE);
+                        self.out.push(')');
+                        continue;
+                    }
                     self.expr(args[0], if float { Want::Arg } else { Want::Z }, Ctx::NONE)
                 }
                 _ if self.is_pointer_offset(arg.value) => self.pointer_offset(arg.value, Ctx::NONE),
