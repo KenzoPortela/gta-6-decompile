@@ -25,7 +25,8 @@
 
 typedef unsigned __int128 uint128_t;
 typedef __int128 int128_t;
-typedef uint128_t v128_t;
+typedef uint64_t v128_t __attribute__((vector_size(16)));
+typedef uint64_t v128_u __attribute__((vector_size(16), aligned(1)));
 typedef uint64_t v256_t __attribute__((vector_size(32)));
 typedef uint64_t v512_t __attribute__((vector_size(64)));
 typedef uint64_t v256_u __attribute__((vector_size(32), aligned(1)));
@@ -139,6 +140,7 @@ FD_INLINE double as_f64(uint64_t bits) { double f; __builtin_memcpy(&f, &bits, 8
 FD_INLINE uint32_t as_u32(float f) { uint32_t bits; __builtin_memcpy(&bits, &f, 4); return bits; }
 FD_INLINE uint64_t as_u64(double f) { uint64_t bits; __builtin_memcpy(&bits, &f, 8); return bits; }
 #define as_u128(x) _Generic((x), float: (uint128_t)as_u32((float)(x)), double: (uint128_t)as_u64((double)(x)), default: (uint128_t)(x))
+#define as_v128(x) ((v128_t)(uint128_t)(x))
 
 /* ---- widths without a C type ---- */
 

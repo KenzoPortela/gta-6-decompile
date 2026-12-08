@@ -1198,6 +1198,20 @@ impl Printer<'_> {
             self.pointer(addr);
             self.out.push_str(" = ");
             self.pointer_value(value);
+        } else if bits == 128 {
+            self.vector_deref(addr);
+            self.out.push_str(" = ");
+            if let Some(source) = self.vector_load(value) {
+                self.vector_deref(source);
+            } else if let crate::ast::Expr::Const(imm) = self.ast.expr(value) {
+                self.out.push_str("(v128_t){ ");
+                text::hex(self.out, imm);
+                self.out.push_str(", 0 }");
+            } else {
+                self.out.push_str("as_v128(");
+                self.expr(value, Want::Int, Ctx::NONE);
+                self.out.push(')');
+            }
         } else {
             self.load(addr, bits, Want::Z, Ctx::NONE);
             self.out.push_str(" = ");

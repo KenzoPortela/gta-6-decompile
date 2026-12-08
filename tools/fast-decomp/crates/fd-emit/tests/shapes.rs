@@ -2224,7 +2224,7 @@ uint64_t sub_1660(uint64_t r1)
     uint64_t v1;
 
     v1 = r1 + 16;
-    *(uint128_u *)v1 = *(uint128_t *)r1;
+    *(v128_u *)v1 = *(v128_t *)r1;
     *(v256_t *)v1 = *(v256_u *)r1;
     return /*r0*/ 0;
 }
@@ -2251,7 +2251,37 @@ uint64_t sub_1670(uint64_t r1)
     uint128_t v1;
 
     v1 = *(uint32_u *)r1;
-    *(uint128_t *)r1 = v_shuffle32x4(v1, v1, 0, 0, 0, 0);
+    *(v128_t *)r1 = as_v128(v_shuffle32x4(v1, v1, 0, 0, 0, 0));
+    return /*r0*/ 0;
+}
+"#,
+    );
+}
+
+#[test]
+fn a_held_128_bit_value_moves_through_a_vector_type() {
+    check(
+        r#"func @0x1680 isa=test form=ssa {
+b0:
+  v0:64 = entryreg r1
+  v1:64 = entryreg r2
+  v2:128 = load.aligned v1
+  v3:64 = const 32
+  v4:64 = add v0, v3
+  v5:128 = load.aligned v0
+  store.aligned v4, v2
+  store.aligned v1, v5
+  v6:64 = const 0
+  return [r0=v6]
+}"#,
+        r#"// 0x1680 sub_1680
+uint64_t sub_1680(uint64_t r1, uint64_t r2)
+{
+    uint128_t v1;
+
+    v1 = (uint128_t)*(v128_t *)r1;
+    *(v128_t *)(r1 + 32) = *(v128_t *)r2;
+    *(v128_t *)r2 = as_v128(v1);
     return /*r0*/ 0;
 }
 "#,

@@ -1757,11 +1757,30 @@ impl Printer<'_> {
         }
         let parens = ctx.prec > P_UNARY;
         self.open(parens);
-        self.out.push_str("*(");
-        self.out.push_str(memory_type(bits, want, self.ast.aligned.contains(&addr)));
-        self.out.push_str(" *)");
-        self.pointer(addr);
+        if bits == 128 {
+            self.out.push_str("(uint128_t)");
+            self.vector_deref(addr);
+        } else {
+            self.out.push_str("*(");
+            self.out.push_str(memory_type(bits, want, self.ast.aligned.contains(&addr)));
+            self.out.push_str(" *)");
+            self.pointer(addr);
+        }
         self.close(parens);
+    }
+
+    /// `*(v128_t *)(addr)`: 128 bits of memory through the prelude's vector type, which clang
+    /// moves in one vector register where `uint128_t` takes two general registers.
+    pub(crate) fn vector_deref(&mut self, addr: ExprId) {
+        self.out.push_str(if self.ast.aligned.contains(&addr) { "*(v128_t *)" } else { "*(v128_u *)" });
+        self.pointer(addr);
+    }
+
+    /// Whether `value` prints as a plain 128-bit memory read, so a store can copy it as a vector.
+    pub(crate) fn vector_load(&mut self, value: ExprId) -> Option<ExprId> {
+        let Expr::Load(addr) = self.ast.expr(value) else { return None };
+        (self.ast.ty(value).bits() == 128 && self.segment_address(addr).is_none() && !self.place(addr, 128, false))
+            .then_some(addr)
     }
 
     fn segment_address(&self, addr: ExprId) -> Option<(&'static str, u64)> {
