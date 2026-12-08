@@ -90,9 +90,9 @@ def tu_job(args):
         import cppfix
         cppfix.repair(os.path.join(SRC, path), SRC)
     out = score_tu(path, addrs, flags)
-    if not is_cpp(path) and any(r.get("error") for r in out):
+    if any(r.get("error") for r in out):
         import cppfix
-        good, rnd = cppfix.repair(os.path.join(SRC, path), SRC, cpp=False)
+        good, rnd = cppfix.repair(os.path.join(SRC, path), SRC, cpp=is_cpp(path))
         if rnd:
             out = score_tu(path, addrs, flags)
     return out
