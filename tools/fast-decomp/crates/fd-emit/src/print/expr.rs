@@ -740,6 +740,22 @@ impl Printer<'_> {
             }
             return;
         }
+        if op == Op::Trunc
+            && matches!(bits, 32 | 64)
+            && self.ast.ty(operand).bits() == 128
+            && matches!(self.ast.expr(operand), Expr::Call(_))
+        {
+            // The low lane of a call's vector register result: the callee may declare a float.
+            self.out.push_str(match (want == Want::F, bits) {
+                (true, 32) => "low_f32(",
+                (true, _) => "low_f64(",
+                (false, 32) => "low_u32(",
+                (false, _) => "low_u64(",
+            });
+            self.expr(operand, Want::Arg, Ctx::NONE);
+            self.out.push(')');
+            return;
+        }
         if want == Want::F {
             let name = if bits == 32 { "as_f32(" } else { "as_f64(" };
             self.out.push_str(name);

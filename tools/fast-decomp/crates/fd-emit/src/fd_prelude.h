@@ -141,7 +141,10 @@ FD_INLINE uint32_t as_u32(float f) { uint32_t bits; __builtin_memcpy(&bits, &f, 
 FD_INLINE uint64_t as_u64(double f) { uint64_t bits; __builtin_memcpy(&bits, &f, 8); return bits; }
 #define as_u128(x) _Generic((x), float: (uint128_t)as_u32((float)(x)), double: (uint128_t)as_u64((double)(x)), default: (uint128_t)(x))
 #define as_v128(x) ((v128_t)(uint128_t)(x))
-
+#define low_u32(x) _Generic((x), float: as_u32((float)(x)), double: (uint32_t)as_u64((double)(x)), default: (uint32_t)(x))
+#define low_u64(x) _Generic((x), float: (uint64_t)as_u32((float)(x)), double: as_u64((double)(x)), default: (uint64_t)(x))
+#define low_f32(x) _Generic((x), float: (float)(x), default: as_f32(low_u32(x)))
+#define low_f64(x) _Generic((x), double: (double)(x), default: as_f64(low_u64(x)))
 
 /* ---- widths without a C type ---- */
 
