@@ -94,6 +94,10 @@ intrinsics! {
     64 ATOMIC_CAS16 "atomic_cas16" (I64, I16, I16) -> (I16) false;
     65 ATOMIC_CAS32 "atomic_cas32" (I64, I32, I32) -> (I32) false;
     66 ATOMIC_CAS64 "atomic_cas64" (I64, I64, I64) -> (I64) false;
+    67 CVTPH2PS4 "cvtph2ps4" (I64) -> (I128) true;
+    68 CVTPH2PS8 "cvtph2ps8" (I128) -> (I256) true;
+    69 CVTPS2PH4 "cvtps2ph4" (I128, I8) -> (I64) true;
+    70 CVTPS2PH8 "cvtps2ph8" (I256, I8) -> (I128) true;
 }
 
 #[cfg(test)]
@@ -108,7 +112,8 @@ mod tests {
         assert_eq!(isa.intrinsic_by_name("crc32_64"), Some(CRC32_64));
         assert_eq!(isa.intrinsic_by_name("rsqrtps"), Some(RSQRTPS));
         assert_eq!(isa.intrinsic_by_name("prefetch_nta"), Some(PREFETCH_NTA));
-        assert_eq!(INTRINSICS.len(), ATOMIC_CAS64 as usize + 1);
+        assert_eq!(isa.intrinsic_by_name("cvtps2ph8"), Some(CVTPS2PH8));
+        assert_eq!(INTRINSICS.len(), CVTPS2PH8 as usize + 1);
         assert!(INTRINSICS[PDEP as usize].pure && !INTRINSICS[RDTSC as usize].pure);
     }
 }

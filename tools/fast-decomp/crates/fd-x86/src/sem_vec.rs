@@ -461,6 +461,27 @@ impl Lifter<'_, '_> {
             }),
             M::Cvtdq2pd | M::Vcvtdq2pd => self.widen(SIToF),
             M::Cvtps2pd | M::Vcvtps2pd => self.widen(FConvert),
+            M::Vcvtph2ps => {
+                let (_, bits) = self.vreg(0)?;
+                let (id, ty) = if bits == 128 {
+                    (intrinsics::CVTPH2PS4, Ty::I64)
+                } else {
+                    (intrinsics::CVTPH2PS8, Ty::I128)
+                };
+                let v = self.vlow(1, ty)?;
+                let r = self.intrinsic1(id, v);
+                self.vwrite(0, r)
+            }
+            M::Vcvtps2ph => {
+                let (_, bits) = self.vreg(1)?;
+                let v = self.vfull(1)?;
+                let k = self.imm8()?;
+                let k = self.c(Ty::I8, u64::from(k));
+                let id = if bits == 128 { intrinsics::CVTPS2PH4 } else { intrinsics::CVTPS2PH8 };
+                let r = self.intrinsic2(id, v, k);
+                let r = if self.is_mem(0) || bits == 256 { r } else { self.zx(Ty::I128, r) };
+                self.vwrite(0, r)
+            }
             M::Cvtpd2ps | M::Vcvtpd2ps => self.narrow(FConvert, 0),
             M::Cvtpd2dq | M::Vcvtpd2dq => self.narrow(FToSI, RNE.raw()),
             M::Cvttpd2dq | M::Vcvttpd2dq => self.narrow(FToSI, RTZ.raw()),

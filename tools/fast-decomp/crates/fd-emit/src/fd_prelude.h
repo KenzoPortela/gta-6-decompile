@@ -1163,6 +1163,13 @@ typedef double fdp_v4df __attribute__((vector_size(32)));
 #if defined(__AVX2__)
 #define movemask8x32(x) ((uint32_t)__builtin_ia32_pmovmskb256(fdp_vec(fdp_v32qi, (x))))
 #endif
+#if defined(__F16C__)
+typedef short fdp_v8hi_f16 __attribute__((vector_size(16)));
+#define cvtph2ps4(x) fdp_bits128(__builtin_ia32_vcvtph2ps(fdp_vec(fdp_v8hi_f16, (uint128_t)(uint64_t)(x))))
+#define cvtph2ps8(x) fdp_vec(v256_t, __builtin_ia32_vcvtph2ps256(fdp_vec(fdp_v8hi_f16, (x))))
+#define cvtps2ph4(x, k) ((uint64_t)fdp_bits128(__builtin_ia32_vcvtps2ph(fdp_ps(x), (k))))
+#define cvtps2ph8(x, k) fdp_bits128(__builtin_ia32_vcvtps2ph256(fdp_vec(fdp_v8sf, (x)), (k)))
+#endif
 #if defined(__SSSE3__)
 FD_INLINE uint128_t pshufb(uint128_t a, uint128_t b) { return fdp_bits128(__builtin_ia32_pshufb128(fdp_qi(a), fdp_qi(b))); }
 #endif
