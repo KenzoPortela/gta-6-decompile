@@ -246,9 +246,10 @@ def nth_arg(line, start, n):
 
 
 def wrap_arg(lines, ln, start, want, got):
-    conv = CONVERT.get(want.strip())
+    want = want.strip()
+    conv = CONVERT.get(want)
     if "[" in got or "*" in got:
-        return False
+        conv = None if "v128" in want or want in ("float", "double") else f"({want})"
     line = lines[ln]
     if conv is None or start is None or start >= len(line):
         return False
@@ -258,7 +259,7 @@ def wrap_arg(lines, ln, start, want, got):
     arg = line[start:end]
     if arg.startswith(conv + "("):
         return False
-    lines[ln] = line[:start] + conv + "(" + arg + ")" + line[end:]
+    lines[ln] = line[:start] + "(" + conv + "(" + arg + "))" + line[end:] if conv.startswith("(") else line[:start] + conv + "(" + arg + ")" + line[end:]
     return True
 
 
