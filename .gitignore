@@ -8,5 +8,4 @@ toolchain/
 __pycache__/
 site/
 GOAL.md
-PROGRESS.md
 notes/memory/
