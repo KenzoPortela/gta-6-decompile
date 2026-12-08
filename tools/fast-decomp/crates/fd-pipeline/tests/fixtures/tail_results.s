@@ -100,3 +100,32 @@ zread:
         vaddss  xmm0, xmm0, xmm0
         add     rsp, 0x28
         ret
+
+        .globl  count
+        .p2align 4, 0xcc
+count:
+        mov     eax, dword ptr [rcx + 4]
+        ret
+
+        .globl  maybe_count
+        .p2align 4, 0xcc
+maybe_count:
+        sub     rsp, 0x28
+        call    lookup
+        test    rax, rax
+        je      .Lnull
+        mov     rcx, rax
+        add     rsp, 0x28
+        jmp     count
+.Lnull:
+        add     rsp, 0x28
+        ret
+
+        .globl  read_count
+        .p2align 4, 0xcc
+read_count:
+        sub     rsp, 0x28
+        call    maybe_count
+        add     eax, 1
+        add     rsp, 0x28
+        ret

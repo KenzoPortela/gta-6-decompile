@@ -34,3 +34,10 @@ fn a_tail_call_returning_in_a_vector_register_leaves_an_integer_result_alone() {
     eprintln!("{clear}");
     assert!(!clear.contains("double clear(") && !clear.contains("float clear("), "{clear}");
 }
+
+#[test]
+fn a_wide_value_returned_beside_a_narrow_tail_call_takes_the_callee_width() {
+    let (session, sink) = run();
+    let all = format!("{}\n{}", text(&session, &sink, "maybe_count"), text(&session, &sink, "count"));
+    assert!(all.contains("\nuint32_t maybe_count(") || all.contains("\nint32_t maybe_count("), "{all}");
+}

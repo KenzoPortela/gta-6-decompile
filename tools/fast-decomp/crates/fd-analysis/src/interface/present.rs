@@ -2604,6 +2604,9 @@ fn result_bits(func: &Function, cfg: &Cfg, ctx: &InterfaceContext, reg: RegId, w
             _ => {}
         }
     }
+    if tail {
+        return bits;
+    }
     // Through block parameters (at most 64 values): the widest leaf. A function that writes
     // only the low part of the register at some exit (`mov al, 1`, `setne al`: a `bool` or `char`
     // result) returns that part: there, its constants count with the bits they need.
@@ -2646,7 +2649,7 @@ fn result_bits(func: &Function, cfg: &Cfg, ctx: &InterfaceContext, reg: RegId, w
             return full;
         }
     }
-    bits = bits.max(if partial || tail { constants_partial } else { constants });
+    bits = bits.max(if partial { constants_partial } else { constants });
     if bits == 0 { full } else { bits }
 }
 
