@@ -4,6 +4,8 @@
 
 A matching decompilation of `game_scarlett_master.exe`, the Xbox Series build. Every function is turned into C that compiles, then compared instruction by instruction with the original.
 
+The goal is source code, in the original files and folders, that compiles back to the same machine code as the original game.
+
 Current numbers are in [PROGRESS.md](PROGRESS.md) and on the [project site](https://q8j-dev.github.io/gta-6-decompile/).
 
 ## How it works
