@@ -2317,3 +2317,18 @@ fn stack_probe_calls_are_left_to_the_compiler() {
     );
     assert!(!text.contains("__chkstk") && text.contains("work("), "{text}");
 }
+
+#[test]
+fn a_wide_vector_constant_stores_in_32_bit_lanes() {
+    let text = support::emit(
+        r#"func @0x2500 isa=test form=ssa {
+b0:
+  v0:64 = entryreg r1
+  v1:128 = const 0x7f7fffff7f7fffff7f7fffff7f7fffff
+  store.aligned v0, v1
+  v2:64 = const 0
+  return [r0=v2]
+}"#,
+    );
+    assert!(text.contains("*(v4u32_t *)r1 = (v4u32_t){ 0x7f7fffff, 0x7f7fffff, 0x7f7fffff, 0x7f7fffff };"), "{text}");
+}
