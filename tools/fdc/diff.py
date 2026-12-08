@@ -100,9 +100,10 @@ def tokens_compiled(code, relocs, resolve_reloc):
                 masked[k:k + size] = b"\0" * size
                 op = op + " RELOC"
         elif mn in BRANCH or mn.startswith("j"):
-            m = re.fullmatch(r"0x([0-9a-f]+)", op)
+            m = re.fullmatch(r"0x([0-9a-f]+)|([0-9])", op)
             if m:
-                toks.append(f"{mn} L{index.get(int(m.group(1), 16), 99999) - n}")
+                t = int(m.group(1), 16) if m.group(1) else int(m.group(2))
+                toks.append(f"{mn} L{index.get(t, 99999) - n}")
                 continue
         toks.append(f"{mn} {op}")
     return toks, bytes(masked)

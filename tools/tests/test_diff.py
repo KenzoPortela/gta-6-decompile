@@ -20,5 +20,11 @@ class RelocTargets(unittest.TestCase):
         self.assertEqual(toks, ["cmp dword ptr [A:0], 2"])
 
 
+    def test_a_branch_back_to_the_first_bytes_is_a_relative_label(self):
+        code = bytes([0x31, 0xC0, 0xFF, 0xC0, 0x75, 0xFC, 0xC3])
+        toks, _ = diff.tokens_compiled(code, [], lambda *a: "")
+        self.assertEqual(toks[2], "jne L-1")
+
+
 if __name__ == "__main__":
     unittest.main()
