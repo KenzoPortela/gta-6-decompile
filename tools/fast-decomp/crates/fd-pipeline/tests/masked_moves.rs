@@ -23,3 +23,10 @@ fn masked_moves_are_intrinsics() {
     assert!(floats.contains("maskstore_ps8(") && !floats.contains("__unknown"), "{floats}");
     assert!(quads.contains("maskload_q4(") && !quads.contains("__unknown"), "{quads}");
 }
+
+#[test]
+fn variable_lane_permutes_are_intrinsics() {
+    let (session, sink) = run();
+    let permute = text(&session, &sink, "permute_floats");
+    assert!(permute.contains("permps8(") && !permute.contains("__unknown"), "{permute}");
+}

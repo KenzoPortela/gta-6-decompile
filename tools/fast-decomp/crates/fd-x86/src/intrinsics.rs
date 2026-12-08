@@ -114,6 +114,8 @@ intrinsics! {
     84 MASKSTORE_PS8 "maskstore_ps8" (I64, I256, I256) -> () false;
     85 MASKSTORE_PD2 "maskstore_pd2" (I64, I128, I128) -> () false;
     86 MASKSTORE_PD4 "maskstore_pd4" (I64, I256, I256) -> () false;
+    87 PERMD8 "permd8" (I256, I256) -> (I256) true;
+    88 PERMPS8 "permps8" (I256, I256) -> (I256) true;
 }
 
 #[cfg(test)]
@@ -130,7 +132,8 @@ mod tests {
         assert_eq!(isa.intrinsic_by_name("prefetch_nta"), Some(PREFETCH_NTA));
         assert_eq!(isa.intrinsic_by_name("cvtps2ph8"), Some(CVTPS2PH8));
         assert_eq!(isa.intrinsic_by_name("maskstore_pd4"), Some(MASKSTORE_PD4));
-        assert_eq!(INTRINSICS.len(), MASKSTORE_PD4 as usize + 1);
+        assert_eq!(isa.intrinsic_by_name("permps8"), Some(PERMPS8));
+        assert_eq!(INTRINSICS.len(), PERMPS8 as usize + 1);
         assert!(INTRINSICS[PDEP as usize].pure && !INTRINSICS[RDTSC as usize].pure);
     }
 }

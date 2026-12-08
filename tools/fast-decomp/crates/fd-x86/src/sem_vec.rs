@@ -542,6 +542,16 @@ impl Lifter<'_, '_> {
                 let imm = u32::from(self.imm8()?);
                 self.shuffle1(64, |i, base| Sel::A(base + (imm >> i & 1)))
             }
+            M::Vpermd | M::Vpermps => {
+                let index = self.vfull(1)?;
+                let source = self.vfull(2)?;
+                if self.b.ty(index) != Ty::I256 || self.b.ty(source) != Ty::I256 {
+                    return Err(Bail);
+                }
+                let id = if self.ins.mnemonic() == M::Vpermd { intrinsics::PERMD8 } else { intrinsics::PERMPS8 };
+                let r = self.intrinsic2(id, source, index);
+                self.vwrite(0, r)
+            }
             M::Vpermq | M::Vpermpd => {
                 let imm = u32::from(self.imm8()?);
                 self.shuffle1(64, |i, _| Sel::A(imm >> (2 * i) & 3))

@@ -25,3 +25,12 @@ load_quads:
         vmovdqu ymmword ptr [r8], ymm0
         vzeroupper
         ret
+
+        .globl  permute_floats
+        .p2align 4, 0xcc
+permute_floats:
+        vmovdqu ymm1, ymmword ptr [rdx]
+        vpermps ymm0, ymm1, ymmword ptr [rcx]
+        vmovups ymmword ptr [r8], ymm0
+        vzeroupper
+        ret

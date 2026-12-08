@@ -1193,6 +1193,8 @@ typedef long long fdp_v4di_m __attribute__((vector_size(32)));
 #define maskstore_d8(p, m, v) __builtin_ia32_maskstored256((fdp_v8si_m *)(p), fdp_vec(fdp_v8si_m, (m)), fdp_vec(fdp_v8si_m, (v)))
 #define maskstore_q2(p, m, v) __builtin_ia32_maskstoreq((fdp_v2di_m *)(p), fdp_vec(fdp_v2di_m, (m)), fdp_vec(fdp_v2di_m, (v)))
 #define maskstore_q4(p, m, v) __builtin_ia32_maskstoreq256((fdp_v4di_m *)(p), fdp_vec(fdp_v4di_m, (m)), fdp_vec(fdp_v4di_m, (v)))
+#define permd8(a, i) fdp_vec(v256_t, __builtin_ia32_permvarsi256(fdp_vec(fdp_v8si_m, (a)), fdp_vec(fdp_v8si_m, (i))))
+#define permps8(a, i) fdp_vec(v256_t, __builtin_ia32_permvarsf256(fdp_vec(fdp_v8sf, (a)), fdp_vec(fdp_v8si_m, (i))))
 #endif
 #if defined(__SSSE3__)
 FD_INLINE uint128_t pshufb(uint128_t a, uint128_t b) { return fdp_bits128(__builtin_ia32_pshufb128(fdp_qi(a), fdp_qi(b))); }
