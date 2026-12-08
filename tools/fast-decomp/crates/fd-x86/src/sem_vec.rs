@@ -461,6 +461,35 @@ impl Lifter<'_, '_> {
             }),
             M::Cvtdq2pd | M::Vcvtdq2pd => self.widen(SIToF),
             M::Cvtps2pd | M::Vcvtps2pd => self.widen(FConvert),
+            M::Vpmaskmovd | M::Vpmaskmovq | M::Vmaskmovps | M::Vmaskmovpd => {
+                let store = self.is_mem(0);
+                let (mask_op, reg_op) = if store { (1, 2) } else { (1, 0) };
+                let (_, bits) = self.vreg(reg_op)?;
+                let wide = bits == 256;
+                let (load, save) = match (self.ins.mnemonic(), wide) {
+                    (M::Vpmaskmovd, false) => (intrinsics::MASKLOAD_D4, intrinsics::MASKSTORE_D4),
+                    (M::Vpmaskmovd, true) => (intrinsics::MASKLOAD_D8, intrinsics::MASKSTORE_D8),
+                    (M::Vpmaskmovq, false) => (intrinsics::MASKLOAD_Q2, intrinsics::MASKSTORE_Q2),
+                    (M::Vpmaskmovq, true) => (intrinsics::MASKLOAD_Q4, intrinsics::MASKSTORE_Q4),
+                    (M::Vmaskmovps, false) => (intrinsics::MASKLOAD_PS4, intrinsics::MASKSTORE_PS4),
+                    (M::Vmaskmovps, true) => (intrinsics::MASKLOAD_PS8, intrinsics::MASKSTORE_PS8),
+                    (_, false) => (intrinsics::MASKLOAD_PD2, intrinsics::MASKSTORE_PD2),
+                    (_, true) => (intrinsics::MASKLOAD_PD4, intrinsics::MASKSTORE_PD4),
+                };
+                let mask = self.vfull(mask_op)?;
+                let addr = self.ea_without_segment()?;
+                if store {
+                    let value = self.vfull(reg_op)?;
+                    if self.b.ty(value) != self.b.ty(mask) {
+                        return Err(Bail);
+                    }
+                    self.intrinsic(save, &[addr, mask, value]);
+                    Ok(())
+                } else {
+                    let r = self.intrinsic2(load, addr, mask);
+                    self.vwrite(0, r)
+                }
+            }
             M::Vcvtph2ps => {
                 let (_, bits) = self.vreg(0)?;
                 let (id, ty) = if bits == 128 {

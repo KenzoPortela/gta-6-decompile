@@ -98,6 +98,22 @@ intrinsics! {
     68 CVTPH2PS8 "cvtph2ps8" (I128) -> (I256) true;
     69 CVTPS2PH4 "cvtps2ph4" (I128, I8) -> (I64) true;
     70 CVTPS2PH8 "cvtps2ph8" (I256, I8) -> (I128) true;
+    71 MASKLOAD_D4 "maskload_d4" (I64, I128) -> (I128) false;
+    72 MASKLOAD_D8 "maskload_d8" (I64, I256) -> (I256) false;
+    73 MASKLOAD_Q2 "maskload_q2" (I64, I128) -> (I128) false;
+    74 MASKLOAD_Q4 "maskload_q4" (I64, I256) -> (I256) false;
+    75 MASKLOAD_PS4 "maskload_ps4" (I64, I128) -> (I128) false;
+    76 MASKLOAD_PS8 "maskload_ps8" (I64, I256) -> (I256) false;
+    77 MASKLOAD_PD2 "maskload_pd2" (I64, I128) -> (I128) false;
+    78 MASKLOAD_PD4 "maskload_pd4" (I64, I256) -> (I256) false;
+    79 MASKSTORE_D4 "maskstore_d4" (I64, I128, I128) -> () false;
+    80 MASKSTORE_D8 "maskstore_d8" (I64, I256, I256) -> () false;
+    81 MASKSTORE_Q2 "maskstore_q2" (I64, I128, I128) -> () false;
+    82 MASKSTORE_Q4 "maskstore_q4" (I64, I256, I256) -> () false;
+    83 MASKSTORE_PS4 "maskstore_ps4" (I64, I128, I128) -> () false;
+    84 MASKSTORE_PS8 "maskstore_ps8" (I64, I256, I256) -> () false;
+    85 MASKSTORE_PD2 "maskstore_pd2" (I64, I128, I128) -> () false;
+    86 MASKSTORE_PD4 "maskstore_pd4" (I64, I256, I256) -> () false;
 }
 
 #[cfg(test)]
@@ -113,7 +129,8 @@ mod tests {
         assert_eq!(isa.intrinsic_by_name("rsqrtps"), Some(RSQRTPS));
         assert_eq!(isa.intrinsic_by_name("prefetch_nta"), Some(PREFETCH_NTA));
         assert_eq!(isa.intrinsic_by_name("cvtps2ph8"), Some(CVTPS2PH8));
-        assert_eq!(INTRINSICS.len(), CVTPS2PH8 as usize + 1);
+        assert_eq!(isa.intrinsic_by_name("maskstore_pd4"), Some(MASKSTORE_PD4));
+        assert_eq!(INTRINSICS.len(), MASKSTORE_PD4 as usize + 1);
         assert!(INTRINSICS[PDEP as usize].pure && !INTRINSICS[RDTSC as usize].pure);
     }
 }

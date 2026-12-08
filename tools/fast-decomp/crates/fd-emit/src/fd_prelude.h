@@ -1170,6 +1170,30 @@ typedef short fdp_v8hi_f16 __attribute__((vector_size(16)));
 #define cvtps2ph4(x, k) ((uint64_t)fdp_bits128(__builtin_ia32_vcvtps2ph(fdp_ps(x), (k))))
 #define cvtps2ph8(x, k) fdp_bits128(__builtin_ia32_vcvtps2ph256(fdp_vec(fdp_v8sf, (x)), (k)))
 #endif
+#if defined(__AVX__)
+typedef int fdp_v4si_m __attribute__((vector_size(16)));
+typedef int fdp_v8si_m __attribute__((vector_size(32)));
+typedef long long fdp_v2di_m __attribute__((vector_size(16)));
+typedef long long fdp_v4di_m __attribute__((vector_size(32)));
+#define maskload_ps4(p, m) fdp_bits128(__builtin_ia32_maskloadps((const fdp_v4sf *)(p), fdp_vec(fdp_v4si_m, (m))))
+#define maskload_ps8(p, m) fdp_vec(v256_t, __builtin_ia32_maskloadps256((const fdp_v8sf *)(p), fdp_vec(fdp_v8si_m, (m))))
+#define maskload_pd2(p, m) fdp_bits128(__builtin_ia32_maskloadpd((const fdp_v2df *)(p), fdp_vec(fdp_v2di_m, (m))))
+#define maskload_pd4(p, m) fdp_vec(v256_t, __builtin_ia32_maskloadpd256((const fdp_v4df *)(p), fdp_vec(fdp_v4di_m, (m))))
+#define maskstore_ps4(p, m, v) __builtin_ia32_maskstoreps((fdp_v4sf *)(p), fdp_vec(fdp_v4si_m, (m)), fdp_vec(fdp_v4sf, (v)))
+#define maskstore_ps8(p, m, v) __builtin_ia32_maskstoreps256((fdp_v8sf *)(p), fdp_vec(fdp_v8si_m, (m)), fdp_vec(fdp_v8sf, (v)))
+#define maskstore_pd2(p, m, v) __builtin_ia32_maskstorepd((fdp_v2df *)(p), fdp_vec(fdp_v2di_m, (m)), fdp_vec(fdp_v2df, (v)))
+#define maskstore_pd4(p, m, v) __builtin_ia32_maskstorepd256((fdp_v4df *)(p), fdp_vec(fdp_v4di_m, (m)), fdp_vec(fdp_v4df, (v)))
+#endif
+#if defined(__AVX2__)
+#define maskload_d4(p, m) fdp_bits128(__builtin_ia32_maskloadd((const fdp_v4si_m *)(p), fdp_vec(fdp_v4si_m, (m))))
+#define maskload_d8(p, m) fdp_vec(v256_t, __builtin_ia32_maskloadd256((const fdp_v8si_m *)(p), fdp_vec(fdp_v8si_m, (m))))
+#define maskload_q2(p, m) fdp_bits128(__builtin_ia32_maskloadq((const fdp_v2di_m *)(p), fdp_vec(fdp_v2di_m, (m))))
+#define maskload_q4(p, m) fdp_vec(v256_t, __builtin_ia32_maskloadq256((const fdp_v4di_m *)(p), fdp_vec(fdp_v4di_m, (m))))
+#define maskstore_d4(p, m, v) __builtin_ia32_maskstored((fdp_v4si_m *)(p), fdp_vec(fdp_v4si_m, (m)), fdp_vec(fdp_v4si_m, (v)))
+#define maskstore_d8(p, m, v) __builtin_ia32_maskstored256((fdp_v8si_m *)(p), fdp_vec(fdp_v8si_m, (m)), fdp_vec(fdp_v8si_m, (v)))
+#define maskstore_q2(p, m, v) __builtin_ia32_maskstoreq((fdp_v2di_m *)(p), fdp_vec(fdp_v2di_m, (m)), fdp_vec(fdp_v2di_m, (v)))
+#define maskstore_q4(p, m, v) __builtin_ia32_maskstoreq256((fdp_v4di_m *)(p), fdp_vec(fdp_v4di_m, (m)), fdp_vec(fdp_v4di_m, (v)))
+#endif
 #if defined(__SSSE3__)
 FD_INLINE uint128_t pshufb(uint128_t a, uint128_t b) { return fdp_bits128(__builtin_ia32_pshufb128(fdp_qi(a), fdp_qi(b))); }
 #endif
