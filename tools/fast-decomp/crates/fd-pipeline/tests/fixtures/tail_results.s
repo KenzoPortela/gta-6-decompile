@@ -59,3 +59,44 @@ user:
         add     rsp, 0x20
         pop     rsi
         ret
+
+        .globl  zero
+        .p2align 4, 0xcc
+zero:
+        vxorps  xmm0, xmm0, xmm0
+        vmovups xmmword ptr [rcx], xmm0
+        ret
+
+        .globl  clear
+        .p2align 4, 0xcc
+clear:
+        push    rsi
+        sub     rsp, 0x20
+        mov     rsi, rdx
+        mov     rcx, qword ptr [rdx + 0x70]
+        test    rcx, rcx
+        je      .Lkeep
+        call    lookup
+.Lkeep:
+        lea     rcx, [rsi + 0x28]
+        add     rsp, 0x20
+        pop     rsi
+        jmp     zero
+
+        .globl  reader
+        .p2align 4, 0xcc
+reader:
+        sub     rsp, 0x28
+        call    clear
+        add     rax, 1
+        add     rsp, 0x28
+        ret
+
+        .globl  zread
+        .p2align 4, 0xcc
+zread:
+        sub     rsp, 0x28
+        call    zero
+        vaddss  xmm0, xmm0, xmm0
+        add     rsp, 0x28
+        ret

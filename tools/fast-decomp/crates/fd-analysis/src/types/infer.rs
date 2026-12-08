@@ -1069,6 +1069,7 @@ fn outputs(func: &Function, abi: &AbiDesc, interface: &Interface, s: &mut TypeSc
     out.result_sign = (signed || unsigned).then_some(signed && !unsigned);
     if let Some((kind, signed)) = tail_result(interface, s)
         && kind != out.result.kind
+        && out.result.kind != Kind::Float
     {
         out.result = ValueType { kind, signed, ..ValueType::UNKNOWN };
         out.result_sign = (kind == Kind::Int).then_some(signed);
@@ -1131,7 +1132,7 @@ fn tail_result(interface: &Interface, s: &TypeScratch) -> Option<(Kind, bool)> {
     for call in interface.calls.iter().filter(|c| c.tail) {
         let Ok(i) = s.call_shapes.binary_search_by_key(&call.call, |c| c.0) else { continue };
         let shape = &s.call_shapes[i].1;
-        if shape.result == Kind::Unknown {
+        if !matches!(shape.result, Kind::Int | Kind::Ptr) {
             continue;
         }
         let this = (shape.result, shape.result_signed);

@@ -26,3 +26,11 @@ fn a_constant_returned_beside_a_narrow_tail_call_is_as_narrow() {
     let all = format!("{}\n{}", text(&session, &sink, "check"), text(&session, &sink, "flag"));
     assert!(all.contains("\nint8_t check(") && all.contains("return flag("), "{all}");
 }
+
+#[test]
+fn a_tail_call_returning_in_a_vector_register_leaves_an_integer_result_alone() {
+    let (session, sink) = run();
+    let clear = format!("{}\n{}", text(&session, &sink, "clear"), text(&session, &sink, "zero"));
+    eprintln!("{clear}");
+    assert!(!clear.contains("double clear(") && !clear.contains("float clear("), "{clear}");
+}
