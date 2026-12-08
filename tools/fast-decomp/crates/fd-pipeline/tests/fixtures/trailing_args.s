@@ -47,3 +47,18 @@ scratch:
         call    release
         add     rsp, 0x28
         ret
+
+        .globl  wide
+        .p2align 4, 0xcc
+wide:
+        push    rsi
+        sub     rsp, 0x20
+        mov     rsi, rcx
+        call    prepare
+        mov     edx, 0x230
+        mov     rcx, rsi
+        call    release
+        mov     rax, rsi
+        add     rsp, 0x20
+        pop     rsi
+        ret

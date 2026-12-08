@@ -35,3 +35,10 @@ fn trailing_args_leave_out_a_register_the_code_used_for_a_store() {
     let scratch = text(&session, &sink, "scratch");
     assert!(scratch.contains("(a1);") && !scratch.contains("(a1, 119)"), "{scratch}");
 }
+
+#[test]
+fn a_trailing_argument_keeps_every_bit_the_call_sets() {
+    let (session, sink) = run(true);
+    let wide = text(&session, &sink, "wide");
+    assert!(wide.contains("(a1, 0x230)") || wide.contains("(a1, 560)"), "{wide}");
+}

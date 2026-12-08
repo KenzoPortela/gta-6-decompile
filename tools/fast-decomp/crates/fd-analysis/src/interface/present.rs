@@ -718,7 +718,8 @@ fn call_args(
     };
     let reg_arg = |reg: RegId, name: Option<&'static str>, out: &mut Interface| {
         let value = snapshot_value(func, inst, reg);
-        let bits = callee_read_bits(abi, &callee, reg).unwrap_or(0);
+        let unread = matches!(&callee, Callee::Summary(s, _) if s.known && !s.reads.contains(reg));
+        let bits = if unread { 0 } else { callee_read_bits(abi, &callee, reg).unwrap_or(0) };
         let likely_bits = if bits == 0 {
             likely_read_bits(abi, &callee, reg, value.and_then(|v| prepared_low_bits(func, v)))
                 .or_else(|| super::likely_vec_read_bits(abi, &callee, reg))
