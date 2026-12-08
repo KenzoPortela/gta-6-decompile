@@ -1203,13 +1203,28 @@ impl Printer<'_> {
             self.pointer(addr);
             self.out.push_str(" = ");
             self.pointer_value(value);
-        } else if bits == 128 {
-            if matches!(self.ast.expr(value), crate::ast::Expr::ConstWide(_)) {
-                self.out.push_str(if self.ast.aligned.contains(&addr) { "*(v4u32_t *)" } else { "*(v4u32_u *)" });
-                self.pointer(addr);
-            } else {
-                self.vector_deref(addr);
+        } else if let (128 | 256, crate::ast::Expr::ConstWide(start)) = (bits, self.ast.expr(value)) {
+            // In 32-bit lanes, as vector code builds it (a repeated lane is one broadcast).
+            let lanes = bits / 32;
+            let ty = if lanes == 4 { "v4u32" } else { "v8u32" };
+            self.out.push_str("*(");
+            self.out.push_str(ty);
+            self.out.push_str(if self.ast.aligned.contains(&addr) { "_t *)" } else { "_u *)" });
+            self.pointer(addr);
+            self.out.push_str(" = (");
+            self.out.push_str(ty);
+            self.out.push_str("_t){ ");
+            let limbs = self.ast.wide.get(start as usize..).unwrap_or(&[]);
+            let limb = |index: usize| limbs.get(index).copied().unwrap_or(0);
+            for lane in 0..lanes as usize {
+                if lane != 0 {
+                    self.out.push_str(", ");
+                }
+                text::hex(self.out, (limb(lane / 2) >> (32 * (lane % 2))) & 0xffff_ffff);
             }
+            self.out.push_str(" }");
+        } else if bits == 128 {
+            self.vector_deref(addr);
             self.out.push_str(" = ");
             if let Some(source) = self.vector_load(value) {
                 self.vector_deref(source);
@@ -1217,18 +1232,6 @@ impl Printer<'_> {
                 self.out.push_str("(v128_t){ ");
                 text::hex(self.out, imm);
                 self.out.push_str(", 0 }");
-            } else if let crate::ast::Expr::ConstWide(start) = self.ast.expr(value) {
-                // In 32-bit lanes, as vector code builds it (a repeated lane is one broadcast).
-                let limbs = self.ast.wide.get(start as usize..).unwrap_or(&[]);
-                let limb = |index: usize| limbs.get(index).copied().unwrap_or(0);
-                self.out.push_str("(v4u32_t){ ");
-                for lane in 0..4 {
-                    if lane != 0 {
-                        self.out.push_str(", ");
-                    }
-                    text::hex(self.out, (limb(lane / 2) >> (32 * (lane % 2))) & 0xffff_ffff);
-                }
-                self.out.push_str(" }");
             } else {
                 self.out.push_str("as_v128(");
                 self.expr(value, Want::Int, Ctx::NONE);

@@ -2326,9 +2326,14 @@ b0:
   v0:64 = entryreg r1
   v1:128 = const 0x7f7fffff7f7fffff7f7fffff7f7fffff
   store.aligned v0, v1
-  v2:64 = const 0
-  return [r0=v2]
+  v2:256 = const 0x3f8000003f8000003f8000003f8000003f8000003f8000003f8000003f800000
+  v3:64 = const 32
+  v4:64 = add v0, v3
+  store v4, v2
+  v5:64 = const 0
+  return [r0=v5]
 }"#,
     );
     assert!(text.contains("*(v4u32_t *)r1 = (v4u32_t){ 0x7f7fffff, 0x7f7fffff, 0x7f7fffff, 0x7f7fffff };"), "{text}");
+    assert!(text.contains("*(v8u32_u *)(r1 + 32) = (v8u32_t){ 0x3f800000, 0x3f800000,"), "{text}");
 }

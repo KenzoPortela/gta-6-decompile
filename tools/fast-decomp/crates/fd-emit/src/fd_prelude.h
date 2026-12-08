@@ -29,6 +29,8 @@ typedef uint64_t v128_t __attribute__((vector_size(16)));
 typedef uint64_t v128_u __attribute__((vector_size(16), aligned(1)));
 typedef uint32_t v4u32_t __attribute__((vector_size(16)));
 typedef uint32_t v4u32_u __attribute__((vector_size(16), aligned(1)));
+typedef uint32_t v8u32_t __attribute__((vector_size(32)));
+typedef uint32_t v8u32_u __attribute__((vector_size(32), aligned(1)));
 typedef uint64_t v256_t __attribute__((vector_size(32)));
 typedef uint64_t v512_t __attribute__((vector_size(64)));
 typedef uint64_t v256_u __attribute__((vector_size(32), aligned(1)));
