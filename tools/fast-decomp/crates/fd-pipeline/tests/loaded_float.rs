@@ -23,3 +23,11 @@ fn a_vector_register_zeroed_for_a_store_is_no_result_beside_a_callee_result() {
     let reset = sink.text(id).expect("a text").to_string();
     assert!(!reset.contains("@xmm0 reset("), "{reset}");
 }
+
+#[test]
+fn a_float_loaded_through_a_computed_address_is_the_result() {
+    let (session, sink) = run();
+    let id = session.select(Selector::Name("slot_value")).expect("slot_value");
+    let slot = sink.text(id).expect("a text").to_string();
+    assert!(slot.contains("\nfloat slot_value("), "{slot}");
+}

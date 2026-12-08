@@ -50,3 +50,34 @@ use_reset:
         call    reset
         add     rsp, 0x28
         ret
+
+        .globl  slot_value
+        .p2align 4, 0xcc
+slot_value:
+        movzx   eax, byte ptr [rcx + 0x299]
+        vxorps  xmm0, xmm0, xmm0
+        bt      eax, edx
+        jae     .Lslot_none
+        mov     eax, edx
+        lea     rax, [rax + rax*8]
+        shl     rax, 4
+        lea     rax, [rcx + rax + 0x90]
+        cmp     byte ptr [rax + 0x7d], 1
+        jne     .Lslot_none
+        cmp     r8b, 1
+        je      .Lslot_high
+        vmovss  xmm0, dword ptr [rax + 0x10]
+        ret
+.Lslot_high:
+        vmovss  xmm0, dword ptr [rax + 0x14]
+.Lslot_none:
+        ret
+
+        .globl  use_slot
+        .p2align 4, 0xcc
+use_slot:
+        sub     rsp, 0x28
+        call    slot_value
+        vaddss  xmm0, xmm0, xmm0
+        add     rsp, 0x28
+        ret

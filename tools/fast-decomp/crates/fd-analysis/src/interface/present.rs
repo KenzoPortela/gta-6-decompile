@@ -2037,7 +2037,8 @@ fn decide_result(
                 && (feeds || int.is_some_and(|reg| crate::types::leftover_at_every_exit(func, reg)))
             {
                 vec
-            } else if int.is_some_and(|reg| exits.forwarded.contains(reg))
+            } else if (int.is_some_and(|reg| exits.forwarded.contains(reg))
+                || !computed_for(func, cfg, int, marks, walk, dead))
                 && vec.is_some_and(|reg| float_result_at_every_exit(func, cfg, ctx, reg, walk))
                 && vec.is_some_and(|reg| loaded_only_for_result(func, cfg, reg, walk))
             {
