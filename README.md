@@ -40,6 +40,10 @@ tools/report
 
 `tools/fdc/full.sh` exports every function, builds the source tree and scores it (about 15 hours). `tools/fdc/exp.sh NAME FLAGS` tries decompiler flags on the 2,000-file sample in `tools/fdc/fx_sample.txt`.
 
+## AI Disclosure
+
+What do you expect? Nobody is going to decompile Grand Theft Auto VI, matching, by hand. Unrealistic.
+
 You're welcome to open a pull request to contribute.
 
 Created in [T3 Code](https://t3.codes).
