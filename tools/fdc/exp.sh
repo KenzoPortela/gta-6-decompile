@@ -21,6 +21,7 @@ $G $PY tools/fdc/imports.py
 echo db done
 FD_SRC=$PWD/build/${NAME}_src $G $PY tools/srctree.py
 $G $PY tools/cpp.py --src build/${NAME}_src
+$G $PY tools/noescape.py --src build/${NAME}_src
 echo tree done
 FD_SRC=$PWD/build/${NAME}_src $G $PY tools/fdc/tree_run.py fx_$NAME --only tools/fdc/fx_sample.txt --jobs 8 --fresh
 echo all done

@@ -10,6 +10,7 @@ if [ -d toolchain/2026.4.Update5-GDKX ]; then $G $PY tools/symbols/xsapi_map.py;
 $G $PY tools/symbols/tus.py
 $G $PY tools/srctree.py
 $G $PY tools/cpp.py
+$G $PY tools/noescape.py
 $G $PY tools/fdc/thunks.py
 $G $PY tools/fdc/tree_run.py tree --fresh --jobs 8
 echo full done
