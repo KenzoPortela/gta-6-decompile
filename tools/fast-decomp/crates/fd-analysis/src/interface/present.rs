@@ -2037,6 +2037,11 @@ fn decide_result(
                 && (feeds || int.is_some_and(|reg| crate::types::leftover_at_every_exit(func, reg)))
             {
                 vec
+            } else if int.is_some_and(|reg| exits.forwarded.contains(reg))
+                && vec.is_some_and(|reg| float_result_at_every_exit(func, cfg, ctx, reg, walk))
+                && vec.is_some_and(|reg| loaded_only_for_result(func, cfg, reg, walk))
+            {
+                vec
             } else if computed_for(func, cfg, vec, marks, walk, dead)
                 && !computed_for(func, cfg, int, marks, walk, dead)
             {
@@ -2510,6 +2515,54 @@ fn float_result_at_every_exit(
         }
     }
     true
+}
+
+fn loaded_only_for_result(func: &Function, cfg: &Cfg, reg: RegId, walk: &mut Walk) -> bool {
+    walk.visited.clear();
+    walk.stack.clear();
+    for &block in cfg.rpo() {
+        let Some(term) = func.terminator(block) else { continue };
+        if func.op(term) == Op::Return
+            && let Some(v) = snapshot_value(func, term, reg)
+        {
+            walk.stack.push(v);
+        }
+    }
+    let mut loads = Vec::new();
+    while let Some(v) = walk.stack.pop() {
+        if walk.visited.contains(&v) {
+            continue;
+        }
+        if walk.visited.len() >= 64 {
+            return false;
+        }
+        walk.visited.push(v);
+        let data = func.inst(v);
+        match data.op {
+            Op::Load if func.ty(v).bits() <= 64 => loads.push(v),
+            Op::ZExt => walk.stack.push(func.args(v)[0]),
+            Op::Insert if data.aux() == 0 => walk.stack.push(func.args(v)[1]),
+            Op::Param => {
+                let Some(block) = func.inst_block(v) else { return false };
+                let Some(index) = func.block_params(block).position(|p| p == v) else { return false };
+                for &edge in cfg.pred_edges(block) {
+                    match func.edge_args(edge).get(index) {
+                        Some(&arg) => walk.stack.push(arg),
+                        None => return false,
+                    }
+                }
+            }
+            _ => {}
+        }
+    }
+    !loads.is_empty()
+        && func.blocks().all(|b| {
+            func.block_insts(b).all(|i| {
+                walk.visited.contains(&i)
+                    || func.op(i) == Op::Return
+                    || !func.args(i).iter().any(|a| loads.contains(a))
+            })
+        })
 }
 
 /// The width of the value returned in `reg`: the widest of what the exits put there, where a
