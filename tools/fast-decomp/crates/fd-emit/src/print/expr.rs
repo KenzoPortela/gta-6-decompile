@@ -712,6 +712,33 @@ impl Printer<'_> {
 
     /// `sext` and `trunc` to a standard width: a cast straight to the wanted signedness.
     fn int_cast(&mut self, op: Op, bits: u32, operand: ExprId, want: Want, ctx: Ctx) {
+        if op == Op::Trunc
+            && matches!(bits, 32 | 64)
+            && self.ast.ty(operand).bits() == 128
+            && let Expr::Call(effect) = self.ast.expr(operand)
+            && self.untyped_callee(&self.ast.effects[effect])
+        {
+            // The low lane of a vector register: a float result, its bits when an integer is wanted.
+            let effect = &self.ast.effects[effect];
+            let float = if bits == 32 { "float" } else { "double" };
+            if want != Want::F {
+                self.out.push_str(if bits == 32 { "as_u32(" } else { "as_u64(" });
+            }
+            self.out.push_str("((");
+            self.out.push_str(float);
+            self.out.push_str(" (*)(FD_ANYARGS))");
+            self.callee(effect);
+            self.out.push_str(")(");
+            self.effect_args(effect, true);
+            self.out.push(')');
+            if want != Want::F {
+                self.out.push(')');
+            }
+            if effect.likely {
+                self.out.push_str(" /* likely */");
+            }
+            return;
+        }
         if want == Want::F {
             let name = if bits == 32 { "as_f32(" } else { "as_f64(" };
             self.out.push_str(name);
