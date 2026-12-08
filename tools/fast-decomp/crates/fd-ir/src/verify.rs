@@ -151,7 +151,7 @@ pub fn check_inst(func: &Function, inst: Inst) -> Result<(), Rule> {
         SubKind::FToI => FToIMode::from_raw(kind).is_some(),
         SubKind::Trap => TrapKind::from_raw(kind).is_some(),
         SubKind::Undef => UndefReason::from_raw(kind).is_some(),
-        SubKind::Align => kind <= 1,
+        SubKind::Align => kind <= 3,
     };
     check(kind_ok, Rule::BadSubKind)?;
     // One encoding per instruction: an aux word the op does not use is zero.

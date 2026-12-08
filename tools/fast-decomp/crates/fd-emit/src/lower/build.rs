@@ -233,6 +233,9 @@ impl Lower<'_, '_> {
                 if func.inst(value).sub == Sub::ALIGNED {
                     self.ast.aligned.push(addr);
                 }
+                if func.inst(value).sub == Sub::FLOAT {
+                    self.ast.float_loads.push(addr);
+                }
                 self.ast.push_expr(ty, Expr::Load(addr))
             }
             op if op.is_pure() => {

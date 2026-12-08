@@ -1,0 +1,12 @@
+use fd_pipeline::{MemorySink, Options, RunOptions, Selector};
+
+#[test]
+fn a_float_copied_through_a_vector_register_stays_a_float() {
+    let path = concat!(env!("CARGO_MANIFEST_DIR"), "/tests/fixtures/float_copies.dll");
+    let session = fd_pipeline::open(path, &Options { jobs: 2, ..Options::default() }).expect("open");
+    let mut sink = MemorySink::default();
+    session.run(&RunOptions::default(), &mut sink).expect("run");
+    let id = session.select(Selector::Name("check")).expect("check");
+    let text = sink.text(id).expect("a text").to_string();
+    assert!(text.contains("= a1->f0x140_f32;") && text.contains("a2->f0x8_f32 = "), "{text}");
+}

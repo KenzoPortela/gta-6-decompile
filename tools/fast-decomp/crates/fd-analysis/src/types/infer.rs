@@ -9,7 +9,7 @@
 //! `shapes` groups the accesses through each pointer class into a structure view.
 
 use fd_core::Va;
-use fd_ir::{AbiDesc, Function, Inst, IntCC, Op};
+use fd_ir::{AbiDesc, Function, Inst, IntCC, Op, Sub};
 
 use super::shapes::{self, Access};
 use super::{
@@ -375,6 +375,8 @@ fn op_evidence(func: &Function, abi: &AbiDesc, s: &mut TypeScratch) {
             match data.op {
                 Op::EntryReg if data.reg() == abi.sp => s.mark(func, inst, FRAME),
                 Op::EntryReg | Op::CallDef | Op::EffectDef | Op::Param => s.mark(func, inst, ORIGIN),
+                Op::Load if data.sub == Sub::FLOAT => s.mark(func, inst, FLOAT_LIKELY),
+                Op::Store if data.sub == Sub::FLOAT => s.mark(func, args[1], FLOAT_LIKELY),
                 Op::Load if data.ty.bits() == ptr_bits => s.mark(func, inst, ORIGIN),
                 Op::FAdd
                 | Op::FSub

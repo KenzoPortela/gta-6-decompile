@@ -136,6 +136,8 @@ impl Sub {
     pub const NONE: Sub = Sub(0);
     pub const ALIGNED: Sub = Sub(1);
     pub const ATOMIC: Sub = Sub(2);
+    /// A scalar float moved through a vector register (`movss`, `movsd`).
+    pub const FLOAT: Sub = Sub(3);
     const KIND_MASK: u8 = 0x1f;
 
     /// A sub-kind with no lane. `kind` must be below 32.

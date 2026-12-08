@@ -410,6 +410,14 @@ impl<'a, 'f> Lifter<'a, 'f> {
         if ty.bits() <= 64 && (self.ins.has_lock_prefix() || self.ins.mnemonic() == M::Xchg) {
             return Sub::ATOMIC;
         }
+        let float = match self.ins.mnemonic() {
+            M::Movss | M::Vmovss => ty == Ty::I32,
+            M::Movsd | M::Vmovsd => ty == Ty::I64,
+            _ => false,
+        };
+        if float {
+            return Sub::FLOAT;
+        }
         let aligned = match self.ins.mnemonic() {
             M::Movaps
             | M::Movapd

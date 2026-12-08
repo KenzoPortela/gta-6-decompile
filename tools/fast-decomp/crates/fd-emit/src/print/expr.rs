@@ -144,6 +144,7 @@ impl Printer<'_> {
                     VarClass::Unsigned => Repr::Z,
                 },
                 Expr::FrameAddr(_) => Repr::P,
+                Expr::Load(addr) if matches!(bits, 32 | 64) && ast.float_loads.contains(&addr) => Repr::F,
                 Expr::Call(effect) if float_import(input.names, &ast.effects[effect]) => Repr::F,
                 Expr::Call(effect) if untyped_import_call(input, &ast.effects[effect]) => Repr::P,
                 // `p + c` where `p`'s structure has a field at `c`: `&p->field`.
@@ -820,6 +821,11 @@ impl Printer<'_> {
             }
             Expr::FrameAddr(offset) => self.frame_address(offset, ctx),
             Expr::Load(addr) if bits == 64 && self.vtable_read(addr, ctx) => {}
+            Expr::Load(addr) if self.repr(id) == Repr::F => {
+                if !self.float_place(addr, bits, true) {
+                    self.load(addr, bits, Want::F, ctx);
+                }
+            }
             Expr::Load(addr) => self.load(addr, bits, Want::Z, ctx),
             Expr::Undef(site) => {
                 // An argument the analysis did not find written.

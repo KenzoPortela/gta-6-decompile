@@ -142,6 +142,7 @@ FD_INLINE uint64_t as_u64(double f) { uint64_t bits; __builtin_memcpy(&bits, &f,
 #define as_u128(x) _Generic((x), float: (uint128_t)as_u32((float)(x)), double: (uint128_t)as_u64((double)(x)), default: (uint128_t)(x))
 #define as_v128(x) ((v128_t)(uint128_t)(x))
 
+
 /* ---- widths without a C type ---- */
 
 FD_INLINE uint128_t fdp_mask(unsigned bits) { return bits >= 128 ? ~(uint128_t)0 : ((uint128_t)1 << bits) - 1; }

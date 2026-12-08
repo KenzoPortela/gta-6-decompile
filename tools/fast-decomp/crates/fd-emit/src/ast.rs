@@ -337,6 +337,8 @@ pub struct Ast {
     /// Variables that hold a register at entry, in the order they are declared.
     pub inputs: Vec<VarId>,
     pub aligned: Vec<ExprId>,
+    /// The addresses of scalar floats read through a vector register.
+    pub float_loads: Vec<ExprId>,
 }
 
 impl Default for Ast {
@@ -369,6 +371,7 @@ impl Ast {
             unreachable_body: StmtId::NONE,
             inputs: Vec::new(),
             aligned: Vec::new(),
+            float_loads: Vec::new(),
         }
     }
 
@@ -395,6 +398,7 @@ impl Ast {
         self.unreachable_body = StmtId::NONE;
         self.inputs.clear();
         self.aligned.clear();
+        self.float_loads.clear();
     }
 
     #[inline]
