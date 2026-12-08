@@ -4,7 +4,7 @@
 
 A matching decompilation of `game_scarlett_master.exe`, the Xbox Series build. Every function is turned into C that compiles, then compared instruction by instruction with the original.
 
-Current numbers are in [PROGRESS.md](PROGRESS.md).
+Current numbers are on the [project site](https://q8j-dev.github.io/gta-6-decompile/).
 
 ## How it works
 
@@ -36,6 +36,8 @@ tools/fdc/full.sh
 tools/report
 ```
 
-`tools/fdc/full.sh` exports every function, builds the source tree and scores it (about 15 hours). `tools/fdc/exp.sh NAME FLAGS` tries decompiler flags on the 2,000-file sample in `tools/fdc/fx_sample.txt`. The task itself is in [GOAL.md](GOAL.md), and notes on how to work on it are in `notes/memory/`.
+`tools/fdc/full.sh` exports every function, builds the source tree and scores it (about 15 hours). `tools/fdc/exp.sh NAME FLAGS` tries decompiler flags on the 2,000-file sample in `tools/fdc/fx_sample.txt`.
+
+You're welcome to open a pull request to contribute.
 
 Created in [T3 Code](https://t3.codes).

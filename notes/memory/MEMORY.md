@@ -1,3 +1,0 @@
-- [Explain simply](explain-simply.md) — every message needs a plain-words explanation of progress
-- [Read goal fully](read-goal-fully.md) — act on every clause of the goal, don't defer requirements silently
-- [Disk space](disk-space.md) — delete each experiment right after measuring; 8 GB free before big jobs
