@@ -2556,14 +2556,13 @@ fn loaded_only_for_result(func: &Function, cfg: &Cfg, reg: RegId, walk: &mut Wal
             _ => {}
         }
     }
-    !loads.is_empty()
-        && func.blocks().all(|b| {
+    loads.iter().any(|&load| {
+        func.blocks().all(|b| {
             func.block_insts(b).all(|i| {
-                walk.visited.contains(&i)
-                    || func.op(i) == Op::Return
-                    || !func.args(i).iter().any(|a| loads.contains(a))
+                walk.visited.contains(&i) || func.op(i) == Op::Return || !func.args(i).contains(&load)
             })
         })
+    })
 }
 
 /// The width of the value returned in `reg`: the widest of what the exits put there, where a

@@ -81,3 +81,25 @@ use_slot:
         vaddss  xmm0, xmm0, xmm0
         add     rsp, 0x28
         ret
+
+        .globl  clamped
+        .p2align 4, 0xcc
+clamped:
+        sub     rsp, 0x28
+        call    find
+        vmovss  xmm0, dword ptr [rip + .Ldefault]
+        test    rax, rax
+        je      .Lclamped_out
+        vmovss  xmm0, dword ptr [rax + 0x48]
+        vxorps  xmm1, xmm1, xmm1
+        vucomiss xmm1, xmm0
+        jb      .Lclamped_out
+        vmovss  xmm0, dword ptr [rax + 0x70]
+.Lclamped_out:
+        add     rsp, 0x28
+        ret
+
+        .section .rdata,"dr"
+        .p2align 2
+.Ldefault:
+        .long   0x3e4ccccd
