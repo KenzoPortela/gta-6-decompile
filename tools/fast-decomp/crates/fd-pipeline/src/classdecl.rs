@@ -408,7 +408,7 @@ fn write_vtable_type(out: &mut String, types: &ClassTypes, c: ClassId) {
         None => 0,
     };
     for k in from..count {
-        out.push_str(" \\\n    fn_t ");
+        out.push_str(" \\\n    fd_slot ");
         out.push_str(types.slot_name(c, k).unwrap_or("vf"));
         out.push(';');
     }

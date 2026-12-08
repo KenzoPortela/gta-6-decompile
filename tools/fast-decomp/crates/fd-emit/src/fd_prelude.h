@@ -48,8 +48,25 @@ typedef uint64_t (*fn_t)(FD_ANYARGS);
 /* A virtual call through slot k of the vtable of the object at p (its vtable pointer is the
    8 bytes at p), when the object's class is not known; VTCALL takes the vtable pointer itself.
    With a known class the text calls through the class layout instead: p->vt->vf35(p, ..). */
+#ifdef __cplusplus
+template <class R> struct fd_fnr {
+    uint64_t p;
+    __attribute__((always_inline)) operator uint64_t() const { return p; }
+    template <class... A> __attribute__((always_inline)) R operator()(A... a) const { return ((R (*)(A...))p)(a...); }
+};
+typedef fd_fnr<uint64_t> fd_fn;
+typedef fd_fn fd_slot;
+#define VCALL(p, k) (fd_fn{*(uint64_u *)(*(uint64_u *)(p) + 8 * (k))})
+#define VTCALL(vt, k) (fd_fn{*(uint64_u *)((char *)(vt) + 8 * (k))})
+#define FD_CALL(x) (fd_fn{(uint64_t)(x)})
+#define FD_CALLT(t, x) (fd_fnr<t>{(uint64_t)(x)})
+#else
+typedef fn_t fd_slot;
 #define VCALL(p, k) ((fn_t)*(uint64_u *)(*(uint64_u *)(p) + 8 * (k)))
 #define VTCALL(vt, k) ((fn_t)*(uint64_u *)((char *)(vt) + 8 * (k)))
+#define FD_CALL(x) ((fn_t)(x))
+#define FD_CALLT(t, x) ((t (*)(FD_ANYARGS))(x))
+#endif
 /* Memory is accessed through types of alignment 1: machine code may use any address. */
 typedef uint16_t __attribute__((aligned(1))) uint16_u;
 typedef uint32_t __attribute__((aligned(1))) uint32_u;

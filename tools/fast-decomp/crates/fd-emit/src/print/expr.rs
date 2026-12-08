@@ -725,9 +725,9 @@ impl Printer<'_> {
             if want != Want::F {
                 self.out.push_str(if bits == 32 { "as_u32(" } else { "as_u64(" });
             }
-            self.out.push_str("((");
+            self.out.push_str("FD_CALLT(");
             self.out.push_str(float);
-            self.out.push_str(" (*)(FD_ANYARGS))");
+            self.out.push_str(", ");
             self.callee(effect);
             self.out.push_str(")(");
             self.effect_args(effect, true);
@@ -772,9 +772,9 @@ impl Printer<'_> {
             && self.untyped_callee(&self.ast.effects[effect])
         {
             let effect = &self.ast.effects[effect];
-            self.out.push_str("((");
+            self.out.push_str("FD_CALLT(");
             self.out.push_str(if signed { signed_type(bits) } else { unsigned_type(bits) });
-            self.out.push_str(" (*)(FD_ANYARGS))");
+            self.out.push_str(", ");
             self.callee(effect);
             self.out.push_str(")(");
             self.effect_args(effect, true);
@@ -2103,7 +2103,7 @@ impl Printer<'_> {
         {
             return self.var_name(var);
         }
-        self.out.push_str("((fn_t)");
+        self.out.push_str("FD_CALL(");
         self.pointer(effect.target);
         self.out.push(')');
     }
