@@ -990,6 +990,11 @@ impl Printer<'_> {
             self.out.push_str(if last { ":;\n" } else { ":\n" });
             return;
         }
+        if let Stmt::Effect(effect) = node.stmt
+            && self.stack_probe(&ast.effects[effect])
+        {
+            return;
+        }
         self.begin();
         match node.stmt {
             Stmt::Assign { var, value } => {
@@ -1371,6 +1376,25 @@ impl Printer<'_> {
     }
 
     /// A call or an unknown effect as a statement.
+    /// A call of the stack probe whose results go unused: the compiler calls it again for any
+    /// frame of more than a page, so the text leaves it out.
+    fn stack_probe(&self, effect: &Effect) -> bool {
+        let names = self.input.names;
+        if effect.kind == EffectKind::Unknown {
+            return false;
+        }
+        let Some(va) = effect.direct.or_else(|| match effect.target.is_some().then(|| self.ast.expr(effect.target)) {
+            Some(crate::ast::Expr::Const(imm)) => Some(Va(imm)),
+            _ => None,
+        }) else {
+            return false;
+        };
+        let va = names.forwards_to(va).unwrap_or(va);
+        let name = names.function_name(va).or_else(|| names.import_name(va)).or_else(|| names.import_at(effect.va));
+        matches!(name, Some("__chkstk" | "___chkstk_ms" | "__chkstk_ms" | "_alloca_probe" | "__alloca_probe"))
+            && self.ast.effect_outs(effect).iter().all(|out| out.var.is_none())
+    }
+
     fn effect_stmt(&mut self, effect: &Effect) {
         let ast = self.ast;
         if effect.kind == EffectKind::Unknown {

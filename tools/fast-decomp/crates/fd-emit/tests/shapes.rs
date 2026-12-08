@@ -2287,3 +2287,33 @@ uint64_t sub_1680(uint64_t r1, uint64_t r2)
 "#,
     );
 }
+
+#[test]
+fn stack_probe_calls_are_left_to_the_compiler() {
+    struct Probe;
+    impl Names for Probe {
+        fn function_name(&self, va: Va) -> Option<&str> {
+            match va.0 {
+                0x401000 => Some("__chkstk"),
+                0x402000 => Some("work"),
+                _ => None,
+            }
+        }
+    }
+    let text = support::emit_with(
+        "func @0x2300 isa=test form=ssa {
+         b0:
+           v0:64 = entryreg sp
+           v1:64 = const 0x401000
+           v2 = call v1 direct=0x401000 [sp=v0] -> {}
+           v3:64 = const 0x402000
+           v4 = call v3 direct=0x402000 [sp=v0] -> {}
+           v5:64 = const 0
+           return [r0=v5]
+         }",
+        &Facts::default(),
+        &Probe,
+        EmitOptions::default(),
+    );
+    assert!(!text.contains("__chkstk") && text.contains("work("), "{text}");
+}
