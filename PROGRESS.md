@@ -3,10 +3,10 @@
 ```
 Covered: 441667/441667 functions (100.00%), exact: 168684, avg similarity: 75.08%
 Source tree: 27 files in original paths, 206523 at guessed paths, 0 in unsorted/, 807 names confirmed, 340 inferred
-Since last: tuner round 1 at 44500/126914 files, 166387 functions tuned
-Decompiler: none
+Since last: tuner stopped; full regen with the new decompiler running (the numbers above are the last full scoring); sample of 4212 functions: 74.68% tuned tree -> 76.92%, exact 1587 -> 1779
+Decompiler: vectorcall parameters, trailing-argument width, branch hints, noescape locals before tail calls, tail-call result types and widths, float results in xmm0, typed c++ indirect calls, half-float, masked-move and permute intrinsics; scorer fixes for rip operands and short branch labels
 Blocked: nothing
-Next: keep tuning
+Next: commit the regenerated tree with its scores, then tune every function below 100% again
 ```
 
 Target: `executable/game_scarlett_master.exe`, built with clang 19.1.7 (RSG-LLVM 0.0.105, GDK April 2026 Update 5) and lld.
@@ -107,6 +107,35 @@ Scores: normalized instruction similarity with relocations masked (`tools/fdc/di
 - 0a1a7d668e 2026-12-05 fast-decomp: keep a returned first argument as the result for clang code
 - afc617348d 2026-12-06 fast-decomp: add --branch-hints to mark branches laid out of line as unlikely
 - 25961e75ca 2026-12-06 fast-decomp: add class records that name a class by its vtable address
+- 01a07f08c0 2026-12-07 fast-decomp: return floats loaded through rax and hand floats on through wrappers as floats
+- a93df3c7e3 2026-12-07 prelude: plain truncating float conversions and undefined values without calls
+- e6e532b87e 2026-12-07 fast-decomp: pass the low bits of a vector argument as a float, not a converted integer
+- 7735b3e7a5 2026-12-07 fast-decomp: move 128-bit memory through a vector type so copies compile to vmovaps
+- 62095716c9 2026-12-07 fast-decomp: leave stack probe calls to the compiler
+- 806cbd234a 2026-12-07 fast-decomp: give untyped calls read in their low lane a float return type
+- 06a7338ba1 2026-12-08 fast-decomp: keep scalar floats moved through vector registers as floats
+- 14d35b3d4b 2026-12-08 fast-decomp: read the low lane of a call result through helpers that accept a declared float
+- 6a7d7ae54c 2026-12-08 fast-decomp: store wide constants as 32-bit lane vectors so repeated lanes compile to one broadcast
+- 6f66611a41 2026-12-08 fast-decomp: store 256-bit constants in 32-bit lanes too
+- 3777f493bf 2026-12-08 fast-decomp: pass a float to a typed whole-vector parameter by its bits
+- 3bb2d0e46b 2026-12-08 fast-decomp: pass whole vector register parameters as vectors with __vectorcall
+- 81bce9b3c8 2026-12-08 fdc: match vectorcall symbols and repair vector and float argument mismatches
+- 4a5a750dd4 2026-12-08 fdc: cast pointer arguments a call cannot convert
+- 9dc3efba28 2026-12-08 fast-decomp: keep every bit of an argument the callee does not read
+- a60568efa7 2026-12-08 fdc: resolve rip operands followed by an immediate to their real target
+- 2fdb3d0504 2026-12-08 tools: mark parameters noescape where the original tail-calls after passing them a local
+- b42aecd58e 2026-12-08 fdc: export with branch hints
+- 39519a7f07 2026-12-08 fdc: read branches to the first bytes of a compiled function as labels
+- 1e4cbb43c2 2026-12-08 fast-decomp: give a function the result type of the callee it tail-calls
+- bcc1fdfb61 2026-12-08 fast-decomp: only take an integer or pointer result type from a tail-called callee
+- 54ea6d43c6 2026-12-08 fast-decomp: return a float loaded only for the result in xmm0 when rax just holds a callee result
+- d15445584e 2026-12-08 fast-decomp: call through exact function types in c++ so indirect calls tail-call and pass floats in vector registers
+- 2cec060013 2026-12-08 fdc: repair c++ files again when scoring leaves compile errors
+- 11f1f5097e 2026-12-08 fast-decomp: lift half-float conversions as intrinsics that compile back to vcvtph2ps and vcvtps2ph
+- 71c55945eb 2026-12-08 fast-decomp: lift masked vector loads and stores as intrinsics
+- abcf5ab628 2026-12-08 fast-decomp: lift variable lane permutes as intrinsics
+- b655aa2451 2026-12-08 fast-decomp: size a result by the callee it tail-calls
+- 4f64ce145f 2026-12-08 fast-decomp: return a loaded float in xmm0 when rax holds nothing computed for the result
 
 ## Toolchain-caused differences
 
