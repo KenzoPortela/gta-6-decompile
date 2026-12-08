@@ -2518,6 +2518,7 @@ fn float_result_at_every_exit(
 fn result_bits(func: &Function, cfg: &Cfg, ctx: &InterfaceContext, reg: RegId, walk: &mut Walk) -> u16 {
     let full = func.isa().reg(reg).map_or(64, |d| d.bits);
     let mut bits = 0u16;
+    let mut tail = false;
     walk.visited.clear();
     walk.stack.clear();
     for &block in cfg.rpo() {
@@ -2545,6 +2546,7 @@ fn result_bits(func: &Function, cfg: &Cfg, ctx: &InterfaceContext, reg: RegId, w
                     return full;
                 }
                 bits = bits.max(tail_bits);
+                tail = true;
             }
             _ => {}
         }
@@ -2591,7 +2593,7 @@ fn result_bits(func: &Function, cfg: &Cfg, ctx: &InterfaceContext, reg: RegId, w
             return full;
         }
     }
-    bits = bits.max(if partial { constants_partial } else { constants });
+    bits = bits.max(if partial || tail { constants_partial } else { constants });
     if bits == 0 { full } else { bits }
 }
 

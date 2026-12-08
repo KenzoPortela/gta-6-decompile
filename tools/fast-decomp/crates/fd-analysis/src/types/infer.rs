@@ -1067,6 +1067,12 @@ fn outputs(func: &Function, abi: &AbiDesc, interface: &Interface, s: &mut TypeSc
         out.result.signed = signed && !unsigned;
     }
     out.result_sign = (signed || unsigned).then_some(signed && !unsigned);
+    if let Some((kind, signed)) = tail_result(interface, s)
+        && kind != out.result.kind
+    {
+        out.result = ValueType { kind, signed, ..ValueType::UNKNOWN };
+        out.result_sign = (kind == Kind::Int).then_some(signed);
+    }
     if out.result.kind == Kind::Unknown
         && let Some(reg) = interface.result.shape.reg
         && interface.result.shape.kind == ResultKind::Value
@@ -1117,6 +1123,26 @@ fn flow_result(ctx: &TypeContext, s: &mut TypeScratch, out: &mut Types) {
 /// narrower than its register is the narrow value the register is extended from (the `int` in
 /// `eax` is zero-extended into `rax`), as for a narrow parameter; a sign extension reads its
 /// operand as signed.
+fn tail_result(interface: &Interface, s: &TypeScratch) -> Option<(Kind, bool)> {
+    if interface.result.shape.kind != ResultKind::Value {
+        return None;
+    }
+    let mut found = None;
+    for call in interface.calls.iter().filter(|c| c.tail) {
+        let Ok(i) = s.call_shapes.binary_search_by_key(&call.call, |c| c.0) else { continue };
+        let shape = &s.call_shapes[i].1;
+        if shape.result == Kind::Unknown {
+            continue;
+        }
+        let this = (shape.result, shape.result_signed);
+        if found.is_some_and(|f| f != this) {
+            return None;
+        }
+        found = Some(this);
+    }
+    found
+}
+
 fn returned_type(func: &Function, interface: &Interface, s: &mut TypeScratch, v: Inst) -> (ValueType, u16) {
     let bits = u32::from(interface.result.shape.bits);
     let data = func.inst(v);
